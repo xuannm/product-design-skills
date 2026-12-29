@@ -17,7 +17,7 @@ Nothing here installs, reads or downloads the other library by itself. When a re
 ## Installing it as well
 ```
 /plugin marketplace add xuannm/globalization-skills
-/plugin install xnm-globalization@localization-skills
+/plugin install xnm-globalization@globalization-skills
 ```
 The order does not matter. For other apps see its README.
 

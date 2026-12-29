@@ -1,5 +1,6 @@
 {
   "name": "xnm-product-design",
+  "displayName": "XNM Design",
   "description": "XNM Design: Skills for the whole product design process, in any industry: research, strategy, business analysis, UX and interaction design, interface and visual design, design systems, product texts, specification, handover and review, with prototypes, work in Figma and checks in a browser. Say what you need in your own words and the fitting skill is chosen. Knowledge of fintech, e-commerce, health, SaaS, privacy and legal risks is included and used only when the request calls for it.",
   "author": {
     "name": "xuannm",
@@ -8,6 +9,10 @@
   "license": "CC-BY-ND-4.0",
   "repository": "https://github.com/xuannm/product-design-skills",
   "homepage": "https://github.com/xuannm/product-design-skills",
+  "documentationUrl": "https://github.com/xuannm/product-design-skills/blob/main/README.md",
+  "supportUrl": "https://github.com/xuannm/product-design-skills/issues",
+  "privacyPolicyUrl": "https://github.com/xuannm/product-design-skills/blob/main/PRIVACY.md",
+  "termsOfServiceUrl": "https://github.com/xuannm/product-design-skills/blob/main/TERMS.md",
   "keywords": [
     "xnm",
     "product-design",
