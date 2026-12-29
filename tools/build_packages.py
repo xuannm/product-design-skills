@@ -73,8 +73,10 @@ def check_manifests(plugin):
     for k in ("description", "homepage", "repository", "license"):
         if not isinstance(port.get(k), str) or not port[k]:
             say("plugin.json: %s missing" % k)
-    if len(port.get("description", "")) > 4000:
-        say("plugin.json: description over 4000 characters")
+    if len(port.get("description", "")) > 500:
+        say("plugin.json: description over 500 characters, which Claude refuses at the upload")
+    if re.search(r"[<>]|https?://", port.get("description", "")):
+        say("plugin.json: description with an angle bracket or a web address, which Claude refuses at the upload")
     author = port.get("author")
     if not isinstance(author, dict) or not author.get("name") or set(author) - {"name", "email", "url"}:
         say("plugin.json: author must be an object with a name, and only name, email and url")
@@ -196,6 +198,10 @@ def check_archive(data, plugin, platform):
             say("%s: SKILL.md missing, or its name is not the folder name" % s)
         if not desc or not 1 <= len(desc.group(1)) <= 1024:
             say("%s: description must have 1 to 1024 characters" % s)
+        elif re.search(r"[<>]", desc.group(1)):
+            say("%s: description with an angle bracket, which Claude refuses at the upload" % s)
+        if len("%s:%s" % (plugin.name, s)) > 64:
+            say("%s: plugin and skill name together over 64 characters, which ChatGPT refuses" % s)
         keys = set(re.findall(r"^([A-Za-z-]+):", fm.group(1), re.M)) if fm else set()
         if keys - {"name", "description", "license", "compatibility", "metadata", "allowed-tools"}:
             say("%s: frontmatter field outside the Agent Skills specification: %s" % (s, sorted(keys)))

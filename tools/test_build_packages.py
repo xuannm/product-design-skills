@@ -63,6 +63,8 @@ manifest_case("manifest: unknown field", lambda m, ui: m.update(skills="./skills
 manifest_case("manifest: wrong schema", lambda m, ui: m.update({"$schema": "x"}), "$schema")
 manifest_case("manifest: version is not semantic", lambda m, ui: m.update(version="1"), "semantic version")
 manifest_case("manifest: the two manifests disagree", lambda m, ui: m.update(license="MIT"), "disagree on 'license'")
+manifest_case("manifest: description too long for the upload to Claude", lambda m, ui: m.update(description="x" * 501), "over 500 characters")
+manifest_case("manifest: web address in the description", lambda m, ui: m.update(description="See https://example.com"), "web address")
 manifest_case("manifest: short description too long", lambda m, ui: ui.update(shortDescription="x" * 31), "limit 30")
 manifest_case("manifest: developer name missing", lambda m, ui: ui.pop("developerName"), "developerName missing")
 manifest_case("manifest: field that OpenAI does not document", lambda m, ui: ui.update(tagline="x"), "not a documented field")
