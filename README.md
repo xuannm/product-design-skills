@@ -98,17 +98,17 @@ You can write as above, without any name. To be sure that the library is used, p
 
 Everything is in one plugin, `xnm-product-design`. You install it once; there is nothing to choose.
 
-### Private repository
+### Public Claude marketplace
 
-This repository is private. Every way below works only for a GitHub account that can read it. An archive of a release works without a GitHub connection in the app, but has to be downloaded with such an account.
+This repository is public and serves as a community marketplace for Claude. Anyone can add it by repository URL or by using the Claude Code command below, subject to their workspace's plugin settings. This marketplace is separate from the Anthropic-curated directory.
 
 ### Claude app: web and desktop
 
-1. Open **Plugins** in the left sidebar.
+1. Open **Customize** → **Plugins**.
 2. Select **Add**.
 3. Select **Add marketplace**.
 4. Select **Add from a repository**.
-5. Enter `https://github.com/xuannm/product-design-skills`. The search box does not find repositories. For a private repository, connect GitHub when asked.
+5. Enter `https://github.com/xuannm/product-design-skills`. This is the community marketplace URL, not a directory search term. Follow any GitHub connection prompts from the app.
 6. Install `xnm-product-design`.
 7. Start a chat and attach a screenshot.
 8. Type: `Review this screen and tell me what to fix first.`
@@ -129,7 +129,7 @@ This repository is private. Every way below works only for a GitHub account that
 /plugin install xnm-product-design --marketplace xuannm/product-design-skills
 ```
 
-This one line needs Claude Code 2.1.275 or later. In an older version: `/plugin marketplace add xuannm/product-design-skills`, then `/plugin install xnm-product-design@product-design-skills`. Claude Code uses the GitHub sign-in of your machine (for example after `gh auth login`). **Update:** `/plugin marketplace update product-design-skills`, then `/reload-plugins` or a new session.
+This one line needs Claude Code 2.1.275 or later. In an older version: `/plugin marketplace add xuannm/product-design-skills`, then `/plugin install xnm-product-design@product-design-skills`. The repository is public; no repository-specific GitHub invitation is needed. **Update:** `/plugin marketplace update product-design-skills`, then `/reload-plugins` or a new session.
 
 ### ChatGPT
 
