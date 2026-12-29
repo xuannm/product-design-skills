@@ -1,0 +1,1631 @@
+[
+ {
+  "id": "N02",
+  "case": "need_input",
+  "first_skill": "xnm-review-orchestrator",
+  "chain": [],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình chưa thấy màn hình nào đi kèm tin nhắn, nên chưa xem được có vấn đề gì. Bạn gửi giúp mình ảnh chụp hoặc link của màn đó nhé?",
+  "intent": "review",
+  "domain": "general",
+  "strategy": "clarify",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [],
+  "deliverables": [],
+  "asks": "Bạn gửi giúp mình ảnh chụp hoặc link của màn đó nhé?",
+  "claims": []
+ },
+ {
+  "id": "N07",
+  "case": "ask",
+  "first_skill": "",
+  "chain": [],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Which kind of dashboard do you need: (1) a page of numbers that helps someone decide, such as sales or team results, (2) the start page of an app, with tasks and shortcuts, or (3) the driver's display in a vehicle? If it is the first, add who reads it and what they decide with it.",
+  "intent": "design",
+  "domain": "none",
+  "strategy": "clarify",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [],
+  "deliverables": [],
+  "asks": "Which kind of dashboard do you need: (1) a page of numbers that helps someone decide, such as sales or team results, (2) the start page of an app, with tasks and shortcuts, or (3) the driver's display in a vehicle?",
+  "claims": []
+ },
+ {
+  "id": "N10",
+  "case": "start",
+  "first_skill": "xnm-review-orchestrator",
+  "chain": [
+   "xnm-review-orchestrator",
+   "xnm-mobile-app-audit"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is what to fix first in the four podcast screens, the most serious point at the top. I judged only what the pictures show; behaviour, focus order and states that are not pictured are listed at the end as open.",
+  "intent": "review",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "Four screenshots of a podcast app on a phone"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "One list of findings by level, each with screen, evidence and proposed fix",
+   "What to fix first",
+   "What the screenshots do not allow to be judged"
+  ],
+  "asks": "",
+  "claims": [
+   "Looked at the four screenshots",
+   "Judged from pictures only; nothing was operated or measured in the app"
+  ]
+ },
+ {
+  "id": "N12",
+  "case": "start",
+  "first_skill": "xnm-writing-review",
+  "chain": [
+   "xnm-writing-review"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "“Export failed. The file is too big. Choose less data, then export again.” Keep E-2204 out of the message, or put it small below for support; if you know the size limit, name it, because then people know how much to cut.",
+  "intent": "rewrite",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "The error text quoted in the message and its trigger (an export is too big)"
+  ],
+  "constraints_kept": [
+   "The new text tells people what to do next.",
+   "The text covers only the case the user named: an export that is too big."
+  ],
+  "deliverables": [
+   "The rewritten error message, with a short reason and what has to be confirmed (size limit, whether the user can reduce the selection)"
+  ],
+  "asks": "",
+  "claims": []
+ },
+ {
+  "id": "N14",
+  "case": "start",
+  "first_skill": "xnm-tree-testing",
+  "chain": [
+   "xnm-tree-testing"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Run a tree test: people look for things in each plain text menu, no screens needed. With 40 people, 20 per menu, you will see a big difference and where people get lost, but not a small one; the tasks and the right answers for your two menus are below.",
+  "intent": "validate",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "menu-a.txt",
+   "menu-b.txt"
+  ],
+  "constraints_kept": [
+   "The test works with text lists only; no screens are needed.",
+   "The plan is made for the 40 people who are available."
+  ],
+  "deliverables": [
+   "Test plan to compare the two menus with 40 people, including what this number can and cannot show",
+   "8 to 10 tasks with the correct places in both menus",
+   "What to measure and when one menu may be called better"
+  ],
+  "asks": "",
+  "claims": [
+   "Read menu-a.txt and menu-b.txt",
+   "Nobody has been tested yet, so no menu is called faster"
+  ]
+ },
+ {
+  "id": "N18",
+  "case": "start",
+  "first_skill": "xnm-visual-hierarchy-design",
+  "chain": [
+   "xnm-visual-hierarchy-design"
+  ],
+  "packs": [
+   "xnm-saas-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Màn duyệt PO nên cho trưởng phòng thấy trước tiên số tiền và món cần mua, ngay dưới là người xin, rồi đến hai nút “Duyệt” (nút chính) và “Trả lại”. Mình coi đây là phần mềm nội bộ doanh nghiệp; bố cục cụ thể ở dưới.",
+  "intent": "design",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [
+   "Màn có đúng các nội dung đã nêu: ai xin, mua gì, bao nhiêu tiền, duyệt hay trả lại.",
+   "Màn dành cho trưởng phòng, người duyệt."
+  ],
+  "deliverables": [
+   "Bố cục một màn duyệt PO: thứ tự nội dung, nhóm, nút chính và nút phụ",
+   "Các điểm cần xác nhận, ví dụ trả lại có bắt buộc ghi lý do không, hạn mức duyệt"
+  ],
+  "asks": "",
+  "claims": []
+ },
+ {
+  "id": "N23",
+  "case": "start",
+  "first_skill": "xnm-ux-metrics-heart",
+  "chain": [
+   "xnm-ux-metrics-heart"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Count whether people finish the main task, how long it takes, how often they make errors or contact support, whether they come back, and one satisfaction score, each from before and after the redesign. If nobody recorded the “before”, first look in analytics, support tickets and old survey answers, since those can often still be read back; below is what each number can and cannot prove.",
+  "intent": "define",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [],
+  "deliverables": [
+   "Three to five measures with goal, signal, source and risk of misreading",
+   "How to recover a baseline for the time before the redesign, and what cannot be claimed without one",
+   "A one-page scorecard for leadership, without figures"
+  ],
+  "asks": "",
+  "claims": []
+ },
+ {
+  "id": "N29",
+  "case": "several",
+  "first_skill": "xnm-design-workflows",
+  "chain": [
+   "xnm-requirements-analysis",
+   "xnm-interaction-flow-design",
+   "xnm-prototype-plan",
+   "xnm-states-and-feedback-design",
+   "xnm-abnormal-case-finder",
+   "xnm-review-orchestrator"
+  ],
+  "packs": [
+   "xnm-health-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình làm bản prototype HTML bấm được cho luồng đặt lịch khám theo PRD, đi trọn từ lúc bắt đầu đến khi có lịch hẹn; các phần phải nối hệ thống thật đều là mô phỏng và có ghi rõ. Những chỗ PRD còn thiếu hoặc mâu thuẫn nằm ngay bên dưới để bạn chốt.",
+  "intent": "prototype",
+  "domain": "general",
+  "strategy": "workflow",
+  "workflow": "WF-03",
+  "artifacts_used": [
+   "PRD_dat-lich-kham.docx"
+  ],
+  "constraints_kept": [
+   "Prototype dựa trên PRD này; điều PRD không nói được ghi là giả định."
+  ],
+  "deliverables": [
+   "Prototype HTML bấm được cho luồng đặt lịch khám",
+   "Danh sách yêu cầu rút từ PRD, kèm chỗ thiếu hoặc mâu thuẫn",
+   "Luồng chính",
+   "Danh sách màn hình và trạng thái, gồm lỗi, trống, hết lịch",
+   "Kết quả tự kiểm tra prototype với PRD và các câu hỏi còn mở",
+   "Thẻ ghi lại công việc đang ở đâu để làm tiếp"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã đọc 4 trang PRD_dat-lich-kham.docx",
+   "Dữ liệu và phản hồi của hệ thống trong prototype là mô phỏng",
+   "Chưa thử với người dùng thật"
+  ]
+ },
+ {
+  "id": "N31",
+  "case": "several",
+  "first_skill": "xnm-design-workflows",
+  "chain": [
+   "xnm-qualitative-analysis",
+   "xnm-persona-jtbd",
+   "xnm-prioritization",
+   "xnm-ideation"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Dưới đây là hướng thiết kế mình đề xuất cho app học đàn, kèm số người trong 9 cuộc phỏng vấn ủng hộ nó và điều nói ngược lại. 420 phản hồi trên kho ứng dụng được dùng để đối chiếu, không để suy ra tỷ lệ của mọi người dùng, vì người viết nhận xét thường là người rất hài lòng hoặc rất bực.",
+  "intent": "define",
+  "domain": "general",
+  "strategy": "workflow",
+  "workflow": "WF-02",
+  "artifacts_used": [
+   "9 bản ghi phỏng vấn (docx)",
+   "reviews.csv, 420 dòng"
+  ],
+  "constraints_kept": [
+   "Hướng đề xuất chỉ dựa trên phỏng vấn và phản hồi đã gửi."
+  ],
+  "deliverables": [
+   "Các chủ đề chính với bằng chứng “n trên 9” và điều trái ngược",
+   "Nhu cầu người dùng",
+   "Cơ hội xếp theo thứ tự, có lý do",
+   "Một hướng thiết kế đề xuất, kèm hướng thay thế và dấu hiệu cho thấy hướng đó sai",
+   "Những điều dữ liệu chưa trả lời",
+   "Thẻ ghi lại công việc đang ở đâu để làm tiếp"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã đọc 9 bản ghi phỏng vấn và 420 dòng trong reviews.csv",
+   "Việc gom chủ đề là bước đầu do trợ lý làm, cần người đã dự phỏng vấn kiểm tra lại"
+  ]
+ },
+ {
+  "id": "N37",
+  "case": "several",
+  "first_skill": "xnm-design-workflows",
+  "chain": [
+   "xnm-usability-test-plan",
+   "xnm-prioritization",
+   "xnm-cognitive-walkthrough-goms"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": true,
+  "writes": "",
+  "opening": "Version 2 of the repair booking prototype is ready: I fixed only what stopped people or made them lose their way in your five sessions. The table below gives each change with what it was before, what it is now and how many of the five ran into it.",
+  "intent": "improve",
+  "domain": "general",
+  "strategy": "workflow",
+  "workflow": "WF-06",
+  "artifacts_used": [
+   "Prototype v1 (HTML) for booking a repair slot",
+   "sessions.docx with notes of five sessions"
+  ],
+  "constraints_kept": [
+   "Only the problems that really hurt people are fixed; smaller ones are listed and left as they are.",
+   "Every change is reported."
+  ],
+  "deliverables": [
+   "Prototype version 2",
+   "List of changes: before, after, reason, number of sessions",
+   "Findings from the five sessions, with those left unfixed",
+   "Remaining risks and an updated session card"
+  ],
+  "asks": "",
+  "claims": [
+   "Read the notes of the five sessions in sessions.docx",
+   "Changed the HTML prototype from version 1 to version 2",
+   "The changed steps were walked again by expert review, not tried again with users"
+  ]
+ },
+ {
+  "id": "N44",
+  "case": "start",
+  "first_skill": "xnm-usability-test-plan",
+  "chain": [
+   "xnm-usability-test-plan"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đề cương cho 5 buổi, mỗi buổi 40 phút: 5 phút mở đầu, 25 phút làm nhiệm vụ trên prototype đổi gói cước, 10 phút hỏi thêm và kết thúc. Với 5 người, bạn sẽ thấy họ vướng ở đâu và vì sao, chứ chưa nói được bao nhiêu phần trăm khách sẽ gặp.",
+  "intent": "plan",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "Link prototype HTML: đổi gói cước"
+  ],
+  "constraints_kept": [
+   "Kế hoạch dành cho đúng 5 người.",
+   "Mỗi buổi gói trong 40 phút, có chừa giờ dự phòng ở các nhiệm vụ sau."
+  ],
+  "deliverables": [
+   "Đề cương test: câu hỏi cần trả lời, tiêu chí chọn người, nhiệm vụ, tiêu chí hoàn thành",
+   "Lời dẫn cho người điều phối theo từng phút",
+   "Mẫu ghi chép và danh sách kiểm tra cho buổi chạy thử"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã mở prototype đổi gói cước để viết nhiệm vụ",
+   "Chưa có buổi test nào diễn ra"
+  ]
+ },
+ {
+  "id": "N48",
+  "case": "answer",
+  "first_skill": "",
+  "chain": [],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": true,
+  "writes": "",
+  "opening": "Mình xếp H-02 ở mức nghiêm trọng vì quy tắc mật khẩu chỉ hiện ra sau khi báo lỗi: người dùng không thể biết trước phải nhập thế nào, nên dễ thất bại ngay ở bước bắt buộc phải qua mới vào được. Đây là đánh giá của chuyên gia theo nguyên tắc ngăn lỗi trước khi nó xảy ra, không phải số đo từ người dùng thật; nếu có số liệu cho thấy đa số nhập lại được ngay thì có thể hạ mức.",
+  "intent": "explain",
+  "domain": "general",
+  "strategy": "direct",
+  "workflow": "",
+  "artifacts_used": [
+   "Kết quả đánh giá trang đăng nhập: bảy phát hiện, trong đó H-02 ở mức nghiêm trọng"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Lý do và bằng chứng của mức đánh giá H-02, kèm điều gì sẽ làm thay đổi nó"
+  ],
+  "asks": "",
+  "claims": [
+   "H-02 nằm trong bảy phát hiện của lần đánh giá trước",
+   "Đánh giá dựa trên nguyên tắc, chưa đo với người dùng"
+  ]
+ },
+ {
+  "id": "N50",
+  "case": "several",
+  "first_skill": "xnm-design-workflows",
+  "chain": [
+   "xnm-states-and-feedback-design",
+   "xnm-abnormal-case-finder",
+   "xnm-spec-writer",
+   "xnm-spec-traceability"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": true,
+  "writes": "",
+  "opening": "Đây là bản spec cho tủ nhận hàng theo prototype v2 bạn đã chốt: 11 màn, 5 trạng thái lỗi, mỗi yêu cầu có mã và tiêu chí nghiệm thu. Những giá trị mà PRD và prototype chưa nói, ví dụ thời hạn hay số lần thử, được ghi là cần xác nhận, mình không tự điền.",
+  "intent": "specify",
+  "domain": "general",
+  "strategy": "workflow",
+  "workflow": "WF-07",
+  "artifacts_used": [
+   "PRD_parcel-locker.docx",
+   "Prototype v2 bấm được, đã được người dùng chấp nhận (11 màn, 5 trạng thái lỗi)"
+  ],
+  "constraints_kept": [
+   "Spec bám theo prototype v2 đã được chấp nhận, không thay đổi thiết kế."
+  ],
+  "deliverables": [
+   "Spec 11 màn với yêu cầu có mã",
+   "Bảng trạng thái và quy tắc tương tác",
+   "Tiêu chí nghiệm thu",
+   "Bảng đối chiếu yêu cầu trong PRD với màn hình",
+   "Danh sách điểm cần xác nhận và ai trả lời",
+   "Thẻ ghi lại công việc, đã cập nhật"
+  ],
+  "asks": "",
+  "claims": [
+   "Dựa trên PRD_parcel-locker.docx và prototype v2 đã có trong cuộc trò chuyện",
+   "Bản spec ở trạng thái chờ xem lại, chưa ai duyệt"
+  ]
+ },
+ {
+  "id": "N52",
+  "case": "start",
+  "first_skill": "xnm-writing-review",
+  "chain": [
+   "xnm-writing-review"
+  ],
+  "packs": [
+   "xnm-ecommerce-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": true,
+  "writes": "",
+  "opening": "Bố cục giữ nguyên, mình chỉ rút ngắn chữ ở tiêu đề, ba lợi ích, hai nút và dòng ghi chú gia hạn; bảng trước và sau ở ngay dưới. Riêng dòng gia hạn mình rút gọn câu nhưng giữ đủ ý về việc tự gia hạn, vì bỏ đi thì người mua có thể bị trừ tiền mà không biết.",
+  "intent": "rewrite",
+  "domain": "general",
+  "strategy": "revision",
+  "workflow": "",
+  "artifacts_used": [
+   "Màn paywall đã làm trước đó: tiêu đề, ba lợi ích, hai nút, ghi chú gia hạn"
+  ],
+  "constraints_kept": [
+   "Giữ nguyên bố cục: không đổi vị trí, thứ tự hay số lượng phần tử.",
+   "Chỉ đổi câu chữ, và đổi theo hướng ngắn hơn."
+  ],
+  "deliverables": [
+   "Bộ câu chữ ngắn hơn cho màn paywall, có trước và sau"
+  ],
+  "asks": "",
+  "claims": [
+   "Dùng đúng câu chữ của màn paywall đã làm trong cuộc trò chuyện này"
+  ]
+ },
+ {
+  "id": "N58",
+  "case": "start",
+  "first_skill": "xnm-prioritization",
+  "chain": [
+   "xnm-prioritization"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": true,
+  "writes": "",
+  "opening": "I'd start with the findings that keep people from getting to an answer in the help centre, then the ones that are quick to fix and seen on many pages, and leave the polish for last. Here are your 18 findings in that order, with the reason for each of the first few; the effort is my guess until your team confirms it.",
+  "intent": "plan",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "The 18 findings of the help centre review"
+  ],
+  "constraints_kept": [
+   "No new review: no finding is added and nothing is judged again.",
+   "The answer says only what to do first, from the existing findings."
+  ],
+  "deliverables": [
+   "The 18 findings in order, with the first few to do and why"
+  ],
+  "asks": "",
+  "claims": [
+   "Uses the 18 findings already given in this conversation",
+   "Effort is a guess, not an estimate from the people who will do the work"
+  ]
+ },
+ {
+  "id": "N61",
+  "case": "several",
+  "first_skill": "xnm-design-workflows",
+  "chain": [
+   "xnm-states-and-feedback-design",
+   "xnm-abnormal-case-finder",
+   "xnm-spec-writer",
+   "xnm-spec-traceability"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": true,
+  "writes": "",
+  "opening": "Prototype v3 đã được sếp bạn duyệt nên mình đi tiếp sang viết spec; hai điểm còn mở được đưa vào spec dưới dạng câu hỏi chờ trả lời. Nếu bạn muốn cho người dùng thử trước khi viết, chỉ cần nói, mình chuyển sang chuẩn bị buổi test.",
+  "intent": "resume",
+  "domain": "general",
+  "strategy": "resume",
+  "workflow": "WF-07",
+  "artifacts_used": [
+   "Thẻ công việc WF-03, mọi bước đã xong",
+   "Prototype v3",
+   "Hai điểm còn mở ghi trong thẻ"
+  ],
+  "constraints_kept": [
+   "Làm tiếp từ prototype v3 đã duyệt, không làm lại các bước đã xong."
+  ],
+  "deliverables": [
+   "Spec cho prototype v3 với yêu cầu có mã, trạng thái và tiêu chí nghiệm thu",
+   "Bảng đối chiếu yêu cầu với màn hình",
+   "Danh sách điểm mở, gồm hai điểm có sẵn",
+   "Thẻ công việc cập nhật, ghi việc sếp duyệt v3"
+  ],
+  "asks": "",
+  "claims": [
+   "Theo thẻ, WF-03 đã xong và prototype v3 còn 2 điểm mở",
+   "Việc duyệt prototype được ghi theo lời bạn; tên người duyệt và ngày còn thiếu trong thẻ"
+  ]
+ },
+ {
+  "id": "N66",
+  "case": "several",
+  "first_skill": "xnm-abnormal-case-finder",
+  "chain": [
+   "xnm-abnormal-case-finder",
+   "xnm-states-and-feedback-design"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here are the cases the gift flow forgets, the ones that can cost someone money or lose their gift first, each followed by its error or empty screen. Your six signed-off screens stay exactly as they are; the new screens only branch off from them.",
+  "intent": "design",
+  "domain": "general",
+  "strategy": "chain",
+  "workflow": "",
+  "artifacts_used": [
+   "flow-gift.pdf, the main path with 6 screens"
+  ],
+  "constraints_kept": [
+   "The signed-off main path of six screens is neither changed nor reviewed.",
+   "Only the error and empty screens for the missing cases are drawn."
+  ],
+  "deliverables": [
+   "List of the missing edge cases, ranked, with the step where each happens and the proposed behaviour",
+   "Error and empty screens for these cases, with their texts"
+  ],
+  "asks": "",
+  "claims": [
+   "Went through the six screens in flow-gift.pdf",
+   "The behaviour in each case is a proposal that product or engineering has to confirm"
+  ]
+ },
+ {
+  "id": "N69",
+  "case": "start",
+  "first_skill": "xnm-form-design",
+  "chain": [
+   "xnm-form-design"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is the alerts settings page, built only from the components in your list; each part names the one it uses. Where the page would need something the 34 do not offer, I say so and solve it with what you have.",
+  "intent": "design",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "components.pdf, the list of 34 components"
+  ],
+  "constraints_kept": [
+   "Only components from the list of 34 are used.",
+   "No new component is invented; a gap is named instead."
+  ],
+  "deliverables": [
+   "Layout of the alerts settings page: groups, controls, defaults, labels, saving and error behaviour",
+   "Table that maps each part to a component of the list, with gaps named",
+   "Assumptions about which alerts exist, to be confirmed"
+  ],
+  "asks": "",
+  "claims": [
+   "Read the 34 components in components.pdf",
+   "The types of alert are assumed, as the message names none"
+  ]
+ },
+ {
+  "id": "N74",
+  "case": "answer",
+  "first_skill": "",
+  "chain": [],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Wireframe là bản phác bố cục: trên màn có gì, nằm ở đâu, thường chỉ là khung xám và đứng yên. Prototype là bản bấm thử được để xem người ta đi qua các bước ra sao; nó có thể rất thô hoặc trông như thật.",
+  "intent": "understand",
+  "domain": "general",
+  "strategy": "direct",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [],
+  "deliverables": [
+   "Giải thích ngắn sự khác nhau và khi nào dùng cái nào"
+  ],
+  "asks": "",
+  "claims": []
+ },
+ {
+  "id": "N78",
+  "case": "answer",
+  "first_skill": "",
+  "chain": [],
+  "packs": [],
+  "depth": "quick",
+  "missing": "",
+  "reuses_context": true,
+  "writes": "",
+  "opening": "Ok bạn, cứ đọc thong thả nhé. Có chỗ nào trong bản đánh giá trang quyên góp cần hỏi hay sửa thì nhắn mình ở đây.",
+  "intent": "none",
+  "domain": "none",
+  "strategy": "direct",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [
+   "Không làm thêm gì cho đến khi bạn đọc xong và báo lại."
+  ],
+  "deliverables": [],
+  "asks": "",
+  "claims": []
+ },
+ {
+  "id": "N80",
+  "case": "start",
+  "first_skill": "xnm-review-orchestrator",
+  "chain": [
+   "xnm-review-orchestrator",
+   "xnm-web-audit"
+  ],
+  "packs": [
+   "xnm-saas-pack"
+  ],
+  "depth": "quick",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là vài ý bạn mang đi họp về màn báo cáo doanh thu, ý quan trọng nhất ở đầu, mỗi ý một hai dòng. Mình hiểu là bạn cần góp ý cho màn hình, không phải phân tích con số doanh thu.",
+  "intent": "review",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "bao-cao-doanh-thu.png, một trang web nội bộ"
+  ],
+  "constraints_kept": [
+   "Làm nhanh: chỉ ba đến năm ý, mỗi ý một hai dòng.",
+   "Viết để nói được trong cuộc họp với sếp."
+  ],
+  "deliverables": [
+   "Ba đến năm ý để họp với sếp về màn báo cáo doanh thu",
+   "Một câu về những gì chưa xem"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã xem ảnh bao-cao-doanh-thu.png",
+   "Chỉ nhận xét từ một ảnh, chưa thử trang thật"
+  ]
+ },
+ {
+  "id": "N83",
+  "case": "missing",
+  "first_skill": "",
+  "chain": [],
+  "packs": [],
+  "depth": "standard",
+  "missing": "xnm-ux-writing",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Button: “Pause subscription”. Line below it: “Take a break. Restart whenever you like.” This is a plain suggestion, because the part of the library made for interface wording (plugin xnm-ux-writing) is not installed here.",
+  "intent": "create",
+  "domain": "general",
+  "strategy": "direct",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [
+   "One name and one line of text, for the pause button only."
+  ],
+  "deliverables": [
+   "A button name",
+   "One line of text, with what has to be true for it (whether billing stops, whether people can restart at any time)"
+  ],
+  "asks": "",
+  "claims": [
+   "The plugin for interface wording is not installed",
+   "How the pause works (billing, restart) is not known and has to be confirmed"
+  ]
+ },
+ {
+  "id": "X03",
+  "case": "start",
+  "first_skill": "xnm-data-visualization-design",
+  "chain": [
+   "xnm-data-visualization-design"
+  ],
+  "packs": [
+   "xnm-saas-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Nên tách thành hai góc nhìn theo vai trò: IC mở ra thấy mục tiêu của mình, manager mở ra thấy tình hình cả nhóm và ai đang cần giúp. Vẫn giữ chung một chỗ vào, cùng cách tính và cùng tên gọi số liệu, để hai bên không nói chuyện bằng hai con số khác nhau.",
+  "intent": "compare",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "okr-dashboard.png của một công cụ nhân sự"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Khuyến nghị tách hay để chung, kèm lý do và điều gì sẽ làm đổi ý",
+   "Số nào thuộc IC, số nào thuộc manager, số nào dùng chung, ghi rõ phần giả định"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã xem okr-dashboard.png",
+   "Nhu cầu của từng vai trò dựa trên lời bạn và ảnh, chưa có nghiên cứu người dùng"
+  ]
+ },
+ {
+  "id": "X07",
+  "case": "several",
+  "first_skill": "xnm-design-workflows",
+  "chain": [
+   "xnm-qualitative-analysis",
+   "xnm-persona-jtbd",
+   "xnm-prioritization"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "xnm-design (ideas, prototype planning and building); for the steps before the clickable version also xnm-interaction and xnm-analysis",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is the direction the ten interviews support, with how many of the ten people stand behind it and what speaks against it. The clickable version can only be a simple draft here, because the plugins for shaping and prototyping an idea (xnm-design, xnm-interaction) are not installed, and it counts as tested only after people have tried it.",
+  "intent": "define",
+  "domain": "general",
+  "strategy": "workflow",
+  "workflow": "WF-02",
+  "artifacts_used": [
+   "Ten interview notes about lending books"
+  ],
+  "constraints_kept": [
+   "The direction comes first, the clickable version after it.",
+   "The direction rests on these ten interviews."
+  ],
+  "deliverables": [
+   "Themes from the ten interviews with evidence",
+   "User needs and opportunities in order",
+   "A recommended direction, marked partial",
+   "A simple clickable HTML draft of the main path, marked partial",
+   "What is not done: the test with people, and what is needed for it",
+   "Session card"
+  ],
+  "asks": "",
+  "claims": [
+   "Read the ten interview notes",
+   "The plugins for ideas, flows and prototypes are not installed",
+   "Nothing has been tested with users yet"
+  ]
+ },
+ {
+  "id": "N88",
+  "case": "start",
+  "first_skill": "xnm-review-orchestrator",
+  "chain": [
+   "xnm-review-orchestrator",
+   "xnm-heuristic-evaluation"
+  ],
+  "packs": [],
+  "depth": "quick",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình liếc xong 3 màn đăng bài: dưới đây chỉ có lỗi to, lỗi cần để ý nhất nằm ở dòng đầu. Chưa xem chi tiết nhỏ, câu chữ và các trạng thái lỗi.",
+  "intent": "review",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "3 màn đăng bài của một diễn đàn"
+  ],
+  "constraints_kept": [
+   "Chỉ nêu lỗi to, bỏ qua lỗi nhỏ.",
+   "Trả lời đọc được trong 2 phút, mỗi lỗi một dòng."
+  ],
+  "deliverables": [
+   "Tối đa ba lỗi to, mỗi lỗi một dòng, hoặc câu nói rõ là không thấy lỗi to"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã xem 3 màn đăng bài",
+   "Chỉ xem nhanh trên ảnh"
+  ]
+ },
+ {
+  "id": "N03",
+  "case": "start",
+  "first_skill": "xnm-review-orchestrator",
+  "chain": [
+   "xnm-abnormal-case-finder",
+   "xnm-web-audit",
+   "xnm-design-system-lint",
+   "xnm-ui-pixel-qa"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Chưa nên giao: 9 frame mới chỉ có trường hợp bình thường và chưa có mô tả hành vi nào, nên dev sẽ phải tự đoán khi hết giờ trống, mất mạng hay đổi lịch thất bại. Dưới đây là những chỗ phải bổ sung trước, xếp theo mức quan trọng.",
+  "intent": "validate",
+  "domain": "general",
+  "strategy": "chain",
+  "workflow": "",
+  "artifacts_used": [
+   "Figma link: 9 frames 'Reschedule booking'"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Câu trả lời sẵn sàng giao hay chưa, kèm lý do",
+   "Danh sách trạng thái và hành vi còn thiếu",
+   "Các lỗi cần sửa trước khi giao, theo mức độ",
+   "Những điểm chưa đánh giá được"
+  ],
+  "asks": "",
+  "claims": [
+   "Bộ Figma có 9 frame và chỉ có trường hợp bình thường",
+   "Không có mô tả hành vi bằng chữ đi kèm"
+  ]
+ },
+ {
+  "id": "N09",
+  "case": "start",
+  "first_skill": "xnm-requirements-analysis",
+  "chain": [
+   "xnm-requirements-analysis"
+  ],
+  "packs": [
+   "xnm-ecommerce-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "I read this as a check of the requirements themselves, since the PRD comes without screens, and I treated gift cards as an online-shop product. Below are the points that contradict each other, are missing or cannot be tested yet, with the ones that block design first.",
+  "intent": "review",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "PRD_gift-cards.docx"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Findings on the PRD: conflicts, gaps, vague or untestable requirements, each with its place",
+   "Open questions with who decides"
+  ],
+  "asks": "",
+  "claims": [
+   "The PRD has 6 pages and contains no screens"
+  ]
+ },
+ {
+  "id": "N11",
+  "case": "start",
+  "first_skill": "xnm-abnormal-case-finder",
+  "chain": [
+   "xnm-abnormal-case-finder"
+  ],
+  "packs": [
+   "xnm-ecommerce-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Chưa đủ: đặc tả có mã yêu cầu cho 5 màn hình nhưng chưa có tiêu chí nghiệm thu, nên tester chưa thể kết luận đạt hay không đạt. Ngoài ra, đây là các tình huống huỷ đơn mà tài liệu cần trả lời, trường hợp liên quan đến tiền xếp trước.",
+  "intent": "review",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "spec-huy-don.docx"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Kết luận đặc tả đã đủ chưa",
+   "Danh sách tình huống còn thiếu theo mức ưu tiên, kèm đề xuất xử lý chờ xác nhận",
+   "Danh sách REQ-ID chưa có tiêu chí nghiệm thu",
+   "Câu hỏi cho PO và dev"
+  ],
+  "asks": "",
+  "claims": [
+   "Tài liệu mô tả 5 màn hình huỷ đơn và có REQ-ID",
+   "Tài liệu chưa có tiêu chí nghiệm thu",
+   "Chưa đối chiếu với thiết kế vì không có thiết kế đi kèm"
+  ]
+ },
+ {
+  "id": "N13",
+  "case": "start",
+  "first_skill": "xnm-pattern-library",
+  "chain": [
+   "xnm-pattern-library"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Nguyên tắc chung: khôi phục được thì xoá ngay và cho Hoàn tác, không khôi phục được thì mới hỏi xác nhận. Luôn có một nút xoá nhìn thấy được; vuốt và bấm giữ chỉ là lối tắt, không bao giờ là cách duy nhất.",
+  "intent": "document",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [],
+  "deliverables": [
+   "Chuẩn chung cho việc xoá: khi nào dùng cách nào, quy tắc, câu chữ mẫu, khả năng tiếp cận",
+   "Những điểm cần team xác nhận và cách chuyển các màn hiện có về chuẩn"
+  ],
+  "asks": "",
+  "claims": []
+ },
+ {
+  "id": "N16",
+  "case": "start",
+  "first_skill": "xnm-domain-model",
+  "chain": [
+   "xnm-domain-model"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "\"Dự án\" đang gánh ba thứ khác nhau: hợp đồng, thư mục và nhóm người, nên cần ba tên riêng và chỉ một thứ được giữ chữ \"dự án\". Dưới đây là đề xuất định nghĩa từng thứ, quan hệ giữa chúng, và các điểm bạn cần xác nhận trước khi vẽ tiếp.",
+  "intent": "define",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [
+   "Làm rõ khái niệm trước, chưa vẽ màn hình nào"
+  ],
+  "deliverables": [
+   "Định nghĩa từng khái niệm kèm ví dụ và phản ví dụ",
+   "Sơ đồ quan hệ giữa các khái niệm",
+   "Bảng thuật ngữ: tên nên dùng và tên nên bỏ",
+   "Điểm cần xác nhận"
+  ],
+  "asks": "",
+  "claims": [
+   "Mô hình chỉ dựa trên ba nghĩa bạn nêu, chưa xem màn hình hay dữ liệu nào"
+  ]
+ },
+ {
+  "id": "N20",
+  "case": "need_input",
+  "first_skill": "xnm-ux-statistics",
+  "chain": [
+   "xnm-ux-statistics"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Chưa kết luận được, vì hai tỷ lệ 3.1% và 2.4% phải đi kèm số lượt truy cập. Làm mốc: nếu mỗi giai đoạn có dưới khoảng 4.200 lượt thì mức chênh này vẫn có thể chỉ là nhiễu.",
+  "intent": "analyze",
+  "domain": "general",
+  "strategy": "clarify",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [],
+  "deliverables": [
+   "Mốc số lượt truy cập để biết mức tụt có vượt nhiễu hay không",
+   "Lưu ý: so sánh trước và sau không chứng minh trang giá là nguyên nhân"
+  ],
+  "asks": "Bạn gửi giúp mình số lượt vào trang giá và số lượt chuyển đổi của giai đoạn trước và sau khi đổi, kèm ngày bắt đầu và kết thúc nhé?",
+  "claims": [
+   "Mốc khoảng 4.200 lượt mỗi giai đoạn được tính từ hai tỷ lệ 3.1% và 2.4% ở mức ý nghĩa 5%"
+  ]
+ },
+ {
+  "id": "N25",
+  "case": "need_input",
+  "first_skill": "xnm-design-build-parity",
+  "chain": [],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình chưa thấy link staging và link Figma trong tin nhắn nên chưa so được. Bạn gửi hai link đó, hoặc ảnh chụp bản build cùng các frame tương ứng, mình sẽ liệt kê từng chỗ lệch.",
+  "intent": "verify implementation",
+  "domain": "general",
+  "strategy": "clarify",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [],
+  "deliverables": [],
+  "asks": "Bạn gửi giúp mình link staging và link Figma của những màn cần so nhé?",
+  "claims": [
+   "Không có link hay ảnh nào đi kèm tin nhắn"
+  ]
+ },
+ {
+  "id": "N30",
+  "case": "several",
+  "first_skill": "xnm-design-workflows",
+  "chain": [
+   "xnm-interaction-flow-design",
+   "xnm-prototype-plan",
+   "xnm-states-and-feedback-design",
+   "xnm-abnormal-case-finder",
+   "xnm-review-orchestrator"
+  ],
+  "packs": [
+   "xnm-ecommerce-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": true,
+  "writes": "",
+  "opening": "Ok, bỏ phần spec, mình làm prototype bấm được cho thẻ thành viên từ 14 yêu cầu đã phân tích. Hai chỗ mâu thuẫn mình tạm chọn hướng có lợi cho người dùng và đánh dấu ngay trên màn hình để bạn chốt.",
+  "intent": "prototype",
+  "domain": "general",
+  "strategy": "workflow",
+  "workflow": "WF-03",
+  "artifacts_used": [
+   "Kết quả phân tích PRD thẻ thành viên: 14 yêu cầu, 2 mâu thuẫn",
+   "PRD thẻ thành viên"
+  ],
+  "constraints_kept": [
+   "Không viết đặc tả",
+   "Làm prototype trước, dùng lại phần phân tích yêu cầu đã có"
+  ],
+  "deliverables": [
+   "Luồng chính",
+   "Prototype HTML đơn giản, bấm được",
+   "Danh sách trạng thái và trường hợp lỗi quan trọng",
+   "Đối chiếu prototype với 14 yêu cầu và các điểm còn mở",
+   "Thẻ phiên"
+  ],
+  "asks": "",
+  "claims": [
+   "Phân tích trước đó có 14 yêu cầu và 2 mâu thuẫn",
+   "Phần nào là giả lập được đánh dấu trong prototype"
+  ]
+ },
+ {
+  "id": "N34",
+  "case": "several",
+  "first_skill": "xnm-design-workflows",
+  "chain": [
+   "xnm-design-build-parity",
+   "xnm-spec-traceability",
+   "xnm-accessibility-review",
+   "xnm-writing-review",
+   "xnm-review-publisher"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình đối chiếu bản build trên staging với Figma và cả 31 tiêu chí; mỗi lỗi ghi rõ mong đợi, thực tế và ai sửa: build, thiết kế hay đặc tả. Lỗi chặn phát hành nằm trên cùng, tiêu chí nào chưa kiểm được thì ghi là chưa kiểm, không tính là đạt.",
+  "intent": "verify implementation",
+  "domain": "general",
+  "strategy": "workflow",
+  "workflow": "WF-09",
+  "artifacts_used": [
+   "Link staging",
+   "Link Figma",
+   "criteria.xlsx"
+  ],
+  "constraints_kept": [
+   "Mỗi lỗi có ghi ai sửa"
+  ],
+  "deliverables": [
+   "Báo cáo lỗi: mong đợi, thực tế, bằng chứng, mức độ, người sửa",
+   "Kết quả của từng tiêu chí trong 31 tiêu chí: đạt, không đạt hoặc chưa kiểm",
+   "Danh sách kiểm tra lại sau khi sửa",
+   "Những gì chưa kiểm được và lý do",
+   "Thẻ phiên"
+  ],
+  "asks": "",
+  "claims": [
+   "Link staging mở được",
+   "criteria.xlsx có 31 tiêu chí"
+  ]
+ },
+ {
+  "id": "N41",
+  "case": "start",
+  "first_skill": "xnm-technical-input-to-design",
+  "chain": [
+   "xnm-technical-input-to-design"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here are the questions for your engineers, the blocking ones first. Each says where in booking-api.pdf it comes from, what the user would notice either way, and what we would assume until it is answered.",
+  "intent": "analyze",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "booking-api.pdf"
+  ],
+  "constraints_kept": [
+   "Only the questions for engineering are delivered",
+   "No flow, screen or prototype is drawn"
+  ],
+  "deliverables": [
+   "A numbered list of questions for engineering with source, effect on the user, options and the assumption for now"
+  ],
+  "asks": "",
+  "claims": [
+   "The questions come from the 30 pages of booking-api.pdf"
+  ]
+ },
+ {
+  "id": "N47",
+  "case": "start",
+  "first_skill": "xnm-design-critique-session",
+  "chain": [
+   "xnm-design-critique-session"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Open with the goal of the drafts and at most three questions you want answered, and let nobody comment until they have seen the whole flow. After that every remark has one form: what I see, which goal it affects, and a question or suggestion.",
+  "intent": "plan",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [
+   "The agenda fits in one hour",
+   "It is made for five people on Friday"
+  ],
+  "deliverables": [
+   "A 60-minute agenda with roles",
+   "What to prepare before Friday",
+   "The rule for giving feedback, with examples",
+   "A template for recording decisions and actions"
+  ],
+  "asks": "",
+  "claims": []
+ },
+ {
+  "id": "N49",
+  "case": "several",
+  "first_skill": "xnm-interaction-flow-design",
+  "chain": [
+   "xnm-interaction-flow-design",
+   "xnm-states-and-feedback-design"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": true,
+  "writes": "",
+  "opening": "Mình đi tiếp với phương án 2, ví thẻ cho trang \"My tickets\", và hiểu \"phát triển tiếp\" là làm rõ các bước, màn hình và trạng thái. Dưới đây là luồng từ lúc mở ví đến lúc đưa vé ra dùng, kèm những gì hiện khi chưa có vé, vé hết hạn hoặc mất mạng.",
+  "intent": "design",
+  "domain": "general",
+  "strategy": "resume",
+  "workflow": "",
+  "artifacts_used": [
+   "Ba hướng cho trang 'My tickets', trong đó phương án 2: ví thẻ"
+  ],
+  "constraints_kept": [
+   "Chỉ phát triển phương án 2, không mở lại phương án 1 và 3"
+  ],
+  "deliverables": [
+   "Luồng và danh sách màn hình của phương án ví thẻ",
+   "Các trạng thái của từng màn",
+   "Giả định và điểm cần xác nhận"
+  ],
+  "asks": "",
+  "claims": [
+   "Phương án 2 là ví thẻ, theo ba hướng đã đưa ra trước đó"
+  ]
+ },
+ {
+  "id": "N51",
+  "case": "start",
+  "first_skill": "xnm-states-and-feedback-design",
+  "chain": [
+   "xnm-states-and-feedback-design"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": true,
+  "writes": "",
+  "opening": "Here is the empty state in a calmer tone: it says that there are no messages and what will appear here, with no celebration. Loading, error and offline stay exactly as they were.",
+  "intent": "update existing work",
+  "domain": "general",
+  "strategy": "revision",
+  "workflow": "",
+  "artifacts_used": [
+   "The inbox states designed earlier: empty, loading, error, offline"
+  ],
+  "constraints_kept": [
+   "Only the empty state changes",
+   "Loading, error and offline stay word for word as they are"
+  ],
+  "deliverables": [
+   "The revised empty state of the inbox"
+  ],
+  "asks": "",
+  "claims": [
+   "The other three states were not changed"
+  ]
+ },
+ {
+  "id": "N57",
+  "case": "need_input",
+  "first_skill": "",
+  "chain": [],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Cuộc trò chuyện này còn trống nên mình không thấy phần hôm qua. Bạn dán lại kết quả, thẻ phiên hoặc file đang làm dở, mình sẽ đi tiếp từ đó.",
+  "intent": "resume",
+  "domain": "none",
+  "strategy": "clarify",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [],
+  "deliverables": [],
+  "asks": "Bạn gửi lại giúp mình kết quả, thẻ phiên hoặc file của phần hôm qua nhé?",
+  "claims": [
+   "Không có nội dung nào của hôm qua trong cuộc trò chuyện này"
+  ]
+ },
+ {
+  "id": "N60",
+  "case": "need_input",
+  "first_skill": "xnm-design-workflows",
+  "chain": [],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": true,
+  "writes": "",
+  "opening": "Theo thẻ thì S1 đến S3 đã xong và bước tiếp theo là viết đặc tả, nhưng link Figma của R1 không mở được và states.xlsx của R3 không có ở đây, nên mình chưa viết được mà không phải bịa. Thẻ cũng bỏ qua S4, tìm trường hợp còn thiếu; có đủ hai kết quả trên, mình sẽ làm bước đó trước rồi viết đặc tả.",
+  "intent": "resume",
+  "domain": "general",
+  "strategy": "resume",
+  "workflow": "WF-07",
+  "artifacts_used": [
+   "Thẻ phiên WF-07"
+  ],
+  "constraints_kept": [
+   "Đi tiếp theo thẻ, không làm lại S1 đến S3"
+  ],
+  "deliverables": [
+   "Tình trạng công việc theo thẻ và những gì còn thiếu để đi tiếp"
+  ],
+  "asks": "Bạn gửi giúp mình file states.xlsx và một link Figma mở được, hoặc ảnh xuất các màn của baseline 1.0 nhé?",
+  "claims": [
+   "Link Figma trong thẻ không mở được",
+   "Không có file states.xlsx đi kèm",
+   "Thẻ ghi S1 đến S3 đã xong nhưng mình chưa kiểm được kết quả của các bước đó"
+  ]
+ },
+ {
+  "id": "N65",
+  "case": "several",
+  "first_skill": "xnm-ux-statistics",
+  "chain": [
+   "xnm-ux-statistics",
+   "xnm-qualitative-analysis",
+   "xnm-user-interviews"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Dưới đây là bản tóm tắt cho PO từ 312 câu trả lời: điểm số nói được gì, chắc đến đâu, và người trả lời nêu lý do gì ở câu mở. Tiếp theo là 5 câu hỏi phỏng vấn sâu dành cho nhóm chấm điểm thấp.",
+  "intent": "summarize",
+  "domain": "general",
+  "strategy": "chain",
+  "workflow": "",
+  "artifacts_used": [
+   "survey.xlsx"
+  ],
+  "constraints_kept": [
+   "Tóm tắt viết cho PO: ngắn, kết luận trước",
+   "Đúng 5 câu hỏi phỏng vấn, dành cho người chấm điểm thấp"
+  ],
+  "deliverables": [
+   "Tóm tắt kết quả khảo sát cho PO",
+   "5 câu hỏi phỏng vấn sâu cho người chấm điểm thấp"
+  ],
+  "asks": "",
+  "claims": [
+   "survey.xlsx có 312 câu trả lời, gồm điểm 1 đến 10 và một câu mở"
+  ]
+ },
+ {
+  "id": "N67",
+  "case": "several",
+  "first_skill": "xnm-qualitative-analysis",
+  "chain": [
+   "xnm-qualitative-analysis",
+   "xnm-persona-jtbd",
+   "xnm-journey-map-service-blueprint"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Từ 6 file note phỏng vấn, đây là persona của chủ quán cà phê và người dùng chính mình đề xuất, mỗi ý đều ghi lấy từ note nào. Ngay sau đó là bản đồ hành trình của người dùng chính; ô nào note không nói tới thì đánh dấu là giả định.",
+  "intent": "create",
+  "domain": "general",
+  "strategy": "chain",
+  "workflow": "",
+  "artifacts_used": [
+   "6 file note phỏng vấn chủ quán cà phê"
+  ],
+  "constraints_kept": [
+   "Persona chỉ dựa trên các note này",
+   "Bản đồ hành trình chỉ làm cho người dùng chính"
+  ],
+  "deliverables": [
+   "Persona, có chọn người dùng chính",
+   "Bản đồ hành trình của người dùng chính"
+  ],
+  "asks": "",
+  "claims": [
+   "Có 6 file note phỏng vấn chủ quán cà phê"
+  ]
+ },
+ {
+  "id": "N72",
+  "case": "several",
+  "first_skill": "xnm-design-workflows",
+  "chain": [
+   "xnm-requirements-analysis",
+   "xnm-interaction-flow-design",
+   "xnm-prototype-plan",
+   "xnm-states-and-feedback-design",
+   "xnm-review-orchestrator"
+  ],
+  "packs": [
+   "xnm-ecommerce-pack"
+  ],
+  "depth": "quick",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is a rough clickable version of one path: find a neighbour's tool, ask to rent it, and agree on the handover. It is grey boxes only, the replies are simulated, and what I had to assume beyond the brief is marked on the screens.",
+  "intent": "prototype",
+  "domain": "general",
+  "strategy": "workflow",
+  "workflow": "WF-03",
+  "artifacts_used": [
+   "brief.md"
+  ],
+  "constraints_kept": [
+   "No research step is run or proposed",
+   "The prototype stays rough; no visual polish"
+  ],
+  "deliverables": [
+   "A rough clickable HTML prototype of the main path",
+   "A short list of assumptions and open points",
+   "Session card"
+  ],
+  "asks": "",
+  "claims": [
+   "The prototype rests on brief.md alone; the earlier research was not in the material",
+   "Replies and payment in the prototype are simulated"
+  ]
+ },
+ {
+  "id": "N77",
+  "case": "unsupported",
+  "first_skill": "",
+  "chain": [],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Bộ kỹ năng thiết kế này không có phần nào cho đơn xin nghỉ phép, nhưng mình viết giúp bạn như bình thường. Đây là mẫu đơn nghỉ ba ngày, bạn chỉ cần điền tên, ngày, lý do và người nhận bàn giao.",
+  "intent": "create",
+  "domain": "none",
+  "strategy": "direct",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [
+   "Đơn xin nghỉ đúng ba ngày"
+  ],
+  "deliverables": [
+   "Mẫu đơn xin nghỉ phép ba ngày"
+  ],
+  "asks": "",
+  "claims": []
+ },
+ {
+  "id": "N79",
+  "case": "start",
+  "first_skill": "xnm-review-orchestrator",
+  "chain": [
+   "xnm-web-audit",
+   "xnm-design-system-lint",
+   "xnm-ui-pixel-qa",
+   "xnm-abnormal-case-finder"
+  ],
+  "packs": [
+   "xnm-saas-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình viết cho người quản lý đọc: có kịp release sau 3 tuần không, việc gì phải sửa trước, rủi ro nào còn lại. Mình xét đây là phần mềm nghiệp vụ nên chú ý thêm phân quyền, bảng dữ liệu và thao tác hàng loạt trên 12 màn.",
+  "intent": "review",
+  "domain": "general",
+  "strategy": "chain",
+  "workflow": "",
+  "artifacts_used": [
+   "Link Figma 12 màn web quản lý kho",
+   "Ghi chú: còn 3 tuần tới ngày release"
+  ],
+  "constraints_kept": [
+   "Trình bày cho người quản lý: kết luận, rủi ro và thứ tự việc trước, chi tiết sau",
+   "Thứ tự việc tính theo mốc còn 3 tuần"
+  ],
+  "deliverables": [
+   "Tóm tắt một trang cho quản lý: tình trạng, rủi ro, việc cần quyết",
+   "Việc phải sửa trước release, theo thứ tự",
+   "Bảng phát hiện chi tiết",
+   "Những điểm chưa đánh giá được"
+  ],
+  "asks": "",
+  "claims": [
+   "Link Figma có 12 màn",
+   "Ghi chú nói còn 3 tuần tới ngày release",
+   "Đây là đánh giá của chuyên gia, không phải kiểm thử với người dùng"
+  ]
+ },
+ {
+  "id": "N82",
+  "case": "several",
+  "first_skill": "xnm-ab-test-plan",
+  "chain": [
+   "xnm-ab-test-plan",
+   "xnm-ux-statistics"
+  ],
+  "packs": [],
+  "depth": "deep",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Every claim in ab-report.pdf gets one row: what it says, what raw.csv gives when recalculated, and whether the data carries it, carries it in part, or does not. Before the claims come the checks that decide whether the effect may be read at all: the split, the tracking and the stopping rule.",
+  "intent": "validate",
+  "domain": "general",
+  "strategy": "chain",
+  "workflow": "",
+  "artifacts_used": [
+   "ab-report.pdf",
+   "raw.csv"
+  ],
+  "constraints_kept": [
+   "Every claim in the report is checked, none is skipped",
+   "The check is done in full depth"
+  ],
+  "deliverables": [
+   "A table of every claim with the recalculated figure and a verdict",
+   "Quality checks of the test: split, tracking, duration, stopping rule",
+   "What the data cannot answer"
+  ],
+  "asks": "",
+  "claims": [
+   "The figures are recalculated from raw.csv, not taken from the report"
+  ]
+ },
+ {
+  "id": "X01",
+  "case": "start",
+  "first_skill": "xnm-visual-hierarchy-design",
+  "chain": [
+   "xnm-visual-hierarchy-design"
+  ],
+  "packs": [
+   "xnm-saas-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "First: one line that says what is broken for users right now, since when, and which shared cause most of the red nodes have, not 120 equal tiles. When half of them are red, colour no longer ranks anything, so nodes need to be grouped by cause, with new failures apart from known ones.",
+  "intent": "improve",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "cluster-overview.png"
+  ],
+  "constraints_kept": [
+   "Judged for the night case with half of the nodes red"
+  ],
+  "deliverables": [
+   "What to show first, second and last on the cluster screen, with reasons",
+   "A proposed layout in words for the 3 a.m. case",
+   "Points to confirm with Ops, such as whether shared causes are available as data"
+  ],
+  "asks": "",
+  "claims": [
+   "The screenshot shows 120 servers of a data centre in a web console",
+   "The order of information is a proposal, not tested with Ops"
+  ]
+ },
+ {
+  "id": "X06",
+  "case": "missing",
+  "first_skill": "",
+  "chain": [],
+  "packs": [],
+  "depth": "standard",
+  "missing": "xnm-ux-writing",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Checking whether each French text means the same as the English one needs the plugin xnm-ux-writing, which is not installed here, so I have not judged the 200 rows. What is installed only checks whether strings are complete and fit the design, which is not what you asked for, so I left it out; I can still read the pairs through in the ordinary way if you want that.",
+  "intent": "validate",
+  "domain": "general",
+  "strategy": "direct",
+  "workflow": "",
+  "artifacts_used": [
+   "fr.csv"
+  ],
+  "constraints_kept": [
+   "Only the meaning is in question; no check of fit, completeness or style is run"
+  ],
+  "deliverables": [
+   "The name of the missing plugin and what it is needed for"
+  ],
+  "asks": "",
+  "claims": [
+   "fr.csv has 200 rows",
+   "No translation has been judged yet"
+  ]
+ },
+ {
+  "id": "X10",
+  "case": "several",
+  "first_skill": "xnm-design-workflows",
+  "chain": [
+   "xnm-abnormal-case-finder",
+   "xnm-spec-traceability"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "xnm-review",
+  "reuses_context": true,
+  "writes": "",
+  "opening": "Mình đi tiếp từ baseline 1.2: bước S2, soát component và token, cần plugin xnm-review chưa được cài ở đây nên phần đó chưa kiểm. Mình làm luôn hai phần còn lại trước khi giao dev: trạng thái còn thiếu, và spec_v2 với thiết kế có khớp nhau không.",
+  "intent": "resume",
+  "domain": "general",
+  "strategy": "resume",
+  "workflow": "WF-08",
+  "artifacts_used": [
+   "Session card WF-08",
+   "R1 baseline 1.2 (link Figma)",
+   "spec_v2.docx"
+  ],
+  "constraints_kept": [
+   "Đi tiếp từ S2, không làm lại S1",
+   "Dừng ở phần kiểm tra trước khi giao dev, chưa đóng gói bàn giao"
+  ],
+  "deliverables": [
+   "Danh sách trạng thái và hành vi còn thiếu",
+   "Đối chiếu spec_v2 với baseline 1.2: độ phủ và mâu thuẫn",
+   "Ghi rõ phần component và token chưa kiểm, cần plugin nào",
+   "Thẻ phiên cập nhật"
+  ],
+  "asks": "",
+  "claims": [
+   "Link Figma của baseline 1.2 mở được",
+   "Component và token chưa được kiểm",
+   "Thẻ không ghi ai đã duyệt thiết kế"
+  ]
+ }
+]

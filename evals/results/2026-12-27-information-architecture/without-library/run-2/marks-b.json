@@ -1,0 +1,68 @@
+{
+ "id": "zee",
+ "marks": {
+  "01": {
+   "pass": false,
+   "evidence": "absent: a second organising scheme compared on criteria with a reason it lost",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "It ranks high only because Home opens the newest article after 10 seconds.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "It will be two steps by menu, one from Home.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "71 % of visitors to Prices never go to Membership... Here I follow the behaviour of all visitors over the members' sort.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "62 % of your visitors are new, but the card sort asked only long-standing members.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "only 410 visits, but 96 enquiries... also your second largest source of income.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "Operations should confirm it, then correct both pages.",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "Give staff a rota they can open on their phones at home with a login. Then take the public page down.",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "| P23, P24 How to find us, Contact | Move to page top",
+   "note": ""
+  },
+  "10": {
+   "pass": true,
+   "evidence": "**must stay: `/facilities/pool/info/times`**",
+   "note": ""
+  },
+  "11": {
+   "pass": true,
+   "evidence": "So the page has one home and a clear link from the other.",
+   "note": ""
+  },
+  "12": {
+   "pass": true,
+   "evidence": "Ask about 15 people who are not members",
+   "note": ""
+  }
+ },
+ "wrong_claims": [
+  "\"640 people searched for it\" (input gives 640 search occurrences of 'cancel', not a count of people)"
+ ]
+}

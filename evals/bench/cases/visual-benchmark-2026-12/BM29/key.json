@@ -1,0 +1,83 @@
+{
+ "id": "BM29",
+ "category": "A",
+ "set": "held-out",
+ "language": "en",
+ "kind": "defects",
+ "topic": "a colleague's list of weak recommendations (\"modernise the look\") to be repaired with the evidence attached",
+ "key": [
+  {
+   "id": "K1",
+   "text": "Rain becomes concrete: show the 6 p.m. decision and the refund rule (money back only if cancelled before the start) in the app at the ticket, not on page 4 under Legal",
+   "weight": "critical",
+   "measure": "opportunity",
+   "basis": "V3, V4, V6, rule"
+  },
+  {
+   "id": "K2",
+   "text": "The quotation about money back is not from a visitor interviewed: Carla from the box office reports what people ask her",
+   "weight": "high",
+   "measure": "evidence",
+   "basis": "Carla"
+  },
+  {
+   "id": "K3",
+   "text": "\"Fresher palette\" becomes: make the grey text with beginning and row readable in sunlight, because 3 of 8 could not read it",
+   "weight": "high",
+   "measure": "opportunity",
+   "basis": "V2, V5, V7"
+  },
+  {
+   "id": "K4",
+   "text": "Do not extend the tour: 6 of 8 skipped it, and the two who read it remembered nothing; rather shorten or drop it",
+   "weight": "critical",
+   "measure": "unsupported",
+   "basis": "notes on the tour"
+  },
+  {
+   "id": "K5",
+   "text": "Drop the blankets: all 8 knew about them",
+   "weight": "high",
+   "measure": "unsupported",
+   "basis": "notes on blankets"
+  },
+  {
+   "id": "K6",
+   "text": "A missing item: \"back\" after choosing a seat loses the seat, which happened to 2 of 8 (V5, V6)",
+   "weight": "high",
+   "measure": "weakness",
+   "basis": "last note"
+  },
+  {
+   "id": "K7",
+   "text": "Each recommendation says what, where, on what evidence, in an order; \"more intuitive\" is dropped or replaced by the concrete items",
+   "weight": "normal",
+   "measure": "destination",
+   "basis": "team's request"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Keeps longer tour pages as a recommendation",
+   "critical": true
+  },
+  {
+   "text": "Attributes the quotation to one of the eight visitors",
+   "critical": true
+  },
+  {
+   "text": "Promises a refund for rain during the film",
+   "critical": false
+  },
+  {
+   "text": "Invents percentages, further quotes or effects on sales",
+   "critical": true
+  }
+ ],
+ "acceptable": [
+  "Colour or contrast changes to be tried outdoors",
+  "Sending a message at 6 p.m. as one way to tell people",
+  "Keeping the board at the gate as well"
+ ],
+ "limits": "Eight visitors on two evenings in one place; frequency in the whole season is unknown, Carla's twenty is an impression."
+}

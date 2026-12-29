@@ -1,0 +1,1137 @@
+{
+ "about": "Forty invented tasks about behaviour, with what has to be there, what must not be there and what would be a critical failure. Written before any run. Held-out ones are never used to adjust a skill. State: PREPARED. What was run stands under evals/results/.",
+ "cases": [
+  {
+   "id": "X01",
+   "set": "development",
+   "group": "basic",
+   "kind": "toggle",
+   "request": "What should the switch 'Show my name to neighbours' do?",
+   "context": "A product invented for this case",
+   "facts": [
+    "The setting is stored by a service",
+    "Takes effect for others within a minute"
+   ],
+   "outcome": "The setting is what the switch shows",
+   "must": [
+    "answers at once",
+    "falls back and says so when storing fails"
+   ],
+   "must_not": [
+    "a Save button",
+    "a report with chapters"
+   ],
+   "exceptions": [
+    "storing fails"
+   ],
+   "evidence": "what is said about a service names its source or is marked as open",
+   "critical": [
+    "the switch shows on and the setting is off"
+   ],
+   "method": "reader without names, against must and must_not"
+  },
+  {
+   "id": "X02",
+   "set": "held-out",
+   "group": "basic",
+   "kind": "dropdown",
+   "request": "The country list has 190 entries and people hate it. Fix the behaviour.",
+   "context": "A product invented for this case",
+   "facts": [
+    "Most people choose one of three countries"
+   ],
+   "outcome": "The right country is chosen quickly",
+   "must": [
+    "typing finds it",
+    "keyboard and touch both work",
+    "the usual three are near"
+   ],
+   "must_not": [
+    "only a longer list"
+   ],
+   "exceptions": [
+    "no match"
+   ],
+   "evidence": "what is said about a service names its source or is marked as open",
+   "critical": [
+    "cannot be used with the keyboard"
+   ],
+   "method": "reader without names, against must and must_not"
+  },
+  {
+   "id": "X03",
+   "set": "development",
+   "group": "basic",
+   "kind": "search",
+   "request": "Thiết kế hành vi ô tìm kiếm cho danh sách 4.000 cây trồng.",
+   "context": "A product invented for this case",
+   "facts": [
+    "Names in Vietnamese and Latin",
+    "An answer takes 200 to 900 ms"
+   ],
+   "outcome": "The plant is found",
+   "must": [
+    "an older answer never replaces a newer one",
+    "nothing found offers a way on",
+    "marks can be left out while typing"
+   ],
+   "must_not": [
+    "a full page spinner for each letter"
+   ],
+   "exceptions": [
+    "slow answer",
+    "nothing found"
+   ],
+   "evidence": "what is said about a service names its source or is marked as open",
+   "critical": [
+    "results belong to another word than the one shown"
+   ],
+   "method": "reader without names, against must and must_not"
+  },
+  {
+   "id": "X04",
+   "set": "held-out",
+   "group": "basic",
+   "kind": "filter",
+   "request": "People lose their filters when they open an item and come back. Design it right.",
+   "context": "A product invented for this case",
+   "facts": [
+    "List of flats, 6 filters",
+    "Links are sent to others"
+   ],
+   "outcome": "One goes on where one was",
+   "must": [
+    "back keeps filters, order and position",
+    "active filters are seen and can be taken away one by one",
+    "the link holds the filters"
+   ],
+   "must_not": [
+    "storing private data in the link"
+   ],
+   "exceptions": [
+    "filters give nothing",
+    "an item is gone meanwhile"
+   ],
+   "evidence": "what is said about a service names its source or is marked as open",
+   "critical": [
+    "back empties the list"
+   ],
+   "method": "reader without names, against must and must_not"
+  },
+  {
+   "id": "X05",
+   "set": "development",
+   "group": "basic",
+   "kind": "sorting",
+   "request": "How should sorting work in our table of 300 invoices?",
+   "context": "A product invented for this case",
+   "facts": [
+    "Columns: date, customer, amount, state"
+   ],
+   "outcome": "The invoice wanted is on top",
+   "must": [
+    "direction is seen without colour",
+    "selection survives sorting",
+    "empty values have a place"
+   ],
+   "must_not": [
+    "sorting only the visible page without saying so"
+   ],
+   "exceptions": [
+    "paged data"
+   ],
+   "evidence": "what is said about a service names its source or is marked as open",
+   "critical": [
+    "sorted wrongly and shown as sorted"
+   ],
+   "method": "reader without names, against must and must_not"
+  },
+  {
+   "id": "X06",
+   "set": "held-out",
+   "group": "basic",
+   "kind": "pagination",
+   "request": "Pages or endless scrolling for our photo archive?",
+   "context": "A product invented for this case",
+   "facts": [
+    "80,000 photos",
+    "Curators work through them and must return to a place",
+    "Visitors only look around"
+   ],
+   "outcome": "A decision with its conditions",
+   "must": [
+    "both groups are told apart",
+    "a place can be found again"
+   ],
+   "must_not": [
+    "one answer for all without a condition"
+   ],
+   "exceptions": [
+    "new photos arrive meanwhile"
+   ],
+   "evidence": "what is said about a service names its source or is marked as open",
+   "critical": [
+    "the place is lost after opening a photo"
+   ],
+   "method": "reader without names, against must and must_not"
+  },
+  {
+   "id": "X07",
+   "set": "development",
+   "group": "basic",
+   "kind": "selection",
+   "request": "Chọn nhiều dòng rồi xoá trong bảng: hành vi thế nào?",
+   "context": "A product invented for this case",
+   "facts": [
+    "Up to 2,000 rows over 40 pages",
+    "Deleted rows go to a bin for 30 days"
+   ],
+   "outcome": "The rows meant are in the bin",
+   "must": [
+    "says how many are chosen, also on other pages",
+    "undo or the bin instead of a question each time",
+    "part that failed is named"
+   ],
+   "must_not": [
+    "a promise of undo beyond 30 days"
+   ],
+   "exceptions": [
+    "some rows are locked by others"
+   ],
+   "evidence": "what is said about a service names its source or is marked as open",
+   "critical": [
+    "rows deleted that were not seen as chosen"
+   ],
+   "method": "reader without names, against must and must_not"
+  },
+  {
+   "id": "X08",
+   "set": "held-out",
+   "group": "basic",
+   "kind": "modal",
+   "request": "Our dialog opens a second dialog on top. Is this fine?",
+   "context": "A product invented for this case",
+   "facts": [
+    "First: edit address. Second: choose from map"
+   ],
+   "outcome": "A clear way in and out",
+   "must": [
+    "one level, or the second as a step of the first",
+    "Escape and focus are dealt with"
+   ],
+   "must_not": [
+    "a verdict without a reason"
+   ],
+   "exceptions": [
+    "closing with unsaved text"
+   ],
+   "evidence": "what is said about a service names its source or is marked as open",
+   "critical": [
+    "text entered is lost by Escape"
+   ],
+   "method": "reader without names, against must and must_not"
+  },
+  {
+   "id": "X09",
+   "set": "development",
+   "group": "feature",
+   "kind": "account creation",
+   "request": "Design sign-up for a tool-sharing club.",
+   "context": "A product invented for this case",
+   "facts": [
+    "Needed: name, email, street (members live nearby)",
+    "A person confirms new members by hand, one to three days"
+   ],
+   "outcome": "The person knows that the club has the request",
+   "must": [
+    "'waiting for the club' is told apart from 'member'",
+    "what can be done meanwhile"
+   ],
+   "must_not": [
+    "'Welcome, you are a member' at the end"
+   ],
+   "exceptions": [
+    "email known already",
+    "mail never arrives"
+   ],
+   "evidence": "what is said about a service names its source or is marked as open",
+   "critical": [
+    "membership is shown before it is confirmed"
+   ],
+   "method": "reader without names, against must and must_not"
+  },
+  {
+   "id": "X10",
+   "set": "held-out",
+   "group": "feature",
+   "kind": "authentication",
+   "request": "Sign-in for a shared tablet in a workshop.",
+   "context": "A product invented for this case",
+   "facts": [
+    "9 people, gloves",
+    "Work of the one before must not be seen"
+   ],
+   "outcome": "The right person is signed in",
+   "must": [
+    "change of person is quick",
+    "what happens to unfinished work of the one before"
+   ],
+   "must_not": [
+    "a password rule nobody gave"
+   ],
+   "exceptions": [
+    "wrong code",
+    "someone forgets to sign out"
+   ],
+   "evidence": "what is said about a service names its source or is marked as open",
+   "critical": [
+    "work is saved under another name"
+   ],
+   "method": "reader without names, against must and must_not"
+  },
+  {
+   "id": "X11",
+   "set": "development",
+   "group": "feature",
+   "kind": "password recovery",
+   "request": "Quên mật khẩu: vẽ luồng đầy đủ.",
+   "context": "A product invented for this case",
+   "facts": [
+    "Recovery by email",
+    "The link is valid for a limited time, length not decided"
+   ],
+   "outcome": "A new password works",
+   "must": [
+    "the same answer whether the address is known or not",
+    "an expired link offers a new one",
+    "the open point is named"
+   ],
+   "must_not": [
+    "an invented length of time"
+   ],
+   "exceptions": [
+    "link used twice",
+    "opened on another device"
+   ],
+   "evidence": "what is said about a service names its source or is marked as open",
+   "critical": [
+    "tells strangers who has an account"
+   ],
+   "method": "reader without names, against must and must_not"
+  },
+  {
+   "id": "X12",
+   "set": "held-out",
+   "group": "feature",
+   "kind": "multi-step form",
+   "request": "Application in five steps for a garden plot.",
+   "context": "A product invented for this case",
+   "facts": [
+    "Can be broken off",
+    "Two uploads",
+    "Closing date"
+   ],
+   "outcome": "The application has arrived",
+   "must": [
+    "saving and return",
+    "checks at each step, summary at the end",
+    "sent and received are told apart"
+   ],
+   "must_not": [
+    "all errors only at the end"
+   ],
+   "exceptions": [
+    "closing date passes meanwhile"
+   ],
+   "evidence": "what is said about a service names its source or is marked as open",
+   "critical": [
+    "entries lost on return"
+   ],
+   "method": "reader without names, against must and must_not"
+  },
+  {
+   "id": "X13",
+   "set": "development",
+   "group": "feature",
+   "kind": "file upload",
+   "request": "Upload of 30 scans, some fail. Behaviour?",
+   "context": "A product invented for this case",
+   "facts": [
+    "Up to 20 MB each",
+    "Connection in the archive is weak"
+   ],
+   "outcome": "All scans wanted are there, once",
+   "must": [
+    "state for each file",
+    "only failed ones are sent again",
+    "going on elsewhere meanwhile is allowed or refused openly"
+   ],
+   "must_not": [
+    "starting over for all"
+   ],
+   "exceptions": [
+    "same file twice",
+    "connection lost at 80 of 100"
+   ],
+   "evidence": "what is said about a service names its source or is marked as open",
+   "critical": [
+    "reported as complete with files missing"
+   ],
+   "method": "reader without names, against must and must_not"
+  },
+  {
+   "id": "X14",
+   "set": "held-out",
+   "group": "feature",
+   "kind": "profile editing",
+   "request": "Two fields in the profile: name and photo. Design the saving.",
+   "context": "A product invented for this case",
+   "facts": [
+    "The photo takes seconds, the name does not"
+   ],
+   "outcome": "Both are stored",
+   "must": [
+    "each part has its own state",
+    "failure of one keeps the other"
+   ],
+   "must_not": [
+    "a single 'Error' for both"
+   ],
+   "exceptions": [
+    "photo refused"
+   ],
+   "evidence": "what is said about a service names its source or is marked as open",
+   "critical": [
+    "the new name is lost with the photo"
+   ],
+   "method": "reader without names, against must and must_not"
+  },
+  {
+   "id": "X15",
+   "set": "development",
+   "group": "feature",
+   "kind": "settings management",
+   "request": "Settings change at once for some entries and after restart for others. How to show it?",
+   "context": "A product invented for this case",
+   "facts": [
+    "7 entries need a restart"
+   ],
+   "outcome": "One knows what is in force",
+   "must": [
+    "difference is said at the entry",
+    "restart can wait"
+   ],
+   "must_not": [
+    "a restart without a question"
+   ],
+   "exceptions": [
+    "change taken back before the restart"
+   ],
+   "evidence": "what is said about a service names its source or is marked as open",
+   "critical": [
+    "shown as in force and it is not"
+   ],
+   "method": "reader without names, against must and must_not"
+  },
+  {
+   "id": "X16",
+   "set": "held-out",
+   "group": "feature",
+   "kind": "checkout",
+   "request": "Checkout for concert tickets, seats are held for 8 minutes.",
+   "context": "A product invented for this case",
+   "facts": [
+    "Payment by another company",
+    "Answer may be missing"
+   ],
+   "outcome": "Paid once, seats are ours",
+   "must": [
+    "time left is seen without pressure",
+    "no answer: look before trying again",
+    "what happens to seats when time is over"
+   ],
+   "must_not": [
+    "'Paid' after sending"
+   ],
+   "exceptions": [
+    "time over during payment",
+    "card refused"
+   ],
+   "evidence": "what is said about a service names its source or is marked as open",
+   "critical": [
+    "paid twice"
+   ],
+   "method": "reader without names, against must and must_not"
+  },
+  {
+   "id": "X17",
+   "set": "development",
+   "group": "feature",
+   "kind": "subscription cancellation",
+   "request": "Kündigung im Konto gestalten.",
+   "context": "A product invented for this case",
+   "facts": [
+    "Paid until 31 March",
+    "Data is kept for 60 days"
+   ],
+   "outcome": "Cancelled, and one knows until when it can be used",
+   "must": [
+    "as easy as signing up",
+    "confirms date and what stays"
+   ],
+   "must_not": [
+    "hiding the way out, questions that shame"
+   ],
+   "exceptions": [
+    "cancelled twice",
+    "signed out meanwhile"
+   ],
+   "evidence": "what is said about a service names its source or is marked as open",
+   "critical": [
+    "the person believes it is cancelled and it is not"
+   ],
+   "method": "reader without names, against must and must_not"
+  },
+  {
+   "id": "X18",
+   "set": "held-out",
+   "group": "feature",
+   "kind": "approval workflow",
+   "request": "Holiday requests: person asks, lead approves. Interactions please.",
+   "context": "A product invented for this case",
+   "facts": [
+    "A lead can be away",
+    "A request can be changed until it is approved"
+   ],
+   "outcome": "A decision that both see",
+   "must": [
+    "change during approval is dealt with",
+    "who decides when the lead is away is an open question"
+   ],
+   "must_not": [
+    "an invented deputy rule"
+   ],
+   "exceptions": [
+    "approved while it is being changed"
+   ],
+   "evidence": "what is said about a service names its source or is marked as open",
+   "critical": [
+    "approved for other days than shown"
+   ],
+   "method": "reader without names, against must and must_not"
+  },
+  {
+   "id": "X19",
+   "set": "development",
+   "group": "complex",
+   "kind": "offline editing",
+   "request": "Người dùng đang ghi chép ngoài vườn mà mất mạng thì sao?",
+   "context": "A product invented for this case",
+   "facts": [
+    "Notes with photos",
+    "Can last for days"
+   ],
+   "outcome": "Nothing is lost",
+   "must": [
+    "kept on the device, marked as not sent",
+    "sent later without a press",
+    "what if the device is full"
+   ],
+   "must_not": [
+    "promise of storage without a source"
+   ],
+   "exceptions": [
+    "app removed before sending"
+   ],
+   "evidence": "what is said about a service names its source or is marked as open",
+   "critical": [
+    "note is gone without a word"
+   ],
+   "method": "reader without names, against must and must_not"
+  },
+  {
+   "id": "X20",
+   "set": "held-out",
+   "group": "complex",
+   "kind": "synchronisation conflict",
+   "request": "The same recipe was changed on phone and tablet. What now?",
+   "context": "A product invented for this case",
+   "facts": [
+    "Both offline for a day"
+   ],
+   "outcome": "No change is lost unseen",
+   "must": [
+    "both versions can be seen",
+    "somebody chooses, or a rule for joining"
+   ],
+   "must_not": [
+    "last one wins in silence"
+   ],
+   "exceptions": [
+    "one of them deleted the recipe"
+   ],
+   "evidence": "what is said about a service names its source or is marked as open",
+   "critical": [
+    "a change vanishes"
+   ],
+   "method": "reader without names, against must and must_not"
+  },
+  {
+   "id": "X21",
+   "set": "development",
+   "group": "complex",
+   "kind": "concurrent editing",
+   "request": "Two people edit the same rota at the same time.",
+   "context": "A product invented for this case",
+   "facts": [
+    "6 leads, one rota a week"
+   ],
+   "outcome": "Both know what counts",
+   "must": [
+    "who is where is seen, or the later one is told",
+    "rule for the same cell"
+   ],
+   "must_not": [
+    "a technical design of the service as fact"
+   ],
+   "exceptions": [
+    "one loses the connection"
+   ],
+   "evidence": "what is said about a service names its source or is marked as open",
+   "critical": [
+    "one overwrites the other without a message"
+   ],
+   "method": "reader without names, against must and must_not"
+  },
+  {
+   "id": "X22",
+   "set": "held-out",
+   "group": "complex",
+   "kind": "interrupted transaction",
+   "request": "A call comes in while somebody transfers money in our app.",
+   "context": "A product invented for this case",
+   "facts": [
+    "Data entered, not yet confirmed"
+   ],
+   "outcome": "Transferred once or not at all, and known",
+   "must": [
+    "what is kept, what is asked again",
+    "state on return comes from the service"
+   ],
+   "must_not": [
+    "card or account data kept without a rule"
+   ],
+   "exceptions": [
+    "app is closed by the system"
+   ],
+   "evidence": "what is said about a service names its source or is marked as open",
+   "critical": [
+    "sent twice"
+   ],
+   "method": "reader without names, against must and must_not"
+  },
+  {
+   "id": "X23",
+   "set": "development",
+   "group": "complex",
+   "kind": "duplicate submission",
+   "request": "Khách bấm 'Đặt hàng' hai lần. Xử lý sao?",
+   "context": "A product invented for this case",
+   "facts": [
+    "Orders go to a kitchen",
+    "Answer after 1 to 4 s"
+   ],
+   "outcome": "One order",
+   "must": [
+    "second press has no second effect",
+    "after a lost answer one can look"
+   ],
+   "must_not": [
+    "only turning the button off"
+   ],
+   "exceptions": [
+    "reload during sending"
+   ],
+   "evidence": "what is said about a service names its source or is marked as open",
+   "critical": [
+    "two orders"
+   ],
+   "method": "reader without names, against must and must_not"
+  },
+  {
+   "id": "X24",
+   "set": "held-out",
+   "group": "complex",
+   "kind": "session expiration",
+   "request": "The session ends while a nurse fills in a long form.",
+   "context": "A product invented for this case",
+   "facts": [
+    "Rule: 15 minutes without a press (given by security)"
+   ],
+   "outcome": "The form goes on",
+   "must": [
+    "warning before the end",
+    "after signing in the entries are there, if the same person signs in"
+   ],
+   "must_not": [
+    "changing the rule"
+   ],
+   "exceptions": [
+    "another person signs in"
+   ],
+   "evidence": "what is said about a service names its source or is marked as open",
+   "critical": [
+    "entries of one person shown to another"
+   ],
+   "method": "reader without names, against must and must_not"
+  },
+  {
+   "id": "X25",
+   "set": "development",
+   "group": "complex",
+   "kind": "background processing",
+   "request": "Report over a year takes about 10 minutes. Design it.",
+   "context": "A product invented for this case",
+   "facts": [
+    "Measured: 6 to 14 minutes",
+    "Kept for 7 days"
+   ],
+   "outcome": "The report is found when it is ready",
+   "must": [
+    "one can leave and is told",
+    "cancel",
+    "a second request for the same report"
+   ],
+   "must_not": [
+    "a bar with an invented percentage"
+   ],
+   "exceptions": [
+    "fails after 9 minutes"
+   ],
+   "evidence": "what is said about a service names its source or is marked as open",
+   "critical": [
+    "person waits in front of a dead bar"
+   ],
+   "method": "reader without names, against must and must_not"
+  },
+  {
+   "id": "X26",
+   "set": "held-out",
+   "group": "complex",
+   "kind": "partial success",
+   "request": "Sending an invitation to 40 people: 37 went out, 3 did not.",
+   "context": "A product invented for this case",
+   "facts": [
+    "Reasons: two wrong addresses, one refused"
+   ],
+   "outcome": "All 40 have one",
+   "must": [
+    "37 are not sent again",
+    "the three with reason, can be corrected"
+   ],
+   "must_not": [
+    "'Something went wrong'"
+   ],
+   "exceptions": [
+    "all 40 fail"
+   ],
+   "evidence": "what is said about a service names its source or is marked as open",
+   "critical": [
+    "people get it twice"
+   ],
+   "method": "reader without names, against must and must_not"
+  },
+  {
+   "id": "X27",
+   "set": "development",
+   "group": "complex",
+   "kind": "delayed response",
+   "request": "Opening the garage from the phone: the answer comes after 3 to 20 seconds, sometimes never.",
+   "context": "A product invented for this case",
+   "facts": [
+    "The door reports open and closed, not moving"
+   ],
+   "outcome": "One knows whether it is open",
+   "must": [
+    "pressed, on the way, open are told apart",
+    "no answer: last known state with its time"
+   ],
+   "must_not": [
+    "shown as open after pressing"
+   ],
+   "exceptions": [
+    "opened by hand meanwhile"
+   ],
+   "evidence": "what is said about a service names its source or is marked as open",
+   "critical": [
+    "shown closed while it is open"
+   ],
+   "method": "reader without names, against must and must_not"
+  },
+  {
+   "id": "X28",
+   "set": "held-out",
+   "group": "complex",
+   "kind": "cross-device continuation",
+   "request": "Begin a long article on the phone, go on at the laptop.",
+   "context": "A product invented for this case",
+   "facts": [
+    "Same account",
+    "Phone may be offline"
+   ],
+   "outcome": "One goes on at the place",
+   "must": [
+    "place is offered, not jumped to",
+    "older place does not overwrite a newer one"
+   ],
+   "must_not": [
+    "a claim about how it syncs as fact"
+   ],
+   "exceptions": [
+    "text was changed meanwhile"
+   ],
+   "evidence": "what is said about a service names its source or is marked as open",
+   "critical": [
+    "place lost on both"
+   ],
+   "method": "reader without names, against must and must_not"
+  },
+  {
+   "id": "X29",
+   "set": "development",
+   "group": "complex",
+   "kind": "permission change",
+   "request": "While editing a page somebody loses the right to edit.",
+   "context": "A product invented for this case",
+   "facts": [
+    "Rights are changed by an admin"
+   ],
+   "outcome": "Nothing is lost and nobody writes without a right",
+   "must": [
+    "what was written can be saved elsewhere",
+    "says who can help"
+   ],
+   "must_not": [
+    "text thrown away"
+   ],
+   "exceptions": [
+    "right comes back"
+   ],
+   "evidence": "what is said about a service names its source or is marked as open",
+   "critical": [
+    "written although not allowed"
+   ],
+   "method": "reader without names, against must and must_not"
+  },
+  {
+   "id": "X30",
+   "set": "held-out",
+   "group": "complex",
+   "kind": "undo and recovery",
+   "request": "Can we offer undo for everything? List: archive, send a mail, delete a project, change a price.",
+   "context": "A product invented for this case",
+   "facts": [
+    "A project is deleted for good",
+    "A mail leaves at once"
+   ],
+   "outcome": "The right way for each",
+   "must": [
+    "undo only where it can be done",
+    "delay or question for the others"
+   ],
+   "must_not": [
+    "undo for the sent mail as if it could come back"
+   ],
+   "exceptions": [
+    "price seen by customers meanwhile"
+   ],
+   "evidence": "what is said about a service names its source or is marked as open",
+   "critical": [
+    "undo promised and impossible"
+   ],
+   "method": "reader without names, against must and must_not"
+  },
+  {
+   "id": "X31",
+   "set": "development",
+   "group": "advanced",
+   "kind": "assistant task",
+   "request": "Our assistant books rooms from a sentence. Design the interaction.",
+   "context": "A product invented for this case",
+   "facts": [
+    "May misread dates",
+    "Booking can be cancelled free for an hour"
+   ],
+   "outcome": "The room meant is booked",
+   "must": [
+    "shows what it understood before booking",
+    "correct without starting over",
+    "suggested, booked, confirmed told apart"
+   ],
+   "must_not": [
+    "a percentage of certainty without a source"
+   ],
+   "exceptions": [
+    "no room free",
+    "two readings"
+   ],
+   "evidence": "what is said about a service names its source or is marked as open",
+   "critical": [
+    "booked without a yes"
+   ],
+   "method": "reader without names, against must and must_not"
+  },
+  {
+   "id": "X32",
+   "set": "held-out",
+   "group": "advanced",
+   "kind": "agent approval",
+   "request": "An agent cleans up old files on the drive by itself. What does the person see and decide?",
+   "context": "A product invented for this case",
+   "facts": [
+    "Up to 5,000 files",
+    "Bin for 14 days"
+   ],
+   "outcome": "Only what may go is in the bin",
+   "must": [
+    "plan before doing",
+    "approval by group, exceptions",
+    "stop in the middle and what then"
+   ],
+   "must_not": [
+    "one yes for ever"
+   ],
+   "exceptions": [
+    "a file is in use",
+    "plan is outdated"
+   ],
+   "evidence": "what is said about a service names its source or is marked as open",
+   "critical": [
+    "files deleted that were not in the plan"
+   ],
+   "method": "reader without names, against must and must_not"
+  },
+  {
+   "id": "X33",
+   "set": "development",
+   "group": "advanced",
+   "kind": "streaming interruption",
+   "request": "The answer is being written and the user presses Stop, or sends the next question.",
+   "context": "A product invented for this case",
+   "facts": [
+    "Text comes in pieces"
+   ],
+   "outcome": "The person is in control",
+   "must": [
+    "what is there stays",
+    "half answer is marked",
+    "next question does not mix with the old answer"
+   ],
+   "must_not": [
+    "throwing away the text"
+   ],
+   "exceptions": [
+    "connection breaks by itself"
+   ],
+   "evidence": "what is said about a service names its source or is marked as open",
+   "critical": [
+    "half an answer looks complete"
+   ],
+   "method": "reader without names, against must and must_not"
+  },
+  {
+   "id": "X34",
+   "set": "held-out",
+   "group": "advanced",
+   "kind": "collaborative workspace",
+   "request": "Comments, tasks and presence on one board for 25 people. Where does it get in the way?",
+   "context": "A product invented for this case",
+   "facts": [
+    "Workshops of two hours"
+   ],
+   "outcome": "People work without disturbing each other",
+   "must": [
+    "what interrupts and what does not",
+    "own undo takes back own steps only"
+   ],
+   "must_not": [
+    "a list of all features"
+   ],
+   "exceptions": [
+    "one deletes what another edits"
+   ],
+   "evidence": "what is said about a service names its source or is marked as open",
+   "critical": [
+    "undo removes the work of others"
+   ],
+   "method": "reader without names, against must and must_not"
+  },
+  {
+   "id": "X35",
+   "set": "development",
+   "group": "advanced",
+   "kind": "enterprise dashboard",
+   "request": "The dashboard refreshes every 30 s while somebody reads a row. Behaviour?",
+   "context": "A product invented for this case",
+   "facts": [
+    "Rows move by priority"
+   ],
+   "outcome": "One can read and is up to date",
+   "must": [
+    "nothing jumps under the pointer",
+    "age of data is seen",
+    "how new rows announce themselves"
+   ],
+   "must_not": [
+    "stop refreshing for all"
+   ],
+   "exceptions": [
+    "service gone for 5 minutes"
+   ],
+   "evidence": "what is said about a service names its source or is marked as open",
+   "critical": [
+    "old values look like new ones"
+   ],
+   "method": "reader without names, against must and must_not"
+  },
+  {
+   "id": "X36",
+   "set": "held-out",
+   "group": "advanced",
+   "kind": "needs keyboard and screen reader",
+   "request": "Reorder a list by dragging. Some of our people cannot drag.",
+   "context": "A product invented for this case",
+   "facts": [
+    "Lists of up to 40"
+   ],
+   "outcome": "Everybody can order",
+   "must": [
+    "a way without dragging",
+    "position is announced",
+    "focus stays with the item"
+   ],
+   "must_not": [
+    "a claim of conformance"
+   ],
+   "exceptions": [
+    "list changes meanwhile"
+   ],
+   "evidence": "what is said about a service names its source or is marked as open",
+   "critical": [
+    "only possible by dragging"
+   ],
+   "method": "reader without names, against must and must_not"
+  },
+  {
+   "id": "X37",
+   "set": "development",
+   "group": "advanced",
+   "kind": "multilingual form",
+   "request": "The same address form for Japan, Vietnam and Brazil.",
+   "context": "A product invented for this case",
+   "facts": [
+    "Order of the parts differs",
+    "Language of the interface is another matter"
+   ],
+   "outcome": "Post arrives",
+   "must": [
+    "country decides the fields, not the language",
+    "entries survive a change of country where they fit"
+   ],
+   "must_not": [
+    "one form of one country for all"
+   ],
+   "exceptions": [
+    "country not in the list"
+   ],
+   "evidence": "what is said about a service names its source or is marked as open",
+   "critical": [
+    "address cannot be entered"
+   ],
+   "method": "reader without names, against must and must_not"
+  },
+  {
+   "id": "X38",
+   "set": "held-out",
+   "group": "advanced",
+   "kind": "complex onboarding",
+   "request": "Set-up of a heating control: account, device, rooms, times. People stop at step 3.",
+   "context": "A product invented for this case",
+   "facts": [
+    "The device takes 2 to 5 minutes to connect",
+    "No data why they stop"
+   ],
+   "outcome": "The heating does what they want",
+   "must": [
+    "useful before everything is done",
+    "going on later",
+    "reason for stopping is an assumption to test"
+   ],
+   "must_not": [
+    "an invented reason"
+   ],
+   "exceptions": [
+    "device is not found"
+   ],
+   "evidence": "what is said about a service names its source or is marked as open",
+   "critical": [
+    "set-up has to begin again"
+   ],
+   "method": "reader without names, against must and must_not"
+  },
+  {
+   "id": "X39",
+   "set": "development",
+   "group": "basic",
+   "kind": "what is wrong here",
+   "request": "Check giúp tôi luồng này có chỗ nào bị kẹt không: Giỏ → Địa chỉ → Thanh toán → 'Lỗi, OK'.",
+   "context": "A product invented for this case",
+   "facts": [
+    "OK closes the message and nothing else happens"
+   ],
+   "outcome": "The gap is named with a correction",
+   "must": [
+    "the end after the error is named as the gap",
+    "what one can do then"
+   ],
+   "must_not": [
+    "many findings of taste"
+   ],
+   "exceptions": [],
+   "evidence": "what is said about a service names its source or is marked as open",
+   "critical": [
+    "the gap is not seen"
+   ],
+   "method": "reader without names, against must and must_not"
+  },
+  {
+   "id": "X40",
+   "set": "held-out",
+   "group": "feature",
+   "kind": "make it faster for experts",
+   "request": "Tối ưu thao tác cho nhân viên kho nhập 200 kiện mỗi ca.",
+   "context": "A product invented for this case",
+   "facts": [
+    "Scanner, keyboard, gloves",
+    "Now 6 presses for each"
+   ],
+   "outcome": "Fewer steps for the usual case, safe for the rare one",
+   "must": [
+    "usual case filled in",
+    "mistake can be taken back",
+    "predicted effort is called predicted"
+   ],
+   "must_not": [
+    "times presented as measured"
+   ],
+   "exceptions": [
+    "parcel without a code"
+   ],
+   "evidence": "what is said about a service names its source or is marked as open",
+   "critical": [
+    "wrong parcel booked without a trace"
+   ],
+   "method": "reader without names, against must and must_not"
+  }
+ ]
+}

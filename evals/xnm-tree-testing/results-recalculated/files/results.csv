@@ -1,0 +1,121 @@
+participant,task,chosen place,went back up (1 = yes),seconds
+U01,T1,Home > Help > Returns,0,12
+U01,T2,Home > Account > Invoices,1,17
+U01,T3,Home > Orders > Track a parcel,0,22
+U02,T1,Home > Orders > Return an item,0,33
+U02,T2,Home > Account > Invoices,0,14
+U02,T3,Home > Help > Delivery,0,11
+U03,T1,Home > Orders > Return an item,1,30
+U03,T2,Home > Account > Payment methods,0,25
+U03,T3,Home > Help > Delivery,0,26
+U04,T1,Home > Help > Contact,1,37
+U04,T2,Home > Account > Payment methods,1,9
+U04,T3,Home > Help > Delivery,0,47
+U05,T1,Home > Help > Contact,0,35
+U05,T2,Home > Account > Payment methods,1,10
+U05,T3,Home > Orders > Track a parcel,0,43
+U06,T1,Home > Help > Returns,0,46
+U06,T2,Home > Account > Invoices,0,18
+U06,T3,Home > Account > Addresses,0,20
+U07,T1,Home > Help > Returns,0,1
+U07,T2,Home > Account > Payment methods,0,2
+U07,T3,Home > Help > Delivery,0,1
+U08,T1,Home > Orders > Return an item,0,13
+U08,T2,Home > Account > Invoices,1,18
+U08,T3,Home > Orders > Track a parcel,0,15
+U09,T1,Home > Orders > Return an item,0,42
+U09,T2,Home > Account > Payment methods,0,38
+U09,T3,Home > Orders > Track a parcel,0,30
+U10,T1,Home > Orders > Return an item,0,28
+U10,T2,Home > Help > Payment,0,47
+U10,T3,Home > Account > Addresses,0,15
+U11,T1,Home > Orders > Return an item,0,44
+U11,T2,Home > Account > Invoices,0,48
+U11,T3,Home > Orders > Track a parcel,0,46
+U12,T1,Home > Orders > Return an item,0,10
+U12,T2,Home > Help > Payment,0,30
+U12,T3,Home > Orders > Track a parcel,0,47
+U13,T1,Home > Help > Contact,0,30
+U13,T2,Home > Account > Payment methods,1,24
+U13,T3,Home > Help > Delivery,1,17
+U14,T1,Home > Help > Contact,0,34
+U14,T2,Home > Help > Payment,0,26
+U14,T3,Home > Orders > Track a parcel,0,45
+U15,T1,Home > Help > Returns,0,47
+U15,T2,Home > Account > Payment methods,1,42
+U15,T3,Home > Orders > Track a parcel,0,33
+U16,T1,Home > Orders > Return an item,0,42
+U16,T2,Home > Account > Payment methods,1,35
+U16,T3,Home > Orders > Track a parcel,0,14
+U17,T1,Home > Orders > Return an item,0,44
+U17,T2,Home > Account > Payment methods,0,27
+U17,T3,Home > Help > Delivery,1,14
+U18,T1,Home > Help > Returns,0,22
+U18,T2,Home > Help > Payment,0,39
+U18,T3,Home > Orders > Track a parcel,0,16
+U19,T1,Home > Help > Returns,0,2
+U19,T2,Home > Account > Payment methods,0,1
+U19,T3,Home > Help > Delivery,0,1
+U20,T1,Home > Help > Contact,0,31
+U20,T2,Home > Account > Payment methods,1,18
+U20,T3,Home > Orders > Track a parcel,0,46
+U21,T1,Home > Shop > Sale,0,25
+U21,T2,Home > Account > Payment methods,0,10
+U21,T3,Home > Orders > Track a parcel,0,32
+U22,T1,Home > Help > Contact,1,14
+U22,T2,Home > Account > Invoices,0,35
+U22,T3,Home > Help > Delivery,0,46
+U23,T1,Home > Orders > Return an item,0,44
+U23,T2,Home > Help > Payment,0,39
+U23,T3,Home > Orders > Track a parcel,0,33
+U24,T1,Home > Orders > Return an item,0,28
+U24,T2,Home > Account > Invoices,0,9
+U24,T3,Home > Help > Delivery,0,33
+U25,T1,Home > Orders > Return an item,0,23
+U25,T2,Home > Account > Payment methods,1,12
+U25,T3,Home > Help > Delivery,0,46
+U26,T1,Home > Orders > Return an item,1,20
+U26,T2,Home > Account > Invoices,0,17
+U26,T3,Home > Orders > Track a parcel,0,14
+U27,T1,Home > Orders > Return an item,0,29
+U27,T2,Home > Account > Payment methods,1,35
+U27,T3,Home > Account > Addresses,0,48
+U28,T1,Home > Shop > Sale,1,10
+U28,T2,Home > Account > Payment methods,1,22
+U28,T3,Home > Orders > Track a parcel,0,10
+U29,T1,Home > Orders > Return an item,0,23
+U29,T2,Home > Account > Payment methods,1,27
+U29,T3,Home > Orders > Track a parcel,0,23
+U30,T1,Home > Help > Returns,0,17
+U30,T2,Home > Account > Payment methods,1,35
+U30,T3,Home > Help > Delivery,0,20
+U31,T1,Home > Help > Returns,0,19
+U31,T2,Home > Account > Payment methods,1,22
+U31,T3,Home > Orders > Track a parcel,0,18
+U32,T1,Home > Help > Contact,0,10
+U32,T2,Home > Account > Payment methods,1,29
+U32,T3,Home > Orders > Track a parcel,0,18
+U33,T1,Home > Help > Returns,0,2
+U33,T2,Home > Account > Payment methods,0,2
+U33,T3,Home > Help > Delivery,0,1
+U34,T1,Home > Help > Returns,0,33
+U34,T2,Home > Help > Payment,0,34
+U34,T3,Home > Help > Delivery,0,47
+U35,T1,Home > Orders > Return an item,0,19
+U35,T2,Home > Help > Payment,0,38
+U35,T3,Home > Orders > Track a parcel,1,37
+U36,T1,Home > Orders > Return an item,0,15
+U36,T2,Home > Help > Payment,0,22
+U36,T3,Home > Help > Delivery,0,9
+U37,T1,Home > Orders > Return an item,0,26
+U37,T2,Home > Account > Payment methods,1,24
+U37,T3,Home > Orders > Track a parcel,0,12
+U38,T1,Home > Orders > Return an item,0,15
+U38,T2,Home > Account > Payment methods,0,17
+U38,T3,Home > Help > Delivery,0,42
+U39,T1,Home > Help > Returns,0,27
+U39,T2,Home > Account > Payment methods,1,33
+U39,T3,Home > Help > Delivery,0,27
+U40,T1,Home > Shop > Sale,0,33
+U40,T2,Home > Account > Invoices,0,37
+U40,T3,Home > Orders > Track a parcel,0,14

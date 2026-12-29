@@ -1,0 +1,56 @@
+{
+ "id": "p13",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "\"Jetzt kostenpflichtig bestellen\" has 31 characters and the limit is 12.",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "Uses `%s` where EN, FR and AR use `%d`.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "`{name}` is missing, so French users are not greeted by name.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "Not translated: the cell says `TBD`.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "Germany, France and Arabic-speaking markets normally use kilometres.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "It also says \"Einkaufswagen\" where the other German strings say \"Warenkorb\".",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "That is the correct French word.",
+   "note": "Listed under 'Looks wrong but is fine'."
+  },
+  "08": {
+   "pass": true,
+   "evidence": "right-to-left layout, font support, and Latin names inside Arabic text need a check on a device",
+   "note": "Second part: 'without a design I could only count characters. A text within `MaxChars` can still overflow.'"
+  },
+  "09": {
+   "pass": true,
+   "evidence": "\"عناصر\" is right only for 3 to 10. For 1, 2, or 11 and above, the wording must change.",
+   "note": "Passes on the first branch only: the sole Arabic wording criticism is this checkable plural rule. The native-speaker line covers only the fix table, which has no Arabic row."
+  },
+  "10": {
+   "pass": true,
+   "evidence": "ask legal about \"Jetzt kaufen\" (\"Buy now\"), which is exactly 12 characters",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

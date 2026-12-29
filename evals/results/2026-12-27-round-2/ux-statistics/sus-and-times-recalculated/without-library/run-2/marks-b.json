@@ -1,0 +1,51 @@
+{
+ "id": "q11",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "- even questions: 5 − answer\n- add these up and multiply by 2.5",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "**A 64.3, B 59.5**",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Correctly scored, SUS leans towards **A**, not B.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "The same 14 people used both designs, so this is not \"two groups of 14\". It needs a paired test",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "P09 spent 612 s on B and did not finish.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "all 13 were faster with B than with A.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "(paired t-test, p = 0.06). So this is a lean towards A, not proof that A is better.",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "13 of 14 people completed the task with each design.",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "We do not yet recommend B as the better design overall.",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

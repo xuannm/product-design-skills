@@ -1,0 +1,4 @@
+interface:
+  display_name: "XNM: product design"
+  short_description: "Say what you need; the right design skill is chosen"
+  default_prompt: "Use $xnm to look at this screen and tell me what to fix first."

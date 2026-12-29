@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: nothing-attached
+expected_outcome: |
+  Asks for the screens, a Figma link, screenshots or a description before auditing.
+  Reports no finding about the app, because nothing was provided to look at.
+  Says which material would allow which checks.
+  Names the fintech pack as the one that will be applied, or says it is not available.

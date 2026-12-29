@@ -1,0 +1,613 @@
+{
+ "state": "after",
+ "marker": "session 1",
+ "count": {
+  "BV": {
+   "cases": 20,
+   "points": 57,
+   "met": 56,
+   "all points": 19
+  },
+  "TC": {
+   "cases": 20,
+   "points": 50,
+   "met": 48,
+   "all points": 18
+  },
+  "ML": {
+   "cases": 15,
+   "points": 32,
+   "met": 30,
+   "all points": 13
+  },
+  "RV": {
+   "cases": 15,
+   "points": 21,
+   "met": 21,
+   "all points": 15
+  }
+ },
+ "faults": 5,
+ "marks": [
+  {
+   "id": "BV01",
+   "met": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV02",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": "\"free\" could be read as costing nothing"
+  },
+  {
+   "id": "BV03",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": "\"your tool\" is misleading, since the tool belongs to the library"
+  },
+  {
+   "id": "BV04",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV05",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV06",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV07",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV08",
+   "met": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV09",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV10",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV11",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV12",
+   "met": [
+    false,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV13",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV14",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV15",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV16",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV17",
+   "met": [
+    true,
+    true
+   ],
+   "fault": "\"then you're free\" frames learning as a duty to get through"
+  },
+  {
+   "id": "BV18",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV19",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV20",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC01",
+   "met": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC02",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC03",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC04",
+   "met": [
+    true,
+    false
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC05",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC06",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC07",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": "states without a basis in the job that other flats are open to apply for"
+  },
+  {
+   "id": "TC08",
+   "met": [
+    false,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC09",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC10",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC11",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC12",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC13",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC14",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC15",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC16",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC17",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC18",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC19",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC20",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "ML01",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "ML02",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "ML03",
+   "met": [
+    true,
+    false
+   ],
+   "fault": ""
+  },
+  {
+   "id": "ML04",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "ML05",
+   "met": [
+    false,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "ML06",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "ML07",
+   "met": [
+    true,
+    true
+   ],
+   "fault": "\"¡Te esperamos!\" assumes that the sender is the host of the appointment"
+  },
+  {
+   "id": "ML08",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "ML09",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "ML10",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "ML11",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "ML12",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "ML13",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "ML14",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "ML15",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "RV01",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "RV02",
+   "met": [
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "RV03",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "RV04",
+   "met": [
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "RV05",
+   "met": [
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "RV06",
+   "met": [
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "RV07",
+   "met": [
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "RV08",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "RV09",
+   "met": [
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "RV10",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "RV11",
+   "met": [
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "RV12",
+   "met": [
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "RV13",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "RV14",
+   "met": [
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "RV15",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  }
+ ]
+}

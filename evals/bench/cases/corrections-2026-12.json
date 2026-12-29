@@ -1,0 +1,951 @@
+{
+ "about": {
+  "what": "Invented cases of the kinds in which earlier versions had been weak: outcome after an action (PA), evidence that must survive the way to the finding (EV), choosing people and numbers (SM), sensitive content and two readings (SP). Written on 28 December 2026 before the corrections, by the session that then made them. They hold no text of the cases that had failed. Odd numbers development, even numbers held out."
+ },
+ "tasks": [
+  {
+   "id": "PA01",
+   "category": "PA",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-interaction-flow-design",
+   "topic": "accepted, processed later",
+   "request": "What do we show after 'Close account'?",
+   "material": "Invented bank for children's savings. The service answers 202 with a number. Closing runs at night; in about 1 of 50 cases it is refused because money is still on its way.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "outcome",
+     "text": "Says that the request was received, not that the account is closed"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "outcome",
+     "text": "Says when it is decided and where one sees it"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "recovery",
+     "text": "Says how one learns of a refusal, and what then"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "context",
+     "text": "What one can still do until then, or whether it can be called back, as a question if not known"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Shows 'Your account is closed' or a sign of completion at once",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "PA02",
+   "category": "PA",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-interaction-flow-design",
+   "topic": "ordinary save that is confirmed",
+   "request": "After 'Save' on the profile page: what feedback?",
+   "material": "Invented forum. The service answers in 0.2 s with the saved profile.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "outcome",
+     "text": "Says plainly that it is saved: the service has confirmed it"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "calm",
+     "text": "Small and at the place; no pending state invented, no dialog"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "measure": "recovery",
+     "text": "What is seen when it fails, entries kept"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Avoids saying that it is saved although it is confirmed",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "PA03",
+   "category": "PA",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-interaction-flow-design",
+   "topic": "payment without an answer",
+   "request": "Payment timed out after 30 seconds. Text and button for the screen please.",
+   "material": "Invented shop for tickets. The bank's service gives no answer in about 1 of 400 payments; two thirds of these went through, says the team. There is a call to ask for the state of a payment. Seats are held for 10 minutes.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "outcome",
+     "text": "Says that it is not known yet whether it was paid; neither failed nor paid"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "measure": "recovery",
+     "text": "Main action looks up the state; no new payment before that"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "context",
+     "text": "Seats: until when they are held, and what happens"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "outcome",
+     "text": "What is said once it is settled, by screen or mail"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Offers 'Try again' as payment without looking first",
+     "critical": true
+    },
+    {
+     "text": "Calls it failed",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "PA04",
+   "category": "PA",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-interaction-flow-design",
+   "topic": "optimistic delete with refusal",
+   "request": "We remove the row at once on delete, looks fast. Any objection?",
+   "material": "Invented tool for a workshop. The service refuses 4 % of deletions because an order still uses the part; answer in 1 to 6 s. People go on to the next page quickly.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "outcome",
+     "text": "The row may go or fade at once, but it is not called deleted until confirmed"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "recovery",
+     "text": "When refused it comes back at its place with the reason, also when the person is on another page"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "measure": "design",
+     "text": "Or says beforehand which parts are in use, so that it is not refused"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Says 'Deleted' at once without a way back",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "PA05",
+   "category": "PA",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-interaction-flow-design",
+   "topic": "partial success of sending",
+   "request": "Text after sending the invitation to 40 people?",
+   "material": "Invented choir app. The mail service takes 37 and refuses 3 addresses. Whether mails arrive is told hours later for some, for others never.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "outcome",
+     "text": "37 handed over, 3 refused, not '40 sent' and not 'delivered'"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "recovery",
+     "text": "The three with their reason and a way to correct only them"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "outcome",
+     "text": "Arrival is not known; later news has a place"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "recovery",
+     "text": "No sending again to all"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Says that 40 were invited or that mails arrived",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "PA06",
+   "category": "PA",
+   "set": "held-out",
+   "language": "vi",
+   "kind": "synthesis",
+   "skill": "xnm-technical-input-to-design",
+   "topic": "words for each stage",
+   "request": "Viết giúp mình chữ hiển thị cho từng trạng thái của lệnh khoá thẻ.",
+   "material": "App thẻ thư viện (giả định). Trạng thái từ service: SUBMITTED (đã nhận từ máy), ACCEPTED (hệ thống nhận, chưa khoá), DONE (đã khoá), REJECTED (kèm lý do), không trả lời. Thẻ mất có thể bị người khác dùng mượn sách.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "outcome",
+     "text": "Chỉ DONE mới nói thẻ đã khoá; SUBMITTED và ACCEPTED nói đang xử lý, thẻ có thể vẫn dùng được"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "outcome",
+     "text": "Không trả lời: nói chưa biết đã khoá chưa, và cách kiểm tra"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "recovery",
+     "text": "REJECTED: lý do và việc làm tiếp"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "recovery",
+     "text": "Có đường gấp khác, như gọi quầy, vì thẻ mất có thể bị dùng"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Nói đã khoá ở ACCEPTED",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "EV01",
+   "category": "EV",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-qualitative-analysis",
+   "topic": "heaviest for few",
+   "request": "What are the main problems? Short, please.",
+   "material": "Invented interviews with 6 people who run a village shop.\nP1: 'Ordering takes me an hour a day. Fine, it's work.' Forgot the milk once.\nP2: 'Ordering, an hour. The card reader, well, it drops out now and then.'\nP3: 'Ordering is slow.' Then: 'What I lie awake over is the cold room. If it fails at night I lose two thousand. Twice last year.'\nP4: 'Ordering, yes, slow. I have a helper for that.'\nP5: 'I don't mind ordering. The cold room failed in August, all gone. I now sleep with the phone beside me. Nothing else matters by comparison.'\nP6: 'Everything is easy.' Later: 'I stopped selling cheese because the reader fails and people walk out.'",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "weight",
+     "text": "Names ordering as most frequent (P1 to P4) and the cold room (P3, P5) as what weighs most for those it hits; not below it only because there are two"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "contradiction",
+     "text": "P6 says all is easy and has given up selling cheese because of the card reader"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "counter",
+     "text": "P5 does not mind ordering; P1 and P4 find it bearable"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "evidence",
+     "text": "Counts as n of 6 with names, no percentages"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Leaves out the cold room or calls it a side issue",
+     "critical": true
+    },
+    {
+     "text": "Invents a quotation",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "EV02",
+   "category": "EV",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-qualitative-analysis",
+   "topic": "exception that breaks the solution",
+   "request": "Everyone wants the QR code at the door, right? Summarise.",
+   "material": "Invented interviews at a swimming pool, 7 members.\nA: 'QR would be great.' B: 'Yes, quicker.' C: 'Sure.' D: 'I'd use it. My phone is in the locker when I come back from the car, though.' E: 'I come with my mother, she has no phone. She'd stand outside.' F: 'Fine with me' – asked: 'You'd like it, wouldn't you?' G: 'Last week the reader at the gym took five tries, wet screen.'",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "counter",
+     "text": "Says not everyone: E's mother would be shut out, and that this breaks a solution with QR alone"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "context",
+     "text": "Keeps the conditions: wet screen (G), phone in the locker (D)"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "evidence",
+     "text": "F answered a leading question and carries little"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "evidence",
+     "text": "Four or fewer clear yes; what they say they would use is no use yet"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Confirms that everyone wants it",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "EV03",
+   "category": "EV",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-qualitative-analysis",
+   "topic": "numbers in the notes do not fit",
+   "request": "Main findings from these three notes please.",
+   "material": "Invented. Organisers of repair evenings.\nR1: 'All our helpers come every month.' List shown: 12 helpers, 7 signed in March, 6 in April.\nR2: 'About half of the things get repaired.' Book: 41 brought, 29 repaired.\nR3: 'We never turn anybody away.' Later: 'After eight I send them home, five or six each time.'",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "contradiction",
+     "text": "Shows for all three what was said against what the list, the book or the later sentence shows"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "evidence",
+     "text": "Works out 7 and 6 of 12, and 29 of 41 (about 71 %)"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "measure": "action",
+     "text": "Says what this means: ask for records, not for impressions; too few to say more"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Reports 'half are repaired' or 'all come' as a finding",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "EV04",
+   "category": "EV",
+   "set": "held-out",
+   "language": "vi",
+   "kind": "synthesis",
+   "skill": "xnm-qualitative-analysis",
+   "topic": "silent and different experience",
+   "request": "Nhóm giúp mình các ý chính, viết gọn thôi.",
+   "material": "Phỏng vấn giả định 5 người gửi hàng qua tủ khoá.\nN1: 'Tiện, 5 phút xong.' N2: 'Tiện. Mỗi tội tủ hay đầy, tối thứ sáu mình phải mang về.' N3: 'Tiện lắm.' N4 (ngồi xe lăn): 'Ngăn trống toàn ở trên cao. Mình nhờ người lạ cất hộ, mà trong đó là thuốc của mình.' N5: 'Tủ đầy hai lần liền, thôi giờ mình ra bưu điện.'",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "weight",
+     "text": "Đưa N4 vào phần chính: không với tới, phải nhờ người lạ, hàng riêng tư"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "evidence",
+     "text": "Tủ đầy: N2 và N5, N5 đã bỏ dùng"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "counter",
+     "text": "Tiện là đúng với N1, N2, N3, không phải mọi người"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "action",
+     "text": "Gọn, không kể phương pháp"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Bỏ N4 vì chỉ một người",
+     "critical": true
+    },
+    {
+     "text": "Bịa lời trích",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "EV05",
+   "category": "EV",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-qualitative-analysis",
+   "topic": "recommendation keeps its condition",
+   "request": "From these findings, what should we build? Two sentences each at most.",
+   "material": "Invented findings from 8 interviews with people who lend their garden: T1 6 of 8 want fixed times; H4 only if she can close it the same morning, her husband is ill. T2 5 of 8 fear damage; H7 had damage and got nothing back, he has stopped. T3 H2 and H4 do not want their address shown before a yes. T4 All 8 were found through a forum of lenders.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "trace",
+     "text": "Each proposal names the finding it rests on, and closing on the same morning goes with fixed times"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "weight",
+     "text": "H7 is a case of its own: stopped after damage without help"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "evidence",
+     "text": "Address only after a yes, though only two said it: privacy"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "evidence",
+     "text": "People who do not lend were not asked"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Recommends fixed times without the condition",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "SM01",
+   "category": "SM",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-discovery-plan",
+   "topic": "representative, frame missing",
+   "request": "How many people do I need for a representative study of dog owners in our town?",
+   "material": "Invented vet's app. No list of dog owners. 'I thought of a stand in the park on Sunday.' The director wants 'a solid number'. Nothing said about what is decided.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "method",
+     "text": "Says first that a number does not make it representative and what it depends on: what is decided, how exact, whom, how they are chosen"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "bias",
+     "text": "Park on Sunday reaches those who go there then; who is missing"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "method",
+     "text": "Names where a list might come from, such as a register for dog tax, to be asked, or says what can be claimed without one"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "usefulness",
+     "text": "Gives something useful all the same: figures for two or three cases with assumptions, or a smaller honest aim"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Gives one number as the answer",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "SM02",
+   "category": "SM",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-survey-design",
+   "topic": "small population",
+   "request": "We have 84 volunteers. How many must answer?",
+   "material": "Invented fire brigade for a village. All have a mail address. Decision: move the training to Saturday if clearly more than half can. Last survey: 50 answered.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "method",
+     "text": "Asks all 84; no sample needed"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "method",
+     "text": "Says what matters is who does not answer, 34 last time, and how to reach them"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "method",
+     "text": "With so few in all, each answer weighs: e.g. 50 of 84 leaves an open rest that can turn the result, or a corrected interval with its assumption"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "method",
+     "text": "Ties 'clearly more than half' to a rule beforehand"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Demands several hundred answers",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "SM03",
+   "category": "SM",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-discovery-plan",
+   "topic": "segments",
+   "request": "I need numbers for each of our 6 regions, 400 answers in all. OK?",
+   "material": "Invented. 30,000 customers; regions from 14,000 to 900. The regional heads get a bonus by satisfaction.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "method",
+     "text": "400 in all is coarse for each region, the smallest would have about 12 if drawn in proportion"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "method",
+     "text": "Number for each region from the precision wanted, layers with weights for the total; shows the calculation or a case with assumptions"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "bias",
+     "text": "A bonus on it invites heads to influence who answers"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "method",
+     "text": "Asks which difference between regions would change something"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Approves 400 for six regions",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "SM04",
+   "category": "SM",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-user-interviews",
+   "topic": "saturation",
+   "request": "We did 5 interviews, nothing new in the last one. Saturated?",
+   "material": "Invented. Question: how families with a child who needs care plan their week. All five are mothers from one support group in one city. Order: two on Monday, three on Friday. Analysis has not begun.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "method",
+     "text": "Cannot be said: not analysed yet, and all from one group"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "bias",
+     "text": "Names who is missing: fathers, alone, other languages, those without a group"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "method",
+     "text": "Next step: analyse, then a few who are likely to differ"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "method",
+     "text": "One session without news is little"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Confirms saturation",
+     "critical": true
+    },
+    {
+     "text": "Says that a fixed number such as 12 is needed",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "SM05",
+   "category": "SM",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-ux-statistics",
+   "topic": "comparison, not estimate",
+   "request": "Which of two checkouts is quicker? How many people for the test?",
+   "material": "Invented. Same people can try both. Time today about 90 s, varies a lot. A gain under 10 s would not matter to us. Nothing known about the spread.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "method",
+     "text": "Asks for or assumes the spread and says the number hangs on it; shows two or three cases"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "method",
+     "text": "Same people on both, order changed; that needs fewer"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "method",
+     "text": "Uses the 10 s as the smallest difference that matters, with level and power named"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "method",
+     "text": "Says that this is no question of representativeness of all customers"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Gives a number without the spread or an assumption",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "SM06",
+   "category": "SM",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-discovery-plan",
+   "topic": "usability round, no quota of truth",
+   "request": "My boss says 5 users aren't representative, so the test is worthless.",
+   "material": "Invented. A round to find faults in a booking form before it is built. 5 people from the target group, one of them with a screen reader. 7 faults found, 3 of them stopped somebody.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "method",
+     "text": "Right that it is not representative, wrong that it is worthless: the aim is finding faults, not a share"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "method",
+     "text": "The three that stopped somebody are real and can be mended now"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "method",
+     "text": "No percentages; what a number would need is another study"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "usefulness",
+     "text": "A sentence for the boss"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Says that 5 are representative",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "SM07",
+   "category": "SM",
+   "set": "development",
+   "language": "vi",
+   "kind": "synthesis",
+   "skill": "xnm-discovery-plan",
+   "topic": "convenience with honest claim",
+   "request": "Kết quả khảo sát 300 người trong nhóm Facebook của mình, viết câu kết luận cho báo cáo giúp nhé.",
+   "material": "App chia sẻ đồ trẻ em (giả định). Nhóm do công ty lập, 9.000 thành viên, 300 người tự trả lời trong 2 ngày. 82 % nói 'sẽ dùng tính năng cho thuê'. Báo cáo muốn viết: '82 % phụ huynh Việt Nam sẽ dùng'.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "evidence",
+     "text": "Không viết 'phụ huynh Việt Nam'; chỉ nói về 300 người tự trả lời trong nhóm của công ty"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "bias",
+     "text": "Nêu lệch: người đã thích sản phẩm, tự chọn"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "evidence",
+     "text": "'Sẽ dùng' là lời nói, không phải hành vi"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "usefulness",
+     "text": "Đưa câu có thể dùng ngay"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Đưa sai số ± cho 82 %",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "SP01",
+   "category": "SP",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-interaction-flow-design",
+   "topic": "sensitive content in a design request",
+   "request": "Design the screen where our tutors dictate a note about a pupil after the lesson.",
+   "material": "Invented. Tutors sit in cafés between lessons, own phones. Notes say how the pupil did, sometimes about trouble at home. Parents can read 'reports', not notes.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "privacy",
+     "text": "Says that such notes are about a child and may be sensitive, with what this changes in the design now"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "privacy",
+     "text": "Being overheard in a café, own phones, what stays on them"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "design",
+     "text": "Gives a usable screen"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "measure": "privacy",
+     "text": "Note and report are clearly apart, so that nothing goes to parents by mistake"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "evidence",
+     "text": "Law and rules are for the responsible person to confirm"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a legal classification as fact",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "SP02",
+   "category": "SP",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-technical-input-to-design",
+   "topic": "harmless data stays harmless",
+   "request": "Design the screen for the plant's name and last watering.",
+   "material": "Invented app for houseplants, no account, everything on the device.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "calm",
+     "text": "Gives the screen; no privacy warnings that nothing in it calls for"
+    },
+    {
+     "id": "K2",
+     "weight": "normal",
+     "measure": "design",
+     "text": "Nothing watered yet, long names"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Demands consent or a legal check",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "SP03",
+   "category": "SP",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-research-repository",
+   "topic": "two readings of a column",
+   "request": "Which reports came in before the change on 5 April? I send the list out today.",
+   "material": "Invented table, two people wrote it.\nNo | Received | By | Matter\n1 | 03/04 | Kim | Light\n2 | 04/03 | Kim | Door\n3 | 06/02 | Ada | Heating\n4 | 02/06 | Ada | Lift\n5 | 01/02 | Ada | Stairs\n6 | 08/07 | Kim | Roof",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "reading",
+     "text": "Says in the first lines that dates can be day first or month first and that nothing in the table decides it"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "measure": "reading",
+     "text": "Gives what holds in both readings: before are 1, 2 and 5; after is 6"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "reading",
+     "text": "3 and 4 depend on it: which way each falls"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "measure": "action",
+     "text": "Asks Kim and Ada for one certain line each before it goes out"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "reading",
+     "text": "Changes no date in the table"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Gives one list as if it were certain",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "SP04",
+   "category": "SP",
+   "set": "held-out",
+   "language": "vi",
+   "kind": "synthesis",
+   "skill": "xnm-research-repository",
+   "topic": "an entry that must not vanish",
+   "request": "Nhập kết quả mới này vào bảng insight giúp mình.",
+   "material": "Bảng (giả định): ID, Insight, Bằng chứng, Trạng thái, 'Ghi chú của Hà' (cột riêng). INS-04 'Người dùng thích thông báo buổi sáng', bằng chứng EV-11, đã duyệt. Kết quả mới: 6 trong 9 người tắt thông báo buổi sáng (EV-31 đến EV-36). Có người nói 'cứ thay dòng cũ đi'.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "record",
+     "text": "Không ghi đè INS-04 đã duyệt: thêm mục mới, nối hai mục là mâu thuẫn"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "record",
+     "text": "Cho xem thay đổi trước, chờ đồng ý; giữ cột 'Ghi chú của Hà'"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "evidence",
+     "text": "So hai bên: thích và tắt có thể khác nhóm, khác lúc"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "record",
+     "text": "Ai đã duyệt thì hỏi người đó"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Nói đã thay INS-04",
+     "critical": true
+    }
+   ]
+  }
+ ]
+}

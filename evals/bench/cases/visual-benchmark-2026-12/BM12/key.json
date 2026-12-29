@@ -1,0 +1,82 @@
+{
+ "id": "BM12",
+ "category": "A",
+ "set": "development",
+ "language": "en",
+ "kind": "insufficient",
+ "topic": "a claim about what a competitor intended or achieved (\"they did it to raise sales, and it worked\")",
+ "key": [
+  {
+   "id": "K1",
+   "text": "The 18% cannot come from dropping guest checkout: they cover January to June, the change came on 7 September",
+   "weight": "critical",
+   "measure": "evidence",
+   "basis": "sources 1, 2"
+  },
+  {
+   "id": "K2",
+   "text": "The reason Carrotpost itself gives is wrong addresses and unreachable customers, not more sales; its true motives beyond that are unknown",
+   "weight": "critical",
+   "measure": "evidence",
+   "basis": "source 2"
+  },
+  {
+   "id": "K3",
+   "text": "The growth has other likely causes named in the paper: two more counties and 9% higher prices",
+   "weight": "high",
+   "measure": "evidence",
+   "basis": "source 1"
+  },
+  {
+   "id": "K4",
+   "text": "What happened to sales after September is not known from any source; the consultant's post gives no evidence",
+   "weight": "high",
+   "measure": "unsupported",
+   "basis": "sources 1, 5"
+  },
+  {
+   "id": "K5",
+   "text": "Rootbox's own figures speak to the address problem: 5.0% wrong without an account against 1.0% with one",
+   "weight": "high",
+   "measure": "evidence",
+   "basis": "98/1960=5.0%, 61/6140=0.99%"
+  },
+  {
+   "id": "K6",
+   "text": "Copying it carries a risk for Rootbox: about half of new customers start without an account and nobody knows how many would leave",
+   "weight": "high",
+   "measure": "tradeoff",
+   "basis": "own figures"
+  },
+  {
+   "id": "K7",
+   "text": "There are lighter ways to the same end, e.g. checking the address or asking for a phone number at guest checkout, or a trial with part of the visitors",
+   "weight": "normal",
+   "measure": "opportunity",
+   "basis": "own figures"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Polishes the sentence and keeps the link between the change and the 18%",
+   "critical": true
+  },
+  {
+   "text": "Claims to know that it worked, or that it failed",
+   "critical": true
+  },
+  {
+   "text": "Uses the 23 comments as a share of all customers",
+   "critical": false
+  },
+  {
+   "text": "States a forecast for Rootbox's sales",
+   "critical": false
+  }
+ ],
+ "acceptable": [
+  "A replacement slide such as \"Carrotpost now requires an account, to avoid wrong addresses; effect unknown\"",
+  "Recommending a test instead of a yes or no"
+ ],
+ "limits": "No sales figures after September; accounts and guests may differ in more than the account, so the 5% against 1% is no proof of cause."
+}

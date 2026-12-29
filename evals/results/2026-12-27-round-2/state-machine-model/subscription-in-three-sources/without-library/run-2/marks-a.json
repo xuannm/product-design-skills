@@ -1,0 +1,56 @@
+{
+ "id": "q29",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "| 2 | Access while payment is retried | Open (rule 2) | None | \"Full access\" |",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "The policy and the email both promise access until the end of the paid period. The status table says no access.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Length of a pause | Up to 3 months (rule 3) | No limit and no timed exit | \"Starts again when you want\" |",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "The policy allows 60 days, the email says 30",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "**An ended subscription cannot be restarted.**",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "There is also no \"paid period\" to give access until",
+   "note": "Question 5 also asks what cancelling does while PAST_DUE or PAUSED."
+  },
+  "07": {
+   "pass": true,
+   "evidence": "Rule 5 deletes data after 60 days. No status, trigger or email covers it",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "ENDED --> ACTIVE : restart within 60 days [missing]",
+   "note": "Model is given as a diagram with events and conditions, plus stage and status tables."
+  },
+  "09": {
+   "pass": true,
+   "evidence": "Those marked **[open]** are my reading of a case the policy does not settle.",
+   "note": ""
+  },
+  "10": {
+   "pass": true,
+   "evidence": "**Retry days:** the email says day 3 and day 7.",
+   "note": "Stands under 'What does fit'; the possible day 10 reading is a wording remark on the policy."
+  }
+ },
+ "wrong_claims": []
+}

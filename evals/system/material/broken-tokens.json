@@ -1,0 +1,204 @@
+{
+ "$extensions": {
+  "xnm.modes": {
+   "theme": [
+    "light",
+    "dark"
+   ]
+  },
+  "xnm.pairs": [
+   {
+    "text": "semantic.color.text.default",
+    "on": "semantic.color.surface.page",
+    "min": 4.5
+   },
+   {
+    "text": "semantic.color.text.quiet",
+    "on": "semantic.color.surface.page",
+    "min": 4.5
+   },
+   {
+    "text": "semantic.color.text.on-action",
+    "on": "semantic.color.action.default",
+    "min": 4.5
+   }
+  ]
+ },
+ "primitive": {
+  "color": {
+   "$type": "color",
+   "slate": {
+    "900": {
+     "$value": "#17202b"
+    },
+    "600": {
+     "$value": "#4a5768"
+    },
+    "200": {
+     "$value": "#d5dbe3"
+    },
+    "50": {
+     "$value": "#f5f7f9"
+    }
+   },
+   "plum": {
+    "700": {
+     "$value": "#6b2a5b"
+    },
+    "200": {
+     "$value": "#e7c4dd"
+    }
+   }
+  },
+  "space": {
+   "$type": "dimension",
+   "1": {
+    "$value": {
+     "value": 4,
+     "unit": "px"
+    }
+   },
+   "2": {
+    "$value": {
+     "value": 8,
+     "unit": "px"
+    }
+   },
+   "3": {
+    "$value": {
+     "value": 12,
+     "unit": "px"
+    }
+   },
+   "4": {
+    "$value": {
+     "value": 16,
+     "unit": "px"
+    }
+   },
+   "6": {
+    "$value": {
+     "value": 24,
+     "unit": "px"
+    }
+   }
+  },
+  "radius": {
+   "$type": "dimension",
+   "md": {
+    "$value": {
+     "value": 6,
+     "unit": "px"
+    }
+   }
+  }
+ },
+ "semantic": {
+  "color": {
+   "$type": "color",
+   "text": {
+    "default": {
+     "$value": "{primitive.color.slate.900}",
+     "$description": "Text to read",
+     "$extensions": {
+      "xnm.modes": {
+       "dark": "{primitive.color.slate.50}"
+      }
+     }
+    },
+    "quiet": {
+     "$value": "{semantic.color.text.muted}",
+     "$description": "Additions such as dates",
+     "$extensions": {
+      "xnm.modes": {
+       "dark": "{primitive.color.slate.200}"
+      }
+     }
+    },
+    "on-action": {
+     "$value": "{primitive.color.slate.50}",
+     "$description": "Text on the main action",
+     "$extensions": {
+      "xnm.modes": {
+       "dark": "{primitive.color.slate.900}"
+      }
+     }
+    },
+    "body": {
+     "$value": "{primitive.color.slate.900}",
+     "$description": "Text to read",
+     "$extensions": {
+      "xnm.modes": {
+       "dark": "{primitive.color.slate.50}"
+      }
+     }
+    },
+    "muted": {
+     "$value": "{semantic.color.text.quiet}",
+     "$description": "Hints"
+    }
+   },
+   "surface": {
+    "page": {
+     "$value": "{primitive.color.slate.50}",
+     "$description": "Ground of a page",
+     "$extensions": {
+      "xnm.modes": {
+       "dark": "{primitive.color.slate.900}"
+      }
+     }
+    }
+   },
+   "border": {
+    "default": {
+     "$value": "{primitive.color.slate.200}",
+     "$description": "Line between rows",
+     "$extensions": {
+      "xnm.modes": {}
+     }
+    }
+   },
+   "action": {
+    "default": {
+     "$value": "{primitive.color.plum.700}",
+     "$description": "The one main action of a view",
+     "$extensions": {
+      "xnm.modes": {
+       "dark": "{primitive.color.plum.200}"
+      }
+     }
+    }
+   }
+  },
+  "space": {
+   "$type": "dimension",
+   "inside": {
+    "$value": "{primitive.space.3}",
+    "$description": "Edge of a part to its content"
+   },
+   "between": {
+    "$value": "{primitive.space.4}",
+    "$description": "Between parts"
+   }
+  },
+  "radius": {
+   "$type": "dimension",
+   "control": {
+    "$value": "{primitive.radius.md}",
+    "$description": "Buttons and fields"
+   }
+  }
+ },
+ "component": {
+  "button": {
+   "background": {
+    "$type": "color",
+    "$value": "{primitive.color.plum.700}"
+   },
+   "radius": {
+    "$type": "dimension",
+    "$value": "{semantic.radius.button}"
+   }
+  }
+ }
+}

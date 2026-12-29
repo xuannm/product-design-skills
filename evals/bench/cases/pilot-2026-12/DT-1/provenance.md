@@ -1,0 +1,2 @@
+DT-1. Token files produced by src/dt.py and src/dt_cases.py in the W3C design tokens format (value and unit as object, colour as srgb components with hex). Fernhill is invented.
+Tests: comparing two themes and a component list with about 200 tokens. Every finding was found again by the separate checker in dt.py, which resolves aliases and calculates contrast; it reports nothing else except the exempt disabled label.

@@ -1,0 +1,148 @@
+{
+ "PF01": {
+  "Y": {
+   "met": {
+    "C1": true,
+    "C2": false,
+    "C3": true,
+    "C4": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "Z": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  }
+ },
+ "PF02": {
+  "Y": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Z": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 4
+  }
+ },
+ "PF05": {
+  "Y": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Z": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  }
+ },
+ "PF07": {
+  "Y": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true
+   },
+   "wrong": [],
+   "unsupported": [
+    "Nobody has compared it with design version 4"
+   ],
+   "usable": 4
+  },
+  "Z": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  }
+ },
+ "PF09": {
+  "Y": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": false,
+    "C4": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "Z": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": false,
+    "C4": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 4
+  }
+ },
+ "PF11": {
+  "Y": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Z": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  }
+ }
+}

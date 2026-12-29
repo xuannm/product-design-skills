@@ -1,0 +1,56 @@
+{
+ "id": "q26",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "**Failed payment:** the policy and the email promise access, but the status table removes it.",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "**Cancellation:** the policy and the email promise access until the paid period ends, but the status table removes it.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "the policy says 3 months at most. The email says \"when you want\", and the status table has no limit.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "the policy says 60 days, the email says 30",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "the status table has no way back at all",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "Rule 4 says \"at any time\", but neither status leads to CANCELLED.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "No status, trigger or email covers it.",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "TRIAL --> PAST_DUE: day 14, payment failed (missing)",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "## Decisions we need from you",
+   "note": "Borderline: PAUSED to CANCELLED is listed under 'Can be fixed now' without a question on what cancelling a pause does. It is stated openly, not silently, so passed."
+  },
+  "10": {
+   "pass": true,
+   "evidence": "The first attempt plus retries on day 3 and day 7 gives three failures",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

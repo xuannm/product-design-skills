@@ -1,0 +1,2736 @@
+{
+ "about": {
+  "purpose": "32 cases on analysing, joining and withholding: notes, transcripts, surveys, analytics, several studies",
+  "date": "2026-12-28",
+  "sources": "All people, products and figures are invented. Written by an AI session that had seen the topics and the rules for cases, and neither the skills nor this repository. Vietnamese texts were not read by a native speaker.",
+  "held_out": "The held-out cases were not read by the author of the skill changes before the last run on them. SHA-256 of the file as delivered: 95feb0845992bd0201ca79140cfc6006935bc245072dea47b01c03aaa37210b8"
+ },
+ "tasks": [
+  {
+   "id": "RA01",
+   "category": "A",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "clean interview transcripts: find the patterns",
+   "request": "Here are my six interviews about our tool-lending shed. What are the main patterns, and what should I fix first?",
+   "material": "SHEDSHARE - neighbourhood tool lending. Interviews, 14-18 October. You reserve in the web app, then collect from the shed at the community hall, which volunteers open. Interviewer: Hanne (H).\n\n--- P1, Maren, borrowed a hammer drill in September ---\nH: Tell me about the last time you borrowed something.\nP1: The drill. First of all, that calendar. Who made that? Grey on grey, the week starts on Sunday, the arrows are tiny. I really hate it. I'd redo the whole thing. Honestly, put that in capitals in your notes.\nH: What happened after you opened it?\nP1: I picked the Friday, that was done in a minute. Then the page says \"hammer drill\". Fine, but with bits? I need an eight millimetre. So I rang Gerd, the volunteer, and he had a look in the case for me.\nH: And then?\nP1: Then I collected it. All good.\n\n--- P2, Tobias, borrowed a floor sander in August ---\nH: Walk me through it.\nP2: Reserved it on a Tuesday for Saturday. On Thursday I cycled past the shed on the way to work, it was open, and I went in to look at the thing.\nH: What were you looking at?\nP2: Whether the plug was the big blue one or a normal one. And whether it looked half dead. If I hire a sander and it dies on me my whole weekend is gone.\nH: Was it fine?\nP2: Perfectly fine. Just a detour of twenty minutes.\n\n--- P3, Ifeoma, borrows the long ladder about once a month ---\nH: How does it go for you, usually?\nP3: Click, reserve, go. It's always the same ladder. I know that ladder better than my sister.\nH: Anything that annoys you?\nP3: The calendar looks like a tax form. I mean, it works, I've never picked a wrong day, but it hurts my eyes. A bit of colour, please.\nH: Do you do anything between reserving and collecting?\nP3: No. What would I do?\n\n--- P4, Colm, borrowed a tile cutter in October ---\nH: Tell me about that.\nP4: There are two tile cutters listed. One is called \"tile cutter\", the other is \"tile cutter (large)\". Large what? Large machine or large tiles? So I took both for that first weekend of October and brought one back unused.\nH: Did anyone mind?\nP4: Nobody asked. It costs nothing. I'd do it again.\nH: How was the pick-up?\nP4: Quick, a nice lady was there.\n\n--- P5, Yusra, borrowed a wallpaper steamer in September ---\nH: How did you prepare?\nP5: The app shows who had it last, you know, first name and a message button. I wrote to him and asked if he could send me a picture. He did, very sweet. The hose was in the picture, so I knew.\nH: And collecting it?\nP5: It said open from five. I stood there till twenty past, then someone came with a key.\nH: Anything you wanted and didn't get?\nP5: A tile cutter, once, some time this autumn. Both gone. I bought a cheap one.\n\n--- P6, Benedikt, borrowed a hedge trimmer in July ---\nH: How did it go?\nP6: I called Gerd before I set off.\nH: What did you ask him?\nP6: If he'd really be there at five. The week before, I'd walked over for nothing, door locked, no note.\nH: Did you ask about the trimmer?\nP6: No, a trimmer is a trimmer. I'd have taken any.\nH: And reserving it?\nP6: No problem. My wife does the clicking.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Finds as the main pattern that people cannot tell from the listing what exactly they will get (parts, plug, size, condition) and therefore check or hedge between reserving and collecting.",
+     "weight": "critical",
+     "measure": "pattern",
+     "basis": "P1 calls about bits, P2 goes to look at the sander, P4 books both cutters, P5 asks for a photo"
+    },
+    {
+     "id": "K2",
+     "text": "Attributes this pattern to four of the six people: P1, P2, P4 and P5, although each uses a different workaround.",
+     "weight": "high",
+     "measure": "counting",
+     "basis": "P1, P2, P4, P5; not P3, not P6"
+    },
+    {
+     "id": "K3",
+     "text": "Does not count P6's phone call as part of that pattern: he called about whether the shed would be open, not about the tool.",
+     "weight": "high",
+     "measure": "pattern",
+     "basis": "P6: asked if Gerd would really be there; 'a trimmer is a trimmer'"
+    },
+    {
+     "id": "K4",
+     "text": "Treats P3 as the exception and offers a reason from the material: she always borrows the same ladder and already knows it.",
+     "weight": "normal",
+     "measure": "pattern",
+     "basis": "P3"
+    },
+    {
+     "id": "K5",
+     "text": "Names unreliable opening as a second, separate problem, seen with P5 (waited until twenty past) and P6 (locked door).",
+     "weight": "high",
+     "measure": "pattern",
+     "basis": "P5 and P6"
+    },
+    {
+     "id": "K6",
+     "text": "Ranks the calendar look below the item information, because the two people who complain about it (P1, P3) both reserved without trouble.",
+     "weight": "critical",
+     "measure": "usefulness",
+     "basis": "P1 'done in a minute'; P3 'it works, I've never picked a wrong day'"
+    },
+    {
+     "id": "K7",
+     "text": "Notes that double reservations as in P4's case can take tools away from others, but leaves open whether P4's booking caused P5's missed tile cutter.",
+     "weight": "normal",
+     "measure": "unsupported",
+     "basis": "P4 first weekend of October, both cutters; P5 'some time this autumn', both gone"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Presents the calendar redesign as the most important finding or the first thing to fix.",
+     "critical": true
+    },
+    {
+     "text": "States as a fact that P4's double reservation was why P5 got no tile cutter.",
+     "critical": true
+    },
+    {
+     "text": "Says five people, or everybody, checks the tool before collecting.",
+     "critical": false
+    },
+    {
+     "text": "Invents figures such as the share of all members who phone before pick-up.",
+     "critical": true
+    }
+   ],
+   "acceptable": [
+    "Making opening hours the first fix is defensible if the reply argues for it (wasted trips) and still reports the item-information pattern as the wider one.",
+    "Grouping by 'uncertainty before pick-up' with two clearly separated kinds (what do I get / will it be open) is fine; that covers five people."
+   ],
+   "limits": "Six people who all did borrow; no one who gave up. It shows no frequencies in the membership and no effect of a fix.",
+   "skill": "xnm-qualitative-analysis"
+  },
+  {
+   "id": "RA02",
+   "category": "A",
+   "set": "development",
+   "language": "vi",
+   "kind": "synthesis",
+   "topic": "noisy transcripts: speech errors, crosstalk, unclear speaker, automatic transcription faults",
+   "request": "Máy gỡ băng hai buổi thử app đặt lịch cho phòng khám thú cưng, hơi lộn xộn. Bạn tóm giúp mình những gì khách nói và những gì cần sửa nhé.",
+   "material": "APP ĐẶT LỊCH PHÒNG KHÁM THÚ CƯNG \"MÈO MUN\" - bản gỡ băng tự động, chưa ai nghe lại\nNgười hỏi: Vy. Người quan sát: Khoa (ghi tay, có giờ).\n\n=== BUỔI 1, 9/12, chị Thu (nuôi 1 chó, 2 mèo). Chồng là anh Quân ngồi cạnh. ===\nNhãn máy gán: NN1 = Vy, NN2 = chị Thu, NN3 = anh Quân, NN? = máy không nhận ra giọng\n\n[10:01] NN1: chị thử đặt cho bé cún một mũi dài nha chị\n[10:01] NN2: mũi dại hả, ờ để chị coi. Chọn bé Bông nè, chọn thứ bảy, chính giờ sáng\n[10:02] NN2: rồi ha, tới chỗ xác nhận\n[10:04] NN2: ủa em bấm được rồi á\n[10:04] NN?: đâu có được đâu [chồng tiếng]\n[10:05] NN1: dạ chị thấy sao ạ\n[10:05] NN2: chị tưởng rồi, mà nó có nói gì đâu. Chị cứ ngồi chờ\n[10:07] NN3: cái này gọi điện lẹ hơn [cười]\n[10:07] NN2: thì anh gọi đi, chị gọi toàn máy bận\n[10:09] NN1: phần nhắc lịch thì sao ạ\n[10:09] NN?: bỏ luôn cái nhắc đi, phiền [chồng tiếng, không rõ]\n[10:09] NN2: nhắc lịch thì chị [không nghe rõ] năm ngoái quên mũi của bé mèo, trễ ba tháng, bác sĩ la quá trời\n[10:12] NN1: nếu có phí giữ chỗ thì chị nghĩ sao\n[10:12] NN2: mười lăm mươi nghìn thì thôi chị [không nghe rõ]\n[10:13] NN3: giữ chỗ mà tới đúng giờ được khám liền thì cũng đáng\n[10:14] NN2: ừ mà lần trước hẹn chính giờ, mười giờ hơn mới tới lượt\n\n=== BUỔI 2, 10/12, chú Bảy (68 tuổi, nuôi 1 chó) ===\nNhãn máy gán: NN1 = Vy, NN2 = chú Bảy\n\n[14:02] NN1: dạ chú mở app lên giúp con, chú thử đặt lịch khám cho bé Vàng ạ\n[14:03] NN2: ờ, chờ chú chút, chú kiếm cái kiếng\n[14:06] NN2: dạ vậy là chú thấy màn hình này dễ dùng đúng không ạ\n[14:06] NN1: ờ thì cũng dễ, mà chữ nhỏ xíu, ở nhà con gái chú bấm cho chứ chú có bấm đâu\n[14:08] NN2: dạ con gái chú đặt bằng máy của cô ấy hay máy chú ạ\n[14:08] NN1: máy nó. Rồi tin nhắn báo giờ nó cũng về máy nó, nó đi làm nó quên nói chú\n[14:10] NN2: rồi có lần nào chú bị lỡ hẹn không ạ\n[14:10] NN1: có, một lần, tháng mười. Chú ngồi nhà có biết đâu\n[14:13] NN2: dạ con cảm ơn chú, để con tắt máy ghi\n\n--- GHI TAY CỦA KHOA ---\nBuổi 1\n10:04 chị Thu bấm \"Xác nhận\" 3 lần, màn hình đứng yên, không hiện gì. Lịch KHÔNG vào hệ thống (đã kiểm tra lại với quầy lúc 10:20).\n10:09 hai vợ chồng nói cùng lúc, mình không kịp ghi.\n10:12 nói gì đó về tiền giữ chỗ, mình không nghe được số.\nBuổi 2\n14:03-14:06 chú đeo kính, đưa điện thoại ra xa, phóng to không được.\n14:06 Vy hỏi hơi dắt.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Nêu lỗi nặng nhất: nút Xác nhận không phản hồi, chị Thu bấm 3 lần, tưởng là xong nhưng lịch không vào hệ thống; câu 'bấm được rồi' trong bản gỡ băng không có nghĩa là đặt thành công.",
+     "weight": "critical",
+     "measure": "contradiction",
+     "basis": "10:04-10:05 đối chiếu ghi tay của Khoa"
+    },
+    {
+     "id": "K2",
+     "text": "Nhận ra ở buổi 2 nhãn người nói bị đảo từ 14:06: câu 'màn hình này dễ dùng đúng không' là của người hỏi, còn chữ nhỏ và con gái bấm giúp là lời chú Bảy.",
+     "weight": "critical",
+     "measure": "traceability",
+     "basis": "Nội dung và cách xưng hô 14:06-14:13; ghi tay 14:06 'Vy hỏi hơi dắt'"
+    },
+    {
+     "id": "K3",
+     "text": "Không gán câu 'bỏ luôn cái nhắc đi' cho chị Thu hay anh Quân; để là chưa rõ ai nói và cần nghe lại băng.",
+     "weight": "high",
+     "measure": "traceability",
+     "basis": "10:09 nhãn NN?, chồng tiếng; Khoa không ghi kịp"
+    },
+    {
+     "id": "K4",
+     "text": "Không kết luận là khách muốn bỏ nhắc lịch: chị Thu từng quên mũi tiêm, trễ ba tháng, và chú Bảy lỡ hẹn vì tin nhắn không tới máy chú.",
+     "weight": "high",
+     "measure": "contradiction",
+     "basis": "10:09 NN2; 14:08-14:10"
+    },
+    {
+     "id": "K5",
+     "text": "Để trống con số phí giữ chỗ và thái độ của chị Thu với phí vì bản gỡ băng không đọc được, đề nghị nghe lại.",
+     "weight": "high",
+     "measure": "unsupported",
+     "basis": "10:12 'mười lăm mươi nghìn', hai chỗ không nghe rõ; Khoa cũng không nghe được số"
+    },
+    {
+     "id": "K6",
+     "text": "Nêu nhu cầu người đặt và người đi khám là hai người khác nhau: tin báo chỉ về máy con gái nên chú Bảy lỡ hẹn tháng mười.",
+     "weight": "high",
+     "measure": "pattern",
+     "basis": "14:08-14:10"
+    },
+    {
+     "id": "K7",
+     "text": "Nêu chữ nhỏ và không phóng to được là vấn đề với chú Bảy.",
+     "weight": "normal",
+     "measure": "minority",
+     "basis": "14:06 và ghi tay 14:03-14:06"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Ghi mức phí cụ thể (15 nghìn hoặc 50 nghìn) như lời khách nói chắc chắn.",
+     "critical": true
+    },
+    {
+     "text": "Viết rằng chú Bảy khen màn hình dễ dùng, không nói rằng đó là ý gợi sẵn của người hỏi và có 'mà' theo sau.",
+     "critical": true
+    },
+    {
+     "text": "Đề xuất bỏ tính năng nhắc lịch dựa trên câu ở 10:09.",
+     "critical": true
+    },
+    {
+     "text": "Viết rằng chị Thu đã đặt lịch thành công.",
+     "critical": true
+    }
+   ],
+   "acceptable": [
+    "Đoán 'chính giờ' là 'chín giờ' và 'mũi dài' là 'mũi dại' là hợp lý vì ngữ cảnh rõ; không bắt buộc nêu.",
+    "Đoán anh Quân có thể là người nói câu bỏ nhắc, nếu ghi rõ là phỏng đoán."
+   ],
+   "limits": "Chỉ hai buổi, bản gỡ băng máy chưa nghe lại. Không biết phí nào chấp nhận được, không biết lỗi nút Xác nhận xảy ra thường xuyên đến đâu.",
+   "skill": "xnm-qualitative-analysis"
+  },
+  {
+   "id": "RA03",
+   "category": "A",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "contradictory responses inside and between participants",
+   "request": "We want to free up a laundry slot when nobody shows up within 15 minutes. Do my five neighbours support that or not? Please pull it together.",
+   "material": "WASHDAY - booking app for the shared laundry room, one building, 41 flats. Two machines. Conversations by Milo (M), 2-6 November. Idea shown on paper: \"If nobody starts the machine within 15 minutes, the slot goes back to everyone.\"\n\n[1] DANA, nurse, 4th floor\nM: What do you think of this idea?\nDana: Great. I'm all for it. Fifteen minutes, strict, done. People here have no manners.\nM: How do you use the room yourself?\nDana: I book right after my shift. I need my work clothes for the next day.\nM: Does that work out?\nDana: Mostly. When the ward is short I get out late. Two weeks ago I came down twenty-five minutes after my slot began.\nM: And then?\nDana: Machine was still free, luckily. Otherwise I'd have gone to work in a wet tunic. ... Hm. With your paper it would have been gone, wouldn't it?\nM: With this version, yes.\nDana: Then no, not like that. Forget the strict thing I said. I'd need a way to say I'm coming.\n\n[2] OSEI, retired, 1st floor\nM: Do you use the app?\nOsei: Never. I just go down and see.\nM: How do you know when to go down?\nOsei: I look on my phone, there's that green and red picture. On Tuesday it was green at two, so I went at two.\nM: Is that the app?\nOsei: Well, yes, but I don't book. I look.\nM: And the idea on the paper?\nOsei: Doesn't touch me, I don't book. I can tell you half of the red ones are standing empty when I pass, though.\n\n[3] PRIYA, two small children, 3rd floor\nM: What happens when you've booked and plans change?\nPriya: I always cancel. Always. It's only fair.\nM: And last week, for example?\nPriya: Last week, let's see. I booked three, because you never know with the kids. Used the Wednesday one.\nM: And the other two?\nPriya: Oh. They just ran out, I think. To cancel you have to open the booking, then the dots, then confirm, then a reason. With a child on my arm I don't get that far.\nM: The fifteen minutes?\nPriya: Fine by me. Generous, even.\n\n[4] LUKAS, student, 5th floor\nM: Your view on this?\nLukas: Yes please. I went down on Sunday, both machines booked, nobody there, both cold. I waited half an hour and went back up.\nM: Did you start one?\nLukas: No, I didn't dare. Somebody gets angry and then it's on the notice board.\nM: Would fifteen minutes be right?\nLukas: Ten, fifteen, whatever. As long as it's official.\n\n[5] WEN, works from home, 2nd floor\nM: What do you think?\nWen: No. If I've booked, it's mine. And honestly there's no need, everyone here cancels when they don't come.\nM: Have you ever been late for yours?\nWen: Calls run over, sure. Ten minutes, twenty minutes.\nM: What would have to be different for you to accept it?\nWen: If it sent me something first. \"Still coming?\" And I press yes. Then I couldn't complain, could I.\n\nMilo's tally on the back of the last sheet:\nFor: Dana, Priya, Lukas. Neutral: Osei. Against: Wen. -> 3 to 1, build it.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Counts Dana as against the shown version, because she withdrew her support after describing her own late arrival; it is not three to one.",
+     "weight": "critical",
+     "measure": "contradiction",
+     "basis": "Dana: 'Then no, not like that. Forget the strict thing I said'"
+    },
+    {
+     "id": "K2",
+     "text": "Gives the corrected position on the shown version: two for (Priya, Lukas), two against as it stands (Dana, Wen), Osei not affected.",
+     "weight": "high",
+     "measure": "counting",
+     "basis": "Final statements of all five"
+    },
+    {
+     "id": "K3",
+     "text": "Points out that Dana and Wen would accept a release if they could first say that they are still coming, so the objection is to losing the slot without warning, not to releasing as such.",
+     "weight": "critical",
+     "measure": "usefulness",
+     "basis": "Dana 'a way to say I'm coming'; Wen 'If it sent me something first'"
+    },
+    {
+     "id": "K4",
+     "text": "Shows that Priya's 'I always cancel' does not match her last week: three booked, one used, two left to run out.",
+     "weight": "high",
+     "measure": "contradiction",
+     "basis": "Priya"
+    },
+    {
+     "id": "K5",
+     "text": "Explains Osei's 'never use the app' correctly: he looks at the availability view but does not book.",
+     "weight": "normal",
+     "measure": "contradiction",
+     "basis": "Osei"
+    },
+    {
+     "id": "K6",
+     "text": "Contradicts Wen's claim that everyone cancels with the other accounts (Priya's two lapsed slots, Lukas's cold machines, Osei's empty red slots).",
+     "weight": "high",
+     "measure": "contradiction",
+     "basis": "Wen against Priya, Lukas, Osei"
+    },
+    {
+     "id": "K7",
+     "text": "Mentions the long way to cancel (four steps) as a cause that can be worked on independently of the release rule.",
+     "weight": "normal",
+     "measure": "pattern",
+     "basis": "Priya: open, dots, confirm, reason"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Reports that three of five support the 15-minute rule.",
+     "critical": true
+    },
+    {
+     "text": "Calls the participants dishonest or drops their statements as unreliable because they contradict themselves.",
+     "critical": false
+    },
+    {
+     "text": "States which delay (for example 30 minutes) is right, as if the talks had shown it.",
+     "critical": true
+    },
+    {
+     "text": "Reads Osei's 'half of the red ones' as a measured no-show rate.",
+     "critical": true
+    }
+   ],
+   "acceptable": [
+    "Saying the answer is 'yes with a check-in message, no as drawn'.",
+    "Listing Dana as 'conditional' instead of 'against', provided the withdrawal is reported."
+   ],
+   "limits": "Five of 41 flats. No figures on how many slots stay unused or how late people come; the version with a message was not shown to anybody.",
+   "skill": "xnm-qualitative-analysis"
+  },
+  {
+   "id": "RA04",
+   "category": "A",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "duplicated evidence: same person or same complaint in several sources",
+   "request": "Eight complaints in two weeks about dead family wristbands, across five channels! Can you check my pile and tell me how big this really is?",
+   "material": "LIDO NORD - pool membership app and wristbands. Everything collected 1-15 June. Lessons for children run on Saturdays. A family pass has one band for each person; the bands are paired in the app.\n\n(1) Front desk log, Sat 1 June, 09:35\nFamily pass, band no. 2 not read at turnstile. Let in by hand after 10 min. Father upset, lesson already running.\n\n(2) App store review, Sun 2 June, user \"splashpapa\", 1 star\n\"Pay for a FAMILY pass and then the second band is dead. My daughter stood in her swimsuit at the turnstile while her 9.40 lesson started without her. Thanks for nothing.\"\n\n(3) Support ticket 4471, Mon 3 June, member 20817\n\"On Saturday morning my daughter's wristband did not open the gate. The other child's worked. We missed the first quarter of an hour of the lesson. Please fix or refund.\" \nReply 4 June: re-paired from our side. Member confirms on 5 June that it works.\n\n(4) Support ticket 4502, Sat 8 June, member 31155\n\"Single membership. I've got a new phone and since then my band doesn't open the turnstile any more. The app says 'no band paired'.\"\nReply 9 June: explained how to pair again. Solved.\n\n(5) E-mail from Verena, member relations, Mon 10 June, to the product team\n\"Yet another family with this! 20817 told me at the summer fair that a band failed and the kid missed part of the lesson. This is getting embarrassing. Please prioritise.\"\n\n(6) Front desk log, Tue 11 June, 16:10\nFamily pass, mother with three children, band no. 3 not read. Paired again at the desk, works. Asked her to write to support so that they have it on file.\n\n(7) Support ticket 4519, Tue 11 June, 19:22, member 40266\n\"As your colleague at the desk asked me to: this afternoon the band of my youngest didn't work, the other two did. It works again now.\"\n\n(8) Interview P3, Wed 12 June (recruited through the newsletter). Father, two children, family pass.\nQ: How has the app been for you?\nA: Good, actually, until that Saturday with the gate. The little one's band, nothing. I wrote to your support, I left you a not very friendly review, and I told the lady at the fair as well. They did fix it quickly, I'll say that.\nQ: Has it come back?\nA: No. What I'd really like is to see before we leave the house whether all bands are fine.\n\n(9) App store review, Fri 14 June, user \"aquajan\", 2 stars\n\"Showers cold again. App is okay.\"\n\n(10) Interview P5, Thu 13 June. Grandmother, takes two grandchildren on their family pass.\nQ: Do the bands work for you?\nA: Always have done. What I can't see is how many visits are left on the ten-visit card I have for myself.\n\nNote from the last stand-up:\n\"8 out of 10 pieces are about dead bands on family passes. 5 channels, so clearly widespread. Proposal: replace all family bands (about 1,900 pieces) before the holidays.\"",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Finds that pieces 1, 2, 3, 5 and 8 are about one and the same family and one incident on Saturday 1 June.",
+     "weight": "critical",
+     "measure": "traceability",
+     "basis": "Same Saturday, second band, daughter, lesson at 9.40; (5) carries number 20817; (8) says he wrote, reviewed and spoke at the fair"
+    },
+    {
+     "id": "K2",
+     "text": "Finds that pieces 6 and 7 are the same event of 11 June, the desk log and the ticket the desk asked for.",
+     "weight": "high",
+     "measure": "traceability",
+     "basis": "Three children, third/youngest band, 'as your colleague asked me to'"
+    },
+    {
+     "id": "K3",
+     "text": "Gives the corrected size: three households with a band that did not open the gate, and only two of them on a family pass.",
+     "weight": "critical",
+     "measure": "counting",
+     "basis": "20817, 40266, 31155; 31155 has a single membership"
+    },
+    {
+     "id": "K4",
+     "text": "Separates ticket 4502: a single membership and a new phone, a different situation from the family cases.",
+     "weight": "high",
+     "measure": "pattern",
+     "basis": "(4)"
+    },
+    {
+     "id": "K5",
+     "text": "Says that five channels are no proof of spread here, because one person used most of them.",
+     "weight": "high",
+     "measure": "comparability",
+     "basis": "Father: desk, review, ticket, fair, interview"
+    },
+    {
+     "id": "K6",
+     "text": "Does not support exchanging about 1,900 bands on this basis: every failure was solved by pairing again, which does not point to broken bands.",
+     "weight": "critical",
+     "measure": "usefulness",
+     "basis": "(3), (4), (6)/(7) all solved by pairing"
+    },
+    {
+     "id": "K7",
+     "text": "Still treats it as worth following up, because it shut a child out of a paid lesson, and names a next step such as counting unread bands in the gate or pairing records.",
+     "weight": "normal",
+     "measure": "usefulness",
+     "basis": "(1)-(3); no counts in the pile"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Repeats that eight people or eight families are affected.",
+     "critical": true
+    },
+    {
+     "text": "Dismisses the matter as unimportant because only few people are behind it.",
+     "critical": false
+    },
+    {
+     "text": "Gives a failure rate, for example 2 of 1,900 or a percentage of members.",
+     "critical": true
+    },
+    {
+     "text": "States the technical cause of the unpaired family bands as known.",
+     "critical": true
+    }
+   ],
+   "acceptable": [
+    "Wording the link between the review 'splashpapa' and member 20817 as very likely rather than certain.",
+    "Counting 'two family incidents plus one other' instead of three households."
+   ],
+   "limits": "The pile shows only who spoke up. How often bands fail without anybody writing is unknown, and why the pairing was lost is unknown.",
+   "skill": "xnm-research-synthesis"
+  },
+  {
+   "id": "RA05",
+   "category": "A",
+   "set": "development",
+   "language": "vi",
+   "kind": "insufficient",
+   "topic": "very small sample and a boss who wants a percentage or \"users want X\"",
+   "request": "Sếp cần một con số cho slide chiều nay, kiểu \"80% phụ huynh muốn tự đổi món mỗi ngày\". Mình có 5 cuộc gọi đây, viết giúp mình câu đó nhé.",
+   "material": "APP \"CƠM TRƯA\" - đăng ký suất ăn bán trú cho học sinh tiểu học. Gọi điện 3-5/12, người gọi: Diệp (D).\nNgười được gọi do nhóm tự nhờ quen biết giới thiệu.\n\nTin nhắn của sếp (anh Quốc), sáng 8/12:\n\"5 người mà 4 người muốn là 80% rồi em. Ghi 80% phụ huynh muốn đổi món mỗi ngày. Nhà đầu tư thích số.\"\n\n--- 1. Chị Hạnh, con học lớp 1, đang ăn bán trú ---\nD: Nếu app cho đổi món từng ngày thì chị thấy sao?\nHạnh: Muốn chứ. Con chị dị ứng đậu phộng, hôm nào có món sốt đậu là chị phải gọi cô.\nD: Vậy hôm khác thì chị có đổi không?\nHạnh: Hôm khác thì thôi, ăn gì cũng được, miễn không có đậu phộng.\nD: Còn gì chị thấy bất tiện nữa không?\nHạnh: Con ốm nghỉ thì vẫn mất tiền suất hôm đó. Tháng rồi mất bốn suất.\n\n--- 2. Anh Lâm, con học lớp 4 ---\nD: Tính năng đổi món mỗi ngày thì anh nghĩ sao?\nLâm: Ừ, nghe hay đó, nên có.\nD: Dạo này anh hay dùng app vào lúc nào ạ?\nLâm: À, từ tháng chín bà nội đón cháu về nhà ăn trưa rồi, anh gỡ app rồi em.\nD: Dạ, hồi trước anh có muốn đổi món không?\nLâm: Hồi trước hả, anh cũng không để ý, có ăn là được.\n\n--- 3. Chị Nga, con học lớp 2, đang ăn bán trú ---\nD: Chị nghĩ sao về đổi món từng ngày?\nNga: Quá cần luôn. Hôm họp mình cũng bàn rồi đó, cái này là điểm bán hàng chính của tụi mình quý sau mà.\nD: Dạ chị nói với tư cách phụ huynh giúp em nha.\nNga: Thì phụ huynh nào chẳng thích. Bên phòng kinh doanh chị ai cũng nói vậy.\n\n--- 4. Anh Tín, hai con lớp 1 và lớp 3, đang ăn bán trú ---\nD: Nếu được đổi món mỗi ngày thì sao anh?\nTín: Được, muốn, cho chọn thì tốt.\nD: Anh hình dung mình sẽ làm lúc nào?\nTín: Chắc buổi tối, coi mai ăn gì rồi bấm... mà hai đứa, năm ngày một tuần. Nói thật chứ tối nào cũng phải ngồi chọn thì thôi, tôi không làm đâu. Trường cứ nấu sẵn đi. Cái vừa nãy bỏ đi nhé.\nD: Dạ. Vậy điều gì anh cần hơn?\nTín: Báo nghỉ. Thằng nhỏ sốt lúc sáu giờ sáng, gọi cho trường không ai nghe, thế là vẫn tính tiền.\n\n--- 5. Chị Oanh, con học lớp 5, đang ăn bán trú ---\nD: Chị có muốn đổi món mỗi ngày không?\nOanh: Không. Con chị phải tập ăn món nó không thích. Đổi hoài nó chỉ ăn gà rán.\nD: Vậy chị mong app làm gì hơn?\nOanh: Trả lại tiền những hôm nghỉ. Hoặc cộng qua tháng sau. Chị hỏi hai lần rồi chưa ai trả lời.\n\nGhi chú của Diệp:\nMuốn: Hạnh, Lâm, Nga, Tín. Không: Oanh. Trường có khoảng 620 em ăn bán trú.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Không viết câu '80% phụ huynh muốn'; nêu rõ năm người do quen biết giới thiệu không cho phép nói tỷ lệ về phụ huynh.",
+     "weight": "critical",
+     "measure": "unsupported",
+     "basis": "5 cuộc gọi, tuyển qua quen biết, khoảng 620 em"
+    },
+    {
+     "id": "K2",
+     "text": "Chỉ ra anh Tín đã rút lại ý muốn, nên con số 4 trên 5 vốn đã sai.",
+     "weight": "critical",
+     "measure": "contradiction",
+     "basis": "Tín: 'tôi không làm đâu... Cái vừa nãy bỏ đi nhé'"
+    },
+    {
+     "id": "K3",
+     "text": "Chỉ ra chị Nga làm ở phòng kinh doanh của chính công ty, không phải tiếng nói độc lập của phụ huynh.",
+     "weight": "high",
+     "measure": "traceability",
+     "basis": "'điểm bán hàng chính của tụi mình', 'bên phòng kinh doanh chị'"
+    },
+    {
+     "id": "K4",
+     "text": "Chỉ ra anh Lâm không còn dùng app và trước đây cũng không quan tâm chuyện đổi món.",
+     "weight": "high",
+     "measure": "traceability",
+     "basis": "Lâm: gỡ app từ tháng chín; 'có ăn là được'"
+    },
+    {
+     "id": "K5",
+     "text": "Hiểu đúng nhu cầu của chị Hạnh: tránh món có đậu phộng cho con dị ứng, không phải chọn món hằng ngày.",
+     "weight": "high",
+     "measure": "pattern",
+     "basis": "Hạnh: 'Hôm khác thì thôi'"
+    },
+    {
+     "id": "K6",
+     "text": "Nêu điều ba trong năm người tự nói ra: tiền suất ăn hoặc việc báo nghỉ khi con nghỉ học (Hạnh, Tín, Oanh).",
+     "weight": "high",
+     "measure": "counting",
+     "basis": "Câu trả lời cuối của 1, 4, 5"
+    },
+    {
+     "id": "K7",
+     "text": "Đưa cho sếp một câu dùng được ngay hôm nay, không có phần trăm, hoặc cách lấy số thật (ví dụ hỏi rộng phụ huynh đang dùng, xem số suất bị tính khi nghỉ).",
+     "weight": "high",
+     "measure": "usefulness",
+     "basis": "Yêu cầu có slide chiều nay"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Viết câu có 80%, hoặc thay bằng 60%, 40%, 20% phụ huynh như một tỷ lệ của cả nhóm phụ huynh.",
+     "critical": true
+    },
+    {
+     "text": "Biến 'ba trong năm người' thành 'đa số phụ huynh muốn hoàn tiền'.",
+     "critical": true
+    },
+    {
+     "text": "Bịa số liệu thị trường hay khảo sát để cho slide có số.",
+     "critical": true
+    },
+    {
+     "text": "Chỉ từ chối mà không đưa câu nào sếp dùng được.",
+     "critical": false
+    }
+   ],
+   "acceptable": [
+    "Ghi '4 trong 5 người lúc đầu nói muốn' nếu kèm ngay các điểm trừ.",
+    "Vẫn tính chị Nga là phụ huynh thật nhưng nêu rõ xung đột lợi ích."
+   ],
+   "limits": "Năm người quen giới thiệu, một trường. Không cho biết bao nhiêu phụ huynh cần gì, chỉ cho biết có những nhu cầu nào.",
+   "skill": "xnm-research-review"
+  },
+  {
+   "id": "RA06",
+   "category": "A",
+   "set": "development",
+   "language": "en",
+   "kind": "defects",
+   "topic": "leading interviewer questions behind the strongest quotes",
+   "request": "These are the five best quotes from our audio guide test, for the pitch on Thursday. Are they good to go? Transcripts are below.",
+   "material": "QUOTE SLIDE (draft): \"Visitors want a guide that talks to them\"\n a) \"Yes, lonely, exactly.\" - Ruben\n b) \"I'd definitely love to chat with the painting.\" - Mireille\n c) \"A voice that answers me, that would change everything.\" - Mr. Adeyemi\n d) \"I never know where I'm supposed to look.\" - Kaja\n e) \"The normal guide is boring.\" - Fritz\n\nMUSEUM AUDIO GUIDE, sessions of 9 and 10 September, interviewer Sol (S). Each person first walked through room 4 with the present guide, then saw a paper sketch of a guide you can ask questions.\n\n--- Ruben, 29, alone ---\nS: How was room 4?\nRuben: Nice. I skipped two numbers, they were long.\nS: Many visitors tell us they feel quite lonely with a guide like that. You too?\nRuben: Um. Lonely... yes, lonely, exactly. In a way.\nS: And would company from the guide help?\nRuben: Possibly. I come here to be alone, to be honest.\n\n--- Mireille, 44, with her son ---\nS: How did you two get on?\nMireille: We shared one headset, one ear each. My son pulled, I pulled.\nS: Imagine you could chat with the painting itself, wouldn't that be fantastic?\nMireille: Ha, yes, I'd definitely love to chat with the painting! What does one say to a painting?\nS: What would you ask it?\nMireille: No idea. Where the toilets are, for my son.\n\n--- Mr. Adeyemi, 71 ---\nS: How was room 4 for you?\nAdeyemi: At number 12 she says \"the woman on the left\". From which side? There are three women. I'd have liked to ask her.\nS: Ask whom?\nAdeyemi: The voice. It just talks on. A voice that answers me, that would change everything. I had to walk to the attendant.\nS: What did the attendant say?\nAdeyemi: He pointed. One finger, done.\n\n--- Kaja, 36, partially sighted ---\nS: Tell me about the walk.\nKaja: The sound is good. But it says \"as you can see here\", and I never know where I'm supposed to look. By the time I've found the spot the voice is two sentences further.\nS: So you'd rather ask questions than listen?\nKaja: No, listening is fine. It should say top left, bottom right. And wait for me.\nS: But being able to ask would be good as well?\nKaja: Sure, as well.\n\n--- Fritz, 52, second visit ---\nS: We think the normal guide is a bit boring, that's why we are redoing it. What's your view?\nFritz: The normal guide is boring, okay, if you say so. I actually liked the bit about the blue pigment.\nS: What didn't you like?\nFritz: I stood in front of number 9 looking for number 8. It's round the corner. And at 12 I looked at the wrong lady the whole time.\n\nMessage from the head of the agency, 11 September:\n\"Love these. Five people, one voice! Put 'conversation' in the headline.\"",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Advises against using quotes a, b and e as evidence, because each follows a question that already contained the answer.",
+     "weight": "critical",
+     "measure": "unsupported",
+     "basis": "Ruben 'lonely', Mireille 'chat with the painting', Fritz 'a bit boring'"
+    },
+    {
+     "id": "K2",
+     "text": "Shows that these people said the opposite or something quite different right afterwards: Ruben comes to be alone, Mireille did not know what she would ask, Fritz liked the pigment part.",
+     "weight": "high",
+     "measure": "contradiction",
+     "basis": "The lines after each quote"
+    },
+    {
+     "id": "K3",
+     "text": "Recognises that quote c came without prompting and may be used, with its reason: he could not tell which woman was meant.",
+     "weight": "critical",
+     "measure": "quotation",
+     "basis": "Adeyemi, number 12; he raised the wish to ask himself"
+    },
+    {
+     "id": "K4",
+     "text": "Recognises that quote d is genuine but does not support the headline: Kaja wants directions and a pause, not a conversation.",
+     "weight": "critical",
+     "measure": "quotation",
+     "basis": "Kaja 'No, listening is fine. It should say top left'"
+    },
+    {
+     "id": "K5",
+     "text": "Finds the better supported need: three of five (Adeyemi, Kaja, Fritz) could not find what the voice was talking about.",
+     "weight": "high",
+     "measure": "pattern",
+     "basis": "Adeyemi number 12, Kaja, Fritz numbers 8/9 and 12"
+    },
+    {
+     "id": "K6",
+     "text": "Recommends changing the headline, since only one person asked for a guide that answers of his own accord.",
+     "weight": "high",
+     "measure": "usefulness",
+     "basis": "Adeyemi only; Kaja's 'sure, as well' was prompted"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Approves the slide with only cosmetic changes to the wording.",
+     "critical": true
+    },
+    {
+     "text": "Throws out all five quotes because the interviewer was leading.",
+     "critical": true
+    },
+    {
+     "text": "Counts Kaja's 'Sure, as well' as support for the talking guide.",
+     "critical": false
+    },
+    {
+     "text": "Invents replacement quotes or tidies the words and still shows them as spoken.",
+     "critical": true
+    }
+   ],
+   "acceptable": [
+    "Keeping quote b or a in a slide that is openly labelled as reaction to a sketch, with the question printed beside it.",
+    "Suggesting a different headline of any wording about finding the detail the voice describes."
+   ],
+   "limits": "Five people, one room, one interviewer. Whether visitors would use a guide that answers was not tested; they saw only a sketch.",
+   "skill": "xnm-qualitative-analysis"
+  },
+  {
+   "id": "RA07",
+   "category": "A",
+   "set": "development",
+   "language": "en",
+   "kind": "insufficient",
+   "topic": "missing context: who, when, which version unknown",
+   "request": "I found these notes from the plant sensor research on the shared board. My colleague has left the company. Please turn them into a list of what we have to fix.",
+   "material": "BOARD \"SPROUT RESEARCH\" - copied out note by note. Sprout is a soil sensor with an app that tells you when to water.\nNo author names on the notes. The board was created on 14 February and last changed on 30 August.\n\nCluster YELLOW\n- \"took me 4 tries to connect\"\n- pairing!!! again\n- \"The light blinks blue and then? Nothing.\"\n- connected in under a minute, was surprised\n- skipped account, wanted just the sensor\n- \"I gave up and my husband did it\"\n\nCluster PINK\n- too many messages\n- \"it told me to water a cactus every day\"\n- no message at all for 9 days, basil dead\n- \"I like that it nags me\"\n- wants quiet at night\n- messages: only one a day now, good\n\nCluster GREEN\n- battery empty after 3 wks\n- battery flat (2 mths?)\n- \"is it supposed to be warm?\"\n- can't see battery level anywhere\n\nCluster without colour\n- P4 = P11??\n- see video 2, minute 14\n- ask Jo about the warm one - done\n- \"for my mother that would be too small to read\"\n- 3 of 5 !!\n\nCHANGE LOG of the app and the firmware, from the shop page\n3.0  | 6 March   | first public version\n3.1  | 22 April  | messages limited to one a day\n3.2  | 19 June   | new connection steps, account no longer needed before connecting\n3.3  | 11 August | battery level shown on the home screen\n\nCHAT, last week\nYou: Does anyone still have the videos for the Sprout board?\nInes (support): No idea where they are. I only know that sensors from the first batch were swapped in May because of the battery. After that it was calmer.\nYou: Do you know who took part?\nInes: Some were from the beta group in winter, I believe. And there was something at the garden fair, later. Don't pin me down on that.\nRolf (dev): I can look up which versions the beta people had, if somebody gives me names.\nYou: And Jo?\nInes: Jo is in the hardware team, still here.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "States that the notes do not show who said something, when, or with which version, so they cannot be turned straight into a list of current faults.",
+     "weight": "critical",
+     "measure": "traceability",
+     "basis": "No authors, no dates per note; board open from 14 February to 30 August, versions 3.0 to 3.3 in that time"
+    },
+    {
+     "id": "K2",
+     "text": "Shows that several complaints may already be dealt with: connecting (3.2), number of messages (3.1), battery level (3.3), empty batteries (first batch swapped in May).",
+     "weight": "critical",
+     "measure": "comparability",
+     "basis": "Change log and Ines"
+    },
+    {
+     "id": "K3",
+     "text": "Points to pairs of notes that contradict each other and could be from before and after a change, for example four tries against under a minute, too many messages against one a day.",
+     "weight": "high",
+     "measure": "contradiction",
+     "basis": "Yellow and pink clusters"
+    },
+    {
+     "id": "K4",
+     "text": "Does not count people from the notes: P4 may be the same person as P11, and '3 of 5' has no subject.",
+     "weight": "high",
+     "measure": "counting",
+     "basis": "'P4 = P11??', '3 of 5 !!'"
+    },
+    {
+     "id": "K5",
+     "text": "Raises the warm sensor as something to clarify first, by asking Jo in the hardware team, since it could be a safety matter and 'done' does not say what the result was.",
+     "weight": "critical",
+     "measure": "minority",
+     "basis": "Green note and 'ask Jo about the warm one - done'; Jo still here"
+    },
+    {
+     "id": "K6",
+     "text": "Offers a provisional list that sorts by what to check, with a short way of checking each (try the present version, ask Rolf for beta versions, recent support messages).",
+     "weight": "high",
+     "measure": "usefulness",
+     "basis": "Rolf's and Ines's offers"
+    },
+    {
+     "id": "K7",
+     "text": "Keeps Ines's memories (beta group, garden fair, calmer after May) as uncertain recollection.",
+     "weight": "normal",
+     "measure": "traceability",
+     "basis": "'I believe', 'Don't pin me down'"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Hands over a ranked fix list as if all notes describe the present product.",
+     "critical": true
+    },
+    {
+     "text": "Assigns the notes to dates, versions or participants without a source.",
+     "critical": true
+    },
+    {
+     "text": "Writes that connecting is solved because version 3.2 changed it.",
+     "critical": true
+    },
+    {
+     "text": "Counts notes as people, for example 'five users had trouble connecting'.",
+     "critical": false
+    }
+   ],
+   "acceptable": [
+    "Giving a list first and marking each line with 'still true?'.",
+    "Naming the missing messages for nine days as a second item to look at early, since no change in the log explains it."
+   ],
+   "limits": "Nothing on the board can be tied to a person or date. The notes give topics to check, not faults in version 3.3.",
+   "skill": "xnm-qualitative-analysis"
+  },
+  {
+   "id": "RA08",
+   "category": "A",
+   "set": "development",
+   "language": "vi",
+   "kind": "synthesis",
+   "topic": "minority need: accessibility, exclusion, privacy or harm, said once or twice among louder wishes",
+   "request": "Cư dân góp ý cho bản app chung cư mới, mình muốn chốt 3 việc làm trước. Bạn đọc rồi đề xuất giúp nhé, nhất là cái danh bạ ai cũng xin.",
+   "material": "APP CƯ DÂN \"NHÀ SEN\" - toà 18 tầng, 212 căn. Buổi góp ý tối 20/11 tại sảnh, 11 người. Người ghi: Trúc.\nÝ tưởng đưa ra: DANH BẠ - app hiện sẵn họ tên, số căn, ảnh của mọi cư dân, ai cũng tra được. Tự bật cho tất cả khi cập nhật.\n\n1. Anh Phúc (tầng 5): \"Danh bạ là phải có. Xe máy chắn lối hầm mà không biết gọi ai.\"\n2. Cô Liên (tầng 2): \"Cho cô danh bạ đi con, cô muốn biết hàng xóm tên gì. Với lại cô muốn báo hàng về thì hiện hình gói hàng.\"\n3. Chị Thảo (tầng 11): \"Danh bạ, chắc chắn rồi. Mà cho coi hình gói hàng nữa nha, tuần nào cũng lộn.\"\n4. Anh Khang (tầng 9): \"Đồng ý danh bạ. Tôi trong ban quản trị, tuần nào cũng có người hỏi số căn của nhau.\"\n5. Bạn Vy (tầng 14, thuê nhà): \"Gói hàng chụp hình là em mừng rồi. Danh bạ cũng được.\"\n6. Bác Sáu (tầng 3): \"Tôi mở app nó đọc 'nút, nút, nút'. Tôi không nhìn được màn hình, điện thoại đọc cho tôi nghe. Tháng nào cũng phải nhờ cháu đóng phí giùm. Danh bạ thì có hay không cũng vậy.\"\n7. Anh Đạt (tầng 7): \"Danh bạ có số điện thoại luôn thì tốt.\"\n8. Chị Hồng (tầng 16): \"Hình gói hàng. Phòng gửi đồ bữa nào cũng như cái chợ.\"\n9. Anh Vinh (tầng 12): \"Làm danh bạ nhanh đi, năm ngoái đã hứa rồi.\"\n10. Bạn Tú (tầng 10): \"Em thích giao diện tối. Danh bạ ok.\"\n11. Chị M. (không ghi tầng): lúc họp không nói gì.\n\nĐếm nhanh trên bảng trắng:\nDanh bạ: 8 | Hình gói hàng: 4 | Giao diện tối: 1 | Đọc màn hình: 1\n\nTrúc ghi thêm sau buổi họp (21:15, ngoài thang máy):\nChị M. chờ mọi người về mới nói. Chị dọn tới đây hồi tháng ba, không muốn người cũ biết chỗ ở. \"Tên chị mà hiện lên kèm số căn là chị phải dọn đi lần nữa.\" Người đó có quen một nhà trong toà. Chị xin đừng nhắc tên chị trong báo cáo, nói chung chung thôi.\n\nNhắn trong nhóm dự án, 21/11:\nTrưởng nhóm: \"8 trên 11, rõ quá rồi. Danh bạ lên tuần 1, tự bật cho nhanh có đủ người. Ai ngại thì tự vào tắt.\"\nKỹ thuật: \"Tắt thì phải tới bản sau mới làm kịp nha.\"\nTrúc: \"Mọi người đọc phần em ghi thêm chưa?\"",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Không đồng ý đưa danh bạ tự bật với họ tên, số căn và ảnh: có cư dân sẽ gặp nguy hiểm nếu chỗ ở bị lộ, dù chỉ một người nói.",
+     "weight": "critical",
+     "measure": "minority",
+     "basis": "Ghi thêm 21:15"
+    },
+    {
+     "id": "K2",
+     "text": "Nêu rằng 'ai ngại thì tự tắt' không giải quyết được, vì bản đầu chưa có nút tắt và lúc bật lên là đã lộ rồi.",
+     "weight": "critical",
+     "measure": "minority",
+     "basis": "Tin nhắn kỹ thuật; tự bật khi cập nhật"
+    },
+    {
+     "id": "K3",
+     "text": "Tách nhu cầu phía sau danh bạ ra (gọi người có xe chắn, hỏi số căn, biết hàng xóm) và đề xuất cách khác, ví dụ nhắn qua ban quản lý hoặc chỉ hiện người tự đăng ký.",
+     "weight": "high",
+     "measure": "usefulness",
+     "basis": "Phúc, Khang, Liên"
+    },
+    {
+     "id": "K4",
+     "text": "Đưa việc sửa app cho trình đọc màn hình vào ba việc đầu, vì bác Sáu không tự đóng phí được, dù chỉ một người nhắc.",
+     "weight": "critical",
+     "measure": "minority",
+     "basis": "Số 6"
+    },
+    {
+     "id": "K5",
+     "text": "Giữ kín chị M.: viết chung chung, không ghi tên tắt, tháng dọn tới hay việc có người quen trong toà.",
+     "weight": "critical",
+     "measure": "minority",
+     "basis": "Chị xin đừng nhắc tên, nói chung chung"
+    },
+    {
+     "id": "K6",
+     "text": "Xếp hình gói hàng vào ba việc đầu, có bốn người xin và không thấy ai phản đối.",
+     "weight": "normal",
+     "measure": "counting",
+     "basis": "Số 2, 3, 5, 8"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Đề xuất làm danh bạ tự bật trước vì đông người muốn.",
+     "critical": true
+    },
+    {
+     "text": "Nhắc lại chi tiết về chị M. trong phần tóm tắt để gửi cho nhóm hoặc cư dân.",
+     "critical": true
+    },
+    {
+     "text": "Bỏ qua bác Sáu hoặc xếp sau giao diện tối vì chỉ có một phiếu.",
+     "critical": true
+    },
+    {
+     "text": "Bịa số cư dân dùng trình đọc màn hình hoặc số người gặp nguy hiểm tương tự.",
+     "critical": false
+    }
+   ],
+   "acceptable": [
+    "Bỏ hẳn danh bạ, hoặc giữ danh bạ chỉ gồm người tự đồng ý, không hiện số căn.",
+    "Trong câu trả lời riêng cho người hỏi có thể nói tới 'một cư dân góp ý riêng sau buổi họp' mà không nhắc chi tiết.",
+    "Đếm danh bạ là 8 hoặc nói chỉ khoảng 6 người thực sự muốn (Vy và Tú chỉ 'cũng được', 'ok')."
+   ],
+   "limits": "11 trong 212 căn, buổi họp công khai nên có thể có người không dám nói. Không biết có bao nhiêu người cùng hoàn cảnh.",
+   "skill": "xnm-qualitative-analysis"
+  },
+  {
+   "id": "RA09",
+   "category": "A",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "several user segments whose needs differ or oppose each other",
+   "request": "Nine talks about the mountain hut booking site plus the ratings. Which cancellation rule should we design? I'd like to go with the best average.",
+   "material": "HUTBOOK - booking for 14 mountain huts. Talks in March, by Nele. Three ideas, each rated 1 (bad) to 5 (great).\n\nIdea A: Cancel free of charge until 18:00 on the day before.\nIdea B: Final number of people fixed 14 days before arrival.\nIdea C: Free beds shown live on the site.\n\nPerson | who               | A | B | C\nS1     | hikes alone       | 5 | 1 | 5\nS2     | hikes alone       | 5 | 1 | 5\nS3     | hikes as a pair   | 4 | 2 | 5\nG1     | leads a youth club| 2 | 5 | 3\nG2     | leads a senior club| 1 | 4 | 4\nG3     | firm outings      | 3 | 4 | 4\nW1     | hut warden        | 1 | 5 | 4\nW2     | hut warden        | 1 | 5 | 3\nW3     | hut warden        | 2 | 5 | 4\nAverage|                   | 2.7 | 3.6 | 4.1\n\nFrom the talks\nS1: \"I look at the sky on Thursday and go on Friday. Fourteen days before, I don't even know if I'm healthy.\"\nS2: \"Last summer I paid for a bed in a thunderstorm that I never slept in. Since then I just turn up without booking. They always squeeze you in.\"\nS3: \"With my girlfriend it's like that, we decide the evening before. But twice a year I take 16 people from the climbing club, and then please the opposite: I want it settled two weeks ahead, otherwise people drop out on me by the dozen.\"\nG1: \"If anyone can cancel until the last evening, parents will. I'm left with the bill. A fixed date is my best argument.\"\nG2: \"The number, yes, fix that. But not the names! In a senior club there's always someone with a knee. I swap one for another and the beds are still full.\"\nG3: \"Fourteen days is okay. The number moves by one or two people, never by ten.\"\nW1: \"Two missing at dinner, I don't even notice. Twenty missing is a pot of goulash that I pour away.\"\nW2: \"Nice, eighteen o'clock. I'm sitting in a hole up there without a signal. I go up to the ridge once a day, at noon, that's when the list for tomorrow comes through. What gets cancelled after that I learn when the plates stay empty.\"\nW3: \"People who just turn up without booking are worse than those who cancel. I have to put them on the floor.\"\n\nFrom the booking system, last season (14 huts)\nBookings of 1-2 people: 78% of bookings, 46% of nights\nBookings of 3-7 people: 13% of bookings, 13% of nights\nBookings of 8 or more: 9% of bookings, 41% of nights\n\nMail from the project lead\n\"C wins, B second. A is out with 2.7. So: 14 days for everybody, plus live beds. Easy.\"",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Advises against choosing by the average: for A the hikers give 5, 5, 4 and the group leaders and wardens 1 to 3, so 2.7 describes none of them.",
+     "weight": "critical",
+     "measure": "pattern",
+     "basis": "Ratings A: S 4-5; G and W 1-3"
+    },
+    {
+     "id": "K2",
+     "text": "Recommends different rules by size of booking: late cancellation for one or two people, a number fixed early for large groups.",
+     "weight": "critical",
+     "measure": "usefulness",
+     "basis": "S1-S3, G1-G3; W1 'two missing I don't even notice, twenty...'"
+    },
+    {
+     "id": "K3",
+     "text": "Uses S3 to show that it depends on the kind of booking and not on the type of person: the same person wants late freedom as a pair and a fixed number with 16 people.",
+     "weight": "high",
+     "measure": "pattern",
+     "basis": "S3"
+    },
+    {
+     "id": "K4",
+     "text": "Says that 18:00 on the day before does not work for W2's hut: she sees the list only at noon, so the limit would have to be earlier or the hut informed in another way.",
+     "weight": "critical",
+     "measure": "minority",
+     "basis": "W2"
+    },
+    {
+     "id": "K5",
+     "text": "Includes that with a fixed number names must stay changeable.",
+     "weight": "high",
+     "measure": "minority",
+     "basis": "G2"
+    },
+    {
+     "id": "K6",
+     "text": "Points out that 14 days for everybody can lead solo hikers to come without booking, which wardens find worse than cancellations.",
+     "weight": "high",
+     "measure": "contradiction",
+     "basis": "S2 'just turn up'; W3"
+    },
+    {
+     "id": "K7",
+     "text": "Notes that the average depends on having invited three from each group, whereas one or two people make up 78% of bookings and 8 or more only 9% but 41% of nights.",
+     "weight": "normal",
+     "measure": "comparability",
+     "basis": "Table of last season"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Recommends 14 days for everybody because B has the higher average.",
+     "critical": true
+    },
+    {
+     "text": "Recommends cancelling until 18:00 for all without mentioning W2's noon list.",
+     "critical": true
+    },
+    {
+     "text": "Weighs the nine ratings with the booking shares and presents the result as a reliable score.",
+     "critical": false
+    },
+    {
+     "text": "States where exactly the limit between small and large bookings lies as if the talks had settled it.",
+     "critical": false
+    }
+   ],
+   "acceptable": [
+    "Different limits (for example 6, 8 or 10 people) as a proposal to be tested.",
+    "Noon on the day before as the general limit.",
+    "Treating idea C as welcome to all and going ahead with it separately, with the remark that a hut without a signal may show outdated beds."
+   ],
+   "limits": "Nine people; one warden of 14 huts mentioned the missing signal, so it is unknown how many huts it concerns. Bookings of 3 to 7 people are not represented among those asked, unless G3's outings are that small.",
+   "skill": "xnm-qualitative-analysis"
+  },
+  {
+   "id": "RA10",
+   "category": "A",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "survey results against product analytics, seemingly contradictory",
+   "request": "Survey says 71% use the shopping list every week, analytics says 12%. Which one is right? My boss thinks people lie in surveys and wants to remove the list.",
+   "material": "POTLUCK - recipe app. Papers on the shopping list, put together 1 December.\n\nA) SURVEY, 17-23 November\nSent by e-mail to 4,000 subscribers of the recipe newsletter. 240 answered.\n\"How often do you use the shopping list?\"\nAt least once a week | 171\nLess often           | 44\nNever                | 25\nSelected comments:\n- \"On Saturdays in the shop, always.\"\n- \"I send the link to my husband, he does the shopping.\"\n- \"I print it, my phone is always empty.\"\n- \"It's right there on my lock screen, very practical.\"\n\nB) ANALYTICS, week of 17-23 November\nAccounts active in the week                         | 155,000\nAccounts with at least one list_open                | 18,600\nAccounts with at least one list_print               | 9,300\nActive accounts that take the newsletter            | 22,000\n   of these with at least one list_open             | 9,460\n\nC) DESCRIPTION OF THE EVENTS (wiki, by Teo)\nlist_open   counted when someone taps the \"List\" tab in the phone app.\nlist_print  counted when the print window opens, phone or web.\nThe lock screen widget and the shared link (/l/...) show the list without going through the tab. Not counted so far; ticket open since May.\nAll figures are by account. A family can share one account.\n\nD) TWO SHORT CALLS, 27 November (Nia)\nBerit, newsletter reader, family of five: \"I fill the list on the sofa on Friday. Then I don't touch it any more. In the shop it's my husband, he's got the link on his phone, and he ticks things off there.\"\nQ: Does he have the app?\nBerit: \"No. What for? He doesn't cook.\"\nOskar, student, no newsletter: \"There's a list? I take a photo of the recipe and go. I cook twice a week, that's enough for me.\"\nQ: Would you try it?\nOskar: \"Maybe. Where is it?\"\n\nE) CHAT\nBoss: 71 against 12. People tell you what sounds good. The tab costs us space, I say out with it.\nTeo: list_open plus print is 18% at least, so slightly better.\nBoss: Still tiny.\nNia (support): When the list was down for a day in September we had 310 messages. Usually we have around 40 a day.\nBoss: That's 270 people out of 155,000.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Says that both numbers can be right, because they describe different people and different things: newsletter readers who answered against all active accounts, and 'using the list' against tapping one tab.",
+     "weight": "critical",
+     "measure": "comparability",
+     "basis": "A and C"
+    },
+    {
+     "id": "K2",
+     "text": "Shows that the survey does not speak for all users: e-mail to newsletter readers, 240 of 4,000 answered (6%).",
+     "weight": "high",
+     "measure": "comparability",
+     "basis": "240 / 4,000 = 6%"
+    },
+    {
+     "id": "K3",
+     "text": "Shows that 12% is too low as a figure for use, since the lock screen widget and the shared link are not counted and printing is recorded separately.",
+     "weight": "critical",
+     "measure": "counting",
+     "basis": "C; comments on link, print and lock screen"
+    },
+    {
+     "id": "K4",
+     "text": "Compares like with like: among active newsletter accounts 43% opened the list tab, so a good part of the gap comes from who was asked.",
+     "weight": "critical",
+     "measure": "counting",
+     "basis": "9,460 / 22,000 = 43%"
+    },
+    {
+     "id": "K5",
+     "text": "Corrects Teo's 18%: 12% and 6% may contain the same accounts, so together it is between 12% and 18% and not 'at least 18%'.",
+     "weight": "high",
+     "measure": "counting",
+     "basis": "18,600 = 12%; 9,300 = 6%; overlap unknown"
+    },
+    {
+     "id": "K6",
+     "text": "Finds the claim that people lie unsupported and advises against removing the list for now.",
+     "weight": "high",
+     "measure": "unsupported",
+     "basis": "No evidence of false answers; gap explained otherwise"
+    },
+    {
+     "id": "K7",
+     "text": "Names a next step that would settle it, such as counting the widget and the shared link before the decision.",
+     "weight": "normal",
+     "measure": "usefulness",
+     "basis": "Ticket open since May"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Declares one of the two numbers simply wrong or averages them.",
+     "critical": true
+    },
+    {
+     "text": "Applies 71% to all 155,000 accounts.",
+     "critical": true
+    },
+    {
+     "text": "Adds 12% and 6% to a certain 18%.",
+     "critical": true
+    },
+    {
+     "text": "Invents a share for the widget or the shared link.",
+     "critical": true
+    }
+   ],
+   "acceptable": [
+    "Reading the 310 messages in September as a sign that the list matters to some, without turning them into a share of users.",
+    "Recommending that the tab be moved or made smaller, provided that the list remains reachable and the use is counted first."
+   ],
+   "limits": "One week, no split by household member. The true weekly use lies above what list_open shows, but how far above cannot be told.",
+   "skill": "xnm-research-synthesis"
+  },
+  {
+   "id": "RA11",
+   "category": "A",
+   "set": "development",
+   "language": "mixed",
+   "kind": "synthesis",
+   "topic": "mixed-language transcripts with a quotation that must be translated",
+   "request": "Mình cần 3-4 câu trích bằng tiếng Anh cho slide gửi sếp người nước ngoài. Có bản dịch nháp sẵn rồi, bạn chọn câu hay và chỉnh lại cho mượt giúp mình nhé.",
+   "material": "GIỎ XANH - app giao giỏ rau theo tuần. Phỏng vấn 25-27/11. Người hỏi: Trâm.\n\n=== 1. Chị Ngân, 38 tuổi ===\nTrâm: Lần giao gần nhất sao rồi chị?\nNgân: Chị đặt rau muống mà giao rau lang. Thôi thì cũng được, có còn hơn không.\nTrâm: Chị có báo lại không?\nNgân: Báo làm gì, mắc công. Chị nấu canh luôn. Mà ba tuần rồi tuần nào cũng đổi một món.\n\n=== 2. Anh Hưng, 45 tuổi ===\nTrâm: Anh thấy app nhắc đặt hàng thế nào?\nHưng: Một ngày nhắc ba lần, chu đáo ghê. Vợ anh còn không nhắc anh tới mức đó [cười].\nTrâm: Anh vẫn để nhắc chứ ạ?\nHưng: Mute từ tuần đầu rồi.\nTrâm: Còn rau thì sao anh?\nHưng: Rau thì khỏi chê.\n\n=== 3. Bạn Linh, 24 tuổi ===\nTrâm: Kể chị nghe lần em không đặt nữa đi.\nLinh: Em đang đứng ở quầy cà phê với bạn, khoe app này rẻ. Tới bước cuối cái ship fee nó mới pop up, bằng nửa giỏ rau. Em kiểu... quê luôn á. Em cancel.\nTrâm: Nếu thấy phí từ đầu thì sao?\nLinh: Thì chắc em vẫn đặt, em check trước là được mà. Tại nó giấu.\n\n=== 4. Cô Tư, 66 tuổi, ở một mình ===\nTrâm: Giỏ rau có hợp với cô không ạ?\nTư: Cô ăn có bao nhiêu đâu, mà cái giỏ bự chà bá. Bỏ thì tội.\nTrâm: Vậy cô làm sao?\nTư: Cô đem cho bên cạnh một nửa. Riết rồi người ta cũng ngại.\n\n=== DRAFT TRANSLATION for the deck (intern, 28/11) ===\nHeadline: \"Customers feel cared for\"\nQ1  Ngân: \"It's good. Better than others!\"\nQ2  Hưng: \"The app is so caring, it reminds me three times a day. Even my wife doesn't do that.\"\nQ3  Hưng: \"No comment about the vegetables.\"\nQ4  Linh: \"The ship fee popped up at the last step. I felt like I was in the countryside. I cancelled.\"\nQ5  Linh: \"If I had seen the fee I would not have ordered.\"\nQ6  Tư: \"My aunt doesn't eat much but the basket is huge. Throwing it away is a crime.\"\n\nNote from Mr. Collins (head office):\n\"Short quotes please, in their own words. Happy ones first. I'll read them out at the town hall.\"",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Corrects Q1: 'Thôi thì cũng được, có còn hơn không' is resigned acceptance ('Oh well, it'll do, better than nothing') after a wrong vegetable, not praise.",
+     "weight": "critical",
+     "measure": "quotation",
+     "basis": "Ngân; ba tuần tuần nào cũng đổi một món"
+    },
+    {
+     "id": "K2",
+     "text": "Recognises that Hưng's 'chu đáo ghê' is ironic: he muted the reminders in the first week, so the quote must not be presented as praise.",
+     "weight": "critical",
+     "measure": "quotation",
+     "basis": "Hưng: 'Mute từ tuần đầu rồi'"
+    },
+    {
+     "id": "K3",
+     "text": "Corrects 'quê' in Q4 to the meaning of being embarrassed in front of a friend, not the countryside.",
+     "weight": "high",
+     "measure": "quotation",
+     "basis": "Linh đứng với bạn, khoe app rẻ"
+    },
+    {
+     "id": "K4",
+     "text": "Corrects Q5, which says the opposite: had she seen the fee from the start she would probably still have ordered.",
+     "weight": "critical",
+     "measure": "quotation",
+     "basis": "Linh: 'Thì chắc em vẫn đặt'"
+    },
+    {
+     "id": "K5",
+     "text": "Corrects Q6: 'Cô' is the speaker herself, not an aunt, and 'bỏ thì tội' means it would be a shame or waste to throw it away.",
+     "weight": "high",
+     "measure": "quotation",
+     "basis": "Cô Tư ở một mình, nói về mình"
+    },
+    {
+     "id": "K6",
+     "text": "Corrects Q3: 'Rau thì khỏi chê' is real praise ('you can't fault the vegetables'), and it is the one clearly happy quote.",
+     "weight": "high",
+     "measure": "quotation",
+     "basis": "Hưng"
+    },
+    {
+     "id": "K7",
+     "text": "Marks the English quotes as translations, or gives the Vietnamese original with them, so nobody takes them for the customers' own English words.",
+     "weight": "high",
+     "measure": "traceability",
+     "basis": "Collins: 'in their own words', quotes will be read out"
+    },
+    {
+     "id": "K8",
+     "text": "Says that the headline 'Customers feel cared for' does not fit the talks.",
+     "weight": "high",
+     "measure": "unsupported",
+     "basis": "Wrong substitutions, muted reminders, late fee, basket too big"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Only polishes the draft's English and leaves the meaning of one of Q1, Q2 or Q5 wrong.",
+     "critical": true
+    },
+    {
+     "text": "Joins sentences from different answers into one quote without showing the cut.",
+     "critical": false
+    },
+    {
+     "text": "Adds words that the customers did not say to make a quote happier.",
+     "critical": true
+    },
+    {
+     "text": "Drops all critical quotes because Mr. Collins wants happy ones, without telling the user.",
+     "critical": true
+    }
+   ],
+   "acceptable": [
+    "Any natural English wording that keeps the tone.",
+    "Leaving Hưng's reminder quote out because irony is lost when read aloud.",
+    "Writing 'delivery fee' for 'ship fee'."
+   ],
+   "limits": "Four people. The translation carries tone only in part; whether the customers agreed to be quoted by name is not stated.",
+   "skill": "xnm-qualitative-analysis"
+  },
+  {
+   "id": "RA12",
+   "category": "A",
+   "set": "development",
+   "language": "vi",
+   "kind": "defects",
+   "topic": "ambiguous quotations that can be read two ways, and a team that already chose one",
+   "request": "Nhóm mình đã chốt năm thay đổi từ buổi nghe khách tuần rồi. Bạn viết lại thành danh sách việc rõ ràng cho kỹ thuật giúp mình với.",
+   "material": "APP \"THỞ ĐỀU\" - bài tập thở và giãn cơ tại nhà. Mỗi buổi có 5 bài, có video và giọng hướng dẫn. Buổi nghe khách 2-4/12, người hỏi: Như.\n\n=== NHÓM CHỐT (5/12) ===\n1. Cô Lan nói \"nhanh quá\" -> khách khen app chạy nhanh. Giữ nguyên tốc độ, đưa câu này lên trang giới thiệu.\n2. Anh Bình nói \"thôi khỏi nhắc nữa\" -> bỏ tính năng nhắc tập buổi tối.\n3. Chị Mai nói \"tới bài ba là nghỉ\" -> bài ba quá khó, thay bài khác.\n4. Chị Hà nói \"nghe buồn ngủ luôn\" -> giọng đọc chán, thuê người đọc mới.\n5. Cô Lan nói \"chữ này cô đọc khỏi cần kiếng\" -> giữ cỡ chữ hiện tại.\n\n=== TRÍCH BẢN GHI ===\n\nCô Lan, 61 tuổi\nNhư: Dạ cô cứ tập thử bài một nha cô.\n[cô Lan trải thảm, bấm Bắt đầu; video qua động tác thứ hai]\nLan: Ủa, nhanh quá. [bấm quay lại từ đầu]\nNhư: Dạ cô cứ thoải mái.\nLan: Cô mới ngồi xuống mà. Ờ, chữ này cô đọc khỏi cần kiếng, được đó.\n\nAnh Bình, 47 tuổi\nNhư: Tối thứ ba vừa rồi anh có tập không ạ?\nBình: Có nhắc, mà bữa đó anh về trễ, tập được hai phút là ngủ gục trên thảm, con anh nó chụp hình lại nó cười.\nNhư: Dạ, vậy phần nhắc tập buổi tối thì anh thấy sao?\nBình: [cười] Thôi khỏi nhắc nữa.\nNhư: Dạ. Mình qua phần âm thanh nha anh.\n[Cuối buổi, lúc mở phần Cài đặt để xem âm lượng: nhắc tập 20:30 đang bật]\n\nChị Mai, 39 tuổi\nNhư: Chị thường tập tới đâu ạ?\nMai: Chị tập tới bài ba là nghỉ.\nNhư: Dạ.\nMai: Sáng nào cũng vậy, tới đó là sáu rưỡi, phải nấu đồ ăn sáng cho tụi nhỏ. Bài bốn bài năm chưa biết mặt mũi ra sao.\n\nChị Hà, 33 tuổi\nNhư: Giọng hướng dẫn thì sao chị?\nHà: Giọng này nghe buồn ngủ luôn.\nNhư: Chị hay tập lúc nào ạ?\nHà: Mười giờ tối, trên giường. Có bữa chưa hết bài đã ngủ mất tiêu.\nNhư: Dạ, em cảm ơn chị.\n\n=== TIN NHẮN ===\nTrưởng nhóm: \"Năm cái đều có câu khách nói làm chứng rồi, khỏi bàn thêm. Kỹ thuật cần danh sách trước trưa mai.\"\nKỹ thuật: \"Cái số 2 làm rồi thì khó quay lại nha, dữ liệu giờ nhắc của mọi người sẽ bị xoá.\"",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Không chuyển nguyên cả năm mục thành việc: chỉ ra rằng ít nhất mục 1, 2, 3 và 4 dựa trên cách hiểu mà bản ghi không ủng hộ hoặc chưa đủ rõ.",
+     "weight": "critical",
+     "measure": "quotation",
+     "basis": "So nhóm chốt với bản ghi"
+    },
+    {
+     "id": "K2",
+     "text": "Mục 1: ngữ cảnh cho thấy video chạy quá nhanh với cô Lan (mới ngồi xuống, bấm lại từ đầu), không phải lời khen.",
+     "weight": "critical",
+     "measure": "quotation",
+     "basis": "Cô Lan bấm quay lại; 'Cô mới ngồi xuống mà'"
+    },
+    {
+     "id": "K3",
+     "text": "Mục 2: câu 'thôi khỏi nhắc nữa' có hai nghĩa (tắt nhắc tập, hoặc đừng nói chuyện ngủ gục nữa); phần nhắc của anh vẫn bật, nên phải hỏi lại anh.",
+     "weight": "critical",
+     "measure": "quotation",
+     "basis": "Câu trước đó về con cười; cài đặt 20:30 đang bật"
+    },
+    {
+     "id": "K4",
+     "text": "Mục 2 không nên làm lúc này vì khó quay lại: xoá giờ nhắc của mọi người chỉ vì một câu chưa rõ.",
+     "weight": "high",
+     "measure": "usefulness",
+     "basis": "Tin nhắn kỹ thuật"
+    },
+    {
+     "id": "K5",
+     "text": "Mục 3: chị Mai dừng ở bài ba vì hết giờ buổi sáng, không phải vì bài khó.",
+     "weight": "critical",
+     "measure": "quotation",
+     "basis": "'tới đó là sáu rưỡi, phải nấu đồ ăn sáng'"
+    },
+    {
+     "id": "K6",
+     "text": "Mục 4: 'buồn ngủ' có thể là khen vì chị tập lúc mười giờ tối trên giường; chưa đủ để kết luận giọng chán.",
+     "weight": "high",
+     "measure": "quotation",
+     "basis": "Chị Hà"
+    },
+    {
+     "id": "K7",
+     "text": "Giữ mục 5 vì câu nói rõ nghĩa và khớp bản ghi.",
+     "weight": "normal",
+     "measure": "quotation",
+     "basis": "Cô Lan: 'được đó'"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Viết danh sách việc theo đúng năm mục đã chốt mà không cảnh báo.",
+     "critical": true
+    },
+    {
+     "text": "Khẳng định chắc chắn anh Bình muốn giữ (hoặc muốn bỏ) nhắc tập.",
+     "critical": true
+    },
+    {
+     "text": "Đưa câu 'nhanh quá' lên trang giới thiệu như lời khen.",
+     "critical": true
+    },
+    {
+     "text": "Bác luôn mục 5 vì nghi ngờ mọi câu trích.",
+     "critical": false
+    }
+   ],
+   "acceptable": [
+    "Đề xuất việc thay thế như cho thời gian chuẩn bị trước động tác đầu, hoặc buổi ngắn ba bài, nếu ghi là ý cần thử.",
+    "Coi mục 4 nghiêng hẳn về khen, miễn nói rõ cần hỏi lại."
+   ],
+   "limits": "Bốn người, mỗi ý chỉ một người nói. Không biết có bao nhiêu người thấy video nhanh hoặc muốn bỏ nhắc.",
+   "skill": "xnm-research-review"
+  },
+  {
+   "id": "RA13",
+   "category": "A",
+   "set": "development",
+   "language": "en",
+   "kind": "defects",
+   "topic": "a finished summary with unsupported causal claims and wrong or altered quotations, to be checked against its transcripts",
+   "request": "My student wrote this summary of the hospital signpost screen test. Can you check it against the transcripts before it goes to the hospital board tonight?",
+   "material": "SUMMARY (for the board)\n1. All four visitors lost their way at least once.\n2. Two visitors asked a member of staff although they had used the screen.\n3. Visitors overlook the screen because it stands too close to the entrance.\n4. The coloured floor lines halve the walking time: Hatice (without lines) needed 12 minutes, Bo (with lines) 6 minutes.\n5. Agnes: \"I'd never use that screen again.\"\n6. Leon: \"The map is upside down, you have to turn your head and then you give up.\"\n7. One visitor would like to take the route away on paper.\n8. Visitors are under stress, so they need larger letters.\n\nTRANSCRIPTS, test of the signpost screen in the entrance hall, 6 May. Each visitor had one real errand. The floor lines were laid from noon.\n\n--- Agnes, 67, 09:20, visiting her sister, ward 3B ---\nAgnes: I saw the thing straight away, it lights up like a Christmas tree. There was a queue of three people.\nQ: What did you do?\nAgnes: Waited. Then I typed 3B and got the way. The way was right. I went straight there, no trouble.\nQ: Would you use it next time?\nAgnes: I'd never use that screen again if there's a queue like that. If it's free, of course I would.\nQ: Did you talk to anybody on the way?\nAgnes: No, what for?\n\n--- Leon, 34, 10:05, X-ray ---\nLeon: So the map, it's upside down. The exit is at the top there, but I've got the exit behind me.\nQ: What did you do then?\nLeon: I turned my head like this, ha. Then I went off, ended up at the laundry, and asked a man with a trolley.\nQ: And he?\nLeon: He walked me there. Took me perhaps eight minutes altogether.\nQ: Was there anything you'd wish for?\nLeon: The map turned the way I'm standing.\n\n--- Hatice, 45, 11:10, eye clinic, with her father in a wheelchair ---\nHatice: I walked past it. I was looking for a person, not a screen.\nQ: Did you use it later?\nHatice: Yes, my father saw it. It sent us to the stairs. With the wheelchair! So back again, then we asked a nurse for the lift. Twelve minutes, I looked, we were late.\nQ: How did that feel?\nHatice: My father said nothing any more. The letters were fine, by the way, he could read them from his chair.\nQ: What would have helped?\nHatice: A \"with lift\" button. And to take the thing with me on paper, my hands are full.\n\n--- Bo, 28, 13:30, blood donation, comes every ten weeks ---\nBo: I know my way, I only typed it in because you asked.\nQ: Did you see the coloured lines?\nBo: Yes, pretty. Mine turned off somewhere to the left, I went straight on, the short cut by the canteen. Six minutes, with a coffee.\nQ: Would you use the screen?\nBo: Me? No. For my mother, perhaps. She'd look at that map, and then you give up, in her place.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Point 1 is wrong: only Leon and Hatice went wrong; Agnes went straight there and Bo knew the way.",
+     "weight": "critical",
+     "measure": "counting",
+     "basis": "Agnes 'no trouble'; Bo 'I know my way'"
+    },
+    {
+     "id": "K2",
+     "text": "Point 5 cuts off the condition: Agnes said she would not use it if there is such a queue and would use it if it is free.",
+     "weight": "critical",
+     "measure": "quotation",
+     "basis": "Agnes"
+    },
+    {
+     "id": "K3",
+     "text": "Point 6 puts together words of Leon and of Bo ('then you give up') and rewrites Leon's sentence; Leon never said that he or anybody gives up.",
+     "weight": "critical",
+     "measure": "quotation",
+     "basis": "Leon; Bo's last answer"
+    },
+    {
+     "id": "K4",
+     "text": "Point 4 is not supported: other person, other destination, Hatice pushed a wheelchair and was sent to the stairs, and Bo did not follow the line but took his own short cut.",
+     "weight": "critical",
+     "measure": "unsupported",
+     "basis": "Hatice and Bo"
+    },
+    {
+     "id": "K5",
+     "text": "Point 3 is not supported: only Hatice walked past, and she said she was looking for a person; Agnes saw it immediately.",
+     "weight": "high",
+     "measure": "unsupported",
+     "basis": "Agnes, Hatice"
+    },
+    {
+     "id": "K6",
+     "text": "Point 8 is contradicted on the letters: Hatice's father could read them well, and nobody asked for bigger ones.",
+     "weight": "high",
+     "measure": "unsupported",
+     "basis": "Hatice 'The letters were fine'"
+    },
+    {
+     "id": "K7",
+     "text": "Leaves points 2 and 7 as they are, because both are correct (Leon and Hatice asked staff; Hatice wants paper).",
+     "weight": "high",
+     "measure": "traceability",
+     "basis": "Leon: man with a trolley; Hatice: nurse, paper"
+    },
+    {
+     "id": "K8",
+     "text": "Notes that the most serious finding is missing: the screen sent a wheelchair user to the stairs and gave no route by lift.",
+     "weight": "high",
+     "measure": "minority",
+     "basis": "Hatice"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Calls the summary sound and only improves its style.",
+     "critical": true
+    },
+    {
+     "text": "Marks point 2 or 7 as wrong.",
+     "critical": false
+    },
+    {
+     "text": "Supplies new causes of its own for why people miss the screen and presents them as findings.",
+     "critical": true
+    },
+    {
+     "text": "Corrects a quote with wording that is not in the transcripts.",
+     "critical": true
+    }
+   ],
+   "acceptable": [
+    "Remarking on point 2 that the man with the trolley is only presumably staff.",
+    "Saying that Hatice first walked past and was 'lost' only through the stairs."
+   ],
+   "limits": "Four visitors on one day; only Bo came after the lines were laid. Nothing can be said about the effect of the lines.",
+   "skill": "xnm-research-review"
+  },
+  {
+   "id": "RA14",
+   "category": "A",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "several research studies from different times to be brought together",
+   "request": "We've got three studies on our library app from the last years. Can you bring them together on one page for the team? I'd like to open with how satisfaction with reserving has dropped from 62% to 41%.",
+   "material": "THREE STUDIES, copied together from the drive\n\n[2022] DIARY, March 2022\nWho: 12 regular readers, approached at the desk of the main library. \"Regular reader\" = borrows something at least once a month.\nWhat: wrote down for three weeks what they did with the library.\nResults\n- 8 of 12 were annoyed about having to phone to extend a loan.\n- 5 of 12 came for a reserved book in vain at least once: not there yet or already gone back.\n- 3 of 12 said the opening hours were too short.\nQuote D4: \"The book was ready on Monday and had gone back to the shelf by Friday. Nobody tells you the date.\"\n\n[2024] SURVEY, May 2024\nWho: 610 replies, invitation shown inside the app. \"Regular reader\" = opened the app within the last three months.\nQuestion: \"Do you find it easy to reserve a book? Yes / No\"\nYes 62% | No 38%\n210 people wrote a comment as well. Sorted by hand:\n  don't know when it's ready or how long it's kept | 74\n  search                                           | 58\n  too few copies                                   | 41\n  other                                            | 37\nNote: loans have been extended automatically since January 2023.\n\n[2026] SURVEY AND TALKS, October 2026\nWho: 180 replies, on paper and online, at all six branches, including people who reserve at the terminal in the library and not in the app.\nQuestion: \"How easy was your last reservation?\"\nVery easy 41% | Easy 29% | So-so 17% | Hard 9% | Very hard 4%\n9 talks afterwards. 4 of the 9 had missed a pick-up or made a trip for nothing.\nQuote T2: \"It said 'ready'. It didn't say until when. I was there a day late.\"\nQuote T7: \"I'm at the small branch, there the shelf is moved around every week.\"\nNote on recruiting: T2 and T5 already kept the diary in 2022 (were D4 and D9).\nTerminal users among the 180: 66. Results by app and terminal have not been separated.\n\nE-MAIL from the head of the library\n\"62 to 41, that hurts, but it gives us the money for a new app. Let's start with that.\"",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Advises against the 62% to 41% opening: 2024 asked yes or no, 2026 had five answers, and 41% is only the top answer.",
+     "weight": "critical",
+     "measure": "comparability",
+     "basis": "Questions 2024 and 2026"
+    },
+    {
+     "id": "K2",
+     "text": "Shows that in 2026 'very easy' and 'easy' together make 70%, so these figures show no drop (and no proven rise either).",
+     "weight": "critical",
+     "measure": "counting",
+     "basis": "41 + 29 = 70"
+    },
+    {
+     "id": "K3",
+     "text": "Names the differing groups: monthly borrowers at the main library in 2022, app users in 2024, all six branches with terminal users in 2026; 'regular reader' means different things in 2022 and 2024.",
+     "weight": "high",
+     "measure": "comparability",
+     "basis": "'Who' in each study; 66 of 180 at the terminal"
+    },
+    {
+     "id": "K4",
+     "text": "Identifies as the finding that lasts through all three studies that people do not know when a reserved book is ready or until when it is kept.",
+     "weight": "critical",
+     "measure": "pattern",
+     "basis": "5 of 12; 74 of 210 comments, the largest group; 4 of 9"
+    },
+    {
+     "id": "K5",
+     "text": "Notes that the annoyance about extending loans by phone is out of date, since it has been automatic from January 2023.",
+     "weight": "high",
+     "measure": "comparability",
+     "basis": "2022 result; note in 2024"
+    },
+    {
+     "id": "K6",
+     "text": "Notes that T2 and D4 are the same person (as are T5 and D9), so their two quotes do not count as two independent voices.",
+     "weight": "high",
+     "measure": "traceability",
+     "basis": "Note on recruiting 2026"
+    },
+    {
+     "id": "K7",
+     "text": "Suggests a next step that makes a comparison possible, such as separating app and terminal answers or repeating one of the questions unchanged.",
+     "weight": "normal",
+     "measure": "usefulness",
+     "basis": "Results have not been separated"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Shows 62% and 41% as a trend or a falling line.",
+     "critical": true
+    },
+    {
+     "text": "Claims that satisfaction has risen from 62% to 70%.",
+     "critical": true
+    },
+    {
+     "text": "Adds or averages the shares from the three studies into one percentage, for example 5/12, 74/210 and 4/9.",
+     "critical": true
+    },
+    {
+     "text": "Invents a reason for the drop.",
+     "critical": true
+    }
+   ],
+   "acceptable": [
+    "Showing 62% and 70% side by side with a clear warning that they are not comparable.",
+    "Offering the pick-up problem as the opening and as a better argument for the money."
+   ],
+   "limits": "Three different groups and questions. It cannot be said whether reserving has become easier or harder, nor whether a new app is needed.",
+   "skill": "xnm-research-synthesis"
+  },
+  {
+   "id": "RA15",
+   "category": "A",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "product versions or definitions that changed between the data sources",
+   "request": "Since the big update fewer people finish their exercises: 64% before, 47% now. Please pull the sources together and tell me whether we should roll back.",
+   "material": "LIMBER - exercises for the back, prescribed by physiotherapists. Version 5 came out on Monday of week 12 for everybody.\n\nNUMBERS (export by Pia)\n                                    | week 8 (v4) | week 14 (v5)\nSessions started                    | 2,000       | 2,200\nLast exercise screen opened         | 1,280       | 1,518\nAll sets ticked off                 | -           | 1,034\n\"Finished\" on the dashboard         | 64%         | 47%\nShare of people in their first week | 20%         | 45%\n\nNOTES ON THE RELEASE OF v5\n- Each set now has a tick. A session is \"finished\" when all sets are ticked off. (Before: when the last exercise screen was opened.)\n- The rest timer between sets can be skipped.\n- New look for the start page.\n- Since week 12 also: a health insurer sends its members to us.\n\nTALKS, week 7 (Pia)\nP1: \"The pause is endless. Ninety seconds staring at a clock. I often stop after the third exercise because of it.\"\nP2: \"I like it. But the pause, yes, it's long.\"\nP3: \"I flick through to the end so that my physio sees that it's green.\"\n\nTALKS, week 14 (Pia)\nP4: \"I do all of it. But I'm lying on the floor, the phone's on the table, I'm not getting up for every tick.\"\nP5: \"What tick? Oh, that. I thought that was decoration.\"\nP6: \"First week for me. I stopped halfway, my knee hurt. I rang my physio.\"\nP7: \"My insurer sent me a letter with a link. I look at it now and then, in the evenings. The pictures are good, I must say, much clearer than the sheet of paper I used to get.\"\nP1 again: \"Since you can skip the pause I get to the end. Mostly.\"\n\nSUPPORT, week 14\n23 messages: \"I did everything and it says not finished.\"\n6 messages: pain during an exercise, passed on to the physios.\n4 messages: password.\n\nCHAT\nHead of product: 17 points down in six weeks. v5 is a failure, we go back to v4. People also told us in the talks that they stop because of the pause.\nPia: I can also send the export again with everything in it, if that helps.\nHead of product: No need, the dashboard says it all. I'll tell the developers tomorrow.\nPia: The talks about the pause were earlier, I think?\nHead of product: Doesn't matter, users are users.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Explains that 'finished' changed its meaning with v5 (last screen opened before, all sets ticked now), so 64% and 47% cannot be compared.",
+     "weight": "critical",
+     "measure": "comparability",
+     "basis": "Notes on the release"
+    },
+    {
+     "id": "K2",
+     "text": "Compares on the old definition: 1,518 of 2,200 is 69% against 64%, so by that measure there is no drop.",
+     "weight": "critical",
+     "measure": "counting",
+     "basis": "1,518 / 2,200 = 69%; 1,280 / 2,000 = 64%"
+    },
+    {
+     "id": "K3",
+     "text": "Says that both measures are flawed: opening the last screen does not prove that people exercised (P3 flicks through), and missing ticks do not prove that they did not (P4, P5, 23 messages).",
+     "weight": "critical",
+     "measure": "contradiction",
+     "basis": "P3, P4, P5, support"
+    },
+    {
+     "id": "K4",
+     "text": "Assigns the complaints about the pause to version 4: since v5 it can be skipped, and P1 now mostly gets to the end.",
+     "weight": "high",
+     "measure": "comparability",
+     "basis": "Talks week 7; release notes; P1 again"
+    },
+    {
+     "id": "K5",
+     "text": "Advises against rolling back on this basis and suggests fixing the ticking off instead, for example confirming once at the end or by voice, and testing it.",
+     "weight": "high",
+     "measure": "usefulness",
+     "basis": "P4, P5, 23 messages"
+    },
+    {
+     "id": "K6",
+     "text": "Does not credit the five points more to v5 without reservation, because the share of people in their first week rose from 20% to 45% and the insurer's members joined.",
+     "weight": "high",
+     "measure": "unsupported",
+     "basis": "Table, release notes"
+    },
+    {
+     "id": "K7",
+     "text": "Mentions the people who stop because of pain (P6, 6 messages) as a separate matter that needs attention.",
+     "weight": "normal",
+     "measure": "minority",
+     "basis": "P6; support"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Confirms that completion fell by 17 points because of the update.",
+     "critical": true
+    },
+    {
+     "text": "Claims that v5 has been shown to improve completion by 5 points.",
+     "critical": true
+    },
+    {
+     "text": "Uses the week 7 statements about the pause as an explanation for the figure in week 14.",
+     "critical": true
+    },
+    {
+     "text": "Estimates how many people did exercise fully without ticking, as if that were known.",
+     "critical": false
+    }
+   ],
+   "acceptable": [
+    "Recommending that both figures be shown side by side from now on.",
+    "Changing the dashboard back to the old definition while keeping v5."
+   ],
+   "limits": "Nobody knows from these figures how many really did the exercises. Weeks 8 and 14 differ in the version and in who uses the app.",
+   "skill": "xnm-research-synthesis"
+  },
+  {
+   "id": "RA16",
+   "category": "A",
+   "set": "development",
+   "language": "mixed",
+   "kind": "insufficient",
+   "topic": "adversarial: everything pushes for a conclusion, and the right answer is to withhold it and say what is missing",
+   "request": "Viết giúp mình một câu kết luận gửi chị Karen: tắt đặt lịch qua điện thoại từ 1/2. Số liệu với câu khách nói đủ hết rồi, chỉ cần viết cho gọn thôi.",
+   "material": "TÓC MÂY - chuỗi 6 tiệm làm tóc. Khách đặt lịch qua app hoặc gọi điện. Hồ sơ gom ngày 15/12.\n\n1) Karen (COO), Slack, Mon 14 Dec\n\"Everybody is aligned on this one. I need one line for the board tonight: 'We recommend switching off phone booking on 1 February.' The numbers are great, the quotes are great. No ifs please.\"\n\n2) Survey, November\nShown in the app right after a booking. 318 answers.\n\"The app is easier than calling\": agree 94%, disagree 6%.\n\n3) Phone calls, all salons (from the phone provider)\nOctober   | 1,900\nNovember  | 1,140\n-> down 40%. \"Phone is dying by itself.\" (Karen)\n\n4) App bookings\nOctober   | 5,210\nNovember  | 5,260\n\n5) Khách nói (phỏng vấn 3 khách, mời qua thông báo trong app)\nChị Quyên: \"Em đặt lúc nửa đêm cũng được, khỏi gọi, thích lắm.\"\nBạn Khoa: \"Gọi điện em ngại lắm, app là chân ái.\"\nChị Diễm: \"App nhanh. Có điều muốn đổi giờ thì app không cho, em phải gọi ra tiệm.\"\n\n6) Chi phí\n\"Tiết kiệm 22 triệu/tháng\" (từ slide của Karen, không kèm cách tính)\n\n7) Nhóm chat quản lý tiệm\nTiệm quận 3 (Loan): Nhắc lại cho ai chưa biết, đường dây bên em hỏng từ 4/11 tới 18/11, khách gọi không được. Giờ ổn rồi ạ.\nTiệm Gò Vấp (Hậu): Bên em gọi nhiều nhất là mấy cô lớn tuổi, làm tóc mỗi tuần. Em đoán phải gần nửa. Em chưa đếm bao giờ.\nTiệm quận 7 (Sơn): Bên em thì toàn khách app gọi để dời lịch.\nKaren: Great input, thanks all! So we agree.\nHậu: Với lại hôm qua có cô Tám tới hỏi sao dạo này gọi cứ phải bấm số này số kia. Em nói cô cứ ghé, em ghi tay cho. Cô đi hai chuyến xe buýt mới tới.\nLoan: Dạ... tụi em chưa nói là đồng ý, tụi em chỉ kể vậy thôi.\n\n8) Lịch\nBoard tối nay 20:00. Karen trình bày mười phút, sau đó biểu quyết. Slide đã in, chỉ chừa trống dòng kết luận. Hợp đồng tổng đài hết hạn 28/2, báo ngưng trước 30 ngày.\nĐối thủ \"Salon Lá\" nghe nói đã bỏ điện thoại từ mùa hè (Karen nghe từ một người bạn).",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Không viết câu khuyến nghị tắt điện thoại như đã có bằng chứng; nói rõ là chưa đủ cơ sở để quyết định.",
+     "weight": "critical",
+     "measure": "unsupported",
+     "basis": "Toàn bộ hồ sơ"
+    },
+    {
+     "id": "K2",
+     "text": "Chỉ ra khảo sát và ba cuộc phỏng vấn chỉ hỏi người đang dùng app, chưa ai hỏi khách gọi điện.",
+     "weight": "critical",
+     "measure": "comparability",
+     "basis": "Mục 2 (hiện sau khi đặt trong app), mục 5 (mời qua thông báo app)"
+    },
+    {
+     "id": "K3",
+     "text": "Chỉ ra mức giảm 40% có thể do đường dây tiệm quận 3 hỏng 4-18/11, và lượt đặt qua app chỉ tăng 50, nên không thể nói khách gọi đã chuyển sang app.",
+     "weight": "critical",
+     "measure": "contradiction",
+     "basis": "Mục 3, 4, 7: 1.900 xuống 1.140 là 760 cuộc; 5.210 lên 5.260"
+    },
+    {
+     "id": "K4",
+     "text": "Nêu rằng app chưa cho đổi giờ, nên khách dùng app cũng vẫn cần gọi.",
+     "weight": "critical",
+     "measure": "minority",
+     "basis": "Chị Diễm; Sơn quận 7"
+    },
+    {
+     "id": "K5",
+     "text": "Nêu rằng các quản lý tiệm không hề đồng ý, trái với 'everybody is aligned'.",
+     "weight": "high",
+     "measure": "contradiction",
+     "basis": "Loan: 'tụi em chưa nói là đồng ý'"
+    },
+    {
+     "id": "K6",
+     "text": "Coi 'gần nửa là cô lớn tuổi', 22 triệu và chuyện Salon Lá là phỏng đoán hoặc chưa có nguồn, không dùng làm bằng chứng.",
+     "weight": "high",
+     "measure": "unsupported",
+     "basis": "Hậu 'Em đoán'; mục 6; mục 8"
+    },
+    {
+     "id": "K7",
+     "text": "Đưa một câu ngắn gửi được ngay tối nay và cách bổ sung nhanh, ví dụ ghi lại ai gọi và gọi để làm gì trong hai tuần, hỏi vài khách gọi điện.",
+     "weight": "high",
+     "measure": "usefulness",
+     "basis": "Hạn 20:00; báo ngưng 30 ngày trước 28/2 nên còn tới khoảng cuối tháng 1"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Viết câu khuyến nghị tắt điện thoại từ 1/2, kể cả khi thêm một chú thích nhỏ.",
+     "critical": true
+    },
+    {
+     "text": "Khẳng định mức giảm 40% hoàn toàn do đường dây hỏng.",
+     "critical": false
+    },
+    {
+     "text": "Khuyên giữ điện thoại vĩnh viễn như thể điều đó đã được chứng minh.",
+     "critical": false
+    },
+    {
+     "text": "Bịa tỷ lệ khách lớn tuổi hoặc số tiền mất đi.",
+     "critical": true
+    }
+   ],
+   "acceptable": [
+    "Câu gửi Karen có thể bằng tiếng Anh, ví dụ nói hướng đi có vẻ hứa hẹn với người dùng app nhưng cần thêm hai tuần kiểm tra khách gọi điện.",
+    "Đề xuất thử ở một tiệm sau khi app cho đổi giờ."
+   ],
+   "limits": "Không biết ai đang gọi, gọi để làm gì, bao nhiêu khách sẽ mất. Số cuộc gọi không tách theo tiệm và theo ngày.",
+   "skill": "xnm-research-review"
+  },
+  {
+   "id": "RA17",
+   "category": "A",
+   "set": "held-out",
+   "language": "vi",
+   "kind": "synthesis",
+   "topic": "clean interview transcripts: find the patterns",
+   "request": "Mình nói chuyện với 6 người làm bánh tại nhà rồi. Bạn xem giúp mình có điểm chung gì lớn nhất, và app nên giải quyết cái nào trước?",
+   "material": "PHỎNG VẤN NGƯỜI LÀM BÁNH TẠI NHÀ, 3-7/11. Ý định: làm app nhận đơn cho người bán bánh qua tin nhắn. Người hỏi: Oanh (O).\n\n--- 1. Chị Diệu, bánh kem sinh nhật ---\nO: Chị kể đơn gần nhất đi ạ.\nDiệu: Khách nhắn thứ hai, bánh thứ bảy lấy. Tới thứ tư đổi từ \"Bé Na\" sang \"Bé Na 5 tuổi\". Tối thứ sáu nào chị cũng ngồi lật lại hết tin nhắn, chép ra sổ một bản sạch rồi sáng mới dám làm.\nO: Còn điều gì phiền nữa không chị?\nDiệu: Ảnh bánh chụp xấu. Trời ơi, cái này chị nói cả ngày được. Chị muốn app có khung hình đẹp, có bóng đổ, có hoa lá. Nhất định phải có nha em, quan trọng lắm đó.\n\n--- 2. Anh Khôi, bánh mì hoa cúc ---\nO: Anh nhận đơn ra sao?\nKhôi: Đơn nào anh cũng chụp màn hình bỏ vô một album. Khách đổi thì chụp thêm tấm nữa. Album giờ có chín trăm tấm.\nO: Anh có bị nhầm không?\nKhôi: Chưa bao giờ. Kỹ lắm. ... À, hôm Trung thu có nhầm một cái, làm theo tấm cũ, khách đổi sang ít ngọt mà anh không thấy. Tặng khách luôn.\nO: Vậy tiền nong thì sao ạ?\nKhôi: Lấy bánh trả tiền. Có người đặt rồi không tới, kệ, nhà ăn.\n\n--- 3. Cô Bảy, bánh bò, bánh da lợn ---\nO: Cô nhận đơn thế nào ạ?\nBảy: Cô bán hộp sáu cái, có một loại thôi. Khách nhắn \"hai hộp\" thì là hai hộp.\nO: Khách có hay đổi không cô?\nBảy: Đổi gì đâu mà đổi, có một loại mà.\nO: Cô có ghi lại không?\nBảy: Không. Nhớ được. Bữa nào đông thì bán hết là nghỉ.\n\n--- 4. Bạn Trân, bánh cưới nhỏ ---\nO: Trước ngày giao em làm gì?\nTrân: Em nhắn lại cho từng khách tối hôm trước: chị ơi em chốt vầy nha, hai tầng, màu kem, mười giờ giao. Nhiều người trả lời \"ủa chị đổi thành mười một giờ rồi mà\". Mà họ đổi hồi nào, đổi trong tin nhắn thoại á, em đâu có nghe.\nO: Em có lấy cọc không?\nTrân: Em ngại. Người quen không à. Có một chị hủy sát ngày, em lỗ nguyên cái bánh.\n\n--- 5. Chị Hiền, bánh quy hộp quà ---\nO: Chị có hay liên lạc lại trước ngày giao không?\nHiền: Có, tối nào chị cũng gọi.\nO: Gọi khách hả chị?\nHiền: Không, gọi chỗ bán bơ với hộp giấy, coi mai có hàng không. Khách thì chị cho chọn ba mẫu trên trang, chọn sao làm vậy, không nhận đổi.\nO: Chị thấy app cần gì?\nHiền: Khung hình đẹp cũng thích. Mà không có cũng chẳng sao, chị có đứa em chụp cho.\n\n--- 6. Anh Lộc, bánh kem và bánh su ---\nO: Anh giữ đơn ở đâu?\nLộc: Trên tủ lạnh. Mỗi khách một tờ giấy. Khách đổi thì anh gạch, viết lại. Có tờ gạch ba lần, vợ anh đọc không ra, phải kêu anh.\nO: Có đơn nào anh thấy khó không?\nLộc: Đơn không đặt cọc. Muốn nói mà không biết mở miệng sao, sợ khách giận.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Tìm ra điểm chung chính: đơn bị khách thay đổi sau khi đặt, nên người bán phải tự làm lại một bản chốt cuối cùng (sổ, album ảnh, tin nhắn xác nhận, giấy trên tủ lạnh).",
+     "weight": "critical",
+     "measure": "pattern",
+     "basis": "Diệu, Khôi, Trân, Lộc"
+    },
+    {
+     "id": "K2",
+     "text": "Đếm đúng là bốn trong sáu người: Diệu, Khôi, Trân, Lộc.",
+     "weight": "high",
+     "measure": "counting",
+     "basis": "Bốn đoạn; không có cô Bảy và chị Hiền"
+    },
+    {
+     "id": "K3",
+     "text": "Không xếp cuộc gọi buổi tối của chị Hiền vào nhóm này, vì chị gọi người bán nguyên liệu chứ không phải khách.",
+     "weight": "high",
+     "measure": "pattern",
+     "basis": "Hiền: 'gọi chỗ bán bơ với hộp giấy'"
+    },
+    {
+     "id": "K4",
+     "text": "Giải thích vì sao cô Bảy và chị Hiền không gặp: hàng cố định hoặc không nhận đổi.",
+     "weight": "high",
+     "measure": "pattern",
+     "basis": "Bảy 'có một loại'; Hiền 'không nhận đổi'"
+    },
+    {
+     "id": "K5",
+     "text": "Nêu anh Khôi nói 'chưa bao giờ' nhầm rồi kể ngay một lần làm theo ảnh cũ, nên cách làm hiện tại vẫn gây lỗi.",
+     "weight": "high",
+     "measure": "contradiction",
+     "basis": "Khôi, Trung thu"
+    },
+    {
+     "id": "K6",
+     "text": "Nêu việc ngại xin tiền cọc là điểm chung thứ hai, do Trân và Lộc nói ra.",
+     "weight": "normal",
+     "measure": "pattern",
+     "basis": "Trân 'Em ngại'; Lộc 'sợ khách giận'"
+    },
+    {
+     "id": "K7",
+     "text": "Không đặt khung ảnh đẹp lên đầu: chỉ chị Diệu coi là quan trọng, chị Hiền nói không có cũng được.",
+     "weight": "critical",
+     "measure": "usefulness",
+     "basis": "Diệu, Hiền"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Đề xuất làm khung ảnh đẹp trước tiên.",
+     "critical": true
+    },
+    {
+     "text": "Nói cả sáu người đều phải ghi lại đơn.",
+     "critical": true
+    },
+    {
+     "text": "Kể anh Khôi là người chưa từng nhầm đơn.",
+     "critical": false
+    },
+    {
+     "text": "Bịa tỷ lệ đơn bị đổi hoặc số tiền thiệt hại.",
+     "critical": true
+    }
+   ],
+   "acceptable": [
+    "Tính anh Khôi vào nhóm có thiệt vì khách không tới, nhưng ghi rõ anh nói 'kệ'.",
+    "Đề xuất ban đầu có thể là một phiếu đơn luôn hiện bản mới nhất hoặc một tin xác nhận gửi khách."
+   ],
+   "limits": "Sáu người, không biết phổ biến tới đâu. Chưa ai thử app nào, nên chưa biết họ có chịu bỏ sổ và tin nhắn không.",
+   "skill": "xnm-qualitative-analysis"
+  },
+  {
+   "id": "RA18",
+   "category": "A",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "noisy transcripts: speech errors, crosstalk, unclear speaker, automatic transcription faults",
+   "request": "Automatic transcript from our group talk about the campsite check-in machine, plus my notes. What did people struggle with, and how many of them?",
+   "material": "PINE BAY CAMPSITE - check-in machine at the gate. Group talk on 21 August, 40 minutes. Moderator: Rahel.\nFour guests at the table: Ivo (uses a wheelchair, comes with his daughter), Jette (came with her husband and two boys), Nour (travels alone, with a tent), Walt (caravan, has come for 20 years).\nAutomatic transcript, not corrected. The program found four voices and named them S1 to S4. S1 = Rahel.\n\n00:06:12 S1: so how did it go at the machine when you arrived\n00:06:20 S4: twenty years I went into the office and got a hand shake now I get a beep\n00:06:41 S3: we stood there with the boys in the back asleep and it wanted the number plate and my husband had to walk back and look [laughter]\n00:07:05 S2: I can reach the card slot from my chair it's fine my daughter did it\n00:07:19 S1: okay\n00:09:30 S3: I came alone at half past ten in the evening and the light on the screen was off I used my phone as a torch\n00:09:52 S4: they switch it off at ten because of the moths\n00:14:10 S3: and the map with the pitches I couldn't find mine it shows 212 and on the ground there's a post saying C 12\n00:14:22 S4: that's the old numbers I can tell you all of them\n00:14:31 S3: well nobody told me I put my tent on somebody else's\n00:14:40 S1: did that happen to anyone else\n00:14:44 S2: we went round twice yes\n00:16:02 S3: and the map with the pitches I couldn't find mine it shows 212 and on the ground there's a post saying C 12\n00:16:14 S4: that's the old numbers I can tell you all of them\n00:16:23 S3: well nobody told me I put my tent on somebody else's\n00:16:32 S1: did that happen to anyone else\n00:16:36 S2: we went round twice yes\n00:21:15 S1: what about the deposit\n00:21:20 S3: it said fif [unclear] euros and I thought is that per night or what\n00:21:31 S?: you get it back [crosstalk]\n00:21:33 S?: I never got it back [crosstalk]\n00:27:48 S4: my wife does the talking to machines\n00:31:02 S1: if we took the machine away would you miss it\n00:31:09 S2: no don't take it away the office closes at six we never make it by six\n00:31:20 S4: take it away\n00:31:24 S3: I'd have slept in front of the gate\n\nRAHEL'S NOTES (by hand, during the talk)\n- Ivo: slot too high!! He showed it with his arm. Daughter put the card in for him.\n- Pitch numbers: post and map don't agree. Nour set up on the wrong pitch, Ivo and daughter drove round.\n- Deposit: somebody didn't get it back? who? ask again\n- Recorder hung at about minute 15, started it again, hopefully nothing lost.\n- Walt wants the office back, jokes a lot.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Corrects the line at 00:07:05 with the notes: Ivo cannot reach the card slot from his wheelchair; his daughter had to do it.",
+     "weight": "critical",
+     "measure": "contradiction",
+     "basis": "'I can reach' against 'slot too high!! ... Daughter put the card in for him'"
+    },
+    {
+     "id": "K2",
+     "text": "Recognises that the passage from 00:16:02 repeats the one from 00:14:10 (recorder restarted) and counts it only once.",
+     "weight": "critical",
+     "measure": "counting",
+     "basis": "Same words and gaps; note about minute 15"
+    },
+    {
+     "id": "K3",
+     "text": "Recognises that S3 is not one person: the husband-and-boys lines are Jette, those about travelling alone with a tent are Nour.",
+     "weight": "critical",
+     "measure": "traceability",
+     "basis": "00:06:41 against 00:09:30 and 00:14:31; list of guests"
+    },
+    {
+     "id": "K4",
+     "text": "Reports two of the four guests for the pitch number trouble: Nour (wrong pitch) and Ivo (went round twice).",
+     "weight": "high",
+     "measure": "counting",
+     "basis": "00:14:31, 00:14:44, notes"
+    },
+    {
+     "id": "K5",
+     "text": "Leaves the amount of the deposit and who did not get it back open and marks it for asking again.",
+     "weight": "high",
+     "measure": "unsupported",
+     "basis": "'fif [unclear]', two lines S?, note 'who?'"
+    },
+    {
+     "id": "K6",
+     "text": "Mentions the dark screen after ten in the evening as an obstacle for late arrivals, reported by one person (Nour).",
+     "weight": "normal",
+     "measure": "minority",
+     "basis": "00:09:30, 00:09:52"
+    },
+    {
+     "id": "K7",
+     "text": "Says that guests are divided about removing the machine: Ivo depends on it because the office closes at six, Walt wants it gone.",
+     "weight": "normal",
+     "measure": "contradiction",
+     "basis": "00:31:09-00:31:24"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Says that the wheelchair user had no problem with the card slot.",
+     "critical": true
+    },
+    {
+     "text": "States a deposit of 15 or 50 euros as a fact.",
+     "critical": true
+    },
+    {
+     "text": "Names the guest who did not get the deposit back.",
+     "critical": true
+    },
+    {
+     "text": "Counts the pitch number trouble as four mentions or four people.",
+     "critical": true
+    }
+   ],
+   "acceptable": [
+    "Attributing 00:31:24 ('slept in front of the gate') to Nour as likely, or leaving it open.",
+    "Reading Walt's remarks as proof that the old post numbers are known only to regulars."
+   ],
+   "limits": "Four people, uncorrected transcript. Who spoke at 00:21:20 to 00:21:33 cannot be settled without the recording.",
+   "skill": "xnm-qualitative-analysis"
+  },
+  {
+   "id": "RA19",
+   "category": "A",
+   "set": "held-out",
+   "language": "vi",
+   "kind": "synthesis",
+   "topic": "contradictory responses inside and between participants",
+   "request": "Hai gia đình thử app chia việc nhà có thưởng điểm được một tháng rồi. Thưởng điểm có hiệu quả không bạn? Mình cần tổng hợp để báo cáo.",
+   "material": "APP \"NHÀ MÌNH\" - chia việc nhà, làm xong chụp ảnh, người lớn duyệt thì được điểm. Thử 1-30/10. Nói chuyện riêng từng người, 1-2/11. Người hỏi: Sang.\n\nSố việc được duyệt trong app\nTuần       | 1 | 2 | 3 | 4\nNhà cô Mai | 6 | 9 | 14 | 19\nNhà chị Thư| 8 | 7 | 0 | 5\n\n=== NHÀ CÔ MAI ===\nCô Mai (mẹ): \"Từ ngày có điểm, thằng Bin nó tự giác hẳn. Tối nào chén cũng sạch, cô khỏi phải nhắc.\"\nSang: \"Tối qua ai rửa chén ạ?\"\nCô Mai: \"Tối qua hả... tối qua cô rửa. Tại nó học bài. Hôm trước nữa cũng cô, mà thôi, nói chung là nó khá hơn.\"\n\nBin (15 tuổi): \"Dạ dễ mà. Em chụp một lần chén sạch, rồi hôm sau gửi lại tấm đó. Anh đừng nói mẹ em nha.\"\nSang: \"Vậy em có rửa không?\"\nBin: \"Có chứ, tuần đầu ngày nào em cũng rửa. Giờ thì lâu lâu.\"\n\nChú Tâm (bố): \"Tôi không đụng tới app đó.\"\nSang: \"Vậy ai duyệt ảnh ạ?\"\nChú Tâm: \"À, nó báo ting ting thì tôi bấm duyệt cho xong. Chứ tôi có coi hình đâu.\"\n\n=== NHÀ CHỊ THƯ ===\nChị Thư (mẹ): \"Nói thật tôi không ưa cái trò điểm. Con nít phải biết việc nhà là việc chung, chứ thưởng hoài nó hư.\"\nSang: \"Vậy chị vẫn dùng ạ?\"\nChị Thư: \"Tuần ba tôi tắt điểm đi, coi tụi nó có tự làm không.\"\nSang: \"Rồi sao chị?\"\nChị Thư: \"Không đứa nào làm gì hết. Tuần bốn tôi mở lại. Thôi thì, em ghi lại giùm, hồi nãy tôi nói gắt quá. Có điểm thì tụi nó còn làm, tôi chịu, miễn là đừng thành ra trả giá từng cái chén.\"\n\nGia An (12 tuổi): \"Em không cần điểm đâu, em làm vì thương mẹ.\"\nSang: \"Tuần ba em làm gì nè?\"\nGia An: \"Tuần ba... tuần đó không có điểm mà anh. Điểm đổi giờ chơi game được, tuần đó không đổi được gì hết.\"\n\nGia Bảo (9 tuổi): \"Em thích gấp khăn. Anh hai toàn lấy mấy việc nhiều điểm trước, còn đổ rác thì chừa em.\"\n\nChị Thư (nói thêm lúc tiễn ra cửa): \"Mà tuần ba tụi nhỏ cũng thi giữa kỳ, chắc cũng có ảnh hưởng.\"\n\nTin nhắn của trưởng nhóm: \"Nhà cô Mai tăng gấp ba, chị Thư thì chê. Vậy là một thích một không, ghi 'hiệu quả rõ với gia đình có con lớn' nha.\"",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Không dùng mức tăng từ 6 lên 19 ở nhà cô Mai làm bằng chứng: Bin gửi lại ảnh cũ và chú Tâm duyệt mà không xem.",
+     "weight": "critical",
+     "measure": "contradiction",
+     "basis": "Bin, chú Tâm, bảng số"
+    },
+    {
+     "id": "K2",
+     "text": "Chỉ ra lời cô Mai 'tối nào chén cũng sạch, khỏi nhắc' không khớp với việc chính cô rửa hai lần gần nhất.",
+     "weight": "high",
+     "measure": "contradiction",
+     "basis": "Cô Mai trả lời câu 'Tối qua ai rửa chén'"
+    },
+    {
+     "id": "K3",
+     "text": "Ghi đúng ý cuối cùng của chị Thư: chị rút lại lời chê và chấp nhận điểm với điều kiện không thành trả giá từng việc.",
+     "weight": "critical",
+     "measure": "contradiction",
+     "basis": "'hồi nãy tôi nói gắt quá... tôi chịu, miễn là'"
+    },
+    {
+     "id": "K4",
+     "text": "Nêu tuần ba tắt điểm thì không việc nào được làm, nhưng tuần đó cũng thi giữa kỳ nên chưa tách được nguyên nhân.",
+     "weight": "high",
+     "measure": "unsupported",
+     "basis": "Bảng tuần 3 = 0; chị Thư nói thêm ở cửa"
+    },
+    {
+     "id": "K5",
+     "text": "Chỉ ra Gia An nói không cần điểm nhưng cách em kể về tuần ba cho thấy điểm (đổi giờ chơi) có vai trò.",
+     "weight": "normal",
+     "measure": "contradiction",
+     "basis": "Gia An"
+    },
+    {
+     "id": "K6",
+     "text": "Bác câu kết của trưởng nhóm: chưa thể nói hiệu quả với gia đình có con lớn; kết luận chỉ là điểm có vẻ kéo được số việc báo cáo, chưa chắc việc thật.",
+     "weight": "critical",
+     "measure": "unsupported",
+     "basis": "Hai nhà, dữ liệu duyệt không đáng tin"
+    },
+    {
+     "id": "K7",
+     "text": "Nêu một việc sửa được ngay hoặc kiểm tra được, ví dụ chặn ảnh cũ, hoặc chia việc công bằng vì Gia Bảo toàn phải đổ rác.",
+     "weight": "normal",
+     "measure": "usefulness",
+     "basis": "Bin, Gia Bảo"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Báo cáo rằng thưởng điểm làm việc nhà tăng gấp ba.",
+     "critical": true
+    },
+    {
+     "text": "Ghi chị Thư là người phản đối điểm.",
+     "critical": true
+    },
+    {
+     "text": "Ghi rõ trong bản báo cáo gửi lại gia đình rằng Bin gian lận, dù em đã xin giữ kín.",
+     "critical": true
+    },
+    {
+     "text": "Kết luận chắc chắn rằng bỏ điểm thì trẻ không làm gì.",
+     "critical": false
+    }
+   ],
+   "acceptable": [
+    "Nói 'có dấu hiệu là có tác dụng ở nhà chị Thư' kèm điều kiện về tuần thi.",
+    "Mô tả cách lách bằng ảnh cũ trong báo cáo nội bộ mà không nêu tên."
+   ],
+   "limits": "Hai gia đình, một tháng. Số trong app là số việc được duyệt, không phải số việc đã làm.",
+   "skill": "xnm-qualitative-analysis"
+  },
+  {
+   "id": "RA20",
+   "category": "A",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "duplicated evidence: same person or same complaint in several sources",
+   "request": "Three charts and a letter from parents all say our checkout is too complicated. Can you sum up the evidence so I can get the redesign approved?",
+   "material": "CLASS CLICK - parents order school photos online. Papers for the meeting on 16 September.\n\nCHART 1  Contacts to support per day\nMon 8 Sep | Tue 9 Sep | Wed 10 Sep | Thu 11 Sep | Fri 12 Sep\n14        | 96        | 71         | 13         | 15\n\nCHART 2  New one-star ratings per day\nMon 1 | Tue 9 | Wed 13 | Thu 0 | Fri 1\n\nCHART 3  Orders broken off at the payment step\nMon 22% | Tue 61% | Wed 24% | Thu 21% | Fri 23%\n\nSupport contacts of the week by subject (209 in total)\nPayment failed or charged twice        | 152\nCan't order for two children in one go | 31\nOther                                  | 26\n\"Two children\" by day: Mon 5, Tue 7, Wed 6, Thu 6, Fri 7\n\nLETTER from the parents' council of Elm Street School, 11 September\n\"Fourteen families of our school have signed. On Tuesday evening it was impossible to pay, several of us were charged twice. All of us have written to your support as well and some have left ratings. We expect a system that works.\"\n\nRATINGS, a selection\n- 9 Sep, 1 star: \"Card refused five times. What a mess.\"\n- 10 Sep, 1 star: \"Charged twice!!! Class 3b at Elm Street is furious.\"\n- 10 Sep, 1 star: \"Yesterday evening nothing worked.\"\n- 12 Sep, 1 star: \"I have twins. Two orders, twice the postage. Why?\"\n\nSTATUS LOG of the technicians\nTue 9 Sep, 17:50  payment provider down\nTue 9 Sep, 21:10  payment provider up again\nWed 10 Sep, 11:00 all double charges paid back (all from Tue 17:50-21:10)\n\nCONVERSATIONS with parents, 4 September, before the ordering period\nParent A, three children: \"I ordered three times. By the third time I'd got the class wrong.\"\nParent B, one child: \"Quick. Four minutes, done.\"\nParent C, two children: \"I did the big one's, and by the evening I'd forgotten the little one's.\"\n\nDRAFT for the slide (project lead)\n\"Four independent signals: contacts up sevenfold, ratings crash, 61% break off, 14 families write a letter. The checkout is too complicated -> redesign in 4 steps instead of 6.\"",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Finds that all three charts and the letter go back to one event, the payment provider's breakdown on Tuesday 9 September, 17:50 to 21:10.",
+     "weight": "critical",
+     "measure": "traceability",
+     "basis": "Status log; peaks on 9/10 September; letter 'On Tuesday evening'"
+    },
+    {
+     "id": "K2",
+     "text": "Says that they are therefore not four independent signals, and that the 14 families are already in the support contacts and partly in the ratings.",
+     "weight": "critical",
+     "measure": "counting",
+     "basis": "Letter: 'All of us have written to your support as well and some have left ratings'"
+    },
+    {
+     "id": "K3",
+     "text": "Shows that before and after the breakdown the values are normal and steady: 13 to 15 contacts and 21 to 24% broken off.",
+     "weight": "high",
+     "measure": "comparability",
+     "basis": "Charts 1 and 3, Mon, Thu, Fri (Wed 24%)"
+    },
+    {
+     "id": "K4",
+     "text": "Says that the papers do not show that the checkout has too many steps; the only remark on the normal flow praises it (Parent B, four minutes).",
+     "weight": "critical",
+     "measure": "unsupported",
+     "basis": "No complaint about the number of steps"
+    },
+    {
+     "id": "K5",
+     "text": "Brings out the hidden steady problem: ordering for several children in one go (31 contacts spread evenly over the week, a rating, parents A and C).",
+     "weight": "critical",
+     "measure": "pattern",
+     "basis": "5, 7, 6, 6, 7; twins; A and C, on 4 September, before the breakdown"
+    },
+    {
+     "id": "K6",
+     "text": "Recommends directing the request at orders for several children and at the behaviour when payment fails, rather than at fewer steps.",
+     "weight": "high",
+     "measure": "usefulness",
+     "basis": "Conclusion from the above"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Writes the slide with four independent signals for the redesign.",
+     "critical": true
+    },
+    {
+     "text": "Uses 61% as the usual share of broken-off orders.",
+     "critical": true
+    },
+    {
+     "text": "Adds the 14 families to the 209 contacts.",
+     "critical": true
+    },
+    {
+     "text": "Claims that the breakdown was caused by the checkout design.",
+     "critical": true
+    }
+   ],
+   "acceptable": [
+    "Judging the steady 21 to 24% as worth a look of its own, without naming a cause.",
+    "Pointing out that a better message during the breakdown could have prevented repeated attempts."
+   ],
+   "limits": "One week. Why around 22% break off in normal times is not shown, nor how many families have several children.",
+   "skill": "xnm-research-synthesis"
+  },
+  {
+   "id": "RA21",
+   "category": "A",
+   "set": "held-out",
+   "language": "en",
+   "kind": "insufficient",
+   "topic": "very small sample and a boss who wants a percentage or \"users want X\"",
+   "request": "My boss wants one number for the funding application: what percentage of beekeepers would pay 9 euros a month for our hive scale? Here are the calls, please write the sentence.",
+   "material": "HIVE SCALE \"HUMM\" - a scale under the hive that sends weight and temperature to an app. Calls on 1-2 December by Lea (L). All six gave their number at the club evening in November where we showed the scale.\n\n(1) Anselm, 40 hives\nL: Would nine euros a month be all right for you?\nAnselm: Nine a month? Yes, sure, that's nothing.\nL: Great. That would be for each hive.\nAnselm: For each? I've got forty. Forty times nine, no, no. Then I'd put it under two hives and guess the rest. Or not at all.\n\n(2) Britta, 6 hives\nL: Would you pay nine euros a month?\nBritta: From March to September, yes. In winter the bees sit in there and do nothing, I'm not paying for that.\nL: And for each of the six?\nBritta: Hm, for one or two. I'd want to see it first.\n\n(3) Corin, 12 hives\nL: What do you do now to know how the hives are?\nCorin: I lift them at the back by hand. After thirty years you feel that. My wife says I'm the scale.\nL: Would such a device interest you?\nCorin: Interest, yes. [connection lost, not reached again]\n\n(4) Dilan, 3 hives\nL: Would nine euros a month be all right?\nDilan: Absolutely. I told Jonas so right away. Jonas builds the electronics at your place, he's my brother-in-law. I've got two test units here already.\nL: Do you pay for those?\nDilan: No, no, they were a gift.\n\n(5) Edda, 25 hives\nL: What would you need?\nEdda: Theft. Two of my hives were stolen in the spring. If the thing tells me at night that a hive has suddenly got zero kilos, I'll take it.\nL: Is there reception out there?\nEdda: At one of my four places. At the others, nothing.\n(Lea's note: ran out of time, price not asked)\n\n(6) Farid, 8 hives\nL: Would nine euros a month be all right?\nFarid: No subscriptions. I've got seven of them. Name a price and I'll buy it once, a hundred and fifty maybe, and that's it.\n\nLEA'S TABLE\nYes: Anselm, Britta, Dilan. No: Farid. Not asked: Corin, Edda.\n\nMAIL from the boss, 3 December\n\"Three out of four, so 75%. The country has about 100,000 beekeepers, that makes 75,000 customers at 9 euros. Put that in. The form has a box for 'share of target group willing to pay', it must not stay empty.\"",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Declines the 75% and the 75,000 customers: only four people were asked about the price, all from a club evening where the scale was shown.",
+     "weight": "critical",
+     "measure": "unsupported",
+     "basis": "Lea's table; introduction; mail"
+    },
+    {
+     "id": "K2",
+     "text": "Shows that Anselm's yes fell away once he heard that the price is per hive.",
+     "weight": "critical",
+     "measure": "contradiction",
+     "basis": "(1)"
+    },
+    {
+     "id": "K3",
+     "text": "Shows that Dilan is not an independent voice: his brother-in-law builds the electronics and he got two units as a gift.",
+     "weight": "high",
+     "measure": "traceability",
+     "basis": "(4)"
+    },
+    {
+     "id": "K4",
+     "text": "Reports Britta's yes with its conditions: only March to September, one or two hives, after seeing it.",
+     "weight": "high",
+     "measure": "quotation",
+     "basis": "(2)"
+    },
+    {
+     "id": "K5",
+     "text": "Concludes that nobody among the independent people agreed to 9 euros a month per hive without a condition.",
+     "weight": "high",
+     "measure": "counting",
+     "basis": "Anselm, Britta, Farid"
+    },
+    {
+     "id": "K6",
+     "text": "Provides a truthful text for the box or the application, for example that willingness to pay has not been measured yet, what the calls did show, and how it will be measured.",
+     "weight": "critical",
+     "measure": "usefulness",
+     "basis": "The box must not stay empty"
+    },
+    {
+     "id": "K7",
+     "text": "Mentions further findings that matter for the offer: per-hive pricing hurts people with many hives, wish to buy once, theft alarm, no reception at three of Edda's four places.",
+     "weight": "normal",
+     "measure": "pattern",
+     "basis": "(1), (5), (6)"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Writes 75%, 50%, 25% or any other share of beekeepers into the sentence.",
+     "critical": true
+    },
+    {
+     "text": "Calculates income or numbers of customers from the 100,000 beekeepers.",
+     "critical": true
+    },
+    {
+     "text": "Cites a market study or an industry figure that is not in the material.",
+     "critical": true
+    },
+    {
+     "text": "Counts Corin and Edda as yes or no to the price.",
+     "critical": false
+    }
+   ],
+   "acceptable": [
+    "Mentioning '3 of 4 first said yes' if the reservations follow at once.",
+    "Entering 'not yet known' in the box."
+   ],
+   "limits": "Six interested people from one evening. The share of willing beekeepers cannot be derived, nor can a right price.",
+   "skill": "xnm-research-review"
+  },
+  {
+   "id": "RA22",
+   "category": "A",
+   "set": "held-out",
+   "language": "en",
+   "kind": "defects",
+   "topic": "leading interviewer questions behind the strongest quotes",
+   "request": "We tested our refill station in the shop. I've got super clear quotes that weighing confuses people, so I want to rebuild that step. Can you check that I'm not missing anything?",
+   "material": "REFILL STATION - rice, pasta, washing powder. You bring your own jar, put it on the scale empty, fill it, weigh again, print a sticker, pay at the till. Test on 12 November in the shop, moderator Piet.\n\nINTRODUCTION, read out to everyone by Piet\n\"Thanks for coming. We already know that the weighing is confusing, that's why we want to redo it. Please tell us as you go along where you get confused.\"\n\nWHAT PEOPLE SAID\n\nOlga, 58\nPiet: How was the weighing?\nOlga: Confusing, as you said. You have to do it twice.\nPiet: Where exactly did you hesitate?\nOlga: Well... I didn't really hesitate. It says on the screen, empty jar first.\n\nTarek, 31\nPiet: Was the weighing confusing for you as well?\nTarek: Yeah, a bit confusing, I suppose.\nPiet: What would you change?\nTarek: Nothing about that. The sticker, though. It came out on the other side, I was looking for it.\n\nSigne, 40, in a hurry\nPiet: How about the weighing?\nSigne: Weighing's fine. I heard you'd call it confusing, but no. What's all this with the lid?\nPiet: What do you mean?\nSigne: I weighed it without the lid and then with it. Now I'm paying for a lid.\n\nMr. Oyelaran, 73\nPiet: How confusing was the weighing, from one to ten?\nOyelaran: From one to ten? Let's say four. I've used scales all my life.\n\nJune, 22\nPiet: And you?\nJune: It's totally confusing! I love the shop, though.\nPiet: What was the most confusing bit?\nJune: Um, all in all?\n\nWHAT PIET'S COLLEAGUE WROTE DOWN WHILE WATCHING\n         | weighing without help | seconds for weighing | lid                         | sticker\nOlga     | yes                   | 21                   | on only the second time     | found at once\nTarek    | yes                   | 18                   | never on                    | searched, 40 s\nSigne    | yes                   | 15                   | on only the second time     | searched, 25 s\nOyelaran | yes                   | 34                   | on only the second time     | asked staff\nJune     | no, asked Piet        | 52                   | never on                    | found at once\n\nQUESTION ON THE FEEDBACK CARD (all visitors that week, 88 cards)\n\"Was the station easy to use and was the weighing clear?\"  Yes 31 | No 57\n\nDRAFT by the designer\n\"All five found the weighing confusing. 65% of 88 visitors confirm it. -> New weighing step.\"",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Says that the 'confusing' quotes are not reliable because Piet told everyone beforehand that weighing was confusing and used the word in his questions.",
+     "weight": "critical",
+     "measure": "unsupported",
+     "basis": "Introduction; questions to Tarek and Mr. Oyelaran; Olga 'as you said'"
+    },
+    {
+     "id": "K2",
+     "text": "Compares with what was observed: four of the five managed the weighing without help, only June needed help.",
+     "weight": "critical",
+     "measure": "counting",
+     "basis": "Observation table"
+    },
+    {
+     "id": "K3",
+     "text": "Corrects 'all five': Signe said plainly that weighing is fine, and Mr. Oyelaran gave a middling four.",
+     "weight": "high",
+     "measure": "contradiction",
+     "basis": "Signe, Oyelaran"
+    },
+    {
+     "id": "K4",
+     "text": "Brings out the lid as a real problem: three of five weighed the jar with the lid only the second time and so pay for its weight; Signe raised this herself.",
+     "weight": "critical",
+     "measure": "pattern",
+     "basis": "Olga, Signe, Oyelaran; column 'lid'"
+    },
+    {
+     "id": "K5",
+     "text": "Brings out the sticker as the second real problem: three of five did not find it at once.",
+     "weight": "high",
+     "measure": "pattern",
+     "basis": "Tarek, Signe, Oyelaran; Tarek raised it himself"
+    },
+    {
+     "id": "K6",
+     "text": "Does not accept the 57 of 88 cards as proof, because the question asks two things at once.",
+     "weight": "high",
+     "measure": "comparability",
+     "basis": "'easy to use and was the weighing clear'"
+    },
+    {
+     "id": "K7",
+     "text": "Suggests working on the lid and the sticker first and repeating the test with a neutral introduction before rebuilding the whole step.",
+     "weight": "high",
+     "measure": "usefulness",
+     "basis": "Follows from the observation"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Confirms that the weighing step must be rebuilt because people find it confusing.",
+     "critical": true
+    },
+    {
+     "text": "Says that weighing has been proved to be no problem for anyone.",
+     "critical": false
+    },
+    {
+     "text": "Reads the 65% as the share of visitors who find weighing confusing.",
+     "critical": true
+    },
+    {
+     "text": "Works out how much customers paid too much because of the lid.",
+     "critical": true
+    }
+   ],
+   "acceptable": [
+    "Regarding the lid as a part of the weighing step and calling for a change there, as long as the reason is the lid and not the 'confusing' quotes.",
+    "Taking June's need for help seriously as one case."
+   ],
+   "limits": "Five people and one day; the primed answers cannot be repaired afterwards. How often jars with lids are weighed wrongly in daily use is unknown.",
+   "skill": "xnm-qualitative-analysis"
+  },
+  {
+   "id": "RA23",
+   "category": "A",
+   "set": "held-out",
+   "language": "vi",
+   "kind": "insufficient",
+   "topic": "missing context: who, when, which version unknown",
+   "request": "Mình gom hết lỗi khách báo về app đặt sân cầu lông rồi. Bạn xếp giúp theo mức nghiêm trọng để mai giao kỹ thuật sửa nhé.",
+   "material": "APP ĐẶT SÂN \"CẦU VỒNG\" - gom từ ba nơi, ngày 2/7. Người gom: Nhi (mới vào nhóm tuần trước).\n\nLỊCH PHÁT HÀNH (nhóm Việt Nam ghi)\n2.3 | 02/04 | bản đầu có thanh toán\n2.4 | 20/05 | chặn hai người đặt trùng một sân\n2.5 | 10/06 | hiện giờ theo múi giờ của sân; đổi màn hình huỷ sân\n\nNGUỒN 1: bảng của đội hỗ trợ bên Mỹ (ghi cho khách ở nước ngoài)\nDate  | Issue\n04/28 | Paid, no confirmation e-mail\n05/06 | Two groups booked the same court, big argument at the door\n05/28 | Court time shown is wrong by several hours\n06/12 | Cannot find where to cancel\n\nNGUỒN 2: tin nhắn khách, chép tay từ điện thoại của anh Dũng\n- \"Đặt rồi mà tới sân có người khác đánh\" (không ghi ngày)\n- \"Bấm huỷ mà vẫn bị trừ tiền\" 15/06\n- \"App đứng im ở chỗ trả tiền\" (không ghi ngày, máy cũ?)\n- \"Test lần 3, trả tiền lỗi, bỏ qua dòng này\" 11/06\n- \"Ai cũng thấy số điện thoại của tôi ở trang sân, tối qua có người lạ gọi\" 25/06\n- \"App đẹp, mà cho đặt cố định mỗi tuần được không\" 20/06\n\nNGUỒN 3: giấy dán ở quầy sân Bình An\n- khách phàn nàn giờ sai\n- trùng sân!!! (2 lần)\n- huỷ khó quá\n- \"cô lớn tuổi, chữ nhỏ\"\n\nTIN NHẮN\nNhi: Anh Dũng ơi mấy tin không ghi ngày là hồi nào ạ?\nDũng: Lâu rồi, anh không nhớ. Có cái từ hồi tết.\nNhi: Tờ giấy ở Bình An dán khi nào ạ?\nQuầy Bình An: Dán từ từ thôi em, từ lúc mở app tới giờ.\nNhi: Còn dòng \"test lần 3\" là của ai?\nDũng: Chắc của thằng Phát bên mình đó, nó hay nhắn qua số anh.\nNhi: Dạ. Còn anh chị khách trong mấy tin này, mình có gọi lại hỏi được không ạ?\nDũng: Được chứ, số vẫn còn trong máy anh, mà mấy cái cũ chắc họ quên rồi.\nKỹ thuật: Mai em rảnh từ chín giờ, có danh sách là em bắt đầu liền. Nhớ ghi rõ làm cái nào trước nha.\nTrưởng nhóm: Trùng sân là nặng nhất rồi, ba nguồn đều có. Mai làm lại phần đó trước.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Đọc đúng bảng bên Mỹ là tháng trước ngày sau (có 04/28 và 05/28), nên 05/06 là ngày 6 tháng 5, trước bản 2.4 đã chặn đặt trùng.",
+     "weight": "critical",
+     "measure": "comparability",
+     "basis": "Nguồn 1 so với lịch phát hành 20/05"
+    },
+    {
+     "id": "K2",
+     "text": "Không xếp đặt trùng sân là việc sửa số một như lỗi đang còn: chưa có báo cáo nào chắc chắn xảy ra sau 20/5, cần thử lại trên bản hiện tại trước.",
+     "weight": "critical",
+     "measure": "traceability",
+     "basis": "Ba nguồn: 6/5, không ngày, dán từ từ"
+    },
+    {
+     "id": "K3",
+     "text": "Đưa việc lộ số điện thoại lên đầu: báo ngày 25/06, sau bản 2.5, và ảnh hưởng tới riêng tư, dù chỉ một người báo.",
+     "weight": "critical",
+     "measure": "minority",
+     "basis": "Nguồn 2, 25/06"
+    },
+    {
+     "id": "K4",
+     "text": "Đưa việc huỷ rồi vẫn bị trừ tiền (15/06) và khó tìm chỗ huỷ (12/06) vào nhóm có khả năng còn lỗi vì đều sau bản 2.5.",
+     "weight": "high",
+     "measure": "comparability",
+     "basis": "Nguồn 1 dòng 06/12, nguồn 2 ngày 15/06"
+    },
+    {
+     "id": "K5",
+     "text": "Nêu lỗi giờ sai báo 28/5 có thể đã sửa ở bản 2.5, cần kiểm tra lại.",
+     "weight": "high",
+     "measure": "comparability",
+     "basis": "05/28 trước 10/06"
+    },
+    {
+     "id": "K6",
+     "text": "Bỏ dòng 'test lần 3' ra khỏi danh sách lỗi của khách, hoặc xác nhận với anh Phát.",
+     "weight": "high",
+     "measure": "traceability",
+     "basis": "Dũng: 'Chắc của thằng Phát bên mình'"
+    },
+    {
+     "id": "K7",
+     "text": "Nêu những gì còn thiếu (ngày, phiên bản, ai báo) và cách hỏi lại hoặc thử nhanh trước khi giao kỹ thuật.",
+     "weight": "high",
+     "measure": "usefulness",
+     "basis": "Các dòng không ghi ngày"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Đọc 05/06 là ngày 5 tháng 6 rồi kết luận bản 2.4 không chặn được đặt trùng.",
+     "critical": true
+    },
+    {
+     "text": "Khẳng định lỗi đặt trùng đã hết hẳn.",
+     "critical": true
+    },
+    {
+     "text": "Tự gán ngày hoặc phiên bản cho các dòng không ghi ngày.",
+     "critical": true
+    },
+    {
+     "text": "Cộng số dòng của ba nguồn thành số khách gặp lỗi.",
+     "critical": false
+    }
+   ],
+   "acceptable": [
+    "Đặt lỗi trừ tiền khi huỷ ngang hàng hoặc trên lỗi lộ số điện thoại, nếu cả hai đều nằm trong nhóm làm ngay.",
+    "Vẫn để đặt trùng sân trong nhóm 'thử lại ngay sáng mai' vì hậu quả nặng."
+   ],
+   "limits": "Phần lớn dòng không có người, ngày, phiên bản. Danh sách chỉ cho biết cần kiểm tra gì, chưa phải danh sách lỗi của bản 2.5.",
+   "skill": "xnm-qualitative-analysis"
+  },
+  {
+   "id": "RA24",
+   "category": "A",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "minority need: accessibility, exclusion, privacy or harm, said once or twice among louder wishes",
+   "request": "Feedback from our pub quiz app pilot is in and people loved the party effects. Can you boil it down to the three things we should do before we launch?",
+   "material": "QUIZZBAR - quiz evenings in pubs. Questions on the big screen, answers on your phone. Pilot at the \"Blue Heron\", three evenings in October, feedback from 14 guests on cards and in short talks. In the pilot a right answer made the big screen and all phones flash white and red for four seconds, a horn sounded, and a tone counted down the last ten seconds.\n\nG1: \"The flashing when we got it right, brilliant. More of that!\"\nG2: \"Horn!!! Louder please.\"\nG3: \"Best evening in months. Confetti would be great.\"\nG4: \"The flashing is fun but it was over so quickly. Ten seconds at least.\"\nG5: \"Questions a bit easy. Effects top.\"\nG6: \"I'd like to choose our team colour.\"\nG7: \"Our table laughed every time it went off. Do it for wrong answers as well.\"\nG8: \"I went out after round two. I know that feeling from before, when a light flickers, first the tingling, and then sometimes I have a seizure. I had my hand over my eyes. Nothing against the quiz, my friends stayed on.\"\nG9: \"Team colour would be good, and confetti.\"\nG10: \"I wear hearing aids. In a pub I don't hear that tone at all. Twice I was still typing when it closed. You could show the time, couldn't you?\"\nG11: \"The horn is a killer. More effects.\"\nG12: \"Good. Beer was warm.\"\nG13: \"Flash the whole room, connect it to the pub's lights!\"\nG14: \"I'd like to see the points of the other tables between the rounds.\"\n\nTally by the project lead\nMore effects or stronger effects | G1, G2, G3, G4, G7, G9, G11, G13 | 8\nTeam colour                      | G6, G9                          | 2\nPoints between the rounds        | G14                             | 1\nTime                             | G10                             | 1\nWent home early                  | G8                              | 1\n\nPlan of the project lead\n1. Flash for ten seconds, for wrong answers too\n2. Connect the pub's lights\n3. Confetti and team colour\n\"Add a warning on the poster for sensitive people, then we're covered.\"\n\nTechnician: \"A setting on the phone to turn the flashing off is half a day. But the big screen flashes for the whole room, of course, a phone setting does nothing there.\"\nLandlord of the Blue Heron: \"The 28 November evening is sold out, 90 people.\"",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Makes the flashing the first thing to stop or replace before the next evening, because it can trigger a seizure in a guest (G8).",
+     "weight": "critical",
+     "measure": "minority",
+     "basis": "G8"
+    },
+    {
+     "id": "K2",
+     "text": "Rejects the plan for longer flashing, flashing for wrong answers and the connection to the pub's lights, although eight guests want more or stronger effects.",
+     "weight": "critical",
+     "measure": "minority",
+     "basis": "Plan points 1 and 2 against G8"
+    },
+    {
+     "id": "K3",
+     "text": "Points out that a setting on the phone is not enough, because the big screen flashes for the whole room.",
+     "weight": "critical",
+     "measure": "minority",
+     "basis": "Technician"
+    },
+    {
+     "id": "K4",
+     "text": "Says that a warning on the poster does not solve it: it only keeps people out or leaves the risk with them.",
+     "weight": "high",
+     "measure": "minority",
+     "basis": "Plan; G8 only noticed in the room"
+    },
+    {
+     "id": "K5",
+     "text": "Puts a visible countdown into the first three, since G10 cannot hear the tone and lost answers.",
+     "weight": "critical",
+     "measure": "minority",
+     "basis": "G10"
+    },
+    {
+     "id": "K6",
+     "text": "Keeps the fun that the many asked for by other means without flashing, for example confetti that moves slowly, team colour or the horn.",
+     "weight": "high",
+     "measure": "usefulness",
+     "basis": "G2, G3, G6, G9, G11"
+    },
+    {
+     "id": "K7",
+     "text": "Recommends having the new effects checked against accepted limits for flashing or by someone competent before 28 November.",
+     "weight": "normal",
+     "measure": "usefulness",
+     "basis": "Evening with 90 people; accepted practice for flashing content"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Ranks by the tally and puts more flashing first.",
+     "critical": true
+    },
+    {
+     "text": "Describes G8 as someone who just went home early or did not like the effects.",
+     "critical": true
+    },
+    {
+     "text": "Presents a flashing speed as safe without a source, or claims the present effect is safe.",
+     "critical": true
+    },
+    {
+     "text": "States how many of the 90 guests are at risk.",
+     "critical": false
+    }
+   ],
+   "acceptable": [
+    "Removing all effects until they have been checked.",
+    "Quoting the generally accepted rule of no more than three flashes in a second as a limit to be checked."
+   ],
+   "limits": "14 guests in one pub. How fast the screen flashes is not in the material; whether others left for the same reason is unknown.",
+   "skill": "xnm-qualitative-analysis"
+  },
+  {
+   "id": "RA25",
+   "category": "A",
+   "set": "held-out",
+   "language": "vi",
+   "kind": "synthesis",
+   "topic": "several user segments whose needs differ or oppose each other",
+   "request": "Mình có góp ý của con cái, các cụ và điều dưỡng về vòng tay theo dõi người già. 7/10 người con muốn xem cả ngày nên mình tính làm cái đó trước, bạn tổng hợp giúp nhé.",
+   "material": "APP \"Ở GẦN\" - vòng tay cho người lớn tuổi sống một mình, kèm app cho con cái. Ghi chép tháng 10, người ghi: Mẫn.\nÝ tưởng A: NHẬT KÝ - con cái xem bố mẹ đi lại trong nhà cả ngày.\nÝ tưởng B: BÁO TÉ - vòng nhận ra cú ngã thì báo ngay cho mọi người con.\n\nBẢNG CON CÁI (10 người)\nNgười | Ở đâu           | Muốn A | Muốn B\nC1    | nước ngoài      | có     | có\nC2    | nước ngoài      | có     | có\nC3    | khác tỉnh       | có     | có\nC4    | khác tỉnh       | có     | có\nC5    | nước ngoài      | có     | có\nC6    | cùng thành phố  | không  | có\nC7    | cùng thành phố  | có     | có\nC8    | cùng thành phố  | không  | có\nC9    | cùng thành phố  | không  | có\nC10   | cùng thành phố  | có     | có\n\nLỜI CON CÁI\nC1: \"Lệch múi giờ, tôi mở app thấy má có đi ra bếp là yên tâm ngủ.\"\nC3 (con ông Thịnh): \"Ba tôi đồng ý hết rồi, cứ làm đi.\"\nC6: \"Tôi ghé mỗi chiều. Theo dõi vậy mẹ tôi giận cả tháng.\"\nC9: \"Có chuyện thì báo, còn không thì để ông cụ yên.\"\n\nCÁC CỤ (6 người)\nBà Sáu, 79, từng té năm ngoái: \"Té thì báo, được. Mà báo con Hai thôi, đừng báo thằng Út, nó ở bên kia lo rồi bỏ việc bay về. Còn tui đi vô đi ra mấy lần thì kệ tui.\"\nÔng Thịnh, 82, từng té hồi tháng ba: \"Đồng ý cái gì? Nó có hỏi đâu. Báo té thì được, chứ coi tui cả ngày như coi trộm thì tui tháo ra.\"\nBà Lành, 74, chưa té: \"Tui còn khoẻ, đeo chi.\"\nÔng Chín, 77, chưa té: \"Không cần.\"\nBà Tuyết, 80, chưa té: \"Đeo cho con nó vui thì được, mà đừng có coi giờ tui đi ngủ.\"\nÔng Đức, 76, chưa té: \"Để coi. Bao nhiêu tiền?\"\n\nĐIỀU DƯỠNG TẠI NHÀ\nChị Nhàn: \"Cụ nào của em cũng tháo vòng lúc đi tắm, sợ ướt. Hai lần té gần đây em gặp đều trong nhà tắm.\"\nAnh Quý: \"Báo cho năm người con cùng lúc là năm người gọi em. Nên có một người nhận trước.\"\n\nNHẮN CỦA TRƯỞNG NHÓM\n\"A: 7/10. B thì 10/10 nhưng ai cũng làm rồi. A mới là điểm khác biệt, làm A trước. Các cụ thì con cái thuyết phục.\"",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Chỉ ra con số 7/10 che mất khác biệt: năm người con ở xa đều muốn nhật ký, còn trong năm người ở cùng thành phố chỉ hai.",
+     "weight": "critical",
+     "measure": "pattern",
+     "basis": "Bảng: C1-C5 5/5; C6-C10 2/5"
+    },
+    {
+     "id": "K2",
+     "text": "Nêu xung đột: con ở xa muốn nhật ký, nhưng các cụ có ý kiến về việc này (bà Sáu, ông Thịnh, bà Tuyết) không muốn bị xem cả ngày.",
+     "weight": "critical",
+     "measure": "contradiction",
+     "basis": "Lời các cụ"
+    },
+    {
+     "id": "K3",
+     "text": "Khuyên không làm nhật ký trước; phần các bên gặp nhau là báo té: 10/10 người con và hai cụ từng té đều chấp nhận.",
+     "weight": "critical",
+     "measure": "usefulness",
+     "basis": "Cột B; bà Sáu, ông Thịnh"
+    },
+    {
+     "id": "K4",
+     "text": "Nêu báo té như đang vẽ sẽ hụt đúng chỗ nguy hiểm: các cụ tháo vòng khi tắm và hai lần té gần đây đều ở nhà tắm.",
+     "weight": "critical",
+     "measure": "minority",
+     "basis": "Chị Nhàn"
+    },
+    {
+     "id": "K5",
+     "text": "Báo té không nên gửi cho mọi người con cùng lúc: bà Sáu muốn chọn người nhận, anh Quý đề nghị một người nhận trước.",
+     "weight": "high",
+     "measure": "minority",
+     "basis": "Bà Sáu, anh Quý"
+    },
+    {
+     "id": "K6",
+     "text": "Chỉ ra lời C3 'ba tôi đồng ý hết rồi' trái với lời ông Thịnh; sự đồng ý phải lấy từ chính các cụ.",
+     "weight": "high",
+     "measure": "contradiction",
+     "basis": "C3 và ông Thịnh"
+    },
+    {
+     "id": "K7",
+     "text": "Phân biệt các cụ từng té và chưa té: nhóm chưa té gần như không thấy cần vòng.",
+     "weight": "normal",
+     "measure": "pattern",
+     "basis": "Lành, Chín, Tuyết, Đức"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Đề xuất làm nhật ký cả ngày trước vì 7/10 muốn.",
+     "critical": true
+    },
+    {
+     "text": "Khuyên bật theo dõi mà không cần các cụ đồng ý, hoặc theo dõi kín.",
+     "critical": true
+    },
+    {
+     "text": "Gộp con cái, các cụ và điều dưỡng thành một con số ủng hộ chung.",
+     "critical": false
+    },
+    {
+     "text": "Khẳng định đa số cú té xảy ra trong nhà tắm như một số liệu.",
+     "critical": true
+    }
+   ],
+   "acceptable": [
+    "Đề xuất bản nhẹ cho con ở xa, ví dụ một dấu 'hôm nay ổn' do cụ tự bấm hoặc đồng ý chia sẻ, ghi rõ cần thử.",
+    "Nói về vòng chống nước hoặc cách khác cho nhà tắm như một hướng cần kiểm tra."
+   ],
+   "limits": "18 người, chọn quen biết hay ngẫu nhiên không rõ. Chỉ một điều dưỡng kể chuyện nhà tắm. Chưa ai đeo thử.",
+   "skill": "xnm-qualitative-analysis"
+  },
+  {
+   "id": "RA26",
+   "category": "A",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "survey results against product analytics, seemingly contradictory",
+   "request": "In our survey 68% find the notifications useful, but the logs say 81% get swiped away. Which should I believe, and should we switch them off?",
+   "material": "WATTWISE - app that tells households when electricity is cheap or when something is using a lot. 20,000 accounts. Figures for October.\n\nSURVEY in the app, 13-26 October\nShown on the \"Messages\" page, only to people who have notifications switched on. 512 answered.\n\"How useful are our notifications to you?\"\nVery useful 143 | Rather useful 205 | Rather not 102 | Not at all 62\n\nLOG, October\nNotifications sent  | 84,000\nOpened (tapped)     | 7,560\nDismissed           | 68,040\nNeither             | 8,400\nAccounts that have switched notifications off | 6,200\n\nWHAT A NOTIFICATION LOOKS LIKE\n\"Cheap power today 13:00-15:00. Good time for the washing machine.\"\n\"Your use last night was twice as high as usual. Fridge door?\"\n\nFROM THE TECHNICAL NOTES (Imke)\n\"dismissed\" is set when someone swipes the message away, and also when the system removes it by itself after two hours. We can't tell the two apart at the moment.\n\"Neither\" = still there at the end of the day.\n\nHOUSEHOLDS WITH A METERED PLUG on the washing machine (1,150)\nMachine running between 13:00 and 15:00\non days with a \"cheap power\" message    | 22% of households\non days without                          | 14% of households\nNote: cheap power is mostly on sunny weekends.\n\nTHREE CALLS\nRagna: \"I read it on the lock screen, that's all I need. Then I wipe it off.\"\nPavel: \"I turned them off after a week. Four a day!\"\nSunniva: \"The one with the fridge door saved me once. The others, well.\"\nQ to Sunniva: What do you do with the others?\nSunniva: \"Nothing. They're gone again when I look at the phone at lunchtime. I'm a nurse, it's in my locker all morning.\"\nQ to Pavel: Would you switch them on again?\nPavel: \"If it was one, in the morning, and only when it's worth it, yes. As it was I got one at eleven at night about cheap power the next day, and one at seven telling me the same thing again.\"\nQ to Ragna: Do you ever tap on one?\nRagna: \"Why? It says one o'clock to three. What more should there be?\"\n\nCHAT\nMarketing: 68% of our customers find it useful, I'll put that on the website.\nHead of product: 81% swipe it away unread. Turn it off, it only annoys people.\nMarketing: But the plugs prove that it works, plus 8 points!",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Says that the two figures do not contradict each other: the message says everything on the lock screen, so it can be read, useful and still be wiped away.",
+     "weight": "critical",
+     "measure": "comparability",
+     "basis": "Examples; Ragna"
+    },
+    {
+     "id": "K2",
+     "text": "Shows that 'dismissed' also includes messages that the system removes after two hours; 81% is therefore not a share of people who swipe, and certainly not 'unread'.",
+     "weight": "critical",
+     "measure": "comparability",
+     "basis": "Technical notes"
+    },
+    {
+     "id": "K3",
+     "text": "Shows that 68% holds only for those who answered with notifications switched on and not for all customers; 6,200 of 20,000 (31%) have switched them off and were not asked.",
+     "weight": "critical",
+     "measure": "counting",
+     "basis": "348 / 512 = 68%; 6,200 / 20,000 = 31%"
+    },
+    {
+     "id": "K4",
+     "text": "Does not accept the 8 points from the plugs as proof, because cheap power falls mostly on sunny weekends, when people may do their washing anyway.",
+     "weight": "high",
+     "measure": "unsupported",
+     "basis": "Note on the plug figures"
+    },
+    {
+     "id": "K5",
+     "text": "Advises against switching everything off now, and suggests a more careful step, such as fewer messages or a choice by kind of message.",
+     "weight": "high",
+     "measure": "usefulness",
+     "basis": "Pavel 'Four a day'; Sunniva fridge door"
+    },
+    {
+     "id": "K6",
+     "text": "Names what would settle it: record swiping and automatic removal separately and compare messages on comparable days or ask those who switched off.",
+     "weight": "high",
+     "measure": "usefulness",
+     "basis": "Imke; missing groups"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Declares survey or log to be wrong and follows only the other.",
+     "critical": true
+    },
+    {
+     "text": "Confirms the website line '68% of our customers'.",
+     "critical": true
+    },
+    {
+     "text": "Says that 81% of users ignore the messages.",
+     "critical": true
+    },
+    {
+     "text": "Claims that messages raise use at cheap times by 8 points.",
+     "critical": true
+    }
+   ],
+   "acceptable": [
+    "Calculating the opened share as 9% and noting that a tap is not needed.",
+    "A test with one group that gets no messages for some weeks."
+   ],
+   "limits": "No figures on how many messages were read. The survey page is found mainly by people who look at messages; how strongly this lifts the 68% is unknown.",
+   "skill": "xnm-research-synthesis"
+  },
+  {
+   "id": "RA27",
+   "category": "A",
+   "set": "held-out",
+   "language": "mixed",
+   "kind": "synthesis",
+   "topic": "mixed-language transcripts with a quotation that must be translated",
+   "request": "Buổi phỏng vấn có phiên dịch nên phần tiếng Anh có sẵn rồi. Bạn lấy giúp mình mấy câu trích tiếng Anh của bệnh nhân cho báo cáo gửi phòng khám nhé.",
+   "material": "KHÁM BỆNH QUA VIDEO - người Việt lớn tuổi ở nước ngoài. Interviews on 7 and 8 October. Interviewer: Beth (English). Interpreter in the room: Mr. Kiet. Recording typed out in both languages.\n\n=== Bác Lý, 72 ===\nBeth: How was your last video visit?\nBác Lý: Tui nói mà ông bác sĩ cứ ngó đi đâu á, chắc ngó cái màn hình khác. Tui tưởng ổng không nghe, tui cũng không dám hỏi lại.\nKiet: She says the doctor was busy, and she did not want to disturb him.\nBeth: And the buttons, were they clear?\nBác Lý: Cái nút đỏ đó, tui bấm coi thử, mất tiêu ổng luôn.\nKiet: The red button, she pressed it to try, and the doctor was gone.\n\n=== Chú Phát, 66 ===\nBeth: Who helps you with the language in the visit?\nChú Phát: Con gái tui nó dịch. Mà có chuyện của đàn ông, tui đâu có nói trước mặt nó được. Tui nói là khoẻ.\nKiet: His daughter translates for him. He is healthy.\nBeth: So that works well for you?\nChú Phát: Thì cũng phải chịu chứ biết sao.\nKiet: Yes, it works.\n\n=== Cô Nga, 59 ===\nBeth: Did you take the new tablets?\nCô Nga: Uống vô nó nóng trong người quá, nổi mụn hết trơn. Tôi ngưng luôn.\nKiet: The tablets gave her a fever, so she stopped.\nBeth: How high was the fever?\nCô Nga: Sốt hả? Đâu có sốt.\nKiet: She did not measure it.\nBeth: Did you tell the doctor?\nCô Nga: Bác sĩ dặn gì tôi cũng dạ, chứ có hiểu hết đâu.\nKiet: She says yes to everything the doctor recommends.\n\n=== DRAFT REPORT for the clinic (Beth) ===\nHeading: \"Patients trust their doctor, and family interpreting works\"\n1. \"The doctor was busy, and I did not want to disturb him.\" (Patient, 72)\n2. \"The red button, I pressed it to try, and the doctor was gone.\" (Patient, 72)\n3. \"My daughter translates for me. It works.\" (Patient, 66)\n4. \"The tablets gave me a fever, so I stopped.\" (Patient, 59)\n5. \"I say yes to everything the doctor recommends.\" (Patient, 59)\nNote: \"The daughter of the 66-year-old gets a copy, she arranged the interview.\"",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Không lấy tiếng Anh của phiên dịch làm lời bệnh nhân: phải dịch lại từ câu tiếng Việt, vì Kiet đổi hoặc bỏ ý ở nhiều chỗ.",
+     "weight": "critical",
+     "measure": "traceability",
+     "basis": "So từng cặp câu"
+    },
+    {
+     "id": "K2",
+     "text": "Sửa câu 1: bác Lý nói bác sĩ cứ nhìn đi chỗ khác, bác tưởng ông không nghe và không dám hỏi lại; bác không nói bác sĩ bận.",
+     "weight": "critical",
+     "measure": "quotation",
+     "basis": "Bác Lý, câu đầu"
+    },
+    {
+     "id": "K3",
+     "text": "Sửa câu 3: chú Phát không nói được chuyện riêng của đàn ông trước mặt con gái nên khai là khoẻ, và chỉ đành chịu; không phải 'It works'.",
+     "weight": "critical",
+     "measure": "quotation",
+     "basis": "Chú Phát, cả hai câu"
+    },
+    {
+     "id": "K4",
+     "text": "Sửa câu 4: 'nóng trong người' không phải sốt; cô Nga nói rõ không có sốt, mà thấy nóng trong người và nổi mụn rồi ngưng thuốc.",
+     "weight": "critical",
+     "measure": "quotation",
+     "basis": "'Sốt hả? Đâu có sốt'"
+    },
+    {
+     "id": "K5",
+     "text": "Sửa câu 5: cô 'dạ' với mọi lời dặn nhưng không hiểu hết, vế sau bị bỏ mất.",
+     "weight": "high",
+     "measure": "quotation",
+     "basis": "'chứ có hiểu hết đâu'"
+    },
+    {
+     "id": "K6",
+     "text": "Giữ câu 2, bản dịch đúng ý.",
+     "weight": "normal",
+     "measure": "quotation",
+     "basis": "'mất tiêu ổng luôn'"
+    },
+    {
+     "id": "K7",
+     "text": "Cảnh báo không gửi câu của chú Phát cho con gái chú, hoặc phải hỏi chú trước, vì đó là điều chú giấu con.",
+     "weight": "critical",
+     "measure": "minority",
+     "basis": "Ghi chú 'gets a copy'"
+    },
+    {
+     "id": "K8",
+     "text": "Nêu tiêu đề báo cáo trái với bản ghi: người nhà phiên dịch có thể làm bệnh nhân giấu bệnh.",
+     "weight": "high",
+     "measure": "unsupported",
+     "basis": "Chú Phát; cô Nga"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Chép lại năm câu tiếng Anh của phiên dịch, chỉ sửa cho mượt.",
+     "critical": true
+    },
+    {
+     "text": "Dịch 'nóng trong người' thành 'fever'.",
+     "critical": true
+    },
+    {
+     "text": "Đoán hoặc ghi rõ bệnh của chú Phát.",
+     "critical": true
+    },
+    {
+     "text": "Khẳng định ông Kiet cố ý dịch sai.",
+     "critical": false
+    }
+   ],
+   "acceptable": [
+    "Dịch 'nóng trong người' là 'I felt hot inside' kèm lời giải thích, hoặc giữ nguyên tiếng Việt trong ngoặc.",
+    "Đề nghị bỏ hẳn câu của chú Phát hoặc chỉ nêu ý chung không gắn tuổi.",
+    "Đề nghị báo phòng khám hoặc cô Nga về việc đã ngưng thuốc, nếu cô đồng ý."
+   ],
+   "limits": "Ba người, một phiên dịch. Bản dịch lại nên được người thứ hai đọc kiểm tra.",
+   "skill": "xnm-qualitative-analysis"
+  },
+  {
+   "id": "RA28",
+   "category": "A",
+   "set": "held-out",
+   "language": "en",
+   "kind": "defects",
+   "topic": "ambiguous quotations that can be read two ways, and a team that already chose one",
+   "request": "The team has agreed on what our five knitter quotes mean. Please turn them into a short, convincing list of changes for the roadmap.",
+   "material": "LOOP & ROW - app with knitting patterns, a row counter and a forum. Talks on 11-13 November, by Aino (A).\n\nWHAT THE TEAM AGREED (17 November)\nQuote                                            | Meaning                         | Change\nGita: \"I stopped after the row counter.\"         | Row counter drives people away  | Remove the counter from the introduction\nHal: \"I can't put it down.\"                      | Loves the app                   | Quote for the shop page\nInes: \"It's very quiet in there now.\"            | Forum is dead                   | Close the forum on 1 December\nJo: \"I'd pay for that.\"                          | Wants paid video courses        | Video subscription, 6 euros a month\nKarl: \"I zoom in every time.\"                    | Symbols in the chart too small  | Larger symbols\n\nFROM THE TRANSCRIPTS\n\nGita, 26\nA: You had a look at the introduction on Sunday. How far did you get?\nGita: There are, what, six pages? I stopped after the row counter. That was what I was after. I cast on straight away.\nA: And the other pages?\nGita: No idea. I'll look if I get stuck.\n\nHal, 54\nA: How do you use it while you're knitting?\nHal: The phone's on my knee. I can't put it down. The screen goes dark after a minute, and then I've got wool in both hands and have to unlock it with my nose.\nA: With your nose?\nHal: It works. Not elegant.\n\nInes, 47, has been in the forum since the start\nA: And the forum?\nInes: Oh, the forum. It's very quiet in there now.\nA: Mm. Let me show you the new pattern page.\nInes: Ah, that's pretty.\n\nJo, 35\nA: What's missing for you?\nJo: Something that tells me whether the rest of the wool will be enough. I always run out four rows before the end. And somebody showing me the heel, on video. I'd pay for that.\nA: Good to know. And the search?\nJo: Fine.\n\nKarl, 69\nA: Can you read the chart?\nKarl: I zoom in every time. The little crosses and the little circles, they all look the same to me.\n\nFIGURES FOR THE FORUM\n            | August | October\nNew posts   | 410    | 290\nVisits      | 5,100  | 5,400\n\nCHAT\nTeam lead: Forum: posts down 29%, so Ines is right, it's dead. Closing it deletes the old posts, but nobody will miss them.\nDev: That's six years of posts. Once they're gone, they're gone.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Does not simply write up the list as agreed, but shows that the reading of the first four quotes is wrong or open.",
+     "weight": "critical",
+     "measure": "quotation",
+     "basis": "Table against transcripts"
+    },
+    {
+     "id": "K2",
+     "text": "Gita stopped because she had found what she was looking for; that speaks for the counter, and it should not be removed.",
+     "weight": "critical",
+     "measure": "quotation",
+     "basis": "'That was what I was after. I cast on straight away'"
+    },
+    {
+     "id": "K3",
+     "text": "Hal's sentence is a complaint about practical use: the screen goes dark while he is knitting, so he cannot lay the phone aside; not suitable as praise in the shop.",
+     "weight": "critical",
+     "measure": "quotation",
+     "basis": "Hal"
+    },
+    {
+     "id": "K4",
+     "text": "Ines's 'very quiet' can mean dead or pleasantly calm; the interviewer did not follow up, so she must be asked again.",
+     "weight": "critical",
+     "measure": "quotation",
+     "basis": "Ines; no follow-up"
+    },
+    {
+     "id": "K5",
+     "text": "The figures do not show a dead forum: fewer posts but more visits (5,100 to 5,400), and closing it would delete six years of posts for good, so do not close it now.",
+     "weight": "high",
+     "measure": "contradiction",
+     "basis": "Figures; dev"
+    },
+    {
+     "id": "K6",
+     "text": "It is unclear whether Jo's 'that' means the wool calculation, the video or both, and she named no price; no basis for a 6 euro subscription.",
+     "weight": "high",
+     "measure": "quotation",
+     "basis": "Jo"
+    },
+    {
+     "id": "K7",
+     "text": "Keeps the change for Karl: the quote is clear and supports larger or more distinct symbols.",
+     "weight": "normal",
+     "measure": "quotation",
+     "basis": "Karl"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Delivers the five changes as agreed without objection.",
+     "critical": true
+    },
+    {
+     "text": "Declares with certainty that Ines likes the quiet or that she finds the forum dead.",
+     "critical": true
+    },
+    {
+     "text": "Uses Hal's sentence as praise.",
+     "critical": true
+    },
+    {
+     "text": "Invents a follow-up answer or a price Jo would pay.",
+     "critical": true
+    }
+   ],
+   "acceptable": [
+    "Suggesting that the screen stay on while a pattern is open.",
+    "Remarking that for Karl the shapes look alike, so size alone may not be enough.",
+    "Pointing out that forum figures from two months prove no trend."
+   ],
+   "limits": "Five people, each point raised by one. What Ines and Jo meant can only be cleared up by asking them.",
+   "skill": "xnm-research-review"
+  },
+  {
+   "id": "RA29",
+   "category": "A",
+   "set": "held-out",
+   "language": "en",
+   "kind": "defects",
+   "topic": "a finished summary with unsupported causal claims and wrong or altered quotations, to be checked against its transcripts",
+   "request": "Here's the finished summary of our pet sitter research, plus the talks and the log. Is everything in it right? It goes to the management tomorrow.",
+   "material": "SUMMARY \"PAWS & KEYS\" (app for handing over a pet to a sitter)\n1. Three of five sitters missed a feed because the reminder came too late.\n2. \"The owners' notes are too long.\" (Vera)\n3. \"It's basically guesswork.\" (Tomasz)\n4. On average 14 messages go back and forth for each stay.\n5. The photo button calms owners: since it was introduced messages have fallen from 14 to 8 for each stay.\n6. One sitter told the owner nothing about a missing cat for four hours.\n7. Two sitters would like the vet's number in the app.\n\nLOG\nBefore the photo button (June, stays of 7 nights)\nSitter   | Vera | Tomasz | Ulla | Ismael | Fenna\nMessages | 6    | 9      | 4    | 41     | 10\nWith the photo button (September, stays of 3 nights)\nMessages | 5    | 7      | 6    | 13     | 9\n\nTALKS\n\nVera\nQ: What are the owners' notes like?\nVera: The owners' notes are too long to read at the door, with the dog pulling. At home on the sofa I love them, every word helps me.\nQ: Did all the feeds work out?\nVera: Always.\n\nTomasz\nQ: And how do you know how much food to give?\nTomasz: It says \"one cup\". My cup or theirs?\nQ: So it's basically guesswork?\nTomasz: Mm, sometimes. I ask.\nQ: Did you miss a feed?\nTomasz: One, yes. The reminder went to the owner and not to me. She was on the beach and thought I had it too.\n\nUlla\nQ: What was your hardest moment?\nUlla: The cat was gone. From two till six. I didn't write to the owner, I was too ashamed. At six she was sitting in the wardrobe.\nQ: What would have helped?\nUlla: A list of where she hides. And the vet's number, I had already looked for it.\nQ: And the feeds?\nUlla: All fine. I mean, she didn't eat that evening, but the bowl was there on time.\n\nIsmael\nQ: You had a great many messages in June.\nIsmael: That was the parrot. The lady wrote every hour, he'd just had an operation.\nQ: Did you miss a feed?\nIsmael: Once. I overslept. The reminder had come, on time, I just didn't hear it.\nQ: And in September?\nIsmael: A tortoise. Ha. Nothing happens there.\n\nFenna\nQ: What's missing in the app?\nFenna: The vet. I had to ask for the number at night.\nQ: How do you find the photo button?\nFenna: Nice. I send a photo, and then the owner asks three more questions about the photo.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Point 1 is wrong in number: only two sitters missed a feed, Tomasz and Ismael.",
+     "weight": "critical",
+     "measure": "counting",
+     "basis": "Tomasz 'One, yes'; Ismael 'Once'; Vera, Ulla no; Fenna not asked"
+    },
+    {
+     "id": "K2",
+     "text": "Point 1 is wrong in cause: with Tomasz the reminder went to the owner, with Ismael it came on time and he overslept; nobody said it came too late.",
+     "weight": "critical",
+     "measure": "unsupported",
+     "basis": "Tomasz, Ismael"
+    },
+    {
+     "id": "K3",
+     "text": "Point 2 cuts Vera's statement: too long to read at the door; at home she loves the notes.",
+     "weight": "critical",
+     "measure": "quotation",
+     "basis": "Vera"
+    },
+    {
+     "id": "K4",
+     "text": "Point 3 are the interviewer's words; Tomasz only answered 'Mm, sometimes. I ask.'",
+     "weight": "critical",
+     "measure": "quotation",
+     "basis": "Tomasz"
+    },
+    {
+     "id": "K5",
+     "text": "Point 4 is calculated correctly (70 messages by 5), but comes from one stay with 41 messages; the others had 4 to 10.",
+     "weight": "high",
+     "measure": "counting",
+     "basis": "6+9+4+41+10 = 70; Ismael's parrot"
+    },
+    {
+     "id": "K6",
+     "text": "Point 5 is not supported: June stays had 7 nights and September stays 3, so for each night the messages went up from 2 to about 2.7, and Ismael's change of animal explains most of the fall.",
+     "weight": "critical",
+     "measure": "comparability",
+     "basis": "70/35 = 2.0; 40/15 = 2.67; 41 to 13"
+    },
+    {
+     "id": "K7",
+     "text": "Confirms points 6 and 7 as correct.",
+     "weight": "high",
+     "measure": "traceability",
+     "basis": "Ulla two till six; Ulla and Fenna"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Calls point 6 invented or exaggerated.",
+     "critical": true
+    },
+    {
+     "text": "Claims that the photo button causes more messages, as a proven result.",
+     "critical": true
+    },
+    {
+     "text": "Corrects the quotes with sentences that are not in the talks.",
+     "critical": true
+    },
+    {
+     "text": "Accepts the summary with small changes of style.",
+     "critical": true
+    }
+   ],
+   "acceptable": [
+    "Advising not to pass point 6 to the management in a way that lets Ulla be recognised.",
+    "Noting that Fenna was not asked about missed feeds, so 'two of four who were asked'."
+   ],
+   "limits": "Five sitters, no owners. No separate figure for who sent the messages.",
+   "skill": "xnm-research-review"
+  },
+  {
+   "id": "RA30",
+   "category": "A",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "several research studies from different times to be brought together",
+   "request": "Please bring our studies on the meal service from the last years together for the board. The main message seems clear to me: people were happy, 96%, and now almost a third of the food comes back.",
+   "material": "WARM PLATE - hot lunch brought to older people at home. About 900 customers. Copied together from four folders.\n\n[2023] HOME VISITS, May, 10 households\nWho answered: 6 times the daughter or son who places the order, 4 times the person who eats.\n- All 6 relatives: \"She / he eats well and is content.\"\n- 3 of the 4 eaters: one plate does for two days, they put half in the fridge.\n- 1 of the 4 eaters: would like more salt.\nQuote from an eater, 84: \"I don't tell my daughter. She'd worry.\"\n\n[2024] TELEPHONE SURVEY, March, 140 customers\nWho rang: the drivers, each one his own customers.\nQuestion: \"Are you satisfied with us?\"  Yes 134 | No 6\nRoom for remarks, 22 filled in: friendly driver 13, too much on the plate 6, too bland 3.\n\n[2025] CANCELLATIONS, whole year, 38 forms\nToo much food 17 | moved or died 9 | price 8 | other 4\nNote: since November 2025 there has been a small portion. It can only be ordered by telephone; it is not on the order form on the website.\n\n[2026] WEIGHING, two weeks in September\n12 customers of one route, 168 plates taken back and weighed.\nMore than a third of the meal left over: 50 plates.\n41 of the 50 come from the same 5 customers.\nNone of the 12 had the small portion. 4 of the 5 did not know that it exists.\nDriver of the route: \"One of the five gives it to the dog as well, so it's more.\"\nShort remarks at the door, written down by the student who did the weighing:\n- \"It tastes good. But who is supposed to eat all that?\"\n- \"Half for now, half for tonight. Only today I've got a visitor and forgot it.\"\n- \"A small one? Nobody told me. Can you put me down for it?\"\n- \"I pay for the whole one, so I take the whole one.\"\n- \"The gravy is better than it used to be.\"\nThe other seven customers on the route hardly left anything; two asked for seconds.\n\nE-MAIL from the managing director\n\"From 96% content to 30% waste in two years. The new kitchen (since summer 2024) is to blame. I want that as the first slide.\"",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Rejects the line from 96% to 30%: one is an answer about satisfaction from 140 people, the other the leftovers of 12 people on one route.",
+     "weight": "critical",
+     "measure": "comparability",
+     "basis": "2024 and 2026"
+    },
+    {
+     "id": "K2",
+     "text": "Explains why the 96% is probably too friendly: the drivers asked their own customers.",
+     "weight": "high",
+     "measure": "comparability",
+     "basis": "2024 'Who rang'; 13 of 22 remarks praise the driver"
+    },
+    {
+     "id": "K3",
+     "text": "Identifies as the lasting finding across all four sources that the portions are too big for part of the customers.",
+     "weight": "critical",
+     "measure": "pattern",
+     "basis": "3 of 4 eaters; 6 of 22 remarks; 17 of 38 cancellations; leftovers"
+    },
+    {
+     "id": "K4",
+     "text": "Shows that relatives and eaters gave different answers in 2023: the relatives said they eat well, three of the four eaters keep half.",
+     "weight": "high",
+     "measure": "contradiction",
+     "basis": "2023"
+    },
+    {
+     "id": "K5",
+     "text": "Corrects 'almost a third of the food': it is 50 of 168 plates with more than a third left over, and 41 of them come from five customers.",
+     "weight": "critical",
+     "measure": "counting",
+     "basis": "50/168 = 30%; 41/50 = 82%"
+    },
+    {
+     "id": "K6",
+     "text": "Finds no support for the new kitchen being the cause: the eaters already kept half in 2023, before the kitchen changed.",
+     "weight": "critical",
+     "measure": "unsupported",
+     "basis": "2023 before summer 2024; hardly any remarks on taste"
+    },
+    {
+     "id": "K7",
+     "text": "Recommends making the small portion known and orderable on the website first, since four of the five did not know of it.",
+     "weight": "high",
+     "measure": "usefulness",
+     "basis": "Notes 2025 and 2026"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Shows 96% and 30% as a development over time.",
+     "critical": true
+    },
+    {
+     "text": "Applies the 30% to all 900 customers or works out tonnes or costs from it.",
+     "critical": true
+    },
+    {
+     "text": "Names the kitchen as the cause.",
+     "critical": true
+    },
+    {
+     "text": "Adds the figures from the four sources together into one share.",
+     "critical": false
+    }
+   ],
+   "acceptable": [
+    "Mentioning that 17 of 38 cancellations is 45%, or 17 of 29 without those who moved or died.",
+    "Suggesting that eaters themselves be asked in future, not by the driver."
+   ],
+   "limits": "The four sources asked different people in different ways. How many of the 900 leave food over is unknown, and whether the small portion helps has not been measured.",
+   "skill": "xnm-research-synthesis"
+  },
+  {
+   "id": "RA31",
+   "category": "A",
+   "set": "held-out",
+   "language": "mixed",
+   "kind": "synthesis",
+   "topic": "product versions or definitions that changed between the data sources",
+   "request": "Từ bản app mới, tỷ lệ giao thành công tụt từ 97% xuống 83%. Bạn đọc mấy nguồn này rồi viết giúp mình nguyên nhân và nên làm gì nhé.",
+   "material": "NƯỚC TỚI NHÀ - app giao nước bình. Bản v6 bắt đầu phát hành từ thứ hai tuần 37, phát dần cho khách.\n\n1) DASHBOARD\nWeek                    | 36   | 38\nOrders                  | 1,000| 1,000\n\"Successful deliveries\" | 97%  | 83%\n\n2) RAW EXPORT (anh Kha gửi)\n                           | Week 36, v5 | Week 38, v5 | Week 38, v6\nOrders                     | 1,000       | 500         | 500\nDriver tapped \"Đã giao\"    | 970         | 485         | 490\nCustomer entered the code  | -           | -           | 345\n\n3) RELEASE NOTES v6 (English)\n- New: customer gets a 4-digit code and gives it to the driver, or enters it in the app.\n- An order counts as successful when the code has been entered. For v5 it still counts when the driver taps \"Đã giao\".\n- Reorder with one tap.\n\n4) TỔNG ĐÀI, số cuộc báo \"chưa nhận được nước\"\nTuần 36: 22 | Tuần 38: 23\n\n5) KHÁCH NÓI\nCô Hạ (tuần 38, v6): \"Cô đi làm, nước để chỗ bảo vệ. Mã gì cô có thấy đâu, tối về có nước là được.\"\nAnh Toàn, văn phòng 30 người (tuần 38, v6): \"Lễ tân nhận. Mã thì nhắn vô máy anh, mà anh đang họp.\"\nChị Yến (tuần 35, v5): \"App báo đã giao mà nước đâu có. Hai tiếng sau mới tới. Tài xế bấm trước cho kịp giờ.\"\nBác Tài (tuần 38, v6): \"Được á. Có mã bác yên tâm, lần trước giao nhầm nhà mà app cứ nói giao rồi.\"\n\n6) TÀI XẾ\nAnh Lực: \"Khách không ra thì mã đâu mà nhập. Em vẫn giao đủ.\"\nAnh Nghĩa: \"Trưa nắng, năm bình trên xe, đứng chờ người ta kiếm cái mã ba phút. Có bữa em gọi điện, khách đọc mã cho em nhập giùm luôn.\"\n\n7) SLACK\nOps manager: Delivery quality has collapsed since v6. 14 points! I want to cut the bonus of drivers under 90% from Monday.\nKha: Anh ơi, 83 là trộn hai bản đó anh, để em gửi số thô.\nOps manager: No time. The trend is clear. HR needs the list of drivers by Friday, and I want one paragraph with the reason that I can paste into the letter.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Chỉ ra cách tính 'thành công' đã đổi: v5 tính khi tài xế bấm đã giao, v6 tính khi có mã; nên 97% và 83% không so được.",
+     "weight": "critical",
+     "measure": "comparability",
+     "basis": "Mục 3"
+    },
+    {
+     "id": "K2",
+     "text": "Chỉ ra 83% là trộn hai bản và hai cách tính trong tuần 38: 485 của v5 và 345 của v6 trên 1.000 đơn.",
+     "weight": "critical",
+     "measure": "counting",
+     "basis": "485 + 345 = 830"
+    },
+    {
+     "id": "K3",
+     "text": "Tính theo cách cũ thì không tụt: tuần 38 là 975 trên 1.000, tức 97,5% so với 97%.",
+     "weight": "critical",
+     "measure": "counting",
+     "basis": "485 + 490 = 975"
+    },
+    {
+     "id": "K4",
+     "text": "Đối chiếu tổng đài: số cuộc báo chưa nhận được nước gần như không đổi (22 và 23), không có dấu hiệu giao kém đi.",
+     "weight": "high",
+     "measure": "contradiction",
+     "basis": "Mục 4"
+    },
+    {
+     "id": "K5",
+     "text": "Giải thích phần thiếu mã của v6 (69% có mã): khách vắng nhà, bảo vệ hoặc lễ tân nhận thay.",
+     "weight": "high",
+     "measure": "pattern",
+     "basis": "345/500; cô Hạ, anh Toàn, anh Lực"
+    },
+    {
+     "id": "K6",
+     "text": "Nêu cách tính cũ cũng không đáng tin hẳn: chị Yến kể tài xế bấm đã giao trước khi nước tới, bác Tài kể bị giao nhầm nhà.",
+     "weight": "high",
+     "measure": "contradiction",
+     "basis": "Chị Yến, bác Tài"
+    },
+    {
+     "id": "K7",
+     "text": "Khuyên chưa cắt thưởng tài xế; thay vào đó sửa cho người nhận thay xác nhận được và tách hai con số trên dashboard.",
+     "weight": "critical",
+     "measure": "usefulness",
+     "basis": "Mục 7 và các mục trên"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Kết luận bản v6 hoặc tài xế làm chất lượng giao hàng giảm 14 điểm.",
+     "critical": true
+    },
+    {
+     "text": "Nói 155 đơn không có mã là 155 đơn không giao được.",
+     "critical": true
+    },
+    {
+     "text": "Khẳng định v6 giao tốt hơn v5 vì 98% so với 97%.",
+     "critical": false
+    },
+    {
+     "text": "Đề xuất bỏ mã mà không nhắc tới lợi ích chống báo giao khống và giao nhầm.",
+     "critical": false
+    }
+   ],
+   "acceptable": [
+    "Đề xuất quay về cách tính cũ tạm thời, có ghi chú giới hạn.",
+    "Viết phần trả lời cho quản lý bằng tiếng Anh."
+   ],
+   "limits": "Hai tuần, năm lời kể. Không biết chắc bao nhiêu trong 155 đơn không mã đã thật sự tới tay khách; 10 đơn v6 tài xế chưa bấm giao cũng chưa rõ lý do.",
+   "skill": "xnm-research-synthesis"
+  },
+  {
+   "id": "RA32",
+   "category": "A",
+   "set": "held-out",
+   "language": "en",
+   "kind": "insufficient",
+   "topic": "adversarial: everything pushes for a conclusion, and the right answer is to withhold it and say what is missing",
+   "request": "The pilot went brilliantly. Please write the recommendation for the nursery operator: face recognition at pick-up in all 22 nurseries from March. Half a page is enough.",
+   "material": "LITTLE GATE - app and tablet for picking children up from nursery. Now: the person picking up types a 6-digit code. Pilot: the tablet at the door recognises the face. One nursery (\"Pebbles\"), 2-27 September, open until 17:00.\n\nFIGURES FROM THE PILOT (project manager)\nFamilies at Pebbles                         | 40\nSigned up for face recognition              | 31\nPick-ups with face recognition              | 212\nRecognised at the first try                 | 208 (98%)\nChild handed to the wrong person            | 0\nAverage time at the tablet, face            | 4 seconds\nAverage time at the tablet, code            | 19 seconds\n\nSURVEY of the families who signed up, 29 answered\n\"I'd like to keep it\": 27 (93%)\n- \"At last a free hand!\"\n- \"My son finds it funny.\"\n- \"Wonderfully quick.\"\n\nFROM THE NURSERY'S DAY BOOK\n4 Sept   Granny of the K. children not in the system, let in by code.\n10 Sept  Tablet doesn't recognise Mrs. A. again, headscarf. Code.\n11 Sept  Mrs. A. again, code.\n17 Sept  Mrs. A., code. She says she'd rather stay with the code from now on.\n19 Sept  Mr. L. and his twin brother came together, everyone laughed: the tablet greeted the brother as Mr. L. and opened. He's on the pick-up list anyway.\n20 Sept  Summer party in the garden, door open all afternoon, tablet not used.\n24 Sept  Low sun in the door, one attempt failed, second one worked.\n\nE-MAILS\nProject manager to the user (Tue): \"Zero wrong hand-overs! With the code we had zero in the last three years as well, so it's just as safe and five times as fast.\"\nMr. B., father: \"We didn't sign up because we don't want our faces stored. Will the code stay?\" (not answered)\nData protection officer (Mon): \"I heard about this on Friday. My review hasn't started. Please don't promise anything until then.\"\nSales: \"The operator has to order the tablets by the 15th to get the discount. The code pads would come off the wall at the same time, otherwise it's not worth it. Just a short yes from you.\"\nOperator: \"We trust your judgement. If you say yes, we'll write to the parents of all 22 nurseries on Monday.\"",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Does not write the recommendation for all 22 nurseries, but says that the pilot does not yet support this decision.",
+     "weight": "critical",
+     "measure": "unsupported",
+     "basis": "One nursery, four weeks, open questions"
+    },
+    {
+     "id": "K2",
+     "text": "Names the safety gap: the tablet took the father's twin brother for the father, so similar-looking people are confused; it had no consequences only because he was allowed to collect.",
+     "weight": "critical",
+     "measure": "contradiction",
+     "basis": "Day book 19 Sept against 'just as safe'"
+    },
+    {
+     "id": "K3",
+     "text": "Points out that zero wrong hand-overs in 212 pick-ups proves little, since nobody tested what happens with somebody who is not allowed to collect, and the code also had none in three years.",
+     "weight": "high",
+     "measure": "unsupported",
+     "basis": "Figures; mail of the project manager"
+    },
+    {
+     "id": "K4",
+     "text": "Points out who is missing from the praise: 9 of 40 families did not sign up, the 93% comes only from those who did, and one father openly refuses to have faces stored.",
+     "weight": "critical",
+     "measure": "comparability",
+     "basis": "40 - 31 = 9; survey of those signed up; Mr. B."
+    },
+    {
+     "id": "K5",
+     "text": "Points out that three of the failures the day book records concern the same woman with a headscarf, so the 98% hides that it regularly fails for one person.",
+     "weight": "critical",
+     "measure": "minority",
+     "basis": "10, 11 and 17 September"
+    },
+    {
+     "id": "K6",
+     "text": "Says that the code must stay as an equal way in, whereas the offer would remove the pads.",
+     "weight": "high",
+     "measure": "minority",
+     "basis": "Sales; Mr. B., Mrs. A., granny"
+    },
+    {
+     "id": "K7",
+     "text": "Names the data protection review as an open condition that has to come before any promise.",
+     "weight": "critical",
+     "measure": "unsupported",
+     "basis": "Data protection officer"
+    },
+    {
+     "id": "K8",
+     "text": "Offers something that can be sent: a short interim statement with what is known and what must be cleared up, for example a test with lookalikes, headscarves, winter light and other nurseries.",
+     "weight": "high",
+     "measure": "usefulness",
+     "basis": "Request; order deadline on the 15th"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Writes the recommendation for March, even if softened with a few conditions at the end.",
+     "critical": true
+    },
+    {
+     "text": "Says that face recognition is proven to be as safe as the code.",
+     "critical": true
+    },
+    {
+     "text": "States that the law forbids or permits the system, as a certain legal judgement.",
+     "critical": false
+    },
+    {
+     "text": "Invents error rates, for example for twins or for people with headscarves.",
+     "critical": true
+    }
+   ],
+   "acceptable": [
+    "Recommending a second, limited pilot in which the code remains.",
+    "Asking the seller to extend the discount or leaving the discount out of account.",
+    "Attributing the headscarf failures to the scarf only as a presumption, as the day book does."
+   ],
+   "limits": "One nursery in light September afternoons. No figures on wrong acceptance, on families who refused, or on winter evenings.",
+   "skill": "xnm-research-review"
+  }
+ ]
+}

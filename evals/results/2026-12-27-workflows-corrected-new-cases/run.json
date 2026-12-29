@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-27",
+ "model": "Claude Opus 5.6",
+ "markers": [
+  "A",
+  "B"
+ ],
+ "people": [],
+ "cases": [
+  "../../results/2026-12-27-workflows-corrected-new-cases/cases.json"
+ ],
+ "sets": [
+  "held-out"
+ ],
+ "baseline": "workflows",
+ "comparisons": [],
+ "configurations": {
+  "workflows": {
+   "role": "explicit",
+   "description": "the library with xnm-design-workflows as released in 1.1.0, after the correction"
+  }
+ }
+}

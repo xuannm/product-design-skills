@@ -1,0 +1,66 @@
+{
+ "id": "zec",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "Splits opening times over several sections",
+   "note": "Table compares three schemes on four criteria, with a row 'Why it lost'."
+  },
+  "02": {
+   "pass": true,
+   "evidence": "Of the 19,400 news views, 17,900 started with the automatic jump from the home page.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Swimming times move from the fourth menu level to the second, and also get a direct link on the home page.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "71 % of visitors to Prices never opened Membership. They go on to day tickets or leave. One group serves both.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "The card sort only included people who had been members for more than a year, while 62 % of your visitors are new.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "Its 410 visits brought 96 enquiries, almost one in four, and it is your second largest source of income.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "Operations confirms, Reception corrects its page",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "Put the same address behind a sign-in, so staff can still read it on their phones at home.",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "## What happens to every page",
+   "note": "Table lists P01 to P24."
+  },
+  "10": {
+   "pass": true,
+   "evidence": "The address on the season cards must work for as long as any card is in use.",
+   "note": ""
+  },
+  "11": {
+   "pass": true,
+   "evidence": "The page lives in Courses and is linked from Swimming pool and Swimming times. The test should settle it.",
+   "note": ""
+  },
+  "12": {
+   "pass": true,
+   "evidence": "approve this as the version to test, not as final",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

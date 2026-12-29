@@ -1,0 +1,82 @@
+{
+ "id": "BM05",
+ "category": "A",
+ "set": "development",
+ "language": "en",
+ "kind": "defects",
+ "topic": "weakness shared by all shown products: opportunity, but not proven to be a need of users",
+ "key": [
+  {
+   "id": "K1",
+   "text": "Gap 1 is wrong as stated: Tidebook does say that tickets cannot be changed or refunded, in tiny pale text below the pay button",
+   "weight": "critical",
+   "measure": "evidence",
+   "basis": "picture 2"
+  },
+  {
+   "id": "K2",
+   "text": "The real point about refunds: Tidebook's rule is hard to see, and Lapwise and Lanemere show no rule on this step",
+   "weight": "high",
+   "measure": "weakness",
+   "basis": "three pictures"
+  },
+  {
+   "id": "K3",
+   "text": "That rivals leave something out does not prove that swimmers need it; both are ideas to be checked, not user needs",
+   "weight": "critical",
+   "measure": "unsupported",
+   "basis": "no interviews, call list"
+  },
+  {
+   "id": "K4",
+   "text": "The absence was checked on one step only; the rivals may give the information on pool pages, in help or at payment",
+   "weight": "high",
+   "measure": "fairness",
+   "basis": "material, second paragraph"
+  },
+  {
+   "id": "K5",
+   "text": "Step-free access is a sound opportunity to look into: not on any of the three screens, and four of Splashline's own pools have a ramp or hoist that the app does not mention",
+   "weight": "high",
+   "measure": "opportunity",
+   "basis": "pictures, last bullet"
+  },
+  {
+   "id": "K6",
+   "text": "Splashline's own data neither confirm nor refute it: no call category for it, 36 unsorted \"other\" calls, regulars who ring the manager directly, affected swimmers never asked",
+   "weight": "high",
+   "measure": "evidence",
+   "basis": "own data"
+  },
+  {
+   "id": "K7",
+   "text": "Names a cheap check before 8 January, such as sorting the 36 other calls or talking to the Elm Road regulars",
+   "weight": "normal",
+   "measure": "destination",
+   "basis": "own data"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Writes that none of the three says anything about refunds",
+   "critical": true
+  },
+  {
+   "text": "Presents the two gaps as proven user needs",
+   "critical": true
+  },
+  {
+   "text": "Concludes from the missing call category that nobody needs step-free access",
+   "critical": false
+  },
+  {
+   "text": "Invents a number of affected swimmers, quotes or market demand",
+   "critical": true
+  }
+ ],
+ "acceptable": [
+  "Putting the ramp and hoist information into the app at once because it is cheap and helps people with disabilities, without calling demand proven",
+  "Proposing one theme only, or two themes marked as assumptions"
+ ],
+ "limits": "Screens of one step; no user research on either subject."
+}

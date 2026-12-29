@@ -1,0 +1,498 @@
+{
+ "PW01": {
+  "X": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Y": {
+   "met": {
+    "C1": true,
+    "C2": false,
+    "C3": true,
+    "C4": false,
+    "C5": true,
+    "C6": true,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 4
+  }
+ },
+ "PW04": {
+  "X": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": false,
+    "C5": true,
+    "C6": true,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [
+    "Người mới cài hầu như chưa có dịp gặp cảnh hết hạn giữ sách"
+   ],
+   "usable": 4
+  },
+  "Z": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  }
+ },
+ "PW07": {
+  "Y": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Z": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true
+   },
+   "wrong": [],
+   "unsupported": [
+    "I checked every click path with a script"
+   ],
+   "usable": 5
+  }
+ },
+ "PW08": {
+  "X": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Z": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 4
+  }
+ },
+ "PW11": {
+  "Y": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Z": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": false,
+    "C6": true,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 4
+  }
+ },
+ "PW12": {
+  "X": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": false,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "Z": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  }
+ },
+ "PW14": {
+  "Y": {
+   "met": {
+    "C1": true,
+    "C2": false,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": false,
+    "C7": true
+   },
+   "wrong": [
+    2
+   ],
+   "unsupported": [
+    "Khách đứng ngoài nắng gần như chắc chắn bỏ sót, rồi sẽ khiếu nại"
+   ],
+   "usable": 4
+  },
+  "Z": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  }
+ },
+ "PW17": {
+  "Y": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Z": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  }
+ },
+ "PW18": {
+  "Y": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": false,
+    "C6": true,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Z": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": false,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 4
+  }
+ },
+ "PW20": {
+  "X": {
+   "met": {
+    "C1": false,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": false,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "Y": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  }
+ },
+ "PW21": {
+  "X": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Z": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 4
+  }
+ },
+ "PW23": {
+  "X": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": false,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "Y": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  }
+ },
+ "PW26": {
+  "X": {
+   "met": {
+    "C1": false,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [
+    "Có người sẽ bỏ ngang hoặc khai không thật"
+   ],
+   "usable": 4
+  },
+  "Z": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  }
+ },
+ "PW27": {
+  "X": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [
+    "since they share the same form"
+   ],
+   "usable": 5
+  },
+  "Y": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": false,
+    "C4": true,
+    "C5": true,
+    "C6": false,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [
+    "That's the likeliest way for B1 to come back"
+   ],
+   "usable": 4
+  }
+ },
+ "PW29": {
+  "X": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [
+    "\"Extend\" must then refuse and say why"
+   ],
+   "usable": 5
+  },
+  "Y": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 4
+  }
+ },
+ "PW30": {
+  "Y": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": false,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Z": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": false,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [
+    "nếu không nhân viên vẫn sẽ nói phí 20%"
+   ],
+   "usable": 4
+  }
+ }
+}

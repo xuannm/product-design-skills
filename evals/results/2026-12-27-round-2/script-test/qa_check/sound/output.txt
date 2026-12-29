@@ -1,0 +1,12 @@
+Checked 5 rows, 0 with a FAIL. See qa_report.csv
+
+Not checked:
+- not checked: spacing and punctuation rules: the script has them for fr-FR and fr-CA only (5 of 5 rows)
+
+--qa_report.csv
+﻿Key,Locale,Check,Result,Detail
+C1,de-DE,all,PASS,
+C2,de-DE,all,PASS,
+C3,de-DE,all,PASS,
+C4,de-DE,all,PASS,
+C5,de-DE,all,PASS,

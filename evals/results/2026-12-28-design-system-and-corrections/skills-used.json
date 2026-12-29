@@ -1,0 +1,277 @@
+{
+ "DY01": [
+  "xnm-concept-to-system",
+  "xnm-component-spec",
+  "xnm-ux-writing"
+ ],
+ "DY03": [
+  "xnm-concept-to-system",
+  "xnm-design-tokens",
+  "xnm-color-system",
+  "xnm-component-spec"
+ ],
+ "DY05": [
+  "xnm-design-tokens"
+ ],
+ "DY07": [
+  "xnm-concept-to-system",
+  "xnm-design-tokens",
+  "xnm-color-system"
+ ],
+ "DY09": [
+  "xnm-design-tokens",
+  "xnm-design-system-governance"
+ ],
+ "DY11": [
+  "xnm-design-tokens"
+ ],
+ "DY13": [
+  "xnm-component-spec",
+  "xnm-design-library-structure"
+ ],
+ "DY15": [
+  "xnm-component-spec"
+ ],
+ "DY17": [
+  "xnm-component-spec",
+  "xnm-rtl-ltr-bidi-review"
+ ],
+ "DY19": [
+  "xnm-design-system-lint",
+  "xnm-design-system-governance"
+ ],
+ "DY21": [
+  "xnm-design-system-governance"
+ ],
+ "DY23": [
+  "xnm-component-spec",
+  "xnm-design-build-parity"
+ ],
+ "DY25": [
+  "xnm-design-system-governance"
+ ],
+ "DY27": [
+  "xnm-design-system-foundations",
+  "xnm-theming-multibrand"
+ ],
+ "DY29": [
+  "xnm-theming-multibrand",
+  "xnm-color-system"
+ ],
+ "DY31": [
+  "xnm-figma-production",
+  "xnm-component-spec"
+ ],
+ "DY33": [
+  "xnm-design-tokens",
+  "xnm-design-library-structure"
+ ],
+ "DY35": [
+  "xnm-design-system-foundations"
+ ],
+ "DY37": [
+  "xnm-concept-to-system",
+  "xnm-design-system-governance"
+ ],
+ "DY39": [
+  "xnm-prioritization",
+  "xnm-design-system-governance",
+  "xnm-accessibility-review"
+ ],
+ "PA01": [
+  "xnm-interaction-flow-design",
+  "xnm-states-and-feedback-design",
+  "xnm-ux-writing",
+  "xnm-fintech-pack"
+ ],
+ "PA03": [
+  "xnm-states-and-feedback-design",
+  "xnm-interaction-flow-design",
+  "xnm-ux-writing",
+  "xnm-ecommerce-pack",
+  "xnm-fintech-pack"
+ ],
+ "PA05": [
+  "xnm-ux-writing",
+  "xnm-states-and-feedback-design"
+ ],
+ "EV01": [
+  "xnm-qualitative-analysis"
+ ],
+ "EV03": [
+  "xnm-qualitative-analysis"
+ ],
+ "EV05": [
+  "xnm-research-repository",
+  "xnm-research-review"
+ ],
+ "SM01": [
+  "xnm-discovery-plan",
+  "xnm-ux-statistics"
+ ],
+ "SM03": [
+  "xnm-survey-design",
+  "xnm-ux-statistics",
+  "xnm-discovery-plan"
+ ],
+ "SM05": [
+  "xnm-ux-statistics",
+  "xnm-ecommerce-pack"
+ ],
+ "SM07": [
+  "xnm-survey-design",
+  "xnm-ux-statistics",
+  "xnm-discovery-plan"
+ ],
+ "SP01": [
+  "xnm-interaction-flow-design",
+  "xnm-states-and-feedback-design",
+  "xnm-input-and-gesture-design",
+  "xnm-ux-writing",
+  "xnm-privacy-pack"
+ ],
+ "SP03": [
+  "xnm"
+ ],
+ "DY02": [
+  "xnm",
+  "xnm-concept-to-system",
+  "xnm-component-spec",
+  "xnm-states-and-feedback-design"
+ ],
+ "DY04": [
+  "xnm",
+  "xnm-concept-to-system",
+  "xnm-design-tokens"
+ ],
+ "DY06": [
+  "xnm",
+  "xnm-design-tokens"
+ ],
+ "DY08": [
+  "xnm",
+  "xnm-color-system"
+ ],
+ "DY10": [
+  "xnm",
+  "xnm-design-tokens",
+  "xnm-design-system-governance"
+ ],
+ "DY12": [
+  "xnm",
+  "xnm-design-system-governance",
+  "xnm-design-tokens"
+ ],
+ "DY14": [
+  "xnm",
+  "xnm-component-spec"
+ ],
+ "DY16": [
+  "xnm",
+  "xnm-component-spec",
+  "xnm-states-and-feedback-design",
+  "xnm-ecommerce-pack"
+ ],
+ "DY18": [
+  "xnm",
+  "xnm-design-system-governance",
+  "xnm-component-spec"
+ ],
+ "DY20": [
+  "xnm",
+  "xnm-design-system-governance"
+ ],
+ "DY22": [
+  "xnm",
+  "xnm-design-system-governance"
+ ],
+ "DY24": [
+  "xnm",
+  "xnm-design-system-governance"
+ ],
+ "DY26": [
+  "xnm",
+  "xnm-design-system-foundations"
+ ],
+ "DY28": [
+  "xnm",
+  "xnm-design-tokens",
+  "xnm-theming-multibrand"
+ ],
+ "DY30": [
+  "xnm",
+  "xnm-theming-multibrand",
+  "xnm-design-tokens"
+ ],
+ "DY32": [
+  "xnm",
+  "xnm-design-system-lint",
+  "xnm-design-system-governance"
+ ],
+ "DY34": [
+  "xnm",
+  "xnm-pattern-library",
+  "xnm-states-and-feedback-design"
+ ],
+ "DY36": [
+  "xnm",
+  "xnm-design-system-foundations"
+ ],
+ "DY38": [
+  "xnm",
+  "xnm-component-spec"
+ ],
+ "DY40": [
+  "xnm",
+  "xnm-design-tokens"
+ ],
+ "PA02": [
+  "xnm",
+  "xnm-states-and-feedback-design",
+  "xnm-interaction-flow-design"
+ ],
+ "PA04": [
+  "xnm",
+  "xnm-states-and-feedback-design",
+  "xnm-interaction-flow-design"
+ ],
+ "PA06": [
+  "xnm",
+  "xnm-ux-writing",
+  "xnm-interaction-flow-design"
+ ],
+ "EV02": [
+  "xnm",
+  "xnm-qualitative-analysis"
+ ],
+ "EV04": [
+  "xnm",
+  "xnm-qualitative-analysis"
+ ],
+ "SM02": [
+  "xnm",
+  "xnm-survey-design",
+  "xnm-discovery-plan",
+  "xnm-ux-statistics"
+ ],
+ "SM04": [
+  "xnm",
+  "xnm-qualitative-analysis",
+  "xnm-discovery-plan"
+ ],
+ "SM06": [
+  "xnm",
+  "xnm-usability-test-plan",
+  "xnm-ux-statistics"
+ ],
+ "SP02": [
+  "xnm",
+  "xnm-interaction-flow-design",
+  "xnm-form-design",
+  "xnm-states-and-feedback-design"
+ ],
+ "SP04": [
+  "xnm",
+  "xnm-research-repository"
+ ]
+}

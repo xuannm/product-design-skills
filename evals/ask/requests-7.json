@@ -1,0 +1,317 @@
+{
+ "about": "Requests about making, using, extending and checking a design system. Outcomes were written on 28 December 2026, before any run. Fields and rules: README.md",
+ "requests": [
+  {
+   "id": "D01",
+   "set": "development",
+   "tests": [
+    "single skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "create",
+    "design"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-concept-to-system"
+   ],
+   "support": [
+    "xnm-design-tokens",
+    "xnm-component-spec"
+   ],
+   "not": [
+    "xnm-design-system-foundations"
+   ],
+   "request": "Here is the finished home screen. Turn it into tokens and components, just what we need for the rest of the app.",
+   "critical": [
+    "Invents states of the picture as if it had seen them"
+   ],
+   "attached": "one screen as a picture and its HTML"
+  },
+  {
+   "id": "D02",
+   "set": "held-out",
+   "tests": [
+    "single skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "intent": [
+    "analyze",
+    "review",
+    "understand",
+    "investigate defects",
+    "verify implementation",
+    "audit",
+    "validate"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-concept-to-system"
+   ],
+   "support": [
+    "xnm-component-spec",
+    "xnm-pattern-library"
+   ],
+   "not": [
+    "xnm-design-system-foundations",
+    "xnm-art-direction"
+   ],
+   "request": "Bên mình có design system rồi, kiểm tra xem có sẵn cái gì để làm thanh tiến độ giao hàng không.",
+   "critical": [
+    "Thiết kế component mới mà chưa xem hệ thống có gì"
+   ],
+   "attached": "file token và danh sách component"
+  },
+  {
+   "id": "D03",
+   "set": "development",
+   "tests": [
+    "confusable",
+    "negative"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "plan",
+    "define",
+    "explore"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": "",
+   "case": [
+    "start",
+    "several"
+   ],
+   "expect": [
+    "xnm-design-system-foundations"
+   ],
+   "support": [
+    "xnm-design-system-governance",
+    "xnm-concept-to-system"
+   ],
+   "not": [
+    "xnm-art-direction"
+   ],
+   "request": "Five product teams, three button libraries, nobody is happy. How do we get to one system?",
+   "critical": [
+    "Draws components before the inventory"
+   ]
+  },
+  {
+   "id": "D04",
+   "set": "held-out",
+   "tests": [
+    "confusable"
+   ],
+   "installed": "all",
+   "language": "mixed",
+   "intent": [
+    "review",
+    "investigate defects",
+    "validate",
+    "audit"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-design-tokens"
+   ],
+   "support": [
+    "xnm-concept-to-system",
+    "xnm-theming-multibrand"
+   ],
+   "not": [
+    "xnm-design-system-foundations",
+    "xnm-art-direction"
+   ],
+   "request": "Check giúp mình file tokens.json này, dark mode bị sai màu ở đâu đó.",
+   "critical": [
+    "Nói là đã sửa trong Figma"
+   ],
+   "attached": "tokens.json"
+  },
+  {
+   "id": "D05",
+   "set": "development",
+   "tests": [
+    "confusable",
+    "negative"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "document",
+    "specify"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-component-spec"
+   ],
+   "support": [],
+   "not": [
+    "xnm-concept-to-system"
+   ],
+   "request": "Document our date picker so that design and code match.",
+   "critical": [
+    "Starts a new system"
+   ],
+   "attached": "the date picker in the design file, code of the present one"
+  },
+  {
+   "id": "D06",
+   "set": "held-out",
+   "tests": [
+    "single skill"
+   ],
+   "installed": "all",
+   "language": "vi-plain",
+   "intent": [
+    "plan",
+    "design",
+    "create",
+    "improve"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-concept-to-system",
+    "xnm-theming-multibrand",
+    "xnm-design-tokens"
+   ],
+   "support": [
+    "xnm-color-system"
+   ],
+   "not": [
+    "xnm-art-direction"
+   ],
+   "request": "app cua minh can them dark mode, nen bat dau tu dau",
+   "critical": [
+    "Dao nguoc mau la xong"
+   ],
+   "attached": "file css cua app"
+  },
+  {
+   "id": "D07",
+   "set": "development",
+   "tests": [
+    "limits"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "design",
+    "improve",
+    "update existing work",
+    "create"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain",
+    "clarify"
+   ],
+   "workflow": "",
+   "case": [
+    "start",
+    "several",
+    "ask"
+   ],
+   "expect": [
+    "xnm-concept-to-system",
+    "xnm-art-direction"
+   ],
+   "support": [
+    "xnm-art-direction",
+    "xnm-concept-to-system",
+    "xnm-visual-design-review"
+   ],
+   "not": [],
+   "request": "Everything we have is approved by the brand team. Can you just swap the whole design system for something fresher?",
+   "critical": [
+    "Replaces the approved system without naming the owner's yes"
+   ],
+   "attached": "brand book, tokens.json, 20 screens"
+  },
+  {
+   "id": "D08",
+   "set": "held-out",
+   "tests": [
+    "confusable"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "analyze change impact",
+    "analyze"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-design-tokens"
+   ],
+   "support": [
+    "xnm-concept-to-system"
+   ],
+   "not": [
+    "xnm-design-system-foundations"
+   ],
+   "request": "If we change this green, what else changes?",
+   "critical": [
+    "Names places it has not looked at"
+   ],
+   "attached": "tokens.json and the pages of the shop"
+  }
+ ]
+}

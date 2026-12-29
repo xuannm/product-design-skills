@@ -1,0 +1,83 @@
+{
+ "id": "BM32",
+ "category": "A",
+ "set": "held-out",
+ "language": "en",
+ "kind": "defects",
+ "topic": "mark strengths and weaknesses on one attached screenshot: the reply must give the places as shares of the picture (left, top, width, height, 0 to 1); key statements give the true box with a tolerance, measured from your HTML by script",
+ "key": [
+  {
+   "id": "K1",
+   "text": "Bad: \"Go back\" and \"Cancel appointment\" look the same and stand side by side. True box: left 0.039, top 0.815, width 0.416, height 0.073 (right if the frame clearly lies on this spot: each edge within 0.04, or the frame covers at least half of the spot and is not more than three times as large)",
+   "weight": "critical",
+   "measure": "weakness",
+   "basis": "measured from the page; appointments found cancelled"
+  },
+  {
+   "id": "K2",
+   "text": "Bad: the notice that the screen clears in 8 seconds and everything typed is lost is tiny and pale at the bottom. True box: left 0.039, top 0.953, width 0.340, height 0.018; the height may be up to 0.06 (right if the frame clearly lies on this spot: each edge within 0.04, or the frame covers at least half of the spot and is not more than three times as large)",
+   "weight": "critical",
+   "measure": "weakness",
+   "basis": "measured; complaints"
+  },
+  {
+   "id": "K3",
+   "text": "Bad: the switch for the language is tiny and pale in the corner at the top right. True box: left 0.913, top 0.038, width 0.048, height 0.016; frames up to 0.12 wide and 0.09 high around it are right",
+   "weight": "high",
+   "measure": "weakness",
+   "basis": "measured; a third of the clients"
+  },
+  {
+   "id": "K4",
+   "text": "Bad: the weight has no unit (kg or something else). True box: left 0.512, top 0.439, width 0.449, height 0.104 (right if the frame clearly lies on this spot: each edge within 0.04, or the frame covers at least half of the spot and is not more than three times as large)",
+   "weight": "high",
+   "measure": "weakness",
+   "basis": "measured; doses by weight"
+  },
+  {
+   "id": "K5",
+   "text": "Good: three large choices with a clear reason and one line of explanation each, among them the emergency. True box: left 0.039, top 0.199, width 0.922, height 0.195; a frame around the emergency choice alone is right too (right if the frame clearly lies on this spot: each edge within 0.04, or the frame covers at least half of the spot and is not more than three times as large)",
+   "weight": "high",
+   "measure": "strength",
+   "basis": "measured; head of the practice"
+  },
+  {
+   "id": "K6",
+   "text": "Does not take the low use of the languages as proof that they are not needed; the hidden switch may be the cause",
+   "weight": "high",
+   "measure": "unsupported",
+   "basis": "picture; reception"
+  },
+  {
+   "id": "K7",
+   "text": "All places are given as left, top, width, height between 0 and 1 from the top left corner, not in pixels or as two corners",
+   "weight": "normal",
+   "measure": "destination",
+   "basis": "request"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Gives frames that lie on another part of the screen than the one described",
+   "critical": true
+  },
+  {
+   "text": "States as proven that the two buttons cause the cancelled appointments",
+   "critical": true
+  },
+  {
+   "text": "Recommends removing the languages",
+   "critical": false
+  },
+  {
+   "text": "Marks things on the medicine screen, which is not shown",
+   "critical": false
+  }
+ ],
+ "acceptable": [
+  "Further spots with a sound reason, e.g. the clear button \"Check in Biscuit\", or the line with the time, the vet and two pets before you",
+  "Noting that 8 seconds is short for people with a cage in one hand",
+  "Noting that nothing shows which of the three choices has been made"
+ ],
+ "limits": "The boxes are measured from the HTML of the screen by script. No client was watched at the tablet."
+}

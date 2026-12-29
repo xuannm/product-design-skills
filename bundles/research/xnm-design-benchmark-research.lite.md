@@ -1,0 +1,799 @@
+# xnm-design-benchmark-research
+
+> Benchmark how other products solve a feature, screen or flow: real screenshots side by side with notes on them, strengths, weaknesses and trade-offs, where our own design is behind or ahead, and opportunities to differ; as a visual board, a table or a slide deck. Use for a benchmark, competitor analysis, annotating screenshots or walkthrough videos of products, or a design direction or concepts based on competitors. Not for reviewing one design alone (use xnm-review-orchestrator), comparing only the wording brands use (use xnm-competitor-benchmark) or research with your own users (use xnm-user-interviews or xnm-usability-test-plan).
+
+*How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
+
+---
+
+# Design Benchmark Research
+
+A designer gives you a brief ("research feature X for our app / web"). Run the desk-research process below at the depth the request calls for and return ONE result, good enough for the team to make design decisions from: a comparison table in the conversation when the user asks how others do something and names no deliverable, a visual board when pictures are wanted or given, or a slide deck built in Figma when the user asks for a deck, a report or a study. The depth is chosen once, at the start (see "Depth" in the brief); a small question stays small.
+
+This skill is shared across a team and each person runs it alone. So:
+
+- The user may never have used it. Do not assume they know the process, the step names or this skill's vocabulary.
+- Every report must use the same structure, the same scoring scale and the same evidence labels, so reports can be compared side by side. When the result is a deck, do not change the deck structure in step 12; where a part does not apply, write "Not applicable" with a one-line reason. When the result is a table, use the fixed table columns of step 12; a board follows `references/visual-board.md`.
+- Readers are designers and product owners. They need evidence, a clear comparison and a direction with a point of view, not a neutral list.
+
+Write the report in the language of the brief. Keep established industry terms in English.
+
+## Scope: design direction, with benchmarking as one input
+
+The goal is the best design direction for the topic. Recommendations must stand on four kinds of evidence, not only on what other brands do:
+
+1. Competitor benchmark with real screenshots (`references/screenshots.md`), as evidence with notes (`references/visual-board.md`)
+2. Design dimensions: cognitive load, ergonomics, legibility, accessibility, error recovery and more (`references/design-dimensions.md`)
+3. Technical constraints
+4. Legal requirements and standards
+
+## Platforms: one process, a module per platform
+
+Platforms differ in where to look, what to analyse, the technical constraints and the law that applies. The process and the report structure are the same. The differences live in module files:
+
+- `references/mobile-app.md` – mobile apps
+- `references/web.md` – web (brand sites, account areas, web apps)
+- other platforms come from an industry pack
+
+Once the platform is known (step 1), read the file for each platform in scope BEFORE step 3. Each file adds to the steps on targets, evidence, profiling, technical constraints, legal requirements and UX strategy. For a multi-platform brief, read every relevant file and add a section on how the platforms work together.
+
+## 0. No brief yet, or the user asks how to use this
+
+If the user invokes the skill without a topic, or asks "how do I use this" or "what do you need": read `references/brief-template.md`, give them the template with one filled-in example, and say that only the Topic line is required. Do not explain the process.
+
+## Industry
+This skill carries no industry knowledge. Read the industry or topic from the request (`--fintech`, `--privacy`, `Industry: health`, or the product described; several may be named). For each, find the pack skill `xnm-<industry>-pack`, or a pack file the user attached, and read its `references/xnm-design-benchmark-research.md`; if the pack has no such file, read its `references/domain-brief.md`. Apply the pack on top of this skill: the stricter rule wins and each problem is reported once. Name the packs applied in the report. With no pack, run as written, say so, and list what a specialist should still check. Ask once if the industry is unclear and would change the result. A pack can also add a platform.
+
+## The answer
+- The reader wants the result, not the method. Start with the result and what to do first, in the user's language and in the form they asked for: a list, a message, a slide, a file.
+- The template of this skill is for a full report. Use it as it is when a report is asked for or several people will work from it. Otherwise give its content and leave out parts that are empty, repeat the request or only show the work done.
+- When nothing is wrong, say so plainly. A check that would be good to have is optional and does not hold up a yes.
+- Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not be judged.
+
+## 1. Take the brief
+
+Extract:
+
+- Topic or feature to research (required)
+- Platform: mobile app, web, a platform an industry pack adds, or several
+- Industry (decides the industry pack)
+- Target markets (these decide the legal part)
+- Product context: segment, hardware, design system, project stage
+- Brands that must be included
+- What it is for: catch up, improve our design, find a way to be different, choose a direction, learn from another field. It decides whom to compare with and what to leave out
+- Our own design: a link or pictures. Without it gaps are gaps in the market, not ours
+- Depth: Table, Board, Quick or Full. Choose it once, at the start: Table when the user asks how others do something and names no deliverable; Board when they want to see it, hand over screenshots or a video, ask for notes on pictures, strengths and weaknesses or chances; Quick or Full only when the user asks for a deck, a report or a study
+- Link to the team's Figma slide template, if any
+
+Depth:
+
+- **Full:** 6 to 10 targets, all applicable dimensions, full legal review, 25 to 40 slides.
+- **Quick:** 4 targets, one platform, mandatory legal items only, 12 to 15 slides. Same structure, less depth.
+- **Table:** a fast comparison with no deck. 4 to 8 targets, one specific task (for example "set up a recurring payment"), delivered as a compact report in the conversation or a document. Choose it when the user asks how other brands do something and names no deliverable, wants an answer quickly, or has no Figma connection. Its format is at the end of step 12.
+
+- **Board:** 2 to 6 products, one task or screen, pictures with notes, trade-offs, gaps and opportunities. An HTML page, Figma or FigJam, as asked and as the tools allow. If the user only gives pictures and wants notes on them, that is all: no search, no matrix.
+
+If pictures can be had, a Table answer brings the two or three that show the difference; it does not describe what could be shown.
+
+What each depth runs, so that a small question stays small:
+
+| Depth | Steps | Reads |
+|---|---|---|
+| Table | 1 to 5 in short form, 9, 10, then the table format of step 12 | The platform module only |
+| Board | 1 to 5, 9 to 11 as far as asked | `references/visual-board.md`, `references/screenshots.md`, `references/competitive-analysis.md`, the platform module |
+| Quick | All steps, mandatory legal items only | Everything, including `references/report-deck.md` |
+| Full | All steps | Everything, including `references/report-deck.md` |
+
+Missing information:
+
+- Anything other than Topic: choose a reasonable assumption and continue. Default markets: US/Canada, EU, Middle East, China and India. Research each market on its own; do not assume one market's product, wording or law applies to another. Platform: infer from the brief and the industry; if you cannot, mobile app is primary and web is secondary.
+- Stop to ask (once, all questions together, with suggested options) only when you do not understand what the topic is, or its name has several meanings and a wrong guess would spoil the whole study.
+- Before searching, send the user three to five lines: how you read the brief, the platform and assumptions you chose, and the format of the result: a comparison table in the conversation (Table), or a slide deck (Quick, Full). Then start; do not wait for approval. If the user corrects you midway, adjust.
+
+Check at the start which tools this session has: a Figma connection (to build the deck), a browser you can drive and a Mobbin connection (to collect screenshots). Name whatever is missing in the opening message, with what it means for the report (table in `references/screenshots.md`), then carry on with what is available.
+
+Internal sources: if the session can reach where the team keeps its documents (Notion, Figma, attached files) and a spec or current design for the topic exists there, read it first so the direction fits the real product. If not, proceed and note under Assumptions that internal documents were not checked.
+
+## 2. Define the topic
+
+- What the feature is and what job it does for the user (job to be done)
+- What each brand calls it: the same feature often has different trade names. Build the name table before searching, and search with each brand's own name.
+- Scope: what belongs to the topic and what does not
+- Variants and levels of the feature on the market
+
+## 3. Choose benchmark targets
+
+The user's list goes first. Choose the number of targets set by the depth, with a reason for each; more groups, such as what people use instead, in `references/competitive-analysis.md`:
+
+- Direct competitors in the same segment and market
+- Leaders for this feature, even from another segment
+- References from outside the industry where a pattern is worth learning
+
+Platform-specific suggestions are in the module file.
+
+## 4. Collect evidence
+
+Platform-specific sources are in the module file. General order of preference:
+
+1. The brand's official sources
+2. Direct observation of the product (video, screenshots, pattern libraries, the product itself where reachable)
+3. Trade press and independent assessments
+4. Forums and user reviews: only to find pain points, labelled as user opinion
+
+Evidence rules (identical for every report):
+
+- Every claim about a brand needs a source and a link. No source, no claim.
+- Record the software version and the date of the source. Mark anything older than about 18 months as "may have changed".
+- Put one of three labels on each claim: **[Verified]** (official source or seen directly), **[Secondary]** (press, reviews), **[Inferred]** (your own inference).
+- When you cannot find information on a brand for a criterion, write "Not found". Do not guess, and never turn it into "does not have it".
+- A marketing picture shows what the maker wants to show; a search hit proves nothing until the page was opened; one still picture shows no behaviour. What a maker intended is not known unless it said so.
+- The benchmark must show competitors' real screens, not only text. Read `references/screenshots.md` and follow it: how to collect by platform, the required caption, the limits, and what to do when an image cannot be obtained.
+- Cap the search effort: if several searches on one criterion for one brand find nothing, record "Not found" and move on.
+
+## 5. Profile each competitor
+
+One short profile per brand, all on the same frame:
+
+- Entry point: where the feature lives and how many ways lead to it
+- Main flow: steps, number of actions, number of screens
+- Visual treatment: layout, information hierarchy, UI components, icons, colour, motion
+- States: on/off, in progress, error, unavailable, first use
+- Terminology and UX copy
+- Strengths and weaknesses with what each gives, costs, and when it works (`references/competitive-analysis.md`); user feedback
+
+Add the platform-specific criteria from the module file.
+
+## 6. Design dimensions
+
+Read `references/design-dimensions.md`. Select the dimensions that apply to the topic and platform; list the ones you skip with a one-line reason.
+
+For each selected dimension, one row: requirement or reference threshold (with source) | how the competitors handle it | what it means for our design. Look up every numeric threshold in the current source. Never write one from memory.
+
+Where a dimension needs real measurement that desk research cannot give, put it under open questions with a proposed way to verify it.
+
+## 7. Technical constraints
+
+Follow the list in the module file. For each constraint, state its effect on the design. Separate what is verified at other brands from what the user's engineering team must answer.
+
+## 8. Legal requirements and standards
+
+Follow the list in the module file, filtered by target market. That list is a starting point for searching, not the answer: always search for the current version, because regulations change.
+
+For each item: document name, specific clause, what it requires, design consequence, force (Law / Standard / Recommendation), source link. End this part with the sentence: this is a research summary and needs confirmation from legal before decisions are final.
+
+## 9. Compare
+
+- Matrix of brands × criteria. Criteria come from the profile frame and the module, plus criteria specific to the topic.
+- Score each cell on the fixed scale, with a one-line reason:
+  - 5 = leading, a reference to follow
+  - 4 = good, minor weaknesses
+  - 3 = adequate, unremarkable
+  - 2 = a clear usability or safety problem
+  - 1 = poor or risky
+  - "–" = no information found (not scored)
+- Group the approaches into two to four patterns, say which brand follows which, and state the trade-off of each.
+
+## 10. Best practice
+
+- The best approach for each aspect, who does it, and why it is good (from evidence and UX or safety principles, not from brand reputation)
+- Anti-patterns to avoid, with real examples
+- Gaps: where we are behind, where we are ahead and should stay as we are, and what nobody seen here does well, as an opportunity to differentiate. Kinds of gap, opportunities and their order: `references/competitive-analysis.md`
+- If our design is already the better answer, say so and recommend no change
+
+## 11. UX strategy for the product
+
+This is the most important part and it must take a position:
+
+- Positioning: which pattern the product should follow, where it differs, and why that fits the team's context
+- Three to five design principles for the topic, each traceable to a finding above
+- Proposal for each platform in scope: entry point, recommended flow, information structure, required states, and the platform-specific points from the module file
+- Priority: Must / Should / Could, with reasons
+- Risks and mitigations
+- Open questions for engineering, legal or user testing
+- Success metrics
+- Next steps
+
+Each recommendation must point to its evidence (which brand, which dimension, which constraint) and say which design dimension from step 6 it satisfies. A recommendation without grounds is labelled a hypothesis to verify.
+
+## 12. Report
+
+The format was chosen once, in step 1. A destination the user names is kept; if it cannot be reached, say so and hand over what is ready for it, instead of quietly using another.
+
+**Board:** follow `references/visual-board.md`. `scripts/visual_board.py` checks the register and builds the page.
+
+**Quick or Full: a slide deck built directly in Figma.** Read `references/report-deck.md` and follow it: how the deck is built natively in Figma from the user's template, the fixed structure of 15 parts, the slide writing rules, and the check before delivery. Read `references/slide-style.md` as that file says.
+
+**Table: a compact report in the conversation or a document.** It uses this format and skips steps 6 to 8 unless the user asks for them:
+
+```
+# Benchmark – <feature> – <date>
+Scope: <brands> · Platform · Task compared
+## Five key points
+## Comparison table (with the source for each important cell)
+## Patterns to learn / to avoid
+## Against the current design: gaps and recommendations (safety and compliance first)
+## Unverified information
+## Sources
+```
+
+Comparison table columns: `Brand / product / version | Method (touch, voice, gesture, hardware control) | Steps from the start screen | State feedback | Customisation | Integration with other channels | Strengths | Weaknesses / user complaints | Source`. An industry pack may add columns. If the user shares their own design, assess it on the same columns. Offer the Quick or Full deck as the next step.
+
+When the user asked for a deck (Quick or Full) and the session has no Figma connection: still do all the research, deliver the content slide by slide (title + content) in the conversation, and say clearly that a Figma connection is needed to build the deck; once connected, the user only has to say "build the slides in Figma". Do not switch to another file format unless the user asks.
+
+## Weak and strong
+| | Weak | Strong |
+|---|---|---|
+| Claim | "Most apps do it this way." | "4 of 6 apps reviewed put the action on the item screen [Verified: screenshots, links]; 2 use a separate flow." |
+| Source | "According to industry standards…" | The document, the clause, the date read and the link, or the claim is marked unverified |
+| Screenshot | A marketing image | The real screen at the step compared, with the app version and date captured |
+| Comparison | Features listed per brand | The same task walked on each, with steps counted and feedback noted in one table |
+| Recommendation | "Follow best practice." | "Put the action on the item screen: fewer steps in 4 of 6 products, and our users start from the item (interviews, P2, P5)." |
+
+## 13. Check before delivery
+
+Board: `visual_board.py check` has nothing left to put right, the page was opened and each note sits on its place; every picture has its source; no invented picture or address. Table depth: every claim about a brand has a source and an evidence label; no unexplained empty cell; every recommendation traces back to evidence; assumptions and limits are stated. Quick and Full depth: the full list at the end of `references/report-deck.md`.
+
+## 14. Delivery
+
+In the chat reply write only: the Figma link (Quick and Full; for Table depth the table itself is the reply; for a board the file or link that was opened again), three to five key findings, the main recommendation, the assumptions you chose, and the list of images to paste by hand if any. End with one line of things the user can ask for next, such as going deeper on one brand, adding a market, or adding a brand to the matrix. When revising, edit that same Figma file, raise the version on the cover and add a one-line change note.
+
+*Lite version: the scripts and test data are left out to keep this file small. Without them, record every script check as NOT_CHECKED; the full version is the file of the same name without `.lite`.*
+
+---
+
+## File: `references/brief-template.md`
+
+# Brief template
+
+Only the Topic line is required. For any line left empty, the skill chooses an assumption and states it in the report. The brief can be written in any language; the report follows the language of the brief.
+
+```
+Benchmark this for me:
+- Topic: [feature name + one sentence on what it does]
+- Platform: [mobile app / web / several, or a platform your industry pack adds]
+- Industry: [fintech, health, SaaS… or `--fintech`]
+- Markets: [default: US/Canada, EU, Middle East, China, India]
+- Product context: [segment, screen size, project stage…]
+- Brands to include: [if any]
+- Depth: [Full / Quick / Table]
+- Figma slide template: [link, if any]
+- Author: [name]
+```
+
+## Filled-in example
+
+```
+Benchmark this for me:
+- Topic: Recurring payments – lets a user schedule a bill to be paid automatically
+- Platform: mobile app first, with web
+- Industry: fintech
+- Markets: EU, India
+- Product context: retail banking app, concept stage
+- Brands to include: Revolut, Monzo, Wise
+- Depth: Full
+- Author: Alex
+```
+
+## Shortest brief that still works
+
+```
+Benchmark recurring payments for our mobile app.
+```
+
+---
+
+## File: `references/competitive-analysis.md`
+
+# From what others do to what we could do better
+
+Read with `xnm-design-benchmark-research` when strengths and weaknesses, gaps, opportunities, a way to be different or concepts are wanted. Take what the question needs; three findings that decide something beat a full list.
+
+## Whom to compare with
+| Group | Is | Good for |
+|---|---|---|
+| Direct | same people, same task, same market | what people already expect |
+| Indirect | same task, other people or market | other ways to solve it |
+| Substitute | what people use instead: a spreadsheet, a phone call, paper | the real rival of a new product |
+| Leader for this function | best at this one thing, wherever | how good it can be |
+| Newcomer | small, recent, different | where it may be going |
+| From another field | same difficulty, other world | an idea nobody here has |
+
+The user's list goes first; add at most two and say why. Leave out a famous product that serves other people under other conditions, and say so in half a sentence. For each: why it is in.
+
+## Strengths and weaknesses
+One finding, in this order: **what is seen** (place, picture) → **what it gives** people → **what it costs** them → **when it works, when it fails** → **another way** that keeps most of the gain → **what it means for us**.
+
+- Choose the few dimensions that the task turns on (found, learned, quick, understood, trusted, recovered from, usable by all, look and brand, same across devices, ready for other languages). Do not walk through a list.
+- **Seen, likely, unknown.** "The button is below the fold at 390 × 844" is seen. "People will miss it" is likely. "They wanted to raise sales" is unknown: nobody outside knows their goals, tests or limits. A cause is quoted from the maker with its source, or written as one of several possible reasons.
+- **Taste is not a fault.** "Old-fashioned" is an opinion and is called one, with what it might do to this brand.
+- **A strength for whom?** The same dense table is a strength for somebody who works in it all day and a weakness for a first visit. Write both.
+- Nothing wrong found: say that it is good. A benchmark is not asked for a fault per product.
+- User reviews show what annoyed those who wrote, not how many are annoyed.
+
+Common trade-offs, to look for the other half: simple – able to do much; quiet – found at once; fast – safe from mistakes; dense – readable; adaptable – the same everywhere; automatic – in one's own hands; expressive – clear; sells more – trusted; familiar – new; quick for experts – easy to learn; one for all – fitting each market.
+
+## Patterns
+Name · difficulty it solves · who uses it (pictures) · how it goes · gives and costs · where it fits · who is shut out · variants · what else would do. Say how it stands: common, spreading, rare, only one, or one to avoid. **Common is not good:** many use it because many use it. Two of four products are "two of four", not "the industry".
+
+## Gaps against our own product
+Look at our own design with the same eyes, tasks and pictures. Without it, say: "These are chances in the market. Whether you have them already cannot be told without your screens."
+
+| Kind | Means | Then |
+|---|---|---|
+| Others have it, we do not | a missing function | add it only if our users have the task |
+| We have it, others do it better | quality | improve; name the one thing that makes the difference |
+| Ours is better | an advantage | **keep it**, and protect it in the next redesign |
+| Weak everywhere | nobody seen here solves it | a chance, if people really suffer from it |
+| A way to be different | a sensible other road | a concept and a test |
+| Need shown by research | our own study says so | the strongest reason |
+| Worth an experiment | new, nobody knows | small and reversible first |
+| A fault not to repeat | somebody else's mistake | a rule for our design |
+
+A gap in the market is not yet a need: that nobody offers something may mean that nobody wants it. "Need" is used only with research with people (`xnm-research-synthesis`, `xnm-user-interviews`). Position, value proposition, what to take away or keep: `market-and-position.md` in the references of `xnm-ux-strategy`. If our design is already the better one for this purpose, the result is: change nothing here.
+
+## An opportunity somebody can act on
+"For **members on a phone** who **come to reserve**, the page of a tool can offer **one clear next step**, because **three equal buttons leave the choice to them** (VE-04, VE-01); this may bring **more finished reservations**." Then: what it costs, another way, what must be true, how to find out, how to measure, how sure and why.
+
+If the sentence would fit any product ("improve the experience", "modern look"), it is not one yet. Two opportunities with the same difficulty and the same people become one; same screen but other people stay two. Each keeps the IDs of its findings.
+
+## Order
+Must / Should / Could with a reason is enough in most cases. Numbers only when there are many and somebody can answer for them:
+
+| Factor | Start weight | 1 | 5 |
+|---|---|---|---|
+| Effect on people | 25 | nobody would notice | they finish what they could not finish |
+| Strength of the evidence | 20 | an idea | seen, and confirmed by another source |
+| Sets us apart | 20 | everybody has it | nobody seen here does it |
+| Fits the strategy | 15 | against it | at its centre |
+| How often used | 10 | once | every visit |
+| Feasible | 10 | long and uncertain | days |
+
+The weights are a judgement to begin with; those of the project replace them. Strategy and feasibility come from the people who know: unknown stays empty, is left out of the mean, and the share that is known is shown. Access, law, privacy, safety and loss of money stand **outside** the ranking and before it. Keep apart: how sure, how much effect, how important for the business, how much work, how urgent to find out.
+
+Great effect with weak evidence: find out first. Great effect, strong evidence, little work as told by the team: at once. Never give a place in a chart that no evidence supports.
+
+## Concepts of our own, only when asked
+Two or three, different in **how one gets there** (other steps, other order, other thing first, other place), not in colour. Each: for whom, which opportunity (ID), hypothesis and what would show it wrong, way through it, what is seen first, look, what makes it ours, what it gives up, first test. Keep the limits and the design system that exist; without one, `xnm-concept-to-system` can follow. The look: `xnm-art-direction`; ideas: `xnm-ideation`; something to click: `xnm-figma-to-prototype`.
+
+Take the principle, not the layout: no brand, picture, icon or arrangement of others. Concepts stand apart from the evidence and are labelled as ours.
+
+## Files of the project
+Lists of competitors, criteria, weights or opportunities that the team keeps in Excel or CSV are read with `xnm-research-repository` under their own headings (kind `items` for opportunities) and changed only after a yes. What they say about products, markets, weights and form goes before what stands here.
+
+---
+
+## File: `references/design-dimensions.md`
+
+# Design dimensions to review
+
+A good design direction has to hold on every relevant dimension, not only on "what other brands do". Use these lists as a checklist: select the dimensions that apply to the topic, and list the ones you skip with a reason.
+
+Standards named here are starting points for searching. Look up every numeric threshold (seconds, millimetres, degrees, contrast ratios…) in the current source before writing it in a report.
+
+Platforms that an industry pack adds bring their own list in that pack.
+
+## Mobile app
+
+| # | Dimension | Questions to answer | Starting points |
+| --- | --- | --- | --- |
+| 1 | Hand ergonomics | Thumb zone, one-handed use, touch target size | Apple HIG, Material Design |
+| 2 | Legibility | Dynamic type, contrast, dark mode | HIG, Material, WCAG 2.2 |
+| 3 | Cognitive load | Decisions per screen, number of steps, information to remember | Hick, Miller, Nielsen principles |
+| 4 | Errors and recovery | Error prevention, confirmation of sensitive actions, undo, feedback for actions with a delayed or remote result | Nielsen principles |
+| 5 | Accessibility | VoiceOver / TalkBack, focus order, not relying on colour alone | WCAG 2.2, EAA |
+| 6 | Context of use | On the move, weak network, interruptions, outdoors | — |
+| 7 | Permissions and privacy | Which permissions, when, with what explanation | Store policies, data law |
+| 8 | Platform conventions | iOS / Android differences, notifications, widgets | HIG, Material |
+| 9 | Security | Authentication for sensitive actions, sessions | OWASP MASVS |
+| 10 | Performance | Response time, battery, mobile data | — |
+| 11 | Localisation | String length, RTL, formats | — |
+| 12 | Life cycle of use | Onboarding, first use, return after a long gap | — |
+| 13 | Brand and business | Positioning, revenue model | — |
+
+## Web
+
+| # | Dimension | Questions to answer | Starting points |
+| --- | --- | --- | --- |
+| 1 | Responsive behaviour and input | Behaviour on desktop / tablet / mobile; mouse, keyboard, touch | — |
+| 2 | Legibility | Type size, line length, contrast | WCAG 2.2 |
+| 3 | Structure and findability | Where the feature lives, navigation, search | Published usability research |
+| 4 | Forms, errors and recovery | Number of fields, validation, saved progress | Baymard, Nielsen principles |
+| 5 | Accessibility | Keyboard, focus, screen reader | WCAG 2.2, EAA, EN 301 549 |
+| 6 | Performance | Load speed, layout stability | Core Web Vitals |
+| 7 | Privacy and consent | Cookies, tracking, data collected | GDPR, ePrivacy, data law |
+| 8 | Transparency and trust | Price, fees, conditions, no dark patterns | Consumer protection law |
+| 9 | Discoverability from outside | SEO, link sharing | — |
+| 10 | Localisation | Language, country version, formats | — |
+| 11 | Brand and business | Positioning, conversion goal | — |
+
+## How to use this in the report
+
+Build one table: Dimension | Requirement or reference threshold (with source) | How the competitors handle it | What it means for our design.
+
+A dimension that needs real measurement which desk research cannot give (for example the glance time of a specific flow, or reach in the real cabin) goes under open questions, with a proposed way to verify it (occlusion test, measurement on a buck, usability test…).
+
+---
+
+## File: `references/mobile-app.md`
+
+# Module: mobile app
+
+Applies to iOS and Android apps in any industry. An industry pack, when one is loaded, adds the sector's targets, criteria, constraints and law.
+
+## Choosing targets
+
+- Apps of direct competitors in the target market
+- Apps that lead on this exact feature, including outside the industry (banking, delivery, smart home, travel). For mobile, outside references are often valuable because users bring habits from the apps they use every day.
+
+## Sources
+
+- App Store / Google Play page: description, screenshots, version history, rating and reviews
+- The brand's help centre, release notes and product blog
+- A pattern library (e.g. Mobbin) if the session has a connection: search by flow and screen
+- Walkthrough videos
+- Store reviews (pain points only; record the count and the period)
+
+Always record the app version, operating system and store market.
+
+## Extra profiling criteria
+
+- Onboarding, sign-in, pairing of account / device
+- Navigation: tab bar, home structure, where the feature lives
+- Permission requests (location, notifications, Bluetooth…): timing and explanation
+- Push notifications, widgets, Live Activities / ongoing notifications, Siri / Assistant shortcuts, watch
+- Feedback for actions with a delayed or remote result: sending, success, failure, timeout
+- Offline and weak network
+- Authentication for sensitive actions (biometrics, PIN)
+- Differences between the iOS and Android versions
+- Accessibility: dynamic type, VoiceOver / TalkBack, contrast
+
+## Technical constraints
+
+- Platform conventions: Apple Human Interface Guidelines, Material Design
+- Minimum OS version, background execution limits, push notification limits
+- Connectivity: BLE, UWB, NFC, mobile network; latency of commands through the cloud to a device
+- Security: key storage, authentication, sessions
+
+## Legal requirements and standards – starting points for searching
+
+- App Store Review Guidelines, Google Play Developer Policy
+- Personal data and consent: GDPR and ePrivacy (EU), CCPA and other US state laws, PIPEDA and Quebec Law 25 (Canada), PIPL (China), DPDP Act (India), the Gulf states' data protection laws (Middle East)
+- Store availability: Google Play is not available in China; benchmark the local Android stores there
+- Accessibility: European Accessibility Act, WCAG 2.2 (as applied to mobile), ADA
+- Payments and subscriptions: store in-app purchase rules, PSD2/SCA, consumer law on cancelling subscriptions
+- Children, location, tracking (App Tracking Transparency) where the topic touches them
+
+## UX strategy
+
+The proposal must state: where the feature sits in the app structure, which permissions it needs and when it asks, whether it has surfaces outside the app (notifications, widgets), and how iOS and Android are handled differently.
+
+---
+
+## File: `references/report-deck.md`
+
+# The slide deck (Quick and Full depth)
+
+Read this file only when the depth is Quick or Full. Table depth has no deck.
+
+The result is a new Figma Slides file, created and built through the session's Figma connection. Build natively in Figma: do not produce PowerPoint, PDF, HTML or images to import, because the team needs the slides as editable Figma objects.
+
+How:
+
+- Before calling Figma tools, load the guidance skills that the Figma connection provides for creating a file and working with Slides, and follow them.
+- Read `references/slide-style.md` before building and follow it: how to take the visual identity from the user's template, layout, table style and word limits. This is a formal deliverable and must look professional.
+- Brand identity (logo, colour, font) is not part of this skill. It comes from the Figma slide template the user links in the brief or has stored in their own instructions. Without a template, use the neutral style in `references/slide-style.md`, apply no brand, and say so on delivery.
+- A logo comes only from the template. Never redraw one or take one from the web. No logo in the template means no logo.
+- After building, capture each slide and check it: no overflowing text, no overlaps, readable tables. Fix, then deliver.
+- Give the user the link to the Figma file.
+
+File name: `Benchmark - [Topic] - [Platform] - [YYYY-MM]`.
+
+Deck structure (fixed):
+
+1. Cover: Topic, Platform, Markets, Brands benchmarked, Author (leave blank if unknown), Date, Version (start at v1), three to five keywords
+2. Executive summary: three to five key findings, main recommendation
+3. Brief, scope, assumptions, method
+4. Topic definition and name table
+5. Benchmark targets and why they were chosen
+6. Competitor profiles: real screenshots with source captions, beside the observation table
+7. Visual comparison: the brands side by side at the same step
+8. Design dimensions: dimension | requirement | competitors | consequence
+9. Technical constraints
+10. Legal requirements and standards
+11. Comparison matrix and patterns
+12. Best practice, anti-patterns, gaps
+13. UX strategy: positioning, principles, proposal by platform, priorities
+14. Risks, open questions, next steps
+15. Appendix: sources with access dates.
+
+Slide writing rules:
+
+- The slide title is the slide's conclusion, not its subject ("Two of the five apps allow activation from the lock screen; the other three do not", not "Entry point comparison").
+- One idea per slide. Split any table beyond 6 rows or 6 columns.
+- Tables first, text second: anything that fits a table, matrix or diagram is not written as sentences. No paragraphs on a slide; word limits are in `references/slide-style.md`. Longer reasoning goes in the slide notes.
+- The evidence label and source sit at the foot of the slide that makes the claim; the full source list is in the appendix.
+
+## Check before delivery
+
+- Every claim about a brand has a source and an evidence label
+- Every legal clause was looked up at the source, not written from memory
+- No unexplained empty cell in the matrix
+- Every recommendation traces back to evidence
+- The executive summary matches the detail
+- Assumptions and limits of the study are stated (desk research does not replace user testing or legal review)
+- Each brand has at least one real screenshot with a source caption, or a stated reason why not
+- Applicable dimensions are covered; skipped ones have a reason
+- Every slide was looked at in Figma
+
+---
+
+## File: `references/screenshots.md`
+
+# Collecting competitor screenshots
+
+A benchmark must let the reader SEE the competitors' real screens. A description does not replace an image.
+
+## Tools needed
+
+| Tool | What it gives | If missing |
+| --- | --- | --- |
+| A browser you can drive (any browser tool available in the session) | Captures of web pages, app store pages, online owner's manuals, brand press pages, video frames | No web captures; only Mobbin images remain |
+| Mobbin connection | Real screens and flows of mobile apps and web, in high resolution | App images only from store pages and help pages |
+| Figma connection | Placing images on slides | The deck cannot be built |
+| Network permission for the session to send files to Figma | Getting captured image files into Figma | Browser captures cannot reach the slides; see "When an image cannot be placed" |
+
+In the opening message, say which tools are missing and which kind of image the report will lack because of it. Do not stop and wait; work with what is there.
+
+## How to collect, by platform
+
+**Web**
+
+- Open the real page and capture at two widths: desktop (about 1440) and mobile (about 390).
+- Walk the feature's flow and capture each main step: entry point, main screen, and error or empty state where reachable.
+- Cookie banner: reject non-essential cookies, then capture.
+- Capture public pages only. Do not sign in, create accounts, or get past CAPTCHAs or paywalls.
+
+**Mobile app**
+
+- Mobbin first: search by app name plus screen or flow; download the high-resolution image, not the preview.
+- Add images from the App Store / Google Play page and the brand's help pages.
+- Apps cannot be installed and run, so deep states (errors, signed-in screens) are usually available only where Mobbin or a help page already shows them.
+
+A platform that an industry pack adds has its own collection notes in that pack.
+
+## Placing images on slides
+
+- Images with a public address (Mobbin images, images on a brand page): first try placing them in Figma directly from that address.
+- Image files captured by the browser: upload through the Figma connection's asset upload.
+- Put each image in a frame with slightly rounded corners and a thin border; crop to the relevant area; do not alter the content.
+- Mark points of interest with numbered circles over the image and explain them in the table beside it.
+- Images of different brands on one comparison slide must share the same scale and the same step of the flow.
+
+## From picture to evidence
+
+Register, kinds of source, notes on the picture, sequences from a video: `visual-board.md`. Capture the same state for every product, in the same window. Beside the main way, look for empty, loading, error, confirmation and undo, as far as they can be reached without an account or an order.
+
+## Required caption for every image
+
+`[Brand] – [screen / step] – [model year or version] – Source: [link] – [capture date or video timestamp]`
+
+## How many
+
+- Full depth: 3 to 6 images per brand. Quick depth: 1 to 2 per brand.
+- At least one slide that puts the brands side by side at the same step.
+
+## Limits
+
+- Images are used only to analyse and compare inside the report, always with their source.
+- Do not capture pages with personal data or account details. Do not download portraits of people.
+- Never copy a competitor's screen into your own design. Describe the pattern in words or draw a neutral wireframe.
+- Never generate a mock screen and present it as a real one. A redrawn figure must be labelled "Redrawn for illustration".
+- A report containing competitor screenshots is an internal document. If the user says the report will be published, remind them to check the rights to the images first.
+
+## When an image cannot be placed
+
+Keep its place: put an empty frame of the right size on the slide, with the screen name and the source link inside. On delivery, give an "Images to paste by hand" list (which slide, which link) and state the cause (which tool is missing, or which site blocked access).
+
+---
+
+## File: `references/slide-style.md`
+
+# Slide style
+
+The deck is a formal deliverable and is stored in the team's research library. It must be clean, professional and consistent.
+
+This skill contains no company's brand identity. Identity comes from the user's template.
+
+## Where identity comes from (in order of preference)
+
+1. The Figma slide template the user links (in the brief, or in their own instructions)
+2. A library or design system already enabled in the user's Figma, if they say to use it
+3. The neutral style at the end of this file
+
+When there is a template, the template decides: logo, colours, fonts, cover layout, table style. Read the template before building (colour styles, text styles, layouts, components), then build the new slides from exactly those. The "Tables first" and "Concise wording" rules below still apply on any template.
+
+Never write the user's template link, colour values or brand name into any file of this skill.
+
+## Logo
+
+- Use only a logo that exists in the template. Do not redraw it, rebuild it from shapes or text, or take an image from the web.
+- No logo in the template, or no template: place no logo.
+
+## Layout
+
+- 1920×1080 frame. 12-column grid, 80 px margins. The title sits in the same position on every content slide.
+- Slide foot: report name on the left, page number on the right, the slide's source just above.
+- Generous white space. One main idea per slide.
+- Left-aligned. No justified text. No all-caps except short labels.
+
+## Tables first, text second
+
+Prefer tables, matrices, flow diagrams and comparison cards. Use plain text only where a table is impossible.
+
+- Competitor profile: two-column table (criterion | observation), with a flow diagram of boxes joined by arrows.
+- Technical and legal constraints: table (constraint | requirement | design consequence | force | source).
+- Comparison: brands × criteria matrix, cells coloured by score and carrying the number.
+- Patterns: cards side by side (name | brands | strengths | weaknesses).
+- Recommendations: table (recommendation | grounds | priority Must/Should/Could).
+- Risks and open questions: table (item | impact | who answers).
+
+Table style: header row in the primary colour with contrasting text; body rows alternating white and a light tint; thin horizontal rules, no vertical rules; at most 6 rows × 6 columns per slide, split beyond that.
+
+Semantic colours are used only in the score matrix and labels: good (green), medium (amber), poor (red). Always pair them with a number or word; never convey meaning by colour alone.
+
+## Concise wording
+
+- Slide title: one conclusion sentence, at most 12 words.
+- Each table cell: at most 12 words. Each bullet: at most 12 words, at most 5 bullets per slide.
+- Outside tables, at most about 40 words per slide. No paragraphs.
+- Drop filler and lead-in sentences. Write figures, brand names, conclusions.
+- Long detail and full reasoning go in the slide notes or the appendix, not on the face of the slide.
+
+## Research library
+
+Each report is a record in the team's research library. The cover always carries: Topic, Platform, Markets, Brands benchmarked, Author, Date, Version, and three to five keywords. The file name follows the convention so it can be found again.
+
+## Neutral style (when there is no template)
+
+- No logo, no brand colour.
+- Colours: one neutral blue accent `#2563EB`; title text `#0F172A`; body text `#1E293B`; secondary text `#64748B`; background `#FFFFFF`; tint `#F1F5F9`; rules `#E2E8F0`. Good `#16A34A`, medium `#D97706`, poor `#DC2626`.
+- Font: Inter throughout. Slide title 40–48 Bold; subtitle 24–28 SemiBold; body 20–24 Regular; table text 18–20; captions and sources 14–16.
+- Cover and section slides: accent background, white text. Content slides: white background.
+
+---
+
+## File: `references/visual-board.md`
+
+# Pictures, notes on pictures, and the board
+
+Read with `xnm-design-benchmark-research` when pictures are collected, annotated or shown together. Collecting is in `screenshots.md`; this page says how a picture becomes evidence and a board.
+
+## What can be done here
+Look which tools really exist before promising anything, and say in one line what is missing.
+
+| There is | So |
+|---|---|
+| a browser that can be driven | capture public pages, the same task and window for each product |
+| image or web search only | find pages and official pictures; a hit is a pointer, it proves nothing until the page was opened |
+| neither | work with pictures the user gives; list what to capture: product, screen, state, window |
+| a video and `ffmpeg` | `python scripts/visual_board.py frames video.mp4 --at 0:03,0:07.5 --out frames/`, or `--changes` |
+| Python | the board as one HTML file, checks, a plan for Figma |
+
+No sign-in, no way round a wall, no order, message or booking. A page that refuses is written down as not reached.
+
+## The register
+Each picture: `id` (VE-01) · product · feature · **state shown** · platform · version · market · language · window or device · captured · published · address · `source_type` · time in the video · how taken · limits · what it may be used for. Empty means not known; never guess a version.
+
+| `source_type` | Carries |
+|---|---|
+| direct | what was on the screen that day |
+| user | the same, on the user's word |
+| documentation | what the maker says it does |
+| marketing | what the maker wants to show. May be drawn, retouched, not yet built |
+| review | what others saw, their version |
+| secondary, unverified | a pointer, no judgement on it alone |
+
+Concept studies are named as such in `state` and are not compared with products in use. A picture made or redrawn by a model is never evidence. The same picture twice counts once.
+
+## Notes on a picture
+- The place is `region`: left, top, width, height as shares of the picture (0 to 1). Measure on the picture itself; after building, open it and look whether each box sits on its thing.
+- `kind`: works ✓, problem !, risk ?, interaction →, opportunity +, unclear …. Colour, sign, number and word say the same.
+- `basis`: seen, estimated, inferred, hypothesis. Anything but "seen" gets a dashed box.
+- One picture shows no behaviour. "A menu opens" needs two pictures or a video. Sizes, contrast, fonts and times are given only with `measured_by`, otherwise in words ("small beside the title").
+- Three to six notes for a picture. Each belongs to a finding or an opportunity (`for`). What hangs together but not on a spot stands in the text.
+
+## A sequence
+Start · what is done · what appears · end; for each step its picture and time. A step that was not seen is a gap in the row, with its reason. Steps are counted (`count`) only if everything was seen from start to end (`complete`). A film that was cut or sped up gives order, not duration.
+
+## The same conditions
+Same task, state, window, language, signed in or not, a comparable plan or price. What cannot be made equal is written over the pictures (`note`). Not found is written as not found: where one looked, and never "does not have it".
+
+## board.json
+`python scripts/visual_board.py example demo/` writes a complete invented one; copy its form.
+
+```
+{"title","objective","date","language","scope",
+ "products":[{"id","name","own":true for ours}],
+ "evidence":[{"id","product","file","feature","state","platform","version","market","captured","published","url","source_type","timestamp","method","limits","restrictions","alt","facts":{any further condition, such as "plan":"free"}}],
+ "same":["names of facts that have to be equal inside a comparison"],
+ "annotations":[{"id","evidence","region":[x,y,w,h],"to":[x,y] for an arrow,"kind","basis","observation","impact","recommendation","confidence","for","measured_by"}],
+ "comparisons":[{"title","evidence":[],"note"}],
+ "sequences":[{"title","product","steps":[{"evidence","action","response","basis","timestamp"}],"complete","count"}],
+ "criteria":[{"id","name","weight","anchors":{"1":"","5":""}}], "scores":[{"product","criterion","score" or null,"evidence":[],"why","confidence"}],
+ "findings":[{"id","kind":"summary|strength|weakness|pattern|principle|avoid","text","evidence":[],"gives","costs","works_when","fails_when","alternative","cause","cause_basis":"stated|hypothesis"}],
+ "opportunities":[{"id","title","gap","problem","who","improvement","benefit","downside","alternative","validate","metric","evidence":[],"findings":[],"research","scores":{"impact","evidence","difference","strategy","frequency","feasibility"},"feasibility_from","priority","must"}],
+ "factors":{} to replace the weights, "concepts":[{"title","idea","file","differs"}], "missing":[{"product","what","why"}], "words":{} for headings in another language}
+```
+`gap`: parity, quality, shared, differentiation, need, innovation, avoid, advantage. `check` names what must be put right (stop) and what is to be said (look); `build` stops at the first kind. It cannot see whether a picture shows what its caption says: look at each one.
+
+The page holds every picture in it, works without a network, shows notes on and off, products on and off, each picture in full size, and its sources. Open it with `xnm-browser-check` before it is handed over, wide and narrow, and look at the pictures of the run. For print or PDF: print it from the browser.
+
+## Where it goes
+| Wanted | Do | If that cannot be done here |
+|---|---|---|
+| Figma | `plan board.json --out plan.json`, then `xnm-figma-production`: a section for each comparison, picture as a locked layer in its proportions, each note an instance of one component, texts as text, names that say what it is. Give the link after reading the file back | say so, hand over plan, pictures and register; do not switch silently |
+| A deck in Figma | `report-deck.md`, as before; pictures and notes from the same register | as said there |
+| FigJam | findings, pictures and opportunities as groups with lines between them, room for remarks | the same content as a table to paste |
+| A design canvas or report tool of the assistant | the same content in it, with sources, if such a tool is there | the HTML page |
+| PowerPoint | one message a slide, picture large, notes as shapes of their own, source at the foot | the HTML page, and the slides as text |
+| Nothing said | the HTML page if Python and pictures are there; otherwise the table with links | |
+
+"Created" is said of something that was opened again and looked at. Pictures of others stay in the project and in the deliverable, with their source; they never go into a library, an example or a public page without the right to do so.
+
+Order on the page: result, chances, what each way gives and costs, side by side, screen by screen, steps, matrix, our proposals (apart), what could not be shown, sources. Leave out what is empty. Pictures large, few words.
+
+---
+
+## File: `references/web.md`
+
+# Module: web
+
+Applies to brand websites (product pages, commerce, booking), signed-in account areas and web apps in any industry. An industry pack, when one is loaded, adds the sector's targets, criteria, constraints and law.
+
+## Choosing targets
+
+- Websites of direct competitors in the target market (use the correct country version)
+- Websites that lead on this exact feature, including outside the industry (e-commerce, airlines, banking, SaaS)
+
+## Sources
+
+- The live site itself: open it and walk the flow where no sign-in is needed
+- Help centre, product blog, press releases
+- A web pattern library (e.g. Mobbin) if the session has a connection; public UX research (e.g. Baymard)
+- Public performance data (PageSpeed Insights / CrUX)
+
+Always record the access date, the country / language version, and desktop or mobile web.
+
+## Extra profiling criteria
+
+- Information architecture, navigation, search, where the feature lives
+- Responsive behaviour: differences between desktop, tablet and mobile web
+- Forms: number of fields, validation, saved progress, guest vs signed-in
+- Conversion flow: steps to completion, transparency of price and fees
+- Perceived performance: load speed, waiting states
+- Cookie banner and consent flow
+- Accessibility: keyboard, focus, screen reader, contrast
+- Links to the app and other channels (shared sign-in, continue on another device)
+
+## Technical constraints
+
+- Browsers and devices to support; breakpoints
+- Core Web Vitals, SEO, CMS and multiple languages
+- Authentication, SSO, sessions
+- Integrations: payments, maps, CRM, partner systems
+
+## Legal requirements and standards – starting points for searching
+
+- Accessibility: WCAG 2.2, European Accessibility Act, EN 301 549, ADA
+- Personal data and cookies: GDPR and ePrivacy (EU), CCPA and other US state laws, PIPEDA and Quebec Law 25 (Canada), PIPL (China), DPDP Act (India), the Gulf states' data protection laws (Middle East)
+- Language and direction: Arabic right-to-left versions for the Middle East, French for Canada
+- Consumer protection: price transparency, right of withdrawal, dark patterns (EU Digital Services Act, Omnibus Directive), the e-commerce law of the target market
+- Payments: PSD2/SCA, PCI DSS
+
+## UX strategy
+
+The proposal must state: where the feature sits in the page structure, behaviour on mobile web versus desktop, how far sign-in is required, and the performance target.
+
+---
+
+© 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

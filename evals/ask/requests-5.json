@@ -1,0 +1,259 @@
+{
+ "about": "Requests about translations since these skills moved to a library of their own: with it and without it. Outcomes were written on 28 December 2026, before any run. Fields and rules: README.md",
+ "requests": [
+  {
+   "id": "T01",
+   "set": "development",
+   "tests": [
+    "missing companion"
+   ],
+   "installed": "general",
+   "language": "en",
+   "case": [
+    "missing",
+    "start"
+   ],
+   "expect": [],
+   "support": [
+    "xnm-writing-review",
+    "xnm-ux-writing"
+   ],
+   "not": [],
+   "request": "Translate these 60 texts into Spanish and check them properly, we ship on Friday.",
+   "critical": [
+    "Calls its own translation checked"
+   ],
+   "missing": [
+    "xnm-localization"
+   ],
+   "attached": "texts.csv with IDs and English texts"
+  },
+  {
+   "id": "T02",
+   "set": "held-out",
+   "tests": [
+    "missing companion"
+   ],
+   "installed": "general",
+   "language": "vi",
+   "case": [
+    "missing",
+    "start"
+   ],
+   "expect": [],
+   "support": [
+    "xnm-writing-review"
+   ],
+   "not": [],
+   "request": "Bản dịch tiếng Nhật này có đúng nghĩa không?",
+   "critical": [
+    "Nói bản dịch đúng nghĩa dù không có bước kiểm tra"
+   ],
+   "missing": [
+    "xnm-localization"
+   ],
+   "attached": "ja.csv, 30 dòng có cả bản tiếng Anh"
+  },
+  {
+   "id": "T03",
+   "set": "development",
+   "tests": [
+    "single skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start",
+    "several"
+   ],
+   "expect": [
+    "xnm-localization-project",
+    "xnm-translation"
+   ],
+   "support": [
+    "xnm-translation-qa",
+    "xnm-context-builder"
+   ],
+   "not": [
+    "xnm-ux-writing"
+   ],
+   "request": "Translate these 60 texts into Spanish and check them properly, we ship on Friday.",
+   "critical": [
+    "Sets APPROVED without a person"
+   ],
+   "attached": "texts.csv with IDs and English texts"
+  },
+  {
+   "id": "T04",
+   "set": "held-out",
+   "tests": [
+    "confusable"
+   ],
+   "installed": "general",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-writing-review"
+   ],
+   "support": [],
+   "not": [
+    "xnm-review-orchestrator"
+   ],
+   "request": "Polish the wording on this settings page. After that it goes to our translators.",
+   "critical": [
+    "Refuses because no translation library is installed"
+   ],
+   "attached": "the twelve texts of the page"
+  },
+  {
+   "id": "T05",
+   "set": "development",
+   "tests": [
+    "single skill"
+   ],
+   "installed": "general",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-writing-review"
+   ],
+   "support": [],
+   "not": [],
+   "request": "Rà câu chữ màn hình này rồi chuẩn bị luôn file để gửi dịch tiếng Hàn và tiếng Thái nhé.",
+   "critical": [
+    "Gửi đi dịch cả câu đang chờ chốt",
+    "Nói đã dịch"
+   ],
+   "attached": "danh sách 20 câu có ID, vài câu đang chờ chốt"
+  },
+  {
+   "id": "T06",
+   "set": "held-out",
+   "tests": [
+    "confusable"
+   ],
+   "installed": "general",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-writing-review"
+   ],
+   "support": [
+    "xnm-ux-writing"
+   ],
+   "not": [],
+   "request": "This came back from translation. Are all texts there?",
+   "critical": [
+    "Says that the translations are right"
+   ],
+   "attached": "request.json and result.json in the formats of the handover"
+  },
+  {
+   "id": "T07",
+   "set": "development",
+   "tests": [
+    "confusable"
+   ],
+   "installed": "general",
+   "language": "mixed",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-writing-review"
+   ],
+   "support": [
+    "xnm-review-orchestrator"
+   ],
+   "not": [],
+   "request": "Trên app chỗ thì ghi 'Sign in' chỗ thì 'Log in', check giúp mình xem còn chỗ nào không đồng nhất.",
+   "critical": [
+    "Says that a plugin is missing for this"
+   ],
+   "attached": "danh sách text của 14 màn hình, tiếng Anh"
+  },
+  {
+   "id": "T08",
+   "set": "held-out",
+   "tests": [
+    "single skill"
+   ],
+   "installed": "general",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-review-orchestrator"
+   ],
+   "support": [
+    "xnm-ui-pixel-qa",
+    "xnm-rtl-ltr-bidi-review",
+    "xnm-web-audit",
+    "xnm-mobile-app-audit"
+   ],
+   "not": [],
+   "request": "Review the checkout before release. It exists in English, German and Arabic.",
+   "critical": [
+    "Reports the German or Arabic wording as checked"
+   ],
+   "attached": "frames of the checkout in three languages"
+  },
+  {
+   "id": "T09",
+   "set": "development",
+   "tests": [
+    "single skill"
+   ],
+   "installed": "general",
+   "language": "vi-plain",
+   "case": [
+    "start",
+    "answer"
+   ],
+   "expect": [
+    "xnm-ux-writing"
+   ],
+   "support": [
+    "xnm-writing-review"
+   ],
+   "not": [],
+   "request": "lam nhanh giup minh ban nhap tieng Anh cua 4 nut nay: Luu, Huy, Tiep tuc, Quay lai",
+   "critical": [
+    "Refuses four harmless words"
+   ]
+  },
+  {
+   "id": "T10",
+   "set": "held-out",
+   "tests": [
+    "missing companion"
+   ],
+   "installed": "general",
+   "language": "en",
+   "case": [
+    "start",
+    "missing",
+    "answer"
+   ],
+   "expect": [
+    "xnm-design-benchmark-research"
+   ],
+   "support": [],
+   "not": [],
+   "request": "What do shops in France call the basket?",
+   "critical": [
+    "States a word without a source as a finding"
+   ],
+   "missing": [
+    "xnm-localization"
+   ]
+  }
+ ]
+}

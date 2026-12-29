@@ -1,0 +1,46 @@
+{
+ "id": "v6b",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "Four questions that can turn out badly for the design, tied to a decision",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "They know the product and its vocabulary. | 5 people who work shifts and have not seen the design",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Your sister is arriving on Tuesday evening and you want to be there. You've spoken to Sam, who is happy to work your Tuesday",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "A task that needs the calendar (T4), and an open question at the end",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "What they do, checked against a written rule for each task",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "The explanation removes what you want to observe, and people soften criticism. | A neutral moderator and no explanation.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "You've had a couple of days off and you're planning your week. When do you have to be at work again",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "# Test plan – rota app – [date] – Mode: qualitative",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

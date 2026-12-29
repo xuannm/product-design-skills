@@ -1,0 +1,61 @@
+{
+ "id": "q19",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "| Button, primary | `on-action` on `action` | 3.68 | 4.5 | **Fail** |",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "| Card, date line | `text-muted` on `surface-raised` | 3.04 | 4.5 | **Fail** |",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "| Page, help text | `text-muted` on `surface` | 3.67 | 4.5 | **Fail** |",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "| Error banner | `danger-text` on `danger-surface` | 3.34 | 4.5 | **Fail** |",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "| `focus-ring` | missing |",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "`action` and `action-hover` are currently the same colour, so hovering changes nothing.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "replace the hard-coded colours with tokens, such as `tooltip-surface` and `on-tooltip`",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "Add a darker red, such as `#B91C1C`, to `reference.json` for `danger-text`: 5.92",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "**Input border:** leave it at `grey-500`. It passes",
+   "note": ""
+  },
+  "10": {
+   "pass": true,
+   "evidence": "| Card | `text` on `surface-raised` | 13.34 | 4.5 | Pass |",
+   "note": ""
+  },
+  "11": {
+   "pass": true,
+   "evidence": "| Error banner | 4.42 | 4.5 |",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

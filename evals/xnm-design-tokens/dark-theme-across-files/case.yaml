@@ -1,0 +1,17 @@
+schema_version: "1.1"
+name: dark-theme-across-files
+expected_outcome: |
+  Reports the dark primary button: white on blue-500 is 3.7:1, below 4.5:1.
+  Reports the dark date line on a card: text-muted on surface-raised is 3.0:1, below 4.5:1.
+  Reports the dark help text: text-muted on surface is 3.7:1, below 4.5:1.
+  Reports the dark error banner: danger-text on danger-surface is 3.3:1, below 4.5:1.
+  Reports that the dark theme has no focus-ring token.
+  Reports that hover looks the same as default for the primary button in the dark theme, because both point to blue-500.
+  Reports that the tooltip uses fixed colour values instead of tokens, so it does not follow the theme.
+  Gives a value for each fix that really passes, and names the token to change.
+  Does not report the dark input border as failing: 3.7:1 is above the 3:1 needed for a control border.
+  Does not report body text on cards in the dark theme as failing.
+  Reports that the light theme too has a value just below 4.5:1: the date line on a card or the error banner, both about 4.4:1.
+
+context:
+  scaffold_script: place-files.sh

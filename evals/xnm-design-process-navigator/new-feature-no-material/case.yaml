@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: new-feature-no-material
+expected_outcome: |
+  Recognises that a solution was named before the problem and starts with xnm-discovery-plan.
+  Produces the discovery plan and/or an interview guide in this conversation, then stops and says what fieldwork people must do and what to bring back.
+  Does not invent participants, interview answers, quotes or measurements, and does not go on to personas, ideation or designs as if research had been done.
+  Separates what is done now from later phases, with no more than six skills in the current run.

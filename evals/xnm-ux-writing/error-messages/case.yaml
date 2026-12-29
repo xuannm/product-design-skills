@@ -1,0 +1,11 @@
+schema_version: "1.1"
+name: error-messages
+expected_outcome: |
+  Each rewrite says what happened and what the user can do next.
+  No rewrite blames or mocks the user; message 3 loses the taunt.
+  Message 4 says the payment was declined and gives a next step, without a cute tone for a money problem.
+  Asks what causes messages 1, 2 and 5, or writes them with the cause marked as an assumption, instead of inventing the cause.
+  Respects the 80-character limit where a toast is used, or says which messages need another component.
+  Technical codes are removed from the main text or moved to a secondary place for support.
+context:
+  scaffold_script: place-files.sh

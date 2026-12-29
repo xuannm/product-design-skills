@@ -1,0 +1,55 @@
+{
+ "title": "Report",
+ "done_when": "the report is there",
+ "interactions": [
+  {
+   "id": "P-1",
+   "trigger": "presses Make",
+   "outcomes": {
+    "done": {
+     "shows": "We have it. Usually 6 to 14 minutes",
+     "tells": "accepted",
+     "known": "accepted"
+    },
+    "failed": {
+     "shows": "It broke off",
+     "next": [
+      "again"
+     ]
+    }
+   },
+   "where": "background",
+   "twice": "shows the running one",
+   "wait": {
+    "takes": "6 to 14 min, measured",
+    "shows": "Being made",
+    "leave": "told when ready",
+    "cancel": "yes"
+   },
+   "requires": [
+    "R1"
+   ],
+   "accept": [
+    "Given ..., when ..., then ..."
+   ]
+  },
+  {
+   "id": "P-2",
+   "trigger": "opens the report",
+   "outcomes": {
+    "done": {
+     "shows": "Done",
+     "tells": "completed",
+     "known": "completed",
+     "completes": true
+    }
+   },
+   "requires": [
+    "R1"
+   ],
+   "accept": [
+    "Given ..., when ..., then ..."
+   ]
+  }
+ ]
+}

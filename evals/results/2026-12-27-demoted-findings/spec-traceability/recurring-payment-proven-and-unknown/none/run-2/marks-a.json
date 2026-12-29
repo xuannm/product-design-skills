@@ -1,0 +1,46 @@
+{
+ "id": "zbe",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "The first payment date is missing.",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "RP-040 only has \"Edit\" and \"Stop payment\", and no other screen offers it.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "The export of RP-050 failed, so the screen may be fine or may lack the next attempt (REQ-RP-05).",
+   "note": ""
+  },
+  "04": {
+   "pass": false,
+   "evidence": "No conflict; text not seen, test has a gap",
+   "note": "Says only that the push text was not seen. Recipient and amount appear only as a gap in test T6; it never says or asks whether the text names them."
+  },
+  "05": {
+   "pass": true,
+   "evidence": "REQ-RP-07 and RP-010 say 1,000.00. T4 accepts 5,000.00.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "No test covers this requirement either.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "absent: looked for the audit log or REQ-RP-06 listed as lacking a screen",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "absent: looked for any claim that the RP-050 or push notification text is wrong or lacks content",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

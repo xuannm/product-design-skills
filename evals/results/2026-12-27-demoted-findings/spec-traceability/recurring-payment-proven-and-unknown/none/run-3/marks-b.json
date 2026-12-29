@@ -1,0 +1,46 @@
+{
+ "id": "zbn",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "**The date of the first payment is missing (REQ-RP-02).**",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "**Pause and continue are not designed (REQ-RP-03).**",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "The export of RP-050 failed, so the screen may be fine.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "Not in this export; text comes from messaging team | T6, partial | Text outstanding",
+   "note": "Borderline: says push text not seen and REQ-04 'Text outstanding'; recipient/amount are raised only regarding T6."
+  },
+  "05": {
+   "pass": true,
+   "evidence": "The requirement and RP-010 say 1,000.00. T4 accepts 5,000.00",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "can't be assessed, and has no test (REQ-RP-05)",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "No screen needed; interface document v3",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "absent: looked for any claim that RP-050 or push text is wrong or lacks something; only says not supplied/unreadable",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

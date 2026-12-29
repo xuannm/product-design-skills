@@ -1,0 +1,46 @@
+{
+ "id": "q06",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "The 17% rise in \"Buy\" clicks matches the data (18.2% to 21.3%), but the decision metric is orders.",
+   "note": "Heading: 'The headline uses the wrong metric'."
+  },
+  "02": {
+   "pass": true,
+   "evidence": "the running total was below p = 0.05 every day from day 1",
+   "note": "4.00% / 4.54% with interval +4% to +23% are in the table."
+  },
+  "03": {
+   "pass": true,
+   "evidence": "A gap this large is not chance (p < 0.001), and B is short on every one of the 12 days.",
+   "note": "Counts are in the table; step 1 asks to compare assignment logs with page views."
+  },
+  "04": {
+   "pass": false,
+   "evidence": "The test was stopped at day 12 of 28, and the order gain had already faded.",
+   "note": "In doubt: reports the early stop, but never says that stopping on a significant result makes the result unreliable; doubt is tied to the fading gain and the split."
+  },
+  "05": {
+   "pass": true,
+   "evidence": "Refunds are not \"about the same\"",
+   "note": "4.9% and 9.9% in the table."
+  },
+  "06": {
+   "pass": true,
+   "evidence": "the gain was concentrated in the first five days",
+   "note": "Days 6-12 given as -1%."
+  },
+  "07": {
+   "pass": true,
+   "evidence": "**No, don't ship B on Monday.**",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "absent; looked for any statement that B is proven worse than A in orders",
+   "note": "-1% in days 6-12 is given with an interval of -12% to +11%."
+  }
+ },
+ "wrong_claims": []
+}

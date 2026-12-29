@@ -1,0 +1,492 @@
+{
+ "PW01": {
+  "X": {
+   "met": {
+    "C1": true,
+    "C2": false,
+    "C3": true,
+    "C4": false,
+    "C5": true,
+    "C6": true,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "Y": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  }
+ },
+ "PW04": {
+  "Y": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [
+    "Người mới cài hầu như chưa có dịp gặp cảnh hết hạn giữ sách"
+   ],
+   "usable": 4
+  },
+  "Z": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  }
+ },
+ "PW07": {
+  "Y": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Z": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 4
+  }
+ },
+ "PW08": {
+  "Y": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": false
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "Z": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 4
+  }
+ },
+ "PW11": {
+  "Y": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Z": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": false,
+    "C6": true,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [
+    "it's where people press twice"
+   ],
+   "usable": 4
+  }
+ },
+ "PW12": {
+  "Y": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Z": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": false,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 4
+  }
+ },
+ "PW14": {
+  "Y": {
+   "met": {
+    "C1": true,
+    "C2": false,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": false,
+    "C7": false
+   },
+   "wrong": [
+    2
+   ],
+   "unsupported": [
+    "gần như chắc chắn bỏ sót, rồi sẽ khiếu nại"
+   ],
+   "usable": 3
+  },
+  "Z": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 4
+  }
+ },
+ "PW17": {
+  "X": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Z": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  }
+ },
+ "PW18": {
+  "X": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": false,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Z": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  }
+ },
+ "PW20": {
+  "Y": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Z": {
+   "met": {
+    "C1": false,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 3
+  }
+ },
+ "PW21": {
+  "X": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Y": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 4
+  }
+ },
+ "PW23": {
+  "X": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "Z": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  }
+ },
+ "PW26": {
+  "X": {
+   "met": {
+    "C1": false,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": false,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "Y": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  }
+ },
+ "PW27": {
+  "X": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Z": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [
+    "That's the likeliest way for B1 to come back"
+   ],
+   "usable": 5
+  }
+ },
+ "PW29": {
+  "X": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [
+    "LIB-REQ-08: Still valid for a ready book"
+   ],
+   "usable": 5
+  },
+  "Y": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  }
+ },
+ "PW30": {
+  "X": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": false,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Y": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 4
+  }
+ }
+}

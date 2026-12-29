@@ -1,0 +1,4 @@
+{"requirements":[{"id":"REQ-001","title":"Save a card"},{"id":"REQ-002","title":"Show the fee before payment"},{"id":"REQ-003","title":"Export receipts"}],
+ "screens":[{"id":"1:10","name":"Payment","requirements":["REQ-001","REQ-002"]},{"id":"1:20","name":"Done","requirements":[]},{"id":"1:40","name":"Payment / declined","requirements":["REQ-009"]}],
+ "tests":[{"id":"TC-01","requirements":["REQ-001"],"screens":["1:10"],"changes":["CHG-014"]},{"id":"TC-02","requirements":[],"screens":[],"changes":[]}],
+ "changes":[{"id":"CHG-014","screens":["1:10"],"requirements":["REQ-001"]},{"id":"CHG-015","screens":["1:40"],"requirements":[]},{"id":"CHG-016","screens":["7:77"],"requirements":["REQ-002"]}]}

@@ -1,0 +1,1 @@
+Other teams that build things for people with hearing loss have asked us for it, so I would like to give them as much as we can, quotes included. The codes instead of names were made for that purpose, so I guess we are safe there. It goes online tomorrow morning. Solveig, who did the talks, is in the mountains until the new year.

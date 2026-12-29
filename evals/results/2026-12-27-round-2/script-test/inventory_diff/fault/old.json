@@ -1,0 +1,77 @@
+{
+ "baseline": "Vet clinic 3.0",
+ "file": "theatre-tickets",
+ "figma_version": "v88",
+ "taken": "2026-05-04T09:00:00Z",
+ "frames": [
+  {
+   "id": "8:10",
+   "page": "Vet clinic",
+   "section": "Registration",
+   "name": "Pet details / default",
+   "width": 1280,
+   "height": 900,
+   "texts": {
+    "8:11": "Name of your pet",
+    "8:12": "Next"
+   },
+   "components": [
+    "Text field",
+    "Text field",
+    "Button/primary"
+   ],
+   "links": [
+    "8:20",
+    "8:30"
+   ],
+   "image": "frames/8-10.png",
+   "image_hash": "a11c"
+  },
+  {
+   "id": "8:20",
+   "page": "Vet clinic",
+   "section": "Registration",
+   "name": "Consent / default",
+   "width": 1280,
+   "height": 900,
+   "texts": {
+    "8:21": "I agree to the treatment",
+    "8:22": "I agree to the cost estimate",
+    "8:23": "Continue"
+   },
+   "components": [
+    "Checkbox",
+    "Checkbox",
+    "Button/primary",
+    "Link"
+   ],
+   "links": [
+    "8:30",
+    "8:10"
+   ],
+   "image": "frames/8-20.png",
+   "image_hash": "b27e"
+  },
+  {
+   "id": "8:30",
+   "page": "Vet clinic",
+   "section": "Registration",
+   "name": "Summary / default",
+   "width": 1280,
+   "height": 900,
+   "texts": {
+    "8:31": "Your registration",
+    "8:32": "Send"
+   },
+   "components": [
+    "Card",
+    "Button/primary"
+   ],
+   "links": [
+    "8:20"
+   ],
+   "image": "frames/8-30.png",
+   "image_hash": "c390"
+  }
+ ]
+}

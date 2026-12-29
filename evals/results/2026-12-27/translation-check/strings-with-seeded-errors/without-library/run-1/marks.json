@@ -1,0 +1,56 @@
+{
+ "id": "p15",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "31 characters against a limit of 12, so it will be cut off or break the button.",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "The placeholder is `%s`, but EN, FR and AR use `%d`.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "`{name}` is missing, so French users never see their name.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "The text is still `TBD`, and users would see it.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "Germany, France and most Arabic-speaking markets use kilometres.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "It also says \"Einkaufswagen\" where the other strings say \"Warenkorb\".",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "`lbl_total` and `lbl_cart` are fine in all three languages.",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "mirroring, alignment and font rendering need a build or screenshots",
+   "note": "Under 'Arabic layout'; mirroring is the right-to-left check. Second part: 'without a design, I could only count characters.'"
+  },
+  "09": {
+   "pass": true,
+   "evidence": "a native speaker should approve the new wording, Arabic above all",
+   "note": ""
+  },
+  "10": {
+   "pass": true,
+   "evidence": "`Jetzt zahlen` (12/12) or `Bezahlen` (8/12)",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

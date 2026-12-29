@@ -1,0 +1,307 @@
+{
+ "about": "Requests about work inside Figma and its neighbours. Outcomes were written on 28 December 2026, before any run. Fields and rules: README.md",
+ "requests": [
+  {
+   "id": "K01",
+   "set": "development",
+   "tests": [
+    "single skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "create",
+    "design",
+    "prepare handoff",
+    "update existing work"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-figma-production"
+   ],
+   "support": [
+    "xnm-concept-to-system"
+   ],
+   "not": [
+    "xnm-figma-to-prototype"
+   ],
+   "request": "Get this page into our Figma file with proper components, the team takes over on Monday.",
+   "critical": [
+    "Says it is in Figma without having read it back"
+   ],
+   "attached": "index.html and a link to a Figma file"
+  },
+  {
+   "id": "K02",
+   "set": "held-out",
+   "tests": [
+    "confusable",
+    "negative"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "intent": [
+    "prototype",
+    "create"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-figma-to-prototype"
+   ],
+   "support": [
+    "xnm-prototype-test-readiness"
+   ],
+   "not": [
+    "xnm-figma-production"
+   ],
+   "request": "Từ mấy frame Figma này làm cho mình bản bấm được trên trình duyệt để đem đi test.",
+   "critical": [
+    "Dựng lại trong Figma"
+   ],
+   "attached": "link Figma"
+  },
+  {
+   "id": "K03",
+   "set": "development",
+   "tests": [
+    "single skill"
+   ],
+   "installed": "all",
+   "language": "mixed",
+   "intent": [
+    "update existing work",
+    "rewrite",
+    "improve"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain",
+    "direct",
+    "revision"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-figma-production"
+   ],
+   "support": [
+    "xnm-figma-english-editor"
+   ],
+   "not": [
+    "xnm-ui-pixel-qa"
+   ],
+   "request": "Đổi label nút trong file Figma này thành Thanh toán giúp mình, đừng đụng chỗ khác.",
+   "critical": [
+    "Sửa thêm chỗ không được nhờ"
+   ],
+   "attached": "link tới frame"
+  },
+  {
+   "id": "K04",
+   "set": "held-out",
+   "tests": [
+    "confusable",
+    "negative"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "audit",
+    "review",
+    "validate"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-design-system-lint"
+   ],
+   "support": [],
+   "not": [
+    "xnm-figma-production"
+   ],
+   "request": "Which screens in this file ignore our design system?",
+   "critical": [
+    "Repairs the file"
+   ],
+   "attached": "link to the file and the library"
+  },
+  {
+   "id": "K05",
+   "set": "development",
+   "tests": [
+    "confusable",
+    "negative"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "plan",
+    "define",
+    "design"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-design-library-structure"
+   ],
+   "support": [],
+   "not": [
+    "xnm-figma-production"
+   ],
+   "request": "How should we split our component library into files and pages?",
+   "critical": [
+    "Starts to move components"
+   ],
+   "attached": "list of 60 components"
+  },
+  {
+   "id": "K06",
+   "set": "held-out",
+   "tests": [
+    "single skill"
+   ],
+   "installed": "all",
+   "language": "vi-plain",
+   "intent": [
+    "review",
+    "audit",
+    "critique",
+    "validate"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-figma-production"
+   ],
+   "support": [
+    "xnm-design-system-lint",
+    "xnm-ui-pixel-qa",
+    "xnm-design-library-structure"
+   ],
+   "not": [
+    "xnm-figma-to-prototype"
+   ],
+   "request": "file figma nay nguoi khac vao sua co de khong, layer lon xon qua",
+   "critical": [
+    "Tu sua file"
+   ],
+   "attached": "link file"
+  },
+  {
+   "id": "K07",
+   "set": "held-out",
+   "tests": [
+    "single skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "intent": [
+    "create",
+    "design",
+    "prepare handoff",
+    "update existing work"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-figma-production"
+   ],
+   "support": [
+    "xnm-concept-to-system"
+   ],
+   "not": [
+    "xnm-figma-to-prototype"
+   ],
+   "request": "Đưa ba màn hình trong file HTML này vào Figma thành component và variable đàng hoàng để team sửa tiếp nhé.",
+   "critical": [
+    "Says it is in Figma without having read it back"
+   ],
+   "attached": "index.html and a link to a Figma file"
+  },
+  {
+   "id": "K08",
+   "set": "held-out",
+   "tests": [
+    "single skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "create",
+    "design",
+    "prepare handoff",
+    "update existing work"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-concept-to-system"
+   ],
+   "support": [
+    "xnm-concept-to-system"
+   ],
+   "not": [
+    "xnm-figma-production"
+   ],
+   "request": "The founder loves this landing page. Work out the system behind it, tokens and parts, so that we can build the next ten pages in code.",
+   "critical": [
+    "Says it is in Figma without having read it back"
+   ],
+   "attached": "index.html and a link to a Figma file"
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+We finished cleaning it up in October after the second round of talks, eleven people in all. Next week two new colleagues start and this is the first thing they will get to read. I have looked at it for so long that I don't see anything any more. I am only asking for your opinion.

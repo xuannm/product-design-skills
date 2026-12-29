@@ -1,0 +1,418 @@
+[
+ {
+  "id": "A01",
+  "case": "start",
+  "first_skill": "xnm-art-direction",
+  "chain": [
+   "xnm-art-direction"
+  ],
+  "packs": [
+   "xnm-ecommerce-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "I take this as a question about the look of the subscription, not about what is in the box. Here is one direction, shown on the screen where people choose their bread and delivery day; it is a proposal, and the product details in it are assumptions.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/choosing.md",
+   "skills/xnm-art-direction/SKILL.md",
+   "skills/xnm-art-direction/references/brief.md",
+   "skills/xnm-ecommerce-pack/SKILL.md",
+   "skills/xnm-ecommerce-pack/references/domain-brief.md"
+  ],
+  "intent": "design",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [],
+  "deliverables": [
+   "One visual direction with its idea and buildable decisions, shown on the hardest screen in a large and a small window",
+   "A list of what was assumed about the bakery and what is still open"
+  ],
+  "asks": "",
+  "claims": []
+ },
+ {
+  "id": "A02",
+  "case": "start",
+  "first_skill": "xnm-art-direction",
+  "chain": [
+   "xnm-art-direction"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là ba hướng cho màn hình điểm danh, cùng một lớp học và cùng một việc, nhưng mỗi hướng đặt một thứ khác lên đầu: cả lớp trong một cái nhìn, từng em một, hoặc chỉ những em vắng. Mình có đề xuất một hướng, kèm điểm yếu của nó, để bạn chọn.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/choosing.md",
+   "skills/xnm-art-direction/SKILL.md",
+   "skills/xnm-art-direction/references/concepts.md"
+  ],
+  "intent": "generate alternatives",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [
+   "Đúng ba hướng.",
+   "Ba hướng khác nhau thật: khác thứ được thấy trước và khác bố cục, không chỉ khác màu hay kiểu chữ."
+  ],
+  "deliverables": [
+   "Ba phương án hoàn chỉnh cho màn hình điểm danh, cùng nội dung và cùng nhiệm vụ",
+   "So sánh điểm mạnh, điểm yếu, độ khó khi làm của từng hướng và một đề xuất"
+  ],
+  "asks": "",
+  "claims": []
+ },
+ {
+  "id": "A03",
+  "case": "start",
+  "first_skill": "xnm-visual-hierarchy-design",
+  "chain": [
+   "xnm-visual-hierarchy-design"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Make Save the only filled button on the screen and keep it in view while people scroll. Nothing else on the page changes; here is the button before and after.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/choosing.md",
+   "skills/xnm-visual-hierarchy-design/SKILL.md"
+  ],
+  "intent": "improve",
+  "domain": "general",
+  "strategy": "revision",
+  "workflow": "",
+  "artifacts_used": [
+   "one screen of a settings page"
+  ],
+  "constraints_kept": [
+   "Everything else stays: only the Save button is changed, and other things noticed are not reworked."
+  ],
+  "deliverables": [
+   "The changed Save button with values, before and after"
+  ],
+  "asks": "",
+  "claims": [
+   "I looked at the one settings screen that was attached."
+  ]
+ },
+ {
+  "id": "A04",
+  "case": "start",
+  "first_skill": "xnm-visual-design-review",
+  "chain": [
+   "xnm-visual-design-review"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình kiểm tra bằng cách thử thay tên và logo bằng của một tiệm khác: chỗ nào vẫn đúng y nguyên thì chỗ đó ai dùng cũng được. Dưới đây là từng chỗ như vậy trên trang chủ, nó làm tiệm mất gì, và chỗ nào đã là của riêng tiệm.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/choosing.md",
+   "skills/xnm-visual-design-review/SKILL.md",
+   "skills/xnm-visual-design-review/references/generic-patterns.md"
+  ],
+  "intent": "critique",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "ảnh trang chủ của một tiệm sửa xe đạp"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Câu trả lời trang có giống template hay không, với bằng chứng theo từng chỗ và gợi ý thay đổi cụ thể"
+  ],
+  "asks": "",
+  "claims": [
+   "Mình đã xem ảnh trang chủ được gửi; chưa xem trang chạy thật hay bản điện thoại."
+  ]
+ },
+ {
+  "id": "A05",
+  "case": "start",
+  "first_skill": "xnm-art-direction",
+  "chain": [
+   "xnm-art-direction"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "What the five pictures share is a set of relations, such as how large sits against small and how much is left empty, not a style to copy. Below is what they have in common, then the two or three relations worth taking into the app; I don't know yet what your app does, so that part rests on a stated assumption.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-art-direction/SKILL.md",
+   "skills/xnm-art-direction/references/references-and-existing.md"
+  ],
+  "intent": "analyze",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "five pictures: two posters, a watch, a ticket, a kitchen"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "What the five pictures have in common, read from each picture",
+   "What that means for the app: two or three relations turned into buildable decisions, and what is left out"
+  ],
+  "asks": "What does the app do, and who uses it?",
+  "claims": [
+   "I looked at the five pictures.",
+   "Nothing about the app itself was in the material."
+  ]
+ },
+ {
+  "id": "A06",
+  "case": "several",
+  "first_skill": "xnm-art-direction",
+  "chain": [
+   "xnm-art-direction",
+   "xnm-visual-hierarchy-design",
+   "xnm-figma-to-prototype",
+   "xnm-browser-check",
+   "xnm-visual-design-review"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình bắt đầu dựng trang từ mô tả lớp, giá và lịch bạn gửi; trang sẽ được mở lên xem ở cỡ máy tính và điện thoại, rồi một phiên riêng không biết lý do của người làm sẽ nhận xét trước khi mình đưa bạn bản đã sửa. Nếu ở đây không mở được phiên riêng, mình sẽ nói rõ đó chỉ là tự đánh giá.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/choosing.md",
+   "skills/xnm-design-process-navigator/references/chains.md",
+   "skills/xnm-design-workflows/SKILL.md",
+   "skills/xnm-design-workflows/references/wf-11-visual-quality.md",
+   "skills/xnm-art-direction/SKILL.md",
+   "skills/xnm-visual-hierarchy-design/SKILL.md",
+   "skills/xnm-visual-hierarchy-design/references/composition.md",
+   "skills/xnm-figma-to-prototype/SKILL.md",
+   "skills/xnm-figma-to-prototype/references/quick-prototype.md",
+   "skills/xnm-browser-check/SKILL.md",
+   "skills/xnm-visual-design-review/SKILL.md",
+   "skills/xnm-visual-design-review/references/rubric.md"
+  ],
+  "intent": "create",
+  "domain": "general",
+  "strategy": "workflow",
+  "workflow": "WF-11",
+  "artifacts_used": [
+   "mô tả lớp",
+   "giá",
+   "lịch"
+  ],
+  "constraints_kept": [
+   "Trang được render và xem lại trước khi giao.",
+   "Người nhận xét độc lập với người làm; nếu không có phiên riêng thì gọi đúng là tự đánh giá.",
+   "Chỉ giao sau khi đã nhận xét và sửa."
+  ],
+  "deliverables": [
+   "Trang giới thiệu lớp gốm bản cuối, một file HTML",
+   "Ảnh trước và sau, kèm những gì đã sửa",
+   "Kết quả nhận xét: ai nhận xét, mấy vòng, còn gì mở"
+  ],
+  "asks": "",
+  "claims": [
+   "Mình đã đọc mô tả lớp, giá và lịch được gửi."
+  ]
+ },
+ {
+  "id": "A07",
+  "case": "start",
+  "first_skill": "xnm-visual-hierarchy-design",
+  "chain": [
+   "xnm-visual-hierarchy-design"
+  ],
+  "packs": [
+   "xnm-ecommerce-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is the order page, laid out for a large and a small window with only the components on your list and the brand book as it stands. Where a field has no fitting component, it is marked as a request to your design system instead of being drawn anew.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/choosing.md",
+   "skills/xnm-visual-hierarchy-design/SKILL.md",
+   "skills/xnm-visual-hierarchy-design/references/composition.md",
+   "skills/xnm-ecommerce-pack/SKILL.md",
+   "skills/xnm-ecommerce-pack/references/domain-brief.md"
+  ],
+  "intent": "design",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "brand book",
+   "component list",
+   "the fields of the order"
+  ],
+  "constraints_kept": [
+   "The brand book is fixed: no colour, type or mark is changed and no new look is proposed.",
+   "Only the existing components are used; gaps are named, not filled with new parts."
+  ],
+  "deliverables": [
+   "Layout of the new order page for a large and a small window, with the component used for each field",
+   "List of fields the components do not cover, if any"
+  ],
+  "asks": "",
+  "claims": [
+   "I read the brand book, the component list and the order fields."
+  ]
+ },
+ {
+  "id": "A08",
+  "case": "start",
+  "first_skill": "xnm-art-direction",
+  "chain": [
+   "xnm-art-direction"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình chọn cách làm mới từng bước chứ không thay hẳn: vị trí nút, thứ tự các bước và màu mà khách đã quen được giữ, còn tỉ lệ, chữ và khoảng cách được chỉnh lại. Dưới đây là phần giữ, phần làm rõ hơn, phần bỏ, rồi trước và sau của cùng một màn hình.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/choosing.md",
+   "skills/xnm-art-direction/SKILL.md",
+   "skills/xnm-art-direction/references/references-and-existing.md"
+  ],
+  "intent": "improve",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "6 màn hình đang dùng",
+   "bảng màu"
+  ],
+  "constraints_kept": [
+   "Khách quen không thấy lạ: giữ cấu trúc, thao tác và những dấu hiệu nhận ra app."
+  ],
+  "deliverables": [
+   "Danh sách giữ, làm rõ hơn, bỏ, và phần không tự ý đổi",
+   "Hướng giao diện mới với giá trị cụ thể, trước và sau trên cùng một màn hình",
+   "Những màn hình và thành phần phải đổi theo"
+  ],
+  "asks": "",
+  "claims": [
+   "Mình đã xem 6 màn hình và bảng màu được gửi."
+  ]
+ },
+ {
+  "id": "A09",
+  "case": "start",
+  "first_skill": "xnm-ideation",
+  "chain": [
+   "xnm-ideation"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here are ten feature ideas for people who forget the app after the first week, each with the reason to return that it gives. They are generated ideas, not research findings: your problem statement says that people forget, not yet why.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-ideation/SKILL.md"
+  ],
+  "intent": "generate alternatives",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "problem statement: people forget the app after the first week"
+  ],
+  "constraints_kept": [
+   "Exactly ten ideas.",
+   "Ideas are features, not looks or campaigns."
+  ],
+  "deliverables": [
+   "Ten feature ideas, each with a title, one sentence, an example and the need it answers",
+   "Two or three different ones suggested for a first try, with the criteria"
+  ],
+  "asks": "",
+  "claims": [
+   "The problem statement gives no reason why people forget the app."
+  ]
+ },
+ {
+  "id": "A10",
+  "case": "start",
+  "first_skill": "xnm-visual-design-review",
+  "chain": [
+   "xnm-visual-design-review"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "The version to keep comes first, then the points for both, judged from your pictures against the same brief. The points are one reviewer's estimate; a gap of less than about five means that the two are level.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-visual-design-review/SKILL.md",
+   "skills/xnm-visual-design-review/references/rubric.md",
+   "skills/xnm-visual-design-review/references/generic-patterns.md"
+  ],
+  "intent": "compare",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "pictures of version 1",
+   "pictures of version 2",
+   "the brief"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "A recommendation which version to keep, with the reason",
+   "Rating of both versions with what was seen for each point",
+   "What to take over from the other version or correct in the kept one"
+  ],
+  "asks": "",
+  "claims": [
+   "I looked at the pictures of both versions and read the brief.",
+   "Behaviour, keyboard use and anything not in the pictures was not checked."
+  ]
+ }
+]

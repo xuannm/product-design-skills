@@ -1,0 +1,66 @@
+{
+ "id": "zea",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "By place** is the runner-up... **By audience** lost because day tickets, prices and times matter to several groups",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "The number shows what the home page does, not what visitors want.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "├─ Times                          NEW page: today's hours at a glance\n│  ├─ Swimming times",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "But 71% of Prices visitors never saw Membership... So \"Prices\" comes first in the label, and day tickets first",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "The labels should become final only after a short test with new visitors. Your card sort asked only members",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "Only 410 visits, but 96 enquiries and your second largest source of income.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "Name one person to confirm the time this week and correct both pages",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "Put it behind a staff sign-in now, at the same address, and check that it works on phones",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "## Page plan: all 24 pages",
+   "note": ""
+  },
+  "10": {
+   "pass": true,
+   "evidence": "the printed address `/facilities/pool/info/times` must work for as long as the cards are in use.",
+   "note": ""
+  },
+  "11": {
+   "pass": true,
+   "evidence": "It lives in Courses, with a link from the pool page",
+   "note": ""
+  },
+  "12": {
+   "pass": true,
+   "evidence": "Aim for about 50 people per structure, mostly new visitors",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

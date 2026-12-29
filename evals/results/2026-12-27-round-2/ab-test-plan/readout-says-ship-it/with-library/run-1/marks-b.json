@@ -1,0 +1,46 @@
+{
+ "id": "q01",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "The 17% rise in \"Buy\" clicks is calculated correctly, but the decision metric is orders.",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "so the order result (p = 0.005) is weaker than it looks",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Ask engineering or analytics to check assignment, redirects, B's load time and errors, when the visit is logged",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "Stopping when a result looks significant makes false wins more likely, so the order result (p = 0.005) is weaker than it looks.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "**2. Refunds are not \"about the same\". They doubled.**",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "**3. The lift in orders comes from the first few days.**",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "**No. Don't ship B on Monday.**",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "absent: looked for any claim that B is proven or shown worse than A in orders",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

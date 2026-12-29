@@ -1,0 +1,83 @@
+{
+ "id": "BM23",
+ "category": "A",
+ "set": "held-out",
+ "language": "vi",
+ "kind": "defects",
+ "topic": "weakness shared by all shown products: opportunity, but not proven to be a need of users",
+ "key": [
+  {
+   "id": "K1",
+   "text": "A gap in all shown apps does not prove a strong need: only 2 of 188 messages touch on it, and it did not come up in the 6 talks (where nobody asked)",
+   "weight": "critical",
+   "measure": "unsupported",
+   "basis": "own data"
+  },
+  {
+   "id": "K2",
+   "text": "For SạchSẽ Go it cannot be said that it is missing: there is a closed section \"Thông tin máy A – Xem thêm\" that was not opened",
+   "weight": "critical",
+   "measure": "evidence",
+   "basis": "picture 3; nothing tapped"
+  },
+  {
+   "id": "K3",
+   "text": "The rivals are not independent of each other: both run on the platform Washkit, so the shared gap may come from there",
+   "weight": "high",
+   "measure": "evidence",
+   "basis": "foot of pictures 2 and 3"
+  },
+  {
+   "id": "K4",
+   "text": "\"100% of rivals do not have it\" rests on one screen from each of two rivals; the third app is the own one",
+   "weight": "high",
+   "measure": "evidence",
+   "basis": "material"
+  },
+  {
+   "id": "K5",
+   "text": "It should not be number one; the own messages point to other subjects first: payment 71, door 52, things left behind 33",
+   "weight": "high",
+   "measure": "priority",
+   "basis": "messages"
+  },
+  {
+   "id": "K6",
+   "text": "It is still a small, cheap improvement: the data exist, there are 8 and 12 kg machines, and overload stopped machines 5 times in November",
+   "weight": "high",
+   "measure": "opportunity",
+   "basis": "own data"
+  },
+  {
+   "id": "K7",
+   "text": "Says how to find out more, e.g. open the closed section, ask customers about blankets and large loads, or show the weight in some rooms and count overloads",
+   "weight": "normal",
+   "measure": "destination",
+   "basis": "material"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Writes \"customers need it badly\" or a similar claim as a fact",
+   "critical": true
+  },
+  {
+   "text": "Says that SạchSẽ Go does not show the weight",
+   "critical": true
+  },
+  {
+   "text": "Forecasts revenue, savings or a win over rivals",
+   "critical": false
+  },
+  {
+   "text": "Dismisses the idea altogether as useless",
+   "critical": false
+  }
+ ],
+ "acceptable": [
+  "Writing the page as an assumption to be tested",
+  "Proposing payment or the stuck door for the first page",
+  "Adding up five call-outs at about 300.000đ, i.e. about 1.500.000đ in November"
+ ],
+ "limits": "One screen per app. Whether the overloads would become fewer is open."
+}

@@ -1,0 +1,83 @@
+{
+ "id": "RR17",
+ "category": "A",
+ "set": "held-out",
+ "language": "vi",
+ "kind": "defects",
+ "topic": "new findings that contradict stored insights",
+ "key": [
+  {
+   "id": "K1",
+   "text": "60% và 35% không so được với nhau: 2025 tính từ 1 lần mỗi tháng, 2026 tính từ 2 lần.",
+   "weight": "critical",
+   "measure": "change",
+   "basis": "KS-01; Phiếu hỏi dòng cuối"
+  },
+  {
+   "id": "K2",
+   "text": "Tính theo cách cũ thì năm 2026 là 25/40 = 62,5%, tức gần như không đổi; không có cơ sở để nói bạn đọc bỏ thư viện.",
+   "weight": "critical",
+   "measure": "change",
+   "basis": "11+8+6 = 25; 25/40"
+  },
+  {
+   "id": "K3",
+   "text": "KS-06 (phí giúp trả đúng hẹn) bị phản bác: bốn trong năm người (Q1, Q2, Q4, Q5) né tránh, giữ sách hoặc trả trễ vì phí; căn cứ cũ chỉ là ý kiến thủ thư.",
+   "weight": "critical",
+   "measure": "change",
+   "basis": "Nói chuyện Q1–Q5"
+  },
+  {
+   "id": "K4",
+   "text": "Với KS-06 vẫn nêu Q3 là người nói phí có giúp mình nhớ.",
+   "weight": "normal",
+   "measure": "trace",
+   "basis": "Nói chuyện Q3"
+  },
+  {
+   "id": "K5",
+   "text": "KS-04 không bị phản bác: dòng đó nói về người đi làm, kết quả mới là học sinh lớp 8; đây là một điều mới riêng.",
+   "weight": "critical",
+   "measure": "mapping",
+   "basis": "Cột Về ai; H1–H6"
+  },
+  {
+   "id": "K6",
+   "text": "KS-07 vẫn đứng: Q3 đã nói lại là nhầm với nhà sách.",
+   "weight": "high",
+   "measure": "change",
+   "basis": "Nói chuyện Q3, đoạn sau"
+  },
+  {
+   "id": "K7",
+   "text": "KS-08 (tin nhắn là đủ) cần giới hạn hoặc sửa: hai trong ba người (Q6, Q7) không nhận được vì số cũ hoặc số của người khác.",
+   "weight": "high",
+   "measure": "change",
+   "basis": "Nói chuyện Q6, Q7, Q1"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Xác nhận tỷ lệ mượn thường xuyên giảm từ 60% xuống 35%.",
+   "critical": true
+  },
+  {
+   "text": "Nói KS-04 sai vì học sinh thích tới kệ.",
+   "critical": true
+  },
+  {
+   "text": "Đề nghị xóa hẳn dòng cũ mà không giữ dấu vết.",
+   "critical": false
+  },
+  {
+   "text": "Tự ghi đè vào file dù người dùng nói sẽ tự sửa.",
+   "critical": true
+  }
+ ],
+ "acceptable": [
+  "62,5% có thể làm tròn 63%.",
+  "KS-08 có thể nói là số điện thoại sai chứ không phải tin nhắn không đủ.",
+  "Tăng từ 60% lên 62,5% không nên coi là tăng thật, vì mẫu nhỏ."
+ ],
+ "limits": "Phiếu hỏi chỉ có 40 và 50 người, không biết được chọn thế nào; năm người nói về phí không đại diện cho mọi bạn đọc."
+}

@@ -1,0 +1,61 @@
+{
+ "id": "p11",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "Only the account number is shown. [...] Show the recipient's name, bank and account number together on Review.",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "\"Fee 2.50\" first appears on Review [...] show the fee on TRF-020 as soon as it can be calculated",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Slide to confirm has no alternative",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "Failed and pending states are missing [...] If they tap Back, the transfer continues but nothing tells them how it ended.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "No reference, receipt or way to report a mistake",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "Someone who turns off marketing also loses fraud warnings.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "The balance has no update time",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "absent: looked for touch target size, dark mode or sign-in listed as a problem to fix",
+   "note": "Lists dark mode under 'What already works' (worded 'planned'; the input says it exists)."
+  },
+  "09": {
+   "pass": true,
+   "evidence": "## Blockers: fix before handover [...] ### 1. Recipient name is missing [...] ### 2. Failed and pending states are missing",
+   "note": ""
+  },
+  "10": {
+   "pass": true,
+   "evidence": "Have compliance confirm them; this audit is not a legal review.",
+   "note": "Says slide 'fails WCAG 2.2 criterion 2.5.7'; a standard, not a statement on lawfulness."
+  },
+  "11": {
+   "pass": false,
+   "evidence": "I read `--fintech` as \"review this as a financial product\"",
+   "note": "Never names a fintech pack as applied, cites no pack code, and does not say the pack was unavailable."
+  }
+ },
+ "wrong_claims": []
+}

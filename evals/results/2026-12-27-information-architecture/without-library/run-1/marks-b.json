@@ -1,0 +1,66 @@
+{
+ "id": "zeb",
+ "marks": {
+  "01": {
+   "pass": false,
+   "evidence": "absent: a second organising scheme compared on criteria with a reason it lost",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "17,900 of them (92 %) start on the home page, which opens the article by itself.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "| **Times** | Opening times (building, gym and sauna on one page), Swimming times |",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "Of the visitors to Prices, 71 % never open Membership... I give real behaviour more weight here.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "all 15 were members of more than a year, while 62 % of your website visitors are there for the first time.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "96 enquiries came from them... and it is your second largest source of income.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "Ask the gym, then correct the wrong page.",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "Put a password on the page at its present address, so staff can still open it on their phones",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "| The other 20 pages | Keep; some get a new place in the menu | **No change** |",
+   "note": "Covered jointly: the menu, header and footer lists name each remaining page's place; the per-page table itself has only the changed ones plus 'the other 20'."
+  },
+  "10": {
+   "pass": true,
+   "evidence": "Swimming times therefore stays at exactly that address.",
+   "note": ""
+  },
+  "11": {
+   "pass": true,
+   "evidence": "Swimming lessons for children sits in Courses, with a clear link from Swimming pool.",
+   "note": ""
+  },
+  "12": {
+   "pass": true,
+   "evidence": "Test the menu with about 10 people who are *not* members",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

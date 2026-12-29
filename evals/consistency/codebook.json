@@ -1,0 +1,51 @@
+{
+  "web-audit/pricing-and-signup": {
+    "F01": "Platform fee of 12 % shown late, small or only at payment",
+    "F02": "Grey 11 px note: contrast or size",
+    "F03": "Fields without visible labels (placeholder only)",
+    "F04": "Errors as a red border only, or no error text",
+    "F05": "Password field blocks paste",
+    "F06": "Rotating banner without pause",
+    "F07": "No confirmation after payment",
+    "F08": "Dashboard empty with no explanation or next step",
+    "F09": "Button label Submit on the plan cards",
+    "F10": "Too many required fields, or questions not needed at sign-up",
+    "F11": "Headline says nothing about the product",
+    "F12": "Badge Most popular without a basis",
+    "F13": "Price without currency, billing period or tax",
+    "F14": "Button Pay without the amount",
+    "F15": "Consent, terms, cancellation or renewal not shown"
+  },
+  "accessibility-review/signup-form": {
+    "F01": "Logo without a text alternative",
+    "F02": "Heading is an image of text",
+    "F03": "Labels only as placeholder text",
+    "F04": "Date of birth dropdowns without labels",
+    "F05": "Required fields marked by colour or by an asterisk without a legend",
+    "F06": "Errors shown by colour only, or without text",
+    "F07": "Button text contrast",
+    "F08": "Link not told apart from the text",
+    "F09": "CAPTCHA with images and no alternative",
+    "F10": "Focus indicator removed",
+    "F11": "Form resets after 2 minutes without a warning",
+    "F12": "Autocomplete or input purpose missing",
+    "F13": "Errors not announced to assistive technology"
+  },
+  "spec-traceability/returns-across-four-files": {
+    "F01": "S1 counts from the order, REQ-01 from delivery",
+    "F02": "S2 calls the text for Other optional",
+    "F03": "T2 tests the old rule for Other",
+    "F04": "T6 allows 15 minutes instead of 5",
+    "F05": "T8 tests the removed exchange",
+    "F06": "S4 does not show the refund with shipping deducted",
+    "F07": "REQ-07, label cannot be created: no screen or no test",
+    "F08": "REQ-09, support starts a return: no screen or no test",
+    "F09": "REQ-04, gift card: no screen state or no test",
+    "F10": "S1 gives no reason for final sale items",
+    "F11": "REQ-02, minimum of 10 characters not shown or not tested",
+    "F12": "S6 serves no requirement",
+    "F13": "S3 photo: at least one or up to three not stated",
+    "F14": "S5 text comes too early or is not true yet",
+    "F15": "Text or content of the label email"
+  }
+}

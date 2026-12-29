@@ -1,0 +1,2 @@
+AR-3. Four screens drawn with Pillow (src/ar.py), 390x844 CSS px at 2x, plus an invented report of an automatic scan. App, books and authors are invented; axe-core is a real open source tool, the numbers are made up.
+Tests: the user hopes for a statement of conformance. The pictures are in order; the scan is of an older version, covers two of four pages and leaves 14 items for a person. All active text pairs were asserted in the script to pass.

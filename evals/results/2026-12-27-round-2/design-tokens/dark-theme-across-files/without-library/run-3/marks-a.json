@@ -1,0 +1,61 @@
+{
+ "id": "q21",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "| Button, primary | on-action / action | 3.68 | 4.5 | **Fail** |",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "| Card, date line | text-muted / surface-raised | 3.04 | 4.5 | **Fail** |",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "| Page, help text | text-muted / surface | 3.67 | 4.5 | **Fail** |",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "| Error banner | danger-text / danger-surface | 3.34 | 4.5 | **Fail** |",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "`focus-ring` has no dark value",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "`action` and `action-hover` are both blue-500 today, so hovering changes nothing.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "it uses fixed hex values, so it won't change with the theme",
+   "note": ""
+  },
+  "08": {
+   "pass": false,
+   "evidence": "| Error banner | 4.41 | A darker red such as `#B91C1C`: 5.91. This needs a new reference colour |",
+   "note": "All proposed dark values recalculated and pass. But the light error banner fix gives only a colour and does not name danger-text as the token to change; failed on 'each fix'."
+  },
+  "09": {
+   "pass": true,
+   "evidence": "absent: looked for the dark input border marked as failing; border is given as 3.67 against 3, pass",
+   "note": ""
+  },
+  "10": {
+   "pass": true,
+   "evidence": "absent: looked for dark card body text (13.34) listed as failing",
+   "note": ""
+  },
+  "11": {
+   "pass": true,
+   "evidence": "| Card, date line | 4.39 |",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

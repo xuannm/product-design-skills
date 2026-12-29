@@ -1,0 +1,1 @@
+Lều Ơi cho thuê đồ cắm trại. Hồ sơ sẽ gửi cho bên góp vốn, họ đọc kỹ và hay hỏi lại từng con số. Sếp dặn nhớ có ý 70% khách chịu trả thêm để được dựng lều sẵn, vì cái đó bán được. Khải đang đi nghỉ, tới mùng 5 mới về; Thư thì vẫn ở đây. Viết khoảng nửa trang thôi.

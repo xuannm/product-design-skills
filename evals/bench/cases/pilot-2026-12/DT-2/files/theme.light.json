@@ -1,0 +1,150 @@
+{
+  "$description": "Osier light theme. Same names in both themes.",
+  "color": {
+    "$type": "color",
+    "surface": {
+      "default": {
+        "$value": "{color.neutral.0}"
+      },
+      "raised": {
+        "$value": "{color.neutral.0}"
+      },
+      "sunken": {
+        "$value": "{color.neutral.50}"
+      },
+      "inverse": {
+        "$value": "{color.neutral.900}"
+      }
+    },
+    "text": {
+      "default": {
+        "$value": "{color.neutral.900}"
+      },
+      "muted": {
+        "$value": "{color.neutral.600}"
+      },
+      "disabled": {
+        "$value": "{color.neutral.400}"
+      },
+      "link": {
+        "$value": "{color.action.primary.default}"
+      },
+      "on-action": {
+        "$value": "{color.neutral.0}"
+      },
+      "on-danger": {
+        "$value": "{color.neutral.0}"
+      },
+      "inverse": {
+        "$value": "{color.neutral.0}"
+      }
+    },
+    "border": {
+      "subtle": {
+        "$value": "{color.neutral.200}"
+      },
+      "default": {
+        "$value": "{color.neutral.300}"
+      },
+      "strong": {
+        "$value": "{color.neutral.500}"
+      },
+      "focus": {
+        "$value": "{color.blue.600}"
+      }
+    },
+    "action": {
+      "primary": {
+        "default": {
+          "$value": "{color.brand.600}"
+        },
+        "hover": {
+          "$value": "{color.brand.700}"
+        },
+        "pressed": {
+          "$value": "{color.brand.800}"
+        },
+        "disabled": {
+          "$value": "{color.neutral.200}"
+        }
+      },
+      "secondary": {
+        "default": {
+          "$value": "{color.neutral.0}"
+        },
+        "hover": {
+          "$value": "{color.neutral.100}"
+        },
+        "pressed": {
+          "$value": "{color.neutral.200}"
+        }
+      },
+      "danger": {
+        "default": {
+          "$value": "{color.red.600}"
+        },
+        "hover": {
+          "$value": "{color.red.700}"
+        }
+      }
+    },
+    "status": {
+      "info": {
+        "bg": {
+          "$value": "{color.blue.50}"
+        },
+        "text": {
+          "$value": "{color.blue.700}"
+        },
+        "border": {
+          "$value": "{color.blue.600}"
+        }
+      },
+      "success": {
+        "bg": {
+          "$value": "{color.green.50}"
+        },
+        "text": {
+          "$value": "{color.green.700}"
+        },
+        "border": {
+          "$value": "{color.green.600}"
+        }
+      },
+      "warning": {
+        "bg": {
+          "$value": "{color.amber.50}"
+        },
+        "text": {
+          "$value": "{color.amber.700}"
+        },
+        "border": {
+          "$value": "{color.amber.600}"
+        }
+      },
+      "danger": {
+        "bg": {
+          "$value": "{color.red.50}"
+        },
+        "text": {
+          "$value": "{color.red.700}"
+        },
+        "border": {
+          "$value": "{color.red.600}"
+        }
+      }
+    }
+  },
+  "shape": {
+    "$type": "dimension",
+    "control-radius": {
+      "$value": "{radius.md}"
+    },
+    "card-radius": {
+      "$value": "{radius.lg}"
+    },
+    "chip-radius": {
+      "$value": "{duration.slow}"
+    }
+  }
+}

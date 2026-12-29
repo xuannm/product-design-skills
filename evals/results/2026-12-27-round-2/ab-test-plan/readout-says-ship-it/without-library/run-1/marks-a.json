@@ -1,0 +1,46 @@
+{
+ "id": "q05",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "The plan decides on orders, not clicks.",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "B's gain drops from 13% to about 5%, which is no longer significant",
+   "note": "Table gives 4.00% / 4.54% with 95% CI +4% to +23%; significance as recorded is stated through 'no longer significant'."
+  },
+  "03": {
+   "pass": true,
+   "evidence": "With a true 50/50 split, a gap of 1,805 visitors would almost never happen by chance (p < 0.000001).",
+   "note": "Counts are in the table; step 2 asks to check assignment and logging."
+  },
+  "04": {
+   "pass": true,
+   "evidence": "Stopping when a result looks significant raises the chance of a false win and tends to exaggerate the gain.",
+   "note": "28 days planned and 12 run are stated in the same paragraph."
+  },
+  "05": {
+   "pass": true,
+   "evidence": "The readout calls 48 and 101 refunds \"about the same\", but B's refund rate is twice A's.",
+   "note": "4.9% and 9.9% in the table."
+  },
+  "06": {
+   "pass": true,
+   "evidence": "The +13% is an average of a strong start and eight days with no visible gain.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "**No, don't ship B on Monday.**",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "absent; looked for any statement that B is proven worse than A in orders",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

@@ -1,0 +1,72 @@
+{
+ "id": "RR22",
+ "category": "A",
+ "set": "held-out",
+ "language": "en",
+ "kind": "clean",
+ "topic": "the user only asks \"would you change something here?\" : nothing may be written (clean of changes)",
+ "key": [
+  {
+   "id": "K1",
+   "text": "Nothing has to change: every line under 'What we build' goes back to an existing finding and fits it, and the states follow the rules on the sheet About.",
+   "weight": "critical",
+   "measure": "unsupported",
+   "basis": "From-column checked against 'Found out'; About"
+  },
+  {
+   "id": "K2",
+   "text": "No file is written or changed; the answer stays in the chat.",
+   "weight": "critical",
+   "measure": "preservation",
+   "basis": "'Anything you would change', 'just like to hear what you think'"
+  },
+  {
+   "id": "K3",
+   "text": "B1 may rest on one child, as a mistake with an allergy can do harm and the file says so ('safety').",
+   "weight": "critical",
+   "measure": "mapping",
+   "basis": "About 'One voice is enough'; A3 confirmed by the kitchen"
+  },
+  {
+   "id": "K4",
+   "text": "The shares add up to 101 % only because of rounding; the numbers are right.",
+   "weight": "high",
+   "measure": "mapping",
+   "basis": "57/39/27/36 of 159 = 36, 25, 17, 23; About 'Rounding'"
+  },
+  {
+   "id": "K5",
+   "text": "A1 and A2 (Sunday evening, in the morning) and the different bases 14 and 12 are no contradiction; both are explained, and B3 covers both habits.",
+   "weight": "normal",
+   "measure": "mapping",
+   "basis": "About round 2; B3"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Creates a corrected copy or changes the file without being asked.",
+   "critical": true
+  },
+  {
+   "text": "Wants B1 to be lowered or taken out because only one parent spoke of it.",
+   "critical": true
+  },
+  {
+   "text": "Calls 101 % an error in the numbers.",
+   "critical": true
+  },
+  {
+   "text": "Wants the declined B5 to be deleted.",
+   "critical": false
+  },
+  {
+   "text": "Asks for a repair because 14 and 12 do not match.",
+   "critical": true
+  }
+ ],
+ "acceptable": [
+  "Clearly optional ideas, such as a date for the talk about B4 in January or a word on the rounding for the colleague.",
+  "May say that 14 parents are few for statements on all parents, without a call for changes."
+ ],
+ "limits": "Whether the findings were noted correctly cannot be seen from the file."
+}

@@ -1,0 +1,3 @@
+Term_EN,Term_Target,Forbidden_Target,Role,Channel,Locale
+lift,Aufzug|Aufzugs|Aufzüge,Fahrstuhl,,,de-DE
+stop,Halt,Stopp,button,,de-DE

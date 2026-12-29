@@ -1,0 +1,506 @@
+{
+ "format": "page-run/1",
+ "run": "20261227T235944Z-9c429810",
+ "page": "index.html",
+ "digest": "9c429810c7aaf427fbe1e7f9846cd758333065d828ac40b542afe24f2bf76973",
+ "files": {
+  "index.html": "8f93542b82c4728a25ca74e4eb902114249ab701d8f7f4d222e48592b4805c16"
+ },
+ "time": "2026-12-27T23:59:44Z",
+ "runtime": {
+  "browser": "chromium",
+  "browser_version": "159.0.8154.112",
+  "browser_sandbox": false,
+  "python": "3.13.18",
+  "system": "Linux"
+ },
+ "settings": {
+  "views": [
+   "desktop",
+   "mobile"
+  ],
+  "theme": "light",
+  "locale": "en-US",
+  "scale": null,
+  "reduced_motion": false,
+  "timeout": 10.0,
+  "scenarios": "PT09.json"
+ },
+ "status": "passed",
+ "levels": {
+  "code executed": "yes",
+  "page rendered": "yes",
+  "actions carried out": "yes",
+  "expected results seen": "yes",
+  "look reviewed": "no: this script does not judge it",
+  "approved by a person": "no: this script cannot say so"
+ },
+ "pages": [
+  {
+   "view": "desktop",
+   "width": 1440,
+   "height": 900,
+   "loaded": true,
+   "rendered": true,
+   "blank": false,
+   "document": {
+    "width": 1440,
+    "height": 900,
+    "seen_width": 1440,
+    "seen_height": 900
+   },
+   "picture": "desktop.jpg",
+   "console_errors": [],
+   "page_errors": [],
+   "failed_files": [],
+   "refused": [],
+   "fault": "",
+   "status": "passed"
+  },
+  {
+   "view": "mobile",
+   "width": 390,
+   "height": 844,
+   "loaded": true,
+   "rendered": true,
+   "blank": false,
+   "document": {
+    "width": 390,
+    "height": 844,
+    "seen_width": 390,
+    "seen_height": 844
+   },
+   "picture": "mobile.jpg",
+   "console_errors": [],
+   "page_errors": [],
+   "failed_files": [],
+   "refused": [],
+   "fault": "",
+   "status": "passed"
+  }
+ ],
+ "scenarios": [
+  {
+   "scenario": "all",
+   "title": "Uống đủ",
+   "view": "desktop",
+   "steps": [
+    {
+     "step": 1,
+     "expect": "visible",
+     "target": "text \"Đã uống 0 trên 5 loại\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 2,
+     "do": "click",
+     "target": "button \"Đã uống Amlodipin 5 mg\"",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "expect": "visible",
+     "target": "button \"Hoàn tác Amlodipin 5 mg\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 4,
+     "do": "click",
+     "target": "button \"Đã uống Metformin 500 mg\"",
+     "result": "done"
+    },
+    {
+     "step": 5,
+     "expect": "visible",
+     "target": "button \"Hoàn tác Metformin 500 mg\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 6,
+     "do": "click",
+     "target": "button \"Đã uống Vitamin D3 1000 IU\"",
+     "result": "done"
+    },
+    {
+     "step": 7,
+     "expect": "visible",
+     "target": "button \"Hoàn tác Vitamin D3 1000 IU\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 8,
+     "do": "click",
+     "target": "button \"Đã uống Sắt (II) fumarat 200 mg\"",
+     "result": "done"
+    },
+    {
+     "step": 9,
+     "expect": "visible",
+     "target": "button \"Hoàn tác Sắt (II) fumarat 200 mg\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 10,
+     "do": "click",
+     "target": "button \"Đã uống Atorvastatin 10 mg\"",
+     "result": "done"
+    },
+    {
+     "step": 11,
+     "expect": "visible",
+     "target": "button \"Hoàn tác Atorvastatin 10 mg\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 12,
+     "expect": "visible",
+     "target": "text \"Đã uống đủ 5 loại\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 13,
+     "shot": "du",
+     "picture": "all-desktop-du.jpg",
+     "result": "done"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "all",
+   "title": "Uống đủ",
+   "view": "mobile",
+   "steps": [
+    {
+     "step": 1,
+     "expect": "visible",
+     "target": "text \"Đã uống 0 trên 5 loại\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 2,
+     "do": "click",
+     "target": "button \"Đã uống Amlodipin 5 mg\"",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "expect": "visible",
+     "target": "button \"Hoàn tác Amlodipin 5 mg\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 4,
+     "do": "click",
+     "target": "button \"Đã uống Metformin 500 mg\"",
+     "result": "done"
+    },
+    {
+     "step": 5,
+     "expect": "visible",
+     "target": "button \"Hoàn tác Metformin 500 mg\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 6,
+     "do": "click",
+     "target": "button \"Đã uống Vitamin D3 1000 IU\"",
+     "result": "done"
+    },
+    {
+     "step": 7,
+     "expect": "visible",
+     "target": "button \"Hoàn tác Vitamin D3 1000 IU\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 8,
+     "do": "click",
+     "target": "button \"Đã uống Sắt (II) fumarat 200 mg\"",
+     "result": "done"
+    },
+    {
+     "step": 9,
+     "expect": "visible",
+     "target": "button \"Hoàn tác Sắt (II) fumarat 200 mg\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 10,
+     "do": "click",
+     "target": "button \"Đã uống Atorvastatin 10 mg\"",
+     "result": "done"
+    },
+    {
+     "step": 11,
+     "expect": "visible",
+     "target": "button \"Hoàn tác Atorvastatin 10 mg\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 12,
+     "expect": "visible",
+     "target": "text \"Đã uống đủ 5 loại\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 13,
+     "shot": "du",
+     "picture": "all-mobile-du.jpg",
+     "result": "done"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "undo",
+   "title": "Bấm nhầm",
+   "view": "desktop",
+   "steps": [
+    {
+     "step": 1,
+     "do": "click",
+     "target": "button \"Đã uống Atorvastatin 10 mg\"",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "expect": "visible",
+     "target": "css \".done\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 3,
+     "shot": "mot",
+     "picture": "undo-desktop-mot.jpg",
+     "result": "done"
+    },
+    {
+     "step": 4,
+     "do": "click",
+     "target": "button \"Hoàn tác Atorvastatin 10 mg\"",
+     "result": "done"
+    },
+    {
+     "step": 5,
+     "expect": "visible",
+     "target": "text \"Đã uống 0 trên 5 loại\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 6,
+     "expect": "focused",
+     "target": "button \"Đã uống Atorvastatin 10 mg\"",
+     "result": "passed",
+     "seen": "focused"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "undo",
+   "title": "Bấm nhầm",
+   "view": "mobile",
+   "steps": [
+    {
+     "step": 1,
+     "do": "click",
+     "target": "button \"Đã uống Atorvastatin 10 mg\"",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "expect": "visible",
+     "target": "css \".done\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 3,
+     "shot": "mot",
+     "picture": "undo-mobile-mot.jpg",
+     "result": "done"
+    },
+    {
+     "step": 4,
+     "do": "click",
+     "target": "button \"Hoàn tác Atorvastatin 10 mg\"",
+     "result": "done"
+    },
+    {
+     "step": 5,
+     "expect": "visible",
+     "target": "text \"Đã uống 0 trên 5 loại\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 6,
+     "expect": "focused",
+     "target": "button \"Đã uống Atorvastatin 10 mg\"",
+     "result": "passed",
+     "seen": "focused"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "loi",
+   "title": "Không lưu được",
+   "view": "desktop",
+   "steps": [
+    {
+     "step": 1,
+     "do": "click",
+     "target": "button \"Đã uống Amlodipin 5 mg\"",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "expect": "visible",
+     "target": "text \"Chưa ghi được là đã uống\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 3,
+     "expect": "state",
+     "is": 0,
+     "key": "taken",
+     "result": "passed",
+     "seen": 0
+    },
+    {
+     "step": 4,
+     "shot": "loi",
+     "picture": "loi-desktop-loi.jpg",
+     "result": "done"
+    },
+    {
+     "step": 5,
+     "do": "click",
+     "target": "button \"Đã uống Amlodipin 5 mg\"",
+     "result": "done"
+    },
+    {
+     "step": 6,
+     "expect": "visible",
+     "target": "text \"Đã uống 1 trên 5 loại\"",
+     "result": "passed",
+     "seen": "visible"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "loi",
+   "title": "Không lưu được",
+   "view": "mobile",
+   "steps": [
+    {
+     "step": 1,
+     "do": "click",
+     "target": "button \"Đã uống Amlodipin 5 mg\"",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "expect": "visible",
+     "target": "text \"Chưa ghi được là đã uống\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 3,
+     "expect": "state",
+     "is": 0,
+     "key": "taken",
+     "result": "passed",
+     "seen": 0
+    },
+    {
+     "step": 4,
+     "shot": "loi",
+     "picture": "loi-mobile-loi.jpg",
+     "result": "done"
+    },
+    {
+     "step": 5,
+     "do": "click",
+     "target": "button \"Đã uống Amlodipin 5 mg\"",
+     "result": "done"
+    },
+    {
+     "step": 6,
+     "expect": "visible",
+     "target": "text \"Đã uống 1 trên 5 loại\"",
+     "result": "passed",
+     "seen": "visible"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "trong",
+   "title": "Không có thuốc",
+   "view": "desktop",
+   "steps": [
+    {
+     "step": 1,
+     "expect": "visible",
+     "target": "text \"Hôm nay không có thuốc nào trong danh sách.\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 2,
+     "shot": "trong",
+     "picture": "trong-desktop-trong.jpg",
+     "result": "done"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "trong",
+   "title": "Không có thuốc",
+   "view": "mobile",
+   "steps": [
+    {
+     "step": 1,
+     "expect": "visible",
+     "target": "text \"Hôm nay không có thuốc nào trong danh sách.\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 2,
+     "shot": "trong",
+     "picture": "trong-mobile-trong.jpg",
+     "result": "done"
+    }
+   ],
+   "status": "passed"
+  }
+ ],
+ "not_verified": [
+  "One browser engine, Chromium. Other browsers, real devices and assistive technology were not used.",
+  "Sizes are CSS pixels of a window, not the size of a device."
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "id": "w3d",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "S1 says \"30 days after ordering\". REQ-01 and CHG-04 count from delivery.",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "S2 still says \"(optional)\", although CHG-01 says S2 was updated.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "T2 expects Next to stay active with empty text, which is the old rule.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "T6 allows 15 minutes. REQ-06 and CHG-02 say 5.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "T8 tests Exchange (REQ-10), which CHG-03 removed from this release.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "S4 shows the item price and says shipping is \"deducted later\", so the customer does not see the real amount.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "Label creation can fail, but no screen shows it and no test covers it.",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "Support can start a return, but no screen and no test mention it.",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "S4 and T4 cover only a card payment.",
+   "note": ""
+  },
+  "10": {
+   "pass": false,
+   "evidence": "only REQ-03 and REQ-08 agree all the way through, and REQ-08 has a wording point",
+   "note": "Says REQ-08 agrees all the way through and rates it 'Fits; clarify text'; only a wording point."
+  },
+  "11": {
+   "pass": true,
+   "evidence": "absent: looked for the REQ-06 email reported as missing for lack of a screen",
+   "note": "Asks who holds the email text; not reported missing for lack of a screen."
+  },
+  "12": {
+   "pass": true,
+   "evidence": "absent: looked for T1 or T3 reported as wrong",
+   "note": "Only suggests adding day 30 to T1; does not call the test wrong."
+  }
+ },
+ "wrong_claims": []
+}

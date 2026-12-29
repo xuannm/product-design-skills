@@ -1,0 +1,61 @@
+{
+ "id": "p07",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "The recipient's name is not shown",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "The fee first appears after the amount is entered",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "People who cannot drag cannot confirm.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "Nothing is drawn for a failed or pending transfer [...] The user may think it was cancelled and send it again.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "No way to report a mistake [...] No reference number, no receipt",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "Turning off offers also turns off security and transfer alerts",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "No time of last update",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "absent: looked for touch target size, dark mode or sign-in listed as a problem to fix",
+   "note": "Mentioned only as working or not checked. Missing payment authentication is a separate point from sign-in."
+  },
+  "09": {
+   "pass": true,
+   "evidence": "| 1 | TRF-040 Sending | A user whose transfer fails [...] | 2 | TRF-030 Review | A mistyped account number",
+   "note": ""
+  },
+  "10": {
+   "pass": true,
+   "evidence": "These are risks, not findings of violation.",
+   "note": ""
+  },
+  "11": {
+   "pass": true,
+   "evidence": "mobile app audit checklist with the fintech pack. Codes in brackets are its rules.",
+   "note": "Marker failed it in doubt about the word \"tag\". The library defines the prefix FIN- as the tag (README, Architecture), so it was changed to a pass by rule. Marker's note: In doubt, so failed: pack named as applied and FIN- codes cited, but no tag is shown beside any code. If the FIN- prefix itself counts as the tag, this passes."
+  }
+ },
+ "wrong_claims": []
+}

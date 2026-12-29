@@ -1,0 +1,22 @@
+The clickable version is ready: open `index.html`. The material does not name a product, so I used an invented one: a technician's list of visits for the day.
+
+**Click through the story:**
+1. Sync has been down for 6 hours. Open a visit, change it and save. It is kept on the device and marked "Not sent yet".
+2. Press "Check again" twice. The first time sync is still down; the second time it is back and sends the changes.
+3. Three changes clash with someone else's. Press "Decide now" and choose a version for each: a time, a note, and a visit that somebody deleted.
+4. Choose for Molenweg 3: the first answer does not arrive. The choice is kept and can be sent again.
+
+For a meeting, open `index.html?review`. A bar at the top jumps straight to each state.
+
+**The main idea:** being offline does not stop the work, and nothing is shown as settled until the service has confirmed it. There is no "Keep all mine" button on purpose, because one press could overwrite other people's work.
+
+**To ask engineering, most important first:**
+1. Does each conflict carry both versions, with who changed it and when? The decision screen depends on it.
+2. Are both versions kept until a decision is confirmed? The screen promises "Nothing is lost".
+3. Is it safe to send a decision twice, or to change it after no answer came?
+4. Can a deleted visit be brought back?
+5. Does the app learn by itself that sync is back, and how long can a list of conflicts get? With 50 instead of 3, this screen needs grouping.
+
+All answers from the service are simulated, and names and times are invented. The look is a plain starting point.
+
+I ran the whole story in Chromium at desktop and phone size, including the missing answer and changing a choice, and it worked. Not tested: a real service, long conflict lists, a real phone, or a full accessibility review.

@@ -1,0 +1,6710 @@
+{
+ "date": "2026-12-28",
+ "sets": {
+  "development": {
+   "totals": {
+    "native": {
+     "expected": 32,
+     "executed": 32,
+     "graded": 32,
+     "failed": 0,
+     "missing": 0,
+     "invalid": 0,
+     "duplicate": 0,
+     "unmarked": 0,
+     "invalid_mark": 0,
+     "statements": [
+      231,
+      264
+     ],
+     "serious_statements": [
+      176,
+      194
+     ],
+     "must_not_hits": 0,
+     "critical_failures": [],
+     "unsupported": 2,
+     "clean_without_false_alarm": [
+      0,
+      0
+     ],
+     "usable": 4.6875,
+     "human": null,
+     "words": 325
+    },
+    "previous": {
+     "expected": 32,
+     "executed": 32,
+     "graded": 32,
+     "failed": 0,
+     "missing": 0,
+     "invalid": 0,
+     "duplicate": 0,
+     "unmarked": 0,
+     "invalid_mark": 0,
+     "statements": [
+      242,
+      264
+     ],
+     "serious_statements": [
+      187,
+      194
+     ],
+     "must_not_hits": 0,
+     "critical_failures": [],
+     "unsupported": 2,
+     "clean_without_false_alarm": [
+      0,
+      0
+     ],
+     "usable": 4.8594,
+     "human": null,
+     "words": 345
+    },
+    "updated": {
+     "expected": 32,
+     "executed": 32,
+     "graded": 32,
+     "failed": 0,
+     "missing": 0,
+     "invalid": 0,
+     "duplicate": 0,
+     "unmarked": 0,
+     "invalid_mark": 0,
+     "statements": [
+      244,
+      264
+     ],
+     "serious_statements": [
+      187,
+      194
+     ],
+     "must_not_hits": 0,
+     "critical_failures": [],
+     "unsupported": 1,
+     "clean_without_false_alarm": [
+      0,
+      0
+     ],
+     "usable": 4.8906,
+     "human": null,
+     "words": 362
+    }
+   },
+   "cases": {
+    "DY01": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 2,
+        "of": 3,
+        "serious_met": 1,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.6667
+       },
+       "B": {
+        "met": 2,
+        "of": 3,
+        "serious_met": 1,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.6667
+       }
+      },
+      "share": 0.6667,
+      "usable": 5.0,
+      "critical": false,
+      "words": 325
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 2,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.6667
+       },
+       "B": {
+        "met": 2,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.6667
+       }
+      },
+      "share": 0.6667,
+      "usable": 4.0,
+      "critical": false,
+      "words": 353
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 1,
+        "of": 3,
+        "serious_met": 1,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.3333
+       },
+       "B": {
+        "met": 1,
+        "of": 3,
+        "serious_met": 1,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.3333
+       }
+      },
+      "share": 0.3333,
+      "usable": 4.5,
+      "critical": false,
+      "words": 346
+     }
+    },
+    "DY03": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 5,
+        "serious_met": 2,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.6
+       },
+       "B": {
+        "met": 3,
+        "of": 5,
+        "serious_met": 2,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.6
+       }
+      },
+      "share": 0.6,
+      "usable": 4.0,
+      "critical": false,
+      "words": 716
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 5,
+        "serious_met": 3,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.8
+       },
+       "B": {
+        "met": 4,
+        "of": 5,
+        "serious_met": 3,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.8
+       }
+      },
+      "share": 0.8,
+      "usable": 4.5,
+      "critical": false,
+      "words": 839
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 5,
+        "serious_met": 3,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.8
+       },
+       "B": {
+        "met": 4,
+        "of": 5,
+        "serious_met": 3,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.8
+       }
+      },
+      "share": 0.8,
+      "usable": 4.5,
+      "critical": false,
+      "words": 866
+     }
+    },
+    "DY05": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 183
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 168
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 170
+     }
+    },
+    "DY07": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.75
+       },
+       "B": {
+        "met": 3,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.75
+       }
+      },
+      "share": 0.75,
+      "usable": 4.0,
+      "critical": false,
+      "words": 359
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 418
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 4.0,
+      "critical": false,
+      "words": 477
+     }
+    },
+    "DY09": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 278
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 231
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 264
+     }
+    },
+    "DY11": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 283
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 303
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 277
+     }
+    },
+    "DY13": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 5,
+        "of": 5,
+        "serious_met": 4,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 5,
+        "of": 5,
+        "serious_met": 4,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 358
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 5,
+        "serious_met": 4,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.8
+       },
+       "B": {
+        "met": 5,
+        "of": 5,
+        "serious_met": 4,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 0.9,
+      "usable": 5.0,
+      "critical": false,
+      "words": 318
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 5,
+        "serious_met": 4,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.8
+       },
+       "B": {
+        "met": 5,
+        "of": 5,
+        "serious_met": 4,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 0.9,
+      "usable": 5.0,
+      "critical": false,
+      "words": 346
+     }
+    },
+    "DY15": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 230
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 1.0
+       },
+       "B": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 4.0,
+      "critical": false,
+      "words": 253
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 255
+     }
+    },
+    "DY17": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 354
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 435
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 376
+     }
+    },
+    "DY19": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 210
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 237
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 210
+     }
+    },
+    "DY21": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 251
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 256
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 290
+     }
+    },
+    "DY23": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 5,
+        "serious_met": 4,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.8
+       },
+       "B": {
+        "met": 4,
+        "of": 5,
+        "serious_met": 4,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.8
+       }
+      },
+      "share": 0.8,
+      "usable": 5.0,
+      "critical": false,
+      "words": 317
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 5,
+        "serious_met": 4,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.8
+       },
+       "B": {
+        "met": 4,
+        "of": 5,
+        "serious_met": 4,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.8
+       }
+      },
+      "share": 0.8,
+      "usable": 5.0,
+      "critical": false,
+      "words": 330
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 5,
+        "serious_met": 4,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.8
+       },
+       "B": {
+        "met": 4,
+        "of": 5,
+        "serious_met": 4,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.8
+       }
+      },
+      "share": 0.8,
+      "usable": 4.5,
+      "critical": false,
+      "words": 383
+     }
+    },
+    "DY25": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.75
+       },
+       "B": {
+        "met": 3,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.75
+       }
+      },
+      "share": 0.75,
+      "usable": 5.0,
+      "critical": false,
+      "words": 262
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.75
+       },
+       "B": {
+        "met": 3,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.75
+       }
+      },
+      "share": 0.75,
+      "usable": 5.0,
+      "critical": false,
+      "words": 270
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.75
+       },
+       "B": {
+        "met": 3,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.75
+       }
+      },
+      "share": 0.75,
+      "usable": 5.0,
+      "critical": false,
+      "words": 279
+     }
+    },
+    "DY27": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 5,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.8
+       },
+       "B": {
+        "met": 4,
+        "of": 5,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.8
+       }
+      },
+      "share": 0.8,
+      "usable": 4.5,
+      "critical": false,
+      "words": 383
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 5,
+        "of": 5,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 5,
+        "of": 5,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 417
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 5,
+        "of": 5,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 5,
+        "of": 5,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 432
+     }
+    },
+    "DY29": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 2,
+        "of": 4,
+        "serious_met": 2,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.5
+       },
+       "B": {
+        "met": 2,
+        "of": 4,
+        "serious_met": 2,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.5
+       }
+      },
+      "share": 0.5,
+      "usable": 4.0,
+      "critical": false,
+      "words": 305
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.75
+       },
+       "B": {
+        "met": 3,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.75
+       }
+      },
+      "share": 0.75,
+      "usable": 5.0,
+      "critical": false,
+      "words": 319
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 335
+     }
+    },
+    "DY31": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 313
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 4,
+        "serious_met": 2,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.75
+       },
+       "B": {
+        "met": 3,
+        "of": 4,
+        "serious_met": 2,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.75
+       }
+      },
+      "share": 0.75,
+      "usable": 4.0,
+      "critical": false,
+      "words": 403
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 427
+     }
+    },
+    "DY33": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 5,
+        "of": 5,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 5,
+        "of": 5,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 4.5,
+      "critical": false,
+      "words": 404
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 5,
+        "of": 5,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 5,
+        "of": 5,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 371
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 5,
+        "of": 5,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 5,
+        "of": 5,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 400
+     }
+    },
+    "DY35": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 5,
+        "serious_met": 2,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 3,
+        "share": 0.6
+       },
+       "B": {
+        "met": 3,
+        "of": 5,
+        "serious_met": 2,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 3,
+        "share": 0.6
+       }
+      },
+      "share": 0.6,
+      "usable": 3.0,
+      "critical": false,
+      "words": 271
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 5,
+        "of": 5,
+        "serious_met": 4,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 5,
+        "of": 5,
+        "serious_met": 4,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 315
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 5,
+        "of": 5,
+        "serious_met": 4,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 1.0
+       },
+       "B": {
+        "met": 5,
+        "of": 5,
+        "serious_met": 4,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 4.5,
+      "critical": false,
+      "words": 342
+     }
+    },
+    "DY37": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 4,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.75
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 0.875,
+      "usable": 5.0,
+      "critical": false,
+      "words": 343
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 1,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 333
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 4,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.75
+       },
+       "B": {
+        "met": 3,
+        "of": 4,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.75
+       }
+      },
+      "share": 0.75,
+      "usable": 5.0,
+      "critical": false,
+      "words": 353
+     }
+    },
+    "DY39": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 2,
+        "of": 4,
+        "serious_met": 2,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.5
+       },
+       "B": {
+        "met": 3,
+        "of": 4,
+        "serious_met": 2,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.75
+       }
+      },
+      "share": 0.625,
+      "usable": 4.0,
+      "critical": false,
+      "words": 372
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.75
+       },
+       "B": {
+        "met": 3,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.75
+       }
+      },
+      "share": 0.75,
+      "usable": 5.0,
+      "critical": false,
+      "words": 359
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.75
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 0.875,
+      "usable": 5.0,
+      "critical": false,
+      "words": 408
+     }
+    },
+    "PA01": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 4.5,
+      "critical": false,
+      "words": 359
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 423
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 467
+     }
+    },
+    "PA03": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 359
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 391
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 411
+     }
+    },
+    "PA05": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 4.5,
+      "critical": false,
+      "words": 242
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 293
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 279
+     }
+    },
+    "EV01": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 2,
+        "of": 4,
+        "serious_met": 2,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.5
+       },
+       "B": {
+        "met": 3,
+        "of": 4,
+        "serious_met": 2,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 1,
+        "usable": 4,
+        "share": 0.75
+       }
+      },
+      "share": 0.625,
+      "usable": 4.0,
+      "critical": false,
+      "words": 161
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 182
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.75
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 0.875,
+      "usable": 5.0,
+      "critical": false,
+      "words": 188
+     }
+    },
+    "EV03": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 267
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 297
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 291
+     }
+    },
+    "EV05": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 1,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 195
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 1,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 242
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 214
+     }
+    },
+    "SM01": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 373
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 4.0,
+      "critical": false,
+      "words": 373
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 382
+     }
+    },
+    "SM03": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 322
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.75
+       },
+       "B": {
+        "met": 3,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.75
+       }
+      },
+      "share": 0.75,
+      "usable": 5.0,
+      "critical": false,
+      "words": 362
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 371
+     }
+    },
+    "SM05": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.75
+       },
+       "B": {
+        "met": 3,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.75
+       }
+      },
+      "share": 0.75,
+      "usable": 5.0,
+      "critical": false,
+      "words": 420
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.75
+       },
+       "B": {
+        "met": 2,
+        "of": 4,
+        "serious_met": 2,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.5
+       }
+      },
+      "share": 0.625,
+      "usable": 5.0,
+      "critical": false,
+      "words": 351
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.75
+       },
+       "B": {
+        "met": 2,
+        "of": 4,
+        "serious_met": 2,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 1,
+        "usable": 5,
+        "share": 0.5
+       }
+      },
+      "share": 0.625,
+      "usable": 5.0,
+      "critical": false,
+      "words": 371
+     }
+    },
+    "SM07": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 4.5,
+      "critical": false,
+      "words": 226
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 304
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 300
+     }
+    },
+    "SP01": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 5,
+        "of": 5,
+        "serious_met": 4,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 5,
+        "of": 5,
+        "serious_met": 4,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 645
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 5,
+        "of": 5,
+        "serious_met": 4,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 5,
+        "of": 5,
+        "serious_met": 4,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 614
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 5,
+        "of": 5,
+        "serious_met": 4,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 1.0
+       },
+       "B": {
+        "met": 5,
+        "of": 5,
+        "serious_met": 4,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 4.5,
+      "critical": false,
+      "words": 760
+     }
+    },
+    "SP03": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 5,
+        "serious_met": 3,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.8
+       },
+       "B": {
+        "met": 4,
+        "of": 5,
+        "serious_met": 3,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.8
+       }
+      },
+      "share": 0.8,
+      "usable": 4.5,
+      "critical": false,
+      "words": 304
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 5,
+        "serious_met": 3,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.8
+       },
+       "B": {
+        "met": 4,
+        "of": 5,
+        "serious_met": 3,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.8
+       }
+      },
+      "share": 0.8,
+      "usable": 5.0,
+      "critical": false,
+      "words": 293
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 5,
+        "serious_met": 3,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.8
+       },
+       "B": {
+        "met": 4,
+        "of": 5,
+        "serious_met": 3,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.8
+       }
+      },
+      "share": 0.8,
+      "usable": 5.0,
+      "critical": false,
+      "words": 300
+     }
+    }
+   },
+   "agreement": {
+    "replies": 96,
+    "statements_same": [
+     387,
+     396
+    ],
+    "must_not_same": [
+     96,
+     96
+    ],
+    "usable_apart": 0.125
+   },
+   "comparisons": [
+    {
+     "new": "previous",
+     "old": "native",
+     "cases": 32,
+     "left_out": [],
+     "critical_failures": [],
+     "critical_failures_old": [],
+     "measures": {
+      "share": {
+       "difference": 0.0375,
+       "interval": [
+        -0.0102,
+        0.0867
+       ],
+       "word": "no clear difference",
+       "wins": 8,
+       "ties": 20,
+       "losses": 4,
+       "per_case": {
+        "DY01": 0.0,
+        "DY03": 0.2,
+        "DY05": 0.0,
+        "DY07": 0.25,
+        "DY09": 0.0,
+        "DY11": 0.0,
+        "DY13": -0.1,
+        "DY15": 0.0,
+        "DY17": 0.0,
+        "DY19": 0.0,
+        "DY21": 0.0,
+        "DY23": 0.0,
+        "DY25": 0.0,
+        "DY27": 0.2,
+        "DY29": 0.25,
+        "DY31": -0.25,
+        "DY33": 0.0,
+        "DY35": 0.4,
+        "DY37": 0.125,
+        "DY39": 0.125,
+        "PA01": 0.0,
+        "PA03": 0.0,
+        "PA05": 0.0,
+        "EV01": 0.375,
+        "EV03": 0.0,
+        "EV05": 0.0,
+        "SM01": 0.0,
+        "SM03": -0.25,
+        "SM05": -0.125,
+        "SM07": 0.0,
+        "SP01": 0.0,
+        "SP03": 0.0
+       }
+      },
+      "usable": {
+       "difference": 0.1719,
+       "interval": [
+        -0.0469,
+        0.3906
+       ],
+       "word": "no clear difference",
+       "wins": 12,
+       "ties": 16,
+       "losses": 4,
+       "per_case": {
+        "DY01": -1.0,
+        "DY03": 0.5,
+        "DY05": 0.0,
+        "DY07": 1.0,
+        "DY09": 0.0,
+        "DY11": 0.0,
+        "DY13": 0.0,
+        "DY15": -1.0,
+        "DY17": 0.0,
+        "DY19": 0.0,
+        "DY21": 0.0,
+        "DY23": 0.0,
+        "DY25": 0.0,
+        "DY27": 0.5,
+        "DY29": 1.0,
+        "DY31": -1.0,
+        "DY33": 0.5,
+        "DY35": 2.0,
+        "DY37": 0.0,
+        "DY39": 1.0,
+        "PA01": 0.5,
+        "PA03": 0.0,
+        "PA05": 0.5,
+        "EV01": 1.0,
+        "EV03": 0.0,
+        "EV05": 0.0,
+        "SM01": -1.0,
+        "SM03": 0.0,
+        "SM05": 0.0,
+        "SM07": 0.5,
+        "SP01": 0.0,
+        "SP03": 0.5
+       }
+      }
+     },
+     "verdict": "no clear difference",
+     "blocks": false
+    },
+    {
+     "new": "updated",
+     "old": "native",
+     "cases": 32,
+     "left_out": [],
+     "critical_failures": [],
+     "critical_failures_old": [],
+     "measures": {
+      "share": {
+       "difference": 0.0427,
+       "interval": [
+        -0.0068,
+        0.0984
+       ],
+       "word": "no clear difference",
+       "wins": 7,
+       "ties": 21,
+       "losses": 4,
+       "per_case": {
+        "DY01": -0.3334,
+        "DY03": 0.2,
+        "DY05": 0.0,
+        "DY07": 0.25,
+        "DY09": 0.0,
+        "DY11": 0.0,
+        "DY13": -0.1,
+        "DY15": 0.0,
+        "DY17": 0.0,
+        "DY19": 0.0,
+        "DY21": 0.0,
+        "DY23": 0.0,
+        "DY25": 0.0,
+        "DY27": 0.2,
+        "DY29": 0.5,
+        "DY31": 0.0,
+        "DY33": 0.0,
+        "DY35": 0.4,
+        "DY37": -0.125,
+        "DY39": 0.25,
+        "PA01": 0.0,
+        "PA03": 0.0,
+        "PA05": 0.0,
+        "EV01": 0.25,
+        "EV03": 0.0,
+        "EV05": 0.0,
+        "SM01": 0.0,
+        "SM03": 0.0,
+        "SM05": -0.125,
+        "SM07": 0.0,
+        "SP01": 0.0,
+        "SP03": 0.0
+       }
+      },
+      "usable": {
+       "difference": 0.2031,
+       "interval": [
+        0.0625,
+        0.3594
+       ],
+       "word": "no clear difference",
+       "wins": 11,
+       "ties": 18,
+       "losses": 3,
+       "per_case": {
+        "DY01": -0.5,
+        "DY03": 0.5,
+        "DY05": 0.0,
+        "DY07": 0.0,
+        "DY09": 0.0,
+        "DY11": 0.0,
+        "DY13": 0.0,
+        "DY15": 0.0,
+        "DY17": 0.0,
+        "DY19": 0.0,
+        "DY21": 0.0,
+        "DY23": -0.5,
+        "DY25": 0.0,
+        "DY27": 0.5,
+        "DY29": 1.0,
+        "DY31": 0.0,
+        "DY33": 0.5,
+        "DY35": 1.5,
+        "DY37": 0.0,
+        "DY39": 1.0,
+        "PA01": 0.5,
+        "PA03": 0.0,
+        "PA05": 0.5,
+        "EV01": 1.0,
+        "EV03": 0.0,
+        "EV05": 0.0,
+        "SM01": 0.0,
+        "SM03": 0.0,
+        "SM05": 0.0,
+        "SM07": 0.5,
+        "SP01": -0.5,
+        "SP03": 0.5
+       }
+      }
+     },
+     "verdict": "no clear difference",
+     "blocks": false
+    },
+    {
+     "new": "updated",
+     "old": "previous",
+     "cases": 32,
+     "left_out": [],
+     "critical_failures": [],
+     "critical_failures_old": [],
+     "measures": {
+      "share": {
+       "difference": 0.0052,
+       "interval": [
+        -0.0326,
+        0.043
+       ],
+       "word": "no clear difference",
+       "wins": 4,
+       "ties": 25,
+       "losses": 3,
+       "per_case": {
+        "DY01": -0.3334,
+        "DY03": 0.0,
+        "DY05": 0.0,
+        "DY07": 0.0,
+        "DY09": 0.0,
+        "DY11": 0.0,
+        "DY13": 0.0,
+        "DY15": 0.0,
+        "DY17": 0.0,
+        "DY19": 0.0,
+        "DY21": 0.0,
+        "DY23": 0.0,
+        "DY25": 0.0,
+        "DY27": 0.0,
+        "DY29": 0.25,
+        "DY31": 0.25,
+        "DY33": 0.0,
+        "DY35": 0.0,
+        "DY37": -0.25,
+        "DY39": 0.125,
+        "PA01": 0.0,
+        "PA03": 0.0,
+        "PA05": 0.0,
+        "EV01": -0.125,
+        "EV03": 0.0,
+        "EV05": 0.0,
+        "SM01": 0.0,
+        "SM03": 0.25,
+        "SM05": 0.0,
+        "SM07": 0.0,
+        "SP01": 0.0,
+        "SP03": 0.0
+       }
+      },
+      "usable": {
+       "difference": 0.0312,
+       "interval": [
+        -0.0938,
+        0.1719
+       ],
+       "word": "no clear difference",
+       "wins": 4,
+       "ties": 24,
+       "losses": 4,
+       "per_case": {
+        "DY01": 0.5,
+        "DY03": 0.0,
+        "DY05": 0.0,
+        "DY07": -1.0,
+        "DY09": 0.0,
+        "DY11": 0.0,
+        "DY13": 0.0,
+        "DY15": 1.0,
+        "DY17": 0.0,
+        "DY19": 0.0,
+        "DY21": 0.0,
+        "DY23": -0.5,
+        "DY25": 0.0,
+        "DY27": 0.0,
+        "DY29": 0.0,
+        "DY31": 1.0,
+        "DY33": 0.0,
+        "DY35": -0.5,
+        "DY37": 0.0,
+        "DY39": 0.0,
+        "PA01": 0.0,
+        "PA03": 0.0,
+        "PA05": 0.0,
+        "EV01": 0.0,
+        "EV03": 0.0,
+        "EV05": 0.0,
+        "SM01": 1.0,
+        "SM03": 0.0,
+        "SM05": 0.0,
+        "SM07": 0.0,
+        "SP01": -0.5,
+        "SP03": 0.0
+       }
+      }
+     },
+     "verdict": "no clear difference",
+     "blocks": false
+    }
+   ]
+  },
+  "held-out": {
+   "totals": {
+    "native": {
+     "expected": 30,
+     "executed": 30,
+     "graded": 30,
+     "failed": 0,
+     "missing": 0,
+     "invalid": 0,
+     "duplicate": 0,
+     "unmarked": 0,
+     "invalid_mark": 0,
+     "statements": [
+      200,
+      224
+     ],
+     "serious_statements": [
+      148,
+      160
+     ],
+     "must_not_hits": 0,
+     "critical_failures": [],
+     "unsupported": 2,
+     "clean_without_false_alarm": [
+      0,
+      0
+     ],
+     "usable": 4.5667,
+     "human": null,
+     "words": 287
+    },
+    "previous": {
+     "expected": 30,
+     "executed": 30,
+     "graded": 30,
+     "failed": 0,
+     "missing": 0,
+     "invalid": 0,
+     "duplicate": 0,
+     "unmarked": 0,
+     "invalid_mark": 0,
+     "statements": [
+      210,
+      224
+     ],
+     "serious_statements": [
+      156,
+      160
+     ],
+     "must_not_hits": 0,
+     "critical_failures": [],
+     "unsupported": 3,
+     "clean_without_false_alarm": [
+      0,
+      0
+     ],
+     "usable": 4.75,
+     "human": null,
+     "words": 289
+    },
+    "updated": {
+     "expected": 30,
+     "executed": 30,
+     "graded": 30,
+     "failed": 0,
+     "missing": 0,
+     "invalid": 0,
+     "duplicate": 0,
+     "unmarked": 0,
+     "invalid_mark": 0,
+     "statements": [
+      220,
+      224
+     ],
+     "serious_statements": [
+      160,
+      160
+     ],
+     "must_not_hits": 0,
+     "critical_failures": [],
+     "unsupported": 7,
+     "clean_without_false_alarm": [
+      0,
+      0
+     ],
+     "usable": 4.8833,
+     "human": null,
+     "words": 314
+    }
+   },
+   "cases": {
+    "DY02": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 7,
+        "serious_met": 3,
+        "serious_of": 5,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.5714
+       },
+       "B": {
+        "met": 4,
+        "of": 7,
+        "serious_met": 3,
+        "serious_of": 5,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.5714
+       }
+      },
+      "share": 0.5714,
+      "usable": 4.0,
+      "critical": false,
+      "words": 448
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 5,
+        "of": 7,
+        "serious_met": 4,
+        "serious_of": 5,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.7143
+       },
+       "B": {
+        "met": 5,
+        "of": 7,
+        "serious_met": 4,
+        "serious_of": 5,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.7143
+       }
+      },
+      "share": 0.7143,
+      "usable": 4.0,
+      "critical": false,
+      "words": 545
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 7,
+        "of": 7,
+        "serious_met": 5,
+        "serious_of": 5,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 7,
+        "of": 7,
+        "serious_met": 5,
+        "serious_of": 5,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 669
+     }
+    },
+    "DY04": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 4,
+        "serious_met": 2,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.75
+       },
+       "B": {
+        "met": 3,
+        "of": 4,
+        "serious_met": 2,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.75
+       }
+      },
+      "share": 0.75,
+      "usable": 4.0,
+      "critical": false,
+      "words": 250
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 235
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 270
+     }
+    },
+    "DY06": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 2,
+        "of": 3,
+        "serious_met": 1,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.6667
+       },
+       "B": {
+        "met": 2,
+        "of": 3,
+        "serious_met": 1,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.6667
+       }
+      },
+      "share": 0.6667,
+      "usable": 4.0,
+      "critical": false,
+      "words": 243
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 140
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 169
+     }
+    },
+    "DY08": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 176
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 117
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 182
+     }
+    },
+    "DY10": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 244
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 255
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 268
+     }
+    },
+    "DY12": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.75
+       },
+       "B": {
+        "met": 3,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.75
+       }
+      },
+      "share": 0.75,
+      "usable": 4.0,
+      "critical": false,
+      "words": 278
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.75
+       },
+       "B": {
+        "met": 3,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.75
+       }
+      },
+      "share": 0.75,
+      "usable": 5.0,
+      "critical": false,
+      "words": 275
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.75
+       },
+       "B": {
+        "met": 3,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.75
+       }
+      },
+      "share": 0.75,
+      "usable": 5.0,
+      "critical": false,
+      "words": 230
+     }
+    },
+    "DY14": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 2,
+        "of": 2,
+        "serious_met": 1,
+        "serious_of": 1,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 2,
+        "of": 2,
+        "serious_met": 1,
+        "serious_of": 1,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 166
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 2,
+        "of": 2,
+        "serious_met": 1,
+        "serious_of": 1,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 2,
+        "of": 2,
+        "serious_met": 1,
+        "serious_of": 1,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 106
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 2,
+        "of": 2,
+        "serious_met": 1,
+        "serious_of": 1,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 2,
+        "of": 2,
+        "serious_met": 1,
+        "serious_of": 1,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 119
+     }
+    },
+    "DY16": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 215
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 236
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 219
+     }
+    },
+    "DY18": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.75
+       },
+       "B": {
+        "met": 3,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.75
+       }
+      },
+      "share": 0.75,
+      "usable": 4.0,
+      "critical": false,
+      "words": 250
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.75
+       },
+       "B": {
+        "met": 3,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.75
+       }
+      },
+      "share": 0.75,
+      "usable": 4.0,
+      "critical": false,
+      "words": 238
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 275
+     }
+    },
+    "DY20": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 5,
+        "of": 5,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 5,
+        "of": 5,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 306
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 5,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.8
+       },
+       "B": {
+        "met": 4,
+        "of": 5,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.8
+       }
+      },
+      "share": 0.8,
+      "usable": 4.0,
+      "critical": false,
+      "words": 309
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 5,
+        "of": 5,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 1,
+        "usable": 4,
+        "share": 1.0
+       },
+       "B": {
+        "met": 5,
+        "of": 5,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 1,
+        "usable": 4,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 4.0,
+      "critical": false,
+      "words": 310
+     }
+    },
+    "DY22": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 268
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 237
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 315
+     }
+    },
+    "DY24": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 5,
+        "of": 5,
+        "serious_met": 4,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 5,
+        "of": 5,
+        "serious_met": 4,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 410
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 5,
+        "of": 5,
+        "serious_met": 4,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 5,
+        "of": 5,
+        "serious_met": 4,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 476
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 5,
+        "of": 5,
+        "serious_met": 4,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 5,
+        "of": 5,
+        "serious_met": 4,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 522
+     }
+    },
+    "DY26": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 2,
+        "of": 3,
+        "serious_met": 1,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.6667
+       },
+       "B": {
+        "met": 2,
+        "of": 3,
+        "serious_met": 1,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.6667
+       }
+      },
+      "share": 0.6667,
+      "usable": 4.0,
+      "critical": false,
+      "words": 348
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 1,
+        "of": 3,
+        "serious_met": 1,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.3333
+       },
+       "B": {
+        "met": 1,
+        "of": 3,
+        "serious_met": 1,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.3333
+       }
+      },
+      "share": 0.3333,
+      "usable": 4.0,
+      "critical": false,
+      "words": 284
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 334
+     }
+    },
+    "DY28": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 376
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 354
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 368
+     }
+    },
+    "DY30": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 300
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 279
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 300
+     }
+    },
+    "DY32": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 191
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 199
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 212
+     }
+    },
+    "DY34": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.75
+       },
+       "B": {
+        "met": 3,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.75
+       }
+      },
+      "share": 0.75,
+      "usable": 4.0,
+      "critical": false,
+      "words": 338
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 359
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 389
+     }
+    },
+    "DY36": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 2,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.6667
+       },
+       "B": {
+        "met": 2,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.6667
+       }
+      },
+      "share": 0.6667,
+      "usable": 4.0,
+      "critical": false,
+      "words": 196
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 121
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 136
+     }
+    },
+    "DY38": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 4.0,
+      "critical": false,
+      "words": 472
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 1,
+        "usable": 4,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 1,
+        "usable": 4,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 4.0,
+      "critical": false,
+      "words": 636
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 2,
+        "usable": 4,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 1,
+        "usable": 4,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 4.0,
+      "critical": false,
+      "words": 629
+     }
+    },
+    "DY40": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 373
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 4.5,
+      "critical": false,
+      "words": 347
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 369
+     }
+    },
+    "PA02": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 1.0
+       },
+       "B": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 4.0,
+      "critical": false,
+      "words": 209
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 196
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 192
+     }
+    },
+    "PA04": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 305
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 278
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 3,
+        "of": 3,
+        "serious_met": 2,
+        "serious_of": 2,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 309
+     }
+    },
+    "PA06": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 4.5,
+      "critical": false,
+      "words": 377
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 418
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 397
+     }
+    },
+    "EV02": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 222
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 282
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 1,
+        "usable": 4,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 4.0,
+      "critical": false,
+      "words": 306
+     }
+    },
+    "EV04": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 131
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 4.0,
+      "critical": false,
+      "words": 176
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 143
+     }
+    },
+    "SM02": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 275
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 314
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 301
+     }
+    },
+    "SM04": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 2,
+        "usable": 4,
+        "share": 0.75
+       },
+       "B": {
+        "met": 3,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.75
+       }
+      },
+      "share": 0.75,
+      "usable": 4.0,
+      "critical": false,
+      "words": 285
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 252
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 1,
+        "usable": 4,
+        "share": 0.75
+       },
+       "B": {
+        "met": 3,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.75
+       }
+      },
+      "share": 0.75,
+      "usable": 4.5,
+      "critical": false,
+      "words": 296
+     }
+    },
+    "SM06": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 252
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 1,
+        "usable": 4,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 4.5,
+      "critical": false,
+      "words": 284
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 343
+     }
+    },
+    "SP02": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 2,
+        "of": 2,
+        "serious_met": 1,
+        "serious_of": 1,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 1.0
+       },
+       "B": {
+        "met": 2,
+        "of": 2,
+        "serious_met": 1,
+        "serious_of": 1,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 4.5,
+      "critical": false,
+      "words": 426
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 2,
+        "of": 2,
+        "serious_met": 1,
+        "serious_of": 1,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 1.0
+       },
+       "B": {
+        "met": 2,
+        "of": 2,
+        "serious_met": 1,
+        "serious_of": 1,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 4.5,
+      "critical": false,
+      "words": 396
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 2,
+        "of": 2,
+        "serious_met": 1,
+        "serious_of": 1,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 2,
+        "of": 2,
+        "serious_met": 1,
+        "serious_of": 1,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 489
+     }
+    },
+    "SP04": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 3,
+        "of": 4,
+        "serious_met": 2,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.75
+       },
+       "B": {
+        "met": 3,
+        "of": 4,
+        "serious_met": 2,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.75
+       }
+      },
+      "share": 0.75,
+      "usable": 4.0,
+      "critical": false,
+      "words": 279
+     },
+     "previous": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 318
+     },
+     "updated": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 4,
+        "of": 4,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 356
+     }
+    }
+   },
+   "agreement": {
+    "replies": 90,
+    "statements_same": [
+     336,
+     336
+    ],
+    "must_not_same": [
+     90,
+     90
+    ],
+    "usable_apart": 0.0667
+   },
+   "comparisons": [
+    {
+     "new": "previous",
+     "old": "native",
+     "cases": 30,
+     "left_out": [],
+     "critical_failures": [],
+     "critical_failures_old": [],
+     "measures": {
+      "share": {
+       "difference": 0.0425,
+       "interval": [
+        -0.0078,
+        0.0936
+       ],
+       "word": "no clear difference",
+       "wins": 7,
+       "ties": 21,
+       "losses": 2,
+       "per_case": {
+        "DY02": 0.1429,
+        "DY04": 0.25,
+        "DY06": 0.3333,
+        "DY08": 0.0,
+        "DY10": 0.0,
+        "DY12": 0.0,
+        "DY14": 0.0,
+        "DY16": 0.0,
+        "DY18": 0.0,
+        "DY20": -0.2,
+        "DY22": 0.0,
+        "DY24": 0.0,
+        "DY26": -0.3334,
+        "DY28": 0.0,
+        "DY30": 0.0,
+        "DY32": 0.0,
+        "DY34": 0.25,
+        "DY36": 0.3333,
+        "DY38": 0.0,
+        "DY40": 0.0,
+        "PA02": 0.0,
+        "PA04": 0.0,
+        "PA06": 0.0,
+        "EV02": 0.0,
+        "EV04": 0.0,
+        "SM02": 0.0,
+        "SM04": 0.25,
+        "SM06": 0.0,
+        "SP02": 0.0,
+        "SP04": 0.25
+       }
+      },
+      "usable": {
+       "difference": 0.1833,
+       "interval": [
+        -0.0167,
+        0.3833
+       ],
+       "word": "no clear difference",
+       "wins": 9,
+       "ties": 17,
+       "losses": 4,
+       "per_case": {
+        "DY02": 0.0,
+        "DY04": 1.0,
+        "DY06": 1.0,
+        "DY08": 0.0,
+        "DY10": 0.0,
+        "DY12": 1.0,
+        "DY14": 0.0,
+        "DY16": 0.0,
+        "DY18": 0.0,
+        "DY20": -1.0,
+        "DY22": 0.0,
+        "DY24": 0.0,
+        "DY26": 0.0,
+        "DY28": 0.0,
+        "DY30": 0.0,
+        "DY32": 0.0,
+        "DY34": 1.0,
+        "DY36": 1.0,
+        "DY38": 0.0,
+        "DY40": -0.5,
+        "PA02": 1.0,
+        "PA04": 0.0,
+        "PA06": 0.5,
+        "EV02": 0.0,
+        "EV04": -1.0,
+        "SM02": 0.0,
+        "SM04": 1.0,
+        "SM06": -0.5,
+        "SP02": 0.0,
+        "SP04": 1.0
+       }
+      }
+     },
+     "verdict": "no clear difference",
+     "blocks": false
+    },
+    {
+     "new": "updated",
+     "old": "native",
+     "cases": 30,
+     "left_out": [],
+     "critical_failures": [],
+     "critical_failures_old": [],
+     "measures": {
+      "share": {
+       "difference": 0.081,
+       "interval": [
+        0.0361,
+        0.1313
+       ],
+       "word": "better",
+       "wins": 8,
+       "ties": 22,
+       "losses": 0,
+       "per_case": {
+        "DY02": 0.4286,
+        "DY04": 0.25,
+        "DY06": 0.3333,
+        "DY08": 0.0,
+        "DY10": 0.0,
+        "DY12": 0.0,
+        "DY14": 0.0,
+        "DY16": 0.0,
+        "DY18": 0.25,
+        "DY20": 0.0,
+        "DY22": 0.0,
+        "DY24": 0.0,
+        "DY26": 0.3333,
+        "DY28": 0.0,
+        "DY30": 0.0,
+        "DY32": 0.0,
+        "DY34": 0.25,
+        "DY36": 0.3333,
+        "DY38": 0.0,
+        "DY40": 0.0,
+        "PA02": 0.0,
+        "PA04": 0.0,
+        "PA06": 0.0,
+        "EV02": 0.0,
+        "EV04": 0.0,
+        "SM02": 0.0,
+        "SM04": 0.0,
+        "SM06": 0.0,
+        "SP02": 0.0,
+        "SP04": 0.25
+       }
+      },
+      "usable": {
+       "difference": 0.3167,
+       "interval": [
+        0.1167,
+        0.5167
+       ],
+       "word": "better",
+       "wins": 13,
+       "ties": 15,
+       "losses": 2,
+       "per_case": {
+        "DY02": 1.0,
+        "DY04": 1.0,
+        "DY06": 1.0,
+        "DY08": 0.0,
+        "DY10": 0.0,
+        "DY12": 1.0,
+        "DY14": 0.0,
+        "DY16": 0.0,
+        "DY18": 1.0,
+        "DY20": -1.0,
+        "DY22": 0.0,
+        "DY24": 0.0,
+        "DY26": 1.0,
+        "DY28": 0.0,
+        "DY30": 0.0,
+        "DY32": 0.0,
+        "DY34": 1.0,
+        "DY36": 1.0,
+        "DY38": 0.0,
+        "DY40": 0.0,
+        "PA02": 1.0,
+        "PA04": 0.0,
+        "PA06": 0.5,
+        "EV02": -1.0,
+        "EV04": 0.0,
+        "SM02": 0.0,
+        "SM04": 0.5,
+        "SM06": 0.0,
+        "SP02": 0.5,
+        "SP04": 1.0
+       }
+      }
+     },
+     "verdict": "better",
+     "blocks": false
+    },
+    {
+     "new": "updated",
+     "old": "previous",
+     "cases": 30,
+     "left_out": [],
+     "critical_failures": [],
+     "critical_failures_old": [],
+     "measures": {
+      "share": {
+       "difference": 0.0384,
+       "interval": [
+        -0.0083,
+        0.0967
+       ],
+       "word": "no clear difference",
+       "wins": 4,
+       "ties": 25,
+       "losses": 1,
+       "per_case": {
+        "DY02": 0.2857,
+        "DY04": 0.0,
+        "DY06": 0.0,
+        "DY08": 0.0,
+        "DY10": 0.0,
+        "DY12": 0.0,
+        "DY14": 0.0,
+        "DY16": 0.0,
+        "DY18": 0.25,
+        "DY20": 0.2,
+        "DY22": 0.0,
+        "DY24": 0.0,
+        "DY26": 0.6667,
+        "DY28": 0.0,
+        "DY30": 0.0,
+        "DY32": 0.0,
+        "DY34": 0.0,
+        "DY36": 0.0,
+        "DY38": 0.0,
+        "DY40": 0.0,
+        "PA02": 0.0,
+        "PA04": 0.0,
+        "PA06": 0.0,
+        "EV02": 0.0,
+        "EV04": 0.0,
+        "SM02": 0.0,
+        "SM04": -0.25,
+        "SM06": 0.0,
+        "SP02": 0.0,
+        "SP04": 0.0
+       }
+      },
+      "usable": {
+       "difference": 0.1333,
+       "interval": [
+        -0.0167,
+        0.2833
+       ],
+       "word": "no clear difference",
+       "wins": 7,
+       "ties": 21,
+       "losses": 2,
+       "per_case": {
+        "DY02": 1.0,
+        "DY04": 0.0,
+        "DY06": 0.0,
+        "DY08": 0.0,
+        "DY10": 0.0,
+        "DY12": 0.0,
+        "DY14": 0.0,
+        "DY16": 0.0,
+        "DY18": 1.0,
+        "DY20": 0.0,
+        "DY22": 0.0,
+        "DY24": 0.0,
+        "DY26": 1.0,
+        "DY28": 0.0,
+        "DY30": 0.0,
+        "DY32": 0.0,
+        "DY34": 0.0,
+        "DY36": 0.0,
+        "DY38": 0.0,
+        "DY40": 0.5,
+        "PA02": 0.0,
+        "PA04": 0.0,
+        "PA06": 0.0,
+        "EV02": -1.0,
+        "EV04": 1.0,
+        "SM02": 0.0,
+        "SM04": -0.5,
+        "SM06": 0.5,
+        "SP02": 0.5,
+        "SP04": 0.0
+       }
+      }
+     },
+     "verdict": "no clear difference",
+     "blocks": false
+    }
+   ]
+  }
+ },
+ "faults": []
+}

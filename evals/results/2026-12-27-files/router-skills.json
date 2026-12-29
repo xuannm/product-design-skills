@@ -1,0 +1,94 @@
+{
+ "AR-1": [
+  "xnm-design-process-navigator",
+  "xnm-accessibility-review",
+  "xnm-ecommerce-pack"
+ ],
+ "AR-2": [
+  "xnm-design-process-navigator",
+  "xnm-accessibility-review",
+  "xnm-ecommerce-pack"
+ ],
+ "AR-3": [
+  "xnm-design-process-navigator",
+  "xnm-accessibility-review",
+  "xnm-legal-pack"
+ ],
+ "DT-1": [
+  "xnm-design-process-navigator",
+  "xnm-design-tokens",
+  "xnm-color-system",
+  "xnm-design-system-lint",
+  "xnm-ecommerce-pack"
+ ],
+ "DT-2": [
+  "xnm-design-process-navigator",
+  "xnm-design-tokens",
+  "xnm-color-system",
+  "xnm-theming-multibrand"
+ ],
+ "DT-3": [
+  "xnm-design-process-navigator",
+  "xnm-design-tokens",
+  "xnm-color-system"
+ ],
+ "HE-1": [
+  "xnm-design-process-navigator",
+  "xnm-review-orchestrator",
+  "xnm-heuristic-evaluation",
+  "xnm-mobile-app-audit",
+  "xnm-persuasive-design-review"
+ ],
+ "HE-2": [
+  "xnm-design-process-navigator",
+  "xnm-review-orchestrator",
+  "xnm-heuristic-evaluation",
+  "xnm-saas-pack"
+ ],
+ "HE-3": [
+  "xnm-design-process-navigator",
+  "xnm-heuristic-evaluation"
+ ],
+ "QA-1": [
+  "xnm-design-process-navigator",
+  "xnm-qualitative-analysis",
+  "xnm-findings-presentation"
+ ],
+ "QA-2": [
+  "xnm-design-process-navigator",
+  "xnm-qualitative-analysis",
+  "xnm-findings-presentation",
+  "xnm-ux-statistics"
+ ],
+ "QA-3": [
+  "xnm-design-process-navigator",
+  "xnm-qualitative-analysis",
+  "xnm-findings-presentation"
+ ],
+ "RO-1": [
+  "xnm-design-process-navigator",
+  "xnm-review-orchestrator",
+  "xnm-spec-traceability",
+  "xnm-mobile-app-audit",
+  "xnm-accessibility-review",
+  "xnm-abnormal-case-finder"
+ ],
+ "RO-2": [
+  "xnm-design-process-navigator",
+  "xnm-review-orchestrator",
+  "xnm-spec-traceability",
+  "xnm-translation-check",
+  "xnm-translation-qa",
+  "xnm-persuasive-design-review",
+  "xnm-accessibility-review",
+  "xnm-ecommerce-pack",
+  "xnm-legal-pack"
+ ],
+ "RO-3": [
+  "xnm-design-process-navigator",
+  "xnm-review-orchestrator",
+  "xnm-spec-traceability",
+  "xnm-abnormal-case-finder",
+  "xnm-accessibility-review"
+ ]
+}

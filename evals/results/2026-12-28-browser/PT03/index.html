@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Expenses</title>
+<style>
+:root{color-scheme:light;--ink:#14231f;--soft:#52625d;--line:#d3dcd8;--edge:#74857f;--wash:#eef3f1;--act:#0b5d4b;--act-d:#084337;--wait:#8a4b00;--no:#a32318;--s:8px;--r:6px}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.5 "Avenir Next","Segoe UI",system-ui,sans-serif;color:var(--ink);background:#fff}
+button,input,textarea{font:inherit;color:inherit}
+h1,h2,p,ul,ol{margin:0}ul,ol{padding:0;list-style:none}
+h1{font-size:30px;line-height:1.2;font-weight:650;letter-spacing:-.01em}h1:focus{outline:none}
+h2{font-size:16px;font-weight:650}
+:focus-visible{outline:3px solid var(--act);outline-offset:3px}
+.strip{background:#14231f;color:#fff;font-size:14px;padding:8px 24px;display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center}
+.strip span{color:#c4d1cc}
+.strip button{background:none;border:0;border-bottom:2px solid transparent;color:#fff;min-height:36px;padding:0 4px;cursor:pointer}
+.strip button[aria-pressed=true]{border-color:#7fd6bd;font-weight:650}
+.strip .again{margin-left:auto;text-decoration:underline;text-underline-offset:3px}
+.strip :focus-visible{outline-color:#7fd6bd}
+main{max-width:960px;margin:0 auto;padding:48px 24px 80px}
+.top{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;margin-bottom:32px}
+.btn{min-height:48px;padding:0 24px;border-radius:var(--r);border:1px solid var(--act);background:var(--act);color:#fff;font-weight:600;cursor:pointer}
+.btn:hover{background:var(--act-d)}
+.btn.q{background:#fff;color:var(--act)}.btn.q:hover{background:var(--wash)}
+.btn[aria-disabled=true]{background:var(--soft);border-color:var(--soft);cursor:default}
+.link{background:none;border:0;padding:0;min-height:44px;color:var(--act);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.rows{border-top:1px solid var(--line)}
+.rows button{width:100%;display:grid;grid-template-columns:140px 1fr auto;gap:4px 24px;align-items:center;min-height:72px;padding:12px 8px;background:none;border:0;border-bottom:1px solid var(--line);text-align:left;cursor:pointer}
+.rows button:hover{background:var(--wash)}
+.rows .d{color:var(--soft)}.rows .a{font-size:20px;font-weight:600;font-variant-numeric:tabular-nums;text-align:right}
+.st{display:inline-flex;gap:8px;align-items:center;font-weight:600}.st svg{flex:none}
+.st.waiting{color:var(--wait)}.st.approved{color:var(--act)}.st.back{color:var(--no)}
+.two{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:56px;margin-top:24px;align-items:start}
+.paper{background:var(--wash);padding:24px;border-radius:var(--r);min-height:380px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:12px;text-align:center}
+.paper.err{box-shadow:inset 0 0 0 2px var(--no)}
+.paper svg.rc,.paper img{width:100%;max-width:260px;height:auto;max-height:420px;object-fit:contain;filter:drop-shadow(0 1px 2px #14231f40)}
+.lab{display:block;font-weight:600;margin-bottom:4px}
+.money{display:flex;align-items:baseline;gap:8px;border-bottom:2px solid var(--edge);max-width:360px}
+.money:focus-within{border-color:var(--act)}.money.err{border-color:var(--no)}
+.money span{font-size:40px;color:var(--soft)}
+.money input{border:0;background:none;width:100%;font-size:56px;line-height:1.25;font-weight:600;padding:0;font-variant-numeric:tabular-nums}
+.money input:focus-visible{outline:3px solid var(--act);outline-offset:0;border-radius:2px}
+.hint{color:var(--soft);margin-top:12px;max-width:44ch}.bad{color:var(--no);font-weight:600;margin-top:8px}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.big{font-size:56px;line-height:1.15;font-weight:600;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.track{margin-top:32px}.track li{position:relative;padding:0 0 24px 32px}
+.track li:before{content:"";position:absolute;left:4px;top:6px;width:12px;height:12px;border-radius:50%;border:2px solid var(--edge);background:#fff;z-index:1}
+.track li:not(:last-child):after{content:"";position:absolute;left:11px;top:18px;bottom:-6px;width:2px;background:var(--line)}
+.track li.on:before{background:var(--act);border-color:var(--act)}
+.track small{display:block;font-size:15px;color:var(--soft)}
+.note{border-left:4px solid var(--act);background:var(--wash);padding:16px 20px;margin-bottom:32px}.note.no{border-color:var(--no)}
+.note .link{min-height:32px}
+textarea{width:100%;max-width:440px;min-height:96px;padding:12px;border:1px solid var(--edge);border-radius:var(--r);display:block}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+label.btn{display:inline-flex;align-items:center}
+input[type=file]:focus-visible+label{outline:3px solid var(--act);outline-offset:3px}
+.empty{padding:40px 0;color:var(--soft)}
+@media(max-width:760px){main{padding:28px 20px 64px}.strip{padding:8px 20px}.strip .again{margin-left:0}
+.two{grid-template-columns:minmax(0,1fr);gap:32px}.two .side{order:-1}.paper{min-height:220px}.big,.money input{font-size:44px}
+.rows button{grid-template-columns:1fr auto}.rows .st,.rows .who{grid-column:1/-1;grid-row:2}.strip span{flex-basis:100%}}
+</style>
+</head>
+<body>
+<div class="strip" role="region" aria-label="Prototype controls"><span>Prototype. You are</span>
+<button id="asE" aria-pressed="true">Nora, employee</button><button id="asM" aria-pressed="false">Ana, manager</button>
+<button class="again" id="again">Start again</button></div>
+<main id="app"></main><div id="live" class="vh" role="status"></div>
+<script>
+var LIMIT=200, app=document.getElementById('app'), S, busy=false;
+var ICON={waiting:'<circle cx="8" cy="8" r="6"/><path d="M8 4.5V8l2.5 1.5"/>',approved:'<path d="M2.5 8.5l3.5 3.5 7.5-8"/>',back:'<path d="M6 3L2.5 6.5 6 10M3 6.5h6a4 4 0 010 8H7"/>'};
+function esc(t){return String(t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function eur(n){return '€'+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}
+var SAMPLES={hotel:['Hotel Meridian',[['1 night',231],['Breakfast',17]]],train:['Rail ticket',[['Single, 2nd class',46.8]]],
+ dinner:['Trattoria Lido',[['Dinner for 6',288],['Drinks',32]]],monitor:['Office Depot West',[['Monitor 27 in',489],['Cable',23.3]]]};
+function receipt(r){
+ if(!r)return ''; if(r.src)return '<img src="'+r.src+'" alt="Receipt picture '+esc(r.name)+'">';
+ var d=SAMPLES[r.s],t=0,y=112,l='';
+ d[1].forEach(function(x){t+=x[1];l+='<text x="20" y="'+y+'">'+x[0]+'</text><text x="220" y="'+y+'" text-anchor="end">'+x[1].toFixed(2)+'</text>';y+=26});
+ return '<svg class="rc" viewBox="0 0 240 270" role="img" aria-label="Receipt from '+d[0]+', total '+eur(t)+'"><path fill="#fff" d="M0 0h240v262l-12 8-12-8-12 8-12-8-12 8-12-8-12 8-12-8-12 8-12-8-12 8-12-8-12 8-12-8-12 8-12-8-12 8-12-8-12 8-12-8z"/><g fill="#14231f" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12"><text x="120" y="42" text-anchor="middle" font-size="15" font-weight="700">'+d[0]+'</text><text x="120" y="64" text-anchor="middle">Example receipt</text><path d="M20 84h200M20 '+(y-4)+'h200" stroke="#14231f" stroke-dasharray="3 3"/>'+l+'<text x="20" y="'+(y+24)+'" font-size="15" font-weight="700">TOTAL</text><text x="220" y="'+(y+24)+'" text-anchor="end" font-size="15" font-weight="700">'+t.toFixed(2)+'</text></g></svg>';
+}
+function fresh(){return{who:'e',seq:4,msg:null,draft:{amount:'',r:null,id:null},err:{},fail:/state=error/.test(location.search),back:false,backText:'',backErr:'',
+ items:[{id:3,date:'14 May',amt:320,r:{s:'dinner'},st:'waiting',sent:'14 May, 09:12'},
+ {id:2,date:'6 May',amt:512.3,r:{s:'monitor'},st:'back',sent:'6 May, 16:40',dec:'7 May, 10:05',why:'The delivery note is missing. Please add it to the picture.'},
+ {id:1,date:'29 April',amt:46.8,r:{s:'train'},st:'approved',auto:true,sent:'29 April, 18:21',dec:'29 April, 18:21'}]}}
+function item(id){return S.items.filter(function(i){return i.id==id})[0]}
+/* accepts 1250.5, 1.250,50, 1,250.50, € 1 250 */
+function parse(t){t=t.replace(/[€\s]/g,'').replace(/EUR/i,'');if(!/^\d[\d.,]*$/.test(t))return NaN;
+ var m=t.match(/^(.*)[.,](\d{1,2})$/);var whole=m?m[1]:t,ok=/^\d+$/.test(whole)||/^\d{1,3}([.,]\d{3})+$/.test(whole);
+ return ok?parseFloat(whole.replace(/[.,]/g,'')+'.'+(m?m[2]:'0')):NaN}
+function state(i,m){var t=i.st=='waiting'?(m?'Waiting for you':'Waiting for Ana'):i.st=='back'?'Sent back':(i.auto?'Approved, no manager needed':'Approved');
+ return '<span class="st '+i.st+'"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">'+ICON[i.st]+'</svg>'+t+'</span>'}
+function rows(list,m){return '<ul class="rows">'+list.map(function(i){return '<li><button data-go="'+(m?'check':'expense')+'/'+i.id+'"><span class="d">'+i.date+'</span>'+(m?'<span class="who">Nora Lindqvist</span>':state(i))+'<span class="a">'+eur(i.amt)+'</span></button></li>'}).join('')+'</ul>'}
+function note(){var m=S.msg;S.msg=null;return m?'<div class="note">'+m+'</div>':''}
+function rule(){var n=parse(S.draft.amount);return isNaN(n)?'Above €200.00, your manager Ana has to approve it.':n>LIMIT?eur(n)+' goes to Ana for approval, because it is above €200.00.':eur(n)+' needs no approval.'}
+var V={
+ list:function(){return '<div class="top"><h1 tabindex="-1">Your expenses</h1><button class="btn" data-go="new">New expense</button></div>'+note()+rows(S.items)},
+ 'new':function(){var d=S.draft,e=S.err;
+  return '<button class="link" data-go="'+(d.id?'expense/'+d.id:'list')+'">Back</button><h1 tabindex="-1">'+(d.id?'Correct the expense':'New expense')+'</h1>'
+  +(e.send?'<div class="note no" role="alert" style="margin:24px 0 0"><strong>Your expense was not sent.</strong> There was no answer. The amount and the picture are still here. Press Send to try again.</div>':'')
+  +'<div class="two"><div class="paper'+(e.r?' err':'')+'">'+(d.r?receipt(d.r)+'<button class="link" id="rm">Remove picture</button>'
+  :'<h2>Receipt picture</h2><input class="vh" type="file" id="file" accept="image/*"'+(e.r?' aria-describedby="er" aria-invalid="true"':'')+'><label class="btn q" for="file">Take or choose a picture</label><p class="hint" style="margin:0">Nothing at hand? Use an example:</p><div><button class="link" data-s="hotel">Hotel receipt</button> &nbsp; <button class="link" data-s="train">Train receipt</button></div>')
+  +(e.r?'<p class="bad" id="er">'+e.r+'</p>':'')+'</div>'
+  +'<div class="side"><label class="lab" for="amt">Amount</label><div class="money'+(e.a?' err':'')+'"><span aria-hidden="true">€</span><input id="amt" inputmode="decimal" autocomplete="off" value="'+esc(d.amount)+'" aria-describedby="rule'+(e.a?' ea':'')+'"'+(e.a?' aria-invalid="true"':'')+'></div>'
+  +'<p class="bad" id="ea" '+(e.a?'':'hidden')+'>'+(e.a||'')+'</p><p class="hint" id="rule">'+rule()+'</p><div class="acts"><button class="btn" id="send">Send</button></div></div></div>'},
+ expense:function(id){var i=item(id);if(!i)return V.list();
+  var t='<li class="on">You sent it<small>'+i.sent+'</small></li>';
+  if(i.auto)t+='<li class="on">Approved<small>€200.00 or less needs no manager</small></li>';
+  else t+=i.st=='waiting'?'<li class="on">With Ana Duarte<small>She has not decided yet</small></li><li>Decision<small>You will see it here</small></li>':'<li class="on">'+(i.st=='approved'?'Ana Duarte approved it':'Ana Duarte sent it back')+'<small>'+i.dec+'</small></li>';
+  return '<button class="link" data-go="list">Your expenses</button>'+note()+'<div class="two"><div class="paper">'+receipt(i.r)+'</div><div class="side"><h1 tabindex="-1" class="big"><span class="vh">Expense of </span>'+eur(i.amt)+'</h1><p style="margin-top:8px">'+state(i)+'</p>'
+  +(i.why&&i.st=='back'?'<div class="note no" style="margin:24px 0 0"><strong>Ana wrote:</strong> '+esc(i.why)+'</div><div class="acts" style="margin-top:20px"><button class="btn" id="fix" data-id="'+i.id+'">Correct and send again</button></div>':'')
+  +'<ol class="track">'+t+'</ol></div></div>'},
+ inbox:function(){var w=S.items.filter(function(i){return i.st=='waiting'}),d=S.items.filter(function(i){return i.st!='waiting'&&!i.auto});
+  return '<div class="top"><h1 tabindex="-1">Expenses to approve</h1></div>'+note()+(w.length?rows(w,1):'<p class="empty">Nothing is waiting for you. Expenses above €200.00 appear here.</p>')
+  +(d.length?'<h2 style="margin:40px 0 8px">Decided</h2><ul class="rows">'+d.map(function(i){return '<li><button data-go="check/'+i.id+'"><span class="d">'+i.date+'</span>'+state(i,1)+'<span class="a">'+eur(i.amt)+'</span></button></li>'}).join('')+'</ul>':'')},
+ check:function(id){var i=item(id);if(!i)return V.inbox();
+  return '<button class="link" data-go="inbox">Expenses to approve</button><div class="two"><div class="paper">'+receipt(i.r)+'</div><div class="side"><p>Nora Lindqvist asks for</p><h1 tabindex="-1" class="big">'+eur(i.amt)+'</h1><p style="margin-top:8px">'+state(i,1)+'</p>'
+  +(i.st!='waiting'?'<p class="hint">Decided: '+i.dec+(i.st=='back'?'. You wrote: '+esc(i.why):'')+'</p>':
+  S.back?'<div style="margin-top:32px"><label class="lab" for="why">What does Nora have to change?</label><textarea id="why"'+(S.backErr?' aria-invalid="true" aria-describedby="ew"':'')+'>'+esc(S.backText)+'</textarea>'+(S.backErr?'<p class="bad" id="ew">'+S.backErr+'</p>':'')+'<div class="acts" style="margin-top:20px"><button class="btn" id="doback" data-id="'+i.id+'">Send back</button><button class="btn q" id="noback">Cancel</button></div></div>'
+  :'<p class="hint">Compare the amount with the total on the receipt.</p><div class="acts"><button class="btn" id="ok" data-id="'+i.id+'">Approve '+eur(i.amt)+'</button><button class="btn q" id="back">Send back</button></div>')+'</div></div>'}
+};
+function draw(focus){
+ var p=(location.hash.slice(1)||(S.who=='m'?'inbox':'list')).split('/');if(!V[p[0]])p=['list'];
+ S.who=/inbox|check/.test(p[0])?'m':'e';
+ app.innerHTML=V[p[0]](p[1]);
+ asE.setAttribute('aria-pressed',S.who=='e');asM.setAttribute('aria-pressed',S.who=='m');
+ var h=app.querySelector('h1');document.title=h.textContent+' – Expenses';
+ if(focus){var f=focus===true?h:document.getElementById(focus);if(f)f.focus({preventScroll:focus===true})}
+ window.prototypeState={person:S.who=='m'?'manager':'employee',screen:p[0],waiting:S.items.filter(function(i){return i.st=='waiting'}).length,states:S.items.map(function(i){return i.id+':'+i.st}).join(' ')};
+}
+function go(h){if(location.hash=='#'+h){draw(true);scrollTo(0,0)}else location.hash=h}
+addEventListener('hashchange',function(){S.back=false;S.backErr='';S.backText='';draw(true);scrollTo(0,0)});
+function wait(b,t,f){busy=true;b.setAttribute('aria-disabled','true');b.textContent=t;live.textContent=t;setTimeout(function(){busy=false;live.textContent='';f()},700)}
+document.addEventListener('click',function(e){
+ var b=e.target.closest('button');if(!b||busy)return;
+ if(b.dataset.go){if(b.dataset.go=='new'){S.draft={amount:'',r:null,id:null};S.err={}}go(b.dataset.go)}
+ else if(b.id=='asE')go('list');else if(b.id=='asM')go('inbox');
+ else if(b.id=='again'){S=fresh();go('list')}
+ else if(b.dataset.s){S.draft.r={s:b.dataset.s};S.err.r='';draw('rm')}
+ else if(b.id=='rm'){S.draft.r=null;draw('file')}
+ else if(b.id=='fix'){var x=item(b.dataset.id);S.draft={amount:x.amt.toFixed(2),r:x.r,id:x.id};S.err={};go('new')}
+ else if(b.id=='send')send(b);
+ else if(b.id=='back'){S.back=true;draw('why')}
+ else if(b.id=='noback'){S.back=false;S.backErr='';draw('back')}
+ else if(b.id=='doback'){if(!S.backText.trim()){S.backErr='Write what has to change, so that Nora can correct it.';draw('why');return}
+  decide(b,'back','Sending…')}
+ else if(b.id=='ok')decide(b,'approved','Approving…');
+});
+function decide(b,st,t){var i=item(b.dataset.id);wait(b,t,function(){i.st=st;i.dec='Today, 11:32';i.why=st=='back'?S.backText.trim():'';
+ S.msg=(st=='back'?'Sent back to Nora: ':'Approved: ')+eur(i.amt)+'. Nora can see it now.';go('inbox')})}
+function send(b){var d=S.draft,n=parse(d.amount),e=S.err={};
+ if(!d.amount.trim())e.a='Enter the amount on the receipt.';else if(isNaN(n))e.a='Enter the amount as a number, for example 48.50.';else if(n<=0)e.a='Enter an amount above zero.';
+ if(!d.r)e.r='Add a picture of the receipt.';
+ if(e.a||e.r){draw(e.a?'amt':'file');return}
+ wait(b,'Sending…',function(){
+  if(S.fail){S.fail=false;S.err={send:true};draw('send');return}
+  var i=d.id?item(d.id):{id:S.seq++,date:'Today'};if(!d.id)S.items.unshift(i);
+  i.amt=n;i.r=d.r;i.sent='Today, 11:30';i.auto=n<=LIMIT;i.st=i.auto?'approved':'waiting';i.why='';
+  S.msg=i.auto?'Sent and approved. '+eur(n)+' needs no manager.':'Sent. Ana Duarte now has to approve it.';S.draft={amount:'',r:null,id:null};go('expense/'+i.id)})}
+document.addEventListener('input',function(e){if(e.target.id=='amt'){S.draft.amount=e.target.value;document.getElementById('rule').textContent=rule()}if(e.target.id=='why')S.backText=e.target.value});
+document.addEventListener('change',function(e){if(e.target.id!='file'||!e.target.files[0])return;var f=e.target.files[0];
+ if(!/^image\//.test(f.type)){S.err.r='This file is not a picture. Choose a photo of the receipt.';draw('file');return}
+ var r=new FileReader();r.onload=function(){var im=new Image();im.onload=function(){S.draft.r={src:r.result,name:f.name};S.err.r='';draw('rm')};im.onerror=function(){S.err.r='This picture cannot be opened. Choose another one, for example a JPG or PNG.';draw('file')};im.src=r.result};r.readAsDataURL(f)});
+var asE=document.getElementById('asE'),asM=document.getElementById('asM'),live=document.getElementById('live');
+S=fresh();draw();
+</script>
+</body></html>

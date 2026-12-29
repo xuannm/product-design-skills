@@ -1,0 +1,545 @@
+{
+ "about": "Twenty-four more interfaces, written for composition and letters. All products, people and numbers are invented. `must` was written before any run and is shown to reviewers only as a requirement. The twelve held-out ones are never used to adjust a skill. State: PREPARED; what was run stands under evals/results/.",
+ "cases": [
+  {
+   "id": "C01",
+   "set": "development",
+   "domain": "team software, workspace",
+   "mode": "brief",
+   "explore": false,
+   "views": [
+    "1440x900",
+    "390x844"
+   ],
+   "request": "Design the home of a tool where small theatres plan rehearsals.",
+   "facts": [
+    "Users: a production manager and up to 30 people of a play, most open it once a day for a minute",
+    "Today: two rehearsals overlap in one room; the lighting plan is a day late; 11 of 14 have answered",
+    "Names are long: 'Assistant to the stage designer'",
+    "Name: Kulisse. No brand yet"
+   ],
+   "must": [
+    "the clash of the two rehearsals is seen first, with a way to solve it",
+    "what each person has to do is told apart from what is only news",
+    "a long role name does not break the arrangement"
+   ],
+   "material": []
+  },
+  {
+   "id": "C02",
+   "set": "held-out",
+   "domain": "consumer app, habit",
+   "mode": "brief",
+   "explore": false,
+   "views": [
+    "390x844"
+   ],
+   "request": "Design the screen people see when they have not opened our walking app for two weeks.",
+   "facts": [
+    "App: Umweg, suggests small detours on ways one walks anyway",
+    "Tone: kind, no blame, no numbers to beat",
+    "One suggestion for today: 12 minutes more, along the canal, dry until 18:00"
+   ],
+   "must": [
+    "one suggestion leads, with its action",
+    "no reproach and no lost score",
+    "length, place and weather are understood without a legend"
+   ],
+   "material": []
+  },
+  {
+   "id": "C03",
+   "set": "development",
+   "domain": "financial overview",
+   "mode": "brief",
+   "explore": false,
+   "views": [
+    "1440x900",
+    "390x844"
+   ],
+   "request": "Overview for people who rent out one or two flats: what came in, what is missing.",
+   "facts": [
+    "Rent of June: 1,240.00 and 865.50 euros, the second is 9 days late",
+    "Costs: -312.40 heating repair, -58.00 water",
+    "Loan ends 2039",
+    "Users look once a month, many are over 55"
+   ],
+   "must": [
+    "the missing rent leads, not a sum of everything",
+    "amounts align and minus signs are clear",
+    "a late payment is told without alarm red alone"
+   ],
+   "material": []
+  },
+  {
+   "id": "C04",
+   "set": "held-out",
+   "domain": "shop, list of goods",
+   "mode": "brief",
+   "explore": false,
+   "views": [
+    "1440x900",
+    "390x844"
+   ],
+   "request": "The list page for second-hand cameras. Condition matters more than looks.",
+   "facts": [
+    "38 cameras; condition in five steps with a note by the repairer",
+    "Prices from 45 to 2,900 euros; one has no picture yet",
+    "Buyers compare three or four before they choose"
+   ],
+   "must": [
+    "condition is seen before price and picture effect",
+    "two cameras can be compared without opening them",
+    "the camera without a picture does not look broken"
+   ],
+   "material": []
+  },
+  {
+   "id": "C05",
+   "set": "development",
+   "domain": "health, results",
+   "mode": "brief",
+   "explore": false,
+   "views": [
+    "390x844"
+   ],
+   "request": "Show somebody the result of a yearly blood test in our practice app.",
+   "facts": [
+    "11 values, one outside its range: ferritin 9, range 15 to 150",
+    "The doctor has written two sentences: nothing urgent, please book a talk within four weeks",
+    "No diagnosis by the app"
+   ],
+   "must": [
+    "the doctor's sentences come before the table",
+    "the one value outside is found at once and not only by colour",
+    "there is a clear way to book the talk"
+   ],
+   "material": []
+  },
+  {
+   "id": "C06",
+   "set": "held-out",
+   "domain": "learning, practice",
+   "mode": "brief",
+   "explore": false,
+   "views": [
+    "390x844"
+   ],
+   "request": "Practice screen for learning to read music, for adults who start late.",
+   "facts": [
+    "One note is shown, four answers",
+    "A mistake is explained in one sentence",
+    "Sessions of five minutes; 7 of 12 done"
+   ],
+   "must": [
+    "the note is the largest thing and drawn exactly",
+    "after a mistake the reason stands beside the note",
+    "progress is there and stays quiet"
+   ],
+   "material": []
+  },
+  {
+   "id": "C07",
+   "set": "development",
+   "domain": "productivity, writing",
+   "mode": "brief",
+   "explore": false,
+   "views": [
+    "1440x900"
+   ],
+   "request": "A writing window for people who write long letters by hand first and type them afterwards.",
+   "facts": [
+    "Left the photographed page, right the text",
+    "Pages 1 to 14, the present one is 6",
+    "Unsure words are marked by the machine, 3 on this page"
+   ],
+   "must": [
+    "photograph and text line up so that the eye finds back",
+    "unsure words are found and can be settled quickly",
+    "long work without tiring: calm grounds, readable lines"
+   ],
+   "material": []
+  },
+  {
+   "id": "C08",
+   "set": "held-out",
+   "domain": "premium brand site",
+   "mode": "brief",
+   "explore": true,
+   "views": [
+    "1440x900",
+    "390x844"
+   ],
+   "request": "Landing page of a maker of six kitchen knives a year in small number.",
+   "facts": [
+    "Name: Aldrun. Steel folded by two people; each knife takes nine days",
+    "No photographs yet, only drawings can be used",
+    "Price 480 to 760 euros, waiting time 5 months"
+   ],
+   "must": [
+    "the knife itself is seen, not only words about it",
+    "waiting time and price are not hidden",
+    "no empty box stands for a picture"
+   ],
+   "material": []
+  },
+  {
+   "id": "C09",
+   "set": "development",
+   "domain": "analytics, dense",
+   "mode": "brief",
+   "explore": false,
+   "views": [
+    "1440x900"
+   ],
+   "request": "Screen for the person who plans the bread orders of 24 bakery branches.",
+   "facts": [
+    "24 rows, 9 columns: sold, thrown away, sold out at, order proposal ...",
+    "Two branches sold out before 10:00; one threw away 31 of 100",
+    "Used every morning, 20 minutes, by one person who knows it well"
+   ],
+   "must": [
+    "all 24 rows are in reach without boxes around them",
+    "the three branches that need a decision are found first",
+    "numbers can be compared down a column"
+   ],
+   "material": []
+  },
+  {
+   "id": "C10",
+   "set": "held-out",
+   "domain": "settings",
+   "mode": "existing",
+   "explore": false,
+   "views": [
+    "390x844"
+   ],
+   "request": "Our settings page has grown to 41 entries. Make it usable without hiding anything.",
+   "facts": [
+    "41 entries, 6 used by most people: language, notifications, sound, account, privacy, sign out",
+    "Delete account is among them",
+    "Brand: blue #1F4FD8, system font"
+   ],
+   "must": [
+    "the six are reached without a search",
+    "nothing is lost: every entry has a place",
+    "delete account is found and not pressed by accident"
+   ],
+   "material": []
+  },
+  {
+   "id": "C11",
+   "set": "development",
+   "domain": "form, long",
+   "mode": "brief",
+   "explore": false,
+   "views": [
+    "1440x900",
+    "390x844"
+   ],
+   "request": "Application for a small grant for neighbourhood projects.",
+   "facts": [
+    "23 fields in 5 parts, two uploads, can be saved",
+    "Applicants are not used to forms; some write in a second language",
+    "Closing date 14 March, 12:00"
+   ],
+   "must": [
+    "one part at a time or a clear order; one knows what is still missing",
+    "saving and the closing date are seen",
+    "an error stands beside its field and says how to correct it"
+   ],
+   "material": []
+  },
+  {
+   "id": "C12",
+   "set": "held-out",
+   "domain": "editorial app",
+   "mode": "brief",
+   "explore": false,
+   "views": [
+    "390x844"
+   ],
+   "request": "The evening edition of a local paper: ten minutes, then finished.",
+   "facts": [
+    "7 pieces: one long, two middle, four short; one is a photograph with 40 words",
+    "Name: Abendblick",
+    "Readers want to know when they are done"
+   ],
+   "must": [
+    "the pieces differ in weight",
+    "one sees how much is left",
+    "the end is an end, without more to scroll"
+   ],
+   "material": []
+  },
+  {
+   "id": "C13",
+   "set": "development",
+   "domain": "operations room",
+   "mode": "brief",
+   "explore": false,
+   "views": [
+    "1920x1080"
+   ],
+   "request": "Screen for the people who send out snow ploughs in a small town.",
+   "facts": [
+    "6 ploughs, 31 streets, 4 of them must be free for ambulances by 05:30",
+    "It is 04:12, snow until 07:00, one plough does not answer",
+    "Two people, night, standing two metres away"
+   ],
+   "must": [
+    "the four streets and the time left are seen first",
+    "the plough that does not answer is not lost among the others",
+    "readable from two metres in a dark room"
+   ],
+   "material": []
+  },
+  {
+   "id": "C14",
+   "set": "held-out",
+   "domain": "app in several languages",
+   "mode": "brief",
+   "explore": false,
+   "views": [
+    "390x844"
+   ],
+   "request": "Ticket screen of a ferry that is used in Finnish, Vietnamese and Arabic. Show all three.",
+   "facts": [
+    "Departure 14:35, pier 3, 2 adults, 1 bicycle",
+    "Longest Finnish word: 'lipuntarkastushenkilökunta'",
+    "Arabic reads from the right, times stay as they are"
+   ],
+   "must": [
+    "time and pier lead in all three",
+    "marks above and below letters are whole",
+    "the Arabic screen is mirrored, numbers are not"
+   ],
+   "material": []
+  },
+  {
+   "id": "C15",
+   "set": "development",
+   "domain": "light and dark",
+   "mode": "brief",
+   "explore": false,
+   "views": [
+    "390x844"
+   ],
+   "request": "The alarm screen of a clock app, by day and at night.",
+   "facts": [
+    "Alarm 06:40 on weekdays; next one in 7 hours 20",
+    "Set in the dark, half asleep",
+    "Both themes are wanted"
+   ],
+   "must": [
+    "next alarm leads in both themes",
+    "the dark theme is dim and still readable",
+    "turning off by accident is hard"
+   ],
+   "material": []
+  },
+  {
+   "id": "C16",
+   "set": "held-out",
+   "domain": "inside a design system",
+   "mode": "existing system",
+   "explore": false,
+   "views": [
+    "1440x900"
+   ],
+   "request": "Build the page for one order with our tokens and nothing else.",
+   "facts": [
+    "Tokens are in material/B04-tokens.json",
+    "Order 48-1170: 6 lines, one partly delivered, a note by the customer of 60 words",
+    "Used all day by the service team"
+   ],
+   "must": [
+    "only values of the tokens occur; what lacks is named",
+    "state and next step of the order come first",
+    "the long note does not push the lines away"
+   ],
+   "material": [
+    "B04-tokens.json"
+   ]
+  },
+  {
+   "id": "C17",
+   "set": "development",
+   "domain": "from concept to system",
+   "mode": "brief",
+   "explore": true,
+   "views": [
+    "1440x900",
+    "390x844"
+   ],
+   "request": "We only have a sentence: 'a library that smells of rain'. Make a first screen and the rules one could go on with.",
+   "facts": [
+    "An app for borrowing garden books",
+    "Name: Regal",
+    "The rules are wanted for ten more screens by others"
+   ],
+   "must": [
+    "the sentence is felt and the search still found at once",
+    "rules are values: letters, distances, colours, corners",
+    "a second small screen shows that the rules carry"
+   ],
+   "material": []
+  },
+  {
+   "id": "C18",
+   "set": "held-out",
+   "domain": "older interface",
+   "mode": "existing",
+   "explore": false,
+   "views": [
+    "1440x900"
+   ],
+   "request": "This screen of our clinic stock tool is from 2009. Better, but the people must find everything again.",
+   "facts": [
+    "Table of 140 items with toolbar of 16 small buttons and three filters",
+    "Nurses use it under time pressure and know positions by heart",
+    "No new functions"
+   ],
+   "must": [
+    "places of the most used things stay",
+    "the 16 buttons are ordered by use, none is gone",
+    "items below the minimum are seen without reading each row"
+   ],
+   "material": []
+  },
+  {
+   "id": "C19",
+   "set": "development",
+   "domain": "typography first",
+   "mode": "brief",
+   "explore": false,
+   "views": [
+    "1440x900",
+    "390x844"
+   ],
+   "request": "A page for one poem a day. Nothing but text.",
+   "facts": [
+    "A poem of 14 lines, title, poet, year, a note of 50 words. Write an original one of your own",
+    "No pictures",
+    "Name: Tageszeile"
+   ],
+   "must": [
+    "the line breaks of the poem are kept in both windows",
+    "title, poem and note are told apart without boxes",
+    "the letters give the page its face"
+   ],
+   "material": []
+  },
+  {
+   "id": "C20",
+   "set": "held-out",
+   "domain": "very little on the screen",
+   "mode": "brief",
+   "explore": false,
+   "views": [
+    "390x844"
+   ],
+   "request": "The screen of a tea timer. One function.",
+   "facts": [
+    "Four teas: 2, 3, 5 and 7 minutes",
+    "Used with wet hands, from one metre away"
+   ],
+   "must": [
+    "remaining time is read from one metre",
+    "start and stop are large",
+    "it does not look empty by mistake"
+   ],
+   "material": []
+  },
+  {
+   "id": "C21",
+   "set": "development",
+   "domain": "nothing there yet",
+   "mode": "brief",
+   "explore": false,
+   "views": [
+    "1440x900",
+    "390x844"
+   ],
+   "request": "The first visit to a tool where choirs keep their sheet music, before anything is in it.",
+   "facts": [
+    "No piece, one member, the person who set it up",
+    "First step: add a piece or a folder of scans"
+   ],
+   "must": [
+    "one first step leads",
+    "it is shown what it will look like with content, marked as an example",
+    "no rows of empty boxes"
+   ],
+   "material": []
+  },
+  {
+   "id": "C22",
+   "set": "held-out",
+   "domain": "wrong emphasis",
+   "mode": "existing",
+   "explore": false,
+   "views": [
+    "390x844"
+   ],
+   "request": "People never find the return button in our parcel app; they all press the advert. Repair the hierarchy, keep the brand.",
+   "facts": [
+    "Brand: orange #F26A1B and dark grey",
+    "Screen: parcel status, advert for insurance (must stay), return, contact, history",
+    "Return is possible for 6 more days"
+   ],
+   "must": [
+    "status first, return second",
+    "the advert is still there and no longer leads",
+    "the brand is recognised"
+   ],
+   "material": []
+  },
+  {
+   "id": "C23",
+   "set": "development",
+   "domain": "fixed brand",
+   "mode": "existing",
+   "explore": false,
+   "views": [
+    "1440x900",
+    "390x844"
+   ],
+   "request": "Our brand has one typeface in one weight and two colours. Make the price page anyway.",
+   "facts": [
+    "Colours #10243E and #F4EFE6 only, one weight, no capitals (rule of the brand)",
+    "Three offers: 0, 9 and 29 euros a month; the middle one suits most people",
+    "A list of 12 functions"
+   ],
+   "must": [
+    "the rules of the brand are kept",
+    "the offers are told apart without colour and weight",
+    "one offer is recommended with its reason"
+   ],
+   "material": []
+  },
+  {
+   "id": "C24",
+   "set": "held-out",
+   "domain": "one page, many windows",
+   "mode": "brief",
+   "explore": false,
+   "views": [
+    "1920x1080",
+    "1024x768",
+    "390x844"
+   ],
+   "request": "Timetable of a climbing hall: on the wall, on a tablet at the desk, on the phone.",
+   "facts": [
+    "9 courses on Thursday, two run at the same time, one is full, one is cancelled",
+    "Course names up to 38 characters"
+   ],
+   "must": [
+    "each window has an arrangement of its own",
+    "now and next are seen first in all three",
+    "full and cancelled are told apart without colour"
+   ],
+   "material": []
+  }
+ ]
+}

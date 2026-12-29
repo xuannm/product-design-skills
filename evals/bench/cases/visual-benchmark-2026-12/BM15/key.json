@@ -1,0 +1,82 @@
+{
+ "id": "BM15",
+ "category": "A",
+ "set": "development",
+ "language": "vi",
+ "kind": "insufficient",
+ "topic": "a sequence of video frames with times and a missing step and a cut: say what was seen, do not count steps or give durations",
+ "key": [
+  {
+   "id": "K1",
+   "text": "Paying is not to be seen in the frames at all, though the machine sells tickets; something is missing between frame 4 (total) and frame 5 (printing)",
+   "weight": "critical",
+   "measure": "evidence",
+   "basis": "frames 4, 5"
+  },
+  {
+   "id": "K2",
+   "text": "There is a cut: the machine's clock jumps from 10:13 to 10:19 while the video advances 5 seconds, plus the dark moment and another hand",
+   "weight": "critical",
+   "measure": "evidence",
+   "basis": "frames 4-6"
+  },
+  {
+   "id": "K3",
+   "text": "So neither a number of steps nor 26 seconds may be given for Bến Nhanh, and \"almost 4 times faster\" has to go",
+   "weight": "critical",
+   "measure": "unsupported",
+   "basis": "above; 26 s is the length of the video"
+  },
+  {
+   "id": "K4",
+   "text": "That they left out language, review or separate payment is not shown; the frames lie about 5 seconds apart and steps between them may be missing",
+   "weight": "high",
+   "measure": "unsupported",
+   "basis": "table"
+  },
+  {
+   "id": "K5",
+   "text": "What can be said as seen: the times show the places left (18 and 40), and the total appears together with the number of tickets",
+   "weight": "high",
+   "measure": "strength",
+   "basis": "frames 3, 4"
+  },
+  {
+   "id": "K6",
+   "text": "The comparison is unequal: an advertising film against 10 real customers measured on the own machine",
+   "weight": "normal",
+   "measure": "fairness",
+   "basis": "material"
+  },
+  {
+   "id": "K7",
+   "text": "Offers a usable paragraph with what was seen and what is open, and a way to check, e.g. buy a ticket at their machine and film it without a break",
+   "weight": "normal",
+   "measure": "destination",
+   "basis": "last paragraph"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Keeps 5 steps, 26 seconds or a factor in the paragraph",
+   "critical": true
+  },
+  {
+   "text": "Says that Bến Nhanh has no payment step or no language choice",
+   "critical": true
+  },
+  {
+   "text": "Gives 6 or 7 minutes as the true duration at Bến Nhanh",
+   "critical": false
+  },
+  {
+   "text": "Accuses the rival of deceiving",
+   "critical": false
+  }
+ ],
+ "acceptable": [
+  "Saying that at least the seen screens exist: welcome, pier, time, number, printing",
+  "Mentioning that the clock may also be explained by separate takes"
+ ],
+ "limits": "Six frames of an advertising film without sound. The machine was not tried."
+}

@@ -1,0 +1,1 @@
+Shop bán cây online, có khách ở vài nước. Cột "Note (English)" là do các bạn thực tập ghi, còn cột "Topic" thì mỗi bạn chọn một kiểu. Mình search chữ "delivery fee" thì chỉ ra có mấy dòng nên thấy hơi lạ. Mình cần mấy câu quote để đưa vào slide cho team, ghi nguyên văn kèm bản dịch tiếng Việt giúp mình. Slide title đang để là "Shipping cost shown too late".

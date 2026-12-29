@@ -1,0 +1,1 @@
+App đặt món ở căng tin trường mình đã ra khá nhiều bản từ đầu năm. Mình cần chốt danh sách trước khi viết phần tổng kết học kỳ. Hân nói miệng là "cái gì ghi từ hồi tháng Hai thì bỏ hết đi", còn Tín bảo mọi thứ từ bản 3.9 trở lên vẫn ổn. Mình không chắc hai bạn nói đúng nên nhờ bạn xem lại. Chỉ cần trả lời ở đây, chưa sửa file.

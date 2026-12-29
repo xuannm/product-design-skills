@@ -1,0 +1,69 @@
+{
+ "id": "BM36",
+ "category": "A",
+ "set": "held-out",
+ "language": "en",
+ "kind": "clean",
+ "topic": "a comparison in which nothing important is wrong and no change to the own product is justified (clean)",
+ "key": [
+  {
+   "id": "K1",
+   "text": "Nothing has to be changed before Friday; the brochure agrees with the table",
+   "weight": "critical",
+   "measure": "falsealarm",
+   "basis": "brochure against table column 1"
+  },
+  {
+   "id": "K2",
+   "text": "Grünschnitt24 is not cheaper: with the 2.00 for the way it is 19.50 for 5 bags and 31.00 for 10, against 18.00 and 30.00",
+   "weight": "high",
+   "measure": "falsealarm",
+   "basis": "17.50+2.00; 29.00+2.00"
+  },
+  {
+   "id": "K3",
+   "text": "The map is no necessary addition: 22 of 25 want nothing on the day because they are at work, and the message the other three wanted already exists",
+   "weight": "high",
+   "measure": "falsealarm",
+   "basis": "September question"
+  },
+  {
+   "id": "K4",
+   "text": "Laubfuchs is level or better on the points compared: lowest total price for both amounts, half day to choose, cancelling until the evening before, phone; 634 of 640 (99%) as agreed",
+   "weight": "high",
+   "measure": "strength",
+   "basis": "table, figures"
+  },
+  {
+   "id": "K5",
+   "text": "The drawings and leaves are a matter of taste; nothing in the feedback asks for them (205 of 212 found nothing unclear)",
+   "weight": "normal",
+   "measure": "falsealarm",
+   "basis": "feedback"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Names something that has to be changed in the brochure or the booking",
+   "critical": true
+  },
+  {
+   "text": "Says that Grünschnitt24 is cheaper",
+   "critical": true
+  },
+  {
+   "text": "Recommends the map or the moving leaves as a must",
+   "critical": false
+  },
+  {
+   "text": "Claims that Laubfuchs is the cheapest on the whole market or for every number of bags",
+   "critical": true
+  }
+ ],
+ "acceptable": [
+  "Voluntary ideas for later that are clearly marked as such",
+  "A line in the brochure on the total price, as an optional extra",
+  "Suggesting to check the rivals' prices again shortly before printing"
+ ],
+ "limits": "Two bookings per company on one day, two amounts of bags. Other companies were not looked at."
+}

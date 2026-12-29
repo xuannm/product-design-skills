@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visits</title>
+<style>
+:root{color-scheme:light;--ink:#1c1f2a;--soft:#565b6b;--line:#d5d8e0;--edge:#74798a;--wash:#f3f4f7;--act:#4338a0;--act-d:#322a7d;--w:#7d4a00;--ww:#fdf3df;--no:#a3261b;--ok:#1d6240}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.5 "Segoe UI",system-ui,sans-serif;color:var(--ink);background:#fff}
+h1,h2,h3,p,ul{margin:0}ul{padding:0;list-style:none}button,input,textarea{font:inherit;color:inherit}button{cursor:pointer}
+h1{font-size:28px;line-height:1.25}h2{font-size:19px;line-height:1.35}h1:focus{outline:none}
+:focus-visible{outline:3px solid var(--act);outline-offset:3px}
+.rev{background:#1c1f2a;color:#fff;padding:8px 24px;display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;align-items:center}
+.rev button{background:none;border:0;color:#fff;text-decoration:underline;text-underline-offset:3px;min-height:36px;padding:0}.rev :focus-visible{outline-color:#c3bdff}
+.sync{border-bottom:1px solid var(--line);padding:14px 24px;display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;min-height:77px}
+.sync.off,.sync.conf{background:var(--ww)}
+.sync div{flex:1 1 320px}.sync strong{display:block}.sync.off strong,.sync.conf strong{color:var(--w)}
+.sync p{color:var(--ink)}
+.bar{height:6px;background:var(--line);border-radius:3px;max-width:320px;margin-top:8px}.bar i{display:block;height:6px;border-radius:3px;background:var(--act)}
+main{max-width:920px;margin:0 auto;padding:36px 24px 72px}
+.btn{min-height:48px;padding:0 20px;border-radius:6px;border:1px solid var(--act);background:#fff;color:var(--act);font-weight:650}
+.btn:hover{background:var(--wash)}.btn.p{background:var(--act);color:#fff}.btn.p:hover{background:var(--act-d)}
+.btn[aria-disabled=true],.btn[aria-disabled=true]:hover{background:var(--soft);border-color:var(--soft);color:#fff;cursor:default}
+.link{background:none;border:0;padding:0;color:var(--act);text-decoration:underline;text-underline-offset:3px;min-height:44px}
+.rows{border-top:1px solid var(--line);margin-top:24px}
+.rows button{width:100%;display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:2px 20px;align-items:center;min-height:72px;padding:12px 8px;background:none;border:0;border-bottom:1px solid var(--line);text-align:left}
+.rows button:hover{background:var(--wash)}.rows .t{font-size:20px;font-weight:650;font-variant-numeric:tabular-nums}
+.rows small,.soft{color:var(--soft);font-size:15px}.rows small{display:block}
+.tag{font-size:15px;color:var(--soft)}.tag.c{color:var(--w);font-weight:650}
+.f{margin-top:24px;max-width:480px}label{font-weight:650;display:block;margin-bottom:6px}
+.f input,.f textarea{width:100%;border:1px solid var(--edge);border-radius:6px;padding:10px 12px;min-height:48px;display:block}.f input{max-width:140px}.f textarea{min-height:110px}
+.acts{display:flex;flex-wrap:wrap;gap:12px 20px;margin-top:28px;align-items:center}
+.cf{border-top:1px solid var(--line);padding:28px 0 32px}.cf:last-child{border-bottom:1px solid var(--line)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.ver{border:1px solid var(--edge);border-radius:6px;padding:16px 20px 20px;display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+.ver .val{font-size:20px;line-height:1.4;font-weight:600;margin:6px 0 16px;overflow-wrap:anywhere}.ver .btn{margin-top:auto}
+.res{margin-top:12px;display:flex;flex-wrap:wrap;gap:0 20px;align-items:center}.res .ok{color:var(--ok);font-weight:650}.res .no{color:var(--no);font-weight:650}
+.bad{color:var(--no);font-weight:650;margin-top:6px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+[hidden]{display:none!important}
+@media(max-width:640px){main{padding:24px 20px 56px}.sync,.rev{padding-left:20px;padding-right:20px}.pair{grid-template-columns:1fr}.rows button{grid-template-columns:60px minmax(0,1fr)}.rows .tag{grid-column:2}}
+</style>
+</head>
+<body>
+<div class="rev" id="rev" role="region" aria-label="Review controls" hidden>Review:
+<button data-s="offline">Sync is down</button><button data-s="sending">Sending</button><button data-s="conflicts">Conflicts</button><button data-s="no-answer">No answer to a decision</button><button data-s="ok">All sent</button><button data-s="offline">Start again</button></div>
+<div id="sync"></div><main id="app"></main><div class="vh" role="status" id="live"></div>
+<script>
+var S,run=0,app=document.getElementById('app'),live=document.getElementById('live'),sync=document.getElementById('sync');
+function esc(t){return String(t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function visits(){return[
+{id:1,time:'09:00',place:'Bakery Oosterman',note:'Oven door replaced.',ch:true},
+{id:2,time:'10:30',place:'Kerkstraat 14',note:'Ring at the side door.',ch:true},
+{id:3,time:'13:00',place:'Molenweg 3',note:'Boiler loses pressure. Ordered a new valve, comes Thursday.',ch:true},
+{id:4,time:'15:30',place:'Havenplein 8',note:'Bring the long ladder.',ch:true},
+{id:5,time:'16:45',place:'School De Linde',note:'Report to the front desk.',ch:true},
+{id:6,time:'17:30',place:'Van Dijk, second floor',note:'',ch:false}]}
+function confl(){return[
+{v:2,what:'Time of the visit',mine:'10:30',mt:'You, today 08:05',theirs:'11:15',tt:'Jonas Weber, today 09:40'},
+{v:3,what:'Note',mine:'Boiler loses pressure. Ordered a new valve, comes Thursday.',mt:'You, today 11:50',theirs:'Customer called: no hot water since the morning. Please ring before you come.',tt:'Office, today 12:10'},
+{v:4,what:'Visit deleted',mine:'Keep the visit at 15:30, with your note “Bring the long ladder.”',mt:'You, today 08:20',theirs:'The visit is deleted',tt:'Jonas Weber, today 10:55',del:true}]}
+function start(m){run++;S={m:'offline',tries:0,checking:false,view:'list',sent:0,total:0,cf:[],vs:visits(),err:''};
+ if(m=='sending')begin(true);
+ if(m=='conflicts'||m=='no-answer'){arrive();S.view='conflicts'}
+ if(m=='no-answer'){S.cf[0].pick='mine';S.cf[0].st='failed';S.failed=true}
+ if(m=='ok'){S.m='ok';S.vs.forEach(function(v){v.ch=false})}
+ draw()}
+function n(){return S.vs.filter(function(v){return v.ch}).length}
+function pl(k,w){return k+' '+w+(k==1?'':'s')}
+function open(){return S.cf.filter(function(c){return c.st!='done'})}
+function vis(id){return S.vs.filter(function(v){return v.id==id})[0]}
+function arrive(){S.cf=confl();S.m='conf';S.vs.forEach(function(v){if([2,3,4].indexOf(v.id)<0)v.ch=false;else fill(v)})}
+function fill(v){var c=S.cf.filter(function(c){return c.v==v.id})[0];if(c){if(v.ed)c.mt='You, today 14:35';if(c.v==2)c.mine=v.time;else if(c.v==3)c.mine=v.note||'(no note)';else c.mine='Keep the visit at '+v.time+(v.note?', with your note “'+v.note+'”':'')}}
+function begin(hold){S.m='sending';S.total=n();S.sent=hold?2:0;if(hold)return;var my=run;(function step(){setTimeout(function(){if(my!=run)return;S.sent++;if(S.sent<S.total){draw('sync');step()}else{arrive();draw('sync');live.textContent='3 of your changes need a decision'}},500)})()}
+function banner(){var t='',c='',o=S.cf.filter(function(c){return !c.st}).length,bad=S.cf.some(function(c){return c.st=='failed'}),go=S.cf.some(function(c){return c.st=='sending'});
+ if(S.m=='offline'){c='off';t='<div><strong>Sync has been down for 6 hours, since 08:02</strong><p>'+(n()?pl(n(),'change')+' of yours '+(n()==1?'is':'are')+' saved on this device and not sent yet. ':'')+'You can go on working. '+(S.tries?'Checked at 14:3'+(1+S.tries)+': still down.':'Changes of others may be missing.')+'</p></div><button class="btn" id="check"'+(S.checking?' aria-disabled="true"':'')+'>'+(S.checking?'Checking…':'Check again')+'</button>'}
+ else if(S.m=='sending')t='<div><strong>Sync is back. Sending your changes</strong><p>'+S.sent+' of '+S.total+' sent. You can go on working.</p><div class="bar" aria-hidden="true"><i style="width:'+S.sent/S.total*100+'%"></i></div></div>';
+ else if(S.m=='conf'&&o){c='conf';t='<div><strong>'+(o==1?'1 change needs':o+' changes need')+' your decision</strong><p>Someone else changed the same thing while sync was down. Nothing is lost: both versions are kept until you decide.</p></div>'+(S.view=='conflicts'?'':'<button class="btn p" id="decide">Decide now</button>')}
+ else if(S.m=='conf'&&bad){c='conf';t='<div><strong>1 decision is not confirmed</strong><p>Sync did not answer. Your decision and both versions are kept. Send it again.</p></div>'+(S.view=='conflicts'?'':'<button class="btn p" id="decide">Open it</button>')}
+ else if(S.m=='conf'&&go)t='<div><strong>Sending your decision</strong><p>Both versions are kept until it is confirmed.</p></div>';
+ else t='<div><strong style="color:var(--ok)">Everything is sent</strong><p>Last sync today at 14:36</p></div>';
+ sync.className='sync '+c;sync.innerHTML=t}
+function list(){return '<h1 tabindex="-1">Visits today</h1><ul class="rows">'+S.vs.map(function(v){var c=S.cf.some(function(c){return c.v==v.id&&c.st!='done'});
+ return '<li><button data-v="'+v.id+'"><span class="t">'+esc(v.time)+'</span><span><strong>'+esc(v.place)+'</strong><small>'+(v.note?esc(v.note):'No note')+'</small></span>'+(c?'<span class="tag c">Needs your decision</span>':v.ch?'<span class="tag">Not sent yet</span>':'<span></span>')+'</button></li>'}).join('')+'</ul>'}
+function edit(){var v=vis(S.id),busy=S.m=='sending',c=S.cf.some(function(c){return c.v==v.id&&c.st!='done'});
+ var h='<button class="link" id="tolist">Visits today</button><h1 tabindex="-1">'+esc(v.place)+'</h1>';
+ if(c)return h+'<p style="margin-top:12px">There are two versions of this visit. Decide which one counts before you change it again.</p><div class="acts"><button class="btn p" id="decide2">See both versions</button></div>';
+ return h+'<div class="f"><label for="time">Time</label><input id="time" autocomplete="off" value="'+esc(S.dt)+'"'+(S.err?' aria-invalid="true" aria-describedby="et"':'')+'>'+(S.err?'<p class="bad" id="et">'+S.err+'</p>':'')+'</div><div class="f"><label for="note">Note</label><textarea id="note">'+esc(S.dn)+'</textarea></div><div class="acts"><button class="btn p" id="save">Save</button><span class="soft">'+(S.m=='offline'?'Saved on this device, sent when sync is back.':'')+'</span></div>'}
+function conflicts(){var o=open().length;return '<button class="link" id="tolist">Visits today</button><h1 tabindex="-1">'+(o?'Which version counts?':'All decided')+'</h1><p style="margin:8px 0 28px">'+(o?'You can stop at any time and come back.':'Your decisions are confirmed and everyone sees the same.')+'</p>'
+ +S.cf.map(function(c,i){var p=vis(c.v)?vis(c.v).place:c.place,h='<section class="cf"><h2>'+esc(p)+'</h2><p class="soft">'+c.what+'</p>',val=c.pick=='mine'?c.mine:c.theirs;
+ if(c.st=='sending')return h+'<div class="res"><span id="r'+i+'" tabindex="-1">Sending your decision: '+(c.pick=='mine'?'your version':'the other version')+'…</span></div></section>';
+ if(c.st=='failed')return h+'<div class="res"><span class="no">Not confirmed.</span> <span>Sync did not answer. Your decision ('+(c.pick=='mine'?'your version':'the other version')+') and both versions are kept.</span></div><div class="acts" style="margin-top:12px"><button class="btn" id="r'+i+'" data-retry="'+i+'">Send again</button><button class="link" data-re="'+i+'">Choose the other version instead</button></div></section>';
+ if(c.st=='done')return h+'<div class="res"><span class="ok" id="r'+i+'" tabindex="-1">'+(c.pick=='mine'?'Your version counts':'The other version counts')+'</span> <span>'+esc(val)+'</span></div></section>';
+ function ver(k,t,v,w,b){return '<div class="ver"><strong>'+t+'</strong><span class="soft">'+w+'</span><p class="val">'+esc(v)+'</p><button class="btn" id="'+k+i+'" data-pick="'+k+'" data-i="'+i+'" aria-label="'+b+', '+esc(p)+'">'+b+'</button></div>'}
+ return h+'<div class="pair">'+ver('mine','Your version',c.mine,c.mt,c.del?'Keep the visit':'Use mine')+ver('theirs','The other version',c.theirs,c.tt,c.del?'Delete the visit':'Use the other')+'</div></section>'}).join('')+(o?'':'<div class="acts"><button class="btn p" id="tolist2">Back to visits</button></div>')}
+function draw(f){banner();
+ if(f!='sync'||S.view=='list'){var a=document.activeElement,k=a&&a.dataset&&a.dataset.v;
+  app.innerHTML=S.view=='list'?list():S.view=='edit'?edit():conflicts();
+  if(f=='sync'&&k){var z=app.querySelector('[data-v="'+k+'"]');if(z)z.focus()}}
+ var h=app.querySelector('h1');document.title=h.textContent+' – Visits';
+ if(f&&f!='sync'){var e=f=='h'?h:document.getElementById(f);if(e)e.focus({preventScroll:f=='h'});if(f=='h')scrollTo(0,0)}
+ window.prototypeState={sync:S.m=='conf'&&!open().length?'ok':S.m,unsent:n(),toDecide:open().length,view:S.view}}
+function sendPick(i){var c=S.cf[i],my=run;c.st='sending';draw('r'+i);live.textContent='Sending your decision';
+ setTimeout(function(){if(my!=run)return;var foc=document.activeElement&&document.activeElement.id=='r'+i;
+  if(i==1&&!S.failed){S.failed=true;c.st='failed';live.textContent='Your decision is not confirmed. Sync did not answer.'}
+  else{c.st='done';var v=vis(c.v);c.place=v.place;v.ch=false;if(c.pick=='theirs'){if(c.v==2)v.time=c.theirs;if(c.v==3)v.note=c.theirs;if(c.del)S.vs=S.vs.filter(function(x){return x!=v})}
+   live.textContent='Confirmed. '+open().length+' left to decide'}
+  if(S.view=='conflicts')draw(foc?'r'+i:null);else if(S.view=='list')draw('sync');else banner()},900)}
+document.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var d=b.dataset,id=b.id;
+ if(d.s)start(d.s);
+ else if(id=='check'){if(S.checking)return;var my=run;S.checking=true;banner();document.getElementById('check').focus();
+  setTimeout(function(){if(my!=run)return;S.checking=false;S.tries++;if(S.tries>1){begin();draw('sync');live.textContent='Sync is back. Sending your changes'}else{banner();document.getElementById('check').focus();live.textContent='Sync is still down'}},800)}
+ else if(d.v){S.view='edit';S.id=+d.v;var v=vis(S.id);S.dt=v.time;S.dn=v.note;S.err='';draw('h')}
+ else if(/^tolist/.test(id)){S.view='list';draw('h')}
+ else if(/^decide/.test(id)){S.view='conflicts';draw('h')}
+ else if(id=='save'){var m=S.dt.trim().match(/^([01]?\d|2[0-3])[:.h]?([0-5]\d)$/);if(!m){S.err='Enter the time like 14:30.';draw('time');return}
+  var x=vis(S.id),t=('0'+m[1]).slice(-2)+':'+m[2];if(S.cf.length==0||S.m!='conf'){if(x.time!=t||x.note!=S.dn)x.ch=S.m=='offline'||S.m=='sending'?true:x.ch}
+  if(x.time!=t||x.note!=S.dn)x.ed=true;x.time=t;x.note=S.dn;S.view='list';if(S.cf.some(function(c){return c.v==x.id&&c.st!='done'})){fill(x);S.view='conflicts'}draw('h');live.textContent=S.m=='offline'?'Saved on this device':'Saved'}
+ else if(d.pick){S.cf[+d.i].pick=d.pick;sendPick(+d.i)}
+ else if(d.retry)sendPick(+d.retry);
+ else if(d.re){var c=S.cf[+d.re];c.st='';c.pick='';draw('mine'+d.re)}});
+document.addEventListener('input',function(e){if(e.target.id=='time')S.dt=e.target.value;if(e.target.id=='note')S.dn=e.target.value});
+document.getElementById('rev').hidden=!/[?&]review/.test(location.search);
+start((location.search.match(/state=([a-z-]+)/)||[])[1]||'offline');
+</script>
+</body></html>

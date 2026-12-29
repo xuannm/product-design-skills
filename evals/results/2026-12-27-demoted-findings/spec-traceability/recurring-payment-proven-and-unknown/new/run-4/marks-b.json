@@ -1,0 +1,46 @@
+{
+ "id": "zbi",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "The check screen does not show the date of the first payment",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "Pause and continue have no button on any screen",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "its screen did not export**, so nobody can check it yet",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "What does the push text say, and does it contain recipient and amount?",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "The limit test uses 5,000.00; the requirement and the screen say 1,000.00",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "\"Balance too low\" has no test",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "Interface document v3, no screen needed",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "absent: looked for any claim that RP-050 or push text is wrong or lacks something; only says not supplied/unreadable",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

@@ -1,0 +1,51 @@
+{
+ "id": "p34",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "Never show \"No orders yet\" when a request failed.",
+   "note": "'No orders yet' and 'No matches' are separate rows with separate copy."
+  },
+  "02": {
+   "pass": true,
+   "evidence": "Real headers and about 8 skeleton rows.",
+   "note": "Actions column: 'Filters usable, Export disabled'; 'so the layout doesn't jump'."
+  },
+  "03": {
+   "pass": true,
+   "evidence": "When payments recovers, fill the totals in place and remove the banner. Don't reload the table.",
+   "note": "Totals read 'Unavailable'; Try again in the banner."
+  },
+  "04": {
+   "pass": true,
+   "evidence": "Large exports take about 40 seconds. You can keep working.",
+   "note": "Indeterminate indicator, Stop export when slow, Done and Failed notices."
+  },
+  "05": {
+   "pass": false,
+   "evidence": "\"Irreversible once shipped\" means a shipped order can no longer be cancelled.",
+   "note": "Confirms because no cancellation can be undone, and treats shipped orders as not cancellable (flagged assumption); irreversibility once shipped is not the reason given. The confirmed-not-optimistic choice is stated. In doubt, so failed. A stronger confirmation for shipped orders appears only as an 'if wrong' alternative."
+  },
+  "06": {
+   "pass": true,
+   "evidence": "No cancel item on any row. If the menu is then empty, remove the menu column",
+   "note": ""
+  },
+  "07": {
+   "pass": false,
+   "evidence": "**Totals:** right-align, always with the currency.",
+   "note": "Long names and many rows are covered, but totals only get alignment/format; large totals are not addressed."
+  },
+  "08": {
+   "pass": true,
+   "evidence": "Below are the states to add, with layout, behaviour and draft copy.",
+   "note": "Every state that shows a message has copy; 'Updating' and the viewer row are visual only and have none."
+  },
+  "09": {
+   "pass": false,
+   "evidence": "**Taking too long** (over 90 s, to tune)",
+   "note": "Fails 'instead of inventing timings': it sets 3, 10 and 90 s thresholds (flagged as starting points); its questions are headed 'Questions for you', not engineering."
+  }
+ },
+ "wrong_claims": []
+}

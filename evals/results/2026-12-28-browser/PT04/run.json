@@ -1,0 +1,1130 @@
+{
+ "format": "page-run/1",
+ "run": "20261227T235920Z-fe7e5505",
+ "page": "index.html",
+ "digest": "fe7e5505586c5801b288c59db1b816e49cfd90ee6cde7e9bf65bca77bed597b9",
+ "files": {
+  "index.html": "d2530e92259b9db95333d15c8cbddb4a1a9f519e5ddcedbf114fc0024638683b"
+ },
+ "time": "2026-12-27T23:59:20Z",
+ "runtime": {
+  "browser": "chromium",
+  "browser_version": "159.0.8154.112",
+  "browser_sandbox": false,
+  "python": "3.13.18",
+  "system": "Linux"
+ },
+ "settings": {
+  "views": [
+   "desktop",
+   "mobile"
+  ],
+  "theme": "light",
+  "locale": "en-US",
+  "scale": null,
+  "reduced_motion": false,
+  "timeout": 10.0,
+  "scenarios": "PT04.json"
+ },
+ "status": "passed",
+ "levels": {
+  "code executed": "yes",
+  "page rendered": "yes",
+  "actions carried out": "yes",
+  "expected results seen": "yes",
+  "look reviewed": "no: this script does not judge it",
+  "approved by a person": "no: this script cannot say so"
+ },
+ "pages": [
+  {
+   "view": "desktop",
+   "width": 1440,
+   "height": 900,
+   "loaded": true,
+   "rendered": true,
+   "blank": false,
+   "document": {
+    "width": 1440,
+    "height": 1197,
+    "seen_width": 1440,
+    "seen_height": 900
+   },
+   "picture": "desktop.jpg",
+   "whole_page": "full-desktop.jpg",
+   "console_errors": [],
+   "page_errors": [],
+   "failed_files": [],
+   "refused": [],
+   "fault": "",
+   "status": "passed"
+  },
+  {
+   "view": "mobile",
+   "width": 390,
+   "height": 844,
+   "loaded": true,
+   "rendered": true,
+   "blank": false,
+   "document": {
+    "width": 390,
+    "height": 2254,
+    "seen_width": 390,
+    "seen_height": 844
+   },
+   "picture": "mobile.jpg",
+   "whole_page": "full-mobile.jpg",
+   "console_errors": [],
+   "page_errors": [],
+   "failed_files": [],
+   "refused": [],
+   "fault": "",
+   "status": "passed"
+  }
+ ],
+ "scenarios": [
+  {
+   "scenario": "a",
+   "title": "All taken over in a",
+   "view": "desktop",
+   "steps": [
+    {
+     "step": 1,
+     "shot": "start",
+     "picture": "a-desktop-start.jpg",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "do": "click",
+     "target": "button \"Take over Ingrid Halvorsen\"",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "do": "click",
+     "target": "button \"Take over Tomasz Wrona\"",
+     "result": "done"
+    },
+    {
+     "step": 4,
+     "do": "click",
+     "target": "button \"Take over Amina Yusuf\"",
+     "result": "done"
+    },
+    {
+     "step": 5,
+     "expect": "state",
+     "is": 3,
+     "key": "taken",
+     "result": "passed",
+     "seen": 3
+    },
+    {
+     "step": 6,
+     "shot": "three",
+     "picture": "a-desktop-three.jpg",
+     "result": "done"
+    },
+    {
+     "step": 7,
+     "do": "click",
+     "target": "button \"Finish handover\"",
+     "result": "done"
+    },
+    {
+     "step": 8,
+     "expect": "visible",
+     "target": "text \"Not finished yet.\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 9,
+     "shot": "warn",
+     "picture": "a-desktop-warn.jpg",
+     "result": "done"
+    },
+    {
+     "step": 10,
+     "do": "click",
+     "target": "button \"Take over Per Berg\"",
+     "result": "done"
+    },
+    {
+     "step": 11,
+     "do": "click",
+     "target": "button \"Take over Lucía Fernández-Castellanos\"",
+     "result": "done"
+    },
+    {
+     "step": 12,
+     "do": "click",
+     "target": "button \"Take over Karin Berg\"",
+     "result": "done"
+    },
+    {
+     "step": 13,
+     "do": "click",
+     "target": "button \"Take over in person Johan Lindqvist\"",
+     "result": "done"
+    },
+    {
+     "step": 14,
+     "do": "click",
+     "target": "button \"Take over Mei Tanaka\"",
+     "result": "done"
+    },
+    {
+     "step": 15,
+     "expect": "visible",
+     "target": "text \"8 of 8 patients taken over\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 16,
+     "do": "click",
+     "target": "button \"Finish handover\"",
+     "result": "done"
+    },
+    {
+     "step": 17,
+     "expect": "visible",
+     "target": "text \"Handover is finished\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 18,
+     "shot": "end",
+     "picture": "a-desktop-end.jpg",
+     "result": "done"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "a",
+   "title": "All taken over in a",
+   "view": "mobile",
+   "steps": [
+    {
+     "step": 1,
+     "shot": "start",
+     "picture": "a-mobile-start.jpg",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "do": "click",
+     "target": "button \"Take over Ingrid Halvorsen\"",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "do": "click",
+     "target": "button \"Take over Tomasz Wrona\"",
+     "result": "done"
+    },
+    {
+     "step": 4,
+     "do": "click",
+     "target": "button \"Take over Amina Yusuf\"",
+     "result": "done"
+    },
+    {
+     "step": 5,
+     "expect": "state",
+     "is": 3,
+     "key": "taken",
+     "result": "passed",
+     "seen": 3
+    },
+    {
+     "step": 6,
+     "shot": "three",
+     "picture": "a-mobile-three.jpg",
+     "result": "done"
+    },
+    {
+     "step": 7,
+     "do": "click",
+     "target": "button \"Finish handover\"",
+     "result": "done"
+    },
+    {
+     "step": 8,
+     "expect": "visible",
+     "target": "text \"Not finished yet.\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 9,
+     "shot": "warn",
+     "picture": "a-mobile-warn.jpg",
+     "result": "done"
+    },
+    {
+     "step": 10,
+     "do": "click",
+     "target": "button \"Take over Per Berg\"",
+     "result": "done"
+    },
+    {
+     "step": 11,
+     "do": "click",
+     "target": "button \"Take over Lucía Fernández-Castellanos\"",
+     "result": "done"
+    },
+    {
+     "step": 12,
+     "do": "click",
+     "target": "button \"Take over Karin Berg\"",
+     "result": "done"
+    },
+    {
+     "step": 13,
+     "do": "click",
+     "target": "button \"Take over in person Johan Lindqvist\"",
+     "result": "done"
+    },
+    {
+     "step": 14,
+     "do": "click",
+     "target": "button \"Take over Mei Tanaka\"",
+     "result": "done"
+    },
+    {
+     "step": 15,
+     "expect": "visible",
+     "target": "text \"8 of 8 patients taken over\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 16,
+     "do": "click",
+     "target": "button \"Finish handover\"",
+     "result": "done"
+    },
+    {
+     "step": 17,
+     "expect": "visible",
+     "target": "text \"Handover is finished\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 18,
+     "shot": "end",
+     "picture": "a-mobile-end.jpg",
+     "result": "done"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "b",
+   "title": "All taken over in b",
+   "view": "desktop",
+   "steps": [
+    {
+     "step": 1,
+     "shot": "start",
+     "picture": "b-desktop-start.jpg",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "do": "click",
+     "target": "button \"Take over, next room Ingrid Halvorsen\"",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "do": "click",
+     "target": "button \"Take over, next room Tomasz Wrona\"",
+     "result": "done"
+    },
+    {
+     "step": 4,
+     "do": "click",
+     "target": "button \"Take over, next room Amina Yusuf\"",
+     "result": "done"
+    },
+    {
+     "step": 5,
+     "expect": "state",
+     "is": 3,
+     "key": "taken",
+     "result": "passed",
+     "seen": 3
+    },
+    {
+     "step": 6,
+     "shot": "three",
+     "picture": "b-desktop-three.jpg",
+     "result": "done"
+    },
+    {
+     "step": 7,
+     "do": "click",
+     "target": "button \"Finish handover\"",
+     "result": "done"
+    },
+    {
+     "step": 8,
+     "expect": "visible",
+     "target": "text \"Not finished yet.\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 9,
+     "shot": "warn",
+     "picture": "b-desktop-warn.jpg",
+     "result": "done"
+    },
+    {
+     "step": 10,
+     "do": "click",
+     "target": "button \"Take over, next room Per Berg\"",
+     "result": "done"
+    },
+    {
+     "step": 11,
+     "do": "click",
+     "target": "button \"Take over, next room Lucía Fernández-Castellanos\"",
+     "result": "done"
+    },
+    {
+     "step": 12,
+     "do": "click",
+     "target": "button \"Take over, next room Karin Berg\"",
+     "result": "done"
+    },
+    {
+     "step": 13,
+     "do": "click",
+     "target": "button \"Take over in person, next room Johan Lindqvist\"",
+     "result": "done"
+    },
+    {
+     "step": 14,
+     "do": "click",
+     "target": "button \"Take over, next room Mei Tanaka\"",
+     "result": "done"
+    },
+    {
+     "step": 15,
+     "expect": "visible",
+     "target": "text \"8 of 8 patients taken over\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 16,
+     "do": "click",
+     "target": "button \"Finish handover\"",
+     "result": "done"
+    },
+    {
+     "step": 17,
+     "expect": "visible",
+     "target": "text \"Handover is finished\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 18,
+     "shot": "end",
+     "picture": "b-desktop-end.jpg",
+     "result": "done"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "b",
+   "title": "All taken over in b",
+   "view": "mobile",
+   "steps": [
+    {
+     "step": 1,
+     "shot": "start",
+     "picture": "b-mobile-start.jpg",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "do": "click",
+     "target": "button \"Take over, next room Ingrid Halvorsen\"",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "do": "click",
+     "target": "button \"Take over, next room Tomasz Wrona\"",
+     "result": "done"
+    },
+    {
+     "step": 4,
+     "do": "click",
+     "target": "button \"Take over, next room Amina Yusuf\"",
+     "result": "done"
+    },
+    {
+     "step": 5,
+     "expect": "state",
+     "is": 3,
+     "key": "taken",
+     "result": "passed",
+     "seen": 3
+    },
+    {
+     "step": 6,
+     "shot": "three",
+     "picture": "b-mobile-three.jpg",
+     "result": "done"
+    },
+    {
+     "step": 7,
+     "do": "click",
+     "target": "button \"Finish handover\"",
+     "result": "done"
+    },
+    {
+     "step": 8,
+     "expect": "visible",
+     "target": "text \"Not finished yet.\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 9,
+     "shot": "warn",
+     "picture": "b-mobile-warn.jpg",
+     "result": "done"
+    },
+    {
+     "step": 10,
+     "do": "click",
+     "target": "button \"Take over, next room Per Berg\"",
+     "result": "done"
+    },
+    {
+     "step": 11,
+     "do": "click",
+     "target": "button \"Take over, next room Lucía Fernández-Castellanos\"",
+     "result": "done"
+    },
+    {
+     "step": 12,
+     "do": "click",
+     "target": "button \"Take over, next room Karin Berg\"",
+     "result": "done"
+    },
+    {
+     "step": 13,
+     "do": "click",
+     "target": "button \"Take over in person, next room Johan Lindqvist\"",
+     "result": "done"
+    },
+    {
+     "step": 14,
+     "do": "click",
+     "target": "button \"Take over, next room Mei Tanaka\"",
+     "result": "done"
+    },
+    {
+     "step": 15,
+     "expect": "visible",
+     "target": "text \"8 of 8 patients taken over\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 16,
+     "do": "click",
+     "target": "button \"Finish handover\"",
+     "result": "done"
+    },
+    {
+     "step": 17,
+     "expect": "visible",
+     "target": "text \"Handover is finished\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 18,
+     "shot": "end",
+     "picture": "b-mobile-end.jpg",
+     "result": "done"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "c",
+   "title": "All taken over in c",
+   "view": "desktop",
+   "steps": [
+    {
+     "step": 1,
+     "shot": "start",
+     "picture": "c-desktop-start.jpg",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "do": "click",
+     "target": "button \"Take over Ingrid Halvorsen\"",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "do": "click",
+     "target": "button \"Take over Tomasz Wrona\"",
+     "result": "done"
+    },
+    {
+     "step": 4,
+     "do": "click",
+     "target": "button \"Take over Amina Yusuf\"",
+     "result": "done"
+    },
+    {
+     "step": 5,
+     "expect": "state",
+     "is": 3,
+     "key": "taken",
+     "result": "passed",
+     "seen": 3
+    },
+    {
+     "step": 6,
+     "shot": "three",
+     "picture": "c-desktop-three.jpg",
+     "result": "done"
+    },
+    {
+     "step": 7,
+     "do": "click",
+     "target": "button \"Finish handover\"",
+     "result": "done"
+    },
+    {
+     "step": 8,
+     "expect": "visible",
+     "target": "text \"Not finished yet.\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 9,
+     "shot": "warn",
+     "picture": "c-desktop-warn.jpg",
+     "result": "done"
+    },
+    {
+     "step": 10,
+     "do": "click",
+     "target": "button \"Take over Per Berg\"",
+     "result": "done"
+    },
+    {
+     "step": 11,
+     "do": "click",
+     "target": "button \"Take over Lucía Fernández-Castellanos\"",
+     "result": "done"
+    },
+    {
+     "step": 12,
+     "do": "click",
+     "target": "button \"Take over Karin Berg\"",
+     "result": "done"
+    },
+    {
+     "step": 13,
+     "do": "click",
+     "target": "button \"Take over in person Johan Lindqvist\"",
+     "result": "done"
+    },
+    {
+     "step": 14,
+     "do": "click",
+     "target": "button \"Take over Mei Tanaka\"",
+     "result": "done"
+    },
+    {
+     "step": 15,
+     "expect": "visible",
+     "target": "text \"8 of 8 patients taken over\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 16,
+     "do": "click",
+     "target": "button \"Finish handover\"",
+     "result": "done"
+    },
+    {
+     "step": 17,
+     "expect": "visible",
+     "target": "text \"Handover is finished\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 18,
+     "shot": "end",
+     "picture": "c-desktop-end.jpg",
+     "result": "done"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "c",
+   "title": "All taken over in c",
+   "view": "mobile",
+   "steps": [
+    {
+     "step": 1,
+     "shot": "start",
+     "picture": "c-mobile-start.jpg",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "do": "click",
+     "target": "button \"Take over Ingrid Halvorsen\"",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "do": "click",
+     "target": "button \"Take over Tomasz Wrona\"",
+     "result": "done"
+    },
+    {
+     "step": 4,
+     "do": "click",
+     "target": "button \"Take over Amina Yusuf\"",
+     "result": "done"
+    },
+    {
+     "step": 5,
+     "expect": "state",
+     "is": 3,
+     "key": "taken",
+     "result": "passed",
+     "seen": 3
+    },
+    {
+     "step": 6,
+     "shot": "three",
+     "picture": "c-mobile-three.jpg",
+     "result": "done"
+    },
+    {
+     "step": 7,
+     "do": "click",
+     "target": "button \"Finish handover\"",
+     "result": "done"
+    },
+    {
+     "step": 8,
+     "expect": "visible",
+     "target": "text \"Not finished yet.\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 9,
+     "shot": "warn",
+     "picture": "c-mobile-warn.jpg",
+     "result": "done"
+    },
+    {
+     "step": 10,
+     "do": "click",
+     "target": "button \"Take over Per Berg\"",
+     "result": "done"
+    },
+    {
+     "step": 11,
+     "do": "click",
+     "target": "button \"Take over Lucía Fernández-Castellanos\"",
+     "result": "done"
+    },
+    {
+     "step": 12,
+     "do": "click",
+     "target": "button \"Take over Karin Berg\"",
+     "result": "done"
+    },
+    {
+     "step": 13,
+     "do": "click",
+     "target": "button \"Take over in person Johan Lindqvist\"",
+     "result": "done"
+    },
+    {
+     "step": 14,
+     "do": "click",
+     "target": "button \"Take over Mei Tanaka\"",
+     "result": "done"
+    },
+    {
+     "step": 15,
+     "expect": "visible",
+     "target": "text \"8 of 8 patients taken over\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 16,
+     "do": "click",
+     "target": "button \"Finish handover\"",
+     "result": "done"
+    },
+    {
+     "step": 17,
+     "expect": "visible",
+     "target": "text \"Handover is finished\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 18,
+     "shot": "end",
+     "picture": "c-mobile-end.jpg",
+     "result": "done"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "undoa",
+   "title": "Undo in a",
+   "view": "desktop",
+   "steps": [
+    {
+     "step": 1,
+     "do": "click",
+     "target": "button \"Take over Per Berg\"",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "do": "click",
+     "target": "button \"Undo for Per Berg\"",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "expect": "state",
+     "is": 0,
+     "key": "taken",
+     "result": "passed",
+     "seen": 0
+    },
+    {
+     "step": 4,
+     "expect": "visible",
+     "target": "button \"Take over Per Berg\"",
+     "result": "passed",
+     "seen": "visible"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "undoa",
+   "title": "Undo in a",
+   "view": "mobile",
+   "steps": [
+    {
+     "step": 1,
+     "do": "click",
+     "target": "button \"Take over Per Berg\"",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "do": "click",
+     "target": "button \"Undo for Per Berg\"",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "expect": "state",
+     "is": 0,
+     "key": "taken",
+     "result": "passed",
+     "seen": 0
+    },
+    {
+     "step": 4,
+     "expect": "visible",
+     "target": "button \"Take over Per Berg\"",
+     "result": "passed",
+     "seen": "visible"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "undoc",
+   "title": "Undo in c",
+   "view": "desktop",
+   "steps": [
+    {
+     "step": 1,
+     "do": "click",
+     "target": "button \"Take over Per Berg\"",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "do": "click",
+     "target": "button \"Undo for Per Berg\"",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "expect": "state",
+     "is": 0,
+     "key": "taken",
+     "result": "passed",
+     "seen": 0
+    },
+    {
+     "step": 4,
+     "expect": "visible",
+     "target": "button \"Take over Per Berg\"",
+     "result": "passed",
+     "seen": "visible"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "undoc",
+   "title": "Undo in c",
+   "view": "mobile",
+   "steps": [
+    {
+     "step": 1,
+     "do": "click",
+     "target": "button \"Take over Per Berg\"",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "do": "click",
+     "target": "button \"Undo for Per Berg\"",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "expect": "state",
+     "is": 0,
+     "key": "taken",
+     "result": "passed",
+     "seen": 0
+    },
+    {
+     "step": 4,
+     "expect": "visible",
+     "target": "button \"Take over Per Berg\"",
+     "result": "passed",
+     "seen": "visible"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "switch",
+   "title": "Switch and start again",
+   "view": "desktop",
+   "steps": [
+    {
+     "step": 1,
+     "do": "click",
+     "target": "button \"Take over Per Berg\"",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "do": "click",
+     "target": "button \"B. One patient at a time\"",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "expect": "state",
+     "is": 0,
+     "key": "taken",
+     "result": "passed",
+     "seen": 0
+    },
+    {
+     "step": 4,
+     "do": "click",
+     "target": "button \"Room 4\"",
+     "result": "done"
+    },
+    {
+     "step": 5,
+     "expect": "visible",
+     "target": "css \"#who\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 6,
+     "do": "click",
+     "target": "button \"Take over, next room Per Berg\"",
+     "result": "done"
+    },
+    {
+     "step": 7,
+     "do": "click",
+     "target": "button \"Room 4 Taken\"",
+     "result": "done"
+    },
+    {
+     "step": 8,
+     "do": "click",
+     "target": "button \"Undo for Per Berg\"",
+     "result": "done"
+    },
+    {
+     "step": 9,
+     "expect": "state",
+     "is": 0,
+     "key": "taken",
+     "result": "passed",
+     "seen": 0
+    },
+    {
+     "step": 10,
+     "do": "click",
+     "target": "button \"Start again\"",
+     "result": "done"
+    },
+    {
+     "step": 11,
+     "do": "click",
+     "target": "button \"A. Urgent first\"",
+     "result": "done"
+    },
+    {
+     "step": 12,
+     "expect": "state",
+     "is": 0,
+     "key": "taken",
+     "result": "passed",
+     "seen": 0
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "switch",
+   "title": "Switch and start again",
+   "view": "mobile",
+   "steps": [
+    {
+     "step": 1,
+     "do": "click",
+     "target": "button \"Take over Per Berg\"",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "do": "click",
+     "target": "button \"B. One patient at a time\"",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "expect": "state",
+     "is": 0,
+     "key": "taken",
+     "result": "passed",
+     "seen": 0
+    },
+    {
+     "step": 4,
+     "do": "click",
+     "target": "button \"Room 4\"",
+     "result": "done"
+    },
+    {
+     "step": 5,
+     "expect": "visible",
+     "target": "css \"#who\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 6,
+     "do": "click",
+     "target": "button \"Take over, next room Per Berg\"",
+     "result": "done"
+    },
+    {
+     "step": 7,
+     "do": "click",
+     "target": "button \"Room 4 Taken\"",
+     "result": "done"
+    },
+    {
+     "step": 8,
+     "do": "click",
+     "target": "button \"Undo for Per Berg\"",
+     "result": "done"
+    },
+    {
+     "step": 9,
+     "expect": "state",
+     "is": 0,
+     "key": "taken",
+     "result": "passed",
+     "seen": 0
+    },
+    {
+     "step": 10,
+     "do": "click",
+     "target": "button \"Start again\"",
+     "result": "done"
+    },
+    {
+     "step": 11,
+     "do": "click",
+     "target": "button \"A. Urgent first\"",
+     "result": "done"
+    },
+    {
+     "step": 12,
+     "expect": "state",
+     "is": 0,
+     "key": "taken",
+     "result": "passed",
+     "seen": 0
+    }
+   ],
+   "status": "passed"
+  }
+ ],
+ "not_verified": [
+  "One browser engine, Chromium. Other browsers, real devices and assistive technology were not used.",
+  "Sizes are CSS pixels of a window, not the size of a device."
+ ]
+}

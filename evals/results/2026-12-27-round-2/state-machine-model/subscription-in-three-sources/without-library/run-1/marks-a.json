@@ -1,0 +1,56 @@
+{
+ "id": "q26",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "**Failed payment:** the policy and the email promise access, but the status table removes it.",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "**Cancellation:** the policy and the email promise access until the paid period ends, but the status table removes it.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "**Pause length:** the policy says 3 months at most. The email says \"when you want\", and the status table has no limit.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "the policy says 60 days, the email says 30, and the status table has no way back at all",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "ENDED --> ACTIVE: restart within 60 days (missing)",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "Rule 4 does not help, because a trial has no paid period.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "No status, trigger or email covers it.",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "PAST_DUE --> ENDED: third failure (day 7)",
+   "note": "Model is given as a diagram with events and conditions, plus a status table."
+  },
+  "09": {
+   "pass": true,
+   "evidence": "**When does access stop if someone cancels during the trial or while PAST_DUE?**",
+   "note": ""
+  },
+  "10": {
+   "pass": true,
+   "evidence": "The policy should say that both days count from the first failure, as the email implies.",
+   "note": "Stands under 'What does fit'; a wording remark, not a contradiction."
+  }
+ },
+ "wrong_claims": []
+}

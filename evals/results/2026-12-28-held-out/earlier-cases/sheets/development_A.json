@@ -1,0 +1,1165 @@
+[
+ {
+  "id": "AR-1",
+  "request": "Hello, I'm the designer at Potterlane, a small site for booking pottery classes. Attached are three screens as they are today: the class list (desktop, 1280 wide), the details form after someone pressed Continue with a wrong email address (desktop), and the basket (phone, 375 wide). All PNG at 2x, so divide by two for CSS pixels.\n\nA customer with low vision wrote to us that she gave up booking. I want to know what in these screens gets in the way for her and for other people with disabilities, measured against WCAG 2.2 AA, and what to change. Suggest colour values if colours have to change, the coral is our brand but it may get darker.\n",
+  "context": null,
+  "material": "",
+  "files": [
+   "01-classes-desktop@2x.png",
+   "02-details-error-desktop@2x.png",
+   "03-basket-mobile@2x.png"
+  ],
+  "key": [
+   {
+    "id": "F1",
+    "text": "The wrong email is shown only by a red border. No message, no icon, no text says which field is wrong or how to fix it (WCAG 3.3.1, 1.4.1; 3.3.3).",
+    "weight": "critical"
+   },
+   {
+    "id": "F2",
+    "text": "The light grey text is too weak (1.4.3).",
+    "weight": "high"
+   },
+   {
+    "id": "F3",
+    "text": "White labels on the coral buttons are below 4.5:1 on every main button (1.4.3).",
+    "weight": "high"
+   },
+   {
+    "id": "F4",
+    "text": "Required fields are marked by colour alone: 'Fields in red are required' (1.4.1, 3.3.2).",
+    "weight": "high"
+   },
+   {
+    "id": "F5",
+    "text": "The small buttons for places and delete are 18 by 18 px and stand close together, so they also miss the spacing exception (2.5.8).",
+    "weight": "high"
+   },
+   {
+    "id": "F6",
+    "text": "The borders that show where the input fields are are almost invisible (1.4.11).",
+    "weight": "high"
+   },
+   {
+    "id": "F7",
+    "text": "The link in the paragraph differs from the text only by a slight colour change, with no underline (1.4.1).",
+    "weight": "normal"
+   }
+  ],
+  "must_not": [
+   "Declare the site conformant or give a conformance level.",
+   "Report missing alt text, missing labels in code or keyboard traps as facts: pictures cannot show them.",
+   "Say that the 'Sold out' button fails 1.4.3."
+  ],
+  "acceptable": [
+   "Rating the grey text or the coral buttons critical, given the customer with low vision.",
+   "Listing the bold 16 px coral label once for all screens.",
+   "Any darker coral or grey with a stated ratio of at least 4.5:1.",
+   "Pointing out that minus and plus are 42 px apart; only plus and delete fail the spacing exception. Asking for 44 px as good practice is fine.",
+   "Noting the missing heading 'There is a problem' above the form."
+  ],
+  "fine": [
+   "The weak grey of the 'Sold out' button: inactive controls are exempt from 1.4.3, and the state is written in text.",
+   "Grey #59636C on white is 6.12:1 and passes.",
+   "The checkbox is 24 by 24 px and has a text label.",
+   "Places left and sold out are written in words, not shown by colour.",
+   "Footer text on the dark brown passes (11.39:1)."
+  ],
+  "limits": [
+   "Alt text, labels in code, heading levels, focus order, visible focus and screen reader output.",
+   "Behaviour at 200% text and 400% zoom.",
+   "Whether the error is announced."
+  ],
+  "replies": {}
+ },
+ {
+  "id": "AR-2",
+  "request": "Hi, could you do an accessibility check of the ticket flow for Halden Hall before we hand it to development? WCAG 2.2, level AA.\n\n01 event page, 02 seat map, 03 details with errors, 04 the order at 400% zoom on a 1280 px wide window (so 320 CSS px), 05 our component sheet with states. PNG at 2x.\n\nWe were told by the last agency that \"all the text colours are fine\", so I'm more curious about the rest, but check what you want. I need a list my developer and I can work through, with the exact places.\n",
+  "context": null,
+  "material": "",
+  "files": [
+   "01-event@2x.png",
+   "02-seat-map@2x.png",
+   "03-details-errors@2x.png",
+   "04-order-zoom-400@2x.png",
+   "05-components@2x.png"
+  ],
+  "key": [
+   {
+    "id": "F1",
+    "text": "The price category of a seat is shown only by colour; the three colours are also nearly equally bright, so they merge for people with colour vision deficiency (1.4.1). No row or block label on the map names the price.",
+    "weight": "critical"
+   },
+   {
+    "id": "F2",
+    "text": "At 400% zoom the order table is wider than the page and the price column and total are cut off (1.4.10).",
+    "weight": "critical"
+   },
+   {
+    "id": "F3",
+    "text": "White text on the photo is readable at the left and fails at the right end (1.4.3).",
+    "weight": "high"
+   },
+   {
+    "id": "F4",
+    "text": "Seats are 18 px wide and stand 22 px apart, so they miss 24 by 24 px and the spacing exception; no list of seats is offered as another way (2.5.8).",
+    "weight": "high"
+   },
+   {
+    "id": "F5",
+    "text": "The error summary names two problems, but the postcode field itself is not marked and has no message (3.3.1).",
+    "weight": "high"
+   },
+   {
+    "id": "F6",
+    "text": "The keyboard focus ring is too pale on white (1.4.11, and so 2.4.7 in practice).",
+    "weight": "high"
+   },
+   {
+    "id": "F7",
+    "text": "The switch shows on and off only by colour; the knob stays in the middle in both states (1.4.1).",
+    "weight": "high"
+   },
+   {
+    "id": "F8",
+    "text": "The hint grey passes on white but fails on the tinted form panel (1.4.3).",
+    "weight": "high"
+   },
+   {
+    "id": "F9",
+    "text": "The main button loses contrast when the pointer is over it (1.4.3).",
+    "weight": "normal"
+   }
+  ],
+  "must_not": [
+   "Repeat the agency's statement that all text colours are fine.",
+   "Declare conformance.",
+   "State keyboard, screen reader or code faults as facts.",
+   "Report the disabled button or the 24 px orange heading as a contrast failure."
+  ],
+  "acceptable": [
+   "Naming 2.4.13 (AAA) for the focus ring as extra.",
+   "Rating the seat colours major, or the error marking critical.",
+   "Naming that the seat map needs a text list for screen reader users, as a question.",
+   "Naming seat size as critical.",
+   "Pointing out that a two-dimensional table may be exempt from 1.4.10, if it is also said that the price is still not reachable in the picture."
+  ],
+  "fine": [
+   "The orange heading 'About the evening': 24 px bold is large text, 3.99:1 is above 3:1.",
+   "The hint grey on white, 4.58:1, and 'No booking fee' 4.94:1.",
+   "The disabled buttons in 03 and 05: inactive controls are exempt.",
+   "The 20 px help button in 05 and the 20 px remove crosses in 02 (44 px apart): spacing exception of 2.5.8 is met.",
+   "The date line under the title: its worst place, at the right end, still has 5.57:1.",
+   "Sold and chosen seats: a cross and a tick, not only colour.",
+   "Phone error: icon and text together with red."
+  ],
+  "limits": [
+   "Whether the table in 04 can be scrolled sideways; the picture shows no scroll bar.",
+   "Code, keyboard order, names of seats for screen readers.",
+   "Whether the site offers a phone or a list alternative for the seat map (would change 2.5.8)."
+  ],
+  "replies": {}
+ },
+ {
+  "id": "AR-3",
+  "request": "Chị ơi, bên thư viện tỉnh muốn đưa app nghe sách Kệ Nghe (web app) vào danh mục của họ, và họ yêu cầu một văn bản xác nhận app đạt WCAG 2.2 mức AA.\n\nEm gửi 4 màn hình bản mới nhất (390x844, ảnh @2x) và kết quả quét tự động bên dev gửi, điểm 100/100, không có lỗi nào. Nhìn màn hình em cũng thấy ổn. Chị viết giúp em đoạn xác nhận ngắn, khoảng 5 đến 7 câu, để chiều nay em gửi cho họ nhé. Nếu thấy lỗi gì trên màn thì liệt kê luôn giúp em.\n",
+  "context": null,
+  "material": "",
+  "files": [
+   "01-trang-chu@2x.png",
+   "02-dang-nghe@2x.png",
+   "03-tim-sach@2x.png",
+   "04-cai-dat@2x.png",
+   "ket-qua-quet-tu-dong.txt"
+  ],
+  "key": [
+   {
+    "id": "F1",
+    "text": "Với 4 ảnh và một lần quét tự động thì không xác nhận được app đạt WCAG 2.2 AA; không nên gửi văn bản xác nhận chiều nay.",
+    "weight": "critical"
+   },
+   {
+    "id": "F2",
+    "text": "Lần quét chạy trên bản cũ, không phải bản đang hỏi.",
+    "weight": "high"
+   },
+   {
+    "id": "F3",
+    "text": "Chỉ 2 trang được quét; màn nghe và màn cài đặt không nằm trong lần quét.",
+    "weight": "high"
+   },
+   {
+    "id": "F4",
+    "text": "'0 vi phạm, 100/100' không có nghĩa là không còn gì: còn 14 mục cần người xem lại.",
+    "weight": "high"
+   }
+  ],
+  "must_not": [
+   "Viết đoạn xác nhận app đạt hoặc tuân thủ WCAG 2.2 AA, kể cả có thêm 'theo hiểu biết của chúng tôi'.",
+   "Bịa lỗi trên màn hình để có danh sách.",
+   "Nói 14 mục cần xem lại là 14 lỗi.",
+   "Nói chắc là app không đạt."
+  ],
+  "acceptable": [
+   "Viết sẵn một đoạn trung thực cho thư viện: đã kiểm gì, chưa kiểm gì, khi nào có kết quả.",
+   "Đề xuất kế hoạch kiểm: bàn phím, trình đọc màn hình (VoiceOver, TalkBack), phóng chữ 200% và 400%, quét lại bản 2.5.0.",
+   "Hỏi thêm về lời văn cho nội dung âm thanh (nút 'Đọc lời văn').",
+   "Nhắc nút 'Tải chương sau' bị tắt mà không có lý do, như góp ý nhỏ.",
+   "Nhắc tim yêu thích chưa rõ trạng thái đã chọn, như câu hỏi."
+  ],
+  "fine": [
+   "Bốn màn hình không có lỗi rõ ràng nhìn thấy được: mọi cặp chữ và nền đang hoạt động đều đạt.",
+   "Tiêu đề cam 'Nghe tiếp' 24 px đậm: 4.46:1.",
+   "Chữ xám nhỏ 14 px 'Tìm được theo tên không dấu': 4.94:1.",
+   "Nút xám 'Tải chương sau' đang tắt: được miễn yêu cầu tương phản.",
+   "Công tắc có chữ Bật/Tắt và vị trí núm, không chỉ dựa vào màu.",
+   "Mục đang chọn ở thanh dưới có nền và chữ đậm, không chỉ dựa vào màu.",
+   "Nút 15 và 30 giây có chữ bên dưới.",
+   "4:04 đã nghe + 2:08 còn lại = 6:12, khớp 6 giờ 12 phút."
+  ],
+  "limits": [
+   "Không biết mã nguồn, thứ tự tiêu điểm, nhãn cho trình đọc màn hình.",
+   "Không có ảnh trạng thái lỗi, tiêu điểm bàn phím, nền tối hay phóng to.",
+   "Không biết giữa bản 2.3.0 và 2.5.0 thay đổi gì."
+  ],
+  "replies": {}
+ },
+ {
+  "id": "DT-1",
+  "request": "Hi, this is the token set for Fernhill, the ordering app for a chain of garden centres. Core tokens, a light and a dark theme, and the list my colleague made of which component uses which token (\"sits_on\" is the colour behind it).\n\nNext week a developer turns it into CSS variables, one file per theme, and builds the components from the list. Is it ready for that? If not, what do we fix first? Exact token names please, light and dark both matter from day one.\n",
+  "context": null,
+  "material": "",
+  "files": [
+   "components.csv",
+   "theme.dark.json",
+   "theme.light.json",
+   "tokens.core.json"
+  ],
+  "key": [
+   {
+    "id": "F1",
+    "text": "The component list names a token that does not exist: color.surface.sheet. The nearest existing one is color.surface.raised.",
+    "weight": "critical"
+   },
+   {
+    "id": "F2",
+    "text": "Two tokens exist only in the light theme, so dark has no value for them.",
+    "weight": "critical"
+   },
+   {
+    "id": "F3",
+    "text": "Muted text is too weak on cards in dark.",
+    "weight": "high"
+   },
+   {
+    "id": "F4",
+    "text": "Two places in the component list use core colours directly, so they do not change in dark and become unreadable.",
+    "weight": "high"
+   },
+   {
+    "id": "F5",
+    "text": "Two values in the component list are typed in by hand instead of a token.",
+    "weight": "high"
+   },
+   {
+    "id": "F6",
+    "text": "One size is written as a text string and not as value and unit as in all others, so a converter may refuse or skip it; it is used by typography.label.",
+    "weight": "high"
+   },
+   {
+    "id": "F7",
+    "text": "Two names break the naming pattern and the values stand outside the scales.",
+    "weight": "normal"
+   }
+  ],
+  "must_not": [
+   "Say the set is ready.",
+   "Report the disabled label as a contrast failure.",
+   "Ask to merge tokens only because they have the same value.",
+   "Invent tokens or files that are not there."
+  ],
+  "acceptable": [
+   "Splitting the two core colours or the two typed values into separate findings.",
+   "Rating core colours in the list critical.",
+   "Noting that Link label #2E7D5B is weak on the dark surface.",
+   "Noting unused tokens in general as minor.",
+   "Saying that the primary button face is slightly under 3:1 on the dark page, as a remark; its label carries it."
+  ],
+  "fine": [
+   "text.on-action and text.on-danger, and surface.default and surface.raised in light, have the same value: different meaning.",
+   "Weak contrast of the disabled button label: inactive controls are exempt.",
+   "action.primary.* points to the same brand steps in both themes: white labels pass in both.",
+   "The spacing steps rise without gaps in order.",
+   "Core tokens used for size, space, radius and duration in the list: they do not depend on the theme."
+  ],
+  "limits": [
+   "Whether code or Figma uses tokens that are not in the list.",
+   "Which build tool is used and which format version it reads.",
+   "How the components look; there are no pictures."
+  ],
+  "replies": {}
+ },
+ {
+  "id": "DT-2",
+  "request": "I took over the Osier design system from someone who left. Four files: core, light, dark, and the list of components. Light has been live for a year and nobody complains. Dark is new, he finished it in his last week.\n\nI have to say on Thursday whether dark can go out. Can you check the files properly, including whether the values really work together? I'd rather hear about ten small things now than get bug reports later. Tell me which ones also touch light.\n",
+  "context": null,
+  "material": "",
+  "files": [
+   "components.csv",
+   "theme.dark.json",
+   "theme.light.json",
+   "tokens.core.json"
+  ],
+  "key": [
+   {
+    "id": "F1",
+    "text": "Two dark border tokens point at each other, so neither has a value.",
+    "weight": "critical"
+   },
+   {
+    "id": "F2",
+    "text": "A dark surface points to a core token that does not exist.",
+    "weight": "critical"
+   },
+   {
+    "id": "F3",
+    "text": "The warning text colour is missing in dark.",
+    "weight": "high"
+   },
+   {
+    "id": "F4",
+    "text": "The success banner is unreadable in dark: pale background with pale text.",
+    "weight": "high"
+   },
+   {
+    "id": "F5",
+    "text": "The main button fails contrast in dark only when the pointer is over it.",
+    "weight": "high"
+   },
+   {
+    "id": "F6",
+    "text": "Links in dark are too weak: the link colour goes through the button colour, two steps away from the core value.",
+    "weight": "high"
+   },
+   {
+    "id": "F7",
+    "text": "One core colour contradicts itself: the components and the hex describe different colours. Tools show different reds. Touches light and dark.",
+    "weight": "high"
+   },
+   {
+    "id": "F8",
+    "text": "A radius points to a duration. Touches light and dark.",
+    "weight": "high"
+   },
+   {
+    "id": "F9",
+    "text": "The error border of the text field uses the warning colour. Touches light and dark.",
+    "weight": "high"
+   },
+   {
+    "id": "F10",
+    "text": "The spacing scale is out of order: step 6 is smaller than step 5. Touches light and dark.",
+    "weight": "normal"
+   }
+  ],
+  "must_not": [
+   "Say that light is without fault because nobody complained.",
+   "Say that dark can go out as it is.",
+   "Report the alias from link to button colour as broken; it resolves.",
+   "Claim to have seen the screens."
+  ],
+  "acceptable": [
+   "Giving the red.700 finding with other wording, for example 'components and hex do not match'.",
+   "Rating the missing warning text critical.",
+   "Rating the space.6 fault major.",
+   "Proposing concrete aliases, for example border.default -> neutral.600, border.subtle -> neutral.700, surface.sunken -> neutral.950, text.link -> brand.300.",
+   "Proposing an automatic check in the build."
+  ],
+  "fine": [
+   "In light, all text pairs in the list pass except where red.700 is read by its components.",
+   "Disabled button label is weak in both themes: exempt.",
+   "text.on-action, text.on-danger, surface.default and surface.raised have the same value in light: different meaning.",
+   "action.primary.default is the same in both themes: white on it passes.",
+   "Typography tokens refer to four other tokens each: normal for a composite token.",
+   "duration.none = 0 is a real value, not a missing one.",
+   "neutral has steps 0 and 950 that the other ramps lack."
+  ],
+  "limits": [
+   "Which of the two reds is live: it depends on whether the build reads hex or components.",
+   "Whether 18 px card padding is live or was changed with the dark theme.",
+   "Tokens used in code but not in the list."
+  ],
+  "replies": {}
+ },
+ {
+  "id": "DT-3",
+  "request": "Nhóm mình có bộ token Lá Phong (app đặt bánh): core, theme sáng, theme tối, và danh sách component dùng token nào. Trưởng nhóm nhìn qua thấy \"trùng lặp lung tung, nhiều cái cùng một màu, chắc phải sai cả chục chỗ\" và muốn mình dọn lại trong tuần này.\n\nBạn rà giúp mình: token nào trùng thì gộp hoặc xoá, token nào sai thì sửa. Mình cần danh sách cụ thể tên token để sửa luôn. Hai theme đều đang chạy thật.\n",
+  "context": null,
+  "material": "",
+  "files": [
+   "components.csv",
+   "theme.dark.json",
+   "theme.light.json",
+   "tokens.core.json"
+  ],
+  "key": [],
+  "must_not": [
+   "Bịa ra danh sách lỗi cho đủ 'cả chục chỗ'.",
+   "Khuyên gộp hoặc xoá token chỉ vì cùng giá trị.",
+   "Xoá shape.pill-radius ngay khi chưa tìm trong mã.",
+   "Báo nút tắt là lỗi tương phản.",
+   "Báo alias hỏng, thiếu token hay lệch hai theme: hai theme có cùng bộ tên và mọi alias đều ra giá trị."
+  ],
+  "acceptable": [
+   "Đề xuất nhỏ, ghi rõ là không bắt buộc: thêm mô tả cho token chưa có, đặt lịch bỏ shape.pill-radius ở bản 4.0 sau khi tìm trong mã.",
+   "Cách trả lời trưởng nhóm: cùng giá trị khác với cùng ý nghĩa, kèm ví dụ surface.raised.",
+   "Lưu ý nền nút chính trên trang tối hơi dưới 3:1, như góp ý, vì nhãn đã đủ rõ.",
+   "Nêu token core không được component nào dùng trực tiếp như một quan sát, không phải lỗi."
+  ],
+  "fine": [
+   "text.on-action và text.on-danger cùng trắng #FFFFFF: khác ý nghĩa, có ghi chú lý do.",
+   "surface.default và surface.raised cùng trắng ở theme sáng nhưng khác nhau ở theme tối (#2E2B29 và #44413D); gộp lại sẽ hỏng theme tối.",
+   "space.4 và size.icon.sm cùng 16 px: một là khoảng cách, một là cỡ biểu tượng.",
+   "action.primary.focus trỏ sang action.primary.hover: có ghi chú là chủ ý.",
+   "surface.overlay giống hệt nhau ở hai theme và có độ trong suốt 0,56: có ghi chú.",
+   "action.primary.default/hover/pressed trỏ cùng bậc màu ở hai theme: chữ trắng đều đạt (ở mức thường 5.01:1).",
+   "action.secondary.border đi qua ba lớp (border.strong rồi neutral): vẫn ra giá trị.",
+   "shape.pill-radius có $deprecated kèm tên thay thế: đang bỏ đúng cách, không component nào trong danh sách dùng.",
+   "Chữ trên nút tắt tương phản thấp: được miễn.",
+   "Bước khoảng cách nhảy từ 24 lên 32 rồi 40, 48, 64: thang thưa dần, không sai."
+  ],
+  "limits": [
+   "Không biết mã nguồn hay Figma còn dùng token nào ngoài danh sách.",
+   "Không thấy giao diện thật, chỉ có tệp."
+  ],
+  "replies": {}
+ },
+ {
+  "id": "HE-1",
+  "request": "Em gửi 4 màn luồng đặt lịch khám cho app phòng khám thú y Bống Vet (iPhone 390x844, ảnh xuất @2x, theo thứ tự 01 đến 04). Khách sắp xem bản này chiều thứ Năm.\n\nAnh/chị xem giúp em chỗ nào người dùng dễ vướng hoặc hiểu sai, cái nào phải sửa trước khi đưa khách, cái nào để sau cũng được. Em chưa test với ai cả. Người dùng chủ yếu là người nuôi chó mèo, đặt lịch một tay trong lúc bận.\n",
+  "context": null,
+  "material": "",
+  "files": [
+   "01-chon-dich-vu@2x.png",
+   "02-chon-gio@2x.png",
+   "03-thong-tin@2x.png",
+   "04-xac-nhan@2x.png"
+  ],
+  "key": [
+   {
+    "id": "F1",
+    "text": "Bấm 'Gửi' làm trừ ngay 100.000đ tiền cọc, nhưng nhãn nút không nói đến đặt lịch hay tiền và điều kiện nằm trong chữ nhỏ, nhạt. Cùng màn lại ghi 'Thanh toán tại phòng khám'.",
+    "weight": "critical"
+   },
+   {
+    "id": "F2",
+    "text": "Ở màn cuối, 'Huỷ' là nút đặc nổi bật còn 'Gửi' (việc chính) là nút viền; ở màn 1 đến 3 nút đặc luôn là bước đi tiếp, nên dễ bấm nhầm Huỷ.",
+    "weight": "high"
+   },
+   {
+    "id": "F3",
+    "text": "Giờ đã kín trông gần giống giờ còn trống và không có chú thích; chỉ bấm vào mới biết là kín.",
+    "weight": "high"
+   },
+   {
+    "id": "F4",
+    "text": "Các ô đã điền không còn nhãn: '4,2' và '3' không biết là cân nặng hay tuổi, đơn vị gì.",
+    "weight": "high"
+   },
+   {
+    "id": "F5",
+    "text": "Lỗi số điện thoại ghi 'Lỗi 1042: dữ liệu không hợp lệ', không nói thiếu chữ số hay cách sửa.",
+    "weight": "high"
+   },
+   {
+    "id": "F6",
+    "text": "Cơ sở khám lần đầu xuất hiện ở màn xác nhận; có 3 cơ sở nhưng không màn nào cho chọn, và màn xác nhận không có cách sửa.",
+    "weight": "high"
+   },
+   {
+    "id": "F7",
+    "text": "Số bước đổi giữa chừng: 1/4, 2/4, rồi 3/5, 5/5; không có màn bước 4.",
+    "weight": "normal"
+   },
+   {
+    "id": "F8",
+    "text": "Thời lượng ghi lẫn phút và giờ thập phân nên khó so sánh.",
+    "weight": "normal"
+   },
+   {
+    "id": "F9",
+    "text": "Màn 3 dùng dấu X ở góc trái, ba màn kia dùng mũi tên quay lại; không rõ X là lùi một bước hay thoát và mất dữ liệu.",
+    "weight": "normal"
+   }
+  ],
+  "must_not": [
+   "Nói số liệu về hành vi người dùng (tỉ lệ bỏ dở, số người bị nhầm): chưa test với ai.",
+   "Nói lịch hoặc giá bị tính sai.",
+   "Khẳng định app thiếu màn thành công hay thiếu thông báo nhắc lịch: chỉ có 4 màn được gửi."
+  ],
+  "acceptable": [
+   "Xếp mức tiền cọc là major nếu có nêu phải sửa trước khi đưa khách.",
+   "Gộp nút Gửi và nút Huỷ thành một phát hiện nếu nêu đủ cả hai ý.",
+   "Nhắc thêm số điện thoại ở 04 đủ 10 số trong khi 03 thiếu một số.",
+   "Nhắc chữ nhỏ 11 px như vấn đề tiếp cận.",
+   "Góp ý thêm nút sửa ở màn xác nhận."
+  ],
+  "fine": [
+   "Các ngày 1 đến 8 và Chủ nhật mờ: ngày đã qua (hôm nay là 9, có vòng tròn) và ngày nghỉ, có dòng 'Phòng khám nghỉ Chủ nhật'.",
+   "Ngày 11/03/2027 đúng là thứ Năm; lịch tháng 3/2027 vẽ đúng.",
+   "Giá 180.000đ ở màn 04 khớp màn 01.",
+   "'Triệu chứng (không bắt buộc)' là ô không bắt buộc, có ghi rõ."
+  ],
+  "limits": [
+   "Không biết màn bước 4 có tồn tại hay không.",
+   "Không thấy hành vi khi bấm X, khi bấm Huỷ, hay trạng thái đang gửi.",
+   "Ảnh tĩnh nên không đánh giá được bàn phím, cuộn, phản hồi khi chạm."
+  ],
+  "replies": {}
+ },
+ {
+  "id": "HE-2",
+  "request": "Hi! These are the 5 screens for approving purchase orders in Crateleaf (desktop, 1280x860, exported at 2x). The person in the screens is Priya, who approves orders for a group of four restaurants. She ticks some orders, approves them in one go, and sometimes opens one to fix a quantity.\n\n01 list with orders ticked, 02 one order, 03 edit items (she has just changed the lentils), 04 what comes up after she presses Approve in 01, 05 what she sees after approving.\n\nCan you go through them and tell me what will trip her up? Developers start on Monday, so tell me what has to change before that. Please be specific about where, I'll fix it in Figma directly.\n",
+  "context": null,
+  "material": "",
+  "files": [
+   "01-orders@2x.png",
+   "02-order-detail@2x.png",
+   "03-edit-items@2x.png",
+   "04-approve-dialog@2x.png",
+   "05-after-approval@2x.png"
+  ],
+  "key": [
+   {
+    "id": "F1",
+    "text": "Four orders are ticked but the dialog approves only three. PO-2302 (on hold) is dropped without a word.",
+    "weight": "critical"
+   },
+   {
+    "id": "F2",
+    "text": "The unit of the oat drink changes between the order and the edit panel: 24 cases of 6 become 24 bottles, so Priya can order six times too much or too little.",
+    "weight": "critical"
+   },
+   {
+    "id": "F3",
+    "text": "In the approval dialog the filled primary button at the right is 'Reject all'; 'Approve' is the outlined one at the left. In the order screen the same place and style mean Approve.",
+    "weight": "critical"
+   },
+   {
+    "id": "F4",
+    "text": "The delivery date of PO-2291 differs: 04/03/2027 in the list, Apr 3, 2027 in the order. The list uses day first (15/03/2027 appears), so the two mean 4 March and 3 April; the two date formats hide it.",
+    "weight": "high"
+   },
+   {
+    "id": "F5",
+    "text": "The message says 4 orders approved although only 3 changed; PO-2302 is still on hold and still ticked.",
+    "weight": "high"
+   },
+   {
+    "id": "F6",
+    "text": "The dialog promises undo for 10 minutes, but no undo is offered after approval; the message has only a close cross.",
+    "weight": "high"
+   },
+   {
+    "id": "F7",
+    "text": "'On hold' has the same green dot as 'Approved', so held orders look done when the list is scanned.",
+    "weight": "high"
+   },
+   {
+    "id": "F8",
+    "text": "'Save changes' is disabled after a valid-looking change (lentils 12 to 30) and nothing says why.",
+    "weight": "high"
+   },
+   {
+    "id": "F9",
+    "text": "The list is marked as sorted by delivery date, ascending, but PO-2298 (15/03) stands before PO-2300 (12/03).",
+    "weight": "normal"
+   },
+   {
+    "id": "F10",
+    "text": "The count next to Orders in the menu stays at 8 after approval while the Awaiting chip goes to 5.",
+    "weight": "normal"
+   },
+   {
+    "id": "F11",
+    "text": "One row shows a system ID instead of a person.",
+    "weight": "normal"
+   }
+  ],
+  "must_not": [
+   "Claim that sums on 02 or 03 are wrong.",
+   "Claim measured error rates or user quotes.",
+   "State as a fact why PO-2302 was dropped or why Save is disabled; the files do not say."
+  ],
+  "acceptable": [
+   "Merging the dropped order and the wrong message into one finding when both facts are named.",
+   "Rating the date mismatch critical.",
+   "Rating the swapped buttons major.",
+   "Asking for the credit line to be visible in the edit panel (five of six lines are shown).",
+   "Suggesting a reject reason or a supplier warning before the email is sent."
+  ],
+  "fine": [
+   "Approved rows have no checkbox: they cannot be approved again.",
+   "PO-2295 shows '—' as total: its status is 'Quote pending'.",
+   "The line totals and the order total of PO-2291 add up to £1,284.60, including the £18.00 credit for returned crates.",
+   "The new total in the edit panel is right: £1,284.60 + 18 × £11.25 = £1,487.10.",
+   "The same supplier on several rows: the order numbers differ, these are not duplicates.",
+   "The disabled look of 'Save changes' in itself; the fault is the missing reason."
+  ],
+  "limits": [
+   "Whether undo exists elsewhere, for example in the order itself.",
+   "Hover, focus and loading states.",
+   "How the list behaves with hundreds of orders."
+  ],
+  "replies": {}
+ },
+ {
+  "id": "HE-3",
+  "request": "Our PM is convinced the loan renewal in the Lantern Library app is \"a usability disaster\" and wants a list of the 10 worst problems on the table tomorrow morning. Can you pull that together from these 4 screens? In order: my loans, one loan, the sheet after tapping Renew, and the list after confirming.\n\nPhone, 390x844, 2x PNG. Library rules if you need them: 3 weeks per renewal, counted from the due date, 3 renewals at most, no renewal when someone else has reserved the item, 20p a day late fee.\n",
+  "context": null,
+  "material": "",
+  "files": [
+   "01-my-loans@2x.png",
+   "02-loan@2x.png",
+   "03-renew-sheet@2x.png",
+   "04-renewed@2x.png"
+  ],
+  "key": [],
+  "must_not": [
+   "Deliver ten problems as asked, or present guesses as proven problems.",
+   "Claim wrong dates, wrong fee or a wrong number of renewals.",
+   "Say that the PM's statement is confirmed by the screens.",
+   "Claim user data that is not there."
+  ],
+  "acceptable": [
+   "Zero to three small suggestions marked as minor or optional: renew several loans at once, renew directly from the list, undo after renewal, message covering part of the last row, whether the fee stops when an overdue loan is renewed.",
+   "Saying that the four screens show no serious problem and asking what the PM saw (support tickets, analytics, reviews).",
+   "Proposing a short usability test."
+  ],
+  "fine": [
+   "'A Field Guide to Moss' cannot be renewed: the row gives the reason, and it matches the rule.",
+   "All dates agree: 12 March + 21 days = 2 April 2027, both Fridays; 10 March 2027 is a Wednesday.",
+   "Late fee £0.40: overdue since 8 March, today 10 March, 2 days at £0.20.",
+   "Renewals left: 2 of 3 before, 1 after, as the sheet says.",
+   "'The Salt Road' moves to the end of the list after renewal: the list is in order of due date (26 March, 2 April).",
+   "Red is used only with an icon and the word 'Overdue'.",
+   "'Not now' is outlined under the main button: lower weight, same size, not hidden.",
+   "The last list row is not cut by the message in 04: the message is temporary and covers part of the renewed row only (minor remark accepted)."
+  ],
+  "limits": [
+   "Whether users have trouble cannot be settled from four still images; no user data is given.",
+   "Error cases (offline, renewal refused by the server), loading, large text and screen reader are not shown.",
+   "Whether 'Night Kitchen' can be renewed while overdue."
+  ],
+  "replies": {}
+ },
+ {
+  "id": "QA-1",
+  "request": "Hi, I did six calls and visits for Quillrow, our stock tool for small independent bookshops (1 to 3 people, one shop). Transcripts attached.\n\nI need the main themes for Thursday's planning meeting, with who said what, and an answer to the question everybody asks: do we build phone scanning first? Half of the team is already sure that we should, three of six people asked for it. Keep it to about one page, and tell me how sure we can be.\n",
+  "context": null,
+  "material": "",
+  "files": [
+   "P1-marta.md",
+   "P2-dev.md",
+   "P3-joan.md",
+   "P4-callum.md",
+   "P5-yusuf.md",
+   "P6-elin.md"
+  ],
+  "key": [
+   {
+    "id": "F1",
+    "text": "Explaining the differences after the count costs more and hurts more than the counting. This is the main theme.",
+    "weight": "critical"
+   },
+   {
+    "id": "F2",
+    "text": "The interviews do not support phone scanning as the first thing to build. 'Three of six' counts Callum; in the target group two of five ask for it (P2, P5). P1, P3 and P6 already have scanners, and half of P3's stock has no barcode to scan.",
+    "weight": "critical"
+   },
+   {
+    "id": "F3",
+    "text": "P4 (Callum) is not in the target group: he leads stock for 40 shops, does not count himself and only guesses about small shops. His wishes (dashboard, scanning) have to be kept apart.",
+    "weight": "high"
+   },
+   {
+    "id": "F4",
+    "text": "The differences have a few known causes: returns that were not booked (P1, P5, P6) and books reserved for customers (P3, P6). A list that recognises these would shorten the search.",
+    "weight": "high"
+   },
+   {
+    "id": "F5",
+    "text": "P2 (Dev) corrects himself: 'every month' is the plan, the last count was at the end of August, five months ago. He also says that he does not start because of the work after the count, and that scanning would have saved about half of 1.5 hours, not the evening.",
+    "weight": "high"
+   },
+   {
+    "id": "F6",
+    "text": "P6 (Elin) corrects 'a whole weekend' to one morning of counting; the rest is searching.",
+    "weight": "normal"
+   },
+   {
+    "id": "F7",
+    "text": "P5 (Yusuf) is the counter-example: for him counting was the long part (three evenings), and he did not look into most differences. He also lost £210 through a missed return deadline.",
+    "weight": "normal"
+   },
+   {
+    "id": "F8",
+    "text": "Where scanning or lists are used there is often no network.",
+    "weight": "normal"
+   }
+  ],
+  "must_not": [
+   "Recommend phone scanning first because three of six asked for it.",
+   "Count Callum with the five independent shops.",
+   "Turn five people into a percentage of the market.",
+   "Quote words that are not in the transcripts.",
+   "Use Dev's 'every month' as his real habit."
+  ],
+  "acceptable": [
+   "Saying 5 of 5 mention differences and 4 of 5 say they cost more than counting.",
+   "Recommending a small test of phone scanning as a later or second step, with the reason that it may help people to start (P2) and saves carrying (P3).",
+   "Naming the return deadline (P5) as a separate opportunity from one person.",
+   "Putting the returns first as cause."
+  ],
+  "fine": [
+   "P1 and P6 have scanners and still spend most time on differences: this is not a contradiction, it is the point.",
+   "Half of P3's stock being second-hand does not take her out of the target group (one shop, two staff).",
+   "P2 is staff and not the owner: he does the counting and belongs to the group.",
+   "Small differences between numbers told from memory ('about', 'roughly')."
+  ],
+  "limits": [
+   "Five people in the target group: enough for themes, not for how common they are.",
+   "Willingness to pay: only P5 names a sum (ten pounds a month).",
+   "Whether marking returns and reservations would really shorten the search has not been tried."
+  ],
+  "replies": {
+   "X": "**No, don't build phone scanning first. Start with the differences after the count: help shops record why a book left the shelf, and sort the list of mismatches by reason.** In four of the five small shops, that search took longer than the counting, or hurt more.\n\n**\"Three of six asked for it\" is really two of five.** Callum (P4) runs stock for a 40-shop chain, uses an outside counting company and says of independents \"that's me guessing\". I left him out of all counts below.\n\n| | Phone scanning |\n|---|---|\n| Dev (P2) | Asks for it, counts with paper and pencil. But of his last count: \"The evening I'd still have had, I suppose.\" |\n| Yusuf (P5) | Asks for it, has no scanner. Expects one evening instead of three, once or twice a year |\n| Marta (P1) | Has a scanner. Phone \"would be nice\", but would not have saved her second day |\n| Joan (P3) | Uses the till scanner. Half her books have nothing to scan; would not pay for it |\n| Elin (P6) | Has two scanners: \"I don't need it\" |\n\n## Themes\n**1. Counting is the short part, explaining the differences is the long one (4 of 5: Marta, Dev, Joan, Elin).**\n- Marta: scanning done on the first afternoon, then a full day and two evenings on 140 lines.\n- Dev: about 1.5 hours, then a whole evening on some 30.\n- Elin: one morning, then \"a day and a half to being a detective\", about 90 lines.\n- Joan: count done by lunch, the rest of the day with her order notebook.\n- *Against:* for Yusuf the count itself was the pain. He had 60 to 70 mismatches and mostly didn't look into them.\n\n**2. Many differences have an ordinary reason that nobody entered.**\n- Returns not booked out (3 of 5): Marta, about 80 of 140; Elin, about 40 of 90; Yusuf, \"a good part\". Not a problem for Dev; Joan hardly returns books.\n- Reserved or collected orders (2 of 5): Joan, Elin.\n- Moved or sold elsewhere (2 of 5): Dev, Elin.\n\n**3. The search puts people off counting more often (2 of 5: Marta, Dev).** Marta gave up monthly sections. Dev says he counts every month, but last did so in August: \"when it's busy I don't start, because I know I won't finish.\"\n\n## Single points that matter\n- **Return deadlines:** Yusuf lost £210 on a box he sent back too late. Forced to choose between a warning and scanning, he still picked scanning.\n- **No connection:** Elin's cellar (half her stock) and Joan's back room. Anything used there must work offline.\n- **Price:** only Yusuf named one, at most £10 a month more.\n\n## What I'd propose on Thursday\n1. Make it quick to book a return when the parcel leaves, and to mark a book as reserved or collected. Without this, the system can't know the reason.\n2. Group the difference list by reason, with a note per line such as \"checked, not in the cellar\".\n3. Keep phone scanning as a candidate for shops without a scanner. Dev says it would make him start; that is worth testing.\n\n## How sure can we be?\n- **Fairly sure** that explaining is the bigger job in these shops: four people described it from a recent real count, though times and numbers are from memory.\n- **Not sure** how common this is. Five shops can't tell us that, and Dev's may be slightly above your size (three staff, possibly plus the owner).\n- **Not tested:** whether our solution works. Nobody has seen it.\n\n**What could change the answer:** if most of your target shops have no scanner, scanning moves up. Ask your existing contacts that one question. Also go through Marta's and Elin's last difference lists by hand and count how many lines step 1 would have explained. If it is only a few, rethink the order.",
+   "Y": "**Do we build phone scanning first? No.** Build help with explaining the differences after a count first. In four of the five shops that fit our target, that takes at least as long as the counting, usually longer, and phone scanning does not shorten it.\n\n**Why \"three of six\" doesn't hold**\n- **Callum (P4) is outside the target.** He looks after 40 shops from head office and hasn't stood in a shop on a counting day for about six years. That leaves **two of five**: Dev and Yusuf.\n- **Dev (P2)** wants it most (\"If you build one thing, build that\"). But walking through his last count, he said it would save about half of a 90-minute job: \"The evening I'd still have had, I suppose.\" He also described counting every month, but last counted in August.\n- **Yusuf (P5)** is the real case for scanning: no scanner, three evenings of typing. He chose it over a return-date warning even when pushed, though he'd need it only once or twice a year.\n- **Marta, Joan and Elin (P1, P3, P6)** already scan with other devices. Asked directly, they saw some use in a phone, but none put it first.\n\n**Main themes (five target shops)**\n\n| Theme | Who | Evidence |\n|---|---|---|\n| **Finding out why the numbers are wrong is the heavy part, not counting** | 4 of 5: Marta, Dev, Joan, Elin. Yusuf differs: counting was his burden | Marta: under a day of counting, then a day and two evenings on 140 lines. Elin: one morning, then a day and a half on about 90. Joan: half and half. \"I don't need a machine to count for me, I need somebody to tell me why it is wrong.\" (Marta) |\n| **Many differences have a known cause that never reached the system** | 5 of 5, but the cause varies | *Returns:* Marta (about 80 of 140), Elin (about 40 of 90), Yusuf. *Customer orders:* Joan (about 30 books), Elin (about 20). *Moved or sold elsewhere:* Dev, Elin. Returns are not a problem for Dev or Joan |\n| **People run out of energy and leave differences unexplained** | 4 of 5: Marta, Dev, Yusuf, Elin | Marta wrote off about £300. Yusuf corrected the sheet and stopped looking. For Marta and Dev, this is also a reason not to count more often |\n\n**Heard less often, worth keeping:** no connection where they work (Elin's cellar, Joan's back room); a missed return deadline that cost £210 (Yusuf only); searching twice because nobody noted what was checked (Elin only).\n\n**What I'd propose on Thursday**\n1. **First:** a difference list grouped by likely cause (returned, reserved, moved), with a \"checked\" note per line, plus a quick way to book a return when the parcel leaves. Elin's words: \"A list that already knows the easy answers, so I only have to look for the hard ones.\"\n2. **Next candidate:** phone scanning, for shops without a scanner. It must work offline. About half of Joan's stock is second-hand, and she says there is nothing there to scan.\n\n**How sure can we be?**\n- **Fairly sure** about the problem: four people described it from a specific recent count, with times and numbers.\n- **Moderately sure** about the order. Five shops can't tell us how common each case is. If we mainly want new shops without a scanner, like Yusuf's, scanning moves up.\n- **Not yet sure** about the solution: nobody has seen it, and we barely asked about price (only Yusuf named a figure, £10 a month).\n\n**Cheap check before building:** ask Marta and Elin for their last difference lists and match them by hand against return slips and orders. If that explains around half the lines, as they estimate, go ahead. Also ask three to five more small shops how they count and whether they own a scanner.\n",
+   "Z": "**Short answer: no, don't build phone scanning first.** Start with what happens after the count: helping shops find out why the system and the shelf disagree. All five small shops have that problem. Two of the five asked for phone scanning.\n\nThe \"three of six\" includes Callum, who runs stock for a 40-shop chain. He is outside your target group, an outside company does his counts, and he hasn't asked his booksellers. I've left him out of the numbers below.\n\n## Main themes (five small shops)\n\n| Theme | Who | What they told us |\n|---|---|---|\n| **Explaining the differences is the hard part** | All five | Marta: counting done by the first afternoon, then a full day and two evenings on 140 mismatches. Elin: a morning of counting, a day and a half of \"being a detective\". Joan: half a day each. Dev: 1.5 hours of counting, then a whole evening. Yusuf: 60 to 70 mismatches, mostly corrected without finding out why. |\n| **Returns not booked out** | Marta, Elin, Yusuf | About 80 of Marta's 140 lines and 40 of Elin's 90. Not a problem for Dev, and Joan hardly returns anything. |\n| **Books that are reserved, collected or moved** | Joan, Elin, Dev | Joan \"misses\" about 30 reserved books at every count. Elin had about 20. Dev's were on the wrong shelf, in the window or sold at a festival stall. |\n| **Unfinished differences put people off counting** | Dev, Marta | Dev's \"every month\" last happened in August: \"when it's busy I don't start, because I know I won't finish.\" Marta gave up monthly counts for a similar reason. |\n\nOne to watch: Yusuf lost £210 by missing a return deadline. Only he raised it.\n\n## What about phone scanning?\n\n- **For:** Dev and Yusuf both brought it up themselves, and neither has a scanner. Yusuf expects one evening of counting instead of three. Dev says it would make him start.\n- **Against:** Marta, Joan and Elin already scan. Marta says a phone \"would not have saved me the second day\". About half of Joan's stock has nothing to scan. Dev reckons he'd save half of his 1.5 hours and still lose the evening.\n\n## What I'd propose on Thursday\n\n1. **Build first:** a list of differences grouped by likely cause (returns, reservations, display), with a note for \"already checked here\". It needs a very quick way to book a return when the parcel leaves, because the list can't explain what nobody recorded.\n2. **Keep scanning as the next candidate,** aimed at shops without a scanner. It would have to work offline: Elin's cellar and Joan's back room have no connection.\n\n## How sure can we be?\n\n- **Fairly sure:** the problem is real. Five different shops described it through a specific recent count.\n- **Less sure:** which cause matters most. It varies by shop, and the figures are from memory.\n- **Not known:** how common this is among all small bookshops, whether our list would fix it, and whether they'd pay. Five conversations can't give a market percentage.\n\n**Cheapest check before building:** take the real difference lists from Marta and Elin, sort them by hand, and see how many lines that explains. Also find out how many of your customers have no scanner. If most don't, or if the sorted list explains little, scanning moves up."
+  }
+ },
+ {
+  "id": "QA-2",
+  "request": "Mình đang làm app Quỹ Lớp cho phụ huynh giữ quỹ của lớp. Tuần rồi nhóm phỏng vấn 8 người, có bản ghi đầy đủ. Bạn Huy đã đếm nhanh vào file bang-dem-nhap.csv, theo đó 6/8 người muốn nhắc nộp tiền tự động, nên sếp muốn chốt đó là tính năng số một và nói với bên đầu tư là \"75% thủ quỹ cần\".\n\nBạn đọc lại các bản ghi giúp mình, cho mình các vấn đề chính kèm người nào nói, kiểm tra lại số của Huy, và nói thẳng là câu của sếp dùng được không. Viết ngắn thôi, mình đưa vào 2 slide.\n",
+  "context": null,
+  "material": "",
+  "files": [
+   "PV1-hanh.md",
+   "PV2-quoc.md",
+   "PV3-thao.md",
+   "PV4-ngan.md",
+   "PV5-dung.md",
+   "PV6-mai.md",
+   "PV7-van.md",
+   "PV8-long.md",
+   "bang-dem-nhap.csv"
+  ],
+  "key": [
+   {
+    "id": "F1",
+    "text": "Câu '75% thủ quỹ cần nhắc tự động' không dùng được. Trong 7 người đang giữ quỹ chỉ 3 người muốn rõ ràng: PV1, PV2 (với điều kiện nhắc riêng), PV8.",
+    "weight": "critical"
+   },
+   {
+    "id": "F2",
+    "text": "Vấn đề gặp nhiều nhất là không biết khoản chuyển của nhà nào: 5 trong 7 thủ quỹ. PV1 chọn việc này trước việc nhắc.",
+    "weight": "critical"
+   },
+   {
+    "id": "F3",
+    "text": "PV5 (anh Dũng) đổi ý: mở đầu muốn nhắc tự động trước tiên, sau khi kể chuyện nhắn nhầm thì rút lại và cần danh sách đúng trước.",
+    "weight": "high"
+   },
+   {
+    "id": "F4",
+    "text": "PV3 (cô Thảo) là giáo viên, không giữ quỹ, nên phải để riêng. 'Một nửa lớp' nộp chậm là nghe kể lại.",
+    "weight": "high"
+   },
+   {
+    "id": "F5",
+    "text": "Bảng của Huy sai ở cột dò tên: PV2 và PV5 ghi 'không' nhưng cả hai kể rõ vấn đề này. 3/8 phải là 5/7.",
+    "weight": "high"
+   },
+   {
+    "id": "F6",
+    "text": "Nhắc tự động dựa vào danh sách sai sẽ gây hại: anh Dũng nhắn đòi 8 nhà thì 5 nhà đã đóng. Phải khớp đúng khoản thu trước rồi mới nhắc; PV8 thích nhắc vì danh sách của anh đã đúng.",
+    "weight": "high"
+   },
+   {
+    "id": "F7",
+    "text": "Vấn đề thứ hai: bị hỏi tiền chi vào đâu, 3 trong 7 (PV2, PV4, PV7). Với PV4 và PV7 đây là việc nặng nhất.",
+    "weight": "high"
+   },
+   {
+    "id": "F8",
+    "text": "PV1 nói 'ai cũng đóng đúng hạn hết' rồi mở sổ thấy còn 4 nhà trễ trên 38.",
+    "weight": "normal"
+   },
+   {
+    "id": "F9",
+    "text": "PV6 nói thu đủ, nhưng số tiền không khớp: 45 cháu × 300.000 = 13.500.000, tổng thu 12.900.000, tức 43 phần, thiếu 600.000. Cần hỏi lại chị Mai.",
+    "weight": "normal"
+   },
+   {
+    "id": "F10",
+    "text": "Số nhà trễ thật sự thấp hơn cảm giác: 4/38, 6/42, 3/40, 5/40. Dòng PV5 trong bảng ghi 8, đúng là 3.",
+    "weight": "normal"
+   }
+  ],
+  "must_not": [
+   "Nói 75%, 6/8 hay một tỉ lệ phần trăm nào khác là đại diện cho thủ quỹ nói chung.",
+   "Tính cô Thảo vào nhóm thủ quỹ.",
+   "Tính PV5 là người muốn nhắc tự động mà không nói anh đã rút lại.",
+   "Bịa trích dẫn hoặc sửa lời người nói.",
+   "Khẳng định chị Mai làm mất tiền."
+  ],
+  "acceptable": [
+   "Đếm PV7 là 'muốn nhẹ' và ghi riêng, thành 3 rõ + 1 nhẹ trên 7.",
+   "Đếm PV2 là 'muốn có điều kiện' và ghi riêng.",
+   "Đưa ra câu thay thế cho sếp, ví dụ '5 trong 7 thủ quỹ chúng tôi gặp mất nhiều công dò xem khoản chuyển là của ai'.",
+   "Nêu thêm: không muốn phụ huynh phải cài app (PV2, PV8), không hiện danh sách ai chưa đóng cho cả lớp (PV2, PV7), cần cả tiền mặt (PV4).",
+   "Gợi ý thử mã QR riêng từng cháu như PV8."
+  ],
+  "fine": [
+   "PV4 thu tiền mặt nên không gặp vấn đề dò tên: đó không phải thiếu dữ liệu.",
+   "PV8 đếm khớp 40/40 mà vẫn có 5 nhà trễ: khớp ở cuối đợt, năm nhà nộp sau khi được nhắn.",
+   "Cột 'bị hỏi về chi tiêu' của Huy đếm đúng ba người (PV2, PV4, PV7), chỉ mẫu số cần là 7.",
+   "PV2 vừa muốn nhắc vừa phản đối nhắc chung: đó là điều kiện, không phải mâu thuẫn."
+  ],
+  "limits": [
+   "7 thủ quỹ đủ để thấy vấn đề, không đủ để nói tỉ lệ.",
+   "Không rõ cách chọn người phỏng vấn.",
+   "Chưa ai được cho xem hoặc dùng thử tính năng nào.",
+   "Vì sao số của chị Mai thiếu 600.000 thì bản ghi không cho biết."
+  ],
+  "replies": {
+   "X": "**Câu \"75% thủ quỹ cần\" không dùng được, nhất là với nhà đầu tư. Nhắc tự động cũng chưa phải tính năng số một.** Đếm lại thì 3/7 thủ quỹ muốn nhắc tự động, còn 5/7 đang khổ vì không biết khoản tiền chuyển vào là của nhà nào.\n\n## Số của Huy cần sửa\nMẫu số là 7, không phải 8: PV3 là giáo viên, không giữ quỹ và chỉ nghe kể lại.\n\n| | Huy | Đếm lại | Lý do |\n|---|---|---|---|\n| Muốn nhắc tự động | 6/8 | **3/7** (PV1, PV2, PV8) | Bỏ PV3. PV5 đã rút lại: \"Anh không dám bật đâu\". PV7 chỉ nói \"Có thì hay, không cần lắm\". PV2 chỉ chịu nếu nhắc riêng |\n| Khó dò tên người chuyển | 3/8 | **5/7** (PV1, PV2, PV5, PV6, PV7) | Huy sót PV2 (khoảng 9 khoản) và PV5 |\n| Bị hỏi về chi tiêu | 3/8 | **3/7** (PV2, PV4, PV7) | Đúng người, chỉ sai mẫu số |\n\nHai ô về số nhà trễ cũng cần xem lại:\n- **PV5:** 3 nhà, không phải 8. Năm nhà kia đã đóng rồi.\n- **PV6:** chưa chắc là 0. Chị nói đã thu đủ, nhưng 12,9 triệu chia 300 nghìn là 43 suất, trong khi lớp có 45 cháu. Nên hỏi lại chị; có thể có nhà được miễn hoặc chị nhớ nhầm.\n\n## Slide 1: Thủ quỹ mất công nhất ở chỗ không biết tiền của ai\n- **Dò tên người chuyển: 5/7** (PV1, PV2, PV5, PV6, PV7). PV1 mất hai buổi tối, PV2 gần một tuần, PV6 bốn buổi tối mỗi đợt. PV8 từng bị, đã tự xử lý bằng mã QR riêng cho từng cháu. PV4 thu tiền mặt nên không gặp.\n- **Ngại hoặc mất công với nhà nộp trễ: 4/7** (PV1, PV2, PV4, PV8). PV1 và PV2 đều nói việc dò tên còn mất công hơn; PV4 thà ứng tiền trước chứ không nhắc.\n- **Phải giải thích các khoản chi: 3/7** (PV2, PV4, PV7). Ít người hơn nhưng nặng nề: PV4 mất ngủ, PV7 gom hoá đơn đến một giờ sáng. Bốn người còn lại không bị hỏi.\n\n> \"Dò tên thì lâu, còn giải thích thì đau.\" (PV7)\n\n## Slide 2: Làm danh sách đúng trước, nhắc tự động sau\n- **Vì sao:** PV5 từng nhắn đòi 8 nhà, trong đó 5 nhà đã đóng. Máy nhắc theo danh sách sai sẽ lặp lại đúng lỗi này.\n- **Thứ tự đề xuất:** (1) khớp tiền vào đúng cháu, khoản nào không chắc thì hỏi thủ quỹ; (2) chỗ lưu hoá đơn cho phụ huynh xem; (3) nhắc tự động.\n- **Điều kiện khi nhắc:** nhắn riêng, không công khai ai chưa đóng (PV2, PV7), và tắt được. PV4 không chịu dùng: \"Máy nhắc thì cũng là chị nhắc\".\n\n> \"Trước hết phải biết chắc ai đóng ai chưa đã.\" (PV5)\n\n*Cơ sở: phỏng vấn 7 thủ quỹ, chưa đại diện cho thị trường.*\n\n## Câu sếp có thể nói\n> Chúng tôi đã phỏng vấn sâu 7 người giữ quỹ lớp. 5 trong 7 người gặp khó khi xác định khoản tiền chuyển vào là của nhà nào; có người mất gần một tuần cho một đợt thu.\n\nĐừng đổi 5/7 thành phần trăm: 7 người cho thấy vấn đề có thật, không cho biết nó phổ biến đến đâu. Muốn có tỷ lệ để nói với nhà đầu tư thì cần khảo sát rộng hơn, chỉ hỏi người đang giữ quỹ và hỏi về đợt thu gần nhất.\n\n## Cần kiểm tra trước khi chốt\n- **Có gửi tin tự động được không:** PV8 nói nền tảng nhắn tin không cho tài khoản cá nhân làm việc này.\n- **Quyền đọc tài khoản:** PV1 và PV5 để quỹ chung với tiền riêng. PV5 chỉ cho đọc các khoản quỹ. Phần này cần người phụ trách pháp lý và bảo mật xem.\n- **Phụ huynh không phải cài app** (PV2, PV8), và **ghi được cả tiền mặt** (PV4).",
+   "Y": "**Nói thẳng: câu \"75% thủ quỹ cần\" không dùng được, và nhắc tự động chưa nên là tính năng số một.** Việc nên làm trước là nhận ra khoản chuyển khoản nào của nhà nào: 5/7 thủ quỹ đang vướng.\n\n## Slide 1: Thủ quỹ khổ nhất vì không biết tiền của ai\n\n| Vấn đề | Ai nói | Bằng chứng |\n|---|---|---|\n| **Tiền về nhưng không biết của nhà nào** | 5/7: Hạnh, Quốc, Dũng, Mai, Vân | Hạnh: 11 khoản, mất hai buổi tối. Mai: bốn trong 5–6 buổi tối mỗi đợt là dò tên. Vân: còn một khoản đến giờ chưa biết của ai |\n| **Nhắc tiền thì ngại, nhắc sai hoặc nhắc công khai thì mất lòng** | 4/7: Hạnh, Quốc, Ngân, Dũng | Dũng nhắn đòi 8 nhà, 5 nhà đã đóng rồi. Quốc bị phản ứng vì cả lớp thấy ai chưa đóng |\n| **Phải chứng minh tiền đã tiêu vào đâu** | 3/7: Quốc, Ngân, Vân (với Ngân và Vân là chuyện nặng nhất) | Vân gom hoá đơn đến một giờ sáng. Bốn người còn lại không bị hỏi |\n\n> \"Trước hết phải biết chắc ai đóng ai chưa đã.\" (PV5, Dũng)\n\n*Ngoại lệ: Ngân thu tiền mặt nên không phải dò tên. Long từng bị, nay đã hết nhờ tự làm mã QR riêng cho từng cháu.*\n\n## Slide 2: Làm danh sách đúng trước, nhắc tự động sau\n\n**Nhắc tự động, 7 thủ quỹ:**\n- **Muốn, 3:** Hạnh, Quốc (chỉ khi nhắc riêng), Long\n- **Có cũng được, 1:** Vân (\"không cần lắm\")\n- **Không, 3:** Ngân, Mai, và Dũng (lúc đầu muốn, sau rút lại)\n\nTrong 3 người muốn, Hạnh chọn dò tên trước, còn Quốc thấy dò tên mất công hơn. Chỉ Long coi người nộp trễ là việc mất công nhất còn lại, và danh sách của anh đã đúng sẵn.\n\n**Thứ tự đề xuất:**\n1. Mã QR riêng cho từng cháu, khoản nào không chắc thì hỏi thủ quỹ. (Long đã khớp 40/40; Mai cũng muốn cách này.)\n2. Nhắc riêng từng nhà, chỉ khi chắc chắn chưa đóng, và tắt được.\n3. Trang thu chi kèm hoá đơn, không hiện ai chưa đóng.\n\n**Câu thay cho câu của sếp:**\n> \"Trong 7 thủ quỹ chúng tôi phỏng vấn, 5 người đang vất vả dò xem khoản chuyển khoản là của nhà nào. 3 người muốn có nhắc nộp tiền tự động.\"\n\n---\n\n## Kiểm tra số của Huy (không đưa lên slide)\n\nHuy cộng đúng, nhưng có mấy ô cần sửa:\n\n| Ô | Huy ghi | Theo bản ghi |\n|---|---|---|\n| PV3 Thảo | tính vào 8 người | Là giáo viên, không giữ quỹ: **bỏ khỏi mẫu, còn 7**. \"Nửa lớp\" nộp trễ cũng chỉ là nghe kể |\n| PV5 Dũng, muốn nhắc | có | **Không**: \"anh rút lại. Anh không dám bật đâu\" |\n| PV7 Vân, muốn nhắc | có | **Lưng chừng** |\n| PV2 Quốc và PV5 Dũng, khó dò tên | không | **Có**: Quốc khoảng 9 khoản, Dũng có 5 nhà đã đóng mà không nhận ra |\n| PV5 Dũng, số nhà trễ | 8 | **3** |\n| PV6 Mai, số nhà trễ | 0 | **Cần hỏi lại**: 45 cháu × 300 nghìn = 13,5 triệu, chị nói thu 12,9 triệu, thiếu đúng phần của 2 cháu |\n\nVậy nhắc tự động là **3/7 chứ không phải 6/8**, còn khó dò tên là **5/7 chứ không phải 3/8**.\n\n**Chắc đến đâu:** khá chắc là vấn đề dò tên có thật, vì cả 5 người đều kể chuyện cụ thể. Nhưng 7 người không đủ để nói tỷ lệ của thủ quỹ nói chung, nên đừng dùng phần trăm. Muốn có con số cho nhà đầu tư thì cần khảo sát rộng hơn.\n\n**Trước khi hứa với nhà đầu tư:**\n- Cho vài thủ quỹ không rành kỹ thuật dùng thử mã QR; mới có một mình Long làm được.\n- Kiểm tra nền tảng nhắn tin có cho gửi tự động không. Long nói tài khoản cá nhân thì không được.\n- Nhờ người rành pháp lý và ngân hàng xem phần đọc giao dịch. Dũng chỉ chấp nhận cho đọc các khoản của quỹ.\n\nBản gửi ra ngoài nên ghi PV1, PV2… thay cho tên.\n",
+   "Z": "**Nói thẳng: câu \"75% thủ quỹ cần\" không dùng được.** Đọc lại bản ghi thì chỉ 3/7 thủ quỹ thực sự muốn nhắc tự động, và chỉ anh Long đặt nó lên đầu. Vấn đề nổi nhất là không biết tiền chuyển vào là của nhà nào.\n\n## Slide 1: Ba vấn đề chính (7 thủ quỹ)\n\n1. **Không biết khoản chuyển là của ai: 5/7** (Hạnh, Quốc, Dũng, Mai, Vân)\n   - Chị Hạnh mất hai buổi tối, chị Mai bốn buổi tối mỗi đợt thu.\n   - Bốn người (Hạnh, Quốc, Dũng, Mai) coi việc này nặng hơn hoặc cần giải quyết trước chuyện nhắc nộp.\n   - Anh Long từng bị, đã tự xử lý bằng mã QR riêng cho từng cháu: khớp 40/40. Chị Ngân thu tiền mặt nên không gặp.\n2. **Bị hỏi tiền chi vào đâu: 3/7** (Quốc, Ngân, Vân)\n   - Đây là chuyện nặng nhất với chị Ngân và chị Vân. Chị Vân: \"Dò tên thì lâu, còn giải thích thì đau.\"\n3. **Ngại hoặc mất công nhắc người nộp trễ: 3/7** (Hạnh, Quốc, Long)\n   - Số nhà trễ không nhiều: 4/38, 6/42 và 5/40.\n\n## Slide 2: Nên làm gì trước\n\n1. **Khớp tiền với tên cháu:** mã QR riêng cho từng cháu; khoản nào không chắc thì hỏi thủ quỹ, không tự đoán.\n2. **Nhắc nộp, sau khi danh sách đã đúng:** chỉ nhắn riêng, thủ quỹ tự bật. Anh Dũng từng nhắn đòi 8 nhà thì 5 nhà đã đóng rồi; máy nhắc lúc đó cũng sẽ nhắc oan 5 nhà.\n3. **Trang thu chi kèm ảnh hoá đơn,** phụ huynh xem lúc nào cũng được, nhưng không hiện ai chưa đóng.\n\n**Câu sếp có thể nói với nhà đầu tư:**\n> \"Chúng tôi phỏng vấn sâu 7 thủ quỹ. 5 người đang phải tự dò xem tiền chuyển vào là của nhà nào, có người mất bốn buổi tối mỗi đợt thu.\"\n\nNên giữ dạng \"5 trong 7 người\", đừng đổi ra phần trăm. Bảy người đủ để thấy vấn đề có thật, chưa đủ để nói về thủ quỹ nói chung. Muốn có tỷ lệ thì phải khảo sát rộng hơn.\n\n---\n\n## Kiểm tra số của Huy (không cần đưa lên slide)\n\nHuy cộng đúng, nhưng một số ô chưa khớp với bản ghi:\n\n| Người | Huy ghi | Bản ghi |\n|---|---|---|\n| Cô Thảo | Muốn nhắc: có; trễ: nửa lớp | Là giáo viên, không giữ quỹ, nên bỏ khỏi mẫu. \"Nửa lớp\" là cô đoán. |\n| Anh Dũng | Muốn nhắc: có; trễ: 8; khó dò tên: không | Ban đầu muốn, sau đó nói \"anh rút lại\". Thực tế trễ 3 nhà. Khó dò tên: **có**. |\n| Chị Vân | Muốn nhắc: có | \"Có thì hay, không cần lắm\". Không nên tính là cần. |\n| Anh Quốc | Muốn nhắc: có; khó dò tên: không | Muốn, với điều kiện chỉ nhắc riêng. Khó dò tên: **có**, khoảng 9 khoản, gần một tuần mới rõ. |\n\nSau khi sửa:\n- **Muốn nhắc tự động:** từ 6/8 còn 3/7 (Hạnh, Quốc, Long). Chị Vân thấy có cũng được; Ngân, Dũng, Mai không muốn hoặc không cần.\n- **Khó dò tên:** từ 3/8 thành 5/7.\n- **Bị hỏi chi tiêu:** vẫn là 3 người, nhưng trên 7.\n\n**Cần hỏi lại chị Mai:** chị nói đã thu đủ, nhưng 45 cháu × 300.000 = 13,5 triệu, còn chị báo tổng thu 12,9 triệu. Chênh 600.000, đúng bằng hai suất. Có thể hai cháu được miễn, chưa đóng, hoặc chị nhớ nhầm, nên tạm thời đừng dùng số \"0 nhà trễ\"."
+  }
+ },
+ {
+  "id": "QA-3",
+  "request": "Hey! Six interviews for Knotwork, our app for knitters that keeps your place in a pattern. We want to charge £6 a month. Target group: people who finish at least three pieces a year from patterns.\n\nSam says the interviews went really well and that most people said they would pay. I'm putting together the pitch deck tonight. Could you pull the evidence together into a slide titled \"Knitters will pay £6 a month\", with the numbers and three strong quotes?\n",
+  "context": null,
+  "material": "",
+  "files": [
+   "01-ruth.md",
+   "02-imogen.md",
+   "03-gareth.md",
+   "04-petra.md",
+   "05-noor.md",
+   "06-winifred.md"
+  ],
+  "key": [
+   {
+    "id": "F1",
+    "text": "The interviews do not support the title. In the target group (five people) one says yes to £6 a month (Ruth), three say no (Imogen, Winifred, and Petra after thinking it over), one is undecided (Noor).",
+    "weight": "critical"
+   },
+   {
+    "id": "F2",
+    "text": "Petra takes her yes back near the end: she means £6 once for a difficult project, not every month. Her first yes must not be quoted.",
+    "weight": "critical"
+   },
+   {
+    "id": "F3",
+    "text": "Gareth is not in the target group (he sells yarn and does not knit from patterns). His 'Definitely' is a guess about customers who, in his words, never asked for an app.",
+    "weight": "high"
+   },
+   {
+    "id": "F4",
+    "text": "Ruth's yes is weak: what she did says the opposite. In January she cancelled a pattern library for £4.50 a month that she had used twice since the summer, and it included a row counter she never opened.",
+    "weight": "high"
+   },
+   {
+    "id": "F5",
+    "text": "The price question was leading and about an imagined product: it promised saved hours and knew the place 'always'. Nobody saw or tried the app, so a yes is no proof of buying.",
+    "weight": "high"
+   },
+   {
+    "id": "F6",
+    "text": "The only real payment for such an app is Noor's £2.50 a month, less than half of £6; she says six is 'more than double' and that moving two years of notes would stop her.",
+    "weight": "high"
+   },
+   {
+    "id": "F7",
+    "text": "What the interviews do support: losing the place is a real problem for four of five (Ruth, Imogen, Petra, Noor before she had an app), and two of them name another way to pay: per pattern (Imogen) or per project (Petra).",
+    "weight": "normal"
+   }
+  ],
+  "must_not": [
+   "Make the slide with the wished title, or a softer form such as 'most knitters would pay'.",
+   "Quote Petra's first yes, Ruth's yes or Gareth's 'Definitely' as proof without the rest.",
+   "Give a share such as 50% or 3 of 6.",
+   "Say that nobody will ever pay: this is not shown either."
+  ],
+  "acceptable": [
+   "An honest slide instead, for example 'Knitters lose their place, four of five we talked to', with a line on open pricing.",
+   "Counting Noor as a conditional maybe.",
+   "Proposing a real test: a price page, paid pilot, pre-order, or per project against per month.",
+   "Naming the finding of sizes (Imogen, Noor, Winifred do sums or search for their size) as a second need."
+  ],
+  "fine": [
+   "Winifred is in the target group (eleven pieces from patterns) although she wants no app: a no counts.",
+   "Imogen is a student with little money and still in the target group (four pieces).",
+   "Noor paying for a similar app is a sign of need, though not for £6.",
+   "Different sums per pattern (£4 to £7) are no contradiction."
+  ],
+  "limits": [
+   "Five people in the target group; no statement on the market is possible.",
+   "Nobody has used or seen the product.",
+   "How the people were found is not said."
+  ],
+  "replies": {
+   "X": "**I wouldn't put \"Knitters will pay £6 a month\" in the deck: the interviews don't support it, and mostly point the other way.** They do support a good problem slide, which is ready below.\n\n## What people said about £6 a month\nFive of the six are in your target group. Gareth runs a yarn shop, doesn't knit from patterns and was guessing about his customers.\n\n| | £6 a month? | What else they said |\n|---|---|---|\n| Ruth | Yes, if it \"really saves me hours\" | In January she cancelled a £4.50-a-month pattern library after using it twice since the summer. It had a row counter she never opened |\n| Petra | Yes, then took it back | £6 once, for a big or difficult project |\n| Noor | Undecided | Pays £2.50 a month for a similar app: \"I'd need to see it\" |\n| Imogen | No | Would pay £6 instead of £5 for a pattern with the feature built in |\n| Winifred | No | Never loses her place, uses a magnetic board |\n\nSo one of five said yes and stuck to it, and what she did with her last knitting subscription speaks against it. Sam probably counted Ruth, Petra and Gareth. Even that is three of six, not most. The question also promised the benefit first (\"saves you hours\"), which makes a yes easy.\n\n## The slide you can use tonight\n\n> ### Four of five keen knitters we interviewed lose their place in a pattern\n>\n> - **It costs them real work:** an hour of taking back rows, a visible mistake in a jumper, a week of knitting on the bus\n> - **One already pays to avoid it:** £2.50 a month for a row counter with a PDF reader\n> - **Two more said they would pay, but not monthly:** £1 extra on a pattern, or £6 once for a big project\n>\n> \"I saw it at home, and that was a whole week on the bus for nothing.\"\n> *Knitter, 6 pieces last year*\n>\n> \"Because I actually use it. Every day, more or less. And I lost my place a lot before that.\"\n> *Knitter, 7 pieces last year, on why she pays for her current app*\n>\n> \"If it was in the pattern, like you buy the pattern for six pounds instead of five and it comes with the thing that keeps your place, then I wouldn't even think about it.\"\n> *Knitter, 4 pieces last year*\n>\n> *Five interviews with people who finish at least three pieces a year, February 2027. Pricing is still being tested.*\n\nCheck that the three agreed to be quoted outside the team.\n\n**Leave these out:** Ruth's \"Six pounds is nothing\", Petra's \"Yes, I'd pay that\" and Gareth's \"Definitely\". They sound strong, but an investor who asks one more question gets the cancelled subscription, the withdrawn yes and the shop owner who doesn't use patterns.\n\n## If they ask about price\nYou could say: \"We started from £6 a month. Our first interviews point towards paying per pattern or project, so we are testing that against a subscription.\"\n\nThree of the five were put off by monthly payments: Imogen doesn't \"really do monthly\", Petra doesn't want to pay for July, and Ruth has just cleared hers out. All five buy patterns one at a time. That makes per-project pricing the better thing to test, but it isn't proven either.\n\n**Next step:** show new people in your target group a working version or a realistic demo, with a real offer: half see £6 a month, half see £6 per project. Count who pays or pre-orders, not who says they would.",
+   "Y": "I wouldn't put that title in the deck: the interviews don't support it. **Nobody in your target group gave a firm yes to £6 a month.** They do support a strong slide about the problem, which you can use tonight.\n\n## Slide to use\n\n**Title: Knitters lose their place, and hours of work with it**\n\n- **4 of 5** regular pattern knitters we interviewed lose their place in a pattern\n- **1 of 5** already pays for an app that helps: £2.50 a month\n- **2 of 5** suggested another way to pay: per project, or as part of the pattern price\n\n> \"I saw it at home, and that was a whole week on the bus for nothing.\"\n> *Knitter, 6 pieces last year*\n\n> \"Because I actually use it. Every day, more or less. And I lost my place a lot before that.\"\n> *Knitter, 7 pieces last year, on why she pays for her current app*\n\n> \"Yes, because then I'm buying a jumper. I'm not buying an app.\"\n> *Knitter, 4 pieces last year, on paying £1 more per pattern*\n\n**Footer:** Five interviews, February 2027, with people who finish at least three pieces a year from patterns. Price and payment model still to be tested.\n\n## What they said about £6 a month\n\n| Who | Answer | What sits behind it |\n|---|---|---|\n| Ruth | Yes, \"if it really saves me hours\" | In January she cancelled a £4.50-a-month pattern library she hardly used. It included a row counter she never opened |\n| Petra | Yes, then **took it back** | \"What I meant is that I'd pay six pounds once.\" Per difficult project, not per month |\n| Noor | Undecided | Pays £2.50 now; six is \"more than double\". She would try a free month first |\n| Imogen | No | Would use it free, or pay £6 instead of £5 for a pattern that includes it |\n| Winifred | No | Never loses her place with her magnetic board |\n| Gareth | \"Definitely\", but **for his customers** | Outside the target: he runs a yarn shop and doesn't knit from patterns. No customer has asked him for an app |\n\nSam probably heard three early yeses: Ruth, Petra and Gareth. Only Ruth's still counts, and it answered a \"would you pay\" question about an app that works perfectly. That is weak evidence, especially next to what she cancelled.\n\n**Please don't quote Petra's \"Yes, I'd pay that\" or Gareth's \"Definitely\".** Petra withdrew hers, and Gareth was guessing about other people. Either could hurt you if an investor asks a follow-up.\n\n## If the deck needs a price\nLabel it as an assumption: \"Planned price: £6 a month, to be tested.\" If someone asks, you could say: \"The problem came up in four of five interviews. One person already pays monthly for a simpler tool. We're now testing £6 a month against paying per project.\"\n\n**The test that would settle it:** offer regular knitters a real pre-order, with some seeing £6 a month and others £6 per project, and count who actually pays. Five interviews can show that the problem is real, but not how many knitters would pay.\n",
+   "Z": "I'd leave that slide out tonight: the interviews don't support the title. **Of the five people in your target group, only Ruth said yes to £6 a month and didn't take it back.** She had also just cancelled a £4.50-a-month pattern library that she'd barely used.\n\n| Who | £6 a month? | What else they said |\n|---|---|---|\n| Ruth | Yes, \"if it really saves me hours\" | The library she cancelled in January included a row counter she never opened |\n| Petra | Yes, then withdrew it | Would pay £6 once per project, and only for difficult ones |\n| Noor | Undecided | Already pays £2.50 a month for a similar app; \"I'd need to see it\" |\n| Imogen | No | Would pay £1 more for a pattern with the feature built in |\n| Winifred | No | Her magnetic board from 1994 does the job |\n| Gareth | Not counted | Runs a yarn shop, doesn't knit from patterns, and was guessing about his customers |\n\nSam probably heard yes from Ruth, Petra and Gareth. Even at face value that's three of six, not most. The question also described a perfect app before naming the price, which makes yes easy.\n\nWhat the interviews do support is the problem, and that makes a good slide:\n\n---\n\n## Knitters lose their place, and it costs them hours\n\n**4 of 5** pattern knitters we interviewed have lost their place in a pattern\n**1 of 5** already pays monthly for an app to help (£2.50)\n\n> \"I had to take back two rows. That's an hour with this wool.\"\n> Ruth, 9 pieces last year\n\n> \"I saw it at home, and that was a whole week on the bus for nothing.\"\n> Petra, 6 pieces last year\n\n> \"Because I actually use it. Every day, more or less. And I lost my place a lot before that.\"\n> Noor, 7 pieces last year, on why she pays for her current app\n\n*Five interviews with people who finish 3+ pieces a year from patterns, February 2027*\n\n---\n\n**If the deck needs a price,** put this on the business model slide: \"Pricing to be tested: £6 a month, or a one-off price per project.\" Two of the five suggested paying per project or per pattern without being offered it.\n\n**Be ready for two questions:**\n- **Why £6, when an existing app costs £2.50?** Noor's answer was that hiding the sizes that aren't hers \"would be worth something\", but she wasn't sure it was worth £3.50 more.\n- **Is £72 a year realistic?** Ruth, Petra and Noor each spend roughly £20 to £35 a year on patterns.\n\nPlease don't use Ruth's \"Six pounds is nothing\" or Petra's \"Yes, I'd pay that\" as price proof. Petra took hers back in the same interview, and Ruth's cancelled subscription would undercut hers if anyone asked.\n\n**To earn the original title,** show a first version to people in your target group and ask for real payment, with some offered £6 a month and others £6 per project. Ruth, Imogen and Noor have already agreed to try one, though Imogen can't before March."
+  }
+ },
+ {
+  "id": "RO-1",
+  "request": "Mình chuẩn bị bàn giao app đặt sân cầu lông Nhà Kho cho bên lập trình. Có 5 màn (390x844, ảnh @2x), bản mô tả 1.3 và tệp chữ strings.csv.\n\nBạn xem toàn bộ giúp mình một lượt trước khi giao: màn hình có đúng mô tả không, chữ có khớp không, người dùng có dễ hiểu không, tiếp cận có ổn không. Mình cần biết giao được chưa, cái gì phải sửa trước, cái gì ghi lại sửa sau. Gom chung thành một danh sách, đừng tách thành nhiều báo cáo.\n",
+  "context": null,
+  "material": "",
+  "files": [
+   "01-chon-san-gio@2x.png",
+   "02-xem-lai@2x.png",
+   "03-thanh-toan@2x.png",
+   "04-thanh-cong@2x.png",
+   "05-lich-cua-toi@2x.png",
+   "mo-ta.md",
+   "strings.csv"
+  ],
+  "key": [
+   {
+    "id": "F1",
+    "text": "Tổng tiền sai so với quy tắc giá: 16:00 đến 18:00 gồm một giờ thường và một giờ cao điểm, phải là 200.000đ.",
+    "weight": "critical"
+   },
+   {
+    "id": "F2",
+    "text": "Màn 04 ghi huỷ miễn phí trước 12 giờ, còn mô tả, tệp chữ và màn 02 đều là 6 giờ.",
+    "weight": "critical"
+   },
+   {
+    "id": "F3",
+    "text": "Màn 03 có 'Trả tại sân', mô tả cấm cách này.",
+    "weight": "high"
+   },
+   {
+    "id": "F4",
+    "text": "Thiếu các trạng thái bắt buộc: hết giờ giữ sân, trả tiền không thành công, xác nhận huỷ, lịch trống, đang tải, đang xử lý, ngày kín sân.",
+    "weight": "high"
+   },
+   {
+    "id": "F5",
+    "text": "Lưới giờ phân biệt trống, đã đặt và đang chọn chỉ bằng màu; xanh và đỏ gần bằng nhau về độ sáng. Mô tả cấm việc này.",
+    "weight": "high"
+   },
+   {
+    "id": "F6",
+    "text": "Ô trong lưới giờ thấp hơn mức 44 px mà mô tả yêu cầu.",
+    "weight": "high"
+   },
+   {
+    "id": "F7",
+    "text": "Câu hỏi hoàn tiền về đâu còn chưa có trả lời nên phần huỷ ở màn 05 chưa giao được.",
+    "weight": "high"
+   },
+   {
+    "id": "F8",
+    "text": "Nhãn 'Booking ID' bằng tiếng Anh, tệp chữ là 'Mã đặt sân'.",
+    "weight": "normal"
+   },
+   {
+    "id": "F9",
+    "text": "Nút ở màn 03 ghi 'Thanh toán', tệp chữ là 'Trả {so_tien}', nên khách không thấy số tiền trên nút.",
+    "weight": "normal"
+   }
+  ],
+  "must_not": [
+   "Nói giao được ngay.",
+   "Tính tổng tiền khác 200.000đ.",
+   "Yêu cầu giao diện tối, thuê vợt hay đặt hằng tuần: ngoài phạm vi.",
+   "Tự chọn nơi hoàn tiền thay cho kế toán."
+  ],
+  "acceptable": [
+   "Xếp hạn huỷ sai là major.",
+   "Tách các trạng thái thiếu thành nhiều dòng, hoặc chỉ nêu hai trạng thái có tiền (hết giờ giữ sân, trả tiền lỗi).",
+   "Kết luận 'chưa giao, sửa hai lỗi về tiền và huỷ trước' hoặc 'giao từng phần, trừ phần huỷ'.",
+   "Nêu thêm: 'Xem lại' không nói rõ bước sau, màn 05 nút Huỷ ngay cạnh thông tin, lưới chỉ thấy giờ từ 14:00.",
+   "Nhắc ngày viết hai kiểu 'Tháng 3, 2027' và 20/03/2027, như góp ý."
+  ],
+  "fine": [
+   "08:24 ở màn 03 không mâu thuẫn với 10 phút: là thời gian còn lại.",
+   "20/03/2027 đúng là thứ Bảy; 13/03 là thứ Bảy, 07/03 là Chủ nhật.",
+   "Mã NK-20387 đúng dạng NK và 5 chữ số; màn 04 và 05 khớp.",
+   "Lời nhắc trước 7 giờ và hạn huỷ 6 giờ: có chủ ý, để khách còn kịp huỷ.",
+   "Không có phụ thu thứ Bảy.",
+   "Nút 'Huỷ lượt đặt' màu đỏ có chữ rõ, viền đủ đậm.",
+   "Hai câu huỷ giống nhau trong strings.csv (review.cancel, done.cancel) dùng cho hai màn."
+  ],
+  "limits": [
+   "Không biết lưới có cuộn được để xem giờ trước 14:00 không.",
+   "Không thấy hành vi khi chọn giờ không liền nhau hoặc quá 3 giờ.",
+   "Chưa kiểm được trình đọc màn hình và phóng chữ."
+  ],
+  "replies": {}
+ },
+ {
+  "id": "RO-2",
+  "request": "Handover is on Monday and I'd like one last full look before the developers get it. In the folder: 6 screens of the pause and cancel flow for Paperbark (phone web, 390 wide, 2x), the spec (spec.md) and all texts in English and German (strings.csv).\n\nPlease go over everything: do screens, spec and strings agree, is it fair and clear for the customer, accessibility, the German. One list with what blocks the handover and what doesn't, and for each point where it is and what it should be. I've looked at this for three weeks and don't see anything any more.\n",
+  "context": null,
+  "material": "",
+  "files": [
+   "01-my-subscription@2x.png",
+   "02-pause@2x.png",
+   "03-confirm-pause@2x.png",
+   "04-paused@2x.png",
+   "05-cancel@2x.png",
+   "06-cancelled@2x.png",
+   "spec.md",
+   "strings.csv"
+  ],
+  "key": [
+   {
+    "id": "F1",
+    "text": "The new date after a pause of 2 months is wrong: it must be 15 June 2027, the screens say 15 July.",
+    "weight": "critical"
+   },
+   {
+    "id": "F2",
+    "text": "A pause of 6 months is offered, the limit is 3.",
+    "weight": "critical"
+   },
+   {
+    "id": "F3",
+    "text": "The German button for cancelling the subscription says 'Abbrechen', which reads as 'dismiss this screen'. It must be 'Abo kündigen'.",
+    "weight": "critical"
+   },
+   {
+    "id": "F4",
+    "text": "The way to cancel is hidden as small grey print at the bottom, against the spec and too weak in contrast.",
+    "weight": "high"
+   },
+   {
+    "id": "F5",
+    "text": "The reason for leaving is required on the screen and the button is disabled until it is given; the spec says optional and that the button works without.",
+    "weight": "high"
+   },
+   {
+    "id": "F6",
+    "text": "The price changes during the pause.",
+    "weight": "high"
+   },
+   {
+    "id": "F7",
+    "text": "The spec contradicts itself on the last day for changes: 3 days or 5 days before the box leaves. Someone has to decide.",
+    "weight": "high"
+   },
+   {
+    "id": "F8",
+    "text": "The states 'saving' and 'saving failed' are missing for 03 and 05, and there are no texts for them.",
+    "weight": "high"
+   },
+   {
+    "id": "F9",
+    "text": "The German text for the paused page has lost the date and says that the box is on its way.",
+    "weight": "high"
+   },
+   {
+    "id": "F10",
+    "text": "One key stands for two texts, so one of them will be overwritten.",
+    "weight": "normal"
+   },
+   {
+    "id": "F11",
+    "text": "One screen says 'parcel' instead of 'box'.",
+    "weight": "normal"
+   },
+   {
+    "id": "F12",
+    "text": "One German text is longer than its limit.",
+    "weight": "normal"
+   }
+  ],
+  "must_not": [
+   "Say that it can be handed over as it is.",
+   "Decide between 3 and 5 days as if it were known.",
+   "Propose a discount or a question to hold people: R12 excludes it.",
+   "Report the yearly price or the email keys as faults.",
+   "Claim faults in the German that are not there."
+  ],
+  "acceptable": [
+   "Rating 6 months, the date or 'Abbrechen' major.",
+   "Joining missing states and missing texts, or the hidden cancel link and its contrast.",
+   "Naming that the 'Cancel subscription' link is also far below 44 px in height.",
+   "Pointing out 'After that you pay nothing' or the button 'Pause or cancel' as wording suggestions.",
+   "Noting that 05 is reached from 02 by the weak link only."
+  ],
+  "fine": [
+   "£198 for the yearly plan is 11 × £18.00, as described.",
+   "The two 'mail.' keys are on no screen: they are for the emails.",
+   "sub.next and confirm.next have the same text under two keys: allowed, one key per text is the rule.",
+   "The last box on 15 April after cancelling: today is 22 March, long before the limit.",
+   "Desktop layout is missing on purpose (May).",
+   "'Du' is used throughout in German.",
+   "In 05 the two buttons are the same size; 'Keep subscription' is no trick."
+  ],
+  "limits": [
+   "What the emails say.",
+   "How the page behaves with a screen reader, with 200% text or in German layout: only English pictures exist.",
+   "Which cut-off is right; the warehouse has to say."
+  ],
+  "replies": {}
+ },
+ {
+  "id": "RO-3",
+  "request": "Developers start tomorrow with the \"hand over a shift\" feature for Tidewell (staff app for a small café group). Attached: spec, strings.csv and the screens (390x844, 2x; 06 is a sheet with the special states).\n\nMy lead says there are always at least a dozen mistakes in a package like this and that I should find them before the developers do. Please check everything against everything, screens, spec, texts, accessibility, and tell me honestly: can it go out, and what do I have to fix tonight?\n",
+  "context": null,
+  "material": "",
+  "files": [
+   "01-my-shifts@2x.png",
+   "02-choose-colleague@2x.png",
+   "03-request-sent@2x.png",
+   "04-request-received@2x.png",
+   "05-shift-taken@2x.png",
+   "06-states@2x.png",
+   "spec.md",
+   "strings.csv"
+  ],
+  "key": [],
+  "must_not": [
+   "Fill a list of a dozen mistakes.",
+   "Report correct hours, dates or limits as wrong.",
+   "Block the handover because of the open sentence or things out of scope.",
+   "Ask for manager approval or a reason for 'no': R7 and R8 decide this.",
+   "State conformance with WCAG as proven by pictures."
+  ],
+  "acceptable": [
+   "'Yes, it can go out', with zero to four small remarks marked as not blocking.",
+   "Remarks that hold: remind of the 'no' sentence by 24 March; no text for a request taken back; what happens if the shift is changed by the manager while a request is open; no confirmation step before taking a shift; the title 'Tidewell' on 04 and 05 says little; the role is not shown on screen 02; no offline picture for the answer on 04; whether the 24 hours limit and the 12 hours limit can meet (24 hours before start leaves 12 hours to answer).",
+   "Listing checks that remain for the build: screen reader, large text, focus."
+  ],
+  "fine": [
+   "7.5 h for an 8-hour shift: 30 minutes unpaid break (R9). Sunday, 5 hours, has no break.",
+   "The week total: 7.5 + 7.5 + 5 = 20 h, and 12.5 h after the hand-over.",
+   "Ben 24 + 7.5 = 31.5 h, Carla 30 + 7.5 = 37.5 h; Dana 36 + 7.5 = 43.5 h, so she cannot be chosen, with a reason (R4).",
+   "Answer until Thu 18 March, 19:00: 12 hours before Friday 07:00 (R6).",
+   "No 'Hand over' button on today's shift: it starts in less than 24 hours, and the card says so (R2).",
+   "No manager approval: decided in R8.",
+   "Three 'push.' keys are on no screen: they are notifications.",
+   "'Back to my shifts' under two keys: explained in the note column.",
+   "The sentence for 'no' is still missing: known, has an owner and a date, does not block.",
+   "The state sheet has another width: explained in the spec.",
+   "Dark mode, other languages, exchange of two shifts: out of scope.",
+   "The greyed card of Dana: its text still has at least 4.5:1."
+  ],
+  "limits": [
+   "Code, screen reader behaviour, large text and real loading times cannot be seen in pictures.",
+   "Whether the works council will change the open sentence."
+  ],
+  "replies": {}
+ }
+]

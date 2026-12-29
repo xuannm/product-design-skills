@@ -1,0 +1,95 @@
+{
+ "about": "Written behaviour, right and wrong on purpose. `find` is exactly what interaction_check.py has to name as FAULT, LOOK or MISSING.",
+ "models": [
+  {
+   "file": "switch-valid.json",
+   "find": []
+  },
+  {
+   "file": "payment-valid.json",
+   "find": []
+  },
+  {
+   "file": "payment-says-too-much.json",
+   "find": [
+    "IXC-04",
+    "IXC-05",
+    "IXC-12"
+   ]
+  },
+  {
+   "file": "form-loses-work.json",
+   "find": [
+    "IXC-07",
+    "IXC-08",
+    "IXC-17"
+   ]
+  },
+  {
+   "file": "two-answers.json",
+   "find": [
+    "IXC-09"
+   ]
+  },
+  {
+   "file": "two-answers-valid.json",
+   "find": []
+  },
+  {
+   "file": "no-end.json",
+   "find": [
+    "IXC-02",
+    "IXC-10"
+   ]
+  },
+  {
+   "file": "rule-from-nowhere.json",
+   "find": [
+    "IXC-11"
+   ]
+  },
+  {
+   "file": "undo-of-a-mail.json",
+   "find": [
+    "IXC-06"
+   ]
+  },
+  {
+   "file": "heavy-by-accident.json",
+   "find": [
+    "IXC-15"
+   ]
+  },
+  {
+   "file": "asks-too-often.json",
+   "find": [
+    "IXC-16"
+   ]
+  },
+  {
+   "file": "two-devices.json",
+   "find": [
+    "IXC-14",
+    "IXC-18"
+   ]
+  },
+  {
+   "file": "long-job.json",
+   "find": [
+    "IXC-01",
+    "IXC-03",
+    "IXC-13",
+    "IXC-19",
+    "IXC-20"
+   ]
+  },
+  {
+   "file": "long-job-valid.json",
+   "find": []
+  },
+  {
+   "file": "allowed-with-reason.json",
+   "find": []
+  }
+ ]
+}

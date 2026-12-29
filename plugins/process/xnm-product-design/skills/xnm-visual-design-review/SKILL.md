@@ -1,0 +1,105 @@
+---
+name: xnm-visual-design-review
+description: "Judge how a screen looks and reads: hierarchy, contrast, balance, scale, grouping, whether it could be anybody's; with marks on the picture, points, and a comparison of two versions if wanted. Use to improve a design that is correct but hard to scan, flat or crowded. Not for token checks (use xnm-design-system-lint), measured pixel defects (use xnm-ui-pixel-qa), accessibility (use xnm-accessibility-review) general usability (use xnm-heuristic-evaluation) composing a new screen (use xnm-visual-hierarchy-design) or finding a new look (use xnm-art-direction)."
+---
+
+# Visual Design Review
+
+Use when a design is correct and usable on paper but hard to scan, flat, crowded or unbalanced, and the team needs reasons rather than taste. Visual design principles describe how people read a composition; applying them makes a screen easier to use as well as better to look at.
+
+## Industry
+This skill carries no industry knowledge. Read the industry or topic from the request (`--fintech`, `--privacy`, `Industry: health`, or the product described; several may be named). For each, find the pack skill `xnm-<industry>-pack`, or a pack file the user attached, and read its `references/xnm-visual-design-review.md`; if the pack has no such file, read its `references/domain-brief.md`. Apply the pack on top of this skill: the stricter rule wins and each problem is reported once. Name the packs applied in the report. With no pack, run as written, say so, and list what a specialist should still check. Ask once if the industry is unclear and would change the result.
+
+## The answer
+- The reader wants the result, not the method. Start with the result and what to do first, in the user's language and in the form they asked for: a list, a message, a slide, a file.
+- The template of this skill is for a full report. Use it as it is when a report is asked for or several people will work from it. Otherwise give its content and leave out parts that are empty, repeat the request or only show the work done.
+- When nothing is wrong, say so plainly. A check that would be good to have is optional and does not hold up a yes.
+- Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not be judged.
+
+## Inputs
+- Figma links with `node-id` or screenshots; the platform and typical viewing size.
+- The purpose of each screen and its single most important element or action.
+- The brand guidelines and design system, which take precedence over general advice.
+
+## The five principles
+| Principle | What it means | What to look for |
+|---|---|---|
+| Scale | Relative size signals importance | Is the most important element the largest? Are there only a few distinct sizes (about three), used consistently? |
+| Visual hierarchy | The eye is led through elements in order of importance | Squint test: what stands out first, second, third, and is that the intended order? Do size, weight, colour and position agree? |
+| Balance | Visual weight is distributed around an axis, symmetrically or not | Does one side feel heavy or empty? Is the asymmetry deliberate? |
+| Contrast | Difference makes things distinct and marks what matters | Do different things look different enough, and similar things the same? Is emphasis reserved for what deserves it? |
+| Gestalt | People see grouped elements as related | Proximity (near things belong together), similarity, common region (a shared container), continuity and alignment, closure |
+
+## Three depths
+| Asked for | Do |
+|---|---|
+| "Quick look", one screen | First seconds, the checks that matter, at most five findings |
+| Nothing said, "what is wrong here", "polish it", "which of the two" | The process below, with `references/critique.md`: what a finding holds, how far to go, when nothing is wrong |
+| "Before release", "rate it", rounds of correction | Also `references/rubric.md`: gates, points with evidence, a separate reviewer where one can be started, comparison of versions |
+
+"Does it look generic", "is it made by a machine": `references/generic-patterns.md` alone.
+
+"Mark it on the picture": `references/critique.md`, `scripts/annotate.py`. The project keeps its direction, patterns, gates and weights in a workbook: read it first; `assets/Visual-Review-Config.xlsx` is an empty one, never required.
+
+A judgement on how something looks needs a picture that was opened. With code or a description only, call it a static review and list what was not seen. To correct in rounds until it holds: WF-11 of `xnm-design-workflows`.
+
+## Process
+1. For each screen, write its purpose and the one thing a user should notice first.
+2. Look at a screenshot at reduced size and blurred (or describe it as if squinting): record the order in which elements draw attention. This order is the reviewer's expert judgement, not user data: label it so, and judge it against the purpose of the screen (a status screen should lead with the state, an action screen with the action).
+3. Go through the checks; measure where possible (sizes used, spacing values, number of type sizes and colours, alignment edges).
+4. For each finding: the principle, what is seen, why it hurts the purpose, the smallest change that helps, and what must stay as it is.
+5. Name what works, with the principle that makes it work, so it is kept.
+6. Ask of each finding whether it may be meant. If the reason is in the subject, the people or the brand, it goes. When little is left, the answer is short: it works, and why.
+
+## Checks
+| Code | Check | Level |
+|---|---|---|
+| VD-01 | The primary element or action is the most prominent thing on the screen | M |
+| VD-02 | No more than one primary action competes for attention per view | M |
+| VD-03 | Type sizes and weights form a small, consistent set, each with a role | m |
+| VD-04 | Elements align to a grid; a small number of alignment edges per screen | m |
+| VD-05 | Spacing groups related items and separates unrelated ones: space inside a group is smaller than space between groups | M |
+| VD-06 | Things that work the same look the same; things that differ look different | M |
+| VD-07 | Colour is used with intent: a limited palette, one accent for emphasis, meaning kept consistent | m |
+| VD-08 | Emphasis is scarce; when everything is bold, nothing is | m |
+| VD-09 | The composition is balanced, or its imbalance serves the hierarchy | m |
+| VD-10 | Density suits the task: neither crowded nor so sparse that related content is split | m |
+| VD-11 | Images and illustrations support the content and do not compete with it | m |
+| VD-12 | The screen is consistent with the other screens of the product | M |
+| VD-13 | It could not carry another product's name without anybody noticing (codes GEN-01 to GEN-23) | m; M where recognition is the aim |
+| VD-16 | Pictures and labels, corners inside corners, line breaks, seams and stand-ins hold when enlarged | m |
+| VD-14 | The small window has a composition of its own; the first thing is still first | M |
+| VD-15 | Texts, names and numbers are such as really occur | m |
+
+## Rules
+- Every finding names a principle and an effect on the user's task. "It looks off" is not a finding.
+- Taste is labelled as preference and kept out of the findings table.
+- The brand and the design system win over a general principle; a conflict is reported, not overridden.
+- Contrast for legibility and target sizes belong to `xnm-accessibility-review`; mention and pass on.
+- Nothing is changed in the file without approval.
+- A size, contrast or colour is a measurement only if it was read from the page or the file; by eye it is "about".
+
+## Weak and strong
+| | Weak | Strong |
+|---|---|---|
+| Meant or not | "The yellow is too loud, the title too big." | "Both are the idea: a poster for one exhibition. They stay. Small: the date is easy to miss." |
+| Taste | "It looks dated." | Not a finding. Name the principle and the effect, or leave it out |
+| Hierarchy | "Too busy." | "Three filled buttons compete; the eye lands on Share before Buy (VD-01, VD-02)." |
+| Spacing | "Spacing is off." | "The price sits 24 pt from its product name and 8 pt from the next card, so it reads as belonging to the wrong item (VD-05)." |
+| Type | "Too many fonts." | "Seven sizes between 11 and 22 pt with no role each; three would carry title, body and caption (VD-03)." |
+| Fix | "Clean it up." | "Make Buy the only filled button; set the others as text buttons." |
+
+## Output
+```
+# Visual design review – <screens> – <date>
+## Per screen: purpose · intended first focus · observed order of attention
+## Findings
+| # | Code | Principle | Level | Where (screen, node-id or URL) | Problem | Evidence | Proposed fix | Confidence |
+## What works and why (keep)
+## Measured facts: type sizes in use, spacing values, colours, alignment edges
+## Preferences (not findings)
+```
+
+---
+
+© 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

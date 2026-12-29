@@ -1,0 +1,102 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "localization-result/1",
+ "description": "What became of every string of a request in every language asked for.",
+ "type": "object",
+ "required": [
+  "contract",
+  "project_id",
+  "source_locale",
+  "results",
+  "count"
+ ],
+ "properties": {
+  "contract": {
+   "const": "localization-result/1"
+  },
+  "project_id": {
+   "type": "string",
+   "minLength": 1
+  },
+  "source_locale": {
+   "type": "string",
+   "pattern": "^[A-Za-z]{2,8}(-[A-Za-z0-9]{1,8})*$"
+  },
+  "source_revision": {
+   "type": "string"
+  },
+  "results": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "string_id",
+     "locale",
+     "outcome"
+    ],
+    "properties": {
+     "string_id": {
+      "type": "string",
+      "minLength": 1
+     },
+     "locale": {
+      "type": "string",
+      "pattern": "^[A-Za-z]{2,8}(-[A-Za-z0-9]{1,8})*$"
+     },
+     "outcome": {
+      "enum": [
+       "translated",
+       "kept",
+       "blocked",
+       "excluded",
+       "missing"
+      ]
+     },
+     "target_text": {
+      "type": "string"
+     },
+     "status": {
+      "enum": [
+       "DRAFT",
+       "CHECKED",
+       "AI_CHECKED",
+       "BLOCKED",
+       "PENDING_REVIEW",
+       "APPROVED",
+       "STALE",
+       ""
+      ]
+     },
+     "reason": {
+      "type": "string"
+     },
+     "back_translation": {
+      "type": "string"
+     },
+     "open_question": {
+      "type": "string"
+     },
+     "domain_validation": {
+      "enum": [
+       "required",
+       "not required",
+       "not known"
+      ],
+      "description": "A language check says nothing about the rules of a field. Whoever owns the field decides."
+     },
+     "extensions": {
+      "type": "object"
+     }
+    }
+   }
+  },
+  "count": {
+   "type": "object",
+   "description": "For each locale the number of each outcome. The numbers add up to the strings of the request."
+  },
+  "extensions": {
+   "type": "object",
+   "description": "Anything a sender adds. A reader keeps what it does not know."
+  }
+ }
+}

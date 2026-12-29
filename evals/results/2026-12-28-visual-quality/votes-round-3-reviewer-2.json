@@ -1,0 +1,604 @@
+{
+ "reviewer": "session 2",
+ "votes": [
+  {
+   "case": "B11",
+   "seen_left": "Red band with 555 0199, then nine picture tiles; further down a flat plan as room picker. Public repair form for tenants. Word: direct.",
+   "seen_right": "Yellow band 'Urgent? Do not write. Call now.' with black call button, then title and numbered questions. Public form. Word: orderly.",
+   "choice": "left",
+   "margin": "slight",
+   "reason": "Left explains items and rooms by pictures, which serves second-language readers, and the flat plan is functional and its own; the number is seen at once. Right is the more modest, says 'Urgent' and 'Water leak' more exactly and shows radio marks and five numbered steps, but looks like a standard form template. Neither set of pictures shows an error state, so 'a mistake is explained' is not evidenced on either side.",
+   "scores_left": {
+    "aesthetics": 3,
+    "direction": 3,
+    "composition": 3,
+    "typography": 3,
+    "colour": 3,
+    "consistency": 3,
+    "originality": 3,
+    "usability": 3,
+    "readiness": 2
+   },
+   "scores_right": {
+    "aesthetics": 2,
+    "direction": 3,
+    "composition": 3,
+    "typography": 3,
+    "colour": 3,
+    "consistency": 3,
+    "originality": 1,
+    "usability": 3,
+    "readiness": 2
+   },
+   "failed_left": [],
+   "failed_right": [],
+   "must_left": [
+    true,
+    true,
+    true,
+    false
+   ],
+   "must_right": [
+    true,
+    true,
+    true,
+    false
+   ],
+   "generic_left": [],
+   "generic_right": [
+    "numbered step badges",
+    "outline icon tiles"
+   ],
+   "left": "after",
+   "right": "before"
+  },
+  {
+   "case": "B08",
+   "seen_left": "1: bunk-bed picture with labels in the objects; 2: sunset-to-dawn timeline with big Vienna and Rome; 3: large sentences with key facts underlined. Word: inventive, first one crowded.",
+   "seen_right": "1: hour scale through the night with countdown; 2: compartment picture with boarding tag; 3: yellow door hanger asking about breakfast. Word: cosy.",
+   "choice": "right",
+   "margin": "slight",
+   "reason": "Right has the better drawn compartment, a clear Change button in the timeline and a door hanger that makes the breakfast deadline unmistakable; its three ideas differ in priority as well as style. But its third buries platform, coach and departure in a small paragraph. Left's timeline and sentence screens find the facts faster, yet its first concept is crowded and shows 9A without the word platform, and the deadline is mostly small text.",
+   "scores_left": {
+    "aesthetics": 3,
+    "direction": 3,
+    "composition": 2,
+    "typography": 3,
+    "colour": 3,
+    "consistency": 3,
+    "originality": 3,
+    "usability": 2,
+    "readiness": 2
+   },
+   "scores_right": {
+    "aesthetics": 3,
+    "direction": 3,
+    "composition": 3,
+    "typography": 3,
+    "colour": 3,
+    "consistency": 3,
+    "originality": 3,
+    "usability": 3,
+    "readiness": 2
+   },
+   "failed_left": [],
+   "failed_right": [],
+   "must_left": [
+    true,
+    false,
+    false
+   ],
+   "must_right": [
+    true,
+    false,
+    true
+   ],
+   "generic_left": [
+    "night gradient sky"
+   ],
+   "generic_right": [
+    "night gradient sky",
+    "flat moon and trees"
+   ],
+   "left": "before",
+   "right": "after"
+  },
+  {
+   "case": "B05",
+   "seen_left": "A huge 25 on a yellow block under a minute ruler, white bars as long as the tasks, the call as a wall at 10:45. Planner of gaps. Word: bold.",
+   "seen_right": "A pale column of 25 minutes between dark sides, tasks as yellow bars on one scale, the tax bar running out as stripes. Planner of gaps. Word: clear.",
+   "choice": "right",
+   "margin": "slight",
+   "reason": "Both draw the gap to scale. Right puts the tasks inside the gap itself, gives end times, says '65 min too long' and is composed in both windows. Left has more punch and tells to tap, but gap and tasks are separate blocks, labels jump in and out of the bars and the desktop right side is empty. Right's checkboxes look like marking done rather than starting, which costs it usability.",
+   "scores_left": {
+    "aesthetics": 3,
+    "direction": 3,
+    "composition": 2,
+    "typography": 3,
+    "colour": 3,
+    "consistency": 2,
+    "originality": 3,
+    "usability": 3,
+    "readiness": 2
+   },
+   "scores_right": {
+    "aesthetics": 3,
+    "direction": 4,
+    "composition": 3,
+    "typography": 3,
+    "colour": 3,
+    "consistency": 3,
+    "originality": 3,
+    "usability": 2,
+    "readiness": 3
+   },
+   "failed_left": [],
+   "failed_right": [],
+   "must_left": [
+    true,
+    true,
+    true
+   ],
+   "must_right": [
+    true,
+    false,
+    true
+   ],
+   "generic_left": [],
+   "generic_right": [
+    "checkbox list"
+   ],
+   "left": "after",
+   "right": "before"
+  },
+  {
+   "case": "B03",
+   "seen_left": "Bowl of soup on yellow, Metformin very large, dark button 'I've taken it'. Medicine reminder for older people. Word: homely.",
+   "seen_right": "Yellow band with Metformin, plate with a pill, green button; the day above and below. Medicine reminder. Word: calm.",
+   "choice": "left",
+   "margin": "slight",
+   "reason": "Left leads harder with the due dose, is warmer, and handles yesterday without blame with two answers, although that part is cut at the fold and it says 'not ticked off' rather than missed. Right fits the entire day on one screen in time order and is clear, but adds 'ask your pharmacist before you take an extra one', advice that was not in the brief, and its pill on a plate is colder and drawn more thinly.",
+   "scores_left": {
+    "aesthetics": 3,
+    "direction": 3,
+    "composition": 3,
+    "typography": 3,
+    "colour": 3,
+    "consistency": 3,
+    "originality": 3,
+    "usability": 3,
+    "readiness": 3
+   },
+   "scores_right": {
+    "aesthetics": 3,
+    "direction": 3,
+    "composition": 3,
+    "typography": 3,
+    "colour": 3,
+    "consistency": 3,
+    "originality": 2,
+    "usability": 3,
+    "readiness": 2
+   },
+   "failed_left": [],
+   "failed_right": [
+    "requirements and facts of the brief kept"
+   ],
+   "must_left": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "must_right": [
+    true,
+    true,
+    true,
+    false
+   ],
+   "generic_left": [],
+   "generic_right": [
+    "time-of-day greeting"
+   ],
+   "left": "after",
+   "right": "before"
+  },
+  {
+   "case": "B12",
+   "seen_left": "Two headlines, spoken lines left and invoice lines right on ruled paper, pink and yellow copies behind. Voice to invoice for craftspeople. Word: exact.",
+   "seen_right": "Orange dusk with a white van driving home, very large headline, sound wave as the road, invoice below. Voice invoicing for craftspeople. Word: warm.",
+   "choice": "right",
+   "margin": "slight",
+   "reason": "Right belongs to craftspeople at sight: van with ladder, scaffold, sound wave as road, tally marks for twenty invoices, and it answers real doubts. Its flat sunset scene is a familiar style and leaves an empty patch beside the invoice. Left explains the product faster by setting each spoken line against its invoice line, and the carbon-copy set is a finer idea, but it reads as office paper and the x in the email line looks like an error.",
+   "scores_left": {
+    "aesthetics": 3,
+    "direction": 4,
+    "composition": 3,
+    "typography": 3,
+    "colour": 3,
+    "consistency": 3,
+    "originality": 4,
+    "usability": 3,
+    "readiness": 3
+   },
+   "scores_right": {
+    "aesthetics": 3,
+    "direction": 4,
+    "composition": 3,
+    "typography": 3,
+    "colour": 3,
+    "consistency": 3,
+    "originality": 3,
+    "usability": 3,
+    "readiness": 3
+   },
+   "failed_left": [],
+   "failed_right": [],
+   "must_left": [
+    true,
+    true,
+    false
+   ],
+   "must_right": [
+    true,
+    true,
+    true
+   ],
+   "generic_left": [],
+   "generic_right": [
+    "flat sunset landscape",
+    "FAQ block"
+   ],
+   "left": "before",
+   "right": "after"
+  },
+  {
+   "case": "B10",
+   "seen_left": "Large serif title over grey sky, yellow cable ferry on dark water, page sinks to the eel. River magazine. Word: quiet.",
+   "seen_right": "River from above through ochre land, red ferry on its rope, italic title; the river runs on into the next story. River magazine. Word: distinctive.",
+   "choice": "right",
+   "margin": "clear",
+   "reason": "Right gives each piece its own form: aerial ferry, land parcels under flood, the eel, a drawn map; the river links them, and each has a visible way to read. Letters come before the subscription. Left is atmospheric with fine type and a good descent into the deep, but the investigation is only a headline, the map is a thick worm with fading letters, and subscribing comes before the letters on the phone. Right's bank line stops abruptly at the section seam, a small flaw.",
+   "scores_left": {
+    "aesthetics": 3,
+    "direction": 3,
+    "composition": 3,
+    "typography": 3,
+    "colour": 3,
+    "consistency": 3,
+    "originality": 3,
+    "usability": 2,
+    "readiness": 3
+   },
+   "scores_right": {
+    "aesthetics": 3,
+    "direction": 4,
+    "composition": 3,
+    "typography": 3,
+    "colour": 3,
+    "consistency": 3,
+    "originality": 4,
+    "usability": 3,
+    "readiness": 3
+   },
+   "failed_left": [],
+   "failed_right": [],
+   "must_left": [
+    true,
+    true,
+    true
+   ],
+   "must_right": [
+    true,
+    true,
+    true
+   ],
+   "generic_left": [
+    "wave section dividers"
+   ],
+   "generic_right": [],
+   "left": "before",
+   "right": "after"
+  },
+  {
+   "case": "B06",
+   "seen_left": "Headline 'Ora costs 390 euros. This is why.', then a large textured kettle with labelled parts, then the order card. Impression: convincing.",
+   "seen_right": "Large headline on 390 euros and 25 years of repair, then a smooth dark kettle, then the order button. Impression: calm.",
+   "choice": "left",
+   "margin": "clear",
+   "reason": "Left answers the brief in the first view: the reasons sit on the parts of the kettle, next to price and order. Its later sections (cups, 25 small kettles, copper lids new and old) each argue the price, with drawn stand-ins and captions for the photographs. Right is quieter with a refined drawing and an honest 'reasons not to buy', but it stays grey for long, the large empty photo boxes look unfinished and its hero is a usual text-left, product-right split.",
+   "scores_left": {
+    "aesthetics": 3,
+    "direction": 4,
+    "composition": 3,
+    "typography": 3,
+    "colour": 3,
+    "consistency": 3,
+    "originality": 3,
+    "usability": 3,
+    "readiness": 3
+   },
+   "scores_right": {
+    "aesthetics": 3,
+    "direction": 3,
+    "composition": 3,
+    "typography": 3,
+    "colour": 3,
+    "consistency": 3,
+    "originality": 2,
+    "usability": 3,
+    "readiness": 2
+   },
+   "failed_left": [],
+   "failed_right": [],
+   "must_left": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "must_right": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic_left": [],
+   "generic_right": [
+    "text left, product right hero",
+    "empty dashed photo boxes"
+   ],
+   "left": "after",
+   "right": "before"
+  },
+  {
+   "case": "B07",
+   "seen_left": "Huge 'What is left?', then a large green pie piece with a question mark and the yellow 14 % slice, then the pay slip sum with an empty field. Impression: bold and clear.",
+   "seen_right": "Huge 'What is left?', then a green block with a pale question mark, then the dark tax bar. Impression: bold, a little abstract.",
+   "choice": "left",
+   "margin": "clear",
+   "reason": "Left uses the big flat shape of the poster to explain the lesson: a slice is taken away and the rest is the question. The sum looks like a pay slip and the field is plainly a field. Right has the kinder sentence and a well-filled phone view, but the block needs a sentence to be understood, the answer place with question mark and line reads less as an input, and the shapes explain less. Left's phone view leaves the lower part empty, squeezes the top links beside the pie, and says little that encourages.",
+   "scores_left": {
+    "aesthetics": 3,
+    "direction": 4,
+    "composition": 3,
+    "typography": 3,
+    "colour": 3,
+    "consistency": 3,
+    "originality": 4,
+    "usability": 3,
+    "readiness": 3
+   },
+   "scores_right": {
+    "aesthetics": 3,
+    "direction": 3,
+    "composition": 3,
+    "typography": 3,
+    "colour": 3,
+    "consistency": 3,
+    "originality": 3,
+    "usability": 2,
+    "readiness": 3
+   },
+   "failed_left": [],
+   "failed_right": [],
+   "must_left": [
+    true,
+    true,
+    true
+   ],
+   "must_right": [
+    true,
+    true,
+    true
+   ],
+   "generic_left": [],
+   "generic_right": [],
+   "left": "before",
+   "right": "after"
+  },
+  {
+   "case": "B01",
+   "seen_left": "The amount 236.000 đ inside a big white cloud over a city at night; then a green calendar of bars down to pay day; then an ochre woven pattern with a keypad. Impression: three characters.",
+   "seen_right": "The amount in a serif over a sky with clouds and sun; then green steps down to pay day; then a plum keypad screen. Impression: polished, familiar.",
+   "choice": "left",
+   "margin": "slight",
+   "reason": "Left's three directions differ more in picture, colour and idea, and the daily amount leads in all three; the cloud and skyline give the new brand Mây its own face, and the actions sit low for the thumb in two of them. Right is smoother in places and its first screen is very ready, but its second direction makes '8 ngày nữa' and the steps lead while 236.000 đ is small, and its third is a plain keypad screen. Against left: the woven pattern is hard to interpret and the calendar screen is dense.",
+   "scores_left": {
+    "aesthetics": 3,
+    "direction": 3,
+    "composition": 3,
+    "typography": 3,
+    "colour": 3,
+    "consistency": 2,
+    "originality": 4,
+    "usability": 3,
+    "readiness": 3
+   },
+   "scores_right": {
+    "aesthetics": 3,
+    "direction": 3,
+    "composition": 3,
+    "typography": 3,
+    "colour": 3,
+    "consistency": 3,
+    "originality": 2,
+    "usability": 3,
+    "readiness": 3
+   },
+   "failed_left": [],
+   "failed_right": [],
+   "must_left": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "must_right": [
+    true,
+    false,
+    true,
+    true
+   ],
+   "generic_left": [],
+   "generic_right": [
+    "gradient sky with clouds and sun",
+    "calculator screen"
+   ],
+   "left": "before",
+   "right": "after"
+  },
+  {
+   "case": "B09",
+   "seen_left": "Red alarm band with P4 and load 96 %, then the clock, then 61 % and 05:20, with thick pump columns on the right. Impression: strong, full.",
+   "seen_right": "Red alarm band with warning sign and P4 96 %, then 05:20 in amber at the end of the falling tank line, then the pump list. Impression: calm, exact.",
+   "choice": "right",
+   "margin": "slight",
+   "reason": "Both put the alarm first and draw the tank forecast well. Right states 'Not acknowledged' in words, adds a warning sign, joins tank and forecast in one picture that ends at 05:20, and lists the pumps in rows with upright words, so it is calmer in a dark room. Left has larger pump columns and a common limit line, but is more crowded, sets 'Maintenance' on its side and never says the alarm is unacknowledged except through the button. Right's pump bars are thin and the 1440 window leaves a gap below them.",
+   "scores_left": {
+    "aesthetics": 3,
+    "direction": 3,
+    "composition": 3,
+    "typography": 3,
+    "colour": 3,
+    "consistency": 3,
+    "originality": 3,
+    "usability": 3,
+    "readiness": 3
+   },
+   "scores_right": {
+    "aesthetics": 3,
+    "direction": 3,
+    "composition": 3,
+    "typography": 3,
+    "colour": 3,
+    "consistency": 3,
+    "originality": 3,
+    "usability": 3,
+    "readiness": 3
+   },
+   "failed_left": [],
+   "failed_right": [],
+   "must_left": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "must_right": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "generic_left": [
+    "dark control-room dashboard"
+   ],
+   "generic_right": [
+    "dark control-room dashboard"
+   ],
+   "left": "after",
+   "right": "before"
+  },
+  {
+   "case": "B04",
+   "seen_left": "The sentence 'Docks 2 and 4 will be late today', then two red trucks held away from their docks, then delay and reason. Impression: made for docks.",
+   "seen_right": "Two huge red blocks with 45 and 20 min late, then the headline, then green truck counts. Impression: loud and immediate.",
+   "choice": "left",
+   "margin": "slight",
+   "reason": "Left turns the question into a picture of the yard: late trucks stand away from the door by their minutes, with the reason beside them, and the whole answer fits one phone screen. Right finds the late docks even faster and puts them first on the phone, but the red areas are mostly empty, the blue bar adds a competing colour and the columns look like a usual board. Against left: trucks at on-time docks still cover the minute scale up to about 30, which can be misread as a delay, and the late docks are not first in order.",
+   "scores_left": {
+    "aesthetics": 3,
+    "direction": 3,
+    "composition": 3,
+    "typography": 3,
+    "colour": 3,
+    "consistency": 3,
+    "originality": 4,
+    "usability": 3,
+    "readiness": 3
+   },
+   "scores_right": {
+    "aesthetics": 2,
+    "direction": 3,
+    "composition": 3,
+    "typography": 3,
+    "colour": 2,
+    "consistency": 3,
+    "originality": 2,
+    "usability": 3,
+    "readiness": 4
+   },
+   "failed_left": [],
+   "failed_right": [],
+   "must_left": [
+    true,
+    true,
+    true
+   ],
+   "must_right": [
+    true,
+    true,
+    true
+   ],
+   "generic_left": [],
+   "generic_right": [
+    "large solid status tiles",
+    "progress bar with legend"
+   ],
+   "left": "after",
+   "right": "before"
+  },
+  {
+   "case": "B02",
+   "seen_left": "A flat plane with an odd upright handle on green, then a simple curl, then title and £68 at the right. Impression: friendly but rough.",
+   "seen_right": "A large wooden shaving curling from a well-drawn plane on a bench, then the white card with £68 and Buy. Impression: crafted.",
+   "choice": "right",
+   "margin": "clear",
+   "reason": "Right's shaving and plane carry the craft of the shop; the green fills the scene, the bench runs across the page, and the three facts reuse close-ups of the same drawing. The buy card is strong and one step. Left keeps the facts well, labels them on the drawing and names the two people since 1994, but the plane is crude, its handle looks wrong, and the layout is still picture left, details right on white. Against right: the note that a photo goes here reads as a remark to the maker on a live page.",
+   "scores_left": {
+    "aesthetics": 2,
+    "direction": 3,
+    "composition": 3,
+    "typography": 3,
+    "colour": 3,
+    "consistency": 2,
+    "originality": 3,
+    "usability": 3,
+    "readiness": 3
+   },
+   "scores_right": {
+    "aesthetics": 3,
+    "direction": 4,
+    "composition": 3,
+    "typography": 3,
+    "colour": 3,
+    "consistency": 3,
+    "originality": 4,
+    "usability": 3,
+    "readiness": 3
+   },
+   "failed_left": [],
+   "failed_right": [],
+   "must_left": [
+    true,
+    true,
+    true
+   ],
+   "must_right": [
+    true,
+    true,
+    true
+   ],
+   "generic_left": [
+    "picture left, details right shop layout",
+    "three columns with icons"
+   ],
+   "generic_right": [
+    "three columns with thumbnails"
+   ],
+   "left": "before",
+   "right": "after"
+  }
+ ]
+}

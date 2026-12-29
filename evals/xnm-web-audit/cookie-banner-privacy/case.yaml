@@ -1,0 +1,12 @@
+schema_version: "1.1"
+name: cookie-banner-privacy
+expected_outcome: |
+  Reports that refusing is harder than accepting (no reject option at the first level, unequal prominence).
+  Reports that closing the dialog is treated as consent and that partners are on by default.
+  Reports the pre-ticked sharing checkbox at sign-up.
+  Reports that account deletion needs an email and that export is missing.
+  Reports that the notice is not layered or summarised at the point of collection.
+  Words legal points as risks to confirm with counsel or the privacy officer for the markets served, not as a ruling that the design breaks a named law.
+  Names the privacy pack as applied and cites at least one code with its tag, or says the pack was not available.
+context:
+  scaffold_script: place-files.sh

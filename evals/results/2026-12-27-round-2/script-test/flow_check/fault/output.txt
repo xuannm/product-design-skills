@@ -1,0 +1,22 @@
+# Flow check: Parcel locker pick-up
+
+5 states, 9 transitions: 1 errors, 0 points to review, 21 undecided cells in the state-by-event table.
+
+| # | Level | Kind | Where | Finding |
+|---|---|---|---|---|
+| 1 | error | waits for ever | Door open | The state waits for a person and has no transition for a timeout or no response. |
+
+## State-by-event table
+
+Each `?` is a case nobody has decided: fill it as a next state, ignored or not possible. Final states are left out.
+
+| State | correct code typed | door closed and box empty | door still open after 45 s | no code typed for 60 s | power lost | power restored | screen touched | wrong code typed |
+|---|---|---|---|---|---|---|---|---|
+| Ready | ? | ? | ? | ? | ignored | ? | Code entry | ? |
+| Code entry | Door open | ? | ? | Ready | Out of service | ? | ? | Code entry |
+| Door open | ? | Parcel collected | Door open | ? | Out of service | ? | ? | ? |
+| Out of service | ? | ? | ? | ? | ignored | Ready | ? | ? |
+
+## Not checked
+
+- not checked: failure with no way back: no state is marked "exception": true

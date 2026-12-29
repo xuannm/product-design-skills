@@ -1,0 +1,43 @@
+{
+ "title": "List",
+ "done_when": "sorted",
+ "interactions": [
+  {
+   "id": "P-1",
+   "trigger": "presses the head",
+   "outcomes": {
+    "done": {
+     "shows": "Done",
+     "tells": "completed",
+     "known": "completed",
+     "completes": true
+    }
+   },
+   "from": "list",
+   "requires": [
+    "R1"
+   ],
+   "accept": [
+    "Given ..., when ..., then ..."
+   ]
+  },
+  {
+   "id": "P-2",
+   "trigger": "Presses the head",
+   "outcomes": {
+    "done": {
+     "shows": "Done",
+     "tells": "completed",
+     "known": "completed"
+    }
+   },
+   "from": "list",
+   "requires": [
+    "R1"
+   ],
+   "accept": [
+    "Given ..., when ..., then ..."
+   ]
+  }
+ ]
+}

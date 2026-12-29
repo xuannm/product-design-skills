@@ -1,0 +1,126 @@
+---
+name: xnm-states-and-feedback-design
+description: "Design every state of a screen or component and the feedback for each action: empty, loading, partial, error pages such as 404 and 500, success, offline, no permission, long jobs, and the way back. Also which loading pattern fits. Use when a design shows only the ideal state. Not for finding missing cases in a spec (use xnm-abnormal-case-finder) or for animation timing (use xnm-motion-design-spec)."
+---
+
+# States and Feedback Design
+
+Use when a screen or component has been designed with perfect data and must now work with none, too much, slow, wrong or forbidden data. Users spend much of their time in the states nobody drew.
+
+## Industry
+This skill carries no industry knowledge. Read the industry or topic from the request (`--fintech`, `--privacy`, `Industry: health`, or the product described; several may be named). For each, find the pack skill `xnm-<industry>-pack`, or a pack file the user attached, and read its `references/xnm-states-and-feedback-design.md`; if the pack has no such file, read its `references/domain-brief.md`. Apply the pack on top of this skill: the stricter rule wins and each problem is reported once. Name the packs applied in the report. With no pack, run as written, say so, and list what a specialist should still check. Ask once if the industry is unclear and would change the result.
+
+## The answer
+- The reader wants the result, not the method. Start with the result and what to do first, in the user's language and in the form they asked for: a list, a message, a slide, a file.
+- The template of this skill is for a full report. Use it as it is when a report is asked for or several people will work from it. Otherwise give its content and leave out parts that are empty, repeat the request or only show the work done.
+- When nothing is wrong, say so plainly. A check that would be good to have is optional and does not hold up a yes.
+- Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not be judged.
+
+## Project limits
+Look whether the project has said what it is built with: in this conversation, its instructions, an attached or connected technical workbook, engineering documents. If so, use it without asking again: a confirmed hard limit is kept or named, with its source; an unknown one becomes a question, never a limit and never a promise. If not, go on, and ask one question only where the answer would change the result. An exploration ("forget the limits") stays free and says what it would need. How to read, set up or judge it: `xnm-technical-input-to-design`. The same for its design system (library, tokens, component list, guidelines, configuration workbook): use what is there, then its variants, then extend, and only then something new, with the reason. Names and values come from the source; what was not seen is not claimed. No system: work without one and do not set one up unasked.
+
+## References, only what the task needs
+| Question | Read |
+|---|---|
+| Skeleton or spinner, pages or endless scrolling, lazy loading, refreshing, live values | `references/loading.md` |
+| Which "nothing" is it, null or zero, no permission, session over, files, long jobs, offline, ways back | `references/data-and-recovery.md` |
+| What does 404, 409, 501 or an error of the business mean here | `responses.md` in the references of `xnm-technical-input-to-design` |
+
+Draw what differs. A state that changes one part is a variant or a note beside the screen, not another screen.
+
+## Inputs
+- The screen or component and the data it shows; where the data comes from and how long it can take.
+- The actions on it, and which can fail, take time or be undone.
+- Who may see or do what (roles, plans, permissions).
+
+## Process
+1. **List the states** of each data region with this matrix, and cross out only what truly cannot happen:
+   | State | Question | Design answers |
+   |---|---|---|
+   | First use, empty | Nothing yet because the user has not started | What this is for, one action to start, an example |
+   | Empty by choice | The user cleared or filtered everything | Says why it is empty, offers to clear the filter |
+   | Loading, first time | No data to show yet | Skeleton of the layout; nothing that jumps when data arrives |
+   | Loading, refresh | Old data exists | Keep old data visible, show quiet progress |
+   | Partial | Some parts loaded, some failed or are still coming | Show what there is; mark and retry the rest in place |
+   | Ideal | Typical data | The design everyone drew |
+   | Too much | Long text, hundreds of items, large numbers | Truncation, wrapping, paging, grouping |
+   | Error | The request failed | What failed, what is still safe, retry, another route |
+   | Offline | No connection | What still works, what will be sent later |
+   | No permission | Not allowed | Why, and who can grant it; no dead controls without a reason |
+   | Waiting to be sent, out of date, in conflict | What is shown is not what the service holds | Since when; what will happen; which version, and who chooses |
+   | Done | The task is complete | Confirmation, next step |
+2. **Design feedback for every action** by how long the system takes:
+   | System takes | Feedback |
+   |---|---|
+   | Under 0.1 s | The result itself; a pressed state on the control |
+   | 0.1 to 1 s | The control shows it is working; no spinner over the page |
+   | 1 to 10 s | A progress indicator near the action; skeleton for content; the rest of the screen stays usable |
+   | Over 10 s | Determinate progress or steps, an estimate, a way to cancel, and permission to leave and be told when it is done |
+3. **Choose optimistic or confirmed updates.** Show the result at once and undo on failure only when failure is rare and the action is easy to reverse (like, reorder, mark as read). Wait for confirmation when money, messages to others or deletion are involved.
+   Tell sent, accepted, completed and "no answer yet" apart, and let an older answer never overwrite a newer state; table in `xnm-interaction-flow-design`.
+4. **Choose the channel for each message:**
+   | Message | Channel |
+   |---|---|
+   | Result of the user's own action, low stakes | Inline change, or a brief toast with Undo |
+   | Problem with a field or item | Inline, at the item |
+   | Problem that blocks the page | Banner at the top of the content, stays until solved |
+   | Decision needed before going on | Dialog |
+   | Something that happened while away | Notification centre or badge |
+   A toast never carries the only copy of an error or of anything the user must read.
+5. **Prefer undo to confirmation.** For reversible actions, do it and offer Undo for several seconds. Confirm only what cannot be reversed.
+6. **Write the state copy** with the structure: what happened, why if it helps, what to do next.
+7. **Lay the states side by side** for each region and check that the layout does not jump between them.
+
+## Rules
+| Code | Rule |
+|---|---|
+| STF-01 | Every data region has designs for empty, loading, error and too-much states, or a written reason why one cannot occur |
+| STF-02 | A first-use empty state says what the area is for and offers the action that fills it |
+| STF-03 | Loading keeps the layout: content does not shift when data arrives |
+| STF-04 | Every action gives feedback within 0.1 s, and visible progress when it takes over 1 s |
+| STF-05 | A wait over 10 s shows progress, can be cancelled or left, and reports its result |
+| STF-06 | An error says what failed and offers a next action; the user's input and context are kept |
+| STF-07 | A failure of one part does not blank the whole screen |
+| STF-08 | A disabled or hidden control has a discoverable reason |
+| STF-09 | Status messages are exposed to assistive technology without moving focus |
+| STF-10 | A message the user must read does not disappear on its own |
+| STF-11 | A failure never looks like "nothing found", and a missing value never like zero |
+| STF-12 | Progress in numbers only where something is counted; uploaded, processed and done are different words |
+| STF-13 | "Try again" is offered only where it can help and does no harm. After a change without an answer: look first |
+
+## Where the numbers come from
+Every number in this skill carries one of the four labels of `docs/conventions.md` of the library: **Standard** (a standard or law, with its clause), **Research** (a study, with author, year and link), **Platform** (a platform's guideline, with link), **Judgement** (design experience, said plainly). A Judgement value is a starting point to adjust; a Standard value is not.
+
+| Number | Label | Source |
+|---|---|---|
+| Response-time limits of about 0.1 s (feels instant), 1 s (flow of thought kept), 10 s (attention kept) | Research | Miller, R. B. (1968), Response time in man-computer conversational transactions, https://doi.org/10.1145/1476589.1476628; Card, S. K., Robertson, G. G., Mackinlay, J. D. (1991), The information visualizer, an information workspace, https://doi.org/10.1145/108844.108874 |
+| Status messages announced without moving focus | Standard | WCAG 2.2, 4.1.3 Status Messages, level AA, https://www.w3.org/TR/WCAG22/ |
+| A message the user must read does not disappear on its own | Standard | WCAG 2.2, 2.2.1 Timing Adjustable, level A, for content with a time limit |
+| Undo offered for several seconds (8 s in the example) | Judgement | Long enough to notice and act; lengthen for users who need more time |
+| Optimistic update only when failure is rare and the action is easy to reverse | Judgement | Design experience |
+
+## Weak and strong
+| | Weak | Strong |
+|---|---|---|
+| Empty | A blank table with headers | "No invoices yet. Create your first invoice", a button, a sample row |
+| Filtered to nothing | "No results" | "No invoices match Overdue + March. Clear filters" |
+| Loading | Full-page spinner, then the layout jumps | Skeleton rows the height of real rows; header and filters usable |
+| Partial failure | The whole dashboard replaced by an error page | Three cards shown; the fourth says "Could not load sales. Retry" |
+| Delete | "Are you sure?" on every delete | Item removed, "Invoice deleted · Undo" for 8 seconds |
+| Long action | Frozen button for 40 seconds | "Importing 1,240 of 5,000 rows · about 1 minute left · Cancel"; safe to leave |
+| Error toast | "Error 500" for 3 seconds | Banner: "We could not save your changes. They are kept on this device. Try again" |
+
+## Output
+```
+# States and feedback – <screen or component> – <date>
+## Regions and their data sources
+## State matrix: region · state · what the user sees · copy · action offered
+## Action feedback: action · expected duration · feedback · optimistic or confirmed · undo or confirm
+## Message channels used
+## States that cannot occur, with the reason
+## Open questions for engineering (timings, failure modes)
+```
+
+---
+
+© 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

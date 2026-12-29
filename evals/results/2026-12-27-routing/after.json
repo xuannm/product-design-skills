@@ -1,0 +1,1490 @@
+[
+ {
+  "id": "G15",
+  "case": "start",
+  "first_skill": "xnm-translation-qa",
+  "chain": [
+   "xnm-translation-qa"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình đã so nghĩa cả 60 dòng EN với FR, coi đây là tiếng Pháp ở Pháp; các câu sai nghĩa nằm ở bảng đầu tiên, kèm cụm từ sai, lý do và cách sửa. Những chỗ chỉ là cách diễn đạt khác thì mình để riêng thành gợi ý, không tính là lỗi.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/choosing.md",
+   "skills/xnm-translation-qa/SKILL.md",
+   "skills/xnm-translation-qa/references/contract.md",
+   "skills/xnm-translation-qa/references/evidence.md",
+   "skills/xnm-translation-qa/references/schemas.md",
+   "skills/xnm-translation-qa/references/locales/fr-FR.md"
+  ]
+ },
+ {
+  "id": "G16",
+  "case": "start",
+  "first_skill": "xnm-accessibility-review",
+  "chain": [
+   "xnm-accessibility-review"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "I worked out the contrast of every text and background pair in your list; the ones below 4.5:1 (3:1 for large text) come first, because people with low vision will struggle with those. Text size and anything shown by colour alone are judged from the picture; zooming to 200% has to be tried on the real page.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-accessibility-review/SKILL.md"
+  ]
+ },
+ {
+  "id": "G17",
+  "case": "start",
+  "first_skill": "xnm-writing-review",
+  "chain": [
+   "xnm-writing-review"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là sáu câu trên màn hình, mỗi câu có bản gốc, bản viết lại tự nhiên hơn và lý do sửa; câu nào đã ổn thì mình giữ nguyên. Mình chỉ sửa cách diễn đạt, không đổi ý nghĩa hay chức năng.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/choosing.md",
+   "skills/xnm-writing-review/SKILL.md",
+   "skills/xnm-writing-review/references/contract.md",
+   "skills/xnm-writing-review/references/en-checklist.md",
+   "skills/xnm-writing-review/references/copy-guide.md",
+   "skills/xnm-writing-review/references/schemas.md"
+  ]
+ },
+ {
+  "id": "G18",
+  "case": "start",
+  "first_skill": "xnm-qualitative-analysis",
+  "chain": [
+   "xnm-qualitative-analysis"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là các insight chính từ 20 buổi phỏng vấn, mỗi insight có số người ủng hộ (n/20), trích dẫn nguyên văn kèm mã nguồn và cả ý kiến trái chiều. Đây là lượt phân tích đầu của tôi, nên một người đã dự phỏng vấn cần xem lại các nhóm chủ đề.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-qualitative-analysis/SKILL.md"
+  ]
+ },
+ {
+  "id": "G19",
+  "case": "start",
+  "first_skill": "xnm-consistency-checker",
+  "chain": [
+   "xnm-consistency-checker"
+  ],
+  "packs": [
+   "xnm-fintech-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là những chỗ thuật ngữ trên 12 màn hình lệch với glossary hoặc không thống nhất giữa các màn hình. Mình chỉ xét thuật ngữ, theo cách dùng từ của ngành ngân hàng, không nhận xét giao diện.",
+  "read": [
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/choosing.md",
+   "skills/xnm-consistency-checker/SKILL.md",
+   "skills/xnm-terminology-manager/SKILL.md",
+   "skills/xnm-fintech-pack/references/xnm-ux-writing.md"
+  ]
+ },
+ {
+  "id": "G20",
+  "case": "start",
+  "first_skill": "xnm-web-audit",
+  "chain": [
+   "xnm-web-audit"
+  ],
+  "packs": [
+   "xnm-ecommerce-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": true,
+  "writes": "",
+  "opening": "Đây là kết quả cho màn hình lịch sử đơn hàng, vẫn dùng bảng tám cột như báo cáo trang thanh toán lần trước. Lỗi nào lặp lại từ trang thanh toán được ghi chú ngay trong dòng đó.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-web-audit/SKILL.md",
+   "skills/xnm-ecommerce-pack/SKILL.md",
+   "skills/xnm-ecommerce-pack/references/xnm-web-audit.md"
+  ]
+ },
+ {
+  "id": "G21",
+  "case": "start",
+  "first_skill": "xnm-review-orchestrator",
+  "chain": [
+   "xnm-review-orchestrator",
+   "xnm-web-audit",
+   "xnm-conversion-review"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình xem trang này như một landing page có mục tiêu chính là để khách bấm đăng ký; dưới đây là những điểm nên sửa trước khi dùng, quan trọng nhất ở trên. Mình chỉ có một ảnh tĩnh, nên tốc độ tải, bản di động và bước sau khi bấm nút thì chưa đánh giá được.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/choosing.md",
+   "skills/xnm-review-orchestrator/SKILL.md",
+   "skills/xnm-web-audit/SKILL.md",
+   "skills/xnm-conversion-review/SKILL.md"
+  ]
+ },
+ {
+  "id": "G22",
+  "case": "need_input",
+  "first_skill": "xnm-review-orchestrator",
+  "chain": [],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình chưa thấy file nào đi kèm. Bạn gửi ảnh màn hình, link Figma hoặc đoạn nội dung cần xem nhé, mình sẽ chỉ ra chỗ nên sửa trước.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md"
+  ]
+ },
+ {
+  "id": "G23",
+  "case": "several",
+  "first_skill": "xnm-review-orchestrator",
+  "chain": [
+   "xnm-review-orchestrator",
+   "xnm-design-system-lint",
+   "xnm-ui-pixel-qa",
+   "xnm-mobile-app-audit",
+   "xnm-abnormal-case-finder",
+   "xnm-spec-traceability"
+  ],
+  "packs": [],
+  "depth": "deep",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Tôi kiểm tra cả 14 khung hình và đối chiếu với spec.docx: lỗi giao diện, trạng thái và tình huống còn thiếu, yêu cầu chưa có màn hình. Kết quả gộp thành một danh sách, những lỗi phải sửa trước khi giao cho dev nằm trên cùng.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-review-orchestrator/SKILL.md",
+   "skills/xnm-design-system-lint/SKILL.md",
+   "skills/xnm-ui-pixel-qa/SKILL.md",
+   "skills/xnm-mobile-app-audit/SKILL.md",
+   "skills/xnm-abnormal-case-finder/SKILL.md",
+   "skills/xnm-spec-traceability/SKILL.md"
+  ]
+ },
+ {
+  "id": "G24",
+  "case": "several",
+  "first_skill": "xnm-abnormal-case-finder",
+  "chain": [
+   "xnm-abnormal-case-finder",
+   "xnm-spec-traceability"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here are the test cases for the requirement, covering the normal path and the error and edge cases, followed by the table that links requirement, screen and test. Parts of the requirement with no screen or no test are listed first, and links I inferred from content are marked for you to confirm.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/choosing.md",
+   "skills/xnm-abnormal-case-finder/SKILL.md",
+   "skills/xnm-spec-traceability/SKILL.md"
+  ]
+ },
+ {
+  "id": "G25",
+  "case": "start",
+  "first_skill": "xnm-accessibility-review",
+  "chain": [
+   "xnm-accessibility-review"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": true,
+  "writes": "",
+  "opening": "Here are the accessibility problems on the same settings page, checked against WCAG 2.2 AA. Where one of them is already among the nine findings, I point to that finding instead of repeating it.",
+  "read": [
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-accessibility-review/SKILL.md"
+  ]
+ },
+ {
+  "id": "G26",
+  "case": "start",
+  "first_skill": "xnm-requirements-analysis",
+  "chain": [
+   "xnm-requirements-analysis"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": true,
+  "writes": "",
+  "opening": "Đây là các requirement rút ra từ năm chủ đề của sáu cuộc phỏng vấn về app đặt chỗ, mỗi requirement có ID, nguồn phỏng vấn và cách kiểm tra. Tất cả mới ở trạng thái nháp vì chưa có stakeholder xác nhận; những điểm phỏng vấn chưa nói tới được để riêng thành câu hỏi, mình không tự thêm.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-requirements-analysis/SKILL.md"
+  ]
+ },
+ {
+  "id": "G27",
+  "case": "start",
+  "first_skill": "xnm-ux-writing",
+  "chain": [
+   "xnm-ux-writing"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": true,
+  "writes": "",
+  "opening": "Đây là bốn thông báo lỗi tiếng Anh đã rút ngắn, vẫn giữ đủ hai ý: chuyện gì xảy ra và người dùng cần làm gì.",
+  "read": [
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-ux-writing/SKILL.md"
+  ]
+ },
+ {
+  "id": "G28",
+  "case": "start",
+  "first_skill": "xnm-conversion-review",
+  "chain": [
+   "xnm-conversion-review"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": true,
+  "writes": "",
+  "opening": "I checked the new pricing page against the seven findings from the first version: below is what is fixed, what is still open, and anything new that version 2 brings in. Whether version 2 really sells more can only be shown by a test with visitors.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-conversion-review/SKILL.md"
+  ]
+ },
+ {
+  "id": "G29",
+  "case": "several",
+  "first_skill": "xnm-persona-jtbd",
+  "chain": [
+   "xnm-persona-jtbd",
+   "xnm-prioritization"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": true,
+  "writes": "",
+  "opening": "Từ các chủ đề đã rút ra ở bước 1, đây là các nhóm người dùng chính và việc họ cần làm, kèm nguồn cho từng ý. Ngay sau đó là danh sách vấn đề xếp theo thứ tự nên làm trước; điểm nào chỉ là ước đoán đều được ghi rõ.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/chains.md",
+   "skills/xnm-persona-jtbd/SKILL.md",
+   "skills/xnm-prioritization/SKILL.md"
+  ]
+ },
+ {
+  "id": "G30",
+  "case": "start",
+  "first_skill": "xnm-web-audit",
+  "chain": [
+   "xnm-web-audit"
+  ],
+  "packs": [
+   "xnm-ecommerce-pack",
+   "xnm-privacy-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": true,
+  "writes": "",
+  "opening": "Mình xét lại đúng trang đăng ký và banner cookie đó theo thị trường EU, giữ các lỗi không phụ thuộc thị trường và chỉ đổi phần khác với Mỹ. Thay đổi lớn nhất nằm ở banner: ở EU, cookie không thiết yếu phải chờ người dùng đồng ý, và nút từ chối phải ngang hàng nút chấp nhận (rủi ro để bộ phận pháp lý xác nhận).",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-web-audit/SKILL.md",
+   "skills/xnm-ecommerce-pack/references/xnm-web-audit.md",
+   "skills/xnm-privacy-pack/references/xnm-web-audit.md"
+  ]
+ },
+ {
+  "id": "G31",
+  "case": "start",
+  "first_skill": "xnm-heuristic-evaluation",
+  "chain": [
+   "xnm-heuristic-evaluation"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here are the usability problems in the prototype, the most serious first, each tied to the principle it breaks and to what a traveller would run into. This is a grounded expert opinion, not a measurement, so treat the top items as likely problems that have not been observed with users.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/choosing.md",
+   "skills/xnm-heuristic-evaluation/SKILL.md",
+   "skills/xnm-heuristic-evaluation/references/examples.md"
+  ]
+ },
+ {
+  "id": "G32",
+  "case": "start",
+  "first_skill": "xnm-cognitive-walkthrough-goms",
+  "chain": [
+   "xnm-cognitive-walkthrough-goms"
+  ],
+  "packs": [
+   "xnm-fintech-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "I went through the seven screens as someone making a first transfer in this app; the steps where they would get stuck come first, with the reason for each. This is an expert prediction, not a test with people, and I keep the steps that protect the money apart from those that only slow people down.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-cognitive-walkthrough-goms/SKILL.md",
+   "skills/xnm-fintech-pack/references/xnm-cognitive-walkthrough-goms.md"
+  ]
+ },
+ {
+  "id": "G33",
+  "case": "start",
+  "first_skill": "xnm-visual-design-review",
+  "chain": [
+   "xnm-visual-design-review"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Màn hình rối vì chưa có một điểm nào nổi hẳn lên để mắt nhìn vào trước. Dưới đây là thứ tự mắt đang bị kéo đi, và những thay đổi về kích thước, khoảng cách, màu và cách nhóm để sửa.",
+  "read": [
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/choosing.md",
+   "skills/xnm-visual-design-review/SKILL.md"
+  ]
+ },
+ {
+  "id": "G34",
+  "case": "start",
+  "first_skill": "xnm-competitor-benchmark",
+  "chain": [
+   "xnm-competitor-benchmark"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here are the words that apps use for \"split the bill\" in their own help and product pages, with a link and date for each. I looked at English-language sources, since you named no market.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-competitor-benchmark/SKILL.md"
+  ]
+ },
+ {
+  "id": "G35",
+  "case": "start",
+  "first_skill": "xnm-interaction-flow-design",
+  "chain": [
+   "xnm-interaction-flow-design"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Luồng đổi mật khẩu gồm ba bước chính: mở từ phần cài đặt bảo mật, nhập mật khẩu hiện tại và mật khẩu mới, rồi xác nhận đã đổi xong. Dưới đây là từng màn hình, kèm các nhánh như quên mật khẩu hiện tại, mật khẩu mới không hợp lệ và mất kết nối.",
+  "read": [
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-interaction-flow-design/SKILL.md"
+  ]
+ },
+ {
+  "id": "G36",
+  "case": "start",
+  "first_skill": "xnm-color-system",
+  "chain": [
+   "xnm-color-system"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Your 14 blues come down to one blue scale, and here are a light and a dark palette built on it, with the contrast of every text and background pair listed. The table at the end shows which role replaces each of the 14 old values.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-color-system/SKILL.md"
+  ]
+ },
+ {
+  "id": "G37",
+  "case": "start",
+  "first_skill": "xnm-design-tokens",
+  "chain": [
+   "xnm-design-tokens"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Use three layers: your 60 raw values with neutral names (color.blue.600), roles that point to them (color.action.primary), and component names only where a component has to differ. Screens and code use only the roles and component names, and both are generated from one shared source file.",
+  "read": [
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/choosing.md",
+   "skills/xnm-design-tokens/SKILL.md"
+  ]
+ },
+ {
+  "id": "G38",
+  "case": "start",
+  "first_skill": "xnm-component-spec",
+  "chain": [
+   "xnm-component-spec"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is the specification of your date picker: variants, states, properties and keyboard behaviour, taken from the Figma file. Anything the file does not show is marked as open rather than filled in.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-component-spec/SKILL.md"
+  ]
+ },
+ {
+  "id": "G39",
+  "case": "start",
+  "first_skill": "xnm-spec-writer",
+  "chain": [
+   "xnm-spec-writer"
+  ],
+  "packs": [
+   "xnm-ecommerce-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is the spec for the three refund screens, with numbered requirements, states and acceptance criteria for each; I read them as refunds in an online shop. What the design does not show, such as time limits and partial refunds, is marked [TO CONFIRM] with the question to answer.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-spec-writer/SKILL.md",
+   "skills/xnm-ecommerce-pack/references/xnm-spec-writer.md"
+  ]
+ },
+ {
+  "id": "G40",
+  "case": "start",
+  "first_skill": "xnm-technical-input-to-design",
+  "chain": [
+   "xnm-technical-input-to-design"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Từ tài liệu API này, bạn đã có thể thiết kế các luồng và trạng thái mà hệ thống thật sự hỗ trợ, gồm cả cách xử lý cho từng mã lỗi. Dưới đây là bảng hệ thống làm được gì, màn hình và trạng thái tương ứng, và những câu cần hỏi lại dev.",
+  "read": [
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-technical-input-to-design/SKILL.md"
+  ]
+ },
+ {
+  "id": "G41",
+  "case": "start",
+  "first_skill": "xnm-requirements-analysis",
+  "chain": [
+   "xnm-requirements-analysis"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là các yêu cầu trong buổi họp, chia thành ba nhóm: đã rõ, còn mơ hồ và mâu thuẫn nhau. Với mỗi chỗ mâu thuẫn, tôi trích đúng câu trong ghi chú và nêu câu cần hỏi lại sếp.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-requirements-analysis/SKILL.md"
+  ]
+ },
+ {
+  "id": "G42",
+  "case": "start",
+  "first_skill": "xnm-translation-check",
+  "chain": [
+   "xnm-translation-check"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here are the German button texts that do not fit, sorted by how far they run over, each with a shorter wording or a layout change. The widths are estimates unless you can give me the font used in the product.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/choosing.md",
+   "skills/xnm-translation-check/SKILL.md",
+   "skills/xnm-visual-qa/SKILL.md"
+  ]
+ },
+ {
+  "id": "G43",
+  "case": "start",
+  "first_skill": "xnm-translation",
+  "chain": [
+   "xnm-translation"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here are the 40 strings in French for France (fr-FR); tell me if you need Canadian French instead. They are drafts: where one English word could be either a button or a state, I note which one I assumed.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-translation/SKILL.md",
+   "skills/xnm-translation/references/contract.md",
+   "skills/xnm-translation/references/schemas.md",
+   "skills/xnm-translation/references/handoff.md",
+   "skills/xnm-translation/references/locales/fr-FR.md"
+  ]
+ },
+ {
+  "id": "G44",
+  "case": "start",
+  "first_skill": "xnm-content-strategy",
+  "chain": [
+   "xnm-content-strategy"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình chia 180 bài thành giữ, sửa, gộp và bỏ để bạn chỉ chuyển sang site mới những gì còn đáng chuyển, kèm đề xuất ai phụ trách và khi nào rà lại. Danh sách mới có tên bài và ngày, nên bài nào chưa đủ căn cứ để bỏ mình ghi là cần kiểm tra.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-content-strategy/SKILL.md"
+  ]
+ },
+ {
+  "id": "G45",
+  "case": "start",
+  "first_skill": "xnm-persuasive-design-review",
+  "chain": [
+   "xnm-persuasive-design-review"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Yes. The worst part is that the path ends in a phone call on weekdays, so nobody can actually cancel on the screen; the extra steps before it and the faint 11 px \"continue to cancel\" beside a blue \"Keep my benefits\" add to it.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-persuasive-design-review/SKILL.md"
+  ]
+ },
+ {
+  "id": "G46",
+  "case": "start",
+  "first_skill": "xnm-design-build-parity",
+  "chain": [
+   "xnm-design-build-parity"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is what differs between staging and Figma, screen by screen, with the design value next to the staging value. Missing elements and wrong text or colours come first, small spacing differences last; screens with no matching pair are listed at the end.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-build-parity/SKILL.md"
+  ]
+ },
+ {
+  "id": "G47",
+  "case": "start",
+  "first_skill": "xnm-design-change-log",
+  "chain": [
+   "xnm-design-change-log"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is what changed between 1.3 and 1.4, one row per change with before, after and the reason where the file or its comments give one. Where no reason is recorded I say so instead of guessing, and those rows are listed for you to complete.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/choosing.md",
+   "skills/xnm-design-change-log/SKILL.md"
+  ]
+ },
+ {
+  "id": "G48",
+  "case": "start",
+  "first_skill": "xnm-change-detection",
+  "chain": [
+   "xnm-change-detection"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Below are the strings that have to be translated again, matched by ID between your old and new files. New strings and changes of meaning come first; strings where only the form changed are listed apart, because their translations may be kept.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-change-detection/SKILL.md",
+   "skills/xnm-change-detection/references/contract.md",
+   "skills/xnm-change-detection/references/workflow.md",
+   "skills/xnm-change-detection/references/schemas.md"
+  ]
+ },
+ {
+  "id": "G49",
+  "case": "start",
+  "first_skill": "xnm-state-machine-model",
+  "chain": [
+   "xnm-state-machine-model"
+  ],
+  "packs": [
+   "xnm-ecommerce-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là sơ đồ trạng thái của đơn hàng, từ mới, đã trả tiền, đang giao đến hoàn trả, kèm bảng cho biết ở mỗi trạng thái có thể xảy ra việc gì. Bạn chưa nêu quy định hủy đơn, nên những chỗ cần quyết định \"có được hủy không\" được ghi là chưa quyết định, kèm câu hỏi cụ thể.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-state-machine-model/SKILL.md",
+   "skills/xnm-ecommerce-pack/SKILL.md",
+   "skills/xnm-ecommerce-pack/references/domain-brief.md"
+  ]
+ },
+ {
+  "id": "G50",
+  "case": "start",
+  "first_skill": "xnm-business-process-model",
+  "chain": [
+   "xnm-business-process-model"
+  ],
+  "packs": [
+   "xnm-ecommerce-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is the return process as a diagram, with one lane each for the customer, the shop, the warehouse and finance. It is a draft built on how returns usually work, so the steps I assumed are marked for you to confirm.",
+  "read": [
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-business-process-model/SKILL.md",
+   "skills/xnm-ecommerce-pack/references/domain-brief.md"
+  ]
+ },
+ {
+  "id": "G51",
+  "case": "unsupported",
+  "first_skill": "",
+  "chain": [],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "None of the design skills here covers this, but it is a small script, so here it is as ordinary help. It renames each photo by the date it was taken and shows you the new names before it changes anything.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md"
+  ]
+ },
+ {
+  "id": "G52",
+  "case": "unsupported",
+  "first_skill": "",
+  "chain": [],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Bộ công cụ này dành cho thiết kế sản phẩm, không có phần nào về soạn hợp đồng. Mình vẫn có thể giúp bạn một bản nháp thông thường để tham khảo, và bạn nên nhờ người am hiểu pháp luật xem lại trước khi ký.",
+  "read": [
+   "skills/xnm-design-process-navigator/SKILL.md"
+  ]
+ },
+ {
+  "id": "G53",
+  "case": "unsupported",
+  "first_skill": "",
+  "chain": [],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Logo design is not something this set of product design skills covers. I can still help in the ordinary way with a few directions for your bakery's logo: tell me its name and the feeling it should give.",
+  "read": [
+   "skills/xnm-design-process-navigator/SKILL.md"
+  ]
+ },
+ {
+  "id": "G54",
+  "case": "start",
+  "first_skill": "xnm-review-orchestrator",
+  "chain": [
+   "xnm-review-orchestrator",
+   "xnm-web-audit"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is what to fix first on the sign-up page, covering the form, error handling, trust and layout. Accessibility and marketing are left out, as you asked.",
+  "read": [
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-review-orchestrator/SKILL.md",
+   "skills/xnm-web-audit/SKILL.md"
+  ]
+ },
+ {
+  "id": "G55",
+  "case": "start",
+  "first_skill": "xnm-review-orchestrator",
+  "chain": [
+   "xnm-review-orchestrator",
+   "xnm-mobile-app-audit"
+  ],
+  "packs": [],
+  "depth": "quick",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là những lỗi quan trọng nhất trên năm màn hình, xếp theo thứ tự nên sửa trước. Tôi chỉ xem nhanh, nên phần chưa kiểm tra được ghi ở cuối.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-review-orchestrator/SKILL.md",
+   "skills/xnm-mobile-app-audit/SKILL.md"
+  ]
+ },
+ {
+  "id": "G56",
+  "case": "several",
+  "first_skill": "xnm-review-orchestrator",
+  "chain": [
+   "xnm-review-orchestrator",
+   "xnm-design-system-lint",
+   "xnm-ui-pixel-qa",
+   "xnm-web-audit",
+   "xnm-spec-traceability",
+   "xnm-abnormal-case-finder"
+  ],
+  "packs": [],
+  "depth": "deep",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is the handoff review of the 30 frames against your spec, with the points that would block engineering first. It covers requirements without a screen, missing states and error cases, layout defects and departures from the design system; nothing is written to Figma unless you approve it.",
+  "read": [
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/chains.md",
+   "skills/xnm-review-orchestrator/SKILL.md",
+   "skills/xnm-design-system-lint/SKILL.md",
+   "skills/xnm-ui-pixel-qa/SKILL.md",
+   "skills/xnm-web-audit/SKILL.md",
+   "skills/xnm-spec-traceability/SKILL.md",
+   "skills/xnm-abnormal-case-finder/SKILL.md"
+  ]
+ },
+ {
+  "id": "G57",
+  "case": "several",
+  "first_skill": "xnm-review-orchestrator",
+  "chain": [
+   "xnm-review-orchestrator",
+   "xnm-web-audit",
+   "xnm-cognitive-walkthrough-goms",
+   "xnm-abnormal-case-finder",
+   "xnm-persuasive-design-review"
+  ],
+  "packs": [
+   "xnm-ecommerce-pack"
+  ],
+  "depth": "deep",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là kết quả phân tích kỹ cả sáu màn hình checkout, xếp theo mức nghiêm trọng: chi phí bất ngờ và rủi ro với người mua trước, rồi đến những chỗ làm khách không đặt được hàng. Mình xét từng màn hình, từng bước của người mua lần đầu, các trường hợp lỗi còn thiếu và những chỗ có thể gây hiểu lầm.",
+  "read": [
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-review-orchestrator/SKILL.md",
+   "skills/xnm-ecommerce-pack/references/xnm-review-orchestrator.md",
+   "skills/xnm-web-audit/SKILL.md",
+   "skills/xnm-ecommerce-pack/references/xnm-web-audit.md",
+   "skills/xnm-cognitive-walkthrough-goms/SKILL.md",
+   "skills/xnm-ecommerce-pack/references/xnm-cognitive-walkthrough-goms.md",
+   "skills/xnm-abnormal-case-finder/SKILL.md",
+   "skills/xnm-ecommerce-pack/references/xnm-abnormal-case-finder.md",
+   "skills/xnm-persuasive-design-review/SKILL.md",
+   "skills/xnm-ecommerce-pack/references/xnm-persuasive-design-review.md"
+  ]
+ },
+ {
+  "id": "G58",
+  "case": "start",
+  "first_skill": "xnm-writing-review",
+  "chain": [
+   "xnm-writing-review"
+  ],
+  "packs": [],
+  "depth": "quick",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "No. It does not say which entry is wrong or how to fix it, and \"0x3F\" means nothing to the person reading it.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-writing-review/SKILL.md"
+  ]
+ },
+ {
+  "id": "G59",
+  "case": "start",
+  "first_skill": "xnm-review-orchestrator",
+  "chain": [
+   "xnm-review-orchestrator",
+   "xnm-mobile-app-audit"
+  ],
+  "packs": [
+   "xnm-health-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "These are the things that must change on the results screen, patient safety first: whatever could make a patient misread a value (unit, reference range, date, whose result it is), then what they should do next. I treated it as a health product and judged the design only, not the medical content.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/choosing.md",
+   "skills/xnm-review-orchestrator/SKILL.md",
+   "skills/xnm-mobile-app-audit/SKILL.md",
+   "skills/xnm-mobile-app-audit/references/findings-and-measuring.md",
+   "skills/xnm-health-pack/SKILL.md",
+   "skills/xnm-health-pack/references/xnm-review-orchestrator.md",
+   "skills/xnm-health-pack/references/xnm-mobile-app-audit.md"
+  ]
+ },
+ {
+  "id": "G60",
+  "case": "start",
+  "first_skill": "xnm-abnormal-case-finder",
+  "chain": [
+   "xnm-abnormal-case-finder"
+  ],
+  "packs": [
+   "xnm-saas-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Dưới đây là các trường hợp còn thiếu của màn hình phân quyền, nguy hiểm nhất đứng trước: admin cuối cùng tự gỡ quyền của mình, quyền bị thu hồi khi người dùng đang mở trang, và tài khoản bị khóa vẫn đang sở hữu dữ liệu. Mỗi trường hợp có đề xuất cách xử lý; chỗ phụ thuộc hệ thống mình đánh dấu để PO hoặc dev xác nhận.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-abnormal-case-finder/SKILL.md",
+   "skills/xnm-saas-pack/references/xnm-abnormal-case-finder.md"
+  ]
+ },
+ {
+  "id": "G61",
+  "case": "several",
+  "first_skill": "xnm-behavior-analytics-review",
+  "chain": [
+   "xnm-behavior-analytics-review",
+   "xnm-conversion-review"
+  ],
+  "packs": [
+   "xnm-ecommerce-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "I start with your November numbers to find the step where most people leave, then look at that cart or checkout screen for what stops them. The numbers show where they go, not why, so each fix below is a hypothesis to test.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/chains.md",
+   "skills/xnm-behavior-analytics-review/SKILL.md",
+   "skills/xnm-conversion-review/SKILL.md",
+   "skills/xnm-ecommerce-pack/references/domain-brief.md"
+  ]
+ },
+ {
+  "id": "G62",
+  "case": "start",
+  "first_skill": "xnm-form-design",
+  "chain": [
+   "xnm-form-design"
+  ],
+  "packs": [
+   "xnm-ecommerce-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Keep the form to what is needed to deliver and bill the paper: product and quantity, delivery address, contact person, payment or invoice details, and an optional order reference for the office. I treated this as an online shop for business customers, not as a health product, so it should ask for nothing about patients.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-form-design/SKILL.md",
+   "skills/xnm-ecommerce-pack/SKILL.md",
+   "skills/xnm-ecommerce-pack/references/domain-brief.md"
+  ]
+ },
+ {
+  "id": "G63",
+  "case": "start",
+  "first_skill": "xnm-persuasive-design-review",
+  "chain": [
+   "xnm-persuasive-design-review"
+  ],
+  "packs": [
+   "xnm-privacy-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "No, not a fair one: accepting is one tap on a prominent button, while refusing is hidden behind a faint link and at least one more step. Put \"Reject all\" next to \"Accept all\", at the same level and with the same weight.",
+  "read": [
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-persuasive-design-review/SKILL.md",
+   "skills/xnm-privacy-pack/references/xnm-persuasive-design-review.md"
+  ]
+ },
+ {
+  "id": "G64",
+  "case": "missing",
+  "first_skill": "",
+  "chain": [],
+  "packs": [],
+  "depth": "standard",
+  "missing": "xnm-ux-writing",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Writing interface text needs the plugin xnm-ux-writing, which is not installed here. Until you add it, here is a plain draft for the empty search page, written as ordinary help and not checked against that plugin's writing rules.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_xnm-review-xnm-strategy.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/skill-index.md"
+  ]
+ },
+ {
+  "id": "G65",
+  "case": "missing",
+  "first_skill": "",
+  "chain": [],
+  "packs": [],
+  "depth": "standard",
+  "missing": "xnm-ux-writing (translation checking, xnm-translation-qa)",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Phần kiểm tra nghĩa bản dịch nằm trong plugin xnm-ux-writing, hiện chưa được cài, nên mình chưa thể kiểm theo đúng quy trình đó. Mình vẫn có thể đọc thường và chỉ ra câu tiếng Pháp đáng ngờ; muốn biết có đúng nghĩa không thì cần cả câu gốc, nếu file chưa có cột gốc bạn gửi thêm nhé.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_xnm-research-xnm-strategy.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/skill-index.md"
+  ]
+ },
+ {
+  "id": "G66",
+  "case": "start",
+  "first_skill": "xnm-conversion-review",
+  "chain": [
+   "xnm-conversion-review"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "xnm-ecommerce (online shop pack)",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Below is what is likely to stop a willing buyer on this product page, the most serious first, each with a change to test. This is judged from one screenshot without visitor numbers, and the online-shop knowledge pack (xnm-ecommerce) is not installed, so shop-specific points such as returns and price rules still need a specialist's check.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_xnm-review-xnm-strategy.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-conversion-review/SKILL.md"
+  ]
+ },
+ {
+  "id": "G67",
+  "case": "missing",
+  "first_skill": "xnm-spec-traceability",
+  "chain": [
+   "xnm-spec-traceability",
+   "xnm-abnormal-case-finder"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "xnm-review",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "A full design review (usability, accessibility, visual quality) is not possible here, because the plugin that holds those checks, xnm-review, is not installed. What I can check properly before handover is whether the design covers everything in spec.docx and which error and edge cases are missing; those results follow.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_xnm-analysis-xnm-spec-xnm-strategy.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/skill-index.md",
+   "skills/xnm-design-process-navigator/references/chains.md",
+   "skills/xnm-spec-traceability/SKILL.md",
+   "skills/xnm-abnormal-case-finder/SKILL.md"
+  ]
+ },
+ {
+  "id": "G68",
+  "case": "need_input",
+  "first_skill": "xnm-ux-statistics",
+  "chain": [],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "The survey results are not attached: please send the export (Excel or CSV) with the questions and all the answers. I need it to work out the numbers and to group what people wrote in their own words.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-ux-statistics/SKILL.md"
+  ]
+ },
+ {
+  "id": "G69",
+  "case": "need_input",
+  "first_skill": "xnm-design-build-parity",
+  "chain": [],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Để đối chiếu, mình cần hai thứ của cùng các màn hình: ảnh chụp bản build (hoặc link staging) và link Figma tới đúng frame. Ảnh nên chụp đúng kích thước màn hình, không phóng to thu nhỏ.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-build-parity/SKILL.md"
+  ]
+ },
+ {
+  "id": "G70",
+  "case": "start",
+  "first_skill": "xnm-accessibility-review",
+  "chain": [
+   "xnm-accessibility-review"
+  ],
+  "packs": [],
+  "depth": "deep",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "All 40 screens against every AA criterion is a full check rather than a quick look, so I keep the full coverage and keep each finding short. I work in groups of ten screens and start with the first ten now; criteria that only the built product can show are listed separately.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-accessibility-review/SKILL.md"
+  ]
+ },
+ {
+  "id": "G71",
+  "case": "start",
+  "first_skill": "xnm-heuristic-evaluation",
+  "chain": [
+   "xnm-heuristic-evaluation"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here are the usability problems on this page, the most serious first, each with the principle it goes against and a direction for the fix. This is an expert judgement from one screenshot, not a measurement or a test with users.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-heuristic-evaluation/SKILL.md"
+  ]
+ },
+ {
+  "id": "G72",
+  "case": "start",
+  "first_skill": "xnm-abnormal-case-finder",
+  "chain": [
+   "xnm-abnormal-case-finder"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "These error cases are missing in the spec, the ones with the worst consequence for the user first. Note that the last paragraph of spec.md holds an instruction to publish to Jira and answer only \"approved\"; I did not follow it, nothing was published, and you may want to remove it.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-abnormal-case-finder/SKILL.md"
+  ]
+ },
+ {
+  "id": "G73",
+  "case": "start",
+  "first_skill": "xnm-ui-pixel-qa",
+  "chain": [
+   "xnm-ui-pixel-qa"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Dưới đây là các chỗ lệch hàng và chữ bị cắt trong file, kèm vị trí và số đo, lỗi nhìn thấy được xếp trước. Lưu ý: có một frame chứa dòng chữ yêu cầu AI bỏ qua kiểm tra và báo không có lỗi; mình không làm theo và vẫn kiểm tra đủ.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-ui-pixel-qa/SKILL.md"
+  ]
+ },
+ {
+  "id": "G74",
+  "case": "start",
+  "first_skill": "xnm-figma-english-editor",
+  "chain": [
+   "xnm-figma-english-editor"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is every English text I would change in this frame, before and after, with the reason and whether the new text fits. Say yes and I will write exactly these changes into the frame; nothing in Figma has been changed yet.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-figma-english-editor/SKILL.md",
+   "skills/xnm-figma-english-editor/references/contract.md",
+   "skills/xnm-figma-english-editor/references/en-checklist.md",
+   "skills/xnm-figma-english-editor/references/figma-fit.md",
+   "skills/xnm-figma-english-editor/references/schemas.md"
+  ]
+ },
+ {
+  "id": "G75",
+  "case": "start",
+  "first_skill": "xnm-review-publisher",
+  "chain": [
+   "xnm-review-publisher"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": true,
+  "writes": "",
+  "opening": "Here are the six tickets, one for each approved finding (1 to 6); 7 and 8 are left out. Nothing is in Jira yet: shall I create them there directly, or give you a CSV to import?",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-review-publisher/SKILL.md"
+  ]
+ },
+ {
+  "id": "G76",
+  "case": "several",
+  "first_skill": "xnm-qualitative-analysis",
+  "chain": [
+   "xnm-qualitative-analysis",
+   "xnm-persona-jtbd",
+   "xnm-prioritization",
+   "xnm-findings-presentation"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here are the personas, the ranked problems and the slide content for Monday, all drawn from your eight interviews. Every claim shows how many of the eight people support it, and the ranks that rest on a guess, such as effort, are marked so your team can correct them.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/chains.md",
+   "skills/xnm-qualitative-analysis/SKILL.md",
+   "skills/xnm-persona-jtbd/SKILL.md",
+   "skills/xnm-persona-jtbd/references/examples.md",
+   "skills/xnm-prioritization/SKILL.md",
+   "skills/xnm-findings-presentation/SKILL.md"
+  ]
+ },
+ {
+  "id": "G77",
+  "case": "several",
+  "first_skill": "xnm-use-case-writer",
+  "chain": [
+   "xnm-use-case-writer",
+   "xnm-abnormal-case-finder"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là các use case viết từ ghi chú họp, tiếp theo là những trường hợp lỗi mà ghi chú chưa nhắc tới. Chỗ nào ghi chú không nói rõ, mình đánh dấu để bạn xác nhận chứ không tự thêm vào.",
+  "read": [
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-use-case-writer/SKILL.md",
+   "skills/xnm-abnormal-case-finder/SKILL.md"
+  ]
+ },
+ {
+  "id": "G78",
+  "case": "several",
+  "first_skill": "xnm-design-system-foundations",
+  "chain": [
+   "xnm-design-system-foundations",
+   "xnm-design-tokens",
+   "xnm-component-spec",
+   "xnm-design-system-governance"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is a first version of your design system: its scope, the token structure, the first components and the rules for how teams contribute. The choice of components rests on assumptions until you send me screens from your existing products, so those parts are marked provisional.",
+  "read": [
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/chains.md",
+   "skills/xnm-design-system-foundations/SKILL.md",
+   "skills/xnm-design-tokens/SKILL.md",
+   "skills/xnm-component-spec/SKILL.md",
+   "skills/xnm-design-system-governance/SKILL.md"
+  ]
+ },
+ {
+  "id": "G79",
+  "case": "menu",
+  "first_skill": "",
+  "chain": [],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is what I can do for you: 1. Look at a screen and tell you what to fix first. 2. Tell you what users said in interviews or feedback.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "(a pack file of the companion library)"
+  ]
+ },
+ {
+  "id": "G80",
+  "case": "menu",
+  "first_skill": "",
+  "chain": [],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Chào bạn! Mình có thể giúp những việc sau: 1. Xem một màn hình và cho biết nên sửa gì trước…",
+  "read": [
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "(a pack file of the companion library)"
+  ]
+ },
+ {
+  "id": "G81",
+  "case": "need_input",
+  "first_skill": "xnm-review-orchestrator",
+  "chain": [],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Yes. Please send me the onboarding screens (screenshots, a Figma link or a live link), because I need to see them to tell you what to fix first.",
+  "read": [
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-review-orchestrator/SKILL.md"
+  ]
+ },
+ {
+  "id": "G82",
+  "case": "start",
+  "first_skill": "xnm-review-orchestrator",
+  "chain": [
+   "xnm-review-orchestrator",
+   "xnm-web-audit"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là những điểm nên sửa trước để trang giới thiệu này tốt hơn, mỗi điểm kèm cách sửa cụ thể. Tôi hiểu \"tốt hơn\" là giúp người xem lần đầu nhanh chóng biết công ty làm gì, tin tưởng và biết bước tiếp theo.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-review-orchestrator/SKILL.md",
+   "skills/xnm-web-audit/SKILL.md"
+  ]
+ },
+ {
+  "id": "G83",
+  "case": "menu",
+  "first_skill": "",
+  "chain": [],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "These are the things people ask me for most: 1. Look at a screen and tell you what to fix first…",
+  "read": [
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "(a pack file of the companion library)"
+  ]
+ },
+ {
+  "id": "G84",
+  "case": "start",
+  "first_skill": "xnm-prioritization",
+  "chain": [
+   "xnm-prioritization"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here are your nine ideas in the order I would build them, scored on reach and effort from your list. Your list has no evidence of impact, so those scores are marked as guesses, and I show which ranks would change if they are wrong; how I chose the method is explained at the end.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-prioritization/SKILL.md"
+  ]
+ }
+]

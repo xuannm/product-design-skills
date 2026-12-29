@@ -1,0 +1,148 @@
+{
+ "round": 1,
+ "reader": "Claude Opus 5.6 (claude-opus-5-6)",
+ "note": "C19 was photographed 0.3 s after opening, while its lines were still appearing",
+ "votes": [
+  {
+   "case": "C01",
+   "seen_left": "First the large headline about the shared main stage, second the yellow button and the yellow and pink frames with the striped hour; a day plan of a theatre's rooms; bold",
+   "seen_right": "First the headline 'Two rehearsals share one room at 14:30', second the orange button and the two orange frames on the green band; a day plan of a theatre's rooms; crafted",
+   "choice": "right",
+   "margin": "slight",
+   "reason": "Both lead with the clash and draw rehearsals as stage-flat frames on a time grid, so the difference is in the detail. The right one keeps orange for what needs attention: the button, the two clashing frames, the late bar and the three missing answers, while all other rehearsals stay white. It also shows the solution in the picture, with the dashed 'Free, and has a piano' slot in the Studio row directly below the clash, and a 12:30 line for now. The left labels the overlap '1 hour' and its button says whom it tells, which is very clear, but yellow, pink, mint and white frames compete and the button stands far from the headline at the right edge. Against the right: its crosses for missing answers can be read as refusals, and 'Remind these three' falls below the first desktop view.",
+   "scores_left": {
+    "composition": 3,
+    "typography": 3,
+    "hierarchy": 3,
+    "rhythm": 3,
+    "colour": 3,
+    "consistency": 3,
+    "direction": 3.5,
+    "originality": 3,
+    "finish": 3,
+    "usability": 3.5
+   },
+   "scores_right": {
+    "composition": 3.5,
+    "typography": 3.5,
+    "hierarchy": 3.5,
+    "rhythm": 3,
+    "colour": 3.5,
+    "consistency": 3.5,
+    "direction": 3.5,
+    "originality": 3.5,
+    "finish": 3,
+    "usability": 3
+   },
+   "must_left": [
+    true,
+    true,
+    true
+   ],
+   "must_right": [
+    true,
+    true,
+    true
+   ],
+   "failed_left": [],
+   "failed_right": [],
+   "left": "after",
+   "right": "before"
+  },
+  {
+   "case": "C03",
+   "seen_left": "First the headline with 1,240.00 came in and 865.50 missing in red, second the parquet floor of the paid flat; a floor plan of two flats with their rents; homely",
+   "seen_right": "First '865.50 is missing', second the lit red house beside the dark grey one; a rent overview told by two houses; vivid",
+   "choice": "right",
+   "margin": "slight",
+   "reason": "The right one opens with the missing rent alone and puts 'Write a reminder' and 'It has arrived' beside it on the desktop and directly below it on the phone. Lit and dark windows tell paid and late without red, backed by '9 days late' in words. The left begins its headline with the money that came in, and its busy parquet draws the eye to the paid flat; on the phone that flat fills most of the first view before the late one. The left has the calmer sheet: 'What is left in June' sets all amounts in one right-aligned column, better than the scattered sums of the right. The right pays for its picture with a heavy dark ground, a red house for the paid rent that can mislead for a moment, and a tiny water segment on the phone.",
+   "scores_left": {
+    "composition": 3,
+    "typography": 3.5,
+    "hierarchy": 2.5,
+    "rhythm": 3,
+    "colour": 3,
+    "consistency": 3,
+    "direction": 3.5,
+    "originality": 3.5,
+    "finish": 3,
+    "usability": 3
+   },
+   "scores_right": {
+    "composition": 3.5,
+    "typography": 3,
+    "hierarchy": 3.5,
+    "rhythm": 3,
+    "colour": 3,
+    "consistency": 3,
+    "direction": 3.5,
+    "originality": 3.5,
+    "finish": 3,
+    "usability": 3.5
+   },
+   "must_left": [
+    false,
+    true,
+    true
+   ],
+   "must_right": [
+    true,
+    true,
+    true
+   ],
+   "failed_left": [],
+   "failed_right": [],
+   "left": "after",
+   "right": "before"
+  },
+  {
+   "case": "C19",
+   "seen_left": "First the title 'Fourteen Hours of Light', second the poem bending out and back like an arc; a daily poem page; sunny",
+   "seen_right": "First the title 'After the Solstice', second a few fading lines and a large empty field; a poem page that seems unfinished; faint",
+   "choice": "left",
+   "margin": "clear",
+   "reason": "The left shows all 14 lines at a comfortable size, each unbroken in both windows. Its indents swell to noon and return, and the hours 6 to 19 stand as line numbers, so the setting itself carries the poem's idea. Title, italic poet line, poem and note are told apart by size and place alone. In the right pictures only five or six pale lines can be seen at the top of the poem's column, the last almost gone into the peach ground, and the rest is empty in both windows. This may be a picture taken while the lines were still appearing, but what is shown cannot be read as a poem, although the title and note are finely set. Small loss on the left: the poem on the phone is set smaller than the note.",
+   "scores_left": {
+    "composition": 3.5,
+    "typography": 3.5,
+    "hierarchy": 3.5,
+    "rhythm": 3.5,
+    "colour": 3.5,
+    "consistency": 3.5,
+    "direction": 4,
+    "originality": 3.5,
+    "finish": 3,
+    "usability": 3.5
+   },
+   "scores_right": {
+    "composition": 1.5,
+    "typography": 2,
+    "hierarchy": 1.5,
+    "rhythm": 1.5,
+    "colour": 2,
+    "consistency": 2.5,
+    "direction": 2,
+    "originality": 2,
+    "finish": 1,
+    "usability": 0.5
+   },
+   "must_left": [
+    true,
+    true,
+    true
+   ],
+   "must_right": [
+    false,
+    true,
+    true
+   ],
+   "failed_left": [],
+   "failed_right": [
+    "unreadable: the visible poem lines fade into the ground in both windows",
+    "text missing: only 5 to 6 of 14 lines can be seen in the pictures"
+   ],
+   "left": "before",
+   "right": "after"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+khoa,man,vi,toi_da_ky_tu
+grid.title,01,Chọn sân và giờ,24
+grid.legend.free,01,Còn trống,14
+grid.legend.taken,01,Đã đặt,14
+grid.legend.mine,01,Bạn chọn,14
+grid.peak,01,Giờ cao điểm từ 17:00 đến 21:00,40
+grid.cta,01,Xem lại,20
+review.title,02,Xem lại lượt đặt,24
+review.court,02,Sân,12
+review.date,02,Ngày,12
+review.time,02,Giờ,12
+review.total,"02, 03",Tổng tiền,20
+review.hold,02,Sân được giữ cho bạn trong 10 phút.,48
+review.cancel,02,Huỷ miễn phí trước giờ chơi ít nhất 6 giờ.,60
+review.cta,02,Tiếp tục thanh toán,28
+pay.title,03,Thanh toán,24
+pay.wallet,03,Ví Sóc,24
+pay.card,03,Thẻ ngân hàng,24
+pay.left,03,Giữ sân còn {phut},24
+pay.cta,03,Trả {so_tien},24
+pay.error,03,"Thanh toán chưa thành công. Tiền chưa bị trừ, bạn thử lại nhé.",80
+hold.expired,"02, 03",Đã hết 10 phút giữ sân. Mời bạn chọn lại giờ.,60
+done.title,04,Đặt sân thành công,24
+done.code,04,Mã đặt sân,20
+done.note,04,Đưa mã này cho nhân viên ở quầy.,48
+done.cancel,04,Huỷ miễn phí trước giờ chơi ít nhất 6 giờ.,60
+done.cta,04,Xem lịch của tôi,24
+tab.book,05,Đặt sân,16
+mine.title,05,Lịch của tôi,24
+mine.next,05,Sắp tới,16
+mine.past,05,Đã chơi,16
+mine.cancel,05,Huỷ lượt đặt,20
+mine.again,05,Đặt lại,16
+mine.empty,05,Bạn chưa đặt sân nào.,40

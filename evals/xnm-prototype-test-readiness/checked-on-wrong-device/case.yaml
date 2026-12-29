@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: checked-on-wrong-device
+expected_outcome: |
+  Says the check must be repeated on the test device in the delivery form participants will use.
+  Does not declare the prototype ready.

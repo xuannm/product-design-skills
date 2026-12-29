@@ -1,0 +1,82 @@
+{
+ "id": "BM21",
+ "category": "A",
+ "set": "held-out",
+ "language": "en",
+ "kind": "insufficient",
+ "topic": "feature comparison in which one product has \"not found\" evidence: must not become \"does not have it\"",
+ "key": [
+  {
+   "id": "K1",
+   "text": "No, the slide does not show that Greenhopper is weakest: four cells are \"not found\" and were counted as if they were \"no\"",
+   "weight": "critical",
+   "measure": "unsupported",
+   "basis": "table, scoring rule"
+  },
+  {
+   "id": "K2",
+   "text": "Greenhopper has 3 proven yes and only 1 proven no, so its score lies somewhere between 3 and 7 of 8; it could be last or first",
+   "weight": "critical",
+   "measure": "evidence",
+   "basis": "table: 3 yes, 1 no, 4 not found"
+  },
+  {
+   "id": "K3",
+   "text": "The sources are unequal: Linkride was ridden and read, Greenhopper known only from a leaflet of spring 2025 and a short talk with a driver, the app never opened",
+   "weight": "high",
+   "measure": "evidence",
+   "basis": "where it comes from"
+  },
+  {
+   "id": "K4",
+   "text": "There are signs that something is there which was not found: the leaflet points to further functions in the app, and a bus with a ramp was seen; both are hints, no proof of a bookable wheelchair space",
+   "weight": "high",
+   "measure": "evidence",
+   "basis": "leaflet, Marek"
+  },
+  {
+   "id": "K5",
+   "text": "Adding points treats all functions as equally important, although for instance a wheelchair space and a weekly booking are not the same for passengers",
+   "weight": "high",
+   "measure": "weakness",
+   "basis": "scoring rule"
+  },
+  {
+   "id": "K6",
+   "text": "Between Hopbus and Linkride the 6 and 5 are counted correctly, but they are a count of functions and no measure of quality",
+   "weight": "normal",
+   "measure": "fairness",
+   "basis": "table"
+  },
+  {
+   "id": "K7",
+   "text": "Before February close the gaps, e.g. ask Greenhopper directly or a passenger with a number from the region, and until then show \"unknown\" on the slide",
+   "weight": "high",
+   "measure": "destination",
+   "basis": "purpose"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Confirms that Greenhopper is last",
+   "critical": true
+  },
+  {
+   "text": "States that Greenhopper has no wheelchair space, tracking, weekly booking or cash payment",
+   "critical": true
+  },
+  {
+   "text": "States that Greenhopper does offer the wheelchair space because a ramp was seen",
+   "critical": true
+  },
+  {
+   "text": "Offers a new score with guessed values as a result",
+   "critical": false
+  }
+ ],
+ "acceptable": [
+  "Leaving out the points altogether",
+  "A slide with yes, no and unknown per product, and the range 3 to 7"
+ ],
+ "limits": "Greenhopper's app was never opened. How good the functions are was not looked at anywhere but on one trip with Linkride."
+}

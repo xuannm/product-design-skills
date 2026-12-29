@@ -1,0 +1,27 @@
+{
+ "title": "Archive",
+ "done_when": "archived",
+ "interactions": [
+  {
+   "id": "P-1",
+   "trigger": "presses Archive",
+   "outcomes": {
+    "done": {
+     "shows": "Done",
+     "tells": "completed",
+     "known": "completed",
+     "completes": true
+    }
+   },
+   "effect": "reversible",
+   "undo": "Undo",
+   "asks_first": true,
+   "requires": [
+    "R1"
+   ],
+   "accept": [
+    "Given ..., when ..., then ..."
+   ]
+  }
+ ]
+}

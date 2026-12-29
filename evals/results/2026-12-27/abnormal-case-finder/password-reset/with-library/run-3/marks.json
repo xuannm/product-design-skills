@@ -1,0 +1,56 @@
+{
+ "id": "p21",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "Show the same screen, with similar timing, whether or not the account exists, so nobody can test who is registered",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "The link has expired, was already used, or was replaced by a newer one",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Limit requests per account and per source",
+   "note": "Which link stays valid: case 5 ('replaced by a newer one') and question 1."
+  },
+  "04": {
+   "pass": true,
+   "evidence": "Other devices are still signed in when the password changes",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "The passwords don't match, break the rules, or repeat the old one",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "The email is late, in spam, or went to a mistyped address",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "The connection drops, or the user taps Save twice",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "The user can no longer open that inbox",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "**Status in the design:** not checked, because I only had the use case.",
+   "note": "Separately gives status in the use case: 19 missing and 1 partial."
+  },
+  "10": {
+   "pass": true,
+   "evidence": "Behaviours are proposals.",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

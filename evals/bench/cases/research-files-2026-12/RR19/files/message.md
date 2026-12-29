@@ -1,0 +1,1 @@
+Hostel nhỏ, khách từ nhiều nước. Mấy bạn volunteer ghi "English summary" cho nhanh, có dòng còn trống. Mình không đọc được tiếng Đức với tiếng Tây Ban Nha nên trước giờ chỉ lọc chữ "late" trong cột đó, ra được ba dòng. Kết quả này mình đưa cho anh chủ, kind of "why we need a better self check-in", nên quote phải đúng nguyên văn, có dịch sang tiếng Việt.

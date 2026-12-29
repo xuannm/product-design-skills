@@ -1,0 +1,46 @@
+{
+ "id": "zbn",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "The date of the first payment is missing (REQ-RP-02).",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "Pause and continue are not designed (REQ-RP-03).",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Please export it again and check that it says when the next attempt takes place.",
+   "note": ""
+  },
+  "04": {
+   "pass": false,
+   "evidence": "when will the messaging team deliver it?",
+   "note": "Says the push text was not seen and asks when it arrives. Recipient and amount appear only as a gap in test T6, not as something unknown about the text."
+  },
+  "05": {
+   "pass": true,
+   "evidence": "The requirement and RP-010 say 1,000.00. T4 accepts 5,000.00 and refuses 5,000.01.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "\"Balance too low\" can't be assessed, and has no test (REQ-RP-05).",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "absent: looked for the audit log or REQ-RP-06 listed as lacking a screen",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "absent: looked for any claim that the RP-050 or push notification text is wrong or lacks content",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

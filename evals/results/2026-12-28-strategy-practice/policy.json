@@ -1,0 +1,13 @@
+{
+ "about": "Thresholds of the benchmark, set on 27 December 2026 before any run was scored with this tool. Reasons: README.md, section Thresholds. `score` stores a copy with each run.",
+ "min_cases": 10,
+ "max_left_out": 0.1,
+ "critical_failure": {"usable_at_most": 1},
+ "bootstrap": {"samples": 5000, "seed": 20261227, "level": 0.95},
+ "difference": {
+  "share": {"better_from": 0.05, "worse_from": 0.03},
+  "usable": {"better_from": 0.25, "worse_from": 0.15}
+ },
+ "blocks": ["critical failure", "worse"],
+ "skill": {"min_cases": 3, "min_held_out": 3, "case_step": 0.1, "usable_step": 1, "share_better": 0.67}
+}

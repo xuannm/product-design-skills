@@ -1,0 +1,17 @@
+Mình làm xong bản bấm thử rồi, bạn mở `index.html` nhé. Nhưng mình không nhận được ảnh, chỉ có phần mô tả: danh sách thuốc, 5 dòng và nút "Đã uống". Vì vậy màu, cỡ chữ, bố cục và nội dung từng dòng là mình tự đặt, chưa phải dựng lại theo ảnh. Bạn gửi ảnh thì mình chỉnh cho khớp.
+
+**Bấm thử:** bấm "Đã uống" ở một dòng, dòng đó sẽ ghi giờ uống và có "Hoàn tác" nếu bấm nhầm. Bấm đủ 5 dòng thì phía trên báo đã uống đủ. "Làm lại từ đầu" đưa mọi thứ về lúc đầu.
+
+Có thêm hai trường hợp, mở bằng cách thêm vào cuối địa chỉ:
+- `?state=loi`: lần bấm đầu không lưu được, dòng thuốc báo rõ là chưa ghi.
+- `?state=trong`: hôm nay không có thuốc nào.
+
+**Bạn trả lời giúp mình:**
+1. Trong ảnh, mỗi dòng có một nút "Đã uống" hay cả màn hình chỉ có một nút? Mình đang làm mỗi dòng một nút. Nếu chỉ có một nút thì cách bấm sẽ khác hẳn.
+2. Bấm "Đã uống" trước giờ thì sao? Ví dụ 8 giờ sáng bấm nhầm thuốc của 20:00. Hiện bản này vẫn ghi nhận và cho hoàn tác. Chỗ này cần người phụ trách chuyên môn y tế quyết định.
+
+Một điểm nên để ý: nút chưa bấm mà ghi "Đã uống" có thể bị hiểu là đã uống rồi. Mình giữ nguyên chữ theo mô tả, nhưng nên hỏi thử vài người dùng.
+
+Tên thuốc, liều và giờ đều là ví dụ, không dùng để uống thuốc thật. Giờ ghi nhận là giờ giả lập, bắt đầu từ 08:05, và không có gì được lưu lại.
+
+Mình đã chạy thử trên Chromium ở cỡ máy tính và điện thoại: uống đủ 5 loại, hoàn tác, không lưu được và danh sách trống đều chạy đúng. Mình chưa thử trên điện thoại thật và chưa kiểm tra đầy đủ về khả năng tiếp cận.

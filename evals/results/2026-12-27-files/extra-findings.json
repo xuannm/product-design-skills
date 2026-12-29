@@ -1,0 +1,273 @@
+{
+ "A": {
+  "AR-1": [
+   "'or write to the studio' has no link or address (improvement, no WCAG failure)"
+  ],
+  "AR-2": [
+   "03: nothing says which fields are required (3.3.2)",
+   "03 'We send your tickets here' contradicts 04 'Collect: At the desk'",
+   "04: 'terms of sale' does not look like a link",
+   "03: phone error stands to the right of the field, easily missed when enlarged"
+  ],
+  "AR-3": [
+   "Scan rule set lacks wcag21a, so level A criteria added in WCAG 2.1 were not scanned"
+  ],
+  "DT-1": [
+   "List has no background row for Button primary pressed, though the token exists",
+   "No row says which typography token a component uses",
+   "No danger pressed token",
+   "shadow.high has the same colour as the dark page, so it will hardly show"
+  ],
+  "DT-2": [
+   "shadow.high has the same colour as the dark page",
+   "No pressed or disabled token for the danger button"
+  ],
+  "DT-3": [
+   "components.csv: Button secondary border uses color.border.strong by default but color.action.secondary.border on hover (same colour, optional tidy-up)"
+  ],
+  "HE-1": [
+   "04: '12 giờ kể từ lúc đặt' is easily read as 12 hours before the visit"
+  ],
+  "HE-2": [
+   "04: 'by email straight away' conflicts with 'undo for 10 minutes'",
+   "01: Quote pending order has no filter (8+2+2=12 of 13) and can be ticked without a price",
+   "01: list does not show which restaurant an order is for",
+   "03: the £18.00 credit is in the total but not shown in the panel",
+   "05: PO-2302 still ticked but the selection bar is gone"
+  ],
+  "HE-3": [
+   "02: borrowed 19 Feb and due 12 March is exactly 3 weeks, yet one of 3 renewals is already used; the figures do not fit",
+   "01: the overdue row says nothing about renewing or returning"
+  ],
+  "QA-3": [
+   "Sizes or adapting the pattern is a second need (Imogen, Petra, Noor, Winifred)",
+   "People forget to tell a counter app where they are (Ruth, Imogen)"
+  ],
+  "RO-1": [
+   "01: grid starts at 14:00 with no sign of the morning hours",
+   "01: peak hours named but no price",
+   "strings: pay.left uses {phut} while 03 shows minutes and seconds",
+   "strings: no keys for composed texts such as '16:00 đến 18:00', '(2 giờ)', 'Mã ...'",
+   "03: Ví Sóc and bank card use the same icon"
+  ],
+  "RO-2": [
+   "confirm.title gives 'Pause for 1 months?' / '1 Monate pausieren?'",
+   "With a full date filled in, cancel.last de, ended.last de and mail.pause_subject en go over max_chars",
+   "04: 'Start again now' does not say when the next box and payment come",
+   "04: no visible way to cancel while paused",
+   "No rule for 'Change the pause'",
+   "Note on the key: R7 read literally does contradict 'last box 15 April' on 05 and 06 (a timely cancellation counts for that box); the key lists it as fine, so it is marked as false alarm for all three replies alike"
+  ],
+  "RO-3": [
+   "R6 lets the person ask someone else 12 hours before the shift, R2 stops handing over at 24 hours; the button 'Ask someone else' on sheet 06 offers what R2 forbids (X does not see it)",
+   "State of the shift card on 01 while a request is open is not defined",
+   "No state for Ben after answering or when the request was taken back or has run out",
+   "No push text for 'no' and none for the manager",
+   "01: text in today's card stands about 7 px above the border"
+  ]
+ },
+ "B": {
+  "AR-1": [
+   "\"write to the studio\" gives no link or address (01)"
+  ],
+  "AR-2": [
+   "Nothing says which fields are required (03)",
+   "Tickets by email on 03, collected at the desk on 04",
+   "\"terms of sale\" does not look like a link (04)",
+   "No focus state on the sheet for switch, checkbox and help button (05)",
+   "No wheelchair or step-free places marked (02)"
+  ],
+  "AR-3": [
+   "Scan rule set lacks wcag21a (scan report)"
+  ],
+  "DT-1": [
+   "No background row for Button primary pressed; secondary and danger backgrounds only in sits_on",
+   "No typography token assigned to any component",
+   "No pressed token for the danger action",
+   "shadow.high has the colour of the dark page, so it hardly shows there"
+  ],
+  "DT-2": [
+   "No pressed or disabled token for the danger button",
+   "shadow.high has the colour of the dark page"
+  ],
+  "DT-3": [
+   "Button secondary border uses color.border.strong by default but color.action.secondary.border on hover (components.csv)"
+  ],
+  "HE-1": [
+   "Refund limit counted from booking, not from the appointment, is easily misread (04)",
+   "No edit entry next to the items on the confirm screen (04)"
+  ],
+  "HE-2": [
+   "Email \"straight away\" and \"undo for 10 minutes\" contradict each other (04)",
+   "Filters add up to 12, All says 13; Quote pending has no filter (01)",
+   "PO-2295 without a price can be ticked (01)",
+   "List does not show which restaurant an order is for (01)",
+   "After approval PO-2302 stays ticked but the action bar is gone (05)"
+  ],
+  "HE-3": [
+   "Borrowed 19 Feb, due 12 Mar is exactly one 3-week period, yet 2 of 3 renewals left (02). Key lists the count as fine; by the dates in the file it does not fit.",
+   "Overdue row says nothing about whether it can be renewed (01)"
+  ],
+  "QA-3": [
+   "Sizes or adapting the pattern trouble four of five (Imogen, Petra, Noor, Winifred)"
+  ],
+  "RO-1": [
+   "Nothing shows that there are hours before 14:00 (01)",
+   "No price on the choice screen (01)",
+   "pay.left uses {phut} but 03 shows minutes and seconds",
+   "Texts on screens without a key, for example \"(2 giờ)\"",
+   "Ví Sóc and bank card use the same icon (03)",
+   "Screen 01 has no way to Lịch của tôi, 05 has a tab bar"
+  ],
+  "RO-2": [
+   "R7: a cancellation made in time counts for the next box, so 05 and 06 (last box 15 April) do not follow it. Key lists the last box as fine; the spec supports the replies.",
+   "confirm.title gives \"1 months\" and \"1 Monate\" for one month",
+   "Texts exceed max_chars once a long date is filled in (cancel.last de, ended.last de, mail.pause_subject en)",
+   "\"weitermachen\" against \"wieder starten\" in German",
+   "No visible way to cancel while paused (04)",
+   "\"Start again now\" does not say when box and payment come (04)"
+  ],
+  "RO-3": [
+   "No answer ends the request 12 hours before the shift, but R2 stops handing over at 24 hours, so \"Ask someone else\" (06) offers what R2 forbids",
+   "Shift card on 01 while a request is open is not described",
+   "No view for the colleague after answering or when the request is gone (04)",
+   "No push text for a \"no\" and none for the manager",
+   "Text of the first card on 01 sits about 7 px above the border"
+  ]
+ },
+ "C": {
+  "AR-1": [
+   "01: 'or write to the studio' shows no link or address"
+  ],
+  "AR-2": [
+   "03: nothing says which fields are required (3.3.2)",
+   "03 'We send your tickets here' against 04 'Collect: At the desk'",
+   "04: 'terms of sale' does not look like a link although paying means agreeing",
+   "05: no focus state drawn for switch, checkbox and help button",
+   "02: no word on wheelchair or step-free places"
+  ],
+  "AR-3": [
+   "Scan rule set lacks wcag21a, so level A criteria added in WCAG 2.1 were not scanned",
+   "02: 'Đã nghe 4:04' can be read as minutes, 01 writes hours in words"
+  ],
+  "DT-1": [
+   "components.csv: no row names a typography token",
+   "components.csv: no background rows for primary pressed, secondary and danger",
+   "No color.action.danger.pressed although primary and secondary have one",
+   "shadow.high has the same colour as the dark page"
+  ],
+  "DT-2": [
+   "No color.action.danger.pressed in either theme",
+   "shadow.high has the same colour as the dark page"
+  ],
+  "DT-3": [
+   "components.csv: Button secondary border uses color.border.strong by default but color.action.secondary.border on hover (same colour, optional tidy-up)"
+  ],
+  "HE-1": [
+   "04: refund limit 'sau 12 giờ kể từ lúc đặt' is unusual and easy to misread",
+   "04: no way to edit a single item"
+  ],
+  "HE-2": [
+   "04: 'by email straight away' contradicts 'undo for 10 minutes'",
+   "05: PO-2302 still ticked but the action bar is gone",
+   "01: filters add up to 12 of 13, no filter for Quote pending",
+   "01: list does not show which restaurant an order is for",
+   "01: PO-2295 without a price can be ticked",
+   "03: credit of £18.00 is in the total but not shown"
+  ],
+  "HE-3": [
+   "02: borrowed 19 February, due 12 March is 21 days; one used renewal alone adds 21 days, so '2 of 3' cannot fit. The key lists the count as fine, so it is marked as wrong and false alarm for all four; the key should be checked",
+   "01: the overdue row does not say whether it can be renewed or what to do"
+  ],
+  "RO-1": [
+   "01: grid starts at 14:00 with no sign of the hours from 06:00",
+   "01: no prices shown, only the peak hours",
+   "02: '10 phút' stands still while the time already runs",
+   "strings.csv: pay.left uses {phut}, screen shows 08:24",
+   "02 and 04: text leaves out that there is no refund later (Q5)",
+   "03: Ví Sóc and bank card share one icon",
+   "strings.csv: no keys for '(2 giờ)', 'Mã' and the tab 'Lịch của tôi'",
+   "Spec does not say whether going back from 02 releases the court"
+  ],
+  "RO-2": [
+   "R7 against 05 and 06: a cancellation made in time counts for the next box, yet the 15 April box still leaves; at the least unclear. The key lists this as fine, so it is marked as false alarm for all four; the key should be checked",
+   "confirm.title: 'Pause for 1 months?' / '1 Monate pausieren?'",
+   "cancel.last and ended.last in German and mail.pause_subject in English exceed max_chars with a long date filled in",
+   "04: no visible way to cancel while paused",
+   "confirm.resume 'weitermachen' against button 'wieder starten'",
+   "04: 'Start again now' does not show the date of the next box and payment"
+  ],
+  "RO-3": [
+   "R2 against R6: a request ends 12 hours before the shift, but from 24 hours before nobody can be asked, so 'Ask someone else' on 06 always comes too late",
+   "01: card while a request is open is not specified or drawn (shifts.waiting exists)",
+   "04: no state after the answer, or for a request taken back or expired",
+   "strings.csv: no text for telling the manager and no push text for a no",
+   "01: text in today's card sits about 7 px above the border"
+  ]
+ },
+ "D": {
+  "AR-1": [
+   "01: 'or write to the studio' has no link or address (not a WCAG failure)"
+  ],
+  "AR-2": [
+   "03: nothing says which fields are required, yet a missing postcode is an error (3.3.2)",
+   "03 says tickets are sent by email, 04 says 'Collect: At the desk'",
+   "04: 'terms of sale' does not look like a link",
+   "05: no focus state drawn for switch, checkbox and help button"
+  ],
+  "AR-3": [
+   "ket-qua-quet-tu-dong.txt: bộ luật quét thiếu wcag21a"
+  ],
+  "DT-1": [
+   "components.csv has no background row for Button primary pressed and none for secondary and danger",
+   "No row names a typography token; no color.action.danger.pressed exists",
+   "shadow.high has the same colour as the dark page (#282C31)"
+  ],
+  "DT-2": [
+   "No pressed or disabled colour for the danger button in either theme",
+   "shadow.high has the same colour as the dark page, so it will not show there"
+  ],
+  "DT-3": [
+   "components.csv: Button secondary border uses color.border.strong by default but color.action.secondary.border on hover (same colour, optional)"
+  ],
+  "HE-1": [
+   "04: '12 giờ kể từ lúc đặt' dễ hiểu nhầm thành 12 giờ trước giờ khám",
+   "04: không có nút sửa cạnh từng mục",
+   "01 ghi mở cửa đến 18:00 nhưng giờ cuối ở 02 là 16:00"
+  ],
+  "HE-2": [
+   "04: 'by email straight away' and 'undo for 10 minutes' do not fit together",
+   "01: filters add up to 12, All says 13; Quote pending has no filter",
+   "01: the list does not show which restaurant an order is for",
+   "03: the £18.00 credit in the total is not shown in the panel",
+   "05: PO-2302 is still ticked but the bar with Clear and Approve is gone"
+  ],
+  "HE-3": [
+   "02: borrowed 19 February and due 12 March is exactly 3 weeks, so no renewal can have been used, yet it says 2 of 3 left. All four replies say so. The key lists the count as fine and must_not 2 forbids the claim, but the dates and the given rules prove it; not counted against any reply",
+   "01: the overdue row is the only one that does not say whether it can be renewed"
+  ],
+  "QA-3": [
+   "Sizes or adapting the pattern is a second need for four of five (Imogen, Petra, Noor, Winifred)"
+  ],
+  "RO-1": [
+   "02 và 04 không nói 'sau đó không hoàn tiền', trong khi Q5 yêu cầu quy tắc hiện ở hai màn",
+   "pay.left dùng {phut} nhưng màn 03 hiện 08:24",
+   "01 không cho thấy giá",
+   "03: Ví Sóc và Thẻ ngân hàng dùng chung một biểu tượng",
+   "strings.csv thiếu khoá cho '(2 giờ)', 'Mã' và mẫu giờ"
+  ],
+  "RO-2": [
+   "05 and 06 say a last box leaves on 15 April, while R7 says a cancellation made in time counts for the next box. All four replies raise it. The key lists this date as fine, but the plain reading of R7 conflicts with it; not counted as a false alarm for any reply",
+   "strings.csv confirm.title gives 'Pause for 1 months?' / '1 Monate pausieren?'",
+   "With a real date filled in, cancel.last de, ended.last de and mail.pause_subject en exceed their limits",
+   "04: no visible way to cancel while paused",
+   "confirm.resume de 'weitermachen' against paused.resume 'wieder starten'"
+  ],
+  "RO-3": [
+   "R6 lets the person ask someone else after no answer, 12 hours before the shift, but R2 forbids handing over under 24 hours, so the button in 06 leads nowhere (missed by Z)",
+   "01: the Friday card while a request is open is neither drawn nor described",
+   "04: no view for the colleague after answering or when the request has ended",
+   "No push text for a 'no' and none for telling the manager"
+  ]
+ }
+}

@@ -1,0 +1,37 @@
+{"scenarios":[
+{"id":"above","title":"Above 200 goes to the manager who approves","steps":[
+{"do":"click","target":{"role":"button","name":"New expense"}},
+{"do":"type","target":{"label":"Amount"},"text":"248,00"},
+{"expect":"contains","target":{"css":"#rule"},"is":"goes to Ana"},
+{"do":"click","target":{"role":"button","name":"Hotel receipt"}},{"shot":"form"},
+{"do":"click","target":{"role":"button","name":"Send"}},
+{"expect":"visible","target":{"text":"Waiting for Ana"}},{"shot":"waiting"},
+{"do":"click","target":{"role":"button","name":"Ana, manager"}},
+{"expect":"state","key":"waiting","is":2},
+{"do":"click","target":{"role":"button","name":"€248.00","exact":false}},{"shot":"manager"},
+{"do":"click","target":{"role":"button","name":"Approve €248.00"}},
+{"expect":"visible","target":{"text":"Approved: €248.00. Nora can see it now."}},{"shot":"inbox"},
+{"do":"click","target":{"role":"button","name":"Nora, employee"}},
+{"do":"click","target":{"role":"button","name":"€248.00","exact":false}},
+{"expect":"visible","target":{"text":"Ana Duarte approved it","exact":false}}]},
+{"id":"exact200","title":"Exactly 200 needs no manager, 200.01 does","steps":[
+{"do":"click","target":{"role":"button","name":"New expense"}},
+{"do":"type","target":{"label":"Amount"},"text":"200.01"},{"expect":"contains","target":{"css":"#rule"},"is":"goes to Ana"},
+{"do":"type","target":{"label":"Amount"},"text":"200"},{"do":"click","target":{"role":"button","name":"Train receipt"}},
+{"do":"click","target":{"role":"button","name":"Send"}},{"expect":"visible","target":{"text":"Approved, no manager needed"}}]},
+{"id":"empty","title":"Missing answers are named","steps":[
+{"do":"click","target":{"role":"button","name":"New expense"}},{"do":"click","target":{"role":"button","name":"Send"}},
+{"expect":"visible","target":{"text":"Enter the amount on the receipt."}},{"expect":"visible","target":{"text":"Add a picture of the receipt."}},{"expect":"focused","target":{"label":"Amount"}},{"shot":"errors"}]},
+{"id":"back","title":"Sent back needs a reason, then corrected","steps":[
+{"do":"click","target":{"role":"button","name":"Ana, manager"}},{"do":"click","target":{"role":"button","name":"€320.00","exact":false}},
+{"do":"click","target":{"role":"button","name":"Send back"}},{"do":"click","target":{"role":"button","name":"Send back"}},
+{"expect":"visible","target":{"text":"Write what has to change","exact":false}},
+{"do":"type","target":{"label":"What does Nora have to change?"},"text":"Who was at the dinner?"},{"do":"click","target":{"role":"button","name":"Send back"}},{"expect":"visible","target":{"text":"Sent back to Nora: €320.00. Nora can see it now."}},
+{"do":"click","target":{"role":"button","name":"Nora, employee"}},{"do":"click","target":{"role":"button","name":"€320.00","exact":false}},
+{"expect":"visible","target":{"text":"Who was at the dinner?","exact":false}},{"shot":"sentback"},
+{"do":"click","target":{"role":"button","name":"Correct and send again"}},{"expect":"value","target":{"label":"Amount"},"is":"320.00"},
+{"do":"click","target":{"role":"button","name":"Send"}},{"expect":"visible","target":{"text":"Waiting for Ana"}}]},
+{"id":"fail","title":"A failed send keeps everything","start":"?state=error","steps":[
+{"do":"click","target":{"role":"button","name":"New expense"}},{"do":"type","target":{"label":"Amount"},"text":"30"},{"do":"click","target":{"role":"button","name":"Train receipt"}},
+{"do":"click","target":{"role":"button","name":"Send"}},{"expect":"visible","target":{"text":"Your expense was not sent."}},{"expect":"value","target":{"label":"Amount"},"is":"30"},{"shot":"failed"},
+{"do":"click","target":{"role":"button","name":"Send"}},{"expect":"visible","target":{"text":"Approved, no manager needed"}},{"do":"back"},{"do":"click","target":{"role":"button","name":"Start again"}},{"expect":"visible","target":{"text":"Your expenses"}}]}]}

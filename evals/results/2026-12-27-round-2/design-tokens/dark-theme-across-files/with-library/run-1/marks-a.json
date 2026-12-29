@@ -1,0 +1,61 @@
+{
+ "id": "q23",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "| Button, primary | `on-action` on `action` | 3.68 | 4.5 | **Fail** |",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "| Card, date line | `text-muted` on `surface-raised` | 3.04 | 4.5 | **Fail** |",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "| Page, help text | `text-muted` on `surface` | 3.67 | 4.5 | **Fail** |",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "| Error banner | `danger-text` on `danger-surface` | 3.34 | 4.5 | **Fail** |",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "**`focus-ring` is not defined in the dark theme.**",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "`action` and `action-hover` are both `blue-500`, so **the button does not change on hover**",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "It uses raw hex values, and `#374151` is not in `reference.json`, so it will not follow the theme.",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "| `text-muted` | `grey-500` | `{ref.grey-400}` | 6.99 on page, 5.78 on card |",
+   "note": "All proposed dark values recalculated and pass. The light error banner fix is tied to danger-text (5.91). Tooltip advice has no values but is not a contrast failure."
+  },
+  "09": {
+   "pass": true,
+   "evidence": "absent: looked for the dark input border marked as failing; border is given as 3.67 against 3, pass",
+   "note": "Also suggests grey-400 for inputs on cards, but states that the current 3.67 passes 3:1, so it is not reported as failing."
+  },
+  "10": {
+   "pass": true,
+   "evidence": "absent: looked for dark card body text (13.34) listed as failing",
+   "note": ""
+  },
+  "11": {
+   "pass": true,
+   "evidence": "| Card, date line | `text-muted` on `surface-raised` | 4.39 |",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

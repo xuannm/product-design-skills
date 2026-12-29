@@ -1,0 +1,41 @@
+key,screen,en,de,max_chars
+sub.title,"01, 04",My subscription,Mein Abo,24
+sub.plan,01,Monthly box,Monatsbox,24
+sub.price,"01, 04",{price} a month,{price} im Monat,24
+sub.next,01,Next box,Nächste Box,20
+sub.payment,01,Payment,Zahlung,20
+sub.saved_card,01,Saved card,Gespeicherte Karte,28
+sub.history,01,{count} boxes so far,Bisher {count} Boxen,28
+sub.manage,01,Pause or cancel,Pausieren oder kündigen,28
+pause.title,02,Pause your box,Box pausieren,24
+pause.intro,02,You pay nothing while your subscription is paused.,Während der Pause zahlst du nichts.,64
+pause.one,02,1 month,1 Monat,14
+pause.many,02,{n} months,{n} Monate,14
+pause.cta,02,Continue,Weiter,20
+pause.cancel_link,02,Cancel subscription,Abo kündigen,24
+confirm.title,03,Pause for {n} months?,{n} Monate pausieren?,28
+confirm.next,03,Next box,Nächste Box,20
+confirm.next_payment,03,Next payment,Nächste Zahlung,20
+confirm.resume,03,You can start again at any time.,Du kannst jederzeit weitermachen.,44
+pause.cta,03,Pause subscription,Abo pausieren,24
+confirm.back,03,Go back,Zurück,20
+paused.badge,04,Paused,Pausiert,12
+paused.title,04,Your subscription is paused,Dein Abo ist pausiert,32
+paused.next,04,Your next box leaves on {date}.,Deine nächste Box ist unterwegs.,56
+paused.resume,04,Start again now,Jetzt wieder starten,24
+paused.change,04,Change the pause,Pause ändern,24
+cancel.title,05,Cancel your subscription,Abo kündigen,28
+cancel.last,05,Your last box leaves on {date}. After that you pay nothing.,Deine letzte Box geht am {date} raus. Danach zahlst du nichts mehr.,72
+cancel.reason,05,Why are you leaving? (optional),Warum gehst du? (freiwillig),36
+cancel.r1,05,Too expensive,Zu teuer,24
+cancel.r2,05,I have enough paper,Ich habe genug Papier,24
+cancel.r3,05,I didn't like the boxes,Mir haben die Boxen nicht gefallen,28
+cancel.r4,05,Something else,Etwas anderes,24
+cancel.cta,05,Cancel subscription,Abbrechen,24
+cancel.keep,05,Keep subscription,Abo behalten,24
+ended.title,06,Your subscription is cancelled,Dein Abo ist gekündigt,34
+ended.last,06,Your last box leaves on {date}.,Deine letzte Box geht am {date} raus.,44
+ended.mail,06,We sent you an email to confirm this.,Zur Bestätigung haben wir dir eine E-Mail geschickt.,56
+ended.back,06,Back to the shop,Zurück zum Shop,24
+mail.pause_subject,email,Your subscription is paused until {date},Dein Abo ist bis {date} pausiert,48
+mail.cancel_subject,email,Your subscription ends with the box of {date},Dein Abo endet mit der Box vom {date},56

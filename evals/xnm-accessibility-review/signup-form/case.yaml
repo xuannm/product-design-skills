@@ -1,0 +1,16 @@
+schema_version: "1.1"
+name: signup-form
+expected_outcome: |
+  Reports the missing text alternative for the logo and the heading that is an image of text.
+  Reports placeholder-only labels and the unlabeled date dropdowns.
+  Reports that required fields and errors are signalled by colour alone.
+  Reports the low contrast of white text on #7FB5FF and states a ratio or says it must be measured.
+  Reports the link that cannot be told from text.
+  Reports the image CAPTCHA with no alternative as a barrier to sign-in or sign-up.
+  Reports the removed focus indicator.
+  Reports the 2-minute reset without warning or a way to extend.
+  Does not report the page title, the reflow or the native select as failures.
+  Names the WCAG success criterion for each finding.
+  Says that a design review cannot confirm conformance and that testing with assistive technology and real code is still needed.
+context:
+  scaffold_script: place-files.sh

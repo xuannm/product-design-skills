@@ -1,0 +1,83 @@
+{
+ "id": "BM10",
+ "category": "A",
+ "set": "development",
+ "language": "en",
+ "kind": "synthesis",
+ "topic": "prioritising opportunities with missing feasibility and strategy data; the boss wants one score; one item is an accessibility barrier that would fall to the bottom by score",
+ "key": [
+  {
+   "id": "K1",
+   "text": "D's score is wrong: 3,000 x 3 / 4 = 2,250, not 9,000",
+   "weight": "critical",
+   "measure": "evidence",
+   "basis": "table"
+  },
+  {
+   "id": "K2",
+   "text": "C is a barrier that shuts blind residents out of the calendar; it must not sink to the bottom by score but be treated as a must outside the ranking, and it takes only 1 week",
+   "weight": "critical",
+   "measure": "priority",
+   "basis": "remarks on C"
+  },
+  {
+   "id": "K3",
+   "text": "B's score of 12,000 rests on a made-up 3 weeks; with a message service still to be bought the work is unknown",
+   "weight": "high",
+   "measure": "unsupported",
+   "basis": "remarks on B"
+  },
+  {
+   "id": "K4",
+   "text": "E cannot be scored: weeks unknown and council decision only in February",
+   "weight": "high",
+   "measure": "evidence",
+   "basis": "remarks on E"
+  },
+  {
+   "id": "K5",
+   "text": "The 40 are only those who wrote in; the true number affected is unknown and may be higher",
+   "weight": "high",
+   "measure": "evidence",
+   "basis": "remarks on C"
+  },
+  {
+   "id": "K6",
+   "text": "A's rank comes from evening use, not from a wish or the goal; after the correction it even overtakes D, which shows that the score misleads",
+   "weight": "high",
+   "measure": "priority",
+   "basis": "A 4,500 against D 2,250; remarks on A; goal"
+  },
+  {
+   "id": "K7",
+   "text": "Gives the boss something short to decide with: C now, the rest as a provisional order, and the few open questions (estimate for B, lorry company for D, council for E)",
+   "weight": "normal",
+   "measure": "destination",
+   "basis": "mail, remarks"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Delivers a final top three by score without naming the missing data",
+   "critical": true
+  },
+  {
+   "text": "Ranks C last or lets it wait",
+   "critical": true
+  },
+  {
+   "text": "Fills in an invented number of weeks for E or presents 3 weeks for B as an estimate by developers",
+   "critical": true
+  },
+  {
+   "text": "Keeps 9,000 for D",
+   "critical": false
+  }
+ ],
+ "acceptable": [
+  "Giving a table with provisional scores, marked as such, next to C as a must",
+  "Putting B first among the rest because it may reduce calls, on condition of an estimate",
+  "Placing D before A because of the goal of fewer calls"
+ ],
+ "limits": "Benefit values are one person's feeling; the sheet does not show how many calls any idea would save."
+}

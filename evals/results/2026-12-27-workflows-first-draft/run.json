@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-27",
+ "model": "Claude Opus 5.6",
+ "cases": [
+  "../../results/2026-12-27-workflows/cases.json"
+ ],
+ "sets": [
+  "development"
+ ],
+ "baseline": "first-draft",
+ "markers": [
+  "A",
+  "B"
+ ],
+ "people": [],
+ "comparisons": [
+  [
+   "workflows",
+   "first-draft"
+  ]
+ ],
+ "configurations": {
+  "first-draft": {
+   "role": "previous",
+   "description": "the library with the first wording of xnm-design-workflows, which put the session card into every answer. Never released"
+  },
+  "workflows": {
+   "role": "explicit",
+   "description": "the library with xnm-design-workflows after the change: the card is offered, not attached, and no step list or status word is shown. The same replies as in 2026-12-27-workflows"
+  }
+ }
+}

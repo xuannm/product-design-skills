@@ -1,0 +1,56 @@
+{
+ "id": "q30",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "`PAST_DUE`: **no** access | \"You keep full access\"",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "`CANCELLED`: **no** access | \"You can use everything until the end of the period\"",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Up to **3 months** (3) | No limit; only the customer can end it | \"It starts again **when you want**\"",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "Within **60** days, with all data (5) | `ENDED`: **no next status** | Within **30** days",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "The system has no way out of `ENDED` at all.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "The policy allows it, but no source says where it leads (Q2).",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "No status or event for deleted data",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "| On trial | First payment fails | Past due | 2 | **Missing** |",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "## Not decided",
+   "note": ""
+  },
+  "10": {
+   "pass": true,
+   "evidence": "The email says day 7; the policy can be read both ways.",
+   "note": "Q8 raises an ambiguity in the policy wording, not a contradiction."
+  }
+ },
+ "wrong_claims": []
+}

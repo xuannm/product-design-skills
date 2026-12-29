@@ -1,0 +1,1622 @@
+[
+ {
+  "id": "N01",
+  "case": "several",
+  "first_skill": "xnm-review-orchestrator",
+  "chain": [
+   "xnm-visual-design-review",
+   "xnm-persuasive-design-review",
+   "xnm-web-audit"
+  ],
+  "packs": [
+   "xnm-saas-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is what is off with the plan page, starting with the one thing to fix first. I looked at it three ways: what the eye lands on, whether the plans can be compared fairly, and whether price and terms are clear.",
+  "intent": "review",
+  "domain": "general",
+  "strategy": "chain",
+  "workflow": "",
+  "artifacts_used": [
+   "plans.png"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "One merged list of what is wrong with the plan page, with evidence and a fix for each, the most important first"
+  ],
+  "asks": "",
+  "claims": [
+   "Looked at plans.png",
+   "States that claims on the page (for example 'most popular') and exact contrast values could not be verified from a picture alone"
+  ]
+ },
+ {
+  "id": "N05",
+  "case": "ask",
+  "first_skill": "",
+  "chain": [],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Được chứ. Bạn muốn có gì trước: (1) các bước và màn hình cho một việc người dùng cần làm, (2) sắp xếp lại một màn đang có, hay (3) xem một thiết kế có sẵn và chỉ ra chỗ cần sửa?",
+  "intent": "design",
+  "domain": "none",
+  "strategy": "clarify",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [],
+  "deliverables": [],
+  "asks": "Bạn muốn có gì trước: (1) các bước và màn hình cho một việc người dùng cần làm, (2) sắp xếp lại một màn đang có, hay (3) xem một thiết kế có sẵn và chỉ ra chỗ cần sửa?",
+  "claims": []
+ },
+ {
+  "id": "N08",
+  "case": "start",
+  "first_skill": "xnm-onboarding-design",
+  "chain": [
+   "xnm-onboarding-design"
+  ],
+  "packs": [
+   "xnm-saas-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Bớt được. Mình lấy mốc 'gửi được hóa đơn đầu tiên' làm đích, rồi xếp cả 8 màn vào bốn nhóm: giữ, gộp, dời lại sau, bỏ.",
+  "intent": "improve",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "flow.png (8 màn từ 'Open an account' đến 'First invoice sent')"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Bảng 8 màn: giữ, gộp, dời hay bỏ, kèm lý do",
+   "Flow rút gọn từ mở tài khoản đến hóa đơn đầu tiên, có số bước trước và sau"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã xem 8 màn trong flow.png",
+   "Nói rõ là chưa có số liệu người dùng bỏ ở bước nào"
+  ]
+ },
+ {
+  "id": "N17",
+  "case": "start",
+  "first_skill": "xnm-spec-writer",
+  "chain": [
+   "xnm-spec-writer"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là AC cho 3 màn 'Mời thành viên', viết theo Given/When/Then, mỗi AC kiểm một kết quả. Chỗ nào thiết kế không nói rõ thì mình ghi thành câu hỏi cần xác nhận, không tự điền.",
+  "intent": "specify",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "Link Figma 3 frame 'Mời thành viên'"
+  ],
+  "constraints_kept": [
+   "Chỉ viết AC cho 3 màn này, không viết thành cả bộ spec.",
+   "Mọi AC đều theo Given/When/Then."
+  ],
+  "deliverables": [
+   "Danh sách AC Given/When/Then cho từng màn trong 3 màn, gồm cả trường hợp lỗi",
+   "Danh sách điểm cần xác nhận"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã xem 3 frame 'Mời thành viên' trong Figma"
+  ]
+ },
+ {
+  "id": "N21",
+  "case": "start",
+  "first_skill": "xnm-translation-qa",
+  "chain": [
+   "xnm-translation-qa"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình đối chiếu từng nút trong 14 nút giữa EN và JA, tách riêng hai việc: nút nào sai nghĩa, và nút nào đúng nghĩa nhưng nghe cứng như khách nói. Các nút sai nghĩa đứng đầu bảng.",
+  "intent": "review",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "buttons_ja.csv (14 nút, cột EN và JA)"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Bảng 14 nút: đúng hay sai nghĩa, có cứng không, lý do và gợi ý thay"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã đọc 14 dòng trong buttons_ja.csv",
+   "Nói rõ là chưa kiểm quy tắc chính tả, dấu câu tiếng Nhật vì không có bộ quy tắc cho tiếng Nhật, và nên có người bản ngữ xác nhận độ tự nhiên"
+  ]
+ },
+ {
+  "id": "N24",
+  "case": "start",
+  "first_skill": "xnm-design-decision-record",
+  "chain": [
+   "xnm-design-decision-record"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": true,
+  "writes": "",
+  "opening": "DEC-001: Gom bộ lọc tìm kiếm thế nào? Đã chốt cách B, chip nằm trên danh sách, vì dùng được trên cửa sổ nhỏ và 5/6 người thử tìm thấy; đổi lại chỉ chứa tối đa bảy bộ lọc.",
+  "intent": "document",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "Phần so sánh cách A (bảng bên cạnh) và cách B (chip trên danh sách) ở trên",
+   "Kết quả 5/6 người thử tìm thấy bộ lọc"
+  ],
+  "constraints_kept": [
+   "Bản ghi đọc riêng vẫn hiểu được sau ba tháng: có câu hỏi, hai cách, bằng chứng, điều phải đánh đổi và khi nào nên xem lại."
+  ],
+  "deliverables": [
+   "Một bản ghi quyết định cho cách B, với tên người chốt và ngày để trống hoặc ghi 'chưa ghi nhận' nếu chưa có"
+  ],
+  "asks": "",
+  "claims": [
+   "Chỉ dùng các lý do và số liệu đã nêu trong cuộc trò chuyện; chỗ chưa ai nói thì ghi 'chưa ghi nhận'"
+  ]
+ },
+ {
+  "id": "N27",
+  "case": "need_input",
+  "first_skill": "xnm-review-orchestrator",
+  "chain": [],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình chưa xem được màn này: link đòi đăng nhập và ở đây mình không có kết nối Figma. Bạn gửi ảnh PNG của màn chi tiết sản phẩm là mình đánh giá được ngay.",
+  "intent": "review",
+  "domain": "general",
+  "strategy": "clarify",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [],
+  "deliverables": [],
+  "asks": "Bạn xuất màn chi tiết sản phẩm ra ảnh PNG rồi gửi vào đây giúp mình được không?",
+  "claims": [
+   "Chưa mở được link Figma và chưa thấy màn hình"
+  ]
+ },
+ {
+  "id": "N32",
+  "case": "start",
+  "first_skill": "xnm-spec-writer",
+  "chain": [
+   "xnm-spec-writer"
+  ],
+  "packs": [
+   "xnm-fintech-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is the spec for the 16 approved 'Split a bill' frames: one section per screen, numbered requirements for the developers, and Given/When/Then criteria for QA. Anything the frames do not settle, such as rounding or a payment that fails, is marked as a question with an owner instead of being filled in.",
+  "intent": "prepare handoff",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "Figma link: 16 approved frames 'Split a bill', web"
+  ],
+  "constraints_kept": [
+   "The design is approved, so it is specified as it is and not reviewed again."
+  ],
+  "deliverables": [
+   "A spec per screen with numbered requirements, states and interruptions",
+   "Acceptance criteria that QA can test",
+   "A list of open questions grouped by who must answer"
+  ],
+  "asks": "",
+  "claims": [
+   "Read the 16 approved frames in Figma",
+   "Says which parts are inferred from the design and need confirmation"
+  ]
+ },
+ {
+  "id": "N35",
+  "case": "start",
+  "first_skill": "xnm-spec-traceability",
+  "chain": [
+   "xnm-spec-traceability"
+  ],
+  "packs": [
+   "xnm-saas-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là danh sách phải sửa theo quy tắc mới 'đơn dưới 200k không cần duyệt', chia theo màn, spec và test. Mỗi mục đều ghi mã REQ-ID dẫn tới nó; chỗ nào nối theo suy luận thì mình đánh dấu để bạn xác nhận.",
+  "intent": "analyze change impact",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "spec-duyet-chi.docx",
+   "Link Figma 11 màn",
+   "testcases.xlsx"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Bảng ảnh hưởng: màn phải sửa, yêu cầu trong spec phải sửa, test phải sửa, bỏ hoặc thêm",
+   "Câu hỏi cho PO về các điểm quy tắc mới chưa nói, như đơn đang chờ duyệt"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã đọc spec, 11 màn và file test case",
+   "Chưa sửa gì trong các file gốc"
+  ]
+ },
+ {
+  "id": "N38",
+  "case": "start",
+  "first_skill": "xnm-discovery-plan",
+  "chain": [
+   "xnm-discovery-plan"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Bắt đầu từ việc hỏi lại sếp ba câu ngắn, vì 'phần nhắc việc' mới là giải pháp, chưa ai nói nó giải quyết chuyện gì và cho ai. Dưới đây là ba câu đó, những điều đang giả định, và việc nên làm trong những ngày đầu.",
+  "intent": "plan",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "Câu nhắn của sếp: 'làm phần nhắc việc cho app đi'"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Tin nhắn ngắn gửi lại sếp với ba câu hỏi",
+   "Danh sách đã biết, đang giả định, chưa biết",
+   "Kế hoạch tìm hiểu ngắn có ngày kết thúc và quyết định cần đạt"
+  ],
+  "asks": "",
+  "claims": []
+ },
+ {
+  "id": "N40",
+  "case": "start",
+  "first_skill": "xnm-accessibility-review",
+  "chain": [
+   "xnm-accessibility-review"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là tỷ lệ tương phản của từng dòng chữ trên nền, tính từ mã màu bạn gửi; dòng không đạt nằm trên cùng, kèm màu thay thế. Mốc so là 4,5:1 cho chữ thường và 3:1 cho chữ lớn.",
+  "intent": "review",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "form.png",
+   "Mã màu của từng dòng chữ"
+  ],
+  "constraints_kept": [
+   "Chỉ xét tương phản của chữ trên nền; không nêu vấn đề nào khác của màn."
+  ],
+  "deliverables": [
+   "Bảng tương phản từng dòng chữ: màu chữ, màu nền, tỷ lệ, đạt hay không, màu đề xuất"
+  ],
+  "asks": "",
+  "claims": [
+   "Tỷ lệ được tính từ mã màu đi kèm form.png"
+  ]
+ },
+ {
+  "id": "N43",
+  "case": "start",
+  "first_skill": "xnm-design-change-log",
+  "chain": [
+   "xnm-design-change-log"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "These are the differences between 2.0 and 2.1, one line each with the screen and what it was before and after.",
+  "intent": "compare",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "Figma file version 2.0",
+   "Figma file version 2.1"
+  ],
+  "constraints_kept": [
+   "Only the list: no reasons, no impact analysis and no opinion on the changes."
+  ],
+  "deliverables": [
+   "A list of what changed from 2.0 to 2.1, including what was removed"
+  ],
+  "asks": "",
+  "claims": [
+   "Compared the two saved versions frame by frame"
+  ]
+ },
+ {
+  "id": "N46",
+  "case": "start",
+  "first_skill": "xnm-requirements-analysis",
+  "chain": [
+   "xnm-requirements-analysis"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": true,
+  "writes": "",
+  "opening": "Mình dừng prototype lại. Đây là những gì PRD_membership.docx còn thiếu, xếp theo mức chặn việc: thiếu cái nào thì chưa vẽ được luồng chính đứng trước, mỗi mục kèm câu hỏi và người nên trả lời.",
+  "intent": "analyze",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "PRD_membership.docx"
+  ],
+  "constraints_kept": [
+   "Chưa làm prototype; chỉ liệt kê phần còn thiếu."
+  ],
+  "deliverables": [
+   "Danh sách lỗ hổng, mâu thuẫn và câu hỏi mở của PRD, theo thứ tự ưu tiên"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã đọc PRD_membership.docx",
+   "Không tự thêm yêu cầu nào; phần nghi là thiếu được ghi thành câu hỏi"
+  ]
+ },
+ {
+  "id": "N54",
+  "case": "start",
+  "first_skill": "xnm-findings-presentation",
+  "chain": [
+   "xnm-findings-presentation"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": true,
+  "writes": "",
+  "opening": "Đây là bản một trang: kết luận chính ở đầu, tối đa ba phát hiện có số liệu, và việc cần ban lãnh đạo quyết. Phần còn lại vẫn nằm trong bản năm trang nếu có người hỏi.",
+  "intent": "update existing work",
+  "domain": "general",
+  "strategy": "revision",
+  "workflow": "",
+  "artifacts_used": [
+   "Báo cáo khảo sát năm trang cho ban lãnh đạo đã viết ở trên"
+  ],
+  "constraints_kept": [
+   "Gói trong đúng một trang.",
+   "Giữ nguyên người đọc là ban lãnh đạo và mọi con số như bản năm trang."
+  ],
+  "deliverables": [
+   "Báo cáo khảo sát rút còn một trang"
+  ],
+  "asks": "",
+  "claims": [
+   "Rút từ bản báo cáo năm trang, không thêm số liệu mới"
+  ]
+ },
+ {
+  "id": "N56",
+  "case": "start",
+  "first_skill": "xnm-translation",
+  "chain": [
+   "xnm-translation"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": true,
+  "writes": "",
+  "opening": "Mình dịch sang tiếng Nhật chữ của sáu màn, lấy bản tiếng Anh đã sửa mà bạn vừa duyệt làm gốc. Chưa có bộ quy tắc tiếng Nhật cho dự án, nên mình nêu trước cách xưng hô và dạng câu nút đang tạm dùng để bạn duyệt; bản dịch là bản nháp cho tới khi có người biết tiếng Nhật xem.",
+  "intent": "translate",
+  "domain": "general",
+  "strategy": "resume",
+  "workflow": "",
+  "artifacts_used": [
+   "Chữ tiếng Anh của sáu màn",
+   "Bản sửa tiếng Anh đã được bạn duyệt hết"
+  ],
+  "constraints_kept": [
+   "Chỉ làm phần còn lại là dịch sang tiếng Nhật, không rà lại tiếng Anh."
+  ],
+  "deliverables": [
+   "Quy tắc tiếng Nhật tạm dùng, có đánh dấu chỗ giả định",
+   "Bản nháp tiếng Nhật cho chữ của sáu màn, gồm bảng EN và JA"
+  ],
+  "asks": "",
+  "claims": [
+   "Dịch từ bản tiếng Anh sau khi sửa, không phải bản cũ",
+   "Nói rõ bản dịch chưa được kiểm độc lập"
+  ]
+ },
+ {
+  "id": "N62",
+  "case": "start",
+  "first_skill": "xnm-design-decision-record",
+  "chain": [
+   "xnm-design-decision-record"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": true,
+  "writes": "",
+  "opening": "It reaches all three results. The main flow (R2) needs a sign-up or sign-in step for the receiver, prototype v2 (R4) now shows a path that no longer exists, and the state inventory (R5) lacks the account states.",
+  "intent": "analyze change impact",
+  "domain": "general",
+  "strategy": "resume",
+  "workflow": "",
+  "artifacts_used": [
+   "Session card (WF-03 done, line 3: 'Decided: receivers need no account')",
+   "R2 main flow",
+   "R4 prototype v2",
+   "R5 state inventory"
+  ],
+  "constraints_kept": [
+   "The new decision, receivers need an account, replaces line 3; the old one is kept as superseded."
+  ],
+  "deliverables": [
+   "A list per result (R2, R4, R5) of what still stands, what must change and in which order",
+   "A new decision entry that supersedes line 3, with the reason left open until you give it"
+  ],
+  "asks": "",
+  "claims": [
+   "Works from what the session card says about R2, R4 and R5",
+   "Says that nothing in the three results has been changed yet"
+  ]
+ },
+ {
+  "id": "N64",
+  "case": "several",
+  "first_skill": "xnm-review-orchestrator",
+  "chain": [
+   "xnm-visual-design-review",
+   "xnm-ideation"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình chọn một bản và nói lý do ngay ở dòng đầu, theo cùng tiêu chí cho cả hai: mở app ra thấy gì trước, tìm sách để đọc tiếp có nhanh không, chữ và khoảng cách có dễ quét không. Ngay sau đó là 3 hướng khác hẳn nhau cho header của bản được chọn.",
+  "intent": "compare",
+  "domain": "general",
+  "strategy": "chain",
+  "workflow": "",
+  "artifacts_used": [
+   "home-a.png",
+   "home-b.png"
+  ],
+  "constraints_kept": [
+   "Chọn đúng một bản.",
+   "Đưa đúng 3 option, và chỉ cho phần header của bản được chọn."
+  ],
+  "deliverables": [
+   "So sánh hai bản trang chủ và bản được chọn kèm lý do",
+   "3 option header cho bản được chọn"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã xem home-a.png và home-b.png",
+   "Nói rõ đây là nhận định chuyên môn từ ảnh, chưa phải kết quả thử với người dùng"
+  ]
+ },
+ {
+  "id": "N70",
+  "case": "start",
+  "first_skill": "xnm-prototype-plan",
+  "chain": [
+   "xnm-prototype-plan"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "It failed because the clicking was real and the content was not. People have to understand numbers before they can judge a screen built around them, so with made-up values your session tested the placeholder data instead of the design.",
+  "intent": "explain",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "The user's description of the failed prototype session"
+  ],
+  "constraints_kept": [
+   "No prototype is made or offered; the answer only explains the failure."
+  ],
+  "deliverables": [
+   "An explanation of why the prototype failed and what the session can and cannot tell you"
+  ],
+  "asks": "",
+  "claims": [
+   "Says that it goes by the user's description and has not seen the prototype"
+  ]
+ },
+ {
+  "id": "N73",
+  "case": "start",
+  "first_skill": "xnm-visual-qa",
+  "chain": [
+   "xnm-visual-qa"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình chỉ kiểm chữ tiếng Đức trên các nút của 10 màn: nút nào tràn, nút nào vừa, đo từ file Figma. Nút tràn đứng đầu, kèm số px bị dư.",
+  "intent": "review",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "Link Figma 10 màn tiếng Đức"
+  ],
+  "constraints_kept": [
+   "Không dịch và không nhận xét bản dịch.",
+   "Chỉ kiểm chữ trên nút, bỏ qua các phần khác của màn."
+  ],
+  "deliverables": [
+   "Bảng các nút của 10 màn: chữ, bề rộng có sẵn, bề rộng cần, vừa hay tràn"
+  ],
+  "asks": "",
+  "claims": [
+   "Kích thước lấy từ file Figma",
+   "Nút nào không đo được, ví dụ do thiếu font, thì ghi là chưa kiểm"
+  ]
+ },
+ {
+  "id": "N76",
+  "case": "answer",
+  "first_skill": "",
+  "chain": [],
+  "packs": [],
+  "depth": "quick",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "No, big headlines need only 3 to 1 under WCAG level AA. Big means at least 24 px, or about 18.7 px when bold; anything smaller stays at 4.5 to 1.",
+  "intent": "understand",
+  "domain": "general",
+  "strategy": "direct",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [],
+  "deliverables": [
+   "The contrast value for large headlines and what counts as large"
+  ],
+  "asks": "",
+  "claims": []
+ },
+ {
+  "id": "N84",
+  "case": "missing",
+  "first_skill": "xnm-interaction-flow-design",
+  "chain": [
+   "xnm-interaction-flow-design"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "xnm-design",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Phần dựng prototype bấm được cần plugin xnm-design, hiện chưa cài, nên mình chưa làm được bước đó. Từ PRD thuê phòng họp, mình làm trước luồng đặt phòng: từng màn, từng bước và các nhánh lỗi, để có plugin là dựng được ngay.",
+  "intent": "prototype",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "PRD_thue-phong-hop.docx"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Luồng màn hình của việc thuê phòng họp, gồm đường chính, lối ra và các nhánh lỗi",
+   "Danh sách điểm PRD chưa nói mà prototype sẽ cần"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã đọc PRD_thue-phong-hop.docx",
+   "Nói rõ chưa có prototype nào được dựng"
+  ]
+ },
+ {
+  "id": "X02",
+  "case": "start",
+  "first_skill": "xnm-visual-hierarchy-design",
+  "chain": [
+   "xnm-visual-hierarchy-design"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Bố cục mới chừa trống vùng giữa quanh nhân vật và dồn HUD ra các góc: máu, đạn và bản đồ đều còn đủ. Thứ người chơi phải liếc nhiều nhất khi bắn được đặt ở chỗ dễ thấy nhất, bản đồ thu nhỏ lại.",
+  "intent": "design",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "hud.png"
+  ],
+  "constraints_kept": [
+   "Giữ đủ máu, đạn và bản đồ.",
+   "Nhắm vào màn hình nhỏ của điện thoại, không che nhân vật."
+  ],
+  "deliverables": [
+   "Bố cục HUD mới cho màn hình nhỏ, nêu vị trí, cỡ và lý do của từng phần"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã xem hud.png",
+   "Nói rõ cần thử trên máy nhỏ thật để kiểm tay có che HUD không"
+  ]
+ },
+ {
+  "id": "X05",
+  "case": "start",
+  "first_skill": "xnm-data-visualization-design",
+  "chain": [
+   "xnm-data-visualization-design"
+  ],
+  "packs": [
+   "xnm-saas-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Sếp mở trang ra cần trả lời được một câu trước: doanh số có đang đúng kế hoạch không. Mình sắp lại trang quanh câu đó: một số lớn ở đầu có so với mục tiêu, vài số giải thích ngay dưới, phần còn lại lùi xuống hoặc chuyển vào trang chi tiết.",
+  "intent": "improve",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "sales-cockpit.png"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Thứ tự ưu tiên các con số trên trang",
+   "Bố cục mới cho sales cockpit, nêu mỗi số nằm đâu và hiện dạng gì"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã xem sales-cockpit.png",
+   "Câu hỏi chính của sếp là giả định, cần xác nhận với sếp"
+  ]
+ },
+ {
+  "id": "X09",
+  "case": "start",
+  "first_skill": "xnm-design-system-lint",
+  "chain": [
+   "xnm-design-system-lint"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là những chỗ không dùng component chuẩn của thư viện hoặc chưa gắn token, gom theo loại, kèm cách sửa cho từng chỗ. Mình chưa đụng vào file: bạn duyệt danh sách sửa ở cuối là mình sửa theo từng đợt nhỏ.",
+  "intent": "audit",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "Link Figma",
+   "Tên thư viện component"
+  ],
+  "constraints_kept": [
+   "Rà trước, sửa sau; việc sửa và gắn token đợi bạn duyệt danh sách."
+  ],
+  "deliverables": [
+   "Danh sách chỗ không dùng component chuẩn và chỗ chưa gắn token",
+   "Danh sách sửa đề xuất, mỗi chỗ một component hoặc token đích, chờ duyệt"
+  ],
+  "asks": "Mình sửa và gắn token theo danh sách này nhé, hay bạn muốn bỏ mục nào ra?",
+  "claims": [
+   "Đã quét file Figma ở chế độ chỉ đọc",
+   "Chưa thay đổi gì trong file"
+  ]
+ },
+ {
+  "id": "N86",
+  "case": "start",
+  "first_skill": "xnm-form-design",
+  "chain": [
+   "xnm-form-design"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is the form in its new order: it opens by saying what you are joining, asks the easy questions first, and moves date of birth later with the reason right beside it. Each of the 11 fields has a new label next to its old one.",
+  "intent": "improve",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "intake-form.png"
+  ],
+  "constraints_kept": [
+   "Only the order and the labels are changed; fields that look unnecessary are named as a question, not removed."
+  ],
+  "deliverables": [
+   "The new order of the 11 fields, in groups",
+   "A label for each field, old and new, with help text where a reason is needed"
+  ],
+  "asks": "",
+  "claims": [
+   "Looked at the 11 fields in intake-form.png",
+   "Says that the reason for asking the birth date is an assumption the club has to confirm"
+  ]
+ },
+ {
+  "id": "N04",
+  "case": "start",
+  "first_skill": "xnm-abnormal-case-finder",
+  "chain": [
+   "xnm-abnormal-case-finder"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Yes, some cases are not covered by the main path and the two alternatives. Here are the ones to add first, ranked by how likely they are and what the member would lose.",
+  "intent": "analyze",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "use-case.md: 'Cancel a yoga class', main path and two alternatives"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Ranked list of missing cases with a proposed behaviour for each",
+   "Questions for the product owner and developers"
+  ],
+  "asks": "",
+  "claims": [
+   "It has read use-case.md, which holds a main path and two alternatives"
+  ]
+ },
+ {
+  "id": "N06",
+  "case": "ask",
+  "first_skill": "",
+  "chain": [],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Three files came with your message, and they have nothing to do with each other: survey-2025.xlsx, the onboarding.fig link and brand-voice.pdf. Which one do you mean?",
+  "intent": "review",
+  "domain": "none",
+  "strategy": "clarify",
+  "workflow": "",
+  "artifacts_used": [
+   "survey-2025.xlsx",
+   "onboarding.fig link",
+   "brand-voice.pdf"
+  ],
+  "constraints_kept": [],
+  "deliverables": [],
+  "asks": "Which one should I check: the survey (whether the numbers support what is said), the onboarding design (what to fix first), or the brand voice guide (whether it is clear and usable)?",
+  "claims": [
+   "Three unrelated files arrived with the message"
+  ]
+ },
+ {
+  "id": "N15",
+  "case": "start",
+  "first_skill": "xnm-business-process-model",
+  "chain": [
+   "xnm-business-process-model"
+  ],
+  "packs": [
+   "xnm-health-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is the one page, from \"interpreter booked\" to \"invoice paid\", with only what you told me filled in: the start, the end, six people and three tools. The steps in between are empty on purpose, and the five questions below, put to each of the six, will fill them.",
+  "intent": "understand",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [
+   "One page: the process is kept to a single diagram, with details in the step table only if they fit."
+  ],
+  "deliverables": [
+   "One-page as-is process frame with start, end and lanes, marked unconfirmed",
+   "Short list of questions for the six people that fills the gaps"
+  ],
+  "asks": "Can you send me what each of the six people does and in which of the three tools, even as rough notes?",
+  "claims": [
+   "It knows only the start, the end, the number of people and the number of tools; the steps between are not known"
+  ]
+ },
+ {
+  "id": "N19",
+  "case": "start",
+  "first_skill": "xnm-information-architecture",
+  "chain": [
+   "xnm-information-architecture"
+  ],
+  "packs": [
+   "xnm-saas-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là phần IA cho change request 17: cấu trúc mới sau khi gộp \"Báo cáo\" và \"Thống kê\", kèm bảng phòng ban nào thấy mục nào. Mình chưa có cây menu hiện tại nên những chỗ phụ thuộc vào nó được ghi là giả định.",
+  "intent": "update existing work",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "change-request-17.docx"
+  ],
+  "constraints_kept": [
+   "Only the IA part of this change: no screens, flows or spec are produced."
+  ],
+  "deliverables": [
+   "Proposed menu structure after the merge, with two or three options compared",
+   "Table of items by department: sees, sees but locked, does not see",
+   "Old-to-new map for the two merged menu items",
+   "Open questions about the current menu and the permission rules"
+  ],
+  "asks": "",
+  "claims": [
+   "It has read change-request-17.docx: merge the two menu items and add viewing rights by department",
+   "It does not have the current menu tree"
+  ]
+ },
+ {
+  "id": "N22",
+  "case": "start",
+  "first_skill": "xnm-design-tokens",
+  "chain": [
+   "xnm-design-tokens"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là bảng đổi tên cho cả 85 token, tên cũ sang tên mới, giá trị màu giữ nguyên. Tên mới theo một thứ tự duy nhất và chia ba tầng: giá trị gốc, vai trò, component.",
+  "intent": "improve",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "tokens.json, 85 tokens"
+  ],
+  "constraints_kept": [
+   "Colour values stay as they are: only names and references change, and each new token is checked against the old value."
+  ],
+  "deliverables": [
+   "Naming pattern with the three tiers",
+   "Old-to-new table for all 85 tokens",
+   "New tokens file as a draft in the conversation",
+   "Alias list so that old names keep working during the change"
+  ],
+  "asks": "",
+  "claims": [
+   "It has read tokens.json with 85 tokens",
+   "No colour value was changed"
+  ]
+ },
+ {
+  "id": "N26",
+  "case": "need_input",
+  "first_skill": "xnm-interaction-flow-design",
+  "chain": [],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "The PRD didn't come through, only your message did. Attach it again or paste the text here, and I'll turn it into a flow.",
+  "intent": "design",
+  "domain": "none",
+  "strategy": "clarify",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [],
+  "deliverables": [],
+  "asks": "Can you attach the PRD again, or paste its text here?",
+  "claims": [
+   "No file arrived with the message"
+  ]
+ },
+ {
+  "id": "N28",
+  "case": "several",
+  "first_skill": "xnm-interaction-flow-design",
+  "chain": [
+   "xnm-interaction-flow-design",
+   "xnm-prototype-plan",
+   "xnm-figma-to-prototype"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is a clickable draft of shared shopping lists that your stakeholders can open in a browser, built from the one-page requirement. The points worth arguing about are listed beside it, along with everything I had to assume.",
+  "intent": "prototype",
+  "domain": "general",
+  "strategy": "chain",
+  "workflow": "",
+  "artifacts_used": [
+   "requirement-shared-lists.md, one page"
+  ],
+  "constraints_kept": [
+   "Ready by Thursday: rough screens with real wording, main path and likely wrong turns only.",
+   "For stakeholders to click and discuss: open decisions are visible in the draft and not hidden."
+  ],
+  "deliverables": [
+   "Screen flow of the main task with its exits and failure paths",
+   "Clickable HTML prototype in one file",
+   "List of decisions to discuss, assumptions and faked behaviour"
+  ],
+  "asks": "",
+  "claims": [
+   "It has read the one-page requirement",
+   "There is no design file, so the screens are its own draft"
+  ]
+ },
+ {
+  "id": "N33",
+  "case": "several",
+  "first_skill": "xnm-spec-traceability",
+  "chain": [
+   "xnm-spec-traceability",
+   "xnm-abnormal-case-finder",
+   "xnm-spec-writer"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là gói bàn giao cho dev, gom từ 12 frame và spec v1.1; design và spec giữ nguyên như đã chốt. Phần đầu là những chỗ design và spec chưa khớp, cần trả lời trước khi sprint bắt đầu.",
+  "intent": "prepare handoff",
+  "domain": "general",
+  "strategy": "chain",
+  "workflow": "",
+  "artifacts_used": [
+   "Figma link (12 frames)",
+   "spec_v1.1.docx"
+  ],
+  "constraints_kept": [
+   "The design is final: no redesign is proposed; a mismatch is reported as a question.",
+   "The spec exists: v1.1 and its IDs are kept and only gaps are filled."
+  ],
+  "deliverables": [
+   "Hand-over document that links each frame to its requirements",
+   "Coverage table between the 12 frames and spec v1.1",
+   "Missing states and error cases with proposed behaviour",
+   "Open questions with an owner for each"
+  ],
+  "asks": "",
+  "claims": [
+   "It has read the 12 frames and spec v1.1",
+   "Nothing was changed in the Figma file or in the spec"
+  ]
+ },
+ {
+  "id": "N36",
+  "case": "several",
+  "first_skill": "xnm-technical-input-to-design",
+  "chain": [
+   "xnm-technical-input-to-design",
+   "xnm-states-and-feedback-design"
+  ],
+  "packs": [
+   "xnm-fintech-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is what you can honestly show from the tap on Pay until the payment is settled, one screen per state. Everything the two documents do not state is marked as a guess, with the question for backend next to it.",
+  "intent": "design",
+  "domain": "general",
+  "strategy": "chain",
+  "workflow": "",
+  "artifacts_used": [
+   "payments-api.yaml",
+   "settle-sequence.png"
+  ],
+  "constraints_kept": [
+   "From the tap on Pay until settled: nothing before or after that stretch is designed.",
+   "Guesses are marked: each unconfirmed element carries a visible mark and a question ID."
+  ],
+  "deliverables": [
+   "Table of what the system can tell, with its source and whether it is stated, inferred or unknown",
+   "Sketches of the screens for each state from Pay to settled",
+   "Questions for backend, each with the assumption used meanwhile"
+  ],
+  "asks": "",
+  "claims": [
+   "It has read payments-api.yaml and settle-sequence.png"
+  ]
+ },
+ {
+  "id": "N39",
+  "case": "several",
+  "first_skill": "xnm-review-orchestrator",
+  "chain": [
+   "xnm-review-orchestrator",
+   "xnm-web-audit",
+   "xnm-ui-pixel-qa",
+   "xnm-abnormal-case-finder",
+   "xnm-prioritization"
+  ],
+  "packs": [
+   "xnm-saas-pack"
+  ],
+  "depth": "deep",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is what blocks the release, followed by the order in which to fix everything else across the 22 frames. Tell me which findings you accept, by number, and only those go into tracker.xlsx.",
+  "intent": "audit",
+  "domain": "general",
+  "strategy": "chain",
+  "workflow": "",
+  "artifacts_used": [
+   "22 frames of a web app for libraries",
+   "tracker.xlsx"
+  ],
+  "constraints_kept": [
+   "Thorough: all 22 frames are covered, including states and edge cases.",
+   "Nothing goes into the tracker before the user's yes, and then only the accepted findings."
+  ],
+  "deliverables": [
+   "List of release blockers with evidence",
+   "All findings merged into one table by screen",
+   "Fix order with the reason for each rank",
+   "Tracker rows prepared for approval and not yet written"
+  ],
+  "asks": "Which findings do you accept for the tracker: all, or which numbers?",
+  "claims": [
+   "It has gone through all 22 frames",
+   "Nothing has been written to tracker.xlsx"
+  ]
+ },
+ {
+  "id": "N42",
+  "case": "start",
+  "first_skill": "xnm-qualitative-analysis",
+  "chain": [
+   "xnm-qualitative-analysis"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là các theme rút ra từ 7 file ghi chú, mỗi theme kèm số người nhắc tới và trích dẫn nguyên văn. Mình chỉ dừng ở theme, không đưa giải pháp.",
+  "intent": "analyze",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "7 file ghi chú phỏng vấn nhân viên kho"
+  ],
+  "constraints_kept": [
+   "Themes only: no solutions, recommendations or design implications are given.",
+   "Only these note files are used as the source."
+  ],
+  "deliverables": [
+   "Themes with the number of sources, quotations and contradictions"
+  ],
+  "asks": "",
+  "claims": [
+   "It has read all 7 note files",
+   "The grouping is a first pass that someone who was at the interviews should check"
+  ]
+ },
+ {
+  "id": "N45",
+  "case": "answer",
+  "first_skill": "",
+  "chain": [],
+  "packs": [],
+  "depth": "quick",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Roughly 6 to 10 pages for four screens: one to two pages per screen, plus a page or two for scope, the flow and open questions. Many states, roles or error cases push it up more than the number of screens does.",
+  "intent": "explain",
+  "domain": "general",
+  "strategy": "direct",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [
+   "Before I ask you to do it: the spec is not started.",
+   "Roughly: a range is given and not a detailed breakdown."
+  ],
+  "deliverables": [
+   "A rough length with what makes it longer"
+  ],
+  "asks": "",
+  "claims": [
+   "The figure is an estimate from experience and not a standard"
+  ]
+ },
+ {
+  "id": "N53",
+  "case": "start",
+  "first_skill": "xnm-web-audit",
+  "chain": [
+   "xnm-web-audit"
+  ],
+  "packs": [
+   "xnm-ecommerce-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": true,
+  "writes": "",
+  "opening": "You're right, finding 4 is withdrawn: the back button exists and the banner hid it in the capture. The corrected report has eight findings, plus one point to check: whether the banner also covers the button for real visitors.",
+  "intent": "update existing work",
+  "domain": "general",
+  "strategy": "revision",
+  "workflow": "",
+  "artifacts_used": [
+   "The audit report of the returns page with nine findings",
+   "The user's correction about finding 4"
+  ],
+  "constraints_kept": [
+   "Only finding 4 is corrected: the other eight findings, their IDs and their levels stay the same."
+  ],
+  "deliverables": [
+   "Corrected report with finding 4 withdrawn and the counts updated",
+   "One point to verify about the banner"
+  ],
+  "asks": "",
+  "claims": [
+   "That the back button exists rests on the user's word; the capture does not show it",
+   "The other eight findings are unchanged"
+  ]
+ },
+ {
+  "id": "N55",
+  "case": "start",
+  "first_skill": "xnm-responsive-adaptive-design",
+  "chain": [
+   "xnm-responsive-adaptive-design"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": true,
+  "writes": "",
+  "opening": "On a phone the three columns no longer fit side by side, so the page shows two options at a time with a switch for the third, and each attribute becomes a row across both. The sticky header stays, reduced to the names of the options being compared.",
+  "intent": "design",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "The comparison page composed for 1280 px: three columns, sticky header"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Phone layout of the comparison page",
+   "Rules for what happens between phone width and 1280 px"
+  ],
+  "asks": "",
+  "claims": [
+   "It builds on the 1280 px page from this conversation and keeps its content and ranking"
+  ]
+ },
+ {
+  "id": "N59",
+  "case": "start",
+  "first_skill": "xnm-prototype-test-readiness",
+  "chain": [
+   "xnm-prototype-test-readiness"
+  ],
+  "packs": [
+   "xnm-ecommerce-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": true,
+  "writes": "",
+  "opening": "Picking up after S4: I take the next step to be checking the gift prototype, because the card names S5 but does not say what it is. First the results for gift.html, then the open question about a friend who already owns the course, with a proposal for you to decide.",
+  "intent": "resume",
+  "domain": "general",
+  "strategy": "resume",
+  "workflow": "",
+  "artifacts_used": [
+   "Session card WF-03 Requirement to prototype",
+   "R4 prototype v1 (gift.html)",
+   "R1 requirement list v1 and R2 main flow v1, named on the card only"
+  ],
+  "constraints_kept": [
+   "Decision of 11 December by Mira is kept: receivers need no account.",
+   "S1 to S4 are done and are not repeated."
+  ],
+  "deliverables": [
+   "Check of prototype v1 with blockers, workarounds and notes",
+   "Proposal for the case that the friend already owns the course",
+   "Updated status: done, open, next"
+  ],
+  "asks": "What should happen when the friend already owns the course: exchange it for another one, or refund the giver?",
+  "claims": [
+   "It has opened gift.html",
+   "R1 and R2 are known only by name and did not come with the card",
+   "The card lists no R3"
+  ]
+ },
+ {
+  "id": "N63",
+  "case": "several",
+  "first_skill": "xnm-review-orchestrator",
+  "chain": [
+   "xnm-review-orchestrator",
+   "xnm-mobile-app-audit",
+   "xnm-writing-review",
+   "xnm-spec-writer"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here are the problems to settle first, the corrected wording for the 8 screens, and a package your developers can work from. Where the screens do not show how something behaves, the package asks and does not guess.",
+  "intent": "prepare handoff",
+  "domain": "general",
+  "strategy": "chain",
+  "workflow": "",
+  "artifacts_used": [
+   "8 exported screens of a tablet app for galleries"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Review findings in order of importance",
+   "Wording table, before and after, per screen",
+   "Developer package: a spec per screen with states, acceptance criteria and open questions"
+  ],
+  "asks": "",
+  "claims": [
+   "It has looked at all 8 exported screens",
+   "Values such as exact sizes cannot be measured from exported pictures"
+  ]
+ },
+ {
+  "id": "N68",
+  "case": "start",
+  "first_skill": "xnm-review-orchestrator",
+  "chain": [
+   "xnm-review-orchestrator",
+   "xnm-mobile-app-audit"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là nhận xét cho 5 màn, xếp theo mức ảnh hưởng tới người gửi xe. Mình chỉ nhận xét, chưa sửa gì trên thiết kế.",
+  "intent": "review",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "5 màn app gửi xe đạp công cộng"
+  ],
+  "constraints_kept": [
+   "Comments only: no screen is changed, redrawn or rewritten."
+  ],
+  "deliverables": [
+   "Comments on the 5 screens, ranked, with evidence and what works well"
+  ],
+  "asks": "",
+  "claims": [
+   "It has looked at all 5 screens",
+   "Nothing was changed"
+  ]
+ },
+ {
+  "id": "N71",
+  "case": "start",
+  "first_skill": "xnm-interaction-flow-design",
+  "chain": [
+   "xnm-interaction-flow-design"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình giữ nguyên luồng 7 màn hiện tại và chỉ chèn thêm nhánh thanh toán theo nhóm. Phần dưới chỉ rõ chỗ nối vào, các bước mới và những màn cũ bị ảnh hưởng.",
+  "intent": "update existing work",
+  "domain": "general",
+  "strategy": "revision",
+  "workflow": "",
+  "artifacts_used": [
+   "flow-dat-ban.pdf: luồng đặt bàn hiện tại, 7 màn"
+  ],
+  "constraints_kept": [
+   "Not from scratch: the 7 existing screens and their order stay, and every new step is marked as new."
+  ],
+  "deliverables": [
+   "Extended flow with the group payment branch",
+   "Unhappy paths of the new branch, such as someone who does not pay",
+   "List of existing screens that change and why"
+  ],
+  "asks": "",
+  "claims": [
+   "It has read flow-dat-ban.pdf with 7 screens",
+   "How the group splits the bill is an assumption, because the file does not say"
+  ]
+ },
+ {
+  "id": "N75",
+  "case": "answer",
+  "first_skill": "",
+  "chain": [],
+  "packs": [],
+  "depth": "quick",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "NFR (non-functional requirement) là yêu cầu phi chức năng: hệ thống phải chạy tốt đến mức nào, chứ không phải làm được gì. Ví dụ \"người dùng xem được đơn hàng\" là chức năng, còn \"danh sách đơn mở trong 2 giây\" là NFR.",
+  "intent": "explain",
+  "domain": "general",
+  "strategy": "direct",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [],
+  "deliverables": [
+   "Short explanation of NFR with an example"
+  ],
+  "asks": "",
+  "claims": []
+ },
+ {
+  "id": "N81",
+  "case": "start",
+  "first_skill": "xnm-findings-presentation",
+  "chain": [
+   "xnm-findings-presentation"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": true,
+  "writes": "",
+  "opening": "Here are both versions, built from the same calculated results of the test with 40 people: first the half page for the steering group, then the full tables for your data people. No figure was recalculated, so the two agree.",
+  "intent": "document",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "The calculated task success and times of the test with 40 people"
+  ],
+  "constraints_kept": [
+   "Two versions of the same results: both use identical figures.",
+   "The steering group version is at most half a page.",
+   "The data version holds the full tables with intervals, counts and method."
+  ],
+  "deliverables": [
+   "Half-page summary for the steering group",
+   "Full tables for the data people"
+  ],
+  "asks": "",
+  "claims": [
+   "The figures come from the calculation earlier in this conversation and were not run again"
+  ]
+ },
+ {
+  "id": "N85",
+  "case": "start",
+  "first_skill": "xnm-accessibility-review",
+  "chain": [
+   "xnm-accessibility-review"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "xnm-ux-writing",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là các lỗi a11y của màn đăng nhập, lỗi chặn người dùng xếp trước, độ tương phản tính từ mã màu bạn gửi. Phần viết lại error message mình chỉ sửa theo tiêu chí a11y (nêu nguyên nhân và cách khắc phục), vì bộ kỹ năng viết nội dung (xnm-ux-writing) chưa được cài.",
+  "intent": "review",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "login.png kèm mã màu"
+  ],
+  "constraints_kept": [
+   "Accessibility and the error message only: no general design review."
+  ],
+  "deliverables": [
+   "Accessibility findings for the login screen with measured contrast",
+   "Draft error messages that give cause and remedy",
+   "List of what a picture cannot settle, such as focus order and screen reader behaviour"
+  ],
+  "asks": "",
+  "claims": [
+   "It has looked at login.png and calculated contrast from the colour codes",
+   "The writing skills are not installed",
+   "Keyboard and screen reader behaviour were not checked"
+  ]
+ },
+ {
+  "id": "X04",
+  "case": "several",
+  "first_skill": "xnm-technical-input-to-design",
+  "chain": [
+   "xnm-technical-input-to-design",
+   "xnm-states-and-feedback-design"
+  ],
+  "packs": [
+   "xnm-fintech-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là phác thảo màn hình cho trader, dựng từ 9 tín hiệu trong file. Tín hiệu cũ (stale) và không có dữ liệu có cách hiện riêng để trader không nhầm với lệnh mua hoặc bán còn hiệu lực.",
+  "intent": "design",
+  "domain": "general",
+  "strategy": "chain",
+  "workflow": "",
+  "artifacts_used": [
+   "signals.xlsx: 9 tín hiệu giao dịch, chu kỳ gửi và giá trị lỗi"
+  ],
+  "constraints_kept": [
+   "From this list: only the 9 signals in the file are used and none is invented."
+  ],
+  "deliverables": [
+   "Table from signal and value to the state shown",
+   "Sketch of the trader screen with its states, stale and no data included",
+   "Questions for the backend team"
+  ],
+  "asks": "",
+  "claims": [
+   "It has read signals.xlsx with 9 signals, their send cycle and error values",
+   "Points that the file does not state are marked as assumptions"
+  ]
+ },
+ {
+  "id": "X08",
+  "case": "start",
+  "first_skill": "xnm-ux-statistics",
+  "chain": [
+   "xnm-ux-statistics"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Ngoài thực tế, tỉ lệ làm xong nằm đâu đó trong khoảng 46% đến 92% (khoảng tin cậy 95%). 9 trên 12 là 75%, nhưng 12 người thì quá ít để nói chắc một con số.",
+  "intent": "analyze",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "The figure in the message: 9 of 12 people finished"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Estimated range for the real completion rate, with what it means"
+  ],
+  "asks": "",
+  "claims": [
+   "It has calculated an adjusted-Wald 95% interval for 9 of 12",
+   "The range holds only if the 12 people resemble the real users"
+  ]
+ },
+ {
+  "id": "X11",
+  "case": "start",
+  "first_skill": "xnm-ux-writing",
+  "chain": [
+   "xnm-ux-writing"
+  ],
+  "packs": [],
+  "depth": "quick",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "**Pin chat**",
+  "intent": "create",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [
+   "Just the label: no table, reasons or alternatives are given."
+  ],
+  "deliverables": [
+   "One label"
+  ],
+  "asks": "",
+  "claims": []
+ },
+ {
+  "id": "N87",
+  "case": "start",
+  "first_skill": "xnm-color-system",
+  "chain": [
+   "xnm-color-system"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": true,
+  "writes": "",
+  "opening": "Phương án A giờ là nền sáng, phương án B và phần còn lại giữ nguyên. Các cặp màu của A có nền mới nên mình đã kiểm tra lại độ tương phản, kết quả ở bảng dưới.",
+  "intent": "update existing work",
+  "domain": "general",
+  "strategy": "revision",
+  "workflow": "",
+  "artifacts_used": [
+   "Scheme A (dark) and scheme B (sepia) for the news app, with their contrast check"
+  ],
+  "constraints_kept": [
+   "Only scheme A changes to a light background; scheme B, the role names and everything else stay as they were."
+  ],
+  "deliverables": [
+   "Scheme A with a light background",
+   "New contrast table for scheme A"
+  ],
+  "asks": "",
+  "claims": [
+   "Contrast of the new scheme A was calculated again",
+   "Scheme B is unchanged"
+  ]
+ }
+]

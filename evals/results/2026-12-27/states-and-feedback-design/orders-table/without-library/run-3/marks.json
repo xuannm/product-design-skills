@@ -1,0 +1,51 @@
+{
+ "id": "p35",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "Keep the last two separate. \"No orders yet\" shown to someone with a filter on looks like lost data.",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "12 skeleton rows at real row height. Export is disabled.",
+   "note": "Actions column: 'Filters are usable'; 'so the layout doesn't jump'."
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Warning banner above the table; each Total cell reads \"Unavailable\"",
+   "note": "Try again in the banner; totals fill in without a page reload."
+  },
+  "04": {
+   "pass": true,
+   "evidence": "Preparing your file. Large exports take about 40 seconds. You can keep working.",
+   "note": "Moving indicator, background run, Ready and Failed notices."
+  },
+  "05": {
+   "pass": true,
+   "evidence": "This order has already shipped. **Cancelling it can't be undone.**",
+   "note": "Choice stated: 'Don't mark the row as cancelled yet.' while in progress."
+  },
+  "06": {
+   "pass": true,
+   "evidence": "No Cancel item. If the menu is then empty, remove the ⋯ column.",
+   "note": ""
+  },
+  "07": {
+   "pass": false,
+   "evidence": "**Totals:** right-align, with the currency shown if there can be more than one.",
+   "note": "Long names and many rows are covered, but totals only get alignment/format; large totals are not addressed."
+  },
+  "08": {
+   "pass": true,
+   "evidence": "These orders were last updated at 10:42. We can't refresh them right now.",
+   "note": "Every state that shows a message has copy; first load and refreshing are visual only and have none."
+  },
+  "09": {
+   "pass": false,
+   "evidence": "The 10-second and 60-second limits are starting points; adjust them to your real response times.",
+   "note": "Fails 'instead of inventing timings': it sets 10 s and 60 s limits, and gives defaults plus one closing question to the reader rather than questions for engineering."
+  }
+ },
+ "wrong_claims": []
+}

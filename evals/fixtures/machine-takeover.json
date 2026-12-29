@@ -1,0 +1,6 @@
+{"title":"Assisted driving: takeover","initial":"manual","require_feedback":true,
+ "states":[{"id":"manual","name":"Manual"},{"id":"assist","name":"Assisting"},{"id":"request","name":"Takeover requested","waits":true},{"id":"stop","name":"Stopped safely","final":true}],
+ "transitions":[{"from":"manual","to":"assist","label":"driver activates","feedback":"icon turns green + chime"},
+  {"from":"assist","to":"manual","label":"lane markings lost"},
+  {"from":"assist","to":"request","label":"system limit reached","feedback":"red banner + repeating chime"},
+  {"from":"request","to":"manual","label":"driver takes the wheel","feedback":"banner clears"}]}

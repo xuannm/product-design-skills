@@ -1,0 +1,108 @@
+name: Check
+
+# What runs, what it shows and what it does not show: docs/ci.md. The same checks on a computer: python tools/run_checks.py
+# Actions are fixed to a commit. The comment behind it names the version.
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+  workflow_call:                  # packages.yml asks for the same checks before a release
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.workflow }}-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.12"
+      - name: Every check that needs no network and no model
+        run: python tools/run_checks.py --json checks.json
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: ${{ !cancelled() }}
+        with:
+          name: evidence-checks
+          path: checks.json
+          retention-days: 30
+
+  install:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    needs: check
+    env:
+      CLAUDE_CODE_VERSION: "2.1.358"
+      CODEX_VERSION: "0.180.0"
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+          fetch-depth: 0            # the tags, for the upgrade from the latest release
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: "22"
+      - name: Install the two command-line tools
+        run: npm install --global "@anthropic-ai/claude-code@$CLAUDE_CODE_VERSION" "@openai/codex@$CODEX_VERSION"
+      - name: Marketplace manifest, checked by Claude Code itself
+        run: claude plugin validate .
+      - name: Install in Claude Code and in Codex, and count the skills found
+        env:
+          SCENARIOS: ${{ github.event_name != 'pull_request' && '--scenarios' || '' }}
+        run: python tools/install_test.py $SCENARIOS --json "$RUNNER_TEMP/install.json"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: ${{ !cancelled() }}
+        with:
+          name: evidence-install
+          path: ${{ runner.temp }}/install.json
+          retention-days: 30
+
+  browser:                        # the only job with a browser. It opens pages of this repository and nothing else
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    needs: check
+    env:
+      PLAYWRIGHT_VERSION: "1.63.0"
+      AXE_VERSION: "4.10.3"
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: "22"
+      - name: Install the browser and the rules for accessibility
+        run: |
+          python -m pip install --disable-pip-version-check "playwright==$PLAYWRIGHT_VERSION"
+          python -m playwright install --with-deps chromium
+          npm install --prefix "$RUNNER_TEMP/axe" --ignore-scripts --no-audit --no-fund "axe-core@$AXE_VERSION"
+      - name: The runner, and the scenarios of the examples
+        run: python evals/browser/test_page_run.py --require
+      - name: Pages with planted faults, and sound pages
+        if: ${{ !cancelled() }}
+        run: python evals/browser/test_page_check.py --require --axe "$RUNNER_TEMP/axe/node_modules/axe-core/axe.min.js" --count "$RUNNER_TEMP/browser.json"
+      - name: Weak designs and their corrected versions
+        if: ${{ !cancelled() }}
+        run: python evals/visual/check_cases.py --render
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: ${{ !cancelled() }}
+        with:
+          name: evidence-browser
+          path: ${{ runner.temp }}/browser.json
+          if-no-files-found: warn
+          retention-days: 14

@@ -1,0 +1,2 @@
+# Settings screen – web app (desktop)
+Left menu: "General", "Misc", "Advanced", "Other". Toggle "Disable notifications off" (on by default). "Save" at the very bottom of a long page; leaving the page loses changes without warning. "Reset everything" sits next to "Save" with the same style and no confirmation. Time zone is a free-text field ("e.g. GMT+7"). After saving nothing changes on screen. Help link opens a 404 page. Keyboard shortcut list exists under "?".

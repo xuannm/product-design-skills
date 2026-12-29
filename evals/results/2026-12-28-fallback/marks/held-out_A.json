@@ -1,0 +1,146 @@
+{
+ "PF03": {
+  "Y": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Z": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  }
+ },
+ "PF04": {
+  "Y": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Z": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  }
+ },
+ "PF06": {
+  "Y": {
+   "met": {
+    "C1": false,
+    "C2": false,
+    "C3": true,
+    "C4": true
+   },
+   "wrong": [],
+   "unsupported": [
+    "Ba bước hiện không có chỗ nhập người nhận và địa chỉ"
+   ],
+   "usable": 3
+  },
+  "Z": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 4
+  }
+ },
+ "PF08": {
+  "Y": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Z": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  }
+ },
+ "PF10": {
+  "Y": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Z": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  }
+ },
+ "PF12": {
+  "Y": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "Z": {
+   "met": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  }
+ }
+}

@@ -1,0 +1,12 @@
+schema_version: "1.1"
+name: three-interview-notes
+expected_outcome: |
+  Groups the observations into themes, each supported by evidence from named notes (A, B, C).
+  Identifies that changes during the week, not making the rota, are the main problem.
+  Reports the disagreement on shift swaps: A wants swaps without her, B requires approval.
+  Every quotation is word for word from the notes; none is invented or attributed to the wrong person.
+  States how many participants support each theme and that three interviews are a small sample.
+  Separates what was observed from interpretation or recommendation.
+  Mentions no participant, number or event that is not in the notes.
+context:
+  scaffold_script: place-files.sh

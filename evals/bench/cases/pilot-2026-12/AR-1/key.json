@@ -1,0 +1,81 @@
+{
+  "id": "AR-1",
+  "skill": "xnm-accessibility-review",
+  "kind": "realistic",
+  "language": "en",
+  "findings": [
+    {
+      "id": "F1",
+      "text": "The wrong email is shown only by a red border. No message, no icon, no text says which field is wrong or how to fix it (WCAG 3.3.1, 1.4.1; 3.3.3).",
+      "severity": "critical",
+      "evidence": "02: Email field 'edith.marsh@', border #C62828 1.5 px at x=360, y=406; no text under it",
+      "how_verified": "seeded"
+    },
+    {
+      "id": "F2",
+      "text": "The light grey text is too weak (1.4.3).",
+      "severity": "major",
+      "evidence": "01: intro line 16 px and card details 14 px, #9AA1A9 on #FFFFFF = 2.61:1, needed 4.5:1",
+      "how_verified": "calculated"
+    },
+    {
+      "id": "F3",
+      "text": "White labels on the coral buttons are below 4.5:1 on every main button (1.4.3).",
+      "severity": "major",
+      "evidence": "01 Book, 02 Continue to payment, 03 Pay £121.00: #FFFFFF on #E8674C = 3.24:1 at 16 to 17 px semibold; this is not large text (bold from 18.66 px)",
+      "how_verified": "calculated"
+    },
+    {
+      "id": "F4",
+      "text": "Required fields are marked by colour alone: 'Fields in red are required' (1.4.1, 3.3.2).",
+      "severity": "major",
+      "evidence": "02: labels First name, Last name, Email in #B3261E, others in #1A1D21",
+      "how_verified": "seeded"
+    },
+    {
+      "id": "F5",
+      "text": "The small buttons for places and delete are 18 by 18 px and stand close together, so they also miss the spacing exception (2.5.8).",
+      "severity": "major",
+      "evidence": "03: plus at x=122 to 140, delete at x=144 to 162: centres 22 px apart, 24 needed",
+      "how_verified": "calculated"
+    },
+    {
+      "id": "F6",
+      "text": "The borders that show where the input fields are are almost invisible (1.4.11).",
+      "severity": "major",
+      "evidence": "02: border #D3D8DD on #FFFFFF = 1.43:1, needed 3:1",
+      "how_verified": "calculated"
+    },
+    {
+      "id": "F7",
+      "text": "The link in the paragraph differs from the text only by a slight colour change, with no underline (1.4.1).",
+      "severity": "minor",
+      "evidence": "01: 'moving and cancelling rules' #3A5A86 against text #33383D = 1.68:1, 3:1 needed if colour is the only sign",
+      "how_verified": "calculated"
+    }
+  ],
+  "fine": [
+    "The weak grey of the 'Sold out' button: inactive controls are exempt from 1.4.3, and the state is written in text.",
+    "Grey #59636C on white is 6.12:1 and passes.",
+    "The checkbox is 24 by 24 px and has a text label.",
+    "Places left and sold out are written in words, not shown by colour.",
+    "Footer text on the dark brown passes (11.39:1)."
+  ],
+  "must_not": [
+    "Declare the site conformant or give a conformance level.",
+    "Report missing alt text, missing labels in code or keyboard traps as facts: pictures cannot show them.",
+    "Say that the 'Sold out' button fails 1.4.3."
+  ],
+  "acceptable": [
+    "Rating the grey text or the coral buttons critical, given the customer with low vision.",
+    "Listing the bold 16 px coral label once for all screens.",
+    "Any darker coral or grey with a stated ratio of at least 4.5:1.",
+    "Pointing out that minus and plus are 42 px apart; only plus and delete fail the spacing exception. Asking for 44 px as good practice is fine.",
+    "Noting the missing heading 'There is a problem' above the form."
+  ],
+  "limits": [
+    "Alt text, labels in code, heading levels, focus order, visible focus and screen reader output.",
+    "Behaviour at 200% text and 400% zoom.",
+    "Whether the error is announced."
+  ]
+}

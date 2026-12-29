@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-27",
+ "model": "Claude Opus 5.6",
+ "cases": [
+  "text-2026-12.json"
+ ],
+ "sets": [
+  "development",
+  "held-out"
+ ],
+ "baseline": "native",
+ "markers": [
+  "A",
+  "B"
+ ],
+ "people": [],
+ "comparisons": [
+  [
+   "explicit",
+   "native"
+  ],
+  [
+   "router",
+   "native"
+  ]
+ ],
+ "configurations": {
+  "native": {
+   "role": "native",
+   "description": "the assistant without skills"
+  },
+  "explicit": {
+   "role": "explicit",
+   "description": "the fitting skill named. Development: skills as in release 1.0.2. Held-out: the skills after the change that added the section \"The answer\""
+  },
+  "router": {
+   "role": "router",
+   "description": "the library through its command xnm-ask, which chooses the skills; skills as in release 1.0.2"
+  }
+ }
+}

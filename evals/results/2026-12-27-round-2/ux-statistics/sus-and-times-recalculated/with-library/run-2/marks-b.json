@@ -1,0 +1,51 @@
+{
+ "id": "q09",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "The correct formula is:\n\n> ((sum of odd answers − 5) + (25 − sum of even answers)) × 2.5",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "**B scores lower: 59.5 against A 64.3.**",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "**B scores lower: 59.5 against A 64.3.**",
+   "note": "Table says B scores lower than A; states the report's claim points the wrong way."
+  },
+  "04": {
+   "pass": true,
+   "evidence": "The same 14 people used both designs, so the comparison needs a paired test, not a two-sample test",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "P09 spent 612 s on B and did not finish.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "**B was faster for 13 of 14 people**",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "paired t-test p = 0.06",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "Correct, but it does not show that the designs are equal",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "We do not yet recommend B as the better design overall.",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

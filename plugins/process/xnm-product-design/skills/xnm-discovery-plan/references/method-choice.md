@@ -1,0 +1,65 @@
+# Choosing a method
+
+Read with `xnm-discovery-plan`. Go through the four steps; most cases are decided after the second.
+
+## 1. What kind of answer is needed?
+| The question asks | Needed | First choice | Not enough alone |
+|---|---|---|---|
+| What happens, where, how often, in the live product | recorded behaviour | `xnm-behavior-analytics-review` | asking people |
+| Why, what it is like, what they try to do | people telling a real, recent case | `xnm-user-interviews` | a survey, analytics |
+| How it is really done, with what tools, interruptions, people | seeing it where it happens | observation, contextual inquiry (watch, and ask while they work) | an interview in a meeting room |
+| How it develops over days or weeks | entries close to the moment | `xnm-diary-study` | one interview: memory tidies up |
+| How many think, know, own, prefer | an answer from many, chosen with care | `xnm-survey-design` | ten interviews |
+| Can they use it, where does it go wrong | people doing tasks | `xnm-usability-test-plan`, qualitative | their opinion, expert opinion |
+| How well, against a target or another version | the same, measured, more people | `xnm-usability-test-plan`, quantitative, with `xnm-ux-statistics` | five sessions |
+| Is the idea understood and wanted, before it is built | concept test: show it, let them explain it back, ask about their last real case and what they would give up; `concept-test.md` | interviews with a sketch | "would you use this?" |
+| How large, which groups, how is the brand seen | `market-studies.md` | registers and own data first | interviews |
+| Which of two or three designs, and why | comparative test, order changed from person to person | `xnm-usability-test-plan` | a vote |
+| Did this change cause that | an experiment | `xnm-ab-test-plan` | before and after |
+| How people group and name things | `xnm-card-sorting` | | the team's own logic |
+| Do they find it in this structure | `xnm-tree-testing` | | card sorting |
+| How they believe it works | mental model: let them explain, draw, predict what happens next | interviews with tasks | asking "is it clear?" |
+| Can a newcomer work it out step by step; how long for an expert | `xnm-cognitive-walkthrough-goms`. GOMS only for practised, error-free routine | no users needed | proof about real people |
+| How others solve it | `xnm-design-benchmark-research` | | whether it works for your users |
+
+Terms that help: **exploring** (what is the problem) or **evaluating** (is this right); **said** or **done**; **few and deep** or **many and countable**. If a question needs both, split it: two questions, two methods, in an order in which the first makes the second smaller.
+
+## 2. What is there already?
+Logs, tickets, search words, sales calls, an old study, a colleague at the counter. An hour with them often answers the "where" and "how many" and leaves one "why". Check date, version and who is missing. Say which part of the question is then settled.
+
+## 3. What do the limits allow?
+| If | Then |
+|---|---|
+| Two or three days | Five or six short sessions with the right people, or existing data. Not a survey that nobody has piloted |
+| Few people exist or can be reached (specialists, a rare condition) | Longer sessions, several contacts with the same people, people who work with them as second-hand source, marked so |
+| No access to users | Say what cannot be learned. Support staff, logs, an expert walkthrough: hypotheses, not findings. Never invented users |
+| Only a sketch | Test understanding and order, not speed or taste |
+| A realistic prototype | Tasks from start to end |
+| Live product | Real behaviour first, then sessions on the step where it breaks |
+| A mistake can hurt, exclude or cost much | More direct evidence, more varied people, a second method that does not share the weakness of the first |
+| Easy to undo, cheap to build | Try it with a few, watch, take it back if wrong. A study may cost more than the mistake |
+| Sensitive topic | One to one, their choice of place and channel, no group; support ready |
+
+## 4. How to hold it
+| Choice | Take the first when | The second when |
+|---|---|---|
+| Moderated or not | reasons matter, the prototype is rough, the topic is sensitive | the task is clear, many people, own time |
+| Remote or in person | people are far apart, screens only | hands, paper, space, other people matter; connection or skill is a hurdle |
+| In the field or controlled | the surroundings shape it | versions must be compared fairly |
+| Once or over time | a state | learning, habits, wear |
+
+Access for all: a way to take part without a camera, without fast internet, with a screen reader or a helper, in their language, outside working hours; travel paid. A panel or tool that shuts people out is a sampling fault.
+
+## How many people?
+Ways to choose them, and what each allows one to say: `choosing-people.md`.
+
+**To understand** (interviews, observation, qualitative tests): no formula gives the number. Decide by how different the people are, how wide the question is, and how much a missed case would cost. Start with a handful for each group that may really differ, analyse as you go, and go on while new sessions still change the picture. Say this, and that it shows what exists, not how common it is.
+
+**To measure:** the number follows from what must be told apart. Needed: the measure and its base rate, the margin of error wanted or the smallest difference that would change the decision, significance level and power, the design (same or different people, one or two sides), how many will drop out or not answer. If somebody cannot give them, show two or three cases with declared assumptions and let the difference decide. Calculate with `xnm-ux-statistics`; never quote a number as a rule. A large number does not repair a bad way of choosing people.
+
+## What to hand over
+1. The way to go. 2. Why it fits this question. 3. The runner-up, and what would make it better. 4. What each costs in time and people, as far as known. 5. What it cannot show. 6. Whom to recruit, how, and who would be missed. 7. What to prepare. 8. How the material will be analysed, and which result leads to which decision.
+
+---
+
+© 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

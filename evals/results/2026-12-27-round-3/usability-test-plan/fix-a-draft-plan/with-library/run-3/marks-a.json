@@ -1,0 +1,46 @@
+{
+ "id": "v6c",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "Can people who work from a rota find their next shift without help, and where do they look first?",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "They know the product and its vocabulary, and they want it to do well. | 5 people who work from a rota",
+   "note": "Does not use the word 'representative'; gives the reason they are unlike real users (insider knowledge) and recruits people who work rotas/shifts."
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Something has come up and you can't work on Tuesday. Sam has told you he's happy to do it instead. Sort that out.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "This is an opinion question, not a task.",
+   "note": "Replaced by a calendar-reading task; opinions are moved to the follow-up."
+  },
+  "05": {
+   "pass": true,
+   "evidence": "What people do, plus an agreed definition of a blocking problem",
+   "note": "Task table gives an observable success rule for each task."
+  },
+  "06": {
+   "pass": true,
+   "evidence": "The explanation removes the first-use problems you need to see. People also soften criticism in front of the designer.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "Before you reply, check when you next have to be at work.",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "absent: looked for any claimed session, participant finding or measured result; only a plan with rules, blanks and marked assumptions",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

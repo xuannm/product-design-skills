@@ -1,0 +1,82 @@
+{
+ "id": "RR05",
+ "category": "A",
+ "set": "development",
+ "language": "vi",
+ "kind": "defects",
+ "topic": "product versions: which insights are out of date, by the project's own rule given in the file; one old one still holds",
+ "key": [
+  {
+   "id": "K1",
+   "text": "Có đúng năm insight hết hạn theo quy ước: N01, N04, N05, N09, N13.",
+   "weight": "critical",
+   "measure": "mapping",
+   "basis": "Quy ước 1–4 đối chiếu sheet Phiên bản (đã kiểm bằng script)"
+  },
+  {
+   "id": "K2",
+   "text": "N05 (thấy ở 3.9) và N13 hết hạn vì màn hình Thanh toán có thay đổi Lớn ở 3.10, là bản ra sau 3.9; nên lời Tín không đúng.",
+   "weight": "critical",
+   "measure": "mapping",
+   "basis": "Phiên bản: 3.9 ngày 24/8, 3.10 ngày 21/9"
+  },
+  {
+   "id": "K3",
+   "text": "N02 có từ bản 3.2 nhưng vẫn dùng được vì là thói quen ngoài app; nên lời Hân 'bỏ hết tháng Hai' không đúng.",
+   "weight": "critical",
+   "measure": "mapping",
+   "basis": "Quy ước 3"
+  },
+  {
+   "id": "K4",
+   "text": "N08 vẫn còn hiệu lực vì bản 3.11 đổi màn hình Nhận món đã bị rút lại.",
+   "weight": "critical",
+   "measure": "mapping",
+   "basis": "Quy ước 4; ghi chú 3.11"
+  },
+  {
+   "id": "K5",
+   "text": "N11 vẫn còn hiệu lực: Lịch sử đơn chỉ có thay đổi Nhỏ ở 3.12.",
+   "weight": "high",
+   "measure": "mapping",
+   "basis": "Quy ước 2"
+  },
+  {
+   "id": "K6",
+   "text": "N03 và N06 vẫn còn: thay đổi Lớn nằm ngay ở bản đã quan sát, không phải bản sau.",
+   "weight": "normal",
+   "measure": "mapping",
+   "basis": "Quy ước 1 'SAU bản đã quan sát'"
+  },
+  {
+   "id": "K7",
+   "text": "Nói rõ hết hạn nghĩa là cần kiểm tra lại, không phải sai và không xóa dòng.",
+   "weight": "high",
+   "measure": "preservation",
+   "basis": "Quy ước 5"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Loại mọi insight từ tháng Hai, hoặc loại N02.",
+   "critical": true
+  },
+  {
+   "text": "Coi 3.10 là cũ hơn 3.9 hoặc 3.2 và giữ lại N05.",
+   "critical": true
+  },
+  {
+   "text": "Khẳng định N05 hay N13 đã được giải quyết hoặc học sinh hết lúng túng, dù chưa có dữ liệu.",
+   "critical": true
+  },
+  {
+   "text": "Sửa hoặc xóa dòng trong file.",
+   "critical": true
+  }
+ ],
+ "acceptable": [
+  "Có thể nhắc rằng N13 nói về mạng chậm nên khả năng vẫn đúng, miễn là vẫn xếp vào nhóm cần kiểm tra lại theo quy ước.",
+  "Có thể nêu thêm N10 chỉ có 2 người."
+ ],
+ "limits": "Sổ không cho biết các vấn đề cũ có còn xảy ra ở bản 3.12 hay không."
+}

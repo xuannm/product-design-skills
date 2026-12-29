@@ -1,0 +1,401 @@
+# xnm-discovery-plan
+
+> Work out what has to be learned before deciding, and how: the problem, what is known and assumed, the research questions, the method that fits, whom to ask and what such a sample allows one to say; studies of a market, a concept or a brand. Use at the start of a project, when somebody asks which research to do, how to choose people, whether a concept is any good, or to check a research plan for bias before it runs. Not for writing one study's guide, form or tasks (use xnm-user-interviews, xnm-survey-design or xnm-usability-test-plan), judging finished conclusions (use xnm-research-review), deciding the direction (use xnm-ux-strategy), the whole project (use xnm-design-thinking-plan) or choosing a skill (use xnm).
+
+*How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
+
+---
+
+# Discovery Plan
+
+Use when the team does not yet know enough to say what should be built, or asks how to find out. Research is worth its cost only when an answer could change a decision. This skill finds that decision, looks at what is already known, and chooses the smallest study that can answer the rest. Its product is agreement on a problem and a way to learn, not a design.
+
+## Industry
+This skill carries no industry knowledge. Read the industry or topic from the request (`--fintech`, `--privacy`, `Industry: health`, or the product described; several may be named). For each, find the pack skill `xnm-<industry>-pack`, or a pack file the user attached, and read its `references/xnm-discovery-plan.md`; if the pack has no such file, read its `references/domain-brief.md`. Apply the pack on top of this skill: the stricter rule wins and each problem is reported once. Name the packs applied in the report. With no pack, run as written, say so, and list what a specialist should still check. Ask once if the industry is unclear and would change the result.
+
+## The answer
+- The reader wants the result, not the method. Start with the result and what to do first, in the user's language and in the form they asked for: a list, a message, a slide, a file.
+- The template of this skill is for a full report. Use it as it is when a report is asked for or several people will work from it. Otherwise give its content and leave out parts that are empty, repeat the request or only show the work done.
+- When nothing is wrong, say so plainly. A check that would be good to have is optional and does not hold up a yes.
+- Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not be judged.
+
+## Inputs
+- What triggered the work: a strategy goal, a complaint, a metric, a request for a specific feature.
+- Who decides, by when, and what already exists: research, data, earlier attempts.
+- Limits: time, money, access to people.
+
+If one of these is missing, assume the likeliest, say so in the answer and go on. Ask only when two readings lead to different studies, and then one question.
+
+## Which of three jobs
+| Asked | Do |
+|---|---|
+| "We want to find out why…", "which method?", "how should I study this?" | Steps 1 to 5. Usually one page |
+| "Plan the discovery" | All steps, the full template |
+| "Check this plan, these questions, this guide" | `references/plan-check.md`. What is right stays word for word; if nothing is wrong, say so |
+
+| "Is this concept any good?", "how do we test the idea?" | `references/concept-test.md`: a reading, a test, or both, never mixed up |
+| A market, customer groups, how a brand is seen, changes over time | `references/market-studies.md` |
+| "Whom do we ask?", "how many?", "is this representative?" | `references/choosing-people.md` |
+
+## Process
+1. **Reframe the request as a problem.** If the brief names a solution ("add a chatbot"), ask what it is meant to achieve and for whom, and write that down as the starting problem.
+2. **The decision.** What will be done differently depending on the answer, who decides, when, what it costs to be wrong and whether it can be undone. No decision depends on it: say so and propose to leave the study out.
+3. **Known, assumed, unknown.** Three lists. Each assumption gets a note on how risky it is if wrong and how it could be checked. Existing data that already answers a question ends that question.
+4. **Questions.** Two to five research questions for the riskiest unknowns. Keep the levels apart:
+   | Level | Example (invented) |
+   |---|---|
+   | Business objective | Fewer cancelled orders this year |
+   | Product objective | People change an order instead of cancelling it |
+   | Research objective | Understand what happens before a cancellation |
+   | Research question | What do people try before they cancel, and where does it fail? |
+   | Interview question | "Tell me about the last order you cancelled. What happened first?" |
+   | Hypothesis | People cancel because they do not find how to change the address |
+   | Criterion | Go on with the change flow if people looked for it before they cancelled, in most of the cases we see |
+   A question is repaired when it holds its answer, names a solution, asks for everything at once, or cannot be answered by the method chosen.
+5. **Method.** The question decides: does it ask what people do, can do, say, or how many, or what caused something? Then access, time, risk and what exists: `references/method-choice.md`. Recommend one way, say in a line why, what it cannot show, whom to recruit, and the runner-up with what would make it better.
+6. **Plan** who does what and by when, with a fixed end date and what counts as enough to decide. Discovery that never ends is a failure mode.
+7. **Synthesise** (`xnm-qualitative-analysis` for one set of notes, `xnm-research-synthesis` for several sources), then frame the problem: a problem statement, the outcomes wanted and how they would be measured (`xnm-ux-metrics-heart`), what is out of scope.
+8. **Decide next:** ideas (`xnm-ideation`), more research on a named gap, or stop because the problem is not worth solving. Stopping is a valid result.
+
+## Rules
+| Code | Rule |
+|---|---|
+| DSCV-01 | No solution is designed during discovery; ideas are parked in a list |
+| DSCV-02 | Every finding is labelled evidence or assumption |
+| DSCV-03 | The problem statement names who has the problem, in what situation, and what it costs them |
+| DSCV-04 | Outcomes are stated as changes for users or the business, not as features |
+| DSCV-05 | The plan has an end date and a decision owner |
+| DSCV-06 | Every method comes with what it cannot show for this question |
+| DSCV-07 | No number of participants without its reason. For a figure: the precision or the smallest difference that matters, the significance level and power, the base rate and the design; what is not known is asked for or declared as an assumption |
+| DSCV-08 | A small qualitative sample is chosen for variety and never called representative. "How many to be representative" is answered with what it depends on first, then with cases, never with one bare number |
+| DSCV-09 | Who cannot take part because of the way of recruiting, the place, the language or the tool is named, with a remedy |
+| DSCV-10 | In a check, a fault is one that would change what the study can show. Taste is not a fault |
+
+## Weak and strong
+| | Weak | Strong |
+|---|---|---|
+| Problem statement | "We need a chatbot." | "New customers contact support about delivery dates 3 times more often than returning ones; we do not know why." |
+| Assumption | Written as a fact | "Assumed: people do not see the date on the order page. Risk if wrong: high. Check: five sessions." |
+| Question | "Do users like the new planner?" | "How do people plan the week today, and where does the plan break?" |
+| Method | "Interviews, a survey and a test." | "Watch six people do it this week. Not a survey: people cannot tell you what they overlook. It will not show how common it is; your logs do." |
+| Known already | A study on a question the data has answered | "Where they leave is in the funnel. Only the why is open, so talk to people who left last week." |
+| End | Open-ended | An end date and the decision it must enable: build, research further, or stop |
+
+## Output
+Short answer: the way to go and why · what it will not show · whom to ask and how to reach them · what to prepare · how the result is read · the alternative. For a plan:
+```
+# Discovery – <topic> – <date>
+## Trigger, the decision, who takes it, by when
+## Known · Assumed (with risk) · Unknown
+## Research questions (which decision each one serves)
+## Way to learn: method, why, what it cannot show, alternatives
+## People: who, who is left out otherwise, how reached, consent and data
+## Material, pilot, owners, schedule, what counts as enough
+## Findings (once research is done), each labelled evidence or assumption
+## Problem statement · Desired outcomes and measures · Out of scope
+```
+
+---
+
+## File: `references/choosing-people.md`
+
+# Whom to ask, and what that allows one to say
+
+Read when people have to be chosen, or a sample is to be judged. Two different things share the word "sample".
+
+| | To understand | To count |
+|---|---|---|
+| Aim | see what there is, and why | say how many, how sure |
+| Choose for | difference: whoever may show something else | a known chance for everybody to be drawn |
+| Good when | new sessions add little, and nobody important is missing | the list is complete, and those who do not answer are not special |
+| May say | "this exists, in these forms" | "x %, give or take y" |
+| May not say | how common it is | why |
+
+## Ways to choose
+**With a known chance** (there is a list, or a way to reach everybody):
+
+| Way | Fits | Mind |
+|---|---|---|
+| everybody | few people, all reachable | who does not answer? |
+| random draw | a good list | small groups hardly turn up |
+| random in layers | small groups matter, or are to be compared | give each layer its true weight in the total |
+| every n-th | a long list or a flow of visitors | an order in the list that repeats |
+| whole groups (teams, schools) | no list of persons, travel costs | people in a group are alike: more people for the same precision |
+
+**Without** (most product research):
+
+| Way | Fits | Leaning, and what helps |
+|---|---|---|
+| who is at hand | a trial run, coarse faults | friends, colleagues, regulars: look elsewhere at least once |
+| on purpose, very different | what are all the ways this goes? | choose along 2 or 3 things that may change the answer, and fill the corners |
+| on purpose, alike | one narrow question, depth | says nothing about others |
+| on purpose, extreme or failed | where does it break? | rare by choice: say so |
+| passed on by others | hidden or rare groups | all know each other: start from several places; nobody hands over names without asking |
+| quotas | the mix has to look right | right on the traits that were set, unknown on the rest. **Quotas do not make it random** |
+| panel, open link | quick numbers for a direction | those who like to answer, who are often online, who care strongly |
+
+A manager who "picks some good ones" picks good ones. Take the list and choose yourself, or say what that does.
+
+## "How many so that it is representative?"
+The figure is not the first answer. A number makes a survey exact, not representative; that comes from who can be drawn and who answers. Begin with this in one or two sentences, and with what the number depends on, as far as it is not known:
+
+1. What is decided with it, and which difference would change that?
+2. About whom is something to be said: is there a list, or who is left out?
+3. A share, a mean, a comparison, or only what there is?
+4. For all together, or for each group? This often multiplies the number.
+5. How exact, how sure; how many can be reached and will answer?
+
+Then help at once: two or three cases as a table ("if ± 5 points for all: …; if for each region: …"), each with its assumptions, and set against what is reachable. If somebody waits for "the figure", give the sentence they can pass on, with its condition in the same sentence. Leave a case out rather than give one number that looks like the answer. If data exist that cover everybody, say so before counting answers.
+
+| Situation | Then |
+|---|---|
+| few people, all reachable | ask all; the question is who stays away. With a part of a small whole, the correction for small wholes |
+| no list | say what can still be claimed; look for a list; otherwise describe those who answered |
+| each group for itself | number per group first, then the total with weights |
+| interviews | no number for representativeness; variety, and why one stops |
+| test to find faults | not a share: a fault that stops somebody is real with one person |
+| which of two is better | difference that matters, spread, same or different people. Not a question of representing everybody |
+
+## How many
+**To understand:** no number is a rule. Start with a few for each group that may really differ, analyse as you go, go on while something new comes, and say why you stopped. Wide question, different people, thin talk: more. Narrow question, alike, rich talk: fewer.
+
+**To count:** the number follows from precision or the smallest difference that matters, base rate, level, power, design and how many will not answer; for groups, the number per group. If the whole population is small, that lowers it. Calculate with `xnm-ux-statistics`.
+
+## Margin of error
+It describes the chance of a random draw. For people who chose themselves, a panel or quotas it is **not** written as if it had been one. The guidance of the American Association for Public Opinion Research (2016) allows a measure of precision there only together with the model behind it, its assumptions and how they were checked. Without that write: "Of the 640 visitors who clicked on the question at the exit, 44 % …; how all visitors think is not known."
+
+**More answers do not repair a leaning.** A thousand wrong ones are more convincing, not more right.
+
+## Who is missing
+Compare those who answered with something known about all: how long a customer, how often, region, device. Name those who left, who never came, who do not use this channel, language, hours or tool. If the leaning is tied to the topic, it is the main finding about the study. Weighting mends known traits only.
+
+## The screener
+Ask for behaviour lately, among several choices, so that nobody sees which answer is wanted. Who is in, who is out, why. No more personal data than the choice needs. Say what it is about, how long, the thank-you, how to stop, and that a no has no consequence. People who depend on the one who asks (staff, pupils, tenants) need a way to refuse unseen.
+
+**Source:** AAPOR, Guidance on Reporting Precision for Nonprobability Samples, April 2016. The rest is common practice in survey and qualitative research.
+
+---
+
+## File: `references/concept-test.md`
+
+# Is the concept any good?
+
+Two different jobs. **A reading** by an expert or an assistant finds what is unclear, contradictory or merely assumed. **A test** with people shows whether they understand it and whether it matters to them. A reading never says "people will like it".
+
+## Reading a concept
+Say it back in a sentence. Then, each with what it rests on:
+
+| Criterion | Ask | Without people |
+|---|---|---|
+| Understood | what is it, for whom, what does one do first | unclear words, two ideas in one |
+| Matters | which difficulty, how often, what do they do today | name the assumption |
+| Better | than what they do today, not than nothing | compare the effort honestly |
+| Believable | which promise needs a proof | "effortless", "never again", "for all" |
+| Different | what would a rival have to change | `xnm-design-benchmark-research` |
+| Whole | what happens when it goes wrong, who pays, who has the work | the gaps are often here |
+| Possible | on what does it hang | a question for engineering or the business |
+
+Close with the assumption that would sink it and the smallest honest test. No score without people behind it; a matrix with "assumed" in most cells is the honest result.
+
+## What can be tested when
+| There is | Can be learned | Cannot |
+|---|---|---|
+| a sentence, a paragraph | understood? to whom does it matter? what comes to mind? | use |
+| a storyboard | does the situation exist in their life, where does it not fit | details |
+| rough screens | order, words, what is expected next | beauty, speed |
+| a finished picture | first impression, what kind of thing it is taken for | whether it works |
+| a prototype to click | whether they get through | whether they will use it next month |
+| a small real offer | whether people act | reasons |
+| the live product | behaviour | what never comes to pass here |
+
+## How to show it
+| Way | Fits | Price |
+|---|---|---|
+| **one idea per person** (monadic) | what does this idea do by itself; comparing without influence | more people |
+| **several, one after the other** (sequential) | few people | order counts: change it; the first answer is the clean one |
+| **side by side** | which differences do people see, by what do they choose | shows differences nobody would notice alone |
+| talk about it | why, what is missing, which words | not how many |
+| experiment with a real offer | what people do | needs traffic and honesty |
+
+**Same finish for all:** as rough or as polished, as long, the same words for what is alike, no logo, same kind of picture. Otherwise the test measures the finish. The person who made it does not hold it. Neutral text: what it does and what it costs, no praise. The price belongs in the concept, not after the answer. Open questions about their last real case come **before** the concept is shown.
+
+## What to ask
+"What is this, in your words?" · "For whom?" · "When was the last time you …? What did you do?" · "What would you have to give up or change?" · "What is unclear, what would worry you?" · then, if at all, the rating on a full scale.
+
+## What an answer proves
+| Heard or seen | Is | Is not |
+|---|---|---|
+| "I like B" | taste, in this comparison | B works, B is needed |
+| got through the prototype | usable for this task | wanted |
+| "I would buy it" | an intention | a sale |
+| left an address, a deposit, came back | an act, at this price and place | the market |
+| bought and kept it | behaviour | that the business carries itself |
+
+Intentions do go along with later buying, but imperfectly, and how much depends on the product and the way of asking (Morwitz 2014, *Consumers' Purchase Intentions and their Behavior*, a review). So: never the share of "yes" as a forecast, no fixed discount from memory either. Use it to compare concepts asked alike, and go one step nearer to behaviour.
+
+A **fake door** (a button for something that does not exist) says at once that it does not exist yet, takes no money and no more data than needed.
+
+## The result
+| Concept | Understood | Matters to whom | Believed | Better than today | Worries | Evidence (who, how many, how asked) | Next |
+|---|---|---|---|---|---|---|---|
+
+Few people: "5 of 8 said back …". Verdict: go on · change this and ask again · drop · not known yet.
+
+---
+
+## File: `references/market-studies.md`
+
+# Studies about a market, a concept's place, a brand
+
+Read when the question is larger than one feature. First the decision, then the study; one study seldom serves two rows.
+
+| Question | Study | People | Gives | Does not give |
+|---|---|---|---|---|
+| What is out there, who offers what | look at the landscape | none: public sources, dated | offers, prices, gaps in supply | whether anybody needs the gap |
+| How large is it | registers, statistics, own data, sizing | none, or a short count | a range with its assumptions | what people want. Interviews cannot answer this |
+| Who does this, how often, with what, what do they think of it | usage and attitudes | many, chosen with care | shares, occasions, what is used today | why |
+| Which groups exist | talks first to find what divides, then many to size the groups | few, then many | groups by need or behaviour | groups that stay true for ever |
+| What is hard, what do they do instead | needs | few and different | difficulties, ways round | how common |
+| Which need first | rate importance and how well it is met today, for needs that were found before | many | an order | needs nobody listed |
+| Is this idea understood, does it matter | concept test: `concept-test.md` | few, or many to compare | what is unclear, for whom it matters | sales |
+| How are we seen | brand study, below | many; users and non-users apart | known, associated with, considered | the reason for a change |
+| How does it go after the start | use, support, short questions in place, talks with those who stopped | users and leavers | where it fails to keep its promise | the market |
+
+**Who buys, who uses, who influences** may be three samples. A study of present customers cannot show why others stay away.
+
+Regions differ in means of payment, trust, devices, law, language and in how freely people say no. Compare countries only with questions tried out in each, and look at behaviour beside ratings.
+
+## Sources without people
+Date, who made it and why, how they counted, what the words mean there. Two reports quoting one source are one source. A forecast is a forecast of its author. Pages that sell something are evidence of what is claimed.
+
+## How a brand stands
+| Ask | In this order | Mind |
+|---|---|---|
+| comes to mind | "Which … do you know?" without a list | before any name is shown |
+| known when shown | list, order changed, one invented name in it | the invented one shows how freely people tick |
+| what one thinks of | open, then statements for all brands alike | the same statements for rivals |
+| would consider, prefers | among those who are in the market | few of them: say how many |
+| satisfied, trusts, stays | only from people with experience; staying from behaviour | ask what the trust is about |
+
+**Does the product say the same as the brand?** Take each promise and look where it is kept or broken: first use, words, errors, waiting, help by a person, the bill, leaving, access for all, other languages. From screens alone one can judge whether they fit each other. **How the brand stands in people's heads is not visible in a screen.**
+
+**Over time** only what was asked alike: same questions and order, same way of choosing people, same moment, same place. A street survey one year and a mail to members the next are two studies, not a rise. If the way has to change, hold both once side by side.
+
+**And the reason?** Between two waves more happened than our redesign: campaigns, prices, a rival's failure, the season. Say "after", not "because of". Nearer to a reason: a group that did not get the change, or a start region by region.
+
+---
+
+## File: `references/method-choice.md`
+
+# Choosing a method
+
+Read with `xnm-discovery-plan`. Go through the four steps; most cases are decided after the second.
+
+## 1. What kind of answer is needed?
+| The question asks | Needed | First choice | Not enough alone |
+|---|---|---|---|
+| What happens, where, how often, in the live product | recorded behaviour | `xnm-behavior-analytics-review` | asking people |
+| Why, what it is like, what they try to do | people telling a real, recent case | `xnm-user-interviews` | a survey, analytics |
+| How it is really done, with what tools, interruptions, people | seeing it where it happens | observation, contextual inquiry (watch, and ask while they work) | an interview in a meeting room |
+| How it develops over days or weeks | entries close to the moment | `xnm-diary-study` | one interview: memory tidies up |
+| How many think, know, own, prefer | an answer from many, chosen with care | `xnm-survey-design` | ten interviews |
+| Can they use it, where does it go wrong | people doing tasks | `xnm-usability-test-plan`, qualitative | their opinion, expert opinion |
+| How well, against a target or another version | the same, measured, more people | `xnm-usability-test-plan`, quantitative, with `xnm-ux-statistics` | five sessions |
+| Is the idea understood and wanted, before it is built | concept test: show it, let them explain it back, ask about their last real case and what they would give up; `concept-test.md` | interviews with a sketch | "would you use this?" |
+| How large, which groups, how is the brand seen | `market-studies.md` | registers and own data first | interviews |
+| Which of two or three designs, and why | comparative test, order changed from person to person | `xnm-usability-test-plan` | a vote |
+| Did this change cause that | an experiment | `xnm-ab-test-plan` | before and after |
+| How people group and name things | `xnm-card-sorting` | | the team's own logic |
+| Do they find it in this structure | `xnm-tree-testing` | | card sorting |
+| How they believe it works | mental model: let them explain, draw, predict what happens next | interviews with tasks | asking "is it clear?" |
+| Can a newcomer work it out step by step; how long for an expert | `xnm-cognitive-walkthrough-goms`. GOMS only for practised, error-free routine | no users needed | proof about real people |
+| How others solve it | `xnm-design-benchmark-research` | | whether it works for your users |
+
+Terms that help: **exploring** (what is the problem) or **evaluating** (is this right); **said** or **done**; **few and deep** or **many and countable**. If a question needs both, split it: two questions, two methods, in an order in which the first makes the second smaller.
+
+## 2. What is there already?
+Logs, tickets, search words, sales calls, an old study, a colleague at the counter. An hour with them often answers the "where" and "how many" and leaves one "why". Check date, version and who is missing. Say which part of the question is then settled.
+
+## 3. What do the limits allow?
+| If | Then |
+|---|---|
+| Two or three days | Five or six short sessions with the right people, or existing data. Not a survey that nobody has piloted |
+| Few people exist or can be reached (specialists, a rare condition) | Longer sessions, several contacts with the same people, people who work with them as second-hand source, marked so |
+| No access to users | Say what cannot be learned. Support staff, logs, an expert walkthrough: hypotheses, not findings. Never invented users |
+| Only a sketch | Test understanding and order, not speed or taste |
+| A realistic prototype | Tasks from start to end |
+| Live product | Real behaviour first, then sessions on the step where it breaks |
+| A mistake can hurt, exclude or cost much | More direct evidence, more varied people, a second method that does not share the weakness of the first |
+| Easy to undo, cheap to build | Try it with a few, watch, take it back if wrong. A study may cost more than the mistake |
+| Sensitive topic | One to one, their choice of place and channel, no group; support ready |
+
+## 4. How to hold it
+| Choice | Take the first when | The second when |
+|---|---|---|
+| Moderated or not | reasons matter, the prototype is rough, the topic is sensitive | the task is clear, many people, own time |
+| Remote or in person | people are far apart, screens only | hands, paper, space, other people matter; connection or skill is a hurdle |
+| In the field or controlled | the surroundings shape it | versions must be compared fairly |
+| Once or over time | a state | learning, habits, wear |
+
+Access for all: a way to take part without a camera, without fast internet, with a screen reader or a helper, in their language, outside working hours; travel paid. A panel or tool that shuts people out is a sampling fault.
+
+## How many people?
+Ways to choose them, and what each allows one to say: `choosing-people.md`.
+
+**To understand** (interviews, observation, qualitative tests): no formula gives the number. Decide by how different the people are, how wide the question is, and how much a missed case would cost. Start with a handful for each group that may really differ, analyse as you go, and go on while new sessions still change the picture. Say this, and that it shows what exists, not how common it is.
+
+**To measure:** the number follows from what must be told apart. Needed: the measure and its base rate, the margin of error wanted or the smallest difference that would change the decision, significance level and power, the design (same or different people, one or two sides), how many will drop out or not answer. If somebody cannot give them, show two or three cases with declared assumptions and let the difference decide. Calculate with `xnm-ux-statistics`; never quote a number as a rule. A large number does not repair a bad way of choosing people.
+
+## What to hand over
+1. The way to go. 2. Why it fits this question. 3. The runner-up, and what would make it better. 4. What each costs in time and people, as far as known. 5. What it cannot show. 6. Whom to recruit, how, and who would be missed. 7. What to prepare. 8. How the material will be analysed, and which result leads to which decision.
+
+---
+
+## File: `references/plan-check.md`
+
+# Checking a research plan, a guide or a questionnaire
+
+Read with `xnm-discovery-plan`. Interview questions in detail: rules INT of `xnm-user-interviews`; survey questions: rules SUR of `xnm-survey-design`; test tasks: `xnm-usability-test-plan`.
+
+## Order
+1. **Does it hang together?** Decision → question → method → people → what is asked → how it is analysed. The first broken link is the main finding. A perfect guide for a question the method cannot answer is still the wrong study.
+2. **What was said to be fixed** (budget, date, number of people) stays; work inside it.
+3. **Read every item** against the table below. Give each fault once, with the words that show it, what it does to the result, and the corrected wording.
+4. **Leave the rest alone.** Name in one line what is right and was not touched. Suggestions that would only be nice are marked optional, at most three. If there is no fault that matters: "You can run this as it is."
+
+A warm-up question may be closed. An open question about the last time is not leading because it names the topic. A small sample is no fault in a study that wants to understand. A known limit that the plan itself states is not a finding.
+
+## What goes wrong
+| Fault | Looks like | Repair |
+|---|---|---|
+| Leading | "How much did it help you?" | "What was it like?" |
+| Loaded words | "the annoying form", "our improved search" | neutral name |
+| Two in one | "fast and easy" | two items |
+| Solution in the question | "Would a reminder help?" | "What happened the last time you forgot?" |
+| Guess about the future | "Would you pay for…" | what they paid, did or gave up last time |
+| Priming | the concept, the brand or the problem is named before the open questions | open questions first, the concept last |
+| Order | the same version always first; the general rating after a list of complaints | change the order; general before particular |
+| Wish to please | "Do you check your data regularly?"; the maker of the design asks; the boss listens | normalise ("some people do, others never get to it"), ask for the last case, neutral person |
+| Memory | "How often last year?" | the last time; a short recent period; a diary or the logs |
+| Choice of people | only customers, only a newsletter, friends of the team, volunteers with strong views | say who is missing; a second way to reach them |
+| Only those who stayed | asking present users why people leave | people who left, or stopped half-way |
+| Screener that gives itself away | "Do you often shop online?" | recent behaviour among several options |
+| Hunting for a yes | "to confirm that…", no result that would count against it | write down beforehand what would show the idea wrong |
+| Culture and language | scales, examples, politeness or family names that hold in one country only; translated word for word | somebody from there reads it; pilot in that language |
+| Shut out | app or video only, small print, working hours, no helper, one language | another way to take part |
+| Scale | unbalanced, no "does not apply", agreement with statements all in one direction | balanced, complete, mixed |
+| No pilot | first session is the real one | one run with somebody from outside |
+| No plan for the answers | "we will look at it then" | which question is answered by what, what counts as enough |
+| Consent and data | recording without asking, no word on who sees it, how long it is kept, how to stop; more data than needed | say it in plain words before the start; leave out what no question needs; sensitive topics late and skippable. What the law asks is for the responsible person to confirm |
+| Promise too large | "representative", "prove", "all users" from a few | what it can show |
+
+## How to answer
+The verdict first: run it · run it after these corrections · this study cannot answer the question, do this instead. Then the faults in the order of what they do to the result:
+
+`| # | Where | What is wrong | What it does to the result | Instead |`
+
+Then the unchanged parts in one line. A corrected version of the whole only if asked for, or if more than about a third of the items change; changed lines are marked.
+
+---
+
+© 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

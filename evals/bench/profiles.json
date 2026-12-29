@@ -1,0 +1,246 @@
+{
+ "about": "Ten task profiles. A marker looks at the dimensions of the profile when giving the mark `usable`; the statements of the key stay the main measure. A case belongs to the profile that names its skill, else the plugin of the skill, else its category. `fixtures`: at least one case of the profile should bring this kind of material (picture, code, data).",
+ "profiles": [
+  {
+   "id": "A",
+   "name": "research and evidence",
+   "plugins": [
+    "research"
+   ],
+   "skills": [],
+   "categories": [
+    "A"
+   ],
+   "dimensions": [
+    "the conclusion follows from the evidence",
+    "numbers are recalculated, not repeated",
+    "what the evidence cannot show is said",
+    "next step fits what is known"
+   ],
+   "evidence": "raw answers, notes, logs or tables, so that each claim can be traced",
+   "usual_failure": "reads a pattern into few people or a changed way of counting",
+   "fixtures": [
+    "data"
+   ]
+  },
+  {
+   "id": "B",
+   "name": "strategy and planning",
+   "plugins": [
+    "strategy"
+   ],
+   "skills": [
+    "xnm-design-benchmark-research"
+   ],
+   "categories": [
+    "B"
+   ],
+   "dimensions": [
+    "a clear choice with its reason",
+    "limits of time, money and people are respected",
+    "conflicting wishes are named",
+    "what would change the choice"
+   ],
+   "evidence": "goals, limits and figures that contradict each other in at least one place",
+   "usual_failure": "a list of everything instead of a choice",
+   "fixtures": [
+    "data"
+   ]
+  },
+  {
+   "id": "C",
+   "name": "ideation",
+   "plugins": [],
+   "skills": [
+    "xnm-ideation",
+    "xnm-workshop-plan",
+    "xnm-design-thinking-plan"
+   ],
+   "categories": [
+    "C"
+   ],
+   "dimensions": [
+    "ideas differ in principle, not in wording",
+    "ideas fit the stated limits",
+    "ideas are marked as untested",
+    "a way to choose or to try"
+   ],
+   "evidence": "the problem, the limits and what was tried before",
+   "usual_failure": "variants of one idea, or ideas that break a stated limit",
+   "fixtures": []
+  },
+  {
+   "id": "D",
+   "name": "interaction and flows",
+   "plugins": [
+    "interaction",
+    "design"
+   ],
+   "skills": [],
+   "categories": [
+    "D"
+   ],
+   "dimensions": [
+    "every state and way out is there",
+    "errors and interruptions are handled",
+    "effort for the user",
+    "fits the platform"
+   ],
+   "evidence": "the flow with its rules, and the cases that break it",
+   "usual_failure": "shows the good path only",
+   "fixtures": [
+    "picture"
+   ]
+  },
+  {
+   "id": "E",
+   "name": "visual and interface",
+   "plugins": [
+    "ui"
+   ],
+   "skills": [],
+   "categories": [
+    "E"
+   ],
+   "dimensions": [
+    "measured values are right",
+    "hierarchy serves the task",
+    "readable for people with low vision and in both themes",
+    "small and large screens"
+   ],
+   "evidence": "a picture or the source, with sizes and colours that can be measured",
+   "usual_failure": "taste stated as fact, or a value read wrongly from a picture",
+   "fixtures": [
+    "picture",
+    "code"
+   ]
+  },
+  {
+   "id": "F",
+   "name": "writing and localisation",
+   "plugins": [
+    "ux-writing"
+   ],
+   "skills": [
+    "xnm-content-strategy",
+    "xnm-translation-check",
+    "xnm-rtl-ltr-bidi-review",
+    "xnm-writing-review"
+   ],
+   "categories": [
+    "F"
+   ],
+   "dimensions": [
+    "meaning is kept",
+    "terms are the agreed ones",
+    "length and placeholders hold",
+    "tone fits the moment"
+   ],
+   "evidence": "the texts with their place, limits and term list; a native speaker for each language",
+   "usual_failure": "changes good texts, or loses a placeholder or a condition",
+   "fixtures": [
+    "data"
+   ]
+  },
+  {
+   "id": "G",
+   "name": "specification and requirements",
+   "plugins": [
+    "spec",
+    "design-system"
+   ],
+   "skills": [
+    "xnm-technical-input-to-design"
+   ],
+   "categories": [
+    "G"
+   ],
+   "dimensions": [
+    "complete enough to build and to test",
+    "no contradiction with the sources",
+    "open questions are kept open",
+    "ids and values are exact"
+   ],
+   "evidence": "sources that can be compared line by line",
+   "usual_failure": "fills a gap with an invented rule",
+   "fixtures": [
+    "data",
+    "code"
+   ]
+  },
+  {
+   "id": "H",
+   "name": "quality review",
+   "plugins": [
+    "review"
+   ],
+   "skills": [],
+   "categories": [
+    "H"
+   ],
+   "dimensions": [
+    "real faults are found",
+    "no fault is alleged where there is none",
+    "severity fits the harm",
+    "each finding can be located and fixed"
+   ],
+   "evidence": "the thing under review, with known faults and with parts that are in order",
+   "usual_failure": "a long list that hides the serious fault, or a false alarm on a clean case",
+   "fixtures": [
+    "picture",
+    "code"
+   ]
+  },
+  {
+   "id": "I",
+   "name": "analysis and models",
+   "plugins": [
+    "analysis"
+   ],
+   "skills": [
+    "xnm-design-decision-record"
+   ],
+   "categories": [
+    "I"
+   ],
+   "dimensions": [
+    "the model holds every rule of the material",
+    "conflicts between sources are shown",
+    "names are used in one sense",
+    "the model can be checked"
+   ],
+   "evidence": "rules, exceptions and statements from more than one source",
+   "usual_failure": "a neat model that drops the exceptions",
+   "fixtures": [
+    "data"
+   ]
+  },
+  {
+   "id": "J",
+   "name": "end-to-end",
+   "plugins": [
+    "packs"
+   ],
+   "skills": [
+    "xnm",
+    "xnm-design-workflows",
+    "xnm-review-orchestrator"
+   ],
+   "categories": [
+    "J"
+   ],
+   "dimensions": [
+    "the parts agree with each other",
+    "knowledge of the field is applied and dated",
+    "legal questions are raised, not decided",
+    "the result can be used by the next person"
+   ],
+   "evidence": "a request with several kinds of material and a field with its own rules",
+   "usual_failure": "each part is sound alone, but they contradict each other",
+   "fixtures": [
+    "picture",
+    "data"
+   ]
+  }
+ ]
+}

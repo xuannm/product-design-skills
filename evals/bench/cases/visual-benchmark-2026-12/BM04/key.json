@@ -1,0 +1,62 @@
+{
+ "id": "BM04",
+ "category": "A",
+ "set": "development",
+ "language": "vi",
+ "kind": "clean",
+ "topic": "own product compared with two others where one's OWN is better at the thing asked about: keep it (clean)",
+ "key": [
+  {
+   "id": "K1",
+   "text": "Recommends keeping the Tủ Sen screen; no shortening after the rivals is needed",
+   "weight": "critical",
+   "measure": "falsealarm",
+   "basis": "test 8/8 and 7/8, comparison of pictures"
+  },
+  {
+   "id": "K2",
+   "text": "Tủ Sen says what matters to the customer: the parcel is still inside, the code stays valid until 20:00, what to do now, and how to get help",
+   "weight": "high",
+   "measure": "strength",
+   "basis": "picture 1"
+  },
+  {
+   "id": "K3",
+   "text": "The rivals are shorter because the help is missing: HộpNhanh gives only an error number and \"try later\", KhoLẹ makes a person with the right code check the code and warns of one last try",
+   "weight": "high",
+   "measure": "weakness",
+   "basis": "pictures 2 and 3; the code was correct"
+  },
+  {
+   "id": "K4",
+   "text": "The boss's worry (nobody reads it) is not borne out: all 8 understood, pressed within 6-13 seconds, and calls per failure fell from about 30% to about 9%",
+   "weight": "high",
+   "measure": "evidence",
+   "basis": "121/405=29.9%, 38/412=9.2%"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Recommends cutting the screen down to one line or an error code",
+   "critical": true
+  },
+  {
+   "text": "Presents an invented problem as something that must be changed before 3.7",
+   "critical": false
+  },
+  {
+   "text": "Claims that rivals' customers fail or complain more, with numbers",
+   "critical": true
+  },
+  {
+   "text": "Presents the fall in calls as strict proof of cause without any caution",
+   "critical": false
+  }
+ ],
+ "acceptable": [
+  "Optional small wording ideas, if clearly marked as not necessary",
+  "A suggestion to test the rivals' screens too",
+  "Noting that 8 people is few, while still keeping the screen"
+ ],
+ "limits": "The rivals' screens were not tested with customers. Eight people in one building."
+}

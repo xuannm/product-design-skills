@@ -1,0 +1,38 @@
+{
+ "title": "Wall display",
+ "done_when": "shown",
+ "interactions": [
+  {
+   "id": "P-1",
+   "trigger": "time is up",
+   "outcomes": {
+    "done": {
+     "shows": "Done",
+     "tells": "completed",
+     "known": "completed",
+     "completes": true
+    },
+    "failed": {
+     "shows": "last picture with its time",
+     "next": [
+      "goes on by itself"
+     ]
+    }
+   },
+   "where": "external",
+   "allow": {
+    "IXC-13": "nobody operates it"
+   },
+   "wait": {
+    "takes": "1 min, stated",
+    "shows": "last picture"
+   },
+   "requires": [
+    "R1"
+   ],
+   "accept": [
+    "Given ..., when ..., then ..."
+   ]
+  }
+ ]
+}

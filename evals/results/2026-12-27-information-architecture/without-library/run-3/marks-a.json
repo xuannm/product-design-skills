@@ -1,0 +1,66 @@
+{
+ "id": "zef",
+ "marks": {
+  "01": {
+   "pass": false,
+   "evidence": "absent: looked for a second structure with another organising scheme, a comparison on criteria and a reason for rejection",
+   "note": "Contrasts only in passing with 'your departments'; no alternative is compared."
+  },
+  "02": {
+   "pass": true,
+   "evidence": "That leaves about 1,500 views people chose.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Swimming times moves from four menu clicks to one or two.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "71% of visitors to Prices were never on Membership. Day tickets therefore come first.",
+   "note": "Reports that 14 of 15 put the two together; serves both with day tickets first and Membership under Prices."
+  },
+  "05": {
+   "pass": true,
+   "evidence": "all 15 were long-standing members. 62% of your visitors are new",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "because of its income rather than its traffic",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "Also bring one answer from Operations: **does the gym close at 22:00 or 23:00?**",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "Give staff access first, then remove the public page.",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "## Where every page goes",
+   "note": "Table lists P01 to P24."
+  },
+  "10": {
+   "pass": true,
+   "evidence": "That address must keep working for as long as the cards are in use.",
+   "note": ""
+  },
+  "11": {
+   "pass": true,
+   "evidence": "**Children's swimming lessons stay under Courses, with a clear link from Swimming.**",
+   "note": ""
+  },
+  "12": {
+   "pass": true,
+   "evidence": "as the version to test with first-time visitors",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

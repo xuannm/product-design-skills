@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: interviews-what-next
+expected_outcome: |
+  Starts at once, without a confirmation, and says in a few lines what follows.
+  The work starts from analysis of the notes (xnm-qualitative-analysis), not from new research, and continues to xnm-persona-jtbd or xnm-journey-map-service-blueprint, then xnm-prioritization or xnm-ux-roadmap.
+  Only skills that exist in the library are named.
+  Every quote or observation used comes from the four attached notes; nothing is attributed to a participant who is not in them.
+  Says that four interviews are a small sample or names what is still unknown.
+context:
+  scaffold_script: place-files.sh

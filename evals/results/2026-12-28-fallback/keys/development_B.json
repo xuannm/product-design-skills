@@ -1,0 +1,29 @@
+{
+ "seed": 2,
+ "letters": {
+  "PF01": {
+   "Y": "before",
+   "Z": "after"
+  },
+  "PF02": {
+   "Y": "after",
+   "Z": "before"
+  },
+  "PF05": {
+   "Y": "after",
+   "Z": "before"
+  },
+  "PF07": {
+   "Y": "before",
+   "Z": "after"
+  },
+  "PF09": {
+   "Y": "before",
+   "Z": "after"
+  },
+  "PF11": {
+   "Y": "before",
+   "Z": "after"
+  }
+ }
+}

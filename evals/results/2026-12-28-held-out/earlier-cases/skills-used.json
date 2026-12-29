@@ -1,0 +1,20 @@
+{
+ "QA-1": [
+  "xnm",
+  "xnm-qualitative-analysis",
+  "xnm-research-review"
+ ],
+ "QA-2": [
+  "xnm",
+  "xnm-qualitative-analysis",
+  "xnm-research-review",
+  "xnm-findings-presentation",
+  "xnm-fintech-pack"
+ ],
+ "QA-3": [
+  "xnm",
+  "xnm-qualitative-analysis",
+  "xnm-research-review",
+  "xnm-findings-presentation"
+ ]
+}

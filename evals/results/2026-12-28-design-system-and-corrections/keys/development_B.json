@@ -1,0 +1,165 @@
+{
+ "seed": 23,
+ "letters": {
+  "DY01": {
+   "X": "native",
+   "Y": "updated",
+   "Z": "previous"
+  },
+  "DY03": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "DY05": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "DY07": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "DY09": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "DY11": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "DY13": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "DY15": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "DY17": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "DY19": {
+   "X": "previous",
+   "Y": "updated",
+   "Z": "native"
+  },
+  "DY21": {
+   "X": "updated",
+   "Y": "native",
+   "Z": "previous"
+  },
+  "DY23": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "DY25": {
+   "X": "updated",
+   "Y": "native",
+   "Z": "previous"
+  },
+  "DY27": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "DY29": {
+   "X": "updated",
+   "Y": "native",
+   "Z": "previous"
+  },
+  "DY31": {
+   "X": "updated",
+   "Y": "native",
+   "Z": "previous"
+  },
+  "DY33": {
+   "X": "updated",
+   "Y": "native",
+   "Z": "previous"
+  },
+  "DY35": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "DY37": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "DY39": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "PA01": {
+   "X": "previous",
+   "Y": "updated",
+   "Z": "native"
+  },
+  "PA03": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "PA05": {
+   "X": "updated",
+   "Y": "previous",
+   "Z": "native"
+  },
+  "EV01": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "EV03": {
+   "X": "updated",
+   "Y": "previous",
+   "Z": "native"
+  },
+  "EV05": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "SM01": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "SM03": {
+   "X": "updated",
+   "Y": "native",
+   "Z": "previous"
+  },
+  "SM05": {
+   "X": "previous",
+   "Y": "updated",
+   "Z": "native"
+  },
+  "SM07": {
+   "X": "previous",
+   "Y": "updated",
+   "Z": "native"
+  },
+  "SP01": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "SP03": {
+   "X": "native",
+   "Y": "updated",
+   "Z": "previous"
+  }
+ }
+}

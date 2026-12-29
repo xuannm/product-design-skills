@@ -1,0 +1,714 @@
+{
+ "format": "page-run/1",
+ "run": "20261227T234432Z-509ad0df",
+ "page": "index.html",
+ "digest": "509ad0df04dc6b0a8247e026ad9e4fb8391697eb16baaf0ce85bed62e5f83a2e",
+ "files": {
+  "index.html": "a4ee56197bd32789f6c09c23cdd309499fb935474731ac35af3dfab7435ebfd0"
+ },
+ "time": "2026-12-27T23:44:32Z",
+ "runtime": {
+  "browser": "chromium",
+  "browser_version": "159.0.8154.112",
+  "browser_sandbox": false,
+  "python": "3.13.18",
+  "system": "Linux"
+ },
+ "settings": {
+  "views": [
+   "desktop",
+   "mobile"
+  ],
+  "theme": "light",
+  "locale": "en-US",
+  "scale": null,
+  "reduced_motion": false,
+  "timeout": 10.0,
+  "scenarios": "scenarios.json"
+ },
+ "status": "passed",
+ "levels": {
+  "code executed": "yes",
+  "page rendered": "yes",
+  "actions carried out": "yes",
+  "expected results seen": "yes",
+  "look reviewed": "no: this script does not judge it",
+  "approved by a person": "no: this script cannot say so"
+ },
+ "pages": [
+  {
+   "view": "desktop",
+   "width": 1440,
+   "height": 900,
+   "loaded": true,
+   "rendered": true,
+   "blank": false,
+   "document": {
+    "width": 1440,
+    "height": 900,
+    "seen_width": 1440,
+    "seen_height": 900
+   },
+   "picture": "desktop.jpg",
+   "console_errors": [],
+   "page_errors": [],
+   "failed_files": [],
+   "refused": [],
+   "fault": "",
+   "status": "passed"
+  },
+  {
+   "view": "mobile",
+   "width": 390,
+   "height": 844,
+   "loaded": true,
+   "rendered": true,
+   "blank": false,
+   "document": {
+    "width": 390,
+    "height": 844,
+    "seen_width": 390,
+    "seen_height": 844
+   },
+   "picture": "mobile.jpg",
+   "console_errors": [],
+   "page_errors": [],
+   "failed_files": [],
+   "refused": [],
+   "fault": "",
+   "status": "passed"
+  }
+ ],
+ "scenarios": [
+  {
+   "scenario": "confirmed",
+   "title": "Open is shown only when the vent reports it",
+   "view": "desktop",
+   "steps": [
+    {
+     "step": 1,
+     "expect": "visible",
+     "target": "css \"#now\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 2,
+     "do": "click",
+     "target": "button \"Open the vent\"",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "expect": "text",
+     "target": "role \"status\"",
+     "is": "Asked to open. Waiting for the vent to answer.",
+     "result": "passed",
+     "seen": "Asked to open. Waiting for the vent to answer."
+    },
+    {
+     "step": 4,
+     "expect": "text",
+     "target": "css \"#now\"",
+     "is": "Closed",
+     "result": "passed",
+     "seen": "Closed"
+    },
+    {
+     "step": 5,
+     "expect": "disabled",
+     "target": "button \"Waiting for the vent\"",
+     "result": "passed",
+     "seen": "disabled"
+    },
+    {
+     "step": 6,
+     "shot": "requested",
+     "picture": "confirmed-desktop-requested.jpg",
+     "result": "done"
+    },
+    {
+     "step": 7,
+     "do": "emit",
+     "event": "vent-report",
+     "result": "done"
+    },
+    {
+     "step": 8,
+     "expect": "state",
+     "is": "moving",
+     "key": "phase",
+     "result": "passed",
+     "seen": "moving"
+    },
+    {
+     "step": 9,
+     "expect": "text",
+     "target": "css \"#now\"",
+     "is": "40 % open",
+     "result": "passed",
+     "seen": "40 % open"
+    },
+    {
+     "step": 10,
+     "shot": "moving",
+     "picture": "confirmed-desktop-moving.jpg",
+     "result": "done"
+    },
+    {
+     "step": 11,
+     "do": "emit",
+     "event": "vent-report",
+     "result": "done"
+    },
+    {
+     "step": 12,
+     "expect": "text",
+     "target": "role \"status\"",
+     "is": "The vent reports: fully open.",
+     "result": "passed",
+     "seen": "The vent reports: fully open."
+    },
+    {
+     "step": 13,
+     "expect": "enabled",
+     "target": "button \"Close the vent\"",
+     "result": "passed",
+     "seen": "enabled"
+    },
+    {
+     "step": 14,
+     "shot": "confirmed",
+     "picture": "confirmed-desktop-confirmed.jpg",
+     "result": "done"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "confirmed",
+   "title": "Open is shown only when the vent reports it",
+   "view": "mobile",
+   "steps": [
+    {
+     "step": 1,
+     "expect": "visible",
+     "target": "css \"#now\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 2,
+     "do": "click",
+     "target": "button \"Open the vent\"",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "expect": "text",
+     "target": "role \"status\"",
+     "is": "Asked to open. Waiting for the vent to answer.",
+     "result": "passed",
+     "seen": "Asked to open. Waiting for the vent to answer."
+    },
+    {
+     "step": 4,
+     "expect": "text",
+     "target": "css \"#now\"",
+     "is": "Closed",
+     "result": "passed",
+     "seen": "Closed"
+    },
+    {
+     "step": 5,
+     "expect": "disabled",
+     "target": "button \"Waiting for the vent\"",
+     "result": "passed",
+     "seen": "disabled"
+    },
+    {
+     "step": 6,
+     "shot": "requested",
+     "picture": "confirmed-mobile-requested.jpg",
+     "result": "done"
+    },
+    {
+     "step": 7,
+     "do": "emit",
+     "event": "vent-report",
+     "result": "done"
+    },
+    {
+     "step": 8,
+     "expect": "state",
+     "is": "moving",
+     "key": "phase",
+     "result": "passed",
+     "seen": "moving"
+    },
+    {
+     "step": 9,
+     "expect": "text",
+     "target": "css \"#now\"",
+     "is": "40 % open",
+     "result": "passed",
+     "seen": "40 % open"
+    },
+    {
+     "step": 10,
+     "shot": "moving",
+     "picture": "confirmed-mobile-moving.jpg",
+     "result": "done"
+    },
+    {
+     "step": 11,
+     "do": "emit",
+     "event": "vent-report",
+     "result": "done"
+    },
+    {
+     "step": 12,
+     "expect": "text",
+     "target": "role \"status\"",
+     "is": "The vent reports: fully open.",
+     "result": "passed",
+     "seen": "The vent reports: fully open."
+    },
+    {
+     "step": 13,
+     "expect": "enabled",
+     "target": "button \"Close the vent\"",
+     "result": "passed",
+     "seen": "enabled"
+    },
+    {
+     "step": 14,
+     "shot": "confirmed",
+     "picture": "confirmed-mobile-confirmed.jpg",
+     "result": "done"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "refused-then-again",
+   "title": "A refusal keeps the last position and can be repeated",
+   "view": "desktop",
+   "steps": [
+    {
+     "step": 1,
+     "do": "click",
+     "target": "button \"Open the vent\"",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "do": "emit",
+     "event": "vent-refused",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "expect": "text",
+     "target": "role \"status\"",
+     "is": "The vent did not open: wind above the limit. It is still closed.",
+     "result": "passed",
+     "seen": "The vent did not open: wind above the limit. It is still closed."
+    },
+    {
+     "step": 4,
+     "shot": "refused",
+     "picture": "refused-then-again-desktop-refused.jpg",
+     "result": "done"
+    },
+    {
+     "step": 5,
+     "do": "click",
+     "target": "button \"Try to open again\"",
+     "result": "done"
+    },
+    {
+     "step": 6,
+     "do": "emit",
+     "event": "vent-report",
+     "result": "done"
+    },
+    {
+     "step": 7,
+     "expect": "state",
+     "is": "confirmed",
+     "key": "phase",
+     "result": "passed",
+     "seen": "confirmed"
+    },
+    {
+     "step": 8,
+     "expect": "state",
+     "is": 2,
+     "key": "tries",
+     "result": "passed",
+     "seen": 2
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "refused-then-again",
+   "title": "A refusal keeps the last position and can be repeated",
+   "view": "mobile",
+   "steps": [
+    {
+     "step": 1,
+     "do": "click",
+     "target": "button \"Open the vent\"",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "do": "emit",
+     "event": "vent-refused",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "expect": "text",
+     "target": "role \"status\"",
+     "is": "The vent did not open: wind above the limit. It is still closed.",
+     "result": "passed",
+     "seen": "The vent did not open: wind above the limit. It is still closed."
+    },
+    {
+     "step": 4,
+     "shot": "refused",
+     "picture": "refused-then-again-mobile-refused.jpg",
+     "result": "done"
+    },
+    {
+     "step": 5,
+     "do": "click",
+     "target": "button \"Try to open again\"",
+     "result": "done"
+    },
+    {
+     "step": 6,
+     "do": "emit",
+     "event": "vent-report",
+     "result": "done"
+    },
+    {
+     "step": 7,
+     "expect": "state",
+     "is": "confirmed",
+     "key": "phase",
+     "result": "passed",
+     "seen": "confirmed"
+    },
+    {
+     "step": 8,
+     "expect": "state",
+     "is": 2,
+     "key": "tries",
+     "result": "passed",
+     "seen": 2
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "timeout",
+   "title": "Silence is neither success nor failure",
+   "view": "desktop",
+   "steps": [
+    {
+     "step": 1,
+     "do": "click",
+     "target": "button \"Open the vent\"",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "do": "advance",
+     "ms": 7900,
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "expect": "state",
+     "is": "requested",
+     "key": "phase",
+     "result": "passed",
+     "seen": "requested"
+    },
+    {
+     "step": 4,
+     "do": "advance",
+     "ms": 200,
+     "result": "done"
+    },
+    {
+     "step": 5,
+     "expect": "text",
+     "target": "role \"status\"",
+     "is": "No answer after 8 seconds. The vent may or may not move. Last report: closed.",
+     "result": "passed",
+     "seen": "No answer after 8 seconds. The vent may or may not move. Last report: closed."
+    },
+    {
+     "step": 6,
+     "shot": "timeout",
+     "picture": "timeout-desktop-timeout.jpg",
+     "result": "done"
+    },
+    {
+     "step": 7,
+     "do": "emit",
+     "event": "vent-report",
+     "result": "done"
+    },
+    {
+     "step": 8,
+     "expect": "state",
+     "is": "confirmed",
+     "key": "phase",
+     "result": "passed",
+     "seen": "confirmed"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "timeout",
+   "title": "Silence is neither success nor failure",
+   "view": "mobile",
+   "steps": [
+    {
+     "step": 1,
+     "do": "click",
+     "target": "button \"Open the vent\"",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "do": "advance",
+     "ms": 7900,
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "expect": "state",
+     "is": "requested",
+     "key": "phase",
+     "result": "passed",
+     "seen": "requested"
+    },
+    {
+     "step": 4,
+     "do": "advance",
+     "ms": 200,
+     "result": "done"
+    },
+    {
+     "step": 5,
+     "expect": "text",
+     "target": "role \"status\"",
+     "is": "No answer after 8 seconds. The vent may or may not move. Last report: closed.",
+     "result": "passed",
+     "seen": "No answer after 8 seconds. The vent may or may not move. Last report: closed."
+    },
+    {
+     "step": 6,
+     "shot": "timeout",
+     "picture": "timeout-mobile-timeout.jpg",
+     "result": "done"
+    },
+    {
+     "step": 7,
+     "do": "emit",
+     "event": "vent-report",
+     "result": "done"
+    },
+    {
+     "step": 8,
+     "expect": "state",
+     "is": "confirmed",
+     "key": "phase",
+     "result": "passed",
+     "seen": "confirmed"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "unavailable",
+   "title": "Without a connection no position is claimed and nothing can be sent",
+   "view": "desktop",
+   "steps": [
+    {
+     "step": 1,
+     "do": "emit",
+     "event": "vent-offline",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "expect": "text",
+     "target": "css \"#now\"",
+     "is": "Not known",
+     "result": "passed",
+     "seen": "Not known"
+    },
+    {
+     "step": 3,
+     "expect": "disabled",
+     "target": "button \"Open the vent\"",
+     "result": "passed",
+     "seen": "disabled"
+    },
+    {
+     "step": 4,
+     "shot": "unavailable",
+     "picture": "unavailable-desktop-unavailable.jpg",
+     "result": "done"
+    },
+    {
+     "step": 5,
+     "do": "emit",
+     "event": "vent-online",
+     "result": "done"
+    },
+    {
+     "step": 6,
+     "expect": "text",
+     "target": "css \"#now\"",
+     "is": "30 % open",
+     "result": "passed",
+     "seen": "30 % open"
+    },
+    {
+     "step": 7,
+     "expect": "enabled",
+     "target": "button \"Close the vent\"",
+     "result": "passed",
+     "seen": "enabled"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "unavailable",
+   "title": "Without a connection no position is claimed and nothing can be sent",
+   "view": "mobile",
+   "steps": [
+    {
+     "step": 1,
+     "do": "emit",
+     "event": "vent-offline",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "expect": "text",
+     "target": "css \"#now\"",
+     "is": "Not known",
+     "result": "passed",
+     "seen": "Not known"
+    },
+    {
+     "step": 3,
+     "expect": "disabled",
+     "target": "button \"Open the vent\"",
+     "result": "passed",
+     "seen": "disabled"
+    },
+    {
+     "step": 4,
+     "shot": "unavailable",
+     "picture": "unavailable-mobile-unavailable.jpg",
+     "result": "done"
+    },
+    {
+     "step": 5,
+     "do": "emit",
+     "event": "vent-online",
+     "result": "done"
+    },
+    {
+     "step": 6,
+     "expect": "text",
+     "target": "css \"#now\"",
+     "is": "30 % open",
+     "result": "passed",
+     "seen": "30 % open"
+    },
+    {
+     "step": 7,
+     "expect": "enabled",
+     "target": "button \"Close the vent\"",
+     "result": "passed",
+     "seen": "enabled"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "simulated",
+   "title": "The built-in simulation runs from closed to open",
+   "view": "desktop",
+   "steps": [
+    {
+     "step": 1,
+     "do": "click",
+     "target": "button \"Open the vent\"",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "do": "advance",
+     "ms": 3000,
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "expect": "text",
+     "target": "css \"#now\"",
+     "is": "Fully open",
+     "result": "passed",
+     "seen": "Fully open"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "simulated",
+   "title": "The built-in simulation runs from closed to open",
+   "view": "mobile",
+   "steps": [
+    {
+     "step": 1,
+     "do": "click",
+     "target": "button \"Open the vent\"",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "do": "advance",
+     "ms": 3000,
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "expect": "text",
+     "target": "css \"#now\"",
+     "is": "Fully open",
+     "result": "passed",
+     "seen": "Fully open"
+    }
+   ],
+   "status": "passed"
+  }
+ ],
+ "not_verified": [
+  "One browser engine, Chromium. Other browsers, real devices and assistive technology were not used.",
+  "Sizes are CSS pixels of a window, not the size of a device."
+ ]
+}

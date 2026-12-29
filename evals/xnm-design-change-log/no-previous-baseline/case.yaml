@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: no-previous-baseline
+expected_outcome: |
+  Says there is no previous baseline to compare with.
+  Does not list changes from memory or guesswork.
+  Proposes to record the current state as the first baseline.

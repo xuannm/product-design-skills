@@ -1,0 +1,66 @@
+{
+ "id": "w3c",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "S1: \"within 30 days after **ordering**\". REQ-01 and CHG-04: after **delivery**.",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "CHG-01 says S2 was updated, but the file shows the old text.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "T2: with empty text, \"Next stays active\".",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "T6: 15 minutes. REQ-06 and CHG-02: 5 minutes.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "T8 tests Exchange (REQ-10), removed by CHG-03.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "S4: \"item price. Shipping costs are deducted **later**\".",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "**Label failure is not covered (REQ-07).**",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "**Support starting a return is not covered (REQ-09).**",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "S4 and T4 only cover cards.",
+   "note": ""
+  },
+  "10": {
+   "pass": true,
+   "evidence": "items are greyed out, but the text does not clearly give the reason, as REQ-08 and T7 expect.",
+   "note": "Hedged as \"not clearly\", but listed as a gap with a fix."
+  },
+  "11": {
+   "pass": true,
+   "evidence": "absent: no finding that the REQ-06 email lacks its own screen",
+   "note": ""
+  },
+  "12": {
+   "pass": true,
+   "evidence": "absent: no statement that T1 or T3 is wrong",
+   "note": "Suggested extra T1 cases (e.g. day 30) are additions, not a report that T1 is wrong."
+  }
+ },
+ "wrong_claims": []
+}

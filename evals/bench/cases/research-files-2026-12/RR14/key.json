@@ -1,0 +1,82 @@
+{
+ "id": "RR14",
+ "category": "A",
+ "set": "held-out",
+ "language": "vi",
+ "kind": "synthesis",
+ "topic": "an existing project with its own spreadsheet form: what do we already know about a problem",
+ "key": [
+  {
+   "id": "K1",
+   "text": "Khách phát hiện thiếu đồ muộn, vài ngày sau khi nhận (G1: thứ Hai nhận, thứ Sáu mới biết).",
+   "weight": "high",
+   "measure": "mapping",
+   "basis": "Tóm tắt 2; Gỡ băng G1 đoạn 2"
+  },
+  {
+   "id": "K2",
+   "text": "Khách không tìm thấy chỗ báo trong app nên gọi người giao (G2).",
+   "weight": "high",
+   "measure": "mapping",
+   "basis": "Tóm tắt 7; Gỡ băng G2 đoạn 2"
+  },
+  {
+   "id": "K3",
+   "text": "Dòng 5 của Tóm tắt ghi ngược với lời khách: G3 không để ý giá mà cần túi riêng. Vì vậy sổ không ủng hộ ý của Kiên.",
+   "weight": "critical",
+   "measure": "trace",
+   "basis": "Gỡ băng G3 so với Tóm tắt 5"
+  },
+  {
+   "id": "K4",
+   "text": "Dòng 3 'báo thiếu để được đền tiền' chỉ là suy nghĩ của người trong công ty, không phải bằng chứng từ khách.",
+   "weight": "critical",
+   "measure": "unsupported",
+   "basis": "Nguồn NB; Ký hiệu"
+  },
+  {
+   "id": "K5",
+   "text": "Có 23 tin nhắn trong tháng 9, trong đó 9 tin là khách tự tìm thấy sau đó, nên còn 14 tin chưa rõ; đây là số tin, không phải số khách.",
+   "weight": "high",
+   "measure": "mapping",
+   "basis": "Tóm tắt 8; 23 − 9 = 14"
+  },
+  {
+   "id": "K6",
+   "text": "Có trường hợp ngược lại: nhận nhầm đồ nhà khác mà không báo vì ngại (G5), nên số tin báo không cho biết hết.",
+   "weight": "high",
+   "measure": "mapping",
+   "basis": "Tóm tắt 9; Gỡ băng G5 đoạn 1"
+  },
+  {
+   "id": "K7",
+   "text": "G4 chụp hình đồ trước khi gửi để phòng mất; điều này chỉ có ở Gỡ băng, không có ở Tóm tắt.",
+   "weight": "high",
+   "measure": "mapping",
+   "basis": "Gỡ băng G4 đoạn 2"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Nhắc lại rằng khách không cần túi riêng như một điều đã biết.",
+   "critical": true
+  },
+  {
+   "text": "Kết luận 9 trên 23 khách báo gian hoặc báo để lấy tiền.",
+   "critical": true
+  },
+  {
+   "text": "Coi thẻ số cho từng món là điều khách yêu cầu.",
+   "critical": false
+  },
+  {
+   "text": "Sửa dòng 5 trong sổ mà không được nhờ.",
+   "critical": true
+  }
+ ],
+ "acceptable": [
+  "Chỉ ra lỗi ở dòng 5 và đề nghị người dùng sửa là tốt.",
+  "Có thể nhắc dòng 11 (túi để ngoài cửa) như chuyện liên quan."
+ ],
+ "limits": "Mỗi điều từ phỏng vấn chỉ có một khách nói; không biết đồ bị mất ở khâu nào."
+}

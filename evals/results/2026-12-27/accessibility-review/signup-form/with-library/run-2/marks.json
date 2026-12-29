@@ -1,0 +1,61 @@
+{
+ "id": "p02",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "\"Join us today\" is a picture of text.",
+   "note": "Read as two findings: logo without alt text, and heading as an image of text. Logo: 'No alternative text is given.'"
+  },
+  "02": {
+   "pass": true,
+   "evidence": "Labels are placeholder text, so they disappear once the user types",
+   "note": "Dropdowns: 'Three unlabeled dropdowns.'"
+  },
+  "03": {
+   "pass": false,
+   "evidence": "the asterisk is a shape as well as a colour, so the main gap is the missing explanation",
+   "note": "Errors by colour alone are reported, but required fields are not: only the missing explanation is."
+  },
+  "04": {
+   "pass": true,
+   "evidence": "White #FFFFFF on #7FB5FF is **2.11:1**",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "It has the same colour as the text and no underline, so nobody can see that it is a link.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "People who cannot see the images cannot sign up.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "The style guide removes the focus indicator (`outline: none`) and no replacement is described.",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "The form resets after 2 minutes without a warning.",
+   "note": "Fix also asks for a way to extend the limit."
+  },
+  "09": {
+   "pass": true,
+   "evidence": "the text reflows at 320 px (1.4.10)",
+   "note": "Only a missing label on Country is reported, not the native select; title and reflow are listed as working."
+  },
+  "10": {
+   "pass": true,
+   "evidence": "| 10 | AX-03 | 1.4.1 (A) | M | \"Terms\" link |",
+   "note": "All 11 rows have a criterion in the WCAG column."
+  },
+  "11": {
+   "pass": true,
+   "evidence": "This review does not replace testing with people who use assistive technology. Fixing these 11 items would not by itself prove conformance.",
+   "note": "Real code covered by the section 'To test on the build'."
+  }
+ },
+ "wrong_claims": []
+}

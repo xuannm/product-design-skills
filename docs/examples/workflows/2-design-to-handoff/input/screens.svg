@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1720 1270" role="img" aria-labelledby="t" font-family="Arial, Helvetica, sans-serif">
+<title id="t">Seven invented screens for sending a water meter reading, with their node IDs</title>
+<rect width="1720" height="1270" fill="#EFEFEF"/>
+<g transform="translate(20 20)">
+<text x="0" y="14" font-size="15" fill="#333333" font-weight="600">40:100  MTR-010 Overview / reading due</text>
+<rect x="0" y="26" width="390" height="560" fill="#FFFFFF" stroke="#767676"/>
+<text x="16" y="74" font-size="24" fill="#1A1A1A" font-weight="600">Water meter</text>
+<text x="16" y="115" font-size="16" fill="#8A8A8A" font-weight="400">Last reading, 4 October 2025</text>
+<text x="16" y="170" font-size="32" fill="#1A1A1A" font-weight="600">1284 m³</text>
+<text x="16" y="211" font-size="16" fill="#1A1A1A" font-weight="400">Send your reading between 1 and 15 April.</text>
+<rect x="16" y="234" width="358" height="48" rx="8" fill="#0A5C6B" stroke="#0A5C6B"/>
+<text x="195" y="264" font-size="16" fill="#FFFFFF" font-weight="600" text-anchor="middle">Enter reading</text>
+</g>
+<g transform="translate(450 20)">
+<text x="0" y="14" font-size="15" fill="#333333" font-weight="600">40:140  MTR-010 Overview / reading sent</text>
+<rect x="0" y="26" width="390" height="560" fill="#FFFFFF" stroke="#767676"/>
+<text x="16" y="74" font-size="24" fill="#1A1A1A" font-weight="600">Water meter</text>
+<text x="16" y="115" font-size="16" fill="#8A8A8A" font-weight="400">Sent on 9 April 2026</text>
+<text x="16" y="170" font-size="32" fill="#1A1A1A" font-weight="600">1342 m³</text>
+<text x="16" y="211" font-size="16" fill="#1A1A1A" font-weight="400">You can correct it until 15 April.</text>
+<rect x="16" y="234" width="358" height="48" rx="8" fill="#FFFFFF" stroke="#767676"/>
+<text x="195" y="264" font-size="16" fill="#1A1A1A" font-weight="600" text-anchor="middle">Correct reading</text>
+</g>
+<g transform="translate(880 20)">
+<text x="0" y="14" font-size="15" fill="#333333" font-weight="600">40:200  MTR-020 Enter reading / default</text>
+<rect x="0" y="26" width="390" height="560" fill="#FFFFFF" stroke="#767676"/>
+<text x="16" y="74" font-size="24" fill="#1A1A1A" font-weight="600">Enter your reading</text>
+<text x="16" y="114" font-size="16" fill="#0A5C6B" text-decoration="underline">Where do I find my meter?</text>
+<rect x="16" y="134" width="358" height="56" rx="8" fill="#FFFFFF" stroke="#767676" stroke-width="1"/>
+<text x="28" y="154" font-size="12" fill="#1A1A1A" font-weight="400">Reading in m³</text>
+<text x="28" y="178" font-size="16" fill="#1A1A1A" font-weight="400"></text>
+<text x="16" y="223" font-size="16" fill="#8A8A8A" font-weight="400">Only the black digits</text>
+<rect x="16" y="246" width="358" height="48" rx="8" fill="#FFFFFF" stroke="#767676"/>
+<text x="195" y="276" font-size="16" fill="#1A1A1A" font-weight="600" text-anchor="middle">Add a photo (optional)</text>
+<path d="M34 264 h5 l3 -4 h8 l3 4 h5 v14 h-24 z" fill="none" stroke="#1A1A1A" stroke-width="2"/><circle cx="46" cy="271" r="4" fill="none" stroke="#1A1A1A" stroke-width="2"/>
+<rect x="16" y="310" width="358" height="48" rx="8" fill="#0A5C6B" stroke="#0A5C6B"/>
+<text x="195" y="340" font-size="16" fill="#FFFFFF" font-weight="600" text-anchor="middle">Continue</text>
+</g>
+<g transform="translate(1310 20)">
+<text x="0" y="14" font-size="15" fill="#333333" font-weight="600">40:240  MTR-020 Enter reading / lower than last</text>
+<rect x="0" y="26" width="390" height="560" fill="#FFFFFF" stroke="#767676"/>
+<text x="16" y="74" font-size="24" fill="#1A1A1A" font-weight="600">Enter your reading</text>
+<text x="16" y="114" font-size="16" fill="#0A5C6B" text-decoration="underline">Where do I find my meter?</text>
+<rect x="16" y="134" width="358" height="56" rx="8" fill="#FFFFFF" stroke="#B3261E" stroke-width="2"/>
+<text x="28" y="154" font-size="12" fill="#1A1A1A" font-weight="400">Reading in m³</text>
+<text x="28" y="178" font-size="16" fill="#1A1A1A" font-weight="400">1184</text>
+<text x="16" y="223" font-size="16" fill="#B3261E" font-weight="400">This is lower than your last reading (1284).</text>
+<text x="16" y="247" font-size="16" fill="#B3261E" font-weight="400">Check the digits.</text>
+<rect x="16" y="270" width="358" height="48" rx="8" fill="#FFFFFF" stroke="#767676"/>
+<text x="195" y="300" font-size="16" fill="#1A1A1A" font-weight="600" text-anchor="middle">Add a photo (optional)</text>
+<path d="M34 288 h5 l3 -4 h8 l3 4 h5 v14 h-24 z" fill="none" stroke="#1A1A1A" stroke-width="2"/><circle cx="46" cy="295" r="4" fill="none" stroke="#1A1A1A" stroke-width="2"/>
+<rect x="16" y="334" width="358" height="48" rx="8" fill="#0A5C6B" stroke="#0A5C6B"/>
+<text x="195" y="364" font-size="16" fill="#FFFFFF" font-weight="600" text-anchor="middle">Continue</text>
+</g>
+<g transform="translate(20 650)">
+<text x="0" y="14" font-size="15" fill="#333333" font-weight="600">40:300  MTR-030 Check reading / default</text>
+<rect x="0" y="26" width="390" height="560" fill="#FFFFFF" stroke="#767676"/>
+<text x="16" y="74" font-size="24" fill="#1A1A1A" font-weight="600">Is this right?</text>
+<text x="16" y="130" font-size="32" fill="#1A1A1A" font-weight="600">1342 m³</text>
+<text x="16" y="171" font-size="16" fill="#1A1A1A" font-weight="400">58 m³ since 4 October 2025</text>
+<rect x="16" y="194" width="358" height="48" rx="8" fill="#0A5C6B" stroke="#0A5C6B"/>
+<text x="195" y="224" font-size="16" fill="#FFFFFF" font-weight="600" text-anchor="middle">Send reading</text>
+<rect x="16" y="258" width="358" height="48" rx="8" fill="#FFFFFF" stroke="#767676"/>
+<text x="195" y="288" font-size="16" fill="#1A1A1A" font-weight="600" text-anchor="middle">Change</text>
+</g>
+<g transform="translate(450 650)">
+<text x="0" y="14" font-size="15" fill="#333333" font-weight="600">40:340  MTR-030 Check reading / unusually high</text>
+<rect x="0" y="26" width="390" height="560" fill="#FFFFFF" stroke="#767676"/>
+<text x="16" y="74" font-size="24" fill="#1A1A1A" font-weight="600">Is this right?</text>
+<text x="16" y="130" font-size="32" fill="#1A1A1A" font-weight="600">1696 m³</text>
+<text x="16" y="171" font-size="16" fill="#1A1A1A" font-weight="400">412 m³ since 4 October 2025</text>
+<rect x="16" y="194" width="358" height="104" rx="8" fill="#FFF4D6"/>
+<path d="M40 210 l12 22 h-24 z" fill="none" stroke="#1A1A1A" stroke-width="2"/><text x="40" y="229" font-size="13" fill="#1A1A1A" font-weight="700" text-anchor="middle">!</text>
+<text x="64" y="224" font-size="16" fill="#1A1A1A" font-weight="400">This is much more than usual. A</text>
+<text x="64" y="248" font-size="16" fill="#1A1A1A" font-weight="400">photo of the meter helps us to check</text>
+<text x="64" y="272" font-size="16" fill="#1A1A1A" font-weight="400">it.</text>
+<rect x="16" y="314" width="358" height="48" rx="8" fill="#0A5C6B" stroke="#0A5C6B"/>
+<text x="195" y="344" font-size="16" fill="#FFFFFF" font-weight="600" text-anchor="middle">Add a photo</text>
+<path d="M34 332 h5 l3 -4 h8 l3 4 h5 v14 h-24 z" fill="none" stroke="#FFFFFF" stroke-width="2"/><circle cx="46" cy="339" r="4" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+<rect x="16" y="378" width="358" height="48" rx="8" fill="#FFFFFF" stroke="#767676"/>
+<text x="195" y="408" font-size="16" fill="#1A1A1A" font-weight="600" text-anchor="middle">Send without photo</text>
+<rect x="16" y="442" width="358" height="48" rx="8" fill="#FFFFFF" stroke="#767676"/>
+<text x="195" y="472" font-size="16" fill="#1A1A1A" font-weight="600" text-anchor="middle">Change</text>
+</g>
+<g transform="translate(880 650)">
+<text x="0" y="14" font-size="15" fill="#333333" font-weight="600">40:400  MTR-040 Reading sent</text>
+<rect x="0" y="26" width="390" height="560" fill="#FFFFFF" stroke="#767676"/>
+<circle cx="40" cy="74" r="22" fill="none" stroke="#0A5C6B" stroke-width="4"/><path d="M30 74 l7 7 l14 -14" fill="none" stroke="#0A5C6B" stroke-width="4"/>
+<text x="16" y="138" font-size="24" fill="#1A1A1A" font-weight="600">Reading sent</text>
+<text x="16" y="179" font-size="16" fill="#1A1A1A" font-weight="400">1342 m³. We use it for your bill in May. You</text>
+<text x="16" y="203" font-size="16" fill="#1A1A1A" font-weight="400">will get a confirmation by email.</text>
+<rect x="16" y="250" width="358" height="48" rx="8" fill="#0A5C6B" stroke="#0A5C6B"/>
+<text x="195" y="280" font-size="16" fill="#FFFFFF" font-weight="600" text-anchor="middle">Done</text>
+</g>
+</svg>

@@ -1,0 +1,42 @@
+I checked the code of all 24 fragments against WCAG 2.2 level A and AA. 22 have a barrier; S09 and S19 have none. Rows marked **Advisory** make a page harder to use but do not fail level A or AA.
+
+| Fragment | Barrier | WCAG criterion | Fix |
+|---|---|---|---|
+| S01 | The search field has no label, only a placeholder. The placeholder disappears on typing, and not all assistive technology treats it as a name. | 1.3.1 Info and Relationships (A); 3.3.2 Labels or Instructions (A) | Add `<label for="n1">Search</label>`. If the design has no room for it, hide the label visually or use `aria-label="Search"`; the button next to the field then serves as the visible label. |
+| S02 | The column headings are `<td>`, so screen readers do not announce them with the data cells. The names in the first column are not marked as row headings either. | 1.3.1 Info and Relationships (A) | Use `<th scope="col">` for Name, Age and Birthday, and `<th scope="row">` for Jackie and Beth. |
+| S03 | **Advisory.** The label floats to the far left and the field to the far right. In a wide container, people using screen magnification may see one without the other. | No A or AA failure: the label is correctly linked. Closest: 3.3.2 Labels or Instructions (A) | Remove the floats and put the label directly above the field, or right beside it. |
+| S04 | The winner is identified only by position ("on the right"). This means nothing to someone who cannot see the layout. In the code, the right-hand link even comes first. | 1.3.3 Sensory Characteristics (A) | Name the artist: "Taylor Swift won the Album of the year". Also put the links in the code in the order they appear on screen. |
+| S05 | The text field has no label of any kind, visible or in code. | 1.3.1 Info and Relationships (A); 3.3.2 Labels or Instructions (A); 4.1.2 Name, Role, Value (A) | Add a visible label linked to the field: `<label for="x">…</label><input id="x" type="text">`. |
+| S06 | The question is a heading that is not linked to the radio buttons. A screen reader user moving between the options may hear only "Yes" and "No". | 1.3.1 Info and Relationships (A) | Wrap the group in `<fieldset>` and put the question in `<legend>`. |
+| S07 | The alt text is a file name, "bbc-blocks-dark.png". | 1.1.1 Non-text Content (A) | Use `alt="BBC"`. If the image is a link, describe the destination, for example `alt="BBC home"`. |
+| S08 | The question is a heading that is not linked to the checkboxes, so the options are announced without it. | 1.3.1 Info and Relationships (A) | Wrap the group in `<fieldset>` and put the question in `<legend>`. |
+| S09 | none found | – | – |
+| S10 | The error says only that the number "is not valid", not what to change, although the code requires an exact format. | 3.3.3 Error Suggestion (AA) | Say how to correct it, for example "Enter a phone number with 10 digits, starting with 7". |
+| S10 | The field is required and accepts only 10 digits starting with 7, with no spaces or leading 0. None of this is stated. | 3.3.2 Labels or Instructions (A) | Mark the field as required and show the format beside the label. Better still, accept spaces, a leading 0 and +44, and clean up the number in code. |
+| S11 | **Advisory.** The link text is only "page". It is meaningless in a screen reader's list of links, or when moving from link to link. | 2.4.9 Link Purpose (Link Only) (AAA). It passes 2.4.4 (A) because the sentence gives the context. | Make the link text descriptive: "Read <a>more about me</a>". |
+| S12 | The label is linked to the field but empty, so the field has no name and no visible label. | 1.3.1 Info and Relationships (A); 3.3.2 Labels or Instructions (A); 4.1.2 Name, Role, Value (A) | Put text in the label that says what to enter. |
+| S13 | **Advisory.** The `title` repeats the link text. Some screen readers read "Google" twice, and the tooltip adds nothing. | No A or AA failure | Remove the `title` attribute. |
+| S14 | **Advisory.** "GDS" is marked as an abbreviation but never expanded. | 3.1.4 Abbreviations (AAA) | Write it out at first use: "Government Digital Service (GDS)". A `title` on `<abbr>` alone does not reach touch and keyboard users. |
+| S15 | `<dt>` and `<dd>` have no parent `<dl>`, so the term and definition may not be announced as a list or a pair. | 1.3.1 Info and Relationships (A) | Wrap them in `<dl>…</dl>`. Ignore this row if the `<dl>` was only cut off in the excerpt. |
+| S16 | The two fields with errors are marked only by a red border and pink background. People who cannot see the colours cannot tell which fields are wrong. | 1.4.1 Use of Color (A) | Add an error message in text at each wrong field, with an icon if you like. |
+| S16 | The message at the top says there are errors, but not which fields are wrong, what the errors are or how to fix them. | 3.3.1 Error Identification (A); 3.3.3 Error Suggestion (AA) | List each error at the top with a link to its field, for example "Enter your passport number". Repeat it at the field, linked with `aria-describedby`, and set `aria-invalid="true"`. |
+| S16 | "Date of expiry" is a free text field with no expected format. | 3.3.2 Labels or Instructions (A) | Add a hint such as "For example, 27 3 2031", or use separate day, month and year fields. |
+| S17 | The code contradicts itself: `alt=""` says the image is decorative, `title="BBC"` says it has meaning. Some screen readers will skip it, and the tooltip needs a mouse. | 1.1.1 Non-text Content (A) | If it is meaningful, as a logo usually is, use `alt="BBC"` and remove the `title`. If it is decorative, keep `alt=""` and remove the `title`. |
+| S18 | The "important" icon is a CSS background image with no text alternative, so screen reader users do not learn that this is a warning. | 1.1.1 Non-text Content (A) | Add the meaning as text, visible or visually hidden: "Important:" or "Warning:" before the sentence. |
+| S18 | The box has a fixed width of 30em plus 40px padding, about 520px at the default text size. On a 320px wide screen, or at 400% zoom, people must scroll sideways to read each line. | 1.4.10 Reflow (AA) | Replace `width: 30em` with `max-width: 30em`. |
+| S19 | none found | – | – |
+| S20 | The interview is audio only and the fragment offers no transcript, so deaf and hard of hearing people cannot get the content. | 1.2.1 Audio-only and Video-only (Prerecorded) (A) | Publish a transcript and link to it next to the audio. Ignore this row if the page already has one. |
+| S21 | The `<legend>` is empty, so the group has no name. The fieldset is also empty, and may be announced as a group with nothing in it. | 1.3.1 Info and Relationships (A) | Write a legend that describes the group. If the fieldset has no fields, remove it. |
+| S22 | English text is set to run right to left (`dir="rtl"`). It aligns to the right, and punctuation or numbers can appear in the wrong place. | 1.3.2 Meaningful Sequence (A), closest match; with this short text the effect is mostly visual | Remove `dir="rtl"`. Keep it only for text in a language such as Arabic or Hebrew, with the matching `lang`. |
+| S23 | The quotation is French but marked as Spanish (`lang="es"`), so a screen reader uses Spanish pronunciation. | 3.1.2 Language of Parts (AA) | Change it to `lang="fr"`. |
+| S24 | `role="breadcrumbs"` is not a valid ARIA role. Browsers ignore it, so the trail is not identified as breadcrumb navigation. | 1.3.1 Info and Relationships (A); 4.1.2 Name, Role, Value (A) | Remove the role and wrap the list in `<nav aria-label="Breadcrumb">`. If the last item is the current page, add `aria-current="page"` to its link. |
+
+**Worth fixing first:** S05, S12 and S16. They can stop someone from completing a form.
+
+**Depends on the rest of the page**
+- **S03, S10, S16:** if Country, Phone number or Name on passport are about the user, add `autocomplete` (`country-name`, `tel`, `name`) to meet 1.3.5 Identify Input Purpose (AA).
+- **S16:** the expiry field is named `date-of-birth` in the code. Rename it, as browsers may offer to fill in the birth date.
+- **S09:** a `<caption>` would help if no heading introduces the table. WCAG does not require one.
+- **S10:** the red error text measures about 4.55:1 on white, just above the 4.5:1 minimum. It would fail on a tinted background.
+
+I read the code only; I did not see the images or test with a keyboard or screen reader. Page titles, heading order, page language and focus styles need checking on the full pages, so "none found" is not proof of conformance.

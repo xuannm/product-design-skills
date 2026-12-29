@@ -1,0 +1,1105 @@
+{
+ "name": "Check of a build against its design",
+ "schema": "1",
+ "says": {
+  "baseline": "Entry",
+  "matrix": "State or case",
+  "defects": "Actual",
+  "exceptions": "What differs",
+  "weights": "Area",
+  "builds": "Build",
+  "acceptance": "Question",
+  "displays": "Display",
+  "across": "Scenario",
+  "physical": "Question"
+ },
+ "scope": {},
+ "key": {},
+ "profile": [
+  "baseline",
+  "Entry"
+ ],
+ "support": {},
+ "always": [
+  "baseline",
+  "weights"
+ ],
+ "links": [
+  [
+   "Defects",
+   "defects"
+  ],
+  [
+   "Root",
+   "defects"
+  ]
+ ],
+ "one_answer": [],
+ "rules": [
+  {
+   "kind": "matrix",
+   "if": [
+    "Result",
+    "Passed"
+   ],
+   "empty": [
+    "Evidence"
+   ],
+   "say": "passed without evidence",
+   "text": "nobody can look at it again"
+  },
+  {
+   "kind": "defects",
+   "if": [
+    "Status",
+    "Closed"
+   ],
+   "empty": [
+    "Retest evidence"
+   ],
+   "say": "closed without a retest",
+   "text": "the word of a developer is no evidence"
+  },
+  {
+   "kind": "defects",
+   "if": [
+    "Status",
+    "Verified"
+   ],
+   "empty": [
+    "Retest evidence"
+   ],
+   "say": "verified without evidence",
+   "text": ""
+  },
+  {
+   "kind": "defects",
+   "if": [
+    "Status",
+    "Accepted exception"
+   ],
+   "empty": [
+    "Notes"
+   ],
+   "say": "which exception",
+   "text": "name its ID from 05"
+  }
+ ],
+ "titles": {
+  "baseline": "What is compared with what",
+  "matrix": "Cases",
+  "defects": "Defects",
+  "exceptions": "Agreed deviations"
+ },
+ "colours": {
+  "Severity": [
+   [
+    "S0",
+    0
+   ],
+   [
+    "S1",
+    0
+   ],
+   [
+    "S2",
+    1
+   ]
+  ],
+  "Result": [
+   [
+    "Passed",
+    2
+   ],
+   [
+    "Failed",
+    0
+   ],
+   [
+    "Not tested",
+    1
+   ],
+   [
+    "Blocked",
+    1
+   ]
+  ],
+  "Status": [
+   [
+    "Reopened",
+    0
+   ],
+   [
+    "Verified",
+    2
+   ],
+   [
+    "Closed",
+    2
+   ],
+   [
+    "Deferred",
+    1
+   ]
+  ],
+  "Kind": [
+   [
+    "Suspected",
+    1
+   ]
+  ]
+ },
+ "guide": [
+  [
+   "What it is for"
+  ],
+  [
+   "Check a build against the approved design, keep the defects over several builds, and see whether enough was looked at to recommend acceptance. The decision is made by people."
+  ],
+  [
+   ""
+  ],
+  [
+   "Quick start"
+  ],
+  [
+   "1. 02-Baseline: which design, which build. Without that nothing can be compared."
+  ],
+  [
+   "2. 03-Test-Matrix: one row for each screen and state that matters. Begin with Not tested."
+  ],
+  [
+   "3. Give it to your assistant with pictures of the build: \"Check these against the design and fill in the workbook.\""
+  ],
+  [
+   ""
+  ],
+  [
+   "How to count"
+  ],
+  [
+   "A defect in a shared part is one row; its other places name it under Root and are not counted again."
+  ],
+  [
+   "Not tested, blocked and not applicable are never passed. Severity says how bad, Priority says when."
+  ],
+  [
+   "Verified and Closed need a retest with evidence in the build that fixed it."
+  ],
+  [
+   ""
+  ],
+  [
+   "The first sheet"
+  ],
+  [
+   "01-Summary counts by formulas. Do not type over it."
+  ],
+  [
+   ""
+  ],
+  [
+   "What does not belong here"
+  ],
+  [
+   "Passwords, personal data, pictures with real customers. Keep the file in your project."
+  ],
+  [
+   ""
+  ]
+ ],
+ "more_names": {
+  "Defect ID": "Bug ID|Issue|Key|Mã lỗi",
+  "Severity": "Level|Mức độ",
+  "Status": "State|Trạng thái",
+  "Actual": "Actual result|Observed|Thực tế",
+  "Expected": "Expected result|Mong đợi",
+  "Screen": "Page|View|Màn hình",
+  "Result": "Outcome|Kết quả",
+  "Build": "Version|Release|Bản dựng",
+  "Notes": "Note|Ghi chú|Comment",
+  "Case ID": "Test case|TC|Mã ca"
+ },
+ "sheets": [
+  {
+   "sheet": "02-Baseline",
+   "kind": "baseline",
+   "columns": [
+    {
+     "name": "Entry",
+     "needed": true,
+     "about": "Design version, build, windows, rules"
+    },
+    {
+     "name": "Value",
+     "needed": true,
+     "about": ""
+    },
+    {
+     "name": "Source",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Approved by",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Date",
+     "needed": false,
+     "about": ""
+    }
+   ],
+   "example": [
+    [
+     "Design",
+     "Basket v12, frames in file Shop",
+     "",
+     "Invented Lead",
+     "2026-02-20"
+    ],
+    [
+     "Build",
+     "3.4.1",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Tolerance",
+     "1 point, same colour value",
+     "",
+     "Invented Lead",
+     ""
+    ],
+    [
+     "Share that has to be tested",
+     "80",
+     "per cent of what applies",
+     "",
+     ""
+    ],
+    [
+     "Open S1 allowed",
+     "0",
+     "",
+     "",
+     ""
+    ]
+   ]
+  },
+  {
+   "sheet": "03-Test-Matrix",
+   "kind": "matrix",
+   "columns": [
+    {
+     "name": "Case ID",
+     "needed": true,
+     "about": "T-01"
+    },
+    {
+     "name": "Screen",
+     "needed": true,
+     "about": ""
+    },
+    {
+     "name": "State or case",
+     "needed": true,
+     "about": "Default, empty, error 503, longest text ..."
+    },
+    {
+     "name": "Window",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Theme",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Language",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Role",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Area",
+     "needed": true,
+     "about": "",
+     "words": [
+      "Visual fidelity",
+      "Layout and windows",
+      "Design system",
+      "Interaction",
+      "States",
+      "Accessibility",
+      "Content and languages",
+      "Regression"
+     ]
+    },
+    {
+     "name": "Result",
+     "needed": true,
+     "about": "Not tested is not passed",
+     "words": [
+      "Passed",
+      "Failed",
+      "Not tested",
+      "Blocked",
+      "Not applicable"
+     ]
+    },
+    {
+     "name": "Build",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Evidence",
+     "needed": false,
+     "about": "Needed for Passed and Failed"
+    },
+    {
+     "name": "Defects",
+     "needed": false,
+     "about": "IDs, with ;"
+    },
+    {
+     "name": "Notes",
+     "needed": false,
+     "about": ""
+    }
+   ],
+   "example": [
+    [
+     "T-01",
+     "Basket",
+     "Default",
+     "1200x800",
+     "Light",
+     "en",
+     "",
+     "Visual fidelity",
+     "Passed",
+     "3.4.1",
+     "t01.png",
+     "",
+     ""
+    ],
+    [
+     "T-02",
+     "Basket",
+     "Default",
+     "390x844",
+     "Light",
+     "en",
+     "",
+     "Layout and windows",
+     "Failed",
+     "3.4.0",
+     "d002.png",
+     "D-002",
+     ""
+    ],
+    [
+     "T-03",
+     "Basket",
+     "Sold out",
+     "1200x800",
+     "Light",
+     "en",
+     "",
+     "States",
+     "Blocked",
+     "3.4.0",
+     "",
+     "D-004",
+     "No design"
+    ],
+    [
+     "T-04",
+     "Basket",
+     "Service does not answer",
+     "1200x800",
+     "Light",
+     "en",
+     "",
+     "States",
+     "Not tested",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "T-05",
+     "Basket",
+     "Longest texts",
+     "390x844",
+     "Light",
+     "de",
+     "",
+     "Content and languages",
+     "Passed",
+     "3.4.1",
+     "t05.png",
+     "",
+     ""
+    ],
+    [
+     "T-06",
+     "Basket",
+     "Keyboard only",
+     "1200x800",
+     "Light",
+     "en",
+     "",
+     "Accessibility",
+     "Passed",
+     "3.4.1",
+     "log",
+     "",
+     ""
+    ],
+    [
+     "T-07",
+     "Orders",
+     "Default",
+     "1200x800",
+     "Light",
+     "en",
+     "",
+     "Design system",
+     "Failed",
+     "3.4.0",
+     "",
+     "D-003",
+     ""
+    ],
+    [
+     "T-08",
+     "Basket",
+     "Offline",
+     "390x844",
+     "",
+     "",
+     "",
+     "States",
+     "Not applicable",
+     "",
+     "",
+     "",
+     "No offline use"
+    ]
+   ]
+  },
+  {
+   "sheet": "04-Defects",
+   "kind": "defects",
+   "columns": [
+    {
+     "name": "Defect ID",
+     "needed": true,
+     "about": "D-001, never used again for something else"
+    },
+    {
+     "name": "Feature",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Screen",
+     "needed": true,
+     "about": ""
+    },
+    {
+     "name": "Component",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Requirement ID",
+     "needed": false,
+     "about": "As the project has it; empty if there is none"
+    },
+    {
+     "name": "Design reference",
+     "needed": false,
+     "about": "Frame, version"
+    },
+    {
+     "name": "Node",
+     "needed": false,
+     "about": "Only if read from the file"
+    },
+    {
+     "name": "Build",
+     "needed": true,
+     "about": ""
+    },
+    {
+     "name": "Platform and device",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Window",
+     "needed": false,
+     "about": "390x844"
+    },
+    {
+     "name": "Theme",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Language",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Kind",
+     "needed": true,
+     "about": "",
+     "words": [
+      "Defect",
+      "Suspected",
+      "Design question",
+      "Improvement"
+     ]
+    },
+    {
+     "name": "Area",
+     "needed": true,
+     "about": "",
+     "words": [
+      "Visual fidelity",
+      "Layout and windows",
+      "Design system",
+      "Interaction",
+      "States",
+      "Accessibility",
+      "Content and languages",
+      "Regression"
+     ]
+    },
+    {
+     "name": "Severity",
+     "needed": true,
+     "about": "S0 blocks or endangers, S1 main task, S2 noticeable, S3 small, S4 improvement",
+     "words": [
+      "S0",
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "name": "Priority",
+     "needed": false,
+     "about": "When to do it, decided by the team",
+     "words": [
+      "Now",
+      "This release",
+      "Later"
+     ]
+    },
+    {
+     "name": "Expected",
+     "needed": true,
+     "about": ""
+    },
+    {
+     "name": "Actual",
+     "needed": true,
+     "about": ""
+    },
+    {
+     "name": "Steps",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Evidence",
+     "needed": false,
+     "about": "Picture, region"
+    },
+    {
+     "name": "Correction",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Root",
+     "needed": false,
+     "about": "ID of the defect that is the cause, if this is one of its places"
+    },
+    {
+     "name": "Probable owner",
+     "needed": false,
+     "about": "A guess unless somebody confirmed it",
+     "words": [
+      "Design",
+      "Front end",
+      "Native app",
+      "Back end and data",
+      "Design system",
+      "Content",
+      "Translation",
+      "Platform",
+      "Unknown"
+     ]
+    },
+    {
+     "name": "Confidence",
+     "needed": false,
+     "about": "",
+     "words": [
+      "Confirmed",
+      "Likely",
+      "Unclear"
+     ]
+    },
+    {
+     "name": "Status",
+     "needed": true,
+     "about": "",
+     "words": [
+      "New",
+      "Confirmed",
+      "Assigned",
+      "In progress",
+      "Ready for retest",
+      "Verified",
+      "Reopened",
+      "Deferred",
+      "Accepted exception",
+      "Closed"
+     ]
+    },
+    {
+     "name": "Assignee",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Reported",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Fixed in build",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Retest result",
+     "needed": false,
+     "about": "",
+     "words": [
+      "Passed",
+      "Failed",
+      "Not done"
+     ]
+    },
+    {
+     "name": "Retest evidence",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Closed",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Notes",
+     "needed": false,
+     "about": ""
+    }
+   ],
+   "example": [
+    [
+     "D-001",
+     "Checkout",
+     "Basket",
+     "Button",
+     "",
+     "Basket v12",
+     "",
+     "3.4.0",
+     "Web, Chromium",
+     "1200x800",
+     "Light",
+     "en",
+     "Defect",
+     "Design system",
+     "S2",
+     "This release",
+     "act-primary, #1f5a3a",
+     "#1f5a8a",
+     "",
+     "d001-build.png, 756 346 320 44",
+     "Use the token instead of a value",
+     "",
+     "Front end",
+     "Confirmed",
+     "Verified",
+     "",
+     "2026-03-02",
+     "3.4.1",
+     "Passed",
+     "d001-341.png",
+     "",
+     ""
+    ],
+    [
+     "D-002",
+     "Checkout",
+     "Basket",
+     "Button",
+     "",
+     "",
+     "",
+     "3.4.0",
+     "",
+     "390x844",
+     "",
+     "",
+     "Defect",
+     "Layout and windows",
+     "S1",
+     "Now",
+     "Total and button in the first view",
+     "Button below the fold, under the return policy",
+     "Open with three things in the basket",
+     "d002.png",
+     "",
+     "",
+     "Unknown",
+     "Likely",
+     "Ready for retest",
+     "",
+     "2026-03-02",
+     "3.4.1",
+     "Not done",
+     "",
+     "",
+     ""
+    ],
+    [
+     "D-003",
+     "Account",
+     "Orders",
+     "Button",
+     "",
+     "",
+     "",
+     "3.4.0",
+     "",
+     "",
+     "",
+     "",
+     "Defect",
+     "Design system",
+     "S2",
+     "",
+     "as D-001",
+     "as D-001",
+     "",
+     "",
+     "",
+     "D-001",
+     "",
+     "",
+     "Confirmed",
+     "",
+     "2026-03-02",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    [
+     "D-004",
+     "",
+     "Basket",
+     "",
+     "",
+     "",
+     "",
+     "3.4.0",
+     "",
+     "",
+     "",
+     "",
+     "Design question",
+     "States",
+     "S2",
+     "",
+     "not in the design",
+     "Nothing shown when a thing is sold out",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "New",
+     "",
+     "2026-03-02",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ]
+   ]
+  },
+  {
+   "sheet": "05-Exceptions",
+   "kind": "exceptions",
+   "columns": [
+    {
+     "name": "Exception ID",
+     "needed": true,
+     "about": "EX-01"
+    },
+    {
+     "name": "What differs",
+     "needed": true,
+     "about": ""
+    },
+    {
+     "name": "Where",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Reason",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Approved by",
+     "needed": true,
+     "about": "A name. Without one it is no exception"
+    },
+    {
+     "name": "Until",
+     "needed": false,
+     "about": "Release or date"
+    },
+    {
+     "name": "Notes",
+     "needed": false,
+     "about": ""
+    }
+   ],
+   "example": [
+    [
+     "EX-01",
+     "Date field of the platform instead of ours",
+     "Phone",
+     "Better with the system's keyboard",
+     "Invented Lead",
+     "4.0",
+     ""
+    ]
+   ]
+  },
+  {
+   "sheet": "06-Weights",
+   "kind": "weights",
+   "columns": [
+    {
+     "name": "Area",
+     "needed": true,
+     "about": "",
+     "words": [
+      "Visual fidelity",
+      "Layout and windows",
+      "Design system",
+      "Interaction",
+      "States",
+      "Accessibility",
+      "Content and languages",
+      "Regression"
+     ]
+    },
+    {
+     "name": "Weight",
+     "needed": true,
+     "about": "Together 100"
+    },
+    {
+     "name": "Gate",
+     "needed": false,
+     "about": "What has to hold whatever the points say"
+    }
+   ],
+   "example": [
+    [
+     "Visual fidelity",
+     "20",
+     ""
+    ],
+    [
+     "Layout and windows",
+     "15",
+     ""
+    ],
+    [
+     "Design system",
+     "10",
+     ""
+    ],
+    [
+     "Interaction",
+     "15",
+     ""
+    ],
+    [
+     "States",
+     "15",
+     ""
+    ],
+    [
+     "Accessibility",
+     "10",
+     ""
+    ],
+    [
+     "Content and languages",
+     "10",
+     ""
+    ],
+    [
+     "Regression",
+     "5",
+     ""
+    ]
+   ]
+  },
+  {
+   "sheet": "07-Builds",
+   "kind": "builds",
+   "columns": [
+    {
+     "name": "Build",
+     "needed": true,
+     "about": ""
+    },
+    {
+     "name": "Date",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Looked at",
+     "needed": false,
+     "about": "How much"
+    },
+    {
+     "name": "Resolved",
+     "needed": false,
+     "about": "IDs"
+    },
+    {
+     "name": "New",
+     "needed": false,
+     "about": "IDs"
+    },
+    {
+     "name": "Reopened",
+     "needed": false,
+     "about": "IDs"
+    },
+    {
+     "name": "Notes",
+     "needed": false,
+     "about": ""
+    }
+   ],
+   "example": [
+    [
+     "3.4.0",
+     "2026-03-02",
+     "Basket, Orders",
+     "",
+     "D-001; D-002; D-003; D-004",
+     "",
+     ""
+    ],
+    [
+     "3.4.1",
+     "2026-03-09",
+     "Basket",
+     "D-001",
+     "",
+     "",
+     ""
+    ]
+   ]
+  },
+  {
+   "sheet": "08-Acceptance",
+   "kind": "acceptance",
+   "columns": [
+    {
+     "name": "Question",
+     "needed": true,
+     "about": ""
+    },
+    {
+     "name": "Answer",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Who decides",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Date",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Notes",
+     "needed": false,
+     "about": ""
+    }
+   ],
+   "example": [
+    [
+     "Recommendation of the check",
+     "Not ready: D-002 is open",
+     "",
+     "2026-03-09",
+     "Written from qa_book.py"
+    ],
+    [
+     "Decision",
+     "",
+     "Product owner",
+     "",
+     ""
+    ]
+   ]
+  }
+ ],
+ "class": [
+  "defects",
+  "Kind"
+ ]
+}

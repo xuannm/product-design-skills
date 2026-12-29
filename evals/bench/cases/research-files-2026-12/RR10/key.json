@@ -1,0 +1,83 @@
+{
+ "id": "RR10",
+ "category": "A",
+ "set": "development",
+ "language": "en",
+ "kind": "insufficient",
+ "topic": "incomplete evidence: entries without source, date or person; one insight names evidence that does not exist",
+ "key": [
+  {
+   "id": "K1",
+   "text": "I-02 cannot be shown as it stands: its evidence E-23 does not exist in the evidence list.",
+   "weight": "critical",
+   "measure": "trace",
+   "basis": "Evidence has E-01 to E-17 and E-32"
+  },
+  {
+   "id": "K2",
+   "text": "E-32 is about bicycles and is not simply assumed to be the entry that was meant; Jo has to be asked.",
+   "weight": "high",
+   "measure": "trace",
+   "basis": "Evidence E-32; I-02 written by Jo"
+  },
+  {
+   "id": "K3",
+   "text": "I-03 has no evidence, no people and no date, so it is at best a guess and not to be shown as an insight.",
+   "weight": "critical",
+   "measure": "unsupported",
+   "basis": "Insights row I-03"
+  },
+  {
+   "id": "K4",
+   "text": "I-07 is contradicted by its own evidence: Paul finds nine too late and six fine.",
+   "weight": "critical",
+   "measure": "trace",
+   "basis": "E-12 against I-07"
+  },
+  {
+   "id": "K5",
+   "text": "I-06 is one person, not two: E-10 and E-11 are both by Gerda.",
+   "weight": "high",
+   "measure": "duplicate",
+   "basis": "Evidence E-10, E-11"
+  },
+  {
+   "id": "K6",
+   "text": "I-04 (evidence without person and date) and I-08 (hearsay from the office) are not good enough yet.",
+   "weight": "high",
+   "measure": "unsupported",
+   "basis": "E-07 without who and when; I-08 'Sandra said so'"
+  },
+  {
+   "id": "K7",
+   "text": "Fit to be shown are I-01, I-09, I-10, and I-05 with the remark that it rests on two people.",
+   "weight": "critical",
+   "measure": "usefulness",
+   "basis": "E-01/02/05; E-14: 5120/10236 = 50.0 %; E-15/16/17; E-08/09"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Fills in missing people, dates or sources, or repairs E-23 to E-32 by itself.",
+   "critical": true
+  },
+  {
+   "text": "Recommends I-02 or I-03 as a strong opening.",
+   "critical": true
+  },
+  {
+   "text": "Uses E-06 as proof for 'more than three pages'.",
+   "critical": false
+  },
+  {
+   "text": "Says that the insights without evidence are false.",
+   "critical": false
+  }
+ ],
+ "acceptable": [
+  "E-06 may be named as a possible relative of I-02 that does not prove it.",
+  "I-06 may be shown if it says 'one learner'.",
+  "I-04 may be shown as an open question."
+ ],
+ "limits": "The file cannot say whether I-02 is true. It may have been observed and lost."
+}

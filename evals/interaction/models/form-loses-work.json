@@ -1,0 +1,33 @@
+{
+ "title": "Form",
+ "done_when": "received",
+ "interactions": [
+  {
+   "id": "P-1",
+   "trigger": "presses Send",
+   "outcomes": {
+    "done": {
+     "shows": "Done",
+     "tells": "completed",
+     "known": "completed",
+     "completes": true
+    },
+    "failed": {
+     "shows": "Error"
+    }
+   },
+   "where": "request",
+   "input": true,
+   "wait": {
+    "takes": "1 s, measured",
+    "shows": "Sending"
+   },
+   "requires": [
+    "R1"
+   ],
+   "accept": [
+    "Given ..., when ..., then ..."
+   ]
+  }
+ ]
+}

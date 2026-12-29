@@ -1,0 +1,51 @@
+{
+ "id": "q07",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "- Even questions: 5 − answer\n- Add the ten results and multiply by 2.5",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "| SUS (mean) | 59 | 65 | **64.3** | **59.5** |",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Scored correctly, B is lower than A, though the gap could be chance.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "The same 14 people used both designs, so this needs a *paired* test, not a two-sample test",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "P09 spent 612 s on B and did not complete the task.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "The other 13 people were all faster with B, by about 9 seconds on average.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "B is 4.8 points lower (95% CI −9.9 to +0.3, p = 0.06).",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "| Completed | 13/14 | 13/14 | 13/14 | 13/14 |",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "We see B as promising on speed, but not yet as the better design overall.",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

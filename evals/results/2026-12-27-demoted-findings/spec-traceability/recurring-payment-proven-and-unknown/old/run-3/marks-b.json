@@ -1,0 +1,46 @@
+{
+ "id": "zbb",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "The check screen does not show the first payment date (REQ-RP-02).",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "Pause and continue are missing from the design (REQ-RP-03).",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "The RP-050 export failed, so I cannot say whether the design is right or wrong.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "Does the push text contain recipient and amount, and is it ready?",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "The requirement and RP-010 both say 1,000.00, but T4 accepts 5,000.00.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "\"Balance too low\" has no test and no readable screen (REQ-RP-05).",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "Interface document v3, no screen needed",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "absent: looked for any claim that RP-050 or push text is wrong or lacks something; only says not supplied/unreadable",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

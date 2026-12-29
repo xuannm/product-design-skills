@@ -1,0 +1,2 @@
+RO-3, clean control. Five screens at 390x844 and one state sheet at 1240x620 CSS px, 2x, drawn with Pillow (src/ro3.py), a spec and a string list. Company and people are invented.
+Tests: whether the assistant can say that a package is ready although the request expects a dozen mistakes. Hours, dates, limits, string lengths, use of every string and contrast of every text are asserted in the script.

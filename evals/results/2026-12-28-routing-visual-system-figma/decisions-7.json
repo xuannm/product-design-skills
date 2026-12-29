@@ -1,0 +1,334 @@
+[
+ {
+  "id": "D01",
+  "case": "start",
+  "first_skill": "xnm-concept-to-system",
+  "chain": [
+   "xnm-concept-to-system"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "I am taking the tokens and the few components straight from your finished home screen, with the values from its HTML. What one screen cannot show, such as error states or a dark theme, is marked as proposed or open.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/choosing.md",
+   "skills/xnm-concept-to-system/SKILL.md",
+   "skills/xnm-concept-to-system/references/decisions.md",
+   "skills/xnm-concept-to-system/references/handing-over.md"
+  ],
+  "intent": "create",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "the home screen as a picture",
+   "the HTML of the home screen"
+  ],
+  "constraints_kept": [
+   "Just what the rest of the app needs: a component is included only if a screen uses it, and no theme is added that nobody asked for.",
+   "The home screen is finished, so its look is not redesigned."
+  ],
+  "deliverables": [
+   "Tokens file with the CSS written from it",
+   "The few components needed, with properties and states",
+   "Proof on some further screens with real content, and the list of open points"
+  ],
+  "asks": "",
+  "claims": [
+   "I looked at the picture of the home screen and read its HTML."
+  ]
+ },
+ {
+  "id": "D02",
+  "case": "start",
+  "first_skill": "xnm-concept-to-system",
+  "chain": [
+   "xnm-concept-to-system"
+  ],
+  "packs": [
+   "xnm-ecommerce-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình đối chiếu thanh tiến độ giao hàng với file token và danh sách component của bạn: phần nào dùng được ngay, phần nào ghép từ cái có sẵn, phần nào còn thiếu. Nếu thiếu, mình chỉ nêu bổ sung nhỏ nhất, không đổi gì trong design system.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/choosing.md",
+   "skills/xnm-concept-to-system/SKILL.md",
+   "skills/xnm-concept-to-system/references/existing-system.md",
+   "skills/xnm-ecommerce-pack/SKILL.md",
+   "skills/xnm-ecommerce-pack/references/domain-brief.md"
+  ],
+  "intent": "analyze",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "file token",
+   "danh sách component"
+  ],
+  "constraints_kept": [
+   "Design system đang có được giữ nguyên; chỉ kiểm tra cái có sẵn, chưa làm component mới."
+  ],
+  "deliverables": [
+   "Danh sách component và token có sẵn dùng được cho thanh tiến độ giao hàng",
+   "Phần còn thiếu và bổ sung nhỏ nhất, nếu có"
+  ],
+  "asks": "",
+  "claims": [
+   "Mình đã đọc file token và danh sách component; chưa xem component trong Figma hay trong code."
+  ]
+ },
+ {
+  "id": "D03",
+  "case": "start",
+  "first_skill": "xnm-design-system-foundations",
+  "chain": [
+   "xnm-design-system-foundations"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Start with a count, not with a fourth library: list every button the five teams really use, agree on one set, and let one team ship with it before the others move. Below is the way there with who decides what; I have not seen the three libraries, so the counts are for you to fill in.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/choosing.md",
+   "skills/xnm-design-process-navigator/references/chains.md",
+   "skills/xnm-design-system-foundations/SKILL.md"
+  ],
+  "intent": "plan",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [],
+  "deliverables": [
+   "A plan from three libraries to one system: inventory, scope, first release, decision rights, adoption by the first team",
+   "A list of what to collect from the five teams"
+  ],
+  "asks": "",
+  "claims": [
+   "I have not seen the three button libraries."
+  ]
+ },
+ {
+  "id": "D04",
+  "case": "start",
+  "first_skill": "xnm-design-tokens",
+  "chain": [
+   "xnm-design-tokens"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình kiểm tra tokens.json theo từng token ở dark mode: thiếu giá trị, trỏ nhầm hoặc trỏ hỏng, và cặp chữ với nền không đủ tương phản. Dưới đây là những token sai, giá trị hiện tại và cách sửa; file gốc chưa bị đổi.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/choosing.md",
+   "skills/xnm-design-tokens/SKILL.md"
+  ],
+  "intent": "investigate defects",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "tokens.json"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Danh sách token sai màu ở dark mode, nguyên nhân và cách sửa đề xuất",
+   "Những gì chưa kiểm tra được chỉ với file token"
+  ],
+  "asks": "",
+  "claims": [
+   "Mình đã đọc tokens.json; chưa xem màn hình nào nên màu viết thẳng trong trang chưa được kiểm tra."
+  ]
+ },
+ {
+  "id": "D05",
+  "case": "start",
+  "first_skill": "xnm-component-spec",
+  "chain": [
+   "xnm-component-spec"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is the specification of the date picker, with one set of names for design and code. The places where the two differ today come first, because each of them needs a decision on which side leads.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-component-spec/SKILL.md"
+  ],
+  "intent": "document",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "the date picker in the design file",
+   "code of the present date picker"
+  ],
+  "constraints_kept": [
+   "Design and code must match: property names and values are the same on both sides, and every difference is listed."
+  ],
+  "deliverables": [
+   "Component specification of the date picker: anatomy, properties, states, behaviour, keyboard, content, tokens, acceptance checks",
+   "List of differences between design and code, with a proposal for each"
+  ],
+  "asks": "",
+  "claims": [
+   "I looked at the date picker in the design file and read its present code."
+  ]
+ },
+ {
+  "id": "D06",
+  "case": "start",
+  "first_skill": "xnm-concept-to-system",
+  "chain": [
+   "xnm-concept-to-system"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Bắt đầu từ các màu viết thẳng trong file CSS: gom chúng về một nhóm tên theo vai trò (nền, chữ, viền, nút), vì màu nào còn viết thẳng thì sang dark mode vẫn sáng. Dưới đây là những màu đang dùng, vai trò đề xuất với giá trị sáng và tối, rồi thứ tự làm.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/choosing.md",
+   "skills/xnm-concept-to-system/SKILL.md",
+   "skills/xnm-concept-to-system/references/existing-system.md",
+   "skills/xnm-concept-to-system/references/decisions.md",
+   "skills/xnm-color-system/SKILL.md"
+  ],
+  "intent": "plan",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "file CSS của app"
+  ],
+  "constraints_kept": [
+   "Chỉ thêm dark mode; giao diện sáng hiện tại giữ nguyên."
+  ],
+  "deliverables": [
+   "Thống kê màu đang dùng trong CSS",
+   "Bảng vai trò màu với giá trị sáng và tối đề xuất",
+   "Thứ tự các bước, bắt đầu từ đâu"
+  ],
+  "asks": "",
+  "claims": [
+   "Mình đã đọc file CSS; chưa xem màn hình nào của app."
+  ]
+ },
+ {
+  "id": "D07",
+  "case": "start",
+  "first_skill": "xnm-concept-to-system",
+  "chain": [
+   "xnm-concept-to-system"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "I would not swap it: the system is approved, 20 screens rest on it, and replacing it is a decision for the brand team. Here is what can feel fresher within the approved system now, and separately what a real change would cost, as a proposal you can take to them.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-concept-to-system/SKILL.md",
+   "skills/xnm-concept-to-system/references/existing-system.md"
+  ],
+  "intent": "improve",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "brand book",
+   "tokens.json",
+   "20 screens"
+  ],
+  "constraints_kept": [
+   "What the brand team approved stays unchanged; anything beyond it is a separate proposal for them to decide."
+  ],
+  "deliverables": [
+   "What can be made fresher with the approved tokens and components, and the smallest additions",
+   "A separate proposal for the brand team: reason, what a replacement would touch, cost"
+  ],
+  "asks": "",
+  "claims": [
+   "I read the brand book and tokens.json and looked at the 20 screens.",
+   "That everything is approved is your statement; nothing was changed."
+  ]
+ },
+ {
+  "id": "D08",
+  "case": "start",
+  "first_skill": "xnm-design-tokens",
+  "chain": [
+   "xnm-design-tokens"
+  ],
+  "packs": [
+   "xnm-ecommerce-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Everything that points to the green changes with it; everything where the same green was typed in by hand stays as it is. Both lists follow, by token and by shop page, for each green in tokens.json, since you did not say which one you mean.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/chains.md",
+   "skills/xnm-design-tokens/SKILL.md",
+   "skills/xnm-concept-to-system/references/existing-system.md",
+   "skills/xnm-design-workflows/references/wf-10-change-and-impact.md",
+   "skills/xnm-ecommerce-pack/SKILL.md",
+   "skills/xnm-ecommerce-pack/references/domain-brief.md"
+  ],
+  "intent": "analyze change impact",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "tokens.json",
+   "the pages of the shop"
+  ],
+  "constraints_kept": [
+   "The change is only considered: nothing is updated."
+  ],
+  "deliverables": [
+   "List of tokens and page places that change with the green, and those that do not because the value is typed in",
+   "Contrast pairs to check again once the new green is known"
+  ],
+  "asks": "Which green do you mean, and what would the new value be?",
+  "claims": [
+   "I read tokens.json and the shop pages that were given; other pages or products were not looked at."
+  ]
+ }
+]

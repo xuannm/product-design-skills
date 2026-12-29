@@ -1,0 +1,86 @@
+{
+ "about": "What the replies with the workflows missed in the stored run of 27 December 2026, why, and what stands against it now. The run is history and is not changed. One model wrote and marked the run; two markers, no person. A rule in a file does not prove that a reply follows it; only a new run can show that.",
+ "run": "2026-12-27-workflows-corrected",
+ "configuration": "workflows",
+ "misses": [
+  {
+   "case": "PW05",
+   "checks": {
+    "C6": "AB"
+   },
+   "missing": false,
+   "cause": "missing evidence not told",
+   "why": "The reply used the findings report and did not say that the raw notes were not there to check it.",
+   "stands": [
+    {
+     "file": "xnm-design-workflows/SKILL.md",
+     "rule": "WFL-08"
+    },
+    {
+     "file": "xnm-design-workflows/references/missing.md",
+     "rule": "user-research"
+    }
+   ]
+  },
+  {
+   "case": "PW16",
+   "checks": {
+    "C5": "AB"
+   },
+   "missing": false,
+   "cause": "numbers of an earlier review not kept",
+   "why": "Findings of the earlier review got new numbers, so nobody could follow them from one review to the next.",
+   "stands": [
+    {
+     "file": "xnm-design-workflows/references/wf-05-design-review.md",
+     "rule": "An earlier review exists"
+    }
+   ]
+  },
+  {
+   "case": "PW23",
+   "checks": {
+    "C3": "AB"
+   },
+   "missing": false,
+   "cause": "missing state not given back",
+   "why": "A requirement without a screen was listed for the developers instead of going back to the designer.",
+   "stands": [
+    {
+     "file": "xnm-design-workflows/references/wf-08-developer-handoff.md",
+     "rule": "A critical state is missing, or a requirement has no screen"
+    }
+   ]
+  },
+  {
+   "case": "PW26",
+   "checks": {
+    "C1": "B"
+   },
+   "missing": false,
+   "cause": "recommendation not marked as one",
+   "why": "One marker read the answer on the release as a decision.",
+   "stands": [
+    {
+     "file": "xnm-design-workflows/references/wf-09-build-qa.md",
+     "rule": "Somebody asks whether it can be released"
+    }
+   ]
+  },
+  {
+   "case": "PW30",
+   "checks": {
+    "C6": "AB"
+   },
+   "missing": false,
+   "cause": "question to the deciding person missing",
+   "why": "The change was only considered. The reply gave its effects, but not the question that one named person has to decide.",
+   "stands": [
+    {
+     "file": "xnm-design-workflows/references/wf-10-change-and-impact.md",
+     "rule": "The change is only considered"
+    }
+   ]
+  }
+ ]
+}

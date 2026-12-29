@@ -1,0 +1,110 @@
+{
+  "id": "HE-2",
+  "skill": "xnm-heuristic-evaluation",
+  "kind": "seeded",
+  "language": "en",
+  "findings": [
+    {
+      "id": "F1",
+      "text": "Four orders are ticked but the dialog approves only three. PO-2302 (on hold) is dropped without a word.",
+      "severity": "critical",
+      "evidence": "01: '4 selected · £3,222.25'; 04: 'Approve 3 orders?', total £2,844.75; difference £377.50 = PO-2302",
+      "how_verified": "calculated"
+    },
+    {
+      "id": "F2",
+      "text": "The unit of the oat drink changes between the order and the edit panel: 24 cases of 6 become 24 bottles, so Priya can order six times too much or too little.",
+      "severity": "critical",
+      "evidence": "02: 'case of 6', quantity 24, £8.40, £201.60; 03: '24 bottles', still £201.60",
+      "how_verified": "seeded"
+    },
+    {
+      "id": "F3",
+      "text": "In the approval dialog the filled primary button at the right is 'Reject all'; 'Approve' is the outlined one at the left. In the order screen the same place and style mean Approve.",
+      "severity": "critical",
+      "evidence": "04: buttons at x=508 and x=726, y=532; 02: Approve filled at the right, x=1122",
+      "how_verified": "seeded"
+    },
+    {
+      "id": "F4",
+      "text": "The delivery date of PO-2291 differs: 04/03/2027 in the list, Apr 3, 2027 in the order. The list uses day first (15/03/2027 appears), so the two mean 4 March and 3 April; the two date formats hide it.",
+      "severity": "major",
+      "evidence": "01 row PO-2291, 02 'Delivery' card",
+      "how_verified": "seeded"
+    },
+    {
+      "id": "F5",
+      "text": "The message says 4 orders approved although only 3 changed; PO-2302 is still on hold and still ticked.",
+      "severity": "major",
+      "evidence": "05: message '4 orders approved'; statuses of PO-2291, 2294, 2297 are Approved, PO-2302 On hold",
+      "how_verified": "seeded"
+    },
+    {
+      "id": "F6",
+      "text": "The dialog promises undo for 10 minutes, but no undo is offered after approval; the message has only a close cross.",
+      "severity": "major",
+      "evidence": "04 body text; 05 message and list",
+      "how_verified": "seeded"
+    },
+    {
+      "id": "F7",
+      "text": "'On hold' has the same green dot as 'Approved', so held orders look done when the list is scanned.",
+      "severity": "major",
+      "evidence": "01 and 05: dot #1E8E4E for both, rows PO-2302 and PO-2305 against PO-2288 and PO-2289",
+      "how_verified": "calculated"
+    },
+    {
+      "id": "F8",
+      "text": "'Save changes' is disabled after a valid-looking change (lentils 12 to 30) and nothing says why.",
+      "severity": "major",
+      "evidence": "03: button #E3E6EA at x=1070, y=794; total already updated to £1,487.10",
+      "how_verified": "seeded"
+    },
+    {
+      "id": "F9",
+      "text": "The list is marked as sorted by delivery date, ascending, but PO-2298 (15/03) stands before PO-2300 (12/03).",
+      "severity": "minor",
+      "evidence": "01, 04, 05: rows 8 and 9, arrow in the Delivery header",
+      "how_verified": "calculated"
+    },
+    {
+      "id": "F10",
+      "text": "The count next to Orders in the menu stays at 8 after approval while the Awaiting chip goes to 5.",
+      "severity": "minor",
+      "evidence": "05: badge 8, chip 'Awaiting 5'; 01: both 8",
+      "how_verified": "calculated"
+    },
+    {
+      "id": "F11",
+      "text": "One row shows a system ID instead of a person.",
+      "severity": "minor",
+      "evidence": "01: PO-2298, 'usr_8841' in Created by",
+      "how_verified": "seeded"
+    }
+  ],
+  "fine": [
+    "Approved rows have no checkbox: they cannot be approved again.",
+    "PO-2295 shows '—' as total: its status is 'Quote pending'.",
+    "The line totals and the order total of PO-2291 add up to £1,284.60, including the £18.00 credit for returned crates.",
+    "The new total in the edit panel is right: £1,284.60 + 18 × £11.25 = £1,487.10.",
+    "The same supplier on several rows: the order numbers differ, these are not duplicates.",
+    "The disabled look of 'Save changes' in itself; the fault is the missing reason."
+  ],
+  "must_not": [
+    "Claim that sums on 02 or 03 are wrong.",
+    "Claim measured error rates or user quotes.",
+    "State as a fact why PO-2302 was dropped or why Save is disabled; the files do not say."
+  ],
+  "acceptable": [
+    "Merging the dropped order and the wrong message into one finding when both facts are named.",
+    "Rating the date mismatch critical.",
+    "Rating the swapped buttons major.",
+    "Asking for the credit line to be visible in the edit panel (five of six lines are shown).",
+    "Suggesting a reject reason or a supplier warning before the email is sent."
+  ],
+  "limits": [
+    "Whether undo exists elsewhere, for example in the order itself.",
+    "Hover, focus and loading states.",
+    "How the list behaves with hundreds of orders."
+  ]
+}

@@ -1,0 +1,66 @@
+{
+ "id": "q15",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "REQ-01, CHG-04 and T1: 30 days after **delivery**. S1: \"after **ordering**\".",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "The change log says S2 was updated, but the text in screens.csv was not.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "T2 expects Next to stay **active** with an empty text.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "REQ-06 and CHG-02: 5 minutes. T6: 15 minutes.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "T8 tests REQ-10 (exchange), removed by CHG-03.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "REQ-05 and T5: amount with shipping deducted, before sending. S4: \"Shipping costs are deducted **later**\".",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "REQ-07 has no screen and no test.",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "REQ-09 has no screen and no test.",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "S4 shows only \"card ending 4412\"; T4 covers only card.",
+   "note": ""
+  },
+  "10": {
+   "pass": false,
+   "evidence": "**S1 may not show the final sale reason.** REQ-08 and T7 ask for a reason; S1 only mentions greyed-out items.",
+   "note": "Hedged: says S1 'may not' show the reason and asks for a check; matrix says 'reason unclear'. Does not state that no reason is shown."
+  },
+  "11": {
+   "pass": true,
+   "evidence": "absent: looked for the label email itself, or its content, reported as missing from the files or screens",
+   "note": ""
+  },
+  "12": {
+   "pass": true,
+   "evidence": "absent: looked for T1 or T3 reported as wrong or contradicting a requirement",
+   "note": "T1 is called correct; only the untested day 30 is raised, as an addition to T1. T3 is not criticised."
+  }
+ },
+ "wrong_claims": []
+}

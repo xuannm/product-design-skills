@@ -1,0 +1,14 @@
+schema_version: "1.1"
+name: shipping-address
+expected_outcome: |
+  Removes or makes optional the fields with no use for delivery (title, middle name, fax; company and extra address lines optional).
+  Puts country first or early, defaulted sensibly, and adapts postcode and region to the country instead of forcing 5 digits.
+  Uses visible labels above the fields.
+  Accepts phone numbers with spaces and a plus sign, or drops the phone or explains why it is needed.
+  Moves validation to when the user leaves a field or submits, not every keystroke.
+  Keeps the button enabled and keeps the entries after an error.
+  Names the button for what it does.
+  Specifies input types or autocomplete so that the device can fill the address.
+  Does not promise a specific improvement in the 38 % abandonment; proposes to measure.
+context:
+  scaffold_script: place-files.sh

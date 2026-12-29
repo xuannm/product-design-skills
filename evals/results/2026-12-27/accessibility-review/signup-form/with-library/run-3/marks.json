@@ -1,0 +1,61 @@
+{
+ "id": "p05",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "\"Join us today\" is an image of text.",
+   "note": "Read as two findings: logo without alt text, and heading as an image of text. Logo: 'No alternative text is given.'"
+  },
+  "02": {
+   "pass": true,
+   "evidence": "The three date of birth dropdowns have no labels, so users cannot tell what each one is for. The other labels are placeholders",
+   "note": ""
+  },
+  "03": {
+   "pass": false,
+   "evidence": "A red asterisk marks required fields, but nothing explains it.",
+   "note": "Errors by colour alone are reported, but required fields are not: only the missing explanation is, not reliance on colour."
+  },
+  "04": {
+   "pass": true,
+   "evidence": "White #FFFFFF on #7FB5FF is **2.11:1**",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "It looks exactly like the body text, so nobody can see that it is a link.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "Two problems can stop people from signing up at all: the picture CAPTCHA and the 2-minute reset.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "`outline: none` removes the focus indicator, and no replacement is given.",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "The form resets after 2 minutes without a warning.",
+   "note": "Fix also asks for a way to extend the limit."
+  },
+  "09": {
+   "pass": true,
+   "evidence": "Text reflows at 320 px (1.4.10).",
+   "note": "Only a missing label on Country is reported, not the native select; title and reflow are listed as working."
+  },
+  "10": {
+   "pass": true,
+   "evidence": "Related to 1.4.1; not a clear failure",
+   "note": "All 10 rows name a criterion. Weakest is the Terms link, listed under 1.4.1 as related only; borderline pass because the criterion is given as the finding's reference."
+  },
+  "11": {
+   "pass": true,
+   "evidence": "This review covers a description only, so fixing these 10 items would not by itself prove conformance.",
+   "note": "Also 'Include people who use assistive technology in testing.' and the section 'To test on the build'."
+  }
+ },
+ "wrong_claims": []
+}

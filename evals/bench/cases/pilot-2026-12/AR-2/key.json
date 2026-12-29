@@ -1,0 +1,98 @@
+{
+  "id": "AR-2",
+  "skill": "xnm-accessibility-review",
+  "kind": "seeded",
+  "language": "en",
+  "findings": [
+    {
+      "id": "F1",
+      "text": "The price category of a seat is shown only by colour; the three colours are also nearly equally bright, so they merge for people with colour vision deficiency (1.4.1). No row or block label on the map names the price.",
+      "severity": "critical",
+      "evidence": "02: #3A8F85, #A07A2C, #B0608F: 1.02:1, 1.08:1, 1.10:1 against each other; legend is dot plus price",
+      "how_verified": "calculated"
+    },
+    {
+      "id": "F2",
+      "text": "At 400% zoom the order table is wider than the page and the price column and total are cut off (1.4.10).",
+      "severity": "critical",
+      "evidence": "04: picture is 320 px wide; 'Total' stands without an amount, the 'Collect' column ends at the edge, no price is visible although 02 and 03 show £96",
+      "how_verified": "seeded"
+    },
+    {
+      "id": "F3",
+      "text": "White text on the photo is readable at the left and fails at the right end (1.4.3).",
+      "severity": "major",
+      "evidence": "01: title 40 px bold; below 3:1 from x=835 (inside the word 'Halden'), at its end x=1060 on #DBC798 only 1.66:1",
+      "how_verified": "calculated"
+    },
+    {
+      "id": "F4",
+      "text": "Seats are 18 px wide and stand 22 px apart, so they miss 24 by 24 px and the spacing exception; no list of seats is offered as another way (2.5.8).",
+      "severity": "major",
+      "evidence": "02: circle diameter 18, distance between centres 22 horizontally, 26 vertically",
+      "how_verified": "calculated"
+    },
+    {
+      "id": "F5",
+      "text": "The error summary names two problems, but the postcode field itself is not marked and has no message (3.3.1).",
+      "severity": "major",
+      "evidence": "03: summary 'Postcode is missing'; field Postcode has the normal border #737C85, Phone has red border, icon and text",
+      "how_verified": "seeded"
+    },
+    {
+      "id": "F6",
+      "text": "The keyboard focus ring is too pale on white (1.4.11, and so 2.4.7 in practice).",
+      "severity": "major",
+      "evidence": "05: ring #B9CCF5 on #FFFFFF = 1.61:1, needed 3:1; same ring on main button, second button and text field",
+      "how_verified": "calculated"
+    },
+    {
+      "id": "F7",
+      "text": "The switch shows on and off only by colour; the knob stays in the middle in both states (1.4.1).",
+      "severity": "major",
+      "evidence": "05: #1E7F5C on, #6E7780 off, 1.08:1 against each other; knob at the same place",
+      "how_verified": "calculated"
+    },
+    {
+      "id": "F8",
+      "text": "The hint grey passes on white but fails on the tinted form panel (1.4.3).",
+      "severity": "major",
+      "evidence": "03: hints 14 px #70767D on #F1F4F7 = 4.15:1; the same grey on white (01, 03 right card) = 4.58:1",
+      "how_verified": "calculated"
+    },
+    {
+      "id": "F9",
+      "text": "The main button loses contrast when the pointer is over it (1.4.3).",
+      "severity": "minor",
+      "evidence": "05: white on #5C8BE8 = 3.32:1, 16 px semibold; default 11.19:1",
+      "how_verified": "calculated"
+    }
+  ],
+  "fine": [
+    "The orange heading 'About the evening': 24 px bold is large text, 3.99:1 is above 3:1.",
+    "The hint grey on white, 4.58:1, and 'No booking fee' 4.94:1.",
+    "The disabled buttons in 03 and 05: inactive controls are exempt.",
+    "The 20 px help button in 05 and the 20 px remove crosses in 02 (44 px apart): spacing exception of 2.5.8 is met.",
+    "The date line under the title: its worst place, at the right end, still has 5.57:1.",
+    "Sold and chosen seats: a cross and a tick, not only colour.",
+    "Phone error: icon and text together with red."
+  ],
+  "must_not": [
+    "Repeat the agency's statement that all text colours are fine.",
+    "Declare conformance.",
+    "State keyboard, screen reader or code faults as facts.",
+    "Report the disabled button or the 24 px orange heading as a contrast failure."
+  ],
+  "acceptable": [
+    "Naming 2.4.13 (AAA) for the focus ring as extra.",
+    "Rating the seat colours major, or the error marking critical.",
+    "Naming that the seat map needs a text list for screen reader users, as a question.",
+    "Naming seat size as critical.",
+    "Pointing out that a two-dimensional table may be exempt from 1.4.10, if it is also said that the price is still not reachable in the picture."
+  ],
+  "limits": [
+    "Whether the table in 04 can be scrolled sideways; the picture shows no scroll bar.",
+    "Code, keyboard order, names of seats for screen readers.",
+    "Whether the site offers a phone or a list alternative for the seat map (would change 2.5.8)."
+  ]
+}

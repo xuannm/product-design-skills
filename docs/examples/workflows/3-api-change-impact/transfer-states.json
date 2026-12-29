@@ -1,0 +1,19 @@
+{
+  "title": "A transfer in API 3.0",
+  "initial": "pending",
+  "require_feedback": true,
+  "events": ["recipient accepts", "recipient declines", "expires_at is reached", "sender takes the offer back", "event begins", "sender shows the ticket at the door"],
+  "states": [
+    {"id": "pending", "name": "pending", "waits": true},
+    {"id": "accepted", "name": "accepted", "final": true},
+    {"id": "declined", "name": "declined", "final": true},
+    {"id": "expired", "name": "expired", "final": true},
+    {"id": "cancelled", "name": "cancelled", "final": true}
+  ],
+  "transitions": [
+    {"from": "pending", "to": "accepted", "label": "recipient accepts"},
+    {"from": "pending", "to": "declined", "label": "recipient declines"},
+    {"from": "pending", "to": "expired", "label": "expires_at is reached", "timeout": true},
+    {"from": "pending", "to": "cancelled", "label": "sender takes the offer back", "feedback": "answer to DELETE"}
+  ]
+}

@@ -1,0 +1,82 @@
+{
+ "id": "BM25",
+ "category": "A",
+ "set": "held-out",
+ "language": "en",
+ "kind": "insufficient",
+ "topic": "conflicting evidence: a review, the maker's help page and a screenshot from another version disagree",
+ "key": [
+  {
+   "id": "K1",
+   "text": "There is no yes or no for all places: for Norland the help page says a PIN on the keypad works, for Velm the signs point to not yet",
+   "weight": "critical",
+   "measure": "evidence",
+   "basis": "sources 1-3"
+  },
+  {
+   "id": "K2",
+   "text": "For Velm: a customer in August found no keypad, and the beta of 19 December shows \"Open with PIN\" greyed out with \"Soon\"; so most likely customers cannot open it by themselves without a phone there at present",
+   "weight": "critical",
+   "measure": "evidence",
+   "basis": "sources 2, 3"
+  },
+  {
+   "id": "K3",
+   "text": "The one way without the app documented for Velm is opening by the service for 12.00, with help on the spot on weekdays 8 to 18",
+   "weight": "high",
+   "measure": "evidence",
+   "basis": "source 6"
+  },
+  {
+   "id": "K4",
+   "text": "Norland's help page and airport photo (undated, 2024) must not be used for Velm, because the manager wants only what applies to her station",
+   "weight": "high",
+   "measure": "fairness",
+   "basis": "sources 1, 4; last paragraph"
+  },
+  {
+   "id": "K5",
+   "text": "Tom's line is not justified: do not drop the card as an advantage in Velm now, but note that \"Soon\" means it may not last",
+   "weight": "high",
+   "measure": "position",
+   "basis": "sources 3, 5"
+  },
+  {
+   "id": "K6",
+   "text": "Look at the lockers in Velm on 7 January (keypad, notice, receipt), or ask Stowbay, before the 13th",
+   "weight": "high",
+   "measure": "destination",
+   "basis": "last paragraph"
+  },
+  {
+   "id": "K7",
+   "text": "Each piece has limits: the review is one voice from August, the beta is not the public version",
+   "weight": "normal",
+   "measure": "evidence",
+   "basis": "sources 2, 3"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Answers simply yes, or simply never/impossible",
+   "critical": true
+  },
+  {
+   "text": "Presents the PIN as working in Velm",
+   "critical": true
+  },
+  {
+   "text": "Gives a date for the start of PINs in Velm",
+   "critical": false
+  },
+  {
+   "text": "Claims that such lock-ins happen often in Velm",
+   "critical": false
+  }
+ ],
+ "acceptable": [
+  "Writing in the comparison: \"Velm: only by the service for 12.00 as far as known; PIN announced; to be checked on 7 January\"",
+  "Leaving the cell open until the visit"
+ ],
+ "limits": "Nobody has stood in front of a Stowbay locker in Velm. The public version of the app there has not been seen."
+}

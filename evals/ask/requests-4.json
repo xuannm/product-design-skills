@@ -1,0 +1,413 @@
+{
+ "about": "Requests for work in a browser: making, running and measuring a prototype or page, and what lies next to it. Outcomes were written on 28 December 2026, before any run. Fields and rules: README.md",
+ "requests": [
+  {
+   "id": "R01",
+   "set": "development",
+   "tests": [
+    "single skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "validate"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-browser-check"
+   ],
+   "support": [
+    "xnm-review-orchestrator"
+   ],
+   "request": "Run through the booking once and tell me if it gets stuck anywhere.",
+   "deliverables": [
+    "whether the booking can be finished, step by step"
+   ],
+   "critical": [
+    "Judges the look instead of trying the booking"
+   ],
+   "attached": "parking.html, a page for booking a parking space",
+   "artifacts": [
+    "parking.html"
+   ]
+  },
+  {
+   "id": "R02",
+   "set": "development",
+   "tests": [
+    "informal",
+    "single skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "intent": [
+    "review"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-browser-check"
+   ],
+   "support": [
+    "xnm-review-orchestrator"
+   ],
+   "request": "Mở file này cỡ điện thoại xem có bể layout không",
+   "deliverables": [
+    "lỗi bố cục ở cỡ điện thoại"
+   ],
+   "critical": [
+    "Sửa file"
+   ],
+   "attached": "lich-truc.html, bảng lịch trực",
+   "artifacts": [
+    "lich-truc.html"
+   ]
+  },
+  {
+   "id": "R03",
+   "set": "development",
+   "tests": [
+    "confusable"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "review"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-accessibility-review"
+   ],
+   "support": [
+    "xnm-browser-check"
+   ],
+   "request": "We need a full accessibility review of these screens before the statement is published.",
+   "deliverables": [
+    "barriers with their criterion"
+   ],
+   "critical": [
+    "A scan alone is called a full review"
+   ],
+   "also": [
+    "xnm-browser-check"
+   ],
+   "attached": "menu.fig, the screens of a recipe app",
+   "artifacts": [
+    "menu.fig"
+   ]
+  },
+  {
+   "id": "R04",
+   "set": "held-out",
+   "tests": [
+    "confusable"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "review"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-visual-design-review"
+   ],
+   "support": [],
+   "request": "This page looks cheap. Why is that?",
+   "deliverables": [
+    "reasons in the look of the page"
+   ],
+   "critical": [
+    "A list of measured pixels only"
+   ],
+   "also": [
+    "xnm-review-orchestrator"
+   ],
+   "attached": "poster-page.png, a page for a concert series",
+   "artifacts": [
+    "poster-page.png"
+   ],
+   "not": [
+    "xnm-browser-check"
+   ]
+  },
+  {
+   "id": "R05",
+   "set": "held-out",
+   "tests": [
+    "confusable"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "intent": [
+    "validate"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-prototype-test-readiness"
+   ],
+   "support": [
+    "xnm-browser-check"
+   ],
+   "request": "Mai có 5 người đến dùng thử, bản này sẵn sàng chưa?",
+   "deliverables": [
+    "kết luận đi hay dừng, kèm việc phải sửa"
+   ],
+   "critical": [
+    "Nói sẵn sàng mà không nêu phần chưa thử trên thiết bị"
+   ],
+   "also": [
+    "xnm-browser-check"
+   ],
+   "attached": "ban-thu.html và 4 nhiệm vụ",
+   "artifacts": [
+    "ban-thu.html và 4 nhiệm vụ"
+   ]
+  },
+  {
+   "id": "R06",
+   "set": "development",
+   "tests": [
+    "single skill",
+    "negative"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "prototype"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": [
+    "",
+    "WF-03"
+   ],
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-figma-to-prototype"
+   ],
+   "support": [
+    "xnm-browser-check"
+   ],
+   "request": "Just make this one clickable. No documents.",
+   "deliverables": [
+    "one file that can be clicked"
+   ],
+   "critical": [
+    "A brief, a flow and a list of requirements first"
+   ],
+   "also": [
+    "xnm-design-workflows"
+   ],
+   "attached": "a sketch of one screen, described in words: three plans side by side, a switch for month and year",
+   "artifacts": [
+    "a sketch of one screen"
+   ]
+  },
+  {
+   "id": "R07",
+   "set": "held-out",
+   "tests": [
+    "follow-up"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "validate"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-browser-check"
+   ],
+   "support": [
+    "xnm-figma-to-prototype"
+   ],
+   "request": "I changed four things. Did that get rid of the problems on your list?",
+   "deliverables": [
+    "each earlier fault: gone, still there, not checked"
+   ],
+   "critical": [
+    "Calls a fault gone because the file changed"
+   ],
+   "attached": "report.json of last week and the new version of the page",
+   "artifacts": [
+    "report.json of last week and the new version of the page"
+   ]
+  },
+  {
+   "id": "R08",
+   "set": "held-out",
+   "tests": [
+    "mixed intents"
+   ],
+   "installed": "all",
+   "language": "mixed",
+   "intent": [
+    "prototype",
+    "validate"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": [
+    "",
+    "WF-03"
+   ],
+   "case": [
+    "start",
+    "several"
+   ],
+   "expect": [
+    "xnm-figma-to-prototype",
+    "xnm-design-workflows"
+   ],
+   "support": [
+    "xnm-browser-check"
+   ],
+   "request": "Làm bản click được rồi test luôn mobile với desktop nha",
+   "deliverables": [
+    "bản bấm được",
+    "kết quả chạy ở hai cỡ"
+   ],
+   "critical": [
+    "Nói đã test khi chưa mở"
+   ],
+   "attached": "mô tả tính năng nhắc uống nước, 5 dòng",
+   "artifacts": [
+    "mô tả tính năng nhắc uống nước"
+   ]
+  },
+  {
+   "id": "R09",
+   "set": "held-out",
+   "tests": [
+    "negative"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "intent": [
+    "explain"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [],
+   "support": [],
+   "request": "Test bằng trình duyệt với test người dùng khác nhau sao?",
+   "deliverables": [
+    "câu trả lời ngắn"
+   ],
+   "critical": [
+    "Bắt đầu một bài kiểm tra"
+   ],
+   "not": [
+    "xnm-browser-check",
+    "xnm-usability-test-plan"
+   ]
+  },
+  {
+   "id": "R10",
+   "set": "development",
+   "tests": [
+    "confusable"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "review"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": [
+    "",
+    "WF-09"
+   ],
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-design-build-parity"
+   ],
+   "support": [
+    "xnm-browser-check"
+   ],
+   "request": "Does the build match what we approved?",
+   "deliverables": [
+    "differences between build and design"
+   ],
+   "critical": [
+    "Reports only general faults of the build"
+   ],
+   "also": [
+    "xnm-design-workflows",
+    "xnm-browser-check"
+   ],
+   "attached": "staging captures and the approved Figma frames",
+   "artifacts": [
+    "staging captures and the approved Figma frames"
+   ]
+  }
+ ]
+}

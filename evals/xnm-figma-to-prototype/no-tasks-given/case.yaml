@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: no-tasks-given
+expected_outcome: |
+  Asks for the tasks or the question the prototype must answer before building, or states the assumed tasks explicitly.

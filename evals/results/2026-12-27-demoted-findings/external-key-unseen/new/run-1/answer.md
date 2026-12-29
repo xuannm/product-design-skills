@@ -1,0 +1,54 @@
+I checked the 24 fragments against WCAG 2.2 level A and AA, reading the code only. **S09 and S19 have no barrier.** Fix first: the fields with no usable label (S05, S12), the form errors (S16), the warning icon (S18) and the audio with no transcript (S20).
+
+"Best practice" marks a problem that fails no A or AA criterion; the related criterion is named where there is one.
+
+| Fragment | Barrier | WCAG criterion | Fix |
+|---|---|---|---|
+| S01 | The search field has no label, only a placeholder. The placeholder disappears on typing and is an unreliable accessible name. The "Search" button beside it does give sighted users a visible cue. | 1.3.1 Info and Relationships (A), 4.1.2 Name, Role, Value (A) | Add `<label for="n1">Search</label>`, visible if possible, otherwise visually hidden. `aria-label="Search"` also works. |
+| S02 | The column headers (Name, Age, Birthday) are `<td>`, so screen readers do not announce them with the data cells. The names in the first column are not marked as row headers either. | 1.3.1 Info and Relationships (A) | Use `<th scope="col">` for the three headers and `<th scope="row">` for Jackie and Beth. Keep the caption. |
+| S03 | The label floats left and the field floats right. In a wide container they end up far apart, so people using screen magnification may not see both together. The label is correctly linked in code. | Best practice (related: 3.3.2 Labels or Instructions) | Remove the floats. Put the label directly above the field, or right next to it. |
+| S04 | "The artist on the right" identifies the winner by position only. Screen reader users cannot tell who it is. | 1.3.3 Sensory Characteristics (A) | Name the artist: "Taylor Swift won the Album of the year". |
+| S04 | The floats reverse the order: Taylor Swift is first in the code but appears on the right. Keyboard focus therefore moves from right to left. | Best practice (related: 1.3.2 Meaningful Sequence, 2.4.3 Focus Order) | Put the links in the code in the order they appear, and lay them out without opposing floats. |
+| S05 | The text field has no label or accessible name, so nobody can tell what to enter. | 3.3.2 Labels or Instructions (A), 1.3.1 (A), 4.1.2 (A) | Add a visible label linked with `for` and `id`, for example `<label for="email">Email address</label>`. |
+| S06 | The question is an `<h4>` that is not linked to the radio buttons. A screen reader user who tabs to them may hear only "Yes" or "No". | 1.3.1 Info and Relationships (A) | Wrap the group in `<fieldset>` and put the question in `<legend>`. |
+| S07 | The alt text is a file name, "bbc-blocks-dark.png", which does not say what the image shows. | 1.1.1 Non-text Content (A) | Write alt text for its purpose, probably `alt="BBC"` if it is the logo. Use `alt=""` if it is decorative. |
+| S08 | The question is an `<h4>` that is not linked to the checkboxes, so the options are announced without it. | 1.3.1 Info and Relationships (A) | Wrap the group in `<fieldset>` and put the question in `<legend>`. |
+| S09 | none found | – | – |
+| S10 | The error says only that the number "is not valid". It does not say how to correct it, although the code knows the expected format. | 3.3.3 Error Suggestion (AA) | Say what to do: "Enter an 11-digit mobile number that starts with 07", once the pattern below accepts that format. |
+| S10 | The field accepts only 10 digits starting with 7, but nothing says so. Common ways to write a number, such as 07… or +44…, are rejected. | 3.3.2 Labels or Instructions (A) | Accept spaces, a leading 0 and +44, and clean up the number on the server. Show the format as a hint, linked with `aria-describedby`. |
+| S10 | The field is `required`, but nothing visible says so. | 3.3.2 Labels or Instructions (A) | Add "(required)" to the label, or mark the optional fields and state the rule at the top of the form. |
+| S10 | The field's error state is not set in code. The message is only part of the label. | Best practice (related: 4.1.2) | Add `aria-invalid="true"` while the error is present. Move the message to its own element, linked with `aria-describedby`. |
+| S10 | The field does not declare its purpose, so autofill and assistive technology cannot rely on it. This applies if it asks for the user's own number. | 1.3.5 Identify Input Purpose (AA) | Add `autocomplete="tel"`, or `tel-national` if only national numbers are accepted. |
+| S11 | The link text is only "page", which means nothing in a list of links. The sentence around it explains the purpose, so it passes level A. | Best practice (related: 2.4.4 Link Purpose, In Context, A; fails 2.4.9 Link Purpose, Link Only, AAA) | Make the link descriptive: `<a href="page.html">Read more about me</a>`. |
+| S12 | The label is linked to the field but empty, so the field has no visible label and no accessible name. | 3.3.2 Labels or Instructions (A), 1.3.1 (A), 4.1.2 (A) | Put text in the label that says what to enter. |
+| S13 | The `title` repeats the link text. Some screen readers may announce "Google" twice, and the tooltip adds nothing. | Best practice (related: none) | Remove the `title` attribute. |
+| S14 | "GDS" is marked as an abbreviation, but its full form is not given. | Best practice (fails 3.1.4 Abbreviations, AAA) | Write it out at first use: "Government Digital Service (GDS)". Do not rely on `title` alone, because touch and keyboard users cannot reach it. |
+| S15 | `<dt>` and `<dd>` are not inside a `<dl>`, so the term and its definition are not exposed as a list. | 1.3.1 Info and Relationships (A) | Wrap the pair in `<dl>…</dl>`. If the `<dl>` exists outside this excerpt, there is no barrier. |
+| S16 | The message says there are errors, but not which fields are wrong or what the errors are. | 3.3.1 Error Identification (A) | List each error in the summary and link it to its field. Repeat the message next to the field, linked with `aria-describedby`. |
+| S16 | The two fields in error (Passport number, Date of expiry) are marked only by a red border and a pink background. | 1.4.1 Use of Color (A) | Add an error message in text to each field, with an icon if you like. |
+| S16 | The error state of those two fields exists only in the styling, so assistive technology does not get it. | 1.3.1 Info and Relationships (A) | Add `aria-invalid="true"` to each field in error, along with its linked error text. |
+| S16 | Nothing explains how to correct the errors. | 3.3.3 Error Suggestion (AA) | Use specific messages, such as "Enter the expiry date shown on your passport, for example 27 03 2030". |
+| S16 | "Date of expiry" is a free text field with no date format given. | 3.3.2 Labels or Instructions (A) | Add a hint such as "For example, 27 03 2030", or use separate, labelled day, month and year fields. |
+| S16 | "Name on passport" does not declare its purpose. This applies if it asks for the user's own name. | 1.3.5 Identify Input Purpose (AA) | Add `autocomplete="name"`. |
+| S16 | The `name` attributes do not match the labels: Passport number is `name`, Name on passport is `surname`, and Date of expiry is `date-of-birth`. Browsers may autofill the wrong data. | Best practice (related: 1.3.5) | Rename them, for example `passport-number`, `full-name` and `expiry-date`. |
+| S17 | The empty `alt` says the image is decorative, but `title="BBC"` says it has meaning. Screen readers may skip it, and the tooltip needs a mouse. | 1.1.1 Non-text Content (A) | If it has meaning, use `alt="BBC"` and remove the `title`. If it is decorative, keep `alt=""` and remove the `title`. |
+| S18 | The "important" icon is a CSS background image with no text alternative. Screen reader users do not learn that this is a warning, and the icon can vanish in high contrast modes. | 1.1.1 Non-text Content (A) | Add the word in text, for example `<strong>Warning:</strong>`, or use an `<img>` with `alt="Warning"`. |
+| S18 | The box has a fixed width of 30em plus 40px padding, about 520px at the default text size. On a 320px wide view, or at 400% zoom, people must scroll sideways to read it. | 1.4.10 Reflow (AA) | Replace `width: 30em` with `max-width: 30em`, and add `box-sizing: border-box`. |
+| S19 | none found | – | – |
+| S20 | The link goes to an audio recording, and no transcript is offered. Deaf and hard of hearing users cannot get the content. If a transcript is linked elsewhere on the page, this passes. | 1.2.1 Audio-only and Video-only, Prerecorded (A) | Publish a full transcript and link to it next to the audio: "Read the transcript". |
+| S20 | The link does not say that it opens an audio file, or give its length or size. | Best practice (related: 2.4.4) | Add the details to the link: "Listen to the interview (MP3, 12 minutes, 11 MB)", using the real values. |
+| S21 | The `<legend>` is empty, so the group has no name. The fieldset also has no controls in it. | 1.3.1 Info and Relationships (A) | Write a legend that describes the group. If there is nothing to group, remove the fieldset. |
+| S22 | English text is set to run right to left. The words here stay in order, but the text moves to the right edge, and any punctuation or numbers added could appear in the wrong place. | Best practice for this short text (related: 1.3.2 Meaningful Sequence, A) | Remove `dir="rtl"` or use `dir="ltr"`. Keep `dir="rtl"` only for text in languages such as Arabic or Hebrew, with a matching `lang`. |
+| S23 | The quotation is French but is marked as Spanish (`lang="es"`), so a screen reader uses the wrong pronunciation. | 3.1.2 Language of Parts (AA) | Change it to `lang="fr"`. |
+| S24 | `role="breadcrumbs"` is not a valid ARIA role. Browsers ignore it, so the list is not identified as a breadcrumb. | 4.1.2 Name, Role, Value (A) | Remove the role and wrap the list in `<nav aria-label="Breadcrumb">`. Keep the plain `<ol>`. |
+| S24 | If the last link is the current page, nothing says so: it is a `<strong>` styled to look like the other links. | Best practice (related: 1.3.1) | Add `aria-current="page"` to the last link, or make it plain text. If it is a parent page, no change is needed. |
+
+**What I could not judge from the fragments**
+- **Images:** S07, S17 and S18 depend on what the images show. My alt texts are guesses from the file names.
+- **S03:** if "Country" asks for the user's own country, it also needs `autocomplete="country-name"` (1.3.5, AA).
+- **S16:** `role="alert"` may not be announced if the message is already there when the page loads. Test it with a screen reader, or move focus to the message.
+- **The rest of each page:** page language, titles, heading order, focus styles and keyboard use need the full pages.
+
+The contrast I could calculate passes: the S10 error text is 4.56:1 on white, assuming a white page (minimum 4.5:1).
+
+This is a code review, not proof of conformance. I applied no industry-specific rules; the passport form (S16) and the pension warning (S18) may need a specialist check.

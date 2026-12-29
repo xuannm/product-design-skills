@@ -1,0 +1,61 @@
+{
+ "id": "q24",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "| Primary button | `#FFFFFF` on `#3B82F6` | 3.68 | 4.5 | **Fail** |",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "| Card date line | `#6B7280` on `#1F2937` | 3.04 | 4.5 | **Fail** |",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "| Page help text | `#6B7280` on `#111827` | 3.67 | 4.5 | **Fail** |",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "| Error banner | `#DC2626` on `#450A0A` | 3.34 | 4.5 | **Fail** |",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "| Keyboard focus | `focus-ring` is **not defined** |",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "`action` and `action-hover` are the same colour in dark.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "Its two colours are hard-coded, so it will not change with the theme.",
+   "note": ""
+  },
+  "08": {
+   "pass": false,
+   "evidence": "| Error banner, `#DC2626` on `#FEF2F2` | 4.41 | Add a darker red, for example `red-700` `#B91C1C`: 5.91 |",
+   "note": "Fail: the light error-banner fix gives a value but does not name the token to change (no danger-text in that row or nearby). Dark fixes are complete and pass."
+  },
+  "09": {
+   "pass": true,
+   "evidence": "| Input border | `#6B7280` on `#111827` | 3.67 | 3 | Pass |",
+   "note": ""
+  },
+  "10": {
+   "pass": true,
+   "evidence": "| Card text | `#F3F4F6` on `#1F2937` | 13.34 | 4.5 | Pass |",
+   "note": ""
+  },
+  "11": {
+   "pass": true,
+   "evidence": "| Card date line, `#6B7280` on `#F3F4F6` | 4.39 |",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

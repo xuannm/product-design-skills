@@ -1,0 +1,26 @@
+{
+ "title": "Set-up",
+ "done_when": "heating runs",
+ "screens": [
+  "Rooms"
+ ],
+ "interactions": [
+  {
+   "id": "P-1",
+   "trigger": "presses Next",
+   "outcomes": {
+    "done": {
+     "shows": "next step",
+     "to": "Times"
+    }
+   },
+   "screen": "Rooms",
+   "requires": [
+    "R1"
+   ],
+   "accept": [
+    "Given ..., when ..., then ..."
+   ]
+  }
+ ]
+}

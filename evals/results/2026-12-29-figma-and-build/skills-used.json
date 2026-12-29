@@ -1,0 +1,496 @@
+{
+ "previous": {
+  "BC002": [
+   "xnm",
+   "xnm-design-build-parity"
+  ],
+  "BC004": [
+   "xnm",
+   "xnm-design-build-parity"
+  ],
+  "BC006": [
+   "xnm",
+   "xnm-design-build-parity"
+  ],
+  "BC008": [
+   "xnm",
+   "xnm-design-build-parity",
+   "xnm-fintech-pack"
+  ],
+  "BC010": [
+   "xnm",
+   "xnm-design-build-parity"
+  ],
+  "BC012": [
+   "xnm",
+   "xnm-design-build-parity"
+  ],
+  "BC014": [
+   "xnm",
+   "xnm-design-build-parity",
+   "xnm-fintech-pack"
+  ],
+  "BC016": [
+   "xnm",
+   "xnm-design-build-parity"
+  ],
+  "BC018": [
+   "xnm",
+   "xnm-design-build-parity"
+  ],
+  "BC020": [
+   "xnm",
+   "xnm-design-build-parity",
+   "xnm-fintech-pack"
+  ],
+  "BC022": [
+   "xnm",
+   "xnm-design-build-parity"
+  ],
+  "BC024": [
+   "xnm",
+   "xnm-design-build-parity"
+  ],
+  "BC026": [
+   "xnm",
+   "xnm-design-build-parity"
+  ],
+  "BC028": [
+   "xnm",
+   "xnm-design-build-parity",
+   "xnm-fintech-pack"
+  ],
+  "BC030": [
+   "xnm",
+   "xnm-design-build-parity",
+   "xnm-health-pack"
+  ],
+  "BC032": [
+   "xnm",
+   "xnm-design-build-parity"
+  ],
+  "BC034": [
+   "xnm",
+   "xnm-design-build-parity"
+  ],
+  "BC036": [
+   "xnm",
+   "xnm-design-build-parity",
+   "xnm-fintech-pack"
+  ],
+  "BC038": [
+   "xnm",
+   "xnm-design-build-parity"
+  ],
+  "BC040": [
+   "xnm",
+   "xnm-design-build-parity"
+  ],
+  "BC042": [
+   "xnm",
+   "xnm-design-build-parity",
+   "xnm-health-pack"
+  ],
+  "BC044": [
+   "xnm",
+   "xnm-design-build-parity",
+   "xnm-fintech-pack"
+  ],
+  "BC046": [
+   "xnm",
+   "xnm-design-build-parity"
+  ],
+  "BC048": [
+   "xnm",
+   "xnm-design-build-parity"
+  ],
+  "BC050": [
+   "xnm",
+   "xnm-design-workflows"
+  ],
+  "BC052": [
+   "xnm",
+   "xnm-design-build-parity",
+   "xnm-states-and-feedback-design"
+  ],
+  "BC054": [
+   "xnm",
+   "xnm-spec-traceability",
+   "xnm-design-workflows"
+  ],
+  "BC056": [
+   "xnm",
+   "xnm-technical-input-to-design"
+  ],
+  "BC058": [
+   "xnm",
+   "xnm-design-build-parity",
+   "xnm-design-workflows"
+  ],
+  "BC060": [
+   "xnm",
+   "xnm-design-workflows",
+   "xnm-interaction-flow-design"
+  ],
+  "BC062": [
+   "xnm",
+   "xnm-design-workflows"
+  ],
+  "BC064": [
+   "xnm",
+   "xnm-design-workflows"
+  ],
+  "BC066": [
+   "xnm",
+   "xnm-review-publisher"
+  ],
+  "BC068": [
+   "xnm",
+   "xnm-design-build-parity"
+  ],
+  "BC070": [
+   "xnm",
+   "xnm-motion-design-spec",
+   "xnm-design-build-parity"
+  ],
+  "BC072": [
+   "xnm",
+   "xnm-mobile-app-audit"
+  ],
+  "BC074": [
+   "xnm",
+   "xnm-design-build-parity",
+   "xnm-ecommerce-pack"
+  ],
+  "BC076": [
+   "xnm",
+   "xnm-design-build-parity"
+  ],
+  "BC078": [
+   "xnm",
+   "xnm-browser-check",
+   "xnm-design-build-parity",
+   "xnm-ecommerce-pack"
+  ],
+  "BC080": [
+   "xnm",
+   "xnm-abnormal-case-finder",
+   "xnm-technical-input-to-design",
+   "xnm-data-visualization-design",
+   "xnm-ecommerce-pack"
+  ],
+  "FP02": [
+   "xnm",
+   "xnm-ui-pixel-qa",
+   "xnm-figma-production"
+  ],
+  "FP04": [
+   "xnm",
+   "xnm-design-library-structure",
+   "xnm-figma-production"
+  ],
+  "FP06": [
+   "xnm",
+   "xnm-figma-production"
+  ],
+  "FP08": [
+   "xnm",
+   "xnm-concept-to-system",
+   "xnm-design-tokens",
+   "xnm-figma-production"
+  ],
+  "FP10": [
+   "xnm",
+   "xnm-design-system-lint"
+  ],
+  "FP12": [
+   "xnm",
+   "xnm-rtl-ltr-bidi-review"
+  ],
+  "FP14": [
+   "xnm",
+   "xnm-component-spec"
+  ],
+  "FP16": [
+   "xnm",
+   "xnm-figma-production"
+  ],
+  "FP18": [
+   "xnm",
+   "xnm-design-library-structure",
+   "xnm-design-system-governance"
+  ],
+  "FP20": [
+   "xnm",
+   "xnm-figma-production"
+  ],
+  "FP22": [
+   "xnm",
+   "xnm-design-library-structure"
+  ],
+  "FP24": [
+   "xnm",
+   "xnm-figma-production"
+  ],
+  "FP26": [
+   "xnm",
+   "xnm-figma-production"
+  ],
+  "FP28": [
+   "xnm",
+   "xnm-figma-production"
+  ],
+  "FP30": [
+   "xnm",
+   "xnm-spec-traceability",
+   "xnm-spec-writer"
+  ]
+ },
+ "updated": {
+  "BC002": [
+   "xnm",
+   "xnm-design-build-parity"
+  ],
+  "BC004": [
+   "xnm",
+   "xnm-design-build-parity"
+  ],
+  "BC006": [
+   "xnm",
+   "xnm-design-build-parity"
+  ],
+  "BC008": [
+   "xnm",
+   "xnm-design-build-parity",
+   "xnm-fintech-pack"
+  ],
+  "BC010": [
+   "xnm",
+   "xnm-design-build-parity"
+  ],
+  "BC012": [
+   "xnm",
+   "xnm-design-build-parity"
+  ],
+  "BC014": [
+   "xnm",
+   "xnm-design-build-parity",
+   "xnm-fintech-pack"
+  ],
+  "BC016": [
+   "xnm",
+   "xnm-design-build-parity"
+  ],
+  "BC018": [
+   "xnm",
+   "xnm-design-build-parity"
+  ],
+  "BC020": [
+   "xnm",
+   "xnm-design-build-parity",
+   "xnm-fintech-pack"
+  ],
+  "BC022": [
+   "xnm",
+   "xnm-design-build-parity"
+  ],
+  "BC024": [
+   "xnm",
+   "xnm-design-build-parity"
+  ],
+  "BC026": [
+   "xnm",
+   "xnm-design-build-parity"
+  ],
+  "BC028": [
+   "xnm",
+   "xnm-design-build-parity",
+   "xnm-fintech-pack"
+  ],
+  "BC030": [
+   "xnm",
+   "xnm-design-build-parity",
+   "xnm-health-pack"
+  ],
+  "BC032": [
+   "xnm",
+   "xnm-design-build-parity"
+  ],
+  "BC034": [
+   "xnm",
+   "xnm-design-build-parity"
+  ],
+  "BC036": [
+   "xnm",
+   "xnm-design-build-parity",
+   "xnm-fintech-pack"
+  ],
+  "BC038": [
+   "xnm",
+   "xnm-design-build-parity"
+  ],
+  "BC040": [
+   "xnm",
+   "xnm-design-build-parity"
+  ],
+  "BC042": [
+   "xnm",
+   "xnm-design-build-parity",
+   "xnm-health-pack"
+  ],
+  "BC044": [
+   "xnm",
+   "xnm-design-build-parity",
+   "xnm-fintech-pack"
+  ],
+  "BC046": [
+   "xnm",
+   "xnm-design-build-parity"
+  ],
+  "BC048": [
+   "xnm",
+   "xnm-design-build-parity"
+  ],
+  "BC050": [
+   "xnm",
+   "xnm-design-build-parity"
+  ],
+  "BC052": [
+   "xnm",
+   "xnm-design-build-parity"
+  ],
+  "BC054": [
+   "xnm",
+   "xnm-design-build-parity"
+  ],
+  "BC056": [
+   "xnm",
+   "xnm-design-build-parity",
+   "xnm-technical-input-to-design"
+  ],
+  "BC058": [
+   "xnm",
+   "xnm-design-build-parity"
+  ],
+  "BC060": [
+   "xnm",
+   "xnm-design-build-parity"
+  ],
+  "BC062": [
+   "xnm",
+   "xnm-design-build-parity"
+  ],
+  "BC064": [
+   "xnm",
+   "xnm-design-build-parity"
+  ],
+  "BC066": [
+   "xnm",
+   "xnm-design-build-parity"
+  ],
+  "BC068": [
+   "xnm",
+   "xnm-design-build-parity"
+  ],
+  "BC070": [
+   "xnm",
+   "xnm-design-build-parity"
+  ],
+  "BC072": [
+   "xnm",
+   "xnm-design-build-parity",
+   "xnm-mobile-app-audit"
+  ],
+  "BC074": [
+   "xnm",
+   "xnm-design-build-parity",
+   "xnm-ecommerce-pack"
+  ],
+  "BC076": [
+   "xnm",
+   "xnm-design-build-parity"
+  ],
+  "BC078": [
+   "xnm",
+   "xnm-design-build-parity",
+   "xnm-ecommerce-pack"
+  ],
+  "BC080": [
+   "xnm",
+   "xnm-design-build-parity",
+   "xnm-abnormal-case-finder",
+   "xnm-technical-input-to-design",
+   "xnm-ecommerce-pack"
+  ],
+  "FP02": [
+   "xnm",
+   "xnm-figma-production"
+  ],
+  "FP04": [
+   "xnm",
+   "xnm-figma-production",
+   "xnm-component-spec",
+   "xnm-design-system-governance"
+  ],
+  "FP06": [
+   "xnm",
+   "xnm-figma-production"
+  ],
+  "FP08": [
+   "xnm",
+   "xnm-concept-to-system",
+   "xnm-design-tokens",
+   "xnm-figma-production"
+  ],
+  "FP10": [
+   "xnm",
+   "xnm-figma-production"
+  ],
+  "FP12": [
+   "xnm",
+   "xnm-rtl-ltr-bidi-review",
+   "xnm-figma-production"
+  ],
+  "FP14": [
+   "xnm",
+   "xnm-component-spec",
+   "xnm-figma-production"
+  ],
+  "FP16": [
+   "xnm",
+   "xnm-figma-production"
+  ],
+  "FP18": [
+   "xnm",
+   "xnm-figma-production",
+   "xnm-design-library-structure",
+   "xnm-design-system-governance"
+  ],
+  "FP20": [
+   "xnm",
+   "xnm-figma-production"
+  ],
+  "FP22": [
+   "xnm",
+   "xnm-figma-production",
+   "xnm-design-library-structure"
+  ],
+  "FP24": [
+   "xnm",
+   "xnm-figma-production"
+  ],
+  "FP26": [
+   "xnm",
+   "xnm-figma-production"
+  ],
+  "FP28": [
+   "xnm",
+   "xnm-figma-production"
+  ],
+  "FP30": [
+   "xnm",
+   "xnm-figma-production",
+   "xnm-spec-traceability"
+  ]
+ }
+}

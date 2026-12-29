@@ -1,0 +1,178 @@
+{
+ "about": "The skills of the plugin by step of the work. Used for the catalogue, the skill index and the bundles. Every skill stands in one area.",
+ "areas": [
+  {
+   "id": "research",
+   "title": "Research",
+   "skills": [
+    "xnm-ab-test-plan",
+    "xnm-behavior-analytics-review",
+    "xnm-card-sorting",
+    "xnm-cognitive-walkthrough-goms",
+    "xnm-design-benchmark-research",
+    "xnm-diary-study",
+    "xnm-findings-presentation",
+    "xnm-journey-map-service-blueprint",
+    "xnm-persona-jtbd",
+    "xnm-qualitative-analysis",
+    "xnm-research-repository",
+    "xnm-research-review",
+    "xnm-research-synthesis",
+    "xnm-survey-design",
+    "xnm-tree-testing",
+    "xnm-usability-test-plan",
+    "xnm-user-interviews",
+    "xnm-ux-metrics-heart",
+    "xnm-ux-statistics"
+   ]
+  },
+  {
+   "id": "strategy",
+   "title": "Strategy",
+   "skills": [
+    "xnm",
+    "xnm-design-workflows",
+    "xnm-discovery-plan",
+    "xnm-prioritization",
+    "xnm-ux-roadmap",
+    "xnm-ux-strategy"
+   ]
+  },
+  {
+   "id": "analysis",
+   "title": "Analysis",
+   "skills": [
+    "xnm-business-process-model",
+    "xnm-business-rules-decision-model",
+    "xnm-domain-model",
+    "xnm-nonfunctional-requirements",
+    "xnm-requirements-analysis",
+    "xnm-sequence-model",
+    "xnm-state-machine-model",
+    "xnm-use-case-model"
+   ]
+  },
+  {
+   "id": "design",
+   "title": "Design",
+   "skills": [
+    "xnm-content-strategy",
+    "xnm-design-thinking-plan",
+    "xnm-figma-production",
+    "xnm-figma-to-prototype",
+    "xnm-ideation",
+    "xnm-information-architecture",
+    "xnm-prototype-device-packaging",
+    "xnm-prototype-plan",
+    "xnm-prototype-test-readiness",
+    "xnm-technical-input-to-design",
+    "xnm-workshop-plan"
+   ]
+  },
+  {
+   "id": "interaction",
+   "title": "Interaction design",
+   "skills": [
+    "xnm-form-design",
+    "xnm-input-and-gesture-design",
+    "xnm-interaction-flow-design",
+    "xnm-microinteraction-design",
+    "xnm-motion-design-spec",
+    "xnm-notification-design",
+    "xnm-onboarding-design",
+    "xnm-states-and-feedback-design"
+   ]
+  },
+  {
+   "id": "ui",
+   "title": "UI design",
+   "skills": [
+    "xnm-art-direction",
+    "xnm-color-system",
+    "xnm-data-visualization-design",
+    "xnm-iconography-design",
+    "xnm-layout-grid-design",
+    "xnm-responsive-adaptive-design",
+    "xnm-typography-system",
+    "xnm-visual-hierarchy-design"
+   ]
+  },
+  {
+   "id": "design-system",
+   "title": "Design system",
+   "skills": [
+    "xnm-component-spec",
+    "xnm-concept-to-system",
+    "xnm-design-library-structure",
+    "xnm-design-system-foundations",
+    "xnm-design-system-governance",
+    "xnm-design-tokens",
+    "xnm-pattern-library",
+    "xnm-theming-multibrand"
+   ]
+  },
+  {
+   "id": "ux-writing",
+   "title": "UX writing",
+   "skills": [
+    "xnm-figma-english-editor",
+    "xnm-ux-writing",
+    "xnm-writing-review"
+   ]
+  },
+  {
+   "id": "spec",
+   "title": "Specification",
+   "skills": [
+    "xnm-abnormal-case-finder",
+    "xnm-design-baseline",
+    "xnm-design-change-log",
+    "xnm-design-decision-record",
+    "xnm-design-release-notes",
+    "xnm-spec-traceability",
+    "xnm-spec-writer",
+    "xnm-use-case-writer"
+   ]
+  },
+  {
+   "id": "review",
+   "title": "Review",
+   "skills": [
+    "xnm-accessibility-review",
+    "xnm-ai-experience-review",
+    "xnm-browser-check",
+    "xnm-conversion-review",
+    "xnm-design-build-parity",
+    "xnm-design-critique-session",
+    "xnm-design-system-lint",
+    "xnm-email-review",
+    "xnm-heuristic-evaluation",
+    "xnm-intranet-review",
+    "xnm-mobile-app-audit",
+    "xnm-navigation-review",
+    "xnm-persuasive-design-review",
+    "xnm-review-orchestrator",
+    "xnm-review-publisher",
+    "xnm-rtl-ltr-bidi-review",
+    "xnm-search-ux-review",
+    "xnm-social-content-review",
+    "xnm-ui-pixel-qa",
+    "xnm-visual-design-review",
+    "xnm-web-audit",
+    "xnm-young-users-review"
+   ]
+  },
+  {
+   "id": "packs",
+   "title": "Industry and topic packs",
+   "skills": [
+    "xnm-saas-pack",
+    "xnm-fintech-pack",
+    "xnm-ecommerce-pack",
+    "xnm-health-pack",
+    "xnm-privacy-pack",
+    "xnm-legal-pack"
+   ]
+  }
+ ]
+}

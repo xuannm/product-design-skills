@@ -1,0 +1,281 @@
+{
+ "about": "Each case is a request a person might type. A run passes a case when the assistant picks `expect` and not `not`. The pairs come from the skills that are easy to confuse.",
+ "cases": [
+  {
+   "id": "T-001",
+   "prompt": "Our sign-up takes people from the pricing page to a working account. Design the steps and screens, including what happens if they close the tab halfway.",
+   "expect": "xnm-interaction-flow-design",
+   "not": "xnm-information-architecture"
+  },
+  {
+   "id": "T-002",
+   "prompt": "We have 240 help articles and nobody finds anything. Propose categories and a navigation model.",
+   "expect": "xnm-information-architecture",
+   "not": "xnm-interaction-flow-design"
+  },
+  {
+   "id": "T-003",
+   "prompt": "Design what the customer sees, screen by screen, when they return an item in the app.",
+   "expect": "xnm-interaction-flow-design",
+   "not": "xnm-business-process-model"
+  },
+  {
+   "id": "T-004",
+   "prompt": "Map how a return moves between the customer, the warehouse and finance, and who hands over to whom.",
+   "expect": "xnm-business-process-model",
+   "not": "xnm-interaction-flow-design"
+  },
+  {
+   "id": "T-005",
+   "prompt": "I need to design the shipping address form for checkout: which fields, what order, when to validate.",
+   "expect": "xnm-form-design",
+   "not": "xnm-web-audit"
+  },
+  {
+   "id": "T-006",
+   "prompt": "Here is our live checkout page. Audit it before release and list the problems.",
+   "expect": "xnm-web-audit",
+   "not": "xnm-form-design"
+  },
+  {
+   "id": "T-007",
+   "prompt": "The orders table is designed with perfect data only. Design what it shows when empty, loading, failing or when the user has no access.",
+   "expect": "xnm-states-and-feedback-design",
+   "not": "xnm-abnormal-case-finder"
+  },
+  {
+   "id": "T-008",
+   "prompt": "Here is the use case for cancelling an order. Which edge and error cases did we forget?",
+   "expect": "xnm-abnormal-case-finder",
+   "not": "xnm-states-and-feedback-design"
+  },
+  {
+   "id": "T-009",
+   "prompt": "Design the like button in detail: what triggers it, what the user sees, what happens on a double tap or when it fails.",
+   "expect": "xnm-microinteraction-design",
+   "not": "xnm-motion-design-spec"
+  },
+  {
+   "id": "T-010",
+   "prompt": "Give developers durations, easing curves and a reduced-motion version for our page transitions.",
+   "expect": "xnm-motion-design-spec",
+   "not": "xnm-microinteraction-design"
+  },
+  {
+   "id": "T-011",
+   "prompt": "We want swipe to delete and drag to reorder in the list. Design the gestures and what people use instead if they cannot swipe.",
+   "expect": "xnm-input-and-gesture-design",
+   "not": "xnm-accessibility-review"
+  },
+  {
+   "id": "T-012",
+   "prompt": "Users are turning off our push notifications. Decide which events deserve one, when to ask for permission and what the settings look like.",
+   "expect": "xnm-notification-design",
+   "not": "xnm-email-review"
+  },
+  {
+   "id": "T-013",
+   "prompt": "Half of new sign-ups never create a first project. Redesign the first-run experience.",
+   "expect": "xnm-onboarding-design",
+   "not": "xnm-form-design"
+  },
+  {
+   "id": "T-014",
+   "prompt": "Define the spacing scale, the grid and the margins for our new web app.",
+   "expect": "xnm-layout-grid-design",
+   "not": "xnm-responsive-adaptive-design"
+  },
+  {
+   "id": "T-015",
+   "prompt": "This dashboard is designed at 1440 px only. Design how it behaves on a tablet and a phone.",
+   "expect": "xnm-responsive-adaptive-design",
+   "not": "xnm-layout-grid-design"
+  },
+  {
+   "id": "T-016",
+   "prompt": "Our screens use 5, 7, 10 and 13 px gaps at random. Set up a spacing system.",
+   "expect": "xnm-layout-grid-design",
+   "not": "xnm-ui-pixel-qa"
+  },
+  {
+   "id": "T-017",
+   "prompt": "We have 19 text styles in the file. Build a type scale with named roles.",
+   "expect": "xnm-typography-system",
+   "not": "xnm-visual-design-review"
+  },
+  {
+   "id": "T-018",
+   "prompt": "Build a colour palette with light and dark themes from our brand blue, with contrast checked.",
+   "expect": "xnm-color-system",
+   "not": "xnm-design-tokens"
+  },
+  {
+   "id": "T-019",
+   "prompt": "Structure our tokens into tiers with a naming pattern, so that dark mode and a second brand need no component changes.",
+   "expect": "xnm-design-tokens",
+   "not": "xnm-color-system"
+  },
+  {
+   "id": "T-020",
+   "prompt": "I am laying out the account overview screen and everything looks equally important. Help me compose it.",
+   "expect": "xnm-visual-hierarchy-design",
+   "not": "xnm-visual-design-review"
+  },
+  {
+   "id": "T-021",
+   "prompt": "Review this finished screen and give me findings on hierarchy, contrast and balance.",
+   "expect": "xnm-visual-design-review",
+   "not": "xnm-visual-hierarchy-design"
+  },
+  {
+   "id": "T-022",
+   "prompt": "People misread our toolbar icons. Define rules for the icon set and how to test that icons are understood.",
+   "expect": "xnm-iconography-design",
+   "not": "xnm-visual-design-review"
+  },
+  {
+   "id": "T-023",
+   "prompt": "Design the chart and the table for the weekly sales dashboard.",
+   "expect": "xnm-data-visualization-design",
+   "not": "xnm-ux-metrics-heart"
+  },
+  {
+   "id": "T-024",
+   "prompt": "Which metrics should we track to know whether the new onboarding works?",
+   "expect": "xnm-ux-metrics-heart",
+   "not": "xnm-data-visualization-design"
+  },
+  {
+   "id": "T-025",
+   "prompt": "We want to start a design system. Take stock of what our three products use today and propose the scope.",
+   "expect": "xnm-design-system-foundations",
+   "not": "xnm-design-system-governance"
+  },
+  {
+   "id": "T-026",
+   "prompt": "Our design system has 40 components and teams keep forking them. Set up contribution, versioning and deprecation.",
+   "expect": "xnm-design-system-governance",
+   "not": "xnm-design-system-foundations"
+  },
+  {
+   "id": "T-027",
+   "prompt": "Design the token set and naming for our new design system.",
+   "expect": "xnm-design-tokens",
+   "not": "xnm-design-system-lint"
+  },
+  {
+   "id": "T-028",
+   "prompt": "Check this Figma file for detached styles and values that are not from our design system.",
+   "expect": "xnm-design-system-lint",
+   "not": "xnm-design-tokens"
+  },
+  {
+   "id": "T-029",
+   "prompt": "Write the specification of the Select component for our design system: properties, states, keyboard, tokens.",
+   "expect": "xnm-component-spec",
+   "not": "xnm-spec-writer"
+  },
+  {
+   "id": "T-030",
+   "prompt": "Write the spec for the new refunds feature from these Figma screens, with requirement IDs.",
+   "expect": "xnm-spec-writer",
+   "not": "xnm-component-spec"
+  },
+  {
+   "id": "T-031",
+   "prompt": "Document our Button: variants, states and accessibility.",
+   "expect": "xnm-component-spec",
+   "not": "xnm-pattern-library"
+  },
+  {
+   "id": "T-032",
+   "prompt": "Every team handles deleting things differently. Write down one way to do destructive actions.",
+   "expect": "xnm-pattern-library",
+   "not": "xnm-component-spec"
+  },
+  {
+   "id": "T-033",
+   "prompt": "One system must serve three brands and a white-label customer. Decide what a theme may change and how a new theme is checked.",
+   "expect": "xnm-theming-multibrand",
+   "not": "xnm-design-tokens"
+  },
+  {
+   "id": "T-034",
+   "prompt": "Reorganise our Figma component library: files, naming, variants and properties, publishing.",
+   "expect": "xnm-design-library-structure",
+   "not": "xnm-design-system-lint"
+  },
+  {
+   "id": "T-035",
+   "prompt": "Take these Figma frames and build an HTML prototype people can type into for next week's test.",
+   "expect": "xnm-figma-to-prototype",
+   "not": "xnm-prototype-plan"
+  },
+  {
+   "id": "T-036",
+   "prompt": "We have three concepts. What should we prototype, and how rough can it be?",
+   "expect": "xnm-prototype-plan",
+   "not": "xnm-figma-to-prototype"
+  },
+  {
+   "id": "T-037",
+   "prompt": "The HTML prototype works on my laptop. Get it onto the lab's iPads so that it runs full screen without Wi-Fi.",
+   "expect": "xnm-prototype-device-packaging",
+   "not": "xnm-figma-to-prototype"
+  },
+  {
+   "id": "T-038",
+   "prompt": "Sessions start tomorrow. Check that the prototype will not break in front of participants.",
+   "expect": "xnm-prototype-test-readiness",
+   "not": "xnm-usability-test-plan"
+  },
+  {
+   "id": "T-039",
+   "prompt": "Plan a usability test of the new checkout: participants, tasks, success criteria.",
+   "expect": "xnm-usability-test-plan",
+   "not": "xnm-prototype-test-readiness"
+  },
+  {
+   "id": "T-040",
+   "prompt": "The checkout design is going to development today. Freeze it as version 2.1.",
+   "expect": "xnm-design-baseline",
+   "not": "xnm-design-change-log"
+  },
+  {
+   "id": "T-041",
+   "prompt": "List everything that changed between baseline 2.0 and 2.1 of the checkout design, with the reasons.",
+   "expect": "xnm-design-change-log",
+   "not": "xnm-design-baseline"
+  },
+  {
+   "id": "T-042",
+   "prompt": "What is different in the Figma file since the version we signed off last month?",
+   "expect": "xnm-design-change-log",
+   "not": "xnm-design-build-parity"
+  },
+  {
+   "id": "T-043",
+   "prompt": "Compare the staging build with the Figma design and list the deviations.",
+   "expect": "xnm-design-build-parity",
+   "not": "xnm-design-change-log"
+  },
+  {
+   "id": "T-044",
+   "prompt": "Make release notes for design baseline 2.1 that I can export from Figma as a PDF, and highlight the changes on the frames.",
+   "expect": "xnm-design-release-notes",
+   "not": "xnm-review-publisher"
+  },
+  {
+   "id": "T-045",
+   "prompt": "The review findings are approved. Put them into Figma as annotations and into the tracker.",
+   "expect": "xnm-review-publisher",
+   "not": "xnm-design-release-notes"
+  },
+  {
+   "id": "T-046",
+   "prompt": "Save a named version of this design and record what it contains.",
+   "expect": "xnm-design-baseline",
+   "not": "xnm-design-release-notes"
+  }
+ ]
+}

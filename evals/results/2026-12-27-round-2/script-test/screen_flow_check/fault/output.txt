@@ -1,0 +1,7 @@
+# Screen flow check: Theatre tickets 1.4
+
+7 frames, 11 links, 1 starts, 1 marked ends: 1 problems.
+
+| # | Kind | Where | Finding |
+|---|---|---|---|
+| 1 | closed loop | Seat just taken / message (5:4), Similar seats / list (5:5) | A path leads into these frames, they lead only to each other, and none is marked as an end. |

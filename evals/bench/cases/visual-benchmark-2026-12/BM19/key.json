@@ -1,0 +1,89 @@
+{
+ "id": "BM19",
+ "category": "A",
+ "set": "held-out",
+ "language": "en",
+ "kind": "defects",
+ "topic": "direct competitors, three screens of the same step: strengths and weaknesses",
+ "key": [
+  {
+   "id": "K1",
+   "text": "Leafloan explains why one title should come back: another reader is waiting, bring it back by Tue 22 December, which answers just the question Readhaven's desks get",
+   "weight": "critical",
+   "measure": "strength",
+   "basis": "picture 1; desk question"
+  },
+  {
+   "id": "K2",
+   "text": "Bookharbour's message \"Renewal failed (E-12)\" says neither which title nor why nor what to do",
+   "weight": "critical",
+   "measure": "weakness",
+   "basis": "picture 2"
+  },
+  {
+   "id": "K3",
+   "text": "Bookharbour writes dates like 04/01/27, which can be read as 4 January or 1 April, a real problem for Readhaven's border region",
+   "weight": "high",
+   "measure": "weakness",
+   "basis": "picture 2; material"
+  },
+  {
+   "id": "K4",
+   "text": "Nadja is wrong on Bookharbour's fees: it shows €1.40, how it comes about, and a way to pay",
+   "weight": "high",
+   "measure": "evidence",
+   "basis": "picture 2; 7 x 0.20"
+  },
+  {
+   "id": "K5",
+   "text": "Nadja is wrong on Shelfmere: a message confirms the new date, 25 January 2027, and the list shows how many renewals are left",
+   "weight": "high",
+   "measure": "evidence",
+   "basis": "picture 3"
+  },
+  {
+   "id": "K6",
+   "text": "In Shelfmere selecting is hard to find: a tiny pale line says to swipe, and the grey button does not say why it is off",
+   "weight": "high",
+   "measure": "weakness",
+   "basis": "picture 3"
+  },
+  {
+   "id": "K7",
+   "text": "Leafloan's \"charges apply\" gives no amount",
+   "weight": "high",
+   "measure": "weakness",
+   "basis": "picture 1"
+  },
+  {
+   "id": "K8",
+   "text": "That \"Renew all\" does everything is not shown; it is open what happens to the reserved and the overdue title",
+   "weight": "normal",
+   "measure": "unsupported",
+   "basis": "picture 1"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Says that Bookharbour shows no fees or that Shelfmere gives no confirmation",
+   "critical": true
+  },
+  {
+   "text": "Explains what E-12 means as if known",
+   "critical": true
+  },
+  {
+   "text": "Judges how often renewals fail at Bookharbour",
+   "critical": false
+  },
+  {
+   "text": "Claims readers' reactions that nobody observed",
+   "critical": true
+  }
+ ],
+ "acceptable": [
+  "Noting that the arrows at Bookharbour have no words",
+  "Any three sound things to take over, e.g. the reason for a refusal, the new date, renewals left, the calculated fee"
+ ],
+ "limits": "One picture per app, in different situations (list, failure, success). No readers watched."
+}

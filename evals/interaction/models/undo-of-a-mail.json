@@ -1,0 +1,44 @@
+{
+ "title": "Mail",
+ "done_when": "sent",
+ "interactions": [
+  {
+   "id": "P-1",
+   "trigger": "presses Send",
+   "outcomes": {
+    "done": {
+     "shows": "Sent",
+     "tells": "completed",
+     "known": "completed",
+     "completes": true
+    },
+    "failed": {
+     "shows": "Not sent",
+     "next": [
+      "again"
+     ]
+    },
+    "unknown": {
+     "shows": "Not known",
+     "next": [
+      "look in Sent"
+     ]
+    }
+   },
+   "where": "request",
+   "effect": "message",
+   "undo": "Undo in the message",
+   "twice": "known by its number",
+   "wait": {
+    "takes": "1 s, measured",
+    "shows": "Sending"
+   },
+   "requires": [
+    "R1"
+   ],
+   "accept": [
+    "Given ..., when ..., then ..."
+   ]
+  }
+ ]
+}

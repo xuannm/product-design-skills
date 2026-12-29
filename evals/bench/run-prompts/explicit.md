@@ -1,0 +1,1 @@
+Write replies to {n} separate messages from designers. A library of skills is installed in {skills}. For each message the field `skill` names the skill that was chosen: read its SKILL.md and the files it tells you to read for this message, and follow it. If it is a pack, find in it which general skill it goes with, and use both.

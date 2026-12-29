@@ -1,0 +1,1517 @@
+{
+ "xnm-ab-test-plan": {
+  "plugin": "research",
+  "profile": "A",
+  "case_folders": 1,
+  "bench_cases": 0,
+  "routing_requests": 1,
+  "runs_stored": 6,
+  "configurations": [
+   "with-library",
+   "without-library"
+  ],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "2026-12-27"
+ },
+ "xnm-behavior-analytics-review": {
+  "plugin": "research",
+  "profile": "A",
+  "case_folders": 0,
+  "bench_cases": 1,
+  "routing_requests": 2,
+  "runs_stored": 2,
+  "configurations": [
+   "explicit",
+   "native"
+  ],
+  "class": "Not evaluated",
+  "rests_on": "1 case (0 held-out, 1 other): better 0, level 1, worse 0; explicit against native; fewer than 3 cases",
+  "last_evaluation": "2026-12-27"
+ },
+ "xnm-card-sorting": {
+  "plugin": "research",
+  "profile": "A",
+  "case_folders": 0,
+  "bench_cases": 0,
+  "routing_requests": 0,
+  "runs_stored": 0,
+  "configurations": [],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "never"
+ },
+ "xnm-cognitive-walkthrough-goms": {
+  "plugin": "research",
+  "profile": "A",
+  "case_folders": 0,
+  "bench_cases": 0,
+  "routing_requests": 2,
+  "runs_stored": 0,
+  "configurations": [],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "never"
+ },
+ "xnm-design-benchmark-research": {
+  "plugin": "research",
+  "profile": "B",
+  "case_folders": 0,
+  "bench_cases": 1,
+  "routing_requests": 12,
+  "runs_stored": 2,
+  "configurations": [
+   "explicit",
+   "native"
+  ],
+  "class": "Not evaluated",
+  "rests_on": "1 case (0 held-out, 1 other): better 0, level 1, worse 0; explicit against native; fewer than 3 cases",
+  "last_evaluation": "2026-12-27"
+ },
+ "xnm-diary-study": {
+  "plugin": "research",
+  "profile": "A",
+  "case_folders": 0,
+  "bench_cases": 0,
+  "routing_requests": 0,
+  "runs_stored": 0,
+  "configurations": [],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "never"
+ },
+ "xnm-findings-presentation": {
+  "plugin": "research",
+  "profile": "A",
+  "case_folders": 0,
+  "bench_cases": 0,
+  "routing_requests": 5,
+  "runs_stored": 0,
+  "configurations": [],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "never"
+ },
+ "xnm-journey-map-service-blueprint": {
+  "plugin": "research",
+  "profile": "A",
+  "case_folders": 0,
+  "bench_cases": 1,
+  "routing_requests": 0,
+  "runs_stored": 2,
+  "configurations": [
+   "explicit",
+   "native"
+  ],
+  "class": "Not evaluated",
+  "rests_on": "1 case (1 held-out, 0 other): better 1, level 0, worse 0; explicit against native; fewer than 3 cases",
+  "last_evaluation": "2026-12-27"
+ },
+ "xnm-persona-jtbd": {
+  "plugin": "research",
+  "profile": "A",
+  "case_folders": 1,
+  "bench_cases": 1,
+  "routing_requests": 4,
+  "runs_stored": 2,
+  "configurations": [
+   "native",
+   "updated"
+  ],
+  "class": "Not evaluated",
+  "rests_on": "1 case (1 held-out, 0 other): better 1, level 0, worse 0; updated against native; fewer than 3 cases",
+  "last_evaluation": "2026-12-28"
+ },
+ "xnm-qualitative-analysis": {
+  "plugin": "research",
+  "profile": "A",
+  "case_folders": 1,
+  "bench_cases": 24,
+  "routing_requests": 19,
+  "runs_stored": 48,
+  "configurations": [
+   "explicit",
+   "native",
+   "updated"
+  ],
+  "class": "Helps in some conditions",
+  "rests_on": "24 cases (10 held-out, 14 other): better 6, level 16, worse 2; explicit/updated against native",
+  "last_evaluation": "2026-12-28"
+ },
+ "xnm-research-repository": {
+  "plugin": "research",
+  "profile": "A",
+  "case_folders": 0,
+  "bench_cases": 2,
+  "routing_requests": 4,
+  "runs_stored": 4,
+  "configurations": [
+   "native",
+   "updated"
+  ],
+  "class": "Not evaluated",
+  "rests_on": "2 cases (1 held-out, 1 other): better 1, level 1, worse 0; updated against native; fewer than 3 cases",
+  "last_evaluation": "2026-12-28"
+ },
+ "xnm-research-review": {
+  "plugin": "research",
+  "profile": "A",
+  "case_folders": 0,
+  "bench_cases": 25,
+  "routing_requests": 7,
+  "runs_stored": 50,
+  "configurations": [
+   "native",
+   "updated"
+  ],
+  "class": "Worse",
+  "rests_on": "25 cases (13 held-out, 12 other): better 6, level 11, worse 8; updated against native",
+  "last_evaluation": "2026-12-28"
+ },
+ "xnm-research-synthesis": {
+  "plugin": "research",
+  "profile": "A",
+  "case_folders": 0,
+  "bench_cases": 10,
+  "routing_requests": 5,
+  "runs_stored": 20,
+  "configurations": [
+   "native",
+   "updated"
+  ],
+  "class": "Helps in some conditions",
+  "rests_on": "10 cases (5 held-out, 5 other): better 2, level 7, worse 1; updated against native",
+  "last_evaluation": "2026-12-28"
+ },
+ "xnm-survey-design": {
+  "plugin": "research",
+  "profile": "A",
+  "case_folders": 0,
+  "bench_cases": 4,
+  "routing_requests": 2,
+  "runs_stored": 8,
+  "configurations": [
+   "explicit",
+   "native",
+   "updated"
+  ],
+  "class": "Helps in some conditions",
+  "rests_on": "4 cases (4 held-out, 0 other): better 1, level 3, worse 0; explicit/updated against native",
+  "last_evaluation": "2026-12-28"
+ },
+ "xnm-tree-testing": {
+  "plugin": "research",
+  "profile": "A",
+  "case_folders": 1,
+  "bench_cases": 0,
+  "routing_requests": 1,
+  "runs_stored": 6,
+  "configurations": [
+   "with-library",
+   "without-library"
+  ],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "2026-12-27"
+ },
+ "xnm-usability-test-plan": {
+  "plugin": "research",
+  "profile": "A",
+  "case_folders": 1,
+  "bench_cases": 0,
+  "routing_requests": 6,
+  "runs_stored": 9,
+  "configurations": [
+   "with-library",
+   "without-library"
+  ],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "2026-12-27"
+ },
+ "xnm-user-interviews": {
+  "plugin": "research",
+  "profile": "A",
+  "case_folders": 0,
+  "bench_cases": 4,
+  "routing_requests": 1,
+  "runs_stored": 8,
+  "configurations": [
+   "explicit",
+   "native",
+   "updated"
+  ],
+  "class": "No clear difference",
+  "rests_on": "4 cases (2 held-out, 2 other): better 0, level 4, worse 0; explicit/updated against native",
+  "last_evaluation": "2026-12-28"
+ },
+ "xnm-ux-metrics-heart": {
+  "plugin": "research",
+  "profile": "A",
+  "case_folders": 0,
+  "bench_cases": 3,
+  "routing_requests": 3,
+  "runs_stored": 6,
+  "configurations": [
+   "native",
+   "updated"
+  ],
+  "class": "Helps in some conditions",
+  "rests_on": "3 cases (2 held-out, 1 other): better 1, level 2, worse 0; updated against native",
+  "last_evaluation": "2026-12-28"
+ },
+ "xnm-ux-statistics": {
+  "plugin": "research",
+  "profile": "A",
+  "case_folders": 1,
+  "bench_cases": 3,
+  "routing_requests": 6,
+  "runs_stored": 12,
+  "configurations": [
+   "native",
+   "updated",
+   "with-library",
+   "without-library"
+  ],
+  "class": "Worse",
+  "rests_on": "3 cases (1 held-out, 2 other): better 1, level 0, worse 2; updated against native",
+  "last_evaluation": "2026-12-28"
+ },
+ "xnm": {
+  "plugin": "strategy",
+  "profile": "J",
+  "case_folders": 0,
+  "bench_cases": 0,
+  "routing_requests": 0,
+  "runs_stored": 0,
+  "configurations": [],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "never"
+ },
+ "xnm-design-workflows": {
+  "plugin": "strategy",
+  "profile": "J",
+  "case_folders": 0,
+  "bench_cases": 0,
+  "routing_requests": 36,
+  "runs_stored": 128,
+  "configurations": [
+   "native",
+   "workflows"
+  ],
+  "class": "Helps in some conditions",
+  "rests_on": "32 cases (16 held-out, 16 other): better 17, level 10, worse 5; workflows against native",
+  "last_evaluation": "2026-12-27"
+ },
+ "xnm-discovery-plan": {
+  "plugin": "strategy",
+  "profile": "B",
+  "case_folders": 0,
+  "bench_cases": 22,
+  "routing_requests": 9,
+  "runs_stored": 44,
+  "configurations": [
+   "explicit",
+   "native",
+   "updated"
+  ],
+  "class": "Helps in some conditions",
+  "rests_on": "22 cases (9 held-out, 13 other): better 9, level 11, worse 2; explicit/updated against native",
+  "last_evaluation": "2026-12-28"
+ },
+ "xnm-prioritization": {
+  "plugin": "strategy",
+  "profile": "B",
+  "case_folders": 0,
+  "bench_cases": 1,
+  "routing_requests": 5,
+  "runs_stored": 2,
+  "configurations": [
+   "explicit",
+   "native"
+  ],
+  "class": "Not evaluated",
+  "rests_on": "1 case (0 held-out, 1 other): better 0, level 1, worse 0; explicit against native; fewer than 3 cases",
+  "last_evaluation": "2026-12-27"
+ },
+ "xnm-ux-roadmap": {
+  "plugin": "strategy",
+  "profile": "B",
+  "case_folders": 0,
+  "bench_cases": 0,
+  "routing_requests": 0,
+  "runs_stored": 0,
+  "configurations": [],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "never"
+ },
+ "xnm-ux-strategy": {
+  "plugin": "strategy",
+  "profile": "B",
+  "case_folders": 0,
+  "bench_cases": 12,
+  "routing_requests": 6,
+  "runs_stored": 24,
+  "configurations": [
+   "explicit",
+   "native",
+   "updated"
+  ],
+  "class": "Helps in some conditions",
+  "rests_on": "12 cases (6 held-out, 6 other): better 5, level 7, worse 0; explicit/updated against native",
+  "last_evaluation": "2026-12-28"
+ },
+ "xnm-business-process-model": {
+  "plugin": "analysis",
+  "profile": "I",
+  "case_folders": 0,
+  "bench_cases": 0,
+  "routing_requests": 3,
+  "runs_stored": 0,
+  "configurations": [],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "never"
+ },
+ "xnm-business-rules-decision-model": {
+  "plugin": "analysis",
+  "profile": "I",
+  "case_folders": 0,
+  "bench_cases": 1,
+  "routing_requests": 1,
+  "runs_stored": 2,
+  "configurations": [
+   "explicit",
+   "native"
+  ],
+  "class": "Not evaluated",
+  "rests_on": "1 case (0 held-out, 1 other): better 0, level 1, worse 0; explicit against native; fewer than 3 cases",
+  "last_evaluation": "2026-12-27"
+ },
+ "xnm-domain-model": {
+  "plugin": "analysis",
+  "profile": "I",
+  "case_folders": 0,
+  "bench_cases": 1,
+  "routing_requests": 1,
+  "runs_stored": 2,
+  "configurations": [
+   "explicit",
+   "native"
+  ],
+  "class": "Not evaluated",
+  "rests_on": "1 case (0 held-out, 1 other): better 0, level 1, worse 0; explicit against native; fewer than 3 cases",
+  "last_evaluation": "2026-12-27"
+ },
+ "xnm-nonfunctional-requirements": {
+  "plugin": "analysis",
+  "profile": "I",
+  "case_folders": 0,
+  "bench_cases": 1,
+  "routing_requests": 0,
+  "runs_stored": 2,
+  "configurations": [
+   "explicit",
+   "native"
+  ],
+  "class": "Not evaluated",
+  "rests_on": "1 case (1 held-out, 0 other): better 1, level 0, worse 0; explicit against native; fewer than 3 cases",
+  "last_evaluation": "2026-12-27"
+ },
+ "xnm-requirements-analysis": {
+  "plugin": "analysis",
+  "profile": "I",
+  "case_folders": 1,
+  "bench_cases": 0,
+  "routing_requests": 15,
+  "runs_stored": 0,
+  "configurations": [],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "never"
+ },
+ "xnm-sequence-model": {
+  "plugin": "analysis",
+  "profile": "I",
+  "case_folders": 0,
+  "bench_cases": 0,
+  "routing_requests": 0,
+  "runs_stored": 0,
+  "configurations": [],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "never"
+ },
+ "xnm-state-machine-model": {
+  "plugin": "analysis",
+  "profile": "I",
+  "case_folders": 1,
+  "bench_cases": 0,
+  "routing_requests": 1,
+  "runs_stored": 6,
+  "configurations": [
+   "with-library",
+   "without-library"
+  ],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "2026-12-27"
+ },
+ "xnm-use-case-model": {
+  "plugin": "analysis",
+  "profile": "I",
+  "case_folders": 0,
+  "bench_cases": 0,
+  "routing_requests": 1,
+  "runs_stored": 0,
+  "configurations": [],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "never"
+ },
+ "xnm-content-strategy": {
+  "plugin": "design",
+  "profile": "F",
+  "case_folders": 0,
+  "bench_cases": 0,
+  "routing_requests": 1,
+  "runs_stored": 0,
+  "configurations": [],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "never"
+ },
+ "xnm-design-thinking-plan": {
+  "plugin": "design",
+  "profile": "C",
+  "case_folders": 0,
+  "bench_cases": 0,
+  "routing_requests": 0,
+  "runs_stored": 0,
+  "configurations": [],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "never"
+ },
+ "xnm-figma-production": {
+  "plugin": "design",
+  "profile": "D",
+  "case_folders": 0,
+  "bench_cases": 32,
+  "routing_requests": 10,
+  "runs_stored": 4,
+  "configurations": [
+   "native",
+   "updated"
+  ],
+  "class": "Not evaluated",
+  "rests_on": "2 cases (1 held-out, 1 other): better 0, level 2, worse 0; updated against native; fewer than 3 cases",
+  "last_evaluation": "2026-12-28"
+ },
+ "xnm-figma-to-prototype": {
+  "plugin": "design",
+  "profile": "D",
+  "case_folders": 3,
+  "bench_cases": 0,
+  "routing_requests": 9,
+  "runs_stored": 0,
+  "configurations": [],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "never"
+ },
+ "xnm-ideation": {
+  "plugin": "design",
+  "profile": "C",
+  "case_folders": 0,
+  "bench_cases": 3,
+  "routing_requests": 2,
+  "runs_stored": 6,
+  "configurations": [
+   "explicit",
+   "native"
+  ],
+  "class": "Helps in some conditions",
+  "rests_on": "3 cases (2 held-out, 1 other): better 2, level 0, worse 1; explicit against native",
+  "last_evaluation": "2026-12-27"
+ },
+ "xnm-information-architecture": {
+  "plugin": "design",
+  "profile": "D",
+  "case_folders": 1,
+  "bench_cases": 0,
+  "routing_requests": 4,
+  "runs_stored": 6,
+  "configurations": [
+   "with-library",
+   "without-library"
+  ],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "2026-12-27"
+ },
+ "xnm-prototype-device-packaging": {
+  "plugin": "design",
+  "profile": "D",
+  "case_folders": 3,
+  "bench_cases": 0,
+  "routing_requests": 1,
+  "runs_stored": 0,
+  "configurations": [],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "never"
+ },
+ "xnm-prototype-plan": {
+  "plugin": "design",
+  "profile": "D",
+  "case_folders": 0,
+  "bench_cases": 0,
+  "routing_requests": 7,
+  "runs_stored": 0,
+  "configurations": [],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "never"
+ },
+ "xnm-prototype-test-readiness": {
+  "plugin": "design",
+  "profile": "D",
+  "case_folders": 2,
+  "bench_cases": 0,
+  "routing_requests": 3,
+  "runs_stored": 0,
+  "configurations": [],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "never"
+ },
+ "xnm-technical-input-to-design": {
+  "plugin": "design",
+  "profile": "G",
+  "case_folders": 0,
+  "bench_cases": 2,
+  "routing_requests": 11,
+  "runs_stored": 4,
+  "configurations": [
+   "native",
+   "updated"
+  ],
+  "class": "Not evaluated",
+  "rests_on": "2 cases (2 held-out, 0 other): better 0, level 2, worse 0; updated against native; fewer than 3 cases",
+  "last_evaluation": "2026-12-28"
+ },
+ "xnm-workshop-plan": {
+  "plugin": "design",
+  "profile": "C",
+  "case_folders": 0,
+  "bench_cases": 1,
+  "routing_requests": 0,
+  "runs_stored": 2,
+  "configurations": [
+   "explicit",
+   "native"
+  ],
+  "class": "Not evaluated",
+  "rests_on": "1 case (0 held-out, 1 other): better 0, level 1, worse 0; explicit against native; fewer than 3 cases",
+  "last_evaluation": "2026-12-27"
+ },
+ "xnm-form-design": {
+  "plugin": "interaction",
+  "profile": "D",
+  "case_folders": 1,
+  "bench_cases": 8,
+  "routing_requests": 13,
+  "runs_stored": 16,
+  "configurations": [
+   "native",
+   "updated"
+  ],
+  "class": "Worse",
+  "rests_on": "8 cases (4 held-out, 4 other): better 1, level 5, worse 2; updated against native",
+  "last_evaluation": "2026-12-28"
+ },
+ "xnm-input-and-gesture-design": {
+  "plugin": "interaction",
+  "profile": "D",
+  "case_folders": 0,
+  "bench_cases": 1,
+  "routing_requests": 1,
+  "runs_stored": 2,
+  "configurations": [
+   "explicit",
+   "native"
+  ],
+  "class": "Not evaluated",
+  "rests_on": "1 case (0 held-out, 1 other): better 0, level 0, worse 1; explicit against native; fewer than 3 cases",
+  "last_evaluation": "2026-12-27"
+ },
+ "xnm-interaction-flow-design": {
+  "plugin": "interaction",
+  "profile": "D",
+  "case_folders": 0,
+  "bench_cases": 28,
+  "routing_requests": 32,
+  "runs_stored": 56,
+  "configurations": [
+   "explicit",
+   "native",
+   "updated"
+  ],
+  "class": "Helps in some conditions",
+  "rests_on": "28 cases (12 held-out, 16 other): better 7, level 21, worse 0; explicit/updated against native",
+  "last_evaluation": "2026-12-28"
+ },
+ "xnm-microinteraction-design": {
+  "plugin": "interaction",
+  "profile": "D",
+  "case_folders": 0,
+  "bench_cases": 0,
+  "routing_requests": 3,
+  "runs_stored": 0,
+  "configurations": [],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "never"
+ },
+ "xnm-motion-design-spec": {
+  "plugin": "interaction",
+  "profile": "D",
+  "case_folders": 0,
+  "bench_cases": 0,
+  "routing_requests": 1,
+  "runs_stored": 0,
+  "configurations": [],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "never"
+ },
+ "xnm-notification-design": {
+  "plugin": "interaction",
+  "profile": "D",
+  "case_folders": 0,
+  "bench_cases": 1,
+  "routing_requests": 2,
+  "runs_stored": 2,
+  "configurations": [
+   "explicit",
+   "native"
+  ],
+  "class": "Not evaluated",
+  "rests_on": "1 case (1 held-out, 0 other): better 0, level 0, worse 1; explicit against native; fewer than 3 cases",
+  "last_evaluation": "2026-12-27"
+ },
+ "xnm-onboarding-design": {
+  "plugin": "interaction",
+  "profile": "D",
+  "case_folders": 0,
+  "bench_cases": 4,
+  "routing_requests": 4,
+  "runs_stored": 8,
+  "configurations": [
+   "explicit",
+   "native",
+   "updated"
+  ],
+  "class": "Helps in some conditions",
+  "rests_on": "4 cases (2 held-out, 2 other): better 1, level 3, worse 0; explicit/updated against native",
+  "last_evaluation": "2026-12-28"
+ },
+ "xnm-states-and-feedback-design": {
+  "plugin": "interaction",
+  "profile": "D",
+  "case_folders": 1,
+  "bench_cases": 7,
+  "routing_requests": 13,
+  "runs_stored": 20,
+  "configurations": [
+   "native",
+   "updated",
+   "with-library",
+   "without-library"
+  ],
+  "class": "Worse",
+  "rests_on": "7 cases (3 held-out, 4 other): better 0, level 6, worse 1; updated against native",
+  "last_evaluation": "2026-12-28"
+ },
+ "xnm-art-direction": {
+  "plugin": "ui",
+  "profile": "E",
+  "case_folders": 0,
+  "bench_cases": 0,
+  "routing_requests": 6,
+  "runs_stored": 0,
+  "configurations": [],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "never"
+ },
+ "xnm-color-system": {
+  "plugin": "ui",
+  "profile": "E",
+  "case_folders": 0,
+  "bench_cases": 1,
+  "routing_requests": 2,
+  "runs_stored": 2,
+  "configurations": [
+   "explicit",
+   "native"
+  ],
+  "class": "Not evaluated",
+  "rests_on": "1 case (0 held-out, 1 other): better 0, level 1, worse 0; explicit against native; fewer than 3 cases",
+  "last_evaluation": "2026-12-27"
+ },
+ "xnm-data-visualization-design": {
+  "plugin": "ui",
+  "profile": "E",
+  "case_folders": 0,
+  "bench_cases": 5,
+  "routing_requests": 16,
+  "runs_stored": 10,
+  "configurations": [
+   "explicit",
+   "native",
+   "updated"
+  ],
+  "class": "Worse",
+  "rests_on": "5 cases (2 held-out, 3 other): better 0, level 4, worse 1; explicit/updated against native",
+  "last_evaluation": "2026-12-28"
+ },
+ "xnm-iconography-design": {
+  "plugin": "ui",
+  "profile": "E",
+  "case_folders": 0,
+  "bench_cases": 0,
+  "routing_requests": 1,
+  "runs_stored": 0,
+  "configurations": [],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "never"
+ },
+ "xnm-layout-grid-design": {
+  "plugin": "ui",
+  "profile": "E",
+  "case_folders": 0,
+  "bench_cases": 0,
+  "routing_requests": 4,
+  "runs_stored": 0,
+  "configurations": [],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "never"
+ },
+ "xnm-responsive-adaptive-design": {
+  "plugin": "ui",
+  "profile": "E",
+  "case_folders": 0,
+  "bench_cases": 3,
+  "routing_requests": 3,
+  "runs_stored": 6,
+  "configurations": [
+   "explicit",
+   "native",
+   "updated"
+  ],
+  "class": "No clear difference",
+  "rests_on": "3 cases (2 held-out, 1 other): better 0, level 3, worse 0; explicit/updated against native",
+  "last_evaluation": "2026-12-28"
+ },
+ "xnm-typography-system": {
+  "plugin": "ui",
+  "profile": "E",
+  "case_folders": 0,
+  "bench_cases": 1,
+  "routing_requests": 2,
+  "runs_stored": 2,
+  "configurations": [
+   "explicit",
+   "native"
+  ],
+  "class": "Not evaluated",
+  "rests_on": "1 case (1 held-out, 0 other): better 1, level 0, worse 0; explicit against native; fewer than 3 cases",
+  "last_evaluation": "2026-12-27"
+ },
+ "xnm-visual-hierarchy-design": {
+  "plugin": "ui",
+  "profile": "E",
+  "case_folders": 0,
+  "bench_cases": 0,
+  "routing_requests": 14,
+  "runs_stored": 0,
+  "configurations": [],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "never"
+ },
+ "xnm-component-spec": {
+  "plugin": "design-system",
+  "profile": "G",
+  "case_folders": 0,
+  "bench_cases": 7,
+  "routing_requests": 11,
+  "runs_stored": 14,
+  "configurations": [
+   "explicit",
+   "native",
+   "updated"
+  ],
+  "class": "Worse",
+  "rests_on": "7 cases (3 held-out, 4 other): better 0, level 6, worse 1; explicit/updated against native",
+  "last_evaluation": "2026-12-28"
+ },
+ "xnm-concept-to-system": {
+  "plugin": "design-system",
+  "profile": "G",
+  "case_folders": 0,
+  "bench_cases": 5,
+  "routing_requests": 8,
+  "runs_stored": 10,
+  "configurations": [
+   "native",
+   "updated"
+  ],
+  "class": "Helps in some conditions",
+  "rests_on": "5 cases (2 held-out, 3 other): better 3, level 0, worse 2; updated against native",
+  "last_evaluation": "2026-12-28"
+ },
+ "xnm-design-library-structure": {
+  "plugin": "design-system",
+  "profile": "G",
+  "case_folders": 0,
+  "bench_cases": 1,
+  "routing_requests": 4,
+  "runs_stored": 2,
+  "configurations": [
+   "native",
+   "updated"
+  ],
+  "class": "Not evaluated",
+  "rests_on": "1 case (0 held-out, 1 other): better 0, level 1, worse 0; updated against native; fewer than 3 cases",
+  "last_evaluation": "2026-12-28"
+ },
+ "xnm-design-system-foundations": {
+  "plugin": "design-system",
+  "profile": "G",
+  "case_folders": 0,
+  "bench_cases": 4,
+  "routing_requests": 6,
+  "runs_stored": 8,
+  "configurations": [
+   "native",
+   "updated"
+  ],
+  "class": "Helps in some conditions",
+  "rests_on": "4 cases (2 held-out, 2 other): better 4, level 0, worse 0; updated against native",
+  "last_evaluation": "2026-12-28"
+ },
+ "xnm-design-system-governance": {
+  "plugin": "design-system",
+  "profile": "G",
+  "case_folders": 0,
+  "bench_cases": 8,
+  "routing_requests": 10,
+  "runs_stored": 16,
+  "configurations": [
+   "explicit",
+   "native",
+   "updated"
+  ],
+  "class": "Helps in some conditions",
+  "rests_on": "8 cases (3 held-out, 5 other): better 2, level 5, worse 1; explicit/updated against native",
+  "last_evaluation": "2026-12-28"
+ },
+ "xnm-design-tokens": {
+  "plugin": "design-system",
+  "profile": "G",
+  "case_folders": 1,
+  "bench_cases": 12,
+  "routing_requests": 11,
+  "runs_stored": 30,
+  "configurations": [
+   "explicit",
+   "native",
+   "updated",
+   "with-library",
+   "without-library"
+  ],
+  "class": "Helps in some conditions",
+  "rests_on": "12 cases (5 held-out, 7 other): better 3, level 9, worse 0; explicit/updated against native",
+  "last_evaluation": "2026-12-28"
+ },
+ "xnm-pattern-library": {
+  "plugin": "design-system",
+  "profile": "G",
+  "case_folders": 0,
+  "bench_cases": 2,
+  "routing_requests": 2,
+  "runs_stored": 4,
+  "configurations": [
+   "explicit",
+   "native",
+   "updated"
+  ],
+  "class": "Not evaluated",
+  "rests_on": "2 cases (2 held-out, 0 other): better 1, level 1, worse 0; explicit/updated against native; fewer than 3 cases",
+  "last_evaluation": "2026-12-28"
+ },
+ "xnm-theming-multibrand": {
+  "plugin": "design-system",
+  "profile": "G",
+  "case_folders": 0,
+  "bench_cases": 4,
+  "routing_requests": 4,
+  "runs_stored": 8,
+  "configurations": [
+   "explicit",
+   "native",
+   "updated"
+  ],
+  "class": "Helps in some conditions",
+  "rests_on": "4 cases (3 held-out, 1 other): better 1, level 3, worse 0; explicit/updated against native",
+  "last_evaluation": "2026-12-28"
+ },
+ "xnm-figma-english-editor": {
+  "plugin": "ux-writing",
+  "profile": "F",
+  "case_folders": 0,
+  "bench_cases": 0,
+  "routing_requests": 2,
+  "runs_stored": 0,
+  "configurations": [],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "never"
+ },
+ "xnm-ux-writing": {
+  "plugin": "ux-writing",
+  "profile": "F",
+  "case_folders": 1,
+  "bench_cases": 0,
+  "routing_requests": 16,
+  "runs_stored": 0,
+  "configurations": [],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "never"
+ },
+ "xnm-writing-review": {
+  "plugin": "ux-writing",
+  "profile": "F",
+  "case_folders": 0,
+  "bench_cases": 1,
+  "routing_requests": 10,
+  "runs_stored": 2,
+  "configurations": [
+   "explicit",
+   "native"
+  ],
+  "class": "Not evaluated",
+  "rests_on": "1 case (1 held-out, 0 other): better 0, level 1, worse 0; explicit against native; fewer than 3 cases",
+  "last_evaluation": "2026-12-27"
+ },
+ "xnm-abnormal-case-finder": {
+  "plugin": "spec",
+  "profile": "G",
+  "case_folders": 1,
+  "bench_cases": 3,
+  "routing_requests": 26,
+  "runs_stored": 12,
+  "configurations": [
+   "native",
+   "updated",
+   "with-library",
+   "without-library"
+  ],
+  "class": "Helps in some conditions",
+  "rests_on": "3 cases (2 held-out, 1 other): better 2, level 1, worse 0; updated against native",
+  "last_evaluation": "2026-12-28"
+ },
+ "xnm-design-baseline": {
+  "plugin": "spec",
+  "profile": "G",
+  "case_folders": 2,
+  "bench_cases": 0,
+  "routing_requests": 9,
+  "runs_stored": 0,
+  "configurations": [],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "never"
+ },
+ "xnm-design-change-log": {
+  "plugin": "spec",
+  "profile": "G",
+  "case_folders": 2,
+  "bench_cases": 0,
+  "routing_requests": 5,
+  "runs_stored": 0,
+  "configurations": [],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "never"
+ },
+ "xnm-design-decision-record": {
+  "plugin": "spec",
+  "profile": "I",
+  "case_folders": 0,
+  "bench_cases": 1,
+  "routing_requests": 2,
+  "runs_stored": 2,
+  "configurations": [
+   "explicit",
+   "native"
+  ],
+  "class": "Not evaluated",
+  "rests_on": "1 case (1 held-out, 0 other): better 0, level 0, worse 1; explicit against native; fewer than 3 cases",
+  "last_evaluation": "2026-12-27"
+ },
+ "xnm-design-release-notes": {
+  "plugin": "spec",
+  "profile": "G",
+  "case_folders": 2,
+  "bench_cases": 0,
+  "routing_requests": 1,
+  "runs_stored": 0,
+  "configurations": [],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "never"
+ },
+ "xnm-spec-traceability": {
+  "plugin": "spec",
+  "profile": "G",
+  "case_folders": 2,
+  "bench_cases": 0,
+  "routing_requests": 7,
+  "runs_stored": 34,
+  "configurations": [
+   "new",
+   "none",
+   "old",
+   "with-library",
+   "without-library"
+  ],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "2026-12-27"
+ },
+ "xnm-spec-writer": {
+  "plugin": "spec",
+  "profile": "G",
+  "case_folders": 1,
+  "bench_cases": 1,
+  "routing_requests": 11,
+  "runs_stored": 2,
+  "configurations": [
+   "native",
+   "updated"
+  ],
+  "class": "Not evaluated",
+  "rests_on": "1 case (1 held-out, 0 other): better 1, level 0, worse 0; updated against native; fewer than 3 cases",
+  "last_evaluation": "2026-12-28"
+ },
+ "xnm-use-case-writer": {
+  "plugin": "spec",
+  "profile": "G",
+  "case_folders": 0,
+  "bench_cases": 0,
+  "routing_requests": 6,
+  "runs_stored": 0,
+  "configurations": [],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "never"
+ },
+ "xnm-accessibility-review": {
+  "plugin": "review",
+  "profile": "H",
+  "case_folders": 1,
+  "bench_cases": 3,
+  "routing_requests": 9,
+  "runs_stored": 22,
+  "configurations": [
+   "explicit",
+   "native",
+   "with-library",
+   "without-library"
+  ],
+  "class": "Helps in some conditions",
+  "rests_on": "3 cases (0 held-out, 3 other): better 2, level 1, worse 0; explicit against native",
+  "last_evaluation": "2026-12-27"
+ },
+ "xnm-ai-experience-review": {
+  "plugin": "review",
+  "profile": "H",
+  "case_folders": 0,
+  "bench_cases": 1,
+  "routing_requests": 0,
+  "runs_stored": 2,
+  "configurations": [
+   "native",
+   "updated"
+  ],
+  "class": "Not evaluated",
+  "rests_on": "1 case (1 held-out, 0 other): better 0, level 1, worse 0; updated against native; fewer than 3 cases",
+  "last_evaluation": "2026-12-28"
+ },
+ "xnm-browser-check": {
+  "plugin": "review",
+  "profile": "H",
+  "case_folders": 0,
+  "bench_cases": 0,
+  "routing_requests": 4,
+  "runs_stored": 0,
+  "configurations": [],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "never"
+ },
+ "xnm-conversion-review": {
+  "plugin": "review",
+  "profile": "H",
+  "case_folders": 1,
+  "bench_cases": 2,
+  "routing_requests": 8,
+  "runs_stored": 4,
+  "configurations": [
+   "native",
+   "updated"
+  ],
+  "class": "Not evaluated",
+  "rests_on": "2 cases (1 held-out, 1 other): better 1, level 0, worse 1; updated against native; fewer than 3 cases",
+  "last_evaluation": "2026-12-28"
+ },
+ "xnm-design-build-parity": {
+  "plugin": "review",
+  "profile": "H",
+  "case_folders": 0,
+  "bench_cases": 1,
+  "routing_requests": 15,
+  "runs_stored": 2,
+  "configurations": [
+   "explicit",
+   "native"
+  ],
+  "class": "Not evaluated",
+  "rests_on": "1 case (0 held-out, 1 other): better 0, level 0, worse 1; explicit against native; fewer than 3 cases",
+  "last_evaluation": "2026-12-27"
+ },
+ "xnm-design-critique-session": {
+  "plugin": "review",
+  "profile": "H",
+  "case_folders": 0,
+  "bench_cases": 0,
+  "routing_requests": 1,
+  "runs_stored": 0,
+  "configurations": [],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "never"
+ },
+ "xnm-design-system-lint": {
+  "plugin": "review",
+  "profile": "H",
+  "case_folders": 0,
+  "bench_cases": 3,
+  "routing_requests": 7,
+  "runs_stored": 6,
+  "configurations": [
+   "explicit",
+   "native",
+   "updated"
+  ],
+  "class": "No clear difference",
+  "rests_on": "3 cases (1 held-out, 2 other): better 0, level 3, worse 0; explicit/updated against native",
+  "last_evaluation": "2026-12-28"
+ },
+ "xnm-email-review": {
+  "plugin": "review",
+  "profile": "H",
+  "case_folders": 0,
+  "bench_cases": 0,
+  "routing_requests": 0,
+  "runs_stored": 0,
+  "configurations": [],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "never"
+ },
+ "xnm-heuristic-evaluation": {
+  "plugin": "review",
+  "profile": "H",
+  "case_folders": 1,
+  "bench_cases": 3,
+  "routing_requests": 25,
+  "runs_stored": 6,
+  "configurations": [
+   "explicit",
+   "native"
+  ],
+  "class": "No clear difference",
+  "rests_on": "3 cases (0 held-out, 3 other): better 0, level 3, worse 0; explicit against native",
+  "last_evaluation": "2026-12-27"
+ },
+ "xnm-intranet-review": {
+  "plugin": "review",
+  "profile": "H",
+  "case_folders": 0,
+  "bench_cases": 0,
+  "routing_requests": 0,
+  "runs_stored": 0,
+  "configurations": [],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "never"
+ },
+ "xnm-mobile-app-audit": {
+  "plugin": "review",
+  "profile": "H",
+  "case_folders": 3,
+  "bench_cases": 0,
+  "routing_requests": 8,
+  "runs_stored": 6,
+  "configurations": [
+   "with-library",
+   "without-library"
+  ],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "2026-12-27"
+ },
+ "xnm-navigation-review": {
+  "plugin": "review",
+  "profile": "H",
+  "case_folders": 0,
+  "bench_cases": 3,
+  "routing_requests": 1,
+  "runs_stored": 6,
+  "configurations": [
+   "explicit",
+   "native",
+   "updated"
+  ],
+  "class": "No clear difference",
+  "rests_on": "3 cases (2 held-out, 1 other): better 0, level 3, worse 0; explicit/updated against native",
+  "last_evaluation": "2026-12-28"
+ },
+ "xnm-persuasive-design-review": {
+  "plugin": "review",
+  "profile": "H",
+  "case_folders": 1,
+  "bench_cases": 0,
+  "routing_requests": 3,
+  "runs_stored": 0,
+  "configurations": [],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "never"
+ },
+ "xnm-review-orchestrator": {
+  "plugin": "review",
+  "profile": "J",
+  "case_folders": 0,
+  "bench_cases": 3,
+  "routing_requests": 29,
+  "runs_stored": 6,
+  "configurations": [
+   "explicit",
+   "native"
+  ],
+  "class": "No clear difference",
+  "rests_on": "3 cases (0 held-out, 3 other): better 0, level 3, worse 0; explicit against native",
+  "last_evaluation": "2026-12-27"
+ },
+ "xnm-review-publisher": {
+  "plugin": "review",
+  "profile": "H",
+  "case_folders": 1,
+  "bench_cases": 0,
+  "routing_requests": 2,
+  "runs_stored": 0,
+  "configurations": [],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "never"
+ },
+ "xnm-rtl-ltr-bidi-review": {
+  "plugin": "review",
+  "profile": "F",
+  "case_folders": 0,
+  "bench_cases": 1,
+  "routing_requests": 0,
+  "runs_stored": 2,
+  "configurations": [
+   "explicit",
+   "native"
+  ],
+  "class": "Not evaluated",
+  "rests_on": "1 case (0 held-out, 1 other): better 0, level 1, worse 0; explicit against native; fewer than 3 cases",
+  "last_evaluation": "2026-12-27"
+ },
+ "xnm-search-ux-review": {
+  "plugin": "review",
+  "profile": "H",
+  "case_folders": 0,
+  "bench_cases": 8,
+  "routing_requests": 2,
+  "runs_stored": 16,
+  "configurations": [
+   "explicit",
+   "native",
+   "updated"
+  ],
+  "class": "Helps in some conditions",
+  "rests_on": "8 cases (4 held-out, 4 other): better 3, level 4, worse 1; explicit/updated against native",
+  "last_evaluation": "2026-12-28"
+ },
+ "xnm-social-content-review": {
+  "plugin": "review",
+  "profile": "H",
+  "case_folders": 0,
+  "bench_cases": 0,
+  "routing_requests": 0,
+  "runs_stored": 0,
+  "configurations": [],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "never"
+ },
+ "xnm-ui-pixel-qa": {
+  "plugin": "review",
+  "profile": "H",
+  "case_folders": 0,
+  "bench_cases": 0,
+  "routing_requests": 1,
+  "runs_stored": 0,
+  "configurations": [],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "never"
+ },
+ "xnm-visual-design-review": {
+  "plugin": "review",
+  "profile": "H",
+  "case_folders": 0,
+  "bench_cases": 0,
+  "routing_requests": 31,
+  "runs_stored": 0,
+  "configurations": [],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "never"
+ },
+ "xnm-web-audit": {
+  "plugin": "review",
+  "profile": "H",
+  "case_folders": 4,
+  "bench_cases": 0,
+  "routing_requests": 15,
+  "runs_stored": 10,
+  "configurations": [
+   "with-library",
+   "without-library"
+  ],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "2026-12-27"
+ },
+ "xnm-young-users-review": {
+  "plugin": "review",
+  "profile": "H",
+  "case_folders": 0,
+  "bench_cases": 0,
+  "routing_requests": 0,
+  "runs_stored": 0,
+  "configurations": [],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "never"
+ },
+ "xnm-saas-pack": {
+  "plugin": "packs",
+  "profile": "J",
+  "case_folders": 0,
+  "bench_cases": 0,
+  "routing_requests": 0,
+  "runs_stored": 0,
+  "configurations": [],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "never"
+ },
+ "xnm-fintech-pack": {
+  "plugin": "packs",
+  "profile": "J",
+  "case_folders": 0,
+  "bench_cases": 1,
+  "routing_requests": 0,
+  "runs_stored": 2,
+  "configurations": [
+   "explicit",
+   "native"
+  ],
+  "class": "Not evaluated",
+  "rests_on": "1 case (0 held-out, 1 other): better 0, level 0, worse 1; explicit against native; fewer than 3 cases",
+  "last_evaluation": "2026-12-27"
+ },
+ "xnm-ecommerce-pack": {
+  "plugin": "packs",
+  "profile": "J",
+  "case_folders": 0,
+  "bench_cases": 1,
+  "routing_requests": 0,
+  "runs_stored": 2,
+  "configurations": [
+   "explicit",
+   "native"
+  ],
+  "class": "Not evaluated",
+  "rests_on": "1 case (0 held-out, 1 other): better 0, level 1, worse 0; explicit against native; fewer than 3 cases",
+  "last_evaluation": "2026-12-27"
+ },
+ "xnm-health-pack": {
+  "plugin": "packs",
+  "profile": "J",
+  "case_folders": 0,
+  "bench_cases": 1,
+  "routing_requests": 0,
+  "runs_stored": 2,
+  "configurations": [
+   "explicit",
+   "native"
+  ],
+  "class": "Not evaluated",
+  "rests_on": "1 case (1 held-out, 0 other): better 0, level 1, worse 0; explicit against native; fewer than 3 cases",
+  "last_evaluation": "2026-12-27"
+ },
+ "xnm-privacy-pack": {
+  "plugin": "packs",
+  "profile": "J",
+  "case_folders": 0,
+  "bench_cases": 1,
+  "routing_requests": 0,
+  "runs_stored": 2,
+  "configurations": [
+   "explicit",
+   "native"
+  ],
+  "class": "Not evaluated",
+  "rests_on": "1 case (1 held-out, 0 other): better 0, level 1, worse 0; explicit against native; fewer than 3 cases",
+  "last_evaluation": "2026-12-27"
+ },
+ "xnm-legal-pack": {
+  "plugin": "packs",
+  "profile": "J",
+  "case_folders": 0,
+  "bench_cases": 0,
+  "routing_requests": 0,
+  "runs_stored": 0,
+  "configurations": [],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "never"
+ }
+}

@@ -1,0 +1,6 @@
+sent when,text
+trial day 11,"Your trial ends in 3 days. We will then charge your card."
+status PAST_DUE,"Your payment failed. You keep full access while we try again on day 3 and day 7."
+status PAUSED,"Your subscription is paused. It starts again when you want."
+status CANCELLED,"You have cancelled. You can use everything until the end of the period you paid for."
+status ENDED,"Your subscription has ended. Come back within 30 days and all your data will still be there."

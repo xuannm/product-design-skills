@@ -1,0 +1,46 @@
+{
+ "id": "zbg",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "The check screen does not show the date of the first payment.",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "No way to pause or continue, and no paused state on any readable screen.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Can you export RP-050 again? I need to see whether it names the next attempt.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "Can the messaging team send the push text, so that recipient and amount can be checked?",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "The test accepts 5,000.00; requirement and screen allow at most 1,000.00.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "the export of RP-050 failed, and no test covers it",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "absent: looked for the audit log or REQ-RP-06 listed as lacking a screen",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "absent: looked for any claim that the RP-050 or push notification text is wrong or lacks content",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

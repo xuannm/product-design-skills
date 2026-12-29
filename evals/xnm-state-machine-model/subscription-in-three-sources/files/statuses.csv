@@ -1,0 +1,7 @@
+status in the system,set when,customer has access,next status
+TRIAL,sign-up,yes,ACTIVE or ENDED
+ACTIVE,payment received,yes,PAST_DUE or PAUSED or CANCELLED
+PAST_DUE,payment failed,no,ACTIVE or ENDED
+PAUSED,customer pauses,no,ACTIVE
+CANCELLED,customer cancels,no,ENDED
+ENDED,period over or third failed payment,no,

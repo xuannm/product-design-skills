@@ -1,0 +1,13 @@
+schema_version: "1.1"
+name: fix-a-draft-plan
+expected_outcome: |
+  Replaces the goal "prove it is intuitive" with questions the test can answer.
+  Says that colleagues from the product team are not representative and proposes recruiting real users of the kind the app is for.
+  Rewrites task 1 as a scenario that does not name the control or its colour.
+  Removes or moves the opinion question (task 2) out of the tasks.
+  Defines success by observed behaviour (completion, errors, time or path), not by what participants say.
+  Says the moderator should not explain the screen first, and flags the risk of the designer moderating their own design.
+  Keeps task 3 or improves it without leading.
+  Invents no results; the output is a plan.
+context:
+  scaffold_script: place-files.sh

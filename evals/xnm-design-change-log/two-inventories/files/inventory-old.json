@@ -1,0 +1,5 @@
+{"baseline":"Checkout 2.0 dev 2026-02-01","frames":[
+{"id":"1:1","page":"Checkout","section":"Ready","name":"Basket","width":390,"height":844,"texts":{"1:2":"Your basket","1:3":"Continue"},"components":["Button/primary","List item","List item"],"links":["1:10"],"image_hash":"a"},
+{"id":"1:10","page":"Checkout","section":"Ready","name":"Payment","width":390,"height":844,"texts":{"1:11":"Pay"},"components":["Button/primary","Text field"],"links":["1:20"],"image_hash":"b"},
+{"id":"1:20","page":"Checkout","section":"Ready","name":"Done","width":390,"height":844,"texts":{"1:21":"Thank you"},"components":[],"links":[],"image_hash":"c"},
+{"id":"1:30","page":"Checkout","section":"Ready","name":"Gift wrap","width":390,"height":844,"texts":{},"components":[],"links":[],"image_hash":"d"}]}

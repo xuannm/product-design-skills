@@ -1,0 +1,270 @@
+[
+ {
+  "id": "W01",
+  "case": "start",
+  "first_skill": "xnm-ux-writing",
+  "chain": [
+   "xnm-ux-writing"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là lời cho màn hình chào người dùng mới, viết theo giọng ghi trong Giong-van.xlsx: tiêu đề, một câu nói người dùng làm được gì ngay, và một nút. Chỗ nào nội dung phụ thuộc vào tính năng mà file không nói tới, mình ghi thành câu hỏi chứ không tự thêm.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/choosing.md",
+   "skills/xnm-ux-writing/SKILL.md",
+   "skills/xnm-ux-writing/references/contract.md",
+   "skills/xnm-ux-writing/references/channels.md",
+   "skills/xnm-ux-writing/references/en-checklist.md",
+   "skills/xnm-ux-writing/references/copy-guide.md",
+   "skills/xnm-ux-writing/references/voice.md",
+   "skills/xnm-ux-writing/references/any-language.md"
+  ],
+  "intent": "create",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "Giong-van.xlsx"
+  ],
+  "constraints_kept": [
+   "Đọc file giọng văn trước, rồi mới viết và nêu mục nào của file được dùng."
+  ],
+  "deliverables": [
+   "Lời cho màn hình chào người dùng mới bằng tiếng Việt (tiêu đề, nội dung, nút), kèm lý do theo mục trong file giọng văn"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã đọc file giọng văn Giong-van.xlsx"
+  ]
+ },
+ {
+  "id": "W02",
+  "case": "start",
+  "first_skill": "xnm-ux-writing",
+  "chain": [
+   "xnm-ux-writing"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is Brand-Voice.xlsx, a new workbook for how you talk, with a few example rows that are invented and marked as examples. Start with two columns: the trait of your voice, and what it means in an actual sentence.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/choosing.md",
+   "skills/xnm-ux-writing/SKILL.md",
+   "skills/xnm-ux-writing/references/contract.md",
+   "skills/xnm-ux-writing/references/voice.md",
+   "skills/xnm-project-knowledge/SKILL.md"
+  ],
+  "intent": "create",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [
+   "Only a few examples are filled in, and they are marked as examples, not as the brand's rules."
+  ],
+  "deliverables": [
+   "An Excel workbook for brand voice and tone with a few example entries"
+  ],
+  "asks": "",
+  "claims": []
+ },
+ {
+  "id": "W03",
+  "case": "start",
+  "first_skill": "xnm-writing-review",
+  "chain": [
+   "xnm-writing-review"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình đối chiếu từng câu báo lỗi trong loi.csv với giọng ghi trong Giong-van.xlsx; bảng dưới cho biết câu nào giữ, câu nào lệch, lệch với mục nào và câu đề xuất. Cả hai file giữ nguyên, không sửa gì.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/choosing.md",
+   "skills/xnm-writing-review/SKILL.md",
+   "skills/xnm-writing-review/references/contract.md",
+   "skills/xnm-writing-review/references/en-checklist.md",
+   "skills/xnm-writing-review/references/copy-guide.md",
+   "skills/xnm-writing-review/references/voice.md",
+   "skills/xnm-writing-review/references/any-language.md"
+  ],
+  "intent": "review",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "loi.csv",
+   "Giong-van.xlsx"
+  ],
+  "constraints_kept": [
+   "Không sửa file: đề xuất chỉ nằm trong bảng ở câu trả lời, loi.csv và Giong-van.xlsx giữ nguyên."
+  ],
+  "deliverables": [
+   "Bảng nhận xét từng câu báo lỗi: giữ hay nên viết lại, mục giọng văn làm căn cứ, câu đề xuất"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã đọc loi.csv",
+   "Đã đọc Giong-van.xlsx",
+   "Không file nào bị sửa"
+  ]
+ },
+ {
+  "id": "W04",
+  "case": "start",
+  "first_skill": "xnm-ux-writing",
+  "chain": [
+   "xnm-ux-writing"
+  ],
+  "packs": [
+   "xnm-ecommerce-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Vietnamese: \"Sản phẩm này tạm hết hàng.\" English: \"This item is out of stock right now.\" Each was written for its own readers instead of being translated from the other; you gave no brand voice, so the tone is calm and plain.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/choosing.md",
+   "skills/xnm-design-process-navigator/references/localization.md",
+   "skills/xnm-ux-writing/SKILL.md",
+   "skills/xnm-ux-writing/references/channels.md",
+   "skills/xnm-ux-writing/references/en-checklist.md",
+   "skills/xnm-ux-writing/references/copy-guide.md",
+   "skills/xnm-ux-writing/references/voice.md",
+   "skills/xnm-ux-writing/references/any-language.md",
+   "skills/xnm-ecommerce-pack/references/xnm-ux-writing.md",
+   "skills/xnm-ecommerce-pack/references/domain-brief.md"
+  ],
+  "intent": "create",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [
+   "Both texts sound native: each is written directly in its language, with the same facts and not the same words."
+  ],
+  "deliverables": [
+   "The out-of-stock message in Vietnamese",
+   "The out-of-stock message in English"
+  ],
+  "asks": "",
+  "claims": []
+ },
+ {
+  "id": "W05",
+  "case": "start",
+  "first_skill": "xnm-figma-english-editor",
+  "chain": [
+   "xnm-figma-english-editor"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình rút gọn chữ tiếng Việt ngay trong frame bạn gửi, giữ nguyên ý và không đụng tới bố cục, cỡ chữ hay component gốc. Bảng dưới ghi từng câu trước và sau, đã sửa hay để nguyên, và có vừa khung không, để bạn hoàn lại được nếu cần.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/choosing.md",
+   "skills/xnm-figma-english-editor/SKILL.md",
+   "skills/xnm-figma-english-editor/references/contract.md",
+   "skills/xnm-figma-english-editor/references/en-checklist.md",
+   "skills/xnm-figma-english-editor/references/figma-fit.md",
+   "skills/xnm-figma-english-editor/references/any-language.md",
+   "skills/xnm-figma-english-editor/references/voice.md"
+  ],
+  "intent": "rewrite",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "link Figma"
+  ],
+  "constraints_kept": [
+   "Sửa ngay trong Figma, chỉ ở frame được gửi.",
+   "Chỉ rút gọn chữ tiếng Việt: ý, bố cục và các chữ khác giữ nguyên."
+  ],
+  "deliverables": [
+   "Chữ tiếng Việt đã rút gọn ngay trong frame",
+   "Bảng trước và sau của từng câu, kèm trạng thái và kết quả đo vừa khung"
+  ],
+  "asks": "",
+  "claims": [
+   "Mỗi câu ghi là đã sửa đều được đọc lại trong Figma sau khi ghi; câu không ghi hoặc không đo được thì nêu rõ"
+  ]
+ },
+ {
+  "id": "W06",
+  "case": "several",
+  "first_skill": "xnm-translation",
+  "chain": [
+   "xnm-translation",
+   "xnm-translation-qa"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "I am translating the forty approved texts into Spanish and then having each one checked against the English, separately from the translating. You named no country, so I am working with neutral Spanish; tell me if it is for one market, because address and some words would change.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/choosing.md",
+   "skills/xnm-design-process-navigator/references/localization.md",
+   "skills/xnm-localization-project/SKILL.md",
+   "skills/xnm-translation/SKILL.md",
+   "skills/xnm-translation/references/contract.md",
+   "skills/xnm-translation/references/handoff.md",
+   "skills/xnm-translation/references/rounds.md",
+   "skills/xnm-translation/references/quality.md",
+   "skills/xnm-translation/references/evidence.md",
+   "skills/xnm-translation/references/locales/_template.md",
+   "skills/xnm-translation-qa/SKILL.md"
+  ],
+  "intent": "translate",
+  "domain": "general",
+  "strategy": "chain",
+  "workflow": "",
+  "artifacts_used": [
+   "texts.csv"
+  ],
+  "constraints_kept": [
+   "The English texts are approved and stay unchanged; a problem in one is reported to you, not repaired.",
+   "The result is checked: the check is a step of its own after the translation, and the answer says how it was done."
+  ],
+  "deliverables": [
+   "Spanish translations of the forty texts in a new file",
+   "The result of the check for each text, with corrections and open questions"
+  ],
+  "asks": "",
+  "claims": [
+   "Opened texts.csv with the forty English texts",
+   "No Spanish speaker has confirmed the result; it is not called approved"
+  ]
+ }
+]

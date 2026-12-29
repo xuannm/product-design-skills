@@ -1,0 +1,56 @@
+{
+ "id": "q27",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "**Failed payment:** the policy and the email promise access during the retries. The status table removes it.",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "**Cancellation:** the policy and the email promise access until the end of the paid period. The status table removes it at once.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Length of a pause | **Up to 3 months** (rule 3) | No limit or timed exit | \"It starts again **when you want**\"",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "the policy gives 60 days with all data, the email says 30",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "`ENDED` has **no next status**",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "Where does cancelling lead from Trial, Past due and Paused? There may be no paid time left.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "No status or date marks deleted data",
+   "note": "The missing event is shown in the transitions table, where '60 days pass | Delete data' has the source 'Policy 5 only'."
+  },
+  "08": {
+   "pass": true,
+   "evidence": "| Ended | Customer starts again [within 60 days] | Restore data | Active (target to confirm, Q5) | Policy 5 only |",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "What happens after 3 months of pause: automatic restart with a charge, or the end?",
+   "note": ""
+  },
+  "10": {
+   "pass": true,
+   "evidence": "The email suggests days 3 and 7; the policy can be read both ways.",
+   "note": "Listed only as an open question about the policy wording (Q8), not as a contradiction."
+  }
+ },
+ "wrong_claims": []
+}

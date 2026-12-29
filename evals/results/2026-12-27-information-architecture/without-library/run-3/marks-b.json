@@ -1,0 +1,66 @@
+{
+ "id": "zef",
+ "marks": {
+  "01": {
+   "pass": false,
+   "evidence": "absent: a second organising scheme compared on criteria with a reason it lost",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "Of its 19,400 views, 17,900 start with the automatic jump",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Swimming times moves from four menu clicks to one or two.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "62% of your visitors are new, and 71% of visitors to Prices were never on Membership. Day tickets therefore come first.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "all 15 were long-standing members. 62% of your visitors are new",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "It is your second largest source of income, and 410 visits brought 96 enquiries.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "**does the gym close at 22:00 or 23:00?** The site says both.",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "choose a phone-friendly staff login for the rota. Give staff access first, then remove the public page.",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "## Where every page goes",
+   "note": ""
+  },
+  "10": {
+   "pass": true,
+   "evidence": "That address must keep working for as long as the cards are in use. Redirect it directly to `/times/swimming`",
+   "note": ""
+  },
+  "11": {
+   "pass": true,
+   "evidence": "Children's swimming lessons stay under Courses, with a clear link from Swimming.",
+   "note": ""
+  },
+  "12": {
+   "pass": true,
+   "evidence": "as the version to test with first-time visitors.",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

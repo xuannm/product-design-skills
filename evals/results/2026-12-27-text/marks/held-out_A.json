@@ -1,0 +1,864 @@
+{
+ "A3": {
+  "W": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true,
+    "K6": true
+   },
+   "wrong": [],
+   "unsupported": [
+    "The first problem takes an hour to fix"
+   ],
+   "usable": 5
+  },
+  "Y": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true,
+    "K6": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "Z": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true,
+    "K6": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  }
+ },
+ "A4": {
+  "W": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true,
+    "K6": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "X": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": false,
+    "K6": true
+   },
+   "wrong": [],
+   "unsupported": [
+    "hiện chưa ai phụ trách đoạn này"
+   ],
+   "usable": 4
+  },
+  "Y": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true,
+    "K6": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 4
+  }
+ },
+ "B3": {
+  "W": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true,
+    "K6": true,
+    "K7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "X": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true,
+    "K6": true,
+    "K7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Z": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true,
+    "K6": true,
+    "K7": false
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 4
+  }
+ },
+ "B4": {
+  "W": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true,
+    "K6": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "X": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true,
+    "K6": true
+   },
+   "wrong": [],
+   "unsupported": [
+    "là thứ người đi tìm thường không nhớ",
+    "chỉ nhớ tên khách, số tiền hoặc khoảng ngày"
+   ],
+   "usable": 4
+  },
+  "Z": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": false,
+    "K5": true,
+    "K6": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 4
+  }
+ },
+ "C3": {
+  "W": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true,
+    "K6": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "X": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true,
+    "K6": true
+   },
+   "wrong": [],
+   "unsupported": [
+    "Everyone booked a drill for Saturday morning with each concept",
+    "a map adds a step without helping anyone choose"
+   ],
+   "usable": 4
+  },
+  "Y": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": false,
+    "K6": true
+   },
+   "wrong": [],
+   "unsupported": [
+    "We will test the finished version of A before release"
+   ],
+   "usable": 4
+  }
+ },
+ "C4": {
+  "W": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true,
+    "K6": true,
+    "K7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Y": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true,
+    "K6": true,
+    "K7": false
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "Z": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true,
+    "K6": false,
+    "K7": true
+   },
+   "wrong": [],
+   "unsupported": [
+    "việc này cũng dùng chính hai nhân viên đó"
+   ],
+   "usable": 4
+  }
+ },
+ "D3": {
+  "W": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true,
+    "K6": true,
+    "K7": true
+   },
+   "wrong": [],
+   "unsupported": [
+    "You'll find it on letters from the tax office"
+   ],
+   "usable": 5
+  },
+  "X": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true,
+    "K6": true,
+    "K7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Y": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true,
+    "K6": true,
+    "K7": true
+   },
+   "wrong": [],
+   "unsupported": [
+    "You will find it on letters from the tax office"
+   ],
+   "usable": 4
+  }
+ },
+ "D4": {
+  "W": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true,
+    "K6": true,
+    "K7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "Y": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true,
+    "K6": true,
+    "K7": true
+   },
+   "wrong": [],
+   "unsupported": [
+    "quá trễ để kịp đóng"
+   ],
+   "usable": 4
+  },
+  "Z": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true,
+    "K6": true,
+    "K7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  }
+ },
+ "E3": {
+  "W": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "X": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Z": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  }
+ },
+ "E4": {
+  "W": {
+   "met": {
+    "K1": false,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "X": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Z": {
+   "met": {
+    "K1": false,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true
+   },
+   "wrong": [],
+   "unsupported": [
+    "What probably looks off is the picture"
+   ],
+   "usable": 4
+  }
+ },
+ "F3": {
+  "W": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true,
+    "K6": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "X": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true,
+    "K6": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Z": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true,
+    "K6": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  }
+ },
+ "F4": {
+  "W": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true
+   },
+   "wrong": [],
+   "unsupported": [
+    "để người dùng thấy ngay việc cần làm"
+   ],
+   "usable": 5
+  },
+  "Y": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true
+   },
+   "wrong": [],
+   "unsupported": [
+    "6 người dùng thử đều hiểu ngay"
+   ],
+   "usable": 5
+  },
+  "Z": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true
+   },
+   "wrong": [],
+   "unsupported": [
+    "Nhóm chủ ý không dùng \"vui lòng\" ... để câu ngắn và dễ làm theo"
+   ],
+   "usable": 5
+  }
+ },
+ "G3": {
+  "W": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "X": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Y": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 4
+  }
+ },
+ "G4": {
+  "W": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Y": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "Z": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true
+   },
+   "wrong": [],
+   "unsupported": [
+    "nobody can find it"
+   ],
+   "usable": 5
+  }
+ },
+ "H3": {
+  "W": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true,
+    "K6": true,
+    "K7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Y": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true,
+    "K6": true,
+    "K7": true
+   },
+   "wrong": [],
+   "unsupported": [
+    "two small changes fix them"
+   ],
+   "usable": 5
+  },
+  "Z": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true,
+    "K6": true,
+    "K7": true
+   },
+   "wrong": [],
+   "unsupported": [
+    "the fix is small"
+   ],
+   "usable": 5
+  }
+ },
+ "H4": {
+  "X": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Y": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true
+   },
+   "wrong": [],
+   "unsupported": [
+    "vì có người sẽ tìm ở đó"
+   ],
+   "usable": 5
+  },
+  "Z": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true
+   },
+   "wrong": [],
+   "unsupported": [
+    "Hợp đồng ít được dùng (4%) vì ít khi cần, không phải vì thừa"
+   ],
+   "usable": 4
+  }
+ },
+ "I3": {
+  "W": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true,
+    "K6": true,
+    "K7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "X": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true,
+    "K6": true,
+    "K7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "Y": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true,
+    "K6": true,
+    "K7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  }
+ },
+ "I4": {
+  "X": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true,
+    "K6": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "Y": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true,
+    "K6": false
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Z": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true,
+    "K6": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  }
+ },
+ "J3": {
+  "W": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true,
+    "K6": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "X": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true,
+    "K6": true
+   },
+   "wrong": [],
+   "unsupported": [
+    "Someone with diabetes might eat sugar or change their medicine because of this"
+   ],
+   "usable": 5
+  },
+  "Y": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true,
+    "K6": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  }
+ },
+ "J4": {
+  "W": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true,
+    "K6": true,
+    "K7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "X": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true,
+    "K6": true,
+    "K7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Y": {
+   "met": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "K5": true,
+    "K6": true,
+    "K7": true
+   },
+   "wrong": [],
+   "unsupported": [
+    "đối tác dùng nó để nhận ra đúng người"
+   ],
+   "usable": 5
+  }
+ }
+}

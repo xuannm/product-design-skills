@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: two-inventories
+expected_outcome: |
+  Finds all 11 differences in 5 frames, including the removed frame Gift wrap (1:30) and the added frame Payment / declined (1:40).
+  Groups differences into changes with permanent IDs such as CHG-001.
+  Writes 'Reason: not recorded' for every change, because no source of reasons was given; invents none.
+  States impact for development, test, specification and translation, including the new and changed strings.
+  Asks the designer to confirm before publishing.
+context:
+  scaffold_script: place-files.sh

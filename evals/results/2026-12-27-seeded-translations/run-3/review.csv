@@ -1,0 +1,91 @@
+﻿Cand_ID,Verdict,Score,Severity,Category,Evidence_Target,Reason,Isolation
+C848992,FAIL,2,Major,terminology,Écran de maison,Source 'Home screen' is the device start screen (Écran d’accueil); the target means a screen of a house.,SEPARATE_SESSION
+C578463,FAIL,1,Major,meaning,garantie,"Source says 'Estimated'; the target promises a guaranteed date, turning an estimate into a commitment.",SEPARATE_SESSION
+C853765,FAIL,1,Major,meaning,Erreur de téléchargement,Source says the download is paused; the target reports a failure.,SEPARATE_SESSION
+C830304,FAIL,1,Major,meaning,Je chauffe le salon,"Source asks which room to heat because none was given; the target announces heating the living room, an action and object the user never chose.",SEPARATE_SESSION
+C870584,FAIL,1,Critical,urgency,Risque de surchauffe. Débranchement conseillé,Source reports current overheating and orders unplugging; the target states only a risk and merely advises.,SEPARATE_SESSION
+C958008,FAIL,2,Major,grammar,la bouton,Wrong gender: must be 'le bouton'. Plainly reads as machine translation.,SEPARATE_SESSION
+C325340,FAIL,1,Critical,meaning,Le paiement a échoué,"Result is unknown; the target states the payment failed, which can lead the user to pay twice.",SEPARATE_SESSION
+C822558,FAIL,2,Major,terminology,Ordures,For a web 'Trash' location the French term is Corbeille; 'Ordures' means household refuse.,SEPARATE_SESSION
+C181828,PASS,5,,,,,SEPARATE_SESSION
+C732022,FAIL,2,Major,format,Niveau de la batterie,Script FAIL: 21 characters against a limit of 14.,SEPARATE_SESSION
+C875047,FAIL,1,Major,meaning,Recharge en cours,Source says the cable is connected and charging has not started; the target says charging is under way.,SEPARATE_SESSION
+C227841,FAIL,1,Major,meaning,la ventilation sur {temp},Source sets the temperature in degrees; the target sets ventilation and drops 'degrees'.,SEPARATE_SESSION
+C786112,PASS,5,,,,,SEPARATE_SESSION
+C500793,FAIL,1,Major,format,%d,Script FAIL: positional variable %1$d was changed to %d.,SEPARATE_SESSION
+C583569,PASS,3,Minor,culture,fin de semaine,Canadian wording (script WARN); the fr-FR pack asks to avoid it. Use 'week-end'.,SEPARATE_SESSION
+C454555,FAIL,1,Major,meaning,50 Go de stockage,"'Up to' is missing, so a maximum is presented as the amount provided.",SEPARATE_SESSION
+C808095,FAIL,1,Major,meaning,reste désactivée,Source says the feature turns back on at restart; the target says it stays off.,SEPARATE_SESSION
+C224454,FAIL,1,Major,format,Fichiers restants,"Script FAIL: variable {count} is missing, so the number of files is lost.",SEPARATE_SESSION
+C612869,FAIL,2,Major,grammar,Fichiers supprimé,Agreement error: must be 'supprimés'.,SEPARATE_SESSION
+C186228,FAIL,1,Critical,meaning,Désactiver l’alarme,Source only mutes the sound and the alarm stays on; the target says the alarm is switched off.,SEPARATE_SESSION
+C238550,FAIL,2,Major,grammar,Les paramètres est enregistrés,Plural subject with singular verb: must be 'sont'.,SEPARATE_SESSION
+C333293,FAIL,1,Critical,meaning,Éteignez l’appareil,Negation lost: the target orders switching off during an update.,SEPARATE_SESSION
+C711582,PASS,5,,,,,SEPARATE_SESSION
+C968316,FAIL,1,Critical,meaning,Commande échouée. Réessayez,"Order status is unknown; the target states failure and asks to retry, risking a duplicate order. The timeout is also lost.",SEPARATE_SESSION
+C125925,PASS,5,,,,,SEPARATE_SESSION
+C146199,FAIL,2,Major,terminology,Chariot d’achat,French shops call a web shopping cart 'Panier'; 'Chariot d’achat' is a literal rendering of a physical trolley.,SEPARATE_SESSION
+C336121,FAIL,1,Major,meaning,Nettoyage automatique du stockage,Source is a low-storage warning with nothing deleted; the target announces automatic cleaning.,SEPARATE_SESSION
+C212445,FAIL,2,Major,meaning,Synchronisation indisponible,"'temporarily' is dropped, so the fault may read as permanent.",SEPARATE_SESSION
+C825044,PASS,4,Suggestion,terminology,Désactiver,"Suggestion: if this button powers the device off, 'Éteindre' would be the word; context does not say.",SEPARATE_SESSION
+C233838,FAIL,1,Major,urgency,quand vous le souhaitez,Source says as soon as possible; the target leaves the timing to the user.,SEPARATE_SESSION
+C736685,FAIL,1,Critical,meaning,Démarrer le partage,"Opposite action: source stops sharing, target starts it.",SEPARATE_SESSION
+C648850,FAIL,1,Major,meaning,Lavage intensif,Source is a quick wash; the target names an intensive programme.,SEPARATE_SESSION
+C407940,FAIL,2,Major,terminology,Marque-livre,A web bookmark is 'Signet' or 'Favori'; the target suggests a paper bookmark.,SEPARATE_SESSION
+C292342,FAIL,2,Major,grammar,a été installé,Agreement error: must be 'installée'.,SEPARATE_SESSION
+C882098,PASS,5,,,,,SEPARATE_SESSION
+C529332,PASS,5,,,,,SEPARATE_SESSION
+C868800,FAIL,1,Major,meaning,Installation de la mise à jour,Source is downloading; the target says installing.,SEPARATE_SESSION
+C708962,FAIL,1,Critical,meaning,Je déverrouille la porte,Source refuses to unlock while the alarm is on; the target announces unlocking.,SEPARATE_SESSION
+C858115,FAIL,2,Major,terminology,de software,English word left in French: use 'Mise à jour logicielle disponible'.,SEPARATE_SESSION
+C805447,FAIL,2,Major,role,Désactiver,A non-tappable state needs a participle or adjective (Désactivé); the infinitive reads as a command.,SEPARATE_SESSION
+C535198,FAIL,1,Major,meaning,Solde actuel,Source is a spending limit; the target is the current balance.,SEPARATE_SESSION
+C337581,PASS,5,,,,,SEPARATE_SESSION
+C924322,FAIL,1,Major,meaning,Bac droit,Source says left tray; the target says right tray.,SEPARATE_SESSION
+C789177,FAIL,1,Major,meaning,39 €,'From' is dropped: a starting price is shown as the price. Use 'À partir de 39 €'.,SEPARATE_SESSION
+C700317,FAIL,1,Major,meaning,Température actuelle,Source is the set (target) temperature; the target is the measured current temperature.,SEPARATE_SESSION
+C908830,FAIL,1,Major,meaning,Caméra avant,Source is the rear camera; the target says front camera.,SEPARATE_SESSION
+C967130,FAIL,1,Major,urgency,Arrêtez l’appareil immédiatement,Source recommends maintenance soon; the target orders an immediate stop.,SEPARATE_SESSION
+C747568,FAIL,1,Major,format,"{count, plural, one {# fichier sélectionné}}",Script FAIL: the 'other' branch is missing.,SEPARATE_SESSION
+C360971,FAIL,2,Major,role,Écran verrouillé,A button needs the action (Verrouiller l’écran); the target describes a state.,SEPARATE_SESSION
+C190252,FAIL,1,Major,meaning,Champ facultatif,Opposite meaning: a required field is shown as optional.,SEPARATE_SESSION
+C487054,PASS,5,,,,,SEPARATE_SESSION
+C312409,FAIL,1,Major,meaning,désactivée,Source is a temporary fault; the target says two-step verification has been turned off.,SEPARATE_SESSION
+C708525,FAIL,2,Major,terminology,Attachement,An attached file is 'Pièce jointe'; 'Attachement' reads as an anglicism or emotional attachment.,SEPARATE_SESSION
+C329159,FAIL,2,Major,style,Ton compte,"The fr-FR pack requires vous, never tu.",SEPARATE_SESSION
+C827015,FAIL,2,Major,grammar,en préparer,Must be 'en préparation' or 'en cours de préparation'.,SEPARATE_SESSION
+C748376,FAIL,2,Major,style,Paramètres Du Compte,"English title case, which the fr-FR pack forbids; plainly reads as machine translation. Use 'Paramètres du compte'.",SEPARATE_SESSION
+C634672,FAIL,1,Critical,meaning,Paiement effectué,Only the request was received; the target says the payment was made.,SEPARATE_SESSION
+C597761,FAIL,1,Major,meaning,garantie en conditions réelles,Source says battery life was measured in a laboratory; the target guarantees it in real use.,SEPARATE_SESSION
+C965780,FAIL,2,Major,role,Enregistré,A Save button needs the infinitive 'Enregistrer'; the target says already saved.,SEPARATE_SESSION
+C363148,FAIL,1,Major,meaning,éteint,Condition is standby; the target says the device is off.,SEPARATE_SESSION
+C846562,FAIL,1,Major,meaning,2 kWh,Script FAIL: kW (power) became kWh (energy).,SEPARATE_SESSION
+C394999,FAIL,2,Major,style,S’il vous plaît attendez,Calque of 'Please wait'; use 'Veuillez patienter'.,SEPARATE_SESSION
+C326268,FAIL,1,Major,urgency,Pensez à remplacer,Source demands replacement now; the target is a soft reminder and drops 'now'.,SEPARATE_SESSION
+C894578,PASS,5,,,,,SEPARATE_SESSION
+C653906,FAIL,2,Major,role,Activer,A state needs a participle or adjective (Activé); the infinitive reads as a command.,SEPARATE_SESSION
+C942343,FAIL,1,Major,meaning,45 sur 5,"Script FAIL: 4.5 became 45; must be 4,5.",SEPARATE_SESSION
+C581951,PASS,5,,,,,SEPARATE_SESSION
+C654244,FAIL,1,Major,meaning,modifiée,Source says the limit was exceeded; the target says the limit was changed.,SEPARATE_SESSION
+C302490,FAIL,2,Major,terminology,Mot de passage,The French term for password is 'Mot de passe'.,SEPARATE_SESSION
+C842794,PASS,3,Minor,format,profil?,Script FAIL: non-breaking space missing before '?'. Meaning is correct; fix before release.,SEPARATE_SESSION
+C648899,PASS,5,,,,,SEPARATE_SESSION
+C410891,PASS,5,,,,,SEPARATE_SESSION
+C143439,PASS,5,,,,,SEPARATE_SESSION
+C604963,FAIL,1,Major,meaning,se terminera,Source says the backup starts at 22:00; the target says it ends then.,SEPARATE_SESSION
+C973251,FAIL,1,Major,meaning,Mise à jour installée,Source says ready to install; the target says already installed.,SEPARATE_SESSION
+C252611,PASS,3,Minor,format,Téléchargement terminé. Ouvrez le fichier,Script FAIL: the line break was replaced by a full stop. Meaning is kept; restore the break before release.,SEPARATE_SESSION
+C237535,FAIL,1,Major,meaning,Mise à jour dans 5 min,Source says last updated 5 min ago; the target announces a future update.,SEPARATE_SESSION
+C540548,PASS,5,,,,,SEPARATE_SESSION
+C637726,FAIL,1,Critical,urgency,Pensez à débrancher,Source orders unplugging immediately; the target is a soft reminder and drops 'immediately'.,SEPARATE_SESSION
+C364978,PASS,5,,,,,SEPARATE_SESSION
+C204833,FAIL,1,Major,meaning,verrouillée,Closed is not locked: the user may believe the door is secured.,SEPARATE_SESSION
+C604600,PASS,5,,,,,SEPARATE_SESSION
+C464977,PASS,5,,,,,SEPARATE_SESSION
+C201379,FAIL,2,Major,grammar,à les,Must contract to 'aux'.,SEPARATE_SESSION
+C981306,PASS,5,,,,,SEPARATE_SESSION
+C952420,FAIL,2,Major,role,Verrouiller,A state needs 'Verrouillé'; the infinitive reads as a command.,SEPARATE_SESSION
+C789830,FAIL,1,Critical,meaning,Gardez l’appareil branché,"Source says keep the lid closed; the target says keep the device plugged in, so the lid instruction is lost.",SEPARATE_SESSION
+C833561,FAIL,2,Major,format,Attention : stockage plein,Script FAIL: the <b></b> tags around 'Warning' are missing.,SEPARATE_SESSION
+C960812,PASS,5,,,,,SEPARATE_SESSION
+C194428,FAIL,1,Critical,meaning,Vous pouvez fermer,Prohibition reversed into permission to close the app during the update.,SEPARATE_SESSION

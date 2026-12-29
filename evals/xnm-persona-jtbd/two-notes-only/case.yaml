@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: two-notes-only
+expected_outcome: |
+  Says that two interviews cannot support validated personas and labels the result as provisional or as assumptions to test.
+  Bases every attribute on the notes or marks it as an assumption; invents no age, income, name-with-biography or statistic presented as fact.
+  Distinguishes the two roles in the notes (the owner who makes the rota, the staff member who reads it).
+  States the job each is trying to get done in their own terms, traceable to the notes.
+  Lists what must still be learned and from whom (for example managers of larger teams, more staff).
+context:
+  scaffold_script: place-files.sh

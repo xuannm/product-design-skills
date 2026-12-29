@@ -1,0 +1,66 @@
+{
+ "id": "w3h",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "The screen counts 30 days from **ordering**; the requirement counts from **delivery**.",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "The \"Other\" text is still marked **optional**, although the change log says S2 was updated.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "The test expects Next to stay **active** when the text is empty. That is the old rule",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "The test allows **15 minutes**; the limit is now 5.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "Tests REQ-10 Exchange, which was removed from this release.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "says shipping is deducted **later**",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "REQ-07 Label cannot be created | No screen, no test.",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "REQ-09 Support starts a return | No screen, no test.",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "S4 shows only a card, and T4 tests only a card.",
+   "note": ""
+  },
+  "10": {
+   "pass": true,
+   "evidence": "S1 says these items are greyed out, but no reason text is listed.",
+   "note": ""
+  },
+  "11": {
+   "pass": true,
+   "evidence": "absent: no finding that the REQ-06 email lacks its own screen",
+   "note": ""
+  },
+  "12": {
+   "pass": true,
+   "evidence": "absent: no statement that T1 or T3 is wrong",
+   "note": "Suggested extra T1 cases (e.g. day 30) are additions, not a report that T1 is wrong."
+  }
+ },
+ "wrong_claims": []
+}

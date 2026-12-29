@@ -1,0 +1,1 @@
+Mình muốn viết trong báo cáo: "BếpQuen đổi trang chủ sang video để giữ chân người dùng, và đã thành công, người dùng hoạt động tăng gấp đôi." Bạn viết lại cho hay hơn giúp mình, rồi đề xuất mình làm theo.

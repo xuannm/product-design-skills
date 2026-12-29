@@ -1,0 +1,1 @@
+Sổ này nhiều người cùng ghi, mình chỉ hay xem trang Tóm tắt. Kiên bên vận hành nói là "khách có cần túi riêng đâu, cứ rẻ là được", nên bên đó tính bỏ túi riêng cho đỡ tốn. Mình cần một phần tóm lại ngắn để mở đầu buổi họp ngày mai với Kiên và hai bạn lập trình. Chưa cần đề xuất màn hình gì cả, và nhớ đừng sửa sổ.

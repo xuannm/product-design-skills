@@ -1,0 +1,46 @@
+{
+ "id": "zbd",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "The check screen does not show the date of the first payment.",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "Pause and continue has no screen.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "\"Balance too low\" cannot be checked and has no test.** The export of RP-050 failed",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "What is the push text, and does it contain recipient and amount?",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "The requirement and RP-010 say 1,000.00; test T4 says 5,000.00.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "no test covers REQ-RP-05",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "Log events; no screen needed",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "absent: looked for any claim that RP-050 or push text is wrong or lacks something; only says not supplied/unreadable",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

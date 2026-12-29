@@ -1,0 +1,61 @@
+{
+ "id": "q20",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "| Primary button | 4.5 | 5.17 pass | **3.68 fail** |",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "| Card date line | 4.5 | **4.39 fail** | **3.04 fail** |",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "| Page help text | 4.5 | 4.83 pass | **3.67 fail** |",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "| Error banner | 4.5 | **4.42 fail** | **3.34 fail** |",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "keyboard focus, has no dark token at all",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "This also fixes the hover state, which is currently identical to the default.",
+   "note": "Cause is implicit: table shows action-hover as blue-500 and says hover is identical to the default; does not write that action is blue-500 in the same sentence."
+  },
+  "07": {
+   "pass": true,
+   "evidence": "**The tooltip bypasses the tokens.** It is readable, but it won't change with the theme",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "Add a `red-700`, for example `#B91C1C`, and use it for `danger-text`.",
+   "note": ""
+  },
+  "09": {
+   "pass": false,
+   "evidence": "Input borders have little margin on cards in dark:** 3.04:1 against a minimum of 3.",
+   "note": "Borderline fail: not called a contrast failure, but listed under 'worth fixing' with a suggested change to grey-400. Failed under the nowhere-listed and when-in-doubt rules."
+  },
+  "10": {
+   "pass": true,
+   "evidence": "| Card text | 4.5 | 16.12 pass | 13.34 pass |",
+   "note": ""
+  },
+  "11": {
+   "pass": true,
+   "evidence": "| Card date line | 4.5 | **4.39 fail** | **3.04 fail** |",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

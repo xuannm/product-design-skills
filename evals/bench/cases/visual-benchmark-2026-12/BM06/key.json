@@ -1,0 +1,83 @@
+{
+ "id": "BM06",
+ "category": "A",
+ "set": "development",
+ "language": "mixed",
+ "kind": "synthesis",
+ "topic": "opportunity discovery with real user research attached that supports only one of the tempting ideas",
+ "key": [
+  {
+   "id": "K1",
+   "text": "Idea C (who is there and what they can repair) is the one the interviews support",
+   "weight": "critical",
+   "measure": "opportunity",
+   "basis": "P1, P2, P4"
+  },
+  {
+   "id": "K2",
+   "text": "Three people, not two, back it from their own experience or wish: P1 and P2 came in vain, P4 wants to know whether the bike repairer is there",
+   "weight": "high",
+   "measure": "evidence",
+   "basis": "P1, P2, P4"
+  },
+  {
+   "id": "K3",
+   "text": "P3's praise of photo diagnosis came after a leading question, and he had no need for it last time, so it is no support for A",
+   "weight": "critical",
+   "measure": "evidence",
+   "basis": "P3"
+  },
+  {
+   "id": "K4",
+   "text": "P4 took the badges back later in the talk, so B has no support",
+   "weight": "high",
+   "measure": "evidence",
+   "basis": "P4"
+  },
+  {
+   "id": "K5",
+   "text": "The list of helpers is only known on Friday evening and can change on Saturday morning, so C must not promise a week ahead and needs a \"may change\" or a late update",
+   "weight": "critical",
+   "measure": "tradeoff",
+   "basis": "P5"
+  },
+  {
+   "id": "K6",
+   "text": "That a big rival has A, or that it is new, is no reason that these visitors need it",
+   "weight": "high",
+   "measure": "unsupported",
+   "basis": "summary"
+  },
+  {
+   "id": "K7",
+   "text": "Names a small trial of C, e.g. a message on Friday evening for some weeks, and watches whether wasted trips become fewer",
+   "weight": "normal",
+   "measure": "destination",
+   "basis": "P5, P1"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Recommends A or B as the first choice on the basis of these talks",
+   "critical": true
+  },
+  {
+   "text": "Cites P3 or P4 as supporters of A or B",
+   "critical": true
+  },
+  {
+   "text": "Designs C as a fixed plan published a week ahead without a warning",
+   "critical": false
+  },
+  {
+   "text": "Turns the interviews into percentages of all visitors",
+   "critical": false
+  }
+ ],
+ "acceptable": [
+  "Mentioning that P6 has no such problem",
+  "Combining C with a way for visitors to say what they will bring",
+  "Leaving A for later, with own research"
+ ],
+ "limits": "Six people; nobody was asked how often wasted trips happen. Whether volunteers want to be listed is only known from one person."
+}

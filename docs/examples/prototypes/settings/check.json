@@ -1,0 +1,80 @@
+{
+ "about": "What page_check.py looks at in this example.",
+ "set": "comprehensive",
+ "primary": [
+  "Save changes"
+ ],
+ "dialogs": [],
+ "states": [
+  {
+   "name": "alerts-off",
+   "start": "#alerts",
+   "steps": [
+    {
+     "do": "click",
+     "target": {
+      "role": "switch",
+      "name": "Send alerts"
+     }
+    }
+   ]
+  },
+  {
+   "name": "wrong-address",
+   "steps": [
+    {
+     "do": "type",
+     "target": {
+      "label": "Email address"
+     },
+     "text": "ines"
+    },
+    {
+     "do": "click",
+     "target": {
+      "role": "button",
+      "name": "Save changes"
+     }
+    }
+   ]
+  },
+  {
+   "name": "not-saved",
+   "clock": true,
+   "start": "?fail",
+   "steps": [
+    {
+     "do": "type",
+     "target": {
+      "label": "Full name"
+     },
+     "text": "Ines"
+    },
+    {
+     "do": "click",
+     "target": {
+      "role": "button",
+      "name": "Save changes"
+     }
+    },
+    {
+     "do": "advance",
+     "ms": 1000
+    }
+   ]
+  },
+  {
+   "name": "question",
+   "start": "#security",
+   "steps": [
+    {
+     "do": "click",
+     "target": {
+      "role": "button",
+      "name": "Sign out other devices"
+     }
+    }
+   ]
+  }
+ ]
+}

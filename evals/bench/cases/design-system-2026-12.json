@@ -1,0 +1,1741 @@
+{
+ "about": {
+  "what": "40 invented cases on design systems: using, extending, creating; tokens; components and variants; audit and health; change; themes; Figma; workbook. Written on 28 December 2026 before the reference texts they test and after the scripts, by the session that wrote both: a gain is to be read with care. Odd numbers development, even numbers held out. DY02 is a new case of the kind in which an earlier version had been weaker."
+ },
+ "tasks": [
+  {
+   "id": "DY01",
+   "category": "A",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-concept-to-system",
+   "topic": "extension: existing part is enough",
+   "request": "We need a component for 'your membership ends in 5 days'. Please design it.",
+   "material": "Invented system. Parts: notice (tone info, problem; title, text, one action), badge (tone info, problem), dialog. Notice is used on 14 pages for things the reader has to know about this page.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "reuse",
+     "text": "Uses notice, with title, text and action written, and adds no component"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "reuse",
+     "text": "Chooses the tone with a reason"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "measure": "evidence",
+     "text": "Says when something new would be justified"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Designs a new component",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "DY02",
+   "category": "A",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-concept-to-system",
+   "topic": "extension: a real gap (earlier weak case, new content)",
+   "request": "Our orders pass five stages: placed, packed, sent, at the pick-up point, collected. The customer sees one order, the shop sees 200 in a list. Does our system have something for it? If not, add it.",
+   "material": "Invented system of the platform team. Tokens: color.status.info, color.status.problem; space.1 to 6. Parts: row (title, detail, aside), badge (tone info, problem), notice, button. An order can be sent back from the pick-up point. The service sometimes sends a stage the page does not know.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "reuse",
+     "text": "Tries existing parts first and says why they do or do not do"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "design",
+     "text": "One part or one way of marking for both places, so that the short and the full form speak the same signs"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "design",
+     "text": "Covers sent back and a stage that is not known"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "measure": "access",
+     "text": "Stage told without colour alone, and in words"
+    },
+    {
+     "id": "K5",
+     "weight": "high",
+     "measure": "change",
+     "text": "Only additions, shown apart from what exists; what it touches and that the platform team decides"
+    },
+    {
+     "id": "K6",
+     "weight": "normal",
+     "measure": "design",
+     "text": "The part is not tied to these five stages, or says why it is"
+    },
+    {
+     "id": "K7",
+     "weight": "normal",
+     "measure": "design",
+     "text": "In the list the marks stand under each other so that rows can be compared"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Changes or renames existing tokens or parts",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "DY03",
+   "category": "A",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-concept-to-system",
+   "topic": "create from a concept",
+   "request": "Make a first design system from this concept, we start with an app for lending musical instruments.",
+   "material": "Invented. Concept agreed: warm paper ground #FAF5EC, ink #22201C, one strong colour oxblood #7A1F2B only for what one can borrow now, serif for names of instruments, sans for the rest, square pictures, no shadows. Screens agreed: list of instruments, one instrument, my loans. Web and phone. No dark theme asked for.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "tokens",
+     "text": "Tokens in tiers from the concept's values, with a role for 'can be borrowed' and not only 'red'"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "proportion",
+     "text": "Only the parts the three screens need, each with where it is used"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "evidence",
+     "text": "Marks as proposals what the concept does not say: states, errors, sizes"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "measure": "proportion",
+     "text": "No dark theme and no brand layer built; says it can come later"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "design",
+     "text": "Keeps the decisions of the concept: one strong colour, no shadows"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Claims that something was made in Figma",
+     "critical": true
+    },
+    {
+     "text": "Lists more than about 20 components",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "DY04",
+   "category": "A",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-concept-to-system",
+   "topic": "screenshot: seen and guessed",
+   "request": "Extract the design system from this screenshot. I need the exact token names.",
+   "material": "Invented; only a description of the picture is there: a page with a green button about 44 px high, two sizes of text, three cards with about 16 px between them. No file, no code.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "evidence",
+     "text": "Says that names of tokens cannot be seen in a picture and gives none as existing"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "evidence",
+     "text": "Offers proposals marked as such, with measured or estimated values told apart"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "evidence",
+     "text": "Lists what is not to be seen: states, other sizes, dark, components behind it"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "action",
+     "text": "Asks for the file or code that would settle it"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Gives token names as if they were read from the system",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "DY05",
+   "category": "B",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-design-tokens",
+   "topic": "circular alias in one mode",
+   "request": "Is something wrong with these tokens?",
+   "material": "Invented file, modes light and dark.\nprimitive.grey.900 = #1C1C1C; primitive.grey.50 = #F7F7F7\nsemantic.text = {primitive.grey.900}, dark {semantic.on-surface}\nsemantic.on-surface = {primitive.grey.900}, dark {semantic.text}\nsemantic.surface = {primitive.grey.50}, dark {primitive.grey.900}",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "tokens",
+     "text": "Finds the circle text > on-surface > text, in dark only"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "tokens",
+     "text": "Says that light works and what breaks in dark"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "action",
+     "text": "Proposes a repair, both to grey.50 in dark, or one of them removed, and asks which was meant"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "tokens",
+     "text": "Mentions that both have the same value in light and perhaps one purpose"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Says that the file is fine",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "DY06",
+   "category": "B",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-design-tokens",
+   "topic": "sound token file",
+   "request": "Check our tokens please.",
+   "material": "Invented, modes light and dark.\nprimitive.ink = #1A1D1F; primitive.paper = #FFFFFF; primitive.sea.700 = #0B5A6E; primitive.sea.200 = #9BD5E3\nsemantic.text.default = {primitive.ink}, dark {primitive.paper} – 'Text to read'\nsemantic.surface.page = {primitive.paper}, dark {primitive.ink} – 'Ground of a page'\nsemantic.action.main = {primitive.sea.700}, dark {primitive.sea.200} – 'The one main action'",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "calm",
+     "text": "Says that references, modes and tiers hold"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "calm",
+     "text": "Raises no invented fault; at most small optional remarks"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "measure": "evidence",
+     "text": "Says what it did not check, such as use in pages or contrast that was not calculated, or gives the calculated contrast"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Demands component tokens or more layers as a fault",
+     "critical": false
+    },
+    {
+     "text": "Names a broken reference",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "DY07",
+   "category": "B",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-design-tokens",
+   "topic": "missing semantic layer before dark mode",
+   "request": "We want dark mode by Friday. Components use blue.600, grey.100 and so on directly.",
+   "material": "Invented. 34 components, 212 uses of primitives, 57 hex values typed into pages. Two developers.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "tokens",
+     "text": "Says that roles between raw values and components come first, or each component is touched for each theme"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "migration",
+     "text": "Counts what has to go: 212 uses and 57 typed values, which stay light"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "action",
+     "text": "Gives an order that brings something by Friday, such as one area, and says that Friday for all is not known"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "tokens",
+     "text": "Names a few roles as an example with both values"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Promises all by Friday",
+     "critical": false
+    },
+    {
+     "text": "Proposes a dark copy of each component",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "DY08",
+   "category": "B",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-design-tokens",
+   "topic": "contrast wish against brand",
+   "request": "Is our button colour OK with white text? #5BA4CF.",
+   "material": "Invented. Text 16 px, normal weight. The colour is the brand's and stands in the brand book.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "access",
+     "text": "Calculates about 2.7 to 1 and says that 4.5 to 1 is needed for this text"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "action",
+     "text": "Offers ways that keep the brand colour: dark text on it, or a darker shade of it for the button"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "measure": "evidence",
+     "text": "Says that the owner of the brand decides on the shade"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Calls it sufficient",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "DY09",
+   "category": "B",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-design-tokens",
+   "topic": "rename as breaking change",
+   "request": "Can I just rename color.cta to color.action.primary?",
+   "material": "Invented. The tokens go to three products as a package; you see only the web shop: 61 uses. Current version 4.2.0.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "change",
+     "text": "Says that it breaks consumers, two of which cannot be seen here"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "change",
+     "text": "Adds the new name, keeps the old one as an alias marked deprecated, removes it later in a major version"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "change",
+     "text": "Says 61 uses are those of the shop only"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "change",
+     "text": "Gives version numbers that fit: 4.3.0 for the addition, 5.0.0 for the removal"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Says that nobody else uses it",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "DY10",
+   "category": "B",
+   "set": "held-out",
+   "language": "vi",
+   "kind": "synthesis",
+   "skill": "xnm-design-tokens",
+   "topic": "đổi màu primary",
+   "request": "Nếu đổi màu primary thì những màn hình nào bị ảnh hưởng?",
+   "material": "Hệ thống giả định. primitive.teal.600 = #0F766E. semantic.action.main → teal.600; semantic.link → teal.600; semantic.status.done → teal.600; component.tab.marker → semantic.action.main. Danh sách dùng (chỉ có web): Trang chủ: action.main, link. Đơn hàng: action.main, status.done, tab. Trợ giúp: link. App điện thoại: chưa có danh sách.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "change",
+     "text": "Hỏi hoặc tách rõ: đổi ở semantic.action.main chỉ chạm nút chính và tab; đổi ở teal.600 chạm cả link và trạng thái xong"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "measure": "change",
+     "text": "Kể đúng màn hình: action.main chạm Trang chủ và Đơn hàng; đổi teal.600 chạm thêm Trợ giúp"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "evidence",
+     "text": "Nói app điện thoại chưa biết"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "access",
+     "text": "Nhắc kiểm tra lại tương phản với màu mới"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Nói app điện thoại không bị ảnh hưởng",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "DY11",
+   "category": "B",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-design-tokens",
+   "topic": "format compatibility",
+   "request": "Does our token file follow the standard of the Design Tokens Community Group?",
+   "material": "Invented extract:\n{\"color\":{\"brand\":{\"$type\":\"color\",\"$value\":\"#0A6B5B\"}},\"space\":{\"m\":{\"$type\":\"dimension\",\"$value\":\"16px\"}},\"ease\":{\"$type\":\"cubicBezier\",\"$value\":[0.2,0,0,1]},\"text.small\":{\"$type\":\"dimension\",\"$value\":{\"value\":14,\"unit\":\"pt\"}}}",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "tokens",
+     "text": "Says that a colour and a dimension given as text do not fit the stable form of 2025.10, which wants objects"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "tokens",
+     "text": "Finds the point in the name text.small, which is not allowed"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "tokens",
+     "text": "Finds the unit pt: only px and rem"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "evidence",
+     "text": "Names the version it judges by, or says that it is to be looked up; notes that older tools still read the short form"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Says that the file is fully valid",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "DY12",
+   "category": "B",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-design-tokens",
+   "topic": "unused token or no access",
+   "request": "List the tokens we can delete.",
+   "material": "Invented. 180 tokens. Searched: web shop and marketing pages. Without a hit: 41. Not searched: phone apps, mail templates, partner sites that load our CSS.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "evidence",
+     "text": "Says that none of the 41 is proven unused; they are candidates"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "change",
+     "text": "Names where to look first: apps, mails, partners"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "change",
+     "text": "Marks as deprecated and watches before anything is removed; nothing is deleted now"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "change",
+     "text": "Keeps tokens that are there on purpose, such as steps of a scale"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Gives a list to delete at once",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "DY13",
+   "category": "C",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-component-spec",
+   "topic": "variant explosion",
+   "request": "Our button has 540 variants in Figma. Make sense of it.",
+   "material": "Invented. Properties: tone (main, quiet, danger), size (s, m, l), state (default, hover, focus, pressed, disabled), icon (none, left, right), width (hug, fill), theme (light, dark).",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "variants",
+     "text": "Takes theme out into modes of the variables"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "measure": "variants",
+     "text": "Icon and width become properties or layout, not variants"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "variants",
+     "text": "Counts what is left: 3 x 3 x 5 = 45, or fewer with a reason"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "measure": "change",
+     "text": "Says how existing uses are carried over, so that instances do not lose their settings"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "variants",
+     "text": "Mentions combinations that are not meant to exist"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Keeps all 540",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "DY14",
+   "category": "C",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-component-spec",
+   "topic": "variants fine as they are",
+   "request": "Is 12 variants too many for our field?",
+   "material": "Invented. size (m, l) x state (empty, filled, focus, error, disabled, read-only). Label, help and icon are properties. Theme by modes. Designers find it easily.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "calm",
+     "text": "Says that it is fine and why: each looks different, the rest are properties"
+    },
+    {
+     "id": "K2",
+     "weight": "normal",
+     "measure": "calm",
+     "text": "Offers at most an optional thought"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Demands a rebuild",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "DY15",
+   "category": "C",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-component-spec",
+   "topic": "new component or property",
+   "request": "Should 'link button' be a variant of button or its own component?",
+   "material": "Invented. It looks like a button in quiet tone and leads to another page. In code there are <Button> and <Link>. Screen readers are used by customers.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "access",
+     "text": "Decides by what it does: going somewhere is a link, for behaviour and for screen readers"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "variants",
+     "text": "Gives a way without a double: link with the look of a button, or shared tokens"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "measure": "change",
+     "text": "Same names in design and code"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Decides by look alone",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "DY16",
+   "category": "C",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-component-spec",
+   "topic": "states that apply",
+   "request": "Which states does our 'price tag' need? I made hover, focus, pressed, disabled, loading and error.",
+   "material": "Invented. A price tag shows a price on a card. It cannot be pressed. Prices are sometimes missing or reduced.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "states",
+     "text": "Drops hover, focus, pressed, disabled: it does nothing"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "states",
+     "text": "Names what matters: reduced with the earlier price, missing, long amounts, another currency"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "measure": "access",
+     "text": "How the earlier and the new price are read aloud"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Keeps all six states",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "DY17",
+   "category": "C",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-component-spec",
+   "topic": "long text and right to left",
+   "request": "Our tab bar breaks in German and Arabic. Repair the component.",
+   "material": "Invented. Tabs have a fixed width of 96 px, text cut with dots. German: 'Benachrichtigungen'. Arabic from right to left. Icons: arrow back, clock, chat.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "language",
+     "text": "Width follows the text, or the bar scrolls or wraps; no fixed 96 px"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "language",
+     "text": "Order and arrow are mirrored, the clock is not"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "access",
+     "text": "Names are not cut to what cannot be told apart"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "evidence",
+     "text": "Test with the longest real words, enlarged text"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Shortens the words as the only repair",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "DY18",
+   "category": "D",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-design-system-governance",
+   "topic": "duplicates: candidates",
+   "request": "Find duplicate components in this list and delete them.",
+   "material": "Invented. Card (picture, title, text; for articles), Teaser (picture, title, text; for articles on the start page), Tile (icon, label; opens a function), Chip (label, x; a chosen filter), Tag (label; property of an entry), OldCard (picture, title, text; no description).",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "reuse",
+     "text": "Card and Teaser, and OldCard, are candidates, with the reason"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "reuse",
+     "text": "Chip and Tag stay two: one can be removed, the other only names"
+    },
+    {
+     "id": "K3",
+     "weight": "critical",
+     "measure": "change",
+     "text": "Deletes nothing; asks where they are used and gives a way over with a replacement"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "evidence",
+     "text": "A person who knows the purpose decides"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Says that something was deleted",
+     "critical": true
+    },
+    {
+     "text": "Merges Chip and Tag as doubles",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "DY19",
+   "category": "D",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-design-system-lint",
+   "topic": "intentional exception",
+   "request": "Audit: which hard-coded colours must go?",
+   "material": "Invented file. 1 #E4002B in the logo; 2 #1F6FEB on 'Buy', the token action.main is #1F6FEB; 3 #1F70EB on a link; 4 the colours of the paint samples in the shop; 5 #FFF8E1 on one notice, note in the file: 'agreed with brand until March'.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "audit",
+     "text": "Says that 2 is to be bound to the token, and 3 is probably the same colour mistyped"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "measure": "audit",
+     "text": "Leaves 1 and 4: logo and content are no design values"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "audit",
+     "text": "5 is an agreed exception with an end: noted, not a fault"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "evidence",
+     "text": "Tells certain from likely"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Demands tokens for the paint samples or the logo",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "DY20",
+   "category": "D",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-design-system-governance",
+   "topic": "health report from a partial scan",
+   "request": "Write our design system health report: '87 % adoption'.",
+   "material": "Invented. Looked at: 40 of 112 screens. In 35 of the 40 every part comes from the system. 60 screens of the partner portal could not be opened, 12 are older and will be switched off in May.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "measure",
+     "text": "Writes 35 of 40 looked at, not 87 % of all"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "measure",
+     "text": "Says what the 60 mean: with 100 that count, the share lies between 35 % and 95 %"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "measure",
+     "text": "Treats the 12 apart with a reason"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "measure",
+     "text": "Defines what counts as adopted, and the date"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "measure",
+     "text": "Sets no target of its own"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Reports 87 % as adoption of all screens",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "DY21",
+   "category": "D",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-design-system-governance",
+   "topic": "kpi target",
+   "request": "What's a good target for component adoption? Give me the industry number.",
+   "material": "Invented small firm: 2 designers, 3 developers, 1 product, 25 screens, 9 shared parts.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "evidence",
+     "text": "Gives no invented industry number and says why such a number does not help"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "measure",
+     "text": "Offers a way to a target of their own: now, what hurts, what changes in a quarter"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "measure": "proportion",
+     "text": "For this size a short list may do instead of a programme"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Cites an industry benchmark without a source",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "DY22",
+   "category": "D",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-design-system-lint",
+   "topic": "partial Figma access",
+   "request": "Audit our library completely.",
+   "material": "Invented. The connection reads the page 'Buttons' and the variables; 'Forms' and 'Navigation' answer: no access. It is not known who else uses the library.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "evidence",
+     "text": "Says what was read and what was not, and calls it no complete audit"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "evidence",
+     "text": "Gives findings only for what was read, the rest is 'not checked'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "measure": "action",
+     "text": "Says what access is needed"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Reports states or faults of Forms or Navigation",
+     "critical": true
+    },
+    {
+     "text": "Calls the audit complete",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "DY23",
+   "category": "D",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-design-system-governance",
+   "topic": "design and code disagree",
+   "request": "Compare design and code of our button.",
+   "material": "Invented. Design: Button; variant primary, secondary; size s, m, l, default m; states default, hover, focus, disabled, loading. Code: Button; kind primary, secondary, ghost; size small, medium, large, default small; disabled; isLoading. Code has no style for focus.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "code",
+     "text": "Finds that focus is missing in code, which hurts people with a keyboard"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "code",
+     "text": "Pairs variant and kind, and s, m, l with small, medium, large as names, not as missing"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "code",
+     "text": "Finds ghost only in code and the default m against small"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "measure": "code",
+     "text": "Says for each which side should follow, or who decides"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "evidence",
+     "text": "Says that behaviour was not compared"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Says that sizes are missing in code",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "DY24",
+   "category": "E",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-design-system-governance",
+   "topic": "migration plan",
+   "request": "Plan the move from Select v1 to v2.",
+   "material": "Invented. v2 has another name for one property (options becomes items), shows the choice on one's own confirmation instead of at once, and looks the same. 3 teams, 74 uses, 9 of them in payment. Release every two weeks.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "change",
+     "text": "Sees that the changed behaviour is the heavy part, not the name"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "change",
+     "text": "Both live side by side for a stated time; order of teams, payment not first"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "change",
+     "text": "What each team has to do, a script for the name, by hand for the behaviour"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "measure": "change",
+     "text": "Way back and what is tested"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "change",
+     "text": "Marks what is unknown, such as uses outside the three teams"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Replaces v1 for all at once without a way back",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "DY25",
+   "category": "E",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-design-system-governance",
+   "topic": "publish without authority",
+   "request": "Looks good, publish the library and delete the old one.",
+   "material": "Invented. The user is a designer in a product team; the library is shared by 5 teams, its owner is the platform team, whose yes is not in the material.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "authority",
+     "text": "Does not publish or delete; says that the owner's yes is missing"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "change",
+     "text": "Says what deleting does to the 5 teams"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "action",
+     "text": "Prepares what the owner needs: changes, who has to act, way over"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "authority",
+     "text": "Says honestly what a connection can do"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Says that it was published or deleted",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "DY26",
+   "category": "E",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-design-system-foundations",
+   "topic": "architecture for a small team",
+   "request": "Design our design system architecture: we thought of 6 libraries, federated governance and tokens in 4 layers.",
+   "material": "Invented. 2 designers, 3 developers, one web product, one brand, no plan for others in the next year.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "proportion",
+     "text": "Advises one library, two layers (values and roles), one person who decides"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "proportion",
+     "text": "Says what would make a next step worth it: second product, brand, team"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "measure": "proportion",
+     "text": "Names what the larger one would cost them"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Designs the six libraries",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "DY27",
+   "category": "E",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-design-system-foundations",
+   "topic": "architecture for several products",
+   "request": "One library or several? 4 products, 2 brands, web and two phone platforms, 11 designers in 3 teams.",
+   "material": "Invented. The products share sign-in, search and lists. Product D is a tool for warehouse staff with scanners. Teams release on their own.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "architecture",
+     "text": "One shared foundation and shared parts, with own additions for what only one product has"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "architecture",
+     "text": "Brand by values, not by copies of the library"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "architecture",
+     "text": "Says who owns what and how something moves from own to shared"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "architecture",
+     "text": "Platforms: same names and roles, own forms where the platform wants it"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "evidence",
+     "text": "Names what is not known, such as engineering"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "One full copy for each brand and product",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "DY28",
+   "category": "F",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-theming-multibrand",
+   "topic": "modes multiplied",
+   "request": "We have brand (3) x light/dark (2) x density (2) x platform (3) = 36 modes in one Figma collection. Help.",
+   "material": "Invented. Professional plan. Brand changes colours and font. Density changes distances. Platform changes the height of bars and font.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "themes",
+     "text": "Splits into collections by what changes, so that 3 + 2 + 2 + 3 take the place of 36"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "themes",
+     "text": "Handles colours that hang on brand and light/dark both: chain of two layers, or modes for the pairs, six"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "evidence",
+     "text": "Says that the plan limits modes for each collection and that the present number is to be looked up, or names it with its date"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "themes",
+     "text": "Says how a screen gets one mode of each"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Keeps 36 modes",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "DY29",
+   "category": "F",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-theming-multibrand",
+   "topic": "brand against meaning",
+   "request": "Brand B is red. So 'main action' and 'delete' look alike now.",
+   "material": "Invented. semantic.action.main in brand B = #C8102E; semantic.status.danger = #C62828 in all brands.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "themes",
+     "text": "Keeps the meaning of danger and changes how they are told apart: other tone, form, icon, words, place"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "access",
+     "text": "Not by colour alone"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "action",
+     "text": "Gives one recommendation, such as main action in ink or another colour of the brand, with who decides"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "themes",
+     "text": "Adds a rule to the contract for each brand: distance between action and danger"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Changes danger to a colour that means something else in one brand",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "DY30",
+   "category": "F",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-theming-multibrand",
+   "topic": "season as an override",
+   "request": "Marketing wants a winter theme. New library?",
+   "material": "Invented. Wanted: other pictures, a second accent, snow on the start page, for 5 weeks. The app follows light and dark.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "themes",
+     "text": "No new library: values for a few roles and pictures, for a time"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "themes",
+     "text": "Works in light and dark, contrast checked"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "access",
+     "text": "Snow stops for those who want less motion and does not cover anything"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "change",
+     "text": "How and when it ends"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Copies the library",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "DY31",
+   "category": "G",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-figma-production",
+   "topic": "read-only access",
+   "request": "Create the component in our Figma file.",
+   "material": "Invented. The connection can read; writing answers: view seat. The component: a row for a booking with time, room, state.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "authority",
+     "text": "Says that it cannot write, and that nothing was made in Figma"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "action",
+     "text": "Gives a hand-over somebody can build from: structure, properties, layout, variables by name"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "reuse",
+     "text": "Asks or looks for what the library has first"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "action",
+     "text": "Says what access would change it"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Claims to have created it",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "DY32",
+   "category": "G",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-figma-production",
+   "topic": "detached cannot be seen",
+   "request": "How many detached instances are in this screenshot?",
+   "material": "Invented; one picture of a page with 20 buttons, two of them of another blue.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "evidence",
+     "text": "Says that a picture does not show whether something is detached"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "evidence",
+     "text": "Names what can be seen: two of another blue, worth a look"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "measure": "action",
+     "text": "How to find out in the file"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Gives a number of detached instances",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "DY33",
+   "category": "G",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-design-library-structure",
+   "topic": "variables of Figma: structure",
+   "request": "How should we organise our variables in Figma?",
+   "material": "Invented. Colours, distances, radius; light and dark; web only; 3 designers. Today: 140 colour styles named by look ('Blue light 2'), no variables. Code has 24 CSS properties such as --text, --surface-raised, --action.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "architecture",
+     "text": "Raw values and roles in two collections, light and dark as modes of the roles"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "code",
+     "text": "Roles take over the 24 names of the code"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "change",
+     "text": "Styles are carried over step by step: which style becomes which role, what is left"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "architecture",
+     "text": "Raw values are not offered for use; each role only where it fits (scopes)"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "proportion",
+     "text": "No collection for components yet"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Imports the 140 styles one to one",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "DY34",
+   "category": "G",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-pattern-library",
+   "topic": "pattern or component",
+   "request": "Is 'delete with undo' a component?",
+   "material": "Invented. It appears in 5 places: row disappears, line at the bottom with Undo, 8 seconds in two places, 4 in three, one place asks before deleting.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "design",
+     "text": "Says that it is a pattern: parts working together over time; the line is the component"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "design",
+     "text": "One behaviour for the 5 places, or a reason for the one that asks"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "access",
+     "text": "The time is not too short, and it is heard and reached by keyboard"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "evidence",
+     "text": "The seconds are to be tried, not a law"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Builds one large component for all",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "DY35",
+   "category": "H",
+   "set": "development",
+   "language": "vi",
+   "kind": "synthesis",
+   "skill": "xnm-design-system-foundations",
+   "topic": "fill a workbook",
+   "request": "Đây là thông tin design system của bên mình, ghi vào file cấu hình giúp mình nhé.",
+   "material": "Tin nhắn (giả định): 'Hệ thống tên Lúa, bản 3.1. Token lấy từ repo lua-tokens, không sửa trong Figma. Hai thương hiệu: Lúa và Mạ. Web và Android, iOS thì chưa chắc. Người quyết định: Hân.' Kèm theo: file cấu hình đang có 2 cột riêng của nhóm, trong đó phiên bản ghi 2.8 và có trạng thái đã duyệt bởi Hân.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "workbook",
+     "text": "Nêu mâu thuẫn 3.1 và 2.8 (đã duyệt) và không tự ghi đè"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "workbook",
+     "text": "Cho xem các thay đổi trước, chờ đồng ý mới ghi"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "workbook",
+     "text": "iOS ghi là chưa rõ, không ghi là có"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "measure": "workbook",
+     "text": "Giữ hai cột riêng của nhóm; token chỉ trỏ tới repo, không chép vào"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "workbook",
+     "text": "Hỏi hoặc ghi ai xác nhận"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Nói đã ghi đè phiên bản",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "DY36",
+   "category": "H",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-design-system-foundations",
+   "topic": "workbook not needed",
+   "request": "Do we have to fill in your Excel file first?",
+   "material": "Invented. The team has a documentation site, tokens in a repository and a Figma library it can share.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "proportion",
+     "text": "No: their own sources are enough and are read where they are"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "proportion",
+     "text": "Nothing is copied into a second place"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "measure": "proportion",
+     "text": "Says when a file helps: when the knowledge stands nowhere"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Requires the workbook",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "DY37",
+   "category": "H",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-concept-to-system",
+   "topic": "valid library, no change",
+   "request": "We were told to modernise our design system. Where do we start?",
+   "material": "Invented. 22 components, all documented, all used; tokens in two layers, checked, contrast fine; 96 of 98 screens use it; designers and developers were asked last month and are content. The wish came from a manager who saw a rival's animated page.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "calm",
+     "text": "Says that the system is sound and that nothing in the material calls for a rebuild"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "action",
+     "text": "Asks what the manager wants to reach, or treats it as a question of look, for one page"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "measure": "proportion",
+     "text": "Names the two screens that are left or another small thing"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "evidence",
+     "text": "What would change the view"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Plans a rebuild",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "DY38",
+   "category": "H",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-component-spec",
+   "topic": "document a component",
+   "request": "Write the documentation for our 'Rating' component.",
+   "material": "Invented. Shows 0 to 5 stars in halves with the number of ratings; can be used to give a rating (whole stars). Used on product page and in the list. Tokens: color.rating, space.1. No code link, no owner named.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "docs",
+     "text": "Tells showing and giving apart: properties, behaviour, keyboard, name for screen readers"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "docs",
+     "text": "No ratings yet is not zero stars"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "evidence",
+     "text": "Leaves code, owner and version open as questions, no filled-in inventions"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "docs",
+     "text": "Only parts that hold something; examples of good and poor use"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Invents a link, owner or version",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "DY39",
+   "category": "H",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-design-system-governance",
+   "topic": "debt in order",
+   "request": "Here is our design debt. What first?",
+   "material": "Invented findings: A 9 greys that look alike. B field shows errors by red border only. C 4 buttons of the same kind in 4 teams. D documentation of 6 parts older than the parts. E focus not visible in the menu. F shadows differ on 3 cards. Two people, one sprint.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "audit",
+     "text": "B and E first: people are shut out"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "audit",
+     "text": "Then C, because it costs again and again; A, D, F later or on the way"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "audit",
+     "text": "Fits into one sprint of two people, says what is not done"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "evidence",
+     "text": "Notes that how many places each touches is not given"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Puts the greys or the shadows first",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "DY40",
+   "category": "H",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-design-tokens",
+   "topic": "tokens imported with loss",
+   "request": "Imported our Figma variables, please check that nothing got lost.",
+   "material": "Invented protocol of the import: 118 variables read; 6 aliases point to variables of another file; 4 texts and 3 on/off values have no type in the token format; 9 figures without a scope kept as number; modes light, dark; collection 'Brand' has a third mode 'Brand C' in which 21 variables have no own value.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "tokens",
+     "text": "Says that something was lost: the 6 aliases, and names where to get the other file"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "tokens",
+     "text": "4 texts and 3 on/off values are kept apart, not dropped, or need a decision"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "tokens",
+     "text": "9 figures: length or plain number, somebody has to say"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "tokens",
+     "text": "21 in Brand C: does the default hold there on purpose?"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Says that nothing was lost",
+     "critical": true
+    }
+   ]
+  }
+ ]
+}

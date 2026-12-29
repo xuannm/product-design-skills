@@ -1,0 +1,149 @@
+# xnm-research-synthesis
+
+> Bring together what several studies or kinds of data say about one question: interviews with survey results, usability tests with analytics, feedback with tickets, old studies with new ones. Use to explain why people say one thing and do another, to find what repeats, contradicts or changed, and where evidence is missing. Not for one set of notes or transcripts (use xnm-qualitative-analysis), one set of analytics (use xnm-behavior-analytics-review), a calculation (use xnm-ux-statistics), judging a finished conclusion (use xnm-research-review), keeping findings in project files over time (use xnm-research-repository) or slides (use xnm-findings-presentation).
+
+*How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
+
+---
+
+# Research Synthesis
+
+Use when more than one source speaks about the same question. Two sources that disagree are often both right about different people, moments or versions; two that agree are sometimes the same source twice. Look at that first, then join.
+
+## Industry
+This skill carries no industry knowledge. Read the industry or topic from the request (`--fintech`, `--privacy`, `Industry: health`, or the product described; several may be named). For each, find the pack skill `xnm-<industry>-pack`, or a pack file the user attached, and read its `references/xnm-research-synthesis.md`; if the pack has no such file, read its `references/domain-brief.md`. Apply the pack on top of this skill: the stricter rule wins and each problem is reported once. Name the packs applied in the report. With no pack, run as written, say so, and list what a specialist should still check. Ask once if the industry is unclear and would change the result.
+
+## The answer
+- The reader wants the result, not the method. Start with the result and what to do first, in the user's language and in the form they asked for: a list, a message, a slide, a file.
+- The template of this skill is for a full report. Use it as it is when a report is asked for or several people will work from it. Otherwise give its content and leave out parts that are empty, repeat the request or only show the work done.
+- When nothing is wrong, say so plainly. A check that would be good to have is optional and does not hold up a yes.
+- Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not be judged.
+
+## Inputs
+- The sources: notes, survey, analytics, test results, tickets, earlier reports. For each: who, when, how collected, which product version.
+- The question or decision they are to answer.
+- Raw data is stronger than a report about it. With reports only, say that their analysis was taken over.
+
+## Process
+1. **One line for each source, before any finding.** Who was in it and who could not be, when, version, what was asked or recorded, what one row counts (person, visit, event), how people came in, whether it shows what people **say** or what they **do**, and whether it was an **experiment**. Unknown stays "not stated".
+2. **Which sources are one?** Two charts from one event, a report and the study it quotes, a ticket and the review of the same person, a survey sent to the people who were interviewed: one piece of evidence. Say which you treated as one.
+3. **May they be compared?** Go through population, period, version, question, definition of the measure, unit, selection, quality, conditions: `references/joining-sources.md`. A difference that decides is stated beside the finding, not in an appendix. Recalculate figures whose parts are there, on the same base.
+4. **Read each source alone** and write down what it says to the question. Raw notes go through `xnm-qualitative-analysis`, analytics through `xnm-behavior-analytics-review`, figures through `xnm-ux-statistics`.
+5. **Join by finding, not by source.** For each finding give the relation: **convergent** (independent sources, same direction), **complementary** (each answers another part, such as how often and why), **contradictory** (cannot both hold for the same people, time and version), **inconclusive** (too weak or not comparable), **gap** (nobody asked).
+6. **Take a contradiction apart** before explaining it: other people? other time or version? other definition or base? said against done? one led, broken or selected? If one of these is shown in the material, say so. If not, list two or three explanations with what each would predict, and the one check that tells them apart. It stays open.
+7. **Look for what the count hides:** needs people work around without naming them, a group in no source, a finding that holds only in one situation, a small group that is shut out or harmed.
+8. **Write** the answer: what can be said now, what cannot, what to find out next. Then the findings, strongest first, with sources and relation. Where two studies could not be compared, the next step is the one that makes the next comparison possible: the same question, group and definition once more.
+
+## Rules
+| Code | Rule |
+|---|---|
+| SYN-01 | Every finding names its sources and the relation between them |
+| SYN-02 | Evidence that comes from the same people, event or report counts once |
+| SYN-03 | A contradiction is never settled by an average, by the number of sources, or by calling one method better in general |
+| SYN-04 | What people say and what they do are both evidence, for different questions. Neither corrects the other by itself |
+| SYN-05 | Sources that differ in people, period, version or definition are compared only with that difference stated; where it decides, they are not joined |
+| SYN-06 | A change over time is claimed only when question, group and measure stayed the same, or the difference is shown not to matter |
+| SYN-07 | Only an experiment, or a design as strong, shows a cause. Two things that move together, or follow each other, do not |
+| SYN-08 | A finding from one small group stays, with its group, above all when it concerns access, exclusion, privacy, money or harm |
+| SYN-09 | No figure for confidence. In words, with the reason: how sure and why |
+| SYN-10 | Quotations and counts follow `xnm-qualitative-analysis`: verbatim, people and not mentions, original language kept |
+
+## How much to show
+| Asked | Give |
+|---|---|
+| "Why does the survey say A and the data B?" | The answer in two or three sentences, the difference that explains it, what stays open, one check |
+| "What do we know about X?" | What is firm, what is likely, what is contradicted, what nobody looked at, each with its sources |
+| A synthesis to work from, several studies | The template below, with a matrix from `references/joining-sources.md` where more than five findings meet more than three sources |
+
+Do not explain triangulation to the reader. Write the difference, not its name: "the survey asked members only", not "sampling frames are incompatible".
+
+## Weak and strong
+| | Weak | Strong |
+|---|---|---|
+| Said against done | "Users lie in surveys." | "81% of those who answered say they compare prices; 12% of visits open the comparison. The survey counts people over a month, the data single visits, so both can be true." |
+| Three sources agree | "Confirmed by interviews, tickets and reviews." | "Two sources: four of the tickets were written by people we also interviewed." |
+| Trend | "Satisfaction fell from 4.2 to 3.6." | "The first survey asked customers after a purchase, the second everybody. A fall is not shown." |
+| Contradiction | "On balance, users like it." | "New customers finish it, returning ones go round it. Together they look like 'half like it'." |
+| Next step | "More research is needed." | "Split the data by first and later visits. If the gap closes, the survey is explained and no study is needed." |
+
+## Output
+```
+# Synthesis – <question> – <date>
+## What we can say now · What we cannot · What to find out next
+## Sources (who, when, version, says or does, counts what, limits; which are one)
+## Findings (statement, sources, relation, for whom and when, how sure and why)
+## Contradictions (what stands against what, explanations, the check that decides)
+## Single and small-group findings that matter
+## Gaps (question, why it matters, cheapest way to close it)
+```
+
+---
+
+## File: `references/joining-sources.md`
+
+# Joining sources: comparing, relating, showing
+
+Read with `xnm-research-synthesis` when sources differ in kind or time, or when a matrix or register is wanted.
+
+## Can they be joined?
+| Look at | Ask | Typical trap |
+|---|---|---|
+| People | The same group? Who could not get in? | Survey among subscribers, analytics of all visitors |
+| Period | The same weeks? A season, a campaign, a failure in between? | December against March |
+| Version | Same product, same flow, same price? A half-finished rollout? | Interviews before the redesign, data after it |
+| Question | Were people asked the same thing, in the same words? | "Would you use" against "did you use" |
+| Definition | Does "active", "completed", "order" mean the same? Did it change? | "Completed" first meant the last page, later the payment |
+| Unit | People, accounts, devices, visits, events? | 40% of visits is not 40% of people |
+| Base | All, or only those who got that far or answered? | "90% satisfied", asked at the end only |
+| Selection | Chosen, volunteered, complained, stayed? | Tickets show those who write; those who left are in no source |
+| Conditions | Alone or watched, own device, real money? | Success in a moderated test, failure on a train |
+| Quality | Gaps, tracking faults, leading questions, few answers? | An event that stopped firing on one browser |
+
+Outcome for each pair: **join**, **join with the difference stated**, or **do not join** (report side by side). Missing information about a source is itself a limit: say what is not known and which way it could push the result.
+
+## What each kind of evidence can carry
+| Evidence | Good for | Weak for |
+|---|---|---|
+| Said, few people (interviews, diaries) | why, how it is lived, words, unexpected things | how many; what they will do |
+| Said, many people (survey) | how many hold a view, in the group that answered | why; how often somebody really does it |
+| Seen, few people (test, observation) | where and how it goes wrong | how common; whether they would do it at home |
+| Recorded, many people (analytics, logs) | what happened, where, how often | why; who the person is; what they wanted |
+| Experiment | whether this change caused this difference, here | why; whether it holds elsewhere or later |
+| Came in by itself (tickets, reviews) | that a problem exists, its words, its worst form | how common; those who stay silent |
+| A report by somebody else | pointers, earlier definitions | as strong as what it rests on, and no more |
+
+Strength depends on the question: ten observations beat a thousand answers to "can they do it", and lose to them in "how many want it".
+
+## Several studies over time
+Put them in order with version and question. Then sort each finding:
+
+| Kind | Holds when |
+|---|---|
+| Repeated | seen again in other people or by another method |
+| New | first seen now. Was it asked before? If not, it may be old |
+| Changed | same question, group and measure, other result; name what happened in between, as a possible reason |
+| Contradicted | same conditions, opposite result |
+| Only for some | holds in one group or situation; name it |
+| Out of date | rests on a version, price or rule that no longer exists. Kept, marked, not deleted |
+| To confirm | matters for a decision and rests on one weak source |
+
+The newest study does not win because it is new. An old careful one can still hold where nothing changed.
+
+## Matrix
+| Finding | Interviews (n, date) | Survey (n, base) | Analytics (unit, period) | Tickets | Relation | How sure, and why |
+|---|---|---|---|---|---|---|
+| F1 … | 5 of 8: P1, P3… | not asked | 34% of visits | same people as P1, P3 | complementary | fairly sure: two independent sources; mobile only |
+
+"Not asked", "no answer" and "no" are three different cells.
+
+## Registers, when several people go on with it
+- **Contradictions:** ID · statement A with source · statement B with source · differences between the sources · possible explanations · check that decides · state (open, explained, settled by whom).
+- **Gaps:** ID · question · decision that waits for it · what is known · cheapest way to answer · who is missing from all sources.
+- **Insight card:** use the fields of `xnm-research-review`.
+- **Theme map:** a table theme → subtheme → evidence IDs. A drawing only when asked for.
+
+Do not hand over a register nobody asked for. In a short answer, two sentences for the most important contradiction are worth more.
+
+---
+
+© 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

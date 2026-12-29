@@ -1,0 +1,96 @@
+---
+name: xnm-spec-traceability
+description: "Build a traceability matrix between specs (REQ-IDs), Figma UX and Figma UI. Use to check coverage between documents and designs. Not for writing the spec (use xnm-spec-writer), and not for comparing a build with the design (use xnm-design-build-parity)."
+---
+
+# Spec Traceability
+
+Use when the user wants to check requirement documents (Word specs) against UX and UI designs, build a traceability matrix, or find dropped requirements / designs with no requirement. Applies to any app, web or embedded UI. This is the TRACE group among the audit skills.
+
+## Industry
+This skill carries no industry knowledge. Read the industry or topic from the request (`--fintech`, `--privacy`, `Industry: health`, or the product described; several may be named). For each, find the pack skill `xnm-<industry>-pack`, or a pack file the user attached, and read its `references/xnm-spec-traceability.md`; if the pack has no such file, read its `references/domain-brief.md`. Apply the pack on top of this skill: the stricter rule wins and each problem is reported once. Name the packs applied in the report. With no pack, run as written, say so, and list what a specialist should still check. Ask once if the industry is unclear and would change the result.
+
+## The answer
+- The reader wants the result, not the method. Start with the result and what to do first, in the user's language and in the form they asked for: a list, a message, a slide, a file.
+- The template of this skill is for a full report. Use it as it is when a report is asked for or several people will work from it. Otherwise give its content and leave out parts that are empty, repeat the request or only show the work done.
+- When nothing is wrong, say so plainly. A check that would be good to have is optional and does not hold up a yes.
+- Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not be judged.
+
+## Inputs
+- Word specs (.docx). They may hold a requirements table or numbered paragraphs.
+- Figma UX and Figma UI links with `node-id`.
+- (Optional) the standard ScreenID list / sitemap.
+
+## Check the links by calculation
+Where code can run, put the IDs into one JSON file (requirements; screens with the requirements each serves; tests with what each covers; design changes from `xnm-design-change-log`) and run `python scripts/trace_check.py trace.json`. A requirement met by a sound, a voice prompt, a state, an email, a log, a system rule or an interface needs no screen (TRACE-01): give it `"targets": [{"kind": "email", "id": "label email"}]`; without `targets` it needs a screen. The script reports requirements with no target or no test (an empty or missing list of tests means every one), screens that serve no requirement, changes with no test, tests that check nothing, references to IDs that do not exist and duplicate IDs, and gives the share of requirements that have both their target and a test. IDs are compared exactly. A check that could not run is printed under "Not checked" with the reason: copy those lines into the report, never count them as passed. The script proves that a link exists, not that the screen satisfies the requirement or that the test tests it: read the matrix for that.
+
+## Weak and strong
+| | Weak | Strong |
+|---|---|---|
+| Match | Joined because the texts are similar | Joined by ScreenID or REQ-ID; a join by content is marked Inferred |
+| Gap | "Some requirements are missing screens." | "REQ-PAY-014 (refund failed) has no UX frame and no UI frame." |
+| Target | "REQ-ACC-006 (confirmation email) has no screen: add the email to the screen list." | "REQ-ACC-006: target email, linked to test T6. No screen needed. Question: the text of the email is not in the files; who holds it?" |
+| Absent or unknown | "To verify: does SHR-040 show the expiry date?" (all texts of SHR-040 are in the file, none is a date) | "SHR-040 does not show the expiry date that REQ-SHR-009 asks for (TRACE-07)." To verify only if the texts of SHR-040 were not supplied |
+| Drift | "UI differs from UX." | "PAY-030: UX has Cancel and Pay; UI has only Pay (node 14:220)." |
+| ID read | "MED-HOM010-003" (prefix lost) | "FR-MED-HOM010-003", checked against the document on the first ten IDs |
+| Coverage | "Mostly covered." | "41 of 48 requirements have a screen; 7 listed; 3 screens trace to no requirement." |
+
+## Process
+1. **Extract requirements from Word** with python-docx: read both paragraphs and tables; recognise requirement IDs by a pattern limited to known prefixes (default `\b(?:REQ|FR|NFR|SysReq|StR|BRQ)(?:[-_][A-Z0-9]{1,10})*[-_]\d{1,4}\b`, which reads the whole of `REQ-001`, `FR-12`, `REQ-PAY-012`, `FR-PAY-HOM010-003`, `SysReq-PAY-004` and `StR-PAY-001`). Do not use an open pattern such as "letters, hyphen, digits" to collect requirements: it also takes `UTF-8`, `SHA-256`, `step-2`, `Jan-15`, references to standards, and the ScreenIDs themselves (`PAY-030`), so screens are counted as requirements. If the default finds nothing, or far fewer IDs than the document has numbered statements, list the candidate prefixes with their counts and three examples each, leave out every prefix that also names a frame in Figma, and ask the user which prefixes are requirements. Use the pattern as a whole match, never one of its groups, and check on the first ten IDs found that none has lost its prefix. For each REQ take: description, target (screen, sound or voice, state, email, log, system rule, interface), ScreenIDs mentioned, level (shall/should/may or Mandatory/Optional), conditions (online/offline, user role, device or product state), states and errors described.
+   - If the document has no REQ-IDs: create temporary IDs `TMP-<section>-<number>` from the section headings, and say they are temporary.
+2. **Figma inventory**: `get_metadata` lists pages → frames. Take the ScreenID from the frame name (default regex `^[A-Z]{2,5}-\d{2,4}`). `get_screenshot` for screens whose content must be compared.
+3. **Join**:
+   - REQ ↔ ScreenID: by the ScreenID named in the spec; where the spec names none, propose a join by content match (function name, button label) and mark it `Inferred`.
+   - UX frame ↔ UI frame: by ScreenID; failing that, by closest name.
+4. **Check** (below).
+5. **Export** the Excel matrix + a report. Ask before writing anything to Figma.
+
+## Every problem is a finding
+- Every problem seen in the material is a row of the findings table. A note, a remark below the table or a list "worth improving" is no place for a problem.
+- One fault, one row. A second consequence of the same fault goes into the same row: a field without a label has no name for a screen reader and no larger area to click, which is one row with two consequences. Two faults of one element are two rows.
+- Leave out an observation when no user can be named for whom the fix changes anything.
+- A problem that breaks no requirement and no criterion of the standard gets the level **Best practice**. It is counted apart and never called a failure of the standard.
+- Order of the table: failures of the standard first, by level, and Best practice last, so that a reader can stop there. An order that the user prescribes comes first; the rows of one item then follow this order.
+- "None found" stands for an item only when nothing about that item appears anywhere else in the report.
+- **To verify** is for material that is missing or cannot be read. When the material is there and the required element is not in it, report the gap with its level.
+- When the user prescribes a table, every finding goes into that table; a level or verification that has no column goes into the text of the row.
+
+## Checks
+| Code | Check | Level |
+|---|---|---|
+| TRACE-01 | A mandatory REQ has no link to the target it needs. First class the target of each REQ: a screen, a spoken or sound response, a state with nothing shown, an email or other message sent, a log or data record, a system rule, or an interface to another system. Only a REQ whose target is a screen needs a ScreenID; the others need the turn of the dialogue, the state, the message, the record, the rule or the interface named. A REQ whose target is an email, a log or a system rule is never reported as missing a screen, and never gets the fix "add it to the screen list"; where the material does not hold its content, ask for it under the open questions, not in the findings. Report as missing only a target that is required and not linked | C |
+| TRACE-02 | A UX screen has no UI version | M |
+| TRACE-03 | A UI screen is not in the UX (added outside the flow) | m |
+| TRACE-04 | A screen is tied to no REQ (missing spec or surplus design) | m |
+| TRACE-05 | UI drifts from UX: missing/extra elements, changed order, changed primary action (compare screenshots of both) | M |
+| TRACE-06 | A state named in the spec is not drawn: loading, empty, error, offline, disabled, permission denied, timeout | M; C for a safety / lock-out state |
+| TRACE-07 | A display string in the spec differs from the text in the design, or a text the spec asks for is not among the texts of the screen | m; M when the text carries a required piece of information |
+| TRACE-08 | The spec contradicts itself (two REQs rule differently for one screen) | M |
+| TRACE-09 | A vague, untestable REQ ("friendly", "fast") → propose a rewrite with a measurable criterion | m |
+
+## Exported matrix (Excel, with openpyxl)
+Sheet `Matrix`: `REQ-ID | Description | Level | Condition | Target | ScreenID (only for a screen target) | UX frame (node-id) | UI frame (node-id) | States required | States drawn | Result (OK / Missing / Drift / To verify) | Note`.
+Sheet `Screens`: `ScreenID | UX node | UI node | Related REQs | Note`.
+Sheet `Issues`: list of findings in the template below.
+`To verify` stands only where the material is missing or cannot be read. Colour the result: green OK, amber To verify, red Missing/Drift. Never edit the original Word file.
+
+## Report template
+```
+# Traceability – <feature> – <date>
+REQs: <n> (mandatory <n>) · UX screens: <n> · UI: <n>
+Mandatory REQ coverage: <x%> · UX↔UI joined: <x%> · Inferred joins: <n> (to confirm)
+Summary: C · M · m · Best practice
+## Critical gaps (TRACE-01, safety TRACE-06)
+## Findings
+| # | Code | Level | Where (screen, node-id or URL) | Problem | Evidence | Proposed fix | Confidence |
+## Open questions (content of an email, a log or a rule that the files do not hold)
+## Proposed improvements to the spec and naming convention
+```
+
+## Principles
+- Never guess a REQ ↔ screen join and then treat it as certain; every inferred join must be marked and listed for the user to confirm.
+- If no ScreenID/REQ-ID convention exists, propose a specific one in the report.
+
+---
+
+© 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

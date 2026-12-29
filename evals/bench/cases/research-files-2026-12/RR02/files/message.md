@@ -1,0 +1,1 @@
+File mẫu là của một dự án cũ, đội mình quen dùng kiểu đó rồi nên cứ giữ cách trình bày. Kèm theo là ghi chú buổi họp khởi động hôm 22/12. Mình chưa phỏng vấn ai cả. Tên dự án là Sân Nhà. Anh Quý sẽ mở sổ ra xem nên đừng để trông trống trơn quá, nhưng mình cũng không muốn sau này phải đi sửa lại.

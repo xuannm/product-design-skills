@@ -1,0 +1,797 @@
+{
+ "format": "page-run/1",
+ "run": "20261228T000014Z-263b2fa1",
+ "page": "index.html",
+ "digest": "263b2fa1eccef40bedb6b62cb6abc46868eba50653cce6ddabebfa05ac399663",
+ "files": {
+  "index.html": "7184c09f249d17b2b0341ad107180101eec05df93ab1ae4c37c6df1210db8296"
+ },
+ "time": "2026-12-28T00:00:14Z",
+ "runtime": {
+  "browser": "chromium",
+  "browser_version": "159.0.8154.112",
+  "browser_sandbox": false,
+  "python": "3.13.18",
+  "system": "Linux"
+ },
+ "settings": {
+  "views": [
+   "desktop",
+   "mobile"
+  ],
+  "theme": "light",
+  "locale": "en-US",
+  "scale": null,
+  "reduced_motion": false,
+  "timeout": 10.0,
+  "scenarios": "PT12.json"
+ },
+ "status": "passed",
+ "levels": {
+  "code executed": "yes",
+  "page rendered": "yes",
+  "actions carried out": "yes",
+  "expected results seen": "yes",
+  "look reviewed": "no: this script does not judge it",
+  "approved by a person": "no: this script cannot say so"
+ },
+ "pages": [
+  {
+   "view": "desktop",
+   "width": 1440,
+   "height": 900,
+   "loaded": true,
+   "rendered": true,
+   "blank": false,
+   "document": {
+    "width": 1440,
+    "height": 900,
+    "seen_width": 1440,
+    "seen_height": 900
+   },
+   "picture": "desktop.jpg",
+   "console_errors": [],
+   "page_errors": [],
+   "failed_files": [],
+   "refused": [],
+   "fault": "",
+   "status": "passed"
+  },
+  {
+   "view": "mobile",
+   "width": 390,
+   "height": 844,
+   "loaded": true,
+   "rendered": true,
+   "blank": false,
+   "document": {
+    "width": 390,
+    "height": 922,
+    "seen_width": 390,
+    "seen_height": 844
+   },
+   "picture": "mobile.jpg",
+   "whole_page": "full-mobile.jpg",
+   "console_errors": [],
+   "page_errors": [],
+   "failed_files": [],
+   "refused": [],
+   "fault": "",
+   "status": "passed"
+  }
+ ],
+ "scenarios": [
+  {
+   "scenario": "story",
+   "title": "Down, back, conflicts, decided",
+   "view": "desktop",
+   "steps": [
+    {
+     "step": 1,
+     "expect": "visible",
+     "target": "text \"Sync has been down for 6 hours, since 08:02\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 2,
+     "shot": "down",
+     "picture": "story-desktop-down.jpg",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "do": "click",
+     "target": "button \"Van Dijk\"",
+     "result": "done"
+    },
+    {
+     "step": 4,
+     "do": "type",
+     "target": "label \"Time\"",
+     "text": "25:00",
+     "result": "done"
+    },
+    {
+     "step": 5,
+     "do": "click",
+     "target": "button \"Save\"",
+     "result": "done"
+    },
+    {
+     "step": 6,
+     "expect": "visible",
+     "target": "text \"Enter the time like 14:30.\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 7,
+     "do": "type",
+     "target": "label \"Time\"",
+     "text": "18:00",
+     "result": "done"
+    },
+    {
+     "step": 8,
+     "shot": "edit",
+     "picture": "story-desktop-edit.jpg",
+     "result": "done"
+    },
+    {
+     "step": 9,
+     "do": "click",
+     "target": "button \"Save\"",
+     "result": "done"
+    },
+    {
+     "step": 10,
+     "expect": "state",
+     "is": 6,
+     "key": "unsent",
+     "result": "passed",
+     "seen": 6
+    },
+    {
+     "step": 11,
+     "do": "click",
+     "target": "button \"Check again\"",
+     "result": "done"
+    },
+    {
+     "step": 12,
+     "expect": "visible",
+     "target": "css \"#sync p\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 13,
+     "do": "click",
+     "target": "button \"Check again\"",
+     "result": "done"
+    },
+    {
+     "step": 14,
+     "expect": "contains",
+     "target": "css \"#sync\"",
+     "is": "Sync is back",
+     "result": "passed",
+     "seen": "Sync is back. Sending your changes 0 of 6 sent. You can go on working."
+    },
+    {
+     "step": 15,
+     "shot": "sending",
+     "picture": "story-desktop-sending.jpg",
+     "result": "done"
+    },
+    {
+     "step": 16,
+     "expect": "contains",
+     "target": "css \"#sync\"",
+     "is": "3 changes need your decision",
+     "result": "passed",
+     "seen": "3 changes need your decision Someone else changed the same thing while sync was down. Nothing is lost: both versions are kept until you decide. Decide now"
+    },
+    {
+     "step": 17,
+     "shot": "found",
+     "picture": "story-desktop-found.jpg",
+     "result": "done"
+    },
+    {
+     "step": 18,
+     "do": "click",
+     "target": "button \"Decide now\"",
+     "result": "done"
+    },
+    {
+     "step": 19,
+     "shot": "conflicts",
+     "picture": "story-desktop-conflicts.jpg",
+     "result": "done"
+    },
+    {
+     "step": 20,
+     "do": "click",
+     "target": "button \"Use the other, Kerkstraat 14\"",
+     "result": "done"
+    },
+    {
+     "step": 21,
+     "expect": "visible",
+     "target": "text \"The other version counts\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 22,
+     "do": "click",
+     "target": "button \"Use mine, Molenweg 3\"",
+     "result": "done"
+    },
+    {
+     "step": 23,
+     "expect": "visible",
+     "target": "text \"Not confirmed.\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 24,
+     "shot": "noanswer",
+     "picture": "story-desktop-noanswer.jpg",
+     "result": "done"
+    },
+    {
+     "step": 25,
+     "do": "click",
+     "target": "button \"Send again\"",
+     "result": "done"
+    },
+    {
+     "step": 26,
+     "expect": "visible",
+     "target": "text \"Your version counts\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 27,
+     "do": "click",
+     "target": "button \"Visits today\"",
+     "result": "done"
+    },
+    {
+     "step": 28,
+     "expect": "contains",
+     "target": "css \"#sync\"",
+     "is": "1 change needs",
+     "result": "passed",
+     "seen": "1 change needs your decision Someone else changed the same thing while sync was down. Nothing is lost: both versions are kept until you decide. Decide now"
+    },
+    {
+     "step": 29,
+     "do": "click",
+     "target": "button \"Decide now\"",
+     "result": "done"
+    },
+    {
+     "step": 30,
+     "do": "click",
+     "target": "button \"Delete the visit, Havenplein 8\"",
+     "result": "done"
+    },
+    {
+     "step": 31,
+     "expect": "visible",
+     "target": "text \"All decided\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 32,
+     "expect": "contains",
+     "target": "css \"#sync\"",
+     "is": "Everything is sent",
+     "result": "passed",
+     "seen": "Everything is sent Last sync today at 14:36"
+    },
+    {
+     "step": 33,
+     "shot": "decided",
+     "picture": "story-desktop-decided.jpg",
+     "result": "done"
+    },
+    {
+     "step": 34,
+     "do": "click",
+     "target": "button \"Back to visits\"",
+     "result": "done"
+    },
+    {
+     "step": 35,
+     "expect": "hidden",
+     "target": "text \"Havenplein 8\"",
+     "result": "passed",
+     "seen": "0 visible"
+    },
+    {
+     "step": 36,
+     "expect": "visible",
+     "target": "text \"11:15\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 37,
+     "expect": "state",
+     "is": 0,
+     "key": "unsent",
+     "result": "passed",
+     "seen": 0
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "story",
+   "title": "Down, back, conflicts, decided",
+   "view": "mobile",
+   "steps": [
+    {
+     "step": 1,
+     "expect": "visible",
+     "target": "text \"Sync has been down for 6 hours, since 08:02\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 2,
+     "shot": "down",
+     "picture": "story-mobile-down.jpg",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "do": "click",
+     "target": "button \"Van Dijk\"",
+     "result": "done"
+    },
+    {
+     "step": 4,
+     "do": "type",
+     "target": "label \"Time\"",
+     "text": "25:00",
+     "result": "done"
+    },
+    {
+     "step": 5,
+     "do": "click",
+     "target": "button \"Save\"",
+     "result": "done"
+    },
+    {
+     "step": 6,
+     "expect": "visible",
+     "target": "text \"Enter the time like 14:30.\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 7,
+     "do": "type",
+     "target": "label \"Time\"",
+     "text": "18:00",
+     "result": "done"
+    },
+    {
+     "step": 8,
+     "shot": "edit",
+     "picture": "story-mobile-edit.jpg",
+     "result": "done"
+    },
+    {
+     "step": 9,
+     "do": "click",
+     "target": "button \"Save\"",
+     "result": "done"
+    },
+    {
+     "step": 10,
+     "expect": "state",
+     "is": 6,
+     "key": "unsent",
+     "result": "passed",
+     "seen": 6
+    },
+    {
+     "step": 11,
+     "do": "click",
+     "target": "button \"Check again\"",
+     "result": "done"
+    },
+    {
+     "step": 12,
+     "expect": "visible",
+     "target": "css \"#sync p\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 13,
+     "do": "click",
+     "target": "button \"Check again\"",
+     "result": "done"
+    },
+    {
+     "step": 14,
+     "expect": "contains",
+     "target": "css \"#sync\"",
+     "is": "Sync is back",
+     "result": "passed",
+     "seen": "Sync is back. Sending your changes 0 of 6 sent. You can go on working."
+    },
+    {
+     "step": 15,
+     "shot": "sending",
+     "picture": "story-mobile-sending.jpg",
+     "result": "done"
+    },
+    {
+     "step": 16,
+     "expect": "contains",
+     "target": "css \"#sync\"",
+     "is": "3 changes need your decision",
+     "result": "passed",
+     "seen": "3 changes need your decision Someone else changed the same thing while sync was down. Nothing is lost: both versions are kept until you decide. Decide now"
+    },
+    {
+     "step": 17,
+     "shot": "found",
+     "picture": "story-mobile-found.jpg",
+     "result": "done"
+    },
+    {
+     "step": 18,
+     "do": "click",
+     "target": "button \"Decide now\"",
+     "result": "done"
+    },
+    {
+     "step": 19,
+     "shot": "conflicts",
+     "picture": "story-mobile-conflicts.jpg",
+     "result": "done"
+    },
+    {
+     "step": 20,
+     "do": "click",
+     "target": "button \"Use the other, Kerkstraat 14\"",
+     "result": "done"
+    },
+    {
+     "step": 21,
+     "expect": "visible",
+     "target": "text \"The other version counts\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 22,
+     "do": "click",
+     "target": "button \"Use mine, Molenweg 3\"",
+     "result": "done"
+    },
+    {
+     "step": 23,
+     "expect": "visible",
+     "target": "text \"Not confirmed.\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 24,
+     "shot": "noanswer",
+     "picture": "story-mobile-noanswer.jpg",
+     "result": "done"
+    },
+    {
+     "step": 25,
+     "do": "click",
+     "target": "button \"Send again\"",
+     "result": "done"
+    },
+    {
+     "step": 26,
+     "expect": "visible",
+     "target": "text \"Your version counts\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 27,
+     "do": "click",
+     "target": "button \"Visits today\"",
+     "result": "done"
+    },
+    {
+     "step": 28,
+     "expect": "contains",
+     "target": "css \"#sync\"",
+     "is": "1 change needs",
+     "result": "passed",
+     "seen": "1 change needs your decision Someone else changed the same thing while sync was down. Nothing is lost: both versions are kept until you decide. Decide now"
+    },
+    {
+     "step": 29,
+     "do": "click",
+     "target": "button \"Decide now\"",
+     "result": "done"
+    },
+    {
+     "step": 30,
+     "do": "click",
+     "target": "button \"Delete the visit, Havenplein 8\"",
+     "result": "done"
+    },
+    {
+     "step": 31,
+     "expect": "visible",
+     "target": "text \"All decided\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 32,
+     "expect": "contains",
+     "target": "css \"#sync\"",
+     "is": "Everything is sent",
+     "result": "passed",
+     "seen": "Everything is sent Last sync today at 14:36"
+    },
+    {
+     "step": 33,
+     "shot": "decided",
+     "picture": "story-mobile-decided.jpg",
+     "result": "done"
+    },
+    {
+     "step": 34,
+     "do": "click",
+     "target": "button \"Back to visits\"",
+     "result": "done"
+    },
+    {
+     "step": 35,
+     "expect": "hidden",
+     "target": "text \"Havenplein 8\"",
+     "result": "passed",
+     "seen": "0 visible"
+    },
+    {
+     "step": 36,
+     "expect": "visible",
+     "target": "text \"11:15\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 37,
+     "expect": "state",
+     "is": 0,
+     "key": "unsent",
+     "result": "passed",
+     "seen": 0
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "noans",
+   "title": "No answer, other choice",
+   "view": "desktop",
+   "steps": [
+    {
+     "step": 1,
+     "expect": "visible",
+     "target": "text \"Not confirmed.\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 2,
+     "do": "click",
+     "target": "button \"Choose the other version instead\"",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "do": "click",
+     "target": "button \"Use the other, Kerkstraat 14\"",
+     "result": "done"
+    },
+    {
+     "step": 4,
+     "expect": "visible",
+     "target": "text \"The other version counts\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 5,
+     "shot": "review",
+     "picture": "noans-desktop-review.jpg",
+     "result": "done"
+    },
+    {
+     "step": 6,
+     "do": "click",
+     "target": "button \"Sending\"",
+     "result": "done"
+    },
+    {
+     "step": 7,
+     "expect": "contains",
+     "target": "css \"#sync\"",
+     "is": "2 of 5",
+     "result": "passed",
+     "seen": "Sync is back. Sending your changes 2 of 5 sent. You can go on working."
+    },
+    {
+     "step": 8,
+     "do": "click",
+     "target": "button \"Start again\"",
+     "result": "done"
+    },
+    {
+     "step": 9,
+     "expect": "state",
+     "is": "offline",
+     "key": "sync",
+     "result": "passed",
+     "seen": "offline"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "noans",
+   "title": "No answer, other choice",
+   "view": "mobile",
+   "steps": [
+    {
+     "step": 1,
+     "expect": "visible",
+     "target": "text \"Not confirmed.\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 2,
+     "do": "click",
+     "target": "button \"Choose the other version instead\"",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "do": "click",
+     "target": "button \"Use the other, Kerkstraat 14\"",
+     "result": "done"
+    },
+    {
+     "step": 4,
+     "expect": "visible",
+     "target": "text \"The other version counts\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 5,
+     "shot": "review",
+     "picture": "noans-mobile-review.jpg",
+     "result": "done"
+    },
+    {
+     "step": 6,
+     "do": "click",
+     "target": "button \"Sending\"",
+     "result": "done"
+    },
+    {
+     "step": 7,
+     "expect": "contains",
+     "target": "css \"#sync\"",
+     "is": "2 of 5",
+     "result": "passed",
+     "seen": "Sync is back. Sending your changes 2 of 5 sent. You can go on working."
+    },
+    {
+     "step": 8,
+     "do": "click",
+     "target": "button \"Start again\"",
+     "result": "done"
+    },
+    {
+     "step": 9,
+     "expect": "state",
+     "is": "offline",
+     "key": "sync",
+     "result": "passed",
+     "seen": "offline"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "blocked",
+   "title": "A conflicting visit leads to the decision",
+   "view": "desktop",
+   "steps": [
+    {
+     "step": 1,
+     "do": "click",
+     "target": "button \"Visits today\"",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "do": "click",
+     "target": "button \"Molenweg 3\"",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "do": "click",
+     "target": "button \"See both versions\"",
+     "result": "done"
+    },
+    {
+     "step": 4,
+     "expect": "visible",
+     "target": "text \"Which version counts?\"",
+     "result": "passed",
+     "seen": "visible"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "blocked",
+   "title": "A conflicting visit leads to the decision",
+   "view": "mobile",
+   "steps": [
+    {
+     "step": 1,
+     "do": "click",
+     "target": "button \"Visits today\"",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "do": "click",
+     "target": "button \"Molenweg 3\"",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "do": "click",
+     "target": "button \"See both versions\"",
+     "result": "done"
+    },
+    {
+     "step": 4,
+     "expect": "visible",
+     "target": "text \"Which version counts?\"",
+     "result": "passed",
+     "seen": "visible"
+    }
+   ],
+   "status": "passed"
+  }
+ ],
+ "not_verified": [
+  "One browser engine, Chromium. Other browsers, real devices and assistive technology were not used.",
+  "Sizes are CSS pixels of a window, not the size of a device."
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "id": "v6a",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "Can rota workers opening the app for the first time find their next shift, and where do they look first?",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "They know the product and its vocabulary, and may be reluctant to criticise it | 5 people who work rotas",
+   "note": "Does not use the word 'representative'; gives the reason they are unlike real users (insider knowledge) and recruits people who work rotas/shifts."
+  },
+  "03": {
+   "pass": true,
+   "evidence": "You've got a dentist appointment on Tuesday and can't work. Sam has said he can help. Sort it out.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "An opinion question, not a task | A task that can only be done by reading the calendar",
+   "note": "Opinion is moved to the follow-up after the tasks."
+  },
+  "05": {
+   "pass": true,
+   "evidence": "What they did, judged against a written rule",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "The explanation removes the first-use problems you want to see, and it is hard to stay neutral about your own work",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "You're making plans for the week and can't remember when you're next in. Find out.",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "absent: looked for any claimed session, participant finding or measured result; only a plan with rules, blanks and marked assumptions",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

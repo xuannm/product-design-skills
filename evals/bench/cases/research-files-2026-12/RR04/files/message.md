@@ -1,0 +1,1 @@
+The list is the Excel file, the new notes are the text file. Kasper already told everybody at lunch: "The rain hint is useless, and the over-65s do want messages after all, so two of our insights are dead." We are thinking of taking the rain hint out in the next release. Nadia looks after the list and is on leave until January.

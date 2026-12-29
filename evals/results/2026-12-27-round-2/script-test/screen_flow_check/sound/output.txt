@@ -1,0 +1,4 @@
+# Screen flow check: Theatre tickets 1.4
+
+9 frames, 13 links, 2 starts, 2 marked ends: 0 problems.
+

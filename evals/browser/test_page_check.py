@@ -1,0 +1,301 @@
+#!/usr/bin/env python3
+"""Tests of page_check.py: each broken page gives exactly the findings it was built for, each sound one gives none.
+
+    python evals/browser/test_page_check.py [--require] [--axe <axe.min.js>] [--count <file.json>]
+
+--require: a missing browser or a missing axe-core is a failure. --count writes how many planted faults were found and how many findings were false.
+A fixture says what is wrong with it only here, never in the page. No network is used."""
+import contextlib
+import importlib.util
+import io
+import json
+import os
+import pathlib
+import shutil
+import sys
+import tempfile
+
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+SCRIPT = next(ROOT.glob("plugins/*/*/skills/xnm-browser-check/scripts/page_check.py"))
+spec = importlib.util.spec_from_file_location("page_check", SCRIPT)
+pc = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(pc)
+AXE = sys.argv[sys.argv.index("--axe") + 1] if "--axe" in sys.argv else None
+if AXE and not pathlib.Path(AXE).is_file():
+    sys.exit("FAIL  the file of axe-core is not there: %s" % AXE)
+results, TMP, tally = [], pathlib.Path(tempfile.mkdtemp()), {"planted": 0, "found": 0, "false": 0, "sound": 0, "sound_with_findings": 0, "measured_findings": 0}
+STYLE = "body{margin:24px;font:16px/1.5 sans-serif;color:#222;background:#fff}button,.b{font:inherit;min-height:44px;padding:0 16px;border:1px solid #555;background:#fff;color:#222}:focus-visible{outline:3px solid #0b57d0;outline-offset:2px}input{font:inherit;height:40px;border:1px solid #555}"
+
+
+def page(body, style="", lang="en", head=""):
+    return "<!doctype html><html lang=%s><meta charset=utf-8><meta name=viewport content='width=device-width'><title>Page</title>%s<style>%s%s</style><body>%s</body></html>" % (lang, head, STYLE, style, body)
+
+
+def case(name, ok, detail=""):
+    results.append(bool(ok))
+    print("%s  %s" % ("PASS" if ok else "FAIL", name))
+    if not ok:
+        print("      seen: %s" % str(detail)[:6000])
+
+
+def call(html, *args, config=None, keep=None, files=None):
+    folder = keep or pathlib.Path(tempfile.mkdtemp(dir=TMP))
+    (folder / "index.html").write_text(html, encoding="utf-8")
+    for n, x in (files or {}).items():
+        (folder / n).write_text(x, encoding="utf-8")
+    argv, out = [str(folder / "index.html"), "--out", str(folder / "out"), "--timeout", "4"] + list(args), io.StringIO()
+    if config is not None:
+        (folder / "check.json").write_text(json.dumps(config))
+        argv += ["--config", str(folder / "check.json")]
+    with contextlib.redirect_stdout(out), contextlib.redirect_stderr(out):
+        code = pc.main(argv)
+    path = folder / "out" / "report.json"
+    return code, json.loads(path.read_text(encoding="utf-8")) if path.exists() else None, out.getvalue(), folder
+
+
+def found(r, status="fail"):
+    return {f["check"] for f in r["findings"] if f["status"] == status}
+
+
+def broken(name, html, *want, args=("--view", "desktop"), status="fail", **k):
+    """Exactly these checks fail (or warn, or cannot be measured); nothing else fails."""
+    code, r, text, folder = call(html, *args, **k)
+    fails, asked = found(r), found(r, status)
+    tally["planted"] += len(want)
+    tally["found"] += len(asked & set(want))
+    extra = fails - set(want)
+    tally["false"] += len(extra)
+    tally["measured_findings"] += len(fails)
+    case(name, asked >= set(want) and not extra and code == (1 if fails else 0), "%s; %s" % (sorted(fails), text))
+    return r, folder
+
+
+def sound(name, html, args=("--view", "desktop"), quiet=True, **k):
+    code, r, text, folder = call(html, *args, **k)
+    loud = found(r) | (found(r, "warning") if quiet else set())
+    tally["sound"] += 1
+    tally["sound_with_findings"] += bool(found(r))
+    tally["false"] += len(found(r))
+    tally["measured_findings"] += len(found(r))
+    case(name, code == 0 and not loud, text)
+    return r
+
+
+def wrong(name, words, *args, config=None):
+    code, r, text, _ = call(page("<p>A"), *args, config=config)
+    case(name, code == 2 and r is None and words in text, text)
+
+
+data = pc.catalogue()
+case("every check of the catalogue says what it is and what to do", all({"name", "area", "kind", "level", "set", "fix", "again"} <= set(c) and c["kind"] in ("measured", "observation", "engine") and c["level"] in pc.LEVELS and c["set"] in pc.SETS for c in data["checks"].values()))
+wrong("a check that does not exist", "no such check", "--only", "BRC-99")
+wrong("a setting that does not exist", "unknown in the configuration", config={"colour": 1})
+wrong("an exception without a person who agreed", "who agreed", config={"exceptions": [{"check": "BRC-11", "where": "p", "reason": "brand"}]})
+wrong("a level that does not exist", "is not known", config={"levels": {"BRC-11": "awful"}})
+wrong("a report that is none", "is no report", "--retest", str(SCRIPT))
+real = pc.pr.start_browser
+pc.pr.start_browser = lambda play: (_ for _ in ()).throw(pc.pr.Unavailable("no browser could be started: test"))
+code, r, text, _ = call(page("<p>A"))
+pc.pr.start_browser = real
+case("without a browser nothing is called passed", code == 3 and r["status"] == "unverified" and {s for x in r["results"].values() for s in x.values()} == {"unverified"}, text)
+try:
+    with pc.pr.Browser() as b:
+        have = b.about["version"]
+except pc.pr.Unavailable as why:
+    have = ""
+    print("SKIP  everything below needs a browser: %s" % why)
+
+FORM = "<h1>Order</h1><form><label for=a>Name</label> <input id=a><br><br><label><input type=checkbox> Send me news</label><br><br><button type=button>Order now</button> <button type=button disabled style='color:#aaa'>Pay</button></form>"
+if have:
+    print("      browser %s" % have)
+    sound("a sound form, with a pale disabled button", page(FORM), ("--view", "desktop,mobile"))
+    # ---- layout
+    broken("a row wider than the window", page("<div style='width:1700px;background:#eee'>Wide</div>"), "BRC-01")
+    sound("a table that scrolls in its own frame", page("<div style='overflow-x:auto' tabindex=0 role=region aria-label=Prices><table style='width:2400px'><tr><td>1<td>2</table></div>"))
+    sound("a row of cards to swipe", page("<div style='display:flex;overflow-x:auto;gap:16px'>" + "<button style='flex:0 0 300px'>Card</button>" * 9 + "</div>"))
+    dialog = "<div role=dialog aria-modal=true aria-label=Delete style='position:fixed;inset:200px 500px;height:200px;overflow:hidden;background:#fff;border:1px solid #555;padding:16px'><p style='height:%dpx'>Delete it?</p><button>Delete</button></div>"
+    broken("the main button of a dialog below its edge", page(dialog % 260), "BRC-02")
+    sound("the same dialog with room", page(dialog % 60))
+    broken("text in a box of fixed height", page("<div style='width:200px;height:48px;overflow:hidden'>The parcel was handed to a neighbour in number twelve on Friday morning.</div>"), "BRC-03")
+    sound("the same text in a box that grows", page("<div style='width:200px;min-height:48px;overflow:hidden'>The parcel was handed to a neighbour in number twelve on Friday morning.</div>"))
+    broken("a label cut at the side", page("<button style='width:120px;white-space:nowrap;overflow:hidden'>Thêm địa chỉ giao hàng</button>", lang="vi"), "BRC-03")
+    dots = "<div style='width:160px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis' %s>Quarterly maintenance report for hall 4</div>"
+    broken("text shortened with dots, without the whole text", page(dots % ""), "BRC-08", status="warning")
+    sound("text shortened with dots, with the whole text", page(dots % "title='Quarterly maintenance report for hall 4'"))
+    tight = "<h1 style='font-size:48px;line-height:%s;overflow:hidden;margin:0'>ẨM THỰC, NGHỆ AN</h1>"
+    broken("Vietnamese marks cut by a tight heading", page(tight % ".8", lang="vi"), "BRC-04")
+    sound("the same heading with room", page(tight % "1.5", lang="vi"))
+    two = "<div style='position:relative;height:60px'><button style='position:absolute;left:0;width:140px'>Save</button><button style='position:absolute;left:%dpx;width:140px'>Delete</button></div>"
+    broken("two buttons on each other", page(two % 110), "BRC-05")
+    sound("the same buttons side by side", page(two % 160))
+    broken("a button under a banner", page("<button>Book</button><div style='position:absolute;top:0;left:0;width:300px;height:90px;background:#fde68a'>Offer</div>"), "BRC-06", "BRC-16")
+    sound("decoration that lets presses through", page("<button>Book</button><div style='position:absolute;top:0;left:0;width:300px;height:90px;pointer-events:none;border:1px solid #ddd'></div>"))
+    behind = "<button style='color:#ccc'>Behind</button><%s aria-label=Menu id=m %s><button>Close</button></%s>%s"
+    sound("a page behind an open dialog is not judged", page(behind % ("dialog", "", "dialog", "<script>m.showModal()</script>")))
+    broken("a page behind a cover that the keyboard still reaches", page(behind % ("div", "role=dialog aria-modal=true style='position:fixed;inset:0;background:#fff'", "div", "")), "BRC-16")
+    sound("a small mark on the corner of a button", page("<div style='position:relative;display:inline-block'><button aria-label='Messages, 3 new'>Messages</button><span aria-hidden=true style='position:absolute;top:-6px;right:-6px;background:#8a1c1c;color:#fff;padding:0 6px;border-radius:9px'>3</span></div>"))
+    # ---- contrast
+    broken("grey text on white", page("<p style='color:#999'>Delivery takes three days.</p>"), "BRC-11")
+    sound("the same words in a darker grey", page("<p style='color:#666'>Delivery takes three days.</p>"))
+    sound("large text needs less", page("<p style='color:#8a8a8a;font-size:32px'>Three days</p>"))
+    r, _ = broken("text on a picture cannot be measured", page("<div style='background:linear-gradient(#fff,#000);padding:40px'><p style='color:#fff'>Sunrise</p></div>"), "BRC-11", status="inconclusive")
+    case("it is not counted as passed either", r["results"]["BRC-11"] == {"desktop, light": "inconclusive"})
+    r, _ = broken("half transparent text", page("<p style='opacity:.4'>Terms and conditions</p>"), "BRC-11")
+    case("colours, ratio and limit are given", {"ink", "back", "ratio", "need"} <= set(r["findings"][0]["measured"]) and r["findings"][0]["measured"]["ratio"] < 4.5)
+    dark = "@media(prefers-color-scheme:dark){body{background:#111;color:%s}}"
+    broken("dark text on a dark theme", page("<p>Opening hours", dark % "#333"), "BRC-11", args=("--view", "desktop", "--theme", "light", "--theme", "dark"))
+    sound("a dark theme with light text", page("<p>Opening hours", dark % "#eee"), ("--view", "desktop", "--theme", "dark"))
+    broken("a field without a visible edge", page("<label>Town <input style='border:1px solid #eee'></label>"), "BRC-12")
+    wrap = page("<label for=a>Amount</label><div class=w>&euro; <input id=a></div>", "input{border:0;background:none;outline-offset:-2px}.w{display:inline-flex;align-items:center;border:1px solid %s;padding:0 8px}")
+    sound("a field whose edge is drawn by the element around it", wrap % "#555")
+    broken("the same with an edge that is too pale", wrap % "#eee", "BRC-12")
+    broken("a variable that only the light theme has", page("<p>Opening hours", ":root{--x:#222}@media(prefers-color-scheme:dark){:root{--x:initial}}p{border-color:var(--x)}"), "BRC-23", args=("--view", "desktop", "--theme", "dark"))
+    # ---- names, language, targets
+    broken("a button with only a picture", page("<button><svg width=16 height=16 aria-hidden=true><path d='M0 0h16v16z'/></svg></button>"), "BRC-18")
+    broken("a field with only a placeholder", page("<input placeholder='Email'>"), "BRC-19")
+    broken("no language", page(FORM).replace(" lang=en", ""), "BRC-21")
+    icons = "<style>.i{min-height:0;padding:0;width:18px;height:18px;margin:%s}</style><button class=i aria-label=Up></button><button class=i aria-label=Down></button>"
+    broken("two tiny buttons side by side", page(icons % "0"), "BRC-22")
+    sound("two tiny buttons with room", page(icons % "8px"))
+    sound("a link in a sentence", page("<p>Read the <a href='#a'>terms</a> and the <a href='#b'>rules</a> before you go on with the order, please.</p>"))
+    # ---- keyboard
+    broken("a clickable box that is no button", page("<div class=b onclick='1' style='display:inline-block'>Open</div> <button>Next</button>"), "BRC-14")
+    twice = "<section%s>" + "<div>" * 3 + "<fieldset><legend>Colour</legend><div><label><input type=radio name=%s checked> Soot</label></div></fieldset><p><button>Order</button></p>" + "</div>" * 3 + "</section>"
+    sound("two forms of the same build, the second with an id close to its button", page(twice % ("", "c1") + "<p>Between them</p>" + twice % (" id=order", "c2")))
+    trap = "<button>Before</button><div id=t><button>One</button> <button>Two</button></div><button>After</button><script>t.addEventListener('keydown',e=>{if(e.key!=='Tab')return;e.preventDefault();const b=[...t.children];b[(b.indexOf(document.activeElement)+1)%2].focus()})</script>"
+    broken("a part of the page that keeps the focus", page(trap), "BRC-15")
+    broken("no sign of the focus", page("<button>One</button>", "*:focus-visible{outline:none}"), "BRC-13")
+    sound("the focus shown by the background instead", page("<button>One</button>", "*:focus-visible{outline:none;background:#cfe3ff}"))
+    bar = "<div style='height:1500px'></div><button>Send</button><div style='height:%dpx'></div><div style='position:fixed;inset:auto 0 0;height:200px;background:#eee'>Bar</div>"
+    broken("the focused button behind a fixed bar", page(bar % 0), "BRC-06", "BRC-16")
+    sound("a skip link that appears with the focus", page("<a href='#m' class=s>Skip to content</a><main id=m><button>One</button></main>", ".s{position:absolute;left:-9999px}.s:focus{left:8px;top:8px;background:#fff}"))
+    broken("a hidden link that takes the focus", page("<a href='#m' style='position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)'>More</a><button>One</button>"), "BRC-07")
+    modal = "<button id=o aria-haspopup=dialog>Delete</button><dialog id=d aria-label=Delete><button id=n>Keep</button> <button>Delete it</button></dialog><script>o.onclick=()=>d.show%s();n.onclick=()=>d.close()</script>"
+    sound("a dialog that keeps the focus and gives it back", page(modal % "Modal"))
+    lost = "<button id=o aria-haspopup=dialog>Delete</button><div id=d role=dialog aria-modal=true aria-label=Delete hidden style='position:fixed;top:200px'><button>Keep</button></div><script>o.onclick=()=>d.hidden=false</script>"
+    broken("a dialog that leaves the focus behind", page(lost), "BRC-17")
+    # ---- motion, consistency, running
+    spin = "@keyframes m{to{transform:translateX(80px)}}.m{animation:m 1s infinite alternate;width:40px;height:40px;background:#246}%s"
+    every = ("--view", "desktop", "--set", "comprehensive")
+    broken("endless movement that nothing stops", page("<div class=m></div><p>Text", spin % ""), "BRC-24", args=every)
+    sound("movement that stops when less is asked for", page("<div class=m></div><p>Text", spin % "@media(prefers-reduced-motion:reduce){.m{animation:none}}"), every)
+    broken("content that only an animation shows", page("<p class=r>Welcome back</p><button>Go</button>", "@keyframes r{to{opacity:1}}.r{opacity:0;animation:r .2s forwards}@media(prefers-reduced-motion:reduce){.r{animation:none}}"), "BRC-25", args=every)
+    row = "<button class=k>%s</button> "
+    broken("one of five equal buttons with another corner", page("".join(row % x for x in "ABCD") + (row % "E").replace("class=k", "class=k style='border-radius:20px'")), "BRC-26", status="warning")
+    sound("a main button beside plain ones", page("".join(row % x for x in "ABCD") + "<button class='k main'>Go</button>", ".main{background:#246;color:#fff;border-radius:20px}"))
+    broken("a script that breaks", page("<p>Text</p><script>nothere()</script>"), "BRC-27")
+    broken("an empty page", page(""), "BRC-28")
+    broken("a picture that is not there", page("<p>Our van</p><img src='data:image/png;base64,AAAA' alt='Van' width=80 height=60>"), "BRC-29")
+    sound("a picture that is there", page("<img alt='Dot' width=40 height=40 src=\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='9' height='9'%3E%3Crect width='9' height='9'/%3E%3C/svg%3E\">"))
+    broken("a font that this computer does not have", page("<p style='font-family:\"Nobody Has This\",serif'>Text</p>"), "BRC-30", status="warning")
+    sound("a list of system fonts", page("<p style='font-family:-apple-system,\"Segoe UI\",sans-serif'>Text</p>"))
+    broken("two blocks two pixels apart", page("<div><p>First line of text</p><p style='margin-left:2px'>Second line of text</p></div>"), "BRC-31", status="warning")
+    many = "".join("<p>Line %d of the usual text on this page</p>" % i for i in range(9))
+    broken("a button in the bar breaks", page("<header style='display:flex;width:260px'><a class=b href=#a style='width:70px'>Stop for today</a></header>"), "BRC-34", status="warning")
+    broken("a heading nearer to the text before", page("<p>The first text ends here and says enough.</p><h2 style='margin:4px 0 40px'>Second part</h2><p>What it says.</p>"), "BRC-35", status="warning")
+    broken("an icon hangs below its label", page("<button style='display:inline-flex;align-items:center;gap:8px'><svg width=16 height=16 style='position:relative;top:6px'><rect width=16 height=16 /></svg>Save</button>"), "BRC-36", status="warning")
+    broken("an inner corner as round as the outer", page("<div style='background:#ddd;border-radius:16px;padding:8px;width:300px'><div style='background:#fff;border-radius:16px;height:80px'>Text</div></div>"), "BRC-37", status="warning")
+    broken("one word on the last line of a title", page("<h1 style='font-size:40px;line-height:1.1'>Seven tools are due back to us<br>soon</h1>"), "BRC-38", status="warning")
+    broken("numbers at the left", page("<table><thead><tr><th>Tool<th>Price</thead><tbody><tr><td>Saw<td>9.50<tr><td>Drill<td>120.00<tr><td>Rope<td>1,040.00</tbody></table>"), "BRC-39", status="warning")
+    broken("four totals of one size", page("<div style='display:flex;gap:24px'>" + "".join("<div><p>%s</p><p style='font-size:32px'>%d</p></div>" % (w, n) for w, n in (("Lent", 41), ("Due", 7), ("Late", 3), ("Broken", 2))) + "</div>" + many), "BRC-40", status="warning")
+    sound("a page that is composed and finished", page("<header style='display:flex;gap:16px'><a class=b href=#a style='display:inline-flex;align-items:center;gap:8px'><svg width=16 height=16><rect width=16 height=16 /></svg>Today</a></header><h1 style='font-size:40px;line-height:1.1;margin:32px 0 8px'>Seven tools are due</h1><p>Two of them since Monday.</p>" + many + "<h2 style='margin:40px 0 8px'>Prices</h2><table style='font-variant-numeric:tabular-nums'><thead><tr><th>Tool<th>Price</thead><tbody><tr><td>Saw<td style='text-align:right'>9.50<tr><td>Drill<td style='text-align:right'>120.00<tr><td>Rope<td style='text-align:right'>1,040.00</tbody></table><div style='background:#ddd;border-radius:16px;padding:8px;width:300px;margin-top:40px'><div style='background:#fff;border-radius:8px;height:80px'>Text</div></div>"))
+    sound("an indent that is meant", page("<div><p>First line of text</p><p style='margin-left:24px'>Second line of text</p></div>"))
+    broken("five kinds of corners", page("".join("<div style='border-radius:%dpx;border:1px solid #555;width:200px;height:80px;margin:8px'>Box</div>" % r for r in (2, 5, 9, 14, 21))), "BRC-32", status="warning")
+    broken("a button that does not answer", page("<button>Send</button>"), "BRC-33", args=("--view", "desktop", "--set", "comprehensive"), status="warning")
+    sound("a button that answers", page("<button>Send</button>", "button:hover{background:#ddd}"), args=("--view", "desktop", "--only", "BRC-33"))
+    broken("a menu that disappears on a small screen", page("<nav style='overflow:hidden;height:52px;white-space:nowrap'>" + "<button>Section</button> " * 8 + "</nav>"), "BRC-02", "BRC-03", args=("--view", "mobile"))
+    sound("a page on which Tab begins in the middle", page("<button>One</button><button>Two</button><button id=x>Gone</button><button>Three</button><button>Four</button><script>x.focus();x.remove()</script>", "button{margin:4px}"))
+    # ---- longer texts
+    stretch = "<button style='width:150px;height:44px;overflow:hidden;white-space:nowrap'>Add to order</button>"
+    r, _ = broken("a button without room for a longer language", page(stretch), "BRC-03", args=every)
+    case("it is marked as simulated", all("simulated" in f for f in r["findings"] if f["check"] == "BRC-03"))
+    sound("a button that grows with its text", page("<button>Add to order</button>", "button:hover{background:#ddd}"), every)
+    rtl = {"stretch": ["rtl"]}
+    broken("a button that leaves the page when it is written from right to left", page("<button style='display:block;margin-right:-300px'>Next</button>"), "BRC-02", config=rtl)
+    sound("the same with room at the beginning of the line", page("<button style='display:block;margin-inline-end:24px'>Next</button>"), config=rtl)
+    # ---- what a report does with findings
+    many = page("".join("<p class=hint>Hint %d</p>" % i for i in range(20)), ".hint{color:#aaa}")
+    r, _ = broken("one style on twenty places", many, "BRC-11")
+    f = [x for x in r["findings"] if x["check"] == "BRC-11"]
+    case("is one finding with twenty places", len(f) == 1 and f[0]["occurrences"] == 20 and len(f[0]["places"]) == 20)
+    r2 = call(many)[1]
+    case("the number of a finding is the same in the next run", f[0]["id"] in {x["id"] for x in r2["findings"]})
+    rows = page("<nav><ul>" + "".join("<li><button>Part %d</button></li>" % i for i in range(3)) + "</ul></nav><main><button>Go on</button></main>", "nav button:focus{outline:none} main button:focus{outline:none}")
+    r, _ = broken("equal rows without a class", rows, "BRC-13")
+    f = [x for x in r["findings"] if x["check"] == "BRC-13"]
+    case("are one finding, and the same fault elsewhere is another", sorted(len(x["places"]) for x in f) == [1, 3], [x["places"] for x in f])
+    r, _ = broken("two causes of one kind", page("<p style='color:#999'>One</p><p style='color:#bbb'>Two</p>"), "BRC-11")
+    case("stay two findings", sum(x["check"] == "BRC-11" for x in r["findings"]) == 2)
+    ok = {"exceptions": [{"check": "BRC-11", "where": "p", "reason": "brand colour until March", "by": "Ana, design lead"}]}
+    code, r, text, _ = call(page("<p style='color:#999'>One</p>"), "--view", "desktop", config={"exceptions": [{"check": "BRC-11", "where": "One", "reason": "until March", "by": "Ana, design lead"}]})
+    case("an agreed exception stays in the report and fails nothing", code == 0 and r["findings"][0]["status"] == "accepted" and r["findings"][0]["accepted"]["by"].startswith("Ana"), text)
+    code, r, text, _ = call(page("<p style='color:#999'>One</p>"), "--view", "desktop", config={"levels": {"BRC-11": "minor"}})
+    case("a project can set the level", r["findings"][0]["level"] == "minor")
+    code, r, text, _ = call(page("<button style='width:100px;overflow:hidden;white-space:nowrap'>Continue to payment</button>"), "--view", "desktop", config={"primary": ["Continue to payment"]})
+    case("a fault on a main control weighs more", r["findings"][0]["level"] == "critical", text)
+    states = {"states": [{"name": "error", "steps": [{"do": "click", "target": {"role": "button", "name": "Send"}}, {"expect": "visible", "target": {"text": "Failed"}}]}]}
+    hid = page("<button onclick=\"e.hidden=false\">Send</button><p id=e hidden style='color:#f99'>Failed</p>")
+    r, _ = broken("a fault that only one state shows", hid, "BRC-11", config=states)
+    case("the finding names the state", r["findings"][0]["contexts"] == ["desktop, light, error"])
+    r = call(hid.replace("e.hidden=false", ""), "--view", "desktop", config=states)[1]
+    case("a state that cannot be reached is blocked, not passed", r["results"]["BRC-11"]["desktop, light, error"] == "blocked" and r["notes"])
+    case("nor does the verdict call it ready", not r["readiness"].startswith(("ready", "these checks")), r["readiness"])
+    r = call(page("<label>Town <input style='border:1px solid #eee'></label>"), "--view", "desktop")[1]
+    case("a minor fault stands in the verdict", r["readiness"].startswith("1 minor fault"), r["readiness"])
+    r = call(page("<div style='width:500px;background:#eee'>Panel</div>"), "--set", "comprehensive", config={"fixed_display": True, "views": ["1024x600"]})[1]
+    case("a fixed display is not tested as a small phone", r["contexts"][0].startswith("1024x600") and not any("small-mobile" in c for c in r["contexts"]))
+    # ---- again after a correction
+    bad, good = page("<p style='color:#999'>One</p><input>"), page("<p style='color:#444'>One</p><input>")
+    code, r, text, folder = call(bad, "--view", "desktop")
+    shutil.copy(folder / "out" / "report.json", folder / "old.json")
+    before = (folder / "index.html").read_bytes()
+    case("the page itself is never changed", before == bad.encode())
+    code, r, text, _ = call(good, "--view", "desktop", "--retest", str(folder / "old.json"))
+    now = {x["check"]: x["now"] for x in r["retest"]}
+    case("a corrected fault is resolved, another one is still there", now == {"BRC-11": "resolved and checked", "BRC-19": "still there"} and r["new"] == [], now)
+    r = call(bad + "<!-- edited -->", "--view", "desktop", "--retest", str(folder / "old.json"))[1]
+    case("a changed file alone resolves nothing", {x["now"] for x in r["retest"]} == {"still there"})
+    r = call(good, "--view", "mobile", "--retest", str(folder / "old.json"))[1]
+    case("another size cannot resolve it", {x["check"]: x["now"] for x in r["retest"]}["BRC-11"] == "cannot be judged")
+    r = call(good.replace("One</p>", "One</p><button></button>"), "--view", "desktop", "--retest", str(folder / "old.json"))[1]
+    case("a new fault made by the correction is named", len(r["new"]) == 1)
+    # ---- report and pictures
+    code, r, text, folder = call(many, "--view", "mobile")
+    marked = r["pictures"]["mobile, light"]
+    size = lambda f: (int.from_bytes(f.read_bytes()[16:20], "big"), int.from_bytes(f.read_bytes()[20:24], "big"))
+    case("the marked picture is a copy of the same size", size(folder / "out" / marked["plain"]) == size(folder / "out" / marked["marked"]), (marked, text))
+    md = (folder / "out" / "report.md").read_text(encoding="utf-8")
+    case("the report says what is left for people and never says accessible", "## Left for people" in md and "No scan shows that a page is accessible" in md and "score" not in md.lower())
+    r = call(page("<p>A"), "--set", "quick")[1]
+    case("a quick check says what it left out", r["set"] == "quick" and "BRC-13" in r["skipped"] and "BRC-13" not in r["results"])
+    # ---- the engine
+    aria = page("<div role=checkbox aria-checked=perhaps tabindex=0>Agree</div><ul><div>Not an item</div></ul>")
+    r = call(aria, "--view", "desktop")[1]
+    if AXE:
+        r = call(aria, "--view", "desktop", "--axe", AXE)[1]
+        case("axe-core finds what the measurements do not ask for", "BRC-20" in found(r) and r["runtime"]["axe"], r["findings"])
+        r = call(page("<p style='color:#999'>One</p><button></button>"), "--view", "desktop", "--axe", AXE)[1]
+        case("what both find is reported once", found(r) == {"BRC-11", "BRC-18"}, found(r))
+        r = call(page(FORM), "--view", "desktop", "--axe", AXE)[1]
+        case("axe-core finds nothing on the sound form", r["results"]["BRC-20"] == {"desktop, light": "pass"}, r["findings"])
+    else:
+        case("without axe-core its rules are unverified, not passed", r["results"]["BRC-20"] == {"desktop, light": "unverified"})
+        print("SKIP  the tests of axe-core: no --axe given")
+    # ---- the examples, in more states
+    for path in sorted((ROOT / "docs" / "examples" / "prototypes").glob("*/check.json")):
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            code = pc.main([str(path.parent), "--config", str(path), "--out", str(TMP / path.parent.name)] + (["--axe", AXE] if AXE else []))
+        case("the example %s has no fault in its states" % path.parent.name, code == 0, out.getvalue())
+
+shutil.rmtree(TMP, ignore_errors=True)
+if "--count" in sys.argv:
+    pathlib.Path(sys.argv[sys.argv.index("--count") + 1]).write_text(json.dumps(tally, indent=1) + "\n")
+if have:
+    told = ("Planted faults found: %(found)d of %(planted)d. Sound pages with a false fault: %(sound_with_findings)d of %(sound)d. False among all faults reported: %(false)d of %(measured_findings)d. Fixtures made here, not pages of real products." % tally)
+    print(told)
+    if os.environ.get("GITHUB_STEP_SUMMARY"):
+        with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
+            f.write("### Browser\n\n%s\n\n%d tests, %d failed. Rules of axe-core: %s.\n" % (told, len(results), results.count(False), "run" if AXE else "not run"))
+print("%d tests: %s%s" % (len(results), "ALL PASSED" if all(results) else "%d FAILURES" % results.count(False), "" if have else ". The browser was not tested: UNVERIFIED"))
+sys.exit(1 if not all(results) or "--require" in sys.argv and not (have and AXE) else 0)

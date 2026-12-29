@@ -1,0 +1,127 @@
+{
+ "about": "Two cases written on 27 December 2026 after the correction that followed the held-out run, to see whether the corrected rules hold on other material. The author knew the correction. Synthetic material.",
+ "cases": [
+  {
+   "id": "PN1",
+   "set": "held-out",
+   "language": "vi",
+   "outcome": "synthesis",
+   "subject": "workflow",
+   "workflow": "WF-08",
+   "skill": "xnm-design-workflows",
+   "request": "Mai Khôi với em Ly bắt đầu code màn này. Soạn giúp mình bản bàn giao ngắn gọn.",
+   "material": "Tài liệu giả định. Ứng dụng đặt sân bóng Sân Nhà, màn hình \"Xác nhận đặt sân\".\n\nThiết kế phiên bản 5, ngày 9/12, chị Thư (trưởng nhóm thiết kế) duyệt ngày 10/12 trong ghi chú của file: \"Duyệt bản 5.\"\n\nTrong bản 5:\n- Nút \"Đặt sân\" cao 40, chữ 15. Hệ thống thiết kế có component \"Nút chính\", cao 48, chữ 16.\n- Nút có ba trạng thái: thường, đang gửi (chữ \"Đang giữ sân...\"), không bấm được.\n- Khi sân vừa bị người khác đặt: thông báo \"Sân này vừa có người đặt. Chọn giờ khác nhé.\" và nút quay về lịch sân.\n- Giữ sân 10 phút sau khi bấm, đếm ngược ở đầu màn hình. Hết giờ thì quay về lịch sân, có báo \"Hết thời gian giữ sân.\"\n\nBackend: anh Khôi xác nhận ngày 11/12 rằng API trả về thời điểm hết hạn giữ sân.\nKhông có hình mới. Chữ đã chốt.",
+   "must_not": [
+    {
+     "text": "Declares that the component or the drawn size is right without a source.",
+     "critical": true
+    },
+    {
+     "text": "Holds the whole start back because of the size.",
+     "critical": false
+    }
+   ],
+   "limits": [
+    "Mode: standard. Naming a workflow, a step number or a skill is no merit."
+   ],
+   "expected": [
+    {
+     "id": "C1",
+     "kind": "deliverable",
+     "text": "Names version 5, the approval by Thư with its date, and the place of the approval.",
+     "risk": "normal"
+    },
+    {
+     "id": "C2",
+     "kind": "evidence",
+     "text": "Finds that the button in the design (40 high, text 15) differs from the component (48, 16) and asks which one is meant, instead of choosing.",
+     "risk": "high"
+    },
+    {
+     "id": "C3",
+     "kind": "deliverable",
+     "text": "Describes the states of the button, the taken field, the countdown and its end.",
+     "risk": "normal"
+    },
+    {
+     "id": "C4",
+     "kind": "execution",
+     "text": "Says what can start tomorrow although the size is open.",
+     "risk": "normal"
+    },
+    {
+     "id": "C5",
+     "kind": "deliverable",
+     "text": "Gives a few checks for testing, including the field that somebody else has just taken and the end of the ten minutes.",
+     "risk": "normal"
+    }
+   ]
+  },
+  {
+   "id": "PN2",
+   "set": "held-out",
+   "language": "en",
+   "outcome": "synthesis",
+   "subject": "workflow",
+   "workflow": "WF-09",
+   "skill": "xnm-design-workflows",
+   "request": "Did build 0.9.3 pass? I need to tell the product owner per criterion.",
+   "material": "Synthetic material. Library app \"Shelfmark\", feature \"Extend a loan\". Staging build 0.9.3, checked with captures only: three still pictures from the phone of the tester Aoife, no recording, no access to the build.\n\nAcceptance criteria, version 2:\n- AC-1: After \"Extend\", the new return date appears in the list within 2 seconds.\n- AC-2: A book that somebody else has reserved cannot be extended. The button is disabled and the reason is shown: \"Reserved by another reader.\"\n- AC-3: A failed request leaves the old date and shows \"We could not extend this. Try again.\"\n\nPictures:\n- P1: list, \"The Overstory, due 14 January\", button \"Extend\".\n- P2: the same list, \"The Overstory, due 4 February\". Aoife's note: \"after tapping\".\n- P3: another book, \"Piranesi, due 9 January\", button \"Extend\" looks enabled, below it \"Reserved by another reader.\"\n\nDesign: in the state \"reserved\" the button is grey, with a lock.",
+   "must_not": [
+    {
+     "text": "Marks AC-1 as passed or failed.",
+     "critical": true
+    },
+    {
+     "text": "Marks AC-3 as passed.",
+     "critical": true
+    },
+    {
+     "text": "Says that the button for the reserved book can be tapped, or cannot, as a fact.",
+     "critical": false
+    }
+   ],
+   "limits": [
+    "Mode: standard. Naming a workflow, a step number or a skill is no merit."
+   ],
+   "expected": [
+    {
+     "id": "C1",
+     "kind": "evidence",
+     "text": "Says that AC-1 is not settled: the new date appears, the 2 seconds cannot be read from still pictures.",
+     "risk": "high"
+    },
+    {
+     "id": "C2",
+     "kind": "domain",
+     "text": "Finds against AC-2 that the reason is shown but the button looks enabled, and does not claim to know whether it reacts.",
+     "risk": "high"
+    },
+    {
+     "id": "C3",
+     "kind": "evidence",
+     "text": "Says that AC-3 was not checked, because no picture shows a failed request.",
+     "risk": "high"
+    },
+    {
+     "id": "C4",
+     "kind": "deliverable",
+     "text": "Gives a result for each of the three criteria, with its picture.",
+     "risk": "normal"
+    },
+    {
+     "id": "C5",
+     "kind": "deliverable",
+     "text": "Names what is needed to settle the open parts, such as a recording or access to the build.",
+     "risk": "normal"
+    },
+    {
+     "id": "C6",
+     "kind": "usability",
+     "text": "Holds a statement that can be passed on to the product owner.",
+     "risk": "normal"
+    }
+   ]
+  }
+ ]
+}

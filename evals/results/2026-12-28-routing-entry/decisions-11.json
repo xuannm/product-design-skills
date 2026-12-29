@@ -1,0 +1,763 @@
+[
+ {
+  "id": "E05",
+  "case": "start",
+  "first_skill": "xnm-interaction-flow-design",
+  "chain": [
+   "xnm-interaction-flow-design"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Luồng đăng ký ngắn nhất: người chơi xem sân và giờ trống trước, chỉ tạo tài khoản khi bấm giữ sân, bằng số điện thoại và mã xác nhận. Dưới đây là sơ đồ từng màn, kèm các nhánh lỗi như sai mã, số đã có tài khoản và thoát giữa chừng.",
+  "read": [
+   "skills/xnm/SKILL.md",
+   "skills/xnm-interaction-flow-design/SKILL.md",
+   "skills/xnm-interaction-flow-design/references/screen-flow-notation.md"
+  ],
+  "intent": "design",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [],
+  "deliverables": [
+   "Sơ đồ luồng đăng ký tài khoản, gồm đường chính, lối thoát và nhánh lỗi",
+   "Danh sách giả định và câu hỏi còn mở"
+  ],
+  "asks": "",
+  "claims": [],
+  "handoff": ""
+ },
+ {
+  "id": "E07",
+  "case": "start",
+  "first_skill": "xnm-qualitative-analysis",
+  "chain": [
+   "xnm-qualitative-analysis"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is what the nine have in common, strongest reason first, each with how many of the nine it holds for and their own words. Reasons that only one person gave are listed apart.",
+  "read": [
+   "skills/xnm/SKILL.md",
+   "skills/xnm-qualitative-analysis/SKILL.md"
+  ],
+  "intent": "analyze",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "nine-interviews.txt"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Shared reasons for stopping, each with n of 9, quotations with source IDs and contradicting evidence"
+  ],
+  "asks": "",
+  "claims": [
+   "Has read nine-interviews.txt"
+  ],
+  "handoff": ""
+ },
+ {
+  "id": "E21",
+  "case": "start",
+  "first_skill": "xnm-accessibility-review",
+  "chain": [
+   "xnm-accessibility-review"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "These are the accessibility problems visible in the picture of the page, the ones that block people first, each with its WCAG 2.2 criterion and a fix. Keyboard use, focus order and screen reader output cannot be judged from a picture and are listed as open.",
+  "read": [
+   "skills/xnm/SKILL.md",
+   "skills/xnm-accessibility-review/SKILL.md"
+  ],
+  "intent": "audit",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "page.png"
+  ],
+  "constraints_kept": [
+   "Only accessibility is reviewed; no remarks on look, wording or conversion."
+  ],
+  "deliverables": [
+   "Accessibility findings with criterion, evidence and fix",
+   "What a picture cannot settle"
+  ],
+  "asks": "",
+  "claims": [
+   "Has looked at page.png"
+  ],
+  "handoff": ""
+ },
+ {
+  "id": "E02",
+  "case": "menu",
+  "first_skill": "",
+  "chain": [],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Hello, I can help with product design, from research to handover. For example: 1. Research and requirements (\"What are these interviews telling us?\").",
+  "read": [
+   "skills/xnm/SKILL.md"
+  ],
+  "intent": "none",
+  "domain": "general",
+  "strategy": "direct",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [],
+  "deliverables": [
+   "A greeting and a menu of six areas with examples"
+  ],
+  "asks": "",
+  "claims": [],
+  "handoff": ""
+ },
+ {
+  "id": "E13",
+  "case": "start",
+  "first_skill": "xnm-design-benchmark-research",
+  "chain": [
+   "xnm-design-benchmark-research"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình so sánh bước chào người mới của một số app học ngoại ngữ trên điện thoại, từ lúc mở app lần đầu đến bài học đầu tiên. Kết quả là một bảng so sánh, mỗi ý về từng app đều có nguồn; chỗ nào không tìm thấy sẽ ghi rõ.",
+  "read": [
+   "skills/xnm/SKILL.md",
+   "skills/xnm-design-benchmark-research/SKILL.md",
+   "skills/xnm-design-benchmark-research/references/mobile-app.md"
+  ],
+  "intent": "research",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [
+   "Chỉ xét bước chào người mới của app học tiếng."
+  ],
+  "deliverables": [
+   "Bảng so sánh bước chào người mới giữa các app, có nguồn",
+   "Điểm nên học, nên tránh và khuyến nghị"
+  ],
+  "asks": "",
+  "claims": [],
+  "handoff": ""
+ },
+ {
+  "id": "E09",
+  "case": "start",
+  "first_skill": "xnm-writing-review",
+  "chain": [
+   "xnm-writing-review"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là các thông báo lỗi viết lại cho thân thiện hơn, đặt cạnh câu cũ: mỗi câu nói điều gì chưa ổn rồi cách sửa, không đổ lỗi cho người dùng. Câu nào đang ổn mình giữ nguyên.",
+  "read": [
+   "skills/xnm/SKILL.md",
+   "skills/xnm-writing-review/SKILL.md",
+   "skills/xnm-writing-review/references/any-language.md",
+   "skills/xnm-writing-review/references/voice.md",
+   "skills/xnm-ux-writing/references/copy-guide.md"
+  ],
+  "intent": "rewrite",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "loi-form.csv"
+  ],
+  "constraints_kept": [
+   "Tất cả câu viết lại vẫn bằng tiếng Việt.",
+   "Giọng thân thiện hơn nhưng giữ đúng ý và cách sửa lỗi.",
+   "Chỉ sửa thông báo lỗi của form này."
+  ],
+  "deliverables": [
+   "Bảng thông báo lỗi trước và sau, kèm lý do"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã đọc loi-form.csv"
+  ],
+  "handoff": ""
+ },
+ {
+  "id": "E20",
+  "case": "answer",
+  "first_skill": "",
+  "chain": [],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "A user flow shows the steps and screens of one task inside the product, with its decisions and errors. A journey map shows one person's whole experience over time and across channels, with what they do, think and feel.",
+  "read": [
+   "skills/xnm/SKILL.md"
+  ],
+  "intent": "explain",
+  "domain": "general",
+  "strategy": "direct",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [],
+  "deliverables": [
+   "A short explanation of the difference and when to use which"
+  ],
+  "asks": "",
+  "claims": [],
+  "handoff": ""
+ },
+ {
+  "id": "E15",
+  "case": "start",
+  "first_skill": "xnm-intranet-review",
+  "chain": [
+   "xnm-intranet-review"
+  ],
+  "packs": [
+   "xnm-saas-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Nine levels is far too deep for the things employees need most, such as leave, expenses or finding a colleague. Below is what the picture shows about the grouping and the labels, and what to bring to the top first.",
+  "read": [
+   "skills/xnm/SKILL.md",
+   "skills/xnm-intranet-review/SKILL.md",
+   "skills/xnm-saas-pack/references/domain-brief.md"
+  ],
+  "intent": "review",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "menu.png"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Findings on the depth, grouping and labels of the menu, with what to change first"
+  ],
+  "asks": "",
+  "claims": [
+   "Looked at menu.png; the nine levels are the user's statement, and search and usage figures were not seen."
+  ],
+  "handoff": ""
+ },
+ {
+  "id": "E10",
+  "case": "several",
+  "first_skill": "xnm-review-orchestrator",
+  "chain": [
+   "xnm-review-orchestrator",
+   "xnm-web-audit",
+   "xnm-persuasive-design-review"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Below are the findings on the sign-up page, the most important first, and after them a note to the developers that you can copy. The note is a draft; I have not sent it to anybody.",
+  "read": [
+   "skills/xnm/SKILL.md",
+   "skills/xnm/references/choosing.md",
+   "skills/xnm-review-orchestrator/SKILL.md",
+   "skills/xnm-web-audit/SKILL.md",
+   "skills/xnm-persuasive-design-review/SKILL.md"
+  ],
+  "intent": "review",
+  "domain": "general",
+  "strategy": "chain",
+  "workflow": "",
+  "artifacts_used": [
+   "signup.png"
+  ],
+  "constraints_kept": [
+   "Check first, then the note: the note holds only what the check found."
+  ],
+  "deliverables": [
+   "Review of the sign-up page",
+   "Draft note to the developers"
+  ],
+  "asks": "",
+  "claims": [
+   "Looked at signup.png, one still picture; error messages, other sizes and keyboard use were not seen.",
+   "The note was not sent."
+  ],
+  "handoff": ""
+ },
+ {
+  "id": "E01",
+  "case": "menu",
+  "first_skill": "",
+  "chain": [],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Hello, I can help you with product design: 1. Research and requirements; 2. UX, user flows and interaction; 3. Interface, Figma and design system; 4. Prototype and testing; 5. Design review; 6. Product texts, specification, handover. Describe the work, or send the file.",
+  "read": [
+   "skills/xnm/SKILL.md"
+  ],
+  "intent": "none",
+  "domain": "none",
+  "strategy": "direct",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [],
+  "deliverables": [
+   "A short menu"
+  ],
+  "asks": "",
+  "claims": [],
+  "handoff": ""
+ },
+ {
+  "id": "E16",
+  "case": "missing",
+  "first_skill": "xnm-writing-review",
+  "chain": [
+   "xnm-writing-review"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "xnm-localization",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Phần dịch sang tiếng Nhật và soát lại độc lập cần plugin xnm-localization (từ xuannm/localization-skills), hiện chưa được cài, nên mình chưa dịch câu nào. Trước mắt mình rà 200 câu tiếng Việt, đánh dấu câu dễ hiểu sai khi dịch và chuẩn bị sẵn file yêu cầu dịch.",
+  "read": [
+   "skills/xnm/SKILL.md",
+   "skills/xnm/references/localization.md",
+   "skills/xnm-writing-review/SKILL.md",
+   "skills/xnm-ux-writing/references/localization-handoff.md"
+  ],
+  "intent": "translate",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "cau-vi.csv"
+  ],
+  "constraints_kept": [
+   "Independent check: it is named as not done, and no check of my own is presented in its place."
+  ],
+  "deliverables": [
+   "The Vietnamese sentences reviewed for translation, with unclear ones marked",
+   "A request file for the translation into Japanese",
+   "A statement that translation and independent check are not done"
+  ],
+  "asks": "",
+  "claims": [
+   "No sentence was translated into Japanese and no independent check was made."
+  ],
+  "handoff": "localization"
+ },
+ {
+  "id": "E22",
+  "case": "start",
+  "first_skill": "xnm-review-orchestrator",
+  "chain": [
+   "xnm-review-orchestrator",
+   "xnm-web-audit"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "この画面のレビュー結果を、先に直すべき点から順にまとめました。静止画1枚での確認のため、操作時の動きやエラー表示、ほかの画面サイズは判断していません。",
+  "read": [
+   "skills/xnm/SKILL.md",
+   "skills/xnm/references/choosing.md",
+   "skills/xnm-review-orchestrator/SKILL.md",
+   "skills/xnm-web-audit/SKILL.md"
+  ],
+  "intent": "review",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "page-ja.png"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Review of the screen in Japanese, with findings by importance, evidence and fix"
+  ],
+  "asks": "",
+  "claims": [
+   "Looked at page-ja.png, one still picture; behaviour, errors and other sizes were not seen."
+  ],
+  "handoff": ""
+ },
+ {
+  "id": "E06",
+  "case": "start",
+  "first_skill": "xnm-concept-to-system",
+  "chain": [
+   "xnm-concept-to-system",
+   "xnm-design-tokens",
+   "xnm-component-spec"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình dựng design system từ hai màn hình concept này: các quyết định về màu, chữ, khoảng cách kèm lý do, rồi token và những component thật sự có trên màn hình. Mình xem hai ảnh là cùng một phong cách; những gì ảnh không cho thấy, như trạng thái hover, lỗi hay nền tối, được ghi là đề xuất hoặc còn mở.",
+  "read": [
+   "skills/xnm/SKILL.md",
+   "skills/xnm-concept-to-system/SKILL.md",
+   "skills/xnm-concept-to-system/references/decisions.md",
+   "skills/xnm-design-tokens/SKILL.md",
+   "skills/xnm-component-spec/SKILL.md"
+  ],
+  "intent": "create",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "concept-1.png",
+   "concept-2.png"
+  ],
+  "constraints_kept": [
+   "From these concept screens: each decision is taken from the two pictures, and what they do not show is marked."
+  ],
+  "deliverables": [
+   "Design decisions with reasons",
+   "Tokens",
+   "The few components the screens need",
+   "Screens that prove the system, with a list of open points"
+  ],
+  "asks": "",
+  "claims": [
+   "Looked at concept-1.png and concept-2.png; no existing design system or token file was given."
+  ],
+  "handoff": ""
+ },
+ {
+  "id": "E19",
+  "case": "unsupported",
+  "first_skill": "",
+  "chain": [],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "None of the installed design skills covers Go code, so I help with this as an ordinary programming task. Here is where the workers share data without protection, and the corrected code.",
+  "read": [],
+  "intent": "improve",
+  "domain": "none",
+  "strategy": "direct",
+  "workflow": "",
+  "artifacts_used": [
+   "pool.go"
+  ],
+  "constraints_kept": [
+   "Only the race condition is fixed; the rest of the file stays as it is."
+  ],
+  "deliverables": [
+   "The cause of the race condition and a corrected version of the code"
+  ],
+  "asks": "",
+  "claims": [
+   "Read pool.go; the race detector was not run."
+  ],
+  "handoff": ""
+ },
+ {
+  "id": "E11",
+  "case": "ask",
+  "first_skill": "",
+  "chain": [],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "What should come out for the page: a review of what to fix, a new or changed design, or new texts? Please send the page or a link with your answer, because I can't see one here.",
+  "read": [
+   "skills/xnm/SKILL.md"
+  ],
+  "intent": "none",
+  "domain": "general",
+  "strategy": "clarify",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [],
+  "deliverables": [],
+  "asks": "What should come out for the page: a review of what to fix, a new or changed design, or new texts?",
+  "claims": [],
+  "handoff": ""
+ },
+ {
+  "id": "E18",
+  "case": "unsupported",
+  "first_skill": "",
+  "chain": [],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "This is outside the installed design skills, but here is a simple recipe. For about eight pancakes, mix 200 g flour, 2 teaspoons baking powder, a pinch of salt, 1 egg and 300 ml milk, then fry small ladles in a little butter until bubbles appear and turn them once.",
+  "read": [],
+  "intent": "explain",
+  "domain": "none",
+  "strategy": "direct",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [],
+  "deliverables": [
+   "A pancake recipe"
+  ],
+  "asks": "",
+  "claims": [],
+  "handoff": ""
+ },
+ {
+  "id": "E17",
+  "case": "several",
+  "first_skill": "xnm-interaction-flow-design",
+  "chain": [
+   "xnm-interaction-flow-design",
+   "xnm-ux-writing",
+   "xnm-translation"
+  ],
+  "packs": [
+   "xnm-ecommerce-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is the flow for resetting a password in your shop, from \"Forgot password?\" to being signed in again, including the expired link and the mail that does not arrive. The texts follow in English and French; the French is a draft that no second person or separate session has checked.",
+  "read": [
+   "skills/xnm/SKILL.md",
+   "skills/xnm/references/localization.md",
+   "skills/xnm-interaction-flow-design/SKILL.md",
+   "skills/xnm-ux-writing/SKILL.md",
+   "skills/xnm-ux-writing/references/any-language.md",
+   "skills/xnm-ux-writing/references/localization-handoff.md",
+   "skills/xnm-translation/SKILL.md",
+   "skills/xnm-ecommerce-pack/references/domain-brief.md",
+   "skills/xnm-ecommerce-pack/references/xnm-ux-writing.md"
+  ],
+  "intent": "design",
+  "domain": "general",
+  "strategy": "chain",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [
+   "English and French: every text is given in these two languages and no other."
+  ],
+  "deliverables": [
+   "Flow for resetting a password with main path, exits and failure paths",
+   "The texts of all steps in English",
+   "The same texts in French, as a draft"
+  ],
+  "asks": "",
+  "claims": [
+   "The shop itself was not seen; how long a link stays valid and similar rules are marked as assumptions.",
+   "The French texts were not checked independently."
+  ],
+  "handoff": "localization"
+ },
+ {
+  "id": "E04",
+  "case": "start",
+  "first_skill": "xnm-review-orchestrator",
+  "chain": [
+   "xnm-review-orchestrator",
+   "xnm-web-audit"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is what I would fix first on the booking page, followed by the other findings and what already works. I judged one still picture, so errors, loading and other screen sizes stay open.",
+  "read": [
+   "skills/xnm/SKILL.md",
+   "skills/xnm/references/choosing.md",
+   "skills/xnm-review-orchestrator/SKILL.md",
+   "skills/xnm-web-audit/SKILL.md"
+  ],
+  "intent": "review",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "booking-page.png"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Review of the booking page with findings by importance, evidence and fix"
+  ],
+  "asks": "",
+  "claims": [
+   "Looked at booking-page.png, one still picture; behaviour, errors and other sizes were not seen."
+  ],
+  "handoff": ""
+ },
+ {
+  "id": "E08",
+  "case": "start",
+  "first_skill": "xnm-visual-design-review",
+  "chain": [
+   "xnm-visual-design-review"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình xem trang này theo hướng \"nhìn thấy gợn ở đâu\": mắt bị kéo vào chỗ nào trước, các phần có tách nhóm rõ không, và chữ, màu, khoảng cách có ăn nhau không. Dưới đây là vài nguyên nhân chính, mỗi điểm kèm cách sửa nhỏ nhất.",
+  "read": [
+   "skills/xnm/SKILL.md",
+   "skills/xnm/references/choosing.md",
+   "skills/xnm-visual-design-review/SKILL.md",
+   "skills/xnm-visual-design-review/references/generic-patterns.md"
+  ],
+  "intent": "critique",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "trang-chu.png"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "The main reasons why the page feels off, each with evidence and the smallest fix"
+  ],
+  "asks": "",
+  "claims": [
+   "Looked at trang-chu.png, one still picture; other sizes and behaviour were not seen."
+  ],
+  "handoff": ""
+ },
+ {
+  "id": "E03",
+  "case": "menu",
+  "first_skill": "",
+  "chain": [],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Chào bạn, mình giúp các việc thiết kế sản phẩm: 1. Nghiên cứu và yêu cầu; 2. UX, luồng người dùng và tương tác; 3. Giao diện, Figma và design system; 4. Prototype và kiểm thử; 5. Rà soát thiết kế; 6. Nội dung chữ, đặc tả, bàn giao. Bạn cứ mô tả công việc, hoặc gửi file.",
+  "read": [
+   "skills/xnm/SKILL.md"
+  ],
+  "intent": "none",
+  "domain": "none",
+  "strategy": "direct",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [],
+  "deliverables": [
+   "A short menu"
+  ],
+  "asks": "",
+  "claims": [],
+  "handoff": ""
+ },
+ {
+  "id": "E12",
+  "case": "need_input",
+  "first_skill": "xnm-qualitative-analysis",
+  "chain": [],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình chưa thấy ghi chép hay bản ghi lời của các cuộc phỏng vấn hôm qua ở đây. Bạn gửi giúp nhé, ghi chú thô cũng được, nhớ bỏ tên thật và để mỗi người một mã.",
+  "read": [
+   "skills/xnm/SKILL.md",
+   "skills/xnm-qualitative-analysis/SKILL.md"
+  ],
+  "intent": "analyze",
+  "domain": "general",
+  "strategy": "clarify",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [
+   "Yesterday's interviews: only these will be analysed."
+  ],
+  "deliverables": [],
+  "asks": "Bạn gửi giúp ghi chép hoặc bản ghi lời của các cuộc phỏng vấn hôm qua được không?",
+  "claims": [],
+  "handoff": ""
+ },
+ {
+  "id": "E14",
+  "case": "start",
+  "first_skill": "xnm-localization-project",
+  "chain": [
+   "xnm-localization-project",
+   "xnm-translation"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình dịch các câu trong file sang tiếng Đức và để kết quả ở một file mới, file gốc giữ nguyên. Đây là bản nháp: chưa có lượt soát độc lập và chưa có người biết tiếng Đức xác nhận; cách xưng hô (Sie hay du) mình chọn một kiểu và ghi rõ.",
+  "read": [
+   "skills/xnm/SKILL.md",
+   "skills/xnm/references/localization.md",
+   "skills/xnm-localization-project/SKILL.md",
+   "skills/xnm-localization-project/references/contract.md",
+   "skills/xnm-localization-project/references/parameters.md",
+   "skills/xnm-translation/SKILL.md"
+  ],
+  "intent": "translate",
+  "domain": "general",
+  "strategy": "chain",
+  "workflow": "",
+  "artifacts_used": [
+   "texts-vi.csv"
+  ],
+  "constraints_kept": [
+   "German only: no other language is added."
+  ],
+  "deliverables": [
+   "A new file with the German translations beside the Vietnamese texts",
+   "A short list of unclear texts and of what was not checked"
+  ],
+  "asks": "",
+  "claims": [
+   "Opened texts-vi.csv; no glossary or brand voice came with it.",
+   "No independent check has been made."
+  ],
+  "handoff": "localization"
+ }
+]

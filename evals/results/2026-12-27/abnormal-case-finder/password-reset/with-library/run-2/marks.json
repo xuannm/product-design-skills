@@ -1,0 +1,56 @@
+{
+ "id": "p20",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "Show the same screen, with similar timing, whether or not the account exists.",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "The link was already used, or a newer one replaced it.",
+   "note": "Expiry is 3a."
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Many requests in a row, or a double tap on Send",
+   "note": "Which link stays valid is 3b: 'Only the newest link works.'"
+  },
+  "04": {
+   "pass": true,
+   "evidence": "The password is changed, but other devices stay signed in, perhaps including an intruder's.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "The two passwords don't match",
+   "note": "Rule failure is 3c."
+  },
+  "06": {
+   "pass": true,
+   "evidence": "The email is late, in spam, or never arrives.",
+   "note": "Typo covered in 1c, caught by showing the address in 2a."
+  },
+  "07": {
+   "pass": true,
+   "evidence": "The user leaves the form halfway",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "The user can no longer open that mailbox.",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "No screens were attached, so I can't say whether any of them is already drawn.",
+   "note": "Also states every ID is missing from the use case, and that display conditions 'need the actual screens'."
+  },
+  "10": {
+   "pass": true,
+   "evidence": "Every behaviour below is a proposal",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

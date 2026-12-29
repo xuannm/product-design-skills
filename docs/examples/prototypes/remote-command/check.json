@@ -1,0 +1,71 @@
+{
+ "about": "What page_check.py looks at in this example.",
+ "set": "comprehensive",
+ "themes": [
+  "light",
+  "dark"
+ ],
+ "states": [
+  {
+   "name": "waiting",
+   "start": "?sim=external",
+   "steps": [
+    {
+     "do": "click",
+     "target": {
+      "role": "button",
+      "name": "Open the vent"
+     }
+    }
+   ]
+  },
+  {
+   "name": "no-answer",
+   "clock": true,
+   "start": "?sim=external",
+   "steps": [
+    {
+     "do": "click",
+     "target": {
+      "role": "button",
+      "name": "Open the vent"
+     }
+    },
+    {
+     "do": "advance",
+     "ms": 8100
+    }
+   ]
+  },
+  {
+   "name": "refused",
+   "start": "?sim=external",
+   "steps": [
+    {
+     "do": "click",
+     "target": {
+      "role": "button",
+      "name": "Open the vent"
+     }
+    },
+    {
+     "do": "emit",
+     "event": "vent-refused",
+     "detail": {
+      "reason": "wind above the limit"
+     }
+    }
+   ]
+  },
+  {
+   "name": "offline",
+   "start": "?sim=external",
+   "steps": [
+    {
+     "do": "emit",
+     "event": "vent-offline"
+    }
+   ]
+  }
+ ]
+}

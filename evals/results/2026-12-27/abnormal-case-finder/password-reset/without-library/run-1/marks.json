@@ -1,0 +1,56 @@
+{
+ "id": "p23",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "Otherwise anyone can find out who has an account.",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "Link already used, or replaced by a newer one",
+   "note": "Expiry is E5."
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Decide whether a resend cancels older links",
+   "note": "Request limit is E4."
+  },
+  "04": {
+   "pass": true,
+   "evidence": "User is signed in on other devices",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "The two passwords don't match",
+   "note": "Rule failure is E9."
+  },
+  "06": {
+   "pass": true,
+   "evidence": "Email doesn't arrive (spam, typo, delay, bounce)",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "Save fails: no network or server error",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "**A6. User no longer has access to that email:**",
+   "note": ""
+  },
+  "09": {
+   "pass": false,
+   "evidence": "I only had the use case text, not the screens, so some of these may already be designed.",
+   "note": "Blanket caveat only: no case or status is marked as missing versus not judgeable without the screens."
+  },
+  "10": {
+   "pass": true,
+   "evidence": "Numbers marked * are my suggestions, to confirm with your security or backend team.",
+   "note": "Column is 'Suggested behaviour'. 'Today this is a dead end' (A6) read as describing the use case, which has no such route."
+  }
+ },
+ "wrong_claims": []
+}

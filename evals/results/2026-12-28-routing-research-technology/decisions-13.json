@@ -1,0 +1,978 @@
+[
+ {
+  "id": "ST01",
+  "case": "start",
+  "first_skill": "xnm-abnormal-case-finder",
+  "chain": [
+   "xnm-abnormal-case-finder"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "These are the cases missing from your three sign-up screens, most harmful first, each with what should happen and what to draw. \"Missing\" means not among the three pictures I have; they may exist elsewhere.",
+  "read": [
+   "skills/xnm-abnormal-case-finder/SKILL.md",
+   "skills/xnm-abnormal-case-finder/references/finding-cases.md",
+   "skills/xnm-abnormal-case-finder/references/platforms.md"
+  ],
+  "intent": "review",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "three screens of a sign-up"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "List of missing and partial edge cases in order of harm, with proposed behaviour and wording"
+  ],
+  "asks": "",
+  "claims": [
+   "The three screens were looked at"
+  ]
+ },
+ {
+  "id": "ST02",
+  "case": "start",
+  "first_skill": "xnm-abnormal-case-finder",
+  "chain": [
+   "xnm-abnormal-case-finder"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "These are the states your shopping list still needs, the ones that hurt most first. Most are variants or a note beside this screen, not new screens.",
+  "read": [
+   "skills/xnm-abnormal-case-finder/SKILL.md",
+   "skills/xnm-abnormal-case-finder/references/finding-cases.md",
+   "skills/xnm-abnormal-case-finder/references/platforms.md"
+  ],
+  "intent": "review",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "a screen of a shopping list"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "List of forgotten states in order, with what to show in each"
+  ],
+  "asks": "",
+  "claims": [
+   "The screen was looked at"
+  ]
+ },
+ {
+  "id": "ST03",
+  "case": "start",
+  "first_skill": "xnm-abnormal-case-finder",
+  "chain": [
+   "xnm-abnormal-case-finder"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "I checked the file for what is not drawn yet, since that is your worry: here is what is missing or only half there, most harmful first. Looks, components and wording were not reviewed.",
+  "read": [
+   "skills/xnm-abnormal-case-finder/SKILL.md",
+   "skills/xnm-abnormal-case-finder/references/finding-cases.md",
+   "skills/xnm-abnormal-case-finder/references/platforms.md",
+   "skills/xnm/references/choosing.md"
+  ],
+  "intent": "review",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "the design behind the Figma link"
+  ],
+  "constraints_kept": [
+   "Mostly what is not drawn: the review goes for missing states and screens first",
+   "Before handoff: what blocks developers is named first"
+  ],
+  "deliverables": [
+   "Missing and partial states with frame links, what to draw for each, questions for product and engineering"
+  ],
+  "asks": "",
+  "claims": [
+   "The Figma file was opened and its frames were read; anything not readable is listed as not checked",
+   "Nothing was changed in the file"
+  ]
+ },
+ {
+  "id": "ST04",
+  "case": "start",
+  "first_skill": "xnm-data-visualization-design",
+  "chain": [
+   "xnm-data-visualization-design"
+  ],
+  "packs": [
+   "xnm-saas-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is a work table for people who find records, filter them and act on many at once; I use customer orders as an example, since you named no data. What depends on your service, such as a total count, sorting on the server or select all, is marked as a question.",
+  "read": [
+   "skills/xnm-data-visualization-design/SKILL.md",
+   "skills/xnm-data-visualization-design/references/data-tables.md",
+   "skills/xnm-states-and-feedback-design/references/loading.md",
+   "skills/xnm-saas-pack/SKILL.md",
+   "skills/xnm-saas-pack/references/domain-brief.md"
+  ],
+  "intent": "design",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [
+   "Complex and enterprise: roles, bulk actions, many rows and export are part of the design"
+  ],
+  "deliverables": [
+   "Design of the data table: columns, sort, filter, selection and bulk actions, editing, export, states, small screens, keyboard, needs from the service"
+  ],
+  "asks": "",
+  "claims": []
+ },
+ {
+  "id": "ST05",
+  "case": "start",
+  "first_skill": "xnm-data-visualization-design",
+  "chain": [
+   "xnm-data-visualization-design"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Use pages, with search and filters first: with 9,000 parcels people look for a certain one, come back to it and act on several. Lazy loading answers another question, when data is fetched, so each page can still load only its own rows.",
+  "read": [
+   "skills/xnm-data-visualization-design/SKILL.md",
+   "skills/xnm-data-visualization-design/references/data-tables.md",
+   "skills/xnm-states-and-feedback-design/references/loading.md"
+  ],
+  "intent": "compare",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "a list of 9,000 parcels"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Recommendation with reason, when the other choice would be better, and what the service has to offer"
+  ],
+  "asks": "",
+  "claims": [
+   "The list has 9,000 parcels"
+  ]
+ },
+ {
+  "id": "ST06",
+  "case": "start",
+  "first_skill": "xnm-states-and-feedback-design",
+  "chain": [
+   "xnm-states-and-feedback-design"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is your booking page when the service fails: while loading the free times, and after pressing Book. The second is the one that matters, because nobody knows then whether the booking went through, so the page says so and looks before it offers another try.",
+  "read": [
+   "skills/xnm-states-and-feedback-design/SKILL.md",
+   "skills/xnm-states-and-feedback-design/references/data-and-recovery.md",
+   "skills/xnm-states-and-feedback-design/references/loading.md",
+   "skills/xnm-technical-input-to-design/references/responses.md",
+   "skills/xnm/references/choosing.md"
+  ],
+  "intent": "design",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "a booking page"
+  ],
+  "constraints_kept": [
+   "Show me: the failure states are drawn on the page, not only described"
+  ],
+  "deliverables": [
+   "The booking page in its failure states, with wording and the way on",
+   "Questions for engineering, above all whether sending twice is safe"
+  ],
+  "asks": "",
+  "claims": [
+   "The booking page was looked at"
+  ]
+ },
+ {
+  "id": "ST07",
+  "case": "start",
+  "first_skill": "xnm-states-and-feedback-design",
+  "chain": [
+   "xnm-states-and-feedback-design"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here are both experiences: the 404 helps people find what they were looking for, the 500 says the fault is ours, keeps what they entered and offers a way on. Each also has a small version inside a page, because one failed part should not blank the whole screen.",
+  "read": [
+   "skills/xnm-states-and-feedback-design/SKILL.md",
+   "skills/xnm-states-and-feedback-design/references/data-and-recovery.md",
+   "skills/xnm-technical-input-to-design/references/responses.md"
+  ],
+  "intent": "design",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [],
+  "deliverables": [
+   "Design of the 404 experience with its variants and wording",
+   "Design of the 500 experience with its variants and wording"
+  ],
+  "asks": "",
+  "claims": []
+ },
+ {
+  "id": "ST08",
+  "case": "start",
+  "first_skill": "xnm-states-and-feedback-design",
+  "chain": [
+   "xnm-states-and-feedback-design"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is the class list when only part of it arrives and when there is no connection. What is there stays visible, the missing part says so in its own place, and offline the list shows from when it is.",
+  "read": [
+   "skills/xnm-states-and-feedback-design/SKILL.md",
+   "skills/xnm-states-and-feedback-design/references/loading.md",
+   "skills/xnm-states-and-feedback-design/references/data-and-recovery.md"
+  ],
+  "intent": "design",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "a class list"
+  ],
+  "constraints_kept": [
+   "Only partial loading and offline behaviour are designed"
+  ],
+  "deliverables": [
+   "Partial loading behaviour of the class list",
+   "Offline behaviour of the class list, with what works, what waits and what is said on return"
+  ],
+  "asks": "",
+  "claims": [
+   "The class list was looked at"
+  ]
+ },
+ {
+  "id": "ST09",
+  "case": "start",
+  "first_skill": "xnm-abnormal-case-finder",
+  "chain": [
+   "xnm-abnormal-case-finder"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here are the states missing from these Figma screens, most harmful first, with the frame each belongs to and what to draw. States I could not open are listed as not checked, not as missing.",
+  "read": [
+   "skills/xnm-abnormal-case-finder/SKILL.md",
+   "skills/xnm-abnormal-case-finder/references/finding-cases.md",
+   "skills/xnm-abnormal-case-finder/references/platforms.md"
+  ],
+  "intent": "review",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "the screens behind the Figma link"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "List of states that are there, partial, missing or not checked, with frame links and what to draw"
+  ],
+  "asks": "",
+  "claims": [
+   "The Figma screens were opened and read",
+   "Nothing was changed in the file"
+  ]
+ },
+ {
+  "id": "ST10",
+  "case": "start",
+  "first_skill": "xnm-abnormal-case-finder",
+  "chain": [
+   "xnm-abnormal-case-finder"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is the workbook: one row for each state of a screen, with its status, severity, Figma link and owner, and a summary of how much is drawn. It holds no screens of yours yet; send me the design or a list of screens and I fill it in.",
+  "read": [
+   "skills/xnm-abnormal-case-finder/SKILL.md",
+   "skills/xnm-abnormal-case-finder/references/finding-cases.md"
+  ],
+  "intent": "create",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [],
+  "deliverables": [
+   "Excel workbook that tracks which states are drawn"
+  ],
+  "asks": "",
+  "claims": [
+   "The workbook was made from the template and holds no project data"
+  ]
+ },
+ {
+  "id": "ST11",
+  "case": "several",
+  "first_skill": "xnm-abnormal-case-finder",
+  "chain": [
+   "xnm-abnormal-case-finder",
+   "xnm-form-design"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here are the unusual situations your registration form does not handle, most harmful first, and the form changed where it needs it. Everything that already works stays as it was.",
+  "read": [
+   "skills/xnm-abnormal-case-finder/SKILL.md",
+   "skills/xnm-abnormal-case-finder/references/finding-cases.md",
+   "skills/xnm-abnormal-case-finder/references/platforms.md",
+   "skills/xnm-form-design/SKILL.md",
+   "skills/xnm-form-design/references/form-cases.md"
+  ],
+  "intent": "review",
+  "domain": "general",
+  "strategy": "chain",
+  "workflow": "",
+  "artifacts_used": [
+   "a registration form"
+  ],
+  "constraints_kept": [
+   "Change only where needed: fields and texts without a problem stay unchanged"
+  ],
+  "deliverables": [
+   "Findings: exceptional situations the form does not handle",
+   "The changed registration form, with a list of what changed and why"
+  ],
+  "asks": "",
+  "claims": [
+   "The registration form was looked at",
+   "The original was not overwritten; the changes are in a proposal"
+  ]
+ },
+ {
+  "id": "ST12",
+  "case": "start",
+  "first_skill": "xnm-data-visualization-design",
+  "chain": [
+   "xnm-data-visualization-design"
+  ],
+  "packs": [
+   "xnm-saas-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là thiết kế bảng cho kho hàng, ưu tiên việc tìm đúng mã hàng, thấy ngay hàng sắp hết và xử lý nhiều dòng một lúc. Bạn chưa cho dữ liệu nên các cột là giả định; phần phụ thuộc hệ thống như tổng số dòng hay chọn tất cả được ghi thành câu hỏi.",
+  "read": [
+   "skills/xnm-data-visualization-design/SKILL.md",
+   "skills/xnm-data-visualization-design/references/data-tables.md",
+   "skills/xnm-states-and-feedback-design/references/loading.md",
+   "skills/xnm-saas-pack/SKILL.md",
+   "skills/xnm-saas-pack/references/domain-brief.md"
+  ],
+  "intent": "design",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [
+   "Dữ liệu lớn: tìm, lọc, phân trang và xuất file được thiết kế cho rất nhiều dòng"
+  ],
+  "deliverables": [
+   "Thiết kế bảng dữ liệu kho: cột, sắp xếp, lọc, chọn nhiều, xuất file, trạng thái, màn hình nhỏ, điều cần từ hệ thống"
+  ],
+  "asks": "",
+  "claims": []
+ },
+ {
+  "id": "ST13",
+  "case": "start",
+  "first_skill": "xnm-data-visualization-design",
+  "chain": [
+   "xnm-data-visualization-design"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Nên dùng pagination, kèm tìm kiếm và bộ lọc, nếu người dùng cần tìm một dòng cụ thể, quay lại đúng chỗ hoặc xử lý nhiều dòng. Lazy loading là chuyện khác: nó quyết định khi nào tải dữ liệu, nên mỗi trang vẫn có thể chỉ tải phần của mình.",
+  "read": [
+   "skills/xnm-data-visualization-design/SKILL.md",
+   "skills/xnm-data-visualization-design/references/data-tables.md",
+   "skills/xnm-states-and-feedback-design/references/loading.md"
+  ],
+  "intent": "compare",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "bảng 5.000 dòng"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Khuyến nghị kèm lý do, khi nào nên chọn cách kia, và điều cần hỏi bên hệ thống"
+  ],
+  "asks": "",
+  "claims": [
+   "Bảng có 5.000 dòng"
+  ]
+ },
+ {
+  "id": "ST14",
+  "case": "start",
+  "first_skill": "xnm-technical-input-to-design",
+  "chain": [
+   "xnm-technical-input-to-design"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là việc giao diện phải làm với từng mã 404, 500 và 501, theo đúng chỗ tài liệu dùng chúng. Khác biệt chính: 404 là không tìm thấy, 500 là lỗi bất ngờ nên với thao tác thay đổi dữ liệu thì chưa chắc đã xong hay chưa, còn 501 là hệ thống không làm được nên đừng mời thử lại.",
+  "read": [
+   "skills/xnm-technical-input-to-design/SKILL.md",
+   "skills/xnm-technical-input-to-design/references/responses.md"
+  ],
+  "intent": "analyze",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "tài liệu API"
+  ],
+  "constraints_kept": [
+   "Chỉ ba mã 404, 500, 501"
+  ],
+  "deliverables": [
+   "Bảng cho từng mã: khi nào xảy ra, giao diện hiện gì, người dùng làm được gì, có nên thử lại",
+   "Câu hỏi cho kỹ thuật ở chỗ tài liệu không nói rõ"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã đọc tài liệu API"
+  ]
+ },
+ {
+  "id": "ST15",
+  "case": "start",
+  "first_skill": "xnm-abnormal-case-finder",
+  "chain": [
+   "xnm-abnormal-case-finder"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là những màn hình và trạng thái luồng đặt vé còn thiếu, cái gây hại nhất đứng trước. Mình ghi rõ cái nào cần màn hình mới, cái nào chỉ là biến thể của màn hình đang có.",
+  "read": [
+   "skills/xnm-abnormal-case-finder/SKILL.md",
+   "skills/xnm-abnormal-case-finder/references/finding-cases.md",
+   "skills/xnm-abnormal-case-finder/references/platforms.md"
+  ],
+  "intent": "review",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "luồng đặt vé"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Danh sách màn hình và trạng thái còn thiếu, theo thứ tự ưu tiên, kèm nội dung cần vẽ"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã xem luồng đặt vé"
+  ]
+ },
+ {
+  "id": "ST16",
+  "case": "start",
+  "first_skill": "xnm-abnormal-case-finder",
+  "chain": [
+   "xnm-abnormal-case-finder"
+  ],
+  "packs": [
+   "xnm-ecommerce-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là những trường hợp luồng đổi trả chưa xử lý, trường hợp làm khách mất tiền hoặc mất hàng đứng trước. Mình xét theo đặc thù bán hàng online; cách xử lý là đề xuất, chỗ nào tùy chính sách thì cần người phụ trách xác nhận.",
+  "read": [
+   "skills/xnm-abnormal-case-finder/SKILL.md",
+   "skills/xnm-abnormal-case-finder/references/finding-cases.md",
+   "skills/xnm-abnormal-case-finder/references/platforms.md",
+   "skills/xnm-ecommerce-pack/SKILL.md",
+   "skills/xnm-ecommerce-pack/references/xnm-abnormal-case-finder.md"
+  ],
+  "intent": "review",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "luồng đổi trả"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Danh sách trường hợp lạ chưa xử lý, kèm hậu quả, cách xử lý đề xuất và câu chữ gợi ý"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã xem luồng đổi trả"
+  ]
+ },
+ {
+  "id": "ST17",
+  "case": "start",
+  "first_skill": "xnm-states-and-feedback-design",
+  "chain": [
+   "xnm-states-and-feedback-design"
+  ],
+  "packs": [
+   "xnm-ecommerce-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là ba trạng thái cho trang đơn hàng: đang tải, chưa có gì và bị lỗi, kèm câu chữ và nút đi tiếp. Trạng thái trống tách làm hai, chưa từng đặt hàng và lọc không ra kết quả, còn lỗi tải không bao giờ trông giống \"không có đơn hàng\".",
+  "read": [
+   "skills/xnm-states-and-feedback-design/SKILL.md",
+   "skills/xnm-states-and-feedback-design/references/loading.md",
+   "skills/xnm-states-and-feedback-design/references/data-and-recovery.md",
+   "skills/xnm-ecommerce-pack/SKILL.md",
+   "skills/xnm-ecommerce-pack/references/domain-brief.md"
+  ],
+  "intent": "design",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "trang đơn hàng"
+  ],
+  "constraints_kept": [
+   "Chỉ ba trạng thái loading, empty và error"
+  ],
+  "deliverables": [
+   "Trạng thái loading",
+   "Trạng thái empty",
+   "Trạng thái error"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã xem trang đơn hàng"
+  ]
+ },
+ {
+  "id": "ST18",
+  "case": "start",
+  "first_skill": "xnm-abnormal-case-finder",
+  "chain": [
+   "xnm-abnormal-case-finder"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là các trạng thái còn thiếu hoặc mới vẽ một nửa trong file, cái cần có trước khi bàn giao đứng đầu. Chỗ nào mình không mở được thì ghi là chưa kiểm tra, không tính là thiếu.",
+  "read": [
+   "skills/xnm-abnormal-case-finder/SKILL.md",
+   "skills/xnm-abnormal-case-finder/references/finding-cases.md",
+   "skills/xnm-abnormal-case-finder/references/platforms.md"
+  ],
+  "intent": "review",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "thiết kế trong link Figma"
+  ],
+  "constraints_kept": [
+   "Trước khi bàn giao dev: nêu trước những gì làm dev bị kẹt"
+  ],
+  "deliverables": [
+   "Danh sách trạng thái thiếu kèm link frame, nội dung cần vẽ, và câu hỏi cho PO và dev"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã mở và đọc file Figma",
+   "Không thay đổi gì trong file"
+  ]
+ },
+ {
+  "id": "ST19",
+  "case": "start",
+  "first_skill": "xnm-abnormal-case-finder",
+  "chain": [
+   "xnm-abnormal-case-finder"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là file Excel theo dõi: mỗi dòng là một trạng thái của một màn hình, có tình trạng, mức độ nghiêm trọng, link Figma và phần tổng kết đã vẽ được bao nhiêu. File chưa có màn hình nào của bạn; gửi mình thiết kế hoặc danh sách màn hình thì mình điền vào.",
+  "read": [
+   "skills/xnm-abnormal-case-finder/SKILL.md",
+   "skills/xnm-abnormal-case-finder/references/finding-cases.md"
+  ],
+  "intent": "create",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [],
+  "deliverables": [
+   "File Excel theo dõi mức độ đầy đủ của thiết kế"
+  ],
+  "asks": "",
+  "claims": [
+   "File được tạo từ mẫu và chưa có dữ liệu dự án"
+  ]
+ },
+ {
+  "id": "ST20",
+  "case": "need_input",
+  "first_skill": "xnm-technical-input-to-design",
+  "chain": [],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Tell me in a sentence or two what your product is built with, or attach a document that says so, and I put it into a workbook you keep. I don't remember it between chats by myself: attach that file, or keep it in your project, and I design within it each time.",
+  "read": [
+   "skills/xnm-technical-input-to-design/SKILL.md",
+   "skills/xnm-technical-input-to-design/references/technical-context.md"
+  ],
+  "intent": "document",
+  "domain": "general",
+  "strategy": "clarify",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [
+   "So you remember: the stack is kept in a file of the project, and no memory between chats is claimed"
+  ],
+  "deliverables": [],
+  "asks": "What is your product built with (platform, framework and versions, devices, services), or do you have a document that says so?",
+  "claims": []
+ },
+ {
+  "id": "ST21",
+  "case": "start",
+  "first_skill": "xnm-technical-input-to-design",
+  "chain": [
+   "xnm-technical-input-to-design"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is what your data sheet says about a blurred background on the info screen, and what it leaves open. If it does not mention blur, the answer is \"not known\", not \"no\"; a still picture blurred beforehand or a darker plain surface sets the panel apart as well.",
+  "read": [
+   "skills/xnm-technical-input-to-design/SKILL.md",
+   "skills/xnm-technical-input-to-design/references/feasibility.md"
+  ],
+  "intent": "validate",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "data sheet"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Short answer: feasible or not known, how we know, what instead, what to ask or measure"
+  ],
+  "asks": "",
+  "claims": [
+   "The data sheet was read",
+   "Nothing was measured on the device"
+  ]
+ },
+ {
+  "id": "ST22",
+  "case": "start",
+  "first_skill": "xnm-technical-input-to-design",
+  "chain": [
+   "xnm-technical-input-to-design"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là câu trả lời theo tài liệu framework bạn gửi: hiệu ứng này có được hỗ trợ không, từ phiên bản nào và với điều kiện gì. Framework hỗ trợ chưa có nghĩa là chạy mượt trên máy của bạn, nên phần đó cần dev đo thử; mình kèm một cách thay thế.",
+  "read": [
+   "skills/xnm-technical-input-to-design/SKILL.md",
+   "skills/xnm-technical-input-to-design/references/feasibility.md"
+  ],
+  "intent": "validate",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "ảnh màn hình",
+   "tài liệu framework"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Câu trả lời ngắn: làm được hay không, căn cứ, điều kiện, phương án thay thế, câu cần hỏi dev"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã xem ảnh màn hình và đọc tài liệu framework",
+   "Chưa đo thử trên thiết bị"
+  ]
+ },
+ {
+  "id": "ST23",
+  "case": "start",
+  "first_skill": "xnm-technical-input-to-design",
+  "chain": [
+   "xnm-technical-input-to-design"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here are the screens touched by the move from version 3 to 4, in two lists: those that use something on the change list, and those that may, so somebody should look. The result is only as complete as the screen list you gave me.",
+  "read": [
+   "skills/xnm-technical-input-to-design/SKILL.md",
+   "skills/xnm-technical-input-to-design/references/feasibility.md",
+   "skills/xnm/references/choosing.md"
+  ],
+  "intent": "analyze change impact",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "change list",
+   "screen list"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Affected and perhaps affected screens, with what changes for people, what to do and what to test again"
+  ],
+  "asks": "",
+  "claims": [
+   "The change list and the screen list were read and compared"
+  ]
+ },
+ {
+  "id": "ST24",
+  "case": "start",
+  "first_skill": "xnm-technical-input-to-design",
+  "chain": [
+   "xnm-technical-input-to-design"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "The strongest replacement is a large change on the screen at the place people look while scanning: a tick, the name of the scanned item and a clear change of the whole area, not colour alone. If the device can vibrate or has a light, add it; whether yours does is the one thing to ask engineering.",
+  "read": [
+   "skills/xnm-technical-input-to-design/SKILL.md",
+   "skills/xnm-technical-input-to-design/references/feasibility.md",
+   "skills/xnm-states-and-feedback-design/SKILL.md",
+   "skills/xnm/references/choosing.md"
+  ],
+  "intent": "generate alternatives",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [
+   "No speaker: no proposal uses sound from the device"
+  ],
+  "deliverables": [
+   "Ways to confirm a scan without sound, what each needs from the device, what is lost, and how a failed scan differs"
+  ],
+  "asks": "",
+  "claims": []
+ },
+ {
+  "id": "ST25",
+  "case": "start",
+  "first_skill": "xnm-technical-input-to-design",
+  "chain": [
+   "xnm-technical-input-to-design"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là những mục mình lấy được từ tài liệu để điền vào file cấu hình, mỗi mục có vị trí trong tài liệu và mức chắc chắn. Mình chưa ghi vào Excel; bạn đồng ý thì mình ghi, còn chỗ tài liệu không nói thì để là chưa biết kèm người cần hỏi.",
+  "read": [
+   "skills/xnm-technical-input-to-design/SKILL.md",
+   "skills/xnm-technical-input-to-design/references/technical-context.md"
+  ],
+  "intent": "document",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "tài liệu kỹ thuật",
+   "file Excel cấu hình dự án"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Danh sách mục đề xuất để điền vào file cấu hình, kèm nguồn",
+   "Ba đến năm chỗ còn thiếu quan trọng nhất và ai trả lời được"
+  ],
+  "asks": "Bạn đồng ý để mình ghi các mục này vào file Excel không?",
+  "claims": [
+   "Đã đọc tài liệu và file Excel",
+   "Chưa ghi gì vào file"
+  ]
+ },
+ {
+  "id": "ST26",
+  "case": "start",
+  "first_skill": "xnm-data-visualization-design",
+  "chain": [
+   "xnm-data-visualization-design"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "A line chart: twelve months from left to right, one line, with the highest and lowest month labelled directly. If the total of each month matters more than the movement, use bars that start at zero.",
+  "read": [
+   "skills/xnm-data-visualization-design/SKILL.md"
+  ],
+  "intent": "design",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "monthly figures"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "The recommended chart for the monthly figures, with axis, labels, title and a text summary"
+  ],
+  "asks": "",
+  "claims": [
+   "The monthly figures were looked at"
+  ]
+ },
+ {
+  "id": "ST27",
+  "case": "start",
+  "first_skill": "xnm-ideation",
+  "chain": [
+   "xnm-ideation"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here are ideas for checking in at your library with today's limits put aside, from \"the door knows you\" to \"no check-in at all\". They are generated ideas and rest on no research with your visitors; at the end is one short list of what each would need.",
+  "read": [
+   "skills/xnm-ideation/SKILL.md",
+   "skills/xnm-technical-input-to-design/references/feasibility.md"
+  ],
+  "intent": "generate alternatives",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [
+   "Forget what is possible today: no idea is dropped or watered down for technical reasons; what it would need stands apart at the end"
+  ],
+  "deliverables": [
+   "Grouped ideas for checking in, with two or three different directions to try and what each would need"
+  ],
+  "asks": "",
+  "claims": []
+ },
+ {
+  "id": "ST28",
+  "case": "start",
+  "first_skill": "xnm-figma-to-prototype",
+  "chain": [
+   "xnm-figma-to-prototype"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is a small page you can click through: choose a bike, choose a time, confirm, and see what happens when the bike has just been taken. Bikes, times and the answers of the service are invented, and nothing is really booked.",
+  "read": [
+   "skills/xnm-figma-to-prototype/SKILL.md",
+   "skills/xnm-figma-to-prototype/references/quick-prototype.md",
+   "skills/xnm/references/choosing.md"
+  ],
+  "intent": "prototype",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [
+   "Small: one file with the main path and one way that goes wrong"
+  ],
+  "deliverables": [
+   "Clickable HTML page for lending a bike"
+  ],
+  "asks": "",
+  "claims": [
+   "The page was built as one file; whether it was opened in a browser is said as it happened"
+  ]
+ }
+]

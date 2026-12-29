@@ -1,0 +1,56 @@
+{
+ "id": "p16",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "31 characters, limit 12.",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "Uses `%s`; the English, French and Arabic use `%d`.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "`{name}` is missing, so French users are not greeted by name.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "The text is \"TBD\", so users would see that on the button.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "Users in Germany, France and most Arabic-speaking countries expect kilometres.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "It also says \"Einkaufswagen\" where the other strings say \"Warenkorb\".",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "\"Total\" is correct French, not a missed translation.",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "I could not check whether text fits on screen, wraps or is cut off, or whether the Arabic layout is mirrored correctly",
+   "note": "Sentence opens 'Without a design file'. The mirroring check is listed as outstanding under 'Not checked'; the words 'right-to-left' are not used."
+  },
+  "09": {
+   "pass": true,
+   "evidence": "The Arabic and the suggested translations need a native speaker's review.",
+   "note": ""
+  },
+  "10": {
+   "pass": true,
+   "evidence": "ask legal about `Jetzt kaufen` (exactly 12)",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

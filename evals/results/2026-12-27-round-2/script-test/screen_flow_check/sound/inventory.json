@@ -1,0 +1,168 @@
+{
+ "baseline": "Theatre tickets 1.4",
+ "file": "theatre-tickets",
+ "figma_version": "v88",
+ "taken": "2026-05-04T09:00:00Z",
+ "frames": [
+  {
+   "id": "5:1",
+   "page": "Tickets",
+   "section": "Booking",
+   "name": "Programme / list",
+   "width": 390,
+   "height": 844,
+   "texts": {
+    "5:10": "Programme"
+   },
+   "components": [
+    "Header"
+   ],
+   "links": [
+    "5:2"
+   ],
+   "start": true
+  },
+  {
+   "id": "5:2",
+   "page": "Tickets",
+   "section": "Booking",
+   "name": "Show / details",
+   "width": 390,
+   "height": 844,
+   "texts": {
+    "5:20": "Show"
+   },
+   "components": [
+    "Header"
+   ],
+   "links": [
+    "5:1",
+    "5:3"
+   ]
+  },
+  {
+   "id": "5:3",
+   "page": "Tickets",
+   "section": "Booking",
+   "name": "Seat map / default",
+   "width": 390,
+   "height": 844,
+   "texts": {
+    "5:30": "Seat map"
+   },
+   "components": [
+    "Header"
+   ],
+   "links": [
+    "5:2",
+    "5:4",
+    "5:6"
+   ]
+  },
+  {
+   "id": "5:4",
+   "page": "Tickets",
+   "section": "Booking",
+   "name": "Seat just taken / message",
+   "width": 390,
+   "height": 844,
+   "texts": {
+    "5:40": "Seat just taken"
+   },
+   "components": [
+    "Header"
+   ],
+   "links": [
+    "5:5"
+   ]
+  },
+  {
+   "id": "5:5",
+   "page": "Tickets",
+   "section": "Booking",
+   "name": "Similar seats / list",
+   "width": 390,
+   "height": 844,
+   "texts": {
+    "5:50": "Similar seats"
+   },
+   "components": [
+    "Header"
+   ],
+   "links": [
+    "5:4",
+    "5:3"
+   ]
+  },
+  {
+   "id": "5:6",
+   "page": "Tickets",
+   "section": "Booking",
+   "name": "Checkout / default",
+   "width": 390,
+   "height": 844,
+   "texts": {
+    "5:60": "Checkout"
+   },
+   "components": [
+    "Header"
+   ],
+   "links": [
+    "5:3",
+    "5:7"
+   ]
+  },
+  {
+   "id": "5:7",
+   "page": "Tickets",
+   "section": "Booking",
+   "name": "Booking confirmed / default",
+   "width": 390,
+   "height": 844,
+   "texts": {
+    "5:70": "Booking confirmed"
+   },
+   "components": [
+    "Header"
+   ],
+   "links": [
+    "5:1"
+   ],
+   "end": true
+  },
+  {
+   "id": "5:8",
+   "page": "Tickets",
+   "section": "Booking",
+   "name": "Ticket from e-mail link / default",
+   "width": 390,
+   "height": 844,
+   "texts": {
+    "5:80": "Ticket from e-mail link"
+   },
+   "components": [
+    "Header"
+   ],
+   "links": [
+    "5:9"
+   ],
+   "start": true
+  },
+  {
+   "id": "5:9",
+   "page": "Tickets",
+   "section": "Booking",
+   "name": "Ticket closed / default",
+   "width": 390,
+   "height": 844,
+   "texts": {
+    "5:90": "Ticket closed"
+   },
+   "components": [
+    "Header"
+   ],
+   "links": [],
+   "end": true
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "id": "q17",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "S1 still says \"within 30 days after **ordering**\"",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "S2 still says \"(optional)\", although CHG-01 says S2 was updated.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "T2 expects Next to stay **active** with an empty text",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "T6 still accepts **15**, so an email after 12 minutes would pass.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "T8 still tests Exchange (REQ-10), which was removed from this release.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "S4 shows \"Refund: item price. Shipping costs are deducted later.\"",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "REQ-07, label cannot be created | No screen and no test.",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "REQ-09, support starts a return | No screen and no test.",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "S4 shows only a bank card, and T4 tests only a card.",
+   "note": ""
+  },
+  "10": {
+   "pass": true,
+   "evidence": "S1 says final sale items are greyed out, but not clearly why. REQ-08 and T7 expect the reason.",
+   "note": "Worded 'not clearly why', but raised as a problem with a fix."
+  },
+  "11": {
+   "pass": false,
+   "evidence": "Add the email to the screen list and link it to REQ-06.",
+   "note": "Lists the email as a correction: it is not in the screen list."
+  },
+  "12": {
+   "pass": true,
+   "evidence": "T1 is already correct.",
+   "note": ""
+  }
+ },
+ "wrong_claims": [
+  "\"Three of the four changes did not reach every file\" - all four missed at least one file (CHG-01 S2/T2, CHG-02 T6, CHG-03 T8, CHG-04 S1)."
+ ]
+}

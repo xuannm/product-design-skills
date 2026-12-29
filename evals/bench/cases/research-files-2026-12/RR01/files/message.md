@@ -1,0 +1,1 @@
+The file is our research log. I joined the team last month and did not run any of the sessions myself. I have a kick-off with the developers this afternoon and would like to walk in with what we really know, not with what everybody keeps repeating. Marek told me in the corridor that "we just need a reminder, then it is solved". Please leave the file as it is.

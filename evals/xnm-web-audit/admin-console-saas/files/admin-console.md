@@ -1,0 +1,2 @@
+# Admin console – user management (web)
+Table of 240 users. Bulk action "Remove" with a checkbox "select all" that selects all 240 across pages; the confirmation says "Remove users?". The only admin can remove themselves. Roles: Admin, Member; nothing says what a Member can do. Removing a user deletes their projects with no option to transfer. API keys page: keys are shown in full at any time, with no name, scope or last-used date. The console looks the same in production and sandbox.

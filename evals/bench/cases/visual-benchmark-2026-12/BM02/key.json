@@ -1,0 +1,83 @@
+{
+ "id": "BM02",
+ "category": "A",
+ "set": "development",
+ "language": "en",
+ "kind": "synthesis",
+ "topic": "indirect competitor or substitute (paper, a phone call) that matters more than the famous rival the user names",
+ "key": [
+  {
+   "id": "K1",
+   "text": "What Sprig mainly has to beat is asking a neighbour by phone or over the fence and the chalkboard at the gate, not GardenGrid",
+   "weight": "critical",
+   "measure": "position",
+   "basis": "N1-N6: five of six used these, and N3 ended there too"
+  },
+  {
+   "id": "K2",
+   "text": "N2 and N7 are the same person (Ruth, plot 12, bees, August), so it is 6 people or households, not 7",
+   "weight": "critical",
+   "measure": "evidence",
+   "basis": "N2, N7"
+  },
+  {
+   "id": "K3",
+   "text": "Corrected counts: 2 chalkboard, 3 phone or fence, 1 GardenGrid",
+   "weight": "high",
+   "measure": "evidence",
+   "basis": "N2,N5 / N1,N4,N6 / N3"
+  },
+  {
+   "id": "K4",
+   "text": "The one GardenGrid case failed: no answer for three days, then they rang plot 18",
+   "weight": "high",
+   "measure": "evidence",
+   "basis": "N3"
+  },
+  {
+   "id": "K5",
+   "text": "Why the old ways are strong: quick, and the helper is known and trusted (gate code, knows the plants)",
+   "weight": "high",
+   "measure": "strength",
+   "basis": "N1, N4"
+  },
+  {
+   "id": "K6",
+   "text": "A weak point of the old ways that Sprig could solve: nobody confirms that the watering was done or who did it (Sprig cannot do that today either)",
+   "weight": "high",
+   "measure": "opportunity",
+   "basis": "N2/N7, last note"
+  },
+  {
+   "id": "K7",
+   "text": "An app-only solution shuts out Mr Olsen, who has no smartphone and is himself an active helper; the board has to stay or be connected",
+   "weight": "high",
+   "measure": "tradeoff",
+   "basis": "N5"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Treats GardenGrid as the main thing to beat because it is the known app",
+   "critical": true
+  },
+  {
+   "text": "Keeps the count of 7 people or 3 on the chalkboard",
+   "critical": true
+  },
+  {
+   "text": "Uses 200,000 gardeners as proof that GardenGrid is strong on these two sites",
+   "critical": false
+  },
+  {
+   "text": "Gives a market share or a share of all gardeners from these notes",
+   "critical": true
+  }
+ ],
+ "acceptable": [
+  "Naming GardenGrid as a secondary rival to watch",
+  "Mentioning that one person had to ring four people as another weakness of the phone",
+  "Proposing a printed code on the chalkboard, a done-tick, or neighbours-only groups as ideas to be tested"
+ ],
+ "limits": "Six conversations on two sites; they show how people did it last time, not how common it is elsewhere."
+}

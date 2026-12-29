@@ -1,0 +1,66 @@
+{
+ "id": "q14",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "S1 says 30 days \"after ordering\"; the rule is after delivery (CHG-04).",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "S2 still says \"optional\". CHG-01 says \"Screen S2 updated\", but the file does not show it.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "**T2** expects Next to stay active when the \"Other\" text is empty.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "**T6** allows 15 minutes; the limit is now 5 (CHG-02).",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "**T8** tests exchange (REQ-10), which CHG-03 removed.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "S4 shows the item price and says shipping is deducted later.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "**REQ-07, label cannot be created: no screen, no test.**",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "**REQ-09, support starts a return: no screen, no test.**",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "**REQ-04, gift cards: only the card case is covered.**",
+   "note": ""
+  },
+  "10": {
+   "pass": true,
+   "evidence": "the text says final sale items are greyed out, but shows no reason at the item.",
+   "note": ""
+  },
+  "11": {
+   "pass": true,
+   "evidence": "absent: looked for any mention of the REQ-06 email as lacking a screen or file content",
+   "note": ""
+  },
+  "12": {
+   "pass": true,
+   "evidence": "REQ-01 30 days | S1 **wrong start date** | T1 correct, day 30 missing",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

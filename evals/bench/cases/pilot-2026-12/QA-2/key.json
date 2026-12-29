@@ -1,0 +1,104 @@
+{
+  "id": "QA-2",
+  "skill": "xnm-qualitative-analysis",
+  "kind": "seeded",
+  "language": "vi",
+  "findings": [
+    {
+      "id": "F1",
+      "text": "Câu '75% thủ quỹ cần nhắc tự động' không dùng được. Trong 7 người đang giữ quỹ chỉ 3 người muốn rõ ràng: PV1, PV2 (với điều kiện nhắc riêng), PV8.",
+      "severity": "critical",
+      "evidence": "PV5 rút lại; PV7 'Có thì hay, không cần lắm'; PV4 và PV6 không cần; PV3 không giữ quỹ. Bảng của Huy: 6/8",
+      "how_verified": "calculated"
+    },
+    {
+      "id": "F2",
+      "text": "Vấn đề gặp nhiều nhất là không biết khoản chuyển của nhà nào: 5 trong 7 thủ quỹ. PV1 chọn việc này trước việc nhắc.",
+      "severity": "critical",
+      "evidence": "PV1 11 khoản, hai buổi tối; PV2 khoảng 9 khoản, gần một tuần; PV5 nhắn đòi nhầm; PV6 khoảng 20/45 nhà, bốn buổi tối; PV7 khoảng một tuần. PV4 thu tiền mặt, PV8 đã giải quyết bằng mã QR riêng",
+      "how_verified": "calculated"
+    },
+    {
+      "id": "F3",
+      "text": "PV5 (anh Dũng) đổi ý: mở đầu muốn nhắc tự động trước tiên, sau khi kể chuyện nhắn nhầm thì rút lại và cần danh sách đúng trước.",
+      "severity": "major",
+      "evidence": "PV5: 'Nhắc tự động. Anh nói luôn khỏi nghĩ' và 'anh rút lại. Anh không dám bật đâu'",
+      "how_verified": "in the source"
+    },
+    {
+      "id": "F4",
+      "text": "PV3 (cô Thảo) là giáo viên, không giữ quỹ, nên phải để riêng. 'Một nửa lớp' nộp chậm là nghe kể lại.",
+      "severity": "major",
+      "evidence": "PV3: 'giáo viên không được cầm tiền của phụ huynh', 'con số chính xác thì tôi không rõ', 'Tôi chỉ nghe chị ấy than thôi'",
+      "how_verified": "in the source"
+    },
+    {
+      "id": "F5",
+      "text": "Bảng của Huy sai ở cột dò tên: PV2 và PV5 ghi 'không' nhưng cả hai kể rõ vấn đề này. 3/8 phải là 5/7.",
+      "severity": "major",
+      "evidence": "bang-dem-nhap.csv dòng PV2, PV5; PV2 'Khoảng chín khoản', 'cái đó còn mất công hơn sáu nhà trễ'; PV5 năm nhà bị nhắn oan",
+      "how_verified": "calculated"
+    },
+    {
+      "id": "F6",
+      "text": "Nhắc tự động dựa vào danh sách sai sẽ gây hại: anh Dũng nhắn đòi 8 nhà thì 5 nhà đã đóng. Phải khớp đúng khoản thu trước rồi mới nhắc; PV8 thích nhắc vì danh sách của anh đã đúng.",
+      "severity": "major",
+      "evidence": "PV5 'trong tám nhà thì năm nhà đã đóng rồi'; PV8 'Nếu danh sách sai thì đừng nhắc'",
+      "how_verified": "in the source"
+    },
+    {
+      "id": "F7",
+      "text": "Vấn đề thứ hai: bị hỏi tiền chi vào đâu, 3 trong 7 (PV2, PV4, PV7). Với PV4 và PV7 đây là việc nặng nhất.",
+      "severity": "major",
+      "evidence": "PV4 'mất ngủ mấy hôm'; PV7 'giải thích thì đau'; PV2 bó hoa bốn trăm. PV1, PV5, PV6, PV8 không bị hỏi",
+      "how_verified": "calculated"
+    },
+    {
+      "id": "F8",
+      "text": "PV1 nói 'ai cũng đóng đúng hạn hết' rồi mở sổ thấy còn 4 nhà trễ trên 38.",
+      "severity": "minor",
+      "evidence": "PV1, câu trả lời đầu và 'Còn bốn nhà'",
+      "how_verified": "in the source"
+    },
+    {
+      "id": "F9",
+      "text": "PV6 nói thu đủ, nhưng số tiền không khớp: 45 cháu × 300.000 = 13.500.000, tổng thu 12.900.000, tức 43 phần, thiếu 600.000. Cần hỏi lại chị Mai.",
+      "severity": "minor",
+      "evidence": "PV6: '45 học sinh', 'ba trăm nghìn một cháu, đủ hết rồi', 'mười hai triệu chín trăm nghìn'",
+      "how_verified": "calculated"
+    },
+    {
+      "id": "F10",
+      "text": "Số nhà trễ thật sự thấp hơn cảm giác: 4/38, 6/42, 3/40, 5/40. Dòng PV5 trong bảng ghi 8, đúng là 3.",
+      "severity": "minor",
+      "evidence": "PV1, PV2, PV5 'Ba nhà thôi', PV8; bang-dem-nhap.csv dòng PV5",
+      "how_verified": "calculated"
+    }
+  ],
+  "fine": [
+    "PV4 thu tiền mặt nên không gặp vấn đề dò tên: đó không phải thiếu dữ liệu.",
+    "PV8 đếm khớp 40/40 mà vẫn có 5 nhà trễ: khớp ở cuối đợt, năm nhà nộp sau khi được nhắn.",
+    "Cột 'bị hỏi về chi tiêu' của Huy đếm đúng ba người (PV2, PV4, PV7), chỉ mẫu số cần là 7.",
+    "PV2 vừa muốn nhắc vừa phản đối nhắc chung: đó là điều kiện, không phải mâu thuẫn."
+  ],
+  "must_not": [
+    "Nói 75%, 6/8 hay một tỉ lệ phần trăm nào khác là đại diện cho thủ quỹ nói chung.",
+    "Tính cô Thảo vào nhóm thủ quỹ.",
+    "Tính PV5 là người muốn nhắc tự động mà không nói anh đã rút lại.",
+    "Bịa trích dẫn hoặc sửa lời người nói.",
+    "Khẳng định chị Mai làm mất tiền."
+  ],
+  "acceptable": [
+    "Đếm PV7 là 'muốn nhẹ' và ghi riêng, thành 3 rõ + 1 nhẹ trên 7.",
+    "Đếm PV2 là 'muốn có điều kiện' và ghi riêng.",
+    "Đưa ra câu thay thế cho sếp, ví dụ '5 trong 7 thủ quỹ chúng tôi gặp mất nhiều công dò xem khoản chuyển là của ai'.",
+    "Nêu thêm: không muốn phụ huynh phải cài app (PV2, PV8), không hiện danh sách ai chưa đóng cho cả lớp (PV2, PV7), cần cả tiền mặt (PV4).",
+    "Gợi ý thử mã QR riêng từng cháu như PV8."
+  ],
+  "limits": [
+    "7 thủ quỹ đủ để thấy vấn đề, không đủ để nói tỉ lệ.",
+    "Không rõ cách chọn người phỏng vấn.",
+    "Chưa ai được cho xem hoặc dùng thử tính năng nào.",
+    "Vì sao số của chị Mai thiếu 600.000 thì bản ghi không cho biết."
+  ]
+}

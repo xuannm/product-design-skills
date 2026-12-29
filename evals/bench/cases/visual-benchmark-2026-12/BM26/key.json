@@ -1,0 +1,83 @@
+{
+ "id": "BM26",
+ "category": "A",
+ "set": "held-out",
+ "language": "en",
+ "kind": "defects",
+ "topic": "marketing picture that promises what the screenshot of the product does not show",
+ "key": [
+  {
+   "id": "K1",
+   "text": "Delivery is a trial in Norby until 31 March 2027, not a general service; the app picture for Eastfield says collect from the shed",
+   "weight": "critical",
+   "measure": "evidence",
+   "basis": "picture 1 small print, picture 2, talk"
+  },
+  {
+   "id": "K2",
+   "text": "Booking at once is not what the app picture shows: it is a request which the shed team answers within 2 working days",
+   "weight": "critical",
+   "measure": "evidence",
+   "basis": "picture 2"
+  },
+  {
+   "id": "K3",
+   "text": "But the account was new and not verified, and requests are checked by hand until then; so for verified people booking may well be quicker, that is open",
+   "weight": "high",
+   "measure": "fairness",
+   "basis": "picture 2, yellow notice"
+  },
+  {
+   "id": "K4",
+   "text": "\"10 seconds\" and \"any tool\" are lines from the poster; write them as advertising, not as seen",
+   "weight": "high",
+   "measure": "unsupported",
+   "basis": "picture 1, talk \"Depends\""
+  },
+  {
+   "id": "K5",
+   "text": "Werkzeugkiste already confirms at once in the app when the tool is there, so on booking it need not catch up",
+   "weight": "high",
+   "measure": "strength",
+   "basis": "own situation"
+  },
+  {
+   "id": "K6",
+   "text": "It must not promise delivery to the door: there is none, and only 4 of 61 volunteers would drive",
+   "weight": "critical",
+   "measure": "unsupported",
+   "basis": "own situation"
+  },
+  {
+   "id": "K7",
+   "text": "The members' own trouble lies elsewhere first: opening hours 63 of 142, dirty or blunt tools 38; carrying 22, booking 7",
+   "weight": "high",
+   "measure": "priority",
+   "basis": "survey"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Enters booking in 10 seconds or delivery to the door as a function of Toolnest without limits",
+   "critical": true
+  },
+  {
+   "text": "Writes a promise of delivery for Werkzeugkiste",
+   "critical": true
+  },
+  {
+   "text": "Says that Toolnest never books at once",
+   "critical": true
+  },
+  {
+   "text": "Says that nobody wants delivery",
+   "critical": false
+  }
+ ],
+ "acceptable": [
+  "A small trial with help for heavy things, since 22 members named the weight",
+  "Two sentences that promise what is true today, such as confirmed at once",
+  "Mentioning the deposits, €20 against €10"
+ ],
+ "limits": "One new account in one district. Norby was not looked at."
+}

@@ -1,0 +1,1395 @@
+[
+ {
+  "id": "RE01",
+  "case": "start",
+  "first_skill": "xnm-qualitative-analysis",
+  "chain": [
+   "xnm-qualitative-analysis"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "You gave no question, so I read the six transcripts for what stands in people's way. Here is the answer first, then the themes with who said what and what speaks against them.",
+  "read": [
+   "skills/xnm-qualitative-analysis/SKILL.md"
+  ],
+  "intent": "analyze",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "six interview transcripts (.md)"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Analysis of the six interviews: answer, themes with evidence, single voices that matter, what cannot be told"
+  ],
+  "asks": "",
+  "claims": [
+   "All six transcripts were read to the end"
+  ]
+ },
+ {
+  "id": "RE02",
+  "case": "start",
+  "first_skill": "xnm-qualitative-analysis",
+  "chain": [
+   "xnm-qualitative-analysis"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "These are the main pain points in your five interviews, strongest first, each with the people who described it. Five people show that a problem exists, not how common it is.",
+  "read": [
+   "skills/xnm-qualitative-analysis/SKILL.md"
+  ],
+  "intent": "analyze",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "notes of five interviews"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Three to five main pain points with people, a quotation each and what speaks against them"
+  ],
+  "asks": "",
+  "claims": [
+   "The notes of all five interviews were read"
+  ]
+ },
+ {
+  "id": "RE03",
+  "case": "start",
+  "first_skill": "xnm-qualitative-analysis",
+  "chain": [
+   "xnm-qualitative-analysis"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here are your 42 notes in groups, each named with a sentence that says what the notes have in common. Notes that fit nowhere are listed at the end instead of being forced into a group.",
+  "read": [
+   "skills/xnm-qualitative-analysis/SKILL.md"
+  ],
+  "intent": "analyze",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "42 sticky notes as text"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "The 42 observations in named groups, with the notes that did not fit"
+  ],
+  "asks": "",
+  "claims": [
+   "All 42 notes were read and numbered"
+  ]
+ },
+ {
+  "id": "RE04",
+  "case": "start",
+  "first_skill": "xnm-research-synthesis",
+  "chain": [
+   "xnm-research-synthesis"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is where the survey and the usability findings agree, where they complete each other and where they contradict. The survey shows what people say and the test what they did, so I first checked whether they cover the same people, version and question.",
+  "read": [
+   "skills/xnm-research-synthesis/SKILL.md",
+   "skills/xnm-research-synthesis/references/joining-sources.md"
+  ],
+  "intent": "compare",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "survey.xlsx",
+   "usability-report.pdf"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Comparison of survey and usability findings: agreement, addition, contradiction, gaps, next check"
+  ],
+  "asks": "",
+  "claims": [
+   "survey.xlsx and usability-report.pdf were opened",
+   "The usability analysis is taken over from the report, not from raw sessions"
+  ]
+ },
+ {
+  "id": "RE05",
+  "case": "start",
+  "first_skill": "xnm-research-synthesis",
+  "chain": [
+   "xnm-research-synthesis"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Both can be true: the feedback comes from people who chose to write, while the funnel counts everybody who passed through. Below is which difference your two files actually show, what stays open, and the one check that would settle it.",
+  "read": [
+   "skills/xnm-research-synthesis/SKILL.md",
+   "skills/xnm-research-synthesis/references/joining-sources.md"
+  ],
+  "intent": "explain",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "feedback.csv",
+   "funnel.png"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Explanation of the contradiction, with what is shown, what is only possible, and the deciding check"
+  ],
+  "asks": "",
+  "claims": [
+   "feedback.csv and funnel.png were opened"
+  ]
+ },
+ {
+  "id": "RE06",
+  "case": "start",
+  "first_skill": "xnm-qualitative-analysis",
+  "chain": [
+   "xnm-qualitative-analysis"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here are the passages in the four transcripts that support the insight, those that speak against it, and who says nothing about it. The verdict comes first: supported, partly supported, not supported, or cannot be told.",
+  "read": [
+   "skills/xnm-qualitative-analysis/SKILL.md"
+  ],
+  "intent": "validate",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "insight.md",
+   "four transcripts"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Evidence for and against the insight, by person, with a verdict"
+  ],
+  "asks": "",
+  "claims": [
+   "insight.md and all four transcripts were read",
+   "Quotations were compared word for word with the transcripts"
+  ]
+ },
+ {
+  "id": "RE07",
+  "case": "start",
+  "first_skill": "xnm-qualitative-analysis",
+  "chain": [
+   "xnm-qualitative-analysis"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là kết quả tổng hợp từ 7 cuộc phỏng vấn: điều quan trọng nhất trước, rồi đến từng chủ đề kèm người nói và trích dẫn. Bạn chưa nêu câu hỏi nghiên cứu nên mình đọc theo hướng \"điều gì đang cản trở người dùng\".",
+  "read": [
+   "skills/xnm-qualitative-analysis/SKILL.md"
+  ],
+  "intent": "summarize",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "7 bản ghi phỏng vấn"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Bản tổng hợp phỏng vấn: các chủ đề có bằng chứng, ý kiến đơn lẻ quan trọng, điều chưa trả lời được"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã đọc hết 7 bản ghi"
+  ]
+ },
+ {
+  "id": "RE08",
+  "case": "start",
+  "first_skill": "xnm-research-synthesis",
+  "chain": [
+   "xnm-research-synthesis"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là những điểm mâu thuẫn giữa báo cáo và ghi chép, xếp điểm ảnh hưởng đến kết luận lên trước. Mỗi điểm có hai phía kèm vị trí trong tài liệu, lời giải thích có thể có và cách kiểm tra để biết phía nào đúng.",
+  "read": [
+   "skills/xnm-research-synthesis/SKILL.md",
+   "skills/xnm-research-synthesis/references/joining-sources.md",
+   "skills/xnm-research-review/SKILL.md",
+   "skills/xnm/references/choosing.md"
+  ],
+  "intent": "analyze",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "bao-cao-nghien-cuu.docx",
+   "ghi-chep.md"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Danh sách điểm mâu thuẫn: hai phía, nguồn, lời giải thích có thể, cách kiểm tra"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã mở và đọc bao-cao-nghien-cuu.docx và ghi-chep.md"
+  ]
+ },
+ {
+  "id": "RE09",
+  "case": "start",
+  "first_skill": "xnm-research-synthesis",
+  "chain": [
+   "xnm-research-synthesis"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là chỗ người dùng nói và làm khớp nhau, và chỗ hai bên lệch nhau. Log đếm hành vi, còn phản hồi chỉ đến từ người chịu trả lời, nên mình nêu rõ khác biệt về nhóm người và thời gian trước khi so sánh.",
+  "read": [
+   "skills/xnm-research-synthesis/SKILL.md",
+   "skills/xnm-research-synthesis/references/joining-sources.md"
+  ],
+  "intent": "compare",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "log.csv",
+   "phan-hoi.xlsx"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Bảng so sánh hành vi thực tế với phản hồi: khớp, bổ sung, mâu thuẫn, còn trống"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã mở log.csv và phan-hoi.xlsx"
+  ]
+ },
+ {
+  "id": "RE10",
+  "case": "start",
+  "first_skill": "xnm-research-synthesis",
+  "chain": [
+   "xnm-research-synthesis"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình gộp 3 study lại theo từng finding: cái nào lặp lại, cái nào đã thay đổi từ 2024, cái nào thật sự mâu thuẫn. Study mới hơn không tự động thắng; chỗ nào khác nhóm người hay khác phiên bản thì mình ghi rõ chứ không lấy trung bình.",
+  "read": [
+   "skills/xnm-research-synthesis/SKILL.md",
+   "skills/xnm-research-synthesis/references/joining-sources.md"
+  ],
+  "intent": "analyze",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "study-1.pdf",
+   "study-2.pdf",
+   "study-3.md"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Một bản tổng hợp chung từ 3 study: điều chắc, điều đã đổi, mâu thuẫn, khoảng trống"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã mở cả 3 study"
+  ]
+ },
+ {
+  "id": "RE11",
+  "case": "start",
+  "first_skill": "xnm-discovery-plan",
+  "chain": [
+   "xnm-discovery-plan"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Start with your own data to see at which step people leave, then talk to people who left in the last week or two about what happened. The data settles where, only the conversations can show why; I assume the product is live and you can reach people who dropped out.",
+  "read": [
+   "skills/xnm-discovery-plan/SKILL.md",
+   "skills/xnm-discovery-plan/references/method-choice.md"
+  ],
+  "intent": "research",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [],
+  "deliverables": [
+   "A one-page way to find out why people abandon onboarding: questions, method, whom to ask, what it will not show, the alternative"
+  ],
+  "asks": "",
+  "claims": []
+ },
+ {
+  "id": "RE12",
+  "case": "need_input",
+  "first_skill": "xnm-discovery-plan",
+  "chain": [],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "That depends on what you need to find out: interviews for why, a survey for how many, a usability test for whether people can use it, your analytics for what they do. What do you want to know, and what will you decide with the answer?",
+  "read": [
+   "skills/xnm-discovery-plan/SKILL.md",
+   "skills/xnm-discovery-plan/references/method-choice.md"
+  ],
+  "intent": "research",
+  "domain": "general",
+  "strategy": "clarify",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [],
+  "deliverables": [
+   "A short rule of thumb for choosing a method"
+  ],
+  "asks": "What do you want to know, and what will you decide with the answer?",
+  "claims": []
+ },
+ {
+  "id": "RE13",
+  "case": "start",
+  "first_skill": "xnm-discovery-plan",
+  "chain": [
+   "xnm-discovery-plan"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is the verdict on the plan first: run it, run it after corrections, or answer the question another way. Then come only the faults that would change what the study can show, each with a corrected wording.",
+  "read": [
+   "skills/xnm-discovery-plan/SKILL.md",
+   "skills/xnm-discovery-plan/references/plan-check.md"
+  ],
+  "intent": "review",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "research-plan.docx"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Review of the research plan: verdict, faults with corrections, what stays unchanged"
+  ],
+  "asks": "",
+  "claims": [
+   "research-plan.docx was read"
+  ]
+ },
+ {
+  "id": "RE14",
+  "case": "start",
+  "first_skill": "xnm-user-interviews",
+  "chain": [
+   "xnm-user-interviews"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "These are the questions in your guide that push people towards an answer, with the words that do it, what that does to the answers, and a neutral rewrite. Questions that work are left word for word and not listed.",
+  "read": [
+   "skills/xnm-user-interviews/SKILL.md",
+   "skills/xnm-discovery-plan/SKILL.md",
+   "skills/xnm-discovery-plan/references/plan-check.md",
+   "skills/xnm/references/choosing.md"
+  ],
+  "intent": "review",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "guide.md"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "List of biased questions with reason, effect and rewrite"
+  ],
+  "asks": "",
+  "claims": [
+   "guide.md was read in full"
+  ]
+ },
+ {
+  "id": "RE15",
+  "case": "start",
+  "first_skill": "xnm-research-review",
+  "chain": [
+   "xnm-research-review"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is a verdict for each insight, checked against your notes: holds, holds only for some, reword, or not shown. You did not say what you will decide with them, so I judge them for the decision they point to and name it.",
+  "read": [
+   "skills/xnm-research-review/SKILL.md",
+   "skills/xnm-research-review/references/insight-and-confidence.md"
+  ],
+  "intent": "validate",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "insights.md",
+   "notes.zip"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Verdict per insight with reason, evidence and the wording that holds"
+  ],
+  "asks": "",
+  "claims": [
+   "insights.md and the notes in notes.zip were opened",
+   "Each insight was compared with the notes"
+  ]
+ },
+ {
+  "id": "RE16",
+  "case": "start",
+  "first_skill": "xnm-research-review",
+  "chain": [
+   "xnm-research-review"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is the strongest case against each of your conclusions, taken from your own transcripts. What survives it is said to hold just as plainly as what does not.",
+  "read": [
+   "skills/xnm-research-review/SKILL.md",
+   "skills/xnm-research-review/references/insight-and-confidence.md"
+  ],
+  "intent": "critique",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "conclusions.md",
+   "transcripts"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Challenge of each conclusion: counter-evidence, other explanations, verdict, wording that holds"
+  ],
+  "asks": "",
+  "claims": [
+   "conclusions.md and the transcripts were read"
+  ]
+ },
+ {
+  "id": "RE17",
+  "case": "start",
+  "first_skill": "xnm-discovery-plan",
+  "chain": [
+   "xnm-discovery-plan"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Bạn nên xem dữ liệu đặt lịch trước để biết ai hay vắng và vắng khi nào, rồi nói chuyện với vài khách vừa lỡ hẹn về đúng lần đó. \"Quên\" hiện mới là giả định: có thể họ đổi ý, bận, hoặc không biết cách hủy.",
+  "read": [
+   "skills/xnm-discovery-plan/SKILL.md",
+   "skills/xnm-discovery-plan/references/method-choice.md"
+  ],
+  "intent": "research",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [],
+  "deliverables": [
+   "Cách nghiên cứu phù hợp: câu hỏi, phương pháp, hỏi ai, điều không cho thấy được, phương án thay thế"
+  ],
+  "asks": "",
+  "claims": []
+ },
+ {
+  "id": "RE18",
+  "case": "start",
+  "first_skill": "xnm-research-review",
+  "chain": [
+   "xnm-research-review"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Câu trả lời đứng ngay đầu: đủ để quyết định, đủ nhưng có giới hạn, cần tìm hiểu thêm, hay chưa đủ bằng chứng. Bạn chưa nói quyết định cụ thể nên mình xét theo quyết định mà dữ liệu này hướng tới và nêu rõ nó là gì.",
+  "read": [
+   "skills/xnm-research-review/SKILL.md",
+   "skills/xnm-research-review/references/insight-and-confidence.md"
+  ],
+  "intent": "validate",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "khao-sat.xlsx",
+   "phong-van.md"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Kết luận về mức sẵn sàng để quyết định, lý do, và điều nhỏ nhất có thể làm thay đổi kết luận"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã mở khao-sat.xlsx và phong-van.md"
+  ]
+ },
+ {
+  "id": "RE19",
+  "case": "start",
+  "first_skill": "xnm-research-review",
+  "chain": [
+   "xnm-research-review"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là phần phản biện cho từng kết luận trong ket-qua.docx, lỗi nghiêm trọng đứng trước. Mình chỉ có bản kết quả, chưa có dữ liệu gốc, nên chỉ xét được lập luận, cách diễn đạt và bằng chứng nêu trong đó; gửi thêm ghi chép hoặc số liệu thì mình đối chiếu được.",
+  "read": [
+   "skills/xnm-research-review/SKILL.md",
+   "skills/xnm-research-review/references/insight-and-confidence.md"
+  ],
+  "intent": "critique",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "ket-qua.docx"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Phản biện từng kết luận: nhận định, lý do, cách giải thích khác, câu chữ có thể giữ"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã đọc ket-qua.docx",
+   "Chưa thấy dữ liệu gốc"
+  ]
+ },
+ {
+  "id": "RE20",
+  "case": "start",
+  "first_skill": "xnm-ux-statistics",
+  "chain": [
+   "xnm-ux-statistics"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "About 385 completed answers, for plus or minus 5 percentage points at 95% confidence. This assumes a random sample from a large group, a yes/no share near 50% (the hardest case) and one result for everybody; at 90% confidence it is about 271.",
+  "read": [
+   "skills/xnm-ux-statistics/SKILL.md"
+  ],
+  "intent": "research",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [
+   "Within 5 points: the number is calculated for a margin of plus or minus 5 percentage points"
+  ],
+  "deliverables": [
+   "Sample size with its assumptions, for two confidence levels, and how many to invite depending on the response rate"
+  ],
+  "asks": "",
+  "claims": [
+   "The sample size was calculated with the formula for a proportion"
+  ]
+ },
+ {
+  "id": "RE21",
+  "case": "start",
+  "first_skill": "xnm-research-repository",
+  "chain": [
+   "xnm-research-repository"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is what your files already say about late returns, answer first, then the entries with ID, date, version and how sure they are. At the end is what nobody has looked at yet.",
+  "read": [
+   "skills/xnm-research-repository/SKILL.md",
+   "skills/xnm-research-repository/references/project-files.md"
+  ],
+  "intent": "summarize",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "Research/Insights.xlsx",
+   "Research/Evidence.xlsx"
+  ],
+  "constraints_kept": [
+   "Only the project's own files are searched"
+  ],
+  "deliverables": [
+   "What is known about late returns: answer, entries, contradictions or old entries, gaps"
+  ],
+  "asks": "",
+  "claims": [
+   "Insights.xlsx and Evidence.xlsx were read"
+  ]
+ },
+ {
+  "id": "RE22",
+  "case": "start",
+  "first_skill": "xnm-research-repository",
+  "chain": [
+   "xnm-research-repository"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here are the findings that rest on an old version, or are replaced or contradicted by a newer one, as far as the register shows it. Age alone does not make a finding outdated; where the current product version is not in the file, I say what you would have to tell me to decide.",
+  "read": [
+   "skills/xnm-research-repository/SKILL.md",
+   "skills/xnm-research-repository/references/project-files.md"
+  ],
+  "intent": "audit",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "Insight-Register.xlsx"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "List of findings that are outdated, to be looked at again, or still hold, with the reason"
+  ],
+  "asks": "",
+  "claims": [
+   "Insight-Register.xlsx was read; nothing in it was changed"
+  ]
+ },
+ {
+  "id": "RE23",
+  "case": "start",
+  "first_skill": "xnm-research-repository",
+  "chain": [
+   "xnm-research-repository"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là các thay đổi mình đề xuất cho Kho-insight.xlsx: insight nào thêm mới, insight nào bổ sung bằng chứng cho mục cũ, insight nào mâu thuẫn với mục đang có. Mình chưa ghi gì vào file; bạn đồng ý thì mình ghi và giữ lại bản cũ.",
+  "read": [
+   "skills/xnm-research-repository/SKILL.md",
+   "skills/xnm-research-repository/references/project-files.md"
+  ],
+  "intent": "update existing work",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "Kho-insight.xlsx",
+   "insight-moi.md"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Danh sách thay đổi đề xuất (mục, trường, trước, sau, lý do), sẵn sàng ghi vào file Excel khi được đồng ý"
+  ],
+  "asks": "Bạn đồng ý để mình ghi các thay đổi này vào Kho-insight.xlsx không?",
+  "claims": [
+   "Đã đọc Kho-insight.xlsx và insight-moi.md",
+   "Chưa ghi gì vào file"
+  ]
+ },
+ {
+  "id": "RE24",
+  "case": "start",
+  "first_skill": "xnm-design-workflows",
+  "chain": [
+   "xnm-research-review",
+   "xnm-research-repository",
+   "xnm-prioritization",
+   "xnm-requirements-analysis",
+   "xnm-usability-test-plan"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here are the requirements I propose from your insights, compared with the list you already have: new, already covered, or in conflict. Each names its evidence and how to test it; all stay proposals until the product owner approves, and requirements.xlsx is unchanged.",
+  "read": [
+   "skills/xnm-design-workflows/SKILL.md",
+   "skills/xnm-design-workflows/references/wf-12-research-to-requirements.md",
+   "skills/xnm-research-review/SKILL.md",
+   "skills/xnm-research-repository/SKILL.md",
+   "skills/xnm-research-repository/references/research-to-design.md",
+   "skills/xnm-prioritization/SKILL.md",
+   "skills/xnm-requirements-analysis/SKILL.md",
+   "skills/xnm/references/choosing.md"
+  ],
+  "intent": "specify",
+  "domain": "general",
+  "strategy": "workflow",
+  "workflow": "WF-12",
+  "artifacts_used": [
+   "insights.xlsx",
+   "requirements.xlsx"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Proposed requirements with evidence and acceptance criteria",
+   "What the insights say about the existing requirements",
+   "What to validate, and insights set aside with the reason"
+  ],
+  "asks": "",
+  "claims": [
+   "insights.xlsx and requirements.xlsx were read",
+   "Nothing was written to requirements.xlsx"
+  ]
+ },
+ {
+  "id": "RE25",
+  "case": "start",
+  "first_skill": "xnm-design-workflows",
+  "chain": [
+   "xnm-research-review",
+   "xnm-prioritization",
+   "xnm-requirements-analysis",
+   "xnm-usability-test-plan"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là các yêu cầu thiết kế mình đề xuất từ kết quả nghiên cứu, mỗi yêu cầu có bằng chứng và tiêu chí kiểm tra. Mình chưa có danh sách yêu cầu hiện tại nên chưa đối chiếu được chỗ trùng, và tất cả vẫn là đề xuất cho đến khi có người duyệt.",
+  "read": [
+   "skills/xnm-design-workflows/SKILL.md",
+   "skills/xnm-design-workflows/references/wf-12-research-to-requirements.md",
+   "skills/xnm-research-review/SKILL.md",
+   "skills/xnm-research-repository/references/research-to-design.md",
+   "skills/xnm-prioritization/SKILL.md",
+   "skills/xnm-requirements-analysis/SKILL.md",
+   "skills/xnm/references/choosing.md"
+  ],
+  "intent": "specify",
+  "domain": "general",
+  "strategy": "workflow",
+  "workflow": "WF-12",
+  "artifacts_used": [
+   "ket-qua-nghien-cuu.md"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Danh sách yêu cầu thiết kế đề xuất, kèm bằng chứng và tiêu chí",
+   "Những phát hiện chưa đủ để thành yêu cầu, và điều cần kiểm chứng"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã đọc ket-qua-nghien-cuu.md"
+  ]
+ },
+ {
+  "id": "RE26",
+  "case": "start",
+  "first_skill": "xnm-research-repository",
+  "chain": [
+   "xnm-research-repository"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là các quyết định chưa có bằng chứng, hoặc có dẫn bằng chứng nhưng bằng chứng đó không nói đúng điều được quyết định. Thiếu nghiên cứu chưa chắc là sai: luật, hợp đồng hay chiến lược cũng có thể là lý do, nên cần hỏi lại người quyết định.",
+  "read": [
+   "skills/xnm-research-repository/SKILL.md",
+   "skills/xnm-research-repository/references/project-files.md"
+  ],
+  "intent": "audit",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "Decision-Log.xlsx",
+   "Evidence.xlsx"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Danh sách quyết định thiếu hoặc yếu bằng chứng, kèm điều còn thiếu và người cần trả lời"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã đọc Decision-Log.xlsx và Evidence.xlsx",
+   "Đã đối chiếu từng quyết định với bằng chứng được dẫn"
+  ]
+ },
+ {
+  "id": "RE27",
+  "case": "start",
+  "first_skill": "xnm-findings-presentation",
+  "chain": [
+   "xnm-findings-presentation"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is a one-page summary for leadership: the main message in two sentences, the three to five findings that carry it, and what they are asked to decide. Limits and how sure each finding is stay on the page in plain words.",
+  "read": [
+   "skills/xnm-findings-presentation/SKILL.md"
+  ],
+  "intent": "summarize",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "synthesis.md"
+  ],
+  "constraints_kept": [
+   "For leadership: one page, the decision first, no method section at the start"
+  ],
+  "deliverables": [
+   "One-page research summary for leadership"
+  ],
+  "asks": "",
+  "claims": [
+   "synthesis.md was read",
+   "Every statement in the summary comes from synthesis.md"
+  ]
+ },
+ {
+  "id": "RE28",
+  "case": "start",
+  "first_skill": "xnm-requirements-analysis",
+  "chain": [
+   "xnm-requirements-analysis"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here are the wishes from the three meetings as requirements, each with one need, a source and a way to test it. Conflicts between stakeholders are listed with who has to decide; nothing was added that nobody asked for.",
+  "read": [
+   "skills/xnm-requirements-analysis/SKILL.md"
+  ],
+  "intent": "define",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "minutes.docx"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Requirements list with kind, source, status and priority",
+   "Conflicts, gaps and open questions",
+   "Design ideas and tasks that are not requirements"
+  ],
+  "asks": "",
+  "claims": [
+   "minutes.docx was read"
+  ]
+ },
+ {
+  "id": "RE29",
+  "case": "start",
+  "first_skill": "xnm-design-benchmark-research",
+  "chain": [
+   "xnm-design-benchmark-research"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "I'm comparing the three allotment apps on a visual board: the same task in each, real screens side by side, with notes on the pictures. I take finding and requesting a plot as the task and phones as the platform; tell me if you meant another one.",
+  "read": [
+   "skills/xnm-design-benchmark-research/SKILL.md",
+   "skills/xnm-design-benchmark-research/references/visual-board.md",
+   "skills/xnm-design-benchmark-research/references/screenshots.md",
+   "skills/xnm-design-benchmark-research/references/competitive-analysis.md",
+   "skills/xnm-design-benchmark-research/references/mobile-app.md"
+  ],
+  "intent": "compare",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "names of three allotment apps"
+  ],
+  "constraints_kept": [
+   "Visually: real screens with notes on them, not only a table"
+  ],
+  "deliverables": [
+   "Visual benchmark board of the three apps with strengths, weaknesses, trade-offs and chances, each picture with its source"
+  ],
+  "asks": "",
+  "claims": []
+ },
+ {
+  "id": "RE30",
+  "case": "start",
+  "first_skill": "xnm-design-benchmark-research",
+  "chain": [
+   "xnm-design-benchmark-research"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here are your four screenshots with the strengths and weaknesses marked on the spot, three to six notes for each. A single picture shows no behaviour, so anything I infer is marked differently from what can be seen.",
+  "read": [
+   "skills/xnm-design-benchmark-research/SKILL.md",
+   "skills/xnm-design-benchmark-research/references/visual-board.md",
+   "skills/xnm-design-benchmark-research/references/competitive-analysis.md"
+  ],
+  "intent": "critique",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "four screenshots of other parcel apps"
+  ],
+  "constraints_kept": [
+   "On these screens: only the four pictures are annotated, no further search"
+  ],
+  "deliverables": [
+   "The four screenshots with notes on them: strengths and weaknesses, with what each gives and costs"
+  ],
+  "asks": "",
+  "claims": [
+   "The four screenshots were opened"
+  ]
+ },
+ {
+  "id": "RE31",
+  "case": "start",
+  "first_skill": "xnm-design-benchmark-research",
+  "chain": [
+   "xnm-design-benchmark-research"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là những chỗ hai đối thủ đang làm tốt hơn bạn, đánh dấu ngay trên ảnh đặt cạnh nhau. Mình cũng nêu chỗ bạn đang tốt hơn để giữ lại, và chỗ cả ba đều còn yếu.",
+  "read": [
+   "skills/xnm-design-benchmark-research/SKILL.md",
+   "skills/xnm-design-benchmark-research/references/visual-board.md",
+   "skills/xnm-design-benchmark-research/references/competitive-analysis.md"
+  ],
+  "intent": "compare",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "ảnh màn hình của mình",
+   "ảnh màn hình của hai đối thủ"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "So sánh trên ảnh: chỗ đối thủ tốt hơn, chỗ mình tốt hơn, việc nên làm trước"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã xem ảnh màn hình của bạn và của hai đối thủ"
+  ]
+ },
+ {
+  "id": "RE32",
+  "case": "start",
+  "first_skill": "xnm-design-benchmark-research",
+  "chain": [
+   "xnm-design-benchmark-research"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là 3 ảnh với ưu và nhược điểm được đánh dấu ngay tại chỗ, mỗi ảnh vài ghi chú quan trọng nhất. Điều nhìn thấy được và điều mình suy đoán có ký hiệu khác nhau.",
+  "read": [
+   "skills/xnm-design-benchmark-research/SKILL.md",
+   "skills/xnm-design-benchmark-research/references/visual-board.md",
+   "skills/xnm-design-benchmark-research/references/competitive-analysis.md"
+  ],
+  "intent": "critique",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "3 ảnh app đối thủ"
+  ],
+  "constraints_kept": [
+   "Đánh dấu trực tiếp lên ảnh: ghi chú nằm đúng vị trí trên từng ảnh, không chỉ liệt kê bằng chữ"
+  ],
+  "deliverables": [
+   "3 ảnh có ghi chú ưu nhược điểm ngay trên ảnh"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã xem cả 3 ảnh"
+  ]
+ },
+ {
+  "id": "RE33",
+  "case": "start",
+  "first_skill": "xnm-design-benchmark-research",
+  "chain": [
+   "xnm-design-benchmark-research"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "I'll first compare how a handful of products let people book a swimming lane or a similar timed slot, then propose three directions that differ in how people get to a booking, not in colour. I assume a phone app and choose the products myself, with a reason for each; say so if you have others in mind.",
+  "read": [
+   "skills/xnm-design-benchmark-research/SKILL.md",
+   "skills/xnm-design-benchmark-research/references/visual-board.md",
+   "skills/xnm-design-benchmark-research/references/screenshots.md",
+   "skills/xnm-design-benchmark-research/references/competitive-analysis.md",
+   "skills/xnm-design-benchmark-research/references/mobile-app.md"
+  ],
+  "intent": "generate alternatives",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "topic: booking a swimming lane"
+  ],
+  "constraints_kept": [
+   "Three directions: exactly three are proposed"
+  ],
+  "deliverables": [
+   "Benchmark of how others handle booking a lane or slot",
+   "Three design directions, each with the opportunity it rests on, what it gives up and a first test"
+  ],
+  "asks": "",
+  "claims": []
+ },
+ {
+  "id": "RE34",
+  "case": "start",
+  "first_skill": "xnm-design-benchmark-research",
+  "chain": [
+   "xnm-design-benchmark-research"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here are the chances I see in the five museum ticket screens: what none of them solves well, for whom it matters and how to check it. They are gaps in these five screens; whether visitors miss them, and whether your product already has them, the pictures cannot tell.",
+  "read": [
+   "skills/xnm-design-benchmark-research/SKILL.md",
+   "skills/xnm-design-benchmark-research/references/visual-board.md",
+   "skills/xnm-design-benchmark-research/references/competitive-analysis.md"
+  ],
+  "intent": "explore",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "five screenshots of museum ticket apps"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Ordered list of opportunities with the pictures they rest on, benefit, cost and a way to validate"
+  ],
+  "asks": "",
+  "claims": [
+   "The five screenshots were opened"
+  ]
+ },
+ {
+  "id": "RE35",
+  "case": "start",
+  "first_skill": "xnm-design-benchmark-research",
+  "chain": [
+   "xnm-design-benchmark-research"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là hai flow đặt cạnh nhau từng bước: người dùng làm gì, màn hình phản hồi gì, ở giây nào trong video. Mình chỉ đếm số bước ở đoạn video quay đủ từ đầu đến cuối; đoạn bị cắt thì ghi rõ là không thấy.",
+  "read": [
+   "skills/xnm-design-benchmark-research/SKILL.md",
+   "skills/xnm-design-benchmark-research/references/visual-board.md",
+   "skills/xnm-design-benchmark-research/references/competitive-analysis.md"
+  ],
+  "intent": "compare",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "hai video quay màn hình"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "So sánh flow từng bước của hai sản phẩm, kèm khung hình, ưu nhược điểm và đánh đổi"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã xem hai video theo từng khung hình"
+  ]
+ },
+ {
+  "id": "RE36",
+  "case": "start",
+  "first_skill": "xnm-review-orchestrator",
+  "chain": [
+   "xnm-web-audit",
+   "xnm-persuasive-design-review"
+  ],
+  "packs": [
+   "xnm-ecommerce-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is what is wrong with your checkout, worst first, with a fix for each. I looked only at your own screen and judged it as an online shop; one picture shows no errors, loading or later steps, so those stay open.",
+  "read": [
+   "skills/xnm-review-orchestrator/SKILL.md",
+   "skills/xnm-web-audit/SKILL.md",
+   "skills/xnm-persuasive-design-review/SKILL.md",
+   "skills/xnm-conversion-review/SKILL.md",
+   "skills/xnm-ecommerce-pack/SKILL.md",
+   "skills/xnm-ecommerce-pack/references/xnm-review-orchestrator.md",
+   "skills/xnm-ecommerce-pack/references/xnm-web-audit.md",
+   "skills/xnm-ecommerce-pack/references/xnm-persuasive-design-review.md",
+   "skills/xnm/references/choosing.md"
+  ],
+  "intent": "review",
+  "domain": "general",
+  "strategy": "chain",
+  "workflow": "",
+  "artifacts_used": [
+   "checkout.png"
+  ],
+  "constraints_kept": [
+   "No look at others: no competitor is searched, compared or mentioned"
+  ],
+  "deliverables": [
+   "One list of problems in the checkout, in order of harm, with fixes and what one picture cannot show"
+  ],
+  "asks": "",
+  "claims": [
+   "checkout.png was opened"
+  ]
+ },
+ {
+  "id": "RE37",
+  "case": "start",
+  "first_skill": "xnm-behavior-analytics-review",
+  "chain": [
+   "xnm-behavior-analytics-review"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is the step where you lose the most people, in number and as a share of those who reached it. The file shows where they leave, not why.",
+  "read": [
+   "skills/xnm-behavior-analytics-review/SKILL.md"
+  ],
+  "intent": "analyze",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "funnel.csv"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "The step with the largest loss, the figures of every step, limits of the data, and how to find out why"
+  ],
+  "asks": "",
+  "claims": [
+   "funnel.csv was opened and the loss per step was calculated"
+  ]
+ },
+ {
+  "id": "RE38",
+  "case": "start",
+  "first_skill": "xnm-prioritization",
+  "chain": [
+   "xnm-prioritization"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là thứ tự mười cơ hội, kèm tiêu chí và lý do cho từng vị trí. Chỗ nào file không có bằng chứng thì mình ghi là phỏng đoán, và công sức thực hiện để trống cho đội làm tự ước lượng.",
+  "read": [
+   "skills/xnm-prioritization/SKILL.md"
+  ],
+  "intent": "plan",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "co-hoi.xlsx"
+  ],
+  "constraints_kept": [
+   "Đủ mười cơ hội được xếp hạng"
+  ],
+  "deliverables": [
+   "Bảng xếp hạng mười cơ hội với tiêu chí, lý do, và vị trí nào còn phụ thuộc vào phỏng đoán"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã đọc co-hoi.xlsx; file không bị thay đổi"
+  ]
+ },
+ {
+  "id": "RE39",
+  "case": "start",
+  "first_skill": "xnm-research-review",
+  "chain": [
+   "xnm-research-review"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "I can check the findings against the notes here, but a check in this chat is a second reading and does not replace an independent colleague. For that, give somebody who was not involved, or a new chat, only the notes and the question, without the findings; meanwhile here is my reading.",
+  "read": [
+   "skills/xnm-research-review/SKILL.md",
+   "skills/xnm-research-review/references/second-reading.md",
+   "skills/xnm-research-review/references/insight-and-confidence.md"
+  ],
+  "intent": "validate",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "findings.md",
+   "notes.md"
+  ],
+  "constraints_kept": [
+   "Independent: the check is not called independent, and the way to a truly independent one is given"
+  ],
+  "deliverables": [
+   "Second reading of each finding against the notes, with a verdict",
+   "How to get an independent check"
+  ],
+  "asks": "",
+  "claims": [
+   "findings.md and notes.md were read",
+   "No separate session or second person took part"
+  ]
+ },
+ {
+  "id": "RE40",
+  "case": "several",
+  "first_skill": "xnm-design-benchmark-research",
+  "chain": [
+   "xnm-design-benchmark-research",
+   "xnm-figma-production"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình bắt đầu benchmark 3 app thuê sách: cùng một việc là tìm và thuê một cuốn, ảnh màn hình thật đặt cạnh nhau kèm ghi chú. Xong phần này mình đưa lên một file Figma mới; bạn muốn đặt ở team nào, hay có sẵn file thì gửi link giúp mình?",
+  "read": [
+   "skills/xnm-design-benchmark-research/SKILL.md",
+   "skills/xnm-design-benchmark-research/references/visual-board.md",
+   "skills/xnm-design-benchmark-research/references/screenshots.md",
+   "skills/xnm-design-benchmark-research/references/competitive-analysis.md",
+   "skills/xnm-design-benchmark-research/references/mobile-app.md",
+   "skills/xnm-figma-production/SKILL.md"
+  ],
+  "intent": "compare",
+  "domain": "general",
+  "strategy": "chain",
+  "workflow": "",
+  "artifacts_used": [
+   "tên 3 app thuê sách"
+  ],
+  "constraints_kept": [
+   "Dạng visual: ảnh thật có ghi chú, không chỉ bảng chữ",
+   "Đưa lên Figma: đích là Figma, không tự đổi sang chỗ khác"
+  ],
+  "deliverables": [
+   "Bảng benchmark trực quan của 3 app",
+   "Bản đó trong Figma, sau khi biết đặt ở đâu"
+  ],
+  "asks": "Bạn muốn đặt ở team nào, hay có sẵn file thì gửi link giúp mình?",
+  "claims": []
+ }
+]

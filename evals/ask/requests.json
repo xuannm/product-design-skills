@@ -1,0 +1,134 @@
+{
+ "about": "Everyday requests for the command xnm-ask, with the skill that should be chosen. Rules: README.md",
+ "requests": [
+  {
+   "id": "G01",
+   "language": "en",
+   "case": "start",
+   "expect": "xnm-qualitative-analysis",
+   "also": [],
+   "pack": null,
+   "request": "Here are notes from five calls with customers about our food delivery app. What are they telling us?\n\nCall 1: \"I never know if the driver is really on the way. I refresh all the time.\" Orders weekly.\nCall 2: \"The food was cold twice. I did not complain, it takes too long.\" Orders monthly.\nCall 3: \"I love that I can reorder with one tap.\" Orders weekly.\nCall 4: \"It said 20 minutes for 20 minutes.\" Orders twice a week.\nCall 5: \"I wanted to change the address after ordering and could not, so I cancelled.\" Orders monthly."
+  },
+  {
+   "id": "G02",
+   "language": "vi",
+   "case": "start",
+   "expect": "xnm-review-orchestrator",
+   "also": [],
+   "pack": "xnm-fintech-pack",
+   "request": "Xem giúp mình màn hình đăng ký của app ngân hàng này, cần sửa gì trước?\n\nMàn hình từ trên xuống: chữ \"Đăng ký\" cỡ 16. Ô \"Số điện thoại\", ô \"Mật khẩu\", ô \"Số CCCD\", ô \"Thu nhập hằng tháng\" (bắt buộc, không giải thích). Một ô đánh dấu sẵn: \"Tôi đồng ý điều khoản, nhận quảng cáo và chia sẻ dữ liệu cho đối tác\". Hai nút màu xanh giống nhau nằm cạnh nhau: \"Hủy\" và \"Tiếp tục\". Khi nhập sai, viền ô chuyển đỏ, không có chữ."
+  },
+  {
+   "id": "G03",
+   "language": "en",
+   "case": "start",
+   "expect": "xnm-ux-writing",
+   "also": [],
+   "pack": null,
+   "request": "We need the text for a screen people see when their card payment did not go through. The order is kept for 30 minutes and they can try again or use another card. There is no text yet."
+  },
+  {
+   "id": "G04",
+   "language": "vi",
+   "case": "start",
+   "expect": "xnm-design-benchmark-research",
+   "also": [],
+   "pack": null,
+   "request": "Các app khác làm tính năng chia tiền nhóm như thế nào? Lập giúp mình bảng so sánh 4 app."
+  },
+  {
+   "id": "G05",
+   "language": "en",
+   "case": "start",
+   "expect": "xnm-prioritization",
+   "also": [],
+   "pack": null,
+   "request": "We have eight ideas and time for three. Which ones first?\n\n1. Dark mode (asked for by 40 people, 3 weeks)\n2. Fix the search that finds nothing for plural words (1 week, 12 % of searches)\n3. Loyalty points (10 weeks, the sales team wants it)\n4. Remember the last delivery address (3 days, 300 people wrote about it)\n5. New icons (2 weeks)\n6. Guest checkout (4 weeks, 22 % leave at the account step)\n7. Chat with support (8 weeks)\n8. Larger text on the receipt (1 day)"
+  },
+  {
+   "id": "G06",
+   "language": "vi",
+   "case": "start",
+   "expect": "xnm-usability-test-plan",
+   "also": [],
+   "pack": "xnm-health-pack",
+   "request": "Tuần sau mình cho 6 người dùng thử bản mẫu đặt lịch khám bệnh trên điện thoại. Mình cần chuẩn bị những gì và hỏi họ làm việc gì?"
+  },
+  {
+   "id": "G07",
+   "language": "en",
+   "case": "start",
+   "expect": "xnm-accessibility-review",
+   "also": [],
+   "pack": null,
+   "request": "Can people who do not see well or who use only a keyboard use this form?\n\nLabels are grey #9A9A9A on white, 13 px. Required fields have a red label and nothing else. The date field opens a calendar that works by mouse only. The help text appears when the mouse is over a \"?\" icon. The button \"Send\" is a coloured box, 20 x 20 px, with an arrow and no text. The focus outline is switched off."
+  },
+  {
+   "id": "G08",
+   "language": "vi",
+   "case": "start",
+   "expect": "xnm-translation-qa",
+   "also": [],
+   "pack": null,
+   "request": "Kiểm tra giúp mình bản dịch này có đúng nghĩa không:\n\n1. Turn off notifications → Tắt thông báo\n2. Payment pending → Đã thanh toán\n3. Delete account? This cannot be undone. → Xóa tài khoản? Bạn có thể hoàn tác.\n4. Up to 5 devices → 5 thiết bị\n5. Sign in with email → Đăng nhập bằng email"
+  },
+  {
+   "id": "G09",
+   "language": "en",
+   "case": "start",
+   "expect": "xnm-states-and-feedback-design",
+   "also": [],
+   "pack": null,
+   "request": "What should our list of orders show when there are no orders yet, while it is loading, and when something breaks? The list has order number, date, status and price, on a phone."
+  },
+  {
+   "id": "G10",
+   "language": "vi",
+   "case": "start",
+   "expect": "xnm-conversion-review",
+   "also": [],
+   "pack": "xnm-saas-pack",
+   "request": "Nhiều người vào trang giá phần mềm quản lý kho của bên mình nhưng ít người đăng ký dùng thử. Vì sao và nên sửa gì?\n\nTrang có: 5 gói đặt cạnh nhau, 32 dòng tính năng, giá chỉ hiện sau khi bấm \"Liên hệ\", nút \"Dùng thử\" màu xám nằm cuối trang và hỏi số thẻ. Không nói dùng thử bao nhiêu ngày. Số liệu tháng 11: 9.400 lượt xem, 610 bấm \"Dùng thử\", 71 đăng ký xong."
+  },
+  {
+   "id": "G11",
+   "language": "en",
+   "case": "plan",
+   "expect": "xnm-discovery-plan",
+   "also": [
+    "xnm-requirements-analysis",
+    "xnm-design-thinking-plan"
+   ],
+   "pack": null,
+   "request": "We want people to be able to share a shopping list with their family in our app. Nothing is decided yet. Take us from here to something the developers can build."
+  },
+  {
+   "id": "G12",
+   "language": "en",
+   "case": "ask",
+   "expect": null,
+   "also": [],
+   "pack": null,
+   "request": "Can you make our app better?"
+  },
+  {
+   "id": "G13",
+   "language": "vi",
+   "case": "ask",
+   "expect": null,
+   "also": [],
+   "pack": null,
+   "request": "Xem giúp mình phần tìm kiếm của bên mình với."
+  },
+  {
+   "id": "G14",
+   "language": "vi",
+   "case": "ask",
+   "expect": null,
+   "also": [],
+   "pack": null,
+   "request": "Mình cần làm cái này cho sếp trước thứ Sáu, giúp mình với."
+  }
+ ]
+}

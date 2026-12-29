@@ -1,0 +1,106 @@
+---
+name: xnm-typography-system
+description: "Define a product's type system: typeface choice, type scale, line height, weights, roles and tokens, and rules for long text, numbers and other scripts. Use when starting a UI or when text sizes have multiplied. Not for judging an existing screen (use xnm-visual-design-review) or for wording (use xnm-ux-writing)."
+---
+
+# Typography System
+
+Use when text needs a system. Most of an interface is text; a type system is a few named styles, each with a job, that keep every screen readable and in one voice.
+
+## Industry
+This skill carries no industry knowledge. Read the industry or topic from the request (`--fintech`, `--privacy`, `Industry: health`, or the product described; several may be named). For each, find the pack skill `xnm-<industry>-pack`, or a pack file the user attached, and read its `references/xnm-typography-system.md`; if the pack has no such file, read its `references/domain-brief.md`. Apply the pack on top of this skill: the stricter rule wins and each problem is reported once. Name the packs applied in the report. With no pack, run as written, say so, and list what a specialist should still check. Ask once if the industry is unclear and would change the result.
+
+## The answer
+- The reader wants the result, not the method. Start with the result and what to do first, in the user's language and in the form they asked for: a list, a message, a slide, a file.
+- The template of this skill is for a full report. Use it as it is when a report is asked for or several people will work from it. Otherwise give its content and leave out parts that are empty, repeat the request or only show the work done.
+- When nothing is wrong, say so plainly. A check that would be good to have is optional and does not hold up a yes.
+- Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not be judged.
+
+## Inputs
+- Platforms, and whether platform default typefaces are acceptable.
+- Brand typefaces and their licences, weights and language coverage.
+- Languages and scripts to support now and later.
+- Kinds of content: short labels, long reading, dense tables, large numbers, code.
+- Text styles currently in use.
+
+## Process
+Text set by its job, contrast between roles, other scripts; how to choose letters, set large text, numbers and Vietnamese, and what to do when text does not fit: `references/type-in-use.md`. The voice comes from an agreed art direction where there is one.
+
+1. **Audit** the sizes, weights and line heights in use; note which roles they play. Most products need 8 to 12 styles.
+2. **Choose typefaces.** One family is enough for most interfaces; a second only for a clear role (display or code). Check: legibility at 12 to 14 px, distinct letterforms (I, l, 1; O, 0), tabular figures, the weights needed, coverage of every target script, licence for every platform, file size and loading. Platform system fonts are a sound default.
+3. **Build the scale** from the jobs the text has on the real screens. Start with a body size and a ratio, then round to whole pixels on a 4 px line grid:
+   | Role | Size / line height (px) | Weight | Use |
+   |---|---|---|---|
+   | Display | 32 / 40 | 600 | One per page at most |
+   | Heading 1 | 24 / 32 | 600 | Page title |
+   | Heading 2 | 20 / 28 | 600 | Section |
+   | Heading 3 | 16 / 24 | 600 | Group |
+   | Body | 16 / 24 | 400 | Reading text |
+   | Body small | 14 / 20 | 400 | Dense interfaces, secondary text |
+   | Label | 14 / 20 | 500 | Buttons, fields, tabs |
+   | Caption | 12 / 16 | 400 | Help, metadata |
+   Adjust the numbers to the product; adjacent sizes should differ by at least 2 px, or by weight.
+4. **Set line height and length.** Body text 1.4 to 1.6; headings 1.1 to 1.3; single-line labels fixed to the component height. Lines of 45 to 75 characters.
+5. **Limit weights** to two or three (regular, medium or semibold, bold). Emphasis by weight, not by size and colour together.
+6. **Set the detailed rules:** sentence case for headings and buttons; no all-capitals for more than a short label, and with added letter spacing when used; left-aligned text in left-to-right languages; no justified text; underline reserved for links; numbers in tables tabular and right-aligned; minimum size 12 px, and 16 px for input text on mobile browsers that zoom below it.
+7. **Plan for other scripts and for scaling.** Line height with room for accents and tall scripts; fallbacks per script; no fixed heights around text; text scales to 200 % with the user's setting without loss; translated text may be 30 to 40 % longer.
+8. **Name the tokens by role,** not by size (`text-body`, not `text-16`), each bundling family, size, line height, weight and letter spacing.
+9. **Show each style in use** with real content, including the longest realistic string.
+
+## Rules
+| Code | Rule |
+|---|---|
+| TYPO-01 | Every text style has a named role; no style exists without one |
+| TYPO-02 | The scale has no two styles that differ by less than 2 px in size without a difference in weight |
+| TYPO-03 | Body text is at least 16 px on mobile and 14 px in dense desktop tools; nothing is below 12 px |
+| TYPO-04 | Body line height is 1.4 to 1.6; lines run 45 to 75 characters |
+| TYPO-05 | At most three weights are used |
+| TYPO-06 | Text contrast is at least 4.5:1, or 3:1 for large text (24 px, or 18.7 px bold) |
+| TYPO-07 | Text enlarges to 200 % with the user's setting without clipping or overlap |
+| TYPO-08 | The chosen fonts cover every target script, or a fallback is named per script |
+| TYPO-09 | Numbers that are compared use tabular figures and align on the decimal |
+| TYPO-11 | No size without a job: a display size appears only where one text has to lead |
+| TYPO-12 | Vietnamese and other marked letters are looked at in the largest and the tightest style |
+| TYPO-10 | Tokens are named by role and bundle all properties of the style |
+
+## Where the numbers come from
+Every number in this skill carries one of the four labels of `docs/conventions.md` of the library: **Standard** (a standard or law, with its clause), **Research** (a study, with author, year and link), **Platform** (a platform's guideline, with link), **Judgement** (design experience, said plainly). A Judgement value is a starting point to adjust; a Standard value is not.
+
+| Number | Label | Source |
+|---|---|---|
+| Text contrast 4.5:1, or 3:1 for large text (24 px, or 18.7 px bold) | Standard | WCAG 2.2, 1.4.3 Contrast (Minimum), level AA, https://www.w3.org/TR/WCAG22/ |
+| Text enlarges to 200 % without loss | Standard | WCAG 2.2, 1.4.4 Resize Text, level AA |
+| Nothing is lost at line height 1.5, paragraph spacing 2, letter spacing 0.12 and word spacing 0.16 times the font size | Standard | WCAG 2.2, 1.4.12 Text Spacing, level AA |
+| Body line height 1.4 to 1.6 | Judgement | Typographic convention; WCAG 2.2, 1.4.8 Visual Presentation (level AAA) asks for at least 1.5 within paragraphs |
+| Lines of 45 to 75 characters | Judgement | Typographic convention (Bringhurst, The Elements of Typographic Style); WCAG 2.2, 1.4.8 (level AAA) sets an upper limit of 80 characters |
+| Body at least 16 px on mobile, 14 px in dense desktop tools; nothing below 12 px | Judgement | Design experience; platform defaults are close (Apple Human Interface Guidelines, https://developer.apple.com/design/human-interface-guidelines (not re-read for this table; confirm the current value); Material Design 3, https://m3.material.io (not re-read for this table; confirm the current value)) |
+| Input text of 16 px on mobile browsers that zoom below it | Platform | Behaviour of Safari on iOS; confirm on the target devices |
+| The example scale (12, 14, 16, 20, 24, 32) and at most three weights | Judgement | Design experience; adjust to the product |
+| Translated text may be 30 to 40 % longer | Judgement | Rule of thumb in localisation; measure with the real strings (`xnm-translation-check`, where `xnm-globalization` is installed) |
+
+## Weak and strong
+| | Weak | Strong |
+|---|---|---|
+| Scale | 13, 14, 15, 16, 17, 18 px all in use | 12, 14, 16, 20, 24, 32 with named roles |
+| Naming | `Text/16/Semibold/Gray` | `label`, `body`, `heading-2` |
+| Emphasis | Bigger, bolder, coloured and underlined at once | One step in weight |
+| Capitals | A paragraph in capitals | Sentence case; capitals only for a two-word overline with spacing |
+| Numbers | Proportional figures jumping in a live counter | Tabular figures, right-aligned |
+| Scripts | Latin-only brand font; other scripts fall back at random | A named fallback per script, with line height that fits |
+| Scaling | Fixed 40 px rows that clip enlarged text | Rows grow with the text |
+
+## Output
+```
+# Type system – <product> – <date>
+## Audit: styles found and the roles they play
+## Typefaces: choice, reason, weights, scripts covered, licence, fallbacks
+## Scale: role · token · size / line height · weight · letter spacing · use
+## Rules: case, alignment, emphasis, links, numbers, minimums
+## Other scripts and text scaling
+## Each style shown with real and longest content
+## Migration: old style → new token
+```
+
+---
+
+© 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

@@ -1,0 +1,105 @@
+{
+ "title": "Parcel locker pick-up",
+ "initial": "ready",
+ "events": [
+  "power lost"
+ ],
+ "require_feedback": true,
+ "states": [
+  {
+   "id": "ready",
+   "name": "Ready",
+   "ignores": [
+    "power lost"
+   ]
+  },
+  {
+   "id": "code_entry",
+   "name": "Code entry",
+   "waits": true
+  },
+  {
+   "id": "door_open",
+   "name": "Door open",
+   "waits": true
+  },
+  {
+   "id": "out_of_service",
+   "name": "Out of service",
+   "ignores": [
+    "power lost"
+   ]
+  },
+  {
+   "id": "collected",
+   "name": "Parcel collected",
+   "final": true,
+   "kind": "final"
+  }
+ ],
+ "transitions": [
+  {
+   "from": "ready",
+   "to": "code_entry",
+   "label": "screen touched",
+   "feedback": "keypad appears"
+  },
+  {
+   "from": "code_entry",
+   "to": "code_entry",
+   "label": "wrong code typed",
+   "feedback": "field shakes, message under it"
+  },
+  {
+   "from": "code_entry",
+   "to": "door_open",
+   "label": "correct code typed",
+   "feedback": "door clicks open, light in the box"
+  },
+  {
+   "from": "code_entry",
+   "to": "ready",
+   "label": "no code typed for 60 s",
+   "timeout": true,
+   "feedback": "start screen returns"
+  },
+  {
+   "from": "code_entry",
+   "to": "out_of_service",
+   "label": "power lost",
+   "feedback": "red lamp"
+  },
+  {
+   "from": "door_open",
+   "to": "collected",
+   "label": "door closed and box empty",
+   "feedback": "thank-you screen"
+  },
+  {
+   "from": "door_open",
+   "to": "out_of_service",
+   "label": "power lost",
+   "feedback": "red lamp"
+  },
+  {
+   "from": "out_of_service",
+   "to": "ready",
+   "label": "power restored",
+   "feedback": "green lamp"
+  },
+  {
+   "from": "door_open",
+   "to": "door_open",
+   "label": "door still open after 45 s",
+   "timeout": true,
+   "feedback": "reminder beep"
+  },
+  {
+   "from": "door_open",
+   "to": "out_of_service",
+   "label": "reminder beeped three times without anyone closing the door",
+   "timeout": true,
+   "feedback": "red lamp, operator called"
+  }
+ ]
+}

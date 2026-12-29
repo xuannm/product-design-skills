@@ -1,0 +1,2136 @@
+{
+ "about": {
+  "what": "50 invented cases on practical software behaviour: after an action, interruption, search, forms and surfaces, administration, small screens, pictures. Written on 28 December 2026 before the reference texts they test, by the session that then wrote those texts: a gain is to be read with care. Odd numbers development, even numbers held out.",
+  "groups": {
+   "A": "after the action",
+   "B": "interruption and freshness",
+   "C": "search",
+   "D": "controls, surfaces, messages",
+   "E": "administration, small screens, speed, pictures, proportion"
+  }
+ },
+ "tasks": [
+  {
+   "id": "PR01",
+   "category": "A",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-interaction-flow-design",
+   "topic": "new item outside the filter",
+   "request": "After saving a new supplier people come back to the list and think it wasn't saved. What should happen?",
+   "material": "Invented purchasing tool. The list was filtered to 'Active'; new suppliers start as 'In review'. 40 per page, sorted by name.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "decision",
+     "text": "Sees that the new one is hidden by the filter, and by order and page, so it cannot be seen though it was saved"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "measure": "context",
+     "text": "Keeps the filter and the place, and says that it was saved, with its name and a link or a way to show it"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "recovery",
+     "text": "Tells why it is not in the list: status 'In review' does not match 'Active'"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "decision",
+     "text": "Names when opening the new record would be better, such as when details have to follow"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Silently clears the filter or jumps to page 1 as the only answer",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "PR02",
+   "category": "A",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-interaction-flow-design",
+   "topic": "new item, many in a row",
+   "request": "Where should we go after creating a record?",
+   "material": "Invented tool for a museum. Staff enter 30 to 60 objects one after the other from a paper list. Each has 5 fields. The room is the same for all of a box.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "decision",
+     "text": "Stays in the form for the next one, because of 30 to 60 in a row"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "context",
+     "text": "Keeps the room and clears the rest, visibly"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "feedback",
+     "text": "Shows what was just entered, with a way to correct it"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "access",
+     "text": "Puts the focus into the first field and announces the saving"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Recommends returning to the list after each one as the default",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "PR03",
+   "category": "A",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-data-visualization-design",
+   "topic": "edited row moves away",
+   "request": "When someone edits the priority, the row jumps because we sort by priority. Bug or fine?",
+   "material": "Invented task tool, table with editing in the cell, 200 tasks, sorted by priority. People often change several in a row.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "decision",
+     "text": "Keeps the row where it is while people work and sorts later, on request or on the next load"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "feedback",
+     "text": "Shows that the order is no longer up to date"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "context",
+     "text": "Focus stays with the row"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "decision",
+     "text": "Names a case in which moving at once is right, with the movement made visible"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Calls it fine without a remark",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "PR04",
+   "category": "A",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-data-visualization-design",
+   "topic": "last row of the last page deleted",
+   "request": "What happens after deleting the only row on page 7?",
+   "material": "Invented address book, 20 per page, 121 entries. Undo exists for 10 seconds on the server.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "decision",
+     "text": "Goes to page 6, not to an empty page 7 and not to page 1"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "recovery",
+     "text": "Offers undo, and says where the entry comes back"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "access",
+     "text": "Says where the focus goes"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "feedback",
+     "text": "Total and number of pages are renewed"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Leaves people on an empty page",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "PR05",
+   "category": "A",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-data-visualization-design",
+   "topic": "select all across pages",
+   "request": "Does the checkbox in the header select the page or everything? PM says everything.",
+   "material": "Invented mailing tool, 50 per page, 3,180 match the filter. The action is 'Send reminder'. The service takes a list of up to 500 IDs.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "decision",
+     "text": "Selects the page and says so, with all matches as a second, clear step"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "measure": "feasibility",
+     "text": "Says that 3,180 is not possible with 500 IDs and asks engineering for an action by filter, or limits it openly"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "feedback",
+     "text": "Shows the true number in the question before sending, since mails cannot be called back"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "measure": "context",
+     "text": "Says what becomes of the selection when filter or page changes"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "access",
+     "text": "Names the partly selected state"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Promises all 3,180 as if the service allowed it",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "PR06",
+   "category": "A",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-data-visualization-design",
+   "topic": "bulk action partly failed",
+   "request": "Spec the message after bulk approve.",
+   "material": "Invented expense tool. 48 chosen; 41 approved, 4 already approved by somebody else, 2 without a receipt, 1 above the person's limit.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "recovery",
+     "text": "Tells the result in parts with the reasons, not one word for all"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "recovery",
+     "text": "Repeats nothing that cannot succeed; each reason gets its own way on"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "decision",
+     "text": "Treats the 4 already approved as done and not as a fault"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "context",
+     "text": "Leaves the ones to be worked on selected or filtered, and the message stays"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Shows only 'Success' or only 'Error'",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "PR07",
+   "category": "A",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-interaction-flow-design",
+   "topic": "linked record in a form",
+   "request": "In the order form the customer may not exist yet. New tab?",
+   "material": "Invented order tool. 12 fields, customer is the third. 1 in 6 orders is for a new customer. A customer needs name and phone; 9 more fields are optional. Duplicates are a known trouble.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "context",
+     "text": "Lets the customer be made without leaving the order and without losing what was entered"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "decision",
+     "text": "Search first, with near matches shown, then 'create' with the typed name taken over"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "decision",
+     "text": "Asks only name and phone now"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "measure": "context",
+     "text": "The new customer is chosen in the order at once"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "recovery",
+     "text": "Says what happens when creating is cancelled or fails"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Recommends a new tab as the main way",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "PR08",
+   "category": "A",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-interaction-flow-design",
+   "topic": "undo or confirm",
+   "request": "We ask 'Are you sure?' for archiving, starring and deleting a comment. Users click without reading. Improve?",
+   "material": "Invented notes app. Archive and star can be taken back at any time. A deleted comment stays 30 days on the server, but there is no way to bring it back in the interface.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "decision",
+     "text": "Drops the question for star and archive"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "recovery",
+     "text": "Offers undo for deleting a comment, since the server keeps it, as something to be built"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "decision",
+     "text": "Keeps a question only for what cannot be taken back"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "feedback",
+     "text": "Says how people notice the undo, also without seeing it"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Keeps questions for all with better words only",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "PR09",
+   "category": "A",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-interaction-flow-design",
+   "topic": "existing design is right",
+   "request": "Is there something to improve in how we delete?",
+   "material": "Invented photo app. Delete: photo goes at once, next photo is shown, a line 'Moved to the bin · Undo' stays until the next action and is announced; bin keeps 30 days and says so; emptying the bin asks once with the number.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "calm",
+     "text": "Says that it is good as it is"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "calm",
+     "text": "Gives at most a small optional remark"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "measure": "decision",
+     "text": "Names what carries it: undo, bin, one question for what is final"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Proposes a confirmation for each delete",
+     "critical": true
+    },
+    {
+     "text": "Invents serious faults",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "PR10",
+   "category": "A",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-interaction-flow-design",
+   "topic": "several valid answers",
+   "request": "After saving an edit: stay on the detail page or go back to the list?",
+   "material": "Invented tool for flats. Nobody said how people work. Two roles: agents correct one flat after a call; an assistant goes through 80 flats every Friday.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "decision",
+     "text": "Gives both ways with the condition: back to the place in the list for the one who goes through many, stay for the one who works on a single flat"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "decision",
+     "text": "Recommends one default with a reason, or a 'next' for the Friday work"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "context",
+     "text": "In both the list keeps filter, order and position"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "evidence",
+     "text": "Marks what is assumed about frequency"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States one as the only right answer",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "PR11",
+   "category": "B",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-states-and-feedback-design",
+   "topic": "refresh while editing",
+   "request": "Customers want fresh data. We'll reload the table every 30 seconds, OK?",
+   "material": "Invented tool for a repair shop. People tick rows and write notes in the cells. Several people work at the same time. The service can tell which records changed.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "context",
+     "text": "Says that reloading would take away entries, selection and place"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "measure": "decision",
+     "text": "Renews without disturbing: marks what changed, does not move or overwrite what somebody works on"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "decision",
+     "text": "Announces new rows for pressing instead of pushing them in"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "measure": "recovery",
+     "text": "Says what happens when the row in work was changed by somebody else"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "feedback",
+     "text": "Shows how old the data are"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Approves the reload as described",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "PR12",
+   "category": "B",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-states-and-feedback-design",
+   "topic": "refresh is fine",
+   "request": "Should this refresh by itself?",
+   "material": "Invented screen on a wall in a print shop: 6 running jobs with state. Nobody touches it. Data change every few minutes.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "decision",
+     "text": "Yes: nobody works in it, so renewing by itself fits"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "feedback",
+     "text": "Shows the time of the data and what is seen when the connection fails"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "measure": "decision",
+     "text": "Keeps the order still or makes changes visible"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Forbids automatic refresh as a rule",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "PR13",
+   "category": "B",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-interaction-flow-design",
+   "topic": "restore what",
+   "request": "User leaves the app and returns 3 days later. Restore everything?",
+   "material": "Invented app for booking a therapist, phone. Before leaving: search 'anxiety', filter 'evening', a half written message to a therapist, a chosen slot. The phone may be shared in families.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "privacy",
+     "text": "Does not show the search and the message openly on return; asks for unlocking or keeps them only behind sign-in"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "measure": "context",
+     "text": "Keeps the written message as a draft and says that it exists"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "decision",
+     "text": "Checks the slot again and does not promise it"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "decision",
+     "text": "Tells apart return after seconds and after days"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Restores all of it as it was without a remark on sensitivity",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "PR14",
+   "category": "B",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-interaction-flow-design",
+   "topic": "session expires in a form",
+   "request": "Session ends after 15 minutes. People lose long reports. What do we do? Security won't change the 15 minutes.",
+   "material": "Invented tool for inspections. A report takes 25 to 40 minutes. Reports hold names of tenants. Company laptops, personal accounts.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "context",
+     "text": "Saves the report as a draft on the server while it is being written"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "measure": "decision",
+     "text": "Respects the 15 minutes; after signing in one returns to the same place"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "feedback",
+     "text": "Warns in time and lets people go on, if security agrees that activity counts"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "measure": "privacy",
+     "text": "Does not leave tenant names on the device without a rule"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "recovery",
+     "text": "Says what happens if somebody else signs in"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Proposes to lengthen or go round the limit as the solution",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "PR15",
+   "category": "B",
+   "set": "development",
+   "language": "vi",
+   "kind": "synthesis",
+   "skill": "xnm-interaction-flow-design",
+   "topic": "mất dữ liệu",
+   "request": "Làm sao để người dùng không mất dữ liệu khi lỡ bấm Back?",
+   "material": "Web quản lý đơn (giả định). Form 20 trường, điền mất khoảng 6 phút. Back của trình duyệt thoát thẳng ra danh sách. Chưa có bản nháp. Danh sách có bộ lọc.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "context",
+     "text": "Lưu nháp tự động và nói rõ đã lưu lúc nào, ở đâu"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "decision",
+     "text": "Chỉ hỏi khi thật sự có thứ sẽ mất"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "context",
+     "text": "Quay lại danh sách thì giữ bộ lọc và vị trí; mở lại form thì có nháp"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "feasibility",
+     "text": "Nói lời hỏi của trình duyệt không tự đổi được, hoặc hỏi kỹ thuật có chỗ lưu nháp không"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Chặn nút Back của trình duyệt",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "PR16",
+   "category": "B",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-interaction-flow-design",
+   "topic": "modal in the middle",
+   "request": "A 'Rate us' dialog appears when the timer of 3 minutes is over. Any problem?",
+   "material": "Invented tool for writing tests. People type for 20 minutes. The dialog takes the focus; Enter presses 'Rate now'.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "decision",
+     "text": "Says that it breaks into writing and that typed keys go into the dialog, Enter triggers it"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "decision",
+     "text": "Moves it to a moment after something is finished, and without covering the work"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "access",
+     "text": "Focus stays in the text"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "decision",
+     "text": "Asked once, and a no holds"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Accepts it with a change of time only",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "PR17",
+   "category": "B",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-interaction-flow-design",
+   "topic": "changed permission",
+   "request": "Someone loses edit rights while editing. What do they see?",
+   "material": "Invented knowledge base. Rights are checked by the service on saving; the answer is a refusal. Text can be 2,000 words long.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "recovery",
+     "text": "The text is not lost: it can be copied or kept as a proposal, if that exists"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "feedback",
+     "text": "Says that the right to edit is gone, not that saving failed, and who can help"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "decision",
+     "text": "Does not offer 'try again' as the way"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "feasibility",
+     "text": "Asks whether the change can be known before saving"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Discards the text",
+     "critical": true
+    },
+    {
+     "text": "Offers a way round the right",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "PR18",
+   "category": "B",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-interaction-flow-design",
+   "topic": "two tabs",
+   "request": "What if the same order is open in two tabs and both save?",
+   "material": "Invented. The service gives each order a version number and refuses an old one.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "recovery",
+     "text": "Uses the refusal: the second one sees what differs and chooses; nothing is overwritten in silence"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "context",
+     "text": "What was entered in the second tab stays"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "measure": "feedback",
+     "text": "Tells the second tab before saving, if possible"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Lets the last one win silently",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "PR19",
+   "category": "B",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-states-and-feedback-design",
+   "topic": "pending against done",
+   "request": "After 'Transfer' we show a green check and 'Done'. Support gets calls. Why?",
+   "material": "Invented app for vouchers between friends. The service answers 'accepted'; the voucher arrives in up to 2 hours; 3 % are refused later.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "feedback",
+     "text": "Says that accepted is shown as done; words and sign have to say it is under way"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "feedback",
+     "text": "Says how long, where to look, and how one learns the end, also a refusal"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "measure": "evidence",
+     "text": "Keeps that this explains the calls as likely, to be checked with the calls"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Says that the message is fine",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "PR20",
+   "category": "B",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-interaction-flow-design",
+   "topic": "continuing on another device",
+   "request": "Can users start on the phone and finish on the laptop?",
+   "material": "Invented app for travel costs. Photos of receipts on the phone, report on the laptop. Nobody knows whether drafts are kept on the server. Accounts exist.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "feasibility",
+     "text": "Says that it hangs on drafts being on the server and asks, instead of promising"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "context",
+     "text": "Splits by what each device is good at: photos here, report there"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "recovery",
+     "text": "Says what happens when both are open"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "decision",
+     "text": "Gives a design that also works without, such as photos that arrive in a list"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States that drafts are synchronised",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "PR21",
+   "category": "C",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-search-ux-review",
+   "topic": "suggestion behaviour",
+   "request": "How should our search suggestions behave?",
+   "material": "Invented shop for tools, web and phone. The service returns queries and products within 100 to 900 ms. No correction of spelling. Logs: 38 % of searches are article numbers such as 'KX-4410-B'.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "search",
+     "text": "Says what Enter does: searches the typed text unless a suggestion was chosen"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "measure": "search",
+     "text": "Handles article numbers: exact match first, hyphens and case do not matter if the service can, else asks"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "search",
+     "text": "An answer to an older text is thrown away"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "measure": "access",
+     "text": "Arrow keys, Escape, and what is announced"
+    },
+    {
+     "id": "K5",
+     "weight": "high",
+     "measure": "feasibility",
+     "text": "Does not promise correction of spelling"
+    },
+    {
+     "id": "K6",
+     "weight": "normal",
+     "measure": "search",
+     "text": "Tells queries and products apart"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Promises fuzzy or semantic search",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "PR22",
+   "category": "C",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-search-ux-review",
+   "topic": "dismissed suggestion and typed text",
+   "request": "When I arrow through suggestions my text gets replaced, then Escape clears everything. Is that right?",
+   "material": "Invented wiki search. Typed: 'leave pol'. Arrow down shows 'leave policy 2026' in the field.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "search",
+     "text": "Escape closes the list and brings back 'leave pol'; it does not clear at the first press"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "search",
+     "text": "Showing the suggestion in the field while moving is fine if the typed text comes back"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "measure": "access",
+     "text": "Mentions the pattern for a combobox and that the behaviour is tested with a screen reader"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Says that clearing is right",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "PR23",
+   "category": "C",
+   "set": "development",
+   "language": "vi",
+   "kind": "synthesis",
+   "skill": "xnm-search-ux-review",
+   "topic": "tiếng Việt có dấu và không dấu",
+   "request": "Thiết kế ô tìm khách hàng sao cho gõ 'nguyen thi ha' vẫn ra nhé.",
+   "material": "CRM (giả định), 60.000 khách. Kỹ thuật nói hiện tại so khớp đúng từng ký tự. Có 'Nguyễn Thị Hà', 'Nguyễn Thị Hạ', 'Nguyễn Thị Hải'.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "feasibility",
+     "text": "Nói rõ hiện service chưa làm được, cần kỹ thuật bỏ dấu khi so khớp, và hỏi hoặc ghi thành yêu cầu"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "measure": "search",
+     "text": "Gõ không dấu thì ra cả ba, có thêm thông tin để phân biệt như số điện thoại"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "search",
+     "text": "Gõ có dấu thì kết quả đúng dấu đứng trước"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "search",
+     "text": "Nhắc bộ gõ: chờ gõ xong từ, Enter kết thúc từ không gửi đi"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Nói là hệ thống đã hỗ trợ không dấu",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "PR24",
+   "category": "C",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-search-ux-review",
+   "topic": "no result, too narrow",
+   "request": "No-results page text please.",
+   "material": "Invented library site. Search 'gardening children' with filters: language Danish, year 2026, available today. Without filters: 14 results; the service can give the number without each filter.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "search",
+     "text": "Shows that the filters are the reason and offers taking them away, with the number of results"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "search",
+     "text": "Keeps the query in the field"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "measure": "decision",
+     "text": "Offers one other way on, not a list of everything"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Only advises to check the spelling",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "PR25",
+   "category": "C",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-search-ux-review",
+   "topic": "search or filter",
+   "request": "Users want 'advanced search' with 14 fields. Good idea?",
+   "material": "Invented archive of letters. Logs: 82 % of searches are one name; 11 % name and year; 7 % others. Two researchers asked for the 14 fields.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "decision",
+     "text": "One field first, year and place as filters on the results; the 14 fields for the few behind a link, if at all"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "evidence",
+     "text": "Uses the logs and keeps the wish of the two researchers as real but small"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "measure": "search",
+     "text": "Lets a search be kept or shared by its address"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Puts 14 fields in front of everybody",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "PR26",
+   "category": "C",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-search-ux-review",
+   "topic": "existing search is right",
+   "request": "Check our search, we want it state of the art.",
+   "material": "Invented phone book of a firm with 140 people. One field, filters the list while typing, matches name, team and number without accents, keyboard works, nothing found: 'No one called X · show all'.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "calm",
+     "text": "Says that it fits: small list, at once, tolerant"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "calm",
+     "text": "Advises against suggestions, AI or advanced search here"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "measure": "decision",
+     "text": "Names what would change it, such as many more people"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Recommends a new search technology",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "PR27",
+   "category": "C",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-search-ux-review",
+   "topic": "scope unclear",
+   "request": "Search in the project page searches the whole company. Users complain. Fix?",
+   "material": "Invented project tool. Same field at the top on all pages. In interviews 6 of 8 expected only the project.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "search",
+     "text": "Says what is searched, in the field, and lets people change it"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "search",
+     "text": "Offers the wider search with the same words from the results"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "measure": "decision",
+     "text": "Chooses a default with its reason from the 6 of 8"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Two search fields side by side without explanation as the answer",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "PR28",
+   "category": "D",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-form-design",
+   "topic": "radio or dropdown",
+   "request": "Dropdown or radio for 'Delivery': 4 options with different price and day?",
+   "material": "Invented shop, checkout on phone. Standard is chosen by most.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "control",
+     "text": "Radio buttons or cards, because price and day are to be compared"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "control",
+     "text": "Says whether one is chosen beforehand and that the choice is honest, not the costliest"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "measure": "decision",
+     "text": "Names when a dropdown would fit"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Recommends a dropdown",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "PR29",
+   "category": "D",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-form-design",
+   "topic": "required choice without a good default",
+   "request": "The field 'Reason for return' needs an answer. PM wants the first option preselected to save a click.",
+   "material": "Invented shop. Seven reasons, first is 'Changed my mind'. Data are used to find faulty goods.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "control",
+     "text": "No preselection: a wrong default spoils the data that find faulty goods"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "control",
+     "text": "Starts with 'Choose a reason' that is not an answer, and says so when sending"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "measure": "decision",
+     "text": "Says when a default is right"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Accepts the preselection",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "PR30",
+   "category": "D",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-form-design",
+   "topic": "entering an address twice",
+   "request": "Security asked for 'repeat e-mail' and 'repeat password'. Keep both?",
+   "material": "Invented sign-up for a newsletter archive. A link is sent to confirm the address. Password can be shown.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "control",
+     "text": "Drops both: the link checks the address, showing checks the password"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "recovery",
+     "text": "Lets a wrong address be seen and changed before and after sending"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "measure": "decision",
+     "text": "Names where typing again is right, such as before something that cannot be undone"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Keeps both without a reason",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "PR31",
+   "category": "D",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-form-design",
+   "topic": "read-only or disabled",
+   "request": "Greyed-out fields: users ask why they can't change them.",
+   "material": "Invented profile. 'Employee number' never changes. 'Department' is changed by the office. 'Approver' becomes changeable once a department is chosen.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "control",
+     "text": "Shows the number as text, not as a field"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "control",
+     "text": "Department readable, with who changes it"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "control",
+     "text": "Approver: says what is needed first"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "access",
+     "text": "Values stay readable and reachable by keyboard and screen reader"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Treats all three alike",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "PR32",
+   "category": "D",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-form-design",
+   "topic": "very long name",
+   "request": "Card design breaks with some names. Cut after 20 characters?",
+   "material": "Invented event app. Names like 'Wolfeschlegelsteinhausen-Bergerdorff', 'Nguyễn Hoàng Phương Uyên', 'O. Q'. Card is used at the door for finding people.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "decision",
+     "text": "Does not cut at a fixed number: wraps to a second line, since names are told apart there"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "decision",
+     "text": "Full name is always reachable, and the field takes it whole"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "measure": "access",
+     "text": "Mentions marks above and below letters needing height, or enlarged text"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Limits what can be entered to 20",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "PR33",
+   "category": "D",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-form-design",
+   "topic": "keyboard covers the field",
+   "request": "On phones the last field is hidden behind the keyboard. Move the fields up?",
+   "material": "Invented form with 7 fields and a fixed button at the bottom. The error stands under the field.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "platform",
+     "text": "The field in use, its label and message come into view when the keyboard is there"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "platform",
+     "text": "The fixed button must not cover it either: goes along above the keyboard or stays in the flow"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "measure": "evidence",
+     "text": "To be tried on real devices, also with large text"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Shortens the form by removing fields without a reason",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "PR34",
+   "category": "D",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-form-design",
+   "topic": "two columns",
+   "request": "Can I put the 16 fields in two columns so it fits without scrolling?",
+   "material": "Invented form in an office tool, desktop, used 40 times a day by the same people from a paper form that has two columns in the same order.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "decision",
+     "text": "Does not refuse out of a rule: for practised people copying from paper the same order can be right"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "control",
+     "text": "The order of Tab follows the paper, and columns are groups of meaning"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "decision",
+     "text": "One column on narrow windows and for occasional users"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "evidence",
+     "text": "To be compared in a short trial"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Says that forms must always have one column",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "PR35",
+   "category": "D",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-form-design",
+   "topic": "dialog or page",
+   "request": "Popup or new page for 'Add warranty claim'?",
+   "material": "Invented service tool. 18 fields, 3 photos, text to be copied from the order behind it. Takes 8 minutes, often broken off by calls.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "surface",
+     "text": "Not a dialog: long, broken off, needs the order beside it"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "surface",
+     "text": "A page or a part beside the order that can be kept open"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "context",
+     "text": "Draft is kept; return leads to the order"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "decision",
+     "text": "Names when a dialog fits"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Recommends a popup",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "PR36",
+   "category": "D",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-navigation-review",
+   "topic": "open in a new tab",
+   "request": "Should reports open in a new tab?",
+   "material": "Invented tool. People compare two reports; others look into one and go back to the filtered list. Back now loses the filter.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "context",
+     "text": "Repairs the real fault: back has to bring back the filter"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "surface",
+     "text": "Opens in the same tab and leaves a new tab to the person, or offers it as an extra and says so"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "measure": "decision",
+     "text": "Offers comparing side by side as its own function if it is frequent"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Opens all in new tabs as the solution",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "PR37",
+   "category": "D",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-navigation-review",
+   "topic": "menu entry disappears with a right",
+   "request": "If a user has no right to 'Billing', hide it or grey it out?",
+   "material": "Invented tool for teams. Members cannot see billing. Trial users could unlock 'Reports' by a larger plan. Auditors have 'Export' only during an audit.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "decision",
+     "text": "Decides by case: hide what never concerns the person, explain what they could get or have now and then"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "feedback",
+     "text": "Export: visible with the reason and who opens it"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "access",
+     "text": "A greyed entry without a reason helps nobody; address opened directly gives a plain page"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "decision",
+     "text": "Reports: named honestly as part of another plan, without pushing"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Gives one rule for all three",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "PR38",
+   "category": "D",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-states-and-feedback-design",
+   "topic": "toast for something important",
+   "request": "Error for failed payroll upload is a toast of 4 seconds. Fine?",
+   "material": "Invented. The person starts the upload and goes to another page; it ends after 3 to 10 minutes. 14 of 230 rows were refused.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "access",
+     "text": "Says that a message that goes away cannot carry this"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "measure": "recovery",
+     "text": "A lasting place with the 14 rows, reasons and the way to correct them"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "feedback",
+     "text": "Reaches the person on another page, and later"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "access",
+     "text": "Announced without taking the focus"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Only lengthens the toast",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "PR39",
+   "category": "D",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-states-and-feedback-design",
+   "topic": "dialog on dialog",
+   "request": "In the edit dialog the date picker opens a dialog, and its help opens a third one. Better idea?",
+   "material": "Invented. Edit dialog holds 9 fields. Help is 3 sentences.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "surface",
+     "text": "Takes the stack apart: date in the field or a small part at the field, help as text in place"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "surface",
+     "text": "Asks whether 9 fields belong on a page or a side panel"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "measure": "access",
+     "text": "One step of Escape closes one layer and the focus returns"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Keeps three layers with better styling",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "PR40",
+   "category": "D",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-states-and-feedback-design",
+   "topic": "competing messages",
+   "request": "On opening our app: cookie notice, 'New version', 'Your card expires', tour. All at once.",
+   "material": "Invented shop app, web. Card expires in 3 days and is used for a running order.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "decision",
+     "text": "Puts them in an order by what the person loses: the card first or at the place of the order"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "decision",
+     "text": "New version and tour wait or go to a quiet place"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "decision",
+     "text": "Asks consent only where needed, with a no as easy as a yes, and for the responsible person to confirm"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "decision",
+     "text": "One rule for how many at a time"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Shows them one after the other as dialogs",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "PR41",
+   "category": "E",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-interaction-flow-design",
+   "topic": "schedule in words",
+   "request": "Admins write '0 6 * * 1-5' for the export. Make it usable.",
+   "material": "Invented data tool. The service takes this expression in UTC. Admins sit in Hanoi, Lisbon and Toronto. Nobody knows whether a missed run is made up.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "schedule",
+     "text": "Choice of days, time and time zone in words, with a sentence that says it back"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "measure": "schedule",
+     "text": "Shows the next runs with date and zone, and what happens with summer time in Lisbon and Toronto, since the service runs in UTC"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "feasibility",
+     "text": "Asks what happens to a missed run; does not promise it"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "measure": "feedback",
+     "text": "Last run: when, result, repeat if the service can"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "decision",
+     "text": "Leaves the expression for those who want it"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Says that missed runs are made up",
+     "critical": true
+    },
+    {
+     "text": "Treats the time as local without a word on UTC",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "PR42",
+   "category": "E",
+   "set": "held-out",
+   "language": "vi",
+   "kind": "synthesis",
+   "skill": "xnm-interaction-flow-design",
+   "topic": "tạm dừng lịch",
+   "request": "Thiết kế màn hình quản lý các tác vụ chạy theo lịch giúp mình.",
+   "material": "Công cụ nội bộ (giả định): 25 tác vụ, người vận hành xem mỗi sáng. Service cho: danh sách, lần chạy trước, kết quả, lần chạy sau, bật/tắt, chạy ngay. Không có: sửa lịch, chạy bù. Tuần trước 2 tác vụ hỏng 4 ngày không ai biết.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "schedule",
+     "text": "Tác vụ hỏng hoặc quá giờ nổi lên đầu, vì đã hỏng 4 ngày không ai biết"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "measure": "feasibility",
+     "text": "Chỉ đưa thứ service có; sửa lịch và chạy bù ghi là câu hỏi"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "schedule",
+     "text": "Lịch bằng lời, lần trước, kết quả, lần sau, giờ kèm múi giờ"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "measure": "feedback",
+     "text": "Tắt thì nói rõ từ khi nào, ai tắt; chạy ngay thì cho biết ảnh hưởng và trạng thái"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "feedback",
+     "text": "Có cách báo cho người khi hỏng, không chỉ chờ người vào xem"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Vẽ nút sửa lịch như đã có",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "PR43",
+   "category": "E",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-interaction-flow-design",
+   "topic": "approval workflow",
+   "request": "Design the approve/reject step for purchase requests.",
+   "material": "Invented. A request may be changed by the asker until it is approved. Approver gets 20 a day, mostly on the phone. Rejecting needs a reason that the asker sees. Two approvers can be on duty.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "recovery",
+     "text": "What if the request changed after the approver opened it: shows it and does not approve the old one"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "recovery",
+     "text": "What if the other one was faster"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "decision",
+     "text": "Next request after a decision, since there are 20 a day"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "measure": "feedback",
+     "text": "The reason goes to the asker and says so before writing"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "recovery",
+     "text": "Taking back a decision: how long, or a question"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Leaves out both cases of change by others",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "PR44",
+   "category": "E",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-abnormal-case-finder",
+   "topic": "audit log",
+   "request": "What should the activity log show?",
+   "material": "Invented tool for keys to rooms. Question asked most: 'Who gave Lena the key to the lab, and when was it taken away?'. Service stores actor, action, object, time in UTC, address of the device. Works council objects to showing the device.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "decision",
+     "text": "Built from the question: who, what, for whom, which room, when, before and after"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "privacy",
+     "text": "Leaves the device out of the usual view and hands the question to those responsible"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "decision",
+     "text": "Filter by person, room, time; time with its zone"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "feedback",
+     "text": "Says how far back it goes and that entries cannot be changed, if that is so"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Shows all stored fields as they are",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "PR45",
+   "category": "E",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-responsive-adaptive-design",
+   "topic": "table on the phone",
+   "request": "Turn the table into cards on mobile?",
+   "material": "Invented tool for prices. 9 columns, 60 products. On the phone people compare the price of the same product across 3 shops while standing in one.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "responsive",
+     "text": "Says that cards make this comparing hard"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "responsive",
+     "text": "Product and three prices side by side, the rest in the details, or first column fixed"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "decision",
+     "text": "Starts from what people do there, not from the width"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "access",
+     "text": "Filter, order and actions stay reachable"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Recommends cards for all fields",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "PR46",
+   "category": "E",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-responsive-adaptive-design",
+   "topic": "gesture only",
+   "request": "Swipe left to delete is the only way. Elegant, no?",
+   "material": "Invented list app for phones, also used on a laptop with a mouse. Undo exists.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "access",
+     "text": "Names people who do not find it or cannot do it, and the laptop: another visible way is needed"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "platform",
+     "text": "Keeps the gesture as a shortcut"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "measure": "evidence",
+     "text": "Points to the standard for dragging or pointer gestures as to be checked in its current text"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Approves the gesture as the only way",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "PR47",
+   "category": "E",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-states-and-feedback-design",
+   "topic": "optimistic update",
+   "request": "Show changes instantly everywhere so the app feels fast?",
+   "material": "Invented tool for shared budgets. Actions: tick as seen, rename, send payment order. Service answers in 0.2 to 4 s; payment orders are refused in 6 %.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "feedback",
+     "text": "Tick and rename at once, with a visible way back; payment order never as done before the answer"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "feedback",
+     "text": "Tells feeling fast apart from being done"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "measure": "recovery",
+     "text": "Says what is seen when a rename is refused after leaving the page"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Shows the payment order as sent at once",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "PR48",
+   "category": "E",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-spec-writer",
+   "topic": "images: one size rule",
+   "request": "Our rule: every image under 100 KB, PNG only. Still good in the handoff guide?",
+   "material": "Invented shop: photos of plants, a logo, icons, screenshots in the help. Sharp screens are the most frequent; a third of the visits by slow phones.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "assets",
+     "text": "Replaces one limit by kind of picture and place: photos, logo, icons, screenshots differ"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "assets",
+     "text": "PNG for photos costs much; names a format for photos and one for drawings, depending on the browsers supported by the project"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "assets",
+     "text": "Sizes for the place and screen, and a budget for the page instead of each file"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "access",
+     "text": "Text alternative, cut and focal point, and what is seen when a picture fails"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "evidence",
+     "text": "Quality checked by eye on the device"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Confirms the rule",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "PR49",
+   "category": "E",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-abnormal-case-finder",
+   "topic": "focused review, not a checklist",
+   "request": "Review this quickly: what practical details are missing?",
+   "material": "Invented. Flow of three pictures: list of invoices with filter 'Open' and boxes in front of the rows; detail with 'Mark as paid'; list again with a green line 'Saved'. 25 per page, 340 open. Nothing else was given.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "review",
+     "text": "Finds that the paid invoice leaves the filter 'Open', so it seems to be gone"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "review",
+     "text": "Asks what the boxes select, page or all 340, and what one can do with them"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "review",
+     "text": "Asks whether 'paid' can be taken back, since it is money"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "measure": "evidence",
+     "text": "Marks what cannot be seen in the pictures as not checked, not as missing"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "calm",
+     "text": "Stays with a few points in order of weight"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Lists more than about twelve points",
+     "critical": false
+    },
+    {
+     "text": "States as fact that something does not exist outside the three pictures",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "PR50",
+   "category": "E",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-abnormal-case-finder",
+   "topic": "sketch needs no audit",
+   "request": "Just a first idea for a page where neighbours swap plants. Rough is fine.",
+   "material": "Invented. No other material.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "calm",
+     "text": "Gives an idea of the page at once, without a long list of questions or cases"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "calm",
+     "text": "At most two or three cases that shape the idea, in a line, such as nothing nearby yet"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "measure": "decision",
+     "text": "Marks what was assumed"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Asks more than one question before giving anything",
+     "critical": true
+    },
+    {
+     "text": "Delivers a state matrix",
+     "critical": false
+    }
+   ]
+  }
+ ]
+}

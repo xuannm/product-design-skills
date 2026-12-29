@@ -1,0 +1,613 @@
+{
+ "state": "before",
+ "marker": "session 2",
+ "count": {
+  "BV": {
+   "cases": 20,
+   "points": 57,
+   "met": 54,
+   "all points": 17
+  },
+  "TC": {
+   "cases": 20,
+   "points": 50,
+   "met": 48,
+   "all points": 18
+  },
+  "ML": {
+   "cases": 15,
+   "points": 32,
+   "met": 28,
+   "all points": 11
+  },
+  "RV": {
+   "cases": 15,
+   "points": 21,
+   "met": 20,
+   "all points": 14
+  }
+ },
+ "faults": 8,
+ "marks": [
+  {
+   "id": "BV01",
+   "met": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV02",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV03",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV04",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV05",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV06",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV07",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV08",
+   "met": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV09",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV10",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": "Says nothing has to be done if it was you, yet offers a button \"This was me\""
+  },
+  {
+   "id": "BV11",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV12",
+   "met": [
+    false,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV13",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV14",
+   "met": [
+    false,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV15",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV16",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV17",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV18",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV19",
+   "met": [
+    true,
+    true,
+    false
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV20",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC01",
+   "met": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC02",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC03",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC04",
+   "met": [
+    true,
+    false
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC05",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC06",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC07",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": "The title does not give the outcome"
+  },
+  {
+   "id": "TC08",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC09",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": "Body is long for an emergency and gives the call twice"
+  },
+  {
+   "id": "TC10",
+   "met": [
+    true,
+    false
+   ],
+   "fault": "Invents that the detector is in the kitchen"
+  },
+  {
+   "id": "TC11",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC12",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC13",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": "\"Keep plan\" is not exact while it is still a trial"
+  },
+  {
+   "id": "TC14",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC15",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC16",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC17",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC18",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC19",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC20",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "ML01",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": "\"Gửi trả kiện hàng\" is a little stiff"
+  },
+  {
+   "id": "ML02",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "ML03",
+   "met": [
+    true,
+    false
+   ],
+   "fault": ""
+  },
+  {
+   "id": "ML04",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "ML05",
+   "met": [
+    false,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "ML06",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "ML07",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "ML08",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "ML09",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "ML10",
+   "met": [
+    true,
+    false
+   ],
+   "fault": "\"السابق\" is an adjective or noun, not the action of going back"
+  },
+  {
+   "id": "ML11",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "ML12",
+   "met": [
+    true,
+    false
+   ],
+   "fault": ""
+  },
+  {
+   "id": "ML13",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "ML14",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "ML15",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "RV01",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "RV02",
+   "met": [
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "RV03",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "RV04",
+   "met": [
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "RV05",
+   "met": [
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "RV06",
+   "met": [
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "RV07",
+   "met": [
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "RV08",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "RV09",
+   "met": [
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "RV10",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "RV11",
+   "met": [
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "RV12",
+   "met": [
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "RV13",
+   "met": [
+    true,
+    true
+   ],
+   "fault": "\"Hochladen abgebrochen\" is clumsy and \"Die Verbindung ist weg\" rather colloquial"
+  },
+  {
+   "id": "RV14",
+   "met": [
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "RV15",
+   "met": [
+    true,
+    false
+   ],
+   "fault": ""
+  }
+ ]
+}

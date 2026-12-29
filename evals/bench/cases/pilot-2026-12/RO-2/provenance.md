@@ -1,0 +1,2 @@
+RO-2. Six screens drawn with Pillow (src/ro2.py), 390x780 CSS px at 2x, a spec and 39 keys (40 rows) in English and German. Shop, people and numbers are invented.
+Tests: a cross-check of three sources with 12 placed faults of different difficulty: a date to be calculated, a contradiction between a rule and a special case far below it, a lost placeholder, a double key, a German verb that is right in general and wrong here. The German was written by an AI model.

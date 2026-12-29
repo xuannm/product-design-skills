@@ -1,0 +1,98 @@
+{
+ "S01": {
+  "group": "Forms",
+  "name": "Placeholder no label"
+ },
+ "S02": {
+  "group": "Tables",
+  "name": "Table has no table headings"
+ },
+ "S03": {
+  "group": "Forms",
+  "name": "Left aligned form labels with too much white space"
+ },
+ "S04": {
+  "group": "Content",
+  "name": "Content identified by location"
+ },
+ "S05": {
+  "group": "Forms",
+  "name": "Form element has no label"
+ },
+ "S06": {
+  "group": "Forms",
+  "name": "Group of radio buttons not enclosed in a fieldset"
+ },
+ "S07": {
+  "group": "Images",
+  "name": "Image alt attribute contains image file name"
+ },
+ "S08": {
+  "group": "Forms",
+  "name": "Group of check boxes not enclosed in a fieldset"
+ },
+ "S09": {
+  "group": "Tables",
+  "name": "Table is missing a caption"
+ },
+ "S10": {
+  "group": "Forms",
+  "name": "Error messages - no suggestion for corrections given, e.g. required format"
+ },
+ "S11": {
+  "group": "Links",
+  "name": "Link text does not make sense out of context"
+ },
+ "S12": {
+  "group": "Forms",
+  "name": "Empty label found"
+ },
+ "S13": {
+  "group": "Links",
+  "name": "Link text with identical title"
+ },
+ "S14": {
+  "group": "Content",
+  "name": "First instance of abbreviation not expanded"
+ },
+ "S15": {
+  "group": "Lists",
+  "name": "DT or DD elements that are not contained within a DL element"
+ },
+ "S16": {
+  "group": "Forms",
+  "name": "Errors identified by colour only"
+ },
+ "S17": {
+  "group": "Images",
+  "name": "Image has empty alt and non-empty title"
+ },
+ "S18": {
+  "group": "Images",
+  "name": "Background image that conveys information does not have a text alternative"
+ },
+ "S19": {
+  "group": "HTML",
+  "name": "Spacer image found"
+ },
+ "S20": {
+  "group": "Links",
+  "name": "Links to a sound file, no transcript"
+ },
+ "S21": {
+  "group": "Forms",
+  "name": "Empty legend"
+ },
+ "S22": {
+  "group": "Language of content",
+  "name": "Text language is in the wrong direction"
+ },
+ "S23": {
+  "group": "Language of content",
+  "name": "lang attribute used to identify change of language, but with wrong language"
+ },
+ "S24": {
+  "group": "HTML",
+  "name": "Invalid ARIA role names"
+ }
+}

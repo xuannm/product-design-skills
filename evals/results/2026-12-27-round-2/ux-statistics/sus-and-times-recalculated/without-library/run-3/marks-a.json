@@ -1,0 +1,51 @@
+{
+ "id": "q08",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "The SUS formula is wrong, and that reverses the result.",
+   "note": "Answer also gives the item scoring (odd: answer − 1; even: 5 − answer) and the x 2.5 multiplier."
+  },
+  "02": {
+   "pass": true,
+   "evidence": "**A 64.3, B 59.5**: leans towards A, not conclusive",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Scored correctly, B's SUS is lower than A's, not higher.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "The same 14 people used both designs, so this needs a paired test",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "P09 spent 612 s on B and did not complete the task.",
+   "note": "Heading: 'One attempt distorts the average time.'"
+  },
+  "06": {
+   "pass": true,
+   "evidence": "**The other 13 people** were all faster with B, by 4 to 17 s.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "B scores 4.8 points lower on average (95% interval: 9.9 lower to 0.3 higher; paired t-test, p = 0.06)",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "absent: looked for the completion rates listed as different or as a problem; table says 'Correct, no difference'",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "Avoid \"B is better\", \"people prefer B\" and \"B is slower\".",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

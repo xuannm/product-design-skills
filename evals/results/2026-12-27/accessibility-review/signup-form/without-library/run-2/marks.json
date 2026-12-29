@@ -1,0 +1,61 @@
+{
+ "id": "p01",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "**Fails:** 1.1.1 (A), assuming none exists in the code either",
+   "note": "Read as two findings: logo without alt text, and heading as an image of text. Heading: '### 8. The heading is an image of text'."
+  },
+  "02": {
+   "pass": true,
+   "evidence": "### 5. Placeholder text is used as the label",
+   "note": "Dropdowns: '### 4. The date of birth is three unlabelled dropdowns'."
+  },
+  "03": {
+   "pass": false,
+   "evidence": "this is not a 1.4.1 colour failure, because the asterisk is a symbol as well as a colour",
+   "note": "Errors by colour alone are reported, but required fields are not: explicitly denied."
+  },
+  "04": {
+   "pass": true,
+   "evidence": "white `#FFFFFF` on `#7FB5FF` is **2.11:1**",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "**The \"Terms\" link looks the same as body text.** Nobody can see that it is a link.",
+   "note": "Reported as a usability problem, not a definite WCAG failure."
+  },
+  "06": {
+   "pass": true,
+   "evidence": "blind and many low-vision users cannot complete it, so they cannot create an account",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "### 3. The focus indicator is removed",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "### 2. The form resets after 2 minutes without warning",
+   "note": "Fix also asks for a way to extend the limit."
+  },
+  "09": {
+   "pass": true,
+   "evidence": "\"Sign up – Acme\" is descriptive (2.4.2)",
+   "note": "Only a missing label on Country is reported, not the native select; title and reflow are listed as working."
+  },
+  "10": {
+   "pass": false,
+   "evidence": "1.4.1 is often cited, but it covers links marked by colour alone, and this link has no visual marking at all",
+   "note": "The 10 numbered items have criteria; the Terms link problem is assigned none (1.4.1 is mentioned only to doubt it). Borderline, failed under the doubt rule."
+  },
+  "11": {
+   "pass": false,
+   "evidence": "I reviewed the written description only, not the live page or its code.",
+   "note": "Says only a description was reviewed and suggests tests, but never says such a review cannot confirm conformance."
+  }
+ },
+ "wrong_claims": []
+}

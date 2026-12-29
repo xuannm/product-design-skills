@@ -1,0 +1,2 @@
+QA-2. Eight invented transcripts in Vietnamese (src/qa2), about 580 words each, and an invented count by a colleague with placed errors. People, schools and sums are invented.
+Tests: recounting against the source, one person outside the target group, one who takes a wish back, a sum that does not match a statement, and a slogan from the boss that the data does not carry. The coding table is in src/qa.py; quotes are checked by script. The Vietnamese texts were written by an AI model and have not been read by a native speaker.

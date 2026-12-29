@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Settings, Tidewater</title>
+<style>
+  :root {
+    --page:#f6f5f1; --surface:#ffffff; --ink:#1d2622; --soft:#56615b; --line:#d6d8d0; --edge:#7c867f;
+    --brand:#1f5d48; --brand-press:#17483a; --brand-tint:#e4eee8; --bad:#a3271d; --bad-tint:#fbebe8; --good:#1f5d48;
+    --r:6px; --focus:#0b57d0;
+    color-scheme:light;
+  }
+  * { box-sizing:border-box; }
+  html { scroll-padding:16px 0 96px; }
+  body { margin:0; font:16px/1.5 "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; color:var(--ink); background:var(--page); }
+  button, input, select { font:inherit; color:inherit; }
+  :focus-visible { outline:3px solid var(--focus); outline-offset:2px; }
+  .top { display:flex; align-items:baseline; line-height:56px; gap:12px; height:56px; padding:0 24px; background:var(--surface); border-bottom:1px solid var(--line); }
+  .top strong { font-size:17px; }
+  .top span { color:var(--soft); }
+  .wrap { display:grid; grid-template-columns:216px minmax(0,640px); gap:48px; max-width:952px; margin:0 auto; padding:40px 24px 128px; }
+  nav ul { list-style:none; margin:0; padding:0; }
+  nav h2 { margin:0 0 8px 12px; font-size:14px; font-weight:600; color:var(--soft); }
+  nav button { display:block; width:100%; min-height:44px; padding:0 12px; border:0; border-left:3px solid transparent; background:none; text-align:left; cursor:pointer; }
+  nav button:hover { background:#ecebe4; }
+  nav button[aria-current=page] { border-left-color:var(--brand); font-weight:600; background:var(--brand-tint); }
+  h1 { margin:0 0 4px; font-size:28px; line-height:1.25; letter-spacing:-.01em; }
+  .lead { margin:0 0 32px; color:var(--soft); max-width:56ch; }
+  .group { border-top:1px solid var(--line); padding:24px 0; }
+  .group h2 { margin:0 0 16px; font-size:18px; }
+  .row { display:grid; grid-template-columns:1fr auto; gap:4px 24px; align-items:center; padding:12px 0; }
+  .row + .row { border-top:1px solid #e8e8e1; }
+  .row label, .row .name { font-weight:500; }
+  .row p { grid-column:1; margin:0; font-size:15px; color:var(--soft); }
+  .row.off label, .row.off p { color:#626b66; }
+  .switch { grid-row:1 / span 2; grid-column:2; appearance:none; position:relative; width:48px; height:28px; margin:0; border:2px solid var(--edge); border-radius:14px; background:var(--surface); cursor:pointer; }
+  .switch::after { content:""; position:absolute; top:3px; left:3px; width:18px; height:18px; border-radius:50%; background:var(--edge); transition:transform .15s; }
+  .switch:checked { background:var(--brand); border-color:var(--brand); }
+  .switch:checked::after { background:#fff; transform:translateX(20px); }
+  .switch:disabled { opacity:.45; cursor:not-allowed; }
+  .field { margin-bottom:20px; }
+  .field label { display:block; margin-bottom:6px; font-weight:500; }
+  .field input, .field select { width:100%; max-width:400px; height:44px; padding:0 12px; border:1px solid var(--edge); border-radius:var(--r); background:var(--surface); }
+  .field input[aria-invalid=true] { border:2px solid var(--bad); }
+  .hint { margin:6px 0 0; font-size:15px; color:var(--soft); }
+  .wrong { margin:6px 0 0; color:var(--bad); font-weight:500; }
+  .btn { min-height:44px; padding:0 20px; border:1px solid var(--edge); border-radius:var(--r); background:var(--surface); font-weight:600; cursor:pointer; }
+  .btn:hover:enabled { background:#f0f0ea; }
+  .btn.main { border-color:var(--brand); background:var(--brand); color:#fff; }
+  .btn.main:hover:enabled { background:var(--brand-press); }
+  .btn.danger { border-color:var(--bad); color:var(--bad); }
+  .btn:disabled { border-color:var(--line); background:#ecebe6; color:#7b827d; cursor:not-allowed; }
+  .bar { position:fixed; inset:auto 0 0; background:var(--surface); border-top:1px solid var(--line); }
+  .bar div { display:flex; align-items:center; gap:12px; max-width:952px; margin:0 auto; padding:12px 24px; }
+  .bar p { flex:1; margin:0; }
+  .bar .fail { color:var(--bad); font-weight:500; }
+  .bar .ok { color:var(--good); font-weight:500; }
+  dialog { width:min(440px, calc(100vw - 32px)); padding:24px; border:0; border-radius:10px; color:inherit; box-shadow:0 12px 40px rgba(20,30,25,.28); }
+  dialog::backdrop { background:rgba(20,30,25,.5); }
+  dialog h2 { margin:0 0 8px; font-size:20px; }
+  dialog p { margin:0 0 24px; }
+  dialog div { display:flex; justify-content:flex-end; flex-wrap:wrap; gap:12px; }
+  #review { border-bottom:2px dashed #8a6d00; background:#fff7d6; padding:8px 24px; font-size:15px; display:flex; flex-wrap:wrap; gap:8px 16px; align-items:center; }
+  #review button { min-height:32px; padding:0 12px; border:1px solid #8a6d00; border-radius:4px; background:#fff; cursor:pointer; }
+  [hidden] { display:none !important; }
+  @media (max-width:760px) {
+    .top { padding:0 16px; }
+    .wrap { display:block; padding:16px 16px 152px; }
+    nav { margin-bottom:24px; border-bottom:1px solid var(--line); }
+    nav h2 { display:none; }
+    nav ul { display:flex; }
+    html { scroll-padding-bottom:168px; }
+    nav ul { flex-wrap:wrap; }
+    nav li { flex:1 1 auto; }
+    nav button { padding:0 4px; text-align:center; border-left:0; border-bottom:3px solid transparent; }
+    nav button[aria-current=page] { border-bottom-color:var(--brand); background:none; }
+    h1 { font-size:24px; }
+    .bar div { flex-wrap:wrap; padding:12px 16px; }
+    .bar p { flex-basis:100%; }
+    .bar .btn { flex:1; }
+  }
+  @media (max-width:360px) {
+    .top { height:auto; flex-wrap:wrap; gap:0 12px; padding:8px 16px; line-height:1.5; }
+  }
+  @media (prefers-reduced-motion:reduce) { * { transition:none !important; } }
+</style>
+</head>
+<body>
+<aside id="review" aria-label="Review controls, not part of the product" hidden>
+  <strong>Review</strong>
+  <button data-review="fail">Next save fails</button>
+  <button data-review="reset">Start again</button>
+  <span id="review-note" role="status"></span>
+</aside>
+<header class="top"><strong>Tidewater</strong><span>Oyster Bay rowing club</span></header>
+<div class="wrap">
+  <nav aria-label="Settings">
+    <h2>Settings</h2>
+    <ul>
+      <li><button data-page="profile">Profile</button></li>
+      <li><button data-page="alerts">Alerts</button></li>
+      <li><button data-page="security">Security</button></li>
+    </ul>
+  </nav>
+  <main id="main" tabindex="-1"></main>
+</div>
+<section class="bar" aria-label="Save changes"><div>
+  <p id="status" role="status"></p>
+  <button class="btn" id="cancel">Cancel</button>
+  <button class="btn main" id="save">Save changes</button>
+</div></section>
+<dialog id="ask" aria-labelledby="ask-title"><h2 id="ask-title"></h2><p id="ask-text"></p><div><button class="btn" id="ask-no"></button><button class="btn main" id="ask-yes"></button></div></dialog>
+<script>
+(function () {
+  const START = { name:'Ines Moreau', email:'ines@oysterbay.example', zone:'Europe/Lisbon', alerts:true, crew:true, weather:true, news:false, two:true };
+  const LABEL = { zone:[['Europe/Lisbon','Lisbon'],['Europe/Paris','Paris'],['America/New_York','New York']] };
+  const $ = id => document.getElementById(id);
+  let saved, draft, page, busy, devices, failNext, message, tone, wrong;
+  const dirty = () => JSON.stringify(saved) !== JSON.stringify(draft);
+  const field = (id, label, type, hint) => `<div class="field"><label for="${id}">${label}</label><input id="${id}" type="${type}" value="${draft[id].replace(/"/g,'&quot;')}" autocomplete="off"
+    ${wrong[id] ? `aria-invalid="true" aria-describedby="${id}-wrong"` : hint ? `aria-describedby="${id}-hint"` : ''}>${wrong[id] ? `<p class="wrong" id="${id}-wrong">${wrong[id]}</p>` : hint ? `<p class="hint" id="${id}-hint">${hint}</p>` : ''}</div>`;
+  const toggle = (id, label, text, off) => `<div class="row${off ? ' off' : ''}"><label for="${id}">${label}</label><input class="switch" type="checkbox" role="switch" id="${id}" aria-describedby="${id}-text" ${draft[id] ? 'checked' : ''} ${off ? 'disabled' : ''}><p id="${id}-text">${text}</p></div>`;
+  const PAGES = {
+    profile: () => `<h1>Profile</h1><p class="lead">Other members see your name. Only the club office sees your email address.</p>
+      <section class="group"><h2>About you</h2>${field('name','Full name','text')}${field('email','Email address','email','We send booking confirmations here.')}
+      <div class="field"><label for="zone">Time zone</label><select id="zone">${LABEL.zone.map(z => `<option value="${z[0]}" ${draft.zone === z[0] ? 'selected' : ''}>${z[1]}</option>`).join('')}</select></div></section>`,
+    alerts: () => `<h1>Alerts</h1><p class="lead">Choose what reaches your phone. Cancelled outings are always sent.</p>
+      <section class="group"><h2>On your phone</h2>${toggle('alerts','Send alerts','Turn off to stop all three kinds below.')}
+      ${toggle('crew','Crew changes','When somebody joins or leaves your boat.', !draft.alerts)}${toggle('weather','Wind and tide','The evening before, if the wind is above 5 Beaufort.', !draft.alerts)}${toggle('news','Club news','About twice a month.', !draft.alerts)}</section>`,
+    security: () => `<h1>Security</h1><p class="lead">Keep the boat keys and the member list to the people who need them.</p>
+      <section class="group"><h2>Sign-in</h2>${toggle('two','Ask for a code on new devices','We send the code to your email address.')}</section>
+      <section class="group"><h2>Devices</h2><div class="row"><span class="name">${devices > 1 ? 'This laptop and ' + (devices - 1) + ' other devices' : 'Only this laptop'}</span>
+      <p>${devices > 1 ? 'Last used: phone, today at 07:10; tablet, 3 January.' : 'Nobody else is signed in with your account.'}</p></div>
+      <button class="btn danger" id="signout" ${devices > 1 ? '' : 'disabled'}>Sign out other devices</button></section>`
+  };
+  function draw(focus) {
+    $('main').innerHTML = PAGES[page]();
+    document.querySelectorAll('nav button').forEach(b => b.dataset.page === page ? b.setAttribute('aria-current','page') : b.removeAttribute('aria-current'));
+    bar();
+    if (focus) $(focus).focus();
+  }
+  function bar() {
+    $('save').disabled = $('cancel').disabled = busy || !dirty();
+    $('save').textContent = busy ? 'Saving…' : tone === 'fail' ? 'Try again' : 'Save changes';
+    $('status').className = tone || ''; $('status').textContent = message || (dirty() ? 'You have changes that are not saved.' : '');
+    window.prototypeState = { page, dirty: dirty(), busy, tone: tone || 'none', devices, saved: { ...saved } };
+  }
+  function ask(title, text, no, yes) {
+    const from = document.activeElement;
+    $('ask-title').textContent = title; $('ask-text').textContent = text; $('ask-no').textContent = no; $('ask-yes').textContent = yes;
+    $('ask').showModal(); $('ask-no').focus();
+    return new Promise(done => { const end = v => { $('ask').close(); if (from && from.isConnected) from.focus(); done(v); };
+      $('ask-no').onclick = () => end(false); $('ask-yes').onclick = () => end(true); $('ask').oncancel = e => { e.preventDefault(); end(false); }; });
+  }
+  async function open(next) {
+    if (next === page) return;
+    if (dirty()) {
+      if (!await ask('Leave without saving?', 'Your changes on this page are lost if you go on.', 'Stay here', 'Discard changes')) return;
+      draft = { ...saved };
+    }
+    page = next; message = tone = ''; wrong = {}; history.replaceState(null, '', '#' + next); draw('main');
+  }
+  function save() {
+    wrong = {};
+    if (!draft.name.trim()) wrong.name = 'Enter your name.';
+    if (!/^\S+@\S+\.\S+$/.test(draft.email)) wrong.email = 'Enter an address such as name@example.com.';
+    if (Object.keys(wrong).length) { page = 'profile'; message = ''; tone = ''; return draw(Object.keys(wrong)[0]); }
+    busy = true; message = 'Saving your changes…'; tone = ''; bar();
+    setTimeout(() => {                                             // stands for the server, nothing is sent
+      busy = false;
+      if (failNext) { failNext = false; tone = 'fail'; message = 'Not saved: no connection. Your changes are still here.'; bar(); $('save').focus(); return; }
+      saved = { ...draft }; tone = 'ok'; message = 'Changes saved.'; draw();
+    }, 900);
+  }
+  function reset() {
+    saved = { ...START }; draft = { ...START }; page = ['profile','alerts','security'].includes(location.hash.slice(1)) ? location.hash.slice(1) : 'profile';
+    busy = false; devices = 3; failNext = /[?&]fail\b/.test(location.search); message = tone = ''; wrong = {}; $('review-note').textContent = ''; draw();
+  }
+  document.querySelector('nav').onclick = e => { const b = e.target.closest('button'); if (b) open(b.dataset.page); };
+  $('main').addEventListener('input', e => { const el = e.target; if (!(el.id in draft)) return;
+    draft[el.id] = el.type === 'checkbox' ? el.checked : el.value; message = tone = ''; el.id === 'alerts' ? draw('alerts') : bar(); });
+  $('main').addEventListener('click', async e => { if (e.target.id !== 'signout') return;
+    if (await ask('Sign out 2 other devices?', 'The phone and the tablet have to sign in again. This laptop stays signed in.', 'Keep signed in', 'Sign out')) { devices = 1; tone = 'ok'; message = 'Two devices signed out.'; draw(); } });
+  $('save').onclick = save;
+  $('cancel').onclick = () => { draft = { ...saved }; wrong = {}; tone = ''; message = 'Changes undone.'; draw('main'); };
+  if (/[?&]review\b/.test(location.search)) $('review').hidden = false;
+  $('review').onclick = e => { const w = e.target.dataset.review; if (w === 'reset') reset(); if (w === 'fail') { failNext = true; $('review-note').textContent = 'The next save will fail once.'; } };
+  reset();
+})();
+</script>
+</body>
+</html>

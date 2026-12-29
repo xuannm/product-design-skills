@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-28",
+ "model": "Claude Opus 5.6",
+ "markers": [
+  "A",
+  "B"
+ ],
+ "people": [],
+ "cases": [
+  "../../results/2026-12-28-fallback/cases.json"
+ ],
+ "sets": [
+  "development",
+  "held-out"
+ ],
+ "baseline": "before",
+ "comparisons": [
+  [
+   "after",
+   "before"
+  ]
+ ],
+ "configurations": {
+  "before": {
+   "role": "previous",
+   "description": "release 1.1.0, the library choosing by itself"
+  },
+  "after": {
+   "role": "router",
+   "description": "the libraries with the rules on missing things, commits 0daf240 (general) and f4d2b3f (vehicle), the library choosing by itself"
+  }
+ }
+}

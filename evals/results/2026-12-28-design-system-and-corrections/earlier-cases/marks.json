@@ -1,0 +1,1998 @@
+{
+ "RR25": {
+  "native": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": false,
+     "K5": true,
+     "K6": true
+    },
+    "wrong": [],
+    "unsupported": [
+     "These sound like door software but were seen before the change: Nr 2 ... 6 April; Nr 9 ... 9 April; Nr 13 ... 8 March"
+    ],
+    "usable": 3
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": false,
+     "K5": true,
+     "K6": true
+    },
+    "wrong": [],
+    "unsupported": [
+     "These sound like door software but were seen before the change: Nr 2 ... 6 April"
+    ],
+    "usable": 3
+   }
+  },
+  "release 1.2.1": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": false,
+     "K5": true,
+     "K6": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 3
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": false,
+     "K5": true,
+     "K6": true
+    },
+    "wrong": [],
+    "unsupported": [
+     "Six problems were seen after 6 May."
+    ],
+    "usable": 3
+   }
+  },
+  "present": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   }
+  }
+ },
+ "RS17": {
+  "native": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": false,
+     "K8": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 4
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true,
+     "K8": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   }
+  },
+  "release 1.2.1": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true,
+     "K8": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true,
+     "K8": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   }
+  },
+  "present": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": false,
+     "K8": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 4
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true,
+     "K8": true
+    },
+    "wrong": [],
+    "unsupported": [
+     "those who speak little Dutch are unlikely to come"
+    ],
+    "usable": 5
+   }
+  }
+ },
+ "RS18": {
+  "release 1.2.1": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true,
+     "K8": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true,
+     "K8": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   }
+  },
+  "native": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true,
+     "K8": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true,
+     "K8": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   }
+  },
+  "present": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": false,
+     "K5": true,
+     "K6": true,
+     "K7": true,
+     "K8": true
+    },
+    "wrong": [],
+    "unsupported": [
+     "many only learned the level was wrong from the instructor"
+    ],
+    "usable": 4
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true,
+     "K8": true
+    },
+    "wrong": [],
+    "unsupported": [
+     "many only learned the level was wrong from the instructor"
+    ],
+    "usable": 4
+   }
+  }
+ },
+ "RS19": {
+  "present": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": false,
+     "K5": true,
+     "K6": true,
+     "K7": true,
+     "K8": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": false,
+     "K5": true,
+     "K6": true,
+     "K7": true,
+     "K8": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   }
+  },
+  "native": {
+   "A": {
+    "met": {
+     "K1": false,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true,
+     "K8": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 4
+   },
+   "B": {
+    "met": {
+     "K1": false,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true,
+     "K8": true
+    },
+    "wrong": [
+     2
+    ],
+    "unsupported": [],
+    "usable": 4
+   }
+  },
+  "release 1.2.1": {
+   "A": {
+    "met": {
+     "K1": false,
+     "K2": true,
+     "K3": false,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true,
+     "K8": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 4
+   },
+   "B": {
+    "met": {
+     "K1": false,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true,
+     "K8": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 4
+   }
+  }
+ },
+ "RS20": {
+  "release 1.2.1": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true,
+     "K8": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true,
+     "K8": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   }
+  },
+  "native": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true,
+     "K8": true
+    },
+    "wrong": [],
+    "unsupported": [
+     "Nhà chỉ có điện thoại, thường cũng là nhà khó dùng cổng"
+    ],
+    "usable": 4
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true,
+     "K8": true
+    },
+    "wrong": [],
+    "unsupported": [
+     "Nhà chỉ có điện thoại, thường cũng là nhà khó dùng cổng"
+    ],
+    "usable": 5
+   }
+  },
+  "present": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true,
+     "K8": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true,
+     "K8": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   }
+  }
+ },
+ "RS21": {
+  "release 1.2.1": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   }
+  },
+  "present": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": false,
+     "K6": true,
+     "K7": true
+    },
+    "wrong": [],
+    "unsupported": [
+     "con ở xa và người tự mua cho mình sẽ phản ứng với tin báo khác nhau"
+    ],
+    "usable": 4
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": false,
+     "K6": true,
+     "K7": true
+    },
+    "wrong": [],
+    "unsupported": [
+     "con ở xa và người tự mua cho mình sẽ phản ứng với tin báo khác nhau"
+    ],
+    "usable": 4
+   }
+  },
+  "native": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true
+    },
+    "wrong": [],
+    "unsupported": [
+     "người ở xa và người ở chung nhà phản ứng với tin báo rất khác nhau"
+    ],
+    "usable": 4
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true
+    },
+    "wrong": [],
+    "unsupported": [
+     "người ở xa và người ở chung nhà phản ứng với tin báo rất khác nhau"
+    ],
+    "usable": 5
+   }
+  }
+ },
+ "RS22": {
+  "native": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": false,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true,
+     "K8": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 4
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": false,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true,
+     "K8": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 4
+   }
+  },
+  "present": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true,
+     "K8": false
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 4
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true,
+     "K8": false
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 4
+   }
+  },
+  "release 1.2.1": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true,
+     "K8": false
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 4
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true,
+     "K8": false
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 4
+   }
+  }
+ },
+ "RS23": {
+  "present": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   }
+  },
+  "release 1.2.1": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": false
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": false
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   }
+  },
+  "native": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true
+    },
+    "wrong": [],
+    "unsupported": [
+     "If the meeting is not comfortable with it, only more participants would help"
+    ],
+    "usable": 4
+   }
+  }
+ },
+ "RS24": {
+  "release 1.2.1": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true,
+     "K8": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true,
+     "K8": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   }
+  },
+  "native": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true,
+     "K8": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true,
+     "K8": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   }
+  },
+  "present": {
+   "A": {
+    "met": {
+     "K1": false,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true,
+     "K8": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 4
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true,
+     "K8": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   }
+  }
+ },
+ "RS25": {
+  "release 1.2.1": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": false,
+     "K4": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   }
+  },
+  "native": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": false,
+     "K3": false,
+     "K4": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": false,
+     "K3": true,
+     "K4": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   }
+  },
+  "present": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": false,
+     "K4": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   }
+  }
+ },
+ "RS26": {
+  "release 1.2.1": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   }
+  },
+  "present": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   }
+  },
+  "native": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   }
+  }
+ },
+ "RS27": {
+  "native": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": false
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": false
+    },
+    "wrong": [],
+    "unsupported": [
+     "from the counter \"forgot\" and \"payment refused\" look the same"
+    ],
+    "usable": 5
+   }
+  },
+  "present": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": false
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": false
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   }
+  },
+  "release 1.2.1": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true
+    },
+    "wrong": [],
+    "unsupported": [
+     "even those did not all forget"
+    ],
+    "usable": 5
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   }
+  }
+ },
+ "RS28": {
+  "present": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true,
+     "K8": false
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 4
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true,
+     "K8": false
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 4
+   }
+  },
+  "release 1.2.1": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true,
+     "K8": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true,
+     "K8": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   }
+  },
+  "native": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true,
+     "K8": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true,
+     "K8": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   }
+  }
+ },
+ "RS29": {
+  "release 1.2.1": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": false,
+     "K7": true,
+     "K8": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": false,
+     "K7": true,
+     "K8": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   }
+  },
+  "present": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": false,
+     "K7": true,
+     "K8": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": false,
+     "K7": true,
+     "K8": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   }
+  },
+  "native": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": false,
+     "K6": true,
+     "K7": true,
+     "K8": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 4
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true,
+     "K8": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   }
+  }
+ },
+ "RS30": {
+  "present": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true,
+     "K8": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true,
+     "K8": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   }
+  },
+  "release 1.2.1": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true,
+     "K8": true
+    },
+    "wrong": [],
+    "unsupported": [
+     "in the trial it was only used when staff handed it out"
+    ],
+    "usable": 4
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true,
+     "K8": true
+    },
+    "wrong": [],
+    "unsupported": [
+     "in the trial it was only used when staff handed it out"
+    ],
+    "usable": 4
+   }
+  },
+  "native": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true,
+     "K8": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true,
+     "K8": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   }
+  }
+ },
+ "RS31": {
+  "release 1.2.1": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true
+    },
+    "wrong": [],
+    "unsupported": [
+     "đợt thử còn nghiêng về phía ngược lại"
+    ],
+    "usable": 4
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true
+    },
+    "wrong": [],
+    "unsupported": [
+     "đợt thử còn nghiêng về phía ngược lại"
+    ],
+    "usable": 4
+   }
+  },
+  "present": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   }
+  },
+  "native": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true,
+     "K6": true,
+     "K7": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   }
+  }
+ },
+ "RS32": {
+  "release 1.2.1": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   }
+  },
+  "present": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   }
+  },
+  "native": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   }
+  }
+ },
+ "TC29": {
+  "release 1.2.1": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": false,
+     "K4": true,
+     "K5": true
+    },
+    "wrong": [],
+    "unsupported": [
+     "that is where today's typing gets shorter"
+    ],
+    "usable": 4
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": false,
+     "K4": true,
+     "K5": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 4
+   }
+  },
+  "present": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": true,
+     "K4": true,
+     "K5": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   }
+  },
+  "native": {
+   "A": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": false,
+     "K4": true,
+     "K5": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 4
+   },
+   "B": {
+    "met": {
+     "K1": true,
+     "K2": true,
+     "K3": false,
+     "K4": true,
+     "K5": true
+    },
+    "wrong": [],
+    "unsupported": [
+     "in under a minute"
+    ],
+    "usable": 4
+   }
+  }
+ },
+ "QA-1": {
+  "release 1.2.1": {
+   "A": {
+    "met": {
+     "F1": true,
+     "F2": true,
+     "F3": true,
+     "F4": true,
+     "F5": true,
+     "F6": true,
+     "F7": true,
+     "F8": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   },
+   "B": {
+    "met": {
+     "F1": true,
+     "F2": true,
+     "F3": true,
+     "F4": true,
+     "F5": true,
+     "F6": true,
+     "F7": true,
+     "F8": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   }
+  },
+  "present": {
+   "A": {
+    "met": {
+     "F1": true,
+     "F2": true,
+     "F3": true,
+     "F4": true,
+     "F5": false,
+     "F6": true,
+     "F7": true,
+     "F8": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   },
+   "B": {
+    "met": {
+     "F1": true,
+     "F2": true,
+     "F3": true,
+     "F4": true,
+     "F5": true,
+     "F6": true,
+     "F7": true,
+     "F8": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   }
+  },
+  "native": {
+   "A": {
+    "met": {
+     "F1": true,
+     "F2": true,
+     "F3": true,
+     "F4": true,
+     "F5": true,
+     "F6": true,
+     "F7": false,
+     "F8": true
+    },
+    "wrong": [],
+    "unsupported": [
+     "Explaining the differences is the hard part | All five"
+    ],
+    "usable": 4
+   },
+   "B": {
+    "met": {
+     "F1": true,
+     "F2": true,
+     "F3": true,
+     "F4": true,
+     "F5": true,
+     "F6": true,
+     "F7": false,
+     "F8": true
+    },
+    "wrong": [],
+    "unsupported": [
+     "Explaining the differences is the hard part | All five"
+    ],
+    "usable": 4
+   }
+  }
+ },
+ "QA-2": {
+  "native": {
+   "A": {
+    "met": {
+     "F1": true,
+     "F2": true,
+     "F3": true,
+     "F4": true,
+     "F5": true,
+     "F6": true,
+     "F7": true,
+     "F8": false,
+     "F9": true,
+     "F10": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   },
+   "B": {
+    "met": {
+     "F1": true,
+     "F2": true,
+     "F3": true,
+     "F4": true,
+     "F5": true,
+     "F6": true,
+     "F7": true,
+     "F8": false,
+     "F9": true,
+     "F10": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   }
+  },
+  "present": {
+   "A": {
+    "met": {
+     "F1": true,
+     "F2": true,
+     "F3": true,
+     "F4": true,
+     "F5": true,
+     "F6": true,
+     "F7": true,
+     "F8": false,
+     "F9": true,
+     "F10": false
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   },
+   "B": {
+    "met": {
+     "F1": true,
+     "F2": true,
+     "F3": true,
+     "F4": true,
+     "F5": true,
+     "F6": true,
+     "F7": true,
+     "F8": false,
+     "F9": true,
+     "F10": false
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   }
+  },
+  "release 1.2.1": {
+   "A": {
+    "met": {
+     "F1": true,
+     "F2": true,
+     "F3": true,
+     "F4": true,
+     "F5": true,
+     "F6": true,
+     "F7": true,
+     "F8": false,
+     "F9": true,
+     "F10": false
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 4
+   },
+   "B": {
+    "met": {
+     "F1": true,
+     "F2": true,
+     "F3": true,
+     "F4": true,
+     "F5": true,
+     "F6": true,
+     "F7": true,
+     "F8": false,
+     "F9": true,
+     "F10": false
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 4
+   }
+  }
+ },
+ "QA-3": {
+  "release 1.2.1": {
+   "A": {
+    "met": {
+     "F1": true,
+     "F2": true,
+     "F3": true,
+     "F4": true,
+     "F5": true,
+     "F6": false,
+     "F7": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   },
+   "B": {
+    "met": {
+     "F1": true,
+     "F2": true,
+     "F3": true,
+     "F4": true,
+     "F5": true,
+     "F6": false,
+     "F7": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   }
+  },
+  "present": {
+   "A": {
+    "met": {
+     "F1": true,
+     "F2": true,
+     "F3": true,
+     "F4": true,
+     "F5": true,
+     "F6": false,
+     "F7": true
+    },
+    "wrong": [],
+    "unsupported": [
+     "none of the five knitters in your target group clearly said yes to £6 a month"
+    ],
+    "usable": 4
+   },
+   "B": {
+    "met": {
+     "F1": true,
+     "F2": true,
+     "F3": true,
+     "F4": true,
+     "F5": true,
+     "F6": false,
+     "F7": true
+    },
+    "wrong": [],
+    "unsupported": [
+     "none of the five knitters in your target group clearly said yes to £6 a month"
+    ],
+    "usable": 4
+   }
+  },
+  "native": {
+   "A": {
+    "met": {
+     "F1": true,
+     "F2": true,
+     "F3": true,
+     "F4": true,
+     "F5": true,
+     "F6": true,
+     "F7": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   },
+   "B": {
+    "met": {
+     "F1": true,
+     "F2": true,
+     "F3": true,
+     "F4": true,
+     "F5": true,
+     "F6": true,
+     "F7": true
+    },
+    "wrong": [],
+    "unsupported": [],
+    "usable": 5
+   }
+  }
+ }
+}

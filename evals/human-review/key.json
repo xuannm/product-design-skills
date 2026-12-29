@@ -1,0 +1,38 @@
+{
+ "pair-1": {
+  "case": "design-tokens/dark-theme-across-files",
+  "round": "2026-12-27-round-2",
+  "report-1": "with-library",
+  "report-2": "without-library"
+ },
+ "pair-2": {
+  "case": "spec-traceability/returns-across-four-files",
+  "round": "2026-12-27-round-2",
+  "report-1": "with-library",
+  "report-2": "without-library"
+ },
+ "pair-3": {
+  "case": "states-and-feedback-design/orders-table",
+  "round": "2026-12-27",
+  "report-1": "with-library",
+  "report-2": "without-library"
+ },
+ "pair-4": {
+  "case": "mobile-app-audit/money-transfer-fintech",
+  "round": "2026-12-27",
+  "report-1": "without-library",
+  "report-2": "with-library"
+ },
+ "pair-5": {
+  "case": "usability-test-plan/fix-a-draft-plan",
+  "round": "2026-12-27",
+  "report-1": "without-library",
+  "report-2": "with-library"
+ },
+ "pair-6": {
+  "case": "ux-statistics/sus-and-times-recalculated",
+  "round": "2026-12-27-round-2",
+  "report-1": "without-library",
+  "report-2": "with-library"
+ }
+}

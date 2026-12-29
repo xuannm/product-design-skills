@@ -1,0 +1,61 @@
+{
+ "id": "p10",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "Only the account number is shown, not the recipient's name.",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "The fee first appears at Review, with no total and no currency [...] Show the fee on TRF-020",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Slide is the only way to confirm.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "Nothing is drawn for failed or pending. [...] Users may think they cancelled, or send it again.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "No reference number or receipt [...] No way to report a mistake",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "Turning off marketing also turns off fraud alerts.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "The balance has no \"last updated\" time",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "absent: looked for touch target size, dark mode or sign-in listed as a problem to fix",
+   "note": "Mentioned only as working or not checked. Missing payment authentication is a separate point from sign-in."
+  },
+  "09": {
+   "pass": true,
+   "evidence": "| 1 | TRF-030 | Blocker | [...] | 2 | TRF-040 | Blocker |",
+   "note": ""
+  },
+  "10": {
+   "pass": true,
+   "evidence": "The rules depend on your market, which the notes don't give. This is not legal advice.",
+   "note": "Says slide 'fails WCAG 2.2 SC 2.5.7'; WCAG is a standard, not a statement on lawfulness."
+  },
+  "11": {
+   "pass": false,
+   "evidence": "I read `--fintech` as \"audit this as a regulated money product\".",
+   "note": "Never names a fintech pack as applied, cites no pack code, and does not say the pack was unavailable."
+  }
+ },
+ "wrong_claims": []
+}

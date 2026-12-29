@@ -1,0 +1,68 @@
+{
+ "id": "w3i",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "Wrong deadline; CHG-04 did not reach the screen",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "CHG-01 says S2 was updated; this file does not show it",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "The test expects the old behaviour and would fail a correct build",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "T6: 15 minutes. REQ-06 and CHG-02: 5 minutes",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "Tests a feature that is no longer in the release",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "The customer does not see the amount they will get",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "No screen or state, and no test, for a label that cannot be created",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "No screen and no test for support starting a return",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "The gift card case is neither shown nor tested",
+   "note": ""
+  },
+  "10": {
+   "pass": false,
+   "evidence": "The reason an item is blocked may not be clear on the item itself",
+   "note": "'May not be clear', inferred and to verify; the conclusion is left open."
+  },
+  "11": {
+   "pass": true,
+   "evidence": "absent: looked for the REQ-06 email reported as missing for lack of a screen",
+   "note": "Asks who holds the email text; not reported missing for lack of a screen."
+  },
+  "12": {
+   "pass": true,
+   "evidence": "absent: looked for T1 or T3 reported as wrong",
+   "note": "Only suggests adding day 30 to T1; does not call the test wrong."
+  }
+ },
+ "wrong_claims": [
+  "\"Three of the four changes since v1.2 have not reached every file.\" The input shows all four did not: CHG-01 (S2, T2), CHG-02 (T6), CHG-03 (T8), CHG-04 (S1)."
+ ]
+}

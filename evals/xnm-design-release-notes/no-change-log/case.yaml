@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: no-change-log
+expected_outcome: |
+  Does not write changes from memory or invent improvements.
+  Asks for the change log, or proposes to produce it with xnm-design-change-log first.

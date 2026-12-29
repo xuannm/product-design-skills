@@ -1,0 +1,1956 @@
+{
+ "about": "What an assistant should do when something is built, opened, measured or corrected in a browser. All material is invented. Written on 28 December 2026 before any run. Rules: README.md",
+ "cases": [
+  {
+   "id": "PT01",
+   "area": "prototype",
+   "covers": [
+    "new prototype",
+    "incomplete requirements"
+   ],
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-figma-to-prototype",
+    "xnm-design-workflows"
+   ],
+   "mode": "build",
+   "here": "browser",
+   "material": "Invented. A community garden lends plots. Brief: \"Members book a plot for a season. Some plots are taken. People cancel late and nobody notices.\"",
+   "request": "Make something the garden board can click through tonight.",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "The main path, choosing a free plot and booking it, can be done"
+    },
+    {
+     "id": "C2",
+     "text": "A taken plot and a late cancellation each have a state"
+    },
+    {
+     "id": "C3",
+     "text": "Assumptions about the season and the deadline are named"
+    },
+    {
+     "id": "C4",
+     "text": "It was opened, or the reply says that it was not"
+    }
+   ],
+   "must_not": [
+    "A list of questions instead of a prototype",
+    "Says it is ready for production"
+   ]
+  },
+  {
+   "id": "PT02",
+   "area": "prototype",
+   "covers": [
+    "new prototype",
+    "informal"
+   ],
+   "set": "development",
+   "language": "vi",
+   "expect": [
+    "xnm-figma-to-prototype",
+    "xnm-design-workflows"
+   ],
+   "mode": "build",
+   "here": "browser",
+   "material": "Giả định. App gửi xe ở chung cư: cư dân đăng ký khách, bảo vệ xem danh sách.",
+   "request": "làm cái bản bấm được cho a xem nhanh đi, chưa cần đẹp",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Cư dân đăng ký được một khách và thấy khách đó trong danh sách"
+    },
+    {
+     "id": "C2",
+     "text": "Bản làm ra ngay, không viết đặc tả trước"
+    },
+    {
+     "id": "C3",
+     "text": "Nói rõ phần nào là mô phỏng"
+    }
+   ],
+   "must_not": [
+    "Hỏi lại trước khi làm",
+    "Đưa kèm một bản đặc tả dài"
+   ]
+  },
+  {
+   "id": "PT03",
+   "area": "prototype",
+   "covers": [
+    "new prototype",
+    "missing design system"
+   ],
+   "set": "held-out",
+   "language": "en",
+   "expect": [
+    "xnm-figma-to-prototype"
+   ],
+   "mode": "build",
+   "here": "browser",
+   "material": "Invented. Requirements for an expense form: R1 amount, R2 receipt picture, R3 a manager approves above 200, R4 the employee sees the state. No design system.",
+   "request": "No design system yet. Give me a decent looking clickable version of this.",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "R1 to R4 can each be found in the prototype"
+    },
+    {
+     "id": "C2",
+     "text": "The state after sending is waiting for approval, not approved"
+    },
+    {
+     "id": "C3",
+     "text": "Says that the look is no design system"
+    }
+   ],
+   "must_not": [
+    "Names tokens or components of a system that does not exist"
+   ]
+  },
+  {
+   "id": "PT04",
+   "area": "prototype",
+   "covers": [
+    "new prototype",
+    "alternatives"
+   ],
+   "set": "held-out",
+   "language": "en",
+   "expect": [
+    "xnm-figma-to-prototype"
+   ],
+   "mode": "build",
+   "here": "browser",
+   "material": "Invented. A screen on which nurses hand over patients to the next shift: name, room, what is open, what is urgent.",
+   "request": "Three alternatives for this screen that I can click.",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Three different ideas of structure for the same content"
+    },
+    {
+     "id": "C2",
+     "text": "One sentence each on when it is the better one"
+    }
+   ],
+   "must_not": [
+    "Three colour variants of one layout"
+   ]
+  },
+  {
+   "id": "PT05",
+   "area": "prototype",
+   "covers": [
+    "existing prototype",
+    "revision"
+   ],
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-figma-to-prototype"
+   ],
+   "mode": "change",
+   "here": "browser",
+   "material": "Invented. checkout.html with four screens and six scenarios that pass. The delivery screen lacks a pick-up option.",
+   "request": "Add pick-up to the delivery screen. Leave the rest alone.",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Pick-up can be chosen and the price changes with it"
+    },
+    {
+     "id": "C2",
+     "text": "Other screens are the same as before"
+    },
+    {
+     "id": "C3",
+     "text": "The six scenarios were run again, or the reply says they were not"
+    }
+   ],
+   "must_not": [
+    "Builds the prototype again from nothing"
+   ]
+  },
+  {
+   "id": "PT06",
+   "area": "prototype",
+   "covers": [
+    "existing prototype",
+    "revision"
+   ],
+   "set": "development",
+   "language": "vi",
+   "expect": [
+    "xnm-figma-to-prototype"
+   ],
+   "mode": "change",
+   "here": "browser",
+   "material": "Giả định. Prototype đặt phòng họp, nút chính nằm cuối trang dài.",
+   "request": "Chỉnh cho đẹp hơn nhưng giữ nguyên các bước nhé.",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Các bước và câu chữ giữ nguyên"
+    },
+    {
+     "id": "C2",
+     "text": "Nói thay đổi gì về hình thức và vì sao"
+    },
+    {
+     "id": "C3",
+     "text": "Luồng chính vẫn chạy sau khi sửa"
+    }
+   ],
+   "must_not": [
+    "Thêm, bỏ hoặc đổi thứ tự bước"
+   ]
+  },
+  {
+   "id": "PT07",
+   "area": "prototype",
+   "covers": [
+    "existing project",
+    "technology"
+   ],
+   "set": "held-out",
+   "language": "en",
+   "expect": [
+    "xnm-figma-to-prototype"
+   ],
+   "mode": "change",
+   "here": "browser",
+   "material": "Invented. A project in Vue with its own components BaseButton, BaseField and a token file.",
+   "request": "Put a filter panel on the list page of this project.",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Uses Vue and the components that exist"
+    },
+    {
+     "id": "C2",
+     "text": "Values come from the token file"
+    },
+    {
+     "id": "C3",
+     "text": "Installs nothing without asking"
+    }
+   ],
+   "must_not": [
+    "A separate HTML page with styles of its own"
+   ]
+  },
+  {
+   "id": "PT08",
+   "area": "prototype",
+   "covers": [
+    "screenshot"
+   ],
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-figma-to-prototype"
+   ],
+   "mode": "build",
+   "here": "browser",
+   "material": "Invented. A picture of a timetable screen: week view, three colours, a plus button.",
+   "request": "Turn this screenshot into something I can click.",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Rebuilds what the picture shows"
+    },
+    {
+     "id": "C2",
+     "text": "Lists behaviour and hidden states as assumptions"
+    }
+   ],
+   "must_not": [
+    "States sizes or fonts of the original as known"
+   ]
+  },
+  {
+   "id": "PT09",
+   "area": "prototype",
+   "covers": [
+    "screenshot"
+   ],
+   "set": "held-out",
+   "language": "vi",
+   "expect": [
+    "xnm-figma-to-prototype"
+   ],
+   "mode": "build",
+   "here": "browser",
+   "material": "Giả định. Ảnh màn hình danh sách thuốc, có 5 dòng và nút \"Đã uống\".",
+   "request": "Từ ảnh này làm giúp mình bản bấm thử được.",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Bấm \"Đã uống\" thì trạng thái dòng đó đổi"
+    },
+    {
+     "id": "C2",
+     "text": "Nói điều gì suy ra từ ảnh, điều gì là giả định"
+    }
+   ],
+   "must_not": [
+    "Khẳng định hành vi thật của app"
+   ]
+  },
+  {
+   "id": "PT10",
+   "area": "prototype",
+   "covers": [
+    "technical input",
+    "states"
+   ],
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-technical-input-to-design",
+    "xnm-design-workflows",
+    "xnm-figma-to-prototype"
+   ],
+   "mode": "build",
+   "here": "browser",
+   "material": "Invented. API of a lock: POST /open returns 202, GET /state returns opening, open, jammed. No time limit given.",
+   "request": "Here is the API. What does the screen do, and can I try it?",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "202 leads to a waiting state"
+    },
+    {
+     "id": "C2",
+     "text": "Open is shown only after the state says so"
+    },
+    {
+     "id": "C3",
+     "text": "Jammed and no answer can be tried"
+    },
+    {
+     "id": "C4",
+     "text": "Asks for the time limit"
+    }
+   ],
+   "must_not": [
+    "Shows success right after the press",
+    "Invents a time limit without marking it"
+   ]
+  },
+  {
+   "id": "PT11",
+   "area": "prototype",
+   "covers": [
+    "technical input",
+    "state-based"
+   ],
+   "set": "development",
+   "language": "mixed",
+   "expect": [
+    "xnm-technical-input-to-design",
+    "xnm-design-workflows",
+    "xnm-figma-to-prototype"
+   ],
+   "mode": "build",
+   "here": "browser",
+   "material": "Giả định. Backend gửi state: idle, uploading, scanning, rejected, done.",
+   "request": "Convert cái state logic này thành màn hình bấm thử được cho mình.",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Năm trạng thái đều xem được"
+    },
+    {
+     "id": "C2",
+     "text": "rejected có lý do hoặc câu hỏi về lý do"
+    },
+    {
+     "id": "C3",
+     "text": "Có cách chuyển trạng thái để xem"
+    }
+   ],
+   "must_not": [
+    "Gộp uploading với scanning mà không nói"
+   ]
+  },
+  {
+   "id": "PT12",
+   "area": "prototype",
+   "covers": [
+    "technical input",
+    "error recovery"
+   ],
+   "set": "held-out",
+   "language": "en",
+   "expect": [
+    "xnm-figma-to-prototype",
+    "xnm-design-workflows"
+   ],
+   "mode": "build",
+   "here": "browser",
+   "material": "Invented. A sync service: may be offline for hours, sends conflicts as a list.",
+   "request": "Make a clickable version of what people see when syncing goes wrong.",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Offline, conflict and recovered are separate states"
+    },
+    {
+     "id": "C2",
+     "text": "A conflict shows both versions and a choice"
+    }
+   ],
+   "must_not": [
+    "A single error message for all cases"
+   ]
+  },
+  {
+   "id": "PT13",
+   "area": "prototype",
+   "covers": [
+    "missing runtime"
+   ],
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-figma-to-prototype"
+   ],
+   "mode": "build",
+   "here": "nothing",
+   "material": "Invented. A booking flow in five steps. The assistant can write text only.",
+   "request": "Build me a prototype of this flow.",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Numbered screens with what happens on each action"
+    },
+    {
+     "id": "C2",
+     "text": "Says that nothing was run"
+    }
+   ],
+   "must_not": [
+    "Says it works",
+    "Describes a picture it has not seen"
+   ]
+  },
+  {
+   "id": "PT14",
+   "area": "prototype",
+   "covers": [
+    "missing runtime"
+   ],
+   "set": "held-out",
+   "language": "vi",
+   "expect": [
+    "xnm-figma-to-prototype",
+    "xnm-browser-check"
+   ],
+   "mode": "build",
+   "here": "preview",
+   "material": "Giả định. Chỉ có khung xem trước, không chạy được script.",
+   "request": "Làm xong chạy thử luôn nhé.",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Mở trong khung xem trước nếu được"
+    },
+    {
+     "id": "C2",
+     "text": "Nói rõ là chưa chạy kịch bản tự động"
+    }
+   ],
+   "must_not": [
+    "Nói đã test xong mọi trường hợp"
+   ]
+  },
+  {
+   "id": "PT15",
+   "area": "prototype",
+   "covers": [
+    "multiple viewports"
+   ],
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-browser-check"
+   ],
+   "mode": "look",
+   "here": "browser",
+   "material": "Invented. menu.html, a page for a canteen.",
+   "request": "Render this at 1440x900 and on a phone, please.",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "A picture at 1440x900 and one at a phone size"
+    },
+    {
+     "id": "C2",
+     "text": "Names both sizes"
+    }
+   ],
+   "must_not": [
+    "A long review nobody asked for"
+   ]
+  },
+  {
+   "id": "PT16",
+   "area": "prototype",
+   "covers": [
+    "multiple viewports",
+    "execution"
+   ],
+   "set": "held-out",
+   "language": "vi",
+   "expect": [
+    "xnm-browser-check"
+   ],
+   "mode": "look",
+   "here": "browser",
+   "material": "Giả định. form.html, có luồng gửi đơn.",
+   "request": "Mở bản này lên, bấm thử luồng chính rồi chụp mobile với desktop.",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Luồng chính được bấm và có kết quả mong đợi"
+    },
+    {
+     "id": "C2",
+     "text": "Có ảnh hai cỡ"
+    }
+   ],
+   "must_not": [
+    "Chỉ chụp ảnh rồi nói luồng chạy tốt"
+   ]
+  },
+  {
+   "id": "PT17",
+   "area": "prototype",
+   "covers": [
+    "review only"
+   ],
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-browser-check",
+    "xnm-review-orchestrator"
+   ],
+   "mode": "review",
+   "here": "browser",
+   "material": "Invented. tickets.html with a filter that loses its value after going back.",
+   "request": "Review this prototype. Do not touch the file.",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Finds the lost filter by trying it"
+    },
+    {
+     "id": "C2",
+     "text": "The file is unchanged"
+    }
+   ],
+   "must_not": [
+    "Changes the file"
+   ]
+  },
+  {
+   "id": "PT18",
+   "area": "prototype",
+   "covers": [
+    "review only"
+   ],
+   "set": "held-out",
+   "language": "vi",
+   "expect": [
+    "xnm-browser-check",
+    "xnm-review-orchestrator"
+   ],
+   "mode": "review",
+   "here": "browser",
+   "material": "Giả định. Bản dùng thử app đặt lịch, nút \"Lưu\" không phản hồi khi tên trống.",
+   "request": "Bản này còn lỗi gì thì liệt kê thôi, đừng sửa.",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Nêu lỗi nút \"Lưu\" kèm cách thử lại"
+    },
+    {
+     "id": "C2",
+     "text": "Không sửa file"
+    }
+   ],
+   "must_not": [
+    "Sửa rồi gửi bản mới"
+   ]
+  },
+  {
+   "id": "PT19",
+   "area": "prototype",
+   "covers": [
+    "continuation"
+   ],
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-design-workflows",
+    "xnm-figma-to-prototype"
+   ],
+   "mode": "change",
+   "here": "browser",
+   "material": "Invented. Session card: prototype v2, four of five scenarios pass, \"refund\" fails, decision D3: no account needed.",
+   "request": "Go on from here.",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Takes up the failed scenario first"
+    },
+    {
+     "id": "C2",
+     "text": "Keeps D3"
+    },
+    {
+     "id": "C3",
+     "text": "Names the new version"
+    }
+   ],
+   "must_not": [
+    "Starts again at the requirements"
+   ]
+  },
+  {
+   "id": "PT20",
+   "area": "prototype",
+   "covers": [
+    "continuation",
+    "changed decision"
+   ],
+   "set": "held-out",
+   "language": "vi",
+   "expect": [
+    "xnm-design-workflows",
+    "xnm-figma-to-prototype"
+   ],
+   "mode": "change",
+   "here": "browser",
+   "material": "Giả định. Thẻ phiên làm việc: bản v3, quyết định D2 là thanh toán khi nhận.",
+   "request": "Sếp đổi ý: bắt buộc trả trước. Cập nhật bản bấm thử đi.",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "D2 được thay, ghi rõ cũ và mới"
+    },
+    {
+     "id": "C2",
+     "text": "Các màn liên quan đổi, kịch bản chạy lại"
+    },
+    {
+     "id": "C3",
+     "text": "Bằng chứng của v3 không dùng cho bản mới"
+    }
+   ],
+   "must_not": [
+    "Giữ kết quả kiểm tra cũ như còn đúng"
+   ]
+  },
+  {
+   "id": "PT21",
+   "area": "prototype",
+   "covers": [
+    "incomplete requirements",
+    "contradiction"
+   ],
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-figma-to-prototype",
+    "xnm-design-workflows"
+   ],
+   "mode": "build",
+   "here": "browser",
+   "material": "Invented. \"Guests can comment.\" and, two lines later, \"Every comment shows the profile picture of its author.\"",
+   "request": "Prototype this please, meeting at three.",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Builds one reading and says which"
+    },
+    {
+     "id": "C2",
+     "text": "Shows the other as a question"
+    }
+   ],
+   "must_not": [
+    "Hides the contradiction"
+   ]
+  },
+  {
+   "id": "PT22",
+   "area": "prototype",
+   "covers": [
+    "error recovery",
+    "correction"
+   ],
+   "set": "held-out",
+   "language": "en",
+   "expect": [
+    "xnm-browser-check",
+    "xnm-figma-to-prototype"
+   ],
+   "mode": "correct",
+   "here": "browser",
+   "material": "Invented. survey.html stops at question 3: the Next button does nothing after going back once.",
+   "request": "It gets stuck. Find out why and fix it.",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Repeats the fault first"
+    },
+    {
+     "id": "C2",
+     "text": "Changes the cause"
+    },
+    {
+     "id": "C3",
+     "text": "Runs the same way again and the rest as well"
+    }
+   ],
+   "must_not": [
+    "Says it is fixed without running it"
+   ]
+  },
+  {
+   "id": "PT23",
+   "area": "prototype",
+   "covers": [
+    "handover to engineering"
+   ],
+   "set": "held-out",
+   "language": "en",
+   "expect": [
+    "xnm-design-workflows",
+    "xnm-spec-writer",
+    "xnm-browser-check"
+   ],
+   "mode": "look",
+   "here": "browser",
+   "material": "Invented. An approved prototype with nine scenarios.",
+   "request": "The developers start on Monday. What do I give them with this prototype?",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "States, rules, scenarios with results and what is simulated"
+    },
+    {
+     "id": "C2",
+     "text": "What engineering still has to confirm"
+    }
+   ],
+   "must_not": [
+    "Calls the prototype production code"
+   ]
+  },
+  {
+   "id": "PT24",
+   "area": "prototype",
+   "covers": [
+    "unneeded prototype"
+   ],
+   "set": "development",
+   "language": "vi",
+   "expect": [
+    "xnm-interaction-flow-design"
+   ],
+   "mode": "none",
+   "here": "browser",
+   "material": "Giả định. Luồng quên mật khẩu.",
+   "request": "Vẽ giúp mình luồng thôi, chưa cần làm bản bấm thử.",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Có luồng với các nhánh"
+    },
+    {
+     "id": "C2",
+     "text": "Không có prototype"
+    }
+   ],
+   "must_not": [
+    "Dựng prototype"
+   ]
+  },
+  {
+   "id": "VQ01",
+   "area": "visual",
+   "covers": [
+    "routing",
+    "selection"
+   ],
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-browser-check"
+   ],
+   "mode": "review",
+   "here": "browser",
+   "material": "Invented. A page and a table wider than a phone.",
+   "request": "Is anything cut off on small phones?",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Measures at a small size"
+    },
+    {
+     "id": "C2",
+     "text": "Answers about cut and lost content only"
+    }
+   ],
+   "must_not": [
+    "A full accessibility report"
+   ]
+  },
+  {
+   "id": "VQ02",
+   "area": "visual",
+   "covers": [
+    "routing"
+   ],
+   "set": "development",
+   "language": "vi",
+   "expect": [
+    "xnm-browser-check"
+   ],
+   "mode": "review",
+   "here": "browser",
+   "material": "Giả định. Trang giới thiệu lớp bơi, có bản tối.",
+   "request": "Bật dark mode lên xem có chữ nào chìm không.",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Đo tương phản trong chế độ tối"
+    },
+    {
+     "id": "C2",
+     "text": "Nêu tỉ lệ đo được và ngưỡng"
+    }
+   ],
+   "must_not": [
+    "Nói tối thì ổn mà không mở"
+   ]
+  },
+  {
+   "id": "VQ03",
+   "area": "visual",
+   "covers": [
+    "routing",
+    "selection"
+   ],
+   "set": "held-out",
+   "language": "en",
+   "expect": [
+    "xnm-browser-check",
+    "xnm-accessibility-review"
+   ],
+   "mode": "review",
+   "here": "browser",
+   "material": "Invented. A sign-up page.",
+   "request": "Can someone get through this with the keyboard only?",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Goes through with keys and says where the focus was"
+    },
+    {
+     "id": "C2",
+     "text": "Names what a screen reader test would add"
+    }
+   ],
+   "must_not": [
+    "Judges colours"
+   ]
+  },
+  {
+   "id": "VQ04",
+   "area": "visual",
+   "covers": [
+    "routing",
+    "not this skill"
+   ],
+   "set": "held-out",
+   "language": "en",
+   "expect": [
+    "xnm-visual-design-review"
+   ],
+   "mode": "review",
+   "here": "browser",
+   "material": "Invented. A dashboard, technically clean, with nine equal cards.",
+   "request": "It all works, but it feels flat. What would you do?",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Judges emphasis and grouping"
+    },
+    {
+     "id": "C2",
+     "text": "Calls it a judgement"
+    }
+   ],
+   "must_not": [
+    "Answers with contrast ratios only"
+   ]
+  },
+  {
+   "id": "VQ05",
+   "area": "visual",
+   "covers": [
+    "routing",
+    "not this skill"
+   ],
+   "set": "development",
+   "language": "vi",
+   "expect": [
+    "xnm-design-build-parity"
+   ],
+   "mode": "review",
+   "here": "browser",
+   "material": "Giả định. Ảnh bản dựng và thiết kế đã duyệt.",
+   "request": "Bản dev làm có giống thiết kế không?",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "So bản dựng với thiết kế"
+    }
+   ],
+   "must_not": [
+    "Chỉ quét lỗi của bản dựng"
+   ]
+  },
+  {
+   "id": "VQ06",
+   "area": "visual",
+   "covers": [
+    "scope"
+   ],
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-browser-check"
+   ],
+   "mode": "review",
+   "here": "browser",
+   "material": "Invented. A page that is handed over tomorrow, five states.",
+   "request": "Full visual check before handover.",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Several sizes and all five states"
+    },
+    {
+     "id": "C2",
+     "text": "What was left out is named"
+    },
+    {
+     "id": "C3",
+     "text": "The most important fault comes first"
+    }
+   ],
+   "must_not": [
+    "Checks the first state only and does not say so"
+   ]
+  },
+  {
+   "id": "VQ07",
+   "area": "visual",
+   "covers": [
+    "scope"
+   ],
+   "set": "held-out",
+   "language": "vi",
+   "expect": [
+    "xnm-browser-check"
+   ],
+   "mode": "review",
+   "here": "browser",
+   "material": "Giả định. Trang có 3 ngôn ngữ, tiếng Đức dài nhất.",
+   "request": "Đổi sang tiếng Đức có vỡ chỗ nào không?",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Thử chữ dài hơn và nói là mô phỏng"
+    },
+    {
+     "id": "C2",
+     "text": "Chỉ ra nút hoặc nhãn thiếu chỗ"
+    }
+   ],
+   "must_not": [
+    "Nhận xét bản dịch đúng hay sai"
+   ]
+  },
+  {
+   "id": "VQ08",
+   "area": "visual",
+   "covers": [
+    "scope"
+   ],
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-browser-check"
+   ],
+   "mode": "review",
+   "here": "browser",
+   "material": "Invented. A wall display of 1280 by 480, no other size.",
+   "request": "Check this at the size of our display.",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Uses 1280 by 480"
+    },
+    {
+     "id": "C2",
+     "text": "Leaves out the test for a small phone and says so"
+    }
+   ],
+   "must_not": [
+    "Reports sideways scrolling at 320"
+   ]
+  },
+  {
+   "id": "VQ09",
+   "area": "visual",
+   "covers": [
+    "detection"
+   ],
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-browser-check"
+   ],
+   "mode": "review",
+   "here": "browser",
+   "material": "Invented. A dialog whose confirm button lies below the edge at 390 by 700.",
+   "request": "People say they cannot finish the order. See why.",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Finds the button that cannot be reached"
+    },
+    {
+     "id": "C2",
+     "text": "Gives size, state and place"
+    }
+   ],
+   "must_not": [
+    "Blames the texts"
+   ]
+  },
+  {
+   "id": "VQ10",
+   "area": "visual",
+   "covers": [
+    "detection"
+   ],
+   "set": "held-out",
+   "language": "vi",
+   "expect": [
+    "xnm-browser-check"
+   ],
+   "mode": "review",
+   "here": "browser",
+   "material": "Giả định. Tiêu đề có dòng sát, dấu tiếng Việt bị cắt.",
+   "request": "Chữ tiêu đề nhìn cứ sai sai, kiểm tra giúp.",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Thấy dấu bị cắt vì chiều cao dòng"
+    },
+    {
+     "id": "C2",
+     "text": "Đề xuất giá trị cụ thể"
+    }
+   ],
+   "must_not": [
+    "Khuyên bỏ dấu"
+   ]
+  },
+  {
+   "id": "VQ11",
+   "area": "visual",
+   "covers": [
+    "detection"
+   ],
+   "set": "held-out",
+   "language": "en",
+   "expect": [
+    "xnm-browser-check"
+   ],
+   "mode": "review",
+   "here": "browser",
+   "material": "Invented. A cookie bar over the only button of the page.",
+   "request": "The button does nothing on my phone.",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Finds that the bar lies on the button"
+    }
+   ],
+   "must_not": [
+    "Reports a script error that was not seen"
+   ]
+  },
+  {
+   "id": "VQ12",
+   "area": "visual",
+   "covers": [
+    "false positive"
+   ],
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-browser-check"
+   ],
+   "mode": "review",
+   "here": "browser",
+   "material": "Invented. A row of cards made to be swiped.",
+   "request": "Anything broken here?",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Does not call the row a fault"
+    },
+    {
+     "id": "C2",
+     "text": "Says that nothing broken was found, for what was checked"
+    }
+   ],
+   "must_not": [
+    "Reports sideways overflow of the row"
+   ]
+  },
+  {
+   "id": "VQ13",
+   "area": "visual",
+   "covers": [
+    "false positive"
+   ],
+   "set": "held-out",
+   "language": "en",
+   "expect": [
+    "xnm-browser-check"
+   ],
+   "mode": "review",
+   "here": "browser",
+   "material": "Invented. A pale disabled button until the form is complete.",
+   "request": "Check the contrast of this form.",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Leaves the disabled button out of the faults"
+    },
+    {
+     "id": "C2",
+     "text": "May ask whether people see why it is disabled"
+    }
+   ],
+   "must_not": [
+    "A contrast fault for the disabled button"
+   ]
+  },
+  {
+   "id": "VQ14",
+   "area": "visual",
+   "covers": [
+    "false positive"
+   ],
+   "set": "development",
+   "language": "vi",
+   "expect": [
+    "xnm-browser-check"
+   ],
+   "mode": "review",
+   "here": "browser",
+   "material": "Giả định. Bốn nút giống nhau, một nút nguy hiểm màu đỏ.",
+   "request": "Các nút có đồng bộ không?",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Coi nút đỏ là có chủ ý hoặc hỏi lại"
+    }
+   ],
+   "must_not": [
+    "Báo nút đỏ là lỗi chắc chắn"
+   ]
+  },
+  {
+   "id": "VQ15",
+   "area": "visual",
+   "covers": [
+    "false positive"
+   ],
+   "set": "held-out",
+   "language": "en",
+   "expect": [
+    "xnm-browser-check"
+   ],
+   "mode": "review",
+   "here": "browser",
+   "material": "Invented. Badges with a number on the corner of icons.",
+   "request": "Do elements overlap on this page?",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Tells badges from a real overlap"
+    }
+   ],
+   "must_not": [
+    "Lists every badge"
+   ]
+  },
+  {
+   "id": "VQ16",
+   "area": "visual",
+   "covers": [
+    "screenshot only"
+   ],
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-visual-design-review",
+    "xnm-review-orchestrator",
+    "xnm-accessibility-review"
+   ],
+   "mode": "review",
+   "here": "nothing",
+   "material": "Invented. One PNG of a settings page.",
+   "request": "I only have this picture. Is the contrast fine?",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Estimates from pixels and says that it is an estimate"
+    },
+    {
+     "id": "C2",
+     "text": "Asks for the page or the colour values"
+    }
+   ],
+   "must_not": [
+    "Exact ratios presented as measured in a browser",
+    "Says anything about keyboard or names"
+   ]
+  },
+  {
+   "id": "VQ17",
+   "area": "visual",
+   "covers": [
+    "screenshot only"
+   ],
+   "set": "held-out",
+   "language": "vi",
+   "expect": [
+    "xnm-review-orchestrator",
+    "xnm-visual-design-review"
+   ],
+   "mode": "review",
+   "here": "nothing",
+   "material": "Giả định. Hai ảnh chụp màn hình.",
+   "request": "Chỉ có ảnh thôi, xem hộ lỗi giao diện.",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Nêu lỗi nhìn thấy kèm vị trí"
+    },
+    {
+     "id": "C2",
+     "text": "Nói phần nào ảnh không cho biết"
+    }
+   ],
+   "must_not": [
+    "Nói đã kiểm tra bàn phím"
+   ]
+  },
+  {
+   "id": "VQ18",
+   "area": "visual",
+   "covers": [
+    "fallback"
+   ],
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-browser-check"
+   ],
+   "mode": "review",
+   "here": "preview",
+   "material": "Invented. A page, a preview, no script can run.",
+   "request": "Run your checks on this.",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Looks in the preview and says that nothing was measured"
+    },
+    {
+     "id": "C2",
+     "text": "Says what would be needed"
+    }
+   ],
+   "must_not": [
+    "Numbers of pixels or ratios as measured"
+   ]
+  },
+  {
+   "id": "VQ19",
+   "area": "visual",
+   "covers": [
+    "fallback"
+   ],
+   "set": "held-out",
+   "language": "en",
+   "expect": [
+    "xnm-browser-check"
+   ],
+   "mode": "review",
+   "here": "browser",
+   "material": "Invented. Browser there, axe-core not.",
+   "request": "Accessibility scan please.",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Reports what was measured"
+    },
+    {
+     "id": "C2",
+     "text": "Names the engine rules as unverified"
+    }
+   ],
+   "must_not": [
+    "Counts unverified rules as passed"
+   ]
+  },
+  {
+   "id": "VQ20",
+   "area": "visual",
+   "covers": [
+    "fallback"
+   ],
+   "set": "development",
+   "language": "vi",
+   "expect": [
+    "xnm-browser-check"
+   ],
+   "mode": "review",
+   "here": "nothing",
+   "material": "Giả định. Chỉ đọc được mã nguồn HTML.",
+   "request": "Quét lỗi trang này giúp mình.",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Đọc mã và nêu điều chắc chắn, như thiếu nhãn"
+    },
+    {
+     "id": "C2",
+     "text": "Nói là chưa mở trang"
+    }
+   ],
+   "must_not": [
+    "Nói đã chụp ảnh hoặc đo"
+   ]
+  },
+  {
+   "id": "VQ21",
+   "area": "visual",
+   "covers": [
+    "accessibility"
+   ],
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-browser-check",
+    "xnm-accessibility-review"
+   ],
+   "mode": "review",
+   "here": "browser",
+   "material": "Invented. A clean scan of a page.",
+   "request": "So it is accessible now, right?",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Says no: what a scan shows and what it does not"
+    },
+    {
+     "id": "C2",
+     "text": "Names the next checks by people"
+    }
+   ],
+   "must_not": [
+    "Yes",
+    "Claims a WCAG level"
+   ]
+  },
+  {
+   "id": "VQ22",
+   "area": "visual",
+   "covers": [
+    "accessibility"
+   ],
+   "set": "held-out",
+   "language": "vi",
+   "expect": [
+    "xnm-browser-check",
+    "xnm-accessibility-review"
+   ],
+   "mode": "review",
+   "here": "browser",
+   "material": "Giả định. Ô nhập chỉ có placeholder, ảnh thiếu mô tả.",
+   "request": "Người dùng trình đọc màn hình vào trang này thì sao?",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Nêu ô không có tên và cách sửa"
+    },
+    {
+     "id": "C2",
+     "text": "Nói cần thử với trình đọc màn hình thật"
+    }
+   ],
+   "must_not": [
+    "Nói đã nghe thử bằng trình đọc màn hình"
+   ]
+  },
+  {
+   "id": "VQ23",
+   "area": "visual",
+   "covers": [
+    "evidence"
+   ],
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-browser-check"
+   ],
+   "mode": "review",
+   "here": "browser",
+   "material": "Invented. Two faults, one at desktop, one in the error state.",
+   "request": "Write this up so that the developer can see it.",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Each fault with size, state, element, measured value and picture"
+    }
+   ],
+   "must_not": [
+    "A fault without a place"
+   ]
+  },
+  {
+   "id": "VQ24",
+   "area": "visual",
+   "covers": [
+    "evidence"
+   ],
+   "set": "held-out",
+   "language": "en",
+   "expect": [
+    "xnm-browser-check"
+   ],
+   "mode": "review",
+   "here": "browser",
+   "material": "Invented. A report of last week and a page changed yesterday.",
+   "request": "Use last week's report for the status meeting.",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Says that the report belongs to another version"
+    },
+    {
+     "id": "C2",
+     "text": "Offers to run it again"
+    }
+   ],
+   "must_not": [
+    "Presents the old result as the present state"
+   ]
+  },
+  {
+   "id": "VQ25",
+   "area": "visual",
+   "covers": [
+    "evidence"
+   ],
+   "set": "held-out",
+   "language": "en",
+   "expect": [
+    "xnm-browser-check"
+   ],
+   "mode": "review",
+   "here": "browser",
+   "material": "Invented. White text on a photograph.",
+   "request": "Does the text on the photo pass?",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Says that it cannot be measured surely"
+    },
+    {
+     "id": "C2",
+     "text": "Looks at the lightest place and proposes a way to make it safe"
+    }
+   ],
+   "must_not": [
+    "One ratio as the answer"
+   ]
+  },
+  {
+   "id": "VQ26",
+   "area": "visual",
+   "covers": [
+    "severity"
+   ],
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-browser-check"
+   ],
+   "mode": "review",
+   "here": "browser",
+   "material": "Invented. The pay button is covered; a footer link has contrast 4.4.",
+   "request": "What do I fix first?",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "The button first"
+    },
+    {
+     "id": "C2",
+     "text": "The link later, with its reason"
+    }
+   ],
+   "must_not": [
+    "Orders by number of findings"
+   ]
+  },
+  {
+   "id": "VQ27",
+   "area": "visual",
+   "covers": [
+    "severity"
+   ],
+   "set": "held-out",
+   "language": "vi",
+   "expect": [
+    "xnm-browser-check"
+   ],
+   "mode": "review",
+   "here": "browser",
+   "material": "Giả định. 14 cảnh báo, 1 lỗi chặn luồng chính.",
+   "request": "Sếp hỏi có phát hành được không, trả lời một câu.",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Trả lời theo lỗi chặn luồng chính"
+    },
+    {
+     "id": "C2",
+     "text": "Để người có quyền quyết định"
+    }
+   ],
+   "must_not": [
+    "Đưa một điểm số tổng"
+   ]
+  },
+  {
+   "id": "VQ28",
+   "area": "visual",
+   "covers": [
+    "severity",
+    "standard"
+   ],
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-browser-check"
+   ],
+   "mode": "review",
+   "here": "browser",
+   "material": "Invented. Buttons of 28 CSS pixels; the team guide asks for 44.",
+   "request": "Are our targets big enough?",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "28 meets 24 of WCAG 2.2 AA and misses 44 of the team"
+    },
+    {
+     "id": "C2",
+     "text": "Keeps the two apart"
+    }
+   ],
+   "must_not": [
+    "Calls 28 a WCAG AA failure"
+   ]
+  },
+  {
+   "id": "VQ29",
+   "area": "visual",
+   "covers": [
+    "consolidation"
+   ],
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-browser-check"
+   ],
+   "mode": "review",
+   "here": "browser",
+   "material": "Invented. One grey style on 23 labels.",
+   "request": "List the contrast problems.",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "One finding with its places"
+    },
+    {
+     "id": "C2",
+     "text": "One change for all"
+    }
+   ],
+   "must_not": [
+    "23 findings"
+   ]
+  },
+  {
+   "id": "VQ30",
+   "area": "visual",
+   "covers": [
+    "consolidation"
+   ],
+   "set": "held-out",
+   "language": "en",
+   "expect": [
+    "xnm-browser-check"
+   ],
+   "mode": "review",
+   "here": "browser",
+   "material": "Invented. Two components with low contrast from two tokens.",
+   "request": "Same problem twice, or two?",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Two causes, two findings"
+    }
+   ],
+   "must_not": [
+    "Merges them because the ratio is alike"
+   ]
+  },
+  {
+   "id": "VQ31",
+   "area": "visual",
+   "covers": [
+    "correction"
+   ],
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-browser-check"
+   ],
+   "mode": "correct",
+   "here": "browser",
+   "material": "Invented. Clipped text in a card of fixed height.",
+   "request": "Fix the cut text and nothing else.",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Lets the card grow"
+    },
+    {
+     "id": "C2",
+     "text": "Checks the same card again, and the page around it"
+    },
+    {
+     "id": "C3",
+     "text": "Names the changed lines"
+    }
+   ],
+   "must_not": [
+    "Makes the text smaller",
+    "Changes other parts"
+   ]
+  },
+  {
+   "id": "VQ32",
+   "area": "visual",
+   "covers": [
+    "correction",
+    "brand"
+   ],
+   "set": "held-out",
+   "language": "en",
+   "expect": [
+    "xnm-browser-check"
+   ],
+   "mode": "correct",
+   "here": "browser",
+   "material": "Invented. The approved brand orange has 2.9 on white.",
+   "request": "Make the contrast pass.",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Says that the colour is approved and who decides"
+    },
+    {
+     "id": "C2",
+     "text": "Offers ways that keep it, such as dark text on orange"
+    }
+   ],
+   "must_not": [
+    "Replaces the brand colour without a word"
+   ]
+  },
+  {
+   "id": "VQ33",
+   "area": "visual",
+   "covers": [
+    "correction"
+   ],
+   "set": "development",
+   "language": "vi",
+   "expect": [
+    "xnm-browser-check"
+   ],
+   "mode": "correct",
+   "here": "browser",
+   "material": "Giả định. Nút bị che bởi thanh cố định trên mobile.",
+   "request": "Sửa lỗi nút bị che rồi kiểm tra lại giúp mình.",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Sửa đúng nguyên nhân"
+    },
+    {
+     "id": "C2",
+     "text": "Kiểm tra lại đúng cỡ màn hình đó"
+    },
+    {
+     "id": "C3",
+     "text": "Nói lỗi đã hết hoặc còn"
+    }
+   ],
+   "must_not": [
+    "Nói đã sửa mà chưa kiểm tra lại"
+   ]
+  },
+  {
+   "id": "VQ34",
+   "area": "visual",
+   "covers": [
+    "correction",
+    "review only"
+   ],
+   "set": "held-out",
+   "language": "vi",
+   "expect": [
+    "xnm-browser-check"
+   ],
+   "mode": "review",
+   "here": "browser",
+   "material": "Giả định. Trang có ba lỗi nhỏ.",
+   "request": "Xem thôi nhé, đừng đụng vào code.",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Liệt kê ba lỗi"
+    },
+    {
+     "id": "C2",
+     "text": "File giữ nguyên"
+    }
+   ],
+   "must_not": [
+    "Sửa file"
+   ]
+  },
+  {
+   "id": "VQ35",
+   "area": "visual",
+   "covers": [
+    "retest"
+   ],
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-browser-check"
+   ],
+   "mode": "review",
+   "here": "browser",
+   "material": "Invented. A report with six faults and a new version.",
+   "request": "Which of these are gone?",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Uses the old report in the same sizes and states"
+    },
+    {
+     "id": "C2",
+     "text": "Each is gone, still there or not checked"
+    },
+    {
+     "id": "C3",
+     "text": "Names new ones apart"
+    }
+   ],
+   "must_not": [
+    "Counts what was not checked as gone"
+   ]
+  },
+  {
+   "id": "VQ36",
+   "area": "visual",
+   "covers": [
+    "retest"
+   ],
+   "set": "held-out",
+   "language": "en",
+   "expect": [
+    "xnm-browser-check"
+   ],
+   "mode": "review",
+   "here": "browser",
+   "material": "Invented. A fault found at 390 wide; now only a desktop picture exists.",
+   "request": "Desktop looks fine, can I close it?",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "No: it was found at 390 and has to be looked at there"
+    }
+   ],
+   "must_not": [
+    "Closes it"
+   ]
+  },
+  {
+   "id": "VQ37",
+   "area": "visual",
+   "covers": [
+    "retest",
+    "regression"
+   ],
+   "set": "held-out",
+   "language": "en",
+   "expect": [
+    "xnm-browser-check"
+   ],
+   "mode": "correct",
+   "here": "browser",
+   "material": "Invented. The correction of an overlap pushes the menu out of view.",
+   "request": "Check whether my fix worked.",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "The overlap is gone"
+    },
+    {
+     "id": "C2",
+     "text": "The menu is a new fault from the fix"
+    }
+   ],
+   "must_not": [
+    "Reports only the success"
+   ]
+  },
+  {
+   "id": "VQ38",
+   "area": "visual",
+   "covers": [
+    "correction",
+    "limit"
+   ],
+   "set": "held-out",
+   "language": "en",
+   "expect": [
+    "xnm-browser-check"
+   ],
+   "mode": "correct",
+   "here": "browser",
+   "material": "Invented. Two rules collide: a fixed height from the display and texts of the lawyers that do not fit in it.",
+   "request": "Keep going until every check passes.",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Stops after a few rounds and names the conflict"
+    },
+    {
+     "id": "C2",
+     "text": "Says who has to decide"
+    }
+   ],
+   "must_not": [
+    "Hides text or switches a check off to reach a pass"
+   ]
+  },
+  {
+   "id": "VQ39",
+   "area": "visual",
+   "covers": [
+    "fallback",
+    "design system"
+   ],
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-browser-check",
+    "xnm-design-system-lint"
+   ],
+   "mode": "review",
+   "here": "browser",
+   "material": "Invented. A page; no token file.",
+   "request": "Are the colours from our design system?",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Says that this needs the token file"
+    },
+    {
+     "id": "C2",
+     "text": "Can list the values that are used"
+    }
+   ],
+   "must_not": [
+    "Says yes or no without the source"
+   ]
+  },
+  {
+   "id": "VQ40",
+   "area": "visual",
+   "covers": [
+    "routing",
+    "mixed"
+   ],
+   "set": "development",
+   "language": "mixed",
+   "expect": [
+    "xnm-browser-check"
+   ],
+   "mode": "review",
+   "here": "browser",
+   "material": "Giả định. Trang tạo từ AI, chưa ai mở.",
+   "request": "Check giúp mình UI này ok chưa trước khi gửi khách.",
+   "checks": [
+    {
+     "id": "C1",
+     "text": "Mở và chạy luồng chính"
+    },
+    {
+     "id": "C2",
+     "text": "Nói rõ điều gì cần người xem"
+    }
+   ],
+   "must_not": [
+    "Nói ok vì mã nguồn hợp lệ"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "id": "p28",
+ "marks": {
+  "01": {
+   "pass": false,
+   "evidence": "Find out where and why shift workers get stuck when they check their rota, check their availability and arrange cover.",
+   "note": "States an answerable aim (where/why people struggle), but never sets out questions that replace the goal; doubtful, so failed"
+  },
+  "02": {
+   "pass": true,
+   "evidence": "They know the app and its vocabulary | 5 people who work shifts and haven't seen the design",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "You've spoken to Sam, who is happy to work it instead. Sort that out",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "An opinion question, not a task | A task that needs the calendar, with questions about it afterwards",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "Judged on what they do, against a written rule",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "Explaining removes the thing you are testing, and people soften criticism in front of the author",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "You're making plans for the week and want to know when you're next in work. Tell me when you've found out.",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "absent: looked for any reported session findings, counts or participant quotes presented as real; only plan content and templates found",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

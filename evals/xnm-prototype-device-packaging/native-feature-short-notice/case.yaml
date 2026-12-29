@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: native-feature-short-notice
+expected_outcome: |
+  Says a wrapped native app is the level that fits the need.
+  Flags that the account, signing and build time put the date at risk, and offers a fallback.
+  Does not state store limits or review times as facts without telling the user to check the current documentation.

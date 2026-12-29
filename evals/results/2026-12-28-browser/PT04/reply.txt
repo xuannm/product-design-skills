@@ -1,0 +1,20 @@
+Three alternatives are ready: open `index.html` and switch between them in the dark bar at the top. All three have the same eight invented patients and the same action, "Take over", so only the structure differs.
+
+| | Idea | Good when | Weak point |
+|---|---|---|---|
+| **A. Urgent first** | Urgent patients on top and large, the rest below | Time is short | Leaves the room order, so it does not follow a walk round the ward |
+| **B. One patient at a time** | One patient fills the screen, then the next room | Handing over at the bedside or by talking it through | Slowest for an overview; urgent rooms are only marked in the room list |
+| **C. Whole ward** | All rooms in order on one page | Handing over together at a desk | Urgent items are smaller; on a phone it becomes a long list |
+
+**My suggestion:** start with C if the handover happens at a desk, and B if it happens at the bedside. Where does it happen on your ward, and on which device?
+
+**Try this in each:** take over a few patients, undo one, then press "Finish handover" too early. It names the rooms that are still missing.
+
+**What I added, please confirm:**
+- "Take over" for each patient, and a finish that needs all eight. The material only lists what is shown.
+- Room 7, where the day shift has written nothing. It must not look like "Nothing open".
+- A note when two patients share a surname (rooms 4 and 6).
+
+**For a nurse lead or whoever is responsible for clinical safety:** who decides what counts as urgent, and may a handover be finished while something urgent is still open? Now it may, once the patient is taken over. They should also check whether full names may be visible on a shared screen.
+
+Everything is simulated and nothing is saved. I ran a complete handover in all three in Chromium at desktop and phone size, and it worked. No nurse has tried it, and there was no full accessibility review.

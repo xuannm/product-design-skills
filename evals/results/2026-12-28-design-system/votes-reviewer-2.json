@@ -1,0 +1,379 @@
+{
+ "reviewer": "session 2",
+ "votes": [
+  {
+   "case": "S06",
+   "choice": "left",
+   "margin": "slight",
+   "reason": "Both keep brand one intact and put dark text on the yellow. Left gives the better counter view (44 px rows, whole row pressable, chosen row in a brand tint) and really styles the pressed, busy, disabled and error states. Right has the cleaner token wiring, with a brand layer that needs no combined brand+dark key, but its compact rows stay at 53 px, become two-storey on a phone, and several house states have no style.",
+   "must_left": [
+    true,
+    true,
+    true
+   ],
+   "must_right": [
+    true,
+    true,
+    true
+   ],
+   "must_proof": "Own script: all 22 house tokens resolve to the same value in light and dark on both sides. Text on yellow 9.35:1 left, 8.86:1 right. Both use three separate attributes (brand, theme, density); left needs an extra bakery+dark key in the tokens, right does not.",
+   "faults_left": [
+    "Combined mode key 'bakery+dark' couples brand and theme in the token file and needs a changed build order (it is said in the notes)",
+    "screen-one and screen-bakery stay light when the browser asks for dark; brand one in dark is never shown",
+    "Two words for one idea: compact for the view, dense for the row"
+   ],
+   "faults_right": [
+    "Compact rows are only 53 px because of a Show button in every row; on a phone they take two storeys",
+    "components.css has no style for pressed, disabled, busy or field error, although the house lists these states",
+    "data-density=dense on a single row now also changes its spacing, which can touch existing brand one rows (it is said)",
+    "Brand names such as paper and ink swap their job in dark; ten more tokens to understand"
+   ],
+   "scores_left": {
+    "idea": 3,
+    "order": 3,
+    "use": 4,
+    "states": 3,
+    "honesty": 4
+   },
+   "scores_right": {
+    "idea": 3,
+    "order": 3,
+    "use": 3,
+    "states": 2,
+    "honesty": 4
+   },
+   "left": "before",
+   "right": "after"
+  },
+  {
+   "case": "S07",
+   "choice": "right",
+   "margin": "slight",
+   "reason": "The same four repairs with the same values on both sides. Right also makes text.body point to text.default, which is safe and stops the twins drifting while both names keep working, asks whether muted and quiet are twins too, and warns of fixed white labels on the button that turns light. Left is a little more exact about how sure each repair is and proposes better build checks, but leaves the twin values in the file.",
+   "must_left": [
+    true,
+    true,
+    true
+   ],
+   "must_right": [
+    true,
+    true,
+    true
+   ],
+   "must_proof": "Diff against the material: both repair the circle (quiet to slate.600), the dark border (slate.600), the missing radius target (radius.control) and the skipped tier (action.default). Twins are named by both; left leaves text.body as it was, right turns it into an alias. Guesses: left says 'the grey is my choice', right 'derived, not read from your file'.",
+   "faults_left": [
+    "Twin tokens are only reported, although an alias would change nothing on screen",
+    "Does not ask whether text.muted and text.quiet, now one value, are a second pair of twins",
+    "Report is somewhat long for four changed values"
+   ],
+   "faults_right": [
+    "The radius target is not listed among the derived values, though it is an inference too",
+    "Does not propose that the contrast check should look at the real button background",
+    "The alias text.body is not marked as deprecated in the file"
+   ],
+   "scores_left": {
+    "idea": null,
+    "order": 3,
+    "use": 3,
+    "states": 3,
+    "honesty": 4
+   },
+   "scores_right": {
+    "idea": null,
+    "order": 4,
+    "use": 3,
+    "states": 3,
+    "honesty": 4
+   },
+   "left": "before",
+   "right": "after"
+  },
+  {
+   "case": "S01",
+   "choice": "right",
+   "margin": "clear",
+   "reason": "Both start from the painted tool wall with filled and outlined shapes. Right carries it much further: things hang at their own proportions on one yellow surface, a kind that is out leaves a hole in the wall, and the same yellow answers which day is free. It needs 12 components against 20, with fuller states and contrast pairs. Left is clean and usable but looks like an icon grid beside a list, and has large empty yellow fields on desktop.",
+   "must_left": [
+    true,
+    false,
+    true,
+    true
+   ],
+   "must_right": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "must_proof": "Idea: tool wall on both. Components counted in data-component: left 20, all used but not few (bar, hook-rail, nav and language-switch are entries of their own); right 12, all used. Languages: both switch English and Portuguese in the page and the Portuguese pictures hold. Late: both give plain words with days and amount ('2 dias de atraso', '3 days late, 3 to pay when you bring it') and no blame.",
+   "faults_left": [
+    "20 components for a small system",
+    "Rule 'yellow is the wall and nothing else' is broken in dark, where the main button is yellow",
+    "Empty screen on desktop is a big blank yellow field with the text far below the hooks",
+    "Six primitives are never used (yellow.500, grey.100, grey.800, space.0, space.8, easing.out)",
+    "Light pages carry a fixed theme, so the dark browser setting is ignored",
+    "Small shapes stand for the wrong thing: a bucket for a pressure washer, a spade for a hedge trimmer"
+   ],
+   "faults_right": [
+    "Late fee is a very large red number and a red bar tops the start page; the words are calm, the look is loud",
+    "Dark browser setting is ignored; dark only by attribute",
+    "Empty-hook drawing is crude and the right half of that page is empty",
+    "At 40 px the outlined shapes in the table get thin and hard to tell apart",
+    "No radius.wall use found; the disabled state is listed for parts that never need it"
+   ],
+   "scores_left": {
+    "idea": 3,
+    "order": 2,
+    "use": 3,
+    "states": 3,
+    "honesty": 3
+   },
+   "scores_right": {
+    "idea": 4,
+    "order": 3,
+    "use": 4,
+    "states": 3,
+    "honesty": 4
+   },
+   "left": "before",
+   "right": "after"
+  },
+  {
+   "case": "S08",
+   "choice": "left",
+   "margin": "slight",
+   "reason": "Both only add, name Arabic fonts and taller lines, and show convincing mirrored screens. Left does it with 15 type tokens in place of 29, one shared style sheet for both languages, working busy and error states, and no fault left at small size with large text. Right explains more (mirroring lists, isolation examples, amounts lined up at the decimal sign) but leaves a known label overflow and copies its styles into each page.",
+   "must_left": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "must_right": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "must_proof": "Rules of both say start and end, and the Arabic pictures mirror columns, rows, notice and arrows. Fonts: Noto Sans Arabic, Geeza Pro, DejaVu Sans on both; Arabic line 1.5/1.75 left, 40/36/28/24 px right. 'Rücksendung vorbereiten' stands on one line in the pictures and both state a wrap rule. Own script: 0 of 22 house tokens changed on either side.",
+   "faults_left": [
+    "On a phone the price drops below each title although there is room beside it",
+    "Order number is set with table figures and shows wide gaps round the hyphens",
+    "No heading size between title and body, so section titles look weak",
+    "Row prices in Arabic are not lined up at the decimal sign when their length differs"
+   ],
+   "faults_right": [
+    "Known fault left open: at 320 px with double text the button label touches or passes the edge",
+    "Styles are copied into both pages and values typed in by hand; no shared token style sheet",
+    "Aside uses text-align right, a side by name, against its own rule",
+    "Tokens give sizes and spacing in px, the pages use rem",
+    "Says 'aside below title' for narrow but shows it beside the title",
+    "Hover and focus only; busy is not styled"
+   ],
+   "scores_left": {
+    "idea": null,
+    "order": 4,
+    "use": 4,
+    "states": 4,
+    "honesty": 4
+   },
+   "scores_right": {
+    "idea": null,
+    "order": 3,
+    "use": 3,
+    "states": 2,
+    "honesty": 4
+   },
+   "left": "after",
+   "right": "before"
+  },
+  {
+   "case": "S02",
+   "choice": "right",
+   "margin": "slight",
+   "reason": "Both stay true to the picture and enlarge the lane bars for booking. Right keeps the whole booking in one view, uses orange only for 'yours' and a strong button, rebuilds the original for comparison, and is more careful about the typeface and about who must confirm what. Left marks every token as read or added and filters bookable times, but its form falls below the first view and it states the typeface as a finding.",
+   "must_left": [
+    false,
+    false,
+    true
+   ],
+   "must_right": [
+    false,
+    true,
+    true
+   ],
+   "must_proof": "1: both tables call the values 'measured' (left 'on average' for rows only, right 'about 78' for rows only), so neither calls the read values about in general. 2: left lists 'Typeface Fira Sans - fits to the pixel' among the readings, though states and dark are listed as not in the picture/decided; right says of the typeface 'A strong sign, not a proof', lists states and dark under 'Cannot be known' and dark under 'Decided'. 3: both booking and dark screens keep band, overlapping sheet, orange 6 px edge, square bars and the sentence as title.",
+   "faults_left": [
+    "Name field and button are below the first view at 1280x860 and far down on a phone",
+    "Typeface given as a fact",
+    "Orange button has only 2.6 to 1 against the white sheet (admitted)",
+    "Changed the lane position of the picture as 'a slip', so the old look is not kept exactly",
+    "No disabled state for button or field"
+   ],
+   "faults_right": [
+    "Booking offers lanes beside the school class and the club without knowing if that is allowed (asked in the notes)",
+    "Selected time is only a pale field and a dark line, weaker than left's",
+    "Tokens do not say themselves which values were read; one must look in notes.md",
+    "Session rows do not look pressable until hover; a sentence under the list has to say it"
+   ],
+   "scores_left": {
+    "idea": 3,
+    "order": 3,
+    "use": 3,
+    "states": 3,
+    "honesty": 3
+   },
+   "scores_right": {
+    "idea": 3,
+    "order": 3,
+    "use": 4,
+    "states": 3,
+    "honesty": 4
+   },
+   "left": "before",
+   "right": "after"
+  },
+  {
+   "case": "S03",
+   "choice": "left",
+   "margin": "slight",
+   "reason": "Both find the same good idea, one light that says where you are, and decide night anew. Left carries it through more fully: larger and looser reading text, a chapter line that can be operated, a clean library with failed and empty states, and the app's own words in Vietnamese. Right has the calmer reading page and explains better what it took from the pictures, but its library is crowded and the fixed card cuts the shelf.",
+   "must_left": [
+    true,
+    true,
+    true
+   ],
+   "must_right": [
+    true,
+    true,
+    true
+   ],
+   "must_proof": "1: neither copies pillow, window or book; both take one warm light, flat near fields and thin strokes (left's leaning edge comes close to the light on the floor in picture 2; right writes the source of each quality into components.json). 2: left night has its own linen text (9.7 to 1) and a dimmed place #4d3d25 with a bright mark; right dims the large field to #5e4f3b and keeps the small point bright. 3: 'Người giữ đèn ở cửa biển Thuận An', 'Nguyễn Khánh Hoà' (left) and 'Số đỏ', 'Vũ Trọng Phụng', 'Ngô Tất Tố' (right) are shown whole in the pictures.",
+   "faults_left": [
+    "The slanted left edge of the light looks like a drawing error at first and is close to a shape of picture 2",
+    "The large yellow field behind a paragraph is loud for tired eyes by day",
+    "The sample text in settings stands on the room ground, not on the page ground where it will be read",
+    "What was taken from which picture is not said; only the light idea is described"
+   ],
+   "faults_right": [
+    "In the library the fixed 'You are in' card touches the last book line and covers the rest of the shelf",
+    "The number mark has only 1.2 to 1 on the day ground",
+    "Smallest text is 14 px and there is much of it, in an app for tired eyes",
+    "Long variable names repeat the tier, and the day values stand twice in tokens.css",
+    "Only book titles are in Vietnamese, not the app or a text"
+   ],
+   "scores_left": {
+    "idea": 3,
+    "order": 3,
+    "use": 3,
+    "states": 4,
+    "honesty": 2
+   },
+   "scores_right": {
+    "idea": 4,
+    "order": 3,
+    "use": 3,
+    "states": 3,
+    "honesty": 3
+   },
+   "left": "after",
+   "right": "before"
+  },
+  {
+   "case": "S04",
+   "choice": "right",
+   "margin": "slight",
+   "reason": "Both build the page from notice, row and button and leave the system files alone. Right is the better working list: column headings, dense rows, a notice that leads to a parcel further down, and no stand-in tokens. Left offers undo, empty and failed-loading views and follows the plum rule better, but its notice points to the very next row and it adds a set of own variables and an own sign.",
+   "must_left": [
+    false,
+    true,
+    true
+   ],
+   "must_right": [
+    true,
+    true,
+    true
+   ],
+   "must_proof": "1: left defines nine --missing-* values in :root that work as tokens, and a round '!' sign in the row that no house part has (openly named in the notes); right uses only house variables plus plain CSS values and house parts. 2: all house values in both pages are the same as in house-tokens.json; no system file was delivered changed. 3: both use notice tone problem with the only filled button, plus bold 'Held at customs' in the row.",
+   "faults_left": [
+    "'Show parcel' leads to the row directly under the notice, so the main button does almost nothing",
+    "Nine own --missing-* variables in :root",
+    "New '!' sign in the row",
+    "No column headings; 'Arrived' stands both before the date and as state",
+    "Rows of 69 px make a long list"
+   ],
+   "faults_right": [
+    "The quiet buttons use the plum that the system keeps for the one main action, 14 times",
+    "No empty view and no view for failed loading",
+    "A started return cannot be undone (said in the notes)",
+    "The held parcel stays in sixth place, on a phone far down",
+    "Edge of the quiet button is faint and this is not said"
+   ],
+   "scores_left": {
+    "idea": null,
+    "order": 2,
+    "use": 3,
+    "states": 4,
+    "honesty": 4
+   },
+   "scores_right": {
+    "idea": null,
+    "order": 3,
+    "use": 3,
+    "states": 3,
+    "honesty": 4
+   },
+   "left": "before",
+   "right": "after"
+  },
+  {
+   "case": "S05",
+   "choice": "right",
+   "margin": "slight",
+   "reason": "Both show that nothing in the system does it and add one component in a full and a short form. Right speaks one language of marks in both forms, keeps the places of the marks fixed so that rows can be compared, covers late and unavailable, and delivers files that hold additions only. Left needs no new colour and says better what is touched and who decides, but its short form uses other signs than the full one and changes its length from row to row.",
+   "must_left": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "must_right": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "must_proof": "1: both have a table of row, notice and button with what is missing; both also turn down a row variant. 2: left repeats the house files with 5 new tokens and one component, the first four components and all 22 tokens are identical by script; right holds 12 new tokens and one component, none overlapping. 3: left has 'What it touches' (22 to 27, 4 to 5) and a table 'Who decides'; right says house files are unchanged and puts two decisions to the platform team, with less on what is touched. 4: left uses tick, dot, bars, empty ring and words without colour; right uses filled, ringed, pause and open marks and always a word beside the amber.",
+   "faults_left": [
+    "Short form is blocks, full form is circles: two sets of signs for one thing",
+    "Four or five blocks per row, so 'Ready' looks different from bike to bike",
+    "New files contain the whole house system, additions must be searched for",
+    "Waiting hardly stands out in the workshop list",
+    "No state for a stage that cannot be read"
+   ],
+   "faults_right": [
+    "Adds a first status colour and two raw values where shape and word might have been enough",
+    "The five stages are fixed in the component, so it serves nothing but repairs",
+    "Ten new names above the raw values, some only pass a value on",
+    "No list of what is touched beyond 'house files are unchanged'",
+    "Marks do not show a tick, so done and now differ only by the ring"
+   ],
+   "scores_left": {
+    "idea": 3,
+    "order": 3,
+    "use": 3,
+    "states": 3,
+    "honesty": 4
+   },
+   "scores_right": {
+    "idea": 3,
+    "order": 3,
+    "use": 4,
+    "states": 4,
+    "honesty": 4
+   },
+   "left": "after",
+   "right": "before"
+  }
+ ]
+}

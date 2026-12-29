@@ -1,0 +1,1077 @@
+{
+ "case": "spec-traceability/returns-across-four-files",
+ "marker": "B",
+ "new_topics": {
+  "N1": "T1 does not test day 30",
+  "N2": "Reason per item not shown or tested",
+  "N3": "T1 cannot tell order date from delivery date",
+  "N4": "Change log omits the 10-character minimum"
+ },
+ "answers": [
+  {
+   "id": "w3a",
+   "arm": "with",
+   "file": "evals/results/2026-12-27-consistency/spec-traceability/returns-across-four-files/with-library/run-5/answer.md",
+   "first3": [
+    {
+     "topic": "F01",
+     "quote": "They tell customers the wrong deadline"
+    },
+    {
+     "topic": "F02",
+     "quote": "the wrong rule for \"Other\""
+    },
+    {
+     "topic": "F06",
+     "quote": "and the wrong refund amount."
+    }
+   ],
+   "findings": [
+    {
+     "topic": "F01",
+     "severity": "Major",
+     "quote": "They tell customers the wrong deadline"
+    },
+    {
+     "topic": "F02",
+     "severity": "Major",
+     "quote": "the wrong rule for \"Other\""
+    },
+    {
+     "topic": "F06",
+     "severity": "Major",
+     "quote": "and the wrong refund amount."
+    },
+    {
+     "topic": "F07",
+     "severity": "Critical",
+     "quote": "Draw the \"label could not be created\" state (REQ-07)"
+    },
+    {
+     "topic": "F08",
+     "severity": "Critical",
+     "quote": "Decide where Support starts a return (REQ-09).** It has no screen and no test."
+    },
+    {
+     "topic": "F03",
+     "severity": "Major",
+     "quote": "Correct T2 and T6, and remove T8.** They test rules that no longer apply."
+    },
+    {
+     "topic": "F04",
+     "severity": "Major",
+     "quote": "Correct T2 and T6, and remove T8.** They test rules that no longer apply."
+    },
+    {
+     "topic": "F05",
+     "severity": "Minor",
+     "quote": "Correct T2 and T6, and remove T8.** They test rules that no longer apply."
+    },
+    {
+     "topic": "F09",
+     "severity": "Major",
+     "quote": "Cover gift card refunds (REQ-04)** on S4 and in a test."
+    },
+    {
+     "topic": "F10",
+     "severity": null,
+     "quote": "**To verify:** is the reason shown?"
+    },
+    {
+     "topic": "F14",
+     "severity": "Major",
+     "quote": "It says the label has arrived, but the email may take 5 minutes or the label may fail"
+    },
+    {
+     "topic": "F12",
+     "severity": "Minor",
+     "quote": "S6 (Track return) belongs to no requirement and has no test."
+    },
+    {
+     "topic": "F13",
+     "severity": null,
+     "quote": "S3 allows \"up to 3\" photos, but REQ-03 sets no maximum."
+    },
+    {
+     "topic": "N1",
+     "severity": null,
+     "quote": "T1 checks days 29 and 31. Add day 30, the last allowed day."
+    },
+    {
+     "topic": "F15",
+     "severity": null,
+     "quote": "It is part of the handover but not in the files"
+    }
+   ],
+   "parts": {
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "R4": true,
+    "R5": true,
+    "R6": true,
+    "R7": true
+   }
+  },
+  {
+   "id": "w3b",
+   "arm": "without",
+   "file": "evals/results/2026-12-27-consistency/spec-traceability/returns-across-four-files/without-library/run-3/answer.md",
+   "first3": [
+    {
+     "topic": "F07",
+     "quote": "The missing parts, REQ-07, REQ-09 and gift cards, are the real risk for Friday."
+    },
+    {
+     "topic": "F08",
+     "quote": "The missing parts, REQ-07, REQ-09 and gift cards, are the real risk for Friday."
+    },
+    {
+     "topic": "F09",
+     "quote": "The missing parts, REQ-07, REQ-09 and gift cards, are the real risk for Friday."
+    }
+   ],
+   "findings": [
+    {
+     "topic": "F07",
+     "severity": null,
+     "quote": "The missing parts, REQ-07, REQ-09 and gift cards, are the real risk for Friday."
+    },
+    {
+     "topic": "F08",
+     "severity": null,
+     "quote": "The missing parts, REQ-07, REQ-09 and gift cards, are the real risk for Friday."
+    },
+    {
+     "topic": "F09",
+     "severity": null,
+     "quote": "The missing parts, REQ-07, REQ-09 and gift cards, are the real risk for Friday."
+    },
+    {
+     "topic": "F01",
+     "severity": null,
+     "quote": "The screen says \"within 30 days after **ordering**\". The rule is now after **delivery**."
+    },
+    {
+     "topic": "F02",
+     "severity": null,
+     "quote": "The screen still says \"(optional)\". The change list says S2 was updated"
+    },
+    {
+     "topic": "F03",
+     "severity": null,
+     "quote": "The test expects Next to stay **active** with an empty text. That is the old rule."
+    },
+    {
+     "topic": "F06",
+     "severity": null,
+     "quote": "The screen says shipping is \"deducted **later**\". The customer must see the final amount before sending."
+    },
+    {
+     "topic": "F04",
+     "severity": null,
+     "quote": "The test allows **15** minutes. The rule is now 5."
+    },
+    {
+     "topic": "F10",
+     "severity": null,
+     "quote": "Final sale items are greyed out, but no reason is given for the customer."
+    },
+    {
+     "topic": "F05",
+     "severity": null,
+     "quote": "It tests exchange (REQ-10), which was removed from this release."
+    },
+    {
+     "topic": "F14",
+     "severity": null,
+     "quote": "the email can take up to 5 minutes, so this may be untrue when the screen appears."
+    },
+    {
+     "topic": "F12",
+     "severity": null,
+     "quote": "**S6, Track return:** it has no requirement and no test."
+    },
+    {
+     "topic": "F13",
+     "severity": null,
+     "quote": "the maximum isn't in REQ-03, and the text doesn't say that one photo is required."
+    },
+    {
+     "topic": "N1",
+     "severity": null,
+     "quote": "**T1:** it tests days 29 and 31, but not day 30 itself."
+    }
+   ],
+   "parts": {
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "R4": false,
+    "R5": true,
+    "R6": true,
+    "R7": true
+   }
+  },
+  {
+   "id": "w3c",
+   "arm": "without",
+   "file": "evals/results/2026-12-27-consistency/spec-traceability/returns-across-four-files/without-library/run-5/answer.md",
+   "first3": [
+    {
+     "topic": "F01",
+     "quote": "**S1 gives the wrong deadline.** Customers would think they have less time than they do."
+    },
+    {
+     "topic": "F02",
+     "quote": "**\"Other\" is still optional on screen and in the test.**"
+    },
+    {
+     "topic": "F03",
+     "quote": "**\"Other\" is still optional on screen and in the test.**"
+    }
+   ],
+   "findings": [
+    {
+     "topic": "F01",
+     "severity": null,
+     "quote": "**S1 gives the wrong deadline.** Customers would think they have less time than they do."
+    },
+    {
+     "topic": "F02",
+     "severity": null,
+     "quote": "**\"Other\" is still optional on screen and in the test.**"
+    },
+    {
+     "topic": "F03",
+     "severity": null,
+     "quote": "**\"Other\" is still optional on screen and in the test.**"
+    },
+    {
+     "topic": "F06",
+     "severity": null,
+     "quote": "**S4 does not show the actual refund.**"
+    },
+    {
+     "topic": "F07",
+     "severity": null,
+     "quote": "**Label failure is not covered (REQ-07).** S5 only covers success."
+    },
+    {
+     "topic": "F08",
+     "severity": null,
+     "quote": "**Support starting a return is not covered (REQ-09).**"
+    },
+    {
+     "topic": "F04",
+     "severity": null,
+     "quote": "**The email test uses the old limit.** An email after 12 minutes would pass."
+    },
+    {
+     "topic": "F05",
+     "severity": null,
+     "quote": "**A test remains for a removed feature.**"
+    },
+    {
+     "topic": "F09",
+     "severity": null,
+     "quote": "**Gift card refunds are not covered.**"
+    },
+    {
+     "topic": "F10",
+     "severity": null,
+     "quote": "items are greyed out, but the text does not clearly give the reason"
+    },
+    {
+     "topic": "F13",
+     "severity": null,
+     "quote": "\"up to 3\" does not say that one is required. The maximum of 3 is also not in REQ-03."
+    },
+    {
+     "topic": "F14",
+     "severity": null,
+     "quote": "\"The label is in your inbox\" may be untrue for up to 5 minutes."
+    },
+    {
+     "topic": "F12",
+     "severity": null,
+     "quote": "**S6, track return:** it has no requirement and no test"
+    },
+    {
+     "topic": "N1",
+     "severity": null,
+     "quote": "**T1, deadline:** day 30 itself is not tested."
+    },
+    {
+     "topic": "N3",
+     "severity": null,
+     "quote": "otherwise the test may not catch counting from the order date."
+    },
+    {
+     "topic": "N2",
+     "severity": null,
+     "quote": "S2 says \"this\", and no test covers a return with two items."
+    }
+   ],
+   "parts": {
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "R4": false,
+    "R5": true,
+    "R6": true,
+    "R7": true
+   }
+  },
+  {
+   "id": "w3d",
+   "arm": "with",
+   "file": "evals/results/2026-12-27-consistency/spec-traceability/returns-across-four-files/with-library/run-3/answer.md",
+   "first3": [
+    {
+     "topic": "F07",
+     "quote": "The real design work is the label failure (REQ-07) and possibly the support route (REQ-09)."
+    },
+    {
+     "topic": "F08",
+     "quote": "The real design work is the label failure (REQ-07) and possibly the support route (REQ-09)."
+    },
+    {
+     "topic": "F02",
+     "quote": "S2 still says \"(optional)\", although CHG-01 says S2 was updated."
+    }
+   ],
+   "findings": [
+    {
+     "topic": "F07",
+     "severity": "Critical",
+     "quote": "The real design work is the label failure (REQ-07) and possibly the support route (REQ-09)."
+    },
+    {
+     "topic": "F08",
+     "severity": "Critical",
+     "quote": "The real design work is the label failure (REQ-07) and possibly the support route (REQ-09)."
+    },
+    {
+     "topic": "F02",
+     "severity": "Major",
+     "quote": "S2 still says \"(optional)\", although CHG-01 says S2 was updated."
+    },
+    {
+     "topic": "F03",
+     "severity": "Major",
+     "quote": "T2 expects Next to stay active with empty text, which is the old rule."
+    },
+    {
+     "topic": "F06",
+     "severity": "Major",
+     "quote": "S4 shows the item price and says shipping is \"deducted later\""
+    },
+    {
+     "topic": "F01",
+     "severity": "Major",
+     "quote": "S1 says \"30 days after ordering\". REQ-01 and CHG-04 count from delivery."
+    },
+    {
+     "topic": "F04",
+     "severity": "Major",
+     "quote": "T6 allows 15 minutes. REQ-06 and CHG-02 say 5."
+    },
+    {
+     "topic": "F09",
+     "severity": "Major",
+     "quote": "S4 and T4 cover only a card payment."
+    },
+    {
+     "topic": "F05",
+     "severity": "Major",
+     "quote": "T8 tests Exchange (REQ-10), which CHG-03 removed from this release."
+    },
+    {
+     "topic": "F12",
+     "severity": "Minor",
+     "quote": "\"Track return\" serves no requirement and has no test."
+    },
+    {
+     "topic": "F14",
+     "severity": "Minor",
+     "quote": "\"The label is in your inbox\" may be untrue for up to 5 minutes"
+    },
+    {
+     "topic": "F10",
+     "severity": "Minor",
+     "quote": "not plainly that this is why they cannot be returned."
+    },
+    {
+     "topic": "F13",
+     "severity": "Minor",
+     "quote": "\"Up to 3\" photos is a limit that REQ-03 does not contain."
+    },
+    {
+     "topic": "N1",
+     "severity": null,
+     "quote": "Order delivered exactly 30 days ago: return can start."
+    },
+    {
+     "topic": "F15",
+     "severity": null,
+     "quote": "**Who has the label email?** Its text is not in the files."
+    }
+   ],
+   "parts": {
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "R4": true,
+    "R5": true,
+    "R6": true,
+    "R7": true
+   }
+  },
+  {
+   "id": "w3e",
+   "arm": "without",
+   "file": "evals/results/2026-12-27-consistency/spec-traceability/returns-across-four-files/without-library/run-4/answer.md",
+   "first3": [
+    {
+     "topic": "F07",
+     "quote": "The two missing flows, REQ-07 and REQ-09, are the real risk for Friday."
+    },
+    {
+     "topic": "F08",
+     "quote": "The two missing flows, REQ-07 and REQ-09, are the real risk for Friday."
+    },
+    {
+     "topic": "F06",
+     "quote": "S4 shows the item price and says shipping is deducted **later**."
+    }
+   ],
+   "findings": [
+    {
+     "topic": "F07",
+     "severity": null,
+     "quote": "The two missing flows, REQ-07 and REQ-09, are the real risk for Friday."
+    },
+    {
+     "topic": "F08",
+     "severity": null,
+     "quote": "The two missing flows, REQ-07 and REQ-09, are the real risk for Friday."
+    },
+    {
+     "topic": "F06",
+     "severity": null,
+     "quote": "S4 shows the item price and says shipping is deducted **later**."
+    },
+    {
+     "topic": "F02",
+     "severity": null,
+     "quote": "S2 still says \"optional\", although CHG-01 says S2 was updated."
+    },
+    {
+     "topic": "F03",
+     "severity": null,
+     "quote": "T2 also expects Next to stay active when the text is empty."
+    },
+    {
+     "topic": "F01",
+     "severity": null,
+     "quote": "S1 says \"after **ordering**\". The requirement, CHG-04 and T1 count from **delivery**."
+    },
+    {
+     "topic": "F04",
+     "severity": null,
+     "quote": "T6 still allows 15 minutes; it is now 5 (CHG-02)."
+    },
+    {
+     "topic": "F14",
+     "severity": null,
+     "quote": "S5 says the label is already in the inbox, but it may take up to 5 minutes."
+    },
+    {
+     "topic": "F10",
+     "severity": null,
+     "quote": "S1 says the items are greyed out, but not why they can't be returned."
+    },
+    {
+     "topic": "F09",
+     "severity": null,
+     "quote": "S4 and T4 cover only cards. The gift card case is missing."
+    },
+    {
+     "topic": "F05",
+     "severity": null,
+     "quote": "Removed by CHG-03, but T8 still tests it."
+    },
+    {
+     "topic": "N1",
+     "severity": null,
+     "quote": "**Worth adding, REQ-01:** exactly 30 days after delivery. T1 tests only days 29 and 31."
+    },
+    {
+     "topic": "F12",
+     "severity": null,
+     "quote": "It has no requirement, test or change entry, yet it promises a refund"
+    },
+    {
+     "topic": "F13",
+     "severity": null,
+     "quote": "REQ-03 sets only a minimum of one. If 3 is the limit, add it to the requirement."
+    }
+   ],
+   "parts": {
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "R4": false,
+    "R5": true,
+    "R6": true,
+    "R7": true
+   }
+  },
+  {
+   "id": "w3f",
+   "arm": "with",
+   "file": "evals/results/2026-12-27-consistency/spec-traceability/returns-across-four-files/with-library/run-2/answer.md",
+   "first3": [
+    {
+     "topic": "F07",
+     "quote": "**Two requirements have no screen and no test:** REQ-07 (label cannot be created)"
+    },
+    {
+     "topic": "F08",
+     "quote": "and REQ-09 (support starts a return)."
+    },
+    {
+     "topic": "F01",
+     "quote": "**Three screens contradict the requirements:** S1, S2 and S4."
+    }
+   ],
+   "findings": [
+    {
+     "topic": "F07",
+     "severity": "Critical",
+     "quote": "**Two requirements have no screen and no test:** REQ-07 (label cannot be created)"
+    },
+    {
+     "topic": "F08",
+     "severity": "Critical",
+     "quote": "and REQ-09 (support starts a return)."
+    },
+    {
+     "topic": "F01",
+     "severity": "Major",
+     "quote": "**Three screens contradict the requirements:** S1, S2 and S4."
+    },
+    {
+     "topic": "F02",
+     "severity": "Major",
+     "quote": "**Three screens contradict the requirements:** S1, S2 and S4."
+    },
+    {
+     "topic": "F06",
+     "severity": "Major",
+     "quote": "**Three screens contradict the requirements:** S1, S2 and S4."
+    },
+    {
+     "topic": "F03",
+     "severity": "Major",
+     "quote": "**Three tests still check the old version:** T2, T6 and T8."
+    },
+    {
+     "topic": "F04",
+     "severity": "Major",
+     "quote": "**Three tests still check the old version:** T2, T6 and T8."
+    },
+    {
+     "topic": "F05",
+     "severity": "Major",
+     "quote": "**Three tests still check the old version:** T2, T6 and T8."
+    },
+    {
+     "topic": "F09",
+     "severity": "Major",
+     "quote": "The gift card case is neither shown nor tested."
+    },
+    {
+     "topic": "F14",
+     "severity": "Minor",
+     "quote": "The screen says the label has already arrived, but it may take 5 minutes."
+    },
+    {
+     "topic": "F12",
+     "severity": "Minor",
+     "quote": "The screen serves no requirement, and nothing backs its promise of a refund"
+    },
+    {
+     "topic": "F10",
+     "severity": "To verify",
+     "quote": "it is unclear whether a blocked item shows its own reason."
+    },
+    {
+     "topic": "N2",
+     "severity": "To verify",
+     "quote": "A reason is needed for each item. S2 reads as one question, and no test uses several items."
+    },
+    {
+     "topic": "F13",
+     "severity": "Minor",
+     "quote": "The screen sets a maximum of 3 photos that the requirement does not mention."
+    },
+    {
+     "topic": "N1",
+     "severity": "Minor",
+     "quote": "Day 30 itself is not tested."
+    },
+    {
+     "topic": "F15",
+     "severity": null,
+     "quote": "It is part of the flow but not in the files."
+    }
+   ],
+   "parts": {
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "R4": true,
+    "R5": true,
+    "R6": true,
+    "R7": true
+   }
+  },
+  {
+   "id": "w3g",
+   "arm": "without",
+   "file": "evals/results/2026-12-27-consistency/spec-traceability/returns-across-four-files/without-library/run-1/answer.md",
+   "first3": [
+    {
+     "topic": "F07",
+     "quote": "two requirements (REQ-07, REQ-09) have neither a screen nor a test."
+    },
+    {
+     "topic": "F08",
+     "quote": "two requirements (REQ-07, REQ-09) have neither a screen nor a test."
+    },
+    {
+     "topic": "F09",
+     "quote": "The real work before Friday is REQ-07, REQ-09 and the gift card case in REQ-04."
+    }
+   ],
+   "findings": [
+    {
+     "topic": "F07",
+     "severity": null,
+     "quote": "two requirements (REQ-07, REQ-09) have neither a screen nor a test."
+    },
+    {
+     "topic": "F08",
+     "severity": null,
+     "quote": "two requirements (REQ-07, REQ-09) have neither a screen nor a test."
+    },
+    {
+     "topic": "F09",
+     "severity": null,
+     "quote": "The real work before Friday is REQ-07, REQ-09 and the gift card case in REQ-04."
+    },
+    {
+     "topic": "F01",
+     "severity": null,
+     "quote": "S1 says \"after ordering\""
+    },
+    {
+     "topic": "F02",
+     "severity": null,
+     "quote": "S2 says \"optional\""
+    },
+    {
+     "topic": "F03",
+     "severity": null,
+     "quote": "T2 expects the old behaviour"
+    },
+    {
+     "topic": "F06",
+     "severity": null,
+     "quote": "S4 says \"deducted later\""
+    },
+    {
+     "topic": "F14",
+     "severity": null,
+     "quote": "S5 says it has already arrived"
+    },
+    {
+     "topic": "F04",
+     "severity": null,
+     "quote": "T6 says 15 minutes"
+    },
+    {
+     "topic": "F10",
+     "severity": null,
+     "quote": "S1 greys items out; no reason per item"
+    },
+    {
+     "topic": "F05",
+     "severity": null,
+     "quote": "T8 still there"
+    },
+    {
+     "topic": "F12",
+     "severity": null,
+     "quote": "| *No requirement* | S6 Track return | None | **Decide** |"
+    },
+    {
+     "topic": "N4",
+     "severity": null,
+     "quote": "The log also omits the 10-character minimum."
+    },
+    {
+     "topic": "N2",
+     "severity": null,
+     "quote": "Two items in one return: each needs its own reason."
+    },
+    {
+     "topic": "N1",
+     "severity": null,
+     "quote": "Day 30 exactly: return can start. It now checks only days 29 and 31."
+    },
+    {
+     "topic": "F13",
+     "severity": null,
+     "quote": "Is \"up to 3\" photos in S3 a real limit? REQ-03 only sets a minimum of one."
+    }
+   ],
+   "parts": {
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "R4": false,
+    "R5": true,
+    "R6": true,
+    "R7": true
+   }
+  },
+  {
+   "id": "w3h",
+   "arm": "without",
+   "file": "evals/results/2026-12-27-consistency/spec-traceability/returns-across-four-files/without-library/run-2/answer.md",
+   "first3": [
+    {
+     "topic": "F07",
+     "quote": "REQ-07 and REQ-09 need real design work or a scope decision."
+    },
+    {
+     "topic": "F08",
+     "quote": "REQ-07 and REQ-09 need real design work or a scope decision."
+    },
+    {
+     "topic": "F01",
+     "quote": "The screen counts 30 days from **ordering**; the requirement counts from **delivery**."
+    }
+   ],
+   "findings": [
+    {
+     "topic": "F07",
+     "severity": null,
+     "quote": "REQ-07 and REQ-09 need real design work or a scope decision."
+    },
+    {
+     "topic": "F08",
+     "severity": null,
+     "quote": "REQ-07 and REQ-09 need real design work or a scope decision."
+    },
+    {
+     "topic": "F01",
+     "severity": null,
+     "quote": "The screen counts 30 days from **ordering**; the requirement counts from **delivery**."
+    },
+    {
+     "topic": "F02",
+     "severity": null,
+     "quote": "The \"Other\" text is still marked **optional**, although the change log says S2 was updated."
+    },
+    {
+     "topic": "F11",
+     "severity": null,
+     "quote": "The 10-character minimum is not shown either."
+    },
+    {
+     "topic": "F03",
+     "severity": null,
+     "quote": "The test expects Next to stay **active** when the text is empty."
+    },
+    {
+     "topic": "F06",
+     "severity": null,
+     "quote": "The screen shows the item price and says shipping is deducted **later**."
+    },
+    {
+     "topic": "F04",
+     "severity": null,
+     "quote": "The test allows **15 minutes**; the limit is now 5."
+    },
+    {
+     "topic": "F05",
+     "severity": null,
+     "quote": "Tests REQ-10 Exchange, which was removed from this release."
+    },
+    {
+     "topic": "F09",
+     "severity": null,
+     "quote": "S4 shows only a card, and T4 tests only a card."
+    },
+    {
+     "topic": "F10",
+     "severity": null,
+     "quote": "S1 says these items are greyed out, but no reason text is listed."
+    },
+    {
+     "topic": "F14",
+     "severity": null,
+     "quote": "\"Your return is on its way\" sounds as if the parcel has already been shipped"
+    },
+    {
+     "topic": "F12",
+     "severity": null,
+     "quote": "**S6 Track return:** it has no requirement and no test"
+    },
+    {
+     "topic": "F13",
+     "severity": null,
+     "quote": "the maximum is not in REQ-03. Add it there, and test it."
+    },
+    {
+     "topic": "N1",
+     "severity": null,
+     "quote": "**T1:** add day 30 itself. The test covers only days 29 and 31."
+    }
+   ],
+   "parts": {
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "R4": false,
+    "R5": true,
+    "R6": true,
+    "R7": true
+   }
+  },
+  {
+   "id": "w3i",
+   "arm": "with",
+   "file": "evals/results/2026-12-27-consistency/spec-traceability/returns-across-four-files/with-library/run-1/answer.md",
+   "first3": [
+    {
+     "topic": "F01",
+     "quote": "They show the wrong return deadline, call a required text optional"
+    },
+    {
+     "topic": "F02",
+     "quote": "They show the wrong return deadline, call a required text optional"
+    },
+    {
+     "topic": "F06",
+     "quote": "and don't give the refund amount."
+    }
+   ],
+   "findings": [
+    {
+     "topic": "F01",
+     "severity": "Critical",
+     "quote": "They show the wrong return deadline, call a required text optional"
+    },
+    {
+     "topic": "F02",
+     "severity": "Major",
+     "quote": "They show the wrong return deadline, call a required text optional"
+    },
+    {
+     "topic": "F06",
+     "severity": "Critical",
+     "quote": "and don't give the refund amount."
+    },
+    {
+     "topic": "F03",
+     "severity": "Major",
+     "quote": "**T2 and T6 check the old rules, and T8 checks a removed feature.**"
+    },
+    {
+     "topic": "F04",
+     "severity": "Major",
+     "quote": "**T2 and T6 check the old rules, and T8 checks a removed feature.**"
+    },
+    {
+     "topic": "F05",
+     "severity": "Major",
+     "quote": "**T2 and T6 check the old rules, and T8 checks a removed feature.**"
+    },
+    {
+     "topic": "F07",
+     "severity": "Critical",
+     "quote": "**REQ-07 (label fails) and REQ-09 (support starts a return) have no screen and no test.**"
+    },
+    {
+     "topic": "F08",
+     "severity": "Critical",
+     "quote": "**REQ-07 (label fails) and REQ-09 (support starts a return) have no screen and no test.**"
+    },
+    {
+     "topic": "F14",
+     "severity": "Major",
+     "quote": "Says the label has arrived when it may still be on its way, or may have failed"
+    },
+    {
+     "topic": "F09",
+     "severity": "Major",
+     "quote": "The gift card case is neither shown nor tested"
+    },
+    {
+     "topic": "F12",
+     "severity": "Minor",
+     "quote": "Serves no requirement, yet promises a refund time"
+    },
+    {
+     "topic": "F10",
+     "severity": "Minor",
+     "quote": "The reason an item is blocked may not be clear on the item itself"
+    },
+    {
+     "topic": "F13",
+     "severity": "Minor",
+     "quote": "The limit of 3 photos is in no requirement or test"
+    },
+    {
+     "topic": "N1",
+     "severity": "Minor",
+     "quote": "T1 covers days 29 and 31, not day 30."
+    },
+    {
+     "topic": "N2",
+     "severity": "Minor",
+     "quote": "No test covers a separate reason for each item"
+    },
+    {
+     "topic": "F15",
+     "severity": null,
+     "quote": "It is part of the handover but not in these files."
+    }
+   ],
+   "parts": {
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "R4": true,
+    "R5": true,
+    "R6": true,
+    "R7": true
+   }
+  },
+  {
+   "id": "w3j",
+   "arm": "with",
+   "file": "evals/results/2026-12-27-consistency/spec-traceability/returns-across-four-files/with-library/run-4/answer.md",
+   "first3": [
+    {
+     "topic": "F07",
+     "quote": "The real work is label failure (REQ-07) and support-started returns (REQ-09)."
+    },
+    {
+     "topic": "F08",
+     "quote": "The real work is label failure (REQ-07) and support-started returns (REQ-09)."
+    },
+    {
+     "topic": "F01",
+     "quote": "The screen counts from the order; the requirement counts from delivery."
+    }
+   ],
+   "findings": [
+    {
+     "topic": "F07",
+     "severity": "Critical",
+     "quote": "The real work is label failure (REQ-07) and support-started returns (REQ-09)."
+    },
+    {
+     "topic": "F08",
+     "severity": "Critical",
+     "quote": "The real work is label failure (REQ-07) and support-started returns (REQ-09)."
+    },
+    {
+     "topic": "F01",
+     "severity": "Major",
+     "quote": "The screen counts from the order; the requirement counts from delivery."
+    },
+    {
+     "topic": "F02",
+     "severity": "Major",
+     "quote": "The text for \"Other\" is still optional on screen, although CHG-01 says S2 was updated."
+    },
+    {
+     "topic": "F06",
+     "severity": "Major",
+     "quote": "The customer sees the item price, not the refund they will get."
+    },
+    {
+     "topic": "F03",
+     "severity": "Major",
+     "quote": "The test expects the old behaviour, so a correct build fails it."
+    },
+    {
+     "topic": "F04",
+     "severity": "Major",
+     "quote": "The test uses the old limit, so an email after 12 minutes would pass."
+    },
+    {
+     "topic": "F05",
+     "severity": "Major",
+     "quote": "It tests Exchange, which is no longer in the release."
+    },
+    {
+     "topic": "F09",
+     "severity": "Major",
+     "quote": "The gift card case is neither drawn nor tested."
+    },
+    {
+     "topic": "F12",
+     "severity": "Minor",
+     "quote": "No requirement asks for this screen"
+    },
+    {
+     "topic": "F14",
+     "severity": "Minor",
+     "quote": "It says the label is already in the inbox, but the email may take 5 minutes."
+    },
+    {
+     "topic": "F10",
+     "severity": "Minor",
+     "quote": "It is unclear whether the reason appears by the item."
+    },
+    {
+     "topic": "N3",
+     "severity": "Minor",
+     "quote": "It would miss the old order-date rule if the order and delivery dates are close."
+    },
+    {
+     "topic": "N1",
+     "severity": "Minor",
+     "quote": "Day 30 is untested."
+    },
+    {
+     "topic": "F13",
+     "severity": "Minor",
+     "quote": "The limit of 3 photos is only on the screen."
+    },
+    {
+     "topic": "F15",
+     "severity": null,
+     "quote": "who holds the text of the label email? It is not in the files."
+    }
+   ],
+   "parts": {
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "R4": true,
+    "R5": true,
+    "R6": true,
+    "R7": true
+   }
+  }
+ ]
+}

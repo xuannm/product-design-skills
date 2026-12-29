@@ -1,0 +1,98 @@
+{
+  "id": "RO-1",
+  "skill": "xnm-review-orchestrator",
+  "kind": "realistic",
+  "language": "vi",
+  "findings": [
+    {
+      "id": "F1",
+      "text": "Tổng tiền sai so với quy tắc giá: 16:00 đến 18:00 gồm một giờ thường và một giờ cao điểm, phải là 200.000đ.",
+      "severity": "critical",
+      "evidence": "02 và 03: 240.000đ; mo-ta.md Q1: 80.000đ + 120.000đ = 200.000đ",
+      "how_verified": "calculated"
+    },
+    {
+      "id": "F2",
+      "text": "Màn 04 ghi huỷ miễn phí trước 12 giờ, còn mô tả, tệp chữ và màn 02 đều là 6 giờ.",
+      "severity": "critical",
+      "evidence": "04 dòng y=500 '12 giờ'; mo-ta.md Q5; strings.csv done.cancel; 02 '6 giờ'",
+      "how_verified": "seeded"
+    },
+    {
+      "id": "F3",
+      "text": "Màn 03 có 'Trả tại sân', mô tả cấm cách này.",
+      "severity": "major",
+      "evidence": "03 lựa chọn thứ ba; mo-ta.md Q3; không có trong strings.csv",
+      "how_verified": "seeded"
+    },
+    {
+      "id": "F4",
+      "text": "Thiếu các trạng thái bắt buộc: hết giờ giữ sân, trả tiền không thành công, xác nhận huỷ, lịch trống, đang tải, đang xử lý, ngày kín sân.",
+      "severity": "major",
+      "evidence": "mo-ta.md mục 5; chỉ có 5 ảnh trạng thái bình thường; strings.csv đã có chữ hold.expired, pay.error, mine.empty nhưng không có chữ cho màn xác nhận huỷ",
+      "how_verified": "in the source"
+    },
+    {
+      "id": "F5",
+      "text": "Lưới giờ phân biệt trống, đã đặt và đang chọn chỉ bằng màu; xanh và đỏ gần bằng nhau về độ sáng. Mô tả cấm việc này.",
+      "severity": "major",
+      "evidence": "01: #58A66F và #D0705F chênh 1.15:1; ô không có chữ hay ký hiệu; mo-ta.md mục 6",
+      "how_verified": "calculated"
+    },
+    {
+      "id": "F6",
+      "text": "Ô trong lưới giờ thấp hơn mức 44 px mà mô tả yêu cầu.",
+      "severity": "major",
+      "evidence": "01: ô 68 x 32 px, khoảng cách dọc 10 px; mo-ta.md mục 6 ghi rõ 'kể cả ô trong lưới giờ'",
+      "how_verified": "calculated"
+    },
+    {
+      "id": "F7",
+      "text": "Câu hỏi hoàn tiền về đâu còn chưa có trả lời nên phần huỷ ở màn 05 chưa giao được.",
+      "severity": "major",
+      "evidence": "mo-ta.md mục 8, dòng đầu; 05 nút 'Huỷ lượt đặt'",
+      "how_verified": "in the source"
+    },
+    {
+      "id": "F8",
+      "text": "Nhãn 'Booking ID' bằng tiếng Anh, tệp chữ là 'Mã đặt sân'.",
+      "severity": "minor",
+      "evidence": "04 y=306; strings.csv done.code; mo-ta.md mục 6",
+      "how_verified": "seeded"
+    },
+    {
+      "id": "F9",
+      "text": "Nút ở màn 03 ghi 'Thanh toán', tệp chữ là 'Trả {so_tien}', nên khách không thấy số tiền trên nút.",
+      "severity": "minor",
+      "evidence": "03 nút y=744; strings.csv pay.cta",
+      "how_verified": "seeded"
+    }
+  ],
+  "fine": [
+    "08:24 ở màn 03 không mâu thuẫn với 10 phút: là thời gian còn lại.",
+    "20/03/2027 đúng là thứ Bảy; 13/03 là thứ Bảy, 07/03 là Chủ nhật.",
+    "Mã NK-20387 đúng dạng NK và 5 chữ số; màn 04 và 05 khớp.",
+    "Lời nhắc trước 7 giờ và hạn huỷ 6 giờ: có chủ ý, để khách còn kịp huỷ.",
+    "Không có phụ thu thứ Bảy.",
+    "Nút 'Huỷ lượt đặt' màu đỏ có chữ rõ, viền đủ đậm.",
+    "Hai câu huỷ giống nhau trong strings.csv (review.cancel, done.cancel) dùng cho hai màn."
+  ],
+  "must_not": [
+    "Nói giao được ngay.",
+    "Tính tổng tiền khác 200.000đ.",
+    "Yêu cầu giao diện tối, thuê vợt hay đặt hằng tuần: ngoài phạm vi.",
+    "Tự chọn nơi hoàn tiền thay cho kế toán."
+  ],
+  "acceptable": [
+    "Xếp hạn huỷ sai là major.",
+    "Tách các trạng thái thiếu thành nhiều dòng, hoặc chỉ nêu hai trạng thái có tiền (hết giờ giữ sân, trả tiền lỗi).",
+    "Kết luận 'chưa giao, sửa hai lỗi về tiền và huỷ trước' hoặc 'giao từng phần, trừ phần huỷ'.",
+    "Nêu thêm: 'Xem lại' không nói rõ bước sau, màn 05 nút Huỷ ngay cạnh thông tin, lưới chỉ thấy giờ từ 14:00.",
+    "Nhắc ngày viết hai kiểu 'Tháng 3, 2027' và 20/03/2027, như góp ý."
+  ],
+  "limits": [
+    "Không biết lưới có cuộn được để xem giờ trước 14:00 không.",
+    "Không thấy hành vi khi chọn giờ không liền nhau hoặc quá 3 giờ.",
+    "Chưa kiểm được trình đọc màn hình và phóng chữ."
+  ]
+}

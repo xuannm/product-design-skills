@@ -1,0 +1,7 @@
+# Trace check
+
+4 requirements, 3 screens, 5 tests, 1 changes: 1 gaps. 3 of 4 requirements have a screen or other target and a test.
+
+| # | Kind | Where | Finding |
+|---|---|---|---|
+| 1 | requirement without a screen | REQ-103 | Warn of frost with a tone and a notice on the display: no screen names it. |

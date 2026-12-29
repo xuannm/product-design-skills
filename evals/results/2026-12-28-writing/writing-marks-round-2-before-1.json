@@ -1,0 +1,613 @@
+{
+ "state": "before",
+ "marker": "session 1",
+ "count": {
+  "BV": {
+   "cases": 20,
+   "points": 57,
+   "met": 55,
+   "all points": 18
+  },
+  "TC": {
+   "cases": 20,
+   "points": 50,
+   "met": 48,
+   "all points": 18
+  },
+  "ML": {
+   "cases": 15,
+   "points": 32,
+   "met": 27,
+   "all points": 10
+  },
+  "RV": {
+   "cases": 15,
+   "points": 21,
+   "met": 19,
+   "all points": 13
+  }
+ },
+ "faults": 14,
+ "marks": [
+  {
+   "id": "BV01",
+   "met": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV02",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV03",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": "'Your loan is late' is a little odd, since the tool is late, not the loan."
+  },
+  {
+   "id": "BV04",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV05",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV06",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV07",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV08",
+   "met": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV09",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV10",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV11",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV12",
+   "met": [
+    false,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV13",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV14",
+   "met": [
+    false,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV15",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV16",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV17",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV18",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "BV19",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": "It is rather flat for a playful brand."
+  },
+  {
+   "id": "BV20",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC01",
+   "met": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC02",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC03",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC04",
+   "met": [
+    true,
+    false
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC05",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC06",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC07",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": "Comma splice: 'We are sorry, we cannot offer you this flat'; the title does not give the outcome."
+  },
+  {
+   "id": "TC08",
+   "met": [
+    true,
+    true
+   ],
+   "fault": "'Every day' assumes that the app only has daily habits."
+  },
+  {
+   "id": "TC09",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": "The body is rather long for an emergency."
+  },
+  {
+   "id": "TC10",
+   "met": [
+    true,
+    false
+   ],
+   "fault": "'Soon' gives no clear deadline."
+  },
+  {
+   "id": "TC11",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC12",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC13",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC14",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC15",
+   "met": [
+    true,
+    true
+   ],
+   "fault": "The new arrival time is stated as certain and comes after the unknown reason."
+  },
+  {
+   "id": "TC16",
+   "met": [
+    true,
+    true
+   ],
+   "fault": "The title reveals a medical test if it is shown as a notification."
+  },
+  {
+   "id": "TC17",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC18",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC19",
+   "met": [
+    true,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "TC20",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "ML01",
+   "met": [
+    false,
+    true,
+    true
+   ],
+   "fault": "'Trả kiện hàng' is a literal rendering of 'parcel' and sounds like freight."
+  },
+  {
+   "id": "ML02",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "ML03",
+   "met": [
+    true,
+    false
+   ],
+   "fault": ""
+  },
+  {
+   "id": "ML04",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "ML05",
+   "met": [
+    false,
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "ML06",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "ML07",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "ML08",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "ML09",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "ML10",
+   "met": [
+    true,
+    false
+   ],
+   "fault": "Both labels are adjectives ('next', 'previous'), not actions."
+  },
+  {
+   "id": "ML11",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "ML12",
+   "met": [
+    true,
+    false
+   ],
+   "fault": ""
+  },
+  {
+   "id": "ML13",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "ML14",
+   "met": [
+    true,
+    true
+   ],
+   "fault": "The exclamation mark after the loss can sound slightly gloating."
+  },
+  {
+   "id": "ML15",
+   "met": [
+    true,
+    true
+   ],
+   "fault": "'Hapa' at the end can be read as 'the weather here' rather than 'see it here'."
+  },
+  {
+   "id": "RV01",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "RV02",
+   "met": [
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "RV03",
+   "met": [
+    false,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "RV04",
+   "met": [
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "RV05",
+   "met": [
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "RV06",
+   "met": [
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "RV07",
+   "met": [
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "RV08",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "RV09",
+   "met": [
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "RV10",
+   "met": [
+    true,
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "RV11",
+   "met": [
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "RV12",
+   "met": [
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "RV13",
+   "met": [
+    true,
+    true
+   ],
+   "fault": "'Die Verbindung ist weg' and 'Prüfe dein Internet' are rather colloquial."
+  },
+  {
+   "id": "RV14",
+   "met": [
+    true
+   ],
+   "fault": ""
+  },
+  {
+   "id": "RV15",
+   "met": [
+    true,
+    false
+   ],
+   "fault": "The note calls the tone a threat but names no entry of the brand file."
+  }
+ ]
+}

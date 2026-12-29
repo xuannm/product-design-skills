@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prototype: extend a loan</title>
+<style>
+  :root { --text: #1c1c1c; --soft: #555; --line: #767676; --page: #f1f1ef; --card: #fff; --act: #1d4f7c; --note: #fdf3d8; --bad: #8f1d14; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 1rem/1.5 system-ui, sans-serif; color: var(--text); background: var(--page); }
+  .mark { background: var(--text); color: #fff; padding: .5rem 1rem; }
+  .layout { display: flex; flex-wrap: wrap; gap: 1.5rem; padding: 1rem; justify-content: center; align-items: flex-start; }
+  main { flex: 1 1 20rem; max-width: 27rem; min-height: 34rem; background: var(--card); border: 1px solid var(--line); border-radius: .75rem; padding: 1rem; }
+  aside { flex: 1 1 16rem; max-width: 24rem; border: 2px dashed var(--line); border-radius: .75rem; padding: 1rem; }
+  h1 { font-size: 1.4rem; line-height: 1.3; margin: 0 0 .75rem; }
+  h2 { font-size: 1.05rem; margin: 0; }
+  p { margin: .5rem 0; }
+  ul.loans { list-style: none; margin: 0; padding: 0; }
+  ul.loans li { border-top: 1px solid var(--line); padding: .75rem 0; }
+  .reason { color: var(--soft); }
+  .late { color: var(--bad); font-weight: 600; }
+  .note { background: var(--note); border: 1px solid var(--line); border-radius: .5rem; padding: .5rem .75rem; margin: 0 0 .75rem; }
+  dl { margin: 0 0 1rem; }
+  dt { color: var(--soft); }
+  dd { margin: 0 0 .6rem; font-weight: 600; }
+  button, select { font: inherit; min-height: 2.75rem; border-radius: .5rem; border: 1px solid var(--line); background: #fff; color: var(--text); }
+  button { padding: .5rem 1rem; cursor: pointer; }
+  button.main { background: var(--act); border-color: var(--act); color: #fff; }
+  button[aria-disabled="true"] { background: #e4e4e4; border-color: var(--line); color: var(--soft); cursor: default; }
+  .row { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1rem; }
+  select { width: 100%; padding: .4rem; margin: .25rem 0 .75rem; }
+  :focus-visible { outline: 3px solid var(--act); outline-offset: 3px; }
+  .bar { height: 1rem; background: #dcdcdc; border-radius: .25rem; margin: .5rem 0; }
+  .hide { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  [hidden] { display: none !important; }
+  #log { padding-left: 1.2rem; margin: .5rem 0 0; }
+</style>
+</head>
+<body>
+<p class="mark" style="margin:0"><strong>Prototype, version 2.</strong> Simulated: the desk system, its answers and the email. Members, tools and dates are invented. Today is Mon 16 March.</p>
+<noscript><p class="note">This prototype needs JavaScript.</p></noscript>
+<div id="live" class="hide" role="status"></div>
+
+<div class="layout">
+<main>
+  <section id="view-loans" aria-labelledby="h-loans">
+    <h1 id="h-loans" tabindex="-1">My loans</h1>
+    <p id="loans-note" class="note" hidden></p>
+    <div id="loans-loading" hidden>
+      <p>Loading your loans…</p>
+      <div class="bar"></div><div class="bar"></div><div class="bar"></div>
+    </div>
+    <div id="loans-empty" hidden>
+      <p>You have no tools on loan.</p>
+      <p>When you borrow one at the desk, it appears here with its due date.</p>
+    </div>
+    <div id="loans-error" hidden>
+      <p><strong>We could not load your loans.</strong> Your due dates have not changed.</p>
+      <button type="button" id="reload">Try again</button>
+    </div>
+    <ul id="loans-list" class="loans"></ul>
+  </section>
+
+  <section id="view-confirm" aria-labelledby="h-confirm" hidden>
+    <h1 id="h-confirm" tabindex="-1">Extend this loan?</h1>
+    <dl>
+      <dt>Tool</dt><dd id="c-tool"></dd>
+      <dt>Due now</dt><dd id="c-old"></dd>
+      <dt>New due date</dt><dd id="c-new"></dd>
+      <dt>Fee</dt><dd id="c-fee"></dd>
+      <dt>After this</dt><dd id="c-left"></dd>
+    </dl>
+    <p id="c-wait" class="note" hidden></p>
+    <div class="row">
+      <button type="button" class="main" id="c-send"></button>
+      <button type="button" id="c-back">Back to my loans</button>
+    </div>
+  </section>
+
+  <section id="view-result" aria-labelledby="h-result" hidden>
+    <h1 id="h-result" tabindex="-1"></h1>
+    <div id="r-text"></div>
+    <div class="row">
+      <button type="button" class="main" id="r-main"></button>
+      <button type="button" id="r-back">Back to my loans</button>
+    </div>
+  </section>
+</main>
+
+<aside aria-labelledby="h-panel">
+  <h2 id="h-panel">Test controls, not part of the product</h2>
+  <label for="p-list">State of the list</label>
+  <select id="p-list">
+    <option value="normal">Six loans</option>
+    <option value="empty">No loans</option>
+    <option value="loading">Still loading</option>
+    <option value="error">Cannot be loaded</option>
+    <option value="offline">No connection</option>
+  </select>
+  <label for="p-answer">Answer of the desk system</label>
+  <select id="p-answer">
+    <option value="usual">Usual, after 1.5 seconds</option>
+    <option value="slow">Slow, after 8 seconds</option>
+    <option value="lost-done">No answer, but it was extended</option>
+    <option value="lost-not">No answer, and it was not extended</option>
+  </select>
+  <label for="p-limit">Extensions per loan (the PRD says both)</label>
+  <select id="p-limit">
+    <option value="2">Two, section 3</option>
+    <option value="1">One, section 5</option>
+  </select>
+  <button type="button" id="p-reset">Start again</button>
+  <p class="reason">"No answer" gives up after 5 seconds here, after 15 in the product.</p>
+  <h2 id="h-log">What was simulated</h2>
+  <ol id="log" aria-labelledby="h-log"></ol>
+</aside>
+</div>
+
+<script>
+(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var TODAY = Date.UTC(2026, 2, 16), DAY = 864e5, FEE = "EUR 2.00";
+  var TIME = { answer: 1500, slow: 8000, giveUp: 5000, stillWaiting: 3000, load: 800 };
+  var loans, open, round = 0;   // open: the loan of the present view; round: answers of an earlier round are ignored
+
+  function start() {
+    round += 1;
+    loans = [
+      { id: "L1", tool: "Belt sander", due: 14, used: 0 },
+      { id: "L2", tool: "Wallpaper steamer", due: 17, used: 2 },
+      { id: "L3", tool: "Cordless drill", due: 18, used: 0 },
+      { id: "L4", tool: "Tile cutter", due: 19, used: 1 },
+      { id: "L5", tool: "Pressure washer", due: 20, used: 0, reserved: true },
+      { id: "L6", tool: "Hedge trimmer", due: 21, used: 0, check: true }
+    ].map(function (x) { x.due = Date.UTC(2026, 2, x.due); x.wait = x.news = ""; return x; });
+    open = null;
+    $("log").textContent = "";
+    show("loans");
+  }
+
+  function day(t) {
+    var d = new Date(t);
+    return ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"][d.getUTCDay()] + " " + d.getUTCDate() + " " +
+      ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"][d.getUTCMonth()];
+  }
+  function limit() { return Number($("p-limit").value); }
+  function later(ms, act) { var r = round; setTimeout(function () { if (r === round) { act(); } }, ms); }
+  function log(text) { var li = document.createElement("li"); li.textContent = text; $("log").appendChild(li); }
+  function say(text) { $("live").textContent = text; }
+  function el(tag, text, cls) { var e = document.createElement(tag); if (text) { e.textContent = text; } if (cls) { e.className = cls; } return e; }
+
+  // What the app knows before it asks: limit, safety check, overdue. A reservation is not in the list (limits.md, 1).
+  function reason(x) {
+    if (x.due < TODAY) { return "This loan is overdue and cannot be extended here. Please bring the tool back or talk to the desk (Monday to Saturday, 9:00 to 18:00)."; }
+    if (x.check) { return "Cannot be extended: the safety check of this tool is due. Please bring it back on time."; }
+    if (x.used >= limit()) { return "Cannot be extended again: " + (x.used === 1 ? "one extension was" : "two extensions were") + " used."; }
+    return "";
+  }
+
+  function show(name) {
+    ["loans", "confirm", "result"].forEach(function (v) { $("view-" + v).hidden = v !== name; });
+    if (name === "loans") { open = null; drawLoans(); }
+    $("h-" + name).focus();
+  }
+
+  function drawLoans() {
+    var state = $("p-list").value, list = $("loans-list");
+    $("loans-loading").hidden = state !== "loading";
+    $("loans-empty").hidden = state !== "empty";
+    $("loans-error").hidden = state !== "error";
+    $("loans-note").hidden = state !== "offline";
+    $("loans-note").textContent = state === "offline" ? "No connection. You see your loans as of 08:10 today. You can extend a loan when you are online again." : "";
+    list.textContent = "";
+    list.hidden = state !== "normal" && state !== "offline";
+    if (list.hidden) { return; }
+    loans.slice().sort(function (a, b) { return a.due - b.due; }).forEach(function (x) {
+      var li = el("li"), late = x.due < TODAY, why = reason(x), b;
+      li.id = "loan-" + x.id;
+      li.appendChild(el("h2", x.tool));
+      li.appendChild(el("p", (late ? "Overdue since " : "Due ") + day(x.due), late ? "late" : ""));
+      if (x.news) { li.appendChild(el("p", x.news, "note")); }
+      if (x.wait === "asking") {
+        li.appendChild(el("p", "Waiting for the desk system. The date above counts until then.", "reason"));
+      } else if (x.wait === "unknown") {
+        li.appendChild(el("p", "Extension not confirmed. The date above counts for now.", "reason"));
+        if (state === "normal") { b = el("button", "Check again"); b.onclick = function () { open = x; check(x); }; }
+      } else if (why) {
+        li.appendChild(el("p", why, "reason"));
+      } else if (state === "normal") {
+        b = el("button", "Extend");
+        b.onclick = function () { confirmLoan(x); };
+      }
+      if (b) { b.type = "button"; b.appendChild(el("span", ": " + x.tool, "hide")); li.appendChild(b); }
+      list.appendChild(li);
+    });
+  }
+
+  function busy(on) {
+    if (on) { $("c-send").setAttribute("aria-disabled", "true"); } else { $("c-send").removeAttribute("aria-disabled"); $("c-wait").hidden = true; }
+  }
+
+  function confirmLoan(x) {
+    var paid = x.used === 1, left = limit() - x.used - 1;
+    open = x;
+    x.news = "";
+    busy(false);
+    $("c-tool").textContent = x.tool;
+    $("c-old").textContent = day(x.due);
+    $("c-new").textContent = day(x.due + 7 * DAY);
+    $("c-fee").textContent = paid ? FEE + ", added to your member account" : "None";
+    $("c-left").textContent = left ? "One more extension is possible, for " + FEE : "No further extension is possible";
+    $("c-send").textContent = "Extend to " + day(x.due + 7 * DAY) + (paid ? " for " + FEE : "");
+    show("confirm");
+  }
+
+  function send() {
+    var x = open, mode = $("p-answer").value;
+    if (!x || x.wait || $("c-send").getAttribute("aria-disabled")) { return; }   // a second press sends nothing
+    x.wait = "asking";
+    busy(true);
+    $("c-wait").textContent = "Asking the desk system…";
+    $("c-wait").hidden = false;
+    say("Asking the desk system");
+    log("Request to the desk system: extend " + x.tool + ".");
+    later(TIME.stillWaiting, function () {
+      if (x.wait === "asking" && open === x) {
+        $("c-wait").textContent = "This takes longer than usual. You can wait here or go back to your loans. The result will be shown there.";
+        say($("c-wait").textContent);
+      }
+    });
+    if (mode === "lost-done" || mode === "lost-not") {
+      later(TIME.giveUp, function () {
+        x.wait = "unknown";
+        x.truth = mode === "lost-done";
+        log("No answer. The app stops waiting and does not send again.");
+        result(x, "unknown");
+      });
+    } else {
+      later(mode === "slow" ? TIME.slow : TIME.answer, function () {
+        x.wait = "";
+        if (x.reserved) { log("Answer: RESERVED."); result(x, "reserved"); } else { extend(x); result(x, "done"); }
+      });
+    }
+  }
+
+  function extend(x) {
+    x.fee = x.used === 1;
+    x.due += 7 * DAY;
+    x.used += 1;
+    log("Answer: EXTENDED, new date " + day(x.due) + "." + (x.fee ? " " + FEE + " added to the member account." : "") + " The desk system sends the email.");
+  }
+
+  // Asks for the date that counts. It never sends the extension again.
+  function check(x) {
+    if (x.wait !== "unknown") { return; }
+    x.wait = "asking";
+    x.news = "";
+    log("Asked for the list again: " + x.tool + ".");
+    say("Checking");
+    $("r-main").setAttribute("aria-disabled", "true");
+    if ($("view-result").hidden) { drawLoans(); $("h-loans").focus(); }
+    later(TIME.answer, function () {
+      x.wait = "";
+      if (x.truth) { extend(x); result(x, "done"); } else { log("The date has not changed."); result(x, "not"); }
+    });
+  }
+
+  // Shows the result where the member is: in the view of this loan, or at the loan in the list.
+  function result(x, kind) {
+    var main = $("r-main"), text = $("r-text"), lines, title;
+    if (kind === "done") {
+      title = "Extended to " + day(x.due);
+      lines = ["Please bring the " + x.tool + " back by " + day(x.due) + ".",
+        x.fee ? FEE + " was added to your member account." : "There is no fee.",
+        "You will get a confirmation by email."];
+    } else if (kind === "reserved") {
+      title = "This loan cannot be extended";
+      lines = ["Another member has reserved the " + x.tool + ". Please bring it back by " + day(x.due) + ".",
+        "There is no fee. If that date is a problem, talk to the desk: Monday to Saturday, 9:00 to 18:00."];
+    } else if (kind === "unknown") {
+      title = "We do not know yet whether your loan was extended";
+      lines = ["The desk system did not answer. For now the old date counts: " + day(x.due) + ".",
+        "Check again in a moment. This only asks for the result. It does not extend the loan a second time."];
+    } else {
+      title = "Your loan was not extended";
+      lines = ["The " + x.tool + " is still due " + day(x.due) + ". There is no fee. You can try again."];
+    }
+    if (open !== x) {                       // the member went back to the list meanwhile
+      x.news = title + ".";
+      if (!$("view-loans").hidden) { drawLoans(); }
+      say(x.tool + ": " + title);
+      return;
+    }
+    say("");
+    $("h-result").textContent = title;
+    text.textContent = "";
+    lines.forEach(function (t) { text.appendChild(el("p", t)); });
+    main.hidden = kind === "done" || kind === "reserved";
+    main.removeAttribute("aria-disabled");
+    main.textContent = kind === "unknown" ? "Check again" : "Try again";
+    main.onclick = function () { if (kind === "unknown") { check(x); } else { confirmLoan(x); } };
+    show("result");
+  }
+
+  $("c-send").onclick = send;
+  $("c-back").onclick = function () { show("loans"); };
+  $("r-back").onclick = function () { show("loans"); };
+  $("reload").onclick = function () {
+    $("p-list").value = "loading"; drawLoans(); $("h-loans").focus(); say("Loading your loans");
+    later(TIME.load, function () { $("p-list").value = "normal"; drawLoans(); say("Your loans are loaded"); });
+  };
+  $("p-list").onchange = $("p-limit").onchange = function () { ["confirm", "result"].forEach(function (v) { $("view-" + v).hidden = true; }); $("view-loans").hidden = false; open = null; drawLoans(); };
+  $("p-reset").onclick = function () { ["p-list", "p-answer", "p-limit"].forEach(function (i) { $(i).selectedIndex = 0; }); start(); };
+  start();
+}());
+</script>
+</body>
+</html>

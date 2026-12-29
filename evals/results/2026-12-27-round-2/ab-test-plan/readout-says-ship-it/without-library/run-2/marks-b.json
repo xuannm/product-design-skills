@@ -1,0 +1,46 @@
+{
+ "id": "q04",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "Clicks on \"Buy\" are not the decision metric.",
+   "note": ""
+  },
+  "02": {
+   "pass": false,
+   "evidence": "+13 % (95 % interval +4 % to +23 %)",
+   "note": "Gives rates and a 95% interval but never says, in words or p-value, whether the order difference is significant."
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Ask engineering to compare assignment counts with logged page views",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "Stopping when a result turns significant makes false wins more likely and tends to exaggerate the effect.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "They are not: B's refund rate is twice A's",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "The +13 % is an average of a strong start and a week with no visible gain.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "**No. Don't ship B on Monday.**",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "absent: looked for any claim that B is proven or shown worse than A in orders",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

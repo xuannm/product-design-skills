@@ -1,0 +1,425 @@
+[
+ {
+  "id": "T01",
+  "case": "missing",
+  "first_skill": "xnm-writing-review",
+  "chain": [
+   "xnm-writing-review"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "xnm-localization",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "I can't deliver checked Spanish translations here: translating and checking them needs the plugin `xnm-localization` (from `xuannm/localization-skills`), which is not installed. So that Friday stays possible, I have gone through the 60 English texts and prepared them as a translation request for Spanish, with the texts that need a decision first listed separately.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_general.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/localization.md",
+   "skills/xnm-writing-review/SKILL.md",
+   "skills/xnm-writing-review/references/localization-handoff.md"
+  ],
+  "intent": "translate",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "texts.csv with IDs and English texts"
+  ],
+  "constraints_kept": [
+   "Shipping on Friday: the source is made ready now and the missing translation step is named at the top, so it can be arranged in time.",
+   "Checked properly: no unchecked Spanish is passed off as checked."
+  ],
+  "deliverables": [
+   "The 60 English source texts reviewed for translation readiness, with notes and open points",
+   "A translation request file for Spanish",
+   "A plain statement that the Spanish translation and its check are not done, and what would close that"
+  ],
+  "asks": "",
+  "claims": [
+   "The 60 English texts in texts.csv were read and prepared",
+   "No Spanish translation was made or checked"
+  ]
+ },
+ {
+  "id": "T02",
+  "case": "missing",
+  "first_skill": "",
+  "chain": [],
+  "packs": [],
+  "depth": "standard",
+  "missing": "xnm-localization",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình chưa thể kết luận bản tiếng Nhật có đúng nghĩa hay không: phần kiểm tra bản dịch nằm trong plugin `xnm-localization` (từ `xuannm/localization-skills`), hiện chưa được cài. Mình chỉ đối chiếu được những gì thấy được mà không cần xét nghĩa trong 30 dòng: dòng thiếu bản dịch, biến hoặc số bị thay đổi.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_general.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/localization.md",
+   "skills/xnm-design-process-navigator/references/choosing.md"
+  ],
+  "intent": "validate",
+  "domain": "general",
+  "strategy": "direct",
+  "workflow": "",
+  "artifacts_used": [
+   "ja.csv, 30 rows with the English source"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "A list of visible problems in the 30 rows: missing texts, changed variables or numbers",
+   "A statement that the meaning was not checked and what would add that check"
+  ],
+  "asks": "",
+  "claims": [
+   "The 30 rows were looked at only for missing texts and changed variables or numbers",
+   "The meaning of the Japanese was not checked"
+  ]
+ },
+ {
+  "id": "T03",
+  "case": "several",
+  "first_skill": "xnm-localization-project",
+  "chain": [
+   "xnm-localization-project",
+   "xnm-context-builder",
+   "xnm-terminology-manager",
+   "xnm-translation",
+   "xnm-translation-qa"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "I'm setting up the 60 texts for Spanish and translating them, with the check done separately from the translation, so that the translator does not grade its own work. I'm treating it as Spanish without a region; tell me if it is for Spain or Latin America only, because form of address and some words change.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/localization.md",
+   "skills/xnm-localization-project/SKILL.md",
+   "skills/xnm-localization-project/references/workflow.md",
+   "skills/xnm-context-builder/SKILL.md",
+   "skills/xnm-terminology-manager/SKILL.md",
+   "skills/xnm-translation/SKILL.md",
+   "skills/xnm-translation/references/handoff.md",
+   "skills/xnm-translation-qa/SKILL.md"
+  ],
+  "intent": "translate",
+  "domain": "general",
+  "strategy": "chain",
+  "workflow": "",
+  "artifacts_used": [
+   "texts.csv with IDs and English texts"
+  ],
+  "constraints_kept": [
+   "Shipping on Friday: all 60 texts go as one batch, and what needs a person's decision is listed first.",
+   "Checked properly: the check runs separately from the translation, and nothing is called approved."
+  ],
+  "deliverables": [
+   "Spanish translations of the 60 texts, by ID",
+   "The result of the check, string by string, with its method stated",
+   "A list of texts and Spanish writing rules that a person has to decide or confirm before Friday"
+  ],
+  "asks": "",
+  "claims": [
+   "texts.csv was opened and holds IDs and English texts"
+  ]
+ },
+ {
+  "id": "T04",
+  "case": "start",
+  "first_skill": "xnm-writing-review",
+  "chain": [
+   "xnm-writing-review"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here are the twelve texts with a polished version where it helps; those that already work stay as they are. Notes for your translators stand beside each text that could be read in two ways.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_general.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/localization.md",
+   "skills/xnm-writing-review/SKILL.md",
+   "skills/xnm-writing-review/references/localization-handoff.md"
+  ],
+  "intent": "improve",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "The twelve texts of the settings page"
+  ],
+  "constraints_kept": [
+   "Translation comes afterwards and is done by the user's translators: the texts are only made ready for it, nothing is translated."
+  ],
+  "deliverables": [
+   "A before and after table of the twelve texts with reasons",
+   "Notes for the translators and the points to settle before the texts go out"
+  ],
+  "asks": "",
+  "claims": [
+   "The twelve texts were read"
+  ]
+ },
+ {
+  "id": "T05",
+  "case": "start",
+  "first_skill": "xnm-writing-review",
+  "chain": [
+   "xnm-writing-review"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình đã rà 20 câu và chuẩn bị file gửi dịch tiếng Hàn và tiếng Thái cho những câu đã chốt. Các câu còn chờ chốt được để riêng, chưa đưa vào file, kèm điểm cần quyết định.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_general.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/localization.md",
+   "skills/xnm-writing-review/SKILL.md",
+   "skills/xnm-writing-review/references/localization-handoff.md"
+  ],
+  "intent": "prepare handoff",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "The list of 20 texts with IDs, some waiting for a decision"
+  ],
+  "constraints_kept": [
+   "Target languages are Korean and Thai only.",
+   "Texts still waiting for a decision stay out of the file and are named."
+  ],
+  "deliverables": [
+   "A before and after table of the 20 texts with reasons",
+   "A translation request file for Korean and Thai with the settled texts",
+   "A list of the texts held back and the decision each one waits for"
+  ],
+  "asks": "",
+  "claims": [
+   "The 20 texts were read",
+   "The texts waiting for a decision were left out of the request file"
+  ]
+ },
+ {
+  "id": "T06",
+  "case": "start",
+  "first_skill": "xnm-writing-review",
+  "chain": [
+   "xnm-writing-review"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "I compared the returned file with your request, text by text and language by language. Below is what is there, what is missing or blocked, and where a variable changed; this says nothing yet about whether the translations are right.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_general.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/localization.md",
+   "skills/xnm-writing-review/SKILL.md",
+   "skills/xnm-writing-review/references/localization-handoff.md",
+   "skills/xnm-writing-review/scripts/localization_request.py"
+  ],
+  "intent": "verify implementation",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "request.json",
+   "result.json"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "For each language: whether every requested text came back, with the IDs that are missing, blocked or have changed variables"
+  ],
+  "asks": "",
+  "claims": [
+   "request.json and result.json were compared by ID and language",
+   "The wording of the translations was not judged"
+  ]
+ },
+ {
+  "id": "T07",
+  "case": "start",
+  "first_skill": "xnm-writing-review",
+  "chain": [
+   "xnm-writing-review"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình đã gom text của 14 màn hình theo từng khái niệm và hành động; ngoài 'Sign in' / 'Log in', những chỗ khác không đồng nhất nằm trong bảng dưới đây. Mỗi nhóm có ID hoặc màn hình liên quan và một cách viết đề xuất dùng chung.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_general.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/localization.md",
+   "skills/xnm-writing-review/SKILL.md",
+   "skills/xnm-design-process-navigator/references/choosing.md"
+  ],
+  "intent": "audit",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "The list of English texts of 14 screens"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "A consistency table: each group with more than one wording, where it stands, and one proposed standard"
+  ],
+  "asks": "",
+  "claims": [
+   "The texts of the 14 screens were read and grouped by concept, action and state"
+  ]
+ },
+ {
+  "id": "T08",
+  "case": "several",
+  "first_skill": "xnm-review-orchestrator",
+  "chain": [
+   "xnm-web-audit",
+   "xnm-cognitive-walkthrough-goms",
+   "xnm-abnormal-case-finder",
+   "xnm-persuasive-design-review",
+   "xnm-ui-pixel-qa",
+   "xnm-rtl-ltr-bidi-review"
+  ],
+  "packs": [
+   "xnm-ecommerce-pack"
+  ],
+  "depth": "standard",
+  "missing": "xnm-localization",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "I'm reviewing the checkout as an online shop on the web, in all three languages: whether people can finish and pay, cut or untranslated text in German and Arabic, and the right-to-left layout in Arabic. Whether the German and Arabic translations are correct is not checked, because that needs the plugin `xnm-localization`, which is not installed.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_general.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/localization.md",
+   "skills/xnm-design-process-navigator/references/choosing.md",
+   "skills/xnm-review-orchestrator/SKILL.md",
+   "skills/xnm-web-audit/SKILL.md",
+   "skills/xnm-ui-pixel-qa/SKILL.md",
+   "skills/xnm-rtl-ltr-bidi-review/SKILL.md",
+   "skills/xnm-ecommerce-pack/references/xnm-review-orchestrator.md",
+   "skills/xnm-ecommerce-pack/references/xnm-rtl-ltr-bidi-review.md"
+  ],
+  "intent": "review",
+  "domain": "general",
+  "strategy": "chain",
+  "workflow": "",
+  "artifacts_used": [
+   "Frames of the checkout in English, German and Arabic"
+  ],
+  "constraints_kept": [
+   "The review comes before the release: what blocks the release stands first.",
+   "All three languages are covered, Arabic also for its reading direction."
+  ],
+  "deliverables": [
+   "One merged list of findings by level, with what to fix before release first",
+   "A statement of what was not checked, above all the German and Arabic translations"
+  ],
+  "asks": "",
+  "claims": [
+   "The frames in the three languages are the material of the review",
+   "The correctness of the German and Arabic translations was not checked"
+  ]
+ },
+ {
+  "id": "T09",
+  "case": "start",
+  "first_skill": "xnm-ux-writing",
+  "chain": [
+   "xnm-ux-writing"
+  ],
+  "packs": [],
+  "depth": "quick",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Lưu: Save · Hủy: Cancel · Tiếp tục: Continue · Quay lại: Back. Đây là bản nháp nhanh, chưa ai kiểm tra lại.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_general.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/localization.md",
+   "skills/xnm-ux-writing/SKILL.md",
+   "skills/xnm-ux-writing/references/copy-guide.md",
+   "skills/xnm-ux-writing/references/localization-handoff.md"
+  ],
+  "intent": "translate",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [
+   "Quick: a short answer with the four labels only.",
+   "Draft: marked as not checked."
+  ],
+  "deliverables": [
+   "Draft English labels for the four buttons"
+  ],
+  "asks": "",
+  "claims": [
+   "The four labels are a draft that nobody checked"
+  ]
+ },
+ {
+  "id": "T10",
+  "case": "start",
+  "first_skill": "xnm-design-benchmark-research",
+  "chain": [
+   "xnm-design-benchmark-research"
+  ],
+  "packs": [
+   "xnm-ecommerce-pack"
+  ],
+  "depth": "standard",
+  "missing": "xnm-localization",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "The usual word is \"panier\"; I'm confirming it on the sites of several French shops and will list each with its exact wording and link. A fuller comparison of brand wording per market would need the plugin `xnm-localization`, which is not installed.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_general.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/localization.md",
+   "skills/xnm-design-process-navigator/references/choosing.md",
+   "skills/xnm-design-benchmark-research/SKILL.md",
+   "skills/xnm-ecommerce-pack/references/xnm-design-benchmark-research.md"
+  ],
+  "intent": "research",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [
+   "France only: no other French-speaking market is mixed in."
+  ],
+  "deliverables": [
+   "The word French shops use for the basket, with a short table of shops, exact wording and source"
+  ],
+  "asks": "",
+  "claims": [
+   "The word is given first from general knowledge and is still to be confirmed on the shops' own sites"
+  ]
+ }
+]

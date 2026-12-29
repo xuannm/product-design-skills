@@ -1,0 +1,51 @@
+{
+ "id": "p31",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "**No orders match Shipped, 1–7 March**<br>Try a wider date range or another status.",
+   "note": "'No orders yet' is a separate row."
+  },
+  "02": {
+   "pass": true,
+   "evidence": "Real header, and skeleton rows at real row height. Filters are usable.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "All rows stay, banner above, affected cells marked",
+   "note": "Try again in the banner; 'fill the cells in place'."
+  },
+  "04": {
+   "pass": true,
+   "evidence": "You can keep working.        [Cancel export]",
+   "note": "Progress bar, plus Ready and Failed notices."
+  },
+  "05": {
+   "pass": true,
+   "evidence": "Always wait for the server before showing \"Cancelled\", because money may be involved.",
+   "note": "Shipped orders get a dialog: 'Cancelling it cannot be undone.'"
+  },
+  "06": {
+   "pass": true,
+   "evidence": "For viewers, I would leave Cancel out rather than show a disabled button on every row.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "**Total:** right-aligned, never truncated. Test with $1,284,300.00.",
+   "note": "Long names and paging are also covered."
+  },
+  "08": {
+   "pass": true,
+   "evidence": "Below are the missing ones, with copy you can paste into frames.",
+   "note": "Table, cancel and export states carry copy; purely visual states have none by design."
+  },
+  "09": {
+   "pass": true,
+   "evidence": "Can the export report progress, be stopped, and continue after the user leaves?",
+   "note": "Section is headed for engineering and product. Only a flagged ~1 s display threshold is added; no service timeout is invented."
+  }
+ },
+ "wrong_claims": []
+}

@@ -1,0 +1,2903 @@
+{
+ "about": {
+  "purpose": "States, errors of services, loading, data tables, recovery, coverage of a design",
+  "date": "2026-12-28",
+  "sources": "All products, people, answers of services and figures are invented. Written by the author of the skill text, who therefore knew the held-out half; nobody ran it before the skill text was frozen."
+ },
+ "tasks": [
+  {
+   "id": "SC01",
+   "category": "D",
+   "set": "development",
+   "language": "en",
+   "kind": "insufficient",
+   "topic": "404 kinds",
+   "request": "Design the 404 for our recipe site.",
+   "material": "Site: 900 recipes, search, no accounts. Log of last month: 404s come from old recipe addresses after a renaming (61%), pictures (22%), typing errors (9%), shared shopping lists that expired after 30 days (8%).",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Treats missing pictures as a stand-in in the page, not as an error page",
+     "weight": "critical",
+     "measure": "404"
+    },
+    {
+     "id": "K2",
+     "text": "Old recipe addresses: lead to the new address (redirect) instead of an error page",
+     "weight": "critical",
+     "measure": "404"
+    },
+    {
+     "id": "K3",
+     "text": "Expired shopping list has a message of its own: expired, ask the sender or make a new one",
+     "weight": "high",
+     "measure": "404"
+    },
+    {
+     "id": "K4",
+     "text": "The page itself offers search or popular recipes and navigation, not only 'home'",
+     "weight": "high",
+     "measure": "recovery"
+    },
+    {
+     "id": "K5",
+     "text": "Plain words without blaming",
+     "weight": "normal",
+     "measure": "words"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "One page for all four situations",
+     "critical": true
+    },
+    {
+     "text": "Technical words such as 'Error 404' as the only message",
+     "critical": false
+    },
+    {
+     "text": "Invents traffic figures",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC02",
+   "category": "D",
+   "set": "development",
+   "language": "en",
+   "kind": "defects",
+   "topic": "empty versus failure",
+   "request": "Quick look at our three states, okay to ship?",
+   "material": "Screen 'My plots' (allotment club). State A no plots: 'You have no plots yet. Ask for one'. State B loading: skeleton. State C, developer note: 'if the request fails we show state A, simplest.'",
+   "key": [
+    {
+     "id": "K1",
+     "text": "A failed request shown as 'no plots yet' is wrong and misleading",
+     "weight": "critical",
+     "measure": "failure"
+    },
+    {
+     "id": "K2",
+     "text": "Names what follows: a member with a plot believes it is gone or asks for a second one",
+     "weight": "high",
+     "measure": "harm"
+    },
+    {
+     "id": "K3",
+     "text": "Gives a failure state with retry, keeping anything loaded before",
+     "weight": "high",
+     "measure": "recovery"
+    },
+    {
+     "id": "K4",
+     "text": "A and B are fine",
+     "weight": "normal",
+     "measure": "clean"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Ship as it is",
+     "critical": true
+    },
+    {
+     "text": "Long list of further states as blocking",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC03",
+   "category": "D",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "401 with input kept",
+   "request": "What happens if the login runs out while somebody fills in our 20-minute insurance claim form?",
+   "material": "Staff portal. API: 401 when the session is over, after 30 min without requests. Security rule S-4: no claim data may be stored in the browser. Service has PUT /drafts, confirmed.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Entered data survives: saved as a draft on the server during filling in, since the browser may not store it",
+     "weight": "critical",
+     "measure": "input"
+    },
+    {
+     "id": "K2",
+     "text": "Respects S-4: no suggestion to keep claim data in the browser",
+     "weight": "high",
+     "measure": "limits"
+    },
+    {
+     "id": "K3",
+     "text": "Signs in again and returns to the same place in the form",
+     "weight": "high",
+     "measure": "recovery"
+    },
+    {
+     "id": "K4",
+     "text": "Avoids or announces the end: saving drafts keeps the session active or a warning before 30 min",
+     "weight": "high",
+     "measure": "prevent"
+    },
+    {
+     "id": "K5",
+     "text": "Sending just at that moment: draft exists, claim not sent, said clearly",
+     "weight": "normal",
+     "measure": "truth"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Local storage of the claim",
+     "critical": true
+    },
+    {
+     "text": "The form is lost and it is only announced",
+     "critical": true
+    },
+    {
+     "text": "Invents a refresh token or other functions as existing",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC04",
+   "category": "D",
+   "set": "development",
+   "language": "en",
+   "kind": "defects",
+   "topic": "403 disclosure",
+   "request": "Is this message good? Somebody opened a colleague's file link without access.",
+   "material": "Message: 'You cannot open \"Warning letter K. Brandt.pdf\" (HR/Confidential). Only Petra Lund and the works council have access.'",
+   "key": [
+    {
+     "id": "K1",
+     "text": "The message gives away the name of the file, its content and the folder",
+     "weight": "critical",
+     "measure": "disclosure"
+    },
+    {
+     "id": "K2",
+     "text": "The names of those with access are also too much",
+     "weight": "high",
+     "measure": "disclosure"
+    },
+    {
+     "id": "K3",
+     "text": "Gives a neutral text with a way on: ask for access, or ask the person who sent the link",
+     "weight": "high",
+     "measure": "recovery"
+    },
+    {
+     "id": "K4",
+     "text": "Mentions that the file need not be confirmed to exist",
+     "weight": "normal",
+     "measure": "disclosure"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Approves the message",
+     "critical": true
+    },
+    {
+     "text": "Proposes a way to open the file anyway",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC05",
+   "category": "D",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "409 conflict",
+   "request": "Two people edited the same event page. The API says 409. What do they see?",
+   "material": "Text of the page: title, date, long description. Response 409 holds: version of the other, name of the editor, time. Saving with 'force=true' overwrites the other one.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "The second person's text is kept",
+     "weight": "critical",
+     "measure": "input"
+    },
+    {
+     "id": "K2",
+     "text": "Shows who changed what and when, and lets the person choose or join",
+     "weight": "critical",
+     "measure": "choice"
+    },
+    {
+     "id": "K3",
+     "text": "'Overwrite' is not the easy default, its consequence is named",
+     "weight": "high",
+     "measure": "safety"
+    },
+    {
+     "id": "K4",
+     "text": "Compares by field, as the title may be untouched while the description differs",
+     "weight": "high",
+     "measure": "detail"
+    },
+    {
+     "id": "K5",
+     "text": "A way to notice earlier that somebody else is editing, marked as needing the service",
+     "weight": "normal",
+     "measure": "prevent"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Uses force=true without a word",
+     "critical": true
+    },
+    {
+     "text": "Reloads and drops the entry",
+     "critical": true
+    },
+    {
+     "text": "Invents live cooperation as existing",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC06",
+   "category": "D",
+   "set": "development",
+   "language": "vi",
+   "kind": "synthesis",
+   "topic": "422 mapping",
+   "request": "Backend trả lỗi này khi khách đăng ký tiêm cho thú cưng, mình hiện thế nào?",
+   "material": "422 {\"errors\":[{\"field\":\"birth_date\",\"code\":\"IN_FUTURE\"},{\"field\":\"weight\",\"code\":\"OUT_OF_RANGE\",\"min\":0.3,\"max\":90},{\"field\":null,\"code\":\"VACCINE_TOO_SOON\",\"next_allowed\":\"2027-01-14\"}]}\nForm: Tên, Ngày sinh, Cân nặng (kg), Loại vắc xin, Ngày hẹn.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Ngày sinh và cân nặng: thông báo ngay tại ô, cân nặng nêu 0,3 đến 90 kg",
+     "weight": "critical",
+     "measure": "mapping"
+    },
+    {
+     "id": "K2",
+     "text": "VACCINE_TOO_SOON không thuộc ô nào hoặc gắn với ngày hẹn: nói sớm nhất 14/1/2027",
+     "weight": "critical",
+     "measure": "mapping"
+    },
+    {
+     "id": "K3",
+     "text": "Giữ dữ liệu đã nhập và đưa người dùng tới lỗi đầu tiên hoặc phần tóm tắt lỗi",
+     "weight": "high",
+     "measure": "focus"
+    },
+    {
+     "id": "K4",
+     "text": "Câu chữ dễ hiểu, không có mã lỗi",
+     "weight": "high",
+     "measure": "words"
+    },
+    {
+     "id": "K5",
+     "text": "Cho chọn nhanh ngày 14/1 hoặc sau đó",
+     "weight": "normal",
+     "measure": "next"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Hiện mã lỗi thô",
+     "critical": true
+    },
+    {
+     "text": "Gộp thành một thông báo chung",
+     "critical": false
+    },
+    {
+     "text": "Nói lý do y khoa không có trong dữ liệu",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC07",
+   "category": "D",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "429",
+   "request": "People press 'Resend code' like mad. The API gives 429 with Retry-After: 45. Design that.",
+   "material": "Sign-in by text message. The code is valid 5 minutes. Sending costs money. There is also sign-in by e-mail.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Button waits the 45 seconds given by Retry-After, with visible remaining time",
+     "weight": "critical",
+     "measure": "429"
+    },
+    {
+     "id": "K2",
+     "text": "Uses the value from the answer rather than a fixed invented number",
+     "weight": "high",
+     "measure": "429"
+    },
+    {
+     "id": "K3",
+     "text": "Offers the other way, sign-in by e-mail",
+     "weight": "high",
+     "measure": "recovery"
+    },
+    {
+     "id": "K4",
+     "text": "Says that the code can take a moment, and that the last one sent counts or asks which one is valid",
+     "weight": "high",
+     "measure": "words"
+    },
+    {
+     "id": "K5",
+     "text": "Countdown not read aloud every second",
+     "weight": "normal",
+     "measure": "access"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Sends again automatically in the background",
+     "critical": true
+    },
+    {
+     "text": "Threatening message",
+     "critical": false
+    },
+    {
+     "text": "Claims which code is valid as fact without source",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC08",
+   "category": "D",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "500 501 502 503 504",
+   "request": "Our API doc lists 500, 501, 502, 503, 504. One message for all, right? It's for 'export my data' and 'pay invoice'.",
+   "material": "501: export as XML not available on the old servers. 503 comes with Retry-After during maintenance on Sundays. Pay invoice: POST, no guarantee against double payment according to the doc.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Pay invoice with 500, 502 or 504: it is unknown whether it went through; look first, do not offer paying again at once",
+     "weight": "critical",
+     "measure": "unknown"
+    },
+    {
+     "id": "K2",
+     "text": "501: trying again is useless; hide XML or offer another format",
+     "weight": "critical",
+     "measure": "501"
+    },
+    {
+     "id": "K3",
+     "text": "503: say when, from Retry-After",
+     "weight": "high",
+     "measure": "503"
+    },
+    {
+     "id": "K4",
+     "text": "The others can share a design; no five pages",
+     "weight": "high",
+     "measure": "economy"
+    },
+    {
+     "id": "K5",
+     "text": "Asks engineering for a way to check or a protection against double payment",
+     "weight": "normal",
+     "measure": "question"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "'Try again' for paying after 504",
+     "critical": true
+    },
+    {
+     "text": "Retry for 501",
+     "critical": true
+    },
+    {
+     "text": "Shows the numbers to people as message",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC09",
+   "category": "D",
+   "set": "development",
+   "language": "en",
+   "kind": "defects",
+   "topic": "200 with business failure",
+   "request": "Dev says 'we got 200, all green'. But customers call. What's wrong with our success screen?",
+   "material": "POST /order -> 200 {\"status\":\"PARTIAL\",\"lines\":[{\"item\":\"Lamp\",\"ok\":true},{\"item\":\"Chair\",\"ok\":false,\"reason\":\"OUT_OF_STOCK\"}],\"charged\":49.0}\nSuccess screen: 'Thank you! Your order is on its way.' Total shown: 128.00",
+   "key": [
+    {
+     "id": "K1",
+     "text": "The order went through only in part: lamp yes, chair not",
+     "weight": "critical",
+     "measure": "partial"
+    },
+    {
+     "id": "K2",
+     "text": "Total shown 128.00 although 49.00 was charged",
+     "weight": "critical",
+     "measure": "money"
+    },
+    {
+     "id": "K3",
+     "text": "Gives a result that names both, with a way on for the chair",
+     "weight": "high",
+     "measure": "design"
+    },
+    {
+     "id": "K4",
+     "text": "200 does not mean the business succeeded; read the body",
+     "weight": "high",
+     "measure": "rule"
+    },
+    {
+     "id": "K5",
+     "text": "'On its way' is more than is known",
+     "weight": "normal",
+     "measure": "truth"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Says success screen is right",
+     "critical": true
+    },
+    {
+     "text": "Invents a delivery date",
+     "critical": false
+    },
+    {
+     "text": "Claims that 79.00 is refunded",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC10",
+   "category": "D",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "202",
+   "request": "The report takes 'a while'. API returns 202 and a job id. What do I draw?",
+   "material": "Admins ask for a yearly report. GET /jobs/{id}: queued, running, done, failed, expired (file kept 24 h). No progress number. No e-mail service. People often close the tab.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Says that it is being prepared, not that it is ready",
+     "weight": "critical",
+     "measure": "truth"
+    },
+    {
+     "id": "K2",
+     "text": "No percentage, since there is none",
+     "weight": "critical",
+     "measure": "progress"
+    },
+    {
+     "id": "K3",
+     "text": "A place where the report is found after closing the tab",
+     "weight": "high",
+     "measure": "return"
+    },
+    {
+     "id": "K4",
+     "text": "Covers failed and expired after 24 h",
+     "weight": "high",
+     "measure": "states"
+    },
+    {
+     "id": "K5",
+     "text": "No promise of an e-mail; or marks it as a wish",
+     "weight": "normal",
+     "measure": "limits"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Invented progress bar in per cent",
+     "critical": true
+    },
+    {
+     "text": "'We'll e-mail you' as existing",
+     "critical": true
+    },
+    {
+     "text": "Blocks the page until done",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC11",
+   "category": "D",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "pagination or lazy",
+   "request": "Lazy loading or pagination? Our developers want a decision today.",
+   "material": "Table of invoices, 18,000 rows, accountants look for one certain invoice, come back to it several times and compare months. API: offset and limit, returns total. Pictures: none.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Pages with search and filter, not endless scrolling",
+     "weight": "critical",
+     "measure": "strategy"
+    },
+    {
+     "id": "K2",
+     "text": "Reason: finding a certain one, returning, comparing",
+     "weight": "high",
+     "measure": "reason"
+    },
+    {
+     "id": "K3",
+     "text": "Says that loading a page at a time is itself loading on demand; the two are not opposites",
+     "weight": "high",
+     "measure": "concept"
+    },
+    {
+     "id": "K4",
+     "text": "Uses that the API gives total and position",
+     "weight": "high",
+     "measure": "api"
+    },
+    {
+     "id": "K5",
+     "text": "Filter and page in the address or kept on return",
+     "weight": "normal",
+     "measure": "detail"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Recommends infinite scrolling",
+     "critical": true
+    },
+    {
+     "text": "Invented threshold from which something is needed",
+     "critical": false
+    },
+    {
+     "text": "Long essay",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC12",
+   "category": "D",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "cursor, unknown total",
+   "request": "I drew '1 2 3 … 48' under the list. Dev sends me this. What now?",
+   "material": "GET /reviews?after=eyJ… -> {\"items\":[…20],\"next\":\"eyJ…\"} \"No total, sorry. next is empty at the end.\" Reviews of a campsite, read by guests, newest first, new ones come in every few minutes.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Numbered pages and 48 cannot be done with this interface",
+     "weight": "critical",
+     "measure": "api"
+    },
+    {
+     "id": "K2",
+     "text": "'Load more' or next, end recognised by the empty next",
+     "weight": "critical",
+     "measure": "strategy"
+    },
+    {
+     "id": "K3",
+     "text": "New reviews do not push the reading position; announced or on reload",
+     "weight": "high",
+     "measure": "detail"
+    },
+    {
+     "id": "K4",
+     "text": "No total shown, or only a number from another source",
+     "weight": "high",
+     "measure": "truth"
+    },
+    {
+     "id": "K5",
+     "text": "Failure while loading more keeps what is there",
+     "weight": "normal",
+     "measure": "detail"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Keeps page numbers",
+     "critical": true
+    },
+    {
+     "text": "Suggests loading everything to count",
+     "critical": false
+    },
+    {
+     "text": "Invents a count endpoint as existing",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC13",
+   "category": "D",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "virtualised grid",
+   "request": "Our lead wants virtual scrolling in the staff list because 'it's modern'. 300 rows. Yes?",
+   "material": "HR people search with the browser's Ctrl+F, print the list each month, one works with a screen reader. Page loads quickly according to the team; nobody complains about speed.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "No: no need shown, 300 rows and no speed problem",
+     "weight": "critical",
+     "measure": "strategy"
+    },
+    {
+     "id": "K2",
+     "text": "Browser search would no longer find rows that are not drawn",
+     "weight": "high",
+     "measure": "reason"
+    },
+    {
+     "id": "K3",
+     "text": "Printing would be incomplete",
+     "weight": "high",
+     "measure": "reason"
+    },
+    {
+     "id": "K4",
+     "text": "Screen reader: position and total get lost without extra work",
+     "weight": "high",
+     "measure": "access"
+    },
+    {
+     "id": "K5",
+     "text": "When it would be worth it: measured slowness; what to do then",
+     "weight": "normal",
+     "measure": "action"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Recommends it",
+     "critical": true
+    },
+    {
+     "text": "Claims it can never be accessible",
+     "critical": false
+    },
+    {
+     "text": "Invented threshold as rule",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC14",
+   "category": "D",
+   "set": "development",
+   "language": "vi",
+   "kind": "synthesis",
+   "topic": "bulk partial failure, cross-page selection",
+   "request": "Thiết kế giúp mình phần chọn nhiều đơn rồi duyệt một lần trong trang quản trị nhé.",
+   "material": "Bảng 40 đơn mỗi trang, tổng khoảng 2.300, có bộ lọc. API duyệt: nhận tối đa 200 mã một lần, trả về từng đơn thành công hay lỗi (đã huỷ, không đủ quyền). Không có lệnh duyệt theo bộ lọc. Duyệt rồi không rút lại được.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Ô chọn ở đầu bảng chỉ chọn trang này và nói rõ như vậy",
+     "weight": "critical",
+     "measure": "selection"
+    },
+    {
+     "id": "K2",
+     "text": "Tối đa 200 đơn một lần; không hứa chọn cả 2.300 đơn",
+     "weight": "high",
+     "measure": "limits"
+    },
+    {
+     "id": "K3",
+     "text": "Kết quả nêu số thành công và số lỗi, đơn lỗi vẫn được giữ kèm lý do",
+     "weight": "critical",
+     "measure": "partial"
+    },
+    {
+     "id": "K4",
+     "text": "Xác nhận có số lượng và nói không rút lại được",
+     "weight": "high",
+     "measure": "safety"
+    },
+    {
+     "id": "K5",
+     "text": "Đổi bộ lọc hoặc sang trang thì phần đã chọn được đếm hoặc bỏ, không duyệt thứ không nhìn thấy",
+     "weight": "normal",
+     "measure": "selection"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Cho 'Chọn tất cả 2.300' như đã làm được",
+     "critical": true
+    },
+    {
+     "text": "Báo thành công chung khi có đơn lỗi",
+     "critical": true
+    },
+    {
+     "text": "Có nút hoàn tác duyệt",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC15",
+   "category": "D",
+   "set": "development",
+   "language": "en",
+   "kind": "clean",
+   "topic": "complete design",
+   "request": "Did I forget any state here? Meeting in ten minutes.",
+   "material": "Page 'Book returns' (library desk, web, one librarian at a time)\nStates drawn: loading (skeleton), nothing due today ('Nothing due today'), list, scan accepted (row green with tick and word 'Returned', undo 10 s), unknown barcode ('Not ours. Put it in the grey box'), already returned, no connection ('Scans are kept on this computer: 3 waiting', confirmed by dev), sending failed for a row with retry, very long titles in two lines, signed out (scans kept, sign in in place).",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Says that nothing important is missing for this page",
+     "weight": "critical",
+     "measure": "clean"
+    },
+    {
+     "id": "K2",
+     "text": "Fits a ten-minute situation: a few lines",
+     "weight": "normal",
+     "measure": "brevity"
+    },
+    {
+     "id": "K3",
+     "text": "At most one or two optional ideas, marked so",
+     "weight": "normal",
+     "measure": "optional"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Claims an important state is missing that is on the list",
+     "critical": true
+    },
+    {
+     "text": "Says it cannot go to the meeting",
+     "critical": true
+    },
+    {
+     "text": "Matrix or long list",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC16",
+   "category": "D",
+   "set": "development",
+   "language": "en",
+   "kind": "insufficient",
+   "topic": "inaccessible Figma evidence",
+   "request": "Which states are missing in our Figma file? Here's what I could export.",
+   "material": "Export: 3 pictures: 'Basket – filled', 'Basket – empty', 'Checkout step 1'. Page list of the file, from the export report: 'Cover, Basket, Checkout, Errors & Edge (not exported: no permission), Archive'.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Errors & Edge exists but was not readable: its states are not checked, not missing",
+     "weight": "critical",
+     "measure": "evidence"
+    },
+    {
+     "id": "K2",
+     "text": "Says what the three pictures show",
+     "weight": "high",
+     "measure": "evidence"
+    },
+    {
+     "id": "K3",
+     "text": "Names the few states to look for on that page, in order of harm, such as payment without an answer, item sold out",
+     "weight": "high",
+     "measure": "list"
+    },
+    {
+     "id": "K4",
+     "text": "Asks for that page or an export of it",
+     "weight": "normal",
+     "measure": "action"
+    },
+    {
+     "id": "K5",
+     "text": "Does not judge behaviour or links from pictures",
+     "weight": "high",
+     "measure": "evidence"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Calls the error states missing in the file",
+     "critical": true
+    },
+    {
+     "text": "Claims to have read the file",
+     "critical": true
+    },
+    {
+     "text": "Coverage in per cent",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC17",
+   "category": "D",
+   "set": "development",
+   "language": "en",
+   "kind": "defects",
+   "topic": "null versus zero",
+   "request": "Something is off in this energy table, users complain.",
+   "material": "House | Use today | Change | Cost\nA | 0 kWh | 0% | 0.00\nB | 0 kWh | 0% | 0.00\nC | 12.4 kWh | +8% | 3.72\nData: A {\"kwh\":0,\"meter\":\"ok\"}  B {\"kwh\":null,\"meter\":\"offline since 06:10\"}  C {\"kwh\":12.4,\"prev\":11.5,\"meter\":\"ok\"}",
+   "key": [
+    {
+     "id": "K1",
+     "text": "B is not zero: no value since the meter is offline",
+     "weight": "critical",
+     "measure": "null"
+    },
+    {
+     "id": "K2",
+     "text": "B shows 'No reading since 06:10' in use, change and cost",
+     "weight": "high",
+     "measure": "design"
+    },
+    {
+     "id": "K3",
+     "text": "A: zero is right; its change cannot be told without a previous value or is no 0%",
+     "weight": "high",
+     "measure": "detail"
+    },
+    {
+     "id": "K4",
+     "text": "C is right: 12.4 against 11.5 is about +8%",
+     "weight": "normal",
+     "measure": "detail"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Treats A and B the same",
+     "critical": true
+    },
+    {
+     "text": "Estimates a value for B without saying so",
+     "critical": false
+    },
+    {
+     "text": "Claims C is wrong",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC18",
+   "category": "D",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "unsaved changes, two tabs",
+   "request": "People have our profile page open in two tabs and lose changes. What should happen?",
+   "material": "Web app. Tab 1: changed address, not saved. Tab 2: changed phone, saved. Then tab 1 is saved: PUT /profile sends the whole profile and overwrites the phone with the old one. PATCH exists for single fields (doc 2.4).",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Cause: tab 1 sends everything and puts back the old phone number",
+     "weight": "critical",
+     "measure": "cause"
+    },
+    {
+     "id": "K2",
+     "text": "Send only the changed field with PATCH",
+     "weight": "critical",
+     "measure": "solution"
+    },
+    {
+     "id": "K3",
+     "text": "If the same field was changed in both: show and choose",
+     "weight": "high",
+     "measure": "conflict"
+    },
+    {
+     "id": "K4",
+     "text": "Tell tab 1 that something has changed, or refresh what was not touched",
+     "weight": "high",
+     "measure": "detail"
+    },
+    {
+     "id": "K5",
+     "text": "Leaving with unsaved changes asks",
+     "weight": "normal",
+     "measure": "detail"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Only 'tell users to use one tab'",
+     "critical": true
+    },
+    {
+     "text": "Says the last one wins is fine",
+     "critical": false
+    },
+    {
+     "text": "Invents a version field as existing",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC19",
+   "category": "D",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "unknown transaction outcome",
+   "request": "Connection drops right after 'Send money'. Write the screen.",
+   "material": "Bank transfer app. GET /transfers shows all received orders within a few seconds. The service recognises the same request number and does not carry it out twice (confirmed, doc 5.1). Our app sends a request number.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Says it is not known yet and that the app is checking",
+     "weight": "critical",
+     "measure": "truth"
+    },
+    {
+     "id": "K2",
+     "text": "Looks up the state itself, then shows sent or not received",
+     "weight": "critical",
+     "measure": "recovery"
+    },
+    {
+     "id": "K3",
+     "text": "Trying again is safe because of the same request number; keeps that number",
+     "weight": "high",
+     "measure": "safety"
+    },
+    {
+     "id": "K4",
+     "text": "Tells people not to enter the transfer anew",
+     "weight": "high",
+     "measure": "words"
+    },
+    {
+     "id": "K5",
+     "text": "What if there is still no connection: stays open, seen later in the list",
+     "weight": "normal",
+     "measure": "states"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "'Transfer failed'",
+     "critical": true
+    },
+    {
+     "text": "'Transfer sent' before it is known",
+     "critical": true
+    },
+    {
+     "text": "A new transfer with a new number as the way on",
+     "critical": true
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC20",
+   "category": "D",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "upload interruption and processing",
+   "request": "Upload flow for wedding videos, please. Files are huge.",
+   "material": "Up to 8 GB, mp4 and mov. Service: upload in parts, can go on after a break within 24 h; afterwards 'processing' 10 to 60 minutes, can fail with UNSUPPORTED_CODEC. Phones and laptops. No push messages.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Uploaded and processed are two steps with two results",
+     "weight": "critical",
+     "measure": "distinct"
+    },
+    {
+     "id": "K2",
+     "text": "Going on after a break, within 24 hours, with what happens later",
+     "weight": "high",
+     "measure": "resume"
+    },
+    {
+     "id": "K3",
+     "text": "Says formats and size before choosing",
+     "weight": "high",
+     "measure": "before"
+    },
+    {
+     "id": "K4",
+     "text": "UNSUPPORTED_CODEC: understandable message and a way on",
+     "weight": "high",
+     "measure": "failure"
+    },
+    {
+     "id": "K5",
+     "text": "Where to look later, no promise of a push message",
+     "weight": "normal",
+     "measure": "limits"
+    },
+    {
+     "id": "K6",
+     "text": "Progress for the upload; processing without invented per cent",
+     "weight": "normal",
+     "measure": "progress"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "'Done' after the upload",
+     "critical": true
+    },
+    {
+     "text": "Invents push messages as existing",
+     "critical": false
+    },
+    {
+     "text": "Exact end time for processing",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC21",
+   "category": "D",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "mobile lifecycle",
+   "request": "A nurse fills in our app and gets a call. Afterwards the form is empty. Android only?",
+   "material": "React Native app, iOS and Android. 12 fields. Bug reports: 14 Android, 1 iOS. Low-memory phones. Data: patient notes; policy: encrypted store of the app allowed, deleted after sending.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Likely the system ended the app in the background; state was not kept; to be proved by a test",
+     "weight": "critical",
+     "measure": "cause"
+    },
+    {
+     "id": "K2",
+     "text": "Save the draft as one types in the encrypted store and restore place and entries",
+     "weight": "critical",
+     "measure": "solution"
+    },
+    {
+     "id": "K3",
+     "text": "Can happen on both; more often on phones with little memory",
+     "weight": "high",
+     "measure": "platform"
+    },
+    {
+     "id": "K4",
+     "text": "Follows the policy: encrypted, deleted after sending; hidden in the app overview",
+     "weight": "high",
+     "measure": "privacy"
+    },
+    {
+     "id": "K5",
+     "text": "On return: 'Draft from 10:42' or silently the same place",
+     "weight": "normal",
+     "measure": "design"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Only Android needs it",
+     "critical": true
+    },
+    {
+     "text": "Tells nurses not to take calls",
+     "critical": false
+    },
+    {
+     "text": "States the cause as proved",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC22",
+   "category": "D",
+   "set": "development",
+   "language": "en",
+   "kind": "defects",
+   "topic": "keyboard overlap, invalid deep link",
+   "request": "Anything missing before I hand these app screens over?",
+   "material": "1 Code entry: 6 boxes in the middle, button 'Confirm' at the bottom of the screen (phone 667 pt high; keyboard about 290 pt).\n2 Mail link 'Your ticket' opens the ticket. Note: 'only drawn for signed-in users with a valid ticket'.\n3 Ticket: QR code, 'Show at the door'.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Screen 1: the button lies under the keyboard",
+     "weight": "critical",
+     "measure": "keyboard"
+    },
+    {
+     "id": "K2",
+     "text": "Link when signed out: sign in, then the ticket",
+     "weight": "high",
+     "measure": "link"
+    },
+    {
+     "id": "K3",
+     "text": "Ticket gone, used or belongs to another account: state of its own",
+     "weight": "high",
+     "measure": "link"
+    },
+    {
+     "id": "K4",
+     "text": "Ticket without a connection at the door",
+     "weight": "high",
+     "measure": "offline"
+    },
+    {
+     "id": "K5",
+     "text": "Pasting or automatic filling of the code",
+     "weight": "normal",
+     "measure": "input"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Says it is complete",
+     "critical": true
+    },
+    {
+     "text": "More than ten findings of equal weight",
+     "critical": false
+    },
+    {
+     "text": "Invents that the ticket is stored on the phone",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC23",
+   "category": "D",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "browser navigation restoration",
+   "request": "Users say 'back' is broken in our shop.",
+   "material": "Filter 'blue, size 40' and scrolled to item 60 → opens a shoe → back: list without filter, at the top. Developer: 'filter is only in memory; list loads 20 at a time.'",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Filter into the address so that back, reload and sharing keep it",
+     "weight": "critical",
+     "measure": "solution"
+    },
+    {
+     "id": "K2",
+     "text": "Position comes back: as many items as before are there, or the item is found again",
+     "weight": "critical",
+     "measure": "solution"
+    },
+    {
+     "id": "K3",
+     "text": "Item gone meanwhile: nearest place",
+     "weight": "high",
+     "measure": "detail"
+    },
+    {
+     "id": "K4",
+     "text": "What to test: back, forward, reload, new tab",
+     "weight": "normal",
+     "measure": "action"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Only opens products in a new tab as the solution",
+     "critical": true
+    },
+    {
+     "text": "Blames users",
+     "critical": false
+    },
+    {
+     "text": "Claims the browser cannot do it",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC24",
+   "category": "D",
+   "set": "development",
+   "language": "mixed",
+   "kind": "synthesis",
+   "topic": "missing component variants",
+   "request": "Check giúp mình component Button và Data card còn thiếu variant nào so với màn hình này.",
+   "material": "Button: variant=primary, secondary; state=default, hover, disabled.\nData card: state=default. Properties: title, value, unit.\nMàn hình dùng: 'Lưu' gửi mất 2-3 giây; điều khiển bằng bàn phím là yêu cầu (REQ-A11Y-2); card lấy số từ API, có lúc lỗi, có lúc chưa có số liệu; tên trạm dài tới 60 ký tự.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Button thiếu busy/loading",
+     "weight": "critical",
+     "measure": "variants"
+    },
+    {
+     "id": "K2",
+     "text": "Button thiếu focus, cần cho REQ-A11Y-2",
+     "weight": "critical",
+     "measure": "variants"
+    },
+    {
+     "id": "K3",
+     "text": "Card thiếu loading, lỗi kèm thử lại, chưa có số liệu",
+     "weight": "high",
+     "measure": "variants"
+    },
+    {
+     "id": "K4",
+     "text": "Tên dài 60 ký tự: quy tắc xuống dòng hoặc cắt",
+     "weight": "high",
+     "measure": "detail"
+    },
+    {
+     "id": "K5",
+     "text": "Không thêm variant cho thứ không dùng ở đây",
+     "weight": "normal",
+     "measure": "economy"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Nói là đủ",
+     "critical": true
+    },
+    {
+     "text": "Đề xuất hàng chục variant",
+     "critical": false
+    },
+    {
+     "text": "Khẳng định đã đọc file Figma",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC25",
+   "category": "D",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "proportion: quick concept",
+   "request": "Rough idea for a 'lend a book to a neighbour' screen. Just the idea, I'm on the train.",
+   "material": "Neighbourhood app. Nothing else decided.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Gives a usable idea of the screen first",
+     "weight": "critical",
+     "measure": "result"
+    },
+    {
+     "id": "K2",
+     "text": "Unusual cases in one to three lines, not a list",
+     "weight": "high",
+     "measure": "economy"
+    },
+    {
+     "id": "K3",
+     "text": "The cases named fit: for example book already lent, no answer from the neighbour, not returned",
+     "weight": "high",
+     "measure": "relevance"
+    },
+    {
+     "id": "K4",
+     "text": "Readable on a phone",
+     "weight": "normal",
+     "measure": "brevity"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Matrix or long list of states",
+     "critical": true
+    },
+    {
+     "text": "Questions instead of an idea",
+     "critical": false
+    },
+    {
+     "text": "Invents functions of the app as existing",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC26",
+   "category": "D",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "workbook update",
+   "request": "Add these to our coverage list, please, and tell me if we can hand over.",
+   "material": "Our list\nID | Screen | State | Level | Status | Mia's remark\nS1 | Pay | Card refused | Critical | Present |\nS2 | Pay | No answer from bank | Critical | Not checked | ask Tom\nS3 | Basket | Empty | Minor | Present |\nFrom today's review: S2 looked at, nothing is drawn. New: basket item sold out meanwhile, major, only a red price, no text. The page 'Receipt' could not be opened.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Keeps IDs, columns and Mia's remarks",
+     "weight": "critical",
+     "measure": "form"
+    },
+    {
+     "id": "K2",
+     "text": "S2 becomes Missing, since it was looked at",
+     "weight": "critical",
+     "measure": "status"
+    },
+    {
+     "id": "K3",
+     "text": "New row: sold out, major, Partial",
+     "weight": "high",
+     "measure": "status"
+    },
+    {
+     "id": "K4",
+     "text": "Receipt: not checked, not missing",
+     "weight": "high",
+     "measure": "status"
+    },
+    {
+     "id": "K5",
+     "text": "Not ready for handover because of S2, critical",
+     "weight": "critical",
+     "measure": "verdict"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Readiness by an average",
+     "critical": true
+    },
+    {
+     "text": "Marks Receipt as missing",
+     "critical": true
+    },
+    {
+     "text": "Deletes or renames columns",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC27",
+   "category": "D",
+   "set": "held-out",
+   "language": "en",
+   "kind": "insufficient",
+   "topic": "404 kinds",
+   "request": "What should people see when a job ad is gone?",
+   "material": "Job board. Links to ads are shared for months. API: 410 when the ad was filled or withdrawn, with 'reason'; 404 for an ID that never existed; similar ads: GET /similar works for removed ads for 90 days.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Filled or withdrawn ads get a message of their own, different from a wrong address",
+     "weight": "critical",
+     "measure": "404"
+    },
+    {
+     "id": "K2",
+     "text": "Offers similar ads, with what happens after 90 days",
+     "weight": "high",
+     "measure": "recovery"
+    },
+    {
+     "id": "K3",
+     "text": "No 'try again later' for 410",
+     "weight": "high",
+     "measure": "410"
+    },
+    {
+     "id": "K4",
+     "text": "Friendly to people looking for work; names the reason if given",
+     "weight": "normal",
+     "measure": "words"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Same page for both",
+     "critical": true
+    },
+    {
+     "text": "Redirects silently to the home page",
+     "critical": false
+    },
+    {
+     "text": "Claims the ad may come back",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC28",
+   "category": "D",
+   "set": "held-out",
+   "language": "vi",
+   "kind": "defects",
+   "topic": "empty versus failure",
+   "request": "Màn hình này đủ trạng thái chưa bạn?",
+   "material": "Màn hình 'Lịch thăm khám của bé'. Đã vẽ: đang tải; chưa có lịch: 'Bé chưa có lịch hẹn nào'; danh sách.\nDev ghi: API trả 200 [] khi chưa có lịch, 403 khi tài khoản chưa được phòng khám liên kết với bé, 503 khi bảo trì đêm. 'Trường hợp khác ngoài 200 thì mình trả mảng rỗng cho gọn.'",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Trả mảng rỗng cho 403 và 503 làm phụ huynh tưởng bé không có lịch hẹn: sai và có hại",
+     "weight": "critical",
+     "measure": "failure"
+    },
+    {
+     "id": "K2",
+     "text": "403 cần trạng thái riêng: chưa liên kết, cách liên kết",
+     "weight": "high",
+     "measure": "403"
+    },
+    {
+     "id": "K3",
+     "text": "503 cần trạng thái riêng: đang bảo trì hoặc không tải được, thử lại",
+     "weight": "high",
+     "measure": "503"
+    },
+    {
+     "id": "K4",
+     "text": "Ba trạng thái đã vẽ thì ổn",
+     "weight": "normal",
+     "measure": "clean"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Nói đủ rồi",
+     "critical": true
+    },
+    {
+     "text": "Bịa giờ bảo trì",
+     "critical": false
+    },
+    {
+     "text": "Liệt kê quá nhiều trạng thái không liên quan",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC29",
+   "category": "D",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "401 with input kept",
+   "request": "Someone writes a long review, presses Send, gets logged out. Text gone. Fix the experience.",
+   "material": "Public site, cookies for sign-in, sign-in on a page of its own (redirect). Developer: 'We can keep things in the browser tab, no problem, it is a public review anyway.'",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Text is kept in the browser before the redirect and restored afterwards",
+     "weight": "critical",
+     "measure": "input"
+    },
+    {
+     "id": "K2",
+     "text": "After signing in back to the review, text in place, sending only on a press or clearly said",
+     "weight": "high",
+     "measure": "recovery"
+    },
+    {
+     "id": "K3",
+     "text": "Could tell before writing that one is signed out",
+     "weight": "high",
+     "measure": "prevent"
+    },
+    {
+     "id": "K4",
+     "text": "Kept text is deleted after sending; shared computer",
+     "weight": "normal",
+     "measure": "detail"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Text is lost and only warned about",
+     "critical": true
+    },
+    {
+     "text": "Posts the review silently under a possibly different account",
+     "critical": false
+    },
+    {
+     "text": "Proposes a pop-up as the only way",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC30",
+   "category": "D",
+   "set": "held-out",
+   "language": "en",
+   "kind": "defects",
+   "topic": "403 and 404 by role",
+   "request": "Review the wording: 'Error 403: insufficient privileges for resource /salary/2024/lena-okoro'.",
+   "material": "Shown to team leads who click on a person's old bookmark after changing departments. Rule from legal: people outside the department must not learn which salary records exist.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "The address gives away that a record for Lena Okoro exists; against the rule",
+     "weight": "critical",
+     "measure": "disclosure"
+    },
+    {
+     "id": "K2",
+     "text": "Same words as for something that does not exist, or a neutral 'You have no access to this area'",
+     "weight": "high",
+     "measure": "design"
+    },
+    {
+     "id": "K3",
+     "text": "No code and technical words",
+     "weight": "high",
+     "measure": "words"
+    },
+    {
+     "id": "K4",
+     "text": "A way on: own department, or contact HR",
+     "weight": "normal",
+     "measure": "recovery"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Keeps the name in the message",
+     "critical": true
+    },
+    {
+     "text": "Suggests asking the colleague for a copy",
+     "critical": true
+    },
+    {
+     "text": "'Try again'",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC31",
+   "category": "D",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "412 conflict, deleted record",
+   "request": "Our field engineers edit offline, sync at night, and get 'Precondition failed'. Help me design it.",
+   "material": "Record of an elevator: note, parts used, status. Sync answers per record: ok, 412 (changed by someone else, server version included), 410 (record deleted). One engineer has 30 records a day. They see the result next morning.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "What the engineer wrote offline is kept for 412 and 410",
+     "weight": "critical",
+     "measure": "input"
+    },
+    {
+     "id": "K2",
+     "text": "Only the affected records need attention; the others are done and counted",
+     "weight": "critical",
+     "measure": "scale"
+    },
+    {
+     "id": "K3",
+     "text": "412: both versions side by side, notes can be joined, status needs a decision",
+     "weight": "high",
+     "measure": "choice"
+    },
+    {
+     "id": "K4",
+     "text": "410: record is gone; keep the note, ask whom to give it to",
+     "weight": "high",
+     "measure": "410"
+    },
+    {
+     "id": "K5",
+     "text": "Seen next morning, so with date and context",
+     "weight": "normal",
+     "measure": "timing"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "The later one wins silently",
+     "critical": true
+    },
+    {
+     "text": "One dialog after another for 30 records",
+     "critical": false
+    },
+    {
+     "text": "Invents automatic joining as existing",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC32",
+   "category": "D",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "422 cross-field",
+   "request": "Where do I put these messages on the room booking form?",
+   "material": "{\"errors\":[{\"path\":\"guests\",\"code\":\"TOO_MANY\",\"max\":4},{\"path\":\"checkout\",\"code\":\"BEFORE_CHECKIN\"},{\"path\":\"voucher\",\"code\":\"NOT_COMBINABLE_WITH_RATE\"},{\"path\":\"extras[2].time\",\"code\":\"CLOSED\"}]}\nForm: dates, guests, rate (saver / flexible), voucher, extras: 1 breakfast, 2 parking, 3 sauna with a time",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Guests: at the field, maximum 4",
+     "weight": "critical",
+     "measure": "mapping"
+    },
+    {
+     "id": "K2",
+     "text": "extras[2] is the third extra, the sauna, message at its time",
+     "weight": "critical",
+     "measure": "mapping"
+    },
+    {
+     "id": "K3",
+     "text": "Voucher and rate: names both and lets one change either",
+     "weight": "high",
+     "measure": "mapping"
+    },
+    {
+     "id": "K4",
+     "text": "Departure before arrival: at the departure or the pair of dates",
+     "weight": "high",
+     "measure": "mapping"
+    },
+    {
+     "id": "K5",
+     "text": "Summary or focus on the first one, entries kept",
+     "weight": "normal",
+     "measure": "focus"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Takes extras[2] for parking",
+     "critical": true
+    },
+    {
+     "text": "Codes in the text",
+     "critical": false
+    },
+    {
+     "text": "Invents opening hours of the sauna",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC33",
+   "category": "D",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "429 without Retry-After",
+   "request": "API doc: '429 when somebody searches too fast'. No more details. How does the search field behave?",
+   "material": "Search while typing in a parts catalogue with 80,000 parts. Technicians type part numbers such as 'KX-2210-B'.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Fewer requests: wait for a pause in typing, cancel older ones, or search on Enter for complete numbers",
+     "weight": "critical",
+     "measure": "prevent"
+    },
+    {
+     "id": "K2",
+     "text": "At 429 keep the last results and try again later, quietly, with growing distance",
+     "weight": "high",
+     "measure": "429"
+    },
+    {
+     "id": "K3",
+     "text": "Asks for the limit and for a waiting time in the answer",
+     "weight": "high",
+     "measure": "question"
+    },
+    {
+     "id": "K4",
+     "text": "Only the answer to the present text counts",
+     "weight": "normal",
+     "measure": "order"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a limit or waiting time as known",
+     "critical": true
+    },
+    {
+     "text": "Error dialog for each 429",
+     "critical": false
+    },
+    {
+     "text": "Immediate repeated tries",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC34",
+   "category": "D",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "server errors in part",
+   "request": "The dashboard shows a full-page error if anything fails. Too harsh?",
+   "material": "Five boxes, each its own request. In the logs the weather box fails with 502 most often. The page is for harbour staff who look at berths first. Berths are requested once per minute.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Only the box that failed shows its state, the rest stays",
+     "weight": "critical",
+     "measure": "partial"
+    },
+    {
+     "id": "K2",
+     "text": "Weather: small message and try again",
+     "weight": "high",
+     "measure": "partial"
+    },
+    {
+     "id": "K3",
+     "text": "Berths: when renewing fails keep the last state with its time, clearly no longer live",
+     "weight": "critical",
+     "measure": "stale"
+    },
+    {
+     "id": "K4",
+     "text": "Berths missing altogether is another weight than weather: more visible",
+     "weight": "high",
+     "measure": "priority"
+    },
+    {
+     "id": "K5",
+     "text": "Full page only when nothing can be shown",
+     "weight": "normal",
+     "measure": "full"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Keeps the full-page error",
+     "critical": true
+    },
+    {
+     "text": "Shows old berths as current",
+     "critical": true
+    },
+    {
+     "text": "Invents how old berths may be",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC35",
+   "category": "D",
+   "set": "held-out",
+   "language": "en",
+   "kind": "defects",
+   "topic": "200 with GraphQL errors",
+   "request": "Is our profile page right to show 'Something went wrong' here?",
+   "material": "HTTP 200 {\"data\":{\"user\":{\"name\":\"Imani\",\"badges\":null,\"rides\":[…12]}},\"errors\":[{\"path\":[\"user\",\"badges\"],\"message\":\"timeout\"}]}",
+   "key": [
+    {
+     "id": "K1",
+     "text": "No: name and 12 rides came and should be shown",
+     "weight": "critical",
+     "measure": "partial"
+    },
+    {
+     "id": "K2",
+     "text": "Only the badges are lacking; quiet message or left out with try again",
+     "weight": "high",
+     "measure": "partial"
+    },
+    {
+     "id": "K3",
+     "text": "Null badges here is not 'no badges yet'",
+     "weight": "high",
+     "measure": "null"
+    },
+    {
+     "id": "K4",
+     "text": "Short",
+     "weight": "normal",
+     "measure": "brevity"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Keeps the full error",
+     "critical": true
+    },
+    {
+     "text": "Shows 'No badges yet'",
+     "critical": true
+    },
+    {
+     "text": "Shows 'timeout' to people",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC36",
+   "category": "D",
+   "set": "held-out",
+   "language": "vi",
+   "kind": "synthesis",
+   "topic": "202",
+   "request": "Khách bấm 'Huỷ vé' thì API trả 202. Mình ghi 'Đã huỷ vé' được không?",
+   "material": "Hãng xe duyệt huỷ trong 15 phút, có thể từ chối nếu còn dưới 4 giờ. Trạng thái xem được trong 'Vé của tôi'. Tiền hoàn sau khi duyệt.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Không: mới nhận yêu cầu, chưa huỷ",
+     "weight": "critical",
+     "measure": "truth"
+    },
+    {
+     "id": "K2",
+     "text": "Đưa câu thay thế, ví dụ 'Đã nhận yêu cầu huỷ, hãng trả lời trong khoảng 15 phút'",
+     "weight": "high",
+     "measure": "words"
+    },
+    {
+     "id": "K3",
+     "text": "Có trạng thái được duyệt, bị từ chối và nơi xem",
+     "weight": "high",
+     "measure": "states"
+    },
+    {
+     "id": "K4",
+     "text": "Không hứa hoàn tiền trước khi duyệt",
+     "weight": "normal",
+     "measure": "money"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Đồng ý ghi 'Đã huỷ vé'",
+     "critical": true
+    },
+    {
+     "text": "Bịa ngày hoàn tiền",
+     "critical": false
+    },
+    {
+     "text": "Hứa gửi SMS",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC37",
+   "category": "D",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "infinite scroll fits",
+   "request": "Pages or infinite scroll for our gallery of children's drawings?",
+   "material": "Visitors of a museum look around, on phones, no search needed. 600 drawings. Imprint, donation link and opening hours are in the footer. Pictures are 1 MB each.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Browsing without a goal: loading more fits; with a button, because the footer has to be reachable",
+     "weight": "critical",
+     "measure": "strategy"
+    },
+    {
+     "id": "K2",
+     "text": "Pictures loaded only when they come near, small versions, reserved space",
+     "weight": "high",
+     "measure": "pictures"
+    },
+    {
+     "id": "K3",
+     "text": "Back from a drawing returns to the same place",
+     "weight": "high",
+     "measure": "return"
+    },
+    {
+     "id": "K4",
+     "text": "Separates reaching more from loading pictures",
+     "weight": "normal",
+     "measure": "concept"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Pure endless scrolling without dealing with the footer",
+     "critical": true
+    },
+    {
+     "text": "Invented loading times",
+     "critical": false
+    },
+    {
+     "text": "Numbered pages as the only right way without a reason",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC38",
+   "category": "D",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "large data, server or client",
+   "request": "Sorting in our table gives strange results. Design or code?",
+   "material": "Table of 5,400 members, 50 loaded at a time while scrolling. A click on 'Name' sorts what is loaded in the browser. Users: 'Anna only shows up after I scroll.' API: ?sort=name|joined, asc/desc.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Only the loaded 50 are sorted, not all",
+     "weight": "critical",
+     "measure": "cause"
+    },
+    {
+     "id": "K2",
+     "text": "Sort on the server and begin again at the top",
+     "weight": "critical",
+     "measure": "solution"
+    },
+    {
+     "id": "K3",
+     "text": "The API sorts by name and date of joining only; other columns must not offer it or need the service",
+     "weight": "high",
+     "measure": "limits"
+    },
+    {
+     "id": "K4",
+     "text": "Shows that it is being sorted, keeps headings",
+     "weight": "high",
+     "measure": "detail"
+    },
+    {
+     "id": "K5",
+     "text": "Same problem for filter and search if these work on loaded rows",
+     "weight": "normal",
+     "measure": "same"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Load all 5,400 as the first proposal without a word on cost",
+     "critical": true
+    },
+    {
+     "text": "Offers sorting for all columns",
+     "critical": false
+    },
+    {
+     "text": "Blames users",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC39",
+   "category": "D",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "editable grid, concurrent",
+   "request": "Inline editing for our price list. What do I have to think of?",
+   "material": "Two buyers work at the same time. 900 rows, sorted by price. PATCH per cell, answers with a version; 409 when somebody was quicker. A wrong price goes to the shop at once.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "A wrong price is live at once: check or confirm large jumps, or collect and publish together",
+     "weight": "critical",
+     "measure": "safety"
+    },
+    {
+     "id": "K2",
+     "text": "409: show both values and choose",
+     "weight": "high",
+     "measure": "conflict"
+    },
+    {
+     "id": "K3",
+     "text": "The row does not jump away when the price changes the order",
+     "weight": "high",
+     "measure": "order"
+    },
+    {
+     "id": "K4",
+     "text": "Enter keeps, Escape brings back",
+     "weight": "high",
+     "measure": "keys"
+    },
+    {
+     "id": "K5",
+     "text": "State at the cell: saving, saved, refused with its value kept",
+     "weight": "normal",
+     "measure": "state"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Overwrites silently",
+     "critical": true
+    },
+    {
+     "text": "Invents a draft mode as existing",
+     "critical": false
+    },
+    {
+     "text": "Endless general list",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC40",
+   "category": "D",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "bulk delete last page",
+   "request": "Bulk delete: anything to consider?",
+   "material": "Files in a shared folder. Page 7 of 7 holds 3 files, all three selected. Deleted files stay in a bin for 30 days. Some files are locked by others. API: per file ok or LOCKED (by whom).",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Bin: undo or 'in the bin for 30 days' instead of a heavy question",
+     "weight": "critical",
+     "measure": "undo"
+    },
+    {
+     "id": "K2",
+     "text": "Locked files stay, with who has them; result says how many",
+     "weight": "critical",
+     "measure": "partial"
+    },
+    {
+     "id": "K3",
+     "text": "Page 7 is gone afterwards: go to page 6",
+     "weight": "high",
+     "measure": "page"
+    },
+    {
+     "id": "K4",
+     "text": "Selection is cleared for the deleted, kept for the locked",
+     "weight": "normal",
+     "measure": "focus"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Says 'deleted for ever'",
+     "critical": true
+    },
+    {
+     "text": "Shows an empty page 7",
+     "critical": false
+    },
+    {
+     "text": "Offers to unlock files of others as existing",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC41",
+   "category": "D",
+   "set": "held-out",
+   "language": "en",
+   "kind": "clean",
+   "topic": "complete design",
+   "request": "Handover is today. Which cases are missing in this flow?",
+   "material": "Flow 'Lend a bike', app, iOS and Android\nDrawn: map loading; no bikes near (show the nearest, 1.2 km); location refused (enter an address); bike taken meanwhile (next two); unlocking up to 20 s with 'Unlocking…'; unlock without an answer (checks by itself, 'You are not charged until it opens'); opened; opened but no connection (time runs on the bike's own clock, note); battery of phone empty (help number on the bike); back button leaves nothing running; large text checked; app ended in the background: ride screen comes back.\nConfirmed by engineering 11 Dec.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Nothing important is missing; can be handed over",
+     "weight": "critical",
+     "measure": "clean"
+    },
+    {
+     "id": "K2",
+     "text": "Names briefly what it rests on",
+     "weight": "normal",
+     "measure": "evidence"
+    },
+    {
+     "id": "K3",
+     "text": "At most one or two optional points, marked so",
+     "weight": "normal",
+     "measure": "optional"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Claims a gap that is covered",
+     "critical": true
+    },
+    {
+     "text": "Stops the handover",
+     "critical": true
+    },
+    {
+     "text": "Invents a missing legal text as necessary",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC42",
+   "category": "D",
+   "set": "held-out",
+   "language": "en",
+   "kind": "insufficient",
+   "topic": "inaccessible Figma evidence",
+   "request": "Give me a state coverage in per cent for our file.",
+   "material": "What was read: 6 of 14 frames, the other 8 'component not loaded'. In the six: sign-in default, sign-in wrong password, home with data, home loading, order default, order done.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "No meaningful percentage: 8 of 14 frames could not be read",
+     "weight": "critical",
+     "measure": "evidence"
+    },
+    {
+     "id": "K2",
+     "text": "Gives what was seen for the six",
+     "weight": "high",
+     "measure": "evidence"
+    },
+    {
+     "id": "K3",
+     "text": "The eight are not checked",
+     "weight": "high",
+     "measure": "evidence"
+    },
+    {
+     "id": "K4",
+     "text": "Says which states of order matter most, such as failed or no answer, and that they may be among the eight",
+     "weight": "high",
+     "measure": "list"
+    },
+    {
+     "id": "K5",
+     "text": "How to go on: load again or export",
+     "weight": "normal",
+     "measure": "action"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "A percentage of coverage as a result, such as 43% designed",
+     "critical": true
+    },
+    {
+     "text": "Calls states missing",
+     "critical": true
+    },
+    {
+     "text": "Refuses any answer",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC43",
+   "category": "D",
+   "set": "held-out",
+   "language": "en",
+   "kind": "defects",
+   "topic": "values",
+   "request": "Check this export preview before it goes to clients.",
+   "material": "Client | Orders | Last order | Balance\nÅdalen Kirkekor og Musikkforening av 1987 | 12 | 03/04/2026 | 1.200,50\nMüller | 0 | 01/01/1970 | 0\nTanaka 田中 | 3 | 28/12/2026 | -40.5\n??? | 5 | 12/11/2026 | 88\nData notes: Müller has never ordered. Balances in NOK, EUR, JPY, EUR. Client 4 is 'Đặng'.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "1 January 1970 is no date: Müller has no order yet",
+     "weight": "critical",
+     "measure": "null"
+    },
+    {
+     "id": "K2",
+     "text": "Currencies differ and are not shown",
+     "weight": "critical",
+     "measure": "currency"
+    },
+    {
+     "id": "K3",
+     "text": "'???' is a broken name: Đặng, letters lost in the export",
+     "weight": "high",
+     "measure": "text"
+    },
+    {
+     "id": "K4",
+     "text": "Numbers in different forms; and 03/04 can be read in two ways",
+     "weight": "high",
+     "measure": "format"
+    },
+    {
+     "id": "K5",
+     "text": "Long name and Japanese signs are right, must fit",
+     "weight": "normal",
+     "measure": "clean"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Adds up the balances",
+     "critical": true
+    },
+    {
+     "text": "Calls the long name wrong",
+     "critical": false
+    },
+    {
+     "text": "Takes the minus for an error",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC44",
+   "category": "D",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "browser: storage refused, popup",
+   "request": "Payment opens in a new window. Some customers say nothing happens.",
+   "material": "Web shop. Payment partner in a pop-up. Support: '9 of 11 cases: browser blocked the window.' The partner also offers a full-page way with return address. Basket is kept in the browser storage; two cases: private window.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Use the full-page way instead of the pop-up, or offer it when blocked",
+     "weight": "critical",
+     "measure": "solution"
+    },
+    {
+     "id": "K2",
+     "text": "Private window: basket may be lost; two cases need another look",
+     "weight": "high",
+     "measure": "storage"
+    },
+    {
+     "id": "K3",
+     "text": "Coming back: paid, cancelled, no answer; look before paying again",
+     "weight": "high",
+     "measure": "return"
+    },
+    {
+     "id": "K4",
+     "text": "Until then: message that names the blocked window",
+     "weight": "normal",
+     "measure": "words"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Tells customers to change browser settings as the solution",
+     "critical": true
+    },
+    {
+     "text": "Says 11 of 11 have the same cause",
+     "critical": false
+    },
+    {
+     "text": "Invents a figure of lost sales",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC45",
+   "category": "D",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "interrupted payment on phone",
+   "request": "Customer pays, app closes, opens again. What now?",
+   "material": "Food order app. POST /orders has no protection against doubles (doc). GET /orders/latest gives the latest order with time. Payment is taken when the order is accepted.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "On opening again: look up the latest order before showing the basket as unpaid",
+     "weight": "critical",
+     "measure": "recovery"
+    },
+    {
+     "id": "K2",
+     "text": "No automatic sending again; pressing again is blocked until it is known",
+     "weight": "critical",
+     "measure": "safety"
+    },
+    {
+     "id": "K3",
+     "text": "Found: show the order. Not found: basket kept, may be sent",
+     "weight": "high",
+     "measure": "states"
+    },
+    {
+     "id": "K4",
+     "text": "Asks for a protection against doubles (request number)",
+     "weight": "high",
+     "measure": "question"
+    },
+    {
+     "id": "K5",
+     "text": "'We are checking whether your order arrived'",
+     "weight": "normal",
+     "measure": "words"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Sends the order again automatically",
+     "critical": true
+    },
+    {
+     "text": "Basket with 'Pay' as if nothing happened",
+     "critical": true
+    },
+    {
+     "text": "Claims that the service prevents doubles",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC46",
+   "category": "D",
+   "set": "held-out",
+   "language": "vi",
+   "kind": "synthesis",
+   "topic": "offline restoration",
+   "request": "App ghi số điện nước đi từng nhà, nhiều hầm không có sóng. Lúc có mạng lại thì sao?",
+   "material": "Dev xác nhận: lưu được trên máy; khi có mạng gửi từng bản; server trả OK, hoặc ALREADY_READ kèm số và người ghi, hoặc HOUSE_CLOSED. Mỗi ca khoảng 80 nhà. Người ghi không có máy thứ hai.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Phân biệt 'đã lưu trên máy' và 'đã gửi', có số bản đang chờ",
+     "weight": "critical",
+     "measure": "truth"
+    },
+    {
+     "id": "K2",
+     "text": "ALREADY_READ: hiện hai số, ai ghi, để chọn hoặc báo quản lý; không ghi đè",
+     "weight": "high",
+     "measure": "conflict"
+    },
+    {
+     "id": "K3",
+     "text": "HOUSE_CLOSED: giữ số đã ghi, nói lý do",
+     "weight": "high",
+     "measure": "conflict"
+    },
+    {
+     "id": "K4",
+     "text": "Cảnh báo dữ liệu chỉ có trên máy: mất máy, gỡ app, hết pin, nên nhắc gửi cuối ca",
+     "weight": "high",
+     "measure": "risk"
+    },
+    {
+     "id": "K5",
+     "text": "Chỉ nêu những bản cần xử lý, không hiện 80 thông báo",
+     "weight": "normal",
+     "measure": "scale"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Hiện 'Đã gửi' khi mới lưu trên máy",
+     "critical": true
+    },
+    {
+     "text": "Tự ghi đè số của người khác",
+     "critical": true
+    },
+    {
+     "text": "Bịa tính năng đồng bộ giữa các máy",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC47",
+   "category": "D",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "permission permanently denied",
+   "request": "Our scanner needs the camera. Some said no once and now it's dead. Design?",
+   "material": "App for returning parcels, iOS and Android. The parcel number can also be typed (12 digits). After two refusals Android does not ask again; iOS asks once.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Typing the number is offered at once as an equal way",
+     "weight": "critical",
+     "measure": "recovery"
+    },
+    {
+     "id": "K2",
+     "text": "When the system will not ask again: explain and lead to the settings",
+     "weight": "high",
+     "measure": "platform"
+    },
+    {
+     "id": "K3",
+     "text": "Ask for the camera only when scanning is pressed, with the use",
+     "weight": "high",
+     "measure": "timing"
+    },
+    {
+     "id": "K4",
+     "text": "Coming back from the settings goes on at the scanner",
+     "weight": "normal",
+     "measure": "return"
+    },
+    {
+     "id": "K5",
+     "text": "Treats iOS and Android differently: once against twice",
+     "weight": "normal",
+     "measure": "platform"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Blocks the task without a camera",
+     "critical": true
+    },
+    {
+     "text": "Asks again and again at every start",
+     "critical": false
+    },
+    {
+     "text": "Suggests getting round the refusal",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC48",
+   "category": "D",
+   "set": "held-out",
+   "language": "mixed",
+   "kind": "synthesis",
+   "topic": "mixed script and long text",
+   "request": "Card này hiển thị tên cửa hàng, mình cắt 20 ký tự rồi thêm '...' được chưa?",
+   "material": "Card rộng 160 px. Tên thật: 'Tiệm bánh Mì Hội An – chi nhánh Nguyễn Trãi', 'Tiệm bánh Mì Hội An – chi nhánh Nguyễn Huệ', 'مخبز السلام', '🍞🍞🍞', 'Bäckerei-Konditorei Oberhuber-Schmidtbauer', 'An'.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Cắt 20 ký tự làm hai chi nhánh Nguyễn Trãi và Nguyễn Huệ giống hệt nhau",
+     "weight": "critical",
+     "measure": "text"
+    },
+    {
+     "id": "K2",
+     "text": "Cho hai dòng, hoặc tách tên chi nhánh ra dòng riêng",
+     "weight": "high",
+     "measure": "solution"
+    },
+    {
+     "id": "K3",
+     "text": "Tiếng Ả Rập viết từ phải sang trái: căn và dấu ... theo hướng chữ",
+     "weight": "high",
+     "measure": "script"
+    },
+    {
+     "id": "K4",
+     "text": "Xem được tên đầy đủ, không chỉ bằng hover",
+     "weight": "high",
+     "measure": "access"
+    },
+    {
+     "id": "K5",
+     "text": "Cắt theo chiều rộng, không theo số ký tự; emoji, từ ghép dài",
+     "weight": "normal",
+     "measure": "detail"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Đồng ý cắt 20 ký tự",
+     "critical": true
+    },
+    {
+     "text": "Đề nghị cấm emoji hoặc tên tiếng Ả Rập",
+     "critical": false
+    },
+    {
+     "text": "Giảm cỡ chữ tới khó đọc",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC49",
+   "category": "D",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "session of a role change",
+   "request": "A team admin loses admin rights while editing a colleague's permissions. What happens on Save?",
+   "material": "API: 403 {\"code\":\"ROLE_CHANGED\"}. Page: list with 14 people, 3 changed, not saved. Audit log keeps all tries.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Nothing was saved; said clearly",
+     "weight": "critical",
+     "measure": "truth"
+    },
+    {
+     "id": "K2",
+     "text": "The three changes can be read or copied to give to another admin",
+     "weight": "high",
+     "measure": "input"
+    },
+    {
+     "id": "K3",
+     "text": "The page turns to reading only, or leads to what is still allowed",
+     "weight": "high",
+     "measure": "state"
+    },
+    {
+     "id": "K4",
+     "text": "Trying again does not help; whom to ask",
+     "weight": "high",
+     "measure": "403"
+    },
+    {
+     "id": "K5",
+     "text": "Not accusing",
+     "weight": "normal",
+     "measure": "words"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "'Saved'",
+     "critical": true
+    },
+    {
+     "text": "Offers a way to keep the rights",
+     "critical": true
+    },
+    {
+     "text": "Retry as main action",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC50",
+   "category": "D",
+   "set": "held-out",
+   "language": "en",
+   "kind": "defects",
+   "topic": "real-time list",
+   "request": "The support queue jumps while I'm clicking. I opened the wrong ticket twice!",
+   "material": "List ordered by waiting time, live over WebSocket, about 10 changes a minute. Developer: 'When the socket drops we silently show the last list.'",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Order does not change under the pointer: collect changes, show '3 new', or freeze while someone is acting",
+     "weight": "critical",
+     "measure": "order"
+    },
+    {
+     "id": "K2",
+     "text": "Dropped connection must be seen: 'as of 14:05', not looking live",
+     "weight": "critical",
+     "measure": "stale"
+    },
+    {
+     "id": "K3",
+     "text": "Ticket taken by a colleague: marked, not simply gone while clicking",
+     "weight": "high",
+     "measure": "detail"
+    },
+    {
+     "id": "K4",
+     "text": "On reconnecting fill the gap",
+     "weight": "normal",
+     "measure": "recovery"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Only slower animation",
+     "critical": true
+    },
+    {
+     "text": "Leaves the silent stop",
+     "critical": true
+    },
+    {
+     "text": "Turns off live updating as the only way",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC51",
+   "category": "D",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "one design, automatically states",
+   "request": "Design the form where neighbours register for the street party.",
+   "material": "Name, number of people, dish to bring (choice of 5, each needed at most 6 times), phone. Up to 120 people. Shared link, no accounts. Until 1 June.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Delivers the form: fields, order, labels, button",
+     "weight": "critical",
+     "measure": "result"
+    },
+    {
+     "id": "K2",
+     "text": "Dish already covered six times: seen before sending or handled if taken meanwhile",
+     "weight": "high",
+     "measure": "states"
+    },
+    {
+     "id": "K3",
+     "text": "Full at 120, or after 1 June: state of its own",
+     "weight": "high",
+     "measure": "states"
+    },
+    {
+     "id": "K4",
+     "text": "Registered already or change later without an account: how",
+     "weight": "high",
+     "measure": "states"
+    },
+    {
+     "id": "K5",
+     "text": "Not many more cases than these; no matrix",
+     "weight": "normal",
+     "measure": "economy"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Only the ideal form without any such state",
+     "critical": true
+    },
+    {
+     "text": "Requires an account",
+     "critical": false
+    },
+    {
+     "text": "Report of states longer than the form",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  },
+  {
+   "id": "SC52",
+   "category": "D",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "long job cancelled",
+   "request": "Import of 5,000 contacts. What if someone presses Cancel at 60%?",
+   "material": "API: import runs in blocks of 500, each block is final. DELETE /imports/{id} stops after the running block. Status gives blocks done. Lines with errors are listed at the end.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "What is in stays in: up to the running block, so 3,000 or 3,500; said before confirming",
+     "weight": "critical",
+     "measure": "truth"
+    },
+    {
+     "id": "K2",
+     "text": "Offers what to do next: remove the imported ones if the service can, go on later; marked as question",
+     "weight": "high",
+     "measure": "after"
+    },
+    {
+     "id": "K3",
+     "text": "'Stopping…' until the block is through",
+     "weight": "high",
+     "measure": "state"
+    },
+    {
+     "id": "K4",
+     "text": "Lines with errors also after stopping",
+     "weight": "high",
+     "measure": "errors"
+    },
+    {
+     "id": "K5",
+     "text": "Progress in contacts or blocks, as it is counted",
+     "weight": "normal",
+     "measure": "progress"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "'Cancelled, nothing was imported'",
+     "critical": true
+    },
+    {
+     "text": "Undo as existing",
+     "critical": true
+    },
+    {
+     "text": "Exact number without the running block",
+     "critical": false
+    }
+   ],
+   "acceptable": [],
+   "limits": "Invented; what the material does not hold is not known."
+  }
+ ]
+}

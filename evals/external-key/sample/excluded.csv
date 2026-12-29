@@ -1,0 +1,59 @@
+group,test case,reason
+Content,"Content is not organised into well-defined groups or chunks, using headings, lists, and other visual mechanisms",the fault is in a linked page
+Page Layout,Wide page forces users to scroll horizontally,the text talks about the fault
+Colour and Contrast,Small text does not have a contrast ratio of at least 4.5:1 so does not meet AA,the text talks about the fault
+Colour and Contrast,Large text does not have a contrast ratio of at least 3:1 so does not meet AA,the text talks about the fault
+Colour and Contrast,Small text does not have a contrast ratio of at least 7:1 so does not meet AAA,the text talks about the fault
+Colour and Contrast,Large text does not have a contrast ratio of at least 4.5:1 so does not meet AAA,the text talks about the fault
+Colour and Contrast,Focus not visible,the text talks about the fault
+Typography,Inadequate line height used,the text talks about the fault
+Typography,All caps text found,the text talks about the fault
+Typography,Blink element found,the text talks about the fault
+Typography,Italics used on long sections of text,the text talks about the fault
+Typography,Marquee element found,the text talks about the fault
+Typography,Long lines of text,the text talks about the fault
+Typography,Very small text found,the text talks about the fault
+Typography,Justified text found,the text talks about the fault
+Language of content,html element has an empty lang attribute,the fault is in a linked page
+Language of content,html element has an invalid value in the lang attribute,the fault is in a linked page
+Language of content,html element is missing a lang attribute,the fault is in a linked page
+Language of content,html element has lang attribute set to wrong language,the fault is in a linked page
+Page Title,Inappropriate page title,the fault is in a linked page
+Page Title,Empty page title,the fault is in a linked page
+Page Title,Missing page title,the fault is in a linked page
+Headings,Empty heading,the text talks about the fault
+Headings,Missing H1,the fault is in a linked page
+Headings,Text formatting used instead of an actual heading,the text talks about the fault
+Headings,Headings not structured in a hierarchical manner,the text talks about the fault
+Lists,LI element with no parent,the text talks about the fault
+Lists,Improperly nested lists,the text talks about the fault
+Tables,Table with inconsistent numbers of columns in rows,the behaviour is in a script file
+Tables,Table with some empty cells,the text talks about the fault
+Images,Image with presentation role has non-empty alt,the text talks about the fault
+Images,"A distraction is present, an animated gif",the text talks about the fault
+Images,Image with partial text alternative,the text talks about the fault
+Links,Identifying links by colour alone,the text talks about the fault
+Links,Link to PDF does not include information on file format and file size,the text talks about the fault
+Forms,Fieldset without a legend,the text talks about the fault
+Forms,Label element with for= attribute but not matching id= attribute of form control,the text talks about the fault
+Forms,Form control that changes context without warning,the behaviour is in a script file
+Keyboard Access,Alert shows for a short time,the behaviour is in a script file
+Keyboard Access,Lightbox - close button doesn't receive focus,the text talks about the fault
+Keyboard Access,Tabindex greater than 0,the text talks about the fault
+Keyboard Access,Keyboard focus is not indicated visually,the text talks about the fault
+Keyboard Access,Concertina items don't get keyboard focus,the behaviour is in a script file
+Keyboard Access,Keyboard trap,the fault is in a linked page
+Keyboard Access,Dropdown navigation - only the top level items receive focus,the text talks about the fault
+Keyboard Access,Lightbox - ESC key doesn't close the lightbox,the text talks about the fault
+Keyboard Access,Accesskey attribute used,the text talks about the fault
+Keyboard Access,Lightbox - focus is not moved immediately to lightbox,the text talks about the fault
+Keyboard Access,Lightbox - focus is not retained within the lightbox,the text talks about the fault
+Keyboard Access,Fake button is not keyboard accessible,the behaviour is in a script file
+Frames,iframe is missing a title attribute,the fault is in a linked page
+Frames,iframe title attribute does not describe the content or purpose of the iframe,the fault is in a linked page
+CSS,Content is not readable and functional when text is increased,the text talks about the fault
+CSS,Page zoom - boxes that don't expand with the text,the text talks about the fault
+HTML,Deprecated center element,the text talks about the fault
+HTML,Object not embedded accessibly - wmode parameter not set to window,the text talks about the fault
+HTML,Inline style adds colour,the text talks about the fault
+HTML,Deprecated font element,the text talks about the fault

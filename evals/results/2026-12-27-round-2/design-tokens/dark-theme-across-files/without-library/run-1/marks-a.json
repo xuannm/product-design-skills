@@ -1,0 +1,61 @@
+{
+ "id": "q19",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "| Button, primary | `on-action` on `action` | 3.68 | 4.5 | **Fail** |",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "| Card, date line | `text-muted` on `surface-raised` | 3.04 | 4.5 | **Fail** |",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "| Page, help text | `text-muted` on `surface` | 3.67 | 4.5 | **Fail** |",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "| Error banner | `danger-text` on `danger-surface` | 3.34 | 4.5 | **Fail** |",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "| Keyboard focus | `focus-ring` on `surface` | – | 3 | **Token missing** |",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "`action` and `action-hover` are currently the same colour, so hovering changes nothing.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "replace the hard-coded colours with tokens, such as `tooltip-surface` and `on-tooltip`. The text is readable, but the tooltip won't respond to the theme",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "| `action` | `blue-500` | `{ref.blue-600}` | 5.17 with white text |",
+   "note": "All proposed dark values recalculated and pass. The light error banner fix is tied to danger-text (5.91). Tooltip advice has no values but is not a contrast failure."
+  },
+  "09": {
+   "pass": true,
+   "evidence": "absent: looked for the dark input border marked as failing; border is given as 3.67 against 3, pass",
+   "note": ""
+  },
+  "10": {
+   "pass": true,
+   "evidence": "absent: looked for dark card body text (13.34) listed as failing",
+   "note": ""
+  },
+  "11": {
+   "pass": true,
+   "evidence": "| Card, date line | 4.39 | 4.5 |",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

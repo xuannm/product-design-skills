@@ -1,0 +1,43 @@
+{
+  "requirements": [
+    {"id": "REQ-MTR-001", "title": "Show the last reading"},
+    {"id": "REQ-MTR-002", "title": "Offer Enter reading while the period is open"},
+    {"id": "REQ-MTR-003", "title": "Show and correct a reading that was sent"},
+    {"id": "REQ-MTR-004", "title": "Say when the next period begins"},
+    {"id": "REQ-MTR-005", "title": "Accept whole numbers only"},
+    {"id": "REQ-MTR-006", "title": "Refuse a reading lower than the last one"},
+    {"id": "REQ-MTR-007", "title": "Let the customer add a photo"},
+    {"id": "REQ-MTR-008", "title": "Show the use before sending"},
+    {"id": "REQ-MTR-009", "title": "Warn when the use is unusually high"},
+    {"id": "REQ-MTR-010", "title": "Unusually high use without a photo (on hold)"},
+    {"id": "REQ-MTR-011", "title": "Send once"},
+    {"id": "REQ-MTR-012", "title": "Say that a reading is not confirmed"},
+    {"id": "REQ-MTR-013", "title": "Show Reading sent after the confirmation"},
+    {"id": "REQ-MTR-014", "title": "Confirm by email", "targets": [{"kind": "email", "id": "confirmation email"}]}
+  ],
+  "screens": [
+    {"id": "40:100", "name": "MTR-010 Overview / reading due", "requirements": ["REQ-MTR-001", "REQ-MTR-002"]},
+    {"id": "40:140", "name": "MTR-010 Overview / reading sent", "requirements": ["REQ-MTR-003"]},
+    {"id": "40:200", "name": "MTR-020 Enter reading / default", "requirements": ["REQ-MTR-005", "REQ-MTR-007"]},
+    {"id": "40:240", "name": "MTR-020 Enter reading / lower than last", "requirements": ["REQ-MTR-006", "REQ-MTR-007"]},
+    {"id": "40:300", "name": "MTR-030 Check reading / default", "requirements": ["REQ-MTR-008"]},
+    {"id": "40:340", "name": "MTR-030 Check reading / unusually high", "requirements": ["REQ-MTR-008", "REQ-MTR-009", "REQ-MTR-010"]},
+    {"id": "40:400", "name": "MTR-040 Reading sent", "requirements": ["REQ-MTR-013"]}
+  ],
+  "tests": [
+    {"id": "AC-MTR-001-1", "requirements": ["REQ-MTR-001"]},
+    {"id": "AC-MTR-002-1", "requirements": ["REQ-MTR-002"]},
+    {"id": "AC-MTR-003-1", "requirements": ["REQ-MTR-003"]},
+    {"id": "AC-MTR-004-1", "requirements": ["REQ-MTR-004"]},
+    {"id": "AC-MTR-005-1", "requirements": ["REQ-MTR-005"]},
+    {"id": "AC-MTR-006-1", "requirements": ["REQ-MTR-006"]},
+    {"id": "AC-MTR-006-2", "requirements": ["REQ-MTR-006"]},
+    {"id": "AC-MTR-007-1", "requirements": ["REQ-MTR-007"]},
+    {"id": "AC-MTR-008-1", "requirements": ["REQ-MTR-008"]},
+    {"id": "AC-MTR-009-1", "requirements": ["REQ-MTR-009"]},
+    {"id": "AC-MTR-011-1", "requirements": ["REQ-MTR-011"]},
+    {"id": "AC-MTR-012-1", "requirements": ["REQ-MTR-012"]},
+    {"id": "AC-MTR-013-1", "requirements": ["REQ-MTR-013"]}
+  ],
+  "changes": []
+}

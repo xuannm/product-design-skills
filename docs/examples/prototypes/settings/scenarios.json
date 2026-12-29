@@ -1,0 +1,74 @@
+{
+ "about": "Settings of an invented rowing club. The server is simulated; nothing is sent.",
+ "scenarios": [
+  {"id": "change-and-save", "title": "A change can be saved and stays", "clock": true, "steps": [
+   {"expect": "disabled", "target": {"role": "button", "name": "Save changes"}},
+   {"do": "click", "target": {"role": "button", "name": "Alerts"}},
+   {"expect": "visible", "target": {"role": "heading", "name": "Alerts"}},
+   {"do": "click", "target": {"role": "switch", "name": "Club news"}},
+   {"expect": "checked", "target": {"role": "switch", "name": "Club news"}},
+   {"expect": "enabled", "target": {"role": "button", "name": "Save changes"}},
+   {"do": "click", "target": {"role": "button", "name": "Save changes"}},
+   {"expect": "disabled", "target": {"role": "button", "name": "Saving…"}},
+   {"do": "advance", "ms": 1000},
+   {"expect": "visible", "target": {"text": "Changes saved."}},
+   {"expect": "state", "key": "saved.news", "is": true},
+   {"shot": "saved"}
+  ]},
+  {"id": "master-switch", "title": "Turning alerts off disables the three kinds", "start": "#alerts", "steps": [
+   {"do": "click", "target": {"role": "switch", "name": "Send alerts"}},
+   {"expect": "disabled", "target": {"role": "switch", "name": "Crew changes"}},
+   {"expect": "disabled", "target": {"role": "switch", "name": "Wind and tide"}},
+   {"expect": "focused", "target": {"role": "switch", "name": "Send alerts"}},
+   {"shot": "disabled"}
+  ]},
+  {"id": "cancel", "title": "Cancel brings the old value back", "steps": [
+   {"do": "type", "target": {"label": "Full name"}, "text": "Ines M."},
+   {"do": "click", "target": {"role": "button", "name": "Cancel"}},
+   {"expect": "value", "target": {"label": "Full name"}, "is": "Ines Moreau"},
+   {"expect": "disabled", "target": {"role": "button", "name": "Save changes"}}
+  ]},
+  {"id": "wrong-address", "title": "A wrong address is named at the field", "steps": [
+   {"do": "type", "target": {"label": "Email address"}, "text": "ines"},
+   {"do": "click", "target": {"role": "button", "name": "Save changes"}},
+   {"expect": "visible", "target": {"text": "Enter an address such as name@example.com."}},
+   {"expect": "focused", "target": {"label": "Email address"}},
+   {"expect": "state", "key": "saved.email", "is": "ines@oysterbay.example"},
+   {"shot": "wrong"}
+  ]},
+  {"id": "failed-save", "title": "A failed save keeps the changes and can be repeated", "clock": true, "start": "?fail", "steps": [
+   {"do": "type", "target": {"label": "Full name"}, "text": "Ines Moreau-Vidal"},
+   {"do": "click", "target": {"role": "button", "name": "Save changes"}},
+   {"do": "advance", "ms": 1000},
+   {"expect": "visible", "target": {"text": "Not saved: no connection. Your changes are still here."}},
+   {"expect": "value", "target": {"label": "Full name"}, "is": "Ines Moreau-Vidal"},
+   {"shot": "not-saved"},
+   {"do": "click", "target": {"role": "button", "name": "Try again"}},
+   {"do": "advance", "ms": 1000},
+   {"expect": "visible", "target": {"text": "Changes saved."}},
+   {"expect": "state", "key": "saved.name", "is": "Ines Moreau-Vidal"}
+  ]},
+  {"id": "leave-unsaved", "title": "Leaving with changes asks first", "steps": [
+   {"do": "type", "target": {"label": "Full name"}, "text": "Someone"},
+   {"do": "click", "target": {"role": "button", "name": "Security"}},
+   {"expect": "visible", "target": {"role": "dialog", "name": "Leave without saving?"}},
+   {"shot": "question"},
+   {"do": "press", "key": "Escape"},
+   {"expect": "count", "target": {"role": "dialog"}, "is": 0},
+   {"expect": "value", "target": {"label": "Full name"}, "is": "Someone"},
+   {"do": "click", "target": {"role": "button", "name": "Security"}},
+   {"do": "click", "target": {"role": "button", "name": "Discard changes"}},
+   {"expect": "visible", "target": {"role": "heading", "name": "Security"}},
+   {"expect": "state", "key": "saved.name", "is": "Ines Moreau"}
+  ]},
+  {"id": "sign-out", "title": "Signing out other devices is confirmed first", "start": "#security", "steps": [
+   {"do": "click", "target": {"role": "button", "name": "Sign out other devices"}},
+   {"do": "click", "target": {"role": "button", "name": "Keep signed in"}},
+   {"expect": "state", "key": "devices", "is": 3},
+   {"do": "click", "target": {"role": "button", "name": "Sign out other devices"}},
+   {"do": "click", "target": {"role": "button", "name": "Sign out"}},
+   {"expect": "visible", "target": {"text": "Only this laptop"}},
+   {"expect": "disabled", "target": {"role": "button", "name": "Sign out other devices"}}
+  ]}
+ ]
+}

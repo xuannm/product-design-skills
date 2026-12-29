@@ -1,0 +1,1 @@
+The list with the requirements is in the same file, second sheet. It is used by the two developers, who start on whatever is in there with a green light. I will show the new ones to Mirela on Thursday. She always asks two things: how do you know, and how will you see that it works. Write a new version of the file, please, the old one should stay as a backup.

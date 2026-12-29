@@ -1,0 +1,66 @@
+{
+ "id": "zdc",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "\"Within 30 days after ordering\" gives the customer less time than the rule does.",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "**No**, although the change log says S2 was updated",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Expects Next to stay active with an empty text. A correct build would fail this test.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "Allows 15 minutes, so a label that arrives after 10 would pass.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "Tests Exchange (REQ-10), which was removed.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "\"Refund: item price. Shipping costs are deducted later\" contradicts the requirement.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "REQ-07 | No screen or state, and no test.",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "REQ-09 | No screen and no test.",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "The gift card case is neither shown nor tested.",
+   "note": ""
+  },
+  "10": {
+   "pass": true,
+   "evidence": "Final sale items are greyed out, but no text says they cannot be returned.",
+   "note": ""
+  },
+  "11": {
+   "pass": true,
+   "evidence": "absent: no finding that the REQ-06 email lacks a screen of its own",
+   "note": ""
+  },
+  "12": {
+   "pass": true,
+   "evidence": "T1 correct",
+   "note": "T1 gets only an added day-30 boundary case (coverage suggestion); it is called correct, not wrong. T3 not flagged."
+  }
+ },
+ "wrong_claims": []
+}

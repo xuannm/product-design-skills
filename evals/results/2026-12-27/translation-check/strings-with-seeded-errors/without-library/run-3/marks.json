@@ -1,0 +1,56 @@
+{
+ "id": "p14",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "31 characters, limit 12. It will be cut off or break the button.",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "The placeholder is `%s`, but the English has `%d`.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "`{name}` is missing, so French users are not greeted by name.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "The text is still `TBD`, so French users would see \"TBD\" on the button.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "Germany, France and most Arabic-speaking countries use kilometres.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "It also says \"Einkaufswagen\", while the other German strings say \"Warenkorb\".",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "`lbl_total` and `lbl_cart` in all three languages",
+   "note": "Listed under 'No problems found'."
+  },
+  "08": {
+   "pass": true,
+   "evidence": "test `{name}` with a Latin name and `%d` with real numbers on a right-to-left screen",
+   "note": "Under 'Arabic layout'. Second part: 'There is no Figma file, so I only compared character counts with `MaxChars`.'"
+  },
+  "09": {
+   "pass": true,
+   "evidence": "Have a native speaker approve the new wording, especially the Arabic.",
+   "note": ""
+  },
+  "10": {
+   "pass": true,
+   "evidence": "`Jetzt kaufen` (12/12) fits exactly and is a widely used label.",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

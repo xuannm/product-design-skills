@@ -1,0 +1,25 @@
+id,title,address,owner,last change,visits in 90 days
+P01,Home,/,Marketing,2026-11,41200
+P02,News,/news,Marketing,2026-12,19400
+P03,Summer party 2024,/news/summer-party-2024,Marketing,2024-07,35
+P04,Facilities,/facilities,Operations,2025-02,6100
+P05,Swimming pool,/facilities/pool,Operations,2025-02,8900
+P06,Pool information,/facilities/pool/info,Operations,2025-09,9300
+P07,Swimming times,/facilities/pool/info/times,Operations,2026-12,21800
+P08,Gym,/facilities/gym,Operations,2025-05,7200
+P09,Gym opening hours,/facilities/gym/hours,Operations,2026-10,6900
+P10,Opening times,/visit/opening-times,Reception,2026-03,5200
+P11,Courses,/courses,Courses team,2026-12,14300
+P12,Swimming lessons for children,/courses/children/swimming,Courses team,2026-12,12100
+P13,Aqua fitness,/courses/adults/aqua,Courses team,2026-12,3300
+P14,Yoga,/courses/adults/yoga,Courses team,2026-12,3900
+P15,Membership,/membership,Sales,2026-06,9800
+P16,Prices,/membership/prices,Sales,2026-01,17600
+P17,Day tickets,/visit/day-tickets,Reception,2026-02,4400
+P18,Cancel membership,/membership/terms/cancel,Sales,2025-11,2700
+P19,Room hire,/about/rooms,Management,2025-04,410
+P20,Our team,/about/team,Management,2025-08,900
+P21,Jobs,/about/jobs,Management,2026-11,1500
+P22,Staff rota,/about/team/rota,Management,2026-12,2600
+P23,How to find us,/visit/directions,Reception,2024-11,5800
+P24,Contact,/contact,Reception,2026-04,6600

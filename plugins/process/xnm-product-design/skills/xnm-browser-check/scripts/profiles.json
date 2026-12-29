@@ -1,0 +1,12 @@
+{
+ "about": "Window sizes to look at a page. They are examples to test with, not a standard and not the size of any device. Sizes are CSS pixels and say nothing about millimetres. Another file with the same form can be given with --profiles-file.",
+ "profiles": {
+  "wide": {"width": 1920, "height": 1080},
+  "desktop": {"width": 1440, "height": 900},
+  "laptop": {"width": 1280, "height": 800},
+  "tablet-landscape": {"width": 1024, "height": 768, "touch": true},
+  "tablet": {"width": 768, "height": 1024, "touch": true},
+  "mobile": {"width": 390, "height": 844, "scale": 2, "touch": true},
+  "small-mobile": {"width": 320, "height": 640, "scale": 2, "touch": true}
+ }
+}

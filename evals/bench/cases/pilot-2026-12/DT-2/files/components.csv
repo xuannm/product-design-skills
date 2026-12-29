@@ -1,0 +1,45 @@
+component,part,state,token,sits_on
+Button primary,background,default,color.action.primary.default,color.surface.default
+Button primary,label,default,color.text.on-action,color.action.primary.default
+Button primary,background,hover,color.action.primary.hover,color.surface.default
+Button primary,label,hover,color.text.on-action,color.action.primary.hover
+Button primary,label,pressed,color.text.on-action,color.action.primary.pressed
+Button primary,background,disabled,color.action.primary.disabled,color.surface.default
+Button primary,label,disabled,color.text.disabled,color.action.primary.disabled
+Button primary,corner,all,shape.control-radius,
+Button primary,height,all,size.control.md,
+Button secondary,label,default,color.text.default,color.action.secondary.default
+Button secondary,label,hover,color.text.default,color.action.secondary.hover
+Button secondary,border,default,color.border.strong,color.surface.default
+Button danger,label,default,color.text.on-danger,color.action.danger.default
+Button danger,label,hover,color.text.on-danger,color.action.danger.hover
+All controls,focus ring,focus,color.border.focus,color.surface.default
+All controls,focus ring width,focus,border-width.focus,
+Text field,value,default,color.text.default,color.surface.default
+Text field,hint,default,color.text.muted,color.surface.default
+Text field,border,default,color.border.strong,color.surface.default
+Text field,border,error,color.status.warning.border,color.surface.default
+Text field,message,error,color.status.danger.text,color.status.danger.bg
+Text field,padding inline,all,space.3,
+Card,background,default,color.surface.raised,color.surface.sunken
+Card,title,default,color.text.default,color.surface.raised
+Card,meta text,default,color.text.muted,color.surface.raised
+Card,divider,default,color.border.subtle,color.surface.raised
+Card,corner,all,shape.card-radius,
+Card,padding,all,space.6,
+Card,shadow,all,shadow.low,
+Link,label,default,color.text.link,color.surface.default
+Banner info,text,default,color.status.info.text,color.status.info.bg
+Banner success,text,default,color.status.success.text,color.status.success.bg
+Banner warning,text,default,color.status.warning.text,color.status.warning.bg
+Banner danger,text,default,color.status.danger.text,color.status.danger.bg
+Banner danger,border,default,color.status.danger.border,color.surface.default
+Chip,label,default,color.text.default,color.surface.sunken
+Chip,corner,all,shape.chip-radius,
+Tooltip,text,default,color.text.inverse,color.surface.inverse
+Sheet,background,default,color.surface.raised,color.surface.default
+Sheet,shadow,all,shadow.high,
+Sheet,opening,all,duration.normal,
+Table,header text,default,color.text.muted,color.surface.sunken
+Table,row line,default,color.border.subtle,color.surface.default
+Table,cell padding,all,space.4,

@@ -1,0 +1,60 @@
+{
+ "about": "Stock of an invented tool library. All names and numbers are made up.",
+ "ready": ".open-item",
+ "scenarios": [
+  {"id": "loading-to-list", "title": "Loading is announced, then the list appears", "clock": true, "steps": [
+   {"expect": "text", "target": {"role": "status"}, "is": "Loading the stock…"},
+   {"shot": "loading"},
+   {"do": "advance", "ms": 800},
+   {"expect": "text", "target": {"role": "status"}, "is": "24 tools"}
+  ]},
+  {"id": "search", "title": "Search finds by name and by number", "steps": [
+   {"expect": "text", "target": {"role": "status"}, "is": "24 tools"},
+   {"do": "type", "target": {"label": "Search by name or number"}, "text": "sander"},
+   {"expect": "text", "target": {"role": "status"}, "is": "3 tools"},
+   {"do": "type", "target": {"label": "Search by name or number"}, "text": "tl-040"},
+   {"expect": "text", "target": {"role": "status"}, "is": "1 tool"},
+   {"expect": "visible", "target": {"role": "button", "name": "Laser level"}}
+  ]},
+  {"id": "filter-and-nothing-found", "title": "A filter that leaves nothing explains itself and can be undone", "steps": [
+   {"do": "select", "target": {"label": "Status"}, "value": "fix"},
+   {"expect": "text", "target": {"role": "status"}, "is": "2 tools"},
+   {"do": "type", "target": {"label": "Search by name or number"}, "text": "drill"},
+   {"expect": "visible", "target": {"role": "heading", "name": "Nothing found"}},
+   {"shot": "nothing-found"},
+   {"do": "click", "target": {"role": "button", "name": "Clear search and status"}},
+   {"expect": "text", "target": {"role": "status"}, "is": "24 tools"},
+   {"expect": "focused", "target": {"label": "Search by name or number"}}
+  ]},
+  {"id": "sort", "title": "Sorting by a column, and back", "views": ["desktop", "laptop", "wide"], "steps": [
+   {"do": "click", "target": {"role": "button", "name": "Times lent"}},
+   {"expect": "contains", "target": {"css": "tbody tr:first-child"}, "is": "Cordless drill, 18 V"},
+   {"expect": "attribute", "target": {"role": "columnheader", "name": "Times lent"}, "name": "aria-sort", "is": "descending"},
+   {"do": "click", "target": {"role": "button", "name": "Times lent"}},
+   {"expect": "contains", "target": {"css": "tbody tr:first-child"}, "is": "Pipe wrench set"}
+  ]},
+  {"id": "sort-small", "title": "Sorting on a small screen", "views": ["mobile", "small-mobile"], "steps": [
+   {"do": "select", "target": {"label": "Sort by"}, "value": "loans"},
+   {"expect": "contains", "target": {"css": "tbody tr:first-child"}, "is": "Cordless drill, 18 V"}
+  ]},
+  {"id": "detail", "title": "Details open, and the focus comes back after closing", "steps": [
+   {"do": "click", "target": {"role": "button", "name": "Pressure washer"}},
+   {"expect": "visible", "target": {"role": "heading", "name": "Pressure washer"}},
+   {"expect": "visible", "target": {"text": "Ana R."}},
+   {"shot": "detail"},
+   {"do": "press", "key": "Escape"},
+   {"expect": "hidden", "target": {"text": "Ana R."}},
+   {"expect": "focused", "target": {"role": "button", "name": "Pressure washer"}}
+  ]},
+  {"id": "error-and-retry", "title": "After an error the list can be loaded again", "start": "?show=error", "steps": [
+   {"expect": "visible", "target": {"role": "heading", "name": "The stock could not be loaded"}},
+   {"shot": "error"},
+   {"do": "click", "target": {"role": "button", "name": "Load again"}},
+   {"expect": "text", "target": {"role": "status"}, "is": "24 tools"}
+  ]},
+  {"id": "empty-stock", "title": "An empty stock says what to do", "start": "?show=none", "steps": [
+   {"expect": "visible", "target": {"role": "heading", "name": "No tools yet"}},
+   {"shot": "empty"}
+  ]}
+ ]
+}

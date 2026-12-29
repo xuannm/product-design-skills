@@ -1,0 +1,162 @@
+{
+ "development": {
+  "A1": [
+   "xnm-design-process-navigator",
+   "xnm-behavior-analytics-review",
+   "xnm-ecommerce-pack"
+  ],
+  "A2": [
+   "xnm-design-process-navigator",
+   "xnm-user-interviews"
+  ],
+  "B1": [
+   "xnm-design-process-navigator",
+   "xnm-prioritization"
+  ],
+  "B2": [
+   "xnm-design-process-navigator",
+   "xnm-design-benchmark-research",
+   "xnm-fintech-pack"
+  ],
+  "C1": [
+   "xnm-design-process-navigator",
+   "xnm-ideation"
+  ],
+  "C2": [
+   "xnm-design-process-navigator",
+   "xnm-workshop-plan"
+  ],
+  "D1": [
+   "xnm-design-process-navigator",
+   "xnm-abnormal-case-finder"
+  ],
+  "D2": [
+   "xnm-design-process-navigator",
+   "xnm-input-and-gesture-design"
+  ],
+  "E1": [
+   "xnm-design-process-navigator",
+   "xnm-color-system"
+  ],
+  "E2": [
+   "xnm-design-process-navigator",
+   "xnm-data-visualization-design"
+  ],
+  "F1": [
+   "xnm-design-process-navigator",
+   "xnm-translation"
+  ],
+  "F2": [
+   "xnm-design-process-navigator",
+   "xnm-rtl-ltr-bidi-review"
+  ],
+  "G1": [
+   "xnm-design-process-navigator",
+   "xnm-component-spec",
+   "xnm-ecommerce-pack"
+  ],
+  "G2": [
+   "xnm-design-process-navigator",
+   "xnm-design-system-governance"
+  ],
+  "H1": [
+   "xnm-design-process-navigator",
+   "xnm-design-build-parity",
+   "xnm-ecommerce-pack"
+  ],
+  "H2": [
+   "xnm-design-process-navigator",
+   "xnm-design-system-lint"
+  ],
+  "I1": [
+   "xnm-design-process-navigator",
+   "xnm-business-rules-decision-model",
+   "xnm-ecommerce-pack"
+  ],
+  "I2": [
+   "xnm-design-process-navigator",
+   "xnm-domain-model"
+  ],
+  "J1": [
+   "xnm-design-process-navigator",
+   "xnm-review-orchestrator",
+   "xnm-mobile-app-audit",
+   "xnm-fintech-pack"
+  ],
+  "J2": [
+   "xnm-design-process-navigator",
+   "xnm-persuasive-design-review",
+   "xnm-ecommerce-pack",
+   "xnm-legal-pack"
+  ]
+ },
+ "held-out": {
+  "A3": [
+   "xnm-survey-design",
+   "xnm-ux-statistics",
+   "xnm-privacy-pack"
+  ],
+  "A4": [
+   "xnm-journey-map-service-blueprint",
+   "xnm-ecommerce-pack"
+  ],
+  "B3": [
+   "xnm-ux-strategy"
+  ],
+  "B4": [
+   "xnm-discovery-plan"
+  ],
+  "C3": [
+   "xnm-findings-presentation",
+   "xnm-ux-statistics"
+  ],
+  "C4": [
+   "xnm-ideation"
+  ],
+  "D3": [
+   "xnm-onboarding-design"
+  ],
+  "D4": [
+   "xnm-notification-design"
+  ],
+  "E3": [
+   "xnm-responsive-adaptive-design"
+  ],
+  "E4": [
+   "xnm-typography-system"
+  ],
+  "F3": [
+   "xnm-consistency-checker",
+   "xnm-ecommerce-pack"
+  ],
+  "F4": [
+   "xnm-writing-review"
+  ],
+  "G3": [
+   "xnm-theming-multibrand"
+  ],
+  "G4": [
+   "xnm-pattern-library"
+  ],
+  "H3": [
+   "xnm-search-ux-review"
+  ],
+  "H4": [
+   "xnm-navigation-review"
+  ],
+  "I3": [
+   "xnm-design-decision-record"
+  ],
+  "I4": [
+   "xnm-nonfunctional-requirements"
+  ],
+  "J3": [
+   "xnm-mobile-app-audit",
+   "xnm-health-pack"
+  ],
+  "J4": [
+   "xnm-mobile-app-audit",
+   "xnm-privacy-pack"
+  ]
+ }
+}

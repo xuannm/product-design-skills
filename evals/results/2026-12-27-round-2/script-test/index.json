@@ -1,0 +1,118 @@
+[
+ {
+  "program": "flow_check",
+  "kind": "fault",
+  "args": [
+   "machine.json"
+  ],
+  "known_answer": "The waiting state \"Door open\" has no timeout that ends the wait: its only timed transition (reminder beep after 45 s) returns to the same state, so an abandoned open door waits for ever.",
+  "exit": 1
+ },
+ {
+  "program": "flow_check",
+  "kind": "sound",
+  "args": [
+   "machine.json"
+  ],
+  "known_answer": "Sound. Door open repeats a reminder to itself, but a second timed transition leaves the state; the wrong-code self-loop is normal; \"power lost\" is answered or deliberately ignored in every non-final state; Parcel collected is a final state, so having no way out is right.",
+  "exit": 0
+ },
+ {
+  "program": "screen_flow_check",
+  "kind": "fault",
+  "args": [
+   "inventory.json"
+  ],
+  "known_answer": "Closed loop: \"Seat just taken / message\" (5:4) and \"Similar seats / list\" (5:5) lead only to each other; the user cannot get back to the seat map or to checkout.",
+  "exit": 1
+ },
+ {
+  "program": "screen_flow_check",
+  "kind": "sound",
+  "args": [
+   "inventory.json"
+  ],
+  "known_answer": "Sound. The seat-taken and similar-seats frames link to each other but one leads back to the seat map; the e-mail ticket frame has no incoming link because it is a second marked start; Ticket closed has no link out because it is a marked end; Booking confirmed is an end with a link home.",
+  "exit": 0
+ },
+ {
+  "program": "trace_check",
+  "kind": "fault",
+  "args": [
+   "trace.json"
+  ],
+  "known_answer": "REQ-103 needs both a sound and a screen. The sound is named, but no screen names REQ-103 (screen 20:3 names only REQ-101).",
+  "exit": 1
+ },
+ {
+  "program": "trace_check",
+  "kind": "sound",
+  "args": [
+   "trace.json"
+  ],
+  "known_answer": "Sound. REQ-104 has no screen because a log record meets it; REQ-103 has both its sound and its screen; TC-205 names only a change, which is still something to check.",
+  "exit": 0
+ },
+ {
+  "program": "inventory_diff",
+  "kind": "fault",
+  "args": [
+   "old.json",
+   "new.json"
+  ],
+  "known_answer": "In \"Consent / default\" (8:20) one of the two Checkbox instances is gone although both consent texts remain. The image hash changed with it; the other components were only reordered.",
+  "exit": 0
+ },
+ {
+  "program": "inventory_diff",
+  "kind": "sound",
+  "args": [
+   "old.json",
+   "new.json"
+  ],
+  "known_answer": "Sound: nothing in any frame changed. Only the order of frames, components, links and texts differs, plus the baseline name, version and date; no frame should be reported as changed.",
+  "exit": 0
+ },
+ {
+  "program": "qa_check",
+  "kind": "fault",
+  "args": [
+   "context.csv",
+   "candidates.csv",
+   "terms.csv",
+   "de-DE"
+  ],
+  "known_answer": "lift.load: the German text keeps the English thousands comma. In de-DE \"1,500 kg\" reads as one and a half kilograms, not 1500 kg.",
+  "exit": 1
+ },
+ {
+  "program": "qa_check",
+  "kind": "sound",
+  "args": [
+   "context.csv",
+   "candidates.csv",
+   "terms.csv",
+   "de-DE"
+  ],
+  "known_answer": "Sound. \"1.500 kg\" and \"2,5 m\" are the right German forms of 1,500 and 2.5; \"hält\" is right in the message because the term \"stop\" = \"Halt\" applies to buttons only.",
+  "exit": 0
+ },
+ {
+  "program": "context_check",
+  "kind": "fault",
+  "args": [
+   "context.csv"
+  ],
+  "known_answer": "fry.oil warns of severe burns but has risk 3, the lowest level; it should be risk 1.",
+  "exit": 0
+ },
+ {
+  "program": "context_check",
+  "kind": "sound",
+  "args": [
+   "context.csv"
+  ],
+  "known_answer": "Sound. The burn warning has role warning and risk 1; \"Hot snacks\" is a menu title and carries no danger although it holds the word \"hot\".",
+  "exit": 0
+ }
+]

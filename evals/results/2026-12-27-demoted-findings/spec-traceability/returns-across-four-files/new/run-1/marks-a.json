@@ -1,0 +1,66 @@
+{
+ "id": "zdc",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "| REQ-01 30 days after delivery | S1 says \"after ordering\" | T1 correct | Screen wrong |",
+   "note": "The changes table also ties S1 to CHG-04 as not done"
+  },
+  "02": {
+   "pass": true,
+   "evidence": "**No**, although the change log says S2 was updated",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Expects Next to stay active with an empty text. A correct build would fail this test.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "Allows 15 minutes, so a label that arrives after 10 would pass.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "Tests Exchange (REQ-10), which was removed.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "\"Refund: item price. Shipping costs are deducted later\" contradicts the requirement.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "| REQ-07 label fails, try again | None | None | Missing |",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "| REQ-09 support starts a return | None | None | Missing |",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "The gift card case is neither shown nor tested.",
+   "note": ""
+  },
+  "10": {
+   "pass": true,
+   "evidence": "Final sale items are greyed out, but no text says they cannot be returned. T7 would fail.",
+   "note": ""
+  },
+  "11": {
+   "pass": true,
+   "evidence": "absent: looked for any claim that the REQ-06 email is missing or lacks a screen",
+   "note": "S5 wording and T6 are criticised, but the email is not reported as missing"
+  },
+  "12": {
+   "pass": true,
+   "evidence": "| REQ-01 30 days after delivery | S1 says \"after ordering\" | T1 correct | Screen wrong |",
+   "note": "T1 is called right; it only suggests adding the day-30 boundary case as an extension, and T3 is not called wrong"
+  }
+ },
+ "wrong_claims": []
+}

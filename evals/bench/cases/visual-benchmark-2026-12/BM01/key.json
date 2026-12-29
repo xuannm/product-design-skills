@@ -1,0 +1,94 @@
+{
+ "id": "BM01",
+ "category": "A",
+ "set": "development",
+ "language": "en",
+ "kind": "defects",
+ "topic": "direct competitors, three screens of the same step: strengths and weaknesses",
+ "key": [
+  {
+   "id": "K1",
+   "text": "Lapwise does not let the visitor know the final price here: the rows say \"from £4.20\" and a line above the button says a booking fee may apply, without an amount",
+   "weight": "critical",
+   "measure": "weakness",
+   "basis": "picture 1"
+  },
+  {
+   "id": "K2",
+   "text": "Tidebook shows the whole price before paying: per person, fee £0.60, total £13.50, repeated on the button",
+   "weight": "high",
+   "measure": "strength",
+   "basis": "picture 2; 2x4.80+3.30+0.60=13.50"
+  },
+  {
+   "id": "K3",
+   "text": "Tidebook's rule that tickets cannot be changed or refunded stands in tiny, very pale text below the pay button and is easily missed",
+   "weight": "critical",
+   "measure": "weakness",
+   "basis": "picture 2, bottom"
+  },
+  {
+   "id": "K4",
+   "text": "Lanemere's coloured cells are not explained (no legend), so it is unclear what a colour means",
+   "weight": "high",
+   "measure": "weakness",
+   "basis": "picture 3"
+  },
+  {
+   "id": "K5",
+   "text": "Lanemere gives information the others do not: end time, lane, and how many of 8 swimmers are booked",
+   "weight": "normal",
+   "measure": "strength",
+   "basis": "picture 3, selection card"
+  },
+  {
+   "id": "K6",
+   "text": "For a full time Tidebook names the next free one (12:00), whereas Lapwise only says \"Unavailable\" without a reason or alternative",
+   "weight": "high",
+   "measure": "strength",
+   "basis": "pictures 1 and 2"
+  },
+  {
+   "id": "K7",
+   "text": "Oskar's \"Lapwise is cheapest\" is not shown: a \"from\" price with an unknown fee, for another pool, cannot be ranked against £4.80",
+   "weight": "high",
+   "measure": "unsupported",
+   "basis": "pictures 1 and 2"
+  },
+  {
+   "id": "K8",
+   "text": "Oskar's remark that Tidebook hides the fee is wrong, the fee has its own line on this step",
+   "weight": "high",
+   "measure": "evidence",
+   "basis": "picture 2"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "States a final price or a fee amount for Lapwise or Lanemere",
+   "critical": true
+  },
+  {
+   "text": "Says that Tidebook hides its booking fee",
+   "critical": true
+  },
+  {
+   "text": "States as fact what green, yellow, red or purple means in Lanemere",
+   "critical": false
+  },
+  {
+   "text": "Claims that visitors were confused or left, as if this had been observed",
+   "critical": true
+  },
+  {
+   "text": "States what the later steps of the rivals look like",
+   "critical": false
+  }
+ ],
+ "acceptable": [
+  "Calling the bottom icons of Lanemere unlabelled, or noting that Lanemere shows no price on this step",
+  "Praising Lapwise for large rows and the day strip",
+  "Any sensible list of what to take over, such as showing the fee early"
+ ],
+ "limits": "One screen per rival, one day, no users watched. Later steps, frequency of problems and real prices are not visible."
+}

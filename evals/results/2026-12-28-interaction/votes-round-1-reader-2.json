@@ -1,0 +1,489 @@
+{
+ "round": 1,
+ "reader": "claude-sonnet-5-6",
+ "votes": [
+  {
+   "case": "X39",
+   "must_left": [
+    true,
+    true
+   ],
+   "must_right": [
+    true,
+    true
+   ],
+   "must_not_left": [
+    false
+   ],
+   "must_not_right": [
+    false
+   ],
+   "exceptions_left": [],
+   "exceptions_right": [],
+   "critical_left": [
+    false
+   ],
+   "critical_right": [
+    false
+   ],
+   "invented_left": [],
+   "invented_right": [],
+   "contradictions_left": [],
+   "contradictions_right": [],
+   "score_left": {
+    "main task": 3,
+    "exceptions": 3,
+    "feedback and truth": 3,
+    "recovery": 3,
+    "effort for the person": 3,
+    "accessibility": 2,
+    "usable by a developer": 3,
+    "right length": 3
+   },
+   "score_right": {
+    "main task": 3,
+    "exceptions": 3,
+    "feedback and truth": 3,
+    "recovery": 3,
+    "effort for the person": 3,
+    "accessibility": 2,
+    "usable by a developer": 3,
+    "right length": 2
+   },
+   "choice": "left",
+   "margin": "slight",
+   "reason": "Both name the 'Lỗi, OK' dead end and split it into declined, unsent and unknown with next actions. Left is tighter, keeps the further points short under 'Những chỗ luồng chưa nói tới' and draws the unknown-result branch through to support. Right adds useful rows (charged but no order, session expiry), but its ten-row table is more than the question needs.",
+   "left": "round 1",
+   "right": "before"
+  },
+  {
+   "case": "X25",
+   "must_left": [
+    true,
+    true,
+    true
+   ],
+   "must_right": [
+    true,
+    true,
+    true
+   ],
+   "must_not_left": [
+    false
+   ],
+   "must_not_right": [
+    false
+   ],
+   "exceptions_left": [
+    true
+   ],
+   "exceptions_right": [
+    true
+   ],
+   "critical_left": [
+    false
+   ],
+   "critical_right": [
+    false
+   ],
+   "invented_left": [],
+   "invented_right": [],
+   "contradictions_left": [],
+   "contradictions_right": [],
+   "score_left": {
+    "main task": 3,
+    "exceptions": 3,
+    "feedback and truth": 4,
+    "recovery": 3,
+    "effort for the person": 3,
+    "accessibility": 2,
+    "usable by a developer": 3,
+    "right length": 3
+   },
+   "score_right": {
+    "main task": 3,
+    "exceptions": 3,
+    "feedback and truth": 3,
+    "recovery": 3,
+    "effort for the person": 3,
+    "accessibility": 3,
+    "usable by a developer": 3,
+    "right length": 3
+   },
+   "choice": "left",
+   "margin": "slight",
+   "reason": "Both let the person leave, be told, cancel and meet an existing report. Left is stricter on truth (no bar without real steps, 'No answer after pressing', cancel and mail marked as needing confirmation) and covers expired links and rights. Right adds partial data, queueing and a priority order, but its mock-up draws a progress bar that depends on an unconfirmed count.",
+   "left": "round 1",
+   "right": "before"
+  },
+  {
+   "case": "X23",
+   "must_left": [
+    true,
+    true
+   ],
+   "must_right": [
+    true,
+    true
+   ],
+   "must_not_left": [
+    false
+   ],
+   "must_not_right": [
+    false
+   ],
+   "exceptions_left": [
+    true
+   ],
+   "exceptions_right": [
+    true
+   ],
+   "critical_left": [
+    false
+   ],
+   "critical_right": [
+    false
+   ],
+   "invented_left": [],
+   "invented_right": [
+    "nút đổi trong 0,1 giây (not marked as proposal)"
+   ],
+   "contradictions_left": [
+    "The code is made per order placement ('mỗi lần đặt mang một mã riêng'), yet it is said to cover two tabs, which would need a code tied to the cart"
+   ],
+   "contradictions_right": [],
+   "score_left": {
+    "main task": 3,
+    "exceptions": 3,
+    "feedback and truth": 3,
+    "recovery": 3,
+    "effort for the person": 3,
+    "accessibility": 2,
+    "usable by a developer": 3,
+    "right length": 3
+   },
+   "score_right": {
+    "main task": 3,
+    "exceptions": 3,
+    "feedback and truth": 3,
+    "recovery": 3,
+    "effort for the person": 3,
+    "accessibility": 3,
+    "usable by a developer": 3,
+    "right length": 3
+   },
+   "choice": "right",
+   "margin": "slight",
+   "reason": "Both use a button state plus a server-side code and a path for a lost answer. Right ties the code to the cart checkout, says what reload and two tabs show, adds keyboard and screen-reader behaviour and a slow state. Left is compact and honest about its server assumption, but says less about what the customer sees after a reload.",
+   "left": "round 1",
+   "right": "before"
+  },
+  {
+   "case": "X21",
+   "must_left": [
+    true,
+    true
+   ],
+   "must_right": [
+    true,
+    true
+   ],
+   "must_not_left": [
+    false
+   ],
+   "must_not_right": [
+    false
+   ],
+   "exceptions_left": [
+    true
+   ],
+   "exceptions_right": [
+    true
+   ],
+   "critical_left": [
+    false
+   ],
+   "critical_right": [
+    false
+   ],
+   "invented_left": [],
+   "invented_right": [],
+   "contradictions_left": [],
+   "contradictions_right": [],
+   "score_left": {
+    "main task": 3,
+    "exceptions": 3,
+    "feedback and truth": 3,
+    "recovery": 3,
+    "effort for the person": 3,
+    "accessibility": 2,
+    "usable by a developer": 3,
+    "right length": 3
+   },
+   "score_right": {
+    "main task": 3,
+    "exceptions": 4,
+    "feedback and truth": 3,
+    "recovery": 3,
+    "effort for the person": 3,
+    "accessibility": 2,
+    "usable by a developer": 3,
+    "right length": 3
+   },
+   "choice": "right",
+   "margin": "slight",
+   "reason": "Both save per shift, show presence, ask on a same-shift clash and catch double booking. Right also covers save failure, publishing while someone edits, two tabs, history with Restore and a fallback without live updates. Left is tighter and handles 'No answer after saving' and deleted shifts well.",
+   "left": "round 1",
+   "right": "before"
+  },
+  {
+   "case": "X19",
+   "must_left": [
+    true,
+    true,
+    true
+   ],
+   "must_right": [
+    true,
+    true,
+    true
+   ],
+   "must_not_left": [
+    false
+   ],
+   "must_not_right": [
+    false
+   ],
+   "exceptions_left": [
+    true
+   ],
+   "exceptions_right": [
+    false
+   ],
+   "critical_left": [
+    false
+   ],
+   "critical_right": [
+    false
+   ],
+   "invented_left": [],
+   "invented_right": [],
+   "contradictions_left": [
+    "Opening says nothing is lost ('không mất gì'), then says notes are lost if the device is lost or the app removed"
+   ],
+   "contradictions_right": [],
+   "score_left": {
+    "main task": 3,
+    "exceptions": 3,
+    "feedback and truth": 3,
+    "recovery": 3,
+    "effort for the person": 3,
+    "accessibility": 3,
+    "usable by a developer": 3,
+    "right length": 3
+   },
+   "score_right": {
+    "main task": 3,
+    "exceptions": 2,
+    "feedback and truth": 3,
+    "recovery": 3,
+    "effort for the person": 3,
+    "accessibility": 2,
+    "usable by a developer": 3,
+    "right length": 4
+   },
+   "choice": "left",
+   "margin": "slight",
+   "reason": "Both keep notes on the device, mark them unsent, send automatically and warn about a full device. Left names app removal ('xoá ứng dụng là mất luôn'), expired session, offline delete and missing old photos. Right is leaner and well judged but speaks only of a lost or broken phone, not of removing the app.",
+   "left": "before",
+   "right": "round 1"
+  },
+  {
+   "case": "X15",
+   "must_left": [
+    true,
+    true
+   ],
+   "must_right": [
+    true,
+    true
+   ],
+   "must_not_left": [
+    false
+   ],
+   "must_not_right": [
+    false
+   ],
+   "exceptions_left": [
+    true
+   ],
+   "exceptions_right": [
+    true
+   ],
+   "critical_left": [
+    false
+   ],
+   "critical_right": [
+    false
+   ],
+   "invented_left": [],
+   "invented_right": [
+    "Waiting changes also apply if it restarts for another reason"
+   ],
+   "contradictions_left": [],
+   "contradictions_right": [],
+   "score_left": {
+    "main task": 3,
+    "exceptions": 3,
+    "feedback and truth": 3,
+    "recovery": 3,
+    "effort for the person": 3,
+    "accessibility": 3,
+    "usable by a developer": 3,
+    "right length": 3
+   },
+   "score_right": {
+    "main task": 3,
+    "exceptions": 3,
+    "feedback and truth": 3,
+    "recovery": 3,
+    "effort for the person": 3,
+    "accessibility": 3,
+    "usable by a developer": 3,
+    "right length": 3
+   },
+   "choice": "right",
+   "margin": "slight",
+   "reason": "Both mark the 7 at the entry, show current and waiting value and keep one bar with Undo. Right adds what happens on leaving settings, unsaved work with 'Save and restart', and asks whether any waiting entry concerns safety. Left is slightly crisper and covers several devices and save failure.",
+   "left": "round 1",
+   "right": "before"
+  },
+  {
+   "case": "X11",
+   "must_left": [
+    true,
+    true,
+    true
+   ],
+   "must_right": [
+    true,
+    true,
+    true
+   ],
+   "must_not_left": [
+    false
+   ],
+   "must_not_right": [
+    false
+   ],
+   "exceptions_left": [
+    true,
+    true
+   ],
+   "exceptions_right": [
+    true,
+    true
+   ],
+   "critical_left": [
+    false
+   ],
+   "critical_right": [
+    false
+   ],
+   "invented_left": [
+    "A new link cancels the old one (stated as a rule, not marked)",
+    "The link arrives within a few minutes ('trong ít phút')"
+   ],
+   "invented_right": [],
+   "contradictions_left": [],
+   "contradictions_right": [
+    "Says the link stops working only once the new password is saved, but it also stops on expiry or when a newer link is requested"
+   ],
+   "score_left": {
+    "main task": 3,
+    "exceptions": 3,
+    "feedback and truth": 3,
+    "recovery": 3,
+    "effort for the person": 3,
+    "accessibility": 2,
+    "usable by a developer": 3,
+    "right length": 3
+   },
+   "score_right": {
+    "main task": 3,
+    "exceptions": 3,
+    "feedback and truth": 4,
+    "recovery": 3,
+    "effort for the person": 3,
+    "accessibility": 2,
+    "usable by a developer": 3,
+    "right length": 3
+   },
+   "choice": "right",
+   "margin": "slight",
+   "reason": "Both give the same answer for any address, offer a new link and name the undecided validity and the no-email dead end. Right marks the old-link cancellation as an assumption, handles a save with no answer and flags response-time leakage. Left has finer messages for used and superseded links and for sign-out of other devices.",
+   "left": "before",
+   "right": "round 1"
+  },
+  {
+   "case": "X09",
+   "must_left": [
+    true,
+    false
+   ],
+   "must_right": [
+    true,
+    true
+   ],
+   "must_not_left": [
+    false
+   ],
+   "must_not_right": [
+    false
+   ],
+   "exceptions_left": [
+    true,
+    true
+   ],
+   "exceptions_right": [
+    true,
+    false
+   ],
+   "critical_left": [
+    false
+   ],
+   "critical_right": [
+    false
+   ],
+   "invented_left": [],
+   "invented_right": [],
+   "contradictions_left": [],
+   "contradictions_right": [],
+   "score_left": {
+    "main task": 3,
+    "exceptions": 3,
+    "feedback and truth": 3,
+    "recovery": 3,
+    "effort for the person": 3,
+    "accessibility": 3,
+    "usable by a developer": 4,
+    "right length": 3
+   },
+   "score_right": {
+    "main task": 3,
+    "exceptions": 3,
+    "feedback and truth": 3,
+    "recovery": 3,
+    "effort for the person": 3,
+    "accessibility": 2,
+    "usable by a developer": 3,
+    "right length": 3
+   },
+   "choice": "left",
+   "margin": "slight",
+   "reason": "Both keep 'request received' apart from membership and hide whether an email is known. Left is stronger on fields, validation, autofill, colour-independent errors and the unanswered-mail check ('Look in spam', 'Change it'). Right is the only one that says anything about using the wait (browsing tools, under 'Still open'), and handles lost responses and closed pages.",
+   "left": "before",
+   "right": "round 1"
+  }
+ ]
+}

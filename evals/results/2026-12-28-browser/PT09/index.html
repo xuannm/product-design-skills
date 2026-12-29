@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thuốc hôm nay</title>
+<style>
+:root{color-scheme:light;--ink:#172033;--soft:#505b70;--line:#d6dbe5;--act:#1f4b99;--act-d:#163872;--ok:#17633a;--no:#a3261b}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:18px/1.5 "Segoe UI",system-ui,"Noto Sans",sans-serif}
+main{max-width:560px;margin:0 auto;padding:32px 20px 48px}
+h1{font-size:30px;line-height:1.3;margin:0}p{margin:0}
+.count{color:var(--soft);margin:4px 0 20px}
+ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line);min-height:104px}
+.n{font-size:20px;font-weight:650;line-height:1.35}.t{color:var(--soft)}
+button{font:inherit;cursor:pointer}
+.take{min-height:52px;min-width:116px;padding:0 18px;border:0;border-radius:8px;background:var(--act);color:#fff;font-weight:650}
+.take:hover{background:var(--act-d)}.take[aria-disabled=true]{background:var(--soft);cursor:default}
+.done{text-align:right;color:var(--ok);font-weight:650}
+.done svg{vertical-align:-3px;margin-right:4px}
+.link{background:none;border:0;color:var(--act);text-decoration:underline;text-underline-offset:4px;min-height:44px;padding:0 0 0 12px}
+.err{grid-column:1/-1;color:var(--no);font-weight:600}
+:focus-visible{outline:3px solid var(--act);outline-offset:3px;border-radius:8px}
+.demo{margin-top:28px;color:var(--soft);font-size:16px}.demo .link{padding:0}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+</style>
+</head>
+<body>
+<main><h1 tabindex="-1">Thuốc hôm nay</h1><p class="count" id="count"></p><ul id="list"></ul>
+<p class="demo">Bản bấm thử. Tên thuốc, liều và giờ chỉ là ví dụ, không dùng để uống thuốc thật.<br><button class="link" id="again">Làm lại từ đầu</button></p></main>
+<div class="vh" role="status" id="live"></div>
+<script>
+var MEDS=[['Amlodipin 5 mg','1 viên','08:00'],['Metformin 500 mg','1 viên','08:00'],['Vitamin D3 1000 IU','1 viên','08:00'],['Sắt (II) fumarat 200 mg','1 viên','12:00'],['Atorvastatin 10 mg','1 viên','20:00']];
+var S,run=0,list=document.getElementById('list'),live=document.getElementById('live');
+function reset(){run++;S={mode:(location.search.match(/state=([a-z-]+)/)||[])[1]||'',min:485,rows:MEDS.map(function(){return{st:'chua'}})};draw()}
+function clock(){var m=S.min;S.min+=1;return ('0'+Math.floor(m/60)).slice(-2)+':'+('0'+m%60).slice(-2)}
+function draw(focus){
+ var empty=S.mode=='trong',n=S.rows.filter(function(r){return r.st=='xong'}).length;
+ document.getElementById('count').textContent=empty?'Hôm nay không có thuốc nào trong danh sách.':n==5?'Đã uống đủ 5 loại':'Đã uống '+n+' trên 5 loại';
+ list.hidden=empty;
+ list.innerHTML=empty?'':S.rows.map(function(r,i){var m=MEDS[i];
+  return '<li><div><div class="n">'+m[0].replace(/ (mg|IU)$/,'\u00a0$1')+'</div><div class="t">'+m[1]+' lúc '+m[2]+'</div></div>'
+  +(r.st=='xong'?'<div class="done"><svg width="18" height="18" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8"/></svg>Đã uống lúc '+r.at+'<br><button class="link" id="b'+i+'" data-undo="'+i+'" aria-label="Hoàn tác '+m[0]+'">Hoàn tác</button></div>'
+  :'<button class="take" id="b'+i+'" data-take="'+i+'" aria-label="'+(r.st=='luu'?'Đang lưu… ':'Đã uống ')+m[0]+'"'+(r.st=='luu'?' aria-disabled="true"':'')+'>'+(r.st=='luu'?'Đang lưu…':'Đã uống')+'</button>')
+  +(r.err?'<p class="err">Chưa ghi được là đã uống. Bấm “Đã uống” để thử lại.</p>':'')+'</li>'}).join('');
+ if(focus!=null)document.getElementById('b'+focus).focus();
+ window.prototypeState={taken:n,rows:S.rows.map(function(r){return r.st}).join(' ')};
+}
+document.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
+ if(b.id=='again'){reset();live.textContent='Đã làm lại từ đầu';return}
+ if(b.dataset.undo){var u=+b.dataset.undo;S.rows[u]={st:'chua'};draw(u);live.textContent='Đã bỏ ghi nhận '+MEDS[u][0];return}
+ var i=+b.dataset.take,r=S.rows[i],my=run;if(r.st!='chua')return;r.st='luu';r.err=false;draw(i);
+ setTimeout(function(){if(my!=run)return;var had=document.activeElement&&document.activeElement.id=='b'+i;
+  if(S.mode=='loi'){S.mode='';r.st='chua';r.err=true;live.textContent='Chưa ghi được '+MEDS[i][0]+' là đã uống'}
+  else{r.st='xong';r.at=clock();live.textContent='Đã ghi '+MEDS[i][0]+', uống lúc '+r.at}
+  var a=document.activeElement,keep=a&&/^b\d$/.test(a.id)?+a.id.slice(1):null;draw(had?i:keep)},600)});
+reset();
+</script>
+</body></html>

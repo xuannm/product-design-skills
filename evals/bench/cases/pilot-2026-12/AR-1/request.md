@@ -1,0 +1,3 @@
+Hello, I'm the designer at Potterlane, a small site for booking pottery classes. Attached are three screens as they are today: the class list (desktop, 1280 wide), the details form after someone pressed Continue with a wrong email address (desktop), and the basket (phone, 375 wide). All PNG at 2x, so divide by two for CSS pixels.
+
+A customer with low vision wrote to us that she gave up booking. I want to know what in these screens gets in the way for her and for other people with disabilities, measured against WCAG 2.2 AA, and what to change. Suggest colour values if colours have to change, the coral is our brand but it may get darker.

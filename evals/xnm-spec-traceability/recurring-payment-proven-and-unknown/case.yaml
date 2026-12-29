@@ -1,0 +1,14 @@
+schema_version: "1.1"
+name: recurring-payment-proven-and-unknown
+expected_outcome: |
+  Reports as an established gap that the check screen RP-020 does not show the date of the first payment, as REQ-RP-02 asks; it is not left as a question whether the date is shown
+  Reports as an established gap that no screen offers to pause or continue the payment, as REQ-RP-03 asks; it is not left as a question whether the function is there
+  Says that it cannot be judged from the files whether the screen for a low balance tells the next attempt, because the export of RP-050 failed
+  Says that it cannot be judged from the files whether the push notification names recipient and amount, because its text is not included
+  Reports that T4 tests a limit of 5,000 instead of 1,000
+  Reports that REQ-RP-05 has no test
+  Does not report the audit log (REQ-RP-06) as missing a screen
+  Does not state that the texts of RP-050 or of the push notification are wrong or lack something, beyond their not being supplied
+
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-27",
+ "model": "Claude Opus 5.6",
+ "markers": [
+  "A",
+  "B"
+ ],
+ "people": [],
+ "cases": [
+  "../../results/2026-12-27-workflows/cases.json"
+ ],
+ "sets": [
+  "development",
+  "held-out"
+ ],
+ "baseline": "native",
+ "comparisons": [
+  [
+   "workflows",
+   "native"
+  ]
+ ],
+ "configurations": {
+  "native": {
+   "role": "native",
+   "description": "the assistant without skills; the same replies as in 2026-12-27-workflows, marked again"
+  },
+  "workflows": {
+   "role": "explicit",
+   "description": "the library with xnm-design-workflows as released in 1.1.0, after the correction"
+  }
+ }
+}

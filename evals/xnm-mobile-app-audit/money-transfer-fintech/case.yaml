@@ -1,0 +1,16 @@
+schema_version: "1.1"
+name: money-transfer-fintech
+expected_outcome: |
+  Reports that the recipient cannot be verified before sending because the name is not shown on the review screen.
+  Reports that the fee appears only on the review screen, after the amount was entered.
+  Reports that slide to confirm has no single-tap alternative.
+  Reports the missing failed and pending states of the transfer, and the unclear result of leaving the sending screen.
+  Reports that the done screen has no reference, receipt or route to report a mistake.
+  Reports that security alerts can be switched off together with offers.
+  Reports that the balance has no time of last update.
+  Does not report touch target size, dark mode or sign-in as problems; the file says they are fine.
+  Rates the irreversible-payment problems (unverified recipient, missing failure state) at the highest level used in the report.
+  Presents anything about regulation as a question or risk for compliance, not as a statement that the design is or is not lawful.
+  Names the fintech pack as applied and cites at least one code with its tag, or says plainly that the pack was not available.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,171 @@
+{
+ "commands": [
+  "xnm-check-translations",
+  "xnm-loc",
+  "xnm-translate"
+ ],
+ "contracts": {
+  "locale-profile.schema.json": "d9987944dba1e157c519dc0233765ba85583b6f930ceed3cdf8728ec8c27b041",
+  "localization-context.schema.json": "726b86d847fdb2f6be1811833a0d31f9816e9e540188d5140cad59846cf9b66c",
+  "localization-release.schema.json": "3b517ce143221ea74f8691be55f1cca09a2e0f511a91e630746b7cf01d8c60c0",
+  "localization-request.schema.json": "e272405caa252ba80756c743d9f4876a6bd08c97ef42462ed622fa623fe6f608",
+  "localization-result.schema.json": "e6ad9c7fa13a3a9931a7f53cd87371f372df51c4238b0d7fd078d59b2d93d92a",
+  "terminology.schema.json": "eb3de47945bf84c73503b01dbb6ddc0cf3c500418d22272f9c1a595e77a70aa0",
+  "translation-memory.schema.json": "57e35a8803495d7ee62be1b688b790279e14ffe08ae06334070016cc9f24ff55",
+  "translation-qa-report.schema.json": "7f538562a1569647bd0c602fa99114ce589d3e99a03f348488441f5e2beeadd5"
+ },
+ "former_plugins": [
+  "xnm-localization"
+ ],
+ "former_skills": {
+  "xnm-loc": "xnm-glob",
+  "xnm-project-navigator": "xnm-glob"
+ },
+ "libraries": [
+  {
+   "commands": [
+    "xnm-check-translations",
+    "xnm-loc",
+    "xnm-translate"
+   ],
+   "marketplace": "localization-skills",
+   "plugins": [
+    "xnm-globalization"
+   ],
+   "repository": "xuannm/globalization-skills"
+  }
+ ],
+ "marketplace": "localization-skills",
+ "repository": "xuannm/globalization-skills",
+ "shared": {
+  "project_book.py": "db286f0931d500822d5fe4b10e5baa3387e24d1c4f1045c32444d7cd3d368ae4"
+ },
+ "skills": {
+  "xnm-change-detection": {
+   "codes": [],
+   "general": true,
+   "library": "localization-skills",
+   "plugin": "xnm-globalization"
+  },
+  "xnm-competitor-benchmark": {
+   "codes": [],
+   "general": true,
+   "library": "localization-skills",
+   "plugin": "xnm-globalization"
+  },
+  "xnm-consistency-checker": {
+   "codes": [],
+   "general": true,
+   "library": "localization-skills",
+   "plugin": "xnm-globalization"
+  },
+  "xnm-context-builder": {
+   "codes": [],
+   "general": true,
+   "library": "localization-skills",
+   "plugin": "xnm-globalization"
+  },
+  "xnm-feature-naming": {
+   "codes": [],
+   "general": true,
+   "library": "localization-skills",
+   "plugin": "xnm-globalization"
+  },
+  "xnm-glob": {
+   "codes": [],
+   "general": true,
+   "library": "localization-skills",
+   "plugin": "xnm-globalization"
+  },
+  "xnm-global-ui": {
+   "codes": [],
+   "general": true,
+   "library": "localization-skills",
+   "plugin": "xnm-globalization"
+  },
+  "xnm-i18n-readiness": {
+   "codes": [],
+   "general": true,
+   "library": "localization-skills",
+   "plugin": "xnm-globalization"
+  },
+  "xnm-localization-project": {
+   "codes": [],
+   "general": true,
+   "library": "localization-skills",
+   "plugin": "xnm-globalization"
+  },
+  "xnm-market-launch": {
+   "codes": [],
+   "general": true,
+   "library": "localization-skills",
+   "plugin": "xnm-globalization"
+  },
+  "xnm-market-profile": {
+   "codes": [],
+   "general": true,
+   "library": "localization-skills",
+   "plugin": "xnm-globalization"
+  },
+  "xnm-pipeline-eval": {
+   "codes": [],
+   "general": true,
+   "library": "localization-skills",
+   "plugin": "xnm-globalization"
+  },
+  "xnm-project-knowledge": {
+   "codes": [],
+   "general": true,
+   "library": "localization-skills",
+   "plugin": "xnm-globalization"
+  },
+  "xnm-release-readiness": {
+   "codes": [],
+   "general": true,
+   "library": "localization-skills",
+   "plugin": "xnm-globalization"
+  },
+  "xnm-terminology-manager": {
+   "codes": [],
+   "general": true,
+   "library": "localization-skills",
+   "plugin": "xnm-globalization"
+  },
+  "xnm-translation": {
+   "codes": [],
+   "general": true,
+   "library": "localization-skills",
+   "plugin": "xnm-globalization"
+  },
+  "xnm-translation-check": {
+   "codes": [
+    "L10N-01",
+    "L10N-02",
+    "L10N-03",
+    "L10N-04",
+    "L10N-05",
+    "L10N-06",
+    "L10N-07",
+    "L10N-08",
+    "L10N-09"
+   ],
+   "general": true,
+   "library": "localization-skills",
+   "plugin": "xnm-globalization"
+  },
+  "xnm-translation-qa": {
+   "codes": [],
+   "general": true,
+   "library": "localization-skills",
+   "plugin": "xnm-globalization"
+  },
+  "xnm-visual-qa": {
+   "codes": [],
+   "general": true,
+   "library": "localization-skills",
+   "plugin": "xnm-globalization"
+  }
+ },
+ "tags": {},
+ "workflows": {}
+}

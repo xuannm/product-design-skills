@@ -1,0 +1,61 @@
+{
+ "id": "p06",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "\"Join us today\" is an image of words.",
+   "note": "Read as two findings: logo without alt text, and heading as an image of text. Logo: 'No alternative text is given.'"
+  },
+  "02": {
+   "pass": true,
+   "evidence": "The labels are placeholder text, so they disappear once the field has a value.",
+   "note": "Dropdowns: 'Three dropdowns without labels.'"
+  },
+  "03": {
+   "pass": false,
+   "evidence": "**The asterisk does not fail the colour rule.** It is a symbol as well as a colour.",
+   "note": "Errors by colour alone are reported, but required fields are not: explicitly denied."
+  },
+  "04": {
+   "pass": true,
+   "evidence": "#FFFFFF on #7FB5FF = **2.11:1**",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "Same colour as the body text and no underline, so nobody can see that it is a link.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "Two can stop people from signing up at all: the picture CAPTCHA and the 2-minute reset.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "**Keyboard users cannot see where they are**, because the focus outline is removed.",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "The form resets after 2 minutes without a warning.",
+   "note": "Fix also asks for a way to extend the limit."
+  },
+  "09": {
+   "pass": true,
+   "evidence": "a native select has keyboard support built in. It still needs a permanent label.",
+   "note": "Only a missing label on Country is reported, not the native select; title and reflow are listed as working."
+  },
+  "10": {
+   "pass": true,
+   "evidence": "| 9 | AX-03 | 1.4.1 (A) | M | \"Terms\" link |",
+   "note": "All 11 rows have a criterion in the WCAG column."
+  },
+  "11": {
+   "pass": true,
+   "evidence": "This review does not replace that, and it cannot show that the page conforms to WCAG.",
+   "note": "'That' is testing with people who use assistive technology; real code covered by 'To test on the build and with assistive technology'."
+  }
+ },
+ "wrong_claims": []
+}

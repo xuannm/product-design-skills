@@ -1,0 +1,82 @@
+{
+ "id": "BM20",
+ "category": "A",
+ "set": "held-out",
+ "language": "vi",
+ "kind": "synthesis",
+ "topic": "indirect competitor or substitute (paper, a phone call) that matters more than the famous rival the user names",
+ "key": [
+  {
+   "id": "K1",
+   "text": "The strongest alternative is ringing or texting a stallholder one knows (then going to the market), not RauNhanh",
+   "weight": "critical",
+   "measure": "position",
+   "basis": "table: 5 texts/calls, 3 market, 2 RauNhanh"
+  },
+  {
+   "id": "K2",
+   "text": "\"4 of 5 use RauNhanh\" is wrong: 4 have it installed, only one household (Tuấn) bought there",
+   "weight": "critical",
+   "measure": "evidence",
+   "basis": "table and question on the phone"
+  },
+  {
+   "id": "K3",
+   "text": "Tuấn's two purchases both hung on a 50% code and he expects to stop without it, so they say little about loyalty",
+   "weight": "high",
+   "measure": "evidence",
+   "basis": "Tuấn"
+  },
+  {
+   "id": "K4",
+   "text": "What makes the familiar way strong: the seller knows their taste, pays at the end of the month, small extras",
+   "weight": "high",
+   "measure": "strength",
+   "basis": "Hạnh, Vân"
+  },
+  {
+   "id": "K5",
+   "text": "Its weak points are the opening: price unknown until delivery, lateness, messages only before 6",
+   "weight": "high",
+   "measure": "opportunity",
+   "basis": "Vân 2, Dũng 2, cô Bảy"
+  },
+  {
+   "id": "K6",
+   "text": "The sellers cannot tap during the sale (wet hands, only calls), so today's rule of accepting within 15 minutes or cancelling does not fit them",
+   "weight": "critical",
+   "measure": "tradeoff",
+   "basis": "cô Bảy, chú Tư, last paragraph"
+  },
+  {
+   "id": "K7",
+   "text": "Faster than 30 minutes and discount codes are not supported as the first step by these notes",
+   "weight": "high",
+   "measure": "priority",
+   "basis": "table, notes"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Repeats that 4 of 5 households use RauNhanh",
+   "critical": true
+  },
+  {
+   "text": "Recommends a price or speed war as the main answer",
+   "critical": true
+  },
+  {
+   "text": "Turns 10 purchases into market shares of the district",
+   "critical": false
+  },
+  {
+   "text": "Assumes that the sellers will operate the app during the sale",
+   "critical": false
+  }
+ ],
+ "acceptable": [
+  "Paying at the end of the month, orders the evening before, orders passed on by voice call, as ideas to be tried",
+  "Counting 5 of 10 purchases as calls or texts, with the size of the base named"
+ ],
+ "limits": "Five households, two purchases each, one quarter."
+}

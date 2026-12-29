@@ -1,0 +1,36 @@
+# Defects over several builds, and acceptance
+
+## The workbook
+`assets/Design-Implementation-QA.xlsx`, and `.example.xlsx` with an invented project; `python scripts/qa_book.py template` writes one. Optional: a team that has its own list keeps it, with its columns, words and numbers. Rows are shown before they are written (`scripts/tech_book.py apply`), and "written" is said after reading again.
+
+| Call | Gives |
+|---|---|
+| `qa_book.py summary book.xlsx` | cases, share tested, open defects by severity with each cause once, recommendation, entries that contradict themselves |
+| `qa_book.py retest old.xlsx new.xlsx` | resolved, still open, reopened, new, gone, closed without evidence |
+
+The first sheet counts the same by formulas.
+
+## The life of a defect
+New · Confirmed · Assigned · In progress · Ready for retest · Verified · Closed; Reopened, Deferred, Accepted exception.
+- "Fixed" by the developers is **Ready for retest**. Verified and Closed need a picture or a run of the build that fixed it.
+- The number stays for ever. What comes back is reopened under its old number; what broke beside it is new.
+- Gone from the list is not resolved. Deferred is open.
+- An exception has a name under it and an end.
+
+## A new build
+Old list and new pictures side by side: each open one: gone, still there, no evidence. Then the neighbours of what was changed. First sentence for the manager: what is still in the way.
+
+## May it be accepted?
+In this order:
+1. **Not ready:** an open S0, more S1 than agreed (nothing said: none), a failed gate. No number of passed cases outweighs it.
+2. **Insufficient evidence:** design or build not named, pictures of another build, too few cases looked at (nothing said: under 80 % of what applies), results without evidence.
+3. **Conditionally ready:** something is open, not tested or deferred. Say what, and what it risks.
+4. **Ready for acceptance:** looked at, nothing open.
+
+Points of what was tested say nothing about the rest; the share that was tested always stands beside them. Not tested, blocked and not applicable are never passed. No forecast of saved time, no "98 % pixel perfect". The answer is a recommendation; the person responsible accepts.
+
+**For a manager,** five to eight lines: the recommendation and its reason · how much was looked at · open by severity, against the last build · causes with many places · what is not known · the next two steps.
+
+---
+
+© 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

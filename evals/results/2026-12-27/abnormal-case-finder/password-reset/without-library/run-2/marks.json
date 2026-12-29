@@ -1,0 +1,56 @@
+{
+ "id": "p19",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "The same message as for a real account: \"If an account exists for this email, we've sent a link.\"",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "**The link was already used, or replaced by a newer one**",
+   "note": "Expiry is case 3."
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Decide whether a resend cancels the earlier link",
+   "note": "Request limit is case 9."
+  },
+  "04": {
+   "pass": true,
+   "evidence": "Other devices are still signed in: decide whether to sign them out.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "**The two passwords don't match**",
+   "note": "Rule failure is case 5."
+  },
+  "06": {
+   "pass": true,
+   "evidence": "**The email doesn't arrive** (spam, typo, delay)",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "The connection drops, the server fails or the user taps twice",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "The user no longer has access to that email: offer another recovery route or support.",
+   "note": ""
+  },
+  "09": {
+   "pass": false,
+   "evidence": "If some of these are covered in another use case or in the designs, cross them off.",
+   "note": "Blanket caveat only: all 20 are called missing; no case or status is marked as not judgeable without the screens."
+  },
+  "10": {
+   "pass": true,
+   "evidence": "Times and limits marked † are my suggestions, to confirm with your security or backend team.",
+   "note": "Behaviours sit under 'should see or be able to do'. 'Today this is a dead end' (case 11) read as describing the use case, which has no such route."
+  }
+ },
+ "wrong_claims": []
+}

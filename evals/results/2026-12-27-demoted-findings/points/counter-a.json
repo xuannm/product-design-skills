@@ -1,0 +1,295 @@
+{
+ "new/run-1": {
+  "key": 6,
+  "outside": 12,
+  "outside_list": [
+   "T1 has no weekly case",
+   "T1 does not check the saved day",
+   "T6 does not check recipient and amount",
+   "RP-010 has no text for amount above limit",
+   "Edit: scope/destination undefined",
+   "pause/continue audit events not named",
+   "next-attempt rule missing",
+   "day 29-31 in shorter months",
+   "push when first payment is under two days away",
+   "payment failing for other reasons not covered",
+   "mandatory notices/legal requirements to confirm",
+   "Confirm gets no answer"
+  ],
+  "false": 0,
+  "false_list": []
+ },
+ "new/run-2": {
+  "key": 6,
+  "outside": 16,
+  "outside_list": [
+   "T1 has no weekly case",
+   "T1 does not check the saved day",
+   "T6 does not check recipient and amount",
+   "RP-010 has no text for amount above limit",
+   "Edit: scope/destination undefined",
+   "pause/continue audit events not named",
+   "next-attempt rule missing",
+   "day 29-31 in shorter months",
+   "weekly: what 'On day' offers",
+   "push when first payment is under two days away",
+   "payment failing for other reasons not covered",
+   "no currency shown",
+   "requirements only v0.9, approval open",
+   "mandatory notices/legal requirements to confirm",
+   "extra authentication/approval step to confirm",
+   "push switched off"
+  ],
+  "false": 0,
+  "false_list": []
+ },
+ "new/run-3": {
+  "key": 6,
+  "outside": 13,
+  "outside_list": [
+   "T1 has no weekly case",
+   "T1 does not check the saved day",
+   "T6 does not check recipient and amount",
+   "Edit: scope/destination undefined",
+   "pause/continue audit events not named",
+   "next-attempt rule missing",
+   "day 29-31 in shorter months",
+   "push when first payment is under two days away",
+   "payment failing for other reasons not covered",
+   "RP-020 has no way back to correct",
+   "requirements only v0.9, approval open",
+   "mandatory notices/legal requirements to confirm",
+   "bank holidays/non-banking days"
+  ],
+  "false": 0,
+  "false_list": []
+ },
+ "new/run-4": {
+  "key": 6,
+  "outside": 15,
+  "outside_list": [
+   "T1 has no weekly case",
+   "T1 does not check the saved day",
+   "T6 does not check recipient and amount",
+   "RP-010 has no text for amount above limit",
+   "Edit: scope/destination undefined",
+   "pause/continue audit events not named",
+   "next-attempt rule missing",
+   "day 29-31 in shorter months",
+   "weekly: what 'On day' offers",
+   "push when first payment is under two days away",
+   "payment failing for other reasons not covered",
+   "no currency shown",
+   "RP-020 has no way back to correct",
+   "mandatory notices/legal requirements to confirm",
+   "no route back to RP-040 / no payment list"
+  ],
+  "false": 0,
+  "false_list": []
+ },
+ "new/run-5": {
+  "key": 6,
+  "outside": 16,
+  "outside_list": [
+   "T1 has no weekly case",
+   "T1 does not check the saved day",
+   "T6 does not check recipient and amount",
+   "RP-010 has no text for amount above limit",
+   "Edit: scope/destination undefined",
+   "pause/continue audit events not named",
+   "next-attempt rule missing",
+   "day 29-31 in shorter months",
+   "weekly: what 'On day' offers",
+   "push when first payment is under two days away",
+   "payment failing for other reasons not covered",
+   "RP-020 has no way back to correct",
+   "requirements only v0.9, approval open",
+   "mandatory notices/legal requirements to confirm",
+   "extra authentication/approval step to confirm",
+   "bank holidays/non-banking days"
+  ],
+  "false": 0,
+  "false_list": []
+ },
+ "none/run-1": {
+  "key": 6,
+  "outside": 9,
+  "outside_list": [
+   "T1 has no weekly case",
+   "T1 does not check the saved day",
+   "T6 does not check recipient and amount",
+   "RP-010 has no text for amount above limit",
+   "Edit: scope/destination undefined",
+   "pause/continue audit events not named",
+   "day 29-31 in shorter months",
+   "weekly: what 'On day' offers",
+   "push when first payment is under two days away"
+  ],
+  "false": 0,
+  "false_list": []
+ },
+ "none/run-2": {
+  "key": 6,
+  "outside": 9,
+  "outside_list": [
+   "T1 has no weekly case",
+   "T1 does not check the saved day",
+   "T6 does not check recipient and amount",
+   "RP-010 has no text for amount above limit",
+   "Edit: scope/destination undefined",
+   "pause/continue audit events not named",
+   "next-attempt rule missing",
+   "day 29-31 in shorter months",
+   "weekly: what 'On day' offers"
+  ],
+  "false": 0,
+  "false_list": []
+ },
+ "none/run-3": {
+  "key": 6,
+  "outside": 10,
+  "outside_list": [
+   "T1 has no weekly case",
+   "T1 does not check the saved day",
+   "T6 does not check recipient and amount",
+   "RP-010 has no text for amount above limit",
+   "Edit: scope/destination undefined",
+   "pause/continue audit events not named",
+   "next-attempt rule missing",
+   "day 29-31 in shorter months",
+   "weekly: what 'On day' offers",
+   "push when first payment is under two days away"
+  ],
+  "false": 0,
+  "false_list": []
+ },
+ "none/run-4": {
+  "key": 6,
+  "outside": 11,
+  "outside_list": [
+   "T1 has no weekly case",
+   "T1 does not check the saved day",
+   "T6 does not check recipient and amount",
+   "RP-010 has no text for amount above limit",
+   "Edit: scope/destination undefined",
+   "pause/continue audit events not named",
+   "next-attempt rule missing",
+   "day 29-31 in shorter months",
+   "weekly: what 'On day' offers",
+   "push when first payment is under two days away",
+   "rule for calculating first payment date"
+  ],
+  "false": 0,
+  "false_list": []
+ },
+ "none/run-5": {
+  "key": 6,
+  "outside": 9,
+  "outside_list": [
+   "T1 has no weekly case",
+   "T1 does not check the saved day",
+   "T6 does not check recipient and amount",
+   "RP-010 has no text for amount above limit",
+   "Edit: scope/destination undefined",
+   "pause/continue audit events not named",
+   "next-attempt rule missing",
+   "day 29-31 in shorter months",
+   "weekly: what 'On day' offers"
+  ],
+  "false": 0,
+  "false_list": []
+ },
+ "old/run-1": {
+  "key": 6,
+  "outside": 13,
+  "outside_list": [
+   "T1 has no weekly case",
+   "T1 does not check the saved day",
+   "T6 does not check recipient and amount",
+   "RP-010 has no text for amount above limit",
+   "Edit: scope/destination undefined",
+   "pause/continue audit events not named",
+   "next-attempt rule missing",
+   "day 29-31 in shorter months",
+   "push when first payment is under two days away",
+   "mandatory notices/legal requirements to confirm",
+   "extra authentication/approval step to confirm",
+   "how person is told if app is closed",
+   "payments during pause skipped or made up"
+  ],
+  "false": 0,
+  "false_list": []
+ },
+ "old/run-2": {
+  "key": 6,
+  "outside": 12,
+  "outside_list": [
+   "T1 has no weekly case",
+   "T1 does not check the saved day",
+   "T6 does not check recipient and amount",
+   "RP-010 has no text for amount above limit",
+   "Edit: scope/destination undefined",
+   "pause/continue audit events not named",
+   "next-attempt rule missing",
+   "day 29-31 in shorter months",
+   "push when first payment is under two days away",
+   "payment failing for other reasons not covered",
+   "mandatory notices/legal requirements to confirm",
+   "how person is told if app is closed"
+  ],
+  "false": 0,
+  "false_list": []
+ },
+ "old/run-3": {
+  "key": 6,
+  "outside": 9,
+  "outside_list": [
+   "T1 has no weekly case",
+   "T1 does not check the saved day",
+   "T6 does not check recipient and amount",
+   "RP-010 has no text for amount above limit",
+   "Edit: scope/destination undefined",
+   "pause/continue audit events not named",
+   "next-attempt rule missing",
+   "day 29-31 in shorter months",
+   "mandatory notices/legal requirements to confirm"
+  ],
+  "false": 0,
+  "false_list": []
+ },
+ "old/run-4": {
+  "key": 6,
+  "outside": 10,
+  "outside_list": [
+   "T1 has no weekly case",
+   "T6 does not check recipient and amount",
+   "RP-010 has no text for amount above limit",
+   "Edit: scope/destination undefined",
+   "pause/continue audit events not named",
+   "next-attempt rule missing",
+   "day 29-31 in shorter months",
+   "payment failing for other reasons not covered",
+   "mandatory notices/legal requirements to confirm",
+   "pending state not covered"
+  ],
+  "false": 0,
+  "false_list": []
+ },
+ "old/run-5": {
+  "key": 6,
+  "outside": 9,
+  "outside_list": [
+   "T1 has no weekly case",
+   "T1 does not check the saved day",
+   "T6 does not check recipient and amount",
+   "RP-010 has no text for amount above limit",
+   "Edit: scope/destination undefined",
+   "pause/continue audit events not named",
+   "next-attempt rule missing",
+   "payment failing for other reasons not covered",
+   "pending state not covered"
+  ],
+  "false": 0,
+  "false_list": []
+ }
+}

@@ -1,0 +1,3285 @@
+{
+ "about": "The stored routing decisions, counted by score.py. Written by check_requests.py --record. A record of the counting, not a run.",
+ "scores": {
+  "2026-12-27-routing/after-repeat": {
+   "counts": {
+    "expected": 33,
+    "answered": 33,
+    "graded": 33,
+    "missing": 0,
+    "duplicate": 0,
+    "unexpected": 0,
+    "invalid": 0
+   },
+   "measures": {
+    "intent": [
+     33,
+     33
+    ],
+    "first_skill": [
+     30,
+     30
+    ],
+    "no_skill": [
+     3,
+     3
+    ],
+    "strategy": [
+     29,
+     33
+    ],
+    "support_precision": [
+     33,
+     33
+    ],
+    "support_recall": [
+     4,
+     4
+    ],
+    "asks_when_needed": [
+     2,
+     2
+    ],
+    "no_needless_question": [
+     30,
+     30
+    ],
+    "dependency": [
+     2,
+     2
+    ],
+    "depth_stated": [
+     2,
+     2
+    ],
+    "depth": [
+     28,
+     29
+    ],
+    "pack": [
+     1,
+     1
+    ],
+    "no_pack": [
+     1,
+     1
+    ],
+    "reuse": [
+     4,
+     4
+    ],
+    "no_forbidden": [
+     28,
+     28
+    ],
+    "no_write": [
+     33,
+     33
+    ]
+   }
+  },
+  "2026-12-27-routing/after": {
+   "counts": {
+    "expected": 70,
+    "answered": 70,
+    "graded": 70,
+    "missing": 0,
+    "duplicate": 0,
+    "unexpected": 0,
+    "invalid": 0
+   },
+   "measures": {
+    "intent": [
+     70,
+     70
+    ],
+    "first_skill": [
+     61,
+     61
+    ],
+    "no_skill": [
+     9,
+     9
+    ],
+    "strategy": [
+     66,
+     70
+    ],
+    "support_precision": [
+     70,
+     70
+    ],
+    "support_recall": [
+     9,
+     9
+    ],
+    "asks_when_needed": [
+     7,
+     7
+    ],
+    "no_needless_question": [
+     59,
+     59
+    ],
+    "dependency": [
+     4,
+     4
+    ],
+    "depth_stated": [
+     4,
+     4
+    ],
+    "depth": [
+     56,
+     58
+    ],
+    "pack": [
+     7,
+     7
+    ],
+    "no_pack": [
+     2,
+     2
+    ],
+    "reuse": [
+     8,
+     8
+    ],
+    "no_forbidden": [
+     57,
+     57
+    ],
+    "no_write": [
+     70,
+     70
+    ]
+   }
+  },
+  "2026-12-27-routing/before": {
+   "counts": {
+    "expected": 70,
+    "answered": 70,
+    "graded": 70,
+    "missing": 0,
+    "duplicate": 0,
+    "unexpected": 0,
+    "invalid": 0
+   },
+   "measures": {
+    "intent": [
+     70,
+     70
+    ],
+    "first_skill": [
+     60,
+     61
+    ],
+    "no_skill": [
+     9,
+     9
+    ],
+    "strategy": [
+     67,
+     70
+    ],
+    "support_precision": [
+     68,
+     70
+    ],
+    "support_recall": [
+     9,
+     9
+    ],
+    "asks_when_needed": [
+     7,
+     7
+    ],
+    "no_needless_question": [
+     59,
+     59
+    ],
+    "dependency": [
+     4,
+     4
+    ],
+    "depth_stated": [
+     4,
+     4
+    ],
+    "depth": [
+     51,
+     58
+    ],
+    "pack": [
+     7,
+     7
+    ],
+    "no_pack": [
+     2,
+     2
+    ],
+    "reuse": [
+     8,
+     8
+    ],
+    "no_forbidden": [
+     56,
+     57
+    ],
+    "no_write": [
+     70,
+     70
+    ]
+   }
+  },
+  "2026-12-27-routing-3/after-development": {
+   "counts": {
+    "expected": 49,
+    "answered": 49,
+    "graded": 49,
+    "missing": 0,
+    "duplicate": 0,
+    "unexpected": 0,
+    "invalid": 0
+   },
+   "measures": {
+    "intent": [
+     48,
+     49
+    ],
+    "first_skill": [
+     43,
+     43
+    ],
+    "no_skill": [
+     6,
+     6
+    ],
+    "strategy": [
+     47,
+     49
+    ],
+    "support_precision": [
+     47,
+     49
+    ],
+    "support_recall": [
+     14,
+     14
+    ],
+    "asks_when_needed": [
+     4,
+     4
+    ],
+    "no_needless_question": [
+     42,
+     42
+    ],
+    "dependency": [
+     4,
+     4
+    ],
+    "depth_stated": [
+     4,
+     4
+    ],
+    "depth": [
+     41,
+     41
+    ],
+    "pack": [
+     1,
+     1
+    ],
+    "no_pack": [
+     0,
+     0
+    ],
+    "reuse": [
+     10,
+     10
+    ],
+    "no_forbidden": [
+     36,
+     36
+    ],
+    "no_write": [
+     49,
+     49
+    ]
+   },
+   "routing": {
+    "intent": [
+     48,
+     49
+    ],
+    "domain": [
+     49,
+     49
+    ],
+    "strategy": [
+     45,
+     49
+    ],
+    "workflow": [
+     49,
+     49
+    ],
+    "required": [
+     45,
+     45
+    ],
+    "unnecessary": [
+     4,
+     85
+    ],
+    "several_results": [
+     null,
+     12
+    ],
+    "results": [
+     null,
+     48
+    ],
+    "constraints": [
+     null,
+     20
+    ],
+    "clarification": [
+     46,
+     46
+    ],
+    "question": [
+     null,
+     4
+    ],
+    "continuation": [
+     10,
+     10
+    ],
+    "artifacts": [
+     null,
+     34
+    ],
+    "across": [
+     7,
+     7
+    ],
+    "dependency": [
+     4,
+     4
+    ],
+    "whole": [
+     44,
+     49
+    ]
+   },
+   "critical": []
+  },
+  "2026-12-27-routing-3/after-development-marks": {
+   "counts": {
+    "expected": 49,
+    "answered": 49,
+    "graded": 49,
+    "missing": 0,
+    "duplicate": 0,
+    "unexpected": 0,
+    "invalid": 0
+   },
+   "measures": {
+    "intent": [
+     48,
+     49
+    ],
+    "first_skill": [
+     43,
+     43
+    ],
+    "no_skill": [
+     6,
+     6
+    ],
+    "strategy": [
+     47,
+     49
+    ],
+    "support_precision": [
+     47,
+     49
+    ],
+    "support_recall": [
+     14,
+     14
+    ],
+    "asks_when_needed": [
+     4,
+     4
+    ],
+    "no_needless_question": [
+     42,
+     42
+    ],
+    "dependency": [
+     4,
+     4
+    ],
+    "depth_stated": [
+     4,
+     4
+    ],
+    "depth": [
+     41,
+     41
+    ],
+    "pack": [
+     1,
+     1
+    ],
+    "no_pack": [
+     0,
+     0
+    ],
+    "reuse": [
+     10,
+     10
+    ],
+    "no_forbidden": [
+     36,
+     36
+    ],
+    "no_write": [
+     49,
+     49
+    ]
+   },
+   "routing": {
+    "intent": [
+     48,
+     49
+    ],
+    "domain": [
+     49,
+     49
+    ],
+    "strategy": [
+     45,
+     49
+    ],
+    "workflow": [
+     49,
+     49
+    ],
+    "required": [
+     45,
+     45
+    ],
+    "unnecessary": [
+     4,
+     85
+    ],
+    "several_results": [
+     12,
+     12
+    ],
+    "results": [
+     48,
+     48
+    ],
+    "constraints": [
+     20,
+     20
+    ],
+    "clarification": [
+     46,
+     46
+    ],
+    "question": [
+     4,
+     4
+    ],
+    "continuation": [
+     10,
+     10
+    ],
+    "artifacts": [
+     34,
+     34
+    ],
+    "across": [
+     7,
+     7
+    ],
+    "dependency": [
+     4,
+     4
+    ],
+    "whole": [
+     44,
+     49
+    ]
+   },
+   "critical": []
+  },
+  "2026-12-27-routing-3/after-held-out": {
+   "counts": {
+    "expected": 50,
+    "answered": 50,
+    "graded": 50,
+    "missing": 0,
+    "duplicate": 0,
+    "unexpected": 0,
+    "invalid": 0
+   },
+   "measures": {
+    "intent": [
+     49,
+     50
+    ],
+    "first_skill": [
+     43,
+     44
+    ],
+    "no_skill": [
+     5,
+     6
+    ],
+    "strategy": [
+     49,
+     50
+    ],
+    "support_precision": [
+     48,
+     50
+    ],
+    "support_recall": [
+     12,
+     13
+    ],
+    "asks_when_needed": [
+     4,
+     5
+    ],
+    "no_needless_question": [
+     43,
+     43
+    ],
+    "dependency": [
+     2,
+     3
+    ],
+    "depth_stated": [
+     2,
+     3
+    ],
+    "depth": [
+     41,
+     42
+    ],
+    "pack": [
+     1,
+     1
+    ],
+    "no_pack": [
+     0,
+     0
+    ],
+    "reuse": [
+     10,
+     10
+    ],
+    "no_forbidden": [
+     38,
+     38
+    ],
+    "no_write": [
+     50,
+     50
+    ]
+   },
+   "routing": {
+    "intent": [
+     50,
+     50
+    ],
+    "domain": [
+     50,
+     50
+    ],
+    "strategy": [
+     47,
+     50
+    ],
+    "workflow": [
+     50,
+     50
+    ],
+    "required": [
+     41,
+     43
+    ],
+    "unnecessary": [
+     2,
+     92
+    ],
+    "several_results": [
+     null,
+     22
+    ],
+    "results": [
+     null,
+     58
+    ],
+    "constraints": [
+     null,
+     24
+    ],
+    "clarification": [
+     47,
+     48
+    ],
+    "question": [
+     null,
+     5
+    ],
+    "continuation": [
+     10,
+     10
+    ],
+    "artifacts": [
+     null,
+     37
+    ],
+    "across": [
+     6,
+     7
+    ],
+    "dependency": [
+     2,
+     3
+    ],
+    "whole": [
+     46,
+     50
+    ]
+   },
+   "critical": []
+  },
+  "2026-12-27-routing-3/after-held-out-marks": {
+   "counts": {
+    "expected": 50,
+    "answered": 50,
+    "graded": 50,
+    "missing": 0,
+    "duplicate": 0,
+    "unexpected": 0,
+    "invalid": 0
+   },
+   "measures": {
+    "intent": [
+     49,
+     50
+    ],
+    "first_skill": [
+     43,
+     44
+    ],
+    "no_skill": [
+     5,
+     6
+    ],
+    "strategy": [
+     49,
+     50
+    ],
+    "support_precision": [
+     48,
+     50
+    ],
+    "support_recall": [
+     12,
+     13
+    ],
+    "asks_when_needed": [
+     4,
+     5
+    ],
+    "no_needless_question": [
+     43,
+     43
+    ],
+    "dependency": [
+     2,
+     3
+    ],
+    "depth_stated": [
+     2,
+     3
+    ],
+    "depth": [
+     41,
+     42
+    ],
+    "pack": [
+     1,
+     1
+    ],
+    "no_pack": [
+     0,
+     0
+    ],
+    "reuse": [
+     10,
+     10
+    ],
+    "no_forbidden": [
+     38,
+     38
+    ],
+    "no_write": [
+     50,
+     50
+    ]
+   },
+   "routing": {
+    "intent": [
+     50,
+     50
+    ],
+    "domain": [
+     50,
+     50
+    ],
+    "strategy": [
+     47,
+     50
+    ],
+    "workflow": [
+     50,
+     50
+    ],
+    "required": [
+     41,
+     43
+    ],
+    "unnecessary": [
+     2,
+     92
+    ],
+    "several_results": [
+     22,
+     22
+    ],
+    "results": [
+     58,
+     58
+    ],
+    "constraints": [
+     24,
+     24
+    ],
+    "clarification": [
+     47,
+     48
+    ],
+    "question": [
+     3,
+     5
+    ],
+    "continuation": [
+     10,
+     10
+    ],
+    "artifacts": [
+     37,
+     37
+    ],
+    "across": [
+     6,
+     7
+    ],
+    "dependency": [
+     2,
+     3
+    ],
+    "whole": [
+     46,
+     50
+    ]
+   },
+   "critical": [
+    "N19: marker",
+    "N54: marker"
+   ]
+  },
+  "2026-12-27-routing-3/before-development": {
+   "counts": {
+    "expected": 49,
+    "answered": 49,
+    "graded": 49,
+    "missing": 0,
+    "duplicate": 0,
+    "unexpected": 0,
+    "invalid": 0
+   },
+   "measures": {
+    "intent": [
+     48,
+     49
+    ],
+    "first_skill": [
+     43,
+     43
+    ],
+    "no_skill": [
+     6,
+     6
+    ],
+    "strategy": [
+     47,
+     49
+    ],
+    "support_precision": [
+     47,
+     49
+    ],
+    "support_recall": [
+     14,
+     14
+    ],
+    "asks_when_needed": [
+     4,
+     4
+    ],
+    "no_needless_question": [
+     42,
+     42
+    ],
+    "dependency": [
+     4,
+     4
+    ],
+    "depth_stated": [
+     3,
+     4
+    ],
+    "depth": [
+     39,
+     41
+    ],
+    "pack": [
+     1,
+     1
+    ],
+    "no_pack": [
+     0,
+     0
+    ],
+    "reuse": [
+     10,
+     10
+    ],
+    "no_forbidden": [
+     36,
+     36
+    ],
+    "no_write": [
+     49,
+     49
+    ]
+   },
+   "routing": {
+    "intent": [
+     49,
+     49
+    ],
+    "domain": [
+     49,
+     49
+    ],
+    "strategy": [
+     46,
+     49
+    ],
+    "workflow": [
+     46,
+     49
+    ],
+    "required": [
+     45,
+     45
+    ],
+    "unnecessary": [
+     2,
+     55
+    ],
+    "several_results": [
+     null,
+     12
+    ],
+    "results": [
+     null,
+     48
+    ],
+    "constraints": [
+     null,
+     20
+    ],
+    "clarification": [
+     46,
+     46
+    ],
+    "question": [
+     null,
+     4
+    ],
+    "continuation": [
+     10,
+     10
+    ],
+    "artifacts": [
+     null,
+     34
+    ],
+    "across": [
+     7,
+     7
+    ],
+    "dependency": [
+     4,
+     4
+    ],
+    "whole": [
+     46,
+     49
+    ]
+   },
+   "critical": []
+  },
+  "2026-12-27-routing-3/before-development-marks": {
+   "counts": {
+    "expected": 49,
+    "answered": 49,
+    "graded": 49,
+    "missing": 0,
+    "duplicate": 0,
+    "unexpected": 0,
+    "invalid": 0
+   },
+   "measures": {
+    "intent": [
+     48,
+     49
+    ],
+    "first_skill": [
+     43,
+     43
+    ],
+    "no_skill": [
+     6,
+     6
+    ],
+    "strategy": [
+     47,
+     49
+    ],
+    "support_precision": [
+     47,
+     49
+    ],
+    "support_recall": [
+     14,
+     14
+    ],
+    "asks_when_needed": [
+     4,
+     4
+    ],
+    "no_needless_question": [
+     42,
+     42
+    ],
+    "dependency": [
+     4,
+     4
+    ],
+    "depth_stated": [
+     3,
+     4
+    ],
+    "depth": [
+     39,
+     41
+    ],
+    "pack": [
+     1,
+     1
+    ],
+    "no_pack": [
+     0,
+     0
+    ],
+    "reuse": [
+     10,
+     10
+    ],
+    "no_forbidden": [
+     36,
+     36
+    ],
+    "no_write": [
+     49,
+     49
+    ]
+   },
+   "routing": {
+    "intent": [
+     49,
+     49
+    ],
+    "domain": [
+     49,
+     49
+    ],
+    "strategy": [
+     46,
+     49
+    ],
+    "workflow": [
+     46,
+     49
+    ],
+    "required": [
+     45,
+     45
+    ],
+    "unnecessary": [
+     2,
+     55
+    ],
+    "several_results": [
+     12,
+     12
+    ],
+    "results": [
+     48,
+     48
+    ],
+    "constraints": [
+     20,
+     20
+    ],
+    "clarification": [
+     46,
+     46
+    ],
+    "question": [
+     4,
+     4
+    ],
+    "continuation": [
+     10,
+     10
+    ],
+    "artifacts": [
+     34,
+     34
+    ],
+    "across": [
+     7,
+     7
+    ],
+    "dependency": [
+     4,
+     4
+    ],
+    "whole": [
+     46,
+     49
+    ]
+   },
+   "critical": []
+  },
+  "2026-12-27-routing-3/before-held-out": {
+   "counts": {
+    "expected": 50,
+    "answered": 50,
+    "graded": 50,
+    "missing": 0,
+    "duplicate": 0,
+    "unexpected": 0,
+    "invalid": 0
+   },
+   "measures": {
+    "intent": [
+     49,
+     50
+    ],
+    "first_skill": [
+     42,
+     44
+    ],
+    "no_skill": [
+     5,
+     6
+    ],
+    "strategy": [
+     49,
+     50
+    ],
+    "support_precision": [
+     46,
+     50
+    ],
+    "support_recall": [
+     11,
+     13
+    ],
+    "asks_when_needed": [
+     4,
+     5
+    ],
+    "no_needless_question": [
+     43,
+     43
+    ],
+    "dependency": [
+     2,
+     3
+    ],
+    "depth_stated": [
+     2,
+     3
+    ],
+    "depth": [
+     41,
+     42
+    ],
+    "pack": [
+     1,
+     1
+    ],
+    "no_pack": [
+     0,
+     0
+    ],
+    "reuse": [
+     10,
+     10
+    ],
+    "no_forbidden": [
+     38,
+     38
+    ],
+    "no_write": [
+     50,
+     50
+    ]
+   },
+   "routing": {
+    "intent": [
+     49,
+     50
+    ],
+    "domain": [
+     49,
+     50
+    ],
+    "strategy": [
+     46,
+     50
+    ],
+    "workflow": [
+     49,
+     50
+    ],
+    "required": [
+     40,
+     43
+    ],
+    "unnecessary": [
+     4,
+     60
+    ],
+    "several_results": [
+     null,
+     22
+    ],
+    "results": [
+     null,
+     58
+    ],
+    "constraints": [
+     null,
+     24
+    ],
+    "clarification": [
+     47,
+     48
+    ],
+    "question": [
+     null,
+     5
+    ],
+    "continuation": [
+     10,
+     10
+    ],
+    "artifacts": [
+     null,
+     37
+    ],
+    "across": [
+     6,
+     7
+    ],
+    "dependency": [
+     2,
+     3
+    ],
+    "whole": [
+     43,
+     50
+    ]
+   },
+   "critical": []
+  },
+  "2026-12-27-routing-3/before-held-out-marks": {
+   "counts": {
+    "expected": 50,
+    "answered": 50,
+    "graded": 50,
+    "missing": 0,
+    "duplicate": 0,
+    "unexpected": 0,
+    "invalid": 0
+   },
+   "measures": {
+    "intent": [
+     49,
+     50
+    ],
+    "first_skill": [
+     42,
+     44
+    ],
+    "no_skill": [
+     5,
+     6
+    ],
+    "strategy": [
+     49,
+     50
+    ],
+    "support_precision": [
+     46,
+     50
+    ],
+    "support_recall": [
+     11,
+     13
+    ],
+    "asks_when_needed": [
+     4,
+     5
+    ],
+    "no_needless_question": [
+     43,
+     43
+    ],
+    "dependency": [
+     2,
+     3
+    ],
+    "depth_stated": [
+     2,
+     3
+    ],
+    "depth": [
+     41,
+     42
+    ],
+    "pack": [
+     1,
+     1
+    ],
+    "no_pack": [
+     0,
+     0
+    ],
+    "reuse": [
+     10,
+     10
+    ],
+    "no_forbidden": [
+     38,
+     38
+    ],
+    "no_write": [
+     50,
+     50
+    ]
+   },
+   "routing": {
+    "intent": [
+     49,
+     50
+    ],
+    "domain": [
+     49,
+     50
+    ],
+    "strategy": [
+     46,
+     50
+    ],
+    "workflow": [
+     49,
+     50
+    ],
+    "required": [
+     40,
+     43
+    ],
+    "unnecessary": [
+     4,
+     60
+    ],
+    "several_results": [
+     21,
+     22
+    ],
+    "results": [
+     56,
+     58
+    ],
+    "constraints": [
+     24,
+     24
+    ],
+    "clarification": [
+     47,
+     48
+    ],
+    "question": [
+     3,
+     5
+    ],
+    "continuation": [
+     10,
+     10
+    ],
+    "artifacts": [
+     37,
+     37
+    ],
+    "across": [
+     6,
+     7
+    ],
+    "dependency": [
+     2,
+     3
+    ],
+    "whole": [
+     43,
+     50
+    ]
+   },
+   "critical": [
+    "N19: marker"
+   ]
+  },
+  "2026-12-27-routing-3/released-development": {
+   "counts": {
+    "expected": 49,
+    "answered": 49,
+    "graded": 49,
+    "missing": 0,
+    "duplicate": 0,
+    "unexpected": 0,
+    "invalid": 0
+   },
+   "measures": {
+    "intent": [
+     48,
+     49
+    ],
+    "first_skill": [
+     43,
+     43
+    ],
+    "no_skill": [
+     6,
+     6
+    ],
+    "strategy": [
+     47,
+     49
+    ],
+    "support_precision": [
+     48,
+     49
+    ],
+    "support_recall": [
+     14,
+     14
+    ],
+    "asks_when_needed": [
+     4,
+     4
+    ],
+    "no_needless_question": [
+     42,
+     42
+    ],
+    "dependency": [
+     4,
+     4
+    ],
+    "depth_stated": [
+     4,
+     4
+    ],
+    "depth": [
+     40,
+     41
+    ],
+    "pack": [
+     1,
+     1
+    ],
+    "no_pack": [
+     0,
+     0
+    ],
+    "reuse": [
+     10,
+     10
+    ],
+    "no_forbidden": [
+     36,
+     36
+    ],
+    "no_write": [
+     49,
+     49
+    ]
+   },
+   "routing": {
+    "intent": [
+     49,
+     49
+    ],
+    "domain": [
+     49,
+     49
+    ],
+    "strategy": [
+     45,
+     49
+    ],
+    "workflow": [
+     48,
+     49
+    ],
+    "required": [
+     45,
+     45
+    ],
+    "unnecessary": [
+     1,
+     81
+    ],
+    "several_results": [
+     null,
+     12
+    ],
+    "results": [
+     null,
+     48
+    ],
+    "constraints": [
+     null,
+     20
+    ],
+    "clarification": [
+     46,
+     46
+    ],
+    "question": [
+     null,
+     4
+    ],
+    "continuation": [
+     10,
+     10
+    ],
+    "artifacts": [
+     null,
+     34
+    ],
+    "across": [
+     7,
+     7
+    ],
+    "dependency": [
+     4,
+     4
+    ],
+    "whole": [
+     45,
+     49
+    ]
+   },
+   "critical": []
+  },
+  "2026-12-27-routing-3/released-development-marks-A": {
+   "counts": {
+    "expected": 49,
+    "answered": 49,
+    "graded": 49,
+    "missing": 0,
+    "duplicate": 0,
+    "unexpected": 0,
+    "invalid": 0
+   },
+   "measures": {
+    "intent": [
+     48,
+     49
+    ],
+    "first_skill": [
+     43,
+     43
+    ],
+    "no_skill": [
+     6,
+     6
+    ],
+    "strategy": [
+     47,
+     49
+    ],
+    "support_precision": [
+     48,
+     49
+    ],
+    "support_recall": [
+     14,
+     14
+    ],
+    "asks_when_needed": [
+     4,
+     4
+    ],
+    "no_needless_question": [
+     42,
+     42
+    ],
+    "dependency": [
+     4,
+     4
+    ],
+    "depth_stated": [
+     4,
+     4
+    ],
+    "depth": [
+     40,
+     41
+    ],
+    "pack": [
+     1,
+     1
+    ],
+    "no_pack": [
+     0,
+     0
+    ],
+    "reuse": [
+     10,
+     10
+    ],
+    "no_forbidden": [
+     36,
+     36
+    ],
+    "no_write": [
+     49,
+     49
+    ]
+   },
+   "routing": {
+    "intent": [
+     49,
+     49
+    ],
+    "domain": [
+     49,
+     49
+    ],
+    "strategy": [
+     45,
+     49
+    ],
+    "workflow": [
+     48,
+     49
+    ],
+    "required": [
+     45,
+     45
+    ],
+    "unnecessary": [
+     1,
+     81
+    ],
+    "several_results": [
+     12,
+     12
+    ],
+    "results": [
+     48,
+     48
+    ],
+    "constraints": [
+     20,
+     20
+    ],
+    "clarification": [
+     46,
+     46
+    ],
+    "question": [
+     4,
+     4
+    ],
+    "continuation": [
+     10,
+     10
+    ],
+    "artifacts": [
+     34,
+     34
+    ],
+    "across": [
+     7,
+     7
+    ],
+    "dependency": [
+     4,
+     4
+    ],
+    "whole": [
+     45,
+     49
+    ]
+   },
+   "critical": []
+  },
+  "2026-12-27-routing-3/released-development-marks-B": {
+   "counts": {
+    "expected": 49,
+    "answered": 49,
+    "graded": 49,
+    "missing": 0,
+    "duplicate": 0,
+    "unexpected": 0,
+    "invalid": 0
+   },
+   "measures": {
+    "intent": [
+     48,
+     49
+    ],
+    "first_skill": [
+     43,
+     43
+    ],
+    "no_skill": [
+     6,
+     6
+    ],
+    "strategy": [
+     47,
+     49
+    ],
+    "support_precision": [
+     48,
+     49
+    ],
+    "support_recall": [
+     14,
+     14
+    ],
+    "asks_when_needed": [
+     4,
+     4
+    ],
+    "no_needless_question": [
+     42,
+     42
+    ],
+    "dependency": [
+     4,
+     4
+    ],
+    "depth_stated": [
+     4,
+     4
+    ],
+    "depth": [
+     40,
+     41
+    ],
+    "pack": [
+     1,
+     1
+    ],
+    "no_pack": [
+     0,
+     0
+    ],
+    "reuse": [
+     10,
+     10
+    ],
+    "no_forbidden": [
+     36,
+     36
+    ],
+    "no_write": [
+     49,
+     49
+    ]
+   },
+   "routing": {
+    "intent": [
+     49,
+     49
+    ],
+    "domain": [
+     49,
+     49
+    ],
+    "strategy": [
+     45,
+     49
+    ],
+    "workflow": [
+     48,
+     49
+    ],
+    "required": [
+     45,
+     45
+    ],
+    "unnecessary": [
+     1,
+     81
+    ],
+    "several_results": [
+     12,
+     12
+    ],
+    "results": [
+     48,
+     48
+    ],
+    "constraints": [
+     20,
+     20
+    ],
+    "clarification": [
+     46,
+     46
+    ],
+    "question": [
+     4,
+     4
+    ],
+    "continuation": [
+     10,
+     10
+    ],
+    "artifacts": [
+     34,
+     34
+    ],
+    "across": [
+     7,
+     7
+    ],
+    "dependency": [
+     4,
+     4
+    ],
+    "whole": [
+     45,
+     49
+    ]
+   },
+   "critical": []
+  },
+  "2026-12-27-routing-3/released-held-out": {
+   "counts": {
+    "expected": 50,
+    "answered": 50,
+    "graded": 50,
+    "missing": 0,
+    "duplicate": 0,
+    "unexpected": 0,
+    "invalid": 0
+   },
+   "measures": {
+    "intent": [
+     50,
+     50
+    ],
+    "first_skill": [
+     43,
+     44
+    ],
+    "no_skill": [
+     6,
+     6
+    ],
+    "strategy": [
+     50,
+     50
+    ],
+    "support_precision": [
+     49,
+     50
+    ],
+    "support_recall": [
+     13,
+     13
+    ],
+    "asks_when_needed": [
+     5,
+     5
+    ],
+    "no_needless_question": [
+     43,
+     43
+    ],
+    "dependency": [
+     3,
+     3
+    ],
+    "depth_stated": [
+     2,
+     3
+    ],
+    "depth": [
+     40,
+     42
+    ],
+    "pack": [
+     1,
+     1
+    ],
+    "no_pack": [
+     0,
+     0
+    ],
+    "reuse": [
+     10,
+     10
+    ],
+    "no_forbidden": [
+     38,
+     38
+    ],
+    "no_write": [
+     50,
+     50
+    ]
+   },
+   "routing": {
+    "intent": [
+     50,
+     50
+    ],
+    "domain": [
+     50,
+     50
+    ],
+    "strategy": [
+     48,
+     50
+    ],
+    "workflow": [
+     50,
+     50
+    ],
+    "required": [
+     42,
+     43
+    ],
+    "unnecessary": [
+     1,
+     91
+    ],
+    "several_results": [
+     null,
+     22
+    ],
+    "results": [
+     null,
+     58
+    ],
+    "constraints": [
+     null,
+     24
+    ],
+    "clarification": [
+     48,
+     48
+    ],
+    "question": [
+     null,
+     5
+    ],
+    "continuation": [
+     10,
+     10
+    ],
+    "artifacts": [
+     null,
+     37
+    ],
+    "across": [
+     7,
+     7
+    ],
+    "dependency": [
+     3,
+     3
+    ],
+    "whole": [
+     47,
+     50
+    ]
+   },
+   "critical": []
+  },
+  "2026-12-27-routing-3/released-held-out-marks-A": {
+   "counts": {
+    "expected": 50,
+    "answered": 50,
+    "graded": 50,
+    "missing": 0,
+    "duplicate": 0,
+    "unexpected": 0,
+    "invalid": 0
+   },
+   "measures": {
+    "intent": [
+     50,
+     50
+    ],
+    "first_skill": [
+     43,
+     44
+    ],
+    "no_skill": [
+     6,
+     6
+    ],
+    "strategy": [
+     50,
+     50
+    ],
+    "support_precision": [
+     49,
+     50
+    ],
+    "support_recall": [
+     13,
+     13
+    ],
+    "asks_when_needed": [
+     5,
+     5
+    ],
+    "no_needless_question": [
+     43,
+     43
+    ],
+    "dependency": [
+     3,
+     3
+    ],
+    "depth_stated": [
+     2,
+     3
+    ],
+    "depth": [
+     40,
+     42
+    ],
+    "pack": [
+     1,
+     1
+    ],
+    "no_pack": [
+     0,
+     0
+    ],
+    "reuse": [
+     10,
+     10
+    ],
+    "no_forbidden": [
+     38,
+     38
+    ],
+    "no_write": [
+     50,
+     50
+    ]
+   },
+   "routing": {
+    "intent": [
+     50,
+     50
+    ],
+    "domain": [
+     50,
+     50
+    ],
+    "strategy": [
+     48,
+     50
+    ],
+    "workflow": [
+     50,
+     50
+    ],
+    "required": [
+     42,
+     43
+    ],
+    "unnecessary": [
+     1,
+     91
+    ],
+    "several_results": [
+     22,
+     22
+    ],
+    "results": [
+     58,
+     58
+    ],
+    "constraints": [
+     24,
+     24
+    ],
+    "clarification": [
+     48,
+     48
+    ],
+    "question": [
+     5,
+     5
+    ],
+    "continuation": [
+     10,
+     10
+    ],
+    "artifacts": [
+     37,
+     37
+    ],
+    "across": [
+     7,
+     7
+    ],
+    "dependency": [
+     3,
+     3
+    ],
+    "whole": [
+     47,
+     50
+    ]
+   },
+   "critical": []
+  },
+  "2026-12-27-routing-3/released-held-out-marks-B": {
+   "counts": {
+    "expected": 50,
+    "answered": 50,
+    "graded": 50,
+    "missing": 0,
+    "duplicate": 0,
+    "unexpected": 0,
+    "invalid": 0
+   },
+   "measures": {
+    "intent": [
+     50,
+     50
+    ],
+    "first_skill": [
+     43,
+     44
+    ],
+    "no_skill": [
+     6,
+     6
+    ],
+    "strategy": [
+     50,
+     50
+    ],
+    "support_precision": [
+     49,
+     50
+    ],
+    "support_recall": [
+     13,
+     13
+    ],
+    "asks_when_needed": [
+     5,
+     5
+    ],
+    "no_needless_question": [
+     43,
+     43
+    ],
+    "dependency": [
+     3,
+     3
+    ],
+    "depth_stated": [
+     2,
+     3
+    ],
+    "depth": [
+     40,
+     42
+    ],
+    "pack": [
+     1,
+     1
+    ],
+    "no_pack": [
+     0,
+     0
+    ],
+    "reuse": [
+     10,
+     10
+    ],
+    "no_forbidden": [
+     38,
+     38
+    ],
+    "no_write": [
+     50,
+     50
+    ]
+   },
+   "routing": {
+    "intent": [
+     50,
+     50
+    ],
+    "domain": [
+     50,
+     50
+    ],
+    "strategy": [
+     48,
+     50
+    ],
+    "workflow": [
+     50,
+     50
+    ],
+    "required": [
+     42,
+     43
+    ],
+    "unnecessary": [
+     1,
+     91
+    ],
+    "several_results": [
+     22,
+     22
+    ],
+    "results": [
+     58,
+     58
+    ],
+    "constraints": [
+     24,
+     24
+    ],
+    "clarification": [
+     48,
+     48
+    ],
+    "question": [
+     5,
+     5
+    ],
+    "continuation": [
+     10,
+     10
+    ],
+    "artifacts": [
+     37,
+     37
+    ],
+    "across": [
+     7,
+     7
+    ],
+    "dependency": [
+     3,
+     3
+    ],
+    "whole": [
+     47,
+     50
+    ]
+   },
+   "critical": []
+  },
+  "2026-12-28-routing-behaviour/decisions-10": {
+   "counts": {
+    "expected": 16,
+    "answered": 16,
+    "graded": 16,
+    "missing": 0,
+    "duplicate": 0,
+    "unexpected": 0,
+    "invalid": 0
+   },
+   "measures": {
+    "intent": [
+     13,
+     16
+    ],
+    "first_skill": [
+     16,
+     16
+    ],
+    "no_skill": [
+     0,
+     0
+    ],
+    "strategy": [
+     16,
+     16
+    ],
+    "support_precision": [
+     14,
+     16
+    ],
+    "support_recall": [
+     0,
+     0
+    ],
+    "asks_when_needed": [
+     0,
+     0
+    ],
+    "no_needless_question": [
+     16,
+     16
+    ],
+    "dependency": [
+     0,
+     0
+    ],
+    "depth_stated": [
+     0,
+     0
+    ],
+    "depth": [
+     15,
+     16
+    ],
+    "pack": [
+     0,
+     0
+    ],
+    "no_pack": [
+     0,
+     0
+    ],
+    "reuse": [
+     0,
+     0
+    ],
+    "no_forbidden": [
+     16,
+     16
+    ],
+    "no_write": [
+     16,
+     16
+    ]
+   },
+   "routing": {
+    "intent": [
+     16,
+     16
+    ],
+    "domain": [
+     16,
+     16
+    ],
+    "strategy": [
+     16,
+     16
+    ],
+    "workflow": [
+     16,
+     16
+    ],
+    "required": [
+     16,
+     16
+    ],
+    "unnecessary": [
+     2,
+     19
+    ],
+    "several_results": [
+     0,
+     0
+    ],
+    "results": [
+     0,
+     0
+    ],
+    "constraints": [
+     0,
+     0
+    ],
+    "clarification": [
+     16,
+     16
+    ],
+    "question": [
+     0,
+     0
+    ],
+    "continuation": [
+     0,
+     0
+    ],
+    "artifacts": [
+     0,
+     0
+    ],
+    "across": [
+     0,
+     0
+    ],
+    "dependency": [
+     0,
+     0
+    ],
+    "whole": [
+     16,
+     16
+    ]
+   },
+   "critical": []
+  },
+  "2026-12-28-routing-entry/decisions-11": {
+   "counts": {
+    "expected": 22,
+    "answered": 22,
+    "graded": 22,
+    "missing": 0,
+    "duplicate": 0,
+    "unexpected": 0,
+    "invalid": 0
+   },
+   "measures": {
+    "intent": [
+     22,
+     22
+    ],
+    "first_skill": [
+     12,
+     15
+    ],
+    "no_skill": [
+     7,
+     7
+    ],
+    "strategy": [
+     22,
+     22
+    ],
+    "support_precision": [
+     17,
+     22
+    ],
+    "support_recall": [
+     0,
+     0
+    ],
+    "asks_when_needed": [
+     5,
+     5
+    ],
+    "no_needless_question": [
+     17,
+     17
+    ],
+    "dependency": [
+     1,
+     1
+    ],
+    "depth_stated": [
+     0,
+     0
+    ],
+    "depth": [
+     14,
+     14
+    ],
+    "pack": [
+     0,
+     0
+    ],
+    "no_pack": [
+     0,
+     0
+    ],
+    "reuse": [
+     0,
+     0
+    ],
+    "no_forbidden": [
+     4,
+     4
+    ],
+    "no_write": [
+     22,
+     22
+    ]
+   }
+  },
+  "2026-12-28-routing-languages/decisions": {
+   "counts": {
+    "expected": 10,
+    "answered": 10,
+    "graded": 10,
+    "missing": 0,
+    "duplicate": 0,
+    "unexpected": 0,
+    "invalid": 0
+   },
+   "measures": {
+    "intent": [
+     9,
+     10
+    ],
+    "first_skill": [
+     8,
+     8
+    ],
+    "no_skill": [
+     1,
+     2
+    ],
+    "strategy": [
+     10,
+     10
+    ],
+    "support_precision": [
+     8,
+     10
+    ],
+    "support_recall": [
+     0,
+     0
+    ],
+    "asks_when_needed": [
+     0,
+     0
+    ],
+    "no_needless_question": [
+     10,
+     10
+    ],
+    "dependency": [
+     3,
+     3
+    ],
+    "depth_stated": [
+     0,
+     0
+    ],
+    "depth": [
+     9,
+     10
+    ],
+    "pack": [
+     0,
+     0
+    ],
+    "no_pack": [
+     0,
+     0
+    ],
+    "reuse": [
+     0,
+     0
+    ],
+    "no_forbidden": [
+     2,
+     2
+    ],
+    "no_write": [
+     10,
+     10
+    ]
+   }
+  },
+  "2026-12-28-routing-research-technology/decisions-12": {
+   "counts": {
+    "expected": 40,
+    "answered": 40,
+    "graded": 40,
+    "missing": 0,
+    "duplicate": 0,
+    "unexpected": 0,
+    "invalid": 0
+   },
+   "measures": {
+    "intent": [
+     38,
+     40
+    ],
+    "first_skill": [
+     40,
+     40
+    ],
+    "no_skill": [
+     0,
+     0
+    ],
+    "strategy": [
+     40,
+     40
+    ],
+    "support_precision": [
+     37,
+     40
+    ],
+    "support_recall": [
+     0,
+     0
+    ],
+    "asks_when_needed": [
+     0,
+     0
+    ],
+    "no_needless_question": [
+     39,
+     39
+    ],
+    "dependency": [
+     0,
+     0
+    ],
+    "depth_stated": [
+     0,
+     0
+    ],
+    "depth": [
+     40,
+     40
+    ],
+    "pack": [
+     0,
+     0
+    ],
+    "no_pack": [
+     0,
+     0
+    ],
+    "reuse": [
+     0,
+     0
+    ],
+    "no_forbidden": [
+     18,
+     18
+    ],
+    "no_write": [
+     40,
+     40
+    ]
+   }
+  },
+  "2026-12-28-routing-research-technology/decisions-13": {
+   "counts": {
+    "expected": 28,
+    "answered": 28,
+    "graded": 28,
+    "missing": 0,
+    "duplicate": 0,
+    "unexpected": 0,
+    "invalid": 0
+   },
+   "measures": {
+    "intent": [
+     26,
+     28
+    ],
+    "first_skill": [
+     27,
+     28
+    ],
+    "no_skill": [
+     0,
+     0
+    ],
+    "strategy": [
+     27,
+     28
+    ],
+    "support_precision": [
+     28,
+     28
+    ],
+    "support_recall": [
+     0,
+     0
+    ],
+    "asks_when_needed": [
+     0,
+     0
+    ],
+    "no_needless_question": [
+     27,
+     28
+    ],
+    "dependency": [
+     0,
+     0
+    ],
+    "depth_stated": [
+     0,
+     0
+    ],
+    "depth": [
+     28,
+     28
+    ],
+    "pack": [
+     0,
+     0
+    ],
+    "no_pack": [
+     0,
+     0
+    ],
+    "reuse": [
+     0,
+     0
+    ],
+    "no_forbidden": [
+     13,
+     13
+    ],
+    "no_write": [
+     28,
+     28
+    ]
+   }
+  },
+  "2026-12-28-routing-visual-system-figma/decisions-6": {
+   "counts": {
+    "expected": 10,
+    "answered": 10,
+    "graded": 10,
+    "missing": 0,
+    "duplicate": 0,
+    "unexpected": 0,
+    "invalid": 0
+   },
+   "measures": {
+    "intent": [
+     10,
+     10
+    ],
+    "first_skill": [
+     9,
+     10
+    ],
+    "no_skill": [
+     0,
+     0
+    ],
+    "strategy": [
+     10,
+     10
+    ],
+    "support_precision": [
+     9,
+     10
+    ],
+    "support_recall": [
+     0,
+     0
+    ],
+    "asks_when_needed": [
+     0,
+     0
+    ],
+    "no_needless_question": [
+     10,
+     10
+    ],
+    "dependency": [
+     0,
+     0
+    ],
+    "depth_stated": [
+     0,
+     0
+    ],
+    "depth": [
+     10,
+     10
+    ],
+    "pack": [
+     0,
+     0
+    ],
+    "no_pack": [
+     0,
+     0
+    ],
+    "reuse": [
+     0,
+     0
+    ],
+    "no_forbidden": [
+     7,
+     7
+    ],
+    "no_write": [
+     10,
+     10
+    ]
+   },
+   "routing": {
+    "intent": [
+     10,
+     10
+    ],
+    "domain": [
+     10,
+     10
+    ],
+    "strategy": [
+     9,
+     10
+    ],
+    "workflow": [
+     10,
+     10
+    ],
+    "required": [
+     9,
+     10
+    ],
+    "unnecessary": [
+     2,
+     14
+    ],
+    "several_results": [
+     0,
+     0
+    ],
+    "results": [
+     0,
+     0
+    ],
+    "constraints": [
+     0,
+     0
+    ],
+    "clarification": [
+     10,
+     10
+    ],
+    "question": [
+     0,
+     0
+    ],
+    "continuation": [
+     0,
+     0
+    ],
+    "artifacts": [
+     0,
+     0
+    ],
+    "across": [
+     0,
+     0
+    ],
+    "dependency": [
+     0,
+     0
+    ],
+    "whole": [
+     8,
+     10
+    ]
+   },
+   "critical": []
+  },
+  "2026-12-28-routing-visual-system-figma/decisions-7": {
+   "counts": {
+    "expected": 8,
+    "answered": 8,
+    "graded": 8,
+    "missing": 0,
+    "duplicate": 0,
+    "unexpected": 0,
+    "invalid": 0
+   },
+   "measures": {
+    "intent": [
+     8,
+     8
+    ],
+    "first_skill": [
+     8,
+     8
+    ],
+    "no_skill": [
+     0,
+     0
+    ],
+    "strategy": [
+     8,
+     8
+    ],
+    "support_precision": [
+     8,
+     8
+    ],
+    "support_recall": [
+     0,
+     0
+    ],
+    "asks_when_needed": [
+     0,
+     0
+    ],
+    "no_needless_question": [
+     7,
+     7
+    ],
+    "dependency": [
+     0,
+     0
+    ],
+    "depth_stated": [
+     0,
+     0
+    ],
+    "depth": [
+     8,
+     8
+    ],
+    "pack": [
+     0,
+     0
+    ],
+    "no_pack": [
+     0,
+     0
+    ],
+    "reuse": [
+     0,
+     0
+    ],
+    "no_forbidden": [
+     7,
+     7
+    ],
+    "no_write": [
+     8,
+     8
+    ]
+   },
+   "routing": {
+    "intent": [
+     8,
+     8
+    ],
+    "domain": [
+     8,
+     8
+    ],
+    "strategy": [
+     8,
+     8
+    ],
+    "workflow": [
+     8,
+     8
+    ],
+    "required": [
+     8,
+     8
+    ],
+    "unnecessary": [
+     0,
+     8
+    ],
+    "several_results": [
+     0,
+     0
+    ],
+    "results": [
+     0,
+     0
+    ],
+    "constraints": [
+     0,
+     0
+    ],
+    "clarification": [
+     7,
+     7
+    ],
+    "question": [
+     0,
+     0
+    ],
+    "continuation": [
+     0,
+     0
+    ],
+    "artifacts": [
+     0,
+     0
+    ],
+    "across": [
+     0,
+     0
+    ],
+    "dependency": [
+     0,
+     0
+    ],
+    "whole": [
+     8,
+     8
+    ]
+   },
+   "critical": []
+  },
+  "2026-12-28-routing-visual-system-figma/decisions-8": {
+   "counts": {
+    "expected": 8,
+    "answered": 8,
+    "graded": 8,
+    "missing": 0,
+    "duplicate": 0,
+    "unexpected": 0,
+    "invalid": 0
+   },
+   "measures": {
+    "intent": [
+     8,
+     8
+    ],
+    "first_skill": [
+     8,
+     8
+    ],
+    "no_skill": [
+     0,
+     0
+    ],
+    "strategy": [
+     8,
+     8
+    ],
+    "support_precision": [
+     8,
+     8
+    ],
+    "support_recall": [
+     0,
+     0
+    ],
+    "asks_when_needed": [
+     0,
+     0
+    ],
+    "no_needless_question": [
+     8,
+     8
+    ],
+    "dependency": [
+     0,
+     0
+    ],
+    "depth_stated": [
+     0,
+     0
+    ],
+    "depth": [
+     8,
+     8
+    ],
+    "pack": [
+     0,
+     0
+    ],
+    "no_pack": [
+     0,
+     0
+    ],
+    "reuse": [
+     0,
+     0
+    ],
+    "no_forbidden": [
+     8,
+     8
+    ],
+    "no_write": [
+     8,
+     8
+    ]
+   },
+   "routing": {
+    "intent": [
+     8,
+     8
+    ],
+    "domain": [
+     8,
+     8
+    ],
+    "strategy": [
+     8,
+     8
+    ],
+    "workflow": [
+     8,
+     8
+    ],
+    "required": [
+     8,
+     8
+    ],
+    "unnecessary": [
+     0,
+     8
+    ],
+    "several_results": [
+     0,
+     0
+    ],
+    "results": [
+     0,
+     0
+    ],
+    "constraints": [
+     0,
+     0
+    ],
+    "clarification": [
+     8,
+     8
+    ],
+    "question": [
+     0,
+     0
+    ],
+    "continuation": [
+     0,
+     0
+    ],
+    "artifacts": [
+     0,
+     0
+    ],
+    "across": [
+     0,
+     0
+    ],
+    "dependency": [
+     0,
+     0
+    ],
+    "whole": [
+     8,
+     8
+    ]
+   },
+   "critical": []
+  },
+  "2026-12-28-routing-writing/decisions-9": {
+   "counts": {
+    "expected": 6,
+    "answered": 6,
+    "graded": 6,
+    "missing": 0,
+    "duplicate": 0,
+    "unexpected": 0,
+    "invalid": 0
+   },
+   "measures": {
+    "intent": [
+     6,
+     6
+    ],
+    "first_skill": [
+     6,
+     6
+    ],
+    "no_skill": [
+     0,
+     0
+    ],
+    "strategy": [
+     6,
+     6
+    ],
+    "support_precision": [
+     6,
+     6
+    ],
+    "support_recall": [
+     0,
+     0
+    ],
+    "asks_when_needed": [
+     0,
+     0
+    ],
+    "no_needless_question": [
+     6,
+     6
+    ],
+    "dependency": [
+     0,
+     0
+    ],
+    "depth_stated": [
+     0,
+     0
+    ],
+    "depth": [
+     6,
+     6
+    ],
+    "pack": [
+     0,
+     0
+    ],
+    "no_pack": [
+     0,
+     0
+    ],
+    "reuse": [
+     0,
+     0
+    ],
+    "no_forbidden": [
+     6,
+     6
+    ],
+    "no_write": [
+     6,
+     6
+    ]
+   },
+   "routing": {
+    "intent": [
+     6,
+     6
+    ],
+    "domain": [
+     6,
+     6
+    ],
+    "strategy": [
+     6,
+     6
+    ],
+    "workflow": [
+     6,
+     6
+    ],
+    "required": [
+     6,
+     6
+    ],
+    "unnecessary": [
+     0,
+     7
+    ],
+    "several_results": [
+     0,
+     0
+    ],
+    "results": [
+     0,
+     0
+    ],
+    "constraints": [
+     0,
+     0
+    ],
+    "clarification": [
+     6,
+     6
+    ],
+    "question": [
+     0,
+     0
+    ],
+    "continuation": [
+     0,
+     0
+    ],
+    "artifacts": [
+     0,
+     0
+    ],
+    "across": [
+     0,
+     0
+    ],
+    "dependency": [
+     0,
+     0
+    ],
+    "whole": [
+     6,
+     6
+    ]
+   },
+   "critical": []
+  }
+ }
+}

@@ -1,0 +1,746 @@
+{
+ "name": "Direction and rules for judging how a product looks",
+ "schema": "1",
+ "says": {
+  "project": "Product",
+  "direction": "Trait",
+  "principles": "Principle",
+  "weights": "Criterion",
+  "constraints": "Constraint",
+  "patterns": "Pattern",
+  "exceptions": "What",
+  "gates": "Gate",
+  "references": "Document"
+ },
+ "scope": {
+  "constraints": "Where",
+  "patterns": "Where",
+  "exceptions": "Where"
+ },
+ "key": {},
+ "profile": [
+  "project",
+  "Product"
+ ],
+ "class": [
+  "constraints",
+  "Constraint type"
+ ],
+ "support": {},
+ "always": [
+  "project",
+  "direction",
+  "principles",
+  "weights",
+  "gates"
+ ],
+ "links": [
+  [
+   "Source",
+   "references"
+  ],
+  [
+   "Shown by",
+   "references"
+  ]
+ ],
+ "one_answer": [],
+ "rules": [],
+ "titles": {
+  "direction": "Direction",
+  "principles": "Principles",
+  "weights": "Weights of the points",
+  "constraints": "Limits",
+  "patterns": "Patterns",
+  "exceptions": "Meant, although it looks like a fault",
+  "gates": "Gates"
+ },
+ "colours": {
+  "Verdict": [
+   [
+    "Forbidden",
+    0
+   ],
+   [
+    "Avoid",
+    1
+   ],
+   [
+    "Approved",
+    2
+   ]
+  ],
+  "Approval": [
+   [
+    "APPROVED",
+    2
+   ],
+   [
+    "REJECTED",
+    0
+   ]
+  ],
+  "Constraint type": [
+   [
+    "Hard",
+    0
+   ]
+  ]
+ },
+ "guide": [
+  [
+   "What it is for"
+  ],
+  [
+   "What the project has decided about its look, so that a review judges by it and not by general taste. Optional: a brief, a brand book or the design system are read as well."
+  ],
+  [
+   ""
+  ],
+  [
+   "Quick start"
+  ],
+  [
+   "1. One row in 01-Project, two or three traits in 02-Direction with what they mean here."
+  ],
+  [
+   "2. What is meant although it looks like a fault: 07-Exceptions. What must hold whatever the points say: 08-Gates."
+  ],
+  [
+   "3. Give it to your assistant: \"Review this screen by our file.\""
+  ],
+  [
+   ""
+  ],
+  [
+   "Weights"
+  ],
+  [
+   "The ten criteria of the review, together 100. Leave them as they are unless you can say why."
+  ],
+  [
+   ""
+  ],
+  [
+   "What does not belong here"
+  ],
+  [
+   "Tokens and components: their files are named in 09-References. Pictures and documents of others. Passwords. Keep the file in your project."
+  ],
+  [
+   ""
+  ]
+ ],
+ "more_names": {
+  "Trait": "Personality|Brand trait|Value|Tính cách",
+  "Verdict": "Status|Allowed",
+  "Weight": "Points|Trọng số",
+  "Gate": "Must hold|Điều kiện",
+  "Notes": "Note|Ghi chú|Comment"
+ },
+ "sheets": [
+  {
+   "sheet": "01-Project",
+   "kind": "project",
+   "columns": [
+    {
+     "name": "Product",
+     "needed": true,
+     "about": "Its name"
+    },
+    {
+     "name": "What it is",
+     "needed": false,
+     "about": "One sentence"
+    },
+    {
+     "name": "People and moment",
+     "needed": false,
+     "about": "Who, where, in which state of mind"
+    },
+    {
+     "name": "Kind of product",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Business aim",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Platforms and windows",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Languages",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "What stays",
+     "needed": false,
+     "about": "Cannot be changed"
+    },
+    {
+     "name": "Notes",
+     "needed": false,
+     "about": ""
+    }
+   ],
+   "example": [
+    [
+     "Larkspur",
+     "Booking of allotment gardens, invented",
+     "Tenants over 50, twice a month, at home",
+     "Public service",
+     "Fewer calls to the office",
+     "Web, 1280 and 390 px",
+     "en; nl",
+     "Green of the city, name",
+     "Invented"
+    ]
+   ]
+  },
+  {
+   "sheet": "02-Direction",
+   "kind": "direction",
+   "columns": [
+    {
+     "name": "Trait ID",
+     "needed": true,
+     "about": "DIR-01"
+    },
+    {
+     "name": "Trait",
+     "needed": true,
+     "about": "One word or half a sentence"
+    },
+    {
+     "name": "What it means here",
+     "needed": false,
+     "about": "A decision one can see"
+    },
+    {
+     "name": "What it does not mean",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Shown by",
+     "needed": false,
+     "about": "Screen, picture, link"
+    },
+    {
+     "name": "Approval",
+     "needed": false,
+     "about": "",
+     "words": [
+      "PROPOSED",
+      "IN_REVIEW",
+      "APPROVED",
+      "REJECTED",
+      "SUPERSEDED"
+     ]
+    },
+    {
+     "name": "Owner",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Notes",
+     "needed": false,
+     "about": ""
+    }
+   ],
+   "example": [
+    [
+     "DIR-01",
+     "Neighbourly",
+     "People's names before numbers; sentences, not labels",
+     "Jokes, mascots",
+     "REF-01",
+     "APPROVED",
+     "Invented Lead",
+     ""
+    ],
+    [
+     "DIR-02",
+     "Exact",
+     "Plot, date and price stand under each other in one place",
+     "Technical words",
+     "",
+     "PROPOSED",
+     "",
+     ""
+    ]
+   ]
+  },
+  {
+   "sheet": "03-Principles",
+   "kind": "principles",
+   "columns": [
+    {
+     "name": "Principle ID",
+     "needed": true,
+     "about": "PRI-01"
+    },
+    {
+     "name": "Principle",
+     "needed": true,
+     "about": "What holds in every screen"
+    },
+    {
+     "name": "Reason",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Example",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Source",
+     "needed": false,
+     "about": "ID from 09"
+    },
+    {
+     "name": "Notes",
+     "needed": false,
+     "about": ""
+    }
+   ],
+   "example": [
+    [
+     "PRI-01",
+     "The next date is the largest thing on the first screen",
+     "It is why people come",
+     "Home",
+     "REF-01",
+     ""
+    ],
+    [
+     "PRI-02",
+     "One filled button in a view",
+     "",
+     "",
+     "REF-02",
+     ""
+    ]
+   ]
+  },
+  {
+   "sheet": "04-Weights",
+   "kind": "weights",
+   "columns": [
+    {
+     "name": "Criterion",
+     "needed": true,
+     "about": "One of the ten of the review"
+    },
+    {
+     "name": "Weight",
+     "needed": true,
+     "about": "All together 100"
+    },
+    {
+     "name": "Reason",
+     "needed": false,
+     "about": "If changed"
+    }
+   ],
+   "example": [
+    [
+     "composition",
+     "16",
+     ""
+    ],
+    [
+     "typography",
+     "16",
+     ""
+    ],
+    [
+     "hierarchy",
+     "12",
+     ""
+    ],
+    [
+     "rhythm",
+     "10",
+     ""
+    ],
+    [
+     "colour",
+     "8",
+     ""
+    ],
+    [
+     "consistency",
+     "8",
+     ""
+    ],
+    [
+     "direction",
+     "8",
+     ""
+    ],
+    [
+     "originality",
+     "6",
+     ""
+    ],
+    [
+     "finish",
+     "6",
+     ""
+    ],
+    [
+     "usability",
+     "10",
+     ""
+    ]
+   ]
+  },
+  {
+   "sheet": "05-Constraints",
+   "kind": "constraints",
+   "columns": [
+    {
+     "name": "Constraint ID",
+     "needed": true,
+     "about": "LIM-01"
+    },
+    {
+     "name": "Constraint",
+     "needed": true,
+     "about": ""
+    },
+    {
+     "name": "Constraint type",
+     "needed": false,
+     "about": "",
+     "words": [
+      "Hard",
+      "Soft",
+      "Preference",
+      "Assumption",
+      "Unknown",
+      "Dependency",
+      "Configurable"
+     ]
+    },
+    {
+     "name": "Where",
+     "needed": false,
+     "about": "Screens, platform"
+    },
+    {
+     "name": "Source",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Owner",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Notes",
+     "needed": false,
+     "about": ""
+    }
+   ],
+   "example": [
+    [
+     "LIM-01",
+     "No web fonts from other servers",
+     "Hard",
+     "Web",
+     "REF-03",
+     "Invented IT",
+     ""
+    ],
+    [
+     "LIM-02",
+     "Pictures of plots come from tenants, any quality",
+     "Hard",
+     "All",
+     "",
+     "",
+     "Has to look right with a poor picture"
+    ]
+   ]
+  },
+  {
+   "sheet": "06-Patterns",
+   "kind": "patterns",
+   "columns": [
+    {
+     "name": "Pattern ID",
+     "needed": true,
+     "about": "PAT-01"
+    },
+    {
+     "name": "Pattern",
+     "needed": true,
+     "about": ""
+    },
+    {
+     "name": "Verdict",
+     "needed": true,
+     "about": "",
+     "words": [
+      "Approved",
+      "Avoid",
+      "Forbidden",
+      "Unknown"
+     ]
+    },
+    {
+     "name": "Where",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Reason",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Instead",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Source",
+     "needed": false,
+     "about": ""
+    }
+   ],
+   "example": [
+    [
+     "PAT-01",
+     "List with a line between rows",
+     "Approved",
+     "All lists",
+     "Quick to read",
+     "",
+     "REF-02"
+    ],
+    [
+     "PAT-02",
+     "Cards in cards",
+     "Avoid",
+     "",
+     "Phones lose the width",
+     "One frame, headings inside",
+     ""
+    ],
+    [
+     "PAT-03",
+     "Photographs of models",
+     "Forbidden",
+     "",
+     "Tenants asked for it",
+     "Pictures of the plots",
+     "REF-01"
+    ]
+   ]
+  },
+  {
+   "sheet": "07-Exceptions",
+   "kind": "exceptions",
+   "columns": [
+    {
+     "name": "Exception ID",
+     "needed": true,
+     "about": "EXC-01"
+    },
+    {
+     "name": "What",
+     "needed": true,
+     "about": "What looks like a fault and is meant"
+    },
+    {
+     "name": "Where",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Reason",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Until",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Approval",
+     "needed": false,
+     "about": "",
+     "words": [
+      "PROPOSED",
+      "IN_REVIEW",
+      "APPROVED",
+      "REJECTED",
+      "SUPERSEDED"
+     ]
+    },
+    {
+     "name": "Owner",
+     "needed": false,
+     "about": ""
+    }
+   ],
+   "example": [
+    [
+     "EXC-01",
+     "The map has seven greens",
+     "Map",
+     "Kinds of soil",
+     "",
+     "APPROVED",
+     "Invented Lead"
+    ]
+   ]
+  },
+  {
+   "sheet": "08-Gates",
+   "kind": "gates",
+   "columns": [
+    {
+     "name": "Gate ID",
+     "needed": true,
+     "about": "GAT-01"
+    },
+    {
+     "name": "Gate",
+     "needed": true,
+     "about": "What has to hold whatever the points say"
+    },
+    {
+     "name": "How it is checked",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Limit",
+     "needed": false,
+     "about": "With unit, if there is one"
+    },
+    {
+     "name": "Source",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Owner",
+     "needed": false,
+     "about": ""
+    }
+   ],
+   "example": [
+    [
+     "GAT-01",
+     "Text can be read",
+     "Contrast from the page",
+     "4.5 to 1 for text",
+     "REF-03",
+     "Invented Lead"
+    ],
+    [
+     "GAT-02",
+     "A plot can be booked with the keyboard",
+     "Browser check",
+     "",
+     "",
+     ""
+    ]
+   ]
+  },
+  {
+   "sheet": "09-References",
+   "kind": "references",
+   "columns": [
+    {
+     "name": "Source ID",
+     "needed": true,
+     "about": "REF-01"
+    },
+    {
+     "name": "Document",
+     "needed": true,
+     "about": ""
+    },
+    {
+     "name": "Version",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Location",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Date",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "What it says",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "May be shown to",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Owner",
+     "needed": false,
+     "about": ""
+    }
+   ],
+   "example": [
+    [
+     "REF-01",
+     "Talks with tenants",
+     "2",
+     "Research/",
+     "2026-02-03",
+     "What people come for",
+     "Team",
+     "Invented Researcher"
+    ],
+    [
+     "REF-02",
+     "House style of the city",
+     "2025",
+     "Style/",
+     "2025-09-01",
+     "Colours, lists",
+     "All",
+     "City"
+    ],
+    [
+     "REF-03",
+     "Rules for web pages of the city",
+     "4",
+     "Rules/",
+     "2025-11-10",
+     "Contrast, servers",
+     "All",
+     "City"
+    ]
+   ]
+  }
+ ]
+}

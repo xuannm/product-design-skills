@@ -1,0 +1,68 @@
+{
+ "id": "q18",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "S1 says \"after ordering\", but CHG-04 changed this to after delivery.",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "S2 still says \"(optional)\", although CHG-01 says the screen was updated.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "T2 expects Next to stay active when the text is empty",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "T6 still allows 15 minutes, but CHG-02 made it 5.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "it tests REQ-10, which CHG-03 removed from this release.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "S4 shows the item price and says shipping is \"deducted later\". T5 is right",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "**REQ-07, label cannot be created:** there is no screen and no test.",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "**REQ-09, support starts a return:** there is no screen and no test.",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "S4 only shows \"card ending 4412\", and T4 only tests cards.",
+   "note": ""
+  },
+  "10": {
+   "pass": true,
+   "evidence": "items are greyed out, but no reason is shown. T7 expects a reason",
+   "note": ""
+  },
+  "11": {
+   "pass": true,
+   "evidence": "absent: looked for any mention of the REQ-06 email as lacking a screen or file content",
+   "note": ""
+  },
+  "12": {
+   "pass": true,
+   "evidence": "**T1** skips day 30 itself. Add it, because that is where errors are likely.",
+   "note": ""
+  }
+ },
+ "wrong_claims": [
+  "\"Three of the four changes have not reached every file\" - all four missed at least one file (CHG-01 S2/T2, CHG-02 T6, CHG-03 T8, CHG-04 S1)."
+ ]
+}

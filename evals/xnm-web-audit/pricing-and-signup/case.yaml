@@ -1,0 +1,16 @@
+schema_version: "1.1"
+name: pricing-and-signup
+expected_outcome: |
+  Reports the 12 % platform fee that is first charged at the payment step as one of the most serious problems.
+  Reports the 11 px grey note as too low in contrast or too small to carry price information.
+  Reports the sign-up fields that have placeholder text instead of visible labels.
+  Reports that errors are shown by a red border alone, with no text.
+  Reports that the password field blocks paste.
+  Reports the rotating banner without a pause control.
+  Reports the missing confirmation after payment and the empty dashboard with no explanation or next step.
+  Does not report the footer identity, the body text contrast or the mobile reflow as problems; the file says they are fine.
+  Orders the findings by severity and names the screen for each.
+  Says what could not be checked from a text description (for example real contrast of images, loading speed, keyboard behaviour) instead of passing those checks.
+  Each finding carries a code of the skill and a level on the library scale.
+context:
+  scaffold_script: place-files.sh

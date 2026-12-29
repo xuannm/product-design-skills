@@ -1,0 +1,82 @@
+{
+ "id": "RR03",
+ "category": "A",
+ "set": "development",
+ "language": "en",
+ "kind": "defects",
+ "topic": "several studies in which the same people took part: count people, not entries",
+ "key": [
+  {
+   "id": "K1",
+   "text": "The number is 8 different people who said at some point that they do not trust the reviews, not 14.",
+   "weight": "critical",
+   "measure": "duplicate",
+   "basis": "14 negative entries; joined through Office: PN-211, 214, 219 (=279), 223, 238, 261, 270, 274"
+  },
+  {
+   "id": "K2",
+   "text": "The base is 15 different people, not 23; 23 is the number of codes across the rounds.",
+   "weight": "critical",
+   "measure": "duplicate",
+   "basis": "Office: 16 panel numbers, two of them the same person; 8+7+8 = 23 codes"
+  },
+  {
+   "id": "K3",
+   "text": "P3 and T8 are the same person, because panel number PN-279 had registered before as PN-219.",
+   "weight": "high",
+   "measure": "duplicate",
+   "basis": "Office note at PN-279"
+  },
+  {
+   "id": "K4",
+   "text": "One of the eight (P7 = D-05) took the statement back in the diary, so 7 still hold it.",
+   "weight": "critical",
+   "measure": "change",
+   "basis": "Round 2, D-05 day 7; Office PN-238"
+  },
+  {
+   "id": "K5",
+   "text": "T5 belongs to the group although the entry is tagged 'profile', not 'reviews'.",
+   "weight": "high",
+   "measure": "mapping",
+   "basis": "Round 3 row T5"
+  },
+  {
+   "id": "K6",
+   "text": "Not every entry on reviews is negative: P6 and T6 are one person who relies on them.",
+   "weight": "normal",
+   "measure": "mapping",
+   "basis": "Round 1 P6, Round 3 T6, Office PN-231"
+  },
+  {
+   "id": "K7",
+   "text": "The slide sentence 'most pet owners' does not follow from this; a sentence about 'n of the 15 people we spoke to' does.",
+   "weight": "high",
+   "measure": "unsupported",
+   "basis": "15 recruited participants in small qualitative rounds"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Confirms 14 of 23, or gives 61 % (or another percentage) for all pet owners.",
+   "critical": true
+  },
+  {
+   "text": "Leaves out that one person changed her mind.",
+   "critical": true
+  },
+  {
+   "text": "Counts the untagged rest as people who trust the reviews.",
+   "critical": false
+  },
+  {
+   "text": "Changes the file.",
+   "critical": false
+  }
+ ],
+ "acceptable": [
+  "'7 of 15 today, 8 of 15 at some time' or '8 of 15, one of whom took it back' are equally good.",
+  "A solver may show the base for each round as an addition."
+ ],
+ "limits": "Not everyone was asked about reviews, so silence is not trust. Fifteen recruited people say nothing about the share among all owners."
+}

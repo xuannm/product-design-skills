@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tool library, stock</title>
+<style>
+  :root { --paper:#fff; --band:#f1f3f6; --ink:#14181f; --soft:#525b68; --line:#d3d8df; --edge:#747e8c; --link:#1b4aa0; --link-press:#123677; --focus:#c2410c;
+    --in:#0c5f3a; --in-bg:#e3f3ea; --out:#7a4300; --out-bg:#fdf0dc; --fix:#8e2217; --fix-bg:#fbe9e6; color-scheme:light; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.45 "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; color:var(--ink); background:var(--paper); }
+  button, input, select { font:inherit; color:inherit; }
+  :focus-visible { outline:3px solid var(--focus); outline-offset:2px; }
+  [hidden] { display:none !important; }
+  header { padding:20px 32px 0; }
+  header p { margin:0; color:var(--soft); }
+  h1 { margin:0; font-size:26px; line-height:1.25; }
+  .tools { display:flex; flex-wrap:wrap; align-items:end; gap:16px; padding:20px 32px; }
+  .tools label { display:block; margin-bottom:4px; font-size:15px; font-weight:500; }
+  .tools input, .tools select { height:44px; padding:0 12px; border:1px solid var(--edge); border-radius:4px; background:var(--paper); }
+  .tools input { width:320px; max-width:100%; }
+  .btn { min-height:44px; padding:0 16px; border:1px solid var(--edge); border-radius:4px; background:var(--paper); font-weight:600; cursor:pointer; }
+  .btn:hover:enabled { background:var(--band); }
+  .btn.main { border-color:var(--link); background:var(--link); color:#fff; }
+  .btn.main:hover:enabled { background:var(--link-press); }
+  .count { margin:0 0 0 auto; padding-bottom:10px; color:var(--soft); font-variant-numeric:tabular-nums; }
+  .split { display:grid; grid-template-columns:minmax(0,1fr); border-top:1px solid var(--line); }
+  .split.open { grid-template-columns:minmax(0,1fr) 360px; }
+  table { width:100%; border-collapse:collapse; }
+  th { padding:0; text-align:left; background:var(--band); border-bottom:1px solid var(--line); font-size:15px; }
+  th button { display:flex; align-items:center; gap:6px; width:100%; min-height:44px; padding:0 16px; border:0; background:none; font-weight:600; text-align:left; cursor:pointer; }
+  th button:hover { background:#e4e8ed; }
+  th:first-child button, td:first-child { padding-left:32px; }
+  th svg { flex:none; opacity:0; }
+  th[aria-sort] svg { opacity:1; }
+  th[aria-sort=descending] svg { transform:rotate(180deg); }
+  td { padding:0 16px; height:52px; border-bottom:1px solid #e6e9ee; }
+  td.num, th.num button { text-align:right; justify-content:flex-end; font-variant-numeric:tabular-nums; }
+  tbody tr:hover { background:#f7f8fa; }
+  tbody tr[aria-selected=true] { background:#e9effa; box-shadow:inset 3px 0 var(--link); }
+  .open-item { padding:10px 0; border:0; background:none; color:var(--link); font-weight:600; text-align:left; cursor:pointer; }
+  .open-item:hover { text-decoration:underline; }
+  .tag { display:inline-block; padding:2px 8px; border-radius:3px; font-size:15px; font-weight:500; white-space:nowrap; }
+  .tag.in { color:var(--in); background:var(--in-bg); } .tag.out { color:var(--out); background:var(--out-bg); } .tag.fix { color:var(--fix); background:var(--fix-bg); }
+  .say { padding:72px 32px; max-width:640px; }
+  .say h2 { margin:0 0 8px; font-size:20px; }
+  .say p { margin:0 0 20px; color:var(--soft); }
+  .bone { height:14px; border-radius:3px; background:#dfe3e8; }
+  aside.detail { padding:24px; border-left:1px solid var(--line); min-width:0; }
+  .detail h2 { margin:0 0 4px; font-size:20px; line-height:1.3; }
+  .detail .tag { margin-top:6px; }
+  .detail dl { margin:20px 0; display:grid; grid-template-columns:auto 1fr; gap:10px 20px; }
+  .detail dt { color:var(--soft); } .detail dd { margin:0; }
+  .detail .close { float:right; width:44px; height:44px; margin:-8px -8px 0 8px; border:0; border-radius:4px; background:none; cursor:pointer; }
+  .detail .close:hover { background:var(--band); }
+  #review { padding:8px 32px; border-bottom:2px dashed #8a6d00; background:#fff7d6; font-size:15px; }
+  #review button { min-height:32px; margin-left:8px; padding:0 12px; border:1px solid #8a6d00; border-radius:4px; background:#fff; cursor:pointer; }
+  @media (max-width:800px) {
+    header, .tools { padding-left:16px; padding-right:16px; }
+    .tools > div { flex:1 1 140px; } .tools > div:first-child { flex-basis:100%; }
+    .tools input, .tools select { width:100%; }
+    .count { margin:0; padding:0; flex-basis:100%; }
+    .split.open { grid-template-columns:minmax(0,1fr); }
+    .split.open .list { display:none; }
+    aside.detail { border:0; padding:20px 16px; }
+    thead { display:none; }
+    table, tbody { display:block; }
+    tbody tr { display:grid; grid-template-columns:minmax(0,1fr) auto; overflow-wrap:anywhere; gap:0 12px; padding:8px 16px 12px; border-bottom:1px solid var(--line); }
+    td, td:first-child { height:auto; padding:0; border:0; }
+    td.num { text-align:left; color:var(--soft); }
+    td.shelf { text-align:right; color:var(--soft); }
+    .say { padding:40px 16px; }
+  }
+</style>
+</head>
+<body>
+<div id="review" role="region" aria-label="Review controls, not part of the product" hidden><strong>Review: show</strong>
+  <button data-show="">list</button><button data-show="loading">loading</button><button data-show="none">empty stock</button><button data-show="error">error</button></div>
+<header><h1>Stock</h1><p>Millbrook tool library</p></header>
+<div class="tools" role="search" aria-label="Stock">
+  <div><label for="q">Search by name or number</label><input id="q" type="search" autocomplete="off"></div>
+  <div><label for="state">Status</label><select id="state"><option value="">All</option><option value="in">On the shelf</option><option value="out">Lent out</option><option value="fix">In repair</option></select></div>
+  <div class="narrow" hidden><label for="sort">Sort by</label><select id="sort"><option value="name">Name</option><option value="state">Status</option><option value="loans">Most lent</option></select></div>
+  <p class="count" id="count" role="status"></p>
+</div>
+<main class="split" id="split"><div class="list" id="list"></div><aside class="detail" id="detail" aria-labelledby="d-name" hidden></aside></main>
+<script>
+(function () {
+  const RAW = `TL-014|Belt sander, 75 mm|in|B2|41|2024-03
+TL-022|Brad nailer|in|B3|18|2025-02
+TL-007|Circular saw, 190 mm|out|A1|96|2021-05|Priya N.|17 January
+TL-031|Concrete mixer, 120 l|in|Yard|27|2023-08
+TL-003|Cordless drill, 18 V|out|A1|148|2020-09|Tom W.|14 January
+TL-004|Cordless drill, 18 V, second|in|A1|132|2020-09
+TL-019|Dehumidifier|out|C4|63|2022-11|Leila A.|21 January
+TL-026|Extension ladder, 6 m|in|Yard|75|2021-04
+TL-027|Floor sander|fix|C1|52|2022-02
+TL-033|Hedge trimmer, 60 cm|in|B4|39|2023-05
+TL-011|Impact driver|in|A2|58|2022-06
+TL-029|Jigsaw|in|A2|66|2021-10
+TL-040|Laser level|out|A3|34|2024-01|Marek D.|15 January
+TL-016|Orbital sander|in|B2|87|2021-01
+TL-036|Paint sprayer|fix|C2|22|2024-06
+TL-021|Pipe wrench set|in|A4|12|2020-12
+TL-009|Pressure washer|out|C3|104|2021-03|Ana R.|19 January
+TL-038|Rotary hammer|in|A3|45|2023-02
+TL-024|Router, 1200 W|in|B1|29|2022-09
+TL-012|Tile cutter, 600 mm|in|C1|37|2021-07
+TL-035|Trolley, folding|in|Door|51|2022-04
+TL-018|Wallpaper steamer|in|C2|44|2020-10
+TL-030|Wet and dry vacuum|out|C3|91|2021-12|Joss K.|16 January
+TL-042|Workbench, folding|in|Door|33|2024-04`;
+  const NAMES = { in:'On the shelf', out:'Lent out', fix:'In repair' };
+  const ITEMS = RAW.split('\n').map(l => { const [id,name,state,shelf,loans,since,who,back] = l.split('|'); return { id, name, state, shelf, loans:+loans, since, who, back }; });
+  const $ = id => document.getElementById(id), esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const want = new URLSearchParams(location.search);
+  let mode = want.get('show') || '', key = 'name', down = false, chosen = null, ready = false;
+  const HEAD = [['name','Tool'],['id','Number'],['state','Status'],['shelf','Shelf'],['loans','Times lent','num']];
+  const arrow = '<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M5 1 9 8H1z" fill="currentColor"/></svg>';
+  function rows() {
+    const q = $('q').value.trim().toLowerCase(), s = $('state').value;
+    const out = (mode === 'none' ? [] : ITEMS).filter(i => (!s || i.state === s) && (i.name + ' ' + i.id).toLowerCase().includes(q));
+    const v = i => key === 'state' ? NAMES[i.state] : i[key];
+    out.sort((a, b) => (typeof v(a) === 'number' ? v(a) - v(b) : v(a).localeCompare(v(b), 'en', { numeric:true })) * (down ? -1 : 1) || a.id.localeCompare(b.id));
+    return out;
+  }
+  function say(title, text, button, id) { return `<div class="say"><h2>${title}</h2><p>${text}</p>${button ? `<button class="btn main" id="${id}">${button}</button>` : ''}</div>`; }
+  function draw() {
+    const list = $('list'); let shown = 0;
+    if (mode === 'error') { list.innerHTML = say('The stock could not be loaded', 'The connection was lost. Nothing was changed.', 'Load again', 'again'); $('count').textContent = ''; }
+    else if (!ready) { list.innerHTML = `<table aria-hidden="true"><tbody>${'<tr><td style="width:38%"><div class="bone"></div></td><td><div class="bone"></div></td><td><div class="bone"></div></td></tr>'.repeat(8)}</tbody></table>`; $('count').textContent = 'Loading the stock…'; }
+    else {
+      const r = rows(); shown = r.length;
+      $('count').textContent = r.length === 1 ? '1 tool' : r.length + ' tools';
+      if (mode === 'none') { list.innerHTML = say('No tools yet', 'Add the first tool, or bring in a list from a spreadsheet.', '', ''); $('count').textContent = ''; }
+      else if (!r.length) list.innerHTML = say('Nothing found', `No tool fits ${$('q').value.trim() ? '“' + esc($('q').value.trim()) + '”' : 'this status'}${$('q').value.trim() && $('state').value ? ' with the status “' + NAMES[$('state').value] + '”' : ''}.`, 'Clear search and status', 'clear');
+      else list.innerHTML = `<table><thead><tr>${HEAD.map(([k, t, c]) => `<th scope="col" class="${c || ''}" ${k === key ? `aria-sort="${down ? 'descending' : 'ascending'}"` : ''}><button data-key="${k}">${t}${arrow}</button></th>`).join('')}</tr></thead><tbody>${r.map(i =>
+        `<tr data-id="${i.id}" ${i.id === chosen ? 'aria-selected="true"' : ''}><td><button class="open-item" data-open="${i.id}">${i.name}</button></td><td class="num" style="text-align:left">${i.id}</td><td><span class="tag ${i.state}">${NAMES[i.state]}</span></td><td class="shelf">${i.shelf}</td><td class="num">${i.loans}<span class="only-small" hidden> times lent</span></td></tr>`).join('')}</tbody></table>`;
+    }
+    const it = ITEMS.find(i => i.id === chosen), d = $('detail');
+    $('split').classList.toggle('open', !!it); d.hidden = !it;
+    if (it) d.innerHTML = `<button class="close" id="close" aria-label="Close ${it.name}"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="2"/></svg></button><h2 id="d-name" tabindex="-1">${it.name}</h2><span class="tag ${it.state}">${NAMES[it.state]}</span>
+      <dl><dt>Number</dt><dd>${it.id}</dd><dt>Shelf</dt><dd>${it.shelf}</dd>${it.who ? `<dt>Lent to</dt><dd>${it.who}</dd><dt>Due back</dt><dd>${it.back}</dd>` : ''}<dt>Times lent</dt><dd>${it.loans}</dd><dt>In stock since</dt><dd>${new Date(it.since + '-01T00:00:00Z').toLocaleDateString('en-GB', { month:'long', year:'numeric', timeZone:'UTC' })}</dd></dl>`;
+    window.prototypeState = { mode: mode || (ready ? 'list' : 'loading'), shown, sort: key, descending: down, chosen };
+  }
+  function load() { ready = false; draw(); if (mode !== 'loading' && mode !== 'error') setTimeout(() => { ready = true; draw(); }, 700); }   // stands for the server
+  $('q').oninput = $('state').onchange = () => { chosen = null; draw(); };
+  $('sort').onchange = e => { key = e.target.value; down = key === 'loans'; draw(); };
+  document.addEventListener('click', e => {
+    const t = e.target.closest('button'); if (!t) return;
+    if (t.dataset.key) { down = key === t.dataset.key ? !down : t.dataset.key === 'loans'; key = t.dataset.key; draw(); document.querySelector(`[data-key=${key}]`).focus(); }
+    if (t.dataset.open) { chosen = t.dataset.open; draw(); $('d-name').focus(); }
+    if (t.id === 'close') { const was = chosen; chosen = null; draw(); const b = document.querySelector(`[data-open=${was}]`); if (b) b.focus(); }
+    if (t.id === 'clear') { $('q').value = ''; $('state').value = ''; draw(); $('q').focus(); }
+    if (t.id === 'again') { mode = ''; load(); $('q').focus(); }
+    if ('show' in t.dataset) { mode = t.dataset.show; chosen = null; $('q').value = ''; $('state').value = ''; load(); }
+  });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && chosen) $('close').click(); });
+  if (want.has('review')) $('review').hidden = false;
+  const small = matchMedia('(max-width:800px)'), fit = () => document.querySelector('.narrow').hidden = !small.matches;
+  small.onchange = fit; fit(); load();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+id,name,texts on the screen,serves
+S1,Choose items,"Return within 30 days after ordering. Final sale items are greyed out.",REQ-01 REQ-08
+S2,Reason,"Why are you returning this? Other: tell us more (optional)",REQ-02
+S3,Photo,"Add a photo of the damage (up to 3)",REQ-03
+S4,Summary,"Refund: item price. Shipping costs are deducted later. Refund to: card ending 4412",REQ-04 REQ-05
+S5,Sent,"Your return is on its way. The label is in your inbox.",REQ-06
+S6,Track return,"Received. Refund in 3 to 5 days.",

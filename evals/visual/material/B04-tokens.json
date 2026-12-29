@@ -1,0 +1,41 @@
+{
+ "color": {
+  "bg": "#F4F2EE",
+  "surface": "#FFFFFF",
+  "ink": "#1C1B19",
+  "ink-muted": "#5F5B54",
+  "line": "#D8D3CA",
+  "brand": "#0B5C8A",
+  "late": "#A33A12",
+  "ok": "#2F6B3C",
+  "closed": "#5F5B54"
+ },
+ "font": {
+  "family": "Fira Sans",
+  "size": {
+   "s": 13,
+   "m": 16,
+   "l": 20,
+   "xl": 28,
+   "xxl": 44
+  },
+  "weight": {
+   "regular": 400,
+   "semibold": 600
+  }
+ },
+ "space": [
+  4,
+  8,
+  12,
+  16,
+  24,
+  32,
+  48
+ ],
+ "radius": {
+  "control": 2,
+  "surface": 2
+ },
+ "shadow": "none"
+}

@@ -1,0 +1,81 @@
+﻿Key,Back_EN,Ambiguity
+C275426,The door is locked / has locked,State or completed event; who locked it is not said
+C752239,"{count, plural, other {Selected # files}}","""Selected"" = completed action or state; no subject"
+C745379,New account,"Grammar error: wrong word order (""Mới tài khoản"" instead of ""Tài khoản mới""); could also be read as ""only just ... account"""
+C911102,Arrives in %d minutes,"No subject; can also be read as ""arrive %d minutes later"" or ""arrives %d minutes late"""
+C297753,Order placement failed. Please try again.,
+C125315,Rating: 45 out of 5,Number looks odd: 45 is more than the maximum 5
+C892348,Lock it again,"Command; object not stated; ""lại"" can mean ""again"" or ""shut/up"" (lock it up)"
+C937034,Required field,
+C419834,"Total: 1,250.50","Number format is not the usual Vietnamese one (1.250,50); no currency"
+C244008,Delete the profile ?,"Spelling: extra space before the question mark; ""hồ sơ"" can be profile, file or record"
+C124038,House screen,"""Màn hình nhà"" is unidiomatic: literally the screen of the house; possibly ""home screen"""
+C315829,Installing the update,"In progress; ""cài đặt"" can also mean setting up"
+C652603,Finished loading. Open file,"""tải"" can be download, upload or load; ""Mở tệp"" is a command or button label"
+C183193,Start sharing,"Command/button label, or a state ""sharing starts"""
+C696574,Unplug the device immediately,Command
+C672403,Turn off the alarm,"Command/button label, or a state ""alarm off"""
+C151566,The device may be hot. You should unplug it.,"Recommendation, not a command; subject and object of the second sentence not stated"
+C437488,The right tray is empty,"Two readings: ""the right-hand tray is empty"" (state) or ""the tray must be empty"" (requirement)"
+C355826,Your card has been charged,
+C213418,Paid,State or completed action; no subject
+C637210,The changes have been saved by the system,"Heavy passive wording; ""lưu lại"" = saved/kept"
+C414823,50 GB of storage capacity,"Not said whether total, used or free"
+C899940,Field is not mandatory,
+C669464,Stop using the device immediately,Command
+C738066,The screen is locked / has been locked,State or completed event
+C948625,You do not have no messages,"Grammar error: double negation (""không có không ... nào""); intended sense unclear"
+C608246,Log in at most once every 90 days,"Command/limit, or a description of how often login happens"
+C884674,Rating: 4.5 out of 5,
+C297463,Delete the account from this device,"Command/button label; ""xóa"" can be delete or remove"
+C367722,Update in 5 more minutes,"Command ""update after 5 more minutes"" or statement ""will update in 5 minutes""; subject not stated"
+C922795,You can see the other person's phone number,"""có thể"" can be ability, permission or possibility"
+C690991,Your card has not been charged yet,"""chưa"" = not yet, so a later charge stays possible"
+C946822,Everyone can view this photo,
+C519526,A few files left,"""Còn lại"" does not say what is left to be done with the files"
+C673116,Saved,State or completed action; no subject
+C549138,Expected delivery date,
+C130552,Shopping cart,Literally a push cart for shopping
+C849407,There is a software update,"Untranslated English word ""software""; word order kept from Vietnamese"
+C600160,Your file has been downloaded,"No subject: also ""(someone) downloaded your file"""
+C819891,Do not turn off the device,"Command; can also be read as a statement ""does not turn off the device"""
+C718372,The backup process started at 22:00,
+C596293,Turned off,"State ""is off"" or completed action ""has been turned off""; no subject"
+C969805,Press the start button to,"Incomplete sentence: the purpose after ""để"" is missing; also ""press the button, start to"""
+C173813,Attachment,"Bond or emotional attachment / sticking together, not an attached file"
+C946448,Which room do you want to heat?,
+C681247,Account Settings,"Capital letter on every word is not usual in Vietnamese; can also be a command ""Set up account"""
+C818470,The update has been installed,No subject; completed action
+C305803,Free from 31 March,"""Free"" = free of charge; start date only"
+C636475,Turn off,"Command/button label or state ""Off"""
+C135436,You can undo this action,
+C799997,Save it whenever you want,"Command; object not stated; ""lưu lại"" = save/keep"
+C846092,39 €,
+C337092,Rubbish,"""Rác rưởi"" is pejorative: garbage/trash, also as an insult"
+C915002,Front camera,"Can also be read as ""the previous camera"""
+C537235,I am adjusting the fan at level {temp},"""ở mức"" = at level; possibly ""to level""; the variable name suggests a temperature but the sentence speaks of a fan"
+C311697,The refund will arrive in the account after 5 days,Whose account is not said
+C768578,The payment request has been sent,"No subject; ""yêu cầu thanh toán"" = a request for payment or a request to make a payment"
+C873453,Certain delivery date,"""chắc chắn"" = certain, sure (a guaranteed or definite date)"
+C462361,Turn off the device,Command
+C855322,Please wait,"Unidiomatic: ""Làm ơn"" is pleading and ""chờ đợi"" is wait at length"
+C674750,Join,"Command/button label or ""participation"""
+C585268,Your account has been locked,"""mày"" is a very informal, rude form of ""you"""
+C245111,Warning: the memory is full,"""bộ nhớ"" can be memory or storage"
+C548384,Maximum power: 2 kWh,"Unit mismatch: ""Công suất"" is power, kWh is a unit of energy"
+C686602,The download had an error,"""Tải xuống"" is a noun or verb: the download is faulty / failed"
+C351171,Turn it off,"Command; object not stated; ""đi"" makes it a colloquial urging"
+C876747,I will heat the living room.,
+C949783,"{count, plural, one {Selected # files}}","Only a ""one"" branch, no ""other"" branch; ""Selected"" = completed action or state; Vietnamese noun has no plural mark"
+C730945,Your order has already been being prepared,"Grammar: ""đã đang được"" combines completed and in-progress marks; unclear whether started, in progress or done"
+C730023,I am unlocking the door,
+C460499,The screen is locked / has been locked,State or completed event
+C306596,You should unplug when convenient,Recommendation; object not stated
+C679100,Lock the screen,"Command, or noun ""screen lock"""
+C627899,Current battery level of the device,
+C811472,Cannot synchronise,"No subject or object; ""could not"" or ""cannot"""
+C825845,Mark the book,"Literally mark a book; can be a verb or noun (""bookmark"")"
+C850911,Current balance,
+C350039,{count} files left,"""Còn lại"" does not say what is left to be done with the files"
+C201022,Your account has been locked,
+C115403,Deleted 3 the files,"Grammar error: plural marker ""các"" after the number 3; no subject"

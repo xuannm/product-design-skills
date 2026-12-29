@@ -1,0 +1,32 @@
+{
+ "title": "Reading",
+ "done_when": "read on",
+ "interactions": [
+  {
+   "id": "P-1",
+   "trigger": "opens the article",
+   "outcomes": {
+    "done": {
+     "shows": "Done",
+     "tells": "completed",
+     "known": "completed",
+     "completes": true
+    }
+   },
+   "opens": "offer to go on",
+   "requires": [
+    "R1"
+   ],
+   "accept": [
+    "Given ..., when ..., then ..."
+   ]
+  }
+ ],
+ "surfaces": [
+  {
+   "task": "reading",
+   "from": "phone",
+   "to": "laptop"
+  }
+ ]
+}

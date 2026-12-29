@@ -1,0 +1,9 @@
+id,covers,steps and expected result
+T1,REQ-01,"Order delivered 29 days ago: return can start. 31 days ago: it cannot."
+T2,REQ-02,"Choose Other, leave the text empty: Next stays active."
+T3,REQ-03,"Choose Damaged, add no photo: Next stays inactive."
+T4,REQ-04,"Order paid by card: refund to the same card."
+T5,REQ-05,"Summary shows item price minus shipping costs."
+T6,REQ-06,"Email with label arrives within 15 minutes."
+T7,REQ-08,"Final sale item: cannot be selected, reason is shown."
+T8,REQ-10,"Exchange for another size."

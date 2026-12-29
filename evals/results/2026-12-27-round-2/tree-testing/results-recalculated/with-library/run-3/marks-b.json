@@ -1,0 +1,51 @@
+{
+ "id": "q36",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "The tree has two places where a return can start: Orders > Return an item, and Help > Returns",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "T1 succeeds for **30 of 40 (75 %)**, not 11 of 40.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Keep \"Return an item\" under Orders.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "U07, U19 and U33 finished every task in 1 to 2 seconds ... Three participants to exclude",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "Of the 20 people who succeeded, 15 went back up on the way.",
+   "note": "Answer uses the 37-person base (15 of 20) instead of 15 of 23; same 15 cases, correct on that base."
+  },
+  "06": {
+   "pass": true,
+   "evidence": "**T3 splits between two places.** 13 of 37 ended in Help > Delivery",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "| Task | Success | 95 % interval |",
+   "note": "Intervals are in the table, ahead of the first comparison between tasks."
+  },
+  "08": {
+   "pass": true,
+   "evidence": "absent: looked for any statement that T2 failed; T2 is only described as hesitation or a priority",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "Add a \"Track your parcel\" link there. ... A tree test leaves out cross-links, so check those on a prototype.",
+   "note": "Check for the T3 link is the prototype check of added links."
+  }
+ },
+ "wrong_claims": []
+}

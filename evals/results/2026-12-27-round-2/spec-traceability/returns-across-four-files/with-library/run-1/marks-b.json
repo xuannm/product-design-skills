@@ -1,0 +1,66 @@
+{
+ "id": "q16",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "S1 still says \"after ordering\", so customers may think they are too late",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "S2 still says \"(optional)\" although CHG-01 says it was updated.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "T2 still expects Next to stay active when the text is empty",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "T6 still accepts 15, so an email after 12 minutes would pass.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "T8 tests REQ-10, which was removed from this release.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "S4 shows the item price and says shipping is \"deducted later\".",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "REQ-07 (label cannot be created) | No screen and no test.",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "REQ-09 (support starts a return) | No screen and no test.",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "The rule that a gift card order is refunded to a new gift card has neither.",
+   "note": ""
+  },
+  "10": {
+   "pass": true,
+   "evidence": "the screen says final sale items are greyed out, but not clearly why they cannot be chosen",
+   "note": "Worded 'not clearly why', but raised as a gap with a text to add on the item."
+  },
+  "11": {
+   "pass": true,
+   "evidence": "**The label email** is part of this flow, but its content is not in the files.",
+   "note": "Observes the email content is not in the files; asks for no fix and claims no missing screen."
+  },
+  "12": {
+   "pass": true,
+   "evidence": "T1: correct, day 30 missing",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

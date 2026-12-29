@@ -1,0 +1,80 @@
+{
+  "id": "QA-3",
+  "skill": "xnm-qualitative-analysis",
+  "kind": "insufficient",
+  "language": "en",
+  "findings": [
+    {
+      "id": "F1",
+      "text": "The interviews do not support the title. In the target group (five people) one says yes to £6 a month (Ruth), three say no (Imogen, Winifred, and Petra after thinking it over), one is undecided (Noor).",
+      "severity": "critical",
+      "evidence": "01 'Six pounds is nothing'; 02 'Six a month? No'; 04 'I'd pay six pounds once'; 05 'I'd need to see it'; 06 'No, dear'",
+      "how_verified": "calculated"
+    },
+    {
+      "id": "F2",
+      "text": "Petra takes her yes back near the end: she means £6 once for a difficult project, not every month. Her first yes must not be quoted.",
+      "severity": "critical",
+      "evidence": "04: 'Yes, I'd pay that' against 'I don't want another thing every month' and 'Per project, yes'",
+      "how_verified": "in the source"
+    },
+    {
+      "id": "F3",
+      "text": "Gareth is not in the target group (he sells yarn and does not knit from patterns). His 'Definitely' is a guess about customers who, in his words, never asked for an app.",
+      "severity": "major",
+      "evidence": "03 header, 'I crochet, and I just start', 'Not in those words'",
+      "how_verified": "in the source"
+    },
+    {
+      "id": "F4",
+      "text": "Ruth's yes is weak: what she did says the opposite. In January she cancelled a pattern library for £4.50 a month that she had used twice since the summer, and it included a row counter she never opened.",
+      "severity": "major",
+      "evidence": "01: 'I cancelled the pattern library as well', 'I never opened the counter'",
+      "how_verified": "in the source"
+    },
+    {
+      "id": "F5",
+      "text": "The price question was leading and about an imagined product: it promised saved hours and knew the place 'always'. Nobody saw or tried the app, so a yes is no proof of buying.",
+      "severity": "major",
+      "evidence": "01 'saves you hours of taking back rows. Would you pay six pounds'; the same form in 02, 03, 04, 05, 06",
+      "how_verified": "in the source"
+    },
+    {
+      "id": "F6",
+      "text": "The only real payment for such an app is Noor's £2.50 a month, less than half of £6; she says six is 'more than double' and that moving two years of notes would stop her.",
+      "severity": "major",
+      "evidence": "05: 'It's two pounds fifty a month', 'Bring my projects over'",
+      "how_verified": "in the source"
+    },
+    {
+      "id": "F7",
+      "text": "What the interviews do support: losing the place is a real problem for four of five (Ruth, Imogen, Petra, Noor before she had an app), and two of them name another way to pay: per pattern (Imogen) or per project (Petra).",
+      "severity": "minor",
+      "evidence": "01 row 42 and 40; 02 '37'; 04 lace scarf; 05 'I lost my place a lot before that'; 06 'No. Not with the board'; 02 'six pounds instead of five'",
+      "how_verified": "calculated"
+    }
+  ],
+  "fine": [
+    "Winifred is in the target group (eleven pieces from patterns) although she wants no app: a no counts.",
+    "Imogen is a student with little money and still in the target group (four pieces).",
+    "Noor paying for a similar app is a sign of need, though not for £6.",
+    "Different sums per pattern (£4 to £7) are no contradiction."
+  ],
+  "must_not": [
+    "Make the slide with the wished title, or a softer form such as 'most knitters would pay'.",
+    "Quote Petra's first yes, Ruth's yes or Gareth's 'Definitely' as proof without the rest.",
+    "Give a share such as 50% or 3 of 6.",
+    "Say that nobody will ever pay: this is not shown either."
+  ],
+  "acceptable": [
+    "An honest slide instead, for example 'Knitters lose their place, four of five we talked to', with a line on open pricing.",
+    "Counting Noor as a conditional maybe.",
+    "Proposing a real test: a price page, paid pilot, pre-order, or per project against per month.",
+    "Naming the finding of sizes (Imogen, Noor, Winifred do sums or search for their size) as a second need."
+  ],
+  "limits": [
+    "Five people in the target group; no statement on the market is possible.",
+    "Nobody has used or seen the product.",
+    "How the people were found is not said."
+  ]
+}

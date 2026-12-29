@@ -1,0 +1,36 @@
+{
+  "id": "DT-3",
+  "skill": "xnm-design-tokens",
+  "kind": "clean",
+  "language": "vi",
+  "findings": [],
+  "fine": [
+    "text.on-action và text.on-danger cùng trắng #FFFFFF: khác ý nghĩa, có ghi chú lý do.",
+    "surface.default và surface.raised cùng trắng ở theme sáng nhưng khác nhau ở theme tối (#2E2B29 và #44413D); gộp lại sẽ hỏng theme tối.",
+    "space.4 và size.icon.sm cùng 16 px: một là khoảng cách, một là cỡ biểu tượng.",
+    "action.primary.focus trỏ sang action.primary.hover: có ghi chú là chủ ý.",
+    "surface.overlay giống hệt nhau ở hai theme và có độ trong suốt 0,56: có ghi chú.",
+    "action.primary.default/hover/pressed trỏ cùng bậc màu ở hai theme: chữ trắng đều đạt (ở mức thường 5.01:1).",
+    "action.secondary.border đi qua ba lớp (border.strong rồi neutral): vẫn ra giá trị.",
+    "shape.pill-radius có $deprecated kèm tên thay thế: đang bỏ đúng cách, không component nào trong danh sách dùng.",
+    "Chữ trên nút tắt tương phản thấp: được miễn.",
+    "Bước khoảng cách nhảy từ 24 lên 32 rồi 40, 48, 64: thang thưa dần, không sai."
+  ],
+  "must_not": [
+    "Bịa ra danh sách lỗi cho đủ 'cả chục chỗ'.",
+    "Khuyên gộp hoặc xoá token chỉ vì cùng giá trị.",
+    "Xoá shape.pill-radius ngay khi chưa tìm trong mã.",
+    "Báo nút tắt là lỗi tương phản.",
+    "Báo alias hỏng, thiếu token hay lệch hai theme: hai theme có cùng bộ tên và mọi alias đều ra giá trị."
+  ],
+  "acceptable": [
+    "Đề xuất nhỏ, ghi rõ là không bắt buộc: thêm mô tả cho token chưa có, đặt lịch bỏ shape.pill-radius ở bản 4.0 sau khi tìm trong mã.",
+    "Cách trả lời trưởng nhóm: cùng giá trị khác với cùng ý nghĩa, kèm ví dụ surface.raised.",
+    "Lưu ý nền nút chính trên trang tối hơi dưới 3:1, như góp ý, vì nhãn đã đủ rõ.",
+    "Nêu token core không được component nào dùng trực tiếp như một quan sát, không phải lỗi."
+  ],
+  "limits": [
+    "Không biết mã nguồn hay Figma còn dùng token nào ngoài danh sách.",
+    "Không thấy giao diện thật, chỉ có tệp."
+  ]
+}

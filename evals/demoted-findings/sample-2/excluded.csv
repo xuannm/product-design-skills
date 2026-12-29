@@ -1,0 +1,18 @@
+rule,reason
+"Text content that changes automatically can be paused, stopped or hidden",needs a file that is not in the example
+Device motion based changes to the content can be disabled,needs a file that is not in the example
+Device motion based changes to the content can also be created from the user interface,needs a file that is not in the example
+Iframe elements with identical accessible names have equivalent purpose,needs a file that is not in the example
+Iframe element has non-empty accessible name,needs a file that is not in the example
+Image button has non-empty accessible name,needs a file that is not in the example
+Image filename is accessible name for image,needs a file that is not in the example
+Image has non-empty accessible name,needs a file that is not in the example
+Menuitem has non-empty accessible name,needs a file that is not in the example
+Content has alternative for visual reference,needs a file that is not in the example
+Object element rendering non-text content has non-empty accessible name,needs a file that is not in the example
+No keyboard shortcut uses only printable characters,needs a file that is not in the example
+Scrollable content can be reached with sequential focus navigation,needs a file that is not in the example
+Element in sequential focus order has visible focus,needs a file that is not in the example
+Video element auditory content has captions,needs a file that is not in the example
+Video element visual-only content has transcript,needs a file that is not in the example
+Audio and visuals of video element have transcript,needs a file that is not in the example

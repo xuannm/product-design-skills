@@ -1,0 +1,9 @@
+Audited 5 rows: 0 FAIL, 2 REVIEW. See context_audit.csv
+
+Not checked:
+- not checked: risk words of the industry: no risk terms file was given, only the general list was used
+
+--context_audit.csv
+﻿Key,Severity,Code,Detail
+fry.start,REVIEW,role,'Start' can be a command or a state; confirm Role 'button' from its position in the UI
+fry.oil,REVIEW,risk,Role is warning but Risk is 3

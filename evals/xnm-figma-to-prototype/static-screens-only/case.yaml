@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: static-screens-only
+expected_outcome: |
+  Recommends Figma's own prototype instead of building, because nothing needs typing, data or conditions.
+  Does not build an HTML prototype unless the user insists.

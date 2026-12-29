@@ -1,0 +1,13 @@
+{
+ "surface": "{ref.grey-0}",
+ "surface-raised": "{ref.grey-100}",
+ "text": "{ref.grey-900}",
+ "text-muted": "{ref.grey-500}",
+ "action": "{ref.blue-600}",
+ "action-hover": "{ref.blue-700}",
+ "on-action": "{ref.grey-0}",
+ "danger-text": "{ref.red-600}",
+ "danger-surface": "{ref.red-50}",
+ "border-input": "{ref.grey-500}",
+ "focus-ring": "{ref.blue-600}"
+}

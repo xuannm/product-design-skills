@@ -1,0 +1,139 @@
+---
+name: xnm-state-machine-model
+description: "Model the life cycle of one business object (an order, a request, an account) as a UML state machine with a state-by-event table. Use when an object has statuses or people disagree about what can happen when. Not for what the object is (use xnm-domain-model), the order of steps across roles (use xnm-business-process-model) or the states of a screen in a spec (use xnm-spec-writer)."
+---
+
+# State-Machine Model
+
+Use when one kind of object moves through statuses and the rules about what may happen in each status are scattered or disputed. One object, one diagram, one table.
+
+## Industry
+This skill carries no industry knowledge. Read the industry or topic from the request (`--fintech`, `--privacy`, `Industry: health`, or the product described; several may be named). For each, find the pack skill `xnm-<industry>-pack`, or a pack file the user attached, and read its `references/xnm-state-machine-model.md`; if the pack has no such file, read its `references/domain-brief.md`. Apply the pack on top of this skill: the stricter rule wins and each problem is reported once. Name the packs applied in the report. With no pack, run as written, say so, and list what a specialist should still check. Ask once if the industry is unclear and would change the result.
+
+## The answer
+- The reader wants the result, not the method. Start with the result and what to do first, in the user's language and in the form they asked for: a list, a message, a slide, a file.
+- The template of this skill is for a full report. Use it as it is when a report is asked for or several people will work from it. Otherwise give its content and leave out parts that are empty, repeat the request or only show the work done.
+- When nothing is wrong, say so plainly. A check that would be good to have is optional and does not hold up a yes.
+- Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not be judged.
+
+## Inputs
+- The object to model, from the `xnm-domain-model` or named by the user.
+- Sources that mention its statuses: requirements, the process model, existing status fields, screens, support cases.
+
+## Method
+1. **Choose one object** and say whose point of view the states take (the business's view of an order, not each system's).
+2. **Find the states.** A state is a condition the object stays in for some time, in which it reacts differently to events than in other states. Name each with an adjective or past participle ("Requested", "Approved", "Paid"). Test: can you finish the sentence "the refund is …"? An activity ("Checking") is a state only if the object waits in it.
+3. **Mark the start and the ends.** One initial state. Final states are those from which nothing more happens; name each ("Paid", "Refused"), since a business usually cares which end was reached.
+4. **Find the events**: what makes the object change state. An event is something that happens at a moment: an action by an actor, a message from a system, a time passing ("14 days without an answer"). Name it from the outside ("customer cancels"), not as a button label.
+5. **Write each transition** as `event [guard] / action`:
+   - guard: a condition that must be true for this transition to fire; two transitions for the same event from the same state must have guards that cannot both be true;
+   - action: what happens because of the transition (a message sent, an amount released).
+6. **Fill the state-by-event table**: rows are states, columns are events, each cell is the next state, "ignored", "not possible" or "not decided". This table is the point of the exercise: the empty cells are the questions nobody has asked. Do not fill a cell from your own assumption; write "not decided" and list it.
+7. **Check with the process and the use cases**: each transition is caused by a step or a use case, and each use case that changes the object appears as an event.
+8. **Draw**, look at the result, and correct it.
+
+## Drawing the diagram
+Read `references/diagram-style.md` first.
+
+**Where code can run**, write the machine as JSON and draw it with `scripts/state_diagram.py`. By default it draws a portrait diagram that fits a tall page or a phone screen: the normal path runs in one straight line from top to bottom, exceptions branch off to its side, and the lines are routed at right angles. Add `"orientation": "landscape"` to read from left to right, when the user asks for it or for a slide:
+```json
+{
+  "title": "Refund: life cycle",
+  "subtitle": "Business view · v0.2 · 2026-01-15",
+  "states": [
+    {"id": "requested", "name": "Requested"},
+    {"id": "approved", "name": "Approved"},
+    {"id": "paid", "name": "Paid", "final": true},
+    {"id": "failed", "name": "Failed", "exception": true},
+    {"id": "refused", "name": "Refused", "final": true, "exception": true}
+  ],
+  "initial": "requested",
+  "transitions": [
+    {"from": "requested", "to": "approved", "label": "agent approves [within 30 days]"},
+    {"from": "approved", "to": "paid", "label": "payment confirmed"},
+    {"from": "requested", "to": "refused", "label": "agent refuses [outside policy]"},
+    {"from": "approved", "to": "failed", "label": "payment rejected"},
+    {"from": "failed", "to": "approved", "label": "agent retries [fewer than 3 attempts]"},
+    {"from": "failed", "to": "refused", "label": "agent gives up"}
+  ]
+}
+```
+`python scripts/state_diagram.py machine.json machine.svg`. List the transitions of the normal path first: they set the straight line. `"final": true` adds the end marker after a state; `"exception": true` draws a failure state with a dashed red outline; a transition from a state to itself is drawn as a loop. Each line has its own point on the side of a state, so a line going in and a line going out are never drawn as one. A name too long for its state stops the script with a message, and the script warns when a label could not be placed clear of everything: shorten the labels or split the diagram. Open the SVG (or convert it to PNG) and look at it before delivering: no label may sit on a line it does not belong to, and the normal path must read top to bottom.
+
+**Where no code can run**, give the same machine as a Mermaid state diagram with the shared theme:
+```mermaid
+stateDiagram-v2
+  direction TB
+  [*] --> Requested : customer asks for a refund
+  Requested --> Approved : agent approves [within 30 days]
+  Requested --> Refused : agent refuses [outside policy]
+  Approved --> Paid : payment confirmed
+  Approved --> Failed : payment rejected
+  Failed --> Approved : agent retries [fewer than 3 attempts]
+  Failed --> Refused : agent gives up
+  Paid --> [*]
+  Refused --> [*]
+```
+- Every arrow carries its event; a guard goes in square brackets; keep labels to a few words and put long conditions in the table.
+- At most about 10 states. Where a group of states shares the same exits (for example every open state can be cancelled), say so in a note and in the table instead of drawing one arrow per state.
+
+## Check the machine
+The same JSON file can be checked before anyone reviews the picture: `python scripts/flow_check.py machine.json`. It reports, as errors, a state that cannot be reached, a state with no way out that is not final, a state from which no end can be reached, a failure state with no way back, two transitions for one event that can both apply, and a transition without an event; and, as points to review, guards that must be checked to exclude each other and listed events that a state neither answers nor ignores. After the findings it prints one state-by-event table (states as rows, events as columns, each cell the next state, `ignored` or `?`) and gives the number of `?` cells: those are the cases nobody has decided (STM-06). Last, it lists every transition it took for a timeout because of its wording, so that a wrong reading can be seen and corrected with `"timeout": true`. A check that could not run is printed under "Not checked" with the reason: copy those lines into the report, never count them as passed. Optional fields make it stricter:
+
+| Field | Where | Effect |
+|---|---|---|
+| `"events": ["connection lost"]` | top level | Every state must answer each of these events, or list it in its `"ignores"` |
+| `"waits": true` | a state | The state waits for a person, so it needs a transition to another state for a timeout or no response |
+| `"timeout": true` | a transition | Marks the transition as the timeout. This is the reliable way. Without it the label is read: words such as "times out" or "does not respond", or "after 10 s" with a unit of time, in the event or the guard; "after 2 taps" is not a timeout |
+| `"feedback": "banner + chime"` | a transition | What tells the user that the state changed |
+| `"require_feedback": true` | top level | Every change of state must name its feedback; a silent change is an error |
+
+The script checks structure only. It cannot know whether a guard is right, whether two guards really exclude each other, whether a missing transition matters, or whether a timeout written in other words is one (mark it with `"timeout": true`): go through each line with the people who know the object. Without a tool that runs code, do the same checks by hand on the state-by-event table.
+
+## Checks
+| Code | Check | Level |
+|---|---|---|
+| STM-01 | The diagram models one object from one point of view, and says which | M |
+| STM-02 | Every state is a condition the object rests in, named with an adjective or past participle; no state is an action or a screen | M |
+| STM-03 | Exactly one initial state; every state can be reached from it | C |
+| STM-04 | Every state has a way out or is marked as final; final states are named | C |
+| STM-05 | Every transition has an event; two transitions for one event from one state have guards that exclude each other and together cover every case | C |
+| STM-06 | The state-by-event table is complete: every cell is a next state, "ignored", "not possible" or "not decided" | M |
+| STM-07 | No cell was filled from assumption; undecided cells are listed as questions with who decides | C |
+| STM-08 | Time-based events are included (expiry, reminders, timeouts) | M |
+| STM-09 | The diagram has been looked at after drawing, and follows `references/diagram-style.md` | M |
+
+## Weak and strong
+| | Weak | Strong |
+|---|---|---|
+| State | "Check refund", "Refund screen" | "Requested", "Approved", "Paid" |
+| Transition | An arrow with no label | "payment rejected" from Approved to Failed, action: notify the agent |
+| Guards | Two arrows "agent decides" from Requested | "agent approves [within 30 days]" and "agent refuses [outside policy]"; what if the agent approves outside 30 days is listed as not decided |
+| Dead end | "Failed" with no arrow out | "Failed → Approved: agent retries [fewer than 3 attempts]" and "Failed → Refused: agent gives up" |
+| Table | No table | Cell (Paid, customer cancels) = "not decided: can a paid refund be reversed? Owner: finance lead" |
+
+## Output
+```
+# State machine – <object> – v<n> – <date>
+Point of view: … · Sources: …
+
+## Diagram
+<the SVG or PNG file, or the Mermaid source>
+
+## States
+| State | Meaning | Who can see it and under what label | Final? |
+
+## Transitions
+| From | Event | Guard | Action | To | Source |
+
+## State-by-event table
+| State \ Event | <event 1> | <event 2> | … |
+
+## Not decided
+| # | State · event | Question | Who decides |
+```
+The states and transitions feed the state section of `xnm-spec-writer`, the status wording in `xnm-ux-writing`, and the cases of `xnm-abnormal-case-finder`.
+
+---
+
+© 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

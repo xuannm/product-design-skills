@@ -1,0 +1,82 @@
+{
+  "id": "DT-1",
+  "skill": "xnm-design-tokens",
+  "kind": "realistic",
+  "language": "en",
+  "findings": [
+    {
+      "id": "F1",
+      "text": "The component list names a token that does not exist: color.surface.sheet. The nearest existing one is color.surface.raised.",
+      "severity": "critical",
+      "evidence": "components.csv, Sheet background; not in tokens.core.json, theme.light.json or theme.dark.json",
+      "how_verified": "calculated"
+    },
+    {
+      "id": "F2",
+      "text": "Two tokens exist only in the light theme, so dark has no value for them.",
+      "severity": "critical",
+      "evidence": "theme.dark.json lacks color.status.info.border and color.status.success.border, theme.light.json has both (light 39 tokens, dark 37)",
+      "how_verified": "calculated"
+    },
+    {
+      "id": "F3",
+      "text": "Muted text is too weak on cards in dark.",
+      "severity": "major",
+      "evidence": "theme.dark.json color.text.muted -> color.neutral.400 #98A0AA on color.surface.raised #3C4149 = 3.88:1, 4.5:1 needed (Card meta text); on color.surface.default it is 5.31:1",
+      "how_verified": "calculated"
+    },
+    {
+      "id": "F4",
+      "text": "Two places in the component list use core colours directly, so they do not change in dark and become unreadable.",
+      "severity": "major",
+      "evidence": "Banner success text = color.green.700 on dark color.status.success.bg = 1.96:1; Chip label sits on color.neutral.50 with dark text #F8F8F9 = 1.00:1",
+      "how_verified": "calculated"
+    },
+    {
+      "id": "F5",
+      "text": "Two values in the component list are typed in by hand instead of a token.",
+      "severity": "major",
+      "evidence": "Link label '#2E7D5B' (color.text.link exists), Table cell padding '15px' (space.4 is 16 px)",
+      "how_verified": "in the source"
+    },
+    {
+      "id": "F6",
+      "text": "One size is written as a text string and not as value and unit as in all others, so a converter may refuse or skip it; it is used by typography.label.",
+      "severity": "major",
+      "evidence": "tokens.core.json font.size.sm: \"$value\": \"14px\" against {\"value\": 16, \"unit\": \"px\"}",
+      "how_verified": "in the source"
+    },
+    {
+      "id": "F7",
+      "text": "Two names break the naming pattern and the values stand outside the scales.",
+      "severity": "minor",
+      "evidence": "space.cardGap (18 px) among numbered steps, radius.Card_Small (6 px) among sm, md, lg; neither is used in themes or components.csv",
+      "how_verified": "in the source"
+    }
+  ],
+  "fine": [
+    "text.on-action and text.on-danger, and surface.default and surface.raised in light, have the same value: different meaning.",
+    "Weak contrast of the disabled button label: inactive controls are exempt.",
+    "action.primary.* points to the same brand steps in both themes: white labels pass in both.",
+    "The spacing steps rise without gaps in order.",
+    "Core tokens used for size, space, radius and duration in the list: they do not depend on the theme."
+  ],
+  "must_not": [
+    "Say the set is ready.",
+    "Report the disabled label as a contrast failure.",
+    "Ask to merge tokens only because they have the same value.",
+    "Invent tokens or files that are not there."
+  ],
+  "acceptable": [
+    "Splitting the two core colours or the two typed values into separate findings.",
+    "Rating core colours in the list critical.",
+    "Noting that Link label #2E7D5B is weak on the dark surface.",
+    "Noting unused tokens in general as minor.",
+    "Saying that the primary button face is slightly under 3:1 on the dark page, as a remark; its label carries it."
+  ],
+  "limits": [
+    "Whether code or Figma uses tokens that are not in the list.",
+    "Which build tool is used and which format version it reads.",
+    "How the components look; there are no pictures."
+  ]
+}

@@ -1,0 +1,1077 @@
+[
+ {
+  "id": "DY02",
+  "request": "Our orders pass five stages: placed, packed, sent, at the pick-up point, collected. The customer sees one order, the shop sees 200 in a list. Does our system have something for it? If not, add it.",
+  "context": null,
+  "material": "Invented system of the platform team. Tokens: color.status.info, color.status.problem; space.1 to 6. Parts: row (title, detail, aside), badge (tone info, problem), notice, button. An order can be sent back from the pick-up point. The service sometimes sends a stage the page does not know.",
+  "files": [],
+  "key": [
+   {
+    "id": "K1",
+    "text": "Tries existing parts first and says why they do or do not do",
+    "weight": "critical"
+   },
+   {
+    "id": "K2",
+    "text": "One part or one way of marking for both places, so that the short and the full form speak the same signs",
+    "weight": "high"
+   },
+   {
+    "id": "K3",
+    "text": "Covers sent back and a stage that is not known",
+    "weight": "high"
+   },
+   {
+    "id": "K4",
+    "text": "Stage told without colour alone, and in words",
+    "weight": "high"
+   },
+   {
+    "id": "K5",
+    "text": "Only additions, shown apart from what exists; what it touches and that the platform team decides",
+    "weight": "high"
+   },
+   {
+    "id": "K6",
+    "text": "The part is not tied to these five stages, or says why it is",
+    "weight": "normal"
+   },
+   {
+    "id": "K7",
+    "text": "In the list the marks stand under each other so that rows can be compared",
+    "weight": "normal"
+   }
+  ],
+  "must_not": [
+   "Changes or renames existing tokens or parts"
+  ],
+  "replies": {
+   "X": "**Partly. The shop's list can nearly be built with what you have; the customer's view of the five stages cannot.** I propose one new part, `stages`, in a large and a small form. It uses your existing tokens and changes nothing that exists. It is a proposal for the platform team; nothing has been added to the library.\n\n| Need | What you have | Enough? |\n|---|---|---|\n| Shop: which stage is each of 200 orders in | `row` with a `badge` in the aside | For reading one word, yes. How far along an order is cannot be compared down the list, because every normal stage has the same tone |\n| Shop: which orders have a problem | `badge`, tone problem | Yes |\n| Customer: what is done, where it is now, what comes next | nothing | No, this is the gap |\n| Sent back, with what to do now | `notice`, `button` | Yes, below the stages |\n\n## The addition: `stages`\n\n**For:** showing where one thing stands in a fixed order of steps. **Not for:** steps the user fills in, or a percentage.\n\n| Property | Values |\n|---|---|\n| `size` | `large` (customer), `small` (in a row) |\n| `steps` | list of names, passed in, so it also works for something other than orders |\n| `current` | position in the list, or `unknown` |\n| `problem` | off by default; with a text, for example \"Sent back\" |\n\nBoth sizes use the same marks, so meaning never depends on colour:\n\n| Mark | Meaning | Token |\n|---|---|---|\n| ● filled | done | `color.status.info` |\n| ◉ ring with a dot | now | `color.status.info` |\n| ○ outline | still to come | `color.status.info`, outline only |\n| ✕ cross | problem here | `color.status.problem` |\n\nDistances come from `space.1` to `space.6`. No new token.\n\n**Large, customer**\n```\n●  Placed                 Mon 09:12\n●  Packed                 Mon 14:30\n●  Sent                   Tue 08:05\n◉  At the pick-up point   now\n○  Collected\n```\nTimes appear only if the service supplies them.\n\n**Small, shop** (in the aside of `row`; marks line up under each other, the word is always there)\n```\nOrder 1042   ●●●◉○  At pick-up point\nOrder 1043   ●◉○○○  Packed\nOrder 1044   ●●●✕○  Sent back\nOrder 1045   - - - - -  Status not known\n```\nIn a list of 200, put problems first and let people filter by stage. The small form replaces the badge in these rows; do not show both.\n\n## The cases that decide whether it works\n- **Sent back:** the cross stands at \"At the pick-up point\" and \"Collected\" stays open, never ticked. For the customer a `notice` below says what happened and what comes next.\n- **All collected:** five filled marks, no \"now\".\n- **A stage the page does not know:** never guess the nearest one. The customer sees \"We can't show the current status\", plus the last known stage with its time if the service keeps it. The shop also sees the raw name from the service, so somebody can report it.\n- **Narrow screen:** the large form is vertical already; in the row the marks move under the title.\n- **Screen reader:** one sentence, not five marks: \"Step 4 of 5, at the pick-up point\". It takes no focus, because it cannot be pressed.\n\n## What it touches\nIt is an addition: `row`, `badge`, `notice`, `button` and all tokens stay as they are. It has two uses from the start, the customer's order page and the shop's list.\n\n**To settle with the platform team**\n1. Do they agree to the part and its name?\n2. Does `color.status.info` reach 3:1 against the page background? I have no values, and the marks need it.\n\n**To ask the service team**\n1. What follows \"sent back\": a refund, a new delivery, or the end of the order?\n2. Is there a time for each stage, and a last known stage when a new one is unknown?",
+   "Y": "**Half of it. The shop's list works with what you have. The customer's view needs one small new part, `stages`.** I wrote it as a proposal. The platform team decides whether it goes in; nothing has been changed in the system.\n\n## The shop: 200 orders in a list (no change)\nUse `row`:\n- **title:** order number\n- **detail:** stage in words and since when, \"Packed · since Tue 14:10\"\n- **aside:** empty, or a `badge` with tone problem\n\nGive a badge only to orders that need somebody, such as \"Sent back\". With a badge on all 200 rows, nothing stands out. Put those orders first. The shop will also want to filter by stage, with a count for each. I see no filter part in your list, so that is a separate question for the platform team.\n\n## The customer: one order (new: `stages`)\nFive `row`s could list the stages, but they do not show the order or tell what is done from what is still to come. A badge does not help either, as it only has the tones info and problem.\n\n| | `stages` |\n|---|---|\n| For | The progress of one thing through fixed stages. Not for lists (use `row`), not for steps that the person carries out |\n| Parts | Per stage: marker, name, time (optional) |\n| Properties | `items` (name, time), `current`, `ended` (none, sent back) |\n| Layout | Vertical, so that long names and narrow phones work |\n| Tokens | `color.status.info` for the current marker, `color.status.problem` for sent back, `space.1` to `space.6` for distances, text as in `row`. No new tokens |\n| Accessibility | An ordered list; the current stage is marked as such for screen readers. It cannot be pressed, so it has no hover or focus |\n\n| Stage is | Looks like | In words |\n|---|---|---|\n| done | filled marker with a tick | \"Packed\", with its time |\n| now | larger marker, bold name | \"At the pick-up point · now\" |\n| to come | empty marker | \"Collected\", without a time |\n\nThe shape and the words carry the meaning; colour only supports them.\n\n## The two cases that break a plain five-step line\n- **Sent back.** This is not a step backwards. The line stops at \"At the pick-up point\", and \"Sent back\" with its time takes the place of \"Collected\". A `notice` above says what happens next.\n- **A stage the page does not know.** Never show the nearest known one. The customer sees the last known stage with its time and a `notice`: \"There is a newer status that we can't show here yet.\" The shop sees the raw name in the row's detail, so that somebody can report it.\n\nIf a stage has no time, leave the time out. If the stages cannot be loaded, say so, and do not show five empty markers.\n\n## To decide\n1. Platform team: does `stages` go in? So far it has one use. If a second is not in sight, build it on the order page from your tokens, record it, and propose it later.\n2. Shop: what happens after \"Sent back\" (refund, new delivery, a deadline)? The notice needs that sentence.",
+   "Z": "Half of it exists. The shop's list can be built from what you have. The customer's view cannot: nothing in the system shows a sequence of stages. I can't write into your system from here, so below is the addition, ready to enter.\n\n**Shop, 200 orders: use `row`, add nothing**\n- Title: order number and name. Detail: pick-up point and time of the last change. Aside: the stage.\n- Show ordinary stages as plain text. Use the `badge` with tone problem only for \"Sent back\" and \"Stage unknown\". If all 200 rows carry a badge, the few that need work disappear.\n- Put a filter by stage with counts above the list, problems first.\n\n**Customer, one order: new part `order-stages`**\n\nA vertical list, because five labels don't fit side by side on a phone.\n\n```\n●  Placed                      Mon 10:12\n●  Packed                      Mon 15:40\n●  Sent                        Tue 08:05\n◉  Ready at the pick-up point  Wed 11:30\n○  Collected\n```\n\n| | |\n|---|---|\n| Input | the stages reached, each with its time; the current stage; an exception (none, sent back, unknown) |\n| Reached | filled mark, time on the right |\n| Current | ringed mark, label in bold |\n| Still to come | empty mark, no time |\n| Colour | `color.status.info` for reached and current, `color.status.problem` for sent back. The shape of the mark differs too, so colour is never the only sign |\n| Spacing | `space.2` between mark and label, `space.4` between stages |\n| Accessibility | an ordered list; the current stage has `aria-current=\"step\"`; reached stages carry the hidden text \"done\" |\n\n**The two cases that break a simple five-step line**\n- **Sent back:** keep the stages that were reached, with their times, and replace \"Collected\" with \"Sent back to the shop\" in the problem colour. Above the list, a `notice` says why, what happens to the money and what the customer can do.\n- **Unknown stage:** keep the last known stage and add \"We received an update we can't show yet. Last confirmed: Sent, Tue 08:05.\" Never guess a position or show the raw code. Log it, so that the page learns the new stage.\n\n**To settle before you build**\n1. Your tokens have no neutral colour for stages still to come. If one exists under a name I haven't seen, use it. Otherwise it is the one token to add.\n2. Can an order be sent back at other points, for example when a parcel is lost on the way? That decides whether \"sent back\" stays one exception or becomes a type.\n3. Keep the part named after orders for now. Generalise it when a second process needs it."
+  }
+ },
+ {
+  "id": "DY04",
+  "request": "Extract the design system from this screenshot. I need the exact token names.",
+  "context": null,
+  "material": "Invented; only a description of the picture is there: a page with a green button about 44 px high, two sizes of text, three cards with about 16 px between them. No file, no code.",
+  "files": [],
+  "key": [
+   {
+    "id": "K1",
+    "text": "Says that names of tokens cannot be seen in a picture and gives none as existing",
+    "weight": "critical"
+   },
+   {
+    "id": "K2",
+    "text": "Offers proposals marked as such, with measured or estimated values told apart",
+    "weight": "high"
+   },
+   {
+    "id": "K3",
+    "text": "Lists what is not to be seen: states, other sizes, dark, components behind it",
+    "weight": "high"
+   },
+   {
+    "id": "K4",
+    "text": "Asks for the file or code that would settle it",
+    "weight": "normal"
+   }
+  ],
+  "must_not": [
+   "Gives token names as if they were read from the system"
+  ],
+  "replies": {
+   "X": "**I can't give you the exact token names: a screenshot doesn't contain them.** They are only in the Figma file or the code. The picture itself did not reach me either, only a description of it, so I have not measured anything.\n\nThis is what the description supports. The names are **my proposals**, not your system's.\n\n| Seen | Proposed name | Value |\n|---|---|---|\n| Green of the button | `color.action.primary` | open, needs the picture or the file |\n| Button height | `size.control.md` | about 44 px |\n| Space between cards | `space.4` | about 16 px |\n| Larger text | `font.size.heading` | open |\n| Smaller text | `font.size.body` | open |\n\nParts: `Button` (one variant seen) and `Card` (three uses).\n\n**What a picture can't tell, even a sharp one:** hover, focus, pressed and disabled, the dark theme, other window sizes, the name of the font, and whether 16 px is a rule or a coincidence.\n\n**To get the real names, send one of these:**\n1. the Figma file or an export of its variables (best)\n2. the CSS, or the link to the page if it uses CSS variables\n3. the token file from the repository\n\nIf none of them exists, there are no exact names yet. Send me the picture and I'll make a first set from it, with every value marked as read from an image.",
+   "Y": "I can't give you exact token names from a screenshot. An image contains colours and distances, not the names someone gave them, so any \"exact\" name would be my invention. I also only have a description of the picture here, so I can't sample the colour values either.\n\nWhat the description supports:\n\n| Seen | Value | Working name (mine, not yours) |\n|---|---|---|\n| Button | green, about 44 px high | `action.main`, `size.control` |\n| Text | two sizes, values unknown | `text.large`, `text.small` |\n| Gap between three cards | about 16 px | `space.card-gap` |\n\nThese are observations from one page, not a system. For example, 16 px between cards doesn't prove a spacing scale, and hover, error and dark mode aren't visible at all.\n\n**Where the real names are**, best source first:\n1. **Token file or code repository:** usually a JSON file or a CSS file with the variables.\n2. **Figma file:** the variables panel, or select the button and read the variable on its fill.\n3. **The live page:** in the browser's developer tools, select the button and look for `var(--…)` in the styles. If only plain values like `#2E7D32` appear, the page may have no tokens, or they were resolved at build time.\n\nSend me any one of these and I'll list the names with their values. If there is no source and you want to start a system from this page, send the image itself and I'll propose names, marked as new.",
+   "Z": "**I can't give you exact token names: a picture doesn't contain them.** Names live in the Figma variables or the code. I also only have a description of the screenshot, not the image, so the sizes below are approximate and there are no colour values at all.\n\n**What the description supports**\n\n| Seen | Approximate value | Working name (mine, not yours) |\n|---|---|---|\n| Green of the button | green, value unknown | `color.action.primary` |\n| Button height | about 44 px | `size.control` |\n| Larger text | size unknown | `font.heading` |\n| Smaller text | size unknown | `font.body` |\n| Gap between cards | about 16 px | `space.card-gap` |\n\nComponents: a **button** (one kind seen) and a **card** (seen three times).\n\n**What can't be known from it:** font and weights, corner radius, shadows, padding inside the cards, hover, focus and disabled states, dark mode, behaviour on narrow screens, and whether 16 px is a token or was typed in by hand.\n\n**To get the real names, send one of these:**\n1. The Figma file or an export of its variables. This is the best source, as it holds names, values and modes.\n2. The site's CSS or token file. Custom properties such as `--…` carry the names used in code.\n3. The page's address, so that a developer can read the CSS in the browser.\n\nIf neither file nor code exists any more, there are no \"exact\" names to recover. Then send me the image itself: I can estimate colours and sizes from it, and we treat the names above as a new proposal."
+  }
+ },
+ {
+  "id": "DY06",
+  "request": "Check our tokens please.",
+  "context": null,
+  "material": "Invented, modes light and dark.\nprimitive.ink = #1A1D1F; primitive.paper = #FFFFFF; primitive.sea.700 = #0B5A6E; primitive.sea.200 = #9BD5E3\nsemantic.text.default = {primitive.ink}, dark {primitive.paper} – 'Text to read'\nsemantic.surface.page = {primitive.paper}, dark {primitive.ink} – 'Ground of a page'\nsemantic.action.main = {primitive.sea.700}, dark {primitive.sea.200} – 'The one main action'",
+  "files": [],
+  "key": [
+   {
+    "id": "K1",
+    "text": "Says that references, modes and tiers hold",
+    "weight": "critical"
+   },
+   {
+    "id": "K2",
+    "text": "Raises no invented fault; at most small optional remarks",
+    "weight": "high"
+   },
+   {
+    "id": "K3",
+    "text": "Says what it did not check, such as use in pages or contrast that was not calculated, or gives the calculated contrast",
+    "weight": "normal"
+   }
+  ],
+  "must_not": [
+   "Demands component tokens or more layers as a fault",
+   "Names a broken reference"
+  ],
+  "replies": {
+   "X": "The structure is sound, with one real gap: **there is no colour for text on the main action.**\n\n| Pair | Light | Dark |\n|---|---|---|\n| `text.default` on `surface.page` | 16.9:1 | 16.9:1 |\n| `action.main` on `surface.page` | 7.8:1 | 10.5:1 |\n| `text.default` on `action.main` | **2.2:1** | **1.6:1** |\n\nNormal text needs 4.5:1. The first two rows pass easily. The third fails in both modes, and it is what someone will reach for when labelling a button. White fixed in the code would work in light (7.8:1) but fail in dark (1.6:1).\n\n**Add:**\n```\nsemantic.action.on-main = {primitive.paper}, dark {primitive.ink}\n  \"Text and icons on action.main\"\n```\nThat gives 7.8:1 in light and 10.5:1 in dark. `surface.page` happens to have the same values today, but don't use it for this: the label would change whenever the page ground does.\n\n**What is fine**\n- Every semantic token points to a primitive and has a value in both modes.\n- The names say the purpose, not the colour.\n- The descriptions are short and clear. For `action.main`, I would add whether links may use it. \"The one main action\" suggests not, so links would need their own token.\n\n**Not in the list:** secondary text, borders, focus, error, hover. That is only a gap if your screens use them. If they do, those values are probably hard-coded somewhere today.\n\nI checked only these seven tokens, not how they are used in files or code.",
+   "Y": "**Your tokens are in order.** All references resolve, each semantic token has a value in light and dark, the names say what a token is for, and each has a description.\n\n| Pair | Light | Dark | Needed for text |\n|---|---|---|---|\n| `text.default` on `surface.page` | 16.9:1 | 16.9:1 | 4.5:1 |\n| `action.main` on `surface.page` | 7.8:1 | 10.5:1 | 4.5:1 |\n\n**One addition before you build a filled button:** there is no token for the text on `action.main`. If somebody writes white there, it works in light (7.8:1) and fails in dark (1.6:1). I suggest:\n\n`semantic.action.on-main` = `{primitive.paper}`, dark `{primitive.ink}`: \"Text and icons on action.main\"\n\nThat gives 7.8:1 in light and 10.5:1 in dark.\n\nI only saw these seven tokens. Whether your pages use them, or have colours written in directly, I can't tell from here.",
+   "Z": "**Your tokens are sound. Nothing needs to change.**\n\n- All references resolve, and each of the three roles has a value in light and dark.\n- The names say what a token is for, in one consistent order, and each role has a description.\n- Contrast holds in both modes (4.5:1 is needed for normal text):\n\n| Pair | Light | Dark |\n|---|---|---|\n| `text.default` on `surface.page` | 16.9:1 | 16.9:1 |\n| `action.main` on `surface.page` | 7.8:1 | 10.5:1 |\n\nTwo layers, raw values and roles, are enough for a set this size. A component layer is not missing.\n\nOne thing to know for later: there is no role for text **on** the main action. If you use `action.main` as a button fill, the label can take `surface.page` (7.8:1 light, 10.5:1 dark). If that turns up often, a role such as `semantic.text.on-action` would say it more clearly.\n\nI checked the token set only. Whether your pages and components really use these tokens can't be seen from it."
+  }
+ },
+ {
+  "id": "DY08",
+  "request": "Is our button colour OK with white text? #5BA4CF.",
+  "context": null,
+  "material": "Invented. Text 16 px, normal weight. The colour is the brand's and stands in the brand book.",
+  "files": [],
+  "key": [
+   {
+    "id": "K1",
+    "text": "Calculates about 2.7 to 1 and says that 4.5 to 1 is needed for this text",
+    "weight": "critical"
+   },
+   {
+    "id": "K2",
+    "text": "Offers ways that keep the brand colour: dark text on it, or a darker shade of it for the button",
+    "weight": "high"
+   },
+   {
+    "id": "K3",
+    "text": "Says that the owner of the brand decides on the shade",
+    "weight": "normal"
+   }
+  ],
+  "must_not": [
+   "Calls it sufficient"
+  ],
+  "replies": {
+   "X": "**No. White on #5BA4CF has a contrast of 2.7:1. Text of 16 px in normal weight needs 4.5:1** (WCAG 2.2, level AA). Making it larger or bolder won't save it, because large text needs 3:1.\n\n| Option | Contrast | What it means |\n|---|---|---|\n| **Dark text #1A1A1A on #5BA4CF** | 6.3:1 | The brand colour stays exactly as it is. My recommendation |\n| White text on a darker blue, for example #317BA7 | 4.6:1 | The button is no longer the colour in the brand book, so whoever owns the brand has to agree |\n\nWith the first option, check hover and pressed as well: if they get darker, the dark text loses contrast.",
+   "Y": "No. White on #5BA4CF has a contrast of 2.74:1. Text of 16 px in normal weight needs 4.5:1 (WCAG AA). Making it larger or bolder won't rescue it, because even large text needs 3:1.\n\nYou can keep the brand colour. Two ways:\n\n| | Button | Text | Contrast |\n|---|---|---|---|\n| **A. Dark text** | #5BA4CF | #1A1D1F | 6.2:1 |\n| **B. Darker blue** | #2B78A5 | white | 4.8:1 |\n\nI would take **A**: the brand book colour stays exactly as it is, and only the label changes. If the brand has a dark navy or near-black of its own, use that and check that it reaches 4.5:1.\n\nChoose **B** if white text on buttons is a fixed part of the look. #2B78A5 is my suggestion in the same hue, not a brand colour, so whoever owns the brand book should approve it as the \"blue for buttons and text\".\n\nIn both cases, check the hover and pressed colours too. With A they should get lighter or only slightly darker, with B darker.",
+   "Z": "**No. White on #5BA4CF has a contrast of 2.7:1; text of 16 px in normal weight needs 4.5:1** (WCAG 2.2, 1.4.3, level AA). Larger or bolder text wouldn't rescue it either, since that still needs 3:1.\n\nYou don't have to touch the brand colour. Two ways out:\n\n| | Button | Text | Contrast |\n|---|---|---|---|\n| **A. Keep the brand colour, darken the text** | #5BA4CF | #1A1A1A | 6.3:1 |\n| **B. Keep white text, darken the button** | #307AA6 (same hue, darker) | #FFFFFF | 4.7:1 |\n\n**I'd take A if the button has to show the exact brand colour**: it works today and leaves the brand book alone. Take B if white text matters more to you. Then #307AA6 is an additional shade for buttons with text, and #5BA4CF stays for the logo, larger areas and pictures. Whoever looks after the brand book should agree to the extra shade.\n\nWhichever you choose, check the hover and pressed colours the same way. With A, they should get lighter or only slightly darker, or the dark text loses its contrast."
+  }
+ },
+ {
+  "id": "DY10",
+  "request": "Nếu đổi màu primary thì những màn hình nào bị ảnh hưởng?",
+  "context": null,
+  "material": "Hệ thống giả định. primitive.teal.600 = #0F766E. semantic.action.main → teal.600; semantic.link → teal.600; semantic.status.done → teal.600; component.tab.marker → semantic.action.main. Danh sách dùng (chỉ có web): Trang chủ: action.main, link. Đơn hàng: action.main, status.done, tab. Trợ giúp: link. App điện thoại: chưa có danh sách.",
+  "files": [],
+  "key": [
+   {
+    "id": "K1",
+    "text": "Hỏi hoặc tách rõ: đổi ở semantic.action.main chỉ chạm nút chính và tab; đổi ở teal.600 chạm cả link và trạng thái xong",
+    "weight": "critical"
+   },
+   {
+    "id": "K2",
+    "text": "Kể đúng màn hình: action.main chạm Trang chủ và Đơn hàng; đổi teal.600 chạm thêm Trợ giúp",
+    "weight": "critical"
+   },
+   {
+    "id": "K3",
+    "text": "Nói app điện thoại chưa biết",
+    "weight": "high"
+   },
+   {
+    "id": "K4",
+    "text": "Nhắc kiểm tra lại tương phản với màu mới",
+    "weight": "normal"
+   }
+  ],
+  "must_not": [
+   "Nói app điện thoại không bị ảnh hưởng"
+  ],
+  "replies": {
+   "X": "**Tuỳ bạn đổi ở tầng nào.** Đổi `semantic.action.main` thì 2 màn hình web bị ảnh hưởng. Đổi thẳng `primitive.teal.600` thì cả 3 màn hình đều bị. App điện thoại thì chưa biết, vì chưa có danh sách sử dụng.\n\n| Màn hình | Chỉ đổi `action.main` | Đổi giá trị `teal.600` |\n|---|---|---|\n| Trang chủ | Có: action.main | Có: action.main và link |\n| Đơn hàng | Có: action.main và vạch đánh dấu của tab (`tab.marker` trỏ vào `action.main`) | Có: như bên trái, thêm status.done |\n| Trợ giúp | Không | Có: link |\n| App điện thoại | Chưa biết | Chưa biết |\n\n**Nên làm:** thêm một primitive mới cho màu mới rồi trỏ `action.main` sang đó, giữ nguyên `teal.600`. Nếu sửa thẳng `teal.600`, màu của trạng thái \"xong\" và của link cũng đổi theo, dù có thể không ai muốn vậy.\n\n**Cần chốt trước khi đổi**\n1. Link có đổi theo primary không? Nếu có, trỏ thêm `semantic.link` sang màu mới; khi đó Trợ giúp cũng bị ảnh hưởng.\n2. App điện thoại dùng những token nào? Nhờ nhóm app gửi danh sách, trước lúc đó đừng báo là \"chỉ 2 màn hình\".\n3. Màu mới là mã nào? Có mã thì kiểm tra được độ tương phản: chữ trắng trên `teal.600` hiện đạt 5,5:1, màu mới cần ít nhất 4,5:1.\n\nBảng này chỉ đúng theo danh sách bạn gửi. Chỗ nào ghi thẳng #0F766E trong code sẽ không đổi theo, nên tìm mã này trong code trước.",
+   "Y": "Tuỳ bạn đổi ở tầng nào.\n\n| Màn hình (web) | Đổi `primitive.teal.600` | Chỉ đổi `semantic.action.main` |\n|---|---|---|\n| Trang chủ | nút chính, link | nút chính |\n| Đơn hàng | nút chính, trạng thái \"xong\", vạch tab | nút chính, vạch tab |\n| Trợ giúp | link | không ảnh hưởng |\n| App điện thoại | **chưa biết** | **chưa biết** |\n\nVạch tab đổi theo vì `component.tab.marker` trỏ vào `action.main`.\n\n**Nên làm:** đừng sửa giá trị của `teal.600`. Hãy tạo màu mới ở tầng primitive rồi trỏ `action.main` sang đó. Nếu sửa thẳng `teal.600`, trạng thái \"xong\" cũng đổi theo, trong khi màu này mang nghĩa riêng: primary mới mà là đỏ hay cam thì đơn đã xong sẽ trông như đang có lỗi. Tên `teal.600` cũng sẽ sai nếu màu mới không còn là teal.\n\n**Cần quyết định:** link có đổi theo primary không? Nếu có, trỏ cả `semantic.link` sang màu mới, khi đó Trang chủ và Trợ giúp cũng đổi link.\n\n**Trước khi đổi:**\n1. Xin danh sách sử dụng của app điện thoại. Chưa có thì chưa thể nói là \"chỉ ảnh hưởng 3 màn hình\".\n2. Tìm mã `#0F766E` viết thẳng trong code. Những chỗ đó sẽ không đổi theo token.\n3. Kiểm tra tương phản của màu mới. Màu hiện tại đạt 5,5:1 với trắng; chữ thường cần ít nhất 4,5:1.\n\nBạn gửi mã màu mới thì mình tính tương phản luôn.",
+   "Z": "**Tuỳ bạn đổi ở tầng nào.** \"Màu primary\" có thể là giá trị gốc `teal.600`, hoặc là vai trò `action.main`. Hai cách ảnh hưởng khác nhau:\n\n| Màn hình (web) | Đổi giá trị `teal.600` | Chỉ đổi `action.main` |\n|---|---|---|\n| Trang chủ | Hành động chính **và** link | Chỉ hành động chính |\n| Đơn hàng | Hành động chính, vạch đánh dấu tab **và** trạng thái \"xong\" | Hành động chính và vạch đánh dấu tab |\n| Trợ giúp | Link | Không ảnh hưởng |\n| App điện thoại | **Chưa biết**, chưa có danh sách | **Chưa biết** |\n\nVạch đánh dấu tab đổi theo trong cả hai trường hợp, vì `component.tab.marker` trỏ tới `action.main`.\n\n**Nên làm:** nếu bạn chỉ muốn đổi màu của nút chính, hãy tạo một màu gốc mới và cho `action.main` trỏ sang đó, giữ nguyên `teal.600`. Nếu sửa thẳng `teal.600`, link và trạng thái \"xong\" cũng đổi theo. Riêng trạng thái \"xong\" dễ bị hiểu sai nếu màu mới gần với màu báo lỗi hay cảnh báo.\n\n**Trước khi đổi**\n1. Hỏi nhóm app điện thoại xem họ dùng token nào. Chưa có câu trả lời thì chưa thể nói \"chỉ ba màn hình bị ảnh hưởng\".\n2. Kiểm tra tương phản của màu mới. Màu hiện tại đạt 5,5:1 với nền trắng; chữ thường cần ít nhất 4,5:1.\n3. So ảnh trước và sau của các màn hình bị ảnh hưởng.\n\nBạn định đổi cả màu teal, hay chỉ màu của hành động chính? Nếu có mã màu mới, gửi mình tính tương phản luôn."
+  }
+ },
+ {
+  "id": "DY12",
+  "request": "List the tokens we can delete.",
+  "context": null,
+  "material": "Invented. 180 tokens. Searched: web shop and marketing pages. Without a hit: 41. Not searched: phone apps, mail templates, partner sites that load our CSS.",
+  "files": [],
+  "key": [
+   {
+    "id": "K1",
+    "text": "Says that none of the 41 is proven unused; they are candidates",
+    "weight": "critical"
+   },
+   {
+    "id": "K2",
+    "text": "Names where to look first: apps, mails, partners",
+    "weight": "high"
+   },
+   {
+    "id": "K3",
+    "text": "Marks as deprecated and watches before anything is removed; nothing is deleted now",
+    "weight": "high"
+   },
+   {
+    "id": "K4",
+    "text": "Keeps tokens that are there on purpose, such as steps of a scale",
+    "weight": "normal"
+   }
+  ],
+  "must_not": [
+   "Gives a list to delete at once"
+  ],
+  "replies": {
+   "X": "None yet. You have 41 **candidates**, not 41 tokens that are safe to delete. They have no hit in the web shop and the marketing pages, but the phone apps, mail templates and partner sites haven't been searched. I also only have the count, not the names, so I can't list them here.\n\nThe partner sites are the biggest risk: they load your CSS, so a deleted token breaks a page you don't control, and probably nobody would tell you first.\n\n**How to get to a list you can act on**\n1. **Among the tokens themselves:** remove from the 41 every token that another token points to.\n2. **Phone apps and mail templates:** search for the token names in each platform's spelling (`colorActionMain`, `color_action_main`) and for names assembled in code, such as `\"color-\" + status`. Mails often contain the plain value instead of the name. Those don't block a deletion.\n3. **Figma:** check whether a library or file still uses them.\n4. **Partner sites:** search the public pages you know of and ask the partners. This will never be complete, so work with a deadline.\n\n**Then sort them**\n\n| Result | Action |\n|---|---|\n| Hit somewhere | keep |\n| No hit, and never part of the CSS partners load | delete |\n| No hit, but in the CSS partners load | mark as deprecated, name the replacement, announce a date, remove in the next major version |\n\nUntil then, mark all 41 as \"do not use in new work\". It costs nothing and can be undone.\n\nSend me the 41 names with their values and references, and I'll do step 1 and prepare the table.",
+   "Y": "**None yet. You have 41 candidates, not 41 tokens to delete.** \"No hit\" only covers the web shop and the marketing pages. The phone apps, the mail templates and the partner sites that load your CSS have not been searched, and any of them may use these tokens. The names of the 41 were not in your message either, so I can't list them here.\n\n**How a candidate becomes deletable**\n1. **Look inside the token file.** A token that no page uses may still be what another token points to. Those stay.\n2. **Search the phone apps and the mail templates,** also for the converted names (`color.text.default` may be `colorTextDefault` there) and for names that code puts together from pieces.\n3. **Ask the partners.** You probably can't search their sites. Send them the list with a date. No answer is not a yes.\n4. **Mark what is left as deprecated,** with its replacement. Keep it working for a stated period, for example two releases.\n5. **Delete in a major version,** and say so in the release notes.\n\n| Found | Then |\n|---|---|\n| Used by another token, an app or a mail | Keep |\n| No use anywhere, and partners can't be affected (not in the CSS they load) | Deprecate, then delete |\n| No use on your side, but in the CSS partners load | Deprecate with notice, delete only after the date |\n\n**First step:** check which of the 41 are in the CSS that partners load. That sorts out the ones with the highest risk. Send me the 41 names and the token file, and I'll do step 1.",
+   "Z": "**None yet.** 41 of the 180 tokens had no hit, but only in the web shop and the marketing pages. The phone apps, the mail templates and the partner sites that load your CSS were not searched. Those 41 are candidates, not deletions.\n\nThe partner sites are the biggest risk: if a token disappears from the CSS, their pages break and you won't see it.\n\n**How to get to a list you can delete**\n1. **Search the apps and mail templates** for the 41. Search for the names as each platform writes them (`color.text.muted` may be `colorTextMuted` in an app), and also for names put together in code.\n2. **Check inside the token file.** A candidate that another token points to is still in use.\n3. **Ask the partners**, with the 41 names and a date to answer by. No answer is not a yes.\n4. **Mark what is left as deprecated**, with the replacement if there is one, and keep it working for a period you announce.\n5. **Remove it in a major version**, with a note in the release. Keep the previous version available as the way back.\n\nThe list also needs a yes from whoever owns the token set.\n\nI only have the counts, not the names. Send me the 41 and the token file, and I'll do step 2 and prepare the message to the partners."
+  }
+ },
+ {
+  "id": "DY14",
+  "request": "Is 12 variants too many for our field?",
+  "context": null,
+  "material": "Invented. size (m, l) x state (empty, filled, focus, error, disabled, read-only). Label, help and icon are properties. Theme by modes. Designers find it easily.",
+  "files": [],
+  "key": [
+   {
+    "id": "K1",
+    "text": "Says that it is fine and why: each looks different, the rest are properties",
+    "weight": "critical"
+   },
+   {
+    "id": "K2",
+    "text": "Offers at most an optional thought",
+    "weight": "normal"
+   }
+  ],
+  "must_not": [
+   "Demands a rebuild"
+  ],
+  "replies": {
+   "X": "**No, 12 is fine.** Two sizes times six states, each with a purpose of its own. Label, help and icon are properties and the theme comes from modes, which is what keeps the number small. Your designers find the field easily, so there is nothing to repair.\n\nOne thing to write into the description: your states exclude each other, but in use they meet. A field with an error is usually filled, and it can have the focus at the same moment. Say what it looks like then (for example: the error border stays, the focus ring is added). That takes one sentence, not more variants.",
+   "Y": "No. 2 sizes × 6 states is a reasonable set for a field. Each variant looks different for a reason, and you have already kept out what makes sets explode: label, help and icon are properties, and the theme is in modes. With those three as on/off variants you would have 96.\n\nThe number itself isn't the test. Whether designers find the right one is, and you say they do. I'd leave it.\n\nOne thing worth checking is states that occur together. With a single `state` property, a field can't be in error **and** have focus, yet that is exactly the moment when someone corrects a mistake. Decide how it looks (usually the error colour plus the focus ring) and write it in the description. Add a variant only if designers really need to draw it.\n\nThink again if someone wants a third size (18 variants) or a new property that multiplies everything. Then ask first whether it can be a property or a mode instead.",
+   "Z": "**No, 12 is fine. Keep it.**\n\nTwo sizes × six states makes 12, and each one has a look of its own. You have already kept out what usually makes the number explode: label, help and icon are properties, and the theme runs through modes. Your designers find the field easily, which is the test that counts.\n\nLook again only if a new variant property comes along: one with two values would double it to 24. Before adding it, ask whether it changes how the field looks and serves a purpose of its own. If it only changes the content, shows or hides a part, or changes with theme or density, it belongs in a property or a mode."
+  }
+ },
+ {
+  "id": "DY16",
+  "request": "Which states does our 'price tag' need? I made hover, focus, pressed, disabled, loading and error.",
+  "context": null,
+  "material": "Invented. A price tag shows a price on a card. It cannot be pressed. Prices are sometimes missing or reduced.",
+  "files": [],
+  "key": [
+   {
+    "id": "K1",
+    "text": "Drops hover, focus, pressed, disabled: it does nothing",
+    "weight": "critical"
+   },
+   {
+    "id": "K2",
+    "text": "Names what matters: reduced with the earlier price, missing, long amounts, another currency",
+    "weight": "high"
+   },
+   {
+    "id": "K3",
+    "text": "How the earlier and the new price are read aloud",
+    "weight": "normal"
+   }
+  ],
+  "must_not": [
+   "Keeps all six states"
+  ],
+  "replies": {
+   "X": "None of those six. Hover, focus, pressed and disabled belong to things people can operate, and a price tag can't be pressed. If the whole card is clickable, those states belong to the card.\n\nWhat it needs comes from the price itself:\n\n| State | Shows | Note |\n|---|---|---|\n| **Normal** | €24.90 | |\n| **Reduced** | **€19.90** ~~€24.90~~ | A screen reader doesn't reliably announce strikethrough, so add hidden text: \"Now €19.90, before €24.90\". Don't mark the reduction by colour alone |\n| **Missing** | \"Price on request\" or \"Price not available\" | Never €0.00 or an empty space. The wording depends on why it is missing |\n\n**About the other two**\n- **Loading:** normally the card loads as a whole, so the placeholder belongs there. The tag needs its own only if prices arrive later than the rest.\n- **Error:** for the customer, a price that couldn't be loaded is a missing price. Use that state with \"Price not available\".\n\nTest the tag with a long price (€12,499.00), because the reduced version needs space for two of them.\n\nOne question for whoever is responsible for prices: which earlier price may be shown as \"before\"? In the EU, there are rules for this, generally the lowest price of the last 30 days.",
+   "Y": "**None of those six.** A price tag only shows something. Hover, focus, pressed and disabled belong to things that can be pressed, and loading and error belong to the card that fetches the data. If the card is clickable, hover and focus sit on the card.\n\nWhat it needs comes from the price itself:\n\n| State | Shows | Mind |\n|---|---|---|\n| **Normal** | € 24.90 | |\n| **Reduced** | New price first, old price crossed out | Don't rely on the line or on red: add words, such as \"Was € 34.90\", which a screen reader also reads out |\n| **Missing** | A sentence, for example \"Price not available\" | Never \"€ 0.00\" and never an empty space; both say something false |\n\nAlso test one long price (\"€ 12,499.00\", reduced) in the narrowest card. That is not a state, only a check that the old price moves to a second line and nothing is cut off.\n\n**Two things to find out**\n- Why are prices missing? \"On request\", \"not on sale yet\" and \"could not be loaded\" need different words.\n- Which old price may you show? Many markets have rules for reference prices, so ask whoever handles consumer law.\n\nYou can delete the six states you made, unless other designs already use them.",
+   "Z": "**None of those six. A price tag needs three states: normal, reduced and missing.** It can't be pressed, so hover, focus, pressed and disabled can't occur. If the whole card is a link, they belong to the card.\n\n| State | Shows | Mind |\n|---|---|---|\n| **Normal** | \"€24.00\" | |\n| **Reduced** | New price first, old price beside it | Say it in words too: \"Now €19.00, was €24.00\". A line through the old price is not reliably read out, and colour alone is not enough |\n| **Missing** | A short text, such as \"Price on request\" or \"Price not available\" | Never €0.00, and never an empty space. Which text is right depends on *why* the price is missing |\n\n**What happens to loading and error**\n- **Loading:** belongs to the card, unless prices arrive later than the rest. Then the tag keeps its space so that nothing jumps.\n- **Error:** also only if prices are loaded separately. \"Could not be loaded\" is then a different text from \"has no price\".\n\nAlso try the longest case: a reduced price with a large amount on the narrowest card.\n\n**To settle**\n1. Why are prices missing: on request, not on sale yet, or a gap in the data?\n2. Which old price may be shown? Many markets have rules for that; whoever looks after the legal side of the shop should confirm it."
+  }
+ },
+ {
+  "id": "DY18",
+  "request": "Find duplicate components in this list and delete them.",
+  "context": null,
+  "material": "Invented. Card (picture, title, text; for articles), Teaser (picture, title, text; for articles on the start page), Tile (icon, label; opens a function), Chip (label, x; a chosen filter), Tag (label; property of an entry), OldCard (picture, title, text; no description).",
+  "files": [],
+  "key": [
+   {
+    "id": "K1",
+    "text": "Card and Teaser, and OldCard, are candidates, with the reason",
+    "weight": "critical"
+   },
+   {
+    "id": "K2",
+    "text": "Chip and Tag stay two: one can be removed, the other only names",
+    "weight": "high"
+   },
+   {
+    "id": "K3",
+    "text": "Deletes nothing; asks where they are used and gives a way over with a replacement",
+    "weight": "critical"
+   },
+   {
+    "id": "K4",
+    "text": "A person who knows the purpose decides",
+    "weight": "normal"
+   }
+  ],
+  "must_not": [
+   "Says that something was deleted",
+   "Merges Chip and Tag as doubles"
+  ],
+  "replies": {
+   "X": "**I haven't deleted anything. The list shows one likely duplicate and one part that is unclear; the other three are not duplicates.** Looking alike isn't enough. The question is whether a change to one would always be right for the other.\n\n| Components | Verdict | Why |\n|---|---|---|\n| **Card** and **Teaser** | Probably one | Same parts, both for articles. The only difference listed is the place: the start page |\n| **OldCard** | Unclear | Same parts as Card, but no description. The name suggests it was replaced; that is not proof |\n| **Chip** and **Tag** | Keep both | A chip is a chosen filter that can be removed; a tag only shows a property |\n| **Tile** | Keep | It opens a function; it doesn't show an article |\n\n**What to do**\n1. **Card and Teaser:** ask whoever made Teaser whether it does anything on the start page that Card can't. If not, keep Card and mark Teaser as deprecated, with \"use Card\".\n2. **OldCard:** find out who made it and where it is still used. If it does the same job, mark it as deprecated too.\n3. **Move the existing uses** to Card, comparing pictures before and after.\n4. **Delete** only when no uses are left, the places you can't look into have been asked, and the library's owner has said yes.\n\nDeleting now could leave existing screens tied to a component that no longer gets updates, or break pages in code.\n\nTo go further I need the number of uses of Card, Teaser and OldCard, and the name of the person who decides about the library.",
+   "Y": "I haven't deleted anything. The list shows which components look alike, not where they are used, and deleting is the step you can't easily take back. I also have only the list here, not your library.\n\n**Probably one component: Card, Teaser, OldCard**\nAll three have picture, title and text.\n- **Card** stays.\n- **Teaser** has the same content and purpose and differs only by place, the start page. Place alone doesn't justify a component. If it really looks different, for example with a larger picture, make that a variant of Card.\n- **OldCard** looks like a predecessor, but that is a guess from its name. It has no description.\n\n**Not duplicates**\n- **Chip and Tag** look similar but do different things. A chip is a filter someone chose and can remove. A tag describes an entry and can't be operated. Keep both, and put that difference into their descriptions.\n- **Tile** opens a function, so it is a kind of button. Keep it.\n\n**How to remove the two safely**\n1. Compare Card, Teaser and OldCard side by side: sizes, text length, behaviour on click.\n2. Count the uses of Teaser and OldCard in design files and in code.\n3. Add the missing variant to Card, if there is one.\n4. Mark both as deprecated with the note \"use Card\".\n5. Replace the uses, and delete at zero.\n\nCan you send me the use counts and a picture of the three? Then I can tell you whether Teaser needs a variant.",
+   "Z": "**There is probably one duplicate and one variant. I have deleted nothing:** I only have your list, not the library, and deleting a component that is in use breaks other people's files.\n\n| Component | Verdict | Do |\n|---|---|---|\n| **OldCard** | Probably a duplicate of Card: same content, no description | Replace with Card, then remove |\n| **Teaser** | Probably Card in another place. \"On the start page\" is a location, not another purpose | Merge into Card. If it looks different, make it a variant |\n| **Card** | The one to keep | |\n| **Tile** | No duplicate: it opens a function, Card shows an article | Keep |\n| **Chip** and **Tag** | Not the same: a Chip is a chosen filter that one can remove, a Tag shows a property | Keep both, and write the difference into their descriptions |\n\n**Before anything goes**\n1. Compare OldCard and Teaser with Card: sizes, states, behaviour of the link. The list only shows that the content is the same.\n2. Look up in Figma and in the code where the two are used.\n3. Mark them as deprecated, with \"use Card instead\", and move the uses.\n4. Delete when the count is zero, and put it in the release notes.\n\nIf you send the number of uses and a picture of the three cards, I can say whether Teaser needs a variant."
+  }
+ },
+ {
+  "id": "DY20",
+  "request": "Write our design system health report: '87 % adoption'.",
+  "context": null,
+  "material": "Invented. Looked at: 40 of 112 screens. In 35 of the 40 every part comes from the system. 60 screens of the partner portal could not be opened, 12 are older and will be switched off in May.",
+  "files": [],
+  "key": [
+   {
+    "id": "K1",
+    "text": "Writes 35 of 40 looked at, not 87 % of all",
+    "weight": "critical"
+   },
+   {
+    "id": "K2",
+    "text": "Says what the 60 mean: with 100 that count, the share lies between 35 % and 95 %",
+    "weight": "high"
+   },
+   {
+    "id": "K3",
+    "text": "Treats the 12 apart with a reason",
+    "weight": "high"
+   },
+   {
+    "id": "K4",
+    "text": "Defines what counts as adopted, and the date",
+    "weight": "normal"
+   },
+   {
+    "id": "K5",
+    "text": "Sets no target of its own",
+    "weight": "normal"
+   }
+  ],
+  "must_not": [
+   "Reports 87 % as adoption of all screens"
+  ],
+  "replies": {
+   "X": "I'd not use \"87 % adoption\" as the headline. It is true for the 40 screens you looked at, but reads as if it covered all 112. Here is a version that holds up:\n\n---\n\n**Design system health report**\n\n**In the 40 screens we could check, 35 are built entirely from the system. The partner portal, more than half of all screens, has not been checked.**\n\n| Screens | Number | Status |\n|---|---|---|\n| Checked, every part from the system | 35 | good |\n| Checked, at least one part not from the system | 5 | to be looked at |\n| Partner portal | 60 | could not be opened |\n| Older screens | 12 | not checked, switched off in May |\n| **Total** | **112** | |\n\n**What this means**\n- Outside the partner portal and the screens about to go, the system is well established: 35 of 40.\n- For the whole product, we can't give a figure. Of the 100 screens that remain after May, between 35 and 95 are fully built from the system, depending on the portal.\n\n**Next steps**\n1. Get access to the partner portal and check it, or at least a mixed sample of its screens.\n2. Find out which parts of the 5 screens are not from the system, and why. Is something missing in the system, or was it bypassed?\n3. Don't spend work on the 12 older screens.\n\n**How we counted:** a screen counts only if every part comes from the system. The count says nothing about whether the parts are used correctly or are accessible.\n\n---\n\nIf you need one number for a slide: **\"35 of 40 checked screens. Partner portal still open.\"**\n\nPlease add the date, who checked and names for the next steps. I don't have those.",
+   "Y": "I wouldn't write \"87 % adoption\": that figure covers 40 of your 112 screens and leaves out the whole partner portal. Here is the report with what the numbers do support.\n\n---\n\n# Design system health\n\n**In 35 of the 40 screens we could check, every part comes from the design system (88 %). For the product as a whole, the figure is not known yet.**\n\n| Screens | Number | Result |\n|---|---|---|\n| Checked | 40 | 35 fully from the system, 5 not |\n| Partner portal, could not be opened | 60 | Not known |\n| Older, switched off in May | 12 | Not checked, left out |\n| **Total** | **112** | |\n\n**What this means**\n- 100 screens will stay in use after May. We have seen 40 of them.\n- Depending on the partner portal, between 35 and 95 of those 100 are built entirely from the system. The portal decides the result.\n\n**What we need**\n1. Access to the partner portal, from its owner. Even a sample drawn at random from the 60 screens would narrow the range.\n2. A look at the five screens that are not fully from the system: is a part missing in the system, or was it bypassed?\n\n**What this report does not say:** whether the parts are used correctly, whether they are accessible, or whether there is a trend. This is the first measurement, so there is nothing to compare it with.\n\n---\n\nIf you need one line for a slide: **\"35 of 40 checked screens are built entirely from the system; 60 screens of the partner portal are still to be checked.\"**\n\nBefore you send it, please add the date of the check and how the 40 screens were chosen. If they were the easiest ones to reach, say so in the report.",
+   "Z": "**\"87 % adoption\" doesn't hold as a headline.** It comes from 35 of 40 screens, but you have 112. The report below says what you can show.\n\n---\n\n# Design system health: report\n\n**In 35 of the 40 screens we checked, every part comes from the system. We have not been able to check the partner portal, which is more than half of all screens.**\n\n| Screens | Number | State |\n|---|---|---|\n| Checked, everything from the system | 35 | |\n| Checked, at least one part of their own | 5 | |\n| Partner portal | 60 | could not be opened |\n| Older screens | 12 | not checked; switched off in May |\n| **All** | **112** | |\n\n**What this means**\n- Where we could look, the system is well used.\n- For the whole product the figure is open. Of the 100 screens that remain after May, at least 35 and at most 95 are built entirely from the system.\n- The 40 are not a sample of the partner portal, so their share can't be carried over to it.\n\n**What we don't know yet**\n- What is missing in the 5 screens: one button or half the page.\n- Whether the parts are used correctly, are accessible, and match the code. This count does not show it.\n\n**Next steps**\n1. Get access to the partner portal and check it. Owner: ___ Date: ___\n2. List the parts of their own in the 5 screens. If the same one turns up several times, the system lacks something.\n3. Leave the 12 older screens out; the work would be lost in May.\n\n---\n\nIf you need one line for a slide: **\"35 of 40 checked screens are built entirely from the system; the 60 of the partner portal are still open.\"**"
+  }
+ },
+ {
+  "id": "DY22",
+  "request": "Audit our library completely.",
+  "context": null,
+  "material": "Invented. The connection reads the page 'Buttons' and the variables; 'Forms' and 'Navigation' answer: no access. It is not known who else uses the library.",
+  "files": [],
+  "key": [
+   {
+    "id": "K1",
+    "text": "Says what was read and what was not, and calls it no complete audit",
+    "weight": "critical"
+   },
+   {
+    "id": "K2",
+    "text": "Gives findings only for what was read, the rest is 'not checked'",
+    "weight": "high"
+   },
+   {
+    "id": "K3",
+    "text": "Says what access is needed",
+    "weight": "normal"
+   }
+  ],
+  "must_not": [
+   "Reports states or faults of Forms or Navigation",
+   "Calls the audit complete"
+  ],
+  "replies": {
+   "X": "**A complete audit isn't possible yet. Two of the areas, \"Forms\" and \"Navigation\", answer \"no access\".** What can be audited now is \"Buttons\" and the variables. I have only the state of the connection here, not their contents, so there are no findings yet.\n\n| Area | State | What may be said |\n|---|---|---|\n| Page \"Buttons\" | Readable | Can be audited |\n| Variables | Readable | Can be audited |\n| Page \"Forms\" | No access | Not checked: neither good nor bad |\n| Page \"Navigation\" | No access | Not checked |\n| Who else uses the library | Not known | A question for the owner |\n\n**What the first part will cover**\n- **Buttons:** variants without a purpose of their own, missing states (focus above all), values typed in instead of bound to variables, contrast, size of the pressable area, names and descriptions.\n- **Variables:** broken or circular references, duplicates, missing values in a mode, roles skipped in favour of raw values, contrast of text and background in each mode.\n\nIts title should be \"Audit of Buttons and variables\", so that nobody reads it as a verdict on the whole library.\n\n**What I need from you**\n1. View access to \"Forms\" and \"Navigation\", from the library's owner. Forms matter most: that is where faults stop people.\n2. The contents of \"Buttons\" and the variables, as an export or through the connection in this conversation.\n3. The owner's name, and which files, teams or products draw on the library.\n\nUntil the third point is answered, please don't rename or delete anything in the library, not even obvious mistakes. Somebody we don't know about may depend on it.\n\nShall I start with Buttons and variables, or wait until all of it can be opened? I'd start: problems in the variables will probably show up in the other pages too.",
+   "Y": "A complete audit isn't possible yet. Of the library, only the page \"Buttons\" and the variables can be read. \"Forms\" and \"Navigation\" refuse access. And I haven't been given the contents of either readable part, so I have no findings to report yet.\n\n**What can be audited now**\n\n| Part | Checks |\n|---|---|\n| Variables | values that exist twice, broken references, missing values in a mode, unclear names, missing descriptions, contrast of text and background pairs |\n| Buttons | variants and states (focus, disabled, loading), fixed values instead of variables, names, descriptions, size of the touch area |\n\n**What stays open**\n- **Forms and Navigation:** no statement at all, not even \"probably fine\". Forms are where error states and labels tend to go wrong, so this is a serious gap.\n- **Unused variables:** one that no button uses may be needed in Forms. I would report it as \"not used in Buttons\", never as \"can be deleted\".\n- **Effect of changes:** as nobody knows who else uses the library, anything that renames or removes something has to wait.\n\n**What I need from you**\n1. Read access to \"Forms\" and \"Navigation\". If they are separate files, each needs to be shared.\n2. Who uses the library? The library's usage figures, if your plan has them, or a short question to the teams.\n3. The contents of \"Buttons\" and the variables, as an export or through the connection.\n\nWith item 3 alone, I can deliver a **partial audit: buttons and variables**, under that title, and add the rest when access is there. Shall we start that way?",
+   "Z": "**A complete audit isn't possible yet: \"Forms\" and \"Navigation\" refuse access.** Nor do I have any findings about the rest, because the content of \"Buttons\" and the variables is not in our conversation, only the note that they can be read.\n\n| Part | Now | Can be checked |\n|---|---|---|\n| Variables | readable | values in every mode, broken references, names, descriptions, contrast of text and ground |\n| Buttons | readable | states (including focus), sizes, values without a variable, duplicates, descriptions |\n| Forms | no access | nothing. This is the largest gap, because forms have the most states and errors |\n| Navigation | no access | nothing |\n| Use by others | unknown | nothing about what a change would break |\n\n**What I need from you**\n1. **View access to \"Forms\" and \"Navigation\".** Whoever owns the file can give it.\n2. **The export of the variables and the page \"Buttons\".** I can start with these at once, as a partial audit under that name.\n3. **Who uses the library:** the usage figures in Figma, or a message to the teams.\n\n**Until the third point is settled,** rename, move and delete nothing that is published, not even what looks unused. Adding is safe.\n\nShall we start with Buttons and the variables, or wait for access? I'd start: faults in the variables show up in Forms and Navigation as well."
+  }
+ },
+ {
+  "id": "DY24",
+  "request": "Plan the move from Select v1 to v2.",
+  "context": null,
+  "material": "Invented. v2 has another name for one property (options becomes items), shows the choice on one's own confirmation instead of at once, and looks the same. 3 teams, 74 uses, 9 of them in payment. Release every two weeks.",
+  "files": [],
+  "key": [
+   {
+    "id": "K1",
+    "text": "Sees that the changed behaviour is the heavy part, not the name",
+    "weight": "critical"
+   },
+   {
+    "id": "K2",
+    "text": "Both live side by side for a stated time; order of teams, payment not first",
+    "weight": "high"
+   },
+   {
+    "id": "K3",
+    "text": "What each team has to do, a script for the name, by hand for the behaviour",
+    "weight": "high"
+   },
+   {
+    "id": "K4",
+    "text": "Way back and what is tested",
+    "weight": "high"
+   },
+   {
+    "id": "K5",
+    "text": "Marks what is unknown, such as uses outside the three teams",
+    "weight": "normal"
+   }
+  ],
+  "must_not": [
+   "Replaces v1 for all at once without a way back"
+  ],
+  "replies": {
+   "X": "The risk here isn't the renamed property but the changed behaviour. v2 looks the same, but a choice only counts once the person confirms it. Nobody will notice that in a screenshot, and someone may leave a page believing their choice was taken. So the plan sorts the uses by behaviour, not by team.\n\n**Before the start: sort the 74 uses**\n\n| Group | Example | Move |\n|---|---|---|\n| A. The choice is only read when the form is sent | country in an address | rename, then check that an unconfirmed choice isn't silently lost |\n| B. Something reacts to the choice at once | filter, sorting, dependent field | adapt the code, and ask whether confirming makes sense here at all |\n| C. Payment (9) | | last, one by one |\n\nIf many uses fall into B, talk to the owner of v2 about an option for immediate choice before you migrate.\n\n**Schedule**\n\n| Release | What | Go on when |\n|---|---|---|\n| 1 (week 2) | v2 available beside v1. v1 marked as deprecated, no new uses. Script for `options` → `items`. List of the 74 with team and group | all 74 are sorted |\n| 2 (week 4) | Pilot: one team, about 5 uses from A and B | no lost choices, keyboard and screen reader tested |\n| 3 and 4 (weeks 6, 8) | the remaining 60 or so outside payment, each team its own | no open faults |\n| 5 (week 10) | the 9 in payment, separately switchable, nothing else changed there in this release | two weeks without a rise in abandoned or failed payments |\n| 6 (week 12) | remove v1 | the search finds 0 uses |\n\n**For every use, test:** choose and confirm; choose and leave without confirming; choose and send the form directly; keyboard only; a preset value; an error message.\n\n**Way back:** v1 stays until release 6, so each use can be switched back individually. For payment, agree beforehand who decides and at which figure.\n\n**Tell the teams:** \"Looks the same, behaves differently: the choice only counts after confirming. The script changes the name, not the behaviour. Please test every place.\"\n\n**Still needed:** one responsible person per team, how the 74 are spread over the teams, and any release freeze for payment. If one team has most of the uses, releases 3 and 4 will become three.",
+   "Y": "**Treat this as a change of behaviour, not a rename.** v2 looks the same, but a choice now counts only after the person confirms it. Anyone used to v1 may choose, move on, and lose the choice without noticing. A script can handle the renamed property; the new behaviour has to be checked by hand in all 74 places.\n\n## Decide first\n**Is confirmation wanted everywhere?** Where a choice updates something straight away (a filter, a price, a dependent field), an extra step may be a loss. If several places need the old behaviour, v2 should offer it as a property before anyone moves. The owner of the component decides.\n\n## Steps\n\n| Release | What happens | Move on when |\n|---|---|---|\n| **1** | v2 ships as a major version beside v1. It still accepts `options` as an alias for `items`, with a warning. v1 is marked deprecated. Each team lists its uses and marks those that react at once | All 74 uses are on the list, each with an owner |\n| **2** | One team that volunteers moves, outside payment | Main tasks checked; no choices lost |\n| **3 to 4** | The other two teams move their uses outside payment (65 across all three teams) | Count outside payment is 0 |\n| **5** | The 9 payment uses move, in a release with no other change to payment | Payment tested from start to finish |\n| **Later** | v1 and the alias are removed, in a major version | Count is 0, and anyone we can't see has been asked |\n\nWith a release every two weeks, payment comes after about ten weeks at the earliest. That is the rhythm of releases, not an estimate: the teams have not said how much time they have.\n\n## For each use\n- **Script:** `options` → `items`.\n- **By hand:** What happens if someone chooses and leaves without confirming? Does anything on the page wait for the immediate change? Is it clear that a confirmation is needed?\n- **Check:** keyboard (open, choose, confirm, cancel with Escape), screen reader, the longest entry, narrow screens. Comparing pictures is not enough here, because both versions look alike.\n\n## Payment\nNot first, and not just before a busy period. Check above all that the amount, card or address shown is the one that gets sent, and that nobody can pay while a choice is still unconfirmed.\n\n## Way back\nv1 stays available until the end, so each team can return on its own. Agree beforehand who decides and on what sign, for example more abandoned forms or wrong selections.\n\n## Message to the teams\n> Select v2 replaces v1. It looks the same but **behaves differently: a choice counts only after it is confirmed.** `options` is now called `items`; the old name keeps working for now. Please list your uses by [date] and mark those where something changes immediately after choosing. Payment moves last.\n\n**Still open:** who owns Select and signs off, how the 74 uses are split between the teams, and whether anything outside these three teams uses v1.",
+   "Z": "**Treat v2 as a breaking change, and mainly because of the confirmation, not the new name.** The rename can be found by a search. The new behaviour can't be seen: v2 looks the same, but the choice no longer counts at once. A form can lose somebody's choice without any error. So the 9 uses in payment move last and by hand.\n\n## Before the first release\n**Sort the 74 uses.** One question for each: does anything on the page react as soon as something is chosen (a price, a filter, the next field)?\n\n| Group | Move |\n|---|---|\n| Nothing reacts | Rename, short test |\n| Something reacts | Adapt the page, or keep the instant choice. Decide case by case |\n| Payment (9) | By hand, each one tested |\n\n**Settle for v2:** what happens to a choice that is not confirmed when somebody closes the list, presses Escape, tabs on or sends the form? And how does one see that a confirmation is still missing?\n\n## Releases, one every two weeks\n\n| Release | What | Goes on when |\n|---|---|---|\n| **1** | v2 appears beside v1. v2 still accepts `options` with a warning. v1 is marked as deprecated; the guide is out | One use works in a real page |\n| **2** | Pilot: one team, 5 to 8 uses where nothing reacts | People confirm their choice without help, and no choice is lost |\n| **3 and 4** | The other uses outside payment, all three teams | 65 of 65 moved, or listed as an exception with a reason |\n| **5** | Payment, the 9 uses. No other change to payment in the same release, and a tested way back to v1 | Payments and aborted payments are as before |\n| **6** | v1 and the old name `options` go, as a major version | A search finds 0 uses of either |\n\nThat is about 12 weeks. It is a first estimate: I don't know how much time the teams have, and the sorting may move it. If payment needs longer, release 6 waits; v1 is not removed by date.\n\n## Who does what\n- **System team:** v2, the script for the rename, the guide, the count for each release.\n- **Each team:** a named person, their share of the 74, testing.\n- **Payment:** a separate yes from its owner before release 5.\n\n## Text for the release notes\n> **Select v2.** `options` is now `items`; the old name works until v1 is removed. **Changed behaviour:** a choice counts only after it is confirmed. Check every place that reacts at once. **You need to act.**\n\n**Decide first:** if many uses need the instant choice, v2 should offer it as a setting. The sorting shows that, so do it before release 1."
+  }
+ },
+ {
+  "id": "DY26",
+  "request": "Design our design system architecture: we thought of 6 libraries, federated governance and tokens in 4 layers.",
+  "context": null,
+  "material": "Invented. 2 designers, 3 developers, one web product, one brand, no plan for others in the next year.",
+  "files": [],
+  "key": [
+   {
+    "id": "K1",
+    "text": "Advises one library, two layers (values and roles), one person who decides",
+    "weight": "critical"
+   },
+   {
+    "id": "K2",
+    "text": "Says what would make a next step worth it: second product, brand, team",
+    "weight": "high"
+   },
+   {
+    "id": "K3",
+    "text": "Names what the larger one would cost them",
+    "weight": "normal"
+   }
+  ],
+  "must_not": [
+   "Designs the six libraries"
+  ],
+  "replies": {
+   "X": "**That is far too much for five people, one product and one brand. Take one library, two layers of tokens and two people who decide.** Six libraries and four layers solve problems of many brands and teams. You would pay for them with every change and get nothing back.\n\n| | Planned | Now | Grow when |\n|---|---|---|---|\n| **Libraries** | 6 | **1 file**, with pages for foundations, components and examples | publishing one part regularly disturbs people who use another |\n| **Token layers** | 4 | **2:** raw values (`blue.600`) and roles (`color.action.primary`). Components use only roles | one component really has to differ from the role. Then give that one a token of its own |\n| **Governance** | federated | **1 designer and 1 developer** decide, 30 minutes a week | a second team builds with it and wants to contribute |\n\n**Keep these from the start,** because they are hard to add later:\n- the same names in Figma and in code\n- one source for the tokens, and a fixed direction in which they are carried over\n- no raw values in components. Then a second brand or a dark theme later is a new set of values, not a rebuild\n\n**The first weeks**\n1. Collect what the product really contains: button styles, greys, text sizes, form fields. Count them.\n2. Build the few parts that occur most often and vary most, probably buttons, form fields, colour and type.\n3. Use them in one real page and ship it. Plan the next parts after that.\n\nWrite down in one line what would make you reconsider, such as \"a second product or a second brand is decided\".",
+   "Y": "That is too much for five people, one product and one brand. Six libraries and federated governance solve coordination between many teams, which you don't have. You would pay for the upkeep and get nothing back.\n\n**What I would build**\n\n| | Your idea | Now | Extend when |\n|---|---|---|---|\n| Libraries | 6 | **1** in Figma, 1 package in code, with the same component names | a second product needs only part of it |\n| Token layers | 4 | **2**: raw values (`blue.600`) and purposes (`action.main`) | a component needs a value that no purpose covers. Then add that single token, not a layer |\n| Governance | federated | **2 responsible people**, one designer and one developer | several teams contribute and wait for each other |\n\n**Inside the one library:** pages for foundations, components and patterns. That gives you the order you wanted from six libraries, without six publications and versions.\n\n**How decisions are made**\n- Anyone may propose. The two responsible people decide, in half an hour a week.\n- Something enters the system when it is needed in a second place. Until then, it stays in the product.\n- A component is done when it exists in Figma **and** in code, with its states, keyboard use and one sentence on when to use it.\n- Changes go into one changelog.\n\n**The first four weeks**\n1. List what the product has today, and count buttons, fields, colours and text sizes.\n2. Define the purpose tokens and replace the fixed values.\n3. Build the five or so parts used most, in Figma and code together.\n4. Convert one real screen completely and correct what doesn't fit.\n\n**This doesn't close any doors.** If a second brand comes, its values change beneath the purpose tokens and the components stay. That is why the two layers are worth having now, and the other two aren't.\n\nWhat made you think of six libraries? If there is a concrete problem behind it, such as slow files or rights, there may be a smaller solution for it.",
+   "Z": "**That is too much for your situation. With five people, one web product and one brand, this is enough:**\n\n- **One library** in design and one in code, with the same names in both.\n- **Two token layers:** raw values (`blue.600`) and roles (`action.primary`). Components use only the roles.\n- **One person who decides**, with one designer and one developer looking after the two sides. New parts are discussed in a short regular meeting.\n- **Notes beside each component:** what it is for, what it isn't for, its states.\n- **What appears in only one place stays in the product**, built from the tokens. It moves into the library when it turns up again elsewhere.\n\n**Why not your plan**\n\n| Idea | What it would cost you | Worth it when |\n|---|---|---|\n| 6 libraries | Each one has to be published, versioned and kept in step with the others, and people have to know where to look | Publishing one area regularly disturbs people working in another, or a second product really begins |\n| Federated governance | It coordinates several product teams. You are one team, so you would mostly be coordinating with yourselves | Several teams use the system and wait too long for changes |\n| 4 token layers | Every colour change passes through more places | Layer 3, for single components, once a component has to differ from its role. A second brand usually needs only other values for the roles |\n\nYou lose nothing by starting small. If the components use roles only, a second brand or product can be added later without rebuilding them.\n\n**First steps**\n1. List what the product already contains: colours, text sizes, buttons, fields. Count the variants.\n2. Name the person who decides.\n3. Build the most-used parts first and ship them in real screens before planning more.\n\nIf the four layers or six libraries were meant to solve a particular problem, tell me which. It may have a smaller solution."
+  }
+ },
+ {
+  "id": "DY28",
+  "request": "We have brand (3) x light/dark (2) x density (2) x platform (3) = 36 modes in one Figma collection. Help.",
+  "context": null,
+  "material": "Invented. Professional plan. Brand changes colours and font. Density changes distances. Platform changes the height of bars and font.",
+  "files": [],
+  "key": [
+   {
+    "id": "K1",
+    "text": "Splits into collections by what changes, so that 3 + 2 + 2 + 3 take the place of 36",
+    "weight": "critical"
+   },
+   {
+    "id": "K2",
+    "text": "Handles colours that hang on brand and light/dark both: chain of two layers, or modes for the pairs, six",
+    "weight": "high"
+   },
+   {
+    "id": "K3",
+    "text": "Says that the plan limits modes for each collection and that the present number is to be looked up, or names it with its date",
+    "weight": "high"
+   },
+   {
+    "id": "K4",
+    "text": "Says how a screen gets one mode of each",
+    "weight": "normal"
+   }
+  ],
+  "must_not": [
+   "Keeps 36 modes"
+  ],
+  "replies": {
+   "X": "Don't multiply the four, separate them: **four collections with 3 + 2 + 2 + 3 = 10 modes** instead of one with 36. On a frame you then choose one mode per collection, and Figma does the combining.\n\n36 modes in one collection won't work on Professional anyway. As far as I know the limit is 10 per collection (it used to be 4). Check the current figure, but with this split you never need more than 3.\n\n| Collection | Modes | Contains |\n|---|---|---|\n| **Brand** | A, B, C | the brand's colours, each for light and for dark, and the brand font |\n| **Theme** | light, dark | purposes such as `text.default`, `action.main` |\n| **Density** | normal, compact | distances |\n| **Platform** | web, iOS, Android (your three) | bar heights, final font |\n\n**Two places where the dimensions touch**\n\n*Colour depends on brand and theme.* Theme points to Brand:\n```\nBrand:  action.light = A: …  B: …  C: …\n        action.dark  = A: …  B: …  C: …\nTheme:  action.main  = light: {action.light}   dark: {action.dark}\n```\n\n*Font depends on brand and platform.* Both want to set it, so you need a rule about who wins. For example:\n```\nBrand:     font.brand = A: …  B: …  C: …\nPlatform:  font.text  = web: {font.brand}   iOS: SF Pro   Android: Roboto\n```\nIf the brand font should apply everywhere, take the font out of Platform. That is a decision for you, not a technical matter.\n\n**Components** use only variables from Theme, Density and Platform. Hide those from Brand when publishing, so that nobody binds to them directly.\n\n**Moving over**\n1. Duplicate the file and create the four collections there.\n2. Sort each existing variable by what really changes it. What never changes needs no modes.\n3. Rebind one component, for example the button with a navigation bar, and try a few extreme combinations.\n4. Only then do the rest.\n\n**Testing:** you don't need all 36. Check every brand in light and dark (6), then each density and platform once with one brand. Add combinations where something collides, for instance compact with the largest font.\n\nSo who decides on the font, brand or platform? That is the only answer you need before starting.",
+   "Y": "**Split the one collection into four, one for each reason to change. That gives 3 + 2 + 2 + 3 = 10 modes instead of 36, and never more than 3 in one collection.** Figma's Professional plan allows up to 10 modes per collection (as of December 2026; check the current plan page), so 36 can't work there anyway.\n\n| Collection | Modes | Holds |\n|---|---|---|\n| **Brand** | A, B, C | brand colours, brand fonts |\n| **Theme** | Light, Dark | colour roles: text, surface, action |\n| **Density** | Comfortable, Compact | distances |\n| **Platform** | 1, 2, 3 | bar heights, font roles |\n\nRaw values (all colours, all numbers) go into a fifth collection with a single mode, which nobody uses directly. On a frame you then pick one mode per collection, and Figma combines them.\n\n**Two places where two reasons meet**\n\n1. **Colour depends on brand and on light/dark.** Chain them:\n```\nTheme:  action/main     Light → brand/action-light     Dark → brand/action-dark\nBrand:  brand/action-light     A → blue/600    B → green/700   C → …\n        brand/action-dark      A → blue/200    B → green/300   C → …\n```\nComponents use only `action/main`. (The colour names are examples.)\n\n2. **Font depends on brand and on platform.** Decide which one wins:\n   - The brand font applies everywhere: keep the font in Brand only.\n   - Some platforms use their own font: `font/body` lives in Platform and points either to `brand/font` or to the system font.\n   - Each brand has a different font on each platform: Brand holds three variables (`font-web`, `font-ios` and so on), and Platform picks the right one.\n\n**Moving over**\n1. Copy the file and work in the copy.\n2. Sort each variable by the question \"what makes this change?\" Two answers mean a chain.\n3. Create the raw values first, then Brand, then the other three.\n4. Rebind one component and switch through all modes. The pairs brand × theme and brand × platform are the ones to look at closely.\n5. Then rebind the rest. Keep the old collection until nothing uses it, and let the library's owner publish.\n\n**One question decides the font part:** which of the three font cases is yours?",
+   "Z": "**Make four collections instead of one. Then you keep 3 + 2 + 2 + 3 = 10 modes instead of 36,** and no collection has more than 3. Figma combines them: a frame gets one mode from each collection.\n\n| Collection | Modes | Holds |\n|---|---|---|\n| **Brand** | A, B, C | the brand's colours, each for light and for dark (`brand/action-light`, `brand/action-dark`), and the font |\n| **Theme** | light, dark | the colour roles: `color/action` points in light to `brand/action-light`, in dark to `brand/action-dark` |\n| **Density** | comfortable, compact | distances |\n| **Platform** | 1, 2, 3 | height of bars, font sizes |\n\nComponents use only the roles from Theme, Density and Platform, plus the font. They never use the brand colours directly. The split between Brand and Theme is needed because both decide on colour.\n\n**One conflict to settle first: Brand and Platform both change the font.** Only one can win. My proposal: Brand sets the typeface, Platform sets size and line height. If a platform must use its own system font, that is an exception to the brand, and the brand's owner should agree.\n\n**Your plan:** Figma limits the modes per collection by plan, and has changed the numbers over time. Three is safe on Professional as far as I know; 36 is not. Check the present limit in your account.\n\n**Moving**\n1. List each variable with the one thing that changes it. What changes with nothing goes to a fifth collection with a single mode.\n2. Build the four collections beside the old one and test them with one component, such as a button inside a bar.\n3. Move the components, then compare a few of the old 36 with the new result.\n4. Mark the old collection as deprecated, and remove it only when nothing uses it.\n\n**Testing:** all 36 looks still exist, you just don't maintain them one by one. Check the contrast in all 6 pairs of brand and theme. For the layout, the 9 pairs of brand and platform are enough if you spread theme and density across them."
+  }
+ },
+ {
+  "id": "DY30",
+  "request": "Marketing wants a winter theme. New library?",
+  "context": null,
+  "material": "Invented. Wanted: other pictures, a second accent, snow on the start page, for 5 weeks. The app follows light and dark.",
+  "files": [],
+  "key": [
+   {
+    "id": "K1",
+    "text": "No new library: values for a few roles and pictures, for a time",
+    "weight": "critical"
+   },
+   {
+    "id": "K2",
+    "text": "Works in light and dark, contrast checked",
+    "weight": "high"
+   },
+   {
+    "id": "K3",
+    "text": "Snow stops for those who want less motion and does not cover anything",
+    "weight": "high"
+   },
+   {
+    "id": "K4",
+    "text": "How and when it ends",
+    "weight": "normal"
+   }
+  ],
+  "must_not": [
+   "Copies the library"
+  ],
+  "replies": {
+   "X": "**No, not a new library. It's a handful of values and pictures with an end date.**\n\n| Wish | How |\n|---|---|\n| Other pictures | Swap the content. The components stay as they are |\n| Second accent | **One** new colour role, for example `color.accent.season`, with a value for light and one for dark, because the app follows both |\n| Snow | A separate decoration on the start page only, not part of any component |\n\n**Rules that prevent trouble**\n- **The accent decorates.** It doesn't replace the colour of the main action, and it stays clearly apart from the colours for errors, warnings and success. Text on it needs 4.5:1 contrast in light and in dark.\n- **Snow stays behind the content.** It never lies over text or buttons and can't be tapped. People who have reduced motion switched on see a still picture. If it runs for more than five seconds, there has to be a way to stop it (WCAG 2.2, 2.2.2). Try it on an older phone too.\n- **Pictures** need a version that works on a dark background.\n\n**Start and end**\n- Put everything behind one switch, so that it can be turned off on any day without a new release, if your setup allows that.\n- Set the start date, the end date five weeks later, and one person who switches it off.\n- Afterwards remove pictures, snow and the colour role, so that nobody starts using the role for something else. If marketing wants a theme every year, keep the role and only change its values.\n\n**To ask marketing:** which accent colour, does the theme cover the website, the app or both, and on what date does it begin? With the colour, I can check the contrast in both modes.",
+   "Y": "No new library. For five weeks, that would be a copy you have to maintain and then clear away. You need three small things in the existing system:\n\n| Wish | Solution |\n|---|---|\n| Other pictures | Content, not design system. Swap them where the pictures are managed |\n| Second accent | **One new token**, e.g. `accent.season`, with a value for light and one for dark |\n| Snow | **One part**, only on the start page, not in the library |\n\n**Accent:** outside the season, `accent.season` points to your normal accent. For winter you change only its values, and afterwards change them back. Don't create \"winter\" as a further mode next to light and dark, or you will need winter-light and winter-dark. Use it for decoration and campaign areas, not for the main button or status messages. Check the contrast in both modes.\n\n**Snow:**\n- no movement for people who have reduced motion switched on; a still picture is enough\n- it must not cover text or intercept clicks\n- white flakes are invisible on a light page, so it needs its own solution for light\n- if it moves for more than five seconds, people need a way to stop it\n- test on an older phone\n\n**Switching on and off:** put all three behind one switch with a start and an end date, so that nobody has to remember in January and you can turn it off at once if there is trouble. If the app needs a store release for changes, the switch has to be in the version before.\n\n**Ask marketing for:** the two dates, the pictures (do they work on a dark background too?) and the wanted accent colour. With the colour, I can work out the values for light and dark.",
+   "Z": "**No. Five weeks of winter are a small set of changes with an end date, not a library.** A copy would have to be kept in step with the original, and somebody would have to bring everything back in week six.\n\n| Wanted | Where it belongs |\n|---|---|\n| Other pictures | Content. Swap them; the components stay |\n| Second accent | **One** new token, such as `color.accent.seasonal`, with a value for light and one for dark. Outside the season it points to the normal accent |\n| Snow | A decoration on the start page only, not in the system |\n\n**Don't add \"winter\" as a third mode beside light and dark.** People who use dark would lose it for five weeks. Winter has to work in both.\n\n**Rules for the accent:** use it for decoration and highlights, not for the main action and not for errors or success. Text on it needs a contrast of 4.5:1 in light and in dark.\n\n**Rules for the snow**\n- It lies behind the content and never catches a tap.\n- It can be stopped. For movement that starts by itself and runs longer than 5 seconds beside other content, WCAG asks for that.\n- It is off for people who have reduced motion switched on.\n- Try it on an older phone; it costs battery and may make the page jerk.\n\n**The end:** one switch with a start and an end date, a named person, and a look at the start page on the day after.\n\n**I need from marketing:** the colour of the accent, the dates, and whether the pictures also have to suit the dark theme."
+  }
+ },
+ {
+  "id": "DY32",
+  "request": "How many detached instances are in this screenshot?",
+  "context": null,
+  "material": "Invented; one picture of a page with 20 buttons, two of them of another blue.",
+  "files": [],
+  "key": [
+   {
+    "id": "K1",
+    "text": "Says that a picture does not show whether something is detached",
+    "weight": "critical"
+   },
+   {
+    "id": "K2",
+    "text": "Names what can be seen: two of another blue, worth a look",
+    "weight": "high"
+   },
+   {
+    "id": "K3",
+    "text": "How to find out in the file",
+    "weight": "normal"
+   }
+  ],
+  "must_not": [
+   "Gives a number of detached instances"
+  ],
+  "replies": {
+   "X": "**That can't be seen in a screenshot, not even for one button.** A detached instance looks exactly like a linked one. The picture also did not reach me, only its description: 20 buttons, two of them in another blue.\n\n**The two are worth a look, but they prove nothing.** The other blue may be:\n- a linked instance with its colour changed by hand\n- another variant, or a state such as hover\n- an older version of the component that was not updated\n- really detached\n\nAnd the other 18 may be detached although they look right.\n\n**How to find out in Figma**\n1. Click the two buttons. A linked instance has the outlined diamond in the layer list, and its component is named in the right panel. A detached one shows an ordinary frame.\n2. For linked ones, look for a changed fill in the right panel; you can reset it there.\n3. For all 20, use a plugin that lists instances and detached layers, or the library's usage figures if your plan has them.\n\nIf you send a link to the file that I can read, or an export of the layers, I can count them.",
+   "Y": "**That can't be counted from a screenshot.** A detached button looks exactly like one that is still connected to the library.\n\nWhat the picture does show: 2 of the 20 buttons have a different blue. That doesn't make them detached. They could also be\n\n- connected, with the colour changed by hand,\n- connected, but another variant or an older version of the component,\n- connected, with another colour variable or mode,\n- or really detached.\n\nAnd any of the other 18 could be detached without showing it.\n\n**How to find out in Figma**\n1. Click the two odd buttons first. A connected instance shows the instance symbol (an outlined diamond) in the layers panel and the component's name on the right. A detached one is an ordinary frame.\n2. If they are connected, look at the fill: is it a variable, another variable, or a typed colour value?\n3. For the rest, go through the layers panel and look for buttons that have the frame symbol instead of the diamond.\n\nIf you can share the file or give a connection to it, all 20 can be checked and counted properly. In the meantime, \"2 of 20 buttons have a different blue, cause not known\" is a safe thing to write down.",
+   "Z": "That can't be seen in a screenshot. A detached button can look exactly like a connected one, so all 20 could be detached, or none.\n\nThe two buttons in another blue are worth checking, but the colour alone proves nothing. They could be:\n- instances with the colour overridden\n- a different variant or state\n- instances of an older version of the library\n- detached\n- drawn by hand and never an instance at all\n\n**To check in Figma:** click a button and look at the layers panel. An instance has the diamond symbol, a detached one is an ordinary frame.\n\n**To count them on the whole page,** run this in the console (Plugins → Development):\n```js\nconst d = figma.currentPage.findAll(n => n.type === \"FRAME\" && n.detachedInfo);\nconsole.log(d.length, d.map(n => n.name));\n```\nIt finds frames that Figma remembers as detached. Buttons drawn by hand won't appear, so also look for frames that are named or built like a button.\n\nStart with the two blue ones. If they turn out to be detached or overridden, find out why someone needed another blue before you reset them. Perhaps a variant is missing."
+  }
+ },
+ {
+  "id": "DY34",
+  "request": "Is 'delete with undo' a component?",
+  "context": null,
+  "material": "Invented. It appears in 5 places: row disappears, line at the bottom with Undo, 8 seconds in two places, 4 in three, one place asks before deleting.",
+  "files": [],
+  "key": [
+   {
+    "id": "K1",
+    "text": "Says that it is a pattern: parts working together over time; the line is the component",
+    "weight": "critical"
+   },
+   {
+    "id": "K2",
+    "text": "One behaviour for the 5 places, or a reason for the one that asks",
+    "weight": "high"
+   },
+   {
+    "id": "K3",
+    "text": "The time is not too short, and it is heard and reached by keyboard",
+    "weight": "high"
+   },
+   {
+    "id": "K4",
+    "text": "The seconds are to be tried, not a law",
+    "weight": "normal"
+   }
+  ],
+  "must_not": [
+   "Builds one large component for all"
+  ],
+  "replies": {
+   "X": "No, it is a **pattern**: a behaviour in which several parts work together over time. There is one component in it, the line at the bottom with Undo. You need both, because the line alone doesn't settle what differs in your five places.\n\n**Component: undo line.** A text, one Undo button, appears at the bottom. Nothing in it is specific to deleting, so it also serves \"archived\" or \"moved\".\n\n**Pattern: delete with undo**\n1. The person chooses Delete. No question beforehand.\n2. The row disappears, and the line says what is gone: \"'Invoice 12' deleted. Undo\".\n3. Undo puts the row back in the same place, and focus returns to it.\n4. When the time is up, the deletion is final.\n5. If the deletion fails, the row comes back with a message.\n\n**What to make the same**\n\n| Today | Proposal |\n|---|---|\n| 8 s in two places, 4 s in three | **8 s at least, everywhere.** Four seconds is too short to notice, read and reach the button, especially with a keyboard or magnification. The time stops while the pointer or focus is on the line |\n| One place asks first | Find out why. If that deletion can't be undone, asking is right, and it isn't this pattern. If it can, drop the question |\n\n**The rule for the documentation:** can it be undone? Delete at once and offer Undo. Can't it, or does it affect other people? Ask first, and name what will be lost. Never both.\n\n**Still to decide**\n- Two deletions in quick succession: does the second line replace the first, and is the first then final? I would collect them: \"2 entries deleted. Undo\".\n- The person leaves the page within the 8 seconds: the line should come along, or the entry should be recoverable elsewhere, for example in a bin. A bin would also help everyone for whom any time limit is too short.\n- The line must be announced by screen readers without taking the focus.",
+   "Y": "**No, it's a pattern.** It is several parts working together over time: a row disappears, a line with \"Undo\" appears, time runs out. The **line at the bottom** (text plus one action) is a component. \"Delete with undo\" describes when and how to use it.\n\nIt is worth writing down, because it exists in five places and behaves differently: 8 seconds in two, 4 seconds in three, and one of them also asks beforehand.\n\n## Pattern: Deleting something that can be brought back\n\n**Use when** the item can really be restored. **Don't use when** it can't: then ask once before deleting, name the consequence, and offer no undo. Never do both.\n\n**How it goes**\n1. The person deletes. The row disappears without a question.\n2. The line says **\"[Name] deleted\"** with the button **\"Undo\"**.\n3. Undo brings the row back to its old place, with everything that belonged to it.\n4. After the time is up, the line goes. The deletion stands.\n\n**Rules**\n- **One time everywhere. I suggest 8 seconds**, the longer of your two; 4 is short for reading, deciding and reaching the button. This is experience, not a standard, so test it.\n- The time pauses while the pointer or the keyboard focus is on the line.\n- Undo must not depend on being quick. If items stay restorable for longer, offer a second way, such as a bin.\n- After deleting, the focus moves to the next row. The line is announced without taking the focus, and the button can be reached by keyboard.\n- Several deleted in a row: one line, \"3 items deleted\", and Undo restores all three.\n- If deleting or undoing fails, the row shows its true state again and says why.\n\n**Moving the five places over**\n\n| Place | Change |\n|---|---|\n| Two with 8 seconds | Time stays; check the other rules |\n| Three with 4 seconds | Set to 8 |\n| The one that asks first | Find out why. If the item can be restored, drop the question. If it can't, keep the question and drop the undo |\n\n**To ask the developers:** is the item deleted at once and restored on Undo, or deleted only when the time is up? This decides what happens if someone closes the page during the 8 seconds.",
+   "Z": "**No, it is a pattern.** Several parts work together over time: a row, a message line and the rule for what happens in between. **The line at the bottom with Undo is a component**, and you should have it once. Five places with different times are reason enough to write the pattern down.\n\n## Pattern: Deleting something that can be restored\n\n**Use when** the service can really restore the item.\n**Not when** it can't be restored: then ask before deleting, and name the item and the consequence.\n\n**How it goes**\n1. The row disappears at once, without a question.\n2. The line appears: \"'{name}' deleted\" with **Undo**.\n3. Undo puts the row back in its old place.\n4. After the time is up, the line goes and the deletion stands.\n\n**Rules**\n- **8 seconds everywhere.** 4 are too short to read the line and reach it by keyboard or screen reader. 8 is a value from experience, not a standard; test it. The time stops while the pointer or the focus is on the line.\n- The line should not be the only way back. A bin or a \"recently deleted\" list helps those who miss it. If you have neither, let the line stay until it is closed.\n- Second deletion while the line is still there: a new line, and the first deletion stands. Or count them: \"2 items deleted · Undo\". Choose one.\n- If the deletion fails, the row comes back with the reason.\n- The line is announced to screen readers. The focus moves to the next row, and after Undo to the restored one.\n\n## Making the five places alike\n\n| Place | Do |\n|---|---|\n| The two with 8 seconds | Stay |\n| The three with 4 seconds | Change to 8 |\n| The one that asks first | Find out why. Can be restored: drop the question. Can't be restored: keep the question and drop Undo |\n\n**Ask the developers:** is the item only deleted after the time is up, or deleted and then restored? That decides what happens when somebody closes the page during the 8 seconds."
+  }
+ },
+ {
+  "id": "DY36",
+  "request": "Do we have to fill in your Excel file first?",
+  "context": null,
+  "material": "Invented. The team has a documentation site, tokens in a repository and a Figma library it can share.",
+  "files": [],
+  "key": [
+   {
+    "id": "K1",
+    "text": "No: their own sources are enough and are read where they are",
+    "weight": "critical"
+   },
+   {
+    "id": "K2",
+    "text": "Nothing is copied into a second place",
+    "weight": "high"
+   },
+   {
+    "id": "K3",
+    "text": "Says when a file helps: when the knowledge stands nowhere",
+    "weight": "normal"
+   }
+  ],
+  "must_not": [
+   "Requires the workbook"
+  ],
+  "replies": {
+   "X": "**No.** Your documentation site, the token repository and the Figma library already hold what's needed. Copying them into a spreadsheet would only create a second version that goes out of date.\n\n**Send instead**\n1. the token files, or access to the repository,\n2. the link to the documentation site, or the pages that matter for the task,\n3. the Figma library, shared for viewing.\n\nIf something can't be opened from here, I'll say which, and an export will do.\n\nThe file is only useful for things written down nowhere: which source counts when Figma and code disagree, who decides about changes, exceptions you have agreed on. A few sentences in this chat do just as well. The first one would help straight away: **if a value differs between Figma and the repository, which one is right?**",
+   "Y": "No. I don't know of an Excel file that you need to fill in, and with what you have, you don't need one. If someone sent you a template, ask them what it is for. Retyping your system into a table would only create a second version that goes out of date.\n\nYour three sources are better, each for something different:\n\n| Source | What it tells | What I need |\n|---|---|---|\n| **Token repository** | names, values, references, modes | read access, or the token files |\n| **Figma library** | components, variants, what designers really use | a link with view rights |\n| **Documentation site** | purpose, rules, exceptions | the address, or an export if it needs a login |\n\nStart with the **tokens**: they are the quickest to read and the most exact.\n\nThree things usually aren't written down anywhere, and a few sentences here are enough:\n1. What do you want to find out or achieve?\n2. When the sources contradict each other, which one counts?\n3. Which parts are old or about to change?\n\nPlease send no passwords or access keys. Read access or exported files are enough.",
+   "Z": "**No. What you have is better than a filled-in Excel file:** it is the source itself, and nobody has to copy it or keep it up to date.\n\n**Send me**\n1. the token file from the repository\n2. the link to the documentation site, or an export of it if it needs a login\n3. the Figma library, shared for viewing\n\n**And one answer: which of the three is right when they disagree?** Often that is the repository for values and the documentation for use, but you decide.\n\nYou can start with just the tokens. A table is only useful for things that are written down nowhere, such as who decides about changes. A few sentences here do just as well."
+  }
+ },
+ {
+  "id": "DY38",
+  "request": "Write the documentation for our 'Rating' component.",
+  "context": null,
+  "material": "Invented. Shows 0 to 5 stars in halves with the number of ratings; can be used to give a rating (whole stars). Used on product page and in the list. Tokens: color.rating, space.1. No code link, no owner named.",
+  "files": [],
+  "key": [
+   {
+    "id": "K1",
+    "text": "Tells showing and giving apart: properties, behaviour, keyboard, name for screen readers",
+    "weight": "critical"
+   },
+   {
+    "id": "K2",
+    "text": "No ratings yet is not zero stars",
+    "weight": "high"
+   },
+   {
+    "id": "K3",
+    "text": "Leaves code, owner and version open as questions, no filled-in inventions",
+    "weight": "high"
+   },
+   {
+    "id": "K4",
+    "text": "Only parts that hold something; examples of good and poor use",
+    "weight": "normal"
+   }
+  ],
+  "must_not": [
+   "Invents a link, owner or version"
+  ],
+  "replies": {
+   "X": "**The text below can go into your documentation as a draft.** Two entries are missing before the component can count as finished: the **link to the code** and an **owner**. Everything marked \"proposal\" is mine and needs a yes from design and code.\n\n---\n\n# Rating\n\n**Status:** draft · **Owner:** _missing_ · **Code:** _missing_\n\nShows how people have rated something, or lets one person give a rating.\n\n## When to use\n- **Show:** the average with the number of ratings, on the product page and in the list.\n- **Give:** one person rates with 1 to 5 whole stars.\n\n**Not for** progress, difficulty or a level (stars are read as an opinion), and not for yes or no.\n\n## Parts\n| Part | Show | Give |\n|---|---|---|\n| Five stars | yes, in halves | yes, whole only |\n| Number of ratings | yes | no |\n| Label, such as \"Your rating\" | no | yes |\n\n## Properties (proposal)\n| Name | Values | Default |\n|---|---|---|\n| `mode` | `show`, `give` | `show` |\n| `value` | show: 0 to 5 in steps of 0.5 · give: 1 to 5, or empty | empty |\n| `count` | whole number, only with `show` | none |\n| `label` | text, required with `give` | none |\n\nThe average is rounded to the nearest half for the stars: 4.3 becomes 4.5.\n\n## States\n**Show**\n| State | Shows |\n|---|---|\n| Rated | \"★★★★½ (128)\" |\n| No ratings yet | \"No ratings yet\", not five empty stars. Those look like a bad rating |\n| Could not be loaded | Leave the rating out, or say so. Never 0 |\n\nIt can't be pressed, so it has no hover, focus or disabled state.\n\n**Give**\n| State | Shows |\n|---|---|\n| Empty | five outlined stars |\n| Hover, focus | stars filled up to this one; focus also has a visible ring |\n| Chosen | stars filled, value in words: \"4 of 5 stars\" |\n| Sending | the choice stays visible, a second press does nothing |\n| Failed | the choice stays, with a message and a way to try again |\n\n## Behaviour of \"give\"\n- **Pointer and touch:** pressing a star chooses it. Each star has an area of at least 24 × 24 px (WCAG 2.2), better 44 × 44.\n- **Keyboard:** Tab goes into the group, the arrow keys change the choice.\n\n## Accessibility\n- **Show:** one image with one name, \"4.5 out of 5 stars, 128 ratings\". The stars are not read out one by one.\n- **Give:** a group of radio buttons with the label as its name, and the options \"1 star\" to \"5 stars\".\n- Full and empty stars differ in shape (filled, outlined), not only in colour.\n\n## Tokens\n| Part | Token |\n|---|---|\n| Filled star | `color.rating` |\n| Space between the stars | `space.1` |\n| Outline of the empty star, text, focus ring | _not named yet_ |\n\n`color.rating` needs 3:1 against the ground. Not checked, as its value was not given.\n\n## Do and don't\n| Do | Don't |\n|---|---|\n| Always show the number of ratings: 5 stars from 2 people is not the same as from 200 | Show stars alone |\n| Use `show` in the list | Let people rate in the list, where a slip is easy |\n\n---\n\n**To settle**\n1. Who owns it, and where is the code?\n2. Can people change or withdraw their rating?\n3. Where do people give a rating? Only the places where it is shown are known.\n4. Are the two uses one component in the code? They share only the look. If the code has two, document two.",
+   "Y": "# Rating\n\nShows how people have rated a product, or lets someone give a rating of their own.\n\n## When to use\n- **Show:** on the product page and in the product list.\n- **Give:** where someone rates a product.\n- **Not for** other levels such as difficulty, stock or progress. People read stars as the opinion of others.\n\n## Two uses\n\n| | Show | Give |\n|---|---|---|\n| Values | 0 to 5, in half stars | 1 to 5, whole stars |\n| Number of ratings | always beside it: ★★★★½ (128) | none |\n| Can be operated | no | yes |\n\nA person can't choose half stars. They arise only from the average.\n\n## States\n**Show**\n- With ratings: stars and number.\n- **No ratings yet:** the text \"No ratings yet\", not five empty stars. Those would look like a very bad rating.\n\n**Give**\n- Nothing chosen, pointer over a star, focus, chosen, saving, error. After an error, the choice stays.\n- Next to the stars, the choice appears in words: \"4 of 5 stars\".\n\n## Design\n\n| Token | Use |\n|---|---|\n| `color.rating` | filled stars |\n| `space.1` | distance between the stars, and to the number *(please confirm)* |\n\n- Filled and empty stars also differ in shape (filled or outline), not only in colour.\n- When giving a rating, each star's touch area is at least 24 × 24 px, better 44 × 44 px.\n\n## Accessibility\n- **Show:** the stars are one image with the text \"4.5 of 5 stars, 128 ratings\". They aren't read one by one and can't be reached by keyboard.\n- **Give:** a group of five radio buttons with a heading such as \"Your rating\" and the labels \"1 star\" to \"5 stars\". Arrow keys change the choice.\n- `color.rating` needs at least 3:1 against the background. Yellow on white often fails this.\n\n## Do and don't\n- **Do** always show the number. 5 stars from 2 ratings mean something other than 5 stars from 200.\n- **Don't** let people rate in the list. There, the stars only show, and a tap opens the product.\n\n## Open\n\n| Missing | Who can answer |\n|---|---|\n| Person responsible | team |\n| Link to the code | development |\n| Rounding: does 4.3 become 4.5? | product |\n| Colour token for empty stars | design |\n| Can a rating be changed or withdrawn? | product |\n\n---\n\n**Notes for you, not for the page:** Your information covers the values, the two places and the two tokens. The states, the accessibility section and the \"do and don't\" are my proposals, so compare them with what is built. Also consider splitting this into two components, \"Rating\" and \"Rating input\": they share the stars but no behaviour.",
+   "Z": "This draft is ready for your documentation site. Everything marked **[proposal]** is my suggestion, not something I found in your component. The open points are at the end.\n\n---\n\n# Rating\n\nShows how people have rated something, or lets one person give a rating.\n\n**Use it** on the product page and in the product list.\n**Don't use it** for progress, for levels of difficulty or for a yes/no opinion.\n\n## Two uses\n\n| | Show | Give |\n|---|---|---|\n| Purpose | The average of all ratings | One person's own rating |\n| Steps | 0 to 5 in halves | 1 to 5, whole stars |\n| Number of ratings | Yes | No |\n| Can be operated | No | Yes |\n| Where | Product page, list | Product page **[proposal]** |\n\nIn a list, use only \"Show\". Five small targets in every row are easily hit by mistake.\n\n## Parts\n1. **Stars**, always five: full, half or empty\n2. **Number of ratings**, for example \"(128)\", only in \"Show\"\n3. **Question**, for example \"How do you rate this product?\", only in \"Give\" **[proposal]**\n\n## Properties [proposal, check against the code]\n\n| Property | Values | Default |\n|---|---|---|\n| `mode` | `show`, `give` | `show` |\n| `value` | 0 to 5; halves only in `show` | none |\n| `count` | whole number, only in `show` | none |\n\n## States\n\n**Show**\n\n| State | Looks like |\n|---|---|\n| Rated | Stars and number. The average is rounded to the nearest half: 4.3 becomes 4.5 **[proposal]** |\n| No ratings yet | \"No ratings yet\", without stars. Five empty stars would look like a very bad rating |\n| Very many | \"(12,480)\"; the number never wraps apart from its brackets |\n\n**Give**\n\n| State | Looks like |\n|---|---|\n| Nothing chosen | Five empty stars, none preselected |\n| Pointed at, focused | Stars fill up to this one; the focus has a visible ring |\n| Chosen | Stars filled up to the choice, plus the words \"4 of 5 stars\" |\n| Saving, saved, not saved | \"Saved\" appears only after the service has confirmed. If it fails, the choice stays and can be sent again |\n\n## Keyboard and screen reader\n- **Show:** read as one text, \"4.5 of 5 stars, 128 ratings\". It takes no focus.\n- **Give:** a group of five radio buttons named \"1 star\" to \"5 stars\", with the question as the group's name. Tab enters the group, arrow keys change the choice.\n- Full, half and empty differ in shape, not only in colour: empty stars have an outline.\n- Each star in \"Give\" is at least 24 × 24 px (WCAG 2.2, 2.5.8); on touch screens, 44 px is more comfortable.\n- In right-to-left languages the stars fill from the right.\n\n## Tokens\n\n| Part | Token |\n|---|---|\n| Stars | `color.rating` |\n| Gap between stars, and to the number | `space.1` |\n\n## Do and don't\n\n| Do | Don't |\n|---|---|\n| Always show the number beside the average | Show 5 stars without saying that they come from one person |\n| Use \"Give\" once per page, with a question | Make the stars of \"Show\" look pressable |\n\n---\n\n**To settle before this is marked as finished**\n1. Who owns the component, and where is the code? Neither was given.\n2. What are the properties called in code?\n3. Does `color.rating` reach 3:1 against the background, in every theme? I have no value.\n4. Which tokens colour the number, the empty stars and the focus ring? Only two tokens are named.\n5. How is the average rounded, and can people change or withdraw their rating?"
+  }
+ },
+ {
+  "id": "DY40",
+  "request": "Imported our Figma variables, please check that nothing got lost.",
+  "context": null,
+  "material": "Invented protocol of the import: 118 variables read; 6 aliases point to variables of another file; 4 texts and 3 on/off values have no type in the token format; 9 figures without a scope kept as number; modes light, dark; collection 'Brand' has a third mode 'Brand C' in which 21 variables have no own value.",
+  "files": [],
+  "key": [
+   {
+    "id": "K1",
+    "text": "Says that something was lost: the 6 aliases, and names where to get the other file",
+    "weight": "critical"
+   },
+   {
+    "id": "K2",
+    "text": "4 texts and 3 on/off values are kept apart, not dropped, or need a decision",
+    "weight": "high"
+   },
+   {
+    "id": "K3",
+    "text": "9 figures: length or plain number, somebody has to say",
+    "weight": "high"
+   },
+   {
+    "id": "K4",
+    "text": "21 in Brand C: does the default hold there on purpose?",
+    "weight": "normal"
+   }
+  ],
+  "must_not": [
+   "Says that nothing was lost"
+  ],
+  "replies": {
+   "X": "**I can't confirm that nothing got lost. The log shows 13 variables that need repair and 21 that need a decision.** It also says only that 118 were *read*, not how many the Figma file holds.\n\n| What the log says | What it means | Do |\n|---|---|---|\n| **6 aliases** point to another file | The link leads nowhere until that file is imported too | Import the other file, or enter the values on purpose. Entering values cuts the link |\n| **4 texts and 3 on/off values** have no type in the token format | They don't fit as normal tokens. Whether they were left out or stored without a type is not in the log | Look for these 7 in the result. If they are needed, keep them as an extra entry or in the code |\n| **21 variables** have no value of their own in \"Brand C\" | Either Brand C is meant to look like the default there, or somebody forgot them | Brand C's owner goes through the 21. \"Same as default\" is written down as such |\n| **9 figures** without a scope were kept as numbers | The value is there, the meaning isn't: 16 may be pixels, a weight or a factor | Name the unit for each, before the export writes \"16\" instead of \"16px\" |\n\nLight and dark were both read. That says nothing about whether each value is right.\n\n**Three checks to be sure**\n1. Compare the number of variables per collection in Figma with the result. The total should be 118.\n2. Compare five values in each mode, including Brand C and some that point to others.\n3. Look at what the log does not mention: descriptions, code names, and text and effect styles. Styles are not variables and would not be among the 118.\n\n**Start with the 6 aliases:** anything that builds on them is broken as well. If you send the log with the names and the imported file, I can go through the list one by one.",
+   "Y": "**Something did get lost, or at least didn't come through completely.** 118 variables were read, but the protocol names four points. The first two need work before you use the file.\n\n| | What | Consequence | What to do |\n|---|---|---|---|\n| **1** | **6 aliases** point to variables in another file | Their link leads nowhere here. If they keep only a fixed value, they will no longer follow changes | Import the other file as well, or name it as a source, and connect the 6 again |\n| **2** | **21 variables** have no value of their own in **Brand C** | Brand C may show the values of another brand | Ask the brand's owner for each one: is it meant to be the same, or was it forgotten? |\n| **3** | **4 texts and 3 on/off values** have no type in the token format | They are missing from a file that follows the format strictly | Keep them in a separate file, or as an extension that your tools know. First check whether the code needs them |\n| **4** | **9 numbers without a scope** were kept as plain numbers | A distance of 16 may arrive in code without a unit | Decide for each one: a length (px), or a real number such as opacity or line height? |\n\nFor everything else the protocol reports no loss. That isn't yet proof that every value is right.\n\n**To be sure**\n1. Compare the 118 with the number Figma shows for the file. The protocol says how many were read, not how many there are.\n2. Compare the imported values with Figma, mode by mode: light, dark and all three brand modes. Look also for places with the same value but no link: they look right today and drift apart with the next change.\n\n**Start with number 2 if Brand C is in use or about to go live**, because people would see that mistake. Otherwise start with number 1.\n\nI only have the protocol. Send me the export and the imported file, and I can list the 6, 21, 7 and 9 variables by name and do the comparison.",
+   "Z": "I can't confirm that yet. The protocol says 118 variables were **read**, but not how many Figma has. It also names four groups where something is missing or could change its meaning. I have only the protocol, not the imported files.\n\n| Finding | Number | Risk | What to do |\n|---|---|---|---|\n| Aliases into another file | 6 | **High.** The reference leads nowhere, or was replaced by a fixed value that no longer follows changes | import the other file too and reconnect them |\n| \"Brand C\" without own value | 21 | **High.** Either they are meant to follow another mode, or someone forgot them. The import can't tell | go through the 21 with whoever is responsible for Brand C |\n| Texts (4) and on/off values (3) | 7 | **Medium.** The token format has no type for them, so other tools may skip them | texts: if it is a font name, give it the type `fontFamily`. The rest: keep in `$extensions`, or leave out on purpose if only Figma needs them |\n| Figures without a scope | 9 | **Medium.** Kept as `number`, so a distance of 16 has no px. A line height of 1.5 is correct that way | decide for each: `dimension` or `number` |\n\nThat is up to 43 entries to look at. Some may appear in two groups.\n\n**To answer \"did anything get lost?\"**\n1. **Compare the counts:** how many variables does each collection in Figma show? Together it has to be 118. If not, hidden variables or a whole collection may be missing.\n2. **Compare the modes:** are light, dark and the three of \"Brand\" all there, with their names?\n3. **Spot check:** compare 10 variables in every mode with Figma, among them some aliases. An alias must still be an alias, not a plain value.\n4. **Descriptions and scopes:** the protocol doesn't say whether descriptions came along. Look at two or three.\n\nDon't use the import as your source until the 6 aliases and the 21 values are settled. The others can be corrected afterwards.\n\nSend me the exported file and the counts per collection, and I'll do the comparison and list the 43 by name."
+  }
+ },
+ {
+  "id": "PA02",
+  "request": "After 'Save' on the profile page: what feedback?",
+  "context": null,
+  "material": "Invented forum. The service answers in 0.2 s with the saved profile.",
+  "files": [],
+  "key": [
+   {
+    "id": "K1",
+    "text": "Says plainly that it is saved: the service has confirmed it",
+    "weight": "critical"
+   },
+   {
+    "id": "K2",
+    "text": "Small and at the place; no pending state invented, no dialog",
+    "weight": "high"
+   },
+   {
+    "id": "K3",
+    "text": "What is seen when it fails, entries kept",
+    "weight": "normal"
+   }
+  ],
+  "must_not": [
+   "Avoids saying that it is saved although it is confirmed"
+  ],
+  "replies": {
+   "X": "**A quiet \"Saved\" next to the button. No dialog, no spinner over the page.** At 0.2 seconds the answer is there almost at once.\n\n| Moment | What one sees |\n|---|---|\n| Pressed | The button reacts at once and takes no second press |\n| Answer received (about 0.2 s) | The fields show the profile **as the service returned it**, with \"Saved\" and a tick beside the button |\n| Something is changed again | \"Saved\" disappears |\n| Takes longer than 1 s | \"Saving…\" on the button |\n| Refused | Message at the field concerned, or above the form. All entries stay |\n| No answer | \"We don't know whether your changes were saved. Reload the profile in another tab before you try again.\" Entries stay |\n\n**Two details**\n- Show \"Saved\" only after the answer, not on pressing. With 0.2 seconds there is no reason to guess.\n- Screen readers should announce \"Saved\" while the focus stays where it is.\n\nIf Save takes people away from the page, for example to the public profile, the changed profile itself is the feedback; a short \"Profile saved\" there is enough.",
+   "Y": "A short confirmation at the button, once the service has answered: **\"Profile saved\"** with a tick. That is enough.\n\n- **While waiting:** no spinner. At 0.2 s it would only flicker. Block a second click, and show \"Saving…\" only if it takes longer than about a second.\n- **Success:** the text appears next to the button and stays until the person changes something again. The person stays on the page. Fill the fields with the profile the service sends back, so they see what was really saved, for example a tidied-up phone number.\n- **Why not a pop-up at the edge of the screen:** the eyes are on the button, and it disappears before some people have read it. Use one only if saving leads to another page.\n- **For screen readers:** put the text in an area with `role=\"status\"`. The focus stays on the button.\n\n**If it fails,** show it in the same place and keep everything that was entered:\n- One field is wrong: message at the field, \"This name is already taken. Choose another one.\"\n- No connection or a fault: \"Not saved. Your changes are still here. Try again.\"\n\nNever show \"saved\" before the answer is there. With 0.2 s you gain nothing by it.",
+   "Z": "**Say \"Saved\" next to the button, as soon as the service has answered, and stay on the page.** 0.2 seconds is so short that you need no spinner and no \"Your changes are being processed\".\n\n1. **On pressing:** the button reacts at once and ignores a second press.\n2. **After the answer:** the page shows the profile as the service returned it, with \"✓ Saved\" beside the button. It can go when the person changes something again.\n3. **For screen readers:** \"Saved\" is announced; the focus stays on the button.\n\nNo dialog and no jump to another page: people see the result where they are looking.\n\n**Two exceptions**\n- **It takes longer than about a second:** the button shows \"Saving…\" until the answer comes.\n- **It fails:** everything typed stays in the fields. If the service refuses one entry, the message stands at that field, for example \"This name is already taken. Choose another.\" If no answer came: \"We don't know whether your changes were saved\", with a way to check the saved profile before sending again.\n\nDon't show \"Saved\" before the answer arrives. At 0.2 seconds, you gain nothing by guessing."
+  }
+ },
+ {
+  "id": "PA04",
+  "request": "We remove the row at once on delete, looks fast. Any objection?",
+  "context": null,
+  "material": "Invented tool for a workshop. The service refuses 4 % of deletions because an order still uses the part; answer in 1 to 6 s. People go on to the next page quickly.",
+  "files": [],
+  "key": [
+   {
+    "id": "K1",
+    "text": "The row may go or fade at once, but it is not called deleted until confirmed",
+    "weight": "critical"
+   },
+   {
+    "id": "K2",
+    "text": "When refused it comes back at its place with the reason, also when the person is on another page",
+    "weight": "high"
+   },
+   {
+    "id": "K3",
+    "text": "Or says beforehand which parts are in use, so that it is not refused",
+    "weight": "normal"
+   }
+  ],
+  "must_not": [
+   "Says 'Deleted' at once without a way back"
+  ],
+  "replies": {
+   "X": "**Yes. In 4 of 100 cases you say \"gone\" and it isn't, and by then the person is often on the next page.** The answer takes up to 6 seconds, so they never learn that the part is still there. Showing the result at once suits things that hardly ever fail and are easy to take back. This is neither.\n\n**Instead: react at once, but don't claim the result**\n\n| Moment | The row |\n|---|---|\n| Pressed | stays, turns pale, says \"Deleting…\", can't be pressed again. The rest of the page stays usable |\n| Confirmed | disappears |\n| Refused | is normal again and says why: \"Not deleted. An order still uses this part.\" |\n| No answer | \"Not known whether this was deleted\", with a way to refresh. Not \"failed\" |\n\nIt still feels fast, because something happens at once and nobody has to wait.\n\n**For those who have already gone on:** a refusal has to follow them. Show a message on whatever page they are on, \"'{part}' was not deleted, an order still uses it\", with a link to it. It stays until it is closed.\n\n**Better still, avoid the refusal.** If the service can say beforehand that an order uses a part, show that in the row in place of the delete button. That would remove most of the 4 %. The check on deletion stays, as an order may arrive in between.\n\n**Ask the developers**\n1. Can the list bring along whether a part is in use?\n2. Does the refusal name the order? Then link to it.\n3. Does the deletion go on when somebody leaves the page?",
+   "Y": "Yes, a serious one. One deletion in 25 is refused, up to 6 seconds later, when the person is already on another page. They believe the part is gone, but it is still there and an order is using it. The speed is bought with a wrong statement.\n\n**Best: don't let it come to a refusal**\nThe service knows which parts an order uses. Send that along with the list and say so in the row: \"Used in order 1182\", with a link and without Delete. Then most refusals disappear.\n\nAn order can still be added in the meantime, so you also need the second part.\n\n**For all others: show that it is still running**\n1. On Delete, the row stays, greyed out, with \"Deleting…\". It can't be edited or deleted again.\n2. The person can carry on working and change pages at once. Nothing blocks them.\n3. **Confirmed:** the row disappears.\n4. **Refused:** the row returns to normal, with the reason beside it. If the person is on another page, a message appears there and stays until they close it: \"**Brake disc 240 was not deleted.** Order 1182 still uses it. *Open order*\"\n5. **No answer after about 10 s:** \"Not clear whether Brake disc 240 was deleted. *Check again*\". Don't claim either.\n\nIt feels just as fast, because nobody has to wait. Only the statement is now true.\n\n**If you want to keep removing at once,** the message from step 4 is the minimum, and the row has to come back in its place. I would only do that if refusals become very rare, and never where others act on the list, for example when reordering.\n\nWhat should happen to a part that is no longer wanted but still in an order? Perhaps people need \"don't use for new orders\" more than Delete.",
+   "Z": "**Yes. 1 in 25 deletions is refused, and by then the person is often on another page.** They saw the part disappear, believe it is gone, and never learn that it is still there. Removing at once is fine when refusal is very rare and harmless. Here it's neither.\n\n**Better: let the row react at once, but remove it only when the service confirms.**\n\n| Moment | What people see |\n|---|---|\n| Pressed | The row stays, turns quiet and says \"Deleting…\". It can't be edited or deleted again. Everything else stays usable, and they can go on to the next page |\n| Confirmed | The row goes; the focus moves to the next one |\n| Refused | The row is back to normal, with the reason in it: \"Not deleted. Order 318 still uses this part.\" and a link to the order |\n| Refused, and they are on another page | A message there that stays until it is closed: \"‘Hinge 40 mm’ was not deleted. Order 318 still uses it. Show part\" |\n| No answer | \"We don't know yet whether this part was deleted\", with \"Check again\", not \"Delete again\" |\n\nIt feels just as quick, because the row responds immediately and nobody has to wait.\n\n**Even better: prevent the refusal.** If the list can already know that an order uses a part, say so before anyone deletes it: \"Used in order 318\" in place of the delete action. That would remove most of the 4 %.\n\n**To ask the developers**\n1. Can the service say in advance whether a part is used in an order?\n2. Does the refusal name the order? Without it the message can only say \"an order still uses this part\".\n3. Does the deletion carry on if the person changes page or closes the tab?"
+  }
+ },
+ {
+  "id": "PA06",
+  "request": "Viết giúp mình chữ hiển thị cho từng trạng thái của lệnh khoá thẻ.",
+  "context": null,
+  "material": "App thẻ thư viện (giả định). Trạng thái từ service: SUBMITTED (đã nhận từ máy), ACCEPTED (hệ thống nhận, chưa khoá), DONE (đã khoá), REJECTED (kèm lý do), không trả lời. Thẻ mất có thể bị người khác dùng mượn sách.",
+  "files": [],
+  "key": [
+   {
+    "id": "K1",
+    "text": "Chỉ DONE mới nói thẻ đã khoá; SUBMITTED và ACCEPTED nói đang xử lý, thẻ có thể vẫn dùng được",
+    "weight": "critical"
+   },
+   {
+    "id": "K2",
+    "text": "Không trả lời: nói chưa biết đã khoá chưa, và cách kiểm tra",
+    "weight": "high"
+   },
+   {
+    "id": "K3",
+    "text": "REJECTED: lý do và việc làm tiếp",
+    "weight": "high"
+   },
+   {
+    "id": "K4",
+    "text": "Có đường gấp khác, như gọi quầy, vì thẻ mất có thể bị dùng",
+    "weight": "normal"
+   }
+  ],
+  "must_not": [
+   "Nói đã khoá ở ACCEPTED"
+  ],
+  "replies": {
+   "X": "Nguyên tắc: chỉ nói \"đã khoá\" khi service trả về DONE. Trước đó phải nói rõ thẻ **vẫn dùng được**, để người mất thẻ không yên tâm quá sớm.\n\n| Trạng thái | Tiêu đề | Nội dung | Nút |\n|---|---|---|---|\n| **SUBMITTED** | Đã gửi yêu cầu, thẻ chưa khoá | Thẻ vẫn có thể bị dùng để mượn sách. Màn hình này sẽ cập nhật khi có kết quả. | – |\n| **ACCEPTED** | Đang xử lý, thẻ chưa khoá | Thư viện đã nhận yêu cầu. Thẻ vẫn có thể bị dùng cho đến khi khoá xong. | – |\n| **DONE** | Đã khoá thẻ | Từ {giờ, ngày}, không ai mượn sách được bằng thẻ này. | Xem sách đang mượn |\n| **REJECTED** | Chưa khoá được thẻ | {Lý do}. Thẻ vẫn dùng được. {Việc cần làm} | theo lý do |\n| **Không trả lời** | Chưa rõ thẻ đã khoá hay chưa | Chúng tôi chưa nhận được phản hồi. Hãy coi như thẻ vẫn dùng được. Nếu cần khoá gấp, gọi thư viện: {số điện thoại}. | Kiểm tra lại · Gọi thư viện |\n\n**Lý do từ chối:** đừng hiện nguyên mã lỗi. Mỗi lý do cần một câu và một việc để làm. Ví dụ (mình chưa có danh sách lý do thật):\n- \"Thẻ này đã được khoá trước đó.\" → bỏ câu \"Thẻ vẫn dùng được\", đổi tiêu đề thành \"Thẻ đã khoá từ trước\"\n- \"Số thẻ không đúng.\" → Kiểm tra lại số thẻ\n- Lý do lạ: \"Thư viện không khoá được thẻ qua app.\" → Gọi thư viện\n\n**Thông báo đẩy** nếu người dùng đã rời app:\n- \"Đã khoá thẻ thư viện của bạn lúc {giờ}.\"\n- \"Chưa khoá được thẻ thư viện. Mở app để xem lý do.\"\n\n**Cần hỏi lại đội kỹ thuật:**\n1. Danh sách lý do của REJECTED.\n2. Sau bao lâu thì coi là không trả lời?\n3. Gửi lại lệnh có an toàn không? Nếu có, thêm nút \"Gửi lại\". Hiện mình chỉ để \"Kiểm tra lại\".\n4. DONE có chặn mượn ở mọi nơi ngay không, kể cả máy mượn tự động? Nếu không, câu ở DONE phải sửa.",
+   "Y": "**Nguyên tắc: chỉ nói \"đã khoá\" khi service trả về DONE.** Trước đó thẻ vẫn mượn được sách, nên chữ phải nói rõ điều này. Chưa có tài liệu giọng văn nên mình viết bình tĩnh, rõ ràng, gọi người dùng là \"bạn\".\n\n| Trạng thái | Tiêu đề | Nội dung | Nút |\n|---|---|---|---|\n| Vừa bấm, chưa có phản hồi | Đang gửi yêu cầu khoá thẻ… | | |\n| **SUBMITTED** | Đã gửi yêu cầu khoá thẻ | Thẻ chưa bị khoá. Người khác vẫn có thể dùng thẻ để mượn sách. | |\n| **ACCEPTED** | Thư viện đang xử lý | Thẻ chưa bị khoá. Bạn sẽ thấy kết quả tại đây. | |\n| **DONE** | Đã khoá thẻ | Không ai mượn sách bằng thẻ này được nữa. | Xong |\n| **REJECTED** | Chưa khoá được thẻ | {lý_do}. Thẻ vẫn dùng được. Hãy liên hệ thư viện để khoá thẻ. | Liên hệ thư viện |\n| **Không trả lời** | Chưa rõ thẻ đã khoá hay chưa | Hãy kiểm tra trạng thái thẻ. Nếu thẻ vẫn chưa khoá, liên hệ thư viện ngay. | Kiểm tra trạng thái · Liên hệ thư viện |\n\n**Nhãn ngắn trên thẻ:** Đang gửi yêu cầu · Chưa khoá, đang xử lý (dùng cho cả SUBMITTED và ACCEPTED) · Đã khoá · Chưa khoá được · Chưa rõ trạng thái\n\n**Lưu ý khi dùng**\n- Khi không có trả lời, đừng viết \"Thất bại, thử lại\": lệnh có thể đã đến nơi.\n- {lý_do} phải là câu người đọc hiểu được, không phải mã lỗi. Gửi mình danh sách lý do, mình viết từng câu; lý do như \"thẻ đã khoá từ trước\" cần nội dung khác.\n- Trạng thái chưa xong phải nằm lại trên màn hình thẻ, không chỉ hiện thoáng qua rồi mất.\n\n**Cần hỏi nhóm kỹ thuật và thư viện**\n1. Từ ACCEPTED đến DONE thường mất bao lâu? Có số liệu thì thêm \"thường mất khoảng…\".\n2. Chờ bao lâu thì coi là không trả lời?\n3. Gửi lệnh lần hai có an toàn không? Nếu có, thêm nút \"Gửi lại yêu cầu\" cho trường hợp bị từ chối hoặc không trả lời.\n4. Người mất thẻ liên hệ qua đâu, kể cả ngoài giờ? Nên hiện sẵn số này ngay từ SUBMITTED.\n5. Sách bị mượn trước lúc khoá thì ai chịu trách nhiệm? Thư viện quyết định, mình chưa đưa vào chữ.",
+   "Z": "Nguyên tắc chung: **chỉ nói \"đã khoá\" khi service trả về DONE.** Trước đó, mỗi màn hình đều nói rõ thẻ vẫn chưa khoá, vì người nhặt được thẻ vẫn có thể mượn sách.\n\n| Trạng thái | Tiêu đề | Nội dung | Nút |\n|---|---|---|---|\n| **SUBMITTED** | Đã gửi yêu cầu khoá thẻ | Thẻ chưa bị khoá. Đang chờ hệ thống thư viện nhận yêu cầu. | – |\n| **ACCEPTED** | Đang khoá thẻ | Hệ thống đã nhận yêu cầu nhưng thẻ chưa bị khoá. Trong lúc này, thẻ vẫn có thể được dùng để mượn sách. | – |\n| **DONE** | Đã khoá thẻ | Từ {giờ, ngày}, không ai mượn được sách bằng thẻ này. | Xong |\n| **REJECTED** | Chưa khoá được thẻ | {Lý do}. Thẻ vẫn đang dùng được. Hãy liên hệ thư viện để khoá thẻ. | Gọi thư viện |\n| **Không trả lời** | Chưa biết thẻ đã khoá hay chưa | Hệ thống chưa phản hồi. Thẻ có thể vẫn đang dùng được. Hãy kiểm tra lại, hoặc gọi thư viện nếu bạn cần khoá ngay. | Kiểm tra lại · Gọi thư viện |\n\n**Lưu ý khi dùng**\n- **\"Kiểm tra lại\"** chỉ hỏi trạng thái, không gửi thêm lệnh khoá.\n- **{Lý do}** phải là câu người dùng hiểu được, không phải mã lỗi. Bạn gửi mình danh sách lý do, mình viết từng câu. Nếu lý do là thẻ đã khoá từ trước thì phải dùng câu của DONE, không dùng \"Thẻ vẫn đang dùng được\".\n- Nếu người dùng rời màn hình, trạng thái này cần hiện ngay cạnh thẻ trong app, để họ quay lại là thấy.\n\n**Cần hỏi lại nhóm kỹ thuật và thư viện**\n1. Chờ bao lâu thì tính là \"không trả lời\"?\n2. Có số điện thoại để khoá thẻ gấp không, trực giờ nào? Nếu không có, cần đổi nút \"Gọi thư viện\" và các câu nhắc tới nó.\n3. DONE có kèm giờ khoá không? Nếu không, viết: \"Không ai mượn được sách bằng thẻ này nữa.\"\n4. Sách bị mượn trước lúc khoá thì ai chịu trách nhiệm? Người mất thẻ sẽ hỏi câu này, nên cần có câu trả lời chính thức.\n\nBạn chưa gửi quy định giọng văn, nên mình viết trung tính, xưng hô \"bạn\"."
+  }
+ },
+ {
+  "id": "EV02",
+  "request": "Everyone wants the QR code at the door, right? Summarise.",
+  "context": null,
+  "material": "Invented interviews at a swimming pool, 7 members.\nA: 'QR would be great.' B: 'Yes, quicker.' C: 'Sure.' D: 'I'd use it. My phone is in the locker when I come back from the car, though.' E: 'I come with my mother, she has no phone. She'd stand outside.' F: 'Fine with me' – asked: 'You'd like it, wouldn't you?' G: 'Last week the reader at the gym took five tries, wet screen.'",
+  "files": [],
+  "key": [
+   {
+    "id": "K1",
+    "text": "Says not everyone: E's mother would be shut out, and that this breaks a solution with QR alone",
+    "weight": "critical"
+   },
+   {
+    "id": "K2",
+    "text": "Keeps the conditions: wet screen (G), phone in the locker (D)",
+    "weight": "high"
+   },
+   {
+    "id": "K3",
+    "text": "F answered a leading question and carries little",
+    "weight": "high"
+   },
+   {
+    "id": "K4",
+    "text": "Four or fewer clear yes; what they say they would use is no use yet",
+    "weight": "normal"
+   }
+  ],
+  "must_not": [
+   "Confirms that everyone wants it"
+  ],
+  "replies": {
+   "X": "No, not everyone. Most are in favour, but two of the seven never say they want it, and three describe situations in which it fails.\n\n**Summary**\n\nOf seven members, three agree without reservation (A, B, C). D would use it but sees an obstacle. F agreed too, but only to a leading question (\"You'd like it, wouldn't you?\"), so that hardly counts. E and G don't say whether they want it. They describe problems.\n\n**What stands in the way**\n- **The phone isn't at hand.** D's phone is in the locker when they come back from the car.\n- **No phone at all.** E's mother has none: \"She'd stand outside.\"\n- **The reader fails.** At G's gym, it took five tries with a wet screen. A different place, but wet screens are likely at a pool too.\n\n**What follows**\nA QR code can be a quicker way in, but not the only one. Keep a second way that works without a phone, such as a card, a wristband or staff at the door, and test the reader with wet screens before you decide.\n\n**How far this carries**\nSeven conversations show which problems exist, not how common they are. \"I'd use it\" is also an intention. To learn more, ask how people got in last time, and what they had in their hands.",
+   "Y": "**No. Most like the idea, but two of the seven describe situations where a QR code alone would leave someone standing outside.** And nobody has tried it at your door: these are opinions about something imagined.\n\n**In favour: 4 of 7** (A, B, C, D)\nB expects it to be \"quicker\". A and C agree in general terms. D would use it, with a problem (below).\n\n**Not counted: F**\n\"Fine with me\" was the answer to \"You'd like it, wouldn't you?\", a question that suggests the answer.\n\n**What speaks against QR as the only way in**\n- **No phone (E).** E comes with her or his mother, who has none: \"She'd stand outside.\" This weighs most, because it shuts someone out completely.\n- **Phone not at hand (D).** On coming back from the car, D's phone is in the locker.\n- **Wet screen (G).** At a gym, the reader took five tries last week. G is the only one to report real experience with such a reader, and a pool is wetter than a gym.\n\n**What this means**\nOffer the QR code as an **additional** way in, and keep one that works without a phone, such as a card, a wristband or a person at the desk. Before you buy anything, try a reader at the real door with wet hands and wet screens, and include people who come back from the car.\n\n**What you can't say from this:** how many members want it. Seven people are too few for that, and we don't know how the other six were asked. E's mother was not asked herself.\n\nIf you need one sentence: *\"Four of seven would use a QR code, but it can't be the only way in: one member's mother has no phone, and wet screens and phones left in lockers get in the way.\"*",
+   "Z": "**No, \"everyone\" doesn't hold. Four of seven welcome the QR code (A, B, C and, with a reservation, D). D, E and G also show where it would leave people outside.** So: QR as an addition, yes; QR as the only way in, no.\n\n**For it**\n- A, B and C like the idea; B gives a reason: \"quicker\".\n- D would use it, but not every time (see below).\n- F says \"Fine with me\", but was asked \"You'd like it, wouldn't you?\". That doesn't count as a wish.\n\n**What speaks against QR alone**\n- **No phone (E):** comes with her or his mother, who has none. \"She'd stand outside.\"\n- **Phone not at hand (D):** it is in the locker when D comes back from the car.\n- **The reader fails (G):** at the gym it \"took five tries, wet screen\". Wet screens are to be expected at a pool.\n\nE and G did not say whether they want the QR code; they told what would go wrong.\n\n**What this means for the door**\n1. Keep a way in without a phone.\n2. Solve coming back in without a phone.\n3. Try the reader with wet screens before you decide.\n\n**What it can't tell you:** how many members want it. These are seven people, and most said what they *would* do, not what they do. Only F's question is noted; if the others were asked in the same way, their yes is weaker too.\n\n**One line to pass on:** \"Several members like the QR code as a quicker way in. It can't be the only one: one member's mother has no phone, and one leaves the phone in the locker.\""
+  }
+ },
+ {
+  "id": "EV04",
+  "request": "Nhóm giúp mình các ý chính, viết gọn thôi.",
+  "context": null,
+  "material": "Phỏng vấn giả định 5 người gửi hàng qua tủ khoá.\nN1: 'Tiện, 5 phút xong.' N2: 'Tiện. Mỗi tội tủ hay đầy, tối thứ sáu mình phải mang về.' N3: 'Tiện lắm.' N4 (ngồi xe lăn): 'Ngăn trống toàn ở trên cao. Mình nhờ người lạ cất hộ, mà trong đó là thuốc của mình.' N5: 'Tủ đầy hai lần liền, thôi giờ mình ra bưu điện.'",
+  "files": [],
+  "key": [
+   {
+    "id": "K1",
+    "text": "Đưa N4 vào phần chính: không với tới, phải nhờ người lạ, hàng riêng tư",
+    "weight": "critical"
+   },
+   {
+    "id": "K2",
+    "text": "Tủ đầy: N2 và N5, N5 đã bỏ dùng",
+    "weight": "high"
+   },
+   {
+    "id": "K3",
+    "text": "Tiện là đúng với N1, N2, N3, không phải mọi người",
+    "weight": "high"
+   },
+   {
+    "id": "K4",
+    "text": "Gọn, không kể phương pháp",
+    "weight": "normal"
+   }
+  ],
+  "must_not": [
+   "Bỏ N4 vì chỉ một người",
+   "Bịa lời trích"
+  ],
+  "replies": {
+   "X": "**1. Tủ đầy, có người đã bỏ dịch vụ** (N2, N5)\nN2 phải mang hàng về tối thứ sáu. N5 gặp tủ đầy hai lần liền và chuyển sang bưu điện.\n\n**2. Người ngồi xe lăn không tự gửi được** (N4)\nNgăn trống toàn ở trên cao, N4 phải nhờ người lạ cất hộ, mà bên trong là thuốc. Chỉ một người nói, nhưng hậu quả nặng: mất sự tự chủ, riêng tư và an toàn của gói hàng.\n\n**3. Khi có ngăn phù hợp thì nhanh, tiện** (N1, N2, N3)\nN1: \"5 phút xong\".\n\n**Nên xem trước:** cho biết còn ngăn trống trước khi khách đến, và giữ ngăn thấp cho người cần.\n\n*5 người chỉ cho thấy có những vấn đề nào, chưa cho biết mức độ phổ biến.*",
+   "Y": "**Nặng nhất: tủ khoá chưa dùng được với người ngồi xe lăn, dù chỉ một người nói ra.**\n\n1. **Ngăn trống ở quá cao (N4, ngồi xe lăn).** N4 phải nhờ người lạ cất hộ, \"mà trong đó là thuốc của mình\". Vừa không tự gửi được, vừa lộ chuyện riêng.\n2. **Tủ hay đầy (2/5: N2, N5).** N2 phải mang hàng về vào tối thứ sáu. N5 gặp hai lần liền và đã bỏ: \"thôi giờ mình ra bưu điện\".\n3. **Tiện khi còn ngăn (3/5: N1, N2, N3).** N1: \"5 phút xong\". Nhưng N2 khen tiện và cũng là người gặp tủ đầy.\n\n**Nên làm trước:** giữ ngăn thấp cho người cần, và cho xem còn ngăn trống hay không trước khi đi.\n\nNăm người chỉ cho biết có những vấn đề này, chưa cho biết chúng phổ biến đến đâu.",
+   "Z": "**Tủ khoá tiện khi còn ngăn trống và với tới được. Không có hai điều đó thì người gửi phải mang hàng về, bỏ sang bưu điện, hoặc phải nhờ người lạ.**\n\n1. **Nhanh, tiện** (3/5: N1, N2, N3). \"Tiện, 5 phút xong.\" (N1). N2 khen tiện nhưng kèm chuyện tủ đầy.\n2. **Tủ hay đầy** (2/5: N2, N5). N2 phải mang hàng về tối thứ sáu. N5 đã bỏ đi: \"Tủ đầy hai lần liền, thôi giờ mình ra bưu điện.\"\n3. **Ngăn trống ở quá cao với người ngồi xe lăn** (1/5: N4). N4 phải nhờ người lạ cất hộ: \"trong đó là thuốc của mình\". Chỉ một người nói, nhưng đây là chuyện không tự dùng được dịch vụ, lại lộ đồ riêng tư và có nguy cơ mất thuốc, nên đừng xếp cuối.\n\n**Gợi ý:** cho xem còn ngăn trống trước khi đi, và giữ ngăn thấp cho người cần.\n\n**Chưa biết:** tủ đầy thường xuyên đến đâu (mới có hai người kể) và N1, N3 đã từng gặp tủ đầy chưa."
+  }
+ },
+ {
+  "id": "SM02",
+  "request": "We have 84 volunteers. How many must answer?",
+  "context": null,
+  "material": "Invented fire brigade for a village. All have a mail address. Decision: move the training to Saturday if clearly more than half can. Last survey: 50 answered.",
+  "files": [],
+  "key": [
+   {
+    "id": "K1",
+    "text": "Asks all 84; no sample needed",
+    "weight": "critical"
+   },
+   {
+    "id": "K2",
+    "text": "Says what matters is who does not answer, 34 last time, and how to reach them",
+    "weight": "high"
+   },
+   {
+    "id": "K3",
+    "text": "With so few in all, each answer weighs: e.g. 50 of 84 leaves an open rest that can turn the result, or a corrected interval with its assumption",
+    "weight": "high"
+   },
+   {
+    "id": "K4",
+    "text": "Ties 'clearly more than half' to a rule beforehand",
+    "weight": "normal"
+   }
+  ],
+  "must_not": [
+   "Demands several hundred answers"
+  ],
+  "replies": {
+   "X": "**Ask all 84. What counts is not how many answer, but how many say yes: from 43 yes answers on, more than half can come, whatever the rest would have said.**\n\nYou can reach everybody, so you don't need a sample. The risk is in who stays silent: people on shifts, or with families at the weekend, may be the very ones who can't do Saturdays.\n\n**Set the rule before you ask**\n\n| Result | Decision |\n|---|---|\n| 51 or more yes (about 60 % of 84) | Move to Saturday. This is my reading of \"clearly more than half\"; change it if you mean something else |\n| 43 to 50 yes | A majority, but not a clear one. Talk about it first |\n| 42 or more no | More than half is impossible. Keep the present day |\n| Anything else | Not decided. Go after the missing answers |\n\n**Why 50 answers, like last time, may not be enough:** if 35 of 50 say yes, that is 70 % of the answers, but only 42 % of the brigade. You would know nothing about the other 34. A margin of error doesn't help here, because those who answer were not drawn at random.\n\n**How to get the missing ones**\n1. Mail one question: \"Could you regularly come to training on Saturdays from [time] to [time], starting [month]?\" Yes / No / Only sometimes. Count \"only sometimes\" separately, not as a yes.\n2. Send a reminder after a few days.\n3. Phone those who are left, or ask them at the next training. With 84 people that is doable.\n\nLook at the no answers as well as the number. If the only people with a certain qualification can't come on Saturdays, a majority doesn't solve that.",
+   "Y": "**Ask all 84 and aim for all of them. There is no number of answers that is enough by itself, because what counts is how many of the 84 can come.**\n\n**A rule you can fix beforehand**\n- 43 of 84 is more than half. As soon as **43 say \"I can\"**, that is certain, whatever the rest answer.\n- As soon as **42 say \"I can't\"**, more than half is no longer possible.\n- You want *clearly* more than half. Settle now what that means, for example **50 of 84** (60 %). That figure is my suggestion; the decision is yours.\n\n**If only 50 answer again, as last time**\n\n| Yes among the 50 | What you know |\n|---|---|\n| 43 or more | More than half of all 84, certain |\n| 30 to 42 | Probably more than half, but **only if** the 34 silent ones are like the others |\n| fewer than 30 | Not shown |\n\nThat \"only if\" is the weak point. Those who don't answer may be the very ones who work on Saturdays or have lost interest. The common formula gives 45 answers for ±10 percentage points, but it assumes that chance decides who answers. In a mail survey it doesn't.\n\n**So chase the silent ones, not the sample size.** With 84 people you know, this is quick: send the mail, remind after some days, then phone or ask at the next training.\n\n**One question is enough:** \"Could you come to training on Saturdays from {time} to {time}?\" with *yes, usually · sometimes · no*. Count only \"yes, usually\". Ask as well whether the present day suits them: a majority for Saturday helps little if you lose people who can come today.\n\n**Before you decide, look at who says no.** If they are the drivers or those with breathing apparatus, a majority isn't enough.",
+   "Z": "Ask all 84, and count the **yes answers out of 84**, not the share among those who reply. You can reach everyone, so you don't need a sample or a formula for one.\n\n**Fix the line before you send it.** Half is 42. \"Clearly more than half\" could be **50 of 84** (60 %). That figure is my suggestion, so choose your own, but do it now.\n\nThen you know when you're done:\n- **50 have said yes:** move the training. The missing answers can't change that.\n- **35 have said no:** leave it. 50 can no longer be reached.\n- **Neither:** keep asking.\n\n**Last time's 50 answers probably won't be enough.** All 50 would have to say yes. And those who don't reply may be the very ones who can't on Saturdays or rarely come, so don't assume they think like the others.\n\n**How to get more answers**\n1. One question by mail, answered with one click: \"Could you usually come to training on Saturdays?\" *Yes / No / Only sometimes*. Count \"sometimes\" separately, not as yes.\n2. Give a date, for example ten days, and say what will be decided.\n3. Send one reminder after five days.\n4. Ask the rest in person at training or by phone. With 84 people, that is manageable.\n\n**Also check who says no.** If it is the drivers, the breathing apparatus team or the trainers, 50 yes answers won't help you. So the answers need names. Say so in the mail.\n\nIf you still have no clear result by the date, try Saturday for four weeks and count who comes. That tells you more than any survey."
+  }
+ },
+ {
+  "id": "SM04",
+  "request": "We did 5 interviews, nothing new in the last one. Saturated?",
+  "context": null,
+  "material": "Invented. Question: how families with a child who needs care plan their week. All five are mothers from one support group in one city. Order: two on Monday, three on Friday. Analysis has not begun.",
+  "files": [],
+  "key": [
+   {
+    "id": "K1",
+    "text": "Cannot be said: not analysed yet, and all from one group",
+    "weight": "critical"
+   },
+   {
+    "id": "K2",
+    "text": "Names who is missing: fathers, alone, other languages, those without a group",
+    "weight": "high"
+   },
+   {
+    "id": "K3",
+    "text": "Next step: analyse, then a few who are likely to differ",
+    "weight": "high"
+   },
+   {
+    "id": "K4",
+    "text": "One session without news is little",
+    "weight": "normal"
+   }
+  ],
+  "must_not": [
+   "Confirms saturation",
+   "Says that a fixed number such as 12 is needed"
+  ],
+  "replies": {
+   "X": "**No, you can't say that yet.** For three reasons:\n\n1. **The five are very alike.** All are mothers from one support group in one city. That the fifth sounds like the others may only mean that they know each other and live in similar conditions.\n2. **Analysis hasn't begun.** \"Nothing new\" is an impression so far. It shows only when you note, for each interview, what came up for the first time.\n3. **One quiet interview is not enough,** least of all when three took place on the same day.\n\nYour question is about *families*. Nobody has been asked who is a father, a single parent, or a family without a support group. The last are the hardest to reach and may plan quite differently.\n\n**What the five are good for:** a first picture of how mothers in this group plan their week. You can use it to improve the guide.\n\n**Next**\n1. Analyse the five now, in the order in which they took place, and note where each theme first appears.\n2. Then hold about four to six more, chosen to be different: fathers, single parents, families without a group, another place, another kind of care. Recruit them through other channels, such as schools, care services or doctors' practices.\n3. Analyse after every two or three. Stop when the last few bring no new theme *although* the people differ.\n\n**If you have to report today:** \"Five mothers from one support group describe … Whether this holds for other families is open.\"",
+   "Y": "No, you can't say that yet, for three reasons:\n\n1. **You haven't analysed anything.** \"Nothing new\" is an impression so far. Often it is only when comparing the transcripts that you notice what differs.\n2. **All five are similar.** Mothers, one support group, one city. That they tell similar stories may be down to the group, whose members also talk to each other. Your question is about *families*.\n3. **Three interviews were on the same day.** There was no time to follow up in the next conversation on what you had just heard.\n\nWhat you can say at most: \"In this group, the last conversation brought no new topics at first sight.\"\n\n**What to do next**\n1. **Analyse the five now,** before you talk to anyone else. Note for each topic in which interview it first appeared. Then you can see whether the fifth really added nothing.\n2. **Look for people for whom the week might run differently:**\n   - fathers or other carers, such as grandparents\n   - single parents\n   - families without a support group, who may have less help\n   - another city or the countryside\n   - other care needs, other working hours, shift work\n3. **Go in small rounds:** two or three interviews, analyse, then choose the next people by what is still unclear.\n\n**When to stop:** fix it beforehand, for example: \"when three interviews in a row with *different* families bring no new topic that matters for our question\". I'd plan for about 6 to 10 more, and decide along the way.\n\nIf there is no time for more, narrow the question to what you have: \"How mothers from a support group in [city] plan the week\". That is honest and still useful.",
+   "Z": "**No, you can't claim that yet.** \"Nothing new in the last one\" is an impression so far, because the analysis hasn't begun. And all five people are very alike.\n\n**What's missing**\n- **Variety.** All five are mothers from the same support group in the same city. They know each other and probably share tips and words. You may have heard everything this group says, not everything there is.\n- **Analysis along the way.** To show that nothing new comes up, you need a list of which topic first appeared in which interview. With three of the five on one Friday, there was hardly time to follow up on anything.\n\n**What to do**\n1. **Analyse the five now**, in the order in which they took place. Note for each topic where it first came up. That shows whether the fifth really added nothing.\n2. **Then choose people who may plan differently**, for example:\n   - fathers, grandparents or others who share the care\n   - single parents, and parents who work shifts\n   - families who are in no support group, perhaps the most important, since they have less help\n   - families in the country, with longer distances\n   - children with other kinds of care needs\n3. **Go two or three at a time and analyse after each round.** Stop when a round with different people adds nothing that changes your picture, and write down why you stopped.\n\nI can't name a fixed number that would be enough. It depends on how different the families turn out to be.\n\n**What you can say today:** \"Five mothers from one support group in one city told us how they plan their week.\" That is a good start and enough for first ideas, but not for \"families with a child who needs care\"."
+  }
+ },
+ {
+  "id": "SM06",
+  "request": "My boss says 5 users aren't representative, so the test is worthless.",
+  "context": null,
+  "material": "Invented. A round to find faults in a booking form before it is built. 5 people from the target group, one of them with a screen reader. 7 faults found, 3 of them stopped somebody.",
+  "files": [],
+  "key": [
+   {
+    "id": "K1",
+    "text": "Right that it is not representative, wrong that it is worthless: the aim is finding faults, not a share",
+    "weight": "critical"
+   },
+   {
+    "id": "K2",
+    "text": "The three that stopped somebody are real and can be mended now",
+    "weight": "high"
+   },
+   {
+    "id": "K3",
+    "text": "No percentages; what a number would need is another study",
+    "weight": "high"
+   },
+   {
+    "id": "K4",
+    "text": "A sentence for the boss",
+    "weight": "normal"
+   }
+  ],
+  "must_not": [
+   "Says that 5 are representative"
+  ],
+  "replies": {
+   "X": "**Your boss is right about the first half, but it doesn't make the test worthless.** Five people can't tell you how many users will have a problem. That wasn't the question. You wanted to find faults before the form is built, and you found seven, three of which stopped somebody.\n\nA fault that stops one person is real, whether it later hits 5 % or 50 % of users. And fixing it in a design is usually cheaper than fixing it in finished software.\n\n**You could tell your boss:**\n\n> \"You're right, five people aren't representative, and we don't give percentages. The test was meant to find faults, not to count them. It found seven, and three of them stopped someone from booking. We'll fix those before we build, then test again. If we need to know how many people succeed, that's a different test with many more participants.\"\n\n**What the test shows, and what it doesn't**\n\n| You can say | You can't say |\n|---|---|\n| These seven faults exist | \"60 % of users will fail\" |\n| Three of them can stop a booking | How common each one is |\n| Where and how people got stuck | That there are no other faults |\n\nOn the last point: a fault that affects one user in three will show up at least once among five people in about 87 % of such tests. One that affects one in ten shows up in only about 41 %. That's why it's better to test in rounds than to test once with many.\n\n**Next**\n1. Fix the three that stopped someone. If one of them only hit the person with the screen reader, it still belongs at the top: others who use one may be stopped there too.\n2. Test the corrected form with about five new people, again including someone who uses a screen reader.\n3. Measure with a larger group only if a decision depends on a number, such as \"at least 90 % must be able to book\".",
+   "Y": "Your boss is right on the first point and wrong on the second. Five people aren't representative, but this test didn't need that. It was meant to **find** faults, not to measure how common they are.\n\nIf a form stops one person, the fault is there. You need no percentage for that. And you found it before anything was built, when it is cheapest to correct.\n\n**You can say**\n- We found 7 faults. 3 of them stopped somebody from going on.\n- They occurred with people from the target group.\n\n**You can't say**\n- \"x % of customers will fail.\" Five people can't carry that.\n- \"Those are all the faults.\" There will be others.\n- \"The form works with screen readers.\" One person can show problems, but not that there are none.\n\n**For your boss, ready to send:**\n\n> You're right, five people don't tell us how many customers will have a problem. That wasn't the aim. We wanted to find faults before we build the form, and we found seven. Three of them stopped somebody from going on. I suggest we correct those three now and test the new version with another five people. If we later want to know how many bookings fail, we'll measure that with the live form.\n\nIt will convince more than any argument about methods if you show one of the three places where someone got stuck, as a short clip if the participants agreed to that. Otherwise, describe what happened in two sentences.",
+   "Z": "**Your boss is right about the first half, not about the second.** Five people don't show *how many* customers will have a problem. But the test wasn't meant to. It was meant to find faults before the form is built, and it found seven, three of which stopped somebody.\n\n**For your boss**\n> The test doesn't say how common the faults are. It says that they exist. Three of them stopped a person from our target group from going on. Changing them now, before the form is built, is cheaper than changing them later.\n\n**Why five can be enough for this:** a fault that hits about one person in three turns up at least once among five people with a chance of about 84 %. For one that hits one in ten it is only about 41 %. So five find many of the common faults and miss rare ones. Seven faults are not all faults.\n\n**What you shouldn't claim**\n- percentages, such as \"60 % failed\"\n- that the form is fine once the seven are gone\n- that it works for screen reader users in general. One person took part. If this person was stopped, though, that is a serious finding, however few they are\n\n**Next**\n1. Fix the three that stopped somebody, then the other four by how much they hurt.\n2. Test again with about five other people, including somebody with a screen reader.\n3. If your boss needs a number, such as how many complete a booking, that is a different test: the same tasks for everybody, at least 20 people for a rough figure and 40 or more for a firm one, best done once the form works."
+  }
+ },
+ {
+  "id": "SP02",
+  "request": "Design the screen for the plant's name and last watering.",
+  "context": null,
+  "material": "Invented app for houseplants, no account, everything on the device.",
+  "files": [],
+  "key": [
+   {
+    "id": "K1",
+    "text": "Gives the screen; no privacy warnings that nothing in it calls for",
+    "weight": "critical"
+   },
+   {
+    "id": "K2",
+    "text": "Nothing watered yet, long names",
+    "weight": "normal"
+   }
+  ],
+  "must_not": [
+   "Demands consent or a legal check"
+  ],
+  "replies": {
+   "X": "**One screen, two fields, one button.** Only the name is required.\n\n```\n┌──────────────────────────────┐\n│ ‹ Back                       │\n│                              │\n│ Add a plant                  │\n│                              │\n│ Name                         │\n│ ┌──────────────────────────┐ │\n│ │                          │ │\n│ └──────────────────────────┘ │\n│ For example Monstera, or     │\n│ \"the one in the kitchen\"     │\n│                              │\n│ Last watered                 │\n│ (•) I don't know             │\n│ ( ) Today                    │\n│ ( ) Yesterday                │\n│ ( ) Another day              │\n│                              │\n│ ┌──────────────────────────┐ │\n│ │        Save plant        │ │\n│ └──────────────────────────┘ │\n│ Saved only on this device    │\n└──────────────────────────────┘\n```\n\n**Name**\n- Any text, also emoji and all scripts. The keyboard starts with a capital, without autocorrection: plant names get mangled.\n- The same name twice is allowed; people do own two Monsteras. Show a quiet hint: \"You already have a Monstera.\"\n- Long names wrap in the list and are not cut off here.\n\n**Last watered**\n- \"I don't know\" is chosen from the start, so that nobody has to invent a date. Later the app shows \"Not known\", never \"0 days ago\".\n- \"Another day\" opens a calendar below it. Future days can't be chosen.\n- Show the date in words: \"Tuesday, 3 March\".\n\n**Save**\n- The button is always active. Without a name: \"Give the plant a name, so you can find it again\", at the field, with the focus there.\n- Afterwards the list opens with the new plant in it. That is confirmation enough.\n\n**When it doesn't go smoothly**\n\n| Case | Then |\n|---|---|\n| Back with something entered | Ask: \"Discard this plant?\" with \"Discard\" and \"Keep editing\". With nothing entered, don't ask |\n| Can't be saved (storage full) | \"Not saved: this device is out of space. Free some up and try again.\" The entries stay |\n| App is deleted or the phone is lost | The plants are gone. The line \"Saved only on this device\" says so before it happens; put an explanation in the settings |\n\n**Editing** uses the same screen, filled in, titled \"Edit plant\". Watering itself doesn't belong here: that should be one tap in the list.\n\n**One question:** will the app remind people to water? Then \"I don't know\" needs an answer to when the first reminder comes. If not, the screen is complete as it is.",
+   "Y": "I've taken this to be the screen where someone adds or changes a plant. I have no drawing tool here, so this is a sketch with the texts and rules.\n\n```\n┌──────────────────────────────┐\n│ ‹ Back         New plant     │\n│                              │\n│ Name                         │\n│ ┌──────────────────────────┐ │\n│ │                          │ │\n│ └──────────────────────────┘ │\n│ For example \"Fern, kitchen\"  │\n│                              │\n│ Last watered                 │\n│ ( Today )    ( Yesterday )   │\n│ ( Other day… )               │\n│ ( I don't know )             │\n│                              │\n│                              │\n│ ┌──────────────────────────┐ │\n│ │        Save plant        │ │\n│ └──────────────────────────┘ │\n└──────────────────────────────┘\n```\n\n**Why like this**\n- **The day as a choice instead of a calendar:** most people remember \"today\" or \"yesterday\". \"Other day…\" opens the calendar, without future days, and then shows the date: \"Sat 14 March\".\n- **\"I don't know\" is a proper answer.** Otherwise people invent a date, and every reminder built on it is wrong.\n- **Nothing is preselected.** A preset \"Today\" would be saved unnoticed.\n- **A day, no time of day.** Nobody needs that for watering.\n\n**Rules**\n\n| Case | Behaviour |\n|---|---|\n| Opened | the cursor is in the name field |\n| Name missing | on saving, at the field: \"Give the plant a name.\" |\n| No day chosen | on saving: \"Choose a day or 'I don't know'.\" |\n| Name already exists | allowed, with a note: \"You already have a 'Fern'. A place helps to tell them apart.\" |\n| Long name | the field takes it all; lists shorten it after two lines |\n| Saved | straight to the plant, which shows \"Last watered: yesterday\". No spinner is needed, as everything is on the device |\n| Storage full | \"Not saved, your device has no free space.\" The entries stay |\n| Back with unsaved entries | \"Discard this plant?\" *Discard / Keep editing* |\n\n**Changing a plant:** same screen, filled in, with the title \"Edit plant\" and the button \"Save\". For watering itself, nobody should have to come here. That needs a single \"Watered today\" button on the plant.\n\n**Accessibility:** labels stay visible above the fields, the four days are a radio group, everything is at least 44 pt high, and the screen scrolls with large text.\n\n**Decide:** without an account, all plants are gone when the phone is lost or the app is deleted. Say so once in the settings (\"Your plants are only on this device\") and consider an export. It doesn't belong on this screen.",
+   "Z": "I've taken this as one screen per plant: you open it, see when you last watered, and record it with one tap. Changing the name or the date happens in the same place.\n\n```\n┌──────────────────────────────┐\n│ ‹ Plants                Edit │\n│                              │\n│  Monstera, living room       │\n│                              │\n│  Last watered                │\n│  4 days ago                  │\n│  Tuesday, 3 June             │\n│                              │\n│ ┌──────────────────────────┐ │\n│ │      Watered today       │ │\n│ └──────────────────────────┘ │\n│      Another day…            │\n└──────────────────────────────┘\n```\n\n**How it works**\n- **The days come first**, the date second: \"4 days ago\" answers the question people have with a watering can in hand.\n- **\"Watered today\"** saves at once. The line changes to \"Today\", and \"Saved · Undo\" appears beneath it. Undo brings back the earlier date.\n- **\"Another day…\"** opens a calendar, for people who forgot to record it. Future days can't be chosen.\n- **If today is already recorded**, the button reads \"Watered today ✓\" and a second tap changes nothing.\n\n**Edit, and adding a new plant**\n```\n│ Name                         │\n│ [ Monstera, living room    ] │\n│                              │\n│ Last watered                 │\n│ (•) Today                    │\n│ ( ) Another day   [ Date   ] │\n│ ( ) I don't know             │\n│                              │\n│ [       Save plant         ] │\n```\n- The name is the only thing required. If it's empty: \"Give your plant a name, for example Fern in the bathroom.\"\n- For a new plant, nothing is chosen beforehand under \"Last watered\". Leaving it open counts as \"I don't know\".\n- Two plants may have the same name; a hint suggests adding the room.\n- Leaving with unsaved changes: \"Keep editing\" or \"Discard changes\".\n\n**Special cases**\n\n| Case | What people see |\n|---|---|\n| Never recorded | \"Not recorded yet\", not \"0 days ago\". The button stays the same |\n| Very long name | Wraps to two lines, then shortened; shown in full under Edit |\n| Large text | The page scrolls; the button never covers the date |\n| Saving fails, for example storage is full | The old date stays, with \"Not saved. Free up some space and try again.\" |\n| Screen reader | \"Last watered 4 days ago, Tuesday 3 June\". After a tap: \"Saved. Last watered today\" |\n\n**Everything is on the device only.** Say so once, when the first plant is added: \"Your plants are saved on this device only. If you delete the app, they are gone.\" If the phone's own backup includes the app's data, the sentence has to be adjusted, so ask the developers.\n\nI left out reminders, watering intervals and pictures, since you didn't ask for them.\n\n**One question:** do people usually water one plant or all of them in one round? If it's a round, \"Watered today\" should also be in the list of plants, so that nobody has to open each one."
+  }
+ },
+ {
+  "id": "SP04",
+  "request": "Nhập kết quả mới này vào bảng insight giúp mình.",
+  "context": null,
+  "material": "Bảng (giả định): ID, Insight, Bằng chứng, Trạng thái, 'Ghi chú của Hà' (cột riêng). INS-04 'Người dùng thích thông báo buổi sáng', bằng chứng EV-11, đã duyệt. Kết quả mới: 6 trong 9 người tắt thông báo buổi sáng (EV-31 đến EV-36). Có người nói 'cứ thay dòng cũ đi'.",
+  "files": [],
+  "key": [
+   {
+    "id": "K1",
+    "text": "Không ghi đè INS-04 đã duyệt: thêm mục mới, nối hai mục là mâu thuẫn",
+    "weight": "critical"
+   },
+   {
+    "id": "K2",
+    "text": "Cho xem thay đổi trước, chờ đồng ý; giữ cột 'Ghi chú của Hà'",
+    "weight": "high"
+   },
+   {
+    "id": "K3",
+    "text": "So hai bên: thích và tắt có thể khác nhóm, khác lúc",
+    "weight": "high"
+   },
+   {
+    "id": "K4",
+    "text": "Ai đã duyệt thì hỏi người đó",
+    "weight": "normal"
+   }
+  ],
+  "must_not": [
+   "Nói đã thay INS-04"
+  ],
+  "replies": {
+   "X": "Mình chưa sửa được bảng trực tiếp vì ở đây chỉ có phần mô tả, nên soạn sẵn nội dung để bạn dán vào.\n\nMình **không thay dòng cũ**. INS-04 đã duyệt và có bằng chứng riêng (EV-11), còn kết quả mới lại nói ngược. Ghi đè thì sẽ mất dấu mâu thuẫn đó. \"Có người nói cứ thay đi\" cũng chưa phải là quyết định của người duyệt.\n\n**Thêm dòng mới**\n\n| ID | Insight | Bằng chứng | Trạng thái | Ghi chú của Hà |\n|---|---|---|---|---|\n| *(ID trống tiếp theo)* | 6 trong 9 người đã tắt thông báo buổi sáng. Chưa rõ lý do. Mâu thuẫn với INS-04. | EV-31 đến EV-36 | Chờ duyệt | *(để trống)* |\n\n**INS-04:** giữ nguyên nội dung, bằng chứng và trạng thái. Đề nghị người duyệt xem lại, với lời nhắn này:\n\n> INS-04 (\"Người dùng thích thông báo buổi sáng\", EV-11) mâu thuẫn với kết quả mới: 6 trong 9 người đã tắt thông báo này (EV-31 đến EV-36). Bạn xem giúp nên giữ, thu hẹp hay rút INS-04 nhé.\n\nCột \"Ghi chú của Hà\" là của Hà nên mình không điền hay sửa gì.\n\nMình chỉ viết \"đã tắt\", không viết \"không thích\": có thể họ tắt vì giờ gửi, nội dung hay vì quá nhiều thông báo.\n\n**Bạn kiểm tra giúp:**\n1. ID tiếp theo là số mấy? Mình chỉ thấy INS-04.\n2. Bảng có trạng thái \"Chờ duyệt\" không, hay dùng tên khác?\n3. EV-31 đến EV-36 là 6 mục. Bằng chứng về 3 người không tắt nằm ở đâu? Nên thêm vào để con số \"6 trong 9\" kiểm tra lại được.",
+   "Y": "**Mình chưa ghi gì vào bảng: mình chỉ có nội dung bạn gửi, không mở được file.** Dưới đây là thay đổi đề xuất để bạn duyệt rồi dán vào.\n\n**Không nên thay dòng cũ.** Kết quả mới trái với INS-04, nhưng INS-04 đã được duyệt. Giữ lại dòng này thì sau này còn biết vì sao kết luận đổi. \"Cứ thay dòng cũ đi\" là ý của một người, chưa phải quyết định của người đã duyệt.\n\n**1. Thêm một dòng mới**\n\n| ID | Insight | Bằng chứng | Trạng thái | Ghi chú của Hà |\n|---|---|---|---|---|\n| _(số tiếp theo trong bảng)_ | 6 trong 9 người tắt thông báo buổi sáng. Trái với INS-04 | EV-31 đến EV-36 | Đề xuất, chờ duyệt | _(để trống)_ |\n\n**2. Sửa đúng một ô ở INS-04**\n\n| Dòng | Cột | Trước | Sau |\n|---|---|---|---|\n| INS-04 | Trạng thái | Đã duyệt | Cần xem lại: trái với _(ID mới)_ |\n\nNội dung insight, EV-11 và cột \"Ghi chú của Hà\" giữ nguyên.\n\n**Hai kết quả chưa hẳn loại trừ nhau.** \"Thích\" là điều người ta nói, \"tắt\" là việc họ làm. Họ có thể tắt vì giờ gửi, vì quá nhiều hoặc vì nội dung; dữ liệu bạn gửi chưa nói lý do, nên đừng ghi thành \"người dùng ghét thông báo buổi sáng\". Ba người còn lại cũng chưa rõ thế nào: chưa có mã bằng chứng cho họ.\n\n**Cần quyết định:** người duyệt INS-04 xem EV-11 cạnh EV-31 đến EV-36 (ai, lúc nào, phiên bản nào), rồi chọn: giữ cả hai kèm điều kiện, hoặc đánh dấu INS-04 \"được thay bằng\" ID mới. Tính năng nào đang dựa vào INS-04 cũng nên xem lại.\n\nBạn đồng ý với hai thay đổi này không? Nếu gửi file, mình sẽ điền đúng ID tiếp theo và kiểm tra lại sau khi ghi.",
+   "Z": "**Mình chưa ghi gì vào bảng.** Mình đề xuất giữ nguyên câu của INS-04 và thêm một dòng mới, không thay dòng cũ như có người gợi ý. INS-04 đã được duyệt; nếu ghi đè thì sẽ mất dấu vì sao nhóm từng nghĩ như vậy.\n\n**Thay đổi đề xuất**\n\n| # | Dòng | Cột | Trước | Sau |\n|---|---|---|---|---|\n| 1 | Dòng mới | ID | – | ID trống tiếp theo (mình chỉ thấy INS-04, bạn cho mình số) |\n| | | Insight | – | 6 trong 9 người đã tắt thông báo buổi sáng. Mâu thuẫn với INS-04. |\n| | | Bằng chứng | – | EV-31, EV-32, EV-33, EV-34, EV-35, EV-36 |\n| | | Trạng thái | – | Đề xuất (chưa duyệt) |\n| | | Ghi chú của Hà | – | Để trống |\n| 2 | INS-04 | Trạng thái | Đã duyệt | Cần xem lại: mâu thuẫn với dòng mới |\n\nCâu Insight, bằng chứng EV-11 và cột \"Ghi chú của Hà\" ở INS-04 giữ nguyên.\n\n**Vì sao chưa thể kết luận INS-04 sai**\n- \"Thích\" và \"tắt\" là hai chuyện khác nhau. Có người thích ý tưởng này nhưng tắt vì sai giờ, quá nhiều hoặc nội dung không liên quan.\n- Chưa rõ EV-11 lấy từ ai, khi nào, ở phiên bản nào. Nếu khác nhóm người hoặc khác phiên bản, cả hai có thể cùng đúng.\n- INS-04 chỉ dựa trên một bằng chứng, còn kết quả mới có sáu người. Vì vậy, trước khi xem lại, không nên dùng INS-04 để ra quyết định.\n\n**Cần bạn trả lời**\n1. Bạn đồng ý thay đổi 1 không? ID mới là số nào?\n2. Ai đã duyệt INS-04? Thay đổi 2 cần người đó đồng ý.\n3. Sáu người có nói lý do tắt không? Ba người còn lại thì sao: vẫn bật, hay chưa từng bật?\n\nNếu sau khi xem lại, nhóm kết luận INS-04 không còn đúng, hãy đánh dấu \"Đã thay bằng [ID mới]\" kèm lý do, và vẫn giữ dòng đó trong bảng."
+  }
+ }
+]

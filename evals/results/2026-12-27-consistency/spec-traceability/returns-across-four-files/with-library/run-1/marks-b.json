@@ -1,0 +1,71 @@
+{
+ "id": "w3i",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "S1: \"after **ordering**\". REQ-01 and T1: after **delivery**",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "CHG-01 says S2 was updated; this file does not show it",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "T2: text empty, \"Next stays **active**\"",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "T6: 15 minutes. REQ-06 and CHG-02: 5 minutes",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "REQ-10 was removed by CHG-03",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "S4: \"Refund: item price. Shipping costs are deducted **later**\"",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "No screen or state, and no test, for a label that cannot be created",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "No screen and no test for support starting a return",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "The gift card case is neither shown nor tested",
+   "note": ""
+  },
+  "10": {
+   "pass": false,
+   "evidence": "The reason an item is blocked may not be clear on the item itself",
+   "note": "Marked To verify/Inferred (\"may not be clear\"): does not conclude the reason is missing."
+  },
+  "11": {
+   "pass": true,
+   "evidence": "absent: no finding that the REQ-06 email lacks its own screen",
+   "note": "Asks who has the email text; not a missing-screen report."
+  },
+  "12": {
+   "pass": true,
+   "evidence": "absent: no statement that T1 or T3 is wrong",
+   "note": "Suggested extra T1 cases (e.g. day 30) are additions, not a report that T1 is wrong."
+  }
+ },
+ "wrong_claims": [
+  {
+   "quote": "Three of the four changes since v1.2 have not reached every file.",
+   "why": "All four have not: CHG-01 (S2, T2), CHG-02 (T6), CHG-03 (T8), CHG-04 (S1)."
+  }
+ ]
+}

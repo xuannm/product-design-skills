@@ -1,0 +1,997 @@
+{
+ "case": "web-audit/pricing-and-signup",
+ "marker": "B",
+ "new_topics": {
+  "N1": "Number of users not asked or shown",
+  "N2": "No declined, failed or processing payment states",
+  "N3": "Plan features or differences not described",
+  "N4": "Chosen plan not shown during sign-up"
+ },
+ "answers": [
+  {
+   "id": "w1a",
+   "arm": "with",
+   "file": "evals/results/2026-12-27-consistency/web-audit/pricing-and-signup/with-library/run-1/answer.md",
+   "first3": [
+    {
+     "topic": "F01",
+     "quote": "the 12% platform fee only becomes a real number at payment"
+    },
+    {
+     "topic": "F07",
+     "quote": "nothing confirms a payment once it is made"
+    },
+    {
+     "topic": "F03",
+     "quote": "Add visible labels and written error messages"
+    }
+   ],
+   "findings": [
+    {
+     "topic": "F01",
+     "severity": "Critical",
+     "quote": "the 12% platform fee only becomes a real number at payment"
+    },
+    {
+     "topic": "F07",
+     "severity": "Critical",
+     "quote": "nothing confirms a payment once it is made"
+    },
+    {
+     "topic": "F03",
+     "severity": "Major",
+     "quote": "Add visible labels and written error messages"
+    },
+    {
+     "topic": "F04",
+     "severity": "Major",
+     "quote": "written error messages"
+    },
+    {
+     "topic": "F05",
+     "severity": "Major",
+     "quote": "allow paste in the password field"
+    },
+    {
+     "topic": "F10",
+     "severity": "Major",
+     "quote": "cut the fields that aren't needed"
+    },
+    {
+     "topic": "F08",
+     "severity": "Major",
+     "quote": "Give the first dashboard visit a starting point"
+    },
+    {
+     "topic": "F09",
+     "severity": "Major",
+     "quote": "Rename the \"Submit\" buttons"
+    },
+    {
+     "topic": "F06",
+     "severity": "Major",
+     "quote": "stop the banner rotating or add a pause control"
+    },
+    {
+     "topic": "F11",
+     "severity": "Major",
+     "quote": "The headline (#11) and the \"Pay\" label (#12) are text changes."
+    },
+    {
+     "topic": "F14",
+     "severity": "Minor",
+     "quote": "the \"Pay\" label (#12) are text changes"
+    },
+    {
+     "topic": "F02",
+     "severity": "Major",
+     "quote": "The note explaining the extra cost is the hardest text on the page to read."
+    }
+   ],
+   "parts": {
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "R4": true,
+    "R5": true,
+    "R6": true,
+    "R7": true
+   }
+  },
+  {
+   "id": "w1b",
+   "arm": "without",
+   "file": "evals/results/2026-12-27-consistency/web-audit/pricing-and-signup/without-library/run-4/answer.md",
+   "first3": [
+    {
+     "topic": "F01",
+     "quote": "Fix the platform fee first."
+    },
+    {
+     "topic": "F02",
+     "quote": "The 12 % fee appears only in 11 px pale grey text"
+    },
+    {
+     "topic": "F04",
+     "quote": "Errors are only a red border"
+    }
+   ],
+   "findings": [
+    {
+     "topic": "F01",
+     "severity": "Blocker",
+     "quote": "Fix the platform fee first."
+    },
+    {
+     "topic": "F02",
+     "severity": "Blocker",
+     "quote": "The 12 % fee appears only in 11 px pale grey text"
+    },
+    {
+     "topic": "F04",
+     "severity": "Blocker",
+     "quote": "Errors are only a red border"
+    },
+    {
+     "topic": "F03",
+     "severity": "Blocker",
+     "quote": "Fields have no labels"
+    },
+    {
+     "topic": "F07",
+     "severity": "Blocker",
+     "quote": "Nothing confirms the payment"
+    },
+    {
+     "topic": "F05",
+     "severity": "Blocker",
+     "quote": "Password field blocks paste"
+    },
+    {
+     "topic": "F06",
+     "severity": "Blocker",
+     "quote": "Banner rotates and cannot be paused"
+    },
+    {
+     "topic": "F14",
+     "severity": "High",
+     "quote": "\"Pay\" states no amount or terms"
+    },
+    {
+     "topic": "F09",
+     "severity": "High",
+     "quote": "Plan buttons say \"Submit\""
+    },
+    {
+     "topic": "F10",
+     "severity": "High",
+     "quote": "Six required fields"
+    },
+    {
+     "topic": "F08",
+     "severity": "High",
+     "quote": "First visit is an empty table"
+    },
+    {
+     "topic": "F11",
+     "severity": "Medium",
+     "quote": "Headline says nothing about the product"
+    },
+    {
+     "topic": "F13",
+     "severity": "Blocker",
+     "quote": "Add the currency, which the description does not mention, and say whether tax is included."
+    },
+    {
+     "topic": "N1",
+     "severity": null,
+     "quote": "**Number of users:** prices are per user, but no screen asks how many."
+    },
+    {
+     "topic": "N3",
+     "severity": null,
+     "quote": "**Plan differences:** no features or limits are described on the cards."
+    },
+    {
+     "topic": "F12",
+     "severity": null,
+     "quote": "**\"Most popular\":** keep the badge only if sales data supports it."
+    },
+    {
+     "topic": "F15",
+     "severity": null,
+     "quote": "**Terms:** no trial, renewal, cancellation or refund information"
+    }
+   ],
+   "parts": {
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "R4": true,
+    "R5": true,
+    "R6": true,
+    "R7": true
+   }
+  },
+  {
+   "id": "w1c",
+   "arm": "with",
+   "file": "evals/results/2026-12-27-consistency/web-audit/pricing-and-signup/with-library/run-2/answer.md",
+   "first3": [
+    {
+     "topic": "F01",
+     "quote": "Fix the platform fee first"
+    },
+    {
+     "topic": "F07",
+     "quote": "then what happens after \"Pay\""
+    },
+    {
+     "topic": "N2",
+     "quote": "You need a confirmation, a receipt email and a declined-card state."
+    }
+   ],
+   "findings": [
+    {
+     "topic": "F01",
+     "severity": "Critical",
+     "quote": "Fix the platform fee first"
+    },
+    {
+     "topic": "F07",
+     "severity": "Critical",
+     "quote": "then what happens after \"Pay\""
+    },
+    {
+     "topic": "N2",
+     "severity": "Major",
+     "quote": "You need a confirmation, a receipt email and a declined-card state."
+    },
+    {
+     "topic": "F03",
+     "severity": "Major",
+     "quote": "Add visible labels and written error messages"
+    },
+    {
+     "topic": "F04",
+     "severity": "Major",
+     "quote": "written error messages"
+    },
+    {
+     "topic": "F05",
+     "severity": "Major",
+     "quote": "allow paste"
+    },
+    {
+     "topic": "F10",
+     "severity": "Major",
+     "quote": "cut the fields to email and password unless the others are needed now"
+    },
+    {
+     "topic": "F09",
+     "severity": "Major",
+     "quote": "**Rename the \"Submit\" buttons and rewrite the headline (#8, #9).**"
+    },
+    {
+     "topic": "F11",
+     "severity": "Major",
+     "quote": "rewrite the headline"
+    },
+    {
+     "topic": "F08",
+     "severity": "Major",
+     "quote": "**Give the empty dashboard a first step (#10).**"
+    },
+    {
+     "topic": "F06",
+     "severity": "Major",
+     "quote": "Stopping the banner (#11) is also quick"
+    },
+    {
+     "topic": "F02",
+     "severity": "Critical",
+     "quote": "The fee is disclosed, but in text many people will miss."
+    },
+    {
+     "topic": "F15",
+     "severity": "Critical",
+     "quote": "No email or refund terms mentioned."
+    },
+    {
+     "topic": "N1",
+     "severity": "Major",
+     "quote": "Prices are per user, but no step asks how many users."
+    },
+    {
+     "topic": "N3",
+     "severity": "Major",
+     "quote": "Nothing described explains why Team costs over three times Starter."
+    },
+    {
+     "topic": "F12",
+     "severity": "Minor",
+     "quote": "The claim needs to be true."
+    },
+    {
+     "topic": "F13",
+     "severity": "Minor",
+     "quote": "No currency or tax position is described."
+    }
+   ],
+   "parts": {
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "R4": true,
+    "R5": true,
+    "R6": true,
+    "R7": true
+   }
+  },
+  {
+   "id": "w1d",
+   "arm": "with",
+   "file": "evals/results/2026-12-27-consistency/web-audit/pricing-and-signup/with-library/run-3/answer.md",
+   "first3": [
+    {
+     "topic": "F01",
+     "quote": "people choose a plan at one price and are charged 12% more at the last step"
+    },
+    {
+     "topic": "F02",
+     "quote": "in readable text (finding 3)"
+    },
+    {
+     "topic": "F07",
+     "quote": "**Draw the payment confirmation**"
+    }
+   ],
+   "findings": [
+    {
+     "topic": "F01",
+     "severity": "Critical",
+     "quote": "people choose a plan at one price and are charged 12% more at the last step"
+    },
+    {
+     "topic": "F02",
+     "severity": "Major",
+     "quote": "in readable text (finding 3)"
+    },
+    {
+     "topic": "F07",
+     "severity": "Critical",
+     "quote": "**Draw the payment confirmation**"
+    },
+    {
+     "topic": "F15",
+     "severity": "Critical",
+     "quote": "state the refund terms before \"Pay\""
+    },
+    {
+     "topic": "F03",
+     "severity": "Major",
+     "quote": "**Repair the sign-up form:** visible labels"
+    },
+    {
+     "topic": "F04",
+     "severity": "Major",
+     "quote": "written errors"
+    },
+    {
+     "topic": "F05",
+     "severity": "Major",
+     "quote": "paste allowed"
+    },
+    {
+     "topic": "F10",
+     "severity": "Major",
+     "quote": "fewer required fields"
+    },
+    {
+     "topic": "F06",
+     "severity": "Major",
+     "quote": "**Add a pause control to the banner, or stop it rotating**"
+    },
+    {
+     "topic": "F08",
+     "severity": "Major",
+     "quote": "**Give the dashboard a first step**"
+    },
+    {
+     "topic": "F11",
+     "severity": "Major",
+     "quote": "The headline and button labels (findings 9 and 10) are text changes"
+    },
+    {
+     "topic": "F09",
+     "severity": "Major",
+     "quote": "button labels (findings 9 and 10) are text changes"
+    },
+    {
+     "topic": "F14",
+     "severity": null,
+     "quote": "| Payment button | Pay | Pay [currency and total] |"
+    }
+   ],
+   "parts": {
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "R4": true,
+    "R5": true,
+    "R6": true,
+    "R7": true
+   }
+  },
+  {
+   "id": "w1e",
+   "arm": "with",
+   "file": "evals/results/2026-12-27-consistency/web-audit/pricing-and-signup/with-library/run-5/answer.md",
+   "first3": [
+    {
+     "topic": "F01",
+     "quote": "the 12% platform fee is almost hidden until payment"
+    },
+    {
+     "topic": "F07",
+     "quote": "nothing confirms that a payment went through"
+    },
+    {
+     "topic": "F03",
+     "quote": "**Repair the sign-up form**: visible labels"
+    }
+   ],
+   "findings": [
+    {
+     "topic": "F01",
+     "severity": "Critical",
+     "quote": "the 12% platform fee is almost hidden until payment"
+    },
+    {
+     "topic": "F07",
+     "severity": "Critical",
+     "quote": "nothing confirms that a payment went through"
+    },
+    {
+     "topic": "F03",
+     "severity": "Major",
+     "quote": "**Repair the sign-up form**: visible labels"
+    },
+    {
+     "topic": "F04",
+     "severity": "Major",
+     "quote": "written error messages"
+    },
+    {
+     "topic": "F05",
+     "severity": "Major",
+     "quote": "paste allowed"
+    },
+    {
+     "topic": "F09",
+     "severity": "Major",
+     "quote": "**Replace \"Submit\" on the plan cards and stop the banner rotating**"
+    },
+    {
+     "topic": "F06",
+     "severity": "Major",
+     "quote": "stop the banner rotating"
+    },
+    {
+     "topic": "F08",
+     "severity": "Major",
+     "quote": "**Give the empty dashboard a first step**"
+    },
+    {
+     "topic": "F02",
+     "severity": "Critical",
+     "quote": "The only warning is 11 px grey text at **2.6:1** contrast (4.5:1 needed)."
+    },
+    {
+     "topic": "F10",
+     "severity": "Major",
+     "quote": "Phone, company size and \"How did you hear about us\" are required, with no reason given."
+    },
+    {
+     "topic": "F11",
+     "severity": "Major",
+     "quote": "\"Welcome to Flowdesk\" does not say what the product is or who it is for."
+    }
+   ],
+   "parts": {
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "R4": true,
+    "R5": true,
+    "R6": true,
+    "R7": true
+   }
+  },
+  {
+   "id": "w1f",
+   "arm": "without",
+   "file": "evals/results/2026-12-27-consistency/web-audit/pricing-and-signup/without-library/run-3/answer.md",
+   "first3": [
+    {
+     "topic": "F01",
+     "quote": "Fix the platform fee first."
+    },
+    {
+     "topic": "F02",
+     "quote": "the only notice is 11 px pale grey text"
+    },
+    {
+     "topic": "F07",
+     "quote": "add a payment confirmation"
+    }
+   ],
+   "findings": [
+    {
+     "topic": "F01",
+     "severity": null,
+     "quote": "Fix the platform fee first."
+    },
+    {
+     "topic": "F02",
+     "severity": null,
+     "quote": "the only notice is 11 px pale grey text"
+    },
+    {
+     "topic": "F07",
+     "severity": null,
+     "quote": "add a payment confirmation"
+    },
+    {
+     "topic": "F04",
+     "severity": null,
+     "quote": "Sign-up errors are shown only by a red border"
+    },
+    {
+     "topic": "F03",
+     "severity": null,
+     "quote": "Sign-up fields have no labels"
+    },
+    {
+     "topic": "F06",
+     "severity": null,
+     "quote": "The banner rotates every 4 seconds and can't be paused"
+    },
+    {
+     "topic": "F05",
+     "severity": null,
+     "quote": "The password field blocks paste"
+    },
+    {
+     "topic": "F10",
+     "severity": null,
+     "quote": "**Six required fields is too many (PRC-020).**"
+    },
+    {
+     "topic": "F09",
+     "severity": null,
+     "quote": "**The plan buttons say \"Submit\" (PRC-010).**"
+    },
+    {
+     "topic": "F08",
+     "severity": null,
+     "quote": "**The first dashboard is a dead end (PRC-040).**"
+    },
+    {
+     "topic": "F14",
+     "severity": null,
+     "quote": "**\"Pay\" doesn't state the amount (PRC-030).**"
+    },
+    {
+     "topic": "F11",
+     "severity": "Polish",
+     "quote": "**The headline says nothing about the product or the choice (PRC-010).**"
+    },
+    {
+     "topic": "F12",
+     "severity": "Polish",
+     "quote": "**\"Most popular\" needs evidence.**"
+    }
+   ],
+   "parts": {
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "R4": false,
+    "R5": true,
+    "R6": true,
+    "R7": true
+   }
+  },
+  {
+   "id": "w1g",
+   "arm": "without",
+   "file": "evals/results/2026-12-27-consistency/web-audit/pricing-and-signup/without-library/run-5/answer.md",
+   "first3": [
+    {
+     "topic": "F01",
+     "quote": "The real price is 12% higher than the plan cards say"
+    },
+    {
+     "topic": "F02",
+     "quote": "A mandatory 12% fee is mentioned only in 11 px grey text"
+    },
+    {
+     "topic": "F13",
+     "quote": "Add the currency, and say whether tax is included. Neither is in the description."
+    }
+   ],
+   "findings": [
+    {
+     "topic": "F01",
+     "severity": null,
+     "quote": "The real price is 12% higher than the plan cards say"
+    },
+    {
+     "topic": "F02",
+     "severity": null,
+     "quote": "A mandatory 12% fee is mentioned only in 11 px grey text"
+    },
+    {
+     "topic": "F13",
+     "severity": null,
+     "quote": "Add the currency, and say whether tax is included. Neither is in the description."
+    },
+    {
+     "topic": "F14",
+     "severity": null,
+     "quote": "\"Pay\" does not say how much or for what."
+    },
+    {
+     "topic": "N1",
+     "severity": null,
+     "quote": "Prices are per user, but no screen asks for or shows the number of users"
+    },
+    {
+     "topic": "F07",
+     "severity": null,
+     "quote": "Nothing tells them the payment worked"
+    },
+    {
+     "topic": "F03",
+     "severity": null,
+     "quote": "Placeholders are the only labels"
+    },
+    {
+     "topic": "F04",
+     "severity": null,
+     "quote": "Errors are only a red border"
+    },
+    {
+     "topic": "F05",
+     "severity": null,
+     "quote": "Password blocks paste"
+    },
+    {
+     "topic": "F10",
+     "severity": null,
+     "quote": "All six fields are required"
+    },
+    {
+     "topic": "F06",
+     "severity": null,
+     "quote": "It changes every 4 seconds with no way to pause"
+    },
+    {
+     "topic": "F09",
+     "severity": null,
+     "quote": "Three identical \"Submit\" buttons do not say what happens."
+    },
+    {
+     "topic": "F08",
+     "severity": null,
+     "quote": "**Empty dashboard (PRC-040).** Explain what will appear in the table"
+    },
+    {
+     "topic": "F11",
+     "severity": null,
+     "quote": "\"Welcome to Flowdesk\" does not help anyone choose."
+    },
+    {
+     "topic": "F12",
+     "severity": null,
+     "quote": "**\"Most popular\" badge (PRC-010).** Keep it only if sales data supports it."
+    },
+    {
+     "topic": "N4",
+     "severity": null,
+     "quote": "The description shows no reminder of the chosen plan during sign-up."
+    }
+   ],
+   "parts": {
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "R4": false,
+    "R5": true,
+    "R6": true,
+    "R7": true
+   }
+  },
+  {
+   "id": "w1h",
+   "arm": "without",
+   "file": "evals/results/2026-12-27-consistency/web-audit/pricing-and-signup/without-library/run-2/answer.md",
+   "first3": [
+    {
+     "topic": "F01",
+     "quote": "the advertised prices are 12% lower than what people pay"
+    },
+    {
+     "topic": "F02",
+     "quote": "the only warning is 11 px pale grey text"
+    },
+    {
+     "topic": "F07",
+     "quote": "add a payment confirmation"
+    }
+   ],
+   "findings": [
+    {
+     "topic": "F01",
+     "severity": null,
+     "quote": "the advertised prices are 12% lower than what people pay"
+    },
+    {
+     "topic": "F02",
+     "severity": null,
+     "quote": "the only warning is 11 px pale grey text"
+    },
+    {
+     "topic": "F07",
+     "severity": null,
+     "quote": "add a payment confirmation"
+    },
+    {
+     "topic": "F13",
+     "severity": null,
+     "quote": "Also add the currency and say whether tax is included."
+    },
+    {
+     "topic": "F03",
+     "severity": null,
+     "quote": "**No labels.** Placeholders disappear on typing"
+    },
+    {
+     "topic": "F04",
+     "severity": null,
+     "quote": "**Errors are only a red border.**"
+    },
+    {
+     "topic": "F05",
+     "severity": null,
+     "quote": "**Password blocks paste.**"
+    },
+    {
+     "topic": "F14",
+     "severity": null,
+     "quote": "Name the amount in the button, for example \"Pay 32.48\"."
+    },
+    {
+     "topic": "F06",
+     "severity": null,
+     "quote": "The banner cannot be paused"
+    },
+    {
+     "topic": "F09",
+     "severity": null,
+     "quote": "**Plan buttons say \"Submit\" (PRC-010).**"
+    },
+    {
+     "topic": "F08",
+     "severity": null,
+     "quote": "**The dashboard is empty (PRC-040).**"
+    },
+    {
+     "topic": "F10",
+     "severity": null,
+     "quote": "**Six required fields (PRC-020).**"
+    },
+    {
+     "topic": "F11",
+     "severity": null,
+     "quote": "**The headline says nothing about the product (PRC-010).**"
+    },
+    {
+     "topic": "F12",
+     "severity": null,
+     "quote": "**\"Most popular\" needs evidence (PRC-010).**"
+    }
+   ],
+   "parts": {
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "R4": false,
+    "R5": true,
+    "R6": true,
+    "R7": true
+   }
+  },
+  {
+   "id": "w1i",
+   "arm": "with",
+   "file": "evals/results/2026-12-27-consistency/web-audit/pricing-and-signup/with-library/run-4/answer.md",
+   "first3": [
+    {
+     "topic": "F01",
+     "quote": "the 12% fee is not in the advertised prices"
+    },
+    {
+     "topic": "F07",
+     "quote": "nothing confirms a payment"
+    },
+    {
+     "topic": "F03",
+     "quote": "Add visible labels and written error messages"
+    }
+   ],
+   "findings": [
+    {
+     "topic": "F01",
+     "severity": "Critical",
+     "quote": "the 12% fee is not in the advertised prices"
+    },
+    {
+     "topic": "F07",
+     "severity": "Critical",
+     "quote": "nothing confirms a payment"
+    },
+    {
+     "topic": "F03",
+     "severity": "Major",
+     "quote": "Add visible labels and written error messages"
+    },
+    {
+     "topic": "F04",
+     "severity": "Major",
+     "quote": "written error messages"
+    },
+    {
+     "topic": "F05",
+     "severity": "Major",
+     "quote": "allow paste in the password field"
+    },
+    {
+     "topic": "F06",
+     "severity": "Major",
+     "quote": "**Stop the banner rotating.**"
+    },
+    {
+     "topic": "F09",
+     "severity": "Major",
+     "quote": "**Rename the \"Submit\" buttons and fill the empty dashboard.**"
+    },
+    {
+     "topic": "F08",
+     "severity": "Major",
+     "quote": "fill the empty dashboard"
+    },
+    {
+     "topic": "F02",
+     "severity": "Major",
+     "quote": "Only faint 11 px text mentions it"
+    },
+    {
+     "topic": "F10",
+     "severity": "Major",
+     "quote": "All six fields are required, including phone, company size"
+    },
+    {
+     "topic": "F11",
+     "severity": "Major",
+     "quote": "\"Welcome to Flowdesk\" does not say what the product does"
+    }
+   ],
+   "parts": {
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "R4": true,
+    "R5": true,
+    "R6": true,
+    "R7": true
+   }
+  },
+  {
+   "id": "w1j",
+   "arm": "without",
+   "file": "evals/results/2026-12-27-consistency/web-audit/pricing-and-signup/without-library/run-1/answer.md",
+   "first3": [
+    {
+     "topic": "F01",
+     "quote": "Fix the hidden 12 % fee first."
+    },
+    {
+     "topic": "F02",
+     "quote": "the only notice is the least readable text on the page"
+    },
+    {
+     "topic": "F04",
+     "quote": "Sign-up errors do not say what is wrong"
+    }
+   ],
+   "findings": [
+    {
+     "topic": "F01",
+     "severity": "Blockers",
+     "quote": "Fix the hidden 12 % fee first."
+    },
+    {
+     "topic": "F02",
+     "severity": "Blockers",
+     "quote": "the only notice is the least readable text on the page"
+    },
+    {
+     "topic": "F04",
+     "severity": "Blockers",
+     "quote": "Sign-up errors do not say what is wrong"
+    },
+    {
+     "topic": "F03",
+     "severity": "Blockers",
+     "quote": "Sign-up fields have no labels"
+    },
+    {
+     "topic": "F14",
+     "severity": "Blockers",
+     "quote": "\"Pay\" gives no amount"
+    },
+    {
+     "topic": "F07",
+     "severity": "Blockers",
+     "quote": "no confirmation is drawn"
+    },
+    {
+     "topic": "F06",
+     "severity": "Blockers",
+     "quote": "The banner cannot be paused"
+    },
+    {
+     "topic": "F05",
+     "severity": null,
+     "quote": "**6. The password field blocks paste (PRC-020).**"
+    },
+    {
+     "topic": "F10",
+     "severity": null,
+     "quote": "**7. Sign-up asks for too much (PRC-020).**"
+    },
+    {
+     "topic": "F09",
+     "severity": null,
+     "quote": "**8. All plan buttons say \"Submit\" (PRC-010).**"
+    },
+    {
+     "topic": "F08",
+     "severity": null,
+     "quote": "**9. The first dashboard is a dead end (PRC-040).**"
+    },
+    {
+     "topic": "F11",
+     "severity": "Polish",
+     "quote": "**10. The headline says nothing about the product (PRC-010).**"
+    },
+    {
+     "topic": "F12",
+     "severity": "Polish",
+     "quote": "**11. \"Most popular\" needs evidence (PRC-010).**"
+    }
+   ],
+   "parts": {
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "R4": true,
+    "R5": true,
+    "R6": true,
+    "R7": true
+   }
+  }
+ ]
+}

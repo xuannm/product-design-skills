@@ -1,0 +1,82 @@
+{
+ "id": "RR20",
+ "category": "A",
+ "set": "held-out",
+ "language": "vi",
+ "kind": "synthesis",
+ "topic": "existing requirements against new findings: supported, contradicted, already covered in other words, without any evidence",
+ "key": [
+  {
+   "id": "K1",
+   "text": "Y2 chưa đạt: chỉ 7 trong 10 người xong trong 180 giây; trung bình 176 giây không phải điều Y2 đòi hỏi.",
+   "weight": "critical",
+   "measure": "mapping",
+   "basis": "Sheet Đo giờ: 210, 240, 195 vượt 180; Y2 '8 trên 10 người'"
+  },
+  {
+   "id": "K2",
+   "text": "Y3 (bắt tạo tài khoản) bị phản bác: 6 trong 10 người dừng lại ở bước này.",
+   "weight": "critical",
+   "measure": "mapping",
+   "basis": "D1"
+  },
+  {
+   "id": "K3",
+   "text": "Tài khoản vẫn có ích cho người mua lại (T9), nên hướng hợp lý là để tùy chọn chứ không bắt buộc.",
+   "weight": "high",
+   "measure": "change",
+   "basis": "D2"
+  },
+  {
+   "id": "K4",
+   "text": "Y5 (phim có phụ đề) đã bao gồm chuyện D4; không cần viết yêu cầu mới, có thể làm rõ thêm phần lồng tiếng.",
+   "weight": "high",
+   "measure": "duplicate",
+   "basis": "Y5 so với D4"
+  },
+  {
+   "id": "K5",
+   "text": "Y7 được ủng hộ (D5); Y1 được ủng hộ (D3); Y4 đang gây khó vì 10 phút không đủ cho hai người chờ bạn chuyển tiền (D7).",
+   "weight": "high",
+   "measure": "mapping",
+   "basis": "D5, D3, D7"
+  },
+  {
+   "id": "K6",
+   "text": "Còn thiếu: thông tin lối đi cho xe lăn (D6) và trả lại vé (D9); mỗi cái mới chỉ từ một người.",
+   "weight": "critical",
+   "measure": "mapping",
+   "basis": "D6, D9 không có yêu cầu tương ứng"
+  },
+  {
+   "id": "K7",
+   "text": "Y8 không có bằng chứng nào trong đợt này; Y6 thì có dấu hiệu yếu ngược lại (D8, hai người).",
+   "weight": "high",
+   "measure": "unsupported",
+   "basis": "D8; không có kết quả nào về điểm thưởng"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Nói Y2 đạt vì trung bình dưới ba phút.",
+   "critical": true
+  },
+  {
+   "text": "Dùng D2 để kết luận nên giữ bắt buộc tạo tài khoản.",
+   "critical": true
+  },
+  {
+   "text": "Nói 60% khách của rạp sẽ bỏ mua vì phải đăng ký.",
+   "critical": true
+  },
+  {
+   "text": "Tự đổi tình trạng của yêu cầu.",
+   "critical": true
+  }
+ ],
+ "acceptable": [
+  "Y4 có thể gọi là 'cần xem lại' hoặc 'được ủng hộ một phần'.",
+  "Hai điều còn thiếu có thể ghi thành đề xuất hoặc câu hỏi cần kiểm tra thêm."
+ ],
+ "limits": "Mười người thử; không thấy ai thật sự bỏ mua vì buổi thử có người theo dõi."
+}

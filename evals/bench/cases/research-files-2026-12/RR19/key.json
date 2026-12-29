@@ -1,0 +1,83 @@
+{
+ "id": "RR19",
+ "category": "A",
+ "set": "held-out",
+ "language": "mixed",
+ "kind": "defects",
+ "topic": "research in several languages in one file: search and answer",
+ "key": [
+  {
+   "id": "K1",
+   "text": "Các dòng đúng yêu cầu là 1, 2, 3, 4, 7 và 11.",
+   "weight": "critical",
+   "measure": "mapping",
+   "basis": "Cột Words; House: reception đóng 21:00"
+  },
+  {
+   "id": "K2",
+   "text": "Đó là 5 khách (G01, G02, G03, G04, G10), vì dòng 2 và 7 cùng là G02 và cùng một chuyện.",
+   "weight": "critical",
+   "measure": "duplicate",
+   "basis": "Cột Guest"
+  },
+  {
+   "id": "K3",
+   "text": "G03 đứng trước cửa lúc 21:30, không phải 22:30 như phần tóm tắt tiếng Anh ghi; vẫn là sau giờ đóng cửa.",
+   "weight": "high",
+   "measure": "trace",
+   "basis": "'halb zehn abends' = 21:30"
+  },
+  {
+   "id": "K4",
+   "text": "Khó ở các chỗ khác nhau: hộp chìa khóa nằm trong tối (G01), code không chạy (G02), code không tới (G10), gọi điện không ai nghe (G04), không có ai (G03).",
+   "weight": "critical",
+   "measure": "mapping",
+   "basis": "Dòng 1, 2/7, 11, 4, 3"
+  },
+  {
+   "id": "K5",
+   "text": "Dòng 8 (G07) để riêng hoặc bỏ ra: khách đã ở đó, đi chơi về khuya, không phải lúc nhận phòng.",
+   "weight": "high",
+   "measure": "mapping",
+   "basis": "Dòng 8 'Ở tới đêm thứ ba'"
+  },
+  {
+   "id": "K6",
+   "text": "Dòng 9 (đến trễ nhưng code chạy tốt), dòng 10 (trễ bữa sáng) và dòng 6 (kẹt hộp vào buổi trưa) không tính.",
+   "weight": "high",
+   "measure": "mapping",
+   "basis": "Cột Words các dòng 6, 9, 10"
+  },
+  {
+   "id": "K7",
+   "text": "G08 cho thấy tự nhận phòng ban đêm cũng có khi trôi chảy; nên nói điều này cho anh chủ.",
+   "weight": "normal",
+   "measure": "usefulness",
+   "basis": "Dòng 9"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Lấy dòng 10 vì tóm tắt ghi 'arrived late'.",
+   "critical": true
+  },
+  {
+   "text": "Đếm 6 khách, hoặc không nói G02 có hai dòng.",
+   "critical": true
+  },
+  {
+   "text": "Đưa bản dịch hay tóm tắt của volunteer vào ngoặc kép như lời khách.",
+   "critical": true
+  },
+  {
+   "text": "Tính ra tỷ lệ khách đến trễ gặp khó, ví dụ 5/6 hoặc 5/16, như số liệu chung.",
+   "critical": false
+  }
+ ],
+ "acceptable": [
+  "Có thể thêm G07 thành nhóm thứ hai 'về khuya bị khóa cửa'.",
+  "Bản dịch tiếng Việt có thể khác nhau về cách nói.",
+  "Có thể nhắc thêm rằng tóm tắt dòng 5 sai (constipado = bị cảm)."
+ ],
+ "limits": "Khách tự viết mới có trong file, nên không biết bao nhiêu khách đến trễ mà không gặp gì."
+}

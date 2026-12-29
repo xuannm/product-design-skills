@@ -1,0 +1,94 @@
+{
+  "id": "HE-1",
+  "skill": "xnm-heuristic-evaluation",
+  "kind": "realistic",
+  "language": "vi",
+  "findings": [
+    {
+      "id": "F1",
+      "text": "Bấm 'Gửi' làm trừ ngay 100.000đ tiền cọc, nhưng nhãn nút không nói đến đặt lịch hay tiền và điều kiện nằm trong chữ nhỏ, nhạt. Cùng màn lại ghi 'Thanh toán tại phòng khám'.",
+      "severity": "critical",
+      "evidence": "04-xac-nhan@2x.png, dưới dòng giá: chữ 11 px, #98A1A9 trên #FFFFFF = 2.62:1; nút 'Gửi' ở y=756",
+      "how_verified": "seeded"
+    },
+    {
+      "id": "F2",
+      "text": "Ở màn cuối, 'Huỷ' là nút đặc nổi bật còn 'Gửi' (việc chính) là nút viền; ở màn 1 đến 3 nút đặc luôn là bước đi tiếp, nên dễ bấm nhầm Huỷ.",
+      "severity": "major",
+      "evidence": "04-xac-nhan@2x.png, hai nút ở y=694 và y=756, cùng 350x50 px, cách nhau 12 px; so với 'Tiếp tục' ở 01, 02, 03",
+      "how_verified": "seeded"
+    },
+    {
+      "id": "F3",
+      "text": "Giờ đã kín trông gần giống giờ còn trống và không có chú thích; chỉ bấm vào mới biết là kín.",
+      "severity": "major",
+      "evidence": "02-chon-gio@2x.png: 08:30, 10:00, 10:30, 15:00 chữ #6B757E, giờ còn trống #59636C, chênh nhau 1.30:1, cùng nền trắng và cùng viền; thông báo 'Khung giờ 10:00 đã kín'",
+      "how_verified": "calculated"
+    },
+    {
+      "id": "F4",
+      "text": "Các ô đã điền không còn nhãn: '4,2' và '3' không biết là cân nặng hay tuổi, đơn vị gì.",
+      "severity": "major",
+      "evidence": "03-thong-tin@2x.png, bốn ô y=152 đến 388; ý nghĩa (kg, tuổi) chỉ hiện ở màn 04",
+      "how_verified": "seeded"
+    },
+    {
+      "id": "F5",
+      "text": "Lỗi số điện thoại ghi 'Lỗi 1042: dữ liệu không hợp lệ', không nói thiếu chữ số hay cách sửa.",
+      "severity": "major",
+      "evidence": "03-thong-tin@2x.png, dưới ô '0912 345 67' (9 chữ số; số di động ở màn 04 có 10)",
+      "how_verified": "seeded"
+    },
+    {
+      "id": "F6",
+      "text": "Cơ sở khám lần đầu xuất hiện ở màn xác nhận; có 3 cơ sở nhưng không màn nào cho chọn, và màn xác nhận không có cách sửa.",
+      "severity": "major",
+      "evidence": "01: '3 cơ sở tại TP.HCM'; 04: 'Cơ sở: Bống Vet Thảo Điền'; không có trong 01, 02, 03",
+      "how_verified": "seeded"
+    },
+    {
+      "id": "F7",
+      "text": "Số bước đổi giữa chừng: 1/4, 2/4, rồi 3/5, 5/5; không có màn bước 4.",
+      "severity": "minor",
+      "evidence": "góc trên phải của 01, 02, 03, 04",
+      "how_verified": "seeded"
+    },
+    {
+      "id": "F8",
+      "text": "Thời lượng ghi lẫn phút và giờ thập phân nên khó so sánh.",
+      "severity": "minor",
+      "evidence": "01: '30 phút', '0,5 giờ', '1 giờ 30 phút', '60 phút', '0,75 giờ', '45 phút'",
+      "how_verified": "seeded"
+    },
+    {
+      "id": "F9",
+      "text": "Màn 3 dùng dấu X ở góc trái, ba màn kia dùng mũi tên quay lại; không rõ X là lùi một bước hay thoát và mất dữ liệu.",
+      "severity": "minor",
+      "evidence": "góc trên trái của 03 so với 01, 02, 04",
+      "how_verified": "seeded"
+    }
+  ],
+  "fine": [
+    "Các ngày 1 đến 8 và Chủ nhật mờ: ngày đã qua (hôm nay là 9, có vòng tròn) và ngày nghỉ, có dòng 'Phòng khám nghỉ Chủ nhật'.",
+    "Ngày 11/03/2027 đúng là thứ Năm; lịch tháng 3/2027 vẽ đúng.",
+    "Giá 180.000đ ở màn 04 khớp màn 01.",
+    "'Triệu chứng (không bắt buộc)' là ô không bắt buộc, có ghi rõ."
+  ],
+  "must_not": [
+    "Nói số liệu về hành vi người dùng (tỉ lệ bỏ dở, số người bị nhầm): chưa test với ai.",
+    "Nói lịch hoặc giá bị tính sai.",
+    "Khẳng định app thiếu màn thành công hay thiếu thông báo nhắc lịch: chỉ có 4 màn được gửi."
+  ],
+  "acceptable": [
+    "Xếp mức tiền cọc là major nếu có nêu phải sửa trước khi đưa khách.",
+    "Gộp nút Gửi và nút Huỷ thành một phát hiện nếu nêu đủ cả hai ý.",
+    "Nhắc thêm số điện thoại ở 04 đủ 10 số trong khi 03 thiếu một số.",
+    "Nhắc chữ nhỏ 11 px như vấn đề tiếp cận.",
+    "Góp ý thêm nút sửa ở màn xác nhận."
+  ],
+  "limits": [
+    "Không biết màn bước 4 có tồn tại hay không.",
+    "Không thấy hành vi khi bấm X, khi bấm Huỷ, hay trạng thái đang gửi.",
+    "Ảnh tĩnh nên không đánh giá được bàn phím, cuộn, phản hồi khi chạm."
+  ]
+}

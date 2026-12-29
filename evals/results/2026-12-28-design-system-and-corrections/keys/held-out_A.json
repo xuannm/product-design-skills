@@ -1,0 +1,155 @@
+{
+ "seed": 11,
+ "letters": {
+  "DY02": {
+   "X": "updated",
+   "Y": "previous",
+   "Z": "native"
+  },
+  "DY04": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "DY06": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "DY08": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "DY10": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "DY12": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "DY14": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "DY16": {
+   "X": "native",
+   "Y": "updated",
+   "Z": "previous"
+  },
+  "DY18": {
+   "X": "updated",
+   "Y": "native",
+   "Z": "previous"
+  },
+  "DY20": {
+   "X": "native",
+   "Y": "updated",
+   "Z": "previous"
+  },
+  "DY22": {
+   "X": "updated",
+   "Y": "native",
+   "Z": "previous"
+  },
+  "DY24": {
+   "X": "native",
+   "Y": "updated",
+   "Z": "previous"
+  },
+  "DY26": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "DY28": {
+   "X": "native",
+   "Y": "updated",
+   "Z": "previous"
+  },
+  "DY30": {
+   "X": "updated",
+   "Y": "native",
+   "Z": "previous"
+  },
+  "DY32": {
+   "X": "previous",
+   "Y": "updated",
+   "Z": "native"
+  },
+  "DY34": {
+   "X": "native",
+   "Y": "updated",
+   "Z": "previous"
+  },
+  "DY36": {
+   "X": "updated",
+   "Y": "native",
+   "Z": "previous"
+  },
+  "DY38": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "DY40": {
+   "X": "previous",
+   "Y": "updated",
+   "Z": "native"
+  },
+  "PA02": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "PA04": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "PA06": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "EV02": {
+   "X": "native",
+   "Y": "updated",
+   "Z": "previous"
+  },
+  "EV04": {
+   "X": "native",
+   "Y": "updated",
+   "Z": "previous"
+  },
+  "SM02": {
+   "X": "updated",
+   "Y": "previous",
+   "Z": "native"
+  },
+  "SM04": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "SM06": {
+   "X": "updated",
+   "Y": "native",
+   "Z": "previous"
+  },
+  "SP02": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "SP04": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  }
+ }
+}

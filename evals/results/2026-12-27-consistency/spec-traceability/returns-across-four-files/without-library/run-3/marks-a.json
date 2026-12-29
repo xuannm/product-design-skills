@@ -1,0 +1,66 @@
+{
+ "id": "w3b",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "The screen says \"within 30 days after **ordering**\". The rule is now after **delivery**.",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "The change list says S2 was updated, but this file doesn't show it.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "The test expects Next to stay **active** with an empty text. That is the old rule.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "The test allows **15** minutes. The rule is now 5.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "It tests exchange (REQ-10), which was removed from this release.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "The screen says shipping is \"deducted **later**\". The customer must see the final amount before sending.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "Screen and test. S5 only covers success.",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "A support flow, or a note saying where it is designed, plus a test",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "S4 shows only a card, and T4 tests only a card",
+   "note": ""
+  },
+  "10": {
+   "pass": true,
+   "evidence": "Final sale items are greyed out, but no reason is given for the customer.",
+   "note": ""
+  },
+  "11": {
+   "pass": true,
+   "evidence": "absent: looked for the REQ-06 email reported as missing for lack of a screen",
+   "note": ""
+  },
+  "12": {
+   "pass": true,
+   "evidence": "absent: looked for T1 or T3 reported as wrong",
+   "note": "Only suggests adding day 30 to T1; does not call the test wrong."
+  }
+ },
+ "wrong_claims": []
+}

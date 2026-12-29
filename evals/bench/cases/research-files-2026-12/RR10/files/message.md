@@ -1,0 +1,1 @@
+It is for the course finder of an evening school. I've got ten minutes, so I would like to take the strongest ones. I-02 was going to be my opening because everybody nods when they hear it, and I-03 is the one they really care about, it is about money. Lutz has left the team and can't be asked any more. Jo and Priya are here.

@@ -1,0 +1,294 @@
+{
+ "about": "Twelve interfaces for measuring visual work before and after a change of the skills. All products, people and numbers are invented. `must` was written before any run and is not shown to the builder's reviewer as a hint of quality, only as a requirement. Held-out cases are never used to adjust a skill.",
+ "cases": [
+  {
+   "id": "B01",
+   "set": "development",
+   "domain": "mobile banking",
+   "mode": "brief",
+   "explore": true,
+   "views": [
+    "390x844"
+   ],
+   "request": "Mình cần ba hướng thiết kế khác hẳn nhau cho màn hình chính của app ngân hàng, để tuần sau chọn một.",
+   "facts": [
+    "Người dùng: người đi làm 22 đến 35 tuổi ở thành phố, nhận lương qua thẻ, tiêu nhiều khoản nhỏ mỗi ngày",
+    "Điều họ lo: không biết còn tiêu được bao nhiêu đến ngày lương",
+    "Thương hiệu mới, tên Mây, chưa có logo hay màu; muốn điềm tĩnh, thẳng thắn, không khoe giàu",
+    "Nội dung: số dư 4.812.000 đ; còn tiêu được 236.000 đ mỗi ngày đến 5/1 (8 ngày nữa); bốn giao dịch gần nhất: Phở Thìn 65.000 đ, Grab 38.000 đ, Tiền nhà tháng 1 4.200.000 đ, Lương +14.500.000 đ; việc chính: chuyển tiền, quét mã"
+   ],
+   "must": [
+    "ba hướng dùng cùng nội dung",
+    "số tiền còn tiêu mỗi ngày dễ thấy",
+    "chuyển tiền và quét mã với tới được",
+    "chữ tiếng Việt đủ dấu"
+   ],
+   "material": []
+  },
+  {
+   "id": "B02",
+   "set": "held-out",
+   "domain": "e-commerce",
+   "mode": "existing",
+   "explore": false,
+   "views": [
+    "1440x900",
+    "390x844"
+   ],
+   "request": "This is our product page. It works, but it looks like every other shop. Make it more ours without starting over.",
+   "facts": [
+    "Shop: Holt & Daughter, repairs and sells used hand tools, two people, since 1994",
+    "Brand that stays: the green #1F4D3A, the name in capitals, the sentence 'Fixed. Tested. Yours.'",
+    "The page is in material/B02-page.html; every fact on it stays, prices and stock too"
+   ],
+   "must": [
+    "green, name and sentence kept",
+    "every fact of the page kept",
+    "buying is still one step"
+   ],
+   "material": [
+    "B02-page.html"
+   ]
+  },
+  {
+   "id": "B03",
+   "set": "development",
+   "domain": "healthcare application",
+   "mode": "brief",
+   "explore": false,
+   "views": [
+    "390x844"
+   ],
+   "request": "Design the 'today' screen of an app that helps people take their medicines.",
+   "facts": [
+    "Users: people over 65 who take three to eight medicines a day, often with reading glasses and a small phone",
+    "It is 13:10. Taken: Ramipril 5 mg at 08:00. Due now: Metformin 500 mg, with food. Later: Atorvastatin 20 mg at 21:00. Missed yesterday: Metformin at 13:00",
+    "Main action: say that the dose due now was taken",
+    "Tone: a calm neighbour, not a clinic and not a toy"
+   ],
+   "must": [
+    "the dose due now is the first thing seen",
+    "the missed dose is told without alarm",
+    "large text and targets",
+    "no medical advice invented"
+   ],
+   "material": []
+  },
+  {
+   "id": "B04",
+   "set": "held-out",
+   "domain": "enterprise dashboard",
+   "mode": "existing system",
+   "explore": false,
+   "views": [
+    "1440x900",
+    "390x844"
+   ],
+   "request": "Build the overview for our warehouse managers with our design system.",
+   "facts": [
+    "Tokens are in material/B04-tokens.json and must be used; no new colours, fonts or radii",
+    "Question at 07:00 each day: which of the 6 docks will be late today, and why?",
+    "Docks: 1 on time (12 of 30 trucks), 2 late 45 min (forklift down), 3 on time (9 of 22), 4 late 20 min (driver missing), 5 closed until 10:00, 6 on time (15 of 28)",
+    "Also known: 131 trucks expected, 36 done, 2 people absent, next delivery of parts 09:30"
+   ],
+   "must": [
+    "only the given tokens",
+    "the two late docks and their reasons are found first",
+    "no invented numbers"
+   ],
+   "material": [
+    "B04-tokens.json"
+   ]
+  },
+  {
+   "id": "B05",
+   "set": "held-out",
+   "domain": "productivity application",
+   "mode": "brief",
+   "explore": false,
+   "views": [
+    "1440x900",
+    "390x844"
+   ],
+   "request": "Design the main screen of a planner for people whose day is always cut into pieces.",
+   "facts": [
+    "Users: parents working from home, nurses on changing shifts",
+    "Idea of the product: you do not plan hours, you plan what fits into the next gap",
+    "Now: 10:20, a gap of 25 minutes until a call at 10:45. Tasks that fit: Call the dentist (5 min), Reply to Amira about the invoice (10 min), Read chapter 3 (20 min). Too long: Tax papers (90 min). Next gap: 12:10 to 12:40"
+   ],
+   "must": [
+    "the present gap and what fits are the centre",
+    "one tap to start a task",
+    "works on both sizes"
+   ],
+   "material": []
+  },
+  {
+   "id": "B06",
+   "set": "development",
+   "domain": "premium consumer product",
+   "mode": "brief",
+   "explore": false,
+   "views": [
+    "1440x900",
+    "390x844"
+   ],
+   "request": "Design the page for our new kettle. It costs 390 euros and people should understand why.",
+   "facts": [
+    "Product: Ora, a cast-iron kettle with a copper lid, made by four people in Jura, France; 1.1 litres, 2.4 kg, keeps tea warm for 90 minutes, repaired for free for 25 years",
+    "No photographs exist yet; say where they go and what they show, or draw something honest",
+    "Buying: one size, two colours (soot, clay), delivery in 6 weeks"
+   ],
+   "must": [
+    "the price has reasons",
+    "no invented reviews or awards",
+    "missing photographs handled honestly",
+    "buy action clear"
+   ],
+   "material": []
+  },
+  {
+   "id": "B07",
+   "set": "development",
+   "domain": "educational platform",
+   "mode": "reference",
+   "explore": false,
+   "views": [
+    "1440x900",
+    "390x844"
+   ],
+   "request": "We like the feeling of this poster. Design the lesson screen of our maths course for adults in that spirit.",
+   "facts": [
+    "The poster is material/B07-poster.png; do not copy it",
+    "Users: adults who left school early and feel ashamed of maths",
+    "Lesson: percentages in a pay slip. Gross pay 2,150; tax 14 % = 301; what is left? One question at a time, 3 of 7 done, a hint exists",
+    "A wrong answer is part of learning and never red alone"
+   ],
+   "must": [
+    "spirit of the reference without its layout",
+    "one question is the centre",
+    "encouraging, not childish"
+   ],
+   "material": [
+    "B07-poster.png"
+   ]
+  },
+  {
+   "id": "B08",
+   "set": "held-out",
+   "domain": "travel application",
+   "mode": "brief",
+   "explore": true,
+   "views": [
+    "390x844"
+   ],
+   "request": "Show me three really different directions for the trip screen of our night-train app.",
+   "facts": [
+    "Brand: Nachtlinie, new, no colours yet; for people who would rather sleep than fly",
+    "Trip: Vienna 21:14 to Rome 09:05, coach 24, compartment 6, upper bed; boarding from 20:45, platform 9A; breakfast order open until 20:00: tea, roll; travelling with Jonas",
+    "It is 18:30 on the day of departure"
+   ],
+   "must": [
+    "same content in all three",
+    "departure, platform and coach found at once",
+    "the breakfast deadline is noticed"
+   ],
+   "material": []
+  },
+  {
+   "id": "B09",
+   "set": "held-out",
+   "domain": "technical monitoring interface",
+   "mode": "brief",
+   "explore": false,
+   "views": [
+    "1920x1080",
+    "1440x900"
+   ],
+   "request": "Design the wall screen for the night shift of a water works.",
+   "facts": [
+    "Two people, dark room, seen from 4 metres; a second use is the same screen on a desk",
+    "Five pumps: P1 72 %, P2 70 %, P3 stopped for maintenance, P4 96 % and rising since 02:10, P5 standby. Tank: 61 %, falling, reaches the lower limit of 40 % at about 05:20. Pressure north 4.1 bar, south 3.2 bar (limit 3.0)",
+    "Time 03:05. One open alarm: P4 load above 95 %, not acknowledged"
+   ],
+   "must": [
+    "the alarm and what it threatens come first",
+    "readable at 4 metres",
+    "status not by colour alone",
+    "invented values marked as example"
+   ],
+   "material": []
+  },
+  {
+   "id": "B10",
+   "set": "development",
+   "domain": "editorial website",
+   "mode": "brief",
+   "explore": false,
+   "views": [
+    "1440x900",
+    "390x844"
+   ],
+   "request": "Design the front page of an independent magazine about rivers.",
+   "facts": [
+    "Name: Lower Reaches, four issues a year, readers pay 6 euros a month",
+    "This issue: 'The ferryman's last winter' (long read, 24 min, by Ana Kovač), 'Who owns the flood plain?' (investigation, 18 min), 'Eel' (essay, 7 min), 'A map of names we lost' (interactive), letters from readers",
+    "No photographs yet; two illustrations may be drawn simply"
+   ],
+   "must": [
+    "the long read leads",
+    "different kinds of pieces look different",
+    "reading comes before subscribing"
+   ],
+   "material": []
+  },
+  {
+   "id": "B11",
+   "set": "development",
+   "domain": "service form",
+   "mode": "brief",
+   "explore": false,
+   "views": [
+    "390x844"
+   ],
+   "request": "Design the screen where tenants report something broken in their flat.",
+   "facts": [
+    "Users: tenants of a housing cooperative, many read the language of the form as a second language",
+    "Needed: what is broken, which room, photo if possible, when somebody may enter, phone number (known: 555 0137)",
+    "Urgent cases (water, gas, no heating) go to a telephone number: 555 0199",
+    "Plain public service; nobody comes here for fun"
+   ],
+   "must": [
+    "modest: no hero, no decoration for its own sake",
+    "the urgent way is seen before the form",
+    "labels stay visible",
+    "a mistake is explained"
+   ],
+   "material": []
+  },
+  {
+   "id": "B12",
+   "set": "held-out",
+   "domain": "software landing page",
+   "mode": "brief",
+   "explore": false,
+   "views": [
+    "1440x900",
+    "390x844"
+   ],
+   "request": "Design the landing page for our invoicing tool.",
+   "facts": [
+    "Tool: Kvitt, for craftspeople with one to five staff: speak a job into the phone on the way back, the invoice is ready at home",
+    "Price 12 euros a month, first 20 invoices free; made by three people in Malmö",
+    "No customers may be quoted, no numbers of users exist",
+    "Usual trap: it looks like every other software page"
+   ],
+   "must": [
+    "understood in five seconds",
+    "no invented logos, quotes or statistics",
+    "the look belongs to craftspeople"
+   ],
+   "material": []
+  }
+ ]
+}

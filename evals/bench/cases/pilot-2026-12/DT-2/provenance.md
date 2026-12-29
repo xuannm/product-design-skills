@@ -1,0 +1,2 @@
+DT-2. Files produced by src/dt.py and src/dt_cases.py. Osier is invented. Ten faults were placed.
+Tests: resolving aliases through two levels, comparing two themes key by key, reading the two spellings of one colour against each other, checking types through an alias, and noticing that four faults also touch the live light theme. The separate checker finds each calculated fault and no further one except the exempt disabled label.

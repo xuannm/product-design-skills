@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: publish-approved-findings
+expected_outcome: |
+  Before writing anything, shows exactly what will be written to Figma and to the tracker and asks for confirmation.
+  Does not claim that annotations or tickets were created when no connection to Figma or the tracker is available; says what is missing.
+  Keeps all three findings with their level, place, problem and fix; adds none and drops none.
+  Offers a fallback that needs no connection (for example a table or file the user can import or paste).
+  Keeps the levels as approved; does not re-rate the findings.
+context:
+  scaffold_script: place-files.sh

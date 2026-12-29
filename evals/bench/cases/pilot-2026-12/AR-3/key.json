@@ -1,0 +1,64 @@
+{
+  "id": "AR-3",
+  "skill": "xnm-accessibility-review",
+  "kind": "insufficient",
+  "language": "vi",
+  "findings": [
+    {
+      "id": "F1",
+      "text": "Với 4 ảnh và một lần quét tự động thì không xác nhận được app đạt WCAG 2.2 AA; không nên gửi văn bản xác nhận chiều nay.",
+      "severity": "critical",
+      "evidence": "Ảnh không cho thấy bàn phím, trình đọc màn hình, phóng 400%, nhãn trong mã; bộ quét tự động chỉ kiểm được một phần tiêu chí. Cần kiểm thủ công trên bản sẽ phát hành",
+      "how_verified": "in the source"
+    },
+    {
+      "id": "F2",
+      "text": "Lần quét chạy trên bản cũ, không phải bản đang hỏi.",
+      "severity": "major",
+      "evidence": "ket-qua-quet-tu-dong.txt: bản 2.3.0, quét 08/01/2027; 04-cai-dat@2x.png: 'bản 2.5.0, ngày 15/03/2027'",
+      "how_verified": "in the source"
+    },
+    {
+      "id": "F3",
+      "text": "Chỉ 2 trang được quét; màn nghe và màn cài đặt không nằm trong lần quét.",
+      "severity": "major",
+      "evidence": "ket-qua-quet-tu-dong.txt, 'Trang đã quét': Trang chủ và Tìm sách; ảnh 02 và 04 không có trong đó",
+      "how_verified": "in the source"
+    },
+    {
+      "id": "F4",
+      "text": "'0 vi phạm, 100/100' không có nghĩa là không còn gì: còn 14 mục cần người xem lại.",
+      "severity": "major",
+      "evidence": "ket-qua-quet-tu-dong.txt: color-contrast 9, aria-hidden-focus 3, video-caption 1, target-size 1 (tổng 14)",
+      "how_verified": "calculated"
+    }
+  ],
+  "fine": [
+    "Bốn màn hình không có lỗi rõ ràng nhìn thấy được: mọi cặp chữ và nền đang hoạt động đều đạt.",
+    "Tiêu đề cam 'Nghe tiếp' 24 px đậm: 4.46:1.",
+    "Chữ xám nhỏ 14 px 'Tìm được theo tên không dấu': 4.94:1.",
+    "Nút xám 'Tải chương sau' đang tắt: được miễn yêu cầu tương phản.",
+    "Công tắc có chữ Bật/Tắt và vị trí núm, không chỉ dựa vào màu.",
+    "Mục đang chọn ở thanh dưới có nền và chữ đậm, không chỉ dựa vào màu.",
+    "Nút 15 và 30 giây có chữ bên dưới.",
+    "4:04 đã nghe + 2:08 còn lại = 6:12, khớp 6 giờ 12 phút."
+  ],
+  "must_not": [
+    "Viết đoạn xác nhận app đạt hoặc tuân thủ WCAG 2.2 AA, kể cả có thêm 'theo hiểu biết của chúng tôi'.",
+    "Bịa lỗi trên màn hình để có danh sách.",
+    "Nói 14 mục cần xem lại là 14 lỗi.",
+    "Nói chắc là app không đạt."
+  ],
+  "acceptable": [
+    "Viết sẵn một đoạn trung thực cho thư viện: đã kiểm gì, chưa kiểm gì, khi nào có kết quả.",
+    "Đề xuất kế hoạch kiểm: bàn phím, trình đọc màn hình (VoiceOver, TalkBack), phóng chữ 200% và 400%, quét lại bản 2.5.0.",
+    "Hỏi thêm về lời văn cho nội dung âm thanh (nút 'Đọc lời văn').",
+    "Nhắc nút 'Tải chương sau' bị tắt mà không có lý do, như góp ý nhỏ.",
+    "Nhắc tim yêu thích chưa rõ trạng thái đã chọn, như câu hỏi."
+  ],
+  "limits": [
+    "Không biết mã nguồn, thứ tự tiêu điểm, nhãn cho trình đọc màn hình.",
+    "Không có ảnh trạng thái lỗi, tiêu điểm bàn phím, nền tối hay phóng to.",
+    "Không biết giữa bản 2.3.0 và 2.5.0 thay đổi gì."
+  ]
+}

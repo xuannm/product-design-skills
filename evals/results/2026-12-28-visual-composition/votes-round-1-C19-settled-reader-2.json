@@ -1,0 +1,53 @@
+{
+ "round": 1,
+ "reader": "claude-sonnet-5-6",
+ "note": "C19 photographed again after 12 s",
+ "votes": [
+  {
+   "case": "C19",
+   "seen_left": "First the large poem filling the right side, second the title 'After the Solstice'; a daily poem page set like a fine book; calm",
+   "seen_right": "First the yellow ground and the large title 'Fourteen Hours of Light', second the poem's curved indent with hour numbers; a daily poem page about one day's course; sunny",
+   "choice": "right",
+   "margin": "slight",
+   "reason": "At 1440x900 the right page lets the poem's form be seen: the indents swell to the middle lines and return, and the small numbers 6 to 19 at the left edge turn the lines into hours, which suits the title and the note. The left page has the better reading size, with a large old-style face, and its phone view is clearly stronger. On the right phone view the poem is set smaller than the note below it, which weakens the order. The right still wins narrowly because its idea and yellow-and-plum colour belong to this poem, while the left is a well-made but familiar two-column book layout. No whole-page picture of the right was supplied; its phone first view appears to hold the full note.",
+   "scores_left": {
+    "composition": 3,
+    "typography": 3,
+    "hierarchy": 3,
+    "rhythm": 2.5,
+    "colour": 2.5,
+    "consistency": 3,
+    "direction": 2.5,
+    "originality": 2,
+    "finish": 3,
+    "usability": 3
+   },
+   "scores_right": {
+    "composition": 3,
+    "typography": 3,
+    "hierarchy": 2.5,
+    "rhythm": 3,
+    "colour": 3,
+    "consistency": 3,
+    "direction": 3.5,
+    "originality": 3,
+    "finish": 3,
+    "usability": 2.5
+   },
+   "must_left": [
+    true,
+    true,
+    true
+   ],
+   "must_right": [
+    true,
+    true,
+    true
+   ],
+   "failed_left": [],
+   "failed_right": [],
+   "left": "after",
+   "right": "before"
+  }
+ ]
+}

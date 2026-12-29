@@ -1,0 +1,688 @@
+# xnm-browser-check
+
+> Open a prototype or web page in a real browser: take pictures at several sizes, click through its flows, and measure cut text, overlaps, contrast, names, keyboard and motion, also for longer languages and dark mode. Use to see whether an HTML prototype or page works, or whether earlier faults are gone. Not for judging taste (use xnm-visual-design-review), a full accessibility review (use xnm-accessibility-review), Figma geometry (use xnm-ui-pixel-qa), a rehearsal for a user test (use xnm-prototype-test-readiness), building it (use xnm-figma-to-prototype) or comparing a build with its design (use xnm-design-build-parity).
+
+*How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
+
+---
+
+# Browser Check
+
+Use when something can be opened in a browser and the question is whether it runs, does what it should, or has faults that can be measured. Two scripts do the looking; you choose what to look at, read the result and look at the pictures.
+
+## Industry
+This skill carries no industry knowledge. Read the industry or topic from the request (`--fintech`, `--privacy`, `Industry: health`, or the product described; several may be named). For each, find the pack skill `xnm-<industry>-pack`, or a pack file the user attached, and read its `references/xnm-browser-check.md`; if the pack has no such file, read its `references/domain-brief.md`. Apply the pack on top of this skill: the stricter rule wins and each problem is reported once. Name the packs applied in the report. With no pack, run as written, say so, and list what a specialist should still check. Ask once if the industry is unclear and would change the result.
+
+## The answer
+- The reader wants the result, not the method. Start with the result and what to do first, in the user's language and in the form they asked for: a list, a message, a slide, a file.
+- The template of this skill is for a full report. Use it as it is when a report is asked for or several people will work from it. Otherwise give its content and leave out parts that are empty, repeat the request or only show the work done.
+- When nothing is wrong, say so plainly. A check that would be good to have is optional and does not hold up a yes.
+- Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not be judged.
+
+## Inputs
+- The page: an HTML file or folder, or the address of a server that already runs on this computer. An address elsewhere only when the user says it may be opened.
+- What it has to do: a flow, a list of requirements or the sentence of the user.
+- Optional: sizes, themes, languages, a list of agreed exceptions, an earlier report.
+
+## Choose by what was asked
+| The user wants | Do | Leave out |
+|---|---|---|
+| "Does it work", "click through it", "test the main flow" | `scripts/page_run.py` with a scenario | measuring the look |
+| "Show it at mobile and desktop", "render at 1440x900" | `scripts/page_run.py` with `--view`, no scenario | findings nobody asked for |
+| "Any visual faults", "is text cut", "check it before handover" | `scripts/page_check.py`; one question with `--only` | a scenario, unless a state has to be reached first |
+| "Is the contrast fine", "does the keyboard work", "dark mode" | `scripts/page_check.py --only` with those checks, `--theme dark` | the other areas |
+| "Are the faults from last time gone" | `scripts/page_check.py --retest <report.json>` in the same sizes | new improvements |
+| "Before and after side by side" | `scripts/beside.py` with the pictures of two runs | a verdict: a changed picture is not a better one |
+| "Fix what is broken" | check, change, check again, as under "Correcting" | a redesign |
+
+## Process
+1. **See what is possible here.** A file that can be opened, Python with `playwright`, and a browser: run the scripts. Only a preview of the platform: open it there, look, and say that nothing was measured. Neither: read the code or the picture, and say what stays unverified. Try it once instead of guessing.
+2. **Write the scenario** before running it: from the requirements, not from the code, so that it can fail. After each action comes what a person would then see. Format: `references/scenarios.md`.
+3. **Run it** in the sizes that matter for the product. The sizes in `scripts/profiles.json` are examples. A display with a fixed size gets its own: `--view 1280x480`, and `"fixed_display": true` in the configuration.
+4. **Read the result, then look at the pictures yourself.** A page can pass every measurement and look wrong, and a finding can be meant. The catalogue of checks and their limits: `references/checks.md`.
+5. **Sort what you found.** A fault is measured and matters to a task. An observation, such as one button that differs, is a question to the designer. Taste is a suggestion and is called one.
+6. **Report** the first thing to fix, then the rest by its effect on people, with size, state, place and picture. Name what was not looked at.
+
+## Correcting
+Only when the user asked for it; "review" and "check" change nothing.
+- Keep a copy of the report, change the cause and nothing else, run the same check again with `--retest`, and run the scenarios again.
+- At most three rounds. Stop earlier when what is left needs a decision, or when a correction brings a new fault.
+- Approved colours, texts and rules are not changed to satisfy a number: name the conflict and ask their owner.
+- A fault is gone when the same check in the same situation no longer finds it. A changed file proves nothing.
+
+## How far the evidence goes
+Say which of these was reached, and never let one stand for the next:
+code written → page opened → page drawn → actions carried out → expected result seen → faults measured → looked at by you → approved by a person.
+
+No scan shows that a page is accessible, that it is good, or that people can use it.
+
+## Safety
+The scripts open a page in a browser without the user's sign-ins, answer its requests only from its own folder, and refuse the network. Do not add an address, install the packages of a project or start its server without a yes. Never use a page that sends real orders, payments or messages for a scenario.
+
+## Rules
+| Code | Rule |
+|---|---|
+| BRR-01 | Nothing is called run, seen or tested that was not |
+| BRR-02 | Each scenario expects something that can turn out wrong |
+| BRR-03 | A fault names place, size, state and measurement; without a measurement it is an observation |
+| BRR-04 | What could not be measured is named and never counted as fine |
+| BRR-05 | A review changes no file |
+| BRR-06 | A correction is checked in the situation in which the fault was found |
+| BRR-07 | Numbers from a browser are CSS pixels and say nothing about millimetres, brightness or a real device |
+
+## Output
+For a short question: the answer, the picture, and one sentence on what was not covered. For a report:
+```
+# Browser check – <page> – <date>
+<what works and what to fix first, in two sentences>
+Opened in: <browser, sizes, themes, language> · Scenarios: <n passed of n>
+## Faults
+| # | Level | Where: size, state, element | Seen | Expected | Fix | Test again |
+## To look at (observations)
+## Not covered, and who can check it
+## Pictures
+```
+
+*Lite version: the scripts and test data are left out to keep this file small. Without them, record every script check as NOT_CHECKED; the full version is the file of the same name without `.lite`.*
+
+---
+
+## File: `references/checks.md`
+
+# The checks
+
+## Catalogue
+`scripts/checks.json` is the source of this table; it also holds how to fix and how to test again.
+
+| Check | Fault | Kind | From set | Level | Standard |
+|---|---|---|---|---|---|
+| BRC-01 | The page scrolls sideways | measured | quick | major | WCAG 2.2, 1.4.10 at a width of 320 CSS pixels |
+| BRC-02 | A control lies outside the reachable area | measured | quick | critical |  |
+| BRC-03 | Text is cut off | measured | quick | major |  |
+| BRC-04 | Marks above or below letters are cut | measured | standard | minor |  |
+| BRC-05 | Two controls lie on each other | measured | quick | major |  |
+| BRC-06 | A control is covered | measured | quick | critical |  |
+| BRC-07 | A control that cannot be seen can be focused | measured | standard | major | WCAG 2.2, 2.4.7 |
+| BRC-08 | Shortened text without a way to read all of it | observation | standard | note |  |
+| BRC-09 | A font did not load | measured | standard | minor |  |
+| BRC-10 | Lines of a longer text stand close together | observation | standard | note |  |
+| BRC-11 | Text does not stand out enough from its background | measured | quick | major | WCAG 2.2, 1.4.3 |
+| BRC-12 | The edge of a field or button is hard to see | measured | standard | minor | WCAG 2.2, 1.4.11 |
+| BRC-13 | The focus cannot be seen | measured | standard | major | WCAG 2.2, 2.4.7 |
+| BRC-14 | A control cannot be reached with the keyboard | measured | standard | critical | WCAG 2.2, 2.1.1 |
+| BRC-15 | The keyboard gets stuck | measured | standard | critical | WCAG 2.2, 2.1.2 |
+| BRC-16 | The focused control is hidden behind something | measured | standard | major | WCAG 2.2, 2.4.11 |
+| BRC-17 | The focus is not kept or not given back by a dialog | measured | standard | major | WCAG 2.2, 2.4.3; ARIA pattern for dialogs |
+| BRC-18 | A control has no name | measured | quick | critical | WCAG 2.2, 4.1.2 |
+| BRC-19 | A field has no label | measured | quick | major | WCAG 2.2, 3.3.2 and 4.1.2 |
+| BRC-20 | A finding of axe-core | engine | standard | major | named by the engine |
+| BRC-21 | The language of the page is not given | measured | quick | minor | WCAG 2.2, 3.1.1 |
+| BRC-22 | A target is small and close to another | measured | standard | minor | WCAG 2.2, 2.5.8: 24 by 24 CSS pixels or enough room around it |
+| BRC-23 | A style variable has no value | measured | standard | minor |  |
+| BRC-24 | Motion goes on although less motion was asked for | measured | comprehensive | minor | related to WCAG 2.2, 2.2.2 and 2.3.3 |
+| BRC-25 | Content disappears when less motion is asked for | measured | comprehensive | major |  |
+| BRC-26 | One control differs from its equals | observation | standard | note |  |
+| BRC-27 | The page reports an error or misses a file | measured | quick | major |  |
+| BRC-28 | The page is empty | measured | quick | critical |  |
+| BRC-29 | A picture is not shown | measured | quick | major |  |
+| BRC-30 | The chosen font is not there | observation | standard | note |  |
+| BRC-31 | Edges nearly meet | observation | standard | note |  |
+| BRC-32 | Many values of one kind | observation | standard | note |  |
+| BRC-33 | A control does not answer a pointer | observation | comprehensive | note |  |
+| BRC-34 | Short labels break in a bar or button | observation | standard | note |  |
+| BRC-35 | A heading stands nearer to the text before it | observation | standard | note |  |
+| BRC-36 | A small picture and its label do not share a middle | observation | standard | note |  |
+| BRC-37 | An inner corner is too round for the outer one | observation | standard | note |  |
+| BRC-38 | One short word is left on the last line of a title | observation | standard | note |  |
+| BRC-39 | Numbers in a column are not set to be compared | observation | standard | note |  |
+| BRC-40 | Nothing leads in the first view | observation | standard | note |  |
+
+- **measured**: the same page gives the same answer. **observation**: something to look at, never a fault by itself. **engine**: found by axe-core 4, given with `--axe`; without it the check reads `unverified`.
+- **quick** for a first idea, **standard** for everyday work, **comprehensive** for handover: more sizes, reduced motion, text at 200 %, longer texts and Vietnamese letters, both simulated.
+- The level is a starting point. The project can change it, and a fault on a control named under `primary` weighs one step more. A standard is named where one applies; meeting it and mattering to the user are two questions.
+
+## Results
+`pass`, `fail`, `warning` (look at it), `inconclusive` (cannot be measured here), `not applicable`, `skipped`, `blocked` (the state did not come up), `unverified` (something needed is missing). Only `pass` is a pass.
+
+One finding stands for one cause: the same check on the same component with the same values, with all places listed. Its number stays the same from run to run as long as cause and component do.
+
+## Configuration of a project
+```json
+{
+  "set": "standard",
+  "views": ["desktop", "mobile"],
+  "themes": ["light", "dark"],
+  "locale": "vi-VN",
+  "ready": ".list-item",
+  "primary": ["Save changes"],
+  "states": [{"name": "error", "start": "?state=error", "steps": []}],
+  "dialogs": [{"open": {"role": "button", "name": "Delete"}}],
+  "stretch": ["long", "vietnamese", "large-text", "rtl"],
+  "thresholds": {"target": 44, "target_source": "touch guideline of the project"},
+  "levels": {"BRC-08": "minor"},
+  "exceptions": [{"check": "BRC-11", "where": "Terms", "reason": "brand colour until March", "by": "Ana, design lead"}],
+  "fixed_display": false
+}
+```
+- `states` use the steps of `scenarios.md`. A state that cannot be reached is `blocked`.
+- `exceptions` need a reason and a person. They stay in the report.
+- `fixed_display` leaves out the tests for a small phone.
+- `data-check-ignore` on an element takes it out of the measurements. Say so when you use it.
+
+## Where a measurement can be wrong
+| Check | Meant patterns that are left alone | What it does not see |
+|---|---|---|
+| Sideways, lost, cut | frames that scroll, carousels, closed panels, text only for screen readers, dots with the full text on the element | content drawn on a canvas |
+| Overlap, covered | badges, a button inside a field, layers that let presses through, the page behind a dialog | shapes that are not rectangles |
+| Contrast | disabled controls, hidden text | text on pictures, gradients, blur and filters: `inconclusive`, look at the lightest and darkest place |
+| Edge of a field | a fill or shadow that sets it apart | icons and charts |
+| Focus | any visible change counts | whether the change is strong enough |
+| Keyboard | arrow keys inside lists, tabs and menus; radio groups | elements that get their click from a script and have no role: look for them by hand |
+| Targets | links in a sentence, room around a small target | the finger |
+| Equals that differ | fewer than four of a kind, more than one that differs | why |
+
+A simulated language shows where text has no room. It says nothing about a translation.
+
+## Another library can add to this
+A library for one field uses these scripts and does not copy them:
+- its own sizes with `--profiles-file`, in the form of `scripts/profiles.json`; extra fields such as a physical size are kept and not read here;
+- its own states, thresholds with their source, levels and exceptions in a configuration;
+- events from outside with `emit`, and states with identifiers in `window.prototypeState`;
+- several displays as several pages or several views, joined by the same scenario names;
+- its own judgement on top of `report.json` and `run.json`. The fields `format`, `check`, `status`, `contexts`, `measured` and `id` stay as they are; new fields may be added.
+
+For values of a design system or a comparison of two versions the same two files are the input: computed styles are read in the page, pictures and sums tell which version was seen.
+
+What a field requires, such as reading distance, brightness or rules of a market, belongs to that library. A browser measures none of it.
+
+---
+
+## File: `references/scenarios.md`
+
+# Scenarios and evidence
+
+## A scenario
+A JSON file. Each scenario starts in a fresh browser, so none depends on another.
+```json
+{
+  "ready": ".list-item",
+  "scenarios": [
+    {"id": "save", "title": "A change can be saved", "views": ["desktop", "mobile"], "start": "#profile", "clock": true,
+     "steps": [
+       {"do": "type", "target": {"label": "Full name"}, "text": "Ines Moreau"},
+       {"do": "click", "target": {"role": "button", "name": "Save"}},
+       {"do": "advance", "ms": 1000},
+       {"expect": "visible", "target": {"text": "Changes saved."}},
+       {"shot": "saved"}
+     ]}
+  ]
+}
+```
+
+| Field | Meaning |
+|---|---|
+| `ready` | The page counts as loaded when this element is visible. Optional |
+| `start` | Added to the address: `#part` or `?state=error` |
+| `views` | Only in these sizes. Without it: in all that were asked for |
+| `clock` | `true` stops the time of the page; `advance` moves it. Waiting times of any length then pass at once and always in the same way |
+| `within` | On a step: how many seconds it may take, 3 without it |
+| `errors_expected` | `true` when an error in the console belongs to the case |
+
+**Actions** (`do`): `click`, `tap`, `double-click`, `hover`, `focus`, `type` with `text`, `clear`, `select` with `value`, `check`, `uncheck`, `press` with `key`, `go` with `to`, `back`, `reload`, `advance` with `ms`, `emit` with `event` and `detail`.
+
+**Expectations** (`expect`): `visible`, `hidden`, `text`, `contains`, `value`, `count`, `enabled`, `disabled`, `checked`, `unchecked`, `focused`, `attribute` with `name`, `address`, `title`, `state` with `key`. The value stands in `is`.
+
+**Targets**, exactly one: `{"role": "button", "name": "Save"}`, `{"label": "Email"}`, `{"text": "Saved"}`, `{"testid": "total"}`, `{"css": ".total"}`. Names count exactly; `"exact": false` allows a part. `"in"` holds another target to search in, `"nth"` counts from 0. Take the first kind that works: a target that people can name also shows that the control has a name. There is no way to click at a coordinate.
+
+**State.** When the page keeps `window.prototypeState = {...}`, `{"expect": "state", "key": "saved.name", "is": "Ines"}` reads it. Use it beside what can be seen, not in its place.
+
+**Events from outside.** `emit` sends a `CustomEvent` to the window. It stands for anything that does not come from the user: an answer of a system, a message, a changed condition.
+
+## Good scenarios
+- One goal of the user each, with the way that goes wrong beside the way that works.
+- After every action the result that a person would notice. A click that raised no error shows nothing.
+- The names on the screen, not the structure of the code.
+
+## The evidence
+`run.json` holds: page, a sum over all files the page used, time, browser and version, settings, every step with what was expected and what was seen, errors, missing files, refused addresses, names of the pictures, `levels` and `not_verified`.
+
+| Status | Meaning |
+|---|---|
+| `passed` | All that was asked for ran, and every expectation held |
+| `failed` | At least one expectation did not hold, or the page reported an error |
+| `partial` | Something could not be run; the rest passed |
+| `blocked` | The page did not come up |
+| `skipped` | A step after a failed one, or a scenario made for another size |
+| `unverified` | No browser here. Nothing was opened |
+
+The sum changes with the files. Evidence with another sum belongs to another version.
+
+## When it does not run
+| Message | Do |
+|---|---|
+| playwright is not installed | `pip install playwright`, then `playwright install chromium`, if the user agrees to install |
+| no browser could be started | An installed Chrome or Edge is used too; otherwise as above |
+| `refused: https://…` | The page loads something from the network. Put the file beside the page, or allow the origin on purpose with `--allow-origin` |
+| 2 elements fit | Name the target more exactly, or say in which part it stands with `in` |
+| something else lies on top of it | Often a real fault. Look at the picture of the step |
+
+---
+
+## File: `scripts/checks.json`
+
+{
+ "about": "The checks of page_check.py. kind: measured = the same page gives the same answer and a fault is a fault; observation = something to look at, never a fault by itself; engine = found by axe-core. level: the severity when nothing else is known; a project can change it. set: the smallest profile that holds the check.",
+ "checks": {
+  "BRC-01": {"name": "The page scrolls sideways", "area": "layout", "kind": "measured", "level": "major", "set": "quick", "standard": "WCAG 2.2, 1.4.10 at a width of 320 CSS pixels", "fix": "Find the widest element named here and let it wrap, shrink or scroll inside its own frame.", "again": "Open the page at the same size and scroll sideways."},
+  "BRC-02": {"name": "A control lies outside the reachable area", "area": "layout", "kind": "measured", "level": "critical", "set": "quick", "fix": "Let the area around it scroll, or keep room for it.", "again": "Try to reach and use the control at the same size."},
+  "BRC-03": {"name": "Text is cut off", "area": "text", "kind": "measured", "level": "major", "set": "quick", "fix": "Let the box grow with its text, or allow a second line.", "again": "Read the whole text at the same size and language."},
+  "BRC-04": {"name": "Marks above or below letters are cut", "area": "text", "kind": "measured", "level": "minor", "set": "standard", "fix": "Raise the line height, or stop the box from cutting what sticks out.", "again": "Look at a word such as \"Ẩm\" or \"Ệ\" at the same size."},
+  "BRC-05": {"name": "Two controls lie on each other", "area": "layout", "kind": "measured", "level": "major", "set": "quick", "fix": "Give both room, or let the row wrap.", "again": "Press each of them near the shared edge."},
+  "BRC-06": {"name": "A control is covered", "area": "layout", "kind": "measured", "level": "critical", "set": "quick", "fix": "Move what lies on top, or let presses pass through it if it is only decoration.", "again": "Press the control in its middle."},
+  "BRC-07": {"name": "A control that cannot be seen can be focused", "area": "layout", "kind": "measured", "level": "major", "set": "standard", "standard": "WCAG 2.2, 2.4.7", "fix": "Show it, at least while it has the focus, or take it out of the tab order.", "again": "Press Tab until the focus reaches it."},
+  "BRC-08": {"name": "Shortened text without a way to read all of it", "area": "text", "kind": "observation", "level": "note", "set": "standard", "fix": "Offer the full text somewhere: on its own page, on focus, or on a second line.", "again": "Look for the full text."},
+  "BRC-09": {"name": "A font did not load", "area": "text", "kind": "measured", "level": "minor", "set": "standard", "fix": "Correct the address of the font file or take the font out.", "again": "Open the page and look at the list of fonts."},
+  "BRC-10": {"name": "Lines of a longer text stand close together", "area": "text", "kind": "observation", "level": "note", "set": "standard", "fix": "Try a line height of about 1.4 to 1.6 for running text.", "again": "Read the paragraph."},
+  "BRC-11": {"name": "Text does not stand out enough from its background", "area": "contrast", "kind": "measured", "level": "major", "set": "quick", "standard": "WCAG 2.2, 1.4.3", "fix": "Change one of the two colours. If they are approved brand colours, ask their owner first.", "again": "Measure the same text in the same state and theme."},
+  "BRC-12": {"name": "The edge of a field or button is hard to see", "area": "contrast", "kind": "measured", "level": "minor", "set": "standard", "standard": "WCAG 2.2, 1.4.11", "fix": "Give the border or the fill a contrast of 3:1 to what is around it.", "again": "Measure border and fill again."},
+  "BRC-13": {"name": "The focus cannot be seen", "area": "keyboard", "kind": "measured", "level": "major", "set": "standard", "standard": "WCAG 2.2, 2.4.7", "fix": "Give :focus-visible an outline that contrasts with the background.", "again": "Press Tab until the control has the focus and look at it."},
+  "BRC-14": {"name": "A control cannot be reached with the keyboard", "area": "keyboard", "kind": "measured", "level": "critical", "set": "standard", "standard": "WCAG 2.2, 2.1.1", "fix": "Use a real button or link, or add tabindex and key handling.", "again": "Press Tab through the page."},
+  "BRC-15": {"name": "The keyboard gets stuck", "area": "keyboard", "kind": "measured", "level": "critical", "set": "standard", "standard": "WCAG 2.2, 2.1.2", "fix": "Let Tab and Shift+Tab leave the element, or Escape close it.", "again": "Press Tab from the element that was named."},
+  "BRC-16": {"name": "The focused control is hidden behind something", "area": "keyboard", "kind": "measured", "level": "major", "set": "standard", "standard": "WCAG 2.2, 2.4.11", "fix": "Add scroll-padding for fixed bars.", "again": "Press Tab until the control has the focus."},
+  "BRC-17": {"name": "The focus is not kept or not given back by a dialog", "area": "keyboard", "kind": "measured", "level": "major", "set": "standard", "standard": "WCAG 2.2, 2.4.3; ARIA pattern for dialogs", "fix": "Move the focus into the dialog, keep it there, close on Escape, and return it to the control that opened it.", "again": "Open the dialog, press Tab several times, press Escape."},
+  "BRC-18": {"name": "A control has no name", "area": "accessibility", "kind": "measured", "level": "critical", "set": "quick", "standard": "WCAG 2.2, 4.1.2", "fix": "Add visible text or an aria-label that says what it does.", "again": "Read its name in the accessibility tree."},
+  "BRC-19": {"name": "A field has no label", "area": "accessibility", "kind": "measured", "level": "major", "set": "quick", "standard": "WCAG 2.2, 3.3.2 and 4.1.2", "fix": "Connect a <label> to the field. A placeholder is no label.", "again": "Press the label: the field has to get the focus."},
+  "BRC-20": {"name": "A finding of axe-core", "area": "accessibility", "kind": "engine", "level": "major", "set": "standard", "standard": "named by the engine", "fix": "Follow the note of the rule.", "again": "Run the same rule again."},
+  "BRC-21": {"name": "The language of the page is not given", "area": "accessibility", "kind": "measured", "level": "minor", "set": "quick", "standard": "WCAG 2.2, 3.1.1", "fix": "Add lang to the <html> element.", "again": "Read the attribute."},
+  "BRC-22": {"name": "A target is small and close to another", "area": "targets", "kind": "measured", "level": "minor", "set": "standard", "standard": "WCAG 2.2, 2.5.8: 24 by 24 CSS pixels or enough room around it", "fix": "Make the pressable area larger, or leave more room between the two.", "again": "Measure the area and the distance."},
+  "BRC-23": {"name": "A style variable has no value", "area": "theme", "kind": "measured", "level": "minor", "set": "standard", "fix": "Define the variable for this theme or give var() a second value.", "again": "Open the page in the same theme."},
+  "BRC-24": {"name": "Motion goes on although less motion was asked for", "area": "motion", "kind": "measured", "level": "minor", "set": "comprehensive", "standard": "related to WCAG 2.2, 2.2.2 and 2.3.3", "fix": "Stop endless movement under prefers-reduced-motion.", "again": "Turn on reduced motion and open the page."},
+  "BRC-25": {"name": "Content disappears when less motion is asked for", "area": "motion", "kind": "measured", "level": "major", "set": "comprehensive", "fix": "Do not let content depend on an animation to become visible.", "again": "Turn on reduced motion and look for the content."},
+  "BRC-26": {"name": "One control differs from its equals", "area": "consistency", "kind": "observation", "level": "note", "set": "standard", "fix": "If the difference is not meant, use the same style.", "again": "Compare the controls."},
+  "BRC-27": {"name": "The page reports an error or misses a file", "area": "running", "kind": "measured", "level": "major", "set": "quick", "fix": "Correct the script or the address of the file.", "again": "Open the page with page_run.py."},
+  "BRC-28": {"name": "The page is empty", "area": "running", "kind": "measured", "level": "critical", "set": "quick", "fix": "Look at the errors of the page first.", "again": "Open the page."},
+  "BRC-29": {"name": "A picture is not shown", "area": "running", "kind": "measured", "level": "major", "set": "quick", "fix": "Correct the address, or put something in its place that was made for it.", "again": "Open the page and look at the place."},
+  "BRC-30": {"name": "The chosen font is not there", "area": "text", "kind": "observation", "level": "note", "set": "standard", "fix": "Deliver the font with the page, or choose and look at the replacement.", "again": "Look at the text on a computer without the font."},
+  "BRC-31": {"name": "Edges nearly meet", "area": "layout", "kind": "observation", "level": "note", "set": "standard", "fix": "Put both on one edge, or make the distance clear.", "again": "Look along the edge."},
+  "BRC-32": {"name": "Many values of one kind", "area": "consistency", "kind": "observation", "level": "note", "set": "standard", "fix": "Say what each is for, and let the others go.", "again": "Count again."},
+  "BRC-33": {"name": "A control does not answer a pointer", "area": "consistency", "kind": "observation", "level": "note", "set": "comprehensive", "fix": "Add a change for :hover and :active; it is never the only sign.", "again": "Point at it and press it."},
+  "BRC-34": {"name": "Short labels break in a bar or button", "area": "layout", "kind": "observation", "level": "note", "set": "standard", "fix": "Take something out of the row, or give the small window a row of its own.", "again": "Look at the row in the small window."},
+  "BRC-35": {"name": "A heading stands nearer to the text before it", "area": "layout", "kind": "observation", "level": "note", "set": "standard", "fix": "More room above the heading than below it.", "again": "Squint: which block does the heading belong to?"},
+  "BRC-36": {"name": "A small picture and its label do not share a middle", "area": "layout", "kind": "observation", "level": "note", "set": "standard", "fix": "Align both in one line box; then correct by eye.", "again": "Enlarge the control."},
+  "BRC-37": {"name": "An inner corner is too round for the outer one", "area": "consistency", "kind": "observation", "level": "note", "set": "standard", "fix": "Inner corner = outer corner less the distance between them.", "again": "Enlarge the corner."},
+  "BRC-38": {"name": "One short word is left on the last line of a title", "area": "text", "kind": "observation", "level": "note", "set": "standard", "fix": "text-wrap: balance, or a break chosen by hand.", "again": "Read the title in both windows."},
+  "BRC-39": {"name": "Numbers in a column are not set to be compared", "area": "text", "kind": "observation", "level": "note", "set": "standard", "fix": "Align at the right or the decimal and use tabular figures.", "again": "Compare two numbers in the column."},
+  "BRC-40": {"name": "Nothing leads in the first view", "area": "layout", "kind": "observation", "level": "note", "set": "standard", "fix": "Decide what comes first and lower the rest before raising it.", "again": "Look from far away: what is seen first?"}
+ },
+ "by_hand": [
+  "Does the order in which the focus moves make sense for the task?",
+  "Is the page understandable with a screen reader, with speech input and with a magnifier?",
+  "Do alternative texts say what the picture means here?",
+  "Do error messages tell how to correct the entry?",
+  "Is anything told by colour alone?",
+  "Does anything flash more than three times a second?",
+  "Are the texts right, also in every translation?",
+  "Does the look fit the brand, the people and the situation?"
+ ]
+}
+
+---
+
+## File: `scripts/measure.js`
+
+/* Measurements inside the page. Returns plain facts; page_check.py decides what they mean. Nothing in the page is changed for good. */
+(() => {
+  const CONTROL = 'a[href],button,input:not([type=hidden]),select,textarea,summary,[role=button],[role=link],[role=checkbox],[role=switch],[role=radio],[role=tab],[role=menuitem],[role=option],[role=slider],[role=combobox],[tabindex]:not([tabindex="-1"]),[onclick]';
+  const box = e => { const r = e.getBoundingClientRect(); return { x: r.left, y: r.top, w: r.width, h: r.height }; };
+  const round = b => ({ x: Math.round(b.x + scrollX), y: Math.round(b.y + scrollY), w: Math.round(b.w), h: Math.round(b.h) });
+  const style = e => getComputedStyle(e);
+  const parents = function* (e) { for (let p = e.parentElement; p; p = p.parentElement) yield p; };
+  function shown(e) {
+    if (e.checkVisibility && !e.checkVisibility({ checkOpacity: true, checkVisibilityCSS: true })) return false;
+    const b = box(e); return b.w > 0 && b.h > 0;
+  }
+  // drawn on the screen although it is only there for screen readers: 1 pixel boxes, clipped away
+  const readerOnly = e => { for (let p = e; p; p = p.parentElement) { const s = style(p), b = box(p); if ((b.w <= 1.5 || b.h <= 1.5) && s.overflow !== 'visible' || /inset\(50%|rect\((0|1)px/.test(s.clipPath + s.clip)) return true; } return false; };
+  // put outside the page on purpose, as a skip link is until it gets the focus
+  const offPage = e => { const b = box(e), rtl = document.documentElement.dir === 'rtl'; return ![e, ...parents(e)].some(p => style(p).position === 'fixed') && (b.y + b.h + scrollY <= 0 || (rtl ? b.x >= document.documentElement.clientWidth : b.x + b.w + scrollX <= 0)); };
+  const disabled = e => e.disabled || e.getAttribute('aria-disabled') === 'true' || !!e.closest('fieldset:disabled,[inert]') || !!(e.labels === undefined && e.closest('button:disabled'));
+  const text = e => (e.innerText || e.textContent || '').replace(/\s+/g, ' ').trim();
+  function name(e) {
+    const by = (e.getAttribute('aria-labelledby') || '').split(/\s+/).map(i => document.getElementById(i)).filter(Boolean).map(x => x.textContent).join(' ').trim();
+    const pics = [...e.querySelectorAll('img[alt],svg title,[aria-label]')].map(x => x.getAttribute('alt') || x.getAttribute('aria-label') || x.textContent).join(' ').trim();
+    const label = e.labels && e.labels.length ? [...e.labels].map(text).join(' ') : '';
+    return (by || e.getAttribute('aria-label') || label || (/^(INPUT)$/.test(e.tagName) && /^(submit|button|reset)$/.test(e.type) ? e.value || (e.type === 'button' ? '' : e.type) : '') || (/^(INPUT|SELECT|TEXTAREA)$/.test(e.tagName) ? '' : text(e)) || pics || e.getAttribute('title') || '').trim();
+  }
+  function where(e) {
+    if (e.id && document.querySelectorAll('#' + CSS.escape(e.id)).length === 1) return '#' + CSS.escape(e.id);
+    const out = [];
+    const alone = () => { try { return document.querySelectorAll(out.join(' > ')).length < 2; } catch (_) { return true; } };
+    for (let x = e; x && x !== document.documentElement && (out.length < 6 || !alone()); x = x.parentElement) {   // two deep places never share a name
+      if (x !== e && x.id) { out.unshift('#' + CSS.escape(x.id)); break; }
+      const same = x.parentElement ? [...x.parentElement.children].filter(s => s.tagName === x.tagName) : [x];
+      out.unshift(x.tagName.toLowerCase() + (same.length > 1 ? ':nth-of-type(' + (same.indexOf(x) + 1) + ')' : ''));
+    }
+    return out.join(' > ');
+  }
+  // what makes two elements the same component: tag, role and classes, without numbers that only count
+  const kin = e => e.tagName.toLowerCase() + (e.type && e.tagName === 'INPUT' ? '[' + e.type + ']' : '') + (e.getAttribute('role') ? '[' + e.getAttribute('role') + ']' : '') + [...e.classList].filter(c => !/\d{3,}|^(is|has|js)-/.test(c)).sort().map(c => '.' + c).join('');
+  // for an element without a class: its way up to the next element with one, without positions, so that equal rows of a list are one component
+  const shape = e => { const out = []; for (let x = e; x && x !== document.body && out.length < 5; x = x.parentElement) { out.unshift(kin(x)); if (x !== e && x.classList.length) break; } return out.join(' > '); };
+  const pinned = e => [e, ...parents(e)].some(p => /fixed|sticky/.test(style(p).position));
+  const fact = (e, more) => Object.assign({ where: where(e), kin: kin(e), shape: shape(e), label: (name(e) || text(e)).slice(0, 80), box: round(box(e)), pinned: pinned(e) }, more);
+  const ignored = e => !!e.closest('[data-check-ignore]');
+  const scrolls = (e, axis) => { const v = style(e)['overflow' + axis]; return (v === 'auto' || v === 'scroll') && (axis === 'X' ? e.scrollWidth > e.clientWidth + 1 : e.scrollHeight > e.clientHeight + 1); };
+  const clips = (e, axis) => /hidden|clip/.test(style(e)['overflow' + axis]);
+  const all = sel => [...document.querySelectorAll(sel)].filter(e => !ignored(e));
+  const modal = () => { const open = [...document.querySelectorAll('dialog[open],[role=dialog][aria-modal=true],[role=alertdialog][aria-modal=true]')].filter(shown); return open[open.length - 1] || null; };
+  const inPlay = e => { const m = modal(); return !m || m.contains(e); };
+
+  // ---- colours
+  function rgba(s) {
+    const c = rgba.c || (rgba.c = Object.assign(document.createElement('canvas'), { width: 1, height: 1 }).getContext('2d', { willReadFrequently: true }));
+    c.clearRect(0, 0, 1, 1); c.fillStyle = '#000'; c.fillStyle = s; c.fillRect(0, 0, 1, 1);
+    const d = c.getImageData(0, 0, 1, 1).data, m = /[\d.]+%?\)$/.exec(s), a = /^(rgba|hsla)|\//.test(s) && m ? (m[0].includes('%') ? parseFloat(m[0]) / 100 : parseFloat(m[0])) : s === 'transparent' ? 0 : 1;
+    if (a === 0) return [0, 0, 0, 0];
+    if (a < 1) { const n = (s.match(/[\d.]+/g) || []).map(Number); if (/^rgba?\(/.test(s)) return [n[0], n[1], n[2], a]; c.clearRect(0, 0, 1, 1); c.fillStyle = s; c.fillRect(0, 0, 1, 1); const x = c.getImageData(0, 0, 1, 1).data; return [x[0], x[1], x[2], a]; }
+    return [d[0], d[1], d[2], 1];
+  }
+  const over = (top, below) => { const a = top[3] + below[3] * (1 - top[3]); return a === 0 ? [0, 0, 0, 0] : [0, 1, 2].map(i => (top[i] * top[3] + below[i] * below[3] * (1 - top[3])) / a).concat(a); };
+  const lum = c => { const f = v => { v /= 255; return v <= 0.04045 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; }; return 0.2126 * f(c[0]) + 0.7152 * f(c[1]) + 0.0722 * f(c[2]); };
+  const ratio = (a, b) => { const [x, y] = [lum(a), lum(b)].sort((p, q) => q - p); return (x + 0.05) / (y + 0.05); };
+  const hex = c => '#' + c.slice(0, 3).map(v => Math.round(v).toString(16).padStart(2, '0')).join('');
+  const base = () => { const dark = matchMedia('(prefers-color-scheme:dark)').matches && /dark/.test(style(document.documentElement).colorScheme); return dark ? [18, 18, 18, 1] : [255, 255, 255, 1]; };
+  /* The colour behind an element, or the reason why it cannot be said. Elements that are not ancestors but lie behind are found by position. */
+  function behind(e, self = true) {
+    const b = box(e), px = Math.min(Math.max(b.x + b.w / 2, 0), innerWidth - 1), py = Math.min(Math.max(b.y + b.h / 2, 0), innerHeight - 1);
+    const stack = document.elementsFromPoint(px, py), at = stack.indexOf(e);
+    const list = at >= 0 ? stack.slice(at) : [e, ...parents(e)];
+    if (!self) list.shift();
+    let c = [0, 0, 0, 0];
+    for (const x of list) {
+      const s = style(x);
+      if (s.backgroundImage !== 'none') return { why: /gradient/.test(s.backgroundImage) ? 'a gradient lies behind it' : 'a picture lies behind it' };
+      if (/^(IMG|VIDEO|CANVAS|PICTURE|IFRAME)$/.test(x.tagName) && x !== e) return { why: 'a picture lies behind it' };
+      if (s.backdropFilter && s.backdropFilter !== 'none') return { why: 'a blurred layer lies behind it' };
+      if (s.mixBlendMode !== 'normal' || s.filter !== 'none') return { why: 'a filter or blend mode changes the colours' };
+      const bg = rgba(s.backgroundColor);
+      if (bg[3] > 0) c = over(c, bg);
+      if (c[3] >= 0.999) return { colour: c };
+    }
+    return { colour: over(c, base()) };
+  }
+  const opacity = e => { let o = +style(e).opacity; for (const p of parents(e)) o *= +style(p).opacity; return o; };
+
+  function textParts() {
+    const out = new Map(), walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    while (walk.nextNode()) { const e = walk.currentNode.parentElement;
+      if (walk.currentNode.data.trim() && e && !out.has(e) && !/^(SCRIPT|STYLE|NOSCRIPT|OPTION|TEMPLATE|TITLE)$/.test(e.tagName) && !ignored(e) && shown(e) && !readerOnly(e)) out.set(e, walk.currentNode); }
+    return [...out.keys()];
+  }
+
+  const M = {};
+  M.runtime = () => ({ lang: document.documentElement.getAttribute('lang') || '', dir: document.documentElement.dir || 'ltr', title: document.title, fonts: document.fonts ? [...document.fonts].filter(f => f.status === 'error').map(f => f.family.replace(/["']/g, '')) : [] });
+
+  M.sideways = () => {
+    const w = document.documentElement.clientWidth, root = document.scrollingElement;
+    if (root.scrollWidth <= w + 1 || clips(document.documentElement, 'X') || clips(document.body, 'X')) return { extra: 0, items: [] };
+    const wide = all('body *').filter(e => shown(e) && box(e).x + box(e).w + scrollX > w + 1 && ![...parents(e)].some(p => scrolls(p, 'X') || clips(p, 'X')) && style(e).position !== 'fixed');
+    return { extra: root.scrollWidth - w, items: wide.filter(e => ![...e.children].some(c => wide.includes(c))).slice(0, 5).map(e => fact(e, { over: Math.round(box(e).x + box(e).w + scrollX - w) })) };
+  };
+
+  M.cut = () => {
+    const out = [];
+    for (const e of textParts()) {
+      const s = style(e), range = document.createRange(); range.selectNodeContents(e);
+      const t = range.getBoundingClientRect(); if (!t.width) continue;
+      for (const p of [e, ...parents(e)]) {
+        if (p === document.body || p === document.documentElement) break;
+        if (scrolls(p, 'X') || scrolls(p, 'Y')) break;                       // what scrolls can be read
+        const b = p.getBoundingClientRect(), ps = style(p);
+        const gone = t.right <= b.left + 1 || t.left >= b.right - 1 || t.bottom <= b.top + 1 || t.top >= b.bottom - 1;
+        if (gone && (clips(p, 'X') || clips(p, 'Y'))) break;                  // a closed panel or another slide; a lost control is asked for below
+        const x = clips(p, 'X') ? Math.max(t.right - b.right, b.left - t.left) : 0, y = clips(p, 'Y') ? Math.max(t.bottom - b.bottom, b.top - t.top) : 0;
+        const dots = ps.textOverflow === 'ellipsis' || s.webkitLineClamp !== 'none' && s.webkitLineClamp || ps.webkitLineClamp !== 'none' && ps.webkitLineClamp;
+        const line = parseFloat(s.lineHeight) || parseFloat(s.fontSize) * 1.2;
+        const empty = Math.max(0, (line - parseFloat(s.fontSize)) / 2);       // air above and below the letters may go
+        if (x > 2 || y > Math.max(empty + 2, line * 0.4)) { if (b.width <= 2 || b.height <= 2) break;
+          out.push(fact(e, { by: where(p), x: Math.max(0, Math.round(x)), y: Math.max(0, Math.round(y)), dots: !!dots, full: !!(e.title || e.getAttribute('aria-label') || p.title), text: text(e).slice(0, 80) })); break; }
+      }
+    }
+    return out;
+  };
+
+  /* Marks of letters (Ẩ, Ệ, ự) that stick out of a box which cuts. The ink of the text is measured with the font in use. */
+  M.marks = () => {
+    const c = document.createElement('canvas').getContext('2d'), out = [];
+    for (const e of textParts()) {
+      const s = style(e), t = text(e); if (!t || e.children.length) continue;
+      c.font = [s.fontStyle, s.fontWeight, s.fontSize, s.fontFamily].join(' ');
+      const m = c.measureText(t), size = parseFloat(s.fontSize), line = parseFloat(s.lineHeight) || m.fontBoundingBoxAscent + m.fontBoundingBoxDescent;
+      const half = (line - m.fontBoundingBoxAscent - m.fontBoundingBoxDescent) / 2, up = m.actualBoundingBoxAscent - m.fontBoundingBoxAscent - half, low = m.actualBoundingBoxDescent - m.fontBoundingBoxDescent - half;
+      if (Math.max(up, low) <= 0.75) continue;
+      const cut = [e, ...parents(e)].find(p => p !== document.body && clips(p, 'Y')); if (!cut) continue;
+      const cb = cut.getBoundingClientRect(), r = document.createRange(); r.selectNodeContents(e); const rects = [...r.getClientRects()]; if (!rects.length) continue;
+      const inkTop = Math.min(...rects.map(q => (q.top + q.bottom) / 2)) - line / 2 - Math.max(up, 0), inkLow = Math.max(...rects.map(q => (q.top + q.bottom) / 2)) + line / 2 + Math.max(low, 0);
+      const lost = Math.max(up > 0.75 ? cb.top - inkTop : 0, low > 0.75 ? inkLow - cb.bottom : 0);
+      if (lost > 0.75) out.push(fact(e, { by: where(cut), lost: Math.round(lost * 10) / 10, size, line: Math.round(line * 10) / 10, text: t.slice(0, 60) }));
+    }
+    return out;
+  };
+
+  M.controls = () => {
+    const list = all(CONTROL).filter(e => inPlay(e)), out = [];
+    for (const e of list) {
+      const s = style(e), b = box(e), label = e.labels && e.labels[0];
+      const off = shown(e) && offPage(e), drawn = shown(e) && !readerOnly(e) && !off;
+      // a hidden checkbox whose label is drawn is pressed through its label
+      const stand = !drawn && label && shown(label) ? label : null;
+      const f = fact(e, { drawn, off, stand: !!stand, disabled: disabled(e), name: name(e), tag: e.tagName, type: e.type || '', role: e.getAttribute('role') || '', tab: e.tabIndex, placeholder: e.getAttribute('placeholder') || '',
+        look: { height: Math.round(b.h), radius: s.borderTopLeftRadius, size: s.fontSize, weight: s.fontWeight, fill: s.backgroundColor, ink: s.color, side: s.paddingLeft } });
+      const t = stand || e, tb = box(t); f.box = round(tb);
+      if ((drawn || stand) && !f.disabled) {
+        const L = tb.x, T = tb.y, fixed = [t, ...parents(t)].some(p => style(p).position === 'fixed');
+        const frame = [...parents(t)].find(p => scrolls(p, 'Y') || scrolls(p, 'X') || clips(p, 'Y') || clips(p, 'X'));
+        const seenBy = frame && frame !== document.body && frame !== document.documentElement ? box(frame) : null;
+        const canScroll = frame && (scrolls(frame, 'Y') || scrolls(frame, 'X'));
+        const outOf = (r) => L + tb.w <= r.x + 1 || L >= r.x + r.w - 1 || T + tb.h <= r.y + 1 || T >= r.y + r.h - 1;
+        f.lost = !!(seenBy && !canScroll && outOf(seenBy)) || !!(fixed && outOf({ x: 0, y: 0, w: innerWidth, h: innerHeight }));
+        f.partly = !f.lost && !!(seenBy && !canScroll && (T + tb.h - (seenBy.y + seenBy.h) > tb.h / 2));
+        if (!f.lost) {
+          const was = [scrollX, scrollY], holds = [...parents(t)].map(p => [p, p.scrollLeft, p.scrollTop]);
+          t.scrollIntoView({ block: 'center', inline: 'center', behavior: 'instant' });
+          for (const [p, l, u] of holds) if (p !== document.scrollingElement && p !== document.body && !scrolls(p, 'X') && !scrolls(p, 'Y')) { p.scrollLeft = l; p.scrollTop = u; }   // a person cannot scroll these
+          const n = box(t), pts = [[.5, .5], [.2, .5], [.8, .5], [.5, .25], [.5, .75]].map(([i, j]) => [n.x + n.w * i, n.y + n.h * j]).filter(([x, y]) => x >= 0 && y >= 0 && x < innerWidth && y < innerHeight);
+          const top = pts.map(([x, y]) => document.elementFromPoint(x, y));
+          const mine = h => h && (h === t || t.contains(h) || label && (label === h || label.contains(h)) || h.closest('label') && h.closest('label').control === e || h.shadowRoot);
+          const hits = top.map(h => mine(h)), cover = top.find((h, i) => !hits[i]);
+          f.reached = pts.length ? hits.filter(Boolean).length / pts.length : 1; f.middle = pts.length ? !!hits[0] : true;
+          if (cover) f.cover = { where: where(cover), control: !!cover.closest(CONTROL) && inPlay(cover) };
+          for (const [p, l, u] of holds) if (p !== document.scrollingElement) { p.scrollLeft = l; p.scrollTop = u; } scrollTo(was[0], was[1]);
+        }
+        // the pressable area: the control together with its label
+        const parts = [tb]; if (label && shown(label) && !stand && /^(checkbox|radio)$/.test(e.type)) parts.push(box(label));
+        const u = parts.reduce((a, r) => ({ x: Math.min(a.x, r.x), y: Math.min(a.y, r.y), r: Math.max(a.r, r.x + r.w), b: Math.max(a.b, r.y + r.h) }), { x: 1e9, y: 1e9, r: -1e9, b: -1e9 });
+        f.area = { x: u.x, y: u.y, w: u.r - u.x, h: u.b - u.y };
+        f.inline = s.display === 'inline' && e.tagName === 'A' && !!e.parentElement && text(e.parentElement).length > text(e).length + 10;
+        f.composite = (e.closest('[role=tablist],[role=listbox],[role=menu],[role=menubar],[role=radiogroup],[role=grid],[role=tree],[role=toolbar]') || null) && true;
+      }
+      out.push(f);
+    }
+    return out;
+  };
+
+  M.contrast = () => {
+    const out = [];
+    for (const e of textParts()) {
+      if (!inPlay(e)) continue;
+      const s = style(e), size = parseFloat(s.fontSize), weight = +s.fontWeight || 400, big = size >= 24 || size >= 18.66 && weight >= 700;
+      const off = !!e.closest('[aria-hidden=true]') || [e, ...parents(e)].some(p => disabled(p) && p.matches(CONTROL)) || !!(e.closest('label') && e.closest('label').control && disabled(e.closest('label').control));
+      const f = fact(e, { size, weight, need: big ? 3 : 4.5, exempt: off, text: text(e).slice(0, 60) });
+      const o = opacity(e), back = behind(e);
+      if (back.why || s.backgroundClip === 'text' || s.webkitTextFillColor !== s.color && s.webkitTextFillColor) { f.why = back.why || 'the letters are filled in a special way'; out.push(f); continue; }
+      if (o < 0.999) { const outer = [e, ...parents(e)].filter(p => +style(p).opacity < 0.999); if (outer.length > 1) { f.why = 'several transparent layers lie on each other'; out.push(f); continue; }
+        const under = behind(outer[0], false); if (under.why) { f.why = under.why; out.push(f); continue; }
+        const ink = over(rgba(s.color), back.colour), k = +style(outer[0]).opacity; f.ink = hex(over([...ink.slice(0, 3), k], under.colour)); f.back = hex(over([...back.colour.slice(0, 3), k], under.colour)); }
+      else { f.ink = hex(over(rgba(s.color), back.colour)); f.back = hex(back.colour); }
+      const n = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
+      f.ratio = Math.floor(ratio(n(f.ink), n(f.back)) * 100) / 100; f.state = e.closest(CONTROL) ? 'control' : 'text'; out.push(f);
+    }
+    return out;
+  };
+
+  M.edges = () => all('input:not([type=hidden]):not([type=checkbox]):not([type=radio]):not([type=range]),select,textarea').filter(e => shown(e) && !readerOnly(e) && !disabled(e) && inPlay(e)).map(e => {
+    const s = style(e), out = behind(e, false), fill = behind(e), f = fact(e);
+    if (out.why || fill.why) return Object.assign(f, { why: out.why || fill.why });
+    const line = ['Top', 'Right', 'Bottom', 'Left'].filter(k => parseFloat(s['border' + k + 'Width']) >= 1 && s['border' + k + 'Style'] !== 'none').map(k => over(rgba(s['border' + k + 'Color']), out.colour));
+    const own = Math.max(ratio(fill.colour, out.colour), ...line.map(c => ratio(c, out.colour)), s.boxShadow !== 'none' ? 99 : 0);
+    // the visible box may be drawn by an element that closely surrounds this one field, for example with a currency beside it
+    const around = [...parents(e)].slice(0, 2).filter(p => p !== document.body && p.querySelectorAll('input:not([type=hidden]),select,textarea').length === 1 && box(p).h - box(e).h <= 24 && box(p).w - box(e).w <= 160).map(p => {
+      const q = style(p), o = behind(p, false), g = behind(p);
+      if (o.why || g.why) return 0;
+      const drawn = ['Top', 'Bottom'].filter(k => parseFloat(q['border' + k + 'Width']) >= 1 && q['border' + k + 'Style'] !== 'none').map(k => ratio(over(rgba(q['border' + k + 'Color']), o.colour), o.colour));
+      return Math.max(ratio(g.colour, o.colour), q.boxShadow !== 'none' ? 99 : 0, ...drawn);
+    });
+    const best = Math.max(own, ...around);
+    return Object.assign(f, { ratio: Math.floor(best * 100) / 100, back: hex(out.colour), edge: line[0] ? hex(line[0]) : 'none' });
+  });
+
+  M.lines = () => textParts().filter(e => { const s = style(e), h = box(e).h, l = parseFloat(s.lineHeight) || parseFloat(s.fontSize) * 1.2; return h > l * 2.5 && text(e).length > 120; })
+    .map(e => { const s = style(e); return fact(e, { rel: Math.round((parseFloat(s.lineHeight) || parseFloat(s.fontSize) * 1.2) / parseFloat(s.fontSize) * 100) / 100 }); });
+
+  /* var(--x) without a value and without a second choice, where the rule applies to something on the page */
+  M.variables = () => {
+    const out = new Map();
+    const visit = rules => { for (const r of rules) {
+      if (r.cssRules && r.media && !matchMedia(r.media.mediaText).matches) continue;
+      if (r.selectorText && r.style) { let first; try { first = document.querySelector(r.selectorText.replace(/::?(before|after|placeholder|marker|selection|backdrop|-[\w-]+)(\([^)]*\))?/g, '').replace(/:(hover|focus|focus-visible|active|focus-within|disabled|checked|enabled|visited)\b/g, '') || '*'); } catch (x) { continue; }
+        for (const part of first ? r.style.cssText.split(';') : []) { const [p, ...v] = part.split(':'), m = /var\(\s*(--[\w-]+)\s*\)/g; let k; while (k = m.exec(v.join(':'))) if (!style(first).getPropertyValue(k[1]).trim() && !p.trim().startsWith('--')) out.set(k[1], fact(first, { variable: k[1], rule: r.selectorText.slice(0, 80), property: p.trim() })); } }
+      if (r.cssRules) visit(r.cssRules); } };
+    for (const sheet of document.styleSheets) { try { visit(sheet.cssRules); } catch (x) { /* a style sheet of another origin cannot be read */ } }
+    return [...out.values()];
+  };
+
+  const MOVES = /transform|translate|rotate|scale|left|right|top|bottom|margin|offset|width|height|background-position/i;
+  M.motion = () => document.getAnimations().filter(a => a.playState === 'running' && a.effect && a.effect.getTiming().iterations === Infinity).map(a => ({ a, e: a.effect.target, keys: a.effect.getKeyframes().flatMap(k => Object.keys(k)) }))
+    .filter(x => x.e && shown(x.e) && !ignored(x.e) && x.keys.some(k => MOVES.test(k))).map(x => fact(x.e, { animation: x.a.animationName || 'script', busy: !!x.e.closest('[role=progressbar],[aria-busy=true]') }));
+  M.visibleText = () => textParts().map(e => ({ where: where(e), text: text(e).slice(0, 60) }));
+
+  M.focused = () => { let e = document.activeElement; while (e && e.shadowRoot && e.shadowRoot.activeElement) e = e.shadowRoot.activeElement; if (!e || e === document.body || e === document.documentElement) return null;
+    const b = box(e), drawn = shown(e) && !readerOnly(e) && !offPage(e), pts = [[.5, .5], [.1, .5], [.9, .5], [.5, .1], [.5, .9]].map(([i, j]) => [b.x + b.w * i, b.y + b.h * j]);
+    const inside = pts.filter(([x, y]) => x >= 0 && y >= 0 && x < innerWidth && y < innerHeight), label = e.labels && e.labels[0];
+    const seen = inside.filter(([x, y]) => { const h = document.elementFromPoint(x, y); return h && (h === e || e.contains(h) || h.contains(e) || label && label.contains(h)); });
+    const m = modal(); return fact(e, { drawn, view: { x: b.x, y: b.y, w: b.w, h: b.h }, hidden: drawn && b.w > 0 && !seen.length, dialog: !!(m && m.contains(e)), disabled: disabled(e) }); };
+  M.dialog = () => { const m = modal(); return m ? fact(m, {}) : null; };
+
+  // ---- how the page is put together: facts for the eye, not verdicts
+  M.pictures = () => all('img').filter(e => e.getAttribute('src') && !e.closest('[hidden]') && style(e).display !== 'none' && style(e).visibility !== 'hidden' && e.complete && !e.naturalWidth)
+    .map(e => fact(e, { src: (e.getAttribute('src') || '').slice(0, 80), alt: e.alt || '' }));
+
+  /* The first family that a text asks for, when this computer does not have it: with it and without it the letters are equally wide. Names that only exist on some systems are left out. */
+  const SYSTEM = /^(-apple-system|blinkmacsystemfont|system-ui|ui-[\w-]+|segoe ui.*|sf .*|san francisco|helvetica.*|arial.*|roboto|times.*|georgia|courier.*|menlo|monaco|consolas|cantarell|oxygen|ubuntu|apple .*|noto .*|serif|sans-serif|monospace|cursive|fantasy|math|emoji|inherit)$/i;
+  M.families = () => { const c = document.createElement('canvas').getContext('2d'), probe = 'mmmWWWiiilll 0123456789 &@', out = new Map(), wide = f => { c.font = '40px ' + f; return c.measureText(probe).width; };
+    const plain = { serif: wide('serif'), 'sans-serif': wide('sans-serif'), monospace: wide('monospace') };
+    for (const e of textParts()) { const first = style(e).fontFamily.split(',')[0].trim().replace(/^["']|["']$/g, ''); if (!first || SYSTEM.test(first) || out.has(first)) continue;
+      out.set(first, Object.keys(plain).every(g => Math.abs(wide('"' + first.replace(/"/g, '') + '",' + g) - plain[g]) < 0.01) ? fact(e, { family: first }) : null); }
+    return [...out.values()].filter(Boolean); };
+
+  /* Blocks above each other in one parent whose left edges are 1 to 3 pixels apart: too little to be meant. */
+  M.nearly = () => { const out = [];
+    for (const p of new Set(textParts().flatMap(e => [e.parentElement, e.parentElement && e.parentElement.parentElement]))) { if (!p || /^(TABLE|THEAD|TBODY|TR|SVG)$/i.test(p.tagName) || p.closest('svg')) continue;
+      const kids = [...p.children].filter(e => shown(e) && !readerOnly(e) && !ignored(e) && text(e) && !/absolute|fixed/.test(style(e).position) && !/^inline/.test(style(e).display) && style(e).transform === 'none' && !/center|right|end/.test(style(e).textAlign));
+      for (let i = 1; i < kids.length; i++) { const a = box(kids[i - 1]), b = box(kids[i]), d = Math.abs(a.x - b.x);
+        const own = e => { const s = style(e); return parseFloat(s.borderLeftWidth) || (s.backgroundColor !== 'rgba(0, 0, 0, 0)' ? 1 : 0); };
+        if (b.y >= a.y + a.h - 1 && d >= 0.9 && d <= 3.1 && !own(kids[i]) && !own(kids[i - 1]) && !/^(H1|H2)$/.test(kids[i].tagName + '') && !/^(H1|H2)$/.test(kids[i - 1].tagName)) out.push(fact(kids[i], { off: Math.round(d * 10) / 10, to: where(kids[i - 1]) })); } }
+    return out.slice(0, 20); };
+
+  M.values = () => { const count = (list) => { const m = new Map(); for (const v of list) m.set(v, (m.get(v) || 0) + 1); return [...m].sort((a, b) => b[1] - a[1]); }, parts = textParts(), boxes = all('body *').filter(e => shown(e) && !e.closest('svg'));
+    return { sizes: count(parts.map(e => Math.round(parseFloat(style(e).fontSize) * 10) / 10)), families: count(parts.map(e => style(e).fontFamily.split(',')[0].replace(/["']/g, ''))), weights: count(parts.map(e => style(e).fontWeight)),
+      corners: count(boxes.map(e => { const s = style(e), b = box(e), r = parseFloat(s.borderTopLeftRadius); return !r ? 0 : /%/.test(s.borderTopLeftRadius) ? r >= 50 ? 'round' : r + '%' : r >= Math.min(b.w, b.h) / 2 - 0.5 ? 'round' : Math.round(r * 10) / 10; }).filter(Boolean)),
+      shadows: count(boxes.map(e => style(e).boxShadow).filter(s => s !== 'none')), boxed: boxes.filter(e => { const s = style(e), b = box(e); return b.w > 60 && b.h > 40 && (parseFloat(s.borderTopWidth) > 0 && parseFloat(s.borderLeftWidth) > 0 || s.boxShadow !== 'none' || parseFloat(s.borderTopLeftRadius) > 0 && s.backgroundColor !== 'rgba(0, 0, 0, 0)') && !e.matches(CONTROL); }).map(e => [...parents(e)].length && fact(e)).length }; };
+
+  // ---- composition and finish: places to look at, never a verdict
+  const lines = e => { const r = document.createRange(), out = [], found = [], walk = document.createTreeWalker(e, NodeFilter.SHOW_TEXT);
+    while (walk.nextNode()) if (walk.currentNode.data.trim() && !walk.currentNode.parentElement.closest('svg')) { r.selectNodeContents(walk.currentNode); found.push(...r.getClientRects()); }
+    for (const c of found) { if (c.width < 1 || c.height < 1) continue; const same = out.find(o => Math.abs((o.y + o.h / 2) - (c.top + c.height / 2)) < Math.max(o.h, c.height) * 0.6); if (same) { const x2 = Math.max(same.x + same.w, c.right); same.x = Math.min(same.x, c.left); same.w = x2 - same.x; } else out.push({ x: c.left, y: c.top, w: c.width, h: c.height }); }
+    return out.sort((a, b) => a.y - b.y); };
+  const seen = e => shown(e) && !readerOnly(e) && !offPage(e);
+  const own_text = e => [...e.childNodes].some(n => n.nodeType === 3 && n.data.trim());
+
+  /* Short labels of a bar or a button that break: the row is too narrow for what stands in it. */
+  M.squeezed = () => all('header a[href],nav a[href],[role=tablist] [role=tab],button,[role=button],header span,header p').filter(e => seen(e) && !e.closest('table') && (own_text(e) || e.matches('a,button,[role]'))).map(e => {
+    const t = text(e); if (!t || t.length > 28 || t.split(' ').length > 4 || [...e.children].some(c => /block|flex|grid/.test(style(c).display) && text(c))) return null;
+    const n = lines(e).length; return n > 1 ? fact(e, { text: t, n }) : null; }).filter(Boolean);
+
+  /* A heading that stands nearer to what came before than to what it is the heading of. */
+  M.adrift = () => all('h1,h2,h3,h4').filter(seen).map(h => { const near = (e, way) => { for (let x = e; x && x !== document.body; x = x.parentElement) { let s = x[way]; while (s && (!seen(s) || /absolute|fixed/.test(style(s).position))) s = s[way]; if (s) return s; const p = x.parentElement; if (!p) return null; const ps = style(p); if (parseFloat(ps.borderTopWidth) > 0 || ps.backgroundColor !== 'rgba(0, 0, 0, 0)' || ps.backgroundImage !== 'none') return null; } return null; };
+    const prev = near(h, 'previousElementSibling'), next = near(h, 'nextElementSibling'); if (!prev || !next) return null;
+    const b = box(h), p = box(prev), n = box(next), side = (a, c) => a.x < c.x + c.w - 1 && c.x < a.x + a.w - 1; if (!side(b, p) || !side(b, n)) return null;
+    const ink = parseFloat(style(h).lineHeight) ? (parseFloat(style(h).lineHeight) - parseFloat(style(h).fontSize)) / 2 : 0; const above = b.y - (p.y + p.h) + ink, below = n.y - (b.y + b.h) + ink;
+    return p.y + p.h <= b.y + 1 && n.y >= b.y + b.h - 1 && (text(prev).length > 24 || prev.children.length > 1) && above + 3 < below ? fact(h, { above: Math.round(above), below: Math.round(below) }) : null; }).filter(Boolean);
+
+  /* A small picture beside one line of text whose middles do not meet. */
+  M.middles = () => all('svg,img,[class*=icon]').filter(e => { const b = box(e); return seen(e) && !e.parentElement.closest('svg,[class*=icon]') && b.w >= 8 && b.w <= 40 && b.h >= 8 && b.h <= 40; }).map(e => {
+    const p = e.closest('button,a,[role],li,label,p,div,span:not([class*=icon])'), i = box(e); if (!p || !/flex|inline/.test(style(p).display) && !p.matches('button,a') || style(p).flexDirection === 'column') return null;
+    const l = lines(p).filter(r => r.h < 60 && (r.x >= i.x + i.w - 1 || r.x + r.w <= i.x + 1)); if (!text(p) || l.length !== 1) return null;
+    const off = (i.y + i.h / 2) - (l[0].y + l[0].h / 2); return Math.abs(off) > 2.5 && Math.abs(off) < 20 && /center|normal/.test(style(p).alignItems) ? fact(e, { off: Math.round(off * 10) / 10, label: text(p).slice(0, 60) }) : null; }).filter(Boolean);
+
+  /* A box close inside a rounded box whose corner is as round or rounder: the two curves drift apart. */
+  M.nested = () => all('body *').filter(seen).map(e => { const p = e.parentElement; if (!p || p === document.body) return null; const s = style(e), q = style(p), b = box(e), o = box(p), r = parseFloat(s.borderTopLeftRadius) || 0, R = parseFloat(q.borderTopLeftRadius) || 0;
+    const paints = x => x.backgroundColor !== 'rgba(0, 0, 0, 0)' || x.backgroundImage !== 'none' || parseFloat(x.borderTopWidth) > 0; if (!paints(s) && e.tagName !== 'IMG' || !paints(q) || R < 6 || r < 4 || r * 2 >= b.h - 1 || R * 2 >= o.h - 1 || /%/.test(s.borderTopLeftRadius)) return null;
+    const x = b.x - o.x, y = b.y - o.y, d = Math.max(x, y); return x > 1 && y > 1 && d <= 14 && Math.abs(x - y) <= 6 && r > R - d + 2 ? fact(e, { inner: r, outer: R, gap: Math.round(d), fit: Math.max(0, Math.round(R - d)) }) : null; }).filter(Boolean);
+
+  /* The last line of a title holds one short word. */
+  M.lone = () => all('h1,h2').filter(seen).map(h => { const l = lines(h), words = text(h).split(' '); if (l.length < 2 || words.length < 4) return null; const most = Math.max(...l.map(x => x.w)), last = l[l.length - 1]; return last.w < most * 0.25 ? fact(h, { word: words[words.length - 1], n: l.length }) : null; }).filter(Boolean);
+
+  /* Columns of numbers that are not set to be compared. */
+  M.columns = () => { const out = []; for (const t of all('table').filter(seen)) { const rows = [...t.querySelectorAll('tbody tr')].filter(seen); if (rows.length < 3) continue;
+      for (let c = 0; c < rows[0].cells.length; c++) { const cells = rows.map(r => r.cells[c]).filter(x => x && text(x)); const num = cells.filter(x => /^[^\p{L}\d]{0,3}[\d][\d\s.,'’%:]*\s?[^\d\s]{0,4}$/u.test(text(x)) && !/^\d{1,2}:\d{2}$/.test(text(x))); if (num.length < 3 || num.length < cells.length * 0.8 || new Set(num.map(x => text(x).length)).size < 2) continue;
+        const s = style(num[0]), rtl = s.direction === 'rtl', right = /right|end/.test(s.textAlign) || rtl && /start|left/.test(s.textAlign); const cx = document.createElement('canvas').getContext('2d'); cx.font = s.fontWeight + ' ' + s.fontSize + ' ' + s.fontFamily; const even = Math.abs(cx.measureText('1111').width - cx.measureText('8888').width) < 0.5 || /tabular/.test(s.fontVariantNumeric) || /tnum/.test(s.fontFeatureSettings);
+        if (!right || !even) out.push(fact(num[0], { head: t.tHead && t.tHead.rows[0] && t.tHead.rows[0].cells[c] ? text(t.tHead.rows[0].cells[c]) : String(c + 1), right, even })); } } return out; };
+
+  /* What the first view leads with: the largest texts and how far they stand above the rest. */
+  M.leads = () => { const parts = all('body *').filter(e => own_text(e) && seen(e) && !e.closest('svg')).map(e => ({ e, b: box(e), size: parseFloat(style(e).fontSize), bold: +style(e).fontWeight >= 600 })).filter(x => x.b.y + x.b.h / 2 < innerHeight && x.b.y >= 0 && x.b.x < innerWidth && x.b.x + x.b.w > 0);
+    if (parts.length < 8) return null; const top = Math.max(...parts.map(x => x.size)), big = parts.filter(x => x.size > top * 0.95), rest = parts.filter(x => x.size <= top * 0.95).map(x => x.size).sort((a, b) => b - a), next = rest[0] || 0;
+    const counted = {}; for (const x of parts) counted[x.size] = (counted[x.size] || 0) + text(x.e).length; const body = +Object.entries(counted).sort((a, b) => b[1] - a[1])[0][0];
+    return { top, same: big.length, next, body, first: big.slice(0, 4).map(x => text(x.e).slice(0, 40)), item: fact(big[0].e) }; };
+
+  /* Controls for which no rule says what changes under a pointer. A script may still do it. */
+  M.answers = () => { const rules = []; const visit = list => { for (const r of list) { if (r.selectorText && /:(hover|active)/.test(r.selectorText)) rules.push(r.selectorText.replace(/:(hover|active|focus-visible|focus|focus-within)(?![\w-])/g, '').replace(/::?(before|after)/g, '')); if (r.cssRules) visit(r.cssRules); } };
+    let blind = false; for (const s of document.styleSheets) { try { visit(s.cssRules); } catch (x) { blind = true; } }
+    const hit = e => rules.some(q => { try { return e.matches(q.trim() || '*') || !!e.querySelector(q); } catch (x) { return true; } });
+    const some = all('button,[role=button],a[href]').filter(e => shown(e) && !readerOnly(e) && !offPage(e) && !disabled(e) && inPlay(e));
+    return { blind, asked: some.length, items: some.filter(e => !hit(e)).map(e => fact(e)) }; };
+
+  // ---- longer texts, for the stress test. The page is reloaded afterwards.
+  const WIDE = { a: 'ä', e: 'ë', i: 'ï', o: 'ö', u: 'ü', A: 'Ä', E: 'Ë', I: 'Ï', O: 'Ö', U: 'Ü' };
+  M.stretch = how => { const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT), nodes = [];
+    while (walk.nextNode()) { const p = walk.currentNode.parentElement; if (walk.currentNode.data.trim() && p && !/^(SCRIPT|STYLE|NOSCRIPT|TEMPLATE)$/.test(p.tagName)) nodes.push(walk.currentNode); }
+    for (const n of nodes) { const t = n.data; if (!/\p{L}/u.test(t)) continue;
+      if (how === 'long') { const words = t.trim().split(/\s+/), extra = Math.max(1, Math.round(words.length * 0.4)); n.data = t.replace(t.trim(), t.trim().replace(/[aeiouAEIOU]/g, c => WIDE[c]) + ' ' + words.slice(0, extra).join(' ')); }
+      if (how === 'vietnamese') n.data = t.replace(t.trim(), t.trim().split(/\s+/).map((w, i) => /\p{L}/u.test(w) ? ['Đặt', 'lại', 'cỡ', 'chữ', 'ngữ', 'Ẩm', 'thực', 'Nghiệp', 'vụ', 'được', 'chuyển'][i % 11] : w).join(' ') + (t.trim().length > 6 ? ' nữa' : '')); }
+    if (how === 'rtl') document.documentElement.dir = 'rtl';
+    if (how === 'large-text') { const sizes = new Map(); for (const e of document.querySelectorAll('body, body *')) sizes.set(e, parseFloat(style(e).fontSize)); for (const [e, s] of sizes) e.style.setProperty('font-size', s * 2 + 'px', 'important'); }
+    return nodes.length; };
+
+  window.__pageCheck = (what, arg) => M[what](arg);
+})();
+
+---
+
+## File: `scripts/profiles.json`
+
+{
+ "about": "Window sizes to look at a page. They are examples to test with, not a standard and not the size of any device. Sizes are CSS pixels and say nothing about millimetres. Another file with the same form can be given with --profiles-file.",
+ "profiles": {
+  "wide": {"width": 1920, "height": 1080},
+  "desktop": {"width": 1440, "height": 900},
+  "laptop": {"width": 1280, "height": 800},
+  "tablet-landscape": {"width": 1024, "height": 768, "touch": true},
+  "tablet": {"width": 768, "height": 1024, "touch": true},
+  "mobile": {"width": 390, "height": 844, "scale": 2, "touch": true},
+  "small-mobile": {"width": 320, "height": 640, "scale": 2, "touch": true}
+ }
+}
+
+---
+
+© 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

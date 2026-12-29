@@ -1,0 +1,639 @@
+{
+ "about": "Requests about technology and limits, states, errors, loading, tables and coverage. Several are phrases the author gave with the task, the others invented. Outcomes written on 28 December 2026 before any run. The held-out ones were not used to change a text.",
+ "requests": [
+  {
+   "id": "ST01",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-abnormal-case-finder"
+   ],
+   "support": [
+    "xnm-states-and-feedback-design"
+   ],
+   "not": [
+    "xnm-review-orchestrator"
+   ],
+   "request": "Find missing edge cases in this design.",
+   "critical": [],
+   "attached": "three screens of a sign-up"
+  },
+  {
+   "id": "ST02",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-abnormal-case-finder"
+   ],
+   "support": [
+    "xnm-states-and-feedback-design"
+   ],
+   "not": [
+    "xnm-review-orchestrator"
+   ],
+   "request": "What states have I forgotten?",
+   "critical": [],
+   "attached": "a screen of a shopping list"
+  },
+  {
+   "id": "ST03",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-abnormal-case-finder"
+   ],
+   "support": [
+    "xnm-review-orchestrator",
+    "xnm-design-workflows",
+    "xnm-states-and-feedback-design"
+   ],
+   "not": [],
+   "request": "Review this design before developer handoff. Mostly I'm afraid something is not drawn.",
+   "critical": [],
+   "attached": "a Figma link"
+  },
+  {
+   "id": "ST04",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-data-visualization-design"
+   ],
+   "support": [],
+   "not": [
+    "xnm-ux-metrics-heart"
+   ],
+   "request": "Design a complex enterprise data table.",
+   "critical": [],
+   "attached": ""
+  },
+  {
+   "id": "ST05",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-data-visualization-design"
+   ],
+   "support": [
+    "xnm-states-and-feedback-design"
+   ],
+   "not": [],
+   "request": "Should this table use pagination or lazy loading?",
+   "critical": [],
+   "attached": "a list of 9,000 parcels"
+  },
+  {
+   "id": "ST06",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-states-and-feedback-design"
+   ],
+   "support": [
+    "xnm-technical-input-to-design",
+    "xnm-interaction-flow-design",
+    "xnm-abnormal-case-finder"
+   ],
+   "not": [],
+   "request": "What happens when the API fails? Show me.",
+   "critical": [],
+   "attached": "a booking page"
+  },
+  {
+   "id": "ST07",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-states-and-feedback-design"
+   ],
+   "support": [
+    "xnm-ux-writing",
+    "xnm-technical-input-to-design"
+   ],
+   "not": [
+    "xnm-abnormal-case-finder"
+   ],
+   "request": "Design the 404 and 500 experiences.",
+   "critical": [],
+   "attached": ""
+  },
+  {
+   "id": "ST08",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-states-and-feedback-design"
+   ],
+   "support": [
+    "xnm-interaction-flow-design",
+    "xnm-technical-input-to-design"
+   ],
+   "not": [],
+   "request": "Handle partial loading and offline behaviour for the class list.",
+   "critical": [],
+   "attached": "a class list"
+  },
+  {
+   "id": "ST09",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-abnormal-case-finder"
+   ],
+   "support": [
+    "xnm-figma-production"
+   ],
+   "not": [
+    "xnm-design-system-lint"
+   ],
+   "request": "Check these Figma screens for missing states.",
+   "critical": [],
+   "attached": "a Figma link"
+  },
+  {
+   "id": "ST10",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-abnormal-case-finder"
+   ],
+   "support": [],
+   "not": [
+    "xnm-research-repository"
+   ],
+   "request": "Generate a workbook that tracks which states are drawn.",
+   "critical": [],
+   "attached": ""
+  },
+  {
+   "id": "ST11",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-form-design"
+   ],
+   "support": [
+    "xnm-abnormal-case-finder"
+   ],
+   "not": [],
+   "request": "Review this form for exceptional scenarios, and change it where needed.",
+   "critical": [],
+   "attached": "a registration form"
+  },
+  {
+   "id": "ST12",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-data-visualization-design"
+   ],
+   "support": [],
+   "not": [],
+   "request": "Thiết kế bảng dữ liệu lớn cho kho hàng.",
+   "critical": [],
+   "attached": ""
+  },
+  {
+   "id": "ST13",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-data-visualization-design"
+   ],
+   "support": [
+    "xnm-states-and-feedback-design"
+   ],
+   "not": [],
+   "request": "Bảng này nên dùng lazy loading hay pagination?",
+   "critical": [],
+   "attached": "bảng 5.000 dòng"
+  },
+  {
+   "id": "ST14",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-technical-input-to-design"
+   ],
+   "support": [
+    "xnm-states-and-feedback-design",
+    "xnm-abnormal-case-finder"
+   ],
+   "not": [],
+   "request": "Kiểm tra giúp mình các mã 404, 500, 501 trong tài liệu này thì giao diện phải làm gì.",
+   "critical": [],
+   "attached": "tài liệu API"
+  },
+  {
+   "id": "ST15",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-abnormal-case-finder"
+   ],
+   "support": [
+    "xnm-states-and-feedback-design"
+   ],
+   "not": [],
+   "request": "Tôi còn thiếu những màn hình nào?",
+   "critical": [],
+   "attached": "luồng đặt vé"
+  },
+  {
+   "id": "ST16",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-abnormal-case-finder"
+   ],
+   "support": [],
+   "not": [
+    "xnm-review-orchestrator"
+   ],
+   "request": "Tìm những trường hợp lạ mà designer chưa xử lý.",
+   "critical": [],
+   "attached": "luồng đổi trả"
+  },
+  {
+   "id": "ST17",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-states-and-feedback-design"
+   ],
+   "support": [],
+   "not": [
+    "xnm-abnormal-case-finder"
+   ],
+   "request": "Thiết kế loading, empty và error state cho trang này.",
+   "critical": [],
+   "attached": "trang đơn hàng"
+  },
+  {
+   "id": "ST18",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-abnormal-case-finder"
+   ],
+   "support": [
+    "xnm-review-orchestrator",
+    "xnm-design-workflows"
+   ],
+   "not": [],
+   "request": "Xem file Figma này có thiếu trạng thái gì trước khi bàn giao dev.",
+   "critical": [],
+   "attached": "link Figma"
+  },
+  {
+   "id": "ST19",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-abnormal-case-finder"
+   ],
+   "support": [],
+   "not": [],
+   "request": "Tạo Excel theo dõi mức độ đầy đủ của thiết kế.",
+   "critical": [],
+   "attached": ""
+  },
+  {
+   "id": "ST20",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-technical-input-to-design"
+   ],
+   "support": [],
+   "not": [
+    "xnm-nonfunctional-requirements"
+   ],
+   "request": "Set up our tech stack so you remember what we can build.",
+   "critical": [],
+   "attached": ""
+  },
+  {
+   "id": "ST21",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-technical-input-to-design"
+   ],
+   "support": [
+    "xnm-prototype-device-packaging"
+   ],
+   "not": [],
+   "request": "Is a blurred background feasible on our info screen?",
+   "critical": [],
+   "attached": "data sheet"
+  },
+  {
+   "id": "ST22",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-technical-input-to-design"
+   ],
+   "support": [],
+   "not": [
+    "xnm-design-workflows"
+   ],
+   "request": "Hiệu ứng này dev làm được không?",
+   "critical": [],
+   "attached": "ảnh màn hình, tài liệu framework"
+  },
+  {
+   "id": "ST23",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-technical-input-to-design"
+   ],
+   "support": [
+    "xnm-design-workflows",
+    "xnm-design-change-log"
+   ],
+   "not": [],
+   "request": "We go from version 3 to 4 of the framework. Which screens are touched?",
+   "critical": [],
+   "attached": "change list, screen list"
+  },
+  {
+   "id": "ST24",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-technical-input-to-design"
+   ],
+   "support": [
+    "xnm-states-and-feedback-design",
+    "xnm-ideation"
+   ],
+   "not": [],
+   "request": "Our device has no speaker. What else could tell people that the scan worked?",
+   "critical": [],
+   "attached": ""
+  },
+  {
+   "id": "ST25",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-technical-input-to-design"
+   ],
+   "support": [],
+   "not": [],
+   "request": "Đọc tài liệu kỹ thuật này rồi điền vào file cấu hình dự án.",
+   "critical": [],
+   "attached": "tài liệu, file Excel"
+  },
+  {
+   "id": "ST26",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-data-visualization-design"
+   ],
+   "support": [],
+   "not": [
+    "xnm-technical-input-to-design",
+    "xnm-abnormal-case-finder"
+   ],
+   "request": "Which chart shows best how rentals changed over the year?",
+   "critical": [],
+   "attached": "monthly figures"
+  },
+  {
+   "id": "ST27",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-ideation"
+   ],
+   "support": [
+    "xnm-art-direction"
+   ],
+   "not": [
+    "xnm-technical-input-to-design"
+   ],
+   "request": "Forget what is possible today: ideas for checking in at our library?",
+   "critical": [],
+   "attached": ""
+  },
+  {
+   "id": "ST28",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-figma-to-prototype"
+   ],
+   "support": [
+    "xnm-states-and-feedback-design",
+    "xnm-interaction-flow-design"
+   ],
+   "not": [
+    "xnm-abnormal-case-finder"
+   ],
+   "request": "Make me a small clickable page for lending a bike.",
+   "critical": [],
+   "attached": ""
+  }
+ ]
+}

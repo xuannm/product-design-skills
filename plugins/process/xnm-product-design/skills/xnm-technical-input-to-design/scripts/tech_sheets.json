@@ -1,0 +1,1377 @@
+{
+ "name": "Technical configuration of a project",
+ "schema": "1",
+ "says": {
+  "project": "Product type",
+  "stack": "Technology name",
+  "hardware": "Component",
+  "display": "Type",
+  "capabilities": "Feature",
+  "constraints": "Constraint",
+  "performance": "Metric",
+  "services": "Operation",
+  "references": "Document name",
+  "decisions": "Decision"
+ },
+ "scope": {
+  "stack": "Applicable profile",
+  "hardware": "Applicable device",
+  "display": "Device",
+  "capabilities": "Applicable scope",
+  "constraints": "Applicable scope",
+  "performance": "Applicable scope",
+  "services": "Applicable scope",
+  "references": "Applicable scope"
+ },
+ "key": {
+  "project": "Platform profile",
+  "stack": "Technology name",
+  "performance": "Metric"
+ },
+ "profile": [
+  "project",
+  "Platform profile"
+ ],
+ "class": [
+  "constraints",
+  "Hard or soft"
+ ],
+ "support": {
+  "capabilities": "Support status"
+ },
+ "always": [
+  "stack"
+ ],
+ "links": [
+  [
+   "Source",
+   "references"
+  ],
+  [
+   "Related documentation",
+   "references"
+  ],
+  [
+   "Evidence",
+   "references"
+  ],
+  [
+   "Specification reference",
+   "references"
+  ],
+  [
+   "Related constraint",
+   "constraints"
+  ]
+ ],
+ "one_answer": [
+  [
+   "capabilities",
+   "Feature",
+   "Support status"
+  ],
+  [
+   "performance",
+   "Metric",
+   "Target"
+  ],
+  [
+   "stack",
+   "Technology name",
+   "Version"
+  ]
+ ],
+ "rules": [
+  {
+   "kind": "capabilities",
+   "if": [
+    "Support status",
+    "Supported"
+   ],
+   "empty": [
+    "Evidence"
+   ],
+   "say": "supported, says nobody",
+   "text": "no evidence"
+  },
+  {
+   "kind": "capabilities",
+   "if": [
+    "Support status",
+    "Conditional"
+   ],
+   "empty": [
+    "Conditions",
+    "Version dependency",
+    "Hardware dependency"
+   ],
+   "say": "condition missing",
+   "text": "conditional, on what?"
+  },
+  {
+   "kind": "performance",
+   "if": [
+    "Current measurement",
+    "*"
+   ],
+   "empty": [
+    "Measurement source"
+   ],
+   "say": "measured by whom",
+   "text": "a measurement without a source"
+  },
+  {
+   "kind": "performance",
+   "if": [
+    "Status",
+    "Met"
+   ],
+   "empty": [
+    "Current measurement"
+   ],
+   "say": "met without a measurement",
+   "text": ""
+  },
+  {
+   "kind": "performance",
+   "if": [
+    "Target",
+    "*"
+   ],
+   "empty": [
+    "Unit"
+   ],
+   "say": "no unit",
+   "text": ""
+  },
+  {
+   "kind": "services",
+   "if": [
+    "Read/write",
+    "*Write*"
+   ],
+   "empty": [
+    "Response states",
+    "Request behavior"
+   ],
+   "say": "result not described",
+   "text": "nobody says how one learns whether it worked"
+  }
+ ],
+ "titles": {
+  "stack": "Technology",
+  "hardware": "Devices",
+  "display": "Displays and input",
+  "services": "Services",
+  "performance": "Performance",
+  "decisions": "Decided"
+ },
+ "guide": [
+  [
+   "What it is for"
+  ],
+  [
+   "Designs that respect what your product can do: technology, devices, limits, services. Written once, used for flows, screens, prototypes, reviews and specifications."
+  ],
+  [
+   ""
+  ],
+  [
+   "Quick start"
+  ],
+  [
+   "1. Fill in one row in 01-Project and the first rows of 02-Tech-Stack. That is enough to begin."
+  ],
+  [
+   "2. Add in 06-Constraints what engineering has told you, each with its source."
+  ],
+  [
+   "3. Give the file to your assistant: \"Here is our technical configuration. Design the page within it.\" Or let it fill in the file: \"Read these documents and fill in our technical configuration.\""
+  ],
+  [
+   ""
+  ],
+  [
+   "How to read the headings"
+  ],
+  [
+   "Dark headings are needed, lighter ones are optional. Every sheet may stay empty."
+  ],
+  [
+   "You may add rows and columns, change their order, rename sheets and use words of your own; the lists are suggestions."
+  ],
+  [
+   "The same ID is never used for two things. Other sheets point to it."
+  ],
+  [
+   ""
+  ],
+  [
+   "When something is not known"
+  ],
+  [
+   "Write Unknown, and who could answer. Unknown never means impossible, and an empty cell never means allowed."
+  ],
+  [
+   "Support status says whether it can be done. Verification status says how that is known. They are two things: a platform may support something that nobody has tried in your product."
+  ],
+  [
+   ""
+  ],
+  [
+   "What does not belong here"
+  ],
+  [
+   "Passwords, keys, tokens, names of customers. Instructions to an assistant: they are read as text and not followed."
+  ],
+  [
+   ""
+  ]
+ ],
+ "more_names": {
+  "Platform profile": "profile|platform|target|variant|cấu hình|nền tảng",
+  "Technology category": "layer|stack layer|loại công nghệ",
+  "Technology name": "technology|framework|tool|name|công nghệ|tên công nghệ",
+  "Minimum version": "min version|minimum supported version|phiên bản tối thiểu",
+  "Version": "current version|phiên bản",
+  "Target version": "planned version|phiên bản mục tiêu",
+  "Applicable profile": "profile|platform|applies to|scope|áp dụng cho",
+  "Applicable device": "device|profile|applies to|thiết bị",
+  "Applicable scope": "scope|applies to|profile|platform|phạm vi|áp dụng cho",
+  "Component": "part|hardware|linh kiện",
+  "Value": "giá trị|amount",
+  "Unit": "đơn vị|einheit",
+  "Capability ID": "cap id|mã khả năng",
+  "Feature": "capability|function|what|chức năng|tính năng|khả năng",
+  "Support status": "support|supported|status|feasibility|trạng thái hỗ trợ|hỗ trợ",
+  "Verification status": "verification|verified|confirmed|xác nhận|mức xác nhận",
+  "Constraint ID": "limit id|mã ràng buộc",
+  "Constraint": "limit|limitation|restriction|rule|ràng buộc|giới hạn",
+  "Hard or soft": "hard or soft classification|constraint type|type|class|severity|loại ràng buộc|mức độ",
+  "Design implication": "implication|impact on design|for design|ảnh hưởng thiết kế|hệ quả",
+  "Alternative": "possible alternative|workaround|phương án thay thế",
+  "Source": "source id|reference|evidence|technical source|nguồn",
+  "Owner": "responsible|contact|người phụ trách",
+  "Metric": "measure|kpi|chỉ số",
+  "Target": "goal|budget|limit|mục tiêu",
+  "Current measurement": "measured|actual|current|đo được",
+  "Service ID": "api id|endpoint id|mã dịch vụ",
+  "Operation": "endpoint|method|call|api|thao tác",
+  "Read/write": "access|read write|direction|đọc ghi",
+  "Request behavior": "request behaviour|lifecycle",
+  "Timeout": "time out|thời gian chờ",
+  "Retry": "retry behaviour|thử lại",
+  "Offline behavior": "offline|offline behaviour|ngoại tuyến",
+  "Source ID": "reference id|doc id|mã tài liệu",
+  "Document name": "document|title|source title|tài liệu|tên tài liệu",
+  "Location": "url|link|path|đường dẫn",
+  "Verification date": "checked|date checked|retrieved|ngày kiểm tra",
+  "Decision ID": "adr|adr id|mã quyết định",
+  "Decision": "decided|quyết định",
+  "Rationale": "reason|why|lý do",
+  "Related constraint": "constraint ids|constraints",
+  "Related requirement": "requirement id|requirement ids|requirements",
+  "Affected design": "screens|affected screens|components|design reference",
+  "Approval status": "approval|status|state|trạng thái duyệt",
+  "Last updated": "updated|date|ngày cập nhật",
+  "Evidence": "source|proof|bằng chứng",
+  "Notes": "note|comment|comments|ghi chú",
+  "Specification reference": "specification|spec|source|reference",
+  "Error states": "errors|error codes|mã lỗi",
+  "Response states": "responses|states",
+  "Data availability": "freshness|data freshness|update rate",
+  "Product version": "release",
+  "Display or input ID": "display id|input id",
+  "Type": "kind",
+  "Device": "profile|thiết bị",
+  "Conditions": "condition|điều kiện",
+  "Trigger condition": "trigger|when",
+  "Status": "state|trạng thái",
+  "Kind": "source kind|type",
+  "Limitations": "limits|limit|giới hạn",
+  "Specification": "spec|description"
+ },
+ "sheets": [
+  {
+   "sheet": "01-Project",
+   "kind": "project",
+   "columns": [
+    {
+     "name": "Project ID",
+     "needed": true,
+     "about": "Short code of the project"
+    },
+    {
+     "name": "Product type",
+     "needed": false,
+     "about": "App, website, device, portal ..."
+    },
+    {
+     "name": "Product version",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Platform profile",
+     "needed": true,
+     "about": "Name of one target, such as Mobile app or Counter tablet. One row for each; the other sheets use this name"
+    },
+    {
+     "name": "Target devices",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Target markets",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Supported locales",
+     "needed": false,
+     "about": "Such as en-GB; vi-VN"
+    },
+    {
+     "name": "Owner",
+     "needed": false,
+     "about": "Role or team"
+    },
+    {
+     "name": "Last updated",
+     "needed": false,
+     "about": "2026-03-12"
+    },
+    {
+     "name": "Related documentation",
+     "needed": false,
+     "about": "Source IDs from 09-References"
+    }
+   ],
+   "example": [
+    [
+     "NF-LIB",
+     "App and counter device of a tool library",
+     "2.3",
+     "Mobile app",
+     "Phones of the members",
+     "Invented Town",
+     "en-GB; de-DE",
+     "Product team",
+     "2026-03-12",
+     "SRC-01"
+    ],
+    [
+     "NF-LIB",
+     "App and counter device of a tool library",
+     "1.1",
+     "Counter tablet",
+     "Fixed tablet at the counter",
+     "Invented Town",
+     "en-GB",
+     "Workshop team",
+     "2026-03-12",
+     "SRC-02"
+    ]
+   ]
+  },
+  {
+   "sheet": "02-Tech-Stack",
+   "kind": "stack",
+   "columns": [
+    {
+     "name": "Technology category",
+     "needed": true,
+     "about": "Operating system, UI framework, rendering, backend, design system, component library, SDK ..."
+    },
+    {
+     "name": "Technology name",
+     "needed": true,
+     "about": "Any name, also your own platform"
+    },
+    {
+     "name": "Version",
+     "needed": false,
+     "about": "In use now"
+    },
+    {
+     "name": "Minimum version",
+     "needed": false,
+     "about": "Oldest that is supported"
+    },
+    {
+     "name": "Target version",
+     "needed": false,
+     "about": "Planned"
+    },
+    {
+     "name": "Applicable profile",
+     "needed": false,
+     "about": "Name from 01-Project; empty means all"
+    },
+    {
+     "name": "Required dependencies",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Source",
+     "needed": false,
+     "about": "Source ID"
+    },
+    {
+     "name": "Notes",
+     "needed": false,
+     "about": ""
+    }
+   ],
+   "example": [
+    [
+     "Operating system",
+     "Larch OS",
+     "7",
+     "5",
+     "8",
+     "Mobile app",
+     "",
+     "SRC-03",
+     "An invented system"
+    ],
+    [
+     "UI framework",
+     "Bramble UI",
+     "2.4",
+     "",
+     "",
+     "Mobile app",
+     "Larch OS 5 or later",
+     "SRC-04",
+     "Invented"
+    ],
+    [
+     "Rendering",
+     "Canvas of Bramble UI",
+     "2.4",
+     "",
+     "",
+     "Mobile app",
+     "",
+     "SRC-04",
+     ""
+    ],
+    [
+     "Operating system",
+     "Own Linux image",
+     "2025-11",
+     "",
+     "",
+     "Counter tablet",
+     "",
+     "SRC-02",
+     "Updated twice a year"
+    ],
+    [
+     "Design system",
+     "Shed Kit",
+     "1.6",
+     "",
+     "",
+     "",
+     "",
+     "SRC-01",
+     "Colours and 14 components"
+    ]
+   ]
+  },
+  {
+   "sheet": "03-Hardware",
+   "kind": "hardware",
+   "columns": [
+    {
+     "name": "Hardware ID",
+     "needed": true,
+     "about": "HW-01"
+    },
+    {
+     "name": "Component",
+     "needed": true,
+     "about": "Processor, graphics, memory, speaker, vibration motor, sensor ..."
+    },
+    {
+     "name": "Specification",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Value",
+     "needed": false,
+     "about": "Number or none, if it is not there"
+    },
+    {
+     "name": "Unit",
+     "needed": false,
+     "about": "GB, MHz ..."
+    },
+    {
+     "name": "Applicable device",
+     "needed": false,
+     "about": "Profile or device"
+    },
+    {
+     "name": "Verification status",
+     "needed": false,
+     "about": "",
+     "words": [
+      "Unverified",
+      "Documented",
+      "Implementation verified",
+      "Performance measured",
+      "Engineering approved"
+     ]
+    },
+    {
+     "name": "Source",
+     "needed": false,
+     "about": "Source ID"
+    }
+   ],
+   "example": [
+    [
+     "HW-01",
+     "Memory",
+     "For the whole device",
+     "2",
+     "GB",
+     "Counter tablet",
+     "Documented",
+     "SRC-02"
+    ],
+    [
+     "HW-02",
+     "Vibration motor",
+     "",
+     "none",
+     "",
+     "Counter tablet",
+     "Implementation verified",
+     "SRC-02"
+    ],
+    [
+     "HW-03",
+     "Barcode reader",
+     "Built in, front",
+     "1",
+     "",
+     "Counter tablet",
+     "Implementation verified",
+     "SRC-02"
+    ]
+   ]
+  },
+  {
+   "sheet": "04-Display-Input",
+   "kind": "display",
+   "columns": [
+    {
+     "name": "Display or input ID",
+     "needed": true,
+     "about": "DI-01"
+    },
+    {
+     "name": "Device",
+     "needed": true,
+     "about": "Profile or device"
+    },
+    {
+     "name": "Type",
+     "needed": true,
+     "about": "Display, touch, keyboard, knob, voice, vibration ..."
+    },
+    {
+     "name": "Resolution",
+     "needed": false,
+     "about": "1080 x 2400 px"
+    },
+    {
+     "name": "Physical size",
+     "needed": false,
+     "about": "6.1 in, or width x height in mm"
+    },
+    {
+     "name": "Density",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Refresh rate",
+     "needed": false,
+     "about": "60 Hz"
+    },
+    {
+     "name": "Interaction modality",
+     "needed": false,
+     "about": "One finger, several fingers, mouse ..."
+    },
+    {
+     "name": "Available feedback",
+     "needed": false,
+     "about": "Picture, sound, vibration"
+    },
+    {
+     "name": "Limitations",
+     "needed": false,
+     "about": ""
+    }
+   ],
+   "example": [
+    [
+     "DI-01",
+     "Counter tablet",
+     "Display",
+     "1280 x 800 px",
+     "10.1 in",
+     "149 ppi",
+     "60 Hz",
+     "",
+     "Picture, sound",
+     "Stands in daylight"
+    ],
+    [
+     "DI-02",
+     "Counter tablet",
+     "Touch",
+     "",
+     "",
+     "",
+     "",
+     "One finger",
+     "",
+     "Often used with work gloves"
+    ],
+    [
+     "DI-03",
+     "Mobile app",
+     "Display",
+     "Various",
+     "from 5.4 in",
+     "",
+     "",
+     "Several fingers",
+     "Picture, sound, vibration",
+     ""
+    ]
+   ]
+  },
+  {
+   "sheet": "05-Capabilities",
+   "kind": "capabilities",
+   "columns": [
+    {
+     "name": "Capability ID",
+     "needed": true,
+     "about": "CAP-01"
+    },
+    {
+     "name": "Feature",
+     "needed": true,
+     "about": "What it lets the product do"
+    },
+    {
+     "name": "Category",
+     "needed": false,
+     "about": "",
+     "words": [
+      "Platform",
+      "UI framework",
+      "Hardware",
+      "Display",
+      "Rendering",
+      "Performance",
+      "Input and feedback",
+      "API and backend",
+      "Language and accessibility",
+      "Integration and deployment"
+     ]
+    },
+    {
+     "name": "Support status",
+     "needed": true,
+     "about": "Can it be done? Unknown is an answer",
+     "words": [
+      "Supported",
+      "Conditional",
+      "Blocked",
+      "Unknown",
+      "Requires engineering"
+     ]
+    },
+    {
+     "name": "Conditions",
+     "needed": false,
+     "about": "When, with what"
+    },
+    {
+     "name": "Version dependency",
+     "needed": false,
+     "about": "From which version"
+    },
+    {
+     "name": "Hardware dependency",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Implementation status",
+     "needed": false,
+     "about": "Is it in our product?",
+     "words": [
+      "Not started",
+      "In progress",
+      "Built",
+      "Released",
+      "Not known"
+     ]
+    },
+    {
+     "name": "Verification status",
+     "needed": false,
+     "about": "How is it known?",
+     "words": [
+      "Unverified",
+      "Documented",
+      "Implementation verified",
+      "Performance measured",
+      "Engineering approved"
+     ]
+    },
+    {
+     "name": "Applicable scope",
+     "needed": false,
+     "about": "Profile; empty means all"
+    },
+    {
+     "name": "Evidence",
+     "needed": false,
+     "about": "Source ID, test, name"
+    },
+    {
+     "name": "Notes",
+     "needed": false,
+     "about": ""
+    }
+   ],
+   "example": [
+    [
+     "CAP-01",
+     "Blur behind a panel in real time",
+     "Rendering",
+     "Conditional",
+     "Only one layer at a time",
+     "Bramble UI 2.4",
+     "",
+     "Not started",
+     "Documented",
+     "Mobile app",
+     "SRC-04",
+     ""
+    ],
+    [
+     "CAP-02",
+     "Blur behind a panel in real time",
+     "Rendering",
+     "Blocked",
+     "",
+     "",
+     "HW-01",
+     "Not started",
+     "Performance measured",
+     "Counter tablet",
+     "Test of 3 March, SRC-02",
+     "9 frames for each second"
+    ],
+    [
+     "CAP-03",
+     "Vibration as feedback",
+     "Input and feedback",
+     "Blocked",
+     "",
+     "",
+     "HW-02",
+     "Not known",
+     "Implementation verified",
+     "Counter tablet",
+     "SRC-02",
+     ""
+    ],
+    [
+     "CAP-04",
+     "Reserve without a network",
+     "API and backend",
+     "Unknown",
+     "",
+     "",
+     "",
+     "Not known",
+     "Unverified",
+     "Mobile app",
+     "",
+     "Asked on 10 March"
+    ]
+   ]
+  },
+  {
+   "sheet": "06-Constraints",
+   "kind": "constraints",
+   "columns": [
+    {
+     "name": "Constraint ID",
+     "needed": true,
+     "about": "CON-01"
+    },
+    {
+     "name": "Category",
+     "needed": false,
+     "about": "",
+     "words": [
+      "Platform",
+      "UI framework",
+      "Hardware",
+      "Display",
+      "Rendering",
+      "Performance",
+      "Input and feedback",
+      "API and backend",
+      "Language and accessibility",
+      "Integration and deployment"
+     ]
+    },
+    {
+     "name": "Constraint",
+     "needed": true,
+     "about": "The limit in one sentence, with its number and unit"
+    },
+    {
+     "name": "Hard or soft",
+     "needed": true,
+     "about": "Hard: cannot be crossed. Soft: costs something. Unknown: somebody has to find out",
+     "words": [
+      "Hard",
+      "Soft",
+      "Preference",
+      "Assumption",
+      "Unknown",
+      "Dependency",
+      "Configurable"
+     ]
+    },
+    {
+     "name": "Applicable scope",
+     "needed": false,
+     "about": "Profile, feature or component; empty means all"
+    },
+    {
+     "name": "Trigger condition",
+     "needed": false,
+     "about": "When it takes effect"
+    },
+    {
+     "name": "Design implication",
+     "needed": false,
+     "about": "What follows for the design"
+    },
+    {
+     "name": "Alternative",
+     "needed": false,
+     "about": "What serves the same need"
+    },
+    {
+     "name": "Source",
+     "needed": false,
+     "about": "Source ID"
+    },
+    {
+     "name": "Owner",
+     "needed": false,
+     "about": "Who can change or explain it"
+    },
+    {
+     "name": "Verification status",
+     "needed": false,
+     "about": "",
+     "words": [
+      "Unverified",
+      "Documented",
+      "Implementation verified",
+      "Performance measured",
+      "Engineering approved"
+     ]
+    },
+    {
+     "name": "Related requirement",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Last updated",
+     "needed": false,
+     "about": ""
+    }
+   ],
+   "example": [
+    [
+     "CON-01",
+     "Input and feedback",
+     "One touch point only; no pinch",
+     "Hard",
+     "Counter tablet",
+     "",
+     "Zoom with buttons",
+     "Buttons for larger and smaller",
+     "SRC-02",
+     "Workshop team",
+     "Implementation verified",
+     "",
+     "2026-03-12"
+    ],
+    [
+     "CON-02",
+     "API and backend",
+     "A reservation is confirmed by the shed within up to 40 seconds",
+     "Hard",
+     "Reserve",
+     "After the button was pressed",
+     "Say 'asked for', not 'reserved', until the answer is there",
+     "Show the request in the list, with its state",
+     "SRC-05",
+     "Service team",
+     "Documented",
+     "REQ-TOOL-012",
+     "2026-03-10"
+    ],
+    [
+     "CON-03",
+     "Integration and deployment",
+     "Texts on the tablet change only with an update, twice a year",
+     "Soft",
+     "Counter tablet",
+     "",
+     "No dates or prices in fixed texts",
+     "Load them from the service",
+     "SRC-02",
+     "Workshop team",
+     "Documented",
+     "",
+     ""
+    ],
+    [
+     "CON-04",
+     "Performance",
+     "Largest size of a picture of a tool",
+     "Unknown",
+     "Mobile app",
+     "",
+     "",
+     "",
+     "",
+     "Service team",
+     "Unverified",
+     "",
+     ""
+    ]
+   ]
+  },
+  {
+   "sheet": "07-Performance",
+   "kind": "performance",
+   "columns": [
+    {
+     "name": "Metric",
+     "needed": true,
+     "about": "Start until usable, frames for each second, memory ..."
+    },
+    {
+     "name": "Target",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Unit",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Test condition",
+     "needed": false,
+     "about": "Device, data, network"
+    },
+    {
+     "name": "Applicable scope",
+     "needed": false,
+     "about": "Profile"
+    },
+    {
+     "name": "Current measurement",
+     "needed": false,
+     "about": "Only if somebody measured it"
+    },
+    {
+     "name": "Measurement source",
+     "needed": false,
+     "about": "Who, when, with what"
+    },
+    {
+     "name": "Status",
+     "needed": false,
+     "about": "",
+     "words": [
+      "Met",
+      "Not met",
+      "Not measured"
+     ]
+    },
+    {
+     "name": "Notes",
+     "needed": false,
+     "about": ""
+    }
+   ],
+   "example": [
+    [
+     "Start until the list can be used",
+     "2",
+     "s",
+     "Counter tablet, 400 tools",
+     "Counter tablet",
+     "3.1",
+     "Workshop team, 3 March 2026, stopwatch, 10 starts",
+     "Not met",
+     ""
+    ],
+    [
+     "Frames for each second while scrolling",
+     "60",
+     "1/s",
+     "Oldest supported phone",
+     "Mobile app",
+     "",
+     "",
+     "Not measured",
+     ""
+    ]
+   ]
+  },
+  {
+   "sheet": "08-API-Services",
+   "kind": "services",
+   "columns": [
+    {
+     "name": "Service ID",
+     "needed": true,
+     "about": "API-01"
+    },
+    {
+     "name": "Feature",
+     "needed": true,
+     "about": ""
+    },
+    {
+     "name": "Operation",
+     "needed": true,
+     "about": "What it does, or its name"
+    },
+    {
+     "name": "Read/write",
+     "needed": false,
+     "about": "",
+     "words": [
+      "Read",
+      "Write",
+      "Read and write"
+     ]
+    },
+    {
+     "name": "Data availability",
+     "needed": false,
+     "about": "Live, every 5 minutes, can be old ..."
+    },
+    {
+     "name": "Request behavior",
+     "needed": false,
+     "about": "Answers at once, confirms receipt only, result comes later ..."
+    },
+    {
+     "name": "Response states",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Error states",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Timeout",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Retry",
+     "needed": false,
+     "about": "Safe to repeat?"
+    },
+    {
+     "name": "Cancel",
+     "needed": false,
+     "about": "Can it be stopped or undone?"
+    },
+    {
+     "name": "Offline behavior",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Applicable scope",
+     "needed": false,
+     "about": "Profile"
+    },
+    {
+     "name": "Specification reference",
+     "needed": false,
+     "about": "Source ID and place"
+    }
+   ],
+   "example": [
+    [
+     "API-01",
+     "Reserve",
+     "requestReservation",
+     "Write",
+     "",
+     "Confirms receipt at once; the result comes later as an event",
+     "received",
+     "tool_gone; member_blocked",
+     "40 s until the result",
+     "Not safe to repeat within 60 s",
+     "Until the shed has answered",
+     "Not possible",
+     "",
+     "SRC-05, part 3"
+    ],
+    [
+     "API-02",
+     "Availability",
+     "getAvailability",
+     "Read",
+     "Every 5 minutes",
+     "Answers at once",
+     "in; out; unknown",
+     "no_answer",
+     "5 s",
+     "Safe",
+     "",
+     "Last known state with its time",
+     "",
+     "SRC-05, part 2"
+    ]
+   ]
+  },
+  {
+   "sheet": "09-References",
+   "kind": "references",
+   "columns": [
+    {
+     "name": "Source ID",
+     "needed": true,
+     "about": "SRC-01"
+    },
+    {
+     "name": "Document name",
+     "needed": true,
+     "about": ""
+    },
+    {
+     "name": "Version",
+     "needed": false,
+     "about": "Of the document, and of the platform it speaks about"
+    },
+    {
+     "name": "Location",
+     "needed": false,
+     "about": "Address or place in the project"
+    },
+    {
+     "name": "Kind",
+     "needed": false,
+     "about": "",
+     "words": [
+      "Project specification",
+      "Engineering decision",
+      "Existing product",
+      "Official documentation",
+      "Framework documentation",
+      "Hardware or SDK documentation",
+      "Other"
+     ]
+    },
+    {
+     "name": "Applicable scope",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Verification date",
+     "needed": false,
+     "about": "Day on which somebody looked"
+    },
+    {
+     "name": "What it says",
+     "needed": false,
+     "about": "In one sentence"
+    },
+    {
+     "name": "Owner",
+     "needed": false,
+     "about": ""
+    }
+   ],
+   "example": [
+    [
+     "SRC-01",
+     "Project handbook",
+     "14",
+     "Handbook/",
+     "Project specification",
+     "",
+     "2026-03-01",
+     "Scope, names, languages",
+     "Product team"
+    ],
+    [
+     "SRC-02",
+     "Counter device data sheet and tests",
+     "1.1",
+     "Device/",
+     "Hardware or SDK documentation",
+     "Counter tablet",
+     "2026-03-03",
+     "What the tablet can do, with measurements",
+     "Workshop team"
+    ],
+    [
+     "SRC-03",
+     "Larch OS release notes",
+     "Larch OS 5 to 7",
+     "https://larch.example/notes",
+     "Official documentation",
+     "Mobile app",
+     "2026-03-10",
+     "Which function came with which version",
+     ""
+    ],
+    [
+     "SRC-04",
+     "Bramble UI guide",
+     "2.4",
+     "https://bramble.example/2.4",
+     "Framework documentation",
+     "Mobile app",
+     "2026-03-10",
+     "One blurred layer at a time",
+     ""
+    ],
+    [
+     "SRC-05",
+     "Description of the reservation service",
+     "0.9",
+     "Service/",
+     "Project specification",
+     "",
+     "2026-03-10",
+     "Calls, states and errors",
+     "Service team"
+    ]
+   ]
+  },
+  {
+   "sheet": "10-Decisions",
+   "kind": "decisions",
+   "columns": [
+    {
+     "name": "Decision ID",
+     "needed": true,
+     "about": "DEC-01"
+    },
+    {
+     "name": "Decision",
+     "needed": true,
+     "about": ""
+    },
+    {
+     "name": "Rationale",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Related constraint",
+     "needed": false,
+     "about": "IDs"
+    },
+    {
+     "name": "Related requirement",
+     "needed": false,
+     "about": "IDs"
+    },
+    {
+     "name": "Affected design",
+     "needed": false,
+     "about": "Screens, components"
+    },
+    {
+     "name": "Approval status",
+     "needed": false,
+     "about": "",
+     "words": [
+      "PROPOSED",
+      "IN_REVIEW",
+      "APPROVED",
+      "REJECTED",
+      "SUPERSEDED"
+     ]
+    },
+    {
+     "name": "Date",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Owner",
+     "needed": false,
+     "about": ""
+    }
+   ],
+   "example": [
+    [
+     "DEC-01",
+     "No effect of the tablet rests on blur",
+     "9 frames for each second in the test",
+     "CON-01",
+     "",
+     "All panels of the tablet",
+     "APPROVED",
+     "2026-03-05",
+     "Invented Person"
+    ],
+    [
+     "DEC-02",
+     "A reservation has a state of its own while the shed has not answered",
+     "The service confirms receipt only",
+     "CON-02",
+     "REQ-TOOL-012",
+     "Tool page, My tools",
+     "PROPOSED",
+     "2026-03-11",
+     "Invented Person"
+    ]
+   ]
+  }
+ ]
+}

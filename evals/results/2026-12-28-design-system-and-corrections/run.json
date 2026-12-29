@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-28",
+ "model": "Claude Opus 5.6",
+ "cases": [
+  "design-system-2026-12.json",
+  "corrections-2026-12.json"
+ ],
+ "sets": [
+  "development",
+  "held-out"
+ ],
+ "baseline": "native",
+ "markers": [
+  "A",
+  "B"
+ ],
+ "people": [],
+ "comparisons": [
+  [
+   "previous",
+   "native"
+  ],
+  [
+   "updated",
+   "native"
+  ],
+  [
+   "updated",
+   "previous"
+  ]
+ ],
+ "configurations": {
+  "native": {
+   "role": "native",
+   "description": "the assistant without skills"
+  },
+  "previous": {
+   "role": "previous",
+   "description": "the library through xnm, release 1.2.1 (commit 009ce30)"
+  },
+  "updated": {
+   "role": "router",
+   "description": "the library through xnm, commit ad779a8"
+  }
+ }
+}

@@ -1,0 +1,176 @@
+{
+  "$description": "Lá Phong light theme. Same names in both themes.",
+  "color": {
+    "$type": "color",
+    "surface": {
+      "default": {
+        "$value": "{color.neutral.0}"
+      },
+      "raised": {
+        "$value": "{color.neutral.0}",
+        "$description": "Sáng: trắng như surface.default, tách nhau bằng bóng. Tối: sáng hơn nền một bậc."
+      },
+      "sunken": {
+        "$value": "{color.neutral.50}"
+      },
+      "inverse": {
+        "$value": "{color.neutral.900}"
+      },
+      "overlay": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.1059,
+            0.0902,
+            0.0784
+          ],
+          "alpha": 0.56,
+          "hex": "#1B1714"
+        },
+        "$description": "Lớp phủ sau hộp thoại, giống nhau ở hai giao diện."
+      }
+    },
+    "text": {
+      "default": {
+        "$value": "{color.neutral.900}"
+      },
+      "muted": {
+        "$value": "{color.neutral.600}"
+      },
+      "disabled": {
+        "$value": "{color.neutral.400}"
+      },
+      "link": {
+        "$value": "{color.brand.600}"
+      },
+      "on-action": {
+        "$value": "{color.neutral.0}"
+      },
+      "on-danger": {
+        "$value": "{color.neutral.0}",
+        "$description": "Chữ trên nền nguy hiểm. Tách khỏi on-action vì đỏ có thể đổi riêng."
+      },
+      "inverse": {
+        "$value": "{color.neutral.0}"
+      }
+    },
+    "border": {
+      "subtle": {
+        "$value": "{color.neutral.200}"
+      },
+      "default": {
+        "$value": "{color.neutral.300}"
+      },
+      "strong": {
+        "$value": "{color.neutral.500}"
+      },
+      "focus": {
+        "$value": "{color.blue.600}"
+      }
+    },
+    "action": {
+      "primary": {
+        "default": {
+          "$value": "{color.brand.600}"
+        },
+        "hover": {
+          "$value": "{color.brand.700}"
+        },
+        "pressed": {
+          "$value": "{color.brand.800}"
+        },
+        "disabled": {
+          "$value": "{color.neutral.200}"
+        },
+        "focus": {
+          "$value": "{color.action.primary.hover}",
+          "$description": "Giống hover có chủ ý, tách riêng để đổi sau."
+        }
+      },
+      "secondary": {
+        "default": {
+          "$value": "{color.neutral.0}"
+        },
+        "hover": {
+          "$value": "{color.neutral.100}"
+        },
+        "pressed": {
+          "$value": "{color.neutral.200}"
+        },
+        "border": {
+          "$value": "{color.border.strong}"
+        }
+      },
+      "danger": {
+        "default": {
+          "$value": "{color.red.600}"
+        },
+        "hover": {
+          "$value": "{color.red.700}"
+        }
+      }
+    },
+    "status": {
+      "info": {
+        "bg": {
+          "$value": "{color.blue.50}"
+        },
+        "text": {
+          "$value": "{color.blue.700}"
+        },
+        "border": {
+          "$value": "{color.blue.600}"
+        }
+      },
+      "success": {
+        "bg": {
+          "$value": "{color.green.50}"
+        },
+        "text": {
+          "$value": "{color.green.700}"
+        },
+        "border": {
+          "$value": "{color.green.600}"
+        }
+      },
+      "warning": {
+        "bg": {
+          "$value": "{color.amber.50}"
+        },
+        "text": {
+          "$value": "{color.amber.700}"
+        },
+        "border": {
+          "$value": "{color.amber.600}"
+        }
+      },
+      "danger": {
+        "bg": {
+          "$value": "{color.red.50}"
+        },
+        "text": {
+          "$value": "{color.red.700}"
+        },
+        "border": {
+          "$value": "{color.red.600}"
+        }
+      }
+    }
+  },
+  "shape": {
+    "$type": "dimension",
+    "control-radius": {
+      "$value": "{radius.md}"
+    },
+    "card-radius": {
+      "$value": "{radius.lg}"
+    },
+    "chip-radius": {
+      "$value": "{radius.full}"
+    },
+    "pill-radius": {
+      "$value": "{shape.chip-radius}",
+      "$deprecated": "Dùng shape.chip-radius. Bỏ từ bản 4.0."
+    }
+  }
+}

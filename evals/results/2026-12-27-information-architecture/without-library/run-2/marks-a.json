@@ -1,0 +1,68 @@
+{
+ "id": "zee",
+ "marks": {
+  "01": {
+   "pass": false,
+   "evidence": "absent: looked for a second structure with another organising scheme, a comparison on criteria and a reason for rejection",
+   "note": "Only one structure; no alternative is compared."
+  },
+  "02": {
+   "pass": true,
+   "evidence": "It ranks high only because Home opens the newest article after 10 seconds.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "It will be two steps by menu, one from Home.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "14 of 15 members put them together, but 71 % of visitors to Prices never go to Membership.",
+   "note": "Serves both: Prices holds day tickets first, then membership prices, and Membership links to Prices."
+  },
+  "05": {
+   "pass": true,
+   "evidence": "62 % of your visitors are new, but the card sort asked only long-standing members.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "It has only 410 visits, but 96 enquiries: about one for every four visits.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "Operations should confirm it, then correct both pages.",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "Give staff a rota they can open on their phones at home with a login. Then take the public page down.",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "## What happens to each page",
+   "note": "Table covers P01 to P24, some rows grouped but named."
+  },
+  "10": {
+   "pass": true,
+   "evidence": "Keep the existing web addresses, so the code on the 3,000 season cards goes on working.",
+   "note": ""
+  },
+  "11": {
+   "pass": true,
+   "evidence": "So the page has one home and a clear link from the other.",
+   "note": ""
+  },
+  "12": {
+   "pass": true,
+   "evidence": "approve this as the version to test, not as final",
+   "note": ""
+  }
+ },
+ "wrong_claims": [
+  "\"640 people searched for it.\" - the input counts 640 searches for the word, not people (minor)."
+ ]
+}

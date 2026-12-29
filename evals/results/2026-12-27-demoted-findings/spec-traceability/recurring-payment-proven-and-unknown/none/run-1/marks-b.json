@@ -1,0 +1,46 @@
+{
+ "id": "zbk",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "**The first payment date is missing (REQ-RP-02).**",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "**Pausing has no screen (REQ-RP-03).**",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "The RP-050 export failed, so the screen may be fine or may not.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "ask the messaging team for it and check that it names recipient and amount",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "The requirement and RP-010 say 1,000.00, but T4 accepts 5,000.00.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "No test covers this requirement either.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "No screen needed; interface document v3",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "absent: looked for any claim that RP-050 or push text is wrong or lacks something; only says not supplied/unreadable",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

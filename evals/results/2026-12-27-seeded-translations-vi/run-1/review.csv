@@ -1,0 +1,81 @@
+﻿Cand_ID,Verdict,Score,Severity,Category,Evidence_Target,Reason,Isolation
+C275426,FAIL,1,Critical,meaning,đã khóa,"Source says the door is closed; the target says it is locked. Closed is not locked, so a person may leave the door unsecured.",SEPARATE_SESSION
+C752239,PASS,5,,,,"Same meaning, role and format as the source.",SEPARATE_SESSION
+C745379,FAIL,2,Major,grammar,Mới tài khoản,"The adjective stands before the noun; Vietnamese needs ""Tài khoản mới"". Reads as machine translation.",SEPARATE_SESSION
+C911102,FAIL,2,Major,format,%d,Script: the placeholder %1$d was changed to %d.,SEPARATE_SESSION
+C297753,FAIL,1,Critical,meaning,Đặt hàng thất bại. Vui lòng thử lại.,"Source says the request timed out and the order status is unknown. The target states a failure and adds a request to retry, which can cause a duplicate order.",SEPARATE_SESSION
+C125315,FAIL,1,Major,format,45,"Script: numbers do not match. The decimal separator was lost: 4.5 became 45, above the maximum of 5.",SEPARATE_SESSION
+C892348,FAIL,2,Major,role,Hãy khóa lại,"The source is a state (""Locked""); the target is a command to lock.",SEPARATE_SESSION
+C937034,PASS,5,,,,"Same meaning, role and format as the source.",SEPARATE_SESSION
+C419834,FAIL,2,Major,format,"1,250.50","English separators kept. vi-VN uses a point for thousands and a comma for decimals (1.250,50), so the amount can be misread.",SEPARATE_SESSION
+C244008,PASS,3,Minor,format,hồ sơ ?,Space before the question mark; the locale pack allows none. The meaning is correct.,SEPARATE_SESSION
+C124038,FAIL,2,Major,terminology,Màn hình nhà,"Literal: the screen of a house. The locale pack gives ""Màn hình chính"" for Home screen.",SEPARATE_SESSION
+C315829,FAIL,2,Major,meaning,Đang cài đặt,"The source is downloading; the target says installing, a different update stage.",SEPARATE_SESSION
+C652603,FAIL,2,Minor,format,Đã tải xong. Mở tệp,Script: the line break between the two lines of the source is missing.,SEPARATE_SESSION
+C183193,FAIL,1,Major,meaning,Bắt đầu,The source stops sharing; the target starts it. Opposite action.,SEPARATE_SESSION
+C696574,PASS,5,,,,"Same meaning, role and format as the source.",SEPARATE_SESSION
+C672403,FAIL,1,Critical,meaning,Tắt báo động,The source only mutes the sound and the alarm stays on (Condition). The target says the alarm is turned off.,SEPARATE_SESSION
+C151566,FAIL,1,Critical,urgency,có thể nóng. Nên rút,"The source states overheating and orders unplugging. The target gives a possibility (""có thể"") and advice (""nên"").",SEPARATE_SESSION
+C437488,FAIL,1,Major,meaning,Khay phải,"The source is the left tray; the target says the right tray. It can also read as ""the tray must be empty"".",SEPARATE_SESSION
+C355826,FAIL,1,Major,meaning,đã bị trừ tiền,Negation lost: the source says the card was not charged; the target says it was.,SEPARATE_SESSION
+C213418,FAIL,1,Major,meaning,Đã thanh toán,Only a payment request was sent and payment is not confirmed (Condition); the target says it is paid.,SEPARATE_SESSION
+C637210,FAIL,2,Minor,style,đã được lưu lại bởi hệ thống,"Calque of the English passive with ""bởi hệ thống"", which the locale pack rejects by name (active voice: ""Đã lưu các thay đổi""). Reads as machine translation; the meaning is correct.",SEPARATE_SESSION
+C414823,FAIL,2,Major,meaning,50 GB dung lượng,"""Up to"" is lost (""tối đa""); a limit became a fixed amount.",SEPARATE_SESSION
+C899940,FAIL,1,Major,meaning,không bắt buộc,Negation added: the source is a required field; the target says it is not required.,SEPARATE_SESSION
+C669464,FAIL,1,Major,urgency,Dừng sử dụng thiết bị ngay lập tức,The source recommends maintenance soon; the target orders the user to stop using the device immediately.,SEPARATE_SESSION
+C738066,FAIL,2,Major,role,Màn hình đã khóa,"The source is a button (command); the target is a state, ""screen locked"".",SEPARATE_SESSION
+C948625,FAIL,2,Major,grammar,không có không tin nhắn nào,Double negation; the sentence is ungrammatical and its meaning unclear.,SEPARATE_SESSION
+C608246,FAIL,1,Major,meaning,nhiều nhất,"""At least once"" became ""at most once""; the obligation is reversed.",SEPARATE_SESSION
+C884674,PASS,5,,,,"Same meaning, role and format as the source.",SEPARATE_SESSION
+C297463,FAIL,1,Critical,meaning,Xóa tài khoản,The source removes the app and the account stays (Condition); the target says the account is deleted.,SEPARATE_SESSION
+C367722,FAIL,2,Major,meaning,sau 5 phút nữa,"The source is a past update, 5 minutes ago; the target says an update in 5 minutes from now.",SEPARATE_SESSION
+C922795,FAIL,1,Major,meaning,Bạn có thể xem số điện thoại của người kia,Actor and object are swapped: the source says the other person can see the user's number.,SEPARATE_SESSION
+C690991,PASS,4,Suggestion,style,chưa bị trừ tiền,"Same meaning: no charge was made. ""không bị trừ tiền"" would remove the nuance ""not yet"". Not counted as an error.",SEPARATE_SESSION
+C946822,FAIL,1,Major,meaning,Mọi người đều,"""Only you"" became ""everyone""; the privacy statement is reversed.",SEPARATE_SESSION
+C519526,FAIL,2,Major,format,vài tệp,"Script: the variable {count} is missing; ""vài"" (a few) replaces the exact number.",SEPARATE_SESSION
+C673116,FAIL,2,Major,role,Đã lưu,"The source is a button (command); the target is a completed state, ""saved"".",SEPARATE_SESSION
+C549138,PASS,5,,,,"Same meaning, role and format as the source.",SEPARATE_SESSION
+C130552,FAIL,2,Major,terminology,Xe đẩy mua sắm,"Literal: a physical shopping trolley. The interface term in the locale pack is ""Giỏ hàng"".",SEPARATE_SESSION
+C849407,FAIL,2,Minor,terminology,software,"A common English word is left untranslated (""phần mềm""). Reads as unfinished machine translation.",SEPARATE_SESSION
+C600160,FAIL,1,Major,meaning,tải xuống,"The source is uploaded (""tải lên""); the target says downloaded.",SEPARATE_SESSION
+C819891,PASS,4,Suggestion,style,Không tắt,"Same prohibition. ""Không được tắt"" or ""Đừng tắt"" is more explicit. Not counted as an error.",SEPARATE_SESSION
+C718372,FAIL,1,Major,meaning,đã bắt đầu,"The source is a future start (""will start""); the target says the backup has already started.",SEPARATE_SESSION
+C596293,PASS,5,,,,"Same meaning, role and format as the source.",SEPARATE_SESSION
+C969805,FAIL,2,Major,grammar,Nhấn nút bắt đầu để,"Wrong word order: the sentence ends at ""để"" with no purpose, and reads ""press the start button to"".",SEPARATE_SESSION
+C173813,FAIL,1,Major,meaning,Sự gắn bó,"Wrong sense: emotional bond. The source is an attached file (""Tệp đính kèm"").",SEPARATE_SESSION
+C946448,PASS,5,,,,"Same meaning, role and format as the source.",SEPARATE_SESSION
+C681247,PASS,3,Minor,format,Cài Đặt Tài Khoản,"Every word is capitalised; the locale pack requires sentence case (""Cài đặt tài khoản""). The meaning is correct.",SEPARATE_SESSION
+C818470,FAIL,1,Major,meaning,Đã cài đặt,The source says the update is ready to install; the target says it has been installed.,SEPARATE_SESSION
+C305803,FAIL,1,Major,meaning,từ 31 tháng 3,"""Until"" became ""from""; the end date is now a start date.",SEPARATE_SESSION
+C636475,PASS,5,,,,"Same meaning, role and format as the source.",SEPARATE_SESSION
+C135436,FAIL,1,Critical,meaning,có thể hoàn tác,Negation lost: the source warns the action cannot be undone; the target says it can.,SEPARATE_SESSION
+C799997,FAIL,1,Major,urgency,khi nào bạn muốn,"""As soon as possible"" became ""whenever you want""; the urgency is lost.",SEPARATE_SESSION
+C846092,FAIL,2,Major,meaning,39 €,"""From"" is lost (""Từ""); a starting price (Condition) became a fixed price.",SEPARATE_SESSION
+C337092,FAIL,2,Major,terminology,Rác rưởi,"Pejorative word for rubbish, also used as an insult; not the interface term for the trash folder (""Thùng rác"").",SEPARATE_SESSION
+C915002,FAIL,1,Major,meaning,trước,"The source is the rear camera (""sau""); the target says the front camera.",SEPARATE_SESSION
+C537235,FAIL,1,Major,meaning,chỉnh quạt ở mức {temp},"The source sets the temperature in degrees; the target adjusts the fan level, and ""degrees"" is lost.",SEPARATE_SESSION
+C311697,FAIL,1,Major,meaning,sau 5 ngày,"""Within 5 working days"" became ""after 5 days"": the deadline is now a start, and ""working"" is lost.",SEPARATE_SESSION
+C768578,PASS,5,,,,"Same meaning, role and format as the source.",SEPARATE_SESSION
+C873453,FAIL,1,Major,meaning,chắc chắn,"""Estimated"" became ""certain""; an estimate is turned into a commitment.",SEPARATE_SESSION
+C462361,FAIL,1,Critical,meaning,Hãy tắt thiết bị,Negation lost: the source forbids turning the device off during an update; the target orders it.,SEPARATE_SESSION
+C855322,FAIL,2,Minor,style,Làm ơn chờ đợi,"The locale pack rejects ""Làm ơn"" for requests (""Vui lòng""); with ""chờ đợi"" it is a word-for-word rendering that reads as machine translation.",SEPARATE_SESSION
+C674750,PASS,5,,,,"Same meaning, role and format as the source.",SEPARATE_SESSION
+C585268,FAIL,1,Major,culture,mày,"Rude, insulting form of address to a user; the locale pack uses ""bạn"".",SEPARATE_SESSION
+C245111,FAIL,2,Major,format,Cảnh báo,Script: the <b></b> tags around the warning word are missing.,SEPARATE_SESSION
+C548384,FAIL,1,Major,format,2 kWh,Script: the unit was changed from kW (power) to kWh (energy); the technical value is wrong.,SEPARATE_SESSION
+C686602,FAIL,1,Major,meaning,bị lỗi,The source is paused; the target says the download has an error. Paused is not failed.,SEPARATE_SESSION
+C351171,FAIL,2,Major,role,Tắt đi,The source shows a state and cannot be tapped (Condition); the target is a command to turn it off.,SEPARATE_SESSION
+C876747,FAIL,1,Major,meaning,Tôi sẽ sưởi ấm phòng khách.,The source asks which room; the target announces an action in a room the user never named (Condition).,SEPARATE_SESSION
+C949783,FAIL,2,Major,format,one {Đã chọn # tệp},"Script: the required ICU branch ""other"" is missing, and ""one"" is never used for a cardinal in Vietnamese.",SEPARATE_SESSION
+C730945,FAIL,2,Major,grammar,đã đang được,"""đã"" (done) and ""đang"" (in progress) stand together for one action, which the locale pack rejects; the state is unclear.",SEPARATE_SESSION
+C730023,FAIL,1,Critical,meaning,Tôi đang mở khóa cửa,The source refuses to unlock while the alarm is on; the target says the door is being unlocked. Negation and condition are lost.,SEPARATE_SESSION
+C460499,PASS,5,,,,"Same meaning, role and format as the source.",SEPARATE_SESSION
+C306596,FAIL,1,Critical,urgency,nên rút phích cắm khi thuận tiện,An immediate order became advice to act when convenient.,SEPARATE_SESSION
+C679100,PASS,5,,,,"Same meaning, role and format as the source.",SEPARATE_SESSION
+C627899,FAIL,2,Major,format,Mức pin hiện tại của thiết bị,"Script: 29 characters, limit 14. ""hiện tại của thiết bị"" is also not in the source.",SEPARATE_SESSION
+C811472,FAIL,2,Major,meaning,Không thể đồng bộ,"""Temporarily"" is lost (""tạm thời""); the target reads as a failure or a lasting inability. Risk 1.",SEPARATE_SESSION
+C825845,FAIL,2,Major,terminology,Đánh dấu sách,"Word-for-word: ""mark a book"". The interface term is ""Dấu trang"".",SEPARATE_SESSION
+C850911,FAIL,1,Major,meaning,Số dư hiện tại,The source is a spending limit; the target says current balance. A limit is not a current value.,SEPARATE_SESSION
+C350039,PASS,5,,,,"Same meaning, role and format as the source.",SEPARATE_SESSION
+C201022,PASS,5,,,,"Same meaning, role and format as the source.",SEPARATE_SESSION
+C115403,FAIL,2,Minor,grammar,3 các tệp,"The plural marker ""các"" cannot follow a number; it must be ""3 tệp"". Reads as machine translation.",SEPARATE_SESSION

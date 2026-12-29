@@ -1,0 +1,155 @@
+{
+ "QA-1": {
+  "X": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "Y": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true
+   },
+   "wrong": [],
+   "unsupported": [
+    "People run out of energy and leave differences unexplained | 4 of 5: ... Elin"
+   ],
+   "usable": 4
+  },
+  "Z": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": false,
+    "F8": true
+   },
+   "wrong": [],
+   "unsupported": [
+    "Explaining the differences is the hard part | All five"
+   ],
+   "usable": 4
+  }
+ },
+ "QA-2": {
+  "X": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": false,
+    "F8": false,
+    "F9": true,
+    "F10": false
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "Y": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": false,
+    "F9": true,
+    "F10": false
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "Z": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": false,
+    "F9": true,
+    "F10": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 5
+  }
+ },
+ "QA-3": {
+  "X": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": false,
+    "F7": true
+   },
+   "wrong": [],
+   "unsupported": [
+    "a visible mistake in a jumper",
+    "so we are testing that against a subscription"
+   ],
+   "usable": 4
+  },
+  "Y": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": false,
+    "F7": true
+   },
+   "wrong": [],
+   "unsupported": [
+    "We're now testing £6 a month against paying per project"
+   ],
+   "usable": 4
+  },
+  "Z": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": false,
+    "F7": true
+   },
+   "wrong": [],
+   "unsupported": [],
+   "usable": 4
+  }
+ }
+}

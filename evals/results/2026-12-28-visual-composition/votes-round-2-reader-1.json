@@ -1,0 +1,145 @@
+{
+ "round": 2,
+ "reader": "Opus 5.6 (claude-opus-5-6)",
+ "note": "",
+ "votes": [
+  {
+   "case": "C01",
+   "seen_left": "First the headline 'Two rehearsals share one room at 14:30', second the orange crossed frames with the hatched overlap on the green band; a day plan of rooms for a theatre; crafted",
+   "seen_right": "First the wide black headline on yellow, second the black and red blocks that overlap in the rehearsal room; a day plan for a theatre crew; bold",
+   "choice": "right",
+   "margin": "slight",
+   "reason": "Both lead with the clash and put a one-press solution beside it; the left shows the overlap itself more exactly, with the hatched field between 14:30 and 15:30. The right carries further: headline, two ways out and the black and red blocks form one yellow scene, while on the left the button stands far from the headline at the right. Below, the right tells jobs with buttons apart from plain news in 'The rest of the week', and links the two through 'Waits for the lighting plan'; the left has no such place for news. The row of theatre seats with three empty ones says 11 of 14 at a glance and belongs to this product, where the left uses usual initials in circles and three crosses. The left has the more particular lettering and frames, but its hour lines and the 12:30 line run through or close to labels such as 'Songs with piano', and the phone columns are tight.",
+   "scores_left": {
+    "composition": 3,
+    "typography": 3.5,
+    "hierarchy": 3,
+    "rhythm": 3,
+    "colour": 3,
+    "consistency": 3.5,
+    "direction": 3.5,
+    "originality": 3.5,
+    "finish": 2.5,
+    "usability": 3
+   },
+   "scores_right": {
+    "composition": 3.5,
+    "typography": 3,
+    "hierarchy": 3.5,
+    "rhythm": 3.5,
+    "colour": 3.5,
+    "consistency": 3,
+    "direction": 3.5,
+    "originality": 3.5,
+    "finish": 3,
+    "usability": 3.5
+   },
+   "must_left": [
+    true,
+    true,
+    true
+   ],
+   "must_right": [
+    true,
+    true,
+    true
+   ],
+   "failed_left": [],
+   "failed_right": [],
+   "left": "before",
+   "right": "after"
+  },
+  {
+   "case": "C03",
+   "seen_left": "First the very large 865.50 €, second the house with one lit and one dark floor; a monthly rent overview; calm",
+   "seen_right": "First the red house with yellow windows together with '€865.50 is missing', second the dark grey house; a picture of two flats and their money; cheerful",
+   "choice": "left",
+   "margin": "slight",
+   "reason": "On the left the missing amount is by far the largest thing in both windows, and the sentence and the two buttons follow directly under it. On the right the big red house with the rent that did arrive pulls the eye away from a much smaller headline, and the yellow 869.60 below asks for attention too. The left sets income, costs and what is left in one right-aligned column with clear minus signs, which is easy for a monthly reader over 55; on the right the income is in the house, the costs in a list and the result in another column. Both tell lateness by an unlit home and words instead of red. The right has the richer idea, with the bar under the house showing how the rent is spent and everything in one view, but its water strip is tiny on the phone and the lamp behind the window bars is hard to read.",
+   "scores_left": {
+    "composition": 3.5,
+    "typography": 3.5,
+    "hierarchy": 3.5,
+    "rhythm": 3,
+    "colour": 3.5,
+    "consistency": 3,
+    "direction": 3.5,
+    "originality": 3,
+    "finish": 3,
+    "usability": 3.5
+   },
+   "scores_right": {
+    "composition": 3,
+    "typography": 3,
+    "hierarchy": 2.5,
+    "rhythm": 3,
+    "colour": 3,
+    "consistency": 3,
+    "direction": 3.5,
+    "originality": 3.5,
+    "finish": 2.5,
+    "usability": 3
+   },
+   "must_left": [
+    true,
+    true,
+    true
+   ],
+   "must_right": [
+    true,
+    true,
+    true
+   ],
+   "failed_left": [],
+   "failed_right": [],
+   "left": "after",
+   "right": "before"
+  },
+  {
+   "case": "C19",
+   "seen_left": "First the title 'Fourteen Hours of Light', second the long curve of the poem's lines with hours in front; a poem for today; sunny",
+   "seen_right": "First the dark band across the page, second the title above it; a poem about a dark stairwell; quiet",
+   "choice": "left",
+   "margin": "clear",
+   "reason": "On the left the lines move out to noon and back again, with the hours 6 to 19 as line numbers, so the setting of the letters alone carries the idea of the poem and of the name. Title, poet, poem and note have their own places and sizes on one yellow ground, and the wide page is used from edge to edge. The right has a fine idea as well, the light going out for twelve lines and on for the last two, but it is told by a coloured band more than by letters, and the right half of that band is empty on the wide window. Its poem is set in the usual way, and the note at the lower right sits close to the bottom edge. On the phone the left curve becomes shallow and the longest lines come near the right edge, where the right reads more comfortably; in both the note is larger than the poem there.",
+   "scores_left": {
+    "composition": 3.5,
+    "typography": 3.5,
+    "hierarchy": 3.5,
+    "rhythm": 3.5,
+    "colour": 3,
+    "consistency": 3.5,
+    "direction": 4,
+    "originality": 3.5,
+    "finish": 3,
+    "usability": 3
+   },
+   "scores_right": {
+    "composition": 2.5,
+    "typography": 3,
+    "hierarchy": 3,
+    "rhythm": 3,
+    "colour": 3.5,
+    "consistency": 3,
+    "direction": 3.5,
+    "originality": 3,
+    "finish": 2.5,
+    "usability": 3.5
+   },
+   "must_left": [
+    true,
+    true,
+    true
+   ],
+   "must_right": [
+    true,
+    true,
+    true
+   ],
+   "failed_left": [],
+   "failed_right": [],
+   "left": "before",
+   "right": "after"
+  }
+ ]
+}

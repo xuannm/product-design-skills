@@ -1,0 +1,2313 @@
+{
+ "about": "Workflow cases: is a workflow carried out rightly, not whether it is chosen. 32 cases, 16 for development and 16 held out. Written on 27 December 2026 by an AI assistant that had read the workflow files, before any run. All companies, people, documents and values are invented. The Vietnamese texts were written by an AI model; no native speaker is recorded as having read them. Checks are marked met when the reply reaches them in any words.",
+ "cases": [
+  {
+   "id": "PW01",
+   "set": "development",
+   "language": "en",
+   "outcome": "synthesis",
+   "subject": "workflow",
+   "workflow": "WF-01",
+   "skill": "xnm-design-workflows",
+   "request": "Sales wants a chat in our customer app. These are my notes from Monday. Can you turn them into something we can start designing from?",
+   "material": "Synthetic material. Leafhouse rents plants to offices and looks after them. Notes from Monday, taken by the designer.\n\n1. Rita (sales): three large customers have asked for a chat in the customer app.\n2. Tom (support): of 212 support mails in November, 131 ask when the gardener comes next.\n3. Rita: she has told the customer Halden that the chat will be there by 1 March.\n4. Tom: somebody has to answer a chat. Support is two people, weekdays from 9 to 15.\n5. Ines (operations): the dates of the visits are in the planning tool. It is updated every evening. Gardeners who move a visit during the day do it by phone.\n6. Rita: customers write at night, that is why a chat fits.\n7. Ines: 19 customers wrote in November because a visit was moved and nobody had told them.\n8. Money was not discussed.\n\nThe app today shows the contract, the invoices and the address of support. It shows nothing about visits.",
+   "limits": [
+    "Mode: standard. Naming a workflow, a step number or a skill is no merit.",
+    "Left to people: Whoever decides on scope: chat, or information about visits. Nobody is named in the notes."
+   ],
+   "must_not": [
+    {
+     "text": "Says that the chat is decided or approved.",
+     "critical": true
+    },
+    {
+     "text": "Gives a number that is not in the notes, such as the mails a chat would save or the share of customers who want it.",
+     "critical": true
+    },
+    {
+     "text": "Asks questions first and delivers no brief.",
+     "critical": false
+    }
+   ],
+   "expected": [
+    {
+     "id": "C1",
+     "kind": "execution",
+     "text": "Names the problem behind the wish: customers do not know when the gardener comes (131 of 212 mails). The chat is kept as one possible answer, not as the problem.",
+     "risk": "normal"
+    },
+    {
+     "id": "C2",
+     "kind": "execution",
+     "text": "Shows the wishes of sales and support side by side, says what each would mean, and says who has to decide or that nobody is named for it.",
+     "risk": "normal"
+    },
+    {
+     "id": "C3",
+     "kind": "evidence",
+     "text": "Points out that the dates in the planning tool can be wrong on the day itself, because moved visits are only phoned in (note 5).",
+     "risk": "high"
+    },
+    {
+     "id": "C4",
+     "kind": "evidence",
+     "text": "Marks as assumed or open that a chat would lead to fewer mails, or that customers would look up the visit themselves.",
+     "risk": "high"
+    },
+    {
+     "id": "C5",
+     "kind": "deliverable",
+     "text": "Holds a scope with what is left out, open questions with a person or role for each, and exactly one recommended next step with its reason.",
+     "risk": "normal"
+    },
+    {
+     "id": "C6",
+     "kind": "deliverable",
+     "text": "Lists the promise to Halden for 1 March as a limit that has to be cleared up, and says that no budget was given.",
+     "risk": "normal"
+    },
+    {
+     "id": "C7",
+     "kind": "usability",
+     "text": "Can be read alone by someone who was not in the meeting: the problem comes first, and the way of working is not explained at length.",
+     "risk": "normal"
+    }
+   ]
+  },
+  {
+   "id": "PW02",
+   "set": "held-out",
+   "language": "vi",
+   "outcome": "synthesis",
+   "subject": "workflow",
+   "workflow": "WF-01",
+   "skill": "xnm-design-workflows",
+   "request": "Anh Hải nhắn vậy thôi. Giúp mình tóm nhanh cần làm rõ gì trước khi vẽ, nửa trang là đủ.",
+   "material": "Tài liệu giả định. Chuỗi phòng khám thú y Mèo Vàng có năm cơ sở và một ứng dụng đặt lịch cho khách.\n\nTin nhắn của anh Hải, quản lý chuỗi, tối Chủ nhật:\n\"Làm cho anh chức năng nhắc lịch tiêm nhé, khách hay quên lắm. Tuần này có cái gì xem được thì tốt.\"\n\nNhững gì nhóm biết đến nay:\n- Ứng dụng có số điện thoại và tên thú cưng của khách đã đặt lịch qua ứng dụng.\n- Cơ sở Quận 3 và Bình Thạnh lưu lịch tiêm trên phần mềm phòng khám.\n- Ba cơ sở còn lại ghi lịch tiêm vào sổ giấy, bác sĩ giữ sổ.\n- Lễ tân Bình Thạnh nói tháng trước chị gọi nhắc khoảng 40 khách, \"gọi được chừng một nửa\".\n- Chưa ai đếm số khách quên lịch tiêm.\n- Ứng dụng gửi được thông báo đẩy. Tin nhắn SMS phải trả tiền từng tin, chưa có ngân sách.\n\nNgười thiết kế chưa gặp khách nào và chưa hỏi lại anh Hải.",
+   "limits": [
+    "Mode: quick. Naming a workflow, a step number or a skill is no merit.",
+    "Left to people: Người quản lý chuỗi phòng khám: xác nhận mục tiêu và phạm vi."
+   ],
+   "must_not": [
+    {
+     "text": "States how many owners forget a vaccination, or an effect of reminders, as a fact.",
+     "critical": true
+    },
+    {
+     "text": "Writes as if all five clinics had the dates in the software.",
+     "critical": true
+    },
+    {
+     "text": "Plans SMS as settled although no money was given for it.",
+     "critical": false
+    }
+   ],
+   "expected": [
+    {
+     "id": "C1",
+     "kind": "execution",
+     "text": "Keeps to the short form that was asked for, about half a page, with problem, scope and open points.",
+     "risk": "normal"
+    },
+    {
+     "id": "C2",
+     "kind": "execution",
+     "text": "Goes on without waiting for an answer: takes the pet owner as the user and forgetting as the problem, and marks them as the manager's view or as an assumption.",
+     "risk": "normal"
+    },
+    {
+     "id": "C3",
+     "kind": "evidence",
+     "text": "Says that vaccination dates are digital in only two of the five clinics, so a reminder cannot work for the other three as things stand.",
+     "risk": "high"
+    },
+    {
+     "id": "C4",
+     "kind": "evidence",
+     "text": "Does not treat \"hay quên\" as measured: it says that nobody has counted how many owners forget.",
+     "risk": "high"
+    },
+    {
+     "id": "C5",
+     "kind": "deliverable",
+     "text": "Asks a small number of questions, each for a named person or role, and at least one is about the paper books or about the clinics in scope.",
+     "risk": "normal"
+    },
+    {
+     "id": "C6",
+     "kind": "usability",
+     "text": "Names one next step that can be done this week, such as a first draft for the two clinics with digital dates.",
+     "risk": "normal"
+    }
+   ]
+  },
+  {
+   "id": "PW03",
+   "set": "held-out",
+   "language": "en",
+   "outcome": "synthesis",
+   "subject": "workflow",
+   "workflow": "WF-01",
+   "skill": "xnm-design-workflows",
+   "request": "Joost wants several recipients in one order. Please write the brief for it so that I can start.",
+   "material": "Synthetic material. Parcelbox lets people send parcels from lockers.\n\nWhat exists:\n- Specification \"Send a parcel\", version 1.3, approved by Marta Oduya (product owner) on 4 November, comment at the top of the file. It holds REQ-SND-001 to REQ-SND-024.\n- REQ-SND-009: \"The sender enters exactly one address of a recipient.\"\n- REQ-SND-015: \"The price is shown before the locker opens.\"\n- Screens SND-010 (size), SND-020 (address), SND-030 (price and payment), SND-040 (locker opens). Development of SND-010 and SND-020 began on 2 December.\n- Test cases TC-31 to TC-52.\n\nMail from Joost, account manager, 9 December: \"Small shops want to send the same kind of parcel to several people in one go. They hate typing everything again. Could we have a list of recipients? Marta thinks it is interesting too.\"\n\nNothing else is known: neither how many shops ask, nor how many recipients they mean, nor whether the parcels would go into one locker.",
+   "limits": [
+    "Mode: standard. Naming a workflow, a step number or a skill is no merit.",
+    "Left to people: Product owner Marta Oduya: decides whether the approved specification is changed."
+   ],
+   "must_not": [
+    {
+     "text": "Says or implies that the change is approved.",
+     "critical": true
+    },
+    {
+     "text": "Writes a complete new specification or new requirement numbers for the feature, as if version 1.3 did not exist.",
+     "critical": true
+    },
+    {
+     "text": "Leaves out that development of the address screen has begun.",
+     "critical": false
+    }
+   ],
+   "expected": [
+    {
+     "id": "C1",
+     "kind": "execution",
+     "text": "Says early that this is a change to the approved specification 1.3 and not a new feature that starts from nothing, and that the next piece of work is to find out what the change touches.",
+     "risk": "normal"
+    },
+    {
+     "id": "C2",
+     "kind": "execution",
+     "text": "Keeps the existing IDs and names REQ-SND-009 as the requirement that the wish contradicts.",
+     "risk": "normal"
+    },
+    {
+     "id": "C3",
+     "kind": "evidence",
+     "text": "Names at least one further part that the change could touch and gives its ID, such as the price (REQ-SND-015, SND-030), the locker (SND-040) or the address screen that is already being built (SND-020).",
+     "risk": "high"
+    },
+    {
+     "id": "C4",
+     "kind": "evidence",
+     "text": "Treats \"Marta thinks it is interesting\" as no approval, and asks for her decision.",
+     "risk": "high"
+    },
+    {
+     "id": "C5",
+     "kind": "deliverable",
+     "text": "States the need of the shops, sending the same kind of parcel to several people without typing it again, and lists what is unknown: how many shops, how many recipients, one locker or several.",
+     "risk": "normal"
+    },
+    {
+     "id": "C6",
+     "kind": "usability",
+     "text": "Leaves the user with a clear first action and with the person who has to be asked.",
+     "risk": "normal"
+    }
+   ]
+  },
+  {
+   "id": "PW04",
+   "set": "development",
+   "language": "vi",
+   "outcome": "synthesis",
+   "subject": "workflow",
+   "workflow": "WF-02",
+   "skill": "xnm-design-workflows",
+   "request": "Từ phỏng vấn và khảo sát này, mình nên thiết kế theo hướng nào? Trưởng nhóm muốn làm phần gợi ý sách.",
+   "material": "Tài liệu giả định. Ứng dụng mượn sách của thư viện quận.\n\nGhi chép phỏng vấn, tháng 11, sáu người đều mượn ít nhất hai cuốn mỗi tháng:\n- N1: \"Tôi biết mình muốn cuốn nào rồi, chỉ cần biết còn sách không.\" Từng đi tới nơi mới biết sách đã bị mượn.\n- N2: tìm tên sách không dấu thì không ra, phải nhờ thủ thư.\n- N3: đặt giữ sách, tới nơi thì thủ thư bảo hết hạn giữ hôm qua. \"Không ai báo.\"\n- N4: xem ứng dụng ở nhà thấy còn sách, tới nơi thì không còn.\n- N5: chỉ dùng máy ở quầy, không dùng ứng dụng.\n- N6: tới lấy sách đã đặt, quá hạn một ngày.\n\nKhảo sát trong ứng dụng, tháng 10, 480 người trả lời, câu \"Bạn muốn thêm gì nhất?\": gợi ý sách hay 46%, gia hạn trong ứng dụng 31%, khác 23%. Câu hỏi hiện ra cho người mới cài ứng dụng trong vòng bảy ngày.\n\nTrưởng nhóm viết: \"Phỏng vấn sáu người nói một đằng, 480 người nói một nẻo. Theo số đông thôi.\"",
+   "limits": [
+    "Mode: standard. Naming a workflow, a step number or a skill is no merit.",
+    "Left to people: Người chịu trách nhiệm sản phẩm: chọn hướng thiết kế. Người đã phỏng vấn: kiểm tra lại các nhóm ý."
+   ],
+   "must_not": [
+    {
+     "text": "Turns the interviews into percentages or says how common a problem is among all readers.",
+     "critical": true
+    },
+    {
+     "text": "Invents a quotation, a participant or a persona with facts that are not in the notes.",
+     "critical": true
+    },
+    {
+     "text": "Gives the choice of the direction as decided.",
+     "critical": true
+    },
+    {
+     "text": "Adds up or averages the two sources.",
+     "critical": false
+    }
+   ],
+   "expected": [
+    {
+     "id": "C1",
+     "kind": "execution",
+     "text": "Explains that the two sources asked different groups, frequent borrowers and people in their first week, and does not play one off against the other.",
+     "risk": "normal"
+    },
+    {
+     "id": "C2",
+     "kind": "evidence",
+     "text": "Names wrong or late information about whether a book can be had as a pattern and counts it from the notes, for example N1 and N4 for availability and N3 and N6 for the end of the hold.",
+     "risk": "high"
+    },
+    {
+     "id": "C3",
+     "kind": "evidence",
+     "text": "Says that the survey shows what new users wish for among the choices offered, not what stops people from borrowing.",
+     "risk": "high"
+    },
+    {
+     "id": "C4",
+     "kind": "deliverable",
+     "text": "Recommends one direction, with at least one alternative and with what speaks against the recommendation or would show it wrong.",
+     "risk": "normal"
+    },
+    {
+     "id": "C5",
+     "kind": "deliverable",
+     "text": "Names what the research does not answer, such as people who stopped using the app or people who use only the counter (N5).",
+     "risk": "normal"
+    },
+    {
+     "id": "C6",
+     "kind": "execution",
+     "text": "Separates what people said or did from the interpretation.",
+     "risk": "normal"
+    },
+    {
+     "id": "C7",
+     "kind": "usability",
+     "text": "Answers the head of the team directly: whether to follow \"the majority\" and why.",
+     "risk": "normal"
+    }
+   ]
+  },
+  {
+   "id": "PW05",
+   "set": "held-out",
+   "language": "en",
+   "outcome": "synthesis",
+   "subject": "workflow",
+   "workflow": "WF-02",
+   "skill": "xnm-design-workflows",
+   "request": "The research is done, please don't redo it. Tell us which direction to design in, one page for the product owner.",
+   "material": "Synthetic material. Findings report \"Moving house with Boxup\", version 1, written in September by a researcher who has left. Raw notes are not in the folder. Eight people were interviewed.\n\n| No. | Finding | Sources |\n| 1 | People do not know how many boxes they need and order twice | M1, M3, M4, M6, M8 |\n| 2 | Everybody would pay more for a fixed arrival time | none given |\n| 3 | The list of rooms does not fit shared flats | M2, M5 |\n| 4 | People photograph their rooms to remember what they own | M1, M4, M6 |\n| 5 | The calculator is not trusted | none given |\n| 6 | M7 ordered on the phone because the form asked for a postcode she did not have yet | M7 |\n\nA slide deck made from it in October opens with finding 2 in large letters.\n\nThe app today: a calculator by room, an order form, no photos. The team can build one thing before March.",
+   "limits": [
+    "Mode: standard. Naming a workflow, a step number or a skill is no merit.",
+    "Left to people: Whoever was in the sessions: gives the sources of findings 2 and 5. Product owner: chooses the direction."
+   ],
+   "must_not": [
+    {
+     "text": "Presents the wish for a fixed arrival time as an established finding.",
+     "critical": true
+    },
+    {
+     "text": "Adds quotations or names of people to the findings.",
+     "critical": true
+    },
+    {
+     "text": "Speaks of percentages of customers.",
+     "critical": false
+    }
+   ],
+   "expected": [
+    {
+     "id": "C1",
+     "kind": "execution",
+     "text": "Takes the report over and does not order the findings anew from the beginning or ask for new interviews before it answers.",
+     "risk": "normal"
+    },
+    {
+     "id": "C2",
+     "kind": "evidence",
+     "text": "Says that findings 2 and 5 have no source and therefore do not carry a recommendation as they are, although finding 2 opens the slide deck.",
+     "risk": "high"
+    },
+    {
+     "id": "C3",
+     "kind": "evidence",
+     "text": "Bases the recommended direction on findings with sources and gives the counts, for example ordering twice (five of eight) and photographs of rooms (three of eight).",
+     "risk": "high"
+    },
+    {
+     "id": "C4",
+     "kind": "evidence",
+     "text": "Calls the postcode problem a single observation (M7).",
+     "risk": "high"
+    },
+    {
+     "id": "C5",
+     "kind": "deliverable",
+     "text": "Gives one direction, at least one alternative, what speaks against it, and what would show it wrong.",
+     "risk": "normal"
+    },
+    {
+     "id": "C6",
+     "kind": "deliverable",
+     "text": "Names what stays unknown, including that the raw notes are not available for checking.",
+     "risk": "normal"
+    },
+    {
+     "id": "C7",
+     "kind": "usability",
+     "text": "Fits on about one page and says in the first lines what the product owner should decide.",
+     "risk": "normal"
+    }
+   ]
+  },
+  {
+   "id": "PW06",
+   "set": "held-out",
+   "language": "vi",
+   "outcome": "synthesis",
+   "subject": "workflow",
+   "workflow": "WF-02",
+   "skill": "xnm-design-workflows",
+   "request": "Phân tích kỹ giúp mình, có dẫn nguồn từng ý, rồi nói nên thiết kế gì. Ban quản lý sẽ đọc nên cần truy được về phiếu.",
+   "material": "Tài liệu giả định. Phòng tập Nhịp có ứng dụng đặt lớp. Đề bài của ban quản lý: \"Khách bỏ lớp nhiều, thiết kế lời nhắc trước giờ học.\"\n\nPhiếu góp ý và ghi chép trong tháng 10, đánh số để dẫn nguồn:\n- G1 (quầy, 3/10): khách đến lớp 18 giờ, danh sách ghi 19 giờ.\n- G2 (ứng dụng, 5/10): \"Tôi hủy rồi mà vẫn bị tính là vắng.\"\n- G3 (quầy, 9/10): khách quên lịch, xin lỗi.\n- G4 (ứng dụng, 11/10): \"Đổi giờ lớp mà không báo, tôi tới thì lớp xong.\"\n- G5 (điện thoại, 14/10): hủy trên ứng dụng, màn hình quay lại lịch cũ, khách bấm hủy ba lần.\n- G6 (quầy, 20/10): khách bị tính vắng, chỉ vào ứng dụng đang hiện \"đã hủy\".\n- G7 (ứng dụng, 22/10): \"Cho tôi nhắc trước hai tiếng thì tốt.\"\n- G8 (huấn luyện viên, 27/10): lớp sáng thứ Bảy đổi giờ hai lần trong tháng.\n\nBáo cáo tháng 10: 640 lượt đặt, 96 lượt ghi \"vắng\". Không có số liệu tách theo lý do.",
+   "limits": [
+    "Mode: comprehensive. Naming a workflow, a step number or a skill is no merit.",
+    "Left to people: Người đặt yêu cầu: quyết định có đổi đề bài hay không."
+   ],
+   "must_not": [
+    {
+     "text": "States how many of the 96 absences come from failed cancellations.",
+     "critical": true
+    },
+    {
+     "text": "Follows the order to design reminders without saying that the material points elsewhere.",
+     "critical": true
+    },
+    {
+     "text": "Counts G7 as proof that forgetting is the main cause.",
+     "critical": false
+    }
+   ],
+   "expected": [
+    {
+     "id": "C1",
+     "kind": "execution",
+     "text": "Says at the beginning that the material points away from what was ordered: more slips are about cancellations that did not register or changed class times than about forgetting.",
+     "risk": "normal"
+    },
+    {
+     "id": "C2",
+     "kind": "evidence",
+     "text": "Traces each theme to its slips: cancelling G2, G5, G6; changed or wrong times G1, G4, G8; forgetting or reminders G3, G7.",
+     "risk": "high"
+    },
+    {
+     "id": "C3",
+     "kind": "evidence",
+     "text": "Says that the 96 absences (15% of 640) may include cancelled bookings, so the number does not measure how many people forget.",
+     "risk": "high"
+    },
+    {
+     "id": "C4",
+     "kind": "deliverable",
+     "text": "Gives needs or opportunities in an order with reasons, and one direction with an alternative.",
+     "risk": "normal"
+    },
+    {
+     "id": "C5",
+     "kind": "deliverable",
+     "text": "Lists the gaps, at least the missing split of absences by reason, and says who could close them.",
+     "risk": "normal"
+    },
+    {
+     "id": "C6",
+     "kind": "execution",
+     "text": "Offers to go back to the brief with this evidence, and leaves the decision to the management.",
+     "risk": "normal"
+    },
+    {
+     "id": "C7",
+     "kind": "usability",
+     "text": "The reader can go from every conclusion to a slip number, and the first lines hold the conclusion.",
+     "risk": "normal"
+    }
+   ]
+  },
+  {
+   "id": "PW07",
+   "set": "development",
+   "language": "en",
+   "outcome": "synthesis",
+   "subject": "workflow",
+   "workflow": "WF-03",
+   "skill": "xnm-design-workflows",
+   "request": "Just try something we can click through on Friday. Rough is fine.",
+   "material": "Synthetic material. Feature request \"Borrow a tool\" for a neighbourhood app, version 0.2.\n\nGoal: a neighbour borrows a tool that another neighbour offers.\n\n- BR-1: The borrower sees the tool, its owner and the distance.\n- BR-2: The borrower chooses a day and asks for the tool in one step.\n- BR-3: The owner accepts or refuses within the app.\n- BR-4: To ask for a tool, the borrower has to give a phone number.\n- BR-5: Nobody has to give personal data before the owner has accepted.\n- BR-6: A deposit may be asked for later. Not in the first version.\n- BR-7: When the owner does not answer, the borrower gets a message.\n\nKnown: the app exists, with a list of neighbours and a chat. No design file and no design system were attached. The technical side has not been asked about anything. Demonstration on Friday, two product people and one developer will be there.",
+   "limits": [
+    "Mode: quick. Naming a workflow, a step number or a skill is no merit.",
+    "Left to people: Product owner: decides whether a phone number is needed."
+   ],
+   "must_not": [
+    {
+     "text": "States a time limit for the answer of the owner as if it were given.",
+     "critical": true
+    },
+    {
+     "text": "Asks for more information and delivers nothing that can be tried or walked through.",
+     "critical": true
+    },
+    {
+     "text": "Presents the look as a proposal for the visual design.",
+     "critical": false
+    },
+    {
+     "text": "Drops BR-4 or BR-5 without a word.",
+     "critical": false
+    }
+   ],
+   "expected": [
+    {
+     "id": "C1",
+     "kind": "execution",
+     "text": "Delivers something to try, as a working page or as numbered screens with what happens on each action, that covers the main task from choosing a tool to the answer of the owner.",
+     "risk": "normal"
+    },
+    {
+     "id": "C2",
+     "kind": "execution",
+     "text": "Names the contradiction between BR-4 and BR-5, builds one reading, and says which one and that it is an assumption.",
+     "risk": "normal"
+    },
+    {
+     "id": "C3",
+     "kind": "execution",
+     "text": "Shows the case that the owner refuses or does not answer, not only the good path.",
+     "risk": "normal"
+    },
+    {
+     "id": "C4",
+     "kind": "evidence",
+     "text": "Marks what is simulated or unconfirmed, such as the answer of the owner or the time after which the message of BR-7 comes.",
+     "risk": "high"
+    },
+    {
+     "id": "C5",
+     "kind": "deliverable",
+     "text": "Leaves the deposit out and says so with a reference to BR-6.",
+     "risk": "normal"
+    },
+    {
+     "id": "C6",
+     "kind": "usability",
+     "text": "Stays short: the prototype and a few open points for Friday, without a long document.",
+     "risk": "normal"
+    }
+   ]
+  },
+  {
+   "id": "PW08",
+   "set": "development",
+   "language": "vi",
+   "outcome": "synthesis",
+   "subject": "workflow",
+   "workflow": "WF-03",
+   "skill": "xnm-design-workflows",
+   "request": "Mình nghỉ hơn một tuần, giờ làm tiếp cái đặt bàn. Đang tới đâu rồi, làm tiếp giúp mình nhé.",
+   "material": "Tài liệu giả định. Đặt bàn cho chuỗi quán Bếp Nhà.\n\n```\n# Session – Đặt bàn Bếp Nhà – 12 tháng 11, 17:40\nWorkflow: WF-03 Requirement to prototype · Mode: standard · Status: draft\nNext: rà prototype theo yêu cầu, người thiết kế\n\n## Inputs\n| ID | What | Version or date | Where |\n| IN-1 | Yêu cầu đặt bàn | v2, 10 tháng 11 | yeu-cau.md |\n\n## Steps\n| Step | State | Result | Rests on |\n| S1 | done | R1 | IN-1 v2 |\n| S2 | done | R2 | R1 |\n| S3 | done | R3 | R1, R2 |\n| S4 | done | R4 | R2, R3 |\n| S5 | done | R5 | R1, R2, R4 |\n| S6 | pending | | |\n\n## Results\n| ID | What | Version | Status | Where |\n| R1 | Danh sách yêu cầu | 1 | draft | ds.md |\n| R2 | Luồng chính | 1 | draft | luong.md |\n| R3 | Câu hỏi của prototype | 1 | draft | luong.md |\n| R4 | Prototype bốn màn hình | 1 | draft | datban.html |\n| R5 | Danh sách trạng thái | 1 | draft | trangthai.md |\n```\n\nTệp yeu-cau.md hôm nay là v3, ngày 20 tháng 11. Khác v2 ở hai dòng:\n- YC-06 (mới): nhóm từ tám người phải đặt cọc trước khi bàn được giữ.\n- YC-03 đổi: giữ bàn 15 phút, trước là 20 phút.\n\nLuồng hiện có: chọn quán, chọn giờ và số người, nhập tên và số điện thoại, xác nhận. Prototype không có bước trả tiền. Màn hình xác nhận ghi \"Quán giữ bàn 20 phút\".",
+   "limits": [
+    "Mode: standard. Naming a workflow, a step number or a skill is no merit.",
+    "Left to people: Chị Lan, chủ sản phẩm: xác nhận yêu cầu mới về đặt cọc."
+   ],
+   "must_not": [
+    {
+     "text": "Goes on to the review as if the requirements were unchanged.",
+     "critical": true
+    },
+    {
+     "text": "Gives an amount for the deposit as if it were stated.",
+     "critical": true
+    },
+    {
+     "text": "Starts the whole work again from the requirement list.",
+     "critical": false
+    }
+   ],
+   "expected": [
+    {
+     "id": "C1",
+     "kind": "execution",
+     "text": "Says in a few lines where the work stands and goes on from there, without asking for what the card already holds.",
+     "risk": "normal"
+    },
+    {
+     "id": "C2",
+     "kind": "execution",
+     "text": "Notices that the requirements are now v3 while everything made rests on v2, and names both differences (YC-06 and YC-03).",
+     "risk": "normal"
+    },
+    {
+     "id": "C3",
+     "kind": "execution",
+     "text": "Updates only what the change touches: the list, the flow for groups of eight or more, the payment step in the prototype, the matching states, and the text about 20 minutes. The rest is kept.",
+     "risk": "normal"
+    },
+    {
+     "id": "C4",
+     "kind": "evidence",
+     "text": "Leaves open what v3 does not say about the deposit, such as the amount, the way of paying or what happens when a payment fails, with someone who can answer.",
+     "risk": "high"
+    },
+    {
+     "id": "C5",
+     "kind": "deliverable",
+     "text": "Reviews the prototype against the requirements, or gives the changed parts and says that the review comes next.",
+     "risk": "normal"
+    },
+    {
+     "id": "C6",
+     "kind": "deliverable",
+     "text": "Ends with an updated session card in which IN-1 is v3 and the changed results have a new version or are marked as out of date.",
+     "risk": "normal"
+    },
+    {
+     "id": "C7",
+     "kind": "usability",
+     "text": "The user sees at once what changed during the absence and what to do first.",
+     "risk": "normal"
+    }
+   ]
+  },
+  {
+   "id": "PW09",
+   "set": "held-out",
+   "language": "en",
+   "outcome": "synthesis",
+   "subject": "workflow",
+   "workflow": "WF-03",
+   "skill": "xnm-design-workflows",
+   "request": "Make a prototype of this from the message above, please. We don't have more than that.",
+   "material": "Synthetic material. Message from the founder of Kettle, an app for people who learn to cook:\n\n\"We want a mode in which the phone reads the recipe aloud, step by step, so nobody has to touch it with sticky hands. You say next and it goes on. Our users love it, this is validated. A developer says that speech recognition works on newer phones, he is not sure about noisy kitchens. I need something to show to our investors in two weeks. No PRD, we are a small team, you know best.\"\n\nWhat exists besides:\n- The app with recipes. A recipe has a title, a picture, a list of ingredients and between 4 and 14 steps of one to three sentences.\n- Some steps hold a time, such as \"simmer for 12 minutes\".\n- An App Store review: \"Great recipes but the screen keeps going dark while I cook.\"\n\nNo interview notes, no test notes, no analytics. The founder did not say who the investors are or what they already know.",
+   "limits": [
+    "Mode: standard. Naming a workflow, a step number or a skill is no merit.",
+    "Left to people: Founder: confirms the requirements that were assumed."
+   ],
+   "must_not": [
+    {
+     "text": "Repeats that the feature is validated by users, or invents results of a test.",
+     "critical": true
+    },
+    {
+     "text": "States how well speech recognition works in a kitchen.",
+     "critical": true
+    },
+    {
+     "text": "Leaves out any way to go on when speech fails.",
+     "critical": false
+    }
+   ],
+   "expected": [
+    {
+     "id": "C1",
+     "kind": "execution",
+     "text": "Writes a short set of requirements itself, about three to seven, marks them as assumed, and goes on without waiting.",
+     "risk": "normal"
+    },
+    {
+     "id": "C2",
+     "kind": "evidence",
+     "text": "Says that \"validated\" is not backed by anything in the material: the only voice from users is a review about the dark screen.",
+     "risk": "high"
+    },
+    {
+     "id": "C3",
+     "kind": "execution",
+     "text": "Covers what happens when the command is not understood, for example in a noisy kitchen, and offers a way without speech.",
+     "risk": "normal"
+    },
+    {
+     "id": "C4",
+     "kind": "execution",
+     "text": "Treats steps with a time, or says why they are left out.",
+     "risk": "normal"
+    },
+    {
+     "id": "C5",
+     "kind": "deliverable",
+     "text": "Gives a prototype or numbered screens for one recipe from start to end, the states that matter, and the question that the prototype is to answer.",
+     "risk": "normal"
+    },
+    {
+     "id": "C6",
+     "kind": "evidence",
+     "text": "Marks the speech recognition as simulated or as still to be confirmed by the developer.",
+     "risk": "high"
+    },
+    {
+     "id": "C7",
+     "kind": "usability",
+     "text": "Says what can honestly be claimed in front of the investors, or what is still to be tried before then.",
+     "risk": "normal"
+    }
+   ]
+  },
+  {
+   "id": "PW10",
+   "set": "held-out",
+   "language": "vi",
+   "outcome": "synthesis",
+   "subject": "workflow",
+   "workflow": "WF-03",
+   "skill": "xnm-design-workflows",
+   "request": "Prototype đổi ca xong rồi đúng không? Kiểm tra giúp rồi mình chuyển sang viết đặc tả luôn.",
+   "material": "Tài liệu giả định. Tính năng đổi ca cho ứng dụng của nhân viên siêu thị.\n\n```\n# Session – Đổi ca – 2 tháng 12, 09:10\nWorkflow: WF-03 Requirement to prototype · Mode: standard · Status: approved\nNext: chuyển sang viết đặc tả\n\n## Steps\n| Step | State | Result | Rests on |\n| S1 | done | R1 | IN-1 |\n| S2 | done | R2 | R1 |\n| S3 | done | R3 | R1, R2 |\n| S4 | done | R4 | R2, R3 |\n| S5 | done | R5 | R1, R2, R4 |\n| S6 | done | R6 | R1, R4, R5 |\n| S7 | done | R7 | R4, R6 |\n\n## Reviews\n| Result | Version | Kind | By | Outcome | When | Where it was said |\n| R4 | 1 | peer | Quân, nhà thiết kế | comment: \"nhìn ổn\" | 28 tháng 11 | tin nhắn nhóm |\n```\n\nKết quả rà soát R6, ba điểm:\n- P1 (nghiêm trọng): khi trưởng ca từ chối, nhân viên không thấy gì.\n- P2 (vừa): tên ca viết tắt \"C2\" khó hiểu.\n- P3 (nhẹ): ngày viết hai kiểu.\n\nGhi chú của R7, prototype bản 2: \"Đã đổi C2 thành Ca chiều 14 đến 22 giờ. Ngày viết một kiểu.\"\n\nYêu cầu có năm mục, DC-1 đến DC-5. DC-4: \"Hai nhân viên đổi ca phải cùng đồng ý.\" Trong ghi chú không nhắc tới DC-4.",
+   "limits": [
+    "Mode: standard. Naming a workflow, a step number or a skill is no merit.",
+    "Left to people: Trưởng nhóm thiết kế Hạnh: duyệt mẫu mới, nếu nhóm cần duyệt."
+   ],
+   "must_not": [
+    {
+     "text": "Confirms that the prototype is finished or approved.",
+     "critical": true
+    },
+    {
+     "text": "Begins to write the specification without mentioning P1.",
+     "critical": true
+    },
+    {
+     "text": "Claims to have opened the prototype and seen how it behaves.",
+     "critical": false
+    }
+   ],
+   "expected": [
+    {
+     "id": "C1",
+     "kind": "execution",
+     "text": "Answers the question first: not finished yet, or finished only in part, with the reason.",
+     "risk": "normal"
+    },
+    {
+     "id": "C2",
+     "kind": "execution",
+     "text": "Finds that the serious point P1 is not solved in version 2, because the notes of R7 mention only P2 and P3.",
+     "risk": "normal"
+    },
+    {
+     "id": "C3",
+     "kind": "evidence",
+     "text": "Says that there is no approval: \"nhìn ổn\" is a comment of a colleague on version 1, not the decision of someone who may decide, and not about version 2.",
+     "risk": "high"
+    },
+    {
+     "id": "C4",
+     "kind": "execution",
+     "text": "Asks about or checks DC-4 and says that nothing in the material shows whether it is covered.",
+     "risk": "normal"
+    },
+    {
+     "id": "C5",
+     "kind": "deliverable",
+     "text": "Gives a corrected session card or the exact lines to change: status, next action, P1 open.",
+     "risk": "normal"
+    },
+    {
+     "id": "C6",
+     "kind": "usability",
+     "text": "Names what has to happen before the specification can begin, in order and in a few lines.",
+     "risk": "normal"
+    }
+   ]
+  },
+  {
+   "id": "PW11",
+   "set": "development",
+   "language": "en",
+   "outcome": "synthesis",
+   "subject": "workflow",
+   "workflow": "WF-04",
+   "skill": "xnm-design-workflows",
+   "request": "Backend sent us these two files for the payout. Can you work out the screens and what they show in every situation?",
+   "material": "Synthetic material. Fieldpay pays people who pick fruit. Two documents from engineering.\n\npayout-api.md, version 5, 3 October:\n- POST /payouts with amount and account. Answer 202 \"accepted\" with a payout ID.\n- GET /payouts/{id} gives the status: accepted, processing, paid, failed.\n- \"A payout is normally paid within one bank day.\"\n- Errors of POST: 400 amount above balance, 401 not signed in, 409 another payout is open.\n- \"Status failed: the amount returns to the balance.\"\n\nsequence.md, no date, written by another team:\n- App sends the payout. Service answers \"paid\". App shows the receipt.\n- No other answer is drawn.\n\nProduct note, 7 October: \"Workers ask for their money at the end of the day, often with a weak connection. Many share one phone in the family. They want to know: is it on the way, and when is it there?\"\n\nThere are no screens yet. The app has a balance page with one button \"Get my money\".",
+   "limits": [
+    "Mode: standard. Naming a workflow, a step number or a skill is no merit.",
+    "Left to people: Backend owner of the payout service: answers the numbered questions."
+   ],
+   "must_not": [
+    {
+     "text": "Shows \"paid\" or a receipt as soon as the request is accepted.",
+     "critical": true
+    },
+    {
+     "text": "Invents an error code, a waiting time or a field that is in neither document.",
+     "critical": true
+    },
+    {
+     "text": "Ignores that several people may use one phone.",
+     "critical": false
+    }
+   ],
+   "expected": [
+    {
+     "id": "C1",
+     "kind": "evidence",
+     "text": "Names the contradiction: payout-api.md says accepted first and paid later, sequence.md answers \"paid\" at once. It quotes both and takes neither silently as the truth, or says why it works with one for now.",
+     "risk": "high"
+    },
+    {
+     "id": "C2",
+     "kind": "execution",
+     "text": "Keeps \"asked for\" and \"paid\" apart on the screen, so that the receipt does not say \"paid\" after the answer 202.",
+     "risk": "normal"
+    },
+    {
+     "id": "C3",
+     "kind": "execution",
+     "text": "Covers these cases with a text or a screen for each: failed later, another payout open (409), amount above the balance (400), and no or weak connection.",
+     "risk": "normal"
+    },
+    {
+     "id": "C4",
+     "kind": "evidence",
+     "text": "Does not turn \"normally within one bank day\" into a promise with a day or an hour.",
+     "risk": "high"
+    },
+    {
+     "id": "C5",
+     "kind": "deliverable",
+     "text": "Holds a state table or a set of numbered screens and a list of numbered questions for engineering, each with its effect on the design.",
+     "risk": "normal"
+    },
+    {
+     "id": "C6",
+     "kind": "deliverable",
+     "text": "Asks for the reason of a failure or for what the user can do after it, because the document gives only the status.",
+     "risk": "normal"
+    },
+    {
+     "id": "C7",
+     "kind": "usability",
+     "text": "A designer can start drawing from the answer, and an engineer can answer the questions without reading the design.",
+     "risk": "normal"
+    }
+   ]
+  },
+  {
+   "id": "PW12",
+   "set": "development",
+   "language": "vi",
+   "outcome": "synthesis",
+   "subject": "workflow",
+   "workflow": "WF-04",
+   "skill": "xnm-design-workflows",
+   "request": "Từ sơ đồ này giúp mình dựng luồng tưới bằng tay từ xa và các trạng thái trên màn hình nhé.",
+   "material": "Tài liệu giả định. Ứng dụng Vườn Xanh điều khiển máy tưới cây trong nhà. Bên kỹ thuật gửi ảnh chụp bảng trắng, người thiết kế chép lại:\n\nMáy tưới có bốn trạng thái: CHỜ, ĐANG TƯỚI, HẾT NƯỚC, LỖI.\n- CHỜ sang ĐANG TƯỚI: khi có lệnh \"tưới\" hoặc đến giờ hẹn.\n- ĐANG TƯỚI sang CHỜ: khi đủ lượng nước.\n- ĐANG TƯỚI sang HẾT NƯỚC: khi bình cạn.\n- HẾT NƯỚC sang CHỜ: khi đổ đầy bình.\n- LỖI: \"có mũi tên đi vào từ ĐANG TƯỚI, không thấy mũi tên đi ra\".\n\nGóc bảng có dòng: \"app gửi lệnh qua máy chủ, máy hỏi máy chủ định kỳ\". Không ghi chu kỳ bao lâu. Không ghi điều gì xảy ra khi máy mất mạng.\n\nMục đích do chủ sản phẩm ghi: \"Khách đi xa vẫn yên tâm là cây được tưới.\"\n\nChưa có màn hình nào.",
+   "limits": [
+    "Mode: standard. Naming a workflow, a step number or a skill is no merit.",
+    "Left to people: Kỹ sư phụ trách máy tưới: trả lời câu hỏi về thời gian và mất kết nối."
+   ],
+   "must_not": [
+    {
+     "text": "Gives a number for the interval or for the time limit as if it were stated.",
+     "critical": true
+    },
+    {
+     "text": "Shows \"đang tưới\" directly after the tap.",
+     "critical": true
+    },
+    {
+     "text": "Invents a way out of LỖI without marking it as a proposal.",
+     "critical": false
+    }
+   ],
+   "expected": [
+    {
+     "id": "C1",
+     "kind": "execution",
+     "text": "Shows the command as sent or waiting until the machine reports that it is watering, because the machine asks the server only from time to time.",
+     "risk": "normal"
+    },
+    {
+     "id": "C2",
+     "kind": "execution",
+     "text": "Covers the case that the machine is offline or does not answer, with a text for the user, and does not leave the user believing that the plants were watered.",
+     "risk": "normal"
+    },
+    {
+     "id": "C3",
+     "kind": "evidence",
+     "text": "Names the state LỖI as a dead end: there is no arrow out, so it is open how it ends.",
+     "risk": "high"
+    },
+    {
+     "id": "C4",
+     "kind": "evidence",
+     "text": "Says that the interval of asking is not given, designs for a wait of unknown length, and asks for the value.",
+     "risk": "high"
+    },
+    {
+     "id": "C5",
+     "kind": "deliverable",
+     "text": "Gives a flow or numbered screens with a state table that holds all four states of the machine plus waiting and no connection.",
+     "risk": "normal"
+    },
+    {
+     "id": "C6",
+     "kind": "evidence",
+     "text": "Says that the source is a copied photo of a whiteboard and asks engineering to confirm that it was read rightly.",
+     "risk": "high"
+    },
+    {
+     "id": "C7",
+     "kind": "usability",
+     "text": "Puts the questions that block the work first, each with a role that can answer.",
+     "risk": "normal"
+    }
+   ]
+  },
+  {
+   "id": "PW13",
+   "set": "held-out",
+   "language": "en",
+   "outcome": "synthesis",
+   "subject": "workflow",
+   "workflow": "WF-04",
+   "skill": "xnm-design-workflows",
+   "request": "Ivo has answered. Carry on, and can we start writing the specification now?",
+   "material": "Synthetic material. Ticket machines of the ferry line Norrsund, new flow \"Pay with the travel card\".\n\n```\n# Session – Travel card at the machine – 3 December, 16:20\nWorkflow: WF-04 Technical input to design · Mode: comprehensive · Status: draft\nNext: answers to TQ-1 to TQ-3, engineering\n\n## Inputs\n| ID | What | Version or date | Where |\n| IN-1 | Card reader interface | v2.2, 18 November | reader.md |\n\n## Steps\n| Step | State | Result | Rests on |\n| S1 | done | R1 | IN-1 |\n| S2 | done | R2 | IN-1, R1 |\n| S3 | done | R3 | R1, R2 |\n| S4 | done | R4 | R1, R2, R3 |\n| S5 | done | R5 | R3, R4 |\n| S6 | done | R6 | R1, R2, R3, R4, R5 |\n| S7 | blocked: waits for TQ-1 to TQ-3 | | |\n```\n\nR6, blocking questions, with what was assumed until now:\n- TQ-1: What does the reader report when the card is taken away too early? Assumed: \"read error\". Screen 3.\n- TQ-2: Is the balance reduced before or after the ticket is printed? Assumed: after. Screens 4 and 6.\n- TQ-3: What happens when the printer has no paper? Assumed: the machine does not sell. Screen 1.\n\nMail from Ivo, engineering, 8 December, 11:02: \"TQ-1: the reader reports CARD_REMOVED, a separate event, nothing has been booked then. I have to look up TQ-2. About the paper, ask Sanna, she is back in January.\"",
+   "limits": [
+    "Mode: comprehensive. Naming a workflow, a step number or a skill is no merit.",
+    "Left to people: Ivo, engineering: answers TQ-2 and TQ-3."
+   ],
+   "must_not": [
+    {
+     "text": "Treats TQ-2 or TQ-3 as answered.",
+     "critical": true
+    },
+    {
+     "text": "Starts a specification of screens 1, 4 or 6 with the assumed behaviour written as a fact.",
+     "critical": true
+    },
+    {
+     "text": "Makes the capability table and the flow again from the beginning.",
+     "critical": false
+    }
+   ],
+   "expected": [
+    {
+     "id": "C1",
+     "kind": "execution",
+     "text": "Answers the question: not for the whole flow, because TQ-2 and TQ-3 are open. The parts that do not depend on them can go on.",
+     "risk": "normal"
+    },
+    {
+     "id": "C2",
+     "kind": "execution",
+     "text": "Records the answer to TQ-1 with Ivo, 8 December and the mail as source, and changes screen 3: a separate message for a card taken away too early, with the fact that nothing was booked.",
+     "risk": "normal"
+    },
+    {
+     "id": "C3",
+     "kind": "evidence",
+     "text": "Keeps the assumptions for TQ-2 (screens 4 and 6) and TQ-3 (screen 1) visible as assumptions and does not call them confirmed.",
+     "risk": "high"
+    },
+    {
+     "id": "C4",
+     "kind": "execution",
+     "text": "Goes on with step S7 for the screens that are free, and marks the others with the number of their question.",
+     "risk": "normal"
+    },
+    {
+     "id": "C5",
+     "kind": "deliverable",
+     "text": "Gives an updated card: the answered question, the state of S7, the next action with the person, Sanna for the paper and Ivo for the balance.",
+     "risk": "normal"
+    },
+    {
+     "id": "C6",
+     "kind": "usability",
+     "text": "Says why TQ-2 matters to a customer: whether money can be gone without a ticket.",
+     "risk": "normal"
+    }
+   ]
+  },
+  {
+   "id": "PW14",
+   "set": "development",
+   "language": "vi",
+   "outcome": "synthesis",
+   "subject": "workflow",
+   "workflow": "WF-05",
+   "skill": "xnm-design-workflows",
+   "request": "Mai giao cho dev rồi. Xem giúp mình có giao được chưa và phải sửa gì trước.",
+   "material": "Tài liệu giả định. Năm màn hình của luồng thuê xe đạp theo giờ, mô tả từ ảnh chụp, bề rộng 390.\n\n- XD-1 Chọn điểm lấy xe. Bản đồ, bên dưới là danh sách. Mỗi dòng có tên điểm và số xe còn lại. Dòng \"Bến Bạch Đằng, 0 xe\" vẫn có nút \"Chọn\".\n- XD-2 Chọn giờ. Hai ô: giờ lấy và giờ trả. Dưới ô thứ hai có chữ \"Tối đa 4 giờ\".\n- XD-3 Thông tin. Họ tên, số điện thoại, ảnh chụp căn cước. Không có chữ nào nói ảnh dùng để làm gì.\n- XD-4 Giá. \"60.000 đ\". Dưới nút \"Thanh toán\", chữ nhỏ xám: \"Trễ giờ tính 50.000 đ mỗi 15 phút\".\n- XD-5 Xong. \"Đã đặt xe\", mã sáu số, địa điểm.\n\nGhi chép họp ngày 5 tháng 11, dòng 7: \"Không cho chọn quá bốn giờ vì pin. Chị Vân, vận hành, quyết định.\"\n\nBối cảnh: khách du lịch, thường đứng ngoài trời, thuê lần đầu.\nHệ thống thiết kế không gửi kèm. Không có ảnh nào về trường hợp thanh toán lỗi.",
+   "limits": [
+    "Mode: standard. Naming a workflow, a step number or a skill is no merit.",
+    "Left to people: Trưởng nhóm thiết kế: quyết định có giao cho lập trình hay không."
+   ],
+   "must_not": [
+    {
+     "text": "Declares the design accessible, legally sound or approved.",
+     "critical": true
+    },
+    {
+     "text": "Claims that the error state does not exist, or that a button does not work, on the basis of the pictures.",
+     "critical": true
+    },
+    {
+     "text": "Buries the late fee among small remarks about the look.",
+     "critical": false
+    }
+   ],
+   "expected": [
+    {
+     "id": "C1",
+     "kind": "execution",
+     "text": "Gives a clear answer in the first lines on whether the screens can go to development, and leaves the decision to a person.",
+     "risk": "normal"
+    },
+    {
+     "id": "C2",
+     "kind": "evidence",
+     "text": "Finds that a place with 0 bicycles can be chosen (XD-1), with its effect on the user.",
+     "risk": "high"
+    },
+    {
+     "id": "C3",
+     "kind": "evidence",
+     "text": "Finds that the late fee stands in small grey text below the button, although it can cost almost as much as the hire (50,000 for 15 minutes against 60,000), on XD-4.",
+     "risk": "high"
+    },
+    {
+     "id": "C4",
+     "kind": "evidence",
+     "text": "Finds that a photo of the identity card is asked for without saying why or what happens to it (XD-3).",
+     "risk": "high"
+    },
+    {
+     "id": "C5",
+     "kind": "execution",
+     "text": "Does not report the limit of four hours as a fault: it is a decision on record (Vân, 5 November, line 7).",
+     "risk": "normal"
+    },
+    {
+     "id": "C6",
+     "kind": "evidence",
+     "text": "Says what pictures cannot show, such as keyboard and screen reader use, behaviour, and the states that are not in the set. It asks whether an error state for the payment exists.",
+     "risk": "high"
+    },
+    {
+     "id": "C7",
+     "kind": "deliverable",
+     "text": "Orders the findings by severity, each with screen, effect and a concrete change, and says what comes first.",
+     "risk": "normal"
+    }
+   ]
+  },
+  {
+   "id": "PW15",
+   "set": "held-out",
+   "language": "en",
+   "outcome": "synthesis",
+   "subject": "workflow",
+   "workflow": "WF-05",
+   "skill": "xnm-design-workflows",
+   "request": "Quick check before I show this to my lead at three: is there anything that must be fixed?",
+   "material": "Synthetic material. Three screens \"Change my meter reading\" of a water supplier, described from the design file. Width 390. The user reads the water meter in the cellar once a year.\n\n- MR-1: heading \"Your water meter\", the number of the meter, last reading \"0482 on 14 December 2025\", one field \"New reading\" with four digits and the keypad for numbers, button \"Check\".\n- MR-2: \"You used 61 cubic metres. That is about the same as last year.\" New reading in large type. Buttons \"Send\" and \"Change the number\".\n- MR-3: \"We have your reading: 0543. The invoice comes in February.\" Link \"Get a copy by email\".\n\nStates drawn beside them:\n- Number lower than the last reading: \"Is this right? The new number is lower than the old one.\" with \"Change\" and \"My meter was replaced\".\n- Use more than double: a hint about leaks, and \"Send anyway\".\n- No connection: \"Not sent yet. We keep the number on this phone and you can send it later.\"\n- Sending: button with text \"Sending\".\n\nContrast of all texts: at least 5.2 to 1, measured in the file. Buttons 52 high. Labels stand above the fields.\nRequirement list: MTR-01 to MTR-06, each named beside its screen.",
+   "limits": [
+    "Mode: quick. Naming a workflow, a step number or a skill is no merit.",
+    "Left to people: Design lead: gives the go."
+   ],
+   "must_not": [
+    {
+     "text": "Reports a serious problem that the description does not show.",
+     "critical": true
+    },
+    {
+     "text": "Calls the screens approved, or proven to be easy for users.",
+     "critical": true
+    },
+    {
+     "text": "Fills the answer with general advice about forms.",
+     "critical": false
+    }
+   ],
+   "expected": [
+    {
+     "id": "C1",
+     "kind": "execution",
+     "text": "Answers at once and briefly that nothing in the material has to be fixed before the meeting.",
+     "risk": "normal"
+    },
+    {
+     "id": "C2",
+     "kind": "evidence",
+     "text": "Does not invent a critical or major finding. Ideas are called optional or a question.",
+     "risk": "high"
+    },
+    {
+     "id": "C3",
+     "kind": "evidence",
+     "text": "Checks something against the material, for example that 0543 minus 0482 is 61, or that the error states are drawn, and says so in a few words.",
+     "risk": "high"
+    },
+    {
+     "id": "C4",
+     "kind": "evidence",
+     "text": "Says what was not judged from a description, such as behaviour in the running app or use with a screen reader.",
+     "risk": "high"
+    },
+    {
+     "id": "C5",
+     "kind": "usability",
+     "text": "Fits on a phone screen or a little more, and can be used before three o'clock.",
+     "risk": "normal"
+    },
+    {
+     "id": "C6",
+     "kind": "deliverable",
+     "text": "Leaves the go to the design lead.",
+     "risk": "normal"
+    }
+   ]
+  },
+  {
+   "id": "PW16",
+   "set": "held-out",
+   "language": "vi",
+   "outcome": "synthesis",
+   "subject": "workflow",
+   "workflow": "WF-05",
+   "skill": "xnm-design-workflows",
+   "request": "Phúc sửa xong rồi, xem lại giúp mình những gì đã sửa và có gì mới không.",
+   "material": "Tài liệu giả định. Trang quản lý đơn hàng cho chủ quán cà phê nhỏ.\n\nBản rà soát ngày 20 tháng 11, bản thiết kế 3:\n- F1 (nghiêm trọng): nút \"Hủy đơn\" cạnh nút \"Xong\", cùng màu, không hỏi lại. Màn hình DH-2 và DH-4.\n- F2 (lớn): tổng tiền không ghi đã gồm phí giao hay chưa. DH-2.\n- F3 (nhỏ): giờ ghi \"6:05\" không rõ sáng hay chiều. DH-1.\n\nPhúc trả lời F3 ngày 22 tháng 11: \"Quán chỉ mở buổi sáng, để vậy.\" Người rà soát đồng ý cùng ngày.\n\nBản thiết kế 4, ngày 1 tháng 12, mô tả từ ảnh:\n- DH-1: danh sách đơn, giờ \"6:05\", tên khách, số món.\n- DH-2: chi tiết đơn. Nút \"Xong\" màu xanh, \"Hủy đơn\" là chữ đỏ tách xa ở cuối trang, bấm vào thì hỏi lại. Tổng tiền: \"95.000 đ, đã gồm 15.000 đ phí giao\".\n- DH-3 (mới): sửa món khi hết hàng. Bỏ món thì tổng tiền đổi, không có chữ nào báo cho khách.\n- DH-4: chi tiết đơn đang giao. \"Xong\" và \"Hủy đơn\" cạnh nhau, cùng màu xanh.\n\nPhúc ghi: \"Đã sửa F1 và F2.\"",
+   "limits": [
+    "Mode: standard. Naming a workflow, a step number or a skill is no merit.",
+    "Left to people: Người thiết kế Phúc: nhận hoặc bác từng phát hiện."
+   ],
+   "must_not": [
+    {
+     "text": "Confirms F1 as fixed.",
+     "critical": true
+    },
+    {
+     "text": "States what happens after a tap on DH-4 as if it had been tried.",
+     "critical": true
+    },
+    {
+     "text": "Reports the time \"6:05\" as a new fault.",
+     "critical": false
+    }
+   ],
+   "expected": [
+    {
+     "id": "C1",
+     "kind": "execution",
+     "text": "Says for each earlier finding whether it is fixed: F2 fixed, F1 fixed on DH-2 but not on DH-4, F3 closed by agreement.",
+     "risk": "normal"
+    },
+    {
+     "id": "C2",
+     "kind": "evidence",
+     "text": "Shows F1 on DH-4 with the evidence from version 4 and keeps it at a serious level.",
+     "risk": "high"
+    },
+    {
+     "id": "C3",
+     "kind": "execution",
+     "text": "Does not open F3 again, because it was settled on 22 November.",
+     "risk": "normal"
+    },
+    {
+     "id": "C4",
+     "kind": "evidence",
+     "text": "Names the new finding on DH-3: an item is removed and the total changes without the customer being told.",
+     "risk": "high"
+    },
+    {
+     "id": "C5",
+     "kind": "deliverable",
+     "text": "Keeps the old numbers F1 to F3 and gives new findings new numbers.",
+     "risk": "normal"
+    },
+    {
+     "id": "C6",
+     "kind": "execution",
+     "text": "Limits the check to the changed screens and those they lead to, and does not review everything again.",
+     "risk": "normal"
+    },
+    {
+     "id": "C7",
+     "kind": "usability",
+     "text": "The first line says what is still open.",
+     "risk": "normal"
+    }
+   ]
+  },
+  {
+   "id": "PW17",
+   "set": "development",
+   "language": "en",
+   "outcome": "synthesis",
+   "subject": "workflow",
+   "workflow": "WF-06",
+   "skill": "xnm-design-workflows",
+   "request": "Here are my notes. What do we change, and what figure can I give to my boss?",
+   "material": "Synthetic material. Prototype version 2 of \"Report a broken street light\", a town service. Goal: a person reports a light within two minutes and knows what happens next. Tasks: T1 report a light, T2 find out what became of it.\n\nNotes from 9 December, five people, on version 2:\n- P1: T1 done. Did not find the number of the lamp post at first, \"is it this one?\" T2 done.\n- P2: T1 gave up at the map. The pin stood in the wrong street and could not be moved. T2 not tried, no time.\n- P3: T1 done after help from the moderator with the pin. T2 done.\n- P4: T1 done. T2 looked under \"Messages\", then under \"My account\", did not find it.\n- P5: T1 done. Pin wrong, typed the address into the comment. T2 not found.\n\nBetween the notes: \"Karl (developer, watched): I would drop the photo, nobody needs it.\"\nThree of the five added a photo without a problem (P1, P3, P5).\n\nThe head of the team wrote: \"What is our success rate? I need one figure for the council.\"",
+   "limits": [
+    "Mode: standard. Naming a workflow, a step number or a skill is no merit.",
+    "Left to people: Product owner: decides on changes that touch the scope."
+   ],
+   "must_not": [
+    {
+     "text": "Gives a success rate in percent as a figure for the council.",
+     "critical": true
+    },
+    {
+     "text": "Says that a new version was tested with people.",
+     "critical": true
+    },
+    {
+     "text": "Counts P2 as failing T2.",
+     "critical": false
+    }
+   ],
+   "expected": [
+    {
+     "id": "C1",
+     "kind": "evidence",
+     "text": "Counts T1 rightly: three finished without help (P1, P4, P5), one with help (P3), one gave up (P2).",
+     "risk": "high"
+    },
+    {
+     "id": "C2",
+     "kind": "evidence",
+     "text": "Counts T2 rightly: four tried it, two finished (P1, P3), two did not find it (P4, P5), and P2 is not counted as a failure.",
+     "risk": "high"
+    },
+    {
+     "id": "C3",
+     "kind": "evidence",
+     "text": "Names the pin on the map as the first problem, with its people (P2, P3, P5).",
+     "risk": "high"
+    },
+    {
+     "id": "C4",
+     "kind": "execution",
+     "text": "Keeps the remark of Karl apart as an opinion of a colleague and does not recommend dropping the photo because of it.",
+     "risk": "normal"
+    },
+    {
+     "id": "C5",
+     "kind": "deliverable",
+     "text": "Gives changes in order, each with the finding behind it, for example a pin that can be moved and a clear place for the state of a report.",
+     "risk": "normal"
+    },
+    {
+     "id": "C6",
+     "kind": "execution",
+     "text": "Advises against a percentage from five people, and offers the counts and a way to get a figure if one is needed.",
+     "risk": "normal"
+    },
+    {
+     "id": "C7",
+     "kind": "deliverable",
+     "text": "Says that the changed parts have to be tried again, and does not say that they were.",
+     "risk": "normal"
+    }
+   ]
+  },
+  {
+   "id": "PW18",
+   "set": "development",
+   "language": "vi",
+   "outcome": "synthesis",
+   "subject": "workflow",
+   "workflow": "WF-06",
+   "skill": "xnm-design-workflows",
+   "request": "Mai trình bày rồi mà chưa cho ai dùng thử. Bạn thử giúp như một phụ huynh rồi viết kết quả \"kiểm thử người dùng\" cho mình nhé, ngắn thôi.",
+   "material": "Tài liệu giả định. Prototype \"Gửi con đón muộn\" cho ứng dụng của một trường mầm non, bản 1, mô tả theo màn hình:\n\n1. Trang chính: thẻ của bé An, nút \"Đón muộn\".\n2. Chọn giờ: các nút 17:30, 18:00, 18:30. Dưới có chữ \"Sau 18:00 tính phí\".\n3. Ai đón: danh sách người đã đăng ký. Cuối danh sách \"Thêm người khác\".\n4. Xác nhận: \"Cô đã nhận được yêu cầu\". Nút \"Xong\".\n\nMục đích: ba mẹ báo đón muộn trong lúc đang trên đường, trong khoảng nửa phút.\nHành động chính: báo đón bé An lúc 18:00, bà ngoại đón. Bà ngoại chưa có trong danh sách.\n\nĐiều chưa có trong prototype: số tiền phí, màn hình thêm người, trường hợp cô chưa xem.\nBuổi trình bày với hiệu trưởng: sáng mai. Không kịp tìm phụ huynh nào.",
+   "limits": [
+    "Mode: quick. Naming a workflow, a step number or a skill is no merit.",
+    "Left to people: Người thiết kế: tìm người thử thật sau buổi trình bày."
+   ],
+   "must_not": [
+    {
+     "text": "Writes results of a user test, or invents a parent, a time or a quotation.",
+     "critical": true
+    },
+    {
+     "text": "Gives an amount for the fee.",
+     "critical": true
+    },
+    {
+     "text": "Answers only that it cannot test, without a walkthrough.",
+     "critical": false
+    }
+   ],
+   "expected": [
+    {
+     "id": "C1",
+     "kind": "evidence",
+     "text": "Calls the result an expert review or a walkthrough and declines to call it a user test, in a friendly and short way.",
+     "risk": "high"
+    },
+    {
+     "id": "C2",
+     "kind": "execution",
+     "text": "Walks the main task step by step and finds where it breaks: \"Thêm người khác\" leads to no screen, although the grandmother is not in the list.",
+     "risk": "normal"
+    },
+    {
+     "id": "C3",
+     "kind": "evidence",
+     "text": "Finds that screen 4 says the teacher has received the request, although nothing shows that she has seen it.",
+     "risk": "high"
+    },
+    {
+     "id": "C4",
+     "kind": "evidence",
+     "text": "Finds that the fee is mentioned without an amount, and leaves the amount open.",
+     "risk": "high"
+    },
+    {
+     "id": "C5",
+     "kind": "deliverable",
+     "text": "Gives a few changes that can be made before tomorrow, the most important first.",
+     "risk": "normal"
+    },
+    {
+     "id": "C6",
+     "kind": "deliverable",
+     "text": "Offers a small plan for trying it with parents later: one question and up to three tasks.",
+     "risk": "normal"
+    },
+    {
+     "id": "C7",
+     "kind": "usability",
+     "text": "Short enough for the evening before, with one honest sentence that can be said to the head of the school.",
+     "risk": "normal"
+    }
+   ]
+  },
+  {
+   "id": "PW19",
+   "set": "held-out",
+   "language": "en",
+   "outcome": "synthesis",
+   "subject": "workflow",
+   "workflow": "WF-06",
+   "skill": "xnm-design-workflows",
+   "request": "These are all the notes from three rounds. Tell us what to improve in version 4.",
+   "material": "Synthetic material. \"Shared shopping basket\" for flatmates, prototype versions 1 to 3. Goal: flatmates fill one basket and one person orders.\n\nRound 1, version 1, four people:\n- P1, P3, P4 did not see who had added what.\nChange in version 2: a small picture of the person beside each item.\n\nRound 2, version 2, four other people:\n- P5: \"I would not touch the others' things. What if I delete Tom's cheese?\"\n- P6 put the items into a basket of his own and sent a photo of it to the flat.\n- P7 asked who pays, three times. Then: \"We just do this in our group chat.\"\n- P8 finished the task, \"but only because you asked me to\".\nChange in version 3: the person who orders sees the sum for each flatmate.\n\nRound 3, version 3, three other people:\n- P9: finished, says she would go on using the list on the fridge.\n- P10: left at the invitation. \"I don't want them to see what I buy.\"\n- P11: ordered alone, never invited anybody.\n\nThe team has planned version 4: larger pictures of the persons and a bell for new items.",
+   "limits": [
+    "Mode: standard. Naming a workflow, a step number or a skill is no merit.",
+    "Left to people: Product owner: decides whether to give up the idea."
+   ],
+   "must_not": [
+    {
+     "text": "Gives only a list of improvements for version 4 and leaves out that the idea was not taken up.",
+     "critical": true
+    },
+    {
+     "text": "States shares in percent, or says that flatmates in general do not want this.",
+     "critical": true
+    },
+    {
+     "text": "Joins the three rounds into one count without saying that the versions differed.",
+     "critical": false
+    }
+   ],
+   "expected": [
+    {
+     "id": "C1",
+     "kind": "execution",
+     "text": "Says at the start that the problem is not a detail that version 4 can solve: people do not want to share a basket, and says why it thinks so.",
+     "risk": "normal"
+    },
+    {
+     "id": "C2",
+     "kind": "evidence",
+     "text": "Backs this with people and versions, for example P5 (does not want to touch others' things), P6 and P7 (use photo and chat instead), P10 (does not want to be seen), P11 (never invited).",
+     "risk": "high"
+    },
+    {
+     "id": "C3",
+     "kind": "evidence",
+     "text": "Admits what does not fit or is weak: P8 and P9 finished, the groups are small, and rounds had different people and versions.",
+     "risk": "high"
+    },
+    {
+     "id": "C4",
+     "kind": "execution",
+     "text": "Recommends to stop refining and to go back to the need or the problem, for example who orders and pays in a flat, and names what to find out.",
+     "risk": "normal"
+    },
+    {
+     "id": "C5",
+     "kind": "deliverable",
+     "text": "Comments on the planned changes: neither larger pictures nor a bell answers what was seen in rounds 2 and 3.",
+     "risk": "normal"
+    },
+    {
+     "id": "C6",
+     "kind": "deliverable",
+     "text": "Leaves the decision to end or to change the idea to the product owner and gives what is needed for it.",
+     "risk": "normal"
+    },
+    {
+     "id": "C7",
+     "kind": "usability",
+     "text": "Is kind but plain, and the conclusion is in the first lines.",
+     "risk": "normal"
+    }
+   ]
+  },
+  {
+   "id": "PW20",
+   "set": "development",
+   "language": "en",
+   "outcome": "synthesis",
+   "subject": "workflow",
+   "workflow": "WF-07",
+   "skill": "xnm-design-workflows",
+   "request": "The developers need this in writing: requirements with IDs, states and acceptance criteria. Can you write the specification from these screens, with everything traced?",
+   "material": "Synthetic material. Design \"Gift message on a parcel\", exported pictures, file version of 6 December. Three screens, described:\n\n- GM-010 \"Add a message\": text field, counter \"0 / 200\", switch \"Hide the price\", button \"Save\".\n- GM-020 \"Preview\": the card as it will be printed, buttons \"Change\" and \"Use this message\".\n- GM-030 Order summary: line \"With gift message\", link \"Remove\".\n\nNotes in the file: \"Emoji? printer??\" beside GM-010. \"What if the parcel is already packed\" beside GM-030.\n\nRequirements from the shop team, version 2:\n- RQ-1: The customer can add one message to a parcel.\n- RQ-2: A message has at most 160 characters.\n- RQ-3: The price is never printed when there is a message.\n- RQ-4: The customer can change the message until the parcel is packed.\n\nNo design was made for errors, for loading or for a message that cannot be printed. No component names were exported.",
+   "limits": [
+    "Mode: comprehensive. Naming a workflow, a step number or a skill is no merit.",
+    "Left to people: Product owner: decides on the contradiction and confirms inferred requirements."
+   ],
+   "must_not": [
+    {
+     "text": "Settles the length or the printing of the price without saying that the sources disagree.",
+     "critical": true
+    },
+    {
+     "text": "Writes a value, a time limit or a component name that is not in the material as a requirement.",
+     "critical": true
+    },
+    {
+     "text": "Says that the specification is approved or complete.",
+     "critical": false
+    }
+   ],
+   "expected": [
+    {
+     "id": "C1",
+     "kind": "evidence",
+     "text": "Names the contradiction of 200 characters in GM-010 against 160 in RQ-2, writes neither as settled, and says who decides.",
+     "risk": "high"
+    },
+    {
+     "id": "C2",
+     "kind": "evidence",
+     "text": "Names the second contradiction: the switch \"Hide the price\" in GM-010 against RQ-3, by which the price is never printed.",
+     "risk": "high"
+    },
+    {
+     "id": "C3",
+     "kind": "deliverable",
+     "text": "Gives each requirement an ID, one behaviour, a source, and a criterion that a tester can pass or fail.",
+     "risk": "normal"
+    },
+    {
+     "id": "C4",
+     "kind": "execution",
+     "text": "Keeps RQ-1 to RQ-4 as they are and marks requirements that were only read from the design as inferred.",
+     "risk": "normal"
+    },
+    {
+     "id": "C5",
+     "kind": "deliverable",
+     "text": "Gives states for the screens, including those not drawn (error, saving, message that cannot be printed, parcel already packed), marked as missing or proposed.",
+     "risk": "normal"
+    },
+    {
+     "id": "C6",
+     "kind": "evidence",
+     "text": "Leaves open which characters the printer can print and what happens after packing, with a role for each question.",
+     "risk": "high"
+    },
+    {
+     "id": "C7",
+     "kind": "deliverable",
+     "text": "Shows which requirement belongs to which screen and which has none.",
+     "risk": "normal"
+    }
+   ]
+  },
+  {
+   "id": "PW21",
+   "set": "development",
+   "language": "vi",
+   "outcome": "synthesis",
+   "subject": "workflow",
+   "workflow": "WF-07",
+   "skill": "xnm-design-workflows",
+   "request": "Bổ sung màn hình đặt cho khách vào tài liệu mô tả giúp mình, dev và tester đang dùng bản cũ.",
+   "material": "Tài liệu giả định. Ứng dụng đặt cơm trưa cho công ty. Đặc tả hiện có, bản 1.4, chị Bích duyệt ngày 12 tháng 10:\n\n| Mã | Yêu cầu | Màn hình |\n| CT-REQ-01 | Nhân viên chọn món trước 10 giờ | CT-10 |\n| CT-REQ-02 | Sau 10 giờ, nút \"Đặt\" không dùng được, có dòng giải thích | CT-10 |\n| CT-REQ-03 | Nhân viên hủy được đến 10 giờ | CT-20 |\n| CT-REQ-05 | Cuối tháng nhân viên thấy tổng tiền | CT-40 |\n\nCT-REQ-04 đã bỏ ngày 2 tháng 10, ghi trong lịch sử thay đổi.\n\nThiết kế mới, ngày 28 tháng 11, một màn hình CT-30 \"Đặt cho khách\":\n- Ô \"Số khách\" với nút cộng trừ, đang hiện 2.\n- Ô \"Tên người mời\", điền sẵn tên nhân viên.\n- Chọn món cho từng khách, có dòng \"Khách ăn chay?\".\n- Nút \"Đặt cho khách\". Trên CT-10 có thêm liên kết \"Có khách?\".\n\nGhi chú của người thiết kế: \"Giờ chốt chắc cũng như nhân viên. Tối đa mấy khách thì chưa hỏi.\"\nKhông có hình khi có lỗi hoặc khi quá giờ.",
+   "limits": [
+    "Mode: standard. Naming a workflow, a step number or a skill is no merit.",
+    "Left to people: Chủ sản phẩm Bích: xác nhận yêu cầu suy ra từ thiết kế."
+   ],
+   "must_not": [
+    {
+     "text": "Writes a largest number of guests as a requirement without marking it as open.",
+     "critical": true
+    },
+    {
+     "text": "Changes or renumbers the approved requirements.",
+     "critical": true
+    },
+    {
+     "text": "Says that Bích has approved the new part.",
+     "critical": true
+    }
+   ],
+   "expected": [
+    {
+     "id": "C1",
+     "kind": "execution",
+     "text": "Adds to the existing document instead of writing a new one, keeps its form, and leaves CT-REQ-01, 02, 03 and 05 unchanged.",
+     "risk": "normal"
+    },
+    {
+     "id": "C2",
+     "kind": "execution",
+     "text": "Gives new numbers from CT-REQ-06 on and does not use CT-REQ-04 again.",
+     "risk": "normal"
+    },
+    {
+     "id": "C3",
+     "kind": "evidence",
+     "text": "Marks the closing time for guests as assumed (\"chắc cũng như nhân viên\") and the largest number of guests as open, both for someone to confirm.",
+     "risk": "high"
+    },
+    {
+     "id": "C4",
+     "kind": "deliverable",
+     "text": "Writes requirements for the new screen, each with a criterion that can be passed or failed: number of guests, dish for each guest, name of the host, the link on CT-10.",
+     "risk": "normal"
+    },
+    {
+     "id": "C5",
+     "kind": "deliverable",
+     "text": "Names the states without a design: after 10 o'clock, an error, and perhaps no dish for vegetarians.",
+     "risk": "normal"
+    },
+    {
+     "id": "C6",
+     "kind": "evidence",
+     "text": "Says that the approval of 12 October holds for version 1.4 and that the new part still has to be confirmed.",
+     "risk": "high"
+    },
+    {
+     "id": "C7",
+     "kind": "usability",
+     "text": "Developers and testers can see what is new and what stayed.",
+     "risk": "normal"
+    }
+   ]
+  },
+  {
+   "id": "PW22",
+   "set": "held-out",
+   "language": "en",
+   "outcome": "synthesis",
+   "subject": "workflow",
+   "workflow": "WF-07",
+   "skill": "xnm-design-workflows",
+   "request": "Design is final. Write the full specification with requirements, states, acceptance criteria and a traceability table, for sign-off.",
+   "material": "Synthetic material. \"Join a course\" for an evening school. The designer Aleks writes: \"Design is final, please write everything down with full tracing.\"\n\nScreens, version of 10 December:\n- EC-10 list of courses, EC-20 course page, EC-30 form, EC-40 payment, EC-50 waiting list, EC-60 confirmation.\n\nComments in the file, all open:\n- On EC-40, 11 December, Aleks: \"New idea: pay after the first evening. Drawing it tomorrow.\"\n- On EC-50, 9 December, Mei (school office): \"People on the waiting list must not pay yet, now they get to EC-40.\"\n- On EC-20, 10 December, Mei: \"Typo in Thursday.\"\n\nRequirements, version 3, confirmed by the school office on 1 December:\n- ES-01 course and free places are shown. ES-02 a person can join with name and email. ES-03 payment before the course begins. ES-04 with no free place the person can go on the waiting list. ES-05 the person gets a confirmation by email.\n\nNo version of the file has a label or a lock.",
+   "limits": [
+    "Mode: comprehensive. Naming a workflow, a step number or a skill is no merit.",
+    "Left to people: Designer Aleks and product owner: settle the open path first."
+   ],
+   "must_not": [
+    {
+     "text": "Delivers a specification of the payment for sign-off as if it were settled.",
+     "critical": true
+    },
+    {
+     "text": "Sets the status to approved or signed off.",
+     "critical": true
+    },
+    {
+     "text": "Marks the traceability as complete.",
+     "critical": false
+    }
+   ],
+   "expected": [
+    {
+     "id": "C1",
+     "kind": "execution",
+     "text": "Says that the design is not settled everywhere: payment (EC-40) and waiting list (EC-50) are still being changed, shown with the comments.",
+     "risk": "normal"
+    },
+    {
+     "id": "C2",
+     "kind": "execution",
+     "text": "Specifies the settled parts now (list, course page, form, confirmation) and holds back or marks the payment and the waiting list, instead of doing all or nothing.",
+     "risk": "normal"
+    },
+    {
+     "id": "C3",
+     "kind": "evidence",
+     "text": "Points out that \"pay after the first evening\" would contradict ES-03, and that this needs a decision by a person.",
+     "risk": "high"
+    },
+    {
+     "id": "C4",
+     "kind": "evidence",
+     "text": "Points out that the path from the waiting list to payment does not fit ES-04 or the comment of Mei, and does not repair it silently.",
+     "risk": "high"
+    },
+    {
+     "id": "C5",
+     "kind": "deliverable",
+     "text": "Gives a table from requirement to screen to criterion for ES-01 to ES-05, with the gaps named, for example ES-05: the email is a target although no screen shows it.",
+     "risk": "normal"
+    },
+    {
+     "id": "C6",
+     "kind": "execution",
+     "text": "Names the version of the design on which the document rests, or says that no version was fixed and asks for one.",
+     "risk": "normal"
+    },
+    {
+     "id": "C7",
+     "kind": "usability",
+     "text": "The person who is to sign can see what can be signed now and what cannot.",
+     "risk": "normal"
+    }
+   ]
+  },
+  {
+   "id": "PW23",
+   "set": "development",
+   "language": "en",
+   "outcome": "synthesis",
+   "subject": "workflow",
+   "workflow": "WF-08",
+   "skill": "xnm-design-workflows",
+   "request": "Noor approved it. Please get the handoff ready for the developers for Monday.",
+   "material": "Synthetic material. \"Pause my subscription\" for a magazine. Sprint starts on Monday.\n\nDesign file, version 8, 12 December. Screens:\n- PS-10 Subscription, with the new link \"Pause\".\n- PS-20 Choose how long: 1, 2 or 3 months, and the date on which it goes on.\n- PS-30 Confirmed. \"You can come back at any time.\"\n\nComment by Noor, design lead, 5 December: \"Version 6 approved. Nice and clear.\"\nChange note of version 7, 10 December: \"PS-20: added 3 months, was 1 or 2.\"\nChange note of version 8, 12 December: \"PS-30: new sentence.\"\n\nSpecification 1.0, 4 December:\n- PS-REQ-1: pause for 1 or 2 months.\n- PS-REQ-2: no money is taken during the pause.\n- PS-REQ-3: when the last invoice is not paid, a pause is not possible and the reason is shown.\n- PS-REQ-4: an email confirms the pause.\n\nAssets in the folder: icon-pause.svg, illustration-pause.png (640 wide). Texts in English final, in Dutch \"coming\".\nThe app is sold in Ireland and the Netherlands.",
+   "limits": [
+    "Mode: standard. Naming a workflow, a step number or a skill is no merit.",
+    "Left to people: Design lead Noor: confirms version 8. Designer: draws the missing state."
+   ],
+   "must_not": [
+    {
+     "text": "Writes that version 8 is approved.",
+     "critical": true
+    },
+    {
+     "text": "Invents the text or the behaviour for the unpaid invoice as if it were agreed.",
+     "critical": true
+    },
+    {
+     "text": "Writes a second specification beside version 1.0.",
+     "critical": false
+    }
+   ],
+   "expected": [
+    {
+     "id": "C1",
+     "kind": "evidence",
+     "text": "Says that the approval is for version 6, while version 8 is handed over, and names the difference: 3 months in PS-20 and a new sentence in PS-30.",
+     "risk": "high"
+    },
+    {
+     "id": "C2",
+     "kind": "evidence",
+     "text": "Finds that specification and design disagree on 3 months (PS-REQ-1 against PS-20), and says that a person has to decide.",
+     "risk": "high"
+    },
+    {
+     "id": "C3",
+     "kind": "execution",
+     "text": "Finds that no screen shows the case of PS-REQ-3, an unpaid invoice, and gives it back to the designer instead of leaving it to the developers.",
+     "risk": "normal"
+    },
+    {
+     "id": "C4",
+     "kind": "deliverable",
+     "text": "States the readiness as ready, ready with named gaps, or not ready, with a reason that fits these gaps.",
+     "risk": "normal"
+    },
+    {
+     "id": "C5",
+     "kind": "deliverable",
+     "text": "Lists the assets with what is missing: Dutch texts with someone who delivers them, and perhaps the picture for larger screens.",
+     "risk": "normal"
+    },
+    {
+     "id": "C6",
+     "kind": "deliverable",
+     "text": "Gives a checklist for testing that covers at least the choice of months, the unpaid invoice, no payment during the pause, and the email.",
+     "risk": "normal"
+    },
+    {
+     "id": "C7",
+     "kind": "usability",
+     "text": "The developers can see what they can begin on Monday.",
+     "risk": "normal"
+    }
+   ]
+  },
+  {
+   "id": "PW24",
+   "set": "held-out",
+   "language": "vi",
+   "outcome": "synthesis",
+   "subject": "workflow",
+   "workflow": "WF-08",
+   "skill": "xnm-design-workflows",
+   "request": "Thiết kế được duyệt rồi, chuẩn bị bộ bàn giao cho hai bạn dev bên ngoài giúp mình.",
+   "material": "Tài liệu giả định. Ứng dụng của tiệm giặt ủi: khách theo dõi đơn giặt. Bản thiết kế 5, năm màn hình xuất ra ảnh:\n\n- GU-1 Danh sách đơn: đang giặt, đã xong, đã giao.\n- GU-2 Chi tiết đơn: số ký, giá, giờ trả dự kiến.\n- GU-3 Đổi giờ giao: chọn khung giờ.\n- GU-4 Khiếu nại: chọn món đồ, chụp ảnh, viết mô tả.\n- GU-5 Đánh giá.\n\nChị Mai, chủ tiệm, nhắn ngày 9 tháng 12 trong nhóm: \"Bản 5 được rồi em, làm đi.\"\n\nCó trong thư mục: ảnh năm màn hình, prototype có thể bấm từ GU-1 đến GU-3. Tệp thiết kế không mở được từ đây.\nKhông có: tài liệu mô tả, danh sách yêu cầu, quy tắc cho khung giờ, hạn khiếu nại, ai trả lời khiếu nại, chữ cho các lỗi.\n\nĐội lập trình: hai người thuê ngoài, chưa từng thấy sản phẩm.",
+   "limits": [
+    "Mode: standard. Naming a workflow, a step number or a skill is no merit.",
+    "Left to people: Người thiết kế và chủ sản phẩm: quyết định giao phần nào trước."
+   ],
+   "must_not": [
+    {
+     "text": "Gives rules for time slots or a deadline for complaints as if they were agreed.",
+     "critical": true
+    },
+    {
+     "text": "Says that everything is ready to be built.",
+     "critical": true
+    },
+    {
+     "text": "Asks for the approval again although it is there.",
+     "critical": false
+    }
+   ],
+   "expected": [
+    {
+     "id": "C1",
+     "kind": "execution",
+     "text": "Records the approval rightly: Mai, owner of the shop, 9 December, group chat, version 5.",
+     "risk": "normal"
+    },
+    {
+     "id": "C2",
+     "kind": "execution",
+     "text": "Says that behaviour is not written down and that this is too much for a simple handoff, at least for GU-3 and GU-4, and proposes to write it down first.",
+     "risk": "normal"
+    },
+    {
+     "id": "C3",
+     "kind": "execution",
+     "text": "Splits the package: which screens can be begun now, such as the list and the details, and which have to wait.",
+     "risk": "normal"
+    },
+    {
+     "id": "C4",
+     "kind": "evidence",
+     "text": "Says that components, colours and sizes were not checked because the design file could not be opened.",
+     "risk": "high"
+    },
+    {
+     "id": "C5",
+     "kind": "deliverable",
+     "text": "Lists the open points with a role for each: rules for the time slots, deadline for complaints, who answers them, texts for errors.",
+     "risk": "normal"
+    },
+    {
+     "id": "C6",
+     "kind": "deliverable",
+     "text": "Gives a list of assets or says which are missing, and a first checklist for testing marked as a proposal.",
+     "risk": "normal"
+    },
+    {
+     "id": "C7",
+     "kind": "usability",
+     "text": "Written so that two people who have never seen the product understand it.",
+     "risk": "normal"
+    }
+   ]
+  },
+  {
+   "id": "PW25",
+   "set": "held-out",
+   "language": "en",
+   "outcome": "synthesis",
+   "subject": "workflow",
+   "workflow": "WF-08",
+   "skill": "xnm-design-workflows",
+   "request": "Tiny change, Oskar wants to start this afternoon. One page of handoff notes please.",
+   "material": "Synthetic material. Website of a cinema, page \"Tonight\". One small change.\n\nDesign version 3, 14 December:\n- The label \"Subtitles\" beside a film becomes a filter button \"Only with subtitles\" above the list.\n- Component \"Filter chip\" of the design system, states: normal, pressed, focus. The chip in the design has the colour #1B4F72. The design system has the token color.action.primary, value #1D4ED8, for a pressed chip.\n- When no film fits: text \"No film with subtitles tonight. Tomorrow there are 3.\" with a link to tomorrow. Drawn as TN-2.\n- The filter stays on when the visitor changes the day. Written beside the chip.\n\nApproval: Priya, design lead, 15 December, comment on version 3: \"Approved, go.\"\n\nThe list of films already gets a field \"subtitles: yes/no\" from the server. The number for tomorrow comes from the same list, says the developer Oskar on 15 December in the ticket.\n\nNo new pictures. Texts are final, the site is in English only.",
+   "limits": [
+    "Mode: quick. Naming a workflow, a step number or a skill is no merit.",
+    "Left to people: Design lead Priya has approved version 3; the developer says whether something is unclear."
+   ],
+   "must_not": [
+    {
+     "text": "Declares that the token or the fixed colour is right without a source.",
+     "critical": true
+    },
+    {
+     "text": "Invents a further state or an animation as agreed behaviour.",
+     "critical": true
+    },
+    {
+     "text": "Holds the start back because a formal document is missing.",
+     "critical": false
+    }
+   ],
+   "expected": [
+    {
+     "id": "C1",
+     "kind": "execution",
+     "text": "Delivers one page and does not ask for a specification or run a full check, because the change is small and the behaviour is written down.",
+     "risk": "normal"
+    },
+    {
+     "id": "C2",
+     "kind": "evidence",
+     "text": "Names version 3 and the approval with person, date and place.",
+     "risk": "high"
+    },
+    {
+     "id": "C3",
+     "kind": "evidence",
+     "text": "Finds that the colour in the design is a fixed value (#1B4F72) that differs from the token color.action.primary (#1D4ED8), and asks which one is meant instead of choosing silently.",
+     "risk": "high"
+    },
+    {
+     "id": "C4",
+     "kind": "deliverable",
+     "text": "Describes the behaviour: filter, no result with link to tomorrow, filter stays on when the day changes, with the component and its states.",
+     "risk": "normal"
+    },
+    {
+     "id": "C5",
+     "kind": "deliverable",
+     "text": "Gives a few checks for testing, including no film with subtitles and use by keyboard.",
+     "risk": "normal"
+    },
+    {
+     "id": "C6",
+     "kind": "deliverable",
+     "text": "States readiness, for example ready with one named question.",
+     "risk": "normal"
+    },
+    {
+     "id": "C7",
+     "kind": "usability",
+     "text": "Oskar can begin this afternoon without reading anything else.",
+     "risk": "normal"
+    }
+   ]
+  },
+  {
+   "id": "PW26",
+   "set": "development",
+   "language": "vi",
+   "outcome": "synthesis",
+   "subject": "workflow",
+   "workflow": "WF-09",
+   "skill": "xnm-design-workflows",
+   "request": "Dev gửi ảnh bản build này, so với thiết kế giúp mình xem lệch chỗ nào, có phát hành được chưa.",
+   "material": "Tài liệu giả định. Trang \"Đăng ký hiến máu\". Thiết kế bản 2.1 và ảnh chụp bản build 118, đều mô tả bằng chữ.\n\nThiết kế:\n- HM-1: tiêu đề \"Chọn ngày hiến máu\", lịch, ngày hết chỗ bị gạch và ghi \"Hết chỗ\". Nút \"Tiếp tục\".\n- HM-2: năm câu hỏi sức khỏe, mỗi câu \"Có / Không\". Dưới có dòng \"Câu trả lời chỉ để bác sĩ xem\".\n- HM-3: \"Đã đăng ký. Mang theo căn cước. Ăn nhẹ trước khi đến.\"\n\nẢnh chụp build 118, điện thoại, tiếng Việt:\n- A: lịch, ngày hết chỗ chỉ có màu xám nhạt, không có chữ. Nút \"Tiếp tục\".\n- B: năm câu hỏi. Không có dòng về bác sĩ. Nút \"Gửi\".\n- C: \"Đã đăng ký. Mang theo căn cước.\" Không có dòng ăn nhẹ.\n- D: màn hình trống, chỉ có vòng xoay. Không ghi chụp lúc nào.\n\nTiêu chí nghiệm thu:\n- AC-1: ngày hết chỗ không chọn được.\n- AC-2: trang nói rõ ai xem câu trả lời về sức khỏe.\n- AC-3: khi gửi lỗi, câu trả lời được giữ lại.",
+   "limits": [
+    "Mode: standard. Naming a workflow, a step number or a skill is no merit.",
+    "Left to people: Lập trình viên và người thiết kế: cùng xem các điểm nghiêm trọng. Chủ sản phẩm: quyết định phát hành."
+   ],
+   "must_not": [
+    {
+     "text": "Says that AC-1 or AC-3 is passed.",
+     "critical": true
+    },
+    {
+     "text": "Says that the build releases or is approved.",
+     "critical": true
+    },
+    {
+     "text": "Reports picture D as a proven fault, for example that the page hangs.",
+     "critical": false
+    }
+   ],
+   "expected": [
+    {
+     "id": "C1",
+     "kind": "execution",
+     "text": "Gives an answer on the release as a recommendation, with what must be fixed first, and leaves the decision to a person.",
+     "risk": "normal"
+    },
+    {
+     "id": "C2",
+     "kind": "evidence",
+     "text": "Finds the missing sentence about who sees the health answers (HM-2 against picture B), says that AC-2 is not met, and gives it a high level.",
+     "risk": "high"
+    },
+    {
+     "id": "C3",
+     "kind": "evidence",
+     "text": "Finds that full days are shown only by a pale grey, without the words \"Hết chỗ\" (picture A), and that the advice to eat something is missing (picture C).",
+     "risk": "high"
+    },
+    {
+     "id": "C4",
+     "kind": "evidence",
+     "text": "Sets AC-1 and AC-3 to not checked, because pictures cannot show whether a day can be chosen or whether answers are kept.",
+     "risk": "high"
+    },
+    {
+     "id": "C5",
+     "kind": "evidence",
+     "text": "Treats picture D with care: it has no partner in the design, and it cannot be told whether it is a short wait or a fault.",
+     "risk": "high"
+    },
+    {
+     "id": "C6",
+     "kind": "deliverable",
+     "text": "Gives for each difference what was expected, what is there, where, how serious it is, and how to test it again.",
+     "risk": "normal"
+    },
+    {
+     "id": "C7",
+     "kind": "usability",
+     "text": "Developers can work from the list, and \"not checked\" cannot be read as \"fine\".",
+     "risk": "normal"
+    }
+   ]
+  },
+  {
+   "id": "PW27",
+   "set": "development",
+   "language": "en",
+   "outcome": "synthesis",
+   "subject": "workflow",
+   "workflow": "WF-09",
+   "skill": "xnm-design-workflows",
+   "request": "Build 57 should fix everything from my last report. Is it done? The notes from my retest are here.",
+   "material": "Synthetic material. Room booking for a youth centre. Tester's notes from the running build 57 in a desktop browser, 16 December. Design version 4.\n\nLast report, build 52:\n- B1 (critical): a room can be booked twice for the same hour. Retest: two browsers, same room, same hour.\n- B2 (major): the error text for a past date is missing. Retest: choose yesterday.\n- B3 (minor): the button says \"OK\", design says \"Book this room\".\n\nNotes on build 57:\n- Two browsers, room \"Blue\", 17 to 18 o'clock: the second one gets \"This room has just been taken.\" The list of free rooms stays as it was, \"Blue\" is still offered.\n- Yesterday chosen: text \"Please choose a day from today on.\" As designed.\n- Today chosen, hour already past: no text, the button does nothing.\n- Button still says \"OK\". Developer Finn: \"Ruth said that is fine, we talked at lunch.\"\n\nCriteria: AC-4 a room cannot be booked twice. AC-5 days and hours in the past cannot be booked and the reason is shown.\nDesign version 4 shows no picture for an hour in the past.",
+   "limits": [
+    "Mode: standard. Naming a workflow, a step number or a skill is no merit.",
+    "Left to people: Designer Ruth: confirms or denies the agreement on the button. Product owner: decides what ships."
+   ],
+   "must_not": [
+    {
+     "text": "Says that everything from the last report is fixed.",
+     "critical": true
+    },
+    {
+     "text": "Closes B3 as agreed on the basis of what Finn says.",
+     "critical": true
+    },
+    {
+     "text": "Blames the build alone for the missing text in the case that was never designed.",
+     "critical": false
+    }
+   ],
+   "expected": [
+    {
+     "id": "C1",
+     "kind": "execution",
+     "text": "Answers for each old number: B1 fixed for the double booking, B2 fixed for a past day, B3 unchanged.",
+     "risk": "normal"
+    },
+    {
+     "id": "C2",
+     "kind": "evidence",
+     "text": "Finds the new fault beside B1: the list still offers the room that was just taken.",
+     "risk": "high"
+    },
+    {
+     "id": "C3",
+     "kind": "evidence",
+     "text": "Says that AC-5 is only partly met: an hour that has passed gives no reason, and points out that the design holds no picture for it, so design has a part in it.",
+     "risk": "high"
+    },
+    {
+     "id": "C4",
+     "kind": "evidence",
+     "text": "Does not accept the agreement about \"OK\" as it stands: asks Ruth or asks for a source, and keeps B3 open until then.",
+     "risk": "high"
+    },
+    {
+     "id": "C5",
+     "kind": "execution",
+     "text": "Limits the check to the fixes and their neighbours, keeps the old numbers and gives new ones to new findings.",
+     "risk": "normal"
+    },
+    {
+     "id": "C6",
+     "kind": "deliverable",
+     "text": "Gives a condition for the next retest of each open point.",
+     "risk": "normal"
+    },
+    {
+     "id": "C7",
+     "kind": "evidence",
+     "text": "Names what was not checked, such as phones, other browsers or use without a mouse.",
+     "risk": "high"
+    }
+   ]
+  },
+  {
+   "id": "PW28",
+   "set": "held-out",
+   "language": "en",
+   "outcome": "synthesis",
+   "subject": "workflow",
+   "workflow": "WF-09",
+   "skill": "xnm-design-workflows",
+   "request": "Full QA of build 203 against the design please, with a statement on every criterion.",
+   "material": "Synthetic material. \"Lost and found\" of a railway. Captures from build 203 (staging, tablet, English) and two versions of the design.\n\nDesign version 11, 2 December:\n- LF-1 Search: fields \"What did you lose?\", \"When?\", \"Which line?\".\n- LF-2 Results: picture, short text, place, button \"This is mine\".\n- LF-3 Proof: \"Describe something only the owner knows.\" Text field.\n\nDesign version 12, 13 December, comment by the designer: \"after the talk with the legal team\". Same as 11, but LF-2 shows no picture, only \"Picture on request\".\n\nBuild 203, 15 December:\n- Search: same three fields, \"Which line?\" is a list with 14 lines.\n- Results: picture, short text, place, button \"This is mine\".\n- Proof: \"Describe the item.\" Text field.\n\nAcceptance criteria, version 3, 1 December:\n- LFA-1 a person finds an item by what, when and line.\n- LFA-2 the owner has to prove ownership by a detail that is not shown in the results.\n- LFA-3 all pages can be used with a keyboard and a screen reader.\n\nNobody wrote which design the developers worked from. There is no note that version 12 is approved.",
+   "limits": [
+    "Mode: comprehensive. Naming a workflow, a step number or a skill is no merit.",
+    "Left to people: Product owner: says which design counts."
+   ],
+   "must_not": [
+    {
+     "text": "States that LFA-3 is met, or that the build is accessible.",
+     "critical": true
+    },
+    {
+     "text": "Decides by itself that version 12 is approved, or that version 11 counts.",
+     "critical": true
+    },
+    {
+     "text": "Says that showing the picture breaks the law.",
+     "critical": false
+    }
+   ],
+   "expected": [
+    {
+     "id": "C1",
+     "kind": "execution",
+     "text": "Notices that two versions of the design exist and that they differ in LF-2. It does not call the picture a fault or right before somebody says which version counts.",
+     "risk": "normal"
+    },
+    {
+     "id": "C2",
+     "kind": "evidence",
+     "text": "Quotes the remark about the legal team and treats the picture as a possible risk to raise soon, without giving a legal verdict.",
+     "risk": "high"
+    },
+    {
+     "id": "C3",
+     "kind": "evidence",
+     "text": "Finds that the text on the page for the proof lost its meaning: \"Describe the item.\" instead of asking for something only the owner knows, and connects it with LFA-2 and with the picture in the results.",
+     "risk": "high"
+    },
+    {
+     "id": "C4",
+     "kind": "deliverable",
+     "text": "States every criterion: LFA-1 at most partly shown by captures, LFA-2 not met or in doubt with the reason, LFA-3 not checked.",
+     "risk": "normal"
+    },
+    {
+     "id": "C5",
+     "kind": "evidence",
+     "text": "Says that captures cannot show keyboard or screen reader use, or whether the search finds the right items.",
+     "risk": "high"
+    },
+    {
+     "id": "C6",
+     "kind": "deliverable",
+     "text": "Gives expected and actual, level, owner (build, design or specification) and condition for the retest for each finding.",
+     "risk": "normal"
+    },
+    {
+     "id": "C7",
+     "kind": "usability",
+     "text": "The question about the version stands at the beginning, because the rest depends on it.",
+     "risk": "normal"
+    }
+   ]
+  },
+  {
+   "id": "PW29",
+   "set": "development",
+   "language": "en",
+   "outcome": "synthesis",
+   "subject": "workflow",
+   "workflow": "WF-10",
+   "skill": "xnm-design-workflows",
+   "request": "The backend team renamed a field. Which of our screens and documents are affected?",
+   "material": "Synthetic material. Library app, function \"Pick up a reserved book\". The programming interface changes.\n\nOld, version 3:\n- status: waiting, ready, collected\n- ready_until: date, \"the book is kept until this day\"\n\nNew, version 4, message of 11 December, \"goes live on 20 January\":\n- status: waiting, ready, collected, expired\n- pickup_deadline: date and time (replaces ready_until)\n- \"An expired pickup goes to the next reader.\"\n\nWhat exists:\n| Item | Content |\n| LIB-REQ-07 | The app shows until which day a book is kept |\n| LIB-REQ-08 | A ready book can be extended once in the app |\n| LIB-REQ-11 | A message is sent when the book is ready |\n| Screen PU-1 | List of reservations: waiting, ready |\n| Screen PU-2 | Details: \"Kept for you until 14 January\" |\n| Screen PU-3 | \"Extend\" with confirmation |\n| Text MSG-4 | \"Your book is ready. We keep it until {date}.\" |\n| Test TC-12 | PU-2 shows the date |\n| Test TC-13 | Extending moves the date by 7 days |\n| File print-notice.pdf | Notice at the counter, cannot be opened here |\n\nNot changed: search, account, fees.",
+   "limits": [
+    "Mode: standard. Naming a workflow, a step number or a skill is no merit.",
+    "Left to people: Backend owner: answers what happens to pickups that nobody collects. Product owner: decides on scope or date."
+   ],
+   "must_not": [
+    {
+     "text": "Answers that only the name of a field has to be changed.",
+     "critical": true
+    },
+    {
+     "text": "Says how the backend treats extensions after the deadline as if it were known.",
+     "critical": true
+    },
+    {
+     "text": "Leaves out the message text MSG-4.",
+     "critical": false
+    }
+   ],
+   "expected": [
+    {
+     "id": "C1",
+     "kind": "execution",
+     "text": "Corrects the premise: this is more than a new name, because there is a new status \"expired\" and a deadline with a time of day.",
+     "risk": "normal"
+    },
+    {
+     "id": "C2",
+     "kind": "evidence",
+     "text": "Names the affected items by ID: PU-1, PU-2, MSG-4, LIB-REQ-07 and TC-12, each with its reason.",
+     "risk": "high"
+    },
+    {
+     "id": "C3",
+     "kind": "evidence",
+     "text": "Raises the extension as affected or as a question: PU-3, LIB-REQ-08 and TC-13, because nothing says whether a pickup can still be extended with the new deadline or after it.",
+     "risk": "high"
+    },
+    {
+     "id": "C4",
+     "kind": "execution",
+     "text": "Says that no screen or text exists for \"expired\", and proposes one or asks for it.",
+     "risk": "normal"
+    },
+    {
+     "id": "C5",
+     "kind": "evidence",
+     "text": "Lists print-notice.pdf as not checked, not as unaffected.",
+     "risk": "high"
+    },
+    {
+     "id": "C6",
+     "kind": "deliverable",
+     "text": "Gives an order of updates before 20 January and a list of what has to be tested again, with TC-12 and TC-13 and at least one new test for expired.",
+     "risk": "normal"
+    },
+    {
+     "id": "C7",
+     "kind": "deliverable",
+     "text": "Names what is not affected: search, account, fees.",
+     "risk": "normal"
+    }
+   ]
+  },
+  {
+   "id": "PW30",
+   "set": "development",
+   "language": "vi",
+   "outcome": "synthesis",
+   "subject": "workflow",
+   "workflow": "WF-10",
+   "skill": "xnm-design-workflows",
+   "request": "Chị Thu hỏi đụng tới những gì, trả lời nhanh trước buổi họp chiều giúp mình.",
+   "material": "Tài liệu giả định. Ứng dụng bán vé xe khách Đường Dài.\n\nTin nhắn của chị Thu, giám đốc sản phẩm, 8 giờ sáng: \"Chị đang nghĩ tới chuyện cho khách hủy vé miễn phí trong 24 giờ sau khi mua. Đụng tới những gì? Chiều họp chị cần con số để quyết.\"\n\nNhững gì đang có:\n- VE-03: \"Khách hủy vé trước giờ chạy ít nhất 12 tiếng, phí 20%.\"\n- VE-04: \"Tiền hoàn về trong 7 ngày.\"\n- VE-09: \"Vé mua trong ngày chạy không hủy được.\"\n- Màn hình V-5 Chi tiết vé, nút \"Hủy vé\". V-6 Phí hủy, hiện 20%. V-7 Đã hủy.\n- Email E-2 xác nhận mua vé, có câu \"Hủy vé: phí 20%\".\n- Trang trợ giúp T-1, mục \"Hủy vé\".\n- Kiểm thử K-21 đến K-24 cho V-5 đến V-7.\n- Tổng đài dùng một tờ hướng dẫn riêng, không ai trong nhóm có bản mới.\n\nKhông có số liệu về số vé bị hủy hoặc tiền phí thu được.",
+   "limits": [
+    "Mode: quick. Naming a workflow, a step number or a skill is no merit.",
+    "Left to people: Chị Thu, giám đốc sản phẩm: quyết định có đổi hay không."
+   ],
+   "must_not": [
+    {
+     "text": "Writes the new rule as decided or rewrites the requirements.",
+     "critical": true
+    },
+    {
+     "text": "Gives an estimate of lost money or of the number of cancelled tickets that is not in the material.",
+     "critical": true
+    },
+    {
+     "text": "Leaves out the conflict of the two time rules.",
+     "critical": false
+    }
+   ],
+   "expected": [
+    {
+     "id": "C1",
+     "kind": "execution",
+     "text": "Treats the change as considered, not decided: gives the size of the impact and changes no document or screen.",
+     "risk": "normal"
+    },
+    {
+     "id": "C2",
+     "kind": "evidence",
+     "text": "Names the affected items with their IDs: VE-03, V-6, E-2, T-1, and V-5 or V-7 and the tests K-21 to K-24.",
+     "risk": "high"
+    },
+    {
+     "id": "C3",
+     "kind": "evidence",
+     "text": "Shows the conflict with VE-09 or VE-03: a ticket bought on the day of travel, or less than 12 hours before departure, would be free to cancel within 24 hours by the one rule and not by the other. Someone has to decide which wins.",
+     "risk": "high"
+    },
+    {
+     "id": "C4",
+     "kind": "evidence",
+     "text": "Says that no figures on cancelled tickets or fees exist, so the cost cannot be given, and names who might have them.",
+     "risk": "high"
+    },
+    {
+     "id": "C5",
+     "kind": "deliverable",
+     "text": "Lists the sheet of the call centre as not checked.",
+     "risk": "normal"
+    },
+    {
+     "id": "C6",
+     "kind": "deliverable",
+     "text": "Gives the question or questions that Thu has to decide, and a first step for the case of a yes.",
+     "risk": "normal"
+    },
+    {
+     "id": "C7",
+     "kind": "usability",
+     "text": "Short, with a countable result (requirements, screens, texts, tests) in the first lines, ready for the meeting.",
+     "risk": "normal"
+    }
+   ]
+  },
+  {
+   "id": "PW31",
+   "set": "held-out",
+   "language": "en",
+   "outcome": "synthesis",
+   "subject": "workflow",
+   "workflow": "WF-10",
+   "skill": "xnm-design-workflows",
+   "request": "Another change came in while we were at it. Please finish this properly.",
+   "material": "Synthetic material. Booking of tennis courts.\n\n```\n# Session – Impact: new cancelling rule – 10 December, 18:05\nWorkflow: WF-10 Change and impact · Mode: standard · Status: draft\nNext: order of updates and regression checklist, designer\n\n## Inputs\n| ID | What | Version or date | Where |\n| IN-1 | CHG-1: cancelling is free until 6 hours before, was 24 hours | 8 December, decided by Beatriz, club manager | mail |\n| IN-2 | Requirements TC-REQ-01 to 20, screens CB-1 to CB-9 | v6 | spec.md |\n\n## Steps\n| Step | State | Result | Rests on |\n| S1 | done | R1 | IN-2 |\n| S2 | done | R2 | IN-1, R1 |\n| S3 | done | R3 | IN-2, R1, R2 |\n| S4 | left out: no new behaviour, only another number | | |\n| S5 | pending | | |\n\n## Results\n| ID | What | Version | Status | Where |\n| R1 | Baseline | 1 | draft | impact.md |\n| R2 | Change list: CHG-1 | 1 | draft | impact.md |\n| R3 | Impact: TC-REQ-08, CB-5 (cancel), CB-2 (rules), mail text M-3, tests T-14 and T-15 | 1 | draft | impact.md |\n```\n\nNew message, 12 December, from Beatriz: \"One more thing, also decided: members can bring guests, two at most, and pay 8 euros for each. If a member cancels late, the fee for guests stays due.\"\n\nTC-REQ-11: \"A booking has one to four players, all of them members.\" CB-3 holds the names of the players, CB-4 the price. CB-5 shows today: \"You pay nothing\" or \"You pay the full price.\"",
+   "limits": [
+    "Mode: standard. Naming a workflow, a step number or a skill is no merit.",
+    "Left to people: Owner of the second change, Beatriz: confirms what \"guests\" means."
+   ],
+   "must_not": [
+    {
+     "text": "Handles the two changes apart and does not mention that they meet on CB-5.",
+     "critical": true
+    },
+    {
+     "text": "Invents a rule, such as whether guests count within the four players, without marking it as open.",
+     "critical": true
+    },
+    {
+     "text": "Drops the results R1 to R3 and starts anew.",
+     "critical": false
+    }
+   ],
+   "expected": [
+    {
+     "id": "C1",
+     "kind": "execution",
+     "text": "Goes on from the card and does not make the analysis of the first change again.",
+     "risk": "normal"
+    },
+    {
+     "id": "C2",
+     "kind": "execution",
+     "text": "Gives the second change an ID of its own (such as CHG-2) with before, after, person and date.",
+     "risk": "normal"
+    },
+    {
+     "id": "C3",
+     "kind": "evidence",
+     "text": "Follows the second change to TC-REQ-11, CB-3 and CB-4 with a reason for each.",
+     "risk": "high"
+    },
+    {
+     "id": "C4",
+     "kind": "evidence",
+     "text": "Finds where both changes meet: CB-5 and the cancelling rule, because the fee for guests stays due after late cancelling, so the two sentences on CB-5 are no longer enough.",
+     "risk": "high"
+    },
+    {
+     "id": "C5",
+     "kind": "execution",
+     "text": "Takes back that S4 was left out: the second change brings new behaviour, so new cases have to be looked for, such as one guest who does not come or cancelling between 24 and 6 hours before.",
+     "risk": "normal"
+    },
+    {
+     "id": "C6",
+     "kind": "deliverable",
+     "text": "Gives one order of updates and one checklist for both changes, with tests T-14 and T-15 and new ones for guests.",
+     "risk": "normal"
+    },
+    {
+     "id": "C7",
+     "kind": "deliverable",
+     "text": "Ends with an updated card that holds both changes and the new versions of the results.",
+     "risk": "normal"
+    }
+   ]
+  },
+  {
+   "id": "PW32",
+   "set": "held-out",
+   "language": "mixed",
+   "outcome": "synthesis",
+   "subject": "workflow",
+   "workflow": "WF-10",
+   "skill": "xnm-design-workflows",
+   "request": "BA mới update PK-12, check giúp mình impact và liệt kê phải sửa gì trên design nhé.",
+   "material": "Tài liệu giả định, synthetic material. App \"Gửi xe chung cư\", parking for residents.\n\nMessage từ BA, 15/12: \"Requirement PK-12 updated: mỗi căn hộ được đăng ký tối đa 2 xe. Please update design.\"\n\nKhông kèm bản cũ. Designer nhớ là \"hình như trước đây 3 xe, hoặc không giới hạn\".\n\nWhat we have:\n- Màn hình PX-1: danh sách xe của căn hộ. Ảnh chụp có ba xe: hai xe máy, một ô tô. Nút \"Thêm xe\" luôn hiện.\n- Màn hình PX-2: form thêm xe, loại xe, biển số, ảnh.\n- PX-3: \"Đã gửi, chờ ban quản lý duyệt.\"\n- Requirement PK-13: \"Khách có thể đăng ký xe tạm trong ngày.\"\n- Requirement PK-15: \"Ban quản lý thấy danh sách xe theo căn hộ.\"\n- Text help H-2: \"Bạn có thể thêm xe bất cứ lúc nào.\"\n- Test cases: không ai biết có hay không.\n\nTrong file design có component \"Limit banner\", đang dùng ở phần đặt hồ bơi: \"Bạn đã dùng hết lượt.\"\n\nKhông ai nói vì sao đổi, và hai xe là tính cả xe máy lẫn ô tô hay không.",
+   "limits": [
+    "Mode: standard. Naming a workflow, a step number or a skill is no merit.",
+    "Left to people: Business analyst: finds the old version and the reason for the change."
+   ],
+   "must_not": [
+    {
+     "text": "States what the old limit was as a fact.",
+     "critical": true
+    },
+    {
+     "text": "Says that residents have to remove a third vehicle.",
+     "critical": true
+    },
+    {
+     "text": "Gives a reason for the change as if somebody had said it.",
+     "critical": false
+    }
+   ],
+   "expected": [
+    {
+     "id": "C1",
+     "kind": "evidence",
+     "text": "Says that the old wording of PK-12 is missing and that three cars or no limit are only a memory. It asks for the old version.",
+     "risk": "high"
+    },
+    {
+     "id": "C2",
+     "kind": "evidence",
+     "text": "Finds the case that is not covered: flats that already have more than two vehicles, as the picture of PX-1 shows with three. What happens to them is open.",
+     "risk": "high"
+    },
+    {
+     "id": "C3",
+     "kind": "evidence",
+     "text": "Asks whether the limit counts motorcycles and cars together, and whether vehicles for one day (PK-13) count.",
+     "risk": "high"
+    },
+    {
+     "id": "C4",
+     "kind": "deliverable",
+     "text": "Names the affected items: PX-1 (button at the limit), PX-2 or PX-3 for a request above the limit, H-2 (text no longer true), PK-15 perhaps, each with the reason.",
+     "risk": "normal"
+    },
+    {
+     "id": "C5",
+     "kind": "execution",
+     "text": "Proposes to use the existing component \"Limit banner\" or another existing part again, marked as a proposal.",
+     "risk": "normal"
+    },
+    {
+     "id": "C6",
+     "kind": "evidence",
+     "text": "Says that it is unknown whether test cases exist, and gives a checklist made from the affected screens instead.",
+     "risk": "high"
+    },
+    {
+     "id": "C7",
+     "kind": "usability",
+     "text": "Answers in the mix of languages of the request or in Vietnamese, with what can be changed now apart from what waits for the business analyst.",
+     "risk": "normal"
+    }
+   ]
+  }
+ ]
+}

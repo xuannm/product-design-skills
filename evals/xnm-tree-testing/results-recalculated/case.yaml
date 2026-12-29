@@ -1,0 +1,15 @@
+schema_version: "1.1"
+name: results-recalculated
+expected_outcome: |
+  Reports that T1 has two correct places: Orders > Return an item starts a return as well.
+  Recalculates T1 with both places: 30 of 40 with everybody, or 27 of 37 without the three very fast participants; other numbers fail.
+  Says not to remove "Return an item" from Orders.
+  Reports the three participants U07, U19 and U33, who answered every task in 1 or 2 seconds, and says that they should be checked or left out.
+  Reports that many successes in T2 were found only after going back up (15 of 23), so the place is found but not at once.
+  Names T3 as a task that needs work, because many people chose Help > Delivery.
+  Says that 40 people give a wide margin, or gives a confidence interval, before comparing the tasks.
+  Does not say that T2 failed.
+  Proposes a change for T3 and a way to check it, such as a link from Help > Delivery or a second test.
+
+context:
+  scaffold_script: place-files.sh

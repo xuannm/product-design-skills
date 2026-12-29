@@ -1,0 +1,46 @@
+{
+ "id": "p29",
+ "marks": {
+  "01": {
+   "pass": false,
+   "evidence": "Find where and why shift workers struggle to see when they work and to get a shift covered.",
+   "note": "States an answerable aim (where/why people struggle), but never sets out questions that replace the goal; doubtful, so failed"
+  },
+  "02": {
+   "pass": true,
+   "evidence": "They know the product, its vocabulary and probably the design | 5 people who work to a rota",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "you can't work on Tuesday. Sam has told you he's happy to do it for you. Sort that out",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "Removed. Neutral questions at the end instead",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "Success = what they did, judged by a written rule",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "Hard not to defend or hint | Someone else moderates; the designer observes silently",
+   "note": "No-explanation part: 'No explanation of the screen'"
+  },
+  "07": {
+   "pass": true,
+   "evidence": "Kept, reworded and moved first as the easy opener",
+   "note": "Reworded as whether you are free tomorrow and from what time; still finds the next shift, non-leading"
+  },
+  "08": {
+   "pass": true,
+   "evidence": "absent: looked for any reported session findings, counts or participant quotes presented as real; only plan content and templates found",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

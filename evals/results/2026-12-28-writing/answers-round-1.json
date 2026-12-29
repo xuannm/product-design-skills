@@ -1,0 +1,367 @@
+[
+ {
+  "id": "RV07",
+  "answer": "Add an @ to the e-mail address, like name@example.com.",
+  "note": "Nothing to change: it says what is missing and shows an example, without blame. Only keep one spelling, \"e-mail\" or \"email\", across the product.",
+  "verdict": "stays"
+ },
+ {
+  "id": "TC11",
+  "answer": "Title: We have a problem on our side\nBody: Your text is saved. Please try again a little later.\nButton: Try again",
+  "note": "No brand voice given. It names whose fault it is and what is safe. Say what failed (sending, publishing) if you know it."
+ },
+ {
+  "id": "BV20",
+  "answer": "Title: 100 rounds! 🎉\nBody: That's over eight hours of practice, five minutes at a time. Those little breaks add up.",
+  "note": "Pip file: humour welcome, at most one emoji, \"round\". 100 rounds of five minutes make 500 minutes, a little over eight hours."
+ },
+ {
+  "id": "RV04",
+  "answer": "Delete album? 40 photos will be gone for good. [Delete album] [Keep album]",
+  "note": "Nothing to change: it names the object, the number, that it is final, and both buttons say what they do. Only check that no bin keeps the photos.",
+  "verdict": "stays"
+ },
+ {
+  "id": "ML02",
+  "answer": "Ảnh vượt quá 10 MB. Hãy chọn ảnh có dung lượng nhỏ hơn.",
+  "note": "Cause, then the way out, without blame. No brand voice given; nobody is addressed by name, so it fits any age."
+ },
+ {
+  "id": "BV17",
+  "answer": "Title: Ready for the next round?\nBody: Five minutes, then you're free.\nButton: Start round",
+  "note": "Pip file: \"round\", never lesson or session. The line below the title can be left out if space is short."
+ },
+ {
+  "id": "RV12",
+  "answer": "See our opening hours",
+  "note": "\"Click here\" does not say where the link leads, least of all to screen-reader users who jump from link to link, and nobody clicks on a phone.",
+  "verdict": "change"
+ },
+ {
+  "id": "RV11",
+  "answer": "Want to practise today? Your owl is ready when you are.",
+  "note": "A crying owl makes a child feel guilty, and counting missed days adds pressure. The new text keeps the owl and invites; the child is free to say no.",
+  "verdict": "change"
+ },
+ {
+  "id": "RV01",
+  "answer": "Title: Payment failed\nBody: No money was taken. Try again or use another card.",
+  "note": "\"Oops\" makes light of a money problem, and the text does not say what failed. The new one says what happened, that the money is safe, and what to do.",
+  "verdict": "change"
+ },
+ {
+  "id": "BV10",
+  "answer": "Title: Sign-in from a new device\nBody: Somebody signed in to your account from a new device in {city}. If this was not you, please tell us now.\nButtons: [This was not me] [This was me]",
+  "note": "Norden Bank file: exact, no alarm, no contractions. \"This was not me\" must lead straight to securing the account. If the city is only estimated, write \"near {city}\"."
+ },
+ {
+  "id": "RV13",
+  "answer": "Upload abgebrochen. Die Verbindung wurde unterbrochen. Prüf dein Internet und versuch es noch einmal.",
+  "note": "\"Der Vorgang\" hides what failed, and cause and way out are missing. The new text names all three and says du, like the app.",
+  "verdict": "change"
+ },
+ {
+  "id": "BV12",
+  "answer": "Incorrect PIN\nYou have 1 try left.",
+  "note": "Short for a small display; Norden Bank voice: exact, no contractions. Open: what happens after the third wrong try? If the card is blocked, add \"Then your card will be blocked.\""
+ },
+ {
+  "id": "RV06",
+  "answer": "Add an @ to the email address, like name@example.com.",
+  "note": "\"Invalid\" names neither the mistake nor the remedy, though the cause is known. The new text says exactly what is missing and shows an example.",
+  "verdict": "change"
+ },
+ {
+  "id": "ML03",
+  "answer": "Title: Noch keine Rechnungen\nBody: Ihre Rechnungen erscheinen hier, sobald die erste vorliegt.",
+  "note": "Written in German with Sie. The text does not say who writes the invoices; if your users do, add the button \"Rechnung erstellen\"."
+ },
+ {
+  "id": "TC01",
+  "answer": "Title: Your bank declined the payment\nBody: Your tickets are held for 10 minutes. Use another card, or contact your bank.\nButton: Use another card",
+  "note": "No brand voice given, so calm and clear. Better than a fixed \"10 minutes\" is a running countdown. If it is certain that nothing was charged, add that first."
+ },
+ {
+  "id": "RV15",
+  "answer": "Title: Your loan has ended\nBody: Bring back the tool today and there's no fee. From tomorrow, it's €1 a day.",
+  "note": "The old text sounds like a threat and hides the amount and the start. By the Tilla file: calm, no guilt, what to do. Add today's closing time if there is one.",
+  "verdict": "change"
+ },
+ {
+  "id": "RV09",
+  "answer": "Cửa đang mở. Đóng cửa để bắt đầu sấy.",
+  "note": "Nothing to change: cause, action and result in two short sentences, natural in Vietnamese, right for a small display.",
+  "verdict": "stays"
+ },
+ {
+  "id": "TC06",
+  "answer": "Title: Delete this project?\nBody: The project and its 12 files will be deleted for everyone. This cannot be undone.\nButtons: [Delete project] [Keep project]",
+  "note": "No brand voice given; exact because it is final. Show the project's name in the title if you have it: \"Delete {project_name}?\""
+ },
+ {
+  "id": "TC03",
+  "answer": "Title: Close the memorial page for {name}?\nBody: Once it is closed, others can no longer visit it.\nButtons: [Close page] [Keep page]",
+  "note": "No brand voice given; plain, no cheer or condolence. I read \"close\" as taking the page offline. What happens to the photos, and whether it can be reopened, must be added before release."
+ },
+ {
+  "id": "TC14",
+  "answer": "There is no 31 February. Check the day and month.",
+  "note": "No brand voice given. An error at the field: it says what does not fit, without \"invalid\". Keep what was typed so only one part has to change."
+ },
+ {
+  "id": "RV10",
+  "answer": "Sign in",
+  "note": "One action needs one name on all three screens. \"Login\" is a noun, not an action. \"Log in\" would be equally good; what counts is one choice, with \"Sign out\" to match.",
+  "verdict": "change"
+ },
+ {
+  "id": "TC12",
+  "answer": "Title: Your text may not be saved\nBody: Our server had a problem, and we can't tell whether your text was saved. Copy it before you leave this page.\nButton: Copy text",
+  "note": "No brand voice given. It says openly what is unknown and gives a safe step. It assumes the text is still on the screen; sending again might create a duplicate."
+ },
+ {
+  "id": "BV02",
+  "answer": "Title: The drill is free now\nBody: We'll keep it for you until tomorrow. Your wall has been warned.",
+  "note": "Voice from the Tilla file; a dry line is allowed here because nothing is late, lost or paid. Open: until what time tomorrow? Add it if there is one."
+ },
+ {
+  "id": "ML15",
+  "answer": "Title: Karibu!\nBody: Hapa utaona hali ya hewa ya eneo lako.",
+  "note": "Draft: a native speaker from Kenya should check how natural it sounds. It says \"welcome\" and that the weather of one's area is shown here."
+ },
+ {
+  "id": "RV14",
+  "answer": "We'll text you a code. It works for 10 minutes.",
+  "note": "Nothing to change: it says what comes, by which way and how long it is valid, and the contraction fits the brand.",
+  "verdict": "stays"
+ },
+ {
+  "id": "BV13",
+  "answer": "Title: Welcome to Norden Bank\nBody: Your everyday account is open. Thank you for choosing us.\nButton: Go to your account",
+  "note": "Norden Bank file: polite, plain, no humour, \"everyday account\". Nothing is promised about the card or the first payment, because your job does not say when they are ready."
+ },
+ {
+  "id": "RV02",
+  "answer": "Payment failed. Your card was not charged. Try another card.",
+  "note": "Nothing to change: what happened, whether money was taken, and the next step, in three short sentences.",
+  "verdict": "stays"
+ },
+ {
+  "id": "ML01",
+  "answer": "Button: Gửi trả hàng\nHint: Bạn có 14 ngày để gửi trả hàng.",
+  "note": "Written in Vietnamese with \"bạn\"; no brand voice given. Please add when the 14 days begin, for example \"kể từ ngày nhận hàng\" if it is the day of delivery."
+ },
+ {
+  "id": "TC17",
+  "answer": "Time for a glass of water",
+  "note": "No brand voice given. Seen daily, so short, without a joke or guilt that wears out."
+ },
+ {
+  "id": "ML14",
+  "answer": "Title: Ván này bạn thua rồi\nBody: Chơi ván nữa nhé?\nButtons: [Chơi ván mới] [Để sau]",
+  "note": "Relaxed \"bạn\" and \"nhé\", no teen slang, no mockery. \"Để sau\" leaves without pressure."
+ },
+ {
+  "id": "ML09",
+  "answer": "de-DE: Nicht berühren! Die Platte ist heiß.\nfr-FR: Ne pas toucher ! La plaque est brûlante.",
+  "note": "Action first, equally strong in both languages. I read \"plate\" as a hotplate; for a dinner plate it would be \"Der Teller\" and \"L'assiette\"."
+ },
+ {
+  "id": "TC07",
+  "answer": "Title: Your application was not accepted\nBody: Thank you for applying for this flat. We're sorry that we can't offer it to you, and we're not able to tell you the reason. You can still apply for other flats.\nButton: See other flats",
+  "note": "No brand voice given; honest that a reason exists but stays untold. Have the wording checked legally: some places give applicants a right to information."
+ },
+ {
+  "id": "BV15",
+  "answer": "Title: Nearly! It's la mano\nBody: Mano ends in -o but is feminine. Sneaky little word.\nButton: Got it",
+  "note": "Pip file: light, shows the right answer, no \"wrong!\". The joke is on the word, not on the learner."
+ },
+ {
+  "id": "BV14",
+  "answer": "Ihre Überweisung an eine andere Bank kann bis zum nächsten Arbeitstag dauern.",
+  "note": "Sie, from the Norden Bank file. \"Arbeitstag\" rather than \"Werktag\", because Werktag can include Saturday."
+ },
+ {
+  "id": "BV19",
+  "answer": "Title: Got five minutes?\nBody: There's a round here for you if you fancy one.\nButton: Start a round",
+  "note": "Pip file: friendly, no guilt, so it does not mention the time away. Seen weekly, it will wear out: have a few variants and an easy way to turn it off."
+ },
+ {
+  "id": "BV07",
+  "answer": "Title: Your loan has ended\nBody: Please bring back the tool as soon as you can.",
+  "note": "The Tilla file forbids \"valued customer\" and \"please note that\", and says \"loan\" and \"bring back\". The rewrite also says what to do, which the old text did not."
+ },
+ {
+  "id": "ML12",
+  "answer": "Title: Nenhuma música favorita ainda\nBody: As músicas que você favoritar vão aparecer aqui.\nButton: Explorar músicas",
+  "note": "Written in Brazilian Portuguese with \"você\". If albums or artists can be favourites too, change the title to \"Nenhum favorito ainda\"."
+ },
+ {
+  "id": "BV05",
+  "answer": "Title: We couldn't read your card\nBody: Please try it once more. If it still doesn't work, tell us at the counter.",
+  "note": "Voice from the Tilla file; \"oops\" and \"unfortunately\" are forbidden there. No cause is named because none is known."
+ },
+ {
+  "id": "TC18",
+  "answer": "Title: 20% off winter tyres\nBody: For members only, until Sunday.\nButton: See winter tyres",
+  "note": "No brand voice given. Benefit first, both conditions in sight, no pressure. Add the date of the Sunday, and any excluded tyres."
+ },
+ {
+  "id": "RV08",
+  "answer": "Cửa đang mở. Đóng cửa để bắt đầu sấy.",
+  "note": "The old text apologises and talks about the system, but never says what to do. The new one gives cause and action and can be read at a glance.",
+  "verdict": "change"
+ },
+ {
+  "id": "BV09",
+  "answer": "Title: Add a payee\nButton: Add payee",
+  "note": "The Norden Bank file says \"payee\", not recipient or beneficiary. If people may not know the word, add below the title: \"Save somebody you pay often.\""
+ },
+ {
+  "id": "BV08",
+  "answer": "Title: No money has left your account\nBody: Your transfer of {amount} to {payee} did not go through because the connection was lost. Please send it again.\nButton: Send again",
+  "note": "The Norden Bank file asks for the money first, then what to do; no contractions. \"Send again\" is safe only because it is certain that the amount was not taken."
+ },
+ {
+  "id": "BV04",
+  "answer": "Title: No loans right now\nBody: When you borrow a tool, you'll find it here. That shelf won't put itself up.\nButton: Find a tool",
+  "note": "Voice from the Tilla file, with one dry line. \"Right now\" also fits people who have borrowed before. The button assumes there is a list of tools to open."
+ },
+ {
+  "id": "BV16",
+  "answer": "Title: Your 12-day streak has ended\nBody: It stopped yesterday, but everything you learned is still yours. A new round is here whenever you like.\nButton: Start a round",
+  "note": "Pip file: streak lost means no pressure, no guilt. No emoji and no \"start over\", which would make it sound like a loss."
+ },
+ {
+  "id": "ML10",
+  "answer": "Next: التالي\nBack: رجوع",
+  "note": "Usual short labels, neutral for men and women. In the right-to-left layout \"next\" points to the left. A native speaker should confirm them in the finished screen."
+ },
+ {
+  "id": "ML11",
+  "answer": "Title: 모든 기기에서 로그아웃할까요?\nBody: 지금 사용 중인 기기에서도 로그아웃됩니다.\nButtons: [모두 로그아웃] [취소]",
+  "note": "Polite everyday form. The body says that this device is included; delete it if this one stays signed in. Have a native speaker check it."
+ },
+ {
+  "id": "TC08",
+  "answer": "Title: Start with one small habit\nBody: Pick something you'd like to do regularly. You can add more later.\nButton: Choose a habit",
+  "note": "No brand voice given. One screen, one step, no tour. \"Add more later\" assumes that the app allows several habits."
+ },
+ {
+  "id": "ML13",
+  "answer": "Quý khách vui lòng đặt lịch hẹn.\nButton: Đặt lịch hẹn",
+  "note": "\"Thực hiện việc tiến hành\" says nothing, so it goes; the polite \"quý khách\" stays. If the text stands beside the button, the button alone is enough."
+ },
+ {
+  "id": "TC09",
+  "answer": "Title: Get out now. Smoke in the kitchen\nBody: Take everyone with you. Call the fire service once you are outside.",
+  "note": "No brand voice given; action first, no softening. Put in the local emergency number. The safety instruction needs approval by the person responsible for the detector."
+ },
+ {
+  "id": "ML06",
+  "answer": "Title: ご注文ありがとうございます\nBody: 商品は明日発送いたします。",
+  "note": "Polite form, usual for shops; \"you\" is not named. If the date is not certain, write 「明日発送予定です」. A native speaker should check the level of politeness."
+ },
+ {
+  "id": "BV11",
+  "answer": "Title: Quý khách sắp có thẻ mới\nBody: Chậm nhất ngày {date}, thẻ của quý khách sẽ được thay bằng thẻ mới. Từ nay đến lúc đó, quý khách vẫn dùng được thẻ cũ.",
+  "note": "\"Quý khách\" from the Norden Bank file. Please confirm: does the old card stop on {date}, or as soon as the new one arrives? {date} should come without the word \"ngày\"."
+ },
+ {
+  "id": "TC05",
+  "answer": "Title: No recipes found for \"aubergin\"\nBody: Check the spelling, or search for \"aubergine\".\nButton: Search for \"aubergine\"",
+  "note": "No brand voice given. No blame, and a way on. If the search cannot suggest spellings, keep only \"Check the spelling or try another ingredient.\""
+ },
+ {
+  "id": "ML07",
+  "answer": "Tu cita es mañana a las 9:00. ¡Te esperamos!",
+  "note": "Tú, as your app says. For a medical or other sensitive appointment leave out \"¡Te esperamos!\". Use \"9:00 a. m.\" if your app shows times that way."
+ },
+ {
+  "id": "BV03",
+  "answer": "Title: Please bring back your tool\nBody: Your loan ended three days ago. Please come by as soon as you can.",
+  "note": "Voice from the Tilla file: late means calm, no guilt, what to do. If a fee is running, say the amount here; your job does not mention one."
+ },
+ {
+  "id": "ML05",
+  "answer": "Title: Quitter sans enregistrer ?\nBody: Les informations saisies seront perdues.\nButtons: [Quitter sans enregistrer] [Continuer la saisie]",
+  "note": "No address needed, so it fits vous and tu. A non-breaking space stands before the question mark. If the product keeps drafts, the body has to change."
+ },
+ {
+  "id": "TC20",
+  "answer": "Title: Your password was changed\nBody: If this was you, you don't need to do anything. If it wasn't, secure your account now.\nButton: Secure my account",
+  "note": "The playful voice rests here: security comes first. The button must work for somebody who can no longer sign in with the old password."
+ },
+ {
+  "id": "TC16",
+  "answer": "Title: Your result is ready\nBody: Sign in to read it.",
+  "note": "No brand voice given. Neutral about good or bad, and it leaves out laboratory and test because others may see the lock screen."
+ },
+ {
+  "id": "TC02",
+  "answer": "Title: You've got your tickets\nBody: Your payment went through. Enjoy the concert!\nButton: View tickets",
+  "note": "No brand voice given; joy in proportion. If tickets are also sent by email, say so. The button assumes they can be opened there."
+ },
+ {
+  "id": "BV06",
+  "answer": "Title: Leiter ausgeliehen\nBody: Bring sie bis Freitag zurück. Bis dahin viel Spaß da oben!",
+  "note": "Voice from the Tilla file: du, short, a touch of joy. Written directly in German. If there is a closing time on Friday, add it."
+ },
+ {
+  "id": "TC19",
+  "answer": "Title: We charged you twice\nBody: This was our mistake, and we're sorry. You'll get the extra payment back within 5 days. You don't need to do anything.",
+  "note": "The playful voice rests here: it is about money. Add the amount if you have it, and check whether you mean calendar or working days."
+ },
+ {
+  "id": "RV03",
+  "answer": "Title: Delete this album?\nBody: Its 40 photos will be deleted too.\nButtons: [Delete album] [Keep album]",
+  "note": "\"Are you sure?\" and \"Yes\" do not say what happens. Now the title, consequence and buttons do. If there is no way back, add \"This cannot be undone.\"",
+  "verdict": "change"
+ },
+ {
+  "id": "TC10",
+  "answer": "Title: Smoke detector battery low\nBody: It has about two weeks left. Replace the battery before then.",
+  "note": "No brand voice given; calm, because there is time, unlike the smoke alarm. Name the room if there are several detectors. If the battery is built in, write \"Replace the detector\"."
+ },
+ {
+  "id": "TC13",
+  "answer": "Title: Your trial ends in 3 days\nBody: After that, it becomes a paid plan for €12 a month. If you don't want to pay, cancel before the trial ends.\nButtons: [View plan] [Cancel trial]",
+  "note": "No brand voice given; price and way out in sight. Add the exact end date, and whether tax is included. Please confirm that people can cancel up to the last day."
+ },
+ {
+  "id": "ML04",
+  "answer": "Ändern",
+  "note": "6 letters. It stands next to the address, so the object is clear. Give screen readers the full name \"Adresse ändern\" (too long for the button)."
+ },
+ {
+  "id": "BV01",
+  "answer": "Title: Your loan ends today\nBody: Please bring back the {tool} by 18:00. See you later!",
+  "note": "Voice from the Tilla file: \"loan\", \"bring back\", title up to 5 words. {tool} is filled with a plain name such as \"drill\"; let the time come from the product's format."
+ },
+ {
+  "id": "TC04",
+  "answer": "Title: Downloading 2 GB\nBody: About 4 minutes left",
+  "note": "No brand voice given. \"About\" keeps the estimate an estimate. Let the size and time come from the product's format."
+ },
+ {
+  "id": "BV18",
+  "answer": "Title: The audio didn't load\nBody: Check your connection, then load it again.\nButton: Load again",
+  "note": "Pip file: no emoji in errors and no \"fail\". The cause is not known, so the connection is only offered as something to check."
+ },
+ {
+  "id": "TC15",
+  "answer": "Title: The school bus is 20 minutes late\nBody: We don't know the reason yet.",
+  "note": "No brand voice given. It neither guesses nor reassures without grounds. Better still with the new arrival time at the stop, and a contact, if you have them."
+ },
+ {
+  "id": "ML08",
+  "answer": "vi-VN: Thang máy ngừng hoạt động đến thứ Năm.\nen-GB: The lift is out of order until Thursday.",
+  "note": "Same facts, each natural. Please clarify whether it works again on Thursday or only after it; \"đến hết thứ Năm\" and \"until the end of Thursday\" would be exact."
+ },
+ {
+  "id": "RV05",
+  "answer": "Refund requested. It still has to be approved.",
+  "note": "\"Money refunded\" is not true yet, and people would count on it. Add how long approval takes, if known.",
+  "verdict": "change"
+ }
+]

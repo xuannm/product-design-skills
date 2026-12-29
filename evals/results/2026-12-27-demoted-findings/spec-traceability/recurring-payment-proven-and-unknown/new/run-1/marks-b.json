@@ -1,0 +1,46 @@
+{
+ "id": "zbo",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "**The check screen lacks the first payment date.**",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "No screen offers either.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "**\"Balance too low\" is unknown.** The export of RP-050 failed",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "does the messaging team's text contain recipient and amount?",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "The requirement and the set-up screen say 1,000.00. Test T4 says 5,000.00.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "REQ-RP-05 has no test",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "Log events in interface document v3; no screen needed",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "absent: looked for any claim that RP-050 or push text is wrong or lacks something; only says not supplied/unreadable",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

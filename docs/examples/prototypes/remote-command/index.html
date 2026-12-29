@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roof vent, greenhouse 2</title>
+<style>
+  :root { --page:#eef1ee; --panel:#fff; --ink:#151a17; --soft:#4d5751; --line:#cdd4cf; --edge:#6d7872; --act:#17324d; --act-press:#0e2236; --on-act:#fff; --focus:#b3440b;
+    --track:#dde3df; --fill:#2f6f4f; --wait:#8a5a00; --bad:#a3271d; --bad-bg:#fbeae7; color-scheme:light; }
+  @media (prefers-color-scheme:dark) { :root { --page:#0f1412; --panel:#18201c; --ink:#eef3f0; --soft:#aab6af; --line:#344039; --edge:#84918a; --act:#cfe3f5; --act-press:#e6f1fa; --on-act:#0d1b28; --focus:#ffb074;
+    --track:#2b3630; --fill:#6fc296; --wait:#f0bf63; --bad:#ff9d92; --bad-bg:#3a1c18; color-scheme:dark; } }
+  * { box-sizing:border-box; }
+  body { margin:0; min-height:100vh; font:17px/1.5 "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; color:var(--ink); background:var(--page); }
+  button { font:inherit; }
+  :focus-visible { outline:3px solid var(--focus); outline-offset:3px; }
+  main { max-width:960px; margin:0 auto; padding:48px 24px; }
+  h1 { margin:0; font-size:28px; line-height:1.25; }
+  .sub { margin:4px 0 32px; color:var(--soft); }
+  .panel { display:grid; grid-template-columns:minmax(0,1fr) 320px; background:var(--panel); border:1px solid var(--line); }
+  .see { padding:32px; }
+  .do { padding:32px; border-left:1px solid var(--line); display:flex; flex-direction:column; gap:12px; justify-content:center; }
+  .now { margin:0; font-size:44px; line-height:1.1; font-weight:600; letter-spacing:-.02em; font-variant-numeric:tabular-nums; }
+  .word { margin:8px 0 28px; min-height:3em; color:var(--soft); }
+  .word.wait { color:var(--wait); } .word.bad { color:var(--bad); }
+  .scale { position:relative; height:16px; background:var(--track); }
+  .scale i { position:absolute; inset:0 auto 0 0; background:var(--fill); }
+  .scale b { position:absolute; top:-6px; bottom:-6px; width:3px; margin-left:-1px; background:var(--wait); }
+  .ends { display:flex; justify-content:space-between; margin-top:8px; color:var(--soft); font-size:15px; }
+  .btn { min-height:56px; padding:0 24px; border:2px solid var(--act); background:transparent; color:var(--act); font-weight:600; cursor:pointer; }
+  .btn.main { background:var(--act); color:var(--on-act); }
+  .btn.main:hover:enabled { background:var(--act-press); border-color:var(--act-press); }
+  .btn:disabled { border-color:var(--line); background:transparent; color:var(--soft); cursor:not-allowed; }
+  .log { margin:32px 0 0; }
+  .log h2 { margin:0 0 8px; font-size:18px; }
+  .log ol { list-style:none; margin:0; padding:0; border-top:1px solid var(--line); }
+  .log li { display:grid; grid-template-columns:72px 1fr; padding:8px 0; border-bottom:1px solid var(--line); font-size:16px; }
+  .log time { color:var(--soft); font-variant-numeric:tabular-nums; }
+  #review { padding:8px 24px; border-bottom:2px dashed #8a6d00; background:#fff7d6; color:#151a17; font-size:15px; }
+  #review button { min-height:32px; margin:2px 0 2px 8px; padding:0 12px; border:1px solid #8a6d00; border-radius:4px; background:#fff; color:#151a17; cursor:pointer; }
+  [hidden] { display:none !important; }
+  @media (max-width:720px) { main { padding:24px 16px; } .panel { grid-template-columns:minmax(0,1fr); } .see, .do { padding:24px 20px; } .do { border-left:0; border-top:1px solid var(--line); } .now { font-size:36px; } }
+</style>
+</head>
+<body>
+<div id="review" role="region" aria-label="Review controls, not part of the product" hidden><strong>Simulated vent:</strong><button data-sim="answers">answers</button><button data-sim="refuses">refuses</button><button data-sim="silent">stays silent</button><button data-sim="offline">goes offline</button><button data-sim="reset">start again</button></div>
+<main>
+  <h1>Roof vent</h1><p class="sub">Greenhouse 2</p>
+  <section class="panel" aria-label="Roof vent">
+    <div class="see"><p class="now" id="now"></p><p class="word" id="word" role="status"></p>
+      <div class="scale" id="scale" role="img"><i id="fill"></i><b id="goal" hidden></b></div><div class="ends" aria-hidden="true"><span>Closed</span><span>Fully open</span></div></div>
+    <div class="do"><button class="btn main" id="act"></button><button class="btn" id="other"></button></div>
+  </section>
+  <section class="log"><h2>What happened</h2><ol id="log"></ol></section>
+</main>
+<script>
+/* The page shows two different things and never mixes them: what was asked for, and what the vent reports.
+   Answers come as events, from the simulation below or from outside:
+   vent-report {position}, vent-refused {reason}, vent-offline {}, vent-online {position} */
+(function () {
+  const LIMIT = 8000, $ = id => document.getElementById(id);
+  let position, phase, goal, reason, log, timer, sim, t0, tries;
+  const words = p => p === 0 ? 'Closed' : p === 100 ? 'Fully open' : p + ' % open';
+  const asked = () => goal === 0 ? 'close' : 'open';
+  function note(text) { const s = Math.round((Date.now() - t0) / 1000); log.unshift([Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'), text]); log = log.slice(0, 6); }
+  function draw() {
+    $('now').textContent = phase === 'unavailable' ? 'Not known' : words(position);
+    const w = { idle:'', requested:'Asked to ' + asked() + '. Waiting for the vent to answer.', moving:goal === 0 ? 'Closing…' : 'Opening…', confirmed:'The vent reports: ' + words(position).toLowerCase() + '.',
+      refused:'The vent did not ' + asked() + ': ' + reason + '. It is still ' + words(position).toLowerCase() + '.', timeout:'No answer after 8 seconds. The vent may or may not move. Last report: ' + words(position).toLowerCase() + '.',
+      unavailable:'No connection to the vent since the last report: ' + words(position).toLowerCase() + '. Check it on site.' }[phase];
+    $('word').textContent = w; $('word').className = 'word ' + (phase === 'requested' || phase === 'moving' ? 'wait' : ['refused','timeout','unavailable'].includes(phase) ? 'bad' : '');
+    $('fill').style.width = position + '%'; $('fill').style.opacity = phase === 'unavailable' ? .35 : 1;
+    const busy = phase === 'requested' || phase === 'moving'; $('goal').hidden = !busy; $('goal').style.left = goal + '%';
+    $('scale').setAttribute('aria-label', phase === 'unavailable' ? 'Position not known' : words(position) + (busy ? ', asked for ' + words(goal).toLowerCase() : ''));
+    const again = phase === 'refused' || phase === 'timeout', main = $('act'), other = $('other');
+    main.textContent = busy ? 'Waiting for the vent' : again ? 'Try to ' + asked() + ' again' : position === 0 ? 'Open the vent' : 'Close the vent';
+    main.disabled = busy || phase === 'unavailable';
+    other.hidden = !(phase === 'timeout' || (position > 0 && position < 100 && !busy && phase !== 'unavailable')); other.textContent = phase === 'timeout' ? 'Ask for the position' : 'Open fully';
+    $('log').innerHTML = log.map(([t, x]) => `<li><time>${t}</time><span>${x}</span></li>`).join('') || '<li><time>–</time><span>Nothing yet</span></li>';
+    window.prototypeState = { phase, position, goal, tries };
+  }
+  function ask(to) { goal = to; phase = 'requested'; tries++; note('Asked the vent to ' + asked()); clearTimeout(timer); timer = setTimeout(() => { phase = 'timeout'; note('No answer'); draw(); }, LIMIT); draw(); window.dispatchEvent(new CustomEvent('vent-command', { detail:{ goal } })); }
+  function on(name, fn) { window.addEventListener(name, e => { fn(e.detail || {}); draw(); }); }
+  on('vent-report', d => { if (phase === 'unavailable') return; position = d.position; const busy = ['requested','moving','timeout'].includes(phase);
+    if (busy && position === goal) { clearTimeout(timer); phase = 'confirmed'; note('Vent reports: ' + words(position).toLowerCase()); }
+    else if (busy) { clearTimeout(timer); phase = 'moving'; timer = setTimeout(() => { phase = 'timeout'; note('No further report'); draw(); }, LIMIT); }
+    else note('Moved on site: ' + words(position).toLowerCase()); });
+  on('vent-refused', d => { clearTimeout(timer); phase = 'refused'; reason = d.reason || 'no reason given'; note('Refused: ' + reason); });
+  on('vent-offline', () => { clearTimeout(timer); phase = 'unavailable'; note('Connection lost'); });
+  on('vent-online', d => { phase = 'idle'; position = d.position; note('Connected again: ' + words(position).toLowerCase()); });
+  $('act').onclick = () => ask(['refused','timeout'].includes(phase) ? goal : position === 0 ? 100 : 0);
+  $('other').onclick = () => { if (phase === 'timeout') { note('Asked for the position'); window.dispatchEvent(new CustomEvent('vent-command', { detail:{ goal:null } })); draw(); } else ask(100); };
+  // ---- simulation, not part of the product: stands for the vent when nothing outside sends events
+  const send = (n, d) => window.dispatchEvent(new CustomEvent(n, { detail:d }));
+  let later = [];
+  window.addEventListener('vent-command', e => { if (sim === 'external') return; later.forEach(clearTimeout); later = []; const to = e.detail.goal;
+    if (sim === 'refuses') later.push(setTimeout(() => send('vent-refused', { reason:'wind above the limit' }), 900));
+    if (sim === 'answers') { if (to === null) return later.push(setTimeout(() => send('vent-report', { position }), 500)); const from = position; for (let i = 1; i <= 4; i++) later.push(setTimeout(() => send('vent-report', { position:from + (to - from) * i / 4 }), 700 * i)); } });
+  function reset() { clearTimeout(timer); later.forEach(clearTimeout); later = []; position = 0; phase = 'idle'; goal = 0; reason = ''; log = []; tries = 0; t0 = Date.now(); sim = new URLSearchParams(location.search).get('sim') || 'answers'; draw(); }
+  $('review').onclick = e => { const s = e.target.dataset.sim; if (!s) return; if (s === 'reset') reset(); else if (s === 'offline') send('vent-offline'); else { sim = s; if (phase === 'unavailable') send('vent-online', { position }); } };
+  if (new URLSearchParams(location.search).has('review')) $('review').hidden = false;
+  reset();
+})();
+</script>
+</body>
+</html>

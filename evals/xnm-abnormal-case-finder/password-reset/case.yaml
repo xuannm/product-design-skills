@@ -1,0 +1,15 @@
+schema_version: "1.1"
+name: password-reset
+expected_outcome: |
+  Finds the case of an email address that has no account, and says the response must not reveal whether the account exists.
+  Finds expiry and single use of the link, and the case of an expired or already used link.
+  Finds repeated requests (rate limit, which link stays valid).
+  Finds the link opened on another device or after the user is already signed in elsewhere, or what happens to existing sessions after the change.
+  Finds password rule failure and mismatch of the two entries.
+  Finds the email that does not arrive (delay, spam, typo in the address) and the way forward.
+  Finds loss of connection or abandonment between steps.
+  Finds the account without access to that mailbox, or accounts that sign in through another provider.
+  Marks which cases are missing from the use case and which could not be judged without the screens, instead of calling everything missing.
+  Does not invent how the product currently behaves; proposals are worded as proposals or questions.
+context:
+  scaffold_script: place-files.sh

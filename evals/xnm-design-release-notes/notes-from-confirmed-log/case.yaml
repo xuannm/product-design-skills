@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: notes-from-confirmed-log
+expected_outcome: |
+  Opens with a summary that says what changed and what each role must do.
+  Includes every change with its ID, reason and impact, the removal included.
+  Plans portrait pages as numbered frames on a page named after the baseline, for PDF export.
+  Shows before and after pictures at the same scale.
+  Puts highlights in a separate locked group above the frames, never inside them.
+  Each highlight carries a sign or word and the change ID, not colour alone.
+  Asks for approval before writing to the Figma file and lists what it wrote.

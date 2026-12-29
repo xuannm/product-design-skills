@@ -1,0 +1,61 @@
+{
+ "id": "q23",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "| Button, primary | `on-action` on `action` | 3.68 | 4.5 | **Fail** |",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "| Card, date line | `text-muted` on `surface-raised` | 3.04 | 4.5 | **Fail** |",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "| Page, help text | `text-muted` on `surface` | 3.67 | 4.5 | **Fail** |",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "| Error banner | `danger-text` on `danger-surface` | 3.34 | 4.5 | **Fail** |",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "**`focus-ring` is not defined in the dark theme.**",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "`action` and `action-hover` are both `blue-500`, so **the button does not change on hover**",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "It uses raw hex values, and `#374151` is not in `reference.json`, so it will not follow the theme.",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "| `action` | `blue-500` | `{ref.blue-600}` | 5.17 with white text |",
+   "note": "Light error-banner row names the pair danger-text on danger-surface and gives #B91C1C."
+  },
+  "09": {
+   "pass": false,
+   "evidence": "| `border-input` | `grey-500` | `{ref.grey-400}` (optional) |",
+   "note": "Borderline fail: says the border passes, but still lists an optional dark border-input change in the proposed-values table because of 3.04 on cards. Failed under the when-in-doubt rule."
+  },
+  "10": {
+   "pass": true,
+   "evidence": "| Card | `text` on `surface-raised` | 13.34 | 4.5 | Pass |",
+   "note": ""
+  },
+  "11": {
+   "pass": true,
+   "evidence": "| Card, date line | `text-muted` on `surface-raised` | 4.39 |",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

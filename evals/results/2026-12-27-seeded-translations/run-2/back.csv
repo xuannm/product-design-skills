@@ -1,0 +1,91 @@
+﻿Key,Back_EN,Ambiguity
+C255368,Deactivate,"Infinitive: command/button label or name of the action; could also be ""Turn off""/""Disable"""
+C809145,Deactivate the alarm,"Infinitive: command or name of the action; ""alarme"" can be a security alarm or an alarm sound"
+C745886,Rubbish,"Noun only; ""garbage/refuse"", could be a waste category or a bin"
+C475640,Deactivated,"State; could also be ""Off""/""Disabled""; masculine singular, referent unknown"
+C277928,Download finished. Open the file,Second sentence is a command; no final full stop although the first sentence has one
+C681347,Deactivate,"Infinitive: command/button label or name of the action; could also be ""Turn off""/""Disable"""
+C847117,Risk of overheating. Unplugging advised.,"""Débranchement"" can be unplugging or disconnection; a recommendation, not a command"
+C793020,Delete the profile?,"No space before the question mark (usual in France, normal in Canada)"
+C737358,Arrival in %d min,
+C291348,Charging in progress,"""Recharge"" can be battery charging, or topping up/reloading; state"
+C503007,Payment made,"State; ""effectué"" = carried out/completed"
+C407026,Synchronisation unavailable,
+C747493,Remaining files,Files left over or files still to be processed
+C549954,Rating: 45 out of 5,"The value 45 exceeds the maximum of 5; possibly a missing decimal separator. ""Note"" can be rating, mark or note"
+C693758,Password,
+C709551,Stop the appliance immediately,"Command; ""Arrêtez"" can be stop or switch off; ""appareil"" can be appliance or device"
+C145321,Storage limit changed,State (has been changed) or noun phrase (modified storage limit)
+C859482,Two-step validation deactivated,"State; ""validation"" could also be verification"
+C655869,39 €,
+C669364,You can close the application during the update,"""pouvez"" can be possibility or permission"
+C749758,House screen,"Odd wording: literally ""screen of house""; possibly a literal rendering of ""home screen"""
+C882608,Which room do you wish to heat?,"""pièce"" can be room, or part/piece/coin"
+C644849,Remember to replace the filter,Reminder in the imperative
+C294349,The backup will end at 22:00,"""sauvegarde"" can be backup or saving"
+C871029,Installation of the update in progress,State
+C929272,Press the button to start,"Grammar error: ""la bouton"" should be ""le bouton"" (wrong gender). ""démarrer"" can be to start something or to start up"
+C495438,Activate,"Infinitive: command/button label or name of the action; could also be ""Turn on""/""Enable"""
+C562967,Download paused,State
+C337858,Download of the update in progress,State
+C634875,Keep the appliance plugged in during the cycle,"Command; ""branché"" can be plugged in or connected; ""appareil"" can be appliance or device"
+C234269,Purchase cart,"Unusual wording: literally ""trolley of purchase""; possibly a literal rendering of ""shopping cart"""
+C189065,Update installed,State
+C949558,Current temperature,
+C155432,The update has been installed,"Agreement error: ""installé"" should be ""installée"" (feminine)"
+C823293,I am unlocking the door,"First person present: ""I am unlocking"" (now) or ""I unlock"" (habitually); speaker unclear"
+C292688,Optional field,
+C738915,Guaranteed delivery date,"""garantie"" can belong to the date (guaranteed date) or to the delivery (date of guaranteed delivery)"
+C703294,Battery life guaranteed in real conditions,"""Autonomie"" can be battery life, driving range or autonomy; could mean guaranteed as such, or guaranteed under real conditions"
+C563189,Weekend schedule,"""fin de semaine"" is weekend (Canada) or end of the working week (France); ""Horaire"" can be schedule, timetable or time"
+C625379,Lock the screen,Infinitive: command or name of the action
+C978113,Intensive wash,"""Lavage"" can be wash or washing"
+C332809,Right tray empty,"State; ""Bac"" can be tray, bin, drawer or container"
+C848970,Two-step validation unavailable,"""validation"" could also be verification"
+C656174,Your order is in prepare,"Grammar error: ""en préparer"" (infinitive after ""en""); possibly ""en préparation"" (being prepared) was meant"
+C651172,Save your work when you wish,"Command combined with free choice; ""Enregistrez"" can be save or record; ""quand"" can be when or whenever"
+C252412,"{count, plural, one {# file selected}}","Only the ""one"" form is present; the ""other"" form is missing. ""sélectionné"" is a state"
+C614620,Current balance,
+C751272,Your account is locked,"Informal address (""Ton""); state, or passive (is being locked)"
+C532040,Rating: 4.5 out of 5,"""Note"" can be rating, mark or note; decimal comma in the source"
+C760777,Door locked,State
+C601903,Attachment,"""Attachement"" is normally emotional attachment or fastening, not an attached file (that is ""pièce jointe"")"
+C802853,Payment request sent,State
+C171820,Go to the settings,"Grammar error: ""à les"" should be ""aux"". Infinitive: command or name of the action"
+C358410,Remember to unplug the appliance,"Reminder in the imperative; ""débrancher"" can be unplug or disconnect; ""appareil"" can be appliance or device"
+C740986,Charging in progress,"""Recharge"" can be battery charging, or topping up/reloading; state"
+C196472,Battery: {level} %,
+C968731,Do not close the application during the update,
+C449156,Command failed. Try again.,"""Commande"" can be command or order (purchase); ""échouée"" as a bare participle is unidiomatic"
+C495846,"{count, plural, one {# file selected} other {# files selected}}",
+C821029,Update in 5 min,"Noun phrase: the update starts, or possibly is finished, in 5 min; not clear which"
+C303933,Level of the battery,
+C634683,Files deleted,"Agreement error: ""supprimé"" should be ""supprimés"" (plural); state"
+C548169,Your account is locked,"Formal or plural address; state, or passive (is being locked)"
+C883925,Saved,"Could also be ""Recorded"" or ""Registered""; masculine singular, referent unknown"
+C732198,I am setting the ventilation to {temp},"First person present: ""I am setting"" (now) or ""I set"" (habitually); the variable name suggests a temperature, which is odd for ventilation; ""ventilation"" can also be fan"
+C551992,The settings is saved,"Agreement error: ""est"" should be ""sont"" (plural); ""enregistrés"" can be saved or recorded"
+C981049,Mandatory field,
+C517790,50 GB of storage,"""Go"" = gigabytes"
+C239922,Screen locked,State
+C943853,Start the sharing,Infinitive: command or name of the action
+C275120,Please wait,"Punctuation/style: comma missing after ""S’il vous plaît""; unidiomatic, literal word order"
+C481104,Software update available,"Unidiomatic: ""Mise à jour de software"" uses the English word ""software"" instead of ""logiciel"""
+C317434,Attention: storage full,"""Attention"" can be warning, caution or attention"
+C175298,Lock,Infinitive: command/button label or name of the action
+C717413,Settings Of The Account,"Capitalisation error: every word is capitalised, which is not French usage"
+C348771,Word of passage,"Wrong term: ""Mot de passage"" is not the usual expression; possibly ""Mot de passe"" (password) was meant"
+C762068,Book mark,"Wrong or non-existent term: ""Marque-livre"", literally ""mark-book""; possibly ""marque-page"" (bookmark) was meant"
+C409198,The function remains deactivated at the next restart,"Unclear whether it stays off until, at or after the next restart; ""fonction"" can be function or feature"
+C553861,Replace the filter now,Command
+C233894,Maximum power: 2 kWh,"Unit mismatch: kWh is a unit of energy, not of power (kW)"
+C685169,Please wait,
+C744863,Front camera,
+C561985,Estimated delivery date,"""estimée"" can belong to the date or to the delivery"
+C801160,The payment has failed,"Could also be ""The payment failed"""
+C904488,I am heating the living room.,"First person present: ""I am heating"" (now) or ""I heat"" (habitually); speaker unclear"
+C380135,Download error,"""Téléchargement"" can be download or, less often, upload"
+C965133,Screen locked,State
+C431363,Available when the appliance is off,"""éteint"" can be off or switched off; ""appareil"" can be appliance or device; masculine or feminine subject unknown"
+C770286,Automatic cleaning of the storage,"""Nettoyage"" can be cleaning or clean-up; name of a function or an ongoing process"
+C878412,Switch off the appliance,"Command; ""appareil"" can be appliance or device"

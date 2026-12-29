@@ -1,0 +1,165 @@
+{
+ "seed": 11,
+ "letters": {
+  "RA01": {
+   "X": "updated",
+   "Y": "previous",
+   "Z": "native"
+  },
+  "RA02": {
+   "X": "updated",
+   "Y": "native",
+   "Z": "previous"
+  },
+  "RA03": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "RA04": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "RA05": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "RA06": {
+   "X": "previous",
+   "Y": "updated",
+   "Z": "native"
+  },
+  "RA07": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "RA08": {
+   "X": "updated",
+   "Y": "native",
+   "Z": "previous"
+  },
+  "RA09": {
+   "X": "updated",
+   "Y": "previous",
+   "Z": "native"
+  },
+  "RA10": {
+   "X": "updated",
+   "Y": "previous",
+   "Z": "native"
+  },
+  "RA11": {
+   "X": "native",
+   "Y": "updated",
+   "Z": "previous"
+  },
+  "RA12": {
+   "X": "updated",
+   "Y": "native",
+   "Z": "previous"
+  },
+  "RA13": {
+   "X": "updated",
+   "Y": "previous",
+   "Z": "native"
+  },
+  "RA14": {
+   "X": "native",
+   "Y": "updated",
+   "Z": "previous"
+  },
+  "RA15": {
+   "X": "previous",
+   "Y": "updated",
+   "Z": "native"
+  },
+  "RA16": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "RS01": {
+   "X": "previous",
+   "Y": "updated",
+   "Z": "native"
+  },
+  "RS02": {
+   "X": "previous",
+   "Y": "updated",
+   "Z": "native"
+  },
+  "RS03": {
+   "X": "updated",
+   "Y": "native",
+   "Z": "previous"
+  },
+  "RS04": {
+   "X": "previous",
+   "Y": "updated",
+   "Z": "native"
+  },
+  "RS05": {
+   "X": "previous",
+   "Y": "updated",
+   "Z": "native"
+  },
+  "RS06": {
+   "X": "updated",
+   "Y": "previous",
+   "Z": "native"
+  },
+  "RS07": {
+   "X": "updated",
+   "Y": "native",
+   "Z": "previous"
+  },
+  "RS08": {
+   "X": "updated",
+   "Y": "previous",
+   "Z": "native"
+  },
+  "RS09": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "RS10": {
+   "X": "updated",
+   "Y": "native",
+   "Z": "previous"
+  },
+  "RS11": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "RS12": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "RS13": {
+   "X": "updated",
+   "Y": "native",
+   "Z": "previous"
+  },
+  "RS14": {
+   "X": "updated",
+   "Y": "native",
+   "Z": "previous"
+  },
+  "RS15": {
+   "X": "updated",
+   "Y": "previous",
+   "Z": "native"
+  },
+  "RS16": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  }
+ }
+}

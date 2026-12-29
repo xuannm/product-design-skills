@@ -1,0 +1,282 @@
+{
+ "VQ002": [
+  "xnm",
+  "xnm-visual-design-review"
+ ],
+ "VQ004": [
+  "xnm",
+  "xnm-visual-design-review",
+  "xnm-typography-system",
+  "xnm-fintech-pack"
+ ],
+ "VQ006": [
+  "xnm",
+  "xnm-visual-design-review"
+ ],
+ "VQ008": [
+  "xnm",
+  "xnm-visual-design-review"
+ ],
+ "VQ010": [
+  "xnm",
+  "xnm-visual-design-review",
+  "xnm-health-pack"
+ ],
+ "VQ012": [
+  "xnm",
+  "xnm-visual-design-review",
+  "xnm-fintech-pack"
+ ],
+ "VQ014": [
+  "xnm",
+  "xnm-visual-design-review"
+ ],
+ "VQ016": [
+  "xnm",
+  "xnm-visual-design-review",
+  "xnm-typography-system"
+ ],
+ "VQ018": [
+  "xnm",
+  "xnm-visual-design-review",
+  "xnm-typography-system"
+ ],
+ "VQ020": [
+  "xnm",
+  "xnm-visual-design-review",
+  "xnm-data-visualization-design"
+ ],
+ "VQ022": [
+  "xnm",
+  "xnm-visual-design-review",
+  "xnm-typography-system",
+  "xnm-health-pack"
+ ],
+ "VQ024": [
+  "xnm",
+  "xnm-visual-design-review",
+  "xnm-typography-system",
+  "xnm-health-pack"
+ ],
+ "VQ026": [
+  "xnm",
+  "xnm-visual-design-review",
+  "xnm-color-system",
+  "xnm-accessibility-review",
+  "xnm-ecommerce-pack"
+ ],
+ "VQ028": [
+  "xnm",
+  "xnm-visual-design-review",
+  "xnm-accessibility-review",
+  "xnm-health-pack"
+ ],
+ "VQ030": [
+  "xnm",
+  "xnm-visual-design-review",
+  "xnm-data-visualization-design",
+  "xnm-color-system"
+ ],
+ "VQ032": [
+  "xnm",
+  "xnm-visual-design-review",
+  "xnm-states-and-feedback-design"
+ ],
+ "VQ034": [
+  "xnm",
+  "xnm-visual-design-review",
+  "xnm-conversion-review"
+ ],
+ "VQ036": [
+  "xnm",
+  "xnm-visual-design-review",
+  "xnm-ui-pixel-qa"
+ ],
+ "VQ038": [
+  "xnm",
+  "xnm-visual-design-review",
+  "xnm-ui-pixel-qa",
+  "xnm-health-pack"
+ ],
+ "VQ040": [
+  "xnm",
+  "xnm-visual-design-review",
+  "xnm-ui-pixel-qa"
+ ],
+ "VQ042": [
+  "xnm",
+  "xnm-visual-design-review"
+ ],
+ "VQ044": [
+  "xnm",
+  "xnm-visual-design-review"
+ ],
+ "VQ046": [
+  "xnm",
+  "xnm-visual-design-review",
+  "xnm-ecommerce-pack"
+ ],
+ "VQ048": [
+  "xnm",
+  "xnm-visual-design-review",
+  "xnm-health-pack"
+ ],
+ "VQ050": [
+  "xnm",
+  "xnm-visual-design-review",
+  "xnm-typography-system"
+ ],
+ "VQ052": [
+  "xnm",
+  "xnm-visual-design-review",
+  "xnm-health-pack"
+ ],
+ "VQ054": [
+  "xnm",
+  "xnm-visual-design-review"
+ ],
+ "VQ056": [
+  "xnm",
+  "xnm-visual-design-review"
+ ],
+ "VQ058": [
+  "xnm",
+  "xnm-visual-design-review",
+  "xnm-ui-pixel-qa"
+ ],
+ "VQ060": [
+  "xnm",
+  "xnm-visual-design-review",
+  "xnm-ui-pixel-qa",
+  "xnm-fintech-pack"
+ ],
+ "VQ062": [
+  "xnm",
+  "xnm-visual-design-review"
+ ],
+ "VQ064": [
+  "xnm",
+  "xnm-visual-design-review",
+  "xnm-ecommerce-pack"
+ ],
+ "VQ066": [
+  "xnm",
+  "xnm-visual-design-review",
+  "xnm-ui-pixel-qa",
+  "xnm-review-orchestrator",
+  "xnm-fintech-pack"
+ ],
+ "VQ068": [
+  "xnm",
+  "xnm-visual-design-review",
+  "xnm-responsive-adaptive-design",
+  "xnm-fintech-pack"
+ ],
+ "VQ070": [
+  "xnm",
+  "xnm-visual-design-review",
+  "xnm-responsive-adaptive-design",
+  "xnm-ui-pixel-qa",
+  "xnm-health-pack"
+ ],
+ "VQ072": [
+  "xnm",
+  "xnm-visual-design-review",
+  "xnm-responsive-adaptive-design"
+ ],
+ "VQ074": [
+  "xnm",
+  "xnm-visual-design-review",
+  "xnm-responsive-adaptive-design",
+  "xnm-accessibility-review"
+ ],
+ "VQ076": [
+  "xnm",
+  "xnm-visual-design-review",
+  "xnm-ecommerce-pack"
+ ],
+ "VQ078": [
+  "xnm",
+  "xnm-visual-design-review",
+  "xnm-typography-system"
+ ],
+ "VQ080": [
+  "xnm",
+  "xnm-visual-design-review",
+  "xnm-fintech-pack"
+ ],
+ "VQ082": [
+  "xnm",
+  "xnm-visual-design-review",
+  "xnm-health-pack"
+ ],
+ "VQ084": [
+  "xnm",
+  "xnm-visual-design-review",
+  "xnm-data-visualization-design"
+ ],
+ "VQ086": [
+  "xnm",
+  "xnm-review-orchestrator",
+  "xnm-visual-design-review",
+  "xnm-ecommerce-pack"
+ ],
+ "VQ088": [
+  "xnm",
+  "xnm-visual-design-review",
+  "xnm-health-pack"
+ ],
+ "VQ090": [
+  "xnm",
+  "xnm-visual-design-review"
+ ],
+ "VQ092": [
+  "xnm",
+  "xnm-visual-design-review",
+  "xnm-data-visualization-design"
+ ],
+ "VQ094": [
+  "xnm",
+  "xnm-visual-design-review"
+ ],
+ "VQ096": [
+  "xnm",
+  "xnm-visual-design-review",
+  "xnm-art-direction"
+ ],
+ "VQ098": [
+  "xnm",
+  "xnm-art-direction",
+  "xnm-color-system"
+ ],
+ "VQ100": [
+  "xnm",
+  "xnm-visual-design-review"
+ ],
+ "VQ102": [
+  "xnm",
+  "xnm-visual-design-review",
+  "xnm-art-direction",
+  "xnm-health-pack"
+ ],
+ "VQ104": [
+  "xnm",
+  "xnm-visual-design-review",
+  "xnm-fintech-pack"
+ ],
+ "VQ106": [
+  "xnm",
+  "xnm-visual-design-review"
+ ],
+ "VQ108": [
+  "xnm",
+  "xnm-visual-design-review",
+  "xnm-accessibility-review",
+  "xnm-ecommerce-pack"
+ ],
+ "VQ110": [
+  "xnm",
+  "xnm-visual-design-review",
+  "xnm-health-pack"
+ ]
+}

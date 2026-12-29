@@ -1,0 +1,46 @@
+{
+ "id": "v6c",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "Four research questions that the design can fail",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "They know the product and its vocabulary, and they want it to do well. | 5 people who work from a rota",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Something has come up and you can't work on Tuesday. Sam has told you he's happy to do it instead. Sort that out.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "Opinions about the calendar belong here.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "What people do, plus an agreed definition of a blocking problem",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "People also soften criticism in front of the designer. | No explanation. Someone else moderates",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "A friend wants to meet up this week. Before you reply, check when you next have to be at work.",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "# Test plan – new rota app – 27 December 2026 – Mode: qualitative",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

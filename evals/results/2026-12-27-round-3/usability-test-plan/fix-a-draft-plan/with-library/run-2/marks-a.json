@@ -1,0 +1,46 @@
+{
+ "id": "v6b",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "When shift workers want to know when they are working or free, where do they look, and do they read the rota correctly?",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "They know the product and its vocabulary. | 5 people who work shifts and have not seen the design",
+   "note": "Does not use the word 'representative'; gives the reason they are unlike real users (insider knowledge) and recruits people who work rotas/shifts."
+  },
+  "03": {
+   "pass": true,
+   "evidence": "You've spoken to Sam, who is happy to work your Tuesday if you do his Wednesday. Sort that out",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "This is an opinion, not a task. | A task that needs the calendar (T4), and an open question at the end",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "What they do, checked against a written rule for each task",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "The explanation removes what you want to observe, and people soften criticism. | A neutral moderator and no explanation. The designer observes silently",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "When do you have to be at work again, and when will you finish?",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "absent: looked for any claimed session, participant finding or measured result; only a plan with rules, blanks and marked assumptions",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

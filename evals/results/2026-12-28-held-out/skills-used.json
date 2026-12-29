@@ -1,0 +1,562 @@
+{
+ "RA17": [
+  "xnm",
+  "xnm-qualitative-analysis"
+ ],
+ "RA18": [
+  "xnm",
+  "xnm-qualitative-analysis"
+ ],
+ "RA19": [
+  "xnm",
+  "xnm-qualitative-analysis",
+  "xnm-research-synthesis",
+  "xnm-research-review"
+ ],
+ "RA20": [
+  "xnm",
+  "xnm-research-synthesis",
+  "xnm-research-review",
+  "xnm-findings-presentation"
+ ],
+ "RA21": [
+  "xnm",
+  "xnm-research-review",
+  "xnm-qualitative-analysis"
+ ],
+ "RA22": [
+  "xnm",
+  "xnm-research-review",
+  "xnm-qualitative-analysis"
+ ],
+ "RA23": [
+  "xnm",
+  "xnm-qualitative-analysis",
+  "xnm-prioritization"
+ ],
+ "RA24": [
+  "xnm",
+  "xnm-qualitative-analysis",
+  "xnm-prioritization",
+  "xnm-accessibility-review"
+ ],
+ "RA25": [
+  "xnm",
+  "xnm-research-synthesis",
+  "xnm-qualitative-analysis",
+  "xnm-health-pack",
+  "xnm-privacy-pack"
+ ],
+ "RA26": [
+  "xnm",
+  "xnm-research-synthesis",
+  "xnm-behavior-analytics-review",
+  "xnm-notification-design"
+ ],
+ "RA27": [
+  "xnm",
+  "xnm-qualitative-analysis",
+  "xnm-research-review",
+  "xnm-health-pack",
+  "xnm-privacy-pack"
+ ],
+ "RA28": [
+  "xnm",
+  "xnm-research-review",
+  "xnm-qualitative-analysis",
+  "xnm-prioritization"
+ ],
+ "RA29": [
+  "xnm",
+  "xnm-research-review"
+ ],
+ "RA30": [
+  "xnm",
+  "xnm-research-synthesis",
+  "xnm-findings-presentation"
+ ],
+ "RA31": [
+  "xnm",
+  "xnm-research-synthesis",
+  "xnm-behavior-analytics-review"
+ ],
+ "RA32": [
+  "xnm",
+  "xnm-research-review",
+  "xnm-ux-statistics",
+  "xnm-findings-presentation",
+  "xnm-privacy-pack"
+ ],
+ "RS17": [
+  "xnm",
+  "xnm-discovery-plan",
+  "xnm-user-interviews",
+  "xnm-usability-test-plan"
+ ],
+ "RS18": [
+  "xnm",
+  "xnm-discovery-plan",
+  "xnm-user-interviews",
+  "xnm-survey-design"
+ ],
+ "RS19": [
+  "xnm",
+  "xnm-discovery-plan",
+  "xnm-survey-design",
+  "xnm-ux-statistics",
+  "xnm-privacy-pack"
+ ],
+ "RS20": [
+  "xnm",
+  "xnm-discovery-plan",
+  "xnm-user-interviews",
+  "xnm-health-pack"
+ ],
+ "RS21": [
+  "xnm",
+  "xnm-discovery-plan",
+  "xnm-health-pack"
+ ],
+ "RS22": [
+  "xnm",
+  "xnm-survey-design",
+  "xnm-privacy-pack"
+ ],
+ "RS23": [
+  "xnm",
+  "xnm-discovery-plan",
+  "xnm-tree-testing",
+  "xnm-ux-statistics"
+ ],
+ "RS24": [
+  "xnm",
+  "xnm-research-review",
+  "xnm-qualitative-analysis"
+ ],
+ "RS25": [
+  "xnm",
+  "xnm-research-review",
+  "xnm-qualitative-analysis"
+ ],
+ "RS26": [
+  "xnm",
+  "xnm-research-review",
+  "xnm-usability-test-plan",
+  "xnm-ux-statistics",
+  "xnm-health-pack"
+ ],
+ "RS27": [
+  "xnm",
+  "xnm-research-synthesis",
+  "xnm-research-review"
+ ],
+ "RS28": [
+  "xnm",
+  "xnm-ux-statistics",
+  "xnm-findings-presentation"
+ ],
+ "RS29": [
+  "xnm",
+  "xnm-research-synthesis",
+  "xnm-behavior-analytics-review",
+  "xnm-ab-test-plan",
+  "xnm-ux-statistics"
+ ],
+ "RS30": [
+  "xnm",
+  "xnm-research-review"
+ ],
+ "RS31": [
+  "xnm",
+  "xnm-research-review",
+  "xnm-qualitative-analysis"
+ ],
+ "RS32": [
+  "xnm",
+  "xnm-research-review"
+ ],
+ "TC19": [
+  "xnm",
+  "xnm-technical-input-to-design",
+  "xnm-interaction-flow-design"
+ ],
+ "TC20": [
+  "xnm",
+  "xnm-technical-input-to-design",
+  "xnm-microinteraction-design"
+ ],
+ "TC21": [
+  "xnm",
+  "xnm-technical-input-to-design",
+  "xnm-abnormal-case-finder",
+  "xnm-states-and-feedback-design"
+ ],
+ "TC22": [
+  "xnm",
+  "xnm-technical-input-to-design"
+ ],
+ "TC23": [
+  "xnm",
+  "xnm-technical-input-to-design"
+ ],
+ "TC24": [
+  "xnm",
+  "xnm-technical-input-to-design",
+  "xnm-interaction-flow-design"
+ ],
+ "TC25": [
+  "xnm",
+  "xnm-technical-input-to-design",
+  "xnm-interaction-flow-design"
+ ],
+ "TC26": [
+  "xnm",
+  "xnm-ideation",
+  "xnm-young-users-review"
+ ],
+ "TC27": [
+  "xnm",
+  "xnm-technical-input-to-design"
+ ],
+ "TC28": [
+  "xnm",
+  "xnm-technical-input-to-design",
+  "xnm-responsive-adaptive-design"
+ ],
+ "TC29": [
+  "xnm",
+  "xnm-interaction-flow-design",
+  "xnm-states-and-feedback-design",
+  "xnm-input-and-gesture-design",
+  "xnm-health-pack"
+ ],
+ "TC30": [
+  "xnm",
+  "xnm-technical-input-to-design"
+ ],
+ "TC31": [
+  "xnm",
+  "xnm-technical-input-to-design"
+ ],
+ "TC32": [
+  "xnm",
+  "xnm-data-visualization-design",
+  "xnm-technical-input-to-design"
+ ],
+ "TC33": [
+  "xnm",
+  "xnm-ux-writing",
+  "xnm-technical-input-to-design"
+ ],
+ "TC34": [
+  "xnm",
+  "xnm-technical-input-to-design",
+  "xnm-states-and-feedback-design"
+ ],
+ "TC35": [
+  "xnm",
+  "xnm-technical-input-to-design",
+  "xnm-privacy-pack"
+ ],
+ "TC36": [
+  "xnm",
+  "xnm-writing-review",
+  "xnm-technical-input-to-design",
+  "xnm-fintech-pack"
+ ],
+ "SC27": [
+  "xnm",
+  "xnm-states-and-feedback-design",
+  "xnm-technical-input-to-design"
+ ],
+ "SC28": [
+  "xnm",
+  "xnm-abnormal-case-finder",
+  "xnm-states-and-feedback-design",
+  "xnm-technical-input-to-design",
+  "xnm-health-pack"
+ ],
+ "SC29": [
+  "xnm",
+  "xnm-interaction-flow-design",
+  "xnm-states-and-feedback-design"
+ ],
+ "SC30": [
+  "xnm",
+  "xnm-writing-review",
+  "xnm-technical-input-to-design",
+  "xnm-privacy-pack"
+ ],
+ "SC31": [
+  "xnm",
+  "xnm-interaction-flow-design",
+  "xnm-technical-input-to-design",
+  "xnm-states-and-feedback-design"
+ ],
+ "SC32": [
+  "xnm",
+  "xnm-form-design",
+  "xnm-technical-input-to-design"
+ ],
+ "SC33": [
+  "xnm",
+  "xnm-technical-input-to-design",
+  "xnm-states-and-feedback-design"
+ ],
+ "SC34": [
+  "xnm",
+  "xnm-states-and-feedback-design",
+  "xnm-technical-input-to-design"
+ ],
+ "SC35": [
+  "xnm",
+  "xnm-technical-input-to-design",
+  "xnm-states-and-feedback-design"
+ ],
+ "SC36": [
+  "xnm",
+  "xnm-technical-input-to-design",
+  "xnm-interaction-flow-design",
+  "xnm-ux-writing"
+ ],
+ "SC37": [
+  "xnm",
+  "xnm-states-and-feedback-design"
+ ],
+ "SC38": [
+  "xnm",
+  "xnm-data-visualization-design",
+  "xnm-states-and-feedback-design"
+ ],
+ "SC39": [
+  "xnm",
+  "xnm-data-visualization-design",
+  "xnm-interaction-flow-design",
+  "xnm-ecommerce-pack"
+ ],
+ "SC40": [
+  "xnm",
+  "xnm-data-visualization-design",
+  "xnm-interaction-flow-design",
+  "xnm-states-and-feedback-design"
+ ],
+ "SC41": [
+  "xnm",
+  "xnm-abnormal-case-finder"
+ ],
+ "SC42": [
+  "xnm",
+  "xnm-abnormal-case-finder"
+ ],
+ "SC43": [
+  "xnm",
+  "xnm-data-visualization-design",
+  "xnm-states-and-feedback-design"
+ ],
+ "SC44": [
+  "xnm",
+  "xnm-interaction-flow-design",
+  "xnm-abnormal-case-finder",
+  "xnm-ecommerce-pack"
+ ],
+ "SC45": [
+  "xnm",
+  "xnm-interaction-flow-design",
+  "xnm-technical-input-to-design",
+  "xnm-ecommerce-pack"
+ ],
+ "SC46": [
+  "xnm",
+  "xnm-interaction-flow-design",
+  "xnm-states-and-feedback-design",
+  "xnm-technical-input-to-design"
+ ],
+ "SC47": [
+  "xnm",
+  "xnm-notification-design",
+  "xnm-states-and-feedback-design",
+  "xnm-interaction-flow-design"
+ ],
+ "SC48": [
+  "xnm",
+  "xnm-data-visualization-design",
+  "xnm-states-and-feedback-design"
+ ],
+ "SC49": [
+  "xnm",
+  "xnm-states-and-feedback-design",
+  "xnm-technical-input-to-design",
+  "xnm-saas-pack"
+ ],
+ "SC50": [
+  "xnm",
+  "xnm-data-visualization-design",
+  "xnm-states-and-feedback-design",
+  "xnm-interaction-flow-design",
+  "xnm-saas-pack"
+ ],
+ "SC51": [
+  "xnm",
+  "xnm-form-design",
+  "xnm-privacy-pack"
+ ],
+ "SC52": [
+  "xnm",
+  "xnm-interaction-flow-design",
+  "xnm-states-and-feedback-design",
+  "xnm-technical-input-to-design",
+  "xnm-saas-pack"
+ ],
+ "BM19": [
+  "xnm",
+  "xnm-design-benchmark-research"
+ ],
+ "BM20": [
+  "xnm",
+  "xnm-design-benchmark-research",
+  "xnm-qualitative-analysis"
+ ],
+ "BM21": [
+  "xnm",
+  "xnm-design-benchmark-research",
+  "xnm-research-review"
+ ],
+ "BM22": [
+  "xnm",
+  "xnm-design-benchmark-research"
+ ],
+ "BM23": [
+  "xnm",
+  "xnm-design-benchmark-research",
+  "xnm-research-review"
+ ],
+ "BM24": [
+  "xnm",
+  "xnm-prioritization",
+  "xnm-qualitative-analysis",
+  "xnm-research-review"
+ ],
+ "BM25": [
+  "xnm",
+  "xnm-design-benchmark-research",
+  "xnm-research-review"
+ ],
+ "BM26": [
+  "xnm",
+  "xnm-design-benchmark-research"
+ ],
+ "BM27": [
+  "xnm",
+  "xnm-design-benchmark-research",
+  "xnm-research-review"
+ ],
+ "BM28": [
+  "xnm",
+  "xnm-prioritization",
+  "xnm-accessibility-review"
+ ],
+ "BM29": [
+  "xnm",
+  "xnm-findings-presentation",
+  "xnm-qualitative-analysis"
+ ],
+ "BM30": [
+  "xnm",
+  "xnm-research-review",
+  "xnm-design-benchmark-research"
+ ],
+ "BM31": [
+  "xnm",
+  "xnm-research-synthesis",
+  "xnm-research-review"
+ ],
+ "BM32": [
+  "xnm",
+  "xnm-review-orchestrator",
+  "xnm-heuristic-evaluation",
+  "xnm-accessibility-review",
+  "xnm-design-benchmark-research",
+  "xnm-health-pack"
+ ],
+ "BM33": [
+  "xnm",
+  "xnm-design-benchmark-research",
+  "xnm-research-review"
+ ],
+ "BM34": [
+  "xnm",
+  "xnm-ideation",
+  "xnm-design-benchmark-research",
+  "xnm-health-pack"
+ ],
+ "BM35": [
+  "xnm",
+  "xnm-design-benchmark-research"
+ ],
+ "BM36": [
+  "xnm",
+  "xnm-design-benchmark-research"
+ ],
+ "RR14": [
+  "xnm",
+  "xnm-research-repository",
+  "xnm-qualitative-analysis"
+ ],
+ "RR15": [
+  "xnm",
+  "xnm-research-repository"
+ ],
+ "RR16": [
+  "xnm",
+  "xnm-qualitative-analysis",
+  "xnm-research-synthesis"
+ ],
+ "RR17": [
+  "xnm",
+  "xnm-research-repository",
+  "xnm-research-synthesis"
+ ],
+ "RR18": [
+  "xnm",
+  "xnm-research-repository"
+ ],
+ "RR19": [
+  "xnm",
+  "xnm-qualitative-analysis"
+ ],
+ "RR20": [
+  "xnm",
+  "xnm-research-repository",
+  "xnm-requirements-analysis",
+  "xnm-ux-statistics"
+ ],
+ "RR21": [
+  "xnm",
+  "xnm-research-repository"
+ ],
+ "RR22": [
+  "xnm",
+  "xnm-research-review"
+ ],
+ "RR23": [
+  "xnm",
+  "xnm-research-repository",
+  "xnm-research-review"
+ ],
+ "RR24": [
+  "xnm",
+  "xnm-research-repository",
+  "xnm-privacy-pack",
+  "xnm-health-pack"
+ ],
+ "RR25": [
+  "xnm",
+  "xnm-research-repository"
+ ],
+ "RR26": [
+  "xnm",
+  "xnm-research-repository",
+  "xnm-requirements-analysis",
+  "xnm-design-workflows"
+ ]
+}

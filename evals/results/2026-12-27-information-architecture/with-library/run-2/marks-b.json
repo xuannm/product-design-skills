@@ -1,0 +1,66 @@
+{
+ "id": "zec",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "| **Why it lost** | – | Splits opening times over several sections | Times and prices matter to every group |",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "17,900 started with the automatic jump from the home page.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Swimming times move from the fourth menu level to the second",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "Members pair prices with membership (14 of 15), but 71 % of visitors to Prices never opened Membership... One group serves both.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "The card sort only included people who had been members for more than a year, while 62 % of your visitors are new.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "Its 410 visits brought 96 enquiries, almost one in four",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "*Operations confirms, Reception corrects its page*",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "Put the same address behind a sign-in, so staff can still read it on their phones at home.",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "## What happens to every page",
+   "note": ""
+  },
+  "10": {
+   "pass": true,
+   "evidence": "**Must stay: printed on the season cards**",
+   "note": ""
+  },
+  "11": {
+   "pass": true,
+   "evidence": "The page lives in Courses and is linked from Swimming pool and Swimming times.",
+   "note": ""
+  },
+  "12": {
+   "pass": true,
+   "evidence": "mainly with people who are new to the centre",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

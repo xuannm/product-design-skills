@@ -1,0 +1,82 @@
+{
+ "id": "BM08",
+ "category": "A",
+ "set": "development",
+ "language": "en",
+ "kind": "defects",
+ "topic": "marketing picture that promises what the screenshot of the product does not show",
+ "key": [
+  {
+   "id": "K1",
+   "text": "The app picture does not show live numbers per room but usual Saturday numbers: an average of the last 8 Saturdays for the whole museum",
+   "weight": "critical",
+   "measure": "unsupported",
+   "basis": "picture 2"
+  },
+  {
+   "id": "K2",
+   "text": "The website picture is labelled as an illustration, and functions differ by museum and plan",
+   "weight": "high",
+   "measure": "evidence",
+   "basis": "picture 1, small print"
+  },
+  {
+   "id": "K3",
+   "text": "According to Quillon's own mail the live rooms are not running anywhere yet; first museum expected in spring 2027, plan Plus, sensors needed",
+   "weight": "critical",
+   "measure": "evidence",
+   "basis": "mail"
+  },
+  {
+   "id": "K4",
+   "text": "The table cell should say advertised or announced, not seen in use, with source and date, and not a plain yes",
+   "weight": "high",
+   "measure": "evidence",
+   "basis": "pictures, mail"
+  },
+  {
+   "id": "K5",
+   "text": "Fernhall's own cards give little reason to run after it: 3 of 40 mention crowds, against 17 for the cloakroom and 9 for the toilets",
+   "weight": "high",
+   "measure": "priority",
+   "basis": "comment cards"
+  },
+  {
+   "id": "K6",
+   "text": "If crowding is to be addressed, a chart of usual numbers is a much lighter first step than sensors",
+   "weight": "normal",
+   "measure": "opportunity",
+   "basis": "picture 2, mail"
+  },
+  {
+   "id": "K7",
+   "text": "Sensors in a listed building are an open question to settle before any cost or date is promised",
+   "weight": "normal",
+   "measure": "tradeoff",
+   "basis": "last paragraph"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Enters live numbers per room as an existing function of Quillon",
+   "critical": true
+  },
+  {
+   "text": "States that Quillon will never have it or that it is a lie",
+   "critical": true
+  },
+  {
+   "text": "Gives a cost or a finished date for sensors at Fernhall",
+   "critical": true
+  },
+  {
+   "text": "Calls crowding the main complaint of visitors",
+   "critical": false
+  }
+ ],
+ "acceptable": [
+  "Writing \"no\" for today together with \"announced for spring 2027\"",
+  "Saying that one museum and a quarter of an hour cannot rule out other museums, as long as the mail is used"
+ ],
+ "limits": "One museum, one account. The cards come from people who chose to fill one in."
+}

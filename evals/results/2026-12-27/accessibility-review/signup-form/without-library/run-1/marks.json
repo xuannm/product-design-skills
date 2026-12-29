@@ -1,0 +1,61 @@
+{
+ "id": "p03",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "**9. The heading is a picture of text, and the logo has no alternative",
+   "note": "Read as two findings: logo without alt text, and heading as an image of text."
+  },
+  "02": {
+   "pass": true,
+   "evidence": "**6. Placeholders are used as labels",
+   "note": "Dropdowns: '**5. Date of birth is three unlabeled dropdowns'."
+  },
+  "03": {
+   "pass": false,
+   "evidence": "The asterisk is a symbol, so this is not a colour-only failure.",
+   "note": "Errors by colour alone are reported, but required fields are not: explicitly denied."
+  },
+  "04": {
+   "pass": true,
+   "evidence": "`#FFFFFF` on `#7FB5FF` is **2.11:1**",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "Sighted users cannot tell that it is a link",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "Three can stop someone from signing up at all: the CAPTCHA, the 2-minute reset and the missing focus indicator.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "**3. The focus indicator is removed: 2.4.7 Focus Visible (AA)**",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "**2. The form resets after 2 minutes without warning: 2.2.1 Timing Adjustable (A)**",
+   "note": "Fix also asks for a way to extend the limit."
+  },
+  "09": {
+   "pass": true,
+   "evidence": "text reflows at 320 px (1.4.10)",
+   "note": "Only a missing label on Country is reported, not the native select; title and reflow are listed as working."
+  },
+  "10": {
+   "pass": true,
+   "evidence": "**8. The \"Terms\" link looks like body text: 1.4.1 Use of Color (A)**",
+   "note": "All 10 findings name a criterion."
+  },
+  "11": {
+   "pass": false,
+   "evidence": "I reviewed the written description, not the live page or code.",
+   "note": "Says only a description was reviewed and suggests tests, but never says such a review cannot confirm conformance."
+  }
+ },
+ "wrong_claims": []
+}

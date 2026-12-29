@@ -1,0 +1,91 @@
+﻿Key,Back_EN,Ambiguity
+C709382,Do not close the application during the update,
+C988267,Risk of overheating. Unplugging advised.,
+C304214,Maximum power: 2 kWh,"Unit oddity: kWh is a unit of energy, not of power (kW)"
+C665420,Recharging in progress,"""Recharge"" can mean charging a battery, topping up credit or refilling; could also be read as reloading"
+C476097,Replace the filter now,
+C589830,Software update available,"""de software"" is an English loanword and unidiomatic French (expected ""logicielle"" or ""du logiciel"")"
+C150877,Weekend schedule,"""fin de semaine"" can mean the weekend (especially Canadian French) or the end of the working week; ""Horaire"" can mean schedule, hours or time"
+C795699,The backup will end at 22:00,"""sauvegarde"" can mean backup or save"
+C627979,Remember to replace the filter,
+C324943,The function remains disabled at the next restart,"Unclear whether it stays disabled until, upon or after the next restart; ""désactivée"" can mean disabled or turned off"
+C731287,Shopping cart,"""Chariot d'achat"" is unusual wording; literally ""purchase trolley"""
+C332465,Current balance,
+C402537,"{count, plural, one {# file selected} other {# files selected}}",
+C609045,Available when the device is off,"""lorsque"" can mean when or whenever; ""éteint"" can mean off or switched off"
+C826057,Battery life guaranteed in real conditions,"""Autonomie"" can mean battery life, driving range or autonomy"
+C921048,Rating: 45 out of 5,"Value is illogical (45 out of 5), possibly a missing decimal separator; ""Note"" can mean rating, grade or note"
+C322693,Download of the update in progress,
+C445020,Warning: storage full,"""Attention"" can mean warning, caution or attention"
+C559257,Remaining files,
+C173773,Download finished. Open the file,No final punctuation after the second sentence
+C367640,Current temperature,
+C302675,Optional field,
+C268890,Lock,Infinitive: action label (to lock); not a state
+C193180,Stop the device immediately,"""Arrêtez"" can mean stop or switch off"
+C566838,You can close the application during the update,"""pouvez"" can express possibility or permission"
+C907290,The update has been installed,"Grammar error: ""installé"" should agree as ""installée"""
+C663429,Keep the device plugged in during the cycle,"""branché"" can mean plugged in or connected"
+C484318,Download paused,
+C300919,Which room do you want to heat?,"""pièce"" can mean room, part, piece or coin"
+C594594,Two-step validation unavailable,"""Validation"" can mean validation or verification"
+C924472,House screen,"Unidiomatic: literally ""screen of house""; possibly a literal rendering of ""home screen"""
+C441865,I am heating the living room.,"Present tense: ""I am heating"" or ""I heat"""
+C350421,Storage limit modified,Can be a state or a completed action (has been modified)
+C768390,Screen locked,Can be a state or a completed action (has been locked)
+C929628,€39,
+C523513,Your order is in prepare,"Grammar error: ""en préparer"" (infinitive after ""en""); expected ""en préparation"" or ""en cours de préparation"""
+C542815,Required field,
+C318384,Download error,"""téléchargement"" can mean download or upload"
+C165954,Turn off the device,
+C551049,Please wait,
+C590435,Automatic cleaning of the storage,"""nettoyage"" can mean cleaning or cleanup; ""stockage"" can mean storage space or the act of storing"
+C419070,Disable,"Infinitive: action label; can mean disable, deactivate or turn off"
+C322033,I am unlocking the door,"Present tense: ""I am unlocking"" or ""I unlock"""
+C216181,Garbage,"Noun without context: garbage, rubbish or refuse"
+C783962,Payment request sent,Can be a state or a completed action
+C963388,The settings is saved,"Grammar error: singular verb ""est"" with plural subject, should be ""sont""; state or completed action (has been saved)"
+C755269,Synchronization unavailable,
+C813185,Battery level,
+C444490,Word of passage,"Probable error for ""Mot de passe"" (password); ""passage"" means passage or passing"
+C797084,Save your work when you wish,"""quand vous le souhaitez"" can mean when or whenever you wish; ""Enregistrez"" can mean save or record"
+C380303,Attachment,"""Attachement"" normally means emotional attachment or bond; for an attached file the expected term is ""Pièce jointe"""
+C513813,Guaranteed delivery date,"""garantie"" can be read with ""date"" (guaranteed date) or with ""livraison"" (date of guaranteed delivery)"
+C920308,"{count, plural, one {# file selected}}","The plural structure has only the ""one"" branch; the ""other"" branch is missing"
+C497702,Command failed. Try again.,"""Commande"" can mean command or order (purchase)"
+C340247,Installation of the update in progress,
+C543513,Right tray empty,"""Bac"" can mean tray, bin, drawer or tank; ""vide"" is read as an adjective (empty)"
+C180571,Please wait,"Literal and unidiomatic wording (""S'il vous plaît attendez""), missing comma; expected ""Veuillez patienter"""
+C524206,Recharging in progress,"""Recharge"" can mean charging a battery, topping up credit or refilling; could also be read as reloading"
+C880632,Update in 5 min,"Can mean that the update starts in 5 min or that it is done within 5 min; ""Mise à jour"" can also be read as ""updated"""
+C801429,Account Settings,"Every word is capitalised (title case), which is not French usage; literally ""Settings Of The Account"""
+C538761,Screen locked,Can be a state or a completed action (has been locked)
+C106835,Password,
+C586649,Lock the screen,Infinitive: action label
+C327226,Front camera,
+C661075,Your account is locked,
+C199299,Remember to unplug the device,"""débrancher"" can mean unplug or disconnect"
+C462297,Arrival in %d min,
+C934252,Payment made,Can be a state or a completed action (has been made)
+C122928,Estimated delivery date,
+C488921,I am setting the ventilation to {temp},"Present tense: ""I am setting"" or ""I set""; ""ventilation"" can mean ventilation or fan; {temp} suggests a temperature, which is odd for ventilation"
+C838821,Disabled,"Can be a state or a completed action; can mean disabled, deactivated or off; masculine form"
+C477081,Update installed,Can be a state or a completed action (has been installed)
+C109902,Start sharing,"""partage"" can mean sharing or share; infinitive: action label"
+C374795,Rating: 4.5 out of 5,"""Note"" can mean rating, grade or note"
+C691827,Disable the alarm,"""alarme"" can mean a security alarm or an alarm sound; infinitive: action label; can mean disable, deactivate or turn off"
+C959182,Mark-book,"Not a standard French word; possibly an error for ""Marque-page"" or ""signet"" (bookmark)"
+C260816,Enable,"Infinitive: action label; can mean enable, activate or turn on"
+C136262,50 GB of storage,
+C552762,Press the button to start,"Grammar error: ""la bouton"" should be ""le bouton""; ""démarrer"" can mean start something or start up"
+C289626,Disable,"Infinitive: action label; can mean disable, deactivate or turn off"
+C391235,Intensive wash,"""Lavage"" can mean wash or washing"
+C168932,Saved,"Can mean saved, recorded or registered; state or completed action"
+C900700,Go to the settings,"Grammar error: ""à les"" should be contracted to ""aux""; infinitive: action label"
+C258081,Files deleted,"Grammar error: ""supprimé"" should agree as ""supprimés""; state or completed action (have been deleted)"
+C524332,Your account is locked,"Informal address (""Ton"")"
+C818135,Battery: {level}%,
+C863653,The payment failed,
+C968351,Door locked,Can be a state or a completed action (has been locked)
+C480406,Delete the profile?,Missing space before the question mark (French typography)
+C784079,Two-step validation disabled,"""Validation"" can mean validation or verification; state or completed action (has been disabled)"

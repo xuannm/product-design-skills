@@ -1,0 +1,75 @@
+---
+name: xnm-cognitive-walkthrough-goms
+description: "Expert inspection of one task, step by step, with no users. Use to predict where a first-time user will fail and how long an expert will take, before testing. Not for a broad review against principles (use xnm-heuristic-evaluation), and not for testing with real people (use xnm-usability-test-plan)."
+---
+
+# Cognitive Walkthrough & GOMS
+
+Use when you need to answer "can a first-time user work out what to do" and "how long does this task take, with how many looks at the screen" before real users are available. The input is a Figma screen flow and the task goal. It gives a grounded estimate for comparing two options or screening tasks that need a real test.
+
+## Industry
+This skill carries no industry knowledge. Read the industry or topic from the request (`--fintech`, `--privacy`, `Industry: health`, or the product described; several may be named). For each, find the pack skill `xnm-<industry>-pack`, or a pack file the user attached, and read its `references/xnm-cognitive-walkthrough-goms.md`; if the pack has no such file, read its `references/domain-brief.md`. Apply the pack on top of this skill: the stricter rule wins and each problem is reported once. Name the packs applied in the report. With no pack, run as written, say so, and list what a specialist should still check. Ask once if the industry is unclear and would change the result.
+
+## The answer
+- The reader wants the result, not the method. Start with the result and what to do first, in the user's language and in the form they asked for: a list, a message, a slide, a file.
+- The template of this skill is for a full report. Use it as it is when a report is asked for or several people will work from it. Otherwise give its content and leave out parts that are empty, repeat the request or only show the work done.
+- When nothing is wrong, say so plainly. A check that would be good to have is optional and does not hold up a yes.
+- Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not be judged.
+
+## Part 1 – Cognitive walkthrough
+For each step of the flow, answer 4 questions (Wharton, Rieman, Lewis, Polson):
+1. Will the user try to achieve the effect of this step? (do they know they need this step?)
+2. Will the user see the control they need?
+3. Will the user recognise that the control leads to the effect they want? (are the label and icon clear?)
+4. After acting, will the user understand they are closer to the goal? (feedback)
+Score each question: Pass / Risk / Fail, with the reason and the assumption about the user (persona: first-time user, older user, occasional user). A "Fail" on question 2 or 3 is where the user gives up.
+
+## Part 2 – KLM-GOMS time estimate (Card, Moran, Newell), adjusted for touch
+Operators and reference values (replace with your own measurements if any; label as estimates):
+| Operator | Meaning | Reference |
+|---|---|---|
+| M | Mental preparation / decision | ~1.2 s (original KLM 1.35 s) |
+| P | Pointing to a target (Fitts) | ~0.8–1.1 s; longer when farther/smaller |
+| T | Tap | ~0.2 s |
+| D | Drag / swipe | ~0.5–1.0 s |
+| H | Homing: moving the hand between input devices (keyboard ↔ pointer, or hand to the screen) | ~0.4 s each way |
+| R | Waiting for the system response | per the spec |
+| G | Glance at the screen to find/confirm | ~0.5–1.5 s depending on density |
+Rules for placing M: before each menu choice and before entering a value; not inside a practised sequence. Write the operator string for each step (for example `H G M P T R G`), add up the total, count the Gs and the total G time.
+
+## Part 3 – Laws applied
+- **Hick**: choice time grows with log2(n+1) of the number of options → flag menus with many peer items, propose grouping or prioritising.
+- **Fitts**: pointing time depends on distance/size → compute the index of difficulty `ID = log2(D/W + 1)` for the primary actions; a far, small target is a red flag.
+- **Miller / memory load**: do not require carrying information across screens (a confirmation code, a reference number).
+- **Jakob**: users bring expectations from the other products they use → an unfamiliar pattern needs a reason.
+
+## Weak and strong
+| | Weak | Strong |
+|---|---|---|
+| Task | "Use the settings." | "A first-time user turns off email notifications", with the correct action sequence written first |
+| Answer to a question | "Yes, it is intuitive." | "No: the control is labelled Preferences; a user looking for notifications has no cue to open it." |
+| Who is the user | The designer's own knowledge | A stated user: what they know, what they have never seen |
+| Time estimate | "About 10 seconds" by feel | The operator string and its sum, with the assumptions (expert, no errors) |
+| Using the estimate | "The task takes 8.4 s." | "Expert, error-free time is about 8 s; a first-time user will take longer. Compare designs, do not quote it as a measured time." |
+
+## Process
+1. Take the task goal, start point, persona and context of use.
+2. Build the correct step sequence (happy path) from Figma (`get_metadata`, prototype link, `get_screenshot`); measure button size and position for Fitts.
+3. Run the 4-question walkthrough per step; write the KLM string per step.
+4. Summarise: estimated total time, number of glances, total glance time → compare with the thresholds of the industry pack, if any, **for screening only**; a formal conclusion needs a real test (`xnm-usability-test-plan`).
+5. Compare options if any (A vs B) in the same table.
+
+## Output
+```
+# Walkthrough – <task> – <date>
+Persona · Context · Steps · Estimated total <s> · Glances <n> · Total glance time <s>
+## Step table
+| # | Step | Screen (node-id) | Q1 | Q2 | Q3 | Q4 | KLM string | Time | Note |
+## Expected drop-off points and why
+## Proposals to cut steps / reduce glances (estimated saving)
+## Assumptions and limits of the estimate
+```
+
+---
+
+© 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

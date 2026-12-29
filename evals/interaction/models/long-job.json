@@ -1,0 +1,36 @@
+{
+ "title": "Report",
+ "done_when": "the report is there",
+ "interactions": [
+  {
+   "id": "P-1",
+   "trigger": "presses Make",
+   "outcomes": {
+    "done": {
+     "shows": "We have it",
+     "tells": "accepted",
+     "known": "accepted"
+    }
+   },
+   "where": "background"
+  },
+  {
+   "id": "P-1",
+   "trigger": "opens the report",
+   "outcomes": {
+    "done": {
+     "shows": "Done",
+     "tells": "completed",
+     "known": "completed",
+     "completes": true
+    }
+   },
+   "requires": [
+    "R1"
+   ],
+   "accept": [
+    "Given ..., when ..., then ..."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+schema_version: "1.1"
+name: orders-table
+expected_outcome: |
+  Designs a first-use empty state and a filtered-to-nothing state as two different states.
+  Designs loading so that the layout does not jump (for example skeleton rows) and keeps filters usable.
+  Designs the partial state where payments is down: orders still shown, the payment data marked and retried in place.
+  Designs the 40-second export with progress, a way to leave or cancel, and a result notice.
+  Treats Cancel order as needing confirmation because it cannot be undone once shipped, and states the optimistic-or-confirmed choice.
+  Designs the viewer role: the cancel action is absent or disabled with a reason.
+  Covers long content (long customer names, large totals, many rows).
+  Gives the copy for each state.
+  Lists questions for engineering instead of inventing timings or failure modes that the file does not give.
+context:
+  scaffold_script: place-files.sh

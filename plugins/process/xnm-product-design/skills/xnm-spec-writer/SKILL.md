@@ -1,0 +1,119 @@
+---
+name: xnm-spec-writer
+description: "Write or complete the spec for an app, web or embedded UI from Figma: screens, requirements with IDs, states, acceptance criteria. Use when a design must be handed to developers and testers. Not for analysing raw needs (use xnm-requirements-analysis), actor-goal flows (use xnm-use-case-writer), missing cases (use xnm-abnormal-case-finder) coverage (use xnm-spec-traceability) a design-system component (use xnm-component-spec) or designing from engineering documents (use xnm-technical-input-to-design)."
+---
+
+# Spec Writer
+
+Use when the user wants to create a spec from a Figma design, fill in missing spec parts (often after `xnm-spec-traceability` reports TRACE-04), or normalise an old spec to one template. This is the document developers read to code and testers read to write test cases.
+
+It has two modes. Say which one is running.
+
+- **Light mode (default):** a spec per screen with REQ-IDs. For teams that do not run a formal requirements chain.
+- **V-model mode:** a full Functional Requirements Specification (FRS / SRS), level 3 of the left branch of the V-model. Choose it when the user mentions V-model, ASPICE, FRS/SRS, or already has a system requirements specification (SysRS). The output is `FRS-<FEAT>.md`, using the project's template if it has one.
+
+## Industry
+This skill carries no industry knowledge. Read the industry or topic from the request (`--fintech`, `--privacy`, `Industry: health`, or the product described; several may be named). For each, find the pack skill `xnm-<industry>-pack`, or a pack file the user attached, and read its `references/xnm-spec-writer.md`; if the pack has no such file, read its `references/domain-brief.md`. Apply the pack on top of this skill: the stricter rule wins and each problem is reported once. Name the packs applied in the report. With no pack, run as written, say so, and list what a specialist should still check. Ask once if the industry is unclear and would change the result.
+
+## The answer
+- The reader wants the result, not the method. Start with the result and what to do first, in the user's language and in the form they asked for: a list, a message, a slide, a file.
+- The template of this skill is for a full report. Use it as it is when a report is asked for or several people will work from it. Otherwise give its content and leave out parts that are empty, repeat the request or only show the work done.
+- When nothing is wrong, say so plainly. A check that would be good to have is optional and does not hold up a yes.
+- Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not be judged.
+
+## Project limits
+Look whether the project has said what it is built with: in this conversation, its instructions, an attached or connected technical workbook, engineering documents. If so, use it without asking again: a confirmed hard limit is kept or named, with its source; an unknown one becomes a question, never a limit and never a promise. If not, go on, and ask one question only where the answer would change the result. An exploration ("forget the limits") stays free and says what it would need. How to read, set up or judge it: `xnm-technical-input-to-design`. The same for its design system (library, tokens, component list, guidelines, configuration workbook): use what is there, then its variants, then extend, and only then something new, with the reason. Names and values come from the source; what was not seen is not claimed. No system: work without one and do not set one up unasked.
+
+## In real use
+After saving, deleting or sending a person lands somewhere and sees there how it stands, as far as that is confirmed: on its way, done, refused, not known. The earlier place is as it was, and there is a way on. That a request was accepted or sent is never shown as done; what is confirmed is said plainly, without a waiting state nobody needs. Nobody has to ask for this, nor for the unusual cases. If what is entered or recorded tells something about a person that others must not learn, the design itself answers it (who can see or hear it, what stays on the device, who gets it), not only a note at the end. Before the result goes out, think through what this task can really meet: nothing there, still loading, failed, too much, not allowed, broken off, no answer after a change. Take the few that matter here, usually three to seven, into the result: as a variant, a working state or a short note, not as another screen for each. Say what a service would have to offer for it, and invent nothing it does not. A first idea gets the most important two or three in one line. The whole list, or what a finished design lacks: `xnm-abnormal-case-finder`; how a state looks and reads: `xnm-states-and-feedback-design`.
+
+## Inputs
+- Figma UX link (flow, prototype) and UI link with `node-id`.
+- Existing spec (if any) to keep IDs and style; the ID convention (default `REQ-<FEATURE>-<nnn>` in light mode, `FR-<FEAT>-<SCREEN>-<nnn>` in V-model mode); the ScreenID/StringID convention.
+- Translation Excel to get StringIDs.
+- V-model mode also takes: the SysRS, use cases, and the alert or notification table if the product has one.
+- Desired format: Word (.docx), a doc, Markdown or Excel. Ask if unclear. V-model mode defaults to Markdown.
+
+## Process
+1. `get_metadata` → list of screens and flow order; `get_screenshot` for each screen; `get_design_context` when element detail is needed (load the Figma design-to-code guidance first).
+2. Write each screen to the template of the mode.
+3. Where the design does not show something (timeouts, limits, backend logic): write `[TO CONFIRM: specific question]` (light) or `[TBD – who – by when]` (V-model); never invent a value.
+4. End of document: open questions, grouped by who must answer (PO, dev, client, legal).
+
+## Rules for both modes
+- **After each action** the spec says where one lands, how the result is seen, and what of the place before is kept (`after-the-action.md` in the references of `xnm-interaction-flow-design`).
+- **Pictures** to hand over: format by kind, widths, cut, words, what if it fails: `references/images.md`.
+- One behaviour per requirement, using "shall" (mandatory) / "should" (recommended); no vague words ("fast", "friendly"), no "etc.", no "if needed", without a measure.
+- Reference StringIDs instead of copying display text; if a text is not in the Excel yet, list it in the appendix "New strings to translate".
+- Do not describe colour or size (that belongs to the design system or the technical design) unless it is a safety requirement, such as a warning colour.
+- Keep old IDs when updating; a dropped requirement is marked `Deprecated`, and its ID is never reused.
+
+## Weak and strong requirements
+| | Weak | Strong |
+|---|---|---|
+| Not testable | "The list shall load quickly." | "REQ-LST-004 [Mandatory] When the list is opened, the system shall show the first 20 items within 2 s on the reference device. `[TO CONFIRM: the reference device and the 2 s target]`" |
+| Several behaviours | "The system shall validate the form, save it and notify the user." | Three requirements, each with its own ID |
+| Design written as a requirement | "The Save button shall be blue and 48 px high." | "REQ-FRM-010 The system shall offer a Save action on every step. (Appearance: design system, Button/Primary.)" |
+| An invented value | "The session shall expire after 15 minutes." (not in the design) | "The session shall expire after `[TO CONFIRM: duration, owner: security]` of inactivity." |
+| Only the happy path | "The user shall be able to upload a photo." | Plus: too large, wrong format, no permission, no connection, upload interrupted, each as its own requirement |
+| Vague condition | "If necessary, a warning shall be shown." | "When the remaining storage is below 5%, the system shall show warning STR-STO-003." |
+| The user as subject | "The user shall enter a valid email." | "The system shall reject an email address that fails the format check and show STR-ERR-012 next to the field." |
+
+Write requirements about what the system does, in a form a tester can turn into a pass or fail. `references/requirements-examples.md` has the sentence patterns, a worked screen in light mode, acceptance criteria, and the words to avoid.
+
+## Light mode: template for each screen
+```
+### <ScreenID> <Screen name>
+Purpose: <one sentence>
+Entered from: <screen / event> · Exits to: <…> · Figma: UX <node link> · UI <node link>
+
+Elements
+| # | Element | Type | Content / StringID | Action | Display condition |
+
+Requirements
+REQ-<F>-<nnn> [Mandatory] The system shall … (one testable behaviour per REQ)
+
+States
+Default · Loading · Empty · Error (each error type) · Offline · Disabled · Light/Dark · any state the industry pack requires
+
+Interruptions
+Incoming call · System alert · App sent to the background · Connection lost → behaviour and how to return
+
+Acceptance criteria (Given / When / Then)
+```
+
+Light mode output: scope, flow diagram (optionally FigJam), a spec per screen, the new-strings appendix, the open-questions list. State clearly which parts are inferred from the design and need PO confirmation.
+
+## V-model mode: FRS structure
+1. **Feature overview**: purpose, channel, SysReqs covered, version scope.
+2. **Feature state machine**: states, transition events, guard conditions, actions; a transition table + a diagram (Mermaid stateDiagram in Markdown; FigJam if needed).
+3. **Functional requirements by screen** (one section per ScreenID): purpose, entry/exit conditions, element table (element ID, type, content/StringID, data source, action, display condition, state), behaviour by product state, interruptions, errors.
+4. **Cross-screen functional requirements**: navigation, state persistence, sync between channels, alerts, voice.
+5. **Error handling and abnormal cases** (from `xnm-abnormal-case-finder`): a table of condition → behaviour → message (StringID) → recovery.
+6. **Data**: entities, attributes, units, value ranges, rounding, value when no data ("--").
+7. **Software-level non-functional requirements**: response time per action, refresh rate, list limits, memory.
+8. **L10N**: StringIDs used, MaxChars, RTL.
+9. **Traceability**: tables FR → SysReq, FR → ScreenID/node-id, FR → UC.
+
+### Attributes of each FR
+`FR-<FEAT>-<SCREEN>-<nnn>` · EARS statement (as in the SysRS, but at software level: "The app shall…", "The web client shall…") · Parent SysReq · ScreenID / node-id · Condition (product state) · Priority · Verification method · Acceptance criterion (Given/When/Then) · Status.
+
+Every behaviour visible in Figma must have an FR; every FR must have a parent SysReq (otherwise it is gold-plating → ask the PO).
+
+### FRS review checklist
+| Code | Check |
+|---|---|
+| FRS-01 | Every FR follows EARS and has a G/W/T acceptance criterion |
+| FRS-02 | Every FR has a parent SysReq; every SysReq allocated to this software has ≥ 1 FR |
+| FRS-03 | The state machine is complete: every state has a way out, except final states, which are marked as final; every event is handled in every state or marked "ignored"; where two events can arrive together, the spec gives the order of priority, what is cancelled and the result the user can observe |
+| FRS-04 | Every ScreenID in Figma has an FRS section and vice versa (run `xnm-spec-traceability`) |
+| FRS-05 | Every Critical/Major abnormal case has an FR handling it |
+| FRS-06 | StringIDs exist in the Excel; no hard text |
+| FRS-07 | No vague words, no "etc.", no "if needed" |
+| FRS-08 | Measures have units and tolerances |
+
+V-model mode output: `FRS-<FEAT>.md`, the SysReq→FR→Screen matrix (Excel), the state diagram, the TBD list. The "PO to confirm" part is kept separate.
+
+---
+
+© 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

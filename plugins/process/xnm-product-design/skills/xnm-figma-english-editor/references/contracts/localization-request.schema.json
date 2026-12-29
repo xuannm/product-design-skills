@@ -1,0 +1,188 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "localization-request/1",
+ "description": "Strings that are to be translated or checked, with what is known about them.",
+ "type": "object",
+ "required": [
+  "contract",
+  "project_id",
+  "source_locale",
+  "target_locales",
+  "strings"
+ ],
+ "properties": {
+  "contract": {
+   "const": "localization-request/1"
+  },
+  "project_id": {
+   "type": "string",
+   "minLength": 1
+  },
+  "source_locale": {
+   "type": "string",
+   "pattern": "^[A-Za-z]{2,8}(-[A-Za-z0-9]{1,8})*$"
+  },
+  "source_revision": {
+   "type": "string"
+  },
+  "target_locales": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "pattern": "^[A-Za-z]{2,8}(-[A-Za-z0-9]{1,8})*$"
+   },
+   "minItems": 1,
+   "uniqueItems": true
+  },
+  "task": {
+   "enum": [
+    "translate",
+    "check",
+    "prepare only"
+   ]
+  },
+  "review": {
+   "enum": [
+    "fast",
+    "standard",
+    "high assurance"
+   ]
+  },
+  "domain": {
+   "type": "string",
+   "description": "A word such as fintech. Rules of the field come as a pack or in domain_context."
+  },
+  "glossary_reference": {
+   "type": "string"
+  },
+  "strings": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "string_id",
+     "source_text"
+    ],
+    "properties": {
+     "string_id": {
+      "type": "string",
+      "minLength": 1
+     },
+     "source_text": {
+      "type": "string",
+      "minLength": 1
+     },
+     "source_locale": {
+      "type": "string",
+      "pattern": "^[A-Za-z]{2,8}(-[A-Za-z0-9]{1,8})*$"
+     },
+     "source_revision": {
+      "type": "string"
+     },
+     "risk": {
+      "enum": [
+       "1",
+       "2",
+       "3",
+       ""
+      ]
+     },
+     "character_limit": {
+      "type": "integer",
+      "minimum": 1
+     },
+     "pixel_width_limit": {
+      "type": "number",
+      "minimum": 1
+     },
+     "placeholders": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "minLength": 1
+      }
+     },
+     "protected_terms": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "minLength": 1
+      }
+     },
+     "review_status": {
+      "type": "string"
+     },
+     "evidence": {
+      "type": "string"
+     },
+     "context": {
+      "type": "object",
+      "properties": {
+       "screen": {
+        "type": "string"
+       },
+       "component": {
+        "type": "string"
+       },
+       "role": {
+        "enum": [
+         "button",
+         "state",
+         "title",
+         "label",
+         "message",
+         "warning",
+         "voice_prompt",
+         "voice_response",
+         ""
+        ]
+       },
+       "channel": {
+        "type": "string"
+       },
+       "variant": {
+        "type": "string"
+       },
+       "concept_id": {
+        "type": "string"
+       },
+       "interaction_context": {
+        "type": "string"
+       },
+       "user_intent": {
+        "type": "string"
+       },
+       "condition": {
+        "type": "string"
+       },
+       "consequence": {
+        "type": "string"
+       },
+       "figma_node": {
+        "type": "string"
+       },
+       "screenshot_reference": {
+        "type": "string"
+       },
+       "spec_reference": {
+        "type": "string"
+       }
+      }
+     },
+     "domain_context": {
+      "type": "object",
+      "description": "Facts of a field, for example a state of the product. Named by the sender, kept and returned unread by a tool that does not know them."
+     },
+     "extensions": {
+      "type": "object"
+     }
+    }
+   },
+   "minItems": 1
+  },
+  "extensions": {
+   "type": "object",
+   "description": "Anything a sender adds. A reader keeps what it does not know."
+  }
+ }
+}

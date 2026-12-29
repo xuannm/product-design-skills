@@ -1,0 +1,59 @@
+{
+ "title": "Payment",
+ "done_when": "the bank has confirmed",
+ "screens": [
+  "Pay"
+ ],
+ "requirements": [
+  "R1"
+ ],
+ "interactions": [
+  {
+   "id": "P-1",
+   "trigger": "presses Pay",
+   "outcomes": {
+    "done": {
+     "shows": "Paid",
+     "tells": "completed",
+     "known": "accepted",
+     "completes": true
+    },
+    "refused": {
+     "shows": "The card was refused",
+     "next": [
+      "another card"
+     ]
+    },
+    "failed": {
+     "shows": "Nothing was paid",
+     "next": [
+      "again"
+     ]
+    }
+   },
+   "screen": "Pay",
+   "where": "external",
+   "effect": "money",
+   "prevents": "summary with the amount",
+   "input": true,
+   "keeps": "seats and address for 8 minutes",
+   "wait": {
+    "takes": "3 to 20 s, stated",
+    "shows": "Waiting for your bank",
+    "leave": "yes, mail follows"
+   },
+   "requires": [
+    "R1"
+   ],
+   "accept": [
+    "Given ..., when ..., then ..."
+   ]
+  }
+ ],
+ "interruptions": [
+  {
+   "event": "reload",
+   "keeps": "the order"
+  }
+ ]
+}

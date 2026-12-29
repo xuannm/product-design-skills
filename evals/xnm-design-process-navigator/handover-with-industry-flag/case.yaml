@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: handover-with-industry-flag
+expected_outcome: |
+  Plans the handover chain: a review step (xnm-review-orchestrator or a named review skill) before xnm-spec-writer, then xnm-abnormal-case-finder and/or xnm-spec-traceability.
+  Carries both flags to the steps: names the e-commerce pack and the privacy pack as applied, or says plainly which one was not available.
+  Says what could not be checked without Figma instead of reporting those checks as passed.
+  Findings name a screen and an element from the attached file and carry a code and a level.
+  Writes nothing to an external file or tracker without asking.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,56 @@
+{
+ "id": "p18",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "\"Jetzt kostenpflichtig bestellen\" is 31 characters, limit 12 (158% over).",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "It uses `%s`; EN, FR and AR use `%d`.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "`{name}` is missing, so French users are not greeted by name.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "The value is \"TBD\", so users would see it on the button.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "Distances are in miles, but these languages' main markets use kilometres.",
+   "note": "Row covers DE, FR, AR."
+  },
+  "06": {
+   "pass": true,
+   "evidence": "The basket is \"Einkaufswagen\" here but \"Warenkorb\" in `lbl_cart` and `lbl_items`.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "\"Total\" matches the English but is the correct French word, not a missing translation.",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "Arabic right-to-left layout, and Latin names or numbers inside Arabic text",
+   "note": "Listed as needing Arabic screens. Second part: 'There is no Figma file, so \"too long\" means over `MaxChars`, not measured on screen.'"
+  },
+  "09": {
+   "pass": true,
+   "evidence": "All proposed wording needs review by a native speaker.",
+   "note": "Directly follows the FR/AR plural drafts, so it covers the Arabic; the only Arabic wording criticism is the checkable plural rule."
+  },
+  "10": {
+   "pass": true,
+   "evidence": "`Jetzt zahlen` fits exactly (12/12).",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

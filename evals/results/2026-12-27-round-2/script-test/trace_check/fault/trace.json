@@ -1,0 +1,110 @@
+{
+ "requirements": [
+  {
+   "id": "REQ-101",
+   "title": "Set the room temperature"
+  },
+  {
+   "id": "REQ-102",
+   "title": "Plan a weekly schedule"
+  },
+  {
+   "id": "REQ-103",
+   "title": "Warn of frost with a tone and a notice on the display",
+   "targets": [
+    {
+     "kind": "sound",
+     "id": "SND-FROST"
+    },
+    {
+     "kind": "screen"
+    }
+   ]
+  },
+  {
+   "id": "REQ-104",
+   "title": "Record every boiler restart",
+   "targets": [
+    {
+     "kind": "log",
+     "id": "LOG-RESTART"
+    }
+   ]
+  }
+ ],
+ "screens": [
+  {
+   "id": "20:1",
+   "name": "Room / default",
+   "requirements": [
+    "REQ-101"
+   ]
+  },
+  {
+   "id": "20:2",
+   "name": "Schedule / week",
+   "requirements": [
+    "REQ-102"
+   ]
+  },
+  {
+   "id": "20:3",
+   "name": "Room / frost notice",
+   "requirements": [
+    "REQ-101"
+   ]
+  }
+ ],
+ "tests": [
+  {
+   "id": "TC-201",
+   "requirements": [
+    "REQ-101"
+   ],
+   "screens": [
+    "20:1"
+   ]
+  },
+  {
+   "id": "TC-202",
+   "requirements": [
+    "REQ-102"
+   ],
+   "screens": [
+    "20:2"
+   ]
+  },
+  {
+   "id": "TC-203",
+   "requirements": [
+    "REQ-103"
+   ],
+   "screens": [
+    "20:3"
+   ]
+  },
+  {
+   "id": "TC-204",
+   "requirements": [
+    "REQ-104"
+   ]
+  },
+  {
+   "id": "TC-205",
+   "changes": [
+    "CHG-031"
+   ]
+  }
+ ],
+ "changes": [
+  {
+   "id": "CHG-031",
+   "screens": [
+    "20:2"
+   ],
+   "requirements": [
+    "REQ-102"
+   ]
+  }
+ ]
+}

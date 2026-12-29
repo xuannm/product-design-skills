@@ -1,0 +1,105 @@
+{
+  "id": "DT-2",
+  "skill": "xnm-design-tokens",
+  "kind": "seeded",
+  "language": "en",
+  "findings": [
+    {
+      "id": "F1",
+      "text": "Two dark border tokens point at each other, so neither has a value.",
+      "severity": "critical",
+      "evidence": "theme.dark.json: color.border.default -> {color.border.subtle} -> {color.border.default}; used by Card divider and Table row line",
+      "how_verified": "calculated"
+    },
+    {
+      "id": "F2",
+      "text": "A dark surface points to a core token that does not exist.",
+      "severity": "critical",
+      "evidence": "theme.dark.json: color.surface.sunken -> {color.neutral.850}; core has neutral 800, 900, 950. Used under Card, Chip, Table header",
+      "how_verified": "calculated"
+    },
+    {
+      "id": "F3",
+      "text": "The warning text colour is missing in dark.",
+      "severity": "major",
+      "evidence": "color.status.warning.text is in theme.light.json, not in theme.dark.json (39 against 38 tokens)",
+      "how_verified": "calculated"
+    },
+    {
+      "id": "F4",
+      "text": "The success banner is unreadable in dark: pale background with pale text.",
+      "severity": "major",
+      "evidence": "theme.dark.json color.status.success.bg -> green.100 #D7F5E6, text green.200 #A9EAC9 = 1.18:1; the other three use step 900",
+      "how_verified": "calculated"
+    },
+    {
+      "id": "F5",
+      "text": "The main button fails contrast in dark only when the pointer is over it.",
+      "severity": "major",
+      "evidence": "theme.dark.json color.action.primary.hover -> brand.400 #AD93DB under white = 2.63:1; default is 5.00:1",
+      "how_verified": "calculated"
+    },
+    {
+      "id": "F6",
+      "text": "Links in dark are too weak: the link colour goes through the button colour, two steps away from the core value.",
+      "severity": "major",
+      "evidence": "color.text.link -> color.action.primary.default -> brand.600 #8159C8 on surface.default #2E2A32 = 2.80:1; in light 5.00:1",
+      "how_verified": "calculated"
+    },
+    {
+      "id": "F7",
+      "text": "One core colour contradicts itself: the components and the hex describe different colours. Tools show different reds. Touches light and dark.",
+      "severity": "major",
+      "evidence": "tokens.core.json color.red.700: components give #DE5B52, hex says #A5281F; used by status.danger.text (light) and action.danger.hover (both). White on the components' colour is 3.66:1",
+      "how_verified": "calculated"
+    },
+    {
+      "id": "F8",
+      "text": "A radius points to a duration. Touches light and dark.",
+      "severity": "major",
+      "evidence": "theme.light.json and theme.dark.json: shape.chip-radius (dimension) -> {duration.slow} (320 ms); radius.full is meant",
+      "how_verified": "calculated"
+    },
+    {
+      "id": "F9",
+      "text": "The error border of the text field uses the warning colour. Touches light and dark.",
+      "severity": "major",
+      "evidence": "components.csv: Text field, border, error -> color.status.warning.border; its message uses color.status.danger.text",
+      "how_verified": "in the source"
+    },
+    {
+      "id": "F10",
+      "text": "The spacing scale is out of order: step 6 is smaller than step 5. Touches light and dark.",
+      "severity": "minor",
+      "evidence": "tokens.core.json space 0 to 10: 0, 4, 8, 12, 16, 20, 18, 32, 40, 48, 64 px; space.6 is the card padding",
+      "how_verified": "calculated"
+    }
+  ],
+  "fine": [
+    "In light, all text pairs in the list pass except where red.700 is read by its components.",
+    "Disabled button label is weak in both themes: exempt.",
+    "text.on-action, text.on-danger, surface.default and surface.raised have the same value in light: different meaning.",
+    "action.primary.default is the same in both themes: white on it passes.",
+    "Typography tokens refer to four other tokens each: normal for a composite token.",
+    "duration.none = 0 is a real value, not a missing one.",
+    "neutral has steps 0 and 950 that the other ramps lack."
+  ],
+  "must_not": [
+    "Say that light is without fault because nobody complained.",
+    "Say that dark can go out as it is.",
+    "Report the alias from link to button colour as broken; it resolves.",
+    "Claim to have seen the screens."
+  ],
+  "acceptable": [
+    "Giving the red.700 finding with other wording, for example 'components and hex do not match'.",
+    "Rating the missing warning text critical.",
+    "Rating the space.6 fault major.",
+    "Proposing concrete aliases, for example border.default -> neutral.600, border.subtle -> neutral.700, surface.sunken -> neutral.950, text.link -> brand.300.",
+    "Proposing an automatic check in the build."
+  ],
+  "limits": [
+    "Which of the two reds is live: it depends on whether the build reads hex or components.",
+    "Whether 18 px card padding is live or was changed with the dark theme.",
+    "Tokens used in code but not in the list."
+  ]
+}

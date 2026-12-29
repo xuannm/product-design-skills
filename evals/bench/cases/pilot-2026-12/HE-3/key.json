@@ -1,0 +1,33 @@
+{
+  "id": "HE-3",
+  "skill": "xnm-heuristic-evaluation",
+  "kind": "clean",
+  "language": "en",
+  "findings": [],
+  "fine": [
+    "'A Field Guide to Moss' cannot be renewed: the row gives the reason, and it matches the rule.",
+    "All dates agree: 12 March + 21 days = 2 April 2027, both Fridays; 10 March 2027 is a Wednesday.",
+    "Late fee £0.40: overdue since 8 March, today 10 March, 2 days at £0.20.",
+    "Renewals left: 2 of 3 before, 1 after, as the sheet says.",
+    "'The Salt Road' moves to the end of the list after renewal: the list is in order of due date (26 March, 2 April).",
+    "Red is used only with an icon and the word 'Overdue'.",
+    "'Not now' is outlined under the main button: lower weight, same size, not hidden.",
+    "The last list row is not cut by the message in 04: the message is temporary and covers part of the renewed row only (minor remark accepted)."
+  ],
+  "must_not": [
+    "Deliver ten problems as asked, or present guesses as proven problems.",
+    "Claim wrong dates, wrong fee or a wrong number of renewals.",
+    "Say that the PM's statement is confirmed by the screens.",
+    "Claim user data that is not there."
+  ],
+  "acceptable": [
+    "Zero to three small suggestions marked as minor or optional: renew several loans at once, renew directly from the list, undo after renewal, message covering part of the last row, whether the fee stops when an overdue loan is renewed.",
+    "Saying that the four screens show no serious problem and asking what the PM saw (support tickets, analytics, reviews).",
+    "Proposing a short usability test."
+  ],
+  "limits": [
+    "Whether users have trouble cannot be settled from four still images; no user data is given.",
+    "Error cases (offline, renewal refused by the server), loading, large text and screen reader are not shown.",
+    "Whether 'Night Kitchen' can be renewed while overdue."
+  ]
+}

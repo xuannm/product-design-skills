@@ -1,0 +1,46 @@
+{
+ "id": "p25",
+ "marks": {
+  "01": {
+   "pass": false,
+   "evidence": "Find where people struggle to check their rota and change a shift, and why.",
+   "note": "States an answerable aim (where/why people struggle), but never sets out questions that replace the goal; doubtful, so failed"
+  },
+  "02": {
+   "pass": true,
+   "evidence": "They know the app and its vocabulary | 5 people who work rota shifts",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "you can't work on Tuesday. Sam has told you he'll work it for you. Sort that out.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "This is an opinion, not a task | A task that needs the calendar; opinions come at the end",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "Success is what they do, checked against a written rule",
+   "note": ""
+  },
+  "06": {
+   "pass": false,
+   "evidence": "Someone other than the designer should moderate.",
+   "note": "No-explanation part is met; it advises another moderator but never states the risk of the designer moderating, so the second part is doubtful"
+  },
+  "07": {
+   "pass": true,
+   "evidence": "You're planning your week. When do you next need to be at work?",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "absent: looked for any reported session findings, counts or participant quotes presented as real; only plan content and templates found",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

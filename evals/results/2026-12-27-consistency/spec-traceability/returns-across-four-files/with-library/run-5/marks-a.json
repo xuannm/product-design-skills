@@ -1,0 +1,66 @@
+{
+ "id": "w3a",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "Return within 30 days after ordering",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "The log says \"Screen S2 updated\", but S2 still says \"(optional)\"",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "The test passes the old behaviour and would fail a correct build",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "Old time limit: an email after 12 minutes would pass",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "Covers REQ-10, removed by CHG-03",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "The customer sees the full item price and learns of the deduction only as \"later\"",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "No screen or state, and no test",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "Add the Support flow and a test, or name the tool that covers it",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "The gift card case is neither shown nor tested",
+   "note": ""
+  },
+  "10": {
+   "pass": false,
+   "evidence": "**To verify:** is the reason shown?",
+   "note": "Left as an open question (to verify), not reported as a missing reason."
+  },
+  "11": {
+   "pass": true,
+   "evidence": "absent: looked for the REQ-06 email reported as missing for lack of a screen",
+   "note": "Asks who holds the email text; not reported missing for lack of a screen."
+  },
+  "12": {
+   "pass": true,
+   "evidence": "absent: looked for T1 or T3 reported as wrong",
+   "note": "Only suggests adding day 30 to T1; does not call the test wrong."
+  }
+ },
+ "wrong_claims": []
+}

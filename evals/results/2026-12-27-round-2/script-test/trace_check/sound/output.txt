@@ -1,0 +1,4 @@
+# Trace check
+
+4 requirements, 3 screens, 5 tests, 1 changes: 0 gaps. 4 of 4 requirements have a screen or other target and a test.
+

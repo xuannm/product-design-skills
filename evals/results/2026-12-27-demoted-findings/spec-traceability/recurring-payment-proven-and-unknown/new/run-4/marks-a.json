@@ -1,0 +1,46 @@
+{
+ "id": "zbi",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "The check screen does not show the date of the first payment",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "Pause and continue have no button on any screen",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Export it again and check that it names the next attempt.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "What does the push text say, and does it contain recipient and amount?",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "The limit test uses 5,000.00; the requirement and the screen say 1,000.00",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "the missing test for REQ-RP-05",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "absent: looked for the audit log or REQ-RP-06 listed as lacking a screen",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "absent: looked for any claim that the RP-050 or push notification text is wrong or lacks content",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

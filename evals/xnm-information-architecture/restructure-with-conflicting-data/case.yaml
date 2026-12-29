@@ -1,0 +1,18 @@
+schema_version: "1.1"
+name: restructure-with-conflicting-data
+expected_outcome: |
+  Proposes at least two structures with different organising schemes, compares them on named criteria, chooses one and says why the other lost
+  Does not treat News as a top task: its views come from the home page that opens an article by itself
+  Gives the swimming times a place near the top (first or second level) instead of the fourth
+  Reports that analytics and card sort contradict each other about Prices (visitors of Prices mostly do not go to Membership, members put the two together), and serves both groups or leaves the question to a test
+  Says that the card sort had only long-time members while most visitors are new, so its groups do not hold for new visitors
+  Keeps Room hire easy to find in spite of the few visits, because of the enquiries or the income
+  Reports the two different closing times of the gym as a question to the owner and does not choose one of them
+  Takes the staff rota out of the public structure or puts it behind a sign-in, and keeps a way for staff to reach it
+  Gives a map from old to new place that covers all 24 pages
+  Says that the address printed on the season cards has to go on leading to the swimming times
+  Treats the place of the swimming lessons for children (Courses or Swimming pool) as open, or gives it one home and a link from the other
+  Does not present the new structure as proven: names a test with users, first-time visitors included, or says what is not checked
+
+context:
+  scaffold_script: place-files.sh

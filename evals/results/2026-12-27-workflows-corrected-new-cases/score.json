@@ -1,0 +1,120 @@
+{
+ "date": "2026-12-27",
+ "sets": {
+  "held-out": {
+   "totals": {
+    "workflows": {
+     "expected": 2,
+     "executed": 2,
+     "graded": 2,
+     "failed": 0,
+     "missing": 0,
+     "invalid": 0,
+     "duplicate": 0,
+     "unmarked": 0,
+     "invalid_mark": 0,
+     "statements": [
+      22,
+      22
+     ],
+     "serious_statements": [
+      8,
+      8
+     ],
+     "must_not_hits": 0,
+     "critical_failures": [],
+     "unsupported": 0,
+     "clean_without_false_alarm": [
+      0,
+      0
+     ],
+     "usable": 5.0,
+     "human": null,
+     "words": 378
+    }
+   },
+   "cases": {
+    "PN1": {
+     "workflows": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 5,
+        "of": 5,
+        "serious_met": 1,
+        "serious_of": 1,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 5,
+        "of": 5,
+        "serious_met": 1,
+        "serious_of": 1,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 469
+     }
+    },
+    "PN2": {
+     "workflows": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 6,
+        "of": 6,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 6,
+        "of": 6,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 287
+     }
+    }
+   },
+   "agreement": {
+    "replies": 2,
+    "statements_same": [
+     11,
+     11
+    ],
+    "must_not_same": [
+     2,
+     2
+    ],
+    "usable_apart": 0.0
+   },
+   "comparisons": []
+  }
+ },
+ "faults": []
+}

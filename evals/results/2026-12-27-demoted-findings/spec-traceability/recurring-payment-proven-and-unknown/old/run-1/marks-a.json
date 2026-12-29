@@ -1,0 +1,46 @@
+{
+ "id": "zbm",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "The date of the first payment is missing",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "Nobody can pause or continue a payment.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Export it again, then check that it gives the date of the next attempt.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "Can you send the push text? It must contain recipient and amount.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "Requirement and RP-010 say 1,000.00. T4 accepts 5,000.00 and refuses 5,000.01.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "No test covers a balance that is too low.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "absent: looked for the audit log or REQ-RP-06 listed as lacking a screen",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "absent: looked for any claim that the RP-050 or push notification text is wrong or lacks content",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

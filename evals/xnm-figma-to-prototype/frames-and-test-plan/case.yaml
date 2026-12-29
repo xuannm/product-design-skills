@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: frames-and-test-plan
+expected_outcome: |
+  Decides first whether Figma's own prototype would do, and says why code is needed (process step 1).
+  Gives a screen map that names the design frame (node ID) of every screen, or marks a screen as an assumption.
+  Delivers one self-contained HTML file with no network requests.
+  Out-of-scope controls answer with a neutral message; none is a dead tap.
+  Has a reset, a start state per task, a log with timestamps and an export.
+  Lists what is faked and the differences from the design.
+  Uses consistent invented content and no real personal data.

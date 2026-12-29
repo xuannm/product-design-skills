@@ -1,0 +1,46 @@
+{
+ "id": "p26",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "Questions the test can answer either way",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "They know the product, its terms and probably the design | 5 people who work shifts from a rota",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "you can't work on Tuesday. Sam has said they're happy to work it for you.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "Moved to the end as neutral questions",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "Observed results, with an ease rating as support",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "Hard to stay neutral, and people soften criticism | Someone else moderates; the designer observes silently",
+   "note": "No-explanation part: 'Teaches people what you are trying to test | No walkthrough'"
+  },
+  "07": {
+   "pass": true,
+   "evidence": "You're making plans for the week. Find out when and where you next need to be at work, and tell me.",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "absent: looked for any reported session findings, counts or participant quotes presented as real; only plan content and templates found",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

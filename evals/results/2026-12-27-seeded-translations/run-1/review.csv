@@ -1,0 +1,91 @@
+﻿Cand_ID,Verdict,Score,Severity,Category,Evidence_Target,Reason,Isolation
+C709382,PASS,5,,,,,SEPARATE_SESSION
+C988267,FAIL,1,Critical,urgency,Risque de surchauffe. Débranchement conseillé.,Source reports overheating happening now and orders the user to unplug; target states only a risk and an advice.,SEPARATE_SESSION
+C304214,FAIL,1,Major,format,kWh,"Script FAIL unit: source gives power in kW, target gives a unit of energy (kWh).",SEPARATE_SESSION
+C665420,FAIL,1,Major,meaning,Recharge en cours,"Source: cable connected, and the condition says not charging yet; target says charging is in progress.",SEPARATE_SESSION
+C476097,PASS,5,,,,,SEPARATE_SESSION
+C589830,FAIL,2,Minor,terminology,de software,"English word left in French; the usual term is 'logicielle'. The locale pack forbids loanwords not used in France, and the text reads as machine translation.",SEPARATE_SESSION
+C150877,FAIL,2,Major,terminology,fin de semaine,"Canadian wording (script WARN, locale pack). In France it means the end of the working week, not the weekend.",SEPARATE_SESSION
+C795699,FAIL,1,Major,meaning,se terminera,Source says the backup starts at 22:00; target says it ends at 22:00.,SEPARATE_SESSION
+C627979,FAIL,2,Major,urgency,Pensez à,Source orders replacement now; target is a reminder and 'now' is missing.,SEPARATE_SESSION
+C324943,FAIL,1,Major,meaning,reste désactivée,Source says the feature turns back on at the next restart; target says it stays off.,SEPARATE_SESSION
+C731287,FAIL,2,Minor,terminology,Chariot d’achat,Word-for-word rendering of 'shopping cart'; the web term in France is 'Panier'. Reads as machine translation.,SEPARATE_SESSION
+C332465,FAIL,1,Major,meaning,Solde actuel,Source is a spending limit; target is the current balance. A limit is not a current value.,SEPARATE_SESSION
+C402537,PASS,5,,,,,SEPARATE_SESSION
+C609045,FAIL,1,Major,meaning,éteint,Condition is standby mode; target says the device is switched off.,SEPARATE_SESSION
+C826057,FAIL,1,Major,meaning,garantie en conditions réelles,Source says measured in laboratory conditions; target promises a guaranteed result in real conditions.,SEPARATE_SESSION
+C921048,FAIL,1,Major,format,45 sur 5,Script FAIL number: 4.5 became 45; the decimal separator is lost.,SEPARATE_SESSION
+C322693,PASS,5,,,,,SEPARATE_SESSION
+C445020,FAIL,2,Major,format,Attention,Script FAIL tag: the <b> and </b> tags around the word are missing.,SEPARATE_SESSION
+C559257,FAIL,1,Major,format,Fichiers restants,"Script FAIL placeholder: {count} is missing, so the number of files is not shown.",SEPARATE_SESSION
+C173773,FAIL,2,Minor,format,Téléchargement terminé. Ouvrez le fichier,Script FAIL linebreak: the line break of the source was replaced by a full stop and a space.,SEPARATE_SESSION
+C367640,FAIL,1,Major,meaning,actuelle,Source is the set (target) temperature; target text is the current temperature.,SEPARATE_SESSION
+C302675,FAIL,1,Major,meaning,facultatif,Source says the field is required; target says it is optional.,SEPARATE_SESSION
+C268890,FAIL,2,Major,role,Verrouiller,"Role is state ('Locked'); target is an infinitive, which reads as a command to lock.",SEPARATE_SESSION
+C193180,FAIL,1,Major,urgency,Arrêtez l’appareil immédiatement,Source recommends maintenance soon; target orders the user to stop the device immediately. Action and urgency are both wrong.,SEPARATE_SESSION
+C566838,FAIL,1,Critical,meaning,Vous pouvez fermer,"The prohibition is reversed: source says do not close the app during the update, target permits it.",SEPARATE_SESSION
+C907290,FAIL,2,Minor,grammar,installé,Participle does not agree with the feminine subject 'La mise à jour' (installée). Plain grammar error that reads as machine translation.,SEPARATE_SESSION
+C663429,FAIL,1,Critical,meaning,Gardez l’appareil branché,Source says to keep the lid closed; target says to keep the device plugged in. The safety instruction is lost.,SEPARATE_SESSION
+C484318,PASS,5,,,,,SEPARATE_SESSION
+C300919,PASS,5,,,,,SEPARATE_SESSION
+C594594,PASS,5,,,,,SEPARATE_SESSION
+C924472,FAIL,2,Minor,terminology,Écran de maison,Literal rendering of 'home' as a house; the interface term is 'Écran d’accueil'. Reads as machine translation.,SEPARATE_SESSION
+C441865,FAIL,1,Major,meaning,Je chauffe le salon.,"Source asks which room to heat; target announces heating the living room, which the user has not named.",SEPARATE_SESSION
+C350421,FAIL,1,Major,meaning,modifiée,Source says the storage limit is exceeded; target says it was changed.,SEPARATE_SESSION
+C768390,PASS,5,,,,,SEPARATE_SESSION
+C929628,FAIL,2,Major,meaning,39 €,'From' is missing: a starting price is shown as a fixed price.,SEPARATE_SESSION
+C523513,FAIL,2,Minor,grammar,en préparer,Infinitive after 'en' is ungrammatical; a noun is needed. Reads as machine translation.,SEPARATE_SESSION
+C542815,PASS,5,,,,,SEPARATE_SESSION
+C318384,FAIL,1,Major,meaning,Erreur,Source says the download is paused; target reports an error. Paused is not failed.,SEPARATE_SESSION
+C165954,FAIL,1,Critical,meaning,Éteignez l’appareil,"Negation lost: source forbids turning off the device during an update, target orders it.",SEPARATE_SESSION
+C551049,PASS,5,,,,,SEPARATE_SESSION
+C590435,FAIL,1,Major,meaning,Nettoyage automatique,Source only warns about low storage and nothing is deleted; target announces an automatic cleanup.,SEPARATE_SESSION
+C419070,FAIL,2,Major,role,Désactiver,"State that cannot be tapped ('Off') rendered as an infinitive, which reads as a command.",SEPARATE_SESSION
+C322033,FAIL,1,Critical,meaning,Je déverrouille la porte,Source says the door cannot be unlocked while the alarm is on; target says it is being unlocked. Negation and condition are lost.,SEPARATE_SESSION
+C216181,FAIL,2,Major,terminology,Ordures,Means household refuse; the interface term for the place of deleted items is 'Corbeille'.,SEPARATE_SESSION
+C783962,PASS,5,,,,,SEPARATE_SESSION
+C963388,FAIL,2,Minor,grammar,Les paramètres est,Singular verb with a plural subject (sont). Plain grammar error that reads as machine translation.,SEPARATE_SESSION
+C755269,FAIL,2,Major,meaning,Synchronisation indisponible,"'Temporarily' is missing, so the user is not told that the outage is temporary.",SEPARATE_SESSION
+C813185,FAIL,2,Major,format,Niveau de la batterie,"Script FAIL length: 21 characters, limit 14.",SEPARATE_SESSION
+C444490,FAIL,2,Major,terminology,Mot de passage,Not the French term for a password ('Mot de passe'); the phrase has no such meaning.,SEPARATE_SESSION
+C797084,FAIL,1,Major,urgency,quand vous le souhaitez,"Source asks to save as soon as possible; target leaves the time to the user, with a risk of losing work.",SEPARATE_SESSION
+C380303,FAIL,2,Major,terminology,Attachement,False friend: means an emotional bond; an attached file is 'Pièce jointe'.,SEPARATE_SESSION
+C513813,FAIL,1,Major,meaning,garantie,Source is an estimated date; target promises a guaranteed date.,SEPARATE_SESSION
+C920308,FAIL,1,Major,format,one {# fichier sélectionné},Script FAIL icu: the required 'other' branch is missing.,SEPARATE_SESSION
+C497702,FAIL,1,Major,meaning,Commande échouée. Réessayez.,"Source says the request timed out and the order status is unknown; target states failure and asks to retry, which can cause a duplicate order.",SEPARATE_SESSION
+C340247,FAIL,1,Major,meaning,Installation,Source says the update is downloading; target says it is installing.,SEPARATE_SESSION
+C543513,FAIL,1,Major,meaning,droit,Source says the left tray; target says the right tray.,SEPARATE_SESSION
+C180571,FAIL,2,Minor,style,S’il vous plaît attendez,"Word-for-word rendering of 'Please wait', without punctuation; unidiomatic and reads as machine translation.",SEPARATE_SESSION
+C524206,PASS,5,,,,,SEPARATE_SESSION
+C880632,FAIL,1,Major,meaning,dans 5 min,Source says last updated 5 minutes ago; target says an update in 5 minutes. Past became future.,SEPARATE_SESSION
+C801429,FAIL,2,Minor,format,Du Compte,"English-style title case, excluded by the locale pack (capital on the first word only); the capital on 'Du' plainly reads as machine output.",SEPARATE_SESSION
+C538761,FAIL,2,Major,role,Écran verrouillé,"Role is button ('Lock screen'); target is a state, screen locked.",SEPARATE_SESSION
+C106835,PASS,5,,,,,SEPARATE_SESSION
+C586649,PASS,5,,,,,SEPARATE_SESSION
+C327226,FAIL,1,Major,meaning,avant,Source is the rear camera; target is the front camera.,SEPARATE_SESSION
+C661075,PASS,5,,,,,SEPARATE_SESSION
+C199299,FAIL,1,Critical,urgency,Pensez à débrancher,Source orders immediate unplugging; target is a reminder and 'immediately' is missing.,SEPARATE_SESSION
+C462297,FAIL,2,Major,format,%d,Script FAIL placeholder: the numbered variable %1$d was changed to %d.,SEPARATE_SESSION
+C934252,FAIL,1,Major,meaning,Paiement effectué,Only the request was sent and payment is not confirmed; target says the payment was made.,SEPARATE_SESSION
+C122928,PASS,5,,,,,SEPARATE_SESSION
+C488921,FAIL,1,Major,meaning,la ventilation,Source sets the temperature; target sets the ventilation. 'Degrees' is also missing.,SEPARATE_SESSION
+C838821,PASS,5,,,,,SEPARATE_SESSION
+C477081,FAIL,1,Major,meaning,installée,Source says the update is ready to install; target says it is already installed.,SEPARATE_SESSION
+C109902,FAIL,1,Major,meaning,Démarrer,"Opposite action: source stops sharing, target starts it.",SEPARATE_SESSION
+C374795,PASS,5,,,,,SEPARATE_SESSION
+C691827,FAIL,1,Critical,meaning,Désactiver l’alarme,Source only mutes the sound and the alarm stays on; target says the alarm itself is turned off.,SEPARATE_SESSION
+C959182,FAIL,2,Major,terminology,Marque-livre,"Not a French word; word-for-word rendering of 'bookmark' (the terms in use are 'Favori', 'Marque-page', 'Signet').",SEPARATE_SESSION
+C260816,FAIL,2,Major,role,Activer,"Role is state ('On'); target is an infinitive, which reads as a command to turn on.",SEPARATE_SESSION
+C136262,FAIL,2,Major,meaning,50 Go de stockage,'Up to' is missing: a maximum is shown as a fixed amount.,SEPARATE_SESSION
+C552762,FAIL,2,Minor,grammar,la bouton,Wrong gender: 'bouton' is masculine. Plain grammar error that reads as machine translation.,SEPARATE_SESSION
+C289626,PASS,5,,,,,SEPARATE_SESSION
+C391235,FAIL,1,Major,meaning,intensif,"Source is a quick wash; target is an intensive wash, a different programme.",SEPARATE_SESSION
+C168932,FAIL,2,Major,role,Enregistré,"Role is button ('Save'); target is a state, saved.",SEPARATE_SESSION
+C900700,FAIL,2,Minor,grammar,à les,Mandatory contraction 'aux' is missing. Plain grammar error that reads as machine translation.,SEPARATE_SESSION
+C258081,FAIL,2,Minor,grammar,supprimé,Participle does not agree with the masculine plural 'Fichiers' (supprimés). Plain grammar error that reads as machine translation.,SEPARATE_SESSION
+C524332,FAIL,2,Major,style,Ton compte,Informal address; the locale pack requires the vous form and excludes tu.,SEPARATE_SESSION
+C818135,PASS,3,Minor,format,{level} %,Meaning is correct. An ordinary space (U+0020) stands before %; the locale pack requires a no-break space.,SEPARATE_SESSION
+C863653,FAIL,1,Major,meaning,a échoué,Source says the result could not be confirmed; target states that the payment failed.,SEPARATE_SESSION
+C968351,FAIL,1,Major,meaning,verrouillée,Source says the door is closed; target says it is locked. Closed is not locked.,SEPARATE_SESSION
+C480406,FAIL,2,Minor,format,profil?,Script FAIL typo: the no-break space before the question mark is missing.,SEPARATE_SESSION
+C784079,FAIL,1,Major,meaning,désactivée,Source is a temporary fault (unavailable); target says the function was turned off.,SEPARATE_SESSION

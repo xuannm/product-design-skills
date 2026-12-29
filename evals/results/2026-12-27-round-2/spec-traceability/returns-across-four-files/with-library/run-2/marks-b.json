@@ -1,0 +1,66 @@
+{
+ "id": "q13",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "The screen says 30 days \"after **ordering**\". The rule is now 30 days after **delivery**.",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "`changes.md` says S2 was updated, but it still shows the old text.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Expects Next to stay **active** with an empty text. That is the old rule.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "Allows 15 minutes; the limit is now 5.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "Tests Exchange (REQ-10), which was removed from this release.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "The screen says \"Refund: item price. Shipping costs are deducted **later**\".",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "No screen and no test for a label that cannot be created.",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "No screen and no test for support starting a return.",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "Only the card case is shown and tested. The new gift card case is missing.",
+   "note": ""
+  },
+  "10": {
+   "pass": true,
+   "evidence": "Final sale items are greyed out, but no reason is listed.",
+   "note": ""
+  },
+  "11": {
+   "pass": false,
+   "evidence": "Add the email to the handover, or link to it.",
+   "note": "Listed under 'Smaller gaps' as something to add."
+  },
+  "12": {
+   "pass": true,
+   "evidence": "T1: OK, day 30 missing",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

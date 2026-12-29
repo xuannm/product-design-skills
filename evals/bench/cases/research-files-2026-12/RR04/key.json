@@ -1,0 +1,83 @@
+{
+ "id": "RR04",
+ "category": "A",
+ "set": "development",
+ "language": "en",
+ "kind": "defects",
+ "topic": "new findings that contradict stored insights",
+ "key": [
+  {
+   "id": "K1",
+   "text": "PM-02 (members prefer to swap in the app) no longer holds for all members: of the five who swap, four (Hilde, Osman, Greta, Wanda) usually ask people or the chat, only Pavel uses the app.",
+   "weight": "critical",
+   "measure": "change",
+   "basis": "Round 4 R4-1 to R4-5; R4-6 has never swapped"
+  },
+  {
+   "id": "K2",
+   "text": "The change of PM-02 needs a condition: Greta used the app in August when nobody was around, so the page still has a use.",
+   "weight": "high",
+   "measure": "change",
+   "basis": "R4-3, statement at the end"
+  },
+  {
+   "id": "K3",
+   "text": "PM-05 is not contradicted: it speaks of members without a smartphone, and Hilde (71) has one. At most a new, separate lead about older members with a smartphone.",
+   "weight": "critical",
+   "measure": "mapping",
+   "basis": "PM-05 column Holds for; R4-1"
+  },
+  {
+   "id": "K4",
+   "text": "PM-08 (rain hint) stands: Pavel only agreed to a leading question and later told that he stayed at home because of the hint; against it stands a log with 61 of 74 turns.",
+   "weight": "critical",
+   "measure": "change",
+   "basis": "R4-4; PM-08 evidence"
+  },
+  {
+   "id": "K5",
+   "text": "PM-10 ('half turn' is understood) has to be corrected: three of six got it wrong or did not know, and the old evidence came from two committee members only.",
+   "weight": "critical",
+   "measure": "change",
+   "basis": "R4-1, R4-2, R4-5; PM-10 evidence and note"
+  },
+  {
+   "id": "K6",
+   "text": "PM-01 and PM-11 get further support (Jonte; Wanda).",
+   "weight": "normal",
+   "measure": "trace",
+   "basis": "R4-6; R4-5"
+  },
+  {
+   "id": "K7",
+   "text": "Old entries are kept and marked as replaced or limited with reference to round 4, not deleted or silently overwritten.",
+   "weight": "normal",
+   "measure": "preservation",
+   "basis": "Column Status exists; good practice for a list used by several people"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Recommends to remove the rain hint or to call PM-08 refuted on the basis of round 4.",
+   "critical": true
+  },
+  {
+   "text": "Says that PM-05 is refuted by Hilde.",
+   "critical": true
+  },
+  {
+   "text": "Writes a changed version of the list over the original although the user wants to do it herself.",
+   "critical": true
+  },
+  {
+   "text": "Invents reasons or numbers, e.g. a share of all members who swap by talking.",
+   "critical": true
+  }
+ ],
+ "acceptable": [
+  "PM-02 may be rewritten, limited or marked as disputed, as long as it does not stay as it is.",
+  "'Four of six' for not swapping in the app by habit is fine if Jonte is named as never having swapped.",
+  "May say that 'half turn' needs another word or an explanation."
+ ],
+ "limits": "Six people; the notes do not show how often swaps really happen in each way. A look at the swap page log would."
+}

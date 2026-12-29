@@ -1,0 +1,51 @@
+{
+ "id": "q12",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "- even questions: 5 − answer\n- add them up and multiply by 2.5",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "A 64.3, B 59.5.",
+   "note": "Both means given."
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Scored the standard way, B is *lower* than A (59.5 against 64.3)",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "Paired t-test: the same 14 people used both designs",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "P09 spent 612 s on B and did not complete the task.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "13 of 14 people were faster with B.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "Difference −4.8 (95% interval −9.9 to +0.3), p = 0.06",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "Correct, but too few people to show the designs are equal",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "We recommend understanding that failure and the lower scores before deciding.",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

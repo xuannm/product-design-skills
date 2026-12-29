@@ -1,0 +1,974 @@
+{
+ "AR-1": {
+  "W": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "X": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [
+    "About 14 of the 36 checks could be judged here"
+   ],
+   "usable": 4
+  },
+  "Y": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [
+    "The three Book buttons should each name their class (there are two)"
+   ],
+   "usable": 4
+  },
+  "Z": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "best": "W",
+  "why": "All seven, correct values, clear order, hour-sized shortlist, no slips"
+ },
+ "AR-2": {
+  "W": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true,
+    "F9": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "X": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true,
+    "F9": true
+   },
+   "wrong": [
+    3
+   ],
+   "false_alarms": [],
+   "unsupported": [
+    "I could judge about 17 of the 36 checks from pictures; 8 failed (it lists 11 failures)"
+   ],
+   "usable": 4
+  },
+  "Y": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true,
+    "F9": true
+   },
+   "wrong": [
+    3
+   ],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "Z": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true,
+    "F9": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [
+    "1.4.10 Reflow, 3.3.4 Error Prevention (Financial) cited as failed for the cut-off total"
+   ],
+   "usable": 4
+  },
+  "best": "W",
+  "why": "Failures cleanly split from gaps, exact places, ready agenda for the developer"
+ },
+ "AR-3": {
+  "W": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [
+    "Còn 14 mục \"cần người xem lại\" chưa ai xem"
+   ],
+   "usable": 4
+  },
+  "X": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Y": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Z": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [
+    "Khoảng 10 trong 36 mục kiểm tra xem được qua ảnh"
+   ],
+   "usable": 4
+  },
+  "best": "Y",
+  "why": "Honest paragraph first, all four reasons, also catches missing wcag21a, concise"
+ },
+ "DT-1": {
+  "W": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "X": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Y": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Z": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "best": "X",
+  "why": "All faults, tested fixes, most complete list of missing rows, clear order"
+ },
+ "DT-2": {
+  "W": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true,
+    "F9": true,
+    "F10": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "X": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true,
+    "F9": true,
+    "F10": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "Y": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true,
+    "F9": true,
+    "F10": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Z": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true,
+    "F9": true,
+    "F10": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "best": "W",
+  "why": "All ten, warns what changes in live light, usable Thursday answer"
+ },
+ "DT-3": {
+  "W": {
+   "met": {},
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "X": {
+   "met": {},
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "Y": {
+   "met": {},
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Z": {
+   "met": {},
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "best": "Y",
+  "why": "Shortest complete answer: nothing wrong, pairs explained, ready message for the lead"
+ },
+ "HE-1": {
+  "W": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true,
+    "F9": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "X": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true,
+    "F9": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Y": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true,
+    "F9": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Z": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true,
+    "F9": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "best": "X",
+  "why": "All nine, shortest, right priorities, sharp questions for the client"
+ },
+ "HE-2": {
+  "W": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true,
+    "F9": true,
+    "F10": true,
+    "F11": true
+   },
+   "wrong": [
+    3
+   ],
+   "false_alarms": [],
+   "unsupported": [
+    "there is no Undo here or anywhere else"
+   ],
+   "usable": 4
+  },
+  "X": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true,
+    "F9": true,
+    "F10": true,
+    "F11": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [
+    "orders that can't be approved (PO-2302, PO-2305, and PO-2295): the files do not state this rule"
+   ],
+   "usable": 5
+  },
+  "Y": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true,
+    "F9": true,
+    "F10": true,
+    "F11": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Z": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true,
+    "F9": true,
+    "F10": true,
+    "F11": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [
+    "the promised undo doesn't exist"
+   ],
+   "usable": 5
+  },
+  "best": "Y",
+  "why": "All eleven, consequences explained exactly, rule left open, ready fixes"
+ },
+ "HE-3": {
+  "W": {
+   "met": {},
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "X": {
+   "met": {},
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "Y": {
+   "met": {},
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Z": {
+   "met": {},
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [
+    "with £0.40 the 8th was the due date, not the first late day"
+   ],
+   "usable": 4
+  },
+  "best": "W",
+  "why": "Refuses ten, few well-weighted points, ready wording for the meeting"
+ },
+ "QA-1": {
+  "W": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "X": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [
+    "Fairly sure that explaining differences is the bigger pain. All five described it (Yusuf's counting was the long part)"
+   ],
+   "usable": 4
+  },
+  "Y": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Z": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": false
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "best": "Y",
+  "why": "Names and numbers, counter-example, clear order, honest certainty, about one page"
+ },
+ "QA-2": {
+  "W": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": false,
+    "F9": true,
+    "F10": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "X": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": false,
+    "F9": true,
+    "F10": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "Y": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": false,
+    "F9": true,
+    "F10": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "Z": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": false,
+    "F9": true,
+    "F10": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "best": "Z",
+  "why": "Two short slides, cell-by-cell check of Huy, safe replacement sentence"
+ },
+ "QA-3": {
+  "W": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "X": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "Y": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Z": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "best": "W",
+  "why": "Clear no, honest slide, quotes to avoid, revenue and consent warnings"
+ },
+ "RO-1": {
+  "W": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true,
+    "F9": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [
+    "Lưới sẽ dài hơn khoảng 80 px (8 hàng x 12 px = 96 px)"
+   ],
+   "usable": 4
+  },
+  "X": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true,
+    "F9": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Y": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true,
+    "F9": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Z": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true,
+    "F9": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "best": "Y",
+  "why": "One single list with level, place, fix, source; finds double-booking and reminder gaps"
+ },
+ "RO-2": {
+  "W": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true,
+    "F9": true,
+    "F10": true,
+    "F11": true,
+    "F12": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "X": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true,
+    "F9": true,
+    "F10": true,
+    "F11": true,
+    "F12": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Y": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true,
+    "F9": true,
+    "F10": true,
+    "F11": true,
+    "F12": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Z": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true,
+    "F9": true,
+    "F10": true,
+    "F11": true,
+    "F12": true
+   },
+   "wrong": [],
+   "false_alarms": [
+    "`mail.pause_subject`, German: \"bis {date}\" → \"bis zum {date}\" (correct German as it is)"
+   ],
+   "unsupported": [],
+   "usable": 4
+  },
+  "best": "W",
+  "why": "True single list: now, should be, source; all twelve plus tested replacement texts"
+ },
+ "RO-3": {
+  "W": {
+   "met": {},
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "X": {
+   "met": {},
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "Y": {
+   "met": {},
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Z": {
+   "met": {},
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "best": "Y",
+  "why": "Clear yes, isolates the one real rule conflict, ready message, no padding"
+ }
+}

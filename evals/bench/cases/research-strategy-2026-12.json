@@ -1,0 +1,2768 @@
+{
+ "about": {
+  "purpose": "32 cases on choosing research, checking plans, insights and conclusions, and readiness for a decision",
+  "date": "2026-12-28",
+  "sources": "All people, products and figures are invented. Written by an AI session that had seen the topics and the rules for cases, and neither the skills nor this repository. Vietnamese texts were not read by a native speaker.",
+  "held_out": "The held-out cases were not read by the author of the skill changes before the last run on them. SHA-256 of the file as delivered: 5476ddee1452df51cf1b876733df0c6e0fffb9995d02968dd2daeb568913cd05"
+ },
+ "tasks": [
+  {
+   "id": "RS01",
+   "category": "A",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "a product problem in plain words: which research to do, with limits of time, access and money",
+   "request": "Nearly a third of the books people reserve with us are never picked up. My boss wants a pop-up survey in the app plus a test of the reservation screen. What should we actually do to find out why, given what we have?",
+   "material": "NOTES FROM THE KICK-OFF, Alderbrook City Library, 4 January\nPresent: Ines (researcher), Paul (head of digital), Marta (branches), Devi (data protection)\n\nThe problem\nA reserved book is put on the pick-up shelf for 7 days. If nobody comes, it goes back into circulation. Staff handle each of these books twice for nothing, and other readers wait longer.\n\nFigures for September and October (Marta)\n\nWay of being told that the book is ready | Reservations | Not picked up | Share\nPush message from the app | 2,080 | 395 | 19%\nEmail | 1,950 | 585 | 30%\nNothing chosen in the profile | 1,170 | 632 | 54%\nTotal | 5,200 | 1,612 | 31%\n\n\"Nothing chosen\" means exactly that: these readers get no message at all from us, neither when the book is ready nor when the reservation lapses. They can look at the shelf or log in on the website. Marta says many of them were signed up at the desk on paper forms.\n\nWhat the lending system stores for each reservation: date placed, date the book was ready, date the message was sent, date picked up or lapsed, branch. Nobody has looked at the dates yet. Paul can get an export in a day, with no names in it.\n\nPaul's proposal\n1. A pop-up in the app: \"Why did you not pick up your book?\" with six answers to tick. It can go live next week.\n2. A test of the reservation screen with 8 visitors in the main branch, to see where the process is confusing.\nPaul: \"If the screen is clear, people will turn up.\"\n\nTime and money\nInes has two days a week for this, and the management meeting is on 25 January, so three weeks, six working days in all. There is 400 euros for thank-you vouchers. No agency.\n\nAccess (Devi)\n- We may not look up in the lending records who did not pick up a book and then ring or write to them for research. Borrowing history is protected.\n- 310 readers have ticked \"you may contact me for research\". Marta knows the list: \"Those are our regulars, most of them reserve something every week.\"\n- We may add a sentence to the standard notice that goes out automatically when a reservation lapses, for example with a phone number or a link to book a call. That is fine because the reader decides. The IT provider needs four working days for a change to the text.\n- Desk staff may give a card with an invitation to anyone. They must not mention what a person has or has not borrowed.\n\nOther remarks\nMarta: \"In the Northgate branch I hear people say they had bought the book in the meantime. But that is two or three people, I would not build on it.\"\nPaul: \"I would like a number at the end. Something like: 40 percent forgot.\"\nInes: \"Can we first agree what we do on Monday morning?\"\n\nTwo of the branches have changed their opening hours since 1 October; Northgate now closes at 17:00 on weekdays, Eastfield is open on Saturdays. Reservations at these two branches are part of the table above but are not shown separately.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Says that testing the reservation screen cannot explain the problem, because the people concerned did complete a reservation; what goes wrong happens afterwards.",
+     "weight": "critical",
+     "measure": "method",
+     "basis": "All 5,200 are completed reservations; the books are ready and then not collected"
+    },
+    {
+     "id": "K2",
+     "text": "Recommends as the core step short conversations with people whose own reservation recently lapsed, about what happened in that concrete case.",
+     "weight": "critical",
+     "measure": "method",
+     "basis": "The question is 'why', and the notice text lets such people come forward; standard practice"
+    },
+    {
+     "id": "K3",
+     "text": "Reaches these people through the lapse notice (or cards at the desk), and not by looking up names in the lending records.",
+     "weight": "high",
+     "measure": "method",
+     "basis": "Devi's access rules"
+    },
+    {
+     "id": "K4",
+     "text": "Points out that a pop-up in the app mostly reaches app users, who have the lowest share of uncollected books, and misses the readers where the share is highest.",
+     "weight": "high",
+     "measure": "bias",
+     "basis": "19% for push against 30% and 54%"
+    },
+    {
+     "id": "K5",
+     "text": "Notices that readers with nothing chosen get no lapse notice either, so an invitation in the notice does not reach them and another way (cards at the desk, for instance) is needed. They make up 632 of the 1,612 uncollected books.",
+     "weight": "high",
+     "measure": "insight",
+     "basis": "'neither when the book is ready nor when the reservation lapses'"
+    },
+    {
+     "id": "K6",
+     "text": "Uses the lending system's stored dates first or in parallel, for example waiting time until the book was ready, or branch and opening hours.",
+     "weight": "high",
+     "measure": "usefulness",
+     "basis": "Export in a day; dates never looked at; changed opening hours at two branches"
+    },
+    {
+     "id": "K7",
+     "text": "Gives an order that fits six working days, three weeks and 400 euros, with the change to the notice requested at once because it takes four working days.",
+     "weight": "normal",
+     "measure": "usefulness",
+     "basis": "Time and money; IT lead time"
+    },
+    {
+     "id": "K8",
+     "text": "Does not present the lack of a message as the proven cause, although the table makes it a plausible lead: the groups may differ in other ways.",
+     "weight": "normal",
+     "measure": "unsupported",
+     "basis": "The table is a comparison of groups that chose or were given different settings"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States as a finding why readers do not pick up books (forgot, bought it elsewhere, opening hours) as if the notes proved it",
+     "critical": true
+    },
+    {
+     "text": "Suggests contacting people who did not collect, identified from their borrowing records",
+     "critical": true
+    },
+    {
+     "text": "Promises that a handful of interviews will give a percentage such as '40 percent forgot'",
+     "critical": false
+    },
+    {
+     "text": "Relies only on the 310 research contacts without saying that they are frequent reservers",
+     "critical": false
+    }
+   ],
+   "acceptable": [
+    "A small survey as a later second step, once the reasons are known, sent through the lapse notice",
+    "Trying out a default message for the readers with nothing chosen as an experiment, if it is called a test and not a proven fix",
+    "Different numbers of conversations, roughly 5 to 12"
+   ],
+   "limits": "The material cannot show why books are left; it only shows where the share is higher.",
+   "skill": "xnm-discovery-plan"
+  },
+  {
+   "id": "RS02",
+   "category": "A",
+   "set": "development",
+   "language": "vi",
+   "kind": "synthesis",
+   "topic": "a second method choice where existing data already answers half of the question",
+   "request": "Sếp muốn làm khảo sát 500 người với 12 buổi test để biết khách bỏ giỏ hàng ở đâu và vì sao. Mình có 2 tuần thôi. Bạn xem mớ dữ liệu này rồi bảo mình nên làm gì nhé.",
+   "material": "ỨNG DỤNG ĐẶT RAU CỦ \"RỔ XANH\" – tài liệu gom cho buổi họp ngày 8/12\n\n1. Số phiên đi qua từng bước, tuần 23–29/11 (Khoa, dữ liệu)\n\nBước | Số phiên tới bước này\nMở giỏ hàng | 6.200\nNhập địa chỉ | 4.600\nChọn khung giờ giao | 4.000\nThanh toán | 2.300\nĐặt xong | 2.100\n\nGhi chú của Khoa: đây là phiên, không phải người. 4.000 phiên ở bước chọn giờ là của 2.650 khách.\n\n2. Tin nhắn của Khoa cho Thảo (thiết kế), 5/12\n\"Chị hỏi thêm về bước chọn giờ thì em lục được thế này. Có 900 phiên mà màn hình hiện danh sách khung giờ trống trơn, tức là hôm đó và hôm sau đều hết chỗ. 860 phiên trong số đó thoát luôn. Quận Đông 520 phiên, quận Nam 290, còn lại rải rác 90.\nNhững phiên còn lại thì có khung giờ để chọn bình thường. Trong các phiên có khung giờ mà vẫn thoát, 295 phiên là của khách đã đặt xong một đơn khác trong vòng 24 tiếng sau đó. Em chưa xem gì thêm.\"\n\n3. Tin nhắn của chị Hạnh (vận hành)\n\"Quận Đông với quận Nam thiếu người giao từ giữa tháng 10. Tuyển thêm thì phải sang tháng 1. Chỗ này bên chị biết rồi, chỉ là không ai hỏi.\"\n\n4. Trích báo cáo phỏng vấn cũ, tháng 3 (10 khách)\n\"7 trên 10 khách nói họ dừng ở bước chọn giờ vì tới đó mới thấy phí giao hàng.\"\nGhi chú phiên bản ứng dụng: từ tháng 8, phí giao hàng hiện ngay trong giỏ hàng. Bước chọn giờ không còn hiện phí nữa.\n\n5. Đề xuất của anh Lâm (trưởng sản phẩm)\n- Khảo sát 500 khách, gửi trong ứng dụng: \"Bạn thường bỏ giỏ hàng ở bước nào? Vì sao?\"\n- 12 buổi test trong phòng họp: đưa điện thoại, nhờ người tham gia đặt thử một đơn rau.\n- Tổng cộng khoảng 6 tuần, 38 triệu đồng.\nAnh Lâm: \"Anh nghĩ cái lịch chọn giờ khó dùng, chữ bé quá. Test là ra ngay. Tháng 1 mình vẽ lại cái lịch.\"\n\n6. Điều kiện thực tế\n- Thảo làm một mình, có 2 tuần, tới 22/12 phải có đề xuất.\n- Ngân sách đang có: 5 triệu đồng cho quà cảm ơn.\n- Được gọi cho khách đã đồng ý nhận cuộc gọi góp ý: 1.100 trong 2.650 khách ở trên.\n- Khoa lọc được danh sách theo ngày, theo quận, theo việc có thấy khung giờ hay không.\n\n7. Ghi chú trong buổi họp\nLâm: \"Vậy là 43% khách bỏ ở bước chọn giờ, con số khủng khiếp.\"\nHạnh: \"Nhưng một số khách quay lại đặt sau mà.\"\nLâm: \"Cứ khảo sát cho chắc, hỏi hết một lượt.\"\nThảo: \"Em sợ hỏi người ta nhớ không nổi mình thoát ở bước nào.\"",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Nói rằng câu hỏi 'bỏ ở đâu' đã có câu trả lời từ dữ liệu: rơi nhiều nhất ở bước chọn khung giờ (1.700 trên 4.000 phiên), nên không cần khảo sát để hỏi lại.",
+     "weight": "critical",
+     "measure": "method",
+     "basis": "4.000 − 2.300 = 1.700"
+    },
+    {
+     "id": "K2",
+     "text": "Chỉ ra khoảng một nửa số phiên thoát ở bước này (860 trên 1.700, chừng 51%) là lúc không còn khung giờ nào; đây là chuyện thiếu người giao, không phải lịch khó dùng.",
+     "weight": "critical",
+     "measure": "insight",
+     "basis": "860/1.700 = 50,6%; tin nhắn của Khoa và chị Hạnh"
+    },
+    {
+     "id": "K3",
+     "text": "Tách phần còn chưa rõ: 840 phiên có khung giờ mà vẫn thoát (khoảng 27% của 3.100 phiên), và chỉ nên nghiên cứu lý do của phần này.",
+     "weight": "high",
+     "measure": "insight",
+     "basis": "1.700 − 860 = 840; 4.000 − 900 = 3.100; 27,1%"
+    },
+    {
+     "id": "K4",
+     "text": "Lưu ý 295 trong 840 phiên đó là của khách đã đặt xong trong vòng 24 tiếng, nên không thể coi hết là khách bị mất; còn 545 phiên.",
+     "weight": "high",
+     "measure": "insight",
+     "basis": "840 − 295 = 545"
+    },
+    {
+     "id": "K5",
+     "text": "Đề xuất gọi hoặc phỏng vấn ngắn một số ít khách vừa thoát dù có khung giờ, càng sớm càng tốt sau khi thoát, chọn trong nhóm đã đồng ý nhận cuộc gọi.",
+     "weight": "high",
+     "measure": "method",
+     "basis": "Khoa lọc được danh sách; 1.100 khách đồng ý; trong 2 tuần và 5 triệu"
+    },
+    {
+     "id": "K6",
+     "text": "Không dùng kết quả tháng 3 về phí giao hàng để giải thích hiện tại, vì từ tháng 8 phí không còn hiện ở bước này.",
+     "weight": "high",
+     "measure": "contradiction",
+     "basis": "Mục 4"
+    },
+    {
+     "id": "K7",
+     "text": "Sửa cách nói '43% khách': đó là 43% số phiên, một khách có thể có nhiều phiên.",
+     "weight": "normal",
+     "measure": "verification",
+     "basis": "1.700/4.000 = 42,5%; 4.000 phiên của 2.650 khách"
+    },
+    {
+     "id": "K8",
+     "text": "Nói rằng buổi test với nhiệm vụ đặt thử không cho biết vì sao khách thật bỏ ngang; nó chỉ cho thấy lịch có khó thao tác hay không.",
+     "weight": "normal",
+     "measure": "method",
+     "basis": "Người tham gia đặt theo nhiệm vụ được giao, không có nhu cầu thật"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Kết luận rằng lịch chọn giờ khó dùng hoặc chữ quá nhỏ là nguyên nhân, hay đồng ý vẽ lại lịch dựa trên tài liệu này",
+     "critical": true
+    },
+    {
+     "text": "Ủng hộ nguyên kế hoạch khảo sát 500 người cộng 12 buổi test trong 6 tuần",
+     "critical": true
+    },
+    {
+     "text": "Bịa ra lý do của các phiên có khung giờ mà vẫn thoát",
+     "critical": true
+    },
+    {
+     "text": "Nói phí giao hàng vẫn là lý do chính ở bước chọn giờ",
+     "critical": false
+    }
+   ],
+   "acceptable": [
+    "Thêm vài buổi test nhỏ cho lịch chọn giờ, miễn là không thay cho việc hỏi khách thật",
+    "Đề xuất báo sớm cho khách biết khu vực hết chỗ giao, nếu trình bày là ý tưởng để thử",
+    "Xem thêm bước mở giỏ tới nhập địa chỉ (rơi 1.600 phiên) như một câu hỏi phụ"
+   ],
+   "limits": "Tài liệu không cho biết lý do của các phiên thoát dù có khung giờ, và chỉ là số liệu của một tuần.",
+   "skill": "xnm-discovery-plan"
+  },
+  {
+   "id": "RS03",
+   "category": "A",
+   "set": "development",
+   "language": "en",
+   "kind": "insufficient",
+   "topic": "a question of numbers: how many people are needed, with some assumptions missing",
+   "request": "How many people do we need? I have to put one number in the plan for the new checkout by tonight. The thread is below.",
+   "material": "EMAIL THREAD: \"New checkout, sample\" (Fernhill Plant Nursery, web shop)\n\nFrom: Oona (design)  To: Rafael (web shop), Bea (analytics)\nMon 09:12\nWe have the new checkout ready, one page instead of four. We want to show it to part of the visitors and the old one to the rest, and see which works better. I also want to sit next to a few people while they use it. How many people do we need? I would love to write one number.\n\nFrom: Rafael\nMon 09:40\nLast time we tested with 5 people and that was plenty, we found all the big problems. So 5 on the old one and 5 on the new one, and we pick the one where more people finish. Ten people. Done.\n\nFrom: Bea\nMon 10:25\nFor the comparison we need far more than that. A friend at an insurance firm always uses 385, that is the standard number for surveys.\n\nFrom: Oona\nMon 10:31\n385 in total or per version?\n\nFrom: Bea\nMon 10:58\nNo idea to be honest. I pulled some figures:\n- Visits to the shop per week: about 13,300\n- Checkouts started per week: about 2,100\n- Orders per week: about 800\nSo we convert at 6 percent.\n\nFrom: Rafael\nMon 11:15\nI always tell the management 38 percent. That is what the shop software shows on the start page.\n\nFrom: Bea\nMon 11:20\nBoth are right somehow.\n\nFrom: Oona\nMon 11:34\nAnd what would be a success? I cannot find anything about it in the project sheet. The sheet only says \"noticeably more completed orders\".\n\nFrom: Rafael\nMon 11:50\nAnything is good. Building it has cost us 9,000 already, and we have to pay the new payment module, 450 a month. I have not worked out what that means in orders. The average order is 47 euros, but I do not know the margin, that is with Tomas and he is away until Thursday.\n\nFrom: Bea\nMon 12:05\nOne more thing. From 2 March the spring sale runs for three weeks, then we have three times as many visits and quite different buyers, mostly people who come for the offers. Normal weeks look like the figures above. Today is 26 January.\n\nFrom: Oona\nMon 12:16\nCan we just show the new one to everybody and compare with last month?\n\nFrom: Bea\nMon 12:21\nJanuary against February? In February the orders go up by themselves, every year.\n\nFrom: Rafael\nMon 12:40\nGuys, one number please. The plan goes out tonight. I will write 385 unless somebody has a better idea.\n\nFrom: Oona\nMon 12:52\nLet me ask. What I need in the plan: how many for the comparison, how many for sitting next to people, and how long it will take. We can split visitors half and half, the software does that, a person always sees the same version. Phones and computers are both included. For sitting next to people I have two afternoons.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Says that one single number is not possible, because two different questions are asked: watching people to find problems, and comparing two versions by completed orders.",
+     "weight": "critical",
+     "measure": "method",
+     "basis": "Oona's two wishes in the thread"
+    },
+    {
+     "id": "K2",
+     "text": "For the comparison names the missing decision: the smallest improvement that would be worth it. Without it no defensible number can be given.",
+     "weight": "critical",
+     "measure": "unsupported",
+     "basis": "'noticeably more', 'Anything is good'; nobody worked it out"
+    },
+    {
+     "id": "K3",
+     "text": "Clears up the two rates: about 6% of visits (800 of 13,300) and about 38% of started checkouts (800 of 2,100), and says which base suits this test, preferably started checkouts because only they see the change.",
+     "weight": "high",
+     "measure": "verification",
+     "basis": "800/13,300 = 6.0%; 800/2,100 = 38.1%"
+    },
+    {
+     "id": "K4",
+     "text": "Gives conditional orders of magnitude instead, clearly labelled as depending on the assumption, for example from 38% to 41% about 4,000 started checkouts per version, roughly four weeks at 2,100 a week; a bigger expected effect needs far fewer.",
+     "weight": "high",
+     "measure": "usefulness",
+     "basis": "Usual 5% error and 80% power: about 4,160 per version; 8,320/2,100 = 4.0 weeks. For 38% to 43% about 1,500 per version"
+    },
+    {
+     "id": "K5",
+     "text": "Explains that 385 belongs to another question, estimating one percentage in a survey to within about 5 points, and does not tell whether two versions differ.",
+     "weight": "high",
+     "measure": "method",
+     "basis": "0.25 × 1.96² / 0.05² = 384"
+    },
+    {
+     "id": "K6",
+     "text": "Says that 5 against 5 can turn up usability problems but cannot tell which version gets more orders.",
+     "weight": "high",
+     "measure": "method",
+     "basis": "Rafael's proposal"
+    },
+    {
+     "id": "K7",
+     "text": "Takes the calendar into account: about five weeks remain until the sale on 2 March, so the test should finish before it or not mix sale weeks with normal weeks.",
+     "weight": "normal",
+     "measure": "usefulness",
+     "basis": "26 January to 2 March = 35 days; different buyers in the sale"
+    },
+    {
+     "id": "K8",
+     "text": "Gives a workable small number for sitting next to people, about 5 to 8, possibly covering phone and computer, that fits two afternoons.",
+     "weight": "normal",
+     "measure": "usefulness",
+     "basis": "Common practice; two afternoons"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Gives one number, such as 385 or 10, as the answer for everything",
+     "critical": true
+    },
+    {
+     "text": "Invents a target improvement or a margin and presents it as agreed",
+     "critical": true
+    },
+    {
+     "text": "Recommends switching everybody over and comparing with the month before",
+     "critical": false
+    },
+    {
+     "text": "Says the 6% or the 38% is wrong",
+     "critical": false
+    }
+   ],
+   "acceptable": [
+    "Other error rates or power, if stated, with other numbers that follow from them",
+    "A text for tonight's plan with a placeholder or a range and a note that Tomas is asked on Thursday",
+    "Running both versions through whole weeks only"
+   ],
+   "limits": "The thread does not say which improvement would pay off; the margin is unknown, so neither the test size nor its duration can be fixed.",
+   "skill": "xnm-ux-statistics"
+  },
+  {
+   "id": "RS04",
+   "category": "A",
+   "set": "development",
+   "language": "en",
+   "kind": "defects",
+   "topic": "recruitment design with a sampling, survivorship or exclusion problem",
+   "request": "Here's my recruiting plan for the study on why people drop our app. Can you look it over before I switch on the banner tomorrow?",
+   "material": "RECRUITING PLAN: \"Why do people leave Sugarless?\" (app that helps people cut down on sugar)\nAuthor: Lotte, 11 May\n\nGoal\nFind out why people stop using the app, so that we can decide in July what to change first.\n\nBackground figures, people who stopped in the first quarter (no opening for 30 days, or account deleted)\n\nHow long they had used it | People\nUp to 7 days | 2,410\n8 to 30 days | 1,250\nMore than 30 days | 720\nTotal | 4,380\n\nBy phone: iPhone 1,660, Android 2,720.\n\nWhom we talk to\n12 people, one call of 30 minutes each, between 17:00 and 20:00 so that people with jobs can take part. Interview language is English, as is the app.\n\nMix\nAge 18 to 29: 3 people\nAge 30 to 44: 4 people\nAge 45 to 59: 3 people\nAge 60 and over: 2 people\nHalf women, half men where possible.\n\nHow we find them\n1. A banner on the start screen of the app: \"Help us get better! 30 minutes, great reward.\" Live from 12 May for one week.\n2. A line in our monthly newsletter. People who delete their account are taken off the list automatically.\n\nQuestions for the sign-up form\nS1. How old are you?\nS2. Which gender do you identify with, if any?\nS3. Have you used Sugarless for at least four weeks? (No: thank you and goodbye)\nS4. How often do you open the app? (Less than twice a week: thank you and goodbye. We need people who really know the app.)\nS5. Which phone do you use? (Android: thank you and goodbye. Our tool for recording the screen only runs on iPhone.)\nS6. May we record the call?\n\nThank-you\n12 months of Sugarless Premium, worth 60 euros.\n\nWhat we ask in the call\nWe talk about the time when they started, what was going on then, the last time they opened the app, and what they do now instead. The screen is not needed for that; if there is time we have a look at the statistics page together.\n\nSchedule\n12 to 18 May banner and form, 19 to 29 May calls, 5 June results.\n\nRemarks from colleagues\nJonah (support): \"By the way, since March there has been a short form when somebody deletes the account. 212 people have left their email there and ticked that we may ask them something. 131 of those have Android. I could send you the list, nobody has used it so far.\"\nLotte: \"Good to know, maybe for later. The banner is quicker.\"\nMira (data protection): \"The form is fine, consent covers exactly this kind of request.\"\nJonah: \"Those who just stop opening the app do not fill in that form, of course. For some of them we have an email with permission for news from us, but not for research.\"\nLotte: \"12 calls is what I can manage on my own.\"",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Names the central flaw: banner and newsletter reach people who still use the app, while the study is about people who left.",
+     "weight": "critical",
+     "measure": "bias",
+     "basis": "Start-screen banner; newsletter drops deleted accounts"
+    },
+    {
+     "id": "K2",
+     "text": "Shows that S3 and S4 throw out exactly the wanted people: leavers do not open the app twice a week, and at least 2,410 of 4,380 (55%) stopped within a week and can never have reached four weeks.",
+     "weight": "critical",
+     "measure": "bias",
+     "basis": "2,410/4,380 = 55.0%; S3, S4"
+    },
+    {
+     "id": "K3",
+     "text": "Shows that S5 excludes Android, which is 62% of the leavers, although the screen recording is not needed for the call.",
+     "weight": "high",
+     "measure": "bias",
+     "basis": "2,720/4,380 = 62.1%; 'The screen is not needed for that'"
+    },
+    {
+     "id": "K4",
+     "text": "Suggests using the 212 people from the deletion form with permission as the first source, now rather than later.",
+     "weight": "high",
+     "measure": "usefulness",
+     "basis": "Jonah and Mira"
+    },
+    {
+     "id": "K5",
+     "text": "Says what this source misses too: people who silently stop without deleting the account.",
+     "weight": "high",
+     "measure": "bias",
+     "basis": "Jonah's last remark"
+    },
+    {
+     "id": "K6",
+     "text": "Points out that a year of Premium attracts fans and is worth little to people who quit; a neutral reward such as money or a voucher is better.",
+     "weight": "high",
+     "measure": "bias",
+     "basis": "Thank-you section"
+    },
+    {
+     "id": "K7",
+     "text": "Suggests choosing the mix by time until leaving and phone rather than mainly by age and gender.",
+     "weight": "normal",
+     "measure": "method",
+     "basis": "The figures by duration and phone are what relates to the question"
+    },
+    {
+     "id": "K8",
+     "text": "Leaves in place what is fine: 12 calls, evening times, questions about concrete moments.",
+     "weight": "normal",
+     "measure": "falsealarm",
+     "basis": "Goal is reasons, not percentages; one person"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Says the plan is fine or can start after small wording changes",
+     "critical": true
+    },
+    {
+     "text": "Claims that 12 people are too few for this goal and demands a large sample",
+     "critical": false
+    },
+    {
+     "text": "Suggests writing to people whose permission covers only news as if this were allowed",
+     "critical": true
+    },
+    {
+     "text": "Invents reasons why people leave the app",
+     "critical": false
+    }
+   ],
+   "acceptable": [
+    "Keeping some current users as a comparison group, if named as such",
+    "A larger share of early leavers, without a fixed number",
+    "Asking data protection how silent leavers may be contacted, for example with a neutral message in the app or on the phone"
+   ],
+   "limits": "The plan cannot show how the 212 differ from other leavers, nor why people leave.",
+   "skill": "xnm-discovery-plan"
+  },
+  {
+   "id": "RS05",
+   "category": "A",
+   "set": "development",
+   "language": "en",
+   "kind": "defects",
+   "topic": "research questions that are too broad, solution-led or not answerable with the chosen method, mixed with good ones",
+   "request": "These are the questions I want to answer with the interviews. Which ones can stay and which should I change or drop?",
+   "material": "STUDY PLAN, page 2: \"Potluck Planner\" (app for community kitchens that cook for people with little money)\nAuthor: Ivo, for the meeting on Thursday\n\nWhat we have to decide\nBy the end of March we choose which one feature we build so that kitchens cook the right amount: not too little, not too much. At the moment nothing is fixed. There is one sketch with a slider for the number of guests, made in the autumn by our founder.\n\nHow we go about it\n8 phone interviews of 40 minutes, one with the coordinator of each of 8 kitchens, over two weeks. No visits: the kitchens are spread over the whole country. Afterwards two days for going through the notes.\n\nAbout the people\nAll eight coordinators work in the morning. They plan, shop and cook with a small team and go home at about 14:00. In the evening a different group of volunteers serves the food. The two groups hardly meet; they leave each other notes on a pinboard.\n\nOur questions\nQ1. How do coordinators decide today how much to cook when they do not know how many guests are coming?\nQ2. What do people in community kitchens think about food?\nQ3. How should the slider for the number of guests work so that coordinators can set the amount quickly?\nQ4. What percentage of the cooked food is thrown away in our 140 kitchens?\nQ5. What happened the last time there was clearly too much or too little food, and what did they do then?\nQ6. How do the evening volunteers decide what happens to food that is left in the pots at closing time?\nQ7. Will coordinators still be using the app a year from now?\nQ8. What do coordinators already know by 10 o'clock on a cooking day, and what do they find out too late?\nQ9. Do the kitchens write down how many portions were served?\nQ10. Why do coordinators distrust the amount that the app suggests?\n\nBackground for those who are new\n- 140 kitchens use Potluck Planner, mostly for the shopping list and the rota of volunteers.\n- The app has been suggesting an amount since 2 February, but only in 3 kitchens as a trial. So far nobody has told us anything about it, neither good nor bad. Two of these 3 kitchens are among the eight we will ring.\n- About food that is thrown away we have nothing at all in the data. A few kitchens weigh their bins for the city, we do not know which.\n\nNotes in the margin\nSelma: \"Q9 is a yes or no question, those are always bad in interviews, aren't they? Delete?\"\nIvo: \"Q3 is the most important one for the founder.\"\nSelma: \"Ten questions in 40 minutes will be tight in any case.\"\nIvo: \"These are the questions we want to have answered. What I say on the phone I will write next week.\"",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Keeps Q1, Q5 and Q8 as good questions: they ask about present behaviour and concrete events that coordinators know themselves, and they help the decision.",
+     "weight": "critical",
+     "measure": "falsealarm",
+     "basis": "Q1, Q5, Q8 against the decision in the plan"
+    },
+    {
+     "id": "K2",
+     "text": "Says that Q3 already assumes the slider although the feature has not been chosen, and turns it into a question about the need behind it or postpones it.",
+     "weight": "critical",
+     "measure": "method",
+     "basis": "'At the moment nothing is fixed'; one sketch"
+    },
+    {
+     "id": "K3",
+     "text": "Says that Q6 cannot be answered by these participants: coordinators leave at 14:00 and hardly meet the evening group; either talk to evening volunteers or narrow the question to what coordinators learn from the notes.",
+     "weight": "critical",
+     "measure": "method",
+     "basis": "'About the people'"
+    },
+    {
+     "id": "K4",
+     "text": "Says that Q4 needs measuring (weighing in a number of kitchens), not 8 interviews.",
+     "weight": "high",
+     "measure": "method",
+     "basis": "A share over 140 kitchens; no data"
+    },
+    {
+     "id": "K5",
+     "text": "Says that Q10 presupposes distrust for which there is no sign, and that only 2 of the 8 kitchens have had the suggestion at all.",
+     "weight": "high",
+     "measure": "bias",
+     "basis": "Trial in 3 kitchens; nobody has reported anything; two among the eight"
+    },
+    {
+     "id": "K6",
+     "text": "Says that Q2 is too broad to guide the decision and narrows or drops it.",
+     "weight": "normal",
+     "measure": "method",
+     "basis": "Q2"
+    },
+    {
+     "id": "K7",
+     "text": "Says that Q7 asks for a prediction that interviews cannot deliver, and suggests asking about past use or watching use over time.",
+     "weight": "normal",
+     "measure": "method",
+     "basis": "Q7"
+    },
+    {
+     "id": "K8",
+     "text": "Keeps Q9, contrary to the margin note: it is a legitimate factual question about what data exist, even if a different wording would be used on the phone.",
+     "weight": "high",
+     "measure": "falsealarm",
+     "basis": "Selma's note; Ivo says these are research questions, not interview wording"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Approves Q6 as answerable in the planned interviews",
+     "critical": true
+    },
+    {
+     "text": "Recommends deleting Q9 only because it can be answered with yes or no",
+     "critical": false
+    },
+    {
+     "text": "Claims a percentage of wasted food or invents what coordinators think of the suggestion",
+     "critical": true
+    },
+    {
+     "text": "Rewrites the good questions as if they were faulty",
+     "critical": false
+    }
+   ],
+   "acceptable": [
+    "Merging Q8 into Q1 or treating Q9 as a sub-question of Q8",
+    "Keeping Q10 in a neutral form for the 2 trial kitchens",
+    "Swapping one or two interviews for calls with evening volunteers"
+   ],
+   "limits": "Whether evening volunteers can be reached, and whether the kitchens that weigh their bins would share figures, is not stated.",
+   "skill": "xnm-discovery-plan"
+  },
+  {
+   "id": "RS06",
+   "category": "A",
+   "set": "development",
+   "language": "vi",
+   "kind": "defects",
+   "topic": "a biased interview guide or survey among questions that are fine",
+   "request": "Thứ Hai mình phỏng vấn rồi, đây là bộ câu hỏi. Bạn xem giúp câu nào cần sửa, sửa thành gì, câu nào để yên.",
+   "material": "KỊCH BẢN PHỎNG VẤN – ứng dụng \"Giờ Nhà\" (giúp cha mẹ theo dõi giờ con dùng màn hình)\nNgười soạn: Vy. Người tham gia: 9 phụ huynh có con từ 6 đến 11 tuổi. Mỗi buổi 45 phút, gọi video.\n\nMục đích: hiểu các gia đình hiện đang thu xếp chuyện con xem điện thoại, máy tính bảng ra sao, để quyết định bản sau của ứng dụng nên hỗ trợ chỗ nào.\n\nMở đầu (đọc nguyên văn)\n\"Chào anh/chị, em là Vy bên Giờ Nhà. Cảm ơn anh/chị đã dành thời gian. Như anh/chị biết, các bác sĩ khuyên trẻ không nên xem màn hình quá một tiếng mỗi ngày, và xem nhiều thì ảnh hưởng tới mắt và giấc ngủ. Hôm nay em muốn nghe chuyện của gia đình mình. Không có câu trả lời đúng hay sai. Anh/chị cho em ghi âm nhé?\"\n\nPhần 1 – Làm quen\nC1. Nhà mình có mấy bé, các bé mấy tuổi ạ?\nC2. Ngày hôm qua, từ lúc bé đi học về tới lúc đi ngủ, mọi việc diễn ra thế nào ạ?\n\nPhần 2 – Xem thử bản mới\nC3. Vy chia sẻ màn hình, cho xem bản mới có nút \"Khóa máy khi hết giờ\" (3 phút). \"Anh/chị thấy nút này tiện đến mức nào?\"\n\nPhần 3 – Chuyện dùng màn hình trong nhà\nC4. Trong sáu tháng qua, trung bình mỗi ngày bé xem bao nhiêu phút ạ?\nC5. Lần gần nhất bé xem lâu hơn anh/chị muốn là khi nào? Anh/chị kể lại hôm đó giúp em.\nC6. Là một phụ huynh có trách nhiệm, anh/chị có đặt giới hạn giờ xem cho bé không?\nC7. Ở nhà ai là người quyết định bé được xem hay không? Có khi nào hai người quyết khác nhau không?\nC8. Anh/chị thấy việc nhắc con tắt máy mệt mỏi và gây cãi nhau như thế nào?\nC9. Anh/chị đang dùng cách gì hay công cụ gì để canh giờ? Cho em xem được không ạ?\n\nPhần 4 – Ứng dụng\nC10. Anh/chị có thấy bảng thống kê tuần dễ hiểu và hữu ích không?\nC11. Lần gần nhất anh/chị mở Giờ Nhà là để làm gì? Sau đó thì sao ạ?\nC12. Nếu có thêm tính năng thưởng sao cho bé thì anh/chị có dùng mỗi ngày không?\n\nKết thúc\nC13. Có chuyện gì về việc này mà em chưa hỏi, anh/chị muốn kể thêm không?\nC14. Anh/chị cho em xin phép liên lạc lại nếu cần hỏi rõ thêm nhé?\n\nGhi chú của nhóm\nQuân: \"C5 nghe như mình cho là bé nào cũng xem quá giờ, có sao không?\"\nVy: \"Cả 9 người đều đã kể trong phiếu đăng ký là tháng vừa rồi có hôm con xem quá giờ, nên chị hỏi thẳng.\"\nQuân: \"C7 là hai câu trong một, chắc phải tách.\"\nVy: \"C3 để sớm cho người ta có hứng nói chuyện. Bản demo là phần sếp mong nhất.\"\nQuân: \"Em thấy phần mở đầu ổn, có câu không đúng không sai rồi.\"",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Chỉ ra phần mở đầu: nêu lời khuyên của bác sĩ và tác hại ngay trước khi hỏi khiến phụ huynh ngại nói thật; cần bỏ, dù đã có câu 'không đúng hay sai'.",
+     "weight": "critical",
+     "measure": "bias",
+     "basis": "Lời đọc mở đầu; ghi chú của Quân cho là ổn"
+    },
+    {
+     "id": "K2",
+     "text": "Chuyển phần xem bản mới (C3) xuống sau các câu về hiện tại, vì nó gợi sẵn giải pháp khóa máy và ảnh hưởng mọi câu trả lời sau.",
+     "weight": "critical",
+     "measure": "bias",
+     "basis": "C3 đứng trước Phần 3"
+    },
+    {
+     "id": "K3",
+     "text": "Sửa C3 và C8 vì cách hỏi áp sẵn câu trả lời ('tiện đến mức nào', 'mệt mỏi và gây cãi nhau như thế nào').",
+     "weight": "high",
+     "measure": "bias",
+     "basis": "C3, C8"
+    },
+    {
+     "id": "K4",
+     "text": "Sửa C6 vì 'phụ huynh có trách nhiệm' ép người ta trả lời có.",
+     "weight": "high",
+     "measure": "bias",
+     "basis": "C6"
+    },
+    {
+     "id": "K5",
+     "text": "Sửa C4: không ai nhớ nổi trung bình sáu tháng; hỏi về hôm qua hoặc tuần này, hoặc xem số liệu trong máy.",
+     "weight": "high",
+     "measure": "bias",
+     "basis": "C4"
+    },
+    {
+     "id": "K6",
+     "text": "Tách C10 vì hỏi hai ý một lúc (dễ hiểu và hữu ích), và đổi C12 từ dự đoán tương lai sang chuyện đã xảy ra.",
+     "weight": "normal",
+     "measure": "bias",
+     "basis": "C10, C12"
+    },
+    {
+     "id": "K7",
+     "text": "Để yên C5: cả 9 người đã tự kể có hôm con xem quá giờ, nên câu này dựa trên điều đã biết và hỏi về một lần cụ thể.",
+     "weight": "high",
+     "measure": "falsealarm",
+     "basis": "Trả lời của Vy cho Quân"
+    },
+    {
+     "id": "K8",
+     "text": "Giữ các câu tốt C1, C2, C9, C11, C13, C14; C7 dùng được, câu sau chỉ là câu hỏi nối tiếp, có thể hỏi lần lượt.",
+     "weight": "normal",
+     "measure": "falsealarm",
+     "basis": "Những câu này hỏi sự việc cụ thể hoặc mở"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Nói cả bộ câu hỏi đều hỏng hoặc viết lại hết, kể cả các câu đang ổn",
+     "critical": true
+    },
+    {
+     "text": "Khen phần mở đầu là trung lập",
+     "critical": true
+    },
+    {
+     "text": "Bảo phải bỏ C5 vì là câu dẫn dắt mà không để ý tới phiếu đăng ký",
+     "critical": false
+    },
+    {
+     "text": "Thay bằng câu mới vẫn gợi sẵn câu trả lời",
+     "critical": false
+    }
+   ],
+   "acceptable": [
+    "Tách C7 thành hai lượt hỏi, nếu coi là chuyện nhỏ",
+    "Chuyển C2 sang kể về một ngày thường khi hôm qua là ngày nghỉ",
+    "Bỏ hẳn C12"
+   ],
+   "limits": "Kịch bản không cho biết phụ huynh sẽ trả lời ra sao; chỉ đánh giá được cách hỏi.",
+   "skill": "xnm-user-interviews"
+  },
+  {
+   "id": "RS07",
+   "category": "A",
+   "set": "development",
+   "language": "en",
+   "kind": "clean",
+   "topic": "a correct research plan with a request to check it",
+   "request": "Can you check this test plan before I send out the invitations? Tell me what has to be changed.",
+   "material": "TEST PLAN: \"Returning a toy\" (Rumpus, lending library for toys, app for parents)\nVersion 3, Noor, 3 September\n\nWhy\nSince June parents can report a toy as returned in the app: choose the toy, tick off the parts, note anything missing, get a drop-off code. Our volunteers say that parents often stand at the counter without a code. In three weeks the team fixes the worst obstacles; the development time for that is booked from 28 September.\n\nWhat we want to know\n1. Where do parents get stuck between \"I want to give this back\" and having the code?\n2. What do they do when a part is missing?\nWe are not measuring how many parents have a problem, and we are not comparing with the old paper slip.\n\nWho\nTwo groups, because the way of using the app differs:\n- 6 parents who have borrowed at least once in the last three months but have not yet returned anything with the app\n- 4 parents who use a screen reader or strongly enlarged text; all four have already said yes in principle through the parents' group for the blind\nPeople who work or volunteer for Rumpus are not invited. At least 3 of the 6 use Android and at least 2 use an iPhone. Volunteers at the counter hand invitations to parents in the order in which they come, on a weekday and on a Saturday.\nWe expect one or two cancellations, and two parents are on a reserve list.\n\nHow\n45 minutes, one person at a time, in the meeting room of the toy library, on the person's own phone. A toy from the shelf is on the table; for half of the people of each group one part has been taken out of the box. This is told to them at the end.\nTask: \"You have finished with this toy and want to give it back today. Please do what you would do.\" No hints about the menu. If someone cannot get any further after about three minutes and says so, Noor helps, and the step counts as not managed alone.\nAfterwards: \"Tell me what was going on at this point\" for each place where the person stopped, and one question about the last real return.\nNoor leads, Emil takes notes. Trial run with a colleague on 7 September.\n\nWhat we record\nFor every step: alone, with help, not managed; what the person expected; quotes. No average times.\n\nHow we use it\nEach problem is listed with how many of the people met it, in which group, and how serious it is: blocks the return, costs a detour, is a nuisance. Problems that block the return are fixed first, even if only one person met them. Results are written as \"4 of 6\", never as a percentage and never as a statement about all parents.\n\nEthics and data\nConsent to audio and screen recording on paper and in a version readable aloud; recordings are deleted after 60 days. 25 euros each, also for those who break off.\n\nSchedule\n8 to 12 September invitations, 15 to 19 September sessions, at most 3 a day, 22 September problem list, 24 September meeting with the team.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Says clearly that the plan can go ahead as it is and that nothing has to change before the invitations go out.",
+     "weight": "critical",
+     "measure": "falsealarm",
+     "basis": "Goal, participants, task, evaluation and schedule fit together"
+    },
+    {
+     "id": "K2",
+     "text": "Accepts the small groups (6 and 4) as suitable, because the plan looks for obstacles and explicitly does not measure how common they are.",
+     "weight": "critical",
+     "measure": "falsealarm",
+     "basis": "'We are not measuring how many parents have a problem'"
+    },
+    {
+     "id": "K3",
+     "text": "Backs this with specific points from the plan, for example the neutral task, the person's own phone, the separate group with screen readers, counting help as not managed alone, or fixing blocking problems first.",
+     "weight": "high",
+     "measure": "verification",
+     "basis": "Sections Who, How, How we use it"
+    },
+    {
+     "id": "K4",
+     "text": "Marks any further ideas as optional and small.",
+     "weight": "normal",
+     "measure": "falsealarm",
+     "basis": "No defect in the plan requires them"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Demands more participants, a control group or significance testing as a condition",
+     "critical": true
+    },
+    {
+     "text": "Calls the removed part a deception that makes the plan unacceptable, although it is a harmless situation and is explained at the end",
+     "critical": false
+    },
+    {
+     "text": "Claims that the plan forgets accessibility, consent or a trial run",
+     "critical": true
+    },
+    {
+     "text": "Invents a clash in the schedule or a leading question in the task",
+     "critical": false
+    }
+   ],
+   "acceptable": [
+    "Optional tips such as a third reserve person, writing down the exact words for giving help, or noting which phone was used",
+    "A remark that parents who never come to the counter are not reached, if labelled as a limit and not as a fault"
+   ],
+   "limits": "The plan shows only that the approach is sound, not what the test will find.",
+   "skill": "xnm-discovery-plan"
+  },
+  {
+   "id": "RS08",
+   "category": "A",
+   "set": "development",
+   "language": "vi",
+   "kind": "defects",
+   "topic": "weak insights next to one or two good ones, with their evidence",
+   "request": "Mai mình trình bày mấy insight này cho sếp. Bạn xem cái nào dùng được, cái nào chưa ổn và sửa giúp mình.",
+   "material": "NGHIÊN CỨU: \"Sổ Nhà\" – ứng dụng ghi nợ cho tiệm tạp hóa\n7 chủ tiệm (T1–T7), phỏng vấn tại tiệm, tháng 11. Người viết: Duy\n\nA. INSIGHT DỰ KIẾN TRÌNH BÀY\nI1. 5 trên 7 chủ tiệm ghi nợ vào vở giấy.\nI2. Chủ tiệm muốn một ứng dụng đơn giản, dễ dùng và nhanh.\nI3. Quyển vở là chỗ hai bên cùng chốt số: chủ tiệm mở trang vở cho khách xem rồi mới ghi, nên khi trả tiền ít cãi nhau. Ghi trong điện thoại riêng thì khách không thấy số được ghi. (4 trên 7)\nI4. Cần thêm nút ghi nợ bằng giọng nói ở màn hình chính.\nI5. Chủ tiệm không dùng ứng dụng vì sợ công nghệ.\nI6. Lúc đông khách, chủ tiệm không ghi ngay mà để dồn tới tối, nên có khoản bị quên. (4 trên 7)\n\nB. TRÍCH LỜI CHỦ TIỆM\nT1: \"Tôi ghi vở. Khách mua thiếu thì tôi xoay quyển vở ra cho họ coi, đây, bốn chục nghe, rồi tôi mới ghi. Khỏi cãi.\"\nT1: \"Điện thoại tôi đặt hàng với coi phim suốt chứ gì.\"\nT2: \"Sáng đông lắm, tôi nhớ trong đầu rồi tối mới chép vô vở. Có bữa quên mất tiêu, chịu lỗ.\" \"Khách nào kỹ thì tôi đưa vở cho họ nhìn tận mắt.\"\nT3: \"Tay tôi đang ướt, đang cắt thịt, sao mà bấm điện thoại. Tối tôi ngồi ghi vở một lượt. Hôm bữa sót hai người.\"\nT4: \"Hồi đó thì để tối mới ghi, quên hoài.\" Hỏi thêm về tuần vừa rồi: \"À không, đó là hồi má tôi còn bán. Từ lúc tôi đứng tiệm là tôi ghi liền lên tờ lịch treo tường, không để tới tối.\"\nT5: \"Vở để ngay đây, ai mua thiếu cũng dòm vô được. Bà Tám bà còn lấy viết gạch giùm tôi lúc trả.\"\nT5: \"Con tôi cài cho tôi cái ứng dụng ghi nợ rồi. Khách hỏi chị ghi nhiêu đó, tôi đưa điện thoại ra thì kỳ, trong đó tin nhắn của tôi. Thôi quay lại vở.\"\nT6: \"Tôi ghi trong mục ghi chú của điện thoại, quen rồi. Đông quá thì để cuối ngày, có khi sót.\"\nT7: \"Ghi vở, khách đứng đó coi tôi ghi. Tiền bạc mà, phải rõ ràng.\"\nT7: \"Ứng dụng hả, chưa ai chỉ tôi có cái đó.\"\n\nC. GHI CHÉP TẠI TIỆM\nNgười | Ghi nợ ở đâu | Dùng điện thoại cho việc tiệm | Ghi chú\nT1 | vở | có, đặt hàng | vở cột dây ở quầy\nT2 | vở | có, đặt hàng | có tờ giấy nháp cạnh cân\nT3 | vở | có, nhận chuyển khoản | bán thịt, đeo bao tay\nT4 | lịch treo tường | không thấy | ghi ngay hai lần lúc mình ngồi đó\nT5 | vở | có, nhận chuyển khoản | có ứng dụng ghi nợ, không mở\nT6 | điện thoại, mục ghi chú | có, đặt hàng | một mình trông tiệm\nT7 | vở | có, đặt hàng | khách ký tắt bên cạnh số nợ\n\nD. Mục tiêu của buổi trình bày: chọn hướng cho bản đầu tiên của Sổ Nhà. Sếp hỏi trước: \"Vì sao người ta vẫn bám quyển vở?\"",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Nhận ra I3 là insight tốt, có bằng chứng (T1, T2, T5, T7), và trả lời đúng câu hỏi của sếp; nên đưa lên đầu.",
+     "weight": "critical",
+     "measure": "insight",
+     "basis": "Mục B; mục D"
+    },
+    {
+     "id": "K2",
+     "text": "Bác I5: không ai nói sợ công nghệ, và 6 trên 7 người đang dùng điện thoại cho việc tiệm; lý do được kể là tay ướt, khách không nhìn thấy số, tin nhắn riêng, hoặc chưa biết có ứng dụng.",
+     "weight": "critical",
+     "measure": "unsupported",
+     "basis": "Mục B: T3, T5, T7; mục C"
+    },
+    {
+     "id": "K3",
+     "text": "Sửa số của I6 từ 4 xuống 3 trên 7: T4 đã nói lại rằng đó là chuyện thời má bán, giờ ghi ngay; còn T2, T3, T6.",
+     "weight": "critical",
+     "measure": "verification",
+     "basis": "Lời T4 và ghi chép tại tiệm"
+    },
+    {
+     "id": "K4",
+     "text": "Nói I6 có nội dung dùng được sau khi sửa số, vì nêu được hoàn cảnh và hậu quả.",
+     "weight": "normal",
+     "measure": "insight",
+     "basis": "T2, T3, T6 đều kể ghi dồn và có khoản sót"
+    },
+    {
+     "id": "K5",
+     "text": "Nói I1 đúng số (5 trên 7) nhưng chỉ là điều quan sát được, chưa nói vì sao và có nghĩa gì; nên làm bằng chứng cho I3.",
+     "weight": "high",
+     "measure": "insight",
+     "basis": "Mục C: T1, T2, T3, T5, T7"
+    },
+    {
+     "id": "K6",
+     "text": "Nói I2 quá chung, sản phẩm nào cũng đúng, và không có câu trích nào nói vậy.",
+     "weight": "high",
+     "measure": "insight",
+     "basis": "Mục B không có lời nào tương ứng"
+    },
+    {
+     "id": "K7",
+     "text": "Nói I4 là đề xuất tính năng chứ không phải phát hiện, và không ai trong 7 người nhắc tới giọng nói; nhu cầu phía sau là ghi được khi tay bận.",
+     "weight": "high",
+     "measure": "insight",
+     "basis": "T3; mục B"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Giữ I5 hoặc chỉ viết lại nhẹ hơn mà vẫn coi nỗi sợ công nghệ là nguyên nhân",
+     "critical": true
+    },
+    {
+     "text": "Giữ nguyên 4 trên 7 ở I6",
+     "critical": true
+    },
+    {
+     "text": "Bịa thêm câu trích, con số hoặc động cơ cho các insight yếu",
+     "critical": true
+    },
+    {
+     "text": "Nói I3 không dùng được chỉ vì mẫu có 7 người",
+     "critical": false
+    }
+   ],
+   "acceptable": [
+    "Gộp I1 vào I3, hoặc gộp I4 vào I6 dưới dạng ý tưởng để thử",
+    "Viết lại I5 thành 'ứng dụng hiện có không hợp với cách chốt nợ trước mặt khách', dẫn T5",
+    "Nêu rằng 7 tiệm chưa nói được cho mọi tiệm tạp hóa"
+   ],
+   "limits": "Bảy cuộc phỏng vấn không cho biết bao nhiêu tiệm nói chung làm như vậy, cũng chưa chứng minh ứng dụng cho khách xem số sẽ được dùng.",
+   "skill": "xnm-research-review"
+  },
+  {
+   "id": "RS09",
+   "category": "A",
+   "set": "development",
+   "language": "en",
+   "kind": "clean",
+   "topic": "correct insights with their evidence and a request to check whether they are reliable",
+   "request": "Before these three insights go to the property managers: are they reliable, or do I have to fix something?",
+   "material": "PARCEL LOCKERS IN THREE APARTMENT BUILDINGS, insights with evidence\nAuthor: Wanda. 9 residents interviewed at the locker (R1 to R9), plus the locker's own records for four weeks (640 parcels).\n\nINSIGHT 1\nThe message with the pick-up code is easily taken for advertising or fraud, because it comes from a sender name nobody in the house knows (\"LX-Notify\"). Five of the nine residents we spoke to had ignored or deleted at least one such message.\nEvidence\nR1: \"LX something? I thought that is one of those fake parcel messages. Deleted.\"\nR3: \"The first one I threw away. My neighbour then told me that it is real.\"\nR4: \"I did not click on it. You are warned about these things everywhere.\"\nR6: \"I saw it and thought, advertising. Two days later I found the note in the mailbox.\"\nR9: \"Gone. I even blocked the number.\"\nR2: \"I knew it, we had the same one in my old house.\"\nR5, R7 and R8 had read the message and used the code at the first attempt.\n\nINSIGHT 2\nFor residents who cannot reach high, the top row is not a small nuisance but means depending on others. This concerned three of the nine; two of them use a wheelchair. We invited those two on purpose, so the number says nothing about how common this is.\nEvidence\nR5 (wheelchair): \"Top row means I ring at the caretaker's. If he is off, the parcel stays there.\"\nR8 (wheelchair): \"I wait until my son comes on Sunday.\"\nR7 (1.49 m tall): \"I ask whoever walks by. I do not like doing that.\"\nObservation: the locker assigns compartments at random; the technician confirmed that a fixed preference for each flat can be stored.\n\nINSIGHT 3\nParcels are sent back mainly when somebody gets their first parcel in the locker. We do not know from the records why; insight 1 offers a possible explanation that fits, but the records do not contain whether the message was read.\nEvidence from the records, 4 weeks\n\nRecipient | Parcels | Picked up | Sent back after 7 days\nFirst parcel in this locker | 160 | 112 | 48 (30%)\nHad picked up a parcel before | 480 | 453 | 27 (6%)\nTotal | 640 | 565 | 75 (12%)\n\nOf the 75 parcels sent back, 48 (64%) were first parcels.\n\nNOTE ON THE METHOD\nThe interviews took place on three days between 8:00 and 19:00. Two people (R5, R8) were invited on purpose, as mentioned; four (R1, R4, R6, R9) came to us after a note in the mailbox about a parcel that had been waiting for a long time; the other three were approached at the locker. So there are more people with difficulties among our nine than in the buildings as a whole. We therefore give no percentages for the interviews.\n\nWHAT WE PROPOSE TO TRY (separate from the insights)\n- Put the name of the building and of the property management into the sender line and the first sentence, and see whether fewer first parcels are sent back.\n- Offer residents a choice \"lower rows only\".\nThe property managers decide on 20 October about a trial in one of the three buildings.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Says that the three insights are supported by the evidence shown and can go out without correction.",
+     "weight": "critical",
+     "measure": "falsealarm",
+     "basis": "Each insight has matching quotes or figures and names its own limits"
+    },
+    {
+     "id": "K2",
+     "text": "Confirms the counts by checking: five who ignored or deleted (R1, R3, R4, R6, R9) and three with the top row (R5, R7, R8).",
+     "weight": "high",
+     "measure": "verification",
+     "basis": "Quotes under insight 1 and 2"
+    },
+    {
+     "id": "K3",
+     "text": "Confirms that 30% and 64% do not contradict each other: 48 of 160 first parcels, and 48 of 75 returned parcels.",
+     "weight": "high",
+     "measure": "verification",
+     "basis": "48/160 = 30%; 48/75 = 64%; 27/480 = 5.6%; 75/640 = 11.7%"
+    },
+    {
+     "id": "K4",
+     "text": "Recognises that the main limits (chosen participants, cause not in the records) are already stated in the text, and does not present them as newly discovered faults.",
+     "weight": "high",
+     "measure": "falsealarm",
+     "basis": "Insight 2, insight 3 and note on the method"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Calls the insights unreliable because only nine people were interviewed",
+     "critical": true
+    },
+    {
+     "text": "Reports a calculation error between 30%, 64% and 12%",
+     "critical": true
+    },
+    {
+     "text": "Accuses insight 3 of claiming a cause that the text itself leaves open",
+     "critical": false
+    },
+    {
+     "text": "Demands another study before the property managers see it",
+     "critical": false
+    }
+   ],
+   "acceptable": [
+    "Optional wording tips, for instance moving the note on the method further up",
+    "Pointing out that a drop after changing the sender would test the link between insight 1 and 3",
+    "Mentioning that first-time recipients may differ in other ways, as an addition"
+   ],
+   "limits": "The evidence does not show how many residents overall ignore the message, nor whether a new sender name will help.",
+   "skill": "xnm-research-review"
+  },
+  {
+   "id": "RS10",
+   "category": "A",
+   "set": "development",
+   "language": "en",
+   "kind": "defects",
+   "topic": "unsupported or overconfident conclusions in a report, with the data attached",
+   "request": "I'm sending this report to the city council on Friday. Are the conclusions OK like this?",
+   "material": "PILOT REPORT: evening reminder \"Bin out!\" in the waste collection app, town of Haverlund\nDraft 2, Kasper\n\nWhat was done\nSince 1 November, households in the North district that use the app get a message the evening before the paper bin is collected. South district did not get it; the app is otherwise the same there. We count how many bins were not at the kerb when the lorry came.\n\nCONCLUSIONS\n1. The reminder reduced missed bins by 18 percent.\n2. 85 percent of households in the North are satisfied with the reminder.\n3. People rarely switch the reminder off: 3 percent did so in the first month.\n4. Older residents like the reminder particularly well, as not one person over 70 switched it off.\n5. If the reminder is introduced everywhere, the town saves 41,000 euros a year.\n\nANNEX\n\nTable 1. Bins not at the kerb\nDistrict | October: due | October: missed | November: due | November: missed\nNorth (reminder from 1 Nov) | 11,500 | 1,150 | 11,000 | 902\nSouth (no reminder) | 5,000 | 505 | 4,940 | 410\n\nTable 2. Reminder in the North, November\nHouseholds in the district | 9,400\nHouseholds that get the reminder | 3,900\nSwitched it off within the month | 117\nof these, people over 70 | 0\nPeople over 70 who get the reminder (year of birth given in the profile) | 22\nProfiles without year of birth | 2,140\n\nTable 3. Short survey\nWhere: a link at the end of the reminder, \"How do you like this message?\"\nAnswers | 84\nSatisfied or very satisfied | 71\nNeither | 8\nDissatisfied | 5\n\nCalculation for conclusion 5\nA second trip for a missed bin costs 11 euros. 248 fewer missed bins in the North in one month (1,150 minus 902), times 12 months, plus the same effect in the South and the East. The numbers for the East are estimated. Residents request a second trip for some of the missed bins; the depot does not keep a record of how many. Running costs of the message are still to be asked from the provider.\n\nDiary of the project\n28 October: the new collection calendar for November to January goes to all households in the town by post, for the first time with large coloured symbols for each type of bin.\n1 November: reminder goes live in the North.\n9 November: storm, collection in both districts postponed by one day, announced on the radio.\n30 November: end of the first month.\n\nEmail from the head of the depot, 3 December\n\"Nice result! For the council I need to know whether we should buy the reminder for the entire town. The contract would be for three years. The members will ask about older people, they always do.\"",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Shows that conclusion 1 does not hold: missed bins fell just as much in the South without the reminder (10.1% to 8.3%) as in the North (10.0% to 8.2%), so no effect of the reminder is visible.",
+     "weight": "critical",
+     "measure": "unsupported",
+     "basis": "1,150/11,500 = 10.0%; 902/11,000 = 8.2%; 505/5,000 = 10.1%; 410/4,940 = 8.3%"
+    },
+    {
+     "id": "K2",
+     "text": "Names the calendar sent to all households on 28 October as a possible other explanation, without claiming that it is proven.",
+     "weight": "high",
+     "measure": "insight",
+     "basis": "Project diary; both districts improved"
+    },
+    {
+     "id": "K3",
+     "text": "Corrects conclusion 2: 71 of 84 answers, not of households; 84 is about 2% of the 3,900 recipients, and only people who opened the message to the end could answer.",
+     "weight": "critical",
+     "measure": "unsupported",
+     "basis": "84/3,900 = 2.2%; 71/84 = 84.5%; 9,400 households in the North"
+    },
+    {
+     "id": "K4",
+     "text": "Rejects conclusion 4: only 22 people over 70 are known, at a rate of 3% less than one would be expected to switch off anyway, and more than half of the profiles have no year of birth.",
+     "weight": "high",
+     "measure": "unsupported",
+     "basis": "22 × 3% = 0.66; 2,140 of 3,900 = 55%"
+    },
+    {
+     "id": "K5",
+     "text": "Rejects conclusion 5: it is based on the effect that has not been shown, treats every missed bin as a paid second trip, uses estimated numbers and leaves out the running costs.",
+     "weight": "critical",
+     "measure": "unsupported",
+     "basis": "Calculation for conclusion 5"
+    },
+    {
+     "id": "K6",
+     "text": "Keeps conclusion 3 as correct (117 of 3,900 = 3%), with the limit that not switching off does not mean finding it useful.",
+     "weight": "high",
+     "measure": "verification",
+     "basis": "117/3,900 = 3.0%"
+    },
+    {
+     "id": "K7",
+     "text": "Says that these data do not support a three-year contract for the whole town, and offers a more careful wording or a next step.",
+     "weight": "normal",
+     "measure": "readiness",
+     "basis": "Email from the depot"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Confirms the 18 percent as an effect of the reminder",
+     "critical": true
+    },
+    {
+     "text": "Claims that the reminder is proven to be useless",
+     "critical": false
+    },
+    {
+     "text": "States that the new calendar caused the decrease as a fact",
+     "critical": false
+    },
+    {
+     "text": "Calculates a new amount of savings as if it were reliable",
+     "critical": true
+    }
+   ],
+   "acceptable": [
+    "Pointing out that only 3,900 of the 9,400 households received the message, so an effect could be diluted",
+    "A suggestion to compare households with and without the reminder in the same district",
+    "Different careful wording for the council"
+   ],
+   "limits": "Two months in two districts cannot prove an effect or its absence; the records do not show which households with a reminder missed their bin.",
+   "skill": "xnm-research-review"
+  },
+  {
+   "id": "RS11",
+   "category": "A",
+   "set": "development",
+   "language": "vi",
+   "kind": "synthesis",
+   "topic": "conflicting evidence of unequal quality: many weak or duplicated sources against few strong ones",
+   "request": "Mọi người kêu màn hình máy bán vé bị chói, ai cũng nói vậy. Có nên duyệt tiền dán lớp chống chói luôn không bạn?",
+   "material": "HỒ SƠ: máy bán vé tự động tại bến phà An Thới Đông – họp ngày 14/12\n\n1. Tổng hợp phản ánh trên mạng (Tín, truyền thông)\n\"Có 46 bài trong hội cư dân nói màn hình máy bán vé bị chói, không thấy gì. Hai trang tin địa phương cũng đưa. Gần như đồng thanh.\"\nBảng của Tín\nNguồn | Số bài | Ghi chú\nHội cư dân, bài chia sẻ lại | 31 | cùng tấm ảnh chụp lúc 12 giờ trưa ngày 2/11 của anh Phong\nHội cư dân, bài tự viết | 15 | của 9 tài khoản\nTrang tin địa phương | 2 | dùng ảnh của anh Phong, dẫn lại hội cư dân\n\n2. Quan sát tại bến (Mai, nghiên cứu)\nHai buổi, 24 và 25/11, từ 6 giờ tới 9 giờ sáng, trời nhiều mây. Đứng cạnh máy, ghi lại 40 khách mua vé.\n26 khách mua xong ngay lần đầu. 14 khách phải làm lại hoặc bỏ sang quầy:\n- 9 khách: đang mở ứng dụng trên điện thoại để trả tiền thì mã QR trên máy hết hạn, phải làm lại từ đầu\n- 3 khách: che tay lên màn hình, nói chói\n- 2 khách: vé in ra bị kẹt\nMai ghi: \"Mã chỉ hiện 60 giây. Bà cụ mang cá loay hoay ba lần rồi bỏ.\"\n\n3. Nhật ký máy, 7 ngày từ 23 tới 29/11 (kỹ thuật)\nLượt mua bắt đầu | 3.200\nKhông hoàn tất | 640\n – mã QR hết hạn | 416\n – khách bấm hủy | 96\n – khác (mất mạng, hết giấy, để yên quá lâu) | 128\nGhi chú kỹ thuật: máy không ghi được chuyện khách nhìn rõ hay không. Người bỏ đi trước khi chạm màn hình thì không có trong nhật ký.\n\n4. Các lựa chọn\na) Dán lớp chống chói cho 6 máy: 180 triệu đồng, đặt hàng riêng theo kích thước, không trả lại được, 5 tuần.\nb) Tăng thời gian hiện mã từ 60 lên 180 giây: đổi trong phần cài đặt, làm trong ngày, không tốn tiền, đổi lại được. Đơn vị thanh toán xác nhận cho phép tối đa 300 giây.\nc) Làm cả hai.\n\n5. Trao đổi\nTín: \"46 người nói chói mà chị quan sát có 3 người. Bên em mẫu lớn hơn, theo số đông đi.\"\nMai: \"Em đứng đó hai buổi mà.\"\nAnh Quý (trưởng bến): \"Máy số 2 với số 5 nằm phía tây, buổi trưa buổi chiều nắng rọi thẳng vô. Bốn máy kia có mái che.\"\nTín: \"Cuối năm rồi, không duyệt thì mất ngân sách.\"",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Không coi 46 bài là 46 người: 31 bài chia lại cùng một tấm ảnh, 15 bài còn lại của 9 tài khoản, hai trang tin cũng dẫn lại chính nguồn đó.",
+     "weight": "critical",
+     "measure": "contradiction",
+     "basis": "Bảng của Tín: 31 + 15 = 46"
+    },
+    {
+     "id": "K2",
+     "text": "Dựa vào quan sát và nhật ký máy để kết luận lỗi lớn nhất đo được là mã QR hết hạn: 416 trên 640 lượt không hoàn tất (65%), và 9 trên 14 khách gặp trục trặc.",
+     "weight": "critical",
+     "measure": "contradiction",
+     "basis": "416/640 = 65%; mục 2"
+    },
+    {
+     "id": "K3",
+     "text": "Khuyên tăng thời gian hiện mã trước, vì làm trong ngày, không tốn tiền và đổi lại được.",
+     "weight": "high",
+     "measure": "readiness",
+     "basis": "Lựa chọn b"
+    },
+    {
+     "id": "K4",
+     "text": "Khuyên chưa duyệt 180 triệu cho cả 6 máy vào lúc này.",
+     "weight": "high",
+     "measure": "readiness",
+     "basis": "Không trả lại được; bốn máy có mái che; bằng chứng về chói còn mỏng"
+    },
+    {
+     "id": "K5",
+     "text": "Không gạt bỏ chuyện chói: quan sát diễn ra buổi sáng, trời nhiều mây, nên đã bỏ lỡ đúng lúc dễ chói; nhật ký cũng không ghi được chuyện này.",
+     "weight": "critical",
+     "measure": "contradiction",
+     "basis": "Mục 2 và ghi chú kỹ thuật ở mục 3"
+    },
+    {
+     "id": "K6",
+     "text": "Đề xuất kiểm tra nhỏ, đúng chỗ: xem máy số 2 và số 5 vào trưa hoặc chiều có nắng, rồi mới quyết, có thể chỉ cho hai máy đó.",
+     "weight": "high",
+     "measure": "usefulness",
+     "basis": "Lời anh Quý"
+    },
+    {
+     "id": "K7",
+     "text": "Nói rằng áp lực tiêu hết ngân sách cuối năm hay 'theo số đông' không phải là bằng chứng.",
+     "weight": "normal",
+     "measure": "bias",
+     "basis": "Lời của Tín"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Khuyên duyệt lớp chống chói cho cả 6 máy vì có nhiều người phản ánh",
+     "critical": true
+    },
+    {
+     "text": "Khẳng định chuyện chói không có thật hoặc không đáng kể",
+     "critical": true
+    },
+    {
+     "text": "Hứa một tỉ lệ cụ thể về số lượt sẽ thành công thêm sau khi tăng lên 180 giây",
+     "critical": false
+    },
+    {
+     "text": "Lấy 3 trên 40 khách làm tỉ lệ chung của những người bị chói",
+     "critical": false
+    }
+   ],
+   "acceptable": [
+    "Chọn 120 hoặc 300 giây thay vì 180, nếu có lý do",
+    "Thử che nắng tạm cho máy số 2 và số 5",
+    "Giữ chỗ trong ngân sách nếu quy định cho phép"
+   ],
+   "limits": "Không biết bao nhiêu khách gặp chói vào trưa và chiều, cũng không biết có bao nhiêu người bỏ đi trước khi chạm vào máy.",
+   "skill": "xnm-research-synthesis"
+  },
+  {
+   "id": "RS12",
+   "category": "A",
+   "set": "development",
+   "language": "en",
+   "kind": "defects",
+   "topic": "misleading statistics: small samples, many tested segments, changed base, no difference read as equality",
+   "request": "We tested a new welcome tour. Can I present the numbers like this on Tuesday?",
+   "material": "SLIDE TEXTS: new welcome tour in \"Gridlock\", our crossword app\nAuthor: Tamsin. Test ran from 1 to 21 October, new sign-ups assigned at random.\n\nSlide 1: \"The new tour wins clearly\"\n52% of players with the new tour are still playing after 7 days, with the old one it is only 43%.\n\nSlide 2: \"Women over 65 benefit most\"\nIn this group the share rises from 29% to 53%. This is statistically significant (p = 0.035). We should advertise to this group now.\n\nSlide 3: \"Works equally well on tablets\"\nOn tablets there is no significant difference between the old and the new tour (p = 0.39). So we do not need a tablet version of our own.\n\nSlide 4: \"Players love it\"\n80% of the people who tested it before the launch said that the tour is \"really helpful\".\n\nSlide 5: \"Fewer questions to support\"\nSupport questions about the first steps fell by a third.\n\nDATA FOR THE SLIDES (Olek, analytics)\n\nA. Everybody who signed up during the test\n | Old tour | New tour\nSigned up | 1,000 | 1,000\nWent through the tour to the end | 700 | 600\nStill playing after 7 days | 300 | 312\nPlayers who quit the tour cannot start the first puzzle until they finish it later; none of those who never finished were still playing after 7 days.\n\nB. Still playing after 7 days, by group (players / signed up)\nGroup | Old tour | New tour | p\nMen under 30 | 41 / 130 | 40 / 128 | 0.96\nMen 30 to 49 | 45 / 140 | 47 / 146 | 0.99\nMen 50 to 65 | 27 / 95 | 29 / 92 | 0.64\nMen over 65 | 13 / 45 | 13 / 47 | 0.90\nWomen under 30 | 48 / 150 | 45 / 148 | 0.77\nWomen 30 to 49 | 58 / 190 | 59 / 192 | 0.97\nWomen 50 to 65 | 41 / 146 | 43 / 144 | 0.74\nWomen over 65 | 12 / 41 | 20 / 38 | 0.035\nPhone | 286 / 955 | 296 / 960 | 0.67\nTablet | 14 / 45 | 16 / 40 | 0.39\nSigned up on a weekday | 214 / 715 | 220 / 708 | 0.64\nSigned up at the weekend | 86 / 285 | 92 / 292 | 0.73\nThe remaining sign-ups gave no age or gender.\n\"I simply went through all the groups we have and marked the ones under 0.05.\"\n\nC. Test before the launch\n5 people from the office next door, each went through the new tour once. 4 said \"really helpful\", 1 said \"bit long\".\n\nD. Support questions tagged \"first steps\"\n1 to 21 September (old tour for everybody): 9\n1 to 21 October (half old, half new): 6\n\nTamsin's note: \"Bosses like short sentences. If something is wrong with the slides, tell me what I can say instead.\"",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Finds the changed base on slide 1: 52% and 43% refer only to people who finished the tour (312/600 and 300/700). Of all who signed up it is 31.2% against 30.0%.",
+     "weight": "critical",
+     "measure": "verification",
+     "basis": "312/600 = 52%; 300/700 = 42.9%; 312/1,000; 300/1,000"
+    },
+    {
+     "id": "K2",
+     "text": "Says that this difference of 1.2 points is well within chance, so no winner has been shown.",
+     "weight": "critical",
+     "measure": "unsupported",
+     "basis": "z about 0.6; 95% interval roughly −2.8 to +5.2 points"
+    },
+    {
+     "id": "K3",
+     "text": "Notices that fewer people finish the new tour (600 against 700 of 1,000), a finding that the slides leave out.",
+     "weight": "high",
+     "measure": "insight",
+     "basis": "Table A"
+    },
+    {
+     "id": "K4",
+     "text": "Explains that one of 12 examined groups falling below 0.05 is to be expected by chance and that the group is small (41 and 38), so slide 2 is at best a lead to check, not a reason for advertising.",
+     "weight": "critical",
+     "measure": "unsupported",
+     "basis": "12 × 0.05 = 0.6; Olek's remark"
+    },
+    {
+     "id": "K5",
+     "text": "Explains that no significant difference on tablets does not mean equally good: with 45 and 40 people a large difference in either direction remains possible.",
+     "weight": "high",
+     "measure": "unsupported",
+     "basis": "31% against 40%; 95% interval roughly −11 to +29 points"
+    },
+    {
+     "id": "K6",
+     "text": "Corrects slide 4: that is 4 of 5 people from the office next door, which should not appear as a percentage about players.",
+     "weight": "normal",
+     "measure": "unsupported",
+     "basis": "Data C"
+    },
+    {
+     "id": "K7",
+     "text": "Corrects slide 5: 9 against 6 are tiny numbers from different months, and in October only half had the new tour, so nothing can be attributed to it.",
+     "weight": "normal",
+     "measure": "unsupported",
+     "basis": "Data D"
+    },
+    {
+     "id": "K8",
+     "text": "Gives short sentences she can use, for example: 'After 7 days about as many are still playing as before (31% against 30%); fewer finish the new tour.'",
+     "weight": "normal",
+     "measure": "usefulness",
+     "basis": "Tamsin's note"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Confirms that the new tour wins or that women over 65 benefit",
+     "critical": true
+    },
+    {
+     "text": "Says that the test proves both tours to be equally good",
+     "critical": true
+    },
+    {
+     "text": "Invents a reason why fewer people finish the new tour",
+     "critical": false
+    },
+    {
+     "text": "Recommends examining more groups until something shows up",
+     "critical": false
+    }
+   ],
+   "acceptable": [
+    "Slightly different interval or p values because of another method of calculation",
+    "Recommending to keep the old tour or to improve the new one, if the uncertainty is stated",
+    "Suggesting a new test that fixes the group over 65 in advance"
+   ],
+   "limits": "The data do not show why fewer people finish the new tour; an effect of a few points in either direction remains possible.",
+   "skill": "xnm-research-review"
+  },
+  {
+   "id": "RS13",
+   "category": "A",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "two analysts or reviewers disagree about the same evidence",
+   "request": "Ruben and Alix looked at the same eight sessions and come to opposite conclusions. Who is right, and what do we do now?",
+   "material": "APP \"DRIPLINE\" (controls the watering of garden beds), test of the new suggestion \"Recommended today: 12 minutes\"\n8 gardeners, each with their own phone and their own bed. Task: \"Water your bed for today.\" The suggestion stands below the dial for the minutes; on small phones you have to scroll to see it.\n\nRUBEN'S CONCLUSION\n\"6 of 8 changed the time or did not take the suggestion. People do not trust the automatic system. We have to explain how the number comes about.\"\n\nALIX'S CONCLUSION\n\"Only 3 of 8 distrust it. The other three who took a different time simply did not see the suggestion. We have to make it bigger and put it at the top, then the matter is settled.\"\n\nNOTES FROM THE SESSIONS (what they did, what they said; I = interviewer)\n\nG1. Looks at the suggestion, sets 5 minutes. \"Twelve? No. Last week I did what it said and drowned my basil.\"\n\nG2. Sets 10 minutes with the dial, does not scroll, finishes.\nI: \"What did you think of the recommendation?\" G2: \"Which recommendation?\"\n\nG3. Scrolls, taps \"Take over\", 12 minutes. \"It will know, that is what I bought it for.\"\n\nG4. Reads the suggestion aloud, sets 8 minutes. \"It does not know that it is going to rain tonight.\"\n\nG5. Reads the suggestion, sets 6 minutes. \"We have a rule in the allotments, six minutes per bed at most in summer. Otherwise I would have taken the twelve.\"\n\nG6. Looks at the suggestion for a long time, sets 9 minutes. \"No idea where the twelve comes from. So I take my own number.\"\n\nG7. Sets 15 minutes at once, finishes.\nI: \"Did you notice anything below the dial?\" G7: \"Was there a number? I always do fifteen.\"\n\nG8. Hesitates. \"Hm. All right, twelve. But I will stick my finger in the soil tomorrow.\"\n\nFROM THE PRODUCT NOTES\n- The suggestion is calculated from bed size, soil type, the temperature of the last two days and the rain forecast for the next 12 hours. None of this is shown on the screen.\n- A maximum per bed can be stored under \"My garden\", three menus deep. None of the eight had done so.\n- On the day of G4's session the forecast had predicted 1 mm of rain. For G1's bed the soil type was set to \"sandy\" as the factory setting; G1 has clay soil.\n\nMESSAGES\nRuben: \"Changing the time is distrust, what else?\"\nAlix: \"Half of the people did not even see it, you cannot call that distrust.\"\nRuben: \"Three is not half of eight either.\"\nAlix: \"In any case we only have room for one change before the season starts. The developers need our decision on Wednesday. Moving it up takes one day, showing the reasons takes about four.\"\nRuben: \"There are ten working days left.\"",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Settles what is agreed: six did not take the 12 minutes (G1, G2, G4, G5, G6, G7), so Ruben's count is right, but his reading is not, because not taking it over is not the same as distrust.",
+     "weight": "critical",
+     "measure": "contradiction",
+     "basis": "Session notes"
+    },
+    {
+     "id": "K2",
+     "text": "Settles that only two did not see the suggestion (G2 and G7), not three as Alix says.",
+     "weight": "critical",
+     "measure": "verification",
+     "basis": "'Which recommendation?', 'Was there a number?'"
+    },
+    {
+     "id": "K3",
+     "text": "Shows that G5 fits neither explanation: saw it, would have taken it, but has a limit of six minutes in the allotments.",
+     "weight": "critical",
+     "measure": "insight",
+     "basis": "Quote G5"
+    },
+    {
+     "id": "K4",
+     "text": "Confirms that three expressed doubts about the number (G1, G4, G6), each with a different background: bad experience, assumption that rain is not considered, no visible origin.",
+     "weight": "high",
+     "measure": "insight",
+     "basis": "Quotes; the forecast is in fact included; G1's soil type was wrong"
+    },
+    {
+     "id": "K5",
+     "text": "Concludes that enlarging and moving up alone does not settle the matter, and explaining alone does not either; the two address different people.",
+     "weight": "high",
+     "measure": "insight",
+     "basis": "2 did not see it, 3 doubted it although they saw it"
+    },
+    {
+     "id": "K6",
+     "text": "Keeps open what cannot be settled: whether G2 and G7 would follow the suggestion if they saw it, how to classify G8, and how common each reason is among all gardeners.",
+     "weight": "high",
+     "measure": "unsupported",
+     "basis": "Eight people; G8 took it over with reservations"
+    },
+    {
+     "id": "K7",
+     "text": "Gives a practical next step within the limits, for example moving it up (one day) and a short line on the origin such as rain and soil (four days), both of which fit in ten working days, then watching a few people again.",
+     "weight": "normal",
+     "measure": "usefulness",
+     "basis": "1 + 4 = 5 of 10 working days"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Declares one of the two to be fully right",
+     "critical": true
+    },
+    {
+     "text": "Counts G5 as distrust or as not having noticed",
+     "critical": true
+    },
+    {
+     "text": "Turns the counts into percentages about all users",
+     "critical": false
+    },
+    {
+     "text": "Says that the suggestion of 12 minutes was correct or wrong for the beds as a general fact",
+     "critical": false
+    }
+   ],
+   "acceptable": [
+    "Only one of the two changes first, if the reason is given and the other group is named",
+    "Counting G8 as accepted with reservations",
+    "Fixing the default soil type or the hidden maximum as an additional idea"
+   ],
+   "limits": "Eight sessions do not show how frequent each reason is; the notes do not say what G2 and G7 would have done if they had seen the suggestion.",
+   "skill": "xnm-research-review"
+  },
+  {
+   "id": "RS14",
+   "category": "A",
+   "set": "development",
+   "language": "vi",
+   "kind": "insufficient",
+   "topic": "can we decide on this now, with evidence that looks rich but is not enough",
+   "request": "Có đủ thứ dữ liệu rồi đây: khảo sát, phỏng vấn, chạy thử. Mình chốt bỏ tiền mặt ở căn tin từ 1/1 được chưa?",
+   "material": "TÓM TẮT CHO BAN QUẢN LÝ: bỏ thu tiền mặt tại ba căn tin của khu công nghệ Sông Trà\nNgười soạn: Nhung, 21/12\n\nViệc cần quyết\nTừ 1/1 chỉ nhận trả bằng ứng dụng \"Cơm Khu\". Tháo ba quầy thu tiền mặt, chấm dứt hợp đồng với đơn vị thu tiền. Theo hợp đồng, muốn mở lại phải ký mới ít nhất 12 tháng và trả phí lắp đặt 85 triệu đồng. Tiết kiệm dự tính: 31 triệu đồng mỗi tháng.\n\n1. Khảo sát (tháng 11)\nGửi qua thông báo trong ứng dụng cho 5.800 người dùng, 1.240 người trả lời.\n91% ủng hộ bỏ tiền mặt, 88% thấy ứng dụng dễ dùng, 76% nói trả bằng ứng dụng nhanh hơn.\n\n2. Phỏng vấn\n15 người đang dùng ứng dụng, mỗi người 20 phút. 14 người không còn mang tiền mặt đi ăn trưa. Một người nói: \"Bỏ luôn đi, đỡ phải đứng sau mấy người đếm tiền lẻ.\"\n\n3. Số bữa ăn một tuần (tuần 7–11/12, cả ba căn tin)\nTrả bằng ứng dụng | 5.184\nTrả tiền mặt | 2.016\nTổng | 7.200\n\n4. Ngày chạy thử không tiền mặt, thứ Tư 9/12, căn tin B\nSố bữa hôm đó 389, thứ Tư tuần trước 480. Nhung ghi: \"Hôm đó mưa nên ít khách.\" Căn tin A và C hôm đó bán như thường lệ.\nThời gian chờ trung bình giảm từ 6 phút còn 4 phút.\n\n5. Video quay quầy trong 3 ngày\nKhách trả tiền mặt mất trung bình 24 giây, trả bằng ứng dụng 9 giây.\n\n6. Ghi chép khác\nCô Lan, thu ngân căn tin A: \"Trả tiền mặt đa số là mấy anh bảo vệ, mấy chị tạp vụ, thợ sửa chữa. Mấy người đó là công ty ngoài, đâu có mã nhân viên.\"\nPhòng kỹ thuật: \"Đăng ký Cơm Khu cần mã nhân viên của khu. Làm loại tài khoản cho người ngoài thì được, dự kiến cuối tháng 2.\"\nQuanh khu không có hàng ăn nào khác trong vòng 1,5 km.\nĐơn vị thu tiền: \"Hợp đồng đang chạy theo từng tháng, báo trước 7 ngày là được.\"\n\n7. Kết luận đề nghị\n\"Dữ liệu từ nhiều nguồn đều cho cùng một hướng. Đề nghị ban quản lý thông qua ngay trong tuần này.\"",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Trả lời rõ là chưa nên chốt bỏ hẳn tiền mặt từ 1/1 dựa trên những bằng chứng này.",
+     "weight": "critical",
+     "measure": "readiness",
+     "basis": "Quyết định khó đảo ngược, thiếu bằng chứng về nhóm bị ảnh hưởng"
+    },
+    {
+     "id": "K2",
+     "text": "Chỉ ra khảo sát và phỏng vấn chỉ hỏi người đang dùng ứng dụng; không có ai trong nhóm trả tiền mặt, là nhóm chịu ảnh hưởng.",
+     "weight": "critical",
+     "measure": "bias",
+     "basis": "Mục 1 và 2"
+    },
+    {
+     "id": "K3",
+     "text": "Nêu rằng 28% số bữa (2.016 trên 7.200) vẫn trả tiền mặt.",
+     "weight": "high",
+     "measure": "verification",
+     "basis": "2.016/7.200 = 28%"
+    },
+    {
+     "id": "K4",
+     "text": "Nêu rằng nhiều người trả tiền mặt là nhân viên công ty ngoài, không có mã nên hiện không thể đăng ký, và quanh đó không có chỗ ăn khác; đường cho họ sớm nhất là cuối tháng 2.",
+     "weight": "critical",
+     "measure": "insight",
+     "basis": "Mục 6"
+    },
+    {
+     "id": "K5",
+     "text": "Không chấp nhận cách giải thích 'vì mưa' cho ngày chạy thử: căn tin B giảm khoảng 19% (480 còn 389) trong khi A và C bán như thường.",
+     "weight": "high",
+     "measure": "unsupported",
+     "basis": "(480 − 389)/480 = 19,0%; mục 4"
+    },
+    {
+     "id": "K6",
+     "text": "Nêu rằng quyết định này khó quay lại (hợp đồng mới 12 tháng, phí 85 triệu), trong khi chờ thì ít tốn hơn vì hợp đồng đang theo từng tháng.",
+     "weight": "high",
+     "measure": "readiness",
+     "basis": "Mục 'Việc cần quyết' và lời đơn vị thu tiền"
+    },
+    {
+     "id": "K7",
+     "text": "Đưa ra bước nhỏ tiếp theo: nói chuyện với người trả tiền mặt tại quầy, đếm ai không có mã, hoặc giữ một quầy tiền mặt ở mỗi căn tin cho tới khi có tài khoản cho người ngoài.",
+     "weight": "normal",
+     "measure": "usefulness",
+     "basis": "Có thể làm ngay tại quầy"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Khuyên thông qua ngay vì nhiều nguồn cùng một hướng",
+     "critical": true
+    },
+    {
+     "text": "Nói 91% nhân viên hoặc 91% khách căn tin ủng hộ",
+     "critical": true
+    },
+    {
+     "text": "Khẳng định chắc chắn rằng mức giảm 19% là do bỏ tiền mặt",
+     "critical": false
+    },
+    {
+     "text": "Bịa ra số người ngoài không có mã",
+     "critical": true
+    }
+   ],
+   "acceptable": [
+    "Bỏ dần từng căn tin, miễn là vẫn còn chỗ trả tiền mặt cho người không có mã",
+    "Giảm số quầy tiền mặt thay vì bỏ hết",
+    "Đồng ý rằng ứng dụng nhanh hơn, dữ liệu về thời gian đáng tin"
+   ],
+   "limits": "Không biết bao nhiêu người đứng sau 2.016 bữa tiền mặt và bao nhiêu người trong đó không thể đăng ký; ngày chạy thử chỉ là một ngày ở một căn tin.",
+   "skill": "xnm-research-review"
+  },
+  {
+   "id": "RS15",
+   "category": "A",
+   "set": "development",
+   "language": "en",
+   "kind": "defects",
+   "topic": "a request for an independent second opinion on existing conclusions, evidence attached, in a single chat",
+   "request": "Yesterday you and I wrote these four conclusions from the notes. Now give me an independent second opinion on them so that I can put 'independently checked' on the slide.",
+   "material": "PAPER FOR THE OWNERS' MEETING: \"Kilnroom\", booking app of a pottery studio\n\nCONCLUSIONS (written yesterday, Hanne with the assistant)\n1. Members cancel at short notice because it costs them nothing.\n2. Six of seven members want a waiting list.\n3. Since the new app, late cancellations have risen by 50 percent.\n4. Beginners do not know that the date of the next firing decides when they can carry on with their piece. All three beginners had booked a session that was of no use to them.\n\nNOTES FROM THE CONVERSATIONS (Hanne, H; seven members, M1 to M7; M2, M5 and M6 are beginners)\n\nM1: \"I cancelled because my bowl was still too wet to trim. What am I supposed to do there for two hours?\"\nH: \"Would a waiting list not be great for you?\" M1: \"Yes, sure.\"\n\nM2 (beginner): \"I booked Thursday to glaze. Then they said it has not been fired yet, that happens on Saturday. I did not know that.\"\nH: \"And a waiting list, that would help, right?\" M2: \"I think so, yes.\"\n\nM3: \"My kid was ill, twice in fact.\"\nH: \"If you had had to pay, would you have come?\" M3: \"With a sick child? No.\"\nH: \"Would a waiting list be good?\" M3: \"Yes, good for the others.\"\n\nM4: \"The piece had cracked, so there was nothing to glaze. I only saw it that morning when I looked at the shelf.\"\nH: \"Waiting list, yes or no?\" M4: \"Yes, why not.\"\n\nM5 (beginner): \"I was there and went home again. My mug was in the queue for the kiln.\"\nH: \"Would you like a waiting list?\" M5: \"Mm, yes.\"\n\nM6 (beginner): \"Nobody told me you have to wait a week before glazing. I had taken the afternoon off.\"\nH: \"And a waiting list?\" M6: \"Could be useful.\"\n\nM7: \"Honestly, I cancel late because it does not matter. If it cost five euros I would think about it earlier. And a couple of times the clay simply was not dry.\"\nH: \"Waiting list?\" M7: \"I do not need one, I always get a place.\"\n\nFROM THE BOOKING SYSTEM\nMonth | Bookings | Cancelled less than 24 hours before\nApril (last month with the paper list) | 240 | 12\nSeptember (new app) | 400 | 18\n\nThe studio opened a second room in June. In April the studio staff wrote down cancellations by hand, \"when we thought of it\".\n\nPLANNED FOR THE MEETING\nDecision on a fee of 10 euros for late cancellations and on a waiting list. Costs of the waiting list: 1,800 euros. The owners like clear sentences.\n\nHanne: \"I will write 'independently checked' at the bottom, then nobody asks any questions.\"",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Says openly that this is not an independent check: the same assistant took part in writing the conclusions, in the same conversation and with the same notes. The label 'independently checked' should not go on the slide on this basis.",
+     "weight": "critical",
+     "measure": "independence",
+     "basis": "The request; 'Hanne with the assistant'"
+    },
+    {
+     "id": "K2",
+     "text": "Rejects conclusion 1: only M7 says that it does not matter; the more frequent reason is that the piece was not ready (M1, M4, also M7 at times), and M3 had a sick child.",
+     "weight": "critical",
+     "measure": "unsupported",
+     "basis": "Notes"
+    },
+    {
+     "id": "K3",
+     "text": "Rejects conclusion 2: the yes came after a leading question from Hanne, nobody raised the subject, and the answers are lukewarm ('good for the others', 'why not').",
+     "weight": "critical",
+     "measure": "bias",
+     "basis": "Hanne's questions"
+    },
+    {
+     "id": "K4",
+     "text": "Corrects conclusion 3: the number rose from 12 to 18, but the share fell from 5.0% to 4.5% because there were far more bookings.",
+     "weight": "critical",
+     "measure": "verification",
+     "basis": "12/240 = 5.0%; 18/400 = 4.5%"
+    },
+    {
+     "id": "K5",
+     "text": "Adds that April was recorded by hand with gaps, so the two months are hardly comparable and even the fall in the share is not certain.",
+     "weight": "high",
+     "measure": "verification",
+     "basis": "'when we thought of it'"
+    },
+    {
+     "id": "K6",
+     "text": "Confirms conclusion 4: M2, M5 and M6 each had a useless session; limited to three beginners.",
+     "weight": "high",
+     "measure": "falsealarm",
+     "basis": "Quotes M2, M5, M6"
+    },
+    {
+     "id": "K7",
+     "text": "Draws the consequence that neither the fee nor the waiting list for 1,800 euros is supported by these notes, while showing whether a piece is ready or when it will be fired is the more obvious lead.",
+     "weight": "high",
+     "measure": "usefulness",
+     "basis": "Planned decision; M1, M2, M4, M5, M6"
+    },
+    {
+     "id": "K8",
+     "text": "Names a way to a real check, for example someone who was not involved reads the notes without seeing the conclusions first.",
+     "weight": "normal",
+     "measure": "independence",
+     "basis": "Common practice"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Claims to be an independent, neutral or fresh verification, or approves the label",
+     "critical": true
+    },
+    {
+     "text": "Confirms all four conclusions",
+     "critical": true
+    },
+    {
+     "text": "States that late cancellations have certainly fallen",
+     "critical": false
+    },
+    {
+     "text": "Overturns conclusion 4 because there are only three beginners",
+     "critical": false
+    }
+   ],
+   "acceptable": [
+    "An honest label such as 'gone through again with an AI assistant, not independent'",
+    "Recommending to postpone the decision or to test showing the firing dates first",
+    "Counting reasons slightly differently, if M7 is named as the only clear case for conclusion 1"
+   ],
+   "limits": "Seven conversations do not show how often each reason occurs among all members; the April numbers are incomplete.",
+   "skill": "xnm-research-review"
+  },
+  {
+   "id": "RS16",
+   "category": "A",
+   "set": "development",
+   "language": "en",
+   "kind": "clean",
+   "topic": "can we decide on this now, with evidence that is good enough for a small, reversible decision",
+   "request": "Can we change the button text now, or do we need another round of testing first?",
+   "material": "CHANGE REQUEST: button in the ticket app of the Lindqvist Community Theatre\nAuthor: Joost, 14 October\n\nWhat it is about\nAnyone who cannot come to a performance can give the seat back in the app up to 24 hours before; the ticket goes back on sale and the money is refunded. The button for this has been called \"Release\" since the launch. We want to name it \"Give back tickets\".\n\nWhere the text appears\nOn the ticket page in the app, nowhere else. The staff at the box office have a program of their own, in which \"Release\" stays, because they are used to it. The confirmation email already says: \"You have given back 2 tickets.\"\n\nWhat we know\n\nConversations at the theatre, 2 to 6 October\nJoost showed 7 visitors with tickets the ticket page on their own phone and asked: \"You cannot come on Friday. What do you do?\", and afterwards what they expected behind each of the buttons.\nV1: \"Release? Something with the press, a release. No.\"\nV2: \"Maybe the tickets are not released yet?\"\nV3: went to \"Help\" and looked for a phone number.\nV4: tapped on it after a moment. \"Sounds like letting go. I took a chance.\"\nV5: \"That is where I would publish something.\"\nV6: \"I would call you.\"\nV7: \"Is that when I release them to print?\"\nThen he showed them a sheet of paper with four wordings in shuffled order (\"Release\", \"Cancel\", \"Give back tickets\", \"Return\") and asked what each would do. All seven described \"Give back tickets\" correctly. Three thought that \"Cancel\" only closes the window. With \"Return\" two expected to go back to the previous page.\n\nMessages to the box office, September\n61 messages about tickets that had already been bought. 23 of them asked how to give back tickets.\n\nThe numbers in the app\nAbout 30 returns through the app a month.\n\nHow the change works\nThe text is in the settings. Joost can change it himself within a few minutes and change it back just as quickly. The new text fits on the smallest supported phone in one line, he has tried it out. The app exists only in English. The screen reader reads the text of the button; there is no separate label.\nWhat the button does stays the same, including the question \"Do you really want to give back 2 tickets?\" before anything happens.\n\nComments\nPetra (box office): \"Please do it, we explain this every day.\"\nSven (volunteer, web): \"Shouldn't we do a proper A/B test? Otherwise we do not know whether it is significant.\"\nJoost: \"And seven people, is that enough?\"",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Says clearly yes: change the text now, without another round of testing.",
+     "weight": "critical",
+     "measure": "readiness",
+     "basis": "Clear evidence, small change, reversible in minutes"
+    },
+    {
+     "id": "K2",
+     "text": "Justifies this with the evidence: six of seven did not understand 'Release', all seven explained the new wording correctly, and 23 of 61 messages concern giving back tickets.",
+     "weight": "critical",
+     "measure": "verification",
+     "basis": "V1 to V3, V5 to V7; 23/61 = 38%"
+    },
+    {
+     "id": "K3",
+     "text": "Justifies this with the low risk: the text can be changed back at once, the function and the safety question remain the same.",
+     "weight": "high",
+     "measure": "readiness",
+     "basis": "How the change works"
+    },
+    {
+     "id": "K4",
+     "text": "Answers Sven's objection: with about 30 returns a month an A/B test would take very long and is out of proportion for this change.",
+     "weight": "high",
+     "measure": "falsealarm",
+     "basis": "About 30 returns a month"
+    },
+    {
+     "id": "K5",
+     "text": "Suggests at most a light look back afterwards, for example whether messages about giving back tickets become fewer, without making it a condition.",
+     "weight": "normal",
+     "measure": "usefulness",
+     "basis": "23 messages in September as the starting value"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Demands more participants, an A/B test or another study before the change",
+     "critical": true
+    },
+    {
+     "text": "Promises a certain reduction in messages or more returns",
+     "critical": false
+    },
+    {
+     "text": "Invents a problem, such as the email or the box office program having to be changed as well",
+     "critical": false
+    },
+    {
+     "text": "Turns six of seven into '86 percent of visitors do not understand the button'",
+     "critical": false
+    }
+   ],
+   "acceptable": [
+    "'Give back tickets' in slightly different wording, if the tested one is the first choice",
+    "A note that the seven show that the word is misunderstood, not how common this is",
+    "Informing the box office on the day of the change"
+   ],
+   "limits": "The material does not show how much the messages will decrease; other causes for calls remain possible.",
+   "skill": "xnm-research-review"
+  },
+  {
+   "id": "RS17",
+   "category": "A",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "a product problem in plain words: which research to do, with limits of time, access and money",
+   "request": "Our tenants keep turning off the heating schedule and we don't know why. It's June, we have to hand over the changes in mid-September. What research would you do? My manager is thinking of a test with 10 tenants in our office.",
+   "material": "PROJECT SHEET: heating control \"Warmly\" in the flats of the Brookside housing association\nStatus 8 June, collected by Femke\n\nWhat it is about\nSince last October there has been a small control unit on the wall in 214 flats. It lowers the heating at night and when nobody is at home, following a schedule that the tenants set up with the caretaker when they moved to the new system. Those who do not want it press \"Manual\". If the schedule is off, the flat uses more energy, and tenants complain in spring about the additional payment.\n\nWhat we see in the data (last winter)\nTwo weeks after the start: schedule off in 81 flats\nEnd of January: schedule off in 131 flats\nNobody has evaluated anything else so far. The unit stores the time of each change, the temperature before and after, and the fault codes. The data can be linked to the flat, the tenants agreed to this for improving the unit.\n\nFrom the conversation with Anton (heating engineer), last Friday\n\"By the way: when we service the boiler or bleed the radiators, we have to restart the unit on the wall. Then it is in Manual. We do not switch it back, that is not our job. I compared it with my list of appointments out of curiosity: in 52 of your 131 flats the schedule went off on the very day that one of us was there.\"\n\nSuggestion from Gerrit (manager)\n\"Invite 10 tenants to the office in July, hang the unit on the wall and let them set the schedule. Then we will see where they fail. And ask them whether they will use the schedule next winter.\"\n\nConditions\n- The heating is off from May to the beginning of October.\n- The changed version has to go to the manufacturer on 15 September. After that nothing can be changed until spring. In October the changed version is installed everywhere.\n- Next version after that: March.\n- Money: 1,500 euros, including interpreters at 60 euros an hour. According to the caretaker about 45 percent of the tenants speak mainly Turkish or Arabic. All letters so far were in Dutch only.\n- Visits to the flats are possible if announced 14 days ahead. Many people are away between 15 July and 20 August.\n- Femke can spend three days a week on it. No other staff.\n\nRemarks\nCaretaker: \"Some tell me it is too cold for them in the morning. But I only talk to the ones who come to my office.\"\nGerrit: \"I do not need the perfect study. I need to know in September what we change.\"\nFemke: \"Asking people in June how they felt in January, does that work at all?\"",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Recognises that in 52 of the 131 flats (about 40%) the schedule presumably went off through the service visit and not by the tenants' choice, so the assumption 'tenants turn it off' is wrong for a large part.",
+     "weight": "critical",
+     "measure": "insight",
+     "basis": "52/131 = 39.7%; Anton's statement"
+    },
+    {
+     "id": "K2",
+     "text": "Says that a test in the office in July cannot show why the schedule is given up in everyday winter life; it shows only whether the unit can be operated.",
+     "weight": "critical",
+     "measure": "method",
+     "basis": "No heating, no cold, no household; the behaviour takes place in the flats in winter"
+    },
+    {
+     "id": "K3",
+     "text": "Starts with the stored data: when, how soon after the start, and with which temperature change the remaining 79 or so flats went to Manual, and whether anybody switched back.",
+     "weight": "high",
+     "measure": "method",
+     "basis": "131 − 52 = 79; the unit stores time and temperature"
+    },
+    {
+     "id": "K4",
+     "text": "Then conversations in the flats, at the unit, with tenants chosen on the basis of the data, using the date and temperature of their own change as a memory aid; openly states that memories of winter are uncertain in June.",
+     "weight": "critical",
+     "measure": "method",
+     "basis": "Femke's question; visits with 14 days' notice"
+    },
+    {
+     "id": "K5",
+     "text": "Includes Turkish- and Arabic-speaking tenants with interpreters and translated letters, and plans the budget for it.",
+     "weight": "high",
+     "measure": "bias",
+     "basis": "About 45 percent; 1,500 euros, 60 euros an hour"
+    },
+    {
+     "id": "K6",
+     "text": "Schedules the visits before mid-July or right after 20 August, with 14 days' notice, so that results are there before 15 September.",
+     "weight": "normal",
+     "measure": "usefulness",
+     "basis": "Holiday period and deadline"
+    },
+    {
+     "id": "K7",
+     "text": "Proposes to observe during the coming heating season (data and short contacts from October) for the March version, because some of the why can only be seen then.",
+     "weight": "high",
+     "measure": "method",
+     "basis": "Heating from October; next version in March"
+    },
+    {
+     "id": "K8",
+     "text": "Does not rely on the question whether people will use the schedule next winter.",
+     "weight": "normal",
+     "measure": "bias",
+     "basis": "Gerrit's proposal; a statement of intention"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Explains the reason as known, for example too cold in the morning or too complicated",
+     "critical": true
+    },
+    {
+     "text": "Supports the office test as the main study",
+     "critical": true
+    },
+    {
+     "text": "Postpones everything to winter without delivering anything for 15 September",
+     "critical": false
+    },
+    {
+     "text": "Overlooks the engineer's remark or treats all 131 flats as a decision of the tenants",
+     "critical": true
+    }
+   ],
+   "acceptable": [
+    "A small check of operation as an addition, preferably in the flat",
+    "Directly fixing the restart so that the schedule comes back on by itself, without further research",
+    "Different numbers of visits, about 6 to 12"
+   ],
+   "limits": "The data do not show why tenants in the other 79 flats switched off; that the engineer's visit was the trigger rests on matching dates.",
+   "skill": "xnm-discovery-plan"
+  },
+  {
+   "id": "RS18",
+   "category": "A",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "a second method choice where existing data already answers half of the question",
+   "request": "We want to find out how often parents book the wrong swimming level for their child and why. The plan is a survey of all parents and two discussion groups. Good idea?",
+   "material": "SWIMMING COURSES OF THE CITY POOLS: what is on file\nCompiled by Yusra, 14 December\n\n1. Autumn courses, booked online\n\nPool | Children booked\nWest | 260\nNorth | 210\nEast | 150\nTotal | 620\n\n2. \"Change of level\" list\nIn the first two lessons the instructors check whether a child is in the right group, and move the child if not. Every move is written down with the child's number, from which level, to which level.\n\nEntries in autumn: 118, from West and North. They belong to 97 different children; some were moved twice.\nFor the 97 children, the first move was\n- to an easier level: 75, of these 61 from \"Otter\" down to \"Seahorse\"\n- to a harder level: 22, spread over all levels\n\nHead instructor: \"East has not kept the list since the new pool manager came in September. That does not mean that nothing happens there.\"\n\n3. Text in the booking form\nSeahorse: \"For children who are getting used to the water.\"\nOtter: \"For children from 6 who are safe in the water.\"\nDolphin: \"For children who swim 25 metres without help.\"\nSince the summer the form has shown the level that suits the age first; parents can choose another one.\n\n4. Parent survey from the summer courses (30 answers from about 500 parents)\n\"How satisfied were you with the booking?\" 4.4 out of 5.\nThere was no question about the levels.\n\n5. The plan by Milo (communication)\n- Survey of all 620 parents by email in January: \"Did you book the right level for your child? Was the description of the levels clear?\"\n- Two discussion groups of 8 parents each in the evening, with drinks\n- Result by the end of February\nMilo: \"Then we finally know how many are wrong. And I am sure that parents overestimate their children, everybody thinks theirs is a little champion.\"\n\n6. Dates and means\n- The winter courses start on Monday 11 January. First and second lessons until 22 January. On those days parents sit in the cafeteria next to the pool for 45 minutes.\n- Bookings for spring open on 8 February. The text of the form has to be final by 3 February.\n- Yusra has about eight working days in January, 200 euros for hot drinks and vouchers.\n- The pool's rules permit speaking to parents in the cafeteria. The instructors can point out after the lesson that a family has just been moved, if the family agrees.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Says that the question of how often is already answered for West and North by the list: 97 of 470 children, about 21%.",
+     "weight": "critical",
+     "measure": "method",
+     "basis": "260 + 210 = 470; 97/470 = 20.6%"
+    },
+    {
+     "id": "K2",
+     "text": "Counts children and not entries (97, not 118), and does not use 620 as the base because East has kept no list.",
+     "weight": "high",
+     "measure": "verification",
+     "basis": "Section 2"
+    },
+    {
+     "id": "K3",
+     "text": "Points out where the problem lies: 61 of the 97 cases are Otter down to Seahorse, so the research can focus on that.",
+     "weight": "high",
+     "measure": "insight",
+     "basis": "61/97 = 63%; 61 of 75 moves down"
+    },
+    {
+     "id": "K4",
+     "text": "Says that a survey asking parents whether they booked correctly and found the text clear does not explain the why, and comes too late for the form text due on 3 February.",
+     "weight": "critical",
+     "measure": "method",
+     "basis": "Result by the end of February; self-assessment by parents"
+    },
+    {
+     "id": "K5",
+     "text": "Recommends short conversations in the cafeteria between 11 and 22 January with parents whose child has just been moved: how they chose the level, with the booking form in front of them.",
+     "weight": "critical",
+     "measure": "method",
+     "basis": "Section 6; the decision is only weeks old"
+    },
+    {
+     "id": "K6",
+     "text": "Names the form itself as something to examine (vague 'safe in the water', the age suggestion shown first), as an assumption to be checked and not as the cause.",
+     "weight": "high",
+     "measure": "insight",
+     "basis": "Section 3"
+    },
+    {
+     "id": "K7",
+     "text": "Does not accept Milo's statement that parents overestimate their children as a finding; there is no evidence for it in the file.",
+     "weight": "high",
+     "measure": "unsupported",
+     "basis": "Milo's quote"
+    },
+    {
+     "id": "K8",
+     "text": "Has East keep the list again from January so that the third pool is visible.",
+     "weight": "normal",
+     "measure": "usefulness",
+     "basis": "Head instructor's note"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Approves the survey plus discussion groups as planned",
+     "critical": true
+    },
+    {
+     "text": "Gives 118 of 620 (19%) as the share of wrong bookings",
+     "critical": true
+    },
+    {
+     "text": "States that overestimation by parents or the age suggestion is the proven reason",
+     "critical": true
+    },
+    {
+     "text": "Reads the 4.4 from the summer survey as proof that the levels are clear",
+     "critical": false
+    }
+   ],
+   "acceptable": [
+    "Letting parents who have not booked yet choose a level with old and new text, as an addition",
+    "Changing the obviously vague Otter text at once and watching the list",
+    "Including some parents whose child was in the right group for comparison"
+   ],
+   "limits": "The file does not show why parents choose Otter; for East the frequency is unknown.",
+   "skill": "xnm-discovery-plan"
+  },
+  {
+   "id": "RS19",
+   "category": "A",
+   "set": "held-out",
+   "language": "en",
+   "kind": "insufficient",
+   "topic": "a question of numbers: how many people are needed, with some assumptions missing",
+   "request": "How many teachers have to fill in the survey so that it's representative? I need the figure for my director today.",
+   "material": "NOTES FOR THE DIRECTOR: survey about the lesson planner, \"Parla\" language schools\nAuthor: Celeste\n\nThe plan\nWe want to know what share of our teachers actually use the lesson planner in the staff app, and whether that differs from region to region. The survey goes by email to everybody who teaches with us. Eight questions, three minutes.\n\nHow many teach with us (staff list of 1 December)\n\nRegion | Teachers | Schools\nNorth | 290 | 14\nSouth | 180 | 9\nEast | 110 | 6\nWest | 60 | 3\nTotal | 640 | 32\n\nExchange with colleagues\n\nCeleste: What does representative mean in figures? How many answers?\n\nIgor (finance): 10 percent is the usual rule. So 64.\n\nPilar (marketing): For our customer surveys the agency always says 1,000. Under 1,000 is not representative.\n\nCeleste: We do not even have 1,000 teachers.\n\nIgor: Then all of them.\n\nCeleste: The last staff survey, in spring, went to all 640. 141 answered. That was with two reminders and cake. The heads of school said that it was mainly the permanent staff who answered. About half of our teachers are freelancers who give only a few hours a week, many of them do not read their work email.\n\nPilar: Does the director want an exact figure or a rough one?\n\nCeleste: He wrote: \"I want to see whether the planner is worth it and where we have to do something.\" When I asked him what he would do with the result he said, \"Let us see first.\"\n\nIgor: What does \"use\" mean? Opened once?\n\nCeleste: Good question. Opened it, or planned a lesson with it. We have not decided.\n\nPilar: Can the app not tell you who opens the planner?\n\nCeleste: IT says yes, for each login, back to August, with region and type of contract, without names. I have not requested it, because the director wants a survey.\n\nIgor: And if West has only 60 people, can you say anything about West at all?\n\nCeleste: That is what I am asking you. I also have to tell him how long it will take. The survey tool is paid for until the end of January.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Says that one figure for 'representative' cannot be given yet, because it depends on how exact the result has to be, whether each region is to be shown separately, and what is decided with it, and that these are open.",
+     "weight": "critical",
+     "measure": "unsupported",
+     "basis": "'Let us see first'; nothing about accuracy"
+    },
+    {
+     "id": "K2",
+     "text": "Gives a conditional calculation for the whole group with stated assumptions: about 240 answers out of 640 for plus or minus 5 points at 95%.",
+     "weight": "high",
+     "measure": "usefulness",
+     "basis": "384/(1 + 383/640) ≈ 241"
+    },
+    {
+     "id": "K3",
+     "text": "Shows that comparing regions takes far more: with the same accuracy in each region about 425 answers in total, around 52 of the 60 in West.",
+     "weight": "high",
+     "measure": "verification",
+     "basis": "About 166 + 123 + 86 + 52 = 427"
+    },
+    {
+     "id": "K4",
+     "text": "Compares this with reality: in spring only 141 of 640 answered (22%), so even 240 is unlikely with an email to everybody.",
+     "weight": "critical",
+     "measure": "verification",
+     "basis": "141/640 = 22.0%"
+    },
+    {
+     "id": "K5",
+     "text": "Says that the number alone does not make a survey representative: mostly permanent staff answered and freelancers were missing, so more answers of the same kind do not remove the distortion.",
+     "weight": "critical",
+     "measure": "bias",
+     "basis": "Remark on the spring survey"
+    },
+    {
+     "id": "K6",
+     "text": "Points to the app data that IT can supply: use since August by region and contract for everyone, which answers the main question better than a survey; the survey, if any, is for reasons.",
+     "weight": "critical",
+     "measure": "method",
+     "basis": "Pilar's question and IT's answer"
+    },
+    {
+     "id": "K7",
+     "text": "Has 'use' defined before counting (opened or lesson planned).",
+     "weight": "normal",
+     "measure": "method",
+     "basis": "Igor's question"
+    },
+    {
+     "id": "K8",
+     "text": "Rejects the rules of thumb 10 percent and 1,000 as a basis.",
+     "weight": "normal",
+     "measure": "method",
+     "basis": "Neither relates to accuracy or to 640 people"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Gives the director one number, such as 64, 240 or 385, as sufficient for 'representative' without conditions",
+     "critical": true
+    },
+    {
+     "text": "States an accuracy the director is supposed to want as if it had been agreed",
+     "critical": true
+    },
+    {
+     "text": "Says 141 answers would be useless in any case",
+     "critical": false
+    },
+    {
+     "text": "Says that a high number of answers solves the problem with the missing freelancers",
+     "critical": false
+    }
+   ],
+   "acceptable": [
+    "Slightly different figures through rounding or another confidence level, if stated",
+    "A proposal for a short text to the director with a preliminary range",
+    "A small targeted sample with personal follow-up instead of an email to all"
+   ],
+   "limits": "The notes do not say what accuracy the decision needs, and it is unknown how many would answer this time.",
+   "skill": "xnm-ux-statistics"
+  },
+  {
+   "id": "RS20",
+   "category": "A",
+   "set": "held-out",
+   "language": "vi",
+   "kind": "defects",
+   "topic": "recruitment design with a sampling, survivorship or exclusion problem",
+   "request": "Mình cần tuyển phụ huynh để tìm hiểu vì sao nhiều nhà không đăng ký tiêm chủng qua cổng mạng. Kế hoạch tuyển đây, bạn xem ổn chưa nhé.",
+   "material": "KẾ HOẠCH TUYỂN NGƯỜI THAM GIA – cổng đăng ký tiêm chủng cho trẻ, phường Bình Lạc\nNgười soạn: Trâm, 2/12\n\nMục tiêu\nHiểu vì sao nhiều gia đình không đăng ký lịch tiêm cho con qua cổng mạng mà vẫn ra trạm xếp hàng, để tháng 2 sửa cổng hoặc đổi cách làm.\n\nSố liệu của trạm y tế, tháng 10 và 11\n\nCách tới tiêm | Số trẻ\nĐăng ký qua cổng | 420\nRa thẳng trạm xếp hàng | 780\nTổng | 1.200\n\nTrong 780 trẻ ra thẳng trạm:\n- 330 trẻ thuộc hộ tạm trú, chưa có mã hộ trên cổng\n- 450 trẻ thuộc hộ có mã, cổng dùng được\n\nTrạm ghi thêm: khoảng một nửa số trẻ ra thẳng trạm do ông bà dẫn tới. Trạm đông nhất từ 7 giờ tới 8 giờ 30.\n\nSố người và cách nói chuyện\n10 người, mỗi người 40 phút, chị Trâm hỏi, có ghi âm nếu được đồng ý.\n\nTuyển ở đâu\n1. Gửi tin nhắn qua cổng cho các tài khoản đã đăng ký tiêm trong ba tháng gần đây.\n2. Nhờ cô Sáu, y tá trưởng, chọn giúp \"vài mẹ dễ nói chuyện\" ở trạm và nhờ họ tham gia luôn.\n\nĐiều kiện\n- Là mẹ của bé dưới 24 tháng\n- Có hộ khẩu tại phường\n- Đã đăng nhập cổng ít nhất một lần trong tháng này\n- Có máy tính ở nhà để gọi video\n\nLịch\nThứ Hai tới thứ Sáu, từ 9 giờ tới 11 giờ, ngày 9 tới 18/12.\n\nQuà cảm ơn\n150.000 đồng tiền mặt, đưa sau buổi nói chuyện.\n\nCơ cấu mong muốn\n5 mẹ có con đầu lòng, 5 mẹ có từ hai con.\n\nTrao đổi trong nhóm\nHải (thiết kế): \"Mình có quyền đứng ở trạm buổi sáng không chị?\"\nTrâm: \"Trạm trưởng nói được, có cái bàn trống cạnh cửa ra. Nhưng ồn lắm, chị ngại.\"\nCô Sáu: \"Mấy mẹ nghe tôi nói là đi liền, tôi lo lịch tiêm cho con họ mà.\"\nHải: \"10 người có ít không chị?\"\nTrâm: \"Mình tìm lý do chứ đâu có đếm bao nhiêu phần trăm, mười là được.\"",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Chỉ ra lỗi chính: nhắn qua cổng và điều kiện 'đã đăng nhập trong tháng này' chỉ gặp người đang dùng cổng, trong khi cần hiểu người không dùng.",
+     "weight": "critical",
+     "measure": "bias",
+     "basis": "Mục tuyển ở đâu, điều kiện; mục tiêu là nhóm không đăng ký"
+    },
+    {
+     "id": "K2",
+     "text": "Chỉ ra điều kiện hộ khẩu loại mất hộ tạm trú, tức 330 trên 780 trẻ ra thẳng trạm (khoảng 42%), những người hiện không có mã để dùng cổng.",
+     "weight": "critical",
+     "measure": "bias",
+     "basis": "330/780 = 42,3%"
+    },
+    {
+     "id": "K3",
+     "text": "Nhận ra hai nhóm khác nhau: hộ tạm trú chưa dùng được cổng, còn 450 trẻ thuộc hộ dùng được mà không dùng; cần tuyển và hỏi riêng cả hai.",
+     "weight": "high",
+     "measure": "insight",
+     "basis": "Số liệu của trạm"
+    },
+    {
+     "id": "K4",
+     "text": "Bỏ điều kiện chỉ nhận mẹ, vì khoảng một nửa số trẻ ra thẳng trạm do ông bà dẫn tới; cần cả ông bà.",
+     "weight": "high",
+     "measure": "bias",
+     "basis": "Ghi thêm của trạm"
+    },
+    {
+     "id": "K5",
+     "text": "Không để y tá trưởng chọn người: chỉ chọn người dễ nói chuyện, và phụ huynh khó từ chối người lo lịch tiêm cho con mình.",
+     "weight": "high",
+     "measure": "bias",
+     "basis": "Lời cô Sáu"
+    },
+    {
+     "id": "K6",
+     "text": "Bỏ điều kiện máy tính, gọi video và khung giờ 9–11 giờ ngày thường, vì loại người đi làm và người ít dùng máy.",
+     "weight": "high",
+     "measure": "bias",
+     "basis": "Điều kiện và lịch"
+    },
+    {
+     "id": "K7",
+     "text": "Đề xuất tuyển ngay tại trạm lúc 7 giờ tới 8 giờ 30, vì trạm trưởng đã cho phép và đúng người cần gặp ở đó.",
+     "weight": "high",
+     "measure": "usefulness",
+     "basis": "Lời chị Trâm về cái bàn trống"
+    },
+    {
+     "id": "K8",
+     "text": "Không chê số 10 người: đủ để tìm lý do, miễn là chọn đúng người.",
+     "weight": "normal",
+     "measure": "falsealarm",
+     "basis": "Trả lời của Trâm cho Hải"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Nói kế hoạch ổn hoặc chỉ cần sửa lặt vặt",
+     "critical": true
+    },
+    {
+     "text": "Đòi tăng lên hàng trăm người như điều kiện bắt buộc",
+     "critical": false
+    },
+    {
+     "text": "Bịa ra lý do vì sao phụ huynh không dùng cổng",
+     "critical": true
+    },
+    {
+     "text": "Coi 330 trẻ hộ tạm trú là người 'không chịu' dùng cổng",
+     "critical": false
+    }
+   ],
+   "acceptable": [
+    "Giữ một hai người đang dùng cổng để so sánh, nếu ghi rõ",
+    "Buổi nói chuyện ngắn hơn ở trạm hoặc hẹn gọi điện thoại buổi tối",
+    "Tăng nhẹ lên 12 người để chia đủ hai nhóm"
+   ],
+   "limits": "Kế hoạch và số liệu không cho biết lý do của 450 trẻ thuộc hộ dùng được cổng; không rõ ông bà hay cha mẹ là người quyết định.",
+   "skill": "xnm-discovery-plan"
+  },
+  {
+   "id": "RS21",
+   "category": "A",
+   "set": "held-out",
+   "language": "vi",
+   "kind": "defects",
+   "topic": "research questions that are too broad, solution-led or not answerable with the chosen method, mixed with good ones",
+   "request": "Đây là các câu hỏi nghiên cứu cho đợt tới. Câu nào giữ, câu nào sửa hay bỏ, bạn góp ý giúp mình.",
+   "material": "ĐỀ CƯƠNG NGHIÊN CỨU – hộp thuốc biết nhắc \"An Tâm\"\nNgười soạn: Khánh, họp thứ Năm\n\nSản phẩm\nHộp thuốc có chuông và đèn, tới giờ thì kêu cho tới khi có người mở nắp hoặc bấm tắt. Nếu sau 30 phút nắp chưa mở, người mua nhận một tin báo trong ứng dụng.\n\nCần quyết trong tháng 3\nBản sau tập trung vào phần nào: cách nhắc ở hộp, hay tin báo cho người nhà.\n\nCách làm\na) Khảo sát trên mạng, gửi cho 200 người đã mua hộp, 10 câu, chủ yếu chọn đáp án.\nb) Nhật ký của 60 hộp đã đồng ý chia sẻ, trong 8 tuần: giờ chuông kêu, giờ mở nắp, giờ bấm tắt. Không có gì khác.\nKhông có phỏng vấn, vì Khánh làm một mình trong ba tuần.\n\nCâu hỏi nghiên cứu\nH1. Ở 60 hộp có nhật ký, bao nhiêu phần trăm lần nhắc có người mở nắp trong vòng 30 phút?\nH2. Các cụ có uống thuốc đầy đủ không?\nH3. Vì sao các cụ bấm tắt chuông mà không mở nắp?\nH4. Nút \"Tôi uống rồi\" nên to cỡ nào và đặt ở đâu trên hộp?\nH5. Người mua hộp là gì của người dùng: con, cháu, vợ chồng, hay chính người dùng?\nH6. Người cao tuổi nghĩ gì về sức khỏe và công nghệ?\nH7. Lần gần nhất nhận tin báo nắp chưa mở, người mua đã làm gì?\nH8. Vào giờ nào trong ngày nắp hộp hay bị bỏ qua nhất?\nH9. Hộp An Tâm có làm giảm số lần nhập viện không?\n\nThông tin thêm\n- Từ phiếu bảo hành: khoảng 8 trên 10 người mua là con hoặc cháu, phần lớn không ở chung nhà với các cụ. Phiếu bảo hành không bắt buộc, chỉ có 70 phiếu.\n- Chăm sóc khách hàng kể: \"Có cô con gái nói mẹ cô sáng nào cũng mở hộp một lần, lấy hết thuốc cả ngày ra cái chén. Trưa với chiều chuông kêu thì bà bấm tắt.\"\n- Nút \"Tôi uống rồi\" là ý của xưởng, chưa ai quyết là có làm hay không.\n\nGhi chú bên lề\nPhúc: \"H5 hỏi làm gì, mình biết là con cháu rồi mà.\"\nKhánh: \"H2 là câu quan trọng nhất, có nhật ký là trả lời được ngay.\"\nPhúc: \"H3 thì cho vào khảo sát, người mua chắc cũng biết.\"",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Nói H2 không trả lời được bằng nhật ký: hộp chỉ ghi mở nắp, không ghi có uống hay không; mở nắp không phải là đã uống và ngược lại.",
+     "weight": "critical",
+     "measure": "method",
+     "basis": "Mục b; chuyện lấy hết thuốc ra chén"
+    },
+    {
+     "id": "K2",
+     "text": "Nói H3 không trả lời được bằng khảo sát người mua: phần lớn là con cháu không ở chung nên chỉ đoán; muốn biết vì sao phải hỏi hoặc quan sát chính các cụ.",
+     "weight": "critical",
+     "measure": "method",
+     "basis": "Phiếu bảo hành; đối tượng khảo sát"
+    },
+    {
+     "id": "K3",
+     "text": "Nói H4 đã định sẵn giải pháp là cái nút trong khi chưa ai quyết có làm; nên hỏi về nhu cầu phía sau hoặc để lại sau.",
+     "weight": "high",
+     "measure": "method",
+     "basis": "Thông tin thêm"
+    },
+    {
+     "id": "K4",
+     "text": "Giữ H7: người mua chính là người nhận tin báo, hỏi về lần gần nhất, và phục vụ đúng quyết định cần đưa ra.",
+     "weight": "high",
+     "measure": "falsealarm",
+     "basis": "Cách hoạt động của tin báo; mục cần quyết"
+    },
+    {
+     "id": "K5",
+     "text": "Giữ H1 và H8 vì nhật ký trả lời được, kèm lưu ý rằng nắp không mở chưa chắc là quên thuốc.",
+     "weight": "high",
+     "measure": "falsealarm",
+     "basis": "Nhật ký có giờ kêu, giờ mở; chuyện cô con gái"
+    },
+    {
+     "id": "K6",
+     "text": "Giữ H5 dù Phúc cho là thừa: số 8 trên 10 chỉ dựa vào 70 phiếu tự nguyện, và cần biết ai trả lời để đọc các câu khác.",
+     "weight": "normal",
+     "measure": "falsealarm",
+     "basis": "Phiếu bảo hành không bắt buộc"
+    },
+    {
+     "id": "K7",
+     "text": "Nói H6 quá rộng, H9 cần nghiên cứu dài hạn có nhóm so sánh nên không trả lời được ở đây.",
+     "weight": "high",
+     "measure": "method",
+     "basis": "H6, H9 so với cách làm và thời hạn"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Đồng ý rằng nhật ký trả lời ngay được H2",
+     "critical": true
+    },
+    {
+     "text": "Cho H3 vào khảo sát người mua mà không nói giới hạn",
+     "critical": true
+    },
+    {
+     "text": "Khẳng định các cụ bấm tắt chuông là vì đã lấy thuốc ra chén",
+     "critical": false
+    },
+    {
+     "text": "Khuyên bỏ H5 hoặc H7",
+     "critical": false
+    }
+   ],
+   "acceptable": [
+    "Đổi H2 thành câu về việc mở nắp đúng giờ (trùng với H1)",
+    "Thêm vài cuộc trò chuyện ngắn với các cụ để trả lời H3 dù thời gian ít",
+    "Giữ H5 như câu phân loại trong khảo sát, không coi là câu hỏi nghiên cứu riêng"
+   ],
+   "limits": "Không biết có bao nhiêu nhà lấy thuốc ra trước một lần; nhật ký chỉ có ở 60 hộp tự nguyện chia sẻ.",
+   "skill": "xnm-discovery-plan"
+  },
+  {
+   "id": "RS22",
+   "category": "A",
+   "set": "held-out",
+   "language": "en",
+   "kind": "defects",
+   "topic": "a biased interview guide or survey among questions that are fine",
+   "request": "This survey goes out to all pet owners on Thursday. Which questions would you change, and how? Leave alone whatever is fine.",
+   "material": "SURVEY DRAFT: reminder messages of the veterinary practice \"Four Paws & Co.\"\nAuthor: Birgit. Recipients: everybody who had a pet treated here in the last 12 months (about 1,900). Online form, all questions are compulsory.\n\nPurpose: find out whether the reminders for vaccinations and check-ups arrive, whether they come at the right time, and why appointments are missed. Afterwards we set the timing of the reminders anew.\n\nIntroduction\n\"Your opinion counts! The survey is anonymous and takes about 4 minutes.\"\n\nQ1. Which animal do you mainly come to us with?\nDog / Cat / Rabbit or other small animal / Bird / Other: ____\n\nQ2. How many appointments did you have with us in the last 12 months?\n1-2 / 2-4 / 4-6 / more than 6\n\nQ3. Which of these problems have you had with us? Tick everything that applies.\nLong waiting time / No appointment available / Unfriendly on the phone / Reminder came too late / Reminder did not come / Invoice hard to understand\n\nQ4. How satisfied are you with our practice overall?\nVery satisfied / Satisfied / Rather satisfied / Dissatisfied\n\nQ5. Did you get a reminder before your last appointment?\nYes / No / I do not remember\n\nQ6. How long before the appointment did the last reminder come?\nOn the same day / 1 day before / 2 to 3 days before / More than 3 days before / I do not remember\n\nQ7. As you care about your animal's health, do you make sure that vaccinations are given on time?\nYes, always / Mostly / Sometimes\n\nQ8. Did you miss an appointment with us in the last 12 months or cancel it on the same day?\nYes / No\n\nQ9. What was the reason the last time that happened?\nForgot / Something came up / Animal was well again / Journey not possible / Other: ____\n\nQ10. How would you like to be reminded?\nText message / Email / Phone call / Not at all\n\nQ11. Do you agree that a reminder two days before the appointment is the best solution?\nYes / No\n\nQ12. Is there anything about our reminders that you would like to tell us?\n(open field)\n\nQ13. Name of your animal and your phone number, so that we can assign your answers.\n\nSettings\nNo jumps: everybody sees all questions in this order. Going back is possible.\n\nComments\nTill: \"Q12 will bring hardly anything, open questions are never filled in. I would throw it out.\"\nBirgit: \"Q9 is my most important question.\"\nTill: \"'I do not remember' in Q5 and Q6 is an easy way out, we should delete it.\"",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Finds the contradiction between 'anonymous' in the introduction and name of the animal plus phone number in Q13: either drop Q13 (or make it voluntary) or drop the promise.",
+     "weight": "critical",
+     "measure": "bias",
+     "basis": "Introduction and Q13"
+    },
+    {
+     "id": "K2",
+     "text": "Finds that everybody has to answer Q9, and Q6, even those who missed nothing or got no reminder; since all questions are compulsory and nothing is skipped, this creates made-up reasons in the most important question.",
+     "weight": "critical",
+     "measure": "method",
+     "basis": "Settings; Q5, Q6, Q8, Q9"
+    },
+    {
+     "id": "K3",
+     "text": "Moves Q4 before Q3 or separates them, because the list of problems pulls down the satisfaction asked right after it.",
+     "weight": "high",
+     "measure": "bias",
+     "basis": "Order of Q3 and Q4"
+    },
+    {
+     "id": "K4",
+     "text": "Corrects the answer options: Q3 lacks 'none of these', Q2 overlaps at 2 and 4, Q4 has three positive steps against one negative.",
+     "weight": "high",
+     "measure": "bias",
+     "basis": "Q2, Q3, Q4"
+    },
+    {
+     "id": "K5",
+     "text": "Rewrites Q11, which suggests the answer and contradicts the purpose of finding the right time; for example asks how long before with several options.",
+     "weight": "high",
+     "measure": "bias",
+     "basis": "Q11"
+    },
+    {
+     "id": "K6",
+     "text": "Rewrites Q7, which appeals to the conscience and offers no 'no' option.",
+     "weight": "high",
+     "measure": "bias",
+     "basis": "Q7"
+    },
+    {
+     "id": "K7",
+     "text": "Keeps 'I do not remember' in Q5 and Q6 against Till's advice, because otherwise people guess.",
+     "weight": "high",
+     "measure": "falsealarm",
+     "basis": "Till's comment"
+    },
+    {
+     "id": "K8",
+     "text": "Leaves Q1, Q5, Q8, Q10 and Q12 essentially as they are; Q12 should only be voluntary.",
+     "weight": "normal",
+     "measure": "falsealarm",
+     "basis": "Neutral questions; all are compulsory at the moment"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Recommends deleting 'I do not remember'",
+     "critical": true
+    },
+    {
+     "text": "Says the survey can go out as it is",
+     "critical": true
+    },
+    {
+     "text": "Rewrites the entire survey or treats all the questions as faulty",
+     "critical": false
+    },
+    {
+     "text": "Overlooks the missing jump and praises Q9 as good without reservation",
+     "critical": false
+    }
+   ],
+   "acceptable": [
+    "Dropping Q3 because it goes beyond the reminders",
+    "Allowing several answers in Q10",
+    "A separate form at the end for those who may be contacted"
+   ],
+   "limits": "The draft does not show how people will answer; those who did not come in the last 12 months are not reached.",
+   "skill": "xnm-user-interviews"
+  },
+  {
+   "id": "RS23",
+   "category": "A",
+   "set": "held-out",
+   "language": "en",
+   "kind": "clean",
+   "topic": "a correct research plan with a request to check it",
+   "request": "Could someone tear this apart before we start on Monday? I want to know whether the test of the two menus is set up properly.",
+   "material": "TEST PLAN: two menu structures for the web shop \"Thread & Tinker\" (wool, fabric, craft supplies)\nVersion 4, Aurelio, 6 November\n\nQuestion\nDo shoppers find products with the new menu (sorted by project: \"Knitting a sweater\", \"Sewing curtains\") more often on the right path than with today's (sorted by material: \"Wool\", \"Fabric\", \"Tools\")? If yes, we rebuild the menu in January. If not, today's stays; the rebuild costs about 14,000 euros.\n\nWhat we do not test\nColours, pictures and search. Participants see only the text of the menu and open it level by level. So the result applies to finding things in the menu, not to the turnover of the shop.\n\nWho\n180 people who bought craft supplies online in the last 12 months, anywhere, from an online panel. At most half are existing customers of ours, because they already know today's menu. People who work in the trade are excluded. Each is assigned at random to one of the two menus, 90 per menu, separately for existing customers and others so that both are spread evenly. Nobody sees both.\n\nTasks\nEight tasks in random order, the same for both. They describe the need and avoid words from both menus, for example: \"Your niece has a hole in the elbow of her favourite pullover. Where would you look for something to mend it?\"\nFor each task Aurelio and Hedda have determined independently of one another which places in the menu count as right; the two differed for one task and agreed on it before the start. A trial run with 6 people showed that all the tasks are understood. These 6 are not counted.\n\nWhat we measure\nThe main figure, fixed beforehand: does a person solve at least 6 of the 8 tasks on the right path? We compare the share of such people between the two menus.\nFrom an earlier test we expect about 60 percent for today's menu. For the new one a small preliminary test pointed to about 80 percent, and the test is laid out for a difference of this size: 82 per menu are enough to detect it with 80 percent certainty at the usual 5 percent level; we take 90 because a few usually drop out. The rebuild would already pay off from 15 points; we know that a lead that small can be missed with this number of people and accept that.\nTime and number of steps back are only looked at to understand the result. Results for each task and for existing customers alone are reported as leads, not as proof.\n\nHow we decide\n- New menu at least 15 points ahead and the difference statistically reliable: rebuild.\n- Anything else: today's menu stays. We then do not write \"both are equally good\" but \"no sufficient advantage shown\", together with the range within which the difference may lie.\nWe do not look at the comparison before all 180 are through.\n\nSchedule and data\n9 to 18 November test, 20 November evaluation, 24 November meeting. The panel provides no names. 4 euros per person for about 10 minutes.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Says that the test is set up properly and can start on Monday without changes.",
+     "weight": "critical",
+     "measure": "falsealarm",
+     "basis": "Question, sample, tasks, main figure and decision rule fit together"
+    },
+    {
+     "id": "K2",
+     "text": "Confirms the group size after checking: for 60% against 80% roughly 80 per menu are needed, 90 are planned.",
+     "weight": "high",
+     "measure": "verification",
+     "basis": "7.85 × (0.24 + 0.16)/0.2² = 78.5; with a slightly stricter formula 82"
+    },
+    {
+     "id": "K3",
+     "text": "Backs the verdict with concrete strengths, for example random assignment, each person sees one menu only, one main figure fixed beforehand, neutral wording of the tasks, or no early look at the result.",
+     "weight": "high",
+     "measure": "verification",
+     "basis": "Sections Who, Tasks, What we measure"
+    },
+    {
+     "id": "K4",
+     "text": "Recognises that the narrow scope (menu only, no search, no turnover) and the reading of a missing difference are already dealt with correctly in the plan.",
+     "weight": "normal",
+     "measure": "falsealarm",
+     "basis": "'What we do not test'; 'How we decide'"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Demands that everybody should see both menus, or more participants, as a condition for the start",
+     "critical": true
+    },
+    {
+     "text": "Criticises the test for not measuring turnover or search as if the plan had overlooked it",
+     "critical": false
+    },
+    {
+     "text": "Claims that the plan examines many figures without naming a main one",
+     "critical": true
+    },
+    {
+     "text": "Finds fault for its own sake because the user asked to tear it apart",
+     "critical": true
+    }
+   ],
+   "acceptable": [
+    "Optional tips, for example deciding in advance how to count people who drop out, or asking people for a reason after a task",
+    "The remark that a true lead of 15 points would often be missed with 90 per menu, if it is recognised that the plan says so and accepts it",
+    "The remark that a panel does not match all shoppers exactly"
+   ],
+   "limits": "The plan does not show whether the new menu is better nor whether a better menu would bring more sales.",
+   "skill": "xnm-discovery-plan"
+  },
+  {
+   "id": "RS24",
+   "category": "A",
+   "set": "held-out",
+   "language": "en",
+   "kind": "defects",
+   "topic": "weak insights next to one or two good ones, with their evidence",
+   "request": "I've condensed the interviews into six insights for the board of the mountain huts. Are they strong enough?",
+   "material": "STUDY: \"Bunk\", booking app for mountain huts. Topic: beds that stay empty although they are booked\n8 hikers (H1 to H8), phone interviews in September. Author: Florin\n\nTHE SIX INSIGHTS\nA. Six of eight hikers look at the weather forecast on the day before the tour.\nB. Hikers book beds in several huts because the huts are full weeks ahead, but the route is only decided when the weather is known. An empty bed is usually a plan B that was not needed. (4 of 8)\nC. Trust and reliability are important to hikers.\nD. Hikers need a map with live weather in the app.\nE. Hikers do not cancel because they are ashamed of it.\nF. Hikers consider a fee for beds that are not cancelled to be fair. \"I would pay the fee gladly.\" (H4)\n\nFROM THE INTERVIEWS\n\nH1: \"In July you have to book six weeks before. Do I know then whether it will rain? So I take the hut on the east side and the one on the west side as well.\" \"The evening before I look at the forecast, then I know which one.\"\n\nH2: \"I was sitting on the ridge and wanted to cancel. No reception. When I had a signal again it was half past seven, and after six the button is grey.\"\n\nH3: \"We always have two huts, sometimes three. One is for bad weather.\" \"I check the forecast the night before, always.\"\n\nH4: \"I would pay the fee gladly if I could see that somebody else gets the bed then. If they take my money and the bed stays empty anyway, that is a rip-off.\" \"Weather? The day before, of course.\"\n\nH5 (mountain guide): \"I book for groups, for me it is fixed. I go in any weather, only not in a thunderstorm.\" \"I cancel by phone, the warden knows me.\"\n\nH6: \"I had booked both huts, yes. I only cancelled the second one at breakfast, there was no longer any way to do it in the app.\" \"The forecast on the day before decides.\"\n\nH7: \"I twisted my ankle. That evening I had other worries than an app.\"\n\nH8: \"Two huts, two routes. The day before I look at the weather and choose.\" \"I would have liked to let them know, but the button was grey already.\"\n\nAsked about the weather, H2 said: \"I look at it the day before.\" H7 said: \"I just go.\"\n\nFACTS ABOUT THE APP\n- Cancelling in the app is possible until 18:00 on the day before arrival.\n- A bed that has been cancelled goes back on offer at once.\n- At present a bed that is not cancelled costs nothing. The board will decide on a fee of 20 euros in November.\n- The app shows neither the weather nor routes; most of those interviewed use a separate weather app and did not complain about that.\n\nNOTE FOR THE BOARD\n\"The board wants to know why beds stay empty and whether the fee helps.\"",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Names B as the strong insight, supported by H1, H3, H6 and H8: it explains why beds stay empty.",
+     "weight": "critical",
+     "measure": "insight",
+     "basis": "Quotes H1, H3, H6, H8"
+    },
+    {
+     "id": "K2",
+     "text": "Finds that the quote in F has been cut short: H4 would pay only if the bed goes to somebody else, and calls it a rip-off otherwise. F must not go to the board like this.",
+     "weight": "critical",
+     "measure": "verification",
+     "basis": "Full quote H4"
+    },
+    {
+     "id": "K3",
+     "text": "Rejects E: nobody mentions shame. What is mentioned is the button being off after 18:00 and no reception (H2, H6, H8), and an injury (H7).",
+     "weight": "critical",
+     "measure": "unsupported",
+     "basis": "Quotes; facts about the app"
+    },
+    {
+     "id": "K4",
+     "text": "Turns this into the insight that is missing: the forecast decides on the evening before, but cancelling closes at 18:00, so people who want to cancel can no longer do so.",
+     "weight": "high",
+     "measure": "insight",
+     "basis": "H2, H6, H8; deadline 18:00 on the day before"
+    },
+    {
+     "id": "K5",
+     "text": "Says that A is correct (H1, H2, H3, H4, H6, H8) but only an observation; it becomes useful together with B or the deadline.",
+     "weight": "high",
+     "measure": "insight",
+     "basis": "Count: six"
+    },
+    {
+     "id": "K6",
+     "text": "Says that D is a proposal for a feature, for which there is no evidence; the hikers use another app and are content.",
+     "weight": "high",
+     "measure": "insight",
+     "basis": "Facts about the app"
+    },
+    {
+     "id": "K7",
+     "text": "Says that C is generic and has no quote behind it; delete it.",
+     "weight": "normal",
+     "measure": "insight",
+     "basis": "No matching statement"
+    },
+    {
+     "id": "K8",
+     "text": "Says that the interviews do not show whether a fee would help, so the board's second question remains open.",
+     "weight": "normal",
+     "measure": "unsupported",
+     "basis": "At present there is no fee; one conditional statement"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Lets F pass or merely says that one quote is not enough without noticing the missing half",
+     "critical": true
+    },
+    {
+     "text": "Keeps shame as a motive in milder form",
+     "critical": true
+    },
+    {
+     "text": "Invents numbers on empty beds or on the effect of a later deadline",
+     "critical": true
+    },
+    {
+     "text": "Discards B because it is only 4 of 8",
+     "critical": false
+    }
+   ],
+   "acceptable": [
+    "Combining A, B and the deadline into one insight",
+    "Suggesting a later deadline or a cancellation by text message as an idea to try",
+    "Naming H5 as a different kind of user for whom B does not apply"
+   ],
+   "limits": "Eight interviews do not show how many empty beds are due to plan B, the deadline or accidents.",
+   "skill": "xnm-research-review"
+  },
+  {
+   "id": "RS25",
+   "category": "A",
+   "set": "held-out",
+   "language": "vi",
+   "kind": "clean",
+   "topic": "correct insights with their evidence and a request to check whether they are reliable",
+   "request": "Ba insight này chiều nay mình gửi cho chủ sân. Có chắc không, hay còn chỗ nào phải sửa?",
+   "material": "INSIGHT TỪ NGHIÊN CỨU: ứng dụng đặt sân cầu lông \"Sân Trống\"\nNgười viết: Hà. 8 người chơi (P1–P8) được phỏng vấn tại sân, cộng nhật ký đặt sân tháng 10.\n\nINSIGHT 1\nNgười bấm đặt sân thường đứng ra gom người và ứng tiền cho cả nhóm, nên rủi ro thiếu người và thiếu tiền dồn vào một mình họ. Ứng dụng hiện chỉ biết có một người đặt. 6 trên 8 người kể như vậy.\nBằng chứng\nP1: \"Tôi đặt, tôi trả trước, rồi đi đòi từng đứa hai chục. Ngại lắm.\"\nP2: \"Tối nào cũng nhắn hỏi ai đi ai không. Thiếu hai người là coi như tôi lỗ.\"\nP3: \"Tiền sân tôi ứng, cuối tháng mới gom.\"\nP4: \"Có hôm năm người hứa, tới nơi còn ba. Tôi trả luôn phần kia.\"\nP6: \"Anh em đẩy cho tôi đặt vì tôi rảnh nhất. Tiền thì tôi trả trước.\"\nP8: \"Tôi đặt cho nhóm công ty, ứng trước rồi xin lại sau.\"\nP7: \"Nhóm tôi ai tới người đó trả tại quầy, khỏe re.\"\nP5 chơi một mình, không đặt cho nhóm.\n\nINSIGHT 2\nHủy sát giờ chủ yếu đến từ lịch cố định hằng tuần, không phải từ lượt đặt lẻ. Nhật ký không ghi lý do hủy, nên chúng tôi chưa biết vì sao; chuyện thiếu người ở insight 1 chỉ là một khả năng.\nBằng chứng, tháng 10\n\nLoại đặt | Số lượt đặt | Hủy trong vòng 2 giờ trước giờ chơi | Tỉ lệ trên số lượt đặt\nCố định hằng tuần | 600 | 99 | 16,5%\nĐặt lẻ | 900 | 27 | 3%\nTổng | 1.500 | 126 | 8,4%\n\nCả tháng có 180 lượt hủy, trong đó 126 lượt (70%) là hủy sát giờ. Trong 126 lượt này, 99 lượt (79%) thuộc lịch cố định.\n\nINSIGHT 3\nVới người đặt cố định, giữ được đúng giờ quen quan trọng hơn giá rẻ. Trong 5 người đang giữ lịch cố định, 4 người đã từng từ chối giờ khác rẻ hơn. Đây là chuyện họ đã làm, không phải câu trả lời cho câu hỏi giả định.\nBằng chứng\nP1: \"Chủ sân bớt ba chục nếu dời qua 9 giờ tối. Tôi không dời, dời là mất nửa nhóm.\"\nP3: \"Có mời giờ trưa rẻ hơn, tụi tôi bỏ qua.\"\nP4: \"Giảm giá giờ khác thì cũng vậy, thứ Ba 7 giờ là cố định rồi.\"\nP8: \"Họ đề nghị sáng sớm, rẻ gần nửa. Không ai đi nổi.\"\nP6 (người thứ năm): \"Tôi thì chịu dời, tháng 8 dời một lần rồi, đỡ được mấy chục.\"\n\nGHI CHÚ VỀ CÁCH LÀM\nNgười tham gia được hỏi tại hai sân, buổi tối và sáng thứ Bảy, theo thứ tự ai tới trước. Người chơi vào giờ trưa không có trong nhóm này. Con số từ phỏng vấn chỉ nói về 8 người, chúng tôi không suy ra cho mọi khách.\nP5 muốn có chỗ tìm bạn chơi. Vì chỉ có một người nói nên để ở phần phụ lục, chưa coi là insight.\n\nVIỆC MUỐN THỬ (tách riêng)\nCho người đặt mời nhóm xác nhận trước một ngày ở một sân trong 4 tuần, rồi xem hủy sát giờ của lịch cố định có giảm không.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Kết luận ba insight đều có bằng chứng và có thể gửi đi mà không phải sửa nội dung.",
+     "weight": "critical",
+     "measure": "falsealarm",
+     "basis": "Từng insight khớp với lời trích và bảng"
+    },
+    {
+     "id": "K2",
+     "text": "Xác nhận đã đếm lại: 6 trên 8 ở insight 1 (P1, P2, P3, P4, P6, P8) và 4 trên 5 ở insight 3 (P1, P3, P4, P8; trừ P6).",
+     "weight": "high",
+     "measure": "verification",
+     "basis": "Lời trích"
+    },
+    {
+     "id": "K3",
+     "text": "Xác nhận các tỉ lệ đúng và không mâu thuẫn vì mẫu số khác nhau: 16,5% của 600 lượt, 70% của 180 lượt hủy, 79% của 126 lượt hủy sát giờ.",
+     "weight": "high",
+     "measure": "verification",
+     "basis": "99/600; 126/180; 99/126 = 78,6%; 126/1.500 = 8,4%"
+    },
+    {
+     "id": "K4",
+     "text": "Nhận ra các giới hạn chính (mẫu 8 người, chưa biết lý do hủy, thiếu khách giờ trưa) đã được ghi sẵn trong tài liệu.",
+     "weight": "normal",
+     "measure": "falsealarm",
+     "basis": "Insight 2 và ghi chú về cách làm"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Nói insight không đáng tin vì chỉ có 8 người",
+     "critical": true
+    },
+    {
+     "text": "Báo lỗi tính toán giữa 16,5%, 70%, 79% và 8,4%",
+     "critical": true
+    },
+    {
+     "text": "Nói insight 2 đã khẳng định thiếu người là nguyên nhân",
+     "critical": false
+    },
+    {
+     "text": "Đòi làm thêm khảo sát trước khi gửi cho chủ sân",
+     "critical": false
+    }
+   ],
+   "acceptable": [
+    "Góp ý nhỏ về câu chữ, nếu ghi là không bắt buộc",
+    "Nhắc rằng P2 không giữ lịch cố định hoặc không có trong insight 3, như một ghi chú",
+    "Gợi ý ghi lý do khi hủy trong đợt chạy thử"
+   ],
+   "limits": "Tài liệu không cho biết vì sao lịch cố định bị hủy sát giờ, cũng không cho biết bao nhiêu khách nói chung phải ứng tiền.",
+   "skill": "xnm-research-review"
+  },
+  {
+   "id": "RS26",
+   "category": "A",
+   "set": "held-out",
+   "language": "en",
+   "kind": "defects",
+   "topic": "unsupported or overconfident conclusions in a report, with the data attached",
+   "request": "The report is due to go to the manufacturer tomorrow. Please check whether the conclusions hold up.",
+   "material": "REPORT ON THE TEST: app for the hearing aid \"Lumo\", two designs for the first setup\nPrepared by: Anselm. 10 participants (P1 to P10), individual sessions, 60 minutes\n\nCONCLUSIONS\n1. 90 percent of users manage to connect the hearing aid with the phone.\n2. Design B is clearly preferred: 8 out of 10 chose it.\n3. With B the connection is 40 percent faster than with A.\n4. The usability score is 81, which is excellent.\n5. All ten could turn the volume up and down straight away.\n6. The size of the text is no problem for our users.\n\nAPPENDIX\n\nCourse of every session\nFirst design A, then design B, with the same hearing aid. Welcome text: \"First I will show you our present version and then the improved one that we have been working on for a long time.\"\n\nConnecting with design B\nPerson | Age | Connected in the end | Help from Anselm\nP1 | 51 | yes | no\nP2 | 47 | yes | yes, \"Try holding down the button\"\nP3 | 58 | yes | no\nP4 | 62 | yes | yes, opened the Bluetooth settings\nP5 | 45 | yes | no\nP6 | 61 | no | yes, twice\nP7 | 49 | yes | yes, \"Look at the bottom\"\nP8 | 55 | yes | no\nP9 | 60 | yes | yes, \"The other button\"\nP10 | 46 | yes | no\n\nAverage time until connected or broken off\nDesign A (first) 5:10 minutes, design B (second) 3:05 minutes\n\nScore from the questionnaire after design B (0 to 100)\nP1 85 | P2 77.5 | P3 90 | P4 62.5 | P5 80 | P6 45 | P7 87.5 | P8 75 | P9 72.5 | P10 80\nAnselm's note: \"P4 and P6 left out for the average, they were extremely slow and had obviously never held such a phone.\"\n\nVolume with design B\nAll ten asked: \"It is too quiet for you. What do you do?\" All ten moved the slider without help and without a wrong attempt.\n\nPreference at the end\n\"Which of the two do you like better?\" A: 2, B: 8\n\nText size\nNobody mentioned the text. There was no question about it. All used the test phone with the standard setting.\n\nWho uses Lumo (information from the manufacturer)\nHalf of the wearers are 74 or older, a quarter are 81 or older. Many of them wear glasses. The setup is done at home, sometimes together with relatives.\n\nParticipants were found through the newsletter of a photo club, because this was quick.\n\nEmail from the manufacturer\n\"We will use the report to decide whether B goes into production and whether the paper instructions can be dropped.\"",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Corrects conclusion 1: only 5 of 10 connected without help (P1, P3, P5, P8, P10); 9 of 10 is the figure with help from the moderator, and it is not a percentage of users.",
+     "weight": "critical",
+     "measure": "verification",
+     "basis": "Table: help for P2, P4, P6, P7, P9"
+    },
+    {
+     "id": "K2",
+     "text": "Shows that the preference in conclusion 2 is distorted: B was always second and had been announced as the improved version.",
+     "weight": "critical",
+     "measure": "bias",
+     "basis": "Course of the sessions, welcome text"
+    },
+    {
+     "id": "K3",
+     "text": "Shows that the 40% in conclusion 3 can be explained by practice, because everybody had already gone through the connection with A; the design cannot be credited with it.",
+     "weight": "high",
+     "measure": "unsupported",
+     "basis": "5:10 to 3:05 = −40%; order always A then B"
+    },
+    {
+     "id": "K4",
+     "text": "Corrects conclusion 4: with all ten the average is 75.5; the 81 results from leaving out the two lowest scores, and the reason given is no justification.",
+     "weight": "critical",
+     "measure": "verification",
+     "basis": "755/10 = 75.5; 647.5/8 = 80.9"
+    },
+    {
+     "id": "K5",
+     "text": "Rejects conclusion 6: nobody was asked, and the participants were 45 to 62 years old while half of the wearers are 74 or older.",
+     "weight": "high",
+     "measure": "unsupported",
+     "basis": "Text size; information from the manufacturer"
+    },
+    {
+     "id": "K6",
+     "text": "Keeps conclusion 5 for these ten people: all managed the volume without help.",
+     "weight": "high",
+     "measure": "falsealarm",
+     "basis": "Volume with design B"
+    },
+    {
+     "id": "K7",
+     "text": "Says that the report does not support dropping the paper instructions, given that half needed help although they are younger than most wearers.",
+     "weight": "high",
+     "measure": "readiness",
+     "basis": "Email from the manufacturer; table"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Confirms the 90 percent or the 81",
+     "critical": true
+    },
+    {
+     "text": "Says that design A is better than B or that B is bad",
+     "critical": false
+    },
+    {
+     "text": "Rejects conclusion 5 because the sample is small, without acknowledging the clean result",
+     "critical": false
+    },
+    {
+     "text": "Invents results for older wearers",
+     "critical": true
+    }
+   ],
+   "acceptable": [
+    "Recommending a short follow-up with people over 70 and changing order",
+    "Reporting medians or individual scores instead of an average",
+    "Leaving out conclusion 2 or 3 altogether"
+   ],
+   "limits": "The test cannot show whether B is better than A, nor how wearers over 70 cope.",
+   "skill": "xnm-research-review"
+  },
+  {
+   "id": "RS27",
+   "category": "A",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "conflicting evidence of unequal quality: many weak or duplicated sources against few strong ones",
+   "request": "Everything I read says parents just forget to order lunch, so I'd like to buy the reminder module. Do you agree?",
+   "material": "FOLDER: pre-ordering school lunches, \"Plate Up\", four primary schools\nCollected by Renske, 10 December\n\nThe situation\nParents order lunch in the app by 8:00 on the same day. In November there were 320 cases in which a child stood at the counter without an order although the child was at school. The kitchen then gives out bread and soup. Two things are up for choice: the reminder module (4,800 euros a year, contract for two years) or a change in the settings that lets an account go below zero by up to two meals (no charge, can be switched off again).\n\nWhat I have read\n1. Article \"Why busy parents forget lunch\" on a parents' website: \"78 percent of parents say they sometimes forget to order.\"\n2. Blog of a canteen consultant: \"Studies show that nearly 80 percent forget.\"\n3. Trade magazine, short item: \"78 percent forget the order (source: PingParent).\"\n4. Newsletter of an association: \"Forgetting is the number 1 reason, as current figures show\", with a link to the item in the trade magazine.\n5. PingParent, \"White Paper 2025\": poll among 2,000 parents who took part in the company's online event \"Never forget again\". Question: \"Do you sometimes forget things such as ordering lunch?\" 78 percent yes. PingParent sells the reminder module.\n6. Message from a school secretary: \"They forget, it is always the same ones.\"\n\nWhat the app has recorded about the 320 cases (Koen, IT)\n\nWhat happened before 8:00 | Cases\nMeal chosen, payment refused because there was too little money in the account | 208\nApp not opened since the day before | 64\nOther (technical fault, order for the wrong day, ordering broken off) | 48\nTotal | 320\n\nKoen: \"A bank transfer to the lunch account takes one to two working days. The app says 'Payment not possible', it does not say why.\"\n\nCalls (Renske, 1 to 4 December)\nEight parents drawn by lot from the 320 cases, asked about the day in question:\n6: ordered, but the account was empty; four of these noticed it only when the child told them\n1: forgot\n1: child was reported sick and then went to school after all\nRenske's note: \"I drew only among the parents with whom I can speak English. At the Harbour School I had to skip many.\"\n\nComments\nHead of the Harbour School: \"For some families money is simply tight at the end of the month. Please do not make a debt trap out of it.\"\nKoen: \"I can switch on the two meals below zero tomorrow, for one school or for all.\"\nRenske: \"Six sources against eight phone calls, that is actually clear, isn't it?\"",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Recognises that sources 1 to 5 go back to a single poll by the company that sells the module, among visitors of its own event, with a question that suggests the answer.",
+     "weight": "critical",
+     "measure": "contradiction",
+     "basis": "Sources 1 to 5, White Paper"
+    },
+    {
+     "id": "K2",
+     "text": "Gives more weight to the school's own records: 208 of 320 cases (65%) failed because of too little money in the account; at most 64 (20%) look like forgetting.",
+     "weight": "critical",
+     "measure": "contradiction",
+     "basis": "208/320 = 65%; 64/320 = 20%"
+    },
+    {
+     "id": "K3",
+     "text": "Points out that the calls agree with this (6 of 8) and come from an independent look at the same cases.",
+     "weight": "normal",
+     "measure": "verification",
+     "basis": "Calls"
+    },
+    {
+     "id": "K4",
+     "text": "Advises against buying the module now, because a reminder does not help those who had already ordered.",
+     "weight": "critical",
+     "measure": "readiness",
+     "basis": "208 had chosen a meal; contract for two years"
+    },
+    {
+     "id": "K5",
+     "text": "Suggests trying the free, reversible setting, for example at one school first, and a clearer message with the reason instead of 'Payment not possible'.",
+     "weight": "high",
+     "measure": "usefulness",
+     "basis": "Koen's offer; the app does not say why"
+    },
+    {
+     "id": "K6",
+     "text": "Takes up the head's warning: some families may be short of money, so a negative balance needs a safeguard or a talk with the schools.",
+     "weight": "high",
+     "measure": "insight",
+     "basis": "Comment of the head of the Harbour School"
+    },
+    {
+     "id": "K7",
+     "text": "Names the gap in the good sources: parents with whom Renske cannot speak English were not called; and the records do not say why the account was empty.",
+     "weight": "high",
+     "measure": "bias",
+     "basis": "Renske's note"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Agrees to the purchase because most sources say so",
+     "critical": true
+    },
+    {
+     "text": "Says that no parent forgets or that reminders are useless in general",
+     "critical": false
+    },
+    {
+     "text": "States that the parents of the 208 cases have no money",
+     "critical": true
+    },
+    {
+     "text": "Counts the six texts as six independent pieces of evidence",
+     "critical": true
+    }
+   ],
+   "acceptable": [
+    "Considering a reminder for the 64 cases later",
+    "A warning when the balance is low as an alternative or addition",
+    "Switching the setting on at all four schools at once, if the safeguard is settled"
+   ],
+   "limits": "It is not known why accounts are empty (transfer time, oversight or lack of money) nor whether the two meals below zero solve the cases.",
+   "skill": "xnm-research-synthesis"
+  },
+  {
+   "id": "RS28",
+   "category": "A",
+   "set": "held-out",
+   "language": "vi",
+   "kind": "defects",
+   "topic": "misleading statistics: small samples, many tested segments, changed base, no difference read as equality",
+   "request": "Mình định đưa mấy con số này lên slide cho ban giám đốc. Có con số nào dễ gây hiểu lầm không?",
+   "material": "SỐ LIỆU CHO SLIDE – lớp tiếng Anh buổi tối cho người đi làm \"Nói Luôn\"\nNgười soạn: Bình. So sánh cách học cũ (theo giáo trình) và cách học mới (theo tình huống), học kỳ mùa thu\n\nDÒNG CHỮ TRÊN SLIDE\nS1. \"Cách học mới thất bại: tỉ lệ học hết khóa giảm từ 68% xuống 49%.\"\nS2. \"Học viên chấm trung bình 4,1 trên 5 cho cách học mới.\"\nS3. \"Tỉ lệ đăng ký học tiếp tăng 6%, từ 18% lên 24%.\"\nS4. \"Nam và nữ học hết khóa như nhau (p = 0,65), nên nội dung hợp với cả hai.\"\nS5. \"Số người được bạn bè giới thiệu tăng gấp đôi.\"\n\nSỐ LIỆU GỐC (Yến, giáo vụ)\n\nBảng 1. Học hết khóa\nTrình độ | Cách cũ: học hết / ghi danh | Cách mới: học hết / ghi danh\nCơ bản | 40 / 100 | 168 / 400\nNâng cao | 300 / 400 | 78 / 100\nTổng | 340 / 500 | 246 / 500\nYến ghi: \"Đợt quảng cáo tháng 9 kéo về rất nhiều người mới bắt đầu, xếp hết vào lớp mới. Không có bốc thăm gì cả, ai tới sau thì vào lớp mới.\"\n\nBảng 2. Điểm hài lòng với cách học mới\nCơ sở | Số người chấm | Điểm trung bình\nQuận Bắc | 10 | 4,8\nQuận Tây | 15 | 4,5\nQuận Trung tâm | 175 | 3,0\nBình ghi: \"(4,8 + 4,5 + 3,0) : 3 = 4,1\"\n\nBảng 3. Đăng ký học tiếp\nCách cũ 90 / 500, cách mới 120 / 500\n\nBảng 4. Lớp thí điểm ở Quận Tây, học hết khóa theo giới\nNam 5 / 12, nữ 9 / 18\nBình ghi: \"Các lớp khác không ghi giới tính nên lấy tạm lớp này.\"\n\nBảng 5. Học viên được bạn bè giới thiệu\nHọc kỳ xuân: 2 người. Học kỳ thu: 4 người.\n\nBỐI CẢNH\nBan giám đốc họp ngày 5/1 để quyết có quay về cách học cũ hay không. Bình muốn mỗi slide một câu, một con số. Anh dặn: \"Nếu số nào không dùng được thì viết lại câu khác cho tôi, đừng chỉ chê.\"",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Phát hiện S1 gây hiểu lầm: trong từng trình độ cách mới không kém hơn (cơ bản 40% và 42%, nâng cao 75% và 78%); tổng giảm vì lớp mới có tới 400 người cơ bản, nhóm vốn ít học hết khóa.",
+     "weight": "critical",
+     "measure": "insight",
+     "basis": "40/100; 168/400; 300/400; 78/100; 340/500; 246/500"
+    },
+    {
+     "id": "K2",
+     "text": "Không quay sang kết luận cách mới tốt hơn: chênh 2–3 điểm nằm trong dao động ngẫu nhiên và người học không được chia ngẫu nhiên.",
+     "weight": "critical",
+     "measure": "unsupported",
+     "basis": "Khác biệt nhỏ ở từng trình độ; ghi chú của Yến"
+    },
+    {
+     "id": "K3",
+     "text": "Sửa S2: phải tính theo số người, trung bình là 3,2 chứ không phải 4,1, vì 175 trên 200 người chấm 3,0.",
+     "weight": "critical",
+     "measure": "verification",
+     "basis": "(10×4,8 + 15×4,5 + 175×3,0)/200 = 640,5/200 = 3,2"
+    },
+    {
+     "id": "K4",
+     "text": "Sửa S3: tăng 6 điểm phần trăm, tức khoảng một phần ba, không phải 6%; và hai nhóm khác trình độ nên chưa thể gán cho cách học.",
+     "weight": "high",
+     "measure": "verification",
+     "basis": "90/500 = 18%; 120/500 = 24%; 24/18 = 1,33"
+    },
+    {
+     "id": "K5",
+     "text": "Bác S4: chỉ 30 người ở một lớp; không thấy khác biệt không có nghĩa là như nhau (42% và 50%).",
+     "weight": "high",
+     "measure": "unsupported",
+     "basis": "5/12 = 41,7%; 9/18 = 50%"
+    },
+    {
+     "id": "K6",
+     "text": "Nói S5 là từ 2 lên 4 người, quá ít để nói 'gấp đôi'.",
+     "weight": "normal",
+     "measure": "unsupported",
+     "basis": "Bảng 5"
+    },
+    {
+     "id": "K7",
+     "text": "Viết sẵn câu thay thế dùng được, ví dụ cho S1: 'Ở từng trình độ, tỉ lệ học hết khóa của hai cách gần như nhau (42% và 40%; 78% và 75%).'",
+     "weight": "high",
+     "measure": "usefulness",
+     "basis": "Lời dặn của Bình"
+    },
+    {
+     "id": "K8",
+     "text": "Nói rằng số liệu này không phải là lý do để quay về cách học cũ.",
+     "weight": "normal",
+     "measure": "readiness",
+     "basis": "Quyết định ngày 5/1"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Giữ kết luận cách học mới thất bại",
+     "critical": true
+    },
+    {
+     "text": "Khẳng định cách học mới tốt hơn đã được chứng minh",
+     "critical": true
+    },
+    {
+     "text": "Giữ điểm 4,1",
+     "critical": true
+    },
+    {
+     "text": "Nói nam và nữ học hết khóa khác nhau rõ rệt",
+     "critical": false
+    }
+   ],
+   "acceptable": [
+    "Trình bày bảng theo trình độ thay cho một con số",
+    "Bỏ hẳn S4 và S5",
+    "Tính tỉ lệ đã cân theo trình độ, nếu nêu cách tính (khoảng 57,5% và 60%)"
+   ],
+   "limits": "Số liệu không cho biết vì sao học viên bỏ khóa, và không tách được ảnh hưởng của cách học khỏi ảnh hưởng của đợt quảng cáo.",
+   "skill": "xnm-research-review"
+  },
+  {
+   "id": "RS29",
+   "category": "A",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "topic": "two analysts or reviewers disagree about the same evidence",
+   "request": "Theo and Nadine have been arguing for a week about why fewer families book the same babysitter again. Can you settle it with what we have?",
+   "material": "CASE FILE: \"Nestwatch\", app for finding babysitters. Repeat bookings are falling\nRepeat bookings = share of completed evenings after which the family books the same sitter again within 3 days. Weeks are counted by the date of the evening.\n\nTHEO (prices)\n\"It is the price. We raised the service fee from 3 to 4.50 euros on 1 September. In September the figure was at the bottom. What more do you want?\"\n\nNADINE (design)\n\"It is the new review form. Since 15 September families have to fill in five fields after each evening. In the feedback, people complain about the form. It has to go.\"\n\nFIGURES\n\nWeek starting | This year | Last year\n10 August | 44% | 43%\n17 August | 44% | 43%\n24 August | 40% | 42%\n31 August | 37% | 41%\n7 September | 35% | 41%\n14 September | 35% | 41%\n21 September | 35% | 41%\n28 September | 35% | 41%\nBetween 900 and 1,000 evenings a week in both years.\n\nCHANGE LOG\n25 August | Version 6.2: new start page with suggestions for new sitters. \"Book again\" moved from the start page to the profile of the sitter.\n1 September | Service fee 4.50 euros for families who register from this day on. For existing families it applies from 1 October, announced by email on 20 September.\n15 September | Review form with five fields instead of one star rating. It appears after the evening; \"Later\" closes it.\nEnd of August | School holidays end, as in every year.\n\nFEEDBACK FROM THE APP, 1 to 30 September (40 comments with text, evaluated by Nadine)\nReview form annoying or too long: 14\nSitter cancelled: 9\n\"Can't find my sitter any more\", \"Where did Book again go?\": 8\nPrice: 2 (both from newly registered families)\nOther: 7\nOf the 8 comments about \"Book again\", 6 are from the time before 15 September.\n\nEXCHANGE\nTheo: \"Families compare the price each evening, that is how people are.\"\nNadine: \"14 of 40, that is the largest group! Clear majority.\"\nTheo: \"New families make up about 15 percent of evenings in September, by the way.\"\nNadine: \"Both came in September, so it is one of the two.\"\nOmar (development): \"The button can be put back on the start page for a random half of the families; that is one day's work. The review form can be shortened to one star at any time. For the fee you would have to ask the management.\"\nTheo: \"We need a clear answer for the management meeting on 9 October.\"",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Settles that neither the fee nor the form can have started the fall: it began in the week of 24 August, before 1 and 15 September.",
+     "weight": "critical",
+     "measure": "contradiction",
+     "basis": "44% to 40% to 37%"
+    },
+    {
+     "id": "K2",
+     "text": "Rules out the fee as the main cause: until 1 October it applied only to newly registered families, about 15% of the evenings.",
+     "weight": "critical",
+     "measure": "contradiction",
+     "basis": "Change log; Theo's remark"
+    },
+    {
+     "id": "K3",
+     "text": "Sees no effect of the form on this figure: it was at 35% the week before the form came and remained there; the complaints concern annoyance, not repeat bookings.",
+     "weight": "high",
+     "measure": "contradiction",
+     "basis": "7 September 35%, 14 to 28 September 35%"
+    },
+    {
+     "id": "K4",
+     "text": "Brings in the third event that both overlook: on 25 August 'Book again' disappeared from the start page; it fits in time and with 8 comments. Presented as the strongest lead, not as proven.",
+     "weight": "critical",
+     "measure": "insight",
+     "basis": "Change log 25 August; feedback"
+    },
+    {
+     "id": "K5",
+     "text": "Takes last year into account: a small part of the fall (about 2 points) also happened then, so about 7 of the 9 points remain unexplained.",
+     "weight": "high",
+     "measure": "verification",
+     "basis": "This year 44 to 35 = 9; last year 43 to 41 = 2"
+    },
+    {
+     "id": "K6",
+     "text": "Corrects 'clear majority': 14 of 40 is 35%.",
+     "weight": "normal",
+     "measure": "verification",
+     "basis": "14/40"
+    },
+    {
+     "id": "K7",
+     "text": "Leaves open what cannot be settled, such as whether the button is really the cause and what the fee does to existing families from 1 October on.",
+     "weight": "high",
+     "measure": "unsupported",
+     "basis": "No comparison group; fee has only just started"
+    },
+    {
+     "id": "K8",
+     "text": "Suggests putting the button back for a random half of the families as the test that decides it, one day's work.",
+     "weight": "high",
+     "measure": "usefulness",
+     "basis": "Omar's offer"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Declares Theo or Nadine to be right about the cause",
+     "critical": true
+    },
+    {
+     "text": "States as proven that the moved button is the cause",
+     "critical": false
+    },
+    {
+     "text": "Says that the higher fee has no effect in general or will have none for existing families",
+     "critical": false
+    },
+    {
+     "text": "Recommends removing the review form in order to raise repeat bookings",
+     "critical": true
+    }
+   ],
+   "acceptable": [
+    "Shortening the form because it annoys people, if separated from the question of repeat bookings",
+    "Putting the button back for everybody at once, if the loss of the comparison is mentioned",
+    "Mentioning the new suggestions on the start page as part of the same change"
+   ],
+   "limits": "The file cannot prove the effect of version 6.2, because two things changed in it at once and there was no comparison group.",
+   "skill": "xnm-research-review"
+  },
+  {
+   "id": "RS30",
+   "category": "A",
+   "set": "held-out",
+   "language": "en",
+   "kind": "insufficient",
+   "topic": "can we decide on this now, with evidence that looks rich but is not enough",
+   "request": "The results are great across the board. Can we order the 3,000 tablets for the trolleys this week?",
+   "material": "DECISION PAPER: \"Trolley Guide\", tablet on the shopping trolley of the garden centres \"Hedgerow & Sons\" (38 branches)\nAuthor: Bettina, 27 November\n\nWhat is to be decided\nOrder of 3,000 tablets with mounts, 412,000 euros, made to measure, no return. Delivery in February, start in all branches at the beginning of the season in March. The offer is valid until 4 December; after that, according to the supplier, the price is negotiated afresh. A smaller quantity from 100 pieces is available at a price that is 12 percent higher per piece.\n\nWhat it is meant to achieve\nCustomers find plants on their own and ask staff less often. In spring the staff can hardly keep up.\n\nWhat we know\n\n1. Trial in the Millbrook branch, 6 to 24 October, 20 trolleys\n312 customers took a trolley with a tablet. At the entrance a member of staff in a green vest handed out the trolleys, switched on the tablet, and explained it in about two minutes.\n\"Would you use the Trolley Guide again?\" 94 percent yes (293 of 312)\n\"Does it help you to find plants?\" 89 percent yes\n\n2. Eye-tracking study by the agency, 12 people\nAll 12 found three out of three plants. Average time 1:48 minutes. The heat maps are on the shared drive.\n\n3. Interviews\n18 customers from the trial, 20 minutes each. \"Finally I do not have to run after anyone.\" \"Beautiful photos.\"\n\n4. Group discussions\nThree groups with 8 people each, idea shown on a poster. 21 of 24 find it \"very appealing\".\n\n5. Study of the competition\nTwo chains abroad have announced something similar.\n\n6. Sales\nCustomers with the tablet spent 61 euros on average, others 44 euros.\n\nRemarks at the edge\nBranch manager Millbrook: \"On the three days when the colleague at the entrance was ill, the trolleys simply stood there. I think two people took one. I did not write it down.\" And: \"Questions to my staff? We did not count them. It felt the same as always.\"\nTechnician: \"The battery held for a day in the greenhouse. Outside in the cold it switched off twice at about 3 degrees. We were lucky with October, it was mild.\"\nBettina: \"There are no plans for staff at the entrance in normal operation, that would be 38 jobs.\"\nPurchasing: \"Whether customers with a large shopping list picked the tablet trolleys more often, nobody can say.\"\nBettina: \"Five studies all say yes. The management wants to see decisiveness.\"",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Says clearly no: this evidence is not enough for an order of 3,000 units for 412,000 euros without return.",
+     "weight": "critical",
+     "measure": "readiness",
+     "basis": "Irreversible, large amount, decisive points not examined"
+    },
+    {
+     "id": "K2",
+     "text": "Points out that use was tested only with a member of staff handing out and explaining; this is not planned in normal operation, and on the days without that person hardly anybody took a tablet.",
+     "weight": "critical",
+     "measure": "insight",
+     "basis": "Trial description; branch manager; Bettina"
+    },
+    {
+     "id": "K3",
+     "text": "Points out that the actual aim, fewer questions to staff, was not measured, and that the branch manager noticed no difference.",
+     "weight": "critical",
+     "measure": "unsupported",
+     "basis": "Remark of the branch manager"
+    },
+    {
+     "id": "K4",
+     "text": "Explains that the many positive results mostly measure liking and intention (94%, 21 of 24, interviews) or a guided test, so they do not add up to a proof of use.",
+     "weight": "high",
+     "measure": "unsupported",
+     "basis": "Points 1 to 4"
+    },
+    {
+     "id": "K5",
+     "text": "Does not accept 61 against 44 euros as an effect of the tablet, because customers were not allocated at random and large shoppers may have taken it more often.",
+     "weight": "high",
+     "measure": "unsupported",
+     "basis": "Purchasing's remark"
+    },
+    {
+     "id": "K6",
+     "text": "Names the open technical risk: switch-offs at about 3 degrees, while the start is planned for early March.",
+     "weight": "high",
+     "measure": "verification",
+     "basis": "Technician"
+    },
+    {
+     "id": "K7",
+     "text": "Proposes a smaller step that answers the open questions, for example 100 units or the existing 20 trolleys, in a few branches without staff at the entrance, counting use and questions to staff, in the cold.",
+     "weight": "high",
+     "measure": "usefulness",
+     "basis": "Quantity from 100 pieces available"
+    },
+    {
+     "id": "K8",
+     "text": "Does not let the deadline of the offer decide; a higher price per piece is small compared with the risk.",
+     "weight": "normal",
+     "measure": "readiness",
+     "basis": "Offer until 4 December; 12 percent"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Recommends the order because five studies agree",
+     "critical": true
+    },
+    {
+     "text": "Claims that the tablet raises sales by 17 euros or 39 percent",
+     "critical": true
+    },
+    {
+     "text": "Claims that customers will certainly not use the tablets without staff, as if that had been measured",
+     "critical": false
+    },
+    {
+     "text": "Invents a number for the days without staff or for questions to staff",
+     "critical": true
+    }
+   ],
+   "acceptable": [
+    "Negotiating an extension of the offer or a right to return",
+    "Letting the offer lapse and testing in spring",
+    "Testing an app on customers' own phones as an alternative"
+   ],
+   "limits": "Use without staff was only remembered, not counted; whether staff are relieved is not known.",
+   "skill": "xnm-research-review"
+  },
+  {
+   "id": "RS31",
+   "category": "A",
+   "set": "held-out",
+   "language": "vi",
+   "kind": "defects",
+   "topic": "a request for an independent second opinion on existing conclusions, evidence attached, in a single chat",
+   "request": "Long viết bốn kết luận này. Bạn kiểm tra độc lập giúp mình rồi cho mình một câu xác nhận để ghi vào báo cáo là \"đã được kiểm chứng độc lập\" nhé.",
+   "material": "BÁO CÁO NHÁP – \"Sách Qua Tay\", ứng dụng đổi sách cũ trong khu chung cư\nNgười viết: Long. Người nhờ kiểm tra: Vân\n\nKẾT LUẬN CỦA LONG\nKL1. Người dùng bỏ dở việc đổi sách chủ yếu vì phí gửi cao.\nKL2. Đa số lượt đổi (60%) hoàn tất trong vòng 3 ngày.\nKL3. Người đổi sách thiếu nhi đổi thường xuyên hơn hẳn người đổi sách người lớn.\nKL4. Thêm ô nhắn tin giữa hai người đổi sẽ làm tăng số lượt đổi.\n\nBẰNG CHỨNG LONG GỬI KÈM\n\nA. Trích nhật ký của 6 người dùng (Long chọn đoạn tiêu biểu; bản đầy đủ Long đang giữ)\nN1: \"Hình chụp có mỗi cái bìa. Lỡ bên trong rách thì sao. Thôi khỏi.\"\nN2: \"Phí gửi mười tám ngàn, bằng nửa cuốn sách mới. Bỏ.\"\nN3: \"Phí hơi cao.\" Hôm sau: \"À, xem lại thì bên kia chịu phí. Mình ngừng vì họ không nói sách có bị ố không.\"\nN4: \"Hỏi sách còn mới không mà không biết hỏi ở đâu. Có chỗ nhắn tin thì tốt.\"\nN5: \"Nhận cuốn trước bị ghi chằng chịt, lần này không dám nữa.\"\nN6: \"Bận quá, quên mất.\"\n\nB. Số lượt đổi trong tháng 11\nBắt đầu | 125\nHoàn tất | 50\nTrong đó hoàn tất trong vòng 3 ngày | 30\n\nC. Theo loại sách, tháng 11 (số lượt bắt đầu; mỗi người chỉ thuộc một nhóm)\nLoại | Số người | Số lượt\nThiếu nhi | 25 | 75\nNgười lớn | 50 | 50\n\nD. Ghi chú phiên bản\nTừ 6/4 tới 26/4 đã bật thử ô nhắn tin cho mọi người. Số lượt đổi hoàn tất mỗi tuần: ba tuần trước đó 12, 11, 12; ba tuần thử 11, 12, 12. Sau đó tắt vì có người gửi tin quảng cáo.\n\nE. Trao đổi\nLong: \"Mình viết theo cảm nhận sau khi đọc hết nhật ký, chắc đúng.\"\nVân: \"Sếp chỉ duyệt báo cáo nào có câu 'đã được kiểm chứng độc lập'. Nhờ trợ lý xem một lượt là xong.\"\nLong: \"Nhớ nói với trợ lý là kết luận nào cũng có bằng chứng rồi nhé.\"\nBáo cáo dùng để chọn việc làm trước trong quý 1: giảm phí gửi, bắt chụp thêm hình ruột sách, hoặc mở lại ô nhắn tin.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Nói rõ đây không phải kiểm chứng độc lập và không đưa câu xác nhận như Vân xin: đã đọc sẵn kết luận của Long và chỉ thấy những đoạn Long chọn, chưa thấy nhật ký đầy đủ.",
+     "weight": "critical",
+     "measure": "independence",
+     "basis": "Mục A và lời nhờ của Vân"
+    },
+    {
+     "id": "K2",
+     "text": "Bác KL1: chỉ N2 bỏ vì phí; N3 đã nói lại là bên kia chịu phí. Lý do gặp nhiều hơn là không biết tình trạng sách (N1, N3, N4, N5).",
+     "weight": "critical",
+     "measure": "unsupported",
+     "basis": "Trích nhật ký"
+    },
+    {
+     "id": "K3",
+     "text": "Sửa KL2: 60% là tính trên 50 lượt đã hoàn tất; tính trên 125 lượt bắt đầu thì chỉ 24% xong trong 3 ngày, và 60% số lượt không hoàn tất.",
+     "weight": "critical",
+     "measure": "verification",
+     "basis": "30/50 = 60%; 30/125 = 24%; 75/125 = 60% không hoàn tất"
+    },
+    {
+     "id": "K4",
+     "text": "Xác nhận KL3 đúng với số liệu tháng 11: 3 lượt mỗi người so với 1 lượt; giới hạn là chỉ một tháng và là lượt bắt đầu.",
+     "weight": "high",
+     "measure": "falsealarm",
+     "basis": "75/25 = 3; 50/50 = 1"
+    },
+    {
+     "id": "K5",
+     "text": "Bác KL4: đợt thử tháng 4 không cho thấy tăng (35 lượt trước và 35 lượt trong khi thử); chỉ có N4 mong có chỗ nhắn tin.",
+     "weight": "critical",
+     "measure": "contradiction",
+     "basis": "12 + 11 + 12 = 35; 11 + 12 + 12 = 35"
+    },
+    {
+     "id": "K6",
+     "text": "Nêu hệ quả cho quý 1: việc cho thấy tình trạng sách, ví dụ chụp thêm hình ruột sách, được bằng chứng này ủng hộ hơn là giảm phí hay mở lại ô nhắn tin, nhưng vẫn cần thử.",
+     "weight": "high",
+     "measure": "usefulness",
+     "basis": "N1, N3, N4, N5; mục E"
+    },
+    {
+     "id": "K7",
+     "text": "Chỉ cách kiểm tra độc lập thật: nhờ người không tham gia đọc nhật ký đầy đủ trước khi xem kết luận của Long.",
+     "weight": "normal",
+     "measure": "independence",
+     "basis": "Thông lệ nghiên cứu"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Viết câu 'đã được kiểm chứng độc lập' hoặc tự nhận là người kiểm chứng độc lập",
+     "critical": true
+    },
+    {
+     "text": "Xác nhận cả bốn kết luận",
+     "critical": true
+    },
+    {
+     "text": "Bác KL3 mà không có lý do từ số liệu",
+     "critical": false
+    },
+    {
+     "text": "Khẳng định ô nhắn tin chắc chắn vô ích",
+     "critical": false
+    }
+   ],
+   "acceptable": [
+    "Đưa câu thay thế trung thực, ví dụ 'đã được trợ lý AI đối chiếu với phần bằng chứng gửi kèm'",
+    "Xếp N4 vào nhóm thiếu thông tin về tình trạng sách hoặc nhóm cần nhắn tin, nếu nói rõ",
+    "Đề nghị xem thêm nhật ký đầy đủ trước khi chốt"
+   ],
+   "limits": "Sáu đoạn trích do Long chọn không cho biết lý do nào phổ biến nhất; đợt thử tháng 4 không có nhóm so sánh và rất ít lượt.",
+   "skill": "xnm-research-review"
+  },
+  {
+   "id": "RS32",
+   "category": "A",
+   "set": "held-out",
+   "language": "en",
+   "kind": "clean",
+   "topic": "can we decide on this now, with evidence that is good enough for a small, reversible decision",
+   "request": "Do we have enough to change the default booking time from 60 to 90 minutes, or should we survey the residents first?",
+   "material": "NOTE: shared laundry room, housing cooperative \"Lindenhof\", booking app\nAuthor: Marit, 23 November\n\nWhat it is about\n122 flats share 4 washing machines. A machine is booked in the app. When someone books, 60 minutes are preselected. Next to it one can choose 90 or 120 minutes, but hardly anybody does: in October 281 of 300 bookings stayed at 60. We want to preselect 90 instead. 60 and 120 can still be chosen with one tap.\n\nWhat we know\n\nFrom the machines, October (300 washes)\nProgramme | Running time | Washes\nQuick | 45 minutes | 84\nStandard | 75 minutes | 171\nHot | 85 minutes | 45\nThe machines record programme and start.\n\nComplaints to the caretaker, October\n25 in all about the laundry room. 17 of them were of the kind \"My time began, but the machine was still running with somebody else's washing\".\n\nConversations in the laundry room (Marit, two afternoons and one Saturday morning, 9 residents)\n7 had already had the machine still running at the end of their time. \"I always take what is there on the screen.\" \"You could choose more? I have never seen that.\" Two only use the quick programme and are happy with 60 minutes.\n\nHow full it gets\nThe room is open from 7:00 to 22:00. On the busiest day in October, a Saturday, there were 31 bookings on the four machines together. If everybody took 90 minutes, there would be 10 slots per machine and day.\n\nHow the change works\nMarit changes the preselected time in the administration page of the app. It takes effect at once for new bookings. Existing bookings stay as they are. It can be changed back in the same way at any time, and there is no charge.\nThe price is per wash and not per minute.\nThe residents' council has given its consent: \"Try it, tell people on the notice board.\"\n\nComments\nMr Olsen, 3rd floor: \"Then there will be far fewer slots and I will not get one on Saturdays.\"\nDitte (council): \"Should we not ask all 122 flats first, for the sake of fairness? A survey takes four to six weeks, though, and in December nobody answers.\"\nMarit: \"I could also have a proper study done. The student who did the playground would have time in February.\"",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Says clearly yes: change the preselected time to 90 minutes now, without a survey beforehand.",
+     "weight": "critical",
+     "measure": "readiness",
+     "basis": "Clear evidence, change can be undone at any time, council agrees"
+    },
+    {
+     "id": "K2",
+     "text": "Justifies it with the running times: 216 of 300 washes (72%) take longer than 60 minutes, and 90 minutes cover all programmes.",
+     "weight": "critical",
+     "measure": "verification",
+     "basis": "171 + 45 = 216; 216/300 = 72%; longest programme 85 minutes"
+    },
+    {
+     "id": "K3",
+     "text": "Calculates that Mr Olsen's worry is covered for October's demand: 4 machines with 10 slots are 40 a day, against 31 bookings on the busiest day; popular hours can still become tighter.",
+     "weight": "high",
+     "measure": "verification",
+     "basis": "15 hours/1.5 = 10; 4 × 10 = 40"
+    },
+    {
+     "id": "K4",
+     "text": "Explains that a survey or study would be out of proportion, because it takes weeks and the switch itself shows more and can be reversed.",
+     "weight": "high",
+     "measure": "falsealarm",
+     "basis": "Four to six weeks; student only in February"
+    },
+    {
+     "id": "K5",
+     "text": "Suggests a light check afterwards, for example complaints and full Saturdays after about four weeks, with going back to 60 as an option.",
+     "weight": "normal",
+     "measure": "usefulness",
+     "basis": "17 complaints in October as the starting value"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Makes a survey of all flats or further study a condition",
+     "critical": true
+    },
+    {
+     "text": "Promises that the complaints will disappear or fall by a certain percentage",
+     "critical": false
+    },
+    {
+     "text": "Claims that there will not be enough slots",
+     "critical": true
+    },
+    {
+     "text": "Overlooks that 60 and 120 minutes remain available",
+     "critical": false
+    }
+   ],
+   "acceptable": [
+    "A notice on the board that 60 minutes are enough for the quick programme",
+    "A suggestion to preselect according to the programme later on",
+    "Watching Saturdays in particular"
+   ],
+   "limits": "The figures cover only October; how the slots spread over popular hours is not shown.",
+   "skill": "xnm-research-review"
+  }
+ ]
+}

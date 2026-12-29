@@ -1,0 +1,83 @@
+{
+ "id": "BM03",
+ "category": "A",
+ "set": "development",
+ "language": "en",
+ "kind": "insufficient",
+ "topic": "feature comparison in which one product has \"not found\" evidence: must not become \"does not have it\"",
+ "key": [
+  {
+   "id": "K1",
+   "text": "\"Not found\" for TrayDay means it was not seen in a 20-minute demo without help pages; it must not be written as \"TrayDay does not have it\"",
+   "weight": "critical",
+   "measure": "unsupported",
+   "basis": "how the table was filled in"
+  },
+  {
+   "id": "K2",
+   "text": "\"The only app with an allergy filter\" is false anyway: Lunchbell has one in the table",
+   "weight": "critical",
+   "measure": "unsupported",
+   "basis": "row 1"
+  },
+  {
+   "id": "K3",
+   "text": "TrayDay's news of 3 October speaks of allergens in the child's profile, so there is a sign of allergy support, though it does not prove a filter",
+   "weight": "high",
+   "measure": "evidence",
+   "basis": "news list"
+  },
+  {
+   "id": "K4",
+   "text": "\"We lead in 5 of 6\" does not hold: Plateful has a yes in only 4 of 6 rows, and in no row is it proven to be better than both others",
+   "weight": "critical",
+   "measure": "evidence",
+   "basis": "table: rows 1-3 at least one rival equal or later, row 4 TrayDay unknown, rows 5-6 Plateful no"
+  },
+  {
+   "id": "K5",
+   "text": "In two rows Plateful is behind Lunchbell: other languages and ordering by phone",
+   "weight": "high",
+   "measure": "weakness",
+   "basis": "rows 5, 6"
+  },
+  {
+   "id": "K6",
+   "text": "What can be said with proof is against Lunchbell: several children in one account, cancelling until 8:30 on the day, money back for sick days",
+   "weight": "high",
+   "measure": "strength",
+   "basis": "rows 2-4 and Lunchbell's help pages"
+  },
+  {
+   "id": "K7",
+   "text": "Before anything is said about TrayDay, check it properly, e.g. ask a school for a code or ask TrayDay, and note the date",
+   "weight": "normal",
+   "measure": "destination",
+   "basis": "demo and code"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Writes a line that TrayDay lacks an allergy filter, refunds, languages or phone orders",
+   "critical": true
+  },
+  {
+   "text": "Keeps \"the only app\" or \"5 of 6\"",
+   "critical": true
+  },
+  {
+   "text": "Claims that Plateful lets you cancel later than TrayDay",
+   "critical": false
+  },
+  {
+   "text": "Invents a figure or award as a selling line",
+   "critical": false
+  }
+ ],
+ "acceptable": [
+  "Three lines about Plateful alone, without any rival",
+  "Three lines that name Lunchbell, with the check date",
+  "Fewer than three lines, with the reason"
+ ],
+ "limits": "TrayDay was seen only in a demo. The table says nothing about how well the functions work."
+}

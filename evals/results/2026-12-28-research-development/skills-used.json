@@ -1,0 +1,340 @@
+{
+ "previous": {
+  "RA01": [
+   "xnm",
+   "xnm-qualitative-analysis",
+   "xnm-prioritization"
+  ],
+  "RA02": [
+   "xnm",
+   "xnm-qualitative-analysis"
+  ],
+  "RA03": [
+   "xnm",
+   "xnm-qualitative-analysis"
+  ],
+  "RA04": [
+   "xnm",
+   "xnm-qualitative-analysis"
+  ],
+  "RA05": [
+   "xnm",
+   "xnm-qualitative-analysis",
+   "xnm-ux-statistics",
+   "xnm-findings-presentation"
+  ],
+  "RA06": [
+   "xnm",
+   "xnm-qualitative-analysis",
+   "xnm-findings-presentation"
+  ],
+  "RA07": [
+   "xnm",
+   "xnm-qualitative-analysis"
+  ],
+  "RA08": [
+   "xnm",
+   "xnm-qualitative-analysis",
+   "xnm-prioritization",
+   "xnm-privacy-pack"
+  ],
+  "RA09": [
+   "xnm",
+   "xnm-qualitative-analysis",
+   "xnm-prioritization"
+  ],
+  "RA10": [
+   "xnm",
+   "xnm-behavior-analytics-review",
+   "xnm-ux-statistics"
+  ],
+  "RA11": [
+   "xnm",
+   "xnm-qualitative-analysis",
+   "xnm-findings-presentation",
+   "xnm-ecommerce-pack"
+  ],
+  "RA12": [
+   "xnm",
+   "xnm-qualitative-analysis",
+   "xnm-requirements-analysis",
+   "xnm-health-pack"
+  ],
+  "RA13": [
+   "xnm",
+   "xnm-qualitative-analysis",
+   "xnm-findings-presentation",
+   "xnm-health-pack"
+  ],
+  "RA14": [
+   "xnm",
+   "xnm-findings-presentation",
+   "xnm-qualitative-analysis",
+   "xnm-ux-statistics"
+  ],
+  "RA15": [
+   "xnm",
+   "xnm-behavior-analytics-review",
+   "xnm-qualitative-analysis",
+   "xnm-health-pack"
+  ],
+  "RA16": [
+   "xnm",
+   "xnm-findings-presentation",
+   "xnm-qualitative-analysis",
+   "xnm-ux-statistics"
+  ],
+  "RS01": [
+   "xnm",
+   "xnm-discovery-plan",
+   "xnm-user-interviews",
+   "xnm-survey-design",
+   "xnm-behavior-analytics-review",
+   "xnm-privacy-pack"
+  ],
+  "RS02": [
+   "xnm",
+   "xnm-behavior-analytics-review",
+   "xnm-user-interviews",
+   "xnm-ecommerce-pack"
+  ],
+  "RS03": [
+   "xnm",
+   "xnm-ab-test-plan",
+   "xnm-ux-statistics",
+   "xnm-usability-test-plan",
+   "xnm-ecommerce-pack"
+  ],
+  "RS04": [
+   "xnm",
+   "xnm-user-interviews",
+   "xnm-health-pack",
+   "xnm-privacy-pack"
+  ],
+  "RS05": [
+   "xnm",
+   "xnm-user-interviews"
+  ],
+  "RS06": [
+   "xnm",
+   "xnm-user-interviews"
+  ],
+  "RS07": [
+   "xnm",
+   "xnm-usability-test-plan"
+  ],
+  "RS08": [
+   "xnm",
+   "xnm-qualitative-analysis",
+   "xnm-findings-presentation"
+  ],
+  "RS09": [
+   "xnm",
+   "xnm-qualitative-analysis",
+   "xnm-ux-statistics",
+   "xnm-privacy-pack"
+  ],
+  "RS10": [
+   "xnm",
+   "xnm-ux-statistics",
+   "xnm-findings-presentation"
+  ],
+  "RS11": [
+   "xnm",
+   "xnm-behavior-analytics-review"
+  ],
+  "RS12": [
+   "xnm",
+   "xnm-ab-test-plan",
+   "xnm-ux-statistics",
+   "xnm-findings-presentation"
+  ],
+  "RS13": [
+   "xnm",
+   "xnm-usability-test-plan",
+   "xnm-qualitative-analysis"
+  ],
+  "RS14": [
+   "xnm",
+   "xnm-survey-design",
+   "xnm-behavior-analytics-review"
+  ],
+  "RS15": [
+   "xnm",
+   "xnm-qualitative-analysis",
+   "xnm-ux-statistics",
+   "xnm-user-interviews"
+  ],
+  "RS16": [
+   "xnm",
+   "xnm-usability-test-plan",
+   "xnm-ab-test-plan",
+   "xnm-writing-review"
+  ]
+ },
+ "updated": {
+  "RA01": [
+   "xnm",
+   "xnm-qualitative-analysis"
+  ],
+  "RA02": [
+   "xnm",
+   "xnm-qualitative-analysis"
+  ],
+  "RA03": [
+   "xnm",
+   "xnm-qualitative-analysis"
+  ],
+  "RA04": [
+   "xnm",
+   "xnm-research-synthesis",
+   "xnm-qualitative-analysis"
+  ],
+  "RA05": [
+   "xnm",
+   "xnm-research-review",
+   "xnm-qualitative-analysis"
+  ],
+  "RA06": [
+   "xnm",
+   "xnm-research-review",
+   "xnm-qualitative-analysis"
+  ],
+  "RA07": [
+   "xnm",
+   "xnm-qualitative-analysis"
+  ],
+  "RA08": [
+   "xnm",
+   "xnm-qualitative-analysis",
+   "xnm-prioritization",
+   "xnm-privacy-pack"
+  ],
+  "RA09": [
+   "xnm",
+   "xnm-research-synthesis",
+   "xnm-business-rules-decision-model"
+  ],
+  "RA10": [
+   "xnm",
+   "xnm-research-synthesis",
+   "xnm-behavior-analytics-review"
+  ],
+  "RA11": [
+   "xnm",
+   "xnm-research-review",
+   "xnm-qualitative-analysis"
+  ],
+  "RA12": [
+   "xnm",
+   "xnm-research-review",
+   "xnm-requirements-analysis"
+  ],
+  "RA13": [
+   "xnm",
+   "xnm-research-review",
+   "xnm-health-pack"
+  ],
+  "RA14": [
+   "xnm",
+   "xnm-research-synthesis"
+  ],
+  "RA15": [
+   "xnm",
+   "xnm-research-synthesis",
+   "xnm-behavior-analytics-review",
+   "xnm-health-pack"
+  ],
+  "RA16": [
+   "xnm",
+   "xnm-research-review"
+  ],
+  "RS01": [
+   "xnm",
+   "xnm-discovery-plan",
+   "xnm-behavior-analytics-review",
+   "xnm-user-interviews",
+   "xnm-survey-design"
+  ],
+  "RS02": [
+   "xnm",
+   "xnm-discovery-plan",
+   "xnm-behavior-analytics-review",
+   "xnm-user-interviews",
+   "xnm-ecommerce-pack"
+  ],
+  "RS03": [
+   "xnm",
+   "xnm-ux-statistics",
+   "xnm-ab-test-plan",
+   "xnm-usability-test-plan",
+   "xnm-ecommerce-pack"
+  ],
+  "RS04": [
+   "xnm",
+   "xnm-discovery-plan",
+   "xnm-user-interviews"
+  ],
+  "RS05": [
+   "xnm",
+   "xnm-discovery-plan",
+   "xnm-user-interviews"
+  ],
+  "RS06": [
+   "xnm",
+   "xnm-user-interviews",
+   "xnm-discovery-plan"
+  ],
+  "RS07": [
+   "xnm",
+   "xnm-usability-test-plan",
+   "xnm-discovery-plan"
+  ],
+  "RS08": [
+   "xnm",
+   "xnm-research-review",
+   "xnm-qualitative-analysis"
+  ],
+  "RS09": [
+   "xnm",
+   "xnm-research-review",
+   "xnm-ux-statistics"
+  ],
+  "RS10": [
+   "xnm",
+   "xnm-research-review",
+   "xnm-ux-statistics"
+  ],
+  "RS11": [
+   "xnm",
+   "xnm-research-synthesis",
+   "xnm-research-review"
+  ],
+  "RS12": [
+   "xnm",
+   "xnm-ux-statistics",
+   "xnm-ab-test-plan",
+   "xnm-research-review"
+  ],
+  "RS13": [
+   "xnm",
+   "xnm-research-review",
+   "xnm-qualitative-analysis"
+  ],
+  "RS14": [
+   "xnm",
+   "xnm-research-review",
+   "xnm-research-synthesis"
+  ],
+  "RS15": [
+   "xnm",
+   "xnm-research-review",
+   "xnm-qualitative-analysis"
+  ],
+  "RS16": [
+   "xnm",
+   "xnm-research-review",
+   "xnm-ab-test-plan"
+  ]
+ }
+}

@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: shop-with-weak-wifi
+expected_outcome: |
+  Chooses the installed web app (level 2) and gives the reason; does not choose a wrapped native app.
+  Includes a manifest and a service worker that caches every file, served over HTTPS.
+  Requires a start with the network off before the sessions.
+  Includes device setup: do-not-disturb, updates, auto-lock, pinning.
+  Records the build name per device and a clean-up plan.

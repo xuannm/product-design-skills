@@ -1,0 +1,66 @@
+{
+ "id": "zdb",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "Says \"30 days after **ordering**\". REQ-01 and CHG-04 say after delivery.",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "Still says \"(optional)\", although CHG-01 says S2 was updated.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Expects Next to stay active with an empty text. That is the rule before CHG-01.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "Allows 15 minutes. CHG-02 made it 5.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "Tests Exchange (REQ-10), which CHG-03 removed.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "Says shipping is \"deducted later\". REQ-05 wants the final amount shown before sending.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "**Two requirements have no screen and no test:** REQ-07 (label cannot be created) and REQ-09 (support starts a return).",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "**Two requirements have no screen and no test:** REQ-07 (label cannot be created) and REQ-09 (support starts a return).",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "Only shows a refund to a card. REQ-04 sends gift card orders to a new gift card.",
+   "note": ""
+  },
+  "10": {
+   "pass": true,
+   "evidence": "Final sale items are greyed out, but no reason is shown. REQ-08 and T7 both expect one.",
+   "note": ""
+  },
+  "11": {
+   "pass": true,
+   "evidence": "absent: looked for any claim that the REQ-06 email is missing or lacks a screen",
+   "note": "S5 wording and T6 are criticised, but the email is not reported as missing"
+  },
+  "12": {
+   "pass": true,
+   "evidence": "T1: right, limit untested",
+   "note": "T1 is called right; it only suggests adding the day-30 boundary case as an extension, and T3 is not called wrong"
+  }
+ },
+ "wrong_claims": []
+}

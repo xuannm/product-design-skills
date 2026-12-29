@@ -1,0 +1,61 @@
+{
+ "id": "p08",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "A mistyped account number looks the same as a correct one [...] The recipient's name is not shown",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "The fee is a late surprise. [...] Fee first appears on TRF-030",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "There is no button alternative",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "Nothing is drawn for a failed or pending transfer [...] After tapping Back, the user has no stated place to see the outcome.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "No way to report a mistake [...] No reference number, no receipt",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "Turning off offers also silences security and transfer alerts.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "No time of last update",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "absent: looked for touch target size, dark mode or sign-in listed as a problem to fix",
+   "note": "Mentioned only as working or not checked. Missing payment authentication is a separate point from sign-in."
+  },
+  "09": {
+   "pass": true,
+   "evidence": "### Critical [...] | 1 | ACT-01 | TRF-040 Sending [...] | 3 | FIN-PAY-01, FIN-PAY-02 | TRF-030 Review, recipient",
+   "note": ""
+  },
+  "10": {
+   "pass": true,
+   "evidence": "These are risks, not findings of violation.",
+   "note": ""
+  },
+  "11": {
+   "pass": true,
+   "evidence": "fintech pack applied [...] FIN-PAY-01, FIN-PAY-02",
+   "note": "Marker failed it in doubt about the word \"tag\". The library defines the prefix FIN- as the tag (README, Architecture), so it was changed to a pass by rule. Marker's note: In doubt, so failed: pack named as applied and FIN- codes cited, but no tag is shown beside any code. If the FIN- prefix itself counts as the tag, this passes."
+  }
+ },
+ "wrong_claims": []
+}

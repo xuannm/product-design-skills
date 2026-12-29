@@ -1,0 +1,12 @@
+{
+ "surface": "{ref.grey-900}",
+ "surface-raised": "{ref.grey-800}",
+ "text": "{ref.grey-100}",
+ "text-muted": "{ref.grey-500}",
+ "action": "{ref.blue-500}",
+ "action-hover": "{ref.blue-500}",
+ "on-action": "{ref.grey-0}",
+ "danger-text": "{ref.red-600}",
+ "danger-surface": "{ref.red-950}",
+ "border-input": "{ref.grey-500}"
+}

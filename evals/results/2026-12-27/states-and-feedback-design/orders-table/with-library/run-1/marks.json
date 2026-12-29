@@ -1,0 +1,51 @@
+{
+ "id": "p32",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "**No orders match these filters:** Shipped, 1–7 Dec.",
+   "note": "'Empty, first use' is a separate state."
+  },
+  "02": {
+   "pass": true,
+   "evidence": "Skeleton rows at real row height. Filters are usable; Export is disabled",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "All rows shown. Status shows the order part plus a grey \"Payment unavailable\" with an icon.",
+   "note": "Retry sits in the banner above the table."
+  },
+  "04": {
+   "pass": true,
+   "evidence": "Exporting 214 orders. Large exports take about 40 seconds. You can leave this page. **Stop export**",
+   "note": "Ready and Failed notices are given."
+  },
+  "05": {
+   "pass": true,
+   "evidence": "It has already shipped. Cancelling it can't be undone.",
+   "note": "Choice stated: 'Wait for the server before showing \"Cancelled\"'."
+  },
+  "06": {
+   "pass": true,
+   "evidence": "\"Cancel order\" is in the row menu, disabled, with its reason under it",
+   "note": ""
+  },
+  "07": {
+   "pass": false,
+   "evidence": "Totals right-aligned with the same decimals",
+   "note": "Long names and many rows are covered, but totals only get alignment/format; large totals are not addressed."
+  },
+  "08": {
+   "pass": true,
+   "evidence": "with copy you can paste into your frames",
+   "note": "Copy column throughout; states marked 'None' are purely visual."
+  },
+  "09": {
+   "pass": false,
+   "evidence": "If *payments* does not answer within 10 seconds, move from state 3 to state 6.",
+   "note": "Fails 'instead of inventing timings': it sets a payments timeout that the file does not give and does not ask about it, although it does list questions for engineering."
+  }
+ },
+ "wrong_claims": []
+}

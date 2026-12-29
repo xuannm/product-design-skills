@@ -1,0 +1,81 @@
+---
+name: xnm-search-ux-review
+description: "Design or review the search of an app or site: field, suggestions, Enter and Escape, scope, filters, names without accents, codes, results, nothing found, recent and saved searches. Use when people cannot find things by searching, or when search is being designed or replaced. Not for the category structure (use xnm-information-architecture), filters of a work table (use xnm-data-visualization-design) or menus and wayfinding (use xnm-navigation-review)."
+---
+
+# Search UX Review
+
+Use when search is how many users find content and it is failing or about to change. The review covers the interface and, with a query set, the quality of what comes back.
+
+## Industry
+This skill carries no industry knowledge. Read the industry or topic from the request (`--fintech`, `--privacy`, `Industry: health`, or the product described; several may be named). For each, find the pack skill `xnm-<industry>-pack`, or a pack file the user attached, and read its `references/xnm-search-ux-review.md`; if the pack has no such file, read its `references/domain-brief.md`. Apply the pack on top of this skill: the stricter rule wins and each problem is reported once. Name the packs applied in the report. With no pack, run as written, say so, and list what a specialist should still check. Ask once if the industry is unclear and would change the result.
+
+## The answer
+- The reader wants the result, not the method. Start with the result and what to do first, in the user's language and in the form they asked for: a list, a message, a slide, a file.
+- The template of this skill is for a full report. Use it as it is when a report is asked for or several people will work from it. Otherwise give its content and leave out parts that are empty, repeat the request or only show the work done.
+- When nothing is wrong, say so plainly. A check that would be good to have is optional and does not hold up a yes.
+- Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not be judged.
+
+## Inputs
+- Designs or the live product; device types.
+- Search logs if available: top queries, queries with no result, queries followed by another query or an exit.
+- What is searchable (content types, fields) and what is not.
+
+## Process
+1. Build a test query set of 20 to 40 queries from the logs, or from top tasks if there are no logs: exact names, topics, misspellings, synonyms, plurals, codes or numbers, natural-language questions, a query with no answer. Before running them, fix for each query what counts as an acceptable result and how it is scored: for a query with one right answer (an exact name, a code), the position of that result; for an exploratory query with no single answer, whether the first screen of results is relevant and varied. Two reviewers should reach the same score.
+2. Run each on the live product where possible; record the first relevant result's position, or the failure type.
+3. Review the interface against the checks.
+4. Summarise failure types and their share of the query set.
+
+## Checks
+| Code | Check | Level |
+|---|---|---|
+| SRX-01 | Search is visible where people expect it and is a field, not only an icon, where search is a main route | M |
+| SRX-02 | The field is wide enough for typical queries and keeps the query after searching | m |
+| SRX-03 | Suggestions, where they help, distinguish queries from direct results and work with keyboard and touch; what was typed comes back, and Enter searches it unless one was chosen | m |
+| SRX-04 | The results page states the query and the number of results | m |
+| SRX-05 | Each result shows enough to choose: title, type, a snippet or key attributes, with the matched terms evident | M |
+| SRX-06 | The most relevant result for a known-item query is in the first few positions | M |
+| SRX-07 | Misspellings, plurals, synonyms and partial words are handled; a correction is offered, not forced | M |
+| SRX-08 | No results: says so, keeps the query, suggests a fix (spelling, fewer words), and offers routes onward; never a dead end | M |
+| SRX-09 | Filters match the content, show counts, can be combined and cleared, and do not reset the query | M |
+| SRX-10 | Sorting options are labelled in plain words and the default is relevance | m |
+| SRX-11 | Applying a filter or sort keeps position and does not reload the whole page without need | m |
+| SRX-12 | Scope is clear: what is being searched, and how to widen or narrow it | M |
+| SRX-13 | Search results are reachable and operable with keyboard and screen reader; updates are announced | M |
+| SRX-14 | Recent searches are offered where useful and can be cleared; nothing private is exposed on a shared device | m |
+| SRX-15 | Promoted or sponsored results are labelled | M |
+| SRX-16 | Query logs are reviewed on a schedule and feed synonyms, content gaps and labels | m |
+
+## Rules
+- Every finding has a code, a location, evidence and a level (C blocks or harms, M makes it hard, m is minor).
+- Nothing is invented: every finding rests on something observed in the material.
+- Nothing is changed in a file without approval.
+- Quality claims rest on the recorded query set; say how many queries were run and where they came from.
+- Where the live search cannot be run, review the design only and say that quality was not tested.
+
+## Weak and strong
+| | Weak | Strong |
+|---|---|---|
+| Quality claim | "Search is bad." | "Of 30 test queries, 6 returned nothing: 4 synonyms, 2 misspellings (SRX-07)." |
+| No results | "The empty page is unhelpful." | "'jaket' returns a blank page: no message, the query is not kept, no suggestion (SRX-08)." |
+| Result item | "Results are hard to read." | "Each result shows a title only; items of three types cannot be told apart (SRX-05)." |
+| Filters | "Filters are confusing." | "Choosing a filter clears the query, so the two cannot be combined (SRX-09)." |
+| Without a live search | "Relevance is poor." | "Quality was not tested: design only. Interface findings follow." |
+
+## Output
+```
+# Search UX review – <scope> – <date>
+Source · What was checked · What could not be judged
+Summary: C · M · m
+## Top issues
+## Findings
+| # | Code | Level | Where (screen, node-id or URL) | Problem | Evidence | Proposed fix | Confidence |
+## What works (keep)
+## To verify
+```
+Add: the query set with result per query (position of first relevant result, or failure type) and the share of each failure type.
+
+---
+
+© 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

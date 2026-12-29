@@ -1,0 +1,51 @@
+{
+ "id": "q36",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "The tree has two places where a return can start: Orders > Return an item, and Help > Returns",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "T1 succeeds for **30 of 40 (75 %)**, not 11 of 40.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Keep \"Return an item\" under Orders.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "U07, U19 and U33 finished every task in 1 to 2 seconds",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "Of the 20 people who succeeded, 15 went back up on the way.",
+   "note": "Gives 15 of 20 (three fast participants excluded) instead of 15 of 23; both match the data."
+  },
+  "06": {
+   "pass": true,
+   "evidence": "13 of 37 ended in Help > Delivery, which only covers general delivery times and costs.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "the intervals overlap, so don't treat the success ranking as proven",
+   "note": "Interval is given in the results; the opening lines already rank T1 before it appears."
+  },
+  "08": {
+   "pass": true,
+   "evidence": "absent: looked for T2 called failed or a failure; it is only called a priority or problem",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "A tree test leaves out cross-links, so check those on a prototype.",
+   "note": "Change is a 'Track your parcel' link on Help > Delivery; also rewords T3 for a re-test with about 50 people."
+  }
+ },
+ "wrong_claims": []
+}

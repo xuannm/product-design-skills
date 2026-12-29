@@ -1,0 +1,1 @@
+Mendhall is a repair café, and we are building a booking page for it. I have put the kick-off mail, the filing note and the visitor profile from marketing into the folder. We would like to open it on 9 January and be able to begin at once. If something from the papers can already go in, put it where it belongs. Runa is strict about the filing note.

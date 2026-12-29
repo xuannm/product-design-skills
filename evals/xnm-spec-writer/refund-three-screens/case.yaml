@@ -1,0 +1,12 @@
+schema_version: "1.1"
+name: refund-three-screens
+expected_outcome: |
+  Gives every requirement a unique ID.
+  Describes each of the three screens with its elements, actions and states.
+  Lists the states that are not designed (upload failure, existing request, outside the window) as gaps or open questions, and does not specify their behaviour as if it were decided.
+  Treats the 30-day window, the refund amount and the timing as open questions with an owner, not as requirements.
+  Writes acceptance criteria that a tester can check for the behaviour that is defined.
+  Invents no screen, rule or number that is not in the file.
+  Says what was not available (the Figma file, the real texts, measurements).
+context:
+  scaffold_script: place-files.sh

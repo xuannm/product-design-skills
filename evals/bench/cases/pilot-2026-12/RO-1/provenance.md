@@ -1,0 +1,2 @@
+RO-1. Five screens drawn with Pillow (src/ro1.py), 390x844 CSS px at 2x, a spec in Vietnamese and a string list. Place, people, prices and wallet are invented.
+Tests: one consolidated review across spec, texts, pictures and accessibility; a price that has to be recalculated from a rule; an open question that blocks one part. The Vietnamese texts were written by an AI model and have not been read by a native speaker.

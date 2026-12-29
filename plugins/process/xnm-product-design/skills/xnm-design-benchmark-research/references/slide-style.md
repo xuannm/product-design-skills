@@ -1,0 +1,65 @@
+# Slide style
+
+The deck is a formal deliverable and is stored in the team's research library. It must be clean, professional and consistent.
+
+This skill contains no company's brand identity. Identity comes from the user's template.
+
+## Where identity comes from (in order of preference)
+
+1. The Figma slide template the user links (in the brief, or in their own instructions)
+2. A library or design system already enabled in the user's Figma, if they say to use it
+3. The neutral style at the end of this file
+
+When there is a template, the template decides: logo, colours, fonts, cover layout, table style. Read the template before building (colour styles, text styles, layouts, components), then build the new slides from exactly those. The "Tables first" and "Concise wording" rules below still apply on any template.
+
+Never write the user's template link, colour values or brand name into any file of this skill.
+
+## Logo
+
+- Use only a logo that exists in the template. Do not redraw it, rebuild it from shapes or text, or take an image from the web.
+- No logo in the template, or no template: place no logo.
+
+## Layout
+
+- 1920×1080 frame. 12-column grid, 80 px margins. The title sits in the same position on every content slide.
+- Slide foot: report name on the left, page number on the right, the slide's source just above.
+- Generous white space. One main idea per slide.
+- Left-aligned. No justified text. No all-caps except short labels.
+
+## Tables first, text second
+
+Prefer tables, matrices, flow diagrams and comparison cards. Use plain text only where a table is impossible.
+
+- Competitor profile: two-column table (criterion | observation), with a flow diagram of boxes joined by arrows.
+- Technical and legal constraints: table (constraint | requirement | design consequence | force | source).
+- Comparison: brands × criteria matrix, cells coloured by score and carrying the number.
+- Patterns: cards side by side (name | brands | strengths | weaknesses).
+- Recommendations: table (recommendation | grounds | priority Must/Should/Could).
+- Risks and open questions: table (item | impact | who answers).
+
+Table style: header row in the primary colour with contrasting text; body rows alternating white and a light tint; thin horizontal rules, no vertical rules; at most 6 rows × 6 columns per slide, split beyond that.
+
+Semantic colours are used only in the score matrix and labels: good (green), medium (amber), poor (red). Always pair them with a number or word; never convey meaning by colour alone.
+
+## Concise wording
+
+- Slide title: one conclusion sentence, at most 12 words.
+- Each table cell: at most 12 words. Each bullet: at most 12 words, at most 5 bullets per slide.
+- Outside tables, at most about 40 words per slide. No paragraphs.
+- Drop filler and lead-in sentences. Write figures, brand names, conclusions.
+- Long detail and full reasoning go in the slide notes or the appendix, not on the face of the slide.
+
+## Research library
+
+Each report is a record in the team's research library. The cover always carries: Topic, Platform, Markets, Brands benchmarked, Author, Date, Version, and three to five keywords. The file name follows the convention so it can be found again.
+
+## Neutral style (when there is no template)
+
+- No logo, no brand colour.
+- Colours: one neutral blue accent `#2563EB`; title text `#0F172A`; body text `#1E293B`; secondary text `#64748B`; background `#FFFFFF`; tint `#F1F5F9`; rules `#E2E8F0`. Good `#16A34A`, medium `#D97706`, poor `#DC2626`.
+- Font: Inter throughout. Slide title 40–48 Bold; subtitle 24–28 SemiBold; body 20–24 Regular; table text 18–20; captions and sources 14–16.
+- Cover and section slides: accent background, white text. Content slides: white background.
+
+---
+
+© 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

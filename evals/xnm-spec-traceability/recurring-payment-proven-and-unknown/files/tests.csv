@@ -1,0 +1,8 @@
+id,covers,expected
+T1,REQ-RP-01,"A monthly payment on day 1 is saved with recipient, amount and rhythm."
+T2,REQ-RP-02,"The check screen shows the date of the first payment."
+T3,REQ-RP-03,"Pause: no payment is made. Continue: the next payment is made on the planned day."
+T4,REQ-RP-07,"An amount of 5,000.00 is accepted, 5,000.01 is refused."
+T5,REQ-RP-08,"Stop asks once and ends the payment."
+T6,REQ-RP-04,"Two days before the payment a push notification arrives."
+T7,REQ-RP-06,"Each change creates an entry with time and user."

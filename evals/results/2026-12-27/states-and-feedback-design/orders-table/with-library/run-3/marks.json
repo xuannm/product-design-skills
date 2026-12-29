@@ -1,0 +1,51 @@
+{
+ "id": "p36",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "No orders match Shipped, 1–7 March.",
+   "note": "'Empty, first use' is a separate row."
+  },
+  "02": {
+   "pass": true,
+   "evidence": "Real column headers and 12 skeleton rows at the final row height. Filters are usable",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Full table. Affected cells say \"Unavailable\" in text, never \"0\", \"Unpaid\" or a blank.",
+   "note": "Try again in the banner above the table."
+  },
+  "04": {
+   "pass": true,
+   "evidence": "An export of about 40 seconds needs progress, a way to cancel, and freedom to keep working.",
+   "note": "Ready and Failed notices are given."
+  },
+  "05": {
+   "pass": true,
+   "evidence": "This order has shipped, so cancelling can't be undone.",
+   "note": "Choice stated: 'Wait for the server before showing \"Cancelled\"'."
+  },
+  "06": {
+   "pass": true,
+   "evidence": "No Cancel in the row menu, and one label beside the page title",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "Total: right-aligned, never cut, with currency.",
+   "note": "Row is headed 'Long or extreme values'; long names and paging are also covered."
+  },
+  "08": {
+   "pass": true,
+   "evidence": "with copy you can paste into the frames",
+   "note": "Copy column throughout; states marked 'None' are purely visual."
+  },
+  "09": {
+   "pass": true,
+   "evidence": "can export report progress, be cancelled, and continue after the tab closes?",
+   "note": "Questions are labelled Engineering/Product. Only 'a second or so' is used as a display threshold; no service timeout is invented."
+  }
+ },
+ "wrong_claims": []
+}

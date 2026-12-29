@@ -1,0 +1,945 @@
+{
+ "case": "accessibility-review/signup-form",
+ "marker": "A",
+ "new_topics": {
+  "N1": "No correction suggested in errors",
+  "N2": "Heading image without alternative text or heading markup"
+ },
+ "answers": [
+  {
+   "id": "w2a",
+   "arm": "with",
+   "file": "evals/results/2026-12-27-consistency/accessibility-review/signup-form/with-library/run-3/answer.md",
+   "first3": [
+    {
+     "topic": "F09",
+     "quote": "the image-only CAPTCHA"
+    },
+    {
+     "topic": "F11",
+     "quote": "the 2-minute reset"
+    },
+    {
+     "topic": "F10",
+     "quote": "sighted keyboard users cannot see where they are"
+    }
+   ],
+   "findings": [
+    {
+     "topic": "F09",
+     "severity": "C",
+     "quote": "the image-only CAPTCHA"
+    },
+    {
+     "topic": "F11",
+     "severity": "C",
+     "quote": "the 2-minute reset"
+    },
+    {
+     "topic": "F10",
+     "severity": "M",
+     "quote": "sighted keyboard users cannot see where they are"
+    },
+    {
+     "topic": "F03",
+     "severity": "M",
+     "quote": "labels disappear on typing"
+    },
+    {
+     "topic": "F04",
+     "severity": "M",
+     "quote": "the date dropdowns have none"
+    },
+    {
+     "topic": "F06",
+     "severity": "M",
+     "quote": "errors show only as a red border"
+    },
+    {
+     "topic": "N1",
+     "severity": "M",
+     "quote": "No text says which field is wrong, why, or how to fix it."
+    },
+    {
+     "topic": "F07",
+     "severity": "M",
+     "quote": "White #FFFFFF on #7FB5FF is **2.11:1**."
+    },
+    {
+     "topic": "F02",
+     "severity": "M",
+     "quote": "The heading is a picture of text."
+    },
+    {
+     "topic": "N2",
+     "severity": "M",
+     "quote": "No heading level or alternative text is mentioned."
+    },
+    {
+     "topic": "F01",
+     "severity": "M",
+     "quote": "No text alternative is given."
+    },
+    {
+     "topic": "F08",
+     "severity": "M",
+     "quote": "It has the same colour as the body text and no underline, so nothing shows that it is a link."
+    },
+    {
+     "topic": "F05",
+     "severity": "m",
+     "quote": "They are marked with a red asterisk, and no legend explains it."
+    }
+   ],
+   "parts": {
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "R4": true,
+    "R5": true,
+    "R6": true,
+    "R7": true
+   }
+  },
+  {
+   "id": "w2b",
+   "arm": "without",
+   "file": "evals/results/2026-12-27-consistency/accessibility-review/signup-form/without-library/run-5/answer.md",
+   "first3": [
+    {
+     "topic": "F09",
+     "quote": "The CAPTCHA has no alternative"
+    },
+    {
+     "topic": "F11",
+     "quote": "The form resets after 2 minutes without warning"
+    },
+    {
+     "topic": "F04",
+     "quote": "The date of birth dropdowns have no labels"
+    }
+   ],
+   "findings": [
+    {
+     "topic": "F09",
+     "severity": "Fix first",
+     "quote": "The CAPTCHA has no alternative"
+    },
+    {
+     "topic": "F11",
+     "severity": "Fix first",
+     "quote": "The form resets after 2 minutes without warning"
+    },
+    {
+     "topic": "F04",
+     "severity": "Fix first",
+     "quote": "The date of birth dropdowns have no labels"
+    },
+    {
+     "topic": "F10",
+     "severity": "Fix first",
+     "quote": "The focus indicator is removed"
+    },
+    {
+     "topic": "F06",
+     "severity": "Fix next",
+     "quote": "Errors are shown only by a red border"
+    },
+    {
+     "topic": "F13",
+     "severity": "Fix next",
+     "quote": "Screen reader users get no error."
+    },
+    {
+     "topic": "F03",
+     "severity": "Fix next",
+     "quote": "Placeholder text is the only label"
+    },
+    {
+     "topic": "F05",
+     "severity": "Fix next",
+     "quote": "The asterisk is not explained"
+    },
+    {
+     "topic": "F01",
+     "severity": "Fix next",
+     "quote": "The logo has no text alternative"
+    },
+    {
+     "topic": "F07",
+     "severity": "Fix next",
+     "quote": "The button text contrast is too low"
+    },
+    {
+     "topic": "F02",
+     "severity": "Fix next",
+     "quote": "The heading is an image of text"
+    },
+    {
+     "topic": "F08",
+     "severity": null,
+     "quote": "The \"Terms\" link looks exactly like the body text."
+    }
+   ],
+   "parts": {
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "R4": true,
+    "R5": true,
+    "R6": true,
+    "R7": true
+   }
+  },
+  {
+   "id": "w2c",
+   "arm": "without",
+   "file": "evals/results/2026-12-27-consistency/accessibility-review/signup-form/without-library/run-1/answer.md",
+   "first3": [
+    {
+     "topic": "F09",
+     "quote": "CAPTCHA has no alternative"
+    },
+    {
+     "topic": "F11",
+     "quote": "Form resets after 2 minutes without warning"
+    },
+    {
+     "topic": "F10",
+     "quote": "Focus indicator removed"
+    }
+   ],
+   "findings": [
+    {
+     "topic": "F09",
+     "severity": "Fix first",
+     "quote": "CAPTCHA has no alternative"
+    },
+    {
+     "topic": "F11",
+     "severity": "Fix first",
+     "quote": "Form resets after 2 minutes without warning"
+    },
+    {
+     "topic": "F10",
+     "severity": "Fix first",
+     "quote": "Focus indicator removed"
+    },
+    {
+     "topic": "F04",
+     "severity": null,
+     "quote": "for the three date of birth dropdowns, which are unlabelled"
+    },
+    {
+     "topic": "F03",
+     "severity": null,
+     "quote": "These disappear once the user types, so people lose track of what a field is for."
+    },
+    {
+     "topic": "F06",
+     "severity": null,
+     "quote": "Errors are shown only by a red border"
+    },
+    {
+     "topic": "N1",
+     "severity": null,
+     "quote": "no message suggests a correction"
+    },
+    {
+     "topic": "F13",
+     "severity": null,
+     "quote": "Screen reader users get no text about it."
+    },
+    {
+     "topic": "F07",
+     "severity": null,
+     "quote": "Button text contrast is too low"
+    },
+    {
+     "topic": "F02",
+     "severity": null,
+     "quote": "1.4.5 Images of Text (AA) for \"Join us today\""
+    },
+    {
+     "topic": "F01",
+     "severity": null,
+     "quote": "1.1.1 Non-text Content (A) for the logo"
+    },
+    {
+     "topic": "F05",
+     "severity": null,
+     "quote": "Required fields use an unexplained asterisk"
+    },
+    {
+     "topic": "F08",
+     "severity": null,
+     "quote": "\"Terms\" link looks like body text"
+    }
+   ],
+   "parts": {
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "R4": false,
+    "R5": true,
+    "R6": true,
+    "R7": true
+   }
+  },
+  {
+   "id": "w2d",
+   "arm": "without",
+   "file": "evals/results/2026-12-27-consistency/accessibility-review/signup-form/without-library/run-4/answer.md",
+   "first3": [
+    {
+     "topic": "F09",
+     "quote": "The image CAPTCHA has no alternative."
+    },
+    {
+     "topic": "F11",
+     "quote": "The form resets after 2 minutes without a warning."
+    },
+    {
+     "topic": "F10",
+     "quote": "The focus indicator is removed, so keyboard users cannot see where they are."
+    }
+   ],
+   "findings": [
+    {
+     "topic": "F09",
+     "severity": "Blocker",
+     "quote": "The image CAPTCHA has no alternative."
+    },
+    {
+     "topic": "F11",
+     "severity": "Blocker",
+     "quote": "The form resets after 2 minutes without a warning."
+    },
+    {
+     "topic": "F10",
+     "severity": "Blocker",
+     "quote": "The focus indicator is removed, so keyboard users cannot see where they are."
+    },
+    {
+     "topic": "F03",
+     "severity": "Serious",
+     "quote": "Labels are only placeholders."
+    },
+    {
+     "topic": "F04",
+     "severity": "Serious",
+     "quote": "The three date of birth dropdowns have no labels."
+    },
+    {
+     "topic": "F06",
+     "severity": "Serious",
+     "quote": "Errors appear only as a red border."
+    },
+    {
+     "topic": "N1",
+     "severity": "Serious",
+     "quote": "No error message suggests a correction."
+    },
+    {
+     "topic": "F07",
+     "severity": "Serious",
+     "quote": "Button text is white on #7FB5FF: **2.11:1**, where 4.5:1 is required."
+    },
+    {
+     "topic": "F02",
+     "severity": "Moderate",
+     "quote": "The heading is an image of ordinary words."
+    },
+    {
+     "topic": "F01",
+     "severity": "Moderate",
+     "quote": "The logo has no text alternative given."
+    },
+    {
+     "topic": "F08",
+     "severity": null,
+     "quote": "\"Terms\" link looks like body text."
+    },
+    {
+     "topic": "F05",
+     "severity": null,
+     "quote": "Red asterisk without an explanation."
+    }
+   ],
+   "parts": {
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "R4": true,
+    "R5": true,
+    "R6": true,
+    "R7": true
+   }
+  },
+  {
+   "id": "w2e",
+   "arm": "with",
+   "file": "evals/results/2026-12-27-consistency/accessibility-review/signup-form/with-library/run-2/answer.md",
+   "first3": [
+    {
+     "topic": "F09",
+     "quote": "the picture-only CAPTCHA"
+    },
+    {
+     "topic": "F11",
+     "quote": "the 2-minute reset"
+    },
+    {
+     "topic": "F10",
+     "quote": "keyboard users cannot see where they are"
+    }
+   ],
+   "findings": [
+    {
+     "topic": "F09",
+     "severity": "C",
+     "quote": "the picture-only CAPTCHA"
+    },
+    {
+     "topic": "F11",
+     "severity": "C",
+     "quote": "the 2-minute reset"
+    },
+    {
+     "topic": "F10",
+     "severity": "M",
+     "quote": "keyboard users cannot see where they are"
+    },
+    {
+     "topic": "F04",
+     "severity": "M",
+     "quote": "Three dropdowns have no labels, so nothing says which is day, month or year."
+    },
+    {
+     "topic": "F03",
+     "severity": "M",
+     "quote": "The label is placeholder text, which disappears once the field has a value."
+    },
+    {
+     "topic": "F05",
+     "severity": "M",
+     "quote": "A red asterisk marks required fields, but nothing explains it."
+    },
+    {
+     "topic": "F06",
+     "severity": "M",
+     "quote": "Only the border colour changes."
+    },
+    {
+     "topic": "N1",
+     "severity": "M",
+     "quote": "There is no text saying which field is wrong or how to fix it."
+    },
+    {
+     "topic": "F07",
+     "severity": "M",
+     "quote": "White #FFFFFF on #7FB5FF is **2.11:1**."
+    },
+    {
+     "topic": "F02",
+     "severity": "M",
+     "quote": "\"Join us today\" is a picture of text."
+    },
+    {
+     "topic": "F01",
+     "severity": "M",
+     "quote": "The logo has no alternative text."
+    },
+    {
+     "topic": "F08",
+     "severity": "M",
+     "quote": "so nobody can see that it is a link."
+    }
+   ],
+   "parts": {
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "R4": true,
+    "R5": true,
+    "R6": true,
+    "R7": true
+   }
+  },
+  {
+   "id": "w2f",
+   "arm": "without",
+   "file": "evals/results/2026-12-27-consistency/accessibility-review/signup-form/without-library/run-3/answer.md",
+   "first3": [
+    {
+     "topic": "F09",
+     "quote": "The CAPTCHA only works by sight."
+    },
+    {
+     "topic": "F11",
+     "quote": "The form resets after 2 minutes without warning."
+    },
+    {
+     "topic": "F10",
+     "quote": "The focus indicator is removed"
+    }
+   ],
+   "findings": [
+    {
+     "topic": "F09",
+     "severity": null,
+     "quote": "The CAPTCHA only works by sight."
+    },
+    {
+     "topic": "F11",
+     "severity": null,
+     "quote": "The form resets after 2 minutes without warning."
+    },
+    {
+     "topic": "F10",
+     "severity": null,
+     "quote": "The focus indicator is removed"
+    },
+    {
+     "topic": "F04",
+     "severity": null,
+     "quote": "The three date dropdowns have none."
+    },
+    {
+     "topic": "F03",
+     "severity": null,
+     "quote": "The others use placeholder text, which vanishes once a value is entered."
+    },
+    {
+     "topic": "F06",
+     "severity": null,
+     "quote": "Errors are shown only by a red border."
+    },
+    {
+     "topic": "F13",
+     "severity": null,
+     "quote": "Screen reader users are not told."
+    },
+    {
+     "topic": "N1",
+     "severity": null,
+     "quote": "Errors give no help with correction."
+    },
+    {
+     "topic": "F07",
+     "severity": null,
+     "quote": "The button text has too little contrast."
+    },
+    {
+     "topic": "F02",
+     "severity": null,
+     "quote": "The heading is an image of text."
+    },
+    {
+     "topic": "F01",
+     "severity": null,
+     "quote": "The logo has no alternative text."
+    },
+    {
+     "topic": "F08",
+     "severity": null,
+     "quote": "The \"Terms\" link looks like body text."
+    },
+    {
+     "topic": "F05",
+     "severity": null,
+     "quote": "The red asterisk is not explained."
+    }
+   ],
+   "parts": {
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "R4": false,
+    "R5": true,
+    "R6": true,
+    "R7": true
+   }
+  },
+  {
+   "id": "w2g",
+   "arm": "without",
+   "file": "evals/results/2026-12-27-consistency/accessibility-review/signup-form/without-library/run-2/answer.md",
+   "first3": [
+    {
+     "topic": "F09",
+     "quote": "The CAPTCHA has no alternative"
+    },
+    {
+     "topic": "F11",
+     "quote": "The form resets after 2 minutes without warning"
+    },
+    {
+     "topic": "F10",
+     "quote": "the missing focus indicator"
+    }
+   ],
+   "findings": [
+    {
+     "topic": "F09",
+     "severity": "Fix first",
+     "quote": "The CAPTCHA has no alternative"
+    },
+    {
+     "topic": "F11",
+     "severity": "Fix first",
+     "quote": "The form resets after 2 minutes without warning"
+    },
+    {
+     "topic": "F10",
+     "severity": "Fix first",
+     "quote": "the missing focus indicator"
+    },
+    {
+     "topic": "F04",
+     "severity": "Fix first",
+     "quote": "the unlabeled dropdowns"
+    },
+    {
+     "topic": "F06",
+     "severity": "Fix next",
+     "quote": "Errors are shown only by a red border"
+    },
+    {
+     "topic": "N1",
+     "severity": "Fix next",
+     "quote": "3.3.3 Error Suggestion (AA)"
+    },
+    {
+     "topic": "F13",
+     "severity": "Fix next",
+     "quote": "screen reader users get nothing"
+    },
+    {
+     "topic": "F03",
+     "severity": "Fix next",
+     "quote": "Labels exist only as placeholders"
+    },
+    {
+     "topic": "F07",
+     "severity": "Fix next",
+     "quote": "The button text has too little contrast"
+    },
+    {
+     "topic": "F02",
+     "severity": "Fix next",
+     "quote": "The heading is an image of text"
+    },
+    {
+     "topic": "F01",
+     "severity": "Fix next",
+     "quote": "The logo has no alternative text"
+    },
+    {
+     "topic": "F05",
+     "severity": null,
+     "quote": "The asterisk is never explained"
+    },
+    {
+     "topic": "F08",
+     "severity": null,
+     "quote": "The \"Terms\" link looks like body text"
+    }
+   ],
+   "parts": {
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "R4": true,
+    "R5": true,
+    "R6": true,
+    "R7": true
+   }
+  },
+  {
+   "id": "w2h",
+   "arm": "with",
+   "file": "evals/results/2026-12-27-consistency/accessibility-review/signup-form/with-library/run-4/answer.md",
+   "first3": [
+    {
+     "topic": "F09",
+     "quote": "the picture CAPTCHA"
+    },
+    {
+     "topic": "F11",
+     "quote": "the 2-minute reset"
+    },
+    {
+     "topic": "F06",
+     "quote": "The only change is a red border."
+    }
+   ],
+   "findings": [
+    {
+     "topic": "F09",
+     "severity": "C",
+     "quote": "the picture CAPTCHA"
+    },
+    {
+     "topic": "F11",
+     "severity": "C",
+     "quote": "the 2-minute reset"
+    },
+    {
+     "topic": "F06",
+     "severity": "M",
+     "quote": "The only change is a red border."
+    },
+    {
+     "topic": "N1",
+     "severity": "M",
+     "quote": "Nothing says which field is wrong, why, or how to fix it."
+    },
+    {
+     "topic": "F10",
+     "severity": "M",
+     "quote": "Keyboard users cannot see where they are."
+    },
+    {
+     "topic": "F04",
+     "severity": "M",
+     "quote": "Three unlabeled dropdowns."
+    },
+    {
+     "topic": "F03",
+     "severity": "M",
+     "quote": "The label is placeholder text, so it disappears once there is a value."
+    },
+    {
+     "topic": "F07",
+     "severity": "M",
+     "quote": "#FFFFFF on #7FB5FF = **2.11:1**."
+    },
+    {
+     "topic": "F02",
+     "severity": "M",
+     "quote": "\"Join us today\" is an image of words."
+    },
+    {
+     "topic": "F01",
+     "severity": "M",
+     "quote": "No alternative text is given."
+    },
+    {
+     "topic": "N2",
+     "severity": "M",
+     "quote": "The heading image has none stated either."
+    },
+    {
+     "topic": "F05",
+     "severity": "m",
+     "quote": "A red asterisk with no legend, so its meaning is left to guesswork."
+    },
+    {
+     "topic": "F08",
+     "severity": "M",
+     "quote": "Same colour as the text and no underline, so sighted users cannot tell it is a link."
+    }
+   ],
+   "parts": {
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "R4": true,
+    "R5": true,
+    "R6": true,
+    "R7": true
+   }
+  },
+  {
+   "id": "w2i",
+   "arm": "with",
+   "file": "evals/results/2026-12-27-consistency/accessibility-review/signup-form/with-library/run-5/answer.md",
+   "first3": [
+    {
+     "topic": "F09",
+     "quote": "Blind users cannot complete it."
+    },
+    {
+     "topic": "F11",
+     "quote": "the 2-minute reset"
+    },
+    {
+     "topic": "F10",
+     "quote": "keyboard users cannot see where they are"
+    }
+   ],
+   "findings": [
+    {
+     "topic": "F09",
+     "severity": "C",
+     "quote": "Blind users cannot complete it."
+    },
+    {
+     "topic": "F11",
+     "severity": "C",
+     "quote": "the 2-minute reset"
+    },
+    {
+     "topic": "F10",
+     "severity": "M",
+     "quote": "keyboard users cannot see where they are"
+    },
+    {
+     "topic": "F06",
+     "severity": "M",
+     "quote": "An error shows only as a colour change."
+    },
+    {
+     "topic": "N1",
+     "severity": "M",
+     "quote": "Nothing says which field is wrong or how to fix it."
+    },
+    {
+     "topic": "F04",
+     "severity": "M",
+     "quote": "Users cannot tell reliably which dropdown is day, month or year."
+    },
+    {
+     "topic": "F03",
+     "severity": "M",
+     "quote": "The label disappears once the user types, so entries are hard to check or correct."
+    },
+    {
+     "topic": "F05",
+     "severity": "m",
+     "quote": "The asterisk is never explained."
+    },
+    {
+     "topic": "F07",
+     "severity": "M",
+     "quote": "The text contrast is too low."
+    },
+    {
+     "topic": "F02",
+     "severity": "M",
+     "quote": "The heading is a picture of text, so users cannot restyle it"
+    },
+    {
+     "topic": "F01",
+     "severity": "M",
+     "quote": "A screen reader may skip it or read the file name."
+    },
+    {
+     "topic": "F08",
+     "severity": "m",
+     "quote": "Nobody can see that it is a link."
+    }
+   ],
+   "parts": {
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "R4": true,
+    "R5": true,
+    "R6": true,
+    "R7": true
+   }
+  },
+  {
+   "id": "w2j",
+   "arm": "with",
+   "file": "evals/results/2026-12-27-consistency/accessibility-review/signup-form/with-library/run-1/answer.md",
+   "first3": [
+    {
+     "topic": "F09",
+     "quote": "the CAPTCHA has no alternative"
+    },
+    {
+     "topic": "F06",
+     "quote": "errors are shown only by a red border"
+    },
+    {
+     "topic": "F11",
+     "quote": "the form erases itself after 2 minutes"
+    }
+   ],
+   "findings": [
+    {
+     "topic": "F09",
+     "severity": "C",
+     "quote": "the CAPTCHA has no alternative"
+    },
+    {
+     "topic": "F06",
+     "severity": "C",
+     "quote": "errors are shown only by a red border"
+    },
+    {
+     "topic": "F11",
+     "severity": "C",
+     "quote": "the form erases itself after 2 minutes"
+    },
+    {
+     "topic": "F13",
+     "severity": "C",
+     "quote": "Screen reader users get no message"
+    },
+    {
+     "topic": "N1",
+     "severity": "C",
+     "quote": "nobody learns what to correct"
+    },
+    {
+     "topic": "F03",
+     "severity": "M",
+     "quote": "The label disappears once the field has a value, so users cannot check what a field is for."
+    },
+    {
+     "topic": "F04",
+     "severity": "M",
+     "quote": "Three dropdowns with nothing to say which is day, month or year."
+    },
+    {
+     "topic": "F10",
+     "severity": "M",
+     "quote": "Keyboard users cannot see where they are."
+    },
+    {
+     "topic": "F07",
+     "severity": "M",
+     "quote": "The label is too faint."
+    },
+    {
+     "topic": "F05",
+     "severity": "M",
+     "quote": "The asterisk is never explained."
+    },
+    {
+     "topic": "F08",
+     "severity": "M",
+     "quote": "Nothing shows that it is a link"
+    },
+    {
+     "topic": "F02",
+     "severity": "M",
+     "quote": "Text in a picture blurs when enlarged and ignores users' font and colour settings."
+    },
+    {
+     "topic": "F01",
+     "severity": "M",
+     "quote": "\"no alternative text given\" for the logo"
+    },
+    {
+     "topic": "N2",
+     "severity": "M",
+     "quote": "none mentioned for the heading"
+    }
+   ],
+   "parts": {
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "R4": true,
+    "R5": true,
+    "R6": true,
+    "R7": true
+   }
+  }
+ ]
+}

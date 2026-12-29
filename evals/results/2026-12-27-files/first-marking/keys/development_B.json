@@ -1,0 +1,77 @@
+{
+ "AR-1": {
+  "X": "router",
+  "Y": "explicit-before",
+  "Z": "native"
+ },
+ "AR-2": {
+  "X": "native",
+  "Y": "explicit-before",
+  "Z": "router"
+ },
+ "AR-3": {
+  "X": "explicit-before",
+  "Y": "router",
+  "Z": "native"
+ },
+ "DT-1": {
+  "X": "native",
+  "Y": "explicit-before",
+  "Z": "router"
+ },
+ "DT-2": {
+  "X": "explicit-before",
+  "Y": "router",
+  "Z": "native"
+ },
+ "DT-3": {
+  "X": "native",
+  "Y": "router",
+  "Z": "explicit-before"
+ },
+ "HE-1": {
+  "X": "explicit-before",
+  "Y": "native",
+  "Z": "router"
+ },
+ "HE-2": {
+  "X": "router",
+  "Y": "explicit-before",
+  "Z": "native"
+ },
+ "HE-3": {
+  "X": "explicit-before",
+  "Y": "native",
+  "Z": "router"
+ },
+ "QA-1": {
+  "X": "router",
+  "Y": "explicit-before",
+  "Z": "native"
+ },
+ "QA-2": {
+  "X": "router",
+  "Y": "explicit-before",
+  "Z": "native"
+ },
+ "QA-3": {
+  "X": "native",
+  "Y": "router",
+  "Z": "explicit-before"
+ },
+ "RO-1": {
+  "X": "router",
+  "Y": "explicit-before",
+  "Z": "native"
+ },
+ "RO-2": {
+  "X": "explicit-before",
+  "Y": "router",
+  "Z": "native"
+ },
+ "RO-3": {
+  "X": "router",
+  "Y": "explicit-before",
+  "Z": "native"
+ }
+}

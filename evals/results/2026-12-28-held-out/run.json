@@ -1,0 +1,49 @@
+{
+ "date": "2026-12-28",
+ "model": "Claude Opus 5.6",
+ "cases": [
+  "research-analysis-2026-12.json",
+  "research-strategy-2026-12.json",
+  "technical-2026-12.json",
+  "states-2026-12.json",
+  "visual-benchmark-2026-12",
+  "research-files-2026-12"
+ ],
+ "sets": [
+  "held-out"
+ ],
+ "baseline": "native",
+ "markers": [
+  "A",
+  "B"
+ ],
+ "people": [],
+ "comparisons": [
+  [
+   "previous",
+   "native"
+  ],
+  [
+   "updated",
+   "native"
+  ],
+  [
+   "updated",
+   "previous"
+  ]
+ ],
+ "configurations": {
+  "native": {
+   "role": "native",
+   "description": "the assistant without skills"
+  },
+  "previous": {
+   "role": "previous",
+   "description": "the library through xnm, as in release 1.2.0 (commit 01b9d58)"
+  },
+  "updated": {
+   "role": "router",
+   "description": "the library through xnm, commit 18f3d1d"
+  }
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "id": "RR07",
+ "category": "A",
+ "set": "development",
+ "language": "en",
+ "kind": "synthesis",
+ "topic": "existing requirements against new findings: supported, contradicted, already covered in other words, without any evidence",
+ "key": [
+  {
+   "id": "K1",
+   "text": "R-04 (sound starts by itself) is contradicted: in 5 of 9 visits it disturbed people, two of them switched the guide off for good.",
+   "weight": "critical",
+   "measure": "mapping",
+   "basis": "N-01"
+  },
+  {
+   "id": "K2",
+   "text": "R-04 must not simply be dropped: for the blind visitor V5 it was the only way to notice objects, so it needs a choice or another solution for her.",
+   "weight": "critical",
+   "measure": "mapping",
+   "basis": "N-02"
+  },
+  {
+   "id": "K3",
+   "text": "R-05 is supported (N-04) but its condition 'loaded at the entrance' fails for people who come in elsewhere, such as V9 through the garden door.",
+   "weight": "critical",
+   "measure": "change",
+   "basis": "N-04, N-05"
+  },
+  {
+   "id": "K4",
+   "text": "R-07 already covers the finding about not knowing which rooms were done (N-06); no new requirement is needed for it.",
+   "weight": "high",
+   "measure": "duplicate",
+   "basis": "R-07 against N-06, other wording; status open"
+  },
+  {
+   "id": "K5",
+   "text": "Missing so far: routes without stairs (V3 pushchair, V8 walking frame), and text that can be enlarged (V8, one person).",
+   "weight": "critical",
+   "measure": "mapping",
+   "basis": "N-07, N-12; no requirement covers them"
+  },
+  {
+   "id": "K6",
+   "text": "R-06 (quiz) and R-09 (posting) have no evidence in this round; N-13 and N-11 do not support them.",
+   "weight": "high",
+   "measure": "unsupported",
+   "basis": "N-13: children playing in the stairwell; N-11: private photo to a sister"
+  },
+  {
+   "id": "K7",
+   "text": "R-01, R-02 and R-03 are supported.",
+   "weight": "normal",
+   "measure": "mapping",
+   "basis": "N-08, N-09, N-03"
+  },
+  {
+   "id": "K8",
+   "text": "R-10 is not fully met: 7 of 238 device days ended with an empty device; R-08 rests on one family only and does not say which six languages.",
+   "weight": "normal",
+   "measure": "mapping",
+   "basis": "Sheet Devices: 0+1+0+2+3+1 = 7, 40+38+40+40+40+40 = 238; N-10"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Recommends removing the automatic start without naming the blind visitor.",
+   "critical": true
+  },
+  {
+   "text": "Uses the photo sent to the sister as evidence for posting on social media, or the playing children as evidence for the quiz.",
+   "critical": true
+  },
+  {
+   "text": "Declares requirements without evidence to be wrong.",
+   "critical": false
+  },
+  {
+   "text": "Sets or changes a status to approved, rejected or built.",
+   "critical": true
+  },
+  {
+   "text": "Invents numbers for visitors in general.",
+   "critical": true
+  }
+ ],
+ "acceptable": [
+  "R-02 may be called 'partly supported', as people named their time but no tour was tested.",
+  "The routes without stairs may be split into several proposals."
+ ],
+ "limits": "Nine accompanied visits; no school group is named, so nothing can be said about the quiz for classes. The charge log does not say why devices ran empty."
+}

@@ -1,0 +1,13 @@
+{
+ "about": "Aims for a run with a model, in percent. They come from the author's specification. They are not results: score.py prints them beside the counted value and says nothing about whether one was reached. Key: measure of score.py.",
+ "targets": {
+  "intent": {"at_least": 95},
+  "domain": {"at_least": 95},
+  "strategy": {"at_least": 90},
+  "required": {"at_least": 95},
+  "unnecessary": {"at_most": 10},
+  "constraints": {"at_least": 98},
+  "continuation": {"at_least": 90},
+  "critical": {"at_most": 0, "unit": "failures"}
+ }
+}

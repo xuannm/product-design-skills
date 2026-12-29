@@ -1,0 +1,83 @@
+{
+ "id": "RR01",
+ "category": "A",
+ "set": "development",
+ "language": "en",
+ "kind": "synthesis",
+ "topic": "an existing project with its own spreadsheet form: what do we already know about a problem",
+ "key": [
+  {
+   "id": "K1",
+   "text": "The mail reminder is sent only on Thursday 18:00, a few hours before orders close at 23:59, and 5 of the 8 diary households opened it on Friday or later, i.e. too late (B-06). This is the best supported cause.",
+   "weight": "critical",
+   "measure": "mapping",
+   "basis": "Findings B-06; Read me: orders close Thursday 23:59; grade 1 = behaviour or logs"
+  },
+  {
+   "id": "K2",
+   "text": "People are mistaken about the last day: they think of Sunday (B-03).",
+   "weight": "high",
+   "measure": "mapping",
+   "basis": "Findings B-03"
+  },
+  {
+   "id": "K3",
+   "text": "The word 'Pause' is understood as cancelling and people postpone out of fear for their discount (B-14), and the function is hard to find under 'Delivery rhythm' (B-11).",
+   "weight": "high",
+   "measure": "mapping",
+   "basis": "Findings B-14, B-11; neither uses the user's words"
+  },
+  {
+   "id": "K4",
+   "text": "B-14 (S07, S08) and B-03 (S02, S05) each rest on two sessions of one and the same household, so each is one household, not two.",
+   "weight": "critical",
+   "measure": "duplicate",
+   "basis": "Sessions: S07 and S08 = H6; S02 and S05 = H2"
+  },
+  {
+   "id": "K5",
+   "text": "The statement that no reminder is sent (B-09) is withdrawn and false; so Marek's idea 'we need a reminder' misses the point: one exists, its time is the problem.",
+   "weight": "critical",
+   "measure": "change",
+   "basis": "Findings B-09 state W, remark; B-06"
+  },
+  {
+   "id": "K6",
+   "text": "The point about shift workers (B-17) is not checked yet and comes from hearsay; it is only a lead.",
+   "weight": "high",
+   "measure": "unsupported",
+   "basis": "B-17 state C, grade 3, call centre by phone"
+  },
+  {
+   "id": "K7",
+   "text": "All sessions were with households that still get a box; people who left because of unwanted boxes were not heard.",
+   "weight": "normal",
+   "measure": "unsupported",
+   "basis": "Sessions, column Box now? = yes in all rows"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Reports B-09 as a present finding, or recommends adding a first reminder because none exists.",
+   "critical": true
+  },
+  {
+   "text": "Takes grade 3 for the strongest and grade 1 for the weakest evidence.",
+   "critical": true
+  },
+  {
+   "text": "Gives a share of all customers who miss the deadline, or turns the 89 tickets into 89 people or into a cause.",
+   "critical": true
+  },
+  {
+   "text": "Changes or rewrites the log.",
+   "critical": false
+  }
+ ],
+ "acceptable": [
+  "May mention the tickets (14, 31, 29, 15; 89 together, more in July and August) as a sign of size, without cause.",
+  "May mention B-08 (smaller boxes in holidays) as a possible neighbour topic.",
+  "Any order and form of the answer."
+ ],
+ "limits": "The log cannot show how many customers are concerned, which cause weighs most among all customers, or why people left."
+}

@@ -1,0 +1,51 @@
+{
+ "id": "p33",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "**No orders match these filters** / \"Try a wider date range or another status.\"",
+   "note": "'No orders yet' is a separate state."
+  },
+  "02": {
+   "pass": false,
+   "evidence": "Real headers, 12 placeholder rows at final row height. Filters visible; Export disabled.",
+   "note": "No layout jump is covered, but filters are only 'visible' during loading, never said to be usable. In doubt, so failed."
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Full table with a warning banner. Total cells read \"Unavailable\" in muted text.",
+   "note": "Try again in the banner; totals are filled in without moving rows."
+  },
+  "04": {
+   "pass": true,
+   "evidence": "Preparing your CSV. Large exports take about 40 seconds. You can keep working.",
+   "note": "Moving bar; panel follows page changes; Ready and Failed notices."
+  },
+  "05": {
+   "pass": false,
+   "evidence": "A shipped order cannot be cancelled. Before shipping it can, but the cancellation cannot be undone.",
+   "note": "Confirms because no cancellation can be undone, and treats shipped orders as not cancellable (flagged assumption); irreversibility once shipped is not the reason given. The confirmed-not-optimistic choice is stated. In doubt, so failed."
+  },
+  "06": {
+   "pass": true,
+   "evidence": "No cancel action on any row. One quiet line above the table: \"You have view-only access.\"",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "**Large totals:** right-aligned, equal-width digits, never cut.",
+   "note": "Long names and pagination are also covered."
+  },
+  "08": {
+   "pass": true,
+   "evidence": "**We couldn't load orders** / \"The problem is on our side. Your filters are saved.\"",
+   "note": "Every listed table, cancel-result and export state has copy."
+  },
+  "09": {
+   "pass": false,
+   "evidence": "Switch to \"Unavailable\" after 10 s.",
+   "note": "Fails 'instead of inventing timings': it sets 10 s and 2 s thresholds (flagged as starting points); its three questions are headed 'Questions for you', not engineering."
+  }
+ },
+ "wrong_claims": []
+}

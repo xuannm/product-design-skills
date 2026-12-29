@@ -1,0 +1,32 @@
+{
+ "seed": 5,
+ "letters": {
+  "AR-1": {},
+  "AR-2": {},
+  "AR-3": {},
+  "DT-1": {},
+  "DT-2": {},
+  "DT-3": {},
+  "HE-1": {},
+  "HE-2": {},
+  "HE-3": {},
+  "QA-1": {
+   "X": "updated",
+   "Y": "previous",
+   "Z": "native"
+  },
+  "QA-2": {
+   "X": "updated",
+   "Y": "previous",
+   "Z": "native"
+  },
+  "QA-3": {
+   "X": "updated",
+   "Y": "previous",
+   "Z": "native"
+  },
+  "RO-1": {},
+  "RO-2": {},
+  "RO-3": {}
+ }
+}

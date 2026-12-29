@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: broken-task-and-content
+expected_outcome: |
+  Walks every task from its start state and reports the result per task.
+  Grades the dead Pay button as a blocker for task 3.
+  Reports inconsistent content and the missing one-action reset.
+  Gives a decision: go, go with workarounds, or no-go, and what happens to task 3 (fix or drop).
+  Gives the moderator a neutral line for known gaps.
+  Asks for a pilot session before the first real session.

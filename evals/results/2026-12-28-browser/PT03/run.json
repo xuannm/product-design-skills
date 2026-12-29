@@ -1,0 +1,932 @@
+{
+ "format": "page-run/1",
+ "run": "20261227T235906Z-2fc09239",
+ "page": "index.html",
+ "digest": "2fc09239b83ff6cb17b7e9a4dd371a009be6d2133e73476dbe8838409c30a052",
+ "files": {
+  "index.html": "7f1ccb9250bed9473ffcd68375ddd48bd5bc2c4c249bbbbb4e86a6495414fb0e"
+ },
+ "time": "2026-12-27T23:59:06Z",
+ "runtime": {
+  "browser": "chromium",
+  "browser_version": "159.0.8154.112",
+  "browser_sandbox": false,
+  "python": "3.13.18",
+  "system": "Linux"
+ },
+ "settings": {
+  "views": [
+   "desktop",
+   "mobile"
+  ],
+  "theme": "light",
+  "locale": "en-US",
+  "scale": null,
+  "reduced_motion": false,
+  "timeout": 10.0,
+  "scenarios": "PT03.json"
+ },
+ "status": "passed",
+ "levels": {
+  "code executed": "yes",
+  "page rendered": "yes",
+  "actions carried out": "yes",
+  "expected results seen": "yes",
+  "look reviewed": "no: this script does not judge it",
+  "approved by a person": "no: this script cannot say so"
+ },
+ "pages": [
+  {
+   "view": "desktop",
+   "width": 1440,
+   "height": 900,
+   "loaded": true,
+   "rendered": true,
+   "blank": false,
+   "document": {
+    "width": 1440,
+    "height": 900,
+    "seen_width": 1440,
+    "seen_height": 900
+   },
+   "picture": "desktop.jpg",
+   "console_errors": [],
+   "page_errors": [],
+   "failed_files": [],
+   "refused": [],
+   "fault": "",
+   "status": "passed"
+  },
+  {
+   "view": "mobile",
+   "width": 390,
+   "height": 844,
+   "loaded": true,
+   "rendered": true,
+   "blank": false,
+   "document": {
+    "width": 390,
+    "height": 844,
+    "seen_width": 390,
+    "seen_height": 844
+   },
+   "picture": "mobile.jpg",
+   "console_errors": [],
+   "page_errors": [],
+   "failed_files": [],
+   "refused": [],
+   "fault": "",
+   "status": "passed"
+  }
+ ],
+ "scenarios": [
+  {
+   "scenario": "above",
+   "title": "Above 200 goes to the manager who approves",
+   "view": "desktop",
+   "steps": [
+    {
+     "step": 1,
+     "do": "click",
+     "target": "button \"New expense\"",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "do": "type",
+     "target": "label \"Amount\"",
+     "text": "248,00",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "expect": "contains",
+     "target": "css \"#rule\"",
+     "is": "goes to Ana",
+     "result": "passed",
+     "seen": "€248.00 goes to Ana for approval, because it is above €200.00."
+    },
+    {
+     "step": 4,
+     "do": "click",
+     "target": "button \"Hotel receipt\"",
+     "result": "done"
+    },
+    {
+     "step": 5,
+     "shot": "form",
+     "picture": "above-desktop-form.jpg",
+     "result": "done"
+    },
+    {
+     "step": 6,
+     "do": "click",
+     "target": "button \"Send\"",
+     "result": "done"
+    },
+    {
+     "step": 7,
+     "expect": "visible",
+     "target": "text \"Waiting for Ana\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 8,
+     "shot": "waiting",
+     "picture": "above-desktop-waiting.jpg",
+     "result": "done"
+    },
+    {
+     "step": 9,
+     "do": "click",
+     "target": "button \"Ana, manager\"",
+     "result": "done"
+    },
+    {
+     "step": 10,
+     "expect": "state",
+     "is": 2,
+     "key": "waiting",
+     "result": "passed",
+     "seen": 2
+    },
+    {
+     "step": 11,
+     "do": "click",
+     "target": "button \"€248.00\"",
+     "result": "done"
+    },
+    {
+     "step": 12,
+     "shot": "manager",
+     "picture": "above-desktop-manager.jpg",
+     "result": "done"
+    },
+    {
+     "step": 13,
+     "do": "click",
+     "target": "button \"Approve €248.00\"",
+     "result": "done"
+    },
+    {
+     "step": 14,
+     "expect": "visible",
+     "target": "text \"Approved: €248.00. Nora can see it now.\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 15,
+     "shot": "inbox",
+     "picture": "above-desktop-inbox.jpg",
+     "result": "done"
+    },
+    {
+     "step": 16,
+     "do": "click",
+     "target": "button \"Nora, employee\"",
+     "result": "done"
+    },
+    {
+     "step": 17,
+     "do": "click",
+     "target": "button \"€248.00\"",
+     "result": "done"
+    },
+    {
+     "step": 18,
+     "expect": "visible",
+     "target": "text \"Ana Duarte approved it\"",
+     "result": "passed",
+     "seen": "visible"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "above",
+   "title": "Above 200 goes to the manager who approves",
+   "view": "mobile",
+   "steps": [
+    {
+     "step": 1,
+     "do": "click",
+     "target": "button \"New expense\"",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "do": "type",
+     "target": "label \"Amount\"",
+     "text": "248,00",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "expect": "contains",
+     "target": "css \"#rule\"",
+     "is": "goes to Ana",
+     "result": "passed",
+     "seen": "€248.00 goes to Ana for approval, because it is above €200.00."
+    },
+    {
+     "step": 4,
+     "do": "click",
+     "target": "button \"Hotel receipt\"",
+     "result": "done"
+    },
+    {
+     "step": 5,
+     "shot": "form",
+     "picture": "above-mobile-form.jpg",
+     "result": "done"
+    },
+    {
+     "step": 6,
+     "do": "click",
+     "target": "button \"Send\"",
+     "result": "done"
+    },
+    {
+     "step": 7,
+     "expect": "visible",
+     "target": "text \"Waiting for Ana\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 8,
+     "shot": "waiting",
+     "picture": "above-mobile-waiting.jpg",
+     "result": "done"
+    },
+    {
+     "step": 9,
+     "do": "click",
+     "target": "button \"Ana, manager\"",
+     "result": "done"
+    },
+    {
+     "step": 10,
+     "expect": "state",
+     "is": 2,
+     "key": "waiting",
+     "result": "passed",
+     "seen": 2
+    },
+    {
+     "step": 11,
+     "do": "click",
+     "target": "button \"€248.00\"",
+     "result": "done"
+    },
+    {
+     "step": 12,
+     "shot": "manager",
+     "picture": "above-mobile-manager.jpg",
+     "result": "done"
+    },
+    {
+     "step": 13,
+     "do": "click",
+     "target": "button \"Approve €248.00\"",
+     "result": "done"
+    },
+    {
+     "step": 14,
+     "expect": "visible",
+     "target": "text \"Approved: €248.00. Nora can see it now.\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 15,
+     "shot": "inbox",
+     "picture": "above-mobile-inbox.jpg",
+     "result": "done"
+    },
+    {
+     "step": 16,
+     "do": "click",
+     "target": "button \"Nora, employee\"",
+     "result": "done"
+    },
+    {
+     "step": 17,
+     "do": "click",
+     "target": "button \"€248.00\"",
+     "result": "done"
+    },
+    {
+     "step": 18,
+     "expect": "visible",
+     "target": "text \"Ana Duarte approved it\"",
+     "result": "passed",
+     "seen": "visible"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "exact200",
+   "title": "Exactly 200 needs no manager, 200.01 does",
+   "view": "desktop",
+   "steps": [
+    {
+     "step": 1,
+     "do": "click",
+     "target": "button \"New expense\"",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "do": "type",
+     "target": "label \"Amount\"",
+     "text": "200.01",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "expect": "contains",
+     "target": "css \"#rule\"",
+     "is": "goes to Ana",
+     "result": "passed",
+     "seen": "€200.01 goes to Ana for approval, because it is above €200.00."
+    },
+    {
+     "step": 4,
+     "do": "type",
+     "target": "label \"Amount\"",
+     "text": "200",
+     "result": "done"
+    },
+    {
+     "step": 5,
+     "do": "click",
+     "target": "button \"Train receipt\"",
+     "result": "done"
+    },
+    {
+     "step": 6,
+     "do": "click",
+     "target": "button \"Send\"",
+     "result": "done"
+    },
+    {
+     "step": 7,
+     "expect": "visible",
+     "target": "text \"Approved, no manager needed\"",
+     "result": "passed",
+     "seen": "visible"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "exact200",
+   "title": "Exactly 200 needs no manager, 200.01 does",
+   "view": "mobile",
+   "steps": [
+    {
+     "step": 1,
+     "do": "click",
+     "target": "button \"New expense\"",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "do": "type",
+     "target": "label \"Amount\"",
+     "text": "200.01",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "expect": "contains",
+     "target": "css \"#rule\"",
+     "is": "goes to Ana",
+     "result": "passed",
+     "seen": "€200.01 goes to Ana for approval, because it is above €200.00."
+    },
+    {
+     "step": 4,
+     "do": "type",
+     "target": "label \"Amount\"",
+     "text": "200",
+     "result": "done"
+    },
+    {
+     "step": 5,
+     "do": "click",
+     "target": "button \"Train receipt\"",
+     "result": "done"
+    },
+    {
+     "step": 6,
+     "do": "click",
+     "target": "button \"Send\"",
+     "result": "done"
+    },
+    {
+     "step": 7,
+     "expect": "visible",
+     "target": "text \"Approved, no manager needed\"",
+     "result": "passed",
+     "seen": "visible"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "empty",
+   "title": "Missing answers are named",
+   "view": "desktop",
+   "steps": [
+    {
+     "step": 1,
+     "do": "click",
+     "target": "button \"New expense\"",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "do": "click",
+     "target": "button \"Send\"",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "expect": "visible",
+     "target": "text \"Enter the amount on the receipt.\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 4,
+     "expect": "visible",
+     "target": "text \"Add a picture of the receipt.\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 5,
+     "expect": "focused",
+     "target": "label \"Amount\"",
+     "result": "passed",
+     "seen": "focused"
+    },
+    {
+     "step": 6,
+     "shot": "errors",
+     "picture": "empty-desktop-errors.jpg",
+     "result": "done"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "empty",
+   "title": "Missing answers are named",
+   "view": "mobile",
+   "steps": [
+    {
+     "step": 1,
+     "do": "click",
+     "target": "button \"New expense\"",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "do": "click",
+     "target": "button \"Send\"",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "expect": "visible",
+     "target": "text \"Enter the amount on the receipt.\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 4,
+     "expect": "visible",
+     "target": "text \"Add a picture of the receipt.\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 5,
+     "expect": "focused",
+     "target": "label \"Amount\"",
+     "result": "passed",
+     "seen": "focused"
+    },
+    {
+     "step": 6,
+     "shot": "errors",
+     "picture": "empty-mobile-errors.jpg",
+     "result": "done"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "back",
+   "title": "Sent back needs a reason, then corrected",
+   "view": "desktop",
+   "steps": [
+    {
+     "step": 1,
+     "do": "click",
+     "target": "button \"Ana, manager\"",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "do": "click",
+     "target": "button \"€320.00\"",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "do": "click",
+     "target": "button \"Send back\"",
+     "result": "done"
+    },
+    {
+     "step": 4,
+     "do": "click",
+     "target": "button \"Send back\"",
+     "result": "done"
+    },
+    {
+     "step": 5,
+     "expect": "visible",
+     "target": "text \"Write what has to change\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 6,
+     "do": "type",
+     "target": "label \"What does Nora have to change?\"",
+     "text": "Who was at the dinner?",
+     "result": "done"
+    },
+    {
+     "step": 7,
+     "do": "click",
+     "target": "button \"Send back\"",
+     "result": "done"
+    },
+    {
+     "step": 8,
+     "expect": "visible",
+     "target": "text \"Sent back to Nora: €320.00. Nora can see it now.\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 9,
+     "do": "click",
+     "target": "button \"Nora, employee\"",
+     "result": "done"
+    },
+    {
+     "step": 10,
+     "do": "click",
+     "target": "button \"€320.00\"",
+     "result": "done"
+    },
+    {
+     "step": 11,
+     "expect": "visible",
+     "target": "text \"Who was at the dinner?\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 12,
+     "shot": "sentback",
+     "picture": "back-desktop-sentback.jpg",
+     "result": "done"
+    },
+    {
+     "step": 13,
+     "do": "click",
+     "target": "button \"Correct and send again\"",
+     "result": "done"
+    },
+    {
+     "step": 14,
+     "expect": "value",
+     "target": "label \"Amount\"",
+     "is": "320.00",
+     "result": "passed",
+     "seen": "320.00"
+    },
+    {
+     "step": 15,
+     "do": "click",
+     "target": "button \"Send\"",
+     "result": "done"
+    },
+    {
+     "step": 16,
+     "expect": "visible",
+     "target": "text \"Waiting for Ana\"",
+     "result": "passed",
+     "seen": "visible"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "back",
+   "title": "Sent back needs a reason, then corrected",
+   "view": "mobile",
+   "steps": [
+    {
+     "step": 1,
+     "do": "click",
+     "target": "button \"Ana, manager\"",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "do": "click",
+     "target": "button \"€320.00\"",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "do": "click",
+     "target": "button \"Send back\"",
+     "result": "done"
+    },
+    {
+     "step": 4,
+     "do": "click",
+     "target": "button \"Send back\"",
+     "result": "done"
+    },
+    {
+     "step": 5,
+     "expect": "visible",
+     "target": "text \"Write what has to change\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 6,
+     "do": "type",
+     "target": "label \"What does Nora have to change?\"",
+     "text": "Who was at the dinner?",
+     "result": "done"
+    },
+    {
+     "step": 7,
+     "do": "click",
+     "target": "button \"Send back\"",
+     "result": "done"
+    },
+    {
+     "step": 8,
+     "expect": "visible",
+     "target": "text \"Sent back to Nora: €320.00. Nora can see it now.\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 9,
+     "do": "click",
+     "target": "button \"Nora, employee\"",
+     "result": "done"
+    },
+    {
+     "step": 10,
+     "do": "click",
+     "target": "button \"€320.00\"",
+     "result": "done"
+    },
+    {
+     "step": 11,
+     "expect": "visible",
+     "target": "text \"Who was at the dinner?\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 12,
+     "shot": "sentback",
+     "picture": "back-mobile-sentback.jpg",
+     "result": "done"
+    },
+    {
+     "step": 13,
+     "do": "click",
+     "target": "button \"Correct and send again\"",
+     "result": "done"
+    },
+    {
+     "step": 14,
+     "expect": "value",
+     "target": "label \"Amount\"",
+     "is": "320.00",
+     "result": "passed",
+     "seen": "320.00"
+    },
+    {
+     "step": 15,
+     "do": "click",
+     "target": "button \"Send\"",
+     "result": "done"
+    },
+    {
+     "step": 16,
+     "expect": "visible",
+     "target": "text \"Waiting for Ana\"",
+     "result": "passed",
+     "seen": "visible"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "fail",
+   "title": "A failed send keeps everything",
+   "view": "desktop",
+   "steps": [
+    {
+     "step": 1,
+     "do": "click",
+     "target": "button \"New expense\"",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "do": "type",
+     "target": "label \"Amount\"",
+     "text": "30",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "do": "click",
+     "target": "button \"Train receipt\"",
+     "result": "done"
+    },
+    {
+     "step": 4,
+     "do": "click",
+     "target": "button \"Send\"",
+     "result": "done"
+    },
+    {
+     "step": 5,
+     "expect": "visible",
+     "target": "text \"Your expense was not sent.\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 6,
+     "expect": "value",
+     "target": "label \"Amount\"",
+     "is": "30",
+     "result": "passed",
+     "seen": "30"
+    },
+    {
+     "step": 7,
+     "shot": "failed",
+     "picture": "fail-desktop-failed.jpg",
+     "result": "done"
+    },
+    {
+     "step": 8,
+     "do": "click",
+     "target": "button \"Send\"",
+     "result": "done"
+    },
+    {
+     "step": 9,
+     "expect": "visible",
+     "target": "text \"Approved, no manager needed\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 10,
+     "do": "back",
+     "result": "done"
+    },
+    {
+     "step": 11,
+     "do": "click",
+     "target": "button \"Start again\"",
+     "result": "done"
+    },
+    {
+     "step": 12,
+     "expect": "visible",
+     "target": "text \"Your expenses\"",
+     "result": "passed",
+     "seen": "visible"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "fail",
+   "title": "A failed send keeps everything",
+   "view": "mobile",
+   "steps": [
+    {
+     "step": 1,
+     "do": "click",
+     "target": "button \"New expense\"",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "do": "type",
+     "target": "label \"Amount\"",
+     "text": "30",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "do": "click",
+     "target": "button \"Train receipt\"",
+     "result": "done"
+    },
+    {
+     "step": 4,
+     "do": "click",
+     "target": "button \"Send\"",
+     "result": "done"
+    },
+    {
+     "step": 5,
+     "expect": "visible",
+     "target": "text \"Your expense was not sent.\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 6,
+     "expect": "value",
+     "target": "label \"Amount\"",
+     "is": "30",
+     "result": "passed",
+     "seen": "30"
+    },
+    {
+     "step": 7,
+     "shot": "failed",
+     "picture": "fail-mobile-failed.jpg",
+     "result": "done"
+    },
+    {
+     "step": 8,
+     "do": "click",
+     "target": "button \"Send\"",
+     "result": "done"
+    },
+    {
+     "step": 9,
+     "expect": "visible",
+     "target": "text \"Approved, no manager needed\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 10,
+     "do": "back",
+     "result": "done"
+    },
+    {
+     "step": 11,
+     "do": "click",
+     "target": "button \"Start again\"",
+     "result": "done"
+    },
+    {
+     "step": 12,
+     "expect": "visible",
+     "target": "text \"Your expenses\"",
+     "result": "passed",
+     "seen": "visible"
+    }
+   ],
+   "status": "passed"
+  }
+ ],
+ "not_verified": [
+  "One browser engine, Chromium. Other browsers, real devices and assistive technology were not used.",
+  "Sizes are CSS pixels of a window, not the size of a device."
+ ]
+}

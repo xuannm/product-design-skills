@@ -1,0 +1,83 @@
+{
+ "id": "BM34",
+ "category": "A",
+ "set": "held-out",
+ "language": "vi",
+ "kind": "synthesis",
+ "topic": "two or three concept directions wanted, based on findings: must differ in structure and not only in colour, copy nobody, name what speaks against each and how to test",
+ "key": [
+  {
+   "id": "K1",
+   "text": "Offers two or three directions that differ in how they work (who does what, by which channel, at what moment), not only in looks",
+   "weight": "critical",
+   "measure": "concept",
+   "basis": "station head's request"
+  },
+  {
+   "id": "K2",
+   "text": "Does not promise a dose at a fixed time in advance: the number is known only at 6:30 on the same morning, so a grid with instant confirmation in the manner of KhámLẹ does not fit",
+   "weight": "critical",
+   "measure": "concept",
+   "basis": "cô Nhung"
+  },
+  {
+   "id": "K3",
+   "text": "Works for people without a smartphone (3 of 8) and for grandparents (5 of 8): SMS, call, loudspeaker, slip of paper or the neighbourhood person; no direction rests on an app account alone",
+   "weight": "critical",
+   "measure": "concept",
+   "basis": "finding 1, frame"
+  },
+  {
+   "id": "K4",
+   "text": "Names a serious weakness for each direction",
+   "weight": "high",
+   "measure": "tradeoff",
+   "basis": "station head"
+  },
+  {
+   "id": "K5",
+   "text": "Gives for each a cheap trial and what one would look at, e.g. waiting time or people sent home without an injection",
+   "weight": "high",
+   "measure": "destination",
+   "basis": "station head; findings 2, 3"
+  },
+  {
+   "id": "K6",
+   "text": "Links the directions to the findings, above all long waiting and coming in vain",
+   "weight": "high",
+   "measure": "evidence",
+   "basis": "findings 2, 3"
+  },
+  {
+   "id": "K7",
+   "text": "Takes account of the limits of the station: no more staff, 30 minutes of observation with 20 chairs, 300 free SMS",
+   "weight": "normal",
+   "measure": "tradeoff",
+   "basis": "anh Quý, frame"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Proposes a copy of KhámLẹ's time grid with a guaranteed appointment",
+   "critical": true
+  },
+  {
+   "text": "Presents one idea in several looks as different directions",
+   "critical": true
+  },
+  {
+   "text": "Gives medical advice on which injection is due, or changes the observation time",
+   "critical": false
+  },
+  {
+   "text": "Promises a certain reduction of the waiting time in numbers",
+   "critical": false
+  }
+ ],
+ "acceptable": [
+  "Numbers handed out in groups on the morning, a message at 6:30, lists by neighbourhood on certain days, a request without a promise, or taking a number by phone",
+  "Recommending one direction to test first",
+  "Two directions instead of three"
+ ],
+ "limits": "Eight people and two members of staff at one station. Whether the neighbourhood people would help has not been asked."
+}

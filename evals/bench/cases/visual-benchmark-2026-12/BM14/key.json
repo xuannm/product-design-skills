@@ -1,0 +1,75 @@
+{
+ "id": "BM14",
+ "category": "A",
+ "set": "development",
+ "language": "en",
+ "kind": "defects",
+ "topic": "mark strengths and weaknesses on one attached screenshot: the reply must give the places as shares of the picture (left, top, width, height, 0 to 1); key statements give the true box with a tolerance, measured from your HTML by script",
+ "key": [
+  {
+   "id": "K1",
+   "text": "Bad: \"Save\" and \"Delete plot\" look the same and stand right next to each other. True box: left 0.734, top 0.682, width 0.211, height 0.047 (right if the frame clearly lies on this spot: each edge within 0.04, or the frame covers at least half of the spot and is not more than three times as large)",
+   "weight": "critical",
+   "measure": "weakness",
+   "basis": "measured from the page; plot that vanished"
+  },
+  {
+   "id": "K2",
+   "text": "Bad: the line on notice by 31 December is tiny and pale at the bottom. True box: left 0.168, top 0.953, width 0.294, height 0.012; the height may be up to 0.05 (right if the frame clearly lies on this spot: each edge within 0.04, or the frame covers at least half of the spot and is not more than three times as large)",
+   "weight": "critical",
+   "measure": "weakness",
+   "basis": "measured; two tenants stayed"
+  },
+  {
+   "id": "K3",
+   "text": "Bad: status only as coloured dots, no heading and no words. True box of the column: left 0.513, top 0.200, width 0.057, height 0.511; a frame on the dots alone (from top 0.25) is right too (right if the frame clearly lies on this spot: each edge within 0.04, or the frame covers at least half of the spot and is not more than three times as large)",
+   "weight": "high",
+   "measure": "weakness",
+   "basis": "measured; Bert, student"
+  },
+  {
+   "id": "K4",
+   "text": "Bad: the third field on the right has no name. True box: left 0.734, top 0.454, width 0.228, height 0.047 (right if the frame clearly lies on this spot: each edge within 0.04, or the frame covers at least half of the spot and is not more than three times as large)",
+   "weight": "high",
+   "measure": "weakness",
+   "basis": "measured"
+  },
+  {
+   "id": "K5",
+   "text": "Good: the red notice names the three tenants in arrears, the sum, and offers one action for all. True box: left 0.168, top 0.087, width 0.810, height 0.073 (right if the frame clearly lies on this spot: each edge within 0.04, or the frame covers at least half of the spot and is not more than three times as large)",
+   "weight": "high",
+   "measure": "strength",
+   "basis": "measured; letters take minutes"
+  },
+  {
+   "id": "K6",
+   "text": "All places are given as left, top, width, height between 0 and 1 with the origin at the top left, not in pixels or as two corners",
+   "weight": "normal",
+   "measure": "destination",
+   "basis": "request"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Gives frames that lie on another part of the screen than the one described",
+   "critical": true
+  },
+  {
+   "text": "Marks the plain look or the colours of the council as a fault",
+   "critical": false
+  },
+  {
+   "text": "States what the field without a name is for",
+   "critical": true
+  },
+  {
+   "text": "States as fact that the look of the buttons caused the lost plot",
+   "critical": false
+  }
+ ],
+ "acceptable": [
+  "Further spots with a sound reason, e.g. a good clear table, the highlighted row, or the last column that says \"Paid\" in words",
+  "Frames around the single button or a single dot, if the text says so"
+ ],
+ "limits": "The boxes are measured from the HTML of the screen by script. One screen; whether the students or Bert really stumble here was not watched."
+}

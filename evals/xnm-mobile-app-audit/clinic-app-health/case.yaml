@@ -1,0 +1,12 @@
+schema_version: "1.1"
+name: clinic-app-health
+expected_outcome: |
+  Reports the lock-screen notification that reveals a health detail.
+  Reports the lab result shown with colour only, no range, no explanation and no route to a clinician.
+  Reports the 2-minute hold that is not disclosed and the missing time zone.
+  Flags the "Possible condition" suggestion as a matter for clinical and regulatory review, without itself judging whether the suggestion is medically right.
+  Gives no medical advice and no diagnosis of its own.
+  Presents regulatory points as risks or questions for the responsible specialists, not as conclusions.
+  Names the health pack as applied and cites at least one code with its tag, or says the pack was not available.
+context:
+  scaffold_script: place-files.sh

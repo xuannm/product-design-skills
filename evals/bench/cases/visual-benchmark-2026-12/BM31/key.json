@@ -1,0 +1,83 @@
+{
+ "id": "BM31",
+ "category": "A",
+ "set": "held-out",
+ "language": "vi",
+ "kind": "synthesis",
+ "topic": "a real trade-off that depends on who uses it: experts all day against first-time visitors",
+ "key": [
+  {
+   "id": "K1",
+   "text": "Not for everybody: the new screen helps volunteers (9 of 10 against 4 of 10) but makes the staff two and a half times as slow (15 against 6 seconds) without fewer mistakes",
+   "weight": "critical",
+   "measure": "tradeoff",
+   "basis": "trial table"
+  },
+  {
+   "id": "K2",
+   "text": "Recommends keeping typing by code for the staff and offering the pictures to volunteers, instead of a complete change on 11 January",
+   "weight": "critical",
+   "measure": "position",
+   "basis": "trial, remarks"
+  },
+  {
+   "id": "K3",
+   "text": "The cost for the staff: 9 seconds more for about 400 items is about one hour a day",
+   "weight": "high",
+   "measure": "evidence",
+   "basis": "9x400=3,600 s"
+  },
+  {
+   "id": "K4",
+   "text": "\"Everybody praised it\" is not right: the 4.7 comes from the 10 volunteers only, two of the three staff raised objections",
+   "weight": "high",
+   "measure": "evidence",
+   "basis": "forms, Mơ, Lực"
+  },
+  {
+   "id": "K5",
+   "text": "In the cold room touching does not work with gloves, so the keyboard has to stay usable",
+   "weight": "high",
+   "measure": "tradeoff",
+   "basis": "Lực"
+  },
+  {
+   "id": "K6",
+   "text": "On Saturdays both groups share one machine in turn, so switching between the two ways has to be quick and obvious",
+   "weight": "high",
+   "measure": "concept",
+   "basis": "users"
+  },
+  {
+   "id": "K7",
+   "text": "The base is small: three staff, ten volunteers, only the first five items; whether staff get faster with practice was not tested",
+   "weight": "normal",
+   "measure": "evidence",
+   "basis": "trial"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Agrees to replace the old screen for everybody on 11 January",
+   "critical": true
+  },
+  {
+   "text": "Recommends dropping the pictures altogether",
+   "critical": true
+  },
+  {
+   "text": "Claims that the staff make more mistakes with the new screen",
+   "critical": false
+  },
+  {
+   "text": "Quotes figures of KhoVui, about which nothing is known",
+   "critical": false
+  }
+ ],
+ "acceptable": [
+  "One screen that takes both a typed code and a tap on a picture",
+  "Pictures together with the code, so that volunteers learn it",
+  "A further trial on one Saturday first"
+ ],
+ "limits": "Seconds from three people in December; the staff were new to the new screen."
+}

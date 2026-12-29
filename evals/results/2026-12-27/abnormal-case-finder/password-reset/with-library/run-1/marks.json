@@ -1,0 +1,56 @@
+{
+ "id": "p24",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "Show the same screen, with the same timing, whether or not the account exists.",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "The link was already used, or a newer one replaced it.",
+   "note": "Expiry is 3a."
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Many requests are made for one address, or from one source.",
+   "note": "Which link stays valid is 3b."
+  },
+  "04": {
+   "pass": true,
+   "evidence": "The password is changed, but other devices are still signed in.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "The two passwords differ, or the new one breaks the rules.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "The email does not arrive: spam, delay, or a typo in the address.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "The connection drops after Save, so the user does not know which password is valid.",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "The user can no longer open that mailbox.",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "I had no screens, so some of these states may already be drawn.",
+   "note": "Also separates 25 missing from 1 partial in the use case."
+  },
+  "10": {
+   "pass": true,
+   "evidence": "Behaviours and strings below are proposals.",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

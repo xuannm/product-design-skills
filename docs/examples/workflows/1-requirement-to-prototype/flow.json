@@ -1,0 +1,26 @@
+{
+  "title": "Extending one loan",
+  "initial": "loans",
+  "require_feedback": true,
+  "states": [
+    {"id": "loans", "name": "My loans"},
+    {"id": "confirm", "name": "Confirm extension"},
+    {"id": "asking", "name": "Waiting for the answer", "waits": true},
+    {"id": "unknown", "name": "Result not known", "exception": true},
+    {"id": "done", "name": "Extended", "final": true},
+    {"id": "refused", "name": "Refused", "final": true},
+    {"id": "not", "name": "Not extended", "exception": true}
+  ],
+  "transitions": [
+    {"from": "loans", "to": "confirm", "label": "member chooses Extend [the app knows no reason against it]", "feedback": "new date and fee are shown"},
+    {"from": "confirm", "to": "loans", "label": "member goes back", "feedback": "list, nothing changed"},
+    {"from": "confirm", "to": "asking", "label": "member agrees", "feedback": "note at the button"},
+    {"from": "asking", "to": "done", "label": "answer EXTENDED", "feedback": "screen with the new date"},
+    {"from": "asking", "to": "refused", "label": "answer RESERVED, LIMIT or CHECK_DUE", "feedback": "screen with the reason"},
+    {"from": "asking", "to": "unknown", "label": "no answer after 15 seconds", "feedback": "screen: result not known", "timeout": true},
+    {"from": "unknown", "to": "done", "label": "member checks again [date has changed]", "feedback": "screen with the new date"},
+    {"from": "unknown", "to": "not", "label": "member checks again [date has not changed]", "feedback": "screen: not extended"},
+    {"from": "unknown", "to": "unknown", "label": "member checks again [no answer]", "timeout": true, "feedback": "screen stays, says so"},
+    {"from": "not", "to": "confirm", "label": "member tries again", "feedback": "new date and fee are shown"}
+  ]
+}

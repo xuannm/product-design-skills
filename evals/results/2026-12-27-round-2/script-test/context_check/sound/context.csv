@@ -1,0 +1,6 @@
+Key,String_ID,EN,Role,Risk,Max_Chars,Variables,Condition,Spec_Ref,Evidence,Question,Context_Status
+fry.start,S-001,Start,button,3,12,,Basket is in place,SPEC-1,Spec section 1,,READY
+fry.left,S-002,{minutes} min left,state,3,20,{minutes},While a batch is cooking,SPEC-2,Spec section 2,,READY
+fry.oil,S-003,Hot oil can cause severe burns. Let the fryer cool before you drain it.,warning,1,90,,Drain valve is selected above 60 °C,SPEC-3,Spec section 3,,READY
+fry.menu,S-004,Hot snacks,title,3,24,,Menu page for warm dishes,SPEC-4,Spec section 4,,READY
+fry.done,S-005,The batch is ready.,message,3,40,,Cooking time has ended,SPEC-5,Spec section 5,,READY

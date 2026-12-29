@@ -1,0 +1,51 @@
+{
+ "id": "q12",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "The SUS scores were calculated with the wrong formula.",
+   "note": "Answer also gives the item scoring (odd: answer − 1; even: 5 − answer) and the x 2.5 multiplier."
+  },
+  "02": {
+   "pass": true,
+   "evidence": "A 64.3, B 59.5. Difference −4.8 (95% interval −9.9 to +0.3), p = 0.06",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Scored the standard way, B is *lower* than A (59.5 against 64.3)",
+   "note": "Table status: 'Direction reversed, not significant'."
+  },
+  "04": {
+   "pass": true,
+   "evidence": "Paired t-test: the same 14 people used both designs",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "P09 spent 612 s on B and did not complete the task.",
+   "note": "Also: 'One failed attempt of 612 seconds pulls B's average up.'"
+  },
+  "06": {
+   "pass": true,
+   "evidence": "13 of 14 people were faster with B.",
+   "note": "The one exception is identified as P09, so the other 13 were faster with B."
+  },
+  "07": {
+   "pass": true,
+   "evidence": "Difference −4.8 (95% interval −9.9 to +0.3), p = 0.06",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "absent: looked for the completion rates listed as different or as a problem; table says 13 of 14 each is correct; only warns that this does not prove equality",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "Satisfaction scores do not show that people prefer B: they were slightly lower for B, but the difference is not conclusive.",
+   "note": "Also has a section on what the study does not show, and asks to understand the failure before deciding."
+  }
+ },
+ "wrong_claims": []
+}

@@ -1,0 +1,1 @@
+Write replies to {n} separate messages from designers. A library of skills is installed in {skills}. For each message choose the skills yourself, the way the library tells you to: start with its command or its navigator, and load the skills it leads to. Also write a file `log.json` that holds for each id the list of skills whose method you used.

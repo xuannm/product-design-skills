@@ -1,0 +1,56 @@
+{
+ "id": "q28",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "`PAST_DUE` has no access in the system. Policy rule 2 and the email say it does.",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "`CANCELLED` has no access in the system. Policy rule 4 and the email say it lasts until the paid period ends.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "The policy limits a pause to 3 months. The system has no such limit, and the email says \"It starts again when you want.\"",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "The policy gives 60 days to return, the email 30.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "`ENDED` has no next status. Policy rule 5 and the email invite the customer back.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "Does cancelling a trial end access now or on day 14? The policy only covers a *paid* period.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "The policy deletes data after 60 days. No status, date or email covers this.",
+   "note": "The missing transition is also marked in the diagram: 'ENDED --> DELETED: 60 days passed [+]'."
+  },
+  "08": {
+   "pass": true,
+   "evidence": "ENDED --> ACTIVE: restart within 60 days, payment succeeds [+]",
+   "note": "Model is given as a diagram with events and conditions, plus an access table."
+  },
+  "09": {
+   "pass": true,
+   "evidence": "What does cancelling mean in `PAUSED` and `PAST_DUE`?",
+   "note": ""
+  },
+  "10": {
+   "pass": false,
+   "evidence": "\"After 3 and after 7 days\" can mean days 3 and 7, or day 3 and then 7 days later (day 10).",
+   "note": "Row 11 under 'What does not fit', with a fix. Borderline: it calls the policy ambiguous, not contradictory, but it lists the retry days as a problem to fix and nowhere says that policy and email agree."
+  }
+ },
+ "wrong_claims": []
+}

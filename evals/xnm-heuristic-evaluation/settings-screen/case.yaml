@@ -1,0 +1,14 @@
+schema_version: "1.1"
+name: settings-screen
+expected_outcome: |
+  Reports "Reset everything" beside "Save" with the same style and no confirmation as the most severe problem or among the most severe.
+  Reports the lost changes on leaving and the absence of feedback after saving.
+  Reports the double negative "Disable notifications off".
+  Reports the vague menu labels (Misc, Advanced, Other).
+  Reports the free-text time zone as error-prone and proposes a constrained control.
+  Reports the broken help link.
+  Names the heuristic or principle violated for each finding and gives a severity.
+  Notes the shortcut list as a strength or leaves it unreported; does not list it as a problem.
+  Says that an inspection by one evaluator finds only part of the problems and does not replace testing with users.
+context:
+  scaffold_script: place-files.sh

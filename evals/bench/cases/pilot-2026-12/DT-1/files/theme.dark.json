@@ -1,0 +1,144 @@
+{
+  "$description": "Fernhill dark theme. Same names in both themes.",
+  "color": {
+    "$type": "color",
+    "surface": {
+      "default": {
+        "$value": "{color.neutral.900}"
+      },
+      "raised": {
+        "$value": "{color.neutral.800}"
+      },
+      "sunken": {
+        "$value": "{color.neutral.950}"
+      },
+      "inverse": {
+        "$value": "{color.neutral.50}"
+      }
+    },
+    "text": {
+      "default": {
+        "$value": "{color.neutral.50}"
+      },
+      "muted": {
+        "$value": "{color.neutral.400}"
+      },
+      "disabled": {
+        "$value": "{color.neutral.500}"
+      },
+      "link": {
+        "$value": "{color.brand.300}"
+      },
+      "on-action": {
+        "$value": "{color.neutral.0}"
+      },
+      "on-danger": {
+        "$value": "{color.neutral.0}"
+      },
+      "inverse": {
+        "$value": "{color.neutral.900}"
+      }
+    },
+    "border": {
+      "subtle": {
+        "$value": "{color.neutral.700}"
+      },
+      "default": {
+        "$value": "{color.neutral.600}"
+      },
+      "strong": {
+        "$value": "{color.neutral.400}"
+      },
+      "focus": {
+        "$value": "{color.blue.300}"
+      }
+    },
+    "action": {
+      "primary": {
+        "default": {
+          "$value": "{color.brand.600}"
+        },
+        "hover": {
+          "$value": "{color.brand.700}"
+        },
+        "pressed": {
+          "$value": "{color.brand.800}"
+        },
+        "disabled": {
+          "$value": "{color.neutral.700}"
+        }
+      },
+      "secondary": {
+        "default": {
+          "$value": "{color.neutral.800}"
+        },
+        "hover": {
+          "$value": "{color.neutral.700}"
+        },
+        "pressed": {
+          "$value": "{color.neutral.600}"
+        }
+      },
+      "danger": {
+        "default": {
+          "$value": "{color.red.600}"
+        },
+        "hover": {
+          "$value": "{color.red.700}"
+        }
+      }
+    },
+    "status": {
+      "info": {
+        "bg": {
+          "$value": "{color.blue.900}"
+        },
+        "text": {
+          "$value": "{color.blue.200}"
+        }
+      },
+      "success": {
+        "bg": {
+          "$value": "{color.green.900}"
+        },
+        "text": {
+          "$value": "{color.green.200}"
+        }
+      },
+      "warning": {
+        "bg": {
+          "$value": "{color.amber.900}"
+        },
+        "text": {
+          "$value": "{color.amber.200}"
+        },
+        "border": {
+          "$value": "{color.amber.400}"
+        }
+      },
+      "danger": {
+        "bg": {
+          "$value": "{color.red.900}"
+        },
+        "text": {
+          "$value": "{color.red.200}"
+        },
+        "border": {
+          "$value": "{color.red.400}"
+        }
+      }
+    }
+  },
+  "shape": {
+    "$type": "dimension",
+    "control-radius": {
+      "$value": "{radius.md}"
+    },
+    "card-radius": {
+      "$value": "{radius.lg}"
+    },
+    "chip-radius": {
+      "$value": "{radius.full}"
+    }
+  }
+}

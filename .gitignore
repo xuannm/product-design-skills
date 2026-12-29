@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+dist/
+page-run/
+page-check/
+node_modules/

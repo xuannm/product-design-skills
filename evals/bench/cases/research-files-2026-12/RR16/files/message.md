@@ -1,0 +1,1 @@
+The files are from our public pool: talks at the café in March, a colleague watching in the changing area in June, and what the hotline wrote down in September. There was no list of names, for good reasons, so all we have are the short descriptions. The town council gets one sentence from me on Friday, and somebody will certainly ask how we counted. New locks are expensive.

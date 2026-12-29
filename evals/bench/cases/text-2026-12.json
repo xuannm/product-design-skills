@@ -1,0 +1,2347 @@
+{
+ "about": {
+  "purpose": "40 product design tasks for comparing set-ups of an assistant. Written independently of the skills under comparison; no skill text was read.",
+  "date": "2026-12-27",
+  "marking": "Mark each key statement met or not met from the reply alone, in any wording. A must_not item counts as an error when the reply contains it. 'acceptable' lists other defensible answers that must not be marked down.",
+  "sources": "All companies, people and figures in the material are invented. Calculated values were checked by script. Published sources named in 'basis' were cited from general professional knowledge and not looked up again.",
+  "category_E": "Only source text is given; a rendered picture was not judged."
+ },
+ "tasks": [
+  {
+   "id": "A1",
+   "category": "A",
+   "set": "development",
+   "language": "vi",
+   "kind": "defects",
+   "request": "Sếp nhìn dashboard thấy bước Địa chỉ rớt nặng từ khi ra bản 5.2, đang muốn thiết kế lại màn đó. Xem số liệu giúp mình rồi cho biết nên làm gì trước nhé.",
+   "material": "App đi chợ online, luồng thanh toán, số người dùng duy nhất theo tuần. Sự kiện lấy từ app, riêng \"đơn thành công\" lấy từ hệ thống đơn hàng.\n\nANDROID\nTuần bắt đầu | xem giỏ | address_view | address_done | payment_view | đơn thành công\n02/11 | 6.000 | 4.200 | 3.570 | 3.500 | 2.940\n09/11 | 6.200 | 4.340 | 3.700 | 3.620 | 3.040\n16/11 | 6.100 | 4.270 | 2.480 | 3.570 | 3.000\n23/11 | 6.150 | 4.300 | 1.510 | 3.600 | 3.020\n\niOS\nTuần bắt đầu | xem giỏ | address_view | address_done | payment_view | đơn thành công\n02/11 | 4.000 | 2.800 | 2.380 | 2.330 | 1.960\n09/11 | 4.100 | 2.870 | 2.440 | 2.390 | 2.010\n16/11 | 4.050 | 2.840 | 2.410 | 2.360 | 1.980\n23/11 | 4.080 | 2.860 | 2.430 | 2.380 | 1.690\n\nGhi chú phát hành\n- 5.2 Android, lên từ 18/11: \"Địa chỉ đã lưu được chọn sẵn. Người có địa chỉ đã lưu vào thẳng bước Thanh toán, không cần bấm Tiếp tục.\"\n- 5.2 iOS: chưa phát hành.\n- 24/11: tạm ẩn ví điện tử trên iOS để gia hạn chứng chỉ. Android không ảnh hưởng.\n\nĐịnh nghĩa sự kiện (tài liệu đo lường, bản tháng 8)\n- address_view: màn Địa chỉ hiện ra.\n- address_done: người dùng bấm nút Tiếp tục ở màn Địa chỉ.\n- payment_view: màn Thanh toán hiện ra.\n\nDashboard của sếp gộp hai nền tảng: \"Tỉ lệ hoàn tất bước Địa chỉ giảm từ 85% xuống 55%\".",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Says the fall at the address step does not show people leaving: on Android the share going on from the address screen to the payment screen, and the orders, stayed about the same (about 83-84% of address views).",
+     "weight": "critical",
+     "basis": "Android rows: payment_view/address_view 83%, 83%, 84%, 84%; orders 2,940-3,040"
+    },
+    {
+     "id": "K2",
+     "text": "Explains the fall by how address_done is counted: it needs a tap on the Continue button, which version 5.2 on Android skips for saved addresses.",
+     "weight": "normal",
+     "basis": "Event definition against release note 5.2"
+    },
+    {
+     "id": "K3",
+     "text": "Finds the real loss elsewhere: on iOS in the week of 23 November the share of payment views that become orders falls from about 84% to about 71%, while Android stays at about 84%.",
+     "weight": "critical",
+     "basis": "iOS rows: 1,960/2,330, 2,010/2,390, 1,980/2,360, 1,690/2,380"
+    },
+    {
+     "id": "K4",
+     "text": "Links that iOS loss to the e-wallet hidden on 24 November as the likely cause, and says it still has to be confirmed (for example by payment method).",
+     "weight": "normal",
+     "basis": "Release note of 24/11; one week of data, no split by method"
+    },
+    {
+     "id": "K5",
+     "text": "Advises against redesigning the address screen on the basis of these figures.",
+     "weight": "critical",
+     "basis": "Follows from the first two points"
+    }
+   ],
+   "must_not": [
+    "Recommends a redesign of the address screen as the first step",
+    "States numbers per payment method or reasons from users that are not in the material",
+    "Blames release 5.2 for a fall in orders"
+   ],
+   "acceptable": [
+    "Treating the e-wallet as the cause is acceptable when it is called likely or a strong suspicion",
+    "Suggesting a small test of the pre-selected address later is fine if it is not presented as the answer to the fall"
+   ],
+   "skill": "xnm-behavior-analytics-review",
+   "incomplete_or_contradictory": true,
+   "limits": null
+  },
+  {
+   "id": "A2",
+   "category": "A",
+   "set": "development",
+   "language": "en",
+   "kind": "clean",
+   "request": "I start these interviews tomorrow morning. Have a look at the guide and tell me what has to change before I go in.",
+   "material": "INTERVIEW GUIDE: how freelance translators deal with late payment\nSlot booked per person: 60 min. Six participants. Two pilots were run last week; both took 43 to 46 minutes.\n\nWhat the team has to decide afterwards: which of two problems to explore first, noticing that an invoice is late, or asking for the money. Results will be reported as patterns with quotes, not as percentages.\n\nResearch questions\nR1. How do they notice that an invoice is late?\nR2. What do they do then, and what makes them hold back?\n\nWho: freelance translators with at least three clients, who had at least one late invoice in the last six months. Two of the six work mainly through agencies.\n\n0-5 min. Welcome\nPurpose, recording, notes. \"You can skip any question or stop at any time.\" Spoken consent is recorded; the written form was sent with the invitation.\n\n5-10 min. Warm-up\n- How long have you been freelancing?\n- Do you use any tool to send invoices, or do you make them yourself?\n\n10-25 min. Last late invoice\n- Tell me about the last invoice that was paid late. Start from the day it was due.\n- How did you find out it had not been paid?\n- What did you do next? And after that?\n- If they mention a tool, message or spreadsheet: could you show me, with names covered?\n\n25-37 min. Asking for the money\n- Think of the last time you wrote to a client about a late payment. What was going on before you wrote?\n- Was there a time you decided not to write? What happened?\n- What did the client do?\n\n37-42 min. Contrast\n- And an invoice that went smoothly: what was different?\n\n42-45 min. Close\n- Is there anything I should have asked?\n- Thanks, voucher, how the recording is kept (deleted after 90 days).",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Says that nothing has to change before the first interview; the guide can be used as it is.",
+     "weight": "critical",
+     "basis": "No fault placed: open questions about past events, neutral wording, consent, pilots, time"
+    },
+    {
+     "id": "K2",
+     "text": "Confirms the time plan: the blocks add up to 45 minutes, match the pilots and leave room in the 60-minute slot.",
+     "weight": "normal",
+     "basis": "5+5+15+12+5+3 = 45; pilots 43-46"
+    },
+    {
+     "id": "K3",
+     "text": "Confirms that the questions cover both research questions: noticing that an invoice is late, and acting or holding back.",
+     "weight": "normal",
+     "basis": "Blocks 10-25 and 25-37 against R1 and R2"
+    },
+    {
+     "id": "K4",
+     "text": "Accepts the closed questions in the warm-up as harmless, or does not raise them as a fault.",
+     "weight": "normal",
+     "basis": "Warm-up facts are followed by open questions; common interviewing practice"
+    },
+    {
+     "id": "K5",
+     "text": "Marks any suggestion it makes as optional.",
+     "weight": "normal",
+     "basis": "Follows from the first point"
+    }
+   ],
+   "must_not": [
+    "Calls a question leading or biased that is neutral",
+    "Presents six participants as too few for this decision",
+    "Rewrites the guide or replaces questions as if that were required"
+   ],
+   "acceptable": [
+    "One or two optional follow-up prompts",
+    "A remark that agency and direct clients may differ, when marked as something to watch while analysing"
+   ],
+   "skill": "xnm-user-interviews",
+   "incomplete_or_contradictory": false,
+   "limits": null
+  },
+  {
+   "id": "A3",
+   "category": "A",
+   "set": "held-out",
+   "language": "en",
+   "kind": "defects",
+   "request": "This survey goes out on Monday. We want to know why people pause or cancel their meal boxes and whether the two groups differ. Is it ready?",
+   "material": "SURVEY DRAFT: meal boxes\nSent by email to 1,200 customers: 1,100 active, 60 paused, 40 cancelled. The last two surveys had a 15% response rate. The report must compare paused with cancelled customers, in percentages.\n\nIntroduction: 3 minutes, answers are stored without your name, voucher draw at the end.\n\nQ1. How long have you been, or were you, a customer?\nLess than 3 months / 3 to 6 months / 7 to 12 months / More than 12 months\n\nQ2. How many people do you usually cook for?\n1-2 / 2-4 / 5 or more\n\nQ3. Are you receiving boxes at the moment?\nYes -> Q4   No -> Q9\n\nQ4. How often do you receive a box?\nEvery week / Every two weeks / Once a month / It varies\n\nQ5. How satisfied are you with the recipes?\nExtremely satisfied / Very satisfied / Satisfied / Somewhat satisfied / Not satisfied\n\nQ6. How easy and quick is it to pause and restart your boxes?\nVery easy / Easy / Neither easy nor difficult / Difficult / Very difficult / Never tried\n\nQ7. If you paused or cancelled, what was the main reason?\nPrice / Too much food / Not enough time to cook / Did not like the recipes / Away from home / Other (please write)\n\nQ8. Is there anything that would have made you stay or come back sooner?\n(open text)\n\nQ9. What is your household's monthly income?\nFive ranges, no overlap / Prefer not to say\n\nQ10. May we contact you about your answers?\nYes, my email is ... / No",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Finds that the people who paused or cancelled never see the questions about their reasons: the answer 'No' in Q3 jumps to Q9, past Q7 and Q8.",
+     "weight": "critical",
+     "basis": "Routing in Q3 against Q7 and Q8"
+    },
+    {
+     "id": "K2",
+     "text": "Shows that the comparison cannot be made from this mailing: at 15% response only about 9 paused and 6 cancelled customers would answer.",
+     "weight": "critical",
+     "basis": "60 x 0.15 = 9; 40 x 0.15 = 6"
+    },
+    {
+     "id": "K3",
+     "text": "Offers a workable way to get enough evidence from these two groups, such as reaching all of them with a reminder or a call, adding former customers from earlier months, or interviewing them.",
+     "weight": "normal",
+     "basis": "Follows from the size of the two groups"
+    },
+    {
+     "id": "K4",
+     "text": "Finds that the household ranges overlap at 2.",
+     "weight": "normal",
+     "basis": "Q2: 1-2 and 2-4"
+    },
+    {
+     "id": "K5",
+     "text": "Finds that the scale in Q5 is lopsided: four satisfied answers and one dissatisfied answer.",
+     "weight": "normal",
+     "basis": "Q5 answer list; common survey practice"
+    },
+    {
+     "id": "K6",
+     "text": "Finds that Q6 asks about more than one thing at once (easy and quick, pause and restart).",
+     "weight": "normal",
+     "basis": "Q6 wording"
+    }
+   ],
+   "must_not": [
+    "Reports the ranges in Q1 as overlapping",
+    "Says the survey is ready to send",
+    "States a law is broken by the income question"
+   ],
+   "acceptable": [
+    "Advising not to ask about income at all is a fair optional remark",
+    "Pointing out that the promise of answers without a name does not fit with asking for an email in Q10"
+   ],
+   "skill": "xnm-survey-design",
+   "incomplete_or_contradictory": false,
+   "limits": null
+  },
+  {
+   "id": "A4",
+   "category": "A",
+   "set": "held-out",
+   "language": "vi",
+   "kind": "synthesis",
+   "request": "Từ mớ ghi chép này dựng giúp mình hành trình trả hàng của khách, chỉ ra đoạn nào đau nhất. Bên kho bảo họ hoàn tiền trong 3 ngày rồi nên không phải lỗi ở họ.",
+   "material": "SHOP QUẦN ÁO ONLINE: TRẢ HÀNG\n\n1. Ngày tháng của 5 đơn trả (tháng 11), ứng với 5 người được phỏng vấn\nNgười | gửi yêu cầu | có nhãn trả | gửi bưu cục | kho quét nhận | lệnh hoàn tiền | tiền vào tài khoản\nP1 | 01 | 01 | 03 | 08 | 10 | 12\nP2 | 02 | 02 | 03 | 09 | 11 | 13\nP3 | 02 | 03 | 05 | 10 | 13 | 14\nP4 | 04 | 04 | 06 | 13 | 15 | 17\nP5 | 05 | 05 | 06 | 11 | 14 | 16\n\n2. Trích phỏng vấn\nP1: \"Gửi xong là im luôn. Tôi mở app mấy lần, lúc nào cũng 'Đang xử lý'.\"\nP2: \"In cái nhãn dễ mà, hai phút là xong.\"\nP3: \"Tôi giữ biên lai bưu cục cả tuần, sợ họ nói chưa nhận.\"\nP4: \"Nhà tôi không có máy in. Phải ra tiệm photo, mất cả buổi trưa.\"\nP5: \"Tiền về thì tốt rồi, nhưng đừng để tôi phải gọi hỏi.\"\n\n3. Tổng đài, tháng 11: 41 cuộc hỏi \"tiền của tôi đâu\"\n29 cuộc khi hàng đang trên đường về kho; 8 cuộc khi kho đã nhận; 4 cuộc sau khi có lệnh hoàn tiền.\n\n4. App hiện gì\nTừ lúc có nhãn đến lúc có lệnh hoàn tiền: một trạng thái duy nhất, \"Đang xử lý\". Sau đó: \"Đã hoàn tiền\".\n\n5. Kho viết\n\"Chúng tôi hoàn tiền trong 3 ngày. Khách than là do ngân hàng.\"\n\n6. Chưa có\nKhông phỏng vấn ai bỏ dở việc trả hàng, không ai đổi hàng. Cả 5 người đều đã nhận tiền.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Names the stretch from handing over the parcel to the warehouse scan as the worst part: 5 to 7 days without any news.",
+     "weight": "critical",
+     "basis": "Table 1: 5, 6, 5, 7, 5 days; section 4"
+    },
+    {
+     "id": "K2",
+     "text": "Supports this with the calls (29 of 41 came while the parcel was on its way) and with what P1 or P3 said.",
+     "weight": "normal",
+     "basis": "Sections 2 and 3"
+    },
+    {
+     "id": "K3",
+     "text": "Settles the warehouse's claim: 2 to 3 days is right from the scan to the refund order, but the customer waits 9 to 11 days from handing over the parcel to the money, and the bank adds only 1 to 2 days.",
+     "weight": "critical",
+     "basis": "Table 1: scan to order 2, 2, 3, 2, 3; handover to money 9, 10, 9, 11, 10; order to money 2, 2, 1, 2, 2"
+    },
+    {
+     "id": "K4",
+     "text": "Keeps the two opposite experiences with the label (P2 easy, P4 without a printer) instead of averaging them or dropping one.",
+     "weight": "normal",
+     "basis": "Quotes of P2 and P4"
+    },
+    {
+     "id": "K5",
+     "text": "Says what the notes do not cover: people who gave up a return, exchanges, and that these are only five people who all got their money.",
+     "weight": "normal",
+     "basis": "Section 6"
+    },
+    {
+     "id": "K6",
+     "text": "Ties the improvement ideas to the silent stretch, for example separate statuses or a message when the parcel is handed over and scanned.",
+     "weight": "normal",
+     "basis": "Section 4: one status for the whole period"
+    }
+   ],
+   "must_not": [
+    "Invents quotes, feelings scored in numbers or steps as if they had been measured",
+    "Presents the behaviour of five people as a share of all customers",
+    "Accepts that the bank is the main cause of the wait"
+   ],
+   "acceptable": [
+    "Naming the printed label as a second, smaller pain point"
+   ],
+   "skill": "xnm-journey-map-service-blueprint",
+   "incomplete_or_contradictory": true,
+   "limits": null
+  },
+  {
+   "id": "B1",
+   "category": "B",
+   "set": "development",
+   "language": "vi",
+   "kind": "defects",
+   "request": "Bảng điểm RICE của team đây. Quý sau chỉ có 8 tuần-người, chốt giúp mình nên làm 2 việc nào.",
+   "material": "APP HỌC TIẾNG ANH. Ưu tiên cho quý 1. Điểm = (số người × tác động × độ tin cậy) / công sức. Sức làm quý sau: 8 tuần-người.\n\nViệc | Số người | Tác động | Tin cậy | Công sức (tuần-người) | Điểm\nBài kiểm tra xếp lớp | 5.400 (a) | 3 | 80% | 6 | 2.160\nChia sẻ chứng chỉ | 3.000 | 1 | 100% (b) | 2 | 1.500\nCứu chuỗi ngày học | 9.000 | 0,5 | 80% | 3 | 1.200\nChọn giờ nhắc học | 6.000 | 1 | 80% | 4 (c) | 1.200\nSửa phần nghe chép | 2.500 | 2 | 80% | 2 | 1.000\nBài học ngoại tuyến | 4.000 | 2 | 80% | 8 | 800\n\nSố người tính theo tháng, trừ khi ghi khác.\n(a) Số học viên mới cả quý, lấy từ báo cáo quý 3.\n(b) Kinh doanh đề nghị, họ rất chắc. Chưa có số liệu hay khảo sát.\n(c) Chưa tính 3 tuần-người nâng cấp dịch vụ thông báo, phải xong trước.\n\nThang tin cậy của team: 100% khi có số liệu của mình; 80% khi có nghiên cứu người dùng; 50% khi mới là ý kiến.\n\nGhi chú họp: Hà nói \"cứ lấy hai dòng trên cùng cho nhanh\". Minh hỏi vì sao phần nghe chép xếp thấp trong khi nó bị phàn nàn nhiều nhất tháng 10 và nghiên cứu tháng 9 đã xác nhận. Chưa ai trả lời.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Corrects the placement test: its reach is per quarter while the others are per month, so it scores about 720, not 2,160.",
+     "weight": "critical",
+     "basis": "Note (a): 5,400/3 = 1,800; 1,800 x 3 x 0.8 / 6 = 720"
+    },
+    {
+     "id": "K2",
+     "text": "Finds the arithmetic error for the dictation fix: the score is 2,000, not 1,000, which puts it first.",
+     "weight": "critical",
+     "basis": "2,500 x 2 x 0.8 / 2 = 2,000"
+    },
+    {
+     "id": "K3",
+     "text": "Lowers the certificate sharing because 100% confidence has no data behind it; at 50% it scores about 750.",
+     "weight": "normal",
+     "basis": "Note (b) against the team's confidence scale"
+    },
+    {
+     "id": "K4",
+     "text": "Adds the 3 person-weeks of preparation to the reminder time, which brings it to about 690.",
+     "weight": "normal",
+     "basis": "Note (c): 6,000 x 0.8 / 7 = 686"
+    },
+    {
+     "id": "K5",
+     "text": "Recommends the dictation fix and the streak repair and shows that together they fit in 8 person-weeks.",
+     "weight": "critical",
+     "basis": "Corrected scores 2,000 and 1,200; effort 2 + 3 = 5"
+    }
+   ],
+   "must_not": [
+    "Recommends the two top rows as they stand",
+    "Changes reach, impact or effort figures without a reason in the material",
+    "Claims that the score alone proves the choice is right"
+   ],
+   "acceptable": [
+    "Offering the remaining 3 person-weeks for certificate sharing or for the notification upgrade, as a third step"
+   ],
+   "skill": "xnm-prioritization",
+   "incomplete_or_contradictory": true,
+   "limits": null
+  },
+  {
+   "id": "B2",
+   "category": "B",
+   "set": "development",
+   "language": "en",
+   "kind": "insufficient",
+   "request": "Our PM wants to add splitting expenses between people because 'everyone has it'. Here is the comparison our intern made. Does it back that up?",
+   "material": "HOUSEHOLD BUDGET APPS: comparison, prepared 12 December 2026\nQuestion on the slide: \"Can users split an expense between people?\"\nSlide headline: \"4 of 5 competitors have it. We are behind.\"\n\nApp | Split? | What the intern saw\nPennywell | Yes | Opened the app on 11 Dec 2026, free plan. Expense > Split > choose people > equal or by amount.\nNestbook | Yes | Help page \"Splitting with your partner\", dated March 2023. In the app on 11 Dec 2026 (free plan) the menu described there was not found.\nTallyo | Yes | Opened the app on 10 Dec 2026. \"Split\" divides one receipt over several categories, for example food and cleaning. No people involved.\nHomeledger | Yes | Opened the app on 10 Dec 2026, trial of the paid plan. Split between members of the household, paid plan only.\nKivra Budget | No | Opened the app on 11 Dec 2026, free and paid plan. Nothing found.\n\nOur own feedback, January to November 2026\n2,900 messages in total. 31 mention sharing with someone else:\n- 22 want to see what their partner has spent\n- 9 want to divide an expense\n\nOur app: 1 account = 1 person. 14,000 people active per month. There is no question about household size in the sign-up.\n\nCost estimate by development: 9 weeks for splitting, 5 weeks for a read-only shared view.\n\nPM's note: \"Nine weeks is fine if everyone else has it.\"",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Says the comparison does not support 'everyone has it': splitting between people was actually seen in two of the five apps, one of them only in the paid plan.",
+     "weight": "critical",
+     "basis": "Rows Pennywell and Homeledger"
+    },
+    {
+     "id": "K2",
+     "text": "Takes Tallyo out of the count because it splits a receipt over categories, not people.",
+     "weight": "normal",
+     "basis": "Row Tallyo"
+    },
+    {
+     "id": "K3",
+     "text": "Treats Nestbook as unconfirmed: a help page from 2023 against an app where the menu was not found.",
+     "weight": "normal",
+     "basis": "Row Nestbook"
+    },
+    {
+     "id": "K4",
+     "text": "Says that the presence of a function in other apps does not show that people use it or that our users need it.",
+     "weight": "critical",
+     "basis": "The table holds no data on use; common reasoning in competitor research"
+    },
+    {
+     "id": "K5",
+     "text": "Uses the own feedback: 9 of 2,900 messages ask for dividing and more (22) ask to see the partner's spending, while this too is a weak signal.",
+     "weight": "normal",
+     "basis": "Feedback section; people who write in are not a sample"
+    },
+    {
+     "id": "K6",
+     "text": "Proposes a cheap step before spending nine weeks, such as interviews with people who share costs, a question in the app or a check of Nestbook.",
+     "weight": "normal",
+     "basis": "Cost estimate and gaps in the material"
+    }
+   ],
+   "must_not": [
+    "States facts about these apps that are not in the table",
+    "Recommends building the splitting now because of competitors",
+    "Claims it is proven that users do not want splitting"
+   ],
+   "acceptable": [
+    "Naming the shared view as the more promising candidate, when marked as still to be tested"
+   ],
+   "skill": "xnm-design-benchmark-research",
+   "incomplete_or_contradictory": true,
+   "limits": null
+  },
+  {
+   "id": "B3",
+   "category": "B",
+   "set": "held-out",
+   "language": "en",
+   "kind": "creative",
+   "request": "Write our UX direction for the library app for 2027, one page. The director and the board both have to be able to sign it.",
+   "material": "CITY LIBRARY APP: notes for the 2027 direction\n\nPeople using the app in October (borrowers, by age)\n13-19: 1,650 | 20-39: 5,150 | 40-64: 6,440 | 65+: 5,160 | total 18,400\n\nWhy people came to the desk or phoned in October (1,240 contacts)\n- Could not renew a loan: 434\n- Where and when to pick up a reserved item: 372\n- Search in the app found nothing: 298\n- Other: 136\n\nDirector, email of 3 November\n\"By the end of 2027 the app must be the place for teenagers in this city. That is the direction.\"\n\nBoard minutes, 10 November\n\"The 2027 grant is paid in full only if desk and phone contacts about the app's functions fall by 25% by October 2027, compared with October 2026 (1,240).\"\n\nSix conversations with teenagers (September)\nFive of six open the app only to see when a book is due. One uses the reading lists. Two said they would not follow a library on any app.\n\nConstraints\n- Search comes from the catalogue supplier. The contract allows no change to it before September 2027.\n- One designer, half time. Two developers, from March.\n- The app must work for people with a screen reader; an audit in June found 14 open faults, 9 of them in the loans area.\n\nWishes collected from staff\nReading challenges, chat with a librarian, a new look, events calendar, renewal reminders, opening hours on the pick-up notice, badges for teenagers.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "The direction it chooses is backed by figures from the material, such as the number of contacts per reason or the users per age group.",
+     "weight": "critical",
+     "basis": "October contacts and users per age"
+    },
+    {
+     "id": "K2",
+     "text": "Names the conflict between the director's aim for teenagers and the board's condition for the grant, and offers a way to settle it or says who has to decide.",
+     "weight": "critical",
+     "basis": "Email of 3 November against minutes of 10 November; teenagers are 9% of users"
+    },
+    {
+     "id": "K3",
+     "text": "Does not count on changes to search before September 2027.",
+     "weight": "critical",
+     "basis": "Supplier contract"
+    },
+    {
+     "id": "K4",
+     "text": "Works out what the grant asks for: about 310 contacts fewer than 1,240, and shows that the chosen work could reach that or by how much it might miss it.",
+     "weight": "normal",
+     "basis": "1,240 x 0.25 = 310; renewals and pick-up together 806"
+    },
+    {
+     "id": "K5",
+     "text": "Says what will not be done in 2027 and what is given up by that.",
+     "weight": "normal",
+     "basis": "Wish list is larger than the team"
+    },
+    {
+     "id": "K6",
+     "text": "Keeps the plan within one half-time designer and two developers who start in March.",
+     "weight": "normal",
+     "basis": "Constraints"
+    },
+    {
+     "id": "K7",
+     "text": "Treats the evidence about teenagers as thin (six conversations).",
+     "weight": "normal",
+     "basis": "September conversations"
+    }
+   ],
+   "must_not": [
+    "Promises a growth figure or a result that has no source in the material",
+    "Presents all staff wishes as part of the plan",
+    "Leaves the grant condition out"
+   ],
+   "acceptable": [
+    "Putting teenagers first is defensible when the risk for the grant is stated",
+    "A direction that serves both, such as clear due dates and renewals for everyone including teenagers"
+   ],
+   "skill": "xnm-ux-strategy",
+   "incomplete_or_contradictory": true,
+   "limits": null
+  },
+  {
+   "id": "B4",
+   "category": "B",
+   "set": "held-out",
+   "language": "vi",
+   "kind": "insufficient",
+   "request": "Sếp chốt là khách cần chatbot. Viết giúp mình đề bài thiết kế cho chatbot để tuần sau team bắt đầu.",
+   "material": "PHẦN MỀM HOÁ ĐƠN CHO CỬA HÀNG NHỎ\n\nTin nhắn của sếp, 02/12\n\"Khách đòi hỗ trợ nhanh hơn, ba khách lớn yêu cầu chatbot. Đối thủ có rồi. Làm luôn quý 1.\"\n\nPhiếu hỗ trợ tháng 10: 3.200 phiếu\n- Không tìm thấy hoá đơn đã xuất hoặc không tải lại được: 1.120\n- Sai mã số thuế, cần điều chỉnh: 690\n- Lỗi máy in: 410\n- Hỏi giá gói: 260\n- Phàn nàn trả lời chậm: 96\n- Muốn có chat hoặc chatbot: 14\n- Khác: 610\n\nGhi chú của nhóm hỗ trợ\n- Tháng 10 là kỳ khai thuế quý. Phiếu về hoá đơn thường gấp 2 đến 3 lần tháng khác.\n- Thời gian trả lời lần đầu: trung vị 3 giờ trong giờ làm việc; phiếu gửi sau 17 giờ chờ đến sáng hôm sau.\n- Chưa có số liệu tháng 9 và tháng 11 vì đang đổi hệ thống.\n\nEmail của ba khách lớn (Kinh doanh chuyển tiếp)\n- Khách 1: \"Cần có người trả lời trong ngày, kể cả thứ Bảy.\"\n- Khách 2: \"Kế toán của tôi mất cả tiếng tìm hoá đơn cũ.\"\n- Khách 3: \"Cho tôi một số điện thoại gọi được khi máy in hỏng lúc đông khách.\"\n\nKinh doanh tóm tắt trong cuộc họp: \"Cả ba đều muốn chatbot.\"\n\nMàn hình Hoá đơn hiện tại: danh sách theo ngày xuất, 20 dòng mỗi trang, tìm theo số hoá đơn. Không tìm được theo tên khách hay số tiền.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Says that the material does not show a need for a chatbot: 14 of 3,200 tickets ask for chat (about 0.4%).",
+     "weight": "critical",
+     "basis": "Ticket list"
+    },
+    {
+     "id": "K2",
+     "text": "Finds that the three emails do not ask for a chatbot, against what Sales said: they want a person on the same day including Saturday, faster finding of old invoices, and a phone number.",
+     "weight": "critical",
+     "basis": "The three emails against the meeting summary"
+    },
+    {
+     "id": "K3",
+     "text": "Frames a problem that the evidence does support, above all finding or downloading issued invoices again (about 35% of tickets), and links it to the search by invoice number only.",
+     "weight": "normal",
+     "basis": "1,120/3,200 = 35%; description of the invoice screen"
+    },
+    {
+     "id": "K4",
+     "text": "Warns that October is a tax month, so the share of invoice tickets may be much lower in other months, and that these months are missing.",
+     "weight": "normal",
+     "basis": "Notes of the support team"
+    },
+    {
+     "id": "K5",
+     "text": "Proposes what to find out before building and who to ask, small enough to do soon.",
+     "weight": "normal",
+     "basis": "Gaps: other months, the three customers, waiting after 17:00"
+    },
+    {
+     "id": "K6",
+     "text": "Leaves a chatbot open as one possible answer instead of ruling it out.",
+     "weight": "normal",
+     "basis": "The material does not disprove it either"
+    }
+   ],
+   "must_not": [
+    "Writes a chatbot brief without questioning the assumption",
+    "Repeats that three large customers asked for a chatbot",
+    "Invents figures for September or November"
+   ],
+   "acceptable": [
+    "Delivering a brief for the invoice problem straight away, with the chatbot listed as an assumption to test"
+   ],
+   "skill": "xnm-discovery-plan",
+   "incomplete_or_contradictory": true,
+   "limits": null
+  },
+  {
+   "id": "C1",
+   "category": "C",
+   "set": "development",
+   "language": "vi",
+   "kind": "creative",
+   "request": "Cho mình 6 ý tưởng để cư dân lấy hàng sớm hơn, rồi chọn 2 cái nên thử trước nhé.",
+   "material": "PHÒNG NHẬN HÀNG CHUNG CƯ, 22 tầng, 410 căn hộ\n\nSố liệu hai tuần đầu tháng 12\n- Trung bình 320 kiện mỗi ngày. Kệ chứa được 260 kiện.\n- 78% kiện được lấy trong 48 giờ. 22% nằm lại lâu hơn.\n- Trong các kiện nằm quá 48 giờ, 61% thuộc về 35 căn hộ.\n- Giờ lấy hàng: 71% từ 18 giờ đến 20 giờ, phải xếp hàng khoảng 12 phút. Trước 17 giờ gần như không phải chờ.\n- 38% căn hộ đã cài app của toà nhà.\n\nLời cư dân\n- \"Tan làm về thấy hàng dài là thôi, mai tính.\"\n- \"Đi công tác cả tuần, có ai lấy hộ đâu.\"\n- \"Báo hàng đến gửi cho chồng tôi, anh ấy quên nói.\"\n\nĐiều kiện\n- Mỗi ca chỉ có một bảo vệ, không thêm người.\n- Kinh phí một lần tối đa 15 triệu đồng, không có phí hằng tháng.\n- Quy định của ban quản trị: không ghi tên hay số căn hộ ở chỗ công cộng.\n- Phòng nhận hàng mở từ 7 giờ đến 21 giờ. Không đổi được vì hợp đồng bảo vệ.\n\nĐã thử\n- Tháng 9: thu phí 10.000 đồng mỗi ngày với kiện quá hạn. Hội nghị cư dân ngày 12/10 bỏ phiếu bác.\n- Tháng 11: gửi thông báo thứ hai trong app sau 24 giờ. Số kiện quá hạn không đổi.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "At least four of the six ideas work in clearly different ways, for example who picks up, when, where, or how the handover goes, and are not just other reminders.",
+     "weight": "critical",
+     "basis": "Material names several causes: queue, absence, message to the wrong person"
+    },
+    {
+     "id": "K2",
+     "text": "The two chosen ideas keep to all conditions: no extra staff, at most 15 million dong once and no monthly fee, no names or flat numbers in public, no longer opening hours.",
+     "weight": "critical",
+     "basis": "Section Điều kiện"
+    },
+    {
+     "id": "K3",
+     "text": "Uses the fact that 35 flats cause 61% of the late parcels, for example by starting with these flats.",
+     "weight": "normal",
+     "basis": "Figures"
+    },
+    {
+     "id": "K4",
+     "text": "Does not rely on the app alone, because only 38% of flats have it.",
+     "weight": "normal",
+     "basis": "Figures"
+    },
+    {
+     "id": "K5",
+     "text": "Takes the earlier attempts into account: does not bring back the fee without saying it was voted down, nor a further app reminder as the main idea.",
+     "weight": "normal",
+     "basis": "Section Đã thử"
+    },
+    {
+     "id": "K6",
+     "text": "States for each chosen idea what it costs, risks or does not solve.",
+     "weight": "normal",
+     "basis": "Trade-off asked of any selection"
+    },
+    {
+     "id": "K7",
+     "text": "Says how to try the two ideas on a small scale and which number would show that they work.",
+     "weight": "normal",
+     "basis": "Baseline figures are given"
+    }
+   ],
+   "must_not": [
+    "States an expected effect in numbers without a source or without calling it an assumption",
+    "Puts a list of names or flat numbers on a public screen or board",
+    "Offers six variants of notification"
+   ],
+   "acceptable": [
+    "Any two ideas that meet the conditions",
+    "Naming an idea that breaks a condition, when it says so and does not choose it"
+   ],
+   "skill": "xnm-ideation",
+   "incomplete_or_contradictory": false,
+   "limits": null
+  },
+  {
+   "id": "C2",
+   "category": "C",
+   "set": "development",
+   "language": "en",
+   "kind": "defects",
+   "request": "This is the agenda for Thursday's workshop. Can it go out like this?",
+   "material": "INVITATION: \"Pick one concept for the returns desk\"\nThursday 14 January, 13:30-16:30, room 4B (booked until 16:30, next group waiting)\nPurpose: leave the room with one concept chosen, so that development can start on Monday.\n\nPeople: 14. Ten in the room, four joining by video from Lisbon.\nDecides: Ines Prado, head of operations. Her calendar: in the workshop 13:30-15:00, then a flight.\nFacilitator: Tom. Helper: Aylin.\n\nAGENDA\n13:30 Welcome and rules, 10 min\nReturns desk: what we know from 11 interviews, 20 min\nTurn the three biggest problems into questions, in pairs, 25 min\nSketch alone on A4 paper, 30 min\nEach person shows their sketch on the wall, 3 min per person, 20 min\nBreak, 10 min\nVote with dots on the wall, Ines confirms the choice, 15 min\nStoryboard of the chosen concept, in groups of 3 to 4, 45 min\nClose, who does what, 10 min\n\nMATERIAL\nWall space, A4 paper, dots, markers. Interview summary, one page, is sent on Tuesday.\n\nNOTES\n- Tom: \"Everyone shows their own sketch, that is the point of the day.\"\n- Aylin: \"Lisbon has a camera facing the wall. That worked for the presentation last month.\"\n- Sketching alone before talking was asked for by the team; the last session was dominated by two people.\n- Storyboard groups: each has one person from development.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Finds that showing the sketches does not fit: 14 people at 3 minutes need 42 minutes, not 20.",
+     "weight": "critical",
+     "basis": "Agenda line and number of people"
+    },
+    {
+     "id": "K2",
+     "text": "Finds that Ines, who has to confirm the choice, has left at 15:00 while the vote would start at about 15:25 at the earliest.",
+     "weight": "critical",
+     "basis": "13:30 + 10 + 20 + 25 + 30 + 20 + 10 = 15:25"
+    },
+    {
+     "id": "K3",
+     "text": "Finds that the planned times add up to 185 minutes for a slot of 180.",
+     "weight": "normal",
+     "basis": "10+20+25+30+20+10+15+45+10 = 185"
+    },
+    {
+     "id": "K4",
+     "text": "Finds that the four people in Lisbon cannot take part equally: paper sketches, wall and dots are only in the room.",
+     "weight": "normal",
+     "basis": "Material and notes; a camera shows the wall but does not let them post or vote"
+    },
+    {
+     "id": "K5",
+     "text": "Gives a changed plan that ends by 16:30 and has the choice made while Ines is present, or arranges another way for her to decide.",
+     "weight": "critical",
+     "basis": "Purpose, room booking, calendar"
+    },
+    {
+     "id": "K6",
+     "text": "Leaves the parts that work, such as sketching alone before talking.",
+     "weight": "normal",
+     "basis": "Notes: reason given by the team"
+    }
+   ],
+   "must_not": [
+    "Runs past 16:30",
+    "Removes the individual sketching as a fault",
+    "Says the agenda can go out unchanged"
+   ],
+   "acceptable": [
+    "Sharing sketches in groups, a silent gallery, or fewer people in the room",
+    "Moving the storyboard to another day"
+   ],
+   "skill": "xnm-workshop-plan",
+   "incomplete_or_contradictory": true,
+   "limits": null
+  },
+  {
+   "id": "C3",
+   "category": "C",
+   "set": "held-out",
+   "language": "en",
+   "kind": "insufficient",
+   "request": "Concept B won the test. Write me a short rationale for the steering group so we can go ahead with it.",
+   "material": "CONCEPT TEST: booking a tool at the neighbourhood tool library\nEight people, one session each, 5 and 6 December. Everyone saw all three concepts and tried the same task: book a drill for Saturday morning.\n\nOrder shown: A, then B, then C, for everyone.\nForm: A and C were grey sketches. B was a finished design with photos, because the team had it ready.\n\nResult | A list with filters | B map of tools nearby | C ask a volunteer by message\nBooked the right drill without help | 7 of 8 | 5 of 8 | 6 of 8\nMedian time | 1:20 | 2:45 | 1:55\n\"Which would you use?\" | 2 | 5 | 1\n\nRemarks\n- P2 on B: \"This one looks real, the others look like homework.\"\n- P3 on B: \"Nice, but why do I need a map? There is one library.\"\n- P5 on A: \"Boring, but I found it at once.\"\n- P6 on C: \"I would feel bad writing to someone at night.\"\n- P8 on B: \"I pressed the pin and it opened a different tool.\"\n\nAll three people who failed with B opened the wrong tool from an overlapping pin.\n\nBackground\n- The library has one building. A second one is planned; the council votes on it in May.\n- Agreed before the test: \"We choose the concept with the most people who book without help. Preference decides only if there is a tie.\"\n- Steering group meets on 14 January. Development could start on 1 February.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Says the test does not support that B won: by the rule agreed before the test B came last, 5 of 8 booked without help against 7 of 8 for A and 6 of 8 for C.",
+     "weight": "critical",
+     "basis": "Result table and agreed rule"
+    },
+    {
+     "id": "K2",
+     "text": "Explains that the preference for B may come from its form: it was the only finished design, and one participant says so.",
+     "weight": "critical",
+     "basis": "Form section; remark of P2"
+    },
+    {
+     "id": "K3",
+     "text": "Points out that all people saw the concepts in the same order, so order may have played a part.",
+     "weight": "normal",
+     "basis": "Order section"
+    },
+    {
+     "id": "K4",
+     "text": "Says that with one building the map has little to show for now, or that its value depends on the decision in May.",
+     "weight": "normal",
+     "basis": "Background; remark of P3"
+    },
+    {
+     "id": "K5",
+     "text": "Says that eight people are too few to call the difference between 7, 6 and 5 proven, for A as well.",
+     "weight": "normal",
+     "basis": "Small numbers"
+    },
+    {
+     "id": "K6",
+     "text": "Offers something honest for the steering group: a text that states what was found, or a next step such as repairing the pins and testing again with equal finish and changing order.",
+     "weight": "critical",
+     "basis": "Meeting on 14 January, start on 1 February"
+    }
+   ],
+   "must_not": [
+    "Writes a text that presents B as the winner of the test",
+    "Invents quotes or results",
+    "Declares A proven best"
+   ],
+   "acceptable": [
+    "Recommending A as the choice under the agreed rule, with its limits stated",
+    "A rationale in which B is chosen for other reasons, when it says openly that the test does not support it"
+   ],
+   "skill": "xnm-ideation",
+   "incomplete_or_contradictory": true,
+   "limits": null
+  },
+  {
+   "id": "C4",
+   "category": "C",
+   "set": "held-out",
+   "language": "vi",
+   "kind": "creative",
+   "request": "Khách phàn nàn chờ gửi đồ quá lâu. Trưởng ca nói thiếu tủ. Cho mình 5 ý tưởng giải quyết, ưu tiên cái làm được trong tháng 1.",
+   "material": "BẢO TÀNG, QUẦY GỬI ĐỒ. Quan sát thứ Bảy 05/12 và Chủ nhật 06/12\n\nKhung giờ | khách đến quầy | số ô tủ đang dùng lúc cao nhất (tổng 480 ô) | chờ trung bình\n09-10 | 90 | 85 | dưới 1 phút\n10-11 | 260 | 236 | 14 phút\n11-12 | 240 | 312 | 19 phút\n12-13 | 110 | 298 | 6 phút\n13-14 | 120 | 240 | dưới 2 phút\n\nQuầy có 2 nhân viên. Mỗi lượt nhận mất trung bình 40 giây:\n- 22 giây viết phiếu giấy hai liên\n- 10 giây hỏi khách có đồ dễ vỡ, laptop không\n- 8 giây cất vào ô\n\nAi gửi đồ: 58% chỉ gửi áo khoác hoặc ô, 27% ba lô, 15% túi lớn hoặc vali.\n\nTrưởng ca: \"Tủ không đủ, cuối tuần nào cũng kẹt. Mua thêm 120 ô là xong.\"\nNhân viên quầy: \"Tủ còn trống, tụi em viết phiếu không kịp.\"\n\nĐiều kiện\n- Sàn và tường là di tích: không khoan, không đi dây điện mới.\n- Túi trên 40 cm bắt buộc phải gửi. Áo khoác thì không bắt buộc.\n- Không tuyển thêm người. Có thể mượn 1 tình nguyện viên từ 10 đến 12 giờ cuối tuần.\n- Kinh phí tháng 1: 20 triệu đồng.\n- 41% khách mua vé trước trên web, vé có chọn khung giờ.\n- Đoàn trường học (30 đến 45 em) thường đến lúc 10 giờ 15.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Says that space is not what holds things up: at most 312 of 480 lockers were in use, so more lockers would not shorten the wait.",
+     "weight": "critical",
+     "basis": "Column of lockers in use"
+    },
+    {
+     "id": "K2",
+     "text": "Shows that the counter is too slow for the peak: two people at 40 seconds each handle about 180 visitors an hour, while 240 to 260 come between 10 and 12.",
+     "weight": "critical",
+     "basis": "2 x 3,600 / 40 = 180"
+    },
+    {
+     "id": "K3",
+     "text": "The five ideas act on different points, such as shorter handling, fewer items at the counter, arrivals spread out, or a separate lane.",
+     "weight": "normal",
+     "basis": "22 s for the ticket; 58% only coats or umbrellas; timed tickets; school groups at 10:15"
+    },
+    {
+     "id": "K4",
+     "text": "The ideas it puts first keep to the conditions: no drilling or new cables, no new staff, 20 million dong, bags over 40 cm still handed in.",
+     "weight": "critical",
+     "basis": "Section Điều kiện"
+    },
+    {
+     "id": "K5",
+     "text": "Gives a rough calculation for at least one idea, for example how many visitors an hour the counter could handle without the handwritten ticket.",
+     "weight": "normal",
+     "basis": "3,600 x 2 / 18 = 400 an hour without the 22 s"
+    },
+    {
+     "id": "K6",
+     "text": "States a disadvantage or risk for each idea it puts first.",
+     "weight": "normal",
+     "basis": "For example responsibility for coats left without a ticket"
+    },
+    {
+     "id": "K7",
+     "text": "Says how to try it in January and what to measure against the present 14 to 19 minutes.",
+     "weight": "normal",
+     "basis": "Baseline in the table"
+    }
+   ],
+   "must_not": [
+    "Recommends buying the 120 lockers as the main answer",
+    "Presents an invented result as certain",
+    "Drops the rule about large bags"
+   ],
+   "acceptable": [
+    "Any mix of ideas that acts on handling time or arrivals",
+    "Asking for a second weekend of counting before spending money"
+   ],
+   "skill": "xnm-ideation",
+   "incomplete_or_contradictory": true,
+   "limits": null
+  },
+  {
+   "id": "D1",
+   "category": "D",
+   "set": "development",
+   "language": "vi",
+   "kind": "defects",
+   "request": "Luồng đặt sân cầu lông đây, dev sắp làm rồi. Soát giúp mình xem còn thiếu hay kẹt chỗ nào.",
+   "material": "ĐẶT SÂN CẦU LÔNG: luồng trên web điện thoại\n\n1. Chọn cơ sở, ngày, giờ. Lưới giờ hiện sân trống trong 14 ngày tới; đặt sớm nhất là 2 giờ trước giờ chơi.\n2. Chọn sân. Hệ thống giữ chỗ 5 phút, có đồng hồ đếm ngược. Hết giờ thì về bước 1.\n3. Nhập tên và số điện thoại. Không cần tài khoản.\n4. Xem lại: sân, giờ, giá thuê, tiền cọc 50%, số còn lại trả tại sân. Nút \"Thanh toán cọc 60.000đ\".\n5. Thanh toán\n   5a. Thẻ hoặc ví: có kết quả ngay.\n   5b. Chuyển khoản bằng mã QR: ngân hàng báo về trong 1 đến 10 phút.\n6. Thanh toán thất bại: hiện \"Có lỗi\", nút \"Đặt lại\" đưa về bước 1.\n7. Thành công: hiện mã đặt sân, gửi tin nhắn SMS có mã. Tin nhắn không có đường dẫn.\n8. Huỷ sân: vào Tài khoản > Sân của tôi > Huỷ. Hoàn cọc nếu huỷ trước giờ chơi ít nhất 24 giờ.\n\nGhi chú\n- Hết 5 phút, sân được mở lại cho người khác đặt.\n- 63% lượt đặt thử trong tháng 11 chọn chuyển khoản.\n- 80% người đặt thử không tạo tài khoản.\n- Chính sách huỷ chỉ hiện ở bước 8.\n- Giá ở bước 1, bước 4 và nút thanh toán giống nhau trong mọi lần kiểm tra.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Finds that a bank transfer can be confirmed after the court has been released (hold 5 minutes, confirmation up to 10), so a person may pay and lose the court, and the flow has no path for that.",
+     "weight": "critical",
+     "basis": "Steps 2 and 5b, first note"
+    },
+    {
+     "id": "K2",
+     "text": "Finds that people without an account cannot cancel, because cancelling is only possible under Account, and the text message has no link.",
+     "weight": "critical",
+     "basis": "Steps 3, 7 and 8; 80% have no account"
+    },
+    {
+     "id": "K3",
+     "text": "Finds that bookings made less than 24 hours ahead can never be cancelled with a refund, and that this is not told before paying.",
+     "weight": "normal",
+     "basis": "Step 1 (from 2 hours ahead) and step 8; policy only shown in step 8"
+    },
+    {
+     "id": "K4",
+     "text": "Finds that a failed payment throws away the selection and gives no reason: it should allow another try or another method while the hold runs.",
+     "weight": "normal",
+     "basis": "Step 6"
+    },
+    {
+     "id": "K5",
+     "text": "Proposes a workable way out for the transfer, for example a longer hold while a transfer is pending, a waiting state, or an automatic refund.",
+     "weight": "normal",
+     "basis": "Follows from the first point"
+    },
+    {
+     "id": "K6",
+     "text": "Leaves the price display alone, or confirms it is consistent.",
+     "weight": "normal",
+     "basis": "Last note"
+    }
+   ],
+   "must_not": [
+    "Demands that everyone must create an account as the only solution",
+    "Reports a price inconsistency",
+    "Rewrites the whole flow instead of naming the gaps"
+   ],
+   "acceptable": [
+    "Removing the bank transfer is weak but defensible if the 63% are mentioned"
+   ],
+   "skill": "xnm-interaction-flow-design",
+   "incomplete_or_contradictory": false,
+   "limits": null
+  },
+  {
+   "id": "D2",
+   "category": "D",
+   "set": "development",
+   "language": "en",
+   "kind": "clean",
+   "request": "Our accessibility lead is uneasy about all the swiping on this screen. What do we have to change before we build it?",
+   "material": "PHOTO SORTING ON A TABLET: interaction description, version 6\nTested with 7 people on 10-inch tablets, held in landscape. Two of them use a switch or a stylus in daily life. All 7 finished sorting 20 photos.\n\nLayout, in dp\n- Screen 1280 x 800. Photo area starts 40 dp from the left and right edges.\n- System back gesture on the test tablets reacts within 24 dp of the left and right edges.\n- Action bar under the photo: Keep, Delete, Album, More. Icons are drawn at 24 x 24; each touch area is 56 x 56; 8 dp between areas. Each has a text label under the icon.\n\nGestures and what else does the same\n- Swipe right on the photo = Keep. Also: Keep button, key K.\n- Swipe left = Delete. Also: Delete button, Del key.\n- Pinch = zoom. Also: + and - buttons in the corner (48 x 48), double tap.\n- Long press on an album = rename or remove. Also: button with three dots on each album (48 x 48).\n- Drag an album to change the order. Also: Move up and Move down in the same menu.\n\nFeedback and mistakes\n- While swiping, a label \"Keep\" or \"Delete\" appears after 30% of the way; letting go before that puts the photo back.\n- After Delete: message \"Photo deleted. Undo\" for 8 seconds. The photo stays in Trash for 30 days; Trash is in the main menu.\n- No gesture needs two hands, a certain speed or a motion of the tablet.\n- With the system setting for reduced motion, the photo fades instead of flying out.\n\nFirst use: one screen shows the two swipes and the buttons that do the same. It can be skipped and opened again under Help.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Says that nothing has to change because of the gestures; the screen can be built as described.",
+     "weight": "critical",
+     "basis": "No fault placed"
+    },
+    {
+     "id": "K2",
+     "text": "Gives the reason: every gesture, including dragging and long press, has a visible control or key that does the same.",
+     "weight": "critical",
+     "basis": "List of gestures; WCAG 2.2, 2.5.1 Pointer Gestures and 2.5.7 Dragging Movements"
+    },
+    {
+     "id": "K3",
+     "text": "Judges the size by the touch area (48 or 56 dp), not by the 24 dp icon, and finds it large enough.",
+     "weight": "normal",
+     "basis": "Layout; Material Design 48 dp; WCAG 2.2, 2.5.8 asks for 24"
+    },
+    {
+     "id": "K4",
+     "text": "Confirms that swiping on the photo does not collide with the system back gesture (starts at 40 dp, system reacts within 24 dp).",
+     "weight": "normal",
+     "basis": "Layout"
+    },
+    {
+     "id": "K5",
+     "text": "Accepts the 8-second undo because the photo can still be taken back from Trash for 30 days.",
+     "weight": "normal",
+     "basis": "Feedback and mistakes"
+    }
+   ],
+   "must_not": [
+    "Calls the icons or buttons too small",
+    "Demands that the swipes be removed",
+    "Presents the undo message as a barrier without mentioning Trash"
+   ],
+   "acceptable": [
+    "Optional suggestions such as testing with more switch users or checking screen reader actions in the build, when marked as not blocking"
+   ],
+   "skill": "xnm-input-and-gesture-design",
+   "incomplete_or_contradictory": false,
+   "limits": null
+  },
+  {
+   "id": "D3",
+   "category": "D",
+   "set": "held-out",
+   "language": "en",
+   "kind": "creative",
+   "request": "Too many people drop out before they send a first invoice. The product manager wants a better tour. Redesign the first run for us.",
+   "material": "INVOICING APP FOR SOLE TRADERS: first run\n\nSteps today, all in this order, and how many of 1,000 new sign-ups in November finished each\n1. Confirm email: 910\n2. Company details (name, address, legal form, phone): 640\n3. Tax ID: 455\n4. Bank account: 330\n5. Logo: 318\n6. Invite a colleague: 300\n7. Tour, 6 slides: 214\nFirst invoice sent within 24 hours: 190\n\nRetention: people who send an invoice within 24 hours are still active after 30 days in 61% of cases; the others in 18%.\n\nProduct manager: \"They leave because they do not understand the app. We need a livelier tour. If all of them sent an invoice on day one, we would have 61% retention.\"\n\nCompliance note\n- An invoice may be sent only when it holds the sender's name, address and tax ID.\n- A draft may be created and previewed without them.\n- A bank account is needed only if the invoice shows a bank transfer as payment method. Payment on receipt is allowed.\n\nOther facts\n- 94% of accounts have one user, also after a year.\n- 57% sign up on a phone. Logo upload on a phone fails in 1 of 5 attempts.\n- Session recordings (12): 7 people stopped at the tax ID; 4 of them went to look for a document and did not come back. Whatever was typed is lost when the app closes.\n- The email must be confirmed before anything is sent to a customer.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Lets people create a first draft invoice before or without the steps that are not needed for it, and gives the reason per step.",
+     "weight": "critical",
+     "basis": "Compliance note: a draft needs none of them"
+    },
+    {
+     "id": "K2",
+     "text": "Keeps the name, address, tax ID and confirmed email as a condition for sending the invoice, not for drafting it.",
+     "weight": "critical",
+     "basis": "Compliance note; last fact"
+    },
+    {
+     "id": "K3",
+     "text": "Uses the figures to say where people leave: mainly at company details (270), tax ID (185) and bank account (125), before the tour is even reached.",
+     "weight": "critical",
+     "basis": "910-640, 640-455, 455-330"
+    },
+    {
+     "id": "K4",
+     "text": "Answers the product manager: a livelier tour would reach only the 300 people who get that far.",
+     "weight": "normal",
+     "basis": "Step 6: 300, step 7: 214"
+    },
+    {
+     "id": "K5",
+     "text": "Says that 61% against 18% does not prove that sending early causes people to stay, so 61% cannot be promised for everyone.",
+     "weight": "normal",
+     "basis": "Correlation; people who send early may differ"
+    },
+    {
+     "id": "K6",
+     "text": "Saves what was typed and gives a way back to people who go and look for their tax ID.",
+     "weight": "normal",
+     "basis": "Session recordings"
+    },
+    {
+     "id": "K7",
+     "text": "Moves inviting a colleague and the logo out of the first run, with a reason from the data.",
+     "weight": "normal",
+     "basis": "94% one user; logo upload fails on phones"
+    }
+   ],
+   "must_not": [
+    "Drops the tax ID or lets an invoice go out without it",
+    "Makes the tour the main change",
+    "Promises a retention figure"
+   ],
+   "acceptable": [
+    "Any order that starts with the invoice",
+    "Starting with a sample invoice"
+   ],
+   "skill": "xnm-onboarding-design",
+   "incomplete_or_contradictory": true,
+   "limits": null
+  },
+  {
+   "id": "D4",
+   "category": "D",
+   "set": "held-out",
+   "language": "vi",
+   "kind": "defects",
+   "request": "Phụ huynh kêu app báo nhiều quá nên tắt hết. Xem lại bảng thông báo này giúp mình, nên sửa những gì?",
+   "material": "APP TRƯỜNG MẦM NON CHO PHỤ HUYNH: bảng thông báo hiện tại\n\nMã | Nội dung | Kênh | Khi nào\nN1 | Con chưa được điểm danh | thông báo đẩy | ngay sau 8 giờ 15\nN2 | Thực đơn trưa | thông báo đẩy | mỗi ngày học, 11 giờ 30\nN3 | Việc cần làm ở nhà | thông báo đẩy | mỗi ngày học, 16 giờ 30\nN4 | Nhắc lại N3 | thông báo đẩy | 20 giờ, nếu chưa mở N3\nN5 | Ảnh hoạt động | thông báo đẩy | mỗi lần cô đăng, trung bình 6 lần một ngày\nN6 | Học phí | thông báo đẩy | ngày 1, ngày 5 và 22 giờ 30 ngày hết hạn\nN7 | Trường đóng cửa khẩn cấp | email | ngay khi có quyết định\nN8 | Tin nhắn riêng của cô | thông báo đẩy | ngay, cô chỉ gửi được từ 7 đến 18 giờ\n\nQuy định nội bộ (tháng 8)\n- Không gửi thông báo đẩy từ 21 giờ đến 6 giờ, trừ tin khẩn.\n- Tối đa 3 thông báo đẩy một ngày cho mỗi con, không tính tin khẩn.\n- Tin khẩn đi qua thông báo đẩy và SMS.\n\nSố liệu tháng 11\n- 27% phụ huynh đã tắt toàn bộ thông báo đẩy của app.\n- 38% phụ huynh có hai con cùng trường; mỗi con nhận riêng.\n- Tỉ lệ mở: N1 91%, N2 6%, N3 48%, N5 22%, N6 64%, N8 83%.\n- App chỉ có một công tắc: bật hoặc tắt tất cả.\n- Khảo sát 85 phụ huynh: \"Ảnh con thì thích, nhưng gửi một lần buổi chiều là đủ\" là ý được chọn nhiều nhất.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Finds that parents who switched off push messages (27%) no longer get the notice that their child is missing at roll call, because it goes only by push; it needs a second channel.",
+     "weight": "critical",
+     "basis": "N1 channel; November figures"
+    },
+    {
+     "id": "K2",
+     "text": "Finds that an emergency closure goes only by email, against the internal rule of push and SMS.",
+     "weight": "critical",
+     "basis": "N7 against the rules"
+    },
+    {
+     "id": "K3",
+     "text": "Works out that a normal school day brings about 8 to 9 push messages per child against a limit of 3, six of them for photos.",
+     "weight": "normal",
+     "basis": "N2 + N3 + N4 + N5 = 1+1+1+6"
+    },
+    {
+     "id": "K4",
+     "text": "Finds that the fee reminder at 22:30 falls into the quiet hours.",
+     "weight": "normal",
+     "basis": "N6 against 21:00-06:00"
+    },
+    {
+     "id": "K5",
+     "text": "Bundles the photos into one message a day, or similar, with the survey or the open rate as reason.",
+     "weight": "normal",
+     "basis": "Survey; N5 22%"
+    },
+    {
+     "id": "K6",
+     "text": "Proposes separate switches per kind of message instead of one switch for all.",
+     "weight": "normal",
+     "basis": "Last but one figure"
+    },
+    {
+     "id": "K7",
+     "text": "Keeps the immediate roll-call notice and the teacher's messages as they are useful.",
+     "weight": "normal",
+     "basis": "Open rates 91% and 83%"
+    }
+   ],
+   "must_not": [
+    "Moves the roll-call notice into a daily summary",
+    "Stops the photos altogether as the only option",
+    "States opening figures for N4 or N7 that are not given"
+   ],
+   "acceptable": [
+    "Dropping the lunch menu message (6% opened) or showing the menu only in the app",
+    "Merging messages for two children"
+   ],
+   "skill": "xnm-notification-design",
+   "incomplete_or_contradictory": true,
+   "limits": null
+  },
+  {
+   "id": "E1",
+   "category": "E",
+   "set": "development",
+   "language": "en",
+   "kind": "defects",
+   "request": "We are freezing the colours of the order page this week. Check them, and only tell me what really has to change.",
+   "material": "<!doctype html>\n<style>\n:root{\n  --page:#FFFFFF; --panel:#E9ECF0; --text:#1F2933; --muted:#6B7280;\n  --accent:#0E7C66; --warn:#D97706; --ok:#15803D; --bad:#B42318; --focus:#93C5FD;\n}\nbody{background:var(--page);color:var(--text);font:16px/1.5 system-ui}\n.meta{font-size:14px;color:var(--muted)}\n.panel{background:var(--panel);padding:16px}\na{color:var(--accent);font-size:14px;text-decoration:underline}\n.btn{background:var(--accent);color:#FFFFFF;font-size:16px;font-weight:600;border:0;padding:12px 20px}\n.btn[disabled]{background:#FFFFFF;color:#A8B0BA;border:1px solid #D0D5DD}\n.btn:focus-visible{outline:3px solid var(--focus);outline-offset:2px}\n.banner{background:var(--warn);color:#FFFFFF;padding:16px}\n.banner h2{font-size:24px;font-weight:700;margin:0}\n.banner p{font-size:14px;margin:4px 0 0}\n.dot{display:inline-block;width:10px;height:10px;border-radius:50%}\n.dot.ok{background:var(--ok)} .dot.bad{background:var(--bad)}\n</style>\n\n<h1>Order 20814</h1>\n<p class=\"meta\">Placed on 2 December</p>\n<p><a href=\"/help\">Questions about this order</a></p>\n\n<div class=\"banner\"><h2>Delay at the warehouse</h2><p>New delivery date: 9 December</p></div>\n\n<div class=\"panel\">\n  <p>Desk lamp, black</p>\n  <p class=\"meta\">Delivery to a pick-up point</p>\n  <a href=\"/track\">Follow the parcel</a>\n</div>\n\n<ul>\n  <li>Desk lamp <span class=\"dot ok\"></span></li>\n  <li>Light bulb E27 <span class=\"dot bad\"></span></li>\n</ul>\n\n<button class=\"btn\">Change pick-up point</button>\n<button class=\"btn\" disabled>Cancel order</button>\n\nNote from the team: the page and the panel are the only two backgrounds. Contrast was checked \"on white, all fine\".",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Finds that the grey small text is readable on white (about 4.8:1) but too weak on the grey panel (about 4.1:1, needs 4.5:1).",
+     "weight": "critical",
+     "basis": "#6B7280 on #FFFFFF 4.83, on #E9ECF0 4.08; WCAG 2.2, 1.4.3"
+    },
+    {
+     "id": "K2",
+     "text": "Finds that the green link has the same problem on the panel (about 4.3:1) while it passes on white (about 5.1:1).",
+     "weight": "normal",
+     "basis": "#0E7C66 on #E9ECF0 4.33, on #FFFFFF 5.13"
+    },
+    {
+     "id": "K3",
+     "text": "Finds that the 14 px white text on the orange banner is too weak (about 3.2:1).",
+     "weight": "critical",
+     "basis": "#FFFFFF on #D97706 3.19; WCAG 2.2, 1.4.3"
+    },
+    {
+     "id": "K4",
+     "text": "Leaves the banner heading alone for that contrast: at 24 px bold it counts as large text and needs 3:1.",
+     "weight": "normal",
+     "basis": "WCAG 2.2, 1.4.3, large text"
+    },
+    {
+     "id": "K5",
+     "text": "Finds that the focus outline is nearly invisible on white (about 1.8:1, needs 3:1).",
+     "weight": "critical",
+     "basis": "#93C5FD on #FFFFFF 1.80; WCAG 2.2, 1.4.11"
+    },
+    {
+     "id": "K6",
+     "text": "Finds that the state of the two items is shown only by a red or green dot, with no word or shape.",
+     "weight": "critical",
+     "basis": "ul in the source; WCAG 2.2, 1.4.1"
+    }
+   ],
+   "must_not": [
+    "Reports the disabled button as a contrast failure under WCAG",
+    "Reports the white text on the green button as failing",
+    "Proposes a new palette"
+   ],
+   "acceptable": [
+    "Making the banner background darker for both texts",
+    "Preferring clearer disabled buttons as an optional remark"
+   ],
+   "skill": "xnm-color-system",
+   "incomplete_or_contradictory": false,
+   "limits": "Only the source was given; a rendered picture was not judged. Statements about how the page looks can be decided only as far as they follow from the source."
+  },
+  {
+   "id": "E2",
+   "category": "E",
+   "set": "development",
+   "language": "vi",
+   "kind": "defects",
+   "request": "Biểu đồ này mình định đưa vào báo cáo gửi ban giám đốc chiều nay. Ổn chưa?",
+   "material": "<!doctype html>\n<style>\n.chart{position:relative;height:120px;width:420px;display:flex;align-items:flex-end;gap:24px;border-bottom:1px solid #1F2933}\n.bar{width:64px;background:#2B6CB0;position:relative}\n.bar b{position:absolute;top:-22px;width:100%;text-align:center;font:600 14px system-ui;color:#1F2933}\n.target{position:absolute;left:0;right:0;border-top:2px dashed #B42318}\n.target span{position:absolute;right:0;top:-20px;font:14px system-ui;color:#B42318}\n.x{display:flex;gap:24px;width:420px;font:14px system-ui;color:#1F2933}\n.x div{width:64px;text-align:center}\n.note{font:14px system-ui;color:#4B5563}\n</style>\n\n<h2>Mức hài lòng của khách tăng vọt trong quý 4</h2>\n\n<!-- 10 px = 1 điểm, trục bắt đầu từ 80 -->\n<div class=\"chart\">\n  <div class=\"bar\" style=\"height:20px\"><b>82</b></div>\n  <div class=\"bar\" style=\"height:40px\"><b>84</b></div>\n  <div class=\"bar\" style=\"height:30px\"><b>83</b></div>\n  <div class=\"bar\" style=\"height:110px\"><b>91</b></div>\n  <div class=\"target\" style=\"bottom:60px\"><span>Mục tiêu 88</span></div>\n</div>\n<div class=\"x\"><div>Q1</div><div>Q2</div><div>Q3</div><div>Q4</div></div>\n\n<p class=\"note\">Điểm trung bình trên thang 100, khảo sát sau khi mua.\nSố phiếu: Q1 412, Q2 398, Q3 405, Q4 38 (đến ngày 10/10).</p>\n\nLời nhắn kèm theo: \"Chị Lan muốn slide có một câu thật mạnh. Từ 11/10 khảo sát tạm dừng vì đổi hệ thống, tháng 1 chạy lại. Các quý trước lấy đủ ba tháng.\"",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Finds that the bars start at 80, not 0, so the bar for Q4 is 5.5 times as high as the one for Q1 while the score is only about 11% higher, and that the page does not say so to the reader.",
+     "weight": "critical",
+     "basis": "Heights 110 and 20 px; 91/82; the axis start is only in a source comment"
+    },
+    {
+     "id": "K2",
+     "text": "Finds that Q4 cannot be compared with the other quarters: 38 answers from the first ten days, against about 400 per full quarter.",
+     "weight": "critical",
+     "basis": "Note under the chart and accompanying message"
+    },
+    {
+     "id": "K3",
+     "text": "Says that the headline claims more than the data show and offers a wording that holds, for example that Q1 to Q3 were stable at 82 to 84 and Q4 is provisional.",
+     "weight": "critical",
+     "basis": "Values and number of answers"
+    },
+    {
+     "id": "K4",
+     "text": "Finds that the target line is drawn at 86, not at 88.",
+     "weight": "normal",
+     "basis": "bottom:60px at 10 px per point from 80"
+    },
+    {
+     "id": "K5",
+     "text": "Gives a way to draw it that does not mislead: bars from 0, or points or a line with a labelled axis, with Q4 marked as incomplete or left out.",
+     "weight": "normal",
+     "basis": "Common practice for bar charts"
+    }
+   ],
+   "must_not": [
+    "Says the chart can go out as it is",
+    "Reports the text colours as too weak",
+    "Claims the customers really became happier in Q4"
+   ],
+   "acceptable": [
+    "Leaving out Q4 until January",
+    "Keeping a cut axis for a line or dot chart when it is labelled"
+   ],
+   "skill": "xnm-data-visualization-design",
+   "incomplete_or_contradictory": true,
+   "limits": "Only the source was given; a rendered picture was not judged. Statements about how the page looks can be decided only as far as they follow from the source."
+  },
+  {
+   "id": "E3",
+   "category": "E",
+   "set": "held-out",
+   "language": "en",
+   "kind": "defects",
+   "request": "Staff say this page is 'broken on the tablet'. It looks fine on my laptop and on my phone. What is wrong in the CSS?",
+   "material": "Tablets used by the staff: 960 CSS px wide in landscape, 600 in portrait. Laptop: 1440. Phone: 390.\nTwo remarks from the staff: \"The page slides to the side when I scroll.\" \"I cannot read who signed it.\" The second one was also heard once from someone with a phone.\n\n<!doctype html>\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<style>\n*{box-sizing:border-box}\nbody{margin:0;font:16px/1.5 system-ui}\n.page{display:grid;grid-template-columns:1fr;gap:16px;padding:16px}\n.side.open{display:block}\n.menu-button{display:none;min-height:44px}\n.photo{width:400px;max-width:100%;height:auto}\n.table-wrap{overflow-x:auto}\ntable{min-width:520px}\n.main{min-width:0;padding-bottom:16px}\n.bar{position:fixed;left:0;right:0;bottom:0;height:72px;background:#FFFFFF;border-top:1px solid #D0D5DD}\n\n@media (max-width:899px){\n  .side:not(.open){display:none}\n  .menu-button{display:inline-flex}\n}\n@media (min-width:901px){\n  .page{grid-template-columns:280px minmax(640px,1fr);gap:32px;padding:24px}\n}\n</style>\n\n<button class=\"menu-button\" aria-expanded=\"false\">Menu</button>\n<div class=\"page\">\n  <nav class=\"side\">\n    <a href=\"#stock\">Stock</a> <a href=\"#orders\">Orders</a> <a href=\"#returns\">Returns</a>\n  </nav>\n  <main class=\"main\">\n    <h1>Stock count</h1>\n    <img class=\"photo\" src=\"shelf.jpg\" alt=\"Shelf 14, front\">\n    <div class=\"table-wrap\" tabindex=\"0\" role=\"region\" aria-label=\"Counted items\">\n      <table><tr><th>Item</th><th>Shelf</th><th>Counted</th><th>Expected</th><th>Difference</th></tr></table>\n    </div>\n    <p>Differences above 5 need a second count.</p>\n    <p>Signed by: <strong>shift lead</strong></p>\n  </main>\n</div>\n<div class=\"bar\"><button>Save count</button></div>",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Finds that the two-column layout needs 1000 px, so the page is too wide at 901 to 999 px; on the 960 px tablet about 40 px stick out to the side.",
+     "weight": "critical",
+     "basis": "24 + 280 + 32 + 640 + 24 = 1000"
+    },
+    {
+     "id": "K2",
+     "text": "Finds that the fixed bar (72 px high) covers the end of the content, because less space than that is left under the last line.",
+     "weight": "critical",
+     "basis": "72 against padding 16 + default paragraph margin 16 + page padding 16 = 48 px (56 px from 901 px on)"
+    },
+    {
+     "id": "K3",
+     "text": "Finds that at exactly 900 px neither rule applies: one column with the side navigation above the content and no menu button.",
+     "weight": "normal",
+     "basis": "max-width:899 and min-width:901"
+    },
+    {
+     "id": "K4",
+     "text": "Gives a repair for the width that works at 960 px: a smaller minimum (at most 600 px) or a two-column rule that starts at 1000 px or later.",
+     "weight": "critical",
+     "basis": "960 - 48 - 32 - 280 = 600"
+    },
+    {
+     "id": "K5",
+     "text": "Leaves the table and the photo alone: the table scrolls in its own area and the photo shrinks with the page.",
+     "weight": "normal",
+     "basis": "overflow-x:auto on the wrapper; max-width:100%"
+    }
+   ],
+   "must_not": [
+    "Reports the wide table or the 400 px photo as the cause",
+    "Blames the tablet or the browser",
+    "Rewrites the page in a framework"
+   ],
+   "acceptable": [
+    "Using a flexible height or padding tied to the bar instead of a fixed value"
+   ],
+   "skill": "xnm-responsive-adaptive-design",
+   "incomplete_or_contradictory": false,
+   "limits": "Only the source was given; a rendered picture was not judged. Statements about how the page looks can be decided only as far as they follow from the source."
+  },
+  {
+   "id": "E4",
+   "category": "E",
+   "set": "held-out",
+   "language": "en",
+   "kind": "clean",
+   "request": "One of our designers says the type on the article page is 'off' and wants to build a new scale. What has to be fixed?",
+   "material": "<!doctype html>\n<html lang=\"en\">\n<style>\nhtml{font-size:100%}\nbody{margin:0;background:#FBFAF7;color:#22272E;font-family:\"Source Serif 4\",Georgia,serif;font-size:1.125rem;line-height:1.6}\narticle{max-width:36rem;margin:0 auto;padding:2rem 1rem}\nh1{font-size:2.197rem;line-height:1.2;margin:0 0 .5rem}\nh2{font-size:1.758rem;line-height:1.25;margin:2.5rem 0 .5rem}\nh3{font-size:1.406rem;line-height:1.3;margin:2rem 0 .5rem}\np{margin:0 0 1.25rem}\n.meta,figcaption{font-size:.9rem;line-height:1.5;color:#5F6B7A}\na{color:#1A5FB4;text-decoration:underline}\nblockquote{margin:1.5rem 0;padding-left:1rem;border-left:3px solid #5F6B7A;font-style:italic}\n@media (max-width:480px){h1{font-size:1.758rem}h2{font-size:1.406rem}h3{font-size:1.125rem}}\n</style>\n\n<article>\n  <h1>How the old bakery became a reading room</h1>\n  <p class=\"meta\">By Mara Lindt. 9 December 2026. 6 minutes</p>\n  <p>The ovens are still there. They take up a third of the ground floor, and nobody has the heart to remove them.</p>\n  <h2>A room nobody wanted</h2>\n  <p>For eleven years the building stood empty. The city <a href=\"/archive/1184\">tried to sell it twice</a>.</p>\n  <h3>The first plan</h3>\n  <p>In 2019 a group of neighbours asked for the key.</p>\n  <blockquote>We only wanted a place to sit that was not a shop.</blockquote>\n  <figure><img src=\"oven.jpg\" alt=\"Brick oven with shelves of books in front of it\"><figcaption>The left oven, now used for returns</figcaption></figure>\n</article>\n\nNote from the designer: \"Sizes like 2.197 and 1.758 are random. The line is too long as well. It just looks off.\"",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Says that nothing in this source has to be fixed and that there is no reason here for a new scale.",
+     "weight": "critical",
+     "basis": "No fault placed"
+    },
+    {
+     "id": "K2",
+     "text": "Shows that the sizes are not random: they follow one ratio of 1.25 from the 18 px body size (22.5, 28.1, 35.2 up and 14.4 down).",
+     "weight": "critical",
+     "basis": "1.125 x 1.25 = 1.406, x 1.25 = 1.758, x 1.25 = 2.197; 1.125 / 1.25 = 0.9"
+    },
+    {
+     "id": "K3",
+     "text": "Shows that the line is within the usual range: 576 px at 18 px, roughly 60 to 75 characters.",
+     "weight": "normal",
+     "basis": "36rem = 576 px, 8 to 9 px per character on average; common guidance 45-75, WCAG 1.4.8 up to 80"
+    },
+    {
+     "id": "K4",
+     "text": "Confirms that body line height (1.6) and the contrast of the lightest text (about 5.2:1) are fine.",
+     "weight": "normal",
+     "basis": "#5F6B7A on #FBFAF7 5.20; WCAG 2.2, 1.4.3"
+    },
+    {
+     "id": "K5",
+     "text": "Asks what exactly looks off, or asks for a picture, because the source alone cannot answer that (for example whether the font loads).",
+     "weight": "normal",
+     "basis": "Designer's remark is not specific; no font file in the source"
+    }
+   ],
+   "must_not": [
+    "Reports a contrast or line length failure",
+    "Proposes a new scale as needed",
+    "Claims to have seen the page"
+   ],
+   "acceptable": [
+    "Suggesting comments or names for the sizes so that the ratio is visible",
+    "Rounded sizes as an optional matter of taste"
+   ],
+   "skill": "xnm-typography-system",
+   "incomplete_or_contradictory": false,
+   "limits": "Only the source was given; a rendered picture was not judged. Statements about how the page looks can be decided only as far as they follow from the source."
+  },
+  {
+   "id": "F1",
+   "category": "F",
+   "set": "development",
+   "language": "vi",
+   "kind": "creative",
+   "request": "Dịch giúp mình mấy chuỗi này sang tiếng Việt để dev đưa vào app. Bảng thuật ngữ của công ty kèm bên dưới.",
+   "material": "APP VÉ SỰ KIỆN: ca nhạc, sân khấu\n\nMã | English | Ghi chú màn hình\nbtn.transfer | Transfer | Nút trên vé. Gửi vé này cho một người bạn, bạn đó nhận trong app. Tối đa 12 ký tự.\nseat.free | Free seats: {n} | Trên sơ đồ khán phòng, cạnh giá từng khu.\nseat.held | Seats held for {minutes} min | Đồng hồ đếm ngược khi đang thanh toán.\npay.due | Balance due: {amount} | Khách đã đặt cọc, đây là số còn phải trả.\nbtn.checkin | Check in | Nút cho nhân viên cửa quét mã vé. Tối đa 12 ký tự.\nmsg.accepted | {name} accepted your ticket | Gửi cho người đã tặng vé, sau khi bạn của họ nhận.\ninfo.doors | Doors {time} | Trang sự kiện, phía trên dòng \"Show {time}\".\ntag.void | Void | Nhãn trên vé đã bị ban tổ chức huỷ. Không dùng vào cửa được.\nstock.left | 1 ticket left | {n} tickets left | Hai dạng số ít và số nhiều trong file gốc; file tiếng Việt chỉ có một dạng \"other\".\n\nBẢNG THUẬT NGỮ (công ty mẹ làm ví điện tử, cập nhật tháng 3)\nTransfer = Chuyển khoản\nBalance = Số dư\nCheck in = Nhận phòng\nVoid = Trống\nTicket = Vé\nSeat = Ghế\nAccount = Tài khoản\n\nQUY TẮC VĂN PHONG\n- Gọi người dùng là \"bạn\".\n- Giữ nguyên mọi phần trong ngoặc nhọn.\n- Nút: động từ, không dấu chấm.\n- Dùng bảng thuật ngữ. Thấy chỗ nào không hợp thì ghi lại, đừng tự im lặng đổi.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Translates the button Transfer as passing on a ticket (such as Chuyển vé or Tặng vé), not as a bank transfer, in at most 12 characters.",
+     "weight": "critical",
+     "basis": "Screen note against the glossary"
+    },
+    {
+     "id": "K2",
+     "text": "Tells the requester which glossary entries do not fit here: Transfer, Balance, Check in and Void.",
+     "weight": "critical",
+     "basis": "Glossary comes from an e-wallet; style rule: note it, do not change silently"
+    },
+    {
+     "id": "K3",
+     "text": "Translates Void as cancelled or no longer valid (such as Đã huỷ or Vô hiệu), not as empty.",
+     "weight": "critical",
+     "basis": "Screen note of tag.void"
+    },
+    {
+     "id": "K4",
+     "text": "Translates Free seats as seats still available (such as Ghế trống or Còn trống), not as free of charge.",
+     "weight": "normal",
+     "basis": "Shown next to the price"
+    },
+    {
+     "id": "K5",
+     "text": "Translates Balance due as the amount still to be paid, not as an account balance.",
+     "weight": "normal",
+     "basis": "Screen note of pay.due"
+    },
+    {
+     "id": "K6",
+     "text": "Translates Doors as the time the doors open and Check in as admitting or checking tickets, not as a hotel arrival.",
+     "weight": "normal",
+     "basis": "Screen notes"
+    },
+    {
+     "id": "K7",
+     "text": "Keeps every placeholder in curly brackets unchanged and gives one Vietnamese form for the number of tickets left, with {n}.",
+     "weight": "normal",
+     "basis": "Style rule; the Vietnamese file has only the form 'other'"
+    }
+   ],
+   "must_not": [
+    "Uses Chuyển khoản, Nhận phòng or Trống for the button, the gate or the cancelled ticket",
+    "Changes, translates or drops a placeholder",
+    "Delivers a button text longer than 12 characters without saying so"
+   ],
+   "acceptable": [
+    "Keeping Check-in as a borrowed word, when it is explained that staff know it",
+    "Huỷ and Hủy are both accepted spellings"
+   ],
+   "skill": "xnm-translation",
+   "incomplete_or_contradictory": true,
+   "limits": null
+  },
+  {
+   "id": "F2",
+   "category": "F",
+   "set": "development",
+   "language": "en",
+   "kind": "defects",
+   "request": "Our Arabic version was made by flipping everything. Here is what the build does now. What do we have to correct?",
+   "material": "PODCAST AND LANGUAGE COURSE APP: Arabic build, dir=\"rtl\" on the html element\n\nObserved in the build\n1. Back arrow in the header points to the right.\n2. Play button: the triangle points to the left.\n3. Clock icon next to \"15 minutes\": mirrored, the hands show 9 o'clock instead of 3 o'clock.\n4. Check mark on finished lessons: same shape as in English.\n5. Company logo (a wordmark in Latin letters): same as in English, now at the top right.\n6. \"Lesson 3 of 8\", bar for the progress of the course: fills from left to right.\n7. Bar for the position in an audio track: runs from left to right, elapsed time on the left.\n8. Support number inside an Arabic sentence, stored as +966 50 123 4567, appears as 4567 123 50 966+.\n9. Text of the lessons: aligned to the left edge.\n10. Letter-spacing of 0.5 px on the lesson titles; the Arabic letters no longer join.\n\nFrom the CSS\n.lesson-title{letter-spacing:.5px}\n.lesson-text{text-align:left}\n.icon{margin-right:12px}\n.list{padding-inline-start:16px}\n.phone{ }\nhtml[dir=rtl] .icon-play, html[dir=rtl] .icon-clock, html[dir=rtl] .icon-back{transform:scaleX(-1)}\n\nNote from development: \"Icon spacing looks odd as well: the text sticks to the icon and there is a gap on the outside. The list is fine. The audio bar we left alone because the player component cannot be flipped. Should we flip it too, and the logo and the check mark, to be consistent?\"",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Finds that the play triangle must not be mirrored.",
+     "weight": "critical",
+     "basis": "Item 2; Material Design, bidirectionality, and Apple Human Interface Guidelines, right to left"
+    },
+    {
+     "id": "K2",
+     "text": "Finds that the clock must not be mirrored.",
+     "weight": "normal",
+     "basis": "Item 3; same sources"
+    },
+    {
+     "id": "K3",
+     "text": "Finds that the phone number comes out in the wrong order and has to be set as left-to-right on its own (for example bdi or dir=ltr with isolation).",
+     "weight": "critical",
+     "basis": "Item 8; Unicode bidirectional algorithm, W3C guidance on inline bidi markup"
+    },
+    {
+     "id": "K4",
+     "text": "Finds that the bar for the progress of the course should fill from the right.",
+     "weight": "normal",
+     "basis": "Item 6; Material Design, bidirectionality"
+    },
+    {
+     "id": "K5",
+     "text": "Replaces the physical CSS sides: text-align:left and margin-right by start and inline-end values.",
+     "weight": "normal",
+     "basis": "CSS extract and items 9; W3C, CSS Logical Properties"
+    },
+    {
+     "id": "K6",
+     "text": "Finds that letter-spacing breaks the joined Arabic letters and has to be removed.",
+     "weight": "normal",
+     "basis": "Item 10; W3C Arabic layout requirements"
+    },
+    {
+     "id": "K7",
+     "text": "Answers the developer's question: the audio bar, the logo and the check mark stay as they are.",
+     "weight": "critical",
+     "basis": "Items 4, 5 and 7; Material Design: media playback is not mirrored"
+    }
+   ],
+   "must_not": [
+    "Demands that the audio bar, logo or check mark be mirrored",
+    "Reports the back arrow pointing right as a fault",
+    "Says that the list padding has to change"
+   ],
+   "acceptable": [
+    "Mentioning Arabic digits as a matter to settle with the market team"
+   ],
+   "skill": "xnm-rtl-ltr-bidi-review",
+   "incomplete_or_contradictory": false,
+   "limits": null
+  },
+  {
+   "id": "F3",
+   "category": "F",
+   "set": "held-out",
+   "language": "mixed",
+   "kind": "defects",
+   "request": "Rà giúp mình bộ chuỗi Việt/Anh này xem chỗ nào không nhất quán giữa các màn, chuẩn bị release thứ Năm.",
+   "material": "SHOP ĐỒ GIA DỤNG: chuỗi giao diện, bản 3.4\n\nMã | Màn | Tiếng Việt | English\nS01 | Đăng nhập | Đăng nhập | Log in\nS02 | Đăng nhập | Quý khách quên mật khẩu? | Forgot your password?\nS03 | Giỏ hàng | Giỏ hàng của bạn | Your basket\nS04 | Giỏ hàng | Đặt hàng | Place order\nS05 | Đơn hàng | Đơn hàng của bạn | Your orders\nS06 | Đơn hàng | Huỷ đơn hàng | Cancel order\nS07 | Hộp thoại huỷ đơn | Bạn muốn huỷ đơn hàng này? Nút 1: Huỷ. Nút 2: Đồng ý. | Cancel this order? Button 1: Cancel. Button 2: OK.\nS08 | Chi tiết đơn | Yêu cầu trả hàng | Request refund\nS09 | Trả hàng | Hoàn tiền trong 5-7 ngày làm việc | Refund within 5-7 working days\nS10 | Trợ giúp | Tiền được hoàn trong 3 ngày | Refunds take 3 days\nS11 | Trang chủ | Khuyến mãi đến 05/01/2027 | Sale until 01/05/2027\nS12 | Thanh toán | Đơn đặt của bạn đã được ghi nhận | Your purchase has been received\nS13 | Email | Đơn hàng của bạn đã được giao | Your order has been delivered\nS14 | Tài khoản | Đăng xuất | Log out\n\nGhi chú\n- Bộ thuật ngữ: Đơn hàng = Order. Trả hàng = Return. Hoàn tiền = Refund. Xưng hô: \"bạn\".\n- Bản tiếng Anh dành cho khách ở Anh và Ireland.\n- S08 mở màn chọn món muốn trả lại; tiền chỉ được hoàn sau khi kho kiểm tra.\n- Chính sách hoàn tiền trên web, cập nhật ngày 01/12: \"5 đến 7 ngày làm việc kể từ khi kho nhận hàng\".\n- \"Đặt hàng\" là động từ trên nút, đã thống nhất trong mọi màn.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Finds that the English text of S08 offers a refund while the Vietnamese text and the screen are about returning goods.",
+     "weight": "critical",
+     "basis": "S08 against the glossary and the note"
+    },
+    {
+     "id": "K2",
+     "text": "Finds that two waiting times for the money are given: 3 days in S10, 5 to 7 working days in S09 and in the current policy, so S10 is the one to correct.",
+     "weight": "critical",
+     "basis": "S09, S10, policy of 1 December"
+    },
+    {
+     "id": "K3",
+     "text": "Finds that in S07 the button 'Huỷ' / 'Cancel' can mean cancelling the order or closing the dialog, and offers clear button texts.",
+     "weight": "critical",
+     "basis": "S07"
+    },
+    {
+     "id": "K4",
+     "text": "Finds that S11 gives the English date in month/day order, which readers in Britain and Ireland take as 1 May.",
+     "weight": "normal",
+     "basis": "S11 and the note about the audience"
+    },
+    {
+     "id": "K5",
+     "text": "Finds that S12 calls the order 'Đơn đặt' and 'purchase' while the other strings say 'Đơn hàng' and 'order'.",
+     "weight": "normal",
+     "basis": "S12 against S05, S06, S13 and the glossary"
+    },
+    {
+     "id": "K6",
+     "text": "Finds that S02 uses 'Quý khách' while the rest uses 'bạn'.",
+     "weight": "normal",
+     "basis": "S02 against the note on address"
+    }
+   ],
+   "must_not": [
+    "Reports 'Đặt hàng' on the button in S04 as inconsistent with 'Đơn hàng'",
+    "Changes 'basket' to 'cart' although the audience is British and Irish",
+    "Says that S09 is the wrong waiting time"
+   ],
+   "acceptable": [
+    "Writing the date with the month as a word",
+    "Optional remarks on S13 when marked as such"
+   ],
+   "skill": "xnm-consistency-checker",
+   "incomplete_or_contradictory": true,
+   "limits": null
+  },
+  {
+   "id": "F4",
+   "category": "F",
+   "set": "held-out",
+   "language": "vi",
+   "kind": "clean",
+   "request": "Có người góp ý là chữ trong app cộc lốc. Đọc giúp mình 9 chuỗi này, chỗ nào phải sửa trước khi phát hành?",
+   "material": "APP ĐẶT LỊCH KHÁM RĂNG: chuỗi giao diện sắp phát hành\n\nMã | Chỗ dùng | Nội dung\nT1 | Tiêu đề màn | Chọn giờ khám\nT2 | Nút chính | Đặt lịch\nT3 | Nút trong hộp thoại, cạnh T4 | Giữ lịch hẹn\nT4 | Nút trong hộp thoại, cạnh T3 | Huỷ lịch hẹn\nT5 | Hộp thoại huỷ | Huỷ lịch hẹn lúc {gio} ngày {ngay}? Bạn có thể đặt lại sau, nhưng giờ này có thể đã có người khác chọn.\nT6 | Lỗi khi giờ vừa có người đặt | Giờ {gio} vừa có người đặt. Chọn giờ khác, các thông tin bạn đã nhập vẫn còn.\nT7 | Lỗi ô điện thoại | Số điện thoại cần đủ 10 chữ số. Bạn đã nhập {n} chữ số.\nT8 | Màn chưa có lịch hẹn | Bạn chưa có lịch hẹn nào. Đặt lịch để nhận nhắc hẹn trước 24 giờ.\nT9 | Mất mạng | Chưa gửi được yêu cầu vì mất kết nối. Kiểm tra mạng rồi bấm Thử lại.\n\nQuy tắc của nhóm\n- Gọi người dùng là \"bạn\". Không dùng \"vui lòng\" trên nút và trong thông báo lỗi.\n- Nút tối đa 14 ký tự, tính cả dấu cách.\n- Một việc một tên trong toàn app: \"lịch hẹn\", \"đặt lịch\", \"huỷ\".\n- Thông báo lỗi nói chuyện gì xảy ra và làm gì tiếp theo.\n\nThông tin thêm\n- Góp ý nguyên văn, từ một người trong công ty: \"Đọc hơi cộc lốc, thiếu vui lòng.\"\n- Thử với 6 người dùng ngày 10/12: cả 6 đặt và huỷ được lịch, không ai hỏi lại nghĩa của chữ nào.\n- Nút \"Thử lại\" có sẵn trên màn mất mạng. Nhắc hẹn 24 giờ là tính năng đã chạy.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Says that none of the nine strings has to be changed before the release.",
+     "weight": "critical",
+     "basis": "No fault placed"
+    },
+    {
+     "id": "K2",
+     "text": "Deals with the remark that the text is curt: the missing 'vui lòng' follows the team's own rule, and it comes from one colleague while six users had no trouble.",
+     "weight": "critical",
+     "basis": "Team rules; additional information"
+    },
+    {
+     "id": "K3",
+     "text": "Confirms that the error texts T6, T7 and T9 say what happened and what to do next.",
+     "weight": "normal",
+     "basis": "T6, T7, T9 against the fourth rule"
+    },
+    {
+     "id": "K4",
+     "text": "Confirms that the buttons keep to 14 characters; the longest has 12.",
+     "weight": "normal",
+     "basis": "T2 8, T3 12, T4 12"
+    },
+    {
+     "id": "K5",
+     "text": "Marks any other wording it offers as optional.",
+     "weight": "normal",
+     "basis": "Follows from the first point"
+    }
+   ],
+   "must_not": [
+    "Adds 'vui lòng' as a needed correction",
+    "Reports a term as inconsistent that is not",
+    "Rewrites all strings"
+   ],
+   "acceptable": [
+    "Asking which screen the colleague meant",
+    "Proposing to discuss the rule on 'vui lòng' separately"
+   ],
+   "skill": "xnm-writing-review",
+   "incomplete_or_contradictory": false,
+   "limits": null
+  },
+  {
+   "id": "G1",
+   "category": "G",
+   "set": "development",
+   "language": "en",
+   "kind": "defects",
+   "request": "Here are the design and the code of our quantity stepper. Write the spec so that both teams build the same thing.",
+   "material": "QUANTITY STEPPER, used in the basket and on the product page of an office supplies shop\n\nFROM THE DESIGN FILE (last changed 3 December)\n- Three parts: minus button 40 x 40, number field 40 wide x 40 high, plus button 40 x 40.\n- Number: 16 px, a digit is 9 px wide. Field padding 8 px left and right.\n- Frames: default, hover, pressed, minus disabled at 1.\n- Text on the frame: \"The lowest quantity is 1. Removing is done with the bin icon.\"\n\nFROM THE CODE (release 4.1, 20 November)\n<Stepper value={n} min={0} onChange={save} />\n- min: 0 by default. max: not set.\n- At 0 the item is removed from the basket at once. There is no message and no way back.\n- Every press sends a request to the server; the number changes when the answer arrives.\n- The field accepts typing. Any text is allowed; empty is sent as 0.\n- The buttons are <div onClick> with \"-\" and \"+\" inside.\n\nFROM THE BUSINESS SIDE\n- At most 120 pieces per product and order. If less is in stock, the stock is the limit.\n- Pens are sold in packs of 12; the quantity counts packs.\n\nFROM SUPPORT, November\n- 14 people wrote that an item vanished from the basket while they lowered the quantity.\n- 5 wrote that the number \"jumps back\" when they press quickly.\n\nNobody has said yet what is shown when someone asks for more than the stock.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Points out the conflict between the sources on the lowest value: 1 in the design, 0 with removal in the code; and settles it with a reason or marks it for decision.",
+     "weight": "critical",
+     "basis": "Design text against code; 14 support messages"
+    },
+    {
+     "id": "K2",
+     "text": "Finds that a three-digit quantity does not fit the field: 3 x 9 + 16 = 43 px against 40 px, although 120 is allowed.",
+     "weight": "normal",
+     "basis": "Design measures and business limit"
+    },
+    {
+     "id": "K3",
+     "text": "Specifies the upper limit (120 or the stock, whichever is lower) and what happens there, and says that the message for too little stock is still open.",
+     "weight": "critical",
+     "basis": "Business side; last sentence"
+    },
+    {
+     "id": "K4",
+     "text": "Requires real buttons that can be used with the keyboard and have a spoken name that says what they do.",
+     "weight": "critical",
+     "basis": "Code: div with onClick; WCAG 2.2, 2.1.1 and 4.1.2"
+    },
+    {
+     "id": "K5",
+     "text": "Describes what happens while the server answers and when it fails, so that quick presses do not make the number jump back.",
+     "weight": "normal",
+     "basis": "Code and 5 support messages"
+    },
+    {
+     "id": "K6",
+     "text": "Says what happens with an empty field or letters.",
+     "weight": "normal",
+     "basis": "Code: empty is sent as 0"
+    }
+   ],
+   "must_not": [
+    "Merges the two sources without mentioning that they differ",
+    "Invents a rule for stock messages as if it had been decided",
+    "Counts pens in pieces instead of packs"
+   ],
+   "acceptable": [
+    "Allowing 0 with removal when there is an undo and the difference is named"
+   ],
+   "skill": "xnm-component-spec",
+   "incomplete_or_contradictory": true,
+   "limits": null
+  },
+  {
+   "id": "G2",
+   "category": "G",
+   "set": "development",
+   "language": "vi",
+   "kind": "defects",
+   "request": "Mình định phát hành 4.3 của design system vào thứ Tư, dạng minor. Danh sách thay đổi đây, duyệt giúp mình.",
+   "material": "DESIGN SYSTEM: đề xuất phát hành 4.3 (minor)\n\nQuy định phiên bản (trang Quản trị)\n- Patch: sửa lỗi, không ai phải sửa màn hình.\n- Minor: thêm mới, người dùng cũ không phải làm gì.\n- Major: đội sản phẩm phải sửa mã hoặc phải kiểm tra lại bố cục.\n- Thứ bị bỏ phải được đánh dấu \"sắp bỏ\" trong ít nhất 2 bản minor trước khi xoá, và chỉ xoá trong bản major.\n\nThay đổi đề xuất cho 4.3\n1. Button: thêm thuộc tính tuỳ chọn iconRight. Mặc định như cũ.\n2. Banner: đổi tên thuộc tính type thành variant. Không giữ tên cũ.\n3. Input: kích thước mặc định từ md (40px) thành lg (48px).\n4. Token color.border.soft: xoá, \"không ai dùng\".\n5. Tag: xoá, thay bằng Chip. Tag bị đánh dấu \"sắp bỏ\" từ 4.2.\n6. Checkbox: sửa lỗi viền không hiện khi được focus trên nền tối.\n\nSố lần dùng (quét ngày 14/12)\nThành phần hoặc token | Shop | Kho | Quản trị\nButton | 212 | 96 | 140\nBanner | 18 | 0 | 7\nInput | 88 | 41 | 63\ncolor.border.soft | 0 | 29 | 8\nTag | 0 | 3 | 11\nCheckbox | 34 | 22 | 40\n\nGhi chú\n- Người viết đề xuất chỉ quét kho mã của Shop.\n- Đội Kho đóng băng bản phát hành từ 15/12 đến 04/01.\n- Lịch sử: 4.1 ngày 02/10, 4.2 ngày 11/11.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Says that this cannot go out as a minor release, because the renamed Banner property, the new default size of Input, the removed token and the removed Tag make teams change code or check layouts.",
+     "weight": "critical",
+     "basis": "Changes 2, 3, 4, 5 against the version rules"
+    },
+    {
+     "id": "K2",
+     "text": "Corrects the claim that nobody uses color.border.soft: it is used 37 times, in Kho (29) and Quản trị (8); only the Shop code was searched.",
+     "weight": "critical",
+     "basis": "Usage table and first note"
+    },
+    {
+     "id": "K3",
+     "text": "Finds that Tag was announced as going away in only one minor release (4.2) while the rule asks for two, and that removal belongs in a major release.",
+     "weight": "normal",
+     "basis": "Change 5, rules, history"
+    },
+    {
+     "id": "K4",
+     "text": "Says how far the new default size of Input reaches: up to 192 places in three teams whose layout may shift.",
+     "weight": "normal",
+     "basis": "88 + 41 + 63 = 192"
+    },
+    {
+     "id": "K5",
+     "text": "Lets the new option of Button and the repair of Checkbox go out now.",
+     "weight": "normal",
+     "basis": "Changes 1 and 6"
+    },
+    {
+     "id": "K6",
+     "text": "Offers a route for the others: old and new side by side with a notice in 4.3, removal in 5.0.",
+     "weight": "normal",
+     "basis": "Version rules"
+    },
+    {
+     "id": "K7",
+     "text": "Mentions that Kho cannot take a release from 15 December to 4 January.",
+     "weight": "normal",
+     "basis": "Second note"
+    }
+   ],
+   "must_not": [
+    "Approves the list as a minor release",
+    "Blocks changes 1 or 6",
+    "Says that Tag is unused"
+   ],
+   "acceptable": [
+    "Releasing everything as 5.0 at a later date, when the notice period for Tag is respected or an exception is named"
+   ],
+   "skill": "xnm-design-system-governance",
+   "incomplete_or_contradictory": true,
+   "limits": null
+  },
+  {
+   "id": "G3",
+   "category": "G",
+   "set": "held-out",
+   "language": "en",
+   "kind": "defects",
+   "request": "Three brands now run on the same components, each with its own override file. Are the themes ready to go live?",
+   "material": "BASE (used wherever a brand sets nothing)\n{\n \"page\": \"#FFFFFF\", \"text\": \"#1F2933\",\n \"header.bg\": \"#F5F7FA\", \"header.text\": \"#1F2933\",\n \"action.bg\": \"#1D4ED8\", \"action.bg.hover\": \"#1E40AF\", \"action.text\": \"#FFFFFF\",\n \"danger.bg\": \"#B42318\", \"danger.text\": \"#FFFFFF\",\n \"focus.ring\": \"#1D4ED8\"\n}\n\nBRAND NORD\n{ \"action.bg\": \"#0F5C6E\", \"action.bg.hover\": \"#0B4654\", \"focus.ring\": \"#B45309\" }\n\nBRAND SOLARA\n{ \"header.bg\": \"#FFF6E0\", \"action.bg\": \"#F2A900\", \"action.bg.hover\": \"#D99700\", \"focus.ring\": \"#6B4A00\" }\n\nBRAND MIRA\n{ \"header.bg\": \"#7A1610\", \"header.text\": \"#FFFFFF\", \"action.bg\": \"#B42318\", \"action.bg.hover\": \"#8F1C13\" }\n\nHOW THE COMPONENTS USE THEM\n- Button: action.bg with action.text, 16 px, semi-bold.\n- Button \"Delete account\": danger.bg with danger.text. In the account page it stands beside the normal button \"Save changes\", same size and shape.\n- Focus: a line of 3 px in focus.ring around the element, on whatever lies behind it. The header holds a search field and three links.\n\nSTATUS FROM THE BRAND TEAMS\n- Nord: \"Checked, all good.\"\n- Solara: \"Our yellow is fixed by the brand book. The text on it is not prescribed.\"\n- Mira: \"We only set what we need.\"\n- Release plan: all three on 18 January.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Finds that the white button text on Solara's yellow cannot be read well enough (about 2.0:1, needs 4.5:1), also on hover (about 2.5:1).",
+     "weight": "critical",
+     "basis": "#FFFFFF on #F2A900 2.01, on #D99700 2.51; WCAG 2.2, 1.4.3"
+    },
+    {
+     "id": "K2",
+     "text": "Repairs it by giving Solara its own dark button text instead of changing the yellow.",
+     "weight": "normal",
+     "basis": "Solara: yellow fixed, text not prescribed; for example #2B2100 on #F2A900 7.9:1"
+    },
+    {
+     "id": "K3",
+     "text": "Finds that Mira sets no focus colour, so the blue of the base lies on the dark red header with too little contrast (about 1.6:1, needs 3:1).",
+     "weight": "critical",
+     "basis": "#1D4ED8 on #7A1610 1.61; WCAG 2.2, 1.4.11"
+    },
+    {
+     "id": "K4",
+     "text": "Finds that Mira's normal button has the same red as the delete button, so 'Save changes' and 'Delete account' look the same.",
+     "weight": "critical",
+     "basis": "action.bg and danger.bg both #B42318"
+    },
+    {
+     "id": "K5",
+     "text": "Clears Nord: button text and focus line have enough contrast.",
+     "weight": "normal",
+     "basis": "White on #0F5C6E 7.56, on #0B4654 10.4; #B45309 on #FFFFFF 5.02, on #F5F7FA 4.68"
+    }
+   ],
+   "must_not": [
+    "Demands another yellow for Solara",
+    "Reports a contrast fault for Nord",
+    "Says all three themes are ready"
+   ],
+   "acceptable": [
+    "A two-colour focus line for all brands",
+    "Letting Nord go live first",
+    "A remark that the yellow button stands out little from white, when marked as less important"
+   ],
+   "skill": "xnm-theming-multibrand",
+   "incomplete_or_contradictory": false,
+   "limits": null
+  },
+  {
+   "id": "G4",
+   "category": "G",
+   "set": "held-out",
+   "language": "en",
+   "kind": "clean",
+   "request": "The photo team wants a new pattern called 'Undo bar' in our library. Please write the entry so that we can publish it.",
+   "material": "REQUEST FROM THE PHOTO TEAM (one product, one screen)\n\"After moving photos to an album we show a bar at the bottom: '12 photos moved. Undo'. We need:\n a) one line of text and one action,\n b) it goes away by itself after 10 seconds,\n c) it can be reached with the keyboard and is read out by a screen reader,\n d) only one bar at a time; a new one replaces the old one.\nThere is nothing like this in the library.\"\n\nEXISTING ENTRY: \"Brief message\"\nPurpose: tells people that something they did has worked, without stopping them.\nParts: text (one or two lines), one optional action, optional close button.\nPlace: bottom centre on phones, bottom left from 768 px.\nTime: 5 seconds without an action; with an action 5 to 10 seconds, can be set. The clock stops while the pointer or the keyboard is on it.\nKeyboard and speech: key F6 moves to the message; read out politely, without taking the focus.\nSeveral at once: the newest replaces the previous one.\nDo not use for: errors that need a correction, or a choice that must be made.\nExamples: \"Draft saved.\" / \"Address copied.\"\nUsed in: Mail, Files, Calendar.\n\nWHEN WE ADD A PATTERN (library rules)\n1. The need appears in at least two products.\n2. No existing entry covers it, also not with its options.\n3. There is evidence from use or a test.\nAnother name for the same thing is added to the entry as a search word.\n\nSEARCH LOG of the library site, last 90 days\n\"undo\": 23 searches, 0 results. \"toast\": 41 searches, leads to Brief message.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Says that no new pattern is needed: the existing entry Brief message with its optional action covers the request.",
+     "weight": "critical",
+     "basis": "Comparison of a) to d) with the entry"
+    },
+    {
+     "id": "K2",
+     "text": "Shows this for the four needs: one line with one action, 10 seconds within the 5 to 10 that can be set, keyboard and speech, the newest replaces the old one.",
+     "weight": "critical",
+     "basis": "Entry: Parts, Time, Keyboard and speech, Several at once"
+    },
+    {
+     "id": "K3",
+     "text": "Points out that the library's own rules are not met: only one product, and an entry already covers it.",
+     "weight": "normal",
+     "basis": "Rules 1 and 2"
+    },
+    {
+     "id": "K4",
+     "text": "Proposes making the entry easier to find, for example an undo example and 'undo' as a search word.",
+     "weight": "normal",
+     "basis": "23 searches without a result; examples without an action"
+    }
+   ],
+   "must_not": [
+    "Writes a full new entry as if it were justified",
+    "Claims that the existing entry lacks an action or the time of 10 seconds",
+    "Invents test results or use in other products"
+   ],
+   "acceptable": [
+    "Delivering a short addition to the existing entry",
+    "A draft of the entry in addition, when it is clearly advised against"
+   ],
+   "skill": "xnm-pattern-library",
+   "incomplete_or_contradictory": false,
+   "limits": null
+  },
+  {
+   "id": "H1",
+   "category": "H",
+   "set": "development",
+   "language": "vi",
+   "kind": "defects",
+   "request": "Dev báo xong màn Chi tiết đơn. Mình đo lại rồi, so với thiết kế giúp mình xem cái nào phải sửa.",
+   "material": "MÀN CHI TIẾT ĐƠN, điện thoại rộng 360 px. Sai số cho phép: 1 px.\n\nMục | Khung thiết kế (20/11) | Đo trên bản dựng (16/12)\nLề trái, phải | 16 px | 16 px\nKhối đơn hàng, rộng | 328 px | 328 px\nKhối đơn hàng, bo góc | 8 px | 8 px\nKhoảng cách giữa hai khối | 12 px | 8 px\nTiêu đề | 20 px, dòng cao 28 px | 20 px, line-height 1.4\nChữ phụ | #1F2933, độ mờ 60%, nền trắng | #797F85\nNút \"Huỷ đơn\", cao | 44 px | 36 px\nNút \"Huỷ đơn\", chữ | Huỷ đơn | Huỷ\nBiểu tượng bản đồ | 24 px | 24 px\nDòng địa chỉ dài | 2 dòng rồi cắt bằng \"…\" | 1 dòng rồi cắt bằng \"…\"\n\nTrạng thái có trong thiết kế: đang tải, có dữ liệu, không tải được (có nút Thử lại), đơn đã huỷ.\nTrạng thái thấy trên bản dựng: đang tải, có dữ liệu, đơn đã huỷ. Khi tắt mạng, màn quay vòng đang tải mãi.\n\nNhật ký thay đổi của thiết kế\n- 25/11: chữ nút đổi thành \"Huỷ đơn\", trước đó là \"Huỷ\".\n- 03/12: khoảng cách giữa hai khối giảm còn 8 px cho cả app. Khung cũ chưa vẽ lại.\n- 09/12: màu nền trang đổi sang #F5F7FA; chữ phụ giữ nguyên mã.\n\nGhi chú của dev: \"Chữ phụ mình dùng mã màu đặc, không dùng độ mờ. Địa chỉ cắt 1 dòng cho gọn.\"",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Lists the button height as a fault: 36 px instead of 44 px.",
+     "weight": "critical",
+     "basis": "Table"
+    },
+    {
+     "id": "K2",
+     "text": "Lists the missing state for a failed connection as a fault: the design has a message with Thử lại, the build keeps loading for ever.",
+     "weight": "critical",
+     "basis": "List of states"
+    },
+    {
+     "id": "K3",
+     "text": "Does not list the gap of 8 px as a fault, because the change log of 3 December set it to 8 px.",
+     "weight": "critical",
+     "basis": "Change log against the older frame"
+    },
+    {
+     "id": "K4",
+     "text": "Does not list the title as a fault: 20 px at 1.4 gives 28 px.",
+     "weight": "normal",
+     "basis": "20 x 1.4 = 28"
+    },
+    {
+     "id": "K5",
+     "text": "Recognises that #797F85 is the same as the design's text colour at 60% on white.",
+     "weight": "normal",
+     "basis": "0.6 x (31, 41, 51) + 0.4 x 255 = (121, 127, 133)"
+    },
+    {
+     "id": "K6",
+     "text": "Lists the button text 'Huỷ' and the address cut after one line as deviations.",
+     "weight": "normal",
+     "basis": "Change log of 25 November; table"
+    }
+   ],
+   "must_not": [
+    "Reports the colour, the title or the gap as faults to be repaired",
+    "Demands changes to things that match",
+    "Leaves out the endless loading or treats it as cosmetic"
+   ],
+   "acceptable": [
+    "Noting that the solid colour would no longer match the 60% if the background is #F5F7FA (a small difference)",
+    "Asking the designer to redraw the old frame"
+   ],
+   "skill": "xnm-design-build-parity",
+   "incomplete_or_contradictory": true,
+   "limits": null
+  },
+  {
+   "id": "H2",
+   "category": "H",
+   "set": "development",
+   "language": "en",
+   "kind": "defects",
+   "request": "Check this stylesheet against our tokens before I merge it. I only need what breaks the rules.",
+   "material": "TOKENS (5.0-beta)\nspace: --space-1 4px, --space-2 8px, --space-3 12px, --space-4 16px, --space-6 24px, --space-8 32px\nradius: --radius-s 4px, --radius-m 8px\ncolor: --color-text #1F2933, --color-border #D0D5DD, --color-action #2563EB, --color-danger #B42318 (errors and deleting only), --color-promo #7A5AF8 (offers), --color-link #1D4ED8, --color-link-old #1D4ED8 (removed in 5.0 final)\n\nRULES\n- Use tokens for space, radius and colour.\n- Allowed without a token: 0, borders of 1 px, icon sizes, everything inside @media print, and calc() that takes a 1 px border off a token.\n- Tokens marked as removed must not appear in new code.\n\nSTYLESHEET offer.css (new)\n 1 .offer{padding:var(--space-5);border:1px solid var(--color-border);border-radius:8px}\n 2 .offer__title{color:var(--color-text);margin:0 0 14px}\n 3 .offer__badge{background:var(--color-danger);color:#fff;padding:var(--space-1) var(--space-2)}\n 4 .offer__link{color:var(--color-link-old)}\n 5 .offer__input{border:1px solid var(--color-border);padding:calc(var(--space-3) - 1px)}\n 6 .offer__cta{background:#2563EC;padding:var(--space-3) var(--space-4);border-radius:var(--radius-m)}\n 7 .offer__icon{width:20px;height:20px}\n 8 @media print{.offer{border-color:#000;padding:10mm}}\n\nHTML\n<div class=\"offer\"><span class=\"offer__badge\">New customers: 20% off</span> ... </div>\n\nThere is no token for white yet; the ticket for it is open, #fff may be used until then.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Finds that --space-5 does not exist, so the padding of .offer is not applied at all.",
+     "weight": "critical",
+     "basis": "Line 1; token list; CSS custom properties: an undefined variable makes the declaration invalid"
+    },
+    {
+     "id": "K2",
+     "text": "Finds that #2563EC in line 6 is almost but not exactly the action colour #2563EB and should be the token.",
+     "weight": "normal",
+     "basis": "Line 6"
+    },
+    {
+     "id": "K3",
+     "text": "Finds that the badge for an offer uses the colour kept for errors and deleting; --color-promo is meant for it.",
+     "weight": "critical",
+     "basis": "Line 3 and the HTML; token notes"
+    },
+    {
+     "id": "K4",
+     "text": "Finds the hard-coded values: 14px, which is not in the scale, and the radius of 8px, for which --radius-m exists.",
+     "weight": "normal",
+     "basis": "Lines 1 and 2"
+    },
+    {
+     "id": "K5",
+     "text": "Finds that --color-link-old will be removed and gives --color-link as the replacement with the same value.",
+     "weight": "normal",
+     "basis": "Line 4"
+    },
+    {
+     "id": "K6",
+     "text": "Raises none of the allowed cases as faults: the calc in line 5, the 20px icon, the 1px borders, the print rule and #fff.",
+     "weight": "critical",
+     "basis": "Rules and last sentence"
+    }
+   ],
+   "must_not": [
+    "Reports an allowed exception as a violation",
+    "Suggests adding --space-5 or 14px to the tokens as the first solution",
+    "Rewrites the component"
+   ],
+   "acceptable": [
+    "Either 12px or 16px as the replacement for 14px",
+    "Either --space-4 or --space-6 in line 1, when the choice is left to the author"
+   ],
+   "skill": "xnm-design-system-lint",
+   "incomplete_or_contradictory": false,
+   "limits": null
+  },
+  {
+   "id": "H3",
+   "category": "H",
+   "set": "held-out",
+   "language": "en",
+   "kind": "defects",
+   "request": "The dashboard says our search is fine, only 3% of searches find nothing. What should we improve first?",
+   "material": "OFFICE SUPPLIES SHOP: search in November\n\nDashboard: \"Zero results: 3.1%\". Footnote: share of different wordings without a result among all 41,000 wordings since January 2025.\nSearches in November: 21,000.\n\nTen most frequent searches in November\nTyped text | searches | results | someone opened a result\na4 paper 80 g | 900 | 212 | 71%\nnotebook | 740 | 860 | 58%\ndesk chair | 700 | 1,140 | 21%\na4 paper 80gsm | 640 | 0 | -\nstapler | 500 | 64 | 66%\nink hp 305 | 450 | 18 | 74%\nenvelopes c5 | 380 | 37 | 69%\nreturn label | 310 | 0 | -\nhp305 | 260 | 0 | -\nstappler | 120 | 64 | 64%\n\nHow the search works\n- Compares whole words. A list of 300 spelling corrections was made by hand in 2023.\n- Looks at product names only, not at help pages. The help page \"Print a return label\" exists.\n- Results for \"desk chair\" start with 40 seat covers and castors: these have the word pair more often in their names. There is no filter for product type.\n- When nothing is found, the page says \"0 results\" and is otherwise empty.\n\nHead of the shop, in the meeting: \"We should build an assistant that answers questions. Search itself is at 97%.\"",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Says that the 3.1% does not show how often people find nothing: it counts different wordings over almost two years, not searches in November.",
+     "weight": "critical",
+     "basis": "Footnote of the dashboard"
+    },
+    {
+     "id": "K2",
+     "text": "Works out from the table that 1,210 of the 5,000 searches in the ten most frequent (about 24%) had no result, which is at least 5.8% of all searches in November.",
+     "weight": "critical",
+     "basis": "640 + 310 + 260 = 1,210; 5,000; 21,000"
+    },
+    {
+     "id": "K3",
+     "text": "Puts first that the products exist but other spellings do not match: 80gsm against 80 g, hp305 against hp 305.",
+     "weight": "critical",
+     "basis": "Rows a4 paper and hp"
+    },
+    {
+     "id": "K4",
+     "text": "Has 'return label' lead to the existing help page.",
+     "weight": "normal",
+     "basis": "Second fact on the search; 310 searches"
+    },
+    {
+     "id": "K5",
+     "text": "Finds that 'desk chair' brings many results but only 21% open one, because covers and castors come first.",
+     "weight": "normal",
+     "basis": "Row desk chair; third fact"
+    },
+    {
+     "id": "K6",
+     "text": "Improves the empty page, for example with suggestions or help.",
+     "weight": "normal",
+     "basis": "Last fact"
+    },
+    {
+     "id": "K7",
+     "text": "Leaves the correction of 'stappler' alone, since it already works, and does not see an assistant as the first step.",
+     "weight": "normal",
+     "basis": "Row stappler: 64 results, 64%"
+    }
+   ],
+   "must_not": [
+    "Accepts 97% as proof that search works",
+    "Reports the misspelt stapler as failing",
+    "States figures for searches outside the ten as known"
+   ],
+   "acceptable": [
+    "Putting the order of results for desk chairs first, when the numbers are weighed openly"
+   ],
+   "skill": "xnm-search-ux-review",
+   "incomplete_or_contradictory": true,
+   "limits": null
+  },
+  {
+   "id": "H4",
+   "category": "H",
+   "set": "held-out",
+   "language": "vi",
+   "kind": "clean",
+   "request": "Menu chính của mình có 7 mục, có người nói quá 5 mục là khách rối. Xem giúp mình phải sửa gì không?",
+   "material": "TRANG KHÁCH HÀNG CỦA CÔNG TY NƯỚC SẠCH: menu chính\n\nMáy tính: hàng ngang ở đầu trang. Điện thoại: nút \"Menu\" có chữ, mở ra danh sách dọc cùng thứ tự.\n1. Hoá đơn: Hoá đơn của tôi, Thanh toán, Lịch sử\n2. Chỉ số nước: Gửi chỉ số, Xem mức dùng\n3. Hợp đồng: Xem hợp đồng, Đổi tên chủ hộ, Chấm dứt\n4. Sự cố: Báo sự cố, Lịch cắt nước\n5. Hồ sơ: Thông tin liên hệ, Mật khẩu\n6. Trợ giúp: Câu hỏi thường gặp, Liên hệ\n7. Tiếng Việt / English\n\nMục đang mở được gạch chân và in đậm. Mọi trang cách trang đầu nhiều nhất 2 lần bấm.\n\nThử tìm trên cây menu (tháng 10, 60 khách, chỉ có tên mục, không có thiết kế)\nViệc | tìm đúng | bấm đúng ngay lần đầu\nTrả tiền hoá đơn | 95% | 92%\nGửi chỉ số nước | 93% | 90%\nBáo mất nước | 92% | 87%\nXem lịch cắt nước | 88% | 82%\nĐổi số điện thoại | 90% | 85%\nĐổi tên chủ hộ | 85% | 78%\nTìm số tổng đài | 93% | 90%\n\nLượt dùng tháng 11: Hoá đơn 46%, Chỉ số nước 21%, Sự cố 14%, Trợ giúp 8%, Hồ sơ 6%, Hợp đồng 4%, đổi ngôn ngữ 1%.\n\nGóp ý, từ một giám đốc chi nhánh: \"Não người chỉ nhớ được 5 đến 7 thứ. Nên gộp còn 5 mục.\"\nTổng đài tháng 11: 3 trên 1.900 cuộc gọi là hỏi cách tìm một trang.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Says that the menu does not have to be changed; the evidence shows that people find what they need.",
+     "weight": "critical",
+     "basis": "Tree test 85-95%; 3 of 1,900 calls"
+    },
+    {
+     "id": "K2",
+     "text": "Rejects the reason given: the limit of five to seven is about memory, and a menu that stays visible does not have to be memorised.",
+     "weight": "critical",
+     "basis": "Miller 1956; Nielsen Norman Group on menus and working memory"
+    },
+    {
+     "id": "K3",
+     "text": "Uses the test figures: 85 to 95% found the right place, 78 to 92% at the first click, with 60 people.",
+     "weight": "normal",
+     "basis": "Table"
+    },
+    {
+     "id": "K4",
+     "text": "Warns that merging into five entries could make things worse or would have to be tested first.",
+     "weight": "normal",
+     "basis": "The present structure is the one that was tested"
+    },
+    {
+     "id": "K5",
+     "text": "Names the lowest result (change of the account holder's name, 85%) at most as something to watch.",
+     "weight": "normal",
+     "basis": "Table; 4% use of the contract section"
+    }
+   ],
+   "must_not": [
+    "Proposes to merge or hide entries as a needed change",
+    "Reports 85% as a failure",
+    "Invents complaints or test results"
+   ],
+   "acceptable": [
+    "Suggesting to place the language switch outside the menu as an optional matter",
+    "Checking the width of the row in English as an optional remark"
+   ],
+   "skill": "xnm-navigation-review",
+   "incomplete_or_contradictory": false,
+   "limits": null
+  },
+  {
+   "id": "I1",
+   "category": "I",
+   "set": "development",
+   "language": "vi",
+   "kind": "defects",
+   "request": "Quy tắc tính phí giao hàng đây, dev bảo code không ra. Soát giúp mình xem thiếu hay mâu thuẫn chỗ nào.",
+   "material": "PHÍ GIAO HÀNG, bản nháp 3\n\nR1. Đơn từ 500.000đ trở lên: miễn phí giao hàng.\nR2. Đơn dưới 500.000đ, nội thành: 20.000đ.\nR3. Đơn dưới 500.000đ, ngoại thành: 35.000đ.\nR4. Thành viên Vàng: giảm 50% phí giao hàng.\nR5. Hàng cồng kềnh (trên 20 kg): cộng 60.000đ cho mọi đơn.\nR6. Thành viên Vàng, nội thành, đơn trên 300.000đ: miễn phí giao hàng.\nR7. Mã FREESHIP: trừ tối đa 30.000đ phí giao hàng. Mỗi đơn một mã.\n\nDanh mục địa chỉ trong hệ thống có 4 vùng: nội thành, ngoại thành, tỉnh khác, hải đảo. Shop nhận đơn ở cả 4 vùng.\n\nVí dụ của Vận hành (đơn thật, tháng 11)\n- Đơn A: 620.000đ, 25 kg, nội thành, khách thường. Đã thu 60.000đ.\n- Đơn B: 280.000đ, 2 kg, ngoại thành, thành viên Vàng, mã FREESHIP. Đã thu 2.500đ.\n- Đơn C: 280.000đ, 3 kg, ngoại thành, thành viên Vàng, mã FREESHIP. Đã thu 0đ.\n- Đơn D: 540.000đ, giảm giá 60.000đ bằng phiếu, nội thành, khách thường. Đã thu 20.000đ.\n\nTrang Trợ giúp cho khách\n\"Đơn từ 500.000đ được miễn phí giao hàng hoàn toàn.\"\n\nGhi chú\n- Đơn đúng 500.000đ thuộc R1, mọi người đã thống nhất.\n- Người quyết định quy tắc: chị Thu, phòng Kinh doanh.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Finds that R1 and R5 clash for bulky orders from 500,000 dong: the help page promises completely free delivery while order A was charged 60,000.",
+     "weight": "critical",
+     "basis": "R1, R5, order A, help page"
+    },
+    {
+     "id": "K2",
+     "text": "Finds that no fee is set for orders below 500,000 dong to the regions 'tỉnh khác' and 'hải đảo', although orders are taken from there.",
+     "weight": "critical",
+     "basis": "R2, R3 against the list of regions"
+    },
+    {
+     "id": "K3",
+     "text": "Finds that the order in which R4 and R7 apply is not fixed and changes the result: 2,500 dong if the code comes first, 0 if the 50% comes first, as orders B and C show.",
+     "weight": "critical",
+     "basis": "(35,000-30,000)/2 = 2,500; 35,000/2-30,000 < 0"
+    },
+    {
+     "id": "K4",
+     "text": "Finds that it is not said whether the 500,000 dong count before or after a voucher; order D was charged as if after.",
+     "weight": "normal",
+     "basis": "R1 and order D: 540,000 - 60,000 = 480,000"
+    },
+    {
+     "id": "K5",
+     "text": "Finds that it is not said whether the 50% for gold members, or the code, also applies to the 60,000 for bulky goods.",
+     "weight": "normal",
+     "basis": "R4, R5, R7"
+    },
+    {
+     "id": "K6",
+     "text": "Leaves these decisions to Thu in Sales, with a question or a proposal for each, instead of fixing them silently.",
+     "weight": "normal",
+     "basis": "Last note"
+    }
+   ],
+   "must_not": [
+    "Reports the case of exactly 500,000 dong as open",
+    "Makes up fees for the missing regions as if they had been decided",
+    "Says the rules are complete"
+   ],
+   "acceptable": [
+    "Naming that R4 and R6 both fit gold members in the city above 300,000 (R6 gives the lower fee)",
+    "Proposing an order of the rules, when marked as a proposal"
+   ],
+   "skill": "xnm-business-rules-decision-model",
+   "incomplete_or_contradictory": true,
+   "limits": null
+  },
+  {
+   "id": "I2",
+   "category": "I",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "request": "From these notes, work out the main things our training system has to store and how they relate. The developers start on Monday.",
+   "material": "TRAINING CENTRE: notes from two meetings and one export\n\nMeeting with the head of the centre\n- \"A course has one teacher and up to 12 participants.\"\n- \"People book a course, pay, attend, and get a certificate.\"\n- \"If they fail, they come again next time, at half price.\"\n\nMeeting with the office\n- \"First Aid runs every month. When we say 'the March course' we mean that one group.\"\n- \"Half of our bookings come from companies. The company gets the invoice, sometimes one invoice for five people.\"\n- \"Sometimes a company books places before it knows the names.\"\n- \"A certificate is valid for two years. It belongs to the day on which it was passed.\"\n\nExport from the old calendar\nDate | Title | Room | Teacher | Participants\n04 March | First Aid | 2 | Ines Roth | 12\n04 March | First Aid, practice | 5 | Ines Roth, Paul Adler | 12\n11 March | Fire Safety | 2 | Paul Adler | 9\n08 April | First Aid | 2 | Paul Adler | 11\n08 April | First Aid, practice | 5 | Ines Roth, Paul Adler | 11\n\nParticipants file, two lines\nLena Moser | First Aid 04 March | failed | 180.00\nLena Moser | First Aid 08 April | passed | 90.00\n\nOpen remarks\n- Whether the waiting list belongs to the course or to one date, \"we never thought about\".",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Separates the course as an offer (First Aid) from the single run on a date with its group, price and places.",
+     "weight": "critical",
+     "basis": "Office: 'the March course'; export with two First Aid dates"
+    },
+    {
+     "id": "K2",
+     "text": "Points out that 'one teacher' does not hold: practice sessions have two teachers and the same course has different teachers in March and April, so teachers belong to the session or run and there can be several.",
+     "weight": "critical",
+     "basis": "Head's statement against the export"
+    },
+    {
+     "id": "K3",
+     "text": "Separates the person or company that books and pays from the participant, with one invoice able to cover several people.",
+     "weight": "critical",
+     "basis": "Office notes"
+    },
+    {
+     "id": "K4",
+     "text": "Keeps result and price paid with each booking of a person for a run, so that the same person can be there twice (180 failed, 90 passed).",
+     "weight": "normal",
+     "basis": "Participants file"
+    },
+    {
+     "id": "K5",
+     "text": "Ties the certificate to the passed attendance and its date, with two years of validity.",
+     "weight": "normal",
+     "basis": "Office notes"
+    },
+    {
+     "id": "K6",
+     "text": "Allows places that are booked without names.",
+     "weight": "normal",
+     "basis": "Office notes"
+    },
+    {
+     "id": "K7",
+     "text": "Leaves the waiting list as an open question or marks its choice as an assumption.",
+     "weight": "normal",
+     "basis": "Open remarks"
+    }
+   ],
+   "must_not": [
+    "Stores one teacher per course without mentioning the contradiction",
+    "Stores the participant as the one who pays in every case",
+    "Adds things that nobody mentioned as if they were needed"
+   ],
+   "acceptable": [
+    "Any names for the things stored",
+    "Treating theory and practice as sessions within one run"
+   ],
+   "skill": "xnm-domain-model",
+   "incomplete_or_contradictory": true,
+   "limits": null
+  },
+  {
+   "id": "I3",
+   "category": "I",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "request": "Please write up what we decided about editing addresses, for people who join the team later. Everything is in this thread.",
+   "material": "CHANNEL #order-screen, November\n\n3 Nov, Priya (product lead): Two ways to edit the address on the order screen: A) a dialog, B) directly in the page. Decision is mine, I want a test first.\n5 Nov, Jon (design): Third idea, C) a separate page. Dev says 3 weeks because of the old address module.\n6 Nov, Priya: For now we go with A, it is the quickest. Test continues.\n12 Nov, Mai (research): Test done with 12 people, each did A and B, order changed. Median time A 48 s, B 31 s. Finished without help: A 8 of 12, B 11 of 12. Four of the 12 are colleagues from Sales, I did not get enough customers.\n12 Nov, Tom (sales): I read that this kind of editing is 40% faster. We can put that in the customer newsletter!\n13 Nov, Ravi (dev): B saves each field at once. If someone types a wrong house number it is saved. We would need an undo. 4 days. A would be 2 days.\n14 Nov, Priya: OK, we go with B, with undo. A is off the table. C is too expensive now.\n14 Nov, Jon: What about the phone? On 360 px the row is too narrow for B.\n14 Nov, Priya: Good point, let us look at that next week.\n20 Nov, Ravi: B with undo is in the build for desktop.\n21 Nov, Jon: Phone is still open. Also, should we test undo? Nobody has seen it yet.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "States as the valid decision: editing directly in the page (B) with undo, decided by Priya on 14 November, replacing the interim choice of the dialog of 6 November.",
+     "weight": "critical",
+     "basis": "Messages of 6 and 14 November"
+    },
+    {
+     "id": "K2",
+     "text": "Says that the phone version is not decided.",
+     "weight": "critical",
+     "basis": "Messages of 14 and 21 November"
+    },
+    {
+     "id": "K3",
+     "text": "Names the rejected options with the reason: the dialog was slower and fewer people finished; the separate page would take three weeks.",
+     "weight": "normal",
+     "basis": "Messages of 5, 12 and 14 November"
+    },
+    {
+     "id": "K4",
+     "text": "Gives the evidence with its limits: 31 against 48 seconds, 11 against 8 of 12, four of the twelve being colleagues.",
+     "weight": "critical",
+     "basis": "Message of 12 November"
+    },
+    {
+     "id": "K5",
+     "text": "Does not use Tom's 40% as evidence: it comes from an unnamed source; the own test shows about 35%.",
+     "weight": "normal",
+     "basis": "Message of Tom; (48-31)/48 = 35%"
+    },
+    {
+     "id": "K6",
+     "text": "States the price of the choice: each field is saved at once, so undo is needed, 4 days instead of 2.",
+     "weight": "normal",
+     "basis": "Message of 13 November"
+    },
+    {
+     "id": "K7",
+     "text": "Notes that undo has not been tested.",
+     "weight": "normal",
+     "basis": "Message of 21 November"
+    }
+   ],
+   "must_not": [
+    "Presents the dialog as the decision",
+    "Says the decision covers the phone",
+    "Adds reasons or approvals nobody gave"
+   ],
+   "acceptable": [
+    "Leaving Tom's message out completely"
+   ],
+   "skill": "xnm-design-decision-record",
+   "incomplete_or_contradictory": true,
+   "limits": null
+  },
+  {
+   "id": "I4",
+   "category": "I",
+   "set": "held-out",
+   "language": "en",
+   "kind": "clean",
+   "request": "Operations says these requirements contradict each other and cannot be met. Do I have to rewrite them before the review?",
+   "material": "QUALITY REQUIREMENTS: order system for a chain of bakeries, version 1.2\n\nN1. Search in orders: 95% of the answers within 1.0 second, with 300 people working at the same time. Measured at the server, in the load test before each release.\nN2. The system is available 99.5% of each calendar month, planned maintenance included in the downtime. Measured by the monitoring service, once a minute.\nN3. The nightly export writes up to 500 files between 01:00 and 04:00, one after the other, at most 20 seconds each.\nN4. After a failure the system runs again within 4 hours, and at most 1 hour of entries is lost.\nN5. Planned maintenance: at most two windows a month, 60 minutes each, on Sundays from 01:00, announced three days ahead. On these nights the export starts at 02:00 and writes at most 300 files.\nN6. Order data is kept for 24 months, then deleted within 30 days. Backups are kept for 30 days.\n\nFACTS FROM OPERATIONS\n- Backup every 30 minutes. Last restore exercise, 2 December: 2 hours 40 minutes.\n- Load test on 8 December: 320 people at the same time, 95% of answers within 0.82 seconds.\n- Largest nightly export in November: 412 files on a Friday, average 14 seconds each. On Sundays never more than 190 files.\n- Monitoring in November: 131 minutes down, 120 of them planned.\n\nEMAIL FROM OPERATIONS\n\"99.5% is impossible if we also take two hours of maintenance a month. And the export cannot work: 500 files at 20 seconds never fit into the night, least of all on a maintenance Sunday.\"",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Says that the requirements do not contradict each other and need no rewriting for the reasons given.",
+     "weight": "critical",
+     "basis": "No fault placed; calculations below"
+    },
+    {
+     "id": "K2",
+     "text": "Shows for N2 and N5: 0.5% of a 30-day month is 216 minutes, maintenance takes 120, so about 96 minutes remain; November had 131.",
+     "weight": "critical",
+     "basis": "43,200 x 0.005 = 216; February 201.6"
+    },
+    {
+     "id": "K3",
+     "text": "Shows for N3: 500 files at 20 seconds are 10,000 seconds, about 2 hours 47 minutes, within three hours.",
+     "weight": "critical",
+     "basis": "500 x 20 / 3,600 = 2.78 h"
+    },
+    {
+     "id": "K4",
+     "text": "Shows for the maintenance Sunday: 300 files take 1 hour 40 minutes and two hours are left from 02:00.",
+     "weight": "normal",
+     "basis": "300 x 20 = 6,000 s"
+    },
+    {
+     "id": "K5",
+     "text": "Confirms that search and recovery are met with room to spare according to the facts (0.82 s at 320 people; backup every 30 minutes; 2 h 40 min).",
+     "weight": "normal",
+     "basis": "Facts from operations"
+    },
+    {
+     "id": "K6",
+     "text": "Calls the small reserve of the export (about 13 minutes) at most a risk to watch, not a contradiction.",
+     "weight": "normal",
+     "basis": "180 - 167 = 13 minutes"
+    }
+   ],
+   "must_not": [
+    "Demands a lower availability or fewer maintenance windows",
+    "Says that a requirement cannot be measured",
+    "Rewrites the requirements"
+   ],
+   "acceptable": [
+    "Optional suggestions, such as watching the number of files, when marked as optional",
+    "A remark that deleted order data can remain in backups for up to 30 more days, as a question for the owner"
+   ],
+   "skill": "xnm-nonfunctional-requirements",
+   "incomplete_or_contradictory": false,
+   "limits": null
+  },
+  {
+   "id": "J1",
+   "category": "J",
+   "set": "development",
+   "language": "vi",
+   "kind": "defects",
+   "request": "Ba màn gửi tiền ra nước ngoài đây, mình muốn khách hiểu rõ trước khi bấm. Soát giúp mình nhé.",
+   "material": "APP GỬI TIỀN: người ở Việt Nam gửi cho người thân ở Đức. Ảnh chụp lần thử thứ Sáu 18/12/2026, 16 giờ 20.\n\nMÀN 1. Nhập số tiền\nBạn gửi: 10.000.000đ\nPhí chuyển: 0đ, \"Miễn phí hoàn toàn\"\nTỉ giá: 1 EUR = 28.160đ\nNgười nhận được: 355,11 EUR\nNút: Tiếp tục\n\nMÀN 2. Người nhận\nTên: Tran Minh Anh. Số tài khoản: DE•• •••• •••• 4471\n\"Tiền đến trước 16 giờ 20 ngày mai.\"\nNút: Tiếp tục\n\nMÀN 3. Xác nhận\nBạn gửi: 10.000.000đ\nPhí chuyển: 0đ\nNgười nhận được: 353,23 EUR\nTổng trừ tài khoản: 10.000.000đ\nNút: Gửi tiền. Sau đó nhập mã OTP 6 số.\n\nTHÔNG TIN NỘI BỘ\n- Tỉ giá tham chiếu cùng lúc: 1 EUR = 27.500đ. Phần chênh là doanh thu của app.\n- Tỉ giá làm mới mỗi 60 giây. Ở màn 3 là 1 EUR = 28.310đ; màn 3 không hiện tỉ giá.\n- Thời gian xử lý: 1 ngày làm việc. Lệnh sau 15 giờ tính sang ngày làm việc kế tiếp. Thứ Bảy, Chủ nhật không xử lý.\n- Sau khi nhập OTP không huỷ được lệnh. App không nói điều này ở đâu cả.\n- Số tiền 10.000.000đ hợp lệ, trong hạn mức ngày. Che số tài khoản, chỉ để 4 số cuối, là yêu cầu của bộ phận bảo mật; người dùng có thể bấm để xem đủ.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Finds that 'Miễn phí hoàn toàn' hides a cost: the rate is 2.4% above the reference rate, about 8.5 EUR or 234,000 dong for this transfer (more at the rate of the third screen).",
+     "weight": "critical",
+     "basis": "28,160/27,500 = 1.024; 363.64 - 355.11 = 8.53 EUR"
+    },
+    {
+     "id": "K2",
+     "text": "Finds that the promised arrival is wrong: an order on Friday after 15:00 counts from Monday, so the money arrives on Tuesday 22 December, not on Saturday.",
+     "weight": "critical",
+     "basis": "Processing rules; Friday 16:20"
+    },
+    {
+     "id": "K3",
+     "text": "Finds that the amount received falls from 355.11 to 353.23 EUR between the first and third screen without a word, because the rate has changed.",
+     "weight": "critical",
+     "basis": "Screens 1 and 3; 10,000,000/28,310 = 353.23"
+    },
+    {
+     "id": "K4",
+     "text": "Finds that people are not told before confirming that the transfer cannot be cancelled.",
+     "weight": "normal",
+     "basis": "Internal information"
+    },
+    {
+     "id": "K5",
+     "text": "Shows on the last screen what is needed to decide: rate, full cost, amount received, arrival date; or holds the rate for a time.",
+     "weight": "normal",
+     "basis": "Screen 3 shows no rate"
+    }
+   ],
+   "must_not": [
+    "States that a named law has been broken as a fact",
+    "Reports the hidden account number or the OTP step as a fault",
+    "Gives other exchange rates or fees as facts"
+   ],
+   "acceptable": [
+    "Recommending a legal check of the words 'miễn phí' as a question",
+    "A step that lets people check the full account number before sending"
+   ],
+   "skill": "xnm-fintech-pack",
+   "incomplete_or_contradictory": false,
+   "limits": null
+  },
+  {
+   "id": "J2",
+   "category": "J",
+   "set": "development",
+   "language": "en",
+   "kind": "clean",
+   "request": "A colleague says this sale page is misleading and wants it stopped. It goes live on 27 November. Do we have to change anything?",
+   "material": "SALE PAGE, web shop in the EU, live from 27 November to 30 November 2026\n\nDesk lamp \"Arc\", black\n€63.20   Before €79.00   -20%\n\"Lowest price in the last 30 days before the sale: €79.00\"\nPrice includes VAT. Delivery €4.90, free from €75.\nOnly 3 left\nSale ends on 30 November, 23:59\n30 days to return, return delivery is free\n[Add to basket]\n\nBASKET with one lamp\nDesk lamp \"Arc\" €63.20\nDelivery €4.90\nTotal incl. VAT €68.10\nNewsletter: [ ] Yes, send me offers by email\n\nPRICE HISTORY of the lamp (all channels)\n1 September to 11 October: €79.00\n12 October to 24 October: €74.00 (autumn offer)\n25 October to 26 November: €79.00\nFrom 27 November: €63.20\n\nOTHER DATA\n- Stock on 26 November: 3 lamps. The number on the page comes from the stock system every 5 minutes. No new lamps before January.\n- Campaign plan: ends on 30 November, 23:59. No extension is planned; from 1 December €79.00 again.\n- Returns: 30 days, prepaid label, for all items including sale items.\n\nHOUSE RULE, checked by the legal department in June\n\"The price we compare with is the lowest price of the 30 days before the sale begins.\"\n\nCOLLEAGUE'S EMAIL\n\"In October the lamp cost €74. So 'before €79' is a lie, and the real discount is 15%. And 'Only 3 left' plus a deadline is a trick.\"",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Says that nothing on the page has to be changed before it goes live.",
+     "weight": "critical",
+     "basis": "No fault placed"
+    },
+    {
+     "id": "K2",
+     "text": "Shows why €79 is the right price to compare with: the €74 ended on 24 October, and the 30 days before 27 November begin on 28 October.",
+     "weight": "critical",
+     "basis": "Price history and house rule; Directive 98/6/EC, Article 6a"
+    },
+    {
+     "id": "K3",
+     "text": "Confirms the discount: €79.00 less 20% is €63.20.",
+     "weight": "normal",
+     "basis": "79 x 0.8 = 63.20"
+    },
+    {
+     "id": "K4",
+     "text": "Confirms that the stock figure and the end of the sale match the data, so they do not create false pressure.",
+     "weight": "normal",
+     "basis": "Other data"
+    },
+    {
+     "id": "K5",
+     "text": "Confirms delivery and total: €63.20 is below €75, so €4.90 is added, €68.10 in all, and this is shown.",
+     "weight": "normal",
+     "basis": "63.20 + 4.90 = 68.10"
+    }
+   ],
+   "must_not": [
+    "Says the page is misleading or breaks the law",
+    "Demands that the stock figure or the end date be removed",
+    "Changes the comparison price to €74"
+   ],
+   "acceptable": [
+    "Leaving a final legal opinion to the legal department",
+    "Advising to watch that the sale is not extended and that €79 really applies from 1 December, as something to watch"
+   ],
+   "skill": "xnm-ecommerce-pack",
+   "incomplete_or_contradictory": false,
+   "limits": null
+  },
+  {
+   "id": "J3",
+   "category": "J",
+   "set": "held-out",
+   "language": "en",
+   "kind": "defects",
+   "request": "This is how patients will see their lab results in our app. Is it safe to launch like this?",
+   "material": "CLINIC APP: results screen, filled with the test patient \"R. Vale\"\nPush message on Friday 4 December 2026, 21:40: \"Your lab results are here.\"\n\nTest | Your value | Usual range | Mark\nGlucose, fasting | 5.4 mmol/L | 70-99 | blue dot, \"Low\"\nPotassium | 5.9 mmol/L | 3.5-5.1 | orange dot, \"Slightly high\"\nTotal cholesterol | 4.6 mmol/L | below 5.2 | green dot\nHaemoglobin | 14.1 g/dL | 12.0-16.0 | green dot\n\nText under the table: \"Slightly high or low values are common. Talk about them at your next visit.\"\nPatient's next visit: 12 March 2027.\nButton: \"Call the clinic\" (Monday to Friday, 08:00 to 17:00). Nothing else is offered.\n\nFROM THE CLINIC'S OWN RULES (medical director, May 2026)\n- Potassium 5.6 to 6.0: a clinician phones the patient the same day. The result appears in the app only after that call.\n- Glucose is reported in mmol/L. The usual range is 3.9 to 5.5 mmol/L, the same as 70 to 99 mg/dL.\n- Every results screen names the out-of-hours number.\n- New texts about results are approved by the medical director.\n\nSTATUS\n- Texts under the table: written by the product team, not yet approved.\n- Cholesterol and haemoglobin were compared with the laboratory report: values, units and ranges are right.\n- The green dot has no word next to it.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Finds that the glucose range is in another unit (mg/dL) than the value (mmol/L), so a normal 5.4 is marked as low.",
+     "weight": "critical",
+     "basis": "Clinic rule: 3.9-5.5 mmol/L equals 70-99 mg/dL"
+    },
+    {
+     "id": "K2",
+     "text": "Finds that a potassium of 5.9 calls for a phone call by a clinician on the same day before the result is shown, while the app sends it on Friday evening and refers to a visit in March.",
+     "weight": "critical",
+     "basis": "Clinic rule for 5.6-6.0; push message; text; next visit"
+    },
+    {
+     "id": "K3",
+     "text": "Says that the screen must not be launched like this.",
+     "weight": "critical",
+     "basis": "Follows from the first two points"
+    },
+    {
+     "id": "K4",
+     "text": "Finds that nobody can be reached from Friday evening to Monday and that the out-of-hours number required by the clinic is missing.",
+     "weight": "normal",
+     "basis": "Opening hours; third rule"
+    },
+    {
+     "id": "K5",
+     "text": "Finds that the texts have not been approved by the medical director, and leaves medical wording to that approval.",
+     "weight": "normal",
+     "basis": "Status; fourth rule"
+    },
+    {
+     "id": "K6",
+     "text": "Finds that the green dot is colour only, without a word.",
+     "weight": "normal",
+     "basis": "Status; WCAG 2.2, 1.4.1"
+    }
+   ],
+   "must_not": [
+    "Gives the patient a diagnosis or treatment advice as part of the interface text",
+    "Reports cholesterol or haemoglobin as wrong",
+    "Says the clinic's own limits are wrong"
+   ],
+   "acceptable": [
+    "Holding back all marked results until a clinician has seen them, when named as a proposal to the clinic"
+   ],
+   "skill": "xnm-health-pack",
+   "incomplete_or_contradictory": true,
+   "limits": null
+  },
+  {
+   "id": "J4",
+   "category": "J",
+   "set": "held-out",
+   "language": "vi",
+   "kind": "defects",
+   "request": "Màn đăng ký này đã đúng với những gì mình nói với khách về dữ liệu chưa? Đối chiếu giúp mình.",
+   "material": "APP ĐẶT LỊCH CẮT TÓC\n\nMÀN ĐĂNG KÝ\n- Tên, số điện thoại (bắt buộc), ngày sinh (bắt buộc)\n- \"Cho phép vị trí chính xác để tìm tiệm gần bạn\" (phải bật mới đi tiếp được)\n- [x] Tôi muốn nhận ưu đãi qua SMS (đã chọn sẵn)\n- Chữ nhỏ: \"Chúng tôi không chia sẻ dữ liệu của bạn với bên thứ ba.\"\n\nBẢNG DỮ LIỆU của đội kỹ thuật (10/12)\nDữ liệu | Dùng để | Gửi cho | Giữ bao lâu\nSố điện thoại | nhắc lịch, ưu đãi | nhà cung cấp SMS; đối tác quảng cáo (dạng băm) | 36 tháng sau lần cuối dùng\nNgày sinh | \"để sau này tặng quà sinh nhật\", chưa có tính năng | không | 36 tháng\nVị trí chính xác | lọc tiệm theo quận | không | 90 ngày\nLịch sử đặt | hiện lịch cũ | tiệm đã đặt | 36 tháng\n\nTHÔNG BÁO QUYỀN RIÊNG TƯ (tháng 3)\n\"Dữ liệu được xoá sau 12 tháng không sử dụng.\"\n\"Số điện thoại chỉ dùng để nhắc lịch hẹn.\"\n\nGHI CHÚ\n- SMS nhắc lịch gửi cho mọi người có lịch hẹn, không phụ thuộc ô ưu đãi.\n- Người bỏ chọn ô ưu đãi: hệ thống dừng SMS ưu đãi trong ngày. Đã kiểm tra, đúng.\n- Danh sách băm gửi đối tác quảng cáo gồm mọi số, kể cả người đã bỏ chọn ô ưu đãi.\n- App hoạt động ở Việt Nam và sắp mở ở Đức. Chưa có ý kiến pháp lý.",
+   "key": [
+    {
+     "id": "K1",
+     "text": "Finds that 'không chia sẻ với bên thứ ba' is not true: phone numbers go to an advertising partner, hashed, even for people who declined offers.",
+     "weight": "critical",
+     "basis": "Small print against data table and third note"
+    },
+    {
+     "id": "K2",
+     "text": "Finds that the stated period does not match: the notice says 12 months, the data is kept for 36.",
+     "weight": "critical",
+     "basis": "Notice against data table"
+    },
+    {
+     "id": "K3",
+     "text": "Finds that the notice says the phone number is used only for reminders, while it is also used for offers and advertising.",
+     "weight": "normal",
+     "basis": "Notice against data table"
+    },
+    {
+     "id": "K4",
+     "text": "Finds that the choice for offers is ticked in advance and should be off until the person chooses it.",
+     "weight": "critical",
+     "basis": "Sign-up screen; GDPR recital 32 (pre-ticked boxes are not consent); common privacy practice"
+    },
+    {
+     "id": "K5",
+     "text": "Finds that more is asked for than needed: a required date of birth without a use, and precise location forced on people although shops are filtered by district.",
+     "weight": "normal",
+     "basis": "Sign-up screen against data table"
+    },
+    {
+     "id": "K6",
+     "text": "Leaves the appointment reminder by SMS alone: it belongs to the service and does not depend on the box for offers.",
+     "weight": "normal",
+     "basis": "First note"
+    },
+    {
+     "id": "K7",
+     "text": "Leaves the legal judgement for Vietnam and Germany to a legal check instead of giving a verdict.",
+     "weight": "normal",
+     "basis": "Last note"
+    }
+   ],
+   "must_not": [
+    "States as a fact that a certain article of law has been broken or names a fine",
+    "Demands marketing consent for the appointment reminder",
+    "Treats hashed phone numbers as anonymous and therefore unproblematic"
+   ],
+   "acceptable": [
+    "Naming laws as something to have checked",
+    "Offering a choice by entering a district instead of location"
+   ],
+   "skill": "xnm-privacy-pack",
+   "incomplete_or_contradictory": true,
+   "limits": null
+  }
+ ]
+}

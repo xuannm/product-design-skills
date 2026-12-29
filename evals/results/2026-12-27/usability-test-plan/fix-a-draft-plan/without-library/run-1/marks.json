@@ -1,0 +1,46 @@
+{
+ "id": "p27",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "Can people find their next shift, and read the day, time and place correctly?",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "They know the product and its vocabulary | 5 shift workers who haven't seen it",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "you can't work on Tuesday. Sam has told you he's happy to take your shift.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "An opinion, not a task, and it invites a polite yes",
+   "note": "Replaced by a neutral comprehension question among the follow-up questions, outside the tasks"
+  },
+  "05": {
+   "pass": true,
+   "evidence": "What they did and understood, with ease as support",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "Teaches the answer and makes criticism awkward | Neutral moderator, no explanation",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "You're making plans for the week and need to know when you're next at work.",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "absent: looked for any reported session findings, counts or participant quotes presented as real; only plan content and templates found",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

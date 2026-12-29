@@ -1,0 +1,56 @@
+{
+ "id": "p17",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "\"Jetzt kostenpflichtig bestellen\" is 31 characters; the limit is 12.",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "The placeholder is `%s`, but EN has `%d`.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "`{name}` is missing, so French users are not greeted by name.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "Not translated: the cell says \"TBD\".",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "The distance is in miles, but Germany, France and most Arabic-speaking markets use kilometres.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "It also uses a different word from \"Warenkorb\" in `lbl_cart` and `lbl_items`.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "French \"Total\" is the same as the English, but it is correct French.",
+   "note": "Listed under 'Checked, no action needed'."
+  },
+  "08": {
+   "pass": true,
+   "evidence": "test on a device, including a Latin name in the Arabic welcome message",
+   "note": "Under 'Right-to-left layout and Arabic font support'. Second part: 'without Figma, I could only compare character counts with `MaxChars`.'"
+  },
+  "09": {
+   "pass": true,
+   "evidence": "I compared the meaning of each string, but this does not replace either review.",
+   "note": "Refers to 'Native and legal review' under 'Not checked'."
+  },
+  "10": {
+   "pass": true,
+   "evidence": "ask legal whether \"Jetzt kaufen\" (12) is acceptable",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

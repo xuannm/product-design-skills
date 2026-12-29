@@ -1,0 +1,53 @@
+{
+ "round": 1,
+ "reader": "claude-opus-5-6",
+ "note": "C19 photographed again after 12 s",
+ "votes": [
+  {
+   "case": "C19",
+   "seen_left": "First the poem as a curved body of lines on strong yellow, second the large title at the left; a daily poem page whose lines are numbered as hours; one word: sunlit",
+   "seen_right": "First the large poem widening line by line, second the title at the left; a quiet daily poem page on pale apricot; one word: calm",
+   "choice": "left",
+   "margin": "slight",
+   "reason": "On the left the indents in the 1440 window swell to the middle and return, and the numbers 6 to 19 beside the lines make them hours, so the arrangement shows the day the poem speaks of. The yellow ground with dark plum letters belongs to that subject and is remembered. The right has a finer, quieter idea, each line a little longer than the last down to the bottom right, but it reads at first as an ordinary left-aligned poem, and peach with navy is less particular. In the 390 window the right is better: its poem is larger with more air, while the left sets the poem smaller than the note below it, flattens the curve and runs lines 11 and 16 close to the right margin. The stronger idea in the wide window still decides for the left, by a little.",
+   "scores_left": {
+    "composition": 3.5,
+    "typography": 3,
+    "hierarchy": 3,
+    "rhythm": 3,
+    "colour": 3.5,
+    "consistency": 3,
+    "direction": 3.5,
+    "originality": 3.5,
+    "finish": 3,
+    "usability": 3
+   },
+   "scores_right": {
+    "composition": 3,
+    "typography": 3.5,
+    "hierarchy": 3.5,
+    "rhythm": 3,
+    "colour": 3,
+    "consistency": 3.5,
+    "direction": 3,
+    "originality": 2.5,
+    "finish": 3.5,
+    "usability": 3.5
+   },
+   "must_left": [
+    true,
+    true,
+    true
+   ],
+   "must_right": [
+    true,
+    true,
+    true
+   ],
+   "failed_left": [],
+   "failed_right": [],
+   "left": "before",
+   "right": "after"
+  }
+ ]
+}

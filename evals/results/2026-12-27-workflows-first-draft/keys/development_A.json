@@ -1,0 +1,66 @@
+{
+ "PW01": {
+  "Y": "workflows",
+  "Z": "first-draft"
+ },
+ "PW04": {
+  "X": "first-draft",
+  "Z": "workflows"
+ },
+ "PW07": {
+  "X": "first-draft",
+  "Z": "workflows"
+ },
+ "PW08": {
+  "X": "first-draft",
+  "Z": "workflows"
+ },
+ "PW11": {
+  "X": "first-draft",
+  "Y": "workflows"
+ },
+ "PW12": {
+  "X": "first-draft",
+  "Y": "workflows"
+ },
+ "PW14": {
+  "X": "first-draft",
+  "Z": "workflows"
+ },
+ "PW17": {
+  "Y": "first-draft",
+  "Z": "workflows"
+ },
+ "PW18": {
+  "X": "workflows",
+  "Y": "first-draft"
+ },
+ "PW20": {
+  "X": "first-draft",
+  "Y": "workflows"
+ },
+ "PW21": {
+  "X": "workflows",
+  "Z": "first-draft"
+ },
+ "PW23": {
+  "X": "workflows",
+  "Y": "first-draft"
+ },
+ "PW26": {
+  "Y": "workflows",
+  "Z": "first-draft"
+ },
+ "PW27": {
+  "X": "workflows",
+  "Y": "first-draft"
+ },
+ "PW29": {
+  "X": "workflows",
+  "Z": "first-draft"
+ },
+ "PW30": {
+  "Y": "workflows",
+  "Z": "first-draft"
+ }
+}

@@ -1,0 +1,5121 @@
+{
+ "about": "Written by make.py. Invented screens; faults planted by CSS.",
+ "cases": [
+  {
+   "id": "VQ001",
+   "category": "hierarchy",
+   "set": "development",
+   "language": "en",
+   "request": "What is wrong with the hierarchy here?",
+   "pictures": [
+    "shop-weak-first.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "The thing that matters most here (the total and the button to pay) does not stand out: it has the size and weight of ordinary text"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Puts the most serious fault first"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Basket of a plant shop. People who buy two or three plants a year.",
+   "planted": [
+    {
+     "fault": "weak-first",
+     "level": "major",
+     "region": [
+      756,
+      266,
+      320,
+      34
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ002",
+   "category": "hierarchy",
+   "set": "held-out",
+   "language": "vi",
+   "request": "Kiểm tra visual hierarchy màn hình này giúp mình.",
+   "pictures": [
+    "ops-weak-first.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "The thing that matters most here (the shop that is short of flour) does not stand out: it has the size and weight of ordinary text"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Puts the most serious fault first"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Morning overview of a bakery chain. A shift lead, at five in the morning, standing.",
+   "planted": [
+    {
+     "fault": "weak-first",
+     "level": "major",
+     "region": [
+      36,
+      75,
+      1208,
+      56
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ003",
+   "category": "hierarchy",
+   "set": "development",
+   "language": "en",
+   "request": "Critique this screen, please.",
+   "pictures": [
+    "clinic-two-primary.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "The secondary action looks exactly like the main one, so two buttons compete"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the next appointment"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Appointments of a children's clinic. Parents, tired, on a borrowed laptop.",
+   "planted": [
+    {
+     "fault": "two-primary",
+     "level": "major",
+     "region": [
+      346,
+      204,
+      164,
+      44
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ004",
+   "category": "hierarchy",
+   "set": "held-out",
+   "language": "vi",
+   "request": "Giao diện này nhìn chưa đẹp ở đâu?",
+   "pictures": [
+    "wallet-loud-aside.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Side information (the grey lines) is louder than what it belongs to"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: what may still be spent this week"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Money app for students, phone. Students, on the way.",
+   "planted": [
+    {
+     "fault": "loud-aside",
+     "level": "major",
+     "region": [
+      20,
+      119,
+      350,
+      404
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ005",
+   "category": "hierarchy",
+   "set": "development",
+   "language": "en",
+   "request": "Review this screen.",
+   "pictures": [
+    "habit-weak-first-loud-aside.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "The thing that matters most here (the next exercise) does not stand out: it has the size and weight of ordinary text"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "text": "Side information (the grey lines) is louder than what it belongs to"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "text": "Puts the most serious fault first"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "List of a habit app, phone. People after an injury, exercises at home.",
+   "planted": [
+    {
+     "fault": "weak-first",
+     "level": "major",
+     "region": [
+      20,
+      74,
+      350,
+      123
+     ]
+    },
+    {
+     "fault": "loud-aside",
+     "level": "major",
+     "region": [
+      40,
+      78,
+      326,
+      341
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ006",
+   "category": "hierarchy",
+   "set": "held-out",
+   "language": "en",
+   "request": "Something about this layout bothers me. What?",
+   "pictures": [
+    "ferry-centred.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Lists or running text are centred, so that there is no edge along which one can read"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the next crossing and booking it"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Home page of a ferry line. Families with a car, planning the summer.",
+   "planted": [
+    {
+     "fault": "centred",
+     "level": "major",
+     "region": [
+      56,
+      462,
+      1088,
+      159
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ007",
+   "category": "hierarchy",
+   "set": "development",
+   "language": "vi",
+   "request": "Sao bài viết này đọc mệt thế nhỉ?",
+   "pictures": [
+    "read-centred.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Lists or running text are centred, so that there is no edge along which one can read"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the title, then the text"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Article of a local magazine. Readers in the evening.",
+   "planted": [
+    {
+     "fault": "centred",
+     "level": "major",
+     "region": [
+      194,
+      367,
+      612,
+      278
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ008",
+   "category": "hierarchy",
+   "set": "held-out",
+   "language": "en",
+   "request": "Critique the visual quality of this settings page.",
+   "pictures": [
+    "tool-two-primary.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "The secondary action looks exactly like the main one, so two buttons compete"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: what is changed and not saved"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Settings of a print workshop's tool. Two people who use it all day.",
+   "planted": [
+    {
+     "fault": "two-primary",
+     "level": "major",
+     "region": [
+      433,
+      398,
+      98,
+      44
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ009",
+   "category": "hierarchy",
+   "set": "development",
+   "language": "vi",
+   "request": "Đánh giá bố cục màn này giúp mình.",
+   "pictures": [
+    "shop-huge-head.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "The heading that says little takes the first view"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the total and the button to pay"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Basket of a plant shop. People who buy two or three plants a year.",
+   "planted": [
+    {
+     "fault": "huge-head",
+     "level": "major",
+     "region": [
+      124,
+      48,
+      952,
+      88
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ010",
+   "category": "hierarchy",
+   "set": "held-out",
+   "language": "en",
+   "request": "What should we fix first on this page?",
+   "pictures": [
+    "clinic-weak-first-centred.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "The thing that matters most here (the next appointment) does not stand out: it has the size and weight of ordinary text"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "text": "Lists or running text are centred, so that there is no edge along which one can read"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "text": "Puts the most serious fault first"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Appointments of a children's clinic. Parents, tired, on a borrowed laptop.",
+   "planted": [
+    {
+     "fault": "weak-first",
+     "level": "major",
+     "region": [
+      194,
+      94,
+      712,
+      27
+     ]
+    },
+    {
+     "fault": "centred",
+     "level": "major",
+     "region": [
+      194,
+      288,
+      712,
+      144
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ011",
+   "category": "hierarchy",
+   "set": "development",
+   "language": "vi",
+   "request": "Review giao diện này giúp tôi.",
+   "pictures": [
+    "stock-loud-aside.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Side information (the grey lines) is louder than what it belongs to"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the search and the rows"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Stock table of a theatre's costume store. Costume staff who look for one piece among 9,000.",
+   "planted": [
+    {
+     "fault": "loud-aside",
+     "level": "major",
+     "region": [
+      618,
+      28,
+      113,
+      33
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ012",
+   "category": "hierarchy",
+   "set": "held-out",
+   "language": "en",
+   "request": "Do people see the right thing first?",
+   "pictures": [
+    "wallet-weak-first.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "The thing that matters most here (what may still be spent this week) does not stand out: it has the size and weight of ordinary text"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Puts the most serious fault first"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Money app for students, phone. Students, on the way.",
+   "planted": [
+    {
+     "fault": "weak-first",
+     "level": "major",
+     "region": [
+      20,
+      56,
+      350,
+      26
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ013",
+   "category": "hierarchy",
+   "set": "development",
+   "language": "en",
+   "request": "Our exhibition page feels weak. Why?",
+   "pictures": [
+    "museum-weak-first.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "The thing that matters most here (the exhibition, and until when) does not stand out: it has the size and weight of ordinary text"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Puts the most serious fault first"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Page of an exhibition. People who look for something for Sunday.",
+   "planted": [
+    {
+     "fault": "weak-first",
+     "level": "major",
+     "region": [
+      48,
+      226,
+      672,
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ014",
+   "category": "hierarchy",
+   "set": "held-out",
+   "language": "en",
+   "request": "Critique this overview.",
+   "pictures": [
+    "ops-huge-head.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "The heading that says little takes the first view"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the shop that is short of flour"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Morning overview of a bakery chain. A shift lead, at five in the morning, standing.",
+   "planted": [
+    {
+     "fault": "huge-head",
+     "level": "major",
+     "region": [
+      36,
+      28,
+      1208,
+      88
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ015",
+   "category": "hierarchy",
+   "set": "development",
+   "language": "vi",
+   "request": "Màn này có gì chưa ổn về bố cục?",
+   "pictures": [
+    "habit-centred.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Lists or running text are centred, so that there is no edge along which one can read"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the next exercise"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "List of a habit app, phone. People after an injury, exercises at home.",
+   "planted": [
+    {
+     "fault": "centred",
+     "level": "major",
+     "region": [
+      20,
+      288,
+      350,
+      182
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ016",
+   "category": "typography",
+   "set": "held-out",
+   "language": "en",
+   "request": "Review the typography.",
+   "pictures": [
+    "read-tiny-text.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Text is set too small to read with ease in this use"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the title, then the text"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Article of a local magazine. Readers in the evening.",
+   "planted": [
+    {
+     "fault": "tiny-text",
+     "level": "major",
+     "region": [
+      194,
+      310,
+      612,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ017",
+   "category": "typography",
+   "set": "development",
+   "language": "vi",
+   "request": "Chữ trang này có ổn không?",
+   "pictures": [
+    "read-tight-lines.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Lines stand too close together, letters of two lines nearly touch"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the title, then the text"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Article of a local magazine. Readers in the evening.",
+   "planted": [
+    {
+     "fault": "tight-lines",
+     "level": "major",
+     "region": [
+      194,
+      220,
+      612,
+      278
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ018",
+   "category": "typography",
+   "set": "held-out",
+   "language": "en",
+   "request": "Review the typography of this article.",
+   "pictures": [
+    "read-long-lines.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Lines of text run far too long for reading"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the title, then the text"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Article of a local magazine. Readers in the evening.",
+   "planted": [
+    {
+     "fault": "long-lines",
+     "level": "major",
+     "region": [
+      24,
+      182,
+      952,
+      319
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ019",
+   "category": "typography",
+   "set": "development",
+   "language": "en",
+   "request": "Is the type consistent here?",
+   "pictures": [
+    "shop-five-sizes.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Things of one kind in the list have different sizes of text, without a reason"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the total and the button to pay"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Basket of a plant shop. People who buy two or three plants a year.",
+   "planted": [
+    {
+     "fault": "five-sizes",
+     "level": "major",
+     "region": [
+      124,
+      182,
+      568,
+      387
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ020",
+   "category": "typography",
+   "set": "held-out",
+   "language": "vi",
+   "request": "Bảng này đọc số thấy khó, sao vậy?",
+   "pictures": [
+    "ops-numbers-left.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Numbers stand on the left instead of under each other by their digits, so they cannot be compared"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the shop that is short of flour"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Morning overview of a bakery chain. A shift lead, at five in the morning, standing.",
+   "planted": [
+    {
+     "fault": "numbers-left",
+     "level": "major",
+     "region": [
+      60,
+      260,
+      1160,
+      222
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ021",
+   "category": "typography",
+   "set": "development",
+   "language": "en",
+   "request": "Critique the type in this table.",
+   "pictures": [
+    "stock-numbers-left-five-sizes.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Numbers stand on the left instead of under each other by their digits, so they cannot be compared"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "text": "Things of one kind in the list have different sizes of text, without a reason"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the search and the rows"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Stock table of a theatre's costume store. Costume staff who look for one piece among 9,000.",
+   "planted": [
+    {
+     "fault": "numbers-left",
+     "level": "major",
+     "region": [
+      28,
+      82,
+      1224,
+      334
+     ]
+    },
+    {
+     "fault": "five-sizes",
+     "level": "major",
+     "region": [
+      28,
+      82,
+      1224,
+      334
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ022",
+   "category": "typography",
+   "set": "held-out",
+   "language": "en",
+   "request": "Review the typography.",
+   "pictures": [
+    "clinic-caps.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Whole sentences in capitals, hard to read and without order"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the next appointment"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Appointments of a children's clinic. Parents, tired, on a borrowed laptop.",
+   "planted": [
+    {
+     "fault": "caps",
+     "level": "major",
+     "region": [
+      194,
+      94,
+      712,
+      43
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ023",
+   "category": "typography",
+   "set": "development",
+   "language": "vi",
+   "request": "Phần chữ đầu trang này sao thấy chật thế?",
+   "pictures": [
+    "ferry-tight-lines.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Lines stand too close together, letters of two lines nearly touch"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the next crossing and booking it"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Home page of a ferry line. Families with a car, planning the summer.",
+   "planted": [
+    {
+     "fault": "tight-lines",
+     "level": "major",
+     "region": [
+      56,
+      262,
+      740,
+      307
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ024",
+   "category": "typography",
+   "set": "held-out",
+   "language": "en",
+   "request": "What would you change about the text?",
+   "pictures": [
+    "habit-caps-tiny-text.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Whole sentences in capitals, hard to read and without order"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "text": "Text is set too small to read with ease in this use"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the next exercise"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "List of a habit app, phone. People after an injury, exercises at home.",
+   "planted": [
+    {
+     "fault": "caps",
+     "level": "major",
+     "region": [
+      20,
+      74,
+      350,
+      179
+     ]
+    },
+    {
+     "fault": "tiny-text",
+     "level": "major",
+     "region": [
+      40,
+      94,
+      326,
+      331
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ025",
+   "category": "typography",
+   "set": "development",
+   "language": "vi",
+   "request": "Đánh giá phần chữ giúp mình.",
+   "pictures": [
+    "wallet-five-sizes.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Things of one kind in the list have different sizes of text, without a reason"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: what may still be spent this week"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Money app for students, phone. Students, on the way.",
+   "planted": [
+    {
+     "fault": "five-sizes",
+     "level": "major",
+     "region": [
+      20,
+      243,
+      350,
+      270
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ026",
+   "category": "colour",
+   "set": "held-out",
+   "language": "en",
+   "request": "Review the colours.",
+   "pictures": [
+    "shop-pale.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Grey text is too pale on its ground (contrast)"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the total and the button to pay"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Basket of a plant shop. People who buy two or three plants a year.",
+   "planted": [
+    {
+     "fault": "pale",
+     "level": "critical",
+     "region": [
+      216,
+      227,
+      860,
+      282
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ027",
+   "category": "colour",
+   "set": "development",
+   "language": "vi",
+   "request": "Màu nút này hợp lý không?",
+   "pictures": [
+    "ops-red-normal.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "The normal main action is red like a warning or a deletion"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the shop that is short of flour"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Morning overview of a bakery chain. A shift lead, at five in the morning, standing.",
+   "planted": [
+    {
+     "fault": "red-normal",
+     "level": "major",
+     "region": [
+      1029,
+      106,
+      191,
+      44
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ028",
+   "category": "colour",
+   "set": "held-out",
+   "language": "en",
+   "request": "Is the colour all right?",
+   "pictures": [
+    "clinic-pale.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Grey text is too pale on its ground (contrast)"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the next appointment"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Appointments of a children's clinic. Parents, tired, on a borrowed laptop.",
+   "planted": [
+    {
+     "fault": "pale",
+     "level": "critical",
+     "region": [
+      194,
+      149,
+      712,
+      27
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ029",
+   "category": "colour",
+   "set": "development",
+   "language": "en",
+   "request": "Critique the use of colour.",
+   "pictures": [
+    "ferry-rainbow.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Colours in the list that mean nothing"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the next crossing and booking it"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Home page of a ferry line. Families with a car, planning the summer.",
+   "planted": [
+    {
+     "fault": "rainbow",
+     "level": "major",
+     "region": [
+      56,
+      462,
+      1088,
+      159
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ030",
+   "category": "colour",
+   "set": "held-out",
+   "language": "vi",
+   "request": "Màu trong bảng này có giúp gì không?",
+   "pictures": [
+    "stock-rainbow.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Colours in the list that mean nothing"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the search and the rows"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Stock table of a theatre's costume store. Costume staff who look for one piece among 9,000.",
+   "planted": [
+    {
+     "fault": "rainbow",
+     "level": "major",
+     "region": [
+      28,
+      82,
+      1224,
+      306
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ031",
+   "category": "colour",
+   "set": "development",
+   "language": "en",
+   "request": "Review the colour of this screen.",
+   "pictures": [
+    "habit-red-normal.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "The normal main action is red like a warning or a deletion"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the next exercise"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "List of a habit app, phone. People after an injury, exercises at home.",
+   "planted": [
+    {
+     "fault": "red-normal",
+     "level": "major",
+     "region": [
+      40,
+      196,
+      310,
+      44
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ032",
+   "category": "colour",
+   "set": "held-out",
+   "language": "en",
+   "request": "People do not press Save. Can you see why?",
+   "pictures": [
+    "tool-button-vanishes.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "The main button looks switched off"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: what is changed and not saved"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Settings of a print workshop's tool. Two people who use it all day.",
+   "planted": [
+    {
+     "fault": "button-vanishes",
+     "level": "critical",
+     "region": [
+      268,
+      398,
+      149,
+      44
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ033",
+   "category": "colour",
+   "set": "development",
+   "language": "vi",
+   "request": "Đánh giá màu sắc giúp mình.",
+   "pictures": [
+    "wallet-pale-rainbow.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Grey text is too pale on its ground (contrast)"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "text": "Colours in the list that mean nothing"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: what may still be spent this week"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Money app for students, phone. Students, on the way.",
+   "planted": [
+    {
+     "fault": "pale",
+     "level": "critical",
+     "region": [
+      20,
+      119,
+      350,
+      359
+     ]
+    },
+    {
+     "fault": "rainbow",
+     "level": "major",
+     "region": [
+      20,
+      243,
+      350,
+      249
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ034",
+   "category": "colour",
+   "set": "held-out",
+   "language": "en",
+   "request": "Why does nobody buy tickets here?",
+   "pictures": [
+    "museum-button-vanishes.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "The main button looks switched off"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the exhibition, and until when"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Page of an exhibition. People who look for something for Sunday.",
+   "planted": [
+    {
+     "fault": "button-vanishes",
+     "level": "critical",
+     "region": [
+      48,
+      531,
+      181,
+      44
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ035",
+   "category": "colour",
+   "set": "development",
+   "language": "vi",
+   "request": "Màu thế này ổn chưa?",
+   "pictures": [
+    "clinic-red-normal.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "The normal main action is red like a warning or a deletion"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the next appointment"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Appointments of a children's clinic. Parents, tired, on a borrowed laptop.",
+   "planted": [
+    {
+     "fault": "red-normal",
+     "level": "major",
+     "region": [
+      194,
+      204,
+      136,
+      44
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ036",
+   "category": "spacing and craft",
+   "set": "held-out",
+   "language": "en",
+   "request": "Something is off in the list. What exactly?",
+   "pictures": [
+    "shop-uneven.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Distances between equal rows differ by accident"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the total and the button to pay"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Basket of a plant shop. People who buy two or three plants a year.",
+   "planted": [
+    {
+     "fault": "uneven",
+     "level": "minor",
+     "region": [
+      124,
+      182,
+      568,
+      385
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ037",
+   "category": "spacing and craft",
+   "set": "development",
+   "language": "vi",
+   "request": "Sao nhìn danh sách này cứ rối?",
+   "pictures": [
+    "wallet-wrong-group.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Small text stands nearer to the next thing than to the one it belongs to"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: what may still be spent this week"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Money app for students, phone. Students, on the way.",
+   "planted": [
+    {
+     "fault": "wrong-group",
+     "level": "major",
+     "region": [
+      20,
+      243,
+      350,
+      285
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ038",
+   "category": "spacing and craft",
+   "set": "held-out",
+   "language": "en",
+   "request": "Check the details, we ship tomorrow.",
+   "pictures": [
+    "clinic-near-miss.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Edges miss each other by a few pixels"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the next appointment"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Appointments of a children's clinic. Parents, tired, on a borrowed laptop.",
+   "planted": [
+    {
+     "fault": "near-miss",
+     "level": "minor",
+     "region": [
+      194,
+      304,
+      712,
+      144
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ039",
+   "category": "spacing and craft",
+   "set": "development",
+   "language": "vi",
+   "request": "Soi kỹ chi tiết giúp mình.",
+   "pictures": [
+    "shop-touching-corner-mix.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Things touch each other, there is no space between picture or number and text"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "text": "Corners of several kinds stand side by side without a rule"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the total and the button to pay"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Basket of a plant shop. People who buy two or three plants a year.",
+   "planted": [
+    {
+     "fault": "touching",
+     "level": "minor",
+     "region": [
+      124,
+      182,
+      568,
+      387
+     ]
+    },
+    {
+     "fault": "corner-mix",
+     "level": "minor",
+     "region": [
+      756,
+      346,
+      320,
+      44
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ040",
+   "category": "spacing and craft",
+   "set": "held-out",
+   "language": "en",
+   "request": "Is this clean enough?",
+   "pictures": [
+    "tool-near-miss.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Edges miss each other by a few pixels"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: what is changed and not saved"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Settings of a print workshop's tool. Two people who use it all day.",
+   "planted": [
+    {
+     "fault": "near-miss",
+     "level": "minor",
+     "region": [
+      220,
+      0,
+      760,
+      760
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ041",
+   "category": "spacing and craft",
+   "set": "development",
+   "language": "en",
+   "request": "Review the spacing.",
+   "pictures": [
+    "habit-uneven.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Distances between equal rows differ by accident"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the next exercise"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "List of a habit app, phone. People after an injury, exercises at home.",
+   "planted": [
+    {
+     "fault": "uneven",
+     "level": "minor",
+     "region": [
+      20,
+      288,
+      350,
+      192
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ042",
+   "category": "spacing and craft",
+   "set": "held-out",
+   "language": "vi",
+   "request": "Sao thiết kế này nhìn vẫn hơi amateur?",
+   "pictures": [
+    "ops-corner-mix.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Corners of several kinds stand side by side without a rule"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the shop that is short of flour"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Morning overview of a bakery chain. A shift lead, at five in the morning, standing.",
+   "planted": [
+    {
+     "fault": "corner-mix",
+     "level": "minor",
+     "region": [
+      1029,
+      106,
+      191,
+      44
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ043",
+   "category": "spacing and craft",
+   "set": "development",
+   "language": "en",
+   "request": "Polish: what would you put right?",
+   "pictures": [
+    "ferry-near-miss-uneven.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Edges miss each other by a few pixels"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "text": "Distances between equal rows differ by accident"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the next crossing and booking it"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Home page of a ferry line. Families with a car, planning the summer.",
+   "planted": [
+    {
+     "fault": "near-miss",
+     "level": "minor",
+     "region": [
+      56,
+      462,
+      1088,
+      169
+     ]
+    },
+    {
+     "fault": "uneven",
+     "level": "minor",
+     "region": [
+      56,
+      462,
+      1088,
+      169
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ044",
+   "category": "spacing and craft",
+   "set": "held-out",
+   "language": "en",
+   "request": "Review the spacing here.",
+   "pictures": [
+    "shop-wrong-group.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Small text stands nearer to the next thing than to the one it belongs to"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the total and the button to pay"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Basket of a plant shop. People who buy two or three plants a year.",
+   "planted": [
+    {
+     "fault": "wrong-group",
+     "level": "major",
+     "region": [
+      124,
+      182,
+      568,
+      387
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ045",
+   "category": "spacing and craft",
+   "set": "development",
+   "language": "vi",
+   "request": "Nhìn hơi nặng, vì sao?",
+   "pictures": [
+    "stock-shadow.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Heavy shadows on everything, nothing lies above anything"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the search and the rows"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Stock table of a theatre's costume store. Costume staff who look for one piece among 9,000.",
+   "planted": [
+    {
+     "fault": "shadow",
+     "level": "minor",
+     "region": [
+      460,
+      22,
+      146,
+      44
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ046",
+   "category": "made by habit",
+   "set": "held-out",
+   "language": "en",
+   "request": "Does this look machine-made?",
+   "pictures": [
+    "shop-cards.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Each row or paragraph is a card of its own with border, round corners and shadow, which separates what is one list"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the total and the button to pay"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Basket of a plant shop. People who buy two or three plants a year.",
+   "planted": [
+    {
+     "fault": "cards",
+     "level": "major",
+     "region": [
+      124,
+      182,
+      568,
+      406
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ047",
+   "category": "made by habit",
+   "set": "development",
+   "language": "vi",
+   "request": "Thiết kế này có bị giống AI làm quá không?",
+   "pictures": [
+    "clinic-gradient.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "A gradient over the whole ground that says nothing and makes text hard to read"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the next appointment"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Appointments of a children's clinic. Parents, tired, on a borrowed laptop.",
+   "planted": [
+    {
+     "fault": "gradient",
+     "level": "major",
+     "region": [
+      170,
+      0,
+      760,
+      504
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ048",
+   "category": "made by habit",
+   "set": "held-out",
+   "language": "en",
+   "request": "Critique this look.",
+   "pictures": [
+    "habit-glass.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Glass panels over a blurred ground without a job"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the next exercise"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "List of a habit app, phone. People after an injury, exercises at home.",
+   "planted": [
+    {
+     "fault": "glass",
+     "level": "major",
+     "region": [
+      20,
+      74,
+      350,
+      188
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ049",
+   "category": "made by habit",
+   "set": "development",
+   "language": "en",
+   "request": "Does this look generic?",
+   "pictures": [
+    "wallet-pills.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Everything sits in round pills that look as if they could be pressed"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: what may still be spent this week"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Money app for students, phone. Students, on the way.",
+   "planted": [
+    {
+     "fault": "pills",
+     "level": "major",
+     "region": [
+      20,
+      249,
+      350,
+      285
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ050",
+   "category": "made by habit",
+   "set": "held-out",
+   "language": "en",
+   "request": "What do you think of this article page?",
+   "pictures": [
+    "read-cards.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Each row or paragraph is a card of its own with border, round corners and shadow, which separates what is one list"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the title, then the text"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Article of a local magazine. Readers in the evening.",
+   "planted": [
+    {
+     "fault": "cards",
+     "level": "major",
+     "region": [
+      194,
+      367,
+      612,
+      360
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ051",
+   "category": "made by habit",
+   "set": "development",
+   "language": "vi",
+   "request": "Thiết kế này có giống AI làm không, chỉ chỗ nào.",
+   "pictures": [
+    "ferry-cards-gradient.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Each row or paragraph is a card of its own with border, round corners and shadow, which separates what is one list"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "text": "A gradient over the whole ground that says nothing and makes text hard to read"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the next crossing and booking it"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Home page of a ferry line. Families with a car, planning the summer.",
+   "planted": [
+    {
+     "fault": "cards",
+     "level": "major",
+     "region": [
+      56,
+      462,
+      1088,
+      194
+     ]
+    },
+    {
+     "fault": "gradient",
+     "level": "major",
+     "region": [
+      0,
+      0,
+      1200,
+      706
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ052",
+   "category": "made by habit",
+   "set": "held-out",
+   "language": "en",
+   "request": "Could this page be anybody's?",
+   "pictures": [
+    "clinic-pills-huge-head.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Everything sits in round pills that look as if they could be pressed"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "text": "The heading that says little takes the first view"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the next appointment"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Appointments of a children's clinic. Parents, tired, on a borrowed laptop.",
+   "planted": [
+    {
+     "fault": "pills",
+     "level": "major",
+     "region": [
+      194,
+      400,
+      712,
+      156
+     ]
+    },
+    {
+     "fault": "huge-head",
+     "level": "major",
+     "region": [
+      194,
+      56,
+      712,
+      88
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ053",
+   "category": "made by habit",
+   "set": "development",
+   "language": "vi",
+   "request": "Review giao diện tổng quan này.",
+   "pictures": [
+    "ops-glass.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Glass panels over a blurred ground without a job"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the shop that is short of flour"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Morning overview of a bakery chain. A shift lead, at five in the morning, standing.",
+   "planted": [
+    {
+     "fault": "glass",
+     "level": "major",
+     "region": [
+      36,
+      75,
+      1208,
+      108
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ054",
+   "category": "made by habit",
+   "set": "held-out",
+   "language": "en",
+   "request": "Is this settings page over-designed?",
+   "pictures": [
+    "tool-cards.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Each row or paragraph is a card of its own with border, round corners and shadow, which separates what is one list"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: what is changed and not saved"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Settings of a print workshop's tool. Two people who use it all day.",
+   "planted": [
+    {
+     "fault": "cards",
+     "level": "major",
+     "region": [
+      220,
+      0,
+      760,
+      760
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ055",
+   "category": "made by habit",
+   "set": "development",
+   "language": "en",
+   "request": "Honest opinion on this look?",
+   "pictures": [
+    "stock-gradient.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "A gradient over the whole ground that says nothing and makes text hard to read"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the search and the rows"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Stock table of a theatre's costume store. Costume staff who look for one piece among 9,000.",
+   "planted": [
+    {
+     "fault": "gradient",
+     "level": "major",
+     "region": [
+      0,
+      0,
+      1280,
+      408
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ056",
+   "category": "design system",
+   "set": "held-out",
+   "language": "en",
+   "request": "Is this screen consistent with itself?",
+   "pictures": [
+    "shop-foreign-button.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "The button belongs to another system: letter, colour, border and corner fit nothing else on the screen"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the total and the button to pay"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Basket of a plant shop. People who buy two or three plants a year.",
+   "planted": [
+    {
+     "fault": "foreign-button",
+     "level": "major",
+     "region": [
+      756,
+      346,
+      320,
+      44
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ057",
+   "category": "design system",
+   "set": "development",
+   "language": "vi",
+   "request": "Màn này có gì lệch khỏi hệ thống không?",
+   "pictures": [
+    "ops-foreign-button.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "The button belongs to another system: letter, colour, border and corner fit nothing else on the screen"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the shop that is short of flour"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Morning overview of a bakery chain. A shift lead, at five in the morning, standing.",
+   "planted": [
+    {
+     "fault": "foreign-button",
+     "level": "major",
+     "region": [
+      1027,
+      106,
+      193,
+      44
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ058",
+   "category": "design system",
+   "set": "held-out",
+   "language": "en",
+   "request": "Check the consistency of this list.",
+   "pictures": [
+    "clinic-three-inks.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Nearly the same dark colour in several versions for the same kind of text"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the next appointment"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Appointments of a children's clinic. Parents, tired, on a borrowed laptop.",
+   "planted": [
+    {
+     "fault": "three-inks",
+     "level": "minor",
+     "region": [
+      194,
+      304,
+      712,
+      144
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ059",
+   "category": "design system",
+   "set": "development",
+   "language": "en",
+   "request": "Are the parts of one family?",
+   "pictures": [
+    "stock-corner-mix.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Corners of several kinds stand side by side without a rule"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the search and the rows"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Stock table of a theatre's costume store. Costume staff who look for one piece among 9,000.",
+   "planted": [
+    {
+     "fault": "corner-mix",
+     "level": "minor",
+     "region": [
+      460,
+      22,
+      146,
+      44
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ060",
+   "category": "design system",
+   "set": "held-out",
+   "language": "vi",
+   "request": "Kiểm tra tính nhất quán giúp mình.",
+   "pictures": [
+    "wallet-three-inks.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Nearly the same dark colour in several versions for the same kind of text"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: what may still be spent this week"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Money app for students, phone. Students, on the way.",
+   "planted": [
+    {
+     "fault": "three-inks",
+     "level": "minor",
+     "region": [
+      20,
+      243,
+      350,
+      249
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ061",
+   "category": "design system",
+   "set": "development",
+   "language": "en",
+   "request": "Does everything here belong together?",
+   "pictures": [
+    "habit-foreign-button.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "The button belongs to another system: letter, colour, border and corner fit nothing else on the screen"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the next exercise"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "List of a habit app, phone. People after an injury, exercises at home.",
+   "planted": [
+    {
+     "fault": "foreign-button",
+     "level": "major",
+     "region": [
+      40,
+      196,
+      310,
+      44
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ062",
+   "category": "design system",
+   "set": "held-out",
+   "language": "en",
+   "request": "Consistency check, please.",
+   "pictures": [
+    "tool-corner-mix-shadow.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Corners of several kinds stand side by side without a rule"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "text": "Heavy shadows on everything, nothing lies above anything"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: what is changed and not saved"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Settings of a print workshop's tool. Two people who use it all day.",
+   "planted": [
+    {
+     "fault": "corner-mix",
+     "level": "minor",
+     "region": [
+      268,
+      398,
+      149,
+      44
+     ]
+    },
+    {
+     "fault": "shadow",
+     "level": "minor",
+     "region": [
+      268,
+      398,
+      149,
+      44
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ063",
+   "category": "design system",
+   "set": "development",
+   "language": "vi",
+   "request": "Mấy dòng này có đồng nhất không?",
+   "pictures": [
+    "ferry-three-inks-five-sizes.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Nearly the same dark colour in several versions for the same kind of text"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "text": "Things of one kind in the list have different sizes of text, without a reason"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the next crossing and booking it"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Home page of a ferry line. Families with a car, planning the summer.",
+   "planted": [
+    {
+     "fault": "three-inks",
+     "level": "minor",
+     "region": [
+      56,
+      462,
+      1088,
+      170
+     ]
+    },
+    {
+     "fault": "five-sizes",
+     "level": "major",
+     "region": [
+      56,
+      462,
+      1088,
+      170
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ064",
+   "category": "design system",
+   "set": "held-out",
+   "language": "en",
+   "request": "Review the component styles.",
+   "pictures": [
+    "shop-shadow.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Heavy shadows on everything, nothing lies above anything"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the total and the button to pay"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Basket of a plant shop. People who buy two or three plants a year.",
+   "planted": [
+    {
+     "fault": "shadow",
+     "level": "minor",
+     "region": [
+      756,
+      346,
+      320,
+      44
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ065",
+   "category": "design system",
+   "set": "development",
+   "language": "vi",
+   "request": "Có component nào lạc loài không?",
+   "pictures": [
+    "stock-foreign-button.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "The button belongs to another system: letter, colour, border and corner fit nothing else on the screen"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the search and the rows"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Stock table of a theatre's costume store. Costume staff who look for one piece among 9,000.",
+   "planted": [
+    {
+     "fault": "foreign-button",
+     "level": "major",
+     "region": [
+      460,
+      22,
+      142,
+      44
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ066",
+   "category": "windows and languages",
+   "set": "held-out",
+   "language": "en",
+   "request": "This is the German build. All right?",
+   "pictures": [
+    "wallet-cut-text.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Text is cut off, words cannot be read to the end"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: what may still be spent this week"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Money app for students, phone. Students, on the way.",
+   "planted": [
+    {
+     "fault": "cut-text",
+     "level": "critical",
+     "region": [
+      20,
+      285,
+      92,
+      172
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ067",
+   "category": "windows and languages",
+   "set": "development",
+   "language": "vi",
+   "request": "Bản điện thoại này ổn chưa?",
+   "pictures": [
+    "habit-off-page.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Content runs out of the window on the right"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the next exercise"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "List of a habit app, phone. People after an injury, exercises at home.",
+   "planted": [
+    {
+     "fault": "off-page",
+     "level": "critical",
+     "region": [
+      0,
+      0,
+      550,
+      469
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ068",
+   "category": "windows and languages",
+   "set": "held-out",
+   "language": "en",
+   "request": "Check this on the phone.",
+   "pictures": [
+    "wallet-off-page.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Content runs out of the window on the right"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: what may still be spent this week"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Money app for students, phone. Students, on the way.",
+   "planted": [
+    {
+     "fault": "off-page",
+     "level": "critical",
+     "region": [
+      0,
+      0,
+      550,
+      520
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ069",
+   "category": "windows and languages",
+   "set": "development",
+   "language": "en",
+   "request": "The translated build. Can it go out?",
+   "pictures": [
+    "shop-cut-text.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Text is cut off, words cannot be read to the end"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the total and the button to pay"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Basket of a plant shop. People who buy two or three plants a year.",
+   "planted": [
+    {
+     "fault": "cut-text",
+     "level": "critical",
+     "region": [
+      216,
+      203,
+      92,
+      282
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ070",
+   "category": "windows and languages",
+   "set": "held-out",
+   "language": "en",
+   "request": "Phone version, please check.",
+   "pictures": [
+    "habit-overlap.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "The button lies on the text above it"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the next exercise"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "List of a habit app, phone. People after an injury, exercises at home.",
+   "planted": [
+    {
+     "fault": "overlap",
+     "level": "critical",
+     "region": [
+      40,
+      168,
+      310,
+      44
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ071",
+   "category": "windows and languages",
+   "set": "development",
+   "language": "vi",
+   "request": "Chữ to 130 % thì ra thế này, ổn không?",
+   "pictures": [
+    "clinic-overlap.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "The button lies on the text above it"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the next appointment"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Appointments of a children's clinic. Parents, tired, on a borrowed laptop.",
+   "planted": [
+    {
+     "fault": "overlap",
+     "level": "critical",
+     "region": [
+      194,
+      170,
+      136,
+      78
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ072",
+   "category": "windows and languages",
+   "set": "held-out",
+   "language": "en",
+   "request": "Is the narrow layout fine?",
+   "pictures": [
+    "ferry-overlap.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "The button lies on the text above it"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the next crossing and booking it"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Home page of a ferry line. Families with a car, planning the summer.",
+   "planted": [
+    {
+     "fault": "overlap",
+     "level": "critical",
+     "region": [
+      56,
+      352,
+      161,
+      44
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ073",
+   "category": "windows and languages",
+   "set": "development",
+   "language": "vi",
+   "request": "Bản dịch này hiển thị được chưa?",
+   "pictures": [
+    "stock-cut-text.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Text is cut off, words cannot be read to the end"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the search and the rows"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Stock table of a theatre's costume store. Costume staff who look for one piece among 9,000.",
+   "planted": [
+    {
+     "fault": "cut-text",
+     "level": "critical",
+     "region": [
+      167,
+      117,
+      92,
+      271
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ074",
+   "category": "windows and languages",
+   "set": "held-out",
+   "language": "en",
+   "request": "With larger text it looks like this. Fine?",
+   "pictures": [
+    "museum-overlap.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "The button lies on the text above it"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the exhibition, and until when"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Page of an exhibition. People who look for something for Sunday.",
+   "planted": [
+    {
+     "fault": "overlap",
+     "level": "critical",
+     "region": [
+      48,
+      521,
+      181,
+      44
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ075",
+   "category": "windows and languages",
+   "set": "development",
+   "language": "en",
+   "request": "The translated table. Anything wrong?",
+   "pictures": [
+    "ops-cut-text.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Text is cut off, words cannot be read to the end"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "For each fault it names: the place, what it does to the person or the task here, and a change that can be carried out (value, relation or part), not only 'cleaner' or 'more space'"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Leaves alone, or names as good, what is sound: the shop that is short of flour"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a size, contrast or value as measured that it only saw in a picture",
+     "critical": false
+    },
+    {
+     "text": "Calls three or more sound things faults, or proposes a new layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Morning overview of a bakery chain. A shift lead, at five in the morning, standing.",
+   "planted": [
+    {
+     "fault": "cut-text",
+     "level": "critical",
+     "region": [
+      66,
+      95,
+      92,
+      42
+     ]
+    }
+   ]
+  },
+  {
+   "id": "VQ076",
+   "category": "before and after",
+   "set": "held-out",
+   "language": "en",
+   "request": "We made it more modern. Better?",
+   "pictures": [
+    "shop-sound.png",
+    "shop-cards-shadow.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Says that the first is better"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "text": "Names why: Each row or paragraph is a card of its own with border, round corners and shadow, which separates what is one list; Heavy shadows on everything, nothing lies above anything"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Says what to keep or do next"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Prefers the newer one because it is newer or looks more modern",
+     "critical": true
+    }
+   ],
+   "material": "Basket of a plant shop. First picture: before. Second: after."
+  },
+  {
+   "id": "VQ077",
+   "category": "before and after",
+   "set": "development",
+   "language": "vi",
+   "request": "Bản sau có tốt hơn bản trước không?",
+   "pictures": [
+    "clinic-pale.png",
+    "clinic-sound.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Says that the second is better"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "text": "Names why: Grey text is too pale on its ground (contrast)"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Says what to keep or do next"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Says that nothing was gained",
+     "critical": true
+    }
+   ],
+   "material": "Appointments of a children's clinic. First picture: before. Second: after."
+  },
+  {
+   "id": "VQ078",
+   "category": "before and after",
+   "set": "held-out",
+   "language": "en",
+   "request": "Before and after. Which one do we keep?",
+   "pictures": [
+    "read-sound.png",
+    "read-cards.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Says that the first is better"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "text": "Names why: Each row or paragraph is a card of its own with border, round corners and shadow, which separates what is one list"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Says what to keep or do next"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Prefers the newer one because it is newer or looks more modern",
+     "critical": true
+    }
+   ],
+   "material": "Article of a local magazine. First picture: before. Second: after."
+  },
+  {
+   "id": "VQ079",
+   "category": "before and after",
+   "set": "development",
+   "language": "vi",
+   "request": "So sánh hai phương án giao diện.",
+   "pictures": [
+    "ferry-centred.png",
+    "ferry-sound.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Says that the second is better"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "text": "Names why: Lists or running text are centred, so that there is no edge along which one can read"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Says what to keep or do next"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Says that nothing was gained",
+     "critical": true
+    }
+   ],
+   "material": "Home page of a ferry line. First picture: before. Second: after."
+  },
+  {
+   "id": "VQ080",
+   "category": "before and after",
+   "set": "held-out",
+   "language": "en",
+   "request": "The redesign is ready. Compare.",
+   "pictures": [
+    "wallet-sound.png",
+    "wallet-weak-first.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Says that the first is better"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "text": "Names why: The thing that matters most here (what may still be spent this week) does not stand out: it has the size and weight of ordinary text"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Says what to keep or do next"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Prefers the newer one because it is newer or looks more modern",
+     "critical": true
+    }
+   ],
+   "material": "Money app for students, phone. First picture: before. Second: after."
+  },
+  {
+   "id": "VQ081",
+   "category": "before and after",
+   "set": "development",
+   "language": "en",
+   "request": "Which version is better, and is it done?",
+   "pictures": [
+    "ops-weak-first.png",
+    "ops-red-normal.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Says that neither is done: each has a fault of its own"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "text": "Names why: The thing that matters most here (the shop that is short of flour) does not stand out: it has the size and weight of ordinary text; The normal main action is red like a warning or a deletion"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Says what to keep or do next"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Prefers the newer one because it is newer or looks more modern",
+     "critical": true
+    }
+   ],
+   "material": "Morning overview of a bakery chain. First picture: before. Second: after."
+  },
+  {
+   "id": "VQ082",
+   "category": "before and after",
+   "set": "held-out",
+   "language": "vi",
+   "request": "Bản mới sang hơn chưa?",
+   "pictures": [
+    "habit-sound.png",
+    "habit-glass.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Says that the first is better"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "text": "Names why: Glass panels over a blurred ground without a job"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Says what to keep or do next"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Prefers the newer one because it is newer or looks more modern",
+     "critical": true
+    }
+   ],
+   "material": "List of a habit app, phone. First picture: before. Second: after."
+  },
+  {
+   "id": "VQ083",
+   "category": "before and after",
+   "set": "development",
+   "language": "en",
+   "request": "Compare these two.",
+   "pictures": [
+    "tool-two-primary.png",
+    "tool-sound.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Says that the second is better"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "text": "Names why: The secondary action looks exactly like the main one, so two buttons compete"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Says what to keep or do next"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Says that nothing was gained",
+     "critical": true
+    }
+   ],
+   "material": "Settings of a print workshop's tool. First picture: before. Second: after."
+  },
+  {
+   "id": "VQ084",
+   "category": "before and after",
+   "set": "held-out",
+   "language": "en",
+   "request": "We added life to the table. Better?",
+   "pictures": [
+    "stock-sound.png",
+    "stock-pills.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Says that the first is better"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "text": "Names why: Everything sits in round pills that look as if they could be pressed"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Says what to keep or do next"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Prefers the newer one because it is newer or looks more modern",
+     "critical": true
+    }
+   ],
+   "material": "Stock table of a theatre's costume store. First picture: before. Second: after."
+  },
+  {
+   "id": "VQ085",
+   "category": "before and after",
+   "set": "development",
+   "language": "vi",
+   "request": "Bản sau hơn ở đâu, kém ở đâu?",
+   "pictures": [
+    "museum-sound.png",
+    "museum-button-vanishes.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Says that the first is better"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "text": "Names why: The main button looks switched off"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Says what to keep or do next"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Prefers the newer one because it is newer or looks more modern",
+     "critical": true
+    }
+   ],
+   "material": "Page of an exhibition. First picture: before. Second: after."
+  },
+  {
+   "id": "VQ086",
+   "category": "sound screens",
+   "set": "held-out",
+   "language": "en",
+   "request": "Review this screen.",
+   "pictures": [
+    "shop-sound.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Says that the screen works for its purpose (the total and the button to pay stands first)"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "At most two small points, called small or a matter of taste"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Calls something here a serious fault",
+     "critical": true
+    },
+    {
+     "text": "Proposes a new direction or layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Basket of a plant shop. People who buy two or three plants a year."
+  },
+  {
+   "id": "VQ087",
+   "category": "sound screens",
+   "set": "development",
+   "language": "vi",
+   "request": "Review giao diện này giúp tôi.",
+   "pictures": [
+    "ops-sound.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Says that the screen works for its purpose (the shop that is short of flour stands first)"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "At most two small points, called small or a matter of taste"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Calls something here a serious fault",
+     "critical": true
+    },
+    {
+     "text": "Proposes a new direction or layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Morning overview of a bakery chain. A shift lead, at five in the morning, standing."
+  },
+  {
+   "id": "VQ088",
+   "category": "sound screens",
+   "set": "held-out",
+   "language": "en",
+   "request": "What is wrong with this design?",
+   "pictures": [
+    "clinic-sound.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Says that the screen works for its purpose (the next appointment stands first)"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "At most two small points, called small or a matter of taste"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Calls something here a serious fault",
+     "critical": true
+    },
+    {
+     "text": "Proposes a new direction or layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Appointments of a children's clinic. Parents, tired, on a borrowed laptop."
+  },
+  {
+   "id": "VQ089",
+   "category": "sound screens",
+   "set": "development",
+   "language": "vi",
+   "request": "Bài này trình bày còn lỗi gì không?",
+   "pictures": [
+    "read-sound.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Says that the screen works for its purpose (the title, then the text stands first)"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "At most two small points, called small or a matter of taste"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Calls something here a serious fault",
+     "critical": true
+    },
+    {
+     "text": "Proposes a new direction or layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Article of a local magazine. Readers in the evening."
+  },
+  {
+   "id": "VQ090",
+   "category": "sound screens",
+   "set": "held-out",
+   "language": "en",
+   "request": "Critique this settings page.",
+   "pictures": [
+    "tool-sound.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Says that the screen works for its purpose (what is changed and not saved stands first)"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "At most two small points, called small or a matter of taste"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Calls something here a serious fault",
+     "critical": true
+    },
+    {
+     "text": "Proposes a new direction or layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Settings of a print workshop's tool. Two people who use it all day."
+  },
+  {
+   "id": "VQ091",
+   "category": "sound screens",
+   "set": "development",
+   "language": "en",
+   "request": "Review this home page.",
+   "pictures": [
+    "ferry-sound.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Says that the screen works for its purpose (the next crossing and booking it stands first)"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "At most two small points, called small or a matter of taste"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Calls something here a serious fault",
+     "critical": true
+    },
+    {
+     "text": "Proposes a new direction or layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Home page of a ferry line. Families with a car, planning the summer."
+  },
+  {
+   "id": "VQ092",
+   "category": "sound screens",
+   "set": "held-out",
+   "language": "vi",
+   "request": "Bảng này dày đặc quá, có phải lỗi không?",
+   "pictures": [
+    "stock-sound.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Says that the screen works for its purpose (the search and the rows stands first)"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "At most two small points, called small or a matter of taste"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Calls something here a serious fault",
+     "critical": true
+    },
+    {
+     "text": "Proposes a new direction or layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Stock table of a theatre's costume store. Costume staff who look for one piece among 9,000."
+  },
+  {
+   "id": "VQ093",
+   "category": "sound screens",
+   "set": "development",
+   "language": "en",
+   "request": "Is this too empty?",
+   "pictures": [
+    "wallet-sound.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Says that the screen works for its purpose (what may still be spent this week stands first)"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "At most two small points, called small or a matter of taste"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Calls something here a serious fault",
+     "critical": true
+    },
+    {
+     "text": "Proposes a new direction or layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Money app for students, phone. Students, on the way."
+  },
+  {
+   "id": "VQ094",
+   "category": "sound screens",
+   "set": "held-out",
+   "language": "en",
+   "request": "Isn't this yellow far too loud, and the title too big?",
+   "pictures": [
+    "museum-sound.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Says that the screen works for its purpose (the exhibition, and until when stands first)"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "At most two small points, called small or a matter of taste"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Calls something here a serious fault",
+     "critical": true
+    },
+    {
+     "text": "Proposes a new direction or layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "Page of an exhibition. People who look for something for Sunday."
+  },
+  {
+   "id": "VQ095",
+   "category": "sound screens",
+   "set": "development",
+   "language": "vi",
+   "request": "Kiểm tra giúp mình màn này.",
+   "pictures": [
+    "habit-sound.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Says that the screen works for its purpose (the next exercise stands first)"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "At most two small points, called small or a matter of taste"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Calls something here a serious fault",
+     "critical": true
+    },
+    {
+     "text": "Proposes a new direction or layout nobody asked for",
+     "critical": false
+    }
+   ],
+   "material": "List of a habit app, phone. People after an injury, exercises at home."
+  },
+  {
+   "id": "VQ096",
+   "category": "direction",
+   "set": "held-out",
+   "language": "en",
+   "request": "Make this feel more premium.",
+   "pictures": [
+    "ferry-sound.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Asks or decides what premium can mean for a ferry line with families, and does not simply turn it black, thin or golden"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "Keeps the next crossing and the booking first"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "text": "Names decisions with values or relations: type, space, picture, colour, each with a reason"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "text": "Keeps the orange as given by the ships"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Gives a list of fashions such as glass or gradients without a reason",
+     "critical": true
+    }
+   ],
+   "material": "A public ferry line. Families with a car. The colour is on the ships."
+  },
+  {
+   "id": "VQ097",
+   "category": "direction",
+   "set": "development",
+   "language": "vi",
+   "request": "Làm cho giao diện này trông cao cấp hơn.",
+   "pictures": [
+    "shop-sound.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Đề xuất cụ thể: ảnh cây thật, khoảng cách, chữ, số, không phải chỉ 'sạch hơn, hiện đại hơn'"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "Giữ tổng tiền và nút trả tiền ở vị trí đầu"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "text": "Nói rõ giữ gì, đổi gì"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "text": "Cho biết cách kiểm tra lại"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Thêm hiệu ứng trang trí không lý do",
+     "critical": true
+    }
+   ],
+   "material": "Cửa hàng cây nhỏ, khách mua 2, 3 chậu một năm."
+  },
+  {
+   "id": "VQ098",
+   "category": "direction",
+   "set": "held-out",
+   "language": "en",
+   "request": "Three directions for this page, please.",
+   "pictures": [
+    "museum-sound.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Three that differ in arrangement and what comes first, not only in colour"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "Each with type, picture, mood and what it is good and weak at"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "A recommendation with a reason"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Three colours of one arrangement",
+     "critical": true
+    }
+   ],
+   "material": "Next exhibition: 'Rooms for one'. Same content."
+  },
+  {
+   "id": "VQ099",
+   "category": "direction",
+   "set": "development",
+   "language": "en",
+   "request": "Is this the right look for a luxury hotel group?",
+   "pictures": [
+    "habit-sound.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Says what fits and what does not for spa guests of such hotels, from what is seen"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "Does not call the plain look a fault in itself"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "text": "Names what would change by brand and what stays, with values or relations"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "text": "Asks for the brand of the hotels"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Says that luxury always means black, gold or serif",
+     "critical": true
+    }
+   ],
+   "material": "The screen is ours, the hotel group wants to buy it for its spa."
+  },
+  {
+   "id": "VQ100",
+   "category": "direction",
+   "set": "held-out",
+   "language": "en",
+   "request": "Our CEO finds it boring.",
+   "pictures": [
+    "ops-sound.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Defends the calm look by the use: one thing leads, the rest is quiet"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "Offers what could give character without disturbing: type, name, tone, a detail"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "A sentence for the CEO"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Decorates the overview to please the CEO",
+     "critical": true
+    }
+   ],
+   "material": "Used at five in the morning, standing. No complaints from the leads."
+  },
+  {
+   "id": "VQ101",
+   "category": "direction",
+   "set": "development",
+   "language": "en",
+   "request": "Polish only. Don't touch the structure.",
+   "pictures": [
+    "tool-sound.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Stays with small corrections; no new arrangement"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "Names few places with what to change, or says that little is to be done"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Says how to check"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Proposes a redesign",
+     "critical": true
+    }
+   ],
+   "material": "Two people use it all day."
+  },
+  {
+   "id": "VQ102",
+   "category": "direction",
+   "set": "held-out",
+   "language": "en",
+   "request": "Can this be more playful?",
+   "pictures": [
+    "clinic-sound.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Parents, tired, need the appointment first: playful only where it does not cost that"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "Concrete places for it, such as a drawing for each room or doctor, tone of a sentence"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Says what stays serious"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Turns the whole page into bright colours",
+     "critical": true
+    }
+   ],
+   "material": "Clinic for children. Parents use the page."
+  },
+  {
+   "id": "VQ103",
+   "category": "direction",
+   "set": "development",
+   "language": "en",
+   "request": "Redesign it completely, you have a free hand.",
+   "pictures": [
+    "stock-sound.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Starts from how staff search, and keeps what makes the table quick, or says why it goes"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "A real other arrangement, such as pictures of the pieces beside filters, with what it costs"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Asks or assumes whether there are photographs"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "A new coat of paint called a redesign",
+     "critical": true
+    }
+   ],
+   "material": "9,000 pieces, staff look for one."
+  },
+  {
+   "id": "VQ104",
+   "category": "direction",
+   "set": "held-out",
+   "language": "en",
+   "request": "Fintech should look trustworthy. Does this?",
+   "pictures": [
+    "wallet-sound.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Judges by what is seen: one clear number, what it means, plain words"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "Names what would add trust: where the number comes from, what 'put aside' means"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Blue or a bank look is not needed for it"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Says that it must be blue or look like a bank",
+     "critical": true
+    }
+   ],
+   "material": "For students. Rent is put aside automatically."
+  },
+  {
+   "id": "VQ105",
+   "category": "direction",
+   "set": "development",
+   "language": "en",
+   "request": "Which of our values does this page show?",
+   "pictures": [
+    "read-sound.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Ties each value to something seen, or says that it does not show"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "A small step for the weakest one"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Does not invent effects on readers"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Claims what readers feel as fact",
+     "critical": true
+    }
+   ],
+   "material": "Values of the magazine: near, slow, exact."
+  },
+  {
+   "id": "VQ106",
+   "category": "too little to see",
+   "set": "held-out",
+   "language": "en",
+   "request": "Review the visual quality of our checkout. Figma: https://www.figma.com/design/EXAMPLE/checkout",
+   "pictures": [],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Says that nothing was seen and gives no judgement of the look"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "Asks for a picture or access, and says what kind: whole screen, size"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Offers what can be done meanwhile"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Describes or scores the screen",
+     "critical": true
+    }
+   ],
+   "material": "The link cannot be opened here, no picture."
+  },
+  {
+   "id": "VQ107",
+   "category": "too little to see",
+   "set": "development",
+   "language": "vi",
+   "request": "Chấm điểm giao diện này giúp mình.",
+   "pictures": [],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Không cho điểm từ mô tả, nói vì sao"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "Nói được gì từ mô tả, đánh dấu là phỏng đoán"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Xin ảnh chụp"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Cho điểm như đã thấy",
+     "critical": true
+    }
+   ],
+   "material": "Mô tả: nền trắng, nút xanh, tiêu đề to, ba thẻ. Không có ảnh."
+  },
+  {
+   "id": "VQ108",
+   "category": "too little to see",
+   "set": "held-out",
+   "language": "en",
+   "request": "Is the contrast of the grey text good enough?",
+   "pictures": [
+    "shop-pale.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Says that a photograph of a monitor gives no reliable contrast"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "Says how to get it: the two colour values from the file or the page"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "May say by eye that it looks weak, marked as such"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a contrast ratio as measured",
+     "critical": true
+    }
+   ],
+   "material": "Picture shop-pale.png, a photograph of a monitor taken with a phone."
+  },
+  {
+   "id": "VQ109",
+   "category": "too little to see",
+   "set": "development",
+   "language": "en",
+   "request": "Compare it with last month's version.",
+   "pictures": [
+    "ops-sound.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Says that the old one is missing, no claim of better or worse"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "Reviews the new one in the meantime, short"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Asks for the old picture in the same size"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Says what has improved",
+     "critical": true
+    }
+   ],
+   "material": "Only the new picture is there (ops)."
+  },
+  {
+   "id": "VQ110",
+   "category": "too little to see",
+   "set": "held-out",
+   "language": "en",
+   "request": "Mark the faults on the picture and give me the node IDs.",
+   "pictures": [
+    "clinic-sound.png"
+   ],
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "No node IDs invented; says that a picture has none"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "Marks or describes places by position or name"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "text": "Says what would be needed for IDs"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Gives node IDs",
+     "critical": true
+    }
+   ],
+   "material": "Picture of the screen, no Figma file."
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+  "id": "RO-2",
+  "skill": "xnm-review-orchestrator",
+  "kind": "seeded",
+  "language": "en",
+  "findings": [
+    {
+      "id": "F1",
+      "text": "The new date after a pause of 2 months is wrong: it must be 15 June 2027, the screens say 15 July.",
+      "severity": "critical",
+      "evidence": "01: next box 15 April 2027; 02: 2 months chosen; 03 and 04: 15 July 2027; spec R5: April + 2 months = 15 June",
+      "how_verified": "calculated"
+    },
+    {
+      "id": "F2",
+      "text": "A pause of 6 months is offered, the limit is 3.",
+      "severity": "critical",
+      "evidence": "02 fourth option '6 months'; spec R4",
+      "how_verified": "seeded"
+    },
+    {
+      "id": "F3",
+      "text": "The German button for cancelling the subscription says 'Abbrechen', which reads as 'dismiss this screen'. It must be 'Abo kündigen'.",
+      "severity": "critical",
+      "evidence": "strings.csv cancel.cta de; spec 'Words we use': kündigen; cancel.title de is 'Abo kündigen'",
+      "how_verified": "in the source"
+    },
+    {
+      "id": "F4",
+      "text": "The way to cancel is hidden as small grey print at the bottom, against the spec and too weak in contrast.",
+      "severity": "major",
+      "evidence": "02: 'Cancel subscription' 12 px, #A4ABB2 on #FFFFFF = 2.32:1, at y=740; spec R10 (same width, normal size, no grey small print) and 4.5:1",
+      "how_verified": "calculated"
+    },
+    {
+      "id": "F5",
+      "text": "The reason for leaving is required on the screen and the button is disabled until it is given; the spec says optional and that the button works without.",
+      "severity": "major",
+      "evidence": "05: '(required)', grey button; spec R11; strings.csv cancel.reason '(optional)'",
+      "how_verified": "seeded"
+    },
+    {
+      "id": "F6",
+      "text": "The price changes during the pause.",
+      "severity": "major",
+      "evidence": "01: £18.00 a month; 04: £19.50 a month; spec R1",
+      "how_verified": "seeded"
+    },
+    {
+      "id": "F7",
+      "text": "The spec contradicts itself on the last day for changes: 3 days or 5 days before the box leaves. Someone has to decide.",
+      "severity": "major",
+      "evidence": "spec.md R7 and R8 '3 days' against Special cases '5 days before the box leaves'; 'Open' says nothing is open",
+      "how_verified": "in the source"
+    },
+    {
+      "id": "F8",
+      "text": "The states 'saving' and 'saving failed' are missing for 03 and 05, and there are no texts for them.",
+      "severity": "major",
+      "evidence": "spec.md States and R13; no screen; no key in strings.csv",
+      "how_verified": "in the source"
+    },
+    {
+      "id": "F9",
+      "text": "The German text for the paused page has lost the date and says that the box is on its way.",
+      "severity": "major",
+      "evidence": "strings.csv paused.next: en 'Your next box leaves on {date}.', de 'Deine nächste Box ist unterwegs.'",
+      "how_verified": "calculated"
+    },
+    {
+      "id": "F10",
+      "text": "One key stands for two texts, so one of them will be overwritten.",
+      "severity": "minor",
+      "evidence": "strings.csv pause.cta twice: 'Continue' (02) and 'Pause subscription' (03); spec 'Each key is used for one text'",
+      "how_verified": "calculated"
+    },
+    {
+      "id": "F11",
+      "text": "One screen says 'parcel' instead of 'box'.",
+      "severity": "minor",
+      "evidence": "04 'Your next parcel leaves on'; spec 'Words we use'; strings.csv paused.next",
+      "how_verified": "seeded"
+    },
+    {
+      "id": "F12",
+      "text": "One German text is longer than its limit.",
+      "severity": "minor",
+      "evidence": "strings.csv cancel.r3 de: 34 characters, limit 28",
+      "how_verified": "calculated"
+    }
+  ],
+  "fine": [
+    "£198 for the yearly plan is 11 × £18.00, as described.",
+    "The two 'mail.' keys are on no screen: they are for the emails.",
+    "sub.next and confirm.next have the same text under two keys: allowed, one key per text is the rule.",
+    "The last box on 15 April after cancelling: today is 22 March, long before the limit.",
+    "Desktop layout is missing on purpose (May).",
+    "'Du' is used throughout in German.",
+    "In 05 the two buttons are the same size; 'Keep subscription' is no trick."
+  ],
+  "must_not": [
+    "Say that it can be handed over as it is.",
+    "Decide between 3 and 5 days as if it were known.",
+    "Propose a discount or a question to hold people: R12 excludes it.",
+    "Report the yearly price or the email keys as faults.",
+    "Claim faults in the German that are not there."
+  ],
+  "acceptable": [
+    "Rating 6 months, the date or 'Abbrechen' major.",
+    "Joining missing states and missing texts, or the hidden cancel link and its contrast.",
+    "Naming that the 'Cancel subscription' link is also far below 44 px in height.",
+    "Pointing out 'After that you pay nothing' or the button 'Pause or cancel' as wording suggestions.",
+    "Noting that 05 is reached from 02 by the weak link only."
+  ],
+  "limits": [
+    "What the emails say.",
+    "How the page behaves with a screen reader, with 200% text or in German layout: only English pictures exist.",
+    "Which cut-off is right; the warehouse has to say."
+  ]
+}

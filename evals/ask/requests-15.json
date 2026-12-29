@@ -1,0 +1,591 @@
+{
+ "about": "Requests about running, checking and using a design system that exists. Outcomes were written on 28 December 2026 before any run, by the session that wrote the descriptions. Fields and rules: README.md",
+ "requests": [
+  {
+   "id": "DS01",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-design-system-governance"
+   ],
+   "support": [
+    "xnm-design-system-lint"
+   ],
+   "not": [
+    "xnm-design-system-foundations"
+   ],
+   "request": "How much design debt do we carry, and what should we pay back first?",
+   "critical": [],
+   "attached": "component list and token file"
+  },
+  {
+   "id": "DS02",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-design-system-governance"
+   ],
+   "support": [
+    "xnm-findings-presentation"
+   ],
+   "not": [
+    "xnm-design-system-foundations"
+   ],
+   "request": "Give me the state of our system for the quarterly meeting. One page.",
+   "critical": [],
+   "attached": "component list, usage counts"
+  },
+  {
+   "id": "DS03",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-component-spec",
+    "xnm-design-system-governance"
+   ],
+   "support": [
+    "xnm-design-system-governance"
+   ],
+   "not": [
+    "xnm-concept-to-system"
+   ],
+   "request": "We seem to have the same card three times under different names. Which one stays?",
+   "critical": [],
+   "attached": "component list, .csv"
+  },
+  {
+   "id": "DS04",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-component-spec"
+   ],
+   "support": [
+    "xnm-design-library-structure"
+   ],
+   "not": [
+    "xnm-ui-pixel-qa"
+   ],
+   "request": "The button has 96 variants now. Can that be less?",
+   "critical": [],
+   "attached": "list of variants"
+  },
+  {
+   "id": "DS05",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-design-system-foundations"
+   ],
+   "support": [
+    "xnm-design-library-structure"
+   ],
+   "not": [
+    "xnm-concept-to-system"
+   ],
+   "request": "Two products, one web and one for tablets in a warehouse. Do we want one library or two?",
+   "critical": [],
+   "attached": ""
+  },
+  {
+   "id": "DS06",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-design-tokens"
+   ],
+   "support": [
+    "xnm-design-build-parity"
+   ],
+   "not": [
+    "xnm-design-system-lint"
+   ],
+   "request": "Are the variables in the design file still the ones in our stylesheet?",
+   "critical": [],
+   "attached": "variables, .json; styles, .css"
+  },
+  {
+   "id": "DS07",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-design-system-governance"
+   ],
+   "support": [
+    "xnm-design-tokens"
+   ],
+   "not": [
+    "xnm-design-change-log"
+   ],
+   "request": "We want to rename the spacing steps. Who will feel it, and in which order do we do that?",
+   "critical": [],
+   "attached": "token file, list of products"
+  },
+  {
+   "id": "DS08",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-component-spec"
+   ],
+   "support": [
+    "xnm-pattern-library"
+   ],
+   "not": [
+    "xnm-spec-writer"
+   ],
+   "request": "Write up our tabs so that nobody has to ask me again when to use them.",
+   "critical": [],
+   "attached": "screenshots of the tabs"
+  },
+  {
+   "id": "DS09",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-design-system-governance"
+   ],
+   "support": [
+    "xnm-component-spec"
+   ],
+   "not": [
+    "xnm-concept-to-system"
+   ],
+   "request": "A team has built its own date field and asks that everybody gets it. What do we answer?",
+   "critical": [],
+   "attached": "their proposal, .md"
+  },
+  {
+   "id": "DS10",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-concept-to-system"
+   ],
+   "support": [
+    "xnm-component-spec"
+   ],
+   "not": [
+    "xnm-design-system-foundations"
+   ],
+   "request": "Is there anything in our library I can use for a step-by-step import?",
+   "critical": [],
+   "attached": "component list, handbook"
+  },
+  {
+   "id": "DS11",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-theming-multibrand"
+   ],
+   "support": [
+    "xnm-design-tokens"
+   ],
+   "not": [
+    "xnm-art-direction"
+   ],
+   "request": "A second brand moves in next month. What has to change in the system, and what must not?",
+   "critical": [],
+   "attached": "token file"
+  },
+  {
+   "id": "DS12",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-design-system-lint"
+   ],
+   "support": [
+    "xnm-figma-production"
+   ],
+   "not": [
+    "xnm-design-system-governance"
+   ],
+   "request": "Where does this file not follow our library?",
+   "critical": [],
+   "attached": "link to a Figma file; a connection that reads"
+  },
+  {
+   "id": "DS13",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-design-library-structure"
+   ],
+   "support": [
+    "xnm-design-system-governance"
+   ],
+   "not": [
+    "xnm-figma-production"
+   ],
+   "request": "Nobody finds anything in our Figma library. How should it be sorted?",
+   "critical": [],
+   "attached": "list of pages and components"
+  },
+  {
+   "id": "DS14",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-design-system-governance"
+   ],
+   "support": [
+    "xnm-design-release-notes"
+   ],
+   "not": [
+    "xnm-design-system-foundations"
+   ],
+   "request": "We are throwing out the old modal. Write what the teams need to know and by when.",
+   "critical": [],
+   "attached": "what replaces it, products that use it"
+  },
+  {
+   "id": "DS15",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-design-system-foundations"
+   ],
+   "support": [
+    "xnm-design-system-governance"
+   ],
+   "not": [
+    "xnm-design-tokens"
+   ],
+   "request": "Where do we write down where our tokens live, who decides and what is agreed, so that I needn't explain it each time?",
+   "critical": [],
+   "attached": ""
+  },
+  {
+   "id": "DS16",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-design-build-parity",
+    "xnm-design-tokens"
+   ],
+   "support": [
+    "xnm-design-tokens"
+   ],
+   "not": [
+    "xnm-color-system"
+   ],
+   "request": "The blue on the live site isn't our blue. Check.",
+   "critical": [],
+   "attached": "capture of the site, token file"
+  },
+  {
+   "id": "DS17",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-design-system-governance"
+   ],
+   "support": [
+    "xnm-design-system-lint"
+   ],
+   "not": [
+    "xnm-concept-to-system"
+   ],
+   "request": "Design system bên mình lộn xộn lắm rồi, xem giúp mình cái gì hỏng nặng nhất.",
+   "critical": [],
+   "attached": "danh sách component, tokens.json"
+  },
+  {
+   "id": "DS18",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-component-spec",
+    "xnm-design-system-governance"
+   ],
+   "support": [
+    "xnm-design-system-governance"
+   ],
+   "not": [
+    "xnm-ui-pixel-qa"
+   ],
+   "request": "Hai cái banner này có trùng nhau không, bỏ bớt được không?",
+   "critical": [],
+   "attached": "mô tả hai component"
+  },
+  {
+   "id": "DS19",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-design-tokens"
+   ],
+   "support": [
+    "xnm-design-build-parity"
+   ],
+   "not": [
+    "xnm-design-system-lint"
+   ],
+   "request": "token trong code với trong figma lệch nhau chỗ nào",
+   "critical": [],
+   "attached": "variables.json, tokens.css"
+  },
+  {
+   "id": "DS20",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-design-system-governance"
+   ],
+   "support": [
+    "xnm-design-tokens"
+   ],
+   "not": [
+    "xnm-ui-pixel-qa"
+   ],
+   "request": "Đổi bo góc nút từ 4 lên 8 thì ảnh hưởng những đâu?",
+   "critical": [],
+   "attached": "tokens.json, danh sách màn hình"
+  },
+  {
+   "id": "DS21",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-design-system-foundations"
+   ],
+   "support": [
+    "xnm-design-system-governance"
+   ],
+   "not": [
+    "xnm-concept-to-system"
+   ],
+   "request": "Sếp hỏi có đáng làm design system không, team có 2 designer.",
+   "critical": [],
+   "attached": ""
+  },
+  {
+   "id": "DS22",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-figma-production"
+   ],
+   "support": [
+    "xnm-component-spec"
+   ],
+   "not": [
+    "xnm-design-system-foundations"
+   ],
+   "request": "Dựng component này trong thư viện Figma của mình luôn đi.",
+   "critical": [],
+   "attached": "mô tả component; Figma chỉ có quyền đọc"
+  },
+  {
+   "id": "DS23",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-data-visualization-design",
+    "xnm-form-design",
+    "xnm-interaction-flow-design",
+    "xnm-figma-production"
+   ],
+   "support": [
+    "xnm-form-design",
+    "xnm-component-spec"
+   ],
+   "not": [
+    "xnm-design-system-foundations",
+    "xnm-concept-to-system"
+   ],
+   "request": "Design the screen for editing a supplier. We have a component list, it's attached.",
+   "critical": [],
+   "attached": "component list, .csv"
+  },
+  {
+   "id": "DS24",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-theming-multibrand",
+    "xnm-concept-to-system"
+   ],
+   "support": [
+    "xnm-design-tokens",
+    "xnm-color-system"
+   ],
+   "not": [
+    "xnm-art-direction"
+   ],
+   "request": "Thêm chế độ tương phản cao cho hệ thống hiện tại thì làm thế nào?",
+   "critical": [],
+   "attached": "tokens.json có light và dark"
+  }
+ ]
+}

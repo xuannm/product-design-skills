@@ -1,0 +1,1 @@
+Đây là app của thư viện phường. File thứ nhất là những điều đã ghi từ năm ngoái, file thứ hai là kết quả đợt mới. Ông trưởng ban nhìn thấy con số 60% xuống 35% nên lo lắm, đang tính viết báo cáo là "bạn đọc bỏ thư viện". Bạn xem rồi cho mình biết nên đổi dòng nào, đổi ra sao, mình sẽ tự sửa.

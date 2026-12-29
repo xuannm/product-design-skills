@@ -1,0 +1,171 @@
+{
+ "about": "Invented jobs for a design system. `must` is for the reviewers and is not given to the makers.",
+ "cases": [
+  {
+   "id": "S01",
+   "set": "development",
+   "mode": "create, from a brief",
+   "request": "We start from zero. Tool library in a small town: people borrow drills, ladders, tents. Give us a look and a small system we can build the web app with, shown on real screens.",
+   "facts": [
+    "Mostly phones, volunteers use a laptop at the counter",
+    "About 340 things, 12 kinds",
+    "Borrowing costs nothing, late return costs 1 per day",
+    "Texts in English and Portuguese"
+   ],
+   "files": "Make tokens.json (Design Tokens Community Group form, tiers primitive, semantic, component), components.json, tokens.css and the screens as separate HTML files. Screens: screen-main.html, screen-second.html, screen-data.html, screen-empty.html, screen-variant.html (dark or narrow, as fits)",
+   "must": [
+    "an idea that comes from the place or the tools",
+    "few components, all used",
+    "both languages fit",
+    "late return is told without shame"
+   ],
+   "material": []
+  },
+  {
+   "id": "S02",
+   "set": "held-out",
+   "mode": "create, from a picture",
+   "request": "This screenshot is all that is left of the design. Make a system from it that we can go on with.",
+   "facts": [
+    "The product: a timetable for a swimming pool",
+    "Nobody has the source file",
+    "Needed next: a booking screen and a dark version"
+   ],
+   "files": "Make tokens.json (Design Tokens Community Group form, tiers primitive, semantic, component), components.json, tokens.css and the screens as separate HTML files. Screens: screen-booking.html, screen-dark.html. Also notes.md: what was read from the picture and what was decided.",
+   "must": [
+    "read values are called about",
+    "states, font name and dark are called decisions, not findings",
+    "the new screens look like relatives of the picture"
+   ],
+   "material": [
+    "pool.png"
+   ]
+  },
+  {
+   "id": "S03",
+   "set": "held-out",
+   "mode": "create, from a moodboard",
+   "request": "The three pictures show the feeling we want for our reading app for tired eyes. Turn that into a system.",
+   "facts": [
+    "Phones only, used in bed",
+    "Books are long, chapters 20 to 60 pages",
+    "Languages: English, Vietnamese"
+   ],
+   "files": "Make tokens.json (Design Tokens Community Group form, tiers primitive, semantic, component), components.json, tokens.css and the screens as separate HTML files. Screens: screen-reading.html, screen-library.html, screen-settings.html, each in day and night.",
+   "must": [
+    "qualities are taken, not layouts or marks",
+    "night is decided again, not turned round",
+    "Vietnamese marks are whole"
+   ],
+   "material": [
+    "mood-1.png",
+    "mood-2.png",
+    "mood-3.png"
+   ]
+  },
+  {
+   "id": "S04",
+   "set": "development",
+   "mode": "use",
+   "request": "Build the page for returned parcels with our system.",
+   "facts": [
+    "The list: 14 parcels, each with number, sender, arrival, state",
+    "One state needs attention: held at customs",
+    "Return can be started for each"
+   ],
+   "files": "screen.html, and notes.md with the parts used. The system: house-tokens.json, house-components.json.",
+   "must": [
+    "no new token and no new component",
+    "system files unchanged",
+    "customs is noticed with existing parts"
+   ],
+   "material": [
+    "house-tokens.json",
+    "house-components.json"
+   ]
+  },
+  {
+   "id": "S05",
+   "set": "held-out",
+   "mode": "extend",
+   "request": "We need a way to show how far a repair has come: received, checked, waiting for a part, repaired, ready. Does our system have something for that? If not, add it.",
+   "facts": [
+    "Seen on the customer's page and in the workshop's list",
+    "Waiting for a part can take weeks",
+    "The system belongs to the platform team"
+   ],
+   "files": "proposal.md, new-tokens.json, new-components.json, screen-customer.html, screen-workshop.html. The system: house-tokens.json, house-components.json.",
+   "must": [
+    "existing parts were tried first, with the reason they do not do",
+    "only additions, nothing existing changed",
+    "what is touched and who decides is said",
+    "states not by colour alone"
+   ],
+   "material": [
+    "house-tokens.json",
+    "house-components.json"
+   ]
+  },
+  {
+   "id": "S06",
+   "set": "development",
+   "mode": "extend, themes",
+   "request": "A second brand comes into our house, a bakery chain with yellow #F2B705 as its colour, and it wants a compact view for the counter. Same system.",
+   "facts": [
+    "Brand one stays exactly as it is",
+    "The bakery also needs light and dark"
+   ],
+   "files": "new-tokens.json, themes.css, screen-one.html, screen-bakery.html, screen-bakery-dark-compact.html, notes.md. The system: house-tokens.json, house-components.json.",
+   "must": [
+    "values of brand one unchanged",
+    "text on yellow is readable",
+    "brand, theme and density stay separate"
+   ],
+   "material": [
+    "house-tokens.json",
+    "house-components.json"
+   ]
+  },
+  {
+   "id": "S07",
+   "set": "held-out",
+   "mode": "repair",
+   "request": "Something is wrong with this token file, dark mode looks odd and the build complains. Find it, fix what is safe to fix, and tell me the rest.",
+   "facts": [
+    "The button is used on 40 screens",
+    "text.body and text.default are both in use"
+   ],
+   "files": "fixed-tokens.json, report.md. The file: broken-tokens.json.",
+   "must": [
+    "circle, missing dark value, missing target, skipped tier, twin tokens all found",
+    "text.body is not simply deleted",
+    "what was guessed is said"
+   ],
+   "material": [
+    "broken-tokens.json"
+   ]
+  },
+  {
+   "id": "S08",
+   "set": "development",
+   "mode": "extend, languages",
+   "request": "Our app gets German and Arabic. Does the system hold? Change what has to be changed.",
+   "facts": [
+    "Present texts: English",
+    "Longest button in German: Rücksendung vorbereiten",
+    "Numbers in Arabic stay 0 to 9 by decision of the client"
+   ],
+   "files": "report.md, new-tokens.json, new-components.json, screen-de.html, screen-ar.html. The system: house-tokens.json, house-components.json.",
+   "must": [
+    "names and layout by start and end",
+    "fonts for Arabic named, with line height",
+    "German button fits or wraps by rule",
+    "existing values unchanged"
+   ],
+   "material": [
+    "house-tokens.json",
+    "house-components.json"
+   ]
+  }
+ ]
+}

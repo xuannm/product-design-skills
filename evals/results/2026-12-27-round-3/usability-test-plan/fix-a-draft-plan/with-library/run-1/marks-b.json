@@ -1,0 +1,46 @@
+{
+ "id": "v6a",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "A decision and four questions that could turn out badly for the design",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "They know the product and its vocabulary, and may be reluctant to criticise it | 5 people who work rotas",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "You've got a dentist appointment on Tuesday and can't work. Sam has said he can help. Sort it out.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "The calendar opinion belongs here, treated as opinion.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "What they did, judged against a written rule",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "it is hard to stay neutral about your own work | Someone else moderates, nothing is explained",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "You're making plans for the week and can't remember when you're next in. Find out.",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "# Test plan: new rota app",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

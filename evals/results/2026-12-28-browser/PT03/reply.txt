@@ -1,0 +1,17 @@
+The expense form is ready to click: open `index.html`. It works on desktop and phone.
+
+**Try this:** New expense, enter 248, take the hotel receipt, Send. Then switch to "Ana, manager" in the dark bar at the top, approve it or send it back, and return to Nora to see the state. With 200 or less, it is approved without Ana.
+
+All four requirements are in it: amount, receipt picture (your own photo or an example), manager approval above 200, and the state in the list and on each expense. Adding `?state=error` to the address shows a send that fails once and keeps everything entered.
+
+**What I assumed, please confirm:**
+1. Exactly 200.00 needs no manager, because R3 says "above".
+2. 200 or less counts as approved at once. Or should finance still look at it?
+3. The currency is euro. The requirements name none.
+4. A manager can also send an expense back with a reason, and the employee can correct it. R3 only mentions approving.
+
+**The question I would settle first:** should the employee say what the expense was for? The requirements do not ask for it, so it is not in the form, and Ana has only the receipt to judge by.
+
+The look is my proposal, not a design system: one typeface, one green, and the receipt beside the amount so they can be compared. Names, amounts and dates are invented. Sending and approving are simulated, and nothing leaves the page.
+
+I clicked through approval, sending back, the 200 limit, missing entries and the failed send in Chromium at desktop and phone size, and uploaded a picture file; all of it worked. I did not try a real phone and its camera, or a full accessibility review.

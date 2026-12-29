@@ -1,0 +1,102 @@
+{
+ "A1": {
+  "W": "native",
+  "Y": "router",
+  "Z": "explicit"
+ },
+ "A2": {
+  "W": "router",
+  "X": "native",
+  "Y": "explicit"
+ },
+ "B1": {
+  "W": "explicit",
+  "X": "native",
+  "Z": "router"
+ },
+ "B2": {
+  "W": "router",
+  "Y": "native",
+  "Z": "explicit"
+ },
+ "C1": {
+  "W": "native",
+  "X": "explicit",
+  "Y": "router"
+ },
+ "C2": {
+  "W": "explicit",
+  "Y": "router",
+  "Z": "native"
+ },
+ "D1": {
+  "W": "router",
+  "X": "native",
+  "Z": "explicit"
+ },
+ "D2": {
+  "W": "native",
+  "X": "explicit",
+  "Z": "router"
+ },
+ "E1": {
+  "X": "explicit",
+  "Y": "native",
+  "Z": "router"
+ },
+ "E2": {
+  "W": "explicit",
+  "X": "native",
+  "Z": "router"
+ },
+ "F1": {
+  "W": "native",
+  "X": "explicit",
+  "Y": "router"
+ },
+ "F2": {
+  "W": "explicit",
+  "Y": "router",
+  "Z": "native"
+ },
+ "G1": {
+  "X": "explicit",
+  "Y": "router",
+  "Z": "native"
+ },
+ "G2": {
+  "W": "native",
+  "X": "router",
+  "Z": "explicit"
+ },
+ "H1": {
+  "X": "native",
+  "Y": "explicit",
+  "Z": "router"
+ },
+ "H2": {
+  "W": "router",
+  "X": "native",
+  "Z": "explicit"
+ },
+ "I1": {
+  "W": "router",
+  "X": "native",
+  "Y": "explicit"
+ },
+ "I2": {
+  "W": "explicit",
+  "Y": "router",
+  "Z": "native"
+ },
+ "J1": {
+  "W": "explicit",
+  "X": "native",
+  "Y": "router"
+ },
+ "J2": {
+  "W": "router",
+  "X": "explicit",
+  "Y": "native"
+ }
+}

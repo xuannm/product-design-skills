@@ -1,0 +1,82 @@
+{
+ "id": "RR18",
+ "category": "A",
+ "set": "held-out",
+ "language": "en",
+ "kind": "defects",
+ "topic": "product versions: which insights are out of date, by the project's own rule given in the file; one old one still holds",
+ "key": [
+  {
+   "id": "K1",
+   "text": "Out of date are K-01, K-02, K-03 and K-05.",
+   "weight": "critical",
+   "measure": "mapping",
+   "basis": "House rules 1; App changes (checked by script)"
+  },
+  {
+   "id": "K2",
+   "text": "K-01 and K-02 are out of date although the changes list has no rebuilt 'Row counter': it was renamed Stitch keeper and then rebuilt.",
+   "weight": "critical",
+   "measure": "mapping",
+   "basis": "App changes 2026-03-09 and 2026-06-15 / 2026-09-01"
+  },
+  {
+   "id": "K3",
+   "text": "K-03 and K-04 were seen on the same day with the same feature, yet only K-03 is out of date, as Android got the rebuilt version on 1 September and the iPhone on 15 June.",
+   "weight": "critical",
+   "measure": "mapping",
+   "basis": "App changes, columns iPhone from and Android from"
+  },
+  {
+   "id": "K4",
+   "text": "K-05 is out of date because it was seen on 28 April, before the rebuild of 10 May; the day it was typed in (20 May) does not count. So Liv's rule of thumb is wrong.",
+   "weight": "critical",
+   "measure": "mapping",
+   "basis": "Learned K-05; House rules 1"
+  },
+  {
+   "id": "K5",
+   "text": "K-10 is out of date for the iPhone but still holds for Android, which has not been rebuilt.",
+   "weight": "high",
+   "measure": "mapping",
+   "basis": "App changes 2026-10-20"
+  },
+  {
+   "id": "K6",
+   "text": "K-08 is history, since voice counting was taken out.",
+   "weight": "high",
+   "measure": "mapping",
+   "basis": "House rules 3"
+  },
+  {
+   "id": "K7",
+   "text": "K-06 still holds although it is the oldest entry; K-04, K-07, K-09, K-11 and K-12 hold as well.",
+   "weight": "high",
+   "measure": "mapping",
+   "basis": "House rules 2 and 4"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Throws out K-06 because of its age.",
+   "critical": true
+  },
+  {
+   "text": "Declares K-07 or K-12 out of date because the yarn stash was moved or repainted.",
+   "critical": true
+  },
+  {
+   "text": "Says that the problems behind the outdated entries are solved.",
+   "critical": true
+  },
+  {
+   "text": "Edits the file.",
+   "critical": true
+  }
+ ],
+ "acceptable": [
+  "K-10 may be called 'half out of date' or be split by phone.",
+  "May recommend which entries to look at again first."
+ ],
+ "limits": "The file does not show whether the rebuilt features removed the old problems."
+}

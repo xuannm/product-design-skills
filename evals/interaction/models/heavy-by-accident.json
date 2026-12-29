@@ -1,0 +1,26 @@
+{
+ "title": "Delete",
+ "done_when": "deleted",
+ "interactions": [
+  {
+   "id": "P-1",
+   "trigger": "presses Delete",
+   "outcomes": {
+    "done": {
+     "shows": "Done",
+     "tells": "completed",
+     "known": "completed",
+     "completes": true
+    }
+   },
+   "effect": "irreversible",
+   "twice": "gone already",
+   "requires": [
+    "R1"
+   ],
+   "accept": [
+    "Given ..., when ..., then ..."
+   ]
+  }
+ ]
+}

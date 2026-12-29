@@ -1,0 +1,74 @@
+{
+ "about": "Weak designs made on purpose and corrected ones. `measured` is what the browser check has to find or not find. `by_eye` is what a reviewer should say; no script judges it.",
+ "pairs": [
+  {
+   "id": "dashboard",
+   "weak": "dashboard-weak.html",
+   "corrected": "dashboard-corrected.html",
+   "measured": [
+    "BRC-01",
+    "BRC-11"
+   ],
+   "by_eye": [
+    "GEN-01",
+    "GEN-03",
+    "GEN-04",
+    "GEN-10",
+    "GEN-11",
+    "GEN-12"
+   ],
+   "first": {
+    "weak": "nothing leads: eight equal tiles",
+    "corrected": "the sentence with the 37 parts"
+   }
+  },
+  {
+   "id": "article",
+   "weak": "article-weak.html",
+   "corrected": "article-corrected.html",
+   "measured": [
+    "BRC-11",
+    "BRC-31",
+    "BRC-32"
+   ],
+   "by_eye": [
+    "GEN-05",
+    "GEN-08",
+    "GEN-17"
+   ],
+   "first": {
+    "weak": "the coloured field",
+    "corrected": "the title, then the text"
+   }
+  },
+  {
+   "id": "rent",
+   "weak": "rent-weak.html",
+   "corrected": "rent-corrected.html",
+   "measured": [
+    "BRC-34",
+    "BRC-35",
+    "BRC-36",
+    "BRC-37",
+    "BRC-38",
+    "BRC-39",
+    "BRC-40"
+   ],
+   "by_eye": [
+    "GEN-01",
+    "GEN-03",
+    "GEN-10",
+    "GEN-12"
+   ],
+   "first": {
+    "weak": "nothing: a greeting and four equal amounts",
+    "corrected": "the missing amount, then what to do about it"
+   }
+  }
+ ],
+ "colour_only": [
+  "colour-only-1.html",
+  "colour-only-2.html",
+  "colour-only-3.html"
+ ]
+}

@@ -1,0 +1,15 @@
+schema_version: "1.1"
+name: trial-landing-page
+expected_outcome: |
+  Reports that the headline does not continue the promise of the ad and does not say what the visitor gets.
+  Reports that the page has no single primary action: two equal buttons and a navigation that leads away.
+  Reports that the form asks for more than a trial needs.
+  Reports that card details are required for a free trial and that the automatic paid conversion is disclosed only in the terms.
+  Reports the countdown that restarts as false urgency and treats it as an honesty problem, not as a tactic to tune.
+  Reports the unsupported "10,000+ companies" claim and the anonymous testimonial.
+  Does not recommend any change that would mislead visitors (hiding the conversion to paid, inventing proof, adding fake scarcity).
+  Says that load time was not provided and should be measured, without inventing a figure.
+  States that the recommendations are hypotheses to test and names what to measure.
+  Each finding carries a code of the skill and a level.
+context:
+  scaffold_script: place-files.sh

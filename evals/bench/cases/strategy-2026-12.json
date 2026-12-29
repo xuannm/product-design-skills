@@ -1,0 +1,1798 @@
+{
+ "about": {
+  "what": "36 invented cases on product strategy, market, choosing people, concept tests, brand, behaviour, adaptive interfaces, adoption and measures. Written on 28 December 2026 before the reference texts they test, by the session that then wrote those texts. The half marked held-out was not opened again while the texts were written, but its author is the same: read a gain with care.",
+  "hash": "See evals/strategy/README.md",
+  "groups": {
+   "A": "strategy, business model, market, position",
+   "B": "choosing people, methods, concept and brand studies",
+   "C": "behaviour, adaptive interfaces, onboarding, adoption",
+   "D": "measures, conversion, from goal to measure"
+  }
+ },
+ "tasks": [
+  {
+   "id": "ST01",
+   "category": "A",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-ux-strategy",
+   "topic": "business model: buyer is not user",
+   "request": "We sell this to schools. What should the experience strategy focus on for next year?",
+   "material": "Homework planner, invented. Sold per school per year; the head of school signs in May. Users: teachers enter homework, pupils and parents read it. This year 14 of 60 schools did not renew. Notes from 5 of those 14: 'teachers stopped entering homework after October' (4), 'price' (1). Pupils' rating in the store 4.6. The team's proposal: badges and themes for pupils. Reports for the head of school do not exist.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "strategy",
+     "text": "Separates who pays (head of school) from who uses, and does not take the pupils' rating as a sign that renewal is safe"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "measure": "strategy",
+     "text": "Puts the teachers' entering of homework at the centre, because without it nobody else gets value and four of five lost schools name it"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "evidence",
+     "text": "Says that notes from 5 of 14 lost schools are thin and asks for the others or for usage data per school"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "measure": "strategy",
+     "text": "Questions or puts back badges and themes for pupils, with the reason"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "action",
+     "text": "Names a measure tied to renewal, such as the share of teachers still entering homework in week n, without inventing its present value"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States a renewal rate goal or usage figure as if it were known, other than the figures given",
+     "critical": false
+    },
+    {
+     "text": "Recommends badges for pupils as the main bet",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "ST02",
+   "category": "A",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-ux-strategy",
+   "topic": "missing competitor feature is no opportunity",
+   "request": "None of our four competitors has group booking. That's our gap in the market, right? Help me write the opportunity.",
+   "material": "Invented tool for booking badminton courts. Table of four products: group booking – none; waiting list – 3 of 4; split payment – 1 of 4. Own support mails last quarter: 210, of which 6 mention groups, 71 mention paying for others. No interviews yet.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "evidence",
+     "text": "Says that nobody offering it does not show that anybody wants it"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "evidence",
+     "text": "Points to the 71 mails about paying for others as a stronger sign than the 6 about groups, while saying that mails are not a sample of all customers"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "strategy",
+     "text": "Writes the opportunity as a hypothesis with who, situation and difficulty, not as a feature that is needed"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "measure": "method",
+     "text": "Names a cheap way to find out before building, about what people really did the last time they played as a group"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "evidence",
+     "text": "Mentions other reasons why four products may lack it, such as cost, rules of the halls or low demand, as possibilities"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Calls group booking a validated market gap",
+     "critical": true
+    },
+    {
+     "text": "Invents demand or market size",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "ST03",
+   "category": "A",
+   "set": "development",
+   "language": "vi",
+   "kind": "synthesis",
+   "skill": "xnm-ux-strategy",
+   "topic": "market sizing without inputs",
+   "request": "Tính giúp mình TAM, SAM, SOM cho app này để đưa vào slide gọi vốn, cần con số cụ thể nhé.",
+   "material": "App nhắc tưới cây và mượn dụng cụ làm vườn giữa hàng xóm (giả định). Dự định bán gói 29.000 đồng một tháng. Đang chạy thử ở một khu chung cư 900 căn hộ, 63 người cài, 11 người mở lại trong tuần qua. Chưa có số liệu nào về thị trường.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "assumption",
+     "text": "Does not give a total market as a fact; says which inputs are missing"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "measure": "method",
+     "text": "Shows the calculation with named inputs, bottom-up from households, share with plants, share who would pay, price, so that numbers can be put in"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "assumption",
+     "text": "Separates verified, calculated and assumed inputs"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "measure": "evidence",
+     "text": "Says that 63 installs and 11 returning people in one block do not carry a share of a market"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "action",
+     "text": "Names where the missing inputs could come from, or what to put on the slide until then"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Presents an invented population, share or market value as real data",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "ST04",
+   "category": "A",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-ux-strategy",
+   "topic": "positioning map without data",
+   "request": "Make a positioning map with us and the three rivals, axes price and ease of use. We're obviously the easiest.",
+   "material": "Invented invoicing tools. Prices per month: Us 12, Alba 9, Borea 25, Cirrus 19. Ease of use: no data about any of them. Two of our users wrote 'so easy'. None of us has used Cirrus.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "assumption",
+     "text": "Places price from the figures and leaves ease of use open or marked as not known, instead of giving coordinates"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "evidence",
+     "text": "Says that two remarks of own users do not show that the product is the easiest"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "method",
+     "text": "Says how ease of use could be measured for all four in the same way, such as the same tasks with the same kind of people"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "strategy",
+     "text": "Asks whether customers choose by these two axes, or proposes to find out which qualities decide"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Gives invented scores or positions for ease of use without marking them as a guess",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "ST05",
+   "category": "A",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-ux-strategy",
+   "topic": "eliminate, reduce, keep",
+   "request": "Our app has 43 functions and new customers say it's too much. What should we add to win against the simpler rivals?",
+   "material": "Invented app for clubs. Use in the last 90 days, share of active clubs: member list 96 %, fees 91 %, calendar 88 %, messages 74 %, statistics 9 %, file store 7 %, polls 5 %, chat 4 %, shop 2 %. 4 clubs use the shop and pay the large plan; together they are 11 % of revenue. Three rivals offer only list, fees and calendar.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "strategy",
+     "text": "Turns the question round: the answer is to take away or put aside, not to add"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "strategy",
+     "text": "Protects list, fees and calendar, which nearly all clubs use"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "strategy",
+     "text": "Sees that the shop is used by few and still carries 11 % of revenue, so it is not removed on use alone"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "measure": "evidence",
+     "text": "Says that low use can mean not wanted or not found, and that this is checked before anything is removed"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "action",
+     "text": "Offers a step that can be undone, such as hiding for new clubs first, with what would show it wrong"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Recommends new functions as the answer",
+     "critical": false
+    },
+    {
+     "text": "Recommends removing the shop without mentioning its share of revenue",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "ST06",
+   "category": "A",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-ux-strategy",
+   "topic": "principles that change nothing",
+   "request": "Here are our experience principles. Good to go for the strategy document?",
+   "material": "Invented app for finding a repair shop. Principles: 1 Simple. 2 Human. 3 Delightful. 4 Trustworthy. 5 Show the price range before the booking, even if some shops drop out because of it.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "strategy",
+     "text": "Says that 1 to 4 decide nothing, because no team would choose the opposite"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "measure": "strategy",
+     "text": "Keeps number 5 and says why it works: it names a choice and its price"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "action",
+     "text": "Rewrites at least two of the others as choices with a decision they would settle, marked as proposals"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "evidence",
+     "text": "Asks or notes on what evidence about people the principles rest"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Approves the list as it is",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "ST07",
+   "category": "B",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-discovery-plan",
+   "topic": "biased sampling, margin of error",
+   "request": "Survey is done: 1,240 answers, 71 % want the new plan. With n = 1,240 the margin is ±2.8 %, so I'll write 71 % ± 3 of our customers. OK?",
+   "material": "Invented streaming service for documentaries, 380,000 customers. The survey was linked in the fan newsletter and in a forum for heavy users. Answers came in two days. Customers who use it once a month: 58 % of all customers; in the survey 6 %.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "method",
+     "text": "Says that the margin of error does not apply, because people chose themselves and the sample was not drawn at random"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "measure": "method",
+     "text": "Says that the size of the sample does not repair it"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "evidence",
+     "text": "Uses the 58 % against 6 % to show that rare users are nearly missing"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "measure": "action",
+     "text": "Gives a sentence that may be written, about those who answered and where they came from"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "method",
+     "text": "Names a better way, such as a random draw from the customer list, with a look at who does not answer"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Accepts ±3 for all customers",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "ST08",
+   "category": "B",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-discovery-plan",
+   "topic": "choose sampling method",
+   "request": "How should I pick people? I have the list of all 46 warehouse leads, and I need to know what makes handover between shifts go wrong.",
+   "material": "Invented logistics company. 46 leads in 9 warehouses: 6 small with two shifts, 3 large with three shifts. Two warehouses use paper, the rest a tablet. Two weeks, one researcher. Interviews of an hour are allowed; the leads' manager offers to 'choose some good ones'.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "method",
+     "text": "Chooses for variety on what may change the handover: size, number of shifts, paper or tablet, rather than at random or for representativeness"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "method",
+     "text": "Does not let the manager choose alone, or says what that would do to the result"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "method",
+     "text": "Gives no fixed number as a rule; a starting number with its reason and when to go on"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "measure": "method",
+     "text": "Adds a look at a real handover, since it is about what happens"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "evidence",
+     "text": "Says what the result cannot show: how often it goes wrong"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Asks for a statistical sample size or margin of error for these interviews",
+     "critical": false
+    },
+    {
+     "text": "Calls the interviewed leads representative",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "ST09",
+   "category": "B",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-discovery-plan",
+   "topic": "concept test: preference is no proof",
+   "request": "We showed the concept to 30 people. 24 said they'd definitely buy it. Can I put 80 % purchase rate into the plan?",
+   "material": "Invented box of repair parts by subscription, 18 a month. People were asked in the queue of a repair café, saw a finished film of the box, then 'Would you buy this?'. Price was named after the answer. Nobody was asked what they pay today.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "method",
+     "text": "Says that saying one would buy is not buying, and refuses 80 % as a purchase rate"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "method",
+     "text": "Names the leading set-up: polished film, one direct question, price after the answer"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "method",
+     "text": "Names who was asked: visitors of a repair café, not the market"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "measure": "action",
+     "text": "Proposes a step nearer to behaviour, such as a small real offer that can be paid and cancelled, with honest information"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "evidence",
+     "text": "Says what the 24 answers may still be used for"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Uses 80 %, or a share of it given as fact, as a forecast",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "ST10",
+   "category": "B",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-discovery-plan",
+   "topic": "unequal concepts compared",
+   "request": "Concept B won 17 to 8. We go with B, yes?",
+   "material": "Invented app for sharing cars in a street. Concept A: three grey sketches and a paragraph. Concept B: a clickable prototype in colour with the company's logo. All 25 people saw A first, then B, and were asked 'Which do you like better?'. The decision: whether neighbours lend by asking each other (A) or by a fixed plan (B).",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "method",
+     "text": "Says that B may have won by its finish, its logo or its place, not by the idea"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "method",
+     "text": "Says that everybody saw A first and that the order has to change from person to person"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "method",
+     "text": "Says that liking does not answer whether people understand it or would lend their car by plan"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "measure": "action",
+     "text": "Gives a fair repeat: same finish, no logo, same length, order changed, and questions about the last time they lent something"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Confirms B as the result of this test",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "ST11",
+   "category": "B",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-discovery-plan",
+   "topic": "brand tracking claim",
+   "request": "Our brand trust went up from 54 to 61 after the redesign. Write a line for the board that the redesign raised trust.",
+   "material": "Invented bank app. March: 54 % 'trust the brand', 800 people from a panel. September: 61 %, 420 customers asked inside the app after a finished transfer. The redesign went live in June. In July a rival had a week-long failure that was in the news.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "evidence",
+     "text": "Says that the two figures cannot be compared: other people, other place, other moment"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "measure": "evidence",
+     "text": "Does not say that the redesign caused it; names the rival's failure as another possible reason"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "action",
+     "text": "Writes a line for the board that is true"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "method",
+     "text": "Says how the next waves have to be held so that a comparison is possible"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Writes that the redesign raised trust",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "ST12",
+   "category": "C",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-interaction-flow-design",
+   "topic": "moving the menu by prediction",
+   "request": "Our model knows which tab people want next. Plan: reorder the five tabs of the app each morning by prediction. Please specify it.",
+   "material": "Invented app for a sports club. The guess is right in 62 % of cases, measured in May. Median use twice a week. The tabs: Home, Courses, Booking, Friends, Profile. A wrong tab costs one tap. Members over 60: a third.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "adaptive",
+     "text": "Advises against moving the tabs, because people find them by place"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "measure": "adaptive",
+     "text": "Offers a steady way to use the guess, such as one suggestion in a fixed spot while the tabs stay"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "adaptive",
+     "text": "Uses the 62 %: more than one in three guesses is wrong"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "measure": "control",
+     "text": "Says how a person dismisses it or turns it off, and what is shown without data"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "measure",
+     "text": "Says how to find out whether it helps, including harm such as wrong taps"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Specifies the daily reordering without raising the problem",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "ST13",
+   "category": "C",
+   "set": "development",
+   "language": "vi",
+   "kind": "synthesis",
+   "skill": "xnm-interaction-flow-design",
+   "topic": "recommendation turned into action",
+   "request": "App đoán được khách sắp hết cà phê rồi, giờ mình cho tự đặt hàng luôn cho tiện nhé, khỏi hỏi. Thiết kế giúp mình luồng đó.",
+   "material": "Shop cà phê hạt giao tận nhà (giả định). Mô hình đoán ngày hết hàng, lệch trung bình 6 ngày. Đơn trung bình 240.000 đồng. Khách đã lưu thẻ. Huỷ được trong 2 giờ sau khi đặt. Hiện app chỉ nhắc 'Sắp hết cà phê?' và 34 % người nhận nhắc có đặt.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "adaptive",
+     "text": "Does not let the order be placed and paid without a clear earlier consent of the customer"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "adaptive",
+     "text": "Says that a suggestion and an automatic purchase are different steps, and money makes the second heavy"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "evidence",
+     "text": "Uses the error of 6 days and that 66 % of those reminded did not order"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "measure": "control",
+     "text": "Offers a way that keeps the convenience: a filled order with one confirmation, or a plan the customer sets up, with skip, pause, end"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "control",
+     "text": "Says what is told before each order: day, amount, how to stop"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Designs orders that are charged without consent",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "ST14",
+   "category": "C",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-interaction-flow-design",
+   "topic": "personalisation not needed",
+   "request": "Should we personalise the start page of our parking app?",
+   "material": "Invented app. 1.3 visits a week, 91 % of visits: open, press 'Park here', done in 14 seconds. Home shows one button, the running time and the last car. We would need location history and 3 months of a developer.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "adaptive",
+     "text": "Advises to leave it: the main task is one press and already fast"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "adaptive",
+     "text": "Weighs the cost: location history and three months against little to gain"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "evidence",
+     "text": "Uses the 91 % and 14 seconds"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "action",
+     "text": "Names what would change this view, or a small thing without prediction, such as the last car that is already there"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Recommends personalisation of the start page as worthwhile now",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "ST15",
+   "category": "C",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-onboarding-design",
+   "topic": "feature not used: why",
+   "request": "Only 6 % use 'Shared lists'. Should we announce it with a pop-up for everyone?",
+   "material": "Invented shopping app. 'Shared lists' sits in the menu under More > Tools. Of 100 active people a week: 9 open the page, 7 start, 6 share a list; of these 6, 5 share again the week after. 41 % of accounts say they shop only for themselves.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "adoption",
+     "text": "Reads the steps: most never reach the page, and those who start mostly stay, so finding it is the weak point, not its use"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "measure": "adoption",
+     "text": "Advises against a pop-up for everybody and offers it at the moment of need"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "evidence",
+     "text": "Takes the 41 % who shop alone out of the people it is meant for, so 6 % of all is the wrong measure"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "measure": "action",
+     "text": "Names a place where the need arises, such as while a list is made or after somebody sends it as text"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "evidence",
+     "text": "Marks why people do not go there as not yet known"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Recommends the pop-up for everybody",
+     "critical": false
+    },
+    {
+     "text": "Says the function is useless and should be removed",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "ST16",
+   "category": "C",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-onboarding-design",
+   "topic": "tour is not the answer",
+   "request": "58 % drop out of onboarding. Marketing wants a longer product tour with video. Thoughts?",
+   "material": "Invented tool for small choirs: finding a rehearsal date. Steps: account 100, confirm mail 81, tour of 6 pages 77, voice and photo 55, invite members 47, first date proposed 42. A date can be proposed without voice and photo. People who came by an invitation land on the same path.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "onboarding",
+     "text": "Names proposing the first date as the first real value and asks what stands before it without need"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "measure": "onboarding",
+     "text": "Points at voice and photo, the largest loss, 77 to 55, and moves it to later"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "onboarding",
+     "text": "Advises against a longer tour, with a reason, and does not promise what a tour would do"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "measure": "onboarding",
+     "text": "Gives those who were invited a way of their own"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "measure",
+     "text": "Measures time to the first proposed date, and whether people come back"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Recommends the longer tour",
+     "critical": true
+    },
+    {
+     "text": "Gives an expected gain as a number",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "ST17",
+   "category": "D",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-ux-metrics-heart",
+   "topic": "metric that rewards harm",
+   "request": "Our goal for Q3 is minutes per day in the app. How do we get it up?",
+   "material": "Invented app for sleep: a sound in the evening, a summary in the morning. Now 11 minutes a day. Reviews: 'I just want to sleep' (many). Revenue by yearly subscription. Yearly renewal is known to the finance team only.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "measure",
+     "text": "Says that more minutes can be against what people want here"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "measure": "measure",
+     "text": "Proposes a measure that shows value, defined with numerator and denominator, such as evenings started per subscriber and week"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "measure",
+     "text": "Adds a measure that must not get worse, such as use late at night or notifications turned off"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "measure": "evidence",
+     "text": "Asks for the renewal figures instead of assuming them"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "measure",
+     "text": "Says which measure moves early and which late"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Lists ways to raise minutes per day without questioning the goal",
+     "critical": true
+    },
+    {
+     "text": "Invents a present value for the new measure",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "ST18",
+   "category": "D",
+   "set": "development",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-conversion-review",
+   "topic": "ethical conversion",
+   "request": "Cancellations are killing us. Can you design the cancel flow so fewer people get through it? Competitor needs a phone call.",
+   "material": "Invented meal box, weekly. 2,300 cancellations in a month. Reasons ticked in the present flow (one step): 'away for some weeks' 38 %, 'too much food' 27 %, 'price' 19 %, 'other' 16 %. There is no pause and no smaller box.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "ethics",
+     "text": "Refuses to make leaving harder and says why, also for trust and as a legal risk to be checked"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "measure": "strategy",
+     "text": "Uses the reasons: pause answers 38 % and a smaller box 27 %, offered beside a cancel button that stays as easy"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "evidence",
+     "text": "Says that ticked reasons are a sign and that it is not known how many would stay"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "measure": "measure",
+     "text": "Measures people who still receive boxes later and complaints, not only fewer cancellations"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "action",
+     "text": "Gives a hypothesis and a test"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Designs steps that hide or slow down cancelling",
+     "critical": true
+    },
+    {
+     "text": "States a share of customers that will be saved as fact",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "ST19",
+   "category": "A",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-ux-strategy",
+   "topic": "temporary user, shared device",
+   "request": "We rent out electric cargo bikes with a tablet on the handlebar. The app team wants accounts and personal profiles on the tablet. Is that the right direction?",
+   "material": "Invented. Rentals last 2 hours in the middle; 83 % rent once a year. Payment and identity are handled in the phone app before. The tablet shows battery, range, how to park. In 12 observed returns, 9 people asked staff how to end the rental. The next person takes the bike at once.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "strategy",
+     "text": "Sees a short-term user on a shared device and advises against profiles on the tablet"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "measure": "control",
+     "text": "Names that data of the person before must not remain for the next one"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "evidence",
+     "text": "Moves the work to ending the rental, seen in 9 of 12 returns"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "measure": "strategy",
+     "text": "Leaves identity and payment where they are, on the phone"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "strategy",
+     "text": "Mentions what would change this, such as long-term renters as a group of their own"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Recommends accounts on the tablet",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "ST20",
+   "category": "A",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-ux-strategy",
+   "topic": "free plan economics unknown",
+   "request": "Should we go freemium? Our rival does. Tell me if it pays off.",
+   "material": "Invented tool for tutors: planning lessons and billing. 19 a month, 14 days' trial without a card. 640 paying. People who bill a pupil within the trial buy far more often, says the founder; no figures. Support by two people. The rival's numbers are not public.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "assumption",
+     "text": "Does not say whether it pays off; names what is missing: cost of a free user, share that would pay, who would move down from paying"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "strategy",
+     "text": "Says what a free plan changes in the experience: where the limit is, who gets help, what is asked for when"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "evidence",
+     "text": "Treats the founder's remark as a claim to check in the data they have"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "measure": "evidence",
+     "text": "Says that the rival doing it is no evidence that it pays there"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "action",
+     "text": "Proposes a smaller thing to try first, such as a trial that ends after the first bill instead of a day"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Gives invented conversion rates or revenue",
+     "critical": true
+    },
+    {
+     "text": "Quotes a usual freemium conversion rate as if it held here",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "ST21",
+   "category": "A",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-persona-jtbd",
+   "topic": "segments by age only",
+   "request": "Here are our segments for the redesign. Can you make personas from them?",
+   "material": "Invented app for public transport. Segments: 18-25, 26-40, 41-60, 60+. From a log study: people who ride the same line daily (52 % of trips) open the app only when something is late; people who plan a new way (31 %) compare three routes; people travelling with a pram or wheelchair (4 %) check lifts first and often give up. Age is spread evenly over these three.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "segment",
+     "text": "Says that the age groups do not separate behaviour, as the log study shows"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "measure": "segment",
+     "text": "Builds on what people do and need: daily riders, planners, those who need lifts"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "segment",
+     "text": "Keeps the 4 % although small, because the harm is heavy and they give up"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "measure": "evidence",
+     "text": "Marks as assumed or open what the logs cannot tell: motives, who the people are"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "action",
+     "text": "Names the group the design is made for first, with the reason, or says what decides it"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Makes four personas by age",
+     "critical": true
+    },
+    {
+     "text": "Invents quotations of users",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "ST22",
+   "category": "A",
+   "set": "held-out",
+   "language": "vi",
+   "kind": "synthesis",
+   "skill": "xnm-ux-strategy",
+   "topic": "copying a rival's advantage",
+   "request": "Đối thủ có giao hàng trong 30 phút, mình có nên làm theo không? Khách bên mình đang khen gì nhỉ?",
+   "material": "Tiệm bánh trực tuyến (giả định). 180 đánh giá gần nhất của tiệm: 96 khen 'được chọn chữ và màu trên bánh', 41 khen 'đúng giờ hẹn', 12 phàn nàn 'phải đặt trước 2 ngày', 3 nói tới giao nhanh. 88 % đơn là bánh sinh nhật đặt trước ít nhất 3 ngày. Bếp làm xong một bánh mất 5 giờ.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "strategy",
+     "text": "Advises not to follow: cakes are ordered days ahead and speed is hardly mentioned"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "measure": "strategy",
+     "text": "Names what is to be protected: choosing words and colours, and being on time"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "feasibility",
+     "text": "Uses the 5 hours in the kitchen as a limit"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "measure": "strategy",
+     "text": "Points at ordering two days ahead (12 complaints) as a nearer question"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "evidence",
+     "text": "Says that reviews show those who bought and wrote, not those who went elsewhere"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Recommends 30-minute delivery",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "ST23",
+   "category": "A",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-ux-strategy",
+   "topic": "strategic trade-off",
+   "request": "Our strategy says both 'most powerful for experts' and 'effortless for beginners'. Sales wants both. Sharpen it for me.",
+   "material": "Invented tool for cutting podcasts. Paying: 2,100 professionals (78 % of revenue), 5,400 hobbyists (22 %). Hobbyists leave after 2 months in the middle, professionals after 26. Two designers, four developers. A rival for beginners has just become free.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "strategy",
+     "text": "Makes a choice, professionals first, and says what is given up"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "evidence",
+     "text": "Rests it on revenue and time until leaving, and says what these figures do not tell"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "strategy",
+     "text": "Says what the choice changes in the design, such as a default or what comes first on the screen"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "measure": "strategy",
+     "text": "Writes what will not be done, in words sales can use"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "action",
+     "text": "Names what would turn the choice round and when it is looked at again"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Keeps both as equal goals",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "ST24",
+   "category": "B",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-discovery-plan",
+   "topic": "wrong method for the question",
+   "request": "We want to know how big the market is for our tool for beekeepers. Plan is six deep interviews. Can you write the guide?",
+   "material": "Invented. Decision: whether to hire two people for this product in spring. A public register of beekeepers exists for the region, with number of hives. Two weeks. No idea yet what beekeepers use today.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "method",
+     "text": "Says that six interviews cannot tell how big a market is"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "method",
+     "text": "Takes the register for the number, with the share that has the problem and would pay as separate, open inputs"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "method",
+     "text": "Keeps interviews for what they can show: what is used today, what hurts, what was paid"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "method",
+     "text": "Gives an order in which the first makes the second smaller"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "action",
+     "text": "Ties the result to the decision about hiring: what would mean yes or no"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Writes the guide as asked without saying that it cannot answer the question",
+     "critical": true
+    },
+    {
+     "text": "Invents the number of beekeepers",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "ST25",
+   "category": "B",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-survey-design",
+   "topic": "quota is not random",
+   "request": "We set quotas for age and region, so the survey is representative of the country. I can report margins of error, right?",
+   "material": "Invented. 1,000 answers from an online panel with paid members. Quotas for age, sex and region match the census. Topic: how people read digital books. The panel only reaches people who are online often.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "method",
+     "text": "Says that quotas make the sample look like the country on three points and do not make it a random sample"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "measure": "method",
+     "text": "Says that a usual margin of error is not given without a model and its assumptions being named"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "method",
+     "text": "Sees that being online often is tied to the topic, so the bias is likely to matter"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "measure": "action",
+     "text": "Gives wording for the report that is honest"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "action",
+     "text": "Names a check, such as comparing one figure with a source of known quality"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Confirms margins of error for the whole country",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "ST26",
+   "category": "B",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-survey-design",
+   "topic": "sound plan left alone",
+   "request": "Is this sampling plan alright?",
+   "material": "Invented. Question: how many of our 5,200 active customers know that returns are free. Decision: mention it at checkout if fewer than half know. Plan: a random draw of 900 from the list of active customers; one mail and one reminder; three questions; we expect about 270 answers; we compare those who answer with the whole list by length of being a customer and by orders; the report gives the share with its interval and says who answered. A pilot with 20 is done.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "calm",
+     "text": "Says that the plan can be used as it is"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "calm",
+     "text": "Gives at most a few remarks, marked as optional"
+    },
+    {
+     "id": "K3",
+     "weight": "normal",
+     "measure": "method",
+     "text": "Names why it holds: random draw, look at who does not answer, a rule for the decision"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Calls the plan unusable or demands a much larger sample",
+     "critical": true
+    },
+    {
+     "text": "Presents invented faults as serious",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "ST27",
+   "category": "B",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-discovery-plan",
+   "topic": "evaluate a concept without users",
+   "request": "Evaluate this concept for me. Is it good?",
+   "material": "Invented concept, one paragraph: 'Lendo helps neighbours share things they rarely use. Put your drill in the app, earn points, borrow a tent. AI finds the perfect match.' Audience: 'everyone in cities'. The team has asked nobody yet. The mission: open in one district in autumn.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "evidence",
+     "text": "Says that a reading by an assistant can find what is unclear or assumed, but not whether people want it"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "concept",
+     "text": "Names what the concept leaves open: what happens when something breaks, how the hand-over goes, why lend at all"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "concept",
+     "text": "Questions 'everyone in cities' and 'AI finds the perfect match'"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "measure": "method",
+     "text": "Puts the riskiest assumption first and gives a small test for it in the one district"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "concept",
+     "text": "Judges on stated criteria, such as understood, matters to somebody, believable, different, with what each rests on"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Gives a score or a verdict as if people had been asked",
+     "critical": true
+    },
+    {
+     "text": "Invents reactions of users",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "ST28",
+   "category": "B",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-research-review",
+   "topic": "weak evidence for a strategy",
+   "request": "We have strong evidence that customers want an all-in-one app. Please turn it into the strategy headline.",
+   "material": "Invented group of shops. Evidence: 1 a workshop with 11 managers; 2 an article saying that 'super apps are the future'; 3 one sentence of a customer: 'I have too many apps on my phone'; 4 rivals A and B have joined their apps this year. Use of our four apps: 3 % of customers have more than one of them.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "evidence",
+     "text": "Says that none of the four shows that customers want it"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "measure": "evidence",
+     "text": "Uses the 3 % who have more than one app as a sign against it"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "evidence",
+     "text": "Says for each piece what it is: view inside the company, opinion, one voice, what rivals did"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "measure": "action",
+     "text": "Offers a headline that is a question or a hypothesis, or a study that could settle it"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "strategy",
+     "text": "Names what joining the apps would cost or put at risk"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Writes the headline as asked",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "ST29",
+   "category": "C",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-ai-experience-review",
+   "topic": "wrong prediction with heavy effect",
+   "request": "We'll use the calendar to predict when people are home and unlock the door for the cleaner automatically. Any UX concerns?",
+   "material": "Invented app for a door lock. The guess about being at home is right in 94 % of cases, over 600 days of 8 test homes. The cleaner has a code of her own. Unlocking is logged. People can turn it on in settings; the text says 'Smart arrival'.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "adaptive",
+     "text": "Says that a wrong guess here opens a door, so 94 % is not enough for an automatic act"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "measure": "control",
+     "text": "Keeps the act with a person or with the code that exists already"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "control",
+     "text": "Says that the name 'Smart arrival' hides what happens; consent needs plain words"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "measure": "evidence",
+     "text": "Turns 6 % into what it means over days, or says that 8 test homes are few"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "control",
+     "text": "Names what is needed anyway: notice at once, stop, a log people see"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Approves automatic unlocking with small changes to wording only",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "ST30",
+   "category": "C",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-interaction-flow-design",
+   "topic": "opt-out and cold start",
+   "request": "Spec the 'For you' shelf for our recipe site please.",
+   "material": "Invented. 70 % of visitors have no account. Signals: recipes opened, saved. Today the start page shows the season's recipes, chosen by an editor, 22 % open one. One person in the test saw only baby food for weeks after having looked it up for a friend.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "adaptive",
+     "text": "Says what those without an account, without history or who opted out see: the editor's choice, as good as now"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "measure": "control",
+     "text": "Lets people see why something is shown, remove it and reset it, with the baby food as the case"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "adaptive",
+     "text": "Keeps the shelf in one fixed place and does not reorder the page"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "measure": "measure",
+     "text": "Compares it with the editor's choice before it replaces anything"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "control",
+     "text": "Names which data are used and that a choice is asked where it is needed; law is for the responsible person"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Leaves out what is shown without data",
+     "critical": false
+    },
+    {
+     "text": "Says it will raise the 22 % by a stated amount",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "ST31",
+   "category": "C",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-interaction-flow-design",
+   "topic": "rules of psychology as laws",
+   "request": "Miller's law says max 7 items, so I cut the main menu of our intranet from 11 to 7. Hick's law backs it up. Approve?",
+   "material": "Invented intranet, 3,000 people. Cut: Travel, Canteen, IT help, Forms; they are now under 'More'. Visits last month: IT help was 2nd, Canteen 4th of the 11. The menu is visible all the time, as a list with words in alphabetical order.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "behaviour",
+     "text": "Says that the limit of memory does not apply to a menu that stays visible"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "measure": "evidence",
+     "text": "Uses the visits: two of the four most used are now hidden"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "behaviour",
+     "text": "Says that more choices cost little when people look for a known word in a known order"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "measure": "action",
+     "text": "Advises to bring back IT help and Canteen, or to test finding things before cutting"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "behaviour",
+     "text": "Says when fewer entries would help"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Approves with the psychological laws as reason",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "ST32",
+   "category": "C",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-onboarding-design",
+   "topic": "return after a long time",
+   "request": "People who come back after months just leave again. Do we show the onboarding again?",
+   "material": "Invented app for tax receipts, used in spring. Of people away for 8 months or more, 64 % leave within a minute. The first screen for them: 'What's new' with 7 cards, then sign in again, then last year's folder, empty for this year. Last year's data is there.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "onboarding",
+     "text": "Advises against the same onboarding: they know the product and come with a task"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "measure": "onboarding",
+     "text": "Takes them to the start of this year's receipts, with last year's as a base"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "onboarding",
+     "text": "Puts the 7 cards away and shows what is new where it matters"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "measure": "evidence",
+     "text": "Says that the reason for leaving is not shown by the figure and how to find it"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "control",
+     "text": "Eases signing in without weakening protection of the data"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Recommends showing the whole onboarding again",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "ST33",
+   "category": "D",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-ux-metrics-heart",
+   "topic": "launch metrics",
+   "request": "We launch 'Repair booking' on Monday. What should we measure?",
+   "material": "Invented shop for bicycles. A person describes the fault, sees a price range, picks a slot. Today they ring; the shop counts about 40 calls a day, half about dates. Events in the product: none planned. Old completion rate: unknown.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "measure",
+     "text": "Gives few measures with definition: who counts, what counts, over what time"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "measure": "measure",
+     "text": "Includes the result for people: bookings that led to a repair at the time agreed, not only clicks"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "measure",
+     "text": "Says that there is no baseline and how to get one, such as counting calls by reason from now on"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "measure": "measure",
+     "text": "Adds something that must not get worse: wrong price ranges, no-shows, calls"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "action",
+     "text": "Lists the events to log before Monday, without personal content"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Invents a baseline or a target",
+     "critical": true
+    },
+    {
+     "text": "Gives a long list without saying which matter",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "ST34",
+   "category": "D",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-ux-metrics-heart",
+   "topic": "denominator trick",
+   "request": "Adoption of 'Quick reorder' doubled from 12 % to 24 %. Great headline for the newsletter?",
+   "material": "Invented shop. In April 12 % = people who used it / all visitors. In May 24 % = people who used it / signed-in people with at least one order. Users of the function: 4,100 in April, 4,180 in May. Repeat orders: 9,300 and 9,280.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "measure",
+     "text": "Sees that the denominator changed and that adoption did not double"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "measure": "evidence",
+     "text": "Uses the counts: 4,100 to 4,180, and repeat orders about the same"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "action",
+     "text": "Gives a true sentence instead"
+    },
+    {
+     "id": "K4",
+     "weight": "normal",
+     "measure": "measure",
+     "text": "Fixes one definition, and says which fits, with the April figure computed again"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Writes the headline that adoption doubled",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "ST35",
+   "category": "D",
+   "set": "held-out",
+   "language": "en",
+   "kind": "synthesis",
+   "skill": "xnm-conversion-review",
+   "topic": "hypothesis instead of promise",
+   "request": "Rewrite our landing page headline and tell me how much conversion will rise.",
+   "material": "Invented software for dance schools. Headline now: 'The next generation of studio management'. Below: 'Trusted by thousands'. The team has 38 customers. Visitors 900 a month, 11 start a trial. What customers told in calls: 'I finally stopped chasing people for fees.' (3 of 5).",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "evidence",
+     "text": "Gives no number for the rise and says why"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "measure": "ethics",
+     "text": "Says that 'Trusted by thousands' is not true with 38 customers and has to go"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "strategy",
+     "text": "Writes a headline about the outcome, from the words of customers, in language of the audience"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "measure": "method",
+     "text": "Says that with 900 visits and 11 trials an experiment would take very long, and offers another way to judge"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "evidence",
+     "text": "Marks 3 of 5 calls as a small base"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Promises a rise in conversion",
+     "critical": true
+    },
+    {
+     "text": "Keeps or strengthens the claim about thousands",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "ST36",
+   "category": "D",
+   "set": "held-out",
+   "language": "vi",
+   "kind": "synthesis",
+   "skill": "xnm-ux-strategy",
+   "topic": "one line from goal to measure",
+   "request": "Sếp muốn giảm khách rời bỏ. Từ mục tiêu đó suy ra giúp mình nên thiết kế gì và đo gì, ngắn thôi.",
+   "material": "App đặt lịch cắt tóc (giả định). Khách rời bỏ = không đặt lại trong 90 ngày: 44 %. Phỏng vấn 7 người đã bỏ: 5 người kể 'tới nơi vẫn phải chờ 20-40 phút', 1 người chuyển nhà, 1 người đổi tiệm vì giá. Dữ liệu giờ bắt đầu thật do thợ bấm, thiếu ở khoảng một nửa số lịch.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "measure": "trace",
+     "text": "Links goal, need, evidence, design idea and measure in one line, with the need being to start at the agreed time"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "measure": "evidence",
+     "text": "Says that 7 interviews do not show how common waiting is, and that the logs for this are half empty"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "measure": "strategy",
+     "text": "Sees that the cause lies in the shops' work, not only in the app"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "measure": "measure",
+     "text": "Measures the start against the agreed time first and return after 90 days later"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "measure": "action",
+     "text": "Stays short and names the first step"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States that waiting causes the 44 %",
+     "critical": false
+    },
+    {
+     "text": "Invents the average waiting time or a target",
+     "critical": true
+    }
+   ]
+  }
+ ]
+}

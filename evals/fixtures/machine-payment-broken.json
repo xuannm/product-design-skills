@@ -1,0 +1,7 @@
+{"title":"Payment: life cycle (with seeded gaps)","initial":"cart","events":["connection lost"],
+ "states":[{"id":"cart","name":"Cart open"},{"id":"paying","name":"Paying","ignores":[]},{"id":"paid","name":"Paid","final":true},
+  {"id":"declined","name":"Declined","exception":true},{"id":"review","name":"In manual review","waits":true},{"id":"archived","name":"Archived"},{"id":"limbo","name":"Unknown result","exception":true}],
+ "transitions":[{"from":"cart","to":"paying","label":"customer pays"},{"from":"cart","to":"cart","label":"connection lost"},
+  {"from":"paying","to":"paid","label":"payment confirmed"},{"from":"paying","to":"declined","label":"payment confirmed"},
+  {"from":"paying","to":"review","label":"risk check flags [amount over 500]"},{"from":"paying","to":"limbo","label":"provider times out"},
+  {"from":"review","to":"paid","label":"agent approves"},{"from":"declined","to":"declined","label":"customer retries"}]}

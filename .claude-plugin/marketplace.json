@@ -1,0 +1,40 @@
+{
+  "name": "product-design-skills",
+  "description": "AI agent skills for the whole product design process: research, strategy, design, UX writing, specification and review.",
+  "owner": {
+    "name": "xuannm",
+    "url": "https://github.com/xuannm"
+  },
+  "plugins": [
+    {
+      "name": "xnm-product-design",
+      "source": "./plugins/process/xnm-product-design",
+      "description": "XNM Design: Skills for the whole product design process, in any industry: research, strategy, business analysis, UX and interaction design, interface and visual design, design systems, product texts, specification, handover and review, with prototypes, work in Figma and checks in a browser. Say what you need in your own words and the fitting skill is chosen. Knowledge of fintech, e-commerce, health, SaaS, privacy and legal risks is included and used only when the request calls for it.",
+      "author": {
+        "name": "xuannm"
+      },
+      "license": "CC-BY-ND-4.0"
+    }
+  ],
+  "metadata": {
+    "description": "AI agent skills for the end-to-end product design process: research, strategy, design, spec and review. The general skills work in any industry; industry knowledge (fintech, e-commerce, health, SaaS / B2B) and cross-cutting topics (data privacy, legal) plug in through separate plugins."
+  },
+  "renames": {
+    "xnm-analysis": "xnm-product-design",
+    "xnm-design": "xnm-product-design",
+    "xnm-design-system": "xnm-product-design",
+    "xnm-ecommerce": "xnm-product-design",
+    "xnm-fintech": "xnm-product-design",
+    "xnm-health": "xnm-product-design",
+    "xnm-interaction": "xnm-product-design",
+    "xnm-legal": "xnm-product-design",
+    "xnm-privacy": "xnm-product-design",
+    "xnm-research": "xnm-product-design",
+    "xnm-review": "xnm-product-design",
+    "xnm-saas": "xnm-product-design",
+    "xnm-spec": "xnm-product-design",
+    "xnm-strategy": "xnm-product-design",
+    "xnm-ui": "xnm-product-design",
+    "xnm-ux-writing": "xnm-product-design"
+  }
+}

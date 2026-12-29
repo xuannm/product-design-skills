@@ -1,0 +1,1 @@
+The table is the Excel file, the notes are the CSV. The residents' council meets on 11 January and gets the table a few days before. The property manager pays for the thing and has already told me on the phone that a chat has to be in it, and the caretaker really wants the list of who has read what. Please save it as a new file next to the old one.

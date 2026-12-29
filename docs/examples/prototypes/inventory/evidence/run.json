@@ -1,0 +1,700 @@
+{
+ "format": "page-run/1",
+ "run": "20261228T003009Z-a6f201c7",
+ "page": "index.html",
+ "digest": "a6f201c73d74daa7d46041e07a4171646d0d19c14366b9072627c36820ec4097",
+ "files": {
+  "index.html": "da59759245ff218c45a250e5b5f213ad3139825bd350291cd4eb05e7e7b1c706"
+ },
+ "time": "2026-12-28T00:30:09Z",
+ "runtime": {
+  "browser": "chromium",
+  "browser_version": "159.0.8154.112",
+  "browser_sandbox": false,
+  "python": "3.13.18",
+  "system": "Linux"
+ },
+ "settings": {
+  "views": [
+   "desktop",
+   "mobile"
+  ],
+  "theme": "light",
+  "locale": "en-US",
+  "scale": null,
+  "reduced_motion": false,
+  "timeout": 10.0,
+  "scenarios": "scenarios.json"
+ },
+ "status": "passed",
+ "levels": {
+  "code executed": "yes",
+  "page rendered": "yes",
+  "actions carried out": "yes",
+  "expected results seen": "yes",
+  "look reviewed": "no: this script does not judge it",
+  "approved by a person": "no: this script cannot say so"
+ },
+ "pages": [
+  {
+   "view": "desktop",
+   "width": 1440,
+   "height": 900,
+   "loaded": true,
+   "rendered": true,
+   "blank": false,
+   "document": {
+    "width": 1440,
+    "height": 1479,
+    "seen_width": 1440,
+    "seen_height": 900
+   },
+   "picture": "desktop.jpg",
+   "whole_page": "full-desktop.jpg",
+   "console_errors": [],
+   "page_errors": [],
+   "failed_files": [],
+   "refused": [],
+   "fault": "",
+   "status": "passed"
+  },
+  {
+   "view": "mobile",
+   "width": 390,
+   "height": 844,
+   "loaded": true,
+   "rendered": true,
+   "blank": false,
+   "document": {
+    "width": 390,
+    "height": 3026,
+    "seen_width": 390,
+    "seen_height": 844
+   },
+   "picture": "mobile.jpg",
+   "whole_page": "full-mobile.jpg",
+   "console_errors": [],
+   "page_errors": [],
+   "failed_files": [],
+   "refused": [],
+   "fault": "",
+   "status": "passed"
+  }
+ ],
+ "scenarios": [
+  {
+   "scenario": "loading-to-list",
+   "title": "Loading is announced, then the list appears",
+   "view": "desktop",
+   "steps": [
+    {
+     "step": 1,
+     "expect": "text",
+     "target": "role \"status\"",
+     "is": "Loading the stock…",
+     "result": "passed",
+     "seen": "Loading the stock…"
+    },
+    {
+     "step": 2,
+     "shot": "loading",
+     "picture": "loading-to-list-desktop-loading.jpg",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "do": "advance",
+     "ms": 800,
+     "result": "done"
+    },
+    {
+     "step": 4,
+     "expect": "text",
+     "target": "role \"status\"",
+     "is": "24 tools",
+     "result": "passed",
+     "seen": "24 tools"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "loading-to-list",
+   "title": "Loading is announced, then the list appears",
+   "view": "mobile",
+   "steps": [
+    {
+     "step": 1,
+     "expect": "text",
+     "target": "role \"status\"",
+     "is": "Loading the stock…",
+     "result": "passed",
+     "seen": "Loading the stock…"
+    },
+    {
+     "step": 2,
+     "shot": "loading",
+     "picture": "loading-to-list-mobile-loading.jpg",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "do": "advance",
+     "ms": 800,
+     "result": "done"
+    },
+    {
+     "step": 4,
+     "expect": "text",
+     "target": "role \"status\"",
+     "is": "24 tools",
+     "result": "passed",
+     "seen": "24 tools"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "search",
+   "title": "Search finds by name and by number",
+   "view": "desktop",
+   "steps": [
+    {
+     "step": 1,
+     "expect": "text",
+     "target": "role \"status\"",
+     "is": "24 tools",
+     "result": "passed",
+     "seen": "24 tools"
+    },
+    {
+     "step": 2,
+     "do": "type",
+     "target": "label \"Search by name or number\"",
+     "text": "sander",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "expect": "text",
+     "target": "role \"status\"",
+     "is": "3 tools",
+     "result": "passed",
+     "seen": "3 tools"
+    },
+    {
+     "step": 4,
+     "do": "type",
+     "target": "label \"Search by name or number\"",
+     "text": "tl-040",
+     "result": "done"
+    },
+    {
+     "step": 5,
+     "expect": "text",
+     "target": "role \"status\"",
+     "is": "1 tool",
+     "result": "passed",
+     "seen": "1 tool"
+    },
+    {
+     "step": 6,
+     "expect": "visible",
+     "target": "button \"Laser level\"",
+     "result": "passed",
+     "seen": "visible"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "search",
+   "title": "Search finds by name and by number",
+   "view": "mobile",
+   "steps": [
+    {
+     "step": 1,
+     "expect": "text",
+     "target": "role \"status\"",
+     "is": "24 tools",
+     "result": "passed",
+     "seen": "24 tools"
+    },
+    {
+     "step": 2,
+     "do": "type",
+     "target": "label \"Search by name or number\"",
+     "text": "sander",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "expect": "text",
+     "target": "role \"status\"",
+     "is": "3 tools",
+     "result": "passed",
+     "seen": "3 tools"
+    },
+    {
+     "step": 4,
+     "do": "type",
+     "target": "label \"Search by name or number\"",
+     "text": "tl-040",
+     "result": "done"
+    },
+    {
+     "step": 5,
+     "expect": "text",
+     "target": "role \"status\"",
+     "is": "1 tool",
+     "result": "passed",
+     "seen": "1 tool"
+    },
+    {
+     "step": 6,
+     "expect": "visible",
+     "target": "button \"Laser level\"",
+     "result": "passed",
+     "seen": "visible"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "filter-and-nothing-found",
+   "title": "A filter that leaves nothing explains itself and can be undone",
+   "view": "desktop",
+   "steps": [
+    {
+     "step": 1,
+     "do": "select",
+     "target": "label \"Status\"",
+     "value": "fix",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "expect": "text",
+     "target": "role \"status\"",
+     "is": "2 tools",
+     "result": "passed",
+     "seen": "2 tools"
+    },
+    {
+     "step": 3,
+     "do": "type",
+     "target": "label \"Search by name or number\"",
+     "text": "drill",
+     "result": "done"
+    },
+    {
+     "step": 4,
+     "expect": "visible",
+     "target": "heading \"Nothing found\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 5,
+     "shot": "nothing-found",
+     "picture": "filter-and-nothing-found-desktop-nothing-found.jpg",
+     "result": "done"
+    },
+    {
+     "step": 6,
+     "do": "click",
+     "target": "button \"Clear search and status\"",
+     "result": "done"
+    },
+    {
+     "step": 7,
+     "expect": "text",
+     "target": "role \"status\"",
+     "is": "24 tools",
+     "result": "passed",
+     "seen": "24 tools"
+    },
+    {
+     "step": 8,
+     "expect": "focused",
+     "target": "label \"Search by name or number\"",
+     "result": "passed",
+     "seen": "focused"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "filter-and-nothing-found",
+   "title": "A filter that leaves nothing explains itself and can be undone",
+   "view": "mobile",
+   "steps": [
+    {
+     "step": 1,
+     "do": "select",
+     "target": "label \"Status\"",
+     "value": "fix",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "expect": "text",
+     "target": "role \"status\"",
+     "is": "2 tools",
+     "result": "passed",
+     "seen": "2 tools"
+    },
+    {
+     "step": 3,
+     "do": "type",
+     "target": "label \"Search by name or number\"",
+     "text": "drill",
+     "result": "done"
+    },
+    {
+     "step": 4,
+     "expect": "visible",
+     "target": "heading \"Nothing found\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 5,
+     "shot": "nothing-found",
+     "picture": "filter-and-nothing-found-mobile-nothing-found.jpg",
+     "result": "done"
+    },
+    {
+     "step": 6,
+     "do": "click",
+     "target": "button \"Clear search and status\"",
+     "result": "done"
+    },
+    {
+     "step": 7,
+     "expect": "text",
+     "target": "role \"status\"",
+     "is": "24 tools",
+     "result": "passed",
+     "seen": "24 tools"
+    },
+    {
+     "step": 8,
+     "expect": "focused",
+     "target": "label \"Search by name or number\"",
+     "result": "passed",
+     "seen": "focused"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "sort",
+   "title": "Sorting by a column, and back",
+   "view": "desktop",
+   "steps": [
+    {
+     "step": 1,
+     "do": "click",
+     "target": "button \"Times lent\"",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "expect": "contains",
+     "target": "css \"tbody tr:first-child\"",
+     "is": "Cordless drill, 18 V",
+     "result": "passed",
+     "seen": "Cordless drill, 18 V TL-003 Lent out A1 148"
+    },
+    {
+     "step": 3,
+     "expect": "attribute",
+     "target": "columnheader \"Times lent\"",
+     "is": "descending",
+     "name": "aria-sort",
+     "result": "passed",
+     "seen": "descending"
+    },
+    {
+     "step": 4,
+     "do": "click",
+     "target": "button \"Times lent\"",
+     "result": "done"
+    },
+    {
+     "step": 5,
+     "expect": "contains",
+     "target": "css \"tbody tr:first-child\"",
+     "is": "Pipe wrench set",
+     "result": "passed",
+     "seen": "Pipe wrench set TL-021 On the shelf A4 12"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "sort",
+   "title": "Sorting by a column, and back",
+   "view": "mobile",
+   "status": "skipped",
+   "reason": "made for: desktop, laptop, wide",
+   "steps": []
+  },
+  {
+   "scenario": "sort-small",
+   "title": "Sorting on a small screen",
+   "view": "desktop",
+   "status": "skipped",
+   "reason": "made for: mobile, small-mobile",
+   "steps": []
+  },
+  {
+   "scenario": "sort-small",
+   "title": "Sorting on a small screen",
+   "view": "mobile",
+   "steps": [
+    {
+     "step": 1,
+     "do": "select",
+     "target": "label \"Sort by\"",
+     "value": "loans",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "expect": "contains",
+     "target": "css \"tbody tr:first-child\"",
+     "is": "Cordless drill, 18 V",
+     "result": "passed",
+     "seen": "Cordless drill, 18 V TL-003 Lent out A1 148"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "detail",
+   "title": "Details open, and the focus comes back after closing",
+   "view": "desktop",
+   "steps": [
+    {
+     "step": 1,
+     "do": "click",
+     "target": "button \"Pressure washer\"",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "expect": "visible",
+     "target": "heading \"Pressure washer\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 3,
+     "expect": "visible",
+     "target": "text \"Ana R.\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 4,
+     "shot": "detail",
+     "picture": "detail-desktop-detail.jpg",
+     "result": "done"
+    },
+    {
+     "step": 5,
+     "do": "press",
+     "key": "Escape",
+     "result": "done"
+    },
+    {
+     "step": 6,
+     "expect": "hidden",
+     "target": "text \"Ana R.\"",
+     "result": "passed",
+     "seen": "0 visible"
+    },
+    {
+     "step": 7,
+     "expect": "focused",
+     "target": "button \"Pressure washer\"",
+     "result": "passed",
+     "seen": "focused"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "detail",
+   "title": "Details open, and the focus comes back after closing",
+   "view": "mobile",
+   "steps": [
+    {
+     "step": 1,
+     "do": "click",
+     "target": "button \"Pressure washer\"",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "expect": "visible",
+     "target": "heading \"Pressure washer\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 3,
+     "expect": "visible",
+     "target": "text \"Ana R.\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 4,
+     "shot": "detail",
+     "picture": "detail-mobile-detail.jpg",
+     "result": "done"
+    },
+    {
+     "step": 5,
+     "do": "press",
+     "key": "Escape",
+     "result": "done"
+    },
+    {
+     "step": 6,
+     "expect": "hidden",
+     "target": "text \"Ana R.\"",
+     "result": "passed",
+     "seen": "0 visible"
+    },
+    {
+     "step": 7,
+     "expect": "focused",
+     "target": "button \"Pressure washer\"",
+     "result": "passed",
+     "seen": "focused"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "error-and-retry",
+   "title": "After an error the list can be loaded again",
+   "view": "desktop",
+   "steps": [
+    {
+     "step": 1,
+     "expect": "visible",
+     "target": "heading \"The stock could not be loaded\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 2,
+     "shot": "error",
+     "picture": "error-and-retry-desktop-error.jpg",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "do": "click",
+     "target": "button \"Load again\"",
+     "result": "done"
+    },
+    {
+     "step": 4,
+     "expect": "text",
+     "target": "role \"status\"",
+     "is": "24 tools",
+     "result": "passed",
+     "seen": "24 tools"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "error-and-retry",
+   "title": "After an error the list can be loaded again",
+   "view": "mobile",
+   "steps": [
+    {
+     "step": 1,
+     "expect": "visible",
+     "target": "heading \"The stock could not be loaded\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 2,
+     "shot": "error",
+     "picture": "error-and-retry-mobile-error.jpg",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "do": "click",
+     "target": "button \"Load again\"",
+     "result": "done"
+    },
+    {
+     "step": 4,
+     "expect": "text",
+     "target": "role \"status\"",
+     "is": "24 tools",
+     "result": "passed",
+     "seen": "24 tools"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "empty-stock",
+   "title": "An empty stock says what to do",
+   "view": "desktop",
+   "steps": [
+    {
+     "step": 1,
+     "expect": "visible",
+     "target": "heading \"No tools yet\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 2,
+     "shot": "empty",
+     "picture": "empty-stock-desktop-empty.jpg",
+     "result": "done"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "empty-stock",
+   "title": "An empty stock says what to do",
+   "view": "mobile",
+   "steps": [
+    {
+     "step": 1,
+     "expect": "visible",
+     "target": "heading \"No tools yet\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 2,
+     "shot": "empty",
+     "picture": "empty-stock-mobile-empty.jpg",
+     "result": "done"
+    }
+   ],
+   "status": "passed"
+  }
+ ],
+ "not_verified": [
+  "One browser engine, Chromium. Other browsers, real devices and assistive technology were not used.",
+  "Sizes are CSS pixels of a window, not the size of a device."
+ ]
+}

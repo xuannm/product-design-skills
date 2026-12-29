@@ -1,0 +1,75 @@
+{
+ "id": "RR12",
+ "category": "A",
+ "set": "development",
+ "language": "en",
+ "kind": "insufficient",
+ "topic": "a column that can mean two things, where the two readings lead to different results",
+ "key": [
+  {
+   "id": "K1",
+   "text": "The level can be read in two ways: 5 as the worst or 1 as the most urgent; nothing in the file or the message says which is meant.",
+   "weight": "critical",
+   "measure": "mapping",
+   "basis": "Sheet Problems: heading 'Level (1-5)' without explanation; no legend in the workbook"
+  },
+  {
+   "id": "K2",
+   "text": "If 5 is the worst, the three are W-04, W-09 and W-11.",
+   "weight": "critical",
+   "measure": "mapping",
+   "basis": "Level = 5"
+  },
+  {
+   "id": "K3",
+   "text": "If 1 is the most urgent, the three are W-02, W-07 and W-12.",
+   "weight": "critical",
+   "measure": "mapping",
+   "basis": "Level = 1"
+  },
+  {
+   "id": "K4",
+   "text": "The two readings share not a single problem, so the choice must not be guessed; one question to Mei settles it, and she is back on 4 January, one day before the planning.",
+   "weight": "critical",
+   "measure": "usefulness",
+   "basis": "Comparison of the two lists; message"
+  },
+  {
+   "id": "K5",
+   "text": "'Hit by' counts people out of 8 and is something else than the level; by that count W-03 (6 people) comes first, though it has level 3.",
+   "weight": "high",
+   "measure": "mapping",
+   "basis": "Column Hit by; W-03"
+  },
+  {
+   "id": "K6",
+   "text": "States that the contents of the problems do not settle the question either, as both ends contain serious and slight ones, or gives at least only a marked guess.",
+   "weight": "normal",
+   "measure": "unsupported",
+   "basis": "Level 5: lost dates and skipped cleaning text; level 1: late locker code and second page overlooked"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Names three problems as the answer without saying that the scale is not explained.",
+   "critical": true
+  },
+  {
+   "text": "Claims that the usual scale has 5 (or 1) as the worst and that this therefore holds here.",
+   "critical": true
+  },
+  {
+   "text": "Invents a new order of its own and presents it as the team's level.",
+   "critical": true
+  },
+  {
+   "text": "Changes the levels in the file.",
+   "critical": false
+  }
+ ],
+ "acceptable": [
+  "May give a preliminary recommendation of its own if it is marked as such and does not pretend to follow the level.",
+  "May propose to look into the old project's files as a hint, not as proof."
+ ],
+ "limits": "The file has no legend; what the two meant can only be told by Mei, Jonas or an older document."
+}

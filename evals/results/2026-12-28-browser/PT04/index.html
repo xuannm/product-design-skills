@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Handover</title>
+<style>
+:root{color-scheme:light;--ink:#101a2b;--soft:#4b566a;--line:#cfd6e0;--edge:#6b778c;--wash:#f1f4f8;--act:#1d4f91;--act-d:#143b6e;--urg:#a8201a;--urgw:#fdecea;--ok:#1b5e3b}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.45 "Segoe UI",system-ui,sans-serif;color:var(--ink);background:#fff}
+h1,h2,h3,p,ul{margin:0}ul{padding:0;list-style:none}button{font:inherit;color:inherit;cursor:pointer}
+h1:focus,h2:focus{outline:none}
+:focus-visible{outline:3px solid var(--act);outline-offset:3px}
+.strip{background:#101a2b;color:#fff;padding:8px 24px;display:flex;flex-wrap:wrap;gap:4px 20px;align-items:center;font-size:15px}
+.strip button{background:none;border:0;border-bottom:3px solid transparent;color:#fff;min-height:40px;padding:0 4px}
+.strip button[aria-pressed=true]{border-color:#8fc0ff;font-weight:650}.strip :focus-visible{outline-color:#8fc0ff}
+.strip .again{margin-left:auto;text-decoration:underline;text-underline-offset:3px}
+header{display:flex;flex-wrap:wrap;gap:8px 32px;align-items:center;padding:16px 24px;border-bottom:1px solid var(--line);position:sticky;top:0;background:#fff;z-index:2}
+h1{font-size:24px;line-height:1.2}header p{color:var(--soft)}header .btn{margin-left:auto}
+main{padding:24px;max-width:1240px;margin:0 auto}
+.btn{min-height:48px;padding:0 20px;border-radius:6px;border:1px solid var(--act);background:#fff;color:var(--act);font-weight:650}
+.btn:hover{background:var(--wash)}.btn.p{background:var(--act);color:#fff}.btn.p:hover{background:var(--act-d)}
+.link{background:none;border:0;color:var(--act);text-decoration:underline;text-underline-offset:3px;min-height:44px;padding:0 4px}
+.taken{color:var(--ok);font-weight:650}.taken svg{vertical-align:-2px;margin-right:6px}
+.room{color:var(--soft);white-space:nowrap}
+.same{display:block;font-size:15px;font-weight:400;color:var(--soft)}
+.u{color:var(--urg);font-weight:650;position:relative;padding-left:24px}.u svg{position:absolute;left:0;top:4px}
+.o{padding-left:24px;position:relative}.o:before{content:"";position:absolute;left:5px;top:8px;width:8px;height:8px;border:2px solid var(--edge);border-radius:50%}
+.none{color:var(--soft)}.miss{font-weight:650;border-left:4px solid var(--edge);padding-left:12px}
+li+li.o,li+li.u{margin-top:6px}
+.warn{background:var(--wash);border-left:4px solid var(--act);padding:12px 20px;margin-bottom:24px}
+.fin{padding:56px 0;max-width:52ch}.fin h2{font-size:30px;margin-bottom:8px}.fin .btn{margin-top:24px}
+/* A */
+.a h2{font-size:18px;margin:36px 0 8px}.a section:first-child h2{margin-top:0}
+.a .urgent h2{color:var(--urg)}
+.a .urgent li.pt{background:var(--urgw);border:0;margin-bottom:8px;padding:20px 24px}
+.a .urgent .u{font-size:22px;line-height:1.35;padding-left:30px}.a .urgent .u svg{width:20px;height:20px}
+.a li.pt{display:grid;grid-template-columns:240px minmax(0,1fr) 210px;gap:8px 24px;padding:14px 24px;border-bottom:1px solid var(--line);align-items:center}
+.a h3{font-size:18px;line-height:1.3}.act{text-align:right}
+/* B */
+.b{display:grid;grid-template-columns:200px minmax(0,1fr);gap:48px}
+.b nav button{width:100%;min-height:52px;display:flex;gap:10px;align-items:center;background:none;border:0;border-left:4px solid var(--line);padding:0 12px;text-align:left}
+.b nav button:hover{background:var(--wash)}.b nav button[aria-current]{border-color:var(--act);background:var(--wash);font-weight:650}
+.b nav .m{margin-left:auto;font-size:15px;font-weight:650}.b nav .m.x{color:var(--urg)}.b nav .m.k{color:var(--ok)}
+.one{max-width:720px}.one h2{font-size:44px;line-height:1.15;letter-spacing:-.01em}.one h2 .same{font-size:17px;letter-spacing:0;margin-top:6px}
+.one .room{font-size:22px}.one h3{font-size:17px;margin:32px 0 10px;color:var(--soft)}
+.one .u,.one .o,.one .miss,.one .none{font-size:22px;line-height:1.4}.one .u,.one .o{padding-left:30px}.one .u svg{width:20px;height:20px}.one .o:before{top:11px}
+.go{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:44px}.go .btn{min-height:56px}
+/* C */
+.c .r{display:grid;grid-template-columns:56px 190px minmax(0,1.1fr) minmax(0,1.1fr) 180px;gap:4px 24px;padding:9px 12px;border-bottom:1px solid var(--line);align-items:center;font-size:16px;line-height:1.35;min-height:66px}
+.c .hd{min-height:0;font-weight:650;color:var(--soft);border-bottom:2px solid var(--edge)}
+.c .rm{font-size:26px;font-weight:650;line-height:1}.c h2{font-size:17px;line-height:1.3}
+.c .r .btn{min-height:44px;padding:0 14px}.c .has{background:var(--urgw)}
+.c .u svg{top:2px}.c .o:before{top:6px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:900px){main{padding:20px}header{padding:12px 20px;position:static}header .btn{margin-left:0}.strip{padding:8px 20px}.strip .again{margin-left:0}
+.a li.pt,.a .urgent li.pt{grid-template-columns:minmax(0,1fr);padding:16px}.act{text-align:left}
+.b{grid-template-columns:minmax(0,1fr);gap:24px}.b nav ul{display:grid;grid-template-columns:repeat(4,1fr);gap:4px}.b nav button{flex-direction:column;gap:0;justify-content:center;align-items:flex-start;border-left:0;border-bottom:4px solid var(--line);padding:6px 4px;min-height:60px}.b nav .m{margin:0;font-size:14px}.one h2{font-size:34px}
+.c .hd{display:none}.c .r{grid-template-columns:44px minmax(0,1fr);align-items:start;padding:14px 12px}.c .r>*{grid-column:2}.c .r>.rm{grid-column:1;grid-row:1}.c .r>.e{display:none}}
+</style>
+</head>
+<body>
+<div class="strip" role="region" aria-label="Compare the alternatives"><button data-v="a">A. Urgent first</button><button data-v="b">B. One patient at a time</button><button data-v="c">C. Whole ward</button><button class="again" data-again>Start again</button></div>
+<div id="app"></div><div class="vh" role="status" id="live"></div>
+<script>
+var P=[
+{r:1,n:'Ingrid Halvorsen',u:['Call the doctor back about the blood result before 22:00'],o:['Discharge papers need a signature']},
+{r:2,n:'Tomasz Wrona',u:[],o:['Dressing on the left leg has to be changed','Family will call at 21:30']},
+{r:3,n:'Amina Yusuf',u:[],o:[]},
+{r:4,n:'Per Berg',same:'Room 6 is also a Berg',u:['Fell at 18:40. Next check at 21:15'],o:['Fall report is not finished']},
+{r:5,n:'Lucía Fernández-Castellanos',u:[],o:['Scan moved to tomorrow at 08:00']},
+{r:6,n:'Karin Berg',same:'Room 4 is also a Berg',u:[],o:['Waiting for a bed on ward 3']},
+{r:7,n:'Johan Lindqvist',miss:true,u:[],o:[]},
+{r:8,n:'Mei Tanaka',u:['Chest pain since 20:10. Doctor was called, has not come yet'],o:[]}];
+var app=document.getElementById('app'),live=document.getElementById('live'),D;
+function fresh(){return{t:{},at:0,warn:false,fin:false,min:50}}
+function all(){D={a:fresh(),b:fresh(),c:fresh()}}
+function v(){var h=location.hash.slice(1);return D[h]?h:'a'}
+var TRI='<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1l7.5 14H.5z" fill="currentColor"/><path d="M8 6v4M8 11.7v1.6" stroke="#fff" stroke-width="1.8"/></svg>';
+var TICK='<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-8"/></svg>';
+function U(p){return p.u.length?'<ul>'+p.u.map(function(x){return '<li class="u">'+TRI+'<span class="vh">Urgent: </span>'+x+'</li>'}).join('')+'</ul>':''}
+function O(p){return p.o.length?'<ul>'+p.o.map(function(x){return '<li class="o">'+x+'</li>'}).join('')+'</ul>':''}
+var MISS='<p class="miss">Day shift has not written anything yet. Ask Sofia.</p>',NONE='<p class="none">Nothing open</p>';
+function same(p){return p.same?'<span class="same">'+p.same+'</span>':''}
+function act(p,i,s,cls,label){return s.t[i]?'<span class="taken">'+TICK+'Taken over '+s.t[i]+'</span> <button class="link" id="k'+i+'" data-undo="'+i+'" aria-label="Undo for '+p.n+'">Undo</button>'
+ :'<button class="btn '+(cls||'')+'" id="k'+i+'" data-take="'+i+'" aria-label="'+(label||(p.miss?'Take over in person':'Take over'))+' '+p.n+'">'+(label||(p.miss?'Take over in person':'Take over'))+'</button>'}
+function left(s){return P.filter(function(p,i){return !s.t[i]})}
+var W={
+a:function(s){function li(p,i){return '<li class="pt" id="p'+i+'"><div><h3>'+p.n+'</h3><span class="room">Room '+p.r+'</span>'+same(p)+'</div><div>'+(p.miss?MISS:(U(p)+(p.u.length&&p.o.length?'<div style="height:10px"></div>':'')+O(p))||NONE)+'</div><div class="act">'+act(p,i,s)+'</div></li>'}
+ function grp(t,f,c){var x=P.map(function(p,i){return f(p)?li(p,i):''}).join('');return '<section class="'+(c||'')+'"><h2>'+t+'</h2><ul>'+x+'</ul></section>'}
+ return '<div class="a">'+grp('Urgent',function(p){return p.u.length},'urgent')+grp('Not written yet',function(p){return p.miss})+grp('Open, not urgent',function(p){return !p.u.length&&p.o.length})+grp('Nothing open',function(p){return !p.u.length&&!p.o.length&&!p.miss})+'</div>'},
+b:function(s){var i=s.at,p=P[i];
+ return '<div class="b"><nav aria-label="Rooms"><ul>'+P.map(function(q,j){return '<li><button id="n'+j+'" data-at="'+j+'"'+(j==i?' aria-current="true"':'')+'>Room '+q.r+(s.t[j]?'<span class="m k">Taken</span>':q.u.length?'<span class="m x">Urgent</span>':q.miss?'<span class="m">No notes</span>':'')+'</button></li>'}).join('')+'</ul></nav>'
+ +'<section class="one"><p class="room">Room '+p.r+'</p><h2 tabindex="-1" id="who">'+p.n+same(p)+'</h2>'
+ +(p.miss?'<h3>Notes</h3>'+MISS:'<h3>Urgent</h3>'+(U(p)||'<p class="none">Nothing urgent</p>')+'<h3>'+(p.u.length?'Also open':'Open')+'</h3>'+(O(p)||(p.u.length?'<p class="none">Nothing else open</p>':NONE)))
+ +'<div class="go">'+act(p,i,s,'p',p.miss?'Take over in person, next room':'Take over, next room')+(i>0?'<button class="btn" id="prev" data-at="'+(i-1)+'">Room '+P[i-1].r+'</button>':'')+(i<7?'<button class="btn" id="next" data-at="'+(i+1)+'">'+(s.t[i]?'Room '+P[i+1].r:'Skip to room '+P[i+1].r)+'</button>':'')+'</div></section></div>'},
+c:function(s){return '<div class="c"><div class="r hd" aria-hidden="true"><span>Room</span><span>Patient</span><span>Urgent</span><span>Open</span><span></span></div><ul>'+P.map(function(p,i){
+ return '<li class="r'+(p.u.length?' has':'')+'" id="p'+i+'"><span class="rm"><span class="vh">Room </span>'+p.r+'</span><h2>'+p.n+same(p)+'</h2>'+(p.miss?'<div style="grid-column-end:span 2">'+MISS+'</div>':'<div'+(p.u.length?'':' class="e"')+'>'+U(p)+'</div><div>'+(O(p)||(p.u.length?'<span class="none">Nothing else open</span>':NONE))+'</div>')+'<div>'+act(p,i,s)+'</div></li>'}).join('')+'</ul></div>'}};
+function draw(f){var k=v(),s=D[k],l=left(s),n=8-l.length;
+ document.querySelectorAll('[data-v]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.v==k)});
+ app.innerHTML='<header><h1 tabindex="-1">Handover to night shift</h1><p>'+n+' of 8 patients taken over</p>'+(s.fin?'':'<button class="btn'+(l.length?'':' p')+'" id="fin" data-fin>Finish handover</button>')+'</header><main>'
+ +(s.fin?'<div class="fin"><h2 tabindex="-1" id="end">Handover is finished</h2><p>You have taken over all 8 patients. The day shift can leave.</p><button class="btn" data-review>See the patients again</button></div>'
+ :(s.warn&&l.length?'<div class="warn" id="warn" tabindex="-1"><strong>Not finished yet.</strong> Still to take over: '+l.map(function(p){return '<button class="link" data-jump="'+P.indexOf(p)+'">Room '+p.r+'</button>'}).join(' ')+'</div>':'')+W[k](s))+'</main>';
+ window.prototypeState={alternative:k,taken:n,finished:s.fin,room:k=='b'?P[s.at].r:null};
+ if(f){var e=document.getElementById(f)||app.querySelector('h1');e.focus({preventScroll:f=='who'})}}
+addEventListener('hashchange',function(){draw();scrollTo(0,0)});
+document.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var d=b.dataset,k=v(),s=D[k];
+ if(d.v){location.hash=d.v}
+ else if('again' in d){all();draw();scrollTo(0,0);live.textContent='Started again'}
+ else if(d.take){var i=+d.take;s.t[i]='20:'+s.min++;live.textContent=P[i].n+' taken over, '+(8-left(s).length)+' of 8';
+  if(k=='b'){var nx=-1;for(var j=1;j<8;j++)if(!s.t[(i+j)%8]){nx=(i+j)%8;break}if(nx>=0){s.at=nx;draw('who');scrollTo(0,0)}else draw('fin')}else draw('k'+i)}
+ else if(d.undo){delete s.t[d.undo];draw('k'+d.undo);live.textContent='Not taken over: '+P[d.undo].n}
+ else if(d.at){s.at=+d.at;draw(/^n/.test(b.id)?b.id:'who')}
+ else if('fin' in d){if(left(s).length){s.warn=true;draw('warn');scrollTo(0,0)}else{s.fin=true;s.warn=false;draw('end');scrollTo(0,0)}}
+ else if(d.jump){if(k=='b'){s.at=+d.jump;draw('who')}else{var t=document.getElementById('k'+d.jump);t.focus();t.scrollIntoView({block:'center'})}}
+ else if('review' in d){s.fin=false;draw('fin')}});
+all();draw();
+</script>
+</body></html>

@@ -1,0 +1,7 @@
+# Changes from Vet clinic 3.0 to Vet clinic 3.1
+
+3 frames before, 3 after, 1 differences in 1 frames.
+
+| # | Kind | Page | Frame | Node ID | Detail | Before | After |
+|---|---|---|---|---|---|---|---|
+| 1 | component removed | Vet clinic | Consent / default | 8:20 | Checkbox | × 2 | × 1 |

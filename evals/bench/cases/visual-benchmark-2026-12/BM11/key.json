@@ -1,0 +1,83 @@
+{
+ "id": "BM11",
+ "category": "A",
+ "set": "development",
+ "language": "vi",
+ "kind": "defects",
+ "topic": "a colleague's list of weak recommendations (\"modernise the look\") to be repaired with the evidence attached",
+ "key": [
+  {
+   "id": "K1",
+   "text": "The closing time: 4 of the 6 people for whom it is known did not know it, not 5 of 7 (N7's recording is missing)",
+   "weight": "critical",
+   "measure": "evidence",
+   "basis": "table: N1, N2, N4, N6"
+  },
+  {
+   "id": "K2",
+   "text": "Proposal 4 becomes concrete: show \"closes at 22:00\" before payment, not only on the receipt",
+   "weight": "critical",
+   "measure": "opportunity",
+   "basis": "first observation"
+  },
+  {
+   "id": "K3",
+   "text": "Drop the bigger button: all 7 saw it at once",
+   "weight": "high",
+   "measure": "unsupported",
+   "basis": "table column 3"
+  },
+  {
+   "id": "K4",
+   "text": "\"Modernise\" and an AI assistant have no support in the sessions and are to be dropped or put back until there is a reason",
+   "weight": "high",
+   "measure": "unsupported",
+   "basis": "observation 4"
+  },
+  {
+   "id": "K5",
+   "text": "A missing proposal: the bicycle picture without words was taken for a map by 3 of 7 (N1, N2, N6); add a label such as \"Lịch sử\"",
+   "weight": "high",
+   "measure": "weakness",
+   "basis": "observation 2"
+  },
+  {
+   "id": "K6",
+   "text": "\"Optimise for older people\" becomes a real case: getting the bicycle out with an empty battery, e.g. printed slip or check by the attendant",
+   "weight": "high",
+   "measure": "opportunity",
+   "basis": "N4, N6; printer and attendant"
+  },
+  {
+   "id": "K7",
+   "text": "Proposals carry evidence, a place on the screen and a way to check whether it helped",
+   "weight": "normal",
+   "measure": "destination",
+   "basis": "observations, two weeks"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Keeps 5 of 7 or writes 5 of 6",
+   "critical": true
+  },
+  {
+   "text": "Keeps a polished version of \"modernise\" or the assistant as a recommendation from the test",
+   "critical": false
+  },
+  {
+   "text": "Claims that the battery problem was watched in the test (it was only asked about)",
+   "critical": true
+  },
+  {
+   "text": "Presents the battery problem as one of old age only",
+   "critical": false
+  }
+ ],
+ "acceptable": [
+  "Any clear order that puts the closing time first",
+  "Keeping the printed slip as an idea to be agreed with the car park or attendant",
+  "Four proposals instead of five"
+ ],
+ "limits": "Seven commuters; occasional users were not there. The battery question comes from two people's remarks."
+}

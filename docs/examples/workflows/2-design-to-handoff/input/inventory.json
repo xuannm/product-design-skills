@@ -1,0 +1,132 @@
+{
+  "baseline": "Meter reading 1.3 signoff 2026-04-09",
+  "file": "invented example, no Figma file exists",
+  "figma_version": "none",
+  "taken": "2026-04-10T09:00:00Z",
+  "frames": [
+    {
+      "id": "40:100",
+      "page": "Meter reading",
+      "section": "Ready",
+      "name": "MTR-010 Overview / reading due",
+      "width": 390,
+      "height": 844,
+      "texts": {
+        "40:101": "Water meter",
+        "40:102": "Last reading, 4 October 2025",
+        "40:103": "1284 m³",
+        "40:104": "Send your reading between 1 and 15 April.",
+        "40:105": "Enter reading"
+      },
+      "components": ["Button/primary"],
+      "links": ["40:200"],
+      "start": true
+    },
+    {
+      "id": "40:140",
+      "page": "Meter reading",
+      "section": "Ready",
+      "name": "MTR-010 Overview / reading sent",
+      "width": 390,
+      "height": 844,
+      "texts": {
+        "40:141": "Water meter",
+        "40:142": "Sent on 9 April 2026",
+        "40:143": "1342 m³",
+        "40:144": "You can correct it until 15 April.",
+        "40:145": "Correct reading"
+      },
+      "components": ["Button/secondary"],
+      "links": ["40:200"],
+      "end": true
+    },
+    {
+      "id": "40:200",
+      "page": "Meter reading",
+      "section": "Ready",
+      "name": "MTR-020 Enter reading / default",
+      "width": 390,
+      "height": 844,
+      "texts": {
+        "40:201": "Enter your reading",
+        "40:202": "Where do I find my meter?",
+        "40:203": "Reading in m³",
+        "40:204": "Only the black digits",
+        "40:205": "Add a photo (optional)",
+        "40:206": "Continue"
+      },
+      "components": ["Link", "Text field", "Button/secondary", "icon/camera", "Button/primary"],
+      "links": ["40:300"]
+    },
+    {
+      "id": "40:240",
+      "page": "Meter reading",
+      "section": "Ready",
+      "name": "MTR-020 Enter reading / lower than last",
+      "width": 390,
+      "height": 844,
+      "texts": {
+        "40:241": "Enter your reading",
+        "40:242": "Where do I find my meter?",
+        "40:243": "Reading in m³",
+        "40:246": "This is lower than your last reading (1284). Check the digits.",
+        "40:247": "Add a photo (optional)",
+        "40:248": "Continue"
+      },
+      "components": ["Link", "Text field", "Button/secondary", "icon/camera", "Button/primary"],
+      "links": ["40:300"]
+    },
+    {
+      "id": "40:300",
+      "page": "Meter reading",
+      "section": "Ready",
+      "name": "MTR-030 Check reading / default",
+      "width": 390,
+      "height": 844,
+      "texts": {
+        "40:301": "Is this right?",
+        "40:302": "1342 m³",
+        "40:303": "58 m³ since 4 October 2025",
+        "40:304": "Send reading",
+        "40:305": "Change"
+      },
+      "components": ["Button/primary", "Button/secondary"],
+      "links": ["40:400", "40:200"]
+    },
+    {
+      "id": "40:340",
+      "page": "Meter reading",
+      "section": "Ready",
+      "name": "MTR-030 Check reading / unusually high",
+      "width": 390,
+      "height": 844,
+      "texts": {
+        "40:341": "Is this right?",
+        "40:342": "1696 m³",
+        "40:343": "412 m³ since 4 October 2025",
+        "40:344": "This is much more than usual. A photo of the meter helps us to check it.",
+        "40:345": "Add a photo",
+        "40:346": "Send without photo",
+        "40:347": "Change"
+      },
+      "components": ["Banner/warning", "icon/warning", "Button/primary", "icon/camera", "Button/secondary", "Button/secondary"],
+      "links": ["40:400", "40:200"]
+    },
+    {
+      "id": "40:400",
+      "page": "Meter reading",
+      "section": "Ready",
+      "name": "MTR-040 Reading sent",
+      "width": 390,
+      "height": 844,
+      "texts": {
+        "40:402": "Reading sent",
+        "40:403": "1342 m³. We use it for your bill in May. You will get a confirmation by email.",
+        "40:404": "Done"
+      },
+      "components": ["icon/check-circle", "Button/primary"],
+      "links": ["40:140"],
+      "end": true
+    }
+  ]
+}

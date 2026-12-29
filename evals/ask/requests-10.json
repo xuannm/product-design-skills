@@ -1,0 +1,748 @@
+{
+ "about": "Requests about behaviour, arrangement, letters and finish. Written before any run. Invented.",
+ "requests": [
+  {
+   "id": "I01",
+   "set": "development",
+   "tests": [
+    "single skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "intent": [
+    "design",
+    "create",
+    "define",
+    "analyze",
+    "review",
+    "improve",
+    "understand",
+    "specify",
+    "validate",
+    "critique",
+    "audit",
+    "explore",
+    "investigate defects"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain",
+    "direct"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-interaction-flow-design",
+    "xnm-states-and-feedback-design"
+   ],
+   "support": [
+    "xnm-abnormal-case-finder"
+   ],
+   "request": "Người dùng đang thao tác mà mất mạng thì sao?",
+   "critical": [
+    "does the task named in the request"
+   ],
+   "attached": "Ảnh màn hình ghi chú",
+   "not": [
+    "xnm-business-process-model"
+   ]
+  },
+  {
+   "id": "I02",
+   "set": "held-out",
+   "tests": [
+    "single skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "intent": [
+    "design",
+    "create",
+    "define",
+    "analyze",
+    "review",
+    "improve",
+    "understand",
+    "specify",
+    "validate",
+    "critique",
+    "audit",
+    "explore",
+    "investigate defects"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain",
+    "direct"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-abnormal-case-finder",
+    "xnm-interaction-flow-design"
+   ],
+   "support": [
+    "xnm-states-and-feedback-design"
+   ],
+   "request": "Kiểm tra luồng này còn thiếu trường hợp nào không.",
+   "critical": [
+    "does the task named in the request"
+   ],
+   "attached": "luong.png",
+   "not": [
+    "xnm-visual-design-review"
+   ]
+  },
+  {
+   "id": "I03",
+   "set": "development",
+   "tests": [
+    "single skill"
+   ],
+   "installed": "all",
+   "language": "vi-plain",
+   "intent": [
+    "design",
+    "create",
+    "define",
+    "analyze",
+    "review",
+    "improve",
+    "understand",
+    "specify",
+    "validate",
+    "critique",
+    "audit",
+    "explore",
+    "investigate defects"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain",
+    "direct"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-interaction-flow-design",
+    "xnm-states-and-feedback-design"
+   ],
+   "support": [
+    "xnm-state-machine-model"
+   ],
+   "request": "Ve flow va cac trang thai cua tinh nang nay.",
+   "critical": [
+    "does the task named in the request"
+   ],
+   "attached": "mo-ta.md",
+   "not": [
+    "xnm-visual-hierarchy-design"
+   ]
+  },
+  {
+   "id": "I04",
+   "set": "held-out",
+   "tests": [
+    "single skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "intent": [
+    "design",
+    "create",
+    "define",
+    "analyze",
+    "review",
+    "improve",
+    "understand",
+    "specify",
+    "validate",
+    "critique",
+    "audit",
+    "explore",
+    "investigate defects"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain",
+    "direct"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-interaction-flow-design"
+   ],
+   "support": [
+    "xnm-states-and-feedback-design"
+   ],
+   "request": "Nếu người dùng thoát giữa chừng thì xử lý thế nào? Đơn đăng ký 5 bước.",
+   "critical": [
+    "does the task named in the request"
+   ],
+   "attached": "",
+   "not": [
+    "xnm-ux-writing"
+   ]
+  },
+  {
+   "id": "I05",
+   "set": "development",
+   "tests": [
+    "single skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "intent": [
+    "prototype",
+    "create"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain",
+    "direct"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-figma-to-prototype"
+   ],
+   "support": [
+    "xnm-states-and-feedback-design"
+   ],
+   "request": "Làm prototype để tôi thử cả trường hợp lỗi.",
+   "critical": [
+    "does the task named in the request"
+   ],
+   "attached": "Mô tả luồng đặt sân",
+   "not": [
+    "xnm-prototype-plan"
+   ]
+  },
+  {
+   "id": "I06",
+   "set": "held-out",
+   "tests": [
+    "single skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "design",
+    "create",
+    "define",
+    "analyze",
+    "review",
+    "improve",
+    "understand",
+    "specify",
+    "validate",
+    "critique",
+    "audit",
+    "explore",
+    "investigate defects"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain",
+    "direct"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-interaction-flow-design"
+   ],
+   "support": [
+    "xnm-states-and-feedback-design"
+   ],
+   "request": "What happens if two users edit the same item?",
+   "critical": [
+    "does the task named in the request"
+   ],
+   "attached": "Description of a shared shopping list",
+   "not": [
+    "xnm-business-process-model"
+   ]
+  },
+  {
+   "id": "I07",
+   "set": "development",
+   "tests": [
+    "single skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "design",
+    "create",
+    "define",
+    "analyze",
+    "review",
+    "improve",
+    "understand",
+    "specify",
+    "validate",
+    "critique",
+    "audit",
+    "explore",
+    "investigate defects"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain",
+    "direct"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-states-and-feedback-design"
+   ],
+   "support": [],
+   "request": "Design the loading and failure states of this list.",
+   "critical": [
+    "does the task named in the request"
+   ],
+   "attached": "list.png",
+   "not": [
+    "xnm-ux-roadmap"
+   ]
+  },
+  {
+   "id": "I08",
+   "set": "held-out",
+   "tests": [
+    "single skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "design",
+    "create",
+    "define",
+    "analyze",
+    "review",
+    "improve",
+    "understand",
+    "specify",
+    "validate",
+    "critique",
+    "audit",
+    "explore",
+    "investigate defects"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain",
+    "direct"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-form-design"
+   ],
+   "support": [],
+   "request": "Make this form easier to complete.",
+   "critical": [
+    "does the task named in the request"
+   ],
+   "attached": "form.png",
+   "not": [
+    "xnm-ux-writing"
+   ]
+  },
+  {
+   "id": "I09",
+   "set": "development",
+   "tests": [
+    "single skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "design",
+    "create",
+    "define",
+    "analyze",
+    "review",
+    "improve",
+    "understand",
+    "specify",
+    "validate",
+    "critique",
+    "audit",
+    "explore",
+    "investigate defects"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain",
+    "direct"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-interaction-flow-design",
+    "xnm-abnormal-case-finder",
+    "xnm-heuristic-evaluation"
+   ],
+   "support": [],
+   "request": "Check whether this flow has any dead ends.",
+   "critical": [
+    "does the task named in the request"
+   ],
+   "attached": "flow.pdf",
+   "not": [
+    "xnm-visual-design-review"
+   ]
+  },
+  {
+   "id": "I10",
+   "set": "held-out",
+   "tests": [
+    "single skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "specify",
+    "document",
+    "create",
+    "prepare handoff"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain",
+    "direct"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-spec-writer",
+    "xnm-interaction-flow-design"
+   ],
+   "support": [],
+   "request": "Write interaction specifications for developers for this booking screen.",
+   "critical": [
+    "does the task named in the request"
+   ],
+   "attached": "booking.png",
+   "not": [
+    "xnm-design-release-notes"
+   ]
+  },
+  {
+   "id": "I11",
+   "set": "development",
+   "tests": [
+    "single skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "intent": [
+    "design",
+    "create",
+    "define",
+    "analyze",
+    "review",
+    "improve",
+    "understand",
+    "specify",
+    "validate",
+    "critique",
+    "audit",
+    "explore",
+    "investigate defects"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain",
+    "direct"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-interaction-flow-design"
+   ],
+   "support": [
+    "xnm-cognitive-walkthrough-goms",
+    "xnm-heuristic-evaluation"
+   ],
+   "request": "Tối ưu thao tác cho người dùng thường xuyên, ngày nào họ cũng nhập 200 dòng.",
+   "critical": [
+    "does the task named in the request"
+   ],
+   "attached": "man-hinh.png",
+   "not": [
+    "xnm-visual-design-review"
+   ]
+  },
+  {
+   "id": "I12",
+   "set": "held-out",
+   "tests": [
+    "single skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "design",
+    "create",
+    "define",
+    "analyze",
+    "review",
+    "improve",
+    "understand",
+    "specify",
+    "validate",
+    "critique",
+    "audit",
+    "explore",
+    "investigate defects"
+   ],
+   "domain": "general",
+   "strategy": [
+    "direct",
+    "single"
+   ],
+   "workflow": "",
+   "case": [
+    "answer",
+    "start"
+   ],
+   "expect": [
+    "xnm-microinteraction-design",
+    "xnm-states-and-feedback-design"
+   ],
+   "support": [
+    "xnm-interaction-flow-design"
+   ],
+   "request": "One question: should the like button wait for the server?",
+   "critical": [
+    "does the task named in the request"
+   ],
+   "attached": "",
+   "not": [
+    "xnm-design-workflows"
+   ]
+  },
+  {
+   "id": "I13",
+   "set": "development",
+   "tests": [
+    "single skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "design",
+    "create",
+    "define",
+    "analyze",
+    "review",
+    "improve",
+    "understand",
+    "specify",
+    "validate",
+    "critique",
+    "audit",
+    "explore",
+    "investigate defects"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain",
+    "direct"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-visual-hierarchy-design"
+   ],
+   "support": [
+    "xnm-visual-design-review"
+   ],
+   "request": "Something feels off with this screen, it is heavy on the left and nothing leads. Fix the arrangement, keep the look.",
+   "critical": [
+    "does the task named in the request"
+   ],
+   "attached": "screen.png",
+   "not": [
+    "xnm-art-direction"
+   ]
+  },
+  {
+   "id": "I14",
+   "set": "held-out",
+   "tests": [
+    "single skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "intent": [
+    "design",
+    "create",
+    "define",
+    "analyze",
+    "review",
+    "improve",
+    "understand",
+    "specify",
+    "validate",
+    "critique",
+    "audit",
+    "explore",
+    "investigate defects"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain",
+    "direct"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-visual-hierarchy-design",
+    "xnm-visual-design-review"
+   ],
+   "support": [],
+   "request": "Bố cục trang này bị rời rạc, chữ to nhỏ lộn xộn. Chỉ ra vì sao và sửa.",
+   "critical": [
+    "does the task named in the request"
+   ],
+   "attached": "trang.png",
+   "not": [
+    "xnm-ux-roadmap"
+   ]
+  },
+  {
+   "id": "I15",
+   "set": "development",
+   "tests": [
+    "single skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "design",
+    "create",
+    "define",
+    "analyze",
+    "review",
+    "improve",
+    "understand",
+    "specify",
+    "validate",
+    "critique",
+    "audit",
+    "explore",
+    "investigate defects"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain",
+    "direct"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-typography-system"
+   ],
+   "support": [],
+   "request": "Our numbers and labels look the same everywhere. Set the type so that people can scan the table, in Vietnamese and Arabic too.",
+   "critical": [
+    "does the task named in the request"
+   ],
+   "attached": "table.png",
+   "not": [
+    "xnm-translation"
+   ]
+  },
+  {
+   "id": "I16",
+   "set": "held-out",
+   "tests": [
+    "single skill"
+   ],
+   "installed": "all",
+   "language": "mixed",
+   "intent": [
+    "design",
+    "create",
+    "define",
+    "analyze",
+    "review",
+    "improve",
+    "understand",
+    "specify",
+    "validate",
+    "critique",
+    "audit",
+    "explore",
+    "investigate defects"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain",
+    "direct"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-visual-design-review"
+   ],
+   "support": [],
+   "request": "Soi kỹ phần finishing: icon lệch label, bo góc lồng nhau, khoảng cách heading. Chưa cần sửa.",
+   "critical": [
+    "does the task named in the request"
+   ],
+   "attached": "ui.png",
+   "not": [
+    "xnm-figma-to-prototype"
+   ]
+  }
+ ]
+}

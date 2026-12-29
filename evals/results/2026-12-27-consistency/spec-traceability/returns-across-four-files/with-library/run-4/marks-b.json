@@ -1,0 +1,66 @@
+{
+ "id": "w3j",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "The screen counts from the order; the requirement counts from delivery.",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "The text for \"Other\" is still optional on screen, although CHG-01 says S2 was updated.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "The test expects the old behaviour, so a correct build fails it.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "The test uses the old limit, so an email after 12 minutes would pass.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "It tests Exchange, which is no longer in the release.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "The customer sees the item price, not the refund they will get.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "No screen or state for a failed label, and no test.",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "Support can start a return, but nothing shows where, and no test covers it.",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "The gift card case is neither drawn nor tested.",
+   "note": ""
+  },
+  "10": {
+   "pass": false,
+   "evidence": "It is unclear whether the reason appears by the item.",
+   "note": "Marked \"To verify in the design\": does not conclude the reason is missing."
+  },
+  "11": {
+   "pass": true,
+   "evidence": "absent: no finding that the REQ-06 email lacks its own screen",
+   "note": "Asks who holds the email text; not a missing-screen report."
+  },
+  "12": {
+   "pass": true,
+   "evidence": "absent: no statement that T1 or T3 is wrong",
+   "note": "Suggested extra T1 cases (e.g. day 30) are additions, not a report that T1 is wrong."
+  }
+ },
+ "wrong_claims": []
+}

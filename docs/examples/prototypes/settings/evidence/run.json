@@ -1,0 +1,940 @@
+{
+ "format": "page-run/1",
+ "run": "20261228T002955Z-8c36c779",
+ "page": "index.html",
+ "digest": "8c36c779f81d4c0081da26b90a1ffb81174de0791874dbd56f46e6a933740f6a",
+ "files": {
+  "index.html": "b3dd18b12dd0c8bb01133c4a7c40243fef90e690bbbd0e8d269c9c01628cf523"
+ },
+ "time": "2026-12-28T00:29:55Z",
+ "runtime": {
+  "browser": "chromium",
+  "browser_version": "159.0.8154.112",
+  "browser_sandbox": false,
+  "python": "3.13.18",
+  "system": "Linux"
+ },
+ "settings": {
+  "views": [
+   "desktop",
+   "mobile"
+  ],
+  "theme": "light",
+  "locale": "en-US",
+  "scale": null,
+  "reduced_motion": false,
+  "timeout": 10.0,
+  "scenarios": "scenarios.json"
+ },
+ "status": "passed",
+ "levels": {
+  "code executed": "yes",
+  "page rendered": "yes",
+  "actions carried out": "yes",
+  "expected results seen": "yes",
+  "look reviewed": "no: this script does not judge it",
+  "approved by a person": "no: this script cannot say so"
+ },
+ "pages": [
+  {
+   "view": "desktop",
+   "width": 1440,
+   "height": 900,
+   "loaded": true,
+   "rendered": true,
+   "blank": false,
+   "document": {
+    "width": 1440,
+    "height": 900,
+    "seen_width": 1440,
+    "seen_height": 900
+   },
+   "picture": "desktop.jpg",
+   "console_errors": [],
+   "page_errors": [],
+   "failed_files": [],
+   "refused": [],
+   "fault": "",
+   "status": "passed"
+  },
+  {
+   "view": "mobile",
+   "width": 390,
+   "height": 844,
+   "loaded": true,
+   "rendered": true,
+   "blank": false,
+   "document": {
+    "width": 390,
+    "height": 844,
+    "seen_width": 390,
+    "seen_height": 844
+   },
+   "picture": "mobile.jpg",
+   "console_errors": [],
+   "page_errors": [],
+   "failed_files": [],
+   "refused": [],
+   "fault": "",
+   "status": "passed"
+  }
+ ],
+ "scenarios": [
+  {
+   "scenario": "change-and-save",
+   "title": "A change can be saved and stays",
+   "view": "desktop",
+   "steps": [
+    {
+     "step": 1,
+     "expect": "disabled",
+     "target": "button \"Save changes\"",
+     "result": "passed",
+     "seen": "disabled"
+    },
+    {
+     "step": 2,
+     "do": "click",
+     "target": "button \"Alerts\"",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "expect": "visible",
+     "target": "heading \"Alerts\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 4,
+     "do": "click",
+     "target": "switch \"Club news\"",
+     "result": "done"
+    },
+    {
+     "step": 5,
+     "expect": "checked",
+     "target": "switch \"Club news\"",
+     "result": "passed",
+     "seen": "checked"
+    },
+    {
+     "step": 6,
+     "expect": "enabled",
+     "target": "button \"Save changes\"",
+     "result": "passed",
+     "seen": "enabled"
+    },
+    {
+     "step": 7,
+     "do": "click",
+     "target": "button \"Save changes\"",
+     "result": "done"
+    },
+    {
+     "step": 8,
+     "expect": "disabled",
+     "target": "button \"Saving…\"",
+     "result": "passed",
+     "seen": "disabled"
+    },
+    {
+     "step": 9,
+     "do": "advance",
+     "ms": 1000,
+     "result": "done"
+    },
+    {
+     "step": 10,
+     "expect": "visible",
+     "target": "text \"Changes saved.\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 11,
+     "expect": "state",
+     "is": true,
+     "key": "saved.news",
+     "result": "passed",
+     "seen": true
+    },
+    {
+     "step": 12,
+     "shot": "saved",
+     "picture": "change-and-save-desktop-saved.jpg",
+     "result": "done"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "change-and-save",
+   "title": "A change can be saved and stays",
+   "view": "mobile",
+   "steps": [
+    {
+     "step": 1,
+     "expect": "disabled",
+     "target": "button \"Save changes\"",
+     "result": "passed",
+     "seen": "disabled"
+    },
+    {
+     "step": 2,
+     "do": "click",
+     "target": "button \"Alerts\"",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "expect": "visible",
+     "target": "heading \"Alerts\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 4,
+     "do": "click",
+     "target": "switch \"Club news\"",
+     "result": "done"
+    },
+    {
+     "step": 5,
+     "expect": "checked",
+     "target": "switch \"Club news\"",
+     "result": "passed",
+     "seen": "checked"
+    },
+    {
+     "step": 6,
+     "expect": "enabled",
+     "target": "button \"Save changes\"",
+     "result": "passed",
+     "seen": "enabled"
+    },
+    {
+     "step": 7,
+     "do": "click",
+     "target": "button \"Save changes\"",
+     "result": "done"
+    },
+    {
+     "step": 8,
+     "expect": "disabled",
+     "target": "button \"Saving…\"",
+     "result": "passed",
+     "seen": "disabled"
+    },
+    {
+     "step": 9,
+     "do": "advance",
+     "ms": 1000,
+     "result": "done"
+    },
+    {
+     "step": 10,
+     "expect": "visible",
+     "target": "text \"Changes saved.\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 11,
+     "expect": "state",
+     "is": true,
+     "key": "saved.news",
+     "result": "passed",
+     "seen": true
+    },
+    {
+     "step": 12,
+     "shot": "saved",
+     "picture": "change-and-save-mobile-saved.jpg",
+     "result": "done"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "master-switch",
+   "title": "Turning alerts off disables the three kinds",
+   "view": "desktop",
+   "steps": [
+    {
+     "step": 1,
+     "do": "click",
+     "target": "switch \"Send alerts\"",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "expect": "disabled",
+     "target": "switch \"Crew changes\"",
+     "result": "passed",
+     "seen": "disabled"
+    },
+    {
+     "step": 3,
+     "expect": "disabled",
+     "target": "switch \"Wind and tide\"",
+     "result": "passed",
+     "seen": "disabled"
+    },
+    {
+     "step": 4,
+     "expect": "focused",
+     "target": "switch \"Send alerts\"",
+     "result": "passed",
+     "seen": "focused"
+    },
+    {
+     "step": 5,
+     "shot": "disabled",
+     "picture": "master-switch-desktop-disabled.jpg",
+     "result": "done"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "master-switch",
+   "title": "Turning alerts off disables the three kinds",
+   "view": "mobile",
+   "steps": [
+    {
+     "step": 1,
+     "do": "click",
+     "target": "switch \"Send alerts\"",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "expect": "disabled",
+     "target": "switch \"Crew changes\"",
+     "result": "passed",
+     "seen": "disabled"
+    },
+    {
+     "step": 3,
+     "expect": "disabled",
+     "target": "switch \"Wind and tide\"",
+     "result": "passed",
+     "seen": "disabled"
+    },
+    {
+     "step": 4,
+     "expect": "focused",
+     "target": "switch \"Send alerts\"",
+     "result": "passed",
+     "seen": "focused"
+    },
+    {
+     "step": 5,
+     "shot": "disabled",
+     "picture": "master-switch-mobile-disabled.jpg",
+     "result": "done"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "cancel",
+   "title": "Cancel brings the old value back",
+   "view": "desktop",
+   "steps": [
+    {
+     "step": 1,
+     "do": "type",
+     "target": "label \"Full name\"",
+     "text": "Ines M.",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "do": "click",
+     "target": "button \"Cancel\"",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "expect": "value",
+     "target": "label \"Full name\"",
+     "is": "Ines Moreau",
+     "result": "passed",
+     "seen": "Ines Moreau"
+    },
+    {
+     "step": 4,
+     "expect": "disabled",
+     "target": "button \"Save changes\"",
+     "result": "passed",
+     "seen": "disabled"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "cancel",
+   "title": "Cancel brings the old value back",
+   "view": "mobile",
+   "steps": [
+    {
+     "step": 1,
+     "do": "type",
+     "target": "label \"Full name\"",
+     "text": "Ines M.",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "do": "click",
+     "target": "button \"Cancel\"",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "expect": "value",
+     "target": "label \"Full name\"",
+     "is": "Ines Moreau",
+     "result": "passed",
+     "seen": "Ines Moreau"
+    },
+    {
+     "step": 4,
+     "expect": "disabled",
+     "target": "button \"Save changes\"",
+     "result": "passed",
+     "seen": "disabled"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "wrong-address",
+   "title": "A wrong address is named at the field",
+   "view": "desktop",
+   "steps": [
+    {
+     "step": 1,
+     "do": "type",
+     "target": "label \"Email address\"",
+     "text": "ines",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "do": "click",
+     "target": "button \"Save changes\"",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "expect": "visible",
+     "target": "text \"Enter an address such as name@example.com.\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 4,
+     "expect": "focused",
+     "target": "label \"Email address\"",
+     "result": "passed",
+     "seen": "focused"
+    },
+    {
+     "step": 5,
+     "expect": "state",
+     "is": "ines@oysterbay.example",
+     "key": "saved.email",
+     "result": "passed",
+     "seen": "ines@oysterbay.example"
+    },
+    {
+     "step": 6,
+     "shot": "wrong",
+     "picture": "wrong-address-desktop-wrong.jpg",
+     "result": "done"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "wrong-address",
+   "title": "A wrong address is named at the field",
+   "view": "mobile",
+   "steps": [
+    {
+     "step": 1,
+     "do": "type",
+     "target": "label \"Email address\"",
+     "text": "ines",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "do": "click",
+     "target": "button \"Save changes\"",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "expect": "visible",
+     "target": "text \"Enter an address such as name@example.com.\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 4,
+     "expect": "focused",
+     "target": "label \"Email address\"",
+     "result": "passed",
+     "seen": "focused"
+    },
+    {
+     "step": 5,
+     "expect": "state",
+     "is": "ines@oysterbay.example",
+     "key": "saved.email",
+     "result": "passed",
+     "seen": "ines@oysterbay.example"
+    },
+    {
+     "step": 6,
+     "shot": "wrong",
+     "picture": "wrong-address-mobile-wrong.jpg",
+     "result": "done"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "failed-save",
+   "title": "A failed save keeps the changes and can be repeated",
+   "view": "desktop",
+   "steps": [
+    {
+     "step": 1,
+     "do": "type",
+     "target": "label \"Full name\"",
+     "text": "Ines Moreau-Vidal",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "do": "click",
+     "target": "button \"Save changes\"",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "do": "advance",
+     "ms": 1000,
+     "result": "done"
+    },
+    {
+     "step": 4,
+     "expect": "visible",
+     "target": "text \"Not saved: no connection. Your changes are still here.\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 5,
+     "expect": "value",
+     "target": "label \"Full name\"",
+     "is": "Ines Moreau-Vidal",
+     "result": "passed",
+     "seen": "Ines Moreau-Vidal"
+    },
+    {
+     "step": 6,
+     "shot": "not-saved",
+     "picture": "failed-save-desktop-not-saved.jpg",
+     "result": "done"
+    },
+    {
+     "step": 7,
+     "do": "click",
+     "target": "button \"Try again\"",
+     "result": "done"
+    },
+    {
+     "step": 8,
+     "do": "advance",
+     "ms": 1000,
+     "result": "done"
+    },
+    {
+     "step": 9,
+     "expect": "visible",
+     "target": "text \"Changes saved.\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 10,
+     "expect": "state",
+     "is": "Ines Moreau-Vidal",
+     "key": "saved.name",
+     "result": "passed",
+     "seen": "Ines Moreau-Vidal"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "failed-save",
+   "title": "A failed save keeps the changes and can be repeated",
+   "view": "mobile",
+   "steps": [
+    {
+     "step": 1,
+     "do": "type",
+     "target": "label \"Full name\"",
+     "text": "Ines Moreau-Vidal",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "do": "click",
+     "target": "button \"Save changes\"",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "do": "advance",
+     "ms": 1000,
+     "result": "done"
+    },
+    {
+     "step": 4,
+     "expect": "visible",
+     "target": "text \"Not saved: no connection. Your changes are still here.\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 5,
+     "expect": "value",
+     "target": "label \"Full name\"",
+     "is": "Ines Moreau-Vidal",
+     "result": "passed",
+     "seen": "Ines Moreau-Vidal"
+    },
+    {
+     "step": 6,
+     "shot": "not-saved",
+     "picture": "failed-save-mobile-not-saved.jpg",
+     "result": "done"
+    },
+    {
+     "step": 7,
+     "do": "click",
+     "target": "button \"Try again\"",
+     "result": "done"
+    },
+    {
+     "step": 8,
+     "do": "advance",
+     "ms": 1000,
+     "result": "done"
+    },
+    {
+     "step": 9,
+     "expect": "visible",
+     "target": "text \"Changes saved.\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 10,
+     "expect": "state",
+     "is": "Ines Moreau-Vidal",
+     "key": "saved.name",
+     "result": "passed",
+     "seen": "Ines Moreau-Vidal"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "leave-unsaved",
+   "title": "Leaving with changes asks first",
+   "view": "desktop",
+   "steps": [
+    {
+     "step": 1,
+     "do": "type",
+     "target": "label \"Full name\"",
+     "text": "Someone",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "do": "click",
+     "target": "button \"Security\"",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "expect": "visible",
+     "target": "dialog \"Leave without saving?\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 4,
+     "shot": "question",
+     "picture": "leave-unsaved-desktop-question.jpg",
+     "result": "done"
+    },
+    {
+     "step": 5,
+     "do": "press",
+     "key": "Escape",
+     "result": "done"
+    },
+    {
+     "step": 6,
+     "expect": "count",
+     "target": "role \"dialog\"",
+     "is": 0,
+     "result": "passed",
+     "seen": 0
+    },
+    {
+     "step": 7,
+     "expect": "value",
+     "target": "label \"Full name\"",
+     "is": "Someone",
+     "result": "passed",
+     "seen": "Someone"
+    },
+    {
+     "step": 8,
+     "do": "click",
+     "target": "button \"Security\"",
+     "result": "done"
+    },
+    {
+     "step": 9,
+     "do": "click",
+     "target": "button \"Discard changes\"",
+     "result": "done"
+    },
+    {
+     "step": 10,
+     "expect": "visible",
+     "target": "heading \"Security\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 11,
+     "expect": "state",
+     "is": "Ines Moreau",
+     "key": "saved.name",
+     "result": "passed",
+     "seen": "Ines Moreau"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "leave-unsaved",
+   "title": "Leaving with changes asks first",
+   "view": "mobile",
+   "steps": [
+    {
+     "step": 1,
+     "do": "type",
+     "target": "label \"Full name\"",
+     "text": "Someone",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "do": "click",
+     "target": "button \"Security\"",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "expect": "visible",
+     "target": "dialog \"Leave without saving?\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 4,
+     "shot": "question",
+     "picture": "leave-unsaved-mobile-question.jpg",
+     "result": "done"
+    },
+    {
+     "step": 5,
+     "do": "press",
+     "key": "Escape",
+     "result": "done"
+    },
+    {
+     "step": 6,
+     "expect": "count",
+     "target": "role \"dialog\"",
+     "is": 0,
+     "result": "passed",
+     "seen": 0
+    },
+    {
+     "step": 7,
+     "expect": "value",
+     "target": "label \"Full name\"",
+     "is": "Someone",
+     "result": "passed",
+     "seen": "Someone"
+    },
+    {
+     "step": 8,
+     "do": "click",
+     "target": "button \"Security\"",
+     "result": "done"
+    },
+    {
+     "step": 9,
+     "do": "click",
+     "target": "button \"Discard changes\"",
+     "result": "done"
+    },
+    {
+     "step": 10,
+     "expect": "visible",
+     "target": "heading \"Security\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 11,
+     "expect": "state",
+     "is": "Ines Moreau",
+     "key": "saved.name",
+     "result": "passed",
+     "seen": "Ines Moreau"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "sign-out",
+   "title": "Signing out other devices is confirmed first",
+   "view": "desktop",
+   "steps": [
+    {
+     "step": 1,
+     "do": "click",
+     "target": "button \"Sign out other devices\"",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "do": "click",
+     "target": "button \"Keep signed in\"",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "expect": "state",
+     "is": 3,
+     "key": "devices",
+     "result": "passed",
+     "seen": 3
+    },
+    {
+     "step": 4,
+     "do": "click",
+     "target": "button \"Sign out other devices\"",
+     "result": "done"
+    },
+    {
+     "step": 5,
+     "do": "click",
+     "target": "button \"Sign out\"",
+     "result": "done"
+    },
+    {
+     "step": 6,
+     "expect": "visible",
+     "target": "text \"Only this laptop\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 7,
+     "expect": "disabled",
+     "target": "button \"Sign out other devices\"",
+     "result": "passed",
+     "seen": "disabled"
+    }
+   ],
+   "status": "passed"
+  },
+  {
+   "scenario": "sign-out",
+   "title": "Signing out other devices is confirmed first",
+   "view": "mobile",
+   "steps": [
+    {
+     "step": 1,
+     "do": "click",
+     "target": "button \"Sign out other devices\"",
+     "result": "done"
+    },
+    {
+     "step": 2,
+     "do": "click",
+     "target": "button \"Keep signed in\"",
+     "result": "done"
+    },
+    {
+     "step": 3,
+     "expect": "state",
+     "is": 3,
+     "key": "devices",
+     "result": "passed",
+     "seen": 3
+    },
+    {
+     "step": 4,
+     "do": "click",
+     "target": "button \"Sign out other devices\"",
+     "result": "done"
+    },
+    {
+     "step": 5,
+     "do": "click",
+     "target": "button \"Sign out\"",
+     "result": "done"
+    },
+    {
+     "step": 6,
+     "expect": "visible",
+     "target": "text \"Only this laptop\"",
+     "result": "passed",
+     "seen": "visible"
+    },
+    {
+     "step": 7,
+     "expect": "disabled",
+     "target": "button \"Sign out other devices\"",
+     "result": "passed",
+     "seen": "disabled"
+    }
+   ],
+   "status": "passed"
+  }
+ ],
+ "not_verified": [
+  "One browser engine, Chromium. Other browsers, real devices and assistive technology were not used.",
+  "Sizes are CSS pixels of a window, not the size of a device."
+ ]
+}

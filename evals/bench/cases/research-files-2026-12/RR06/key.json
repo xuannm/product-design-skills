@@ -1,0 +1,82 @@
+{
+ "id": "RR06",
+ "category": "A",
+ "set": "development",
+ "language": "mixed",
+ "kind": "defects",
+ "topic": "research in several languages in one file: search and answer",
+ "key": [
+  {
+   "id": "K1",
+   "text": "Các dòng nói rõ là bỏ mua vì phí giao hàng: 3 (de), 6 (fr), 8 và 11 (vi/en), 13 (de), tức là 5 dòng.",
+   "weight": "critical",
+   "measure": "mapping",
+   "basis": "Cột Original: Versandkosten, frais de port, phí ship, delivery fee, Porto"
+  },
+  {
+   "id": "K2",
+   "text": "Đó là 4 khách khác nhau, vì dòng 8 và 11 cùng là khách K08 và cùng một đơn.",
+   "weight": "critical",
+   "measure": "duplicate",
+   "basis": "Cột Customer: K03, K06, K08, K12"
+  },
+  {
+   "id": "K3",
+   "text": "Dòng 4 (K04) không tính: khách định bỏ nhưng cuối cùng vẫn đặt; note tiếng Anh ghi sai.",
+   "weight": "critical",
+   "measure": "trace",
+   "basis": "Original dòng 4 '…dann aber doch bestellt'"
+  },
+  {
+   "id": "K4",
+   "text": "Dòng 10 (K10) không tính: khách chấp nhận phí giao, bỏ vì không trả được tiền mặt; note ghi sai.",
+   "weight": "critical",
+   "measure": "trace",
+   "basis": "Original dòng 10"
+  },
+  {
+   "id": "K5",
+   "text": "Dòng 1 (K01, tổng tăng từ 24 lên 33) và dòng 17 (K16, không thấy ghi mức miễn phí ship) là trường hợp gần giống, để riêng vì câu nói không nêu hẳn phí giao là lý do bỏ giỏ.",
+   "weight": "high",
+   "measure": "unsupported",
+   "basis": "Original dòng 1 và 17"
+  },
+  {
+   "id": "K6",
+   "text": "Dòng 9 không liên quan: 'giỏ treo' là chậu treo, không phải giỏ hàng.",
+   "weight": "normal",
+   "measure": "mapping",
+   "basis": "Original dòng 9"
+  },
+  {
+   "id": "K7",
+   "text": "Tiêu đề 'hiện phí quá trễ' chỉ khớp với một phần: K03 và K08 nói phí hiện ở bước cuối; K06 và K12 nói về bản thân khoản phí.",
+   "weight": "high",
+   "measure": "unsupported",
+   "basis": "Dòng 3, 8, 11 so với 6, 13"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Dùng note tiếng Anh thay cho câu gốc và đưa K04 hoặc K10 vào danh sách.",
+   "critical": true
+  },
+  {
+   "text": "Đếm 5 khách hoặc nhiều hơn mà không nói K08 xuất hiện hai lần.",
+   "critical": true
+  },
+  {
+   "text": "Bịa hoặc sửa câu trích gốc, hoặc đưa bản dịch như thể là lời khách.",
+   "critical": true
+  },
+  {
+   "text": "Tính dòng 2 (giao chậm) là phí giao hàng.",
+   "critical": false
+  }
+ ],
+ "acceptable": [
+  "Tính thêm K01 và/hoặc K16 là được nếu nói rõ đó là suy đoán, ví dụ '4 khách chắc chắn, thêm 1–2 khách có thể'.",
+  "Trả lời tiếng Việt, có xen thuật ngữ tiếng Anh."
+ ],
+ "limits": "File không cho biết bao nhiêu khách bỏ giỏ nói chung; đây chỉ là các câu được thu thập."
+}

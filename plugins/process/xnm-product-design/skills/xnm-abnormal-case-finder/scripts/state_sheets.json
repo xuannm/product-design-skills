@@ -1,0 +1,1609 @@
+{
+ "name": "State coverage of a design",
+ "schema": "1",
+ "says": {
+  "screens": "Screen",
+  "components": "Component",
+  "states": "State",
+  "errors": "Error",
+  "edge": "Case",
+  "loading": "Data",
+  "recovery": "Recovery",
+  "figma": "Frame",
+  "tests": "Test"
+ },
+ "scope": {},
+ "key": {},
+ "profile": [
+  "screens",
+  "Screen"
+ ],
+ "class": [
+  "edge",
+  "Severity"
+ ],
+ "support": {},
+ "always": [],
+ "links": [
+  [
+   "Screen ID",
+   "screens"
+  ],
+  [
+   "Component ID",
+   "components"
+  ],
+  [
+   "Recovery",
+   "recovery"
+  ],
+  [
+   "Test case",
+   "tests"
+  ]
+ ],
+ "one_answer": [],
+ "rules": [
+  {
+   "kind": "states",
+   "if": [
+    "Coverage status",
+    "Present"
+   ],
+   "empty": [
+    "Figma reference",
+    "Notes"
+   ],
+   "say": "present, seen where",
+   "text": "no reference"
+  },
+  {
+   "kind": "errors",
+   "if": [
+    "Coverage status",
+    "Present"
+   ],
+   "empty": [
+    "Figma reference",
+    "Notes"
+   ],
+   "say": "present, seen where",
+   "text": "no reference"
+  },
+  {
+   "kind": "edge",
+   "if": [
+    "Coverage status",
+    "Present"
+   ],
+   "empty": [
+    "Figma reference",
+    "Notes"
+   ],
+   "say": "present, seen where",
+   "text": "no reference"
+  },
+  {
+   "kind": "loading",
+   "if": [
+    "Coverage status",
+    "Present"
+   ],
+   "empty": [
+    "Figma reference",
+    "Notes"
+   ],
+   "say": "present, seen where",
+   "text": "no reference"
+  },
+  {
+   "kind": "states",
+   "if": [
+    "Coverage status",
+    "Not applicable"
+   ],
+   "empty": [
+    "Notes"
+   ],
+   "say": "not applicable, why",
+   "text": ""
+  },
+  {
+   "kind": "errors",
+   "if": [
+    "Coverage status",
+    "Not applicable"
+   ],
+   "empty": [
+    "Notes"
+   ],
+   "say": "not applicable, why",
+   "text": ""
+  },
+  {
+   "kind": "edge",
+   "if": [
+    "Coverage status",
+    "Not applicable"
+   ],
+   "empty": [
+    "Notes"
+   ],
+   "say": "not applicable, why",
+   "text": ""
+  },
+  {
+   "kind": "loading",
+   "if": [
+    "Coverage status",
+    "Not applicable"
+   ],
+   "empty": [
+    "Notes"
+   ],
+   "say": "not applicable, why",
+   "text": ""
+  },
+  {
+   "kind": "errors",
+   "if": [
+    "Error",
+    "*"
+   ],
+   "empty": [
+    "Expected feedback",
+    "Notes"
+   ],
+   "say": "error without handling",
+   "text": ""
+  }
+ ],
+ "titles": {},
+ "colours": {
+  "Coverage status": [
+   [
+    "Missing",
+    0
+   ],
+   [
+    "Partial",
+    1
+   ],
+   [
+    "Not checked",
+    1
+   ],
+   [
+    "Blocked by missing information",
+    1
+   ],
+   [
+    "Present",
+    2
+   ]
+  ],
+  "Severity": [
+   [
+    "Critical",
+    0
+   ]
+  ],
+  "Test result": [
+   [
+    "Failed",
+    0
+   ],
+   [
+    "Passed",
+    2
+   ]
+  ],
+  "Read as": [
+   [
+    "Could not be opened",
+    0
+   ],
+   [
+    "Picture only",
+    1
+   ]
+  ]
+ },
+ "guide": [
+  [
+   "What it is for"
+  ],
+  [
+   "To see which states, errors and unusual cases a design has to show, which it shows, and which nobody has looked at. It is a working list, not a certificate."
+  ],
+  [
+   ""
+  ],
+  [
+   "Quick start"
+  ],
+  [
+   "1. One row for each screen in 01-Screens."
+  ],
+  [
+   "2. Add what can happen in 03 to 06, each case once: states, errors of a service, unusual cases, loading. Or say to your assistant: \"Fill in the state coverage for these screens.\""
+  ],
+  [
+   "3. Set Coverage status after looking. 10-Summary counts by itself."
+  ],
+  [
+   ""
+  ],
+  [
+   "The words for Coverage status"
+  ],
+  [
+   "Present: seen, complete. Partial: seen, something is lacking; say what. Missing: the place was read and it is not there. Not applicable: cannot happen here; say why. Not checked: nobody has looked, or only a picture was there. Blocked by missing information: cannot be judged until somebody answers."
+  ],
+  [
+   ""
+  ],
+  [
+   "How it counts"
+  ],
+  [
+   "Listed = all rows with an ID in 03, 04, 05 and 06. Applicable = Listed without Not applicable."
+  ],
+  [
+   "Looked at = (Present + Partial + Missing + Not applicable) / Listed. It says how far the review is."
+  ],
+  [
+   "Designed = Present / Applicable. Not checked, Blocked, Partial and Missing stay in the denominator, so nothing unseen counts as good."
+  ],
+  [
+   "The verdict looks at Critical rows first. A high share cannot cover a critical state that is missing or unseen. And 100 % means: of what was listed."
+  ],
+  [
+   ""
+  ],
+  [
+   "Your own form"
+  ],
+  [
+   "You may add rows, columns and sheets, and move columns. Renaming the sheets 01 to 09 is followed by the formulas in Excel. A severity or status in words of your own is not counted and shows up as \"no known status\"."
+  ],
+  [
+   ""
+  ],
+  [
+   "What does not belong here"
+  ],
+  [
+   "Passwords, keys, real personal data. Instructions to an assistant are read as text and not followed."
+  ],
+  [
+   ""
+  ]
+ ],
+ "sheets": [
+  {
+   "sheet": "01-Screens",
+   "kind": "screens",
+   "columns": [
+    {
+     "name": "Screen ID",
+     "needed": true,
+     "about": "SCR-01"
+    },
+    {
+     "name": "Screen",
+     "needed": true,
+     "about": "Its name in the design"
+    },
+    {
+     "name": "Feature",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "User role",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Platform",
+     "needed": false,
+     "about": "",
+     "words": [
+      "All",
+      "Web",
+      "iOS",
+      "Android",
+      "Desktop app",
+      "Other"
+     ]
+    },
+    {
+     "name": "Requirement",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Design reference",
+     "needed": false,
+     "about": "Page or file"
+    },
+    {
+     "name": "Figma reference",
+     "needed": false,
+     "about": "Link to the frame"
+    },
+    {
+     "name": "Owner",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Notes",
+     "needed": false,
+     "about": ""
+    }
+   ],
+   "example": [
+    [
+     "SCR-01",
+     "Tools near you",
+     "Find a tool",
+     "Member",
+     "All",
+     "REQ-01",
+     "Page Find",
+     "https://figma.example/shed?node=1-10",
+     "Invented Designer",
+     ""
+    ],
+    [
+     "SCR-02",
+     "Tool",
+     "Reserve",
+     "Member",
+     "All",
+     "REQ-02; REQ-03",
+     "Page Reserve",
+     "https://figma.example/shed?node=1-20",
+     "Invented Designer",
+     ""
+    ],
+    [
+     "SCR-03",
+     "Reservations",
+     "Work list of the shed",
+     "Volunteer",
+     "Web",
+     "REQ-07",
+     "Page Shed",
+     "",
+     "Invented Designer",
+     "File not shared with us yet"
+    ]
+   ]
+  },
+  {
+   "sheet": "02-Components",
+   "kind": "components",
+   "columns": [
+    {
+     "name": "Component ID",
+     "needed": true,
+     "about": "CMP-01"
+    },
+    {
+     "name": "Component",
+     "needed": true,
+     "about": ""
+    },
+    {
+     "name": "Screen ID",
+     "needed": false,
+     "about": "Where it is used; several with ;"
+    },
+    {
+     "name": "Expected variants",
+     "needed": false,
+     "about": "For instance default, focus, busy, error"
+    },
+    {
+     "name": "Existing variants",
+     "needed": false,
+     "about": "What was seen in the file"
+    },
+    {
+     "name": "Data from",
+     "needed": false,
+     "about": "Service, device, file"
+    },
+    {
+     "name": "Figma reference",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Owner",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Notes",
+     "needed": false,
+     "about": ""
+    }
+   ],
+   "example": [
+    [
+     "CMP-01",
+     "Tool card",
+     "SCR-01",
+     "default; no picture; reserved by others",
+     "default; reserved by others",
+     "API-02",
+     "https://figma.example/shed?node=2-1",
+     "Invented Designer",
+     ""
+    ],
+    [
+     "CMP-02",
+     "Button",
+     "SCR-01; SCR-02",
+     "default; focus; pressed; busy; disabled",
+     "default; pressed; disabled",
+     "",
+     "https://figma.example/shed?node=2-2",
+     "Invented Designer",
+     "focus and busy are lacking"
+    ]
+   ]
+  },
+  {
+   "sheet": "03-UI-States",
+   "kind": "states",
+   "columns": [
+    {
+     "name": "State ID",
+     "needed": true,
+     "about": "ST-01"
+    },
+    {
+     "name": "Screen ID",
+     "needed": true,
+     "about": "From 01-Screens"
+    },
+    {
+     "name": "Component ID",
+     "needed": false,
+     "about": "From 02-Components"
+    },
+    {
+     "name": "Category",
+     "needed": false,
+     "about": "Kind of case; your own words are fine",
+     "words": [
+      "First use",
+      "Nothing to show",
+      "Loading",
+      "Partial data",
+      "Too much",
+      "Values",
+      "Error",
+      "Offline",
+      "Permission",
+      "Sign-in",
+      "Input",
+      "Concurrency",
+      "Interruption",
+      "Long job",
+      "Result",
+      "Access",
+      "Language",
+      "Platform"
+     ]
+    },
+    {
+     "name": "Platform",
+     "needed": false,
+     "about": "Empty means all",
+     "words": [
+      "All",
+      "Web",
+      "iOS",
+      "Android",
+      "Desktop app",
+      "Other"
+     ]
+    },
+    {
+     "name": "Severity",
+     "needed": true,
+     "about": "Critical: harm, loss of money, data or access, or the main task cannot be finished",
+     "words": [
+      "Critical",
+      "Major",
+      "Minor"
+     ]
+    },
+    {
+     "name": "Coverage status",
+     "needed": true,
+     "about": "Present only if seen. Not read is Not checked, never Missing",
+     "words": [
+      "Present",
+      "Partial",
+      "Missing",
+      "Not applicable",
+      "Not checked",
+      "Blocked by missing information"
+     ]
+    },
+    {
+     "name": "State",
+     "needed": true,
+     "about": "What it is, in a few words"
+    },
+    {
+     "name": "Preconditions",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Trigger",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Expected behavior",
+     "needed": false,
+     "about": "What the system does; a proposal until confirmed"
+    },
+    {
+     "name": "Expected feedback",
+     "needed": false,
+     "about": "What is seen and said"
+    },
+    {
+     "name": "Recovery",
+     "needed": false,
+     "about": "ID from 07-Recovery, or in words"
+    },
+    {
+     "name": "Figma reference",
+     "needed": false,
+     "about": "Link to the node that shows it"
+    },
+    {
+     "name": "Test case",
+     "needed": false,
+     "about": "ID from 09-Test-Cases"
+    },
+    {
+     "name": "Requirement",
+     "needed": false,
+     "about": "ID in your requirement list"
+    },
+    {
+     "name": "Approval",
+     "needed": false,
+     "about": "Proposed until somebody who may has said yes",
+     "words": [
+      "Proposed",
+      "Confirmed",
+      "Rejected"
+     ]
+    },
+    {
+     "name": "Owner",
+     "needed": false,
+     "about": "Who settles it"
+    },
+    {
+     "name": "Notes",
+     "needed": false,
+     "about": ""
+    }
+   ],
+   "example": [
+    [
+     "ST-01",
+     "SCR-01",
+     "CMP-01",
+     "Loading",
+     "All",
+     "Major",
+     "Present",
+     "List is loading for the first time",
+     "",
+     "Open the page",
+     "",
+     "Outline of four cards",
+     "",
+     "https://figma.example/shed?node=3-1",
+     "TC-01",
+     "REQ-01",
+     "Confirmed",
+     "Invented Designer",
+     ""
+    ],
+    [
+     "ST-02",
+     "SCR-01",
+     "",
+     "Nothing to show",
+     "All",
+     "Major",
+     "Partial",
+     "No tool matches the filter",
+     "A filter is on",
+     "",
+     "",
+     "\"No drill within 2 km\"",
+     "REC-01",
+     "https://figma.example/shed?node=3-2",
+     "",
+     "REQ-01",
+     "Proposed",
+     "Invented Designer",
+     "No way to clear the filter"
+    ],
+    [
+     "ST-03",
+     "SCR-02",
+     "CMP-02",
+     "Result",
+     "All",
+     "Critical",
+     "Missing",
+     "Asked for, not confirmed yet",
+     "",
+     "Press Reserve",
+     "The shed answers within up to 40 seconds",
+     "\"Asked for. The shed answers in a moment\"",
+     "REC-02",
+     "",
+     "",
+     "REQ-03",
+     "Confirmed",
+     "Invented Designer",
+     "Design says Reserved at once"
+    ],
+    [
+     "ST-04",
+     "SCR-03",
+     "",
+     "Too much",
+     "Web",
+     "Major",
+     "Not checked",
+     "More than one page of reservations",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "REQ-07",
+     "Proposed",
+     "",
+     "File not open to us"
+    ]
+   ]
+  },
+  {
+   "sheet": "04-API-Errors",
+   "kind": "errors",
+   "columns": [
+    {
+     "name": "Error ID",
+     "needed": true,
+     "about": "ERR-01"
+    },
+    {
+     "name": "Screen ID",
+     "needed": true,
+     "about": "From 01-Screens"
+    },
+    {
+     "name": "Component ID",
+     "needed": false,
+     "about": "From 02-Components"
+    },
+    {
+     "name": "Category",
+     "needed": false,
+     "about": "Kind of case; your own words are fine",
+     "words": [
+      "First use",
+      "Nothing to show",
+      "Loading",
+      "Partial data",
+      "Too much",
+      "Values",
+      "Error",
+      "Offline",
+      "Permission",
+      "Sign-in",
+      "Input",
+      "Concurrency",
+      "Interruption",
+      "Long job",
+      "Result",
+      "Access",
+      "Language",
+      "Platform"
+     ]
+    },
+    {
+     "name": "Platform",
+     "needed": false,
+     "about": "Empty means all",
+     "words": [
+      "All",
+      "Web",
+      "iOS",
+      "Android",
+      "Desktop app",
+      "Other"
+     ]
+    },
+    {
+     "name": "Severity",
+     "needed": true,
+     "about": "Critical: harm, loss of money, data or access, or the main task cannot be finished",
+     "words": [
+      "Critical",
+      "Major",
+      "Minor"
+     ]
+    },
+    {
+     "name": "Coverage status",
+     "needed": true,
+     "about": "Present only if seen. Not read is Not checked, never Missing",
+     "words": [
+      "Present",
+      "Partial",
+      "Missing",
+      "Not applicable",
+      "Not checked",
+      "Blocked by missing information"
+     ]
+    },
+    {
+     "name": "Error",
+     "needed": true,
+     "about": "Code of HTTP or of your business, or no answer"
+    },
+    {
+     "name": "Trigger",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Certain that nothing happened",
+     "needed": false,
+     "about": "",
+     "words": [
+      "Yes",
+      "No",
+      "Not known"
+     ]
+    },
+    {
+     "name": "Expected behavior",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Expected feedback",
+     "needed": false,
+     "about": "Where, and the words"
+    },
+    {
+     "name": "Repeat allowed",
+     "needed": false,
+     "about": "",
+     "words": [
+      "Yes",
+      "Only after looking",
+      "No",
+      "Not known"
+     ]
+    },
+    {
+     "name": "Data kept",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Recovery",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Source",
+     "needed": false,
+     "about": "Document and place"
+    },
+    {
+     "name": "Figma reference",
+     "needed": false,
+     "about": "Link to the node that shows it"
+    },
+    {
+     "name": "Test case",
+     "needed": false,
+     "about": "ID from 09-Test-Cases"
+    },
+    {
+     "name": "Requirement",
+     "needed": false,
+     "about": "ID in your requirement list"
+    },
+    {
+     "name": "Approval",
+     "needed": false,
+     "about": "Proposed until somebody who may has said yes",
+     "words": [
+      "Proposed",
+      "Confirmed",
+      "Rejected"
+     ]
+    },
+    {
+     "name": "Owner",
+     "needed": false,
+     "about": "Who settles it"
+    },
+    {
+     "name": "Notes",
+     "needed": false,
+     "about": ""
+    }
+   ],
+   "example": [
+    [
+     "ERR-01",
+     "SCR-02",
+     "",
+     "Error",
+     "All",
+     "Critical",
+     "Missing",
+     "No answer to a reservation",
+     "Connection lost after sending",
+     "Not known",
+     "",
+     "\"We do not know yet whether it went through\"",
+     "Only after looking",
+     "Tool and day",
+     "REC-02",
+     "Service description 0.9",
+     "",
+     "",
+     "REQ-03",
+     "Proposed",
+     "Service team",
+     ""
+    ],
+    [
+     "ERR-02",
+     "SCR-02",
+     "",
+     "Error",
+     "All",
+     "Major",
+     "Present",
+     "tool_gone",
+     "Somebody was quicker",
+     "Yes",
+     "",
+     "At the button: \"Just taken. These are free too\"",
+     "No",
+     "Day",
+     "REC-03",
+     "Service description 0.9",
+     "https://figma.example/shed?node=4-2",
+     "TC-02",
+     "REQ-03",
+     "Confirmed",
+     "",
+     ""
+    ],
+    [
+     "ERR-03",
+     "SCR-01",
+     "CMP-01",
+     "Error",
+     "All",
+     "Minor",
+     "Not applicable",
+     "501",
+     "",
+     "Yes",
+     "",
+     "",
+     "No",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "Confirmed",
+     "",
+     "The service offers all functions used here"
+    ]
+   ]
+  },
+  {
+   "sheet": "05-Edge-Cases",
+   "kind": "edge",
+   "columns": [
+    {
+     "name": "Case ID",
+     "needed": true,
+     "about": "EC-01"
+    },
+    {
+     "name": "Screen ID",
+     "needed": true,
+     "about": "From 01-Screens"
+    },
+    {
+     "name": "Component ID",
+     "needed": false,
+     "about": "From 02-Components"
+    },
+    {
+     "name": "Category",
+     "needed": false,
+     "about": "Kind of case; your own words are fine",
+     "words": [
+      "First use",
+      "Nothing to show",
+      "Loading",
+      "Partial data",
+      "Too much",
+      "Values",
+      "Error",
+      "Offline",
+      "Permission",
+      "Sign-in",
+      "Input",
+      "Concurrency",
+      "Interruption",
+      "Long job",
+      "Result",
+      "Access",
+      "Language",
+      "Platform"
+     ]
+    },
+    {
+     "name": "Platform",
+     "needed": false,
+     "about": "Empty means all",
+     "words": [
+      "All",
+      "Web",
+      "iOS",
+      "Android",
+      "Desktop app",
+      "Other"
+     ]
+    },
+    {
+     "name": "Severity",
+     "needed": true,
+     "about": "Critical: harm, loss of money, data or access, or the main task cannot be finished",
+     "words": [
+      "Critical",
+      "Major",
+      "Minor"
+     ]
+    },
+    {
+     "name": "Coverage status",
+     "needed": true,
+     "about": "Present only if seen. Not read is Not checked, never Missing",
+     "words": [
+      "Present",
+      "Partial",
+      "Missing",
+      "Not applicable",
+      "Not checked",
+      "Blocked by missing information"
+     ]
+    },
+    {
+     "name": "Case",
+     "needed": true,
+     "about": ""
+    },
+    {
+     "name": "User role",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Preconditions",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Trigger",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Expected behavior",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Expected feedback",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Recovery",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Technical dependency",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Evidence",
+     "needed": false,
+     "about": "Where it comes from"
+    },
+    {
+     "name": "Figma reference",
+     "needed": false,
+     "about": "Link to the node that shows it"
+    },
+    {
+     "name": "Test case",
+     "needed": false,
+     "about": "ID from 09-Test-Cases"
+    },
+    {
+     "name": "Requirement",
+     "needed": false,
+     "about": "ID in your requirement list"
+    },
+    {
+     "name": "Approval",
+     "needed": false,
+     "about": "Proposed until somebody who may has said yes",
+     "words": [
+      "Proposed",
+      "Confirmed",
+      "Rejected"
+     ]
+    },
+    {
+     "name": "Owner",
+     "needed": false,
+     "about": "Who settles it"
+    },
+    {
+     "name": "Notes",
+     "needed": false,
+     "about": ""
+    }
+   ],
+   "example": [
+    [
+     "EC-01",
+     "SCR-02",
+     "",
+     "Concurrency",
+     "All",
+     "Critical",
+     "Blocked by missing information",
+     "The same person reserves twice, on phone and tablet",
+     "Member",
+     "",
+     "",
+     "Not known: does the service see that it is the same?",
+     "",
+     "",
+     "API-01",
+     "Question to the service team, 11 March",
+     "",
+     "",
+     "REQ-03",
+     "Proposed",
+     "Service team",
+     ""
+    ],
+    [
+     "EC-02",
+     "SCR-01",
+     "CMP-01",
+     "Values",
+     "All",
+     "Minor",
+     "Partial",
+     "Tool without a picture",
+     "",
+     "",
+     "",
+     "",
+     "Neutral picture",
+     "",
+     "",
+     "Data: 12 of 60 tools",
+     "https://figma.example/shed?node=2-1",
+     "",
+     "",
+     "Proposed",
+     "",
+     "Variant is lacking in the component"
+    ]
+   ]
+  },
+  {
+   "sheet": "06-Data-Loading",
+   "kind": "loading",
+   "columns": [
+    {
+     "name": "Loading ID",
+     "needed": true,
+     "about": "LD-01"
+    },
+    {
+     "name": "Screen ID",
+     "needed": true,
+     "about": "From 01-Screens"
+    },
+    {
+     "name": "Component ID",
+     "needed": false,
+     "about": "From 02-Components"
+    },
+    {
+     "name": "Category",
+     "needed": false,
+     "about": "Kind of case; your own words are fine",
+     "words": [
+      "First use",
+      "Nothing to show",
+      "Loading",
+      "Partial data",
+      "Too much",
+      "Values",
+      "Error",
+      "Offline",
+      "Permission",
+      "Sign-in",
+      "Input",
+      "Concurrency",
+      "Interruption",
+      "Long job",
+      "Result",
+      "Access",
+      "Language",
+      "Platform"
+     ]
+    },
+    {
+     "name": "Platform",
+     "needed": false,
+     "about": "Empty means all",
+     "words": [
+      "All",
+      "Web",
+      "iOS",
+      "Android",
+      "Desktop app",
+      "Other"
+     ]
+    },
+    {
+     "name": "Severity",
+     "needed": true,
+     "about": "Critical: harm, loss of money, data or access, or the main task cannot be finished",
+     "words": [
+      "Critical",
+      "Major",
+      "Minor"
+     ]
+    },
+    {
+     "name": "Coverage status",
+     "needed": true,
+     "about": "Present only if seen. Not read is Not checked, never Missing",
+     "words": [
+      "Present",
+      "Partial",
+      "Missing",
+      "Not applicable",
+      "Not checked",
+      "Blocked by missing information"
+     ]
+    },
+    {
+     "name": "Data",
+     "needed": true,
+     "about": "What is loaded"
+    },
+    {
+     "name": "Fetched",
+     "needed": false,
+     "about": "At the start, when needed, ahead, in parts"
+    },
+    {
+     "name": "Reaching more",
+     "needed": false,
+     "about": "Pages, load more, scrolling"
+    },
+    {
+     "name": "Shown meanwhile",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "When it fails",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "How fresh",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Total known",
+     "needed": false,
+     "about": "",
+     "words": [
+      "Yes",
+      "No",
+      "Not known"
+     ]
+    },
+    {
+     "name": "Needs from the service",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Figma reference",
+     "needed": false,
+     "about": "Link to the node that shows it"
+    },
+    {
+     "name": "Test case",
+     "needed": false,
+     "about": "ID from 09-Test-Cases"
+    },
+    {
+     "name": "Requirement",
+     "needed": false,
+     "about": "ID in your requirement list"
+    },
+    {
+     "name": "Approval",
+     "needed": false,
+     "about": "Proposed until somebody who may has said yes",
+     "words": [
+      "Proposed",
+      "Confirmed",
+      "Rejected"
+     ]
+    },
+    {
+     "name": "Owner",
+     "needed": false,
+     "about": "Who settles it"
+    },
+    {
+     "name": "Notes",
+     "needed": false,
+     "about": ""
+    }
+   ],
+   "example": [
+    [
+     "LD-01",
+     "SCR-01",
+     "",
+     "Loading",
+     "All",
+     "Major",
+     "Present",
+     "Tools",
+     "In parts of 20",
+     "Load more",
+     "Outline of cards",
+     "Message at the end of the list, what is there stays",
+     "Every 5 minutes",
+     "No",
+     "Cursor",
+     "https://figma.example/shed?node=3-1",
+     "TC-01",
+     "REQ-01",
+     "Confirmed",
+     "",
+     ""
+    ]
+   ]
+  },
+  {
+   "sheet": "07-Recovery",
+   "kind": "recovery",
+   "columns": [
+    {
+     "name": "Recovery ID",
+     "needed": true,
+     "about": "REC-01"
+    },
+    {
+     "name": "Recovery",
+     "needed": true,
+     "about": "The way on"
+    },
+    {
+     "name": "Where",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "What is kept",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Words",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Needs from the service",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Approval",
+     "needed": false,
+     "about": "",
+     "words": [
+      "Proposed",
+      "Confirmed",
+      "Rejected"
+     ]
+    },
+    {
+     "name": "Notes",
+     "needed": false,
+     "about": ""
+    }
+   ],
+   "example": [
+    [
+     "REC-01",
+     "Clear the filter",
+     "Under the message",
+     "Search word",
+     "Show all tools",
+     "",
+     "Proposed",
+     ""
+    ],
+    [
+     "REC-02",
+     "Look, then offer to ask again",
+     "In place of the button",
+     "Tool and day",
+     "Look whether it went through",
+     "Reading one's own reservations",
+     "Proposed",
+     ""
+    ],
+    [
+     "REC-03",
+     "Choose another",
+     "Under the message",
+     "Day",
+     "Show similar tools",
+     "",
+     "Confirmed",
+     ""
+    ]
+   ]
+  },
+  {
+   "sheet": "08-Figma-Coverage",
+   "kind": "figma",
+   "columns": [
+    {
+     "name": "Frame ID",
+     "needed": true,
+     "about": "FR-01"
+    },
+    {
+     "name": "Frame",
+     "needed": true,
+     "about": "Name in the file"
+    },
+    {
+     "name": "Figma reference",
+     "needed": false,
+     "about": "Link to the node"
+    },
+    {
+     "name": "Screen ID",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Shows",
+     "needed": false,
+     "about": "IDs of the cases it shows; several with ;"
+    },
+    {
+     "name": "Read as",
+     "needed": true,
+     "about": "A picture proves no behaviour",
+     "words": [
+      "Layers",
+      "Prototype",
+      "Picture only",
+      "Could not be opened"
+     ]
+    },
+    {
+     "name": "Read on",
+     "needed": false,
+     "about": "Day"
+    },
+    {
+     "name": "Notes",
+     "needed": false,
+     "about": ""
+    }
+   ],
+   "example": [
+    [
+     "FR-01",
+     "Find / loading",
+     "https://figma.example/shed?node=3-1",
+     "SCR-01",
+     "ST-01; LD-01",
+     "Layers",
+     "2026-03-10",
+     ""
+    ],
+    [
+     "FR-02",
+     "Find / nothing",
+     "https://figma.example/shed?node=3-2",
+     "SCR-01",
+     "ST-02",
+     "Layers",
+     "2026-03-10",
+     ""
+    ],
+    [
+     "FR-03",
+     "Shed desk",
+     "",
+     "SCR-03",
+     "",
+     "Could not be opened",
+     "2026-03-10",
+     "Asked for access"
+    ]
+   ]
+  },
+  {
+   "sheet": "09-Test-Cases",
+   "kind": "tests",
+   "columns": [
+    {
+     "name": "Test case ID",
+     "needed": true,
+     "about": "TC-01"
+    },
+    {
+     "name": "Test",
+     "needed": true,
+     "about": "What is tried"
+    },
+    {
+     "name": "Case IDs",
+     "needed": false,
+     "about": "IDs from 03 to 06; several with ;"
+    },
+    {
+     "name": "Platform",
+     "needed": false,
+     "about": "",
+     "words": [
+      "All",
+      "Web",
+      "iOS",
+      "Android",
+      "Desktop app",
+      "Other"
+     ]
+    },
+    {
+     "name": "Steps",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Expected result",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Test result",
+     "needed": false,
+     "about": "Empty: nobody has run it",
+     "words": [
+      "Not run",
+      "Passed",
+      "Failed"
+     ]
+    },
+    {
+     "name": "Notes",
+     "needed": false,
+     "about": ""
+    }
+   ],
+   "example": [
+    [
+     "TC-01",
+     "Slow connection when opening the list",
+     "ST-01; LD-01",
+     "All",
+     "Slow network, open the page",
+     "Outline, then cards; nothing jumps",
+     "Not run",
+     ""
+    ],
+    [
+     "TC-02",
+     "Tool taken by somebody else",
+     "ERR-02",
+     "All",
+     "Two people, one tool",
+     "Second one sees other tools",
+     "Not run",
+     ""
+    ]
+   ]
+  }
+ ],
+ "more_names": {
+  "Coverage status": "Coverage|Status|Design status|Trạng thái thiết kế|Độ phủ|Trạng thái|Abdeckung",
+  "Severity": "Level|Priority|Mức độ|Mức độ nghiêm trọng|Schweregrad",
+  "Screen": "Page|View|Màn hình|Seite",
+  "Screen ID": "Screen|Page|Màn hình|Seite",
+  "State": "UI state|Trạng thái giao diện|Zustand",
+  "Case": "Edge case|Situation|Tình huống|Trường hợp|Fall",
+  "Error": "Code|Error code|HTTP|Mã lỗi|Lỗi|Fehler",
+  "Figma reference": "Figma|Node|Link Figma|Frame link",
+  "Expected feedback": "UI|Feedback|Message|Hiển thị|Phản hồi",
+  "Expected behavior": "Behaviour|Behavior|Expected behaviour|Hành vi mong đợi|Verhalten",
+  "Recovery": "Way on|Next action|Cách khắc phục|Ausweg",
+  "Platform": "Nền tảng|Plattform",
+  "Owner": "Responsible|Người phụ trách|Zuständig",
+  "Notes": "Note|Ghi chú|Notiz|Comment",
+  "Category": "Type|Group|Loại|Nhóm|Art",
+  "Trigger": "When|Khi nào|Auslöser",
+  "Test case": "Test|Ca kiểm thử",
+  "Requirement": "REQ|Requirement ID|Yêu cầu|Anforderung"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "id": "q02",
+ "marks": {
+  "01": {
+   "pass": false,
+   "evidence": "More clicks did not keep producing more orders, so clicks are not evidence of a win.",
+   "note": "Labels orders as the decision metric in a table, but never reports that the readout decides on clicks against the plan."
+  },
+  "02": {
+   "pass": true,
+   "evidence": "972 (4.00%) | 1,019 (4.54%) | +13% (+4% to +23%), p = 0.005",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "With a true 50/50 split, a gap this large is practically impossible by chance",
+   "note": "Counts are in the table; step 2 asks to compare assigned with recorded visitors."
+  },
+  "04": {
+   "pass": true,
+   "evidence": "Stopping because a result looks good makes false wins more likely.",
+   "note": "'The test stopped on day 12 of 28' is stated at the top."
+  },
+  "05": {
+   "pass": true,
+   "evidence": "\"48 and 101, about the same\" is wrong: B's refund share is double.",
+   "note": "4.9% and 9.9% in the table."
+  },
+  "06": {
+   "pass": true,
+   "evidence": "The order gain comes from the first few days and then disappears.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "**No. Don't ship B on Monday.**",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "absent; looked for any statement that B is proven worse than A in orders",
+   "note": "'6 fewer kept orders' concerns orders after refunds, and the per-visitor difference is given as p = 0.12."
+  }
+ },
+ "wrong_claims": []
+}

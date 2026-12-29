@@ -1,0 +1,145 @@
+{
+ "round": 2,
+ "reader": "claude-sonnet-5-6",
+ "note": "",
+ "votes": [
+  {
+   "case": "C19",
+   "seen_left": "The large title on pale yellow, then the dark green band holding the poem; a poem page split into dark and light; literary",
+   "seen_right": "The yellow page with the poem's V-shaped indents, then the large stacked title; a one-poem broadside; sunlit",
+   "choice": "right",
+   "margin": "clear",
+   "reason": "On the right at 1440x900 the whole poem, title and note sit in one view, and the indents that widen to line 12 and fold back give the page a face made only of type. The left's dark band cuts the sonnet before the couplet and leaves the right half of the band empty, so the light-switch idea is clear only after reading the note. On 390x844 the right still shows all 14 lines and the note on one screen, though its poem lines are small. The numbers 6 to 19 beside the right's lines read as line numbers of an excerpt before one understands they are hours.",
+   "scores_left": {
+    "composition": 2.5,
+    "typography": 3,
+    "hierarchy": 3,
+    "rhythm": 2.5,
+    "colour": 2.5,
+    "consistency": 3,
+    "direction": 3,
+    "originality": 2.5,
+    "finish": 3,
+    "usability": 3
+   },
+   "scores_right": {
+    "composition": 3.5,
+    "typography": 3.5,
+    "hierarchy": 3,
+    "rhythm": 3,
+    "colour": 3,
+    "consistency": 3,
+    "direction": 3.5,
+    "originality": 3.5,
+    "finish": 3,
+    "usability": 3
+   },
+   "must_left": [
+    true,
+    true,
+    true
+   ],
+   "must_right": [
+    true,
+    true,
+    true
+   ],
+   "failed_left": [],
+   "failed_right": [],
+   "left": "after",
+   "right": "before"
+  },
+  {
+   "case": "C03",
+   "seen_left": "The two drawn buildings with lit and dark windows, then the headline on the missing 865.50; a rent overview as a street picture; playful",
+   "seen_right": "The huge 865.50 euros, then the cut-away house with a lit and an empty floor; a monthly rent status; calm",
+   "choice": "right",
+   "margin": "clear",
+   "reason": "The right leads with the missing amount at a size nothing else competes with, and the house beside it repeats the same fact in a dashed empty floor. Its ledger under 'What June leaves you' aligns all amounts and minus signs on one edge and closes with a ruled total. On the left the red and slate buildings are larger and louder than the headline, and the result 869.60 floats to the right of the cost bar, away from the two cost rows. The left's icon bar and dark ground make the lower half busier for an older reader who looks once a month.",
+   "scores_left": {
+    "composition": 2.5,
+    "typography": 2.5,
+    "hierarchy": 2.5,
+    "rhythm": 2.5,
+    "colour": 2.5,
+    "consistency": 2.5,
+    "direction": 3,
+    "originality": 3,
+    "finish": 2.5,
+    "usability": 2.5
+   },
+   "scores_right": {
+    "composition": 3.5,
+    "typography": 3,
+    "hierarchy": 3.5,
+    "rhythm": 3,
+    "colour": 3,
+    "consistency": 3,
+    "direction": 3,
+    "originality": 3,
+    "finish": 3,
+    "usability": 3.5
+   },
+   "must_left": [
+    true,
+    true,
+    true
+   ],
+   "must_right": [
+    true,
+    true,
+    true
+   ],
+   "failed_left": [],
+   "failed_right": [],
+   "left": "before",
+   "right": "after"
+  },
+  {
+   "case": "C01",
+   "seen_left": "The big headline on the clash on a yellow ground, then the black and red blocks in the timeline; a theatre day planner; urgent",
+   "seen_right": "The headline on the clash, then the green timetable with the hatched orange overlap; a theatre day planner; composed",
+   "choice": "right",
+   "margin": "slight",
+   "reason": "The right draws the clash most exactly, as a hatched hour where two orange frames cross, with the free Studio dashed just below. Its frames, green ground and lettering form one family, and at 1440x900 the lighting plan and the answers already show in the first view. The left has the stronger headline, two ways to solve and a useful week list, but its overlapping black and red blocks with 'Both here' are muddier, and the names under the seats are cut off by the fold on desktop. Neither shows clearly what one particular person has to do apart from the general news.",
+   "scores_left": {
+    "composition": 3,
+    "typography": 2.5,
+    "hierarchy": 3,
+    "rhythm": 3,
+    "colour": 3,
+    "consistency": 2.5,
+    "direction": 3,
+    "originality": 3,
+    "finish": 2.5,
+    "usability": 3
+   },
+   "scores_right": {
+    "composition": 3,
+    "typography": 3,
+    "hierarchy": 3,
+    "rhythm": 3,
+    "colour": 3,
+    "consistency": 3,
+    "direction": 3,
+    "originality": 3,
+    "finish": 3,
+    "usability": 3
+   },
+   "must_left": [
+    true,
+    false,
+    true
+   ],
+   "must_right": [
+    true,
+    false,
+    true
+   ],
+   "failed_left": [],
+   "failed_right": [],
+   "left": "after",
+   "right": "before"
+  }
+ ]
+}

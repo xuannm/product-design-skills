@@ -1,0 +1,5 @@
+{"baseline":"Checkout 2.1 dev 2026-03-14","frames":[
+{"id":"1:1","page":"Checkout","section":"Ready","name":"Basket / default","width":390,"height":844,"texts":{"1:2":"Your basket","1:3":"Go to payment"},"components":["Button/primary","List item","List item","Banner"],"links":["1:10"],"image_hash":"a2"},
+{"id":"1:10","page":"Checkout","section":"Ready","name":"Payment","width":390,"height":900,"texts":{"1:11":"Pay | now","1:12":"Save this card"},"components":["Button/primary","Text field","Checkbox"],"links":["1:20","1:40"],"image_hash":"b2"},
+{"id":"1:20","page":"Checkout","section":"Ready","name":"Done","width":390,"height":844,"texts":{"1:21":"Thank you"},"components":[],"links":[],"image_hash":"c9"},
+{"id":"1:40","page":"Errors","section":"Ready","name":"Payment / declined","width":390,"height":844,"texts":{"1:41":"Card declined"},"components":["Banner"],"links":["1:10"],"image_hash":"e"}]}

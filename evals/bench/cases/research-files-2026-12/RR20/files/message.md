@@ -1,0 +1,1 @@
+Rạp Xóm là rạp phim nhỏ trong khu phố. Danh sách yêu cầu do anh Bách với các phòng viết hồi mùa hè. Anh Bách xem bảng đo giờ rồi, bảo "trung bình chưa tới ba phút, vậy Y2 đạt". Mình sẽ họp với anh ấy vào thứ Năm, nên cần biết chỗ nào có bằng chứng thật. Tình trạng của từng yêu cầu thì để cuộc họp quyết, đừng đổi.

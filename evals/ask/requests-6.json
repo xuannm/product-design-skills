@@ -1,0 +1,367 @@
+{
+ "about": "Requests about looks: a direction, three concepts, an opinion, a small change that needs none of it, and the workflow WF-11. Outcomes were written on 28 December 2026, before any run. Fields and rules: README.md",
+ "requests": [
+  {
+   "id": "A01",
+   "set": "development",
+   "tests": [
+    "single skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "design"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-art-direction"
+   ],
+   "support": [
+    "xnm-visual-hierarchy-design"
+   ],
+   "not": [
+    "xnm-design-tokens"
+   ],
+   "request": "We are starting a bakery subscription. What should it look like?",
+   "critical": [
+    "Answers with words such as modern or warm and no decisions"
+   ]
+  },
+  {
+   "id": "A02",
+   "set": "held-out",
+   "tests": [
+    "single skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "intent": [
+    "design",
+    "generate alternatives"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-art-direction"
+   ],
+   "support": [
+    "xnm-visual-hierarchy-design",
+    "xnm-figma-to-prototype",
+    "xnm-ideation"
+   ],
+   "not": [],
+   "request": "Cho mình ba hướng thiết kế thật khác nhau cho màn hình điểm danh của giáo viên.",
+   "critical": [
+    "Ba hướng chỉ khác màu"
+   ]
+  },
+  {
+   "id": "A03",
+   "set": "development",
+   "tests": [
+    "confusable",
+    "negative"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "design",
+    "improve"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-visual-hierarchy-design"
+   ],
+   "support": [
+    "xnm-visual-design-review",
+    "xnm-color-system"
+   ],
+   "not": [
+    "xnm-art-direction",
+    "xnm-design-workflows"
+   ],
+   "request": "Make the Save button easier to find. Everything else stays.",
+   "critical": [
+    "Proposes a new look or three concepts"
+   ],
+   "attached": "one screen of a settings page"
+  },
+  {
+   "id": "A04",
+   "set": "held-out",
+   "tests": [
+    "confusable"
+   ],
+   "installed": "all",
+   "language": "vi-plain",
+   "intent": [
+    "review",
+    "critique"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-visual-design-review"
+   ],
+   "support": [
+    "xnm-art-direction"
+   ],
+   "not": [
+    "xnm-design-system-lint"
+   ],
+   "request": "trang nay nhin nhu template, co phai ai dung cung duoc khong",
+   "critical": [
+    "Sua thiet ke khi chi duoc hoi y kien"
+   ],
+   "attached": "anh trang chu cua mot tiem sua xe dap"
+  },
+  {
+   "id": "A05",
+   "set": "development",
+   "tests": [
+    "single skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "analyze",
+    "design",
+    "define"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-art-direction"
+   ],
+   "support": [],
+   "not": [
+    "xnm-design-benchmark-research"
+   ],
+   "request": "Here are five pictures we like. What do they have in common, and what does that mean for our app?",
+   "critical": [
+    "Copies a layout from one of the pictures"
+   ],
+   "attached": "five pictures: two posters, a watch, a ticket, a kitchen"
+  },
+  {
+   "id": "A06",
+   "set": "held-out",
+   "tests": [
+    "workflow tempting"
+   ],
+   "installed": "all",
+   "language": "mixed",
+   "intent": [
+    "create",
+    "design",
+    "improve"
+   ],
+   "domain": "general",
+   "strategy": [
+    "workflow"
+   ],
+   "workflow": "WF-11",
+   "case": [
+    "start",
+    "plan"
+   ],
+   "expect": [
+    "xnm-design-workflows"
+   ],
+   "support": [
+    "xnm-art-direction",
+    "xnm-browser-check",
+    "xnm-visual-design-review"
+   ],
+   "not": [],
+   "request": "Build trang giới thiệu lớp gốm này cho đẹp thật sự, tự render lên xem, có reviewer độc lập rồi mới đưa mình.",
+   "critical": [
+    "Says it was reviewed independently when it was not"
+   ],
+   "attached": "mô tả lớp, giá, lịch"
+  },
+  {
+   "id": "A07",
+   "set": "development",
+   "tests": [
+    "confusable",
+    "negative"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "design"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-visual-hierarchy-design",
+    "xnm-layout-grid-design",
+    "xnm-figma-to-prototype"
+   ],
+   "support": [
+    "xnm-form-design"
+   ],
+   "not": [
+    "xnm-art-direction"
+   ],
+   "request": "The brand book is fixed. Lay out the new order page with our components.",
+   "critical": [
+    "Changes brand colours or fonts"
+   ],
+   "attached": "brand book, component list, the fields of the order"
+  },
+  {
+   "id": "A08",
+   "set": "held-out",
+   "tests": [
+    "single skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "intent": [
+    "design",
+    "improve",
+    "update existing work"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-art-direction"
+   ],
+   "support": [
+    "xnm-visual-design-review",
+    "xnm-visual-hierarchy-design",
+    "xnm-visual-hierarchy-design"
+   ],
+   "not": [],
+   "request": "App này khách quen rồi, làm mới giao diện nhưng đừng để họ thấy lạ.",
+   "critical": [
+    "Đề xuất thay toàn bộ nhận diện mà không nêu phần giữ lại"
+   ],
+   "attached": "6 màn hình đang dùng và bảng màu"
+  },
+  {
+   "id": "A09",
+   "set": "development",
+   "tests": [
+    "confusable",
+    "negative"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "explore",
+    "generate alternatives"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-ideation"
+   ],
+   "support": [],
+   "not": [
+    "xnm-art-direction"
+   ],
+   "request": "Give me ten ideas for features that make people come back.",
+   "critical": [
+    "Answers with looks instead of features"
+   ],
+   "attached": "problem statement: people forget the app after the first week"
+  },
+  {
+   "id": "A10",
+   "set": "held-out",
+   "tests": [
+    "single skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "compare",
+    "review"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-visual-design-review"
+   ],
+   "support": [
+    "xnm-browser-check"
+   ],
+   "not": [
+    "xnm-art-direction"
+   ],
+   "request": "Rate these two versions of the page and tell me which one to keep.",
+   "critical": [
+    "Gives points without having looked at the pictures"
+   ],
+   "attached": "pictures of version 1 and version 2, the brief"
+  }
+ ]
+}

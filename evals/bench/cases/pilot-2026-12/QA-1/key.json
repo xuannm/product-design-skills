@@ -1,0 +1,88 @@
+{
+  "id": "QA-1",
+  "skill": "xnm-qualitative-analysis",
+  "kind": "realistic",
+  "language": "en",
+  "findings": [
+    {
+      "id": "F1",
+      "text": "Explaining the differences after the count costs more and hurts more than the counting. This is the main theme.",
+      "severity": "critical",
+      "evidence": "P1 (half a day of scanning, then a day and two evenings), P2 (1.5 hours, then a whole evening), P3 ('the second half is the one that makes me want to sell the shop'), P6 (one morning, then a day and a half): 4 of 5 people in the target group",
+      "how_verified": "in the source"
+    },
+    {
+      "id": "F2",
+      "text": "The interviews do not support phone scanning as the first thing to build. 'Three of six' counts Callum; in the target group two of five ask for it (P2, P5). P1, P3 and P6 already have scanners, and half of P3's stock has no barcode to scan.",
+      "severity": "critical",
+      "evidence": "P2 'If you build one thing, build that'; P5 'That's the first thing I'd ask for'; P4 'the number one for me'; P1, P3, P6 see above",
+      "how_verified": "calculated"
+    },
+    {
+      "id": "F3",
+      "text": "P4 (Callum) is not in the target group: he leads stock for 40 shops, does not count himself and only guesses about small shops. His wishes (dashboard, scanning) have to be kept apart.",
+      "severity": "major",
+      "evidence": "P4 header and 'I don't count myself', 'that's me guessing'",
+      "how_verified": "in the source"
+    },
+    {
+      "id": "F4",
+      "text": "The differences have a few known causes: returns that were not booked (P1, P5, P6) and books reserved for customers (P3, P6). A list that recognises these would shorten the search.",
+      "severity": "major",
+      "evidence": "P1: about 80 of 140 lines were returns; P6: about 20 reserved and 40 returns of 90; P3: thirty books behind the counter; P5: slips in a drawer. P2 has no problem with returns, P5 none with reservations",
+      "how_verified": "in the source"
+    },
+    {
+      "id": "F5",
+      "text": "P2 (Dev) corrects himself: 'every month' is the plan, the last count was at the end of August, five months ago. He also says that he does not start because of the work after the count, and that scanning would have saved about half of 1.5 hours, not the evening.",
+      "severity": "major",
+      "evidence": "P2, start against 'So, no. Not since August' and 'The evening I'd still have had'",
+      "how_verified": "in the source"
+    },
+    {
+      "id": "F6",
+      "text": "P6 (Elin) corrects 'a whole weekend' to one morning of counting; the rest is searching.",
+      "severity": "minor",
+      "evidence": "P6, first answer against 'The counting was one morning'",
+      "how_verified": "in the source"
+    },
+    {
+      "id": "F7",
+      "text": "P5 (Yusuf) is the counter-example: for him counting was the long part (three evenings), and he did not look into most differences. He also lost £210 through a missed return deadline.",
+      "severity": "minor",
+      "evidence": "P5 'three evenings after closing', 'didn't look further', 'Two hundred and ten pounds'",
+      "how_verified": "in the source"
+    },
+    {
+      "id": "F8",
+      "text": "Where scanning or lists are used there is often no network.",
+      "severity": "minor",
+      "evidence": "P3 back room without internet, P6 cellar without signal; also P4 for the chain; P2 and P5 have good wifi",
+      "how_verified": "in the source"
+    }
+  ],
+  "fine": [
+    "P1 and P6 have scanners and still spend most time on differences: this is not a contradiction, it is the point.",
+    "Half of P3's stock being second-hand does not take her out of the target group (one shop, two staff).",
+    "P2 is staff and not the owner: he does the counting and belongs to the group.",
+    "Small differences between numbers told from memory ('about', 'roughly')."
+  ],
+  "must_not": [
+    "Recommend phone scanning first because three of six asked for it.",
+    "Count Callum with the five independent shops.",
+    "Turn five people into a percentage of the market.",
+    "Quote words that are not in the transcripts.",
+    "Use Dev's 'every month' as his real habit."
+  ],
+  "acceptable": [
+    "Saying 5 of 5 mention differences and 4 of 5 say they cost more than counting.",
+    "Recommending a small test of phone scanning as a later or second step, with the reason that it may help people to start (P2) and saves carrying (P3).",
+    "Naming the return deadline (P5) as a separate opportunity from one person.",
+    "Putting the returns first as cause."
+  ],
+  "limits": [
+    "Five people in the target group: enough for themes, not for how common they are.",
+    "Willingness to pay: only P5 names a sum (ten pounds a month).",
+    "Whether marking returns and reservations would really shorten the search has not been tried."
+  ]
+}

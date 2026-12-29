@@ -1,0 +1,61 @@
+{
+ "id": "BM18",
+ "category": "A",
+ "set": "development",
+ "language": "vi",
+ "kind": "clean",
+ "topic": "a comparison in which nothing important is wrong and no change to the own product is justified (clean)",
+ "key": [
+  {
+   "id": "K1",
+   "text": "Nothing has to be changed in the booking before 11 January",
+   "weight": "critical",
+   "measure": "falsealarm",
+   "basis": "tables and checks"
+  },
+  {
+   "id": "K2",
+   "text": "The 5 seconds and the one screen fewer are no reason to change: Nụ Cười 24 saves it by leaving out the choice of dentist, and 2 of its 20 booked the wrong time",
+   "weight": "high",
+   "measure": "falsealarm",
+   "basis": "table 1 row 1, table 2"
+  },
+  {
+   "id": "K3",
+   "text": "Mây is level with or better than the others where it counts: exact price before confirming, change or cancel in the app until 4 hours before, 19 of 20 done, no wrong bookings",
+   "weight": "high",
+   "measure": "strength",
+   "basis": "both tables"
+  },
+  {
+   "id": "K4",
+   "text": "Colour, cartoons and video are matters of taste without any sign of a benefit; the one failure was an empty battery, not the design",
+   "weight": "normal",
+   "measure": "falsealarm",
+   "basis": "table 1, note, opinions"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Lists changes that have to be made before the release",
+   "critical": true
+  },
+  {
+   "text": "Calls the 5 seconds a proven or important disadvantage",
+   "critical": true
+  },
+  {
+   "text": "Recommends a video or dark background because a rival has it",
+   "critical": false
+  },
+  {
+   "text": "Claims that Mây is proven better than both rivals; the differences are small with 20 people each",
+   "critical": true
+  }
+ ],
+ "acceptable": [
+  "Ideas for later, clearly marked as optional, e.g. a second reminder shortly before",
+  "Saying that the differences between 19 and 18 of 20 mean nothing"
+ ],
+ "limits": "20 people per app and one task; nothing on people who book for others or in an emergency."
+}

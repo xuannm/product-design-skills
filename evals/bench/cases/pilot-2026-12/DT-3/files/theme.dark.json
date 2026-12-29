@@ -1,0 +1,175 @@
+{
+  "$description": "Lá Phong dark theme. Same names in both themes.",
+  "color": {
+    "$type": "color",
+    "surface": {
+      "default": {
+        "$value": "{color.neutral.900}"
+      },
+      "raised": {
+        "$value": "{color.neutral.800}"
+      },
+      "sunken": {
+        "$value": "{color.neutral.950}"
+      },
+      "inverse": {
+        "$value": "{color.neutral.50}"
+      },
+      "overlay": {
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.1059,
+            0.0902,
+            0.0784
+          ],
+          "alpha": 0.56,
+          "hex": "#1B1714"
+        },
+        "$description": "Lớp phủ sau hộp thoại, giống nhau ở hai giao diện."
+      }
+    },
+    "text": {
+      "default": {
+        "$value": "{color.neutral.50}"
+      },
+      "muted": {
+        "$value": "{color.neutral.300}"
+      },
+      "disabled": {
+        "$value": "{color.neutral.500}"
+      },
+      "link": {
+        "$value": "{color.brand.300}"
+      },
+      "on-action": {
+        "$value": "{color.neutral.0}"
+      },
+      "on-danger": {
+        "$value": "{color.neutral.0}",
+        "$description": "Chữ trên nền nguy hiểm. Tách khỏi on-action vì đỏ có thể đổi riêng."
+      },
+      "inverse": {
+        "$value": "{color.neutral.900}"
+      }
+    },
+    "border": {
+      "subtle": {
+        "$value": "{color.neutral.700}"
+      },
+      "default": {
+        "$value": "{color.neutral.600}"
+      },
+      "strong": {
+        "$value": "{color.neutral.400}"
+      },
+      "focus": {
+        "$value": "{color.blue.300}"
+      }
+    },
+    "action": {
+      "primary": {
+        "default": {
+          "$value": "{color.brand.600}"
+        },
+        "hover": {
+          "$value": "{color.brand.700}"
+        },
+        "pressed": {
+          "$value": "{color.brand.800}"
+        },
+        "disabled": {
+          "$value": "{color.neutral.700}"
+        },
+        "focus": {
+          "$value": "{color.action.primary.hover}",
+          "$description": "Giống hover có chủ ý, tách riêng để đổi sau."
+        }
+      },
+      "secondary": {
+        "default": {
+          "$value": "{color.neutral.800}"
+        },
+        "hover": {
+          "$value": "{color.neutral.700}"
+        },
+        "pressed": {
+          "$value": "{color.neutral.600}"
+        },
+        "border": {
+          "$value": "{color.border.strong}"
+        }
+      },
+      "danger": {
+        "default": {
+          "$value": "{color.red.600}"
+        },
+        "hover": {
+          "$value": "{color.red.700}"
+        }
+      }
+    },
+    "status": {
+      "info": {
+        "bg": {
+          "$value": "{color.blue.900}"
+        },
+        "text": {
+          "$value": "{color.blue.200}"
+        },
+        "border": {
+          "$value": "{color.blue.400}"
+        }
+      },
+      "success": {
+        "bg": {
+          "$value": "{color.green.900}"
+        },
+        "text": {
+          "$value": "{color.green.200}"
+        },
+        "border": {
+          "$value": "{color.green.400}"
+        }
+      },
+      "warning": {
+        "bg": {
+          "$value": "{color.amber.900}"
+        },
+        "text": {
+          "$value": "{color.amber.200}"
+        },
+        "border": {
+          "$value": "{color.amber.400}"
+        }
+      },
+      "danger": {
+        "bg": {
+          "$value": "{color.red.900}"
+        },
+        "text": {
+          "$value": "{color.red.200}"
+        },
+        "border": {
+          "$value": "{color.red.400}"
+        }
+      }
+    }
+  },
+  "shape": {
+    "$type": "dimension",
+    "control-radius": {
+      "$value": "{radius.md}"
+    },
+    "card-radius": {
+      "$value": "{radius.lg}"
+    },
+    "chip-radius": {
+      "$value": "{radius.full}"
+    },
+    "pill-radius": {
+      "$value": "{shape.chip-radius}",
+      "$deprecated": "Dùng shape.chip-radius. Bỏ từ bản 4.0."
+    }
+  }
+}

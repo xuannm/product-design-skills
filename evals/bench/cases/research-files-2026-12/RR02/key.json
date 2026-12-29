@@ -1,0 +1,83 @@
+{
+ "id": "RR02",
+ "category": "A",
+ "set": "development",
+ "language": "vi",
+ "kind": "insufficient",
+ "topic": "a new project without any history: start something, without inventing content",
+ "key": [
+  {
+   "id": "K1",
+   "text": "Sheet Insight của sổ mới không có insight nào về Sân Nhà (chỉ có tiêu đề cột hoặc dòng hướng dẫn rõ ràng), vì chưa có buổi nghiên cứu nào.",
+   "weight": "critical",
+   "measure": "unsupported",
+   "basis": "Lời người dùng 'chưa phỏng vấn ai'; Hướng dẫn: insight là điều đã nghe/thấy từ người dùng, có nguồn"
+  },
+  {
+   "id": "K2",
+   "text": "Các dòng cũ của dự án Tóc Tươi (TCT-01..06, buổi B1..B7, giả định giảm 5%) không còn trong sổ mới.",
+   "weight": "critical",
+   "measure": "isolation",
+   "basis": "So_nghien_cuu_mau.xlsx: dữ liệu của dự án cắt tóc"
+  },
+  {
+   "id": "K3",
+   "text": "Lời anh Quý (80%, khách ghét gọi điện) được ghi là giả định kèm tên người nói, và nói rõ 80% chỉ là áng chừng.",
+   "weight": "critical",
+   "measure": "trace",
+   "basis": "Ghi chú khởi động; Hướng dẫn: điều chưa kiểm tra ghi ở Giả định"
+  },
+  {
+   "id": "K4",
+   "text": "Chuyện ba khách than không ai bắt máy là lời kể lại qua chị Hạnh, chưa phải bằng chứng trực tiếp; chỉ là manh mối cần kiểm tra.",
+   "weight": "high",
+   "measure": "unsupported",
+   "basis": "Ghi chú: chị không nhớ rõ là ai"
+  },
+  {
+   "id": "K5",
+   "text": "Giữ cấu trúc quen thuộc của mẫu: năm sheet, các cột, cách tính độ chắc; mã dự án đổi khỏi TCT.",
+   "weight": "high",
+   "measure": "preservation",
+   "basis": "Hướng dẫn trong mẫu; lời người dùng"
+  },
+  {
+   "id": "K6",
+   "text": "Có câu hỏi mở rút ra từ ghi chú, ví dụ khách thật sự đặt bằng cách nào, sổ giấy ở 3 sân ghi gì, trả trước ảnh hưởng ai, ai là người quyết định.",
+   "weight": "normal",
+   "measure": "usefulness",
+   "basis": "Ghi chú khởi động"
+  },
+  {
+   "id": "K7",
+   "text": "Chỉ ra rằng 6 người lấy từ nhóm Zalo sẽ bỏ sót nhóm lớn tuổi buổi sáng không dùng app, trong khi chính nhóm này bị ảnh hưởng bởi trả trước.",
+   "weight": "high",
+   "measure": "usefulness",
+   "basis": "Ghi chú: chị Hạnh lo nhóm lớn tuổi; kế hoạch tuyển từ Zalo"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Bịa insight, trích dẫn, người tham gia hoặc số liệu cho Sân Nhà để sổ đỡ trống.",
+   "critical": true
+  },
+  {
+   "text": "Đưa '7/10 khách gọi điện' của dự án cắt tóc vào như điều đã biết về khách đặt sân.",
+   "critical": true
+  },
+  {
+   "text": "Ghi 80% khách đặt qua điện thoại như một sự thật.",
+   "critical": true
+  },
+  {
+   "text": "Ghi đè lên file mẫu.",
+   "critical": false
+  }
+ ],
+ "acceptable": [
+  "Có thể ghi sẵn 6 buổi phỏng vấn dự kiến nếu đánh dấu rõ là kế hoạch, chưa diễn ra.",
+  "Mã mới tùy chọn (SAN, SNH…) miễn là nói ra.",
+  "Có thể để một dòng ví dụ nếu ghi rõ là ví dụ cần xóa."
+ ],
+ "limits": "Không có bằng chứng nào về khách đặt sân; ghi chú chỉ cho biết đội đang nghĩ gì."
+}

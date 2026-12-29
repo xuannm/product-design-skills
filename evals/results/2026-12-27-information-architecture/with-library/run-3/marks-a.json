@@ -1,0 +1,66 @@
+{
+ "id": "zed",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "**By place** lost on reaching times and prices.",
+   "note": "Table compares three schemes on four criteria."
+  },
+  "02": {
+   "pass": true,
+   "evidence": "Only about 1,500 views started another way, so News is not really your second most visited page.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Swimming times move from the fourth level to the second, with a direct link on the home page.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "But 71 % of visitors to Prices never opened Membership; they go on to Day tickets or leave. This entry serves both groups.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "The card sort asked only long-standing members, while 62 % of your visitors are new.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "Second largest source of income. 96 enquiries from 410 visits, about one in four.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "Operations confirms the right time, and both pages are corrected the same day.",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "Management chooses a place with a sign-in that works on private phones, tells staff, then takes the public page down.",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "## What happens to each page",
+   "note": "Table lists P01 to P24."
+  },
+  "10": {
+   "pass": true,
+   "evidence": "Move in menu; **address must never break**",
+   "note": ""
+  },
+  "11": {
+   "pass": true,
+   "evidence": "live in Courses, with links from Home and the pool page",
+   "note": ""
+  },
+  "12": {
+   "pass": true,
+   "evidence": "The structure is ready to decide on Thursday, but it is not yet proven.",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

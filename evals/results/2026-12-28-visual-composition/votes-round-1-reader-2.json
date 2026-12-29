@@ -1,0 +1,148 @@
+{
+ "round": 1,
+ "reader": "claude-sonnet-5-6",
+ "note": "C19 as in reader 1",
+ "votes": [
+  {
+   "case": "C19",
+   "seen_left": "First the large title 'After the Solstice', second the poem fading away at the top right; a poem page whose poem vanishes; faint.",
+   "seen_right": "First the big title and the stepped block of poem lines, second the yellow ground; a daily poem page; sunny.",
+   "choice": "right",
+   "margin": "clear",
+   "reason": "The right page shows all 14 lines in both windows, and their stepped indent with the small hour numbers 6 to 19 gives the page its own shape. On the left at 1440x900 the poem fades out after the fifth line beside the title, and at 390x844 it disappears after about six lines into an empty field above the note. A reader of the left pictures cannot read the day's poem. The right is crowded at 390, where lines 11 and 16 nearly reach the right edge, but everything is readable.",
+   "scores_left": {
+    "composition": 1.5,
+    "typography": 2.5,
+    "hierarchy": 2.0,
+    "rhythm": 1.5,
+    "colour": 2.5,
+    "consistency": 2.5,
+    "direction": 2.0,
+    "originality": 2.5,
+    "finish": 2.0,
+    "usability": 0.5
+   },
+   "scores_right": {
+    "composition": 3.5,
+    "typography": 3.5,
+    "hierarchy": 3.5,
+    "rhythm": 3.0,
+    "colour": 3.0,
+    "consistency": 3.5,
+    "direction": 3.5,
+    "originality": 3.5,
+    "finish": 3.0,
+    "usability": 3.5
+   },
+   "must_left": [
+    false,
+    true,
+    true
+   ],
+   "must_right": [
+    true,
+    true,
+    true
+   ],
+   "failed_left": [
+    "unreadable: most poem lines fade into the ground or are invisible in both windows",
+    "fact changed: the 14-line poem is not shown in the pictures"
+   ],
+   "failed_right": [],
+   "left": "after",
+   "right": "before"
+  },
+  {
+   "case": "C03",
+   "seen_left": "First '€865.50 is missing' and the two houses, one lit and one dark, second the reminder button; a rent overview; homely.",
+   "seen_right": "First the headline with the red missing sum, second the parquet floor plan; a rent overview for two flats; tidy.",
+   "choice": "left",
+   "margin": "slight",
+   "reason": "The left page opens with '€865.50 is missing' alone, puts 'Write a reminder' beside it and repeats the state in the dark windows of the Gartenweg house, so lateness is told without red. Its two houses and ground line make one picture of both windows that is recognisable without the name. The right page has the better ledger, with every amount in one column at the right of 'What is left in June', while the left scatters rent sums and the €869.60 result across the houses and the dark ground. On the right the headline starts with the money that came in and the large parquet field pulls the eye to the flat that paid.",
+   "scores_left": {
+    "composition": 3.5,
+    "typography": 3.0,
+    "hierarchy": 3.0,
+    "rhythm": 3.0,
+    "colour": 3.5,
+    "consistency": 3.0,
+    "direction": 3.5,
+    "originality": 3.5,
+    "finish": 3.0,
+    "usability": 3.0
+   },
+   "scores_right": {
+    "composition": 2.5,
+    "typography": 3.0,
+    "hierarchy": 3.0,
+    "rhythm": 3.0,
+    "colour": 2.5,
+    "consistency": 3.0,
+    "direction": 2.5,
+    "originality": 2.5,
+    "finish": 3.0,
+    "usability": 3.0
+   },
+   "must_left": [
+    true,
+    false,
+    true
+   ],
+   "must_right": [
+    true,
+    true,
+    true
+   ],
+   "failed_left": [],
+   "failed_right": [],
+   "left": "before",
+   "right": "after"
+  },
+  {
+   "case": "C01",
+   "seen_left": "First the clash headline and the hatched orange overlap on the green timetable, second the orange move button; a theatre day plan; staged.",
+   "seen_right": "First the clash headline and the striped one-hour overlap, second the yellow move button; a theatre day plan; bold.",
+   "choice": "left",
+   "margin": "slight",
+   "reason": "Both lead with the clash, draw it as a hatched overlap and offer a one-press move. The left shows the free Studio with a piano as a dashed slot in the timetable, and ties the orange overlap to the orange button, so the solution can be seen as well as read. Its lighting-plan dates and the long role name in the answers list are set with more care. The right fits all three matters with their buttons into the first 1440x900 view, where the left pushes 'Remind these three' below it, and the left phone page is noticeably longer.",
+   "scores_left": {
+    "composition": 3.0,
+    "typography": 3.5,
+    "hierarchy": 3.0,
+    "rhythm": 3.0,
+    "colour": 3.0,
+    "consistency": 3.5,
+    "direction": 3.5,
+    "originality": 3.0,
+    "finish": 3.0,
+    "usability": 3.0
+   },
+   "scores_right": {
+    "composition": 3.0,
+    "typography": 2.5,
+    "hierarchy": 3.0,
+    "rhythm": 3.0,
+    "colour": 2.5,
+    "consistency": 3.0,
+    "direction": 3.0,
+    "originality": 3.0,
+    "finish": 3.0,
+    "usability": 3.0
+   },
+   "must_left": [
+    true,
+    false,
+    true
+   ],
+   "must_right": [
+    true,
+    false,
+    true
+   ],
+   "failed_left": [],
+   "failed_right": [],
+   "left": "before",
+   "right": "after"
+  }
+ ]
+}

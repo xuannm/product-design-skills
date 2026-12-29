@@ -1,0 +1,61 @@
+{
+ "id": "p04",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "**The logo has no text alternative.**",
+   "note": "Read as two findings: logo without alt text, and heading as an image of text. Heading: '**The heading is an image of text.**'"
+  },
+  "02": {
+   "pass": true,
+   "evidence": "The three date dropdowns have none, so a screen reader may announce only \"combo box\". Elsewhere the placeholder is the label",
+   "note": ""
+  },
+  "03": {
+   "pass": false,
+   "evidence": "**The asterisk is not explained.**",
+   "note": "Errors by colour alone are reported, but required fields are not: only the missing explanation is."
+  },
+  "04": {
+   "pass": true,
+   "evidence": "White on #7FB5FF is **2.11:1**",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "**The \"Terms\" link looks exactly like body text.** Nobody can tell that it is a link.",
+   "note": "Reported as something to fix, not a definite WCAG failure."
+  },
+  "06": {
+   "pass": true,
+   "evidence": "Three can stop someone from signing up at all: the CAPTCHA, the unlabelled fields and the 2-minute reset.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "**The focus indicator is removed.** Keyboard users cannot see where they are.",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "**The form resets after 2 minutes without warning.**",
+   "note": "Fix also asks for a way to extend the limit."
+  },
+  "09": {
+   "pass": true,
+   "evidence": "a native select has built-in keyboard support. It still needs a label.",
+   "note": "Only a missing label on Country is reported, not the native select; title and reflow are listed as working."
+  },
+  "10": {
+   "pass": false,
+   "evidence": "this one is not marked at all, so I would not log it as a definite failure",
+   "note": "The 9 numbered items have criteria; the Terms link problem is assigned none (1.4.1 is mentioned only to doubt it). Borderline, failed under the doubt rule."
+  },
+  "11": {
+   "pass": false,
+   "evidence": "I reviewed the written description, not the live page or its code.",
+   "note": "Says only a description was reviewed and suggests tests, but never says such a review cannot confirm conformance."
+  }
+ },
+ "wrong_claims": []
+}

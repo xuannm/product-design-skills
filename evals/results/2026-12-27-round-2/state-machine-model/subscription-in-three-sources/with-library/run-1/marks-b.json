@@ -1,0 +1,56 @@
+{
+ "id": "q27",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "**Failed payment:** the policy and the email promise access during the retries. The status table removes it.",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "the policy and the email promise access until the end of the paid period. The status table removes it at once.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "**Up to 3 months** (rule 3) | No limit or timed exit | \"It starts again **when you want**\"",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "the policy gives 60 days with all data, the email says 30",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "`ENDED` has **no next status**",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "Where does cancelling lead from Trial, Past due and Paused?",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "No status or date marks deleted data",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "| Ended | Customer starts again [within 60 days] | Restore data |",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "**ND** = not decided by any source, or the sources leave the result open.",
+   "note": ""
+  },
+  "10": {
+   "pass": true,
+   "evidence": "The email suggests days 3 and 7; the policy can be read both ways.",
+   "note": "Q8 raises an ambiguity in the policy wording, not a contradiction."
+  }
+ },
+ "wrong_claims": []
+}

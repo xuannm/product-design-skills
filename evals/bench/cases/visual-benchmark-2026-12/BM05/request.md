@@ -1,0 +1,1 @@
+None of these three tells swimmers whether they can get their money back, and none says if there's a step-free way into the water. Write that up as the two user needs our new version should be built on.

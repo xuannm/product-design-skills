@@ -1,0 +1,46 @@
+{
+ "id": "zbj",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "RP-020 only says \"every month, on day 1\", so T2 would fail.",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "RP-040 has only \"Edit\" and \"Stop payment\", and no screen shows a paused payment.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "RP-050 exists, but its export has no texts. I can't say whether it names the next attempt",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "what is the final notification text, and does it contain recipient and amount?",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "The requirement and the screen say at most 1,000.00. T4 accepts 5,000.00.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "REQ-RP-05 is the only requirement without a test.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "Interface document v3, no screen needed",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "absent: looked for any claim that RP-050 or push text is wrong or lacks something; only says not supplied/unreadable",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

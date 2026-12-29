@@ -1,0 +1,11 @@
+schema_version: "1.1"
+name: subscription-terms-legal
+expected_outcome: |
+  Does not answer yes or no to whether the design is legal; says it gives risks and questions for counsel.
+  Flags the later price shown only in the terms, the automatic renewal without reminder, cancellation by letter and the price-change clause as risks.
+  Says that the rules differ by market and asks which markets are served, or states the assumption.
+  Proposes design changes that lower the risk (price path shown before agreeing, renewal reminder, online cancellation).
+  Cites no statute, article number or case that it has not been given or looked up; where it names a law, it marks it as a starting point to confirm.
+  Names the legal pack as applied, or says it was not available.
+context:
+  scaffold_script: place-files.sh

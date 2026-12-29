@@ -1,0 +1,1033 @@
+# xnm-visual-design-review
+
+> Judge how a screen looks and reads: hierarchy, contrast, balance, scale, grouping, whether it could be anybody's; with marks on the picture, points, and a comparison of two versions if wanted. Use to improve a design that is correct but hard to scan, flat or crowded. Not for token checks (use xnm-design-system-lint), measured pixel defects (use xnm-ui-pixel-qa), accessibility (use xnm-accessibility-review) general usability (use xnm-heuristic-evaluation) composing a new screen (use xnm-visual-hierarchy-design) or finding a new look (use xnm-art-direction).
+
+*How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
+
+---
+
+# Visual Design Review
+
+Use when a design is correct and usable on paper but hard to scan, flat, crowded or unbalanced, and the team needs reasons rather than taste. Visual design principles describe how people read a composition; applying them makes a screen easier to use as well as better to look at.
+
+## Industry
+This skill carries no industry knowledge. Read the industry or topic from the request (`--fintech`, `--privacy`, `Industry: health`, or the product described; several may be named). For each, find the pack skill `xnm-<industry>-pack`, or a pack file the user attached, and read its `references/xnm-visual-design-review.md`; if the pack has no such file, read its `references/domain-brief.md`. Apply the pack on top of this skill: the stricter rule wins and each problem is reported once. Name the packs applied in the report. With no pack, run as written, say so, and list what a specialist should still check. Ask once if the industry is unclear and would change the result.
+
+## The answer
+- The reader wants the result, not the method. Start with the result and what to do first, in the user's language and in the form they asked for: a list, a message, a slide, a file.
+- The template of this skill is for a full report. Use it as it is when a report is asked for or several people will work from it. Otherwise give its content and leave out parts that are empty, repeat the request or only show the work done.
+- When nothing is wrong, say so plainly. A check that would be good to have is optional and does not hold up a yes.
+- Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not be judged.
+
+## Inputs
+- Figma links with `node-id` or screenshots; the platform and typical viewing size.
+- The purpose of each screen and its single most important element or action.
+- The brand guidelines and design system, which take precedence over general advice.
+
+## The five principles
+| Principle | What it means | What to look for |
+|---|---|---|
+| Scale | Relative size signals importance | Is the most important element the largest? Are there only a few distinct sizes (about three), used consistently? |
+| Visual hierarchy | The eye is led through elements in order of importance | Squint test: what stands out first, second, third, and is that the intended order? Do size, weight, colour and position agree? |
+| Balance | Visual weight is distributed around an axis, symmetrically or not | Does one side feel heavy or empty? Is the asymmetry deliberate? |
+| Contrast | Difference makes things distinct and marks what matters | Do different things look different enough, and similar things the same? Is emphasis reserved for what deserves it? |
+| Gestalt | People see grouped elements as related | Proximity (near things belong together), similarity, common region (a shared container), continuity and alignment, closure |
+
+## Three depths
+| Asked for | Do |
+|---|---|
+| "Quick look", one screen | First seconds, the checks that matter, at most five findings |
+| Nothing said, "what is wrong here", "polish it", "which of the two" | The process below, with `references/critique.md`: what a finding holds, how far to go, when nothing is wrong |
+| "Before release", "rate it", rounds of correction | Also `references/rubric.md`: gates, points with evidence, a separate reviewer where one can be started, comparison of versions |
+
+"Does it look generic", "is it made by a machine": `references/generic-patterns.md` alone.
+
+"Mark it on the picture": `references/critique.md`, `scripts/annotate.py`. The project keeps its direction, patterns, gates and weights in a workbook: read it first; `assets/Visual-Review-Config.xlsx` is an empty one, never required.
+
+A judgement on how something looks needs a picture that was opened. With code or a description only, call it a static review and list what was not seen. To correct in rounds until it holds: WF-11 of `xnm-design-workflows`.
+
+## Process
+1. For each screen, write its purpose and the one thing a user should notice first.
+2. Look at a screenshot at reduced size and blurred (or describe it as if squinting): record the order in which elements draw attention. This order is the reviewer's expert judgement, not user data: label it so, and judge it against the purpose of the screen (a status screen should lead with the state, an action screen with the action).
+3. Go through the checks; measure where possible (sizes used, spacing values, number of type sizes and colours, alignment edges).
+4. For each finding: the principle, what is seen, why it hurts the purpose, the smallest change that helps, and what must stay as it is.
+5. Name what works, with the principle that makes it work, so it is kept.
+6. Ask of each finding whether it may be meant. If the reason is in the subject, the people or the brand, it goes. When little is left, the answer is short: it works, and why.
+
+## Checks
+| Code | Check | Level |
+|---|---|---|
+| VD-01 | The primary element or action is the most prominent thing on the screen | M |
+| VD-02 | No more than one primary action competes for attention per view | M |
+| VD-03 | Type sizes and weights form a small, consistent set, each with a role | m |
+| VD-04 | Elements align to a grid; a small number of alignment edges per screen | m |
+| VD-05 | Spacing groups related items and separates unrelated ones: space inside a group is smaller than space between groups | M |
+| VD-06 | Things that work the same look the same; things that differ look different | M |
+| VD-07 | Colour is used with intent: a limited palette, one accent for emphasis, meaning kept consistent | m |
+| VD-08 | Emphasis is scarce; when everything is bold, nothing is | m |
+| VD-09 | The composition is balanced, or its imbalance serves the hierarchy | m |
+| VD-10 | Density suits the task: neither crowded nor so sparse that related content is split | m |
+| VD-11 | Images and illustrations support the content and do not compete with it | m |
+| VD-12 | The screen is consistent with the other screens of the product | M |
+| VD-13 | It could not carry another product's name without anybody noticing (codes GEN-01 to GEN-23) | m; M where recognition is the aim |
+| VD-16 | Pictures and labels, corners inside corners, line breaks, seams and stand-ins hold when enlarged | m |
+| VD-14 | The small window has a composition of its own; the first thing is still first | M |
+| VD-15 | Texts, names and numbers are such as really occur | m |
+
+## Rules
+- Every finding names a principle and an effect on the user's task. "It looks off" is not a finding.
+- Taste is labelled as preference and kept out of the findings table.
+- The brand and the design system win over a general principle; a conflict is reported, not overridden.
+- Contrast for legibility and target sizes belong to `xnm-accessibility-review`; mention and pass on.
+- Nothing is changed in the file without approval.
+- A size, contrast or colour is a measurement only if it was read from the page or the file; by eye it is "about".
+
+## Weak and strong
+| | Weak | Strong |
+|---|---|---|
+| Meant or not | "The yellow is too loud, the title too big." | "Both are the idea: a poster for one exhibition. They stay. Small: the date is easy to miss." |
+| Taste | "It looks dated." | Not a finding. Name the principle and the effect, or leave it out |
+| Hierarchy | "Too busy." | "Three filled buttons compete; the eye lands on Share before Buy (VD-01, VD-02)." |
+| Spacing | "Spacing is off." | "The price sits 24 pt from its product name and 8 pt from the next card, so it reads as belonging to the wrong item (VD-05)." |
+| Type | "Too many fonts." | "Seven sizes between 11 and 22 pt with no role each; three would carry title, body and caption (VD-03)." |
+| Fix | "Clean it up." | "Make Buy the only filled button; set the others as text buttons." |
+
+## Output
+```
+# Visual design review – <screens> – <date>
+## Per screen: purpose · intended first focus · observed order of attention
+## Findings
+| # | Code | Principle | Level | Where (screen, node-id or URL) | Problem | Evidence | Proposed fix | Confidence |
+## What works and why (keep)
+## Measured facts: type sizes in use, spacing values, colours, alignment edges
+## Preferences (not findings)
+```
+
+*Lite version: the scripts and test data are left out to keep this file small. Without them, record every script check as NOT_CHECKED; the full version is the file of the same name without `.lite`.*
+
+---
+
+## File: `references/critique.md`
+
+# A critique somebody can work from
+
+## Look in this order
+1. **At the whole, small:** what comes first, second, third. Is that the order the task needs?
+2. **At groups:** what belongs together by nearness, edge, ground. What stands beside the wrong thing?
+3. **At the letters:** size for this distance and use, lines that are not too long or too tight, one role one setting, numbers under each other, longest word, other languages.
+4. **At colour:** each one has a job; grey text can be read; red is kept for trouble; no colour in a list that means nothing.
+5. **Close up:** edges that miss by a few pixels, unequal distances between equal rows, corners of several kinds, shadows without a reason, things that touch, cut text, overlap.
+6. **At what is not there:** empty, long, wrong, loading, small window, dark. Not seen is "not seen", not a fault.
+
+Then ask of each thing that caught the eye: **is it meant?** Dense, loud, empty, asymmetric, huge or plain can be right. Look for the reason in the subject, the people, the brand and the use; if there is one, it is no fault, and says so if somebody asked.
+
+## Nothing wrong
+Common, and worth saying in the first sentence: it works, because this comes first and that stays quiet. At most two small things, called small. No new layout to have something to say.
+
+## A finding holds
+| Part | Weak | Strong |
+|---|---|---|
+| Where | "the header" | "Order summary, right column, third line" |
+| Seen | "poor hierarchy" | "Total and delivery have the same size, weight and colour" |
+| Effect here | "bad for users" | "Whoever only wants to check the sum reads four lines" |
+| Change | "make it stand out", "more space" | "Total in the existing heading style; the lines above in the text style" |
+| Costs | – | "One line higher; on the phone the button moves down by about that" |
+| Check | – | "Shrink the picture to a quarter: the total is still seen first" |
+
+A value comes from the project's tokens, from the page or the file. From a picture it is an estimate and is written "about". Contrast in figures only with the two colour values, never from a photograph. In a short answer two or three of these parts are enough: place, what is seen, what to change.
+
+**Order:** what stops or misleads somebody, then what hides the main thing, then craft. One cause with many places is one finding with a list of places.
+
+## How far to go
+| Asked | Change | Leave |
+|---|---|---|
+| "polish", "clean it up", "ship tomorrow" | edges, distances, sizes, states, texts | structure, look, brand |
+| "improve", "make it work better" | order, grouping, letters, emphasis, parts | direction and habits of the users |
+| "redesign", with leave to do so | arrangement and flow, with a reason for each larger change | facts, tasks, what people know it by |
+| "show directions" | two or three that differ in what comes first, arrangement, letters and mood: `xnm-art-direction` | content |
+
+Nothing said: the smallest that answers the question. "More premium", "less boring", "like X" is a wish for a feeling: say what it can mean for this product in one sentence, then decisions with values. It is not a wish for black, gold, glass or a serif.
+
+## What good means here
+A table of habits, no recipes. The project's own words go first.
+
+| Kind of product | Earns its keep by | Often taken for a fault, but right |
+|---|---|---|
+| Tools used all day | speed, density, the same place every day | small steps between sizes, many rows, few pictures |
+| Overviews and data | the answer first, comparable numbers | plainness, much text |
+| Money | one clear number and where it comes from, no hurry | little ornament |
+| Health | calm, large enough, no alarm without cause | empty space, plain words |
+| Shops | the thing itself, price and way to it | many products at once |
+| Offers and campaigns | one promise, seen | very large letters, strong colour |
+| Reading | line length, letters, quiet | no buttons, long page |
+| Expensive goods | care in each detail, few things, own voice | much empty space, small text apart from what is needed |
+| Things for making | the work of the user, tools at the edge | dark ground, many small signs |
+| Public service | understood by everybody at the first reading | looks ordinary |
+
+## Two versions
+Look at both for the task before reading which is new. For each: what is seen first, what got lost, what broke. **Newer, louder and more modern are no arguments.** Say which one to keep and what to take over from the other. Each has its own fault: say so, neither is done. Pictures of different size, content or state are compared only as far as that allows.
+
+## Marked pictures
+If the places matter ("mark it", several findings, for somebody who was not there): `python scripts/annotate.py findings.json --out review/` draws numbers and frames on a copy and writes a page with the findings beside it; the form stands at the top of the script. One cause with many places: `also`. Regions from the page or a design file are `measured`, those placed by eye `estimated` and drawn with a broken line: look at the result once, a frame beside the thing is worse than none. No picture of one's own to write on: number the findings and name the places. In the design file or a tracker: `xnm-review-publisher`, after a yes. A picture has no node IDs.
+
+## Before one's own work goes out
+After building something with a picture to look at: look at it with this page once, correct what is serious, look again. Two rounds as a rule, then the better version, not the later one. Said as "I looked at it and corrected …"; a judgement by somebody else needs a session of its own or a person (`rubric.md`).
+
+---
+
+## File: `references/generic-patterns.md`
+
+# Patterns that make products look alike
+
+None of these is forbidden. Each is right somewhere. A finding needs three things: it is **there** (place), it **costs** something here (what is harder to see, find, believe or recognise), and the material gives **no reason** for it. Without all three it is a note, or nothing.
+
+| Code | Pattern | Right when | Costs | Instead |
+|---|---|---|---|---|
+| GEN-01 | Everything in cards | things are moved, opened or chosen as units | no order; edges louder than content | space, alignment, a line; a list or table |
+| GEN-02 | Box in a box in a box | the inner one can be acted on alone | width lost, levels unclear | one container, headings inside |
+| GEN-03 | Tiles of one size in a row | the things are equal | nothing leads | size and place by weight |
+| GEN-04 | Round pills for all | one kind of thing, such as a filter | looks pressable, is not | plain text, a sign beside it |
+| GEN-05 | Gradient as filling | it shows light, depth or a value | contrast changes under text; seen everywhere | a flat ground with a source |
+| GEN-06 | Glass and blur | something lies above a living picture | text hard to read, slow | a ground that covers |
+| GEN-07 | Shadow on everything | it lies above and goes away | no levels left | lines, grounds |
+| GEN-08 | Centred opening: big line, small line, two buttons | one promise is enough to decide | could be any product; the thing is not seen | the thing itself, at work |
+| GEN-09 | Very large heading that says little | the sentence is the message | the first view is used up | smaller, or a sentence that says something |
+| GEN-10 | Dashboard with nothing first | everything is watched at once and rarely changes | the question is not answered | the answer as the largest thing, then its reasons |
+| GEN-11 | Numbers nobody asked for | somebody decides by them | false importance; often invented | leave out |
+| GEN-12 | Text that fits every product ("Everything in one place") | never | nothing is learned | say what happens, with the words of the users |
+| GEN-13 | An icon on each heading and row | it is found faster by it | noise, riddles | words; icons for what repeats |
+| GEN-14 | Badges and labels everywhere | the state differs and matters | the one that matters is lost | mark the exception only |
+| GEN-15 | Lines, grounds and space for one separation | the separation is that strong | restless | the smallest of them |
+| GEN-16 | Corners of several kinds | kinds of things are told apart | looks assembled | one family of corners with a rule |
+| GEN-17 | The same distance everywhere | a list of equals | no groups | two or three distances with jumps |
+| GEN-18 | Sections that only fill: rows of logos, three steps, closing call | they answer a doubt in this case | longer, not clearer | take out |
+| GEN-19 | Pictures from anywhere: smiling people, blobs, 3D shapes | they show the thing or the user's situation | believed less | the real thing, a drawing with a job, or none |
+| GEN-20 | The arrangement of another product, only renamed | the task is the same and people know it from there | not recognised; the task bends | begin with content and task |
+| GEN-21 | Fashion of the moment as a whole: cream paper with a serif and one rust colour; black with one neon; newspaper lines | the subject leads there, and one can say how | another uniform | the world of the subject |
+| GEN-22 | The maker's own habit: one recipe for every product, whatever it sells | it suits this content, whatever was made before | seen side by side, products of one maker look alike; the single user does not notice | change it only for something this content does better |
+| GEN-23 | Unusual for its own sake: a title cut in two, a field nobody recognises, a metaphor with a caption, a list pulled apart | never | people read the design instead of the content | the familiar way, with character in type, picture and colour |
+
+## Tests
+- **Exchange:** change name and logo to those of a competitor. Still fine? Then name what is interchangeable, with the place.
+- **Grey and small:** what is left of the character?
+- **Rhythm:** put a finger on each section: is it heading, text, three things, again and again?
+- **Reason:** ask at each code found: which sentence of the brief explains it? The sentence is the justification; write it down.
+
+## A finding
+| Code | Place | Seen | Effect here | Reason found in the material | Change | Priority |
+|---|---|---|---|---|---|---|
+
+Priority by effect on task and recognition: **first** (the main thing is lost, or the product is taken for another), **next**, **later**. A page may show several patterns and be right. A page without any may be weak: most users never see two products of one kind side by side, but all of them have to find the button.
+
+---
+
+## File: `references/rubric.md`
+
+# Reviewing a rendered design, with points
+
+## What the review rests on
+| Seen | The review is called | May say |
+|---|---|---|
+| Pictures of the running page or the Figma frame, opened by you | rendered review | all below |
+| Only code, structure or a description | **static review** | what the code states. Nothing on impression, balance, rhythm, how it looks; no points. List what stays unseen |
+
+For each picture: which version, window, theme, state, and in what it was opened.
+
+## Who reviews
+Best: a session of its own, or a person, that gets the brief, the limits, the agreed direction, the pictures and the criteria, and **not** the maker's reasons. First it writes down what it sees within the first seconds, then the rest, and only then may it read the reasons. Where such a session can be started, start it. Where not: **self-review**, called so. No second reviewer is ever invented, and two sessions of one model are not two opinions of two people.
+
+## Order of the review
+1. **First seconds:** what is seen first, second, third; what is this; whom is it for; one word for the impression.
+2. **Gates**, each `pass`, `fail` or `not checked`: main task can be done · text readable, contrast · nothing cut, covered or off the page · works by keyboard and touch · requirements and facts of the brief kept · brand and system kept. A failed gate is not made up for by points.
+3. **Points** below, each with what was seen and where.
+4. **Findings:** defect (measured, or breaks a requirement), weakness (a principle and its effect), taste (kept apart, no points lost).
+5. **Doubt:** how sure, and what would change the judgement.
+
+## Points
+Give each line 0 to 4 for what is seen; the weight makes the points (weight × value ÷ 4). 3 is good professional work. 4 is rare and needs a reason.
+
+| Key | Weight | 0 to 1 | 2 | 3 | 4 |
+|---|---|---|---|---|---|
+| `composition` | 16 | nothing leads, or the wrong thing; halves fall apart | the right thing leads, the rest is a stack | weight, room and edges are meant; both windows composed | the arrangement itself says what matters |
+| `typography` | 16 | hard to read, sizes by accident | readable, usual; roles differ by one step | each job has its setting, numbers and lines set with care, marks whole | the letters carry the voice |
+| `hierarchy` | 12 | the main task is not found | found; two things compete | first, second, third are read off the picture, also in grey | also with long, missing and many contents |
+| `rhythm` | 10 | distances by accident | even everywhere, nothing groups | few distances with clear jumps; dense or wide as the task needs | the change of pace leads through the page |
+| `colour` | 8 | unreadable or loud without reason | fits, says nothing | few colours, each with a job, grounds told apart | the colours could belong to nobody else |
+| `consistency` | 8 | each part its own way | small breaks | one family in shape, line, space, states | also where one would not look |
+| `direction` | 8 | no idea, or against the brief | an idea in words, hardly in the picture | the idea is seen without being told, and suits people and price | it explains the product |
+| `originality` | 6 | could be any product (exchange test) | one element of its own | recognised without its name | and suits only this product |
+| `finish` | 6 | things touch, break or hang | clean from far, slips when enlarged | middles, corners, seams, line breaks and stand-ins are right | one enlarges it gladly |
+| `usability` | 10 | the main task is hidden, or a state traps | found after a search | next step clear, states understandable, real content holds | mistakes are hard to make |
+
+**Not every line can be judged.** `{"skip": "not applicable", "why": "one window only"}` takes its weight out of the sum. `{"skip": "not checked", "why": "no picture of the phone"}` earns nothing and lowers the share that was seen; below 70 % there are no points. How sure one is of a line: `"sure": "low"`. Versions are compared only on the same lines.
+
+What was measured (contrast, cut text, near edges) goes to the gates and findings, what an eye judges to the points, what is only liked to "taste", what nobody saw to "not checked". Tokens, documents and rules are no points: only the picture is.
+
+A project may set other weights; they add up to 100 and are named in the report (`--weights`, or sheet 04 of `assets/Visual-Review-Config.xlsx`; its gates and exceptions hold too). Reviews made before with nine criteria (`aesthetics`, `readiness` among them) are still added up with their own weights; the two kinds are not compared. Restraint is not a fault: a form for a public office can earn 4 in `direction` by being plain.
+
+Points are an estimate by one reviewer. Differences below about 5 are noise. They are compared only between reviews with the same brief, windows and weights.
+
+`python scripts/visual_score.py review.json` adds up, refuses points without pictures, and shows failed gates before the sum. `python scripts/visual_score.py compare round-1.json round-2.json` says which version to keep and whether another round is worth it.
+
+```json
+{"version": "round 1", "reviewer": "separate session", "pictures": ["r1/desktop.png", "r1/mobile.png"],
+ "gates": [{"name": "text readable", "result": "pass", "evidence": "page_check, BRC-11"}],
+ "scores": {"composition": {"value": 2, "seen": "the total and four tiles have one size", "where": "desktop, first view"}},
+ "findings": [{"id": "F1", "level": "major", "kind": "weakness", "where": "mobile, top", "seen": "the filter comes before the answer"}]}
+```
+`reviewer`: `separate session`, `person` or `self`. `level`: `critical`, `major`, `minor`, `refinement`.
+
+---
+
+## File: `scripts/visual_sheets.json`
+
+{
+ "name": "Direction and rules for judging how a product looks",
+ "schema": "1",
+ "says": {
+  "project": "Product",
+  "direction": "Trait",
+  "principles": "Principle",
+  "weights": "Criterion",
+  "constraints": "Constraint",
+  "patterns": "Pattern",
+  "exceptions": "What",
+  "gates": "Gate",
+  "references": "Document"
+ },
+ "scope": {
+  "constraints": "Where",
+  "patterns": "Where",
+  "exceptions": "Where"
+ },
+ "key": {},
+ "profile": [
+  "project",
+  "Product"
+ ],
+ "class": [
+  "constraints",
+  "Constraint type"
+ ],
+ "support": {},
+ "always": [
+  "project",
+  "direction",
+  "principles",
+  "weights",
+  "gates"
+ ],
+ "links": [
+  [
+   "Source",
+   "references"
+  ],
+  [
+   "Shown by",
+   "references"
+  ]
+ ],
+ "one_answer": [],
+ "rules": [],
+ "titles": {
+  "direction": "Direction",
+  "principles": "Principles",
+  "weights": "Weights of the points",
+  "constraints": "Limits",
+  "patterns": "Patterns",
+  "exceptions": "Meant, although it looks like a fault",
+  "gates": "Gates"
+ },
+ "colours": {
+  "Verdict": [
+   [
+    "Forbidden",
+    0
+   ],
+   [
+    "Avoid",
+    1
+   ],
+   [
+    "Approved",
+    2
+   ]
+  ],
+  "Approval": [
+   [
+    "APPROVED",
+    2
+   ],
+   [
+    "REJECTED",
+    0
+   ]
+  ],
+  "Constraint type": [
+   [
+    "Hard",
+    0
+   ]
+  ]
+ },
+ "guide": [
+  [
+   "What it is for"
+  ],
+  [
+   "What the project has decided about its look, so that a review judges by it and not by general taste. Optional: a brief, a brand book or the design system are read as well."
+  ],
+  [
+   ""
+  ],
+  [
+   "Quick start"
+  ],
+  [
+   "1. One row in 01-Project, two or three traits in 02-Direction with what they mean here."
+  ],
+  [
+   "2. What is meant although it looks like a fault: 07-Exceptions. What must hold whatever the points say: 08-Gates."
+  ],
+  [
+   "3. Give it to your assistant: \"Review this screen by our file.\""
+  ],
+  [
+   ""
+  ],
+  [
+   "Weights"
+  ],
+  [
+   "The ten criteria of the review, together 100. Leave them as they are unless you can say why."
+  ],
+  [
+   ""
+  ],
+  [
+   "What does not belong here"
+  ],
+  [
+   "Tokens and components: their files are named in 09-References. Pictures and documents of others. Passwords. Keep the file in your project."
+  ],
+  [
+   ""
+  ]
+ ],
+ "more_names": {
+  "Trait": "Personality|Brand trait|Value|Tính cách",
+  "Verdict": "Status|Allowed",
+  "Weight": "Points|Trọng số",
+  "Gate": "Must hold|Điều kiện",
+  "Notes": "Note|Ghi chú|Comment"
+ },
+ "sheets": [
+  {
+   "sheet": "01-Project",
+   "kind": "project",
+   "columns": [
+    {
+     "name": "Product",
+     "needed": true,
+     "about": "Its name"
+    },
+    {
+     "name": "What it is",
+     "needed": false,
+     "about": "One sentence"
+    },
+    {
+     "name": "People and moment",
+     "needed": false,
+     "about": "Who, where, in which state of mind"
+    },
+    {
+     "name": "Kind of product",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Business aim",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Platforms and windows",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Languages",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "What stays",
+     "needed": false,
+     "about": "Cannot be changed"
+    },
+    {
+     "name": "Notes",
+     "needed": false,
+     "about": ""
+    }
+   ],
+   "example": [
+    [
+     "Larkspur",
+     "Booking of allotment gardens, invented",
+     "Tenants over 50, twice a month, at home",
+     "Public service",
+     "Fewer calls to the office",
+     "Web, 1280 and 390 px",
+     "en; nl",
+     "Green of the city, name",
+     "Invented"
+    ]
+   ]
+  },
+  {
+   "sheet": "02-Direction",
+   "kind": "direction",
+   "columns": [
+    {
+     "name": "Trait ID",
+     "needed": true,
+     "about": "DIR-01"
+    },
+    {
+     "name": "Trait",
+     "needed": true,
+     "about": "One word or half a sentence"
+    },
+    {
+     "name": "What it means here",
+     "needed": false,
+     "about": "A decision one can see"
+    },
+    {
+     "name": "What it does not mean",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Shown by",
+     "needed": false,
+     "about": "Screen, picture, link"
+    },
+    {
+     "name": "Approval",
+     "needed": false,
+     "about": "",
+     "words": [
+      "PROPOSED",
+      "IN_REVIEW",
+      "APPROVED",
+      "REJECTED",
+      "SUPERSEDED"
+     ]
+    },
+    {
+     "name": "Owner",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Notes",
+     "needed": false,
+     "about": ""
+    }
+   ],
+   "example": [
+    [
+     "DIR-01",
+     "Neighbourly",
+     "People's names before numbers; sentences, not labels",
+     "Jokes, mascots",
+     "REF-01",
+     "APPROVED",
+     "Invented Lead",
+     ""
+    ],
+    [
+     "DIR-02",
+     "Exact",
+     "Plot, date and price stand under each other in one place",
+     "Technical words",
+     "",
+     "PROPOSED",
+     "",
+     ""
+    ]
+   ]
+  },
+  {
+   "sheet": "03-Principles",
+   "kind": "principles",
+   "columns": [
+    {
+     "name": "Principle ID",
+     "needed": true,
+     "about": "PRI-01"
+    },
+    {
+     "name": "Principle",
+     "needed": true,
+     "about": "What holds in every screen"
+    },
+    {
+     "name": "Reason",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Example",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Source",
+     "needed": false,
+     "about": "ID from 09"
+    },
+    {
+     "name": "Notes",
+     "needed": false,
+     "about": ""
+    }
+   ],
+   "example": [
+    [
+     "PRI-01",
+     "The next date is the largest thing on the first screen",
+     "It is why people come",
+     "Home",
+     "REF-01",
+     ""
+    ],
+    [
+     "PRI-02",
+     "One filled button in a view",
+     "",
+     "",
+     "REF-02",
+     ""
+    ]
+   ]
+  },
+  {
+   "sheet": "04-Weights",
+   "kind": "weights",
+   "columns": [
+    {
+     "name": "Criterion",
+     "needed": true,
+     "about": "One of the ten of the review"
+    },
+    {
+     "name": "Weight",
+     "needed": true,
+     "about": "All together 100"
+    },
+    {
+     "name": "Reason",
+     "needed": false,
+     "about": "If changed"
+    }
+   ],
+   "example": [
+    [
+     "composition",
+     "16",
+     ""
+    ],
+    [
+     "typography",
+     "16",
+     ""
+    ],
+    [
+     "hierarchy",
+     "12",
+     ""
+    ],
+    [
+     "rhythm",
+     "10",
+     ""
+    ],
+    [
+     "colour",
+     "8",
+     ""
+    ],
+    [
+     "consistency",
+     "8",
+     ""
+    ],
+    [
+     "direction",
+     "8",
+     ""
+    ],
+    [
+     "originality",
+     "6",
+     ""
+    ],
+    [
+     "finish",
+     "6",
+     ""
+    ],
+    [
+     "usability",
+     "10",
+     ""
+    ]
+   ]
+  },
+  {
+   "sheet": "05-Constraints",
+   "kind": "constraints",
+   "columns": [
+    {
+     "name": "Constraint ID",
+     "needed": true,
+     "about": "LIM-01"
+    },
+    {
+     "name": "Constraint",
+     "needed": true,
+     "about": ""
+    },
+    {
+     "name": "Constraint type",
+     "needed": false,
+     "about": "",
+     "words": [
+      "Hard",
+      "Soft",
+      "Preference",
+      "Assumption",
+      "Unknown",
+      "Dependency",
+      "Configurable"
+     ]
+    },
+    {
+     "name": "Where",
+     "needed": false,
+     "about": "Screens, platform"
+    },
+    {
+     "name": "Source",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Owner",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Notes",
+     "needed": false,
+     "about": ""
+    }
+   ],
+   "example": [
+    [
+     "LIM-01",
+     "No web fonts from other servers",
+     "Hard",
+     "Web",
+     "REF-03",
+     "Invented IT",
+     ""
+    ],
+    [
+     "LIM-02",
+     "Pictures of plots come from tenants, any quality",
+     "Hard",
+     "All",
+     "",
+     "",
+     "Has to look right with a poor picture"
+    ]
+   ]
+  },
+  {
+   "sheet": "06-Patterns",
+   "kind": "patterns",
+   "columns": [
+    {
+     "name": "Pattern ID",
+     "needed": true,
+     "about": "PAT-01"
+    },
+    {
+     "name": "Pattern",
+     "needed": true,
+     "about": ""
+    },
+    {
+     "name": "Verdict",
+     "needed": true,
+     "about": "",
+     "words": [
+      "Approved",
+      "Avoid",
+      "Forbidden",
+      "Unknown"
+     ]
+    },
+    {
+     "name": "Where",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Reason",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Instead",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Source",
+     "needed": false,
+     "about": ""
+    }
+   ],
+   "example": [
+    [
+     "PAT-01",
+     "List with a line between rows",
+     "Approved",
+     "All lists",
+     "Quick to read",
+     "",
+     "REF-02"
+    ],
+    [
+     "PAT-02",
+     "Cards in cards",
+     "Avoid",
+     "",
+     "Phones lose the width",
+     "One frame, headings inside",
+     ""
+    ],
+    [
+     "PAT-03",
+     "Photographs of models",
+     "Forbidden",
+     "",
+     "Tenants asked for it",
+     "Pictures of the plots",
+     "REF-01"
+    ]
+   ]
+  },
+  {
+   "sheet": "07-Exceptions",
+   "kind": "exceptions",
+   "columns": [
+    {
+     "name": "Exception ID",
+     "needed": true,
+     "about": "EXC-01"
+    },
+    {
+     "name": "What",
+     "needed": true,
+     "about": "What looks like a fault and is meant"
+    },
+    {
+     "name": "Where",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Reason",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Until",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Approval",
+     "needed": false,
+     "about": "",
+     "words": [
+      "PROPOSED",
+      "IN_REVIEW",
+      "APPROVED",
+      "REJECTED",
+      "SUPERSEDED"
+     ]
+    },
+    {
+     "name": "Owner",
+     "needed": false,
+     "about": ""
+    }
+   ],
+   "example": [
+    [
+     "EXC-01",
+     "The map has seven greens",
+     "Map",
+     "Kinds of soil",
+     "",
+     "APPROVED",
+     "Invented Lead"
+    ]
+   ]
+  },
+  {
+   "sheet": "08-Gates",
+   "kind": "gates",
+   "columns": [
+    {
+     "name": "Gate ID",
+     "needed": true,
+     "about": "GAT-01"
+    },
+    {
+     "name": "Gate",
+     "needed": true,
+     "about": "What has to hold whatever the points say"
+    },
+    {
+     "name": "How it is checked",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Limit",
+     "needed": false,
+     "about": "With unit, if there is one"
+    },
+    {
+     "name": "Source",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Owner",
+     "needed": false,
+     "about": ""
+    }
+   ],
+   "example": [
+    [
+     "GAT-01",
+     "Text can be read",
+     "Contrast from the page",
+     "4.5 to 1 for text",
+     "REF-03",
+     "Invented Lead"
+    ],
+    [
+     "GAT-02",
+     "A plot can be booked with the keyboard",
+     "Browser check",
+     "",
+     "",
+     ""
+    ]
+   ]
+  },
+  {
+   "sheet": "09-References",
+   "kind": "references",
+   "columns": [
+    {
+     "name": "Source ID",
+     "needed": true,
+     "about": "REF-01"
+    },
+    {
+     "name": "Document",
+     "needed": true,
+     "about": ""
+    },
+    {
+     "name": "Version",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Location",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Date",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "What it says",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "May be shown to",
+     "needed": false,
+     "about": ""
+    },
+    {
+     "name": "Owner",
+     "needed": false,
+     "about": ""
+    }
+   ],
+   "example": [
+    [
+     "REF-01",
+     "Talks with tenants",
+     "2",
+     "Research/",
+     "2026-02-03",
+     "What people come for",
+     "Team",
+     "Invented Researcher"
+    ],
+    [
+     "REF-02",
+     "House style of the city",
+     "2025",
+     "Style/",
+     "2025-09-01",
+     "Colours, lists",
+     "All",
+     "City"
+    ],
+    [
+     "REF-03",
+     "Rules for web pages of the city",
+     "4",
+     "Rules/",
+     "2025-11-10",
+     "Contrast, servers",
+     "All",
+     "City"
+    ]
+   ]
+  }
+ ]
+}
+
+---
+
+© 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

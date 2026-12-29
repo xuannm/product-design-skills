@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: freeze-for-development
+expected_outcome: |
+  Proposes a baseline name by one scheme with version, purpose and ISO date.
+  States the scope: which pages and sections are in and which are out.
+  Takes the inventory by reading the file, with node IDs, texts, components and links.
+  Asks for approval before saving a version in the Figma file.
+  Lists open comments and placeholder content as open items.
+  Produces a baseline record that links to the saved version.

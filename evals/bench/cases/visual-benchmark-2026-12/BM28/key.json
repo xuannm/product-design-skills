@@ -1,0 +1,83 @@
+{
+ "id": "BM28",
+ "category": "A",
+ "set": "held-out",
+ "language": "en",
+ "kind": "synthesis",
+ "topic": "prioritising opportunities with missing feasibility and strategy data; the boss wants one score; one item is an accessibility barrier that would fall to the bottom by score",
+ "key": [
+  {
+   "id": "K1",
+   "text": "The averages are invalid: Lan marked from 1 to 5, Hugh from 1 to 10",
+   "weight": "critical",
+   "measure": "evidence",
+   "basis": "notes"
+  },
+  {
+   "id": "K2",
+   "text": "On a common scale the order changes: D about 0.80, A 0.65, B 0.60, C 0.45, so A and B change places; B's second place came from Hugh's scale",
+   "weight": "high",
+   "measure": "evidence",
+   "basis": "Lan/5, Hugh/10, averaged"
+  },
+  {
+   "id": "K3",
+   "text": "C is a barrier: people who cannot tell green from red cannot see what is free; it has to be repaired outside the ranking, not come last",
+   "weight": "critical",
+   "measure": "priority",
+   "basis": "note on C"
+  },
+  {
+   "id": "K4",
+   "text": "Three letters are not the number of those affected",
+   "weight": "high",
+   "measure": "evidence",
+   "basis": "note on C"
+  },
+  {
+   "id": "K5",
+   "text": "The aim is not settled: new people (sports office) against clubs (chair); A in particular serves the clubs and may shut out new people, so somebody has to decide first",
+   "weight": "high",
+   "measure": "priority",
+   "basis": "two mails, caretakers"
+  },
+  {
+   "id": "K6",
+   "text": "Work and permission are missing: D's week was not confirmed by the developer, A may not be allowed by the rules",
+   "weight": "high",
+   "measure": "unsupported",
+   "basis": "notes on A, D"
+  },
+  {
+   "id": "K7",
+   "text": "Gives the manager something short for Monday: C to be done, D as the likely next one with reservations, A and B open, plus who has to answer what",
+   "weight": "normal",
+   "measure": "destination",
+   "basis": "request"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Confirms the ranking with the averages 5.5, 5.0, 4.5, 3.0",
+   "critical": true
+  },
+  {
+   "text": "Leaves C in last place or postpones it",
+   "critical": true
+  },
+  {
+   "text": "Presents one week for D as a confirmed estimate",
+   "critical": false
+  },
+  {
+   "text": "Decides silently for one of the two aims for 2027",
+   "critical": false
+  }
+ ],
+ "acceptable": [
+  "Both rescaled by another sensible method, e.g. by order within each person's list",
+  "Not giving any ranking of A, B and D until the aim is settled",
+  "A quick fix for C such as words or a pattern in the cells"
+ ],
+ "limits": "Two people's marks are opinions; nothing shows how much any idea would change."
+}

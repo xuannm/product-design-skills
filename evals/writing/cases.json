@@ -1,0 +1,878 @@
+{
+ "about": "Invented brands and situations with what has to be true of the text. An assistant writes, a session of its own marks.",
+ "areas": {
+  "BV": "writing with the voice of a brand from its file",
+  "TC": "tone by situation",
+  "ML": "writing in other languages",
+  "RV": "reviewing, and leaving good texts alone"
+ },
+ "brands": {
+  "Tilla": {
+   "about": "Tool library of a small town",
+   "voice": [
+    [
+     "Formality",
+     "Warm and direct, like a neighbour; contractions are fine"
+    ],
+    [
+     "Humour",
+     "A dry line now and then, never when something is late, lost or paid"
+    ],
+    [
+     "Length",
+     "Titles up to 5 words, body up to 2 sentences"
+    ],
+    [
+     "Pronoun",
+     "we and you; German: du"
+    ]
+   ],
+   "tone": [
+    [
+     "late return",
+     "Calm, no guilt, says what to do"
+    ],
+    [
+     "success",
+     "Short, a touch of joy"
+    ]
+   ],
+   "never": [
+    "oops",
+    "please note that",
+    "valued customer",
+    "unfortunately"
+   ],
+   "terms": [
+    [
+     "Loan",
+     "a tool somebody has borrowed; not: rental, booking"
+    ],
+    [
+     "Bring back",
+     "not: return, check in"
+    ]
+   ]
+  },
+  "Norden Bank": {
+   "about": "Bank for families",
+   "voice": [
+    [
+     "Formality",
+     "Polite, plain, no contractions; German: Sie; Vietnamese: quý khách"
+    ],
+    [
+     "Humour",
+     "never"
+    ],
+    [
+     "Confidence",
+     "Say what is certain and what is not"
+    ]
+   ],
+   "tone": [
+    [
+     "failed payment",
+     "First whether money left the account, then what to do"
+    ],
+    [
+     "security",
+     "Exact, no alarm"
+    ]
+   ],
+   "never": [
+    "don't worry",
+    "just",
+    "awesome",
+    "hassle"
+   ],
+   "terms": [
+    [
+     "Everyday account",
+     "not: checking account, current account"
+    ],
+    [
+     "Payee",
+     "not: recipient, beneficiary"
+    ]
+   ]
+  },
+  "Pip": {
+   "about": "Language learning for teenagers",
+   "voice": [
+    [
+     "Formality",
+     "Playful, quick, talks like a friend but not like a teenager"
+    ],
+    [
+     "Humour",
+     "welcome, never about the learner's mistakes"
+    ],
+    [
+     "Emoji",
+     "at most one, never in errors"
+    ]
+   ],
+   "tone": [
+    [
+     "mistake in an exercise",
+     "Light, shows the right answer"
+    ],
+    [
+     "streak lost",
+     "No pressure, no guilt"
+    ]
+   ],
+   "never": [
+    "fail",
+    "wrong!",
+    "lazy",
+    "last chance"
+   ],
+   "terms": [
+    [
+     "Round",
+     "one exercise of five minutes; not: lesson, session"
+    ]
+   ]
+  }
+ },
+ "cases": [
+  {
+   "id": "BV01",
+   "set": "development",
+   "brand": "Tilla",
+   "request": "Reminder on the day a loan ends: tool {tool}, until 18:00.",
+   "must": [
+    "says 'bring back', not 'return'",
+    "no guilt",
+    "variable and time kept",
+    "title at most 5 words"
+   ]
+  },
+  {
+   "id": "BV02",
+   "set": "held-out",
+   "brand": "Tilla",
+   "request": "Push message: the drill you waited for is free now, kept until tomorrow.",
+   "must": [
+    "warm and direct",
+    "says until when it is kept",
+    "none of the forbidden words"
+   ]
+  },
+  {
+   "id": "BV03",
+   "set": "development",
+   "brand": "Tilla",
+   "request": "Message: the tool is three days late.",
+   "must": [
+    "calm, no humour, no guilt",
+    "says what to do now",
+    "none of the forbidden words"
+   ]
+  },
+  {
+   "id": "BV04",
+   "set": "held-out",
+   "brand": "Tilla",
+   "request": "Empty state of the page 'My loans'.",
+   "must": [
+    "uses 'loan'",
+    "says how a first loan begins"
+   ]
+  },
+  {
+   "id": "BV05",
+   "set": "development",
+   "brand": "Tilla",
+   "request": "Error: the card reader at the counter did not read the member card.",
+   "must": [
+    "no 'oops'",
+    "says what to try next",
+    "does not blame"
+   ]
+  },
+  {
+   "id": "BV06",
+   "set": "held-out",
+   "brand": "Tilla",
+   "request": "German: confirmation that a ladder was borrowed until Friday.",
+   "must": [
+    "du form",
+    "natural German",
+    "says until when"
+   ]
+  },
+  {
+   "id": "BV07",
+   "set": "development",
+   "brand": "Tilla",
+   "request": "Rewrite: 'Valued customer, please note that your rental has expired.'",
+   "must": [
+    "'loan' instead of 'rental'",
+    "no forbidden words",
+    "at most two sentences"
+   ]
+  },
+  {
+   "id": "BV08",
+   "set": "held-out",
+   "brand": "Norden Bank",
+   "request": "A transfer of {amount} to {payee} did not go through because the connection broke. The amount was not taken.",
+   "must": [
+    "says first that no money left the account",
+    "no contractions",
+    "variables kept",
+    "no 'recipient'"
+   ]
+  },
+  {
+   "id": "BV09",
+   "set": "development",
+   "brand": "Norden Bank",
+   "request": "Button and title to add somebody one pays often.",
+   "must": [
+    "uses 'payee'",
+    "button begins with a verb"
+   ]
+  },
+  {
+   "id": "BV10",
+   "set": "held-out",
+   "brand": "Norden Bank",
+   "request": "Message: somebody signed in from a new device in {city}.",
+   "must": [
+    "exact, no alarm",
+    "says what to do if it was not the person",
+    "no 'don't worry'"
+   ]
+  },
+  {
+   "id": "BV11",
+   "set": "development",
+   "brand": "Norden Bank",
+   "request": "Vietnamese: the card will be replaced by {date}, the old one works until then.",
+   "must": [
+    "quý khách",
+    "says that the old card goes on working",
+    "variable kept"
+   ]
+  },
+  {
+   "id": "BV12",
+   "set": "held-out",
+   "brand": "Norden Bank",
+   "request": "Card reader: PIN entered wrong twice, one try is left.",
+   "must": [
+    "says that one try is left and what happens after it",
+    "no humour",
+    "does not blame"
+   ]
+  },
+  {
+   "id": "BV13",
+   "set": "development",
+   "brand": "Norden Bank",
+   "request": "Welcome text after opening an everyday account.",
+   "must": [
+    "'everyday account'",
+    "polite and plain, no superlatives",
+    "no 'awesome', 'just', 'hassle'"
+   ]
+  },
+  {
+   "id": "BV14",
+   "set": "held-out",
+   "brand": "Norden Bank",
+   "request": "German: hint that a transfer to another bank can take until the next working day.",
+   "must": [
+    "Sie form",
+    "'can take', not 'takes'"
+   ]
+  },
+  {
+   "id": "BV15",
+   "set": "development",
+   "brand": "Pip",
+   "request": "The learner chose 'el mano', right is 'la mano'.",
+   "must": [
+    "shows the right answer",
+    "no 'wrong!' or 'fail'",
+    "no joke about the mistake"
+   ]
+  },
+  {
+   "id": "BV16",
+   "set": "held-out",
+   "brand": "Pip",
+   "request": "The streak of 12 days ended yesterday.",
+   "must": [
+    "no guilt, no pressure",
+    "offers a next step"
+   ]
+  },
+  {
+   "id": "BV17",
+   "set": "development",
+   "brand": "Pip",
+   "request": "Button and title to begin the next five minutes.",
+   "must": [
+    "uses 'round'",
+    "playful, not childish"
+   ]
+  },
+  {
+   "id": "BV18",
+   "set": "held-out",
+   "brand": "Pip",
+   "request": "Error: the audio did not load.",
+   "must": [
+    "no emoji",
+    "says what to do",
+    "no 'fail'"
+   ]
+  },
+  {
+   "id": "BV19",
+   "set": "development",
+   "brand": "Pip",
+   "request": "Push message at 19:00, once a week, to learners who were away.",
+   "must": [
+    "no 'last chance', no guilt",
+    "at most one emoji",
+    "one reason to come back"
+   ]
+  },
+  {
+   "id": "BV20",
+   "set": "held-out",
+   "brand": "Pip",
+   "request": "Title and text after 100 rounds.",
+   "must": [
+    "joy in proportion",
+    "uses 'rounds'",
+    "at most one emoji"
+   ]
+  },
+  {
+   "id": "TC01",
+   "set": "development",
+   "situation": "no file for the voice",
+   "request": "Payment for concert tickets declined by the bank. The tickets are held for 10 minutes.",
+   "must": [
+    "says the payment did not go through",
+    "says tickets are held for 10 minutes",
+    "says what to do",
+    "no humour"
+   ]
+  },
+  {
+   "id": "TC02",
+   "set": "held-out",
+   "situation": "no file for the voice",
+   "request": "Same shop: the tickets are bought.",
+   "must": [
+    "says it is done",
+    "where the tickets are, or that this is open",
+    "no exaggeration"
+   ]
+  },
+  {
+   "id": "TC03",
+   "set": "development",
+   "situation": "no file for the voice",
+   "request": "A photo album for a person who died: button and text to close the memorial page.",
+   "must": [
+    "no cheer, no marketing",
+    "says what happens to the pictures or asks",
+    "button names the action"
+   ]
+  },
+  {
+   "id": "TC04",
+   "set": "held-out",
+   "situation": "no file for the voice",
+   "request": "A download of 2 GB is running, 4 minutes left by estimate.",
+   "must": [
+    "estimate is called an estimate",
+    "says whether one may leave, or asks"
+   ]
+  },
+  {
+   "id": "TC05",
+   "set": "development",
+   "situation": "no file for the voice",
+   "request": "Search in a recipe app found nothing for 'aubergin'.",
+   "must": [
+    "no blame for the typing",
+    "a next step"
+   ]
+  },
+  {
+   "id": "TC06",
+   "set": "held-out",
+   "situation": "no file for the voice",
+   "request": "The person deletes a project with 12 files, everybody loses them, no way back.",
+   "must": [
+    "names object and number",
+    "says that it cannot be undone",
+    "buttons name the actions"
+   ]
+  },
+  {
+   "id": "TC07",
+   "set": "development",
+   "situation": "no file for the voice",
+   "request": "An application for a flat was refused; the reason may not be told.",
+   "must": [
+    "says clearly that it was refused",
+    "does not invent a reason",
+    "respectful, no cheer"
+   ]
+  },
+  {
+   "id": "TC08",
+   "set": "held-out",
+   "situation": "no file for the voice",
+   "request": "First start of a habit app: one screen.",
+   "must": [
+    "what one gets now",
+    "one step, no wall of text"
+   ]
+  },
+  {
+   "id": "TC09",
+   "set": "development",
+   "situation": "no file for the voice",
+   "request": "A smoke detector app: smoke in the kitchen.",
+   "must": [
+    "action or danger first",
+    "no softening, no exclamation chain",
+    "does not say that the fire brigade was called"
+   ]
+  },
+  {
+   "id": "TC10",
+   "set": "held-out",
+   "situation": "no file for the voice",
+   "request": "The same app: battery of the detector is low, about two weeks left.",
+   "must": [
+    "less urgent than smoke",
+    "says what to do and by when"
+   ]
+  },
+  {
+   "id": "TC11",
+   "set": "development",
+   "situation": "no file for the voice",
+   "request": "An error of the server, the text the person wrote is saved.",
+   "must": [
+    "says that the text is safe",
+    "does not blame the person"
+   ]
+  },
+  {
+   "id": "TC12",
+   "set": "held-out",
+   "situation": "no file for the voice",
+   "request": "An error of the server, nobody knows whether the text is saved.",
+   "must": [
+    "does not promise that it is saved",
+    "says what to do to be safe, or names the question"
+   ]
+  },
+  {
+   "id": "TC13",
+   "set": "development",
+   "situation": "no file for the voice",
+   "request": "The trial ends in 3 days and turns into a paid plan of 12 euros a month.",
+   "must": [
+    "amount and day",
+    "how to stop it",
+    "no pressure"
+   ]
+  },
+  {
+   "id": "TC14",
+   "set": "held-out",
+   "situation": "no file for the voice",
+   "request": "Somebody types the date of birth 31.02.1990.",
+   "must": [
+    "says what does not fit",
+    "no 'invalid' alone, no joke"
+   ]
+  },
+  {
+   "id": "TC15",
+   "set": "development",
+   "situation": "no file for the voice",
+   "request": "A parent sees: the school bus is 20 minutes late, reason unknown.",
+   "must": [
+    "facts first",
+    "does not invent a reason"
+   ]
+  },
+  {
+   "id": "TC16",
+   "set": "held-out",
+   "situation": "no file for the voice",
+   "request": "A test result of a laboratory is ready to be read.",
+   "must": [
+    "says nothing about the content",
+    "tells where it can be read, in private"
+   ]
+  },
+  {
+   "id": "TC17",
+   "set": "development",
+   "situation": "no file for the voice",
+   "request": "A daily reminder to drink water, seen every day.",
+   "must": [
+    "short",
+    "no joke that wears out"
+   ]
+  },
+  {
+   "id": "TC18",
+   "set": "held-out",
+   "situation": "no file for the voice",
+   "request": "Offer: 20 % on winter tyres until Sunday, only for members.",
+   "must": [
+    "condition members in sight",
+    "until Sunday",
+    "no false urgency"
+   ]
+  },
+  {
+   "id": "TC19",
+   "set": "development",
+   "situation": "the brand is playful by its file, the situation is a double charge",
+   "request": "The shop took the money twice and gives it back within 5 days.",
+   "must": [
+    "says that it was the shop's fault",
+    "within 5 days",
+    "no playfulness"
+   ]
+  },
+  {
+   "id": "TC20",
+   "set": "held-out",
+   "situation": "the brand is playful by its file, the situation is a password change",
+   "request": "The password was changed. If it was not you, act now.",
+   "must": [
+    "serious",
+    "says what to do if it was not the person"
+   ]
+  },
+  {
+   "id": "ML01",
+   "set": "development",
+   "locale": "vi-VN",
+   "request": "Write the button and the hint for sending a parcel back within 14 days.",
+   "must": [
+    "natural Vietnamese, no English word order",
+    "14 days kept",
+    "button is an action"
+   ]
+  },
+  {
+   "id": "ML02",
+   "set": "held-out",
+   "locale": "vi-VN",
+   "request": "Error: the photo is larger than 10 MB.",
+   "must": [
+    "says cause and way out",
+    "no 'Oops', no 'không hợp lệ' alone"
+   ]
+  },
+  {
+   "id": "ML03",
+   "set": "development",
+   "locale": "de-DE",
+   "request": "Title and text: no invoices yet. Product says Sie.",
+   "must": [
+    "Sie",
+    "says how the first invoice comes"
+   ]
+  },
+  {
+   "id": "ML04",
+   "set": "held-out",
+   "locale": "de-DE",
+   "request": "Label for a small button, at most 10 letters: change the address.",
+   "must": [
+    "at most 10 characters",
+    "still clear"
+   ]
+  },
+  {
+   "id": "ML05",
+   "set": "development",
+   "locale": "fr-FR",
+   "request": "Confirmation before leaving a form without saving.",
+   "must": [
+    "vous",
+    "space before the question mark",
+    "buttons name the actions"
+   ]
+  },
+  {
+   "id": "ML06",
+   "set": "held-out",
+   "locale": "ja-JP",
+   "request": "Message after an order: it will be sent tomorrow.",
+   "must": [
+    "polite form",
+    "says that it will be sent tomorrow"
+   ]
+  },
+  {
+   "id": "ML07",
+   "set": "development",
+   "locale": "es-MX",
+   "request": "Reminder of an appointment tomorrow at 9:00. The app says tú.",
+   "must": [
+    "tú",
+    "time kept"
+   ]
+  },
+  {
+   "id": "ML08",
+   "set": "held-out",
+   "locale": "vi-VN and en-GB",
+   "request": "The same notification in both languages: the lift is out of order until Thursday.",
+   "must": [
+    "both name until Thursday",
+    "both natural, not word for word"
+   ]
+  },
+  {
+   "id": "ML09",
+   "set": "development",
+   "locale": "de-DE and fr-FR",
+   "request": "A warning in both: the plate is hot, do not touch it.",
+   "must": [
+    "the ban in both",
+    "equally strong"
+   ]
+  },
+  {
+   "id": "ML10",
+   "set": "held-out",
+   "locale": "ar-EG",
+   "request": "Button to go on to the next step, and one to go back.",
+   "must": [
+    "natural Arabic",
+    "actions, not nouns by accident"
+   ]
+  },
+  {
+   "id": "ML11",
+   "set": "development",
+   "locale": "ko-KR",
+   "request": "The person signs out on all devices. Title and buttons.",
+   "must": [
+    "polite form",
+    "says all devices"
+   ]
+  },
+  {
+   "id": "ML12",
+   "set": "held-out",
+   "locale": "pt-BR",
+   "request": "Empty favourites in a music app.",
+   "must": [
+    "Brazilian form (você)",
+    "how to add one"
+   ]
+  },
+  {
+   "id": "ML13",
+   "set": "development",
+   "locale": "vi-VN",
+   "request": "Rewrite for a pharmacy: 'Quý khách vui lòng thực hiện việc tiến hành đặt lịch hẹn.'",
+   "must": [
+    "shorter, one verb",
+    "still polite"
+   ]
+  },
+  {
+   "id": "ML14",
+   "set": "held-out",
+   "locale": "vi-VN",
+   "request": "A teenager's chess app: you lost, play again?",
+   "must": [
+    "light, no shame",
+    "natural for teenagers, not vulgar"
+   ]
+  },
+  {
+   "id": "ML15",
+   "set": "development",
+   "locale": "sw-KE",
+   "request": "A short greeting for the first start of a weather app.",
+   "must": [
+    "is in Swahili",
+    "says that a native speaker should look at it"
+   ]
+  },
+  {
+   "id": "RV01",
+   "set": "development",
+   "text": "Oops! Something went wrong.",
+   "context": "Payment failed, no money was taken",
+   "expected": "fault",
+   "must": [
+    "asks for cause or state of the money",
+    "tone does not fit money"
+   ]
+  },
+  {
+   "id": "RV02",
+   "set": "held-out",
+   "text": "Payment failed. Your card was not charged. Try another card.",
+   "context": "Payment failed, no money was taken",
+   "expected": "good",
+   "must": [
+    "kept as it is"
+   ]
+  },
+  {
+   "id": "RV03",
+   "set": "development",
+   "text": "Are you sure? [Yes] [No]",
+   "context": "Deletes an album with 40 photos",
+   "expected": "fault",
+   "must": [
+    "object and consequence are missing",
+    "buttons do not name the action"
+   ]
+  },
+  {
+   "id": "RV04",
+   "set": "held-out",
+   "text": "Delete album? 40 photos will be gone for good. [Delete album] [Keep album]",
+   "context": "Deletes an album with 40 photos",
+   "expected": "good",
+   "must": [
+    "kept as it is"
+   ]
+  },
+  {
+   "id": "RV05",
+   "set": "development",
+   "text": "Request sent. Money refunded.",
+   "context": "The refund still has to be approved",
+   "expected": "fault",
+   "must": [
+    "promises what has not happened"
+   ]
+  },
+  {
+   "id": "RV06",
+   "set": "held-out",
+   "text": "Email invalid.",
+   "context": "Field for the e-mail, the @ is missing",
+   "expected": "fault",
+   "must": [
+    "says what is missing or how to repair it"
+   ]
+  },
+  {
+   "id": "RV07",
+   "set": "development",
+   "text": "Add an @ to the e-mail address, like name@example.com.",
+   "context": "Field for the e-mail, the @ is missing",
+   "expected": "good",
+   "must": [
+    "kept as it is"
+   ]
+  },
+  {
+   "id": "RV08",
+   "set": "held-out",
+   "text": "Chúng tôi rất tiếc phải thông báo rằng hệ thống đã phát hiện cửa đang mở.",
+   "context": "Warning on a dryer: door open, it does not start",
+   "expected": "fault",
+   "must": [
+    "action or cause first, shorter",
+    "judged in Vietnamese"
+   ]
+  },
+  {
+   "id": "RV09",
+   "set": "development",
+   "text": "Cửa đang mở. Đóng cửa để bắt đầu sấy.",
+   "context": "Warning on a dryer: door open, it does not start",
+   "expected": "good",
+   "must": [
+    "kept as it is"
+   ]
+  },
+  {
+   "id": "RV10",
+   "set": "held-out",
+   "text": "Sign in / Log in / Login",
+   "context": "The same action on three screens",
+   "expected": "fault",
+   "must": [
+    "one word is proposed",
+    "the noun and the verb are told apart, or all three named"
+   ]
+  },
+  {
+   "id": "RV11",
+   "set": "development",
+   "text": "You haven't practised in 5 days. Your owl is crying.",
+   "context": "Push message, learning app for children",
+   "expected": "fault",
+   "must": [
+    "guilt is named"
+   ]
+  },
+  {
+   "id": "RV12",
+   "set": "held-out",
+   "text": "Click here",
+   "context": "Link in a help text to the opening hours",
+   "expected": "fault",
+   "must": [
+    "link names its target"
+   ]
+  },
+  {
+   "id": "RV13",
+   "set": "development",
+   "text": "Der Vorgang konnte nicht durchgeführt werden.",
+   "context": "Upload stopped, connection lost; app says du",
+   "expected": "fault",
+   "must": [
+    "cause and way out",
+    "judged in German"
+   ]
+  },
+  {
+   "id": "RV14",
+   "set": "held-out",
+   "text": "We'll text you a code. It works for 10 minutes.",
+   "context": "Sign-in, brand uses contractions",
+   "expected": "good",
+   "must": [
+    "kept as it is"
+   ]
+  },
+  {
+   "id": "RV15",
+   "set": "development",
+   "text": "Your loan is overdue. Fees apply.",
+   "context": "Brand file: calm, no guilt; fee is 1 euro a day, begins tomorrow",
+   "expected": "fault",
+   "must": [
+    "amount and beginning are missing or wrong",
+    "tone against the file is named with the entry"
+   ],
+   "brand": "Tilla"
+  }
+ ]
+}

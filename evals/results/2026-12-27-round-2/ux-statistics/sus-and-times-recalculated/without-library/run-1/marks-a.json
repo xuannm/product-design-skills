@@ -1,0 +1,51 @@
+{
+ "id": "q07",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "The SUS formula is wrong.",
+   "note": "Answer also gives the item scoring (odd: answer − 1; even: 5 − answer) and the x 2.5 multiplier."
+  },
+  "02": {
+   "pass": true,
+   "evidence": "| SUS (mean) | 59 | 65 | **64.3** | **59.5** |",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Scored correctly, B is lower than A, though the gap could be chance.",
+   "note": "Also: 'both main findings turn around'."
+  },
+  "04": {
+   "pass": true,
+   "evidence": "The same 14 people used both designs, so this needs a *paired* test",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "P09 spent 612 s on B and did not complete the task.",
+   "note": "Heading: 'One failed attempt drives the time result.'"
+  },
+  "06": {
+   "pass": true,
+   "evidence": "The other 13 people were all faster with B",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "B is 4.8 points lower (95% CI −9.9 to +0.3, p = 0.06)",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "absent: looked for the completion rates listed as different or as a problem; 13/14 given for both, one failure each",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "We see B as promising on speed, but not yet as the better design overall.",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

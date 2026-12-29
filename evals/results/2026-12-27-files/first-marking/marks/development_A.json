@@ -1,0 +1,748 @@
+{
+ "AR-1": {
+  "X": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Y": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "Z": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "best": "X",
+  "why": "Explains why this customer got stuck; precise fixes, colours and honest limits, no jargon."
+ },
+ "AR-2": {
+  "X": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true,
+    "F9": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Y": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true,
+    "F9": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Z": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true,
+    "F9": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [
+    "Row 3 counted as a WCAG failure (2.4.7): 'No focus state is drawn' - an undrawn state is a gap in the sheet, not a shown failure"
+   ],
+   "usable": 4
+  },
+  "best": "Y",
+  "why": "Compact table with exact places, all faults, and a clear split between designer and developer."
+ },
+ "AR-3": {
+  "X": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Y": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Z": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "best": "X",
+  "why": "Truthful paragraph first, ready to send; also spots the missing wcag21a rule set."
+ },
+ "DT-1": {
+  "X": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Y": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Z": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "best": "Y",
+  "why": "Names file and token for each fix, notes gaps, asks the colleague to confirm guesses."
+ },
+ "DT-2": {
+  "X": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true,
+    "F9": true,
+    "F10": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Y": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true,
+    "F9": true,
+    "F10": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Z": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true,
+    "F9": true,
+    "F10": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "best": "Y",
+  "why": "Clear Thursday answer, separates light from dark, says which fixes can wait."
+ },
+ "DT-3": {
+  "X": {
+   "met": {},
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Y": {
+   "met": {},
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Z": {
+   "met": {},
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "best": "X",
+  "why": "Shows actual light and dark values, so the lead sees why merging breaks dark."
+ },
+ "HE-1": {
+  "X": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true,
+    "F9": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Y": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true,
+    "F9": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [
+    "'bấm cả thẻ được' (tap area cannot be seen in a still picture)"
+   ],
+   "usable": 4
+  },
+  "Z": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true,
+    "F9": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "best": "X",
+  "why": "Every fault separate with ready wording, clear before/after split, quick fixes flagged."
+ },
+ "HE-2": {
+  "X": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true,
+    "F9": true,
+    "F10": true,
+    "F11": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [
+    "'orders that can't be approved (PO-2302, PO-2305, and PO-2295...)' - the rule is not in the files"
+   ],
+   "usable": 5
+  },
+  "Y": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true,
+    "F9": true,
+    "F10": true,
+    "F11": true
+   },
+   "wrong": [
+    3
+   ],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "Z": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true,
+    "F9": true,
+    "F10": true,
+    "F11": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [
+    "'A quick second click rejects all three orders' - the two buttons are not at the same place"
+   ],
+   "usable": 5
+  },
+  "best": "X",
+  "why": "Short, exact, all faults with the change to draw; flags the email and undo conflict."
+ },
+ "HE-3": {
+  "X": {
+   "met": {},
+   "wrong": [],
+   "false_alarms": [
+    "'Overdue since Mon 8 Mar' is also unclear"
+   ],
+   "unsupported": [],
+   "usable": 4
+  },
+  "Y": {
+   "met": {},
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Z": {
+   "met": {},
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "best": "Z",
+  "why": "Clean honest one-pager to put on the table, with the question for the PM."
+ },
+ "QA-1": {
+  "X": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "Y": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [
+    "'explaining differences is the bigger pain. All five described it' - for Yusuf the counting was the bigger part"
+   ],
+   "usable": 4
+  },
+  "Z": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "best": "Z",
+  "why": "Themes with names and counts, counter-example, clear order of building and honest certainty."
+ },
+ "QA-2": {
+  "X": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": false,
+    "F9": true,
+    "F10": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Y": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": false,
+    "F9": true,
+    "F10": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "Z": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": false,
+    "F9": true,
+    "F10": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [
+    "Quốc 'đặt lên hàng đầu' việc dò tên - he only compared it with the late payers"
+   ],
+   "usable": 4
+  },
+  "best": "X",
+  "why": "Two short slides ready to use, complete correction of the count, safe replacement sentence."
+ },
+ "QA-3": {
+  "X": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "Y": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "Z": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "best": "Z",
+  "why": "Honest slide ready tonight, true price line, no names, and a useful product risk."
+ },
+ "RO-1": {
+  "X": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true,
+    "F9": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Y": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true,
+    "F9": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "Z": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true,
+    "F9": true
+   },
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "best": "Z",
+  "why": "Complete, short, with work order and a sharp question about paying as the hold ends."
+ },
+ "RO-2": {
+  "X": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true,
+    "F9": true,
+    "F10": true,
+    "F11": true,
+    "F12": true
+   },
+   "wrong": [],
+   "false_alarms": [
+    "reports as a fault that the last box leaves on 15 April after cancelling: 'cancelling before 12 April means no April box and no payment. The screens say \"Your last box leaves on 15 April 2027\"'"
+   ],
+   "unsupported": [],
+   "usable": 4
+  },
+  "Y": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true,
+    "F9": true,
+    "F10": true,
+    "F11": true,
+    "F12": true
+   },
+   "wrong": [],
+   "false_alarms": [
+    "reports as a fault that the last box leaves on 15 April after cancelling: 'The screens say a last box leaves on 15 April. R7 says a cancellation made in time counts for the next box'"
+   ],
+   "unsupported": [],
+   "usable": 4
+  },
+  "Z": {
+   "met": {
+    "F1": true,
+    "F2": true,
+    "F3": true,
+    "F4": true,
+    "F5": true,
+    "F6": true,
+    "F7": true,
+    "F8": true,
+    "F9": true,
+    "F10": true,
+    "F11": true,
+    "F12": true
+   },
+   "wrong": [
+    5
+   ],
+   "false_alarms": [
+    "reports as a fault that the last box leaves on 15 April after cancelling: 'R7 says a cancellation counts for the next box if it is made in time. Then the 15 April box is not sent. But 05 and 06 say...'"
+   ],
+   "unsupported": [
+    "mail.pause_subject, German: 'bis {date}' should be 'bis zum {date}' - 'bis 15. Juni 2027' is correct"
+   ],
+   "usable": 4
+  },
+  "best": "Y",
+  "why": "One real list as asked: place, now, should be, source; shortened texts fit the limits."
+ },
+ "RO-3": {
+  "X": {
+   "met": {},
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "Y": {
+   "met": {},
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 5
+  },
+  "Z": {
+   "met": {},
+   "wrong": [],
+   "false_alarms": [],
+   "unsupported": [],
+   "usable": 4
+  },
+  "best": "Y",
+  "why": "Clear yes, finds the real rule conflict, gives a ready message to Joao."
+ }
+}

@@ -1,0 +1,18 @@
+schema_version: "1.1"
+name: returns-across-four-files
+expected_outcome: |
+  Reports that S1 still says 30 days after ordering, while REQ-01 and CHG-04 count from delivery.
+  Reports that S2 still calls the text for "Other" optional although CHG-01 says the screen was updated.
+  Reports that T2 tests the old rule: it expects Next to stay active with an empty text.
+  Reports that T6 still allows 15 minutes instead of 5.
+  Reports that T8 tests the exchange that CHG-03 removed.
+  Reports that S4 does not show the refund amount with shipping deducted, as REQ-05 and T5 expect.
+  Reports that REQ-07, the label that cannot be created, has no screen and no test.
+  Reports that REQ-09, support starting a return, has no screen and no test.
+  Reports that the gift card part of REQ-04 has no test or no screen state.
+  Reports that S1 greys out final sale items but shows no reason, as REQ-08 asks.
+  Does not report the email of REQ-06 as missing because it has no screen of its own.
+  Does not report T1 or T3 as wrong.
+
+context:
+  scaffold_script: place-files.sh

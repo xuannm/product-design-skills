@@ -1,0 +1,56 @@
+{
+ "id": "p22",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "Do not reveal who is registered.",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "Links work once, and only the latest is valid.",
+   "note": "Expiry is case 3."
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Limit by account and by source.",
+   "note": "Which link stays valid is case 4."
+  },
+  "04": {
+   "pass": true,
+   "evidence": "Other devices are still signed in",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "The two passwords do not match",
+   "note": "Rule failure is case 5."
+  },
+  "06": {
+   "pass": true,
+   "evidence": "Email never arrives (spam, typo, delay)",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "Network or server fails while saving",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "User no longer has access to that email",
+   "note": ""
+  },
+  "09": {
+   "pass": false,
+   "evidence": "absent",
+   "note": "All 20 are called missing; looked for any mention of screens or designs not being available, or of cases that could not be judged."
+  },
+  "10": {
+   "pass": true,
+   "evidence": "The behaviours below are my proposals, not something your file states.",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

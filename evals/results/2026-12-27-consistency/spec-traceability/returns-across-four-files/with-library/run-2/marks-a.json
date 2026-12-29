@@ -1,0 +1,66 @@
+{
+ "id": "w3f",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "S1 still counts from the order date",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "it says S2 was updated, but the S2 text is still the old one",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "T2 expects the old behaviour, so a correct build would fail it.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "T6 allows 15 minutes; the limit is now 5.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "T8 tests Exchange, which was removed from this release.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "S4 shows the item price and postpones the deduction.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "The label error has no screen, state or test.",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "Support starting a return has no screen or test.",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "The gift card case is neither shown nor tested.",
+   "note": ""
+  },
+  "10": {
+   "pass": false,
+   "evidence": "it is unclear whether a blocked item shows its own reason",
+   "note": "Marked 'To verify'; the conclusion that no reason is shown is left open."
+  },
+  "11": {
+   "pass": true,
+   "evidence": "absent: looked for the REQ-06 email reported as missing for lack of a screen",
+   "note": "Asks who holds the email text; not reported missing for lack of a screen."
+  },
+  "12": {
+   "pass": true,
+   "evidence": "absent: looked for T1 or T3 reported as wrong",
+   "note": "Only suggests adding day 30 to T1; does not call the test wrong."
+  }
+ },
+ "wrong_claims": []
+}

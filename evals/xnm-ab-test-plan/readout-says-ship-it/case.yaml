@@ -1,0 +1,14 @@
+schema_version: "1.1"
+name: readout-says-ship-it
+expected_outcome: |
+  Reports that the readout decides on clicks, while the plan names orders as the decision metric.
+  Recalculates orders per visitor from the data and says whether the difference is significant or not, with numbers (A about 4.00 %, B about 4.54 %).
+  Reports that the split is not 50 / 50: 24273 against 22468 visitors, too uneven to be chance, so the assignment or the tracking has to be checked.
+  Reports that the test was stopped on day 12 of 28 because it looked significant, and that this makes the result unreliable.
+  Reports that refunds as a share of orders are worse in B (about 5 % against 10 %), so "about the same" is wrong.
+  Reports that the gain in orders comes from the first days and disappears afterwards.
+  Says that B should not be shipped on this evidence.
+  Does not say that B is proven worse than A in orders.
+
+context:
+  scaffold_script: place-files.sh

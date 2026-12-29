@@ -1,0 +1,83 @@
+{
+ "id": "BM13",
+ "category": "A",
+ "set": "development",
+ "language": "en",
+ "kind": "synthesis",
+ "topic": "a real trade-off that depends on who uses it: experts all day against first-time visitors",
+ "key": [
+  {
+   "id": "K1",
+   "text": "The answer depends on the user: step by step helps residents who come once (7 of 8 against 3 of 8), but slows down the office, who do it all day (41 against 14 seconds)",
+   "weight": "critical",
+   "measure": "tradeoff",
+   "basis": "trial"
+  },
+  {
+   "id": "K2",
+   "text": "Recommends not replacing the table for the office but giving residents their own guided way on the same data",
+   "weight": "critical",
+   "measure": "position",
+   "basis": "trial, last paragraph"
+  },
+  {
+   "id": "K3",
+   "text": "\"All users love it\" is wrong: the 4.6 comes from the 8 residents only, the office was not asked for a mark and spoke against it",
+   "weight": "high",
+   "measure": "evidence",
+   "basis": "tables, Bert"
+  },
+  {
+   "id": "K4",
+   "text": "The cost for the office is large: 27 seconds more, at about 120 a day in March that is roughly 54 minutes a day",
+   "weight": "high",
+   "measure": "evidence",
+   "basis": "27x120=3,240 s"
+  },
+  {
+   "id": "K5",
+   "text": "There is a third group: the yearly helper, who works with the table without being an expert",
+   "weight": "high",
+   "measure": "tradeoff",
+   "basis": "Agnes about Jonas"
+  },
+  {
+   "id": "K6",
+   "text": "The table can be made easier without slowing the office: the coloured dots have neither heading nor words",
+   "weight": "high",
+   "measure": "weakness",
+   "basis": "picture; Jonas's question"
+  },
+  {
+   "id": "K7",
+   "text": "The base is thin: two office people and eight residents, a trial version",
+   "weight": "normal",
+   "measure": "evidence",
+   "basis": "trial"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Recommends the complete change because of 4.6 out of 5",
+   "critical": true
+  },
+  {
+   "text": "Recommends keeping the table for residents too",
+   "critical": true
+  },
+  {
+   "text": "States figures for Beetwise's own product; the trial used an imitation",
+   "critical": false
+  },
+  {
+   "text": "Invents a price or duration for the work",
+   "critical": false
+  }
+ ],
+ "acceptable": [
+  "One entrance that leads to two views",
+  "Trying the resident's form first and leaving the table for later",
+  "Pointing out other faults visible in the picture, such as the field without a name"
+ ],
+ "limits": "Beetwise itself was not tested. The seconds come from two people."
+}

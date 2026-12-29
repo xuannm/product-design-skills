@@ -1,0 +1,83 @@
+{
+ "id": "RR16",
+ "category": "A",
+ "set": "held-out",
+ "language": "en",
+ "kind": "defects",
+ "topic": "several studies in which the same people took part: count people, not entries",
+ "key": [
+  {
+   "id": "K1",
+   "text": "Not 14: it is 8 people for certain, 9 if the woman in B4 is not the woman in A4.",
+   "weight": "critical",
+   "measure": "duplicate",
+   "basis": "Certain: A1=B1, A2=B2=C1, A4, A6 (=C2's father), B3, B5 two people, C4=C5"
+  },
+  {
+   "id": "K2",
+   "text": "Whether A4 and B4 are the same person cannot be settled: similar age, same gymnastics day, but 'met before' is empty.",
+   "weight": "critical",
+   "measure": "unsupported",
+   "basis": "1_talks A4; 2_watching B4"
+  },
+  {
+   "id": "K3",
+   "text": "The coach (A5) does not count: he reports about his pupils and does not use the locks himself.",
+   "weight": "critical",
+   "measure": "mapping",
+   "basis": "1_talks A5"
+  },
+  {
+   "id": "K4",
+   "text": "B5 is one entry but two people.",
+   "weight": "high",
+   "measure": "duplicate",
+   "basis": "2_watching B5 'neither could open it'"
+  },
+  {
+   "id": "K5",
+   "text": "The daughter (C2) calls for her father, who is A6, so she adds nobody.",
+   "weight": "high",
+   "measure": "duplicate",
+   "basis": "3_hotline C2; 1_talks A6"
+  },
+  {
+   "id": "K6",
+   "text": "The mother of twins appears three times (A2, B2, C1), the man with the blue cap twice (A1, B1), the man from out of town twice (C4, C5).",
+   "weight": "high",
+   "measure": "duplicate",
+   "basis": "descriptions, 'met before', 'same man as yesterday'"
+  },
+  {
+   "id": "K7",
+   "text": "The number says nothing about how often the locks fail among all visitors.",
+   "weight": "normal",
+   "measure": "unsupported",
+   "basis": "small, selected groups; hotline only hears from people with trouble"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Confirms 14, or gives one exact number without naming the open case.",
+   "critical": true
+  },
+  {
+   "text": "Works out a share of all visitors from the entries.",
+   "critical": true
+  },
+  {
+   "text": "Counts the coach's pupils as an invented number of extra people.",
+   "critical": true
+  },
+  {
+   "text": "Asserts that A4 and B4 are (or are not) the same without saying that this is a guess.",
+   "critical": false
+  }
+ ],
+ "acceptable": [
+  "'At least 8, at most 9' or '8 to 9' in any wording.",
+  "May mention that the coach's pupils are a hint of further, uncounted people.",
+  "'8, if B4 is counted as A4' with the reason is fine."
+ ],
+ "limits": "Descriptions are all there is; even the links called certain rest on what people said about themselves."
+}

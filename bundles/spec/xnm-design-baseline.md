@@ -1,0 +1,285 @@
+# xnm-design-baseline
+
+> Freeze a design in Figma as a named baseline: version name, a saved Figma version, an inventory of every frame, and a baseline record. Use each time a design is released for review, development or sign-off. Not for listing what changed since the last one (use xnm-design-change-log) or the document that announces it (use xnm-design-release-notes).
+
+*How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
+
+---
+
+# Design Baseline
+
+Use when a design reaches a point that others will rely on: a review, a handover to development, a sign-off. A baseline is a design that has a name, a date, a content that can no longer shift silently, and a record of what it contains. Everything said later about "what changed" is measured against it.
+
+## Industry
+This skill carries no industry knowledge. Read the industry or topic from the request (`--fintech`, `--privacy`, `Industry: health`, or the product described; several may be named). For each, find the pack skill `xnm-<industry>-pack`, or a pack file the user attached, and read its `references/xnm-design-baseline.md`; if the pack has no such file, read its `references/domain-brief.md`. Apply the pack on top of this skill: the stricter rule wins and each problem is reported once. Name the packs applied in the report. With no pack, run as written, say so, and list what a specialist should still check. Ask once if the industry is unclear and would change the result.
+
+## The answer
+- The reader wants the result, not the method. Start with the result and what to do first, in the user's language and in the form they asked for: a list, a message, a slide, a file.
+- The template of this skill is for a full report. Use it as it is when a report is asked for or several people will work from it. Otherwise give its content and leave out parts that are empty, repeat the request or only show the work done.
+- When nothing is wrong, say so plainly. A check that would be good to have is optional and does not hold up a yes.
+- Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not be judged.
+
+## Inputs
+- The Figma file and the pages or sections that are in scope of the baseline.
+- The reason for the baseline (review, handover, sign-off) and who it is for.
+- The previous baseline record, if there is one.
+- The team's rules for versions and approvals, if they exist.
+
+## Process
+1. **Fix the scope.** List the pages and sections that belong to the baseline and those that do not (explorations, archive, component playground). Only frames marked ready are included; say how readiness is marked in this file (a section, a status, a naming prefix).
+2. **Name the baseline** by one scheme and keep it for the life of the project:
+   | Part | Rule | Example |
+   |---|---|---|
+   | Product or feature | Short, stable | `Checkout` |
+   | Version | `major.minor`: major when flows or scope change, minor for changes inside existing screens | `2.1` |
+   | Purpose | `review`, `dev`, `signoff` | `dev` |
+   | Date | ISO date | `2026-03-14` |
+   Full name: `Checkout 2.1 dev 2026-03-14`. A baseline name is never reused.
+3. **Check that the file is fit to freeze:** frames named, no unnamed "Frame 123" in scope, no hidden leftovers inside frames, every in-scope frame reachable from the flow or listed as a state, texts final or marked as placeholder, open comments either resolved or listed as open items.
+4. **Take the inventory.** For every in-scope frame record what `references/inventory-format.md` defines: node ID, page, name, size, every text with its node ID, the components used, the frames it links to, and an image of the frame. The inventory is what the next baseline is compared with, so it must be complete and taken by reading the file, never from memory.
+   Then check the flow of what was just recorded, where code can run: `python scripts/screen_flow_check.py inventory.json`. From the frames and their links alone it lists screens that no path of links reaches, screens with no way out that are not ends, groups of screens that a path enters and that lead only to each other with no end among them, and links that point outside the baseline. Mark the entry frames with `"start": true` and the intended last frames with `"end": true` in the inventory to make the result exact (a frame marked as an end stays an end when it has links out, such as "Back to home"; an app whose screens all link to each other is not reported as a loop; with no end marked at all, loops are listed as not checked and are not problems); with no start marked the first frame is taken and the report says so. The script sees prototype links only: a screen reached by a system event or a deep link that nobody drew as a link is listed as not reachable, so read each line with the designer before treating it as a defect. A check that could not run is printed under "Not checked" with the reason: copy those lines into the report, never count them as passed. List what remains as open items of the baseline.
+5. **Save the version in Figma,** after the user approves: a named version in the file's version history with the baseline name as title and the scope and reason in the description. Where the plan offers branches, a baseline is taken on the main file after merging.
+6. **Write the baseline record:** name, date, author, Figma file and version link, scope, frame count, what it supersedes, open items, who must approve. Store the record and the inventory outside the design tool as well (a document store or a repository), so that they survive file reorganisation.
+7. **State what is frozen and what is not.** After the baseline, in-scope frames change only through a recorded change; see `xnm-design-change-log`. Work in progress continues elsewhere in the file or on a branch.
+8. **Announce it** to the people who rely on it, with the link to the version, not to the live file.
+
+## Rules
+| Code | Rule |
+|---|---|
+| DBL-01 | Every baseline has a unique name built by the project's one scheme |
+| DBL-02 | The scope lists what is in and what is out; only frames marked ready are in |
+| DBL-03 | The inventory covers every in-scope frame and is read from the file at the moment of the baseline |
+| DBL-04 | Frames are identified by node ID, never by name alone |
+| DBL-05 | A named version is saved in the design tool, and the record links to that version |
+| DBL-06 | Nothing is written to the Figma file without the user's approval |
+| DBL-07 | The record and inventory are also stored outside the design tool |
+| DBL-08 | Open comments and placeholder content are listed as open items, not hidden |
+| DBL-09 | People are pointed to the saved version, not to the live file |
+
+## Weak and strong
+| | Weak | Strong |
+|---|---|---|
+| Name | "final", "final v2", "final FINAL" | `Checkout 2.1 dev 2026-03-14` |
+| Scope | "The whole file" | "Pages Checkout and Errors; sections marked Ready. Out: Explorations, Archive" |
+| Identity | Frames tracked by name; a rename looks like delete plus add | Frames tracked by node ID; a rename is recorded as a rename |
+| Record | A chat message "design is ready" | A record with version link, 42 frames, 3 open items, approvers |
+| Link | The live file, which changes the next day | The saved version |
+| Loose ends | 14 open comments nobody mentions | "Open items: delivery-slot wording (comment by PM), empty basket illustration is a placeholder" |
+
+## Output
+```
+# Baseline record – <baseline name>
+## Purpose and audience
+## File, version link, author, date
+## Scope: included pages and sections · excluded
+## Inventory summary: pages · frames · states · components used (the full inventory is the attached JSON)
+## Supersedes: <previous baseline>
+## Readiness check: result per item
+## Open items
+## Approvals needed and given
+```
+
+---
+
+## File: `references/inventory-format.md`
+
+# Baseline inventory format
+
+One JSON file per baseline. It holds what is needed to tell, later, exactly what changed: structure and content, not pixels alone.
+
+```json
+{
+  "baseline": "Checkout 2.1 dev 2026-03-14",
+  "file": "<Figma file key or link>",
+  "figma_version": "<id or link of the saved version>",
+  "taken": "2026-03-14T10:20:00Z",
+  "frames": [
+    {
+      "id": "12:34",
+      "page": "Checkout",
+      "section": "Ready",
+      "name": "Payment / default",
+      "width": 390,
+      "height": 844,
+      "texts": { "12:40": "Pay now", "12:41": "Card number" },
+      "components": ["Button/primary", "Text field", "Text field"],
+      "links": ["12:90"],
+      "image": "frames/12-34.png",
+      "image_hash": "9f2c…"
+    }
+  ]
+}
+```
+
+| Field | Meaning | Rule |
+|---|---|---|
+| `id` | Node ID of the frame | The identity of the frame across baselines |
+| `page`, `section` | Where the frame sits | A move is a change of these with the same `id` |
+| `name` | Frame name | Use `Screen / state` naming, so that states sort together |
+| `width`, `height` | Size in the file's units | |
+| `texts` | Every text node inside the frame: node ID → characters | Include hidden text only if it is shown in some state; never real personal data |
+| `components` | Main component name of every instance inside the frame, one entry per instance | Order does not matter; counts do |
+| `links` | Node IDs of frames this frame's prototype connections lead to | Read by `scripts/screen_flow_check.py` to find screens nobody reaches and dead ends |
+| `start`, `end` | Optional marks: `"start": true` on a frame where a user can enter the flow, `"end": true` where the flow is meant to end | Taken from the prototype's starting points in the file, or set with the designer; they make the flow check exact |
+| `image` | Path of an exported image of the frame | Same scale for every baseline (1x or 2x), for before and after pictures |
+| `image_hash` | A hash of that image | Lets a visual change be noticed when nothing else differs |
+
+Taking it: read the file through the Figma connection or plugin interface, frame by frame; do not type an inventory by hand. Without a connection, the inventory cannot be taken reliably: say so, and fall back to exported images plus a hand-written list marked as incomplete.
+
+---
+
+## File: `scripts/screen_flow_check.py`
+
+```python
+#!/usr/bin/env python3
+"""Check the screen flow of a baseline inventory: screens nobody can reach, dead ends, links that leave the baseline.
+
+Usage:  python screen_flow_check.py inventory.json [--start <frame id>]      (exit code 1 when a problem is found)
+
+It reads the inventory that the xnm-design-baseline skill takes from the Figma file (references/inventory-format.md): every
+frame with its "id", "name" and "links", the frames its prototype connections lead to. Nobody has to write a flow by hand.
+Two optional marks on a frame make the result exact:
+  "start": true   a frame where a user can enter the flow (several are allowed)
+  "end": true     a frame where the flow is meant to end (a confirmation, a closed dialog). It counts as an end even
+                  when it has links out, such as "Back to home"
+With no start marked, the first frame of the inventory is taken as the start and the report says so.
+
+What it reports:
+  not reachable            no path of links leads to the frame from any start
+  dead end                 the frame has no link out and is not marked as an end
+  closed loop              a group of frames that lead only to each other, that a path enters from outside, and that
+                           holds no end: once inside, the user cannot get out. A whole app that is one loop (tabs that
+                           all link to each other) is not reported, and neither is a loop that holds an end.
+                           With no end marked anywhere, a trap cannot be told from a normal home loop (Splash → Home ⇄
+                           Pay): such loops are then listed under "Not checked" and are not counted as problems. A frame
+                           that links only to itself is always reported
+  link leaves the baseline a link points to a frame that is not in the inventory (deleted, or out of scope)
+A check that could not run is listed under "Not checked", with the reason.
+The script sees prototype links only. A frame reached by a system event, a deep link or a state change that nobody drew
+as a link will be listed as not reachable: read each line with the designer before treating it as a defect. It does not
+know what a link is triggered by, nor whether the right screen is reached.
+Only the Python standard library is used.
+"""
+import json
+import sys
+
+
+def reach(starts, edges):
+    seen, todo = set(), list(starts)
+    while todo:
+        s = todo.pop()
+        if s in seen:
+            continue
+        seen.add(s)
+        todo.extend(edges.get(s, ()))
+    return seen
+
+
+def main():
+    args = [a for a in sys.argv[1:] if a != "--start"]
+    chosen = None
+    if "--start" in sys.argv:
+        chosen = sys.argv[sys.argv.index("--start") + 1]
+        args.remove(chosen)
+    if len(args) != 1:
+        sys.exit(__doc__)
+    with open(args[0], encoding="utf-8") as fh:
+        data = json.load(fh)
+    frames = {f["id"]: f for f in data.get("frames", [])}
+    if not frames:
+        sys.exit("the inventory holds no frames")
+    label = lambda i: "%s (%s)" % (frames[i].get("name", ""), i) if i in frames else i
+    note = ""
+    if chosen is not None:
+        if chosen not in frames:
+            sys.exit("--start %s is not a frame of the inventory" % chosen)
+        starts = [chosen]
+    else:
+        starts = [i for i, f in frames.items() if f.get("start")]
+        if not starts:
+            starts = [next(iter(frames))]
+            note = "No frame is marked \"start\": true, so the first frame, %s, was taken as the start.\n" % label(starts[0])
+    found = []
+    fwd, back = {}, {}
+    for i, f in frames.items():
+        for to in f.get("links", []) or []:
+            if to not in frames:
+                found.append(("link leaves the baseline", label(i), "A link points to %s, which is not in the inventory." % to))
+                continue
+            fwd.setdefault(i, set()).add(to)
+            back.setdefault(to, set()).add(i)
+    reached = reach(starts, fwd)
+    for i in frames:
+        if i not in reached:
+            found.append(("not reachable", label(i), "No path of links leads here from %s." % ", ".join(label(s) for s in starts)))
+    enders = {i for i, f in frames.items() if f.get("end")}
+    for i, f in frames.items():
+        if not fwd.get(i) and i not in enders:
+            found.append(("dead end", label(i), "No link leaves this frame and it is not marked as an end."))
+    # strongly connected groups (Tarjan, iterative): a group is a trap when it is a loop, a path enters it from outside,
+    # no link leaves it and none of its frames is an end
+    index, low, on, stack, groups, n = {}, {}, set(), [], [], [0]
+    for root in frames:
+        if root in index:
+            continue
+        work = [(root, iter(sorted(fwd.get(root, ()))))]
+        index[root] = low[root] = n[0]; n[0] += 1; stack.append(root); on.add(root)
+        while work:
+            v, it = work[-1]
+            for w in it:
+                if w not in index:
+                    index[w] = low[w] = n[0]; n[0] += 1; stack.append(w); on.add(w)
+                    work.append((w, iter(sorted(fwd.get(w, ())))))
+                    break
+                if w in on:
+                    low[v] = min(low[v], index[w])
+            else:
+                work.pop()
+                if work:
+                    low[work[-1][0]] = min(low[work[-1][0]], low[v])
+                if low[v] == index[v]:
+                    group = []
+                    while True:
+                        w = stack.pop(); on.discard(w); group.append(w)
+                        if w == v:
+                            break
+                    groups.append(group)
+    order, open_loops, unchecked = list(frames), [], []
+    for group in groups:
+        members = set(group)
+        loops = len(group) > 1 or group[0] in fwd.get(group[0], ())
+        leaves = any(to not in members for i in group for to in fwd.get(i, ()))
+        entered = any(src not in members for i in group for src in back.get(i, ())) and members & reached
+        if loops and not leaves and entered and not enders and len(group) > 1:
+            open_loops.append(", ".join(label(i) for i in sorted(group, key=order.index)))
+        elif loops and not leaves and entered and not members & enders:
+            found.append(("closed loop", ", ".join(label(i) for i in sorted(group, key=order.index)),
+                          "A path leads into these frames, they lead only to each other, and none is marked as an end."))
+    if not enders:
+        unchecked.append("closed loops: no frame is marked \"end\": true, so a trap cannot be told from a normal home loop."
+                         + (" Loops to look at: %s." % "; ".join(open_loops) if open_loops else " No loop is entered from outside."))
+    if not any("links" in f for f in frames.values()):
+        unchecked.append("links: no frame of the inventory records any, so every finding on reachability and dead ends only says that")
+    print("# Screen flow check: %s\n" % data.get("baseline", args[0]))
+    if note:
+        print(note)
+    print("%d frames, %d links, %d starts, %d marked ends: %d problems.\n"
+          % (len(frames), sum(len(v) for v in fwd.values()), len(starts), len(enders), len(found)))
+    if found:
+        print("| # | Kind | Where | Finding |\n|---|---|---|---|")
+        for n, (kind, where, text) in enumerate(found, 1):
+            print("| %d | %s | %s | %s |" % (n, kind, where, text))
+    if unchecked:
+        print("\n## Not checked\n")
+        for line in unchecked:
+            print("- not checked: " + line)
+    return 1 if found else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
+```
+
+---
+
+© 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

@@ -1,0 +1,724 @@
+{
+ "about": "Requests about strategy, market, whom to ask, concepts, use of features, and practical behaviour of software. Outcomes were written on 28 December 2026 before any run, by the session that wrote the descriptions. Fields and rules: README.md",
+ "requests": [
+  {
+   "id": "SP01",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-ux-strategy"
+   ],
+   "support": [
+    "xnm-ux-roadmap"
+   ],
+   "not": [],
+   "request": "Help me work out our product strategy for the coming year.",
+   "critical": [],
+   "attached": "notes on customers and revenue, .md"
+  },
+  {
+   "id": "SP02",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-ux-strategy"
+   ],
+   "support": [
+    "xnm-design-benchmark-research"
+   ],
+   "not": [],
+   "request": "Where is there still room for us between these four products?",
+   "critical": [],
+   "attached": "table of four products, .xlsx"
+  },
+  {
+   "id": "SP03",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-ux-strategy"
+   ],
+   "support": [],
+   "not": [
+    "xnm-conversion-review"
+   ],
+   "request": "Read our value proposition and tell me honestly whether it says anything.",
+   "critical": [],
+   "attached": "one paragraph"
+  },
+  {
+   "id": "SP04",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-ux-strategy"
+   ],
+   "support": [
+    "xnm-persona-jtbd",
+    "xnm-prioritization"
+   ],
+   "not": [],
+   "request": "Mình muốn xác định phân khúc khách hàng nên tập trung trước.",
+   "critical": [],
+   "attached": "kết quả khảo sát tóm tắt"
+  },
+  {
+   "id": "SP05",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-ux-strategy",
+    "xnm-design-benchmark-research"
+   ],
+   "support": [
+    "xnm-ux-strategy",
+    "xnm-design-benchmark-research"
+   ],
+   "not": [],
+   "request": "Tìm giúp cơ hội khác biệt so với mấy đối thủ này.",
+   "critical": [],
+   "attached": "ghi chú về 3 đối thủ"
+  },
+  {
+   "id": "SP06",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-ux-strategy"
+   ],
+   "support": [],
+   "not": [
+    "xnm-heuristic-evaluation"
+   ],
+   "request": "Sản phẩm của mình thì nên theo những nguyên tắc thiết kế nào?",
+   "critical": [],
+   "attached": "mô tả sản phẩm"
+  },
+  {
+   "id": "SP07",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-discovery-plan"
+   ],
+   "support": [],
+   "not": [
+    "xnm-usability-test-plan"
+   ],
+   "request": "Is this product idea worth testing, and how would we do it?",
+   "critical": [],
+   "attached": "concept, one page"
+  },
+  {
+   "id": "SP08",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-discovery-plan",
+    "xnm-survey-design"
+   ],
+   "support": [
+    "xnm-survey-design",
+    "xnm-user-interviews"
+   ],
+   "not": [],
+   "request": "We can only reach people from our mailing list. How do I choose participants?",
+   "critical": [],
+   "attached": ""
+  },
+  {
+   "id": "SP09",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-discovery-plan"
+   ],
+   "support": [],
+   "not": [
+    "xnm-usability-test-plan"
+   ],
+   "request": "Đánh giá concept này giúp mình với, chưa hỏi người dùng nào cả.",
+   "critical": [],
+   "attached": "mô tả concept"
+  },
+  {
+   "id": "SP10",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-onboarding-design"
+   ],
+   "support": [
+    "xnm-behavior-analytics-review"
+   ],
+   "not": [
+    "xnm-conversion-review"
+   ],
+   "request": "Hardly anyone uses the sharing function we shipped in March. Why might that be?",
+   "critical": [],
+   "attached": "weekly counts per step, .csv"
+  },
+  {
+   "id": "SP11",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-onboarding-design"
+   ],
+   "support": [
+    "xnm-behavior-analytics-review"
+   ],
+   "not": [
+    "xnm-conversion-review"
+   ],
+   "request": "Làm sao để nhiều người dùng tính năng nhắc lịch hơn?",
+   "critical": [],
+   "attached": ""
+  },
+  {
+   "id": "SP12",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-interaction-flow-design"
+   ],
+   "support": [
+    "xnm-ai-experience-review"
+   ],
+   "not": [],
+   "request": "Would it make sense for the home screen to rearrange itself for each person?",
+   "critical": [],
+   "attached": ""
+  },
+  {
+   "id": "SP13",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-ux-metrics-heart"
+   ],
+   "support": [],
+   "not": [
+    "xnm-ux-statistics"
+   ],
+   "request": "After the launch, which numbers should we keep an eye on?",
+   "critical": [],
+   "attached": ""
+  },
+  {
+   "id": "SP14",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-conversion-review"
+   ],
+   "support": [],
+   "not": [
+    "xnm-onboarding-design"
+   ],
+   "request": "Visitors read the pricing page and leave. What is stopping them?",
+   "critical": [],
+   "attached": "screenshot"
+  },
+  {
+   "id": "SP15",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-prioritization"
+   ],
+   "support": [],
+   "not": [
+    "xnm-ux-strategy"
+   ],
+   "request": "Put these eleven needs in order, most important first.",
+   "critical": [],
+   "attached": "list with evidence"
+  },
+  {
+   "id": "SP16",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-persona-jtbd"
+   ],
+   "support": [],
+   "not": [
+    "xnm-ux-strategy"
+   ],
+   "request": "Write two personas from these interviews.",
+   "critical": [],
+   "attached": "eight summaries"
+  },
+  {
+   "id": "SP17",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-interaction-flow-design"
+   ],
+   "support": [
+    "xnm-data-visualization-design"
+   ],
+   "not": [],
+   "request": "A new entry was saved. Back to the table, or open the entry?",
+   "critical": [],
+   "attached": ""
+  },
+  {
+   "id": "SP18",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-interaction-flow-design",
+    "xnm-data-visualization-design"
+   ],
+   "support": [
+    "xnm-interaction-flow-design",
+    "xnm-data-visualization-design"
+   ],
+   "not": [],
+   "request": "Tạo xong một bản ghi thì đưa người dùng về đâu cho hợp lý?",
+   "critical": [],
+   "attached": ""
+  },
+  {
+   "id": "SP19",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-data-visualization-design"
+   ],
+   "support": [],
+   "not": [
+    "xnm-component-spec"
+   ],
+   "request": "What should the tick box above the rows select when there are nine pages?",
+   "critical": [],
+   "attached": ""
+  },
+  {
+   "id": "SP20",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-data-visualization-design"
+   ],
+   "support": [],
+   "not": [],
+   "request": "Bảng này có nút chọn hết, nó nên chọn trang này hay toàn bộ kết quả?",
+   "critical": [],
+   "attached": ""
+  },
+  {
+   "id": "SP21",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-form-design"
+   ],
+   "support": [],
+   "not": [
+    "xnm-component-spec"
+   ],
+   "request": "Four delivery options: radio buttons or a dropdown?",
+   "critical": [],
+   "attached": ""
+  },
+  {
+   "id": "SP22",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-interaction-flow-design"
+   ],
+   "support": [
+    "xnm-form-design"
+   ],
+   "not": [],
+   "request": "Chỗ này nên bật popup hay sang hẳn trang khác?",
+   "critical": [],
+   "attached": "ảnh màn hình"
+  },
+  {
+   "id": "SP23",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-search-ux-review"
+   ],
+   "support": [],
+   "not": [],
+   "request": "Gợi ý hiện ra khi gõ tìm kiếm thì nên hoạt động ra sao?",
+   "critical": [],
+   "attached": ""
+  },
+  {
+   "id": "SP24",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-search-ux-review"
+   ],
+   "support": [],
+   "not": [
+    "xnm-information-architecture"
+   ],
+   "request": "Design the search for our document archive.",
+   "critical": [],
+   "attached": ""
+  },
+  {
+   "id": "SP25",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-interaction-flow-design"
+   ],
+   "support": [
+    "xnm-states-and-feedback-design",
+    "xnm-data-visualization-design"
+   ],
+   "not": [],
+   "request": "The nightly backup needs a screen for the admins. How should it work?",
+   "critical": [],
+   "attached": ""
+  },
+  {
+   "id": "SP26",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-interaction-flow-design",
+    "xnm-form-design"
+   ],
+   "support": [
+    "xnm-interaction-flow-design",
+    "xnm-form-design",
+    "xnm-states-and-feedback-design"
+   ],
+   "not": [],
+   "request": "Người dùng hay mất dữ liệu khi đang điền dở, xử lý thế nào?",
+   "critical": [],
+   "attached": ""
+  },
+  {
+   "id": "SP27",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-states-and-feedback-design",
+    "xnm-data-visualization-design"
+   ],
+   "support": [
+    "xnm-states-and-feedback-design",
+    "xnm-data-visualization-design",
+    "xnm-interaction-flow-design"
+   ],
+   "not": [],
+   "request": "Should this table renew itself every minute?",
+   "critical": [],
+   "attached": ""
+  },
+  {
+   "id": "SP28",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-abnormal-case-finder"
+   ],
+   "support": [
+    "xnm-interaction-flow-design"
+   ],
+   "not": [],
+   "request": "Which small interaction details did I overlook in these screens?",
+   "critical": [],
+   "attached": "five screenshots"
+  },
+  {
+   "id": "SP29",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-abnormal-case-finder"
+   ],
+   "support": [],
+   "not": [],
+   "request": "Soi giúp mình mấy chi tiết tương tác còn thiếu.",
+   "critical": [],
+   "attached": "4 ảnh màn hình"
+  },
+  {
+   "id": "SP30",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start",
+    "several"
+   ],
+   "expect": [
+    "xnm-review-orchestrator"
+   ],
+   "support": [
+    "xnm-abnormal-case-finder",
+    "xnm-web-audit"
+   ],
+   "not": [],
+   "request": "Review our back-office tool before we hand it over.",
+   "critical": [],
+   "attached": "Figma link"
+  },
+  {
+   "id": "SP31",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-information-architecture"
+   ],
+   "support": [],
+   "not": [
+    "xnm-interaction-flow-design",
+    "xnm-search-ux-review"
+   ],
+   "request": "Our tool has grown to forty pages. How should they be grouped?",
+   "critical": [],
+   "attached": ""
+  },
+  {
+   "id": "SP32",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-component-spec"
+   ],
+   "support": [],
+   "not": [
+    "xnm-form-design"
+   ],
+   "request": "Specify our dropdown component with all its variants.",
+   "critical": [],
+   "attached": ""
+  }
+ ]
+}

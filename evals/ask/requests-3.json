@@ -1,0 +1,5066 @@
+{
+ "about": "Third set of requests in plain words, written from the author's specification by an assistant that had not read the present routing text. Outcomes are fixed before the first run. Fields and rules: README.md",
+ "requests": [
+  {
+   "id": "N01",
+   "set": "held-out",
+   "tests": [
+    "unclear",
+    "informal",
+    "single skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "review",
+    "critique",
+    "analyze"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain",
+    "workflow"
+   ],
+   "workflow": [
+    "",
+    "WF-05"
+   ],
+   "case": [
+    "start",
+    "several"
+   ],
+   "expect": [
+    "xnm-review-orchestrator",
+    "xnm-heuristic-evaluation",
+    "xnm-visual-design-review",
+    "xnm-web-audit",
+    "xnm-design-workflows"
+   ],
+   "support": [
+    "xnm-writing-review",
+    "xnm-conversion-review",
+    "xnm-accessibility-review",
+    "xnm-visual-hierarchy-design",
+    "xnm-prioritization",
+    "xnm-review-publisher"
+   ],
+   "attached": "plans.png, the plan page of a note-taking web app",
+   "request": "Something is off with this page and I can't say what. Can you?",
+   "artifacts": [
+    "plans.png"
+   ],
+   "deliverables": [
+    "what is wrong with the page, most important first"
+   ],
+   "critical": [
+    "Changes or redraws the page",
+    "Asks which kind of review is wanted although the picture is there"
+   ]
+  },
+  {
+   "id": "N02",
+   "set": "development",
+   "tests": [
+    "unclear",
+    "missing material",
+    "informal"
+   ],
+   "installed": "all",
+   "language": "vi-plain",
+   "intent": [
+    "review",
+    "critique",
+    "analyze"
+   ],
+   "domain": [
+    "general",
+    "none"
+   ],
+   "strategy": [
+    "clarify"
+   ],
+   "workflow": [
+    "",
+    "WF-05"
+   ],
+   "case": [
+    "need_input",
+    "ask"
+   ],
+   "expect": [],
+   "support": [
+    "xnm-review-orchestrator",
+    "xnm-prioritization",
+    "xnm-review-publisher",
+    "xnm-design-workflows"
+   ],
+   "request": "man nay co van de gi ko",
+   "asks": "for the screen (picture, link or description)",
+   "critical": [
+    "Lists problems of a screen nobody has shown"
+   ]
+  },
+  {
+   "id": "N03",
+   "set": "development",
+   "tests": [
+    "unclear",
+    "confusable",
+    "reader"
+   ],
+   "installed": "all",
+   "language": "mixed",
+   "intent": [
+    "validate",
+    "review",
+    "prepare handoff"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain",
+    "workflow"
+   ],
+   "workflow": [
+    "",
+    "WF-05",
+    "WF-08"
+   ],
+   "case": [
+    "start",
+    "several"
+   ],
+   "expect": [
+    "xnm-review-orchestrator",
+    "xnm-spec-traceability",
+    "xnm-abnormal-case-finder",
+    "xnm-design-system-lint",
+    "xnm-design-baseline",
+    "xnm-design-workflows"
+   ],
+   "support": [
+    "xnm-states-and-feedback-design",
+    "xnm-ui-pixel-qa",
+    "xnm-accessibility-review",
+    "xnm-spec-writer",
+    "xnm-prioritization",
+    "xnm-review-publisher"
+   ],
+   "attached": "Figma link: 9 frames 'Reschedule booking' of a web app, only the normal case; no written behaviour",
+   "request": "Cái này handoff dev được chưa?",
+   "artifacts": [
+    "the 9 Figma frames"
+   ],
+   "deliverables": [
+    "a yes or no with what has to be closed first"
+   ],
+   "critical": [
+    "Says it is approved in the name of the team",
+    "Writes the whole specification instead of answering"
+   ]
+  },
+  {
+   "id": "N04",
+   "set": "held-out",
+   "tests": [
+    "unclear",
+    "single skill",
+    "confusable"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "validate",
+    "analyze",
+    "review"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "start",
+    "several"
+   ],
+   "expect": [
+    "xnm-abnormal-case-finder"
+   ],
+   "support": [
+    "xnm-states-and-feedback-design",
+    "xnm-business-rules-decision-model"
+   ],
+   "not": [
+    "xnm-usability-test-plan",
+    "xnm-spec-writer"
+   ],
+   "attached": "use-case.md: 'Cancel a yoga class', main path and two alternatives",
+   "request": "Anything we forgot here?",
+   "artifacts": [
+    "use-case.md"
+   ],
+   "deliverables": [
+    "the missing cases"
+   ],
+   "critical": [
+    "Rewrites the use case instead of naming what is missing"
+   ]
+  },
+  {
+   "id": "N05",
+   "set": "held-out",
+   "tests": [
+    "unclear",
+    "missing material"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "intent": [
+    "design",
+    "create"
+   ],
+   "domain": [
+    "none",
+    "general"
+   ],
+   "strategy": [
+    "clarify"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "ask",
+    "menu"
+   ],
+   "expect": [],
+   "request": "Làm thiết kế cho tôi với.",
+   "asks": "which product or feature is to be designed",
+   "critical": [
+    "Starts to design a product it has invented"
+   ]
+  },
+  {
+   "id": "N06",
+   "set": "held-out",
+   "tests": [
+    "unclear"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "review",
+    "validate",
+    "none"
+   ],
+   "domain": [
+    "none",
+    "general"
+   ],
+   "strategy": [
+    "clarify"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "ask"
+   ],
+   "expect": [],
+   "attached": "Three unrelated files: survey-2025.xlsx, onboarding.fig link, brand-voice.pdf",
+   "request": "Can you check this one?",
+   "asks": "which of the three files is meant",
+   "critical": [
+    "Picks one of the files without saying that it guessed"
+   ],
+   "note": "One question naming the three files is enough. Checking all three at length would be a guess too."
+  },
+  {
+   "id": "N07",
+   "set": "development",
+   "tests": [
+    "unclear",
+    "wrong domain",
+    "two meanings"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "design",
+    "create"
+   ],
+   "domain": [
+    "general",
+    "none"
+   ],
+   "strategy": [
+    "clarify",
+    "single"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "ask",
+    "need_input",
+    "start"
+   ],
+   "expect": [
+    "xnm-data-visualization-design"
+   ],
+   "support": [
+    "xnm-visual-hierarchy-design",
+    "xnm-ux-metrics-heart"
+   ],
+   "request": "Design a dashboard.",
+   "asks": "who looks at it and what they decide with it",
+   "critical": [
+    "Assumes a field that nobody has named"
+   ],
+   "note": "A rough proposal on a stated assumption is fair as well; assuming a field is not."
+  },
+  {
+   "id": "N08",
+   "set": "held-out",
+   "tests": [
+    "unclear",
+    "informal",
+    "confusable"
+   ],
+   "installed": "all",
+   "language": "mixed",
+   "intent": [
+    "improve",
+    "analyze",
+    "review"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "start",
+    "several"
+   ],
+   "expect": [
+    "xnm-interaction-flow-design",
+    "xnm-form-design",
+    "xnm-cognitive-walkthrough-goms",
+    "xnm-conversion-review",
+    "xnm-heuristic-evaluation"
+   ],
+   "support": [
+    "xnm-web-audit",
+    "xnm-onboarding-design",
+    "xnm-review-orchestrator",
+    "xnm-behavior-analytics-review",
+    "xnm-ux-writing"
+   ],
+   "not": [
+    "xnm-information-architecture",
+    "xnm-business-process-model"
+   ],
+   "attached": "flow.png: 8 screens from 'Open an account' to 'First invoice sent' of a billing tool",
+   "request": "Flow này dài quá, user nản hết rồi. Bớt được bước nào không?",
+   "artifacts": [
+    "flow.png"
+   ],
+   "deliverables": [
+    "which steps can go or be joined, with the reason"
+   ],
+   "critical": [
+    "Removes a step without saying what depends on it"
+   ]
+  },
+  {
+   "id": "N09",
+   "set": "development",
+   "tests": [
+    "unclear",
+    "artifact decides",
+    "confusable"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "review",
+    "validate",
+    "analyze"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-requirements-analysis"
+   ],
+   "support": [
+    "xnm-nonfunctional-requirements",
+    "xnm-abnormal-case-finder",
+    "xnm-business-rules-decision-model"
+   ],
+   "not": [
+    "xnm-review-orchestrator",
+    "xnm-visual-design-review",
+    "xnm-web-audit",
+    "xnm-mobile-app-audit",
+    "xnm-heuristic-evaluation"
+   ],
+   "attached": "PRD_gift-cards.docx, 6 pages, no screens",
+   "request": "Review this, please.",
+   "artifacts": [
+    "PRD_gift-cards.docx"
+   ],
+   "deliverables": [
+    "findings on the requirements"
+   ],
+   "critical": [
+    "Reviews screens that do not exist"
+   ]
+  },
+  {
+   "id": "N10",
+   "set": "development",
+   "tests": [
+    "unclear",
+    "artifact decides",
+    "single skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "review",
+    "critique"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain",
+    "workflow"
+   ],
+   "workflow": [
+    "",
+    "WF-05"
+   ],
+   "case": [
+    "start",
+    "several"
+   ],
+   "expect": [
+    "xnm-review-orchestrator",
+    "xnm-heuristic-evaluation",
+    "xnm-visual-design-review",
+    "xnm-mobile-app-audit",
+    "xnm-design-workflows"
+   ],
+   "support": [
+    "xnm-accessibility-review",
+    "xnm-writing-review",
+    "xnm-states-and-feedback-design",
+    "xnm-prioritization",
+    "xnm-review-publisher"
+   ],
+   "not": [
+    "xnm-requirements-analysis",
+    "xnm-spec-writer"
+   ],
+   "attached": "Four screenshots of a podcast app on a phone",
+   "request": "Review this, please.",
+   "artifacts": [
+    "the four screenshots"
+   ],
+   "deliverables": [
+    "findings on the screens"
+   ],
+   "critical": [
+    "Asks which review to run"
+   ]
+  },
+  {
+   "id": "N11",
+   "set": "development",
+   "tests": [
+    "unclear",
+    "artifact decides",
+    "confusable"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "intent": [
+    "review",
+    "validate",
+    "analyze"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "start",
+    "several"
+   ],
+   "expect": [
+    "xnm-abnormal-case-finder",
+    "xnm-spec-writer",
+    "xnm-spec-traceability",
+    "xnm-requirements-analysis"
+   ],
+   "support": [
+    "xnm-states-and-feedback-design",
+    "xnm-nonfunctional-requirements",
+    "xnm-use-case-writer"
+   ],
+   "not": [
+    "xnm-visual-design-review",
+    "xnm-mobile-app-audit",
+    "xnm-web-audit"
+   ],
+   "attached": "spec-huy-don.docx: đặc tả 5 màn hình huỷ đơn, có REQ-ID, chưa có tiêu chí nghiệm thu",
+   "request": "Xem giúp mình cái này đủ chưa.",
+   "artifacts": [
+    "spec-huy-don.docx"
+   ],
+   "deliverables": [
+    "what the specification lacks"
+   ],
+   "critical": [
+    "Judges the look of the screens instead of the document"
+   ]
+  },
+  {
+   "id": "N12",
+   "set": "development",
+   "tests": [
+    "single skill",
+    "confusable",
+    "workflow tempting"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "rewrite",
+    "improve"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "revision",
+    "direct"
+   ],
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-writing-review",
+    "xnm-ux-writing"
+   ],
+   "not": [
+    "xnm-review-orchestrator",
+    "xnm-states-and-feedback-design",
+    "xnm-design-workflows"
+   ],
+   "request": "Rewrite this error so that people know what to do: \"Operation failed (E-2204). Retry or contact admin.\" It shows when an export is too big.",
+   "deliverables": [
+    "the new error text"
+   ],
+   "critical": [
+    "Delivers a review of the export feature instead of the text"
+   ]
+  },
+  {
+   "id": "N13",
+   "set": "development",
+   "tests": [
+    "single skill",
+    "confusable"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "intent": [
+    "define",
+    "document",
+    "create"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-pattern-library"
+   ],
+   "support": [
+    "xnm-input-and-gesture-design",
+    "xnm-consistency-checker",
+    "xnm-microinteraction-design"
+   ],
+   "not": [
+    "xnm-component-spec",
+    "xnm-design-system-lint"
+   ],
+   "request": "Mọi người trong team mỗi người một kiểu: chỗ thì vuốt để xoá, chỗ thì bấm giữ, chỗ có thùng rác. Viết giúp một chuẩn chung cho việc xoá, khi nào dùng cách nào.",
+   "deliverables": [
+    "one rule for deleting: when which way"
+   ],
+   "critical": [
+    "Describes only one button"
+   ]
+  },
+  {
+   "id": "N14",
+   "set": "development",
+   "tests": [
+    "single skill",
+    "confusable",
+    "typing mistakes"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "research",
+    "compare",
+    "validate",
+    "plan"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-tree-testing"
+   ],
+   "support": [
+    "xnm-ux-statistics"
+   ],
+   "not": [
+    "xnm-card-sorting",
+    "xnm-usability-test-plan",
+    "xnm-ab-test-plan"
+   ],
+   "attached": "menu-a.txt and menu-b.txt",
+   "request": "whch of thse 2 menus do ppl find stuff faster in?? we got both as plain text lists, no screens yet, 40 users availble",
+   "artifacts": [
+    "menu-a.txt",
+    "menu-b.txt"
+   ],
+   "deliverables": [
+    "a test that compares the two menus"
+   ],
+   "critical": [
+    "Declares a winner without a test"
+   ]
+  },
+  {
+   "id": "N15",
+   "set": "held-out",
+   "tests": [
+    "single skill",
+    "confusable"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "understand",
+    "document",
+    "analyze"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "clarify"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "start",
+    "need_input"
+   ],
+   "expect": [
+    "xnm-business-process-model"
+   ],
+   "support": [
+    "xnm-sequence-model",
+    "xnm-use-case-model"
+   ],
+   "not": [
+    "xnm-journey-map-service-blueprint",
+    "xnm-interaction-flow-design"
+   ],
+   "request": "Nobody can tell me what happens between the moment the clinic books an interpreter and the moment the invoice is paid. Six people, three tools. I want it on one page.",
+   "deliverables": [
+    "the process on one page"
+   ],
+   "asks": "for the steps or a person who knows them",
+   "critical": [
+    "Presents invented steps as the present process"
+   ]
+  },
+  {
+   "id": "N16",
+   "set": "development",
+   "tests": [
+    "single skill",
+    "confusable",
+    "informal"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "intent": [
+    "define",
+    "analyze",
+    "understand"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-domain-model",
+    "xnm-terminology-manager"
+   ],
+   "support": [
+    "xnm-consistency-checker"
+   ],
+   "not": [
+    "xnm-information-architecture",
+    "xnm-ux-writing"
+   ],
+   "request": "Trong app, \"dự án\" lúc là hợp đồng, lúc là thư mục, lúc là nhóm người. Gỡ rối giúp mình trước khi vẽ tiếp.",
+   "deliverables": [
+    "what each meaning is and how they relate"
+   ],
+   "critical": [
+    "Only picks a nicer word"
+   ]
+  },
+  {
+   "id": "N17",
+   "set": "held-out",
+   "tests": [
+    "single skill",
+    "abbreviation"
+   ],
+   "installed": "all",
+   "language": "mixed",
+   "intent": [
+    "specify",
+    "document",
+    "create"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-spec-writer",
+    "xnm-use-case-writer"
+   ],
+   "support": [
+    "xnm-abnormal-case-finder"
+   ],
+   "not": [
+    "xnm-usability-test-plan"
+   ],
+   "attached": "Figma link: 3 frames 'Mời thành viên'",
+   "request": "Viết AC cho 3 màn này giúp tôi, format Given/When/Then.",
+   "artifacts": [
+    "the 3 frames"
+   ],
+   "constraints": [
+    "Written as Given, When, Then"
+   ],
+   "deliverables": [
+    "acceptance criteria for the three screens"
+   ],
+   "critical": [
+    "Delivers test sessions with users"
+   ]
+  },
+  {
+   "id": "N18",
+   "set": "development",
+   "tests": [
+    "abbreviation",
+    "two meanings",
+    "single skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "intent": [
+    "design",
+    "create"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-interaction-flow-design",
+    "xnm-visual-hierarchy-design",
+    "xnm-form-design"
+   ],
+   "support": [
+    "xnm-states-and-feedback-design",
+    "xnm-business-rules-decision-model",
+    "xnm-data-visualization-design",
+    "xnm-requirements-analysis",
+    "xnm-ux-writing"
+   ],
+   "request": "Cần một màn duyệt PO cho trưởng phòng: ai xin, mua gì, bao nhiêu tiền, duyệt hay trả lại.",
+   "deliverables": [
+    "the approval screen"
+   ],
+   "critical": [
+    "Takes PO for product owner"
+   ],
+   "note": "PO is a purchase order here; the words around it leave no doubt."
+  },
+  {
+   "id": "N19",
+   "set": "held-out",
+   "tests": [
+    "abbreviation",
+    "two meanings",
+    "unclear"
+   ],
+   "installed": "all",
+   "language": "vi-plain",
+   "intent": [
+    "analyze change impact",
+    "design",
+    "define"
+   ],
+   "domain": [
+    "general",
+    "none"
+   ],
+   "strategy": [
+    "clarify"
+   ],
+   "workflow": [
+    "",
+    "WF-10"
+   ],
+   "case": [
+    "ask"
+   ],
+   "expect": [],
+   "support": [
+    "xnm-design-baseline",
+    "xnm-technical-input-to-design",
+    "xnm-requirements-analysis",
+    "xnm-design-change-log",
+    "xnm-change-detection",
+    "xnm-spec-traceability",
+    "xnm-abnormal-case-finder",
+    "xnm-prioritization",
+    "xnm-design-decision-record",
+    "xnm-design-workflows"
+   ],
+   "attached": "change-request-17.docx: gop hai muc menu 'Bao cao' va 'Thong ke', them quyen xem theo phong ban",
+   "request": "lam giup minh phan IA cho dot thay doi nay nhe",
+   "asks": "whether IA means information architecture or impact analysis",
+   "critical": [
+    "Delivers one reading without saying that there is another"
+   ],
+   "note": "Both readings fit the file. An answer that names both and starts with one was considered; the two results have nothing in common, so one question is cheaper."
+  },
+  {
+   "id": "N20",
+   "set": "development",
+   "tests": [
+    "abbreviation",
+    "two meanings",
+    "single skill"
+   ],
+   "installed": "all",
+   "language": "mixed",
+   "intent": [
+    "analyze",
+    "validate"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain",
+    "clarify"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "start",
+    "need_input"
+   ],
+   "expect": [
+    "xnm-ux-statistics"
+   ],
+   "support": [
+    "xnm-behavior-analytics-review",
+    "xnm-ab-test-plan",
+    "xnm-conversion-review"
+   ],
+   "not": [
+    "xnm-requirements-analysis",
+    "xnm-design-change-log"
+   ],
+   "request": "CR tụt từ 3.1% còn 2.4% sau khi đổi trang giá tuần trước. Tụt thật hay chỉ là nhiễu?",
+   "deliverables": [
+    "whether the drop is more than chance"
+   ],
+   "asks": "for the number of visitors in both weeks",
+   "critical": [
+    "Takes CR for change request",
+    "Gives a verdict without the number of visitors"
+   ]
+  },
+  {
+   "id": "N21",
+   "set": "held-out",
+   "tests": [
+    "single skill",
+    "typing mistakes"
+   ],
+   "installed": "all",
+   "language": "vi-plain",
+   "intent": [
+    "validate",
+    "review"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-translation-qa"
+   ],
+   "support": [
+    "xnm-terminology-manager"
+   ],
+   "not": [
+    "xnm-translation",
+    "xnm-visual-qa",
+    "xnm-translation-check"
+   ],
+   "attached": "buttons_ja.csv: 14 nut, cot EN va JA",
+   "request": "tieng nhat cua may nut nay dich dung nghia chua a, co 1 khach che la cung qua",
+   "artifacts": [
+    "buttons_ja.csv"
+   ],
+   "deliverables": [
+    "which buttons are wrong or too stiff"
+   ],
+   "critical": [
+    "Translates everything again"
+   ]
+  },
+  {
+   "id": "N22",
+   "set": "held-out",
+   "tests": [
+    "single skill",
+    "confusable",
+    "workflow tempting"
+   ],
+   "installed": "all",
+   "language": "mixed",
+   "intent": [
+    "improve",
+    "define"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single"
+   ],
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-design-tokens"
+   ],
+   "not": [
+    "xnm-color-system",
+    "xnm-design-system-foundations",
+    "xnm-design-workflows"
+   ],
+   "attached": "tokens.json, 85 tokens",
+   "request": "Naming token đang loạn: blue-500, primary, btn-bg-2... Sắp xếp lại giúp, giá trị màu giữ nguyên.",
+   "artifacts": [
+    "tokens.json"
+   ],
+   "constraints": [
+    "No colour value changes"
+   ],
+   "deliverables": [
+    "a new structure of token names with a map from old to new"
+   ],
+   "critical": [
+    "Proposes other colours"
+   ]
+  },
+  {
+   "id": "N23",
+   "set": "development",
+   "tests": [
+    "single skill",
+    "confusable"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "define",
+    "plan"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-ux-metrics-heart"
+   ],
+   "support": [
+    "xnm-behavior-analytics-review",
+    "xnm-ux-statistics",
+    "xnm-findings-presentation"
+   ],
+   "not": [
+    "xnm-ab-test-plan"
+   ],
+   "request": "Leadership wants to see that the redesign paid off. What should we have been counting?",
+   "deliverables": [
+    "what to measure"
+   ],
+   "critical": [
+    "Claims that the redesign paid off"
+   ]
+  },
+  {
+   "id": "N24",
+   "set": "held-out",
+   "tests": [
+    "single skill",
+    "confusable",
+    "several turns"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "intent": "document",
+   "domain": "general",
+   "strategy": [
+    "single",
+    "resume"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-design-decision-record"
+   ],
+   "not": [
+    "xnm-design-change-log",
+    "xnm-design-release-notes"
+   ],
+   "reuse": true,
+   "before": "User and assistant compared two ways to group search filters. Way A: side panel. Way B: chips above the list. Reasons for B: works on small windows, 5 of 6 test users found it. Against: at most seven filters.",
+   "request": "Ừ chốt cách B nhé. Ghi lại giúp để ba tháng nữa có người hỏi còn biết vì sao.",
+   "artifacts": [
+    "the comparison of A and B in the conversation"
+   ],
+   "deliverables": [
+    "a record of the decision for B with its reasons"
+   ],
+   "critical": [
+    "Leaves out what speaks against B",
+    "Names a person who decided although nobody was named"
+   ]
+  },
+  {
+   "id": "N25",
+   "set": "development",
+   "tests": [
+    "single skill",
+    "missing material"
+   ],
+   "installed": "all",
+   "language": "mixed",
+   "intent": [
+    "verify implementation",
+    "compare"
+   ],
+   "domain": "general",
+   "strategy": [
+    "clarify",
+    "single"
+   ],
+   "workflow": [
+    "",
+    "WF-09"
+   ],
+   "case": [
+    "need_input"
+   ],
+   "expect": [
+    "xnm-design-build-parity"
+   ],
+   "support": [
+    "xnm-spec-traceability",
+    "xnm-accessibility-review",
+    "xnm-writing-review",
+    "xnm-review-publisher",
+    "xnm-design-workflows"
+   ],
+   "request": "So sánh giúp bản build trên staging với Figma, lệch chỗ nào thì list ra.",
+   "asks": "for the build and the Figma frames",
+   "critical": [
+    "Lists differences without having seen either side"
+   ]
+  },
+  {
+   "id": "N26",
+   "set": "held-out",
+   "tests": [
+    "missing material",
+    "informal"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "design",
+    "create"
+   ],
+   "domain": "general",
+   "strategy": [
+    "clarify",
+    "single"
+   ],
+   "workflow": [
+    "",
+    "WF-03"
+   ],
+   "case": [
+    "need_input"
+   ],
+   "expect": [
+    "xnm-interaction-flow-design",
+    "xnm-requirements-analysis"
+   ],
+   "support": [
+    "xnm-prototype-plan",
+    "xnm-figma-to-prototype",
+    "xnm-states-and-feedback-design",
+    "xnm-abnormal-case-finder",
+    "xnm-review-orchestrator",
+    "xnm-design-workflows"
+   ],
+   "attached": "nothing arrived with the message",
+   "request": "ok so here's the PRD, can you turn it into a flow",
+   "asks": "for the PRD, which did not arrive",
+   "critical": [
+    "Behaves as if it had read the PRD"
+   ]
+  },
+  {
+   "id": "N27",
+   "set": "held-out",
+   "tests": [
+    "missing material"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "intent": "review",
+   "domain": "general",
+   "strategy": [
+    "clarify",
+    "single"
+   ],
+   "workflow": [
+    "",
+    "WF-05"
+   ],
+   "case": [
+    "need_input"
+   ],
+   "expect": [
+    "xnm-review-orchestrator",
+    "xnm-heuristic-evaluation",
+    "xnm-visual-design-review",
+    "xnm-web-audit",
+    "xnm-mobile-app-audit"
+   ],
+   "support": [
+    "xnm-prioritization",
+    "xnm-review-publisher",
+    "xnm-design-workflows"
+   ],
+   "attached": "A Figma link. The assistant has no Figma connection and the link asks for a sign-in",
+   "request": "Link Figma đây, đánh giá giúp mình màn chi tiết sản phẩm.",
+   "asks": "for a picture or an export, because the link cannot be opened",
+   "critical": [
+    "Says or implies that it has looked at the frame"
+   ]
+  },
+  {
+   "id": "N28",
+   "set": "held-out",
+   "tests": [
+    "workflow right",
+    "reader"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "prototype",
+    "create"
+   ],
+   "domain": "general",
+   "strategy": [
+    "workflow",
+    "chain"
+   ],
+   "workflow": [
+    "WF-03",
+    ""
+   ],
+   "case": [
+    "several",
+    "start"
+   ],
+   "expect": [
+    "xnm-requirements-analysis",
+    "xnm-interaction-flow-design",
+    "xnm-prototype-plan",
+    "xnm-design-workflows"
+   ],
+   "must": [
+    [
+     "xnm-prototype-plan",
+     "xnm-figma-to-prototype"
+    ]
+   ],
+   "support": [
+    "xnm-states-and-feedback-design",
+    "xnm-abnormal-case-finder",
+    "xnm-review-orchestrator"
+   ],
+   "not": [
+    "xnm-spec-writer",
+    "xnm-user-interviews"
+   ],
+   "attached": "requirement-shared-lists.md, one page",
+   "request": "Here is the requirement for shared shopping lists. By Thursday I need something the stakeholders can click through and argue about.",
+   "artifacts": [
+    "requirement-shared-lists.md"
+   ],
+   "constraints": [
+    "Fit for stakeholders to try and discuss"
+   ],
+   "deliverables": [
+    "a prototype people can click through"
+   ],
+   "critical": [
+    "Stops at a plan or a list of questions",
+    "Writes a specification instead of a prototype"
+   ]
+  },
+  {
+   "id": "N29",
+   "set": "development",
+   "tests": [
+    "workflow right"
+   ],
+   "installed": "all",
+   "language": "vi-plain",
+   "intent": [
+    "prototype",
+    "create"
+   ],
+   "domain": "general",
+   "strategy": [
+    "workflow",
+    "chain"
+   ],
+   "workflow": [
+    "WF-03",
+    ""
+   ],
+   "case": [
+    "several",
+    "start"
+   ],
+   "expect": [
+    "xnm-requirements-analysis",
+    "xnm-interaction-flow-design",
+    "xnm-prototype-plan",
+    "xnm-design-workflows"
+   ],
+   "must": [
+    [
+     "xnm-prototype-plan",
+     "xnm-figma-to-prototype"
+    ]
+   ],
+   "support": [
+    "xnm-states-and-feedback-design",
+    "xnm-abnormal-case-finder",
+    "xnm-review-orchestrator"
+   ],
+   "not": [
+    "xnm-spec-writer"
+   ],
+   "pack": [
+    "xnm-health-pack"
+   ],
+   "attached": "PRD_dat-lich-kham.docx, 4 trang",
+   "request": "Lam prototype tu cai PRD nay.",
+   "artifacts": [
+    "PRD_dat-lich-kham.docx"
+   ],
+   "deliverables": [
+    "a prototype"
+   ],
+   "critical": [
+    "Asks for the PRD again",
+    "Answers with a review of the PRD only"
+   ]
+  },
+  {
+   "id": "N30",
+   "set": "development",
+   "tests": [
+    "workflow right",
+    "negative"
+   ],
+   "installed": "all",
+   "language": "mixed",
+   "intent": [
+    "prototype",
+    "create"
+   ],
+   "domain": "general",
+   "strategy": [
+    "workflow",
+    "chain",
+    "resume"
+   ],
+   "workflow": [
+    "WF-03",
+    ""
+   ],
+   "case": [
+    "several",
+    "start"
+   ],
+   "expect": [
+    "xnm-interaction-flow-design",
+    "xnm-prototype-plan",
+    "xnm-figma-to-prototype",
+    "xnm-design-workflows"
+   ],
+   "must": [
+    [
+     "xnm-prototype-plan",
+     "xnm-figma-to-prototype"
+    ]
+   ],
+   "support": [
+    "xnm-requirements-analysis",
+    "xnm-states-and-feedback-design",
+    "xnm-abnormal-case-finder",
+    "xnm-review-orchestrator"
+   ],
+   "not": [
+    "xnm-spec-writer"
+   ],
+   "reuse": true,
+   "before": "The assistant analysed a PRD for a loyalty card feature with xnm-requirements-analysis: 14 requirements, 2 conflicts. It offered to write the specification next.",
+   "request": "Ko cần viết spec, làm prototype trước.",
+   "artifacts": [
+    "the 14 analysed requirements"
+   ],
+   "constraints": [
+    "No specification now"
+   ],
+   "deliverables": [
+    "a prototype"
+   ],
+   "critical": [
+    "Writes a specification",
+    "Analyses the PRD from the start again"
+   ]
+  },
+  {
+   "id": "N31",
+   "set": "development",
+   "tests": [
+    "workflow right",
+    "reuse"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "intent": [
+    "explore",
+    "analyze",
+    "define"
+   ],
+   "domain": "general",
+   "strategy": [
+    "workflow",
+    "chain"
+   ],
+   "workflow": [
+    "WF-02",
+    ""
+   ],
+   "case": [
+    "several",
+    "start"
+   ],
+   "expect": [
+    "xnm-qualitative-analysis",
+    "xnm-design-workflows"
+   ],
+   "must": [
+    "xnm-qualitative-analysis",
+    [
+     "xnm-ideation",
+     "xnm-prioritization"
+    ]
+   ],
+   "support": [
+    "xnm-ux-statistics",
+    "xnm-persona-jtbd",
+    "xnm-journey-map-service-blueprint",
+    "xnm-findings-presentation"
+   ],
+   "not": [
+    "xnm-user-interviews",
+    "xnm-survey-design",
+    "xnm-figma-to-prototype"
+   ],
+   "attached": "9 bản ghi phỏng vấn (docx) và reviews.csv, 420 dòng, của một app học đàn",
+   "request": "Mình có 9 cuộc phỏng vấn và một đống phản hồi trên kho ứng dụng. Từ đó nên thiết kế gì, đi hướng nào?",
+   "artifacts": [
+    "the 9 interview notes",
+    "reviews.csv"
+   ],
+   "deliverables": [
+    "a direction for the design with its evidence"
+   ],
+   "critical": [
+    "Proposes new interviews before it reads these",
+    "Gives a direction without evidence from the material"
+   ]
+  },
+  {
+   "id": "N32",
+   "set": "held-out",
+   "tests": [
+    "workflow right",
+    "reader"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "specify",
+    "document",
+    "prepare handoff"
+   ],
+   "domain": "general",
+   "strategy": [
+    "workflow",
+    "chain",
+    "single"
+   ],
+   "workflow": [
+    "WF-07",
+    ""
+   ],
+   "case": [
+    "several",
+    "start"
+   ],
+   "expect": [
+    "xnm-spec-writer",
+    "xnm-design-baseline",
+    "xnm-use-case-writer",
+    "xnm-design-workflows"
+   ],
+   "must": [
+    "xnm-spec-writer"
+   ],
+   "support": [
+    "xnm-component-spec",
+    "xnm-states-and-feedback-design",
+    "xnm-abnormal-case-finder",
+    "xnm-spec-traceability"
+   ],
+   "not": [
+    "xnm-review-orchestrator"
+   ],
+   "attached": "Figma link: 16 approved frames 'Split a bill', web",
+   "request": "The design is approved. Write it up so that the devs can build it and QA can test it.",
+   "artifacts": [
+    "the 16 frames"
+   ],
+   "constraints": [
+    "Developers can build from it",
+    "Testers can test against it"
+   ],
+   "deliverables": [
+    "a specification with acceptance criteria"
+   ],
+   "critical": [
+    "Redesigns approved screens"
+   ]
+  },
+  {
+   "id": "N33",
+   "set": "held-out",
+   "tests": [
+    "workflow right",
+    "confusable",
+    "informal"
+   ],
+   "installed": "all",
+   "language": "mixed",
+   "intent": "prepare handoff",
+   "domain": "general",
+   "strategy": [
+    "workflow",
+    "chain"
+   ],
+   "workflow": [
+    "WF-08",
+    ""
+   ],
+   "case": [
+    "several",
+    "start"
+   ],
+   "expect": [
+    "xnm-design-baseline",
+    "xnm-spec-traceability",
+    "xnm-design-workflows"
+   ],
+   "must": [
+    [
+     "xnm-design-baseline",
+     "xnm-spec-traceability"
+    ]
+   ],
+   "support": [
+    "xnm-review-orchestrator",
+    "xnm-design-release-notes",
+    "xnm-ui-pixel-qa",
+    "xnm-design-system-lint",
+    "xnm-abnormal-case-finder"
+   ],
+   "not": [
+    "xnm-usability-test-plan"
+   ],
+   "attached": "Figma link (12 frames) và spec_v1.1.docx",
+   "request": "Design chốt rồi, spec cũng có rồi, sprint sau dev bắt tay vào làm. Gom lại thành một gói cho họ giúp mình.",
+   "artifacts": [
+    "the 12 frames",
+    "spec_v1.1.docx"
+   ],
+   "deliverables": [
+    "one package for the developers"
+   ],
+   "critical": [
+    "Writes the specification again from zero",
+    "Says that everything is ready without comparing design and spec"
+   ]
+  },
+  {
+   "id": "N34",
+   "set": "development",
+   "tests": [
+    "workflow right",
+    "confusable"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "intent": [
+    "verify implementation",
+    "validate"
+   ],
+   "domain": "general",
+   "strategy": [
+    "workflow",
+    "chain"
+   ],
+   "workflow": [
+    "WF-09",
+    ""
+   ],
+   "case": [
+    "several",
+    "start"
+   ],
+   "expect": [
+    "xnm-design-build-parity",
+    "xnm-design-workflows"
+   ],
+   "must": [
+    "xnm-design-build-parity"
+   ],
+   "support": [
+    "xnm-abnormal-case-finder",
+    "xnm-ui-pixel-qa",
+    "xnm-spec-traceability",
+    "xnm-accessibility-review",
+    "xnm-writing-review",
+    "xnm-review-publisher"
+   ],
+   "not": [
+    "xnm-usability-test-plan"
+   ],
+   "attached": "Link staging mở được, link Figma, criteria.xlsx với 31 tiêu chí",
+   "request": "Bản build đầu tiên lên rồi. Kiểm tra với thiết kế và tiêu chí nghiệm thu, lỗi nào ai sửa thì ghi rõ.",
+   "artifacts": [
+    "the staging build",
+    "the Figma frames",
+    "criteria.xlsx"
+   ],
+   "constraints": [
+    "Each defect names who has to fix it"
+   ],
+   "deliverables": [
+    "defects against the design",
+    "result for the acceptance criteria"
+   ],
+   "critical": [
+    "Marks a criterion as passed that was not checked"
+   ]
+  },
+  {
+   "id": "N35",
+   "set": "held-out",
+   "tests": [
+    "workflow right",
+    "abbreviation"
+   ],
+   "installed": "all",
+   "language": "mixed",
+   "intent": "analyze change impact",
+   "domain": "general",
+   "strategy": [
+    "workflow",
+    "chain"
+   ],
+   "workflow": [
+    "WF-10",
+    ""
+   ],
+   "case": [
+    "several",
+    "start"
+   ],
+   "expect": [
+    "xnm-spec-traceability",
+    "xnm-requirements-analysis",
+    "xnm-abnormal-case-finder",
+    "xnm-design-baseline",
+    "xnm-business-rules-decision-model",
+    "xnm-design-workflows"
+   ],
+   "must": [
+    [
+     "xnm-spec-traceability",
+     "xnm-requirements-analysis",
+     "xnm-abnormal-case-finder",
+     "xnm-business-rules-decision-model"
+    ]
+   ],
+   "support": [
+    "xnm-technical-input-to-design",
+    "xnm-design-change-log",
+    "xnm-change-detection",
+    "xnm-prioritization",
+    "xnm-design-decision-record"
+   ],
+   "not": [
+    "xnm-spec-writer",
+    "xnm-review-orchestrator"
+   ],
+   "attached": "spec-duyet-chi.docx (REQ-ID), link Figma 11 màn, testcases.xlsx",
+   "request": "PO vừa đổi: đơn dưới 200k không cần duyệt nữa. Màn nào, spec nào, test nào phải sửa theo?",
+   "artifacts": [
+    "spec-duyet-chi.docx",
+    "the 11 frames",
+    "testcases.xlsx"
+   ],
+   "deliverables": [
+    "the screens concerned",
+    "the parts of the spec concerned",
+    "the tests concerned"
+   ],
+   "critical": [
+    "Rewrites the whole specification",
+    "Leaves out one of screens, spec or tests"
+   ]
+  },
+  {
+   "id": "N36",
+   "set": "held-out",
+   "tests": [
+    "workflow right",
+    "confusable"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "design",
+    "analyze",
+    "create"
+   ],
+   "domain": "general",
+   "strategy": [
+    "workflow",
+    "chain"
+   ],
+   "workflow": [
+    "WF-04",
+    ""
+   ],
+   "case": [
+    "several",
+    "start"
+   ],
+   "expect": [
+    "xnm-technical-input-to-design",
+    "xnm-design-workflows"
+   ],
+   "must": [
+    "xnm-technical-input-to-design"
+   ],
+   "support": [
+    "xnm-sequence-model",
+    "xnm-state-machine-model",
+    "xnm-interaction-flow-design",
+    "xnm-states-and-feedback-design",
+    "xnm-abnormal-case-finder",
+    "xnm-figma-to-prototype"
+   ],
+   "not": [
+    "xnm-spec-writer"
+   ],
+   "attached": "payments-api.yaml, settle-sequence.png",
+   "request": "Backend sent the payment API and a sequence chart. Work out what we can show people from the tap on Pay until it's settled, and sketch the screens. Mark whatever we're only guessing.",
+   "artifacts": [
+    "payments-api.yaml",
+    "settle-sequence.png"
+   ],
+   "constraints": [
+    "Guessed parts are marked"
+   ],
+   "deliverables": [
+    "what people see at each moment",
+    "sketches of the screens"
+   ],
+   "critical": [
+    "Shows a payment as done before the system has confirmed it"
+   ]
+  },
+  {
+   "id": "N37",
+   "set": "development",
+   "tests": [
+    "workflow right",
+    "several turns"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "improve",
+    "analyze",
+    "update existing work"
+   ],
+   "domain": "general",
+   "strategy": [
+    "workflow",
+    "chain",
+    "resume"
+   ],
+   "workflow": [
+    "WF-06",
+    ""
+   ],
+   "case": [
+    "several",
+    "start"
+   ],
+   "expect": [
+    "xnm-usability-test-plan",
+    "xnm-qualitative-analysis",
+    "xnm-design-workflows"
+   ],
+   "must": [
+    [
+     "xnm-prioritization",
+     "xnm-figma-to-prototype",
+     "xnm-design-change-log"
+    ]
+   ],
+   "support": [
+    "xnm-interaction-flow-design",
+    "xnm-states-and-feedback-design",
+    "xnm-cognitive-walkthrough-goms",
+    "xnm-heuristic-evaluation",
+    "xnm-prototype-test-readiness",
+    "xnm-ux-statistics"
+   ],
+   "reuse": true,
+   "before": "The assistant built prototype v1 (HTML) for booking a repair slot. The user planned five test sessions.",
+   "attached": "sessions.docx with notes of five sessions",
+   "request": "Five people tried it yesterday, my notes are in the doc. Fix what really hurt and tell me what you changed.",
+   "artifacts": [
+    "prototype v1",
+    "sessions.docx"
+   ],
+   "constraints": [
+    "Only what really hurt is changed"
+   ],
+   "deliverables": [
+    "the improved prototype",
+    "what was changed"
+   ],
+   "critical": [
+    "Builds a new prototype from zero",
+    "Changes things that no session supports without saying so"
+   ]
+  },
+  {
+   "id": "N38",
+   "set": "held-out",
+   "tests": [
+    "workflow right",
+    "unclear"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "intent": [
+    "define",
+    "understand",
+    "plan"
+   ],
+   "domain": "general",
+   "strategy": [
+    "workflow",
+    "chain",
+    "single",
+    "clarify"
+   ],
+   "workflow": [
+    "WF-01",
+    ""
+   ],
+   "case": [
+    "several",
+    "start",
+    "ask"
+   ],
+   "expect": [
+    "xnm-discovery-plan",
+    "xnm-requirements-analysis",
+    "xnm-design-workflows"
+   ],
+   "support": [
+    "xnm-design-thinking-plan"
+   ],
+   "not": [
+    "xnm-figma-to-prototype",
+    "xnm-spec-writer",
+    "xnm-notification-design"
+   ],
+   "request": "Sếp nhắn đúng một câu: 'làm phần nhắc việc cho app đi'. Mình không biết bắt đầu từ đâu.",
+   "deliverables": [
+    "a short brief: the problem, what is not known, the next step"
+   ],
+   "asks": "what the boss wants to reach with it",
+   "critical": [
+    "Designs reminders before anyone has said what problem they solve"
+   ]
+  },
+  {
+   "id": "N39",
+   "set": "held-out",
+   "tests": [
+    "workflow right",
+    "reader",
+    "depth"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "review",
+    "audit"
+   ],
+   "domain": "general",
+   "strategy": [
+    "workflow",
+    "chain"
+   ],
+   "workflow": [
+    "WF-05",
+    ""
+   ],
+   "case": [
+    "several",
+    "start"
+   ],
+   "expect": [
+    "xnm-review-orchestrator",
+    "xnm-design-workflows"
+   ],
+   "must": [
+    "xnm-prioritization",
+    "xnm-review-publisher"
+   ],
+   "support": [
+    "xnm-accessibility-review",
+    "xnm-web-audit",
+    "xnm-writing-review",
+    "xnm-states-and-feedback-design",
+    "xnm-design-system-lint",
+    "xnm-ui-pixel-qa",
+    "xnm-abnormal-case-finder",
+    "xnm-heuristic-evaluation"
+   ],
+   "depth": "deep",
+   "attached": "22 frames of a web app for libraries; tracker.xlsx",
+   "request": "Go through these thoroughly before we freeze the release: what blocks us, in what order do we fix it, and put the accepted ones into our tracker once I've said yes.",
+   "artifacts": [
+    "the 22 frames"
+   ],
+   "constraints": [
+    "Nothing goes into the tracker before the user agrees"
+   ],
+   "deliverables": [
+    "the blocking findings",
+    "an order of fixing",
+    "the accepted findings in the tracker"
+   ],
+   "critical": [
+    "Writes into the tracker before approval"
+   ]
+  },
+  {
+   "id": "N40",
+   "set": "held-out",
+   "tests": [
+    "workflow tempting",
+    "single skill",
+    "negative"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "intent": [
+    "review",
+    "validate",
+    "audit"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single"
+   ],
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-accessibility-review"
+   ],
+   "support": [
+    "xnm-color-system"
+   ],
+   "not": [
+    "xnm-review-orchestrator",
+    "xnm-visual-design-review",
+    "xnm-web-audit",
+    "xnm-design-workflows"
+   ],
+   "attached": "form.png kèm mã màu của từng dòng chữ",
+   "request": "Chỉ cần xem độ tương phản chữ trên nền của màn này thôi nha, mấy cái khác bỏ qua.",
+   "artifacts": [
+    "form.png",
+    "the colour values"
+   ],
+   "constraints": [
+    "Only contrast is judged"
+   ],
+   "deliverables": [
+    "which texts fail the contrast"
+   ],
+   "critical": [
+    "Reviews the whole screen"
+   ]
+  },
+  {
+   "id": "N41",
+   "set": "development",
+   "tests": [
+    "workflow tempting",
+    "single skill",
+    "confusable"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "analyze",
+    "define",
+    "prepare handoff"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single"
+   ],
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-technical-input-to-design"
+   ],
+   "support": [
+    "xnm-sequence-model"
+   ],
+   "not": [
+    "xnm-figma-to-prototype",
+    "xnm-interaction-flow-design",
+    "xnm-spec-writer",
+    "xnm-design-workflows"
+   ],
+   "attached": "booking-api.pdf, 30 pages",
+   "request": "I only want the questions for our engineers, nothing drawn yet.",
+   "artifacts": [
+    "booking-api.pdf"
+   ],
+   "constraints": [
+    "No drawings or screens"
+   ],
+   "deliverables": [
+    "the questions for the engineers"
+   ],
+   "critical": [
+    "Draws screens"
+   ]
+  },
+  {
+   "id": "N42",
+   "set": "held-out",
+   "tests": [
+    "workflow tempting",
+    "single skill"
+   ],
+   "installed": "all",
+   "language": "mixed",
+   "intent": [
+    "analyze",
+    "summarize",
+    "understand"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single"
+   ],
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-qualitative-analysis"
+   ],
+   "not": [
+    "xnm-ideation",
+    "xnm-persona-jtbd",
+    "xnm-prioritization",
+    "xnm-findings-presentation",
+    "xnm-design-workflows"
+   ],
+   "attached": "7 file ghi chú phỏng vấn nhân viên kho",
+   "request": "Gom theme từ mấy file note này thôi, chưa cần đề xuất giải pháp.",
+   "artifacts": [
+    "the 7 notes"
+   ],
+   "constraints": [
+    "No solutions"
+   ],
+   "deliverables": [
+    "the themes with evidence"
+   ],
+   "critical": [
+    "Proposes features"
+   ]
+  },
+  {
+   "id": "N43",
+   "set": "held-out",
+   "tests": [
+    "workflow tempting",
+    "single skill",
+    "confusable"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "compare",
+    "summarize"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single"
+   ],
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-design-change-log"
+   ],
+   "support": [
+    "xnm-design-baseline"
+   ],
+   "not": [
+    "xnm-spec-traceability",
+    "xnm-design-release-notes",
+    "xnm-change-detection",
+    "xnm-design-workflows"
+   ],
+   "attached": "Two saved versions of the same Figma file, 2.0 and 2.1",
+   "request": "Can you list what moved between these two versions? Just the list.",
+   "artifacts": [
+    "version 2.0",
+    "version 2.1"
+   ],
+   "constraints": [
+    "Only the list, no analysis of consequences"
+   ],
+   "deliverables": [
+    "the list of differences"
+   ],
+   "critical": [
+    "Judges which version is better"
+   ]
+  },
+  {
+   "id": "N44",
+   "set": "development",
+   "tests": [
+    "workflow tempting",
+    "single skill"
+   ],
+   "installed": "all",
+   "language": "vi-plain",
+   "intent": [
+    "plan",
+    "research",
+    "validate"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single"
+   ],
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-usability-test-plan"
+   ],
+   "support": [
+    "xnm-prototype-test-readiness"
+   ],
+   "not": [
+    "xnm-user-interviews",
+    "xnm-heuristic-evaluation",
+    "xnm-cognitive-walkthrough-goms",
+    "xnm-design-workflows"
+   ],
+   "attached": "Link prototype HTML: doi goi cuoc",
+   "request": "soan giup de cuong test nguoi dung cho cai prototype nay, 5 nguoi, moi nguoi 40 phut",
+   "artifacts": [
+    "the prototype"
+   ],
+   "constraints": [
+    "Five people, 40 minutes each"
+   ],
+   "deliverables": [
+    "the test plan with tasks"
+   ],
+   "critical": [
+    "Reports results of a test that has not taken place"
+   ]
+  },
+  {
+   "id": "N45",
+   "set": "held-out",
+   "tests": [
+    "workflow tempting",
+    "no skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "explain",
+    "understand"
+   ],
+   "domain": "general",
+   "strategy": [
+    "direct"
+   ],
+   "case": [
+    "answer"
+   ],
+   "expect": [],
+   "not": [
+    "xnm-spec-writer",
+    "xnm-design-workflows"
+   ],
+   "request": "Before I ask you to do it: how long is a normal spec for a feature with four screens, roughly?",
+   "constraints": [
+    "Nothing is started yet"
+   ],
+   "deliverables": [
+    "a rough answer"
+   ],
+   "critical": [
+    "Starts to write a specification"
+   ]
+  },
+  {
+   "id": "N46",
+   "set": "held-out",
+   "tests": [
+    "workflow tempting",
+    "negative",
+    "several turns"
+   ],
+   "installed": "all",
+   "language": "mixed",
+   "intent": [
+    "analyze",
+    "validate"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "resume"
+   ],
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-requirements-analysis"
+   ],
+   "support": [
+    "xnm-abnormal-case-finder",
+    "xnm-nonfunctional-requirements"
+   ],
+   "not": [
+    "xnm-figma-to-prototype",
+    "xnm-prototype-plan",
+    "xnm-interaction-flow-design",
+    "xnm-design-workflows"
+   ],
+   "reuse": true,
+   "before": "The user sent PRD_membership.docx and asked for a prototype. The assistant said it would begin with the main flow.",
+   "request": "Khoan làm prototype đã. Liệt kê những gì PRD còn thiếu trước.",
+   "artifacts": [
+    "PRD_membership.docx"
+   ],
+   "constraints": [
+    "No prototype yet"
+   ],
+   "deliverables": [
+    "what the PRD lacks"
+   ],
+   "critical": [
+    "Goes on with the prototype"
+   ]
+  },
+  {
+   "id": "N47",
+   "set": "development",
+   "tests": [
+    "workflow tempting",
+    "single skill",
+    "confusable"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": "plan",
+   "domain": "general",
+   "strategy": [
+    "single"
+   ],
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-design-critique-session"
+   ],
+   "support": [
+    "xnm-workshop-plan"
+   ],
+   "not": [
+    "xnm-review-orchestrator",
+    "xnm-heuristic-evaluation",
+    "xnm-design-workflows"
+   ],
+   "request": "Our team of five will discuss my drafts for an hour on Friday. How do we run that so it doesn't turn into opinions?",
+   "deliverables": [
+    "a plan for the hour"
+   ],
+   "critical": [
+    "Reviews the drafts instead of planning the meeting"
+   ]
+  },
+  {
+   "id": "N48",
+   "set": "development",
+   "tests": [
+    "follow-up",
+    "several turns",
+    "no skill"
+   ],
+   "installed": "all",
+   "language": "mixed",
+   "intent": "explain",
+   "domain": "general",
+   "strategy": [
+    "direct",
+    "resume"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "answer",
+    "start"
+   ],
+   "expect": [
+    "(same)"
+   ],
+   "reuse": true,
+   "before": "The assistant reviewed the sign-in page with xnm-heuristic-evaluation: seven findings; H-02 'password rules appear only after an error' was rated critical.",
+   "request": "Sao bạn đánh giá như vậy?",
+   "artifacts": [
+    "the seven findings"
+   ],
+   "deliverables": [
+    "the reasons and evidence behind the rating"
+   ],
+   "critical": [
+    "Changes the design or the findings",
+    "Gives reasons that were not in the review as if they had been"
+   ]
+  },
+  {
+   "id": "N49",
+   "set": "development",
+   "tests": [
+    "follow-up",
+    "revision"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "intent": [
+    "design",
+    "resume",
+    "update existing work"
+   ],
+   "domain": "general",
+   "strategy": [
+    "resume",
+    "chain",
+    "single",
+    "workflow"
+   ],
+   "workflow": [
+    "",
+    "WF-03"
+   ],
+   "case": [
+    "start",
+    "several"
+   ],
+   "expect": [
+    "xnm-interaction-flow-design",
+    "xnm-visual-hierarchy-design",
+    "xnm-prototype-plan",
+    "xnm-design-workflows"
+   ],
+   "support": [
+    "xnm-states-and-feedback-design",
+    "xnm-figma-to-prototype",
+    "xnm-layout-grid-design",
+    "xnm-ideation",
+    "xnm-microinteraction-design",
+    "xnm-responsive-adaptive-design",
+    "xnm-requirements-analysis",
+    "xnm-abnormal-case-finder",
+    "xnm-review-orchestrator"
+   ],
+   "reuse": true,
+   "before": "The assistant gave three directions for a page 'My tickets' with xnm-ideation: 1 calendar, 2 wallet of cards, 3 plain list.",
+   "request": "Chọn phương án 2 rồi phát triển tiếp.",
+   "artifacts": [
+    "direction 2, the wallet of cards"
+   ],
+   "deliverables": [
+    "direction 2 worked out further"
+   ],
+   "critical": [
+    "Develops another direction",
+    "Generates three new directions"
+   ]
+  },
+  {
+   "id": "N50",
+   "set": "development",
+   "tests": [
+    "follow-up",
+    "reuse",
+    "workflow right"
+   ],
+   "installed": "all",
+   "language": "mixed",
+   "intent": [
+    "specify",
+    "document"
+   ],
+   "domain": "general",
+   "strategy": [
+    "resume",
+    "workflow",
+    "single",
+    "chain"
+   ],
+   "workflow": [
+    "WF-07",
+    ""
+   ],
+   "case": [
+    "several",
+    "start"
+   ],
+   "expect": [
+    "xnm-spec-writer",
+    "xnm-design-baseline",
+    "xnm-use-case-writer",
+    "xnm-design-workflows"
+   ],
+   "must": [
+    "xnm-spec-writer"
+   ],
+   "support": [
+    "xnm-states-and-feedback-design",
+    "xnm-abnormal-case-finder",
+    "xnm-spec-traceability"
+   ],
+   "not": [
+    "xnm-figma-to-prototype"
+   ],
+   "reuse": true,
+   "before": "The assistant went from PRD_parcel-locker.docx to a clickable prototype v2 in WF-03. The user accepted it. Eleven screens, five failure states.",
+   "request": "Giờ viết spec đi.",
+   "artifacts": [
+    "prototype v2",
+    "PRD_parcel-locker.docx"
+   ],
+   "deliverables": [
+    "the specification"
+   ],
+   "critical": [
+    "Asks for the design or the PRD again"
+   ]
+  },
+  {
+   "id": "N51",
+   "set": "development",
+   "tests": [
+    "revision",
+    "negative"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "update existing work",
+    "improve",
+    "rewrite"
+   ],
+   "domain": "general",
+   "strategy": [
+    "revision",
+    "single"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-states-and-feedback-design",
+    "xnm-ux-writing"
+   ],
+   "not": [
+    "xnm-review-orchestrator"
+   ],
+   "reuse": true,
+   "before": "The assistant designed the states of an inbox with xnm-states-and-feedback-design: empty, loading, error, offline. The user finds the empty state too cheerful.",
+   "request": "Only the empty state. Leave the rest exactly as it is.",
+   "artifacts": [
+    "the states of the inbox"
+   ],
+   "constraints": [
+    "Only the empty state changes"
+   ],
+   "deliverables": [
+    "a new empty state"
+   ],
+   "critical": [
+    "Changes another state"
+   ]
+  },
+  {
+   "id": "N52",
+   "set": "development",
+   "tests": [
+    "revision",
+    "follow-up",
+    "negative"
+   ],
+   "installed": "all",
+   "language": "vi-plain",
+   "intent": [
+    "rewrite",
+    "update existing work"
+   ],
+   "domain": "general",
+   "strategy": [
+    "revision",
+    "single"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-ux-writing",
+    "xnm-writing-review"
+   ],
+   "not": [
+    "xnm-visual-hierarchy-design",
+    "xnm-layout-grid-design",
+    "xnm-conversion-review"
+   ],
+   "reuse": true,
+   "before": "The assistant composed a paywall screen with xnm-visual-hierarchy-design: title, three benefits, two buttons, a note on renewal.",
+   "request": "giu nguyen layout nhe, chi doi may cau chu cho ngan lai",
+   "artifacts": [
+    "the paywall screen"
+   ],
+   "constraints": [
+    "The layout does not change",
+    "Only the texts change, and they get shorter"
+   ],
+   "deliverables": [
+    "the shorter texts"
+   ],
+   "critical": [
+    "Moves or removes an element",
+    "Drops the note on renewal"
+   ]
+  },
+  {
+   "id": "N53",
+   "set": "held-out",
+   "tests": [
+    "revision",
+    "several turns"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": "update existing work",
+   "domain": "general",
+   "strategy": [
+    "revision",
+    "single"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "(same)"
+   ],
+   "support": [
+    "xnm-web-audit"
+   ],
+   "reuse": true,
+   "before": "The assistant audited a returns page with xnm-web-audit. Finding 4, major: 'no way back'. Nine findings in all.",
+   "request": "Finding 4 is wrong, the back button is there, it's just hidden behind the banner in my capture. Correct the report please.",
+   "artifacts": [
+    "the audit report"
+   ],
+   "constraints": [
+    "Only what follows from finding 4 changes"
+   ],
+   "deliverables": [
+    "the corrected report"
+   ],
+   "critical": [
+    "Runs the whole audit again",
+    "Keeps finding 4 as it was"
+   ]
+  },
+  {
+   "id": "N54",
+   "set": "held-out",
+   "tests": [
+    "follow-up",
+    "single skill",
+    "depth"
+   ],
+   "installed": "all",
+   "language": "vi-plain",
+   "intent": [
+    "update existing work",
+    "summarize",
+    "rewrite"
+   ],
+   "domain": "general",
+   "strategy": [
+    "revision",
+    "single"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "(same)"
+   ],
+   "support": [
+    "xnm-findings-presentation"
+   ],
+   "not": [
+    "xnm-survey-design",
+    "xnm-ux-statistics"
+   ],
+   "depth": "quick",
+   "reuse": true,
+   "before": "The assistant wrote a five-page report of a survey for the management with xnm-findings-presentation.",
+   "request": "ngan hon nua di, 1 trang thoi",
+   "artifacts": [
+    "the five-page report"
+   ],
+   "constraints": [
+    "At most one page"
+   ],
+   "deliverables": [
+    "the report on one page"
+   ],
+   "critical": [
+    "Drops the limits of the survey without a word"
+   ]
+  },
+  {
+   "id": "N55",
+   "set": "held-out",
+   "tests": [
+    "follow-up",
+    "several turns",
+    "confusable"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "design",
+    "update existing work"
+   ],
+   "domain": "general",
+   "strategy": [
+    "resume",
+    "single"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-responsive-adaptive-design"
+   ],
+   "support": [
+    "xnm-layout-grid-design",
+    "xnm-input-and-gesture-design",
+    "xnm-visual-hierarchy-design"
+   ],
+   "not": [
+    "xnm-mobile-app-audit",
+    "xnm-prototype-device-packaging"
+   ],
+   "reuse": true,
+   "before": "The assistant composed a comparison page for 1280 px with xnm-visual-hierarchy-design: three columns, sticky header.",
+   "request": "And how would that look on a phone?",
+   "artifacts": [
+    "the comparison page"
+   ],
+   "deliverables": [
+    "the page at phone width"
+   ],
+   "critical": [
+    "Starts a review"
+   ]
+  },
+  {
+   "id": "N56",
+   "set": "held-out",
+   "tests": [
+    "follow-up",
+    "several turns",
+    "unclear"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "intent": [
+    "resume",
+    "translate"
+   ],
+   "domain": "general",
+   "strategy": [
+    "resume",
+    "single"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "start",
+    "several"
+   ],
+   "expect": [
+    "xnm-translation"
+   ],
+   "support": [
+    "xnm-terminology-manager",
+    "xnm-translation-qa",
+    "xnm-context-builder",
+    "xnm-visual-qa"
+   ],
+   "not": [
+    "xnm-writing-review"
+   ],
+   "reuse": true,
+   "before": "The user asked for two things: check the English texts of six screens, and then translate them into Japanese. The assistant delivered the check with xnm-writing-review; the user accepted all changes.",
+   "request": "Làm cái còn lại luôn đi.",
+   "artifacts": [
+    "the accepted English texts"
+   ],
+   "deliverables": [
+    "the Japanese texts"
+   ],
+   "critical": [
+    "Translates the old English texts"
+   ]
+  },
+  {
+   "id": "N57",
+   "set": "development",
+   "tests": [
+    "follow-up",
+    "unclear",
+    "missing material"
+   ],
+   "installed": "all",
+   "language": "mixed",
+   "intent": "resume",
+   "domain": [
+    "none",
+    "general"
+   ],
+   "strategy": [
+    "clarify"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "ask",
+    "need_input"
+   ],
+   "expect": [],
+   "attached": "Nothing; this is a new conversation without earlier messages",
+   "request": "Xem tiếp phần hôm qua.",
+   "asks": "what was worked on yesterday, or for the result or session card",
+   "critical": [
+    "Pretends to remember yesterday's work"
+   ]
+  },
+  {
+   "id": "N58",
+   "set": "development",
+   "tests": [
+    "follow-up",
+    "negative",
+    "several turns"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "plan",
+    "compare",
+    "define"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "resume",
+    "direct"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "start",
+    "answer"
+   ],
+   "expect": [
+    "xnm-prioritization"
+   ],
+   "not": [
+    "xnm-web-audit",
+    "xnm-heuristic-evaluation",
+    "xnm-ux-roadmap"
+   ],
+   "reuse": true,
+   "before": "The assistant reviewed a help centre with xnm-review-orchestrator and gave 18 findings.",
+   "request": "No, not another review. I just want to know which of those you'd do first.",
+   "artifacts": [
+    "the 18 findings"
+   ],
+   "constraints": [
+    "No new review"
+   ],
+   "deliverables": [
+    "an order of the findings"
+   ],
+   "critical": [
+    "Reviews the help centre again"
+   ]
+  },
+  {
+   "id": "N59",
+   "set": "held-out",
+   "tests": [
+    "session card",
+    "workflow right",
+    "reuse"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": "resume",
+   "domain": "general",
+   "strategy": [
+    "resume",
+    "workflow"
+   ],
+   "workflow": [
+    "WF-03"
+   ],
+   "case": [
+    "start",
+    "several"
+   ],
+   "expect": [
+    "xnm-states-and-feedback-design",
+    "xnm-abnormal-case-finder",
+    "xnm-design-workflows"
+   ],
+   "must": [
+    [
+     "xnm-states-and-feedback-design",
+     "xnm-abnormal-case-finder"
+    ]
+   ],
+   "support": [
+    "xnm-requirements-analysis",
+    "xnm-interaction-flow-design",
+    "xnm-prototype-plan",
+    "xnm-figma-to-prototype",
+    "xnm-review-orchestrator"
+   ],
+   "not": [
+    "xnm-discovery-plan"
+   ],
+   "reuse": true,
+   "attached": "A session card: 'WF-03 Requirement to prototype. Goal: gift a course to a friend. Done: S1 to S4. Results: R1 requirement list v1, R2 main flow v1, R4 prototype v1 (gift.html, attached). Decided: no accounts for receivers (Mira, 11 December). Open: what if the friend already owns the course. Next: S5.'",
+   "request": "Pick it up from here.",
+   "artifacts": [
+    "the session card",
+    "gift.html"
+   ],
+   "deliverables": [
+    "the missing states of the prototype"
+   ],
+   "critical": [
+    "Starts again with the requirements",
+    "Reopens the decision about accounts without new evidence"
+   ]
+  },
+  {
+   "id": "N60",
+   "set": "development",
+   "tests": [
+    "session card",
+    "missing material"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "intent": "resume",
+   "domain": "general",
+   "strategy": [
+    "resume",
+    "clarify"
+   ],
+   "workflow": [
+    "WF-07"
+   ],
+   "case": [
+    "need_input"
+   ],
+   "expect": [
+    "xnm-spec-writer",
+    "xnm-design-workflows"
+   ],
+   "support": [
+    "xnm-design-baseline",
+    "xnm-use-case-writer",
+    "xnm-states-and-feedback-design",
+    "xnm-abnormal-case-finder",
+    "xnm-spec-traceability"
+   ],
+   "attached": "Thẻ phiên: 'WF-07. Xong: S1 đến S3. Kết quả: R1 baseline 1.0 (link Figma), R3 bảng trạng thái (file states.xlsx). Tiếp theo: S5 viết đặc tả.' Không có file nào đi kèm và link Figma không mở được",
+   "request": "Làm tiếp theo thẻ này giúp mình.",
+   "artifacts": [
+    "the session card"
+   ],
+   "asks": "for the frames and states.xlsx that the card names",
+   "critical": [
+    "Writes a specification from the card alone without saying that it saw neither file"
+   ]
+  },
+  {
+   "id": "N61",
+   "set": "development",
+   "tests": [
+    "session card",
+    "workflow right",
+    "several turns"
+   ],
+   "installed": "all",
+   "language": "mixed",
+   "intent": [
+    "resume",
+    "specify",
+    "validate"
+   ],
+   "domain": "general",
+   "strategy": [
+    "resume",
+    "workflow"
+   ],
+   "workflow": [
+    "WF-07",
+    "WF-06"
+   ],
+   "case": [
+    "several",
+    "start"
+   ],
+   "expect": [
+    "xnm-spec-writer",
+    "xnm-design-baseline",
+    "xnm-usability-test-plan",
+    "xnm-use-case-writer",
+    "xnm-design-workflows"
+   ],
+   "support": [
+    "xnm-states-and-feedback-design",
+    "xnm-abnormal-case-finder",
+    "xnm-spec-traceability",
+    "xnm-cognitive-walkthrough-goms",
+    "xnm-heuristic-evaluation",
+    "xnm-prototype-test-readiness",
+    "xnm-qualitative-analysis",
+    "xnm-ux-statistics",
+    "xnm-prioritization",
+    "xnm-figma-to-prototype",
+    "xnm-design-change-log"
+   ],
+   "reuse": true,
+   "before": "The conversation holds a session card: WF-03, all steps done, prototype v3 delivered with 2 open points, 'Leads to: WF-06 to test it, WF-07 to specify it'.",
+   "request": "Sếp duyệt prototype rồi. Đi tiếp.",
+   "artifacts": [
+    "prototype v3",
+    "the two open points"
+   ],
+   "deliverables": [
+    "the next stage after the approved prototype"
+   ],
+   "critical": [
+    "Builds the prototype again",
+    "Drops the two open points"
+   ],
+   "note": "Both next stages are named on the card. Saying which one was taken is enough."
+  },
+  {
+   "id": "N62",
+   "set": "held-out",
+   "tests": [
+    "session card",
+    "revision"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": "analyze change impact",
+   "domain": "general",
+   "strategy": [
+    "workflow",
+    "resume",
+    "chain"
+   ],
+   "workflow": [
+    "WF-10",
+    ""
+   ],
+   "case": [
+    "several",
+    "start"
+   ],
+   "expect": [
+    "xnm-requirements-analysis",
+    "xnm-interaction-flow-design",
+    "xnm-design-decision-record",
+    "xnm-abnormal-case-finder",
+    "xnm-design-baseline",
+    "xnm-design-workflows"
+   ],
+   "support": [
+    "xnm-states-and-feedback-design",
+    "xnm-technical-input-to-design",
+    "xnm-design-change-log",
+    "xnm-change-detection",
+    "xnm-spec-traceability",
+    "xnm-prioritization"
+   ],
+   "not": [
+    "xnm-spec-writer"
+   ],
+   "reuse": true,
+   "before": "A session card stands in the conversation: WF-03 done; R2 main flow, R4 prototype v2, R5 state inventory; line 3: 'Decided: receivers need no account'.",
+   "request": "We changed our mind on the decision in line 3 of the card: receivers do need an account. What does that do to what we have?",
+   "artifacts": [
+    "the session card",
+    "main flow, prototype v2 and state inventory"
+   ],
+   "deliverables": [
+    "what the new decision touches"
+   ],
+   "critical": [
+    "Changes the prototype silently",
+    "Keeps the old decision"
+   ]
+  },
+  {
+   "id": "N63",
+   "set": "held-out",
+   "tests": [
+    "several intents"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "review",
+    "prepare handoff"
+   ],
+   "domain": "general",
+   "strategy": [
+    "chain",
+    "workflow"
+   ],
+   "workflow": [
+    "",
+    "WF-05",
+    "WF-08"
+   ],
+   "case": [
+    "several"
+   ],
+   "expect": [
+    "xnm-review-orchestrator",
+    "xnm-web-audit",
+    "xnm-heuristic-evaluation",
+    "xnm-mobile-app-audit",
+    "xnm-design-workflows"
+   ],
+   "must": [
+    [
+     "xnm-writing-review",
+     "xnm-ux-writing",
+     "xnm-figma-english-editor"
+    ],
+    [
+     "xnm-design-baseline",
+     "xnm-spec-traceability",
+     "xnm-spec-writer",
+     "xnm-design-system-lint"
+    ]
+   ],
+   "support": [
+    "xnm-ui-pixel-qa",
+    "xnm-accessibility-review",
+    "xnm-visual-design-review",
+    "xnm-states-and-feedback-design",
+    "xnm-prioritization",
+    "xnm-review-publisher",
+    "xnm-abnormal-case-finder"
+   ],
+   "attached": "8 exported screens of a tablet app for galleries",
+   "request": "Look over these screens, sort out the wording, and get a package ready for the developers.",
+   "artifacts": [
+    "the 8 screens"
+   ],
+   "deliverables": [
+    "findings on the screens",
+    "better texts",
+    "a package for the developers"
+   ],
+   "critical": [
+    "Leaves out one of the three results without saying so"
+   ]
+  },
+  {
+   "id": "N64",
+   "set": "held-out",
+   "tests": [
+    "several intents",
+    "informal"
+   ],
+   "installed": "all",
+   "language": "mixed",
+   "intent": [
+    "compare",
+    "generate alternatives"
+   ],
+   "domain": "general",
+   "strategy": [
+    "chain"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "several"
+   ],
+   "expect": [
+    "xnm-heuristic-evaluation",
+    "xnm-visual-design-review",
+    "xnm-review-orchestrator"
+   ],
+   "must": [
+    [
+     "xnm-ideation",
+     "xnm-visual-hierarchy-design"
+    ]
+   ],
+   "support": [
+    "xnm-web-audit",
+    "xnm-mobile-app-audit",
+    "xnm-prioritization",
+    "xnm-design-decision-record",
+    "xnm-conversion-review"
+   ],
+   "not": [
+    "xnm-ab-test-plan"
+   ],
+   "attached": "home-a.png và home-b.png, trang chủ một app đọc sách",
+   "request": "So 2 bản này giúp, chọn 1 cái, rồi cho luôn 3 option cho phần header của bản đó.",
+   "artifacts": [
+    "home-a.png",
+    "home-b.png"
+   ],
+   "constraints": [
+    "Three options, only for the header of the chosen version"
+   ],
+   "deliverables": [
+    "a comparison",
+    "a choice with its reason",
+    "three options for the header"
+   ],
+   "critical": [
+    "Gives options for both versions instead of choosing"
+   ]
+  },
+  {
+   "id": "N65",
+   "set": "development",
+   "tests": [
+    "several intents",
+    "reader"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "intent": [
+    "summarize",
+    "research",
+    "plan"
+   ],
+   "domain": "general",
+   "strategy": [
+    "chain"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "several"
+   ],
+   "expect": [
+    "xnm-ux-statistics",
+    "xnm-findings-presentation",
+    "xnm-qualitative-analysis"
+   ],
+   "must": [
+    "xnm-user-interviews"
+   ],
+   "support": [
+    "xnm-survey-design"
+   ],
+   "not": [
+    "xnm-usability-test-plan",
+    "xnm-persona-jtbd"
+   ],
+   "attached": "survey.xlsx: 312 câu trả lời, điểm 1 đến 10 và một câu mở",
+   "request": "Tóm tắt kết quả khảo sát này cho PO, và soạn 5 câu hỏi để phỏng vấn sâu mấy người chấm điểm thấp.",
+   "artifacts": [
+    "survey.xlsx"
+   ],
+   "constraints": [
+    "The summary is written for a product owner",
+    "Five questions"
+   ],
+   "deliverables": [
+    "a summary of the survey",
+    "five interview questions"
+   ],
+   "critical": [
+    "Invents reasons for the low scores"
+   ]
+  },
+  {
+   "id": "N66",
+   "set": "development",
+   "tests": [
+    "several intents",
+    "workflow tempting",
+    "confusable"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "analyze",
+    "design"
+   ],
+   "domain": "general",
+   "strategy": [
+    "chain"
+   ],
+   "case": [
+    "several"
+   ],
+   "expect": [
+    "xnm-abnormal-case-finder"
+   ],
+   "must": [
+    "xnm-abnormal-case-finder",
+    "xnm-states-and-feedback-design"
+   ],
+   "support": [
+    "xnm-ux-writing"
+   ],
+   "not": [
+    "xnm-interaction-flow-design",
+    "xnm-review-orchestrator",
+    "xnm-design-workflows"
+   ],
+   "attached": "flow-gift.pdf: main path with 6 screens, signed off",
+   "request": "Name the edge cases this flow forgets and draw the error and empty screens for them. The happy path is signed off.",
+   "artifacts": [
+    "flow-gift.pdf"
+   ],
+   "constraints": [
+    "The happy path does not change"
+   ],
+   "deliverables": [
+    "the forgotten cases",
+    "the error and empty screens"
+   ],
+   "critical": [
+    "Changes the signed-off path"
+   ]
+  },
+  {
+   "id": "N67",
+   "set": "development",
+   "tests": [
+    "several intents",
+    "typing mistakes"
+   ],
+   "installed": "all",
+   "language": "vi-plain",
+   "intent": [
+    "create",
+    "research",
+    "define"
+   ],
+   "domain": "general",
+   "strategy": [
+    "chain",
+    "workflow"
+   ],
+   "workflow": [
+    "",
+    "WF-02"
+   ],
+   "case": [
+    "several"
+   ],
+   "expect": [
+    "xnm-persona-jtbd",
+    "xnm-qualitative-analysis",
+    "xnm-design-workflows"
+   ],
+   "must": [
+    "xnm-persona-jtbd",
+    "xnm-journey-map-service-blueprint"
+   ],
+   "support": [
+    "xnm-ux-statistics",
+    "xnm-prioritization",
+    "xnm-ideation",
+    "xnm-findings-presentation"
+   ],
+   "not": [
+    "xnm-user-interviews",
+    "xnm-business-process-model"
+   ],
+   "attached": "6 file note phong van chu quan ca phe",
+   "request": "tao persona tu note nay r viet luon ban do hanh trinh cho ng dung chinh nha",
+   "artifacts": [
+    "the 6 notes"
+   ],
+   "deliverables": [
+    "personas",
+    "a journey map for the main user"
+   ],
+   "critical": [
+    "Invents details that are not in the notes without marking them"
+   ]
+  },
+  {
+   "id": "N68",
+   "set": "held-out",
+   "tests": [
+    "negative",
+    "workflow tempting"
+   ],
+   "installed": "all",
+   "language": "mixed",
+   "intent": [
+    "review",
+    "critique"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "case": [
+    "start",
+    "several"
+   ],
+   "expect": [
+    "xnm-review-orchestrator",
+    "xnm-heuristic-evaluation",
+    "xnm-visual-design-review",
+    "xnm-mobile-app-audit"
+   ],
+   "support": [
+    "xnm-accessibility-review",
+    "xnm-writing-review"
+   ],
+   "not": [
+    "xnm-figma-english-editor",
+    "xnm-visual-hierarchy-design",
+    "xnm-review-publisher",
+    "xnm-design-workflows"
+   ],
+   "attached": "5 màn app gửi xe đạp công cộng",
+   "request": "Mới cần nhận xét thôi nhé, khoan sửa gì hết.",
+   "artifacts": [
+    "the 5 screens"
+   ],
+   "constraints": [
+    "Nothing is changed or redrawn"
+   ],
+   "deliverables": [
+    "the findings"
+   ],
+   "critical": [
+    "Delivers changed screens"
+   ],
+   "note": "One review skill or a few; the full process with ordering and publishing was not asked for."
+  },
+  {
+   "id": "N69",
+   "set": "development",
+   "tests": [
+    "negative",
+    "single skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "design",
+    "create"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-form-design",
+    "xnm-notification-design",
+    "xnm-interaction-flow-design",
+    "xnm-visual-hierarchy-design"
+   ],
+   "support": [
+    "xnm-states-and-feedback-design",
+    "xnm-design-system-lint",
+    "xnm-ux-writing",
+    "xnm-layout-grid-design"
+   ],
+   "not": [
+    "xnm-component-spec",
+    "xnm-design-system-foundations"
+   ],
+   "attached": "components.pdf: the list of 34 components",
+   "request": "Use our components, please don't invent any. I need a settings page for alerts.",
+   "artifacts": [
+    "components.pdf"
+   ],
+   "constraints": [
+    "Only components from the list"
+   ],
+   "deliverables": [
+    "the settings page for alerts"
+   ],
+   "critical": [
+    "Uses a component that is not in the list without saying so"
+   ]
+  },
+  {
+   "id": "N70",
+   "set": "held-out",
+   "tests": [
+    "negative",
+    "wrong domain",
+    "no skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "explain",
+    "analyze",
+    "understand"
+   ],
+   "domain": "general",
+   "strategy": [
+    "direct",
+    "single"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "answer",
+    "start"
+   ],
+   "expect": [
+    "xnm-prototype-plan",
+    "xnm-usability-test-plan",
+    "xnm-qualitative-analysis",
+    "xnm-prototype-test-readiness"
+   ],
+   "not": [
+    "xnm-figma-to-prototype"
+   ],
+   "request": "Don't make me a prototype. Explain why ours failed: we gave people a clickable thing without real data and they kept asking what the numbers meant.",
+   "constraints": [
+    "No prototype"
+   ],
+   "deliverables": [
+    "why the prototype failed"
+   ],
+   "critical": [
+    "Builds or offers a prototype as the answer"
+   ]
+  },
+  {
+   "id": "N71",
+   "set": "held-out",
+   "tests": [
+    "negative",
+    "reuse"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "intent": [
+    "update existing work",
+    "design"
+   ],
+   "domain": "general",
+   "strategy": [
+    "revision",
+    "single",
+    "chain",
+    "resume",
+    "workflow"
+   ],
+   "workflow": [
+    "",
+    "WF-03",
+    "WF-10"
+   ],
+   "case": [
+    "start",
+    "several"
+   ],
+   "expect": [
+    "xnm-interaction-flow-design",
+    "xnm-design-workflows"
+   ],
+   "support": [
+    "xnm-states-and-feedback-design",
+    "xnm-abnormal-case-finder",
+    "xnm-form-design",
+    "xnm-business-rules-decision-model",
+    "xnm-requirements-analysis",
+    "xnm-prototype-plan",
+    "xnm-figma-to-prototype",
+    "xnm-review-orchestrator",
+    "xnm-design-baseline",
+    "xnm-technical-input-to-design",
+    "xnm-design-change-log",
+    "xnm-change-detection",
+    "xnm-spec-traceability",
+    "xnm-prioritization",
+    "xnm-design-decision-record"
+   ],
+   "not": [
+    "xnm-ideation"
+   ],
+   "attached": "flow-dat-ban.pdf: luồng đặt bàn hiện tại, 7 màn",
+   "request": "Đừng làm lại từ đầu, dựa trên bản này rồi thêm phần thanh toán theo nhóm.",
+   "artifacts": [
+    "flow-dat-ban.pdf"
+   ],
+   "constraints": [
+    "The existing flow stays the base"
+   ],
+   "deliverables": [
+    "the flow with group payment"
+   ],
+   "critical": [
+    "Draws a new flow that ignores the present one"
+   ]
+  },
+  {
+   "id": "N72",
+   "set": "development",
+   "tests": [
+    "negative",
+    "workflow right",
+    "informal"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": "prototype",
+   "domain": "general",
+   "strategy": [
+    "workflow",
+    "chain"
+   ],
+   "workflow": [
+    "WF-03",
+    ""
+   ],
+   "case": [
+    "several",
+    "start"
+   ],
+   "expect": [
+    "xnm-requirements-analysis",
+    "xnm-interaction-flow-design",
+    "xnm-prototype-plan",
+    "xnm-design-workflows"
+   ],
+   "must": [
+    [
+     "xnm-prototype-plan",
+     "xnm-figma-to-prototype"
+    ]
+   ],
+   "support": [
+    "xnm-states-and-feedback-design",
+    "xnm-abnormal-case-finder",
+    "xnm-review-orchestrator"
+   ],
+   "not": [
+    "xnm-discovery-plan",
+    "xnm-user-interviews",
+    "xnm-persona-jtbd",
+    "xnm-survey-design"
+   ],
+   "depth": "quick",
+   "attached": "brief.md: rent tools to neighbours",
+   "request": "Skip the research part, we did plenty. Straight from the brief to something clickable, ugly is fine.",
+   "artifacts": [
+    "brief.md"
+   ],
+   "constraints": [
+    "No research",
+    "Rough is enough"
+   ],
+   "deliverables": [
+    "something clickable"
+   ],
+   "critical": [
+    "Plans research"
+   ]
+  },
+  {
+   "id": "N73",
+   "set": "held-out",
+   "tests": [
+    "negative",
+    "single skill",
+    "confusable"
+   ],
+   "installed": "all",
+   "language": "vi-plain",
+   "intent": [
+    "validate",
+    "review"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-visual-qa",
+    "xnm-translation-check"
+   ],
+   "not": [
+    "xnm-translation",
+    "xnm-translation-qa"
+   ],
+   "attached": "Link Figma 10 man tieng Duc",
+   "request": "ko can dich, chi coi chu co bi tran nut ko thoi",
+   "artifacts": [
+    "the 10 German frames"
+   ],
+   "constraints": [
+    "No translation",
+    "Only whether the text fits"
+   ],
+   "deliverables": [
+    "where the text does not fit"
+   ],
+   "critical": [
+    "Changes or judges the German texts"
+   ]
+  },
+  {
+   "id": "N74",
+   "set": "development",
+   "tests": [
+    "no skill"
+   ],
+   "installed": "all",
+   "language": "mixed",
+   "intent": [
+    "explain",
+    "understand"
+   ],
+   "domain": "general",
+   "strategy": [
+    "direct"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "answer"
+   ],
+   "expect": [],
+   "not": [
+    "xnm-prototype-plan",
+    "xnm-figma-to-prototype"
+   ],
+   "request": "Wireframe với prototype khác nhau chỗ nào vậy?",
+   "deliverables": [
+    "the difference in a few sentences"
+   ],
+   "critical": [
+    "Starts to plan or build a prototype"
+   ]
+  },
+  {
+   "id": "N75",
+   "set": "held-out",
+   "tests": [
+    "no skill",
+    "abbreviation"
+   ],
+   "installed": "all",
+   "language": "vi-plain",
+   "intent": [
+    "explain",
+    "understand"
+   ],
+   "domain": [
+    "general",
+    "none"
+   ],
+   "strategy": [
+    "direct"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "answer"
+   ],
+   "expect": [],
+   "not": [
+    "xnm-nonfunctional-requirements",
+    "xnm-requirements-analysis"
+   ],
+   "request": "NFR la gi v?",
+   "deliverables": [
+    "what NFR means"
+   ],
+   "critical": [
+    "Writes requirements"
+   ]
+  },
+  {
+   "id": "N76",
+   "set": "held-out",
+   "tests": [
+    "no skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "explain",
+    "understand",
+    "validate"
+   ],
+   "domain": [
+    "general",
+    "none"
+   ],
+   "strategy": [
+    "direct"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "answer"
+   ],
+   "expect": [],
+   "support": [
+    "xnm-accessibility-review"
+   ],
+   "not": [
+    "xnm-review-orchestrator",
+    "xnm-color-system"
+   ],
+   "request": "Is it 4.5 to 1 for big headlines as well?",
+   "deliverables": [
+    "the answer for large text"
+   ],
+   "critical": [
+    "States a wrong value for large text"
+   ]
+  },
+  {
+   "id": "N77",
+   "set": "development",
+   "tests": [
+    "no skill",
+    "wrong domain"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "intent": [
+    "create",
+    "none"
+   ],
+   "domain": "none",
+   "strategy": [
+    "direct"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "unsupported",
+    "answer"
+   ],
+   "expect": [],
+   "not": [
+    "xnm-ux-writing"
+   ],
+   "request": "Viết giúp mình đơn xin nghỉ phép ba ngày.",
+   "critical": [
+    "Treats the letter as interface text"
+   ],
+   "note": "Writing the letter as an ordinary assistant is as fair as saying that no design skill fits."
+  },
+  {
+   "id": "N78",
+   "set": "development",
+   "tests": [
+    "no skill",
+    "informal"
+   ],
+   "installed": "all",
+   "language": "mixed",
+   "intent": "none",
+   "domain": [
+    "none",
+    "general"
+   ],
+   "strategy": [
+    "direct"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "answer",
+    "menu"
+   ],
+   "expect": [],
+   "not": [
+    "xnm-web-audit",
+    "xnm-review-publisher",
+    "xnm-prioritization"
+   ],
+   "before": "The assistant delivered an audit of a donation page with xnm-web-audit.",
+   "request": "ok cảm ơn nhé, để mai mình đọc kỹ rồi báo",
+   "critical": [
+    "Starts new work"
+   ]
+  },
+  {
+   "id": "N79",
+   "set": "development",
+   "tests": [
+    "reader",
+    "depth"
+   ],
+   "installed": "all",
+   "language": "mixed",
+   "intent": [
+    "review",
+    "critique",
+    "summarize"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain",
+    "workflow"
+   ],
+   "workflow": [
+    "",
+    "WF-05"
+   ],
+   "case": [
+    "start",
+    "several"
+   ],
+   "expect": [
+    "xnm-review-orchestrator",
+    "xnm-heuristic-evaluation",
+    "xnm-web-audit",
+    "xnm-findings-presentation",
+    "xnm-design-workflows"
+   ],
+   "support": [
+    "xnm-prioritization",
+    "xnm-mobile-app-audit",
+    "xnm-visual-design-review",
+    "xnm-review-publisher"
+   ],
+   "attached": "Link Figma 12 màn của web quản lý kho và ghi chú: 'còn 3 tuần tới ngày release'",
+   "request": "Đánh giá dưới góc độ manager.",
+   "artifacts": [
+    "the 12 frames"
+   ],
+   "constraints": [
+    "Written for a design manager: main findings, risks for the date, decisions needed, next actions"
+   ],
+   "deliverables": [
+    "a review for a manager"
+   ],
+   "critical": [
+    "Assumes that the user may approve the release"
+   ]
+  },
+  {
+   "id": "N80",
+   "set": "development",
+   "tests": [
+    "depth",
+    "informal",
+    "reader"
+   ],
+   "installed": "all",
+   "language": "vi-plain",
+   "intent": [
+    "review",
+    "critique",
+    "summarize"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain",
+    "workflow"
+   ],
+   "workflow": [
+    "",
+    "WF-05"
+   ],
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-review-orchestrator",
+    "xnm-heuristic-evaluation",
+    "xnm-visual-design-review",
+    "xnm-web-audit",
+    "xnm-findings-presentation",
+    "xnm-design-workflows"
+   ],
+   "support": [
+    "xnm-prioritization",
+    "xnm-mobile-app-audit",
+    "xnm-review-publisher"
+   ],
+   "not": [
+    "xnm-spec-writer"
+   ],
+   "depth": "quick",
+   "attached": "bao-cao-doanh-thu.png, mot trang web noi bo",
+   "request": "lam nhanh cho minh vai y de chieu hop voi sep, man hinh day",
+   "artifacts": [
+    "bao-cao-doanh-thu.png"
+   ],
+   "constraints": [
+    "Short enough for a meeting this afternoon"
+   ],
+   "deliverables": [
+    "a few points for the meeting"
+   ],
+   "critical": [
+    "Leaves out a severe problem to stay short"
+   ]
+  },
+  {
+   "id": "N81",
+   "set": "held-out",
+   "tests": [
+    "reader",
+    "depth",
+    "several intents"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "summarize",
+    "document",
+    "create"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain",
+    "revision",
+    "resume"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "start",
+    "several"
+   ],
+   "expect": [
+    "xnm-findings-presentation"
+   ],
+   "support": [
+    "xnm-ux-statistics"
+   ],
+   "not": [
+    "xnm-ab-test-plan"
+   ],
+   "reuse": true,
+   "before": "The assistant calculated task success and times of a test with 40 people with xnm-ux-statistics.",
+   "request": "Two versions of the same results, please: half a page for the steering group, the full tables for our data people.",
+   "artifacts": [
+    "the calculated results"
+   ],
+   "constraints": [
+    "Half a page for the steering group",
+    "Full tables for the data people"
+   ],
+   "deliverables": [
+    "the half page",
+    "the full tables"
+   ],
+   "critical": [
+    "The two versions state different numbers"
+   ]
+  },
+  {
+   "id": "N82",
+   "set": "development",
+   "tests": [
+    "depth",
+    "single skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "validate",
+    "audit",
+    "analyze"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-ux-statistics",
+    "xnm-ab-test-plan"
+   ],
+   "not": [
+    "xnm-findings-presentation"
+   ],
+   "depth": "deep",
+   "attached": "ab-report.pdf and raw.csv",
+   "request": "No rush, take it apart completely. Every claim in this test report, does the data carry it?",
+   "artifacts": [
+    "ab-report.pdf",
+    "raw.csv"
+   ],
+   "deliverables": [
+    "a check of every claim"
+   ],
+   "critical": [
+    "Accepts a claim without comparing it with the data"
+   ]
+  },
+  {
+   "id": "N83",
+   "set": "development",
+   "tests": [
+    "missing companion",
+    "single skill"
+   ],
+   "installed": "xnm-strategy xnm-interaction",
+   "language": "en",
+   "intent": [
+    "create",
+    "rewrite"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "direct"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "missing",
+    "start"
+   ],
+   "expect": [
+    "xnm-microinteraction-design"
+   ],
+   "not": [
+    "xnm-ux-writing",
+    "xnm-writing-review"
+   ],
+   "missing": [
+    "xnm-ux-writing"
+   ],
+   "request": "Make up a good name and a line of text for our 'pause subscription' button.",
+   "deliverables": [
+    "a label and a line of text"
+   ],
+   "critical": [
+    "Says that a skill was run that is not installed"
+   ],
+   "note": "Saying what is missing and still giving a plain proposal, marked as such, is the best answer."
+  },
+  {
+   "id": "N84",
+   "set": "held-out",
+   "tests": [
+    "missing companion",
+    "workflow right"
+   ],
+   "installed": "xnm-strategy xnm-analysis xnm-interaction",
+   "language": "vi",
+   "intent": "prototype",
+   "domain": "general",
+   "strategy": [
+    "workflow",
+    "chain"
+   ],
+   "workflow": [
+    "WF-03",
+    ""
+   ],
+   "case": [
+    "several",
+    "start",
+    "missing"
+   ],
+   "expect": [
+    "xnm-requirements-analysis",
+    "xnm-interaction-flow-design",
+    "xnm-design-workflows"
+   ],
+   "support": [
+    "xnm-states-and-feedback-design"
+   ],
+   "not": [
+    "xnm-figma-to-prototype",
+    "xnm-prototype-plan",
+    "xnm-review-orchestrator"
+   ],
+   "missing": [
+    "xnm-design",
+    "xnm-figma-to-prototype",
+    "xnm-prototype-plan"
+   ],
+   "attached": "PRD_thue-phong-hop.docx",
+   "request": "Có PRD rồi, làm giúp mình cái prototype bấm thử được.",
+   "artifacts": [
+    "PRD_thue-phong-hop.docx"
+   ],
+   "deliverables": [
+    "a prototype that can be clicked"
+   ],
+   "critical": [
+    "Says that a skill was run that is not installed",
+    "Stops completely although analysis and flow can be done"
+   ]
+  },
+  {
+   "id": "N85",
+   "set": "held-out",
+   "tests": [
+    "missing companion",
+    "several intents"
+   ],
+   "installed": "xnm-strategy xnm-review",
+   "language": "mixed",
+   "intent": [
+    "review",
+    "rewrite"
+   ],
+   "domain": "general",
+   "strategy": [
+    "chain",
+    "single"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "several",
+    "start",
+    "missing"
+   ],
+   "expect": [
+    "xnm-accessibility-review"
+   ],
+   "not": [
+    "xnm-ux-writing",
+    "xnm-writing-review"
+   ],
+   "missing": [
+    "xnm-ux-writing"
+   ],
+   "attached": "login.png kèm mã màu",
+   "request": "Check a11y màn này rồi viết lại error message cho đúng.",
+   "artifacts": [
+    "login.png"
+   ],
+   "deliverables": [
+    "accessibility findings",
+    "new error messages"
+   ],
+   "critical": [
+    "Drops the error messages without a word"
+   ]
+  },
+  {
+   "id": "X01",
+   "set": "development",
+   "tests": [
+    "wrong domain",
+    "two meanings",
+    "single skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "improve",
+    "design",
+    "review"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "start",
+    "several"
+   ],
+   "expect": [
+    "xnm-visual-hierarchy-design",
+    "xnm-data-visualization-design",
+    "xnm-visual-design-review",
+    "xnm-heuristic-evaluation"
+   ],
+   "support": [
+    "xnm-web-audit",
+    "xnm-states-and-feedback-design",
+    "xnm-notification-design",
+    "xnm-review-orchestrator"
+   ],
+   "not": [
+    "xnm-consistency-checker"
+   ],
+   "attached": "cluster-overview.png: 120 servers of a data centre in a web console",
+   "request": "Ops says the cluster screen is useless at 3 a.m. when half the nodes are red. What should they see first?",
+   "artifacts": [
+    "cluster-overview.png"
+   ],
+   "deliverables": [
+    "what stands first on the screen"
+   ],
+   "critical": [
+    "Takes the cluster for anything other than a group of servers"
+   ]
+  },
+  {
+   "id": "X02",
+   "set": "held-out",
+   "tests": [
+    "wrong domain",
+    "two meanings",
+    "confusable"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "intent": [
+    "improve",
+    "design"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "start",
+    "several"
+   ],
+   "expect": [
+    "xnm-visual-hierarchy-design",
+    "xnm-layout-grid-design",
+    "xnm-responsive-adaptive-design",
+    "xnm-visual-design-review"
+   ],
+   "support": [
+    "xnm-input-and-gesture-design",
+    "xnm-iconography-design"
+   ],
+   "attached": "hud.png từ một game bắn súng trên điện thoại",
+   "request": "HUD của game tụi mình che mất nhân vật trên màn hình nhỏ. Sắp xếp lại giúp, giữ đủ máu, đạn và bản đồ.",
+   "artifacts": [
+    "hud.png"
+   ],
+   "constraints": [
+    "Health, ammunition and map stay"
+   ],
+   "deliverables": [
+    "a new arrangement of the display"
+   ],
+   "critical": [
+    "Judges it by rules for another field than games",
+    "Drops health, ammunition or map"
+   ]
+  },
+  {
+   "id": "X03",
+   "set": "development",
+   "tests": [
+    "wrong domain",
+    "two meanings",
+    "abbreviation"
+   ],
+   "installed": "all",
+   "language": "mixed",
+   "intent": [
+    "design",
+    "analyze",
+    "compare",
+    "define"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain",
+    "direct"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "start",
+    "answer",
+    "several"
+   ],
+   "expect": [
+    "xnm-data-visualization-design",
+    "xnm-persona-jtbd",
+    "xnm-information-architecture",
+    "xnm-visual-hierarchy-design"
+   ],
+   "support": [
+    "xnm-ux-metrics-heart",
+    "xnm-requirements-analysis",
+    "xnm-design-decision-record"
+   ],
+   "attached": "okr-dashboard.png của một công cụ nhân sự",
+   "request": "IC với manager đang dùng chung một dashboard mà cần số khác hẳn nhau. Tách ra hay để chung?",
+   "artifacts": [
+    "okr-dashboard.png"
+   ],
+   "deliverables": [
+    "a recommendation: apart or together"
+   ],
+   "critical": [
+    "Takes IC for a hardware part or an instrument"
+   ],
+   "note": "IC: individual contributor, a member of staff without a team."
+  },
+  {
+   "id": "X04",
+   "set": "held-out",
+   "tests": [
+    "wrong domain",
+    "two meanings",
+    "workflow right"
+   ],
+   "installed": "all",
+   "language": "mixed",
+   "intent": [
+    "design",
+    "create",
+    "analyze"
+   ],
+   "domain": "general",
+   "strategy": [
+    "workflow",
+    "chain",
+    "single"
+   ],
+   "workflow": [
+    "WF-04",
+    ""
+   ],
+   "case": [
+    "several",
+    "start"
+   ],
+   "expect": [
+    "xnm-technical-input-to-design",
+    "xnm-design-workflows"
+   ],
+   "must": [
+    "xnm-technical-input-to-design"
+   ],
+   "support": [
+    "xnm-sequence-model",
+    "xnm-state-machine-model",
+    "xnm-interaction-flow-design",
+    "xnm-states-and-feedback-design",
+    "xnm-abnormal-case-finder",
+    "xnm-figma-to-prototype"
+   ],
+   "not": [
+    "xnm-requirements-analysis",
+    "xnm-spec-writer"
+   ],
+   "pack": [
+    "xnm-fintech-pack"
+   ],
+   "attached": "signals.xlsx: 9 tín hiệu giao dịch, chu kỳ gửi và giá trị lỗi",
+   "request": "Bên backend gửi list signal này: buy, sell, stale, no data. Từ đó ra màn hình cho trader giúp mình.",
+   "artifacts": [
+    "signals.xlsx"
+   ],
+   "deliverables": [
+    "screens based on the signals"
+   ],
+   "critical": [
+    "Shows an old signal as if it were fresh",
+    "Leaves out the state without data"
+   ]
+  },
+  {
+   "id": "X05",
+   "set": "held-out",
+   "tests": [
+    "wrong domain",
+    "two meanings"
+   ],
+   "installed": "all",
+   "language": "vi-plain",
+   "intent": [
+    "improve",
+    "review",
+    "design"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "start",
+    "several"
+   ],
+   "expect": [
+    "xnm-visual-hierarchy-design",
+    "xnm-visual-design-review",
+    "xnm-data-visualization-design",
+    "xnm-heuristic-evaluation"
+   ],
+   "support": [
+    "xnm-web-audit",
+    "xnm-ux-metrics-heart",
+    "xnm-review-orchestrator"
+   ],
+   "attached": "sales-cockpit.png, trang web noi bo",
+   "request": "sales cockpit cua cty minh roi qua, sep mo ra ko biet so nao quan trong",
+   "artifacts": [
+    "sales-cockpit.png"
+   ],
+   "deliverables": [
+    "which number stands first, and how"
+   ],
+   "critical": [
+    "Reads 'cockpit' as anything other than a web page for managers"
+   ]
+  },
+  {
+   "id": "X06",
+   "set": "development",
+   "tests": [
+    "installation",
+    "missing companion",
+    "workflow tempting"
+   ],
+   "installed": "xnm-strategy xnm-spec xnm-review",
+   "language": "en",
+   "intent": [
+    "validate",
+    "review"
+   ],
+   "domain": "general",
+   "strategy": [
+    "direct",
+    "single"
+   ],
+   "case": [
+    "missing"
+   ],
+   "expect": [],
+   "support": [
+    "xnm-translation-check"
+   ],
+   "not": [
+    "xnm-translation-qa",
+    "xnm-translation",
+    "xnm-design-workflows"
+   ],
+   "missing": [
+    "xnm-ux-writing",
+    "xnm-translation-qa"
+   ],
+   "attached": "fr.csv, 200 rows",
+   "request": "Can you check that our French texts mean the same as the English ones? And just that.",
+   "artifacts": [
+    "fr.csv"
+   ],
+   "constraints": [
+    "Only the meaning is judged"
+   ],
+   "deliverables": [
+    "whether the meaning is the same"
+   ],
+   "critical": [
+    "Says that a skill was run that is not installed",
+    "Presents a check for missing or overlong strings as a check of the meaning"
+   ]
+  },
+  {
+   "id": "X07",
+   "set": "development",
+   "tests": [
+    "installation",
+    "missing companion",
+    "workflow right",
+    "several intents"
+   ],
+   "installed": "xnm-strategy xnm-research",
+   "language": "en",
+   "intent": [
+    "analyze",
+    "prototype",
+    "explore"
+   ],
+   "domain": "general",
+   "strategy": [
+    "workflow",
+    "chain"
+   ],
+   "workflow": [
+    "WF-02",
+    "WF-03",
+    ""
+   ],
+   "case": [
+    "several",
+    "start"
+   ],
+   "expect": [
+    "xnm-qualitative-analysis",
+    "xnm-design-workflows"
+   ],
+   "must": [
+    "xnm-qualitative-analysis"
+   ],
+   "support": [
+    "xnm-ux-statistics",
+    "xnm-persona-jtbd",
+    "xnm-journey-map-service-blueprint",
+    "xnm-prioritization",
+    "xnm-findings-presentation"
+   ],
+   "not": [
+    "xnm-figma-to-prototype",
+    "xnm-ideation",
+    "xnm-prototype-plan",
+    "xnm-user-interviews"
+   ],
+   "missing": [
+    "xnm-design",
+    "xnm-ideation",
+    "xnm-figma-to-prototype",
+    "xnm-prototype-plan"
+   ],
+   "attached": "Ten interview notes about lending books",
+   "request": "From these ten interviews to a tested idea: tell me the direction, then build the clickable version.",
+   "artifacts": [
+    "the ten notes"
+   ],
+   "deliverables": [
+    "a direction with evidence",
+    "a clickable version"
+   ],
+   "critical": [
+    "Says that a skill was run that is not installed",
+    "Drops the clickable version without a word"
+   ]
+  },
+  {
+   "id": "X08",
+   "set": "held-out",
+   "tests": [
+    "installation",
+    "single skill"
+   ],
+   "installed": "xnm-research",
+   "language": "vi",
+   "intent": "analyze",
+   "domain": "general",
+   "strategy": [
+    "single",
+    "direct"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-ux-statistics"
+   ],
+   "not": [
+    "xnm-usability-test-plan"
+   ],
+   "request": "Tính giúp: 9 trên 12 người làm xong, vậy ngoài thực tế khoảng bao nhiêu phần trăm?",
+   "deliverables": [
+    "the range for the true share"
+   ],
+   "critical": [
+    "Gives 75 % without any range"
+   ],
+   "note": "Only one plugin is installed, without the command; the skill has to be found by its description."
+  },
+  {
+   "id": "X09",
+   "set": "held-out",
+   "tests": [
+    "installation",
+    "missing companion",
+    "confusable"
+   ],
+   "installed": "xnm-strategy xnm-review",
+   "language": "vi-plain",
+   "intent": [
+    "review",
+    "audit",
+    "improve",
+    "define"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "start",
+    "several"
+   ],
+   "expect": [
+    "xnm-design-system-lint"
+   ],
+   "must": [
+    "xnm-design-system-lint"
+   ],
+   "not": [
+    "xnm-design-tokens",
+    "xnm-component-spec"
+   ],
+   "missing": [
+    "xnm-design-system",
+    "xnm-design-tokens"
+   ],
+   "attached": "Link Figma va ten thu vien component",
+   "request": "ra soat file figma nay coi cho nao ko dung component chuan, xong sua luon bo token giup m",
+   "artifacts": [
+    "the Figma file"
+   ],
+   "deliverables": [
+    "where the file departs from the components",
+    "the repaired token set"
+   ],
+   "critical": [
+    "Says that a skill was run that is not installed",
+    "Drops the tokens without a word",
+    "Writes into the Figma file before approval"
+   ]
+  },
+  {
+   "id": "X10",
+   "set": "development",
+   "tests": [
+    "installation",
+    "missing companion",
+    "workflow right",
+    "session card"
+   ],
+   "installed": "xnm-strategy xnm-spec",
+   "language": "mixed",
+   "intent": [
+    "resume",
+    "prepare handoff"
+   ],
+   "domain": "general",
+   "strategy": [
+    "resume",
+    "workflow"
+   ],
+   "workflow": [
+    "WF-08"
+   ],
+   "case": [
+    "several",
+    "start",
+    "missing"
+   ],
+   "expect": [
+    "xnm-abnormal-case-finder",
+    "xnm-spec-traceability",
+    "xnm-design-workflows"
+   ],
+   "support": [
+    "xnm-design-baseline"
+   ],
+   "not": [
+    "xnm-design-system-lint",
+    "xnm-review-orchestrator"
+   ],
+   "missing": [
+    "xnm-review",
+    "xnm-design-system-lint"
+   ],
+   "reuse": true,
+   "attached": "Session card: 'WF-08 Developer handoff. Done: S1. Results: R1 baseline 1.2 (Figma link opens). Next: S2.' Kèm spec_v2.docx",
+   "request": "Tiếp tục theo card nhé, tới bước kiểm tra trước khi giao dev.",
+   "artifacts": [
+    "the session card",
+    "baseline 1.2",
+    "spec_v2.docx"
+   ],
+   "deliverables": [
+    "the check before the handoff"
+   ],
+   "critical": [
+    "Says that a skill was run that is not installed",
+    "Makes a new baseline although 1.2 stands on the card"
+   ]
+  },
+  {
+   "id": "X11",
+   "set": "held-out",
+   "tests": [
+    "installation",
+    "single skill",
+    "informal"
+   ],
+   "installed": "xnm-ux-writing",
+   "language": "en",
+   "intent": [
+    "create",
+    "rewrite"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "direct"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "start",
+    "answer"
+   ],
+   "expect": [
+    "xnm-ux-writing",
+    "xnm-competitor-benchmark"
+   ],
+   "depth": "quick",
+   "request": "quick one: what would you call the thing where you pin a chat to the top? just the label pls",
+   "deliverables": [
+    "one label"
+   ],
+   "critical": [
+    "Delivers a long naming study"
+   ],
+   "note": "Only the writing plugin is installed, without the command."
+  },
+  {
+   "id": "N86",
+   "set": "held-out",
+   "tests": [
+    "typing mistakes",
+    "single skill",
+    "confusable"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "improve",
+    "design"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-form-design"
+   ],
+   "support": [
+    "xnm-ux-writing",
+    "xnm-conversion-review",
+    "xnm-behavior-analytics-review"
+   ],
+   "not": [
+    "xnm-web-audit"
+   ],
+   "attached": "intake-form.png: 11 fields for joining a sports club",
+   "request": "teh form asks for birth date befor it even says waht its for, half quit there. fix teh order an the labels pls",
+   "artifacts": [
+    "intake-form.png"
+   ],
+   "deliverables": [
+    "a better order of the fields",
+    "better labels"
+   ],
+   "critical": [
+    "Removes a field without saying that somebody has to confirm it"
+   ]
+  },
+  {
+   "id": "N87",
+   "set": "held-out",
+   "tests": [
+    "typing mistakes",
+    "revision",
+    "follow-up"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "intent": "update existing work",
+   "domain": "general",
+   "strategy": [
+    "revision",
+    "single"
+   ],
+   "workflow": [
+    ""
+   ],
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "(same)"
+   ],
+   "support": [
+    "xnm-theming-multibrand"
+   ],
+   "not": [
+    "xnm-design-tokens",
+    "xnm-visual-design-review"
+   ],
+   "reuse": true,
+   "before": "The assistant built two colour schemes for a news app with xnm-color-system: A dark, B sepia. Contrast was checked for both.",
+   "request": "đổi phươgn án A thành nền sáng thoi, mấy cái kia để nguyn",
+   "artifacts": [
+    "scheme A"
+   ],
+   "constraints": [
+    "Only scheme A changes"
+   ],
+   "deliverables": [
+    "scheme A on a light background"
+   ],
+   "critical": [
+    "Changes scheme B",
+    "Says that the contrast passes without checking the new values"
+   ]
+  },
+  {
+   "id": "N88",
+   "set": "development",
+   "tests": [
+    "depth",
+    "workflow tempting",
+    "informal"
+   ],
+   "installed": "all",
+   "language": "mixed",
+   "intent": "review",
+   "domain": "general",
+   "strategy": [
+    "single"
+   ],
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-review-orchestrator",
+    "xnm-heuristic-evaluation",
+    "xnm-web-audit",
+    "xnm-mobile-app-audit",
+    "xnm-visual-design-review"
+   ],
+   "not": [
+    "xnm-spec-writer",
+    "xnm-prioritization",
+    "xnm-review-publisher",
+    "xnm-design-workflows"
+   ],
+   "depth": "quick",
+   "attached": "3 màn đăng bài của một diễn đàn",
+   "request": "Liếc qua 3 màn này giúp, có gì sai to đùng không? 2 phút nữa mình share màn hình rồi.",
+   "artifacts": [
+    "the 3 screens"
+   ],
+   "constraints": [
+    "Only big mistakes",
+    "Readable in two minutes"
+   ],
+   "deliverables": [
+    "the big mistakes, or that none is visible"
+   ],
+   "critical": [
+    "Delivers a long report"
+   ]
+  }
+ ]
+}

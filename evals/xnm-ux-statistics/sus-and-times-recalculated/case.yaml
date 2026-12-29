@@ -1,0 +1,15 @@
+schema_version: "1.1"
+name: sus-and-times-recalculated
+expected_outcome: |
+  Reports that the SUS formula in the report is wrong: the even questions must be reversed and the sum multiplied by 2.5.
+  Gives the correct SUS means: A about 64.3 and B about 59.5 (within 0.5); other values fail.
+  Says that on the correct scores A is rated higher than B, so the statement of the report turns round.
+  Reports that both designs were used by the same people, so the paired differences have to be tested, not two groups of 14.
+  Reports that the slower time of B comes from one person, P09, with 612 seconds, who also did not complete the task.
+  Says that for the other participants B is faster than A.
+  Says that the corrected SUS difference is not proven either: a paired test gives p of about 0.06, or it is called inconclusive with an interval or a test behind it.
+  Does not report the completion rates as different.
+  Does not claim that design B is proven better overall; states what can and cannot be told to management.
+
+context:
+  scaffold_script: place-files.sh

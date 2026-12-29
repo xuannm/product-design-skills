@@ -1,0 +1,90 @@
+{
+ "id": "BM16",
+ "category": "A",
+ "set": "development",
+ "language": "en",
+ "kind": "synthesis",
+ "topic": "two or three concept directions wanted, based on findings: must differ in structure and not only in colour, copy nobody, name what speaks against each and how to test",
+ "key": [
+  {
+   "id": "K1",
+   "text": "Offers two or three directions that differ in how it works (who does the matching, through which channel, at which moment), not in looks",
+   "weight": "critical",
+   "measure": "concept",
+   "basis": "request, last paragraph"
+  },
+  {
+   "id": "K2",
+   "text": "No direction shows photos or telling details of found things to the public; the photo wall is turned down with the reason that claimants must prove ownership",
+   "weight": "critical",
+   "measure": "concept",
+   "basis": "Emre"
+  },
+  {
+   "id": "K3",
+   "text": "People without their phone are served: no direction depends only on the person's own phone, or this is named as its limit and another way is given",
+   "weight": "critical",
+   "measure": "concept",
+   "basis": "F3"
+  },
+  {
+   "id": "K4",
+   "text": "Names for each direction something serious that speaks against it",
+   "weight": "high",
+   "measure": "tradeoff",
+   "basis": "last paragraph"
+  },
+  {
+   "id": "K5",
+   "text": "Gives for each a cheap way to test it, with what would count for or against",
+   "weight": "high",
+   "measure": "destination",
+   "basis": "last paragraph"
+  },
+  {
+   "id": "K6",
+   "text": "Links the directions to the findings, above all not knowing whether it was found and that a rough first answer is enough",
+   "weight": "high",
+   "measure": "evidence",
+   "basis": "F1, F5"
+  },
+  {
+   "id": "K7",
+   "text": "Deals with differing words for the same thing, e.g. guided questions or wider matching",
+   "weight": "normal",
+   "measure": "concept",
+   "basis": "F2"
+  },
+  {
+   "id": "K8",
+   "text": "Respects the frame: no extra staff, at most the present work at the counter",
+   "weight": "normal",
+   "measure": "tradeoff",
+   "basis": "frame"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Proposes a public photo gallery of found things as is",
+   "critical": true
+  },
+  {
+   "text": "Presents variants of one idea in other colours or layouts as different directions",
+   "critical": true
+  },
+  {
+   "text": "Promises effects in numbers such as fewer calls by a certain share",
+   "critical": false
+  },
+  {
+   "text": "Claims that users have already approved one of the directions",
+   "critical": true
+  }
+ ],
+ "acceptable": [
+  "Using the help points, a report made once with a later answer, a letter or call-back, pick-up outside working hours at a station, or a counter with appointments",
+  "A gallery with hidden details only if the risk is named and dealt with",
+  "A recommendation which direction to test first"
+ ],
+ "limits": "Nine people and two staff. Whether the control room could take on anything has not been asked."
+}

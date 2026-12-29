@@ -1,0 +1,99 @@
+{
+ "components": [
+  {
+   "name": "button",
+   "purpose": "Starts the action of a view",
+   "not_for": "Going to another page: link",
+   "anatomy": [
+    "label",
+    "icon"
+   ],
+   "properties": {
+    "variant": [
+     "primary",
+     "quiet"
+    ]
+   },
+   "states": [
+    "default",
+    "hover",
+    "focus",
+    "pressed",
+    "disabled",
+    "busy"
+   ],
+   "content": "One to three words, verb first",
+   "narrow": "Full width",
+   "interactive": true,
+   "keyboard": "Enter or Space",
+   "name_from": "label"
+  },
+  {
+   "name": "row",
+   "purpose": "One entry of a list",
+   "not_for": "A setting",
+   "anatomy": [
+    "title",
+    "detail",
+    "aside"
+   ],
+   "properties": {
+    "density": [
+     "normal",
+     "dense"
+    ]
+   },
+   "states": [
+    "default",
+    "selected"
+   ],
+   "content": "Title wraps to two lines",
+   "narrow": "Aside below title"
+  },
+  {
+   "name": "notice",
+   "purpose": "Something the reader has to know about this page",
+   "not_for": "An error of one field: field",
+   "anatomy": [
+    "title",
+    "text",
+    "action"
+   ],
+   "properties": {
+    "tone": [
+     "info",
+     "problem"
+    ]
+   },
+   "states": [
+    "default"
+   ],
+   "content": "One sentence, one action",
+   "narrow": "Action below"
+  },
+  {
+   "name": "field",
+   "purpose": "One answer",
+   "not_for": "A choice of up to four: choice",
+   "anatomy": [
+    "label",
+    "help",
+    "input",
+    "error"
+   ],
+   "properties": {},
+   "states": [
+    "default",
+    "focus",
+    "filled",
+    "error",
+    "disabled"
+   ],
+   "content": "Label always seen",
+   "narrow": "Full width",
+   "interactive": true,
+   "keyboard": "Enter or Space",
+   "name_from": "label"
+  }
+ ]
+}

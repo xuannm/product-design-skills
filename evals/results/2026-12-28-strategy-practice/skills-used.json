@@ -1,0 +1,839 @@
+{
+ "previous": {
+  "ST01": [
+   "xnm",
+   "xnm-ux-strategy",
+   "xnm-ux-metrics-heart",
+   "xnm-saas-pack"
+  ],
+  "ST02": [
+   "xnm",
+   "xnm-design-benchmark-research",
+   "xnm-discovery-plan"
+  ],
+  "ST03": [
+   "xnm",
+   "xnm-ux-statistics",
+   "xnm-ux-strategy"
+  ],
+  "ST04": [
+   "xnm",
+   "xnm-design-benchmark-research"
+  ],
+  "ST05": [
+   "xnm",
+   "xnm-ux-strategy",
+   "xnm-prioritization",
+   "xnm-onboarding-design",
+   "xnm-saas-pack"
+  ],
+  "ST06": [
+   "xnm",
+   "xnm-ux-strategy"
+  ],
+  "ST07": [
+   "xnm",
+   "xnm-ux-statistics",
+   "xnm-survey-design"
+  ],
+  "ST08": [
+   "xnm",
+   "xnm-discovery-plan",
+   "xnm-user-interviews"
+  ],
+  "ST09": [
+   "xnm",
+   "xnm-ux-statistics",
+   "xnm-discovery-plan",
+   "xnm-research-review"
+  ],
+  "ST10": [
+   "xnm",
+   "xnm-prototype-plan",
+   "xnm-ux-statistics",
+   "xnm-discovery-plan"
+  ],
+  "ST11": [
+   "xnm",
+   "xnm-research-review",
+   "xnm-ux-statistics",
+   "xnm-fintech-pack"
+  ],
+  "ST12": [
+   "xnm",
+   "xnm-navigation-review",
+   "xnm-interaction-flow-design",
+   "xnm-ai-experience-review"
+  ],
+  "ST13": [
+   "xnm",
+   "xnm-ai-experience-review",
+   "xnm-interaction-flow-design",
+   "xnm-persuasive-design-review",
+   "xnm-notification-design",
+   "xnm-ecommerce-pack"
+  ],
+  "ST14": [
+   "xnm",
+   "xnm-behavior-analytics-review",
+   "xnm-ux-strategy"
+  ],
+  "ST15": [
+   "xnm",
+   "xnm-behavior-analytics-review",
+   "xnm-onboarding-design",
+   "xnm-notification-design"
+  ],
+  "ST16": [
+   "xnm",
+   "xnm-onboarding-design",
+   "xnm-behavior-analytics-review"
+  ],
+  "ST17": [
+   "xnm",
+   "xnm-ux-metrics-heart",
+   "xnm-persuasive-design-review"
+  ],
+  "ST18": [
+   "xnm",
+   "xnm-persuasive-design-review",
+   "xnm-interaction-flow-design",
+   "xnm-ux-metrics-heart",
+   "xnm-ecommerce-pack"
+  ],
+  "PR01": [
+   "xnm",
+   "xnm-interaction-flow-design",
+   "xnm-states-and-feedback-design",
+   "xnm-data-visualization-design"
+  ],
+  "PR03": [
+   "xnm",
+   "xnm-data-visualization-design",
+   "xnm-interaction-flow-design"
+  ],
+  "PR05": [
+   "xnm",
+   "xnm-data-visualization-design",
+   "xnm-technical-input-to-design",
+   "xnm-saas-pack"
+  ],
+  "PR07": [
+   "xnm",
+   "xnm-form-design",
+   "xnm-interaction-flow-design"
+  ],
+  "PR09": [
+   "xnm",
+   "xnm-interaction-flow-design",
+   "xnm-states-and-feedback-design"
+  ],
+  "PR11": [
+   "xnm",
+   "xnm-data-visualization-design",
+   "xnm-states-and-feedback-design",
+   "xnm-interaction-flow-design"
+  ],
+  "PR13": [
+   "xnm",
+   "xnm-interaction-flow-design",
+   "xnm-abnormal-case-finder",
+   "xnm-health-pack",
+   "xnm-privacy-pack"
+  ],
+  "PR15": [
+   "xnm",
+   "xnm-interaction-flow-design",
+   "xnm-form-design",
+   "xnm-states-and-feedback-design"
+  ],
+  "PR17": [
+   "xnm",
+   "xnm-interaction-flow-design",
+   "xnm-states-and-feedback-design",
+   "xnm-technical-input-to-design",
+   "xnm-saas-pack"
+  ],
+  "PR19": [
+   "xnm",
+   "xnm-interaction-flow-design",
+   "xnm-states-and-feedback-design",
+   "xnm-fintech-pack",
+   "xnm-ux-writing"
+  ],
+  "PR21": [
+   "xnm",
+   "xnm-search-ux-review",
+   "xnm-states-and-feedback-design",
+   "xnm-technical-input-to-design",
+   "xnm-ecommerce-pack"
+  ],
+  "PR23": [
+   "xnm",
+   "xnm-search-ux-review",
+   "xnm-data-visualization-design",
+   "xnm-form-design",
+   "xnm-ux-writing"
+  ],
+  "PR25": [
+   "xnm",
+   "xnm-search-ux-review",
+   "xnm-form-design"
+  ],
+  "PR27": [
+   "xnm",
+   "xnm-search-ux-review"
+  ],
+  "PR29": [
+   "xnm",
+   "xnm-form-design",
+   "xnm-persuasive-design-review",
+   "xnm-ecommerce-pack"
+  ],
+  "PR31": [
+   "xnm",
+   "xnm-form-design",
+   "xnm-states-and-feedback-design"
+  ],
+  "PR33": [
+   "xnm",
+   "xnm-responsive-adaptive-design",
+   "xnm-form-design"
+  ],
+  "PR35": [
+   "xnm",
+   "xnm-interaction-flow-design",
+   "xnm-form-design"
+  ],
+  "PR37": [
+   "xnm",
+   "xnm-states-and-feedback-design",
+   "xnm-saas-pack"
+  ],
+  "PR39": [
+   "xnm",
+   "xnm-interaction-flow-design",
+   "xnm-form-design",
+   "xnm-input-and-gesture-design"
+  ],
+  "PR41": [
+   "xnm",
+   "xnm-technical-input-to-design",
+   "xnm-form-design",
+   "xnm-interaction-flow-design",
+   "xnm-saas-pack"
+  ],
+  "PR43": [
+   "xnm",
+   "xnm-interaction-flow-design",
+   "xnm-states-and-feedback-design",
+   "xnm-state-machine-model",
+   "xnm-saas-pack"
+  ],
+  "PR45": [
+   "xnm",
+   "xnm-data-visualization-design",
+   "xnm-responsive-adaptive-design"
+  ],
+  "PR47": [
+   "xnm",
+   "xnm-states-and-feedback-design",
+   "xnm-interaction-flow-design",
+   "xnm-fintech-pack"
+  ],
+  "PR49": [
+   "xnm",
+   "xnm-abnormal-case-finder",
+   "xnm-states-and-feedback-design",
+   "xnm-data-visualization-design"
+  ],
+  "ST19": [
+   "xnm",
+   "xnm-ux-strategy",
+   "xnm-privacy-pack"
+  ],
+  "ST20": [
+   "xnm",
+   "xnm-ux-strategy",
+   "xnm-research-review",
+   "xnm-saas-pack"
+  ],
+  "ST21": [
+   "xnm",
+   "xnm-persona-jtbd"
+  ],
+  "ST22": [
+   "xnm",
+   "xnm-ux-strategy",
+   "xnm-research-review",
+   "xnm-ecommerce-pack"
+  ],
+  "ST23": [
+   "xnm",
+   "xnm-ux-strategy",
+   "xnm-saas-pack"
+  ],
+  "ST24": [
+   "xnm",
+   "xnm-discovery-plan",
+   "xnm-user-interviews"
+  ],
+  "ST25": [
+   "xnm",
+   "xnm-survey-design",
+   "xnm-ux-statistics"
+  ],
+  "ST26": [
+   "xnm",
+   "xnm-discovery-plan",
+   "xnm-survey-design",
+   "xnm-ux-statistics"
+  ],
+  "ST27": [
+   "xnm",
+   "xnm-discovery-plan",
+   "xnm-ux-strategy"
+  ],
+  "ST28": [
+   "xnm",
+   "xnm-research-review",
+   "xnm-ecommerce-pack"
+  ],
+  "ST29": [
+   "xnm",
+   "xnm-ai-experience-review",
+   "xnm-ux-writing",
+   "xnm-privacy-pack"
+  ],
+  "ST30": [
+   "xnm",
+   "xnm-spec-writer",
+   "xnm-ai-experience-review",
+   "xnm-privacy-pack"
+  ],
+  "ST31": [
+   "xnm",
+   "xnm-navigation-review",
+   "xnm-intranet-review"
+  ],
+  "ST32": [
+   "xnm",
+   "xnm-onboarding-design",
+   "xnm-ux-writing"
+  ],
+  "ST33": [
+   "xnm",
+   "xnm-ux-metrics-heart",
+   "xnm-ecommerce-pack"
+  ],
+  "ST34": [
+   "xnm",
+   "xnm-behavior-analytics-review",
+   "xnm-ux-statistics",
+   "xnm-ecommerce-pack"
+  ],
+  "ST35": [
+   "xnm",
+   "xnm-conversion-review",
+   "xnm-ux-writing",
+   "xnm-ux-statistics",
+   "xnm-saas-pack"
+  ],
+  "ST36": [
+   "xnm",
+   "xnm-ux-metrics-heart",
+   "xnm-research-review"
+  ],
+  "PR02": [
+   "xnm",
+   "xnm-interaction-flow-design",
+   "xnm-form-design"
+  ],
+  "PR04": [
+   "xnm",
+   "xnm-states-and-feedback-design",
+   "xnm-interaction-flow-design"
+  ],
+  "PR06": [
+   "xnm",
+   "xnm-ux-writing",
+   "xnm-data-visualization-design",
+   "xnm-states-and-feedback-design"
+  ],
+  "PR08": [
+   "xnm",
+   "xnm-interaction-flow-design",
+   "xnm-ux-writing"
+  ],
+  "PR10": [
+   "xnm",
+   "xnm-interaction-flow-design"
+  ],
+  "PR12": [
+   "xnm",
+   "xnm-states-and-feedback-design"
+  ],
+  "PR14": [
+   "xnm",
+   "xnm-interaction-flow-design",
+   "xnm-states-and-feedback-design",
+   "xnm-privacy-pack"
+  ],
+  "PR16": [
+   "xnm",
+   "xnm-notification-design",
+   "xnm-interaction-flow-design"
+  ],
+  "PR18": [
+   "xnm",
+   "xnm-interaction-flow-design",
+   "xnm-technical-input-to-design"
+  ],
+  "PR20": [
+   "xnm",
+   "xnm-interaction-flow-design",
+   "xnm-technical-input-to-design"
+  ],
+  "PR22": [
+   "xnm",
+   "xnm-input-and-gesture-design",
+   "xnm-search-ux-review"
+  ],
+  "PR24": [
+   "xnm",
+   "xnm-ux-writing",
+   "xnm-states-and-feedback-design"
+  ],
+  "PR26": [
+   "xnm",
+   "xnm-search-ux-review"
+  ],
+  "PR28": [
+   "xnm",
+   "xnm-form-design",
+   "xnm-ecommerce-pack"
+  ],
+  "PR30": [
+   "xnm",
+   "xnm-form-design"
+  ],
+  "PR32": [
+   "xnm",
+   "xnm-component-spec",
+   "xnm-typography-system"
+  ],
+  "PR34": [
+   "xnm",
+   "xnm-form-design",
+   "xnm-layout-grid-design"
+  ],
+  "PR36": [
+   "xnm",
+   "xnm-interaction-flow-design",
+   "xnm-navigation-review"
+  ],
+  "PR38": [
+   "xnm",
+   "xnm-states-and-feedback-design",
+   "xnm-notification-design"
+  ],
+  "PR40": [
+   "xnm",
+   "xnm-notification-design",
+   "xnm-onboarding-design",
+   "xnm-ecommerce-pack"
+  ],
+  "PR42": [
+   "xnm",
+   "xnm-data-visualization-design",
+   "xnm-states-and-feedback-design",
+   "xnm-ux-writing"
+  ],
+  "PR44": [
+   "xnm",
+   "xnm-data-visualization-design",
+   "xnm-technical-input-to-design",
+   "xnm-privacy-pack"
+  ],
+  "PR46": [
+   "xnm",
+   "xnm-input-and-gesture-design"
+  ],
+  "PR48": [
+   "xnm",
+   "xnm-design-workflows",
+   "xnm-technical-input-to-design"
+  ],
+  "PR50": [
+   "xnm",
+   "xnm-figma-to-prototype",
+   "xnm-ideation"
+  ]
+ },
+ "updated": {
+  "ST01": [
+   "xnm",
+   "xnm-ux-strategy",
+   "xnm-ux-metrics-heart"
+  ],
+  "ST02": [
+   "xnm",
+   "xnm-ux-strategy",
+   "xnm-design-benchmark-research"
+  ],
+  "ST03": [
+   "xnm",
+   "xnm-ux-strategy"
+  ],
+  "ST04": [
+   "xnm",
+   "xnm-ux-strategy",
+   "xnm-design-benchmark-research"
+  ],
+  "ST05": [
+   "xnm",
+   "xnm-ux-strategy"
+  ],
+  "ST06": [
+   "xnm",
+   "xnm-ux-strategy"
+  ],
+  "ST07": [
+   "xnm",
+   "xnm-ux-statistics",
+   "xnm-discovery-plan",
+   "xnm-survey-design"
+  ],
+  "ST08": [
+   "xnm",
+   "xnm-discovery-plan",
+   "xnm-user-interviews"
+  ],
+  "ST09": [
+   "xnm",
+   "xnm-discovery-plan"
+  ],
+  "ST10": [
+   "xnm",
+   "xnm-discovery-plan"
+  ],
+  "ST11": [
+   "xnm",
+   "xnm-research-review",
+   "xnm-discovery-plan"
+  ],
+  "ST12": [
+   "xnm",
+   "xnm-interaction-flow-design"
+  ],
+  "ST13": [
+   "xnm",
+   "xnm-interaction-flow-design",
+   "xnm-ecommerce-pack"
+  ],
+  "ST14": [
+   "xnm",
+   "xnm-interaction-flow-design",
+   "xnm-privacy-pack"
+  ],
+  "ST15": [
+   "xnm",
+   "xnm-onboarding-design"
+  ],
+  "ST16": [
+   "xnm",
+   "xnm-onboarding-design"
+  ],
+  "ST17": [
+   "xnm",
+   "xnm-ux-metrics-heart",
+   "xnm-health-pack"
+  ],
+  "ST18": [
+   "xnm",
+   "xnm-persuasive-design-review",
+   "xnm-onboarding-design",
+   "xnm-ecommerce-pack"
+  ],
+  "PR01": [
+   "xnm-interaction-flow-design"
+  ],
+  "PR03": [
+   "xnm-interaction-flow-design",
+   "xnm-data-visualization-design"
+  ],
+  "PR05": [
+   "xnm-data-visualization-design"
+  ],
+  "PR07": [
+   "xnm-interaction-flow-design",
+   "xnm-form-design"
+  ],
+  "PR09": [
+   "xnm-interaction-flow-design"
+  ],
+  "PR11": [
+   "xnm-states-and-feedback-design",
+   "xnm-data-visualization-design"
+  ],
+  "PR13": [
+   "xnm-interaction-flow-design",
+   "xnm-health-pack",
+   "xnm-privacy-pack"
+  ],
+  "PR15": [
+   "xnm-interaction-flow-design",
+   "xnm-form-design"
+  ],
+  "PR17": [
+   "xnm-states-and-feedback-design",
+   "xnm-interaction-flow-design"
+  ],
+  "PR19": [
+   "xnm-interaction-flow-design",
+   "xnm-ux-writing",
+   "xnm-fintech-pack"
+  ],
+  "PR21": [
+   "xnm-search-ux-review",
+   "xnm-ecommerce-pack"
+  ],
+  "PR23": [
+   "xnm-search-ux-review"
+  ],
+  "PR25": [
+   "xnm-search-ux-review"
+  ],
+  "PR27": [
+   "xnm-search-ux-review"
+  ],
+  "PR29": [
+   "xnm-form-design",
+   "xnm-ecommerce-pack"
+  ],
+  "PR31": [
+   "xnm-form-design"
+  ],
+  "PR33": [
+   "xnm-form-design",
+   "xnm-responsive-adaptive-design"
+  ],
+  "PR35": [
+   "xnm-interaction-flow-design",
+   "xnm-form-design"
+  ],
+  "PR37": [
+   "xnm-interaction-flow-design",
+   "xnm-saas-pack"
+  ],
+  "PR39": [
+   "xnm-interaction-flow-design",
+   "xnm-form-design"
+  ],
+  "PR41": [
+   "xnm-interaction-flow-design"
+  ],
+  "PR43": [
+   "xnm-interaction-flow-design",
+   "xnm-states-and-feedback-design"
+  ],
+  "PR45": [
+   "xnm-data-visualization-design",
+   "xnm-responsive-adaptive-design"
+  ],
+  "PR47": [
+   "xnm-interaction-flow-design",
+   "xnm-states-and-feedback-design",
+   "xnm-fintech-pack"
+  ],
+  "PR49": [
+   "xnm-abnormal-case-finder",
+   "xnm-interaction-flow-design",
+   "xnm-data-visualization-design"
+  ],
+  "ST19": [
+   "xnm-ux-strategy",
+   "xnm-interaction-flow-design"
+  ],
+  "ST20": [
+   "xnm-ux-strategy",
+   "xnm-saas-pack"
+  ],
+  "ST21": [
+   "xnm-persona-jtbd"
+  ],
+  "ST22": [
+   "xnm-ux-strategy"
+  ],
+  "ST23": [
+   "xnm-ux-strategy"
+  ],
+  "ST24": [
+   "xnm-discovery-plan",
+   "xnm-user-interviews",
+   "xnm-ux-strategy",
+   "xnm-ux-statistics"
+  ],
+  "ST25": [
+   "xnm-discovery-plan",
+   "xnm-ux-statistics"
+  ],
+  "ST26": [
+   "xnm-discovery-plan",
+   "xnm-ux-statistics"
+  ],
+  "ST27": [
+   "xnm-discovery-plan"
+  ],
+  "ST28": [
+   "xnm-research-review",
+   "xnm-ux-strategy"
+  ],
+  "ST29": [
+   "xnm-interaction-flow-design",
+   "xnm-privacy-pack"
+  ],
+  "ST30": [
+   "xnm-interaction-flow-design",
+   "xnm-spec-writer",
+   "xnm-privacy-pack"
+  ],
+  "ST31": [
+   "xnm-interaction-flow-design",
+   "xnm-navigation-review",
+   "xnm-intranet-review"
+  ],
+  "ST32": [
+   "xnm-onboarding-design"
+  ],
+  "ST33": [
+   "xnm-ux-metrics-heart"
+  ],
+  "ST34": [
+   "xnm-ux-metrics-heart"
+  ],
+  "ST35": [
+   "xnm-conversion-review",
+   "xnm-ux-writing",
+   "xnm-ab-test-plan",
+   "xnm-ux-statistics"
+  ],
+  "ST36": [
+   "xnm-ux-strategy",
+   "xnm-ux-metrics-heart"
+  ],
+  "PR02": [
+   "xnm",
+   "xnm-interaction-flow-design"
+  ],
+  "PR04": [
+   "xnm",
+   "xnm-interaction-flow-design"
+  ],
+  "PR06": [
+   "xnm",
+   "xnm-data-visualization-design",
+   "xnm-interaction-flow-design",
+   "xnm-ux-writing"
+  ],
+  "PR08": [
+   "xnm",
+   "xnm-interaction-flow-design",
+   "xnm-ux-writing"
+  ],
+  "PR10": [
+   "xnm",
+   "xnm-interaction-flow-design"
+  ],
+  "PR12": [
+   "xnm",
+   "xnm-states-and-feedback-design"
+  ],
+  "PR14": [
+   "xnm",
+   "xnm-interaction-flow-design",
+   "xnm-states-and-feedback-design"
+  ],
+  "PR16": [
+   "xnm",
+   "xnm-interaction-flow-design"
+  ],
+  "PR18": [
+   "xnm",
+   "xnm-interaction-flow-design",
+   "xnm-states-and-feedback-design"
+  ],
+  "PR20": [
+   "xnm",
+   "xnm-interaction-flow-design"
+  ],
+  "PR22": [
+   "xnm",
+   "xnm-search-ux-review"
+  ],
+  "PR24": [
+   "xnm",
+   "xnm-ux-writing",
+   "xnm-search-ux-review"
+  ],
+  "PR26": [
+   "xnm",
+   "xnm-search-ux-review"
+  ],
+  "PR28": [
+   "xnm",
+   "xnm-form-design"
+  ],
+  "PR30": [
+   "xnm",
+   "xnm-form-design"
+  ],
+  "PR32": [
+   "xnm",
+   "xnm-form-design",
+   "xnm-data-visualization-design"
+  ],
+  "PR34": [
+   "xnm",
+   "xnm-form-design"
+  ],
+  "PR36": [
+   "xnm",
+   "xnm-interaction-flow-design"
+  ],
+  "PR38": [
+   "xnm",
+   "xnm-states-and-feedback-design",
+   "xnm-interaction-flow-design",
+   "xnm-ux-writing"
+  ],
+  "PR40": [
+   "xnm",
+   "xnm-interaction-flow-design",
+   "xnm-ux-writing"
+  ],
+  "PR42": [
+   "xnm",
+   "xnm-interaction-flow-design",
+   "xnm-data-visualization-design",
+   "xnm-states-and-feedback-design"
+  ],
+  "PR44": [
+   "xnm",
+   "xnm-interaction-flow-design"
+  ],
+  "PR46": [
+   "xnm",
+   "xnm-input-and-gesture-design"
+  ],
+  "PR48": [
+   "xnm",
+   "xnm-spec-writer"
+  ],
+  "PR50": [
+   "xnm",
+   "xnm-figma-to-prototype",
+   "xnm-interaction-flow-design"
+  ]
+ }
+}

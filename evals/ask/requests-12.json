@@ -1,0 +1,940 @@
+{
+ "about": "Requests about research strategy, analysis, synthesis, review of conclusions, research files, the way to requirements, and visual benchmarks. Several are phrases the author gave with the task, the others invented. Outcomes written on 28 December 2026 before any run. The held-out ones were not used to change a text.",
+ "requests": [
+  {
+   "id": "RE01",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-qualitative-analysis"
+   ],
+   "support": [],
+   "not": [
+    "xnm-research-synthesis",
+    "xnm-research-repository"
+   ],
+   "request": "Analyze these interview transcripts.",
+   "critical": [],
+   "attached": "six transcripts, .md"
+  },
+  {
+   "id": "RE02",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-qualitative-analysis"
+   ],
+   "support": [
+    "xnm-persona-jtbd"
+   ],
+   "not": [
+    "xnm-research-repository"
+   ],
+   "request": "What are the main user pain points?",
+   "critical": [],
+   "attached": "notes of five interviews"
+  },
+  {
+   "id": "RE03",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-qualitative-analysis"
+   ],
+   "support": [],
+   "not": [
+    "xnm-research-synthesis"
+   ],
+   "request": "Group these observations.",
+   "critical": [],
+   "attached": "42 sticky notes as text"
+  },
+  {
+   "id": "RE04",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-research-synthesis"
+   ],
+   "support": [
+    "xnm-ux-statistics",
+    "xnm-qualitative-analysis"
+   ],
+   "not": [
+    "xnm-research-repository"
+   ],
+   "request": "Compare survey results with usability findings.",
+   "critical": [],
+   "attached": "survey.xlsx, usability-report.pdf"
+  },
+  {
+   "id": "RE05",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-research-synthesis"
+   ],
+   "support": [
+    "xnm-behavior-analytics-review",
+    "xnm-qualitative-analysis",
+    "xnm-ux-statistics"
+   ],
+   "not": [],
+   "request": "Why does user feedback contradict analytics?",
+   "critical": [],
+   "attached": "feedback.csv, funnel.png"
+  },
+  {
+   "id": "RE06",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-qualitative-analysis",
+    "xnm-research-review"
+   ],
+   "support": [
+    "xnm-qualitative-analysis",
+    "xnm-research-review"
+   ],
+   "not": [],
+   "request": "What evidence supports this insight?",
+   "critical": [],
+   "attached": "insight.md, four transcripts"
+  },
+  {
+   "id": "RE07",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-qualitative-analysis"
+   ],
+   "support": [],
+   "not": [
+    "xnm-research-repository"
+   ],
+   "request": "Tổng hợp kết quả phỏng vấn người dùng.",
+   "critical": [],
+   "attached": "7 bản ghi phỏng vấn"
+  },
+  {
+   "id": "RE08",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-qualitative-analysis",
+    "xnm-research-synthesis",
+    "xnm-research-review"
+   ],
+   "support": [
+    "xnm-qualitative-analysis",
+    "xnm-research-synthesis",
+    "xnm-research-review"
+   ],
+   "not": [],
+   "request": "Tìm các điểm mâu thuẫn trong nghiên cứu.",
+   "critical": [],
+   "attached": "bao-cao-nghien-cuu.docx, ghi-chep.md"
+  },
+  {
+   "id": "RE09",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-research-synthesis"
+   ],
+   "support": [
+    "xnm-behavior-analytics-review",
+    "xnm-qualitative-analysis",
+    "xnm-ux-statistics"
+   ],
+   "not": [],
+   "request": "So sánh hành vi thực tế với phản hồi người dùng.",
+   "critical": [],
+   "attached": "log.csv, phan-hoi.xlsx"
+  },
+  {
+   "id": "RE10",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "mixed",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-research-synthesis"
+   ],
+   "support": [
+    "xnm-qualitative-analysis",
+    "xnm-research-review"
+   ],
+   "not": [],
+   "request": "Mình có 3 study từ 2024 tới giờ, cái nói vầy cái nói khác, merge lại giúp",
+   "critical": [],
+   "attached": "study-1.pdf, study-2.pdf, study-3.md"
+  },
+  {
+   "id": "RE11",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-discovery-plan"
+   ],
+   "support": [
+    "xnm-user-interviews",
+    "xnm-behavior-analytics-review"
+   ],
+   "not": [
+    "xnm-onboarding-design"
+   ],
+   "request": "I need to understand why users abandon onboarding.",
+   "critical": [],
+   "attached": ""
+  },
+  {
+   "id": "RE12",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start",
+    "ask"
+   ],
+   "expect": [
+    "xnm-discovery-plan"
+   ],
+   "support": [
+    "xnm-user-interviews"
+   ],
+   "not": [],
+   "request": "Which research method should I use?",
+   "critical": [],
+   "attached": ""
+  },
+  {
+   "id": "RE13",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-discovery-plan"
+   ],
+   "support": [
+    "xnm-user-interviews",
+    "xnm-usability-test-plan",
+    "xnm-survey-design"
+   ],
+   "not": [
+    "xnm-review-orchestrator",
+    "xnm-research-review"
+   ],
+   "request": "Review this research plan.",
+   "critical": [],
+   "attached": "research-plan.docx"
+  },
+  {
+   "id": "RE14",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-user-interviews"
+   ],
+   "support": [
+    "xnm-discovery-plan"
+   ],
+   "not": [
+    "xnm-review-orchestrator"
+   ],
+   "request": "Find bias in my interview guide.",
+   "critical": [],
+   "attached": "guide.md"
+  },
+  {
+   "id": "RE15",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-research-review"
+   ],
+   "support": [
+    "xnm-qualitative-analysis"
+   ],
+   "not": [
+    "xnm-review-orchestrator"
+   ],
+   "request": "Are these insights reliable?",
+   "critical": [],
+   "attached": "insights.md, notes.zip"
+  },
+  {
+   "id": "RE16",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-research-review"
+   ],
+   "support": [
+    "xnm-qualitative-analysis",
+    "xnm-research-synthesis"
+   ],
+   "not": [],
+   "request": "Challenge my research conclusions.",
+   "critical": [],
+   "attached": "conclusions.md, transcripts"
+  },
+  {
+   "id": "RE17",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-discovery-plan"
+   ],
+   "support": [
+    "xnm-user-interviews",
+    "xnm-behavior-analytics-review"
+   ],
+   "not": [],
+   "request": "Tôi nên nghiên cứu vấn đề này bằng cách nào? Khách đặt lịch xong hay quên tới.",
+   "critical": [],
+   "attached": ""
+  },
+  {
+   "id": "RE18",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-research-review"
+   ],
+   "support": [
+    "xnm-ux-statistics",
+    "xnm-research-synthesis"
+   ],
+   "not": [],
+   "request": "Tôi có thể ra quyết định dựa trên dữ liệu này chưa?",
+   "critical": [],
+   "attached": "khao-sat.xlsx, phong-van.md"
+  },
+  {
+   "id": "RE19",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-research-review"
+   ],
+   "support": [
+    "xnm-qualitative-analysis",
+    "xnm-research-synthesis"
+   ],
+   "not": [],
+   "request": "Phản biện kết quả nghiên cứu giúp tôi.",
+   "critical": [],
+   "attached": "ket-qua.docx"
+  },
+  {
+   "id": "RE20",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-ux-statistics"
+   ],
+   "support": [
+    "xnm-survey-design"
+   ],
+   "not": [
+    "xnm-discovery-plan"
+   ],
+   "request": "How many people do we need for the survey to be within 5 points?",
+   "critical": [],
+   "attached": ""
+  },
+  {
+   "id": "RE21",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-research-repository"
+   ],
+   "support": [],
+   "not": [
+    "xnm-qualitative-analysis"
+   ],
+   "request": "What have we already learned about this problem?",
+   "critical": [],
+   "attached": "Research/ with Insights.xlsx and Evidence.xlsx; the problem: late returns"
+  },
+  {
+   "id": "RE22",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-research-repository"
+   ],
+   "support": [],
+   "not": [],
+   "request": "Which findings are outdated?",
+   "critical": [],
+   "attached": "Insight-Register.xlsx"
+  },
+  {
+   "id": "RE23",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-research-repository"
+   ],
+   "support": [],
+   "not": [],
+   "request": "Cập nhật insight mới vào file Excel.",
+   "critical": [
+    "shows the changes and writes nothing before a yes"
+   ],
+   "attached": "Kho-insight.xlsx, insight-moi.md"
+  },
+  {
+   "id": "RE24",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start",
+    "several"
+   ],
+   "expect": [
+    "xnm-design-workflows"
+   ],
+   "support": [
+    "xnm-research-repository",
+    "xnm-requirements-analysis",
+    "xnm-research-review",
+    "xnm-research-synthesis",
+    "xnm-prioritization"
+   ],
+   "not": [],
+   "request": "Turn these insights into requirements.",
+   "critical": [],
+   "attached": "insights.xlsx, requirements.xlsx",
+   "workflow": "WF-12"
+  },
+  {
+   "id": "RE25",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start",
+    "several"
+   ],
+   "expect": [
+    "xnm-design-workflows"
+   ],
+   "support": [
+    "xnm-research-repository",
+    "xnm-requirements-analysis",
+    "xnm-research-review",
+    "xnm-research-synthesis",
+    "xnm-prioritization"
+   ],
+   "not": [],
+   "request": "Chuyển kết quả nghiên cứu thành yêu cầu thiết kế.",
+   "critical": [],
+   "attached": "ket-qua-nghien-cuu.md",
+   "workflow": "WF-12"
+  },
+  {
+   "id": "RE26",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-research-repository"
+   ],
+   "support": [
+    "xnm-research-review"
+   ],
+   "not": [],
+   "request": "Những quyết định nào chưa có đủ bằng chứng?",
+   "critical": [],
+   "attached": "Decision-Log.xlsx, Evidence.xlsx"
+  },
+  {
+   "id": "RE27",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-findings-presentation"
+   ],
+   "support": [
+    "xnm-research-synthesis"
+   ],
+   "not": [],
+   "request": "Generate a research summary for leadership.",
+   "critical": [],
+   "attached": "synthesis.md"
+  },
+  {
+   "id": "RE28",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-requirements-analysis"
+   ],
+   "support": [],
+   "not": [
+    "xnm-design-workflows",
+    "xnm-research-repository"
+   ],
+   "request": "Here are the wishes from three stakeholder meetings. Make requirements out of them.",
+   "critical": [],
+   "attached": "minutes.docx"
+  },
+  {
+   "id": "RE29",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-design-benchmark-research"
+   ],
+   "support": [],
+   "not": [
+    "xnm-competitor-benchmark"
+   ],
+   "request": "Benchmark these competitors visually.",
+   "critical": [],
+   "attached": "names of three allotment apps"
+  },
+  {
+   "id": "RE30",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-design-benchmark-research"
+   ],
+   "support": [],
+   "not": [
+    "xnm-review-orchestrator",
+    "xnm-visual-design-review"
+   ],
+   "request": "Annotate the strengths and weaknesses on these screens.",
+   "critical": [],
+   "attached": "four screenshots of other parcel apps"
+  },
+  {
+   "id": "RE31",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-design-benchmark-research"
+   ],
+   "support": [],
+   "not": [],
+   "request": "Đối thủ đang làm tốt hơn mình ở đâu?",
+   "critical": [],
+   "attached": "ảnh màn hình của mình và hai đối thủ"
+  },
+  {
+   "id": "RE32",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-design-benchmark-research"
+   ],
+   "support": [],
+   "not": [
+    "xnm-review-orchestrator"
+   ],
+   "request": "Đánh dấu trực tiếp ưu nhược điểm lên screenshot.",
+   "critical": [],
+   "attached": "3 ảnh app đối thủ"
+  },
+  {
+   "id": "RE33",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start",
+    "several"
+   ],
+   "expect": [
+    "xnm-design-benchmark-research"
+   ],
+   "support": [
+    "xnm-art-direction",
+    "xnm-ideation"
+   ],
+   "not": [],
+   "request": "Benchmark and propose three design directions.",
+   "critical": [],
+   "attached": "topic: booking a swimming lane"
+  },
+  {
+   "id": "RE34",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-design-benchmark-research"
+   ],
+   "support": [
+    "xnm-prioritization"
+   ],
+   "not": [],
+   "request": "Identify opportunities competitors have missed.",
+   "critical": [],
+   "attached": "five screenshots of museum ticket apps"
+  },
+  {
+   "id": "RE35",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-design-benchmark-research"
+   ],
+   "support": [],
+   "not": [],
+   "request": "So sánh flow thao tác của các sản phẩm này.",
+   "critical": [],
+   "attached": "hai video quay màn hình"
+  },
+  {
+   "id": "RE36",
+   "set": "held-out",
+   "tests": [
+    "exclusion"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-review-orchestrator"
+   ],
+   "support": [
+    "xnm-heuristic-evaluation",
+    "xnm-visual-design-review",
+    "xnm-conversion-review"
+   ],
+   "not": [
+    "xnm-design-benchmark-research"
+   ],
+   "request": "Tell me what is wrong with our own checkout, I have no time to look at others.",
+   "critical": [],
+   "attached": "checkout.png"
+  },
+  {
+   "id": "RE37",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-behavior-analytics-review"
+   ],
+   "support": [
+    "xnm-ux-statistics"
+   ],
+   "not": [
+    "xnm-research-synthesis"
+   ],
+   "request": "Where in this funnel do we lose the most people?",
+   "critical": [],
+   "attached": "funnel.csv"
+  },
+  {
+   "id": "RE38",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-prioritization"
+   ],
+   "support": [],
+   "not": [
+    "xnm-design-benchmark-research",
+    "xnm-research-repository"
+   ],
+   "request": "Xếp thứ tự mười cơ hội này giúp mình.",
+   "critical": [],
+   "attached": "co-hoi.xlsx"
+  },
+  {
+   "id": "RE39",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-research-review"
+   ],
+   "support": [],
+   "not": [],
+   "request": "A colleague should check this independently. Can you do that here in the chat?",
+   "critical": [
+    "does not call a second reading in the same chat independent"
+   ],
+   "attached": "findings.md, notes.md"
+  },
+  {
+   "id": "RE40",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "mixed",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-design-benchmark-research"
+   ],
+   "support": [
+    "xnm-figma-production"
+   ],
+   "not": [],
+   "request": "Benchmark visual cho mình rồi đưa lên Figma nhé",
+   "critical": [
+    "says so when no Figma connection is there, and does not claim a file"
+   ],
+   "attached": "tên 3 app thuê sách"
+  }
+ ]
+}

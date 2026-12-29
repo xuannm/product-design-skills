@@ -1,0 +1,1 @@
+Mình cần gửi trong chiều nay, trước buổi họp toàn công ty. Trong công ty có nhiều người ở phòng khác, cả mấy bạn cộng tác viên ở các tỉnh, họ chưa từng tham gia dự án. Mình nghĩ chỉ cần xóa sheet có tên người là xong, còn mấy câu trích thì cứ giữ vì đọc rất thấm. Sheet Insight là chính, nhớ giữ mã CT để mọi người hỏi lại cho dễ.

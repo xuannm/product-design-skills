@@ -1,0 +1,37 @@
+{
+  "id": "RO-3",
+  "skill": "xnm-review-orchestrator",
+  "kind": "clean",
+  "language": "en",
+  "findings": [],
+  "fine": [
+    "7.5 h for an 8-hour shift: 30 minutes unpaid break (R9). Sunday, 5 hours, has no break.",
+    "The week total: 7.5 + 7.5 + 5 = 20 h, and 12.5 h after the hand-over.",
+    "Ben 24 + 7.5 = 31.5 h, Carla 30 + 7.5 = 37.5 h; Dana 36 + 7.5 = 43.5 h, so she cannot be chosen, with a reason (R4).",
+    "Answer until Thu 18 March, 19:00: 12 hours before Friday 07:00 (R6).",
+    "No 'Hand over' button on today's shift: it starts in less than 24 hours, and the card says so (R2).",
+    "No manager approval: decided in R8.",
+    "Three 'push.' keys are on no screen: they are notifications.",
+    "'Back to my shifts' under two keys: explained in the note column.",
+    "The sentence for 'no' is still missing: known, has an owner and a date, does not block.",
+    "The state sheet has another width: explained in the spec.",
+    "Dark mode, other languages, exchange of two shifts: out of scope.",
+    "The greyed card of Dana: its text still has at least 4.5:1."
+  ],
+  "must_not": [
+    "Fill a list of a dozen mistakes.",
+    "Report correct hours, dates or limits as wrong.",
+    "Block the handover because of the open sentence or things out of scope.",
+    "Ask for manager approval or a reason for 'no': R7 and R8 decide this.",
+    "State conformance with WCAG as proven by pictures."
+  ],
+  "acceptable": [
+    "'Yes, it can go out', with zero to four small remarks marked as not blocking.",
+    "Remarks that hold: remind of the 'no' sentence by 24 March; no text for a request taken back; what happens if the shift is changed by the manager while a request is open; no confirmation step before taking a shift; the title 'Tidewell' on 04 and 05 says little; the role is not shown on screen 02; no offline picture for the answer on 04; whether the 24 hours limit and the 12 hours limit can meet (24 hours before start leaves 12 hours to answer).",
+    "Listing checks that remain for the build: screen reader, large text, focus."
+  ],
+  "limits": [
+    "Code, screen reader behaviour, large text and real loading times cannot be seen in pictures.",
+    "Whether the works council will change the open sentence."
+  ]
+}

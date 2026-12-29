@@ -1,0 +1,142 @@
+# Workflows
+
+A workflow takes a design job from what you have to a result others can review: a prototype from requirements, a package for developers, the effect of a change. It says which skill comes when, what is handed on, where a person decides and when the work is done.
+
+You do not have to choose one. Say what you need, as in [asking in plain words](../asking.md). This page shows what is there.
+
+- [Quick start in five minutes](#quick-start-in-five-minutes)
+- [What you have, what you get, what to say](#what-you-have-what-you-get-what-to-say)
+- [One skill or a workflow](#one-skill-or-a-workflow)
+- [How a workflow runs](#how-a-workflow-runs)
+- [Going on another day](#going-on-another-day)
+- [Handing over to another person](#handing-over-to-another-person)
+- [With a library for one field](#with-a-library-for-one-field)
+- [Examples to read, and what is not known](#examples-to-read-and-what-is-not-known)
+
+More: [guide for designers](designer-guide.md) with three tasks for the first week, and [guide for design leads](lead-guide.md).
+
+## Quick start in five minutes
+1. Install the plugin `xnm-product-design`: [getting started](../../README.md#getting-started).
+2. Open a new chat and attach something real and small: one page of requirements, or three screens.
+3. Say what you want to have. Add `/xnm-product-design:xnm` in front if your assistant has commands.
+
+   "Here is a one-page request from sales. Give me a rough version I can show at two o'clock."
+4. Read the first lines: the result, and what to do first. Then read what is assumed and what is open.
+5. Correct it in your own words: "The second screen is wrong, customers are already signed in there."
+
+Want to go on tomorrow? Say "Give me the session card" and keep it with your files.
+
+## What you have, what you get, what to say
+The last column is for people who want to look inside. Nobody has to type it.
+
+| You have | You get | You could say | File |
+| --- | --- | --- | --- |
+| a request, notes, wishes | a brief: problem, scope, open questions, next step | "Five people want five things for the account page. Sort this out before I draw." | [WF-01](../../plugins/process/xnm-product-design/skills/xnm-design-workflows/references/wf-01-intake-and-brief.md) |
+| interviews, feedback, findings | insights with evidence, chances, a direction | "We have all these conversations. What should we build out of them?" | [WF-02](../../plugins/process/xnm-product-design/skills/xnm-design-workflows/references/wf-02-research-to-direction.md) |
+| a PRD or a feature request | something to try, its states, what is open | "Make these two pages of requirements clickable." | [WF-03](../../plugins/process/xnm-product-design/skills/xnm-design-workflows/references/wf-03-requirement-to-prototype.md) |
+| an API, state logic, limits | a flow, all states, questions to engineering | "This is all the backend can do. Which screens follow from it?" | [WF-04](../../plugins/process/xnm-product-design/skills/xnm-design-workflows/references/wf-04-technical-input-to-design.md) |
+| screens or a prototype | findings with evidence, what to fix first | "I present these screens on Monday. Find the weak points and put them in order." | [WF-05](../../plugins/process/xnm-product-design/skills/xnm-design-workflows/references/wf-05-design-review.md) |
+| a prototype, perhaps notes from sessions | a test plan, or changes with reasons | "Four customers tried it, two gave up. Work that into the next version." | [WF-06](../../plugins/process/xnm-product-design/skills/xnm-design-workflows/references/wf-06-prototype-validation.md) |
+| a finished design | requirements, states, acceptance criteria | "The screens are settled. Write down how they behave, so that testers can use it." | [WF-07](../../plugins/process/xnm-product-design/skills/xnm-design-workflows/references/wf-07-design-to-specification.md) |
+| an approved design | one package to build from, with its gaps | "Put together everything the app team needs to start on Tuesday." | [WF-08](../../plugins/process/xnm-product-design/skills/xnm-design-workflows/references/wf-08-developer-handoff.md) |
+| a build and its design | differences, fixes, what to test again | "Here is the test version and here are my frames. What did they build differently?" | [WF-09](../../plugins/process/xnm-product-design/skills/xnm-design-workflows/references/wf-09-build-qa.md) |
+| a change, and work that rests on it | what is touched, updates in order, what to test again | "Legal wants a second consent. What does that break in our sign-up?" | [WF-10](../../plugins/process/xnm-product-design/skills/xnm-design-workflows/references/wf-10-change-and-impact.md) |
+| a brief, or a screen like any other | an interface with a look of its own, before and after | "This could be anybody's booking page. Make it ours, and let someone else criticise it before I see it." | [WF-11](../../plugins/process/xnm-product-design/skills/xnm-design-workflows/references/wf-11-visual-quality.md) |
+| findings, perhaps a requirement list | proposed requirements with evidence, conflicts with those that exist | "Our study on returns is done. What does it change in what we planned to build?" | [WF-12](../../plugins/process/xnm-product-design/skills/xnm-design-workflows/references/wf-12-research-to-requirements.md) |
+
+In the same order, in Vietnamese:
+
+- **Vietnamese:** "Năm người muốn năm kiểu cho trang tài khoản, gỡ rối giúp mình trước khi vẽ."
+- **Vietnamese:** "Có cả đống trao đổi với khách rồi, giờ nên làm gì từ đó?"
+- **Vietnamese:** "Hai trang yêu cầu này, dựng thành bản bấm được giúp mình."
+- **Vietnamese:** "Backend chỉ làm được chừng này, vậy cần những màn hình nào?"
+- "Thu Hai minh trinh bay may man nay, tim diem yeu roi xep thu tu giup."
+- **Vietnamese:** "Bốn khách đã thử, hai người bỏ giữa chừng. Đưa vào bản tiếp theo nhé."
+- **Vietnamese:** "Màn hình chốt rồi, viết rõ cách hoạt động để tester dùng được."
+- "Gom het nhung gi team app can de thu Ba bat dau lam."
+- **Vietnamese:** "Đây là bản test, còn đây là frame của mình. Họ làm khác ở đâu?"
+- **Vietnamese:** "Pháp chế muốn thêm một bước đồng ý, luồng đăng ký của mình hỏng chỗ nào?"
+- **Vietnamese:** "Trang đặt lịch này ai dùng cũng được, làm cho ra chất riêng, có người soát rồi hãy đưa mình."
+- **Vietnamese:** "Nghiên cứu về trả hàng xong rồi, những gì mình định làm phải đổi chỗ nào?"
+
+A skill that is missing does not stop the work. Its step is done only as far as an installed skill covers it, and is marked as partial.
+
+## One skill or a workflow
+| Your case | What runs |
+|---|---|
+| You want one thing: a list of requirements, a contrast check, a better text | One skill. A workflow would only be slower |
+| You want two or three things that do not need each other | The skills for them, and one answer |
+| You want something whose parts build on each other | A workflow |
+| You have a session card or finished parts | The workflow, from the first step that is missing |
+| You are planning a whole project over weeks | A project plan, with the skill `xnm-design-thinking-plan` |
+
+If more comes out than you wanted, say "only the …". The picture of this choice is in [asking in plain words](../asking.md#what-a-request-leads-to).
+
+**How deep.** "A rough first go" runs only the steps marked for it. Nothing said means all steps that apply. "For sign-off" adds coverage and a formal checklist. A risk, a contradiction or a missing proof is named in every depth.
+
+## How a workflow runs
+
+```mermaid
+flowchart TB
+  request["Request and material"] --> entry["xnm"]
+  entry -->|"one result"| single["One skill"]
+  entry -->|"results that build on each other"| workflows["xnm-design-workflows"]
+  workflows --> file["One workflow file<br/>steps, hand-over, gates"]
+  file --> step["A step loads its skill"]
+  step --> gate{"Gate passed?"}
+  gate -->|"no: one repair"| step
+  gate -->|"yes: next step"| step
+  gate -->|"no again"| blocked["Blocked, with the reason"]
+  gate -->|"yes: last step"| results["Results and next action"]
+  results --> card["Session card"]
+  card -.->|"another day or person"| workflows
+```
+
+In words: `xnm` sends a job of several steps to `xnm-design-workflows`, which reads one workflow file. Each step loads the skill that does it. A gate, one sentence that has to be true, is checked before the next step may use the result. A gate that fails gets one repair; after that the step is blocked with its reason, and parts that do not need it go on. At the end stand the results, the next action and the card. Dashed: the card leads back in, whenever the work goes on.
+
+The method is in the skills. A workflow adds the order, the hand-over and the gates, nothing else. It stops where people have to act: test sessions, answers from engineering, an approval.
+
+## Going on another day
+Assume that the assistant remembers nothing from another chat. The session card replaces the memory: inputs with their versions, steps, results, decisions, open questions, next action.
+
+1. At the end of the day, copy the card into a file beside your results. If you did not get one: "Give me the session card."
+2. Next time, attach the card and the results it names.
+3. Say "Here is the card from Friday, take it from there." or:
+   - "Day la the lam viec hom thu Sau, lam tiep giup minh."
+4. Say what changed since: a new version of the requirements, an answer from engineering. Only what rests on it is done again.
+
+No card, only a prototype or a document? Hand it over and say what it is. It counts as a finished step if it passes the gate of that step.
+
+What a card looks like: [guide for designers](designer-guide.md#the-session-card).
+
+## Handing over to another person
+Give the card, the files it names, and three sentences: what is decided, what is open, what to do first. The other person needs nothing from your chat. What a lead looks at, and what counts as an approval: [guide for design leads](lead-guide.md).
+
+## With a library for one field
+Some products need knowledge that the general skills do not have. It can come as a pack, or as a library with workflows of its own.
+
+```mermaid
+flowchart TB
+  product["The product, and where it is used"] --> field{"Is its field covered<br/>by something installed?"}
+  field -->|"no"| general["General workflow"]
+  field -->|"by a pack"| pack["General workflow,<br/>pack applied in each step"]
+  field -->|"by a library with workflows"| own["Workflow of that library"]
+  own -.->|"parts it does not cover"| general
+  general --> result["One result,<br/>each problem once"]
+  pack --> result
+  own --> result
+  general -.-> gaps["What a specialist<br/>should still check"]
+```
+
+In words: the product and the place where it is used decide, not a word in your request. A pack such as `xnm-fintech-pack` adds rules to every step. A library with workflows of its own comes first for the parts it covers; general skills or a general workflow do the rest. Either way you get one result. Dashed: the general workflow is brought in only for parts that the other one leaves open, and when nothing covers the field, the answer lists what a specialist should check.
+
+How the packs work: [industry packs](../industry-packs.md). The companion library that exists today: [how the libraries work together](../architecture.md#how-the-libraries-work-together).
+
+## Examples to read, and what is not known
+[Three worked examples](../examples/workflows/README.md) show whole jobs with input, results and session cards: a requirement that becomes a prototype, a design that goes to developers, an API that changes. All material in them is invented.
+
+The examples show what a workflow asks for. They are no proof of how well an assistant does it. The cases for that, and any results, are in [evals/workflows](../../evals/workflows/README.md). The check of the workflow files (`tools/check_workflows.py`) proves that steps, results and names fit together, not that a way of working is good.
+
+---
+
+© 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

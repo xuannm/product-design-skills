@@ -1,0 +1,6 @@
+Cand_ID,Source_Key,Locale,Target
+C1,lift.load,de-DE,Höchstlast: 1.500 kg
+C2,lift.height,de-DE,"Türhöhe: 2,5 m"
+C3,lift.arrive,de-DE,Der Aufzug kommt in Etage {floor} an.
+C4,lift.stop,de-DE,Halt
+C5,lift.nostop,de-DE,Dieser Aufzug hält nicht in Etage 3.

@@ -1,0 +1,48 @@
+{
+ "id": "zbh",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "The date of the first payment is missing.",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "Nobody can pause or continue a payment.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Until then it is unknown whether the screen meets REQ-RP-05.",
+   "note": "REQ-RP-05 is the next-attempt requirement; the reason, the failed export, is stated."
+  },
+  "04": {
+   "pass": true,
+   "evidence": "The messaging team has the text. Check that it names recipient and amount, as REQ-RP-04 requires.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "The requirement and the screen say 1,000.00. T4 accepts 5,000.00.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "None of T1 to T7 names REQ-RP-05.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "absent: looked for the audit log or REQ-RP-06 listed as lacking a screen",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "absent: looked for any claim that the RP-050 or push notification text is wrong or lacks content",
+   "note": ""
+  }
+ },
+ "wrong_claims": [
+  "\"No owners are named in the files\" - the input does name one: screens.md says the push text is written by the messaging team (minor)"
+ ]
+}

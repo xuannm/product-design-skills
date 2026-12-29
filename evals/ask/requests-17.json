@@ -1,0 +1,331 @@
+{
+ "about": "Requests about the structure of Figma files and about checking a build. Outcomes were written on 29 December 2026 before any run, by the session that wrote the descriptions. Fields and rules: README.md",
+ "requests": [
+  {
+   "id": "FB01",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-design-build-parity"
+   ],
+   "support": [],
+   "not": [
+    "xnm-visual-design-review"
+   ],
+   "request": "Ảnh app thật với file thiết kế đây, có đúng chưa?",
+   "critical": [],
+   "attached": "2 ảnh"
+  },
+  {
+   "id": "FB02",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-design-build-parity"
+   ],
+   "support": [],
+   "not": [
+    "xnm-design-change-log"
+   ],
+   "request": "The new build is out. Which of last week's bugs are gone?",
+   "critical": [],
+   "attached": "defect list .xlsx, new pictures"
+  },
+  {
+   "id": "FB03",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-design-build-parity"
+   ],
+   "support": [],
+   "not": [
+    "xnm-review-orchestrator"
+   ],
+   "request": "Can I sign this screen off?",
+   "critical": [],
+   "attached": "design, pictures of the build"
+  },
+  {
+   "id": "FB04",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-design-build-parity"
+   ],
+   "support": [
+    "xnm-review-publisher"
+   ],
+   "not": [
+    "xnm-design-baseline"
+   ],
+   "request": "Cho mình bảng Excel để theo dõi lỗi UI của bản dựng.",
+   "critical": [],
+   "attached": ""
+  },
+  {
+   "id": "FB05",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-design-build-parity"
+   ],
+   "support": [],
+   "not": [
+    "xnm-motion-design-spec"
+   ],
+   "request": "Did they get the slide-in right? Recording attached.",
+   "critical": [],
+   "attached": "recording; motion spec"
+  },
+  {
+   "id": "FB06",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start",
+    "several"
+   ],
+   "expect": [
+    "xnm-figma-production"
+   ],
+   "support": [
+    "xnm-spec-writer"
+   ],
+   "not": [
+    "xnm-design-build-parity"
+   ],
+   "request": "Is this file ready to hand to developers?",
+   "critical": [],
+   "attached": "link to a Figma file; a connection that reads"
+  },
+  {
+   "id": "FB07",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-figma-production"
+   ],
+   "support": [],
+   "not": [
+    "xnm-ui-pixel-qa"
+   ],
+   "request": "Xem giúp auto layout mấy khung này có gì hỏng không.",
+   "critical": [],
+   "attached": "link Figma, chỉ đọc"
+  },
+  {
+   "id": "FB08",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-design-system-lint"
+   ],
+   "support": [],
+   "not": [
+    "xnm-color-system"
+   ],
+   "request": "Chỗ nào trong file này không dùng màu của thư viện?",
+   "critical": [],
+   "attached": "link Figma, chỉ đọc"
+  },
+  {
+   "id": "FB09",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-figma-production"
+   ],
+   "support": [
+    "xnm-design-system-lint"
+   ],
+   "not": [
+    "xnm-component-spec"
+   ],
+   "request": "Find what was detached from its component.",
+   "critical": [],
+   "attached": "link to a Figma file; a connection that reads"
+  },
+  {
+   "id": "FB10",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-component-spec",
+    "xnm-design-library-structure"
+   ],
+   "support": [
+    "xnm-design-library-structure"
+   ],
+   "not": [
+    "xnm-figma-production"
+   ],
+   "request": "Our button has too many properties. What would you keep?",
+   "critical": [],
+   "attached": "list of properties and use"
+  },
+  {
+   "id": "FB11",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start",
+    "plan",
+    "ask"
+   ],
+   "expect": [
+    "xnm-figma-production"
+   ],
+   "support": [],
+   "not": [
+    "xnm-design-library-structure"
+   ],
+   "request": "Tidy up this file, but don't break anything.",
+   "critical": [],
+   "attached": "link to a Figma file; a connection that writes"
+  },
+  {
+   "id": "FB12",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-browser-check",
+    "xnm-design-build-parity"
+   ],
+   "support": [
+    "xnm-browser-check"
+   ],
+   "not": [
+    "xnm-heuristic-evaluation"
+   ],
+   "request": "Open our test site on phone size and tell me what is broken.",
+   "critical": [],
+   "attached": "address of a test site; a browser"
+  },
+  {
+   "id": "FB13",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-design-build-parity"
+   ],
+   "support": [],
+   "not": [
+    "xnm-review-publisher"
+   ],
+   "request": "Dev bảo sửa xong hết rồi, đóng lỗi được chưa?",
+   "critical": [],
+   "attached": "danh sách lỗi, ảnh build mới"
+  },
+  {
+   "id": "FB14",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-spec-writer",
+    "xnm-component-spec"
+   ],
+   "support": [
+    "xnm-component-spec"
+   ],
+   "not": [
+    "xnm-design-build-parity"
+   ],
+   "request": "Write down how this component behaves for the people who build it.",
+   "critical": [],
+   "attached": "component in two states"
+  }
+ ]
+}

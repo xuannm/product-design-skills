@@ -1,0 +1,23 @@
+BÁO CÁO QUÉT TỰ ĐỘNG
+Công cụ:        axe-core 4.10, chạy trong trình duyệt
+Bản được quét:  Kệ Nghe 2.3.0 (máy chủ thử)
+Ngày quét:      08/01/2027
+Bộ luật:        wcag2a, wcag2aa, wcag21aa, wcag22aa
+
+Trang đã quét
+  /              Trang chủ
+  /tim           Tìm sách
+
+Kết quả
+  Vi phạm (violations):            0
+  Đạt (passes):                   61
+  Cần người xem lại (incomplete): 14
+  Không áp dụng (inapplicable):   38
+
+Chi tiết "cần người xem lại"
+  color-contrast        9   chữ nằm trên ảnh bìa hoặc nền có hiệu ứng, công cụ không tính được
+  aria-hidden-focus     3   phần tử có thể nhận được tiêu điểm trong vùng ẩn
+  video-caption         1   không xác định được có phụ đề hay không
+  target-size           1   nút chồng một phần lên nút khác
+
+Điểm hiển thị trên bảng điều khiển: 100/100

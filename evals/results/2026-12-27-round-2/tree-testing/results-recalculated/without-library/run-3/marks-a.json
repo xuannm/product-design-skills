@@ -1,0 +1,51 @@
+{
+ "id": "q31",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "the tree has two places where a return can start: Orders > Return an item, and the Help page",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "| **Either correct place** | **30 (75%)** | **27 (73%)** |",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Keep \"Return an item\" under Orders.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "U07, U19 and U33 finished every task in 1–2 seconds.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "15 of the 20 people who succeeded went back up on the way.",
+   "note": "Gives 15 of 20 (three fast participants excluded) instead of 15 of 23; both match the data."
+  },
+  "06": {
+   "pass": true,
+   "evidence": "13 of 37 chose Help > Delivery.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "T2 and T3 are too close to rank on success alone",
+   "note": "Interval is given in the results; the opening lines already rank T1 before it appears."
+  },
+  "08": {
+   "pass": true,
+   "evidence": "absent: looked for T2 called failed or a failure; it is only called a priority or problem",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "Add a prominent \"Track a parcel\" link there",
+   "note": "Check is stated separately: retest T2 and T3 with the new labels, using new participants."
+  }
+ },
+ "wrong_claims": []
+}

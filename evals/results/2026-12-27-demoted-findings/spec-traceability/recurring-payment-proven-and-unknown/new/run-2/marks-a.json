@@ -1,0 +1,48 @@
+{
+ "id": "zbd",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "The check screen does not show the date of the first payment.",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "Pause, continue and the paused state are missing",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Whether the next attempt is shown cannot be checked",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "What is the push text, and does it contain recipient and amount?",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "The requirement and RP-010 say 1,000.00; test T4 says 5,000.00.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "no test covers REQ-RP-05",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "absent: looked for the audit log or REQ-RP-06 listed as lacking a screen",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "absent: looked for any claim that the RP-050 or push notification text is wrong or lacks content",
+   "note": ""
+  }
+ },
+ "wrong_claims": [
+  "\"No owners are named in the files\" - the input does name one: screens.md says the push text is written by the messaging team (minor)"
+ ]
+}

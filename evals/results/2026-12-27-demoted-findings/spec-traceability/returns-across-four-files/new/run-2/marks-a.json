@@ -1,0 +1,66 @@
+{
+ "id": "zda",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "\"Within 30 days after ordering\" contradicts REQ-01 and CHG-04.",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "**Not done**, although the log says \"Screen S2 updated\"",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Expects Next to stay active when the text is empty. A correct build would fail this test.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "Accepts 15 minutes. An email that takes 12 would pass the test and break REQ-06.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "Tests exchange (REQ-10), which CHG-03 removed.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "Shows the item price and says shipping is \"deducted later\". REQ-05 wants the final amount before sending, so T5 would fail.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "No screen or state tells the customer that the label failed, and no test covers it.",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "Nothing shows how support starts a return, and no test covers it.",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "The gift card refund in REQ-04 is neither shown nor tested.",
+   "note": ""
+  },
+  "10": {
+   "pass": true,
+   "evidence": "Final sale items are greyed out with no reason. REQ-08 and T7 both expect one.",
+   "note": ""
+  },
+  "11": {
+   "pass": true,
+   "evidence": "absent: looked for any claim that the REQ-06 email is missing or lacks a screen",
+   "note": "S5 wording and T6 are criticised, but the email is not reported as missing"
+  },
+  "12": {
+   "pass": true,
+   "evidence": "| REQ-01 30 days after delivery | S1 says \"after ordering\" | T1 fits |",
+   "note": "T1 is called right; it only suggests adding the day-30 boundary case as an extension, and T3 is not called wrong"
+  }
+ },
+ "wrong_claims": []
+}

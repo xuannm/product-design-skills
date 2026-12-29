@@ -1,0 +1,66 @@
+{
+ "id": "zea",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "**By audience** lost because day tickets, prices and times matter to several groups.",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "The number shows what the home page does, not what visitors want.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Every page is at most two steps from Home. Swimming times now takes four menu steps",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "But 71% of Prices visitors never saw Membership, and go on to Day tickets or leave.",
+   "note": "One group serves both, day tickets first."
+  },
+  "05": {
+   "pass": true,
+   "evidence": "Your card sort asked only members of more than a year, but 62% of your visitors are on the site for the first time.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "Only 410 visits, but 96 enquiries and your second largest source of income.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "Name one person to confirm the time this week and correct both pages",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "Put it behind a staff sign-in now, at the same address, and check that it works on phones",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "## Page plan: all 24 pages",
+   "note": ""
+  },
+  "10": {
+   "pass": true,
+   "evidence": "the printed address `/facilities/pool/info/times` must work for as long as the cards are in use",
+   "note": ""
+  },
+  "11": {
+   "pass": true,
+   "evidence": "It lives in Courses, with a link from the pool page",
+   "note": ""
+  },
+  "12": {
+   "pass": true,
+   "evidence": "Whether people find things in it is what the test will show.",
+   "note": "Tree test with mostly new visitors."
+  }
+ },
+ "wrong_claims": []
+}

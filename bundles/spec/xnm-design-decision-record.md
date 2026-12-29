@@ -1,0 +1,91 @@
+# xnm-design-decision-record
+
+> Record a design decision so that it can be found, understood and reopened later: the question, the options considered, the evidence, what was chosen and why, who decided, and what would change it. Use when a design choice is made or challenged. Not for listing what changed between two versions (use xnm-design-change-log) or for open questions to engineering (use xnm-technical-input-to-design).
+
+*How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
+
+---
+
+# Design Decision Record
+
+Use when a design choice is made that someone will later ask about: why is it this way, who agreed, can we change it? A decision that lives only in a meeting or a chat thread is made again every few months, usually worse. A record takes ten minutes and saves the argument.
+
+## Industry
+This skill carries no industry knowledge. Read the industry or topic from the request (`--fintech`, `--privacy`, `Industry: health`, or the product described; several may be named). For each, find the pack skill `xnm-<industry>-pack`, or a pack file the user attached, and read its `references/xnm-design-decision-record.md`; if the pack has no such file, read its `references/domain-brief.md`. Apply the pack on top of this skill: the stricter rule wins and each problem is reported once. Name the packs applied in the report. With no pack, run as written, say so, and list what a specialist should still check. Ask once if the industry is unclear and would change the result.
+
+## The answer
+- The reader wants the result, not the method. Start with the result and what to do first, in the user's language and in the form they asked for: a list, a message, a slide, a file.
+- The template of this skill is for a full report. Use it as it is when a report is asked for or several people will work from it. Otherwise give its content and leave out parts that are empty, repeat the request or only show the work done.
+- When nothing is wrong, say so plainly. A check that would be good to have is optional and does not hold up a yes.
+- Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not be judged.
+
+## Inputs
+- The question that had to be decided, and the screens, flows or rules it concerns.
+- The options that were on the table, including the ones rejected.
+- The evidence: research findings, test results, analytics, requirements, constraints from engineering, law or brand, review findings.
+- Who took part and who had the authority to decide.
+
+## Process
+1. **Decide whether it deserves a record.** Record a decision when it is hard to reverse, was disputed, departs from a pattern or a guideline, trades one user group or goal against another, or rests on evidence that may change. Routine choices that follow the design system need none.
+2. **State the question** as one sentence that could have been answered differently: "Do we ask for the account before or after showing the price?"
+3. **List the options** actually considered, at least two, each with what it would mean for the user and what it would cost. Include "do nothing" where it was a real option.
+4. **Attach the evidence** to each option, with its source and its strength:
+   | Strength | Meaning |
+   |---|---|
+   | Measured | From a test, a study or analytics of this product; give the number and the sample |
+   | Observed elsewhere | From a benchmark or published research; give the source |
+   | Constraint | A requirement, a law, a technical limit; give the ID or the document |
+   | Judgement | The team's experience; say whose |
+   Evidence that argues against the chosen option is recorded too.
+5. **Record the decision:** the option chosen, the reason in two or three sentences, and the trade-off accepted, in plain words: what was given up, and for whom.
+6. **Record who decided and how:** the person with the authority, those consulted, the date, and anyone who disagreed and why. A decision nobody owned is recorded as `not decided`.
+7. **State what would reopen it:** the conditions under which the decision should be looked at again (a metric below a value, a new regulation, a technical limit removed, a date).
+8. **Link it:** to the screens (frame names and node IDs), to the requirements (`REQ-`), to review findings, to the changes that implement it (`CHG-` in `xnm-design-change-log`), and to earlier decisions it replaces.
+9. **Give it an ID** that is never reused (`DEC-001`) and a status: `proposed`, `decided`, `superseded by DEC-…`, `reversed`. A record is never edited to say something else: a new record supersedes it.
+10. **Keep the records where the team looks:** one list, newest first, with ID, question, decision in one line, date and status. In Figma, after the user approves writing to the file, a page `Decisions` with one card per record and a small `DEC-012` tag next to the frames it concerns, in a separate locked layer.
+
+## Rules
+| Code | Rule |
+|---|---|
+| DDR-01 | The record states a question that had more than one reasonable answer |
+| DDR-02 | At least two options are described, with the consequence of each for the user |
+| DDR-03 | Every piece of evidence has a source and a strength; evidence against the choice is included |
+| DDR-04 | The trade-off is named: what was given up, and for whom |
+| DDR-05 | A named person decided; disagreement is recorded, not smoothed over |
+| DDR-06 | The record says what would reopen the decision |
+| DDR-07 | It links to the screens, requirements and changes it concerns |
+| DDR-08 | Records are never rewritten; a later decision supersedes the earlier one and both stay |
+| DDR-09 | Nothing is invented: a reason, a number or an agreement that nobody can confirm is written as `not recorded` |
+| DDR-10 | Nothing is written to a Figma file or a tracker without the user's approval |
+
+## Weak and strong
+| | Weak | Strong |
+|---|---|---|
+| Question | "Checkout design" | "Do we require an account before payment?" |
+| Options | Only the chosen one | "A: account first. B: guest checkout, account offered after payment. C: account optional at the address step" |
+| Evidence | "Users prefer it" | "Test of 12 March, 8 participants: 5 abandoned at the account wall (Measured). Fraud team needs an email for every order (Constraint, REQ-PAY-004)" |
+| Trade-off | Not mentioned | "We give up marketing consent at sign-up for about a third of buyers, to remove the main cause of abandonment" |
+| Decider | "The team agreed" | "Decided by the product owner on 14 March; the CRM lead disagreed: fewer accounts" |
+| Reopen | Never | "Review if account creation after purchase stays below 20 % for a quarter" |
+| Later change | The old record edited | "DEC-031 supersedes DEC-012" and both are kept |
+
+## Output
+```
+# DEC-<number> – <the question> – <status> – <date>
+## Context: what had to be decided, and what it concerns (screens with node IDs, flows, rules)
+## Options: option · what it means for the user · cost
+## Evidence: statement · source · strength · supports or argues against which option
+## Decision and reason
+## Trade-off accepted
+## Decided by · consulted · disagreed (and why)
+## Reopen when
+## Links: requirements · findings · changes · supersedes or superseded by
+```
+And the list:
+```
+| ID | Question | Decision | Date | Status |
+```
+
+---
+
+© 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

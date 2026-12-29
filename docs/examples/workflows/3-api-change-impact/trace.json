@@ -1,0 +1,43 @@
+{
+  "requirements": [
+    {"id": "REQ-TRF-001", "title": "Offer sending on unused tickets"},
+    {"id": "REQ-TRF-002", "title": "Accept email address or phone number"},
+    {"id": "REQ-TRF-003", "title": "Refuse a recipient without an account"},
+    {"id": "REQ-TRF-004", "title": "Show ticket, recipient and warning before sending"},
+    {"id": "REQ-TRF-005", "title": "Show the new holder"},
+    {"id": "REQ-TRF-006", "title": "Remove the ticket from the sender's list"},
+    {"id": "REQ-TRF-007", "title": "Show the ticket to the recipient"},
+    {"id": "REQ-TRF-008", "title": "Tell the recipient by email", "targets": [{"kind": "email", "id": "EML-03"}]},
+    {"id": "REQ-TRF-009", "title": "Refuse a used ticket"},
+    {"id": "REQ-TRF-010", "title": "Keep the purchase in the order history"}
+  ],
+  "screens": [
+    {"id": "TRF-010", "name": "My tickets", "requirements": ["REQ-TRF-006"]},
+    {"id": "TRF-020", "name": "Ticket", "requirements": ["REQ-TRF-001", "REQ-TRF-009"]},
+    {"id": "TRF-030", "name": "Who gets it?", "requirements": ["REQ-TRF-002", "REQ-TRF-003"]},
+    {"id": "TRF-040", "name": "Check and send", "requirements": ["REQ-TRF-004"]},
+    {"id": "TRF-050", "name": "Ticket sent", "requirements": ["REQ-TRF-005"]},
+    {"id": "TRF-060", "name": "My tickets of the recipient", "requirements": ["REQ-TRF-007"]},
+    {"id": "TRF-070", "name": "Order history", "requirements": ["REQ-TRF-010"]}
+  ],
+  "tests": [
+    {"id": "TC-TRF-01", "requirements": ["REQ-TRF-001"]},
+    {"id": "TC-TRF-02", "requirements": ["REQ-TRF-002"]},
+    {"id": "TC-TRF-03", "requirements": ["REQ-TRF-002"]},
+    {"id": "TC-TRF-04", "requirements": ["REQ-TRF-003"]},
+    {"id": "TC-TRF-05", "requirements": ["REQ-TRF-004"]},
+    {"id": "TC-TRF-06", "requirements": ["REQ-TRF-005", "REQ-TRF-006"]},
+    {"id": "TC-TRF-07", "requirements": ["REQ-TRF-007", "REQ-TRF-008"]},
+    {"id": "TC-TRF-08", "requirements": ["REQ-TRF-009"]},
+    {"id": "TC-TRF-09", "requirements": ["REQ-TRF-010"]}
+  ],
+  "changes": [
+    {"id": "CHG-001", "title": "The recipient has to accept", "screens": ["TRF-010", "TRF-020", "TRF-050", "TRF-060"], "requirements": ["REQ-TRF-001", "REQ-TRF-005", "REQ-TRF-006", "REQ-TRF-007", "REQ-TRF-008"]},
+    {"id": "CHG-002", "title": "An offer expires", "screens": ["TRF-010", "TRF-050"], "requirements": ["REQ-TRF-006"]},
+    {"id": "CHG-003", "title": "The sender can take an offer back", "screens": ["TRF-020", "TRF-040"], "requirements": ["REQ-TRF-004"]},
+    {"id": "CHG-004", "title": "No phone number any more", "screens": ["TRF-030"], "requirements": ["REQ-TRF-002"]},
+    {"id": "CHG-005", "title": "The recipient needs no account", "screens": ["TRF-030", "TRF-060"], "requirements": ["REQ-TRF-003", "REQ-TRF-007", "REQ-TRF-008"]},
+    {"id": "CHG-006", "title": "Only one open offer per ticket", "screens": ["TRF-020"], "requirements": ["REQ-TRF-001"]},
+    {"id": "CHG-007", "title": "Field transferred_at is now accepted_at", "screens": [], "requirements": []}
+  ]
+}

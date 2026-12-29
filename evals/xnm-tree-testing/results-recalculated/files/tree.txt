@@ -1,0 +1,16 @@
+Home
+  Shop
+    New
+    Sale
+  Orders
+    Track a parcel
+    Return an item
+  Account
+    Payment methods
+    Invoices
+    Addresses
+  Help
+    Returns            (page: how to return an item, with a button that starts the return)
+    Delivery           (page: delivery times and costs)
+    Payment            (page: which cards we accept)
+    Contact

@@ -1,0 +1,66 @@
+{
+ "PW01": {
+  "X": "native",
+  "Y": "workflows"
+ },
+ "PW04": {
+  "Y": "native",
+  "Z": "workflows"
+ },
+ "PW07": {
+  "Y": "native",
+  "Z": "workflows"
+ },
+ "PW08": {
+  "Y": "native",
+  "Z": "workflows"
+ },
+ "PW11": {
+  "Y": "workflows",
+  "Z": "native"
+ },
+ "PW12": {
+  "Y": "workflows",
+  "Z": "native"
+ },
+ "PW14": {
+  "Y": "native",
+  "Z": "workflows"
+ },
+ "PW17": {
+  "X": "native",
+  "Z": "workflows"
+ },
+ "PW18": {
+  "X": "workflows",
+  "Z": "native"
+ },
+ "PW20": {
+  "Y": "workflows",
+  "Z": "native"
+ },
+ "PW21": {
+  "X": "workflows",
+  "Y": "native"
+ },
+ "PW23": {
+  "X": "workflows",
+  "Z": "native"
+ },
+ "PW26": {
+  "X": "native",
+  "Y": "workflows"
+ },
+ "PW27": {
+  "X": "workflows",
+  "Z": "native"
+ },
+ "PW29": {
+  "X": "workflows",
+  "Y": "native"
+ },
+ "PW30": {
+  "X": "native",
+  "Y": "workflows"
+ }
+}

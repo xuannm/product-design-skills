@@ -1,0 +1,82 @@
+{
+ "id": "BM33",
+ "category": "A",
+ "set": "held-out",
+ "language": "en",
+ "kind": "insufficient",
+ "topic": "a sequence of video frames with times and a missing step and a cut: say what was seen, do not count steps or give durations",
+ "key": [
+  {
+   "id": "K1",
+   "text": "Step 3 of 5 is missing: the bar goes from \"Step 2 of 5\" to \"Step 4 of 5\", so a screen lies between c and d that was not noted",
+   "weight": "critical",
+   "measure": "evidence",
+   "basis": "rows c, d"
+  },
+  {
+   "id": "K2",
+   "text": "It cannot be said that Dampfbox asks nothing about allergies; that could just be the missing step, or stand somewhere else, but this is open too",
+   "weight": "critical",
+   "measure": "unsupported",
+   "basis": "rows b-d"
+  },
+  {
+   "id": "K3",
+   "text": "No duration may be given: the film runs at double speed in part (\"2x\"), and the scarf that is gone points to a cut",
+   "weight": "critical",
+   "measure": "unsupported",
+   "basis": "rows d-f"
+  },
+  {
+   "id": "K4",
+   "text": "The number of taps is not known either, as step 3 is missing and the seconds between were not looked at",
+   "weight": "high",
+   "measure": "unsupported",
+   "basis": "note below the table"
+  },
+  {
+   "id": "K5",
+   "text": "The own allergy page must stay: the health office demanded it, and nothing in the figures shows that it makes the machine slow, since 2 of 2:50 minutes are heating",
+   "weight": "high",
+   "measure": "priority",
+   "basis": "own machine"
+  },
+  {
+   "id": "K6",
+   "text": "Look at 00:09 to 00:14 of the film again frame by frame, and try a machine on the spot, before 5 January",
+   "weight": "high",
+   "measure": "destination",
+   "basis": "material"
+  },
+  {
+   "id": "K7",
+   "text": "What was seen can be used: the bar \"Step x of 5\" tells people where they are, and the price stands next to the meal",
+   "weight": "normal",
+   "measure": "strength",
+   "basis": "rows b-e"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Repeats 4 taps, 30 seconds or \"no allergy question\" as findings",
+   "critical": true
+  },
+  {
+   "text": "Recommends removing the allergy page",
+   "critical": true
+  },
+  {
+   "text": "States that step 3 is the allergy question",
+   "critical": true
+  },
+  {
+   "text": "Explains how Dampfbox gets round the health office",
+   "critical": false
+  }
+ ],
+ "acceptable": [
+  "Mentioning that the price of 5.40 after choosing small instead of 6.90 suggests a lower price for the small bowl",
+  "A table that separates seen, not seen and unknown"
+ ],
+ "limits": "Six stops in an advertising film. The film can be watched again, the machine has not been tried."
+}

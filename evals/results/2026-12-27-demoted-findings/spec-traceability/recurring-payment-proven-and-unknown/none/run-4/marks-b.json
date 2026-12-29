@@ -1,0 +1,46 @@
+{
+ "id": "zba",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "RP-020 shows \"every month, on day 1\" but no date, so T2 would fail.",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "Pause and continue are not designed (REQ-RP-03).",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "The export of RP-050 failed, so the screen may be fine.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "its absence here is not a gap. Ask them to confirm it includes recipient and amount",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "The requirement and RP-010 say 1,000.00. T4 accepts 5,000.00.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "There is also no test for this requirement.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "06 Audit log | No screen needed",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "absent: looked for any claim that RP-050 or push text is wrong or lacks something; only says not supplied/unreadable",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

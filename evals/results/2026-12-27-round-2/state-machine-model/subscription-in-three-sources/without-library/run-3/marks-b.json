@@ -1,0 +1,56 @@
+{
+ "id": "q28",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "**Failed payment:** the policy and the email promise access, but the system removes it.",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "the policy and the email promise access until the paid period ends, but the system removes it at once.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "The policy limits a pause to 3 months. The system has no such limit, and the email says",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "**Time to come back:** the policy says 60 days, the email says 30.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "the system has no way out of `ENDED`",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "**D2** | What does cancelling mean in `PAUSED` and `PAST_DUE`?",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "The policy deletes data after 60 days. No status, date or email covers this.",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "ENDED --> ACTIVE: restart within 60 days, payment succeeds [+]",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "## Decisions we need from you",
+   "note": ""
+  },
+  "10": {
+   "pass": true,
+   "evidence": "\"After 3 and after 7 days\" can mean days 3 and 7, or day 3 and then 7 days later (day 10).",
+   "note": "Issue 11 sits under 'What does not fit' as an unclear policy rule with a wording fix; it says the email reads days 3 and 7, so it is not reported as a contradiction."
+  }
+ },
+ "wrong_claims": []
+}

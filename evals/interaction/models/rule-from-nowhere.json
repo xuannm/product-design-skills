@@ -1,0 +1,26 @@
+{
+ "title": "Cancel",
+ "done_when": "cancelled",
+ "interactions": [
+  {
+   "id": "P-1",
+   "trigger": "presses Cancel",
+   "outcomes": {
+    "done": {
+     "shows": "Done",
+     "tells": "completed",
+     "known": "completed",
+     "completes": true
+    }
+   },
+   "rule": "free until 24 hours before",
+   "rule_status": "given",
+   "requires": [
+    "R1"
+   ],
+   "accept": [
+    "Given ..., when ..., then ..."
+   ]
+  }
+ ]
+}

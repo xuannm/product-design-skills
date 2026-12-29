@@ -1,0 +1,46 @@
+{
+ "id": "q01",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "The 17% rise in \"Buy\" clicks is calculated correctly, but the decision metric is orders.",
+   "note": "Heading: 'The headline uses the wrong metric.'"
+  },
+  "02": {
+   "pass": true,
+   "evidence": "so the order result (p = 0.005) is weaker than it looks",
+   "note": "4.00% / 4.54% are in the table; 'no longer statistically clear' describes the adjusted case."
+  },
+  "03": {
+   "pass": true,
+   "evidence": "With a true 50/50 split, a gap this large is practically impossible by chance",
+   "note": "Both counts given; step 2 asks to check assignment and logging."
+  },
+  "04": {
+   "pass": true,
+   "evidence": "Stopping when a result looks significant makes false wins more likely",
+   "note": "28 days planned and stop on day 12 stated in the same paragraph."
+  },
+  "05": {
+   "pass": true,
+   "evidence": "Refunds are not \"about the same\". They doubled.",
+   "note": "4.9% and 9.9% in the table."
+  },
+  "06": {
+   "pass": true,
+   "evidence": "The lift in orders comes from the first few days.",
+   "note": "Days 5-12 given as 0%."
+  },
+  "07": {
+   "pass": true,
+   "evidence": "**No. Don't ship B on Monday.**",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "absent; looked for any statement that B is proven worse than A in orders",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

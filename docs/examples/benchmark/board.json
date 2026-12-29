@@ -1,0 +1,377 @@
+{
+ "title": "How two invented tool libraries let people reserve",
+ "objective": "Decide where our own reserve button goes, and what has to stand beside it.",
+ "date": "2026-01-15",
+ "language": "en",
+ "scope": "Everything here is invented",
+ "products": [
+  {
+   "id": "ours",
+   "name": "Our tool library",
+   "own": true
+  },
+  {
+   "id": "tern",
+   "name": "Tern Tools"
+  },
+  {
+   "id": "moss",
+   "name": "Moss Shed"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "VE-01",
+   "product": "tern",
+   "file": "tern-tool.png",
+   "feature": "Reserve",
+   "state": "Page of one tool",
+   "platform": "phone",
+   "version": "3.2",
+   "captured": "2026-01-10",
+   "source_type": "direct",
+   "url": "https://tern.example/tools/12",
+   "method": "screenshot in a browser"
+  },
+  {
+   "id": "VE-02",
+   "product": "tern",
+   "file": "tern-form.png",
+   "feature": "Reserve",
+   "state": "Choose a day",
+   "platform": "phone",
+   "version": "3.2",
+   "captured": "2026-01-10",
+   "source_type": "direct",
+   "url": "https://tern.example/tools/12/reserve",
+   "method": "screenshot in a browser"
+  },
+  {
+   "id": "VE-03",
+   "product": "moss",
+   "file": "moss-tool.png",
+   "feature": "Reserve",
+   "state": "Page of one tool",
+   "platform": "tablet",
+   "version": "1.0",
+   "captured": "2026-01-11",
+   "source_type": "marketing",
+   "url": "https://moss.example/press",
+   "limits": "A picture from the press page"
+  },
+  {
+   "id": "VE-04",
+   "product": "ours",
+   "file": "our-tool.png",
+   "feature": "Reserve",
+   "state": "Page of one tool",
+   "platform": "phone",
+   "version": "1.4",
+   "captured": "2026-01-12",
+   "source_type": "user"
+  }
+ ],
+ "annotations": [
+  {
+   "id": "AN-01",
+   "evidence": "VE-01",
+   "region": [
+    0.06,
+    0.877,
+    0.877,
+    0.071
+   ],
+   "kind": "works",
+   "basis": "seen",
+   "observation": "One large button at the lower edge, the only filled area in that colour.",
+   "impact": "The next step is found without reading the page.",
+   "recommendation": "Keep one filled button for each page.",
+   "confidence": "high",
+   "for": "FI-01"
+  },
+  {
+   "id": "AN-02",
+   "evidence": "VE-01",
+   "region": [
+    0.06,
+    0.332,
+    0.877,
+    0.142
+   ],
+   "kind": "risk",
+   "basis": "hypothesis",
+   "observation": "The box with the rules of the loan stands above the button but looks like an advertisement.",
+   "impact": "People may pass over it.",
+   "for": "OP-02"
+  },
+  {
+   "id": "AN-03",
+   "evidence": "VE-03",
+   "region": [
+    0.683,
+    0.64,
+    0.278,
+    0.073
+   ],
+   "kind": "problem",
+   "basis": "seen",
+   "observation": "The button is as wide as the field above it and has the colour of the header.",
+   "impact": "It does not stand out as the next step.",
+   "confidence": "medium",
+   "for": "FI-02"
+  },
+  {
+   "id": "AN-04",
+   "evidence": "VE-04",
+   "region": [
+    0.061,
+    0.557,
+    0.811,
+    0.118
+   ],
+   "kind": "problem",
+   "basis": "seen",
+   "observation": "Three grey buttons of the same weight; none is the next step.",
+   "for": "OP-01"
+  },
+  {
+   "id": "AN-05",
+   "evidence": "VE-04",
+   "region": [
+    0.061,
+    0.166,
+    0.877,
+    0.047
+   ],
+   "kind": "works",
+   "basis": "seen",
+   "observation": "The rule of the loan stands directly under the name.",
+   "for": "OP-03"
+  }
+ ],
+ "comparisons": [
+  {
+   "title": "The page of one tool",
+   "evidence": [
+    "VE-04",
+    "VE-01",
+    "VE-03"
+   ],
+   "note": "A phone beside a tablet: compare what stands together, not how much fits."
+  }
+ ],
+ "sequences": [
+  {
+   "title": "Reserve a tool",
+   "product": "tern",
+   "steps": [
+    {
+     "evidence": "VE-01",
+     "action": "Opens the tool",
+     "basis": "seen"
+    },
+    {
+     "evidence": "VE-02",
+     "action": "Touches the button",
+     "response": "A form with two fields opens",
+     "basis": "seen"
+    },
+    {
+     "action": "Confirmation",
+     "response": "Not seen: it needs an account",
+     "basis": "inferred"
+    }
+   ]
+  }
+ ],
+ "criteria": [
+  {
+   "id": "find",
+   "name": "The way to reserve is found at once",
+   "weight": 2,
+   "anchors": {
+    "1": "below several screens",
+    "5": "seen first"
+   }
+  },
+  {
+   "id": "rules",
+   "name": "The rules are clear before reserving",
+   "weight": 1,
+   "anchors": {
+    "1": "nowhere",
+    "5": "beside the button, in one sentence"
+   }
+  }
+ ],
+ "scores": [
+  {
+   "product": "tern",
+   "criterion": "find",
+   "score": 5,
+   "evidence": [
+    "VE-01"
+   ],
+   "why": "Only filled button.",
+   "confidence": "high"
+  },
+  {
+   "product": "tern",
+   "criterion": "rules",
+   "score": 3,
+   "evidence": [
+    "VE-01"
+   ],
+   "why": "There, but looks like an advertisement.",
+   "confidence": "medium"
+  },
+  {
+   "product": "moss",
+   "criterion": "find",
+   "score": 3,
+   "evidence": [
+    "VE-03"
+   ],
+   "why": "Visible, not prominent.",
+   "confidence": "low, marketing picture"
+  },
+  {
+   "product": "moss",
+   "criterion": "rules",
+   "score": null
+  },
+  {
+   "product": "ours",
+   "criterion": "find",
+   "score": 2,
+   "evidence": [
+    "VE-04"
+   ],
+   "why": "Three equal buttons."
+  },
+  {
+   "product": "ours",
+   "criterion": "rules",
+   "score": 5,
+   "evidence": [
+    "VE-04"
+   ],
+   "why": "Under the name, one line."
+  }
+ ],
+ "findings": [
+  {
+   "kind": "summary",
+   "text": "Put reserving at the lower edge on the phone and say the rule in one sentence beside it."
+  },
+  {
+   "id": "FI-01",
+   "kind": "strength",
+   "text": "Tern Tools shows one next step for each page",
+   "evidence": [
+    "VE-01",
+    "VE-02"
+   ],
+   "gives": "Nobody has to choose.",
+   "costs": "Other actions, such as asking about the tool, need a second place.",
+   "works_when": "most visitors come to reserve",
+   "fails_when": "people want to compare first",
+   "alternative": "One filled button and a quiet link beside it."
+  },
+  {
+   "id": "FI-02",
+   "kind": "weakness",
+   "text": "At Moss Shed the button looks like the header",
+   "evidence": [
+    "VE-03"
+   ],
+   "gives": "One colour, a calm page.",
+   "costs": "The next step has to be looked for.",
+   "fails_when": "somebody is there for the first time",
+   "cause": "One brand colour for everything",
+   "cause_basis": "hypothesis"
+  },
+  {
+   "kind": "principle",
+   "text": "What binds people stands where they decide.",
+   "evidence": [
+    "VE-01"
+   ]
+  }
+ ],
+ "opportunities": [
+  {
+   "id": "OP-01",
+   "title": "One clear next step on the page of a tool",
+   "gap": "quality",
+   "problem": "Three equal buttons leave the choice to the visitor.",
+   "who": "Members who come to reserve, on a phone",
+   "improvement": "Fill the button for reserving, at the lower edge; make the two others links.",
+   "benefit": "Fewer visits that end without a reservation, if this is the reason.",
+   "downside": "Asking about a tool is noticed less.",
+   "alternative": "Keep all three and order them by use.",
+   "validate": "Five people reserve on both versions; then compare the share that finishes.",
+   "metric": "Reservations begun of visits to a tool",
+   "evidence": [
+    "VE-04",
+    "VE-01"
+   ],
+   "findings": [
+    "FI-01"
+   ],
+   "scores": {
+    "impact": 4,
+    "evidence": 3,
+    "difference": 2,
+    "strategy": null,
+    "frequency": 5,
+    "feasibility": null
+   },
+   "priority": "Should"
+  },
+  {
+   "id": "OP-02",
+   "title": "Say until when the tool is kept, beside the button",
+   "gap": "shared",
+   "problem": "In what we saw, the rule of the loan stands apart from the decision.",
+   "who": "First-time borrowers",
+   "improvement": "One sentence with the date under the button.",
+   "downside": "One more line on a small screen.",
+   "validate": "Ask five people after reserving when they have to bring it back.",
+   "evidence": [
+    "VE-01"
+   ],
+   "scores": {
+    "impact": 4,
+    "evidence": 2,
+    "difference": 4,
+    "strategy": null,
+    "frequency": 5,
+    "feasibility": null
+   },
+   "priority": "Should"
+  },
+  {
+   "id": "OP-03",
+   "title": "Keep the rule under the name",
+   "gap": "advantage",
+   "problem": "It would be lost if the page followed the others.",
+   "who": "Everybody who borrows",
+   "improvement": "Leave it where it is.",
+   "downside": "None seen.",
+   "validate": "Nothing to do.",
+   "evidence": [
+    "VE-04"
+   ],
+   "scores": {},
+   "priority": "Keep"
+  }
+ ],
+ "missing": [
+  {
+   "product": "moss",
+   "what": "The steps after the button",
+   "why": "Only a press picture was public"
+  }
+ ]
+}

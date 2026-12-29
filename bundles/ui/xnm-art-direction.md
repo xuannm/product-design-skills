@@ -1,0 +1,334 @@
+# xnm-art-direction
+
+> Give a product or screen a visual direction of its own and turn it into decisions that can be built: idea, composition, type, colour, shape, images, motion, and what to avoid. Also three really different concepts to choose from, a direction read from a moodboard or screenshots, or the next look of an existing product. Use for it looks generic, find us a look, show me three directions, redesign the look. Not for a small change inside an agreed look (use xnm-visual-hierarchy-design), judging a finished screen (use xnm-visual-design-review), ideas for functions (use xnm-ideation) or building tokens and components from it (use xnm-concept-to-system).
+
+*How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
+
+---
+
+# Art Direction
+
+Use when somebody has to decide what a product looks like, and why it may not look like any other. The result is a direction that two people can build separately and arrive at screens that belong together.
+
+## Industry
+This skill carries no industry knowledge. Read the industry or topic from the request (`--fintech`, `--privacy`, `Industry: health`, or the product described; several may be named). For each, find the pack skill `xnm-<industry>-pack`, or a pack file the user attached, and read its `references/xnm-art-direction.md`; if the pack has no such file, read its `references/domain-brief.md`. Apply the pack on top of this skill: the stricter rule wins and each problem is reported once. Name the packs applied in the report. With no pack, run as written, say so, and list what a specialist should still check. Ask once if the industry is unclear and would change the result.
+
+## The answer
+- The reader wants the result, not the method. Start with the result and what to do first, in the user's language and in the form they asked for: a list, a message, a slide, a file.
+- The template of this skill is for a full report. Use it as it is when a report is asked for or several people will work from it. Otherwise give its content and leave out parts that are empty, repeat the request or only show the work done.
+- When nothing is wrong, say so plainly. A check that would be good to have is optional and does not hold up a yes.
+- Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not be judged.
+
+## Project limits
+Look whether the project has said what it is built with: in this conversation, its instructions, an attached or connected technical workbook, engineering documents. If so, use it without asking again: a confirmed hard limit is kept or named, with its source; an unknown one becomes a question, never a limit and never a promise. If not, go on, and ask one question only where the answer would change the result. An exploration ("forget the limits") stays free and says what it would need. How to read, set up or judge it: `xnm-technical-input-to-design`. The same for its design system (library, tokens, component list, guidelines, configuration workbook): use what is there, then its variants, then extend, and only then something new, with the reason. Names and values come from the source; what was not seen is not claimed. No system: work without one and do not set one up unasked.
+
+## Which way in
+| The user has | Do |
+|---|---|
+| A brief, an idea | One direction, shown on the hardest real screen. Three only if a choice is asked for: `references/concepts.md` |
+| Pictures or a product they like, or a product of their own | `references/references-and-existing.md` first |
+| An approved look and a small wish | No direction. Do the wish |
+
+**Read little, look much.** This page is enough for one screen. The time belongs to the picture: build, open, look, improve.
+
+## Process
+1. **Take the facts.** Who, where, in what moment; what they do here; the real texts and numbers; what stays from brand and system.
+2. **Find a picture or form that says the content.** Not a style. Best is one in which the content is the picture: the slice of a circle is the tax that is taken off; the page goes down through the river it writes about. Different content gets different form also inside one page.
+3. **Give the main thing the strongest place and ground,** together with its action. Everything else is quieter: the colour that calls belongs only to what waits for the person, and the largest picture never to what is already fine. If there is a way out, it is seen in the picture, not only named. On a phone all this stands in the first view.
+4. **Decide in values:** letters (one family can have character), two or three colours with jobs, corners, distances, how numbers are set. Reasons come from the subject.
+5. **Build it whole,** with real content, large and small window, and with joy in the details: a drawing one looks at twice, a line break that sits, a colour of this season or place.
+6. **Open it and look.** What is seen first? Does it need an explanation? Is a title in one piece, a field a field? Is anything there only to be special? Is everything to be read there at once, not faded in? If it feels wrong and you cannot say why, the page on composition in `xnm-visual-hierarchy-design` has the reasons and the smallest correction. Then enlarged: letters, corners, seams (the page on finish in `xnm-visual-hierarchy-design`). Correct, once or twice. `xnm-browser-check` finds cut text and contrast.
+7. **Say it in a few lines** for the people who go on: `references/brief.md` when several will build from it.
+
+## Rules
+| Code | Rule |
+|---|---|
+| ART-01 | The idea comes from the subject and helps to understand the content |
+| ART-02 | Every recommendation has a value that can be built |
+| ART-03 | What stays from brand and system is listed first and kept |
+| ART-04 | The main thing and its action stand together, first, in both windows |
+| ART-05 | Contrast, focus, targets and reading order belong to the direction |
+| ART-06 | A reference gives relations and spirit, never a layout, a drawing or a mark |
+| ART-07 | Several concepts share content and task and differ in what comes first and in form; each is finished |
+| ART-08 | Familiar controls, lists and reading order stay, unless the content gains by a change |
+| ART-09 | A direction is a proposal until the people responsible have chosen it |
+| ART-10 | A look nobody has seen rendered is called "not seen" |
+
+## Weak and strong
+| | Weak | Strong |
+|---|---|---|
+| Idea | "Modern, trustworthy, human" | "A repair is a hand-written tag on the tool: what was done, by whom, when" |
+| Picture | A nice circle beside a sum | The circle is the sum |
+| Colour | "Blue for trust" | Copper only for heat: the lid, the tea time, the button that orders |
+| Cleverness | A heading cut in half by a drawn zip | The heading whole, the bag open beside it so that one sees what fits |
+
+## Output
+The picture and the idea in one sentence, then the decisions. With several concepts: what each puts first, strong at, weak at, and one recommendation. Say what was looked at and what was not.
+
+---
+
+## File: `references/brief.md`
+
+# Art direction brief
+
+Leave out lines that do not apply, and say why if somebody would miss them. No line without a value, a rule or an example.
+
+```
+# Art direction – <product, screen> – <date> · mode A, B or C · status: proposal
+## In two sentences
+<the idea, and what a person notices first>
+## What is true here
+product · people and moment · stake · place in the market and price · content · density · platform · stays from brand and system · limits · assumed
+## The idea
+sentence · why it fits this product and no other · what people should feel, and which decision causes it
+## Decisions
+| Area | Decision, with values | Because | Rules out |
+## The signature
+what · where it appears · where it must not · what it means
+## Never here
+| Pattern | Why not here | Instead |
+## The hardest screen
+picture or layout in words with sizes · what is first, second, third
+## Worst content and accessibility
+## Open, assumed, and who decides
+```
+
+## Areas for the table of decisions
+| Area | Say at least |
+|---|---|
+| Hierarchy | what is first on every screen, by which means, how much larger or darker than the next |
+| Composition | the axis or grid, where the weight lies, what touches the edge, where nothing stands |
+| Type | families with their jobs, sizes and line heights of the roles in use, weights, how numbers are set, languages covered |
+| Colour | paper, ink, one or two others with values and shares; what each means; light and dark |
+| Space | the step, the two or three distances that make the rhythm, where it is tight on purpose |
+| Shape | corners, lines and their weights, what is round and why |
+| Surface | flat, layered, textured; when something may lift; borders or none |
+| Icons | whether at all; line, size, corner, with a word or not |
+| Illustration | subject, viewpoint, how it is drawn, what it is not used for |
+| Photography | what is shown, distance, light, people or none; what stands there while no photograph exists |
+| Motion | what moves, what it explains, how long, what never moves; with less motion |
+| Interaction | how it answers: quick and dry, or with a pause; what a press looks like; tone of messages |
+| Words | how it speaks: length, person, what it never says |
+
+A line that would be equally true for a bank, a game and a clinic is not a decision yet.
+
+---
+
+## File: `references/concepts.md`
+
+# Three concepts
+
+1. **Same for all:** content, task, window, states, what stays from the brand.
+2. **Three answers to one question that matters.** For a bank: what is the first thing to know, what I have, what I may still spend, or whether I can afford this? Three first things lead to three screens. Three styles do not.
+3. **A form for each,** taken from its answer: a calm picture with one number, a countdown day by day, a small calculator.
+4. **All three finished.** In each the main thing is seen at once and the main action is in reach. No list pulled apart, no number repeated seven times, no concept made to lose. Better two good ones than three.
+
+**Another colour, letter or corner on the same arrangement is one concept.** Write down from top to bottom what stands on each screen: "big number, list, two buttons" three times is one. `python scripts/concept_check.py concept-1.html concept-2.html concept-3.html` compares the pages without colours; it finds copies and says nothing about quality.
+
+For each: name from the idea · what comes first and why · how a button, a list and a message look · strong at · weak at · hard to build. Recommend one and say what speaks against it. The user chooses.
+
+---
+
+## File: `references/references-and-existing.md`
+
+# From references, and from an existing product
+
+## B. References
+Pictures say what somebody likes, not what they need. Read relations, then let go of the picture.
+
+1. **Ask of each picture what is liked about it,** or assume it and say so.
+2. **Look at it and measure.** Only what was really opened counts; a link that cannot be opened is named as not seen.
+   | Read | As |
+   |---|---|
+   | Composition | where the weight lies, share of empty area, what is cut or touches the edge |
+   | Contrast | largest to smallest size, darkest to lightest, thick to thin |
+   | Type | kind of letter, tight or open, capitals, how text and picture meet |
+   | Colour | shares in per cent, how many, warm or cold, pure or broken |
+   | Density and rhythm | how many things, equal or changing distances |
+   | Shape | round, square, cut, drawn by hand or by rule |
+   | Emphasis | what is seen first, and by which one means |
+   | Material | paper, light, grain, flat |
+3. **Turn each into a relation** that can move: "one shape runs out of the picture", "the title is eight times the text", "two flat colours meet without a line".
+4. **Choose two or three relations** that serve the task and drop the rest. A poster is seen once from far away; a screen is used every day from near.
+5. **Make something of its own.** Not taken over: arrangement of the parts, drawings, characters, marks, photographs, texts, a rare typeface, the exact set of colours. Test: laid side by side, one sees a relation, not a copy.
+6. **Say it openly:** what was taken as a relation, what was left out, and where the wish does not suit the product.
+
+References that contradict each other: name the contradiction and choose by the brief, not by an average.
+
+## C. Existing product
+1. **See what is there.** Screens, rules, tokens. List what is used, and how consistently: type, colours, corners, spacing, icons, tone.
+2. **Sort it.**
+   | Keep | Because people recognise it, it is approved, or it works |
+   |---|---|
+   | Sharpen | it is right but weak or uneven |
+   | Let go | habit without a meaning, or in the way |
+   | Not mine to change | logo, approved colours, legal texts, a system of others: name it and ask its owner |
+3. **Find the character that is already there:** the sentence, the green, the way a form is filled in. A good redesign often makes one existing thing larger and takes five others away.
+4. **Choose how far.**
+   | | Evolution | New look |
+   |---|---|---|
+   | When | it works, people know it, little time | the product or its market has changed, or nothing is worth recognising |
+   | Stays | structure, brand, components, habits | brand marks unless told otherwise, tasks, content |
+   | Changes | proportion, type, spacing, surfaces, the first thing | also composition and components |
+   | Show | before and after of the same screen | the same, and the way there in steps |
+   Nothing said: evolution. Say in one line why.
+5. **Inside a design system:** use its tokens and components. What the direction needs and the system lacks is a request to the system, named one by one, not a local exception.
+6. **Name the price:** which screens, components and pictures have to follow, and what looks wrong in the meantime.
+
+Facts, prices, texts and functions do not change with the look.
+
+---
+
+## File: `scripts/concept_check.py`
+
+```python
+#!/usr/bin/env python3
+"""Are several concepts really different, or one design in other colours? Compares HTML files with their colours taken away. Standard library only.
+
+  python concept_check.py concept-1.html concept-2.html concept-3.html [--json result.json]
+
+For each pair it says "same" or "different" for: order of elements, layout rules, letters (families), sizes of letters, corners, distances, lines and
+shadows. And whether the words are the same, because concepts are compared with the same content.
+Result of a pair:
+  one design     order and layout are the same, or fewer than three of the seven differ. A copy in another dress
+  look at it     three or four differ, or the layout rules are nearly the same
+  different      at least five differ, among them order or layout
+Exit code 0: every pair is different. 1: a pair is one design, or the words differ much. 3: only "look at it". 2: the call is wrong.
+
+It reads the code of the page and not the picture: styles set by a script, pictures and drawings are not seen, and it cannot say which concept is
+good, or whether two different arrangements have the same idea. That is judged on the pictures.
+"""
+import collections, difflib, html.parser, itertools, json, pathlib, re, sys
+
+COLOUR = re.compile(r"#[0-9a-f]{3,8}\b|\b(?:rgba?|hsla?|hwb|oklch|oklab|lab|lch|color|color-mix)\([^()]*(?:\([^()]*\)[^()]*)*\)", re.I)
+PAINT = re.compile(r"^(?:color|background(?:-color|-image)?|fill|stroke|border(?:-\w+)?-color|outline-color|caret-color|accent-color|text-decoration-color|color-scheme|filter|opacity)$")
+LAYOUT = re.compile(r"^(?:display|grid-(?:template|auto|column|row|area)[\w-]*|flex(?:-\w+)?|position|columns|column-count|float|order|align-\w+|justify-\w+|place-\w+|writing-mode)$")
+SPACE = re.compile(r"^(?:margin|padding|gap|row-gap|column-gap|inset)(?:-\w+)*$")
+SKIP = {"script", "style", "template", "noscript", "head", "title"}
+VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"}
+NAMES = ("order of elements", "layout rules", "letters", "sizes of letters", "corners", "distances", "lines and shadows")
+
+
+class Page(html.parser.HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.stack, self.order, self.words, self.css, self.inline = [], [], [], [], []
+
+    def handle_starttag(self, tag, attrs):
+        d = dict(attrs)
+        if not any(t in SKIP or t == "svg" for t in self.stack) and tag not in SKIP | {"html", "body", "meta", "link"}:
+            self.order.append(tag)
+            if d.get("style"):
+                self.inline.append(d["style"])
+        if tag not in VOID:
+            self.stack.append(tag)
+
+    def handle_endtag(self, tag):
+        if tag in self.stack:
+            while self.stack.pop() != tag:
+                pass
+
+    def handle_data(self, data):
+        if self.stack and self.stack[-1] == "style":
+            self.css.append(data)
+        elif not any(t in SKIP for t in self.stack):
+            self.words += re.findall(r"[^\W_]+", data.lower())
+
+
+def declarations(css):
+    """[(property, value)] in order, variables filled in, colours taken out."""
+    css = re.sub(r"/\*.*?\*/", "", css, flags=re.S)
+    values = dict(re.findall(r"(--[\w-]+)\s*:\s*([^;{}]+)", css))
+    for _ in range(5):
+        css = re.sub(r"var\(\s*(--[\w-]+)\s*(?:,[^()]*)?\)", lambda m: values.get(m.group(1), m.group(0)).strip(), css)
+    out = []
+    for prop, value in re.findall(r"(?:^|[;{\s])([a-z-]+)\s*:\s*([^;{}]+)", css, re.I):
+        prop, value = prop.lower(), re.sub(r"\s+", " ", COLOUR.sub("", value).replace("!important", "")).strip().lower()
+        if value and not prop.startswith("--") and not PAINT.match(prop):
+            out.append((prop, value))
+    return out
+
+
+def facts(path):
+    text = pathlib.Path(path).read_text(encoding="utf-8")
+    p = Page()
+    p.feed(text)
+    rules = declarations("\n".join(p.css) + "\n" + "\n".join("{%s;}" % s for s in p.inline))
+    family = set()
+    for prop, value in rules:
+        if prop == "font-family":
+            family.add(value.split(",")[0].strip("\"' "))
+        elif prop == "font":
+            m = re.search(r"\d(?:px|rem|em|pt|%|vw)?(?:\s*/\s*[\d.]+\w*)?\s+([^,]+)", value)
+            family |= {m.group(1).strip("\"' ")} if m else set()
+    size = {m for prop, v in rules if prop in ("font-size", "font") for m in re.findall(r"(?<![/\w.])\d*\.?\d+(?:px|rem|em|pt|vw)", v.split("/")[0])}
+    pick = lambda test: collections.Counter((a, b) for a, b in rules if test(a))
+    return {"order": p.order, "words": collections.Counter(p.words), "layout": pick(lambda a: LAYOUT.match(a)), "letters": family - {"inherit", ""}, "sizes": size,
+            "corners": {b for a, b in rules if "radius" in a and b not in ("0", "0px")}, "distances": pick(lambda a: SPACE.match(a)),
+            "lines": pick(lambda a: a.startswith("border") and "radius" not in a or a.endswith("shadow") or a.startswith("outline"))}
+
+
+def alike(a, b):
+    """Share of what two sets or counters have in common, 0 to 1. Two empty ones are alike."""
+    a, b = (x if isinstance(x, collections.Counter) else collections.Counter(x) for x in (a, b))
+    whole = sum((a | b).values())
+    return sum((a & b).values()) / whole if whole else 1.0
+
+
+def compare(a, b):
+    share = {"order of elements": difflib.SequenceMatcher(None, a["order"], b["order"], autojunk=False).ratio(), "layout rules": alike(a["layout"], b["layout"]),
+             "letters": alike(a["letters"], b["letters"]), "sizes of letters": alike(a["sizes"], b["sizes"]), "corners": alike(a["corners"], b["corners"]),
+             "distances": alike(a["distances"], b["distances"]), "lines and shadows": alike(a["lines"], b["lines"])}
+    limit = {"order of elements": 0.85, "layout rules": 0.7}
+    differ = [n for n in NAMES if share[n] < limit.get(n, 0.6)]
+    words = alike(a["words"], b["words"])
+    frame = "order of elements" in differ, "layout rules" in differ
+    if not any(frame) or len(differ) < 3:
+        verdict = "one design"
+    elif len(differ) >= 5 and share["layout rules"] < 0.6:
+        verdict = "different"
+    else:
+        verdict = "look at it"
+    return {"verdict": verdict, "different": differ, "same": [n for n in NAMES if n not in differ], "share": {k: round(v, 2) for k, v in share.items()}, "same_words": round(words, 2)}
+
+
+def main(argv=None):
+    argv = list(sys.argv[1:] if argv is None else argv)
+    out = None
+    if "--json" in argv and argv.index("--json") + 1 < len(argv):
+        i = argv.index("--json")
+        out = argv[i + 1]
+        del argv[i:i + 2]
+    if len(argv) < 2 or any(a.startswith("-") for a in argv):
+        print(__doc__)
+        return 2
+    try:
+        pages = {a: facts(a) for a in argv}
+    except (OSError, UnicodeDecodeError) as why:
+        print("Not done: %s" % why)
+        return 2
+    empty = [a for a, f in pages.items() if not f["order"]]
+    if empty:
+        print("Not done: no elements in the code of %s; a page that a script builds cannot be compared here" % ", ".join(empty))
+        return 2
+    pairs, code = [], 0
+    for a, b in itertools.combinations(argv, 2):
+        r = compare(pages[a], pages[b])
+        pairs.append(dict(r, pair=[a, b]))
+        print("%-11s %s and %s\n            different: %s\n            same: %s" % (r["verdict"].upper(), pathlib.Path(a).name, pathlib.Path(b).name, ", ".join(r["different"]) or "nothing", ", ".join(r["same"]) or "nothing"))
+        if r["same_words"] < 0.6:
+            print("            WORDS DIFFER: only %d%% are the same, so the concepts are not compared with the same content" % (100 * r["same_words"]))
+        code = 1 if r["verdict"] == "one design" or r["same_words"] < 0.6 else code or (3 if r["verdict"] == "look at it" else 0)
+    print("Compared without colours, in the code only. Whether a concept is good, and whether it has an idea of its own, is judged on the pictures.")
+    if out:
+        pathlib.Path(out).write_text(json.dumps({"pairs": pairs}, indent=1) + "\n", encoding="utf-8")
+    return code
+
+
+if __name__ == "__main__":
+    sys.exit(main())
+```
+
+---
+
+© 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

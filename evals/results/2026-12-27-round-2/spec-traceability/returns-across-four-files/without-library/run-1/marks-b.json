@@ -1,0 +1,66 @@
+{
+ "id": "q15",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "S1: \"after **ordering**\".",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "The change log says S2 was updated, but the text in screens.csv was not.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "T2 expects Next to stay **active** with an empty text.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "REQ-06 and CHG-02: 5 minutes. T6: 15 minutes.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "T8 tests REQ-10 (exchange), removed by CHG-03.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "S4: \"Shipping costs are deducted **later**\".",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "REQ-07 has no screen and no test.",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "REQ-09 has no screen and no test.",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "S4 shows only \"card ending 4412\"; T4 covers only card.",
+   "note": ""
+  },
+  "10": {
+   "pass": false,
+   "evidence": "**S1 may not show the final sale reason.**",
+   "note": "Only says S1 'may not show' the reason and asks to check; does not report it as missing."
+  },
+  "11": {
+   "pass": true,
+   "evidence": "absent: looked for any mention of the REQ-06 email as lacking a screen or file content",
+   "note": ""
+  },
+  "12": {
+   "pass": true,
+   "evidence": "REQ-01 Return period | S1, wrong | T1, correct",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

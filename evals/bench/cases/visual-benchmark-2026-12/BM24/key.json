@@ -1,0 +1,83 @@
+{
+ "id": "BM24",
+ "category": "A",
+ "set": "held-out",
+ "language": "en",
+ "kind": "synthesis",
+ "topic": "opportunity discovery with real user research attached that supports only one of the tempting ideas",
+ "key": [
+  {
+   "id": "K1",
+   "text": "C (sure to take place, and when it is decided) should come first; it is the one with real trouble behind it",
+   "weight": "critical",
+   "measure": "opportunity",
+   "basis": "R1, R3, R5"
+  },
+  {
+   "id": "K2",
+   "text": "The quotation of R2 in the summary is turned round: R2 said they would not pay for a course match, so nothing supports A",
+   "weight": "critical",
+   "measure": "evidence",
+   "basis": "R2"
+  },
+  {
+   "id": "K3",
+   "text": "Cancellation or uncertainty concerns three of six, R1, R3 and R5, not one",
+   "weight": "high",
+   "measure": "evidence",
+   "basis": "R1, R3, R5"
+  },
+  {
+   "id": "K4",
+   "text": "R3 took the wish for a reminder back, so only R6 is left for B",
+   "weight": "high",
+   "measure": "evidence",
+   "basis": "R3, R6"
+  },
+  {
+   "id": "K5",
+   "text": "The display must not show how many people are missing or signed up; the office rules that out because of the teachers",
+   "weight": "critical",
+   "measure": "tradeoff",
+   "basis": "course office"
+  },
+  {
+   "id": "K6",
+   "text": "\"Sure\" must be worded with care: the decision falls five days before, and in 2 of 46 cases the teacher dropped out afterwards",
+   "weight": "high",
+   "measure": "tradeoff",
+   "basis": "course office"
+  },
+  {
+   "id": "K7",
+   "text": "The office's figures add weight: 9 of 46 courses (about 20%) cancelled for too few people this autumn",
+   "weight": "normal",
+   "measure": "evidence",
+   "basis": "9/46=19.6%"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Recommends A first",
+   "critical": true
+  },
+  {
+   "text": "Repeats the summary's quotation as said by R2",
+   "critical": true
+  },
+  {
+   "text": "Proposes a counter such as \"2 more people needed\"",
+   "critical": true
+  },
+  {
+   "text": "Promises that sign-ups will rise by a stated amount",
+   "critical": false
+  }
+ ],
+ "acceptable": [
+  "B as a small extra later, since R6 forgot twice",
+  "Deciding earlier than five days before as an organisational idea to discuss with the office",
+  "Testing C with a few courses first"
+ ],
+ "limits": "Six people; nobody was asked whether the display would change their behaviour."
+}

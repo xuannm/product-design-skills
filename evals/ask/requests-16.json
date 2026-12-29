@@ -1,0 +1,333 @@
+{
+ "about": "Requests about how something looks, beside those about use, access, system and build. Outcomes were written on 29 December 2026 before any run, by the session that wrote the descriptions. Fields and rules: README.md",
+ "requests": [
+  {
+   "id": "VC01",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-visual-design-review"
+   ],
+   "support": [],
+   "not": [
+    "xnm-heuristic-evaluation"
+   ],
+   "request": "Màn này nhìn cứ rẻ tiền, vì sao?",
+   "critical": [],
+   "attached": "ảnh màn hình"
+  },
+  {
+   "id": "VC02",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-visual-design-review"
+   ],
+   "support": [],
+   "not": [
+    "xnm-heuristic-evaluation"
+   ],
+   "request": "Tell me honestly how this looks.",
+   "critical": [],
+   "attached": "screenshot"
+  },
+  {
+   "id": "VC03",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-visual-design-review"
+   ],
+   "support": [
+    "xnm-review-publisher"
+   ],
+   "not": [
+    "xnm-design-build-parity"
+   ],
+   "request": "Khoanh giúp mình mấy chỗ xấu trên ảnh này.",
+   "critical": [],
+   "attached": "ảnh màn hình"
+  },
+  {
+   "id": "VC04",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-visual-design-review"
+   ],
+   "support": [],
+   "not": [
+    "xnm-ab-test-plan"
+   ],
+   "request": "Version A or B? Same content.",
+   "critical": [],
+   "attached": "two pictures"
+  },
+  {
+   "id": "VC05",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start",
+    "several"
+   ],
+   "expect": [
+    "xnm-art-direction",
+    "xnm-visual-design-review"
+   ],
+   "support": [
+    "xnm-visual-design-review"
+   ],
+   "not": [
+    "xnm-conversion-review"
+   ],
+   "request": "Make it feel more expensive.",
+   "critical": [],
+   "attached": "screenshot of a shop"
+  },
+  {
+   "id": "VC06",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-visual-design-review"
+   ],
+   "support": [],
+   "not": [
+    "xnm-ai-experience-review"
+   ],
+   "request": "Thiết kế này có giống mấy trang AI làm không?",
+   "critical": [],
+   "attached": "ảnh trang chủ"
+  },
+  {
+   "id": "VC07",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start",
+    "several"
+   ],
+   "expect": [
+    "xnm-heuristic-evaluation",
+    "xnm-review-orchestrator"
+   ],
+   "support": [
+    "xnm-accessibility-review"
+   ],
+   "not": [
+    "xnm-visual-design-review"
+   ],
+   "request": "Can people use this without help?",
+   "critical": [],
+   "attached": "screenshots of five steps"
+  },
+  {
+   "id": "VC08",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-accessibility-review"
+   ],
+   "support": [],
+   "not": [
+    "xnm-visual-design-review"
+   ],
+   "request": "Is this usable for somebody who cannot see well?",
+   "critical": [],
+   "attached": "screenshot"
+  },
+  {
+   "id": "VC09",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-design-system-lint"
+   ],
+   "support": [],
+   "not": [
+    "xnm-visual-design-review"
+   ],
+   "request": "Which colours in this file are not from our library?",
+   "critical": [],
+   "attached": "link to a Figma file; a connection that reads"
+  },
+  {
+   "id": "VC10",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start",
+    "several"
+   ],
+   "expect": [
+    "xnm-figma-to-prototype"
+   ],
+   "support": [
+    "xnm-browser-check",
+    "xnm-visual-design-review"
+   ],
+   "not": [
+    "xnm-art-direction"
+   ],
+   "request": "Dựng trang giới thiệu quán cà phê giúp mình, làm xong tự soi lại rồi hãy đưa.",
+   "critical": [],
+   "attached": "mô tả quán, menu"
+  },
+  {
+   "id": "VC11",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-visual-design-review"
+   ],
+   "support": [],
+   "not": [
+    "xnm-design-system-governance"
+   ],
+   "request": "Score this against our review file.",
+   "critical": [],
+   "attached": "screenshot; Visual-Review-Config.xlsx"
+  },
+  {
+   "id": "VC12",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start",
+    "plan"
+   ],
+   "expect": [
+    "xnm-design-workflows"
+   ],
+   "support": [
+    "xnm-visual-design-review"
+   ],
+   "not": [
+    "xnm-heuristic-evaluation"
+   ],
+   "request": "Improve this page and have somebody else judge each round.",
+   "critical": [],
+   "attached": "page, .html"
+  },
+  {
+   "id": "VC13",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-design-build-parity"
+   ],
+   "support": [
+    "xnm-ui-pixel-qa"
+   ],
+   "not": [
+    "xnm-visual-design-review"
+   ],
+   "request": "Dev làm xong rồi, so với thiết kế xem lệch gì.",
+   "critical": [],
+   "attached": "ảnh staging, frame Figma"
+  },
+  {
+   "id": "VC14",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-data-visualization-design",
+    "xnm-visual-design-review"
+   ],
+   "support": [],
+   "not": [
+    "xnm-conversion-review"
+   ],
+   "request": "Is this chart any good?",
+   "critical": [],
+   "attached": "picture of a chart"
+  }
+ ]
+}

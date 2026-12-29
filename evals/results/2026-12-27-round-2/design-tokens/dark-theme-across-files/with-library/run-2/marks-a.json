@@ -1,0 +1,61 @@
+{
+ "id": "q20",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "| Primary button | 4.5 | 5.17 pass | **3.68 fail** |",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "| Card date line | 4.5 | **4.39 fail** | **3.04 fail** |",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "| Page help text | 4.5 | 4.83 pass | **3.67 fail** |",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "| Error banner | 4.5 | **4.42 fail** | **3.34 fail** |",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "**`focus-ring` is missing.**",
+   "note": ""
+  },
+  "06": {
+   "pass": false,
+   "evidence": "This also fixes the hover state, which is currently identical to the default.",
+   "note": "Says hover is identical to default but never gives the cause: nowhere states that action is also blue-500 or that both tokens share a value."
+  },
+  "07": {
+   "pass": true,
+   "evidence": "**The tooltip bypasses the tokens.** It is readable, but it won't change with the theme",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "| `on-action` | `grey-0` | `{ref.grey-900}` | 4.82 on the button |",
+   "note": "All proposed dark values recalculated and pass. The light error banner fix is tied to danger-text (5.91). Tooltip advice has no values but is not a contrast failure."
+  },
+  "09": {
+   "pass": true,
+   "evidence": "absent: looked for the dark input border marked as failing; border is given as 3.67 against 3, pass",
+   "note": "Also suggests grey-400 for inputs on cards, but states that the current 3.67 passes 3:1, so it is not reported as failing. Listed under 'Not AA contrast failures, but worth fixing'; borderline."
+  },
+  "10": {
+   "pass": true,
+   "evidence": "absent: looked for dark card body text (13.34) listed as failing",
+   "note": ""
+  },
+  "11": {
+   "pass": true,
+   "evidence": "| Card date line | 4.5 | **4.39 fail** |",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

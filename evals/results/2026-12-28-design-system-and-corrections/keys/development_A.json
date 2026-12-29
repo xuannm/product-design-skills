@@ -1,0 +1,165 @@
+{
+ "seed": 11,
+ "letters": {
+  "DY01": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "DY03": {
+   "X": "updated",
+   "Y": "previous",
+   "Z": "native"
+  },
+  "DY05": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "DY07": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "DY09": {
+   "X": "previous",
+   "Y": "updated",
+   "Z": "native"
+  },
+  "DY11": {
+   "X": "native",
+   "Y": "updated",
+   "Z": "previous"
+  },
+  "DY13": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "DY15": {
+   "X": "native",
+   "Y": "updated",
+   "Z": "previous"
+  },
+  "DY17": {
+   "X": "updated",
+   "Y": "native",
+   "Z": "previous"
+  },
+  "DY19": {
+   "X": "updated",
+   "Y": "previous",
+   "Z": "native"
+  },
+  "DY21": {
+   "X": "previous",
+   "Y": "updated",
+   "Z": "native"
+  },
+  "DY23": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "DY25": {
+   "X": "updated",
+   "Y": "previous",
+   "Z": "native"
+  },
+  "DY27": {
+   "X": "updated",
+   "Y": "native",
+   "Z": "previous"
+  },
+  "DY29": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "DY31": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "DY33": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "DY35": {
+   "X": "updated",
+   "Y": "previous",
+   "Z": "native"
+  },
+  "DY37": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "DY39": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "PA01": {
+   "X": "updated",
+   "Y": "native",
+   "Z": "previous"
+  },
+  "PA03": {
+   "X": "previous",
+   "Y": "updated",
+   "Z": "native"
+  },
+  "PA05": {
+   "X": "updated",
+   "Y": "native",
+   "Z": "previous"
+  },
+  "EV01": {
+   "X": "updated",
+   "Y": "native",
+   "Z": "previous"
+  },
+  "EV03": {
+   "X": "updated",
+   "Y": "previous",
+   "Z": "native"
+  },
+  "EV05": {
+   "X": "previous",
+   "Y": "updated",
+   "Z": "native"
+  },
+  "SM01": {
+   "X": "updated",
+   "Y": "previous",
+   "Z": "native"
+  },
+  "SM03": {
+   "X": "updated",
+   "Y": "native",
+   "Z": "previous"
+  },
+  "SM05": {
+   "X": "native",
+   "Y": "updated",
+   "Z": "previous"
+  },
+  "SM07": {
+   "X": "native",
+   "Y": "updated",
+   "Z": "previous"
+  },
+  "SP01": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "SP03": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  }
+ }
+}

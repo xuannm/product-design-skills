@@ -1,0 +1,9 @@
+HOW WE FILE (all teams in the house)
+
+1. One folder per project: 01_questions, 02_sessions, 03_learned, 04_decisions
+2. In 03_learned there is one table, learned.csv, with these columns, in this order:
+   no;learned;who_it_is_about;source_session;date_seen;how_sure;still_true
+3. A line goes into learned.csv only if there is a session in 02_sessions it comes from.
+4. What we assume goes to 01_questions/assumptions.csv: no;assumption;who_said_it;how_to_check
+5. If something is not known, write "unknown". Do not leave it out and do not guess.
+6. No names of visitors anywhere. Use V1, V2 ... for visitors and R1, R2 ... for repairers.

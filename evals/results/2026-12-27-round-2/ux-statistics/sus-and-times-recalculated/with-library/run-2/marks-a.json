@@ -1,0 +1,51 @@
+{
+ "id": "q09",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "agreeing with them must lower the score",
+   "note": "Formula block also gives (25 − sum of even answers) and the x 2.5 multiplier."
+  },
+  "02": {
+   "pass": true,
+   "evidence": "**B scores lower: 59.5 against A 64.3.**",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Both main findings in the report are wrong, and each points the wrong way.",
+   "note": "Read with the SUS row of the table: B 59.5 against A 64.3."
+  },
+  "04": {
+   "pass": true,
+   "evidence": "the comparison needs a paired test, not a two-sample test on \"two groups of 14\"",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "P09 spent 612 s on B and did not finish.",
+   "note": "Heading: 'One failed attempt distorts the time.'"
+  },
+  "06": {
+   "pass": true,
+   "evidence": "Even with everyone included, 13 of 14 were faster with B.",
+   "note": "The one exception is identified as P09, so the other 13 were faster with B."
+  },
+  "07": {
+   "pass": true,
+   "evidence": "**−4.8 points** (−9.9 to +0.3), paired t-test p = 0.06",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "absent: looked for the completion rates listed as different or as a problem; table says 13 of 14 each is correct, McNemar p = 1.0; only warns that this does not prove equality",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "We do not yet recommend B as the better design overall.",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

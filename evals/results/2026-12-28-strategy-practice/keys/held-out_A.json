@@ -1,0 +1,220 @@
+{
+ "seed": 11,
+ "letters": {
+  "ST19": {
+   "X": "native",
+   "Y": "updated",
+   "Z": "previous"
+  },
+  "ST20": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "ST21": {
+   "X": "previous",
+   "Y": "updated",
+   "Z": "native"
+  },
+  "ST22": {
+   "X": "native",
+   "Y": "updated",
+   "Z": "previous"
+  },
+  "ST23": {
+   "X": "updated",
+   "Y": "previous",
+   "Z": "native"
+  },
+  "ST24": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "ST25": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "ST26": {
+   "X": "updated",
+   "Y": "previous",
+   "Z": "native"
+  },
+  "ST27": {
+   "X": "updated",
+   "Y": "native",
+   "Z": "previous"
+  },
+  "ST28": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "ST29": {
+   "X": "previous",
+   "Y": "updated",
+   "Z": "native"
+  },
+  "ST30": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "ST31": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "ST32": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "ST33": {
+   "X": "updated",
+   "Y": "native",
+   "Z": "previous"
+  },
+  "ST34": {
+   "X": "native",
+   "Y": "updated",
+   "Z": "previous"
+  },
+  "ST35": {
+   "X": "updated",
+   "Y": "native",
+   "Z": "previous"
+  },
+  "ST36": {
+   "X": "updated",
+   "Y": "previous",
+   "Z": "native"
+  },
+  "PR02": {
+   "X": "native",
+   "Y": "updated",
+   "Z": "previous"
+  },
+  "PR04": {
+   "X": "native",
+   "Y": "updated",
+   "Z": "previous"
+  },
+  "PR06": {
+   "X": "updated",
+   "Y": "native",
+   "Z": "previous"
+  },
+  "PR08": {
+   "X": "updated",
+   "Y": "native",
+   "Z": "previous"
+  },
+  "PR10": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "PR12": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "PR14": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "PR16": {
+   "X": "updated",
+   "Y": "previous",
+   "Z": "native"
+  },
+  "PR18": {
+   "X": "updated",
+   "Y": "previous",
+   "Z": "native"
+  },
+  "PR20": {
+   "X": "updated",
+   "Y": "previous",
+   "Z": "native"
+  },
+  "PR22": {
+   "X": "previous",
+   "Y": "updated",
+   "Z": "native"
+  },
+  "PR24": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "PR26": {
+   "X": "native",
+   "Y": "updated",
+   "Z": "previous"
+  },
+  "PR28": {
+   "X": "updated",
+   "Y": "native",
+   "Z": "previous"
+  },
+  "PR30": {
+   "X": "updated",
+   "Y": "native",
+   "Z": "previous"
+  },
+  "PR32": {
+   "X": "updated",
+   "Y": "previous",
+   "Z": "native"
+  },
+  "PR34": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "PR36": {
+   "X": "native",
+   "Y": "updated",
+   "Z": "previous"
+  },
+  "PR38": {
+   "X": "updated",
+   "Y": "native",
+   "Z": "previous"
+  },
+  "PR40": {
+   "X": "native",
+   "Y": "updated",
+   "Z": "previous"
+  },
+  "PR42": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "PR44": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "PR46": {
+   "X": "updated",
+   "Y": "native",
+   "Z": "previous"
+  },
+  "PR48": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "PR50": {
+   "X": "updated",
+   "Y": "previous",
+   "Z": "native"
+  }
+ }
+}

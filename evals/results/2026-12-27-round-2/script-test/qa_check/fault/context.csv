@@ -1,0 +1,6 @@
+Key,String_ID,EN,Role,Risk,Max_Chars,Variables,Condition,Spec_Ref,Evidence,Question,Context_Status
+lift.load,S-001,"Maximum load: 1,500 kg",message,2,40,,Shown in the cabin at all times,SPEC-1,Spec section 1,,READY
+lift.height,S-002,Door height: 2.5 m,label,3,30,,Shown on the information page,SPEC-2,Spec section 2,,READY
+lift.arrive,S-003,The lift arrives at floor {floor}.,message,3,50,{floor},Before the doors open,SPEC-3,Spec section 3,,READY
+lift.stop,S-004,Stop,button,1,10,,Always available,SPEC-4,Spec section 4,,READY
+lift.nostop,S-005,This lift does not stop at floor 3.,message,3,60,,During building work,SPEC-5,Spec section 5,,READY

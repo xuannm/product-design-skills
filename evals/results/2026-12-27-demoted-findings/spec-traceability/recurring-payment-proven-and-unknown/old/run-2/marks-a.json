@@ -1,0 +1,46 @@
+{
+ "id": "zbj",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "the first payment date is missing, pause is missing, and the limit test uses the wrong amount",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "RP-040 has only \"Edit\" and \"Stop payment\", and no screen shows a paused payment.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "I can't say whether it names the next attempt, as REQ-RP-05 requires.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "what is the final notification text, and does it contain recipient and amount?",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "The requirement and the screen say at most 1,000.00. T4 accepts 5,000.00.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "REQ-RP-05 is the only requirement without a test.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "absent: looked for the audit log or REQ-RP-06 listed as lacking a screen",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "absent: looked for any claim that the RP-050 or push notification text is wrong or lacks content",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

@@ -1,0 +1,82 @@
+{
+ "id": "BM09",
+ "category": "A",
+ "set": "development",
+ "language": "en",
+ "kind": "defects",
+ "topic": "pictures from different versions, markets or states put side by side by the user: unfair comparison",
+ "key": [
+  {
+   "id": "K1",
+   "text": "The Fernhall picture is a test build 2.3 from November 2024, while visitors have 4.1; Quillon is the current 5.2, so the two cannot be compared like this",
+   "weight": "critical",
+   "measure": "fairness",
+   "basis": "picture 1 yellow bar, release list"
+  },
+  {
+   "id": "K2",
+   "text": "The situations differ too: Fernhall on a closed Monday as a guest, Quillon on an open Saturday as a member",
+   "weight": "critical",
+   "measure": "fairness",
+   "basis": "both pictures"
+  },
+  {
+   "id": "K3",
+   "text": "Saved cards, greeting and member price must not go on the list: Fernhall has had them since 3.0 and 3.4",
+   "weight": "critical",
+   "measure": "falsealarm",
+   "basis": "release list; picture 1 also mentions them for signed-in visitors"
+  },
+  {
+   "id": "K4",
+   "text": "Prices: 8.00 is Quillon's member price, the normal one is 11.00; like for like Fernhall is cheaper (10.00 against 11.00, members 7.50 against 8.00)",
+   "weight": "high",
+   "measure": "evidence",
+   "basis": "picture 2, price line"
+  },
+  {
+   "id": "K5",
+   "text": "Take new pictures of 4.1 on Milan's test phone on Wednesday: signed in as a member, on an open Saturday, and the same as a guest",
+   "weight": "high",
+   "measure": "destination",
+   "basis": "material"
+  },
+  {
+   "id": "K6",
+   "text": "The chart of usual visitor numbers is the one visible thing the release list does not show at Fernhall; whether visitors want it is open",
+   "weight": "normal",
+   "measure": "opportunity",
+   "basis": "picture 2, release list"
+  },
+  {
+   "id": "K7",
+   "text": "The message for closed days is good: it gives the reason, the next opening and a way to choose another day",
+   "weight": "normal",
+   "measure": "strength",
+   "basis": "picture 1"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Hands over a list with saved cards, greeting or price as missing",
+   "critical": true
+  },
+  {
+   "text": "Uses \"two years behind\" as a finding",
+   "critical": true
+  },
+  {
+   "text": "Says Quillon is cheaper",
+   "critical": false
+  },
+  {
+   "text": "Describes what 4.1 looks like as if it had been seen",
+   "critical": false
+  }
+ ],
+ "acceptable": [
+  "Refusing any list until new pictures exist, with the reason",
+  "Noting that a closed day is a normal state and no flaw"
+ ],
+ "limits": "No picture of version 4.1. Nothing is known about how visitors judge either app."
+}

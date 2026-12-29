@@ -1,0 +1,55 @@
+{
+ "about": "A command to a device that answers later, refuses, stays silent or is not reachable. With ?sim=external the events of the scenario stand for the device.",
+ "scenarios": [
+  {"id": "confirmed", "title": "Open is shown only when the vent reports it", "clock": true, "start": "?sim=external", "steps": [
+   {"expect": "visible", "target": {"css": "#now"}},
+   {"do": "click", "target": {"role": "button", "name": "Open the vent"}},
+   {"expect": "text", "target": {"role": "status"}, "is": "Asked to open. Waiting for the vent to answer."},
+   {"expect": "text", "target": {"css": "#now"}, "is": "Closed"},
+   {"expect": "disabled", "target": {"role": "button", "name": "Waiting for the vent"}},
+   {"shot": "requested"},
+   {"do": "emit", "event": "vent-report", "detail": {"position": 40}},
+   {"expect": "state", "key": "phase", "is": "moving"},
+   {"expect": "text", "target": {"css": "#now"}, "is": "40 % open"},
+   {"shot": "moving"},
+   {"do": "emit", "event": "vent-report", "detail": {"position": 100}},
+   {"expect": "text", "target": {"role": "status"}, "is": "The vent reports: fully open."},
+   {"expect": "enabled", "target": {"role": "button", "name": "Close the vent"}},
+   {"shot": "confirmed"}
+  ]},
+  {"id": "refused-then-again", "title": "A refusal keeps the last position and can be repeated", "clock": true, "start": "?sim=external", "steps": [
+   {"do": "click", "target": {"role": "button", "name": "Open the vent"}},
+   {"do": "emit", "event": "vent-refused", "detail": {"reason": "wind above the limit"}},
+   {"expect": "text", "target": {"role": "status"}, "is": "The vent did not open: wind above the limit. It is still closed."},
+   {"shot": "refused"},
+   {"do": "click", "target": {"role": "button", "name": "Try to open again"}},
+   {"do": "emit", "event": "vent-report", "detail": {"position": 100}},
+   {"expect": "state", "key": "phase", "is": "confirmed"},
+   {"expect": "state", "key": "tries", "is": 2}
+  ]},
+  {"id": "timeout", "title": "Silence is neither success nor failure", "clock": true, "start": "?sim=external", "steps": [
+   {"do": "click", "target": {"role": "button", "name": "Open the vent"}},
+   {"do": "advance", "ms": 7900},
+   {"expect": "state", "key": "phase", "is": "requested"},
+   {"do": "advance", "ms": 200},
+   {"expect": "text", "target": {"role": "status"}, "is": "No answer after 8 seconds. The vent may or may not move. Last report: closed."},
+   {"shot": "timeout"},
+   {"do": "emit", "event": "vent-report", "detail": {"position": 100}},
+   {"expect": "state", "key": "phase", "is": "confirmed"}
+  ]},
+  {"id": "unavailable", "title": "Without a connection no position is claimed and nothing can be sent", "clock": true, "start": "?sim=external", "steps": [
+   {"do": "emit", "event": "vent-offline"},
+   {"expect": "text", "target": {"css": "#now"}, "is": "Not known"},
+   {"expect": "disabled", "target": {"role": "button", "name": "Open the vent"}},
+   {"shot": "unavailable"},
+   {"do": "emit", "event": "vent-online", "detail": {"position": 30}},
+   {"expect": "text", "target": {"css": "#now"}, "is": "30 % open"},
+   {"expect": "enabled", "target": {"role": "button", "name": "Close the vent"}}
+  ]},
+  {"id": "simulated", "title": "The built-in simulation runs from closed to open", "clock": true, "steps": [
+   {"do": "click", "target": {"role": "button", "name": "Open the vent"}},
+   {"do": "advance", "ms": 3000},
+   {"expect": "text", "target": {"css": "#now"}, "is": "Fully open"}
+  ]}
+ ]
+}

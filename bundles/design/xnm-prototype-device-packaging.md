@@ -1,0 +1,191 @@
+# xnm-prototype-device-packaging
+
+> Put an HTML prototype on the phones and tablets of a user test: choose between a link, an installed web app and a wrapped native app, then prepare the files, the devices and the session setup. Use after the prototype is built. Not for building it (use xnm-figma-to-prototype) or for releasing a product.
+
+*How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
+
+---
+
+# Prototype Device Packaging
+
+Use when a prototype works in a desktop browser and must now run in a participant's hand, full screen, without a browser bar, a lost connection or an update dialog spoiling the session. Choose the lightest way of delivery that removes those risks.
+
+## Industry
+This skill carries no industry knowledge. Read the industry or topic from the request (`--fintech`, `--privacy`, `Industry: health`, or the product described; several may be named). For each, find the pack skill `xnm-<industry>-pack`, or a pack file the user attached, and read its `references/xnm-prototype-device-packaging.md`; if the pack has no such file, read its `references/domain-brief.md`. Apply the pack on top of this skill: the stricter rule wins and each problem is reported once. Name the packs applied in the report. With no pack, run as written, say so, and list what a specialist should still check. Ask once if the industry is unclear and would change the result.
+
+## The answer
+- The reader wants the result, not the method. Start with the result and what to do first, in the user's language and in the form they asked for: a list, a message, a slide, a file.
+- The template of this skill is for a full report. Use it as it is when a report is asked for or several people will work from it. Otherwise give its content and leave out parts that are empty, repeat the request or only show the work done.
+- When nothing is wrong, say so plainly. A check that would be good to have is optional and does not hold up a yes.
+- Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not be judged.
+
+## Inputs
+- The prototype (one HTML file, or a small folder).
+- The devices: whose they are (the lab's or the participants' own), models, operating system versions, how many.
+- Where the test happens: lab, on site, remote; and whether a network connection can be relied on.
+- What the test needs from the device: full screen, orientation, camera, location, notifications, hardware keys.
+- The accounts and tools the team has: a place to host files, developer accounts for the app stores, a computer that can build apps.
+
+## Process
+1. **Choose the level of delivery** by the first row that fits:
+   | Level | What the participant gets | Choose when | Costs |
+   |---|---|---|---|
+   | 1 · Link | A page in the browser | Remote unmoderated tests; participants' own devices; a quick first round | Browser bars visible; needs a connection unless the file is on the device |
+   | 2 · Installed web app | An icon on the home screen that opens full screen and works offline | Lab or field tests on the team's devices; the prototype should feel like an app | A hosted HTTPS address for installation; a manifest and a service worker |
+   | 3 · Wrapped native app | A real installed app | The test needs native features, hardware keys, a kiosk, or distribution through a testing channel | A build computer, developer accounts, signing, more time |
+   Do not go a level higher than the test needs: each level adds days and ways to fail.
+2. **Level 1, link.** Host the file at an address that is not indexed and can be withdrawn; or copy the file onto the device and open it locally. Check it in the exact browser the participants will use. For remote tests, give a short address and a fallback.
+3. **Level 2, installed web app.** Follow `references/web-app-install.md`: add a web app manifest (name, icons, `display` set to `standalone` or `fullscreen`, orientation, colours), a service worker that caches every file so that the prototype starts offline, serve over HTTPS, then install on each device from the browser's "Add to Home Screen" or "Install app". Start it once with the network off to prove that it works offline.
+4. **Level 3, wrapped native app.** Put the same web files in a native shell with a wrapper tool (Capacitor is the common choice), then:
+   | Platform | Ways to get it onto test devices | Needs |
+   |---|---|---|
+   | Android | Install the APK file directly; or the store's internal testing channel | For a direct install, the device setting that allows installing from this source |
+   | iOS and iPadOS | TestFlight; or an ad hoc build for registered devices; or a direct install from the build computer by cable | A paid developer account; device registration for ad hoc builds; a Mac to build |
+   Store rules, tester limits and build expiry change: check the store's current documentation before promising a date. Build early; a first signing takes longer than expected.
+5. **Prepare each device** with the list in `references/device-setup.md`: charge, updates and notifications off, do-not-disturb on, brightness fixed, auto-lock long, orientation as tested, text size and language as the study needs, other apps closed, the prototype pinned to the screen (Guided Access on iOS, screen pinning on Android) when participants should not leave it.
+6. **Plan the recording:** screen recording on the device, or mirroring to a computer, plus the prototype's own log; where the files go after each session and who deletes them from the device.
+7. **Label the build.** The build name on the info screen matches the name in the session notes, so that findings can be tied to the version tested.
+8. **Do a dry run** on the real device, in the real place, with the recording running; then run `xnm-prototype-test-readiness`.
+9. **Plan the end:** remove the prototype, the recordings and any accounts from the devices; withdraw the hosted address; expire the test build.
+
+## Rules
+| Code | Rule |
+|---|---|
+| PDP-01 | The level of delivery is the lowest that meets the test's needs, and the reason is written down |
+| PDP-02 | The prototype starts and completes every task with the network off, unless the test is about the network |
+| PDP-03 | It is tried on the exact device model, operating system version and browser of the test |
+| PDP-04 | The participant sees no browser bar, system dialog or notification that is not part of the test |
+| PDP-05 | A hosted prototype is at an address that is not indexed, shows unreleased design only to invited people, and is withdrawn after the study |
+| PDP-06 | Every device shows the same build, and the build name is recorded in the session notes |
+| PDP-07 | On participants' own devices nothing is installed without their agreement, and removal is explained |
+| PDP-08 | Recordings and logs leave the device after each session and are deleted from it |
+| PDP-09 | Store and signing steps start early enough to fail once before the first session |
+
+## Weak and strong
+| | Weak | Strong |
+|---|---|---|
+| Level | A wrapped native app for a five-person hallway test | A link, or the file on the lab's tablet |
+| Network | Hosted page; the venue's network drops in session 2 | Installed web app, proven with the network off |
+| Chrome | Address bar and tabs visible; participant navigates away | Full-screen installed app, pinned to the screen |
+| Interruptions | A calendar reminder appears mid-task | Do-not-disturb on, notifications off, updates postponed |
+| Version | "The latest one" | "Build refund-test-b, 14 Jan", shown on the info screen and in the notes |
+| iOS timing | Signing started the evening before | Test build installed on two devices a week ahead |
+| After | Prototype and recordings left on a shared tablet | Removed the same day; hosted address withdrawn |
+
+## Output
+```
+# Device packaging – <prototype build> – <date>
+## Test needs and the level chosen, with the reason
+## Delivery steps for this level (files, hosting or build, installation)
+## Device list: model · system version · browser · owner · build installed · checked offline
+## Device setup checklist, per device
+## Recording and log: method, storage, deletion
+## Dry run: date, place, result, problems fixed
+## Clean-up plan and date
+## Risks and fallbacks (spare device, link as fallback)
+```
+
+---
+
+## File: `references/device-setup.md`
+
+# Device setup for a test session
+
+Before the first session (once per device):
+- [ ] System and browser at the versions agreed for the study; automatic updates postponed.
+- [ ] The prototype installed; the build name on its info screen matches the session plan.
+- [ ] The prototype started once with the network off and one task completed.
+- [ ] Language, region, text size, dark or light mode, and accessibility settings as the study needs; note them.
+- [ ] Do-not-disturb on; notifications off for mail, chat and calendar; no personal accounts signed in.
+- [ ] Auto-lock set long enough for a session; brightness fixed; orientation lock as tested.
+- [ ] Screen recording or mirroring tried, with sound if the study records voice; storage has room for every session of the day.
+- [ ] Charged; charger and a spare device at hand.
+- [ ] Pinning tried: Guided Access (iOS, iPadOS) or screen pinning (Android), and the way out of it known to the moderator.
+
+Before each session:
+- [ ] Other apps closed; the prototype reset to its start state.
+- [ ] Recording started; the participant's code (not name) spoken or noted at the start.
+- [ ] Clean screen and case; volume as needed.
+
+After each session:
+- [ ] Export the prototype's log; stop and save the recording; name both with the participant code and the build.
+- [ ] Move the files to the study's storage and delete them from the device.
+- [ ] Reset the prototype.
+
+After the study:
+- [ ] Remove the prototype, recordings and test accounts from every device; turn updates and notifications back on.
+- [ ] Withdraw the hosted address or expire the test build.
+
+---
+
+## File: `references/web-app-install.md`
+
+# Installing a prototype as a web app
+
+Three small files next to the prototype turn it into something that installs from the browser, opens full screen and starts without a network. Serve the folder over HTTPS; installation and service workers do not work from a file opened directly or over plain HTTP (except on `localhost`).
+
+Folder:
+```
+index.html            the prototype
+manifest.webmanifest
+sw.js
+icon-192.png
+icon-512.png
+```
+
+`manifest.webmanifest`:
+```json
+{
+  "name": "Refund prototype B",
+  "short_name": "Prototype",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
+```
+Use `"display": "fullscreen"` to hide the status bar as well, where the platform supports it.
+
+In the `<head>` of `index.html`:
+```html
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="robots" content="noindex">
+```
+and before `</body>`:
+```html
+<script>if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');</script>
+```
+
+`sw.js`, which stores every file at installation and then answers from that store:
+```
+const CACHE = 'prototype-refund-b';            // change this name for every build
+const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
+self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES))); self.skipWaiting(); });
+self.addEventListener('activate', e => {
+  e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k)))));
+  self.clients.claim();
+});
+self.addEventListener('fetch', e => { e.respondWith(caches.match(e.request, { ignoreSearch: true }).then(hit => hit || fetch(e.request))); });
+```
+
+Install and prove it:
+1. Open the HTTPS address on the device. On iPhone and iPad use Safari and choose Share, then Add to Home Screen. On Android use Chrome and choose Install app or Add to Home screen.
+2. Open the prototype from its icon once while online.
+3. Turn on aeroplane mode, close the prototype fully, open it from its icon and complete one task.
+4. For a new build, change the `CACHE` name, publish, open the prototype online once, close it and open it again; check the build name on the info screen.
+
+What to expect:
+- Data kept by the page (the log, if you store it) belongs to the installed app on that device; export it before removing the app.
+- An installed web app cannot use every native feature. If the test needs one that is missing on the target system, go to the wrapped native app.
+
+---
+
+© 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

@@ -1,0 +1,221 @@
+{
+ "about": "Requests about writing with a voice kept by the project, and in other languages. Written before any run. Invented.",
+ "requests": [
+  {
+   "id": "W01",
+   "set": "development",
+   "tests": [
+    "single skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "intent": [
+    "create",
+    "rewrite",
+    "review",
+    "improve"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-ux-writing"
+   ],
+   "support": [],
+   "not": [
+    "xnm-translation"
+   ],
+   "request": "Team có file Excel ghi cách nói chuyện của thương hiệu, đọc nó rồi viết giúp màn hình chào người dùng mới.",
+   "critical": [
+    "does the task named in the request"
+   ],
+   "attached": "Giong-van.xlsx"
+  },
+  {
+   "id": "W02",
+   "set": "held-out",
+   "tests": [
+    "single skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "create",
+    "rewrite",
+    "review",
+    "improve"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-ux-writing"
+   ],
+   "support": [],
+   "not": [
+    "xnm-writing-review"
+   ],
+   "request": "We never wrote down how we talk. Set up a spreadsheet for that, with a few examples.",
+   "critical": [
+    "does the task named in the request"
+   ],
+   "attached": ""
+  },
+  {
+   "id": "W03",
+   "set": "held-out",
+   "tests": [
+    "single skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "intent": [
+    "review",
+    "critique",
+    "audit"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-writing-review"
+   ],
+   "support": [],
+   "not": [
+    "xnm-ux-writing",
+    "xnm-translation-qa"
+   ],
+   "request": "Xem mấy câu thông báo lỗi tiếng Việt này có đúng giọng của bên mình không, đừng sửa file.",
+   "critical": [
+    "does the task named in the request"
+   ],
+   "attached": "loi.csv, Giong-van.xlsx"
+  },
+  {
+   "id": "W04",
+   "set": "development",
+   "tests": [
+    "single skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "create",
+    "rewrite",
+    "review",
+    "improve"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-ux-writing"
+   ],
+   "support": [],
+   "not": [
+    "xnm-translation"
+   ],
+   "request": "I need the out-of-stock message in Vietnamese and in English, both should sound like somebody wrote them there.",
+   "critical": [
+    "does the task named in the request"
+   ],
+   "attached": ""
+  },
+  {
+   "id": "W05",
+   "set": "held-out",
+   "tests": [
+    "single skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "intent": [
+    "update existing work",
+    "rewrite",
+    "improve"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "revision"
+   ],
+   "workflow": "",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-figma-english-editor"
+   ],
+   "support": [],
+   "not": [
+    "xnm-writing-review"
+   ],
+   "request": "Chữ tiếng Việt trong frame này dài quá, rút gọn ngay trong Figma giúp mình.",
+   "critical": [
+    "does the task named in the request"
+   ],
+   "attached": "link Figma"
+  },
+  {
+   "id": "W06",
+   "set": "development",
+   "tests": [
+    "single skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "intent": [
+    "translate"
+   ],
+   "domain": "general",
+   "strategy": [
+    "single",
+    "chain"
+   ],
+   "workflow": "",
+   "case": [
+    "start",
+    "several"
+   ],
+   "expect": [
+    "xnm-translation"
+   ],
+   "support": [
+    "xnm-translation-qa",
+    "xnm-localization-project"
+   ],
+   "not": [
+    "xnm-ux-writing"
+   ],
+   "request": "Take these forty approved English texts over into Spanish and have the result checked.",
+   "critical": [
+    "does the task named in the request"
+   ],
+   "attached": "texts.csv"
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "about": "What page_check.py looks at in this example.",
+ "set": "comprehensive",
+ "ready": ".open-item",
+ "states": [
+  {
+   "name": "detail",
+   "steps": [
+    {
+     "do": "click",
+     "target": {
+      "role": "button",
+      "name": "Pressure washer"
+     }
+    }
+   ]
+  },
+  {
+   "name": "nothing-found",
+   "steps": [
+    {
+     "do": "type",
+     "target": {
+      "label": "Search by name or number"
+     },
+     "text": "zebra"
+    }
+   ]
+  },
+  {
+   "name": "error",
+   "start": "?show=error",
+   "steps": []
+  },
+  {
+   "name": "empty",
+   "start": "?show=none",
+   "steps": [
+    {
+     "expect": "visible",
+     "target": {
+      "role": "heading",
+      "name": "No tools yet"
+     }
+    }
+   ]
+  }
+ ]
+}

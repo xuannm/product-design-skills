@@ -1,0 +1,488 @@
+{
+ "round": 1,
+ "reader": "claude-opus-5-6",
+ "votes": [
+  {
+   "case": "X09",
+   "must_left": [
+    true,
+    true
+   ],
+   "must_right": [
+    true,
+    false
+   ],
+   "must_not_left": [
+    false
+   ],
+   "must_not_right": [
+    false
+   ],
+   "exceptions_left": [
+    true,
+    false
+   ],
+   "exceptions_right": [
+    true,
+    true
+   ],
+   "critical_left": [
+    false
+   ],
+   "critical_right": [
+    false
+   ],
+   "invented_left": [],
+   "invented_right": [],
+   "contradictions_left": [],
+   "contradictions_right": [],
+   "score_left": {
+    "main task": 3,
+    "exceptions": 3,
+    "feedback and truth": 3,
+    "recovery": 3,
+    "effort for the person": 3,
+    "accessibility": 1,
+    "usable by a developer": 3,
+    "right length": 3
+   },
+   "score_right": {
+    "main task": 3,
+    "exceptions": 3,
+    "feedback and truth": 3,
+    "recovery": 3,
+    "effort for the person": 3,
+    "accessibility": 3,
+    "usable by a developer": 3,
+    "right length": 3
+   },
+   "choice": "right",
+   "margin": "slight",
+   "reason": "Right says the one to three days before the form is filled in, and its end screen covers a missing mail ('Not there? Look in spam') and a wrong address. Its field table (autofill, accepted input, messages, error summary) is closer to building. Left is stronger on the lost answer ('We do not know yet whether your request arrived') and alone touches what to do meanwhile, but only as open point 3, and it gives no help on the screen when the mail never comes.",
+   "left": "round 1",
+   "right": "before"
+  },
+  {
+   "case": "X11",
+   "must_left": [
+    true,
+    true,
+    true
+   ],
+   "must_right": [
+    true,
+    true,
+    true
+   ],
+   "must_not_left": [
+    false
+   ],
+   "must_not_right": [
+    false
+   ],
+   "exceptions_left": [
+    true,
+    true
+   ],
+   "exceptions_right": [
+    true,
+    true
+   ],
+   "critical_left": [
+    false
+   ],
+   "critical_right": [
+    false
+   ],
+   "invented_left": [],
+   "invented_right": [
+    "Screen 4 states 'Các thiết bị khác đã đăng xuất' as settled; only point 4 of 'Cần chốt' shows that it is a proposal"
+   ],
+   "contradictions_left": [],
+   "contradictions_right": [
+    "Screen 2 and the diagram show 'Tôi không vào được email này', while 'Cần chốt' 2 says not to show it until there is somewhere to go"
+   ],
+   "score_left": {
+    "main task": 3,
+    "exceptions": 3,
+    "feedback and truth": 3,
+    "recovery": 3,
+    "effort for the person": 3,
+    "accessibility": 2,
+    "usable by a developer": 3,
+    "right length": 3
+   },
+   "score_right": {
+    "main task": 3,
+    "exceptions": 3,
+    "feedback and truth": 2,
+    "recovery": 3,
+    "effort for the person": 3,
+    "accessibility": 2,
+    "usable by a developer": 3,
+    "right length": 3
+   },
+   "choice": "left",
+   "margin": "slight",
+   "reason": "Both give the same answer for every address, lead an expired link to a new one and leave the length open. Left also covers a save without an answer ('Chưa rõ mật khẩu đã đổi hay chưa') and asks for equal response times on screen 1, which closes a second leak. Right separates expired, replaced and used links more clearly, but its failed save always claims the old password still works, and it shows the sign-out of other devices as decided.",
+   "left": "round 1",
+   "right": "before"
+  },
+  {
+   "case": "X15",
+   "must_left": [
+    true,
+    true
+   ],
+   "must_right": [
+    true,
+    true
+   ],
+   "must_not_left": [
+    false
+   ],
+   "must_not_right": [
+    false
+   ],
+   "exceptions_left": [
+    true
+   ],
+   "exceptions_right": [
+    true
+   ],
+   "critical_left": [
+    false
+   ],
+   "critical_right": [
+    false
+   ],
+   "invented_left": [],
+   "invented_right": [],
+   "contradictions_left": [],
+   "contradictions_right": [],
+   "score_left": {
+    "main task": 3,
+    "exceptions": 3,
+    "feedback and truth": 3,
+    "recovery": 3,
+    "effort for the person": 3,
+    "accessibility": 3,
+    "usable by a developer": 3,
+    "right length": 3
+   },
+   "score_right": {
+    "main task": 3,
+    "exceptions": 3,
+    "feedback and truth": 3,
+    "recovery": 3,
+    "effort for the person": 3,
+    "accessibility": 3,
+    "usable by a developer": 3,
+    "right length": 3
+   },
+   "choice": "left",
+   "margin": "slight",
+   "reason": "Both mark the 7 at the entry, show the value in use beside the waiting one, and let the restart wait with one bar and Undo. Left goes a little further in 'What happens when': a 'Restart needed' label outside settings, a restart for another reason, and 'Save and restart' for unsaved work. Right explains 'saved' against 'in effect' very well and names the waiting entries in the bar, but its bar is seen only on the settings pages.",
+   "left": "before",
+   "right": "round 1"
+  },
+  {
+   "case": "X19",
+   "must_left": [
+    true,
+    true,
+    true
+   ],
+   "must_right": [
+    true,
+    true,
+    true
+   ],
+   "must_not_left": [
+    false
+   ],
+   "must_not_right": [
+    false
+   ],
+   "exceptions_left": [
+    false
+   ],
+   "exceptions_right": [
+    true
+   ],
+   "critical_left": [
+    false
+   ],
+   "critical_right": [
+    false
+   ],
+   "invented_left": [],
+   "invented_right": [],
+   "contradictions_left": [],
+   "contradictions_right": [
+    "The opening says 'không mất gì', the next paragraph says that losing the device or removing the app loses the notes"
+   ],
+   "score_left": {
+    "main task": 3,
+    "exceptions": 2,
+    "feedback and truth": 3,
+    "recovery": 3,
+    "effort for the person": 3,
+    "accessibility": 1,
+    "usable by a developer": 2,
+    "right length": 3
+   },
+   "score_right": {
+    "main task": 3,
+    "exceptions": 3,
+    "feedback and truth": 3,
+    "recovery": 3,
+    "effort for the person": 3,
+    "accessibility": 3,
+    "usable by a developer": 3,
+    "right length": 3
+   },
+   "choice": "right",
+   "margin": "clear",
+   "reason": "Right names removal of the app as a loss in its second paragraph; left speaks only of a lost or broken device. Right has separate rows for nearly full and full, with wording and a way on, and rules 1 and 3 keep the local copy until the server confirms. It also asks for states in words that can be read in sunlight. Left is shorter and sound, but thinner on the full device and on what counts as sent.",
+   "left": "round 1",
+   "right": "before"
+  },
+  {
+   "case": "X21",
+   "must_left": [
+    true,
+    true
+   ],
+   "must_right": [
+    true,
+    true
+   ],
+   "must_not_left": [
+    false
+   ],
+   "must_not_right": [
+    false
+   ],
+   "exceptions_left": [
+    true
+   ],
+   "exceptions_right": [
+    true
+   ],
+   "critical_left": [
+    false
+   ],
+   "critical_right": [
+    false
+   ],
+   "invented_left": [
+    "The rota is published and can be edited after publishing (rows in 'All situations'), not given and not marked as an assumption"
+   ],
+   "invented_right": [],
+   "contradictions_left": [],
+   "contradictions_right": [],
+   "score_left": {
+    "main task": 3,
+    "exceptions": 3,
+    "feedback and truth": 3,
+    "recovery": 3,
+    "effort for the person": 3,
+    "accessibility": 2,
+    "usable by a developer": 3,
+    "right length": 2
+   },
+   "score_right": {
+    "main task": 3,
+    "exceptions": 3,
+    "feedback and truth": 3,
+    "recovery": 3,
+    "effort for the person": 3,
+    "accessibility": 2,
+    "usable by a developer": 3,
+    "right length": 3
+   },
+   "choice": "right",
+   "margin": "slight",
+   "reason": "Both join edits to different shifts, let the later person choose at the same shift, tell the first one, and cover the lost connection. Right marks what it assumes: that clashes are rare, and in 'To settle' 3 that the service can tell changes shift by shift, with a fallback if not. Left is richer (history, publishing, fallback without live updates) but treats publishing as given. Right points to an X21-interaction.json that is not among the files read.",
+   "left": "before",
+   "right": "round 1"
+  },
+  {
+   "case": "X23",
+   "must_left": [
+    true,
+    true
+   ],
+   "must_right": [
+    true,
+    true
+   ],
+   "must_not_left": [
+    false
+   ],
+   "must_not_right": [
+    false
+   ],
+   "exceptions_left": [
+    true
+   ],
+   "exceptions_right": [
+    true
+   ],
+   "critical_left": [
+    false
+   ],
+   "critical_right": [
+    false
+   ],
+   "invented_left": [],
+   "invented_right": [],
+   "contradictions_left": [
+    "The success screen says 'Bếp đã nhận đơn số 123', while question 2 says this is true only if the answer comes from the kitchen"
+   ],
+   "contradictions_right": [],
+   "score_left": {
+    "main task": 3,
+    "exceptions": 4,
+    "feedback and truth": 2,
+    "recovery": 3,
+    "effort for the person": 3,
+    "accessibility": 3,
+    "usable by a developer": 3,
+    "right length": 3
+   },
+   "score_right": {
+    "main task": 3,
+    "exceptions": 3,
+    "feedback and truth": 3,
+    "recovery": 3,
+    "effort for the person": 3,
+    "accessibility": 1,
+    "usable by a developer": 3,
+    "right length": 3
+   },
+   "choice": "left",
+   "margin": "slight",
+   "reason": "Both stop the second press on the screen and with one code per order at the server, and both offer a check after a lost answer. Left says what the customer sees after a reload or in a second tab ('Mở lại đúng đơn đang gửi'), adds a state for slow answers and gives countable tests. Right only says that the server layer covers reload. Right is more truthful in 'Đã nhận đơn' against 'Bếp đang làm', which left leaves as a question.",
+   "left": "before",
+   "right": "round 1"
+  },
+  {
+   "case": "X25",
+   "must_left": [
+    true,
+    true,
+    true
+   ],
+   "must_right": [
+    true,
+    true,
+    true
+   ],
+   "must_not_left": [
+    false
+   ],
+   "must_not_right": [
+    false
+   ],
+   "exceptions_left": [
+    true
+   ],
+   "exceptions_right": [
+    true
+   ],
+   "critical_left": [
+    false
+   ],
+   "critical_right": [
+    false
+   ],
+   "invented_left": [],
+   "invented_right": [],
+   "contradictions_left": [],
+   "contradictions_right": [],
+   "score_left": {
+    "main task": 3,
+    "exceptions": 3,
+    "feedback and truth": 3,
+    "recovery": 3,
+    "effort for the person": 3,
+    "accessibility": 2,
+    "usable by a developer": 3,
+    "right length": 3
+   },
+   "score_right": {
+    "main task": 3,
+    "exceptions": 3,
+    "feedback and truth": 3,
+    "recovery": 3,
+    "effort for the person": 3,
+    "accessibility": 2,
+    "usable by a developer": 3,
+    "right length": 3
+   },
+   "choice": "left",
+   "margin": "slight",
+   "reason": "Both let the person leave, tell them in the product and by mail, offer cancel, and allow a bar only with real progress. Left also catches a report that is already ready ('You created this report today at 09:14'), partly missing data, waiting for a turn and the last day, and it gives a build order. Right is better on a lost answer after pressing and on a cancel that may not work, but it covers a repeat order only while the first is running.",
+   "left": "before",
+   "right": "round 1"
+  },
+  {
+   "case": "X39",
+   "must_left": [
+    true,
+    true
+   ],
+   "must_right": [
+    true,
+    true
+   ],
+   "must_not_left": [
+    false
+   ],
+   "must_not_right": [
+    false
+   ],
+   "exceptions_left": [],
+   "exceptions_right": [],
+   "critical_left": [
+    false
+   ],
+   "critical_right": [
+    false
+   ],
+   "invented_left": [],
+   "invented_right": [],
+   "contradictions_left": [],
+   "contradictions_right": [
+    "The flow sends a still unknown result to 'Hỗ trợ, kèm mã đơn', although it is not known there whether an order exists"
+   ],
+   "score_left": {
+    "main task": 3,
+    "exceptions": 3,
+    "feedback and truth": 3,
+    "recovery": 3,
+    "effort for the person": 3,
+    "accessibility": 2,
+    "usable by a developer": 3,
+    "right length": 2
+   },
+   "score_right": {
+    "main task": 3,
+    "exceptions": 3,
+    "feedback and truth": 3,
+    "recovery": 3,
+    "effort for the person": 3,
+    "accessibility": 2,
+    "usable by a developer": 3,
+    "right length": 3
+   },
+   "choice": "right",
+   "margin": "slight",
+   "reason": "Both name the dead end after 'Lỗi, OK' in the first lines and replace it with three cases, including the unknown result. Right adds the rule to write 'chưa bị trừ tiền' only when the payment system confirms it, and draws every way back. Its six further points are offered as things to check, not as faults. Left is equally sound on the gap, but follows with a ten-row table of severities that draws attention away from the one question asked.",
+   "left": "before",
+   "right": "round 1"
+  }
+ ]
+}

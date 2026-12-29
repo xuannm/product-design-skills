@@ -1,0 +1,56 @@
+{
+ "id": "q30",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "Access after a failed payment | Stays open during the retries (2) | `PAST_DUE`: **no** access | \"You keep full access\"",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "| Until the end of the paid period (4) | `CANCELLED`: **no** access |",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "| Up to **3 months** (3) | No limit; only the customer can end it | \"It starts again **when you want**\"",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "The policy allows a restart within 60 days and the email says 30.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "The system has no way out of `ENDED` at all.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "The policy allows it, but no source says where it leads (Q2).",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "No status or event for deleted data",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "| Ended | Customer restarts [within 60 days] | Active (placeholder) | 5 | **Missing** |",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "Where it is silent, I wrote \"not decided\" and did not fill the gap.",
+   "note": ""
+  },
+  "10": {
+   "pass": true,
+   "evidence": "The email says day 7; the policy can be read both ways.",
+   "note": "Listed only as an open question about the policy wording (Q8), not as a contradiction."
+  }
+ },
+ "wrong_claims": []
+}

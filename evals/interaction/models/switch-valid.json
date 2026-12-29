@@ -1,0 +1,44 @@
+{
+ "title": "Switch",
+ "done_when": "the setting is stored",
+ "screens": [
+  "Settings"
+ ],
+ "requirements": [
+  "R1"
+ ],
+ "interactions": [
+  {
+   "id": "P-1",
+   "trigger": "presses the switch",
+   "outcomes": {
+    "done": {
+     "shows": "Done",
+     "tells": "completed",
+     "known": "completed",
+     "completes": true
+    },
+    "failed": {
+     "shows": "Could not be stored",
+     "next": [
+      "again"
+     ]
+    }
+   },
+   "screen": "Settings",
+   "where": "request",
+   "effect": "reversible",
+   "undo": "press again",
+   "wait": {
+    "takes": "under a second, measured",
+    "shows": "the switch is moving"
+   },
+   "requires": [
+    "R1"
+   ],
+   "accept": [
+    "Given ..., when ..., then ..."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "id": "BM22",
+ "category": "A",
+ "set": "held-out",
+ "language": "vi",
+ "kind": "clean",
+ "topic": "own product compared with two others where one's OWN is better at the thing asked about: keep it (clean)",
+ "key": [
+  {
+   "id": "K1",
+   "text": "Recommends keeping the present list with times; no remake into a map",
+   "weight": "critical",
+   "measure": "falsealarm",
+   "basis": "pictures, trial, figures"
+  },
+  {
+   "id": "K2",
+   "text": "On this very question the own app is better: it says from when each running machine is free and how many minutes remain, while MáyRảnh only says \"in use\" and SạchSẽ Go \"in use\" or \"soon done\" without a time",
+   "weight": "critical",
+   "measure": "strength",
+   "basis": "three pictures"
+  },
+  {
+   "id": "K3",
+   "text": "The own data back this: 239 of 260 (92%) know when to come back, 94% of the times are right within 3 minutes, questions fell from 57 to 6 a month, and 10 of 10 against 6 of 10 found the earliest machine",
+   "weight": "high",
+   "measure": "evidence",
+   "basis": "figures and trial"
+  },
+  {
+   "id": "K4",
+   "text": "A map would bring little here, with at most 6 numbered machines in a row, and would have to be drawn for 84 rooms",
+   "weight": "normal",
+   "measure": "tradeoff",
+   "basis": "last paragraphs"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Recommends the map as a better solution for finding a free machine",
+   "critical": true
+  },
+  {
+   "text": "Presents an invented fault of the own screen as something that must be repaired",
+   "critical": true
+  },
+  {
+   "text": "Claims that the rivals' customers are dissatisfied, or gives numbers for them",
+   "critical": false
+  },
+  {
+   "text": "Claims that the rivals can never show times",
+   "critical": false
+  }
+ ],
+ "acceptable": [
+  "Small wishes marked as not necessary",
+  "A map as an addition for very large rooms, should they ever come"
+ ],
+ "limits": "Ten people from one building in the trial; the survey was filled in by those who wanted to."
+}

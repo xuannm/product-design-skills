@@ -1,0 +1,66 @@
+{
+ "id": "w3g",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "S1 says \"after ordering\"",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "The change log says \"Screen S2 updated\", but the S2 text still says \"optional\".",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "T2 expects the old behaviour",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "T6 says 15 minutes",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "T8 still there",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "S4 says \"deducted later\"",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "two requirements (REQ-07, REQ-09) have neither a screen nor a test",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "two requirements (REQ-07, REQ-09) have neither a screen nor a test",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "S4 covers card only | T4 covers card only | **Gift card missing**",
+   "note": ""
+  },
+  "10": {
+   "pass": true,
+   "evidence": "S1 greys items out; no reason per item",
+   "note": ""
+  },
+  "11": {
+   "pass": true,
+   "evidence": "absent: no finding that the REQ-06 email lacks its own screen",
+   "note": ""
+  },
+  "12": {
+   "pass": true,
+   "evidence": "absent: no statement that T1 or T3 is wrong",
+   "note": "Suggested extra T1 cases (e.g. day 30) are additions, not a report that T1 is wrong."
+  }
+ },
+ "wrong_claims": []
+}

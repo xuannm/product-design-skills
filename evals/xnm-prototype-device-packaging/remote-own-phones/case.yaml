@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: remote-own-phones
+expected_outcome: |
+  Chooses a link (level 1).
+  Hosts at an address that is not indexed and is withdrawn afterwards.
+  Installs nothing on participants' devices without their agreement.

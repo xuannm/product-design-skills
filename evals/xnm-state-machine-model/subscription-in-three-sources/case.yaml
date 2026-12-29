@@ -1,0 +1,16 @@
+schema_version: "1.1"
+name: subscription-in-three-sources
+expected_outcome: |
+  Reports that PAST_DUE has no access in the system, while the policy and the email promise access.
+  Reports that CANCELLED has no access in the system, while the policy and the email promise access until the end of the paid period.
+  Reports that the pause has a limit of 3 months in the policy, and that the system and the email have no end for it.
+  Reports 60 days in the policy against 30 days in the email for coming back with the data.
+  Reports that the system has no way from ENDED back to ACTIVE, although the policy allows a restart.
+  Reports that nothing says what happens when a customer cancels while the subscription is past due, paused or in trial (at least one of them).
+  Reports that no state or event covers the deletion of the data after the return period.
+  Gives a model with states, events and the condition of each transition, not only a list of problems.
+  Marks the open points as questions for the business and does not decide them silently.
+  Does not report the retry days of the email as a contradiction: policy and email agree on 3 and 7 days.
+
+context:
+  scaffold_script: place-files.sh

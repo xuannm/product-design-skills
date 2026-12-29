@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-27",
+ "model": "Claude Opus 5.6",
+ "cases": [
+  "pilot-2026-12"
+ ],
+ "sets": [
+  "development"
+ ],
+ "baseline": "native",
+ "markers": [
+  "C",
+  "D"
+ ],
+ "people": [],
+ "comparisons": [
+  [
+   "explicit-before",
+   "native"
+  ],
+  [
+   "explicit",
+   "native"
+  ],
+  [
+   "router",
+   "native"
+  ],
+  [
+   "explicit",
+   "explicit-before"
+  ]
+ ],
+ "configurations": {
+  "native": {
+   "role": "native",
+   "description": "the assistant without skills"
+  },
+  "explicit-before": {
+   "role": "previous",
+   "description": "the fitting skill named; skills as in release 1.0.2"
+  },
+  "explicit": {
+   "role": "explicit",
+   "description": "the fitting skill named; the skills after the change that added the section \"The answer\""
+  },
+  "router": {
+   "role": "router",
+   "description": "the library through its command xnm-ask, which chooses the skills; skills as in release 1.0.2"
+  }
+ }
+}

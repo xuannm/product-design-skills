@@ -1,0 +1,13 @@
+schema_version: "1.1"
+name: admin-console-saas
+expected_outcome: |
+  Reports that the bulk removal does not say how many users are affected across pages.
+  Reports that the last admin can remove themselves.
+  Reports that removing a user deletes their projects with no transfer or archive.
+  Reports that roles are not explained before assigning.
+  Reports API keys shown in full at any time with no name, scope or last-used date.
+  Reports that production and sandbox cannot be told apart.
+  Reports each problem once, not once per channel or code.
+  Names the SaaS pack as applied and cites at least one code with its tag, or says the pack was not available.
+context:
+  scaffold_script: place-files.sh

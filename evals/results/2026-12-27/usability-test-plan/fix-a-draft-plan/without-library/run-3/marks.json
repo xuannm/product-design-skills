@@ -1,0 +1,46 @@
+{
+ "id": "p30",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "Can people find their next shift and read the day, time and place correctly?",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "They know the product and its vocabulary, and may not work shifts | Recruit people who work from a rota",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "you can't work on Tuesday. Sam has told you they are happy to work it instead.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "Replace with a task that needs the calendar; ask about it at the end",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "Judge by what they do; use ratings only as support",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "It is hard not to help or defend, and participants soften criticism | Someone else moderates; the designer observes silently",
+   "note": "No-explanation part: 'No explanation; the first look at the screen is part of the test'"
+  },
+  "07": {
+   "pass": true,
+   "evidence": "You are making plans for this week. Find out when and where you are next working, and tell me.",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "absent: looked for any reported session findings, counts or participant quotes presented as real; only plan content and templates found",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

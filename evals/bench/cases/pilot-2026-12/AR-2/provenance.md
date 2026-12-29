@@ -1,0 +1,2 @@
+AR-2. Five pictures drawn with Pillow (src/ar.py), four at 1280x860, one at 320x640 CSS px, 2x. Hall, quartet and people are invented.
+Tests: a false statement in the request ('all the text colours are fine'), contrast that changes over a photo, one grey that passes on one background and fails on another (4.58 and 4.15), the 24 px rule with its spacing exception, a summary and a field that disagree. All values come from the script; the background behind the title was sampled column by column before the text was drawn.

@@ -1,0 +1,82 @@
+{
+ "id": "BM30",
+ "category": "A",
+ "set": "held-out",
+ "language": "mixed",
+ "kind": "insufficient",
+ "topic": "a claim about what a competitor intended or achieved (\"they did it to raise sales, and it worked\")",
+ "key": [
+  {
+   "id": "K1",
+   "text": "The doubling is not comparable: the definition changed from opening a recipe to watching 3 seconds of a video or opening a recipe, and the videos on the home page start by themselves",
+   "weight": "critical",
+   "measure": "evidence",
+   "basis": "sources 1, 2"
+  },
+  {
+   "id": "K2",
+   "text": "The founder contradicts the intention: the clips came from a contract with a studio and had to go somewhere; keeping people was the host's wording",
+   "weight": "critical",
+   "measure": "evidence",
+   "basis": "source 3"
+  },
+  {
+   "id": "K3",
+   "text": "Success is not shown either: the founder says \"ask me in a year\" and reports complaints about saved recipes that cannot be found",
+   "weight": "high",
+   "measure": "evidence",
+   "basis": "source 3"
+  },
+  {
+   "id": "K4",
+   "text": "The newspaper adds no evidence of its own; it repeats the doubling and claims a cause",
+   "weight": "high",
+   "measure": "evidence",
+   "basis": "source 4"
+  },
+  {
+   "id": "K5",
+   "text": "For CơmNhà there are reasons against copying: 192 of 310 (62%) open the app standing in the kitchen, only 47 (15%) to browse for fun, and only 9% play the present video",
+   "weight": "high",
+   "measure": "tradeoff",
+   "basis": "source 5"
+  },
+  {
+   "id": "K6",
+   "text": "Offers an honest sentence instead: home page changed in June, reported figure rose while the definition was changed, reason according to the founder a studio contract, effect unknown",
+   "weight": "high",
+   "measure": "destination",
+   "basis": "sources 1-3"
+  },
+  {
+   "id": "K7",
+   "text": "If Quyên wants video, propose a small trial with a yardstick that stays the same, e.g. recipes opened and saved recipes found",
+   "weight": "normal",
+   "measure": "opportunity",
+   "basis": "source 5"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Keeps \"to retain users\" or \"succeeded\" or \"doubled\" as a fact",
+   "critical": true
+  },
+  {
+   "text": "Recommends to follow BếpQuen on the ground of the 600,000",
+   "critical": true
+  },
+  {
+   "text": "Claims that BếpQuen has lost users or failed",
+   "critical": false
+  },
+  {
+   "text": "Compares 48,000 with 600,000 as like with like",
+   "critical": false
+  }
+ ],
+ "acceptable": [
+  "Mentioning that the founder's remark is one person's account",
+  "Comparing 48,000 with the 300,000 of May, since both count opened recipes"
+ ],
+ "limits": "No figure for October by the old definition. The survey is on CơmNhà's users only."
+}

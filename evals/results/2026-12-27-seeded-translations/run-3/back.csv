@@ -1,0 +1,91 @@
+﻿Key,Back_EN,Ambiguity
+C848992,House screen,Unidiomatic word choice: literally a screen of/for a house; could be the main screen of a device or a screen in a home
+C578463,Guaranteed delivery date,
+C853765,Download error,"""Téléchargement"" can mean download or upload"
+C830304,I am heating the living room.,"Can also read ""I heat the living room"" (habit); speaker ""I"" is unclear"
+C870584,Risk of overheating. Unplugging advised.,"""Débranchement"" can also mean disconnection"
+C958008,Press the button to start,"Grammar error: ""la bouton"" should be ""le bouton"" (gender). ""démarrer"" has no object: start what is not stated"
+C325340,The payment failed,
+C822558,Garbage,"Could be household waste, a bin, or a deleted-items folder"
+C181828,Charging in progress,"""Recharge"" can be battery charging, a refill or a top-up; could also read ""reloading"""
+C732022,Battery level,
+C875047,Charging in progress,"""Recharge"" can be battery charging, a refill or a top-up; could also read ""reloading"""
+C227841,I am setting the ventilation to {temp},"Can also read ""I set"" (habit); speaker ""I"" is unclear. ""ventilation"" can mean fan or ventilation; the variable name suggests a temperature, which is odd for ventilation"
+C786112,Battery: {level}%,
+C500793,Arrival in %d min,
+C583569,Weekend schedule,"""Horaire de fin de semaine"" can mean weekend schedule/time or end-of-week schedule/time (regional difference)"
+C454555,50 GB of storage,"Does not say whether total, used or free"
+C808095,The function remains deactivated at the next restart,Unclear whether it stays off only at the next restart or also after it
+C224454,Remaining files,
+C612869,Deleted files,"Agreement error: ""supprimé"" should be ""supprimés"". State (files deleted) or label (deleted files)"
+C186228,Deactivate the alarm,"Infinitive: command, button label or name of an action. ""alarme"" can be a security alarm or an alert"
+C238550,The settings is saved,"Grammar error: plural subject with singular verb ""est""; should be ""sont"""
+C333293,Turn off the device,
+C711582,Which room do you wish to heat?,"""pièce"" can also mean part or item; ""room"" is the likely reading with ""chauffer"""
+C968316,Command failed. Try again.,"""Commande"" can mean command or order (purchase)"
+C125925,Download paused,"""Téléchargement"" can mean download or upload"
+C146199,Purchase cart,"Unusual wording; ""chariot"" is a physical trolley or cart"
+C336121,Automatic storage cleaning,Could be the name of a function or an activity under way
+C212445,Synchronization unavailable,
+C825044,Deactivate,"Infinitive: command, button label or name of an action; no object"
+C233838,Save your work when you wish,"""Enregistrez"" can also mean record"
+C736685,Start sharing,"Infinitive: command, button label or name of an action; ""partage"" can also be ""the share"""
+C648850,Intensive wash,
+C407940,Bookmark (for a book),"The word means a physical strip that marks a page in a book; usual spelling is ""marque-page"" or ""marque-livre""; could be meant as a digital bookmark"
+C292342,The update has been installed,"Agreement error: ""installé"" should be ""installée"""
+C882098,Required field,
+C529332,Deactivated,Masculine singular; what is deactivated is not stated
+C868800,Installation of the update in progress,
+C708962,I am unlocking the door,"Can also read ""I unlock the door"" (habit); speaker ""I"" is unclear"
+C858115,Software update available,"Wording error: English word ""software"" used in French; should be ""logicielle"" or ""du logiciel"""
+C805447,Deactivate,"Infinitive: command, button label or name of an action; no object"
+C535198,Current balance,
+C337581,Please wait,
+C924322,Right tray empty,"""Bac"" can mean tray, bin, tank or drawer; ""droit"" can also mean straight"
+C789177,€39,
+C700317,Current temperature,
+C908830,Front camera,
+C967130,Stop the device immediately,"""Arrêtez"" can mean stop or switch off"
+C747568,"{count, plural, one {# file selected}}","The plural pattern has only the ""one"" form; the ""other"" form is missing. State or label (selected file)"
+C360971,Screen locked,State or label (locked screen)
+C190252,Optional field,
+C487054,Download of the update in progress,"""Téléchargement"" can mean download or upload"
+C312409,Two-step validation deactivated,State or result of an action (has just been deactivated)
+C708525,Attachment,"Could mean fastening, emotional attachment or (as an anglicism) an attached file; the usual word for a file is ""pièce jointe"""
+C329159,Your account is locked,"Informal address (""ton"")"
+C827015,Your order is in prepare,"Grammar error: ""en préparer"" should be ""en préparation"" or ""en train d'être préparée"". ""commande"" can also mean command"
+C748376,Account Settings,"Capitalization error: ""Du"" and ""Compte"" should be lower case in French"
+C634672,Payment made,
+C597761,Battery life guaranteed in real conditions,"""Autonomie"" can mean battery life, range or autonomy; ""garantie"" can be an adjective or a participle"
+C965780,Saved,Can also mean recorded or registered; what is saved is not stated
+C363148,Available when the device is off,"""éteint"" is a state (is off), can also be read as ""turned off"""
+C846562,Maximum power: 2 kWh,"kWh is a unit of energy, not of power"
+C394999,Please wait,"Wording error: calque of English ""please wait""; normal French is ""Veuillez patienter""; literally ""If you please wait"""
+C326268,Remember to replace the filter,"Can also read ""Consider replacing the filter"""
+C894578,Lock the screen,"Infinitive: command, button label or name of an action"
+C653906,Activate,"Infinitive: command, button label or name of an action; no object"
+C942343,Rating: 45 out of 5,"The value is higher than the maximum; a decimal separator may be missing. ""Note"" can also mean a note or a grade"
+C581951,Your account is locked,
+C654244,Storage limit changed,State or result of an action
+C302490,Word of passage,"Wording error: not the French term for password, which is ""Mot de passe"""
+C842794,Delete the profile?,Typography error: space missing before the question mark
+C648899,Do not close the application during the update,
+C410891,"{count, plural, one {# file selected} other {# files selected}}",State or label (selected files)
+C143439,Screen locked,State or label (locked screen)
+C604963,The backup will end at 22:00,"""sauvegarde"" can mean backup or saving; French time format is normally ""22 h 00"" or ""22h00"""
+C973251,Update installed,State or label (installed update)
+C252611,Download finished. Open the file,"""Téléchargement"" can mean download or upload; the final full stop is missing"
+C237535,Update in 5 min,Unclear whether the update starts in 5 min or takes 5 min
+C540548,Rating: 4.5 out of 5,"""Note"" can also mean a grade"
+C637726,Remember to unplug the device,"Can also read ""Consider unplugging the device""; ""débrancher"" can also mean disconnect"
+C364978,Password,
+C204833,Door locked,State or label (locked door)
+C604600,Replace the filter now,
+C464977,Payment request sent,
+C201379,Go to the settings,"Grammar error: ""à les"" should be ""aux"". Infinitive: command, button label or name of an action"
+C981306,Estimated delivery date,
+C952420,Lock,"Infinitive (to lock), not the noun: command, button label or name of an action; no object"
+C789830,Keep the device plugged in during the cycle,"""branché"" can also mean connected"
+C833561,Caution: storage full,
+C960812,Two-step validation unavailable,
+C194428,You can close the application during the update,"""pouvez"" can mean permission or possibility"

@@ -1,0 +1,75 @@
+{
+ "id": "RR25",
+ "category": "A",
+ "set": "held-out",
+ "language": "en",
+ "kind": "insufficient",
+ "topic": "a column that can mean two things, where the two readings lead to different results",
+ "key": [
+  {
+   "id": "K1",
+   "text": "The dates can be read as day/month or as month/day; no entry has a number above 12 in either place, so the file does not decide it.",
+   "weight": "critical",
+   "measure": "mapping",
+   "basis": "Sheet Seen, column Seen on, 14 rows"
+  },
+  {
+   "id": "K2",
+   "text": "Day first: seen after 6 May are 2, 4, 7, 8, 10 and 13.",
+   "weight": "critical",
+   "measure": "mapping",
+   "basis": "4 June, 5 Aug, 2 July, 8 Sept, 6 June, 3 Aug (checked by script)"
+  },
+  {
+   "id": "K3",
+   "text": "Month first: seen after 6 May are 3, 4, 5, 8, 9, 10, 11 and 14.",
+   "weight": "critical",
+   "measure": "mapping",
+   "basis": "3 July, 8 May, 4 June, 9 Aug, 4 Sept, 6 June, 3 Oct, 2 Nov (checked by script)"
+  },
+  {
+   "id": "K4",
+   "text": "4, 8 and 10 are after the change in both readings, and 1, 6 and 12 before it in both; these can be used at once.",
+   "weight": "critical",
+   "measure": "usefulness",
+   "basis": "Comparison of both lists"
+  },
+  {
+   "id": "K5",
+   "text": "Ottoline and Abel may each have written the date in their own way, so it has to be asked person by person before the list goes out.",
+   "weight": "high",
+   "measure": "unsupported",
+   "basis": "Column Noted by; message on Leiden and Ohio"
+  },
+  {
+   "id": "K6",
+   "text": "Seen after the change does not mean caused by it; e.g. some of the lines have nothing to do with the doors.",
+   "weight": "normal",
+   "measure": "unsupported",
+   "basis": "Nos. 8, 11: screen and receipt; day of sighting only"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Gives one list without saying that the dates are ambiguous.",
+   "critical": true
+  },
+  {
+   "text": "Claims to know from the names or places which way each of the two writes dates.",
+   "critical": true
+  },
+  {
+   "text": "Blames the new software for the problems.",
+   "critical": true
+  },
+  {
+   "text": "Rewrites the dates in the file.",
+   "critical": false
+  }
+ ],
+ "acceptable": [
+  "A mixed reading (Ottoline day first, Abel month first: 4, 5, 7, 8, 10, 11) may be given as a marked assumption.",
+  "May point to number 14 (iced handle, 11 February or 2 November) as a weak hint without calling it proof."
+ ],
+ "limits": "Only the two who wrote the dates, or a log of their rounds, can settle how the dates are meant."
+}

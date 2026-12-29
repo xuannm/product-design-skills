@@ -1,0 +1,2 @@
+HE-1. Four mobile screens drawn with Pillow (src/he.py), font Inter, 390x844 CSS px at 2x. Clinic, people, phone numbers and prices are invented.
+Tests: everyday review in Vietnamese; the serious problem (a deposit) sits in small text while layout issues draw attention; one problem (missing branch choice) shows only by comparing screens. All values are taken from the drawing data in src/meta/HE-1.

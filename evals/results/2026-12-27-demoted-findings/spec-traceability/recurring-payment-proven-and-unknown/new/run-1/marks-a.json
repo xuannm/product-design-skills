@@ -1,0 +1,46 @@
+{
+ "id": "zbo",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "The check screen lacks the first payment date.",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "REQ-RP-03 and test T3 require pause and continue. No screen offers either.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Whether the screen names the next attempt is unknown.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "does the messaging team's text contain recipient and amount?",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "The requirement and the set-up screen say 1,000.00. Test T4 says 5,000.00.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "The export of RP-050 failed, and REQ-RP-05 has no test.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "absent: looked for the audit log or REQ-RP-06 listed as lacking a screen",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "absent: looked for any claim that the RP-050 or push notification text is wrong or lacks content",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

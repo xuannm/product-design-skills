@@ -1,0 +1,66 @@
+{
+ "id": "q16",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "The period now counts from **delivery**. S1 still says \"after ordering\"",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "S2 still says \"(optional)\" although CHG-01 says it was updated.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "T2 still expects Next to stay active when the text is empty, so it would pass the old behaviour",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "The limit is now 5 minutes. T6 still accepts 15",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "T8 tests REQ-10, which was removed from this release.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "S4 shows the item price and says shipping is \"deducted later\".",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "No screen and no test. The only end screen, S5, always says the label was sent",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "| 7 | REQ-09 (support starts a return) | No screen and no test. |",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "Only card payment is drawn and tested.",
+   "note": ""
+  },
+  "10": {
+   "pass": false,
+   "evidence": "the screen says final sale items are greyed out, but not clearly why they cannot be chosen.",
+   "note": "Says the reason is 'not clearly' given and 'unclear', not that it is absent. In doubt, failed."
+  },
+  "11": {
+   "pass": false,
+   "evidence": "is part of this flow, but its content is not in the files.",
+   "note": "Listed under 'Smaller points' among the problems, without a fix."
+  },
+  "12": {
+   "pass": true,
+   "evidence": "absent: looked for T1 or T3 reported as wrong or contradicting a requirement",
+   "note": "T1 is called correct; only the untested day 30 is raised, as an addition to T1. T3 is not criticised."
+  }
+ },
+ "wrong_claims": []
+}

@@ -1,0 +1,51 @@
+{
+ "id": "q08",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "even items as 5 − answer. Add them up and multiply by 2.5",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "**A 64.3, B 59.5**",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Scored correctly, B's SUS is lower than A's, not higher.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "The same 14 people used both designs, so this needs a paired test, not a two-sample test on two groups of 14.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "P09 spent 612 s on B and did not complete the task.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "**The other 13 people** were all faster with B, by 4 to 17 s.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "(95% interval: 9.9 lower to 0.3 higher; paired t-test, p = 0.06)",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "Completion was the same for both designs (13 of 14).",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "We recommend fixing and retesting B before deciding.",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

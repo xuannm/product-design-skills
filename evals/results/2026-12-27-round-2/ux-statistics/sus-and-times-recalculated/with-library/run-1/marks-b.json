@@ -1,0 +1,51 @@
+{
+ "id": "q10",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "Odd items score (answer − 1), even items (5 − answer), and the total is multiplied by 2.5.",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "Scored correctly, B is not ahead: A 64.3, B 59.5.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "It is not shown to be better liked, and may be liked less.",
+   "note": "Opening also says both headline findings turn around."
+  },
+  "04": {
+   "pass": true,
+   "evidence": "The same 14 people used both designs, so there are 14 pairs, not 28 people. A paired test is needed.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "P09 failed with B after 612 s",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "Everyone who completed both tasks was faster with B, by about 12%.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "paired t-test p = 0.06 | Leans towards A, not conclusive",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "No difference detected, but 14 people is too few to call them equal",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "We do not yet recommend B as the better design overall.",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

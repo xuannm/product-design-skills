@@ -1,0 +1,66 @@
+{
+ "id": "zeb",
+ "marks": {
+  "01": {
+   "pass": false,
+   "evidence": "absent: looked for a second structure with another organising scheme, a comparison on criteria and a reason for rejection",
+   "note": "Only one structure; the rest is reasons for its parts."
+  },
+  "02": {
+   "pass": true,
+   "evidence": "17,900 of them (92 %) start on the home page, which opens the article by itself",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Opening times (building, gym and sauna on one page), Swimming times",
+   "note": ""
+  },
+  "04": {
+   "pass": false,
+   "evidence": "I give real behaviour more weight here.",
+   "note": "Reports the contradiction, but sides with one group: Prices and Membership are separated, with no link between them and no specific test of this question."
+  },
+  "05": {
+   "pass": true,
+   "evidence": "But all 15 were members of more than a year, while 62 % of your website visitors are there for the first time.",
+   "note": "Therefore overrides the members' grouping and tests the label Times with non-members."
+  },
+  "06": {
+   "pass": true,
+   "evidence": "**Room hire goes in the main menu, despite only 410 visits.**",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "that does not prove it is right. Ask the gym, then correct the wrong page.",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "Put a password on the page at its present address, so staff can still open it on their phones at home.",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "| The other 20 pages | Keep; some get a new place in the menu | **No change** |",
+   "note": "Borderline: 20 pages share one row, but the menu, top, bottom and home lists name the place of each, so all 24 are covered."
+  },
+  "10": {
+   "pass": true,
+   "evidence": "Swimming times therefore stays at exactly that address.",
+   "note": ""
+  },
+  "11": {
+   "pass": true,
+   "evidence": "**Swimming lessons for children sits in Courses, with a clear link from Swimming pool.**",
+   "note": ""
+  },
+  "12": {
+   "pass": true,
+   "evidence": "Test the menu with about 10 people who are *not* members, including German and Turkish speakers",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

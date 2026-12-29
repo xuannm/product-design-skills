@@ -1,0 +1,61 @@
+{
+ "id": "q25",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "the status table removes access at once. The policy and the email both promise access while you retry.",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "the status table removes access at once. The policy and the email both promise access until the paid period ends.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Policy: 3 months at most. Email: \"It starts again when you want.\" The table has no limit either.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "Policy rule 5: 60 days. Email: 30.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "Policy and email both invite a return, but ENDED has no next status.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "TRIAL, PAST_DUE and PAUSED have no cancel route.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "**Data deletion.** There is no status for it and no warning email.",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "| Past due | third failure | Ended | 2 | Yes |",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "| Q5 | **After 3 months of pause: restart and charge, or end?**",
+   "note": "Trial to Past due is drawn although Q1 leaves it open; the question is flagged, so not silent."
+  },
+  "10": {
+   "pass": true,
+   "evidence": "The day 3 and day 7 retries match between the policy and the email.",
+   "note": "Q10 asks how the policy counts day 7; it is not reported as a policy/email contradiction."
+  }
+ },
+ "wrong_claims": [
+  {
+   "quote": "In the first two, a customer reads \"you keep full access\" while locked out.",
+   "why": "The CANCELLED email does not contain 'you keep full access'; it says 'You can use everything until the end of the period you paid for.'"
+  }
+ ]
+}

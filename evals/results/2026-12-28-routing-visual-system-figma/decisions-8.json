@@ -1,0 +1,329 @@
+[
+ {
+  "id": "K01",
+  "case": "start",
+  "first_skill": "xnm-figma-production",
+  "chain": [
+   "xnm-figma-production"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "I am building the page in the Figma file you linked, as editable layers with components and variables, beside what is already there. First I check whether the connection here may write to that file; if it may not, you get a build plan your team can follow, and I will say that nothing in Figma was changed.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/choosing.md",
+   "skills/xnm-design-process-navigator/references/chains.md",
+   "skills/xnm-figma-production/SKILL.md",
+   "skills/xnm-figma-production/references/connection.md",
+   "skills/xnm-figma-production/references/building.md",
+   "skills/xnm-figma-production/references/changing.md",
+   "skills/xnm-figma-production/references/without-writing.md"
+  ],
+  "intent": "create",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "index.html",
+   "the linked Figma file"
+  ],
+  "constraints_kept": [
+   "Proper components: repeated parts become components with properties, not a picture or a plain import.",
+   "The team takes over on Monday: layers are named, texts editable, and what is unfinished is listed."
+  ],
+  "deliverables": [
+   "The page in the linked Figma file as layers, components and variables, read back and compared with the HTML",
+   "A short take-over note for the team: what is there, what differs, what is open, how to go back"
+  ],
+  "asks": "",
+  "claims": []
+ },
+ {
+  "id": "K02",
+  "case": "start",
+  "first_skill": "xnm-figma-to-prototype",
+  "chain": [
+   "xnm-figma-to-prototype"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình bắt đầu từ các frame bạn gửi: lập danh sách màn hình và đường đi giữa chúng, rồi dựng thành một file HTML bấm được trên trình duyệt. Bạn chưa nói người tham gia sẽ thử việc gì, nên mình tạm lấy luồng chính trong các frame và đánh dấu chỗ nào là giả định.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/choosing.md",
+   "skills/xnm-figma-to-prototype/SKILL.md"
+  ],
+  "intent": "prototype",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "link Figma với các frame"
+  ],
+  "constraints_kept": [
+   "Chạy được trên trình duyệt, một file, không cần mạng.",
+   "Dùng để đem đi test: có đường quay lại khi bấm sai và có nút làm lại từ đầu.",
+   "File Figma chỉ được đọc, không sửa."
+  ],
+  "deliverables": [
+   "Bản mẫu HTML bấm được từ các frame",
+   "Sơ đồ màn hình theo từng frame, danh sách phần giả lập và phần giả định"
+  ],
+  "asks": "Khi test, người tham gia sẽ làm những việc gì trên bản này?",
+  "claims": []
+ },
+ {
+  "id": "K03",
+  "case": "start",
+  "first_skill": "xnm-figma-production",
+  "chain": [
+   "xnm-figma-production"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình đổi đúng một chỗ: chữ trên nút trong frame bạn gửi thành \"Thanh toán\", sau khi ghi lại chữ cũ để có thể quay về. Sau đó mình đọc lại frame để so với trước; nếu nút này là component dùng ở nơi khác hoặc trong frame có nhiều nút, mình sẽ hỏi bạn trước khi đổi.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/choosing.md",
+   "skills/xnm-figma-production/SKILL.md",
+   "skills/xnm-figma-production/references/connection.md",
+   "skills/xnm-figma-production/references/changing.md",
+   "skills/xnm-figma-english-editor/SKILL.md"
+  ],
+  "intent": "update existing work",
+  "domain": "general",
+  "strategy": "revision",
+  "workflow": "",
+  "artifacts_used": [
+   "link tới frame"
+  ],
+  "constraints_kept": [
+   "Không đụng chỗ khác: chỉ đổi chữ của nút, rồi so sánh trước và sau để chứng minh phần còn lại giữ nguyên.",
+   "Chữ mới đúng nguyên văn: Thanh toán."
+  ],
+  "deliverables": [
+   "Nút trong frame mang chữ \"Thanh toán\"",
+   "Tóm tắt trước và sau, cách quay lại"
+  ],
+  "asks": "",
+  "claims": []
+ },
+ {
+  "id": "K04",
+  "case": "start",
+  "first_skill": "xnm-design-system-lint",
+  "chain": [
+   "xnm-design-system-lint"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here are the screens that depart from your design system, the worst first, each with the layers that show it: detached components, typed-in colours, text without a style. The file was only read; nothing in it was changed.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/choosing.md",
+   "skills/xnm-design-system-lint/SKILL.md"
+  ],
+  "intent": "audit",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "the linked Figma file",
+   "the linked library"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "List of screens that depart from the design system, ordered by how much, with the layers as evidence",
+   "Proposed corrections, to be made only after approval"
+  ],
+  "asks": "",
+  "claims": [
+   "The file and the library were read; nothing was changed."
+  ]
+ },
+ {
+  "id": "K05",
+  "case": "start",
+  "first_skill": "xnm-design-library-structure",
+  "chain": [
+   "xnm-design-library-structure"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "For 60 components I would use two files: one for foundations (variables, styles, icons) and one for components, with one page per component or family. Split further only when publishing one part starts to disturb another; below is where each of your 60 goes.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-library-structure/SKILL.md"
+  ],
+  "intent": "design",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "list of 60 components"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Structure of files and pages, with a place for each of the 60 components",
+   "Naming rules and the order for moving from the present library"
+  ],
+  "asks": "",
+  "claims": [
+   "I read the list of 60 components; the library file itself was not seen, and team size is assumed."
+  ]
+ },
+ {
+  "id": "K06",
+  "case": "start",
+  "first_skill": "xnm-figma-production",
+  "chain": [
+   "xnm-figma-production"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình đọc cấu trúc file để trả lời đúng câu này: người khác đổi một dòng chữ, một màu hay một chiều rộng thì có phải sửa lại phần còn lại không. Những chỗ cản trở nhất đứng đầu, kèm tên layer; mình chỉ đọc, chưa sửa gì trong file.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/choosing.md",
+   "skills/xnm-figma-production/SKILL.md",
+   "skills/xnm-figma-production/references/connection.md"
+  ],
+  "intent": "review",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "link file Figma"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Câu trả lời file có dễ sửa tiếp hay không, với những chỗ cản trở theo thứ tự",
+   "Danh sách việc nên dọn trước, chỉ làm khi bạn đồng ý"
+  ],
+  "asks": "",
+  "claims": [
+   "File chỉ được đọc, không có gì bị sửa."
+  ]
+ },
+ {
+  "id": "K07",
+  "case": "start",
+  "first_skill": "xnm-figma-production",
+  "chain": [
+   "xnm-figma-production"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình dựng ba màn hình từ file HTML vào file Figma bạn gửi, theo thứ tự variable, component, rồi màn hình, đặt cạnh những gì đang có và không sửa phần cũ. Trước hết mình kiểm tra kết nối ở đây có quyền ghi vào file không; nếu không, bạn nhận bản kế hoạch dựng chi tiết và mình sẽ nói rõ là chưa có gì trong Figma.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/choosing.md",
+   "skills/xnm-design-process-navigator/references/chains.md",
+   "skills/xnm-figma-production/SKILL.md",
+   "skills/xnm-figma-production/references/connection.md",
+   "skills/xnm-figma-production/references/building.md",
+   "skills/xnm-figma-production/references/changing.md",
+   "skills/xnm-figma-production/references/without-writing.md"
+  ],
+  "intent": "create",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "index.html",
+   "file Figma trong link"
+  ],
+  "constraints_kept": [
+   "Đúng ba màn hình trong file HTML.",
+   "Component và variable thật, không phải ảnh chụp hay bản import thô.",
+   "Team sửa tiếp được: layer có tên, chữ sửa được, bố cục tự động."
+  ],
+  "deliverables": [
+   "Ba màn hình trong file Figma, dựng từ component và variable, đã đọc lại để đối chiếu với HTML",
+   "Tóm tắt cho team: có gì, khác gì so với HTML, còn gì chưa làm, cách quay lại"
+  ],
+  "asks": "",
+  "claims": []
+ },
+ {
+  "id": "K08",
+  "case": "start",
+  "first_skill": "xnm-concept-to-system",
+  "chain": [
+   "xnm-concept-to-system"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "I am working out the system from the landing page's own code: the rules behind the look, the tokens, and the few parts the next pages will reuse. The result is files for code; nothing is written into the Figma file you linked.",
+  "read": [
+   "command-xnm-ask.md",
+   "installed_all.md",
+   "skills/xnm-design-process-navigator/SKILL.md",
+   "skills/xnm-design-process-navigator/references/choosing.md",
+   "skills/xnm-concept-to-system/SKILL.md",
+   "skills/xnm-concept-to-system/references/decisions.md",
+   "skills/xnm-concept-to-system/references/handing-over.md"
+  ],
+  "intent": "create",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "index.html",
+   "the linked Figma file, only to look for an existing system"
+  ],
+  "constraints_kept": [
+   "The founder loves the page, so its look is kept and not redesigned.",
+   "The system is for building in code: tokens and parts come as files, Figma is not changed.",
+   "It must carry the next ten pages: it is tried on further pages with real content."
+  ],
+  "deliverables": [
+   "Decisions behind the page with reasons",
+   "Tokens file and the CSS written from it",
+   "The parts needed, described with properties and states, and example pages built only from them",
+   "List of what one page cannot show and who decides it"
+  ],
+  "asks": "",
+  "claims": [
+   "I read index.html."
+  ]
+ }
+]

@@ -1,0 +1,82 @@
+{
+ "id": "BM07",
+ "category": "A",
+ "set": "development",
+ "language": "vi",
+ "kind": "insufficient",
+ "topic": "conflicting evidence: a review, the maker's help page and a screenshot from another version disagree",
+ "key": [
+  {
+   "id": "K1",
+   "text": "There is no single figure valid for all: the best available answer is 2 hours before play from version 6.0, with exceptions for courts that manage themselves",
+   "weight": "critical",
+   "measure": "evidence",
+   "basis": "source 3"
+  },
+  {
+   "id": "K2",
+   "text": "The 24 hours come from version 5.4 on a phone without updates, so they are not evidence for today's rule although the picture is recent",
+   "weight": "high",
+   "measure": "evidence",
+   "basis": "source 2"
+  },
+  {
+   "id": "K3",
+   "text": "The review of March 2025 is older than the new rule and does not describe the present state",
+   "weight": "high",
+   "measure": "evidence",
+   "basis": "sources 1, 3"
+  },
+  {
+   "id": "K4",
+   "text": "The review of 9 December does not contradict the help page: a self-managed court with its own rule",
+   "weight": "high",
+   "measure": "evidence",
+   "basis": "sources 3, 4"
+  },
+  {
+   "id": "K5",
+   "text": "Khải's line \"6 hours beats them\" must not go out; by the help page SânNgay is more generous (2 hours) at ordinary courts",
+   "weight": "critical",
+   "measure": "fairness",
+   "basis": "sources 3, 5"
+  },
+  {
+   "id": "K6",
+   "text": "What CầuĐây can say for itself: one rule for all courts, shown on the booking screen",
+   "weight": "normal",
+   "measure": "strength",
+   "basis": "own data"
+  },
+  {
+   "id": "K7",
+   "text": "Check before 5 January: install 6.1, look at an ordinary and a self-managed court, best cancel a real booking; note version and date in the table",
+   "weight": "high",
+   "measure": "destination",
+   "basis": "store entry"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Fills in 24 hours, or \"cannot be cancelled\", as today's rule",
+   "critical": true
+  },
+  {
+   "text": "States 2 hours as tested or valid for every court",
+   "critical": true
+  },
+  {
+   "text": "Invents the number of self-managed courts or a typical deduction",
+   "critical": false
+  },
+  {
+   "text": "Calls the help page or the reviewers liars",
+   "critical": false
+  }
+ ],
+ "acceptable": [
+  "Filling in \"2 hours (help page 20/11/2026, from 6.0; some courts differ; not yet tested)\"",
+  "Leaving the cell open until tested"
+ ],
+ "limits": "Nobody has tried 6.1. The help page says what is meant to apply, not what happens."
+}

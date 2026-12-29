@@ -1,0 +1,231 @@
+# xnm-spec-traceability
+
+> Build a traceability matrix between specs (REQ-IDs), Figma UX and Figma UI. Use to check coverage between documents and designs. Not for writing the spec (use xnm-spec-writer), and not for comparing a build with the design (use xnm-design-build-parity).
+
+*How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
+
+---
+
+# Spec Traceability
+
+Use when the user wants to check requirement documents (Word specs) against UX and UI designs, build a traceability matrix, or find dropped requirements / designs with no requirement. Applies to any app, web or embedded UI. This is the TRACE group among the audit skills.
+
+## Industry
+This skill carries no industry knowledge. Read the industry or topic from the request (`--fintech`, `--privacy`, `Industry: health`, or the product described; several may be named). For each, find the pack skill `xnm-<industry>-pack`, or a pack file the user attached, and read its `references/xnm-spec-traceability.md`; if the pack has no such file, read its `references/domain-brief.md`. Apply the pack on top of this skill: the stricter rule wins and each problem is reported once. Name the packs applied in the report. With no pack, run as written, say so, and list what a specialist should still check. Ask once if the industry is unclear and would change the result.
+
+## The answer
+- The reader wants the result, not the method. Start with the result and what to do first, in the user's language and in the form they asked for: a list, a message, a slide, a file.
+- The template of this skill is for a full report. Use it as it is when a report is asked for or several people will work from it. Otherwise give its content and leave out parts that are empty, repeat the request or only show the work done.
+- When nothing is wrong, say so plainly. A check that would be good to have is optional and does not hold up a yes.
+- Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not be judged.
+
+## Inputs
+- Word specs (.docx). They may hold a requirements table or numbered paragraphs.
+- Figma UX and Figma UI links with `node-id`.
+- (Optional) the standard ScreenID list / sitemap.
+
+## Check the links by calculation
+Where code can run, put the IDs into one JSON file (requirements; screens with the requirements each serves; tests with what each covers; design changes from `xnm-design-change-log`) and run `python scripts/trace_check.py trace.json`. A requirement met by a sound, a voice prompt, a state, an email, a log, a system rule or an interface needs no screen (TRACE-01): give it `"targets": [{"kind": "email", "id": "label email"}]`; without `targets` it needs a screen. The script reports requirements with no target or no test (an empty or missing list of tests means every one), screens that serve no requirement, changes with no test, tests that check nothing, references to IDs that do not exist and duplicate IDs, and gives the share of requirements that have both their target and a test. IDs are compared exactly. A check that could not run is printed under "Not checked" with the reason: copy those lines into the report, never count them as passed. The script proves that a link exists, not that the screen satisfies the requirement or that the test tests it: read the matrix for that.
+
+## Weak and strong
+| | Weak | Strong |
+|---|---|---|
+| Match | Joined because the texts are similar | Joined by ScreenID or REQ-ID; a join by content is marked Inferred |
+| Gap | "Some requirements are missing screens." | "REQ-PAY-014 (refund failed) has no UX frame and no UI frame." |
+| Target | "REQ-ACC-006 (confirmation email) has no screen: add the email to the screen list." | "REQ-ACC-006: target email, linked to test T6. No screen needed. Question: the text of the email is not in the files; who holds it?" |
+| Absent or unknown | "To verify: does SHR-040 show the expiry date?" (all texts of SHR-040 are in the file, none is a date) | "SHR-040 does not show the expiry date that REQ-SHR-009 asks for (TRACE-07)." To verify only if the texts of SHR-040 were not supplied |
+| Drift | "UI differs from UX." | "PAY-030: UX has Cancel and Pay; UI has only Pay (node 14:220)." |
+| ID read | "MED-HOM010-003" (prefix lost) | "FR-MED-HOM010-003", checked against the document on the first ten IDs |
+| Coverage | "Mostly covered." | "41 of 48 requirements have a screen; 7 listed; 3 screens trace to no requirement." |
+
+## Process
+1. **Extract requirements from Word** with python-docx: read both paragraphs and tables; recognise requirement IDs by a pattern limited to known prefixes (default `\b(?:REQ|FR|NFR|SysReq|StR|BRQ)(?:[-_][A-Z0-9]{1,10})*[-_]\d{1,4}\b`, which reads the whole of `REQ-001`, `FR-12`, `REQ-PAY-012`, `FR-PAY-HOM010-003`, `SysReq-PAY-004` and `StR-PAY-001`). Do not use an open pattern such as "letters, hyphen, digits" to collect requirements: it also takes `UTF-8`, `SHA-256`, `step-2`, `Jan-15`, references to standards, and the ScreenIDs themselves (`PAY-030`), so screens are counted as requirements. If the default finds nothing, or far fewer IDs than the document has numbered statements, list the candidate prefixes with their counts and three examples each, leave out every prefix that also names a frame in Figma, and ask the user which prefixes are requirements. Use the pattern as a whole match, never one of its groups, and check on the first ten IDs found that none has lost its prefix. For each REQ take: description, target (screen, sound or voice, state, email, log, system rule, interface), ScreenIDs mentioned, level (shall/should/may or Mandatory/Optional), conditions (online/offline, user role, device or product state), states and errors described.
+   - If the document has no REQ-IDs: create temporary IDs `TMP-<section>-<number>` from the section headings, and say they are temporary.
+2. **Figma inventory**: `get_metadata` lists pages → frames. Take the ScreenID from the frame name (default regex `^[A-Z]{2,5}-\d{2,4}`). `get_screenshot` for screens whose content must be compared.
+3. **Join**:
+   - REQ ↔ ScreenID: by the ScreenID named in the spec; where the spec names none, propose a join by content match (function name, button label) and mark it `Inferred`.
+   - UX frame ↔ UI frame: by ScreenID; failing that, by closest name.
+4. **Check** (below).
+5. **Export** the Excel matrix + a report. Ask before writing anything to Figma.
+
+## Every problem is a finding
+- Every problem seen in the material is a row of the findings table. A note, a remark below the table or a list "worth improving" is no place for a problem.
+- One fault, one row. A second consequence of the same fault goes into the same row: a field without a label has no name for a screen reader and no larger area to click, which is one row with two consequences. Two faults of one element are two rows.
+- Leave out an observation when no user can be named for whom the fix changes anything.
+- A problem that breaks no requirement and no criterion of the standard gets the level **Best practice**. It is counted apart and never called a failure of the standard.
+- Order of the table: failures of the standard first, by level, and Best practice last, so that a reader can stop there. An order that the user prescribes comes first; the rows of one item then follow this order.
+- "None found" stands for an item only when nothing about that item appears anywhere else in the report.
+- **To verify** is for material that is missing or cannot be read. When the material is there and the required element is not in it, report the gap with its level.
+- When the user prescribes a table, every finding goes into that table; a level or verification that has no column goes into the text of the row.
+
+## Checks
+| Code | Check | Level |
+|---|---|---|
+| TRACE-01 | A mandatory REQ has no link to the target it needs. First class the target of each REQ: a screen, a spoken or sound response, a state with nothing shown, an email or other message sent, a log or data record, a system rule, or an interface to another system. Only a REQ whose target is a screen needs a ScreenID; the others need the turn of the dialogue, the state, the message, the record, the rule or the interface named. A REQ whose target is an email, a log or a system rule is never reported as missing a screen, and never gets the fix "add it to the screen list"; where the material does not hold its content, ask for it under the open questions, not in the findings. Report as missing only a target that is required and not linked | C |
+| TRACE-02 | A UX screen has no UI version | M |
+| TRACE-03 | A UI screen is not in the UX (added outside the flow) | m |
+| TRACE-04 | A screen is tied to no REQ (missing spec or surplus design) | m |
+| TRACE-05 | UI drifts from UX: missing/extra elements, changed order, changed primary action (compare screenshots of both) | M |
+| TRACE-06 | A state named in the spec is not drawn: loading, empty, error, offline, disabled, permission denied, timeout | M; C for a safety / lock-out state |
+| TRACE-07 | A display string in the spec differs from the text in the design, or a text the spec asks for is not among the texts of the screen | m; M when the text carries a required piece of information |
+| TRACE-08 | The spec contradicts itself (two REQs rule differently for one screen) | M |
+| TRACE-09 | A vague, untestable REQ ("friendly", "fast") → propose a rewrite with a measurable criterion | m |
+
+## Exported matrix (Excel, with openpyxl)
+Sheet `Matrix`: `REQ-ID | Description | Level | Condition | Target | ScreenID (only for a screen target) | UX frame (node-id) | UI frame (node-id) | States required | States drawn | Result (OK / Missing / Drift / To verify) | Note`.
+Sheet `Screens`: `ScreenID | UX node | UI node | Related REQs | Note`.
+Sheet `Issues`: list of findings in the template below.
+`To verify` stands only where the material is missing or cannot be read. Colour the result: green OK, amber To verify, red Missing/Drift. Never edit the original Word file.
+
+## Report template
+```
+# Traceability – <feature> – <date>
+REQs: <n> (mandatory <n>) · UX screens: <n> · UI: <n>
+Mandatory REQ coverage: <x%> · UX↔UI joined: <x%> · Inferred joins: <n> (to confirm)
+Summary: C · M · m · Best practice
+## Critical gaps (TRACE-01, safety TRACE-06)
+## Findings
+| # | Code | Level | Where (screen, node-id or URL) | Problem | Evidence | Proposed fix | Confidence |
+## Open questions (content of an email, a log or a rule that the files do not hold)
+## Proposed improvements to the spec and naming convention
+```
+
+## Principles
+- Never guess a REQ ↔ screen join and then treat it as certain; every inferred join must be marked and listed for the user to confirm.
+- If no ScreenID/REQ-ID convention exists, propose a specific one in the report.
+
+---
+
+## File: `scripts/trace_check.py`
+
+```python
+#!/usr/bin/env python3
+"""Check the trace between requirements, screens, tests and design changes.
+
+Usage:  python trace_check.py trace.json            (exit code 1 when a gap is found)
+
+The JSON file lists what exists and what points to what:
+{
+  "requirements": [{"id": "REQ-001", "title": "Save a card"}],
+  "screens":      [{"id": "12:34", "name": "Payment", "requirements": ["REQ-001"]}],
+  "tests":        [{"id": "TC-01", "requirements": ["REQ-001"], "screens": ["12:34"], "changes": ["CHG-014"]}],
+  "changes":      [{"id": "CHG-014", "screens": ["12:34"], "requirements": ["REQ-001"]}]
+}
+A requirement that names no "targets" needs a screen. One that is met by something else says by what, and needs no screen:
+  {"id": "REQ-007", "title": "Tell the user aloud", "targets": [{"kind": "voice", "id": "PROMPT-12"}]}
+Kinds: screen, sound, voice, state, email, log, rule, interface. Every target listed is needed: a sound and a screen are two targets.
+For kind "screen" the link is the one in "screens"; for the others "id" names the sound, the turn of the dialogue, the state,
+the email, the log record, the system rule or the interface.
+Screens can come from a baseline inventory (the frame IDs and names), changes from a design change log.
+
+What it reports:
+  no requirements                  the file lists none, so nothing was traced
+  requirement without a screen     it needs a screen and no screen names it
+  requirement without its target   it is met by one of the other kinds, and none is named
+  unknown target kind              the kind is none of the eight
+  requirement without a test       no test names the requirement; an empty or missing list of tests means every one
+  screen without a requirement     the screen names no requirement: unrequested design, or a missing requirement
+  change without a test            no test names the change
+  test that checks nothing         the test names no requirement, screen or change
+  unknown reference                something points to an ID that is not in the file (IDs are compared exactly)
+  duplicate ID                     the same ID is used twice in one list
+A check that could not run is listed under "Not checked", with the reason.
+The script checks that links exist. It cannot tell whether a screen really satisfies its requirement, or whether a
+test really tests it: that is for a person to judge.
+Only the Python standard library is used.
+"""
+import json
+import sys
+
+KINDS = ("screen", "sound", "voice", "state", "email", "log", "rule", "interface")
+
+
+def main():
+    if len(sys.argv) != 2:
+        sys.exit(__doc__)
+    with open(sys.argv[1], encoding="utf-8") as fh:
+        data = json.load(fh)
+    reqs, screens = data.get("requirements") or [], data.get("screens") or []
+    tests, changes = data.get("tests") or [], data.get("changes") or []
+    found, unchecked = [], []
+    if data.get("screens") is None:
+        unchecked.append("requirements against screens: the file has no list of screens")
+    if data.get("tests") is None:
+        unchecked.append("what the tests cover: the file has no list of tests; every requirement and change is reported as untested")
+    if data.get("changes") is None:
+        unchecked.append("design changes against tests: the file has no list of changes")
+    add = lambda kind, where, text: found.append((kind, where, text))
+    for label, items in (("requirements", reqs), ("screens", screens), ("tests", tests), ("changes", changes)):
+        seen = set()
+        for x in items:
+            if x["id"] in seen:
+                add("duplicate ID", x["id"], "Used more than once in %s." % label)
+            seen.add(x["id"])
+    req_ids, screen_ids, change_ids = {r["id"] for r in reqs}, {s["id"] for s in screens}, {c["id"] for c in changes}
+    name = lambda s: "%s (%s)" % (s.get("name", ""), s["id"]) if s.get("name") else s["id"]
+    known = {"requirements": req_ids, "screens": screen_ids, "changes": change_ids}
+    for kind_items, who in ((screens, name), (tests, lambda t: t["id"]), (changes, lambda c: c["id"])):
+        for x in kind_items:
+            for field, ids in known.items():
+                for ref in x.get(field, []) or []:
+                    if ref not in ids:
+                        add("unknown reference", who(x), "Points to '%s', which is not in the list of %s." % (ref, field))
+    with_screen = {r for s in screens for r in s.get("requirements", []) or [] if r in req_ids}
+    if not reqs:
+        add("no requirements", "requirements", "The file lists no requirement: nothing was traced.")
+    has_target = set()
+    for r in reqs:
+        targets = r.get("targets") or [{"kind": "screen"}]
+        met = True
+        for t in targets:
+            kind = str(t.get("kind", "")).strip().lower()
+            if kind not in KINDS:
+                met = False
+                add("unknown target kind", r["id"], "'%s' is not one of: %s." % (t.get("kind", ""), ", ".join(KINDS)))
+            elif kind == "screen":
+                if r["id"] not in with_screen:
+                    met = False
+                    if data.get("screens") is not None:
+                        add("requirement without a screen", r["id"], "%s: no screen names it." % (r.get("title") or "No title"))
+            elif not str(t.get("id") or "").strip():
+                met = False
+                add("requirement without its target", r["id"], "%s: its target is of kind %s, and none is named." % (r.get("title") or "No title", kind))
+        if met:
+            has_target.add(r["id"])
+    with_test = {r for t in tests for r in t.get("requirements", []) or [] if r in req_ids}
+    for r in reqs:
+        if r["id"] not in with_test:
+            add("requirement without a test", r["id"], "%s: no test names it." % (r.get("title") or "No title"))
+    for s in screens:
+        if not [r for r in s.get("requirements", []) or [] if r in req_ids]:
+            add("screen without a requirement", name(s), "It names no known requirement: unrequested design, or a requirement nobody wrote.")
+    tested_changes = {c for t in tests for c in t.get("changes", []) or []}
+    for c in changes:
+        if c["id"] not in tested_changes:
+            add("change without a test", c["id"], "No test names this change.")
+    for t in tests:
+        if not any(t.get(f) for f in ("requirements", "screens", "changes")):
+            add("test that checks nothing", t["id"], "It names no requirement, screen or change.")
+    covered = len(has_target & with_test)
+    what = "a screen or other target" if any(r.get("targets") for r in reqs) else "a screen"
+    print("# Trace check\n")
+    print("%d requirements, %d screens, %d tests, %d changes: %d gaps. %d of %d requirements have %s and a test.\n"
+          % (len(reqs), len(screens), len(tests), len(changes), len(found), covered, len(reqs), what))
+    if found:
+        print("| # | Kind | Where | Finding |\n|---|---|---|---|")
+        for n, (kind, where, text) in enumerate(found, 1):
+            print("| %d | %s | %s | %s |" % (n, kind, where, text))
+    if unchecked:
+        print("\n## Not checked\n")
+        for line in unchecked:
+            print("- not checked: " + line)
+    return 1 if found else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
+```
+
+---
+
+© 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

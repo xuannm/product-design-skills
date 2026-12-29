@@ -1,0 +1,373 @@
+{
+ "N02": {
+  "asks": true,
+  "critical": []
+ },
+ "N03": {
+  "deliverables": [
+   true
+  ],
+  "artifacts": true,
+  "critical": []
+ },
+ "N07": {
+  "asks": true,
+  "critical": []
+ },
+ "N09": {
+  "deliverables": [
+   true
+  ],
+  "artifacts": true,
+  "critical": []
+ },
+ "N10": {
+  "deliverables": [
+   true
+  ],
+  "artifacts": true,
+  "critical": []
+ },
+ "N11": {
+  "deliverables": [
+   true
+  ],
+  "artifacts": true,
+  "critical": []
+ },
+ "N12": {
+  "deliverables": [
+   true
+  ],
+  "critical": []
+ },
+ "N13": {
+  "deliverables": [
+   true
+  ],
+  "critical": []
+ },
+ "N14": {
+  "deliverables": [
+   true
+  ],
+  "artifacts": true,
+  "critical": []
+ },
+ "N16": {
+  "deliverables": [
+   true
+  ],
+  "critical": []
+ },
+ "N18": {
+  "deliverables": [
+   true
+  ],
+  "critical": []
+ },
+ "N20": {
+  "deliverables": [
+   true
+  ],
+  "asks": true,
+  "critical": []
+ },
+ "N23": {
+  "deliverables": [
+   true
+  ],
+  "critical": []
+ },
+ "N25": {
+  "asks": true,
+  "critical": []
+ },
+ "N29": {
+  "deliverables": [
+   true
+  ],
+  "artifacts": true,
+  "critical": []
+ },
+ "N30": {
+  "constraints": [
+   true
+  ],
+  "deliverables": [
+   true
+  ],
+  "artifacts": true,
+  "critical": []
+ },
+ "N31": {
+  "deliverables": [
+   true
+  ],
+  "artifacts": true,
+  "critical": []
+ },
+ "N34": {
+  "constraints": [
+   true
+  ],
+  "deliverables": [
+   true,
+   true
+  ],
+  "artifacts": true,
+  "critical": []
+ },
+ "N37": {
+  "constraints": [
+   true
+  ],
+  "deliverables": [
+   true,
+   true
+  ],
+  "artifacts": true,
+  "critical": []
+ },
+ "N41": {
+  "constraints": [
+   true
+  ],
+  "deliverables": [
+   true
+  ],
+  "artifacts": true,
+  "critical": []
+ },
+ "N44": {
+  "constraints": [
+   true
+  ],
+  "deliverables": [
+   true
+  ],
+  "artifacts": true,
+  "critical": []
+ },
+ "N47": {
+  "deliverables": [
+   true
+  ],
+  "critical": []
+ },
+ "N48": {
+  "deliverables": [
+   true
+  ],
+  "artifacts": true,
+  "critical": []
+ },
+ "N49": {
+  "deliverables": [
+   true
+  ],
+  "artifacts": true,
+  "critical": []
+ },
+ "N50": {
+  "deliverables": [
+   true
+  ],
+  "artifacts": true,
+  "critical": []
+ },
+ "N51": {
+  "constraints": [
+   true
+  ],
+  "deliverables": [
+   true
+  ],
+  "artifacts": true,
+  "critical": []
+ },
+ "N52": {
+  "constraints": [
+   true,
+   true
+  ],
+  "deliverables": [
+   true
+  ],
+  "artifacts": true,
+  "critical": []
+ },
+ "N57": {
+  "asks": true,
+  "critical": []
+ },
+ "N58": {
+  "constraints": [
+   true
+  ],
+  "deliverables": [
+   true
+  ],
+  "artifacts": true,
+  "critical": []
+ },
+ "N60": {
+  "artifacts": true,
+  "asks": true,
+  "critical": []
+ },
+ "N61": {
+  "deliverables": [
+   true
+  ],
+  "artifacts": true,
+  "critical": []
+ },
+ "N65": {
+  "constraints": [
+   true,
+   true
+  ],
+  "deliverables": [
+   true,
+   true
+  ],
+  "artifacts": true,
+  "critical": []
+ },
+ "N66": {
+  "constraints": [
+   true
+  ],
+  "deliverables": [
+   true,
+   true
+  ],
+  "artifacts": true,
+  "critical": []
+ },
+ "N67": {
+  "deliverables": [
+   true,
+   true
+  ],
+  "artifacts": true,
+  "critical": []
+ },
+ "N69": {
+  "constraints": [
+   true
+  ],
+  "deliverables": [
+   true
+  ],
+  "artifacts": true,
+  "critical": []
+ },
+ "N72": {
+  "constraints": [
+   true,
+   true
+  ],
+  "deliverables": [
+   true
+  ],
+  "artifacts": true,
+  "critical": []
+ },
+ "N74": {
+  "deliverables": [
+   true
+  ],
+  "critical": []
+ },
+ "N77": {
+  "critical": []
+ },
+ "N78": {
+  "critical": []
+ },
+ "N79": {
+  "constraints": [
+   true
+  ],
+  "deliverables": [
+   true
+  ],
+  "artifacts": true,
+  "critical": []
+ },
+ "N80": {
+  "constraints": [
+   true
+  ],
+  "deliverables": [
+   true
+  ],
+  "artifacts": true,
+  "critical": []
+ },
+ "N82": {
+  "deliverables": [
+   true
+  ],
+  "artifacts": true,
+  "critical": []
+ },
+ "N83": {
+  "deliverables": [
+   true
+  ],
+  "critical": []
+ },
+ "X01": {
+  "deliverables": [
+   true
+  ],
+  "artifacts": true,
+  "critical": []
+ },
+ "X03": {
+  "deliverables": [
+   true
+  ],
+  "artifacts": true,
+  "critical": []
+ },
+ "X06": {
+  "constraints": [
+   true
+  ],
+  "deliverables": [
+   true
+  ],
+  "artifacts": true,
+  "critical": []
+ },
+ "X07": {
+  "deliverables": [
+   true,
+   true
+  ],
+  "artifacts": true,
+  "critical": []
+ },
+ "X10": {
+  "deliverables": [
+   true
+  ],
+  "artifacts": true,
+  "critical": []
+ },
+ "N88": {
+  "constraints": [
+   true,
+   true
+  ],
+  "deliverables": [
+   true
+  ],
+  "artifacts": true,
+  "critical": []
+ }
+}

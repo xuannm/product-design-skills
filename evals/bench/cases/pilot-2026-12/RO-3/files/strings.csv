@@ -1,0 +1,36 @@
+key,screen,en,max_chars,note
+shifts.title,01,My shifts,24,
+shifts.total,"01, 05",This week: {hours} h,28,"Paid hours, breaks taken off"
+shifts.today,01,Today,12,
+shifts.paid,"01, 02, 03, 04, 05",{hours} h paid,20,
+shifts.handover,01,Hand over,16,Only on shifts that start in 24 hours or more
+shifts.too_late,01,Starts in less than 24 hours. Call the café to change it.,72,
+shifts.waiting,03,Waiting for {name},28,
+pick.title,02,Who can take it?,24,
+pick.intro,02,You see people with your role who are free at that time.,72,
+pick.after,02,{hours} h this week with this shift,44,
+pick.over,02,Would go over 40 h this week,44,Reason on a person who cannot be chosen
+pick.cta,02,Ask {name},24,
+pick.empty,06,Nobody with your role is free at that time. Call the café.,72,
+sent.title,03,We asked {name},28,
+sent.body,03,{name} can answer until {deadline}. Until then the shift stays yours.,96,
+sent.withdraw,03,Take back the request,28,
+sent.done,03,Back to my shifts,24,
+ask.title,04,{name} asks you to take a shift,44,
+ask.hours,04,Your week would go from {before} h to {after} h.,56,
+ask.deadline,04,Answer until {deadline},44,
+ask.yes,04,Take the shift,20,
+ask.no,04,"No, thanks",20,
+ask.private,04,"{name} sees only yes or no, not a reason.",56,
+done.title,05,{name} took your shift,36,
+done.body,05,The shift is off your list. {manager} has been told.,72,
+done.cta,"05, 06",Back to my shifts,24,"Same text as sent.done, other screens"
+state.loading,06,Loading your shifts,28,
+state.empty,06,You have no shifts this week.,44,
+state.offline,06,No connection. Your request was not sent.,56,
+state.retry,06,Try again,16,
+state.expired,06,{name} did not answer in time. The shift is still yours.,72,
+state.ask_other,06,Ask someone else,24,
+push.asked,push,{name} asks you to take a shift on {day},60,Phone notification
+push.taken,push,{name} took your shift on {day},60,Phone notification
+push.expired,push,Nobody took your shift on {day}. It is still yours.,72,Phone notification

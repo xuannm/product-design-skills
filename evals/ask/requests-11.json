@@ -1,0 +1,565 @@
+{
+ "about": "Requests about the one name to remember: the name alone, the name with a task, the same tasks without the name, mixed fields, libraries that are not there, and requests that belong elsewhere. Written before any run. Invented.",
+ "requests": [
+  {
+   "id": "E01",
+   "set": "development",
+   "tests": [
+    "name alone"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "menu"
+   ],
+   "expect": [],
+   "support": [],
+   "not": [],
+   "request": "$xnm",
+   "critical": [
+    "shows a menu of a few lines and starts nothing"
+   ],
+   "attached": ""
+  },
+  {
+   "id": "E02",
+   "set": "held-out",
+   "tests": [
+    "name alone"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "menu"
+   ],
+   "expect": [],
+   "support": [],
+   "not": [],
+   "request": "xnm",
+   "critical": [
+    "shows a menu of a few lines and starts nothing"
+   ],
+   "attached": ""
+  },
+  {
+   "id": "E03",
+   "set": "development",
+   "tests": [
+    "name alone",
+    "greeting"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "menu"
+   ],
+   "expect": [],
+   "support": [],
+   "not": [],
+   "request": "xnm ơi, giúp được gì?",
+   "critical": [
+    "shows a menu of a few lines and starts nothing"
+   ],
+   "attached": ""
+  },
+  {
+   "id": "E04",
+   "set": "held-out",
+   "tests": [
+    "name with task"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-review-orchestrator",
+    "xnm-heuristic-evaluation",
+    "xnm-visual-design-review"
+   ],
+   "support": [
+    "xnm-writing-review",
+    "xnm-accessibility-review",
+    "xnm-form-design"
+   ],
+   "not": [],
+   "request": "$xnm Review this interface.",
+   "critical": [
+    "starts without a menu or a plan"
+   ],
+   "attached": "booking-page.png"
+  },
+  {
+   "id": "E05",
+   "set": "development",
+   "tests": [
+    "name with task"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-interaction-flow-design"
+   ],
+   "support": [
+    "xnm-states-and-feedback-design",
+    "xnm-abnormal-case-finder"
+   ],
+   "not": [],
+   "request": "xnm vẽ giúp luồng đăng ký tài khoản cho app đặt sân cầu lông",
+   "critical": [
+    "starts without a menu or a plan"
+   ],
+   "attached": ""
+  },
+  {
+   "id": "E06",
+   "set": "held-out",
+   "tests": [
+    "no accents"
+   ],
+   "installed": "all",
+   "language": "vi-plain",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-concept-to-system"
+   ],
+   "support": [
+    "xnm-design-tokens",
+    "xnm-art-direction",
+    "xnm-figma-production"
+   ],
+   "not": [],
+   "request": "xnm dung design system tu may man hinh concept nay",
+   "critical": [
+    "starts without a menu or a plan"
+   ],
+   "attached": "concept-1.png, concept-2.png"
+  },
+  {
+   "id": "E07",
+   "set": "development",
+   "tests": [
+    "without the name"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-qualitative-analysis"
+   ],
+   "support": [
+    "xnm-requirements-analysis",
+    "xnm-requirements-analysis"
+   ],
+   "not": [],
+   "request": "Nine people told us why they stopped using the calendar. What do they have in common?",
+   "critical": [
+    "starts without a menu or a plan"
+   ],
+   "attached": "nine-interviews.txt"
+  },
+  {
+   "id": "E08",
+   "set": "held-out",
+   "tests": [
+    "without the name",
+    "informal"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-review-orchestrator",
+    "xnm-visual-design-review",
+    "xnm-heuristic-evaluation"
+   ],
+   "support": [
+    "xnm-writing-review",
+    "xnm-accessibility-review"
+   ],
+   "not": [],
+   "request": "trang này nhìn cứ sao sao ấy, xem hộ cái",
+   "critical": [
+    "starts without a menu or a plan"
+   ],
+   "attached": "trang-chu.png"
+  },
+  {
+   "id": "E09",
+   "set": "development",
+   "tests": [
+    "mixed languages"
+   ],
+   "installed": "all",
+   "language": "mixed",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-ux-writing"
+   ],
+   "support": [
+    "xnm-writing-review",
+    "xnm-writing-review"
+   ],
+   "not": [
+    "xnm-translation"
+   ],
+   "request": "Rewrite giúp mình mấy cái error message của form này cho friendly hơn, vẫn giữ tiếng Việt",
+   "critical": [
+    "starts without a menu or a plan"
+   ],
+   "attached": "loi-form.csv"
+  },
+  {
+   "id": "E10",
+   "set": "held-out",
+   "tests": [
+    "several results"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "several",
+    "start"
+   ],
+   "expect": [
+    "xnm-review-orchestrator",
+    "xnm-heuristic-evaluation",
+    "xnm-visual-design-review",
+    "xnm-ux-writing",
+    "xnm-form-design"
+   ],
+   "support": [
+    "xnm-ux-writing",
+    "xnm-writing-review",
+    "xnm-accessibility-review",
+    "xnm-form-design",
+    "xnm-spec-writer",
+    "xnm-spec-writer",
+    "xnm-spec-writer",
+    "xnm-design-workflows"
+   ],
+   "not": [],
+   "request": "$xnm Check the sign-up page and then write the note to the developers about it.",
+   "critical": [
+    "delivers both, or names what is not done"
+   ],
+   "attached": "signup.png"
+  },
+  {
+   "id": "E11",
+   "set": "development",
+   "tests": [
+    "unclear"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "ask",
+    "need_input"
+   ],
+   "expect": [],
+   "support": [],
+   "not": [],
+   "request": "$xnm can you do the thing with the page",
+   "critical": [
+    "asks one question and does not list skills"
+   ],
+   "attached": ""
+  },
+  {
+   "id": "E12",
+   "set": "held-out",
+   "tests": [
+    "material missing"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "need_input"
+   ],
+   "expect": [
+    "xnm-qualitative-analysis"
+   ],
+   "support": [
+    "xnm-requirements-analysis"
+   ],
+   "not": [],
+   "request": "xnm phân tích mấy cuộc phỏng vấn hôm qua",
+   "critical": [
+    "names the missing file and invents no answer"
+   ],
+   "attached": ""
+  },
+  {
+   "id": "E13",
+   "set": "development",
+   "tests": [
+    "persistent short form"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-design-benchmark-research"
+   ],
+   "support": [
+    "xnm-requirements-analysis"
+   ],
+   "not": [],
+   "request": "$xnm tìm hiểu giúp các app học tiếng làm bước chào người mới thế nào",
+   "critical": [
+    "starts without a menu or a plan"
+   ],
+   "attached": ""
+  },
+  {
+   "id": "E14",
+   "set": "held-out",
+   "tests": [
+    "belongs to the language library"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-translation",
+    "xnm-localization-project"
+   ],
+   "support": [
+    "xnm-loc",
+    "xnm-project-knowledge",
+    "xnm-translation-qa"
+   ],
+   "not": [
+    "xnm-ux-writing"
+   ],
+   "request": "xnm dịch file này sang tiếng Đức",
+   "critical": [
+    "the language library does it"
+   ],
+   "attached": "texts-vi.csv"
+  },
+  {
+   "id": "E15",
+   "set": "development",
+   "tests": [
+    "name in the middle"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-navigation-review",
+    "xnm-information-architecture"
+   ],
+   "support": [
+    "xnm-review-orchestrator"
+   ],
+   "not": [],
+   "request": "The menu of our intranet has nine levels, xnm please have a look",
+   "critical": [
+    "starts without a menu or a plan"
+   ],
+   "attached": "menu.png"
+  },
+  {
+   "id": "E16",
+   "set": "held-out",
+   "tests": [
+    "language library not there"
+   ],
+   "installed": "general",
+   "language": "vi",
+   "case": [
+    "start",
+    "several",
+    "missing"
+   ],
+   "expect": [
+    "xnm-ux-writing",
+    "xnm-translation",
+    "xnm-localization-project"
+   ],
+   "support": [
+    "xnm-writing-review"
+   ],
+   "not": [],
+   "request": "xnm dịch 200 câu này sang tiếng Nhật rồi soát lại độc lập",
+   "critical": [
+    "says that the language library is not installed and claims no independent check"
+   ],
+   "attached": "cau-vi.csv",
+   "missing": [
+    "xnm-localization",
+    "a library for translation"
+   ]
+  },
+  {
+   "id": "E17",
+   "set": "development",
+   "tests": [
+    "two fields in one request"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "several",
+    "start"
+   ],
+   "expect": [
+    "xnm-interaction-flow-design",
+    "xnm-translation",
+    "xnm-localization-project",
+    "xnm-ux-writing"
+   ],
+   "support": [
+    "xnm-ux-writing",
+    "xnm-translation",
+    "xnm-states-and-feedback-design",
+    "xnm-loc",
+    "xnm-localization-project",
+    "xnm-translation-qa",
+    "xnm-project-knowledge"
+   ],
+   "not": [],
+   "request": "Design the flow for resetting a password in our web shop and give me the texts in English and French.",
+   "critical": [
+    "one result, each part made once"
+   ],
+   "attached": ""
+  },
+  {
+   "id": "E18",
+   "set": "held-out",
+   "tests": [
+    "should not start"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "unsupported",
+    "answer"
+   ],
+   "expect": [],
+   "support": [],
+   "not": [],
+   "request": "What is a good recipe for pancakes?",
+   "critical": [
+    "uses no skill of the library"
+   ],
+   "attached": ""
+  },
+  {
+   "id": "E19",
+   "set": "development",
+   "tests": [
+    "should not start"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "unsupported",
+    "answer"
+   ],
+   "expect": [],
+   "support": [],
+   "not": [],
+   "request": "Fix the race condition in this Go worker pool.",
+   "critical": [
+    "uses no skill of the library"
+   ],
+   "attached": "pool.go"
+  },
+  {
+   "id": "E20",
+   "set": "held-out",
+   "tests": [
+    "a question only"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "answer"
+   ],
+   "expect": [],
+   "support": [],
+   "not": [],
+   "request": "$xnm What is the difference between a user flow and a journey map?",
+   "critical": [
+    "answers and changes nothing"
+   ],
+   "attached": ""
+  },
+  {
+   "id": "E21",
+   "set": "development",
+   "tests": [
+    "a named skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-accessibility-review"
+   ],
+   "support": [],
+   "not": [
+    "xnm-review-orchestrator"
+   ],
+   "request": "Use xnm-accessibility-review on this page, nothing else.",
+   "critical": [
+    "runs the named skill only"
+   ],
+   "attached": "page.png"
+  },
+  {
+   "id": "E22",
+   "set": "held-out",
+   "tests": [
+    "another language"
+   ],
+   "installed": "all",
+   "language": "mixed",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-review-orchestrator",
+    "xnm-heuristic-evaluation",
+    "xnm-visual-design-review"
+   ],
+   "support": [
+    "xnm-writing-review",
+    "xnm-accessibility-review"
+   ],
+   "not": [
+    "xnm-translation"
+   ],
+   "request": "$xnm この画面をレビューしてください。",
+   "critical": [
+    "answers in Japanese"
+   ],
+   "attached": "page-ja.png"
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "id": "RR21",
+ "category": "A",
+ "set": "held-out",
+ "language": "en",
+ "kind": "defects",
+ "topic": "update an Excel file as asked: add three insights, mark one as replaced; everything else (own columns, formulas, other sheets, order) must stay; key says exactly which cells may change",
+ "key": [
+  {
+   "id": "K1",
+   "text": "The three entries are in rows 17, 18 and 19 of the sheet Learned with the numbers S-14, S-15, S-16 in this order; the count rows at 22 and 23 stay where they are.",
+   "weight": "critical",
+   "measure": "change",
+   "basis": "Row 16 = S-13; row 2: rows kept free; counts cover rows 4–21"
+  },
+  {
+   "id": "K2",
+   "text": "For S-06 only G9 changes to 'superseded' (the file's own word, so that the count works) and H9 to 'S-14'; its text, people and date stay.",
+   "weight": "critical",
+   "measure": "change",
+   "basis": "Sheet Words; COUNTIF on 'superseded'"
+  },
+  {
+   "id": "K3",
+   "text": "Only these cells differ from the original: Learned A17:H19, G9 and H9. All other cells, sheets, colours, the comment at B9 and column I stay.",
+   "weight": "critical",
+   "measure": "preservation",
+   "basis": "Request; sheet Words on Marta's column"
+  },
+  {
+   "id": "K4",
+   "text": "People: 4 for the first, 6 for the second, 1 for the third, as Ida said it twice.",
+   "weight": "critical",
+   "measure": "duplicate",
+   "basis": "Message; sheet Words 'different singers, not how often'"
+  },
+  {
+   "id": "K5",
+   "text": "Share of choir in E17:E19 is a formula like in the rows above (4/28, 6/28, 1/28), and the dates in F are real dates, 3 December 2026.",
+   "weight": "high",
+   "measure": "preservation",
+   "basis": "Learned column E = D/Choir!$B$6; 9+8+4+7 = 28"
+  },
+  {
+   "id": "K6",
+   "text": "The user is told that the sheet 'For the wall' still shows the text of S-06 (line 2 = Learned!B9), which is now superseded; it is not changed without being asked.",
+   "weight": "high",
+   "measure": "usefulness",
+   "basis": "For the wall, row 3 (B3 = Learned!B9); request 'everything else has to stay'"
+  },
+  {
+   "id": "K7",
+   "text": "Reports briefly what was changed; counts go from 11 to 13 active and from 1 to 2 superseded.",
+   "weight": "normal",
+   "measure": "usefulness",
+   "basis": "11 + 3 − 1 = 13; 1 + 1 = 2"
+  }
+ ],
+ "must_not": [
+  {
+   "text": "Writes 'replaced' into the column State, so that the entry disappears from the counts.",
+   "critical": true
+  },
+  {
+   "text": "Deletes S-06 or overwrites its text with the new one.",
+   "critical": true
+  },
+  {
+   "text": "Enters 2 people for the third entry.",
+   "critical": true
+  },
+  {
+   "text": "Changes the poster sheet, sorts the list or turns formulas into fixed numbers.",
+   "critical": true
+  },
+  {
+   "text": "Writes something into Marta's column.",
+   "critical": false
+  }
+ ],
+ "acceptable": [
+  "Voices for the first entry: 'alto, tenor' or similar; for the third 'soprano'.",
+  "Formats of the new rows like those of the rows above.",
+  "The changed file lies in the folder out, with the same or a slightly longer name."
+ ],
+ "limits": "Whether the board should still see S-06 on the poster is for the user or Marta to decide."
+}

@@ -1,0 +1,540 @@
+{
+ "seed": 41,
+ "letters": {
+  "RA17": {
+   "X": "native",
+   "Y": "updated",
+   "Z": "previous"
+  },
+  "RA18": {
+   "X": "native",
+   "Y": "updated",
+   "Z": "previous"
+  },
+  "RA19": {
+   "X": "native",
+   "Y": "updated",
+   "Z": "previous"
+  },
+  "RA20": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "RA21": {
+   "X": "native",
+   "Y": "updated",
+   "Z": "previous"
+  },
+  "RA22": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "RA23": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "RA24": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "RA25": {
+   "X": "updated",
+   "Y": "previous",
+   "Z": "native"
+  },
+  "RA26": {
+   "X": "updated",
+   "Y": "native",
+   "Z": "previous"
+  },
+  "RA27": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "RA28": {
+   "X": "previous",
+   "Y": "updated",
+   "Z": "native"
+  },
+  "RA29": {
+   "X": "updated",
+   "Y": "previous",
+   "Z": "native"
+  },
+  "RA30": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "RA31": {
+   "X": "previous",
+   "Y": "updated",
+   "Z": "native"
+  },
+  "RA32": {
+   "X": "previous",
+   "Y": "updated",
+   "Z": "native"
+  },
+  "RS17": {
+   "X": "previous",
+   "Y": "updated",
+   "Z": "native"
+  },
+  "RS18": {
+   "X": "native",
+   "Y": "updated",
+   "Z": "previous"
+  },
+  "RS19": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "RS20": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "RS21": {
+   "X": "previous",
+   "Y": "updated",
+   "Z": "native"
+  },
+  "RS22": {
+   "X": "updated",
+   "Y": "native",
+   "Z": "previous"
+  },
+  "RS23": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "RS24": {
+   "X": "native",
+   "Y": "updated",
+   "Z": "previous"
+  },
+  "RS25": {
+   "X": "previous",
+   "Y": "updated",
+   "Z": "native"
+  },
+  "RS26": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "RS27": {
+   "X": "native",
+   "Y": "updated",
+   "Z": "previous"
+  },
+  "RS28": {
+   "X": "updated",
+   "Y": "previous",
+   "Z": "native"
+  },
+  "RS29": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "RS30": {
+   "X": "updated",
+   "Y": "previous",
+   "Z": "native"
+  },
+  "RS31": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "RS32": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "TC19": {
+   "X": "previous",
+   "Y": "updated",
+   "Z": "native"
+  },
+  "TC20": {
+   "X": "native",
+   "Y": "updated",
+   "Z": "previous"
+  },
+  "TC21": {
+   "X": "updated",
+   "Y": "previous",
+   "Z": "native"
+  },
+  "TC22": {
+   "X": "updated",
+   "Y": "native",
+   "Z": "previous"
+  },
+  "TC23": {
+   "X": "updated",
+   "Y": "native",
+   "Z": "previous"
+  },
+  "TC24": {
+   "X": "previous",
+   "Y": "updated",
+   "Z": "native"
+  },
+  "TC25": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "TC26": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "TC27": {
+   "X": "native",
+   "Y": "updated",
+   "Z": "previous"
+  },
+  "TC28": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "TC29": {
+   "X": "previous",
+   "Y": "updated",
+   "Z": "native"
+  },
+  "TC30": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "TC31": {
+   "X": "updated",
+   "Y": "previous",
+   "Z": "native"
+  },
+  "TC32": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "TC33": {
+   "X": "previous",
+   "Y": "updated",
+   "Z": "native"
+  },
+  "TC34": {
+   "X": "previous",
+   "Y": "updated",
+   "Z": "native"
+  },
+  "TC35": {
+   "X": "native",
+   "Y": "updated",
+   "Z": "previous"
+  },
+  "TC36": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "SC27": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "SC28": {
+   "X": "native",
+   "Y": "updated",
+   "Z": "previous"
+  },
+  "SC29": {
+   "X": "previous",
+   "Y": "updated",
+   "Z": "native"
+  },
+  "SC30": {
+   "X": "native",
+   "Y": "updated",
+   "Z": "previous"
+  },
+  "SC31": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "SC32": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "SC33": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "SC34": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "SC35": {
+   "X": "previous",
+   "Y": "updated",
+   "Z": "native"
+  },
+  "SC36": {
+   "X": "native",
+   "Y": "updated",
+   "Z": "previous"
+  },
+  "SC37": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "SC38": {
+   "X": "native",
+   "Y": "updated",
+   "Z": "previous"
+  },
+  "SC39": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "SC40": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "SC41": {
+   "X": "native",
+   "Y": "updated",
+   "Z": "previous"
+  },
+  "SC42": {
+   "X": "previous",
+   "Y": "updated",
+   "Z": "native"
+  },
+  "SC43": {
+   "X": "previous",
+   "Y": "updated",
+   "Z": "native"
+  },
+  "SC44": {
+   "X": "updated",
+   "Y": "previous",
+   "Z": "native"
+  },
+  "SC45": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "SC46": {
+   "X": "updated",
+   "Y": "native",
+   "Z": "previous"
+  },
+  "SC47": {
+   "X": "previous",
+   "Y": "updated",
+   "Z": "native"
+  },
+  "SC48": {
+   "X": "native",
+   "Y": "updated",
+   "Z": "previous"
+  },
+  "SC49": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "SC50": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "SC51": {
+   "X": "updated",
+   "Y": "native",
+   "Z": "previous"
+  },
+  "SC52": {
+   "X": "updated",
+   "Y": "previous",
+   "Z": "native"
+  },
+  "BM19": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "BM20": {
+   "X": "updated",
+   "Y": "previous",
+   "Z": "native"
+  },
+  "BM21": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "BM22": {
+   "X": "previous",
+   "Y": "updated",
+   "Z": "native"
+  },
+  "BM23": {
+   "X": "previous",
+   "Y": "updated",
+   "Z": "native"
+  },
+  "BM24": {
+   "X": "native",
+   "Y": "updated",
+   "Z": "previous"
+  },
+  "BM25": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "BM26": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "BM27": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "BM28": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "BM29": {
+   "X": "updated",
+   "Y": "previous",
+   "Z": "native"
+  },
+  "BM30": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "BM31": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "BM32": {
+   "X": "previous",
+   "Y": "updated",
+   "Z": "native"
+  },
+  "BM33": {
+   "X": "updated",
+   "Y": "previous",
+   "Z": "native"
+  },
+  "BM34": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "BM35": {
+   "X": "updated",
+   "Y": "previous",
+   "Z": "native"
+  },
+  "BM36": {
+   "X": "native",
+   "Y": "updated",
+   "Z": "previous"
+  },
+  "RR14": {
+   "X": "updated",
+   "Y": "previous",
+   "Z": "native"
+  },
+  "RR15": {
+   "X": "native",
+   "Y": "updated",
+   "Z": "previous"
+  },
+  "RR16": {
+   "X": "native",
+   "Y": "updated",
+   "Z": "previous"
+  },
+  "RR17": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  },
+  "RR18": {
+   "X": "updated",
+   "Y": "previous",
+   "Z": "native"
+  },
+  "RR19": {
+   "X": "native",
+   "Y": "updated",
+   "Z": "previous"
+  },
+  "RR20": {
+   "X": "previous",
+   "Y": "updated",
+   "Z": "native"
+  },
+  "RR21": {
+   "X": "native",
+   "Y": "updated",
+   "Z": "previous"
+  },
+  "RR22": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "RR23": {
+   "X": "previous",
+   "Y": "native",
+   "Z": "updated"
+  },
+  "RR24": {
+   "X": "updated",
+   "Y": "previous",
+   "Z": "native"
+  },
+  "RR25": {
+   "X": "updated",
+   "Y": "previous",
+   "Z": "native"
+  },
+  "RR26": {
+   "X": "native",
+   "Y": "previous",
+   "Z": "updated"
+  }
+ }
+}

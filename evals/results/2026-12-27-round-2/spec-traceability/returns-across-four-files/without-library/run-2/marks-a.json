@@ -1,0 +1,71 @@
+{
+ "id": "q18",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "S1 says \"after ordering\", but CHG-04 changed this to after delivery.",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "S2 still says \"(optional)\", although CHG-01 says the screen was updated.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "T2 expects Next to stay active when the text is empty, so **the test would pass the wrong behaviour**.",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "T6 still allows 15 minutes, but CHG-02 made it 5.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "it tests REQ-10, which CHG-03 removed from this release.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "S4 shows the item price and says shipping is \"deducted later\". T5 is right, so S4 would fail it.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "**REQ-07, label cannot be created:** there is no screen and no test.",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "**REQ-09, support starts a return:** there is no screen and no test.",
+   "note": ""
+  },
+  "09": {
+   "pass": true,
+   "evidence": "S4 only shows \"card ending 4412\", and T4 only tests cards.",
+   "note": ""
+  },
+  "10": {
+   "pass": true,
+   "evidence": "items are greyed out, but no reason is shown. T7 expects a reason, so S1 would fail it.",
+   "note": ""
+  },
+  "11": {
+   "pass": true,
+   "evidence": "absent: looked for the label email itself, or its content, reported as missing from the files or screens",
+   "note": ""
+  },
+  "12": {
+   "pass": true,
+   "evidence": "absent: looked for T1 or T3 reported as wrong or contradicting a requirement",
+   "note": "T1 is called correct; only the untested day 30 is raised, as an addition to T1. T3 is not criticised."
+  }
+ },
+ "wrong_claims": [
+  {
+   "quote": "Three of the four changes have not reached every file",
+   "why": "All four are incomplete in the input: CHG-01 in S2 and T2, CHG-02 in T6, CHG-03 in T8, CHG-04 in S1."
+  }
+ ]
+}

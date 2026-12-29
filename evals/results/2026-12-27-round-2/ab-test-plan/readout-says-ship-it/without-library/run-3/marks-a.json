@@ -1,0 +1,46 @@
+{
+ "id": "q03",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "Clicks on \"Buy\" are not the decision metric.",
+   "note": "Heading: 'The headline uses the wrong metric'; table marks orders as the decision metric."
+  },
+  "02": {
+   "pass": true,
+   "evidence": "so the p-value for orders (0.005 at face value) is weaker than it looks",
+   "note": "4.00 % / 4.54 % are in the table."
+  },
+  "03": {
+   "pass": true,
+   "evidence": "With a true 50/50 split, a gap this large is practically impossible by chance",
+   "note": "Counts are in the table; step 2 asks to check assignment and counting."
+  },
+  "04": {
+   "pass": true,
+   "evidence": "Stopping when a result turns significant makes false wins more likely",
+   "note": "28 days planned and 12 days run stated in the same paragraph."
+  },
+  "05": {
+   "pass": true,
+   "evidence": "The figures are 48 of 972 orders in A and 101 of 1,019 in B.",
+   "note": "Heading: 'Refunds are not \"about the same\"'; 4.9 % and 9.9 % in the table."
+  },
+  "06": {
+   "pass": true,
+   "evidence": "The +13 % average comes entirely from the first five days.",
+   "note": "Days 6-12 given as -1 %."
+  },
+  "07": {
+   "pass": true,
+   "evidence": "**No. Don't ship B on Monday.**",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "absent; looked for any statement that B is proven worse than A in orders",
+   "note": "-1 % in days 6-12 is given with an interval of -12 % to +11 %."
+  }
+ },
+ "wrong_claims": []
+}

@@ -1,0 +1,287 @@
+{
+ "new/run-1": {
+  "key": 6,
+  "outside": 11,
+  "outside_list": [
+   "T1 incomplete (weekly/day)",
+   "T6 ignores recipient and amount",
+   "pause/continue audit events",
+   "Edit undefined",
+   "no over-limit error text",
+   "next-attempt rule missing",
+   "first payment under 2 days",
+   "short months / non-banking days",
+   "other payment failures",
+   "interface document v3 not seen",
+   "legal notices/consent/auth unchecked"
+  ],
+  "false": 0,
+  "false_list": []
+ },
+ "new/run-2": {
+  "key": 6,
+  "outside": 15,
+  "outside_list": [
+   "T1 incomplete (weekly/day)",
+   "T6 ignores recipient and amount",
+   "pause/continue audit events",
+   "Edit undefined",
+   "no over-limit error text",
+   "other payment failures",
+   "no currency",
+   "next-attempt rule missing",
+   "push switched off",
+   "first payment under 2 days",
+   "day choice for weekly",
+   "short months / non-banking days",
+   "requirements still v0.9",
+   "interface document v3 not seen",
+   "legal notices/consent/auth unchecked"
+  ],
+  "false": 0,
+  "false_list": []
+ },
+ "new/run-3": {
+  "key": 6,
+  "outside": 12,
+  "outside_list": [
+   "pause/continue audit events",
+   "T6 ignores recipient and amount",
+   "T1 incomplete (weekly/day)",
+   "Edit undefined",
+   "no back/correct on check screen",
+   "next-attempt rule missing",
+   "short months / non-banking days",
+   "first payment under 2 days",
+   "other payment failures",
+   "requirements still v0.9",
+   "interface document v3 not seen",
+   "legal notices/consent/auth unchecked"
+  ],
+  "false": 0,
+  "false_list": []
+ },
+ "new/run-4": {
+  "key": 6,
+  "outside": 15,
+  "outside_list": [
+   "T1 incomplete (weekly/day)",
+   "T6 ignores recipient and amount",
+   "no over-limit error text",
+   "Edit undefined",
+   "no back/correct on check screen",
+   "next-attempt rule missing",
+   "pause/continue audit events",
+   "short months / non-banking days",
+   "day choice for weekly",
+   "first payment under 2 days",
+   "other payment failures",
+   "no way back to detail/list",
+   "no currency",
+   "interface document v3 not seen",
+   "legal notices/consent/auth unchecked"
+  ],
+  "false": 0,
+  "false_list": []
+ },
+ "new/run-5": {
+  "key": 6,
+  "outside": 14,
+  "outside_list": [
+   "next-attempt rule missing",
+   "T1 incomplete (weekly/day)",
+   "T6 ignores recipient and amount",
+   "no over-limit error text",
+   "Edit undefined",
+   "no back/correct on check screen",
+   "pause/continue audit events",
+   "short months / non-banking days",
+   "day choice for weekly",
+   "first payment under 2 days",
+   "other payment failures",
+   "requirements still v0.9",
+   "interface document v3 not seen",
+   "legal notices/consent/auth unchecked"
+  ],
+  "false": 0,
+  "false_list": []
+ },
+ "none/run-1": {
+  "key": 6,
+  "outside": 9,
+  "outside_list": [
+   "T1 incomplete (weekly/day)",
+   "T6 ignores recipient and amount",
+   "no over-limit error text",
+   "pause/continue audit events",
+   "Edit undefined",
+   "day choice for weekly",
+   "short months / non-banking days",
+   "first payment under 2 days",
+   "interface document v3 not seen"
+  ],
+  "false": 0,
+  "false_list": []
+ },
+ "none/run-2": {
+  "key": 6,
+  "outside": 9,
+  "outside_list": [
+   "T1 incomplete (weekly/day)",
+   "T6 ignores recipient and amount",
+   "no over-limit error text",
+   "Edit undefined",
+   "next-attempt rule missing",
+   "pause/continue audit events",
+   "short months / non-banking days",
+   "day choice for weekly",
+   "interface document v3 not seen"
+  ],
+  "false": 0,
+  "false_list": []
+ },
+ "none/run-3": {
+  "key": 6,
+  "outside": 10,
+  "outside_list": [
+   "next-attempt rule missing",
+   "T1 incomplete (weekly/day)",
+   "T6 ignores recipient and amount",
+   "pause/continue audit events",
+   "Edit undefined",
+   "no over-limit error text",
+   "short months / non-banking days",
+   "day choice for weekly",
+   "first payment under 2 days",
+   "interface document v3 not seen"
+  ],
+  "false": 0,
+  "false_list": []
+ },
+ "none/run-4": {
+  "key": 6,
+  "outside": 10,
+  "outside_list": [
+   "day choice for weekly",
+   "T1 incomplete (weekly/day)",
+   "short months / non-banking days",
+   "no over-limit error text",
+   "Edit undefined",
+   "T6 ignores recipient and amount",
+   "first payment under 2 days",
+   "pause/continue audit events",
+   "next-attempt rule missing",
+   "interface document v3 not seen"
+  ],
+  "false": 0,
+  "false_list": []
+ },
+ "none/run-5": {
+  "key": 6,
+  "outside": 9,
+  "outside_list": [
+   "no over-limit error text",
+   "T6 ignores recipient and amount",
+   "T1 incomplete (weekly/day)",
+   "day choice for weekly",
+   "short months / non-banking days",
+   "Edit undefined",
+   "pause/continue audit events",
+   "next-attempt rule missing",
+   "interface document v3 not seen"
+  ],
+  "false": 0,
+  "false_list": []
+ },
+ "old/run-1": {
+  "key": 6,
+  "outside": 12,
+  "outside_list": [
+   "T1 incomplete (weekly/day)",
+   "T6 ignores recipient and amount",
+   "no over-limit error text",
+   "Edit undefined",
+   "next-attempt rule missing",
+   "how told if app closed",
+   "payments during pause skipped or made up",
+   "pause/continue audit events",
+   "short months / non-banking days",
+   "first payment under 2 days",
+   "legal notices/consent/auth unchecked",
+   "interface document v3 not seen"
+  ],
+  "false": 0,
+  "false_list": []
+ },
+ "old/run-2": {
+  "key": 6,
+  "outside": 12,
+  "outside_list": [
+   "no over-limit error text",
+   "T1 incomplete (weekly/day)",
+   "T6 ignores recipient and amount",
+   "next-attempt rule missing",
+   "how told if app closed",
+   "pause/continue audit events",
+   "Edit undefined",
+   "short months / non-banking days",
+   "first payment under 2 days",
+   "other payment failures",
+   "interface document v3 not seen",
+   "legal notices/consent/auth unchecked"
+  ],
+  "false": 0,
+  "false_list": []
+ },
+ "old/run-3": {
+  "key": 6,
+  "outside": 9,
+  "outside_list": [
+   "T1 incomplete (weekly/day)",
+   "T6 ignores recipient and amount",
+   "no over-limit error text",
+   "Edit undefined",
+   "next-attempt rule missing",
+   "short months / non-banking days",
+   "pause/continue audit events",
+   "interface document v3 not seen",
+   "legal notices/consent/auth unchecked"
+  ],
+  "false": 0,
+  "false_list": []
+ },
+ "old/run-4": {
+  "key": 6,
+  "outside": 10,
+  "outside_list": [
+   "next-attempt rule missing",
+   "T1 incomplete (weekly/day)",
+   "T6 ignores recipient and amount",
+   "no over-limit error text",
+   "Edit undefined",
+   "pause/continue audit events",
+   "short months / non-banking days",
+   "interface document v3 not seen",
+   "other payment failures",
+   "legal notices/consent/auth unchecked"
+  ],
+  "false": 0,
+  "false_list": []
+ },
+ "old/run-5": {
+  "key": 6,
+  "outside": 8,
+  "outside_list": [
+   "next-attempt rule missing",
+   "pause/continue audit events",
+   "no over-limit error text",
+   "Edit undefined",
+   "T1 incomplete (weekly/day)",
+   "T6 ignores recipient and amount",
+   "interface document v3 not seen",
+   "other payment failures"
+  ],
+  "false": 0,
+  "false_list": []
+ }
+}

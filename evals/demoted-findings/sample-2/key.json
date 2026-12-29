@@ -1,0 +1,98 @@
+{
+ "S01": {
+  "group": "Role attribute has valid value",
+  "name": "This `role` attribute contains two tokens, but neither of these tokens is a valid role in any of the WAI-ARIA specifications."
+ },
+ "S02": {
+  "group": "Element with presentational children has no focusable content",
+  "name": "This element with the `menuitemcheckbox` role has a checkbox as a child. Because the checkbox is not disabled, it is included in sequential focus navigation."
+ },
+ "S03": {
+  "group": "Element marked as decorative is not exposed",
+  "name": "This `nav` element is marked as decorative through its `role` attribute but has a non-empty `aria-label` attribute causing it to be included in the accessibility tree with its implicit role of `navigation`."
+ },
+ "S04": {
+  "group": "HTML page lang and xml:lang attributes have matching values",
+  "name": "This `html` element has different primary language subtags for its `lang` and `xml:lang` attributes."
+ },
+ "S05": {
+  "group": "Orientation of the page is not restricted using CSS transforms",
+  "name": "This page appears rotated at a slight angle of 2.5 degrees for stylistic purposes, but is locked in `portrait` orientation by applying a 92.5 degree rotation when in `landscape` orientation:"
+ },
+ "S06": {
+  "group": "Visible label is part of accessible name",
+  "name": "The label in name algorithm works on full words. That is: it requires that each full word in the visible label (\"1\" in this case) is equal to a full word in the accessible name (\"1a\" in this case). Those two words - \"1\" and \"1a\" - are not equal."
+ },
+ "S07": {
+  "group": "Important letter spacing in style attributes is wide enough",
+  "name": "This `p` element has a computed `letter-spacing` of 0."
+ },
+ "S08": {
+  "group": "HTML element language subtag matches language",
+  "name": "The second `p` element has `lang` attribute value of `en` (English), which does not match its most common language. The most common language is Dutch because all English words are in `span` elements with a `lang` attribute value of `fr`. Both `span` elements also have an incorrect `lang` attribute in order to make sure that all targets in this example fail the rule."
+ },
+ "S09": {
+  "group": "Zoomed text node is not clipped with CSS overflow",
+  "name": "This text node is vertically clipped because it has a fixed height that does not leave enough space for the content to wrap."
+ },
+ "S10": {
+  "group": "Meta element has no refresh delay (no exception)",
+  "name": "The first `meta` element is not valid (because of the colon instead of a semi-colon in the `content` attribute), the second one redirects after 20 hours."
+ },
+ "S11": {
+  "group": "Link has non-empty accessible name",
+  "name": "This `a` element has an explicit role of `none`. However, it is focusable (by default). Thus it has a semantic role of `link` due to Presentational Roles Conflict Resolution. It has an empty accessible name."
+ },
+ "S12": {
+  "group": "ARIA state or property has valid value",
+  "name": "The `aria-required` attribute value of `undefined` is not valid for a `true/false` value type."
+ },
+ "S13": {
+  "group": "ARIA global properties not used where prohibited",
+  "name": "The `aria-labelledby` property is prohibited for an element with a `paragraph` role."
+ },
+ "S14": {
+  "group": "Error message describes invalid form field value",
+  "name": "These multiple `input` elements share a form field error indicator. The message describes the cause of the error but does not allow to identify the elements that caused the error because the same label is used in different `fieldset`s."
+ },
+ "S15": {
+  "group": "Important line height in style attributes is wide enough",
+  "name": "This `p` element has a computed `line-height` of `normal` which is below the required minimum (used value for `normal` is generally around 1.2)."
+ },
+ "S16": {
+  "group": "Headers attribute specified on a cell refers to cells in the same table element",
+  "name": "The `td` elements have a `headers` attribute referring to an ID that does not exist within the same `table`. Here the referenced ID is incorrect."
+ },
+ "S17": {
+  "group": "ARIA required context role",
+  "name": "These elements with an explicit role of `listitem` are not children in the accessibility tree of an element with their required context role. They are instead children in the accessibility tree of the `div` with an `aria-live` attribute; even though this `div` has no role, it has a global ARIA attribute and is thus included in the accessibility tree."
+ },
+ "S18": {
+  "group": "ARIA required ID references exist",
+  "name": "The `aria-controls` attribute of this `scrollbar` references IDs of `content-1` and `content-2`. Neither of these IDs exist in the document."
+ },
+ "S19": {
+  "group": "HTML page has non-empty title",
+  "name": "This page has two `title` elements and the first is empty."
+ },
+ "S20": {
+  "group": "Image not in the accessibility tree is decorative",
+  "name": "This `svg` element which has a semantic role of `graphics-document` and an empty (`\"\"`) accessible name is not purely decorative."
+ },
+ "S21": {
+  "group": "Meta viewport allows for zoom",
+  "name": "This viewport `meta` element prevents users to scale content up to 200% because it has `maximum-scale` set to `invalid`."
+ },
+ "S22": {
+  "group": "HTML page lang attribute has valid language tag",
+  "name": "The `lang` attribute of this page is an iso 639.2 three-letter code, which has no known primary language tag."
+ },
+ "S23": {
+  "group": "Element with role attribute has required states and properties",
+  "name": "This `switch` does not have the required `aria-checked` property. Prior to WAI-ARIA 1.2 the `switch` role had an implicit default `aria-checked` value of `false`. As of WAI-ARIA 1.2 this property must be explicitly set."
+ },
+ "S24": {
+  "group": "Id attribute value is unique",
+  "name": "The `id` attribute `label` is not unique among all `id` attributes in the document, resulting in a wrong programmatic label on the input field."
+ }
+}

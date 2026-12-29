@@ -1,0 +1,46 @@
+{
+ "id": "q02",
+ "marks": {
+  "01": {
+   "pass": false,
+   "evidence": "More clicks did not keep producing more orders, so clicks are not evidence of a win.",
+   "note": "Labels orders as decision metric and dismisses clicks as evidence, but never reports that the readout decides on clicks instead of the plan's metric."
+  },
+  "02": {
+   "pass": true,
+   "evidence": "+13% (+4% to +23%), p = 0.005",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "Ask engineering or analytics to compare assigned with recorded visitors",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "Stopping because a result looks good makes false wins more likely.",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "\"48 and 101, about the same\" is wrong: B's refund share is double.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "The order gain comes from the first few days and then disappears.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "**No. Don't ship B on Monday.**",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "absent: looked for any claim that B is proven or shown worse than A in orders",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}

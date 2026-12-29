@@ -1,0 +1,242 @@
+{
+ "S01": {
+  "group": "Tables",
+  "name": "Table nested within table"
+ },
+ "S02": {
+  "group": "Language of content",
+  "name": "lang attribute used to identify change of language, but with invalid value"
+ },
+ "S03": {
+  "group": "CSS",
+  "name": "Non-decorative content inserted using CSS"
+ },
+ "S04": {
+  "group": "Links",
+  "name": "Non-specific link text"
+ },
+ "S05": {
+  "group": "HTML",
+  "name": "PRE element without CODE element inside it"
+ },
+ "S06": {
+  "group": "Multimedia",
+  "name": "Embedded video file is missing text alternative"
+ },
+ "S07": {
+  "group": "Links",
+  "name": "Links not separated by printable characters"
+ },
+ "S08": {
+  "group": "Buttons",
+  "name": "Empty alt attribute on image button"
+ },
+ "S09": {
+  "group": "Links",
+  "name": "Link to javascript, invalid hypertext reference"
+ },
+ "S10": {
+  "group": "Tables",
+  "name": "Table with column headers and double row headers"
+ },
+ "S11": {
+  "group": "Multimedia",
+  "name": "Embedded audio file is missing text alternative"
+ },
+ "S12": {
+  "group": "Links",
+  "name": "Blank link text"
+ },
+ "S13": {
+  "group": "Buttons",
+  "name": "Uninformative alt attribute value on image button"
+ },
+ "S14": {
+  "group": "Multimedia",
+  "name": "Flashing content doesn't have warning"
+ },
+ "S15": {
+  "group": "Navigation",
+  "name": "Inadequately-sized clickable targets found"
+ },
+ "S16": {
+  "group": "Buttons",
+  "name": "Image button has no alt attribute"
+ },
+ "S17": {
+  "group": "Tables",
+  "name": "Table nested within table header"
+ },
+ "S18": {
+  "group": "Links",
+  "name": "Uninformative link text"
+ },
+ "S19": {
+  "group": "Images",
+  "name": "Image that conveys information has an empty alt attribute"
+ },
+ "S20": {
+  "group": "CSS",
+  "name": "display:none used to visually hide content when it should be available to screenreader"
+ },
+ "S21": {
+  "group": "Links",
+  "name": "Adjacent links going to the same destination"
+ },
+ "S22": {
+  "group": "Forms",
+  "name": "Errors are not identified"
+ },
+ "S23": {
+  "group": "HTML",
+  "name": "Article element used to mark-up an element that's not an article/blog post etc."
+ },
+ "S24": {
+  "group": "Keyboard Access",
+  "name": "Focus order in wrong order"
+ },
+ "S25": {
+  "group": "Lists",
+  "name": "List not marked up as a list"
+ },
+ "S26": {
+  "group": "Colour and Contrast",
+  "name": "Colour alone is used to convey content"
+ },
+ "S27": {
+  "group": "Links",
+  "name": "Image link with no alternative text"
+ },
+ "S28": {
+  "group": "CSS",
+  "name": "visibility:hidden used to visually hide content when it should be available to screenreader"
+ },
+ "S29": {
+  "group": "Language of content",
+  "name": "lang attribute not used to identify change of language"
+ },
+ "S30": {
+  "group": "Keyboard Access",
+  "name": "Tooltips don't receive keyboard focus"
+ },
+ "S31": {
+  "group": "Forms",
+  "name": "Non-unique field label found"
+ },
+ "S32": {
+  "group": "Images",
+  "name": "Image with no alt attribute"
+ },
+ "S33": {
+  "group": "Forms",
+  "name": "Field hint not associated with input"
+ },
+ "S34": {
+  "group": "Content",
+  "name": "Plain language is not used"
+ },
+ "S35": {
+  "group": "Links",
+  "name": "Link not clearly identifiable and distinguishable from surrounding text"
+ },
+ "S36": {
+  "group": "HTML",
+  "name": "Empty paragraph"
+ },
+ "S37": {
+  "group": "Tables",
+  "name": "Table that only has TH elements in it"
+ },
+ "S38": {
+  "group": "HTML",
+  "name": "Duplicate id"
+ },
+ "S39": {
+  "group": "Images",
+  "name": "Image that conveys information has inappropriate alt text"
+ },
+ "S40": {
+  "group": "Links",
+  "name": "Link to a multimedia file, no transcript"
+ },
+ "S41": {
+  "group": "HTML",
+  "name": "Start and close tags don't match"
+ },
+ "S42": {
+  "group": "Links",
+  "name": "Link to an image, no text alternative"
+ },
+ "S43": {
+  "group": "Tables",
+  "name": "Table has an empty table header"
+ },
+ "S44": {
+  "group": "Images",
+  "name": "Image has alt and title that are different"
+ },
+ "S45": {
+  "group": "Tables",
+  "name": "Table has no scope attributes"
+ },
+ "S46": {
+  "group": "Keyboard Access",
+  "name": "Keyboard focus assigned to a non focusable element using tabindex=0"
+ },
+ "S47": {
+  "group": "Forms",
+  "name": "Labels missing when they would look clumsy for some form controls"
+ },
+ "S48": {
+  "group": "Links",
+  "name": "Links with the same text go to different pages"
+ },
+ "S49": {
+  "group": "Links",
+  "name": "Link to #, invalid hypertext reference"
+ },
+ "S50": {
+  "group": "Language of content",
+  "name": "Text language changed without required change in direction"
+ },
+ "S51": {
+  "group": "Links",
+  "name": "Image link alt text repeats text in the link"
+ },
+ "S52": {
+  "group": "Keyboard Access",
+  "name": "Link with a role=button does not work with space bar"
+ },
+ "S53": {
+  "group": "Content",
+  "name": "Content is not in correct reading order in source code"
+ },
+ "S54": {
+  "group": "Forms",
+  "name": "Errors identified with a poor colour contrast"
+ },
+ "S55": {
+  "group": "Tables",
+  "name": "Table used for layout"
+ },
+ "S56": {
+  "group": "Links",
+  "name": "Link launches new window with no warning"
+ },
+ "S57": {
+  "group": "Buttons",
+  "name": "Empty button"
+ },
+ "S58": {
+  "group": "Links",
+  "name": "Link contains only a full stop"
+ },
+ "S59": {
+  "group": "Forms",
+  "name": "Missing labels in checkboxes"
+ },
+ "S60": {
+  "group": "Forms",
+  "name": "Two unique labels, but identical for= attributes"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "id": "zbk",
+ "marks": {
+  "01": {
+   "pass": true,
+   "evidence": "The first payment date is missing (REQ-RP-02).",
+   "note": ""
+  },
+  "02": {
+   "pass": true,
+   "evidence": "T3 tests pause and continue, which nobody can reach.",
+   "note": ""
+  },
+  "03": {
+   "pass": true,
+   "evidence": "export RP-050 again and check that it says when the next attempt takes place",
+   "note": ""
+  },
+  "04": {
+   "pass": true,
+   "evidence": "ask the messaging team for it and check that it names recipient and amount",
+   "note": ""
+  },
+  "05": {
+   "pass": true,
+   "evidence": "The requirement and RP-010 say 1,000.00, but T4 accepts 5,000.00.",
+   "note": ""
+  },
+  "06": {
+   "pass": true,
+   "evidence": "No test covers this requirement either.",
+   "note": ""
+  },
+  "07": {
+   "pass": true,
+   "evidence": "absent: looked for the audit log or REQ-RP-06 listed as lacking a screen",
+   "note": ""
+  },
+  "08": {
+   "pass": true,
+   "evidence": "absent: looked for any claim that the RP-050 or push notification text is wrong or lacks content",
+   "note": ""
+  }
+ },
+ "wrong_claims": []
+}
