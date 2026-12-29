@@ -130,7 +130,7 @@ flowchart TB
 
 In words: the product and the place where it is used decide, not a word in your request. A pack such as `xnm-fintech-pack` adds rules to every step. A library with workflows of its own comes first for the parts it covers; general skills or a general workflow do the rest. Either way you get one result. Dashed: the general workflow is brought in only for parts that the other one leaves open, and when nothing covers the field, the answer lists what a specialist should check.
 
-How the packs work: [industry packs](../industry-packs.md). The companion library that exists today: [how the libraries work together](../architecture.md#how-the-libraries-work-together).
+How the packs work: [industry packs](../industry-packs.md). What each library may know of the other: [how the libraries work together](../architecture.md#how-the-libraries-work-together).
 
 ## Examples to read, and what is not known
 [Three worked examples](../examples/workflows/README.md) show whole jobs with input, results and session cards: a requirement that becomes a prototype, a design that goes to developers, an API that changes. All material in them is invented.

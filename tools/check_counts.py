@@ -3,7 +3,7 @@
 
 Read are README.md, SKILLS.md, AGENTS.md, docs/architecture.md and the descriptions in the manifests. Compared are
   - "107 skills" (a figure) anywhere: with the number of skill folders, where a companion library is recorded also with that one's number and the sums, or, under a heading "7 · Design system" of the README, with that area in tools/areas.json;
-  - "twelve workflows" or "12 workflows": with the files wf-NN-*.md (or hmi-wf-NN-*.md) of the workflow skill.
+  - "twelve workflows" or "12 workflows": with the files wf-NN-*.md (or abc-wf-NN-*.md) of the workflow skill.
 Results under evals/results and the CHANGELOG are history and are not read. A number that means something else is written with other words."""
 import json, pathlib, re, sys
 

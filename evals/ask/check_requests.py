@@ -35,7 +35,7 @@ FIELDS = {"id": TEXT, "set": TEXT, "tests": EITHER, "installed": TEXT, "language
           "reuse": (bool,), "missing": EITHER, "before": EITHER + (dict,), "attached": EITHER, "request": TEXT, "artifacts": EITHER, "constraints": LIST, "deliverables": LIST,
           "critical": LIST, "asks": TEXT, "note": TEXT}
 ALWAYS = ("id", "language", "case", "expect", "request")
-WHOLE = ("all", "general", "hmi")                          # a word for whole libraries; anything else is a list of plugins
+WHOLE = ("all", "general") + tuple(workflows.read(ROOT / "tools" / "local_checks.json").get("whole_libraries", []))   # words for whole libraries; anything else is a list of plugins
 SAME = "(same)"
 LETTERS = re.compile("[à-ỹÀ-ỸđĐ]")
 COVER = {"tests": {"several intents": 2, "missing companion": 2, "revision": 2, "follow-up": 2, "session card": 2, "negative": 2, "confusable": 2, "workflow tempting": 2, "wrong domain": 2},

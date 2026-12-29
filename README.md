@@ -38,7 +38,7 @@ Search for **XNM Design** or **XNM** in your host's plugin picker, where availab
 
 On Cursor or another Markdown-capable assistant, load the relevant SKILL.md and its references using the host's supported mechanism, then ask in plain language. These conversational commands do not require native slash commands. Native autocomplete and installation support vary by host; the catalogue is not proof of installation.
 
-The XNM family also includes other separately installed libraries. Use the library that owns the task.
+Translation and markets belong to a separate library, [globalization-skills](docs/localization.md). Use the library that owns the task.
 
 ## Overview
 
@@ -200,7 +200,7 @@ When the request makes the field clear, the knowledge for it is added without a 
 
 ### Alone or with another library
 
-This library works alone; no skill here needs another repository. For screens, sounds and controls inside a vehicle there is a companion library, [HMI Design Skills](https://github.com/xuannm/HMI-design-skills): it adds in-vehicle skills, workflows of its own and an automotive pack for the general skills. It is added the same way, as a second marketplace, and `/xnm-product-design:xnm` then chooses from everything installed. The order does not matter, and either can be removed without harm to the other. Diagram: [how the two libraries work together](docs/architecture.md#how-the-libraries-work-together).
+This library works alone; no skill here needs another repository. A library for one field can be added the same way, as a second marketplace, and `/xnm-product-design:xnm` then chooses from everything installed. The order does not matter, and either can be removed without harm to the other. Diagram: [with a library for one field](docs/workflows/README.md#with-a-library-for-one-field).
 
 For texts in several languages there is [globalization-skills](docs/localization.md), which can be added as well. Before release 1.0.0 those skills were part of this library.
 

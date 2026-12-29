@@ -2,7 +2,7 @@ You simulate how an assistant with a set of installed skills decides what to do 
 
 Your folder: <folder>
 - `task.md` tells you nothing about the right answer. The user typed the message as it is; some messages begin with the name of a skill, which calls that skill directly.
-- `installed_<profile>.md`: the installed skills with their descriptions, as the assistant sees them. Each message has a field `installed`: `all`, `general`, `hmi`, or plugin names (file name: the names sorted and joined with "-"). Only the skills in that list exist for that message. A name that is not in the list does not exist there: act on the message with the installed skills only.
+- `installed_<profile>.md`: the installed skills with their descriptions, as the assistant sees them. Each message has a field `installed`: `all`, `general`, or plugin names (file name: the names sorted and joined with "-"). Only the skills in that list exist for that message. A name that is not in the list does not exist there: act on the message with the installed skills only.
 - `skills/<name>/`: the folder of each skill. Decide by the descriptions which skill you would load first, as the app does, read its SKILL.md, and any file that text tells you to read for the message at hand (only installed skills). Do not read other files in this environment, and nothing outside your folder except the input file.
 
 Input: <messages.json>, a list of messages. `before` is what happened earlier in the same conversation, `attached` is what comes with the message (you see only this description; treat it as if you had opened it). Each message is a separate conversation with a separate user: decide each one alone, exactly as the instructions in your folder say, and do not balance your answers across messages.

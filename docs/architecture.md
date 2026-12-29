@@ -53,26 +53,11 @@ Dashed: not every skill has references or scripts, and a pack is read only when 
 
 ## How the libraries work together
 
-[HMI Design Skills](https://github.com/xuannm/HMI-design-skills) is a companion library for screens, sounds and controls inside a vehicle. It adds in-vehicle skills, workflows of its own and an automotive pack for the general skills here. This library does not need it.
-
-```mermaid
-flowchart TB
-  request["Your request"] --> entry["xnm"]
-  entry --> place{"Where is the product used?"}
-  place -->|"on a screen in the vehicle"| vehicle["In-vehicle skill or workflow<br/>of HMI Design Skills"]
-  place -->|"on a phone, on the web, in an office"| general["General skill or workflow<br/>of this library"]
-  pack["Automotive pack of HMI Design Skills"] -.-> general
-  vehicle --> result["One result<br/>same IDs, levels and findings table"]
-  general --> result
-```
-
-In words: with both libraries installed, `xnm` decides by the place of use. A screen in the vehicle gets an in-vehicle skill, or a workflow of the companion when the job has several steps; general skills do the parts that are the same for every product. The phone app or website of a car maker gets a general skill, with the automotive pack on top. Both follow the same conventions, so their findings fit into one table.
-
-Dashed: the pack is added only when the product belongs to a vehicle. The dependency runs one way: the companion names skills of this library, and no skill here names one of the companion. Either library can be removed without harm to the other.
+This library works alone. A library for one field can stand beside it, with skills and workflows of its own and a pack for the general skills here: [with a library for one field](workflows/README.md#with-a-library-for-one-field). Both follow the same conventions, so their findings fit into one table. The dependency runs one way: such a library may name skills of this one, and no skill here names one of the other. Either can be removed without harm.
 
 ### Texts in other languages
 
-Translation, its checks and terms in several languages live in a third library, [globalization-skills](https://github.com/xuannm/globalization-skills), which names neither of the two others. Skills here hand a request file over and read a result file: [with it and without it](localization.md).
+Translation, its checks and terms in several languages live in a separate library, [globalization-skills](https://github.com/xuannm/globalization-skills), which names no other. Skills here hand a request file over and read a result file: [with it and without it](localization.md).
 
 ## How quality is checked
 

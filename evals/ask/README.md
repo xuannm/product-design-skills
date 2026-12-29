@@ -17,13 +17,13 @@ The command was changed on 27 December 2026 at the author's request: the answer 
 Point 1 is the routing score. Points 2 to 4 are reported apart. `expect` was fixed before the first run and is not changed after it; a request is never dropped. If another skill would have been a fair choice, the report says so and still counts a miss.
 
 ## Second set
-70 more requests in [requests-2.json](requests-2.json): 33 for development and 37 held out, 42 in English and 28 in Vietnamese. Requests about vehicles are in the companion library of that field, in the same format. The held-out requests are run only after the last change to the routing text; a change made after that needs new requests.
+70 more requests in [requests-2.json](requests-2.json): 33 for development and 37 held out, 42 in English and 28 in Vietnamese. The held-out requests are run only after the last change to the routing text; a change made after that needs new requests.
 
 The outcomes were written before the first run and are not changed after it. A request is never dropped. An error in an outcome is reported next to the result, and the request still counts as it stands.
 
 | Field | Meaning |
 |---|---|
-| `installed` | `all`: both libraries. `general` or `hmi`: only that one. Otherwise the names of the installed plugins |
+| `installed` | `all`: everything that is installed. `general`: only this library. Otherwise the names of the installed plugins |
 | `before` | What was said and done earlier in the same conversation |
 | `attached` | What the request comes with |
 | `case` | The accepted ways to act: `start` (one task, begins), `several` (more than one skill, begins or shows a short plan), `ask` (one question), `need_input` (names the task and the one thing that is missing), `missing` (says that the knowledge is not installed), `unsupported` (says that no skill fits), `menu` (the everyday tasks) |
@@ -60,7 +60,7 @@ The number that joined first skill and way to act, and took `start`, `several` a
 A run in which the assistant only states its decision measures routing. It does not show that the work after it is good.
 
 ## Third set
-99 requests in [requests-3.json](requests-3.json): 49 for development and 50 held out. 40 are in English, 21 in Vietnamese, 13 in Vietnamese without accents and 25 mix both languages. `N` marks general work, `X` the border between libraries and installations. The companion library of one field holds 67 more in the same format.
+99 requests in [requests-3.json](requests-3.json): 49 for development and 50 held out. 40 are in English, 21 in Vietnamese, 13 in Vietnamese without accents and 25 mix both languages. `N` marks general work, `X` the border between libraries and installations.
 
 The author's specification was the only source for the outcomes. The assistant that wrote the set had not read the text that does the routing. It did know the catalogue of skills and the tables of the workflows. The held-out requests are for one run after the last change to the routing text. Nobody should read them to improve that text, and no example in a skill or a document may repeat one.
 

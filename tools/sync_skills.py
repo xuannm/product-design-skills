@@ -114,7 +114,7 @@ def groups():
 def skill_index():
     """(path, text) of the catalogue for choosing a skill: one line per skill, from the descriptions. It stands with the entry skill
     of the library. It names the skills of this library only."""
-    host = [h for n in ("xnm", "xnm-hmi") for h in sorted(ROOT.glob("plugins/*/*/skills/" + n))]
+    host = [h for n in ("xnm",) for h in sorted(ROOT.glob("plugins/*/*/skills/" + n))]
     if not host:
         return []
     lines = ["# Skill index", "",
