@@ -178,7 +178,7 @@
    "How to count"
   ],
   [
-   "A defect in a shared part is one row; its other places name it under Root and are not counted again."
+   "A defect in a shared part is one row; its other places name it under Root and are not counted again while it is open. A place that is worse than its cause counts itself: an open S0 always stands in the way."
   ],
   [
    "Not tested, blocked and not applicable are never passed. Severity says how bad, Priority says when."
@@ -639,7 +639,7 @@
     {
      "name": "Root",
      "needed": false,
-     "about": "ID of the defect that is the cause, if this is one of its places"
+     "about": "ID of the defect that is the cause, if this is one of its places. The cause itself has no Root"
     },
     {
      "name": "Probable owner",

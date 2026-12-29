@@ -98,7 +98,9 @@ State the limitation: a photograph of a display taken with a camera (not a scree
 | `qa_book.py summary book.xlsx` | cases, share tested, open defects by severity with each cause once, recommendation, entries that contradict themselves |
 | `qa_book.py retest old.xlsx new.xlsx` | resolved, still open, reopened, new, gone, closed without evidence |
 
-The first sheet counts the same by formulas.
+The first sheet comes to the same recommendation by formulas. A workbook written before this rule keeps its old formulas: trust `summary`, or move the rows into a new workbook.
+
+**Root** names the cause itself. A place is not counted again while its cause is open and at least as severe; otherwise it counts itself. A root that is missing, the defect itself, a circle or only another place is reported, and the defect counts.
 
 ## The life of a defect
 New · Confirmed · Assigned · In progress · Ready for retest · Verified · Closed; Reopened, Deferred, Accepted exception.
@@ -112,7 +114,7 @@ Old list and new pictures side by side: each open one: gone, still there, no evi
 
 ## May it be accepted?
 In this order:
-1. **Not ready:** an open S0, more S1 than agreed (nothing said: none), a failed gate. No number of passed cases outweighs it.
+1. **Not ready:** an open S0, also one that is only a place of a milder cause, more S1 than agreed (nothing said: none), a failed gate. No number of passed cases outweighs it.
 2. **Insufficient evidence:** design or build not named, pictures of another build, too few cases looked at (nothing said: under 80 % of what applies), results without evidence.
 3. **Conditionally ready:** something is open, not tested or deferred. Say what, and what it risks.
 4. **Ready for acceptance:** looked at, nothing open.
@@ -344,7 +346,7 @@ Per screen: states the service really has (what it answers, not every code there
    "How to count"
   ],
   [
-   "A defect in a shared part is one row; its other places name it under Root and are not counted again."
+   "A defect in a shared part is one row; its other places name it under Root and are not counted again while it is open. A place that is worse than its cause counts itself: an open S0 always stands in the way."
   ],
   [
    "Not tested, blocked and not applicable are never passed. Severity says how bad, Priority says when."
@@ -805,7 +807,7 @@ Per screen: states the service really has (what it answers, not every code there
     {
      "name": "Root",
      "needed": false,
-     "about": "ID of the defect that is the cause, if this is one of its places"
+     "about": "ID of the defect that is the cause, if this is one of its places. The cause itself has no Root"
     },
     {
      "name": "Probable owner",
