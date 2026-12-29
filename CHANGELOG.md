@@ -2,6 +2,15 @@
 
 Versions have three numbers: the last for corrections, the middle when something is added that you can call or fill in, the first when something is removed, renamed or answers differently on purpose.
 
+## 1.0.1 (2026-12-29)
+
+**Checking a build, recommendation for acceptance:** two corrections in the workbook and in `qa_book.py`.
+
+- **Every open S0 now blocks.** Before, one that was entered as a place of a milder or closed defect, or whose Root named itself, went round in a circle or was missing from the list, could be left out, and the result could read "Ready for acceptance". Such a Root is now reported by name.
+- **The workbook and the script say the same.** The first sheet did not look at a missing design or build, a retest without evidence, a failed gate and other entries to put right. Now it does, and shows them.
+
+**What to do:** a workbook made before this version keeps its old formulas. Move the rows into a new one, or take the recommendation from `qa_book.py summary`. The result can be stricter than before: a place counts by itself when it is worse than its cause or when the cause is closed, and Root has to name the cause itself.
+
 ## 1.0.0 (2026-12-29)
 
 First release under this address: one plugin, `xnm-product-design`, for the whole of product design, from research and requirements through strategy, interface and visual design, design systems, Figma files and prototypes to product texts, review, specification, handover and the check of a build.
