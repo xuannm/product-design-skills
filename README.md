@@ -1,4 +1,8 @@
-# Product Design Skills
+# XNM Design Intelligence
+
+Expert design skills for your AI assistant. **Product Design Skills** · [Globalization Skills](https://github.com/xuannm/globalization-skills)
+
+## Product Design Skills
 
 Your AI assistant works like an experienced product designer: it reviews screens, draws flows, finds missing cases, reads interviews, writes specifications and more. You say what you need, it chooses how.
 
