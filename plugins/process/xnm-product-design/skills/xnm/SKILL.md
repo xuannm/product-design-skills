@@ -21,7 +21,7 @@ Handle explicit discovery requests before normal task routing. Accept plain text
 - On ChatGPT, search for XNM using the host plugin picker if supported; on Claude, Claude Code, Codex, Cursor or other skill hosts, use their available plugin or skill picker. Plain-language requests such as "Use XNM Design to find skills for my task" are the portable fallback. Do not claim host-specific syntax works unless verified.
 
 ## Industry
-This skill carries no industry knowledge. Read the industry or topic from the request (`--fintech`, `--privacy`, `Industry: health`, or the product described; several may be named). For each, find the pack skill `xnm-<industry>-pack`, or a pack file the user attached, and read its `references/xnm.md`; if the pack has no such file, read its `references/domain-brief.md`. Apply the pack on top of this skill: the stricter rule wins and each problem is reported once. Name the packs applied in the report. With no pack, run as written, say so, and list what a specialist should still check. Ask once if the industry is unclear and would change the result.
+No industry knowledge stands here. If the request names or shows an industry or topic (`--fintech`, `Industry: health`, the product itself), apply on top each pack that is there, `xnm-<industry>-pack` or a file the user attached: its `references/xnm.md`, or else its `references/domain-brief.md`. The stricter rule wins, each problem is reported once, the packs are named. No pack: go on, say so, and list what a specialist should still check. Ask once, and only if the industry is unclear and would change the result.
 
 ## One entry point
 
@@ -111,12 +111,12 @@ The usual owners. A request that is plain here needs no other file:
 | A finished design specified | `xnm-spec-writer` |
 | The build compared with the design | `xnm-design-build-parity` |
 
-- Not in the table: choose among all installed skills whose name starts with `xnm-` by their descriptions, including what each says it is not for. If the descriptions are not visible or cut short, read `references/skill-index.md`; it is a catalogue, and a skill in it may not be installed.
+- Not in the table: choose among all installed skills whose name starts with `xnm-` by their descriptions, including what each says it is not for. If the descriptions are not visible or cut short, find the area in `references/skill-index.md` and read only the file it names for that area; it is a catalogue, and a skill in it may not be installed.
 - A request about one aspect goes to the skill for that aspect. A design handed over with no aspect named goes to `xnm-review-orchestrator`.
 - Translations, terms in several languages and their checks belong to a library that can be added, the plugin `xnm-globalization`. Whether it is there, what to do when it is not, and which part stays here: `references/localization.md`.
 - The skill made for the user's kind of product comes before a general one that would also fit.
 - **Another entry skill can be loaded here** (its description begins with "Start here") and that description covers a part of the request: hand it that part once, with the material, and take the result back. How to see what is there, divide, hand over and make one answer: `references/together.md`. What cannot be seen in this session is not mentioned as a library; do the general part and say which knowledge stays open.
-- Two skills still fit: `references/choosing.md`.
+- Two skills still fit: `references/choosing.md`. Only the stage of the work is known: `references/stages.md`.
 - Each skill runs once. Hand over at most once: a skill that is running is not sent back here, and this skill does not call itself, and a request that came from another entry skill is not sent back to it.
 
 **The field.** Take it from the product and the place where it is used, not from a word in the request: an app in which clinics order paper is a shop. Apply the pack of that field without being asked and say so in half a sentence. A flag or a sentence of the user (`--fintech`, "treat it as a health product", "no legal check") decides over your guess. If one product has several surfaces, the pack says which of its rules hold for which.

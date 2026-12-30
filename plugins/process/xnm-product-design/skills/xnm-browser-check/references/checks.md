@@ -1,5 +1,7 @@
 # The checks
 
+**Contents:** Catalogue · Results · Configuration of a project · Where a measurement can be wrong · Adding to this
+
 ## Catalogue
 `scripts/checks.json` is the source of this table; it also holds how to fix and how to test again.
 

@@ -2,6 +2,8 @@
 
 One style for every diagram this library draws, so that a set of models reads as one document. This file is generated from `docs/diagram-style.md` of the library; it is the same in every skill that draws diagrams.
 
+**Contents:** What a good diagram does · Naming · Colour and line · Title block · Mark · Mermaid theme · Choosing the format · Before delivering
+
 ## What a good diagram does
 - **One question per diagram.** State it in the title ("Refund an order: to-be process"). If the diagram answers two questions, draw two.
 - **Small enough to read at once.** About 15 shapes at most. Past that, draw an overview and one detail diagram per part.

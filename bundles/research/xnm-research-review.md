@@ -11,12 +11,13 @@
 Use when somebody is about to rely on a conclusion. The question is never whether research is good in general, but whether this evidence carries this statement for this decision. A sound conclusion is confirmed in a few lines; a review that always finds something is worth nothing.
 
 ## Industry
-No industry knowledge stands here. If the request names or shows an industry or topic (`--fintech`, `Industry: health`, the product itself), find each pack, `xnm-<industry>-pack` or a file the user attached, and apply its `references/xnm-research-review.md`, or else its `references/domain-brief.md`, on top: the stricter rule wins, each problem is reported once, the packs are named. No pack: go on, say so, and list what a specialist should check. Ask once if the industry is unclear and would change the result.
+No industry knowledge stands here. If the request names or shows an industry or topic (`--fintech`, `Industry: health`, the product itself), apply on top each pack that is there, `xnm-<industry>-pack` or a file the user attached: its `references/xnm-research-review.md`, or else its `references/domain-brief.md`. The stricter rule wins, each problem is reported once, the packs are named. No pack: go on, say so, and list what a specialist should still check. Ask once, and only if the industry is unclear and would change the result.
 
 ## The answer
-- The result first, then what to do first, in the user's language and the form asked for. The template is for a full report; otherwise leave out what is empty or only shows the work.
-- Nothing wrong: say so plainly. An optional check does not hold up a yes.
-- Always in: the evidence, risks to safety, privacy or money, contradictions, and what could not be judged.
+- **Conclusion first**, then the evidence that carries it, what has to be decided and by whom, and what to do next. In the user's language and the form asked for.
+- **For its reader.** Who decides gets the verdict, the risk and the choice; who designs gets what to change, where and why; who builds gets values, states and criteria. The reader changes order, length and words, never a finding or its level.
+- **As long as the job needs.** A question gets an answer, a quick look a short list. The template is for a report that is asked for or that several people work from; leave out its empty parts, the request repeated and the work done.
+- **Always in:** the evidence, a risk to safety, privacy or money, a contradiction, what could not be judged. Nothing wrong: say so plainly; an optional check does not hold up a yes.
 - Close with one next step in one line, as a sentence the user can send back; none for a bare result, never a list or a skill name.
 
 ## Inputs
@@ -289,6 +290,8 @@ Read again in this order: put the conclusions aside; go through the sources from
 Read with `xnm-research-review` for a report, a decision with consequences, a cause, a comparison, a score, or when somebody asks how valid a result is. For one plain finding, run through it in your head and write only what decides.
 
 **Validity belongs to a statement, not to a study or a method.** The same test can carry "this can go wrong here" and not "this is why sales fell". So never "the study is valid": say which statement, for whom, for which decision.
+
+**Contents:** 1. What kind of statement is it? · 2. The kinds · 3. Is the threat a real one here? · 4. The state of each kind · 5. How to show it
 
 ## 1. What kind of statement is it?
 It decides which kinds are looked at. The others do not arise; a study that wants to understand is not blamed for having no control group.

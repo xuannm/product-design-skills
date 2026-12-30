@@ -4,6 +4,8 @@ Read with `xnm-research-review` for a report, a decision with consequences, a ca
 
 **Validity belongs to a statement, not to a study or a method.** The same test can carry "this can go wrong here" and not "this is why sales fell". So never "the study is valid": say which statement, for whom, for which decision.
 
+**Contents:** 1. What kind of statement is it? · 2. The kinds · 3. Is the threat a real one here? · 4. The state of each kind · 5. How to show it
+
 ## 1. What kind of statement is it?
 It decides which kinds are looked at. The others do not arise; a study that wants to understand is not blamed for having no control group.
 

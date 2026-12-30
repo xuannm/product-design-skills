@@ -2,6 +2,8 @@
 
 Read this when a goal needs the result of one skill before the next, or fieldwork in between. A single task does not need it, and a goal in the table "Goals with a workflow" is run by `xnm-design-workflows`.
 
+**Contents:** What the material makes possible · What can run now · Goals with a workflow · Common chains · Before you start the chain · While it runs · At the end of a chain
+
 ## What the material makes possible
 | What was handed over | It tells you | Skills it makes possible |
 |---|---|---|

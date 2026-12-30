@@ -4,6 +4,8 @@ Versions have three numbers: the last for corrections, the middle when something
 
 ## Not released yet
 
+- **Results for their reader:** every skill gives the conclusion first, then the evidence, what has to be decided and by whom, and what to do next. Who decides, who designs and who builds get another order and length, never another finding. A quick question gets no report. The table of readers: [conventions](docs/conventions.md).
+- **Less to read for the same work:** to choose a skill, the assistant opens the page of one area instead of three long tables; the text that skills share is shorter; long reference files begin with their contents. No method, check or source was taken out.
 - **Working with other skill libraries:** the entry skill recognises another entry skill that is installed, hands over a part once, takes the result back and gives one answer: the same problem stands in it once, a contradiction stays visible, approvals come only from people. The library still works alone.
 - **A short menu in Claude Code:** only `xnm` and the commands are listed. The other skills work as before: Claude loads them when a request needs them, or when you name one in your sentence. Typing a slash and the name of such a skill no longer starts it.
 - **New commands by task:** `xnm-draw-flow`, `xnm-compare-competitors` and `xnm-write-spec`.

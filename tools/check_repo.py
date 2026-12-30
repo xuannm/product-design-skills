@@ -5,7 +5,7 @@ What it checks, for every plugin:
 - layout: plugins/process holds the general plugins, plugins/industry and plugins/topic hold the plugins that carry a pack only; one plugin with
   everything stands in plugins/process, and every skill of it in one area of tools/areas.json
 - each skill: name starts with xnm-, frontmatter name equals its folder, description within 1024 characters, unique name, credit footer
-- files a SKILL.md names under references/ or scripts/ exist
+- files a SKILL.md names under references/ or scripts/ exist; a SKILL.md is not too long, and a long reference file begins with its contents
 - skill names written in backticks anywhere resolve to a real skill
 - general skills (those that take an industry pack) contain no industry vocabulary
 - packs: every Markdown pack file is listed in the pack's SKILL.md and is named after a real general skill
@@ -48,6 +48,12 @@ RELEASE = (ROOT / "VERSION").read_text(encoding="utf-8").strip()   # set with to
 # words that belong in an industry or topic pack, never in a general skill
 INDUSTRY_WORDS = re.compile(
     r"\b(IBAN|APR|KYC|chargeback|HIPAA|patients?|clinician|SCIM)\b", re.I)
+
+
+def no_contents(text):
+    """A long reference file has to say at its top what it holds: an assistant may read only the beginning."""
+    return text.count("\n") > 100 and len(re.findall(r"(?m)^## ", text)) >= 3 and not re.search(r"(?m)^(\*\*Contents:\*\*|## Contents)", text[:3000])
+
 
 def entry_faults(skills, entry, root):
     """One name to remember for the library: it is there, it is the only one, it can be found. Whether an app lists it while typing cannot be seen here."""
@@ -94,6 +100,7 @@ LIST_VI = re.compile(r"(?m)^- \*\*Vietnamese:\*\*.*$")      # the same in a list
 ASKING_PAGE = re.compile(r"README\.md|docs/quick-guide\.md|docs/asking\.md|docs/workflows/[^/]+\.md")   # paths from the top folder
 LOCAL = ROOT / "tools" / "local_checks.json"
 local = json.loads(LOCAL.read_text(encoding="utf-8")) if LOCAL.exists() else {}
+SKILL_LIMIT = 21000                                   # characters; a loaded skill stays in the conversation, and hosts may cut a long one
 # pack files that serve every skill instead of one
 PACK_WIDE = {"domain-brief", "skill-index"} | set(local.get("pack_wide", []))
 CONFUSABLE += [tuple(x) for x in local.get("confusable", [])]
@@ -142,6 +149,11 @@ def main():
             err("%s: name '%s' differs from its folder" % (rel, name))
         if not desc or len(desc) > 1024:
             err("%s: description missing or over 1024 characters (%d)" % (rel, len(desc)))
+        if len(text) > SKILL_LIMIT:
+            err("%s: %d characters, at most %d; move what only some jobs need into references/" % (rel, len(text), SKILL_LIMIT))
+        for p in sorted(f.parent.glob("references/**/*.md")):
+            if no_contents(p.read_text(encoding="utf-8")):
+                err("%s: over 100 lines, and nothing at the top says what it holds: add a line **Contents:** before the first section" % p.relative_to(ROOT))
         if name in skills:
             err("%s: duplicate skill name" % rel)
         if FOOT not in text:

@@ -11,6 +11,8 @@ Known laws of psychology and principles from design books, in our own words, eac
 
 **When two pull apart:** safety and access come first, then what the person came to do, then ease for the many, then looks. Say which one gave way.
 
+**Contents:** Is it clear at once? · Can I see what to do, and what happened? · What does the eye do? · What does it ask of memory and effort? · How does it feel, and what remains? · Does it hold as a whole? · Leave out · Where it comes from
+
 ## Is it clear at once?
 | Principle | Says | Look for | Stops, or is misused |
 |---|---|---|---|

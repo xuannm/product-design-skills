@@ -4,6 +4,8 @@ Not "is this screen well made?" but "is this the right thing to make, and is the
 
 **Order:** goal → what the design does for it → needless steps → simpler → alternatives → recommendation. Stop where the question is answered: "what can go?" needs no alternatives.
 
+**Contents:** 1. What is it for? · 2. Is each step needed? · 3. What could be simpler? · 4. What else could one do? · 5. Recommendation · Weak and strong · Example (invented) · In the report
+
 ## 1. What is it for?
 Write one line for each goal, in the words of the business:
 

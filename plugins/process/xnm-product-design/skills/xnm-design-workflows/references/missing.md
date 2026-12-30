@@ -2,6 +2,8 @@
 
 Read this when a step needs a skill, a document, a value or a tool that is not there, or when nobody can tell whether it is there. The goal is work people can use, and nobody misled about it.
 
+**Contents:** 1. Does the job need it at all · 2. What is known about it · 3. Choose the way on · 4. The capabilities · 5. How far each part got · 6. Tell the user · 7. When it arrives
+
 ## 1. Does the job need it at all
 Look at the result that was asked for, then at the table of capabilities below.
 

@@ -4,6 +4,8 @@ For `--deep`, "a thorough review", a costly or disputed decision, or a design th
 
 **Order:** frame → separate looks → evidence → refute → causes → solution → what first → last time → report. None of these is left out in a deep review; one that has no result gets one line that says so.
 
+**Contents:** 1. Separate looks · 2. Only what has evidence · 3. Try to refute it · 4. Causes · 5. The solution, not only the faults · 6. What first: impact and effort · 7. What happened last time · The check before it goes out · The report
+
 ## 1. Separate looks
 Two experts who review the same screens find different faults: in eleven studies any two of them agreed on 5 to 65 % of the problems. One look, however careful, is one sample. So look several times, each time as somebody else and with another question.
 

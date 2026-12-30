@@ -2,6 +2,8 @@
 
 For lists, admin tables, editable grids, monitoring tables. Charts: the skill itself. A request for a table is not a request for a chart.
 
+**Contents:** First · Ask the service before promising · Decide · Selecting and acting on many · Levels, height, comparing · Changing in the table · Values · Small screens · Without mouse and eyes · Taking it out · Hand over
+
 ## First
 What do people do in it: **find, compare, watch, change, decide on many**? One or two carry the design; the rest gives way. Then: how many rows and columns really, how they grow, who sees what, which device, what the service can do.
 
