@@ -5,6 +5,17 @@ Additions for business software (SaaS web applications, admin consoles, dashboar
 ## Targets
 The category leader, the strongest product-led challenger, and the suite incumbent the buyer already owns; plus one tool outside the category that power users love for the same interaction (tables, search, command palette, onboarding).
 
+## What published research supports
+Use these as reasons to look, not as rules, and say how far they reach.
+
+| Finding | Reach | Source |
+|---|---|---|
+| When a refusal of access said what was missing, administrators found the cause in 64% less time, and insecure repairs (opening more than needed) fell from 27 to 1. SAAS-ROLE-03 | 32 system administrators, real cases, USENIX Security 2023 | https://www.usenix.org/conference/usenixsecurity23/presentation/shen-bingyu-logging |
+| Warnings that always look the same wear off: after three weeks the risky request was refused in 55% instead of 87% of cases; with a changing look in 76%. SAAS-DEST-01 | 102 students, permission warnings on phones | https://misq.umn.edu/pub/skin/frontend/default/misq/pdf/V42I2/14124_RA_VanceJenkins.pdf |
+| Making people act on the important words before going on (for example type them) let 44 to 74% notice a changed text, against 20% or less. It costs time: keep it for what cannot be undone. SAAS-DEST-01 | Online experiments, SOUPS 2013 | https://microsoft.com/en-us/research/wp-content/uploads/2016/02/a6_Bravo-Lillo.pdf |
+| Attackers send approval requests until somebody taps "Yes"; entering a number from the sign-in screen is the advised answer. SAAS-MFA-01 | Advice of the US cybersecurity agency, not a study | https://www.cisa.gov/sites/default/files/publications/fact-sheet-implement-number-matching-in-mfa-applications-508c.pdf |
+| For about a month in 2025 a new AI connector could show one customer's data to users of another. SAAS-AI-01 | One reported incident of a work-management product | https://upguard.com/blog/asana-discloses-data-exposure-bug-in-mcp-server |
+
 ## Sources
 Public product documentation and help centres (the richest source for B2B), changelogs and release notes, pricing pages, public demos and interactive tours, recorded webinars, templates galleries, community forums, review sites for recurring complaints, trust and security pages, published accessibility conformance reports. Free trials may be used where the terms allow; do not misrepresent identity to obtain a demo.
 
@@ -14,13 +25,8 @@ Time to first value in a trial; onboarding and sample data; information architec
 ## Technical constraints
 Multi-tenancy and data isolation; permission model depth; real-time collaboration; performance with large data sets; SSO and provisioning; regional data hosting; API and webhook limits; browser support; white-labelling.
 
-## Law and standards by market (starting points; legal and security to confirm)
-- Contracts drive more than law here: the customer's security questionnaire, data processing agreement, service levels and accessibility requirements are design constraints. Ask for them.
-- Privacy: GDPR and UK GDPR (the vendor is usually a processor; the product must let the customer meet access, erasure and export requests); CCPA/CPRA and other US state laws; DPDP Act (India); PIPL and data localisation rules (China); the Gulf states' data protection laws.
-- EU: the Data Act (switching between data processing services and data portability; check the dates and the scope that apply); NIS2 and, for vendors to financial firms, DORA; the AI Act for AI features; ePrivacy for cookies in the product and the marketing site.
-- Accessibility: Section 508 (US federal buyers), EN 301 549 (EU public procurement), the European Accessibility Act where the service is consumer-facing, ADA. Buyers ask for a conformance report (VPAT / ACR) against WCAG.
-- Security and assurance frameworks buyers ask for: SOC 2, ISO/IEC 27001, ISO/IEC 27701, CSA STAR; sector add-ons such as HIPAA, PCI DSS, FedRAMP.
-- Subscriptions sold online to consumers or small businesses: automatic-renewal and cancellation rules of the market (EU consumer law, UK subscription rules, US ROSCA and state laws).
+## Law and standards by market
+`references/law-and-standards.md`: the rows for the target market only.
 
 ---
 

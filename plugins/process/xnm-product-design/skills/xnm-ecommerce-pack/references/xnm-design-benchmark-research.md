@@ -5,6 +5,17 @@ Additions for e-commerce products (online shops, marketplaces, grocery and quick
 ## Targets
 The leading general marketplace and the leading specialist in the category, in each target market; a direct-to-consumer brand known for its checkout; a quick-commerce or grocery player if delivery slots matter. Local leaders differ by market, so pick per market rather than globally.
 
+## What published research supports
+Use these as reasons to look, not as rules, and say how far they reach.
+
+| Finding | Reach | Source |
+|---|---|---|
+| Buyers who saw the fees only at the end spent about 21% more and were 14% more likely to finish. Conversion rewards hiding the cost: it cannot be the only measure. ECOM-CHK-02 | Large field experiment on one US ticket platform, 2021 | https://newsroom.haas.berkeley.edu/research/buyer-beware-massive-experiment-shows-why-ticket-sellers-hit-you-with-hidden-fees-drip-pricing/ |
+| Mild dark patterns more than doubled sign-ups for a doubtful service, aggressive ones nearly quadrupled them. ECOM-CART-02 | US adults, experiment, 2021 | https://chicagounbound.uchicago.edu/law_and_economics/941/ |
+| About 70% of baskets are left. Named reasons: extra costs 40%, slow delivery 20%, no trust with the card 19%, forced account 18%, long checkout 17%. ECOM-CHK-01, ECOM-CHK-02 | Mean of 50 studies with different methods; reasons from a US survey, size not stated. Many who leave were only looking | https://baymard.com/blog/cart-abandonment-rate |
+| People given a delivery speed work out the date themselves and differ; a shown date is taken as a promise. ECOM-PDP-01 | Shop checkout | https://baymard.com/research-articles/shipping-speed-vs-delivery-date |
+| Information on fit (a virtual fitting room) raised sales and lowered returns. ECOM-PDP-04 | Field experiments in clothing; only the summary was read | Gallino and Moreno, 2018, doi 10.1287/msom.2017.0686 |
+
 ## Sources
 The live sites and apps (most of the funnel is public up to payment); store listings and release notes; help and returns pages; public usability research on e-commerce (for example Baymard Institute); pattern libraries; store reviews for pain points. Stop before paying; say that the payment step was not completed.
 
@@ -14,16 +25,9 @@ Search and filtering; product page content and order of information; price and d
 ## Technical constraints
 Commerce platform and its checkout limits; inventory and price latency; search engine; payment service provider and 3-D Secure; tax and duty calculation; address validation; fulfilment and carrier integrations; performance budgets on mobile networks.
 
-## Law and standards by market (starting points; legal to confirm)
-- EU: Consumer Rights Directive, including the online withdrawal function for distance contracts concluded online (Article 11a, added by Directive (EU) 2023/2673, applying since 19 June 2026); Omnibus Directive (price reductions must refer to the lowest price of the previous 30 days; disclosure of how reviews are verified and how results are ranked); Unfair Commercial Practices Directive; Digital Services Act (trader traceability on marketplaces, ban on dark patterns for platforms); General Product Safety Regulation; Price Indication Directive; GDPR and ePrivacy; European Accessibility Act (e-commerce services in scope since 28 June 2025); PSD2 strong customer authentication at checkout.
-- UK: Consumer Contracts Regulations; Digital Markets, Competition and Consumers Act (fake reviews, drip pricing, subscription rules).
-- US: FTC Act section 5; ROSCA for online subscriptions and automatic renewal. The FTC's 2024 "click-to-cancel" rule was vacated by a federal appeals court in July 2025 and the FTC reopened rulemaking in 2026, so check the current status; state automatic-renewal laws (California among them) apply meanwhile. Also the INFORM Consumers Act for marketplaces, state privacy laws, CAN-SPAM, ADA for accessibility.
-- India: Consumer Protection (E-Commerce) Rules 2020; Guidelines for Prevention and Regulation of Dark Patterns 2023; Legal Metrology (Packaged Commodities) Rules for MRP and origin; DPDP Act.
-- China: E-Commerce Law; Law on the Protection of Consumer Rights and Interests (seven-day return for online purchases); PIPL.
-- Gulf: each state's e-commerce and consumer protection law (for example the Saudi E-Commerce Law, UAE Federal Decree-Law on consumer protection).
-- Payments: PCI DSS; 3-D Secure flows.
+## Law and standards by market
+`references/law-and-standards.md`: the rows for the target market only.
 
-Sources checked December 2026 for the two dated items: https://chambers.com/articles/three-months-into-the-eu-withdrawal-button-regime-operational-impacts-for-online-traders · https://www.gibsondunn.com/wp-content/uploads/2026/02/ftc-restarts-negative-option-rulemaking-after-eighth-circuit-vacatur-enforcement-under-rosca-continues.pdf
 ---
 
 © 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

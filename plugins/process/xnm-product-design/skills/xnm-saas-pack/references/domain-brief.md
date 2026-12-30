@@ -15,7 +15,7 @@ Customer business data, employee data, audit logs; tenant separation; data resid
 Recruit by role and by level of experience, not by company; access goes through the customer organisation, so agree what may be recorded. Observe real work with real data where permitted, since made-up tasks miss the workflow. Usage analytics by role are a strong source.
 
 ## Law and regulation (risks to confirm, never findings)
-Contractual security and privacy terms, accessibility requirements in public-sector and enterprise procurement, employee-monitoring rules, records retention. For counsel and the security owner to confirm.
+Security and privacy terms of the contract, accessibility in procurement, switching and export, AI at work, monitoring of employees, retention. The rows by market, with dates and sources: `references/law-and-standards.md`.
 
 ## Vocabulary
 Workspace or tenant, role and permission, seat, single sign-on, audit log, bulk action, integration, plan and entitlement.

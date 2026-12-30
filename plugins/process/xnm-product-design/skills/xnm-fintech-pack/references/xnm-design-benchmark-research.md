@@ -3,7 +3,17 @@
 Additions for financial products (retail banking, payments, wallets, cards, lending, investing, insurance). Apply them on top of the skill; where the two differ, the stricter one applies. Codes not in the skill's own table are defined here. Laws and standards are starting points for searching and risks for legal to confirm, never findings of violation.
 
 ## Targets
-Incumbent banks' apps, digital-only banks, wallets and super-apps, payment schemes' own apps, brokers and robo-advisers, lenders and BNPL providers. Take leaders from each target market: payment habits differ sharply (cards and ACH in the US, instant account-to-account and wallets in the EU and UK, UPI in India, QR wallets in China, cash-on-delivery and wallets in the Gulf).
+Incumbent banks' apps, digital-only banks, wallets and super-apps, payment schemes' own apps, brokers and robo-advisers, lenders and BNPL providers. Take leaders from each target market: payment habits differ sharply (cards and ACH in the US, instant account-to-account and wallets in the EU and UK, UPI in India, QR wallets in China, instant transfers by QR in Vietnam, cash-on-delivery and wallets in the Gulf).
+
+## What published research supports
+Use these as reasons to look, not as rules, and say how far they reach.
+
+| Finding | Reach | Source |
+|---|---|---|
+| Against scams, ways to act beat words: buttons to cancel, save for later or call the bank cut fraudulent payments by 12 points (22% in the control group), with a risk-based warning by 18. Warning text alone gave 4 and wore off. The price: 7 to 20 points fewer genuine payments were completed. FIN-PAY-10 | 8,958 UK adults in a mock bank app, no real money | https://www.nottingham.ac.uk/cedex/documents/papers/cedex-discussion-paper-2023-08.pdf |
+| Push notifications raised the number of trades by 11%, points and a prize draw by 12%, and moved money to riskier investments; more so for people with low financial knowledge, women and ages 18 to 34. Flashing prices and leader boards had no significant effect. FIN-INV-04 | Over 9,000 people in a simulated trading app, UK regulator | https://www.fca.org.uk/publication/research-notes/research-note-digital-engagement-practices-trading-apps-experiment.pdf |
+| Only 4 in 10 customers in vulnerable circumstances had told a firm: silence is no proof that nobody needs help. FIN-VUL-01 | UK | https://www.fca.org.uk/publications/good-and-poor-practice/delivering-vulnerable-customers |
+| Partners use payment references, joint products and shared logins to control and threaten. FIN-JNT-02 | Design work with 12 people (6 survivors, 6 bank staff), UK: ideas, not proof of effect | https://openaccess.city.ac.uk/id/eprint/36260/1/Designing%20Out%20Economic%20Abuse%20Report%202025.pdf |
 
 ## Sources
 Store listings and release notes, help centres, fee schedules and terms, regulator registers, public complaints data where a regulator publishes it, pattern libraries, walkthrough videos. Most flows sit behind sign-up and identity checks: say which screens could not be seen.
@@ -14,16 +24,9 @@ Onboarding and identity verification (steps, time, documents); authentication an
 ## Technical constraints
 Payment scheme rules and cut-off times; core banking latency; open banking APIs and consent; tokenisation; device binding; fraud scoring; offline behaviour.
 
-## Law and standards by market (starting points; legal to confirm)
-- EU: PSD2 and strong customer authentication (SCA) apply today. PSD3 and the Payment Services Regulation were adopted by the European Parliament on 15 December 2026 and apply after a transition of about 21 months from entry into force; check which regime governs the release date. Also: Instant Payments Regulation (payee name check), MiCA for crypto-assets, DORA, the Consumer Credit Directive, the AML package, GDPR, the European Accessibility Act (consumer banking services are in scope), and the online withdrawal function for distance contracts including financial services (Directive (EU) 2023/2673, applying since 19 June 2026).
-- UK: FCA Consumer Duty, Payment Services Regulations 2017, APP fraud reimbursement rules, Confirmation of Payee.
-- US: Regulation E (electronic transfers and error resolution), Regulation Z / TILA (credit disclosures), UDAAP, GLBA (privacy), ECOA (adverse action notices), state money transmitter rules, ADA for accessibility.
-- India: RBI rules on digital lending, tokenisation and additional factor authentication; NPCI rules for UPI; KYC master direction; DPDP Act.
-- China: PBOC rules for non-bank payment institutions, real-name requirements, PIPL.
-- Gulf: the central bank of each state (for example SAMA, CBUAE) and its open banking and consumer protection frameworks.
-- Card data: PCI DSS. Security testing: OWASP MASVS for mobile.
+## Law and standards by market
+`references/law-and-standards.md`: the rows for the target market only.
 
-Sources checked December 2026 for the two dated items: https://finreg.aoshearman.com/european-parliament-adopts-payment-services-package · https://www.hoganlovells.com/en/publications/eu-consumer-protection-law-update-new-mandatory-withdrawal-button-what-online-traders-need-to-know
 ---
 
 © 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

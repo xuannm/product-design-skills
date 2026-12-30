@@ -17,7 +17,7 @@ Business web applications: dashboards, tables and records, forms and workflows, 
 | SAAS-ONB-01 | First run leads to a first useful result with sample or imported data; empty states say what the area is for and how to start | M |
 | SAAS-ONB-02 | Inviting teammates, choosing roles and connecting a data source are part of setup, skippable and resumable | M |
 | SAAS-TEN-02 | Workspace, account and environment are always visible, and production, test and sandbox are unmistakable on every screen; switching never carries an unsaved action across | C |
-| SAAS-ROLE-03 | Roles and permissions are understandable: what each role can do is shown before assigning; a blocked action says why and who can change it | M |
+| SAAS-ROLE-03 | Roles and permissions are understandable: what each role can do is shown before assigning; a blocked action says why, which right is missing and who can give it, without revealing what the person may not know exists | M |
 | SAAS-ROLE-02 | The design covers every role's view of a screen, not only the admin's | M |
 | SAAS-ADM-01 | User management: invite, deactivate, transfer ownership, bulk actions, last-owner protection. An invitation states the role granted and any effect on the bill before confirming; pending invitations can be seen, resent and withdrawn. Removing a user asks what happens to what they own (transfer, archive, delete), ends their sessions and tokens, and records who removed them | C |
 | SAAS-ADM-02 | An audit log shows who did what, when and from where for security, administration and destructive actions; it can be filtered and exported, and is itself protected from editing | M |
@@ -25,10 +25,11 @@ Business web applications: dashboards, tables and records, forms and workflows, 
 | SAAS-TBL-01 | Data tables: sort, filter, search, column choice, saved views, sticky header, keyboard navigation, clear selection count | M |
 | SAAS-TBL-02 | Tables are specified for 0, 1, many and very many rows, with pagination or virtualisation and loading states | M |
 | SAAS-BULK-01 | Bulk actions state how many items are affected, including across pages, and show partial failure item by item | C |
-| SAAS-DEST-01 | Destructive actions name the object and the consequences, offer undo or a recovery period, and require typed confirmation only for the irreversible | C |
+| SAAS-DEST-01 | Destructive actions name the object and the consequences, offer undo or a recovery period, and require typed confirmation only for the irreversible, because a dialog seen daily is no longer read | C |
 | SAAS-FORM-01 | Long forms and settings: autosave or explicit save made obvious, unsaved-changes warning, validation that points to the field | M |
 | SAAS-IMP-01 | Import: template, column mapping, validation preview, row-level error report, and a way to undo the import | M |
 | SAAS-EXP-01 | Export in open formats for the customer's own data, including a full export for leaving the service | M |
+| SAAS-EXP-02 | Leaving is a designed flow: what the export contains and what not (history, attachments, automations, rights), how long the data can still be fetched, when it is deleted, and a proof of deletion | M |
 | SAAS-INT-01 | Integrations and API keys: scopes shown before granting; a key has a name, a scope and an expiry, shows when it was last used, is shown once, and can be rotated or revoked without breaking the others | C |
 | SAAS-BILL-01 | Plan, seats, usage against limits and the next invoice are visible to the billing role; approaching a limit warns before blocking; at the limit the product says what stopped, what still works and the options, and never drops data silently | M |
 | SAAS-BILL-02 | Upgrade, downgrade and cancel are self-serve where sign-up was, with what is lost (features, limits, data, history), when, how long data is kept and how to export it stated before confirming; no dark patterns at cancellation | C |
@@ -42,6 +43,9 @@ Business web applications: dashboards, tables and records, forms and workflows, 
 | SAAS-INC-01 | During an incident or degraded service the product says so in place, with what is affected and a link to the status page, instead of generic errors | M |
 | SAAS-SUP-01 | Support staff of the vendor who look into or act in a customer's workspace: the customer can see it, it is limited in time and rights, and the history names that person, not the customer's user | C |
 | SAAS-DEL-01 | An administrator of one unit manages only that unit, sees where their reach ends, and cannot give rights they do not have | C |
+| SAAS-MFA-01 | Sign-in requests cannot be approved by reflex: the request shows app, place and time and asks for a number from the sign-in screen; "This was not me" stops the attempt and tells the security owner; a lost second factor has a route that is not weaker than the sign-in | C |
+| SAAS-AI-01 | An assistant, agent or connector acts with the rights of the person who asked, never with more; it shows what it read and what it will change before a change that reaches others or cannot be undone; the audit log names person and agent; an administrator can limit and switch it off | C |
+| SAAS-MON-01 | Functions that show the activity or performance of single employees say to those employees what is recorded, who sees it and for how long; group figures are the default | M |
 
 ## The same problem, two codes
 `work-applications.md` in the references of `xnm-web-audit` has checks for the same ground. Where both describe one problem, report it once, cite both codes and keep the stricter level.
@@ -56,13 +60,8 @@ Business web applications: dashboards, tables and records, forms and workflows, 
 | `DATA-01` · `DATA-07` · `DATA-08` | `SAAS-COL-01` · `SAAS-ADM-02` · `SAAS-TEN-02` |
 | `EXCP-06` | `SAAS-INC-01` |
 
-## Law and standards by market (starting points; legal and security to confirm)
-- Contracts drive more than law here: the customer's security questionnaire, data processing agreement, service levels and accessibility requirements are design constraints. Ask for them.
-- Privacy: GDPR and UK GDPR (the vendor is usually a processor; the product must let the customer meet access, erasure and export requests); CCPA/CPRA and other US state laws; DPDP Act (India); PIPL and data localisation rules (China); the Gulf states' data protection laws.
-- EU: the Data Act (switching between data processing services and data portability; check the dates and the scope that apply); NIS2 and, for vendors to financial firms, DORA; the AI Act for AI features; ePrivacy for cookies in the product and the marketing site.
-- Accessibility: Section 508 (US federal buyers), EN 301 549 (EU public procurement), the European Accessibility Act where the service is consumer-facing, ADA. Buyers ask for a conformance report (VPAT / ACR) against WCAG.
-- Security and assurance frameworks buyers ask for: SOC 2, ISO/IEC 27001, ISO/IEC 27701, CSA STAR; sector add-ons such as HIPAA, PCI DSS, FedRAMP.
-- Subscriptions sold online to consumers or small businesses: automatic-renewal and cancellation rules of the market (EU consumer law, UK subscription rules, US ROSCA and state laws).
+## Law and standards by market
+`references/law-and-standards.md`: the rows for the target market only.
 
 ---
 

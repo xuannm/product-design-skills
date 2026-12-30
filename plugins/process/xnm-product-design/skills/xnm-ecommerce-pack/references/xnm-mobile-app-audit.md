@@ -20,6 +20,7 @@ Retail and marketplace shopping apps, grocery and quick commerce, subscriptions 
 | ECOM-PDP-03 | A discount shows the reference price it is measured against, and the reference is genuine | C |
 | ECOM-PDP-04 | Required choices (size, colour, quantity, personalisation) are clear before "add to cart", and a missing choice is pointed to, not answered with a generic error; a size guide gives measurements in the market's units | M |
 | ECOM-PDP-05 | A product that is out of stock stays findable, says so before the product page is opened where possible, and offers a restock alert or an alternative | m |
+| ECOM-PDP-06 | The legal guarantee, a guarantee of the maker and a paid extension are told apart; the paid one is never offered as if there were no other protection | M |
 | ECOM-CART-01 | The cart is kept across sessions and devices when signed in; changes in price or stock since adding are announced | M |
 | ECOM-CART-02 | Nothing is added to the cart that the user did not choose (insurance, donations, memberships) | C |
 | ECOM-CHK-01 | Guest checkout exists or the reason for requiring an account is given; account creation can wait until after the order | M |
@@ -36,26 +37,21 @@ Retail and marketplace shopping apps, grocery and quick commerce, subscriptions 
 | ECOM-ORD-03 | Until dispatch the order shows what can still be changed or cancelled and until when; an order split into several parcels shows each with its own status; a missed delivery states what happens next | M |
 | ECOM-ORD-04 | Pick-up in store or at a locker states where, opening hours, how long the order is held and what to bring, with a code that works offline | M |
 | ECOM-RET-01 | Return, cancel and refund start from the order, state cost, deadline and refund method, and show refund progress | C |
+| ECOM-RET-03 | Before a part of an order is returned, the refund is shown line by line: the share of a discount or bundle, delivery costs, a lost free-delivery threshold, gift card and card | M |
 | ECOM-RET-02 | Where a statutory withdrawal right applies, an online withdrawal function is easy to find for the whole period | C (EU) |
 | ECOM-SUB-01 | A subscription states price, billing period, renewal date and how to cancel before purchase; cancelling is as easy as subscribing | C |
+| ECOM-SUB-02 | A trial or a long renewal is announced in time to act, with date, amount and the way out, by a channel that stays (e-mail, not push alone); after cancelling, the end date and what still arrives are confirmed | C |
 | ECOM-REV-01 | Reviews say whether they come from verified buyers; ratings show count and distribution; incentivised reviews are labelled | M |
 | ECOM-MKT-01 | On a marketplace each listing shows who sells and who ships, and whether the seller is a business or a private person | C |
 | ECOM-TRU-01 | No false urgency or scarcity: timers, "only 2 left" and "5 people are viewing" reflect real data | C |
 | ECOM-NOTIF-01 | Order and delivery messages are separate from marketing and cannot be turned off together | M |
 
 ## Dark patterns to flag
-Drip pricing, confirm-shaming, pre-selected add-ons, forced account creation, disguised ads, hard-to-find cancel, nagging permission prompts, basket sneaking.
+Drip pricing (it sells more, so a rise in conversion never justifies it), confirm-shaming, pre-selected add-ons, forced account creation, disguised ads, hard-to-find cancel, nagging permission prompts, basket sneaking.
 
-## Law and standards by market (starting points; legal to confirm)
-- EU: Consumer Rights Directive, including the online withdrawal function for distance contracts concluded online (Article 11a, added by Directive (EU) 2023/2673, applying since 19 June 2026); Omnibus Directive (price reductions must refer to the lowest price of the previous 30 days; disclosure of how reviews are verified and how results are ranked); Unfair Commercial Practices Directive; Digital Services Act (trader traceability on marketplaces, ban on dark patterns for platforms); General Product Safety Regulation; Price Indication Directive; GDPR and ePrivacy; European Accessibility Act (e-commerce services in scope since 28 June 2025); PSD2 strong customer authentication at checkout.
-- UK: Consumer Contracts Regulations; Digital Markets, Competition and Consumers Act (fake reviews, drip pricing, subscription rules).
-- US: FTC Act section 5; ROSCA for online subscriptions and automatic renewal. The FTC's 2024 "click-to-cancel" rule was vacated by a federal appeals court in July 2025 and the FTC reopened rulemaking in 2026, so check the current status; state automatic-renewal laws (California among them) apply meanwhile. Also the INFORM Consumers Act for marketplaces, state privacy laws, CAN-SPAM, ADA for accessibility.
-- India: Consumer Protection (E-Commerce) Rules 2020; Guidelines for Prevention and Regulation of Dark Patterns 2023; Legal Metrology (Packaged Commodities) Rules for MRP and origin; DPDP Act.
-- China: E-Commerce Law; Law on the Protection of Consumer Rights and Interests (seven-day return for online purchases); PIPL.
-- Gulf: each state's e-commerce and consumer protection law (for example the Saudi E-Commerce Law, UAE Federal Decree-Law on consumer protection).
-- Payments: PCI DSS; 3-D Secure flows.
+## Law and standards by market
+`references/law-and-standards.md`: the rows for the target market only.
 
-Sources checked December 2026 for the two dated items: https://chambers.com/articles/three-months-into-the-eu-withdrawal-button-regime-operational-impacts-for-online-traders · https://www.gibsondunn.com/wp-content/uploads/2026/02/ftc-restarts-negative-option-rulemaking-after-eighth-circuit-vacatur-enforcement-under-rosca-continues.pdf
 ---
 
 © 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

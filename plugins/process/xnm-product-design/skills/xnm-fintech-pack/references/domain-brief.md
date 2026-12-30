@@ -15,16 +15,16 @@ Account numbers, balances, transactions, identity documents, income, credit hist
 Never ask participants to sign in to real accounts on a shared recording, to show real balances, or to move real money; use test accounts and realistic fake data. Screen for financial vulnerability and plan support. Incentives must not look like inducement to take a product.
 
 ## Law and regulation (risks to confirm, never findings)
-Strong authentication and payee-verification rules, disclosure of fees, rates and risk, cooling-off and withdrawal rights, treatment of vulnerable customers, anti-money-laundering identity checks, accessibility law for banking services. All differ by market and are for compliance to confirm.
+Strong authentication and payee verification, disclosure of fees, rates and risk, cooling-off and withdrawal, vulnerable customers, identity checks against money laundering, accessibility. The rows by market, with dates and sources: `references/law-and-standards.md`.
 
 ## Vocabulary
 Pending and cleared, available balance, payee, standing order and direct debit, chargeback, representative rate, step-up authentication, identity verification.
 
 ## Applying it by type of work
 - Research: ask about the last real incident (a failed payment, a suspected fraud), not about attitudes to money.
-- Strategy and prioritisation: regulatory and fraud items are fixed constraints; trust is an outcome to measure.
+- Strategy and prioritisation: regulatory and fraud items are fixed constraints; trust is an outcome to measure. Protection has a price in genuine payments that are not completed: measure both.
 - Design and IA: users look first for balance, recent activity and the way to pay; fees and risk are shown before commitment; every money action states whether it can be reversed.
-- Experiments: never test a variant that hides a cost or weakens a warning; compliance signs off variants.
+- Experiments: never test a variant that hides a cost or weakens a warning; more trades, more credit or fewer cancellations are not a success by themselves; compliance signs off variants.
 
 ## What a specialist must still check
 Compliance review of disclosures and consent, fraud and security review, the regulator's rules for the specific product and market.
