@@ -58,6 +58,22 @@ jobs:
             see "start-${net%%:*}" "Ask to borrow"; tap "start-${net%%:*}" "Ask to borrow" 8
             see "end-${net%%:*}" "${net#*:}"
           done
+      - name: Small pictures in the log, only on this branch
+        if: ${{ !cancelled() }}
+        run: |
+          python3 -m venv v && v/bin/pip -q install pillow
+          v/bin/python - <<'P'
+          import base64, glob, io
+          from PIL import Image
+          fs = sorted(glob.glob("shots/*.png")); ims = [Image.open(f).convert("RGB") for f in fs]
+          ims = [i.resize((300, i.height * 300 // i.width)) for i in ims]
+          if ims:
+              s = Image.new("RGB", (310 * len(ims), max(i.height for i in ims)), "white")
+              for n, i in enumerate(ims): s.paste(i, (310 * n, 0))
+              b = io.BytesIO(); s.save(b, "JPEG", quality=60); print(fs)
+              d = base64.b64encode(b.getvalue()).decode()
+              for k in range(0, len(d), 4000): print("PIC" + d[k:k + 4000])
+          P
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         if: ${{ !cancelled() }}
         with:
@@ -92,6 +108,22 @@ jobs:
             xcrun simctl io "$phone" screenshot "shots/$state.png"
             xcrun simctl spawn "$phone" launchctl list | grep -q "$APP" || { echo "the app is not running any more"; exit 1; }
           done
+      - name: Small pictures in the log, only on this branch
+        if: ${{ !cancelled() }}
+        run: |
+          python3 -m venv v && v/bin/pip -q install pillow
+          v/bin/python - <<'P'
+          import base64, glob, io
+          from PIL import Image
+          fs = sorted(glob.glob("shots/*.png")); ims = [Image.open(f).convert("RGB") for f in fs]
+          ims = [i.resize((300, i.height * 300 // i.width)) for i in ims]
+          if ims:
+              s = Image.new("RGB", (310 * len(ims), max(i.height for i in ims)), "white")
+              for n, i in enumerate(ims): s.paste(i, (310 * n, 0))
+              b = io.BytesIO(); s.save(b, "JPEG", quality=60); print(fs)
+              d = base64.b64encode(b.getvalue()).decode()
+              for k in range(0, len(d), 4000): print("PIC" + d[k:k + 4000])
+          P
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         if: ${{ !cancelled() }}
         with:
