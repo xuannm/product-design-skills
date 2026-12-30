@@ -222,6 +222,14 @@
    "xnm-browser-check"
   ],
   [
+   "xnm-presentation-website",
+   "xnm-figma-to-prototype"
+  ],
+  [
+   "xnm-presentation-website",
+   "xnm-findings-presentation"
+  ],
+  [
    "xnm-browser-check",
    "xnm-prototype-test-readiness"
   ],

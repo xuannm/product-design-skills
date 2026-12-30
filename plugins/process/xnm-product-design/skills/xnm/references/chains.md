@@ -72,6 +72,7 @@ A `‖` marks where the run stops until people have done the fieldwork.
 | Bring a built page or an agreed look into Figma | `xnm-concept-to-system` (only what the screens need) → `xnm-figma-production` → `xnm-ui-pixel-qa` |
 | Start a design system | `xnm-design-system-foundations` → `xnm-design-tokens` → `xnm-component-spec` (first components) → `xnm-design-library-structure` ‖ adoption by a first team, then `xnm-design-system-governance` |
 | Make a prototype, run it, correct it | `xnm-figma-to-prototype` → `xnm-browser-check` → the correction, and the same check again |
+| Present a strategy that people can try | `xnm-ux-strategy` → `xnm-use-case-writer` → `xnm-figma-to-prototype` → `xnm-presentation-website` → `xnm-browser-check` |
 | Test a Figma design with users on a device | `xnm-prototype-plan` → `xnm-usability-test-plan` (plan) → `xnm-figma-to-prototype` → `xnm-prototype-device-packaging` → `xnm-prototype-test-readiness` ‖ the sessions |
 | Release a new version of a design | `xnm-design-baseline` → `xnm-design-change-log` ‖ the designer confirms reasons → `xnm-design-release-notes` |
 | Get more visitors to sign up or buy | `xnm-behavior-analytics-review` (if data) → `xnm-conversion-review` → `xnm-ab-test-plan` ‖ with the numbers: `xnm-ux-statistics` |

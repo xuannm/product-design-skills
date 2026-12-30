@@ -2,7 +2,7 @@
 
 AI agent skills for the whole product design process: research, strategy, design, UX writing, specification and review. For any AI assistant and any industry.
 
-**107 skills in 1 plugin** · [Skill catalogue](SKILLS.md) · [Asking in plain words](docs/asking.md) · [Workflows](docs/workflows/README.md) · [Latest release](https://github.com/xuannm/product-design-skills/releases/latest)
+**108 skills in 1 plugin** · [Skill catalogue](SKILLS.md) · [Asking in plain words](docs/asking.md) · [Workflows](docs/workflows/README.md) · [Latest release](https://github.com/xuannm/product-design-skills/releases/latest)
 
 ## Getting started
 

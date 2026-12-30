@@ -1,0 +1,574 @@
+{
+ "title": {
+  "en": "Get the box you want",
+  "fr": "Le panier que vous voulez"
+ },
+ "languages": [
+  "en",
+  "fr"
+ ],
+ "promise": {
+  "en": "Members change their weekly vegetable box in two taps, so they stay instead of cancelling.",
+  "fr": "Les membres modifient leur panier hebdomadaire en deux gestes et restent au lieu de résilier."
+ },
+ "status": {
+  "en": "Invented example. Company, numbers and people are made up.",
+  "fr": "Exemple inventé. Entreprise, chiffres et personnes sont fictifs."
+ },
+ "author": {
+  "en": "Greenbox product design",
+  "fr": "Design produit Greenbox"
+ },
+ "date": {
+  "en": "3 August 2026",
+  "fr": "3 août 2026"
+ },
+ "version": "0.3",
+ "hero": {
+  "demo": {
+   "prototype": "app",
+   "go": "box"
+  }
+ },
+ "strategy": {
+  "problem": {
+   "en": "Members who get the same thing they threw away last week cancel. Changing a box takes a call before noon on Monday.",
+   "fr": "Les membres qui reçoivent encore ce qu’ils ont jeté la semaine passée résilient. Modifier un panier demande un appel avant lundi midi."
+  },
+  "direction": {
+   "en": "Let people correct a box instead of choosing one from nothing.",
+   "fr": "Laisser corriger un panier plutôt que le composer de zéro."
+  },
+  "audience": {
+   "en": "For members in their first three months, when most cancellations happen.",
+   "fr": "Pour les membres des trois premiers mois, quand la plupart des résiliations ont lieu."
+  },
+  "principles": [
+   {
+    "title": {
+     "en": "The box comes ready",
+     "fr": "Le panier est prêt"
+    },
+    "text": {
+     "en": "Doing nothing gives a good box.",
+     "fr": "Ne rien faire donne un bon panier."
+    }
+   },
+   {
+    "title": {
+     "en": "One tap to say no",
+     "fr": "Un geste pour dire non"
+    },
+    "text": {
+     "en": "Changing starts on the vegetable itself.",
+     "fr": "La modification part du légume lui-même."
+    }
+   },
+   {
+    "title": {
+     "en": "Say what is certain",
+     "fr": "Dire ce qui est sûr"
+    },
+    "text": {
+     "en": "Sent is not refunded; the text says which.",
+     "fr": "Envoyé ne veut pas dire remboursé ; le texte le précise."
+    }
+   }
+  ],
+  "measures": [
+   {
+    "name": {
+     "en": "Members who cancel in three months",
+     "fr": "Membres qui résilient en trois mois"
+    },
+    "today": 31,
+    "target": 22,
+    "scale": 40,
+    "unit": " %",
+    "how": {
+     "en": "subscription data, by month of joining",
+     "fr": "données d’abonnement, par mois d’inscription"
+    }
+   },
+   {
+    "name": {
+     "en": "Calls about changes, each week",
+     "fr": "Appels pour modification, par semaine"
+    },
+    "today": 240,
+    "target": 60,
+    "scale": 300,
+    "how": {
+     "en": "reasons for calls noted by the service team",
+     "fr": "motifs d’appel notés par le service client"
+    }
+   }
+  ],
+  "not": [
+   {
+    "en": "No free choice from the whole shop: that is another product.",
+    "fr": "Pas de choix libre dans toute la boutique : c’est un autre produit."
+   },
+   {
+    "en": "No points or badges.",
+    "fr": "Ni points ni badges."
+   }
+  ]
+ },
+ "use_cases": [
+  {
+   "id": "UC-BOX-01",
+   "name": {
+    "en": "Swap one vegetable for another",
+    "fr": "Remplacer un légume par un autre"
+   },
+   "actor": {
+    "en": "Member",
+    "fr": "Membre"
+   },
+   "priority": {
+    "en": "Must",
+    "fr": "Indispensable"
+   },
+   "goal": {
+    "en": "Get a box without the one thing nobody at home eats.",
+    "fr": "Recevoir un panier sans ce que personne ne mange à la maison."
+   },
+   "trigger": {
+    "en": "The message that next week’s box is packed on Tuesday",
+    "fr": "Le message annonçant la préparation du panier mardi"
+   },
+   "before": {
+    "en": "The box can still be changed (until Tuesday, 8 pm)",
+    "fr": "Le panier est encore modifiable (jusqu’à mardi 20 h)"
+   },
+   "success": {
+    "en": "The box shows the new vegetable, at the same price",
+    "fr": "Le panier montre le nouveau légume, au même prix"
+   },
+   "insight": {
+    "en": "Seven of nine people who cancelled named one vegetable they kept throwing away.",
+    "fr": "Sept personnes sur neuf ayant résilié ont cité un légume qu’elles jetaient toujours."
+   },
+   "basis": "research",
+   "flow": [
+    {
+     "by": "person",
+     "text": {
+      "en": "Looks at the box for Thursday",
+      "fr": "Regarde le panier de jeudi"
+     },
+     "go": "box"
+    },
+    {
+     "by": "person",
+     "text": {
+      "en": "Taps the beetroot",
+      "fr": "Touche la betterave"
+     },
+     "go": "swap"
+    },
+    {
+     "by": "system",
+     "text": {
+      "en": "Offers three vegetables of the same price",
+      "fr": "Propose trois légumes au même prix"
+     }
+    },
+    {
+     "by": "person",
+     "text": {
+      "en": "Takes the peas",
+      "fr": "Prend les petits pois"
+     },
+     "go": "swapped"
+    },
+    {
+     "by": "system",
+     "text": {
+      "en": "Changes the box and offers to undo",
+      "fr": "Modifie le panier et propose d’annuler"
+     }
+    }
+   ],
+   "otherwise": [
+    {
+     "at": 2,
+     "when": {
+      "en": "Tuesday, 8 pm has passed.",
+      "fr": "Mardi 20 h est passé."
+     },
+     "then": {
+      "en": "The box is shown as packed, with the day the next one opens.",
+      "fr": "Le panier est indiqué comme prêt, avec la date du prochain."
+     }
+    },
+    {
+     "at": 3,
+     "when": {
+      "en": "Fewer than three are left.",
+      "fr": "Il en reste moins de trois."
+     },
+     "then": {
+      "en": "Shows what there is, and \"a little more of the rest\".",
+      "fr": "Montre ce qu’il y a, et « un peu plus du reste »."
+     }
+    },
+    {
+     "when": {
+      "en": "No connection",
+      "fr": "Pas de connexion"
+     },
+     "then": {
+      "en": "The box stays readable. The swap is kept and marked \"not sent yet\".",
+      "fr": "Le panier reste lisible. L’échange est gardé et marqué « pas encore envoyé »."
+     }
+    }
+   ],
+   "decisions": [
+    {
+     "choice": {
+      "en": "Three offers, not the whole list",
+      "fr": "Trois propositions, pas toute la liste"
+     },
+     "why": {
+      "en": "People in the test compared and gave up on a list of 24.",
+      "fr": "Pendant le test, une liste de 24 a fait abandonner."
+     },
+     "instead": {
+      "en": "a search field over everything in stock",
+      "fr": "un champ de recherche sur tout le stock"
+     }
+    },
+    {
+     "choice": {
+      "en": "Changed at once, with undo",
+      "fr": "Modifié tout de suite, annulable"
+     },
+     "why": {
+      "en": "Nothing is lost by a wrong tap before Tuesday.",
+      "fr": "Un faux geste avant mardi ne coûte rien."
+     },
+     "instead": {
+      "en": "a question \"are you sure?\"",
+      "fr": "une question « êtes-vous sûr ? »"
+     }
+    }
+   ],
+   "open": [
+    {
+     "en": "May two items be swapped, or more? The packing line has to say.",
+     "fr": "Peut-on échanger deux produits ou plus ? L’atelier doit le dire."
+    }
+   ],
+   "demo": {
+    "prototype": "app",
+    "go": "box"
+   }
+  },
+  {
+   "id": "UC-BOX-02",
+   "name": {
+    "en": "Skip a week",
+    "fr": "Sauter une semaine"
+   },
+   "actor": {
+    "en": "Member",
+    "fr": "Membre"
+   },
+   "priority": {
+    "en": "Must",
+    "fr": "Indispensable"
+   },
+   "goal": {
+    "en": "Not pay for a box while away.",
+    "fr": "Ne pas payer un panier pendant une absence."
+   },
+   "trigger": {
+    "en": "A holiday, or a full fridge",
+    "fr": "Des vacances, ou un frigo plein"
+   },
+   "success": {
+    "en": "The week is marked as skipped, and the next delivery is named",
+    "fr": "La semaine est marquée comme sautée et la prochaine livraison est nommée"
+   },
+   "insight": {
+    "en": "\"Holiday\" is the second most common reason given for cancelling.",
+    "fr": "« Vacances » est le deuxième motif de résiliation."
+   },
+   "basis": "data",
+   "flow": [
+    {
+     "by": "person",
+     "text": {
+      "en": "Opens the coming weeks",
+      "fr": "Ouvre les prochaines semaines"
+     },
+     "go": "skip"
+    },
+    {
+     "by": "person",
+     "text": {
+      "en": "Taps 20 August",
+      "fr": "Touche le 20 août"
+     },
+     "go": "skipped"
+    },
+    {
+     "by": "system",
+     "text": {
+      "en": "Says what is not charged and when the next box comes",
+      "fr": "Dit ce qui n’est pas facturé et quand vient le prochain panier"
+     }
+    }
+   ],
+   "otherwise": [
+    {
+     "at": 2,
+     "when": {
+      "en": "It would be the fourth skipped week.",
+      "fr": "Ce serait la quatrième semaine sautée."
+     },
+     "then": {
+      "en": "Offers a smaller box or a box every two weeks.",
+      "fr": "Propose un panier plus petit ou un panier toutes les deux semaines."
+     }
+    }
+   ],
+   "decisions": [
+    {
+     "choice": {
+      "en": "Say the date of the next box",
+      "fr": "Nommer la date du prochain panier"
+     },
+     "why": {
+      "en": "People feared the subscription had ended.",
+      "fr": "Les gens craignaient que l’abonnement soit terminé."
+     },
+     "instead": {
+      "en": "only \"week skipped\"",
+      "fr": "seulement « semaine sautée »"
+     }
+    }
+   ],
+   "demo": {
+    "prototype": "app",
+    "go": "skip"
+   }
+  },
+  {
+   "id": "UC-BOX-03",
+   "name": {
+    "en": "Report something damaged",
+    "fr": "Signaler un produit abîmé"
+   },
+   "actor": {
+    "en": "Member",
+    "fr": "Membre"
+   },
+   "priority": {
+    "en": "Should",
+    "fr": "Important"
+   },
+   "goal": {
+    "en": "Be believed, and know when an answer comes.",
+    "fr": "Être cru, et savoir quand viendra la réponse."
+   },
+   "trigger": {
+    "en": "Unpacking a squashed tomato",
+    "fr": "Une tomate écrasée au déballage"
+   },
+   "success": {
+    "en": "The picture is with the service team, and the time of the answer is known",
+    "fr": "Le service client a la photo et le délai de réponse est connu"
+   },
+   "insight": {
+    "en": "Members wait for a refund they think has been made.",
+    "fr": "Des membres attendent un remboursement qu’ils croient déjà fait."
+   },
+   "basis": "complaint",
+   "flow": [
+    {
+     "by": "person",
+     "text": {
+      "en": "Opens the report",
+      "fr": "Ouvre le signalement"
+     },
+     "go": "report"
+    },
+    {
+     "by": "person",
+     "text": {
+      "en": "Takes one picture",
+      "fr": "Prend une photo"
+     },
+     "go": "reported"
+    },
+    {
+     "by": "system",
+     "text": {
+      "en": "Confirms the picture, names the time of the answer, says that nothing is refunded yet",
+      "fr": "Confirme la photo, annonce le délai et précise que rien n’est encore remboursé"
+     }
+    }
+   ],
+   "otherwise": [
+    {
+     "at": 2,
+     "when": {
+      "en": "The camera is not allowed.",
+      "fr": "L’appareil photo n’est pas autorisé."
+     },
+     "then": {
+      "en": "Offers a picture from the phone, or a line of text.",
+      "fr": "Propose une photo du téléphone ou une ligne de texte."
+     }
+    }
+   ],
+   "decisions": [
+    {
+     "choice": {
+      "en": "Picture first, no form",
+      "fr": "La photo d’abord, pas de formulaire"
+     },
+     "why": {
+      "en": "The service team decided from the picture in most cases it looked back on.",
+      "fr": "Le service client a presque toujours décidé d’après la photo."
+     },
+     "instead": {
+      "en": "a form with six fields",
+      "fr": "un formulaire de six champs"
+     }
+    }
+   ],
+   "open": [
+    {
+     "en": "Who answers at the weekend?",
+     "fr": "Qui répond le week-end ?"
+    }
+   ],
+   "demo": {
+    "prototype": "app",
+    "go": "report"
+   }
+  }
+ ],
+ "prototypes": [
+  {
+   "id": "app",
+   "name": {
+    "en": "Member app",
+    "fr": "Application des membres"
+   },
+   "kind": "phone",
+   "file": "prototype.html",
+   "note": {
+    "en": "Tap the beetroot, skip a week, or report a tomato. What is not built says so.",
+    "fr": "Touchez la betterave, sautez une semaine ou signalez une tomate. Ce qui n’existe pas le dit."
+   }
+  }
+ ],
+ "next": [
+  {
+   "when": {
+    "en": "August",
+    "fr": "Août"
+   },
+   "what": {
+    "en": "Test with eight members",
+    "fr": "Test avec huit membres"
+   },
+   "result": {
+    "en": "We know whether three offers are enough.",
+    "fr": "Nous savons si trois propositions suffisent."
+   }
+  },
+  {
+   "when": {
+    "en": "September",
+    "fr": "Septembre"
+   },
+   "what": {
+    "en": "Swap for one town",
+    "fr": "Échange dans une ville"
+   },
+   "result": {
+    "en": "First numbers from real boxes.",
+    "fr": "Premiers chiffres sur de vrais paniers."
+   }
+  },
+  {
+   "when": {
+    "en": "October",
+    "fr": "Octobre"
+   },
+   "what": {
+    "en": "Decide on skipping",
+    "fr": "Décision sur les semaines sautées"
+   },
+   "result": {
+    "en": "Built if cancellations go down.",
+    "fr": "Réalisé si les résiliations baissent."
+   }
+  }
+ ],
+ "sources": [
+  {
+   "en": "Nine interviews with people who cancelled (invented).",
+   "fr": "Neuf entretiens avec des personnes ayant résilié (inventés)."
+  }
+ ],
+ "labels": {
+  "fr": {
+   "home": "Aperçu",
+   "strategy": "Stratégie",
+   "use_cases": "Cas d’utilisation",
+   "prototype": "Prototype",
+   "next": "La suite",
+   "present": "Présenter",
+   "leave": "Quitter",
+   "language": "Langue",
+   "author": "Auteur",
+   "date": "Date",
+   "version": "Version",
+   "problem": "Le problème",
+   "direction": "Notre direction",
+   "audience": "Pour qui",
+   "not": "Ce que nous ne faisons pas",
+   "principles": "Principes",
+   "measures": "Comment nous le saurons",
+   "today": "Actuel",
+   "target": "Objectif",
+   "measured": "Mesuré par",
+   "actor": "Qui",
+   "goal": "But",
+   "priority": "Priorité",
+   "trigger": "Commence quand",
+   "before": "Condition préalable",
+   "success": "Terminé quand",
+   "insight": "Ce que nous savons",
+   "flow": "Déroulement",
+   "person": "Personne",
+   "system": "Système",
+   "otherwise": "Quand cela se passe autrement",
+   "decisions": "Décisions",
+   "instead": "Au lieu de",
+   "open": "Encore ouvert",
+   "from_start": "Depuis le début",
+   "previous": "Précédent",
+   "following": "Suivant",
+   "step": "Étape",
+   "video": "Vidéo",
+   "transcript": "Ce que montre la vidéo",
+   "basis_research": "issu de la recherche",
+   "basis_data": "issu des données",
+   "basis_complaint": "issu des réclamations",
+   "basis_assumed": "supposé, à vérifier",
+   "sources": "Sources",
+   "try": "Essayer",
+   "all": "Tous les cas d’utilisation",
+   "menu": "Menu",
+   "keys": "Les flèches font avancer, Échap quitte"
+  }
+ }
+}

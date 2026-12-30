@@ -50,6 +50,7 @@ Read this when two or more skills still fit after you have read their descriptio
 | "Take this from here to something we can try, or build from"; "go on with this job" and a session card | `xnm-design-workflows` | a chain put together by hand; `xnm-design-thinking-plan`, which plans a whole project and does not make the results |
 | "Open it and see whether it works", "show it at phone size", "are the faults gone", with an HTML file or an address | `xnm-browser-check` | `xnm-review-orchestrator`, which judges the design; `xnm-prototype-test-readiness`, which prepares sessions |
 | "Make it clickable", one screen or one flow | `xnm-figma-to-prototype`, also without Figma | `xnm-design-workflows`, when nobody asked for states, review and open questions as well |
+| "Show our UX strategy with the prototype", "a demo page for management", "every use case with its ID, analysed, and working" | `xnm-presentation-website` | `xnm-findings-presentation`, which makes slides or a report of results; `xnm-figma-to-prototype`, which makes only the prototype |
 | "Is this accessible" | `xnm-accessibility-review` | the short accessibility screen inside the audits |
 | "What should we measure" | `xnm-ux-metrics-heart` | `xnm-ux-statistics`, which calculates |
 | "Where is the gap in the market", "what sets us apart", "whom do we serve first", "is our value proposition good" | `xnm-ux-strategy` | `xnm-design-benchmark-research`, which looks at products and pictures of others; `xnm-discovery-plan`, when nobody knows and it has to be found out |
@@ -157,6 +158,7 @@ Read this when two or more skills still fit after you have read their descriptio
 | | One aspect only | the review skill named for it: `xnm-accessibility-review`, `xnm-visual-design-review`, `xnm-persuasive-design-review`, `xnm-ai-experience-review`, `xnm-search-ux-review`, `xnm-navigation-review`, `xnm-email-review`, `xnm-intranet-review`, `xnm-social-content-review`, `xnm-young-users-review` | |
 | | The build against the design | `xnm-design-build-parity` | |
 | Share | Results must lead to a decision | `xnm-findings-presentation` | |
+| | Show a strategy and its use cases, with prototypes or video | `xnm-presentation-website` | `xnm-findings-presentation` |
 | Whole project | Plan every phase from research to release | `xnm-design-thinking-plan` | |
 
 ---

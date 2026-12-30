@@ -1,6 +1,6 @@
 ---
 name: xnm-figma-to-prototype
-description: "Build a working HTML prototype people can click through, from a brief, requirements, a screenshot, a technical description or a design in Figma, or change an existing one: real screens, task paths, wrong turns, states, realistic data. Use when something has to be tried, shown or tested with users. Not for deciding what to prototype (use xnm-prototype-plan), building the design inside Figma (use xnm-figma-production), installing it on devices (use xnm-prototype-device-packaging), finding out whether it works (use xnm-browser-check) or production code."
+description: "Build a working HTML prototype people can click through, from a brief, requirements, a screenshot, a technical description or a design in Figma, or change an existing one: real screens, task paths, wrong turns, states, realistic data. Use when something has to be tried, shown or tested with users. Not for deciding what to prototype (use xnm-prototype-plan), building the design inside Figma (use xnm-figma-production), installing it on devices (use xnm-prototype-device-packaging), finding out whether it works (use xnm-browser-check), a website that presents the strategy around it (use xnm-presentation-website) or production code."
 ---
 
 # Figma to Prototype

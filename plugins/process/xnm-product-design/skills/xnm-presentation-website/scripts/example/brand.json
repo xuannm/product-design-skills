@@ -1,0 +1,9 @@
+{
+ "name": "Greenbox",
+ "logo": "logo.svg",
+ "logo_on_band": "logo-on-band.svg",
+ "copyright": "© 2026 Greenbox (invented company)",
+ "notice": {"en": "For internal discussion. Not a promise of features.", "fr": "Pour discussion interne. Aucune fonction n’est promise."},
+ "radius": 16,
+ "colours": {"accent": "#1d6b3a", "ink": "#17231b", "paper": "#ffffff", "band": "#12402a", "on_band": "#ffffff"}
+}

@@ -552,6 +552,18 @@
   "rests_on": "no case compared",
   "last_evaluation": "2026-12-27"
  },
+ "xnm-presentation-website": {
+  "plugin": "design",
+  "profile": "D",
+  "case_folders": 0,
+  "bench_cases": 0,
+  "routing_requests": 0,
+  "runs_stored": 0,
+  "configurations": [],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "never"
+ },
  "xnm-prototype-device-packaging": {
   "plugin": "design",
   "profile": "D",

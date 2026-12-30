@@ -208,6 +208,7 @@ A `‖` marks where the run stops until people have done the fieldwork.
 | Bring a built page or an agreed look into Figma | `xnm-concept-to-system` (only what the screens need) → `xnm-figma-production` → `xnm-ui-pixel-qa` |
 | Start a design system | `xnm-design-system-foundations` → `xnm-design-tokens` → `xnm-component-spec` (first components) → `xnm-design-library-structure` ‖ adoption by a first team, then `xnm-design-system-governance` |
 | Make a prototype, run it, correct it | `xnm-figma-to-prototype` → `xnm-browser-check` → the correction, and the same check again |
+| Present a strategy that people can try | `xnm-ux-strategy` → `xnm-use-case-writer` → `xnm-figma-to-prototype` → `xnm-presentation-website` → `xnm-browser-check` |
 | Test a Figma design with users on a device | `xnm-prototype-plan` → `xnm-usability-test-plan` (plan) → `xnm-figma-to-prototype` → `xnm-prototype-device-packaging` → `xnm-prototype-test-readiness` ‖ the sessions |
 | Release a new version of a design | `xnm-design-baseline` → `xnm-design-change-log` ‖ the designer confirms reasons → `xnm-design-release-notes` |
 | Get more visitors to sign up or buy | `xnm-behavior-analytics-review` (if data) → `xnm-conversion-review` → `xnm-ab-test-plan` ‖ with the numbers: `xnm-ux-statistics` |
@@ -289,6 +290,7 @@ Read this when two or more skills still fit after you have read their descriptio
 | "Take this from here to something we can try, or build from"; "go on with this job" and a session card | `xnm-design-workflows` | a chain put together by hand; `xnm-design-thinking-plan`, which plans a whole project and does not make the results |
 | "Open it and see whether it works", "show it at phone size", "are the faults gone", with an HTML file or an address | `xnm-browser-check` | `xnm-review-orchestrator`, which judges the design; `xnm-prototype-test-readiness`, which prepares sessions |
 | "Make it clickable", one screen or one flow | `xnm-figma-to-prototype`, also without Figma | `xnm-design-workflows`, when nobody asked for states, review and open questions as well |
+| "Show our UX strategy with the prototype", "a demo page for management", "every use case with its ID, analysed, and working" | `xnm-presentation-website` | `xnm-findings-presentation`, which makes slides or a report of results; `xnm-figma-to-prototype`, which makes only the prototype |
 | "Is this accessible" | `xnm-accessibility-review` | the short accessibility screen inside the audits |
 | "What should we measure" | `xnm-ux-metrics-heart` | `xnm-ux-statistics`, which calculates |
 | "Where is the gap in the market", "what sets us apart", "whom do we serve first", "is our value proposition good" | `xnm-ux-strategy` | `xnm-design-benchmark-research`, which looks at products and pictures of others; `xnm-discovery-plan`, when nobody knows and it has to be found out |
@@ -396,6 +398,7 @@ Read this when two or more skills still fit after you have read their descriptio
 | | One aspect only | the review skill named for it: `xnm-accessibility-review`, `xnm-visual-design-review`, `xnm-persuasive-design-review`, `xnm-ai-experience-review`, `xnm-search-ux-review`, `xnm-navigation-review`, `xnm-email-review`, `xnm-intranet-review`, `xnm-social-content-review`, `xnm-young-users-review` | |
 | | The build against the design | `xnm-design-build-parity` | |
 | Share | Results must lead to a decision | `xnm-findings-presentation` | |
+| | Show a strategy and its use cases, with prototypes or video | `xnm-presentation-website` | `xnm-findings-presentation` |
 | Whole project | Plan every phase from research to release | `xnm-design-thinking-plan` | |
 
 ---
@@ -450,7 +453,7 @@ This file is generated from the descriptions of the skills by `tools/sync_skills
 - `xnm-cognitive-walkthrough-goms`: Expert inspection of one task, step by step, with no users. Not: `xnm-heuristic-evaluation`, `xnm-usability-test-plan`
 - `xnm-design-benchmark-research`: Benchmark how other products solve a feature, screen or flow: real screenshots side by side with notes on them, strengths, weaknesses and trade-offs, where …. Not: `xnm-review-orchestrator`, `xnm-competitor-benchmark`, `xnm-user-interviews`, `xnm-usability-test-plan`
 - `xnm-diary-study`: Plan and analyse a diary study. Not: `xnm-user-interviews`, `xnm-usability-test-plan`
-- `xnm-findings-presentation`: Turn research or review results into a presentation or report that leads to a decision. Not: `xnm-qualitative-analysis`, `xnm-ux-statistics`, `xnm-review-publisher`
+- `xnm-findings-presentation`: Turn research or review results into a presentation or report that leads to a decision. Not: `xnm-qualitative-analysis`, `xnm-ux-statistics`, `xnm-presentation-website`, `xnm-review-publisher`
 - `xnm-journey-map-service-blueprint`: Build a customer journey map and a service blueprint on top of it. Not: `xnm-persona-jtbd`, `xnm-business-process-model`
 - `xnm-persona-jtbd`: Build personas and Jobs-to-be-Done from user data, including switch interviews and the opportunity score, and review a design from one user's point of view. Not: `xnm-journey-map-service-blueprint`, `xnm-user-interviews`
 - `xnm-qualitative-analysis`: Turn raw qualitative data into themes and findings that lead back to the evidence. Not: `xnm-user-interviews`, `xnm-diary-study`, `xnm-ux-statistics`, `xnm-research-synthesis`, `xnm-research-review`, `xnm-findings-presentation`
@@ -489,9 +492,10 @@ This file is generated from the descriptions of the skills by `tools/sync_skills
 - `xnm-content-strategy`: Plan the content of a product or site as a system. Not: `xnm-ux-writing`, `xnm-terminology-manager`, `xnm-information-architecture`
 - `xnm-design-thinking-plan`: Plan a whole project or sprint as a design-thinking cycle. Not: `xnm-discovery-plan`, `xnm`, `xnm-design-workflows`
 - `xnm-figma-production`: Build, change or check a design in Figma as real layers: automatic layout, named layers, editable text, components with properties, variables, styles, prototype links …. Not: `xnm-art-direction`, `xnm-design-library-structure`, `xnm-design-system-lint`, `xnm-figma-to-prototype`, `xnm-figma-english-editor`
-- `xnm-figma-to-prototype`: Build a working HTML prototype people can click through, from a brief, requirements, a screenshot, a technical description or a design in Figma, or …. Not: `xnm-prototype-plan`, `xnm-figma-production`, `xnm-prototype-device-packaging`, `xnm-browser-check`
+- `xnm-figma-to-prototype`: Build a working HTML prototype people can click through, from a brief, requirements, a screenshot, a technical description or a design in Figma, or …. Not: `xnm-prototype-plan`, `xnm-figma-production`, `xnm-prototype-device-packaging`, `xnm-browser-check`, `xnm-presentation-website`
 - `xnm-ideation`: Generate, structure and narrow design ideas for a defined problem, alone with the assistant or as a session plan. Not: `xnm-discovery-plan`, `xnm-prioritization`, `xnm-art-direction`, `xnm-workshop-plan`
 - `xnm-information-architecture`: Design the structure of a product or site: categories, labels, hierarchy, navigation model. Not: `xnm-navigation-review`, `xnm-search-ux-review`, `xnm-content-strategy`, `xnm-domain-model`, `xnm-interaction-flow-design`
+- `xnm-presentation-website`: Present a UX strategy as a website to show in a meeting: the direction, the list of use cases with IDs, a deep analysis …. Not: `xnm-findings-presentation`, `xnm-ux-strategy`, `xnm-use-case-writer`, `xnm-figma-to-prototype`
 - `xnm-prototype-device-packaging`: Put an HTML prototype on the phones and tablets of a user test: choose between a link, an installed web app and a wrapped …. Not: `xnm-figma-to-prototype`
 - `xnm-prototype-plan`: Decide what to prototype, at which fidelity and with which tool, in order to answer a specific question at the lowest cost; then specify …. Not: `xnm-figma-to-prototype`, `xnm-usability-test-plan`, `xnm-spec-writer`
 - `xnm-prototype-test-readiness`: Check a prototype before a user test: every task completable, wrong turns recoverable, content realistic, reset and logging working, nothing private exposed, with a …. Not: `xnm-browser-check`, `xnm-usability-test-plan`, `xnm-heuristic-evaluation`

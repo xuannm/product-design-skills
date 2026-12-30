@@ -1,6 +1,6 @@
 # xnm-figma-to-prototype
 
-> Build a working HTML prototype people can click through, from a brief, requirements, a screenshot, a technical description or a design in Figma, or change an existing one: real screens, task paths, wrong turns, states, realistic data. Use when something has to be tried, shown or tested with users. Not for deciding what to prototype (use xnm-prototype-plan), building the design inside Figma (use xnm-figma-production), installing it on devices (use xnm-prototype-device-packaging), finding out whether it works (use xnm-browser-check) or production code.
+> Build a working HTML prototype people can click through, from a brief, requirements, a screenshot, a technical description or a design in Figma, or change an existing one: real screens, task paths, wrong turns, states, realistic data. Use when something has to be tried, shown or tested with users. Not for deciding what to prototype (use xnm-prototype-plan), building the design inside Figma (use xnm-figma-production), installing it on devices (use xnm-prototype-device-packaging), finding out whether it works (use xnm-browser-check), a website that presents the strategy around it (use xnm-presentation-website) or production code.
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 

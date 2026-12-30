@@ -1,6 +1,6 @@
 # xnm-findings-presentation
 
-> Turn research or review results into a presentation or report that leads to a decision. Use after analysis, when results must persuade a team or stakeholders. Not for the analysis itself (use xnm-qualitative-analysis or xnm-ux-statistics), and not for pushing findings into Figma, Excel or Jira (use xnm-review-publisher).
+> Turn research or review results into a presentation or report that leads to a decision. Use after analysis, when results must persuade a team or stakeholders. Not for the analysis itself (use xnm-qualitative-analysis or xnm-ux-statistics), a strategy shown as a website with prototypes (use xnm-presentation-website), and not for pushing findings into Figma, Excel or Jira (use xnm-review-publisher).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 

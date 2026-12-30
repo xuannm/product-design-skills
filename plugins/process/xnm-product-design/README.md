@@ -1,6 +1,6 @@
 # xnm-product-design
 
-The whole library in one plugin: 107 skills for product design, from the first question to the handover, in any industry.
+The whole library in one plugin: 108 skills for product design, from the first question to the handover, in any industry.
 
 Say what you need in your own words and add your material. One name to remember: `xnm`, in Claude Code `/xnm-product-design:xnm`. Alone it shows a short menu.
 
