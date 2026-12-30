@@ -348,6 +348,11 @@
  },
  "checks": [
   [
+   "repository",
+   "Tests of the look for texts that stay out",
+   "tools/test_check_kept_out.py"
+  ],
+  [
    "benchmark",
    "Material for visual work: cases, pairs, one design in three colours",
    "evals/visual/check_cases.py"

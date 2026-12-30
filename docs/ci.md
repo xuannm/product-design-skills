@@ -16,6 +16,7 @@ For maintainers: what runs on GitHub, what each result shows, and how to run the
 | Benchmark | Cases, stored folders, scores counted again, known misses | `evals/bench/bench.py`, `evals/workflows/check_regressions.py` |
 | Packages | Every archive for Claude and ChatGPT is valid and builds twice to the same bytes | `tools/build_packages.py` |
 | Installation | The command-line tools of Claude Code and Codex install the plugins and see exactly the skills of the folders | `tools/install_test.py` |
+| Kept out | Texts the author keeps out are in no file, version, commit message or pull request | `tools/check_kept_out.py`, on GitHub |
 | Release | Evidence of this very commit is complete, and the archives are the checked ones | `tools/release_ready.py` |
 
 No layer asks a model. A green run shows that the files are in order and can be installed. It does not show that an assistant picks the right skill or that its answer is good; that is measured by hand, see [evals](../evals/README.md).
@@ -55,7 +56,7 @@ flowchart TD
   C --> D["Result there, for this pair of commits"]
 ```
 
-This library works alone and knows nothing about others. A library for one field that builds on it tests the two together in its own repository, with read access to this one. A change here is found there by a run once a day, or at once when somebody starts it by hand. Nothing here needs access to another repository, and no secret is needed.
+This library works alone and knows nothing about others. A library for one field that builds on it tests the two together in its own repository, with read access to this one. A change here is found there by a run once a day, or at once when somebody starts it by hand. Nothing here needs access to another repository.
 
 ## A release
 ```mermaid
@@ -81,6 +82,13 @@ python tools/install_test.py --scenarios        needs claude and codex on the PA
 python tools/build_packages.py                  writes dist/
 python tools/build_packages.py --verify dist    reads the archives back
 ```
+
+## Texts that stay out
+The job `kept-out` looks for texts the author does not want here. The list is the repository secret `KEPT_OUT`, one text a line, and is written nowhere else: do not put an entry in a file, a commit message, an issue or a pull request. The log can be read by everybody, so it says only that something was found.
+
+- **It is red:** set the same list as the environment variable `KEPT_OUT` on a computer and run `python tools/check_kept_out.py --where`. The history is looked through too, so a new commit alone does not make it green. Ask the author before anything in the history is changed.
+- **It says "NOT CHECKED":** the secret is not set, or the run belongs to a pull request from a fork, which gets no secrets. That is no pass.
+- **It runs after a push.** It stops a release, not the push itself. What pictures and PDF files show is not read.
 
 ## Safety
 - Every job may only read. One job, `release`, may write, and it runs only for a new version on the main branch after all checks.
