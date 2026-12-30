@@ -31,7 +31,7 @@ Raw transcripts with names, or recordings: `references/transcripts.md` first, **
 1. **Who and what is this?** For each source: who is speaking, do they belong to the group in question, do they tell their own experience or what they heard, when, which version, and how did they get in (friends of the team, volunteers, people who complained)? Set apart whoever is outside the group. One person in two sources is one person; the same complaint copied into three tickets is one piece of evidence.
 2. **Read each source to the end** before grouping. People correct themselves late. Note for each:
    - what they **did** last time against what they say they do or would do;
-   - a statement they **take back, soften or contradict**, in words or in their own numbers. The later, concrete one counts, and the change is reported;
+   - a statement they **take back, soften or contradict**, in words or in their own numbers. Neither the later nor the more concrete one wins by itself. Report both, and look for what lies between them: a real case remembered, a question misunderstood, another situation meant, or pressure, a hint, tiredness or politeness towards the interviewer. Then weigh each against what the person did and what their records show. One reading is chosen only when the material shows why, and the reason is given; otherwise both stand and the point is open;
    - what the interviewer had **put into their mouth**. An answer to a leading question is marked as led and carries no theme alone;
    - what **weighs most for this person**, by what they say or what it cost them (nights, money, giving up), also if few share it;
    - **conditions**: place, device, network, money, body, language, other people. One mention is enough to break a solution.
@@ -52,7 +52,7 @@ Raw transcripts with names, or recordings: `references/transcripts.md` first, **
 | QA-07 | Interpretation is marked as such |
 | QA-08 | Frequency is not importance. A need of one person that concerns access, exclusion, privacy, safety, money or harm is reported in the main part |
 | QA-09 | A quotation in another language stands in the original, with a translation marked as such |
-| QA-10 | An ambiguous sentence is reported with its readings, not with the one that suits |
+| QA-10 | An ambiguous sentence, or a changed answer whose reason is not known, is reported with its readings, not with the one that suits. In a count, such a person stands apart as unclear |
 | QA-11 | Saturation is claimed only when the sampling and the order of the sessions show it (`references/coding.md`) |
 | QA-12 | A cause is stated only as what the person said it was, or as a possible explanation beside others |
 

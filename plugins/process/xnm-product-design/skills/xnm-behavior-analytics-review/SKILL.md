@@ -33,7 +33,14 @@ No industry knowledge stands here. If the request names or shows an industry or 
    | Move map | Where the pointer went | Not where people looked |
 6. **Recordings.** Choose by segment and outcome, completed and abandoned, not the dramatic ones. Count how many show repeated taps, dead clicks, fields edited again, waiting before a step.
 7. **Hypotheses that can fail.** For each: who, what they meet, why it would produce this number, **what we would see if it is wrong**, and the cheapest look that tells. Test first what is quickest to rule out and would change the decision, not what sounds likeliest.
-8. **A finding** needs a second, independent source; two charts from one event are one. Interviews, a survey or tickets that belong to it, or contradict it: `xnm-research-synthesis`.
+8. **Findings.** What a finding needs depends on what it says:
+   | Kind | Says | Needs |
+   |---|---|---|
+   | Descriptive | what happened, where, how often: "38% leave at the payment step" | one source is enough once step 1 is passed |
+   | Explanatory | why people did it | evidence of another kind that can show a reason, such as interviews, observation or an error log, and a look at the other explanations. Until then it is a hypothesis |
+   | Causal | X changed Y, and by how much | an experiment (`xnm-ab-test-plan`), or a comparison that rules out the other causes: V3 in `validity.md` of `xnm-research-review`. Two sources that agree do not replace it |
+
+   Two charts from one event are one source. Interviews, a survey or tickets that belong to a finding, or contradict it: `xnm-research-synthesis`.
 
 ## Rules
 | Code | Rule |
@@ -46,6 +53,7 @@ No industry knowledge stands here. If the request names or shows an industry or 
 | BHV-06 | Findings stand apart from hypotheses. A hypothesis names what would show it wrong |
 | BHV-07 | No redesign is proposed for a number whose event, base and step have not been checked. If they cannot be checked, that is the first thing the answer says |
 | BHV-08 | An average is split before it is explained |
+| BHV-09 | Every finding is marked descriptive, explanatory or causal and is worded no more strongly than its kind of evidence allows |
 
 ## Weak and strong
 | | Weak | Strong |
@@ -62,7 +70,7 @@ No industry knowledge stands here. If the request names or shows an industry or 
 ## Question · Data sources and their limits
 ## Observations (what, where, how many, which segment, source)
 ## Can the numbers be trusted? (what was checked, what is open)
-## Findings (two sources or more)
+## Findings (descriptive, explanatory or causal, with the evidence for each)
 ## Hypotheses, in the order to test (who, why, what would show it wrong, cheapest look)
 ## Tracking gaps to fix
 ```

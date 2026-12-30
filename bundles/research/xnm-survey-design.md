@@ -36,7 +36,7 @@ No industry knowledge stands here. If the request names or shows an industry or 
 | Code | Rule | Weak | Strong |
 |---|---|---|---|
 | SUR-01 | One idea per question | "Rate the speed and accuracy of results." | Two questions |
-| SUR-02 | Neutral wording | "How useful do you find our improved search?" | "How easy or difficult was it to find what you were looking for?" |
+| SUR-02 | Neutral wording that still measures the same thing: useful stays useful and does not become easy | "How useful do you find our improved search?" | "How useful or not useful is the search for what you need to do?" |
 | SUR-03 | Options complete, not overlapping, with "none" or "does not apply" where real | "Which device do you use?" Phone / Laptop | …plus Tablet, Other, "I don't use it" |
 | SUR-04 | Scales balanced, labelled, the same way throughout | Excellent / Very good / Good / Fair | Very difficult / Difficult / Neither / Easy / Very easy |
 | SUR-05 | A specific short period or the last occasion | "How many times did you contact support last year?" | "In the last 30 days, did you contact support?" then how many times |
@@ -55,7 +55,7 @@ Check completion, speeders and straight-lining. Sample size and response rate st
 
 Those who gave up before the question, answers that sound good, and memory: signs and checks in `biases.md` in the references of `xnm-research-review`.
 
-When reviewing a questionnaire, change only what breaks a rule, and say which questions can stay.
+When reviewing a questionnaire, change only what breaks a rule, and say which questions can stay. A corrected question still measures what the decision needs; if the old one measured the wrong thing, say so and name the change.
 
 ## Output
 ```
