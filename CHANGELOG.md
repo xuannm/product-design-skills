@@ -2,17 +2,37 @@
 
 Versions have three numbers: the last for corrections, the middle when something is added that you can call or fill in, the first when something is removed, renamed or answers differently on purpose.
 
-## Not released yet
+## 1.2.0 (2026-12-30)
 
-- **Results for their reader:** every skill gives the conclusion first, then the evidence, what has to be decided and by whom, and what to do next. Who decides, who designs and who builds get another order and length, never another finding. A quick question gets no report. The table of readers: [conventions](docs/conventions.md).
-- **Less to read for the same work:** to choose a skill, the assistant opens the page of one area instead of three long tables; the text that skills share is shorter; long reference files begin with their contents. No method, check or source was taken out.
-- **Working with other skill libraries:** the entry skill recognises another entry skill that is installed, hands over a part once, takes the result back and gives one answer: the same problem stands in it once, a contradiction stays visible, approvals come only from people. The library still works alone.
-- **A short menu in Claude Code:** only `xnm` and the commands are listed. The other skills work as before: Claude loads them when a request needs them, or when you name one in your sentence. Typing a slash and the name of such a skill no longer starts it.
-- **New commands by task:** `xnm-draw-flow`, `xnm-compare-competitors` and `xnm-write-spec`.
-- **[Quick guide](docs/quick-guide.md):** what you have, what you want, what to say, on one page.
-- **One next step** closes a result, as a sentence you can send back.
-- **Requests are read more closely:** the result you want goes before the method you name, wishes that pull against each other are said, a question comes at most once, and a missing tool, decision or earlier result no longer stops the rest.
-- **A clearer README:** install, first request, a table from what you have to what you get, tips, and what to do when something goes wrong.
+From a feature idea to a prototype in the hand, deeper critique with causes, readable documents in Figma, and answers written for the person who reads them. All skills of 1.1.0 keep their names.
+
+**New: skills and commands**
+
+- **Native prototype:** `xnm-native-prototype` writes a small Android or iPhone app with simulated data, for tests that need the platform's own controls, gestures or screen reader.
+- **Presentation website:** `xnm-presentation-website` shows a UX strategy with its use cases, prototypes that move with the steps, two languages and the team's own brand.
+- **New commands by task:** `xnm-new-feature` leads one feature from the idea to a prototype people can try. `xnm-draw-flow`, `xnm-compare-competitors` and `xnm-write-spec` each start one task.
+- **Two more workflows:** final screens, and what to learn after a release. Each workflow names the results it hands on.
+
+**Easier to start**
+
+- **A short menu in Claude Code:** only `xnm` and the commands are listed. Claude loads the other skills when a request needs them.
+- **[Quick guide](docs/quick-guide.md)** on one page, and a clearer README: install, first request, a table from what you have to what you get, and what to do when something goes wrong.
+- **Requests are read more closely:** the result you want goes before the method you name, a question comes at most once, and a missing tool or decision no longer stops the rest.
+- **Results for their reader:** the conclusion first, then the evidence, what has to be decided and by whom, and one next step you can send back. The table of readers: [conventions](docs/conventions.md).
+- **Less to read for the same work:** the assistant opens the page of one area instead of three long tables. No method, check or source was taken out.
+- **Working with other skill libraries:** the entry skill hands over a part once, takes the result back and gives one answer. Contradictions stay visible, approvals come only from people. The library still works alone.
+
+**Deeper**
+
+- **Critique and design review:** from symptoms to causes, does the solution serve its goal, what would be simpler, and an attempt to refute each serious finding before it goes out.
+- **Art direction:** which way a product goes, reasoned from its facts before anything is drawn.
+- **Design system:** doubles, missing variants and wrong token roles found from real use in Figma, and what each proposed change touches.
+- **Figma:** flows with one page for each use case and every screen shown whole; documents stand on readable pages.
+- **Admin applications:** a review of records, roles, tables, approvals and daily work.
+- **Research:** people who are usually left out, and whether a score can be trusted and compared.
+- **Benchmark:** videos, social networks, store reviews and forums as sources, public pages first.
+
+**What to do:** update the plugin and start a new chat; the README says how. In Claude Code, typing a slash and the name of a skill starts only `xnm` and the commands: name any other skill in your sentence instead.
 
 ## 1.1.0 (2026-12-30)
 
