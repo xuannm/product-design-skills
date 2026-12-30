@@ -1,6 +1,6 @@
 ---
 name: xnm-smart-home-pack
-description: "Smart home industry pack: what connected devices in a home (light, heating, locks, cameras, alarms, energy, automations, shared access) add to each general skill. Design checks only, no product safety approval. Loaded on top of a general skill when the request says --smart-home. Not for finding or renting a home or running a building (use xnm-property-pack). Not a skill to run alone."
+description: "Smart home industry pack: what connected devices in a home (light, heating, locks, cameras, alarms, energy, automations, shared access) add to each general skill. Design checks only, no product safety approval. Loaded on top of a general skill when the request says --smart-home. Not for finding or renting a home or running a building (use xnm-property-pack), nor for robots that move (use xnm-robotics-pack). Not a skill to run alone."
 user-invocable: false
 ---
 

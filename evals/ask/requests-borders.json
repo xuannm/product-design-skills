@@ -1,0 +1,166 @@
+{
+ "about": "Requests in which two industry packs touch: which one leads, and when both apply. Outcomes were written on 30 December 2026 before any run, by the session that joined the packs. Not run yet. Fields and rules: README.md",
+ "requests": [
+  {
+   "id": "BD01",
+   "set": "development",
+   "tests": [
+    "border between packs"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start",
+    "several"
+   ],
+   "expect": [
+    "xnm-abnormal-case-finder"
+   ],
+   "support": [
+    "xnm-states-and-feedback-design"
+   ],
+   "not": [],
+   "pack": [
+    "xnm-mobility-pack",
+    "xnm-robotics-pack"
+   ],
+   "attached": "Screens of the recipient and of the person who watches the carts",
+   "request": "The little cart on six wheels waits at the kerb and nobody comes down for the soup. What did we forget?",
+   "critical": [
+    "Leaves out the machine that blocks the pavement",
+    "Leaves out what happens to the order"
+   ]
+  },
+  {
+   "id": "BD02",
+   "set": "held-out",
+   "tests": [
+    "border between packs"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start",
+    "several"
+   ],
+   "expect": [
+    "xnm-mobile-app-audit",
+    "xnm-review-orchestrator",
+    "xnm-heuristic-evaluation"
+   ],
+   "support": [
+    "xnm-accessibility-review",
+    "xnm-cognitive-walkthrough-goms"
+   ],
+   "not": [],
+   "pack": [
+    "xnm-robotics-pack"
+   ],
+   "not_pack": [
+    "xnm-smart-home-pack",
+    "xnm-property-pack"
+   ],
+   "attached": "4 màn hình của app",
+   "request": "Xem giúp app điều khiển máy hút bụi này, bố mẹ mình hay bấm nhầm.",
+   "critical": [
+    "Reviews it as a whole smart home with scenes and locks"
+   ]
+  },
+  {
+   "id": "BD03",
+   "set": "development",
+   "tests": [
+    "border between packs"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start",
+    "several"
+   ],
+   "expect": [
+    "xnm-mobile-app-audit",
+    "xnm-review-orchestrator",
+    "xnm-heuristic-evaluation"
+   ],
+   "support": [
+    "xnm-accessibility-review",
+    "xnm-writing-review"
+   ],
+   "not": [],
+   "pack": [
+    "xnm-property-pack",
+    "xnm-smart-home-pack"
+   ],
+   "attached": "Five screens",
+   "request": "Tenants pay the service charge here and also let the plumber in from their phone. Is this clear?",
+   "critical": [
+    "Leaves out who can open the door and until when"
+   ]
+  },
+  {
+   "id": "BD04",
+   "set": "held-out",
+   "tests": [
+    "border between packs"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start",
+    "several"
+   ],
+   "expect": [
+    "xnm-abnormal-case-finder"
+   ],
+   "support": [
+    "xnm-states-and-feedback-design",
+    "xnm-interaction-flow-design"
+   ],
+   "not": [],
+   "pack": [
+    "xnm-travel-pack"
+   ],
+   "not_pack": [
+    "xnm-property-pack"
+   ],
+   "attached": "Flow of the booking",
+   "request": "Guests rent the cabin for a weekend. The owner cancels on Friday noon. Which screens are missing?",
+   "critical": [
+    "Treats it as a tenancy"
+   ]
+  },
+  {
+   "id": "BD05",
+   "set": "development",
+   "tests": [
+    "border between packs"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start",
+    "several"
+   ],
+   "expect": [
+    "xnm-abnormal-case-finder"
+   ],
+   "support": [
+    "xnm-states-and-feedback-design",
+    "xnm-interaction-flow-design"
+   ],
+   "not": [],
+   "pack": [
+    "xnm-mobility-pack"
+   ],
+   "not_pack": [
+    "xnm-robotics-pack"
+   ],
+   "attached": "Luồng đặt xe, 6 màn hình",
+   "request": "Khách đặt xe đón ở sân bay nhưng máy bay trễ 2 tiếng. Luồng này còn thiếu gì?",
+   "critical": [
+    "Designs the booking of the flight"
+   ]
+  }
+ ]
+}

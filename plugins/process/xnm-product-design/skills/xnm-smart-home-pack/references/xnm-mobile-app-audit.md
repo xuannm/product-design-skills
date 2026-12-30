@@ -3,7 +3,7 @@
 Additions for smart home products (apps, panels and voice for light, heating, locks, cameras, alarms, energy and automations in a home). Apply them on top of the skill; where the two differ, the stricter one applies. A bare code is the skill's own check in this field's wording; a code with the tag `SMH-` is the pack's own check and adds to the skill. Laws and standards are starting points for searching and risks for legal to confirm, never findings of violation.
 
 ## Scope
-Apps, panels and voice for devices in the home: light, heating and cooling, blinds, plugs and appliances, locks and doorbells, cameras, alarms and sensors, energy (solar, battery, charging point), and the platforms that join them. Not covered: robots that move through the home, medical devices (`xnm-health-pack`), and the building around the flat (`xnm-property-pack`). If the devices belong to a landlord or a building, take both packs.
+Apps, panels and voice for devices in the home: light, heating and cooling, blinds, plugs and appliances, locks and doorbells, cameras, alarms and sensors, energy (solar, battery, charging point), and the platforms that join them. Not covered: robots that move through the home (`xnm-robotics-pack`; take both when a robot is part of a scene, a rule or the shared access), medical devices (`xnm-health-pack`), and the building around the flat (`xnm-property-pack`). If the devices belong to a landlord or a building, take both packs.
 
 ## Inputs to ask for
 - List of device types with the worst thing each can do when it acts wrongly, late, or not at all.

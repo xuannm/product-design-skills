@@ -1,6 +1,6 @@
 # Domain brief: travel pack
 
-This file is the pack's fallback. A general skill that has no file of its own in this pack (for example an interview guide, a roadmap, an ideation session, an information architecture) reads this brief and applies it. Scope: finding, booking, changing and using a stay, a tour, an attraction or event ticket, a package, or a transport ticket bought for a trip. Ride-hailing, local transport and fleet work are outside it.
+This file is the pack's fallback. A general skill that has no file of its own in this pack (for example an interview guide, a roadmap, an ideation session, an information architecture) reads this brief and applies it. Scope: finding, booking, changing and using a stay, a tour, an attraction or event ticket, a package, or a transport ticket bought for a trip. Rides, local transport and fleet work belong to `xnm-mobility-pack`.
 
 ## People and roles
 Often several people in one booking: the one who searches, the one who decides, the one who pays, those who travel. Solo and business traveller, couple, family with children, group organiser, older traveller, traveller with a disability, traveller from another country, last-minute guest, person who books for somebody else. On the other side: front desk, reservations, housekeeping, host of a rental, guide, gate staff, support agent.

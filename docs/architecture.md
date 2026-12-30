@@ -23,7 +23,7 @@ flowchart TB
     shape --> write["Write and specify<br/>texts, specification"]
     write --> check["Check<br/>review"]
   end
-  industry["Industry packs<br/>SaaS, fintech<br/>e-commerce, health<br/>travel"] -.-> general
+  industry["Industry packs<br/>SaaS, fintech<br/>e-commerce, health<br/>travel, mobility<br/>property, smart home<br/>robotics"] -.-> general
   topic["Topic packs<br/>privacy, legal"] -.-> general
 ```
 

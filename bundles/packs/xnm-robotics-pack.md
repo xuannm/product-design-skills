@@ -1,6 +1,6 @@
 # xnm-robotics-pack
 
-> Robotics industry pack: what robots of every kind (home, companion, warehouse, delivery and service, industrial, medical and care, drones, field, humanoid) add to each general skill. Covers apps, consoles, remote control and signals to people nearby, not mechanics or certification. Loaded on top of a general skill when the request says --robotics. Not a skill to run alone.
+> Robotics industry pack: what robots of every kind (home, companion, warehouse, delivery and service, industrial, medical and care, drones, field, humanoid) add to each general skill. Covers apps, consoles, remote control and signals to people nearby, not mechanics or certification. Loaded on top of a general skill when the request says --robotics. Not for orders, couriers and tracking (use xnm-mobility-pack), nor for lights, locks and routines of a home (use xnm-smart-home-pack). Not a skill to run alone.
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -997,7 +997,7 @@ For `xnm`: which robot, which surface, and which skill a request needs.
 
 One type, at most two. Two at once: the place gives the rules for people nearby, the body gives what a stop means. Type unknown and it changes the answer: ask once, with the likely types as choices. Otherwise use `robot-core.md` alone and say so.
 
-Not this pack: a chatbot or software "robot" without a body (`xnm-ai-experience-review`), software that automates office work (`xnm-saas-pack`), a shop that sells robots (`xnm-ecommerce-pack`), a vehicle on public roads.
+Not this pack: a chatbot or software "robot" without a body (`xnm-ai-experience-review`), software that automates office work (`xnm-saas-pack`), a shop that sells robots (`xnm-ecommerce-pack`), the order, the courier and the tracking of a delivery (`xnm-mobility-pack`; take both when the screens also show the machine that brings it), lights, locks and routines of a home (`xnm-smart-home-pack`; take both when the robot is part of a routine or of the shared access), a vehicle on public roads.
 
 ## 2. Which surface
 | Surface | Skill |

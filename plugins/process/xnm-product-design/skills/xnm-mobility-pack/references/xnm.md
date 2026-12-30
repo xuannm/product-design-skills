@@ -19,6 +19,8 @@ Additions for mobility and delivery products (ride booking and taxi apps, driver
 - Rules of price, cancellation or assignment: `xnm-business-rules-decision-model`.
 - Finished screens: `xnm-mobile-app-audit` for the rider and driver apps, `xnm-web-audit` for tracking pages and consoles.
 - A shop whose parcel is the last step: the e-commerce pack leads, this pack covers tracking and handover.
+- A robot or drone brings the goods: order, tracking and handover stay here; the machine, its state and the people it passes belong to `xnm-robotics-pack`.
+- A flight, a stay or a package: `xnm-travel-pack`. The ride to and from it stays here.
 
 ## Everyday tasks
 1. Find what goes wrong between booking and pick-up.

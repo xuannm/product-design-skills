@@ -173,6 +173,10 @@
     "xnm-ecommerce-pack",
     "xnm-health-pack",
     "xnm-travel-pack",
+    "xnm-mobility-pack",
+    "xnm-property-pack",
+    "xnm-smart-home-pack",
+    "xnm-robotics-pack",
     "xnm-privacy-pack",
     "xnm-legal-pack"
    ]

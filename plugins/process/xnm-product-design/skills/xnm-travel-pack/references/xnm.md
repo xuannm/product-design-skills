@@ -18,7 +18,7 @@ If the surface is open and changes the answer, ask for it together with the kind
 - Design changing or cancelling part of a booking: `xnm-interaction-flow-design`, with the rules in `xnm-business-rules-decision-model`.
 
 ## Border
-A pure shop, its basket and its card payment belong to `xnm-ecommerce-pack`. Ride-hailing, local transport and fleet work are outside this pack. Medical travel also takes `xnm-health-pack`.
+A pure shop, its basket and its card payment belong to `xnm-ecommerce-pack`. Rides, local transport and fleet work belong to `xnm-mobility-pack`, a home rented to live in to `xnm-property-pack`. A robot that serves guests: `xnm-robotics-pack` for the machine. Door locks and room controls of the guest: `xnm-smart-home-pack` as well. Medical travel also takes `xnm-health-pack`.
 
 ---
 

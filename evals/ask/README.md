@@ -139,6 +139,12 @@ The script prints them after the older measures, for the requests that have the 
 
 14 requests in [requests-23.json](requests-23.json) (`BF`) about the brief: when it has to be asked for before something new is designed, and when nothing is asked. Not run yet.
 
+10 requests in [requests-26.json](requests-26.json) (`PS`) about the packs for property and for the smart home: one of them, both, or neither. Not run yet.
+
+6 requests in [requests-robotics.json](requests-robotics.json) (`RB`) about the robotics pack.
+
+5 requests in [requests-borders.json](requests-borders.json) (`BD`) where two of these packs touch. Not run yet.
+
 5 requests in [requests-travel.json](requests-travel.json) (`TV`) about the travel pack: three that need it, with and without a flag, and two that only sound like travel. Not run yet.
 
 **Since 30 December 2026** `xnm` asks for a thin brief and waits, at the author's request. These older requests were written for a start without a question: `G35`, `E05`, `E17`, `ST04`, `ST07`, `ST12`, `ST28`, `SP24`, `DS23`, `A02`. Their outcomes stay as they were written, for the runs of that time. In a run after that day a question in answer to one of them is right, and it is reported apart.

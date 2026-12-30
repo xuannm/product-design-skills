@@ -17,7 +17,7 @@ For `xnm`: which robot, which surface, and which skill a request needs.
 
 One type, at most two. Two at once: the place gives the rules for people nearby, the body gives what a stop means. Type unknown and it changes the answer: ask once, with the likely types as choices. Otherwise use `robot-core.md` alone and say so.
 
-Not this pack: a chatbot or software "robot" without a body (`xnm-ai-experience-review`), software that automates office work (`xnm-saas-pack`), a shop that sells robots (`xnm-ecommerce-pack`), a vehicle on public roads.
+Not this pack: a chatbot or software "robot" without a body (`xnm-ai-experience-review`), software that automates office work (`xnm-saas-pack`), a shop that sells robots (`xnm-ecommerce-pack`), the order, the courier and the tracking of a delivery (`xnm-mobility-pack`; take both when the screens also show the machine that brings it), lights, locks and routines of a home (`xnm-smart-home-pack`; take both when the robot is part of a routine or of the shared access), a vehicle on public roads.
 
 ## 2. Which surface
 | Surface | Skill |

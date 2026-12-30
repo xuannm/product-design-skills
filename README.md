@@ -6,7 +6,7 @@ Expert design skills for your AI assistant. **Product Design Skills** · [Global
 
 Your AI assistant works like an experienced product designer: it reviews screens, draws flows, finds missing cases, reads interviews, writes specifications and more. You say what you need, it chooses how.
 
-**110 skills in 1 plugin.** For designers, product managers, researchers and developers. Any product, any language. You do not have to learn the skills.
+**114 skills in 1 plugin.** For designers, product managers, researchers and developers. Any product, any language. You do not have to learn the skills.
 
 [How it works](#how-it-works) · [Example](#see-it-on-a-real-task) · [Install](#getting-started) · [Start here](#start-here) · [What you can ask](#what-you-can-ask) · [Problems](#when-something-goes-wrong) · [All skills](SKILLS.md) · [Latest release](https://github.com/xuannm/product-design-skills/releases/latest)
 
@@ -18,7 +18,7 @@ flowchart TD
   ask --> plan["It proposes the steps"]
   plan --> ok{"Do you agree?"}
   ok -- "change it" --> plan
-  ok -- "yes" --> work["<b>It works step by step</b><br/>110 skills: research, design,<br/>reviews, specifications"]
+  ok -- "yes" --> work["<b>It works step by step</b><br/>114 skills: research, design,<br/>reviews, specifications"]
   work -- "a choice is yours" --> pick["You choose"]
   pick --> work
   work -. "if you added it" .-> glob["<b>Globalization Skills</b><br/>languages and markets"]
@@ -219,6 +219,10 @@ Knowledge of a field is added when your request makes the field clear. To be sur
 | E-commerce | `--ecommerce` |
 | Health | `--health` |
 | Travel, hotels, tickets | `--travel` |
+| Rides, delivery, fleets | `--mobility` |
+| Homes: buying, renting, living in a building | `--property` |
+| Smart home | `--smart-home` |
+| Robots and drones | `--robotics` |
 | Privacy | `--privacy` |
 | Legal | `--legal` |
 

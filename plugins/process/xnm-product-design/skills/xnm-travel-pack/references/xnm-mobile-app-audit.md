@@ -3,7 +3,7 @@
 Additions for travel and hospitality products (hotels and holiday rentals, tours and attractions, event and venue tickets, packages, transport tickets bought for a trip). Apply them on top of the skill; where the two differ, the stricter one applies. Codes not in the skill's own table are defined here. Laws and standards are starting points for searching and risks for legal to confirm, never findings of violation.
 
 ## Scope
-Hotel and rental booking apps, apps of a hotel or resort for its guests, attraction and event ticket apps, tour and activity booking, trip planners, and the parts of transport apps where a ticket for a trip is bought and used. Not covered: ride-hailing, local transport, fleet operation. Basket, card payment, discount codes and subscriptions: read `xnm-ecommerce-pack` as well (groups CART, CHK, SUB) and do not repeat its findings here.
+Hotel and rental booking apps, apps of a hotel or resort for its guests, attraction and event ticket apps, tour and activity booking, trip planners, and the parts of transport apps where a ticket for a trip is bought and used. Not covered: rides, local transport and fleet operation (`xnm-mobility-pack`), homes to live in (`xnm-property-pack`). Basket, card payment, discount codes and subscriptions: read `xnm-ecommerce-pack` as well (groups CART, CHK, SUB) and do not repeat its findings here.
 
 ## Inputs to ask for
 - What is sold (stay, tour, timed entry, event, transport, package) and who the traveller's contract is with.

@@ -1,7 +1,7 @@
 {
   "name": "xnm-product-design",
   "displayName": "XNM Design",
-  "description": "XNM Design: Skills for the whole product design process, in any industry: research, strategy, business analysis, UX and interaction design, interface and visual design, design systems, product texts, specification, handover and review, with prototypes, work in Figma and checks in a browser. Say what you need in your own words and the fitting skill is chosen. Knowledge of fintech, e-commerce, health, SaaS, robotics, privacy and legal risks is included and used only when the request calls for it.",
+  "description": "XNM Design: Skills for the whole product design process, in any industry: research, strategy, business analysis, UX and interaction design, interface and visual design, design systems, product texts, specification, handover and review, with prototypes, work in Figma and checks in a browser. Say what you need in your own words and the fitting skill is chosen. Knows fintech, e-commerce, health, SaaS, travel, mobility, property, smart homes, robotics, privacy and law, used only when needed.",
   "author": {
     "name": "xuannm",
     "url": "https://github.com/xuannm"
@@ -32,6 +32,10 @@
     "ecommerce",
     "health",
     "saas",
+    "travel",
+    "mobility",
+    "property",
+    "smart-home",
     "robotics",
     "privacy"
   ]

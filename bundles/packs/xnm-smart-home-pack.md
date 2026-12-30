@@ -1,6 +1,6 @@
 # xnm-smart-home-pack
 
-> Smart home industry pack: what connected devices in a home (light, heating, locks, cameras, alarms, energy, automations, shared access) add to each general skill. Design checks only, no product safety approval. Loaded on top of a general skill when the request says --smart-home. Not for finding or renting a home or running a building (use xnm-property-pack). Not a skill to run alone.
+> Smart home industry pack: what connected devices in a home (light, heating, locks, cameras, alarms, energy, automations, shared access) add to each general skill. Design checks only, no product safety approval. Loaded on top of a general skill when the request says --smart-home. Not for finding or renting a home or running a building (use xnm-property-pack), nor for robots that move (use xnm-robotics-pack). Not a skill to run alone.
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -273,7 +273,7 @@ Level 4: danger is not told or shown wrongly, a door state is false, somebody ca
 Additions for smart home products (apps, panels and voice for light, heating, locks, cameras, alarms, energy and automations in a home). Apply them on top of the skill; where the two differ, the stricter one applies. A bare code is the skill's own check in this field's wording; a code with the tag `SMH-` is the pack's own check and adds to the skill. Laws and standards are starting points for searching and risks for legal to confirm, never findings of violation.
 
 ## Scope
-Apps, panels and voice for devices in the home: light, heating and cooling, blinds, plugs and appliances, locks and doorbells, cameras, alarms and sensors, energy (solar, battery, charging point), and the platforms that join them. Not covered: robots that move through the home, medical devices (`xnm-health-pack`), and the building around the flat (`xnm-property-pack`). If the devices belong to a landlord or a building, take both packs.
+Apps, panels and voice for devices in the home: light, heating and cooling, blinds, plugs and appliances, locks and doorbells, cameras, alarms and sensors, energy (solar, battery, charging point), and the platforms that join them. Not covered: robots that move through the home (`xnm-robotics-pack`; take both when a robot is part of a scene, a rule or the shared access), medical devices (`xnm-health-pack`), and the building around the flat (`xnm-property-pack`). If the devices belong to a landlord or a building, take both packs.
 
 ## Inputs to ask for
 - List of device types with the worst thing each can do when it acts wrongly, late, or not at all.

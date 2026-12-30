@@ -1,6 +1,6 @@
 # xnm-property-pack
 
-> Property industry pack: what finding, buying, selling and renting a home, and living in a managed building (charges, repairs, visitors, access) add to each general skill. Loaded on top of a general skill when the request says --property. Not for hotels and holiday stays, nor for controlling devices in a home (use xnm-smart-home-pack). Not a skill to run alone.
+> Property industry pack: what finding, buying, selling and renting a home, and living in a managed building (charges, repairs, visitors, access) add to each general skill. Loaded on top of a general skill when the request says --property. Not for hotels and holiday stays (use xnm-travel-pack), nor for controlling devices in a home (use xnm-smart-home-pack). Not a skill to run alone.
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -280,7 +280,7 @@ Level 4: somebody can be locked in or out, a hazard report can get lost, money c
 Additions for property products (listing portals, buying and renting, agents' and landlords' tools, resident and building apps). Apply them on top of the skill; where the two differ, the stricter one applies. A bare code is the skill's own check in this field's wording; a code with the tag `PROP-` is the pack's own check and adds to the skill. Laws and standards are starting points for searching and risks for legal to confirm, never findings of violation.
 
 ## Scope
-Apps and portals for buying, selling and renting homes; agents' and landlords' tools; resident apps for charges, repairs, visitors, deliveries, shared facilities and notices. Not covered: hotels and holiday stays, construction planning, the loan itself (`xnm-fintech-pack`), and the control of devices inside a home (`xnm-smart-home-pack`). A resident app that opens a door or runs the heating takes both packs.
+Apps and portals for buying, selling and renting homes; agents' and landlords' tools; resident apps for charges, repairs, visitors, deliveries, shared facilities and notices. Not covered: hotels and holiday stays (`xnm-travel-pack`), construction planning, the loan itself (`xnm-fintech-pack`), and the control of devices inside a home (`xnm-smart-home-pack`). A resident app that opens a door or runs the heating takes both packs.
 
 ## Inputs to ask for
 - Which side pays for the product (seller, landlord, building manager, resident), and where that conflicts with the person on the screen.

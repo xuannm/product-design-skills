@@ -17,7 +17,7 @@ One set of names, IDs, levels and table layouts, so that the output of one skill
 | Business rule | `BR-<AREA>-<nn>` | `BR-RFD-03` | Kept in the rule catalogue of `xnm-business-rules-decision-model`. `BR-` always means a rule, never a requirement |
 | Non-functional requirement | `NFR-<FEATURE>-<nnn>` | `NFR-SRCH-001` | |
 | Check of a skill | `<GROUP>-<nn>` | `ACT-01` | A group belongs to one skill only (checked) |
-| Check of a pack | `<TAG>-<GROUP>-<nn>` | `FIN-PAY-01` | Tags: `SAAS`, `FIN`, `ECOM`, `HLTH`, `TRVL`, `PRV`, `LGL` (checked) |
+| Check of a pack | `<TAG>-<GROUP>-<nn>` | `FIN-PAY-01` | Tags: `SAAS`, `FIN`, `ECOM`, `HLTH`, `TRVL`, `MOB`, `PROP`, `SMH`, `ROBO`, `PRV`, `LGL` (checked) |
 | Finding | a running number within one report | `#7` | Becomes `id` when published |
 | Study | `Q`, `I`, `T`, `S`, `P` and a number; `SES-<nn>` | `Q1`, `I3`, `P01` | Research question, interview question, task, screener question, participant, session |
 | Research | `EV-`, `IN-`, `ND-`, `OP-`, `PR-`, `HY-`, `VA-` and a number | `EV-001`, `IN-07` | Evidence, insight, need, opportunity, principle, hypothesis, validation or prediction |

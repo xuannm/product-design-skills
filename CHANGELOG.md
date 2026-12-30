@@ -4,7 +4,15 @@ Versions have three numbers: the last for corrections, the middle when something
 
 ## Not released yet
 
-- **Robotics:** the new pack `xnm-robotics-pack` (`--robotics`) adds what robots change for apps, consoles, remote control and signals to people nearby: stop and control, delay and lost connection, several robots for one person, people beside the machine. Nine kinds, each with its own file: home, companion, warehouse, public places, industrial, medical and care, drones, outdoors, humanoid. It is a design aid, not a safety assessment.
+Five new packs for fields of industry. Each is used on top of a general skill when the request belongs to its field, or with its flag.
+
+- **Travel and hospitality:** `xnm-travel-pack` (`--travel`) for stays, tours, tickets and packages: the full price from the first list on, cancellation with its last moment, changes for one person of a group, arrival without a connection.
+- **Mobility and delivery:** `xnm-mobility-pack` (`--mobility`) for ride booking, driver and courier apps, parcel and food delivery, and dispatch.
+- **Property:** `xnm-property-pack` (`--property`) for finding, buying and renting a home and for living in a managed building.
+- **Smart home:** `xnm-smart-home-pack` (`--smart-home`) for connected devices, automations and shared access in a home.
+- **Robotics:** `xnm-robotics-pack` (`--robotics`) for what robots change in apps, consoles, remote control and signals to people nearby: stop and control, delay and lost connection, several robots for one person, people beside the machine. Nine kinds, each with its own file: home, companion, warehouse, public places, industrial, medical and care, drones, outdoors, humanoid. It is a design aid, not a safety assessment.
+- **Where two fields touch:** the [page on packs](docs/industry-packs.md) says which pack leads, for example when a robot brings a parcel or a resident app opens the door.
+
 ## 1.3.0 (2026-12-30)
 
 `xnm` leads like an expert: it asks until the brief is clear, advises the way, and goes step by step. All skills keep their names.

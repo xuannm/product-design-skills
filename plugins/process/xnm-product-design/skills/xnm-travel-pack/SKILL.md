@@ -1,6 +1,6 @@
 ---
 name: xnm-travel-pack
-description: "Travel and hospitality industry pack: what hotels, holiday rentals, tours, attraction and event tickets, and trips of families and groups add to each general skill. Loaded on top of a general skill when the request says --travel or --hospitality. Not a skill to run alone. Not for ride-hailing or local transport; basket and card payment stand in xnm-ecommerce-pack."
+description: "Travel and hospitality industry pack: what hotels, holiday rentals, tours, attraction and event tickets, and trips of families and groups add to each general skill. Loaded on top of a general skill when the request says --travel or --hospitality. Not a skill to run alone. Not for rides and delivery (use xnm-mobility-pack), homes to live in (use xnm-property-pack), nor basket and card payment (use xnm-ecommerce-pack)."
 user-invocable: false
 ---
 

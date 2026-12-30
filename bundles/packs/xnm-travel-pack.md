@@ -1,6 +1,6 @@
 # xnm-travel-pack
 
-> Travel and hospitality industry pack: what hotels, holiday rentals, tours, attraction and event tickets, and trips of families and groups add to each general skill. Loaded on top of a general skill when the request says --travel or --hospitality. Not a skill to run alone. Not for ride-hailing or local transport; basket and card payment stand in xnm-ecommerce-pack.
+> Travel and hospitality industry pack: what hotels, holiday rentals, tours, attraction and event tickets, and trips of families and groups add to each general skill. Loaded on top of a general skill when the request says --travel or --hospitality. Not a skill to run alone. Not for rides and delivery (use xnm-mobility-pack), homes to live in (use xnm-property-pack), nor basket and card payment (use xnm-ecommerce-pack).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -54,7 +54,7 @@ Legal points are risks for legal and compliance to confirm. Look up every law, d
 
 # Domain brief: travel pack
 
-This file is the pack's fallback. A general skill that has no file of its own in this pack (for example an interview guide, a roadmap, an ideation session, an information architecture) reads this brief and applies it. Scope: finding, booking, changing and using a stay, a tour, an attraction or event ticket, a package, or a transport ticket bought for a trip. Ride-hailing, local transport and fleet work are outside it.
+This file is the pack's fallback. A general skill that has no file of its own in this pack (for example an interview guide, a roadmap, an ideation session, an information architecture) reads this brief and applies it. Scope: finding, booking, changing and using a stay, a tour, an attraction or event ticket, a package, or a transport ticket bought for a trip. Rides, local transport and fleet work belong to `xnm-mobility-pack`.
 
 ## People and roles
 Often several people in one booking: the one who searches, the one who decides, the one who pays, those who travel. Solo and business traveller, couple, family with children, group organiser, older traveller, traveller with a disability, traveller from another country, last-minute guest, person who books for somebody else. On the other side: front desk, reservations, housekeeping, host of a rental, guide, gate staff, support agent.
@@ -279,7 +279,7 @@ A problem that can leave somebody without a bed, entry or transport, that makes 
 Additions for travel and hospitality products (hotels and holiday rentals, tours and attractions, event and venue tickets, packages, transport tickets bought for a trip). Apply them on top of the skill; where the two differ, the stricter one applies. Codes not in the skill's own table are defined here. Laws and standards are starting points for searching and risks for legal to confirm, never findings of violation.
 
 ## Scope
-Hotel and rental booking apps, apps of a hotel or resort for its guests, attraction and event ticket apps, tour and activity booking, trip planners, and the parts of transport apps where a ticket for a trip is bought and used. Not covered: ride-hailing, local transport, fleet operation. Basket, card payment, discount codes and subscriptions: read `xnm-ecommerce-pack` as well (groups CART, CHK, SUB) and do not repeat its findings here.
+Hotel and rental booking apps, apps of a hotel or resort for its guests, attraction and event ticket apps, tour and activity booking, trip planners, and the parts of transport apps where a ticket for a trip is bought and used. Not covered: rides, local transport and fleet operation (`xnm-mobility-pack`), homes to live in (`xnm-property-pack`). Basket, card payment, discount codes and subscriptions: read `xnm-ecommerce-pack` as well (groups CART, CHK, SUB) and do not repeat its findings here.
 
 ## Inputs to ask for
 - What is sold (stay, tour, timed entry, event, transport, package) and who the traveller's contract is with.
@@ -751,7 +751,7 @@ If the surface is open and changes the answer, ask for it together with the kind
 - Design changing or cancelling part of a booking: `xnm-interaction-flow-design`, with the rules in `xnm-business-rules-decision-model`.
 
 ## Border
-A pure shop, its basket and its card payment belong to `xnm-ecommerce-pack`. Ride-hailing, local transport and fleet work are outside this pack. Medical travel also takes `xnm-health-pack`.
+A pure shop, its basket and its card payment belong to `xnm-ecommerce-pack`. Rides, local transport and fleet work belong to `xnm-mobility-pack`, a home rented to live in to `xnm-property-pack`. A robot that serves guests: `xnm-robotics-pack` for the machine. Door locks and room controls of the guest: `xnm-smart-home-pack` as well. Medical travel also takes `xnm-health-pack`.
 
 ---
 
