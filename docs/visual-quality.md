@@ -48,6 +48,8 @@ Each finding says where, what is seen, what it does to the person here, what to 
 
 Your own direction, patterns, exceptions, gates and weights can stand in a workbook: [empty](../templates/visual-review/Visual-Review-Config.xlsx) · [example](../templates/visual-review/Visual-Review-Config.example.xlsx) · [how to fill it in](../templates/visual-review/README.md). It is optional.
 
+A review that asks for more than the look goes on from the faults to what causes them: two or three possible causes, what speaks for each, how sure it is, how to check it cheaply, and a change at the cause. A thorough one also looks several times with different questions, tries to refute its own findings, and gives the strongest case for the design before it argues against it. Say "thorough", or ask why something does not work. All of it is one assistant's reading; several looks are not several experts.
+
 ## Who does what
 | Question | Skill |
 | --- | --- |
@@ -56,6 +58,7 @@ Your own direction, patterns, exceptions, gates and weights can stand in a workb
 | Letters and colours | `xnm-typography-system`, `xnm-color-system` |
 | Does it open, is anything cut, unreadable, out of line | `xnm-browser-check` |
 | Is it good, is it ours | `xnm-visual-design-review` |
+| What causes several faults, is the direction right | `xnm-review-orchestrator` |
 | All of it in rounds | `xnm-design-workflows`, WF-11 |
 
 ## What a machine can say, and what not

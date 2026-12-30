@@ -20,7 +20,7 @@ This skill carries no industry knowledge. Read the industry or topic from the re
 - Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not be judged.
 
 ## Required conditions
-- Publish only findings the user has **approved**. If not yet approved, present the list as a numbered table and ask: accept all / choose by number / drop by number. Record the reason for rejected items, to improve the rules.
+- Publish only findings the user has **approved**. If not yet approved, present the list as a numbered table and ask: accept all / choose by number / drop by number. Record the reason for rejected items: it improves the rules, and the next review does not raise the item again without something new.
 - Ask for the destination (one or several): Figma, Excel, Jira CSV, summary.
 - Before every write to Figma: state the file, the page and the number of nodes to be added; wait for consent.
 
@@ -41,6 +41,8 @@ Convert every finding to the published level before merging or publishing. When 
 
 `verification` says whether the finding is established; `status` is the reviewer's decision. They are separate: a finding can be Accepted and still To verify, in which case it is published as an item to check, with who checks it and how, and is not counted among the confirmed defects.
 
+If the review named causes, publish them as a list of their own, each with the numbers of its findings; every finding keeps its row. In a tracker, one ticket per cause with its findings linked is usually easier to plan than one per finding: offer it.
+
 ## Destination 1 – Figma
 Load the Figma writing guidance before every write call.
 - **Way A (preferred): an annotation attached to the node**, if the file's Plugin API supports annotations: content `[<severity>] <rule_code> – <title>` + the proposed fix. Never change the node's design properties. Setting annotations replaces the whole list of the layer: read it first and keep what is there. Groups and sections hold none: use the nearest layer and name the group in the text. To take one back, set the earlier list again.
@@ -59,7 +61,7 @@ Critical and Major only (unless the user wants Minor too). Columns: `Summary, De
 If a Jira/Linear connection exists, ask whether to create the issues directly instead of a CSV.
 
 ## Destination 4 – Stakeholder summary
-5–8 lines: scope, defect counts by level, the 3 biggest risks (safety, lock-out and legal first), the decisions needed, a comparison with the previous audit if an older file exists. No obscure internal jargon.
+5–8 lines: scope, what lies behind most of it and what to change there (if the review named causes), defect counts by level, the 3 biggest risks (safety, lock-out and legal first), the decisions needed, a comparison with the previous audit if an older file exists. No obscure internal jargon.
 
 ## Learning loop
 After each publication, update (or create) the file `audit-feedback.xlsx`: rule, number of rejections, reasons. If a rule is rejected > 30% of the time over several runs, propose adjusting its threshold or its description in the matching skill.

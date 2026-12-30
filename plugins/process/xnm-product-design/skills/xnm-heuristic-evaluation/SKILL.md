@@ -45,6 +45,9 @@ For software people work in, look at each screen with `questions.md` in the refe
 ### D. Industry heuristics
 An industry pack can add its own set (codes D1, D2, …) and its own check questions for set A. Use them together with A to C.
 
+### E. Laws and principles
+To explain why something seen is a problem: `references/principles.md` holds well-known laws (Fitts, Hick, Jakob, Gestalt, peak and end) and principles from books (Krug, Norman, Weinschenk, Lidwell, Rams), each with what to look for, when it stops being true and how it is misused. Look there after a problem was seen, not before, and name the principle beside the heuristic code. It is no list to go through, and a principle alone is no finding.
+
 ## Severity scale (Nielsen 0–4)
 0 not a problem · 1 cosmetic · 2 minor · 3 major (high priority) · 4 catastrophe (must fix before release). Derived from 3 factors: frequency, impact when it occurs, persistence.
 
@@ -64,8 +67,9 @@ Convert every finding to the published level before merging or publishing. When 
 1. Fix the scope, the users, the context of use, and two or three typical tasks to walk through. A problem is a problem for someone doing something: without users and tasks the evaluation produces opinions.
 2. Go through each screen (`get_screenshot`, `get_metadata`) in two passes: pass 1 by task, following the flow as a user would; pass 2 by heuristic, screen by screen.
 3. Write each finding as described under "Writing a finding", and rate it with the scale above.
-4. Go back over the list: merge duplicates, drop anything that is taste, and move violations of measurable rules (contrast, target size, missing translation) to the matching audit skill.
-5. With several evaluators (three to five find far more than one): each works alone first, then merge, de-duplicate, take the median level but keep each evaluator's own level and reason beside it, and mark items seen by one person only. Where two evaluators differ by two levels or more, look at the evidence together before merging; a single well-argued Critical is not averaged away. The assistant can act as one evaluator; it does not replace several independent experts.
+4. Go back over the list: open the place of each level 3 and 4 again and try to refute it (is it there, would somebody meet it, is it meant, does the principle hold here?), merge duplicates, drop anything that is taste, and move violations of measurable rules (contrast, target size, missing translation) to the matching audit skill.
+5. With several evaluators (three to five find far more than one): each works alone first, then merge, de-duplicate, take the median level but keep each evaluator's own level and reason beside it, and mark items seen by one person only. Where two evaluators differ by two levels or more, look at the evidence together before merging; a single well-argued Critical is not averaged away. The assistant can act as one evaluator; it does not replace several independent experts. How it looks several times with different questions, and what it may claim then: `deep-review.md` in the references of `xnm-review-orchestrator`.
+6. When several findings look related, or somebody asks how to improve: `root-causes.md` in the same place.
 
 ## Writing a finding
 A finding has five parts: **where** (screen and element), **what the user meets** (observable, in the user's terms), **why it is a problem** (the heuristic, and the consequence for this user in this task), **how bad** (level, with frequency, impact and persistence), and **a direction for the fix**.
@@ -99,6 +103,7 @@ Summary by level: 4: <n> · 3: <n> · 2: <n> · 1: <n>
 ## Findings (sorted by level)
 | # | Code | Level | Where (screen, node-id or URL) | Problem | Evidence | Reason for the level | Proposed fix | Confidence | Evaluators who saw it |
 Code is the heuristic (N1 to N10, or a pack's code). Level is 0 to 4 here; "Level conversion" turns it into the published level.
+## What lies behind them (cause, findings, how sure, change at the cause), if several share one
 ## Most violated heuristics (bar chart)
 ## What works well (to keep)
 ## Recommended verification with real users

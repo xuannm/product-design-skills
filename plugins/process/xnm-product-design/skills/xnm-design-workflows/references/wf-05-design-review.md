@@ -17,7 +17,7 @@
 |---|---|---|---|---|---|---|
 | S1 | Settles what is reviewed, for which goal and stage, and what this material cannot show | `xnm-review-orchestrator`, its diagnosis | IN-1, IN-2 | R1 frame of the review | every screen has a name or number, and the limits of the material are listed | yes, two lines |
 | S2 | Runs the reviews that fit and merges them | `xnm-review-orchestrator` | IN-1, IN-2, IN-3, IN-4, IN-5, R1 | R2 findings in one table | all levels are on one scale, no problem is listed twice, and skipped reviews are named | yes, its quick mode |
-| S3 | Opens each critical and major finding again at the place it names | no skill: compare the finding with the screen; `xnm-browser-check` measures it when the page can be opened | IN-1, R2 | R3 checked findings | each has a place, evidence another person can see, and its effect on the user; the others are marked "to verify" | critical ones |
+| S3 | Opens each critical and major finding again at the place it names | no skill: compare the finding with the screen; `xnm-browser-check` measures it when the page can be opened | IN-1, R2 | R3 checked findings | each has a place, evidence another person can see, and its effect on the user; what did not stand is dropped; the others are marked "to verify" | critical ones |
 | S4 | Decides what to fix first. Only if there is more than can be fixed now | `xnm-prioritization` | IN-2, R3 | R4 list of actions in order | every action names its finding, a concrete change and who can make it, and no critical finding is lost in the order | the first three |
 | S5 | Puts the accepted findings where the team works. Only if asked for | `xnm-review-publisher` | R3, R4 | R5 comments, tracker or tickets | the user has approved the findings and the place before anything was written | no |
 
@@ -28,8 +28,10 @@
 | A yes or no is wanted, such as "can this go to the developers?" | Answer in the first line with the findings that must be closed first. A person gives the approval |
 | A finding goes against a decision on record | Quote the decision. Reopen it only with new evidence |
 | The project keeps research | Say after the findings what the main choices rest on: evidence, a conflict or an assumption. An assumption is no finding |
-| An earlier review exists | Say what is fixed, what remains and what is new. Old findings keep their numbers; new ones go on from the last |
+| An earlier review exists | Say what is fixed, what remains and what is new. Old findings keep their numbers; new ones go on from the last. What was rejected with a reason is not raised again without something new |
 | Reviews disagree about the same point | Keep the higher level and give both reasons. If only users can settle it, it goes to WF-06 |
+| Many findings, or one that came back after a repair | S2 also names what lies behind them, with rival causes and how sure, and S4 puts changes at the cause first |
+| The question is whether this is the right solution at all | S2 with its deep review: what the design trades, the strongest case for it, keep, change one part or think again |
 | The fixes come back | Repeat S2 and S3 for the changed screens and those they lead to |
 
 ## When something is missing

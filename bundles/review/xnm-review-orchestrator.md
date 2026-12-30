@@ -1,6 +1,6 @@
 # xnm-review-orchestrator
 
-> Route and run a design review: choose the review skills that fit, run them, merge the findings into one report. Use when asked to review a design and no single review skill is named. Not for work outside review (use xnm), research conclusions (use xnm-research-review) or for sending approved findings to the team (use xnm-review-publisher).
+> Route and run a design review: choose the review skills that fit, run them, merge the findings into one report, find what causes them and what to improve. Use when asked to review a design and no single review skill is named, or why a design does not work. Not for work outside review (use xnm), research conclusions (use xnm-research-review) or for sending approved findings to the team (use xnm-review-publisher).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -8,7 +8,7 @@
 
 # Review Orchestrator
 
-Use when the user speaks in general terms: "review this design", "run an audit", "check before handover", "run the process", or sends a Figma link without saying what is needed. This skill checks nothing itself; it chooses and calls the specialist skills, then merges the results. Choose among the installed skills by their descriptions; a chain step whose skill is not installed is skipped and reported as skipped. A request that names one aspect goes straight to the skill for that aspect. Work outside review goes to `xnm`; a request that came from there is not sent back.
+Use when the user speaks in general terms: "review this design", "run an audit", "check before handover", "run the process", or sends a Figma link without saying what is needed. This skill checks nothing itself; it chooses and calls the specialist skills, then merges the results, leads them back to their causes and says what to improve. Choose among the installed skills by their descriptions; a chain step whose skill is not installed is skipped and reported as skipped. A request that names one aspect goes straight to the skill for that aspect. Work outside review goes to `xnm`; a request that came from there is not sent back.
 
 ## Industry
 This skill carries no industry knowledge. Read the industry or topic from the request (`--fintech`, `--privacy`, `Industry: health`, or the product described; several may be named). For each, find the pack skill `xnm-<industry>-pack`, or a pack file the user attached, and read its `references/xnm-review-orchestrator.md`; if the pack has no such file, read its `references/domain-brief.md`. Apply the pack on top of this skill: the stricter rule wins and each problem is reported once. Name the packs applied in the report. With no pack, run as written, say so, and list what a specialist should still check. Ask once if the industry is unclear and would change the result. The pack's file for this skill lists the industry's channels and its own audit and topic skills; pass the industry to every skill you run.
@@ -32,7 +32,7 @@ Work these out from the material and the request, and state in one line what you
 3. **Inputs available**: Figma links with node-ids (UX / UI), translation Excel, Word specs, use cases, test/analytics data, brand or client guideline.
 4. **Goal**: find release blockers · full review · compare options · prepare a critique · check one specific area.
 5. **Markets and languages** (affects RTL and the law that applies).
-6. **Depth**: quick (one pass, at most three skills) · standard · deep (every relevant chain step). Taken from `--quick`, `--deep` or the user's words; standard when nothing is said.
+6. **Depth**: quick (one pass, at most three skills) · standard · deep (every relevant chain step, several separate looks, causes and the direction itself: `references/deep-review.md`). Taken from `--quick`, `--deep` or the user's words, such as "thorough", "what is really wrong here"; standard when nothing is said.
 
 ## Step 2 – Choose the chain of skills
 ### By stage
@@ -82,6 +82,7 @@ An industry pack adds the industry's own channel audit and topic skills; when a 
 - Run each skill in order; independent skills may run in parallel where the environment supports it (for example xnm-design-system-lint and xnm-ui-pixel-qa).
 - Bring every finding into the standard format of `xnm-review-publisher` (`id, rule_code, severity, screen_id, node_id, file_key, title, evidence, suggestion, confidence, verification, status`).
 - Write nothing to Figma until the user approves.
+- **Try to refute before you report.** Open the place again for every critical finding (standard and deep: every major one too) and ask: is it there, would somebody meet it, is it meant, is it taken care of elsewhere? Drop, lower or narrow what does not stand. A risk to safety, money, data or access that cannot be proved becomes "to verify", never dropped. Deep: all of `references/deep-review.md`.
 
 ## Level conversion
 Skills write levels in three ways. They are one scale:
@@ -97,26 +98,188 @@ Convert every finding to the published level before merging or publishing. When 
 
 ## Step 4 – Merge and report
 1. Convert every level with the table under "Level conversion", then de-duplicate across skills (same node + same nature → keep the highest published level, list the related codes).
-2. Order: safety → legal/compliance → task blockers → quality → cosmetics.
-3. Clearly separate **Measured** / **Inferred** / **To verify**.
-4. A one-page report for managers + an appendix per skill. If an earlier run is in the project, add a **comparison**: new defects, fixed, remaining.
-5. Save a run summary in the project's notes (for example `runs/<date>-<feature>.md`): scope, skills run, defects by level, the designer's decisions, rules rejected.
+2. **Look for what lies behind them** (standard and deep). Where several findings may have one cause, or one came back after a repair: `references/root-causes.md`. Two or three possible causes from different layers, what speaks for and against, how sure, the cheapest check, then the change at the cause. The findings keep their rows. No common cause: say nothing about it. Quick: one sentence, if a cause is plain to see.
+3. Order: safety → legal/compliance → task blockers → quality → cosmetics.
+4. Clearly separate **Measured** / **Inferred** / **To verify**.
+5. A one-page report for managers + an appendix per skill. If an earlier review is in the project, give each of its findings a state: fixed, remains, moved, rejected, accepted for now, not seen. **What was rejected with a reason is not raised again** unless the reason no longer holds, there is new evidence or somebody can be harmed. Details: `references/deep-review.md`, part 5.
+6. Save a run summary where the project already keeps such notes or the run is scheduled, otherwise offer it (for example `runs/<date>-<feature>.md`): scope, skills run, each finding with number, cause, state, decision and its reason.
 
 ## Overall report template
 ```
 # Consolidated review – <feature> – <date>
 Channel · Industry · Stage · Market · Skills run: <list> · Skills skipped and why
 Summary: Critical <n> · Major <n> · Minor <n> · To verify <n>
-## 5 things to do now (safety and legal first)
+## The direction: keep · change one part · think again, and why (deep only)
+## What lies behind it (cause, layer, findings, for and against, how sure, cheapest check)
+## Improvements in order (safety and legal first; at most 5; change at the cause, what it resolves, quick repair)
 ## Findings by screen (standard table)
 ## What works well
 ## Against the previous run (if any)
-## To verify with real people / legal
+## Not judged, and to verify with real people / legal
 ## Proposed file convention improvements so the next run is more automatic
 ```
 
 ## When run on a schedule
 Standard mode, no questions; use the configuration saved in the project (file key, pages, channel, industry, market, guideline). Notify only when there is a new Critical or the defect count has risen since the last run.
+
+---
+
+## File: `references/deep-review.md`
+
+# A review that goes deep
+
+For `--deep`, "a thorough review", a costly or disputed decision, or a design that has been repaired several times. A quick review stays quick: it takes only "Try to refute it" for its critical findings.
+
+**Order:** frame → separate looks → refute → causes → direction → last time → report.
+
+## 1. Separate looks
+Two experts who review the same screens find different faults: in eleven studies any two of them agreed on 5 to 65 % of the problems. One look, however careful, is one sample. So look several times, each time as somebody else and with another question.
+
+| Look | As whom | Asks | With |
+|---|---|---|---|
+| **Task** | somebody who does this for the first time and wants to be done | Do I know what to do, see it, understand what happened? | `xnm-cognitive-walkthrough-goms` |
+| **Trouble** | somebody for whom it goes wrong: refused, interrupted, wrong entry, nothing there | What do I see now, what is lost, how do I get on? | `xnm-abnormal-case-finder` |
+| **Eye** | somebody who sees the picture for five seconds | What comes first, what belongs together, what is this? | `xnm-visual-design-review` |
+| **Everyday** | somebody who does it for the hundredth time, or in a hurry | What holds me up, what do I have to remember or repeat? | `xnm-heuristic-evaluation` |
+| **Left out** | somebody who reads badly, uses the keyboard, has little time, money or trust | What stops me, what is hidden from me? | `xnm-accessibility-review`, `xnm-persuasive-design-review` |
+
+Take three to five that fit the design and add the look of the industry pack. The chain of skills chosen in step 2 fills them; a look without its skill is done with its question alone.
+
+- **Write each list before beginning the next,** and do not read the earlier ones meanwhile. Begin each look at the picture again, not at the notes.
+- Where sessions with an empty context can be started and the user has agreed to the cost, give each look its own, with the material and its question, without the findings of the others and without what the user hopes for. How: `second-reading.md` in the references of `xnm-research-review`.
+- Then merge. Note at each finding which looks saw it. Something seen by one look only is not weaker for it; go back to the place and see.
+
+**Say what it was.** Several looks in one conversation are one reviewer with several questions, and several sessions of one model share their blind spots. Neither is "reviewed by five experts". Write: "looked at in four passes by one assistant".
+
+## 2. Try to refute it
+Take every critical and major finding, and each one whose repair is costly. **Go back to the material**, not to your own text: reading one's own reasons again mostly confirms them, and an assistant that corrects itself without looking anything up does not reliably get better.
+
+| Question | If not |
+|---|---|
+| Is it really there, at this place, in this version? | drop it |
+| Would somebody meet it in a real task? Who? | lower it or drop it |
+| Is it a fault, or is it meant? Look for a reason in the brief, the users, the brand, a decision on record | drop it, or say what the choice costs (part 4) |
+| Does something else on the screen or in the flow already take care of it? | drop it or make it narrower |
+| Does the principle named hold here? (`principles.md` in the references of `xnm-heuristic-evaluation`) | another reason, or none: then it is taste |
+| Is the repair better than what is there, also for the others who use it? | keep the finding, change the proposal |
+
+Each finding ends as **stands**, **narrower**, **lower**, **to verify** or **dropped**. A risk to safety, health, money, data or access is not dropped because proof is missing: it becomes "to verify", with who can tell. What was really seen is not dropped because it is unwelcome.
+
+Then ask the other way round: **what did no look see?** Screens nobody opened, states nobody drew, users nobody thought of. These go under "not judged".
+
+In the report one line: "Of 24 points, 17 stood; 4 were dropped, 3 are to be verified." Name a dropped point only if the reader is likely to raise it.
+
+## 3. Causes
+`root-causes.md`. This is the main part of a deep review: the reader decides about causes, not about 17 rows.
+
+## 4. The direction, not only the faults
+A design can be free of faults and still be the wrong answer; and one with faults can be right at the core.
+
+1. **What does it trade?** Name one to three trades with both sides and who pays: "Everything on one page: quick for those who come back, much at once for those who come first." No trade in sight: look at what the opposite design would do better.
+2. **The strongest case for it.** Write in two or three sentences how its designer would defend it at their best, so that they would say "yes, that is why". Reasons on record go first; otherwise mark it as assumed. If you cannot, you have not understood it yet: ask before you judge.
+3. **Is there a direction that serves the goal better?** At most two, truly different in how the task is done, not in the look. For each: what gets better, what gets worse, what has to be true for it. No drawings and no redesign unless asked.
+4. **Verdict:** **keep the direction** and correct · **change one part** (which) · **think again** (why, and what first). Add what would change this verdict. To keep it is a full result; do not invent an alternative to have one.
+
+A decision on record is quoted, and opened again only with new evidence. "Think again" shortly before the release also says what can still go out and what the delay costs. Points of the direction are for a person to decide and get no level; only faults have levels.
+
+## 5. What happened last time
+Look for an earlier review: `runs/`, a tracker of `xnm-review-publisher`, a critique record, decisions (`DEC-`). None: go on without a word about it. Otherwise give each earlier finding one state:
+
+| State | When | In the report |
+|---|---|---|
+| **fixed** | looked at again at its place, the effect is gone | one line, all together |
+| **remains** | still there | keeps its number; say since when |
+| **moved** | gone here, but the same cause shows elsewhere | with the cause: the repair did not reach it |
+| **rejected** | somebody decided against it, with a reason | not raised again |
+| **accepted for now** | known, to be done later | one line with the date or condition |
+| **not seen** | not in the material this time | never "fixed" |
+
+New findings go on from the last number. **A rejected finding is raised again only** when its reason no longer holds, there is new evidence, or somebody can be harmed; then quote the earlier decision and say what is new. Rejected without a reason: ask once what it was, and write it down. When half of the "fixed" ones have "moved", repairs miss the cause: say that first.
+
+Keep the record where the project already keeps such notes, otherwise offer to: number, finding, cause, state, decision and reason, date, who. Nothing goes into a design file or a tracker without a yes.
+
+## The report
+Order: verdict on the direction in one or two sentences → what lies behind it → improvements in order → the findings table → what works and stays → last time → not judged. Leave out what is empty. The first half page has to be enough for the person who decides.
+
+**Sources:** how much evaluators differ: Morten Hertzum and Niels Ebbe Jacobsen, "The Evaluator Effect: A Chilling Fact About Usability Evaluation Methods", International Journal of Human-Computer Interaction 15 (2003). Self-correction without outside feedback: Jie Huang and others, "Large Language Models Cannot Self-Correct Reasoning Yet" (ICLR 2024), about reasoning tasks, carried over to reviews by us. The looks, the questions and the states are our own.
+
+---
+
+## File: `references/root-causes.md`
+
+# From what is seen to what causes it
+
+A list of twenty faults leads to twenty repairs. Often three or four causes stand behind them, and a repair on the surface lets the fault come back somewhere else. This page leads from the faults to the causes, and from there to improvements.
+
+**Use it** when several findings look related, a fault has come back after a repair, or somebody asks why something does not work or how to improve it. **Not** for a plain fault with a plain repair: a missing label needs a label. A finding without a common cause stays as it is; do not force it into a group.
+
+## 1. Symptoms first
+Take the findings that stood the second look (`deep-review.md`). Each is something seen at a place, with its effect on somebody. "The structure is confusing" is no symptom, it is already an explanation. Add what other sources show, if there are any: analytics, support tickets, tests, reviews.
+
+## 2. Look from several sides
+A symptom shows on the surface; its cause can lie on any layer. Go through the layers and note only those where something points to a cause.
+
+| Layer | The cause may lie here when | Look at |
+|---|---|---|
+| **Purpose and people** | screens serve two aims at once; nobody can say what comes first; the wording speaks to somebody else | goal, main users and task in the brief; what the business wants from this screen |
+| **Content and functions** | something people need to decide is missing; much is there that no task needs; one thing has two names | list of what the task needs against what is shown |
+| **Structure and flow** | people come at the wrong moment, go back, enter things twice; the order follows the database or the departments | the order of steps against the order in which people think; ways in and out |
+| **Arrangement and interaction** | the right things are there and in the right order, but are not found, not understood or pressed by mistake | position, grouping, signs that something can be operated, feedback, states |
+| **Look and words** | the arrangement is right, but the eye goes elsewhere or the text is not understood | size, contrast, distances, wording |
+| **System and technology** | the same fault on many screens; a state that the service does not report; a part that lacks a variant | components, tokens, data and answers of the service, limits on record |
+| **Organisation** | breaks where one team's area ends; a step only a rule or a department needs; the fault comes back | who owns which part, rules, how changes get in |
+
+The first five follow Garrett's five planes: what is decided on a lower one limits all above it. So a fault of the look can be made by the purpose, and no colour repairs it. But do not look for the deepest layer on principle: many causes do lie on the surface.
+
+## 3. Rival causes
+For each large problem write down **two or three possible causes from different layers** before choosing one. Then for each:
+- **What speaks for it, what against it?** A sign that fits all of them decides nothing. Look for the sign that fits only one.
+- **What else would have to be seen if it were true?** Look there. If the component is the cause, the fault shows wherever the component stands; if it does not, the component is not the cause.
+- **If it were gone, would the symptom be gone?** If only partly, there is a second cause: name both.
+
+Asking "why" again and again is a good way to get deeper, but it follows one line, ends where the person asking wants it to, and finds one cause where there are several. Use it inside a rival cause, not instead of rivals. Stop at the point where somebody in this project can change something. "The company does not care about users" is no cause to work with.
+
+A principle can explain the step from cause to symptom (`principles.md` in the references of `xnm-heuristic-evaluation`). It does not prove that the cause is there.
+
+## 4. How sure
+| Word | Means |
+|---|---|
+| **confirmed** | seen directly: in the file, the component, the specification, the data, a test, or said by those who decided it |
+| **likely** | explains the symptoms better than its rivals, and a sign that it predicts was found |
+| **guess** | fits, but so do others, or nothing was looked up |
+
+Pictures alone rarely give more than "likely", and for purpose, technology and organisation rarely more than "guess". That is no reason to be silent: name **the cheapest check** that would tell the rivals apart, such as one question to the developer, one look at the component, one number from analytics, five people with one task. If the project keeps research, look there first. A question the user can answer in one sentence is asked, not guessed at.
+
+## 5. Improve at the cause
+For each cause:
+- **the change**, at the layer of the cause, concrete enough to begin with;
+- **what it resolves**: the numbers of the findings, and those that remain;
+- **what it costs and what it could break**, and for whom;
+- **a quick repair**, if the cause cannot be changed now, called that, with what stays unresolved.
+
+**What first:** harm, loss and blocked tasks at once, by a quick repair if need be. Then the cause that resolves most for people in the main task at a bearable cost. A large change that rests on a guess gets its check first. For a long list: `xnm-prioritization`.
+
+## Example (invented)
+A booking page for a hairdresser. Findings: #2 people choose a time and learn only then that their stylist is away; #5 "Any stylist" stands below the fold; #7 three different error texts for "not available"; #9 the back button loses the service chosen.
+
+| Possible cause | Layer | For | Against | How sure |
+|---|---|---|---|---|
+| The order asks for the time before the stylist | Structure | #2, #9: people have to go back to change the stylist | does not explain #7 | likely |
+| The service gives free times without the stylist | System | #2, #7: three places find out late and each says it its own way | – | guess. Ask the developer: does the answer hold the stylist? |
+| The choice of stylist is easy to miss | Arrangement | #5 | those who found it also met #2 | explains #5 only |
+
+**Improvement:** ask for service and stylist first, then show only times that are really free. Resolves #2 and #5; #9 is met less often but stays a fault of its own. Whether it also resolves #7 depends on the answer of the developer. **Quick repair for this week:** name the stylist who is away above the times.
+
+## In the report
+```
+## What lies behind it
+| Cause | Layer | Findings | For · against | Rival causes | How sure | Cheapest check |
+## Improvements, in order
+| # | Change at the cause | Resolves | Remains | Costs, could break | Quick repair |
+```
+Causes get letters (A, B, C); findings keep their numbers and their rows in the findings table. A short answer needs two or three sentences: this lies behind most of it, this shows it, this I would change first, this I would check before.
+
+**Sources:** the five planes: Jesse James Garrett, *The Elements of User Experience* (2nd edition 2010); the layers "system" and "organisation" are added. Limits of asking "why" five times: Alan J. Card, "The problem with '5 whys'", BMJ Quality & Safety 26 (2017), written about health care. Rival explanations and looking for what speaks against them: Richards J. Heuer, *Psychology of Intelligence Analysis* (1999). In a test the full method showed mixed results against bias (Dhami, Belton and Mandel, Applied Cognitive Psychology, 2019), so only its questions are used here, without scores.
 
 ---
 

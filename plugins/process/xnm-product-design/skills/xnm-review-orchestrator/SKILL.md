@@ -1,11 +1,11 @@
 ---
 name: xnm-review-orchestrator
-description: "Route and run a design review: choose the review skills that fit, run them, merge the findings into one report. Use when asked to review a design and no single review skill is named. Not for work outside review (use xnm), research conclusions (use xnm-research-review) or for sending approved findings to the team (use xnm-review-publisher)."
+description: "Route and run a design review: choose the review skills that fit, run them, merge the findings into one report, find what causes them and what to improve. Use when asked to review a design and no single review skill is named, or why a design does not work. Not for work outside review (use xnm), research conclusions (use xnm-research-review) or for sending approved findings to the team (use xnm-review-publisher)."
 ---
 
 # Review Orchestrator
 
-Use when the user speaks in general terms: "review this design", "run an audit", "check before handover", "run the process", or sends a Figma link without saying what is needed. This skill checks nothing itself; it chooses and calls the specialist skills, then merges the results. Choose among the installed skills by their descriptions; a chain step whose skill is not installed is skipped and reported as skipped. A request that names one aspect goes straight to the skill for that aspect. Work outside review goes to `xnm`; a request that came from there is not sent back.
+Use when the user speaks in general terms: "review this design", "run an audit", "check before handover", "run the process", or sends a Figma link without saying what is needed. This skill checks nothing itself; it chooses and calls the specialist skills, then merges the results, leads them back to their causes and says what to improve. Choose among the installed skills by their descriptions; a chain step whose skill is not installed is skipped and reported as skipped. A request that names one aspect goes straight to the skill for that aspect. Work outside review goes to `xnm`; a request that came from there is not sent back.
 
 ## Industry
 This skill carries no industry knowledge. Read the industry or topic from the request (`--fintech`, `--privacy`, `Industry: health`, or the product described; several may be named). For each, find the pack skill `xnm-<industry>-pack`, or a pack file the user attached, and read its `references/xnm-review-orchestrator.md`; if the pack has no such file, read its `references/domain-brief.md`. Apply the pack on top of this skill: the stricter rule wins and each problem is reported once. Name the packs applied in the report. With no pack, run as written, say so, and list what a specialist should still check. Ask once if the industry is unclear and would change the result. The pack's file for this skill lists the industry's channels and its own audit and topic skills; pass the industry to every skill you run.
@@ -29,7 +29,7 @@ Work these out from the material and the request, and state in one line what you
 3. **Inputs available**: Figma links with node-ids (UX / UI), translation Excel, Word specs, use cases, test/analytics data, brand or client guideline.
 4. **Goal**: find release blockers · full review · compare options · prepare a critique · check one specific area.
 5. **Markets and languages** (affects RTL and the law that applies).
-6. **Depth**: quick (one pass, at most three skills) · standard · deep (every relevant chain step). Taken from `--quick`, `--deep` or the user's words; standard when nothing is said.
+6. **Depth**: quick (one pass, at most three skills) · standard · deep (every relevant chain step, several separate looks, causes and the direction itself: `references/deep-review.md`). Taken from `--quick`, `--deep` or the user's words, such as "thorough", "what is really wrong here"; standard when nothing is said.
 
 ## Step 2 – Choose the chain of skills
 ### By stage
@@ -79,6 +79,7 @@ An industry pack adds the industry's own channel audit and topic skills; when a 
 - Run each skill in order; independent skills may run in parallel where the environment supports it (for example xnm-design-system-lint and xnm-ui-pixel-qa).
 - Bring every finding into the standard format of `xnm-review-publisher` (`id, rule_code, severity, screen_id, node_id, file_key, title, evidence, suggestion, confidence, verification, status`).
 - Write nothing to Figma until the user approves.
+- **Try to refute before you report.** Open the place again for every critical finding (standard and deep: every major one too) and ask: is it there, would somebody meet it, is it meant, is it taken care of elsewhere? Drop, lower or narrow what does not stand. A risk to safety, money, data or access that cannot be proved becomes "to verify", never dropped. Deep: all of `references/deep-review.md`.
 
 ## Level conversion
 Skills write levels in three ways. They are one scale:
@@ -94,21 +95,24 @@ Convert every finding to the published level before merging or publishing. When 
 
 ## Step 4 – Merge and report
 1. Convert every level with the table under "Level conversion", then de-duplicate across skills (same node + same nature → keep the highest published level, list the related codes).
-2. Order: safety → legal/compliance → task blockers → quality → cosmetics.
-3. Clearly separate **Measured** / **Inferred** / **To verify**.
-4. A one-page report for managers + an appendix per skill. If an earlier run is in the project, add a **comparison**: new defects, fixed, remaining.
-5. Save a run summary in the project's notes (for example `runs/<date>-<feature>.md`): scope, skills run, defects by level, the designer's decisions, rules rejected.
+2. **Look for what lies behind them** (standard and deep). Where several findings may have one cause, or one came back after a repair: `references/root-causes.md`. Two or three possible causes from different layers, what speaks for and against, how sure, the cheapest check, then the change at the cause. The findings keep their rows. No common cause: say nothing about it. Quick: one sentence, if a cause is plain to see.
+3. Order: safety → legal/compliance → task blockers → quality → cosmetics.
+4. Clearly separate **Measured** / **Inferred** / **To verify**.
+5. A one-page report for managers + an appendix per skill. If an earlier review is in the project, give each of its findings a state: fixed, remains, moved, rejected, accepted for now, not seen. **What was rejected with a reason is not raised again** unless the reason no longer holds, there is new evidence or somebody can be harmed. Details: `references/deep-review.md`, part 5.
+6. Save a run summary where the project already keeps such notes or the run is scheduled, otherwise offer it (for example `runs/<date>-<feature>.md`): scope, skills run, each finding with number, cause, state, decision and its reason.
 
 ## Overall report template
 ```
 # Consolidated review – <feature> – <date>
 Channel · Industry · Stage · Market · Skills run: <list> · Skills skipped and why
 Summary: Critical <n> · Major <n> · Minor <n> · To verify <n>
-## 5 things to do now (safety and legal first)
+## The direction: keep · change one part · think again, and why (deep only)
+## What lies behind it (cause, layer, findings, for and against, how sure, cheapest check)
+## Improvements in order (safety and legal first; at most 5; change at the cause, what it resolves, quick repair)
 ## Findings by screen (standard table)
 ## What works well
 ## Against the previous run (if any)
-## To verify with real people / legal
+## Not judged, and to verify with real people / legal
 ## Proposed file convention improvements so the next run is more automatic
 ```
 

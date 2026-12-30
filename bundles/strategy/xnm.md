@@ -178,6 +178,7 @@ For these, load `xnm-design-workflows` and run the workflow. Its file holds the 
 | Get from requirements to a prototype | WF-03 |
 | Design from engineering documents | WF-04 |
 | Check a design, prove the findings and decide what to fix first | WF-05; the review alone: `xnm-review-orchestrator` |
+| Find out why a design does not work, and improve it at the cause | WF-05; the causes alone, or whether the direction is right: `xnm-review-orchestrator`, deep |
 | Prepare the test of a prototype, or improve it from feedback | WF-06; a test on phones and tablets: the chain below |
 | Write the specification of a finished design | WF-07 |
 | Hand a design to developers | WF-08, after WF-07 when nothing is specified yet |
@@ -554,7 +555,7 @@ This file is generated from the descriptions of the skills by `tools/sync_skills
 - `xnm-browser-check`: Open a prototype or web page in a real browser: take pictures at several sizes, click through its flows, and measure cut text, overlaps …. Not: `xnm-visual-design-review`, `xnm-accessibility-review`, `xnm-ui-pixel-qa`, `xnm-prototype-test-readiness`, `xnm-figma-to-prototype`, `xnm-design-build-parity`
 - `xnm-conversion-review`: Review a landing page, sign-up, pricing page or checkout for what keeps visitors from completing its action; every fix is a hypothesis to test. Not: `xnm-persuasive-design-review`, `xnm-ab-test-plan`
 - `xnm-design-build-parity`: Compare the real build with the approved design: differences marked on the picture, defect list or workbook, retest of a new build, states nobody …. Not: `xnm-ui-pixel-qa`, `xnm-design-system-lint`, `xnm-design-change-log`
-- `xnm-design-critique-session`: Facilitate a design critique meeting. Not: `xnm-heuristic-evaluation`, `xnm-visual-design-review`, `xnm-workshop-plan`
+- `xnm-design-critique-session`: Facilitate a design critique, as a meeting or in writing without one. Not: `xnm-heuristic-evaluation`, `xnm-visual-design-review`, `xnm-workshop-plan`
 - `xnm-design-system-lint`: Check a Figma file against its design system. Not: `xnm-figma-production`, `xnm-ui-pixel-qa`, `xnm-visual-design-review`, `xnm-design-build-parity`, `xnm-design-tokens`
 - `xnm-email-review`: Review product and marketing emails as part of the experience. Not: `xnm-writing-review`
 - `xnm-heuristic-evaluation`: Expert review of a design against general usability principles. Not: `xnm-mobile-app-audit`, `xnm-web-audit`, `xnm-cognitive-walkthrough-goms`, `xnm-visual-design-review`
@@ -562,7 +563,7 @@ This file is generated from the descriptions of the skills by `tools/sync_skills
 - `xnm-mobile-app-audit`: Checklist audit of an iOS or Android app design. Not: `xnm-web-audit`, `xnm-heuristic-evaluation`, `xnm-accessibility-review`
 - `xnm-navigation-review`: Review the navigation of an app or site. Not: `xnm-information-architecture`, `xnm-tree-testing`, `xnm-search-ux-review`
 - `xnm-persuasive-design-review`: Review how a design uses psychology to influence decisions, and flag deceptive patterns with a fair alternative. Not: `xnm-conversion-review`
-- `xnm-review-orchestrator`: Route and run a design review: choose the review skills that fit, run them, merge the findings into one report. Not: `xnm`, `xnm-research-review`, `xnm-review-publisher`
+- `xnm-review-orchestrator`: Route and run a design review: choose the review skills that fit, run them, merge the findings into one report, find what causes them …. Not: `xnm`, `xnm-research-review`, `xnm-review-publisher`
 - `xnm-review-publisher`: Send approved review findings to where the team works: Figma annotations, an Excel tracker, tickets, a summary. Not: `xnm-findings-presentation`, `xnm-design-release-notes`
 - `xnm-rtl-ltr-bidi-review`: Check right-to-left and bidirectional behaviour in designs. Not: `xnm-visual-qa`, `xnm-translation-check`
 - `xnm-search-ux-review`: Design or review the search of an app or site: field, suggestions, Enter and Escape, scope, filters, names without accents, codes, results, nothing found …. Not: `xnm-information-architecture`, `xnm-data-visualization-design`, `xnm-navigation-review`
