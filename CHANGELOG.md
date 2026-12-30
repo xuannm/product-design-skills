@@ -2,6 +2,9 @@
 
 Versions have three numbers: the last for corrections, the middle when something is added that you can call or fill in, the first when something is removed, renamed or answers differently on purpose.
 
+## Not released yet
+
+- **Robotics:** the new pack `xnm-robotics-pack` (`--robotics`) adds what robots change for apps, consoles, remote control and signals to people nearby: stop and control, delay and lost connection, several robots for one person, people beside the machine. Nine kinds, each with its own file: home, companion, warehouse, public places, industrial, medical and care, drones, outdoors, humanoid. It is a design aid, not a safety assessment.
 ## 1.3.0 (2026-12-30)
 
 `xnm` leads like an expert: it asks until the brief is clear, advises the way, and goes step by step. All skills keep their names.

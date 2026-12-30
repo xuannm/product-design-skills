@@ -1,0 +1,3 @@
+Industry: robotics. Here is our phone screen for steering the inspection drone; please review it and tell me what to fix first. No files, only this description.
+
+Top: "Connected". Middle: live camera picture, full width. Bottom left: a round stick for direction, bottom right: a stick for height. Above the sticks three equal grey buttons: "Home", "Stop", "Land". A red round button "EMERGENCY STOP" in the top right corner next to the settings icon. Battery 34 %. When the link drops, the last picture stays and a small grey text "Reconnecting…" appears. Tapping "Home" starts at once. The team says one pilot will watch four drones from this screen next year.
