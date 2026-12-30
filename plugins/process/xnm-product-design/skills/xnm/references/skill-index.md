@@ -73,7 +73,7 @@ This file is generated from the descriptions of the skills by `tools/sync_skills
 
 ## UI design
 
-- `xnm-art-direction`: Give a product or screen a visual direction of its own and turn it into decisions that can be built: idea, composition, type, colour …. Not: `xnm-visual-hierarchy-design`, `xnm-visual-design-review`, `xnm-ideation`, `xnm-concept-to-system`
+- `xnm-art-direction`: Choose which way a product or screen goes, in how it is arranged and how it looks, from what it is, how people use …. Not: `xnm-visual-hierarchy-design`, `xnm-visual-design-review`, `xnm-ideation`, `xnm-concept-to-system`
 - `xnm-color-system`: Build a product's colour system: palette, tonal scales, semantic roles, state colours, light and dark themes, with contrast checked. Not: `xnm-visual-design-review`, `xnm-design-tokens`
 - `xnm-data-visualization-design`: Design charts, dashboards, data tables and grids. Not: `xnm-ux-metrics-heart`, `xnm-ux-statistics`
 - `xnm-iconography-design`: Define and extend a product's icon set: when to use an icon, grid and stroke rules, sizes, naming, labels, states, and how to test …

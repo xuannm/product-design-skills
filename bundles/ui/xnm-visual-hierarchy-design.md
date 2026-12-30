@@ -105,7 +105,7 @@ For a whole screen that is made new, one that looks like every other, or one tha
 **Three questions.** What is seen first, one thing. What does the person do, and is it beside that thing. What can go.
 
 ## Which arrangement
-Start from what the person does with the content. Several kinds on one page may each have their own form; one of them leads.
+Start from what the person does with the content. Several kinds on one page may each have their own form; one of them leads. Two rows fit and pull apart, or nobody knows how much has to be seen at once: `choosing-direction.md` in the references of `xnm-art-direction`.
 
 | The person | Arrangement | Goes wrong when |
 |---|---|---|
