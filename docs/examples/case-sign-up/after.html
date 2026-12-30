@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Create your account</title>
+<style>
+:root { --ink:#111827; --soft:#4b5563; --line:#6b7280; --act:#2563eb; --bad:#b91c1c }
+* { box-sizing:border-box }
+body { margin:0; font:16px/1.5 Inter, Arial, sans-serif; color:var(--ink); background:#fff }
+main { max-width:390px; margin:0 auto; padding:40px 24px }
+h1 { font-size:26px; line-height:1.25; margin:0 0 4px }
+p { margin:0 }
+.sub, .help { color:var(--soft) }
+.field { margin-top:20px }
+label { font-weight:600 }
+.help { font-size:14px }
+input[type=email], input[type=password], input[type=text] { width:100%; height:48px; margin-top:6px; padding:0 14px; font:inherit; color:inherit; border:1px solid var(--line); border-radius:8px; background:#fff }
+.pass { position:relative }
+.pass input { padding-right:76px }
+.pass button { position:absolute; right:4px; bottom:2px; height:44px; min-width:64px; border:0; background:none; font:600 14px Inter, Arial, sans-serif; color:var(--act); cursor:pointer }
+[aria-invalid=true] { border:2px solid var(--bad) !important }
+.error { display:flex; gap:8px; margin-top:6px; font-size:14px; color:var(--bad) }
+.error[hidden] { display:none }
+.error svg { flex:none; margin-top:2px }
+.offers { display:flex; gap:12px; align-items:flex-start; min-height:44px; margin-top:20px; padding-top:10px; font-weight:400; cursor:pointer }
+.offers input { width:24px; height:24px; margin:0; flex:none; accent-color:var(--act) }
+.main { width:100%; min-height:48px; margin-top:20px; border:0; border-radius:8px; background:var(--act); color:#fff; font:600 16px Inter, Arial, sans-serif; cursor:pointer }
+.terms { margin-top:12px; font-size:14px; color:var(--soft) }
+.signin { margin-top:16px }
+a { color:var(--act) }
+.signin a { display:inline-block; padding:10px 4px }
+.main:hover { background:#1d4ed8 }
+.main:active { background:#1e40af }
+.main:disabled { background:#4b5563; cursor:default }
+.pass button:hover, a:hover { color:#1e40af; text-decoration:underline }
+.pass button:active, a:active { color:#111827 }
+:focus-visible { outline:3px solid var(--act); outline-offset:2px }
+</style>
+</head>
+<body>
+<main>
+  <form id="form" novalidate>
+    <h1>Create your account</h1>
+    <p class="sub">All you need is an email and a password.</p>
+    <div class="field">
+      <label for="email">Email</label>
+      <input id="email" type="email" autocomplete="email" required aria-describedby="email-error">
+      <p class="error" id="email-error" hidden></p>
+    </div>
+    <div class="field">
+      <label for="password">Password</label>
+      <p class="help" id="rule">At least 8 characters</p>
+      <div class="pass">
+        <input id="password" type="password" autocomplete="new-password" required aria-describedby="rule password-error">
+        <button type="button" id="show" aria-label="Show password">Show</button>
+      </div>
+      <p class="error" id="password-error" hidden></p>
+    </div>
+    <label class="offers"><input type="checkbox" id="offers"> <span>Email me offers (optional)</span></label>
+    <button class="main" id="send">Create account</button>
+    <p class="terms">By creating an account you agree to our <a href="#terms">terms</a>.</p>
+    <p class="signin">Already have an account? <a href="#sign-in">Sign in</a></p>
+  </form>
+  <section id="done" hidden>
+    <h1 tabindex="-1">Your account is ready</h1>
+    <p class="sub" id="who"></p>
+  </section>
+</main>
+<script>
+// An invented product. Nothing is sent: the answer of the server is simulated.
+const $ = id => document.getElementById(id);
+const icon = '<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#b91c1c"/><path d="M8 4v5M8 11v1.5" stroke="#fff" stroke-width="2"/></svg>';
+const rules = {
+  email: v => !v.trim() ? 'Enter your email address.' : /^\S+@\S+\.\S+$/.test(v.trim()) ? '' : 'Enter an address with an @ and a dot, such as name@example.com.',
+  password: v => !v ? 'Choose a password with at least 8 characters.' : v.length < 8 ? `Use at least 8 characters. You have ${v.length}.` : ''
+};
+function check(id) {
+  const text = rules[id]($(id).value), out = $(id + '-error');
+  out.hidden = !text; out.innerHTML = text ? icon + '<span>' + text + '</span>' : '';
+  $(id).setAttribute('aria-invalid', text ? 'true' : 'false');
+  return !text;
+}
+for (const id in rules) {
+  $(id).addEventListener('blur', () => $(id).value && check(id));
+  $(id).addEventListener('input', () => $(id).getAttribute('aria-invalid') === 'true' && check(id));
+}
+$('show').addEventListener('click', () => {
+  const on = $('password').type === 'password';
+  $('password').type = on ? 'text' : 'password'; $('show').textContent = on ? 'Hide' : 'Show';
+  $('show').setAttribute('aria-label', on ? 'Hide password' : 'Show password');
+});
+$('form').addEventListener('submit', e => {
+  e.preventDefault();
+  const wrong = Object.keys(rules).filter(id => !check(id));
+  if (wrong.length) return $(wrong[0]).focus();
+  if ($('send').disabled) return;
+  $('send').disabled = true; $('send').textContent = 'Creating your account…';
+  setTimeout(() => {
+    $('form').hidden = true; $('done').hidden = false; $('who').textContent = 'You are signed in as ' + $('email').value.trim() + '.';
+    document.querySelector('#done h1').focus();
+  }, 800);
+});
+</script>
+</body>
+</html>

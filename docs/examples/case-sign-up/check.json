@@ -1,0 +1,19 @@
+{
+ "about": "What page_check.py looks at in this example.",
+ "set": "comprehensive",
+ "primary": ["Create account"],
+ "dialogs": [],
+ "states": [
+  {"name": "short-password", "steps": [
+   {"do": "type", "target": {"label": "Email"}, "text": "ines@example.com"},
+   {"do": "type", "target": {"label": "Password"}, "text": "drill"},
+   {"do": "click", "target": {"role": "button", "name": "Create account"}}]},
+  {"name": "sent-empty", "steps": [
+   {"do": "click", "target": {"role": "button", "name": "Create account"}}]},
+  {"name": "created", "clock": true, "steps": [
+   {"do": "type", "target": {"label": "Email"}, "text": "ines@example.com"},
+   {"do": "type", "target": {"label": "Password"}, "text": "drill-and-saw"},
+   {"do": "click", "target": {"role": "button", "name": "Create account"}},
+   {"do": "advance", "ms": 1000}]}
+ ]
+}

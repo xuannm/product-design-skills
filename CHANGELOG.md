@@ -5,6 +5,7 @@ Versions have three numbers: the last for corrections, the middle when something
 ## Not released yet
 
 - **Form design:** a condition that decides whether somebody can finish or be accepted is now asked and checked at the start, before the long part and before a payment. Until now the skill always put the easy questions first.
+- **README:** how the assistant works, in one picture, and a case from the first design to the improved one, with the decisions and what people still have to confirm.
 
 ## 1.2.1 (2026-12-30)
 
