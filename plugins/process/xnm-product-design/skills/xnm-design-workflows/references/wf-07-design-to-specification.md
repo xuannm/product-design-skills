@@ -7,9 +7,9 @@
 | Use when | The screens are settled and the behaviour behind them has to be written down with requirements, states and acceptance criteria |
 | Not when | The flow still changes (WF-06); a specification exists and only has to be packed for developers (WF-08); one design system component is meant (`xnm-component-spec`) |
 | Needs | IN-1 the design: Figma frames or exported screens, such as R7 of WF-13 |
-| Also uses | IN-2 requirements; IN-3 prototype or interaction notes; IN-4 an existing specification and its rules for IDs; IN-5 states known so far: R1 of WF-13, R5 of WF-03 or R4 of WF-04; IN-6 texts with IDs and notes on accessibility: R2 and R6 of WF-13 |
+| Also uses | IN-2 requirements; IN-3 prototype or interaction notes; IN-4 an existing specification and its rules for IDs; IN-5 states known so far: R1 of WF-13, R5 of WF-03 or R4 of WF-04; IN-6 texts with IDs and notes on accessibility: R2 and R6 of WF-13; IN-7 the file of the flows, if the feature was drawn as flows with rules and criteria |
 | Before the start | It is known which version of the design counts. If not, take the newest and mark it |
-| Skills | `xnm-design-baseline`, `xnm-use-case-writer`, `xnm-states-and-feedback-design`, `xnm-abnormal-case-finder`, `xnm-spec-writer`, `xnm-spec-traceability` |
+| Skills | `xnm-design-baseline`, `xnm-use-case-writer`, `xnm-states-and-feedback-design`, `xnm-abnormal-case-finder`, `xnm-spec-writer`, `xnm-spec-traceability`, `xnm-figma-production` |
 | Leads to | WF-08 to hand it over, with R5 and R6; WF-10 when something changes later |
 
 ## Steps
@@ -20,7 +20,7 @@
 | S3 | Sets the states of each screen and how one leads to the next | `xnm-states-and-feedback-design` | IN-1, IN-3, IN-5, R1, R2 | R3 state matrix | loading, empty, error and recovery are each drawn, not needed with a reason, or missing | main screens |
 | S4 | Looks for cases nobody drew | `xnm-abnormal-case-finder` | IN-1, R1, R2, R3 | R4 missing cases | every critical case has a proposal, marked for confirmation | critical ones |
 | S5 | Writes requirements, interaction rules and acceptance criteria | `xnm-spec-writer` | IN-1, IN-2, IN-3, IN-4, IN-6, R1, R2, R3, R4 | R5 specification with open issues | each requirement holds one behaviour and can be passed or failed, each control says how it is named and used without a pointer, and no value stands there that the material does not give | yes, for the main path |
-| S6 | Checks the coverage in both directions | `xnm-spec-traceability` | IN-2, R1, R5 | R6 traceability matrix | each requirement has its target, each screen its requirement, and gaps are listed by ID | gaps only |
+| S6 | Checks the coverage in both directions | `xnm-spec-traceability`; with IN-7 `flow_specs.py` of `xnm-figma-production`: `trace` for the links, `handover` for what is missing | IN-2, IN-7, R1, R5 | R6 traceability matrix | each requirement has its target, each screen its requirement, and gaps are listed by ID | gaps only |
 
 ## Branches
 | If | Then |

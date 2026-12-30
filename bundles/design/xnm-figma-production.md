@@ -1,6 +1,6 @@
 # xnm-figma-production
 
-> Build, change or check a design in Figma as real layers: automatic layout, named layers, editable text, components with properties, variables, styles, prototype links, and proof of what was written. Also find out what the Figma connection here can do, and prepare a hand-over when it cannot write. Use for put this into Figma, build these screens in Figma, change this in our file, is this file editable or ready for developers, what was detached, clean this file up. Also for a document in Figma (strategy, findings, journey map, blueprint) as slides or A4 pages for PDF, and for the UX flows of a feature as boards with real screens (wireflow), one for each use case. Not for deciding the look (use xnm-art-direction), organising a library (use xnm-design-library-structure), checking against a design system (use xnm-design-system-lint), an HTML prototype (use xnm-figma-to-prototype) or only the texts in a frame (use xnm-figma-english-editor).
+> Build, change or check a design in Figma as real layers: automatic layout, named layers, editable text, components with properties, variables, styles, prototype links, and proof of what was written. Also find out what the Figma connection here can do, and prepare a hand-over when it cannot write. Use for put this into Figma, build these screens in Figma, change this in our file, is this file editable or ready for developers, what was detached, clean this file up. Also for a document in Figma (strategy, findings, journey map, blueprint) as slides or A4 pages for PDF, and for the UX flows of a feature as numbered pages with real screens (wireflow), use case by use case. Not for deciding the look (use xnm-art-direction), organising a library (use xnm-design-library-structure), checking against a design system (use xnm-design-system-lint), an HTML prototype (use xnm-figma-to-prototype) or only the texts in a frame (use xnm-figma-english-editor).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -38,7 +38,7 @@ Look at the tools that are really there and sort them by `references/connection.
 
 **A document, not a screen** (strategy, findings, roadmap, journey map, blueprint, spec, notes): it stands on pages of one size, slide or A4, with letters that can be read and a picture before a table. Rules, 17 kinds of pages and the script: `references/document-pages.md`.
 
-**The flows of a feature** (wireflow, screen flow, flow for developers): an overview, then one short board for each use case with real screens, arrows from the control that is used, and its states beside it. Never one long flow. Rules and script: `references/flow-pages.md`.
+**The flows of a feature** (wireflow, screen flow, flow for developers): a document of numbered pages of one width, with cover, a history that writes itself and an overview, then one page for each use case: real screens, arrows from the control that is used, branches, states. Never one long flow, and one PDF at the end. Rules and script: `references/flow-pages.md`. For developers and testers it carries business rules, data, rights and acceptance criteria under one chain of IDs, gives test cases in Excel, is checked before the hand-over and marks what changed between two versions: `references/flow-specs.md`.
 
 ## Whose file
 - **Writing needs a yes for this file.** "Build it in Figma" with a link is a yes for that file. Without a link: a new file, and the question which team it belongs to when there are several.
@@ -67,7 +67,7 @@ Look at the tools that are really there and sort them by `references/connection.
 | FGP-07 | In an existing file only named layers are changed; before and after are compared by reading |
 | FGP-08 | The way back exists before the first change and is told |
 | FGP-09 | Checks that were not run, and tests that were only thought through, are listed as such |
-| FGP-10 | A document stands on pages (1920 × 1080 or A4), never in one long frame; nothing is made smaller to fit. Flows stand on one board for each use case |
+| FGP-10 | A document stands on pages (1920 × 1080 or A4), never in one long frame; nothing is made smaller to fit. Flows: one page for each use case, 1920 wide, as high as it needs |
 
 ## Weak and strong
 | Weak | Strong |
@@ -265,51 +265,76 @@ In Figma: menu File, "Export frames to PDF", for all frames of the page. The nam
 
 # The flows of a feature in Figma
 
-For "document the UX flow", "wireflow", "screen flow for the team", "flow for developers". A feature is told use case by use case: a short overview, then one board for each use case. It is never one long line of screens.
+For "document the UX flow", "wireflow", "screen flow for the team", "flow for developers". A feature is told use case by use case, as a document of numbered pages of one width: cover, history, overview, then **one page for each use case**. It is never one long line of screens for the whole feature.
 
 ## Rules
 | Code | Rule |
 |---|---|
-| FLW-01 | **One use case, one board.** A use case ends with a result the person came for. At most 6 phone screens (4 wide ones) on the main path. A result reached on the way is a use case of its own; steps that several use cases take (signing in, paying) are a shared part, drawn once and linked |
-| FLW-02 | **An overview comes first:** one page of 1920 × 1080 with the use cases by phase, their ID, status and size, each linked to its board. At most 12 use cases, 5 phases, 4 in a phase; more is more than one feature |
-| FLW-03 | Each board says beside the screens who does it, what starts it, what is needed before and when it is done. Its name is a verb with its object |
-| FLW-04 | The main path runs in one row from left to right. Other ways (A1, A2) and errors (E1, E2) stand in **one** row below, under the step they leave. From 4 screens on a branch becomes a use case and is linked |
+| FLW-01 | **One use case, one page.** A use case ends with a result the person came for. At most 6 phone screens (4 wide ones) on the main path. A result reached on the way is a use case of its own; steps that several use cases take (signing in, paying) are a shared part, drawn once and linked |
+| FLW-02 | **An overview comes first:** one page with the use cases by phase, their ID, status and size, each linked to its page. At most 12 use cases, 5 phases, 4 in a phase; more is more than one feature |
+| FLW-03 | The page of a use case begins with who does it, what starts it, what is needed before and when it is done. Its name is a verb with its object |
+| FLW-04 | The main path runs in one row from left to right. Other ways (A1, A2) and errors (E1, E2) stand beside or below it, each in a field of its own that names the step it leaves; under that step stands the ID of the branch. From 4 screens on a branch becomes a use case and is linked |
 | FLW-05 | Every branch says where it goes: back to a step, on to another use case, or the end. A use case with a request to a service has at least one error; if nothing can go wrong, it is said why |
 | FLW-06 | An arrow begins at **the control that is used**, which is outlined, and carries the action in 6 words or fewer. What the system does alone is dashed and begins at no control. The condition of a branch: 14 words at most |
-| FLW-07 | What developers need and no arrow shows (states, limits, what is kept) stands in a table next to the board. On the board itself 5 notes at most |
+| FLW-07 | What developers need and no arrow shows (states, limits, what is kept) stands in tables below the screens. Notes for building: 5 at most |
+| FLW-08 to 13 | The flow as a specification: rules, data, rights, criteria, open questions, hand-over. In `flow-specs.md` |
+| FLW-14 | **Every document has a cover and a history.** The cover names version, status, date, author and who approved it. Each version has a row in the history that says in a few words what changed; the script writes it |
 
 ## What each reader opens
 | Reader | Opens | Finds |
 |---|---|---|
-| Who decides | `00 Overview` | which use cases there are, how far each is, what belongs together |
-| Design team | the board of a use case | real screens in order, the control, the branches |
-| Developers and testers | the board and `States and rules` beside it | every state with its condition, what it shows, what follows |
+| Who decides | cover, history, overview | which use cases there are, how far each is, what belongs together |
+| Design team | the path and the branches of a use case | real screens in order, the control, where each branch goes |
+| Developers and testers | the same, and the tables below them: rules, data, states, acceptance criteria | what must hold, every state with its condition, what is tested. Test cases come as an Excel file |
 
 Asked for one reader only: make that part, name the others in one line.
 
-## The page
-- **One Figma page for each feature,** one section for each use case, named `UC-01 Book a room`. A section can be linked to and marked as ready for development by itself, so a use case can be handed over while others are still a draft. A person sets that mark, not the assistant. For many features: a file for each area of the product.
+For developers and testers the flow is their specification: set `"spec": true` and follow `flow-specs.md`.
+
+## The pages
+- **One Figma page for each feature, and on it one page (frame) for each use case,** all in one row from left to right: `01 Cover`, `02 History`, `03 Overview`, `04 UC-01 Book a room`. A use case is not cut into several pages; one that gets too long is two use cases.
+- **Every page is 1920 wide.** The height follows the content and is at least 1080, so the PDF has one width and nothing is made smaller to fit. Margins 72.
+- **Letters:** title 36, headings 24, text and tables 18, labels and foot 16; the lead line 22. That reads well on a laptop and on a 25-inch screen when the page fills the width, and leaves the room to the screens. Larger letters only waste it.
+- **Foot of every page:** topic and kind of document on the left, version, date and remark in the middle, `Page 4 of 8` on the right. The cover has none.
+
+| Page | Holds |
+|---|---|
+| Cover | topic, goal, version, status, date, author, approval, size; contents with page numbers, each a link |
+| History | a row for each version, newest first; below it what changed since the version before, old beside new |
+| Overview | use cases by phase; then rights, states of the object, open questions, the look before the hand-over |
+| `UC-01` and each other use case, from top to bottom | who, trigger, before, result, if it fails, beside the notes for building; the main path with its key; the other ways, beside a short path or below it; rules, data, states and acceptance criteria as tables |
+
+Up to 5 phone screens or 2 wide ones stand in a row. A longer path goes on in a second row that begins with the last screen of the first. Branches stand 4 screens in a row.
+
 - **Horizontal** for screens side by side. A diagram of boxes and decisions without screens stays upright: `xnm-interaction-flow-design`.
-- **Board:** text column 720 wide, then columns of 390 for phones with 220 between them, 710 with 200 for wide screens. Space for the label of an arrow is planned, not found later. Boards have one height; the width follows the columns.
-- **Letters** 32 or larger on a board, 20 or larger on overview and table. Boards are for reading in Figma or on a large print; in a meeting show the overview, then one use case at a time.
-- **Colour means one thing:** blue what the person does, dark dashed what the system does, dark solid another way, red dashed what goes wrong. The line and the letter A or E say the same without colour. A key stands on every board.
+- **Colour means one thing:** blue what the person does, dark dashed what the system does, dark solid another way, red dashed what goes wrong. The line and the letter A or E say the same without colour. A key stands beside the main path.
 - **No arrow back across the page.** "Back to step 2" stands under the last screen of the branch.
-- **Screens stand once** as components or as the frames of the design; boards show copies. On a wide screen where only a part changes, showing that part beside the whole is enough.
+- **Screens stand once** as components or as the frames of the design; the pages show copies. On a wide screen where only a part changes, showing that part beside the whole is enough.
 
 ## Several displays or devices at once
-A phone and a door display, a till and a card reader, a watch and a phone: give the use case `lanes` (one for each display, one with `"words": true` for sound or voice) and `moments` as columns, at most 4. Read downwards it says what everything shows at the same moment; read across, what changes. Branches are then cards in words: what every display does.
+A phone and a door display, a till and a card reader, a watch and a phone: give the use case `lanes` (one for each display, one with `"words": true` for sound or voice) and `moments` as columns, at most 4, 3 of them in a row. Read downwards it says what everything shows at the same moment; read across, what changes. Branches are then cards in words: what every display does.
+
+## History that writes itself
+1. Raise `version` and `date` in the file, change the content, add the reason under `why`.
+2. `build` compares with the version before, writes one row into `history` (what was changed, new, removed, by whom, which tests to run again), adds the list of changes to the page of the history and marks the parts.
+3. It keeps a copy of every version in `<file>-versions/` next to the file. Keep that folder with it; without it there is nothing to compare.
+
+Building the same version again changes its own row and adds none. Words of your own: write them in the row and take `"auto"` out, then it is left alone. The version before lies elsewhere: `--since old.json`.
+
+## PDF
+Open the Figma page of the feature and take File, Export frames to PDF. All pages come into one file. Figma orders frames from top left to bottom right, so the row on the canvas is the reading order: do not move pages, and put nothing else on that Figma page. The drawn screens stand on another one for this reason. Look once at the order and the number of pages in the PDF; both are printed in the foot.
 
 ## Making it
 1. Read the use cases, or write them first (`xnm-use-case-writer`); a flow without its use cases is asked for in one line, or proposed and marked as a proposal.
-2. Take the screens there are. No screens yet: sketches from the parts below, marked as sketches on the board. Nothing invented is shown as the product.
+2. Take the screens there are. No screens yet: sketches from the parts below, marked as sketches in the foot of every page. Nothing invented is shown as the product.
 3. Write the file and check it. Every finding is solved in the content, by dividing, never by smaller letters.
 ```
 python scripts/flows.py example flows.json
 python scripts/flows.py check flows.json
 python scripts/flows.py build flows.json --out parts/
 ```
-4. Run `parts/1.js`, `2.js` … in order with the tool that runs code in the file. They write into a page of their own named after the feature and stop if it has content already. The answer names every board with its ID; `over` lists what does not fit, `missing` the controls that were not found by name. Both must be empty.
-5. Look at a picture of every board: does each arrow leave the right control, is any label on a screen, is a branch without a way on? Then follow the links of the overview.
+4. Run `parts/1.js`, `2.js` … in order with the tool that runs code in the file. They write into a Figma page named after the feature and stop if it has content already; the screens stand on a second page, `Screens`. The answer names every page with its ID; `over` lists what does not fit, `missing` the controls that were not found by name. Both must be empty.
+5. Look at a picture of every page: does each arrow leave the right control, is any label on a screen, is a branch without a way on? Then follow the links of the cover and the overview.
 
 **Arrows are drawn lines.** A design file has no connectors for tools that write by code. If a screen is moved or changed, the arrows do not follow: change the file, build again on a new page, and take the old one out after a yes. In an existing flow page change only what was named.
 
@@ -320,7 +345,9 @@ python scripts/flows.py build flows.json --out parts/
 
 | Field | Holds |
 |---|---|
-| `name`, `title`, `goal`, `version`, `date`, `remark` | page name, headline and foot of every board. Say in `remark` if it is a proposal or invented |
+| `name`, `title`, `goal`, `version`, `date`, `remark` | name of the topic, headline, and what stands in the foot of every page. Say in `remark` if it is a proposal or invented |
+| `author`, `approved`, `status` | for the cover. Nobody has approved it: leave `approved` out, the cover says so |
+| `history` | written by the script, see below |
 | `device` | `w`, `h` of the screens. Wider than high: wide columns |
 | `words`, `colors`, `font` | other language for the fixed words (`WORDS` in the script), the team's colours, its font |
 | `screens` | key: `name` and either `node` (ID of a frame or component in this file) or `ui` (a sketch); `w`, `h`, `zoom`, `dark`, `mid` where they differ |
@@ -332,8 +359,79 @@ python scripts/flows.py build flows.json --out parts/
 
 Parts of a sketch (`k`): `bar`, `head`, `text`, `value`, `field`, `button` (`kind`: main, second, off, busy, bad, link), `rows`, `chips`, `pic`, `done`, `note` (`tone`: good, bad), `side`, `push`, `sheet`. In a sketch `tap` is the text of the part.
 
+Rules, data, rights, criteria, object states, open questions, screen IDs and other ways out: the fields in `flow-specs.md`.
+
 ## Sources
-Arrows that start at the hotspot, and showing only the changed part on large screens: [NN/g, Wireflows](https://www.nngroup.com/articles/wireflows/), which also says that they suit screens that change, less a site of many static pages. A main path of 3 to 9 steps, and taking complex parts out into use cases of their own: [A. Cockburn, Writing Effective Use Cases, draft](https://kurzy.kpi.fei.tuke.sk/zsi/resources/CockburnBookDraft.pdf). Working in parts that are each of value: [I. Jacobson and others, Use-Case 2.0](https://queue.acm.org/detail.cfm?id=2912151). Sections and their status: [Figma, sections](https://help.figma.com/hc/en-us/articles/9771500257687-Organize-your-canvas-with-sections) and [Dev Mode statuses](https://help.figma.com/hc/en-us/articles/26781702258583-Dev-Mode-statuses-and-notifications). The other numbers here (columns, letters, words, 6 screens, 12 use cases) are our own judgement.
+Arrows that start at the hotspot, and showing only the changed part on large screens: [NN/g, Wireflows](https://www.nngroup.com/articles/wireflows/), which also says that they suit screens that change, less a site of many static pages. A main path of 3 to 9 steps, and taking complex parts out into use cases of their own: [A. Cockburn, Writing Effective Use Cases, draft](https://kurzy.kpi.fei.tuke.sk/zsi/resources/CockburnBookDraft.pdf). Working in parts that are each of value: [I. Jacobson and others, Use-Case 2.0](https://queue.acm.org/detail.cfm?id=2912151). The order of the pages in a PDF: [an answer in the Figma forum](https://forum.figma.com/ask-the-community-7/figma-project-export-pdf-page-order-issue-16242), not the manual, so look at the result. The other numbers here (width of page and size of letters, words, screens in a row, 6 screens, 12 use cases) are our own judgement.
+
+---
+
+## File: `references/flow-specs.md`
+
+# A flow as a specification for developers and testers
+
+For "specs on the flow", "business rules on the screens", "test cases from the flow", "what does this rule touch", "is this ready to hand over", "what changed since the last version". The pages come from `flow-pages.md`; here is what is added when people build and test from them.
+
+One file holds it all, so the pages, the test cases and the list of changes cannot say different things. Correct the file, not one of its copies.
+
+## Rules
+| Code | Rule |
+|---|---|
+| FLW-08 | **A rule stands once,** with an ID, one sentence and its source. The use case says at which step or branch it applies and what happens if it is broken. A rule nobody has agreed to is marked as proposed. Who may do what is a table: use cases by role |
+| FLW-09 | **Every main path, branch and rule has a criterion:** given, when, then, and what it proves. One criterion, one result that can be seen. A limit gets two: just inside and just outside |
+| FLW-10 | **What is not known is an open question** with the one who decides. It is never filled with a likely number. An object that lives longer than one screen (a booking, an order) has its states on one page |
+| FLW-11 | Every button leads somewhere: used in a flow, or named under `exits` with its target. The last screen of a path has a way on |
+| FLW-12 | Before the hand-over questions are answered and proposed rules agreed. Until then the cover says draft |
+| FLW-13 | Screens of a hand-over are the design (`node`), not sketches |
+
+**IDs never change and are never used again:** `UC-01`, `S-01` for a shared part, `A1` and `E1` in their use case, `BR-01`, a screen ID of the team (`BK-03`), `AC-01` in its use case. The test follows from the criterion: `UC-01` with `AC-02` is `TC-UC-01-02`. What goes keeps its number, and the number stays empty.
+
+**What the files do not hold is not invented.** Requests to a server, their addresses and answers, measured times: only from the user's own documents. Without them the page says what the person sees, for example "no answer after 10 seconds", and the number has a source or is an open question.
+
+## Where it stands
+| On the page of | Tables |
+|---|---|
+| each use case, below the screens | rules with source, place and what happens if broken; fields with allowed values and the message; states; acceptance criteria |
+| the overview | who may do what, and open questions; the states of the object with their moves; the look before the hand-over. Changes and history stand on the page before it |
+
+The IDs of the rules stand above the step where they apply. No table stands between the screens.
+
+## Fields
+| Field | Holds |
+|---|---|
+| `spec` | `true`: the rules above are checked too |
+| `roles`, and `rights` of a use case | names; role: `true` or a limit in words ("own bookings"). Where the state of a machine decides and not the person, use the states as columns and set the word `rights` to "When it can be used" |
+| `rules` | `id`, `rule`, `source`, `proposed` |
+| `rules` of a use case | `id`, `at` (steps or branches), `broken` |
+| `data` of a use case | rows of four: field, needed, allowed values, message |
+| `accept` of a use case | `id`, `given`, `when`, `then`, `proves` (`main`, a branch, a rule), `steps` if the way there is not the main path |
+| `fail` of a use case | what holds if it does not end well |
+| `open` | `question`, `who`, `cases`, `answer` |
+| `object` | `name`, `states` (`name`, `final`), `moves` (`from`, `event`, `guard`, `to`, `case`) |
+| `id`, `exits`, `buttons` of a screen | its ID; button: target; the buttons of a screen that comes from the design, so that they can be checked |
+| `why` | ID: reason of the change with its source |
+
+## Jobs
+```
+python scripts/flow_specs.py tests flows.json --out tests.xlsx --since old.json
+python scripts/flow_specs.py trace flows.json BR-01
+python scripts/flow_specs.py trace flows.json --out trace.json
+python scripts/flow_specs.py handover flows.json
+python scripts/flow_specs.py compare old.json flows.json
+python scripts/flows.py build flows.json --out parts/
+```
+- **tests:** one test for each criterion, with the steps of the main path up to its branch, and one wrong value for each field. Sheets for tests, changes, trace, screens and what is open. Read every test once: steps are taken from the flow, so an unclear `does` gives an unclear step. Limits (59, 60, 61 letters) are criteria to write, the script does not find them.
+- **trace:** what one ID touches. Ask it **before** a rule is changed, and say the answer: these screens, these tests. With `--out` it writes what `trace_check.py` of `xnm-spec-traceability` reads; use cases and rules are its requirements.
+- **handover:** dead ends, buttons that lead nowhere, rules without a test, open points. It names the screens it could not look at. It says what is missing; ready or not is decided by a person. The full look at a design before the hand-over (accessibility, texts, consistency) is `xnm-review-orchestrator`.
+- **compare**, and `build` of a new version: new and changed parts are marked on cover, overview, screens and tables; the list of changes shows the removed ones as well, with the tests to run again. A reason that is not in `why` is written as not recorded, never guessed. How `build` finds the version before and writes the history: `flow-pages.md`.
+
+What changed in the drawn screens themselves (position, size, wording in the design) is not in this file: `xnm-design-baseline` and `xnm-design-change-log`.
+
+## What feeds it
+Rules with several conditions: `xnm-business-rules-decision-model`. The life of an object: `xnm-state-machine-model`. Use cases in full: `xnm-use-case-writer`. A long specification with requirement IDs: `xnm-spec-writer`; the flow then names them under `req`. Where one of them exists already, take its IDs and words, do not write a second version.
+
+## Sources
+Given, when, then, and a result that can be seen from outside, not a record in a database: [Cucumber, Gherkin reference](https://cucumber.io/docs/gherkin/reference/). A test on each side of a limit is boundary value analysis, one of the black-box techniques of the [ISTQB Foundation Level](https://www.istqb.org/certifications/certified-tester-foundation-level). The IDs, the pages and the look before the hand-over are our own arrangement.
 
 ---
 
@@ -424,30 +522,34 @@ Later, when writing is possible, the same files are the plan. Until then no sent
 ```json
 {"name": "Study rooms", "title": "Study rooms: one short flow for each use case", "goal": "Readers of a library find a free room, keep it, and get in without asking at the desk.", "version": "Version 0.1", "date": "2026-12-30", "remark": "Invented example", "device": {"w": 390, "h": 844},
   "screens": {
-  "find": {"name": "Find a room", "ui": [{"k": "head", "t": "Study rooms"}, {"k": "field", "t": "Day", "v": "Thursday 14 January"}, {"k": "chips", "items": ["2 people", "4 people", "8 people"], "on": 1, "off": []}, {"k": "rows", "pic": "pin", "items": [["Room Oak", "Floor 2, screen", "Free"], ["Room Elm", "Floor 3, whiteboard", "Free"]]}]},
-  "none": {"name": "No room left", "ui": [{"k": "head", "t": "Study rooms"}, {"k": "chips", "items": ["2 people", "4 people", "8 people"], "on": 2, "off": []}, {"k": "note", "t": "No room for 8 people on this day."}, {"k": "rows", "pic": "pin", "items": [["Friday 15 January", "3 rooms free", "Show"], ["Two rooms side by side", "4 people each", "Show"]]}]},
-  "time": {"name": "Choose a time", "ui": [{"k": "bar", "t": "Room Oak", "back": "Back"}, {"k": "pic", "t": "Photo of the room"}, {"k": "text", "t": "Floor 2, 4 seats, screen"}, {"k": "chips", "items": ["09:00", "10:00", "10:30", "11:00", "13:00"], "on": 2, "off": [0]}, {"k": "push"}, {"k": "button", "t": "Book 10:30"}]},
-  "done": {"name": "Room booked", "mid": true, "ui": [{"k": "done"}, {"k": "head", "t": "Room Oak is yours"}, {"k": "text", "t": "Thursday 14 January, 10:30 to 11:30. The door opens 10 minutes before."}, {"k": "button", "t": "See my bookings", "kind": "second"}]},
-  "gone": {"name": "Time just taken", "ui": [{"k": "bar", "t": "Room Oak", "back": "Back"}, {"k": "note", "t": "10:30 was just taken. Nothing is booked yet.", "tone": "bad"}, {"k": "text", "t": "Next free times"}, {"k": "chips", "items": ["11:00", "13:00", "13:30"], "on": 0, "off": []}, {"k": "push"}, {"k": "button", "t": "Book 11:00"}]},
-  "unsure": {"name": "No answer yet", "mid": true, "ui": [{"k": "done", "tone": "bad"}, {"k": "head", "t": "We got no answer"}, {"k": "text", "t": "The room may be booked. Look at your bookings before you try again."}, {"k": "button", "t": "Look at my bookings"}]},
-  "mine": {"name": "My bookings", "ui": [{"k": "head", "t": "My bookings"}, {"k": "rows", "pic": "pin", "items": [["Room Oak", "14 January, 10:30", "Open"], ["Room Elm", "18 January, 09:00", "Open"]]}]},
-  "one": {"name": "One booking", "ui": [{"k": "bar", "t": "Room Oak", "back": "Back"}, {"k": "pic", "t": "Photo of the room"}, {"k": "rows", "pic": "pin", "items": [["10:30 to 11:30", "Thursday 14 January"]]}, {"k": "push"}, {"k": "button", "t": "Cancel the booking", "kind": "link"}]},
-  "sure": {"name": "Cancel it?", "ui": [{"k": "bar", "t": "Room Oak", "back": "Back"}, {"k": "pic", "t": "Photo of the room"}, {"k": "rows", "pic": "pin", "items": [["10:30 to 11:30", "Thursday 14 January"]]}, {"k": "sheet", "t": "Question", "items": [{"k": "head", "t": "Cancel 10:30?", "size": 22}, {"k": "text", "t": "The time is free for others at once. This cannot be undone."}, {"k": "button", "t": "Cancel it", "kind": "bad"}, {"k": "button", "t": "Keep it", "kind": "second"}]}]},
-  "off": {"name": "Cancelled", "ui": [{"k": "head", "t": "My bookings"}, {"k": "note", "t": "Room Oak on 14 January is cancelled.", "tone": "good"}, {"k": "rows", "pic": "pin", "items": [["Room Elm", "18 January, 09:00", "Open"]]}]},
-  "stay": {"name": "Not cancelled", "ui": [{"k": "bar", "t": "Room Oak", "back": "Back"}, {"k": "note", "t": "Not cancelled: no connection. Your booking still holds.", "tone": "bad"}, {"k": "rows", "pic": "pin", "items": [["10:30 to 11:30", "Thursday 14 January"]]}, {"k": "push"}, {"k": "button", "t": "Try again"}]},
-  "sign": {"name": "Sign in", "ui": [{"k": "head", "t": "Sign in"}, {"k": "text", "t": "Your chosen time is kept for 5 minutes."}, {"k": "field", "t": "Email", "v": "lan@example.com"}, {"k": "push"}, {"k": "button", "t": "Send the code"}]},
-  "code": {"name": "Enter the code", "ui": [{"k": "bar", "t": "Enter the code", "back": "Back"}, {"k": "field", "t": "Code from the email", "v": "482 913"}, {"k": "button", "t": "Confirm"}]},
-  "wrong": {"name": "Wrong code", "ui": [{"k": "bar", "t": "Enter the code", "back": "Back"}, {"k": "field", "t": "Code from the email", "v": "482 918", "err": "This code is not right. 2 tries left."}, {"k": "button", "t": "Confirm"}]},
-  "p1": {"name": "Phone, at the door", "h": 480, "ui": [{"k": "head", "t": "Room Oak is ready"}, {"k": "text", "t": "You are at the door, floor 2."}, {"k": "push"}, {"k": "button", "t": "Open the door"}]},
-  "p2": {"name": "Phone, opening", "h": 480, "ui": [{"k": "head", "t": "Opening the door"}, {"k": "text", "t": "Asked, no answer yet."}, {"k": "push"}, {"k": "button", "t": "Asking the door", "kind": "busy"}]},
-  "p3": {"name": "Phone, open", "h": 480, "ui": [{"k": "done"}, {"k": "head", "t": "The door is open"}, {"k": "text", "t": "The room is yours until 11:30."}]},
-  "d1": {"name": "Door, reserved", "w": 1280, "h": 720, "zoom": 2, "dark": true, "mid": true, "ui": [{"k": "text", "t": "Room Oak"}, {"k": "value", "t": "10:30", "u": "reserved"}, {"k": "note", "t": "Open with the phone"}]},
-  "d2": {"name": "Door, opening", "w": 1280, "h": 720, "zoom": 2, "dark": true, "mid": true, "ui": [{"k": "text", "t": "Room Oak"}, {"k": "value", "t": "Opening", "u": ""}, {"k": "note", "t": "Please wait"}]},
-  "d3": {"name": "Door, in use", "w": 1280, "h": 720, "zoom": 2, "dark": true, "mid": true, "ui": [{"k": "text", "t": "Room Oak"}, {"k": "value", "t": "In use", "u": "until 11:30"}, {"k": "note", "t": "Opened at 10:28", "tone": "good"}]}},
-  "cases": [{"id": "UC-01", "name": "Book a room", "phase": "Before", "status": "Draft", "goal": "A fitting room is kept in less than a minute.", "actor": "Reader with a library card", "trigger": "Opens Study rooms, or a link in an invitation", "before": "Nothing: free rooms are shown without signing in", "result": "The service confirmed the booking and it stands in My bookings", "notes": ["Signing in (S-01) is asked at Book only, then it goes on at step 2.", "Two taps on Book make one booking.", "Back from step 2 keeps day and number of people."], "leads": ["UC-02", "UC-03"], "main": [{"screen": "find", "tap": "Room Oak", "does": "chooses a room"}, {"screen": "time", "tap": "Book 10:30", "does": "books the time"}, {"screen": "done"}], "branches": [{"id": "A1", "kind": "alt", "from": 1, "when": "No room is large enough", "screens": [{"screen": "none"}], "to": "1"}, {"id": "E1", "kind": "error", "from": 2, "when": "Someone else took this time", "screens": [{"screen": "gone"}], "to": "2"}, {"id": "E2", "kind": "error", "from": 2, "when": "No answer after Book", "screens": [{"screen": "unsure", "tap": "Look at my bookings", "does": "looks at bookings"}, {"screen": "mine"}], "to": "end"}], "states": [["Find a room", "Still loading", "Day and people can be changed, rows as grey shapes", "Rows appear in place"], ["Find a room", "No connection", "The last list with its time, and Try again", "Same place after loading"], ["Choose a time", "Time in the past", "Struck through, cannot be chosen", "Stays"], ["Choose a time", "Not signed in", "Book is there as usual", "S-01, then back to step 2"], ["Room booked", "Email not sent yet", "The booking, and that the email follows", "My bookings"]]},
-  {"id": "UC-02", "name": "Cancel a booking", "phase": "Before", "status": "Draft", "goal": "A room nobody needs is free for others.", "actor": "Reader who booked", "trigger": "Opens a booking in My bookings", "before": "The booking has not begun", "result": "The time is free again and the booking is gone from the list", "notes": ["It cannot be undone, so it is asked once, with the consequence."], "main": [{"screen": "one", "tap": "Cancel the booking", "does": "asks to cancel"}, {"screen": "sure", "tap": "Cancel it", "does": "confirms"}, {"screen": "off"}], "branches": [{"id": "E1", "kind": "error", "from": 2, "when": "No connection", "screens": [{"screen": "stay"}], "to": "2"}]},
-  {"id": "UC-03", "name": "Get in at the door", "phase": "On the day", "status": "Draft", "goal": "The door opens, and phone and door display say the same.", "actor": "Reader who booked", "trigger": "Is at the door up to 10 minutes before", "before": "A confirmed booking", "result": "The door is open and its display says In use", "notes": ["The phone says open only after the lock has confirmed it."], "lanes": [{"name": "Phone", "w": 390, "h": 480}, {"name": "Door display", "w": 1280, "h": 720}, {"name": "Sound", "words": true}], "moments": [{"name": "At the door", "event": "The phone knows the booking", "lane": "Phone", "tap": "Open the door", "shows": {"Phone": "p1", "Door display": "d1"}}, {"name": "Opening", "event": "The reader taps Open the door", "shows": {"Phone": "p2", "Door display": "d2"}}, {"name": "Inside", "event": "The lock confirms", "shows": {"Phone": "p3", "Door display": "d3", "Sound": "One short tone from the lock"}}], "branches": [{"id": "A1", "kind": "alt", "when": "Nobody comes for 15 minutes", "shows": "The room is free for others, the phone says so.", "to": "UC-01"}, {"id": "E1", "kind": "error", "when": "The lock does not answer", "shows": "Both displays say it is still closed. The phone shows a code for the keypad.", "to": "1"}]},
-  {"id": "S-01", "name": "Sign in with a code", "shared": true, "status": "Draft", "goal": "One way to sign in for every use case that needs an account.", "actor": "Reader who is not signed in", "trigger": "A step needs an account", "result": "Back at the same step, with everything entered", "main": [{"screen": "sign", "tap": "Send the code", "does": "asks for a code"}, {"screen": "code"}], "branches": [{"id": "E1", "kind": "error", "from": 2, "tap": "Confirm", "when": "Wrong code", "screens": [{"screen": "wrong"}], "to": "2"}]}]}
+  "find": {"name": "Find a room", "ui": [{"k": "head", "t": "Study rooms"}, {"k": "field", "t": "Day", "v": "Thursday 14 January"}, {"k": "chips", "items": ["2 people", "4 people", "8 people"], "on": 1, "off": []}, {"k": "rows", "pic": "pin", "items": [["Room Oak", "Floor 2, screen", "Free"], ["Room Elm", "Floor 3, whiteboard", "Free"]]}], "id": "SR-01"},
+  "none": {"name": "No room left", "ui": [{"k": "head", "t": "Study rooms"}, {"k": "chips", "items": ["2 people", "4 people", "8 people"], "on": 2, "off": []}, {"k": "note", "t": "No room for 8 people on this day."}, {"k": "rows", "pic": "pin", "items": [["Friday 15 January", "3 rooms free", "Show"], ["Two rooms side by side", "4 people each", "Show"]]}], "id": "SR-02"},
+  "time": {"name": "Choose a time", "ui": [{"k": "bar", "t": "Room Oak", "back": "Back"}, {"k": "pic", "t": "Photo of the room"}, {"k": "text", "t": "Floor 2, 4 seats, screen"}, {"k": "chips", "items": ["09:00", "10:00", "10:30", "11:00", "13:00"], "on": 2, "off": [0]}, {"k": "push"}, {"k": "button", "t": "Book 10:30"}], "id": "SR-03"},
+  "done": {"name": "Room booked", "mid": true, "ui": [{"k": "done"}, {"k": "head", "t": "Room Oak is yours"}, {"k": "text", "t": "Thursday 14 January, 10:30 to 11:30. The door opens 10 minutes before."}, {"k": "button", "t": "See my bookings", "kind": "second"}], "id": "SR-04", "exits": {"See my bookings": "SR-08"}},
+  "gone": {"name": "Time just taken", "ui": [{"k": "bar", "t": "Room Oak", "back": "Back"}, {"k": "note", "t": "10:30 was just taken. Nothing is booked yet.", "tone": "bad"}, {"k": "text", "t": "Next free times"}, {"k": "chips", "items": ["11:00", "13:00", "13:30"], "on": 0, "off": []}, {"k": "push"}, {"k": "button", "t": "Book 11:00"}], "id": "SR-05"},
+  "unsure": {"name": "No answer yet", "mid": true, "ui": [{"k": "done", "tone": "bad"}, {"k": "head", "t": "We got no answer"}, {"k": "text", "t": "The room may be booked. Look at your bookings before you try again."}, {"k": "button", "t": "Look at my bookings"}], "id": "SR-06"},
+  "mine": {"name": "My bookings", "ui": [{"k": "head", "t": "My bookings"}, {"k": "rows", "pic": "pin", "items": [["Room Oak", "14 January, 10:30", "Open"], ["Room Elm", "18 January, 09:00", "Open"]]}], "id": "SR-07"},
+  "one": {"name": "One booking", "ui": [{"k": "bar", "t": "Room Oak", "back": "Back"}, {"k": "pic", "t": "Photo of the room"}, {"k": "rows", "pic": "pin", "items": [["10:30 to 11:30", "Thursday 14 January"]]}, {"k": "push"}, {"k": "button", "t": "Cancel the booking", "kind": "link"}], "id": "SR-08"},
+  "sure": {"name": "Cancel it?", "ui": [{"k": "bar", "t": "Room Oak", "back": "Back"}, {"k": "pic", "t": "Photo of the room"}, {"k": "rows", "pic": "pin", "items": [["10:30 to 11:30", "Thursday 14 January"]]}, {"k": "sheet", "t": "Question", "items": [{"k": "head", "t": "Cancel 10:30?", "size": 22}, {"k": "text", "t": "The time is free for others at once. This cannot be undone."}, {"k": "button", "t": "Cancel it", "kind": "bad"}, {"k": "button", "t": "Keep it", "kind": "second"}]}], "id": "SR-09", "exits": {"Keep it": "SR-09"}},
+  "off": {"name": "Cancelled", "ui": [{"k": "head", "t": "My bookings"}, {"k": "note", "t": "Room Oak on 14 January is cancelled.", "tone": "good"}, {"k": "rows", "pic": "pin", "items": [["Room Elm", "18 January, 09:00", "Open"]]}], "id": "SR-10"},
+  "stay": {"name": "Not cancelled", "ui": [{"k": "bar", "t": "Room Oak", "back": "Back"}, {"k": "note", "t": "Not cancelled: no connection. Your booking still holds.", "tone": "bad"}, {"k": "rows", "pic": "pin", "items": [["10:30 to 11:30", "Thursday 14 January"]]}, {"k": "push"}, {"k": "button", "t": "Try again"}], "id": "SR-11"},
+  "sign": {"name": "Sign in", "ui": [{"k": "head", "t": "Sign in"}, {"k": "text", "t": "Your chosen time is kept for 5 minutes."}, {"k": "field", "t": "Email", "v": "lan@example.com"}, {"k": "push"}, {"k": "button", "t": "Send the code"}], "id": "SR-12"},
+  "code": {"name": "Enter the code", "ui": [{"k": "bar", "t": "Enter the code", "back": "Back"}, {"k": "field", "t": "Code from the email", "v": "482 913"}, {"k": "button", "t": "Confirm"}], "id": "SR-13"},
+  "wrong": {"name": "Wrong code", "ui": [{"k": "bar", "t": "Enter the code", "back": "Back"}, {"k": "field", "t": "Code from the email", "v": "482 918", "err": "This code is not right. 2 tries left."}, {"k": "button", "t": "Confirm"}], "id": "SR-14"},
+  "p1": {"name": "Phone, at the door", "h": 480, "ui": [{"k": "head", "t": "Room Oak is ready"}, {"k": "text", "t": "You are at the door, floor 2."}, {"k": "push"}, {"k": "button", "t": "Open the door"}], "id": "SR-15"},
+  "p2": {"name": "Phone, opening", "h": 480, "ui": [{"k": "head", "t": "Opening the door"}, {"k": "text", "t": "Asked, no answer yet."}, {"k": "push"}, {"k": "button", "t": "Asking the door", "kind": "busy"}], "id": "SR-16"},
+  "p3": {"name": "Phone, open", "h": 480, "ui": [{"k": "done"}, {"k": "head", "t": "The door is open"}, {"k": "text", "t": "The room is yours until 11:30."}], "id": "SR-17"},
+  "d1": {"name": "Door, reserved", "w": 1280, "h": 720, "zoom": 2, "dark": true, "mid": true, "ui": [{"k": "text", "t": "Room Oak"}, {"k": "value", "t": "10:30", "u": "reserved"}, {"k": "note", "t": "Open with the phone"}], "id": "SR-18"},
+  "d2": {"name": "Door, opening", "w": 1280, "h": 720, "zoom": 2, "dark": true, "mid": true, "ui": [{"k": "text", "t": "Room Oak"}, {"k": "value", "t": "Opening", "u": ""}, {"k": "note", "t": "Please wait"}], "id": "SR-19"},
+  "d3": {"name": "Door, in use", "w": 1280, "h": 720, "zoom": 2, "dark": true, "mid": true, "ui": [{"k": "text", "t": "Room Oak"}, {"k": "value", "t": "In use", "u": "until 11:30"}, {"k": "note", "t": "Opened at 10:28", "tone": "good"}], "id": "SR-20"}},
+  "cases": [{"id": "UC-01", "name": "Book a room", "phase": "Before", "status": "Draft", "goal": "A fitting room is kept in less than a minute.", "actor": "Reader with a library card", "trigger": "Opens Study rooms, or a link in an invitation", "before": "Nothing: free rooms are shown without signing in", "result": "The service confirmed the booking and it stands in My bookings", "notes": ["Signing in (S-01) is asked at Book only, then it goes on at step 2.", "Two taps on Book make one booking.", "Back from step 2 keeps day and number of people."], "leads": ["UC-02", "UC-03"], "main": [{"screen": "find", "tap": "Room Oak", "does": "chooses a room"}, {"screen": "time", "tap": "Book 10:30", "does": "books the time"}, {"screen": "done"}], "branches": [{"id": "A1", "kind": "alt", "from": 1, "when": "No room is large enough", "screens": [{"screen": "none"}], "to": "1"}, {"id": "E1", "kind": "error", "from": 2, "when": "Someone else took this time", "screens": [{"screen": "gone"}], "to": "2"}, {"id": "E2", "kind": "error", "from": 2, "when": "No answer after Book", "screens": [{"screen": "unsure", "tap": "Look at my bookings", "does": "looks at bookings"}, {"screen": "mine"}], "to": "end"}], "states": [["Find a room", "Still loading", "Day and people can be changed, rows as grey shapes", "Rows appear in place"], ["Find a room", "No connection", "The last list with its time, and Try again", "Same place after loading"], ["Choose a time", "Time in the past", "Struck through, cannot be chosen", "Stays"], ["Choose a time", "Not signed in", "Book is there as usual", "S-01, then back to step 2"], ["Room booked", "Email not sent yet", "The booking, and that the email follows", "My bookings"]], "fail": "Nothing is booked, day and people are kept", "rights": {"Visitor": "Looks only", "Reader": true, "Desk": true},
+  "rules": [{"id": "BR-01", "at": ["2"], "broken": "E1, the nearest free time"}, {"id": "BR-02", "at": ["1"], "broken": "A1, other days"}, {"id": "BR-03", "at": ["2"], "broken": "Opens S-01"}], "data": [["Day", "Yes", "Today up to 30 days ahead", "Choose a day in the next 30 days"], ["People", "Yes", "Whole number from 1 to 12", "Choose 1 to 12 people"]], "accept": [{"id": "AC-01", "given": "Room Oak is free at 10:30, signed in", "when": "Books 10:30", "then": "Room booked is shown, the booking stands in My bookings", "proves": ["main"]}, {"id": "AC-02", "given": "No room has 12 seats free that day", "when": "Chooses 12 people", "then": "Says so and offers other days", "proves": ["A1", "BR-02"]}, {"id": "AC-03", "given": "Someone else has just booked 10:30", "when": "Books 10:30", "then": "Says nothing was booked, there is one booking for 10:30", "proves": ["E1", "BR-01"]}, {"id": "AC-04", "given": "The connection is lost after Book", "when": "Waits 10 seconds", "then": "Says there was no answer and leads to My bookings, never says it failed", "proves": ["E2"]}, {"id": "AC-05", "given": "Not signed in, 10:30 chosen", "when": "Books, then signs in", "then": "Back at step 2 with room and time kept", "proves": ["BR-03"]}]},
+  {"id": "UC-02", "name": "Cancel a booking", "phase": "Before", "status": "Draft", "goal": "A room nobody needs is free for others.", "actor": "Reader who booked", "trigger": "Opens a booking in My bookings", "before": "The booking has not begun", "result": "The time is free again and the booking is gone from the list", "notes": ["It cannot be undone, so it is asked once, with the consequence."], "main": [{"screen": "one", "tap": "Cancel the booking", "does": "asks to cancel"}, {"screen": "sure", "tap": "Cancel it", "does": "confirms"}, {"screen": "off"}], "branches": [{"id": "E1", "kind": "error", "from": 2, "when": "No connection", "screens": [{"screen": "stay"}], "to": "2"}], "fail": "The booking still holds", "rights": {"Reader": "Own bookings", "Desk": true},
+  "rules": [{"id": "BR-04", "at": ["1"], "broken": "No button to cancel"}], "states": [["One booking", "It has begun", "No button to cancel", "My bookings"], ["Cancel it?", "Request on its way", "Button says so, a second tap does nothing", "Cancelled"]], "accept": [{"id": "AC-01", "given": "A booking for 10:30, it is 10:29", "when": "Cancels and confirms", "then": "It is cancelled, 10:30 is free again", "proves": ["main", "BR-04"]}, {"id": "AC-02", "given": "A booking for 10:30, it is 10:30", "when": "Opens the booking", "then": "There is no button to cancel", "proves": ["BR-04"]}, {"id": "AC-03", "given": "No connection", "when": "Confirms", "then": "Says not cancelled, the booking still holds", "proves": ["E1"]}]},
+  {"id": "UC-03", "name": "Get in at the door", "phase": "On the day", "status": "Draft", "goal": "The door opens, and phone and door display say the same.", "actor": "Reader who booked", "trigger": "Is at the door up to 10 minutes before", "before": "A confirmed booking", "result": "The door is open and its display says In use", "notes": ["The phone says open only after the lock has confirmed it."], "lanes": [{"name": "Phone", "w": 390, "h": 480}, {"name": "Door display", "w": 1280, "h": 720}, {"name": "Sound", "words": true}], "moments": [{"name": "At the door", "event": "The phone knows the booking", "lane": "Phone", "tap": "Open the door", "shows": {"Phone": "p1", "Door display": "d1"}}, {"name": "Opening", "event": "The reader taps Open the door", "shows": {"Phone": "p2", "Door display": "d2"}}, {"name": "Inside", "event": "The lock confirms", "shows": {"Phone": "p3", "Door display": "d3", "Sound": "One short tone from the lock"}}], "branches": [{"id": "A1", "kind": "alt", "when": "Nobody comes for 15 minutes", "shows": "The room is free for others, the phone says so.", "to": "UC-01"}, {"id": "E1", "kind": "error", "when": "The lock does not answer", "shows": "Both displays say it is still closed. The phone shows a code for the keypad.", "to": "1"}], "fail": "The door stays closed, a code for the keypad is shown", "rights": {"Reader": "Own bookings", "Desk": true},
+  "rules": [{"id": "BR-05", "at": ["1"], "broken": "No button yet, the time is shown"}, {"id": "BR-06", "at": ["A1"], "broken": "The room is given back"}], "states": [["Phone", "More than 10 minutes early", "From when the door opens, no button", "Button appears"], ["Door display", "No connection", "Time of the last update, asks for the code", "Updates by itself"]], "accept": [{"id": "AC-01", "given": "A booking for 10:30, it is 10:20", "when": "Taps Open the door", "then": "The door opens, both displays say so", "proves": ["main", "BR-05"]}, {"id": "AC-02", "given": "A booking for 10:30, it is 10:19", "when": "Looks at the phone at the door", "then": "No button, the time from which it opens", "proves": ["BR-05"]}, {"id": "AC-03", "given": "A booking for 10:30, nobody came", "when": "It turns 10:45", "then": "The room is free, the reader is told", "proves": ["A1", "BR-06"]}, {"id": "AC-04", "given": "The lock does not answer", "when": "Taps Open the door", "then": "Both displays say still closed, the phone shows the code", "proves": ["E1"]}]},
+  {"id": "S-01", "name": "Sign in with a code", "shared": true, "status": "Draft", "goal": "One way to sign in for every use case that needs an account.", "actor": "Reader who is not signed in", "trigger": "A step needs an account", "result": "Back at the same step, with everything entered", "main": [{"screen": "sign", "tap": "Send the code", "does": "asks for a code"}, {"screen": "code"}], "branches": [{"id": "E1", "kind": "error", "from": 2, "tap": "Confirm", "when": "Wrong code", "screens": [{"screen": "wrong"}], "to": "2"}], "fail": "Not signed in, the chosen time is kept", "rules": [{"id": "BR-07", "at": ["2"], "broken": "E1, how many tries are left"}], "data": [["Code", "Yes", "6 digits, valid for 10 minutes", "This code is not right"]], "states": [["Enter the code", "The code is too old", "Says so, offers a new one", "New code"]], "accept": [{"id": "AC-01", "given": "The code has arrived", "when": "Enters it", "then": "Signed in, back at the same step", "proves": ["main"]}, {"id": "AC-02", "given": "The code has arrived", "when": "Enters a wrong one", "then": "Says it is not right and that 2 tries are left", "proves": ["E1", "BR-07"]}, {"id": "AC-03", "given": "Two wrong tries", "when": "Enters a third wrong one", "then": "The code is no longer valid, a new one is offered", "proves": ["BR-07"]}]}], "author": "Design team (invented)", "spec": true, "roles": ["Visitor", "Reader", "Desk"], "rules": [{"id": "BR-01", "rule": "A room has one booking for the same time.", "source": "House rules (invented)"}, {"id": "BR-02", "rule": "The number of people is not above the seats of the room.", "source": "House rules (invented)"}, {"id": "BR-03", "rule": "Booking needs an account. Looking at free rooms does not.", "source": "House rules (invented)"}, {"id": "BR-04", "rule": "A booking can be cancelled until it begins.", "source": "House rules (invented)"}, {"id": "BR-05", "rule": "The door opens from 10 minutes before the time, the tenth minute included.", "source": "House rules (invented)"}, {"id": "BR-06", "rule": "After 15 minutes without anyone the room is free again.", "source": "House rules (invented)"}, {"id": "BR-07", "rule": "A code has 6 digits. After 3 wrong tries a new one is needed.", "source": "Proposal", "proposed": true}], "open": [{"question": "May the desk cancel for a reader without a reason?", "who": "Head of the library", "cases": ["UC-02"]}], "object": {"name": "a booking", "states": [{"name": "Booked"}, {"name": "In use"}, {"name": "Finished", "final": true}, {"name": "Cancelled", "final": true}, {"name": "Given back", "final": true}], "moves": [{"from": "Booked", "event": "The lock confirms", "guard": "From 10 minutes before (BR-05)", "to": "In use", "case": "UC-03"}, {"from": "In use", "event": "The time is over", "to": "Finished"}, {"from": "Booked", "event": "The reader cancels", "guard": "Not begun (BR-04)", "to": "Cancelled", "case": "UC-02"}, {"from": "Booked", "event": "Nobody comes", "guard": "After 15 minutes (BR-06)", "to": "Given back", "case": "UC-03"}]},
+  "why": {"BR-06": "Desk notes: groups often come 12 minutes late"}}
 ```
 
 ---
@@ -927,18 +1029,19 @@ return {pages: out.length, good: out.filter(x => x.findings && !x.findings.lengt
 
 ## File: `scripts/figma_flows.js`
 
-// Builds the flows of a feature in a Figma design file: one board for each use case, screens side by side, arrows from the control that is used, one overview. Real layers, colour variables, text styles, screens as components.
+// Builds the flows of a feature in a Figma design file: pages of one width (1920) in a row, as high as they need: cover, history, overview, then one page for each use case with its facts, path, branches, rules, states and criteria. Real layers, colour variables, text styles, no pictures.
 // Made ready by flows.py, which puts the content in place of DECK and the job in place of JOB. Needs a tool that runs code in the file and may write. Writes only into a page of its own.
-const D = /*DECK*/null, JOB = /*JOB*/null, W = D.words, G = D.grid;
-const HEX = Object.assign({ink: '#16202B', paper: '#FFFFFF', ground: '#F3F5F8', soft: '#55636F', line: '#CBD3DB', action: '#1D4ED8', tint: '#E8EFFD', bad: '#B91C1C', badtint: '#FDECEC', good: '#1F7A54', goodtint: '#E6F4EC', note: '#FFF7E0', dark: '#10161D', darkcard: '#1E2833', darkline: '#6B7A8A', darksoft: '#B4C0CC', ui: '#0F5C4D', uitint: '#E3F1EE', onui: '#FFFFFF', darkui: '#7FD6C2'}, D.colors || {});
+const D = /*DECK*/null, JOB = /*JOB*/null, W = D.words;
+const HEX = Object.assign({ink: '#16202B', paper: '#FFFFFF', ground: '#F3F5F8', soft: '#55636F', line: '#CBD3DB', action: '#1D4ED8', tint: '#E8EFFD', bad: '#B91C1C', badtint: '#FDECEC', good: '#1F7A54', goodtint: '#E6F4EC', note: '#FFF7E0', dark: '#10161D', darkcard: '#1E2833', darkline: '#6B7A8A', darksoft: '#B4C0CC', ui: '#0F5C4D', uitint: '#E3F1EE', onui: '#FFFFFF', darkui: '#7FD6C2', edit: '#8A4B00'}, D.colors || {});
 const FAM = D.font || 'Inter', have = (await figma.listAvailableFontsAsync()).filter(f => f.fontName.family === FAM).map(f => f.fontName.style);
 const pick = (...s) => s.find(x => have.includes(x)), R = pick('Regular', 'Book', 'Roman'), B = pick('Semi Bold', 'SemiBold', 'Bold', 'Medium');
 if (!R || !B) throw new Error('The font ' + FAM + ' is not here in regular and bold. Name another in "font".');
 await figma.loadFontAsync({family: FAM, style: R}); await figma.loadFontAsync({family: FAM, style: B});
-const ROLE = {title: [72, 1], lead: [44, 0], name: [36, 1], body: [36, 0], strong: [36, 1], label: [32, 0], mark: [32, 1], ptitle: [52, 1], phead: [28, 1], pbody: [24, 0], pstrong: [24, 1], pnote: [20, 0]};
-let page = figma.root.children.find(p => p.name === D.name);
-if (JOB.first) { if (page) { await figma.setCurrentPageAsync(page); if (page.children.length) throw new Error('A page "' + D.name + '" with content is there already. Take another name, nothing was changed.'); } else { page = figma.createPage(); page.name = D.name; } }
+const ROLE = {title: [64, 1], ptitle: [36, 1], phead: [24, 1], plead: [22, 0], pbody: [18, 0], pstrong: [18, 1], act: [16, 0], pnote: [16, 0], pmark: [16, 1]};
+let page = figma.root.children.find(p => p.name === D.name), shelf = figma.root.children.find(p => p.name === W.screens);
+if (JOB.first) { if (page) { await figma.setCurrentPageAsync(page); if (page.children.length) throw new Error('A page "' + D.name + '" with content is there already. Take another name, nothing was changed.'); } else { page = figma.createPage(); page.name = D.name; } if (Object.values(D.screens).some(s => !s.node)) { if (!shelf) { shelf = figma.createPage(); shelf.name = W.screens; } await shelf.loadAsync(); if (shelf.children.some(n => n.name === D.name)) throw new Error('The page "' + W.screens + '" has a section "' + D.name + '" already. Nothing was changed.'); } }
 if (!page) throw new Error('Run the first part first.');
+if (shelf) await shelf.loadAsync();
 await figma.setCurrentPageAsync(page);
 const cols = await figma.variables.getLocalVariableCollectionsAsync(); let col = cols.find(c => c.name === 'Flows: ' + D.name); const V = {};
 if (!col) { col = figma.variables.createVariableCollection('Flows: ' + D.name); for (const k in HEX) { const v = figma.variables.createVariable(k, col, 'COLOR'); v.scopes = ['ALL_FILLS', 'STROKE_COLOR']; v.setValueForMode(col.modes[0].modeId, figma.util.rgb(HEX[k])); V[k] = v; } }
@@ -983,52 +1086,74 @@ function parts(f, list, dark) { const K = dark ? {t: 'paper', s: 'darksoft', l: 
     else if (k === 'push') { const s = A(f, 'V', {n: 'Room'}); s.layoutSizingHorizontal = 'FILL'; s.layoutSizingVertical = 'FILL'; }
     else if (k === 'sheet') { const v = figma.createRectangle(); v.name = 'Dimmed'; f.appendChild(v); v.layoutPositioning = 'ABSOLUTE'; v.resize(f.width, f.height); v.x = v.y = 0; v.fills = [C('ink')]; v.opacity = .5; const b = A(f, 'V', {n: p.t || 'Sheet', g: 14, p: 24, f: dark ? 'darkcard' : 'paper'}); b.layoutPositioning = 'ABSOLUTE'; b.resize(f.width, 100); b.layoutSizingHorizontal = 'FIXED'; b.layoutSizingVertical = 'HUG'; b.topLeftRadius = b.topRightRadius = 24; parts(b, p.items, dark); b.x = 0; b.y = f.height - b.height; b.constraints = {horizontal: 'STRETCH', vertical: 'MAX'}; }
   } }
-const made = [], section = (n, x, y) => { const s = figma.createSection(); s.name = n; page.appendChild(s); s.x = x; s.y = y; return s; };
-const board = (p, n, w, h, x, y) => { const f = figma.createFrame(); f.name = n; f.resize(w, h); f.fills = [C('ground')]; put(f, p, x, y); f.exportSettings = [{format: 'PDF'}]; made.push([n, f.id]); return f; };
-const pill = (p, s, f, c, o = {}) => { const b = A(p, 'H', Object.assign({n: s, px: 20, py: 8, r: 40, f, mid: 1, g: 10}, o)); if (o.icon) icon(b, o.icon, o.is || 28, c); T(b, s, o.role || 'mark', {c, hug: 1}); return b; };
+const made = [], section = (n, x, y) => { const s = figma.createSection(); s.name = n; shelf.appendChild(s); s.x = x; s.y = y; return s; };
+const pill = (p, s, f, c, o = {}) => { const b = A(p, 'H', Object.assign({n: s, px: 12, py: 4, r: 40, f, mid: 1, g: 8}, o)); if (o.icon) icon(b, o.icon, o.is || 28, c); T(b, s, o.role || 'pmark', {c, hug: 1}); return b; };
+const tag = (p, t) => { if (t) pill(p, W[t], t === 'new' ? 'good' : 'edit', 'paper', {n: 'Tag ' + t, role: 'pnote', px: 10, py: 1}); };
 const link = (b, id) => { for (const t of b.findAll(q => q.type === 'TEXT')) t.hyperlink = {type: 'NODE', value: id}; };
-const source = {}; const known = () => { for (const c of page.findAllWithCriteria({types: ['COMPONENT']})) if (c.name.startsWith('Screen ')) source[c.name.slice(7).split(' · ')[0]] = c; };
+const source = {}; const known = () => { const s = shelf && shelf.children.find(n => n.type === 'SECTION' && n.name === D.name); if (s) for (const c of s.children) if (c.name.startsWith('Screen ')) source[c.name.slice(7).split(' · ')[0]] = c; };
 async function screen(p, key, x, y, w) { const s = D.screens[key]; let n; if (s.node) { const q = await figma.getNodeByIdAsync(s.node); if (!q) throw new Error('No layer ' + s.node + ' for the screen "' + key + '"'); n = q.type === 'COMPONENT' ? q.createInstance() : q.clone(); } else n = source[key].createInstance(); put(n, p); n.rescale(w / n.width); n.x = x; n.y = y; n.name = 'Screen: ' + s.name; return n; }
 function spot(b, s, name, where) { const q = s.findAll(z => z.name === name && z.visible); if (!q.length) { missing.push(where + ': no layer "' + name + '" in ' + s.name); return null; } const r = q[0].absoluteBoundingBox, o = b.absoluteBoundingBox; return {x: r.x - o.x, y: r.y - o.y, w: r.width, h: r.height}; }
-const ring = (b, r, c, n) => { const q = figma.createRectangle(); q.resize(r.w + 12, r.h + 12); q.fills = []; q.strokes = [C(c)]; q.strokeWeight = 4; q.cornerRadius = 14; q.name = n; return put(q, b, r.x - 6, r.y - 6); };
+const ring = (b, r, c, n) => { const q = figma.createRectangle(); q.resize(r.w + 12, r.h + 12); q.fills = []; q.strokes = [C(c)]; q.strokeWeight = 3; q.cornerRadius = 12; q.name = n; return put(q, b, r.x - 6, r.y - 6); };
+// the states of an object, arrows numbered like the rows of the table
+function chart(f, o, y) { const n = o.states.length, pitch = 1776 / n, w = Math.min(240, pitch - 70), h = 56, at = i => 72 + i * pitch, ends = o.states.map(() => []), flat = new Set(), low = [];
+  o.moves.forEach(([a, z], i) => { if (z === a + 1 && !flat.has(a)) { flat.add(a); Arrow(f, [[at(a) + w + 4, y + h / 2], [at(z) - 6, y + h / 2]], 'ink', 'Move ' + (i + 1)); pill(f, String(i + 1), 'ink', 'paper', {role: 'pnote', px: 10, py: 2, x: (at(a) + w + at(z)) / 2 - 24, y: y + h / 2 - 36}); } else { low.push([i, a, z]); ends[a].push([i, 0, z]); ends[z].push([i, 1, a]); } });
+  ends.forEach(e => e.sort((p, q) => p[2] - q[2] || p[0] - q[0] || p[1] - q[1])); const xOf = (s, i, k) => at(s) + w * (ends[s].findIndex(e => e[0] === i && e[1] === k) + 1) / (ends[s].length + 1);
+  low.sort((p, q) => Math.abs(p[1] - p[2]) - Math.abs(q[1] - q[2])); low.forEach(([i, a, z], t) => { const x1 = xOf(a, i, 0), x2 = xOf(z, i, 1), d = y + h + 40 + t * 44; Arrow(f, [[x1, y + h + 4], [x1, d], [x2, d], [x2, y + h + 6]], 'ink', 'Move ' + (i + 1)); pill(f, String(i + 1), 'ink', 'paper', {role: 'pnote', px: 10, py: 2, x: (x1 + x2) / 2 - 16, y: Math.abs(x1 - x2) < 90 ? d + 6 : d - 15}); });
+  o.states.forEach((s, i) => { const k = A(f, 'H', {n: s.n, x: at(i), y, w, h, r: 36, f: s.f ? 'ground' : 'tint', s: s.f ? 'soft' : 'action', sw: s.f ? 4 : 2, main: 'CENTER', mid: 1}); T(k, s.n, 'pstrong', {a: 'CENTER'}); }); return y + h + 40 + low.length * 44 + 8; }
+// one page: 1920 wide for all of them, at least 1080 high. Over the title the use case, below a foot with the topic, the version and the page number
+async function leaf(q) { const f = figma.createFrame(); f.name = String(q.no).padStart(2, '0') + ' ' + q.name; f.resize(1920, 1080); f.fills = [C('paper')]; f.clipsContent = true; put(f, page, (q.no - 1) * 2040, 0); f.exportSettings = [{format: 'PDF'}]; made.push([f.name, f.id]); if (q.list) return cover(f, q);
+  const h = A(f, 'H', {n: 'Over the title', g: 10, mid: 1, x: 72, y: 40}); if (q.id) pill(h, q.id, 'ink', 'paper'); T(h, q.over, 'pnote', {c: 'soft', hug: 1}); if (q.status) pill(h, q.status, 'paper', 'ink', {s: 'line', role: 'pnote', py: 2}); tag(h, q.tag); T(f, q.title, 'ptitle', {x: 72, y: 74, w: 1776}); let y = 134;
+  for (let i = 0; i < q.blocks.length; i++) { const b = q.blocks[i], z = q.blocks[i + 1], room = b.kind === 'path' && z && z.kind === 'branches' && (q.blocks[i + 2] || {}).kind !== 'branches' ? place(b) : 0, near = room && room.x > 800 && room.x + 40 + z.groups.reduce((n, e) => n + e.steps.length, 0) * (1792 / z.cols) - 16 <= 1848;
+    if (b.title) { const t = T(f, b.title, 'phead', {x: 72, y, w: near ? 160 : 700}); if (b.key) { const k = A(f, 'H', {n: W.key, g: 28, mid: 1, x: 72, y}); for (const [c, t, dash, dot] of b.key) { const r = A(k, 'H', {n: t, g: 10, mid: 1}), z = figma.createFrame(); z.resize(80, 32); z.fills = []; z.name = 'Sample'; r.appendChild(z); Arrow(z, [[8, 16], [74, 16]], c, 'Arrow', {dash, dot}); T(r, t, 'pnote', {c: 'soft', hug: 1}); } k.x = near ? 256 : 1848 - k.width; } if (near) T(f, z.title, 'phead', {x: room.x + 40, y, w: 1808 - room.x}); y += t.height + 14; }
+    const top = y; y = await KIND[b.kind](f, b, y); if (near) { y = Math.max(y, await KIND.branches(f, z, top, room.x + 40)); i++; } y += 40; }
+  const e = Math.max(1010, y); f.resize(1920, e + 70); const l = figma.createRectangle(); l.name = 'Line'; l.resize(1776, 2); l.fills = [C('line')]; put(l, f, 72, e); T(f, D.topic, 'pmark', {c: 'soft', x: 72, y: e + 18, w: 460}); T(f, D.stamp, 'pnote', {c: 'soft', x: 542, y: e + 18, w: 1090, a: 'CENTER'}); T(f, W.page.replace('{}', q.no).replace('{}', D.total), 'pmark', {c: 'soft', x: 1642, y: e + 18, w: 206, a: 'RIGHT'}); }
+function cover(f, q) { const l = A(f, 'V', {n: 'Title', x: 96, y: 120, w: 960, g: 24}); pill(l, W.kind, 'action', 'paper'); T(l, D.name, 'title'); T(l, D.goal, 'plead', {c: 'soft'}); if (D.remark) T(l, D.remark, 'pbody', {c: 'soft'});
+  const t = A(f, 'V', {n: 'Facts', g: 0, x: 96, y: 0, w: 960}); for (const [a, b] of q.facts) { const r = A(t, 'H', {n: a, g: 32, py: 12, grow: 1}); rule(r); T(r, a, 'pbody', {c: 'soft', w: 220}); T(r, b, 'pstrong'); } t.y = 960 - t.height; if (l.y + l.height > t.y - 32) over.push('cover: the text on the left is too long');
+  const r = A(f, 'V', {n: W.contents, x: 1152, y: 0, w: 768, h: 1080, px: 72, py: 120, g: 20, f: 'ground'}); T(r, W.contents, 'phead'); for (const [a, b, no, g] of q.list) { const c = A(r, 'H', {n: 'To page ' + no, g: 16, mid: 1, grow: 1}); T(c, a, 'pstrong', {w: 72}); T(c, b, 'pbody'); tag(c, g); T(c, String(no), 'pstrong', {w: 40, a: 'RIGHT'}); } if (q.list.length > 19) over.push('cover: the contents are too long'); }
+// what stands on a page, one below the other: each draws from y on and says where it ends
+const place = q => { const n = q.steps.length, tall = D.device.h >= D.device.w, cols = Math.max(n, tall ? 4 : 2), w = Math.min((1776 - (tall ? 104 : 130) * (cols - 1)) / cols, 650 * D.device.w / D.device.h), pitch = n > 1 ? Math.min(w + (tall ? 200 : 130), (1776 - w) / (n - 1)) : 500; return {w, pitch, x: 72 + (n - 1) * pitch + w}; };
+const KIND = {
+  overview(f, q, y) { const n = q.phases.length, g = 24, w = (1776 - g * (n - 1)) / n; let end = y; const card = (p, c, o) => { const k = A(p, 'V', Object.assign({n: 'To page ' + c.no, g: 6, p: 18, r: 14, f: 'paper', s: 'line'}, o)); const h = A(k, 'H', {n: 'Head', g: 10, mid: 1, grow: 1}); pill(h, c.id, c.shared ? 'soft' : 'action', 'paper'); T(h, c.status, 'pnote', {c: 'soft', hug: 1}); tag(h, c.tag); T(k, c.name, 'phead'); T(k, c.count, 'pnote', {c: 'soft'}); if (c.next) T(k, c.next, 'pnote'); };
+    q.phases.forEach((p, i) => { const v = A(f, 'V', {n: p, g: 14, p: 18, r: 18, f: 'ground', x: 72 + i * (w + g), y, w}); T(v, p, 'pstrong'); q.cases.filter(c => !c.shared && c.phase === p).forEach(c => card(v, c, {grow: 1})); end = Math.max(end, v.y + v.height); });
+    const shared = q.cases.filter(c => c.shared); if (shared.length) { const r = A(f, 'V', {n: W.shared, g: 14, p: 18, r: 18, s: 'line', d: 1, x: 72, y: end + 20, w: 1776}); T(r, W.shared, 'pstrong'); const l = A(r, 'H', {n: 'Row', g: 24, grow: 1}); shared.forEach(c => card(l, c, {w: 420})); end = r.y + r.height; } return end; },
+  about(f, q, y) { const l = A(f, 'V', {n: W.facts, x: 72, y, w: q.notes.length ? 1040 : 1776, g: 0}); T(l, q.goal, 'plead', {c: 'soft'}); A(l, 'V', {n: 'Room', h: 16}); for (const [a, b] of q.facts) { const r = A(l, 'H', {n: a, g: 24, py: 9, grow: 1}); rule(r); T(r, a, 'pbody', {c: 'soft', w: 200}); T(r, b, 'pbody'); }
+    if (!q.notes.length) return l.y + l.height; const g = A(f, 'V', {n: W.notes, g: 8, p: 22, r: 16, f: 'note', x: 1176, y, w: 672}); T(g, W.notes, 'pstrong'); q.notes.forEach((x, i) => { const k = A(g, 'H', {n: 'Note ' + (i + 1), g: 8, grow: 1}); T(k, (i + 1) + '.', 'pbody', {w: 22}); T(k, x, 'pbody'); }); return Math.max(l.y + l.height, g.y + g.height); },
+  // the main path: screens in a row; under a screen the branches that leave it
+  async path(f, q, y) { const n = q.steps.length, {w, pitch} = place(q), at = i => 72 + i * pitch; let end = y;
+    if (q.steps.some(m => m.rules)) { q.steps.forEach((m, i) => { if (m.rules) pill(f, m.rules.join(', '), 'paper', 'ink', {n: W.rule, s: 'soft', role: 'pnote', py: 2, x: at(i), y}); }); y += 34; } y += 40;
+    for (let i = 0; i < n; i++) { const m = q.steps[i]; caption(f, m, at(i), y, 'action', pitch); m.node = await screen(f, m.screen, at(i), y, w); const b = m.node.y + m.node.height; end = Math.max(end, b);
+      for (const e of m.go || []) if (e.tap) { const r = spot(f, m.node, e.tap, q.name + ' ' + e.id); if (r) { ring(f, r, tone(e), 'Used: ' + e.tap); const g = pill(f, e.id, tone(e), 'paper', {x: 0, y: 0, role: 'pnote', px: 8, py: 1}); g.x = r.x + r.w - 6; g.y = r.y + r.h / 2 - g.height / 2; } }
+      if (m.go) { const g = A(f, 'H', {n: W.else, g: 8, x: at(i), y: b + 12}); for (const e of m.go) pill(g, e.id, tone(e), 'paper'); end = Math.max(end, g.y + g.height); } }
+    for (let i = 0; i < n - 1; i++) step(f, q, q.steps[i], at(i), at(i + 1), w, 'action'); return end; },
+  // the branches, each in a field of its own: where it leaves, what happened, its screens, where it goes on
+  async branches(f, q, y, left = 72) { const wide = 1792 / q.cols, w = Math.min(wide - 128, 580 * D.device.w / D.device.h), box = []; let c = 0, top = 0, end = 0;
+    for (const e of q.groups) { const n = e.steps.length, x = left + c * wide, b = A(f, 'V', {n: e.id, x, y, w: n * wide - 16, h: 100, r: 16, f: 'ground'}), h = A(f, 'V', {n: 'When', x: x + 20, y: y + 14, w: n * wide - 56, g: 2}), r = A(h, 'H', {n: 'From', g: 10, mid: 1, grow: 1}); T(r, e.where, 'pnote', {c: 'soft', hug: 1}); if (e.rules) pill(r, e.rules.join(', '), 'paper', 'ink', {n: W.rule, s: 'soft', role: 'pnote', py: 1, px: 10}); tag(r, e.tag); T(h, e.when, 'pstrong', {c: tone(e)}); box.push([e, b, x + 20]); top = Math.max(top, h.y + h.height + 52); c += n; }
+    for (const [e, b, x] of box) { const n = e.steps.length, col = tone(e), x0 = i => x + i * wide; for (let i = 0; i < n; i++) { const m = e.steps[i]; caption(f, m, x0(i), top, col, wide - 12); m.node = await screen(f, m.screen, x0(i), top, w); } for (let i = 0; i < n - 1; i++) step(f, q, e.steps[i], x0(i), x0(i + 1), w, col, e.kind === 'error');
+      const last = e.steps[n - 1].node, t = A(f, 'H', {n: e.no ? 'To page ' + e.no : 'Then: ' + e.then, g: 8, mid: 1, x: last.x, y: last.y + last.height + 12, w: wide - 56}); icon(t, e.to === 'end' ? 'yes' : e.back ? 'left' : 'next', 20, col); T(t, e.then, 'pstrong', {c: col}); end = Math.max(end, t.y + t.height + 16); }
+    for (const [, b] of box) { b.resize(b.width, end - y); } return end; },
+  // several displays: rows are displays, columns are moments
+  async lanes(f, q, y) { const n = q.moments.length, gap = 72, w = (1776 - gap * (Math.max(n, 3) - 1)) / Math.max(n, 3), at = i => 72 + i * (w + gap), top = q.moments.map((m, i) => { const h = A(f, 'V', {n: 'Moment ' + m.no, g: 4, x: at(i), y, w}), r = A(h, 'H', {n: 'Number', g: 10, mid: 1, grow: 1}); pill(r, String(m.no), 'action', 'paper'); T(r, m.name, 'pstrong', {hug: 1}); if (m.rules) pill(r, m.rules.join(', '), 'paper', 'ink', {n: W.rule, s: 'soft', role: 'pnote', py: 1, px: 10}); T(h, m.event, 'pnote', {c: 'soft'}); return h; }); y = Math.max(...top.map(h => h.y + h.height)) + 16;
+    for (const l of q.lanes) { T(f, l.name, 'pmark', {x: 72, y, w: 900, c: 'soft'}); const h = l.words ? 0 : Math.min(l.h * w / l.w, 400), lw = l.words ? w : l.w * h / l.h; let end = h; for (let i = 0; i < n; i++) { const m = q.moments[i], v = (m.shows || {})[l.name]; if (l.words || !v) { const b = A(f, 'V', {n: l.name + ' ' + m.no, p: 12, r: 12, main: 'CENTER', s: 'line', d: !l.words, f: l.words ? 'ground' : null, x: at(i), y: y + 26, w: lw}); T(b, v || (l.words ? '–' : W.nothing), l.words ? 'pbody' : 'pnote', {c: v ? 'ink' : 'soft'}); if (h) { b.resize(lw, h); b.layoutSizingVertical = 'FIXED'; } end = Math.max(end, b.height); }
+        else { m.got = m.got || {}; m.got[l.name] = await screen(f, v, at(i), y + 26, lw); const s = D.screens[v], t = T(f, s.id + (s.tag ? ' · ' + W[s.tag] : ''), 'pnote', {c: 'soft', x: 0, y}); t.x = Math.max(at(i) + lw - t.width, i ? at(i) : 72 + 240); } } y += 44 + end; }
+    for (let i = 0; i < n - 1; i++) { const m = q.moments[i], s = m.got && m.got[m.lane]; if (m.tap && s) { const r = spot(f, s, m.tap, q.name + ' ' + m.no); if (r) { ring(f, r, 'action', 'Used: ' + m.tap); const ex = at(i + 1) - 6, ry = r.y + r.h / 2, right = s.x + s.width; if (r.x + r.w > right - 90) Arrow(f, [[r.x + r.w + 6, ry], [ex, ry]], 'action', 'Arrow ' + m.no, {dot: 1}); else { const yl = s.y + s.height + 9, xm = right + (ex - right) / 2; Arrow(f, [[r.x + r.w / 2, r.y + r.h + 6], [r.x + r.w / 2, yl], [xm, yl], [xm, ry], [ex, ry]], 'action', 'Arrow ' + m.no, {dot: 1}); } } } else { const h = top[i]; Arrow(f, [[at(i + 1) - 62, h.y + 16], [at(i + 1) - 8, h.y + 16]], 'ink', 'Arrow ' + m.no, {}); } } return y - 18; },
+  tables(f, q, y) { if (q.chart) y = chart(f, q.chart, y + 6); for (const t of q.tables) { if (t.title) { const h = T(f, t.title, 'phead', {x: 72, y, w: 1776}); y = h.y + h.height + 2; } const g = A(f, 'V', {n: t.title || 'Table', g: 0, x: 72, y, w: 1776});
+      [t.head].concat(t.rows).forEach((r, j) => { const l = A(g, 'H', {n: j ? r[0] : 'Head', g: 32, py: j ? 9 : 6, grow: 1}); if (j) rule(l); r.forEach((c, z) => { const mark = j && !z && t.tags && t.tags[j - 1], p = mark ? A(l, 'V', {n: 'Cell', g: 4, w: t.ws[0]}) : l; T(p, c, j ? (z ? 'pbody' : 'pstrong') : 'pmark', t.ws[z] && !mark ? {w: t.ws[z], c: j ? 'ink' : 'soft'} : {c: j ? 'ink' : 'soft'}); if (mark) tag(p, mark); }); }); y = g.y + g.height + 28; } return y - 28; }
+};
+const tone = e => e.kind === 'error' ? 'bad' : 'ink', rule = r => { r.strokes = [C('line')]; r.strokeTopWeight = 1.5; r.strokeBottomWeight = r.strokeLeftWeight = r.strokeRightWeight = 0; };
+function caption(f, m, x, y, color, room) { const s = D.screens[m.screen], h = A(f, 'H', {n: 'Caption ' + m.no, g: 8, mid: 1, x, y: 0, w: room - 24}); pill(h, m.no + ' · ' + s.id, color, 'paper'); tag(h, s.tag); T(h, s.name, 'pstrong'); h.y = y - 8 - h.height; }
+function step(f, q, m, x, next, w, color, dash) { const s = m.node, right = s.x + s.width; let sy = s.y + s.height / 2, sx = right + 6, from = null; if (m.tap) { const r = spot(f, s, m.tap, q.name + ' ' + m.no); if (r) { ring(f, r, color, 'Used: ' + m.tap); sy = r.y + r.h / 2; sx = r.x + r.w + 6; if (sx < right - 70) { sy = r.y + r.h + 18; from = [r.x + r.w / 2, r.y + r.h + 6]; } } }
+  const sys = !m.tap; Arrow(f, from ? [from, [from[0], sy], [next - 6, sy]] : [[sx, sy], [next - 6, sy]], sys ? 'ink' : color, 'Arrow ' + m.no, {dash: sys || dash, dot: !sys}); const t = T(f, m.does, 'act', {x: right + 14, y: 0, w: next - right - 26, c: sys ? 'ink' : color}); t.y = sy - 12 - t.height; if (t.y < s.y) t.y = sy + 12; }
 // the screens, once each, as components
-if (JOB.screens) { let s = page.children.find(n => n.type === 'SECTION' && n.name === W.screens); const i0 = JOB.screens[0]; if (!s) s = section(W.screens, 7400, 0); const names = Object.keys(D.screens).filter(k => !D.screens[k].node); let x = 120, y = 120, tall = 0;
+if (JOB.screens) { let s = shelf.children.find(n => n.type === 'SECTION' && n.name === D.name); const i0 = JOB.screens[0]; if (!s) s = section(D.name, Math.max(0, ...shelf.children.map(n => n.x + n.width + 400)), 0); const names = Object.keys(D.screens).filter(k => !D.screens[k].node); let x = 120, y = 120, tall = 0;
   names.forEach((k, i) => { const q = D.screens[k], w = q.w || D.device.w, h = q.h || D.device.h; if (x + w > 4120 && x > 120) { x = 120; y += tall + 120; tall = 0; }
     if (i >= i0 && i < JOB.screens[1]) { const z = q.zoom || 1, c = figma.createComponent(); c.name = 'Screen ' + k + ' · ' + q.name; c.layoutMode = 'VERTICAL'; c.resize(w / z, h / z); c.primaryAxisSizingMode = c.counterAxisSizingMode = 'FIXED'; c.itemSpacing = q.gap ?? 16; c.paddingLeft = c.paddingRight = w > h ? 48 : 24; c.paddingTop = w > h ? 36 : 56; c.paddingBottom = w > h ? 36 : 32; c.cornerRadius = w > h ? 20 : 36; c.clipsContent = true; c.fills = [C(q.dark ? 'dark' : 'paper')]; c.strokes = [C(q.dark ? 'darkline' : 'line')]; c.strokeWeight = 2; if (q.mid) c.primaryAxisAlignItems = 'CENTER'; put(c, s, x, y); parts(c, q.ui, q.dark);
       const low = Math.max(0, ...c.children.filter(v => v.layoutPositioning !== 'ABSOLUTE').map(v => v.y + v.height)) * z; if (low > h - 8) over.push('screen ' + k + ': its content is ' + Math.round(low - h + 8) + ' px too high'); for (const t of c.findAll(v => v.type === 'TEXT')) { const m = t.absoluteBoundingBox, o = t.parent.absoluteBoundingBox; if (m.x + m.width > o.x + o.width + 2) over.push('screen ' + k + ': "' + t.characters.slice(0, 40) + '" is cut at the right'); } if (z !== 1) c.rescale(z); made.push([c.name, c.id]); }
     x += w + 80; tall = Math.max(tall, h); });
   s.resizeWithoutConstraints(4240, y + tall + 120); }
 known();
-// each use case: its board and its table of states
-for (const [id, top0] of JOB.uses || []) { const u = D.cases.find(c => c.id === id), S = section(u.id + ' ' + u.name, 0, top0), lanes = u.lanes, H = u.height, b = board(S, u.id + ' ' + W.flow, u.width, H, 120, 120), X = 920;
-  const side = A(b, 'V', {n: W.about, x: 120, y: 120, w: 720, g: 36}); const top = A(side, 'H', {n: 'ID', g: 16, mid: 1}); pill(top, u.id, 'ink', 'paper'); pill(top, u.status, 'paper', 'ink', {s: 'line'}); T(side, u.name, 'title'); T(side, u.goal, 'lead', {c: 'soft'});
-  const facts = A(side, 'V', {n: W.facts, g: 28, p: 36, r: 24, f: 'paper', grow: 1}); for (const k of ['actor', 'trigger', 'before', 'result']) if (u[k]) { const g = A(facts, 'V', {n: W[k], g: 4, grow: 1}); T(g, W[k], 'mark', {c: 'soft'}); T(g, u[k], 'body'); }
-  if (u.notes) { const g = A(side, 'V', {n: W.notes, g: 20, p: 36, r: 24, f: 'note', grow: 1}); T(g, W.notes, 'mark'); u.notes.forEach((x, i) => { const r = A(g, 'H', {n: 'Note ' + (i + 1), g: 16, grow: 1}); T(r, (i + 1) + '.', 'label', {hug: 1}); T(r, x, 'label'); }); }
-  const key = A(b, 'V', {n: W.key, g: 14, x: 120, y: 0, w: 720}); const kr = (c, t, dash) => { const r = A(key, 'H', {n: t, g: 20, mid: 1, grow: 1}), h = figma.createFrame(); h.resize(96, 48); h.fills = []; h.name = 'Sample'; r.appendChild(h); Arrow(h, [[8, 24], [90, 24]], c, 'Arrow', {dash, dot: c === 'action'}); T(r, t, 'label', {c: 'soft'}); }; kr('action', W.k_action); if (u.uses.system) kr('ink', W.k_system, 1); if (u.uses.alt && !lanes) kr('ink', W.k_alt); if (u.uses.error && !lanes) kr('bad', W.k_error, 1); T(key, D.stamp, 'label', {c: 'soft'}); key.y = H - 100 - key.height; if (side.y + side.height > key.y - 40) over.push(u.id + ': the text on the left is ' + Math.round(side.y + side.height + 40 - key.y) + ' px too high');
-  const badge = (p, s, c, x, y) => pill(p, s, c, 'paper', {x, y, px: 18, py: 6});
-  if (!lanes) { const cw = G.cw, pitch = cw + G.gap, sh = G.sh, at = c => X + c * pitch, y1 = 208, y2 = y1 + sh + 308, seen = {};
-    const cap = async (k, c, y, tag, color) => { const h = A(b, 'H', {n: 'Caption ' + tag, g: 14, mid: 1, x: at(c), y: y - 80, w: cw + 60}); pill(h, tag, color, 'paper', {px: 18, py: 6}); T(h, D.screens[k].name, 'name'); if (h.height > 74) { h.y = y - 14 - h.height; } return screen(b, k, at(c), y, cw); };
-    const step = (s, m, c, y, color, dash, n) => { let sy = y + sh / 2, sx = at(c) + cw + 6, r = null, from = null; if (m.tap) { r = spot(b, s, m.tap, u.id + ' ' + n); if (r) { ring(b, r, color, 'Used: ' + m.tap); sy = r.y + r.h / 2; sx = r.x + r.w + 6; if (sx < at(c) + cw - 70) { sy = r.y + r.h + 20; from = [r.x + r.w / 2, r.y + r.h + 6]; } } } const sys = !m.tap; Arrow(b, from ? [from, [from[0], sy], [at(c + 1) - 8, sy]] : [[sx, sy], [at(c + 1) - 8, sy]], sys ? 'ink' : color, 'Arrow ' + n, {dash: sys || dash, dot: !sys}); const t = T(b, m.does, 'label', {x: at(c) + cw + 16, y: 0, w: G.gap - 34, c: sys ? 'ink' : color}); t.y = sy - 18 - t.height; if (t.y < y) t.y = sy + 18; };
-    for (let i = 0; i < u.main.length; i++) { const m = u.main[i]; seen[i] = await cap(m.screen, i, y1, String(i + 1), 'action'); if (i < u.main.length - 1) step(seen[i], m, i, y1, 'action', 0, (i + 1) + ' to ' + (i + 2)); }
-    for (const e of u.branches) { const err = e.kind === 'error', color = err ? 'bad' : 'ink', o = seen[e.from - 1], ox = at(e.from - 1) + 40 + e.k * 40, tx = at(e.col) + 40, y0 = y1 + sh, ty = y0 + 26 + e.track * 22; if (e.tap) { const r = spot(b, o, e.tap, u.id + ' ' + e.id); if (r) { ring(b, r, color, 'Used: ' + e.tap); const g = badge(b, e.id, color, 0, 0); g.x = r.x + r.w + 2; g.y = r.y + r.h / 2 - g.height / 2; } }
-      Arrow(b, Math.abs(ox - tx) < 1 ? [[ox, y0 + 4], [ox, y2 - 96]] : [[ox, y0 + 4], [ox, ty], [tx, ty], [tx, y2 - 96]], color, 'Branch ' + e.id, {dash: err}); T(b, e.when, 'label', {c: color, x: tx + 22, y: y0 + 84, w: cw + G.gap - 80});
-      for (let i = 0; i < e.screens.length; i++) { const m = e.screens[i], s = await cap(m.screen, e.col + i, y2, e.id + (e.screens.length > 1 ? '.' + (i + 1) : ''), color); if (i < e.screens.length - 1) step(s, m, e.col + i, y2, color, err, e.id + '.' + (i + 1)); }
-      const t = A(b, 'H', {n: 'Then: ' + e.then, px: 20, py: 10, r: 14, g: 12, mid: 1, f: 'paper', s: color, x: at(e.col + e.screens.length - 1), y: y2 + sh + 22, w: cw}); icon(t, e.to === 'end' ? 'yes' : +e.to <= e.from ? 'left' : 'next', 28, color); T(t, e.then, 'mark', {c: color}); if (y2 + sh + 22 + t.height > H - 20) over.push(u.id + ' ' + e.id + ': the line under the screen is too long'); } }
-  else { const n = u.moments.length, gap = 120, cw = (3440 - gap * (n - 1)) / n, at = i => X + i * (cw + gap); let y = 120, tall = 0; const heads = u.moments.map((m, i) => { const h = A(b, 'V', {n: 'Moment ' + (i + 1), g: 10, x: at(i), y, w: cw}); const r = A(h, 'H', {n: 'Number', g: 14, mid: 1, grow: 1}); pill(r, String(i + 1), 'action', 'paper', {px: 18, py: 6}); T(r, m.name, 'name'); T(h, m.event, 'label', {c: 'soft'}); tall = Math.max(tall, h.height); return h; }); y += tall + 40; const got = {};
-    for (const l of lanes) { const h = l.words ? 0 : Math.min(l.h * cw / l.w, 640), lw = l.words ? cw : l.w * h / l.h; T(b, l.name, 'mark', {x: X, y, w: 3440, c: 'soft'}); y += 58; let low = h; for (let i = 0; i < n; i++) { const v = (u.moments[i].shows || {})[l.name]; if (l.words || !v || !D.screens[v]) { const f = A(b, 'V', {n: l.name + ' ' + (i + 1), p: 28, r: 20, main: 'CENTER', s: 'line', d: !l.words, f: l.words ? 'paper' : null, x: at(i), y, w: lw}); T(f, v || (l.words ? '–' : W.nothing), 'label', {c: v ? 'ink' : 'soft'}); if (h) { f.resize(lw, h); f.layoutSizingVertical = 'FIXED'; } low = Math.max(low, f.height); } else got[l.name + i] = await screen(b, v, at(i), y, lw); } y += low + 56; }
-    for (let i = 0; i < n - 1; i++) { const m = u.moments[i]; const hy = heads[i].y + 26; if (m.tap && got[m.lane + i]) { const r = spot(b, got[m.lane + i], m.tap, u.id + ' ' + (i + 1)); if (r) { ring(b, r, 'action', 'Used: ' + m.tap); const ex = at(i + 1) - 8, ry = r.y + r.h / 2, under = r.y + r.h + 6, right = got[m.lane + i].x + got[m.lane + i].width; if (r.x + r.w > right - 160) Arrow(b, [[r.x + r.w + 6, ry], [ex, ry]], 'action', 'Arrow ' + (i + 1) + ' to ' + (i + 2), {dot: 1}); else { const low = got[m.lane + i].y + got[m.lane + i].height + 24, mid = right + 50; Arrow(b, [[r.x + r.w / 2, under], [r.x + r.w / 2, low], [mid, low], [mid, ry], [ex, ry]], 'action', 'Arrow ' + (i + 1) + ' to ' + (i + 2), {dot: 1}); } } } else Arrow(b, [[at(i) + cw * .75, hy], [at(i + 1) - 16, hy]], 'ink', 'Arrow ' + (i + 1) + ' to ' + (i + 2), {dash: 1}); }
-    if (u.branches.length) { T(b, W.else, 'mark', {x: X, y, c: 'soft'}); y += 58; tall = 0; const w = (3440 - 40 * (u.branches.length - 1)) / u.branches.length; u.branches.forEach((e, i) => { const f = A(b, 'V', {n: e.id, g: 12, p: 28, r: 20, f: 'paper', s: e.kind === 'error' ? 'bad' : 'line', d: e.kind === 'error', x: X + i * (w + 40), y, w}); const r = A(f, 'H', {n: 'Head', g: 14, mid: 1, grow: 1}); pill(r, e.id, e.kind === 'error' ? 'bad' : 'ink', 'paper', {px: 18, py: 6}); T(r, e.when, 'strong'); T(f, e.shows, 'label'); T(f, e.then, 'mark', {c: e.kind === 'error' ? 'bad' : 'ink', n: 'Then: ' + e.then}); tall = Math.max(tall, f.height); }); y += tall; }
-    if (y > H - 60) over.push(u.id + ': the rows are ' + Math.round(y - H + 60) + ' px too high'); }
-  let right = u.width + 240; if (u.states) { u.states.forEach((rows, i) => { const f = board(S, u.id + ' ' + W.states + (u.states.length > 1 ? ' ' + (i + 1) : ''), 1920, 1080, right, 120 + i * 1200); f.fills = [C('paper')]; T(f, u.id + ' ' + W.states, 'ptitle', {x: 72, y: 64, w: 1776}); const t = A(f, 'V', {n: 'Table', g: 0, x: 72, y: 168, w: 1776}); const ws = [300, 440, 560, 0]; [W.head].concat(rows).forEach((r, j) => { const q = A(t, 'H', {n: j ? r[0] + ' ' + j : 'Head', g: 32, py: j ? 18 : 12, grow: 1}); if (j) { q.strokes = [C('line')]; q.strokeTopWeight = 2; q.strokeBottomWeight = q.strokeLeftWeight = q.strokeRightWeight = 0; } r.forEach((c, z) => T(q, c, j && z ? 'pbody' : 'pstrong', ws[z] ? {w: ws[z], c: j ? 'ink' : 'soft'} : {c: j ? 'ink' : 'soft'})); }); T(f, D.stamp, 'pnote', {c: 'soft', x: 72, y: 1020}); if (t.y + t.height > 1000) over.push(u.id + ' ' + W.states + ': the table is too high'); }); right += 1920 + 120; }
-  S.resizeWithoutConstraints(right, Math.max(H + 240, u.states ? u.states.length * 1200 + 120 : 0)); }
-// the overview comes last, because it leads to every board
-if (JOB.overview) { const S = section('00 ' + W.overview, 0, 0), f = board(S, '00 ' + W.overview, 1920, 1080, 120, 120); f.fills = [C('paper')]; const all = {}; for (const s of page.children) if (s.type === 'SECTION') for (const c of D.cases) if (s.name === c.id + ' ' + c.name) all[c.id] = s.children.find(z => z.type === 'FRAME').id;
-  T(f, D.title || D.name, 'ptitle', {x: 72, y: 60, w: 1776}); const g0 = T(f, D.goal, 'pbody', {x: 72, y: 128, w: 1500, c: 'soft'});
-  const n = D.phases.length, g = 24, w = (1776 - g * (n - 1)) / n, y = g0.y + g0.height + 32; let low = 0; const card = (p, c, o) => { const k = A(p, 'V', Object.assign({n: c.id + ' ' + c.name, g: 10, p: 20, r: 16, f: 'paper', s: 'line'}, o)); const h = A(k, 'H', {n: 'Head', g: 10, mid: 1, grow: 1}); pill(h, c.id, c.shared ? 'soft' : 'action', 'paper', {role: 'pnote', px: 12, py: 4}); T(h, c.status, 'pnote', {c: 'soft'}); T(k, c.name, 'phead'); T(k, c.count, 'pnote', {c: 'soft'}); if (c.next) T(k, c.next, 'pnote'); if (all[c.id]) link(k, all[c.id]); return k; };
-  D.phases.forEach((p, i) => { const v = A(f, 'V', {n: p, g: 16, p: 20, r: 20, f: 'ground', x: 72 + i * (w + g), y, w}); T(v, p, 'pstrong'); D.cases.filter(c => !c.shared && c.phase === p).forEach(c => card(v, c, {grow: 1})); low = Math.max(low, v.y + v.height); });
-  const shared = D.cases.filter(c => c.shared); if (shared.length) { const r = A(f, 'V', {n: W.shared, g: 16, p: 20, r: 20, s: 'line', d: 1, x: 72, y: low + 24, w: 1776}); T(r, W.shared, 'pstrong'); const q = A(r, 'H', {n: 'Row', g: 24, grow: 1}); shared.forEach(c => card(q, c, {w: 420})); low = r.y + r.height; }
-  T(f, D.stamp, 'pnote', {c: 'soft', x: 72, y: 1020}); if (low > 1000) over.push('overview: ' + Math.round(low - 1000) + ' px too high'); S.resizeWithoutConstraints(2160, 1320);
-  for (const c of D.cases) if (all[c.id]) { const b = await figma.getNodeByIdAsync(all[c.id]); for (const e of c.branches || []) if (all[e.to]) for (const t of b.findAll(z => z.name === 'Then: ' + e.then)) { if (t.type === 'TEXT') t.hyperlink = {type: 'NODE', value: all[e.to]}; else link(t, all[e.to]); } } }
+for (const q of JOB.pages ? D.pages : []) await leaf(q);
+// links between the pages, once all of them stand: a layer called "To page 7" leads there
+if (JOB.last) { const at = {}; for (const f of page.children) at[parseInt(f.name)] = f.id; for (const n of page.findAll(z => z.name.startsWith('To page '))) if (at[n.name.slice(8)]) link(n, at[n.name.slice(8)]); }
 for (const [t, id] of late) await t.setTextStyleIdAsync(id);
 return {page: page.id, made, over, missing};
 
@@ -1634,11 +1759,410 @@ if __name__ == "__main__":
 
 ---
 
+## File: `scripts/flow_specs.py`
+
+```python
+#!/usr/bin/env python3
+"""Use the flows of a feature as a specification: test cases in Excel, one chain of IDs, a check before the hand-over, the difference between two versions. Standard library only, no network.
+
+  python flow_specs.py tests flows.json --out tests.xlsx [--since old.json]   test cases with steps and expected result, trace, screens, open points
+  python flow_specs.py trace flows.json BR-01                                 what a rule, screen, branch or use case touches: the parts to look at when it changes
+  python flow_specs.py trace flows.json --out trace.json                      the same links for trace_check.py of xnm-spec-traceability
+  python flow_specs.py handover flows.json                                    dead ends, buttons that lead nowhere, rules without a test, questions nobody has answered
+  python flow_specs.py compare old.json flows.json                            new, changed, removed, and the tests to run again
+
+The file is the one of flows.py; its form stands in references/flow-specs.md. A test is as good as the criterion it is made from; whether the flow is right is for people to judge.
+Exit code: 0 good, 1 there are findings (or changes, for compare), 2 wrong call or unreadable file.
+"""
+import argparse, json, pathlib, re, sys, zipfile
+from xml.sax.saxutils import escape
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import flows  # noqa: E402
+
+GROUPS = [("FLW-01", "FLW-02", "FLW-03", "FLW-04"), ("FLW-05", "FLW-06"), ("FLW-11",), ("FLW-08",), ("FLW-07", "FLW-09", "FLW-10"), ("FLW-12",), ("FLW-13",), ("FLW-14",)]
+
+
+def steps_of(c):
+    return c.get("moments") or c["main"]
+
+
+def screen_id(d, key):
+    return d["screens"][key].get("id", key)
+
+
+def screens_at(c, place):
+    """Keys of the screens at a step ("2"), a branch ("E1") or on the whole main path ("main")."""
+    def of(m):
+        words = {x["name"] for x in c.get("lanes", []) if x.get("words")}
+        return [v for n, v in m.get("shows", {}).items() if n not in words and v] if c.get("lanes") else [m["screen"]]
+    main = steps_of(c)
+    if place == "main":
+        return [k for m in main for k in of(m)]
+    if place.isdigit():
+        return of(main[int(place) - 1])
+    e = next((e for e in c["branches"] if e["id"] == place), None)
+    return [m["screen"] for m in e["screens"]] if e and "screens" in e and not c.get("lanes") else []
+
+
+def tests(d):
+    """One test for each criterion, and one with a wrong value for each field."""
+    w, out = d["words"], []
+    for c in d["cases"]:
+        rules, does = {r["id"]: r for r in c["rules"]}, [] if c.get("lanes") else [(m["screen"], m["does"]) for m in c["main"][:-1]]
+        line = lambda s: "%s (%s): %s" % (d["screens"][s[0]]["name"], screen_id(d, s[0]), s[1])
+        for a in c["accept"]:
+            branch, upto = next((e for e in c["branches"] if e["id"] in a["proves"]), None), 0
+            if branch:
+                upto = branch.get("from", 1) - 1
+            elif "main" in a["proves"]:
+                upto = max(len(does) - 1, 0)
+            else:
+                upto = min([int(x) - 1 for r in a["proves"] for x in rules[r]["at"] if x.isdigit()] or [0])
+            way = a.get("steps") or [line(s) for s in does[:upto]] + [a["when"]]
+            seen = [k for p in a["proves"] for q in ([p] if p not in rules else rules[p]["at"]) for k in screens_at(c, q)]
+            kind = w["k_main"] if "main" in a["proves"] else w["k_rule"] if not branch else w["k_err"] if branch["kind"] == "error" else w["k_other"]
+            out.append({"id": "TC-%s-%s" % (c["id"], a["id"].split("-")[-1]), "case": c["id"], "criterion": a["id"], "kind": kind, "given": a["given"], "steps": way, "then": a["then"], "screens": list(dict.fromkeys(seen)), "proves": a["proves"], "rules": [p for p in a["proves"] if p in rules]})
+        for i, r in enumerate(c["data"], 1):
+            out.append({"id": "TC-%s-D%d" % (c["id"], i), "case": c["id"], "criterion": "", "kind": w["k_data"], "given": "–", "steps": [w["wrong"].format(r[0], r[2])], "then": r[3], "screens": [], "proves": [r[0]], "rules": []})
+    return out
+
+
+def controls(ui):
+    """(buttons, anything that leads on) of a sketch."""
+    buttons, ways = [], False
+    for p in ui or []:
+        if p["k"] == "button" and p.get("kind", "main") not in ("busy", "off"):
+            buttons.append((p["t"], p.get("kind", "main")))
+        ways = ways or p["k"] in ("button", "rows", "chips", "field") or p["k"] == "bar" and bool(p.get("back"))
+        for part in ([p["items"]] if p["k"] == "sheet" else p["items"] if p["k"] == "side" else []):
+            b, more = controls(part)
+            buttons, ways = buttons + b, ways or more
+    return buttons, ways
+
+
+def handover(d):
+    """Everything that stands in the way of the hand-over, and what this look could not see."""
+    w, out, unseen, say = d["words"], flows.check(dict(d, spec=True)), [], lambda where, code, text: out.append({"where": where, "code": code, "finding": text})
+    taps, ends, last = {}, {}, set()
+    for c in d["cases"]:
+        if c.get("lanes"):
+            for m in c["moments"]:
+                if m.get("tap"):
+                    taps.setdefault(m["shows"].get(m["lane"]), set()).add(m["tap"])
+                for e in c["branches"]:
+                    if e.get("tap"):
+                        for k in m["shows"].values():
+                            taps.setdefault(k, set()).add(e["tap"])
+            continue
+        for part in [c["main"]] + [e["screens"] for e in c["branches"]]:
+            for m in part:
+                if m.get("tap"):
+                    taps.setdefault(m["screen"], set()).add(m["tap"])
+        for e in c["branches"]:
+            if e.get("tap"):
+                taps.setdefault(c["main"][e["from"] - 1]["screen"], set()).add(e["tap"])
+            ends[e["screens"][-1]["screen"]] = e["to"]
+            last.add(e["screens"][-1]["screen"])
+        last.add(c["main"][-1]["screen"])
+    for k, s in d["screens"].items():
+        name, exits = "%s %s" % (screen_id(d, k), s["name"]), s.get("exits", {})
+        if s.get("node") and "buttons" not in s:
+            unseen.append(name)
+            continue
+        buttons, ways = ([(b, "main") for b in s["buttons"]], bool(s["buttons"])) if s.get("node") else controls(s["ui"])
+        for t, kind in buttons:
+            if t not in taps.get(k, ()) and t not in exits and not (k in ends and kind in ("main", "bad")):
+                say(name, "FLW-11", w["f_lead"].format(t))
+        if k in last and not ways and not exits:
+            say(name, "FLW-11", w["f_dead"])
+    for r in d["rules"]:
+        if r.get("proposed"):
+            say(r["id"], "FLW-12", w["f_prop"])
+    for q in d["open"]:
+        if not q.get("answer"):
+            say(", ".join(q.get("cases", [])) or "–", "FLW-12", "%s (%s)" % (q["question"], q["who"]))
+    sketches = [screen_id(d, k) for k, s in d["screens"].items() if s.get("ui")]
+    if sketches:
+        say(w["screens"], "FLW-13", w["f_sketch"].format(len(sketches)))
+    if d.get("version") not in [r["version"] for r in d.get("history", [])]:
+        say(w["history"], "FLW-14", w["no_row"])
+    return out, unseen
+
+
+def board(d):
+    """The result as rows for a page: what was looked at, how it stands, where."""
+    w, (found, unseen) = d["words"], handover(d)
+    rows = []
+    for name, group in zip(w["checks"], GROUPS):
+        hits = [x for x in found if x["code"] in group]
+        where = list(dict.fromkeys(x["where"] for x in hits))
+        rows.append([name, w["good"] if not hits else w["points"].format(len(hits)), "; ".join(where[:4]) + (" …" if len(where) > 4 else "") or "–"])
+    if unseen:
+        rows[2][1] += " · " + w["unseen"].format(len(unseen))
+    return rows
+
+
+def show(v):
+    if isinstance(v, dict):
+        return "; ".join("%s: %s" % (k, show(x)) for k, x in v.items() if x not in (None, "", [], {}))
+    return ", ".join(show(x) for x in v) if isinstance(v, (list, tuple)) else str(v)
+
+
+def words_of(ui):
+    out = []
+    for p in ui or []:
+        out += [str(p[x]) for x in ("t", "v", "u", "err", "right") if p.get(x)]
+        for x in p.get("items", []):
+            out += words_of(x) if isinstance(x, list) and x and isinstance(x[0], dict) else words_of([x]) if isinstance(x, dict) else [str(y) for y in x] if isinstance(x, list) else [str(x)]
+    return out
+
+
+def things(d):
+    """Everything a version holds that can be new, changed or gone: (kind, ID) -> its fields."""
+    out = {}
+    for k, s in d["screens"].items():
+        out["screen", screen_id(d, k)] = {"name": s["name"], "words": words_of(s.get("ui")), "look": json.dumps({x: y for x, y in s.items() if x not in ("name", "exits")}, sort_keys=True), "exits": s.get("exits", {})}
+    for r in d["rules"]:
+        out["rule", r["id"]] = {"rule": r["rule"], "source": r.get("source", ""), "at": ["%s %s" % (c["id"], x) for c in d["cases"] for q in c["rules"] if q["id"] == r["id"] for x in q["at"]]}
+    for c in d["cases"]:
+        i = c["id"]
+        out["case", i] = dict({k: c.get(k, "") for k in ("name", "goal", "actor", "trigger", "before", "result", "fail")}, notes=c.get("notes", []), path=[m.get("name") or "%s %s" % (screen_id(d, m["screen"]), m.get("does", "")) for m in steps_of(c)], rights=c.get("rights", {}))
+        for e in c["branches"]:
+            out["branch", "%s %s" % (i, e["id"])] = {"when": e["when"], "to": e["to"], "screens": e.get("shows") or [screen_id(d, m["screen"]) for m in e["screens"]]}
+        for a in c["accept"]:
+            out["accept", "%s %s" % (i, a["id"])] = {k: a[k] for k in ("given", "when", "then")}
+        for r in c["data"]:
+            out["data", "%s %s" % (i, r[0])] = {"needed": r[1], "accepted": r[2], "message": r[3]}
+        for r in c.get("states", []):
+            out["state", "%s %s: %s" % (i, r[0], r[1])] = {"shows": r[2], "follows": r[3]}
+    for m in (d.get("object") or {}).get("moves", []):
+        out["move", "%s: %s" % (m["from"], m["event"])] = {"guard": m.get("guard", ""), "to": m["to"]}
+    return out
+
+
+def touched(d, i):
+    """Tests, screens, use cases and places that hang on one ID."""
+    all_tests, keys = tests(d), [k for k in d["screens"] if screen_id(d, k) == i]
+    case, _, part = i.partition(" ")
+    hit, places = [], []
+    for c in d["cases"]:
+        at = [(c, x) for x in [str(n + 1) for n in range(len(steps_of(c)))] + [e["id"] for e in c["branches"]] if set(keys) & set(screens_at(c, x))] + [(c, x) for r in c["rules"] if r["id"] == i for x in r["at"] or [""]]
+        if c["id"] == case:
+            at += [(c, part or "main")]
+        places += at
+    for t in all_tests:
+        if i in t["proves"] or set(keys) & set(t["screens"]) or t["case"] == case and (not part or part in t["proves"] or part == t["criterion"]):
+            hit.append(t["id"])
+    shown = list(dict.fromkeys(screen_id(d, k) for c, x in places if x for k in screens_at(c, x)))
+    return {"tests": hit, "screens": shown, "cases": list(dict.fromkeys(c["id"] for c, _ in places)), "places": ["%s %s" % (c["id"], x) for c, x in places if x]}
+
+
+def changes(old, new):
+    a, b, why, out = things(old), things(new), new.get("why", {}), []
+    for key in list(b) + [k for k in a if k not in b]:
+        x, y, kind = a.get(key), b.get(key), key[0]
+        if x == y:
+            continue
+        brief = lambda z: "; ".join(str(z[k]) for k in ("name", "rule", "when", "then", "accepted", "message", "shows", "guard", "to") if z.get(k) and (k != "to" or kind == "move") and (k != "name" or kind in ("screen", "case")))
+        if x is None:
+            tag, was, now = "new", "–", brief(y)
+        elif y is None:
+            tag, was, now = "removed", brief(x), "–"
+        else:
+            diff = [k for k in y if x.get(k) != y[k]]
+            if diff == ["look"]:
+                was, now = "–", new["words"]["looks"]
+            else:
+                diff = [k for k in diff if k != "look"]
+                part = lambda p, q: [z for z in p if z not in q] if isinstance(p, list) and isinstance(q, list) else p
+                was, now = ("; ".join(show(part(p[k], q[k])) for k in diff) or "–" for p, q in ((x, y), (y, x)))
+            tag = "changed"
+        d = old if y is None else new
+        out.append({"kind": kind, "id": key[1], "tag": tag, "was": was, "now": now, "why": why.get(key[1], ""), "tests": [] if y is None and kind == "accept" else touched(d, key[1])["tests"] if kind != "data" or y else []})
+        if y is None:                                                                 # of what is gone, only tests that are still there can be run again
+            here = {t["id"] for t in tests(new)}
+            out[-1]["tests"] = [t for t in out[-1]["tests"] if t in here]
+    return out
+
+
+def summary(d, diff):
+    """The changes, one in a line: what was decided, not every criterion that follows from it."""
+    w, first = d["words"], [x for x in diff if x["kind"] not in ("accept", "move", "state")] or diff
+    out = []
+    for tag in ("changed", "new", "removed"):
+        hits = [x for x in first if x["tag"] == tag]
+        out += ["%s %s: %s" % (w[tag], x["id"], short(x["was"] if tag == "removed" else x["now"])) for x in hits[:3]]
+        if len(hits) > 3:
+            out.append("%s %s" % (w[tag], w["more"].format(len(hits) - 3)))
+    return "\n".join(out) or w["no_change"]
+
+
+def short(text, size=60):
+    text = text.rstrip(".")
+    return text if len(text) <= size else text[:size].rsplit(" ", 1)[0] + " …"
+
+
+def record(path, since=None):
+    """Write the row of this version into the history and keep a copy of the file for the next comparison. Returns the version before, or None, and a note.
+
+    A row that a person wrote (no "auto") is left as it is. The copies lie in <file>-versions/, one for each version."""
+    raw, d = json.loads(path.read_text(encoding="utf-8-sig")), flows.load(path)
+    w, now, rows, folder = d["words"], d.get("version"), raw.setdefault("history", []), path.with_name(path.stem + "-versions")
+    if not now:
+        raise flows.Wrong('"version" is missing: every build belongs to one')
+    copy_of = lambda v: folder / (re.sub(r"[^\w.-]+", "-", str(v)).strip("-.") + ".json")
+    past = [r for r in rows if r["version"] != now]
+    old = flows.load(since) if since else flows.load(copy_of(past[-1]["version"])) if past and copy_of(past[-1]["version"]).exists() else None
+    if old and old.get("version") == now:
+        raise flows.Wrong('both files say "%s": give the new one a version of its own' % now)
+    if old and not past:
+        rows.insert(0, {"version": old.get("version", "–"), "date": old.get("date", ""), "by": old.get("author", ""), "what": w["first"], "auto": True})
+    diff = changes(old, d) if old else []
+    row = {"version": now, "date": d.get("date", ""), "by": d.get("author", ""), "what": summary(d, diff) if old else w["no_compare"] if past else w["first"], "tests": sorted({t for x in diff for t in x["tests"]}), "auto": True}
+    at = next((i for i, r in enumerate(rows) if r["version"] == now), None)
+    if at is None:
+        rows.append(row)
+    elif rows[at].get("auto"):
+        rows[at] = row
+    kept, note = copy_of(now), "History: %s: %s" % (now, rows[at if at is not None else -1]["what"])
+    if kept.exists() and changes(flows.load(kept), d):
+        note += "\n%s was built before with other content. If somebody already has it, give this one a new version." % now
+    text = json.dumps(raw, ensure_ascii=False, indent=1) + "\n"
+    folder.mkdir(exist_ok=True)
+    for f in (kept, path):
+        if not f.exists() or f.read_text(encoding="utf-8-sig") != text:
+            spare = f.with_name(f.name + ".new")
+            spare.write_text(text, encoding="utf-8")
+            spare.replace(f)
+    return old, note
+
+
+def column(n):
+    return chr(64 + n) if n < 27 else column((n - 1) // 26) + chr(65 + (n - 1) % 26)
+
+
+def book(path, sheets):
+    """An Excel file. sheets: (name, widths, head, rows, {column number: [allowed values]}). Every cell is text, so nothing is read as a formula."""
+    clean = lambda v: escape(re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", "", str(v)))
+    cell = lambda r, c, v, s: '<c r="%s%d" s="%d" t="inlineStr"><is><t xml:space="preserve">%s</t></is></c>' % (column(c), r, s, clean(v))
+    ns, rel = 'xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"', "http://schemas.openxmlformats.org/officeDocument/2006/relationships"
+    head, pack = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>', "http://schemas.openxmlformats.org/package/2006/"
+    with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED) as z:
+        put = lambda name, text: z.writestr(zipfile.ZipInfo(name, (2020, 1, 1, 0, 0, 0)), head + text, zipfile.ZIP_DEFLATED)
+        n = range(1, len(sheets) + 1)
+        put("[Content_Types].xml", '<Types xmlns="%scontent-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/>%s</Types>' % (pack, "".join('<Override PartName="/xl/worksheets/sheet%d.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/>' % i for i in n)))
+        put("_rels/.rels", '<Relationships xmlns="%srelationships"><Relationship Id="rId1" Type="%s/officeDocument" Target="xl/workbook.xml"/></Relationships>' % (pack, rel))
+        put("xl/workbook.xml", '<workbook %s xmlns:r="%s"><sheets>%s</sheets></workbook>' % (ns, rel, "".join('<sheet name="%s" sheetId="%d" r:id="rId%d"/>' % (clean(re.sub(r"[\\/*?:\[\]]", " ", s[0])[:31]).replace('"', "&quot;"), i, i) for i, s in enumerate(sheets, 1))))
+        put("xl/_rels/workbook.xml.rels", '<Relationships xmlns="%srelationships">%s<Relationship Id="rId%d" Type="%s/styles" Target="styles.xml"/></Relationships>' % (pack, "".join('<Relationship Id="rId%d" Type="%s/worksheet" Target="worksheets/sheet%d.xml"/>' % (i, rel, i) for i in n), len(sheets) + 1, rel))
+        put("xl/styles.xml", '<styleSheet %s><fonts count="2"><font><sz val="11"/><name val="Calibri"/></font><font><b/><sz val="11"/><color rgb="FFFFFFFF"/><name val="Calibri"/></font></fonts><fills count="3"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill><fill><patternFill patternType="solid"><fgColor rgb="FF16202B"/></patternFill></fill></fills><borders count="2"><border/><border><left/><right/><top/><bottom style="thin"><color rgb="FFCBD3DB"/></bottom></border></borders><cellStyleXfs count="1"><xf/></cellStyleXfs><cellXfs count="3"><xf/><xf fontId="0" borderId="1" applyBorder="1" applyAlignment="1"><alignment vertical="top" wrapText="1"/></xf><xf fontId="1" fillId="2" applyFont="1" applyFill="1" applyAlignment="1"><alignment vertical="center" wrapText="1"/></xf></cellXfs><cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles></styleSheet>' % ns)
+        for i, (_, widths, top, rows, choice) in enumerate(sheets, 1):
+            lines = ['<row r="1" ht="24" customHeight="1">%s</row>' % "".join(cell(1, c, v, 2) for c, v in enumerate(top, 1))] + ['<row r="%d">%s</row>' % (r, "".join(cell(r, c, v, 1) for c, v in enumerate(row, 1))) for r, row in enumerate(rows, 2)]
+            end = max(len(rows) + 1, 2)
+            valid = "".join('<dataValidation type="list" allowBlank="1" showErrorMessage="1" sqref="%s2:%s%d"><formula1>"%s"</formula1></dataValidation>' % (column(c), column(c), end, clean(",".join(v))) for c, v in choice.items())
+            put("xl/worksheets/sheet%d.xml" % i, '<worksheet %s><sheetPr><pageSetUpPr fitToPage="1"/></sheetPr><sheetViews><sheetView workbookViewId="0"%s><pane ySplit="1" topLeftCell="A2" activePane="bottomLeft" state="frozen"/></sheetView></sheetViews><cols>%s</cols><sheetData>%s</sheetData><autoFilter ref="A1:%s%d"/>%s<pageSetup orientation="landscape" fitToWidth="1" fitToHeight="0"/></worksheet>' % (ns, ' tabSelected="1"' if i == 1 else "", "".join('<col min="%d" max="%d" width="%d" customWidth="1"/>' % (c, c, v) for c, v in enumerate(widths, 1)), "".join(lines), column(len(top)), end, '<dataValidations count="%d">%s</dataValidations>' % (len(choice), valid) if choice else ""))
+
+
+def write_tests(d, old, path):
+    w, made = d["words"], tests(d)
+    ids, diff = lambda keys: ", ".join(screen_id(d, k) for k in keys), changes(old, d) if old else []
+    tag = {}
+    for x in diff:
+        for t in x["tests"]:
+            tag[t] = w["again"]
+    if old:
+        before = {t["id"] for t in tests(old)}
+        tag.update({t["id"]: w["new"] for t in made if t["id"] not in before})
+    rows = [[t["id"], t["case"], t["kind"], t["given"], "\n".join("%d. %s" % (i, s) for i, s in enumerate(t["steps"], 1)), t["then"], ids(t["screens"]), ", ".join(t["rules"]), t["criterion"], tag.get(t["id"], ""), "", "", "", ""] for t in made]
+    names = {c["id"]: c["name"] for c in d["cases"]}
+    links = lambda i: (lambda x: [", ".join(x["cases"]), ", ".join(x["places"]), ", ".join(x["screens"]), ", ".join(x["tests"])])(touched(d, i))
+    trace = [[r["id"], r["rule"], r.get("source", "")] + links(r["id"]) for r in d["rules"]] + [["%s %s" % (c["id"], e["id"]), e["when"], names[c["id"]]] + links("%s %s" % (c["id"], e["id"])) for c in d["cases"] for e in c["branches"]]
+    shots = [[screen_id(d, k), s["name"]] + (lambda x: [", ".join(x["places"]), ", ".join(x["tests"])])(touched(d, screen_id(d, k))) + ["\n".join("%s: %s" % p for p in s.get("exits", {}).items())] for k, s in d["screens"].items()]
+    found, unseen = handover(d)
+    sheets = [(w["x_tests"], [16, 10, 14, 34, 46, 46, 18, 16, 12, 12, 12, 16, 14, 30], w["x_test_head"], rows, {11: w["x_results"]}),
+              (w["x_trace"], [14, 54, 30, 16, 20, 24, 40], w["x_trace_head"], trace, {}), (w["x_screens"], [14, 28, 34, 44, 40], w["x_screen_head"], shots, {}),
+              (w["x_hand"], [12, 26, 90], w["x_hand_head"], [[x["code"], x["where"], x["finding"]] for x in found] + [["–", s, w["unseen"].format(1)] for s in unseen], {})]
+    sheets.append((w["history"], [18, 14, 24, 80, 40], w["history_head"], [[r["version"], r.get("date", ""), r.get("by", ""), r["what"], ", ".join(r.get("tests", []))] for r in reversed(d.get("history", []))], {}))
+    if old:
+        sheets.insert(1, (w["changes"], [12, 24, 44, 44, 36, 40], w["change_head"], change_rows(d, diff), {}))
+    book(path, sheets)
+    return made
+
+
+def change_rows(d, diff):
+    w = d["words"]
+    return [[w[x["tag"]], x["id"], x["was"], x["now"], x["why"] or w["no_reason"], ", ".join(x["tests"]) or "–"] for x in diff]
+
+
+def main():
+    for s in (sys.stdout, sys.stderr):
+        s.reconfigure(encoding="utf-8")
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("job", choices=("tests", "trace", "handover", "compare"))
+    ap.add_argument("file", type=pathlib.Path)
+    ap.add_argument("second", nargs="?")
+    ap.add_argument("--out", type=pathlib.Path)
+    ap.add_argument("--since", type=pathlib.Path)
+    a = ap.parse_args()
+    try:
+        d = flows.load(a.file)
+        if a.job == "tests":
+            path = a.out or a.file.with_suffix(".xlsx")
+            made = write_tests(d, flows.load(a.since) if a.since else None, path)
+            print("Wrote %s: %d test cases for %d use cases" % (path, len(made), len(d["cases"])))
+            bare = [c["id"] for c in d["cases"] if not c["accept"]]
+            if bare:
+                print("No criterion, so no test: %s" % ", ".join(bare))
+            return 1 if bare else 0
+        if a.job == "trace" and a.second:
+            known = {i for _, i in things(d)}
+            if a.second not in known:
+                raise flows.Wrong("there is no %s" % a.second)
+            for k, v in touched(d, a.second).items():
+                print("%-8s %s" % (k, ", ".join(v) or "–"))
+            return 0
+        if a.job == "trace":
+            if not a.out:
+                raise flows.Wrong("name an ID, or a file with --out")
+            reach = {r["id"]: touched(d, r["id"]) for r in d["rules"]}
+            screens = {screen_id(d, k): s["name"] for k, s in d["screens"].items()}
+            a.out.write_text(json.dumps({"requirements": [dict({"id": r["id"], "title": r["rule"]}, **({} if reach[r["id"]]["screens"] else {"targets": [{"kind": "rule", "id": r["id"]}]})) for r in d["rules"]] + [{"id": c["id"], "title": c["name"]} for c in d["cases"]],
+                                         "screens": [{"id": i, "name": n, "requirements": [r for r in reach if i in reach[r]["screens"]] + touched(d, i)["cases"]} for i, n in screens.items()],
+                                         "tests": [{"id": t["id"], "requirements": t["rules"] + [t["case"]], "screens": [screen_id(d, k) for k in t["screens"]]} for t in tests(d)]}, ensure_ascii=False, indent=1), encoding="utf-8")
+            print("Wrote %s" % a.out)
+            return 0
+        if a.job == "handover":
+            found, unseen = handover(d)
+            for x in found:
+                print("%s  %s  %s" % (x["code"], x["where"], x["finding"]))
+            if unseen:
+                print("Not looked at, because their buttons are not listed (\"buttons\"): %s" % ", ".join(unseen))
+            print("Nothing found; a person decides" if not found else "%d points before the hand-over; a person decides" % len(found))
+            return 1 if found else 0
+        if not a.second:
+            raise flows.Wrong("compare needs the old and the new file")
+        new = flows.load(a.second)
+        diff = changes(d, new)
+        for r in change_rows(new, diff):
+            print(" | ".join(r))
+        print("%d differences" % len(diff))
+        return 1 if diff else 0
+    except (flows.Wrong, OSError) as x:
+        print("Stopped: %s" % x, file=sys.stderr)
+        return 2
+
+
+if __name__ == "__main__":
+    sys.exit(main())
+```
+
+---
+
 ## File: `scripts/flows.py`
 
 ```python
 #!/usr/bin/env python3
-"""Turn the use cases of a feature into flow boards for a Figma design file: checks the content, places the branches, and writes the code that builds the boards. Standard library only, no network.
+"""Turn the use cases of a feature into a flow document in a Figma design file: checks the content, lays it out on numbered pages of one width, one for each use case, writes the history of versions, and makes the code that builds the pages. Standard library only, no network.
 
   python flows.py example flows.json                an invented feature with three use cases and one shared part, to begin from
   python flows.py check flows.json                  what is too long, has no way out, or belongs into a use case of its own
@@ -1650,11 +2174,25 @@ Exit code: 0 good, 1 there are findings (build still writes the parts), 2 wrong 
 import argparse, copy, json, pathlib, sys
 
 HERE, SIZE = pathlib.Path(__file__).resolve().parent, 46000                          # a tool takes about 50 000 letters of code in one call
-WORDS = {"overview": "Overview", "screens": "Screens", "flow": "Flow", "states": "States and rules", "about": "About this use case", "facts": "Facts", "actor": "Who", "trigger": "Starts when", "before": "Needed before", "result": "Done when", "notes": "Notes for building", "key": "Key",
+WORDS = {"overview": "Overview", "screens": "Screens", "flow": "Flow", "states": "States", "about": "About this use case", "facts": "Facts", "actor": "Who", "trigger": "Starts when", "before": "Needed before", "result": "Done when", "notes": "Notes for building", "key": "Key",
          "k_action": "What the person does", "k_system": "What the system does", "k_alt": "Another way (A)", "k_error": "Goes wrong (E)", "back": "Back to {}", "go": "Goes on in {}", "end": "Ends here", "count": "{} screens, {} branches", "moments": "{} moments, {} branches", "next": "Leads to {}",
-         "shared": "Shared parts", "nothing": "Nothing shown", "else": "What else can happen", "sketch": "Screens are sketches", "head": ["Screen", "When", "What it shows", "What follows"]}
-COLS, WIDE = {"count": 6, "least": 3, "cw": 390, "gap": 220}, {"count": 4, "least": 2, "cw": 710, "gap": 200}   # both fill the 3440 px beside the text of a board
-CASES, PHASES, STACK, NOTES, ROWS, LABEL, MOMENTS = 12, 5, 4, 5, 7, 6, 4
+         "shared": "Shared parts", "nothing": "Nothing shown", "else": "What else can happen", "sketch": "Screens are sketches", "head": ["Screen", "When", "What it shows", "What follows"],
+         "fail": "If it fails", "rules": "Rules and data", "rule": "Business rules", "data": "Data that is entered", "accept": "Acceptance criteria", "criteria": "{} criteria", "rights": "Who may do what", "case": "Use case", "yes": "Yes", "no": "No", "open": "Open questions", "object": "States of {}", "proves": "Main path",
+         "rule_head": ["ID", "Rule", "Source", "Applies at", "If it is not met"], "data_head": ["Field", "Needed", "What is accepted", "Message if not"], "accept_head": ["ID", "Given", "When", "Then", "Proves"], "open_head": ["Question", "Who decides", "Concerns"], "move_head": ["No.", "From", "What happens", "Condition", "To", "Use case"],
+         "new": "New", "changed": "Changed", "removed": "Removed", "changes": "Changes", "since": "compared with {}", "no_reason": "Reason not recorded", "looks": "Only the look has changed", "again": "Run again",
+         "change_head": ["Kind", "ID", "Before", "Now", "Reason", "Tests to run"], "cover": "Cover", "kind": "UX/UI flow", "contents": "Contents", "history": "Version history", "first": "First version", "no_compare": "Not compared: the file of the version before is missing", "no_change": "No change in the content", "more": "and {} more", "no_row": "This version has no row in the history yet: build it once",
+         "cover_facts": ["Version", "Status", "Date", "Made by", "Approved by", "Holds"], "not_yet": "Not yet", "holds": "{} use cases, {} screens, {} tests", "history_head": ["Version", "Date", "By", "What changed", "Tests to run"],
+         "page": "Page {} of {}", "from": "From step {}", "whole": "The whole feature", "else_head": ["ID", "When", "What every display does", "Then"],
+         "hand": "Before the hand-over", "hand_head": ["Looked at", "Result", "Where"], "good": "Good", "points": "{} points", "unseen": "{} not looked at",
+         "checks": ["Each use case has a short flow of its own", "Branches and errors have a way on", "Every button leads somewhere", "Rules are applied and have a source", "Every branch and rule has a criterion", "Questions are answered, rules are agreed", "Screens are the design, not a sketch", "Cover and history are complete"],
+         "f_lead": '"{}" leads nowhere: name its target in "exits"', "f_dead": "A dead end: nothing leads on from here", "f_prop": "A proposal, nobody has agreed to it yet", "f_sketch": "{} screens are sketches, not the design",
+         "k_main": "Main path", "k_other": "Other way", "k_err": "Error", "k_rule": "Rule", "k_data": "Wrong value", "wrong": "{}: enter a value that is not allowed (allowed: {})",
+         "x_tests": "Test cases", "x_test_head": ["Test", "Use case", "Kind", "Given", "Steps", "Expected", "Screens", "Rules", "Criterion", "Change", "Result", "Tester", "Date", "Note"], "x_results": ["Passed", "Failed", "Blocked"],
+         "x_trace": "Trace", "x_trace_head": ["ID", "Rule or branch", "Source or use case", "Use cases", "Applies at", "Screens", "Tests"], "x_screens": "Screens", "x_screen_head": ["Screen", "Name", "Used at", "Tests", "Other ways out"], "x_hand": "Before hand-over", "x_hand_head": ["Code", "Where", "Finding"]}
+PER = {"tall": (5, 4, 6), "wide": (2, 2, 4)}                                           # screens side by side on the main path and in the branches, and at most on a main path: phones, wide screens
+CASES, PHASES, STACK, NOTES, LABEL, MOMENTS = 12, 5, 4, 5, 6, 4
+KINDS = ("overview", "about", "path", "branches", "lanes", "tables")
+WIDTH, ROLES, STATES, MOVES = 1776, 6, 5, 8                                        # what a page holds between its margins; columns of the rights; size of the picture of states
 
 
 class Wrong(Exception):
@@ -1688,6 +2226,9 @@ def valid(d):
         need(s, "screen " + k, "name")
         if bool(s.get("node")) == bool(s.get("ui")):
             raise Wrong('screen %s: either "node" (the ID of a frame or component in the file) or "ui" (a sketch)' % k)
+    marks = [s.get("id", k) for k, s in d["screens"].items()]
+    if len(set(marks)) != len(marks):
+        raise Wrong("every screen needs an id of its own")
     ids = [c.get("id") for c in d["cases"] if isinstance(c, dict)]
     if len(set(ids)) != len(d["cases"]):
         raise Wrong("every use case needs an id of its own")
@@ -1741,35 +2282,55 @@ def valid(d):
         for x in c.get("leads", []):
             if x not in ids:
                 raise Wrong("%s leads to %s, which is not there" % (w, x))
+    business(d, ids)
     return d
 
 
+def business(d, ids):
+    """The parts that make the flows a specification: rules, rights, states of the object, data, criteria, open questions. All of them may be absent."""
+    known = []
+    for r in d.setdefault("rules", []):
+        need(r, "rules", "id", "rule")
+        known.append(r["id"])
+    if len(set(known)) != len(known):
+        raise Wrong("every rule needs an id of its own")
+    for c in d["cases"]:
+        w, places = "use case %s" % c["id"], {str(i + 1) for i in range(len(c.get("moments") or c["main"]))} | {e["id"] for e in c["branches"]}
+        for r in c.setdefault("rules", []):
+            need(r, w + ", rules", "id")
+            if r["id"] not in known:
+                raise Wrong("%s: there is no rule %s" % (w, r["id"]))
+            r["at"] = [str(x) for x in r.get("at", [])]
+            if set(r["at"]) - places:
+                raise Wrong("%s: %s applies at a step or branch that is not there" % (w, r["id"]))
+        for r in c.setdefault("data", []):
+            if len(r) != 4:
+                raise Wrong("%s: a row of data has four cells" % w)
+        may = {"main"} | {e["id"] for e in c["branches"]} | {r["id"] for r in c["rules"]}
+        for a in c.setdefault("accept", []):
+            need(a, w + ", accept", "id", "given", "when", "then", "proves")
+            if set(a["proves"]) - may:
+                raise Wrong('%s %s: "proves" names a branch or a rule that this use case does not have' % (w, a["id"]))
+        if len({a["id"] for a in c["accept"]}) != len(c["accept"]):
+            raise Wrong("%s: every criterion needs an id of its own" % w)
+        if set(c.get("rights", {})) - set(d.get("roles", [])):
+            raise Wrong("%s: rights name a role that is not in \"roles\"" % w)
+    for q in d.setdefault("open", []):
+        need(q, "open", "question", "who")
+    o = d.get("object")
+    if o:
+        need(o, "object", "name", "states", "moves")
+        for s in o["states"]:
+            need(s, "object, states", "name")
+        names = [s["name"] for s in o["states"]]
+        for m in o["moves"]:
+            need(m, "object, moves", "from", "event", "to")
+            if m["from"] not in names or m["to"] not in names or m.get("case") and m["case"] not in ids:
+                raise Wrong("object: the move '%s' names a state or use case that is not there" % m["event"])
+
+
 def grid(d):
-    g = dict(COLS if d["device"]["w"] <= d["device"]["h"] else WIDE)
-    g["sh"] = round(d["device"]["h"] * g["cw"] / d["device"]["w"])
-    return g
-
-
-def place(case, count):
-    """Gives every branch its column in the second row, as near below its step as there is room. Returns the branches without a place."""
-    taken, left = set(), []
-    for e in sorted(case["branches"], key=lambda e: e["from"]):
-        n, free = len(e["screens"]), None
-        for c in sorted(range(count - n + 1), key=lambda c: (abs(c - e["from"] + 1), c)):
-            if not taken & set(range(c, c + n)):
-                free = c
-                break
-        if free is None:
-            left.append(e["id"])
-            free = 0
-        taken |= set(range(free, free + n))
-        e["col"] = free
-    for i, e in enumerate(sorted(case["branches"], key=lambda e: -abs(e["col"] - e["from"] + 1))):
-        e["track"] = min(i, 2)                                                        # the farthest line runs highest, so lines from one screen do not cross
-    for step in {e["from"] for e in case["branches"]}:
-        for k, e in enumerate(sorted((e for e in case["branches"] if e["from"] == step), key=lambda e: e["col"])):
-            e["k"] = k
-    return left
+    return PER["tall" if d["device"]["w"] <= d["device"]["h"] else "wide"]
 
 
 def screens_of(c):
@@ -1784,9 +2345,12 @@ def check(d):
     phases = list(dict.fromkeys(c["phase"] for c in own))
     if len(phases) > PHASES or any(sum(c["phase"] == p for c in own) > STACK for p in phases):
         say("overview", "FLW-02", "at most %d phases with %d use cases each" % (PHASES, STACK))
+    lost = [k for k in ("version", "date", "author") if not d.get(k)]
+    if lost:
+        say("cover", "FLW-14", "the cover and the history need: %s" % ", ".join(lost))
     for c in d["cases"]:
         i, main = c["id"], c.get("moments") or c["main"]
-        most = MOMENTS if c.get("lanes") else g["count"]
+        most = MOMENTS if c.get("lanes") else g[2]
         if len(main) > most:
             say(i, "FLW-01", "%d %s on the main path, %d at most: a goal reached on the way is a use case of its own, a part others use too is a shared part" % (len(main), "moments" if c.get("lanes") else "screens", most))
         if not c.get("shared"):
@@ -1806,9 +2370,6 @@ def check(d):
                     say(i, "FLW-04", "%s has %d screens; from 4 on it is a use case of its own" % (e["id"], len(e["screens"])))
                 if words(e["when"]) > 14:
                     say(i, "FLW-06", "%s: the condition has %d words, 14 at most" % (e["id"], words(e["when"])))
-            left = place(c, g["count"]) if all(len(e["screens"]) <= g["count"] for e in c["branches"]) else ["the long one"]
-            if left:
-                say(i, "FLW-04", "no room in the row of branches for %s: %d screens fit" % (", ".join(left), g["count"]))
             for part in [c["main"]] + [e["screens"] for e in c["branches"]]:
                 for m in part[:-1]:
                     if words(m["does"]) > LABEL:
@@ -1824,6 +2385,7 @@ def check(d):
     for (a, b), who in runs.items():
         if len(who) > 1:
             say(", ".join(sorted(who)), "FLW-01", '"%s" and "%s" follow each other in more than one use case: make them a shared part' % (d["screens"][a]["name"], d["screens"][b]["name"]))
+    specify(d, say)
     used = {x for c in d["cases"] for x in screens_of(c)}
     for k in d["screens"]:
         if k not in used:
@@ -1831,69 +2393,188 @@ def check(d):
     return out
 
 
-def ready(d):
-    """The content as figma_flows.js reads it: places, words, texts that are put together."""
-    d, g = copy.deepcopy(d), grid(d)
-    w, d["grid"] = d["words"], g
-    own = [c for c in d["cases"] if not c.get("shared")]
-    d["phases"] = d.get("phases") or list(dict.fromkeys(c["phase"] for c in own))
+def specify(d, say):
+    """What a specification needs. With "spec": true every use case has to have it; without, only what is there is looked at."""
+    spec, applied = d.get("spec"), {r["id"] for c in d["cases"] for r in c["rules"]}
+    for r in d["rules"]:
+        if r["id"] not in applied:
+            say("rules", "FLW-08", "%s is applied in no use case" % r["id"])
+        if not r.get("source"):
+            say("rules", "FLW-08", "%s has no source: name it, or say that it is proposed and who decides" % r["id"])
+    for c in d["cases"]:
+        i, proved = c["id"], {x for a in c["accept"] for x in a["proves"]}
+        if spec and not c["accept"]:
+            say(i, "FLW-09", "a specification without acceptance criteria")
+        if c["accept"]:
+            rest = [x for x in ["main"] + [e["id"] for e in c["branches"]] + [r["id"] for r in c["rules"]] if x not in proved]
+            if rest:
+                say(i, "FLW-09", "no criterion proves %s" % ", ".join("the main path" if x == "main" else x for x in rest))
+        if spec and not c.get("states"):
+            say(i, "FLW-07", "a specification without its states")
+        if spec and not c.get("shared") and d.get("roles") and not c.get("rights"):
+            say(i, "FLW-08", "it is not said which role may do it")
+    if spec and not d.get("roles"):
+        say("overview", "FLW-08", 'no "roles": who may do what is not said')
+    if len(d.get("roles", [])) > ROLES:
+        say("overview", "FLW-08", "%d roles, %d at most in one table" % (len(d["roles"]), ROLES))
+    if "[TO CONFIRM" in json.dumps({k: v for k, v in d.items() if k != "open"}, ensure_ascii=False) and not d["open"]:
+        say("overview", "FLW-10", 'something is marked [TO CONFIRM], but "open" does not say who decides')
+    o = d.get("object")
+    if o:
+        for k, s in enumerate(o["states"]):
+            if k and not any(m["to"] == s["name"] != m["from"] for m in o["moves"]):
+                say("object", "FLW-10", '"%s" is never reached' % s["name"])
+            if not s.get("final") and not any(m["from"] == s["name"] != m["to"] for m in o["moves"]):
+                say("object", "FLW-10", '"%s" has no way out; mark it "final" if it is an end' % s["name"])
+        if len(o["states"]) > STATES or len(o["moves"]) > MOVES:
+            say("object", "FLW-10", "%d states and %d moves; %d and %d fit on the page" % (len(o["states"]), len(o["moves"]), STATES, MOVES))
+
+
+def runs(n, per):
+    """First and last of what stands in one row; the last screen of a row is the first of the next, so no arrow is lost."""
+    out, a = [], 0
+    while True:
+        b = min(a + per, n)
+        out.append((a, b))
+        if b == n:
+            return out
+        a = b - 1
+
+
+def sheets(d, c):
+    """What developers and testers need of one use case, as tables: other ways (of moments), rules, data, states, criteria."""
+    w, rule = d["words"], {r["id"]: r for r in d["rules"]}
+    tag = lambda i: d["tags"].get("%s %s" % (c["id"], i))
+    out = [{"title": w["rule"], "head": w["rule_head"], "ws": [90, 760, 300, 140, 0], "rows": [[r["id"], rule[r["id"]]["rule"], rule[r["id"]].get("source", "–"), ", ".join(r["at"]) or "–", r.get("broken", "–")] for r in c["rules"]], "tags": [d["tags"].get(r["id"]) for r in c["rules"]]},
+           {"title": w["data"], "head": w["data_head"], "ws": [260, 110, 760, 0], "rows": c["data"], "tags": [tag(r[0]) for r in c["data"]]},
+           {"title": w["states"], "head": w["head"], "ws": [300, 420, 620, 0], "rows": c.get("states", []), "tags": [tag("%s: %s" % (r[0], r[1])) for r in c.get("states", [])]},
+           {"title": w["accept"], "head": w["accept_head"], "ws": [90, 440, 380, 560, 0], "rows": [[a["id"], a["given"], a["when"], a["then"], ", ".join(w["proves"] if x == "main" else x for x in a["proves"])] for a in c["accept"]], "tags": [tag(a["id"]) for a in c["accept"]]}]
+    if c.get("lanes"):
+        out.insert(0, {"title": w["else"], "head": w["else_head"], "ws": [90, 420, 820, 0], "rows": [[e["id"], e["when"], e["shows"], e["then"]] for e in c["branches"]], "tags": [tag(e["id"]) for e in c["branches"]]})
+    return [t for t in out if t["rows"]]
+
+
+def feature(d, old):
+    """The pages before the use cases: cover, history with changes, overview with rights, states of the object, open questions and the look before the hand-over."""
+    import flow_specs
+    w, o, roles = d["words"], d.get("object"), d.get("roles")
+    table = lambda title, head, ws, rows, **more: dict({"kind": "tables", "title": title, "tables": [{"head": head, "ws": ws, "rows": rows}]}, **more)
+    state = d.get("status") or ", ".join(dict.fromkeys(c["status"] for c in d["cases"]))
+    holds = w["holds"].format(len(d["cases"]), len(d["screens"]), len(flow_specs.tests(d)))
+    cover = {"name": w["cover"], "facts": [[a, str(b or "–")] for a, b in zip(w["cover_facts"], (d.get("version"), state, d.get("date"), d.get("author"), d.get("approved") or w["not_yet"], holds))]}
+    past = [table("", w["history_head"], [150, 130, 230, 1000, 0], [[r["version"], r.get("date") or "–", r.get("by") or "–", r["what"], "\n".join(r.get("tests", [])) or "–"] for r in reversed(d.get("history", []))])]
+    if old:
+        past.append(table("%s %s" % (w["changes"], w["since"].format(old.get("version", "–"))), w["change_head"], [70, 230, 400, 420, 330, 0], [r[:-1] + [r[-1].replace(", ", "\n")] for r in d["changes"]]))
+    view = [{"kind": "overview", "title": "", "phases": d["phases"]}]
+    if roles:
+        cell = lambda v: w["yes"] if v is True else w["no"] if v in (None, False) else v
+        view.append(table(w["rights"], [w["case"]] + roles, [520] + [(1256 - 32 * len(roles)) // len(roles)] * (len(roles) - 1) + [0], [["%s %s" % (c["id"], c["name"])] + [cell(c.get("rights", {}).get(r)) for r in roles] for c in d["cases"] if not c.get("shared")]))
+    if o:
+        names = [s["name"] for s in o["states"]]
+        view.append(table(w["object"].format(o["name"]), w["move_head"], [50, 240, 460, 440, 240, 0], [[str(i + 1), m["from"], m["event"], m.get("guard", "–"), m["to"], m.get("case", "–")] for i, m in enumerate(o["moves"])],
+                          chart={"states": [{"n": s["name"], "f": bool(s.get("final"))} for s in o["states"]], "moves": [[names.index(m["from"]), names.index(m["to"])] for m in o["moves"]]}))
+    if d["open"]:
+        view.append(table(w["open"], w["open_head"], [1000, 400, 0], [[q["question"] + (" " + q["answer"] if q.get("answer") else ""), q["who"], ", ".join(q.get("cases", [])) or "–"] for q in d["open"]]))
+    if d.get("spec"):
+        view.append(table(w["hand"], w["hand_head"], [820, 320, 0], flow_specs.board(d)))
+    return [cover, {"name": w["history"], "title": w["history"], "over": w["whole"], "blocks": past}, {"name": w["overview"], "title": d.get("title") or w["overview"], "over": w["whole"], "blocks": view}]
+
+
+def page_of(d, c):
+    """The one page of a use case, from top to bottom: what it is about, the path, the branches, the tables."""
+    w, (per, few, _), at = d["words"], grid(d), {}
+    for r in c["rules"]:
+        for x in r["at"]:
+            at.setdefault(x, []).append(r["id"])
+    lanes, steps = c.get("lanes"), [] if c.get("lanes") else [m for p in [c["main"]] + [e["screens"] for e in c["branches"]] for m in p[:-1]]
+    key = [["action", w["k_action"], 0, 1]] + ([["ink", w["k_system"], 0 if lanes else 1, 0]] if any(not m.get("tap") for m in (c["moments"][:-1] if lanes else steps)) else [])
+    if not lanes:
+        key += ([["ink", w["k_alt"], 0, 1]] if any(e["kind"] == "alt" for e in c["branches"]) else []) + ([["bad", w["k_error"], 1, 1]] if any(e["kind"] == "error" for e in c["branches"]) else [])
+    out = [{"kind": "about", "goal": c["goal"], "notes": c.get("notes", []), "facts": [[w[k], c[k]] for k in ("actor", "trigger", "before", "result", "fail") if c.get(k)]}]
+    whole = c["moments"] if lanes else c["main"]
+    for i, (a, b) in enumerate(runs(len(whole), 3 if lanes else per)):
+        some = [dict(m, no=str(a + k + 1), rules=at.get(str(a + k + 1))) for k, m in enumerate(whole[a:b])]
+        for k, m in enumerate([] if lanes else some):
+            go = [{"id": e["id"], "kind": e["kind"], "tap": e.get("tap")} for e in c["branches"] if e["from"] == a + k + 1] if k or not i else []       # a screen shown twice names its branches once
+            if go:
+                m["go"] = go
+        out.append(dict({"kind": "lanes" if lanes else "path", "name": c["id"], "lanes" if lanes else "steps": lanes or some}, **({"moments": some} if lanes else {}), **({} if i else {"title": w["proves"], "key": key})))
+    if not lanes and c["branches"]:
+        groups, room = [[]], few
+        for e in c["branches"]:
+            n = len(e["screens"])
+            if n > room and groups[-1]:
+                groups.append([])
+                room = few
+            room -= n
+            groups[-1].append({"id": e["id"], "kind": e["kind"], "where": w["from"].format(e["from"]), "when": e["when"], "to": e["to"], "back": e["to"].isdigit() and int(e["to"]) <= e["from"], "then": e["then"], "tag": d["tags"].get("%s %s" % (c["id"], e["id"])), "rules": at.get(e["id"]), "steps": [dict(m, no=e["id"] + (".%d" % (k + 1) if n > 1 else "")) for k, m in enumerate(e["screens"])]})
+        out += [dict({"kind": "branches", "name": c["id"], "groups": g, "cols": max(few, sum(len(e["steps"]) for e in g))}, **({} if i else {"title": w["else"]})) for i, g in enumerate(groups)]
+    found = sheets(d, c)
+    if found:
+        out.append({"kind": "tables", "tables": found})
+    return {"id": c["id"], "name": "%s %s" % (c["id"], c["name"]), "title": c["name"], "over": c.get("phase") or w["shared"], "status": c["status"], "tag": d["tags"].get(c["id"]), "blocks": out}
+
+
+def ready(d, old=None):
+    """The content as figma_flows.js reads it: every page with its number, its place and its texts."""
+    d = copy.deepcopy(d)
+    w, d["tags"] = d["words"], {}
+    if old:
+        import flow_specs
+        diff = flow_specs.changes(old, d)
+        d["changes"] = flow_specs.change_rows(d, diff) or [["–", "–", "–", w["no_change"], "–", "–"]]
+        d["tags"] = {x["id"]: x["tag"] for x in diff if x["tag"] != "removed"}
+        for x in diff:
+            i = x["id"].split(" ")[0]
+            if any(c["id"] == i for c in d["cases"]):
+                d["tags"].setdefault(i, "changed")
+    for k, s in d["screens"].items():
+        s["id"], s["tag"] = s.get("id", k), d["tags"].get(s.get("id", k))
+    d["phases"] = d.get("phases") or list(dict.fromkeys(c["phase"] for c in d["cases"] if not c.get("shared")))
     sketch = any(s.get("ui") for s in d["screens"].values())
+    d["topic"] = "%s · %s" % (d["name"], w["kind"])
     d["stamp"] = " · ".join(str(x) for x in (d.get("version"), d.get("date"), d.get("remark"), w["sketch"] if sketch else None) if x)
     for c in d["cases"]:
-        lanes = c.get("lanes")
-        if not lanes:
-            place(c, g["count"])
-        steps = [] if lanes else [m for p in [c["main"]] + [e["screens"] for e in c["branches"]] for m in p[:-1]]
-        c["uses"] = {"system": any(not m.get("tap") for m in (c["moments"][:-1] if lanes else steps)), "alt": any(e["kind"] == "alt" for e in c["branches"]), "error": any(e["kind"] == "error" for e in c["branches"])}
         for e in c["branches"]:
             e["then"] = e.get("then") or (w["end"] if e["to"] == "end" else (w["back"] if e["to"].isdigit() else w["go"]).format(e["to"]))
-        c["count"] = (w["moments"] if lanes else w["count"]).format(len(c["moments"]) if lanes else len(set(screens_of(c))), len(c["branches"]))
+    d["pages"] = [dict(p, no=i) for i, p in enumerate(feature(d, old) + [page_of(d, c) for c in d["cases"]], 1)]
+    d["total"], first, small = len(d["pages"]), {p["id"]: p["no"] for p in d["pages"] if p.get("id")}, []
+    for c in d["cases"]:
         to = list(dict.fromkeys(c.get("leads", []) + [e["to"] for e in c["branches"] if e["to"] != "end" and not e["to"].isdigit()]))
-        c["next"] = w["next"].format(", ".join(to)) if to else ""
-        c["height"] = 2424 if lanes else max(1800, 208 + 2 * g["sh"] + 308 + 220)
-        used = g["count"] if lanes else max([g["least"], len(c["main"])] + [e["col"] + len(e["screens"]) for e in c["branches"]])
-        c["width"] = 920 + used * (g["cw"] + g["gap"]) - g["gap"] + 120                # the boards have one height; the width follows the columns
-        rows = c.get("states")
-        if rows:
-            n = -(-len(rows) // ROWS)
-            c["states"] = [rows[i * len(rows) // n:(i + 1) * len(rows) // n] for i in range(n)]
+        count = (w["moments"] if c.get("lanes") else w["count"]).format(len(c["moments"]) if c.get("lanes") else len(set(screens_of(c))), len(c["branches"])) + (" · " + w["criteria"].format(len(c["accept"])) if c["accept"] else "")
+        small.append({"id": c["id"], "name": c["name"], "phase": c.get("phase"), "shared": c.get("shared"), "status": c["status"], "tag": d["tags"].get(c["id"]), "count": count, "next": w["next"].format(", ".join(to)) if to else "", "no": first[c["id"]]})
+    for p in d["pages"]:
+        for b in p.get("blocks", []):
+            if b["kind"] == "overview":
+                b["cases"] = small
+            for e in b.get("groups", []):
+                e["no"] = first.get(e["to"])
+    d["pages"][0]["list"] = [["", p["name"], p["no"], None] for p in d["pages"][1:3]] + [[x["id"], x["name"], x["no"], x["tag"]] for x in small]
     return d
 
 
-def slim(d, job):
-    """Only what one part needs, so that it fits into one call."""
-    drawn, uses = [k for k, s in d["screens"].items() if not s.get("node")], {x[0] for x in job.get("uses", [])}
-    keep = set(drawn[slice(*job["screens"])]) if job.get("screens") else set()
-    light = lambda c: dict({k: v for k, v in c.items() if k in ("id", "name", "phase", "status", "shared", "count", "next")}, branches=[{"to": e["to"], "then": e["then"]} for e in c["branches"]])
-    return dict(d, screens={k: s if k in keep else {x: y for x, y in s.items() if x != "ui"} for k, s in d["screens"].items()}, cases=[c if c["id"] in uses else light(c) for c in d["cases"] if c["id"] in uses or job.get("overview")])
-
-
-def parts(d):
-    """The code for Figma, in as few parts as the size of one call allows: the screens, each use case, the overview."""
-    d = ready(d)
+def parts(d, old=None):
+    """The code for Figma, in as few parts as the size of one call allows: the screens, then the pages; the last part links them."""
+    d = ready(d, old)
     code = "\n".join(l for l in (HERE / "figma_flows.js").read_text(encoding="utf-8").split("\n") if not l.startswith("//"))
-    make = lambda job: code.replace("/*DECK*/null", json.dumps(slim(d, job), ensure_ascii=False, separators=(",", ":")), 1).replace("/*JOB*/null", json.dumps(job), 1)
-    todo, y = [("screens", i) for i in range(sum(not s.get("node") for s in d["screens"].values()))], 1560
-    for c in d["cases"]:
-        todo.append(("uses", [c["id"], y]))
-        y += max(c["height"] + 240, len(c.get("states") or []) * 1200 + 120) + 240
-    todo.append(("overview", True))
-    out, job, last = [], {"first": True}, None
-    for kind, x in todo:
-        new = copy.deepcopy(job)
-        if kind == "screens":
-            new["screens"] = [new.get("screens", [x])[0], x + 1]
-        elif kind == "uses":
-            new.setdefault("uses", []).append(x)
-        else:
-            new["overview"] = True
+    drawn = [k for k, s in d["screens"].items() if not s.get("node")]
+    said = ("page", "kind", "contents", "shared", "facts", "notes", "key", "rule", "else", "nothing", "screens", "new", "changed")
+    def make(job):
+        keep = set(drawn[slice(*job["screens"])]) if job.get("screens") else set()
+        some = dict({k: d[k] for k in ("name", "topic", "goal", "remark", "stamp", "device", "total", "colors", "font") if d.get(k)}, words={k: d["words"][k] for k in said}, pages=d["pages"][slice(*job["pages"])] if job.get("pages") else [],
+                    screens={k: {x: y for x, y in s.items() if y is not None and x not in ("exits", "buttons") and (x != "ui" or k in keep)} for k, s in d["screens"].items()})
+        return code.replace("/*DECK*/null", json.dumps(some, ensure_ascii=False, separators=(",", ":")), 1).replace("/*JOB*/null", json.dumps(job), 1)
+    todo, out, job, last = [("screens", i) for i in range(len(drawn))] + [("pages", i) for i in range(d["total"])], [], {"first": True}, None
+    for n, (kind, i) in enumerate(todo, 1):
+        end = {"last": True} if n == len(todo) else {}
+        new = dict(job, **{kind: [job.get(kind, [i])[0], i + 1]}, **end)
         text = make(new)
         if len(text) > SIZE and last:
             out.append(last)
-            new = {"screens": [x, x + 1]} if kind == "screens" else {"uses": [x]} if kind == "uses" else {"overview": True}
+            new = dict({kind: [i, i + 1]}, **end)
             text = make(new)
         if len(text) > SIZE:
-            raise Wrong("%s alone is too large for one call: shorten its texts" % ("the overview" if kind == "overview" else "a screen" if kind == "screens" else x[0]))
+            raise Wrong("%s alone is too large for one call: shorten its texts" % ("a screen" if kind == "screens" else "page %d, %s," % (i + 1, d["pages"][i]["name"])))
         job, last = new, text
     return out + [last]
 
@@ -1905,6 +2586,7 @@ def main():
     ap.add_argument("job", choices=("example", "check", "build"))
     ap.add_argument("file", type=pathlib.Path)
     ap.add_argument("--out", type=pathlib.Path)
+    ap.add_argument("--since", type=pathlib.Path, help="the file of the version before; without it the copy is taken that the last build kept")
     a = ap.parse_args()
     try:
         if a.job == "example":
@@ -1921,7 +2603,10 @@ def main():
         if a.job == "build":
             folder = a.out or a.file.with_suffix("")
             folder.mkdir(parents=True, exist_ok=True)
-            for i, text in enumerate(parts(d), 1):
+            import flow_specs
+            old, note = flow_specs.record(a.file, a.since)
+            print(note)
+            for i, text in enumerate(parts(load(a.file), old), 1):
                 (folder / ("%d.js" % i)).write_text(text, encoding="utf-8")
                 print("Wrote %s (%d letters)" % (folder / ("%d.js" % i), len(text)))
         return 1 if found else 0

@@ -285,7 +285,7 @@ Ask before starting only if no part can start. Otherwise begin, and ask with the
 | `text-review` | skill | optional | `xnm-writing-review` | Obvious mistakes in the texts on the screens | the texts were reviewed | WF-08 S5; WF-09 S5; WF-13 S2 |
 | `text-writing` | skill | conditional: the screens need texts that do not exist | `xnm-ux-writing` | Short plain texts, marked as a draft, with the questions they leave open | the texts are final, or follow the voice of the brand | WF-13 S2 |
 | `windows` | skill | conditional: the screens have to work in more than one window | `xnm-responsive-adaptive-design` | The smallest and the largest window by hand | every window works | WF-13 S3 |
-| `figma-making` | skill | conditional: the screens are wanted in Figma | `xnm-figma-production` | A plan of the layers, or the screens in code | something was made or changed in Figma | WF-13 S4, S7 |
+| `figma-making` | skill | conditional: the screens are wanted in Figma, or a file of flows exists | `xnm-figma-production` | A plan of the layers, or the screens in code; rules and tests of the flows read by hand | something was made or changed in Figma, or a script checked the flows | WF-13 S4, S7; WF-07 S6; WF-08 S3; WF-10 S2 |
 | `measuring-use` | skill | conditional: somebody asks whether a release helped | `xnm-ux-metrics-heart`, `xnm-behavior-analytics-review` | One measure with its value now and one that must not get worse; the numbers as given, with what else happened | the counting was checked, or the release is the cause | WF-14 S1, S3 |
 | `translations` | evidence | conditional: more than one language is released | whoever translates; the way there: `localization.md` in the references of the entry skill | The texts prepared for translation, and longer texts tried in the layout | a translation is right, or fits | WF-08 S5; WF-13 S2, S7 |
 | `usage-data` | evidence | conditional: something is said about what a release changed | analyst, support: numbers with period and definition, messages with date | Measures and prediction only, or themes without a share of users | the release worked, or changed anything | WF-14 S1, S3, S4 |
@@ -864,9 +864,9 @@ The prototype breaks in a session: record the task as not tested, not as failed.
 | Use when | The screens are settled and the behaviour behind them has to be written down with requirements, states and acceptance criteria |
 | Not when | The flow still changes (WF-06); a specification exists and only has to be packed for developers (WF-08); one design system component is meant (`xnm-component-spec`) |
 | Needs | IN-1 the design: Figma frames or exported screens, such as R7 of WF-13 |
-| Also uses | IN-2 requirements; IN-3 prototype or interaction notes; IN-4 an existing specification and its rules for IDs; IN-5 states known so far: R1 of WF-13, R5 of WF-03 or R4 of WF-04; IN-6 texts with IDs and notes on accessibility: R2 and R6 of WF-13 |
+| Also uses | IN-2 requirements; IN-3 prototype or interaction notes; IN-4 an existing specification and its rules for IDs; IN-5 states known so far: R1 of WF-13, R5 of WF-03 or R4 of WF-04; IN-6 texts with IDs and notes on accessibility: R2 and R6 of WF-13; IN-7 the file of the flows, if the feature was drawn as flows with rules and criteria |
 | Before the start | It is known which version of the design counts. If not, take the newest and mark it |
-| Skills | `xnm-design-baseline`, `xnm-use-case-writer`, `xnm-states-and-feedback-design`, `xnm-abnormal-case-finder`, `xnm-spec-writer`, `xnm-spec-traceability` |
+| Skills | `xnm-design-baseline`, `xnm-use-case-writer`, `xnm-states-and-feedback-design`, `xnm-abnormal-case-finder`, `xnm-spec-writer`, `xnm-spec-traceability`, `xnm-figma-production` |
 | Leads to | WF-08 to hand it over, with R5 and R6; WF-10 when something changes later |
 
 ## Steps
@@ -877,7 +877,7 @@ The prototype breaks in a session: record the task as not tested, not as failed.
 | S3 | Sets the states of each screen and how one leads to the next | `xnm-states-and-feedback-design` | IN-1, IN-3, IN-5, R1, R2 | R3 state matrix | loading, empty, error and recovery are each drawn, not needed with a reason, or missing | main screens |
 | S4 | Looks for cases nobody drew | `xnm-abnormal-case-finder` | IN-1, R1, R2, R3 | R4 missing cases | every critical case has a proposal, marked for confirmation | critical ones |
 | S5 | Writes requirements, interaction rules and acceptance criteria | `xnm-spec-writer` | IN-1, IN-2, IN-3, IN-4, IN-6, R1, R2, R3, R4 | R5 specification with open issues | each requirement holds one behaviour and can be passed or failed, each control says how it is named and used without a pointer, and no value stands there that the material does not give | yes, for the main path |
-| S6 | Checks the coverage in both directions | `xnm-spec-traceability` | IN-2, R1, R5 | R6 traceability matrix | each requirement has its target, each screen its requirement, and gaps are listed by ID | gaps only |
+| S6 | Checks the coverage in both directions | `xnm-spec-traceability`; with IN-7 `flow_specs.py` of `xnm-figma-production`: `trace` for the links, `handover` for what is missing | IN-2, IN-7, R1, R5 | R6 traceability matrix | each requirement has its target, each screen its requirement, and gaps are listed by ID | gaps only |
 
 ## Branches
 | If | Then |
@@ -932,9 +932,9 @@ The design changes while the specification is being written: finish the settled 
 | Use when | The design is agreed and development is about to start |
 | Not when | The behaviour is not written down and the feature is more than a small change (WF-07 first); the question is whether the design is good (WF-05); something is already built (WF-09) |
 | Needs | IN-1 the design that was agreed on |
-| Also uses | IN-2 specification or requirements; IN-3 prototype; IN-4 design system; IN-5 final texts and translations: R2 of WF-13; IN-6 what is known about accessibility: R5 and R6 of WF-13 |
+| Also uses | IN-2 specification or requirements; IN-3 prototype; IN-4 design system; IN-5 final texts and translations: R2 of WF-13; IN-6 what is known about accessibility: R5 and R6 of WF-13; IN-7 the file of the flows, if there is one |
 | Before the start | There is a record of who approved the design. If not, prepare the package and leave its status open |
-| Skills | `xnm-design-baseline`, `xnm-browser-check`, `xnm-design-system-lint`, `xnm-abnormal-case-finder`, `xnm-accessibility-review`, `xnm-spec-traceability`, `xnm-writing-review` |
+| Skills | `xnm-design-baseline`, `xnm-browser-check`, `xnm-design-system-lint`, `xnm-abnormal-case-finder`, `xnm-accessibility-review`, `xnm-spec-traceability`, `xnm-writing-review`, `xnm-figma-production` |
 | Leads to | WF-09 when a build exists, with the QA checklist in R6; WF-14 before the release; WF-10 when the design changes after this |
 
 ## Steps
@@ -942,10 +942,10 @@ The design changes while the specification is being written: finish the settled 
 |---|---|---|---|---|---|---|
 | S1 | Fixes the version that is handed over | `xnm-design-baseline` | IN-1 | R1 baseline record | version, screens and open comments are listed, and the approval has a name or is marked missing | yes, version and screens |
 | S2 | Checks components and tokens. Only if the design file can be read | `xnm-design-system-lint` | IN-1, IN-4, R1 | R2 departures from the design system | each departure is to be fixed, meant as new, or accepted for now | no |
-| S3 | Checks that states, interactions and accessibility are defined | `xnm-abnormal-case-finder`; `xnm-accessibility-review` unless IN-6 covers this version; `xnm-browser-check` when a prototype goes with the package | IN-1, IN-2, IN-3, IN-6, R1 | R3 missing states, behaviour and barriers | each critical case and each barrier that stops a task is drawn, written in IN-2, or a question with an owner | critical ones |
+| S3 | Checks that states, interactions and accessibility are defined | `xnm-abnormal-case-finder`; `xnm-accessibility-review` unless IN-6 covers this version; `xnm-browser-check` when a prototype goes with the package; with IN-7 dead ends, rules without a test and open questions by `flow_specs.py handover` of `xnm-figma-production` | IN-1, IN-2, IN-3, IN-6, IN-7, R1 | R3 missing states, behaviour and barriers | each critical case and each barrier that stops a task is drawn, written in IN-2, or a question with an owner | critical ones |
 | S4 | Checks that specification and design say the same. Only if IN-2 exists | `xnm-spec-traceability` | IN-2, R1 | R4 coverage and contradictions | every contradiction names both places and who decides | no |
 | S5 | Lists what has to be delivered as a file: icons, pictures, sounds, fonts, texts | no skill: read from the inventory in R1; `xnm-writing-review` compares translations that came back with the texts that were sent | IN-1, IN-5, R1 | R5 asset list | each asset is there with its format and place, or missing with who delivers it; no text is missing in a language that is released | missing ones |
-| S6 | Puts the package together: links, notes for the build, dependencies, checklist for QA | no skill: gathered from R1 to R5, with links to IN-2 and no second specification | IN-2, IN-3, R1, R2, R3, R4, R5 | R6 handoff package with its readiness | a developer who was not there finds the version, the behaviour, the assets and the open points, and readiness is one of three: ready, ready with named gaps, not ready | yes, one page |
+| S6 | Puts the package together: links, notes for the build, dependencies, checklist for QA | no skill: gathered from R1 to R5, with links to IN-2 and no second specification; with IN-7 the test cases come from `flow_specs.py tests` | IN-2, IN-3, IN-7, R1, R2, R3, R4, R5 | R6 handoff package with its readiness | a developer who was not there finds the version, the behaviour, the assets and the open points, and readiness is one of three: ready, ready with named gaps, not ready | yes, one page |
 
 ## Branches
 | If | Then |
@@ -999,7 +999,7 @@ The package comes out as not ready: hand over the ready screens, with a list of 
 | Use when | Something is built, even in part, and has to be checked against design and criteria |
 | Not when | There is only a design (WF-05); two versions of the design are compared (WF-10); only the look of a few screens is asked for (`xnm-design-build-parity`) |
 | Needs | IN-1 the build: a link, an app or captures; IN-2 the design that counts |
-| Also uses | IN-3 specification with acceptance criteria, and the QA checklist in R6 of WF-08; IN-4 final texts and translations; IN-5 the last QA report |
+| Also uses | IN-3 specification with acceptance criteria, and the QA checklist or test workbook in R6 of WF-08; IN-4 final texts and translations; IN-5 the last QA report |
 | Before the start | Version of the build and of the design are known, or marked unknown in the report |
 | Skills | `xnm-design-build-parity`, `xnm-browser-check`, `xnm-spec-traceability`, `xnm-accessibility-review`, `xnm-writing-review`, `xnm-review-publisher` |
 | Leads to | WF-09 again for the retest; WF-10 when the design has to change; WF-14 around the release, with the faults in R6 that ship |
@@ -1065,17 +1065,17 @@ The build changes during the check: note the version of each finding and check t
 | Use when | A requirement, an API, a text or a design has changed, or is about to, and other work already rests on it |
 | Not when | Nothing exists yet that could be affected (WF-01 or WF-03); only the list of differences is wanted (`xnm-design-change-log`) |
 | Needs | IN-1 the change: request, new version, message, or R6 of WF-14; IN-2 what exists: requirements, designs or specification |
-| Also uses | IN-3 the version before the change; IN-4 traceability matrix or test cases; IN-5 texts and translations |
+| Also uses | IN-3 the version before the change; IN-4 traceability matrix or test cases; IN-5 texts and translations; IN-6 the file of the flows, old and new, if there is one |
 | Before the start | It is clear whether the change is decided or only considered. If not, treat it as considered and update nothing |
-| Skills | `xnm-design-baseline`, `xnm-technical-input-to-design`, `xnm-requirements-analysis`, `xnm-design-change-log`, `xnm-spec-traceability`, `xnm-abnormal-case-finder`, `xnm-prioritization`, `xnm-design-decision-record` |
+| Skills | `xnm-design-baseline`, `xnm-technical-input-to-design`, `xnm-requirements-analysis`, `xnm-design-change-log`, `xnm-spec-traceability`, `xnm-abnormal-case-finder`, `xnm-prioritization`, `xnm-design-decision-record`, `xnm-figma-production` |
 | Leads to | WF-03 or WF-04 for a new way through the task, WF-13 for changed or added screens, WF-07 for the specification, WF-09 for the retest, each with R5 |
 
 ## Steps
 | Step | Does | Skill | Takes | Makes | Goes on when | Quick |
 |---|---|---|---|---|---|---|
 | S1 | Fixes the state before the change | `xnm-design-baseline` with Figma; otherwise a list of files and versions | IN-2, IN-3 | R1 baseline | every document has a version, or is marked unknown | yes, a list |
-| S2 | Says exactly what is different | by kind: `xnm-technical-input-to-design` (API), `xnm-requirements-analysis` (requirement), `xnm-design-change-log` (design and its texts; other texts are compared by their IDs) | IN-1, IN-3, IN-5, R1 | R2 change list | each change has an ID, the old and the new value and a source, and new wording is apart from new behaviour | yes |
-| S3 | Follows each change to requirements, screens, states, components, texts and tests | `xnm-spec-traceability` | IN-2, IN-4, R1, R2 | R3 impact matrix | each change has its affected items, or "none found" with where it was looked for | screens and requirements |
+| S2 | Says exactly what is different | by kind: `xnm-technical-input-to-design` (API), `xnm-requirements-analysis` (requirement), `xnm-design-change-log` (design and its texts; other texts are compared by their IDs), flows with `flow_specs.py compare` of `xnm-figma-production` | IN-1, IN-3, IN-5, IN-6, R1 | R2 change list | each change has an ID, the old and the new value and a source, and new wording is apart from new behaviour | yes |
+| S3 | Follows each change to requirements, screens, states, components, texts and tests | `xnm-spec-traceability`; with IN-6 `flow_specs.py trace` and the ID of the rule, screen or branch | IN-2, IN-4, IN-6, R1, R2 | R3 impact matrix | each change has its affected items, or "none found" with where it was looked for | screens and requirements |
 | S4 | Looks for situations the change makes possible. Only if behaviour changes | `xnm-abnormal-case-finder` | IN-2, R2, R3 | R4 new cases | each critical new case has a proposal or a question | critical ones |
 | S5 | Orders the updates and says what to test again | `xnm-prioritization` | R2, R3, R4 | R5 update plan and regression checklist | each affected item has an action, an owner, a place in the order and a check, for a prototype its scenarios; what stays untouched is named | yes, the first steps |
 | S6 | Records the choice. Only if there was more than one reasonable answer, or an earlier decision is overturned | `xnm-design-decision-record` | R2, R3, R5 | R6 decision record | a named person has decided, or it says "not decided" | no |
