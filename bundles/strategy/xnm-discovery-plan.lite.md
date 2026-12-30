@@ -389,6 +389,8 @@ A warm-up question may be closed. An open question about the last time is not le
 | Consent and data | recording without asking, no word on who sees it, how long it is kept, how to stop; more data than needed | say it in plain words before the start; leave out what no question needs; sensitive topics late and skippable. What the law asks is for the responsible person to confirm |
 | Promise too large | "representative", "prove", "all users" from a few | what it can show |
 
+The same faults seen from the side of the results, with signs and checks for eight biases: `biases.md` in the references of `xnm-research-review`. If the maker of the design will also hold the study and judge it, the plan says who else reads the material.
+
 ## How to answer
 The verdict first: run it · run it after these corrections · this study cannot answer the question, do this instead. Then the faults in the order of what they do to the result:
 
