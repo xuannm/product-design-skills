@@ -30,6 +30,7 @@
 | The project keeps research | Say after the findings what the main choices rest on: evidence, a conflict or an assumption. An assumption is no finding |
 | An earlier review exists | Say what is fixed, what remains and what is new. Old findings keep their numbers; new ones go on from the last. What was rejected with a reason is not raised again without something new |
 | Reviews disagree about the same point | Keep the higher level and give both reasons. If only users can settle it, it goes to WF-06 |
+| People work in it with records, roles, tables or approvals | S1 also names roles, records and how often each task is done, or that nobody knows; S2 begins with the part of `xnm-web-audit` for applications people work in |
 | Many findings, or one that came back after a repair | S2 also names what lies behind them, with rival causes and how sure, and S4 puts changes at the cause first |
 | The question is whether this is the right solution at all | S2 as a critique of the solution (`solution-critique.md` in the references of `xnm-review-orchestrator`): does it serve the goal, which steps can go, what would be simpler, alternatives with what they cost. S3 and S4 only if faults were found too |
 | The fixes come back | Repeat S2 and S3 for the changed screens and those they lead to |

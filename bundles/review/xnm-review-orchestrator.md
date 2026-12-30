@@ -60,7 +60,8 @@ Any industry:
 | Sign-up, pricing, checkout, upsell, retention or cancellation | xnm-persuasive-design-review |
 | The goal is more completed sign-ups or purchases on a landing page, pricing page or checkout | xnm-conversion-review |
 | The product has a chatbot, assistant, generative feature or agent | xnm-ai-experience-review |
-| A tool people work in: lists, forms, administration | `questions.md` in the references of xnm-abnormal-case-finder, only the lines whose thing is on the screen |
+| A tool people work in: records, roles, lists, approvals, administration | xnm-web-audit with its `work-applications.md`, first in the chain also in Quick mode; its two matrices go on to the other skills |
+| One list or form in an ordinary product | `questions.md` in the references of xnm-abnormal-case-finder, only the lines whose thing is on the screen |
 | Search is a main route to content | xnm-search-ux-review |
 | Menus and wayfinding | xnm-navigation-review |
 | Emails are part of the journey | xnm-email-review |
@@ -357,7 +358,7 @@ List the steps as they are, also the ones outside the screens (waiting, looking 
 
 Go through them in this order: what is taken out needs no simplifying.
 
-**Before a step is struck out:** ask why it is there. An approval, a second person, a reason, a summary, a confirmation or a record may protect somebody who is not in the picture. Reason found and still valid: keep it, or name what protects instead. Reason not known: "looks needless; ask [whom] what it guards against", never "remove". A step without a known reason is a question, not a fault.
+**Before a step is struck out:** ask why it is there. An approval, a second person, a reason, a summary, a confirmation or a record may protect somebody who is not in the picture. Reason found and still valid: keep it, or name what protects instead. Reason not known: "looks needless; ask [whom] what it guards against", never "remove". A step without a known reason is a question, not a fault. What each kind of control guards against, and when it may become lighter: "What a control protects" in `controls-and-data.md`, references of `xnm-web-audit`.
 
 Fewer steps are no aim in themselves. Count what costs people something: decisions, typing, remembering, waiting, changing place. Kinds of friction and how to compare two ways: `effort.md` in the references of `xnm-interaction-flow-design`.
 
