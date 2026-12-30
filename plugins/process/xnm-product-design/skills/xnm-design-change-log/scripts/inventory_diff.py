@@ -59,9 +59,9 @@ def diff(old, new):
             add("link added", b, "leads to %s" % target, "", target)
         for target in sorted(la - lb):
             add("link removed", b, "no longer leads to %s" % target, target, "")
-        touched = any(c["frame_id"] == i for c in changes)
+        touched = any(c["frame_id"] == i and c["kind"].split()[0] in ("text", "component") or c["frame_id"] == i and c["kind"] == "frame resized" for c in changes)   # a new name or link does not change the picture
         if not touched and a.get("image_hash") and b.get("image_hash") and a["image_hash"] != b["image_hash"]:
-            add("visual change", b, "the picture differs and nothing else in the inventory does: compare the two images")
+            add("visual change", b, "the picture differs and no text, component or size does: compare the two images")
     return changes
 
 

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """How ready a Figma file is for others, by what a reading of it shows. Beside figma_qa.py, which finds the single places.
 
-  python figma_score.py reading.json [--also hand.json] [--meant meant.json] [--weights weights.json] [--json r.json]
+  python figma_score.py reading.json [reading-2.json ...] [--also hand.json] [--meant meant.json] [--weights weights.json] [--json r.json]
 
 hand.json    what a reading cannot show, by somebody who looked: {"system": {"good": 70, "of": 84, "seen": "5 inputs of its own"}, "handover": {"good": 5, "of": 8, "seen": "..."}}
              Areas: files, layout, components, variables, system, content, interaction, handover, upkeep. An area can also be {"skip": "not applicable", "why": "no prototype wanted"}.
@@ -74,13 +74,13 @@ def score(d, also=None, meant=None, weights=None):
 
 def main(argv=None):
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("reading")
+    p.add_argument("reading", nargs="+")
     for x in ("--also", "--meant", "--weights", "--json"):
         p.add_argument(x)
     o = p.parse_args(argv)
     get = lambda f: json.loads(pathlib.Path(f).read_text(encoding="utf-8")) if f else None
     try:
-        r = score(fq.read(o.reading), get(o.also), get(o.meant), get(o.weights))
+        r = score(fq.read(*o.reading), get(o.also), get(o.meant), get(o.weights))
     except (OSError, ValueError, KeyError, TypeError, AttributeError) as why:
         print("Not done: %s" % why, file=sys.stderr)
         return 2

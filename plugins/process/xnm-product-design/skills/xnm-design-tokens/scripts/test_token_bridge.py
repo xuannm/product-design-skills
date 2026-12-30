@@ -68,6 +68,13 @@ case("what css hides is told: media, own places, other kinds", code == 1 and "@m
 m = json.loads((TMP / "m.json2").read_text())
 case("references of css stay references", m["css"]["b"]["$value"] == "{css.a}" and m["css"]["a"]["$value"] == "#fff", m)
 case("a broken file ends with 2", run("compare", file("no.json", "{"), TMP / "c.css")[0] == 2)
+v = lambda i: {"id": i, "name": i.lower(), "variableCollectionId": "C", "resolvedType": "FLOAT", "valuesByMode": {"m": 4}, "scopes": []}
+part = lambda *ids: {"variables": {i: v(i) for i in ids}, "variableCollections": {"C": {"id": "C", "name": "Space", "modes": [{"modeId": "m", "name": "Value"}], "defaultModeId": "m"}}, "total": 3}
+one, two = file("v1.json", json.dumps(part("A", "B"))), file("v2.json", json.dumps(part("D")))
+code, out = run("read", one, "--out", TMP / "gap.json")
+case("a part of the variables is not taken for all of them", code == 2 and not (TMP / "gap.json").exists(), out)
+code, out = run("read", one, two, "--out", TMP / "all.json")
+case("several answers are one token file", (TMP / "all.json").exists() and (TMP / "all.json").read_text().count('"$value"') == 3, out)
 
 print("%d tests: %s" % (done, "ALL PASSED" if not bad else "%d FAILED" % bad))
 sys.exit(1 if bad else 0)

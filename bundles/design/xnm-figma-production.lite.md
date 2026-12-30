@@ -46,7 +46,7 @@ Look at the tools that are really there and sort them by `references/connection.
 2. **Plan in a few lines:** screens, sizes, components, variables, pages. As many pages as the work has; one page is fine. No page for a cover, archive or notes nobody asked for.
 3. **Variables and styles first,** then components, then screens from instances: `references/building.md`. If `token_tool.py export --to figma` of `xnm-design-tokens` wrote a plan, follow it.
 4. **Build in steps that can be repeated,** each giving back the IDs it made. After an error look at what is there before trying again; a half-made step is finished or taken out, not built twice.
-5. **Read back.** Run `scripts/figma_read.js` in the file with the tool that runs code, save the answer, then `python scripts/figma_qa.py check reading.json --wants frames=4,components=6`. Read large files screen by screen; a reading that says `cut` is not complete.
+5. **Read back.** Run `scripts/figma_read.js` in the file with the tool that runs code, save the answer, then `python scripts/figma_qa.py check reading.json --wants frames=4,components=6`. A large page comes in several answers: while `next` is not empty, run it again with `ROOTS` = `next` and name all files behind `check`. A reading with something left to read is not complete.
 6. **Look.** A picture of every screen, taken from the file, beside the source. Structure can be right and the screen wrong, and the other way round.
 7. **Try it:** a text twice as long, a wider frame, the other theme, on a copy that is removed afterwards. That shows more than any list.
 8. **Correct** in the component or variable, not on the instance. Three rounds at most, the rest is listed.
@@ -134,6 +134,7 @@ Icons as vector shapes, one component each. Photographs as image fills, with a n
 4. **Change the layers by their IDs.** Text: load its present font first and keep mixed formats. A value that hangs on a variable stays on it. No detaching of instances to get a change through: set the property, or say that the component does not allow it.
 5. **Read after** and compare:
    `python scripts/figma_qa.py compare before.json after.json --allowed 12:30,12:41`
+   When a reading came in several answers, put them together first: `python scripts/figma_qa.py join before.json part-1.json part-2.json`.
    What is `outside` and more than moved is put right or told.
 6. **Look at the picture** of each frame that changed, and of one that uses the same component.
 
@@ -152,22 +153,32 @@ Broken links, missing fonts, detached parts found on the way are listed, not men
 
 # What a Figma connection can do
 
-Sort the tools you have by what they do. Names differ between connections and change; the table names tools of Figma's own server as they were described in December 2026, to help to recognise them.
+Sort the tools you have by what they do. Names differ between connections and change; the table names tools of Figma's own server as they were in December 2026, to help to recognise them.
 
 | Kind | What it gives | Known names | Watch for |
 |---|---|---|---|
-| Structure | layers, sizes, places | `get_metadata` | no colours, no styles |
+| Structure | layers, sizes, places | `get_metadata` | no colours, no styles; x and y count from the layer that holds it, not from the screen; the height of a text is the height of its line, not of its letters |
 | Design with hints for code | values, components, text | `get_design_context` | a reference, not finished code |
 | Pictures | what the frame looks like | `get_screenshot` | proof of the look, not of the structure |
-| Variables | names and values used by a layer | `get_variable_defs` | not all variables of the file |
+| Variables | names and values used by a layer | `get_variable_defs` | not all variables of the file; one value each, in the mode that is set, without collection and other modes. For all of them: `figma_variables.js` of `xnm-design-tokens` |
 | Libraries | published parts and styles | `search_design_system`, `get_libraries` | only what the account may see |
-| Code in the file | reads and writes nearly everything: layers, automatic layout, components, variants, properties, variables with modes, styles, links between frames | `use_figma` | needs a seat that may edit; one page at a time; some calls are not there |
+| Code in the file | reads and writes nearly everything: layers, automatic layout, components, variants, properties, variables with modes, styles, links between frames | `use_figma` | needs a seat that may edit; one page at a time; some calls are not there; an answer over 64 000 bytes is an error and the run counts for nothing: read in parts |
 | Import of a page | plain layers from HTML | `html_to_figma` | uses no components, variables or library: not a finished design |
 | New file | an empty file, in drafts or a project | `create_new_file` | ask for the team when there are several |
 | Way back | a named version, a branch | `save_file_version`, `create_branch` | branches only in some plans; no tool is known here that brings an old version back: a person does it in the history |
 | Pictures into the file | images for fills | `upload_assets` | rights to the picture |
 
 **Account.** The seat decides: a view seat reads and may not write, and calls may be limited. Two connected accounts are two lists of tools; use the one that owns the file.
+
+## What deceives when a file is read by code
+Seen in a real file in December 2026:
+- `absoluteRenderBounds` ends where a frame above cuts, and frames made by code cut by default. A text that is cut looks as if it fits: take `absoluteBoundingBox`.
+- A text with several styles answers "mixed" for style, size and colour. That is not "no style": read its parts with `getStyledTextSegments`.
+- Words set through a property of a component do not stand in `overrides` of the instance; links and sizes do.
+- A variable copied as an object comes out empty: name each field.
+- A frame with a link out and none in becomes a start "Flow 2" by itself. That proves no entry: it is often a screen nobody can reach.
+- Notes (`annotations`) can be put on frames, texts and layers in instances, not on groups and sections. Setting them replaces the whole list: keep the old ones.
+- The mark "ready for development" can be read; no call was found here that sets it.
 
 ## Not possible, or not known
 Say it plainly instead of trying around it:
@@ -266,30 +277,73 @@ Later, when writing is possible, the same files are the plan. Until then no sent
 
 // Reads the structure of screens in a Figma file and changes nothing. Run it with the tool that runs plugin code in a file
 // (such as use_figma). Put the IDs of the frames, or of one page, into ROOTS. Save what comes back as JSON for figma_qa.py.
+// One answer of such a tool holds about 64 000 bytes. If `next` comes back, run it again with ROOTS = next, save the second answer in a
+// second file and give all files to figma_qa.py together. `cut` is the number of parts that were left for the next run.
 const ROOTS = ["0:1"];
-const LIMIT = 900;
-const rows = [];
-let cut = 0;
+const BYTES = 45000;
+const rows = [], next = [];
+let used = 0;
 const hex = c => "#" + ["r", "g", "b"].map(k => Math.round(c[k] * 255).toString(16).padStart(2, "0")).join("");
 const has = (n, k) => k in n;
 const short = v => Math.round(v * 10) / 10;
-async function visit(n, parent, depth, inInstance) {
-  if (rows.length >= LIMIT) { cut++; return; }
-  const r = { id: n.id, name: n.name, type: n.type, parent, depth };
-  if (has(n, "width")) r.box = n.absoluteBoundingBox ? [n.absoluteBoundingBox.x, n.absoluteBoundingBox.y, n.absoluteBoundingBox.width, n.absoluteBoundingBox.height].map(short) : [short(n.x), short(n.y), short(n.width), short(n.height)];
+const size = r => { let b = 1; for (const c of JSON.stringify(r)) b += c.charCodeAt(0) < 128 ? 1 : c.length > 1 ? 4 : 3; return b; };
+const PADS = ["paddingLeft", "paddingTop", "paddingRight", "paddingBottom"];
+const BY_HAND = ["fills", "strokes", "effects", "opacity", "cornerRadius", "strokeWeight", "itemSpacing", "fontSize", "fontName", "textStyleId", "fillStyleId", "strokeStyleId", "effectStyleId", ...PADS];
+const where = n => n.absoluteBoundingBox ? [n.absoluteBoundingBox.x, n.absoluteBoundingBox.y, n.absoluteBoundingBox.width, n.absoluteBoundingBox.height].map(short) : [short(n.x), short(n.y), short(n.width), short(n.height)];
+// How far a text reaches out of the first frame above it that cuts. The box is asked, not the drawn area: Figma gives the drawn area as already cut.
+function outside(n) {
+  const a = n.absoluteBoundingBox;
+  for (let p = n.parent; a && p && p.type !== "PAGE" && p.type !== "SECTION"; p = p.parent) {
+    const b = p.absoluteBoundingBox;
+    if (!p.clipsContent || !b) continue;
+    const screen = p.parent.type === "PAGE" || p.parent.type === "SECTION", way = p.overflowDirection || "NONE";
+    const x = way === "HORIZONTAL" || way === "BOTH" ? 0 : Math.max(b.x - a.x, a.x + a.width - b.x - b.width);
+    const y = screen || way === "VERTICAL" || way === "BOTH" ? 0 : Math.max(b.y - a.y, a.y + a.height - b.y - b.height);
+    if (Math.max(x, y) > 1) return [short(Math.max(x, y)), p.name];
+    if (way !== "NONE") return null;
+  }
+  return null;
+}
+const shown = n => { for (let p = n; p && p.type !== "PAGE"; p = p.parent) if (p.visible === false) return false; return true; };
+function words(n, r) {
+  r.text = n.characters.slice(0, 80);
+  r.resize = n.textAutoResize;
+  if (n.textTruncation === "ENDING") r.truncates = true;
+  if (n.hasMissingFont) r.missingFont = true;
+  // One text can hold several styles: then the text itself answers with "mixed", and its parts are asked.
+  const parts = n.characters ? n.getStyledTextSegments(["textStyleId", "fills", "fillStyleId", "fontSize"]) : [];
+  if (parts.length ? parts.every(p => p.textStyleId) : typeof n.textStyleId === "string" && n.textStyleId) r.textStyle = true;
+  if (typeof n.fontSize === "number") r.size = n.fontSize; else if (parts.length) r.size = Math.min(...parts.map(p => p.fontSize));
+  if (!Array.isArray(n.fills)) {
+    const raw = parts.filter(p => !p.fillStyleId).flatMap(p => p.fills).filter(p => p.visible !== false && p.type === "SOLID" && !(p.boundVariables && p.boundVariables.color)).map(p => hex(p.color));
+    if (raw.length) r.rawFill = [...new Set(raw)];
+  }
+  const out = shown(n) ? outside(n) : null, ink = n.absoluteRenderBounds, box = n.absoluteBoundingBox;
+  if (out) r.outside = out;
+  if (n.textAutoResize === "NONE" && ink && box && ink.y + ink.height > box.y + box.height + 2) r.spills = short(ink.y + ink.height - box.y - box.height);
+}
+async function links(n) {
+  const to = [];
+  for (const x of n.reactions || []) for (const a of x.actions || (x.action ? [x.action] : [])) if (a && a.type === "NODE") to.push(a.destinationId && (await figma.getNodeByIdAsync(a.destinationId)) ? a.destinationId : "gone");
+  return to;
+}
+async function row(n, parent, inInstance) {
+  const r = { id: n.id, name: n.name, type: n.type, parent };
+  if (has(n, "width")) r.box = where(n);
   if (has(n, "visible") && !n.visible) r.hidden = true;
   if (inInstance) r.inInstance = true;
   if (has(n, "layoutMode")) r.layout = n.layoutMode;
   if (has(n, "layoutPositioning") && n.layoutPositioning === "ABSOLUTE") r.absolute = true;
-  if (has(n, "layoutSizingHorizontal")) r.sizing = [n.layoutSizingHorizontal, n.layoutSizingVertical];
-  if (has(n, "constraints")) r.constraints = [n.constraints.horizontal, n.constraints.vertical];
+  if (has(n, "layoutSizingHorizontal") && (n.layoutSizingHorizontal !== "FIXED" || n.layoutSizingVertical !== "FIXED")) r.sizing = [n.layoutSizingHorizontal, n.layoutSizingVertical];
+  if (has(n, "constraints") && (n.constraints.horizontal !== "MIN" || n.constraints.vertical !== "MIN")) r.constraints = [n.constraints.horizontal, n.constraints.vertical];
   if (has(n, "clipsContent") && n.clipsContent) r.clips = true;
+  if (has(n, "overflowDirection") && n.overflowDirection !== "NONE") r.scrolls = n.overflowDirection;
   if (n.detachedInfo) r.detached = true;
   if (has(n, "minWidth") && (n.minWidth || n.maxWidth)) r.least = [n.minWidth, n.maxWidth];
   if (n.type === "COMPONENT_SET") r.variants = n.children.length;
   if (has(n, "placeholder") && n.placeholder) r.placeholder = true;
-  const bound = Object.keys(n.boundVariables || {});
-  if (bound.length) r.bound = bound;
+  const bound = Object.keys(n.boundVariables || {}), pads = PADS.every(p => bound.includes(p));
+  if (bound.length) r.bound = pads ? bound.filter(b => !PADS.includes(b)).concat("padding") : bound;
   for (const key of ["fills", "strokes"]) {
     if (!has(n, key) || !Array.isArray(n[key])) continue;
     const seen = n[key].filter(p => p.visible !== false);
@@ -298,40 +352,58 @@ async function visit(n, parent, depth, inInstance) {
     const style = key === "fills" ? n.fillStyleId : n.strokeStyleId;
     if (raw.length && !style) r[key === "fills" ? "rawFill" : "rawStroke"] = raw;
   }
-  if (n.type === "TEXT") {
-    r.text = n.characters.slice(0, 80);
-    r.resize = n.textAutoResize;
-    if (n.textTruncation === "ENDING") r.truncates = true;
-    if (n.hasMissingFont) r.missingFont = true;
-    if (typeof n.textStyleId === "string" && n.textStyleId) r.textStyle = true;
-    if (typeof n.fontSize === "number") r.size = n.fontSize;
-  }
+  if (n.type === "TEXT") words(n, r);
   if (n.type === "INSTANCE") {
     const main = await n.getMainComponentAsync();
     r.main = main ? (main.parent && main.parent.type === "COMPONENT_SET" ? main.parent.name : main.name) : null;
+    if (main && main.parent && main.parent.type === "COMPONENT_SET") r.variant = main.name;
     if (main && main.remote) r.library = true;
-    if (n.overrides) r.overrides = n.overrides.length;
+    // A text set as a property is no override; a link or a width is one. Only looks that were changed by hand are told.
+    const hand = [...new Set((n.overrides || []).flatMap(o => o.overriddenFields).filter(f => BY_HAND.includes(f)))];
+    if (hand.length) r.byHand = hand;
   }
   if (n.type === "COMPONENT_SET" || (n.type === "COMPONENT" && n.parent.type !== "COMPONENT_SET")) {
     r.description = (n.description || "").slice(0, 80);
     r.properties = Object.entries(n.componentPropertyDefinitions).map(([k, v]) => k.split("#")[0] + ":" + v.type);
   }
-  if (has(n, "reactions") && n.reactions.length) {
-    r.links = [];
-    for (const x of n.reactions) for (const a of x.actions || (x.action ? [x.action] : [])) if (a && a.type === "NODE") r.links.push(a.destinationId && (await figma.getNodeByIdAsync(a.destinationId)) ? a.destinationId : "gone");
+  const to = await links(n);
+  if (to.length) r.links = to;
+  return r;
+}
+// What lies inside an instance belongs to its component. Its texts are kept on the instance, and only layers with a fault or a link get a row.
+async function inner(n, holder, out) {
+  for (const c of n.children || []) {
+    if (!c.visible) continue;
+    if (c.type === "TEXT") holder.words.push(c.characters.slice(0, 80));
+    const r = await row(c, holder.id, true);
+    if (r.missingFont || r.placeholder || r.outside || r.spills || r.links || r.main === null) out.push(r);
+    await inner(c, holder, out);
   }
-  rows.push(r);
-  // What lies inside an instance belongs to its component: one level is enough to see changed texts.
-  if (has(n, "children") && !(inInstance && depth > 12)) for (const c of n.children) await visit(c, n.id, depth + 1, inInstance || n.type === "INSTANCE");
 }
-for (const id of ROOTS) {
-  const root = await figma.getNodeByIdAsync(id);
-  if (!root) return { error: "no node " + id };
-  if (root.type === "PAGE") { await figma.setCurrentPageAsync(root); }
-  await visit(root, null, 0, false);
+const stack = [];
+for (const x of [...ROOTS].reverse()) {
+  const [id, parent] = Array.isArray(x) ? x : [x, null];
+  const n = await figma.getNodeByIdAsync(id);
+  if (!n) return { error: "no node " + id };
+  stack.push([n, parent]);
 }
-const pages = figma.root.children.map(p => ({ id: p.id, name: p.name }));
-return { reader: 1, pages, roots: ROOTS, cut, nodes: rows };
+let page = stack[0][0];
+while (page.type !== "PAGE") page = page.parent;
+await figma.setCurrentPageAsync(page);
+while (stack.length) {
+  const [n, parent] = stack.pop();
+  const r = await row(n, parent, false), more = [];
+  if (n.type === "INSTANCE") { r.words = []; await inner(n, r, more); if (!r.words.length) delete r.words; }
+  const b = [r, ...more].reduce((s, x) => s + size(x), 0);
+  if (rows.length && used + b > BYTES) { stack.push([n, parent]); break; }
+  used += b;
+  rows.push(r, ...more);
+  if (n.type !== "INSTANCE" && has(n, "children")) for (const c of [...n.children].reverse()) stack.push([c, n.id]);
+}
+for (const [n, parent] of stack.reverse()) next.push(parent ? [n.id, parent] : n.id);
+const answer = { reader: 2, pages: figma.root.children.map(p => ({ id: p.id, name: p.name })), roots: ROOTS, cut: next.length, nodes: rows };
+if (next.length) answer.next = next;
+return answer;
 
 ---
 

@@ -355,6 +355,11 @@
    "evals/figma/check_cases.py"
   ],
   [
+   "skills",
+   "A reading of a real Figma file with planted faults, judged again; parts, inventory, flow and comparison",
+   "evals/figma/check_real.py"
+  ],
+  [
    "benchmark",
    "Material for writing: cases, and three voices read from workbooks",
    "evals/writing/check_writing.py"

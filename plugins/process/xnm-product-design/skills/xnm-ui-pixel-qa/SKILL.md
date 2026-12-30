@@ -22,7 +22,7 @@ This skill carries no industry knowledge. Read the industry or topic from the re
 - (Optional) the translation Excel for break testing.
 
 ## Process
-1. **Read geometry**: `get_metadata` (x, y, width, height). To also read auto layout (padding, itemSpacing), stroke, textAutoResize, textTruncation, rotation, clipsContent and absolute position: read-only access through the Figma write tool (load its guidance first), in batches.
+1. **Read geometry**: `get_metadata` (x, y, width, height). Its x and y count from the layer that holds the element: add them up before comparing across parents. The box of a text is its line, not its letters. To also read auto layout (padding, itemSpacing), stroke, textAutoResize, textTruncation, rotation, clipsContent and absolute position: read-only access through the Figma write tool (load its guidance first), in batches.
 2. **Run the geometry checks** by script (Python) on the data read.
 3. **Compare screens of the same kind** (same template): header, Back button, tab bar and title positions must match to the pixel.
 4. **Look at screenshots** (`get_screenshot`, maxDimension ≥ 1600 where needed) to confirm visible defects; a defect present only in the data with no visible effect drops to Minor.

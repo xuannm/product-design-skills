@@ -36,7 +36,7 @@ This skill carries no industry knowledge. Read the industry or topic from the re
    | Date | ISO date | `2026-03-14` |
    Full name: `Checkout 2.1 dev 2026-03-14`. A baseline name is never reused.
 3. **Check that the file is fit to freeze:** frames named, no unnamed "Frame 123" in scope, no hidden leftovers inside frames, every in-scope frame reachable from the flow or listed as a state, texts final or marked as placeholder, open comments either resolved or listed as open items.
-4. **Take the inventory.** For every in-scope frame record what `references/inventory-format.md` defines: node ID, page, name, size, every text with its node ID, the components used, the frames it links to, and an image of the frame. The inventory is what the next baseline is compared with, so it must be complete and taken by reading the file, never from memory.
+4. **Take the inventory.** For every in-scope frame record what `references/inventory-format.md` defines: node ID, page, name, size, every text with its node ID, the components used, the frames it links to, and an image of the frame. The inventory is what the next baseline is compared with, so it must be complete and taken by reading the file, never from memory. Where a tool runs code in the file: `scripts/figma_inventory.js`, once for each page and again while `next` is not empty, then `python scripts/inventory_join.py inventory.json --baseline "<name>" part-1.json part-2.json`, which stops when a frame is missing.
    Then check the flow of what was just recorded, where code can run: `python scripts/screen_flow_check.py inventory.json`. From the frames and their links alone it lists screens that no path of links reaches, screens with no way out that are not ends, groups of screens that a path enters and that lead only to each other with no end among them, and links that point outside the baseline. Mark the entry frames with `"start": true` and the intended last frames with `"end": true` in the inventory to make the result exact (a frame marked as an end stays an end when it has links out, such as "Back to home"; an app whose screens all link to each other is not reported as a loop; with no end marked at all, loops are listed as not checked and are not problems); with no start marked the first frame is taken and the report says so. The script sees prototype links only: a screen reached by a system event or a deep link that nobody drew as a link is listed as not reachable, so read each line with the designer before treating it as a defect. A check that could not run is printed under "Not checked" with the reason: copy those lines into the report, never count them as passed. List what remains as open items of the baseline.
 5. **Save the version in Figma,** after the user approves: a named version in the file's version history with the baseline name as title and the scope and reason in the description. Where the plan offers branches, a baseline is taken on the main file after merging.
 6. **Write the baseline record:** name, date, author, Figma file and version link, scope, frame count, what it supersedes, open items, who must approve. Store the record and the inventory outside the design tool as well (a document store or a repository), so that they survive file reorganisation.
@@ -118,13 +118,133 @@ One JSON file per baseline. It holds what is needed to tell, later, exactly what
 | `name` | Frame name | Use `Screen / state` naming, so that states sort together |
 | `width`, `height` | Size in the file's units | |
 | `texts` | Every text node inside the frame: node ID → characters | Include hidden text only if it is shown in some state; never real personal data |
-| `components` | Main component name of every instance inside the frame, one entry per instance | Order does not matter; counts do |
+| `components` | Main component name of every instance inside the frame, one entry per instance; for a variant `Set (property=value)` | Order does not matter; counts do |
 | `links` | Node IDs of frames this frame's prototype connections lead to | Read by `scripts/screen_flow_check.py` to find screens nobody reaches and dead ends |
 | `start`, `end` | Optional marks: `"start": true` on a frame where a user can enter the flow, `"end": true` where the flow is meant to end | Taken from the prototype's starting points in the file, or set with the designer; they make the flow check exact |
+| `back` | Optional, `true`: a link of the kind Back or Close, which names no frame | Counts as a way out |
+| `maybe_start` | Optional, `true`: Figma made this frame a start by itself, because it has a link out and none in | Not taken as an entry; ask whether a link was forgotten |
+| `status` | Optional: the mark for development the frame has in the file | |
 | `image` | Path of an exported image of the frame | Same scale for every baseline (1x or 2x), for before and after pictures |
 | `image_hash` | A hash of that image | Lets a visual change be noticed when nothing else differs |
 
-Taking it: read the file through the Figma connection or plugin interface, frame by frame; do not type an inventory by hand. Without a connection, the inventory cannot be taken reliably: say so, and fall back to exported images plus a hand-written list marked as incomplete.
+Taking it: `scripts/figma_inventory.js` with a tool that runs code in the file, then `scripts/inventory_join.py`. It gives `image_hash` without storing the picture: export the pictures as well when they are to be shown. Otherwise read the file through the Figma connection or plugin interface, frame by frame; do not type an inventory by hand. Without a connection, the inventory cannot be taken reliably: say so, and fall back to exported images plus a hand-written list marked as incomplete.
+
+---
+
+## File: `scripts/figma_inventory.js`
+
+// Takes the inventory of a baseline from a Figma file and changes nothing. Run it with the tool that runs plugin code in a file (such as use_figma).
+// Put the IDs of pages, sections or frames into ROOTS, of one page for each run. Save what comes back as JSON, then:
+//   python inventory_join.py inventory.json --baseline "<name>" part-1.json part-2.json
+// One answer of such a tool holds about 64 000 bytes. If `next` is not empty, run it again with ROOTS = next.
+// PICTURES: a number for the picture of each frame, so that a change shows that is only seen (a colour, an icon). It takes time: false for very many frames.
+const ROOTS = ["0:1"];
+const PICTURES = true;
+const BYTES = 45000;
+const size = r => { let b = 1; for (const c of JSON.stringify(r)) b += c.charCodeAt(0) < 128 ? 1 : c.length > 1 ? 4 : 3; return b; };
+const mark = bytes => { let h = 0x811c9dc5; for (const b of bytes) h = Math.imul(h ^ b, 0x01000193) >>> 0; return h.toString(16).padStart(8, "0") + "-" + bytes.length; };
+const screens = [], frames = [], next = [];
+const gather = n => { if (n.type === "PAGE" || n.type === "SECTION") n.children.forEach(gather); else if (n.type === "FRAME" || n.type === "INSTANCE") screens.push(n); };
+let page = null;
+for (const id of ROOTS) {
+  const n = await figma.getNodeByIdAsync(id);
+  if (!n) return { error: "no node " + id };
+  let p = n; while (p.type !== "PAGE") p = p.parent;
+  if (page && page.id !== p.id) return { error: "one page for each run: " + id + " stands on " + p.name };
+  if (!page) { page = p; await figma.setCurrentPageAsync(p); }
+  gather(n);
+}
+// Figma itself makes a start called "Flow 2" of every frame that has a link out and none in. Such a frame may be one nobody can reach:
+// a start is one that somebody named or, where nobody named any, the first.
+const flows = page.flowStartingPoints || [], named = flows.filter(f => !/^Flow \d+$/.test(f.name));
+const starts = new Set((named.length ? named : flows.slice(0, 1)).map(f => f.nodeId)), perhaps = new Set(flows.map(f => f.nodeId));
+const home = async id => { let n = await figma.getNodeByIdAsync(id); while (n && n.parent && n.parent.type !== "PAGE" && n.parent.type !== "SECTION") n = n.parent; return n ? n.id : id; };
+let used = 0;
+for (const f of screens) {
+  if (used > BYTES) { next.push(f.id); continue; }
+  const r = { id: f.id, page: page.name, section: "", name: f.name, width: Math.round(f.width * 100) / 100, height: Math.round(f.height * 100) / 100, texts: {}, components: [], links: [] };
+  for (let p = f.parent; p.type === "SECTION"; p = p.parent) r.section = r.section ? p.name + " / " + r.section : p.name;
+  if (f.devStatus) r.status = f.devStatus.type;
+  if (starts.has(f.id)) r.start = true; else if (perhaps.has(f.id)) r.maybe_start = true;
+  const visit = async n => {
+    if (n.visible === false) return;
+    if (n.type === "TEXT") r.texts[n.id] = n.characters;
+    if (n.type === "INSTANCE") {
+      const m = await n.getMainComponentAsync();
+      r.components.push(m ? (m.parent && m.parent.type === "COMPONENT_SET" ? m.parent.name + " (" + m.name + ")" : m.name) : "(component is gone)");
+    }
+    for (const x of n.reactions || []) for (const a of x.actions || (x.action ? [x.action] : [])) {
+      if (a && a.type === "NODE" && a.destinationId) r.links.push(await home(a.destinationId));
+      if (a && (a.type === "BACK" || a.type === "CLOSE")) r.back = true;
+    }
+    for (const c of n.children || []) await visit(c);
+  };
+  await visit(f);
+  r.links = [...new Set(r.links)];
+  if (PICTURES) try { r.image_hash = mark(await f.exportAsync({ format: "PNG" })); } catch (e) { r.image_note = "no picture: " + String(e).slice(0, 80); }
+  const b = size(r);
+  if (frames.length && used + b > BYTES) { used = BYTES + 1; next.push(f.id); continue; }
+  used += b;
+  frames.push(r);
+}
+return { frames, next };
+
+---
+
+## File: `scripts/inventory_join.py`
+
+```python
+#!/usr/bin/env python3
+"""Make one baseline inventory from what figma_inventory.js returned.
+
+Usage:  python inventory_join.py inventory.json --baseline "<name>" [--file <Figma link>] [--version <id or link>] [--end 1:20,1:31] part-1.json [part-2.json ...]
+
+It puts the parts together, adds the name, the time and the marks for intended last frames, and stops when frames are missing or stand twice
+with different content. The result follows references/inventory-format.md. Only the Python standard library is used.
+Exit code: 0 complete, 1 something is still to be read, 2 wrong call or file.
+"""
+import argparse, datetime, json, sys
+
+
+def join(parts, ends=()):
+    frames, wanted = {}, []
+    for name, d in parts:
+        d = d.get("result", d) if isinstance(d.get("result"), dict) else d
+        if not isinstance(d.get("frames"), list):
+            raise ValueError("%s is no answer of figma_inventory.js: %s" % (name, d.get("error", "no frames")))
+        wanted += d.get("next") or []
+        for f in d["frames"]:
+            if frames.get(f["id"], f) != f:
+                raise ValueError("%s (%s) stands in two parts and differs: the file was changed between them. Read again" % (f.get("name"), f["id"]))
+            frames[f["id"]] = f
+    unknown = [e for e in ends if e not in frames]
+    if unknown:
+        raise ValueError("--end %s: no such frame" % ", ".join(unknown))
+    for e in ends:
+        frames[e] = dict(frames[e], end=True)
+    return list(frames.values()), [w for w in wanted if w not in frames]
+
+
+def main(argv=None):
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p.add_argument("out"); p.add_argument("parts", nargs="+")
+    p.add_argument("--baseline", required=True); p.add_argument("--file", default=""); p.add_argument("--version", default=""); p.add_argument("--end", default="")
+    o = p.parse_args(argv)
+    try:
+        frames, missing = join([(x, json.load(open(x, encoding="utf-8"))) for x in o.parts], [e for e in o.end.split(",") if e])
+    except (OSError, ValueError, KeyError, AttributeError) as why:
+        print("Not done: %s" % why, file=sys.stderr)
+        return 2
+    now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    with open(o.out, "w", encoding="utf-8") as fh:
+        json.dump({"baseline": o.baseline, "file": o.file, "figma_version": o.version, "taken": now, "frames": frames}, fh, ensure_ascii=False, indent=1)
+    print("%d frames in %s%s" % (len(frames), o.out, ". Not complete, still to be read: " + ", ".join(missing) if missing else ""))
+    return 1 if missing else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
+```
 
 ---
 
@@ -146,7 +266,8 @@ With no start marked, the first frame of the inventory is taken as the start and
 
 What it reports:
   not reachable            no path of links leads to the frame from any start
-  dead end                 the frame has no link out and is not marked as an end
+  dead end                 the frame has no link out and is not marked as an end. "back": true (a link of the kind Back or
+                           Close, which names no frame) counts as a way out
   closed loop              a group of frames that lead only to each other, that a path enters from outside, and that
                            holds no end: once inside, the user cannot get out. A whole app that is one loop (tabs that
                            all link to each other) is not reported, and neither is a loop that holds an end.
@@ -211,10 +332,11 @@ def main():
     reached = reach(starts, fwd)
     for i in frames:
         if i not in reached:
-            found.append(("not reachable", label(i), "No path of links leads here from %s." % ", ".join(label(s) for s in starts)))
+            found.append(("not reachable", label(i), "No path of links leads here from %s.%s" % (", ".join(label(s) for s in starts),
+                          " Figma marked it as a start by itself, because it has a link out and none in: a real entry, or a forgotten link?" if frames[i].get("maybe_start") else "")))
     enders = {i for i, f in frames.items() if f.get("end")}
     for i, f in frames.items():
-        if not fwd.get(i) and i not in enders:
+        if not fwd.get(i) and i not in enders and not f.get("back"):
             found.append(("dead end", label(i), "No link leaves this frame and it is not marked as an end."))
     # strongly connected groups (Tarjan, iterative): a group is a trap when it is a loop, a path enters it from outside,
     # no link leaves it and none of its frames is an end
@@ -248,7 +370,7 @@ def main():
     for group in groups:
         members = set(group)
         loops = len(group) > 1 or group[0] in fwd.get(group[0], ())
-        leaves = any(to not in members for i in group for to in fwd.get(i, ()))
+        leaves = any(to not in members for i in group for to in fwd.get(i, ())) or any(frames[i].get("back") for i in group)
         entered = any(src not in members for i in group for src in back.get(i, ())) and members & reached
         if loops and not leaves and entered and not enders and len(group) > 1:
             open_loops.append(", ".join(label(i) for i in sorted(group, key=order.index)))

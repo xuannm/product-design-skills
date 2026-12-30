@@ -122,7 +122,7 @@ Stable since 2025.10 (28 October 2025; https://www.designtokens.org/TR/2025.10/)
 ## Bringing in and laying side by side
 | Call | Does |
 |---|---|
-| `token_bridge.py read variables.json --out t.json` | variables as the REST interface of Figma gives them (`variables/local`), or a plugin in the same shape: names, aliases, modes, scopes, names for code |
+| `token_bridge.py read variables.json --out t.json` | variables as the REST interface of Figma gives them (`variables/local`), or a plugin in the same shape: names, aliases, modes, scopes, names for code. `scripts/figma_variables.js` reads them in the file, where a tool runs code there; several answers: name all files |
 | `token_bridge.py read theme.css --out t.json` | custom properties; `:root`, `[data-theme=…]`, `.dark` |
 | `token_bridge.py compare design.json code.css --map names.json` | same · other value · same value but other reference · mode on one side only · only here, only there |
 
@@ -144,7 +144,36 @@ The same value under two names is offered as "perhaps", never joined by itself. 
 
 **Limits of the plan** decide with. In December 2026 the page of Figma that compares plans names up to 10 modes for each collection in Professional, 20 in Organization, no limit with extended collections in Enterprise (https://help.figma.com/hc/en-us/articles/360040328273); such numbers change, look before planning. The REST interface for variables is tied to plan and rights as well. What cannot be read is "not checked".
 
+**Contrast comes with the pairs.** Figma does not say which colour of text stands on which ground. After reading, write the pairs into the token file (`xnm.pairs`) and run the check for every mode: a pair that holds in light can fail in dark. Without pairs contrast is "not checked".
+
 **From styles by look to roles:** list the styles with their uses; for each use ask what it is for; style → role; what has no role is a mistake or a missing role; bind by area, compare pictures; then put the old styles out of use.
+
+---
+
+## File: `scripts/figma_variables.js`
+
+// Reads the variables that belong to a Figma file, with all modes, and changes nothing. Run it with the tool that runs plugin code in a file
+// (such as use_figma). Save what comes back as JSON for: python token_bridge.py read variables.json --out tokens.json
+// One answer of such a tool holds about 64 000 bytes. If `next` is not null, run it again with START = next, save that answer in a second file
+// and give all files to token_bridge.py together. Variables of a library that this file only uses are not in it: read the library file itself.
+const START = 0;
+const BYTES = 45000;
+const list = await figma.variables.getLocalVariablesAsync(), sets = await figma.variables.getLocalVariableCollectionsAsync();
+const variableCollections = {}, variables = {};
+for (const c of sets) variableCollections[c.id] = { name: c.name, modes: c.modes.map(m => ({ modeId: m.modeId, name: m.name })), defaultModeId: c.defaultModeId };
+const size = r => { let b = 1; for (const c of JSON.stringify(r)) b += c.charCodeAt(0) < 128 ? 1 : c.length > 1 ? 4 : 3; return b; };
+let used = size(variableCollections), next = null;
+for (let i = START; i < list.length; i++) {
+  const v = list[i];
+  // Name each field: a variable copied as a whole comes out empty.
+  const r = { name: v.name, resolvedType: v.resolvedType, variableCollectionId: v.variableCollectionId, valuesByMode: v.valuesByMode, scopes: v.scopes, codeSyntax: v.codeSyntax, description: v.description, hiddenFromPublishing: v.hiddenFromPublishing, remote: v.remote };
+  if (!Object.keys(r.codeSyntax || {}).length) delete r.codeSyntax;
+  for (const k of ["description", "hiddenFromPublishing", "remote"]) if (!r[k]) delete r[k];
+  used += size(r) + v.id.length + 4;
+  if (i > START && used > BYTES) { next = i; break; }
+  variables[v.id] = r;
+}
+return { meta: { variables, variableCollections }, total: list.length, next };
 
 ---
 
@@ -155,6 +184,7 @@ The same value under two names is offered as "perhaps", never joined by itself. 
 """Bring tokens of another form into a token file, and lay design tokens beside those of the code.
 
   python token_bridge.py read variables.json --out tokens.json       variables of Figma, as its REST interface or a plugin of the same shape gives them
+                                                                     (figma_variables.js of this skill reads them in the file; several answers: name all files)
   python token_bridge.py read theme.css --out tokens.json            custom properties of CSS; :root is the default, [data-theme="dark"] and .dark are modes
   python token_bridge.py compare design.json code.(json|css) [--map names.json] [--tier primitive=core] [--json table.json]
 
@@ -182,6 +212,20 @@ def put(tree, path, token):
     if path[-1] in tree:
         raise ValueError("%s stands twice after the names were made even" % ".".join(path))
     tree[path[-1]] = token
+
+
+def together(parts):
+    """Several answers of figma_variables.js as one. A gap is an error: tokens that are silently missing look like tokens that were deleted."""
+    parts = [p["result"] if isinstance(p.get("result"), dict) else p for p in parts]
+    out = {"variables": {}, "variableCollections": {}}
+    for p in parts:
+        meta = p.get("meta", p)
+        for k in out:
+            out[k].update(meta[k])
+    total = max(p.get("total") or 0 for p in parts)
+    if total > len(out["variables"]):
+        raise ValueError("%d of %d variables are there: run figma_variables.js again with START = next and name all files" % (len(out["variables"]), total))
+    return out
 
 
 def from_figma(data):
@@ -368,7 +412,7 @@ def compare(design, code, names):
 def main(argv=None):
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = p.add_subparsers(dest="job", required=True)
-    a = sub.add_parser("read"); a.add_argument("file"); a.add_argument("--out", required=True)
+    a = sub.add_parser("read"); a.add_argument("file", nargs="+"); a.add_argument("--out", required=True)
     a = sub.add_parser("compare"); a.add_argument("design"); a.add_argument("code"); a.add_argument("--map"); a.add_argument("--json"); a.add_argument("--tier", action="append", default=[])
     try:
         o = p.parse_args(argv)
@@ -378,8 +422,13 @@ def main(argv=None):
         if o.job == "read":
             if pathlib.Path(o.out).exists():
                 raise ValueError("%s exists and is not overwritten" % o.out)
-            text = pathlib.Path(o.file).read_text(encoding="utf-8")
-            tree, left = from_css(text) if o.file.endswith(".css") else from_figma(json.loads(text))
+            texts = [pathlib.Path(f).read_text(encoding="utf-8") for f in o.file]
+            if o.file[0].endswith(".css"):
+                if len(texts) > 1:
+                    raise ValueError("one CSS file at a time")
+                tree, left = from_css(texts[0])
+            else:
+                tree, left = from_figma(together([json.loads(x) for x in texts]))
             pathlib.Path(o.out).write_text(json.dumps(tree, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
             n = json.dumps(tree).count('"$value"')
             for x in left:

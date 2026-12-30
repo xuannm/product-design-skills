@@ -25,7 +25,7 @@ This skill carries no industry knowledge. Read the industry or topic from the re
 - The specification and its requirement IDs, if one exists, and the translation file if the product is localised.
 
 ## Process
-1. **Compare the inventories** with `scripts/inventory_diff.py old.json new.json changes.json`. It matches frames by node ID and lists frames added, removed, renamed, moved or resized; texts added, removed or changed; components added or removed; links added or removed; and frames whose picture differs when nothing else does. What one inventory did not record is not compared. A check that could not run is printed under "Not checked" with the reason: copy those lines into the report, never count them as passed. Without a tool that runs code, compare the two inventories by hand in the same order.
+1. **Compare the inventories** with `scripts/inventory_diff.py old.json new.json changes.json`. It matches frames by node ID and lists frames added, removed, renamed, moved or resized; texts added, removed or changed; components added or removed; links added or removed; and frames whose picture differs although no text, component or size does. A frame with such a change can hide a second one that is only seen, such as a colour: look at both pictures of every changed frame. What one inventory did not record is not compared. A check that could not run is printed under "Not checked" with the reason: copy those lines into the report, never count them as passed. Without a tool that runs code, compare the two inventories by hand in the same order.
 2. **Look at every reported frame,** before and after side by side. The comparison finds that something differs; a person, or the assistant looking at both images, says what the difference is to a user.
 3. **Group the raw differences into changes.** One change is one decision, however many nodes it touched: "Added a saved-card option" is one change covering a new checkbox, a new text and a taller frame. Give each change an ID that is never reused: `CHG-001`, `CHG-002`, continuing across baselines.
 4. **Classify each change:**
@@ -154,9 +154,9 @@ def diff(old, new):
             add("link added", b, "leads to %s" % target, "", target)
         for target in sorted(la - lb):
             add("link removed", b, "no longer leads to %s" % target, target, "")
-        touched = any(c["frame_id"] == i for c in changes)
+        touched = any(c["frame_id"] == i and c["kind"].split()[0] in ("text", "component") or c["frame_id"] == i and c["kind"] == "frame resized" for c in changes)   # a new name or link does not change the picture
         if not touched and a.get("image_hash") and b.get("image_hash") and a["image_hash"] != b["image_hash"]:
-            add("visual change", b, "the picture differs and nothing else in the inventory does: compare the two images")
+            add("visual change", b, "the picture differs and no text, component or size does: compare the two images")
     return changes
 
 

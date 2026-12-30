@@ -2,6 +2,7 @@
 """Bring tokens of another form into a token file, and lay design tokens beside those of the code.
 
   python token_bridge.py read variables.json --out tokens.json       variables of Figma, as its REST interface or a plugin of the same shape gives them
+                                                                     (figma_variables.js of this skill reads them in the file; several answers: name all files)
   python token_bridge.py read theme.css --out tokens.json            custom properties of CSS; :root is the default, [data-theme="dark"] and .dark are modes
   python token_bridge.py compare design.json code.(json|css) [--map names.json] [--tier primitive=core] [--json table.json]
 
@@ -29,6 +30,20 @@ def put(tree, path, token):
     if path[-1] in tree:
         raise ValueError("%s stands twice after the names were made even" % ".".join(path))
     tree[path[-1]] = token
+
+
+def together(parts):
+    """Several answers of figma_variables.js as one. A gap is an error: tokens that are silently missing look like tokens that were deleted."""
+    parts = [p["result"] if isinstance(p.get("result"), dict) else p for p in parts]
+    out = {"variables": {}, "variableCollections": {}}
+    for p in parts:
+        meta = p.get("meta", p)
+        for k in out:
+            out[k].update(meta[k])
+    total = max(p.get("total") or 0 for p in parts)
+    if total > len(out["variables"]):
+        raise ValueError("%d of %d variables are there: run figma_variables.js again with START = next and name all files" % (len(out["variables"]), total))
+    return out
 
 
 def from_figma(data):
@@ -215,7 +230,7 @@ def compare(design, code, names):
 def main(argv=None):
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = p.add_subparsers(dest="job", required=True)
-    a = sub.add_parser("read"); a.add_argument("file"); a.add_argument("--out", required=True)
+    a = sub.add_parser("read"); a.add_argument("file", nargs="+"); a.add_argument("--out", required=True)
     a = sub.add_parser("compare"); a.add_argument("design"); a.add_argument("code"); a.add_argument("--map"); a.add_argument("--json"); a.add_argument("--tier", action="append", default=[])
     try:
         o = p.parse_args(argv)
@@ -225,8 +240,13 @@ def main(argv=None):
         if o.job == "read":
             if pathlib.Path(o.out).exists():
                 raise ValueError("%s exists and is not overwritten" % o.out)
-            text = pathlib.Path(o.file).read_text(encoding="utf-8")
-            tree, left = from_css(text) if o.file.endswith(".css") else from_figma(json.loads(text))
+            texts = [pathlib.Path(f).read_text(encoding="utf-8") for f in o.file]
+            if o.file[0].endswith(".css"):
+                if len(texts) > 1:
+                    raise ValueError("one CSS file at a time")
+                tree, left = from_css(texts[0])
+            else:
+                tree, left = from_figma(together([json.loads(x) for x in texts]))
             pathlib.Path(o.out).write_text(json.dumps(tree, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
             n = json.dumps(tree).count('"$value"')
             for x in left:

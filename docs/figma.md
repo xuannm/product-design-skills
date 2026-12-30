@@ -39,10 +39,14 @@ flowchart TD
 | FGQ-01 | A picture of a screen in place of a screen |
 | FGQ-02, 03 | Parts without automatic layout, names nobody gave |
 | FGQ-04, 05 | Colours and texts outside of variables and styles |
-| FGQ-06, 07 | Missing fonts, text that is cut |
+| FGQ-06, 07 | Missing fonts, text that a frame cuts or that runs out of its box |
 | FGQ-08 | Copies in place of components, faulty variants, lost components |
 | FGQ-09, 10 | Links to nowhere, sample text, unfinished marks |
 | FGQ-11 | Less in the file than was announced |
+| FGQ-12, 15 | Parts pulled off their component, or changed by hand on it |
+| FGQ-13, 14, 16 | Texts that cannot grow, very many variants, hidden layers left in a screen |
+
+A large page comes in several answers. The reader says where to go on, and the check takes all of them.
 
 `figma_qa.py compare` shows for a change what is different beside the layers that were named.
 

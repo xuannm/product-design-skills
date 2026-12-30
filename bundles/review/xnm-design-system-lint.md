@@ -26,7 +26,7 @@ This skill carries no industry knowledge. Read the industry or topic from the re
 
 ## Process
 1. `get_metadata` for the layer tree; `get_variable_defs` for tokens; the Figma library tools to see which libraries are in use.
-2. To read detailed properties (whether a fill is bound to a variable, text style, instance or detached, variant properties): use the Figma write tool in **read-only** fashion (load its guidance first). Go page by page and limit the nodes per call to avoid overload.
+2. To read detailed properties (whether a fill is bound to a variable, text style, instance or detached, variant properties): use the Figma write tool in **read-only** fashion (load its guidance first). Go page by page and limit the nodes per call: an answer over about 64 000 bytes is lost as a whole. `get_variable_defs` shows one mode only. With `xnm-figma-production` at hand, its `figma_read.js` and `figma_qa.py` give colours and texts outside the system, detached parts and what was changed by hand on an instance; `figma_variables.js` of `xnm-design-tokens` gives all variables with their modes.
 3. Run the checks, group by rule and by component, report.
 4. If the user wants fixes applied (for example re-binding hard-coded colours to the nearest variable): list the planned changes, wait for consent, fix in small batches, report back.
 

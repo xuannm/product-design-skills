@@ -1,0 +1,16 @@
+{
+ "sound": "1:55",
+ "found": [
+  ["a picture in place of a screen", "FGQ-01", "fail", "1:110"],
+  ["words that run out of their box", "FGQ-07", "fail", "1:88"],
+  ["text cut by its card", "FGQ-07", "fail", "1:103"],
+  ["a screen without automatic layout", "FGQ-02", "warn", "1:91"],
+  ["a group that holds text", "FGQ-02", "warn", "1:99"],
+  ["names nobody gave", "FGQ-03", "warn", "1:91"],
+  ["three rows built alike by hand", "FGQ-08", "warn", "1:79"],
+  ["a part pulled off its component", "FGQ-12", "warn", "1:108"],
+  ["a text that cannot grow", "FGQ-13", "warn", "1:88"],
+  ["an instance changed by hand", "FGQ-15", "warn", "2:256"],
+  ["a hidden layer left over", "FGQ-16", "note", "1:105"]
+ ]
+}

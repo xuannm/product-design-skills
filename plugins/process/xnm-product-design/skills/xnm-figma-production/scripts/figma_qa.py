@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """Judge the structure of Figma screens from what figma_read.js returned, and compare two readings of one file.
 
-  python figma_qa.py check reading.json [--json report.json] [--wants frames=4,components=3]
+  python figma_qa.py check reading.json [reading-2.json ...] [--json report.json] [--wants frames=4,components=3]
   python figma_qa.py compare before.json after.json [--allowed 12:30,12:41]
 
 `check` says whether the frames can be edited: layers instead of a picture, automatic layout, names, texts, components, variables,
 links. `compare` lists what was added, changed and removed, and what lies outside of the layers that were allowed to change.
+A large page comes in several answers: give all of them to `check`. For `compare` join them first:
+  python figma_qa.py join whole.json reading.json reading-2.json
 It needs a reading made in the file. Without one there is nothing to check, and the answer is not "passed".
 Exit code: 0 nothing failed, 1 something failed, 2 wrong call or file.
 """
@@ -16,7 +18,23 @@ BOXES = {"FRAME", "COMPONENT", "INSTANCE"}
 DUMMY = re.compile(r"lorem ipsum|^(label|text|title|button|heading|type something)$", re.I)
 
 
-def read(path):
+def read(*paths):
+    """One reading, or several answers of the reader that belong together."""
+    d = one(paths[0])
+    for p in paths[1:]:
+        more = one(p)
+        if more.get("reader") != d.get("reader"):
+            raise ValueError("%s comes from another version of the reader" % p)
+        here = {n["id"] for n in d["nodes"]}
+        d = dict(d, nodes=d["nodes"] + [n for n in more["nodes"] if n["id"] not in here], next=d.get("next", []) + more.get("next", []), cut=d.get("cut", 0) + more.get("cut", 0))
+    if "next" in d:                                             # what was left for the next run and came with it is not missing
+        here = {n["id"] for n in d["nodes"]}
+        d["next"] = [x for x in d["next"] if (x[0] if isinstance(x, list) else x) not in here]
+        d["cut"] = len(d["next"])
+    return d
+
+
+def one(path):
     d = json.loads(pathlib.Path(path).read_text(encoding="utf-8"))
     if isinstance(d, dict) and isinstance(d.get("result"), dict):
         d = d["result"]
@@ -50,12 +68,12 @@ def check(d, wants=None):
         if n.get("variants", 0) > 40:
             say("FGQ-14", "warn", n, "%d variants: see whether some are on and off, texts or exchanged parts" % n["variants"])
     if d.get("cut"):
-        say("FGQ-00", "not checked", None, "the reading was cut: at least %d layers are missing. Read the screens one by one" % d["cut"])
+        say("FGQ-00", "not checked", None, "the reading was cut: at least %d layers are missing. Run the reader again with what stands under next, or read the screens one by one" % d["cut"])
     if not top and not any(n["type"] in ("COMPONENT", "COMPONENT_SET") for n in d["nodes"]):
         say("FGQ-00", "fail", None, "no frame and no component in the reading")
     for s in top:
         inside = list(below(s))
-        texts = [n for n in inside if n["type"] == "TEXT" and not n.get("hidden")]
+        texts = [n for n in inside if n["type"] == "TEXT" and not n.get("hidden") and not (d.get("reader") == 2 and n.get("inInstance"))] + [w for n in inside for w in n.get("words", [])]
         pictures = [n for n in inside + [s] if n.get("image") and area(n.get("box")) >= 0.8 * area(s.get("box"))]
         if pictures and len(texts) < 3:
             say("FGQ-01", "fail", s, "a picture of a screen, not a screen: %d texts, one image over the whole frame" % len(texts))
@@ -70,9 +88,15 @@ def check(d, wants=None):
         if n["type"] == "GROUP" and any(c["type"] == "TEXT" for c in kids[n["id"]]):
             say("FGQ-02", "warn", n, "a group that holds text: a frame with automatic layout can grow")
     named = [n for n in own if n["type"] not in ("PAGE", "VECTOR")]
-    plain = [n for n in named if PLAIN.match(n["name"]) and not (n["type"] == "TEXT" and n["name"] == n.get("text"))]
-    if named and len(plain) > 0.1 * len(named):
-        say("FGQ-03", "warn", plain[0], "%d of %d layers have the name they were born with" % (len(plain), len(named)))
+    # Screen by screen: one careless screen would disappear among many good ones.
+    place = lambda n: next((p for p in [n["id"], *up(n, nodes)] if any(p == s["id"] for s in top)), None)
+    by_screen = collections.defaultdict(list)
+    for n in named:
+        by_screen[place(n)].append(n)
+    for some in by_screen.values():
+        plain = [n for n in some if PLAIN.match(n["name"]) and not (n["type"] == "TEXT" and n["name"] == n.get("text"))]
+        if len(plain) > 0.1 * len(some):
+            say("FGQ-03", "warn", plain[0], "%d of %d layers have the name they were born with" % (len(plain), len(some)))
     raw = [n for n in own if (n.get("rawFill") or n.get("rawStroke")) and not n.get("hidden") and n["type"] != "PAGE"]
     painted = [n for n in own if n.get("rawFill") or n.get("rawStroke") or {"fills", "strokes"} & set(n.get("bound", []))]
     if raw:
@@ -92,7 +116,11 @@ def check(d, wants=None):
                 say("FGQ-10", "warn", n, "an empty text")
             elif DUMMY.search(n["text"]) and not any(nodes.get(p, {}).get("type") == "COMPONENT" for p in up(n, nodes)):
                 say("FGQ-10", "warn", n, "text of a sample: %s" % n["text"][:40])
-            for p in up(n, nodes):
+            if n.get("spills"):
+                say("FGQ-07", "fail", n, "the words are %.0f px higher than their box and lie on what stands below" % n["spills"])
+            if n.get("outside"):
+                say("FGQ-07", "fail" if not n.get("truncates") else "note", n, "%.0f px of the text lie outside of %s, which cuts" % tuple(n["outside"]))
+            for p in up(n, nodes) if d.get("reader") != 2 else ():
                 q = nodes.get(p, {})
                 if q.get("clips") and q.get("box") and n.get("box"):
                     a, b = n["box"], q["box"]
@@ -100,6 +128,13 @@ def check(d, wants=None):
                     if out > 1:
                         say("FGQ-07", "fail" if not n.get("truncates") else "note", n, "%.0f px of the text lie outside of %s, which cuts" % (out, q["name"]))
                     break
+        for w in n.get("words", []):
+            if not n.get("hidden") and DUMMY.search(w):
+                say("FGQ-10", "warn", n, "text of a sample in an instance: %s" % w[:40])
+        if n.get("hidden") and not n.get("inInstance") and not any(nodes.get(p, {}).get("type") in ("COMPONENT", "COMPONENT_SET") for p in up(n, nodes)):
+            say("FGQ-16", "note", n, "a hidden layer in a screen: a leftover, or a state that should have its own frame")
+        if n.get("byHand"):
+            say("FGQ-15", "warn", n, "changed by hand on the instance: %s. A variant or a variable is missing, or it is a slip" % ", ".join(n["byHand"]))
         if "gone" in (n.get("links") or []):
             say("FGQ-09", "fail", n, "a link leads to a frame that is not there")
     shape = lambda n: (n["type"], tuple(shape(c) for c in kids[n["id"]]))
@@ -150,8 +185,19 @@ def up(n, nodes):
         p = nodes[p].get("parent")
 
 
+def beside(d):
+    """The layers with their place beside the layer that holds them: a screen that was moved on the canvas has not changed inside."""
+    at = {n["id"]: n for n in d["nodes"]}
+    def place(n):
+        p = at.get(n.get("parent"), {}).get("box")
+        return [round(n["box"][0] - p[0], 1), round(n["box"][1] - p[1], 1)] + n["box"][2:] if n.get("box") and p else n.get("box")
+    return {i: dict(n, box=place(n)) if n.get("box") else n for i, n in at.items()}
+
+
 def compare(a, b, allowed=()):
-    old, new = {n["id"]: n for n in a["nodes"]}, {n["id"]: n for n in b["nodes"]}
+    if a.get("reader") != b.get("reader"):
+        raise ValueError("the two readings come from different versions of the reader: read both again with one")
+    old, new = beside(a), beside(b)
     def free(i, nodes):
         return i in allowed or any(p in allowed for p in up(nodes[i], nodes))
     changed = {}
@@ -174,15 +220,21 @@ def compare(a, b, allowed=()):
 def main(argv):
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = p.add_subparsers(dest="job", required=True)
-    c = sub.add_parser("check"); c.add_argument("reading"); c.add_argument("--json"); c.add_argument("--wants")
+    c = sub.add_parser("check"); c.add_argument("reading", nargs="+"); c.add_argument("--json"); c.add_argument("--wants")
     k = sub.add_parser("compare"); k.add_argument("before"); k.add_argument("after"); k.add_argument("--allowed", default="")
+    j = sub.add_parser("join"); j.add_argument("out"); j.add_argument("reading", nargs="+")
     try:
         a = p.parse_args(argv)
     except SystemExit as stop:
         return 0 if stop.code == 0 else 2
     try:
+        if a.job == "join":
+            d = read(*a.reading)
+            pathlib.Path(a.out).write_text(json.dumps(d, ensure_ascii=False) + "\n", encoding="utf-8")
+            print("%d layers in %s%s" % (len(d["nodes"]), a.out, ". Not complete: %d parts are still to be read" % d["cut"] if d.get("cut") else ""))
+            return 1 if d.get("cut") else 0
         if a.job == "check":
-            found, numbers = check(read(a.reading), a.wants)
+            found, numbers = check(read(*a.reading), a.wants)
             order = ("fail", "warn", "not checked", "note")
             for f in sorted(found, key=lambda f: (order.index(f["level"]), f["code"])):
                 print("%-11s %s  %s %s: %s" % (f["level"].upper(), f["code"], f["node"], f["name"], f["text"]))

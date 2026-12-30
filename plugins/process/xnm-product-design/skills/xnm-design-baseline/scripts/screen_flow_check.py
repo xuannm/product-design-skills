@@ -13,7 +13,8 @@ With no start marked, the first frame of the inventory is taken as the start and
 
 What it reports:
   not reachable            no path of links leads to the frame from any start
-  dead end                 the frame has no link out and is not marked as an end
+  dead end                 the frame has no link out and is not marked as an end. "back": true (a link of the kind Back or
+                           Close, which names no frame) counts as a way out
   closed loop              a group of frames that lead only to each other, that a path enters from outside, and that
                            holds no end: once inside, the user cannot get out. A whole app that is one loop (tabs that
                            all link to each other) is not reported, and neither is a loop that holds an end.
@@ -78,10 +79,11 @@ def main():
     reached = reach(starts, fwd)
     for i in frames:
         if i not in reached:
-            found.append(("not reachable", label(i), "No path of links leads here from %s." % ", ".join(label(s) for s in starts)))
+            found.append(("not reachable", label(i), "No path of links leads here from %s.%s" % (", ".join(label(s) for s in starts),
+                          " Figma marked it as a start by itself, because it has a link out and none in: a real entry, or a forgotten link?" if frames[i].get("maybe_start") else "")))
     enders = {i for i, f in frames.items() if f.get("end")}
     for i, f in frames.items():
-        if not fwd.get(i) and i not in enders:
+        if not fwd.get(i) and i not in enders and not f.get("back"):
             found.append(("dead end", label(i), "No link leaves this frame and it is not marked as an end."))
     # strongly connected groups (Tarjan, iterative): a group is a trap when it is a loop, a path enters it from outside,
     # no link leaves it and none of its frames is an end
@@ -115,7 +117,7 @@ def main():
     for group in groups:
         members = set(group)
         loops = len(group) > 1 or group[0] in fwd.get(group[0], ())
-        leaves = any(to not in members for i in group for to in fwd.get(i, ()))
+        leaves = any(to not in members for i in group for to in fwd.get(i, ())) or any(frames[i].get("back") for i in group)
         entered = any(src not in members for i in group for src in back.get(i, ())) and members & reached
         if loops and not leaves and entered and not enders and len(group) > 1:
             open_loops.append(", ".join(label(i) for i in sorted(group, key=order.index)))

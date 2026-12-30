@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Tests of figma_qa.py on readings made by hand. No Figma file was opened for them."""
+"""Tests of figma_qa.py on readings made by hand. No Figma file was opened for them; a reading of a real one is judged in evals/figma."""
 import contextlib, copy, importlib.util, io, json, pathlib, shutil, sys, tempfile
 
 spec = importlib.util.spec_from_file_location("figma_qa", pathlib.Path(__file__).resolve().with_name("figma_qa.py"))
@@ -81,6 +81,7 @@ b = copy.deepcopy(GOOD)
 i = {x["id"]: x for x in b["nodes"]}
 i["1:2"].update(text="Orders", box=[20, 20, 90, 40])
 i["1:3"].update(box=[20, 70, 350, 60])
+i["I1:3;2:2"].update(box=[30, 80, 200, 20])
 code, out = run("compare", save("a.json", GOOD), save("b.json", b), "--allowed", "1:2")
 r = json.loads(out)
 case("the change that was allowed, and what only moved with it", code == 0 and r["changed"]["1:2"]["what"]["text"] == ["Orders of today", "Orders"] and [x["how"] for x in r["outside"]] == ["moved or resized with the rest"], out)
@@ -101,6 +102,40 @@ d["nodes"][2].update(resize="NONE", sizing=["FIXED", "FIXED"])
 d["nodes"].append(n("1:80", "Button", "COMPONENT_SET", "0:1", [0, 900, 400, 400], variants=96, description="x", properties=["size:VARIANT"]))
 code, out = run("check", save("more.json", d))
 case("detached, a text that cannot grow, very many variants", all(c in out for c in ("FGQ-12", "FGQ-13", "FGQ-14")), out)
+
+# ---- what the second reader gives: instances in one row, faults measured in the file, several answers
+R2 = {"reader": 2, "cut": 0, "next": [], "nodes": [n("0:1", "Page", "PAGE", None, None), n("1:1", "Orders / Default", "FRAME", "0:1", [0, 0, 390, 800], layout="VERTICAL"),
+      n("1:2", "Title", "TEXT", "1:1", [20, 20, 200, 30], text="Orders of today", textStyle="Title"), n("1:3", "Order row", "INSTANCE", "1:1", [20, 60, 350, 60], main="Order row", words=["Soup", "€ 6"])]}
+code, out = run("check", save("r2.json", R2))
+case("a sound reading of the second reader has no warning", code == 0 and "WARN" not in out and "FAIL" not in out, out)
+
+
+def second(name, rule, words, change, level="FAIL"):
+    d = copy.deepcopy(R2)
+    change({x["id"]: x for x in d["nodes"]}, d)
+    out = run("check", save("s.json", d))[1]
+    case(name, any(x.startswith(level) and rule in x and words in x for x in out.splitlines()), out)
+
+
+second("words higher than their box", "FGQ-07", "18 px higher", lambda i, d: i["1:2"].update(spills=18))
+second("text outside of the card that cuts it", "FGQ-07", "outside of Card", lambda i, d: i["1:2"].update(outside=[206, "Card"]))
+second("changed by hand on the instance", "FGQ-15", "fills", lambda i, d: i["1:3"].update(byHand=["fills"]), "WARN")
+second("sample text in an instance", "FGQ-10", "Label", lambda i, d: i["1:3"].update(words=["Label"]), "WARN")
+second("a hidden layer left in a screen", "FGQ-16", "hidden", lambda i, d: i["1:2"].update(hidden=True), "NOTE")
+second("one careless screen among good ones", "FGQ-03", "2 of 2", lambda i, d: d["nodes"].extend([n("9:1", "Frame 12", "FRAME", "0:1", [900, 0, 390, 800], layout="VERTICAL"), n("9:2", "Rectangle 4", "RECTANGLE", "9:1", [900, 0, 9, 9])] + [n("8:%d" % k, "Line of order", "RECTANGLE", "1:1", [0, k, 9, 9]) for k in range(40)]), "WARN")
+first, rest = dict(R2, nodes=R2["nodes"][:3], next=[["1:3", "1:1"]], cut=1), dict(R2, nodes=[R2["nodes"][0], R2["nodes"][3]])
+code, out = run("check", save("p1.json", first))
+case("one part alone is not complete", "NOT CHECKED" in out and "FGQ-00" in out, out)
+code, out = run("check", TMP / "p1.json", save("p2.json", rest))
+case("both parts together are", code == 0 and "FGQ-00" not in out, out)
+code, out = run("join", TMP / "whole.json", TMP / "p1.json", TMP / "p2.json")
+case("joined, they compare as equal with one reading", code == 0 and json.loads(run("compare", TMP / "whole.json", TMP / "r2.json", "--allowed", "1:2")[1])["changed"] == {})
+d = copy.deepcopy(R2)
+for x in d["nodes"][1:]:
+    x["box"][0] += 500
+code, out = run("compare", TMP / "r2.json", save("moved.json", d))
+case("a screen moved on the canvas: only itself, nothing inside", set(json.loads(out)["changed"]) == {"1:1"}, out)
+case("readings of two readers are not mixed", run("compare", TMP / "a.json", TMP / "r2.json")[0] == 2 and run("check", TMP / "a.json", TMP / "p2.json")[0] == 2)
 shutil.rmtree(TMP)
 print("%d tests: %s" % (done, "ALL PASSED" if not bad else "%d FAILURES" % bad))
 sys.exit(1 if bad else 0)

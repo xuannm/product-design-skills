@@ -6,6 +6,7 @@
 4. **Change the layers by their IDs.** Text: load its present font first and keep mixed formats. A value that hangs on a variable stays on it. No detaching of instances to get a change through: set the property, or say that the component does not allow it.
 5. **Read after** and compare:
    `python scripts/figma_qa.py compare before.json after.json --allowed 12:30,12:41`
+   When a reading came in several answers, put them together first: `python scripts/figma_qa.py join before.json part-1.json part-2.json`.
    What is `outside` and more than moved is put right or told.
 6. **Look at the picture** of each frame that changed, and of one that uses the same component.
 

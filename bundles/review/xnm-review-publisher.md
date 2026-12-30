@@ -43,7 +43,7 @@ Convert every finding to the published level before merging or publishing. When 
 
 ## Destination 1 – Figma
 Load the Figma writing guidance before every write call.
-- **Way A (preferred): an annotation attached to the node**, if the file's Plugin API supports annotations: content `[<severity>] <rule_code> – <title>` + the proposed fix. Never change the node's design properties.
+- **Way A (preferred): an annotation attached to the node**, if the file's Plugin API supports annotations: content `[<severity>] <rule_code> – <title>` + the proposed fix. Never change the node's design properties. Setting annotations replaces the whole list of the layer: read it first and keep what is there. Groups and sections hold none: use the nearest layer and name the group in the text. To take one back, set the earlier list again.
 - **Way B: a page `Review – <date>`**: for each screen with defects, create a frame holding a copy (clone) of the screen, numbered markers at the defective nodes, and note cards on the right (code, level, problem, evidence, proposal). Marker colour by level: Critical red, Major orange, Minor blue. Add a summary frame at the top of the page.
 - Never delete or edit an original design layer. Keep the list of nodes created so they can be removed.
 
