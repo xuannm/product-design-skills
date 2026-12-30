@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "xnm-product-design",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "XNM Design: Skills for the whole product design process, in any industry: research, strategy, business analysis, UX and interaction design, interface and visual design, design systems, product texts, specification, handover and review, with prototypes, work in Figma and checks in a browser. Say what you need in your own words and the fitting skill is chosen. Knowledge of fintech, e-commerce, health, SaaS, privacy and legal risks is included and used only when the request calls for it.",
   "author": {
     "name": "xuannm",
