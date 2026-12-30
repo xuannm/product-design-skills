@@ -34,7 +34,7 @@ Give the receiver everything it would otherwise have to ask or guess. In one con
    "time_to_read": "about three seconds", "space": "two lines of 38 characters", "must_stay": "The amount and that nothing was booked"}],
  "material": [{"id": "M1", "what": "Error texts", "version": "v2, 3 May", "where": "errors.csv"}],
  "facts": [{"text": "The payment is not booked when this appears", "kind": "given", "source": "M1, row 4"}],
- "limits": ["The button label stays"], "language": "en", "depth": "standard"}
+ "limits": ["The button label stays"], "language": "en", "depth": "deep"}
 ```
 
 - `kind` of a fact: `given`, `observed`, `assumed` or `open`. An assumption never becomes a fact on the way.

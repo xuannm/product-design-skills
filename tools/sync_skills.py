@@ -29,6 +29,8 @@ ANSWER = (
     "language and the form asked for.\n"
     "- **For its reader.** Who decides gets the verdict, the risk and the choice; who designs gets what to change, where and why; who "
     "builds gets values, states and criteria. The reader changes order, length and words, never a finding or its level.\n"
+    "- **Deep by default.** Unless the user wants it quick or normal, cover every case, state, source and check that what was asked for "
+    "touches. Depth adds no result nobody asked for.\n"
     "- **As long as the job needs.** A question gets an answer, a quick look a short list. The template is for a report that is asked for "
     "or that several people work from; leave out its empty parts, the request repeated and the work done.\n"
     "- **Always in:** the evidence, a risk to safety, privacy or money, a contradiction, what could not be judged. Nothing wrong: say so "
@@ -84,9 +86,10 @@ LIMIT_SKILLS = {"xnm-interaction-flow-design", "xnm-states-and-feedback-design",
 BRIEF = (
     "Something new starts with its brief. Known from the request, the material or this conversation, as far as it matters for this job: who "
     "uses it, in what situation and what kind of product; what they can do afterwards that they cannot do now; which part, where it runs "
-    "and what is fixed; what the result is. The name of a feature is no brief. Something is open that would change the result: ask for "
-    "all of it in one message, numbered, as many as it takes, each with a few choices and the one you would take. Then stop and wait: no draft, nothing in a "
-    "file, no assumption in place of the question. Work of several steps: name the steps you advise and have them confirmed; stop again where the next one "
+    "and what is fixed; what the result is. The name of a feature is no brief. Something is open that would change the result: ask "
+    "in short rounds of one to four, what turns the work most first, "
+    "as choices to click where the session has a tool for that, otherwise by number and letter; the choice you would take first, \"you choose for me\" last. "
+    "What follows from practice or belongs to a later step is not asked now. Then stop and wait: no draft, nothing in a file. Work of several steps: name the steps you advise and have them confirmed; stop again where the next one "
     "rests on a choice of the user. No questions when the user wants none (the assumptions then stand first in the "
     "answer), when the brief was settled before or came with the task, or when the job is small and clear, such as one text, one state, "
     "a named change or a review.")

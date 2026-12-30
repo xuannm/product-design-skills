@@ -4,6 +4,21 @@ Versions have three numbers: the last for corrections, the middle when something
 
 ## Not released yet
 
+The four older industry packs (fintech, health, e-commerce, SaaS) are brought to the depth of the newer ones. All codes keep their meaning.
+
+- **Law by market, with sources:** one page in each pack says what a rule means for the design, since when it applies, and whether an official text or only a law firm or the press was read. Vietnam is new in all four, Singapore in fintech. What was only named or not checked is listed as such. The list of laws that stood four times in each pack is gone.
+- **Hard cases:** eleven or twelve for each field, such as an unknown outcome after "Send", a serious result on a Friday night, a part of a discounted order sent back, or the last administrator who has left, and the pairs that are often forgotten.
+- **Research behind the checks:** what was found, with how many people, and how far it reaches.
+- **New checks:** among them ways out of a suspected scam, a frozen account, dose calculators with missing input, alerts silenced by the phone, a carer's own access, refund of a part of an order, reminders before a trial turns into payment, sign-in requests approved by reflex, and what an AI agent may do for a person.
+
+## 1.4.1 (2026-12-30)
+
+What an idea stands on (a device, data, a right) is never left out of the questions. It is looked up first, and the finds are the choices to confirm.
+
+## 1.4.0 (2026-12-30)
+
+Work at full depth by default, questions to click in short rounds, and five new packs for fields of industry.
+
 Five new packs for fields of industry. Each is used on top of a general skill when the request belongs to its field, or with its flag.
 
 - **Travel and hospitality:** `xnm-travel-pack` (`--travel`) for stays, tours, tickets and packages: the full price from the first list on, cancellation with its last moment, changes for one person of a group, arrival without a connection.
@@ -12,6 +27,8 @@ Five new packs for fields of industry. Each is used on top of a general skill wh
 - **Smart home:** `xnm-smart-home-pack` (`--smart-home`) for connected devices, automations and shared access in a home.
 - **Robotics:** `xnm-robotics-pack` (`--robotics`) for what robots change in apps, consoles, remote control and signals to people nearby: stop and control, delay and lost connection, several robots for one person, people beside the machine. Nine kinds, each with its own file: home, companion, warehouse, public places, industrial, medical and care, drones, outdoors, humanoid. It is a design aid, not a safety assessment.
 - **Where two fields touch:** the [page on packs](docs/industry-packs.md) says which pack leads, for example when a robot brings a parcel or a resident app opens the door.
+- **Questions to click, a few at a time:** what is open is asked in short rounds of one to four, the most decisive first, and the next round builds on the answers. Where the app can show choices (such as Claude Code), you click them; elsewhere a letter is enough. "You choose for me" is always there. What can be concluded is said in a line instead of asked, and what a later step needs is asked there.
+- **Deep by default:** without a word about it, every skill now works at full depth inside what was asked for. "Only the three biggest problems" gives the short version, "the normal extent" the one from before. Reviews look several times, try to refute each finding and go to the causes; workflows cover every relevant state; the browser check runs its full set. It takes longer; the answer still begins with the conclusion.
 
 ## 1.3.0 (2026-12-30)
 

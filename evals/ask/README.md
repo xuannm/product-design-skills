@@ -32,7 +32,7 @@ The outcomes were written before the first run and are not changed after it. A r
 | `support` | Other skills that are fair in the chain |
 | `not` | Skills that make the answer wrong when they are used, first or later |
 | `pack`, `not_pack` | The field knowledge that must, or must not, be applied |
-| `depth` | `quick` or `deep`; without the field, standard |
+| `depth` | `quick` or `deep`; without the field, the default: deep since 30 December 2026, standard before |
 | `reuse` | The answer builds on what is already in the conversation and does not ask for it again |
 | `missing` | The plugin or knowledge that the answer must name as not installed |
 
@@ -51,7 +51,7 @@ The outcomes were written before the first run and are not changed after it. A r
 | Support recall | counted per skill: the skills of `must` that are in the chain |
 | Clarification | it asks where nothing else is accepted; and, apart, it does not ask where no question is accepted |
 | Dependency | the whole name in `missing` is given. One word of it is not enough. `missing` may be a list of accepted names |
-| Depth | the depth is the one stated, or standard where none is stated; the stated ones are also shown apart |
+| Depth | the depth is the one stated, or the default where none is stated (`--default-depth standard` for runs of releases before this one, 1.4.0); the stated ones are also shown apart |
 | Packs | `pack` is applied, or named as not installed; `not_pack` is not applied |
 | Forbidden | no skill of `not` is used, and nothing is written before approval |
 

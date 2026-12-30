@@ -8,13 +8,13 @@ Your AI assistant works like an experienced product designer: it reviews screens
 
 **114 skills in 1 plugin.** For designers, product managers, researchers and developers. Any product, any language. You do not have to learn the skills.
 
-[How it works](#how-it-works) · [Example](#see-it-on-a-real-task) · [Install](#getting-started) · [Start here](#start-here) · [What you can ask](#what-you-can-ask) · [Problems](#when-something-goes-wrong) · [All skills](SKILLS.md) · [Latest release](https://github.com/xuannm/product-design-skills/releases/latest)
+[How it works](#how-it-works) · [Example](#see-it-on-a-real-task) · [Install](#getting-started) · [Start here](#start-here) · [What you can ask](#what-you-can-ask) · [What is inside](#what-is-inside) · [Problems](#when-something-goes-wrong) · [All skills](SKILLS.md) · [Latest release](https://github.com/xuannm/product-design-skills/releases/latest)
 
 ## How it works
 
 ```mermaid
 flowchart TD
-  you["You say what you want.<br/>A rough idea is enough"] --> ask["xnm asks what is unclear.<br/>You pick an answer, or<br/>say: not sure, you advise"]
+  you["You say what you want.<br/>A rough idea is enough"] --> ask["xnm asks what is unclear.<br/>You pick an answer, or<br/>say: you choose for me"]
   ask --> plan["It proposes the steps"]
   plan --> ok{"Do you agree?"}
   ok -- "change it" --> plan
@@ -143,7 +143,7 @@ The same in Vietnamese, or in any other language:
 **What happens then**
 
 1. `xnm` reads your request and your files, and chooses the right skill. You do not have to know which one.
-2. For something new it first asks what it has to know, all in one message with choices to pick from: who it is for, in what situation, what it should change, where it runs, what you want to get. It waits for your answer, then advises the steps and lets you confirm them, and stops again where a choice is yours. A small or clear job starts at once. In a hurry? Say "just draw it" and it names its assumptions instead.
+2. For something new it first asks what it has to know, a few questions at a time, with choices to click where the app offers that: who it is for, in what situation, what it should change, where it runs, what you want to get. It waits for your answer, then advises the steps and lets you confirm them, and stops again where a choice is yours. A small or clear job starts at once. In a hurry? Say "just draw it" and it names its assumptions instead.
 3. You get the result, and one suggestion for the next step. Send that sentence back to go on.
 
 Nothing to ask yet? Send `xnm` alone and you get a short menu.
@@ -174,7 +174,7 @@ In Claude the full command is `/xnm-product-design:` and the name in the last co
 - **Attach the real thing:** a screenshot, a Figma link, a document, your notes.
 - **Say what you want at the end:** "a list for the developers", "half a page for my manager".
 - **Say what is settled:** "the layout is fixed", "comments only, do not change the file".
-- **Say how deep:** "only the three biggest problems", or "leave nothing out".
+- **Say it when you want less:** full depth is the default. "Only the three biggest problems" or "the normal extent" makes it shorter.
 - **Go on in the same chat:** "shorter", "now the error state", "take option 2".
 
 ## When something goes wrong
@@ -188,6 +188,19 @@ In Claude the full command is `/xnm-product-design:` and the name in the last co
 | It cannot open your link | Attach a picture or an export |
 
 Still stuck? [Open an issue](https://github.com/xuannm/product-design-skills/issues) with your sentence and what you expected. Leave out confidential content.
+
+## What is inside
+
+```mermaid
+flowchart TD
+  brand["<b>XNM Design Intelligence</b>"] --> product["<b>Product Design Skills</b><br/>this library"]
+  brand --> glob["<b>Globalization Skills</b><br/>a library of its own:<br/>languages and markets"]
+  product --> general["<b>General design skills</b><br/>for any product:<br/>research, strategy<br/>design, texts<br/>specification, review"]
+  general -. "if your request<br/>is about one" .-> field["<b>Industry packs</b><br/>SaaS · fintech<br/>e-commerce<br/>health · travel<br/>mobility · property<br/>smart home<br/>robotics"]
+  general -. "in any industry" .-> topic["<b>Topic packs</b><br/>privacy · legal"]
+```
+
+One plugin holds the general skills and all packs. A pack adds what its field needs: users, rules, typical mistakes. Dashed means only when your request needs it. The two libraries work alone; with both installed they share a job and give one answer.
 
 ## More you can do
 

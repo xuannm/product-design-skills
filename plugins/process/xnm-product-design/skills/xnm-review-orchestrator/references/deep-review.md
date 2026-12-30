@@ -1,6 +1,6 @@
 # A review that goes deep
 
-For `--deep`, "a thorough review", a costly or disputed decision, or a design that has been repaired several times. A quick review stays quick: it takes only part 2, and part 3 for its critical findings.
+For every review, unless the user asks for a quick or a normal one. A quick review stays quick: it takes only part 2, and part 3 for its critical findings.
 
 **Order:** frame → separate looks → evidence → refute → causes → solution → what first → last time → report. None of these is left out in a deep review; one that has no result gets one line that says so.
 

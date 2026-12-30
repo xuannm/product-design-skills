@@ -32,7 +32,7 @@
 | The request names a solution | Keep it as an idea, and state the problem it is meant to solve as an assumption |
 
 ## When something is missing
-No user, situation, goal or kind of product named: ask for all of it in one message, each with choices, and wait before S1. The answer is "I do not know", or the user wants no questions: take the likeliest and mark it. No measure: propose one as an assumption. Nobody named who decides: list it first under the open questions. No limits: say that time, budget and technology were not given.
+No user, situation, goal or kind of product named: ask in short rounds of one to four, what turns the work most first, with choices, and wait before S1. The answer is "I do not know", or the user wants no questions: take the likeliest and mark it. No measure: propose one as an assumption. Nobody named who decides: list it first under the open questions. No limits: say that time, budget and technology were not given.
 
 ## Results
 | Result | For whom | Made of |

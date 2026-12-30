@@ -144,7 +144,7 @@ If you can run Python, a script finds steps marked done without a result, and ap
 | Going on in a new chat without the card | Attach the card and the results |
 | Starting again because one part is wrong | "Keep everything, only change …" |
 | Taking a clean first page for proof | Read what is assumed and what could not be judged |
-| Asking for the deep version every time | The normal depth is enough for daily work. Deep is for a sign-off |
+| Taking the full depth for a small question | Full depth is the default and takes longer. Say "only the big problems" or "the normal extent" |
 | "My lead likes it" as an approval | Name, date, place, version: [what counts](lead-guide.md#what-counts-as-an-approval) |
 | Passing a result on without reading it | Your name stands on it. Check two findings at their source |
 

@@ -14,6 +14,7 @@ No industry knowledge stands here. If the request names or shows an industry or 
 ## The answer
 - **Conclusion first**, then the evidence that carries it, what has to be decided and by whom, and what to do next. In the user's language and the form asked for.
 - **For its reader.** Who decides gets the verdict, the risk and the choice; who designs gets what to change, where and why; who builds gets values, states and criteria. The reader changes order, length and words, never a finding or its level.
+- **Deep by default.** Unless the user wants it quick or normal, cover every case, state, source and check that what was asked for touches. Depth adds no result nobody asked for.
 - **As long as the job needs.** A question gets an answer, a quick look a short list. The template is for a report that is asked for or that several people work from; leave out its empty parts, the request repeated and the work done.
 - **Always in:** the evidence, a risk to safety, privacy or money, a contradiction, what could not be judged. Nothing wrong: say so plainly; an optional check does not hold up a yes.
 - Close with one next step in one line, as a sentence the user can send back; none for a bare result, never a list or a skill name.
@@ -31,7 +32,7 @@ Work these out from the material and the request, and state in one line what you
 3. **Inputs available**: Figma links with node-ids (UX / UI), translation Excel, Word specs, use cases, test/analytics data, brand or client guideline.
 4. **Goal**: find release blockers · full review · compare options · is this the right solution, what can go, what else could one do (`references/solution-critique.md`; no chain of skills needed) · prepare a critique · check one specific area.
 5. **Markets and languages** (affects RTL and the law that applies).
-6. **Depth**: quick (one pass, at most three skills) · standard · deep (every relevant chain step, several separate looks, evidence for and an attempt to refute every finding, causes, the solution itself, impact and effort: `references/deep-review.md`). Taken from `--quick`, `--deep` or the user's words, such as "thorough", "expert review", "what is really wrong here"; standard when nothing is said.
+6. **Depth**: **deep, when nothing is said** (every relevant chain step, several separate looks, evidence for and an attempt to refute every finding, causes, the solution itself, impact and effort: `references/deep-review.md`) · standard (`--standard`, "the normal extent") · quick (`--quick`, "just the main problems": one pass, at most three skills).
 
 ## Step 2 – Choose the chain of skills
 ### By stage

@@ -121,7 +121,7 @@ Texts, translations and accessibility have no workflow of their own. They are st
 
 If more comes out than you wanted, say "only the …". The picture of this choice is in [asking in plain words](../asking.md#what-a-request-leads-to).
 
-**How deep.** "A rough first go" runs only the steps marked for it. Nothing said means all steps that apply. "For sign-off" adds coverage and a formal checklist. A risk, a contradiction or a missing proof is named in every depth.
+**How deep.** "A rough first go" runs only the steps marked for it. Nothing said means full depth: all steps that apply, every relevant state, coverage and a formal checklist. "The normal extent" leaves the last three out. A risk, a contradiction or a missing proof is named in every depth.
 
 ## How a workflow runs
 
