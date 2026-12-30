@@ -6,6 +6,7 @@ Say what you need as you would say it to a colleague, and add your material. You
 - [Examples](#examples)
 - [What a request leads to](#what-a-request-leads-to)
 - [Follow-ups](#follow-ups)
+- [Several wishes at once](#several-wishes-at-once)
 - [Limits you set](#limits-you-set)
 - [How deep, and for whom](#how-deep-and-for-whom)
 - [When a question comes back](#when-a-question-comes-back)
@@ -115,6 +116,11 @@ In words: if your sentence points to earlier work, the assistant looks for it in
 - **Vietnamese:** "Lấy ý cuối cùng, làm kỹ thêm giúp mình." (take the last idea and work it out)
 - "Gon lai con mot nua thoi." (cut it to half)
 
+## Several wishes at once
+Say them all in one message. What has to come first is done first, also when you named it last. If two wishes pull against each other, such as fewer fields and more to learn about customers, you are told so in one sentence and decide yourself. What does not fit into one answer is listed as open.
+
+**Vietnamese:** "Rút form này còn năm ô, mà vẫn phải biết khách đến từ đâu."
+
 ## Limits you set
 A limit holds until you take it back. The newest instruction wins over an older one.
 
@@ -122,6 +128,7 @@ A limit holds until you take it back. The newest instruction wins over an older 
 |---|---|
 | "Tell me what is wrong, but leave the file alone." | Findings only. Nothing is redesigned |
 | "Leave the texts out of it." | No remarks on the wording |
+| "You choose." | The likeliest reading is taken and marked as assumed |
 | "The layout is fixed." | Proposals work within the layout |
 | "No document yet, I only want to see it." | A prototype, no specification |
 | "Do not ask me, use what is there." | No question if the material allows a start. Guesses are marked as guesses |

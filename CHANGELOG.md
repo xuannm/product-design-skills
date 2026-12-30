@@ -8,6 +8,7 @@ Versions have three numbers: the last for corrections, the middle when something
 - **New commands by task:** `xnm-draw-flow`, `xnm-compare-competitors` and `xnm-write-spec`.
 - **[Quick guide](docs/quick-guide.md):** what you have, what you want, what to say, on one page.
 - **One next step** closes a result, as a sentence you can send back.
+- **Requests are read more closely:** the result you want goes before the method you name, wishes that pull against each other are said, a question comes at most once, and a missing tool, decision or earlier result no longer stops the rest.
 
 ## 1.1.0 (2026-12-30)
 
