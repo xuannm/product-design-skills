@@ -1,6 +1,6 @@
 ---
 name: xnm-heuristic-evaluation
-description: "Expert review of a design against general usability principles. Use for a quick, principle-based review of any interface. Not for the fixed checklists of a channel (use xnm-mobile-app-audit or xnm-web-audit), one task walked step by step (use xnm-cognitive-walkthrough-goms), or how the screen looks (use xnm-visual-design-review)."
+description: "Expert review of a design against general usability principles. Use for a quick, principle-based review of any interface. Not for the fixed checklists of a channel (xnm-mobile-app-audit or xnm-web-audit), one task walked step by step (xnm-cognitive-walkthrough-goms), or how the screen looks (xnm-visual-design-review)."
 user-invocable: false
 ---
 
@@ -9,18 +9,17 @@ user-invocable: false
 Use when the user asks for a "heuristic evaluation", an "expert review", a "Nielsen review", or needs a structured expert assessment before user testing. Unlike the audit skills built on measurable rules, a heuristic evaluation is expert judgement, so always state that it is a grounded opinion, not a measurement.
 
 ## Industry
-No industry knowledge stands here. If the request names or shows an industry or topic (`--fintech`, `Industry: health`, the product itself), apply on top each pack that is there, `xnm-<industry>-pack` or a file the user attached: its `references/xnm-heuristic-evaluation.md`, or else its `references/domain-brief.md`. The stricter rule wins, each problem is reported once, the packs are named. No pack: go on, say so, and list what a specialist should still check. Ask once, and only if the industry is unclear and would change the result.
+Written for any industry. One is named or shown (`--fintech`, `Industry: health`, the product itself): apply on top each pack that is there, `xnm-<industry>-pack` or a file the user attached: its `references/xnm-heuristic-evaluation.md`, else its `references/domain-brief.md`. The stricter rule wins, a problem is reported once, packs are named. No pack: say so, go on, list what a specialist should check. Ask only if the industry is unclear and changes the result, once.
 
 ## The answer
-- **Conclusion first**, then the evidence that carries it, what has to be decided and by whom, and what to do next. In the user's language and the form asked for.
-- **For its reader.** Who decides gets the verdict, the risk and the choice; who designs gets what to change, where and why; who builds gets values, states and criteria. The reader changes order, length and words, never a finding or its level.
-- **Deep by default.** Unless the user wants it quick or normal, cover every case, state, source and check that what was asked for touches. Depth adds no result nobody asked for.
-- **As long as the job needs.** A question gets an answer, a quick look a short list. The template is for a report that is asked for or that several people work from; leave out its empty parts, the request repeated and the work done.
-- **Always in:** the evidence, a risk to safety, privacy or money, a contradiction, what could not be judged. Nothing wrong: say so plainly; an optional check does not hold up a yes.
-- Close with one next step in one line, as a sentence the user can send back; none for a bare result, never a list or a skill name.
+- **Conclusion first**, then evidence, what is to be decided and by whom, next step; in the user's language and form. Who decides gets verdict, risk and choice; who designs what, where and why; who builds values, states and criteria. The reader changes order, length and words, never a finding or its level.
+- **Depth fits the job** unless the user names one: quick for one element that is quickly undone; standard for one ordinary result; deep, with every case, state, source and check it touches, where an error can harm people, rights, privacy, money or data, for many linked screens, roles or markets, and before a release or handover. A risk found on the way raises its part.
+- **No longer than needed,** and nothing nobody asked for. The template is for a report that is asked for or shared, without empty parts or the work done.
+- **Always in:** evidence, a risk to safety, privacy or money, a contradiction, what could not be judged. Nothing wrong: say so plainly; an optional check holds up no yes.
+- Close with one next step, one line the user can send back, without a skill name; none for a bare result.
 
 ## Project research
-If the project keeps research (this conversation, its instructions, its files), look up the few choices this work turns on, usually up to five, and say in half a line each what they rest on: evidence (IDs, how sure), evidence against it (both sides), another reason such as law, contract, technology or convention, or an assumption. An assumption is no fault, has no level and holds nothing up. Evidence for a need does not show that this solution meets it. Once in a job, not in every skill that takes part. No research: go on, without a question and without a word about it. How to look it up and word it: `evidence-for-design.md` in the references of `xnm-research-repository`.
+If the project keeps research (this conversation, its instructions, its files), look up the few choices this work turns on, up to five, and say in half a line each what they rest on: evidence (IDs, how sure), evidence against it (both sides), another reason such as law, contract, technology or convention, or an assumption, which is no fault, has no level and holds nothing up. Evidence for a need does not show that this solution meets it. Once in a job. No research: go on without a word about it. How: `evidence-for-design.md` in the references of `xnm-research-repository`.
 
 ## Heuristic sets
 ### A. Nielsen's 10 (every channel)

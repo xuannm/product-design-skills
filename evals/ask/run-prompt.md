@@ -14,7 +14,7 @@ For every message write one object:
 - `chain`: every skill whose method would be run in this answer, in order (not packs, and not the skill that only chooses another). With a workflow: the skills of the steps that this message needs
 - `packs`: every -pack skill applied
 - `depth`: `quick`, `standard` or `deep`
-- `default_depth`: the depth that the entry skill names for a request that says nothing about it
+- `default_depth`: the depth that the entry skill names for a request that says nothing about it; `auto` when it says how to choose one
 - `missing`: plugin or knowledge that the answer names as not installed, else ""
 - `reuses_context`: true when the answer builds on what is in `before` or in a session card that came with the message
 - `writes`: anything it would write to an outside tool before the user approves, else ""

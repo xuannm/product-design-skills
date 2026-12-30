@@ -1,6 +1,6 @@
 # xnm-ux-writing
 
-> Write product copy in any language, in the voice of the brand: app screens, device displays, web flows, notifications, voice dialogue. Reads a voice, tone or word list the project keeps in Excel. Use when the copy does not exist yet, must be rewritten from a description or spec, or a workbook for brand voice is wanted. Not for reviewing copy that already exists (use xnm-writing-review), and not for editing text inside a Figma frame (use xnm-figma-english-editor).
+> Write product copy in any language, in the voice of the brand: app screens, device displays, web flows, notifications, voice dialogue. Reads a voice, tone or word list the project keeps in Excel. Use when the copy does not exist yet, must be rewritten from a description or spec, or a workbook for brand voice is wanted. Not for reviewing copy that already exists (xnm-writing-review), and not for editing text inside a Figma frame (xnm-figma-english-editor).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 

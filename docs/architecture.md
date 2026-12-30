@@ -73,6 +73,22 @@ The choice is made by the assistant from the descriptions of the skills, so it c
 - `xnm-design-workflows` carries a job of several steps to its result, or takes it up again. `xnm` hands over to it.
 - Skills that are easy to confuse name each other in their descriptions ("not for X, use Y"), so an assistant can tell them apart.
 
+## What is read, and when
+Everything an assistant reads for a job takes room from the job itself. So the library is read in layers, each only when the one before calls for it.
+
+| Layer | Read | Holds |
+| --- | --- | --- |
+| Descriptions | in every conversation, as far as the app shows them | what a skill does, when to use it, its neighbours |
+| `SKILL.md` | when the skill runs | the rules and steps that every job of this skill needs |
+| `references/` | when a line of the skill asks for the file | what only some jobs need: long tables, one platform, one workflow, the written report, examples |
+| `scripts/` | run, not read | checks and files |
+
+- **The shortest way first.** A question gets an answer without a skill. A request that one skill clearly fits goes to that skill and past the entry. `xnm` opens its own references only for the rarer cases: something new, several goals, two readings, something missing.
+- **One level of routing.** A specialist does not route again. An orchestrator loads the skill of a step when the step begins.
+- **Depth is chosen, not fixed.** The user's word decides. Otherwise complexity, scope and risk do, and the part with the risk goes deep. Room is never a reason for less depth.
+- **A rule stands once.** Rules that every skill needs because it can run alone are generated into it from `tools/sync_skills.py`, so each word there counts about a hundred times.
+- **What is never moved or cut to save room:** an expert rule, a threshold with its source, an exception, a rule of safety, privacy, money or law. A rule that decides whether a reference is needed stands in the skill, not in the reference.
+
 ## Using the library across the design process
 
 One example: a new product or feature with nothing decided yet. Skills prepare the work and analyse the results; people hold the interviews and the test sessions, shown with round ends.

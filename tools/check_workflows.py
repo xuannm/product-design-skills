@@ -219,6 +219,14 @@ def check_delegation(text, runners):
     return ["%s starts %s, which runs workflows itself: a circle" % (s[0], n) for s in read_steps(text)[1] for n in sorted(set(SKILL.findall(s[1])) & runners)]
 
 
+def with_page(holder):
+    """The text of SKILL.md, together with the page `references/without-*.md` that it names: the table of what is done without a skill of the
+    companion library may stand there, so that it is read only when one is missing."""
+    text = holder.read_text(encoding="utf-8") if holder.exists() else ""
+    pages = [holder.parent / p for p in dict.fromkeys(re.findall(r"`(references/without-[\w-]+\.md)`", text))]
+    return "\n".join([text] + [p.read_text(encoding="utf-8") for p in pages if p.exists()])
+
+
 def check_companion_use(text, field, foreign, holder):
     """What a workflow says about the skills of the companion library. `holder` is the text of the SKILL.md that holds the workflows."""
     value = {r[0]: r[-1] for r in table(sections(text)[0][1])[1]}.get(field, "")
@@ -229,7 +237,7 @@ def check_companion_use(text, field, foreign, holder):
     if used and not re.search(r"\bWithout (?:it|them)\b\W*\w+", value):
         found.append("'%s' does not say what is done without them" % field)
     listed = {n for line in holder.split("\n") if line.startswith("|") for n in SKILL.findall(cells(line)[0])}
-    return found + ["%s can be missing, but no row of the table in SKILL.md says what is then done and left out" % n for n in sorted(used - listed)]
+    return found + ["%s can be missing, but no row of the table in SKILL.md, or in the page references/without-*.md it names, says what is then done and left out" % n for n in sorted(used - listed)]
 
 
 def check_text(text, others, here):
@@ -349,7 +357,7 @@ def run(root=ROOT):
         found += check_steps(text) + check_example(text) + check_quick(text) + check_delegation(text, runners)
         if field:
             holder = f.parent.parent / "SKILL.md"
-            found += check_companion_use(text, field, foreign, holder.read_text(encoding="utf-8") if holder.exists() else "")
+            found += check_companion_use(text, field, foreign, with_page(holder))
         inputs, steps = read_steps(text)
         if steps:
             found += check_text(text, by_id, set(inputs) | {s[0] for s in steps} | {r for s in steps for r in s[3]})

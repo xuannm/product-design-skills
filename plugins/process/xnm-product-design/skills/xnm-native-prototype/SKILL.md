@@ -1,6 +1,6 @@
 ---
 name: xnm-native-prototype
-description: "Write a prototype as a real Android app (Kotlin, Compose) or iPhone app (Swift, SwiftUI) with simulated data, from an agreed flow, screens or an HTML prototype, and bring it onto a phone. Use when a test needs what only a native app gives: the platform's own controls, gestures, keyboard, screen reader, haptics or sensors. Not for a prototype in the browser (use xnm-figma-to-prototype), putting an HTML prototype on phones (use xnm-prototype-device-packaging) or code for a release."
+description: "Write a prototype as a real Android app (Kotlin, Compose) or iPhone app (Swift, SwiftUI) with simulated data, from an agreed flow, screens or an HTML prototype, and bring it onto a phone. Use when a test needs what only a native app gives: the platform's own controls, gestures, keyboard, screen reader, haptics or sensors. Not for a prototype in the browser (xnm-figma-to-prototype), putting an HTML prototype on phones (xnm-prototype-device-packaging) or code for a release."
 user-invocable: false
 ---
 

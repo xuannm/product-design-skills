@@ -4,7 +4,7 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 
 - `xnm-form-design`: Design a form: which fields to ask, their order, grouping, labels, input types, defaults, validation and error messages. Not: `xnm-web-audit`, `xnm-ux-writing`
 - `xnm-input-and-gesture-design`: Design how people operate an interface with touch, mouse, keyboard and assistive input: target sizes, gestures and their visible alternatives, hover, focus order, shortcuts. Not: `xnm-accessibility-review`
-- `xnm-interaction-flow-design`: Design the flow of one user task across screens: entry points, steps, decisions, exits and the unhappy paths, drawn as a screen flow; and …. Not: `xnm-information-architecture`, `xnm-business-process-model`
+- `xnm-interaction-flow-design`: Design the flow of one user task across screens: entry points, steps, decisions, exits and unhappy paths, drawn as a screen flow, and how …. Not: `xnm-information-architecture`, `xnm-business-process-model`
 - `xnm-microinteraction-design`: Design one small interaction in detail: its trigger, rules, feedback, and what changes on repeat use. Not: `xnm-interaction-flow-design`, `xnm-motion-design-spec`
 - `xnm-motion-design-spec`: Specify motion in an interface: what moves, why, duration, easing, order, and the reduced-motion version, as tokens and a table developers can build from. Not: `xnm-microinteraction-design`
 - `xnm-notification-design`: Design a product's notifications and permission requests: what deserves a notification, which channel, when, how often, the wording, and the settings. Not: `xnm-email-review`

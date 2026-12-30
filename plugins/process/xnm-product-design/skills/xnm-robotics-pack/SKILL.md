@@ -1,6 +1,6 @@
 ---
 name: xnm-robotics-pack
-description: "Robotics industry pack: what robots of every kind (home, companion, warehouse, delivery and service, industrial, medical and care, drones, field, humanoid) add to each general skill. Covers apps, consoles, remote control and signals to people nearby, not mechanics or certification. Loaded on top of a general skill when the request says --robotics. Not for orders, couriers and tracking (use xnm-mobility-pack), nor for lights, locks and routines of a home (use xnm-smart-home-pack). Not a skill to run alone."
+description: "Robotics industry pack: what robots of every kind (home, companion, warehouse, delivery and service, industrial, medical and care, drones, field, humanoid) add to each general skill. Covers apps, consoles, remote control and signals to people nearby, not mechanics or certification. Loaded on top of a general skill when the request says --robotics. Not for orders, couriers and tracking (xnm-mobility-pack), nor for lights, locks and routines of a home (xnm-smart-home-pack). Not a skill to run alone."
 user-invocable: false
 ---
 
@@ -32,27 +32,10 @@ The general skills of this library are written for any industry. This pack holds
 A review with this pack is no safety assessment. It never says that a robot, a stop or a distance is safe: it says what was seen in the design and what the safety engineer has to confirm. Look up every law, edition and number in the current source before it goes into a report.
 
 ## Files
-| General skill | Pack file |
+Named after the skill they add to: `references/xnm.md`, `references/xnm-review-orchestrator.md`, `references/xnm-heuristic-evaluation.md`, `references/xnm-mobile-app-audit.md`, `references/xnm-web-audit.md`, `references/xnm-accessibility-review.md`, `references/xnm-ai-experience-review.md`, `references/xnm-cognitive-walkthrough-goms.md`, `references/xnm-abnormal-case-finder.md`, `references/xnm-states-and-feedback-design.md`, `references/xnm-state-machine-model.md`, `references/xnm-notification-design.md`, `references/xnm-prototype-plan.md`, `references/xnm-usability-test-plan.md`, `references/xnm-design-benchmark-research.md`, `references/xnm-persona-jtbd.md`, `references/xnm-ux-metrics-heart.md`, `references/xnm-spec-writer.md`, `references/xnm-use-case-writer.md`.
+
+| Other skills | Pack file |
 | --- | --- |
-| `xnm` | `references/xnm.md` |
-| `xnm-review-orchestrator` | `references/xnm-review-orchestrator.md` |
-| `xnm-heuristic-evaluation` | `references/xnm-heuristic-evaluation.md` |
-| `xnm-mobile-app-audit` | `references/xnm-mobile-app-audit.md` |
-| `xnm-web-audit` | `references/xnm-web-audit.md` |
-| `xnm-accessibility-review` | `references/xnm-accessibility-review.md` |
-| `xnm-ai-experience-review` | `references/xnm-ai-experience-review.md` |
-| `xnm-cognitive-walkthrough-goms` | `references/xnm-cognitive-walkthrough-goms.md` |
-| `xnm-abnormal-case-finder` | `references/xnm-abnormal-case-finder.md` |
-| `xnm-states-and-feedback-design` | `references/xnm-states-and-feedback-design.md` |
-| `xnm-state-machine-model` | `references/xnm-state-machine-model.md` |
-| `xnm-notification-design` | `references/xnm-notification-design.md` |
-| `xnm-prototype-plan` | `references/xnm-prototype-plan.md` |
-| `xnm-usability-test-plan` | `references/xnm-usability-test-plan.md` |
-| `xnm-design-benchmark-research` | `references/xnm-design-benchmark-research.md` |
-| `xnm-persona-jtbd` | `references/xnm-persona-jtbd.md` |
-| `xnm-ux-metrics-heart` | `references/xnm-ux-metrics-heart.md` |
-| `xnm-spec-writer` | `references/xnm-spec-writer.md` |
-| `xnm-use-case-writer` | `references/xnm-use-case-writer.md` |
 | `xnm-ux-writing`, `xnm-writing-review`, `xnm-figma-english-editor` | `references/xnm-ux-writing.md` |
 | any other general skill | `references/domain-brief.md` |
 

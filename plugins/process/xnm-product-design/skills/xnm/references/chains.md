@@ -92,7 +92,7 @@ A `‖` marks where the run stops until people have done the fieldwork.
 ## A larger goal
 Keep two things apart: the **project plan**, which may take weeks and is grouped into phases, and **this run**, the steps whose input exists now, usually one to three skills and never more than six. `references/chains.md` holds chains, goals with a workflow, and what each kind of material makes possible.
 
-Say in a few lines what comes out of this run, what people have to do after it and what to bring back, and have that way confirmed as under "The brief comes first". If the user wants to go on without the data, the later steps run on stated assumptions and every result is marked provisional.
+Say in a few lines what comes out of this run, what people have to do after it and what to bring back, and have that way confirmed as in part 2 of the skill. If the user wants to go on without the data, the later steps run on stated assumptions and every result is marked provisional.
 
 ## Before you start the chain
 - The brief holds; otherwise research first, propose, ask what is left and wait. Then name the steps of the chain, a line each with what the user gets, and have the way confirmed.

@@ -1,6 +1,6 @@
 ---
 name: xnm-email-review
-description: "Review product and marketing emails as part of the experience. Use on designs, HTML or received emails. Not for interface copy in the product (use xnm-writing-review); for consent and unsubscribe law add the privacy and legal packs."
+description: "Review product and marketing emails as part of the experience. Use on designs, HTML or received emails. Not for interface copy in the product (xnm-writing-review); for consent and unsubscribe law add the privacy and legal packs."
 user-invocable: false
 ---
 
@@ -9,15 +9,14 @@ user-invocable: false
 Use when emails carry part of a journey. An email is read in a crowded inbox, on a phone, in seconds, and often with images off: it must work under those conditions.
 
 ## Industry
-No industry knowledge stands here. If the request names or shows an industry or topic (`--fintech`, `Industry: health`, the product itself), apply on top each pack that is there, `xnm-<industry>-pack` or a file the user attached: its `references/xnm-email-review.md`, or else its `references/domain-brief.md`. The stricter rule wins, each problem is reported once, the packs are named. No pack: go on, say so, and list what a specialist should still check. Ask once, and only if the industry is unclear and would change the result.
+Written for any industry. One is named or shown (`--fintech`, `Industry: health`, the product itself): apply on top each pack that is there, `xnm-<industry>-pack` or a file the user attached: its `references/xnm-email-review.md`, else its `references/domain-brief.md`. The stricter rule wins, a problem is reported once, packs are named. No pack: say so, go on, list what a specialist should check. Ask only if the industry is unclear and changes the result, once.
 
 ## The answer
-- **Conclusion first**, then the evidence that carries it, what has to be decided and by whom, and what to do next. In the user's language and the form asked for.
-- **For its reader.** Who decides gets the verdict, the risk and the choice; who designs gets what to change, where and why; who builds gets values, states and criteria. The reader changes order, length and words, never a finding or its level.
-- **Deep by default.** Unless the user wants it quick or normal, cover every case, state, source and check that what was asked for touches. Depth adds no result nobody asked for.
-- **As long as the job needs.** A question gets an answer, a quick look a short list. The template is for a report that is asked for or that several people work from; leave out its empty parts, the request repeated and the work done.
-- **Always in:** the evidence, a risk to safety, privacy or money, a contradiction, what could not be judged. Nothing wrong: say so plainly; an optional check does not hold up a yes.
-- Close with one next step in one line, as a sentence the user can send back; none for a bare result, never a list or a skill name.
+- **Conclusion first**, then evidence, what is to be decided and by whom, next step; in the user's language and form. Who decides gets verdict, risk and choice; who designs what, where and why; who builds values, states and criteria. The reader changes order, length and words, never a finding or its level.
+- **Depth fits the job** unless the user names one: quick for one element that is quickly undone; standard for one ordinary result; deep, with every case, state, source and check it touches, where an error can harm people, rights, privacy, money or data, for many linked screens, roles or markets, and before a release or handover. A risk found on the way raises its part.
+- **No longer than needed,** and nothing nobody asked for. The template is for a report that is asked for or shared, without empty parts or the work done.
+- **Always in:** evidence, a risk to safety, privacy or money, a contradiction, what could not be judged. Nothing wrong: say so plainly; an optional check holds up no yes.
+- Close with one next step, one line the user can send back, without a skill name; none for a bare result.
 
 ## Inputs
 - The emails: design, HTML or forwarded samples; for a series, the trigger and timing of each.

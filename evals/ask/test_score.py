@@ -103,6 +103,7 @@ case("another plugin with the same beginning is not enough", one(dep, dict(gone,
 case("the whole name, with an explanation", one(dep, dict(gone, missing="xnm-ux-writing (texts)"), "dependency") == [1, 1])
 case("the first word of a phrase is not enough", one(dict(dep, missing="house style guide"), dict(gone, missing="house"), "dependency") == [0, 1])
 case("depth: none stated means standard", one(req("R1"), dec("R1", depth="deep"), "depth") == [0, 1])
+case("depth: chosen by the assistant is not counted against it", one(req("R1"), dec("R1", depth="deep", default_depth="auto"), "depth") == [1, 1])
 case("depth: stated", one(req("R1", depth="quick"), dec("R1"), "depth_stated") == [0, 1])
 case("pack left out", one(req("R1", pack=["xnm-x-pack"]), dec("R1"), "pack") == [0, 1])
 case("pack applied where it does not belong", one(req("R1", not_pack=["xnm-x-pack"]), dec("R1", packs=["xnm-x-pack"]), "no_pack") == [0, 1])

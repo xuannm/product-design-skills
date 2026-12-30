@@ -1,6 +1,6 @@
 # xnm-accessibility-review
 
-> Accessibility review of an app or web design, or of a live page, against WCAG 2.2 level A and AA. Use for a dedicated accessibility pass or before an accessibility statement. Not for the short accessibility screen inside a full audit (use xnm-mobile-app-audit or xnm-web-audit) or a quick measured scan (use xnm-browser-check).
+> Accessibility review of an app or web design, or of a live page, against WCAG 2.2 level A and AA. Use for a dedicated accessibility pass or before an accessibility statement. Not for the short accessibility screen inside a full audit (xnm-mobile-app-audit or xnm-web-audit) or a quick measured scan (xnm-browser-check).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -11,15 +11,14 @@
 Use when accessibility is the question. A design review catches a large share of problems early and cheaply, and cannot catch all of them: some only show in code, with a screen reader, or with a person who relies on one. The report keeps the two apart.
 
 ## Industry
-No industry knowledge stands here. If the request names or shows an industry or topic (`--fintech`, `Industry: health`, the product itself), apply on top each pack that is there, `xnm-<industry>-pack` or a file the user attached: its `references/xnm-accessibility-review.md`, or else its `references/domain-brief.md`. The stricter rule wins, each problem is reported once, the packs are named. No pack: go on, say so, and list what a specialist should still check. Ask once, and only if the industry is unclear and would change the result.
+Written for any industry. One is named or shown (`--fintech`, `Industry: health`, the product itself): apply on top each pack that is there, `xnm-<industry>-pack` or a file the user attached: its `references/xnm-accessibility-review.md`, else its `references/domain-brief.md`. The stricter rule wins, a problem is reported once, packs are named. No pack: say so, go on, list what a specialist should check. Ask only if the industry is unclear and changes the result, once.
 
 ## The answer
-- **Conclusion first**, then the evidence that carries it, what has to be decided and by whom, and what to do next. In the user's language and the form asked for.
-- **For its reader.** Who decides gets the verdict, the risk and the choice; who designs gets what to change, where and why; who builds gets values, states and criteria. The reader changes order, length and words, never a finding or its level.
-- **Deep by default.** Unless the user wants it quick or normal, cover every case, state, source and check that what was asked for touches. Depth adds no result nobody asked for.
-- **As long as the job needs.** A question gets an answer, a quick look a short list. The template is for a report that is asked for or that several people work from; leave out its empty parts, the request repeated and the work done.
-- **Always in:** the evidence, a risk to safety, privacy or money, a contradiction, what could not be judged. Nothing wrong: say so plainly; an optional check does not hold up a yes.
-- Close with one next step in one line, as a sentence the user can send back; none for a bare result, never a list or a skill name.
+- **Conclusion first**, then evidence, what is to be decided and by whom, next step; in the user's language and form. Who decides gets verdict, risk and choice; who designs what, where and why; who builds values, states and criteria. The reader changes order, length and words, never a finding or its level.
+- **Depth fits the job** unless the user names one: quick for one element that is quickly undone; standard for one ordinary result; deep, with every case, state, source and check it touches, where an error can harm people, rights, privacy, money or data, for many linked screens, roles or markets, and before a release or handover. A risk found on the way raises its part.
+- **No longer than needed,** and nothing nobody asked for. The template is for a report that is asked for or shared, without empty parts or the work done.
+- **Always in:** evidence, a risk to safety, privacy or money, a contradiction, what could not be judged. Nothing wrong: say so plainly; an optional check holds up no yes.
+- Close with one next step, one line the user can send back, without a skill name; none for a bare result.
 
 ## Inputs
 - Figma links with `node-id`, or a URL or build; the platform (web, iOS, Android).
@@ -125,14 +124,14 @@ Level: C blocks a task for some users, M makes it hard, m is a lesser barrier. B
 List these for testing on the build: screen-reader output and announcements, real focus order, zoom and reflow in the browser, behaviour with voice control and switch access, captions' accuracy, and anything that depends on code. Recommend testing with people who use assistive technology; a review does not replace it. How to find them, hold the sessions and read the result: `including-people.md` in the references of `xnm-discovery-plan`.
 
 ## Every problem is a finding
-- Every problem seen in the material is a row of the findings table. A note, a remark below the table or a list "worth improving" is no place for a problem.
-- One fault, one row. A second consequence of the same fault goes into the same row: a field without a label has no name for a screen reader and no larger area to click, which is one row with two consequences. Two faults of one element are two rows.
+- Every problem seen in the material is a row of the findings table, never a note, a remark or a list "worth improving".
+- One fault, one row, also with several consequences: a field without a label has no name for a screen reader and no larger area to click. Two faults of one element are two rows.
 - Leave out an observation when no user can be named for whom the fix changes anything.
-- A problem that breaks no requirement and no criterion of the standard gets the level **Best practice**. It is counted apart and never called a failure of the standard.
-- Order of the table: failures of the standard first, by level, and Best practice last, so that a reader can stop there. An order that the user prescribes comes first; the rows of one item then follow this order.
-- "None found" stands for an item only when nothing about that item appears anywhere else in the report.
-- **To verify** is for material that is missing or cannot be read. When the material is there and the required element is not in it, report the gap with its level.
-- When the user prescribes a table, every finding goes into that table; a level or verification that has no column goes into the text of the row.
+- What breaks no requirement and no criterion of the standard has the level **Best practice**, is counted apart and never called a failure of the standard.
+- Order: failures of the standard by level, Best practice last. An order the user prescribes comes first; the rows of one item then follow this one.
+- "None found" stands for an item only when nothing about it appears anywhere else in the report.
+- **To verify** is for material that is missing or cannot be read. The material is there and lacks the required element: report the gap with its level.
+- A table the user prescribes takes every finding; a level or verification without a column goes into the text of the row.
 
 ## Rules
 - Contrast and sizes are reported as measured values with the colours and nodes; estimates are labelled.

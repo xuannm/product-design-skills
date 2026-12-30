@@ -1,6 +1,6 @@
 # xnm-writing-review
 
-> Review or polish existing UX copy, in any language, for usability, brand voice, tone, safety meaning and readiness for translation. Use when the copy exists and you want findings and rewrites in a table, with no file changed. Not for writing copy that does not exist yet (use xnm-ux-writing), not for changing the Figma file (use xnm-figma-english-editor), and not for judging a translation (use xnm-translation-qa).
+> Review or polish existing UX copy, in any language, for usability, brand voice, tone, safety meaning and readiness for translation. Use when the copy exists and you want findings and rewrites in a table, with no file changed. Not for writing copy that does not exist yet (xnm-ux-writing), not for changing the Figma file (xnm-figma-english-editor), and not for judging a translation (xnm-translation-qa).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 

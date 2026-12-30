@@ -1,6 +1,6 @@
 ---
 name: xnm-prototype-test-readiness
-description: "Check a prototype before a user test: every task completable, wrong turns recoverable, content realistic, reset and logging working, nothing private exposed, with a go or no-go. Use the day before sessions start. Not for a first look whether a prototype runs (use xnm-browser-check), planning the study (use xnm-usability-test-plan) or for reviewing the design itself (use xnm-heuristic-evaluation)."
+description: "Check a prototype before a user test: every task completable, wrong turns recoverable, content realistic, reset and logging working, nothing private exposed, with a go or no-go. Use the day before sessions start. Not for a first look whether a prototype runs (xnm-browser-check), planning the study (xnm-usability-test-plan) or for reviewing the design itself (xnm-heuristic-evaluation)."
 user-invocable: false
 ---
 
@@ -9,15 +9,14 @@ user-invocable: false
 Use when a prototype is about to meet participants. A prototype that breaks in session one costs a participant, a day and the team's confidence; this check finds what would break while there is still time to fix it or to change the tasks.
 
 ## Industry
-No industry knowledge stands here. If the request names or shows an industry or topic (`--fintech`, `Industry: health`, the product itself), apply on top each pack that is there, `xnm-<industry>-pack` or a file the user attached: its `references/xnm-prototype-test-readiness.md`, or else its `references/domain-brief.md`. The stricter rule wins, each problem is reported once, the packs are named. No pack: go on, say so, and list what a specialist should still check. Ask once, and only if the industry is unclear and would change the result.
+Written for any industry. One is named or shown (`--fintech`, `Industry: health`, the product itself): apply on top each pack that is there, `xnm-<industry>-pack` or a file the user attached: its `references/xnm-prototype-test-readiness.md`, else its `references/domain-brief.md`. The stricter rule wins, a problem is reported once, packs are named. No pack: say so, go on, list what a specialist should check. Ask only if the industry is unclear and changes the result, once.
 
 ## The answer
-- **Conclusion first**, then the evidence that carries it, what has to be decided and by whom, and what to do next. In the user's language and the form asked for.
-- **For its reader.** Who decides gets the verdict, the risk and the choice; who designs gets what to change, where and why; who builds gets values, states and criteria. The reader changes order, length and words, never a finding or its level.
-- **Deep by default.** Unless the user wants it quick or normal, cover every case, state, source and check that what was asked for touches. Depth adds no result nobody asked for.
-- **As long as the job needs.** A question gets an answer, a quick look a short list. The template is for a report that is asked for or that several people work from; leave out its empty parts, the request repeated and the work done.
-- **Always in:** the evidence, a risk to safety, privacy or money, a contradiction, what could not be judged. Nothing wrong: say so plainly; an optional check does not hold up a yes.
-- Close with one next step in one line, as a sentence the user can send back; none for a bare result, never a list or a skill name.
+- **Conclusion first**, then evidence, what is to be decided and by whom, next step; in the user's language and form. Who decides gets verdict, risk and choice; who designs what, where and why; who builds values, states and criteria. The reader changes order, length and words, never a finding or its level.
+- **Depth fits the job** unless the user names one: quick for one element that is quickly undone; standard for one ordinary result; deep, with every case, state, source and check it touches, where an error can harm people, rights, privacy, money or data, for many linked screens, roles or markets, and before a release or handover. A risk found on the way raises its part.
+- **No longer than needed,** and nothing nobody asked for. The template is for a report that is asked for or shared, without empty parts or the work done.
+- **Always in:** evidence, a risk to safety, privacy or money, a contradiction, what could not be judged. Nothing wrong: say so plainly; an optional check holds up no yes.
+- Close with one next step, one line the user can send back, without a skill name; none for a bare result.
 
 ## Inputs
 - The prototype, on the device it will be tested on.

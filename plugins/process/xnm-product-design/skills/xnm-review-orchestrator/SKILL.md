@@ -1,90 +1,62 @@
 ---
 name: xnm-review-orchestrator
-description: "Route and run a design review: choose the review skills that fit, run them, merge the findings into one report, find what causes them and what to improve; judge the solution itself. Use when asked to review a design and no single review skill is named, why a design does not work, whether it serves the business goal, which steps are needless, or what a simpler way would be. Not for work outside review (use xnm), research conclusions (use xnm-research-review) or for sending approved findings to the team (use xnm-review-publisher)."
+description: "Route and run a design review: choose the review skills that fit, run them, merge the findings into one report, find what causes them and what to improve; judge the solution itself. Use when asked to review a design and no single review skill is named, why a design does not work, whether it serves the business goal, which steps are needless, or what a simpler way would be. Not for work outside review (xnm), research conclusions (xnm-research-review) or for sending approved findings to the team (xnm-review-publisher)."
 user-invocable: false
 ---
 
 # Review Orchestrator
 
-Use when the user speaks in general terms: "review this design", "run an audit", "check before handover", "run the process", or sends a Figma link without saying what is needed. This skill checks nothing itself; it chooses and calls the specialist skills, then merges the results, leads them back to their causes and says what to improve. Choose among the installed skills by their descriptions; a chain step whose skill is not installed is skipped and reported as skipped. A request that names one aspect goes straight to the skill for that aspect. Work outside review goes to `xnm`; a request that came from there is not sent back.
+For requests in general terms: "review this design", "check before handover", or a Figma link with no word about what is needed. This skill checks nothing itself: it chooses and runs the specialist skills, merges the results, leads them back to their causes and says what to improve. A step whose skill is not installed is skipped and reported as skipped. Work outside review goes to `xnm`; a request that came from there is not sent back.
 
 ## Industry
-No industry knowledge stands here. If the request names or shows an industry or topic (`--fintech`, `Industry: health`, the product itself), apply on top each pack that is there, `xnm-<industry>-pack` or a file the user attached: its `references/xnm-review-orchestrator.md`, or else its `references/domain-brief.md`. The stricter rule wins, each problem is reported once, the packs are named. No pack: go on, say so, and list what a specialist should still check. Ask once, and only if the industry is unclear and would change the result. The pack's file for this skill lists the industry's channels and its own audit and topic skills; pass the industry to every skill you run.
+Written for any industry. One is named or shown (`--fintech`, `Industry: health`, the product itself): apply on top each pack that is there, `xnm-<industry>-pack` or a file the user attached: its `references/xnm-review-orchestrator.md`, else its `references/domain-brief.md`. The stricter rule wins, a problem is reported once, packs are named. No pack: say so, go on, list what a specialist should check. Ask only if the industry is unclear and changes the result, once. The pack's file for this skill lists the industry's channels and its own audit and topic skills; pass the industry to every skill you run.
 
 ## The answer
-- **Conclusion first**, then the evidence that carries it, what has to be decided and by whom, and what to do next. In the user's language and the form asked for.
-- **For its reader.** Who decides gets the verdict, the risk and the choice; who designs gets what to change, where and why; who builds gets values, states and criteria. The reader changes order, length and words, never a finding or its level.
-- **Deep by default.** Unless the user wants it quick or normal, cover every case, state, source and check that what was asked for touches. Depth adds no result nobody asked for.
-- **As long as the job needs.** A question gets an answer, a quick look a short list. The template is for a report that is asked for or that several people work from; leave out its empty parts, the request repeated and the work done.
-- **Always in:** the evidence, a risk to safety, privacy or money, a contradiction, what could not be judged. Nothing wrong: say so plainly; an optional check does not hold up a yes.
-- Close with one next step in one line, as a sentence the user can send back; none for a bare result, never a list or a skill name.
+- **Conclusion first**, then evidence, what is to be decided and by whom, next step; in the user's language and form. Who decides gets verdict, risk and choice; who designs what, where and why; who builds values, states and criteria. The reader changes order, length and words, never a finding or its level.
+- **Depth fits the job** unless the user names one: quick for one element that is quickly undone; standard for one ordinary result; deep, with every case, state, source and check it touches, where an error can harm people, rights, privacy, money or data, for many linked screens, roles or markets, and before a release or handover. A risk found on the way raises its part.
+- **No longer than needed,** and nothing nobody asked for. The template is for a report that is asked for or shared, without empty parts or the work done.
+- **Always in:** evidence, a risk to safety, privacy or money, a contradiction, what could not be judged. Nothing wrong: say so plainly; an optional check holds up no yes.
+- Close with one next step, one line the user can send back, without a skill name; none for a bare result.
 
 ## Project limits
-If the project has said what it is built with (this conversation, its instructions, a technical workbook, engineering documents), use it without asking again: a confirmed hard limit is kept or named, with its source; an unknown one becomes a question, never a limit and never a promise. If not, go on, and ask only where the answer would change the result. An exploration ("forget the limits") stays free and says what it would need. How to read, set up or judge it: `xnm-technical-input-to-design`. The same for its design system (library, tokens, component list, guidelines): use what is there, then its variants, then extend, and only then something new, with the reason. Names and values come from the source; what was not seen is not claimed. No system: work without one and do not set one up unasked.
+Use without asking what the project has said about its technology and design system (this conversation, instructions, workbook, engineering documents, library, tokens, guidelines). A confirmed hard limit is kept, or named with its source; an unknown one is a question, never a limit or a promise. From the system take a part, then a variant, then extend it, and only then something new, with the reason. Names and values come from the source; what was not seen is not claimed. Nothing there: go on, ask only where the answer changes the result, set up no system unasked. "Forget the limits" stays free and says what it would need. More: `xnm-technical-input-to-design`.
 
 ## Project research
-If the project keeps research (this conversation, its instructions, its files), look up the few choices this work turns on, usually up to five, and say in half a line each what they rest on: evidence (IDs, how sure), evidence against it (both sides), another reason such as law, contract, technology or convention, or an assumption. An assumption is no fault, has no level and holds nothing up. Evidence for a need does not show that this solution meets it. Once in a job, not in every skill that takes part. No research: go on, without a question and without a word about it. How to look it up and word it: `evidence-for-design.md` in the references of `xnm-research-repository`.
+If the project keeps research (this conversation, its instructions, its files), look up the few choices this work turns on, up to five, and say in half a line each what they rest on: evidence (IDs, how sure), evidence against it (both sides), another reason such as law, contract, technology or convention, or an assumption, which is no fault, has no level and holds nothing up. Evidence for a need does not show that this solution meets it. Once in a job. No research: go on without a word about it. How: `evidence-for-design.md` in the references of `xnm-research-repository`.
 
 ## Step 1 – Diagnosis
-Work these out from the material and the request, and state in one line what you assumed. Ask, once and briefly, only for something that is missing and would change which skills run:
-1. **Channel and industry**: mobile app · web · a channel an industry pack adds. The industry (a flag such as `--fintech`, or `Industry: health`) decides the industry pack each skill applies.
-2. **Stage**: exploration (flow not fixed) · fixing the flow · finishing the UI · before dev handover · after release.
-3. **Inputs available**: Figma links with node-ids (UX / UI), translation Excel, Word specs, use cases, test/analytics data, brand or client guideline.
-4. **Goal**: find release blockers · full review · compare options · is this the right solution, what can go, what else could one do (`references/solution-critique.md`; no chain of skills needed) · prepare a critique · check one specific area.
-5. **Markets and languages** (affects RTL and the law that applies).
-6. **Depth**: **deep, when nothing is said** (every relevant chain step, several separate looks, evidence for and an attempt to refute every finding, causes, the solution itself, impact and effort: `references/deep-review.md`) · standard (`--standard`, "the normal extent") · quick (`--quick`, "just the main problems": one pass, at most three skills).
+Work these out from the material and the request; state in one line what you assumed. Ask, once and briefly, only for what is missing and would change which skills run.
+1. **Channel and industry:** mobile app, web, or a channel an industry pack adds. The industry decides the pack each skill applies.
+2. **Stage:** exploration (flow not fixed) · fixing the flow · finishing the UI · before dev handover · after release.
+3. **Inputs:** Figma links with node-ids (UX, UI), translation Excel, specs, use cases, test or analytics data, brand or client guideline.
+4. **Goal:** release blockers · full review · compare options · is this the right solution, what can go, what else could one do (`references/solution-critique.md`, no chain of skills needed) · prepare a critique · one specific area.
+5. **Markets and languages** (right to left, the law that applies).
+6. **Depth:** the user's word, otherwise complexity, scope and risk.
 
-## Step 2 – Choose the chain of skills
-### By stage
-| Stage | Default chain |
-|---|---|
-| Exploration | xnm-persona-jtbd → xnm-design-benchmark-research (Table depth) → xnm-design-critique-session |
-| Fixing the flow | xnm-use-case-writer → xnm-abnormal-case-finder → xnm-cognitive-walkthrough-goms → xnm-heuristic-evaluation → xnm-spec-traceability |
-| Finishing the UI | xnm-design-system-lint → xnm-ui-pixel-qa → with several languages xnm-translation-check (→ xnm-rtl-ltr-bidi-review) → xnm-accessibility-review → the channel audit |
-| Before handover | the whole UI-finishing group + relevant topics + xnm-spec-traceability → xnm-review-publisher |
-| After release | xnm-ux-metrics-heart → xnm-usability-test-plan for flags still open |
+| Depth | It holds for | The review |
+|---|---|---|
+| Quick (`--quick`, "just the main problems") | one element or state, an early idea, a question about it | One pass, at most three skills |
+| Standard (`--standard`, "the normal extent") | a screen, a flow or a few screens of ordinary risk | The channel audit and the topics on the screens, every critical and major finding refuted, causes where several findings meet |
+| Deep (`--deep`, "for sign-off") | before handover or release; payment, health, children, personal data, access, a law or public service; many screens, roles or markets; "why does it not work", "is this the right solution" | Every relevant chain step, several separate looks, evidence for and an attempt to refute every finding, causes, the solution itself, impact and effort: `references/deep-review.md` |
 
-### By channel (main audit)
-App → `xnm-mobile-app-audit`; web → `xnm-web-audit`; any other channel → the audit the industry pack names. Pass the industry to every skill you run so it applies the pack.
+Screens of ordinary risk with one risky part (a payment step): that part deep, the rest standard. Say the depth in half a sentence when you chose it.
 
-### Topics triggered by what the inventory finds
-Any industry:
-| Seen in the design | Add skill |
-|---|---|
-| RTL languages | xnm-rtl-ltr-bidi-review |
-| Multi-step flows | xnm-cognitive-walkthrough-goms |
-| A lot of text / messages / errors | xnm-writing-review |
-| A build already exists | xnm-design-build-parity |
-| Accessibility is a stated goal, the product must meet an accessibility law, or the stage is finishing the UI or before handover | xnm-accessibility-review (the audits then skip their own accessibility checks: `A11Y` and WFM-02 in `xnm-web-audit`; PLAT-01, -02, -03, -05, -06 and FRM-01 in `xnm-mobile-app-audit`) |
-| The screens are hard to scan, crowded or flat, or could belong to any product | xnm-visual-design-review |
-| Sign-up, pricing, checkout, upsell, retention or cancellation | xnm-persuasive-design-review |
-| The goal is more completed sign-ups or purchases on a landing page, pricing page or checkout | xnm-conversion-review |
-| The product has a chatbot, assistant, generative feature or agent | xnm-ai-experience-review |
-| A tool people work in: records, roles, lists, approvals, administration | xnm-web-audit with its `work-applications.md`, first in the chain also in Quick mode; its two matrices go on to the other skills |
-| One list or form in an ordinary product | `questions.md` in the references of xnm-abnormal-case-finder, only the lines whose thing is on the screen |
-| Search is a main route to content | xnm-search-ux-review |
-| Menus and wayfinding | xnm-navigation-review |
-| Emails are part of the journey | xnm-email-review |
-| An intranet or employee portal | xnm-intranet-review |
-| Social channels are part of the service | xnm-social-content-review |
-| Users under 18 | xnm-young-users-review |
-| Users cannot find things; a new or restructured navigation | xnm-information-architecture · xnm-tree-testing |
+## Step 2 – Choose the skills
+- **One aspect named:** straight to its skill, no chain.
+- **Quick:** at most three skills, by the risk the request names: first the skill for the stated concern (`xnm-accessibility-review` for an accessibility worry, `xnm-translation-check` before a language release, the industry plugin's own skill where it covers the concern), then the channel audit, then `xnm-abnormal-case-finder` if a flow or use case is there. No concern stated: `xnm-design-system-lint` (ScreenID and StringID only), the channel audit, `xnm-abnormal-case-finder`. A tool people work in all day: `xnm-web-audit` with its `work-applications.md` first. `xnm-translation-check` not installed: look for cut and untranslated text yourself and say "translations not checked". Say what was left out and why.
+- **Standard or deep:** `references/review-chains.md`: chains by stage, topics by what is seen on the screens.
+- **Channel audit:** app `xnm-mobile-app-audit`; web and tools people work in `xnm-web-audit`; any other the audit the pack names.
+- Drop a skill whose input is missing, and every aspect the user ruled out.
 
-`xnm-translation-check` belongs to the plugin `xnm-globalization`, which can be added. When it is not installed, look for cut and untranslated text on the screens given, and list "translations not checked" under what was not looked at.
-
-An industry pack adds the industry's own channel audit and topic skills; when a pack is loaded, read its file for this skill and add those to the chain.
-
-**Quick** mode: at most three skills, chosen by the risk the request names, not by a fixed list. Take first the skill that answers the stated concern (for example `xnm-accessibility-review` for an accessibility worry, `xnm-translation-check` before a language release, the industry plugin's own skill where the concern is one it covers); then the channel audit; then `xnm-abnormal-case-finder` if a flow or use case is in the input. With no stated concern: xnm-design-system-lint (ScreenID/StringID only) → the channel audit → xnm-abnormal-case-finder. Drop any skill whose input is missing, and list in the report what Quick mode left out and why. 
-
-**Start without a confirmation.** A review only reads and reports, so say in one or two lines what will be covered and begin. Ask first only when the material is so large that the review has to be split, or when something would be written outside the conversation. Leave out every aspect the user ruled out.
+**Start without a confirmation:** a review only reads and reports. Say in one or two lines what will be covered and begin. Ask first only when the material has to be split or something would be written outside the conversation.
 
 ## Step 3 – Run
-- Do the Figma inventory **once** (get_metadata, get_screenshot, get_variable_defs) and save it as a JSON file in the working folder for the skills to share, so nothing is fetched twice.
-- Run each skill in order; independent skills may run in parallel where the environment supports it (for example xnm-design-system-lint and xnm-ui-pixel-qa).
+- Do the Figma inventory **once** (get_metadata, get_screenshot, get_variable_defs) and save it as a JSON file in the working folder for the skills to share.
+- Run each skill in order; independent ones in parallel where the environment allows it. Pass the industry to each.
 - Bring every finding into the standard format of `xnm-review-publisher` (`id, rule_code, severity, screen_id, node_id, file_key, title, evidence, suggestion, confidence, verification, status`).
 - Write nothing to Figma until the user approves.
 - **No evidence, no finding.** Each has a place, what is seen there, its effect on somebody's task and what this rests on. Taste is no finding (`references/deep-review.md`, part 2).
-- **Try to refute before you report.** Open the place again for every critical finding (standard and deep: every major one too) and ask: is it there, would somebody meet it, is it meant, is it taken care of elsewhere? Drop, lower or narrow what does not stand. A risk to safety, money, data or access that cannot be proved becomes "to verify", never dropped. Deep: all of `references/deep-review.md`.
+- **Try to refute before you report.** Open the place again for every critical finding, in standard and deep every major one too: is it there, would somebody meet it, is it meant, is it taken care of elsewhere? For a critical one also: does the principle hold here, and is the repair better for the others who use it (part 3 of `references/deep-review.md`)? Drop, lower or narrow what does not stand. A risk to safety, money, data or access that cannot be proved becomes "to verify", never dropped.
 
 ## Level conversion
 Skills write levels in three ways. They are one scale:
@@ -99,30 +71,13 @@ Skills write levels in three ways. They are one scale:
 Convert every finding to the published level before merging or publishing. When two skills or a pack rate the same problem differently, keep the higher published level and cite every code. If they judged different conditions (another state, market or group of users), keep each level with its condition instead. "To verify" is a verification state of a finding, not a level.
 
 ## Step 4 – Merge and report
-1. Convert every level with the table under "Level conversion", then de-duplicate across skills (same node + same nature → keep the highest published level, list the related codes).
-2. **Look for what lies behind them** (standard and deep). Where several findings may have one cause, or one came back after a repair: `references/root-causes.md`. Two or three possible causes from different layers, what speaks for and against, how sure, the cheapest check, then the change at the cause. The findings keep their rows. No common cause: say nothing about it. Quick: one sentence, if a cause is plain to see.
-3. Order: safety → legal/compliance → task blockers → quality → cosmetics.
-4. Clearly separate **Measured** / **Inferred** / **To verify**.
-5. A one-page report for managers + an appendix per skill. If an earlier review is in the project, give each of its findings a state: fixed, remains, moved, rejected, accepted for now, not seen. **What was rejected with a reason is not raised again** unless the reason no longer holds, there is new evidence or somebody can be harmed. Details: `references/deep-review.md`, part 7.
-6. Save a run summary where the project already keeps such notes or the run is scheduled, otherwise offer it (for example `runs/<date>-<feature>.md`): scope, skills run, each finding with number, cause, state, decision and its reason.
-
-## Overall report template
-```
-# Consolidated review – <feature> – <date>
-Channel · Industry · Stage · Market · Skills run: <list> · Skills skipped and why
-Summary: Critical <n> · Major <n> · Minor <n> · To verify <n>
-## The solution: serves the goal? what can go? keep · change one part · think again, and why (deep, or when asked)
-## What lies behind it (cause, layer, findings, for and against, how sure, cheapest check)
-## Improvements in order (safety and legal first; at most 5; change at the cause, what it resolves, impact, effort as an estimate, quick repair)
-## Findings by screen (standard table)
-## What works well
-## Against the previous run (if any)
-## Not judged, and to verify with real people / legal
-## Proposed file convention improvements so the next run is more automatic
-```
-
-## When run on a schedule
-Standard mode, no questions; use the configuration saved in the project (file key, pages, channel, industry, market, guideline). Notify only when there is a new Critical or the defect count has risen since the last run.
+1. Convert every level, then de-duplicate across skills: same node and same nature is one finding with the highest published level and all related codes.
+2. **Look for what lies behind them** (standard and deep) where several findings may have one cause, or one came back after a repair: `references/root-causes.md`. Two or three possible causes from different layers, what speaks for and against, how sure, the cheapest check, then the change at the cause. The findings keep their rows. No common cause: say nothing about it. Quick: one sentence, if a cause is plain to see.
+3. Order: safety → legal and compliance → task blockers → quality → cosmetics.
+4. Keep **Measured**, **Inferred** and **To verify** apart.
+5. An earlier review in the project: give each of its findings a state (fixed, remains, moved, rejected, accepted for now, not seen). **What was rejected with a reason is not raised again** unless the reason no longer holds, there is new evidence or somebody can be harmed (`references/deep-review.md`, part 7).
+6. A report that is asked for or shared: one page for managers and an appendix per skill, `references/report-template.md`; the same page for a run on a schedule.
+7. Save a run summary where the project already keeps such notes or the run is scheduled, otherwise offer it (for example `runs/<date>-<feature>.md`): scope, skills run, each finding with number, cause, state, decision and its reason.
 
 ---
 

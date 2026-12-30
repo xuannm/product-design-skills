@@ -1,6 +1,6 @@
 ---
 name: xnm-writing-review
-description: "Review or polish existing UX copy, in any language, for usability, brand voice, tone, safety meaning and readiness for translation. Use when the copy exists and you want findings and rewrites in a table, with no file changed. Not for writing copy that does not exist yet (use xnm-ux-writing), not for changing the Figma file (use xnm-figma-english-editor), and not for judging a translation (use xnm-translation-qa)."
+description: "Review or polish existing UX copy, in any language, for usability, brand voice, tone, safety meaning and readiness for translation. Use when the copy exists and you want findings and rewrites in a table, with no file changed. Not for writing copy that does not exist yet (xnm-ux-writing), not for changing the Figma file (xnm-figma-english-editor), and not for judging a translation (xnm-translation-qa)."
 user-invocable: false
 ---
 

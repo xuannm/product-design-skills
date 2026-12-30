@@ -1,6 +1,6 @@
 # xnm-design-benchmark-research
 
-> Benchmark how other products solve a feature, screen or flow: real screenshots side by side with notes on them, strengths, weaknesses and trade-offs, where our own design is behind or ahead, and opportunities to differ; as a visual board, a table or a slide deck. Use for a benchmark, competitor analysis, annotating screenshots or walkthrough videos of products, finding what people praise or complain about in competitors' products (store reviews, YouTube, social networks, forums), or a design direction or concepts based on competitors. Not for reviewing one design alone (use xnm-review-orchestrator), comparing only the wording brands use (use xnm-competitor-benchmark) or research with your own users (use xnm-user-interviews or xnm-usability-test-plan).
+> Benchmark how other products solve a feature, screen or flow: real screenshots side by side with notes, strengths, weaknesses and trade-offs, where our design is behind or ahead, and opportunities to differ; as a table, a visual board or a slide deck. Use for a benchmark, competitor analysis, notes on screenshots or walkthrough videos, what people praise or complain about in competitors' products (store reviews, YouTube, forums), or a direction or concepts based on competitors. Not for reviewing one design alone (xnm-review-orchestrator), only the wording brands use (xnm-competitor-benchmark) or research with your own users (xnm-user-interviews, xnm-usability-test-plan).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -8,49 +8,30 @@
 
 # Design Benchmark Research
 
-A designer gives you a brief ("research feature X for our app / web"). Run the desk-research process below at the depth the request calls for and return ONE result, good enough for the team to make design decisions from: a comparison table in the conversation when the user asks how others do something and names no deliverable, a visual board when pictures are wanted or given, or a slide deck built in Figma when the user asks for a deck, a report or a study. The depth is chosen once, at the start (see "Depth" in the brief); a small question stays small.
+A designer gives you a brief ("research feature X for our app / web"). Run the desk-research process below at the depth the request calls for and return ONE result, good enough for the team to make design decisions from: a comparison table in the conversation when the user asks how others do something and names no deliverable, a visual board when pictures are wanted or given, or a slide deck built in Figma when the user asks for a deck, a report or a study. The depth is chosen once, at the start; a small question stays small.
 
-This skill is shared across a team and each person runs it alone. So:
-
-- The user may never have used it. Do not assume they know the process, the step names or this skill's vocabulary.
-- Every report must use the same structure, the same scoring scale and the same evidence labels, so reports can be compared side by side. When the result is a deck, do not change the deck structure in step 12; where a part does not apply, write "Not applicable" with a one-line reason. When the result is a table, use the fixed table columns of step 12; a board follows `references/visual-board.md`.
-- Readers are designers and product owners. They need evidence, a clear comparison and a direction with a point of view, not a neutral list.
+The user may never have used this skill: do not assume its process, step names or vocabulary. Every report uses the same structure, scoring scale and evidence labels, so that reports can be compared: a table the fixed columns of step 12, a board `references/visual-board.md`, a deck its 15 parts; where a part does not apply write "Not applicable" with a one-line reason. Readers are designers and product owners who need evidence, a clear comparison and a direction with a point of view, not a neutral list.
 
 Write the report in the language of the brief. Keep established industry terms in English.
 
-## Scope: design direction, with benchmarking as one input
+## Scope
+The goal is the best design direction for the topic, not a list of what others do. Recommendations stand on competitors' real screens (`references/screenshots.md`), design dimensions (`references/design-dimensions.md`), technical constraints, and law and standards, as far as the depth covers them.
 
-The goal is the best design direction for the topic. Recommendations must stand on four kinds of evidence, not only on what other brands do:
-
-1. Competitor benchmark with real screenshots (`references/screenshots.md`), as evidence with notes (`references/visual-board.md`)
-2. Design dimensions: cognitive load, ergonomics, legibility, accessibility, error recovery and more (`references/design-dimensions.md`)
-3. Technical constraints
-4. Legal requirements and standards
-
-## Platforms: one process, a module per platform
-
-Platforms differ in where to look, what to analyse, the technical constraints and the law that applies. The process and the report structure are the same. The differences live in module files:
-
-- `references/mobile-app.md` – mobile apps
-- `references/web.md` – web (brand sites, account areas, web apps)
-- other platforms come from an industry pack
-
-Once the platform is known (step 1), read the file for each platform in scope BEFORE step 3. Each file adds to the steps on targets, evidence, profiling, technical constraints, legal requirements and UX strategy. For a multi-platform brief, read every relevant file and add a section on how the platforms work together.
+**A module per platform:** `references/mobile-app.md` for mobile apps, `references/web.md` for brand sites, account areas and web apps, others from an industry pack. Once the platform is known (step 1), read the file of each platform in scope before step 3; it adds to targets, evidence, profile, constraints, law and strategy. Several platforms: add a section on how they work together.
 
 ## 0. No brief yet, or the user asks how to use this
 
 If the user invokes the skill without a topic, or asks "how do I use this" or "what do you need": read `references/brief-template.md`, give them the template with one filled-in example, and say that only the Topic line is required. Do not explain the process.
 
 ## Industry
-No industry knowledge stands here. If the request names or shows an industry or topic (`--fintech`, `Industry: health`, the product itself), apply on top each pack that is there, `xnm-<industry>-pack` or a file the user attached: its `references/xnm-design-benchmark-research.md`, or else its `references/domain-brief.md`. The stricter rule wins, each problem is reported once, the packs are named. No pack: go on, say so, and list what a specialist should still check. Ask once, and only if the industry is unclear and would change the result. A pack can also add a platform.
+Written for any industry. One is named or shown (`--fintech`, `Industry: health`, the product itself): apply on top each pack that is there, `xnm-<industry>-pack` or a file the user attached: its `references/xnm-design-benchmark-research.md`, else its `references/domain-brief.md`. The stricter rule wins, a problem is reported once, packs are named. No pack: say so, go on, list what a specialist should check. Ask only if the industry is unclear and changes the result, once. A pack can also add a platform.
 
 ## The answer
-- **Conclusion first**, then the evidence that carries it, what has to be decided and by whom, and what to do next. In the user's language and the form asked for.
-- **For its reader.** Who decides gets the verdict, the risk and the choice; who designs gets what to change, where and why; who builds gets values, states and criteria. The reader changes order, length and words, never a finding or its level.
-- **Deep by default.** Unless the user wants it quick or normal, cover every case, state, source and check that what was asked for touches. Depth adds no result nobody asked for.
-- **As long as the job needs.** A question gets an answer, a quick look a short list. The template is for a report that is asked for or that several people work from; leave out its empty parts, the request repeated and the work done.
-- **Always in:** the evidence, a risk to safety, privacy or money, a contradiction, what could not be judged. Nothing wrong: say so plainly; an optional check does not hold up a yes.
-- Close with one next step in one line, as a sentence the user can send back; none for a bare result, never a list or a skill name.
+- **Conclusion first**, then evidence, what is to be decided and by whom, next step; in the user's language and form. Who decides gets verdict, risk and choice; who designs what, where and why; who builds values, states and criteria. The reader changes order, length and words, never a finding or its level.
+- **Depth fits the job** unless the user names one: quick for one element that is quickly undone; standard for one ordinary result; deep, with every case, state, source and check it touches, where an error can harm people, rights, privacy, money or data, for many linked screens, roles or markets, and before a release or handover. A risk found on the way raises its part.
+- **No longer than needed,** and nothing nobody asked for. The template is for a report that is asked for or shared, without empty parts or the work done.
+- **Always in:** evidence, a risk to safety, privacy or money, a contradiction, what could not be judged. Nothing wrong: say so plainly; an optional check holds up no yes.
+- Close with one next step, one line the user can send back, without a skill name; none for a bare result.
 
 ## 1. Take the brief
 
@@ -64,28 +45,17 @@ Extract:
 - Brands that must be included
 - What it is for: catch up, improve our design, find a way to be different, choose a direction, learn from another field. It decides whom to compare with and what to leave out
 - Our own design: a link or pictures. Without it gaps are gaps in the market, not ours
-- Depth: Table, Board, Quick or Full. Choose it once, at the start: Table when the user asks how others do something and names no deliverable; Board when they want to see it, hand over screenshots or a video, ask for notes on pictures, strengths and weaknesses or chances; Full when the user asks for a deck, a report or a study; Quick when they want that short. The form follows the request; inside it go to the upper number of targets unless the user wants it quick
+- Depth, chosen once by the table below. The form follows the request; inside it take the upper number of targets when makers differ much, the market is new to the user or a costly decision rests on it, the lower for a narrow question
 - Link to the team's Figma slide template, if any
 
-Depth:
+| Depth | When | Extent | Steps | Reads |
+|---|---|---|---|---|
+| **Table** | How others do something, no deliverable named; an answer soon; no Figma; the research for a thin brief | 4 to 8 targets, one task | 1 to 5 in short form (for a thin brief in full, with `references/public-feedback.md` and the laws and platform rules that apply), 9, 10, the table format of step 12 | The platform module only |
+| **Board** | They want to see it, hand over screenshots or a video, ask for notes on pictures, strengths and weaknesses, chances | 2 to 6 products, one task or screen; an HTML page, Figma or FigJam. Pictures given and only notes wanted: that is all, no search, no matrix | 1 to 5, 9 to 11 as far as asked | `references/visual-board.md`, `references/screenshots.md`, `references/competitive-analysis.md`, the platform module |
+| **Quick** | A deck or report, wanted short | 4 targets, one platform, mandatory legal items only, 12 to 15 slides | All, same structure as Full | `references/full-study.md`, then every file its steps name |
+| **Full** | A deck, a report or a study | 6 to 10 targets, all applicable dimensions, full legal review, 25 to 40 slides | All | The same |
 
-- **Full:** 6 to 10 targets, all applicable dimensions, full legal review, 25 to 40 slides.
-- **Quick:** 4 targets, one platform, mandatory legal items only, 12 to 15 slides. Same structure, less depth.
-- **Table:** a fast comparison with no deck. 4 to 8 targets, one specific task (for example "set up a recurring payment"), delivered as a compact report in the conversation or a document. Choose it when the user asks how other brands do something and names no deliverable, wants an answer quickly, or has no Figma connection. Its format is at the end of step 12.
-
-- **Board:** 2 to 6 products, one task or screen, pictures with notes, trade-offs, gaps and opportunities. An HTML page, Figma or FigJam, as asked and as the tools allow. If the user only gives pictures and wants notes on them, that is all: no search, no matrix.
-
-If pictures can be had, a Table answer brings the two or three that show the difference; it does not describe what could be shown.
-
-What each depth runs, so that a small question stays small:
-
-| Depth | Steps | Reads |
-|---|---|---|
-| Table | 1 to 5 in short form, 9, 10, then the table format of step 12 | The platform module only |
-| Board | 1 to 5, 9 to 11 as far as asked | `references/visual-board.md`, `references/screenshots.md`, `references/competitive-analysis.md`, the platform module |
-| Any depth with videos, posts, comments or reviews as a source | As above | `references/public-feedback.md` too |
-| Quick | All steps, mandatory legal items only | Everything, including `references/report-deck.md` |
-| Full | All steps | Everything, including `references/report-deck.md` |
+Videos, posts, comments or reviews as a source, at any depth: `references/public-feedback.md` too. If pictures can be had, a Table brings the two or three that show the difference instead of describing them.
 
 Missing information:
 
@@ -146,23 +116,8 @@ One short profile per brand, all on the same frame:
 
 Add the platform-specific criteria from the module file.
 
-## 6. Design dimensions
-
-Read `references/design-dimensions.md`. Select the dimensions that apply to the topic and platform; list the ones you skip with a one-line reason.
-
-For each selected dimension, one row: requirement or reference threshold (with source) | how the competitors handle it | what it means for our design. Look up every numeric threshold in the current source. Never write one from memory.
-
-Where a dimension needs real measurement that desk research cannot give, put it under open questions with a proposed way to verify it.
-
-## 7. Technical constraints
-
-Follow the list in the module file. For each constraint, state its effect on the design. Separate what is verified at other brands from what the user's engineering team must answer.
-
-## 8. Legal requirements and standards
-
-Follow the list in the module file, filtered by target market. That list is a starting point for searching, not the answer: always search for the current version, because regulations change.
-
-For each item: document name, specific clause, what it requires, design consequence, force (Law / Standard / Recommendation), source link. End this part with the sentence: this is a research summary and needs confirmation from legal before decisions are final.
+## 6 to 8. Dimensions, technical constraints, law
+A Quick or Full study reads `references/full-study.md` and does all three. A Table or Board leaves them out unless the user asks, with one exception: where safety, a law or a platform rule decides what may be proposed, that point is looked up and named. At every depth a threshold or a rule comes from its current source, with document, clause and link, never from memory; what a law asks is a research summary that legal has to confirm.
 
 ## 9. Compare
 
@@ -204,9 +159,9 @@ The format was chosen once, in step 1. A destination the user names is kept; if 
 
 **Board:** follow `references/visual-board.md`. `scripts/visual_board.py` checks the register and builds the page.
 
-**Quick or Full: a slide deck built directly in Figma.** Read `references/report-deck.md` and follow it: how the deck is built natively in Figma from the user's template, the fixed structure of 15 parts, the slide writing rules, and the check before delivery. Read `references/slide-style.md` as that file says.
+**Quick or Full: a slide deck built directly in Figma,** by "The deck" in `references/full-study.md`.
 
-**Table: a compact report in the conversation or a document.** It uses this format and skips steps 6 to 8 unless the user asks for them:
+**Table: a compact report in the conversation or a document.** It uses this format and skips steps 6 to 8 as said there:
 
 ```
 # Benchmark – <feature> – <date>
@@ -220,8 +175,6 @@ Scope: <brands> · Platform · Task compared
 ```
 
 Comparison table columns: `Brand / product / version | Method (touch, voice, gesture, hardware control) | Steps from the start screen | State feedback | Customisation | Integration with other channels | Strengths | Weaknesses / user complaints | Source`. An industry pack may add columns. If the user shares their own design, assess it on the same columns. Offer the Quick or Full deck as the next step.
-
-When the user asked for a deck (Quick or Full) and the session has no Figma connection: still do all the research, deliver the content slide by slide (title + content) in the conversation, and say clearly that a Figma connection is needed to build the deck; once connected, the user only has to say "build the slides in Figma". Do not switch to another file format unless the user asks.
 
 ## Weak and strong
 | | Weak | Strong |
@@ -414,6 +367,37 @@ Platforms that an industry pack adds bring their own list in that pack.
 Build one table: Dimension | Requirement or reference threshold (with source) | How the competitors handle it | What it means for our design.
 
 A dimension that needs real measurement which desk research cannot give (for example the glance time of a specific flow, or reach in the real cabin) goes under open questions, with a proposed way to verify it (occlusion test, measurement on a buck, usability test…).
+
+---
+
+## File: `references/full-study.md`
+
+# The parts only a study needs
+
+Read this for a Quick or Full study, between step 5 and step 9, and for a Table or Board when the user asks for one of these parts or a rule of law decides the design. The step numbers are those of the skill.
+
+## 6. Design dimensions
+
+Read `references/design-dimensions.md`. Select the dimensions that apply to the topic and platform; list the ones you skip with a one-line reason.
+
+For each selected dimension, one row: requirement or reference threshold (with source) | how the competitors handle it | what it means for our design. Look up every numeric threshold in the current source. Never write one from memory.
+
+Where a dimension needs real measurement that desk research cannot give, put it under open questions with a proposed way to verify it.
+
+## 7. Technical constraints
+
+Follow the list in the module file. For each constraint, state its effect on the design. Separate what is verified at other brands from what the user's engineering team must answer.
+
+## 8. Legal requirements and standards
+
+Follow the list in the module file, filtered by target market. That list is a starting point for searching, not the answer: always search for the current version, because regulations change.
+
+For each item: document name, specific clause, what it requires, design consequence, force (Law / Standard / Recommendation), source link. End this part with the sentence: this is a research summary and needs confirmation from legal before decisions are final.
+
+## The deck
+**Quick or Full: a slide deck built directly in Figma.** Read `references/report-deck.md` and follow it: how the deck is built natively in Figma from the user's template, the fixed structure of 15 parts, the slide writing rules, and the check before delivery. Read `references/slide-style.md` as that file says.
+
+When the user asked for a deck (Quick or Full) and the session has no Figma connection: still do all the research, deliver the content slide by slide (title + content) in the conversation, and say clearly that a Figma connection is needed to build the deck; once connected, the user only has to say "build the slides in Figma". Do not switch to another file format unless the user asks.
 
 ---
 

@@ -18,24 +18,24 @@ ENTRY = _json.loads((ROOT / "tools" / "local_checks.json").read_text(encoding="u
 LIBRARY = " ".join(w.upper() if len(w) <= 3 else w.capitalize() for w in _market.split("-"))
 
 INDUSTRY = (
-    "No industry knowledge stands here. If the request names or shows an industry or topic (`--fintech`, `Industry: health`, the product "
-    "itself), apply on top each pack that is there, `xnm-<industry>-pack` or a file the user attached: its `references/{skill}.md`, or "
-    "else its `references/domain-brief.md`. The stricter rule wins, each problem is reported once, the packs are named. No pack: go on, "
-    "say so, and list what a specialist should still check. Ask once, and only if the industry is unclear and would change the result.")
+    "Written for any industry. One is named or shown (`--fintech`, `Industry: health`, the product itself): apply on top each pack that is "
+    "there, `xnm-<industry>-pack` or a file the user attached: its `references/{skill}.md`, else its `references/domain-brief.md`. The "
+    "stricter rule wins, a problem is reported once, packs are named. No pack: say so, go on, list what a specialist should check. Ask "
+    "only if the industry is unclear and changes the result, once.")
 # How a result is told: for its reader, as long as the job needs. The table of readers stands in docs/conventions.md. These texts are read with every
 # skill, so each word here counts about a hundred times: keep them short.
 ANSWER = (
-    "- **Conclusion first**, then the evidence that carries it, what has to be decided and by whom, and what to do next. In the user's "
-    "language and the form asked for.\n"
-    "- **For its reader.** Who decides gets the verdict, the risk and the choice; who designs gets what to change, where and why; who "
-    "builds gets values, states and criteria. The reader changes order, length and words, never a finding or its level.\n"
-    "- **Deep by default.** Unless the user wants it quick or normal, cover every case, state, source and check that what was asked for "
-    "touches. Depth adds no result nobody asked for.\n"
-    "- **As long as the job needs.** A question gets an answer, a quick look a short list. The template is for a report that is asked for "
-    "or that several people work from; leave out its empty parts, the request repeated and the work done.\n"
-    "- **Always in:** the evidence, a risk to safety, privacy or money, a contradiction, what could not be judged. Nothing wrong: say so "
-    "plainly; an optional check does not hold up a yes.\n"
-    "- Close with one next step in one line, as a sentence the user can send back; none for a bare result, never a list or a skill name.")
+    "- **Conclusion first**, then evidence, what is to be decided and by whom, next step; in the user's language and form. Who decides gets "
+    "verdict, risk and choice; who designs what, where and why; who builds values, states and criteria. The reader changes order, length and words, "
+    "never a finding or its level.\n"
+    "- **Depth fits the job** unless the user names one: quick for one element that is quickly undone; standard for one ordinary result; "
+    "deep, with every case, state, source and check it touches, where an error can harm people, rights, privacy, money or data, for many "
+    "linked screens, roles or markets, and before a release or handover. A risk found on the way raises its part.\n"
+    "- **No longer than needed,** and nothing nobody asked for. The template is for a report that is asked for or shared, without empty parts "
+    "or the work done.\n"
+    "- **Always in:** evidence, a risk to safety, privacy or money, a contradiction, what could not be judged. Nothing wrong: say so plainly; "
+    "an optional check holds up no yes.\n"
+    "- Close with one next step, one line the user can send back, without a skill name; none for a bare result.")
 # One conversion between the three ways a level is written, so that findings from different skills can be merged.
 LEVELS = (
     "Skills write levels in three ways. They are one scale:\n\n"
@@ -52,30 +52,26 @@ LEVEL_SKILLS = {"xnm-review-orchestrator", "xnm-review-publisher", "xnm-heuristi
 
 # Where a problem goes in a report. The rule stands in docs/conventions.md; this is its text for the skills.
 FINDINGS = (
-    "- Every problem seen in the material is a row of the findings table. A note, a remark below the table or a list \"worth improving\" is "
-    "no place for a problem.\n"
-    "- One fault, one row. A second consequence of the same fault goes into the same row: a field without a label has no name for a screen "
-    "reader and no larger area to click, which is one row with two consequences. Two faults of one element are two rows.\n"
+    "- Every problem seen in the material is a row of the findings table, never a note, a remark or a list \"worth improving\".\n"
+    "- One fault, one row, also with several consequences: a field without a label has no name for a screen reader and no larger area to "
+    "click. Two faults of one element are two rows.\n"
     "- Leave out an observation when no user can be named for whom the fix changes anything.\n"
-    "- A problem that breaks no requirement and no criterion of the standard gets the level **Best practice**. It is counted apart and never "
-    "called a failure of the standard.\n"
-    "- Order of the table: failures of the standard first, by level, and Best practice last, so that a reader can stop there. An order that "
-    "the user prescribes comes first; the rows of one item then follow this order.\n"
-    "- \"None found\" stands for an item only when nothing about that item appears anywhere else in the report.\n"
-    "- **To verify** is for material that is missing or cannot be read. When the material is there and the required element is not in it, "
-    "report the gap with its level.\n"
-    "- When the user prescribes a table, every finding goes into that table; a level or verification that has no column goes into the text of "
-    "the row.")
+    "- What breaks no requirement and no criterion of the standard has the level **Best practice**, is counted apart and never called a "
+    "failure of the standard.\n"
+    "- Order: failures of the standard by level, Best practice last. An order the user prescribes comes first; the rows of one item then "
+    "follow this one.\n"
+    "- \"None found\" stands for an item only when nothing about it appears anywhere else in the report.\n"
+    "- **To verify** is for material that is missing or cannot be read. The material is there and lacks the required element: report the gap "
+    "with its level.\n"
+    "- A table the user prescribes takes every finding; a level or verification without a column goes into the text of the row.")
 
 # How work on a design treats the technology of a project. One text, so that every skill that designs respects the same file.
 LIMITS = (
-    "If the project has said what it is built with (this conversation, its instructions, a technical workbook, engineering documents), "
-    "use it without asking again: a confirmed hard limit is kept or named, with its source; an unknown one becomes a question, never a "
-    "limit and never a promise. If not, go on, and ask only where the answer would change the result. An exploration (\"forget the "
-    "limits\") stays free and says what it would need. How to read, set up or judge it: `xnm-technical-input-to-design`. The same for its "
-    "design system (library, tokens, component list, guidelines): use what is there, then its variants, then extend, and only then "
-    "something new, with the reason. Names and values come from the source; what was not seen is not claimed. No system: work without one "
-    "and do not set one up unasked.")
+    "Use without asking what the project has said about its technology and design system (this conversation, instructions, workbook, engineering documents, library, "
+    "tokens, guidelines). A confirmed hard limit is kept, or named with its source; an unknown one is a question, never a limit or a promise. "
+    "From the system take a part, then a variant, then extend it, and only then something new, with the reason. Names and values come from the "
+    "source; what was not seen is not claimed. Nothing there: go on, ask only where the answer changes the result, set up no system unasked. "
+    "\"Forget the limits\" stays free and says what it would need. More: `xnm-technical-input-to-design`.")
 LIMIT_SKILLS = {"xnm-interaction-flow-design", "xnm-states-and-feedback-design", "xnm-microinteraction-design", "xnm-motion-design-spec",
                 "xnm-input-and-gesture-design", "xnm-notification-design", "xnm-form-design", "xnm-onboarding-design", "xnm-art-direction",
                 "xnm-responsive-adaptive-design", "xnm-visual-hierarchy-design", "xnm-data-visualization-design", "xnm-ideation",
@@ -84,17 +80,14 @@ LIMIT_SKILLS = {"xnm-interaction-flow-design", "xnm-states-and-feedback-design",
 
 # What has to be known before something new is designed. The entry skill has the long form; this holds when a skill is called by itself.
 BRIEF = (
-    "Something new starts with its brief. Known from the request, the material or this conversation, as far as it matters for this job: who "
-    "uses it, in what situation and what kind of product; what they can do afterwards that they cannot do now; which part, where it runs "
-    "and what is fixed; what the result is. The name of a feature is no brief. A thin brief gets research first, "
-    "not questions about the feature: plan and do the desk research, show the findings with sources and a proposal with reasons. Then ask only what is left and what the user alone knows; "
-    "never what a search or the trade answers, and no choice a professional would not take: ask "
-    "in short rounds of one to four, what turns the work most first, "
-    "as choices to click where the session has a tool for that, otherwise by number and letter; the choice you would take first, \"you choose for me\" last. "
-    "What follows from practice or belongs to a later step is not asked now. Then stop and wait: no draft, nothing in a file. Work of several steps: name the steps you advise and have them confirmed; stop again where the next one "
-    "rests on a choice of the user. No questions when the user wants none (the assumptions then stand first in the "
-    "answer), when the brief was settled before or came with the task, or when the job is small and clear, such as one text, one state, "
-    "a named change or a review.")
+    "Something new needs a brief, taken first from the request, the material and this conversation, as far as it matters here: who uses it, in what situation, in what product; what they can do afterwards that they cannot "
+    "now; which part, where it runs, what is fixed; what the result is. The name of a feature is none. **Thin brief:** first the desk "
+    "research, planned and done, then findings with sources and a proposal with reasons; only then ask what is left and the user alone "
+    "knows, never what a search or the trade answers, a later step needs, or no professional would choose. One to four questions a round, "
+    "the weightiest first, as choices to click where a tool allows it, else by number and letter, your own choice first, \"you choose for "
+    "me\" last. Stop and wait: no draft, no file. Several steps: name them, have them confirmed, stop where one rests on a choice. **No "
+    "questions** when the user wants none (assumptions then stand first), the brief is settled, or the job is small and clear: one text, one "
+    "state, a named change, a review.")
 BRIEF_SKILLS = {"xnm-interaction-flow-design", "xnm-information-architecture", "xnm-states-and-feedback-design", "xnm-microinteraction-design", "xnm-motion-design-spec",
                 "xnm-input-and-gesture-design", "xnm-notification-design", "xnm-form-design", "xnm-onboarding-design", "xnm-art-direction",
                 "xnm-responsive-adaptive-design", "xnm-visual-hierarchy-design", "xnm-data-visualization-design", "xnm-ideation", "xnm-search-ux-review",
@@ -104,13 +97,12 @@ BRIEF_SKILLS = {"xnm-interaction-flow-design", "xnm-information-architecture", "
 
 # Real use: the states nobody asked for by name. One short text for the skills that make something.
 REAL = (
-    "After saving, deleting or sending, a person sees where it stands as far as that is confirmed: on its way, done, refused, not known. "
-    "Accepted or sent is never shown as done; what is confirmed is said plainly, without a waiting state nobody needs. The earlier place "
-    "is as it was, and there is a way on. What others must not learn about a person is protected by the design itself (who sees or hears "
-    "it, what stays on the device, who gets it), not by a note at the end. Unasked, think through what this task can really meet: nothing "
-    "there, still loading, failed, too much, not allowed, broken off, no answer after a change. Take the three to seven that matter into "
-    "the result as a variant, a working state or a short note, not as a screen each; a first idea gets two or three in one line. Say what "
-    "a service would have to offer for it, and invent nothing it does not. The whole list, or what a finished design lacks: "
+    "After saving, deleting or sending, a person sees where it stands as far as that is confirmed: on its way, done, refused, not known. Accepted "
+    "or sent is never shown as done; what is confirmed is said plainly, with no waiting state nobody needs. The earlier place is as it was, and there "
+    "is a way on. What others must not learn is protected by the design itself (who sees or hears it, what stays on the device, who gets it), "
+    "not by a note. Unasked, think through what this task can really meet: nothing there, loading, failed, too much, not allowed, broken off, "
+    "no answer after a change. The three to seven that matter go into the result as a variant, a state or a short note, not as a screen each; "
+    "a first idea gets two or three in a line. Name what a service would have to offer for it; invent nothing it does not. The whole list: "
     "`xnm-abnormal-case-finder`; how a state looks and reads: `xnm-states-and-feedback-design`.")
 REAL_SKILLS = {"xnm-interaction-flow-design", "xnm-form-design", "xnm-figma-production", "xnm-figma-to-prototype", "xnm-component-spec", "xnm-spec-writer",
                "xnm-prototype-plan", "xnm-notification-design", "xnm-onboarding-design", "xnm-data-visualization-design", "xnm-pattern-library",
@@ -118,12 +110,11 @@ REAL_SKILLS = {"xnm-interaction-flow-design", "xnm-form-design", "xnm-figma-prod
 
 # What the main choices of a design rest on. Silent where a project keeps no research, so that no answer grows because of it.
 EVIDENCE = (
-    "If the project keeps research (this conversation, its instructions, its files), look up the few choices this work turns on, usually "
-    "up to five, and say in half a line each what they rest on: evidence (IDs, how sure), evidence against it (both sides), another "
-    "reason such as law, contract, technology or convention, or an assumption. An assumption is no fault, has no level and holds nothing "
-    "up. Evidence for a need does not show that this solution meets it. Once in a job, not in every skill that takes part. No research: "
-    "go on, without a question and without a word about it. How to look it up and word it: `evidence-for-design.md` in the references of "
-    "`xnm-research-repository`.")
+    "If the project keeps research (this conversation, its instructions, its files), look up the few choices this work turns on, up to five, "
+    "and say in half a line each what they rest on: evidence (IDs, how sure), evidence against it (both sides), another reason such as law, "
+    "contract, technology or convention, or an assumption, which is no fault, has no level and holds nothing up. Evidence for a need does not "
+    "show that this solution meets it. Once in a job. No research: go on without a word about it. How: `evidence-for-design.md` in the "
+    "references of `xnm-research-repository`.")
 EVIDENCE_SKILLS = {"xnm-review-orchestrator", "xnm-heuristic-evaluation", "xnm-conversion-review", "xnm-design-critique-session", "xnm-spec-writer",
                    "xnm-requirements-analysis", "xnm-interaction-flow-design", "xnm-information-architecture", "xnm-ideation", "xnm-prioritization"}
 

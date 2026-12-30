@@ -2,6 +2,16 @@
 
 Versions have three numbers: the last for corrections, the middle when something is added that you can call or fill in, the first when something is removed, renamed or answers differently on purpose.
 
+## 1.6.0 (2026-12-30)
+
+The library reads less for the same work, and chooses the depth by complexity, scope and risk.
+
+- **Depth that fits:** without a word about it, a request now gets a quick, a normal or a deep way by its size and its risk. Health, safety, rights, privacy, money, many linked screens, a release or a handover go deep, if need be only the part that carries the risk. "The normal extent", "only the main problems" and "as thorough as you can" decide as before. Until now everything unsaid went deep.
+- **The shortest way first:** a question gets an answer without a skill, a request that one skill clearly fits goes straight to it, and `xnm` opens its other pages only for the rarer cases. A thin request still gets research and a proposal before any question.
+- **Less to read, the same rules:** `xnm`, `xnm-review-orchestrator`, `xnm-design-workflows` and `xnm-design-benchmark-research` are shorter; what only some jobs need stands in a reference that is opened then. The texts that every skill carries and the descriptions are shorter. Expert rules, limits, exceptions and rules for safety, privacy, money and law are unchanged.
+- **Measured:** the instructions of an ordinary design review are down by about 40 to 50 %, of a single check by a quarter to a half, of a deep review before a release by 6 %. These are counts of the texts that are read; whether answers changed was not measured with a model for this release.
+- **Names** of skills, commands, flags and codes stay.
+
 ## 1.5.0 (2026-12-30)
 
 A thin request now gets desk research and a proposal first, and only then the few questions that are left. The four older industry packs reach the depth of the newer ones.

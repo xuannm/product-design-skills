@@ -1,6 +1,6 @@
 # xnm-figma-english-editor
 
-> Fix or rewrite text directly inside a Figma frame, in English or the language it is written in, with a fit check. Use when a designer gives a frame link and wants the text changed in place. Not for a review that leaves the file untouched (use xnm-writing-review), new copy not yet in Figma (use xnm-ux-writing) or putting a translation into another language (use xnm-translation).
+> Fix or rewrite text directly inside a Figma frame, in English or the language it is written in, with a fit check. Use when a designer gives a frame link and wants the text changed in place. Not for a review that leaves the file untouched (xnm-writing-review), new copy not yet in Figma (xnm-ux-writing) or putting a translation into another language (xnm-translation).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 

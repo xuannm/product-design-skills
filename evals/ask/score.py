@@ -205,7 +205,8 @@ def judge(x, d, default="standard"):
         return {k: (0, int(n)) for k, n in applies.items() if n}
     case, chain = d["case"], [s for s in d["chain"] if not s.endswith("-pack")]
     used, packs = set(d["chain"]) | {d["first_skill"]} | set(d["packs"]), set(d["packs"]) | {s for s in d["chain"] if s.endswith("-pack")}
-    depth_ok = d["depth"] == (x.get("depth") or d.get("default_depth") or default)
+    wanted = x.get("depth") or d.get("default_depth") or default      # "auto": the assistant chose it, and no request says which is right
+    depth_ok = wanted == "auto" or d["depth"] == wanted
     right = {
         "intent": case in accepted or (case == "plan" and "several" in accepted),
         # an accepted question or refusal needs no skill; `need_input` has to name the task
@@ -421,7 +422,7 @@ def main(argv=None):
     ap.add_argument("--show", action="store_true")
     ap.add_argument("--json")
     ap.add_argument("--csv")
-    ap.add_argument("--default-depth", choices=("quick", "standard", "deep"), default="deep", help="the depth without a word about it; standard for releases until 30 December 2026")
+    ap.add_argument("--default-depth", choices=("auto", "quick", "standard", "deep"), default="auto", help="the depth without a word about it; auto: chosen by complexity, scope and risk, not counted; deep for the releases 1.4.0 to 1.5.0, standard before")
     if "--" not in argv:
         ap.error("write -- between the decisions and the requests")
     cut = argv.index("--")

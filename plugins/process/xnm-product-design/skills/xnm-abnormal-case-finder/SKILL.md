@@ -1,6 +1,6 @@
 ---
 name: xnm-abnormal-case-finder
-description: "Find what a design forgot: states, screens, edge, error and abnormal cases, and the small practical details of daily use, from a brief, use case, screenshots, a Figma file or an API: what is there, partial, missing or not checked, most harmful first, and an Excel file that follows the coverage of states. Use for what did I forget, which interaction details are missing, which screens are missing, edge cases, before handover. Not for writing the use cases (use xnm-use-case-writer) the spec (use xnm-spec-writer), deciding how one flow behaves (use xnm-interaction-flow-design) or designing the empty, loading and error states (use xnm-states-and-feedback-design)."
+description: "Find what a design forgot: states, screens, edge, error and abnormal cases, and small practical details of daily use, from a brief, use case, screenshots, a Figma file or an API; most harmful first, with an Excel file for the coverage of states. Use for what did I forget, which screens or details are missing, edge cases, before handover. Not for writing the use cases (xnm-use-case-writer) or the spec (xnm-spec-writer), how one flow behaves (xnm-interaction-flow-design) or designing the empty, loading and error states (xnm-states-and-feedback-design)."
 user-invocable: false
 ---
 
@@ -9,15 +9,14 @@ user-invocable: false
 Use when the user asks "which cases are missing", "abnormal case", "edge case", "error case", or before freezing a design / handing over to dev. The input can be use cases (from `xnm-use-case-writer`), a spec, or only a Figma file.
 
 ## Industry
-No industry knowledge stands here. If the request names or shows an industry or topic (`--fintech`, `Industry: health`, the product itself), apply on top each pack that is there, `xnm-<industry>-pack` or a file the user attached: its `references/xnm-abnormal-case-finder.md`, or else its `references/domain-brief.md`. The stricter rule wins, each problem is reported once, the packs are named. No pack: go on, say so, and list what a specialist should still check. Ask once, and only if the industry is unclear and would change the result.
+Written for any industry. One is named or shown (`--fintech`, `Industry: health`, the product itself): apply on top each pack that is there, `xnm-<industry>-pack` or a file the user attached: its `references/xnm-abnormal-case-finder.md`, else its `references/domain-brief.md`. The stricter rule wins, a problem is reported once, packs are named. No pack: say so, go on, list what a specialist should check. Ask only if the industry is unclear and changes the result, once.
 
 ## The answer
-- **Conclusion first**, then the evidence that carries it, what has to be decided and by whom, and what to do next. In the user's language and the form asked for.
-- **For its reader.** Who decides gets the verdict, the risk and the choice; who designs gets what to change, where and why; who builds gets values, states and criteria. The reader changes order, length and words, never a finding or its level.
-- **Deep by default.** Unless the user wants it quick or normal, cover every case, state, source and check that what was asked for touches. Depth adds no result nobody asked for.
-- **As long as the job needs.** A question gets an answer, a quick look a short list. The template is for a report that is asked for or that several people work from; leave out its empty parts, the request repeated and the work done.
-- **Always in:** the evidence, a risk to safety, privacy or money, a contradiction, what could not be judged. Nothing wrong: say so plainly; an optional check does not hold up a yes.
-- Close with one next step in one line, as a sentence the user can send back; none for a bare result, never a list or a skill name.
+- **Conclusion first**, then evidence, what is to be decided and by whom, next step; in the user's language and form. Who decides gets verdict, risk and choice; who designs what, where and why; who builds values, states and criteria. The reader changes order, length and words, never a finding or its level.
+- **Depth fits the job** unless the user names one: quick for one element that is quickly undone; standard for one ordinary result; deep, with every case, state, source and check it touches, where an error can harm people, rights, privacy, money or data, for many linked screens, roles or markets, and before a release or handover. A risk found on the way raises its part.
+- **No longer than needed,** and nothing nobody asked for. The template is for a report that is asked for or shared, without empty parts or the work done.
+- **Always in:** evidence, a risk to safety, privacy or money, a contradiction, what could not be judged. Nothing wrong: say so plainly; an optional check holds up no yes.
+- Close with one next step, one line the user can send back, without a skill name; none for a bare result.
 
 ## Principles
 - How far to go, ways to find cases, the statuses, reading a Figma file, the workbook: `references/finding-cases.md`. What only happens on phones or in browsers: `references/platforms.md`.

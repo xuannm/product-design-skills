@@ -1,6 +1,6 @@
 # A review that goes deep
 
-For every review, unless the user asks for a quick or a normal one. A quick review stays quick: it takes only part 2, and part 3 for its critical findings.
+For a deep review: asked for, or called for by risk, size or a release (the table of depths in the skill). A quick or standard one opens this page only for the part its step names: 2 for what counts as evidence, 3 for critical findings, 7 for an earlier review.
 
 **Order:** frame → separate looks → evidence → refute → causes → solution → what first → last time → report. None of these is left out in a deep review; one that has no result gets one line that says so.
 

@@ -7,7 +7,7 @@ Read this when two or more skills still fit after you have read their descriptio
 ## Rules for a pair
 - One skill owns the request: the one whose result the user asked for. Another skill supports it only when the result would be wrong or incomplete without it.
 - Two skills run together only when the user asked for two results, or when one needs the output of the other.
-- Follow a "use Y instead" in a description once. If Y points back, stay with the skill you had and go on.
+- Follow the skill that a description names after "Not for" once. If Y points back, stay with the skill you had and go on.
 
 ## The same words, other material
 "Check this", "is this okay?", "what did we miss?" and "improve this" take their meaning from what comes with them. A named aspect ("the wording", "the contrast") goes before this table. Open the material first; what cannot be opened here is missing, whatever its name promises.

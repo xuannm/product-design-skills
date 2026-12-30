@@ -211,6 +211,11 @@ fault("a step uses a companion skill that the field leaves out", "used by a step
 fault("a companion skill named only as its own stand-in does not count", "used by a step, but not listed", one=far("None. Without them: `xnm-far` by hand"), skill=FARSKILL, **args)
 fault("nothing says what happens without it", "does not say what is done without them", one=far("`xnm-far` in S2"), skill=FARSKILL, **args)
 fault("SKILL.md does not say what is left out", "no row of the table in SKILL.md", one=far(GOOD), skill=SKILL, **args)
+PAGE = "plugins/process/xnm-one/skills/xnm-flows/references/without-far.md"
+found = problems(one=far(GOOD), skill=SKILL + "\nRead `references/without-far.md` when it is missing.\n", more={PAGE: FARSKILL[len(SKILL):]}, **args)
+case("the table may stand on a page references/without-*.md that SKILL.md names", found == [], found)
+found = problems(one=far(GOOD), skill=SKILL, more={PAGE: FARSKILL[len(SKILL):]}, **args)
+case("a page that SKILL.md does not name does not count", len(found) == 1 and "no row of the table" in found[0], found)
 fault("the field lists a companion skill that no step uses", "no step uses it", count=2, one=far("`xnm-far` in S2, `xnm-runs` in S3. Without them: by hand"), skill=FARSKILL, **args)
 
 print("%d tests: %s" % (len(results), "ALL PASSED" if all(results) else "%d FAILURES" % results.count(False)))

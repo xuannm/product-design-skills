@@ -4,7 +4,7 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 
 - `xnm-accessibility-review`: Accessibility review of an app or web design, or of a live page, against WCAG 2.2 level A and AA. Not: `xnm-mobile-app-audit`, `xnm-web-audit`, `xnm-browser-check`
 - `xnm-ai-experience-review`: Review the experience of an AI feature in an app or web product. Not: `xnm-writing-review`
-- `xnm-browser-check`: Open a prototype or web page in a real browser: take pictures at several sizes, click through its flows, and measure cut text, overlaps …. Not: `xnm-visual-design-review`, `xnm-accessibility-review`, `xnm-ui-pixel-qa`, `xnm-prototype-test-readiness`, `xnm-figma-to-prototype`, `xnm-design-build-parity`
+- `xnm-browser-check`: Open a prototype or web page in a real browser: pictures at several sizes, a click through its flows, and measured cut text, overlaps …. Not: `xnm-visual-design-review`, `xnm-accessibility-review`, `xnm-ui-pixel-qa`, `xnm-prototype-test-readiness`, `xnm-figma-to-prototype`, `xnm-design-build-parity`
 - `xnm-conversion-review`: Review a landing page, sign-up, pricing page or checkout for what keeps visitors from completing its action; every fix is a hypothesis to test. Not: `xnm-persuasive-design-review`, `xnm-ab-test-plan`
 - `xnm-design-build-parity`: Compare the real build with the approved design: differences marked on the picture, defect list or workbook, retest of a new build, states nobody …. Not: `xnm-ui-pixel-qa`, `xnm-design-system-lint`, `xnm-design-change-log`
 - `xnm-design-critique-session`: Facilitate a design critique, as a meeting or in writing without one. Not: `xnm-heuristic-evaluation`, `xnm-visual-design-review`, `xnm-workshop-plan`
@@ -21,7 +21,7 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 - `xnm-search-ux-review`: Design or review the search of an app or site: field, suggestions, Enter and Escape, scope, filters, names without accents, codes, results, nothing found …. Not: `xnm-information-architecture`, `xnm-data-visualization-design`, `xnm-navigation-review`
 - `xnm-social-content-review`: Review an organisation's social media presence and posts as part of the customer experience. Not: `xnm-ux-writing`
 - `xnm-ui-pixel-qa`: Geometry inspection of screens in Figma. Not: `xnm-design-system-lint`, `xnm-visual-design-review`, `xnm-design-build-parity`
-- `xnm-visual-design-review`: Judge how a screen looks and reads: hierarchy, contrast, balance, scale, grouping, whether it could be anybody's; with marks on the picture, points, and …. Not: `xnm-design-system-lint`, `xnm-ui-pixel-qa`, `xnm-accessibility-review`, `xnm-heuristic-evaluation`, `xnm-visual-hierarchy-design`, `xnm-art-direction`
+- `xnm-visual-design-review`: Judge how a screen looks and reads: hierarchy, contrast, balance, scale, grouping, whether it could be anybody's; with marks on the picture, and two …. Not: `xnm-design-system-lint`, `xnm-ui-pixel-qa`, `xnm-accessibility-review`, `xnm-heuristic-evaluation`, `xnm-visual-hierarchy-design`, `xnm-art-direction`
 - `xnm-web-audit`: Checklist audit of a website or web app from Figma or a live URL. Not: `xnm-mobile-app-audit`, `xnm-heuristic-evaluation`, `xnm-accessibility-review`, `xnm-form-design`
 - `xnm-young-users-review`: Review a design used by children or teenagers. Not: `xnm-usability-test-plan`
 

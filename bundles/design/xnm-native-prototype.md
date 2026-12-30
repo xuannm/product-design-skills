@@ -1,6 +1,6 @@
 # xnm-native-prototype
 
-> Write a prototype as a real Android app (Kotlin, Compose) or iPhone app (Swift, SwiftUI) with simulated data, from an agreed flow, screens or an HTML prototype, and bring it onto a phone. Use when a test needs what only a native app gives: the platform's own controls, gestures, keyboard, screen reader, haptics or sensors. Not for a prototype in the browser (use xnm-figma-to-prototype), putting an HTML prototype on phones (use xnm-prototype-device-packaging) or code for a release.
+> Write a prototype as a real Android app (Kotlin, Compose) or iPhone app (Swift, SwiftUI) with simulated data, from an agreed flow, screens or an HTML prototype, and bring it onto a phone. Use when a test needs what only a native app gives: the platform's own controls, gestures, keyboard, screen reader, haptics or sensors. Not for a prototype in the browser (xnm-figma-to-prototype), putting an HTML prototype on phones (xnm-prototype-device-packaging) or code for a release.
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
