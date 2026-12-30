@@ -310,10 +310,10 @@ Up to 5 phone screens or 2 wide ones stand in a row. A longer path goes on in a 
 - **Horizontal** for screens side by side. A diagram of boxes and decisions without screens stays upright: `xnm-interaction-flow-design`.
 - **Colour means one thing:** blue what the person does, dark dashed what the system does, dark solid another way, red dashed what goes wrong. The line and the letter A or E say the same without colour. A key stands beside the main path.
 - **No arrow back across the page.** "Back to step 2" stands under the last screen of the branch.
-- **Screens stand once** as components or as the frames of the design; the pages show copies. On a wide screen where only a part changes, showing that part beside the whole is enough.
+- **Screens stand once** as components or as the frames of the design; the pages show copies. **Every screen is shown whole,** with its bars and what lies behind. A dialog or a card stands at its place and in its size on the screen it covers; never the dialog alone. If its words get too small, it stands a second time, larger, beside the whole.
 
 ## Several displays or devices at once
-A phone and a door display, a till and a card reader, a watch and a phone: give the use case `lanes` (one for each display, one with `"words": true` for sound or voice) and `moments` as columns, at most 4, 3 of them in a row. Read downwards it says what everything shows at the same moment; read across, what changes. Branches are then cards in words: what every display does.
+A phone and a door display, a till and a card reader, a watch and a phone: give the use case `lanes` (one for each display, one with `"words": true` for sound or voice) and `moments` as columns, at most 4, 3 of them in a row; 2 in a row when a display is more than twice as wide as high, so that the whole display can still be read. The displays keep their own proportions; the script reports a screen that is only a part of one. Read downwards it says what everything shows at the same moment; read across, what changes. Branches are then cards in words: what every display does.
 
 ## History that writes itself
 1. Raise `version` and `date` in the file, change the content, add the reason under `why`.
@@ -358,12 +358,12 @@ python scripts/flows.py build flows.json --out parts/
 | `states` | rows of four: screen, when, what it shows, what follows |
 | `lanes`, `moments` | in place of `main`, for several displays; branches then have `shows` in words |
 
-Parts of a sketch (`k`): `bar`, `head`, `text`, `value`, `field`, `button` (`kind`: main, second, off, busy, bad, link), `rows`, `chips`, `pic`, `done`, `note` (`tone`: good, bad), `side`, `push`, `sheet`. In a sketch `tap` is the text of the part.
+Parts of a sketch (`k`): `bar`, `head`, `text`, `value`, `field`, `button` (`kind`: main, second, off, busy, bad, link), `rows`, `chips`, `pic`, `done`, `note` (`tone`: good, bad), `side`, `push`, `sheet`. For a whole wide screen: `map` (fills it; `route`, `mark`), `strip` (a bar over the full width, `at`: top, bottom), `card` (a panel over the rest, `at`: left, middle, right; `w` as a share of the width). In a sketch `tap` is the text of the part.
 
 Rules, data, rights, criteria, object states, open questions, screen IDs and other ways out: the fields in `flow-specs.md`.
 
 ## Sources
-Arrows that start at the hotspot, and showing only the changed part on large screens: [NN/g, Wireflows](https://www.nngroup.com/articles/wireflows/), which also says that they suit screens that change, less a site of many static pages. A main path of 3 to 9 steps, and taking complex parts out into use cases of their own: [A. Cockburn, Writing Effective Use Cases, draft](https://kurzy.kpi.fei.tuke.sk/zsi/resources/CockburnBookDraft.pdf). Working in parts that are each of value: [I. Jacobson and others, Use-Case 2.0](https://queue.acm.org/detail.cfm?id=2912151). The order of the pages in a PDF: [an answer in the Figma forum](https://forum.figma.com/ask-the-community-7/figma-project-export-pdf-page-order-issue-16242), not the manual, so look at the result. The other numbers here (width of page and size of letters, words, screens in a row, 6 screens, 12 use cases) are our own judgement.
+Arrows that start at the hotspot: [NN/g, Wireflows](https://www.nngroup.com/articles/wireflows/). It allows to show only the changed part of a large screen; here the whole stays, because who builds it must see where the part stands. It also says that wireflows suit screens that change, less a site of many static pages. A main path of 3 to 9 steps, and taking complex parts out into use cases of their own: [A. Cockburn, Writing Effective Use Cases, draft](https://kurzy.kpi.fei.tuke.sk/zsi/resources/CockburnBookDraft.pdf). Working in parts that are each of value: [I. Jacobson and others, Use-Case 2.0](https://queue.acm.org/detail.cfm?id=2912151). The order of the pages in a PDF: [an answer in the Figma forum](https://forum.figma.com/ask-the-community-7/figma-project-export-pdf-page-order-issue-16242), not the manual, so look at the result. The other numbers here (width of page and size of letters, words, screens in a row, 6 screens, 12 use cases) are our own judgement.
 
 ---
 
@@ -1086,6 +1086,11 @@ function parts(f, list, dark) { const K = dark ? {t: 'paper', s: 'darksoft', l: 
     else if (k === 'side') { const r = A(f, 'H', {n: 'Side by side', g: p.g || 32, grow: 1, tall: p.tall}); p.items.forEach(x => { const v = A(r, 'V', {n: 'Part', g: 14, grow: 1}); parts(v, x, dark); }); }
     else if (k === 'push') { const s = A(f, 'V', {n: 'Room'}); s.layoutSizingHorizontal = 'FILL'; s.layoutSizingVertical = 'FILL'; }
     else if (k === 'sheet') { const v = figma.createRectangle(); v.name = 'Dimmed'; f.appendChild(v); v.layoutPositioning = 'ABSOLUTE'; v.resize(f.width, f.height); v.x = v.y = 0; v.fills = [C('ink')]; v.opacity = .5; const b = A(f, 'V', {n: p.t || 'Sheet', g: 14, p: 24, f: dark ? 'darkcard' : 'paper'}); b.layoutPositioning = 'ABSOLUTE'; b.resize(f.width, 100); b.layoutSizingHorizontal = 'FIXED'; b.layoutSizingVertical = 'HUG'; b.topLeftRadius = b.topRightRadius = 24; parts(b, p.items, dark); b.x = 0; b.y = f.height - b.height; b.constraints = {horizontal: 'STRETCH', vertical: 'MAX'}; }
+    else if (k === 'map') { const w = f.width, h = f.height, at = l => 'M' + l.map(([x, y]) => (x * w).toFixed(1) + ' ' + (y * h).toFixed(1)).join('L'), lay = (l, c, n, sw) => { const v = svg(f, l.map(z => '<path d="' + at(z) + '"/>').join(''), w, h, c, n, undefined, undefined, sw); v.layoutPositioning = 'ABSOLUTE'; v.x = v.y = 0; return v; };
+      lay([[[0, .3], [.35, .42], [1, .2]], [[0, .82], [.4, .7], [1, .78]], [[.12, 0], [.2, 1]], [[.45, 0], [.4, 1]], [[.72, 0], [.8, 1]]], K.l, 'Streets', 5).opacity = .55; if (p.route !== false) lay([[[.18, .8], [.24, .38], [.35, .42], [.43, .39], [.45, .12]]], K.u, 'Route', 7);
+      const dot = (x, y, s, i, c, d) => { const b = A(f, 'H', {n: d, w: s, h: s, r: s / 2, f: c, main: 'CENTER', mid: 1}); b.layoutPositioning = 'ABSOLUTE'; b.x = x * w - s / 2; b.y = y * h - s / 2; if (i) icon(b, i, s * .6, K.on); }; dot(.18, .8, 20, null, K.t, 'Position'); if (p.mark) dot(.35, .42, 34, p.mark, K.u, 'Mark'); }
+    else if (k === 'strip') { const low = p.at === 'bottom', h = low ? 38 : 30, b = A(f, 'H', {n: low ? 'Bottom strip' : 'Top strip', px: 24, w: f.width, h, f: K.c, mid: 1, main: 'SPACE_BETWEEN'}); b.layoutPositioning = 'ABSOLUTE'; b.x = 0; b.y = low ? f.height - h : 0; p.items.forEach((x, i) => U(b, x, 14, p.on === i, p.on === i ? K.u : K.t, {hug: 1})); if (low) f.paddingBottom = Math.max(f.paddingBottom, h + 10); else f.paddingTop = Math.max(f.paddingTop, h + 10); }
+    else if (k === 'card') { const b = A(f, 'V', {n: p.t || 'Card', g: 10, p: 12, r: 16, f: dark ? 'dark' : 'paper', s: K.l, w: f.width * (p.w || .5)}); b.layoutPositioning = 'ABSOLUTE'; parts(b, p.items, dark); b.x = p.at === 'left' ? 16 : p.at === 'middle' ? (f.width - b.width) / 2 : f.width - b.width - 16; b.y = f.paddingTop; if (b.y + b.height > f.height - f.paddingBottom + 2) over.push(f.name + ': the card is higher than the room between the strips'); }
   } }
 const made = [], section = (n, x, y) => { const s = figma.createSection(); s.name = n; shelf.appendChild(s); s.x = x; s.y = y; return s; };
 const pill = (p, s, f, c, o = {}) => { const b = A(p, 'H', Object.assign({n: s, px: 12, py: 4, r: 40, f, mid: 1, g: 8}, o)); if (o.icon) icon(b, o.icon, o.is || 28, c); T(b, s, o.role || 'pmark', {c, hug: 1}); return b; };
@@ -1133,10 +1138,11 @@ const KIND = {
       const last = e.steps[n - 1].node, t = A(f, 'H', {n: e.no ? 'To page ' + e.no : 'Then: ' + e.then, g: 8, mid: 1, x: last.x, y: last.y + last.height + 12, w: wide - 56}); icon(t, e.to === 'end' ? 'yes' : e.back ? 'left' : 'next', 20, col); T(t, e.then, 'pstrong', {c: col}); end = Math.max(end, t.y + t.height + 16); }
     for (const [, b] of box) { b.resize(b.width, end - y); } return end; },
   // several displays: rows are displays, columns are moments
-  async lanes(f, q, y) { const n = q.moments.length, gap = 72, w = (1776 - gap * (Math.max(n, 3) - 1)) / Math.max(n, 3), at = i => 72 + i * (w + gap), top = q.moments.map((m, i) => { const h = A(f, 'V', {n: 'Moment ' + m.no, g: 4, x: at(i), y, w}), r = A(h, 'H', {n: 'Number', g: 10, mid: 1, grow: 1}); pill(r, String(m.no), 'action', 'paper'); T(r, m.name, 'pstrong', {hug: 1}); if (m.rules) pill(r, m.rules.join(', '), 'paper', 'ink', {n: W.rule, s: 'soft', role: 'pnote', py: 1, px: 10}); T(h, m.event, 'pnote', {c: 'soft'}); return h; }); y = Math.max(...top.map(h => h.y + h.height)) + 16;
+  async lanes(f, q, y) { const n = q.moments.length, gap = 72, cols = Math.max(n, q.cols || 3), w = (1776 - gap * (cols - 1)) / cols, at = i => 72 + i * (w + gap), top = q.moments.map((m, i) => { const h = A(f, 'V', {n: 'Moment ' + m.no, g: 4, x: at(i), y, w}), r = A(h, 'H', {n: 'Number', g: 10, mid: 1, grow: 1}); pill(r, String(m.no), 'action', 'paper'); T(r, m.name, 'pstrong', {hug: 1}); if (m.rules) pill(r, m.rules.join(', '), 'paper', 'ink', {n: W.rule, s: 'soft', role: 'pnote', py: 1, px: 10}); T(h, m.event, 'pnote', {c: 'soft'}); return h; }); y = Math.max(...top.map(h => h.y + h.height)) + 16;
     for (const l of q.lanes) { T(f, l.name, 'pmark', {x: 72, y, w: 900, c: 'soft'}); const h = l.words ? 0 : Math.min(l.h * w / l.w, 400), lw = l.words ? w : l.w * h / l.h; let end = h; for (let i = 0; i < n; i++) { const m = q.moments[i], v = (m.shows || {})[l.name]; if (l.words || !v) { const b = A(f, 'V', {n: l.name + ' ' + m.no, p: 12, r: 12, main: 'CENTER', s: 'line', d: !l.words, f: l.words ? 'ground' : null, x: at(i), y: y + 26, w: lw}); T(b, v || (l.words ? '–' : W.nothing), l.words ? 'pbody' : 'pnote', {c: v ? 'ink' : 'soft'}); if (h) { b.resize(lw, h); b.layoutSizingVertical = 'FIXED'; } end = Math.max(end, b.height); }
-        else { m.got = m.got || {}; m.got[l.name] = await screen(f, v, at(i), y + 26, lw); const s = D.screens[v], t = T(f, s.id + (s.tag ? ' · ' + W[s.tag] : ''), 'pnote', {c: 'soft', x: 0, y}); t.x = Math.max(at(i) + lw - t.width, i ? at(i) : 72 + 240); } } y += 44 + end; }
-    for (let i = 0; i < n - 1; i++) { const m = q.moments[i], s = m.got && m.got[m.lane]; if (m.tap && s) { const r = spot(f, s, m.tap, q.name + ' ' + m.no); if (r) { ring(f, r, 'action', 'Used: ' + m.tap); const ex = at(i + 1) - 6, ry = r.y + r.h / 2, right = s.x + s.width; if (r.x + r.w > right - 90) Arrow(f, [[r.x + r.w + 6, ry], [ex, ry]], 'action', 'Arrow ' + m.no, {dot: 1}); else { const yl = s.y + s.height + 9, xm = right + (ex - right) / 2; Arrow(f, [[r.x + r.w / 2, r.y + r.h + 6], [r.x + r.w / 2, yl], [xm, yl], [xm, ry], [ex, ry]], 'action', 'Arrow ' + m.no, {dot: 1}); } } } else { const h = top[i]; Arrow(f, [[at(i + 1) - 62, h.y + 16], [at(i + 1) - 8, h.y + 16]], 'ink', 'Arrow ' + m.no, {}); } } return y - 18; },
+        else { m.got = m.got || {}; const got = m.got[l.name] = await screen(f, v, at(i), y + 26, lw), s = D.screens[v]; if (Math.abs(got.height - h) > h * .03) over.push(q.name + ' ' + m.no + ': "' + s.name + '" has other proportions than ' + l.name + '. Show the whole screen, not a part of it'); const t = T(f, s.id + (s.tag ? ' · ' + W[s.tag] : ''), 'pnote', {c: 'soft', x: 0, y}); t.x = Math.max(at(i) + lw - t.width, i ? at(i) : 72 + 240); } } y += 44 + end; }
+    for (let i = 0; i < n - 1; i++) { const m = q.moments[i], s = m.got && m.got[m.lane]; if (m.tap && s) { const r = spot(f, s, m.tap, q.name + ' ' + m.no); if (r) { ring(f, r, 'action', 'Used: ' + m.tap); const ex = at(i + 1) - 6, ry = r.y + r.h / 2, right = s.x + s.width; if (r.x + r.w > right - 90) Arrow(f, [[r.x + r.w + 6, ry], [ex, ry]], 'action', 'Arrow ' + m.no, {dot: 1}); else { const yl = s.y + s.height + 9, xm = right + (ex - right) / 2; Arrow(f, [[r.x + r.w / 2, r.y + r.h + 6], [r.x + r.w / 2, yl], [xm, yl], [xm, ry], [ex, ry]], 'action', 'Arrow ' + m.no, {dot: 1}); } } } else { const h = top[i]; Arrow(f, [[at(i + 1) - 62, h.y + 16], [at(i + 1) - 8, h.y + 16]], 'ink', 'Arrow ' + m.no, {}); } }
+    const z = q.moments[n - 1], s = z.on && z.tap && z.got && z.got[z.lane], r = s && spot(f, s, z.tap, q.name + ' ' + z.no); if (r) { ring(f, r, 'action', 'Used: ' + z.tap); const g = pill(f, '→ ' + z.on, 'action', 'paper', {x: 0, y: 0, role: 'pnote', px: 8, py: 1}); g.x = r.x + r.w / 2 - g.width / 2; g.y = r.y + r.h - 4; } return y - 18; },
   tables(f, q, y) { if (q.chart) y = chart(f, q.chart, y + 6); for (const t of q.tables) { if (t.title) { const h = T(f, t.title, 'phead', {x: 72, y, w: 1776}); y = h.y + h.height + 2; } const g = A(f, 'V', {n: t.title || 'Table', g: 0, x: 72, y, w: 1776});
       [t.head].concat(t.rows).forEach((r, j) => { const l = A(g, 'H', {n: j ? r[0] : 'Head', g: 32, py: j ? 9 : 6, grow: 1}); if (j) rule(l); r.forEach((c, z) => { const mark = j && !z && t.tags && t.tags[j - 1], p = mark ? A(l, 'V', {n: 'Cell', g: 4, w: t.ws[0]}) : l; T(p, c, j ? (z ? 'pbody' : 'pstrong') : 'pmark', t.ws[z] && !mark ? {w: t.ws[z], c: j ? 'ink' : 'soft'} : {c: j ? 'ink' : 'soft'}); if (mark) tag(p, mark); }); }); y = g.y + g.height + 28; } return y - 28; }
 };
@@ -1836,7 +1842,7 @@ def controls(ui):
         if p["k"] == "button" and p.get("kind", "main") not in ("busy", "off"):
             buttons.append((p["t"], p.get("kind", "main")))
         ways = ways or p["k"] in ("button", "rows", "chips", "field") or p["k"] == "bar" and bool(p.get("back"))
-        for part in ([p["items"]] if p["k"] == "sheet" else p["items"] if p["k"] == "side" else []):
+        for part in ([p["items"]] if p["k"] in ("sheet", "card") else p["items"] if p["k"] == "side" else []):
             b, more = controls(part)
             buttons, ways = buttons + b, ways or more
     return buttons, ways
@@ -2227,6 +2233,8 @@ def valid(d):
         need(s, "screen " + k, "name")
         if bool(s.get("node")) == bool(s.get("ui")):
             raise Wrong('screen %s: either "node" (the ID of a frame or component in the file) or "ui" (a sketch)' % k)
+        if s.get("ui") and all(p.get("k") == "card" for p in s["ui"]):
+            raise Wrong('screen %s: a card alone is a part of a screen. Draw what it stands on before it ("map", "strip" or other parts)' % k)
     marks = [s.get("id", k) for k, s in d["screens"].items()]
     if len(set(marks)) != len(marks):
         raise Wrong("every screen needs an id of its own")
@@ -2493,13 +2501,16 @@ def page_of(d, c):
         key += ([["ink", w["k_alt"], 0, 1]] if any(e["kind"] == "alt" for e in c["branches"]) else []) + ([["bad", w["k_error"], 1, 1]] if any(e["kind"] == "error" for e in c["branches"]) else [])
     out = [{"kind": "about", "goal": c["goal"], "notes": c.get("notes", []), "facts": [[w[k], c[k]] for k in ("actor", "trigger", "before", "result", "fail") if c.get(k)]}]
     whole = c["moments"] if lanes else c["main"]
-    for i, (a, b) in enumerate(runs(len(whole), 3 if lanes else per)):
+    broad = lanes and any(x.get("w", 0) > 2 * x.get("h", 1) for x in lanes)              # very wide displays: two moments in a row, or nothing on them can be read
+    for i, (a, b) in enumerate([(n, min(n + 2, len(whole))) for n in range(0, len(whole), 2)] if broad else runs(len(whole), 3 if lanes else per)):
         some = [dict(m, no=str(a + k + 1), rules=at.get(str(a + k + 1))) for k, m in enumerate(whole[a:b])]
+        if broad and b < len(whole):
+            some[-1]["on"] = str(b + 1)
         for k, m in enumerate([] if lanes else some):
             go = [{"id": e["id"], "kind": e["kind"], "tap": e.get("tap")} for e in c["branches"] if e["from"] == a + k + 1] if k or not i else []       # a screen shown twice names its branches once
             if go:
                 m["go"] = go
-        out.append(dict({"kind": "lanes" if lanes else "path", "name": c["id"], "lanes" if lanes else "steps": lanes or some}, **({"moments": some} if lanes else {}), **({} if i else {"title": w["proves"], "key": key})))
+        out.append(dict({"kind": "lanes" if lanes else "path", "name": c["id"], "lanes" if lanes else "steps": lanes or some}, **({"moments": some, "cols": 2 if broad else 3} if lanes else {}), **({} if i else {"title": w["proves"], "key": key})))
     if not lanes and c["branches"]:
         groups, room = [[]], few
         for e in c["branches"]:

@@ -71,7 +71,7 @@ def controls(ui):
         if p["k"] == "button" and p.get("kind", "main") not in ("busy", "off"):
             buttons.append((p["t"], p.get("kind", "main")))
         ways = ways or p["k"] in ("button", "rows", "chips", "field") or p["k"] == "bar" and bool(p.get("back"))
-        for part in ([p["items"]] if p["k"] == "sheet" else p["items"] if p["k"] == "side" else []):
+        for part in ([p["items"]] if p["k"] in ("sheet", "card") else p["items"] if p["k"] == "side" else []):
             b, more = controls(part)
             buttons, ways = buttons + b, ways or more
     return buttons, ways

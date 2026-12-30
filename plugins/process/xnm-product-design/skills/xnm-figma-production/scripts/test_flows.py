@@ -167,6 +167,20 @@ class Flows(unittest.TestCase):
             self.assertNotIn("<f>", first)
             self.assertEqual((run("trace", f, "BR-01").returncode, run("trace", f, "BR-99").returncode, run("handover", f).returncode, run("compare", f, f).returncode, run("compare", f).returncode), (0, 2, 1, 0, 2))
 
+    def test_wide_displays_stay_whole(self):
+        def wide(d):
+            c = next(c for c in d["cases"] if c.get("lanes"))
+            for x in c["lanes"]:
+                if not x.get("words"):
+                    x.update(w=1920, h=720)
+        d = flows.ready(flows.valid(changed(wide)))
+        rows = [b for p in d["pages"] for b in p.get("blocks", []) if b["kind"] == "lanes"]
+        self.assertTrue(rows and all(b["cols"] == 2 and len(b["moments"]) <= 2 for b in rows))
+        self.assertEqual([m["no"] for b in rows for m in b["moments"]], [str(i + 1) for i in range(sum(len(b["moments"]) for b in rows))])
+        key = next(k for k, s in GOOD["screens"].items() if s.get("ui"))
+        with self.assertRaises(flows.Wrong):
+            flows.valid(changed(lambda d: d["screens"][key].update(ui=[{"k": "card", "items": [{"k": "head", "t": "Stop?"}]}])))
+
     def test_call(self):
         with tempfile.TemporaryDirectory() as t:
             f, run = pathlib.Path(t) / "s.json", lambda *a: subprocess.run([sys.executable, str(HERE / "flows.py"), *map(str, a)], capture_output=True, text=True, encoding="utf-8")
