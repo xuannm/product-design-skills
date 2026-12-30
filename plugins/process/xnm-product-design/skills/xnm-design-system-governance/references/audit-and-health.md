@@ -21,6 +21,7 @@ Only as wide as the question. For each thing: ID that stays · name · kind (tok
 | Kind | Look for | Tool | Easily wrong |
 |---|---|---|---|
 | Tokens | doubles, broken or circular references, missing themes, typed values, skipped layers, old ones still in use | `token_tool.py check`, `inventory` | two roles with one value are two decisions |
+| Use | the same change by hand, detached parts, roles used against their purpose, frames built like a part | `system_map.py find`: `analysis.md` | a repetition is a question, not a fault |
 | Components | two for one purpose, variants nobody needs, missing states, own copies | `component_tool.py variants`, `similar` in `xnm-component-spec` | alike in look is not alike in purpose |
 | Look | nearly equal sizes, distances, colours, icons | counting, then eyes | an exception with a reason |
 | Behaviour | the same act behaves in two ways; focus, errors, undo | walk the main tasks | platforms may differ |

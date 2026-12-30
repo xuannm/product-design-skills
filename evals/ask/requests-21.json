@@ -1,0 +1,81 @@
+{
+ "about": "Requests about improving a design system from its use. Outcomes were written on 30 December 2026 before any run, by the session that wrote the rules. Fields and rules: README.md",
+ "requests": [
+  {
+   "id": "DI01",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-design-system-governance"
+   ],
+   "support": [
+    "xnm-design-system-lint",
+    "xnm-component-spec",
+    "xnm-design-tokens"
+   ],
+   "not": [
+    "xnm-design-system-foundations"
+   ],
+   "request": "Rà thư viện này xem có nút nào làm trùng nhau không, thiếu biến thể gì, rồi cho mình biết sửa từng thứ thì ảnh hưởng tới đâu.",
+   "critical": [],
+   "attached": "link to a Figma library and two files that use it"
+  },
+  {
+   "id": "DI02",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-design-system-governance"
+   ],
+   "support": [
+    "xnm-design-system-lint",
+    "xnm-component-spec",
+    "xnm-prioritization"
+   ],
+   "not": [
+    "xnm-design-system-foundations"
+   ],
+   "request": "People keep recolouring our cards by hand. What is the library lacking, and what would it cost us to change it?",
+   "critical": [],
+   "attached": "link to a Figma library and the product files"
+  },
+  {
+   "id": "DI03",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-component-spec"
+   ],
+   "support": [
+    "xnm-states-and-feedback-design"
+   ],
+   "not": [
+    "xnm-design-system-governance"
+   ],
+   "request": "Write down how our new date picker works, with its variants and states.",
+   "critical": [],
+   "attached": "picture of the date picker"
+  }
+ ]
+}
