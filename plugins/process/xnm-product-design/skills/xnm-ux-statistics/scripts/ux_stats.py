@@ -4,6 +4,7 @@
   python ux_stats.py rate 8 10                                  share with its interval (adjusted Wald)
   python ux_stats.py compare-rates 11 12 5 10                   two groups of different people (N-1 test, or Fisher; Agresti-Caffo interval)
   python ux_stats.py paired-rates 9 2 20                        same people on both: only A worked 9, only B worked 2, of 20 people (McNemar, exact)
+  python ux_stats.py agreement 18 3 2 40                        two people, one code: both gave it 18, only the first 3, only the second 2, neither 40 (Cohen's kappa)
   python ux_stats.py mean "72.5 80 65"  [--times]               mean with its t interval; --times: geometric mean, for task times
   python ux_stats.py compare-means "41 38 55" "30 29 44" [--times] [--paired]     Welch, or paired t
   python ux_stats.py size-rate --margin 5 [--share 50] [--population 640] [--answer 22]      people needed for a margin, in points
@@ -111,6 +112,18 @@ def paired_rates(only_a, only_b, n):
     k = only_a + only_b
     p = min(1.0, 2 * sum(math.comb(k, i) for i in range(min(only_a, only_b) + 1)) / 2 ** k) if k else 1.0
     return {"method": "McNemar, exact", "only_1": only_a, "only_2": only_b, "same_on_both": n - k, "difference": (only_a - only_b) / n, "p": p}
+
+
+def agreement(both, only_first, only_second, neither):
+    """Two people, one code: per cent agreement and Cohen's kappa from the four counts."""
+    cells = (both, only_first, only_second, neither)
+    n = sum(cells)
+    if min(cells) < 0 or n == 0:
+        raise Bad("four counts of units are needed, none below 0 and not all 0")
+    first, second = both + only_first, both + only_second
+    chance = (first * second + (n - first) * (n - second)) / n ** 2
+    seen = (both + neither) / n
+    return {"units": n, "share_agreed": seen, "share_by_chance": chance, "kappa": None if chance == 1 else (seen - chance) / (1 - chance)}
 
 
 def usable(values, times=False, least=2):
@@ -255,7 +268,7 @@ def read(text):
         raise Bad("not a number: %s" % str(e).split(": ")[-1])
 
 
-POINTS = {"share", "share_1", "share_2"}
+POINTS = {"share_agreed", "share_by_chance", "share", "share_1", "share_2"}
 
 
 def show(kind, r, confidence):
@@ -279,6 +292,10 @@ def show(kind, r, confidence):
         lines.append("At this level a difference is %s." % ("shown; whether it matters is another question" if r["p"] < level else "not shown. That is not the same as no difference"))
     if kind.startswith("size"):
         lines.append("Holds only for the assumptions given. Add those who will drop out or whose data cannot be used.")
+    elif kind == "agreement":
+        if r["kappa"] is None:
+            lines.append("No kappa: both gave the code to every unit, or to none, so there is nothing to tell apart.")
+        lines.append("One code only; show the four counts with it. Agreement does not show that the reading is right.")
     elif kind == "rate":
         lines.append("The interval covers chance alone, not who was left out or did not answer.")
     return "\n".join(lines)
@@ -298,6 +315,7 @@ def main(argv=None):
     add("rate", "x", "n")
     add("compare-rates", "x1", "n1", "x2", "n2")
     add("paired-rates", "only_a", "only_b", "n")
+    add("agreement", "both", "only_first", "only_second", "neither")
     add("mean", "values", type=str).add_argument("--times", action="store_true")
     p = add("compare-means", "a", "b", type=str)
     p.add_argument("--times", action="store_true")
@@ -322,7 +340,8 @@ def main(argv=None):
             raise Bad("the confidence has to lie between 50 and 100 per cent")
         c = a.confidence
         r = {"rate": lambda: rate(a.x, a.n, c), "compare-rates": lambda: compare_rates(a.x1, a.n1, a.x2, a.n2, c),
-             "paired-rates": lambda: paired_rates(a.only_a, a.only_b, a.n), "mean": lambda: average(read(a.values), c, a.times),
+             "paired-rates": lambda: paired_rates(a.only_a, a.only_b, a.n),
+             "agreement": lambda: agreement(a.both, a.only_first, a.only_second, a.neither), "mean": lambda: average(read(a.values), c, a.times),
              "compare-means": lambda: compare_means(read(a.a), read(a.b), c, a.times, a.paired),
              "size-rate": lambda: size_rate(a.margin, a.share, a.population, a.answer, c),
              "size-compare-rates": lambda: size_compare_rates(a.p1, a.p2, a.power, c), "size-mean": lambda: size_mean(a.sd, a.margin, c),

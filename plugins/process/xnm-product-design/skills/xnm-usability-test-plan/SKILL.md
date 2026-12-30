@@ -1,6 +1,6 @@
 ---
 name: xnm-usability-test-plan
-description: "Plan and analyse a usability test with real participants, either qualitative (find problems) or quantitative (measure against targets). Use when a design, prototype or product exists to test. Not for needs with no design (use xnm-user-interviews), live variants at scale (use xnm-ab-test-plan), a category structure (use xnm-tree-testing) expert inspection (use xnm-cognitive-walkthrough-goms or xnm-heuristic-evaluation) or checking that the prototype is ready (use xnm-prototype-test-readiness)."
+description: "Plan and analyse a usability test with real participants, either qualitative (find problems) or quantitative (measure against targets), or a first-click test. Use when a design, prototype or product exists to test. Not for needs with no design (use xnm-user-interviews), live variants at scale (use xnm-ab-test-plan), a category structure (use xnm-tree-testing) expert inspection (use xnm-cognitive-walkthrough-goms or xnm-heuristic-evaluation) or checking that the prototype is ready (use xnm-prototype-test-readiness)."
 ---
 
 # Usability Test Plan
@@ -37,7 +37,7 @@ The two modes answer different questions and cannot share a sample size, a proto
 
 If the request mixes the two ("test with five users and tell me the success rate"), explain the conflict and offer the mode that fits the decision. Five people can show that a problem exists; they cannot show how common it is.
 
-Whether an idea is understood and matters, and how to compare concepts fairly: `concept-test.md` in the references of `xnm-discovery-plan`. Getting through a prototype does not show that anybody wants it. Other methods for other questions: first-click test or `xnm-tree-testing` for findability before visual design is final; an unmoderated remote test for scale in real conditions (quantitative mode); `xnm-ab-test-plan` for live variants.
+Whether an idea is understood and matters, and how to compare concepts fairly: `concept-test.md` in the references of `xnm-discovery-plan`. Getting through a prototype does not show that anybody wants it. Other methods for other questions: whether people start in the right place on a screen, a first-click test: `references/first-click.md`; whether they find it in the structure, `xnm-tree-testing`; an unmoderated remote test for scale in real conditions (quantitative mode); `xnm-ab-test-plan` for live variants.
 
 ## Step 2: Replace the goal with research questions
 A test cannot prove that a design is good; it can answer questions about it. A goal such as "prove that it is intuitive", "validate the design" or "show that users like it" is never carried into the plan, not even reworded as one general aim ("find where people struggle"). Do this before writing any task:

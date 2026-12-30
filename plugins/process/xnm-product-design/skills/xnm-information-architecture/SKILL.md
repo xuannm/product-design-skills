@@ -35,7 +35,7 @@ This skill carries no industry knowledge. Read the industry or topic from the re
 10. **Navigation model.** Read `references/navigation-models.md`. Decide which part of the structure is shown where: global, local, contextual links, breadcrumbs, footer.
 11. **Cross-links** for items that belong in two places: one home, links from the others.
 12. **Restructuring an existing product:** read `references/restructuring.md` and deliver the migration map.
-13. **Test plan.** `xnm-tree-testing` for hierarchy and labels, with the tasks on which the structures differed; first-click or usability tests on the navigation design.
+13. **Test plan.** `xnm-tree-testing` for hierarchy and labels, with the tasks on which the structures differed; a first-click test (`first-click.md` in the references of `xnm-usability-test-plan`) or a usability test on the navigation design.
 
 ## Check the structure by calculation
 Where code can run, put the sitemap into a text file (one item per line, indented) or a CSV (`id,label,parent`) and run `python scripts/ia_check.py sitemap.txt [tasks.txt]`. It prints depth, items per level and per group, duplicate and near-duplicate labels, groups with one child, items without a parent, and the depth of each top task. Numbers only, no verdict. Copy its "Not checked" lines into the report.

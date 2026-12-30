@@ -45,6 +45,11 @@ near("z", r["z"], 2.255, .001), near("p", r["p"], .0241, .0001), near("low", r["
 check("nobody expected in a cell: Fisher", u.compare_rates(0, 5, 1, 40)["method"].startswith("Fisher"))
 check("all succeeded in both groups", u.compare_rates(5, 5, 6, 6)["p"] == 1)
 near("McNemar, 9 against 2", u.paired_rates(9, 2, 20)["p"], 2 * (1 + 11 + 55) / 2048, 1e-12)
+r = u.agreement(18, 3, 2, 40)            # seen 58/63; by chance (21*20 + 42*43)/63^2 = 2226/3969
+near("kappa", r["kappa"], (58 / 63 - 2226 / 3969) / (1 - 2226 / 3969), 1e-12), near("kappa, rounded", r["kappa"], .819, .001)
+r = u.agreement(1, 2, 2, 58)
+near("rare code: much agreement", r["share_agreed"], .9365, .0001), near("rare code: small kappa", r["kappa"], .30, .001)
+check("nothing to tell apart", u.agreement(0, 0, 0, 9)["kappa"] is None and "No kappa" in run("agreement", 0, 0, 0, 9)[1])
 check("nobody changed", u.paired_rates(0, 0, 8)["p"] == 1)
 
 r = u.average([1, 2, 3, 4, 5])
@@ -73,7 +78,7 @@ for args, words in ((("rate", 8, 10), "95 % interval"), (("compare-rates", 5, 10
                     (("size-rate", "--margin", 5), "answers needed: 385"), (("mean", "3, 4, 5.5"), "mean: 4.167"), (("mean", "3,4,5"), "mean: 4.000")):
     code, out = run(*args)
     check("%s: %s" % (args, out), code == 0 and words in out)
-for args in (("rate", 11, 10), ("rate", 0, 0), ("mean", "4"), ("mean", "4,5 5,5 6"), ("mean", "3 x"), ("mean", "3 nan"), ("mean", "3 0 2", "--times"), ("compare-means", "1 1", "1 1"),
+for args in (("rate", 11, 10), ("agreement", 0, 0, 0, 0), ("rate", 0, 0), ("mean", "4"), ("mean", "4,5 5,5 6"), ("mean", "3 x"), ("mean", "3 nan"), ("mean", "3 0 2", "--times"), ("compare-means", "1 1", "1 1"),
              ("compare-means", "1 2 3", "1 2", "--paired"), ("size-compare-rates", 40, 40), ("size-rate", "--margin", 0), ("size-mean", "--sd", 0, "--margin", 1),
              ("rate", 1, 2, "--confidence", 100), ("mean", "missing.csv:time")):
     code, out = run(*args)

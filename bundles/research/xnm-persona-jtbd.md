@@ -1,6 +1,6 @@
 # xnm-persona-jtbd
 
-> Build personas and Jobs-to-be-Done from user data, and review a design from one user's point of view. Use to settle who the design is for and what they are trying to get done. Not for a journey map across touchpoints and teams (use xnm-journey-map-service-blueprint) or collecting the data (use xnm-user-interviews).
+> Build personas and Jobs-to-be-Done from user data, including switch interviews (why people changed product) and the opportunity score, and review a design from one user's point of view. Use to settle who the design is for and what they are trying to get done. Not for a journey map across touchpoints and teams (use xnm-journey-map-service-blueprint) or collecting the data (use xnm-user-interviews).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -33,6 +33,11 @@ The core ships none: personas come from the product's own users. An industry pac
 Job story formula: **When** [situation], **I want to** [motivation], **so that** [expected outcome]. Example: "When I am booking an appointment on my phone between two meetings, I want to see the earliest free slots first, so that I am done before the next meeting starts."
 Separate the main job, related jobs, emotional jobs, social jobs. Record a measurable "expected outcome" (less time, fewer errors, more certainty) to link to `xnm-ux-metrics-heart`.
 
+| Asked | Read |
+|---|---|
+| Why people came, changed or left | `references/switch-interview.md`: whom to ask, the timeline, the four forces |
+| Which needs to serve first, with numbers from many people | `references/opportunity-score.md`: outcomes, survey, calculation, what the score hides |
+
 ## Weak and strong
 | | Weak | Strong |
 |---|---|---|
@@ -57,7 +62,7 @@ For each screen / flow: walk through with the eyes of each relevant persona and 
 1. Collect the user data available (ask the user; `xnm-qualitative-analysis` turns raw notes into themes). None → provisional.
 2. Say what the personas rest on: assumptions (provisional), interviews (they show which patterns exist, never what share of users each stands for), or a large survey with clusters. A share is given only in the last case.
 3. Write one persona for each pattern of behaviour that would change a design decision: often two to four, and a single one is acceptable. Do not add personas to reach a number, and merge two that would lead to the same design. Each has a name, background, context of use, tech skill, the 3 kinds of goals, pain points and a typical scenario. A quote is included only when it is a participant's own words, with the participant code, under the quoting rule of `xnm-qualitative-analysis`; with no such quote, leave the field out. Choose the primary persona for each channel.
-4. Write job stories for the feature in hand; rank by frequency × importance × how poorly served.
+4. Write job stories for the feature in hand; rank by frequency × importance × how poorly served, and say that this is judgement; with survey answers, `references/opportunity-score.md`.
 5. Journey map (Excel, or FigJam through the Figma connection).
 6. Review the design by persona; report.
 
@@ -120,6 +125,125 @@ Design for goals; tasks are what the current design happens to require.
 - **Flattering.** Only pleasant traits. Real pain points and workarounds are what designs are judged against.
 - **Stale.** No date and no source. Put both on the page and a review date.
 - **Stereotyped.** A photo and a name that carry bias. Choose names and images that do not imply traits the data does not support.
+
+---
+
+## File: `references/opportunity-score.md`
+
+# Opportunity score: which needs are important and badly served
+
+Read with `xnm-persona-jtbd` when needs have to be ranked with numbers from many people (Tony Ulwick, Outcome-Driven Innovation). It needs a survey. With only a handful of interviews, rank by judgement and call it that; **never make up importance or satisfaction figures**.
+
+## 1. Outcomes, not features
+First find the steps of the job in interviews or by watching, then write for each step what people measure success by:
+
+**direction + what is measured + object + situation**, for example "**Minimise** the **time it takes** to **see who is free** when **a colleague calls in sick**".
+
+| Weak | Why | Better |
+|---|---|---|
+| "A calendar with filters" | A solution | "Minimise the time it takes to find a free slot that suits three people" |
+| "Easy planning" | Nobody can say when it is reached | "Minimise the number of changes needed after the plan is sent out" |
+| "Find and book quickly and without errors" | Three in one | Three outcomes |
+
+An outcome names no product, would still hold in ten years, and comes from what people said or did, with its source.
+
+## 2. The survey
+Two questions for each outcome, to people who have done this job lately:
+- "How **important** is it to you to …?" from 1 (not at all) to 5 (extremely)
+- "How **satisfied** are you with how you can do that today?" from 1 to 5. Name the solution they use now, and ask which it is.
+
+Offer "does not apply to me" and count it apart. Change the order of the outcomes from person to person. The full method uses long lists; tired people tick the same box all the way down. Ask only the outcomes a decision depends on, or give each person a part of the list. Wording, pilot and choice of people: `xnm-survey-design`; number of people for the margin needed: `xnm-ux-statistics`, counted **for each group** that is to be compared.
+
+## 3. The calculation
+Importance and satisfaction are each the share who answered 4 or 5, divided by ten, so that both run from 0 to 10.
+
+**Opportunity = importance + max(importance − satisfaction, 0)** (0 to 20)
+
+| Outcome (invented) | Important (4 or 5) | Satisfied (4 or 5) | Score |
+|---|---|---|---|
+| See who is free when somebody drops out | 81 % | 30 % | 8.1 + 5.1 = **13.2** |
+| Send the plan to everybody | 90 % | 85 % | 9.0 + 0.5 = **9.5** |
+| Change the colours of the plan | 20 % | 60 % | 2.0 + 0 = **2.0** |
+
+Read it as: high importance and low satisfaction, **underserved**, look here first; both high, **keep it**, a must that wins nobody; low importance and high satisfaction, **overserved**, a place to simplify. Fixed limits such as "above 10" or "above 15" are quoted often; treat them as habit and compare the outcomes of the same survey with each other.
+
+## 4. Before anybody decides by it
+- **Always show both shares beside the score.** Importance counts twice, so different situations get the same number: importance 9 with satisfaction 6 gives 12, and so does importance 6 with satisfaction 0.
+- **Show how sure it is.** With 50 answers a share of 80 % may lie between about 67 % and 89 %. Outcomes whose scores lie close together are a tie; do not rank by the decimal.
+- **Look at groups.** An average of 5 can be one group at 9 and one at 1. Groups found afterwards in the same data are a guess to be checked.
+- **Said importance is not behaviour.** People call nearly everything important. Set the first few against what they do: time lost, workarounds, money spent (`xnm-behavior-analytics-review`, a visit on site).
+- **Cutting at 4 loses information.** If the order changes when the averages or only the 5s are taken, say so: then the ranking is not firm.
+- **It is silent about** cost, feasibility, strategy, and harm to a few. A need that concerns safety, access or money of a small group is reported beside the list, whatever its score. The choice of what to build: `xnm-prioritization`.
+- The success rates that are quoted for the method come from the firm that sells it.
+
+## Hand over
+The list of outcomes with their sources; for each both shares, the score, the number of answers and the interval; who was asked and who is missing; the groups; which places in the ranking are ties; what was set against behaviour.
+
+**Sources:** formula and use of the two top answers: Strategyn, "Quantify your customers' unmet needs", and the article "Outcome-Driven Innovation" on Wikipedia, which gives the form with max. That importance counts twice, that the cut and the limits are arbitrary, and that the formula has not been shown to beat simpler ones: "The Problems with Traditional JTBD Quantification" (an online book on the method, author not named there). The scale of five and the checks in part 4 are our choice.
+
+---
+
+## File: `references/switch-interview.md`
+
+# Switch interview: why people changed from one product to another
+
+Read with `xnm-persona-jtbd` when the question is why people started, changed or left. It rebuilds one real change, from the first thought to the use afterwards. The general rules for questions are in `xnm-user-interviews`.
+
+It does not fit where nobody chose (a tool the employer set), for something bought out of habit in seconds, or for how a screen is used.
+
+## Whom to ask
+- People who **changed recently**, about the last three months; later the memory tidies itself. A big, rare decision may lie further back: then ask for mails, receipts and dates.
+- Those who came to you, those who **left you**, those who chose another, and those who **nearly changed and did not**. Only happy new customers show what pulls and hide what holds back.
+- The one who decided. If several did, talk to each: who pays and who uses may have different reasons.
+- Start with about five to eight for one kind of change, analyse as you go, and go on while new talks still bring new reasons.
+
+## The timeline
+Draw it before the talk and fill it in with dates, places and people. Begin with the purchase or sign-up, which is remembered best, then go back to the first thought and forward again.
+
+| Moment | What to find out | Ask |
+|---|---|---|
+| **First thought** | When the old way first felt wrong. Often long before the purchase | "When did it first cross your mind that this could not go on?" |
+| **Looking passively** | What they noticed without searching | "What did you do about it then?" "Nothing? What made it bearable?" |
+| **Event 1** | What made them start to search | "What happened that week?" |
+| **Looking actively** | What they compared, also doing nothing, paper, a person | "What else did you look at? What spoke against it?" |
+| **Event 2** | What put a date on it | "Why that day, and not a month earlier or later?" |
+| **Deciding** | What they gave up, who had a say | "Who did you talk to? What did they say?" |
+| **First use** | Whether it did what they had hoped for | "What was the first thing you did with it?" |
+| **Now** | What is better, what is missed, what is still done the old way | "What do you still use the old one for?" |
+
+45 to 90 minutes. One leads, one listens for gaps and forces. Open with: "I would like to understand how it came about, like for a documentary. Small things help. There are no right answers."
+
+- Ask for scenes, not reasons: where were you, who was there, what was on the table. "Why did you buy it?" brings a tidy reason that was found later.
+- "It was easier", "it was cheaper": "Easier than what? Show me what was hard before."
+- Two statements that do not fit are a place to dig, not an error: "Help me with the order. The trial came before the talk with your partner?"
+- Do not explain the four forces and do not ask for them by name.
+
+## The four forces
+Sort what was said after the talk.
+
+| | For the change | Against the change |
+|---|---|---|
+| **About the old** | **Push:** what no longer worked. "I missed two deadlines in one month." | **Habit:** what ties them to it. "All my templates are in there." |
+| **About the new** | **Pull:** the better life they pictured. "My colleague was done by five." | **Anxiety:** what could go wrong. "What if the import eats my data?" |
+
+People change when push and pull together are felt more strongly than habit and anxiety. This is a way to think, not a sum: do not give the forces numbers.
+
+| What stands out | What it points to |
+|---|---|
+| Strong push, much anxiety | Take away the risk: a trial, import with a preview, a way back. More features do not help |
+| Strong pull, no push | Interest without a reason to act. Do not count on it |
+| Strong habit | Carry over what they have, let old and new run side by side |
+| Those who left were pushed by you | What broke, and when it began: long before they cancelled |
+
+## What comes out
+1. For each person a timeline and the four forces, every entry with the words and the participant code.
+2. Across people: which **situations** lead to the same change. Group by situation and wished-for progress, not by age or trade.
+3. For each group a job story, in the form in `xnm-persona-jtbd`, and what they left for it. The real competitor is often a spreadsheet, a person or doing nothing.
+4. What spoke against it, who is missing (often those who never changed), and what remains a guess.
+
+It shows which reasons exist and how they work together. How many people have each one is a question for `xnm-survey-design`; how badly each step is served, `opportunity-score.md`.
+
+**Sources:** the approach is that of Bob Moesta and Chris Spiek. Whom to ask, how recent, how many and the four forces: jobstobedone.org, "Switch interview" and "The four forces". The moments of the timeline and several questions: dscout People Nerds on Jobs-to-be-Done interviews. The numbers there are experience, not proof. The table of what the forces point to is our own.
 
 ---
 

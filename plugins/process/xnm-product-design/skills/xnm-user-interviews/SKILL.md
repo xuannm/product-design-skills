@@ -1,6 +1,6 @@
 ---
 name: xnm-user-interviews
-description: "Plan, guide and analyse one-to-one user interviews. Use when the team needs to understand people's experiences, needs and reasons. Also to check an interview guide for bias or leading questions. Not for testing whether a design works (use xnm-usability-test-plan), for counting how many people do something (use xnm-survey-design), or for interviewing stakeholders about the business."
+description: "Plan, guide and analyse one-to-one user interviews, and visits where people are watched and asked while they work (contextual inquiry). Use when the team needs to understand people's experiences, needs and reasons, or how work is really done. Also to check an interview guide for bias or leading questions. Not for testing whether a design works (use xnm-usability-test-plan), for counting how many people do something (use xnm-survey-design), or for interviewing stakeholders about the business."
 ---
 
 # User Interviews
@@ -22,7 +22,7 @@ No industry knowledge stands here. If the request names or shows an industry or 
 
 ## Process
 1. **Research questions.** Three to five that the study must answer, for the team and not for participants. If the request came as a finished method or question, ask what will be decided with it. Read what exists first, and hear those who will use the result: what they believe, and what would surprise them.
-2. **Check the method.** Behaviour in context: observation or `xnm-diary-study`. Numbers: `xnm-survey-design`. A design: `xnm-usability-test-plan`.
+2. **Check the method.** How it is really done, on site: `references/contextual-inquiry.md`. Over days or weeks: `xnm-diary-study`. Why people changed to a product or left it: `switch-interview.md` in the references of `xnm-persona-jtbd`. Numbers: `xnm-survey-design`. A design: `xnm-usability-test-plan`.
 3. **Participants.** Who qualifies and who does not, and a screener. No number is right in general. Start with about five or six people, analyse as you go, and go on while new sessions still change the themes; plan a range, not a figure. More for a broad question, very different people or an interviewer new to it; fewer for a narrow question and people who are alike. A fixed number for each group is often more than needed. Say this reasoning in the plan. Choose for variety (`choosing-people.md` in the references of `xnm-discovery-plan`), and name who cannot be reached this way.
 4. **Guide.** A warm-up, then three to six topics, each with an opening question and probes, then a wrap-up. Put them in the order in which things happen to the person. Ask for one recent case, and for one that went well and one that went badly: extremes are remembered best, so also ask for the last ordinary one.
 5. **Cover.** Set research questions against interview questions. A research question without one is a gap; an interview question without one is left out.

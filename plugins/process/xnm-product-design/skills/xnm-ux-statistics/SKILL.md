@@ -46,6 +46,7 @@ No industry knowledge stands here. If the request names or shows an industry or 
    | Two shares, different people · the same people | `compare-rates 11 12 5 10` · `paired-rates 9 2 20` |
    | Mean · task time | `mean file.csv:score` · `mean file.csv:seconds --times` |
    | Two means, times or the same people | `compare-means a.csv:score b.csv:score`, with `--times` or `--paired` |
+   | Two people coding the same units, one code | `agreement 18 3 2 40` (both, only the first, only the second, neither) |
    | How many, for a share · a mean | `size-rate --margin 5 --population 640 --answer 22` · `size-mean --sd 20 --margin 5` |
    | How many, to tell two apart | `size-compare-rates 40 50` · `size-compare-means --sd 20 --difference 10` |
 

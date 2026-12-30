@@ -1,6 +1,6 @@
 ---
 name: xnm-persona-jtbd
-description: "Build personas and Jobs-to-be-Done from user data, and review a design from one user's point of view. Use to settle who the design is for and what they are trying to get done. Not for a journey map across touchpoints and teams (use xnm-journey-map-service-blueprint) or collecting the data (use xnm-user-interviews)."
+description: "Build personas and Jobs-to-be-Done from user data, including switch interviews (why people changed product) and the opportunity score, and review a design from one user's point of view. Use to settle who the design is for and what they are trying to get done. Not for a journey map across touchpoints and teams (use xnm-journey-map-service-blueprint) or collecting the data (use xnm-user-interviews)."
 ---
 
 # Persona & JTBD
@@ -30,6 +30,11 @@ The core ships none: personas come from the product's own users. An industry pac
 Job story formula: **When** [situation], **I want to** [motivation], **so that** [expected outcome]. Example: "When I am booking an appointment on my phone between two meetings, I want to see the earliest free slots first, so that I am done before the next meeting starts."
 Separate the main job, related jobs, emotional jobs, social jobs. Record a measurable "expected outcome" (less time, fewer errors, more certainty) to link to `xnm-ux-metrics-heart`.
 
+| Asked | Read |
+|---|---|
+| Why people came, changed or left | `references/switch-interview.md`: whom to ask, the timeline, the four forces |
+| Which needs to serve first, with numbers from many people | `references/opportunity-score.md`: outcomes, survey, calculation, what the score hides |
+
 ## Weak and strong
 | | Weak | Strong |
 |---|---|---|
@@ -54,7 +59,7 @@ For each screen / flow: walk through with the eyes of each relevant persona and 
 1. Collect the user data available (ask the user; `xnm-qualitative-analysis` turns raw notes into themes). None → provisional.
 2. Say what the personas rest on: assumptions (provisional), interviews (they show which patterns exist, never what share of users each stands for), or a large survey with clusters. A share is given only in the last case.
 3. Write one persona for each pattern of behaviour that would change a design decision: often two to four, and a single one is acceptable. Do not add personas to reach a number, and merge two that would lead to the same design. Each has a name, background, context of use, tech skill, the 3 kinds of goals, pain points and a typical scenario. A quote is included only when it is a participant's own words, with the participant code, under the quoting rule of `xnm-qualitative-analysis`; with no such quote, leave the field out. Choose the primary persona for each channel.
-4. Write job stories for the feature in hand; rank by frequency × importance × how poorly served.
+4. Write job stories for the feature in hand; rank by frequency × importance × how poorly served, and say that this is judgement; with survey answers, `references/opportunity-score.md`.
 5. Journey map (Excel, or FigJam through the Figma connection).
 6. Review the design by persona; report.
 

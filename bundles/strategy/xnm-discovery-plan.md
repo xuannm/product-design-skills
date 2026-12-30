@@ -31,7 +31,6 @@ If one of these is missing, assume the likeliest, say so in the answer and go on
 | "We want to find out why…", "which method?", "how should I study this?" | Steps 1 to 5. Usually one page |
 | "Plan the discovery" | All steps, the full template |
 | "Check this plan, these questions, this guide" | `references/plan-check.md`. What is right stays word for word; if nothing is wrong, say so |
-
 | "Is this concept any good?", "how do we test the idea?" | `references/concept-test.md`: a reading, a test, or both, never mixed up |
 | A market, customer groups, how a brand is seen, changes over time | `references/market-studies.md` |
 | "Whom do we ask?", "how many?", "is this representative?" | `references/choosing-people.md` |
@@ -291,7 +290,9 @@ Read with `xnm-discovery-plan`. Go through the four steps; most cases are decide
 |---|---|---|---|
 | What happens, where, how often, in the live product | recorded behaviour | `xnm-behavior-analytics-review` | asking people |
 | Why, what it is like, what they try to do | people telling a real, recent case | `xnm-user-interviews` | a survey, analytics |
-| How it is really done, with what tools, interruptions, people | seeing it where it happens | observation, contextual inquiry (watch, and ask while they work) | an interview in a meeting room |
+| How it is really done, with what tools, interruptions, people | seeing it where it happens | contextual inquiry (watch, and ask while they work): `contextual-inquiry.md` in the references of `xnm-user-interviews` | an interview in a meeting room |
+| Why people changed to a product, or left it | one real change, told from the first thought on | switch interview: `switch-interview.md` in the references of `xnm-persona-jtbd` | a list of reasons to tick |
+| Which needs are important and badly served | importance and satisfaction from many | `opportunity-score.md` in the references of `xnm-persona-jtbd`, after interviews | the loudest wishes |
 | How it develops over days or weeks | entries close to the moment | `xnm-diary-study` | one interview: memory tidies up |
 | How many think, know, own, prefer | an answer from many, chosen with care | `xnm-survey-design` | ten interviews |
 | Can they use it, where does it go wrong | people doing tasks | `xnm-usability-test-plan`, qualitative | their opinion, expert opinion |
@@ -302,6 +303,7 @@ Read with `xnm-discovery-plan`. Go through the four steps; most cases are decide
 | Did this change cause that | an experiment | `xnm-ab-test-plan` | before and after |
 | How people group and name things | `xnm-card-sorting` | | the team's own logic |
 | Do they find it in this structure | `xnm-tree-testing` | | card sorting |
+| Do they start in the right place on this screen | one click on a picture | `first-click.md` in the references of `xnm-usability-test-plan` | the whole way to the end |
 | How they believe it works | mental model: let them explain, draw, predict what happens next | interviews with tasks | asking "is it clear?" |
 | Can a newcomer work it out step by step; how long for an expert | `xnm-cognitive-walkthrough-goms`. GOMS only for practised, error-free routine | no users needed | proof about real people |
 | How others solve it | `xnm-design-benchmark-research` | | whether it works for your users |

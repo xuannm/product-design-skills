@@ -28,7 +28,6 @@ If one of these is missing, assume the likeliest, say so in the answer and go on
 | "We want to find out why…", "which method?", "how should I study this?" | Steps 1 to 5. Usually one page |
 | "Plan the discovery" | All steps, the full template |
 | "Check this plan, these questions, this guide" | `references/plan-check.md`. What is right stays word for word; if nothing is wrong, say so |
-
 | "Is this concept any good?", "how do we test the idea?" | `references/concept-test.md`: a reading, a test, or both, never mixed up |
 | A market, customer groups, how a brand is seen, changes over time | `references/market-studies.md` |
 | "Whom do we ask?", "how many?", "is this representative?" | `references/choosing-people.md` |

@@ -39,6 +39,8 @@ Take one, at most two. The question decides, then what the data allows.
 | Agreement | Per cent and a measure that corrects for chance (Cohen's kappa for two people, Krippendorff's alpha for more or for gaps); calculated, not estimated, and shown per code | Not a goal. A figure of agreement says nothing about quality here |
 | Difference | Settle by the definition, improve the code book, code again | Talk about it: it may be a second meaning |
 
+How to do it, step by step, and what to do with differences: `two-readers.md`.
+
 An assistant that codes twice in one conversation is one coder. Two of its runs are no independent coders, and no kappa is reported for them as if they were.
 
 **Standpoint of the analyst** (where the reading matters): in two sentences, what the team hopes to hear, what the analyst built or believes, and where that may have coloured the grouping. An assistant names what the request already took for granted.
