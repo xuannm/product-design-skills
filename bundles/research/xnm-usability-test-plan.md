@@ -62,7 +62,7 @@ A test cannot prove that a design is good; it can answer questions about it. A g
 1. The goal as given, the decision it must support, and the research questions that replace it (Q1, Q2 …)
 2. Scope: screens, version, what is real and what is faked in the prototype
 3. Mode and method, with the reason; mixed: the phases in order, n of each, and what keeps one from changing the other; environment (lab / remote / place of use)
-4. Participants: user groups, number per group, screening criteria, exclusions, incentive
+4. Participants: user groups, number per group, screening criteria, exclusions, incentive, what each needs to take part, ways of using the product that are not tested
 5. Tasks: | ID | Scenario as read to the participant | Start point | Success means | Stop rule | Research question | Linked audit finding |
 6. What is recorded
    Qualitative: observations, quotes, where each participant struggled, assists given
@@ -74,7 +74,7 @@ A test cannot prove that a design is good; it can answer questions about it. A g
 11. Data and privacy: recording, storage, anonymisation, deletion date
 12. Schedule, roles (moderator, note-taker, observers), equipment
 ```
-Read `references/tasks-and-moderating.md` before writing the tasks and the script: it holds the rules for scenarios that do not lead, the think-aloud instructions, the neutral prompts, and the pilot checklist. Add a note-taking form (Excel) if the user needs one.
+Read `references/tasks-and-moderating.md` before writing the tasks and the script: it holds the rules for scenarios that do not lead, the think-aloud instructions, the neutral prompts, and the pilot checklist. Add a note-taking form (Excel) if the user needs one. People with a screen reader, enlarged text, an interpreter or a helper, or who read with difficulty: `including-people.md` in the references of `xnm-discovery-plan`, also for thinking aloud and for times, which are not pooled with those of others.
 
 ## Step 4: Pilot
 One full session with someone outside the team, never skipped. It tests the test, not the design: fix tasks, prototype and timing, and leave its data out of the results.

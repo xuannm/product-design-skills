@@ -27,7 +27,8 @@ A warm-up question may be closed. An open question about the last time is not le
 | Screener that gives itself away | "Do you often shop online?" | recent behaviour among several options |
 | Hunting for a yes | "to confirm that…", no result that would count against it | write down beforehand what would show the idea wrong |
 | Culture and language | scales, examples, politeness or family names that hold in one country only; translated word for word | somebody from there reads it; pilot in that language |
-| Shut out | app or video only, small print, working hours, no helper, one language | another way to take part |
+| Shut out | app or video only, small print, working hours, no helper, one language | another way to take part: `including-people.md` |
+| Comparison of scores | groups, countries or languages to be ranked by a score, with no word on whether the scale works alike in them | `measurement.md` in the references of `xnm-survey-design` |
 | Scale | unbalanced, no "does not apply", agreement with statements all in one direction | balanced, complete, mixed |
 | No pilot | first session is the real one | one run with somebody from outside |
 | No plan for the answers | "we will look at it then" | which question is answered by what, what counts as enough |

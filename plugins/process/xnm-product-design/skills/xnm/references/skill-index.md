@@ -22,7 +22,7 @@ This file is generated from the descriptions of the skills by `tools/sync_skills
 - `xnm-usability-test-plan`: Plan and analyse a usability test with real participants, qualitative, quantitative or both in separate phases, or a first-click test. Not: `xnm-user-interviews`, `xnm-ab-test-plan`, `xnm-tree-testing`, `xnm-cognitive-walkthrough-goms`, `xnm-heuristic-evaluation`, `xnm-prototype-test-readiness`
 - `xnm-user-interviews`: Plan and guide one-to-one user interviews, and visits where people are watched and asked while they work. Not: `xnm-qualitative-analysis`, `xnm-usability-test-plan`, `xnm-survey-design`
 - `xnm-ux-metrics-heart`: Decide what to measure and build the scorecard. Not: `xnm-ux-statistics`, `xnm-behavior-analytics-review`, `xnm-ab-test-plan`
-- `xnm-ux-statistics`: Do the calculations for UX data: confidence intervals, comparisons, sample sizes. Not: `xnm-ux-metrics-heart`, `xnm-ab-test-plan`, `xnm-behavior-analytics-review`, `xnm-qualitative-analysis`
+- `xnm-ux-statistics`: Do the calculations for UX data: confidence intervals, comparisons, sample sizes, reliability of a scale. Not: `xnm-ux-metrics-heart`, `xnm-ab-test-plan`, `xnm-behavior-analytics-review`, `xnm-qualitative-analysis`
 
 ## Strategy
 

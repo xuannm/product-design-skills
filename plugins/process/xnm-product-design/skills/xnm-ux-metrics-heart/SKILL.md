@@ -39,6 +39,7 @@ An industry pack can make some measures required (safety, compliance, risk). Usa
 - **SEQ** (1 item after each task, 1–7).
 - **NASA-TLX** for workload.
 - NPS/CSAT: use with care; they do not replace task measures.
+- A scale that was changed or translated, or markets compared by a score: `measurement.md` in the references of `xnm-survey-design`.
 
 ## Weak and strong
 | | Weak | Strong |

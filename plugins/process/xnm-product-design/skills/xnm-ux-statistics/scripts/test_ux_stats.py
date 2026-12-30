@@ -3,7 +3,8 @@
 
 Sources of the figures: the adjusted Wald formula of Sauro and Lewis 2005, worked by hand (7 of 10); measuringu.com, "How to compare two
 proportions with the N-1 two-proportion test" (11 of 12 against 5 of 10, 40 of 60 against 15 of 35); the usual tables of the t distribution;
-64 per group and 34 pairs for a difference of half a standard deviation at 80 % power (Cohen's tables).
+6 people and 4 judges of Shrout and Fleiss 1979 with the figures of the R packages irr and psych (uvm.edu/~statdhtx, "icc-overall"): ICC(A,1) 0.29, 0.019 to 0.76;
+ICC(C,k), which is alpha, 0.91, 0.676 to 0.99; 64 per group and 34 pairs for a difference of half a standard deviation at 80 % power (Cohen's tables).
 """
 import contextlib, io, json, math, pathlib, sys, tempfile
 
@@ -63,6 +64,20 @@ r = u.compare_means([5, 6, 9], [4, 4, 6], paired=True)
 near("paired t", r["t"], 2 / math.sqrt(1 / 3), 1e-9)
 near("ratio of times", u.compare_means([20, 40, 80], [10, 20, 40], times=True)["ratio"], 2, 1e-9)
 
+near("F table, 5 and 10", u.f_quantile(.95, 5, 10), 3.326, .001), near("F is t squared", u.f_quantile(.95, 1, 9), u.t_quantile(.975, 9) ** 2, 1e-6)
+judges = [[9, 2, 5, 8], [6, 1, 3, 2], [8, 4, 6, 8], [7, 1, 2, 6], [10, 5, 6, 9], [6, 2, 4, 7]]
+r = u.retest(judges)
+near("ICC", r["icc"], .29, .005), near("ICC, low", r["low"], .019, .0006), near("ICC, high", r["high"], .76, .005)
+r = u.scale(judges, list("abcd"))
+near("alpha", r["alpha"], .91, .005), near("alpha, low", r["low"], .676, .0006), near("alpha, high", r["high"], .99, .005)
+r = u.scale([[1, 2], [2, 1], [3, 4], [4, 3]], ["a", "b"])      # r = 0.6, equal spread: alpha and Spearman-Brown are both 1.2 / 1.6
+near("two items, alpha", r["alpha"], .75, 1e-12), near("two items, Spearman-Brown", r["spearman_brown"], .75, 1e-12)
+check("a constant item", u.scale([[1, 3, 2], [2, 3, 2], [4, 3, 5]], list("abc"))["each_item"][1]["with_the_rest"] is None)
+r = u.retest([[1, 1], [2, 2], [3, 3]])
+check("no noise at all", r["icc"] == 1 and "low" not in r and r["smallest_change_of_one_person"] == 0)
+r = u.retest([[1, 2], [2, 3], [3, 4]])                         # everybody one point higher: MSR 2, MSE 0, MSC 1.5
+near("a shift lowers agreement", r["icc"], 2 / 3, 1e-12)
+
 check("5 points", u.size_rate(5)["answers_needed"] == 385)
 check("5 points of 640 people", u.size_rate(5, population=640)["answers_needed"] == 241)
 check("too few can be reached", "not_reachable" in u.size_rate(5, population=640, answer=22))
@@ -89,6 +104,17 @@ with tempfile.TemporaryDirectory() as t:
     f.write_text("person;time\nP1;10\nP2;20\nP3;30\n", encoding="utf-8")
     check("column of a file", "mean: 20.0" in run("mean", "%s:time" % f)[1])
     check("unknown column names the others", "person, time" in run("mean", "%s:seconds" % f)[1])
+    f.write_text("lang,q1,q2,q3\nvi,5,1,4\nvi,4,2,4\nvi,2,4,1\nvi,1,5,2\nen,4,2,5\nen,2,5,2\nen,5,2,4\n", encoding="utf-8")
+    code, out = run("scale", "%s:q1,q2,q3" % f)
+    check("an item the other way round is noticed: " + out, code == 0 and "runs against the rest" in out)
+    code, out = run("scale", "%s:q1,q2,q3" % f, "--reverse", "q2", "--range", "1-5", "--by", "lang")
+    check("two groups, item turned: " + out, code == 0 and "vi: alpha" in out and "en: alpha" in out and "runs against" not in out and "no test of whether" in out)
+    code, out = run("retest", "%s:q1,q3" % f)
+    check("retest from a file: " + out, code == 0 and "icc" in out and "cannot be told from noise" in out)
+    for args in (("scale", "%s:q1" % f), ("scale", "%s:q1,q1" % f), ("scale", "1 2 3"), ("scale", "%s:q1,q2" % f, "--reverse", "q2"), ("scale", "%s:q1,q2" % f, "--reverse", "q3", "--range", "1-5"),
+                 ("scale", "%s:q1,q2" % f, "--reverse", "q2", "--range", "1-4"), ("scale", "%s:q1,q2" % f, "--by", "country"), ("retest", "%s:q1,lang" % f)):
+        code, out = run(*args)
+        check("refused %s: %s" % (args[2:], out), code == 2 and "Not calculated" in out)
     f.write_text("time\n10\n\"\"\n30\n", encoding="utf-8")
     check("an empty cell is not passed over", run("mean", "%s:time" % f)[0] == 2)
 

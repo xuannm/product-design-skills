@@ -1,0 +1,242 @@
+# xnm-survey-design
+
+> Design or review a survey for product research. Use when the team needs numbers from many people: how many, how often, how satisfied, or which items of a list matter most and least (MaxDiff, best-worst scaling); also whether a scale is reliable and whether scores of groups, countries or languages may be compared. Not for understanding reasons in depth (use xnm-user-interviews) or for finding usability problems (use xnm-usability-test-plan).
+
+*How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
+
+---
+
+# Survey Design
+
+Use when the question is "how many" or "how much" and the people can report the answer accurately about themselves. A survey measures what people say; it cannot observe behaviour and is poor at explaining why.
+
+## Industry
+No industry knowledge stands here. If the request names or shows an industry or topic (`--fintech`, `Industry: health`, the product itself), find each pack, `xnm-<industry>-pack` or a file the user attached, and apply its `references/xnm-survey-design.md`, or else its `references/domain-brief.md`, on top: the stricter rule wins, each problem is reported once, the packs are named. No pack: go on, say so, and list what a specialist should check. Ask once if the industry is unclear and would change the result.
+
+## The answer
+- The result first, then what to do first, in the user's language and the form asked for. The template is for a full report; otherwise leave out what is empty or only shows the work.
+- Nothing wrong: say so plainly. An optional check does not hold up a yes.
+- Always in: the evidence, risks to safety, privacy or money, contradictions, and what could not be judged.
+
+## Inputs
+- The decision to inform and the few numbers that would change it.
+- The population, how it can be reached, and the expected response rate.
+- Where the survey sits in the product cycle (before design, during testing, after release).
+
+## Process
+1. **Method check.** For each thing to be learned, can people report it about themselves? "Why" goes to interviews, "can they use it" to a test, what a log already holds to the log.
+2. **Analysis first.** For every question: how the answer is analysed and which decision it feeds. No use, no question.
+3. **Questions.** Several answers that will make one score, a scale that is changed or translated, or groups that will be compared by a score: `references/measurement.md` before the wording is fixed. Order: screening, behaviour, attitude, personal details last unless they decide who takes part. An open question on a topic stands before the closed ones that would name the answers. As short as the decisions allow; state the expected time.
+   Which of many items matter most: people rate nearly everything as important. From about 8 items on, let them choose the most and the least important in small sets: `references/maxdiff.md`, sets and scores with `scripts/maxdiff.py`.
+4. **Sampling.** Who is invited, how, and what bias that brings: `choosing-people.md` in the references of `xnm-discovery-plan`. The size for the precision wanted, per group if groups are compared, calculated with `xnm-ux-statistics` and set against how many will answer. A form that shuts nobody out: `including-people.md` in the references of `xnm-discovery-plan`.
+5. **Pilot** with a few people from the population: let them say in their own words what each question asks and how they came to their answer. Revise. If the options of a closed question are a guess, ask it openly in the pilot and take them from the answers.
+6. **Analysis plan.** Tables per question, cross-tabs named in advance, how open answers will be coded (`xnm-qualitative-analysis`).
+
+## Rules for questions
+| Code | Rule | Weak | Strong |
+|---|---|---|---|
+| SUR-01 | One idea per question | "Rate the speed and accuracy of results." | Two questions |
+| SUR-02 | Neutral wording that still measures the same thing: useful stays useful and does not become easy | "How useful do you find our improved search?" | "How useful or not useful is the search for what you need to do?" |
+| SUR-03 | Options complete, not overlapping, with "none" or "does not apply" where real | "Which device do you use?" Phone / Laptop | …plus Tablet, Other, "I don't use it" |
+| SUR-04 | Scales balanced, labelled, the same way throughout | Excellent / Very good / Good / Fair | Very difficult / Difficult / Neither / Easy / Very easy |
+| SUR-05 | A specific short period or the last occasion | "How many times did you contact support last year?" | "In the last 30 days, did you contact support?" then how many times |
+| SUR-06 | An answer about the future is no forecast | "Would you use it?" as demand | What they did, paid or gave up last time |
+| SUR-07 | Nothing required that people may not know or want to say | Income, required | "Prefer not to say" |
+| SUR-08 | Standard instruments (SUS, NPS, SEQ) unchanged, or not called by those names | SUS with eight items | All ten, word for word |
+| SUR-09 | Personal data only when needed, with the purpose | Date of birth "for statistics" | Age group, and what it is for |
+| SUR-10 | The general rating before the particular ones; nothing earlier names the answer to a later question | Ten complaints, then "How satisfied are you?" | The rating first |
+| SUR-11 | Where one answer looks better (health, money, diligence), both are made acceptable | "Do you read the terms?" | "Some people read them, others skip them. What did you do last time?" |
+| SUR-12 | Ask about the thing itself, not for agreement with a statement: people tend to agree. A standard instrument keeps its form | "The app is easy to use. Agree?" | "How easy or difficult is the app to use?" |
+| SUR-13 | Options without a natural order change place from person to person; scales keep theirs | The same brand always first | Order drawn for each person |
+| SUR-14 | To measure change, the words, the place in the questionnaire, the way of asking and the group stay the same | A better wording in the second wave | The old one kept; the new one beside it once |
+| SUR-15 | A score made of several items comes with its reliability in this data; scores of groups or languages are ranked only if the scale was shown to work alike in them | "Satisfaction: A 4.4, B 3.8, so A is happier" | "A answered 0.6 higher; whether the scale works alike was not checked" |
+
+## Analysing results that are provided
+Check completion, speeders and straight-lining. Sample size and response rate stand with every figure, ranges beside point values, the whole distribution rather than only a mean. Weak differences are labelled so, and nothing is said about people who were not sampled: "62% of the 214 newsletter subscribers who answered (9% response rate) chose dark mode; subscribers are not typical of all customers", not "customers want dark mode (62%)". To be read beside other data: `xnm-research-synthesis`, with the exact question, who was invited and who answered.
+
+Those who gave up before the question, answers that sound good, and memory: signs and checks in `biases.md` in the references of `xnm-research-review`.
+
+When reviewing a questionnaire, change only what breaks a rule, and say which questions can stay. A corrected question still measures what the decision needs; if the old one measured the wrong thing, say so and name the change.
+
+## Output
+```
+# Survey – <topic> – <date>
+## Decision to inform · what a survey can and cannot answer here
+## Questionnaire (question, type, options, why it is asked, how it is analysed)
+## Sampling, sample size and known bias
+## Pilot notes
+## Scores: reliability, and what allows a comparison (only if there are any)
+## Analysis plan
+## Findings (only when data is provided), with sample sizes and limits
+```
+
+**Sources:** Pew Research Center, "Writing Survey Questions" (order, agreement, options, pretest, change over time).
+
+*Lite version: the scripts and test data are left out to keep this file small. Without them, record every script check as NOT_CHECKED; the full version is the file of the same name without `.lite`.*
+
+---
+
+## File: `references/maxdiff.md`
+
+# MaxDiff: what matters most and least
+
+Read with `xnm-survey-design` when many people are to say which of a list of features, needs, messages or problems matter most to them. In each question a person sees four or five items and picks **the most and the least important**. Rated one by one, nearly everything is "very important"; here nobody can give everything the top mark.
+
+## Does it fit?
+| Situation | Take |
+|---|---|
+| About 8 to 25 items of one kind, a choice to be made between them, 200 or more people can be reached | **MaxDiff** |
+| Up to about 7 items | Let people rank them, or pick their top three |
+| Fewer people than that | Interviews about real cases. The list can be sorted by hand while talking: the reasons are the result, no scores |
+| How good, how satisfied, better than last year | A rating scale. MaxDiff has no absolute level |
+| Important **and** badly served today | `opportunity-score.md` in the references of `xnm-persona-jtbd`, or MaxDiff for importance beside a question on satisfaction |
+| What a feature does to satisfaction: expected, or a delight | Kano, see `xnm-prioritization` |
+| Combinations and prices ("this with that for so much") | Conjoint analysis: a specialist, software made for it, and usually hundreds of people. Not imitated with MaxDiff |
+| What people really do | Behaviour. This is what they say |
+
+## Items
+The result can be no better than the list. It comes from interviews, tickets and data, not from the team's wish list alone.
+
+| Rule | Weak | Strong |
+|---|---|---|
+| One thing each | "Fast and safe payment" | Two items |
+| All of one kind and one size | "Dark mode" beside "a better experience" | "Change the colours to dark" beside "See the total before paying" |
+| Clear without explanation, in the people's words | "Smart sync" | "The list is the same on my phone and my computer" |
+| What it gives, without praise | "Lightning-fast search" | "Find an old order in a few seconds" |
+| No two that say the same | "Cheaper delivery", "Low shipping costs" | One of them: two take the choices from each other |
+| About the same length | One of two words, one of three lines | |
+
+What has to be there anyway (law, safety, access, privacy) is **not** put to the vote. An item that somebody cannot use or does not know: explain it before, or ask only those whom it concerns.
+
+## Building it
+1. **The question,** the same throughout and tied to a situation: "When you order for your team: which of these is **most** important to you, which **least**?" One meaning only: important, or likely to make me change, or annoying. Not "best".
+2. **Sets.** Four or five items, never more than half of the list. Each person sees each item about three times. Sets for each person = items × 3 ÷ items in a set: 12 items in fours are 9 sets, 20 in fives are 12. More than about 15 tire people: shorten the list.
+3. **Balance.** Each item as often as the others, each pair about as often, each in every place, and several versions of the questionnaire. Do not do this by hand, and do not draw at random without checking:
+   `python scripts/maxdiff.py design items.txt --out design.csv` (one item a line; 10 versions; `--per-set 5`, `--times 3`). It prints how often items and pairs appear. A survey tool with a MaxDiff question does the same by itself: use its design and its export.
+4. **Around it.** One trial set on another subject. Before or after: what the person did lately on the subject, so that groups can be formed. After it one open question on the choice at the top: "What makes this so important to you?"
+5. **For an absolute sense,** which MaxDiff cannot give, ask at the end for each of the top items, or a few: "Would you miss it if it were not there?" with a real answer for "no". Specialists build this in as an "anchored" MaxDiff.
+6. **Accessible and small screens:** one set for each screen, each item a full line with two choices, usable by keyboard and with a screen reader. Two columns of tiny circles in a table are not.
+7. **Pilot** with five to ten people thinking aloud: do they understand each item in the same way, are there sets where everything is alike to them, how long does it take?
+
+**How many people?** At least about 200, and 200 for **each** group that is to be compared, is the rule of thumb of the makers of such software; others say 100 as the least or 300 in all. To calculate it: the score of a person mostly spreads by about 0.5, so 200 people give a margin of about ±0.07 (`ux_stats.py size-mean --sd 0.5 --margin 0.07` in `xnm-ux-statistics`); take the spread from your pilot. Many people do not repair a list that was badly chosen or the wrong people asked: `choosing-people.md` in the references of `xnm-discovery-plan`.
+
+## Scoring
+`python scripts/maxdiff.py score design.csv answers.csv` with one row for each person and set: person, version, set, best, worst.
+
+**Score = (times best − times worst) ÷ times shown,** for each person, then the mean: +1 always best, 0 as often best as worst, or never chosen, −1 always worst. The script gives the interval over **people** (sets of one person are not independent), names items that are not told apart, leaves out incomplete answers and says how many, and names answers that look like clicking anywhere. Groups named beforehand: `--by group`.
+
+This count is enough for the order of a balanced list in a whole group. **Not enough** for the score of single persons, for segments looked for in the data, for "which three features together reach most people" (TURF), and for designs with forbidden pairs or uneven sets. That needs a hierarchical Bayes model, in survey software or by a statistician. Never call the count a share of preference.
+
+## Reading it
+| Do | Not |
+|---|---|
+| "Of these 12, people choose 'see the total' most often as most important: +0.46 (0.39 to 0.53)" | "46% want it" |
+| Speak of blocks: "the first three are not told apart from each other" | A rank for every item, or the second decimal |
+| "Last **in this list**": it may still be wanted. "First": the best of these, perhaps not worth building | "Nobody needs it", "users demand it" |
+| Look at best and worst apart. Often both best and worst: people are divided, look at the groups | Only the difference, in which a divided item looks like one nobody cares about |
+| Compare groups by the order and the gaps, with intervals | A higher score in group A as "A wants it more": it is higher only against the other items |
+| Compare with another survey only if the list was the same. One item more or less changes all scores | Scores from two lists in one chart |
+
+Before a decision: effort, strategy and duties are not in here; the result is **one** column of evidence for `xnm-prioritization`. Set the top against behaviour, and hold on to an item that matters much to a small group, above all for access or safety.
+
+## Hand over
+Question and list word for word and where the items came from; who was asked, how many answered, how many were left out and why; sets, versions; the table with best, worst, score and interval; the blocks; groups that were named beforehand; what the reasons say; what it does not say.
+
+**Sources:** items in a set, balance, linking, counting against models, the relative scale and anchoring: Sawtooth Software, "The MaxDiff System Technical Paper" (version 9, 2020), and its "MaxDiff Calculator & Design Guidelines" (three times each, under half the list, 200 people). 300 in all, 8 to 25 items: Qualtrics, "MaxDiff Analysis Technical Overview". 100 as the least, and that it gives no reasons: Bentley University User Experience Center. Ratings tell items apart less well, best-worst takes about three times as long: "How Good Is Best-Worst Scaling?", Quirk's (the magazine of the trade). Normalised best-worst scores rest on the maxdiff model, though a closed-form solution fitted several data sets better: Marley, Islam and Hawkins, Journal of Choice Modelling (2016; summary read). Several of these firms sell such software. The rules for items, the spread of 0.5 and the reading table are our own.
+
+---
+
+## File: `references/measurement.md`
+
+# Can this score be trusted, and may the groups be compared?
+
+Read when several answers are added to one score, when a questionnaire is shortened, changed or translated, when scores are followed over time, or when groups, countries or languages are set side by side. Whether the score measures the right thing at all: `validity.md` (V1) in the references of `xnm-research-review`. Calculations: `scripts/ux_stats.py` of `xnm-ux-statistics`.
+
+Three questions, in this order. A no ends the way:
+1. **Does it measure what we mean?** (validity)
+2. **Would it give the same again?** (reliability)
+3. **Does it measure the same in both groups?** (fair comparison)
+
+A scale can be steady and wrong, like a clock that is always ten minutes fast. It cannot be right and unsteady.
+
+## 1. Take, change or make a scale
+| Way | Then |
+|---|---|
+| **Known questionnaire, word for word** | reliability from its publication is a first sign; it belongs to those people, not to yours. Give your own figure when you have the answers |
+| **Known, but changed** (word swapped, item left out, other number of points, other language) | say what was changed. Published averages and marks no longer hold without a check |
+| **Own scale** | only if none fits. Write down what is meant and what not; more items than needed; let people explain each one; first round to choose the items, **a second round with other people** to judge the scale |
+| **One question** | often enough for something plain and concrete ("How easy was this task?"). Its steadiness can only be shown by asking again |
+
+Items that say the same thing in other words raise the figure and tell nothing new.
+
+## 2. Is it steady?
+| What could make it waver | Look at | Script |
+|---|---|---|
+| the choice of items | do they go together: Cronbach's alpha, or better omega | `scale answers.csv:Q1,Q2,Q3 --reverse Q2 --range 1-5` |
+| the day | the same people again, nothing having changed in between: ICC for absolute agreement | `retest answers.csv:first,second` |
+| the one who judges | two people judge the same: `two-readers.md` in the references of `xnm-qualitative-analysis` | `agreement` |
+
+Before calculating: one row for each person, missing answers decided on, items worded the other way round turned.
+
+**Reading alpha.**
+- It says how closely the items go together. It does **not** show that they measure one thing; two topics in one scale can still give a high figure. That takes a factor analysis with a statistics package.
+- It assumes that every item counts the same. Where that is not so it is usually too low, and errors that items share can make it too high. **Omega** does without the first assumption: ask for it when a package is at hand. Two items: the Spearman-Brown figure, which the script adds.
+- 0.7 is a habit, not a law. More is needed to judge one person than to compare large groups. Near 1 it often means the same question asked over and over.
+- Always with its interval. With 20 people it is so wide that "0.78" says little.
+- "Alpha without it" is a hint for reading the item again, not an order to delete. An item goes only if its content can be spared, and the shorter scale is checked with new people.
+- Items that together **make up** the thing (price, speed and range make up an offer) need not go together. Alpha is the wrong question there; report them one by one.
+
+**Reading a repeat.** Far enough apart that people forget their answers, near enough that nothing has changed; say which gap and why. The lower end of the interval counts, not the middle. Common words: below 0.5 poor, up to 0.75 moderate, up to 0.9 good; the authors who propose them ask for 30 or more different people. A shift of all lowers the figure on purpose. "Smallest change of one person": below it a rise from 62 to 66 is noise **for that person**; a mean of many people can still have moved.
+
+**A low figure** makes real differences and relations look smaller. So "no effect" with an unsteady scale is not shown.
+
+## 3. May the groups be compared?
+Two countries, two languages, young and old, telephone and web, with and without a screen reader: a gap between their scores is a gap in the thing, **or** in how the questions were understood, how the scale was used, how they were asked, or who answered. Go down the list; stop at the first that cannot be answered.
+
+| Ask | Looks like a fault | What helps |
+|---|---|---|
+| **Same thing meant?** Does the idea exist in both? | "privacy" that means the family in one place and companies in the other | conversations in both groups before the survey; else two studies |
+| **Same question?** | translated word for word; "fair" that became "good"; a step missing | two translators apart, a talk about the differences, somebody who decides, a trial with people in **each** language, all of it written down. Translating back and comparing shows little: judge the text in the new language itself |
+| **Asked the same way?** | app here, telephone there; read aloud to some; another season | the same, or both ways within each group, so that the way can be told apart |
+| **Scale used the same way?** | one group likes the ends, one the middle, one says yes more easily | below |
+| **Do the items work the same?** | one item is far lower in one group while the others agree | below |
+| **Same kind of people?** | customers of ten years here, newcomers there | compare like with like; name what differs |
+
+**How a scale is used differs between countries.** In a study of 26 of them agreeing, ends and middle were chosen differently by region, and the language of the questionnaire mattered too. What helps, beforehand: ask about the thing instead of agreement; ask what was done, how often, when last; let people choose or rank (`maxdiff.md`). Afterwards: show the whole distribution, not only the mean. **Not:** setting each group's own mean to zero and then comparing the means; that wipes out the very difference asked about.
+
+**Do the items work the same?** (measurement invariance) This needs a model, a statistics package and somebody who knows it, and many people in each group; with 30 each it cannot be settled. What each step allows:
+
+| Shown to be the same | You may compare |
+|---|---|
+| nothing, or not checked | within each group only: which item is lowest, how it moves over time |
+| the same items belong together | that the idea has the same parts |
+| and each item counts as much | how the score goes with other things in each group |
+| and people of equal opinion give equal answers | **the means** |
+
+The last step is the one that is claimed and seldom checked. In 126 published articles it held fully in a little over half of the checks. If only one or two items fail, a specialist can free them and see whether the result stays; otherwise no comparison of means.
+
+**A first look without a model:** `scale answers.csv:Q1,Q2,Q3 --by language` gives the figure for each group and how far each item stands from the middle of the items. An item that stands elsewhere in one group is read again with people of that group. No such item is **not** a proof.
+
+## 4. When it cannot be shown
+Most product teams end here, and that is no failure. In this order:
+1. **Compare with something that does not hang on a scale:** done or not, errors, came back, contacts to support.
+2. **Compare each group with itself:** before and after, this task against that one, the lowest item. Then set the *movements* side by side, with care.
+3. **Say it as it is:** "Answers in A were on average 0.4 higher than in B. Whether A is more satisfied or answers more kindly is not known."
+4. No ranking of countries, no target such as "all markets above 4.2", no bonus on it.
+
+The same holds for a mark from outside (an average for a known scale): same words, same moment, similar people, or it is no measure for you.
+
+## 5. How to report it
+Name and version of the scale, changes, language, how it was asked · people in each group · the figure for steadiness **in this data**, with interval and kind · what was checked for the comparison, and what not · the sentence that holds.
+
+| Weak | Strong |
+|---|---|
+| "The scale is validated." | "Known scale, one word changed; alpha here 0.84 (95 % interval 0.80 to 0.88, 5 items, 160 people)." |
+| "Alpha is 0.9, so it measures trust." | "The items go together. That it is trust rests on the interviews and on who left afterwards." |
+| "Country A 4.4, country B 3.8: people in A are happier." | "A answered 0.6 higher. Not checked whether the scale works alike; both finish the task equally often." |
+
+**Sources:** what alpha assumes, omega: Daniel McNeish, "Thanks Coefficient Alpha, We'll Take It From Here", Psychological Methods (2018). Two items: Eisinga, te Grotenhuis and Pelzer, International Journal of Public Health (2013). Repeat, ICC for absolute agreement: Qin and others, Quality of Life Research (2019); words for its size, interval, 30 people: Koo and Li, Journal of Chiropractic Medicine (2016). Steps of invariance, what each allows, how often it holds: Putnick and Bornstein, Developmental Review (2016). Use of scales by country: Anne-Wil Harzing, "What if fully agree doesn't mean the same thing across cultures?" (2017), on her study of 26 countries (2006); remedies and effects: Van Vaerenbergh and Thomas, International Journal of Public Opinion Research (2013). Questionnaires in several languages: Cross-Cultural Survey Guidelines, University of Michigan, chapter on translation. The order of questions, the first look by item and part 4 are our own. The examples are invented.
+
+---
+
+© 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

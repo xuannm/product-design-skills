@@ -1,6 +1,6 @@
 # xnm-discovery-plan
 
-> Work out what has to be learned before deciding, and how: the problem, what is known and assumed, the research questions, the method that fits, whom to ask and what such a sample allows one to say; studies of a market, a concept or a brand; the opportunity solution tree; and the set of Word and Excel files to run a study (plan, guide, invitations, consent draft, task cards, study book). Use at the start of a project, when somebody asks which research to do, what to find out next among several needs and ideas, or wants the material prepared, how to choose people, whether a concept is any good, or to check a research plan for bias before it runs. Not for writing one study's guide, form or tasks (use xnm-user-interviews, xnm-survey-design or xnm-usability-test-plan), judging finished conclusions (use xnm-research-review), deciding the direction (use xnm-ux-strategy), the whole project (use xnm-design-thinking-plan) or choosing a skill (use xnm).
+> Work out what has to be learned before deciding, and how: the problem, what is known and assumed, the research questions, the method that fits, whom to ask and what such a sample allows one to say; studies of a market, a concept or a brand; the opportunity solution tree; and the set of Word and Excel files to run a study (plan, guide, invitations, consent draft, task cards, study book). Use at the start of a project, when somebody asks which research to do, what to find out next among several needs and ideas, or wants the material prepared, how to choose people or include disabled, older or low-literacy ones, whether a concept is any good, or to check a research plan for bias before it runs. Not for writing one study's guide, form or tasks (use xnm-user-interviews, xnm-survey-design or xnm-usability-test-plan), judging finished conclusions (use xnm-research-review), deciding the direction (use xnm-ux-strategy), the whole project (use xnm-design-thinking-plan) or choosing a skill (use xnm).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -36,6 +36,7 @@ If one of these is missing, assume the likeliest, say so in the answer and go on
 | "What should we research next?" with needs, ideas or a backlog on the table; an opportunity solution tree | `references/opportunity-tree.md`: one thing to find out first, and why |
 | A market, customer groups, how a brand is seen, changes over time | `references/market-studies.md` |
 | "Whom do we ask?", "how many?", "is this representative?" | `references/choosing-people.md` |
+| Disabled or older people, people who read with difficulty or are unsure with technology: finding, inviting, holding sessions, what it shows | `references/including-people.md` |
 
 ## Process
 1. **Reframe the request as a problem.** If the brief names a solution ("add a chatbot"), ask what it is meant to achieve and for whom, and write that down as the starting problem.
@@ -67,7 +68,7 @@ If one of these is missing, assume the likeliest, say so in the answer and go on
 | DSCV-06 | Every method comes with what it cannot show for this question |
 | DSCV-07 | No number of participants without its reason. For a figure: the precision or the smallest difference that matters, the significance level and power, the base rate and the design; what is not known is asked for or declared as an assumption |
 | DSCV-08 | A small qualitative sample is chosen for variety and never called representative. "How many to be representative" is answered with what it depends on first, then with cases, never with one bare number |
-| DSCV-09 | Who cannot take part because of the way of recruiting, the place, the language or the tool is named, with a remedy |
+| DSCV-09 | Who cannot take part because of the way of recruiting, the place, the language or the tool is named, with a remedy: `references/including-people.md` |
 | DSCV-10 | In a check, a fault is one that would change what the study can show. Taste is not a fault |
 
 ## Weak and strong
@@ -167,7 +168,7 @@ It describes the chance of a random draw. For people who chose themselves, a pan
 **More answers do not repair a leaning.** A thousand wrong ones are more convincing, not more right.
 
 ## Who is missing
-Compare those who answered with something known about all: how long a customer, how often, region, device. Name those who left, who never came, who do not use this channel, language, hours or tool. If the leaning is tied to the topic, it is the main finding about the study. Weighting mends known traits only.
+Compare those who answered with something known about all: how long a customer, how often, region, device. Name those who left, who never came, who do not use this channel, language, hours or tool. Those whom a channel or a tool shuts out, and how to reach them: `including-people.md`. If the leaning is tied to the topic, it is the main finding about the study. Weighting mends known traits only.
 
 ## The screener
 Ask for behaviour lately, among several choices, so that nobody sees which answer is wanted. Who is in, who is out, why. No more personal data than the choice needs. Say what it is about, how long, the thank-you, how to stop, and that a no has no consequence. People who depend on the one who asks (staff, pupils, tenants) need a way to refuse unseen.
@@ -240,6 +241,81 @@ A **fake door** (a button for something that does not exist) says at once that i
 |---|---|---|---|---|---|---|---|
 
 Few people: "5 of 8 said back …". Verdict: go on · change this and ask again · drop · not known yet.
+
+---
+
+## File: `references/including-people.md`
+
+# Research with people who are usually left out
+
+Read when disabled people, older people, people who read with difficulty or people who are unsure with technology should take part, or when a plan leaves them out. How many people and what a sample may say: `choosing-people.md`. Whether a design keeps to the standard: `xnm-accessibility-review`. Children: `xnm-young-users-review`.
+
+## 1. Which of two studies is it?
+| | An ordinary study that leaves nobody out | A study about access |
+|---|---|---|
+| Question | the same as for everybody | where does the way with this aid or this difficulty break? |
+| People | some in every round, among the others | several who share a way of using the product, such as a screen reader |
+| Before it | the same preparation as for the others | a quick check of the obvious barriers, and repair. Nobody's hour is spent on a missing label that a tool finds |
+| May say | what goes wrong for these people too | which barriers there are, for those who took part. Not that the product is accessible |
+
+The first is the default. Once a year with "the disabled users" is no substitute, and "disabled" is not one group: someone who is blind and someone who tires quickly share no barrier. Choose by **how people use the product**: by ear, with enlarged text, with the keyboard or the voice, without sound, with little reading, with a helper. Nobody can cover all of it. Take the ways that this product is likely to fail first, and name the rest as not tested.
+
+Older is not a difficulty in itself. Among people of 75 some do everything online and some nothing: choose by experience, sight, hearing and hands, not by age alone.
+
+## 2. Finding them
+- **Ask everybody the same question,** in the screener: "Is any of these difficult for you, even with glasses or a hearing aid: seeing, hearing, moving about, using your hands, remembering or concentrating, reading, speaking?" with *no, some, a lot, cannot do it, rather not say*. Then: "Do you use anything that helps you with a phone or computer?" Many who have a difficulty do not call themselves disabled. **No diagnosis is asked for:** it is not needed, and it is health data.
+- **Reading:** do not test it and do not name it as the reason. Ask, for instance, how sure somebody feels filling in forms alone, or who helps with letters. Schooling or income are only rough signs.
+- **Where:** organisations of disabled people, libraries, adult education, advice centres, clubs for older people, relatives and helpers. By telephone, on paper and in person. An online panel finds those who already manage online. An organisation that opens a door is paid or thanked too.
+- **Time:** allow a month, for rare needs six to eight weeks.
+- **Pay** the same as for others, and on top what taking part costs: taxi, helper, interpreter. Ask first in which form: money can affect a benefit.
+- **Not enough:** colleagues with a disability for a product they know from inside; the same three testers every time; a helper answering for the person.
+
+## 3. Before the session
+One call or message, to everybody: what they use, what they need, how long is comfortable, how they like to be reached. Then plan:
+
+| Way of using | Prepare | In the session |
+|---|---|---|
+| **By ear** (screen reader) | their own device and settings, at their place or remote; links and consent by email beforehand, in a format their reader can read; a prototype made of pictures says nothing here, it needs real markup | record the reader's voice too; no messages in the chat, they talk over the reader; describe the room and who is in it |
+| **Enlarged, strong contrast** | their own screen; paper in large print; light without glare | leave their zoom as it is, also when the layout breaks: that is the finding |
+| **Without sound** | ask which: sign language, captions, lip-reading, writing. Book the interpreter early, send them the script and the names, plan breaks or two of them | look at and speak to the person, not the interpreter; one speaks at a time; nobody can watch a screen and an interpreter at once, so wait |
+| **Hands, movement** | step-free way, table that fits a wheelchair, their own switch, keyboard or voice | do not take the mouse; tiring is an observation |
+| **Memory, attention, learning** | plain words, pictures, the plan sent before; fewer tasks, cut into parts; a card for "found it" and "I am stuck" | say and show each task; repeat it as often as wanted; breaks; time with no task is often the richest |
+| **Little reading** | a familiar place, somebody they know who may introduce you; the way they really go online, often a phone with little data | read everything aloud, for all participants alike; "What would you tell a friend this says?" and "What would you do now?" show more than "Is it clear?" |
+| **Unsure with technology** | in person; by telephone for a talk, not for a test | long start, no hurry, glasses at hand; "the page is being tested, not you" |
+
+Double the time for setting up, leave an hour between sessions, pilot with **one person who uses the same aid**. A session may be split in two.
+
+## 4. Consent
+Information that somebody cannot read is no information. Large print, a file for the screen reader, easy words with pictures, read aloud, a spoken yes on the recording. Let the person say in their own words what will happen; explain again what was missed. A difficulty does not mean that somebody cannot decide. If that is truly in doubt, ask the person **and** whoever is responsible for them, and settle the rules of the country and of ethics review before inviting anyone. Consent form: `study-kit.md`.
+
+## 5. In the session
+- Ask before helping, and do not guess what somebody can do. "See you later" is fine. Use the word the person uses for themselves.
+- A helper may assist with speech, hands or calm. Agree at the start that the person answers; write down what the helper did.
+- **Thinking aloud** competes with a screen reader, with an interpreter and with concentration. Choose: speak at pauses, or do the task first and talk it through afterwards. In one comparison with 8 blind and 8 sighted people, talking afterwards showed more problems and was more tiring.
+- An aid that fails is first of all a cause to look into. Note device, browser, aid with version, own settings, and how practised the person is.
+- Pain, tiredness or shame: pause, offer to stop, full pay.
+
+## 6. What it shows
+- **One cause or several:** the product, the browser, the aid, or a way of working the person did not know. Say which it was and how you know; a second person with the same aid, or a look at the code, tells them apart. A problem that everybody has is a problem of the design and not "of the blind participant".
+- **One person who is shut out is a finding,** with "1 of 1 who used a screen reader". It is not averaged away by those without the difficulty, and it is not "blind users cannot".
+- **Times are not pooled and not compared** between people with and without an aid. Compare the same person on two versions, or look at done, done with help, shut out.
+- **Tests with people do not replace the check against the standard,** nor the other way round.
+- **Privacy:** in a small group, an aid plus a town plus an age is a name. Report the way of using, not the condition. Needs and difficulties are kept apart from the notes and deleted early.
+
+## 7. Other methods
+| Method | Watch |
+|---|---|
+| Survey | try the form with keyboard and reader; no grids, sliders or dragging; offer telephone or paper, and note who used which |
+| Diary | spoken entries, photographs, a short call instead of writing |
+| Card sort, tree test, first click | many tools rely on dragging or on a picture: sort real cards, or read the choices aloud |
+| Analytics | use of an aid is mostly not visible there, and must not be guessed |
+
+## 8. Nobody can be reached
+Say so, and what therefore stays unknown. Check against the standard, talk to somebody who teaches or supports these people, and mark both as second-hand. **Not:** colleagues with a blindfold (such exercises leave out the skill people have built up over years, and raised pity more than understanding), or an invented participant.
+
+**Weak and strong:** "Tested with 6 users, all fine" · "6 people, two with enlarged text, one of them over 70; nobody used a screen reader or a keyboard alone. For them nothing is shown."
+
+**Sources:** sessions, own aids, consent, lead times, access needs: GOV.UK Service Manual, "Running research sessions with disabled people", "Finding participants for user research" and "Getting informed consent for user research", and the GDS user research blog, "Conducting remote research with people with access needs" (2020). Causes of a problem, check first, no general statement from a few: W3C WAI, "Involving Users in Evaluating Web Accessibility". Older people: Megan Chan, "Usability Testing with Older Adults", Nielsen Norman Group (2023). Little reading: "Health Literacy Online", US Office of Disease Prevention and Health Promotion (2016). An hour between sessions, room, small tasks: Peter McNally, Smashing Magazine (2018). Cards and easy words: dxw, "Including people with learning disabilities in research" (2019). Asking about difficulties: after the Washington Group Short Set, shortened and changed here, so its figures must not be compared with ours. Thinking aloud: Savva, Petrie and Power, INTERACT (2015). Blindfolds: Nario-Redmond and others, Rehabilitation Psychology (2017), read through its press release. Working with interpreters, the table by way of using and the rule on times are common practice or our own judgement.
 
 ---
 
@@ -341,7 +417,7 @@ Logs, tickets, search words, sales calls, an old study, a colleague at the count
 | In the field or controlled | the surroundings shape it | versions must be compared fairly |
 | Once or over time | a state | learning, habits, wear |
 
-Access for all: a way to take part without a camera, without fast internet, with a screen reader or a helper, in their language, outside working hours; travel paid. A panel or tool that shuts people out is a sampling fault.
+Access for all: a way to take part without a camera, without fast internet, with a screen reader or a helper, in their language, outside working hours; travel paid. A panel or tool that shuts people out is a sampling fault. How to do it: `including-people.md`.
 
 ## How many people?
 To understand, no number is a rule; to measure, it is calculated from what must be told apart. Ways to choose people, how many, and what each allows one to say: `choosing-people.md`.
@@ -459,7 +535,8 @@ A warm-up question may be closed. An open question about the last time is not le
 | Screener that gives itself away | "Do you often shop online?" | recent behaviour among several options |
 | Hunting for a yes | "to confirm that…", no result that would count against it | write down beforehand what would show the idea wrong |
 | Culture and language | scales, examples, politeness or family names that hold in one country only; translated word for word | somebody from there reads it; pilot in that language |
-| Shut out | app or video only, small print, working hours, no helper, one language | another way to take part |
+| Shut out | app or video only, small print, working hours, no helper, one language | another way to take part: `including-people.md` |
+| Comparison of scores | groups, countries or languages to be ranked by a score, with no word on whether the scale works alike in them | `measurement.md` in the references of `xnm-survey-design` |
 | Scale | unbalanced, no "does not apply", agreement with statements all in one direction | balanced, complete, mixed |
 | No pilot | first session is the real one | one run with somebody from outside |
 | No plan for the answers | "we will look at it then" | which question is answered by what, what counts as enough |
@@ -513,7 +590,7 @@ Without Python: give the texts of the files one after another, as tables to past
 
 - Read before the session, not at its beginning; explained again at the start in two sentences; asked again at the end, since only then people know what they said.
 - Each choice by itself. Somebody may take part and refuse the recording: then notes only. A refusal of observers or of the AI service is entered in the study book and kept to.
-- Other ways to agree: read aloud with a spoken yes that is recorded, large print, a helper of their choice.
+- Other ways to agree: read aloud with a spoken yes that is recorded, large print, a helper of their choice. What to prepare for whom: `including-people.md`.
 - Minors, and people who cannot decide alone, need a form of their own and the agreement of a parent or guardian. Employees whose boss invites them can hardly refuse: say to both sides that the boss does not learn who took part or said no.
 - Somebody withdraws: status "withdrawn" in the study book, then recording, transcript, notes and contact are deleted. The code is not used again.
 - The incentive is paid also to those who stop early. It is told as an amount in the invitation, not as a surprise.

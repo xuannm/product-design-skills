@@ -1,6 +1,6 @@
 ---
 name: xnm-discovery-plan
-description: "Work out what has to be learned before deciding, and how: the problem, what is known and assumed, the research questions, the method that fits, whom to ask and what such a sample allows one to say; studies of a market, a concept or a brand; the opportunity solution tree; and the set of Word and Excel files to run a study (plan, guide, invitations, consent draft, task cards, study book). Use at the start of a project, when somebody asks which research to do, what to find out next among several needs and ideas, or wants the material prepared, how to choose people, whether a concept is any good, or to check a research plan for bias before it runs. Not for writing one study's guide, form or tasks (use xnm-user-interviews, xnm-survey-design or xnm-usability-test-plan), judging finished conclusions (use xnm-research-review), deciding the direction (use xnm-ux-strategy), the whole project (use xnm-design-thinking-plan) or choosing a skill (use xnm)."
+description: "Work out what has to be learned before deciding, and how: the problem, what is known and assumed, the research questions, the method that fits, whom to ask and what such a sample allows one to say; studies of a market, a concept or a brand; the opportunity solution tree; and the set of Word and Excel files to run a study (plan, guide, invitations, consent draft, task cards, study book). Use at the start of a project, when somebody asks which research to do, what to find out next among several needs and ideas, or wants the material prepared, how to choose people or include disabled, older or low-literacy ones, whether a concept is any good, or to check a research plan for bias before it runs. Not for writing one study's guide, form or tasks (use xnm-user-interviews, xnm-survey-design or xnm-usability-test-plan), judging finished conclusions (use xnm-research-review), deciding the direction (use xnm-ux-strategy), the whole project (use xnm-design-thinking-plan) or choosing a skill (use xnm)."
 ---
 
 # Discovery Plan
@@ -33,6 +33,7 @@ If one of these is missing, assume the likeliest, say so in the answer and go on
 | "What should we research next?" with needs, ideas or a backlog on the table; an opportunity solution tree | `references/opportunity-tree.md`: one thing to find out first, and why |
 | A market, customer groups, how a brand is seen, changes over time | `references/market-studies.md` |
 | "Whom do we ask?", "how many?", "is this representative?" | `references/choosing-people.md` |
+| Disabled or older people, people who read with difficulty or are unsure with technology: finding, inviting, holding sessions, what it shows | `references/including-people.md` |
 
 ## Process
 1. **Reframe the request as a problem.** If the brief names a solution ("add a chatbot"), ask what it is meant to achieve and for whom, and write that down as the starting problem.
@@ -64,7 +65,7 @@ If one of these is missing, assume the likeliest, say so in the answer and go on
 | DSCV-06 | Every method comes with what it cannot show for this question |
 | DSCV-07 | No number of participants without its reason. For a figure: the precision or the smallest difference that matters, the significance level and power, the base rate and the design; what is not known is asked for or declared as an assumption |
 | DSCV-08 | A small qualitative sample is chosen for variety and never called representative. "How many to be representative" is answered with what it depends on first, then with cases, never with one bare number |
-| DSCV-09 | Who cannot take part because of the way of recruiting, the place, the language or the tool is named, with a remedy |
+| DSCV-09 | Who cannot take part because of the way of recruiting, the place, the language or the tool is named, with a remedy: `references/including-people.md` |
 | DSCV-10 | In a check, a fault is one that would change what the study can show. Taste is not a fault |
 
 ## Weak and strong

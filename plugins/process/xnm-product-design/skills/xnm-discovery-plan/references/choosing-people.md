@@ -66,7 +66,7 @@ It describes the chance of a random draw. For people who chose themselves, a pan
 **More answers do not repair a leaning.** A thousand wrong ones are more convincing, not more right.
 
 ## Who is missing
-Compare those who answered with something known about all: how long a customer, how often, region, device. Name those who left, who never came, who do not use this channel, language, hours or tool. If the leaning is tied to the topic, it is the main finding about the study. Weighting mends known traits only.
+Compare those who answered with something known about all: how long a customer, how often, region, device. Name those who left, who never came, who do not use this channel, language, hours or tool. Those whom a channel or a tool shuts out, and how to reach them: `including-people.md`. If the leaning is tied to the topic, it is the main finding about the study. Weighting mends known traits only.
 
 ## The screener
 Ask for behaviour lately, among several choices, so that nobody sees which answer is wanted. Who is in, who is out, why. No more personal data than the choice needs. Say what it is about, how long, the thank-you, how to stop, and that a no has no consequence. People who depend on the one who asks (staff, pupils, tenants) need a way to refuse unseen.

@@ -30,6 +30,7 @@ A sentence that holds two statements ("half give up because it is long") is take
 | The sign mixes two things | a long visit: absorbed or lost? | what separates the two, such as a recording or whether the goal was reached |
 | Reaction to being studied | politeness to the maker, watched behaviour, guessing what is wanted, the charm of the new | neutral person, logs, a look some weeks later |
 | Home-made scale | "UX score 8.2" | an established questionnaire, unaltered; or report the single items |
+| A scale that works differently in two groups | countries, languages or ages ranked by a mean score | a check that the items work alike; otherwise a measure without a scale, or each group against itself (`measurement.md` in the references of `xnm-survey-design`) |
 
 **V2 Number: is the pattern really there, and how large?** (statistical conclusion validity)
 
@@ -38,7 +39,7 @@ A sentence that holds two statements ("half give up because it is long") is take
 | Too few to see it | "no difference" from a small sample | the interval; "not shown" instead of "equal" |
 | Searched until found | one of many segments or measures is reported, or the test was stopped when it looked good | what was fixed beforehand; all comparisons shown |
 | Rows that are not separate | sessions, visits, attempts or mentions counted as participants | participants as the unit; events only with the number of participants behind them, or "number of people unknown" |
-| Noisy measure or uneven sessions | different moderators, prompts, tracking gaps | the same procedure; how much is missing |
+| Noisy measure or uneven sessions | different moderators, prompts, tracking gaps; a score with no word on its reliability | the same procedure; how much is missing; the reliability in this data |
 | Real but tiny | "significant" with no size | the size, against what would change the decision |
 
 Calculations: `xnm-ux-statistics`.

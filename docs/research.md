@@ -8,6 +8,7 @@ Say what you want to know, or hand over what you have. Nobody has to name a meth
 | a question | "Many people start the order and never finish it. How do we find out why?" | the way to learn it, what it will not show, whom to ask |
 | a plan or a guide | "Would you run this study like this?" | what would spoil the result, with better wording; what is right stays |
 | a study to run | "Get everything ready so that I can start asking people next week." | Word and Excel files: plan, guide, messages, consent draft, notes, with shared IDs |
+| people you usually miss | "Half of our customers are over 65, and some cannot see the screen. How do we ask them?" | where to find them, what to prepare for each, how to hold the session, what it shows |
 | a guide to try out | "Be somebody who hardly says a word, and let me ask." | a rehearsal with an invented participant, then what to change in your questions |
 | sessions under way | "Three done. What do I still need from the next one?" | what is covered, what is thin, one to three changes |
 | a raw recording text | "There are names all over this one." | a clean copy with codes, times and unclear places, made on your own computer |
@@ -18,12 +19,17 @@ Say what you want to know, or hand over what you have. Nobody has to name a meth
 | a design and research of your own | "Which parts of this checkout do we know, and which do we only believe?" | the main choices with evidence, conflict or assumption |
 | a release ahead | "We go live on Monday. Write down what we think will happen." | a prediction that can turn out wrong, with the value now and the day to look |
 | numbers after a release | "Two months later: were we right about the reminder?" | what came, which link broke, whether the insight goes up, down or stays |
+| scores from several countries | "Our rating is higher in Spain than in Japan. Are they happier there?" | whether the scale holds, what may be compared, a sentence that is true |
 | many needs and ideas | "There are twenty things we could look into. Which one first?" | a tree of needs, ideas and assumptions, one thing to find out first |
 | findings and a requirement list | "What should change in the list because of this?" | proposals with evidence; nobody approves them but you |
 
 **Vietnamese:** "Nhiều người đặt hàng nửa chừng rồi bỏ, làm sao biết được lý do?"
 
 **Vietnamese:** "Khảo sát thì khen mà số liệu lại thấy ít ai mở, vậy tin bên nào?"
+
+**Vietnamese:** "Muốn hỏi cả người lớn tuổi mắt kém thì chuẩn bị thế nào?"
+
+**Vietnamese:** "Điểm hài lòng nước này cao hơn nước kia, so vậy có đúng không?"
 
 **Vietnamese:** "Mấy kết luận này có đủ chắc để làm luôn không?"
 

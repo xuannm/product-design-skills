@@ -1,6 +1,6 @@
 ---
 name: xnm-ux-statistics
-description: "Do the calculations for UX data: confidence intervals, comparisons, sample sizes. Use to analyse quantitative results or check a claim such as B is better than A. Not for choosing what to measure (use xnm-ux-metrics-heart), designing an experiment (use xnm-ab-test-plan), funnels and heatmaps (use xnm-behavior-analytics-review) or qualitative data (use xnm-qualitative-analysis)."
+description: "Do the calculations for UX data: confidence intervals, comparisons, sample sizes, reliability of a scale. Use to analyse quantitative results or check a claim such as B is better than A. Not for choosing what to measure (use xnm-ux-metrics-heart), designing an experiment (use xnm-ab-test-plan), funnels and heatmaps (use xnm-behavior-analytics-review) or qualitative data (use xnm-qualitative-analysis)."
 ---
 
 # UX Statistics
@@ -47,11 +47,13 @@ No industry knowledge stands here. If the request names or shows an industry or 
    | Mean · task time | `mean file.csv:score` · `mean file.csv:seconds --times` |
    | Two means, times or the same people | `compare-means a.csv:score b.csv:score`, with `--times` or `--paired` |
    | Two people coding the same units, one code | `agreement 18 3 2 40` (both, only the first, only the second, neither) |
+   | Items that make one score: Cronbach's alpha and each item, also for each group | `scale file.csv:Q1,Q2,Q3 --reverse Q2 --range 1-5 --by language` |
+   | The same people measured again: ICC | `retest file.csv:first,second` |
    | Most and least important, chosen in sets (MaxDiff) | not here: `maxdiff.py score` in the scripts of `xnm-survey-design` |
    | How many, for a share · a mean | `size-rate --margin 5 --population 640 --answer 22` · `size-mean --sd 20 --margin 5` |
    | How many, to tell two apart | `size-compare-rates 40 50` · `size-compare-means --sd 20 --difference 10` |
 
-   Look at the values first: missing ones, attempts broken off, one person twice. The script refuses empty cells and does not choose the test for you. For the median, more than two versions and anything else, write the calculation and show it.
+   Look at the values first: missing ones, attempts broken off, one person twice. What alpha and ICC do not show, and when groups may be compared: `measurement.md` in the references of `xnm-survey-design`. The script refuses empty cells and does not choose the test for you. For the median, more than two versions and anything else, write the calculation and show it.
 6. **Report** the estimate, the interval, the test, the p-value and the size of the difference, then what it means for the decision.
 
 ## Rules

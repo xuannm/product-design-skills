@@ -52,7 +52,7 @@ Logs, tickets, search words, sales calls, an old study, a colleague at the count
 | In the field or controlled | the surroundings shape it | versions must be compared fairly |
 | Once or over time | a state | learning, habits, wear |
 
-Access for all: a way to take part without a camera, without fast internet, with a screen reader or a helper, in their language, outside working hours; travel paid. A panel or tool that shuts people out is a sampling fault.
+Access for all: a way to take part without a camera, without fast internet, with a screen reader or a helper, in their language, outside working hours; travel paid. A panel or tool that shuts people out is a sampling fault. How to do it: `including-people.md`.
 
 ## How many people?
 To understand, no number is a rule; to measure, it is calculated from what must be told apart. Ways to choose people, how many, and what each allows one to say: `choosing-people.md`.

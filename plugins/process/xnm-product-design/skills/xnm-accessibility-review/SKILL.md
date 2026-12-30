@@ -114,7 +114,7 @@ Level: C blocks a task for some users, M makes it hard, m is a lesser barrier. B
 | AX-21 | A11Y-08 | – |
 
 ## What a design review cannot settle
-List these for testing on the build: screen-reader output and announcements, real focus order, zoom and reflow in the browser, behaviour with voice control and switch access, captions' accuracy, and anything that depends on code. Recommend testing with people who use assistive technology; a review does not replace it.
+List these for testing on the build: screen-reader output and announcements, real focus order, zoom and reflow in the browser, behaviour with voice control and switch access, captions' accuracy, and anything that depends on code. Recommend testing with people who use assistive technology; a review does not replace it. How to find them, hold the sessions and read the result: `including-people.md` in the references of `xnm-discovery-plan`.
 
 ## Every problem is a finding
 - Every problem seen in the material is a row of the findings table. A note, a remark below the table or a list "worth improving" is no place for a problem.

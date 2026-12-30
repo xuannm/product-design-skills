@@ -7,6 +7,8 @@
   python ux_stats.py agreement 18 3 2 40                        two people, one code: both gave it 18, only the first 3, only the second 2, neither 40 (Cohen's kappa)
   python ux_stats.py mean "72.5 80 65"  [--times]               mean with its t interval; --times: geometric mean, for task times
   python ux_stats.py compare-means "41 38 55" "30 29 44" [--times] [--paired]     Welch, or paired t
+  python ux_stats.py scale answers.csv:Q1,Q2,Q3 [--reverse Q2 --range 1-5] [--by language]      items that make one score: Cronbach's alpha, each item
+  python ux_stats.py retest answers.csv:first,second            the same people measured again: ICC for absolute agreement, noise of one person's score
   python ux_stats.py size-rate --margin 5 [--share 50] [--population 640] [--answer 22]      people needed for a margin, in points
   python ux_stats.py size-compare-rates 40 50 [--power 80]      people per version to tell 40 % from 50 %
   python ux_stats.py size-mean --sd 20 --margin 5               people needed for a margin around a mean
@@ -59,6 +61,18 @@ def t_quantile(p, df):
     for _ in range(100):
         middle = (low + high) / 2
         low, high = (middle, high) if 1 - t_two_sided(middle, df) / 2 < p else (low, middle)
+    return (low + high) / 2
+
+
+def f_quantile(p, d1, d2):
+    """The F with p of the distribution below it."""
+    below = lambda f: beta_inc(d1 / 2, d2 / 2, d1 * f / (d1 * f + d2))
+    low, high = 0.0, 1.0
+    while below(high) < p:
+        high *= 2
+    for _ in range(100):
+        middle = (low + high) / 2
+        low, high = (middle, high) if below(middle) < p else (low, middle)
     return (low + high) / 2
 
 
@@ -167,6 +181,86 @@ def compare_means(a, b, confidence=95, times=False, paired=False):
     return out
 
 
+def table(rows, least_columns=2):
+    if len(rows) < 3:
+        raise Bad("at least 3 people are needed, and far more for a figure to rely on")
+    if len(rows[0]) < least_columns:
+        raise Bad("at least %d columns are needed" % least_columns)
+    if any(len(r) != len(rows[0]) for r in rows) or not all(math.isfinite(v) for r in rows for v in r):
+        raise Bad("every person needs one finite number in each column")
+
+
+def alpha_of(rows):
+    k, total = len(rows[0]), stdev([sum(r) for r in rows]) ** 2
+    if total < 1e-12:
+        raise Bad("everybody has the same total, so nothing can be told about reliability")
+    return k / (k - 1) * (1 - sum(stdev(c) ** 2 for c in zip(*rows)) / total)
+
+
+def correlation(x, y):
+    sx, sy, mx, my = stdev(x), stdev(y), mean(x), mean(y)
+    return sum((a - mx) * (b - my) for a, b in zip(x, y)) / ((len(x) - 1) * sx * sy) if sx > 1e-12 and sy > 1e-12 else None
+
+
+def scale(rows, names, confidence=95):
+    """Cronbach's alpha with Feldt's interval, and each item against the rest. Two items: Spearman-Brown as well."""
+    table(rows)
+    n, k, a, p = len(rows), len(names), alpha_of(rows), 0.5 + confidence / 200
+    out = {"method": "Cronbach's alpha, Feldt interval", "people": n, "items": k, "alpha": a,
+           "low": 1 - (1 - a) * f_quantile(p, n - 1, (n - 1) * (k - 1)), "high": 1 - (1 - a) / f_quantile(p, (n - 1) * (k - 1), n - 1), "each_item": []}
+    if k == 2:
+        q = correlation(*zip(*rows))
+        out["spearman_brown"] = None if q is None or q <= -1 + 1e-12 else 2 * q / (1 + q)
+    for i, name in enumerate(names):
+        rest = [r[:i] + r[i + 1:] for r in rows]
+        try:
+            without = alpha_of(rest) if k > 2 else None
+        except Bad:
+            without = None
+        out["each_item"].append({"item": name, "mean": mean(r[i] for r in rows), "with_the_rest": correlation([r[i] for r in rows], [sum(r) for r in rest]), "alpha_without": without})
+    return out
+
+
+def scale_by(rows, names, groups, confidence=95):
+    """The same for each group, and how far each item stands from the mean of all items in its group."""
+    found = {}
+    for g in dict.fromkeys(groups):
+        try:
+            r = scale([x for x, y in zip(rows, groups) if y == g], names, confidence)
+        except Bad as e:
+            raise Bad("group %r: %s" % (g, e))
+        middle = mean(i["mean"] for i in r["each_item"])
+        for i in r["each_item"]:
+            i["from_middle"] = i["mean"] - middle
+        found[g] = r
+    if len(found) < 2:
+        raise Bad("only one group in this column")
+    return {"method": "each group by itself", "groups": found}
+
+
+def retest(rows, confidence=95):
+    """ICC(A,1): two-way, absolute agreement, one measurement (McGraw and Wong 1996). Rows are people, columns the times."""
+    table(rows)
+    n, k, every, p = len(rows), len(rows[0]), mean(v for r in rows for v in r), 0.5 + confidence / 200
+    times = [mean(c) for c in zip(*rows)]
+    between = k * sum((mean(r) - every) ** 2 for r in rows)
+    shift = n * sum((t - every) ** 2 for t in times)
+    left = max(0.0, sum((v - every) ** 2 for r in rows for v in r) - between - shift)
+    msr, msc, mse = between / (n - 1), shift / (k - 1), left / ((n - 1) * (k - 1))
+    if msr < 1e-12:
+        raise Bad("all people have the same score, so nothing can be told apart")
+    icc = (msr - mse) / (msr + (k - 1) * mse + k * (msc - mse) / n)
+    noise = math.sqrt(mse + max(0.0, (msc - mse) / n))
+    out = {"method": "ICC(A,1), two-way, absolute agreement, one measurement", "people": n, "times": k, "icc": icc}
+    if mse > 1e-12 * msr and icc < 1:
+        a, b = k * icc / (n * (1 - icc)), 1 + k * icc * (n - 1) / (n * (1 - icc))
+        v = (a * msc + b * mse) ** 2 / ((a * msc) ** 2 / (k - 1) + (b * mse) ** 2 / ((n - 1) * (k - 1)))
+        f1, f2, rest = f_quantile(p, n - 1, v), f_quantile(p, v, n - 1), k * msc + (k * n - k - n) * mse
+        out.update(low=n * (msr - f1 * mse) / (f1 * rest + n * msr), high=n * (f2 * msr - mse) / (rest + n * f2 * msr))
+    out.update(mean_at_each_time=times, noise_of_one_score=noise, smallest_change_of_one_person=z_for(confidence) * math.sqrt(2) * noise)
+    return out
+
+
 def up(x):
     return math.ceil(x - 1e-9)
 
@@ -243,21 +337,53 @@ def size_compare_means(sd, difference, power=80, confidence=95, paired=False):
 
 
 # --- input and output -------------------------------------------------------------------------------------------------------------
+def columns(text, by=None):
+    """file.csv:Q1,Q2 gives names, one row of numbers for each person, and the group of each if a column is named."""
+    found = re.match(r"(.+\.(?:csv|tsv)):(.+)$", text, re.I)
+    if not found:
+        raise Bad("give a file with one row for each person: answers.csv:Q1,Q2")
+    names = [c.strip() for c in found.group(2).split(",") if c.strip()]
+    if len(set(names)) != len(names) or by in names:
+        raise Bad("a column is named twice")
+    rows = [list(r) for r in zip(*(read("%s:%s" % (found.group(1), c)) for c in names))]
+    return names, rows, cells(pathlib.Path(found.group(1)), by) if by else None
+
+
+def turned(names, rows, reverse, limits):
+    """Turn items that are worded the other way round."""
+    if not reverse:
+        return rows
+    ends = re.fullmatch(r"(-?\d+)-(-?\d+)", limits or "")
+    if not ends or int(ends.group(1)) >= int(ends.group(2)):
+        raise Bad("--reverse needs the ends of the scale, such as --range 1-5")
+    low, high = int(ends.group(1)), int(ends.group(2))
+    which = [c.strip() for c in reverse.split(",") if c.strip()]
+    if set(which) - set(names):
+        raise Bad("not among the items: %s" % ", ".join(sorted(set(which) - set(names))))
+    if any(not low <= v <= high for r in rows for v in r):
+        raise Bad("an answer lies outside %d to %d" % (low, high))
+    return [[low + high - v if c in which else v for c, v in zip(names, r)] for r in rows]
+
+
+def cells(path, column):
+    with path.open(encoding="utf-8-sig", newline="") as f:
+        first = f.readline()
+        f.seek(0)
+        rows = csv.DictReader(f, delimiter="\t" if path.suffix.lower() == ".tsv" else ";" if first.count(";") > first.count(",") else ",")
+        if column not in (rows.fieldnames or []):
+            raise Bad("no column %r in %s; there are: %s" % (column, path.name, ", ".join(rows.fieldnames or [])))
+        parts = [(r[column] or "").strip() for r in rows]
+    empty = parts.count("")
+    if empty:
+        raise Bad("%d empty cells in %r; decide first how missing values are treated, then give the values" % (empty, column))
+    return parts
+
+
 def read(text):
     """Values from "1 2 3", "1, 2, 3" or file.csv:column."""
     found = re.match(r"(.+\.(?:csv|tsv)):(.+)$", text, re.I)
     if found:
-        path = pathlib.Path(found.group(1))
-        with path.open(encoding="utf-8-sig", newline="") as f:
-            first = f.readline()
-            f.seek(0)
-            rows = csv.DictReader(f, delimiter="\t" if path.suffix.lower() == ".tsv" else ";" if first.count(";") > first.count(",") else ",")
-            if found.group(2) not in (rows.fieldnames or []):
-                raise Bad("no column %r in %s; there are: %s" % (found.group(2), path.name, ", ".join(rows.fieldnames or [])))
-            parts = [(r[found.group(2)] or "").strip() for r in rows]
-        empty = parts.count("")
-        if empty:
-            raise Bad("%d empty cells in %r; decide first how missing values are treated, then give the values" % (empty, found.group(2)))
+        parts = cells(pathlib.Path(found.group(1)), found.group(2))
     else:
         parts = [p for p in re.split(r"[\s;]+|,\s+|,(?=\S)", text.strip()) if p]
         if re.search(r"\d,\d", text) and re.search(r"[\s;]", re.sub(r",\s+", ",", text.strip())):
@@ -271,10 +397,31 @@ def read(text):
 POINTS = {"share_agreed", "share_by_chance", "share", "share_1", "share_2"}
 
 
+def show_scale(r, confidence):
+    f = lambda v: "none" if v is None else "%.2f" % v
+    lines = []
+    for g, x in (r["groups"] if "groups" in r else {"": r}).items():
+        lines.append("%salpha %s, %g %% interval %s to %s (%d people, %d items)" % (g + ": " if g else "", f(x["alpha"]), confidence, f(x["low"]), f(x["high"]), x["people"], x["items"]))
+        if "spearman_brown" in x:
+            lines.append("  two items, Spearman-Brown: %s" % f(x["spearman_brown"]))
+        for i in x["each_item"]:
+            lines.append("  %s: mean %s%s, with the rest %s, alpha without it %s" % (i["item"], f(i["mean"]), ", %+.2f from the middle of the items" % i["from_middle"] if "from_middle" in i else "", f(i["with_the_rest"]), f(i["alpha_without"])))
+        if any((i["with_the_rest"] or 0) < 0 for i in x["each_item"]):
+            lines.append("  An item runs against the rest: worded the other way round and not turned (--reverse), misread, or about something else.")
+    lines.append("Alpha says how closely the items go together, not that they measure one thing or the right thing.")
+    if "groups" in r:
+        lines.append("An item that stands elsewhere in one group is a place to look (wording, translation, meaning). This is no test of whether the scale works the same in the groups.")
+    return "\n".join(lines)
+
+
 def show(kind, r, confidence):
+    if kind == "scale":
+        return show_scale(r, confidence)
     def f(k, v):
         if v is None:
             return "none"
+        if isinstance(v, list):
+            return ", ".join(f(k, x) for x in v)
         if isinstance(v, str) or isinstance(v, int):
             return str(v)
         if k == "p":
@@ -296,12 +443,18 @@ def show(kind, r, confidence):
         if r["kappa"] is None:
             lines.append("No kappa: both gave the code to every unit, or to none, so there is nothing to tell apart.")
         lines.append("One code only; show the four counts with it. Agreement does not show that the reading is right.")
+    elif kind == "retest":
+        lines.append("Changes of one person smaller than the last figure cannot be told from noise. Holds only if the people had not really changed in between; look at the means for a shift.")
     elif kind == "rate":
         lines.append("The interval covers chance alone, not who was left out or did not answer.")
     return "\n".join(lines)
 
 
 def main(argv=None):
+    def whole_scale():
+        names, rows, groups = columns(a.items, a.by)
+        rows = turned(names, rows, a.reverse, a.range)
+        return scale_by(rows, names, groups, a.confidence) if groups else scale(rows, names, a.confidence)
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="kind", required=True)
 
@@ -320,6 +473,11 @@ def main(argv=None):
     p = add("compare-means", "a", "b", type=str)
     p.add_argument("--times", action="store_true")
     p.add_argument("--paired", action="store_true")
+    p = add("scale", "items", type=str)
+    p.add_argument("--reverse")
+    p.add_argument("--range")
+    p.add_argument("--by")
+    add("retest", "scores", type=str)
     p = add("size-rate")
     p.add_argument("--margin", type=float, required=True)
     p.add_argument("--share", type=float, default=50)
@@ -343,6 +501,7 @@ def main(argv=None):
              "paired-rates": lambda: paired_rates(a.only_a, a.only_b, a.n),
              "agreement": lambda: agreement(a.both, a.only_first, a.only_second, a.neither), "mean": lambda: average(read(a.values), c, a.times),
              "compare-means": lambda: compare_means(read(a.a), read(a.b), c, a.times, a.paired),
+             "scale": whole_scale, "retest": lambda: retest(columns(a.scores)[1], c),
              "size-rate": lambda: size_rate(a.margin, a.share, a.population, a.answer, c),
              "size-compare-rates": lambda: size_compare_rates(a.p1, a.p2, a.power, c), "size-mean": lambda: size_mean(a.sd, a.margin, c),
              "size-compare-means": lambda: size_compare_means(a.sd, a.difference, a.power, c, a.paired)}[a.kind]()
