@@ -67,6 +67,7 @@ A `‖` marks where the run stops until people have done the fieldwork.
 | Decide what to do next quarter | `xnm-ux-strategy` (if no direction) → `xnm-ux-roadmap` → `xnm-prioritization` |
 | Organise content or navigation | `xnm-content-strategy` → `xnm-card-sorting` (study plan) ‖ with the results: `xnm-information-architecture` → `xnm-tree-testing` (study plan) ‖ `xnm-navigation-review` on the screens |
 | Design a task from idea to screens | `xnm-interaction-flow-design` → `xnm-form-design` (if it has forms) → `xnm-states-and-feedback-design` → `xnm-visual-hierarchy-design` → `xnm-responsive-adaptive-design` → `xnm-review-orchestrator` |
+| Choose which way a product goes before drawing | `xnm-art-direction` (direction from the facts) → `xnm-interaction-flow-design` or `xnm-figma-to-prototype`; the choice kept: `xnm-design-decision-record` |
 | Set up the visual foundations | `xnm-art-direction` (if the look is open) → `xnm-layout-grid-design` → `xnm-typography-system` → `xnm-color-system` → `xnm-design-tokens` |
 | Turn a look into a system one product builds with | `xnm-art-direction` (only if the look is open) → `xnm-concept-to-system` → `xnm-browser-check` |
 | Bring a built page or an agreed look into Figma | `xnm-concept-to-system` (only what the screens need) → `xnm-figma-production` → `xnm-ui-pixel-qa` |

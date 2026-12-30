@@ -43,7 +43,7 @@ If there is no problem statement resting on research, say so and point to `xnm-d
    Rules for this stage: no evaluation, quantity first, every idea recorded, build on others' ideas.
 3. **Record** every idea as a card: a title, one sentence, a sketch or example, the need it answers.
 4. **Converge.** Group similar ideas, name the groups, discuss. Then narrow with stated criteria (the user need served, feasibility, fit with strategy) using dot voting or a scorecard (`xnm-prioritization`).
-5. **Select** two or three different directions to prototype, not one, so that testing compares alternatives. They answer the same need; if several needs compete, choose one first with `opportunity-tree.md` in the references of `xnm-discovery-plan`.
+5. **Select** two or three different directions to prototype, not one, so that testing compares alternatives. They answer the same need; if several needs compete, choose one first with `opportunity-tree.md` in the references of `xnm-discovery-plan`. To choose between them from the facts of the product, its use, its amount of information and its situation: `choosing-direction.md` in the references of `xnm-art-direction`.
 
 ## When the assistant generates ideas
 It can produce many ideas fast, which is useful for breadth. They tend to be conventional and are not grounded in this product's users unless the research is supplied. Label them as generated, mix them with the team's own, and never present them as research findings.

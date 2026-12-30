@@ -19,7 +19,7 @@ This skill carries no industry knowledge. Read the industry or topic from the re
 ## Inputs
 - Platforms, screen sizes and window sizes to support; orientation; whether windows resize.
 - The kinds of page: reading, forms, dashboards, lists and tables, canvases, media.
-- Density needed: occasional use by anyone, or hours of expert use.
+- Density needed: occasional use by anyone, or hours of expert use; and how many things have to be seen at the same time, counted with real content (`choosing-direction.md` in the references of `xnm-art-direction`).
 - Existing screens, to find the values already in use.
 
 ## Process

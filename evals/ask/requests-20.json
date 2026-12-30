@@ -1,0 +1,106 @@
+{
+ "about": "Requests about which way a product should go before anything is drawn. Outcomes were written on 30 December 2026 before any run, by the session that wrote the rules. Fields and rules: README.md",
+ "requests": [
+  {
+   "id": "DR01",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-art-direction"
+   ],
+   "support": [
+    "xnm-interaction-flow-design",
+    "xnm-visual-hierarchy-design",
+    "xnm-design-decision-record"
+   ],
+   "not": [
+    "xnm-review-orchestrator"
+   ],
+   "request": "Our warehouse people check stock on a handheld all day, the owner looks once a month on a laptop. One big table, or something lighter? Nothing is drawn yet.",
+   "critical": [],
+   "attached": ""
+  },
+  {
+   "id": "DR02",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-art-direction"
+   ],
+   "support": [
+    "xnm-interaction-flow-design",
+    "xnm-visual-hierarchy-design",
+    "xnm-design-decision-record"
+   ],
+   "not": [
+    "xnm-review-orchestrator"
+   ],
+   "request": "App ghi chép tưới cây cho nhà vườn nên thiết kế theo hướng nào, dẫn từng bước hay để người ta tự do? Chưa có màn hình nào.",
+   "critical": [],
+   "attached": ""
+  },
+  {
+   "id": "DR03",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-review-orchestrator",
+    "xnm-visual-design-review"
+   ],
+   "support": [
+    "xnm-visual-hierarchy-design"
+   ],
+   "not": [
+    "xnm-art-direction"
+   ],
+   "request": "Here is our finished stock list. Is it too crowded?",
+   "critical": [],
+   "attached": "a screenshot of a list"
+  },
+  {
+   "id": "DR04",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-ux-strategy"
+   ],
+   "support": [
+    "xnm-discovery-plan"
+   ],
+   "not": [
+    "xnm-art-direction"
+   ],
+   "request": "Which direction should the company take next year: small shops or large chains?",
+   "critical": [],
+   "attached": ""
+  }
+ ]
+}
