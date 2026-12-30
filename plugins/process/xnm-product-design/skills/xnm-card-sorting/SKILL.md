@@ -1,6 +1,7 @@
 ---
 name: xnm-card-sorting
 description: "Plan and analyse a card sort, where users group items into categories. Use before a structure exists, to gather evidence for it. Not for checking whether a proposed structure works (use xnm-tree-testing) or designing the structure (use xnm-information-architecture)."
+user-invocable: false
 ---
 
 # Card Sorting
@@ -14,6 +15,7 @@ No industry knowledge stands here. If the request names or shows an industry or 
 - The result first, then what to do first, in the user's language and the form asked for. The template is for a full report; otherwise leave out what is empty or only shows the work.
 - Nothing wrong: say so plainly. An optional check does not hold up a yes.
 - Always in: the evidence, risks to safety, privacy or money, contradictions, and what could not be judged.
+- Close with one next step in one line, as a sentence the user can send back; none for a bare result, never a list or a skill name.
 
 ## Inputs
 - The content inventory or feature list, and the user groups.

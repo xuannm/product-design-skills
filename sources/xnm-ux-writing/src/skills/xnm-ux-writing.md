@@ -1,6 +1,7 @@
 ---
 name: xnm-ux-writing
 description: "Write product copy in any language, in the voice of the brand: app screens, device displays, web flows, notifications, voice dialogue. Reads a voice, tone or word list the project keeps in Excel. Use when the copy does not exist yet, must be rewritten from a description or spec, or a workbook for brand voice is wanted. Not for reviewing copy that already exists (use xnm-writing-review), and not for editing text inside a Figma frame (use xnm-figma-english-editor)."
+user-invocable: false
 ---
 
 ## What to do

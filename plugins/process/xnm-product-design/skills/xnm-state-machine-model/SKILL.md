@@ -1,6 +1,7 @@
 ---
 name: xnm-state-machine-model
 description: "Model the life cycle of one business object (an order, a request, an account) as a UML state machine with a state-by-event table. Use when an object has statuses or people disagree about what can happen when. Not for what the object is (use xnm-domain-model), the order of steps across roles (use xnm-business-process-model) or the states of a screen in a spec (use xnm-spec-writer)."
+user-invocable: false
 ---
 
 # State-Machine Model
@@ -15,6 +16,7 @@ This skill carries no industry knowledge. Read the industry or topic from the re
 - The template of this skill is for a full report. Use it as it is when a report is asked for or several people will work from it. Otherwise give its content and leave out parts that are empty, repeat the request or only show the work done.
 - When nothing is wrong, say so plainly. A check that would be good to have is optional and does not hold up a yes.
 - Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not be judged.
+- Close with one next step in one line, as a sentence the user can send back ("Which cases are missing in this flow?"). None when they asked for the bare result or nothing sensible is left, never a list, and never a skill name they would have to learn.
 
 ## Inputs
 - The object to model, from the `xnm-domain-model` or named by the user.

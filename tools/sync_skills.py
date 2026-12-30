@@ -6,7 +6,7 @@ SKILL.md, so that a rule about packs is changed here once and never by hand in d
 is told, follows it, and in the skills that design also `## Project limits` and `## In real use`, and in those that
 review, specify or choose `## Project research`. The `## Level conversion` section
 of the review skills that merge or publish findings, and the `## Every problem is a finding` section wherever a skill has it,
-are generated the same way. So is the skill index, `references/skill-index.md` of the entry skill.
+are generated the same way. So are the line `user-invocable: false` in the head of every skill but the entry, and the skill index, `references/skill-index.md` of the entry skill.
 The skills for writing are built by sources/xnm-ux-writing/build.py and are not touched here. Pack skills have no such section.
 """
 import pathlib, re, sys
@@ -14,6 +14,7 @@ import pathlib, re, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 import json as _json
 _market = _json.loads((ROOT / ".claude-plugin" / "marketplace.json").read_text(encoding="utf-8"))["name"]
+ENTRY = _json.loads((ROOT / "tools" / "local_checks.json").read_text(encoding="utf-8"))["entry"]
 LIBRARY = " ".join(w.upper() if len(w) <= 3 else w.capitalize() for w in _market.split("-"))
 
 INDUSTRY = (
@@ -32,7 +33,8 @@ ANSWER = (
     "Otherwise give its content and leave out parts that are empty, repeat the request or only show the work done.\n"
     "- When nothing is wrong, say so plainly. A check that would be good to have is optional and does not hold up a yes.\n"
     "- Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not "
-    "be judged.")
+    "be judged.\n"
+    "- Close with one next step in one line, as a sentence the user can send back (\"Which cases are missing in this flow?\"). None when they asked for the bare result or nothing sensible is left, never a list, and never a skill name they would have to learn.")
 # The same two sections in fewer words, for the research skills. Nothing that decides an answer is left out; the long form stands everywhere else.
 INDUSTRY_SHORT = (
     "No industry knowledge stands here. If the request names or shows an industry or topic (`--fintech`, `Industry: health`, the product itself), "
@@ -43,7 +45,8 @@ ANSWER_SHORT = (
     "- The result first, then what to do first, in the user's language and the form asked for. The template is for a full report; otherwise "
     "leave out what is empty or only shows the work.\n"
     "- Nothing wrong: say so plainly. An optional check does not hold up a yes.\n"
-    "- Always in: the evidence, risks to safety, privacy or money, contradictions, and what could not be judged.")
+    "- Always in: the evidence, risks to safety, privacy or money, contradictions, and what could not be judged.\n"
+    "- Close with one next step in one line, as a sentence the user can send back; none for a bare result, never a list or a skill name.")
 SHORT_SKILLS = {"xnm-ab-test-plan", "xnm-behavior-analytics-review", "xnm-card-sorting", "xnm-diary-study", "xnm-discovery-plan", "xnm-findings-presentation",
                 "xnm-journey-map-service-blueprint", "xnm-persona-jtbd", "xnm-qualitative-analysis", "xnm-research-repository", "xnm-research-review",
                 "xnm-research-synthesis", "xnm-survey-design", "xnm-tree-testing", "xnm-usability-test-plan", "xnm-user-interviews", "xnm-ux-metrics-heart",
@@ -181,9 +184,17 @@ def shared_files():
 PACK_INTRO = "The general skills of this library are written for any industry."
 
 
+def hidden(text, name):
+    """Only the entry skill stands in the menu of Claude Code; the assistant loads the others when a request or a command needs them."""
+    if name == ENTRY:
+        return text
+    head, rest = text.split("\n---\n", 1)
+    return text if "\nuser-invocable: false" in head else head + "\nuser-invocable: false\n---\n" + rest
+
+
 def render(path):
-    text = path.read_text(encoding="utf-8")
     name = path.parts[-2]
+    text = hidden(path.read_text(encoding="utf-8"), name)
     if name.endswith("-pack"):
         return re.sub(r"(?m)^The general skills in [^\n]*? are written for any industry\.", PACK_INTRO, text, count=1)
     if name in WRITING:

@@ -1,6 +1,7 @@
 ---
 name: xnm-young-users-review
 description: "Review a design used by children or teenagers. Use for products aimed at young people or likely to be used by them. Not for the law on children's data and age assurance (add the privacy and legal packs) or for planning research with minors (use xnm-usability-test-plan; guardian consent is needed)."
+user-invocable: false
 ---
 
 # Young Users Review
@@ -15,6 +16,7 @@ This skill carries no industry knowledge. Read the industry or topic from the re
 - The template of this skill is for a full report. Use it as it is when a report is asked for or several people will work from it. Otherwise give its content and leave out parts that are empty, repeat the request or only show the work done.
 - When nothing is wrong, say so plainly. A check that would be good to have is optional and does not hold up a yes.
 - Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not be judged.
+- Close with one next step in one line, as a sentence the user can send back ("Which cases are missing in this flow?"). None when they asked for the bare result or nothing sensible is left, never a list, and never a skill name they would have to learn.
 
 ## Inputs
 - Designs, prototype or product; the intended age band, and who else will realistically use it.

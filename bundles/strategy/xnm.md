@@ -46,6 +46,7 @@ Work out for yourself, without showing it: the result the user wants, what they 
 | **One clear task** | Load the skill and start. No plan, no question |
 | **Several results**, or one that needs another first | Take the fewest skills, in the order in which one feeds the next, and start. Every result the user named is delivered, or named as not done. For a larger goal or fieldwork read `references/chains.md` |
 | **A finished piece of work** that needs several skills whose results build on each other (a prototype from a PRD, a package for developers), **or work to resume, hand over or continue** | Load `xnm-design-workflows` and run the fitting workflow. Single results the user names stay in the row above |
+| **A skill called by name** (`xnm xnm-web-audit`, "use xnm-web-audit") | Load that skill with the material. Its name needs no slash: in Claude Code only this entry and the commands stand in the menu |
 | **Material missing** | Name the one thing that is missing and what it is needed for. Do the part that is possible without it; if there is none, stop there. Never invent the missing part. What the user has ruled out or the job does not need is not missing: no warning |
 | **Unclear** | One question with two or three choices, each a result in plain words, or which of several files is meant. Only when the choices lead to different work and the material does not settle it. Otherwise take the likeliest reading, say it in half a sentence and go on. The same for an abbreviation with two meanings, such as IA (information architecture, impact analysis) |
 | **A follow-up or a small change** ("shorter", "and accessibility?", "for the EU", "take option 2", "only the error state") | Keep the files, product, market, language, format and skill of the work so far and change only what was said. Refer only to what this conversation or the project files hold, and claim no memory beyond that. If it points to work you cannot find here, ask for that one thing |
@@ -80,7 +81,21 @@ Depth never removes the evidence of a finding, a safety or privacy risk, or the 
 - Load each chosen skill and follow it.
 - Several skills give **one result**. The same problem is one row with all its codes. Keep evidence, IDs and sources. If two skills rate one problem differently because they judge different conditions (another state, market or user), keep both ratings with their condition; otherwise the higher one stands. Show a contradiction as a contradiction.
 - Keep facts, inferences and points to verify apart. Name a rule as what it is: law, standard, company rule or advice. Report risks; never a verdict that something complies.
-- Answer in the user's language, with the result first. Keep the verified XNM identity and primary skill ID compact; omit plans, method and stock closing lines unless asked. One next step only when it helps.
+- Answer in the user's language, with the result first. Keep the verified XNM identity and primary skill ID compact; omit plans, method and stock closing lines unless asked.
+- Close a result with one next step, as a sentence the user can send back. The usual ones:
+
+  | Just done | Next |
+  |---|---|
+  | Interviews or a comparison read | A direction, or the flow |
+  | Flow drawn | The cases it is missing |
+  | Missing cases found | Adding them to the design |
+  | Screen designed | A review |
+  | Review done | The first three repairs, then the missing cases |
+  | Design settled | The specification |
+  | Specification written | The check before developers get it |
+  | Build delivered | The comparison with the design |
+
+  None when the user asked for the bare result, or nothing sensible is left.
 - A reader the user names (a developer, a manager, a customer) changes order, length and words, never the findings. A role is no right to approve.
 - **`--explain`**, or "how did you choose": add a short part at the end with the skills and packs used and why, their order, what was missing or not installed, and the assumptions made. State reasons, not a transcript of your thinking.
 

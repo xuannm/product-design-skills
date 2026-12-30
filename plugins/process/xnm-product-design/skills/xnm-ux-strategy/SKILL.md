@@ -1,6 +1,7 @@
 ---
 name: xnm-ux-strategy
 description: "Set the direction of a product and its experience, or review one: why it exists, which customers first, where the market leaves room, what sets it apart, whether the value proposition holds, what the business model asks of the design, principles that decide something, and what not to do. Use for a product or UX strategy, positioning, market size, or when design work is a list of unrelated requests. Not for scheduling the work (use xnm-ux-roadmap), ranking items (use xnm-prioritization), looking at rivals' screens (use xnm-design-benchmark-research) or finding out something nobody knows yet (use xnm-discovery-plan)."
+user-invocable: false
 ---
 
 # UX Strategy
@@ -15,6 +16,7 @@ This skill carries no industry knowledge. Read the industry or topic from the re
 - The template of this skill is for a full report. Use it as it is when a report is asked for or several people will work from it. Otherwise give its content and leave out parts that are empty, repeat the request or only show the work done.
 - When nothing is wrong, say so plainly. A check that would be good to have is optional and does not hold up a yes.
 - Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not be judged.
+- Close with one next step in one line, as a sentence the user can send back ("Which cases are missing in this flow?"). None when they asked for the bare result or nothing sensible is left, never a list, and never a skill name they would have to learn.
 
 ## How much
 | Asked | Answer |

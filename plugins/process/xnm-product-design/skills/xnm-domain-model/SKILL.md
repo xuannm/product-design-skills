@@ -1,6 +1,7 @@
 ---
 name: xnm-domain-model
 description: "Build the domain model of a product: its business entities and how they relate, as a UML class diagram with a glossary. Use when one word means two things, or before designing screens, forms or an API. Not for the menu and page structure (use xnm-information-architecture) or the states an object passes through (use xnm-state-machine-model)."
+user-invocable: false
 ---
 
 # Domain Model
@@ -15,6 +16,7 @@ This skill carries no industry knowledge. Read the industry or topic from the re
 - The template of this skill is for a full report. Use it as it is when a report is asked for or several people will work from it. Otherwise give its content and leave out parts that are empty, repeat the request or only show the work done.
 - When nothing is wrong, say so plainly. A check that would be good to have is optional and does not hold up a yes.
 - Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not be judged.
+- Close with one next step in one line, as a sentence the user can send back ("Which cases are missing in this flow?"). None when they asked for the bare result or nothing sensible is left, never a list, and never a skill name they would have to learn.
 
 ## Inputs
 - Requirements, a process model, use cases, existing screens or forms, sample records, a glossary if one exists.

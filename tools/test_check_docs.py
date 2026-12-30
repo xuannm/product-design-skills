@@ -126,7 +126,7 @@ case("guides: sound pages pass", not problems(plain, docs__asking=guide, docs__w
 case("guides: other pages under docs keep their own numbers and links", not problems(plain, docs__examples__one="# One\n9 skills, [x](none.md)\n"))
 
 line = '**Vietnamese:** "Màn hình này ổn chưa?"\n'
-for rel in ("README.md", "docs/asking.md", "docs/workflows/designer-guide.md"):
+for rel in ("README.md", "docs/quick-guide.md", "docs/asking.md", "docs/workflows/designer-guide.md"):
     case("language: example as a line and in a list, %s" % rel, not cr.foreign(rel, "# T\n%s- %s" % (line, line)))
 case("language: example as a line in a workflow", not cr.foreign("plugins/process/xnm-one/skills/xnm-alpha/references/wf-01-x.md", line))
 case("language: no list form in a skill", cr.foreign("plugins/process/xnm-one/skills/xnm-alpha/SKILL.md", "- " + line))
@@ -136,18 +136,20 @@ case("language: the label inside a sentence", cr.foreign("docs/asking.md", "Say 
 import tempfile, types
 with tempfile.TemporaryDirectory() as tmp:
     top = pathlib.Path(tmp)
-    def entry(desc="Start here for it, or call xnm-x alone for a menu.", menu="1. a\n2. b\n3. c\n4. d", look='interface:\n  display_name: "X"\n  default_prompt: "Use $xnm-x to go."\n', readme="# X\n## Start here\n`$xnm-x`\n", other="Plain."):
+    def entry(desc="Start here for it, or call xnm-x alone for a menu.", menu="1. a\n2. b\n3. c\n4. d", look='interface:\n  display_name: "X"\n  default_prompt: "Use $xnm-x to go."\n', readme="# X\n## Start here\n`$xnm-x`\n", other="Plain.", hide=("xnm-y",)):
         found = {}
         for n, d in (("xnm-x", desc), ("xnm-y", other)):
             f = top / "p/skills" / n / "SKILL.md"
             (f.parent / "agents").mkdir(parents=True, exist_ok=True)
-            f.write_text('---\nname: %s\ndescription: "%s"\n---\n' % (n, d), encoding="utf-8")
+            f.write_text('---\nname: %s\ndescription: "%s"\n%s---\n' % (n, d, "user-invocable: false\n" if n in hide else ""), encoding="utf-8")
             (f.parent / "agents/openai.yaml").write_text(look, encoding="utf-8")
             found[n] = (f, "\n## The menu\n%s\n" % menu)
         (top / "README.md").write_text(readme, encoding="utf-8")
         return cr.entry_faults(found, "xnm-x", top)
     case("entry: a sound one", entry() == [])
     case("entry: another skill that calls itself the start", len(entry(other="Start here too.")) == 1)
+    case("entry: another skill that the menu lists too", len(entry(hide=())) == 1)
+    case("entry: the entry itself is not in the menu", len(entry(hide=("xnm-x", "xnm-y"))) == 1)
     case("entry: a menu of nine lines", len(entry(menu="\n".join("%d. x" % i for i in range(1, 10)))) == 1)
     case("entry: no word on what the name alone does", len(entry(desc="Start here.")) == 1)
     case("entry: a field that OpenAI does not know", len(entry(look='interface:\n  autocomplete: "x"\n  default_prompt: "Use $xnm-x to go."\n')) == 1)

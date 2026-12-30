@@ -1,6 +1,7 @@
 ---
 name: xnm-design-system-foundations
 description: "Start, reset or cut a design system for a team: inventory what exists in the interface, decide scope, architecture (one library or several, layers, owners), principles and the first release, make the case for it, and keep its facts in a configuration file. Use before building tokens and components, when a system has stalled, or for questions such as one library or several. Not for a first system from one look or a few screens (use xnm-concept-to-system), running an established system, its audit or health (use xnm-design-system-governance) or checking a file against one (use xnm-design-system-lint)."
+user-invocable: false
 ---
 
 # Design System Foundations
@@ -15,6 +16,7 @@ This skill carries no industry knowledge. Read the industry or topic from the re
 - The template of this skill is for a full report. Use it as it is when a report is asked for or several people will work from it. Otherwise give its content and leave out parts that are empty, repeat the request or only show the work done.
 - When nothing is wrong, say so plainly. A check that would be good to have is optional and does not hold up a yes.
 - Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not be judged.
+- Close with one next step in one line, as a sentence the user can send back ("Which cases are missing in this flow?"). None when they asked for the bare result or nothing sensible is left, never a list, and never a skill name they would have to learn.
 
 ## Inputs
 - The products and platforms the system should serve, and the teams that build them.

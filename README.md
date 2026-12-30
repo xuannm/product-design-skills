@@ -2,7 +2,7 @@
 
 AI agent skills for the whole product design process: research, strategy, design, UX writing, specification and review. For any AI assistant and any industry.
 
-**108 skills in 1 plugin** · [Skill catalogue](SKILLS.md) · [Asking in plain words](docs/asking.md) · [Workflows](docs/workflows/README.md) · [Latest release](https://github.com/xuannm/product-design-skills/releases/latest)
+**108 skills in 1 plugin** · [Quick guide](docs/quick-guide.md) · [Skill catalogue](SKILLS.md) · [Asking in plain words](docs/asking.md) · [Workflows](docs/workflows/README.md) · [Latest release](https://github.com/xuannm/product-design-skills/releases/latest)
 
 ## Getting started
 
@@ -94,11 +94,16 @@ New to it? Read the [guide for designers](docs/workflows/designer-guide.md) or t
 | Command | Does |
 | --- | --- |
 | `/xnm-product-design:xnm-start-design` | Plans the design work for a goal |
+| `/xnm-product-design:xnm-compare-competitors` | Shows how other products solve it |
+| `/xnm-product-design:xnm-draw-flow` | Works out and draws a flow |
 | `/xnm-product-design:xnm-review-screen` | Reviews a screen |
 | `/xnm-product-design:xnm-find-edge-cases` | Finds missing cases and error states |
+| `/xnm-product-design:xnm-write-spec` | Writes the specification of a design |
 | `/xnm-product-design:xnm-before-handover` | Checks a design before it goes to developers |
 | `/xnm-product-design:xnm-prepare-study` | Makes the Word and Excel files for a study |
 | `/xnm-product-design:xnm-learn-from-interviews` | Turns interview notes into findings |
+
+In Claude Code the menu shows `xnm` and these commands. Claude uses the other skills by itself; to ask for one, name it in your sentence.
 
 ## Skills
 

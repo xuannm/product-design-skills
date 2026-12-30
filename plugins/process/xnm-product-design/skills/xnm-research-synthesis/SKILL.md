@@ -1,6 +1,7 @@
 ---
 name: xnm-research-synthesis
 description: "Bring together what several studies or kinds of data say about one question: interviews with survey results, usability tests with analytics, feedback with tickets, old studies with new ones. Use to explain why people say one thing and do another, to find what repeats, contradicts or changed, and where evidence is missing. Not for one set of notes or transcripts (use xnm-qualitative-analysis), one set of analytics (use xnm-behavior-analytics-review), a calculation (use xnm-ux-statistics), judging a finished conclusion (use xnm-research-review), keeping findings in project files over time (use xnm-research-repository) or slides (use xnm-findings-presentation)."
+user-invocable: false
 ---
 
 # Research Synthesis
@@ -14,6 +15,7 @@ No industry knowledge stands here. If the request names or shows an industry or 
 - The result first, then what to do first, in the user's language and the form asked for. The template is for a full report; otherwise leave out what is empty or only shows the work.
 - Nothing wrong: say so plainly. An optional check does not hold up a yes.
 - Always in: the evidence, risks to safety, privacy or money, contradictions, and what could not be judged.
+- Close with one next step in one line, as a sentence the user can send back; none for a bare result, never a list or a skill name.
 
 ## Inputs
 - The sources: notes, survey, analytics, test results, tickets, earlier reports. For each: who, when, how collected, which product version.

@@ -1,6 +1,7 @@
 ---
 name: xnm-design-system-governance
 description: "Run a design system that has users: who decides, contributions, versions, deprecation and migration, what a change touches, audit of the whole system, design debt, health report and adoption measures, documentation and support. Use when changes must be managed, somebody asks for design debt or a health report, or a part is to be replaced, renamed, published or removed. Not for starting or cutting a system (use xnm-design-system-foundations), one Figma file against its system (use xnm-design-system-lint) or notes for a release (use xnm-design-release-notes)."
+user-invocable: false
 ---
 
 # Design System Governance
@@ -15,6 +16,7 @@ This skill carries no industry knowledge. Read the industry or topic from the re
 - The template of this skill is for a full report. Use it as it is when a report is asked for or several people will work from it. Otherwise give its content and leave out parts that are empty, repeat the request or only show the work done.
 - When nothing is wrong, say so plainly. A check that would be good to have is optional and does not hold up a yes.
 - Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not be judged.
+- Close with one next step in one line, as a sentence the user can send back ("Which cases are missing in this flow?"). None when they asked for the bare result or nothing sensible is left, never a list, and never a skill name they would have to learn.
 
 ## Inputs
 - The system's current state: tokens, components, patterns, libraries in design and code.

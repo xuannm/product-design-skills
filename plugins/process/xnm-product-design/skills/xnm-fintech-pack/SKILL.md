@@ -1,6 +1,7 @@
 ---
 name: xnm-fintech-pack
 description: "Fintech industry pack: what banking, payments, cards, lending, investing and insurance add to each general skill. Loaded on top of a general skill when the request says --fintech. Not a skill to run alone."
+user-invocable: false
 ---
 
 # Fintech pack

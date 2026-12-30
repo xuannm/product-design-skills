@@ -1,6 +1,7 @@
 ---
 name: xnm-findings-presentation
 description: "Turn research or review results into a presentation or report that leads to a decision. Use after analysis, when results must persuade a team or stakeholders. Not for the analysis itself (use xnm-qualitative-analysis or xnm-ux-statistics), a strategy shown as a website with prototypes (use xnm-presentation-website), and not for pushing findings into Figma, Excel or Jira (use xnm-review-publisher)."
+user-invocable: false
 ---
 
 # Findings Presentation
@@ -14,6 +15,7 @@ No industry knowledge stands here. If the request names or shows an industry or 
 - The result first, then what to do first, in the user's language and the form asked for. The template is for a full report; otherwise leave out what is empty or only shows the work.
 - Nothing wrong: say so plainly. An optional check does not hold up a yes.
 - Always in: the evidence, risks to safety, privacy or money, contradictions, and what could not be judged.
+- Close with one next step in one line, as a sentence the user can send back; none for a bare result, never a list or a skill name.
 
 ## Inputs
 - The findings, with their evidence (quotes, clips, numbers, screenshots) and method.

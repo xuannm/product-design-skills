@@ -1,6 +1,7 @@
 ---
 name: xnm-navigation-review
 description: "Review the navigation of an app or site. Use when people get lost, when menus have grown without a plan, or before a navigation redesign. Not for the underlying category structure (use xnm-information-architecture and xnm-tree-testing) or for search (use xnm-search-ux-review)."
+user-invocable: false
 ---
 
 # Navigation Review
@@ -15,6 +16,7 @@ This skill carries no industry knowledge. Read the industry or topic from the re
 - The template of this skill is for a full report. Use it as it is when a report is asked for or several people will work from it. Otherwise give its content and leave out parts that are empty, repeat the request or only show the work done.
 - When nothing is wrong, say so plainly. A check that would be good to have is optional and does not hold up a yes.
 - Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not be judged.
+- Close with one next step in one line, as a sentence the user can send back ("Which cases are missing in this flow?"). None when they asked for the bare result or nothing sensible is left, never a list, and never a skill name they would have to learn.
 
 ## Inputs
 - Designs or the live product on each device type; the sitemap if one exists.

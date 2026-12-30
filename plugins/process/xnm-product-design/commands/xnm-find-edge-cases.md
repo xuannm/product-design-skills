@@ -12,4 +12,6 @@ Use the skill `xnm-abnormal-case-finder`.
 3. Return the missing cases, most severe first: step, situation, what happens to the user, proposed behaviour.
 4. Keep apart what the material shows to be missing and what it does not say.
 
+Close with one next step, as a sentence the user can send back, for example "Add these states to the design."
+
 Reply in the user's language. Write nothing to a design file, spreadsheet or tracker without approval.

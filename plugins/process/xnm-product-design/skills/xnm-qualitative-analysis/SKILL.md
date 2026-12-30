@@ -1,6 +1,7 @@
 ---
 name: xnm-qualitative-analysis
 description: "Turn raw qualitative data (interview notes, transcripts, diary entries, observations, open answers, tickets) into themes and findings that lead back to the evidence. Use after data collection: to prepare a transcript (speakers, times, codes instead of names), to find patterns or pain points, to code or group observations, to make a code book, or to find the evidence behind one statement. Not for collecting the data (use xnm-user-interviews or xnm-diary-study), numbers (use xnm-ux-statistics), joining several studies or notes with numbers (use xnm-research-synthesis), judging whether finished conclusions hold (use xnm-research-review) or shaping findings for an audience (use xnm-findings-presentation)."
+user-invocable: false
 ---
 
 # Qualitative Analysis
@@ -14,6 +15,7 @@ No industry knowledge stands here. If the request names or shows an industry or 
 - The result first, then what to do first, in the user's language and the form asked for. The template is for a full report; otherwise leave out what is empty or only shows the work.
 - Nothing wrong: say so plainly. An optional check does not hold up a yes.
 - Always in: the evidence, risks to safety, privacy or money, contradictions, and what could not be judged.
+- Close with one next step in one line, as a sentence the user can send back; none for a bare result, never a list or a skill name.
 
 ## Inputs
 - The data, with a source ID on every item (participant, date, channel). Without IDs, number the items and say so; never make up a person, a date or a segment.

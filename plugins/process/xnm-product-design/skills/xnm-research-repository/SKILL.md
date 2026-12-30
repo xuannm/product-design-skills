@@ -1,6 +1,7 @@
 ---
 name: xnm-research-repository
 description: "Keep what a project has learned in its own files and use it again: evidence, insights, studies, code book, decisions, predictions and the requirements that rest on them, in Excel, CSV or JSON with any headings. Use for what do we already know about this, add these findings to our file, what is outdated or contradicted, which decisions, requirements or parts of a design have evidence and which are assumptions, or what a new result changes. Not for analysing raw notes (use xnm-qualitative-analysis), answering one question from several sources (use xnm-research-synthesis), judging a conclusion (use xnm-research-review), or writing requirements (use xnm-requirements-analysis)."
+user-invocable: false
 ---
 
 # Research Repository
@@ -14,6 +15,7 @@ No industry knowledge stands here. If the request names or shows an industry or 
 - The result first, then what to do first, in the user's language and the form asked for. The template is for a full report; otherwise leave out what is empty or only shows the work.
 - Nothing wrong: say so plainly. An optional check does not hold up a yes.
 - Always in: the evidence, risks to safety, privacy or money, contradictions, and what could not be judged.
+- Close with one next step in one line, as a sentence the user can send back; none for a bare result, never a list or a skill name.
 
 ## Inputs
 - The project's files, or the folder and the names. Any names, headings, languages and order. No files yet: work with what is in the conversation and offer to start one.

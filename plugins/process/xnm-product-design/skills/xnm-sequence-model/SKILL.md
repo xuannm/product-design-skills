@@ -1,6 +1,7 @@
 ---
 name: xnm-sequence-model
 description: "Model one scenario as a UML sequence diagram with an interface list and failure handling. Use to see how a use case runs across an app, services and outside parties, and to find missing answers and error paths. Not for who does which step across roles (use xnm-business-process-model) or the statuses of one object (use xnm-state-machine-model)."
+user-invocable: false
 ---
 
 # Sequence Model
@@ -15,6 +16,7 @@ This skill carries no industry knowledge. Read the industry or topic from the re
 - The template of this skill is for a full report. Use it as it is when a report is asked for or several people will work from it. Otherwise give its content and leave out parts that are empty, repeat the request or only show the work done.
 - When nothing is wrong, say so plainly. A check that would be good to have is optional and does not hold up a yes.
 - Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not be judged.
+- Close with one next step in one line, as a sentence the user can send back ("Which cases are missing in this flow?"). None when they asked for the bare result or nothing sensible is left, never a list, and never a skill name they would have to learn.
 
 ## Inputs
 - One scenario: a use case flow from `xnm-use-case-writer`, a path through the process model, or a description of an integration.

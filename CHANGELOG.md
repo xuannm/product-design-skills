@@ -2,6 +2,13 @@
 
 Versions have three numbers: the last for corrections, the middle when something is added that you can call or fill in, the first when something is removed, renamed or answers differently on purpose.
 
+## Not released yet
+
+- **A short menu in Claude Code:** only `xnm` and the commands are listed. The other skills work as before: Claude loads them when a request needs them, or when you name one in your sentence. Typing a slash and the name of such a skill no longer starts it.
+- **New commands by task:** `xnm-draw-flow`, `xnm-compare-competitors` and `xnm-write-spec`.
+- **[Quick guide](docs/quick-guide.md):** what you have, what you want, what to say, on one page.
+- **One next step** closes a result, as a sentence you can send back.
+
 ## 1.1.0 (2026-12-30)
 
 Research from the plan to the decision, more checks of a page in a browser, and corrections for Figma. The 107 skills keep their names.

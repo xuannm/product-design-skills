@@ -1,6 +1,7 @@
 ---
 name: xnm-abnormal-case-finder
 description: "Find what a design forgot: states, screens, edge, error and abnormal cases, and the small practical details of daily use, from a brief, use case, screenshots, a Figma file or an API: what is there, partial, missing or not checked, most harmful first, and an Excel file that follows the coverage of states. Use for what did I forget, which interaction details are missing, which screens are missing, edge cases, before handover. Not for writing the use cases (use xnm-use-case-writer) the spec (use xnm-spec-writer), deciding how one flow behaves (use xnm-interaction-flow-design) or designing the empty, loading and error states (use xnm-states-and-feedback-design)."
+user-invocable: false
 ---
 
 # Abnormal Case Finder
@@ -15,6 +16,7 @@ This skill carries no industry knowledge. Read the industry or topic from the re
 - The template of this skill is for a full report. Use it as it is when a report is asked for or several people will work from it. Otherwise give its content and leave out parts that are empty, repeat the request or only show the work done.
 - When nothing is wrong, say so plainly. A check that would be good to have is optional and does not hold up a yes.
 - Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not be judged.
+- Close with one next step in one line, as a sentence the user can send back ("Which cases are missing in this flow?"). None when they asked for the bare result or nothing sensible is left, never a list, and never a skill name they would have to learn.
 
 ## Principles
 - How far to go, ways to find cases, the statuses, reading a Figma file, the workbook: `references/finding-cases.md`. What only happens on phones or in browsers: `references/platforms.md`.

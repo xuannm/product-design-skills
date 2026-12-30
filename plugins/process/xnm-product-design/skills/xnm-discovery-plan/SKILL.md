@@ -1,6 +1,7 @@
 ---
 name: xnm-discovery-plan
 description: "Work out what has to be learned before deciding, and how: the problem, what is known and assumed, the research questions, the method that fits, whom to ask and what such a sample allows one to say; studies of a market, a concept or a brand; the opportunity solution tree; and the set of Word and Excel files to run a study (plan, guide, invitations, consent draft, task cards, study book). Use at the start of a project, when somebody asks which research to do, what to find out next among several needs and ideas, or wants the material prepared, how to choose people or include disabled, older or low-literacy ones, whether a concept is any good, or to check a research plan for bias before it runs. Not for writing one study's guide, form or tasks (use xnm-user-interviews, xnm-survey-design or xnm-usability-test-plan), judging finished conclusions (use xnm-research-review), deciding the direction (use xnm-ux-strategy), the whole project (use xnm-design-thinking-plan) or choosing a skill (use xnm)."
+user-invocable: false
 ---
 
 # Discovery Plan
@@ -14,6 +15,7 @@ No industry knowledge stands here. If the request names or shows an industry or 
 - The result first, then what to do first, in the user's language and the form asked for. The template is for a full report; otherwise leave out what is empty or only shows the work.
 - Nothing wrong: say so plainly. An optional check does not hold up a yes.
 - Always in: the evidence, risks to safety, privacy or money, contradictions, and what could not be judged.
+- Close with one next step in one line, as a sentence the user can send back; none for a bare result, never a list or a skill name.
 
 ## Inputs
 - What triggered the work: a strategy goal, a complaint, a metric, a request for a specific feature.

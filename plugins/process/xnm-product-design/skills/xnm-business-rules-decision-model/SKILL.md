@@ -1,6 +1,7 @@
 ---
 name: xnm-business-rules-decision-model
 description: "Find, write and test business rules, and model decisions as decision tables. Use when behaviour depends on policy: who is eligible, what is allowed, how a price or limit is set. Not for requirements in general (use xnm-requirements-analysis) or the error and edge situations of a flow (use xnm-abnormal-case-finder)."
+user-invocable: false
 ---
 
 # Business Rules and Decision Model
@@ -15,6 +16,7 @@ This skill carries no industry knowledge. Read the industry or topic from the re
 - The template of this skill is for a full report. Use it as it is when a report is asked for or several people will work from it. Otherwise give its content and leave out parts that are empty, repeat the request or only show the work done.
 - When nothing is wrong, say so plainly. A check that would be good to have is optional and does not hold up a yes.
 - Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not be judged.
+- Close with one next step in one line, as a sentence the user can send back ("Which cases are missing in this flow?"). None when they asked for the bare result or nothing sensible is left, never a list, and never a skill name they would have to learn.
 
 ## Inputs
 - Sources that hold rules: policies, terms, procedures, contracts, the decision steps of a process model, validations in an existing product, what experienced staff say.

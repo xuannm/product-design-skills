@@ -1,6 +1,7 @@
 ---
 name: xnm-ux-statistics
 description: "Do the calculations for UX data: confidence intervals, comparisons, sample sizes, reliability of a scale. Use to analyse quantitative results or check a claim such as B is better than A. Not for choosing what to measure (use xnm-ux-metrics-heart), designing an experiment (use xnm-ab-test-plan), funnels and heatmaps (use xnm-behavior-analytics-review) or qualitative data (use xnm-qualitative-analysis)."
+user-invocable: false
 ---
 
 # UX Statistics
@@ -14,6 +15,7 @@ No industry knowledge stands here. If the request names or shows an industry or 
 - The result first, then what to do first, in the user's language and the form asked for. The template is for a full report; otherwise leave out what is empty or only shows the work.
 - Nothing wrong: say so plainly. An optional check does not hold up a yes.
 - Always in: the evidence, risks to safety, privacy or money, contradictions, and what could not be judged.
+- Close with one next step in one line, as a sentence the user can send back; none for a bare result, never a list or a skill name.
 
 ## Inputs
 - The question and the decision that depends on it.

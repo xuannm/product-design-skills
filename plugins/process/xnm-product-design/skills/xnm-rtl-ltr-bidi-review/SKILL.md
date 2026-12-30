@@ -1,6 +1,7 @@
 ---
 name: xnm-rtl-ltr-bidi-review
 description: "Check right-to-left and bidirectional behaviour in designs (Arabic, Hebrew, Persian, Urdu). Use before releasing a right-to-left locale. Not for whether translated text fits its container (use xnm-visual-qa or xnm-translation-check)."
+user-invocable: false
 ---
 
 # RTL / LTR / Bidi Review
@@ -15,6 +16,7 @@ This skill carries no industry knowledge. Read the industry or topic from the re
 - The template of this skill is for a full report. Use it as it is when a report is asked for or several people will work from it. Otherwise give its content and leave out parts that are empty, repeat the request or only show the work done.
 - When nothing is wrong, say so plainly. A check that would be good to have is optional and does not hold up a yes.
 - Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not be judged.
+- Close with one next step in one line, as a sentence the user can send back ("Which cases are missing in this flow?"). None when they asked for the bare result or nothing sensible is left, never a list, and never a skill name they would have to learn.
 
 ## Core principle
 Mirror what expresses **reading order / time / navigation within the interface**. Do **not** mirror what expresses the **physical world** or a **standardised symbol**. Getting the second group wrong can mislead, and in some industries it is dangerous.

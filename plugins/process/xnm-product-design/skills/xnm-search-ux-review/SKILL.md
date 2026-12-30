@@ -1,6 +1,7 @@
 ---
 name: xnm-search-ux-review
 description: "Design or review the search of an app or site: field, suggestions, Enter and Escape, scope, filters, names without accents, codes, results, nothing found, recent and saved searches. Use when people cannot find things by searching, or when search is being designed or replaced. Not for the category structure (use xnm-information-architecture), filters of a work table (use xnm-data-visualization-design) or menus and wayfinding (use xnm-navigation-review)."
+user-invocable: false
 ---
 
 # Search UX Review
@@ -15,6 +16,7 @@ This skill carries no industry knowledge. Read the industry or topic from the re
 - The template of this skill is for a full report. Use it as it is when a report is asked for or several people will work from it. Otherwise give its content and leave out parts that are empty, repeat the request or only show the work done.
 - When nothing is wrong, say so plainly. A check that would be good to have is optional and does not hold up a yes.
 - Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not be judged.
+- Close with one next step in one line, as a sentence the user can send back ("Which cases are missing in this flow?"). None when they asked for the bare result or nothing sensible is left, never a list, and never a skill name they would have to learn.
 
 ## Inputs
 - Designs or the live product; device types.

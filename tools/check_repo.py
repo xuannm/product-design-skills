@@ -23,12 +23,13 @@ What it checks, for every plugin:
 - packages: tools/build_packages.py builds a valid archive of every plugin for Claude and for ChatGPT, with every skill in it
 - generated files: SKILLS.md and every file under bundles/ are rebuilt in memory and compared byte for byte with what is committed
 - commands: every plugins/*/*/commands/*.md has a description, stays under 150 words, names only skills of its own plugin, is listed in
-  SKILLS.md, and every /plugin:command written in README.md, docs/asking.md or docs/workflows/*.md exists
+  SKILLS.md, ends with one next step, and every /plugin:command written in README.md, docs/quick-guide.md, docs/asking.md or docs/workflows/*.md exists
+- menu: every skill but the entry skill has `user-invocable: false`. The assistant still loads it; people see the entry and the commands
 - documentation: tools/check_docs.py checks the diagrams in README.md and docs/, and the numbers and links of README.md, docs/architecture.md,
   docs/asking.md and docs/workflows/*.md
 - workflows: tools/check_workflows.py checks the files references/wf-NN-<slug>.md: their contract, steps, results, skills and links
 - English only: no Vietnamese-specific letters outside locale and test data, except in a line that starts with **Vietnamese:** (an example request);
-  in README.md, docs/asking.md and docs/workflows/*.md such a line may stand in a list
+  in README.md, docs/quick-guide.md, docs/asking.md and docs/workflows/*.md such a line may stand in a list
 It also runs the tests that ship with the scripts of a skill (test_*.py). It does not run a skill in an assistant.
 
 Optional files, for a repository that builds on another one: docs/companion.json lists the skills, commands, workflows, code groups and pack tags
@@ -57,6 +58,9 @@ def entry_faults(skills, entry, root):
     f, body = skills[entry]
     head = f.read_text(encoding="utf-8").split("\n---", 1)[0]
     out = [] if 'description: "Start here' in head and "call %s alone" % entry in head else ["%s: the description opens with 'Start here' and says what the name alone does" % entry]
+    hidden = {n for n, (g, _) in skills.items() if re.search(r"(?m)^user-invocable: false$", g.read_text(encoding="utf-8").split("\n---", 1)[0])}
+    out += ["%s: the entry skill must stay in the menu" % entry] if entry in hidden else []
+    out += ["%s: `user-invocable: false` is missing, so the menu of Claude Code lists it beside the entry" % n for n in sorted(set(skills) - hidden - {entry})]
     out += ["%s: also calls itself the start; a library has one entry" % n for n, (g, _) in skills.items() if n != entry and 'description: "Start here' in g.read_text(encoding="utf-8").split("\n---", 1)[0]]
     menu = re.search(r"\n## The menu\n(.*?)(?=\n## |\Z)", body, re.S)
     lines = re.findall(r"(?m)^(?:\| )?\d\. ", menu.group(1)) if menu else []
@@ -87,7 +91,7 @@ CONFUSABLE = []          # pairs of skills whose names or tasks are close: "conf
 VI = re.compile("[ăđơưĂĐƠƯạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]")
 EXAMPLE_VI = re.compile(r"(?m)^\*\*Vietnamese:\*\*.*$")     # an example request, in a workflow or on a documentation page
 LIST_VI = re.compile(r"(?m)^- \*\*Vietnamese:\*\*.*$")      # the same in a list, only on the pages that show how to ask
-ASKING_PAGE = re.compile(r"README\.md|docs/asking\.md|docs/workflows/[^/]+\.md")   # paths from the top folder
+ASKING_PAGE = re.compile(r"README\.md|docs/quick-guide\.md|docs/asking\.md|docs/workflows/[^/]+\.md")   # paths from the top folder
 LOCAL = ROOT / "tools" / "local_checks.json"
 local = json.loads(LOCAL.read_text(encoding="utf-8")) if LOCAL.exists() else {}
 # pack files that serve every skill instead of one
@@ -334,6 +338,8 @@ def main():
         named = [s for s in re.findall(r"`([a-z][a-z0-9-]+)`", body)]
         if not named:
             err("%s: names no skill" % rel)
+        if "\nClose with one next step" not in body:
+            err("%s: no line that begins 'Close with one next step'" % rel)
         for s in named:
             if not (plug / "skills" / s / "SKILL.md").exists():
                 err("%s: skill `%s` is not in the plugin %s" % (rel, s, plug.name))
@@ -343,7 +349,7 @@ def main():
             err("%s: a command name starts with xnm-" % rel)
         if "`%s`" % call not in catalogue:
             err("%s: not listed in SKILLS.md" % rel)
-    for f in [ROOT / "README.md", *(ROOT / "docs").glob("asking.md"), *sorted((ROOT / "docs" / "workflows").glob("*.md"))]:
+    for f in [ROOT / "README.md", *(ROOT / "docs").glob("quick-guide.md"), *(ROOT / "docs").glob("asking.md"), *sorted((ROOT / "docs" / "workflows").glob("*.md"))]:
         for call in sorted(set(re.findall(r"/(xnm-[a-z-]+:[a-z0-9-]+)", f.read_text(encoding="utf-8")))):
             plug = call.split(":")[0]
             if "/" + call not in commands and call.split(":")[1] not in skills and any((PLUGINS / g / plug).is_dir() for g in ("process", "industry", "topic")):

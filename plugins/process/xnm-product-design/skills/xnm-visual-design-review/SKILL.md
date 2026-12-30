@@ -1,6 +1,7 @@
 ---
 name: xnm-visual-design-review
 description: "Judge how a screen looks and reads: hierarchy, contrast, balance, scale, grouping, whether it could be anybody's; with marks on the picture, points, and a comparison of two versions if wanted. Use to improve a design that is correct but hard to scan, flat or crowded. Not for token checks (use xnm-design-system-lint), measured pixel defects (use xnm-ui-pixel-qa), accessibility (use xnm-accessibility-review) general usability (use xnm-heuristic-evaluation) composing a new screen (use xnm-visual-hierarchy-design) or finding a new look (use xnm-art-direction)."
+user-invocable: false
 ---
 
 # Visual Design Review
@@ -15,6 +16,7 @@ This skill carries no industry knowledge. Read the industry or topic from the re
 - The template of this skill is for a full report. Use it as it is when a report is asked for or several people will work from it. Otherwise give its content and leave out parts that are empty, repeat the request or only show the work done.
 - When nothing is wrong, say so plainly. A check that would be good to have is optional and does not hold up a yes.
 - Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not be judged.
+- Close with one next step in one line, as a sentence the user can send back ("Which cases are missing in this flow?"). None when they asked for the bare result or nothing sensible is left, never a list, and never a skill name they would have to learn.
 
 ## Inputs
 - Figma links with `node-id` or screenshots; the platform and typical viewing size.

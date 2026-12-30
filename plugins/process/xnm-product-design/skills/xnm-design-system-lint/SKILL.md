@@ -1,6 +1,7 @@
 ---
 name: xnm-design-system-lint
 description: "Check a Figma file against its design system. Use to find where a file departs from the system. Not for whether layers are built so that others can edit them (use xnm-figma-production), geometry defects such as misalignment and clipping (use xnm-ui-pixel-qa), whether the design looks right by visual principles (use xnm-visual-design-review), comparing a build with the design (use xnm-design-build-parity) or designing the token set (use xnm-design-tokens)."
+user-invocable: false
 ---
 
 # Design System Lint
@@ -15,6 +16,7 @@ This skill carries no industry knowledge. Read the industry or topic from the re
 - The template of this skill is for a full report. Use it as it is when a report is asked for or several people will work from it. Otherwise give its content and leave out parts that are empty, repeat the request or only show the work done.
 - When nothing is wrong, say so plainly. A check that would be good to have is optional and does not hold up a yes.
 - Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not be judged.
+- Close with one next step in one line, as a sentence the user can send back ("Which cases are missing in this flow?"). None when they asked for the bare result or nothing sensible is left, never a list, and never a skill name they would have to learn.
 
 ## Inputs
 - A Figma link with `node-id` (the screens page) and the library file link if separate.

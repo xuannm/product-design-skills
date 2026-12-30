@@ -1,6 +1,7 @@
 ---
 name: xnm-figma-english-editor
 description: "Fix or rewrite text directly inside a Figma frame, in English or the language it is written in, with a fit check. Use when a designer gives a frame link and wants the text changed in place. Not for a review that leaves the file untouched (use xnm-writing-review), new copy not yet in Figma (use xnm-ux-writing) or putting a translation into another language (use xnm-translation)."
+user-invocable: false
 ---
 
 # UX Writer · xnm-figma-english-editor

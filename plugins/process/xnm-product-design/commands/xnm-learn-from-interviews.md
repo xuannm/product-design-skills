@@ -12,4 +12,6 @@ Use the skill `xnm-qualitative-analysis`.
 3. Return themes with quotes from the material, how many participants support each, and what contradicts it. Invent no quote and no participant.
 4. Then offer personas and jobs to be done with `xnm-persona-jtbd`. Run it only if the user agrees.
 
+Close with one next step, as a sentence the user can send back, for example "Turn the strongest finding into a direction for the design."
+
 Reply in the user's language. Write nothing to a design file, spreadsheet or tracker without approval.

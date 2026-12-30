@@ -1,6 +1,7 @@
 ---
 name: xnm-design-library-structure
 description: "Structure a design-tool component library so that designers find, use and trust it: files and pages, component naming, variants and properties, layout behaviour, variables, and publishing. Use when setting up or reorganising a library in Figma or a similar tool. Not for building or changing screens and components in a file (use xnm-figma-production) or auditing product files against the library (use xnm-design-system-lint)."
+user-invocable: false
 ---
 
 # Design Library Structure
@@ -15,6 +16,7 @@ This skill carries no industry knowledge. Read the industry or topic from the re
 - The template of this skill is for a full report. Use it as it is when a report is asked for or several people will work from it. Otherwise give its content and leave out parts that are empty, repeat the request or only show the work done.
 - When nothing is wrong, say so plainly. A check that would be good to have is optional and does not hold up a yes.
 - Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not be judged.
+- Close with one next step in one line, as a sentence the user can send back ("Which cases are missing in this flow?"). None when they asked for the bare result or nothing sensible is left, never a list, and never a skill name they would have to learn.
 
 ## Inputs
 - The components and tokens to hold, and the code library they must match.

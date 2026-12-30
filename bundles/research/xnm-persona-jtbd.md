@@ -17,6 +17,7 @@ No industry knowledge stands here. If the request names or shows an industry or 
 - The result first, then what to do first, in the user's language and the form asked for. The template is for a full report; otherwise leave out what is empty or only shows the work.
 - Nothing wrong: say so plainly. An optional check does not hold up a yes.
 - Always in: the evidence, risks to safety, privacy or money, contradictions, and what could not be judged.
+- Close with one next step in one line, as a sentence the user can send back; none for a bare result, never a list or a skill name.
 
 ## Principles (Cooper – About Face)
 - Personas are built from **data** (interviews, surveys, product analytics, support tickets, store reviews). No data → call it a **provisional persona**: every attribute is an assumption, each with how it will be checked, and it carries no quote.

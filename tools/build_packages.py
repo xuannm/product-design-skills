@@ -6,11 +6,12 @@
     python tools/build_packages.py --verify <dist>   check finished archives on disk: sums, report, commit and content. Used before a release
     python tools/build_packages.py --check    validate the manifests and test-build every package in memory; write nothing
 
-plugins/ stays the only source. A package holds the same skill files, byte for byte; what differs per platform is listed here:
+plugins/ stays the only source. A package holds the same skill files, byte for byte, with one exception, `user-invocable`. What differs per platform:
 
 - Claude: .claude-plugin/plugin.json, skills/, commands/, README.md, LICENSE and any CHANGELOG.md
 - ChatGPT: plugin.json at the root of the archive (Agent Plugins 1.0.0, with the settings under extensions.com.openai), skills/, README.md,
-  LICENSE and any CHANGELOG.md. Commands are left out: Agent Plugins 1.0.0 has two component types, skills and MCP servers
+  LICENSE and any CHANGELOG.md. Commands are left out: Agent Plugins 1.0.0 has two component types, skills and MCP servers. The line
+  `user-invocable: false` at the head of a skill is left out too: it keeps a skill out of the menu of Claude Code and is no field of Agent Skills
 - README.md: links that leave the plugin folder are turned into links to the repository, because an archive holds one plugin only
 
 The same commit gives the same bytes: files are sorted, stored without compression and carry one fixed date.
@@ -39,6 +40,8 @@ SECRET = re.compile(rb"gh[pousr]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{40,}|s
 MAX_FILES, MAX_BYTES = 5000, 200 * 1024 * 1024
 LINK = re.compile(r"(\]\()((?:\.\./)+)([^)\s]+)(\))")
 PLATFORMS = ("claude", "chatgpt")
+HIDDEN = re.compile(rb"\A(---\n(?:(?!---\n).*\n)*?)user-invocable: false\n")      # only in the head of a SKILL.md, never in its text
+FIELDS = {"name", "description", "license", "compatibility", "metadata", "allowed-tools"}      # Agent Skills
 
 
 def plugin_dirs():
@@ -124,14 +127,17 @@ def adapt_readme(text, plugin):
     return LINK.sub(fix, text)
 
 
-def skill_files(plugin):
-    return {p.relative_to(plugin).as_posix(): p.read_bytes() for p in sorted((plugin / "skills").rglob("*"))
-            if p.is_file() and not SKIP_DIRS & set(p.parts) and p.suffix not in SKIP_SUFFIX and p.name != ".DS_Store"}
+def skill_files(plugin, platform="claude"):
+    files = {p.relative_to(plugin).as_posix(): p.read_bytes() for p in sorted((plugin / "skills").rglob("*"))
+             if p.is_file() and not SKIP_DIRS & set(p.parts) and p.suffix not in SKIP_SUFFIX and p.name != ".DS_Store"}
+    if platform != "claude":
+        files = {n: HIDDEN.sub(rb"\1", raw) if n.endswith("/SKILL.md") else raw for n, raw in files.items()}
+    return files
 
 
 def package(plugin, platform):
     """Return {path in archive: bytes} for one plugin and platform."""
-    files = skill_files(plugin)
+    files = skill_files(plugin, platform)
     for name in DOCS:
         if (plugin / name).exists():
             files[name] = (plugin / name).read_bytes()
@@ -184,7 +190,7 @@ def check_archive(data, plugin, platform):
         say("must hold exactly one manifest, %s; found %s" % (want, manifests))
     elif json.loads(files[want])["name"] != plugin.name:
         say("the manifest has another name")
-    source = skill_files(plugin)
+    source = skill_files(plugin, platform)
     for n in sorted(set(source) | {n for n in files if n.startswith("skills/")}):
         if source.get(n) != files.get(n):
             say("%s differs from the source or is missing" % n)
@@ -203,7 +209,7 @@ def check_archive(data, plugin, platform):
         if len("%s:%s" % (plugin.name, s)) > 64:
             say("%s: plugin and skill name together over 64 characters, which ChatGPT refuses" % s)
         keys = set(re.findall(r"^([A-Za-z-]+):", fm.group(1), re.M)) if fm else set()
-        if keys - {"name", "description", "license", "compatibility", "metadata", "allowed-tools"}:
+        if keys - FIELDS - ({"user-invocable"} if platform == "claude" else set()):
             say("%s: frontmatter field outside the Agent Skills specification: %s" % (s, sorted(keys)))
     for n, raw in files.items():
         if n.endswith(".md"):

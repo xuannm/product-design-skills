@@ -1,6 +1,7 @@
 ---
 name: xnm-technical-input-to-design
 description: "Design within what the product can really do. Reads engineering documents (API and signal lists, sequence and state logic, limits, error codes) into flows, states and questions for engineering; keeps the project's technology, devices, limits and services in an Excel workbook that other design work uses; checks whether a design or idea can be built, offers alternatives, and says what a technical change touches. Use for set up our tech stack, what limits apply here, is this feasible, update the technical configuration. Not for business needs from stakeholders (use xnm-requirements-analysis) writing the hand-over spec (use xnm-spec-writer) or recording why a design choice was made (use xnm-design-decision-record)."
+user-invocable: false
 ---
 
 # Technical Input to Design
@@ -15,6 +16,7 @@ This skill carries no industry knowledge. Read the industry or topic from the re
 - The template of this skill is for a full report. Use it as it is when a report is asked for or several people will work from it. Otherwise give its content and leave out parts that are empty, repeat the request or only show the work done.
 - When nothing is wrong, say so plainly. A check that would be good to have is optional and does not hold up a yes.
 - Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not be judged.
+- Close with one next step in one line, as a sentence the user can send back ("Which cases are missing in this flow?"). None when they asked for the bare result or nothing sensible is left, never a list, and never a skill name they would have to learn.
 
 ## Which job
 | Asked | Do |

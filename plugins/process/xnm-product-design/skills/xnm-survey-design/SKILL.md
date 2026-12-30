@@ -1,6 +1,7 @@
 ---
 name: xnm-survey-design
 description: "Design or review a survey for product research. Use when the team needs numbers from many people: how many, how often, how satisfied, or which items of a list matter most and least (MaxDiff, best-worst scaling); also whether a scale is reliable and whether scores of groups, countries or languages may be compared. Not for understanding reasons in depth (use xnm-user-interviews) or for finding usability problems (use xnm-usability-test-plan)."
+user-invocable: false
 ---
 
 # Survey Design
@@ -14,6 +15,7 @@ No industry knowledge stands here. If the request names or shows an industry or 
 - The result first, then what to do first, in the user's language and the form asked for. The template is for a full report; otherwise leave out what is empty or only shows the work.
 - Nothing wrong: say so plainly. An optional check does not hold up a yes.
 - Always in: the evidence, risks to safety, privacy or money, contradictions, and what could not be judged.
+- Close with one next step in one line, as a sentence the user can send back; none for a bare result, never a list or a skill name.
 
 ## Inputs
 - The decision to inform and the few numbers that would change it.

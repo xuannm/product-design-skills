@@ -1,6 +1,7 @@
 ---
 name: xnm-ab-test-plan
 description: "Plan an A/B or multivariate experiment on a live product and read its result. Use before running an experiment, or to check whether a finished test supports its conclusion. Not for products with too little traffic (use xnm-usability-test-plan), the statistics alone (use xnm-ux-statistics) or choosing metrics (use xnm-ux-metrics-heart)."
+user-invocable: false
 ---
 
 # A/B Test Plan
@@ -14,6 +15,7 @@ No industry knowledge stands here. If the request names or shows an industry or 
 - The result first, then what to do first, in the user's language and the form asked for. The template is for a full report; otherwise leave out what is empty or only shows the work.
 - Nothing wrong: say so plainly. An optional check does not hold up a yes.
 - Always in: the evidence, risks to safety, privacy or money, contradictions, and what could not be judged.
+- Close with one next step in one line, as a sentence the user can send back; none for a bare result, never a list or a skill name.
 
 ## Inputs
 - The change and the reason to believe it helps (research, analytics, a problem observed).

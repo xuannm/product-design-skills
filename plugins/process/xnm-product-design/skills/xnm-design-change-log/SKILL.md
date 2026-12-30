@@ -1,6 +1,7 @@
 ---
 name: xnm-design-change-log
 description: "List what changed in a Figma design between two baselines and record, for each change, what, where, why, who asked and what it affects. Use after a new baseline, before release notes. Not for freezing the design itself (use xnm-design-baseline), the reasoning behind one design choice (use xnm-design-decision-record), interface text changes for translators (use xnm-change-detection) or a build compared with the design (use xnm-design-build-parity)."
+user-invocable: false
 ---
 
 # Design Change Log
@@ -15,6 +16,7 @@ This skill carries no industry knowledge. Read the industry or topic from the re
 - The template of this skill is for a full report. Use it as it is when a report is asked for or several people will work from it. Otherwise give its content and leave out parts that are empty, repeat the request or only show the work done.
 - When nothing is wrong, say so plainly. A check that would be good to have is optional and does not hold up a yes.
 - Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not be judged.
+- Close with one next step in one line, as a sentence the user can send back ("Which cases are missing in this flow?"). None when they asked for the bare result or nothing sensible is left, never a list, and never a skill name they would have to learn.
 
 ## Inputs
 - The inventories of the previous and the new baseline (see `xnm-design-baseline`). Without a previous inventory there is nothing to compare: record the new baseline as the first one.

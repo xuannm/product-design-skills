@@ -176,11 +176,14 @@ Short ways to start a skill by goal. In Claude Code, type the command and add yo
 | Command | What it does |
 | --- | --- |
 | `/xnm-product-design:xnm-before-handover` | Check a design before it goes to developers. |
+| `/xnm-product-design:xnm-compare-competitors` | See how other products solve it, side by side, and what to learn. |
+| `/xnm-product-design:xnm-draw-flow` | Work out the steps of a task and draw the flow. |
 | `/xnm-product-design:xnm-find-edge-cases` | Find the edge cases and error states a flow is missing. |
 | `/xnm-product-design:xnm-learn-from-interviews` | Turn interview notes into findings with evidence. |
 | `/xnm-product-design:xnm-prepare-study` | Make the Word and Excel files a study needs: plan, guide, messages, consent draft, notes. |
 | `/xnm-product-design:xnm-review-screen` | Review a screen and list what to fix first. |
 | `/xnm-product-design:xnm-start-design` | Plan the design work for a goal: the present stage and the next steps. |
+| `/xnm-product-design:xnm-write-spec` | Write the specification of a design for developers and testers. |
 
 ---
 

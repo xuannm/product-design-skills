@@ -5,7 +5,7 @@ tools/check_repo.py runs the same checks. They cover:
 - Mermaid diagrams in README.md and in every Markdown file under docs/: the block is closed; it starts with one of the types in TYPES;
   it holds no init directive, no configuration block and no colour, so that GitHub can draw it in light and dark; it has at most
   MAX_NODES nodes; every name in it that starts with xnm- is a skill, plugin or command here or in docs/companion.json
-- numbers in README.md, docs/architecture.md, docs/asking.md and docs/workflows/*.md: "16 skills" or "23 review skills" has to be a true count. Where the line, or else the
+- numbers in README.md, docs/architecture.md, docs/quick-guide.md, docs/asking.md and docs/workflows/*.md: "16 skills" or "23 review skills" has to be a true count. Where the line, or else the
   heading above it, names a plugin, that is the count of this plugin or of a whole library; elsewhere the count of a whole library, with or
   without its packs, or of both libraries together. "N plugins" is checked against the plugins of a library or of one kind.
   Numbers written as words are not checked
@@ -17,7 +17,7 @@ import json, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PAGES = ("README.md", "docs/architecture.md")                     # have to exist
-GUIDES = ("docs/asking.md", "docs/workflows/*.md")                # checked like PAGES where they exist; a link to a missing one is a fault
+GUIDES = ("docs/quick-guide.md", "docs/asking.md", "docs/workflows/*.md")                # checked like PAGES where they exist; a link to a missing one is a fault
 TYPES = ("flowchart", "graph", "stateDiagram", "stateDiagram-v2", "sequenceDiagram")   # the types whose nodes are counted below
 MAX_NODES = 14
 NAME = re.compile(r"(?<![\w-])xnm(?:-[a-z0-9]+)*(?![\w-])")

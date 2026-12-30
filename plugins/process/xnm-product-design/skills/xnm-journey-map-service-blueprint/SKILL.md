@@ -1,6 +1,7 @@
 ---
 name: xnm-journey-map-service-blueprint
 description: "Build a customer journey map (one actor, one scenario, across channels and time) and a service blueprint on top of it. Use when an experience spans several touchpoints or teams. Not for who the users are (use xnm-persona-jtbd) or how work flows across roles and systems with decisions and exceptions (use xnm-business-process-model)."
+user-invocable: false
 ---
 
 # Journey Map and Service Blueprint
@@ -14,6 +15,7 @@ No industry knowledge stands here. If the request names or shows an industry or 
 - The result first, then what to do first, in the user's language and the form asked for. The template is for a full report; otherwise leave out what is empty or only shows the work.
 - Nothing wrong: say so plainly. An optional check does not hold up a yes.
 - Always in: the evidence, risks to safety, privacy or money, contradictions, and what could not be judged.
+- Close with one next step in one line, as a sentence the user can send back; none for a bare result, never a list or a skill name.
 
 ## Inputs
 - The actor (persona or segment) and the scenario with its goal and expectations.

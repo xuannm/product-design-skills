@@ -1,6 +1,7 @@
 ---
 name: xnm-design-workflows
 description: "Carry a design job from its first input to results people can review: brief, research direction, prototype from requirements, design from engineering documents, design review, prototype iteration, specification, developer handoff, build QA, change impact, visual quality in rounds, requirements from research. Use when one request needs several skills in order, or to resume, hand over or continue such work. Not for one question or one result (use xnm, which picks the skill) or planning a whole project (use xnm-design-thinking-plan)."
+user-invocable: false
 ---
 
 # Design Workflows
@@ -15,6 +16,7 @@ This skill carries no industry knowledge. Read the industry or topic from the re
 - The template of this skill is for a full report. Use it as it is when a report is asked for or several people will work from it. Otherwise give its content and leave out parts that are empty, repeat the request or only show the work done.
 - When nothing is wrong, say so plainly. A check that would be good to have is optional and does not hold up a yes.
 - Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not be judged.
+- Close with one next step in one line, as a sentence the user can send back ("Which cases are missing in this flow?"). None when they asked for the bare result or nothing sensible is left, never a list, and never a skill name they would have to learn.
 
 ## The workflows
 Read only the file of the workflow you run.

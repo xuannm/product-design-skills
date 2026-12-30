@@ -59,6 +59,11 @@ for platform in bp.PLATFORMS:
         link.create_system, link.external_attr = 3, 0o120777 << 16
         z.writestr(link, "/etc/hosts")
     case(platform + ": symbolic link", any("symbolic link" in x for x in bp.check_archive(buf.getvalue(), PLUGIN, platform)[0]))
+HEAD = b"---\nname: a\ndescription: \"b\"\nuser-invocable: false\n---\n"
+BODY = b"\n```\n---\nuser-invocable: false\n---\n```\n"
+case("chatgpt: the field that hides a skill in Claude Code is taken from the head only",
+     bp.HIDDEN.sub(rb"\1", HEAD + BODY) == b"---\nname: a\ndescription: \"b\"\n---\n" + BODY and bp.HIDDEN.sub(rb"\1", HEAD.replace(b"user-invocable: false\n", b"") + BODY).endswith(BODY))
+case("chatgpt: no skill in the package carries that field", not any(bp.HIDDEN.search(v) for k, v in bp.package(PLUGIN, "chatgpt").items() if k.endswith("/SKILL.md")))
 manifest_case("manifest: unknown field", lambda m, ui: m.update(skills="./skills/"), "not in Agent Plugins")
 manifest_case("manifest: wrong schema", lambda m, ui: m.update({"$schema": "x"}), "$schema")
 manifest_case("manifest: version is not semantic", lambda m, ui: m.update(version="1"), "semantic version")

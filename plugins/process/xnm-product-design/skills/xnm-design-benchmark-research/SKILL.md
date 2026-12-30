@@ -1,6 +1,7 @@
 ---
 name: xnm-design-benchmark-research
 description: "Benchmark how other products solve a feature, screen or flow: real screenshots side by side with notes on them, strengths, weaknesses and trade-offs, where our own design is behind or ahead, and opportunities to differ; as a visual board, a table or a slide deck. Use for a benchmark, competitor analysis, annotating screenshots or walkthrough videos of products, or a design direction or concepts based on competitors. Not for reviewing one design alone (use xnm-review-orchestrator), comparing only the wording brands use (use xnm-competitor-benchmark) or research with your own users (use xnm-user-interviews or xnm-usability-test-plan)."
+user-invocable: false
 ---
 
 # Design Benchmark Research
@@ -46,6 +47,7 @@ This skill carries no industry knowledge. Read the industry or topic from the re
 - The template of this skill is for a full report. Use it as it is when a report is asked for or several people will work from it. Otherwise give its content and leave out parts that are empty, repeat the request or only show the work done.
 - When nothing is wrong, say so plainly. A check that would be good to have is optional and does not hold up a yes.
 - Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not be judged.
+- Close with one next step in one line, as a sentence the user can send back ("Which cases are missing in this flow?"). None when they asked for the bare result or nothing sensible is left, never a list, and never a skill name they would have to learn.
 
 ## 1. Take the brief
 

@@ -1,6 +1,7 @@
 ---
 name: xnm-user-interviews
 description: "Plan and guide one-to-one user interviews, and visits where people are watched and asked while they work (contextual inquiry). Use when the team needs to understand people's experiences, needs and reasons, or how work is really done. Also to check an interview guide for bias or leading questions, to see after or during a session what is still missing, and to practise with an invented participant. Not for finding the themes in the notes (use xnm-qualitative-analysis), testing whether a design works (use xnm-usability-test-plan), counting how many people do something (use xnm-survey-design), or interviewing stakeholders about the business."
+user-invocable: false
 ---
 
 # User Interviews
@@ -14,6 +15,7 @@ No industry knowledge stands here. If the request names or shows an industry or 
 - The result first, then what to do first, in the user's language and the form asked for. The template is for a full report; otherwise leave out what is empty or only shows the work.
 - Nothing wrong: say so plainly. An optional check does not hold up a yes.
 - Always in: the evidence, risks to safety, privacy or money, contradictions, and what could not be judged.
+- Close with one next step in one line, as a sentence the user can send back; none for a bare result, never a list or a skill name.
 
 ## Inputs
 - The decision the research must inform, and what is already known.
