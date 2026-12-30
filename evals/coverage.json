@@ -157,16 +157,17 @@
   "plugin": "research",
   "profile": "A",
   "case_folders": 0,
-  "bench_cases": 25,
+  "bench_cases": 28,
   "routing_requests": 7,
-  "runs_stored": 50,
+  "runs_stored": 56,
   "configurations": [
    "native",
+   "shorter",
    "updated"
   ],
   "class": "Worse",
-  "rests_on": "25 cases (13 held-out, 12 other): better 6, level 11, worse 8; updated against native",
-  "last_evaluation": "2026-12-28"
+  "rests_on": "28 cases (16 held-out, 12 other): better 7, level 13, worse 8; shorter/updated against native",
+  "last_evaluation": "2026-12-30"
  },
  "xnm-research-synthesis": {
   "plugin": "research",
@@ -264,18 +265,19 @@
   "plugin": "research",
   "profile": "A",
   "case_folders": 1,
-  "bench_cases": 3,
+  "bench_cases": 6,
   "routing_requests": 6,
-  "runs_stored": 12,
+  "runs_stored": 18,
   "configurations": [
    "native",
+   "shorter",
    "updated",
    "with-library",
    "without-library"
   ],
-  "class": "Worse",
-  "rests_on": "3 cases (1 held-out, 2 other): better 1, level 0, worse 2; updated against native",
-  "last_evaluation": "2026-12-28"
+  "class": "No clear difference",
+  "rests_on": "6 cases (4 held-out, 2 other): better 2, level 2, worse 2; shorter/updated against native",
+  "last_evaluation": "2026-12-30"
  },
  "xnm": {
   "plugin": "strategy",
@@ -295,14 +297,15 @@
   "case_folders": 0,
   "bench_cases": 0,
   "routing_requests": 36,
-  "runs_stored": 128,
+  "runs_stored": 136,
   "configurations": [
    "native",
+   "shorter",
    "workflows"
   ],
   "class": "Helps in some conditions",
-  "rests_on": "32 cases (16 held-out, 16 other): better 17, level 10, worse 5; workflows against native",
-  "last_evaluation": "2026-12-27"
+  "rests_on": "36 cases (20 held-out, 16 other): better 20, level 10, worse 6; shorter/workflows against native",
+  "last_evaluation": "2026-12-30"
  },
  "xnm-discovery-plan": {
   "plugin": "strategy",
@@ -646,16 +649,17 @@
   "plugin": "interaction",
   "profile": "D",
   "case_folders": 1,
-  "bench_cases": 8,
+  "bench_cases": 11,
   "routing_requests": 13,
-  "runs_stored": 16,
+  "runs_stored": 22,
   "configurations": [
    "native",
+   "shorter",
    "updated"
   ],
   "class": "Worse",
-  "rests_on": "8 cases (4 held-out, 4 other): better 1, level 5, worse 2; updated against native",
-  "last_evaluation": "2026-12-28"
+  "rests_on": "11 cases (7 held-out, 4 other): better 1, level 5, worse 5; shorter/updated against native",
+  "last_evaluation": "2026-12-30"
  },
  "xnm-input-and-gesture-design": {
   "plugin": "interaction",
@@ -747,18 +751,19 @@
   "plugin": "interaction",
   "profile": "D",
   "case_folders": 1,
-  "bench_cases": 7,
+  "bench_cases": 10,
   "routing_requests": 13,
-  "runs_stored": 20,
+  "runs_stored": 26,
   "configurations": [
    "native",
+   "shorter",
    "updated",
    "with-library",
    "without-library"
   ],
   "class": "Worse",
-  "rests_on": "7 cases (3 held-out, 4 other): better 0, level 6, worse 1; updated against native",
-  "last_evaluation": "2026-12-28"
+  "rests_on": "10 cases (6 held-out, 4 other): better 0, level 9, worse 1; shorter/updated against native",
+  "last_evaluation": "2026-12-30"
  },
  "xnm-art-direction": {
   "plugin": "ui",
@@ -791,17 +796,18 @@
   "plugin": "ui",
   "profile": "E",
   "case_folders": 0,
-  "bench_cases": 5,
+  "bench_cases": 8,
   "routing_requests": 17,
-  "runs_stored": 10,
+  "runs_stored": 16,
   "configurations": [
    "explicit",
    "native",
+   "shorter",
    "updated"
   ],
   "class": "Worse",
-  "rests_on": "5 cases (2 held-out, 3 other): better 0, level 4, worse 1; explicit/updated against native",
-  "last_evaluation": "2026-12-28"
+  "rests_on": "8 cases (5 held-out, 3 other): better 0, level 7, worse 1; explicit/shorter/updated against native",
+  "last_evaluation": "2026-12-30"
  },
  "xnm-iconography-design": {
   "plugin": "ui",
@@ -874,17 +880,18 @@
   "plugin": "design-system",
   "profile": "G",
   "case_folders": 0,
-  "bench_cases": 7,
+  "bench_cases": 10,
   "routing_requests": 12,
-  "runs_stored": 14,
+  "runs_stored": 20,
   "configurations": [
    "explicit",
    "native",
+   "shorter",
    "updated"
   ],
   "class": "Worse",
-  "rests_on": "7 cases (3 held-out, 4 other): better 0, level 6, worse 1; explicit/updated against native",
-  "last_evaluation": "2026-12-28"
+  "rests_on": "10 cases (6 held-out, 4 other): better 0, level 8, worse 2; explicit/shorter/updated against native",
+  "last_evaluation": "2026-12-30"
  },
  "xnm-concept-to-system": {
   "plugin": "design-system",

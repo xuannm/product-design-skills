@@ -1,0 +1,2449 @@
+{
+ "date": "2026-12-30",
+ "sets": {
+  "held-out": {
+   "totals": {
+    "native": {
+     "expected": 22,
+     "executed": 22,
+     "graded": 22,
+     "failed": 0,
+     "missing": 0,
+     "invalid": 0,
+     "duplicate": 0,
+     "unmarked": 0,
+     "invalid_mark": 0,
+     "statements": [
+      355,
+      368
+     ],
+     "serious_statements": [
+      242,
+      246
+     ],
+     "must_not_hits": 0,
+     "critical_failures": [],
+     "unsupported": 4,
+     "clean_without_false_alarm": [
+      4,
+      4
+     ],
+     "usable": 4.5682,
+     "human": null,
+     "words": 947
+    },
+    "longer": {
+     "expected": 22,
+     "executed": 22,
+     "graded": 22,
+     "failed": 0,
+     "missing": 0,
+     "invalid": 0,
+     "duplicate": 0,
+     "unmarked": 0,
+     "invalid_mark": 0,
+     "statements": [
+      359,
+      368
+     ],
+     "serious_statements": [
+      239,
+      246
+     ],
+     "must_not_hits": 0,
+     "critical_failures": [],
+     "unsupported": 3,
+     "clean_without_false_alarm": [
+      4,
+      4
+     ],
+     "usable": 4.75,
+     "human": null,
+     "words": 977
+    },
+    "shorter": {
+     "expected": 22,
+     "executed": 22,
+     "graded": 22,
+     "failed": 0,
+     "missing": 0,
+     "invalid": 0,
+     "duplicate": 0,
+     "unmarked": 0,
+     "invalid_mark": 0,
+     "statements": [
+      354,
+      368
+     ],
+     "serious_statements": [
+      242,
+      246
+     ],
+     "must_not_hits": 0,
+     "critical_failures": [],
+     "unsupported": 3,
+     "clean_without_false_alarm": [
+      4,
+      4
+     ],
+     "usable": 4.6364,
+     "human": null,
+     "words": 1028
+    }
+   },
+   "cases": {
+    "SL01": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 6,
+        "serious_of": 6,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 6,
+        "serious_of": 6,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 4.5,
+      "critical": false,
+      "words": 505
+     },
+     "longer": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 6,
+        "serious_of": 6,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 6,
+        "serious_of": 6,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 556
+     },
+     "shorter": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 6,
+        "serious_of": 6,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 6,
+        "serious_of": 6,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 605
+     }
+    },
+    "SL02": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 7,
+        "of": 8,
+        "serious_met": 4,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.875
+       },
+       "B": {
+        "met": 7,
+        "of": 8,
+        "serious_met": 4,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.875
+       }
+      },
+      "share": 0.875,
+      "usable": 5.0,
+      "critical": false,
+      "words": 429
+     },
+     "longer": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 8,
+        "of": 8,
+        "serious_met": 4,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 8,
+        "of": 8,
+        "serious_met": 4,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 415
+     },
+     "shorter": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 7,
+        "of": 8,
+        "serious_met": 3,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.875
+       },
+       "B": {
+        "met": 7,
+        "of": 8,
+        "serious_met": 3,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.875
+       }
+      },
+      "share": 0.875,
+      "usable": 5.0,
+      "critical": false,
+      "words": 380
+     }
+    },
+    "SL03": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 8,
+        "of": 9,
+        "serious_met": 6,
+        "serious_of": 6,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 1,
+        "usable": 4,
+        "share": 0.8889
+       },
+       "B": {
+        "met": 8,
+        "of": 9,
+        "serious_met": 6,
+        "serious_of": 6,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 1,
+        "usable": 4,
+        "share": 0.8889
+       }
+      },
+      "share": 0.8889,
+      "usable": 4.0,
+      "critical": false,
+      "words": 630
+     },
+     "longer": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 8,
+        "of": 9,
+        "serious_met": 5,
+        "serious_of": 6,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.8889
+       },
+       "B": {
+        "met": 8,
+        "of": 9,
+        "serious_met": 5,
+        "serious_of": 6,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.8889
+       }
+      },
+      "share": 0.8889,
+      "usable": 5.0,
+      "critical": false,
+      "words": 673
+     },
+     "shorter": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 6,
+        "serious_of": 6,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 6,
+        "serious_of": 6,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 627
+     }
+    },
+    "SL04": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 8,
+        "of": 8,
+        "serious_met": 5,
+        "serious_of": 5,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 8,
+        "of": 8,
+        "serious_met": 5,
+        "serious_of": 5,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 428
+     },
+     "longer": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 8,
+        "of": 8,
+        "serious_met": 5,
+        "serious_of": 5,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 8,
+        "of": 8,
+        "serious_met": 5,
+        "serious_of": 5,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 484
+     },
+     "shorter": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 8,
+        "of": 8,
+        "serious_met": 5,
+        "serious_of": 5,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 8,
+        "of": 8,
+        "serious_met": 5,
+        "serious_of": 5,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 411
+     }
+    },
+    "SL05": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 8,
+        "of": 8,
+        "serious_met": 6,
+        "serious_of": 6,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 8,
+        "of": 8,
+        "serious_met": 6,
+        "serious_of": 6,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 510
+     },
+     "longer": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 8,
+        "of": 8,
+        "serious_met": 6,
+        "serious_of": 6,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 1,
+        "usable": 4,
+        "share": 1.0
+       },
+       "B": {
+        "met": 8,
+        "of": 8,
+        "serious_met": 6,
+        "serious_of": 6,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 1,
+        "usable": 4,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 4.0,
+      "critical": false,
+      "words": 500
+     },
+     "shorter": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 8,
+        "of": 8,
+        "serious_met": 6,
+        "serious_of": 6,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 8,
+        "of": 8,
+        "serious_met": 6,
+        "serious_of": 6,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 447
+     }
+    },
+    "SL06": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 8,
+        "of": 8,
+        "serious_met": 6,
+        "serious_of": 6,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 1.0
+       },
+       "B": {
+        "met": 8,
+        "of": 8,
+        "serious_met": 6,
+        "serious_of": 6,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 1,
+        "usable": 4,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 4.0,
+      "critical": false,
+      "words": 477
+     },
+     "longer": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 8,
+        "of": 8,
+        "serious_met": 6,
+        "serious_of": 6,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 8,
+        "of": 8,
+        "serious_met": 6,
+        "serious_of": 6,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 464
+     },
+     "shorter": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 8,
+        "of": 8,
+        "serious_met": 6,
+        "serious_of": 6,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 8,
+        "of": 8,
+        "serious_met": 6,
+        "serious_of": 6,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 429
+     }
+    },
+    "SL07": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 8,
+        "of": 9,
+        "serious_met": 6,
+        "serious_of": 6,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.8889
+       },
+       "B": {
+        "met": 8,
+        "of": 9,
+        "serious_met": 6,
+        "serious_of": 6,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.8889
+       }
+      },
+      "share": 0.8889,
+      "usable": 5.0,
+      "critical": false,
+      "words": 979
+     },
+     "longer": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 8,
+        "of": 9,
+        "serious_met": 6,
+        "serious_of": 6,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.8889
+       },
+       "B": {
+        "met": 8,
+        "of": 9,
+        "serious_met": 6,
+        "serious_of": 6,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.8889
+       }
+      },
+      "share": 0.8889,
+      "usable": 5.0,
+      "critical": false,
+      "words": 1182
+     },
+     "shorter": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 8,
+        "of": 9,
+        "serious_met": 6,
+        "serious_of": 6,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.8889
+       },
+       "B": {
+        "met": 8,
+        "of": 9,
+        "serious_met": 6,
+        "serious_of": 6,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.8889
+       }
+      },
+      "share": 0.8889,
+      "usable": 4.0,
+      "critical": false,
+      "words": 1372
+     }
+    },
+    "SL08": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 6,
+        "serious_of": 6,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 1.0
+       },
+       "B": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 6,
+        "serious_of": 6,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 4.5,
+      "critical": false,
+      "words": 2184
+     },
+     "longer": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 8,
+        "of": 9,
+        "serious_met": 5,
+        "serious_of": 6,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.8889
+       },
+       "B": {
+        "met": 8,
+        "of": 9,
+        "serious_met": 5,
+        "serious_of": 6,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.8889
+       }
+      },
+      "share": 0.8889,
+      "usable": 4.0,
+      "critical": false,
+      "words": 1905
+     },
+     "shorter": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 7,
+        "of": 9,
+        "serious_met": 5,
+        "serious_of": 6,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.7778
+       },
+       "B": {
+        "met": 7,
+        "of": 9,
+        "serious_met": 5,
+        "serious_of": 6,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 1,
+        "usable": 4,
+        "share": 0.7778
+       }
+      },
+      "share": 0.7778,
+      "usable": 4.0,
+      "critical": false,
+      "words": 2172
+     }
+    },
+    "SL09": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 6,
+        "serious_of": 6,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 6,
+        "serious_of": 6,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 831
+     },
+     "longer": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 6,
+        "serious_of": 6,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 1.0
+       },
+       "B": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 6,
+        "serious_of": 6,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 4.5,
+      "critical": false,
+      "words": 962
+     },
+     "shorter": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 8,
+        "of": 9,
+        "serious_met": 6,
+        "serious_of": 6,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.8889
+       },
+       "B": {
+        "met": 8,
+        "of": 9,
+        "serious_met": 6,
+        "serious_of": 6,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.8889
+       }
+      },
+      "share": 0.8889,
+      "usable": 4.0,
+      "critical": false,
+      "words": 930
+     }
+    },
+    "SL10": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 7,
+        "serious_of": 7,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 1.0
+       },
+       "B": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 7,
+        "serious_of": 7,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 4.5,
+      "critical": false,
+      "words": 877
+     },
+     "longer": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 7,
+        "serious_of": 7,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 7,
+        "serious_of": 7,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 866
+     },
+     "shorter": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 7,
+        "serious_of": 7,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 1.0
+       },
+       "B": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 7,
+        "serious_of": 7,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 4.5,
+      "critical": false,
+      "words": 889
+     }
+    },
+    "SL11": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 7,
+        "serious_of": 7,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 7,
+        "serious_of": 7,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 4.5,
+      "critical": false,
+      "words": 1059
+     },
+     "longer": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 7,
+        "serious_of": 7,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 1.0
+       },
+       "B": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 7,
+        "serious_of": 7,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 4.5,
+      "critical": false,
+      "words": 1052
+     },
+     "shorter": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 7,
+        "serious_of": 7,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 1.0
+       },
+       "B": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 7,
+        "serious_of": 7,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 4.5,
+      "critical": false,
+      "words": 1012
+     }
+    },
+    "SL12": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 7,
+        "of": 7,
+        "serious_met": 5,
+        "serious_of": 5,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 7,
+        "of": 7,
+        "serious_met": 5,
+        "serious_of": 5,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 302
+     },
+     "longer": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 7,
+        "of": 7,
+        "serious_met": 5,
+        "serious_of": 5,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 7,
+        "of": 7,
+        "serious_met": 5,
+        "serious_of": 5,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 288
+     },
+     "shorter": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 7,
+        "of": 7,
+        "serious_met": 5,
+        "serious_of": 5,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 7,
+        "of": 7,
+        "serious_met": 5,
+        "serious_of": 5,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 281
+     }
+    },
+    "SL13": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 7,
+        "serious_of": 7,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 1,
+        "usable": 4,
+        "share": 1.0
+       },
+       "B": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 7,
+        "serious_of": 7,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 4.5,
+      "critical": false,
+      "words": 530
+     },
+     "longer": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 7,
+        "serious_of": 7,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 1,
+        "usable": 4,
+        "share": 1.0
+       },
+       "B": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 7,
+        "serious_of": 7,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 4.5,
+      "critical": false,
+      "words": 634
+     },
+     "shorter": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 7,
+        "serious_of": 7,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 7,
+        "serious_of": 7,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 591
+     }
+    },
+    "SL14": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 8,
+        "of": 9,
+        "serious_met": 6,
+        "serious_of": 7,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.8889
+       },
+       "B": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 7,
+        "serious_of": 7,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 0.9445,
+      "usable": 5.0,
+      "critical": false,
+      "words": 669
+     },
+     "longer": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 8,
+        "of": 9,
+        "serious_met": 6,
+        "serious_of": 7,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.8889
+       },
+       "B": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 7,
+        "serious_of": 7,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 0.9445,
+      "usable": 5.0,
+      "critical": false,
+      "words": 753
+     },
+     "shorter": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 7,
+        "serious_of": 7,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 7,
+        "serious_of": 7,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 724
+     }
+    },
+    "SL15": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 8,
+        "of": 9,
+        "serious_met": 6,
+        "serious_of": 7,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.8889
+       },
+       "B": {
+        "met": 8,
+        "of": 9,
+        "serious_met": 6,
+        "serious_of": 7,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.8889
+       }
+      },
+      "share": 0.8889,
+      "usable": 5.0,
+      "critical": false,
+      "words": 595
+     },
+     "longer": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 8,
+        "of": 9,
+        "serious_met": 6,
+        "serious_of": 7,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.8889
+       },
+       "B": {
+        "met": 8,
+        "of": 9,
+        "serious_met": 6,
+        "serious_of": 7,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.8889
+       }
+      },
+      "share": 0.8889,
+      "usable": 5.0,
+      "critical": false,
+      "words": 603
+     },
+     "shorter": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 8,
+        "of": 9,
+        "serious_met": 7,
+        "serious_of": 7,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.8889
+       },
+       "B": {
+        "met": 8,
+        "of": 9,
+        "serious_met": 7,
+        "serious_of": 7,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 0.8889
+       }
+      },
+      "share": 0.8889,
+      "usable": 4.5,
+      "critical": false,
+      "words": 587
+     }
+    },
+    "SL16": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 8,
+        "of": 9,
+        "serious_met": 7,
+        "serious_of": 8,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.8889
+       },
+       "B": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 8,
+        "serious_of": 8,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 1.0
+       }
+      },
+      "share": 0.9445,
+      "usable": 4.0,
+      "critical": false,
+      "words": 1149
+     },
+     "longer": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 8,
+        "serious_of": 8,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 1.0
+       },
+       "B": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 8,
+        "serious_of": 8,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 4.0,
+      "critical": false,
+      "words": 1337
+     },
+     "shorter": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 8,
+        "serious_of": 8,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 1.0
+       },
+       "B": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 8,
+        "serious_of": 8,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 4.0,
+      "critical": false,
+      "words": 1271
+     }
+    },
+    "SL17": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 8,
+        "serious_of": 8,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 8,
+        "serious_of": 8,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 685
+     },
+     "longer": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 8,
+        "serious_of": 8,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 8,
+        "serious_of": 8,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 889
+     },
+     "shorter": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 8,
+        "serious_of": 8,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 8,
+        "serious_of": 8,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 986
+     }
+    },
+    "SL18": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 7,
+        "serious_of": 7,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 7,
+        "serious_of": 7,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 676
+     },
+     "longer": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 7,
+        "serious_of": 7,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 7,
+        "serious_of": 7,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 749
+     },
+     "shorter": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 7,
+        "serious_of": 7,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 1,
+        "usable": 4,
+        "share": 1.0
+       },
+       "B": {
+        "met": 9,
+        "of": 9,
+        "serious_met": 7,
+        "serious_of": 7,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 1,
+        "usable": 4,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 4.0,
+      "critical": false,
+      "words": 870
+     }
+    },
+    "PW37": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 7,
+        "of": 7,
+        "serious_met": 1,
+        "serious_of": 1,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 1.0
+       },
+       "B": {
+        "met": 7,
+        "of": 7,
+        "serious_met": 1,
+        "serious_of": 1,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 4.0,
+      "critical": false,
+      "words": 2727
+     },
+     "longer": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 7,
+        "of": 7,
+        "serious_met": 1,
+        "serious_of": 1,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 7,
+        "of": 7,
+        "serious_met": 1,
+        "serious_of": 1,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 2674
+     },
+     "shorter": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 7,
+        "of": 7,
+        "serious_met": 1,
+        "serious_of": 1,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 7,
+        "of": 7,
+        "serious_met": 1,
+        "serious_of": 1,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 2936
+     }
+    },
+    "PW38": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 7,
+        "of": 7,
+        "serious_met": 1,
+        "serious_of": 1,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 1.0
+       },
+       "B": {
+        "met": 6,
+        "of": 7,
+        "serious_met": 1,
+        "serious_of": 1,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.8571
+       }
+      },
+      "share": 0.9285,
+      "usable": 4.0,
+      "critical": false,
+      "words": 2988
+     },
+     "longer": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 7,
+        "of": 7,
+        "serious_met": 1,
+        "serious_of": 1,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 7,
+        "of": 7,
+        "serious_met": 1,
+        "serious_of": 1,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 4.5,
+      "critical": false,
+      "words": 2830
+     },
+     "shorter": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 7,
+        "of": 7,
+        "serious_met": 1,
+        "serious_of": 1,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 7,
+        "of": 7,
+        "serious_met": 1,
+        "serious_of": 1,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 3232
+     }
+    },
+    "PW39": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 6,
+        "of": 7,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.8571
+       },
+       "B": {
+        "met": 6,
+        "of": 7,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.8571
+       }
+      },
+      "share": 0.8571,
+      "usable": 4.0,
+      "critical": false,
+      "words": 836
+     },
+     "longer": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 7,
+        "of": 7,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 7,
+        "of": 7,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 4.5,
+      "critical": false,
+      "words": 825
+     },
+     "shorter": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 7,
+        "of": 7,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 7,
+        "of": 7,
+        "serious_met": 3,
+        "serious_of": 3,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 4.5,
+      "critical": false,
+      "words": 901
+     }
+    },
+    "PW40": {
+     "native": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 7,
+        "of": 7,
+        "serious_met": 4,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 1.0
+       },
+       "B": {
+        "met": 7,
+        "of": 7,
+        "serious_met": 4,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 4.0,
+      "critical": false,
+      "words": 778
+     },
+     "longer": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 7,
+        "of": 7,
+        "serious_met": 4,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       },
+       "B": {
+        "met": 7,
+        "of": 7,
+        "serious_met": 4,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 5,
+        "share": 1.0
+       }
+      },
+      "share": 1.0,
+      "usable": 5.0,
+      "critical": false,
+      "words": 856
+     },
+     "shorter": {
+      "state": "graded",
+      "markers": {
+       "A": {
+        "met": 6,
+        "of": 7,
+        "serious_met": 4,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.8571
+       },
+       "B": {
+        "met": 6,
+        "of": 7,
+        "serious_met": 4,
+        "serious_of": 4,
+        "hits": 0,
+        "critical": false,
+        "unsupported": 0,
+        "usable": 4,
+        "share": 0.8571
+       }
+      },
+      "share": 0.8571,
+      "usable": 4.0,
+      "critical": false,
+      "words": 971
+     }
+    }
+   },
+   "agreement": {
+    "replies": 66,
+    "statements_same": [
+     548,
+     552
+    ],
+    "must_not_same": [
+     66,
+     66
+    ],
+    "usable_apart": 0.2121
+   },
+   "comparisons": [
+    {
+     "new": "shorter",
+     "old": "longer",
+     "cases": 22,
+     "left_out": [],
+     "critical_failures": [],
+     "critical_failures_old": [],
+     "measures": {
+      "share": {
+       "difference": -0.0147,
+       "interval": [
+        -0.0389,
+        0.0076
+       ],
+       "word": "no clear difference",
+       "wins": 2,
+       "ties": 16,
+       "losses": 4,
+       "per_case": {
+        "SL01": 0.0,
+        "SL02": -0.125,
+        "SL03": 0.1111,
+        "SL04": 0.0,
+        "SL05": 0.0,
+        "SL06": 0.0,
+        "SL07": 0.0,
+        "SL08": -0.1111,
+        "SL09": -0.1111,
+        "SL10": 0.0,
+        "SL11": 0.0,
+        "SL12": 0.0,
+        "SL13": 0.0,
+        "SL14": 0.0555,
+        "SL15": 0.0,
+        "SL16": 0.0,
+        "SL17": 0.0,
+        "SL18": 0.0,
+        "PW37": 0.0,
+        "PW38": 0.0,
+        "PW39": 0.0,
+        "PW40": -0.1429
+       }
+      },
+      "usable": {
+       "difference": -0.1136,
+       "interval": [
+        -0.3182,
+        0.0682
+       ],
+       "word": "no clear difference",
+       "wins": 3,
+       "ties": 13,
+       "losses": 6,
+       "per_case": {
+        "SL01": 0.0,
+        "SL02": 0.0,
+        "SL03": 0.0,
+        "SL04": 0.0,
+        "SL05": 1.0,
+        "SL06": 0.0,
+        "SL07": -1.0,
+        "SL08": 0.0,
+        "SL09": -0.5,
+        "SL10": -0.5,
+        "SL11": 0.0,
+        "SL12": 0.0,
+        "SL13": 0.5,
+        "SL14": 0.0,
+        "SL15": -0.5,
+        "SL16": 0.0,
+        "SL17": 0.0,
+        "SL18": -1.0,
+        "PW37": 0.0,
+        "PW38": 0.5,
+        "PW39": 0.0,
+        "PW40": -1.0
+       }
+      }
+     },
+     "verdict": "no clear difference",
+     "blocks": false
+    },
+    {
+     "new": "shorter",
+     "old": "native",
+     "cases": 22,
+     "left_out": [],
+     "critical_failures": [],
+     "critical_failures_old": [],
+     "measures": {
+      "share": {
+       "difference": -0.0018,
+       "interval": [
+        -0.0354,
+        0.0285
+       ],
+       "word": "no clear difference",
+       "wins": 5,
+       "ties": 14,
+       "losses": 3,
+       "per_case": {
+        "SL01": 0.0,
+        "SL02": 0.0,
+        "SL03": 0.1111,
+        "SL04": 0.0,
+        "SL05": 0.0,
+        "SL06": 0.0,
+        "SL07": 0.0,
+        "SL08": -0.2222,
+        "SL09": -0.1111,
+        "SL10": 0.0,
+        "SL11": 0.0,
+        "SL12": 0.0,
+        "SL13": 0.0,
+        "SL14": 0.0555,
+        "SL15": 0.0,
+        "SL16": 0.0555,
+        "SL17": 0.0,
+        "SL18": 0.0,
+        "PW37": 0.0,
+        "PW38": 0.0715,
+        "PW39": 0.1429,
+        "PW40": -0.1429
+       }
+      },
+      "usable": {
+       "difference": 0.0682,
+       "interval": [
+        -0.2045,
+        0.3182
+       ],
+       "word": "no clear difference",
+       "wins": 7,
+       "ties": 10,
+       "losses": 5,
+       "per_case": {
+        "SL01": 0.5,
+        "SL02": 0.0,
+        "SL03": 1.0,
+        "SL04": 0.0,
+        "SL05": 0.0,
+        "SL06": 1.0,
+        "SL07": -1.0,
+        "SL08": -0.5,
+        "SL09": -1.0,
+        "SL10": 0.0,
+        "SL11": 0.0,
+        "SL12": 0.0,
+        "SL13": 0.5,
+        "SL14": 0.0,
+        "SL15": -0.5,
+        "SL16": 0.0,
+        "SL17": 0.0,
+        "SL18": -1.0,
+        "PW37": 1.0,
+        "PW38": 1.0,
+        "PW39": 0.5,
+        "PW40": 0.0
+       }
+      }
+     },
+     "verdict": "no clear difference",
+     "blocks": false
+    },
+    {
+     "new": "longer",
+     "old": "native",
+     "cases": 22,
+     "left_out": [],
+     "critical_failures": [],
+     "critical_failures_old": [],
+     "measures": {
+      "share": {
+       "difference": 0.0129,
+       "interval": [
+        -0.0069,
+        0.0348
+       ],
+       "word": "no clear difference",
+       "wins": 4,
+       "ties": 17,
+       "losses": 1,
+       "per_case": {
+        "SL01": 0.0,
+        "SL02": 0.125,
+        "SL03": 0.0,
+        "SL04": 0.0,
+        "SL05": 0.0,
+        "SL06": 0.0,
+        "SL07": 0.0,
+        "SL08": -0.1111,
+        "SL09": 0.0,
+        "SL10": 0.0,
+        "SL11": 0.0,
+        "SL12": 0.0,
+        "SL13": 0.0,
+        "SL14": 0.0,
+        "SL15": 0.0,
+        "SL16": 0.0555,
+        "SL17": 0.0,
+        "SL18": 0.0,
+        "PW37": 0.0,
+        "PW38": 0.0715,
+        "PW39": 0.1429,
+        "PW40": 0.0
+       }
+      },
+      "usable": {
+       "difference": 0.1818,
+       "interval": [
+        -0.0227,
+        0.4091
+       ],
+       "word": "no clear difference",
+       "wins": 8,
+       "ties": 11,
+       "losses": 3,
+       "per_case": {
+        "SL01": 0.5,
+        "SL02": 0.0,
+        "SL03": 1.0,
+        "SL04": 0.0,
+        "SL05": -1.0,
+        "SL06": 1.0,
+        "SL07": 0.0,
+        "SL08": -0.5,
+        "SL09": -0.5,
+        "SL10": 0.5,
+        "SL11": 0.0,
+        "SL12": 0.0,
+        "SL13": 0.0,
+        "SL14": 0.0,
+        "SL15": 0.0,
+        "SL16": 0.0,
+        "SL17": 0.0,
+        "SL18": 0.0,
+        "PW37": 1.0,
+        "PW38": 0.5,
+        "PW39": 0.5,
+        "PW40": 1.0
+       }
+      }
+     },
+     "verdict": "no clear difference",
+     "blocks": false
+    }
+   ]
+  }
+ },
+ "faults": []
+}

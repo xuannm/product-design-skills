@@ -101,7 +101,7 @@ States: PASSED, FAILED, SKIPPED (part of a check could not be done here), NOT RU
 | Human review | Which report do people prefer when they do not know which one used the library? | [human-review](human-review/PROTOCOL.md) |
 
 ## Workflow cases
-[workflows](workflows/README.md) holds 36 synthetic cases for WF-01 to WF-12 (WF-13 and WF-14 have none yet), 18 for development and 18 held out, with checks for execution, deliverable, evidence and usability, and a rubric for people. Runs are stored, see [results](#results). The check of the files says nothing about the quality of the work.
+[workflows](workflows/README.md) holds 40 synthetic cases for WF-01 to WF-14, 20 for development and 20 held out, with checks for execution, deliverable, evidence and usability, and a rubric for people. Runs are stored, see [results](#results). The check of the files says nothing about the quality of the work.
 
 ## Visual work
 [visual](visual/README.md) holds twelve invented products for comparing two states of the library by their pictures, two weak designs with their corrected versions that are measured on every push, and three concepts that are one in three colours.
@@ -122,6 +122,9 @@ States: PASSED, FAILED, SKIPPED (part of a check could not be done here), NOT RU
 
 ## Cases in which something is missing
 [fallback](fallback/README.md) holds 12 cases in which a file, a value, a plugin or a tool is missing or arrives later, with controls in which nothing needed is missing. The check of the files runs on GitHub; whether an assistant tells the user is shown only by a run.
+
+## Six skills below no skill
+[below-no-skill-2026-12.json](bench/cases/below-no-skill-2026-12.json) holds 18 tasks as text, three for each of six skills that earlier runs had put below no skill.
 
 ## Benchmark
 [bench](bench/README.md) holds one tool for larger comparisons: `python evals/bench/bench.py`. It checks cases, writes the prompts, shuffles the replies for blind marking, scores, compares, recomputes stored results and writes reports. It runs no model; a person or an agent runs the prompts.
@@ -192,6 +195,7 @@ In these cases the faults appear only when files are compared or data are recalc
 | 28 December 2026 | 40 cases on design systems, 22 on corrected weaknesses: no skill, release 1.2.1, present state; two markers. 21 earlier cases and 33 requests again | [Design systems and corrections](results/2026-12-28-design-system-and-corrections/README.md) |
 | 29 December 2026 | 55 critiques of pictures with planted faults: no skill, release 1.2.1, present state; two markers | [Critique](results/2026-12-29-visual-critique/README.md) |
 | 29 December 2026 | 40 cases on a build beside its design, 15 on files in Figma (written, no file opened): the same three set-ups; two markers. 39 requests | [Figma and build](results/2026-12-29-figma-and-build/README.md) |
+| 30 December 2026 | 22 cases for six skills and two workflows: no skill, before and after the texts were shortened; two markers. 105 requests | [Shorter texts](results/2026-12-30-less-to-read/README.md) |
 
 ### What the two benchmark runs show
 - **The assistant alone already does well.** It met 234 of 236 statements on the text cases for development, 229 of 240 on the held-out ones and 204 of 206 on the cases with files.

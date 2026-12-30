@@ -33,7 +33,7 @@
    "description": "the assistant without skills"
   },
   "longer": {
-   "role": "explicit",
+   "role": "previous",
    "description": "the named skill before the texts were shortened, commit a94b9eb"
   },
   "shorter": {

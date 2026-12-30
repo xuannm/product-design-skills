@@ -1,0 +1,115 @@
+{
+ "seed": 47,
+ "letters": {
+  "SL01": {
+   "X": "shorter",
+   "Y": "native",
+   "Z": "longer"
+  },
+  "SL02": {
+   "X": "native",
+   "Y": "longer",
+   "Z": "shorter"
+  },
+  "SL03": {
+   "X": "longer",
+   "Y": "native",
+   "Z": "shorter"
+  },
+  "SL04": {
+   "X": "shorter",
+   "Y": "native",
+   "Z": "longer"
+  },
+  "SL05": {
+   "X": "longer",
+   "Y": "native",
+   "Z": "shorter"
+  },
+  "SL06": {
+   "X": "native",
+   "Y": "longer",
+   "Z": "shorter"
+  },
+  "SL07": {
+   "X": "longer",
+   "Y": "shorter",
+   "Z": "native"
+  },
+  "SL08": {
+   "X": "longer",
+   "Y": "shorter",
+   "Z": "native"
+  },
+  "SL09": {
+   "X": "longer",
+   "Y": "shorter",
+   "Z": "native"
+  },
+  "SL10": {
+   "X": "shorter",
+   "Y": "longer",
+   "Z": "native"
+  },
+  "SL11": {
+   "X": "longer",
+   "Y": "shorter",
+   "Z": "native"
+  },
+  "SL12": {
+   "X": "native",
+   "Y": "longer",
+   "Z": "shorter"
+  },
+  "SL13": {
+   "X": "shorter",
+   "Y": "native",
+   "Z": "longer"
+  },
+  "SL14": {
+   "X": "native",
+   "Y": "shorter",
+   "Z": "longer"
+  },
+  "SL15": {
+   "X": "shorter",
+   "Y": "native",
+   "Z": "longer"
+  },
+  "SL16": {
+   "X": "native",
+   "Y": "shorter",
+   "Z": "longer"
+  },
+  "SL17": {
+   "X": "longer",
+   "Y": "shorter",
+   "Z": "native"
+  },
+  "SL18": {
+   "X": "longer",
+   "Y": "native",
+   "Z": "shorter"
+  },
+  "PW37": {
+   "X": "shorter",
+   "Y": "native",
+   "Z": "longer"
+  },
+  "PW38": {
+   "X": "longer",
+   "Y": "native",
+   "Z": "shorter"
+  },
+  "PW39": {
+   "X": "longer",
+   "Y": "shorter",
+   "Z": "native"
+  },
+  "PW40": {
+   "X": "longer",
+   "Y": "native",
+   "Z": "shorter"
+  }
+ }
+}

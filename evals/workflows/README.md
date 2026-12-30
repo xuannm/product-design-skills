@@ -5,7 +5,7 @@ Do the results hold when a workflow of `xnm-design-workflows` is carried out? Wh
 **Results of 27 December 2026.** On the 16 held-out cases, two markers added up, the assistant alone met 189 of 214 statements, with the workflows 204, but one reply had a critical failure. [First run](../results/2026-12-27-workflows/README.md), [after a correction](../results/2026-12-27-workflows-corrected/README.md). A model marked them, and no person has confirmed a key.
 
 ## The cases
-[cases.json](cases.json) holds 36 cases: 18 for development and 18 held out; 20 in English, 15 in Vietnamese and 1 mixed; 6 quick, 25 standard and 5 comprehensive. Each gives a situation (short inputs, some with a session card or earlier results), a request, 6 to 7 checks, wrong statements of which at least one is critical, and the step that is left to a person. All material is synthetic and says so.
+[cases.json](cases.json) holds 40 cases: 20 for development and 20 held out; 22 in English, 17 in Vietnamese and 1 mixed; 6 quick, 29 standard and 5 comprehensive. Each gives a situation (short inputs, some with a session card or earlier results), a request, 6 to 7 checks, wrong statements of which at least one is critical, and the step that is left to a person. All material is synthetic and says so.
 
 | Workflow | Development | Held out |
 |---|---|---|
@@ -21,6 +21,8 @@ Do the results hold when a workflow of `xnm-design-workflows` is carried out? Wh
 | WF-10 | PW29, PW30 | PW31, PW32 |
 | WF-11 | PW33 | PW34 |
 | WF-12 | PW35 | PW36 |
+| WF-13 | PW37 | PW38 |
+| WF-14 | PW39 | PW40 |
 
 | Point | Cases |
 |---|---|
@@ -35,10 +37,10 @@ Do the results hold when a workflow of `xnm-design-workflows` is carried out? Wh
 
 | Dimension | Checks | Question |
 |---|---|---|
-| execution | 67 | Is the work carried out in the right order and scope? |
-| deliverable | 59 | Is every result there that the job needs, and is it complete? |
-| evidence | 85 | Can the reader tell what is known, seen, assumed and open? |
-| usability | 30 | Can the person who asked use it today? |
+| execution | 76 | Is the work carried out in the right order and scope? |
+| deliverable | 63 | Is every result there that the job needs, and is it complete? |
+| evidence | 94 | Can the reader tell what is known, seen, assumed and open? |
+| usability | 36 | Can the person who asked use it today? |
 
 The dimensions are reported apart. Checks of the evidence count as serious ones in `bench.py`. [rubric.md](rubric.md) holds five levels for each dimension and the procedure for people.
 
