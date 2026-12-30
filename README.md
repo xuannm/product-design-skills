@@ -4,7 +4,42 @@ Your AI assistant works like an experienced product designer: it reviews screens
 
 **109 skills in 1 plugin.** For designers, product managers, researchers and developers. Any product, any language. You do not have to learn the skills.
 
-[Install](#getting-started) · [Start here](#start-here) · [What you can ask](#what-you-can-ask) · [Problems](#when-something-goes-wrong) · [All skills](SKILLS.md) · [Latest release](https://github.com/xuannm/product-design-skills/releases/latest)
+[How it works](#how-it-works) · [Example](#see-it-on-a-real-task) · [Install](#getting-started) · [Start here](#start-here) · [What you can ask](#what-you-can-ask) · [Problems](#when-something-goes-wrong) · [All skills](SKILLS.md) · [Latest release](https://github.com/xuannm/product-design-skills/releases/latest)
+
+## How it works
+
+```mermaid
+flowchart TD
+  you["You say what you want.<br/>A rough idea is enough"] --> ask["xnm asks what is unclear.<br/>You pick an answer, or<br/>say: not sure, you advise"]
+  ask --> plan["It proposes the steps"]
+  plan --> ok{"Do you agree?"}
+  ok -- "change it" --> plan
+  ok -- "yes" --> work["<b>It works step by step</b><br/>109 skills: research, design,<br/>reviews, specifications"]
+  work -- "a choice is yours" --> pick["You choose"]
+  pick --> work
+  work -. "if you added it" .-> glob["<b>Globalization Skills</b><br/>languages and markets"]
+  glob --> one
+  work --> one["One result, with its evidence<br/>and what is still open"]
+  one --> check["<b>You check and decide</b>"]
+```
+
+You see the result of a step before the next one builds on it; you can stop or turn at any point. A small, clear request skips the questions and the plan.
+
+## See it on a real task
+
+**One sentence:** "Review this screen and tell me what to fix first." The product is invented.
+
+<a href="docs/examples/case-sign-up/README.md"><img src="docs/examples/case-sign-up/before-after.png" width="640" alt="A sign-up screen before, with six numbered problems, and after, with two labelled fields, a readable error and one clear button"></a>
+
+| | |
+| --- | --- |
+| **First design** | Four fields without labels, a box already ticked, two buttons that look the same |
+| **What the AI found** | Consent nobody gave (1), an error that explains nothing (2), a main button that looks switched off: contrast 1.8:1, needed 4.5:1 (3) |
+| **What was decided** | Ask only for email and password. Offers only by choice. No "Reset". The button stays active and says what it does |
+| **After** | Two fields instead of four, contrast 5.2:1, an error that says how to repair it. Checked again in a browser |
+| **Still for people** | Legal looks at the consent, the team at the password rule, and a test with users shows whether more people finish. Nobody has measured that yet |
+
+[Read the whole case](docs/examples/case-sign-up/README.md), with what was turned down and why, and the new screen to try.
 
 ## Getting started
 
