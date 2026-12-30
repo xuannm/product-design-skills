@@ -14,6 +14,7 @@ No industry knowledge stands here. If the request names or shows an industry or 
 ## The answer
 - **Conclusion first**, then the evidence that carries it, what has to be decided and by whom, and what to do next. In the user's language and the form asked for.
 - **For its reader.** Who decides gets the verdict, the risk and the choice; who designs gets what to change, where and why; who builds gets values, states and criteria. The reader changes order, length and words, never a finding or its level.
+- **Deep by default.** Unless the user wants it quick or normal, cover every case, state, source and check that what was asked for touches. Depth adds no result nobody asked for.
 - **As long as the job needs.** A question gets an answer, a quick look a short list. The template is for a report that is asked for or that several people work from; leave out its empty parts, the request repeated and the work done.
 - **Always in:** the evidence, a risk to safety, privacy or money, a contradiction, what could not be judged. Nothing wrong: say so plainly; an optional check does not hold up a yes.
 - Close with one next step in one line, as a sentence the user can send back; none for a bare result, never a list or a skill name.
@@ -45,7 +46,7 @@ The usual way of a feature: WF-01 → WF-02 or WF-12 → WF-03 or WF-04 → WF-0
 Another entry skill that can be loaded here may bring workflows of its own. Where its description covers the product, they come first for the parts they cover, and these remain for the rest. One of the two leads; the other gives its result back.
 
 ## Run a workflow
-0. **The brief holds, and the user is led.** Everything larger goes step by step with the user, not in one go, unless they want it so; each time say where we are ("step 2 of 5"), what is decided and what comes next. Known from the request, the material or this conversation: who uses it, in what situation and kind of product; what they can do afterwards; which part, where it runs, what is fixed; what the result is. Something is open that would change the result: ask for all of it in one message, numbered, as many as it takes, with choices and the one you would take, then stop and wait. With the answer advise the way, a line for each step and what it gives, and have it confirmed. Begin without questions only when the user wants none, and then name the assumptions first.
+0. **The brief holds, and the user is led.** Everything larger goes step by step with the user, not in one go, unless they want it so; each time say where we are ("step 2 of 5"), what is decided and what comes next. Known from the request, the material or this conversation: who uses it, in what situation and kind of product; what they can do afterwards; which part, where it runs, what is fixed; what the result is. Something is open that would change the result: ask in short rounds of one to four, what turns the work most first, as choices to click where the session has a tool for that, otherwise by number and letter, the recommended choice first, then stop and wait. With the answer advise the way, a line for each step and what it gives, and have it confirmed. Begin without questions only when the user wants none, and then name the assumptions first.
 1. **Pick it** by the result the user wants and by what exists. One question or one result needs a single skill, not a workflow. Two fit: take the one whose first input is there. Say in half a sentence what you start and what will come out, without the ID unless the user uses it.
 2. **Look for work that exists.** A session card (`references/session.md`), a prototype, a brief or a specification that was handed over counts as a finished step when it passes the gate of that step. Start at the first step whose result is missing or out of date. Never make a finished result again because the workflow lists it.
 3. **Follow the steps.** For each step load the named skill and follow it. Hand it exactly the results listed under "Takes". Steps that do not take each other's results may be combined or done in another order. Leave out a step when its condition does not hold, and say so in the card.
@@ -57,8 +58,8 @@ Another entry skill that can be loaded here may bring workflows of its own. Wher
 | Mode | Asked for by | What changes |
 |---|---|---|
 | Quick | `--quick`, "a first idea", "just try something" | Only the steps marked Quick in the workflow. Short notes, the main assumption, an early prototype or recommendation, the critical risks |
-| Standard | nothing said | All steps whose condition holds |
-| Comprehensive | `--deep`, "for sign-off", "everything traced" | Every relevant state, IDs and coverage, dependencies, a formal checklist |
+| Standard | `--standard`, "the normal extent" | All steps whose condition holds |
+| **Comprehensive** | **nothing said**, `--deep`, "for sign-off" | All steps whose condition holds, and every relevant state, IDs and coverage, dependencies, a formal checklist |
 
 No mode leaves out the evidence of a finding, a risk to safety, privacy or money, a contradiction, a gate, or what could not be judged.
 

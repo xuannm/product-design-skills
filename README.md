@@ -14,7 +14,7 @@ Your AI assistant works like an experienced product designer: it reviews screens
 
 ```mermaid
 flowchart TD
-  you["You say what you want.<br/>A rough idea is enough"] --> ask["xnm asks what is unclear.<br/>You pick an answer, or<br/>say: not sure, you advise"]
+  you["You say what you want.<br/>A rough idea is enough"] --> ask["xnm asks what is unclear.<br/>You pick an answer, or<br/>say: you choose for me"]
   ask --> plan["It proposes the steps"]
   plan --> ok{"Do you agree?"}
   ok -- "change it" --> plan
@@ -143,7 +143,7 @@ The same in Vietnamese, or in any other language:
 **What happens then**
 
 1. `xnm` reads your request and your files, and chooses the right skill. You do not have to know which one.
-2. For something new it first asks what it has to know, all in one message with choices to pick from: who it is for, in what situation, what it should change, where it runs, what you want to get. It waits for your answer, then advises the steps and lets you confirm them, and stops again where a choice is yours. A small or clear job starts at once. In a hurry? Say "just draw it" and it names its assumptions instead.
+2. For something new it first asks what it has to know, a few questions at a time, with choices to click where the app offers that: who it is for, in what situation, what it should change, where it runs, what you want to get. It waits for your answer, then advises the steps and lets you confirm them, and stops again where a choice is yours. A small or clear job starts at once. In a hurry? Say "just draw it" and it names its assumptions instead.
 3. You get the result, and one suggestion for the next step. Send that sentence back to go on.
 
 Nothing to ask yet? Send `xnm` alone and you get a short menu.
@@ -174,7 +174,7 @@ In Claude the full command is `/xnm-product-design:` and the name in the last co
 - **Attach the real thing:** a screenshot, a Figma link, a document, your notes.
 - **Say what you want at the end:** "a list for the developers", "half a page for my manager".
 - **Say what is settled:** "the layout is fixed", "comments only, do not change the file".
-- **Say how deep:** "only the three biggest problems", or "leave nothing out".
+- **Say it when you want less:** full depth is the default. "Only the three biggest problems" or "the normal extent" makes it shorter.
 - **Go on in the same chat:** "shorter", "now the error state", "take option 2".
 
 ## When something goes wrong

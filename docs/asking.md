@@ -77,7 +77,7 @@ flowchart TB
   kind -->|"several results"| few["The fewest skills, in order"]
   kind -->|"finished work in several steps"| flow["A workflow"]
   kind -->|"a change to earlier work"| same["The earlier work goes on"]
-  kind -->|"something new,<br/>brief not clear"| question["The open questions,<br/>in one message"]
+  kind -->|"something new,<br/>brief not clear"| question["The open questions,<br/>a few at a time"]
   question --> kind
   skill --> result["One result, the most important first"]
   few --> result
@@ -147,17 +147,17 @@ Three things are said even when you ask for less: a risk to safety, privacy or m
 | Depth | Say, or type | You get |
 |---|---|---|
 | Quick | "only the big problems", "I need it in ten minutes", `--quick` | The three to five points that matter most, and what was not looked at |
-| Standard | nothing | The normal extent |
-| Deep | "leave nothing out", "this goes to sign-off", `--deep` | All states, edge cases, coverage and what is still to check |
+| Standard | "the normal extent", `--standard` | The usual checks, without full coverage |
+| **Deep** | **nothing**, or `--deep` | All states, edge cases, coverage and what is still to check. It takes longer; the answer still begins with the conclusion |
 
 Name the reader and the form if it matters: "for my manager, half a page", "as a list for the developers". The order, the length and the words change. The findings do not.
 
 The field of the product (a bank, a shop, a clinic) is taken from your material. You can also say it, or add a flag such as `--fintech`. See [industry packs](industry-packs.md).
 
 ## When a question comes back
-**You only know roughly what you want.** That is enough: "Our tenants keep calling about broken things. Make something for that." You get questions in plain words that you answer with a letter, and "not sure, you advise" is always one of the answers. The assistant recommends which result fits your purpose and which way leads there. You do not need the name of a skill or the order of the steps.
+**You only know roughly what you want.** That is enough: "Our tenants keep calling about broken things. Make something for that." You get questions in plain words that you answer with a click or a letter, and "you choose for me" is always one of the answers. The assistant recommends which result fits your purpose and which way leads there. You do not need the name of a skill or the order of the steps.
 
-**Something new is to be designed.** Before anything is drawn, the assistant has to know who uses it, in what situation and what kind of product; what they can do afterwards; which part you want and where it runs; and what you want to get. What your request or files do not say, it asks for in one message, with choices and the one it would take. It waits for your answer. Then it tells you which way it would go, step by step and what each step gives you; you confirm, drop or add steps. On the way it stops where the next step rests on a choice of yours. For a whole feature it looks at how others solve it and sketches the journey of the person before the screens.
+**Something new is to be designed.** Before anything is drawn, the assistant has to know who uses it, in what situation and what kind of product; what they can do afterwards; which part you want and where it runs; and what you want to get. What your request or files do not say, it asks for a few at a time, with choices to click where the app offers that, and the one it would take first. It waits for your answer. Then it tells you which way it would go, step by step and what each step gives you; you confirm, drop or add steps. On the way it stops where the next step rests on a choice of yours. For a whole feature it looks at how others solve it and sketches the journey of the person before the screens.
 
 You save the round of questions by saying it at once: "Members of our choir, on their phones, often say too late that they cannot come. I want a flow for cancelling a rehearsal, no screens yet."
 

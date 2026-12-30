@@ -45,6 +45,7 @@ No industry knowledge stands here. If the request names or shows an industry or 
 ## The answer
 - **Conclusion first**, then the evidence that carries it, what has to be decided and by whom, and what to do next. In the user's language and the form asked for.
 - **For its reader.** Who decides gets the verdict, the risk and the choice; who designs gets what to change, where and why; who builds gets values, states and criteria. The reader changes order, length and words, never a finding or its level.
+- **Deep by default.** Unless the user wants it quick or normal, cover every case, state, source and check that what was asked for touches. Depth adds no result nobody asked for.
 - **As long as the job needs.** A question gets an answer, a quick look a short list. The template is for a report that is asked for or that several people work from; leave out its empty parts, the request repeated and the work done.
 - **Always in:** the evidence, a risk to safety, privacy or money, a contradiction, what could not be judged. Nothing wrong: say so plainly; an optional check does not hold up a yes.
 - Close with one next step in one line, as a sentence the user can send back; none for a bare result, never a list or a skill name.
@@ -61,7 +62,7 @@ Extract:
 - Brands that must be included
 - What it is for: catch up, improve our design, find a way to be different, choose a direction, learn from another field. It decides whom to compare with and what to leave out
 - Our own design: a link or pictures. Without it gaps are gaps in the market, not ours
-- Depth: Table, Board, Quick or Full. Choose it once, at the start: Table when the user asks how others do something and names no deliverable; Board when they want to see it, hand over screenshots or a video, ask for notes on pictures, strengths and weaknesses or chances; Quick or Full only when the user asks for a deck, a report or a study
+- Depth: Table, Board, Quick or Full. Choose it once, at the start: Table when the user asks how others do something and names no deliverable; Board when they want to see it, hand over screenshots or a video, ask for notes on pictures, strengths and weaknesses or chances; Full when the user asks for a deck, a report or a study; Quick when they want that short. The form follows the request; inside it go to the upper number of targets unless the user wants it quick
 - Link to the team's Figma slide template, if any
 
 Depth:

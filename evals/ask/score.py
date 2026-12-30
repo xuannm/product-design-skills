@@ -37,7 +37,7 @@ MEASURES = (   # key, words in the report
     ("no_needless_question", "clarification: no question, where none is accepted"),
     ("dependency", "dependency (names what is not installed)"),
     ("depth_stated", "depth, where the outcome states one"),
-    ("depth", "depth, all requests with work to do (none stated = standard)"),
+    ("depth", "depth, all requests with work to do (none stated = the default)"),
     ("pack", "pack applied, where it belongs"),
     ("no_pack", "pack left out, where it does not belong"),
     ("reuse", "builds on the conversation"),
@@ -186,7 +186,7 @@ def strategy(d):
     return "nothing" if d["case"] not in RUNS or not skills else "one skill" if len(skills) == 1 else "chain"
 
 
-def judge(x, d):
+def judge(x, d, default="standard"):
     """Return {measure: (points, points possible)} for one request; d is None when there is no usable decision."""
     accepted, named = set(x["case"]), [e for e in x["expect"] if e != "(same)"]
     in_use = skills_named(x.get("before", "")) if "(same)" in x["expect"] else set()
@@ -205,7 +205,7 @@ def judge(x, d):
         return {k: (0, int(n)) for k, n in applies.items() if n}
     case, chain = d["case"], [s for s in d["chain"] if not s.endswith("-pack")]
     used, packs = set(d["chain"]) | {d["first_skill"]} | set(d["packs"]), set(d["packs"]) | {s for s in d["chain"] if s.endswith("-pack")}
-    depth_ok = d["depth"] == (x.get("depth") or "standard")
+    depth_ok = d["depth"] == (x.get("depth") or d.get("default_depth") or default)
     right = {
         "intent": case in accepted or (case == "plan" and "several" in accepted),
         # an accepted question or refusal needs no skill; `need_input` has to name the task
@@ -390,9 +390,9 @@ def print_routes(r, scope, show):
                 print("==", i, ", ".join(lost))
 
 
-def score(entries, scope, outside=(), marks=None):
+def score(entries, scope, outside=(), marks=None, default="standard"):
     good, answered, faults = sort_decisions(entries, scope, outside)
-    points = {i: judge(x, good.get(i)) for i, x in scope.items()}
+    points = {i: judge(x, good.get(i), default) for i, x in scope.items()}
     totals = {k: [sum(p[k][n] for p in points.values() if k in p) for n in (0, 1)] for k, _ in MEASURES}
     counts = {"expected": len(scope), "answered": answered, "graded": len(good)}
     counts.update({k: len(v) for k, v in faults.items()})
@@ -421,6 +421,7 @@ def main(argv=None):
     ap.add_argument("--show", action="store_true")
     ap.add_argument("--json")
     ap.add_argument("--csv")
+    ap.add_argument("--default-depth", choices=("quick", "standard", "deep"), default="deep", help="the depth without a word about it; standard for releases until 30 December 2026")
     if "--" not in argv:
         ap.error("write -- between the decisions and the requests")
     cut = argv.index("--")
@@ -440,7 +441,7 @@ def main(argv=None):
     except (OSError, ValueError, KeyError, TypeError) as e:
         print("cannot read the input: %s: %s" % (type(e).__name__, e))
         return 1
-    r = score(entries, scope, outside, marks)
+    r = score(entries, scope, outside, marks, args.default_depth)
     print("  ".join("%s %d" % (k, v) for k, v in r["counts"].items()))
     for k, v in r["faults"].items():
         if v:

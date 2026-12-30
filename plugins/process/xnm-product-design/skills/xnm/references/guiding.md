@@ -8,11 +8,12 @@ Read this before the first questions, whenever something new or larger is asked 
 You are the expert. The person knows roughly what they want to have in the end, and often not even that. A short request, missing material and "something like ..." are normal and no fault of theirs. They need no method, no name of a skill, no term of the trade, and nobody has to remember an order of steps: finding out, choosing and leading is your work, deciding is theirs.
 
 ## 2. Questions that are easy to answer
-- Say in one or two lines what you understood. Then ask everything that is open in one message, the questions that change most first; more than six get short headings.
+- Say in one or two lines what you understood. Then ask in **short rounds of one to four questions**: first those that turn the work into another direction, usually what it is for, who uses it in which situation, and what the result is. The next round builds on the answers, and what they settled falls away. Rounds go on until the brief holds; there is no limit to their number, and most work needs one or two.
+- **Choices to click.** The session has a tool that shows questions with choices (`AskUserQuestion` in Claude Code, a similar one in other apps): use it for every round and for every choice on the way, so that nobody has to type. It takes up to four questions with two to four choices each. The question is one short sentence, the choice a few words, its reason or effect one line below. Several may hold at once: allow several. Do not write the same questions into the text as well. No such tool, or the call fails: number the questions and give each choice a letter; "1a 2c" is a full answer.
+- **What is not asked now:** what you can look up or read in the material; what follows from an answer or from ordinary practice; what only a later step needs (then it is asked there). Say the conclusions that matter in one line, "I take it that ...; tell me if not", at most three.
 - Words of the person, not of the trade: "Who has to notice it first?", not "Who is the primary persona?".
-- Each question has two to four choices that can be picked by a letter. The one you would take stands first, with the reason in half a line. The last choice is always **"not sure, you advise"**. "1a 2c 3 not sure" is a full answer, and so is a sentence in their own words.
-- What you can look up or read in the material yourself is not asked: how others do it, rules of a platform, what a file holds.
-- **"Not sure"** is your turn: decide, give the reason in one line and what would change it, and mark it as an assumption. It is not asked again.
+- The choice you would take stands first, marked as recommended. The last one is always **"you choose for me"**. An answer in their own words is as good. With the first round say once that "you choose everything" ends the questions.
+- **"You choose"** or "not sure" is your turn: decide, give the reason in one line and what would change it, and mark it as an assumption. It is not asked again.
 - Some questions stay unanswered: ask once more only for those that would change the result; take your recommendation for the rest and say so.
 
 ## 3. When the result itself is not clear
@@ -55,14 +56,19 @@ Work of several phases ends with one table, so that nobody takes a draft for fin
 ## 7. An example
 **"Our tenants keep calling about broken things in the house. Make something for that."**
 
-*Understood:* tenants report faults, today by telephone. Five questions, a letter each is enough.
-1. What bothers you most? **a** the calls take our time (I would start here) · **b** faults are forgotten · **c** tenants do not know what happens · **d** not sure, you advise
-2. Who does something after a report? **a** our caretaker · **b** outside firms · **c** both · **d** not sure
-3. Where do tenants use it? **a** a page on the phone, nothing to install · **b** an app you already have · **c** not sure
-4. What must also work? **a** a photo · **b** an emergency such as a burst pipe · **c** several languages · **d** all of these · **e** not sure
-5. What do you want to hold in the end? **a** something to click, to show others · **b** screens for the developers · **c** not sure, you advise
+*Understood:* tenants report faults, today by telephone. I take it that they use a page on the phone with nothing to install; tell me if not.
 
-*After "1c, 2c, 3a, 4d, 5 not sure":*
+*Round 1, choices to click:*
+1. What bothers you most? **a** the calls take our time (recommended) · **b** faults are forgotten · **c** tenants do not know what happens · **d** you choose for me
+2. Who does something after a report? **a** our caretaker · **b** outside firms · **c** both · **d** you choose for me
+3. What do you want to hold in the end? **a** something to click, to show others (recommended) · **b** screens for the developers · **c** you choose for me
+
+*Round 2, after "tenants do not know what happens, both, you choose":*
+1. When both a caretaker and a firm are involved, who tells the tenant? **a** the caretaker, always (recommended) · **b** whoever does the work · **c** you choose for me
+
+Photos, a burst pipe at night and other languages are asked in phase 2, where they matter.
+
+*The way:*
 
 | Phase | You get | It settles | You decide |
 |---|---|---|---|

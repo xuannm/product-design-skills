@@ -30,7 +30,7 @@ In Vietnamese:
 - **Vietnamese:** "Bản này đưa cho dev được chưa?"
 
 ## Good to know
-- **Questions first, then the design.** For something new you get all open questions in one message, with choices, and nothing is drawn before you answer. Then you get the steps it advises, and confirm them; it stops again where a choice is yours. Say who it is for, what it should change and where it runs, and there is less to ask. "Just draw it" skips the questions.
+- **Questions first, then the design.** For something new you get a few questions at a time, with choices to click where the app offers that, and nothing is drawn before you answer. Then you get the steps it advises, and confirm them; it stops again where a choice is yours. Say who it is for, what it should change and where it runs, and there is less to ask. "Just draw it" skips the questions.
 - **The other skills are not gone.** In Claude Code only the lines above stand in the menu. Claude uses the rest by itself. Want a certain one? Name it in your sentence: "Use xnm-tree-testing for this menu."
 - **ChatGPT and Codex** have no such setting and list every skill. Choose `xnm`.
 - **After each result** you get one suggestion for the next step. Send it back as it is, or ignore it.
