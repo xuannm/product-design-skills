@@ -74,7 +74,7 @@ The assistant can write the page, join the points and draft the record. It adds 
 - Give at most 5–7 points, ordered by effect on the goals; each follows observation → goal → question/suggestion, labelled evidence / judgement.
 - Name at least 2 things the design does well and why (to keep them through revisions).
 - Propose alternatives as "what if…" questions, never as impositions.
-- Say what the design trades, and give the strongest case for it before arguing against it: `deep-review.md`, part 4, in the references of `xnm-review-orchestrator`.
+- Say what the design trades, and give the strongest case for it before arguing against it: `deep-review.md`, part 5, in the references of `xnm-review-orchestrator`. Whether it serves the goal, what can go and what else one could do: `solution-critique.md` there.
 - Try to refute each point at the picture before you give it. Leave out what an earlier critique rejected with a reason, unless something is new.
 - Pass measurable defects to the matching audit skill instead of discussing them in the critique.
 

@@ -7,10 +7,10 @@
 | Use when | Something is built, even in part, and has to be checked against design and criteria |
 | Not when | There is only a design (WF-05); two versions of the design are compared (WF-10); only the look of a few screens is asked for (`xnm-design-build-parity`) |
 | Needs | IN-1 the build: a link, an app or captures; IN-2 the design that counts |
-| Also uses | IN-3 specification with acceptance criteria; IN-4 final texts; IN-5 the last QA report |
+| Also uses | IN-3 specification with acceptance criteria, and the QA checklist or test workbook in R6 of WF-08; IN-4 final texts and translations; IN-5 the last QA report |
 | Before the start | Version of the build and of the design are known, or marked unknown in the report |
 | Skills | `xnm-design-build-parity`, `xnm-browser-check`, `xnm-spec-traceability`, `xnm-accessibility-review`, `xnm-writing-review`, `xnm-review-publisher` |
-| Leads to | WF-09 again for the retest, WF-10 when the design has to change |
+| Leads to | WF-09 again for the retest; WF-10 when the design has to change; WF-14 around the release, with the faults in R6 that ship |
 
 ## Steps
 | Step | Does | Skill | Takes | Makes | Goes on when | Quick |

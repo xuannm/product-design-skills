@@ -15,6 +15,7 @@ Web application · mobile companion · email and chat notifications · admin con
 |---|---|
 | Tables, filters, bulk actions | groups TBL, BULK · `xnm-ui-pixel-qa` |
 | Settings, users, security | groups ROLE, ADM, INT |
+| Records, approvals, exceptions, daily work | `xnm-web-audit` with its `work-applications.md` |
 | Sign-up, trial, first run | group ONB · `xnm-cognitive-walkthrough-goms` · `xnm-ux-metrics-heart` |
 | Pricing, plans, limits | group BILL · `xnm-writing-review` |
 | Import, export, integrations | groups IMP, EXP, INT · `xnm-abnormal-case-finder` |

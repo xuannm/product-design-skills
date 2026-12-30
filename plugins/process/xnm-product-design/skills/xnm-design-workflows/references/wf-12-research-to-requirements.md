@@ -6,11 +6,11 @@
 | Purpose | Turn findings into needs, opportunities and proposed requirements that lead back to the evidence, and compare them with the requirements that exist |
 | Use when | Findings or insights exist and somebody asks for requirements, for the decisions they support, or for what the design team should do next |
 | Not when | Only notes exist and a direction for the design is wanted (WF-02); requirements are ready and a prototype is wanted (WF-03); only an entry in a research file is to be changed (`xnm-research-repository`) |
-| Needs | IN-1 findings or insights, or the notes they come from |
+| Needs | IN-1 findings or insights, or the notes they come from, such as R1 of WF-02 or R7 of WF-14 |
 | Also uses | IN-2 requirements, decisions and tests that exist; IN-3 the research files of the project; IN-4 the goals of the business; IN-5 the present design |
 | Before the start | It is known for which product version and which users the findings hold. If not, say it is unknown and go on |
 | Skills | `xnm-qualitative-analysis`, `xnm-research-synthesis`, `xnm-research-review`, `xnm-research-repository`, `xnm-prioritization`, `xnm-ideation`, `xnm-requirements-analysis`, `xnm-usability-test-plan` |
-| Leads to | WF-03 to try a solution, WF-07 when the design is settled, WF-10 when an approved requirement has to change |
+| Leads to | WF-03 to try a solution, with R6; WF-14 before the release, with R7; WF-07 when the design is settled, WF-10 when an approved requirement has to change |
 
 ## Steps
 | Step | Does | Skill | Takes | Makes | Goes on when | Quick |

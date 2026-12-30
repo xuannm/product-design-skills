@@ -91,12 +91,14 @@ The usual owners. A request that is plain here needs no other file:
 | The user wants | Skill |
 |---|---|
 | To know what is wrong with a design | `xnm-review-orchestrator` |
-| One aspect of it | `xnm-accessibility-review`, `xnm-visual-design-review`, `xnm-writing-review`, `xnm-conversion-review` |
+| A website or an admin panel checked item by item | `xnm-web-audit` |
+| One aspect of a design | `xnm-accessibility-review`, `xnm-visual-design-review`, `xnm-writing-review`, `xnm-conversion-review` |
 | The cases or states that were forgotten | `xnm-abnormal-case-finder` |
 | The steps of a task; the structure of a product | `xnm-interaction-flow-design`; `xnm-information-architecture` |
 | A form; a table, chart or dashboard | `xnm-form-design`; `xnm-data-visualization-design` |
 | A look; a screen composed anew | `xnm-art-direction`; `xnm-visual-hierarchy-design` |
 | Something to click, a page | `xnm-figma-to-prototype` |
+| To be led from the name of a feature to something people can try | `xnm-design-workflows`, its journey |
 | Layers in Figma; a design system out of a look | `xnm-figma-production`; `xnm-concept-to-system` |
 | How others solve it | `xnm-design-benchmark-research` |
 | To know what to find out, and how | `xnm-discovery-plan` |

@@ -5,6 +5,7 @@ Remember one name: **`xnm`**. Write it, then say what you need, in any language.
 | You have | You want | Say, for example | Or type |
 | --- | --- | --- | --- |
 | A goal or a brief | A plan and the first step | "We want guests to rebook without calling us. Where do we begin?" | `/xnm-product-design:xnm-start-design` |
+| One feature by name | Something people can try, stage by stage | "Gift cards in our shop: take me from here to something I can tap." | `/xnm-product-design:xnm-new-feature` |
 | A question about your users | The files for a study | "I want to talk to eight shop owners. Prepare it." | `/xnm-product-design:xnm-prepare-study` |
 | Notes or transcripts | What they show, with quotes | "What do these notes tell us?" | `/xnm-product-design:xnm-learn-from-interviews` |
 | A product or feature | How others do it | "How do three others let people split a bill?" | `/xnm-product-design:xnm-compare-competitors` |
@@ -18,6 +19,7 @@ Remember one name: **`xnm`**. Write it, then say what you need, in any language.
 In Vietnamese:
 
 - **Vietnamese:** "Mình muốn khách tự đổi lịch mà không phải gọi điện, bắt đầu từ đâu?"
+- **Vietnamese:** "Tính năng thẻ quà tặng: dẫn mình từng bước tới bản bấm thử được."
 - **Vietnamese:** "Mình muốn nói chuyện với tám chủ tiệm, chuẩn bị giúp mình."
 - **Vietnamese:** "Mấy bản ghi chép này nói lên điều gì?"
 - **Vietnamese:** "Ba app khác cho chia hóa đơn thế nào?"

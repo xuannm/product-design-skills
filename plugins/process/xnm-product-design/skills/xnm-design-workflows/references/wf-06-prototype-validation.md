@@ -10,7 +10,7 @@
 | Also uses | IN-2 scenarios or requirements; IN-3 session notes, recordings or feedback; IN-4 earlier findings |
 | Before the start | Choose the entry. Nothing has been tried yet: start at S1. Notes or feedback exist: start at S4 and take goal and tasks from the material as R1, marked assumed |
 | Skills | `xnm-usability-test-plan`, `xnm-cognitive-walkthrough-goms`, `xnm-heuristic-evaluation`, `xnm-prototype-test-readiness`, `xnm-browser-check`, `xnm-qualitative-analysis`, `xnm-ux-statistics`, `xnm-prioritization`, `xnm-figma-to-prototype`, `xnm-design-change-log` |
-| Leads to | WF-07 when the main task holds, WF-02 or WF-01 when the idea does not |
+| Leads to | WF-13 for the final screens when the main task holds, with R6; WF-07 if they are final already; WF-02 or WF-01 when the idea does not |
 
 ## Steps
 | Step | Does | Skill | Takes | Makes | Goes on when | Quick |

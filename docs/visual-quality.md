@@ -48,7 +48,7 @@ Each finding says where, what is seen, what it does to the person here, what to 
 
 Your own direction, patterns, exceptions, gates and weights can stand in a workbook: [empty](../templates/visual-review/Visual-Review-Config.xlsx) · [example](../templates/visual-review/Visual-Review-Config.example.xlsx) · [how to fill it in](../templates/visual-review/README.md). It is optional.
 
-A review that asks for more than the look goes on from the faults to what causes them: two or three possible causes, what speaks for each, how sure it is, how to check it cheaply, and a change at the cause. A thorough one also looks several times with different questions, tries to refute its own findings, and gives the strongest case for the design before it argues against it. Say "thorough", or ask why something does not work. All of it is one assistant's reading; several looks are not several experts.
+A review that asks for more than the look goes on from the faults to what causes them: two or three possible causes, what speaks for each, how sure it is, how to check it cheaply, and a change at the cause. A thorough one also looks several times with different questions, tries to refute its own findings, and gives the strongest case for the design before it argues against it. Every point needs a place and evidence, taste is left out, and improvements stand in order of impact and effort, the effort being an estimate. You can also ask about the solution alone: does it serve the goal, which steps can go, what else could one do and what would that cost. Say "thorough", or ask why something does not work. All of it is one assistant's reading; several looks are not several experts.
 
 ## Who does what
 | Question | Skill |

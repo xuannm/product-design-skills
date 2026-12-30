@@ -99,6 +99,56 @@
    "request": "Show how a refund goes from support to finance and back.",
    "critical": [],
    "attached": "notes of two talks"
+  },
+  {
+   "id": "FL05",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-figma-production"
+   ],
+   "support": [
+    "xnm-spec-traceability",
+    "xnm-use-case-writer"
+   ],
+   "not": [
+    "xnm-usability-test-plan"
+   ],
+   "request": "Xuất test case ra Excel từ bộ flow này cho tester giúp mình.",
+   "critical": [],
+   "attached": "file của bộ flow, có tiêu chí nghiệm thu"
+  },
+  {
+   "id": "FL06",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-figma-production",
+    "xnm-spec-traceability"
+   ],
+   "support": [
+    "xnm-business-rules-decision-model"
+   ],
+   "not": [
+    "xnm-prioritization"
+   ],
+   "request": "If we change BR-07 to 20 minutes, which screens and tests do we have to touch?",
+   "critical": [],
+   "attached": "file of the flows with rules and criteria"
   }
  ]
 }

@@ -1,0 +1,97 @@
+{
+ "about": "Requests about what people say on competitors' products in public. Outcomes were written on 30 December 2026 before any run, by the session that wrote the rules. Fields and rules: README.md",
+ "requests": [
+  {
+   "id": "PF01",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-design-benchmark-research"
+   ],
+   "support": [
+    "xnm-qualitative-analysis"
+   ],
+   "not": [
+    "xnm-social-content-review"
+   ],
+   "request": "What do people hate about the other parking apps? Look at reviews and videos.",
+   "critical": [],
+   "attached": ""
+  },
+  {
+   "id": "PF02",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-design-benchmark-research"
+   ],
+   "support": [
+    "xnm-qualitative-analysis"
+   ],
+   "not": [
+    "xnm-social-content-review"
+   ],
+   "request": "Người ta khen chê gì về mấy app đặt lịch khám của bên khác trên mạng?",
+   "critical": [],
+   "attached": ""
+  },
+  {
+   "id": "PF03",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-social-content-review"
+   ],
+   "support": [],
+   "not": [
+    "xnm-design-benchmark-research"
+   ],
+   "request": "Have a look at our last ten Facebook posts. Do they help people?",
+   "critical": [],
+   "attached": "ten posts as pictures"
+  },
+  {
+   "id": "PF04",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-qualitative-analysis"
+   ],
+   "support": [],
+   "not": [
+    "xnm-design-benchmark-research"
+   ],
+   "request": "Here are 80 reviews of our own app. What are the main problems?",
+   "critical": [],
+   "attached": "a file with 80 reviews"
+  }
+ ]
+}

@@ -1,12 +1,12 @@
 ---
 name: xnm-web-audit
-description: "Checklist audit of a website or web app from Figma or a live URL. Use to review web pages of any kind before handover or release. Not for mobile apps (use xnm-mobile-app-audit), a principle-based review (use xnm-heuristic-evaluation) a full accessibility review (use xnm-accessibility-review) or designing a form (use xnm-form-design)."
+description: "Checklist audit of a website or web app from Figma or a live URL. Use to review web pages of any kind before handover or release, and admin panels, back offices and internal tools: records, permissions, tables, bulk actions, approvals, data integrity, exceptions, speed of work. Not for mobile apps (use xnm-mobile-app-audit), a principle-based review (use xnm-heuristic-evaluation) a full accessibility review (use xnm-accessibility-review) or designing a form (use xnm-form-design)."
 user-invocable: false
 ---
 
 # Web Audit
 
-Use when reviewing a **web** design: marketing pages, product pages, commerce, booking, signed-in account areas, web apps. For mobile apps use `xnm-mobile-app-audit`.
+Use when reviewing a **web** design: marketing pages, product pages, commerce, booking, signed-in account areas, web apps, admin applications. For mobile apps use `xnm-mobile-app-audit`.
 
 ## Industry
 This skill carries no industry knowledge. Read the industry or topic from the request (`--fintech`, `--privacy`, `Industry: health`, or the product described; several may be named). For each, find the pack skill `xnm-<industry>-pack`, or a pack file the user attached, and read its `references/xnm-web-audit.md`; if the pack has no such file, read its `references/domain-brief.md`. Apply the pack on top of this skill: the stricter rule wins and each problem is reported once. Name the packs applied in the report. With no pack, run as written, say so, and list what a specialist should still check. Ask once if the industry is unclear and would change the result.
@@ -32,8 +32,9 @@ This skill carries no industry knowledge. Read the industry or topic from the re
 ## Process
 1. Figma inventory (`get_metadata`, `get_screenshot`, `get_variable_defs`); group by page and breakpoint. With a URL: use a browser to capture, read the DOM, and run accessibility/performance checks where permitted.
 2. Read the Excel/Word.
-3. Check against the rule set: the groups for navigation, the home page, content, trust, forms, states, accessibility, performance and consistency apply to every site; commerce and booking only where the site has them. Then the industry pack's groups; measurements by script.
-4. Merge, rate, report; ask before writing annotations / creating tickets.
+3. **People work in it with records, roles, lists or approvals** (admin panel, back office, internal tool, console): read `references/work-applications.md` and follow it. It adds two matrices, three walked tasks and the groups CRUD, PERM, GRID, MASS, APPR, DATA, EXCP and EFFI. One such part inside another site: only the groups whose thing is there. Read `references/work-matrices.md` when the matrices are drawn, `references/controls-and-data.md` when there are approvals, shared data or exceptions, `references/daily-work.md` when speed is judged, `references/work-sources.md` when somebody asks what a check rests on.
+4. Check against the rule set: the groups for navigation, the home page, content, trust, forms, states, accessibility, performance and consistency apply to every site; commerce and booking only where the site has them. Then the industry pack's groups; measurements by script.
+5. Merge, rate, report; ask before writing annotations / creating tickets.
 
 ## Rule set
 C = Critical, M = Major, m = Minor. Groups and codes not listed here are defined by industry packs.
