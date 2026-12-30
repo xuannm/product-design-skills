@@ -36,6 +36,7 @@ Look whether the project keeps research: in this conversation, its instructions,
 | RICE | Reach × Impact × Confidence ÷ Effort | There is data for reach and a need to compare many items consistently |
 | MoSCoW | Sort into must have, should have, could have, will not have this time | Scoping a release with stakeholders |
 | Kano | Classify features by how their presence or absence affects satisfaction, from user survey data | Deciding which features satisfy, which are expected, and which do not matter; needs user data |
+| MaxDiff | Many people choose the most and least important item in small sets; the score is relative to the list | Eight items or more and about 200 people to ask; gives the user side only, never effort or duties. `maxdiff.md` in the references of `xnm-survey-design` |
 
 State which method is used and why it fits the context and the team.
 
