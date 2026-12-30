@@ -1,6 +1,6 @@
 ---
 name: xnm-design-decision-record
-description: "Record a design decision so that it can be found, understood and reopened later: the question, the options considered, the evidence, what was chosen and why, who decided, and what would change it. Use when a design choice is made or challenged. Not for listing what changed between two versions (use xnm-design-change-log) or for open questions to engineering (use xnm-technical-input-to-design)."
+description: "Record a design decision so that it can be found, understood and reopened later: the question, the options considered, the evidence, what was chosen and why, who decided, what is expected to happen, and what would change it. Use when a design choice is made or challenged, to write down a prediction before a release, or afterwards to see whether it came true and what that says about the insight behind it. Not for listing what changed between two versions (use xnm-design-change-log), for open questions to engineering (use xnm-technical-input-to-design), choosing measures (use xnm-ux-metrics-heart) or an experiment (use xnm-ab-test-plan)."
 ---
 
 # Design Decision Record
@@ -21,6 +21,7 @@ This skill carries no industry knowledge. Read the industry or topic from the re
 - The options that were on the table, including the ones rejected.
 - The evidence: research findings, test results, analytics, requirements, constraints from engineering, law or brand, review findings.
 - Who took part and who had the authority to decide.
+- After a release: the prediction, if one was written, and the numbers.
 
 ## Process
 1. **Decide whether it deserves a record.** Record a decision when it is hard to reverse, was disputed, departs from a pattern or a guideline, trades one user group or goal against another, or rests on evidence that may change. Routine choices that follow the design system need none.
@@ -37,9 +38,10 @@ This skill carries no industry knowledge. Read the industry or topic from the re
 5. **Record the decision:** the option chosen, the reason in two or three sentences, and the trade-off accepted, in plain words: what was given up, and for whom.
 6. **Record who decided and how:** the person with the authority, those consulted, the date, and anyone who disagreed and why. A decision nobody owned is recorded as `not decided`.
 7. **State what would reopen it:** the conditions under which the decision should be looked at again (a metric below a value, a new regulation, a technical limit removed, a date).
-8. **Link it:** to the screens (frame names and node IDs), to the requirements (`REQ-`), to review findings, to the changes that implement it (`CHG-` in `xnm-design-change-log`), and to earlier decisions it replaces.
-9. **Give it an ID** that is never reused (`DEC-001`) and a status: `proposed`, `decided`, `superseded by DEC-…`, `reversed`. A record is never edited to say something else: a new record supersedes it.
-10. **Keep the records where the team looks:** one list, newest first, with ID, question, decision in one line, date and status. In Figma, after the user approves writing to the file, a page `Decisions` with one card per record and a small `DEC-012` tag next to the frames it concerns, in a separate locked layer.
+8. **Say what you expect,** if the decision rests on an insight others will use again, was disputed, or is costly to undo: who will do what differently, the value now, which result would show it wrong, when to look. Afterwards compare, find the link that broke, and propose what it changes in the insight: `references/prediction-and-result.md`. A routine decision gets no prediction.
+9. **Link it:** to the screens (frame names and node IDs), to the requirements (`REQ-`), to review findings, to the changes that implement it (`CHG-` in `xnm-design-change-log`), and to earlier decisions it replaces.
+10. **Give it an ID** that is never reused (`DEC-001`) and a status: `proposed`, `decided`, `superseded by DEC-…`, `reversed`. A record is never edited to say something else: a new record supersedes it.
+11. **Keep the records where the team looks:** one list, newest first, with ID, question, decision in one line, date and status. In Figma, after the user approves writing to the file, a page `Decisions` with one card per record and a small `DEC-012` tag next to the frames it concerns, in a separate locked layer.
 
 ## Rules
 | Code | Rule |
@@ -54,6 +56,8 @@ This skill carries no industry knowledge. Read the industry or topic from the re
 | DDR-08 | Records are never rewritten; a later decision supersedes the earlier one and both stay |
 | DDR-09 | Nothing is invented: a reason, a number or an agreement that nobody can confirm is written as `not recorded` |
 | DDR-10 | Nothing is written to a Figma file or a tracker without the user's approval |
+| DDR-11 | A prediction is written before the release, can turn out wrong, and is not changed afterwards. One written later is called an explanation |
+| DDR-12 | A result that did not come is not blamed on the insight until measuring, reach, other events and the solution have been looked at |
 
 ## Weak and strong
 | | Weak | Strong |
@@ -64,6 +68,8 @@ This skill carries no industry knowledge. Read the industry or topic from the re
 | Trade-off | Not mentioned | "We give up marketing consent at sign-up for about a third of buyers, to remove the main cause of abandonment" |
 | Decider | "The team agreed" | "Decided by the product owner on 14 March; the CRM lead disagreed: fewer accounts" |
 | Reopen | Never | "Review if account creation after purchase stays below 20 % for a quarter" |
+| Expected | "Users will be happier" | "Abandoned at the account step: from 38% to below 25%. Wrong if still above 33% after six weeks" |
+| Afterwards | "It worked, sales are up" | "Cannot tell yet: 29%, but the campaign ran in the same weeks, and few new buyers saw the guest option. Move it up, look again in June" |
 | Later change | The old record edited | "DEC-031 supersedes DEC-012" and both are kept |
 
 ## Output
@@ -75,6 +81,7 @@ This skill carries no industry knowledge. Read the industry or topic from the re
 ## Decision and reason
 ## Trade-off accepted
 ## Decided by · consulted · disagreed (and why)
+## Expected: what, value now, wrong if, look on (only if worth it) · later: result, outcome, what it changes
 ## Reopen when
 ## Links: requirements · findings · changes · supersedes or superseded by
 ```

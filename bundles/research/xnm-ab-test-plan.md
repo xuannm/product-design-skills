@@ -43,7 +43,7 @@ No industry knowledge stands here. If the request names or shows an industry or 
 | ABT-05 | No variant hides a cost, weakens a warning, makes refusal or cancellation harder, or treats people unfairly; price and consent variants need sign-off from the owners of legal and privacy |
 | ABT-06 | Novelty effects are considered: a short test on returning users can mislead |
 | ABT-07 | An inconclusive result is reported as such, with what difference the test could detect |
-| ABT-08 | Results are recorded where the team can find them, including the losers |
+| ABT-08 | Results are recorded where the team can find them, including the losers, and go back to the insight they were to test (`prediction-and-result.md` in the references of `xnm-design-decision-record`) |
 
 ## Weak and strong
 | | Weak | Strong |

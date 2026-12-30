@@ -15,6 +15,10 @@ Say what you want to know, or hand over what you have. Nobody has to name a meth
 | several sources | "The survey says they love it, the numbers say nobody opens it." | what explains the difference, what stays open, one check |
 | conclusions | "Would you bet on this?" | what holds, what does not, whether it is enough to decide |
 | files of your own | "Have we learned anything about returns before?" | the entries, their age and version, what contradicts them |
+| a design and research of your own | "Which parts of this checkout do we know, and which do we only believe?" | the main choices with evidence, conflict or assumption |
+| a release ahead | "We go live on Monday. Write down what we think will happen." | a prediction that can turn out wrong, with the value now and the day to look |
+| numbers after a release | "Two months later: were we right about the reminder?" | what came, which link broke, whether the insight goes up, down or stays |
+| many needs and ideas | "There are twenty things we could look into. Which one first?" | a tree of needs, ideas and assumptions, one thing to find out first |
 | findings and a requirement list | "What should change in the list because of this?" | proposals with evidence; nobody approves them but you |
 
 **Vietnamese:** "Nhiều người đặt hàng nửa chừng rồi bỏ, làm sao biết được lý do?"
@@ -22,6 +26,12 @@ Say what you want to know, or hand over what you have. Nobody has to name a meth
 **Vietnamese:** "Khảo sát thì khen mà số liệu lại thấy ít ai mở, vậy tin bên nào?"
 
 **Vietnamese:** "Mấy kết luận này có đủ chắc để làm luôn không?"
+
+**Vietnamese:** "Trong màn thanh toán này, chỗ nào mình biết chắc, chỗ nào chỉ là đoán?"
+
+**Vietnamese:** "Ra mắt được hai tháng rồi, hồi đó mình nghĩ có đúng không?"
+
+**Vietnamese:** "Có hai chục thứ muốn tìm hiểu, nên bắt đầu từ cái nào?"
 
 ## How the skills hang together
 ```mermaid
@@ -58,11 +68,13 @@ flowchart LR
   need --> op["Opportunity"]
   op --> req["Requirement<br/>proposed"]
   req --> crit["Criterion"]
-  crit --> val["Validation"]
+  crit --> val["Validation,<br/>or a prediction<br/>before the release"]
   val -.->|"result"| ev
 ```
 
-In words: every entry names the one it rests on, so a new piece of evidence shows which insights, decisions and requirements it touches. Steps nobody needs are left out. Dashed: the result of a validation is new evidence.
+In words: every entry names the one it rests on, so a new piece of evidence shows which insights, decisions and requirements it touches. Steps nobody needs are left out. Dashed: the result of a validation is new evidence. If it was predicted before the release, it can raise or lower the insight at the beginning, by one level and after your yes.
+
+When a project keeps research, reviews and specifications also say what the main choices of a design rest on: evidence, something that speaks against it, or an assumption. An assumption is no fault. Without such files nothing changes, and nobody asks for them.
 
 ---
 

@@ -35,6 +35,9 @@ Read this when two or more skills still fit after you have read their descriptio
 | "Why do people say one thing and do another", "what do all our studies say" | `xnm-research-synthesis` | `xnm-qualitative-analysis`, for one set of notes; `xnm-behavior-analytics-review`, for numbers alone |
 | "Is this insight solid", "argue against it", "can we decide now" | `xnm-research-review` | `xnm-ux-statistics`, for a figure alone; `xnm-review-orchestrator`, for a design |
 | "Which research do we need", "how do I find this out" | `xnm-discovery-plan` | `xnm-user-interviews`, once interviews are settled |
+| "What should we research next", "opportunity tree", "which idea do we test first" | `xnm-discovery-plan` | `xnm-prioritization`, when the list only has to be put in order; `xnm-ideation`, when ideas are missing |
+| "Which parts of this design are proven, which are guesses" | `xnm-research-repository` | `xnm-research-review`, whether one conclusion holds; `xnm-review-orchestrator`, what is wrong with the design |
+| "We released it, were we right", "write down what we expect" | `xnm-design-decision-record` | `xnm-ux-metrics-heart`, what to measure; `xnm-ab-test-plan`, when users can be split by chance |
 | "What do we know already", "add this to our file", "is this outdated" | `xnm-research-repository` | `xnm-research-synthesis`, which answers from the sources and keeps nothing |
 | "Requirements out of these findings" | `xnm-design-workflows` (WF-12) | `xnm-requirements-analysis`, when wishes and documents are the source and not research |
 | "Set up our tech stack", "does our app support this", "what works on this platform instead", "we move to a new version, which screens does it touch" | `xnm-technical-input-to-design` | `xnm-nonfunctional-requirements`, for how good the product must be; `xnm-design-workflows` (WF-10), when documents are changed as well |

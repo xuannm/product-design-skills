@@ -58,7 +58,7 @@ An industry pack can make some measures required (safety, compliance, risk). Usa
 2. Build the HEART × Goals-Signals-Metrics table for the feature; choose 3–5 main metrics, plus the measures an industry pack requires.
 3. Propose the analytics events to log (event name, properties, when it fires) for dev to implement; never log private content.
 4. If data exists (CSV/Excel/analytics export): clean it, compute the metrics, compare with the thresholds and the previous version, chart it, and warn about sample size and noise.
-5. Scorecard per release.
+5. Scorecard per release. If the release was to show that an insight is right, write the expected value and what would be wrong **before** it, and compare afterwards: `prediction-and-result.md` in the references of `xnm-design-decision-record`.
 
 ## Output
 ```

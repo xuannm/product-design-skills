@@ -12,7 +12,8 @@ Read with `xnm-research-repository`. One sheet with three columns is enough to s
 | questions | Question ID, question | answer so far, evidence, status, owner |
 | decisions | Decision ID, decision | reason, based on, who decided, date, status, replaced by |
 | requirements | ID, requirement | based on, acceptance criteria, status, owner |
-| items | ID, type, statement | based on, status. For needs, opportunities, principles, hypotheses, solutions, validations |
+| items | ID, type, statement | based on, parent, confidence, if wrong, status. For needs, principles, hypotheses, and the tree of outcome, opportunities, solutions, assumptions and tests |
+| predictions | ID, what is expected | based on, measure, before, wrong if, compared with, written on, released on, look on, result, outcome (HELD, PARTLY, NOT_HELD, CANNOT_TELL), result ID, status |
 
 One file with many sheets or many files, any names. Recognised by common headings in several languages, wherever the heading row stands. Columns nobody knows are kept and shown, never dropped. The kinds of evidence statement are those of `xnm-qualitative-analysis`.
 
@@ -56,8 +57,10 @@ Say of each file whether it was read whole, in part or not. A screen that was no
 | Call | Gives |
 |---|---|
 | `look file` | what was understood |
-| `check files` | doubled IDs and words, IDs written differently, broken links, no source, other version, unclear dates, statements that rest on nothing or on something replaced, two definitions, private data (place only, not the content) |
+| `check files` | doubled IDs and words, IDs written differently, broken links, no source, other version, unclear dates, statements that rest on nothing or on something replaced, two definitions, private data (place only, not the content); predictions whose day has come, that cannot fail, that were written after the release, or whose result was not kept |
 | `trace files`, `trace files --from ID` | what rests on what |
+| `support files`, `support files --ids "REQ-1; DE-2"` | each decision, requirement and solution with one state: contradicted, replaced, old evidence, assumption, need shown (a solution), evidence; participants, sources, how sure |
+| `tree files`, `--mermaid tree.md` | the tree of opportunities and its thin places, the most important first |
 | `find files --words "…"` | entries that hold the words, without accents and capitals. Search again with other words and languages; it does not know synonyms |
 | `compare new.csv files` | same, same words under another ID, ID taken, new |
 | `apply changes.json` | shows only; `--mode WRITE_DRAFTS` writes new rows and drafts; `--mode APPLY_AUTHORIZED_CHANGES --approved-by "Name"` also approved entries; `--copy new.xlsx` leaves the user's file alone |
@@ -70,7 +73,7 @@ Say of each file whether it was read whole, in part or not. A screen that was no
 ```
 Headings as the user has them. With `add`, `find` prevents a double. `expect` stops when somebody changed the entry meanwhile.
 
-The script refuses: files outside the folder, cells with formulas, signed files, changed words or IDs of an entry that exists without a name and a reason, approval without a name. It writes only text, so a quotation that begins with "=" stays a quotation. Before each write it compares the whole file and stops when any other cell would differ. Pictures, charts, comments and macros stay in the file but are not read. Close the file in Excel first.
+The script refuses: files outside the folder, cells with formulas, signed files, changed words or IDs of an entry that exists, or a changed prediction, without a name and a reason, approval without a name. It writes only text, so a quotation that begins with "=" stays a quotation. Before each write it compares the whole file and stops when any other cell would differ. Pictures, charts, comments and macros stay in the file but are not read. Close the file in Excel first.
 
 ## Without Python
 Read the tables as they are shown to you, say that no check by script ran, and hand over changes as rows to paste.

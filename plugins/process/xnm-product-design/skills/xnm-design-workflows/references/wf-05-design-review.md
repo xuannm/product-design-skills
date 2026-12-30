@@ -27,6 +27,7 @@
 | There are only screenshots | Judge what can be seen. Focus order, behaviour and missing states go under "to verify" |
 | A yes or no is wanted, such as "can this go to the developers?" | Answer in the first line with the findings that must be closed first. A person gives the approval |
 | A finding goes against a decision on record | Quote the decision. Reopen it only with new evidence |
+| The project keeps research | Say after the findings what the main choices rest on: evidence, a conflict or an assumption. An assumption is no finding |
 | An earlier review exists | Say what is fixed, what remains and what is new. Old findings keep their numbers; new ones go on from the last |
 | Reviews disagree about the same point | Keep the higher level and give both reasons. If only users can settle it, it goes to WF-06 |
 | The fixes come back | Repeat S2 and S3 for the changed screens and those they lead to |

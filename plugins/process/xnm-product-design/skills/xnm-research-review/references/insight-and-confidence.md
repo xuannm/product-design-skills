@@ -56,6 +56,8 @@ Think through what applies; write only what decides.
 
 The level is never higher than the weakest kind of validity the statement needs (`validity.md`).
 
+After a release the result moves a level only if the prediction was written before and could have failed, by one step at most: `prediction-and-result.md` in the references of `xnm-design-decision-record`.
+
 One careful test can be strong for "this can go wrong here" and weak for "how often". The level belongs to a statement, not to a study. Low confidence with great harm is a reason to look at once, not to wait.
 
 ## Checks

@@ -3,7 +3,8 @@
 
 The `## Industry` section, which tells a general skill how to find and apply an industry or topic pack, is generated into each
 SKILL.md, so that a rule about packs is changed here once and never by hand in dozens of files. The `## The answer` section, how a result
-is told, follows it, and in the skills that design also `## Project limits` and `## In real use`. The `## Level conversion` section
+is told, follows it, and in the skills that design also `## Project limits` and `## In real use`, and in those that
+review, specify or choose `## Project research`. The `## Level conversion` section
 of the review skills that merge or publish findings, and the `## Every problem is a finding` section wherever a skill has it,
 are generated the same way. So is the skill index, `references/skill-index.md` of the entry skill.
 The skills for writing are built by sources/xnm-ux-writing/build.py and are not touched here. Pack skills have no such section.
@@ -103,6 +104,16 @@ REAL_SKILLS = {"xnm-interaction-flow-design", "xnm-form-design", "xnm-figma-prod
                "xnm-prototype-plan", "xnm-notification-design", "xnm-onboarding-design", "xnm-data-visualization-design", "xnm-pattern-library",
                "xnm-responsive-adaptive-design", "xnm-use-case-writer"}
 
+# What the main choices of a design rest on. Silent where a project keeps no research, so that no answer grows because of it.
+EVIDENCE = (
+    "Look whether the project keeps research: in this conversation, its instructions, its files or their configuration. None: go on, without a question and "
+    "without a word about it. Some: look up the few choices this work turns on, usually up to five, and say in half a line each what they rest on: evidence "
+    "(IDs, how sure), evidence against it (both sides), another reason such as law, contract, technology or convention, or an assumption. An assumption is no "
+    "fault, has no level and holds nothing up. Evidence for a need does not show that this solution meets it. Once in a job, not in every skill that takes "
+    "part. How to look it up, word it and where it stands: `evidence-for-design.md` in the references of `xnm-research-repository`.")
+EVIDENCE_SKILLS = {"xnm-review-orchestrator", "xnm-heuristic-evaluation", "xnm-conversion-review", "xnm-design-critique-session", "xnm-spec-writer",
+                   "xnm-requirements-analysis", "xnm-interaction-flow-design", "xnm-information-architecture", "xnm-ideation", "xnm-prioritization"}
+
 INDUSTRY_EXTRA = {
     "xnm-design-benchmark-research": " A pack can also add a platform.",
     "xnm-review-orchestrator": " The pack's file for this skill lists the industry's channels and its own audit and topic skills; pass the "
@@ -191,6 +202,9 @@ def render(path):
             text = re.sub(r"(\n## Industry\n.*?)(?=\n## |\n---\n)", lambda m: m.group(1) + "\n## The answer\n" + (ANSWER_SHORT if name in SHORT_SKILLS else ANSWER) + "\n", text, count=1, flags=re.S)
         text = re.sub(r"\n## Project limits\n.*?(?=\n## |\n---\n)", "", text, count=1, flags=re.S)
         text = re.sub(r"\n## In real use\n.*?(?=\n## |\n---\n)", "", text, count=1, flags=re.S)
+        text = re.sub(r"\n## Project research\n.*?(?=\n## |\n---\n)", "", text, count=1, flags=re.S)
+        if name in EVIDENCE_SKILLS:
+            text = re.sub(r"(\n## The answer\n.*?)(?=\n## |\n---\n)", lambda m: m.group(1) + "\n## Project research\n" + EVIDENCE + "\n", text, count=1, flags=re.S)
         if name in REAL_SKILLS:
             text = re.sub(r"(\n## The answer\n.*?)(?=\n## |\n---\n)", lambda m: m.group(1) + "\n## In real use\n" + REAL + "\n", text, count=1, flags=re.S)
         if name in LIMIT_SKILLS:

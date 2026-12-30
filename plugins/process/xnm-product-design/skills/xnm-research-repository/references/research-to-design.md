@@ -13,7 +13,7 @@ Read with `xnm-research-repository`, or in workflow WF-12. The first steps (evid
 | Requirement | what the product must do | as in the project, or `REQ-` | `xnm-requirements-analysis`, `xnm-spec-writer` |
 | Solution | one way to do it, beside others | the screen or concept | the design skills |
 | Acceptance criterion | how one sees that it is built as meant | with the requirement | `xnm-spec-writer` |
-| Validation, result | how one sees that it helps people | VA- | `xnm-usability-test-plan`, `xnm-ab-test-plan`, `xnm-ux-metrics-heart` |
+| Validation, result | how one sees that it helps people; written before a release, it is a prediction | VA- | `xnm-usability-test-plan`, `xnm-ab-test-plan`, `xnm-ux-metrics-heart`; `prediction-and-result.md` in the references of `xnm-design-decision-record` |
 
 Use the project's own IDs and words where it has them. Each entry names the one it rests on (`Based on`). Steps may be left out when nobody needs them: insight → requirement → criterion is enough for a small change. Do not fill a chain for its own sake.
 
@@ -35,12 +35,12 @@ The status is one of: proposed, under review, approved, rejected, superseded, or
 ## Ranking opportunities
 Side by side, not as one number: effect on people · how sure (from research) · how many are concerned · how bad when it happens · which groups, above all those shut out · fit with the strategy (from the business, in a column of its own) · risk · effort, only if somebody responsible has given it · what it costs not to know. Strong effect and weak evidence: find out first, cheaply. If a list with one order is wanted, `xnm-prioritization`.
 
-Tools, when they fit: a tree outcome → opportunities → solutions → tests when several solutions compete; "How might we" to open a need for ideas; an assumption map (how sure against how bad if wrong) to choose the first test; a decision log always.
+Tools, when they fit: a tree outcome → opportunities → solutions → assumptions → tests when several needs or solutions compete (`opportunity-tree.md` in the references of `xnm-discovery-plan`); "How might we" to open a need for ideas; an assumption map (how sure against how bad if wrong) to choose the first test; a decision log always.
 
 Keep at least two solutions for an important opportunity until something speaks against one. A participant's wish is one possible solution.
 
 ## A decision worth keeping
-Decision · date · who decided · based on (IDs) · what else was considered · what spoke against it · what would make us open it again. Full form: `xnm-design-decision-record`. A decision without research is recorded as such, not dressed up.
+Decision · date · who decided · based on (IDs) · what else was considered · what spoke against it · what would make us open it again. Full form: `xnm-design-decision-record`. A decision without research is recorded as such, not dressed up. What an existing design rests on: `evidence-for-design.md`.
 
 ## What each reader needs
 | Reader | Give |

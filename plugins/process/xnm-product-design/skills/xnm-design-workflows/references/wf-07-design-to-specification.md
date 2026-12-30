@@ -30,6 +30,7 @@
 | The design contradicts a requirement | Write neither as the truth. Make it an open issue with both places and who decides |
 | A requirement has no screen | Ask whether it needs one. An email, a log or a rule is a target too |
 | A critical state is missing in the design | Send it back to the designer. The specification may propose it, not decide it |
+| The project keeps research | Requirements name what they rest on, by ID. "Assumption" is a valid entry; the riskiest go to the open questions |
 | A specification exists | Keep its IDs and its form, and write only what is new or different |
 | The project has formal requirement levels | Use the V-model mode of `xnm-spec-writer`, and give every requirement its parent |
 
