@@ -12,6 +12,7 @@ Versions have three numbers: the last for corrections, the middle when something
 - **[Quick guide](docs/quick-guide.md):** what you have, what you want, what to say, on one page.
 - **One next step** closes a result, as a sentence you can send back.
 - **Requests are read more closely:** the result you want goes before the method you name, wishes that pull against each other are said, a question comes at most once, and a missing tool, decision or earlier result no longer stops the rest.
+- **A clearer README:** install, first request, a table from what you have to what you get, tips, and what to do when something goes wrong.
 
 ## 1.1.0 (2026-12-30)
 
