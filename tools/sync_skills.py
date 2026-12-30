@@ -86,7 +86,9 @@ LIMIT_SKILLS = {"xnm-interaction-flow-design", "xnm-states-and-feedback-design",
 BRIEF = (
     "Something new starts with its brief. Known from the request, the material or this conversation, as far as it matters for this job: who "
     "uses it, in what situation and what kind of product; what they can do afterwards that they cannot do now; which part, where it runs "
-    "and what is fixed; what the result is. The name of a feature is no brief. Something is open that would change the result: ask "
+    "and what is fixed; what the result is. The name of a feature is no brief. A thin brief gets research first, "
+    "not questions about the feature: plan and do the desk research, show the findings with sources and a proposal with reasons. Then ask only what is left and what the user alone knows; "
+    "never what a search or the trade answers, and no choice a professional would not take: ask "
     "in short rounds of one to four, what turns the work most first, "
     "as choices to click where the session has a tool for that, otherwise by number and letter; the choice you would take first, \"you choose for me\" last. "
     "What follows from practice or belongs to a later step is not asked now. Then stop and wait: no draft, nothing in a file. Work of several steps: name the steps you advise and have them confirmed; stop again where the next one "

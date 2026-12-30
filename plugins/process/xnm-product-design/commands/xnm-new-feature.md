@@ -8,9 +8,9 @@ The feature: $ARGUMENTS
 Use the skill `xnm-design-workflows` and follow its `references/journey.md`.
 
 1. No feature named: ask for it in one question and stop.
-2. Say what you understood and the way you advise. Ask what is open in short rounds of one to four, as choices to click where possible. Stop and wait.
+2. Show the plan of the desk research and do it. Then findings with sources, your proposal, the way you advise, and the questions left, as choices to click. Stop and wait.
 3. After the answer have the way confirmed, then work stage by stage. At the end of each show the result, the technical notes and one decision: two to four options, one recommended.
-4. End with a prototype that was opened, or say what the user has to do to build or install it.
+4. End with a prototype that was opened, or say what is left to build or install.
 
 Simulated data only. Write to Figma, a tracker or a device only after a yes. Reply in the user's language.
 

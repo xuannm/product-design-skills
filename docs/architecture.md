@@ -64,7 +64,7 @@ flowchart TB
   flow --> answer
 ```
 
-In words: without a request you see a greeting and a menu of six lines. A clear request starts at once. Something new without a brief gets the open questions a few at a time, and nothing is designed before the answer. Another unclear request gets one question, and only when the choices lead to different work. Missing material or a missing skill is named, and the possible part is done. When no skill of the library fits, the answer says so. Dashed means optional: a pack is added when the field is clear from the product or from a flag; a workflow hands it to each of its skills.
+In words: without a request you see a greeting and a menu of six lines. A clear request starts at once. Something new without a brief gets desk research and a proposal, then the few questions that are left, and nothing is designed before the answer. Another unclear request gets one question, and only when the choices lead to different work. Missing material or a missing skill is named, and the possible part is done. When no skill of the library fits, the answer says so. Dashed means optional: a pack is added when the field is clear from the product or from a flag; a workflow hands it to each of its skills.
 
 The choice is made by the assistant from the descriptions of the skills, so it can be wrong. Say what you wanted instead, or add `--explain` to see the reasons.
 

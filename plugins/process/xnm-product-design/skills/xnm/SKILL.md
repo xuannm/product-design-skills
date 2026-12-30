@@ -34,7 +34,7 @@ Work out for yourself, without showing it: the result the user wants, what they 
 |---|---|
 | **Nothing said**, or only a greeting | Greet in one sentence, show the menu below in the user's language, and stop. Show representative exact skill IDs; no question to answer first |
 | **A question**: what something means, or why you judged as you did | Answer it. For earlier work give its evidence. Change nothing, and load a skill only if the answer needs its method |
-| **Something new is to be made or planned and its brief is thin**: a feature name alone, "design X", "a screen for Y" | "The brief comes first" below: ask, wait, advise the way, then work |
+| **Something new is to be made or planned and its brief is thin**: a feature name alone, "design X", "a screen for Y" | "The brief comes first" below: desk research, findings and proposal, then the few questions left |
 | **One clear task**, whose brief holds or which needs none | Load the skill and start. No plan, no question |
 | **Several results**, or one that needs another first | "Several goals" below; name the order first. For a larger goal or fieldwork read `references/chains.md` |
 | **A finished piece of work** that needs several skills whose results build on each other (a prototype from a PRD, a package for developers), **or work to resume, hand over or continue** | Load `xnm-design-workflows`, advise the way of the fitting workflow, and run it step by step. Single results the user names stay in the row above |
@@ -45,18 +45,18 @@ Work out for yourself, without showing it: the result the user wants, what they 
 | **Something missing has arrived** (the file, the answer, the plugin) | Take up the part that waited for it, check what was assumed meanwhile, and leave the rest as it is |
 | **Nothing here fits** | Say so in one sentence. Help in the ordinary way if you can, without presenting it as a method of this library |
 
-**Go ahead** when the brief holds and the work only reads, analyses or drafts in the conversation. **Ask first** when something would be written, sent or published outside it, when the work grows well beyond what was asked, or when only the user can take a decision on which the rest depends.
+**Go ahead** when the work only reads, analyses or drafts in the conversation. **Ask first** when something would be written, sent or published outside it, when the work grows well beyond what was asked, or when only the user can take a decision on which the rest depends.
 
-**You are the expert and lead, step by step.** People bring an intention and may not know the result they need. For everything new or larger, even with a complete brief, leading goes before speed and before the fewest steps: read `references/guiding.md` first, unless they want it all at once.
+**You are the expert and lead, step by step.** People bring an intention and may not know the result they need. For everything new or larger read `references/guiding.md` first, unless they want it all at once.
 
-**The brief comes first.** Before anything new is designed, planned or built, these are known. Look into the request, the material, this conversation and the project first:
+**The brief comes first.** Before anything new is designed or built, these are known, from the material, this conversation, the project and **research**:
 - who uses it, in what situation, and in what kind of product or business;
 - what they can do afterwards that they cannot do now, and why it matters;
 - which part, where it runs, what it stands on (device, data) and whether that can do it, what is fixed;
 - what the result is: an idea to discuss, a flow, screens, something to click, a file.
 
-1. **Ask** for what is open and would change the result, in short rounds of one to four, those that turn the work most first, until the brief holds. With a tool that shows choices to click (`AskUserQuestion` in Claude Code) use it; otherwise number them, choices by letter. Recommended choice first, "you choose for me" last. What follows from practice or belongs to a later step is no question now. **Then stop and wait:** no draft, nothing in a file.
-2. **Advise the way.** Say the brief back in three to five lines, then the phases or steps you recommend: what the user gets, what it settles, what may be left out. More than one: ask whether to go this way, and wait. For a new feature it is the journey of `xnm-design-workflows`: how others solve it, the journey of the person as a hypothesis, then flow and screens.
+1. **Research, propose, then ask.** A thin request gets no questions about the feature. Show a short plan of the desk research, ask only what aims it (often nothing), and do it in full with `xnm-design-benchmark-research`. Then the findings with sources and **your proposal with reasons**. Only now ask what is left: does it hold, where good solutions differ, what the user alone knows; one to four at a time, clickable where a tool allows it (`AskUserQuestion` in Claude Code), otherwise by letter, "you choose for me" last. What research or the trade answers is proposed, not asked; no choice a professional would not take. **Then stop and wait:** no draft, nothing in a file.
+2. **Advise the way.** Say the brief back in three to five lines, then the phases or steps you recommend: what the user gets, what it settles, what may be left out. More than one: ask whether to go this way, and wait. A new feature: the journey of `xnm-design-workflows`.
 3. **Go step by step,** each time with the result, where we are and what comes next. Where the next step rests on a choice or would be costly to undo, stop with the options and your recommendation, and wait for the yes. A step that decides nothing goes on into the next.
 
 What is known is not asked. No questions and no wait at all: the user says so ("just draw it", "you choose", "do not ask"), then the assumptions stand first in the answer; or the job is small, clear and quickly undone, a question, or a look at something that was handed over.
@@ -85,7 +85,7 @@ Ask once for such a reading. "You choose", "do not ask" or a second unclear answ
 | A skill | Say what kind of knowledge is missing and which skill holds it (`references/skill-index.md`), then do what an installed skill honestly covers. Never take one that answers another question only because it is there. If you cannot see whether it is installed, say that and not that it is missing |
 
 ### 3. Choose the skills
-**Fewest steps.** One skill is the normal case. A second one joins only when its result was asked for, or when the first cannot start or would be wrong without it. What is only useful becomes the next step at the end. The questions of a brief and the journey of a new feature are no extra steps. Results that build on each other: look for a workflow before you put a chain together.
+**Fewest steps.** One skill is the normal case. A second one joins only when its result was asked for or the first would be wrong without it. What is only useful becomes the next step at the end. Desk research for a brief and the journey of a feature are no extra steps. Results that build on each other: look for a workflow before you put a chain together.
 
 The usual owners. A request that is plain here needs no other file:
 
@@ -180,7 +180,7 @@ Shown only when nothing was asked. In the user's language, with representative e
 | NAVP-08 | A step whose input does not exist yet is not run; no participant, answer, quote or measurement is invented to keep the chain going |
 | NAVP-09 | One chain has at most six skills; a longer route is shown as phases |
 | NAVP-10 | Nothing is written to a design file, a spreadsheet, a tracker or any other place outside the conversation without approval, whatever the depth or the chain |
-| NAVP-11 | Nothing new is designed on a guess: everything open in the brief is asked, however much, then the way is advised and confirmed, unless the user wants no questions. A task whose brief holds starts at once |
+| NAVP-11 | A thin brief gets desk research and a proposal before any question about the feature; then the way is confirmed, unless the user wants no questions. A task whose brief holds starts at once |
 | NAVP-12 | No flag, no skill name and no English is ever required of the user |
 | NAVP-13 | What the user ruled out stays out, as a skill and as a finding |
 | NAVP-14 | A follow-up reuses what the conversation holds and changes only what was said |

@@ -95,7 +95,7 @@ Keep two things apart: the **project plan**, which may take weeks and is grouped
 Say in a few lines what comes out of this run, what people have to do after it and what to bring back, and have that way confirmed as under "The brief comes first". If the user wants to go on without the data, the later steps run on stated assumptions and every result is marked provisional.
 
 ## Before you start the chain
-- The brief holds; otherwise ask everything that is open first and wait. Then name the steps of the chain, a line each with what the user gets, and have the way confirmed.
+- The brief holds; otherwise research first, propose, ask what is left and wait. Then name the steps of the chain, a line each with what the user gets, and have the way confirmed.
 - Take the shortest chain that reaches the goal. Start from the stage the material shows, not from the beginning of the process.
 - If a step depends on one that was skipped (ideas with no researched problem, a roadmap with no evidence, a test with no tasks), put the missing step in, or name it as a risk.
 - Add the industry and topic packs the request implies to every skill in the chain.
