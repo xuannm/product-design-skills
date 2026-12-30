@@ -15,14 +15,14 @@ Health data is a special category almost everywhere: conditions, medication, res
 Ethics review may be required before research with patients; check first. Informed consent, the right to stop, and a plan for distress are mandatory. Never ask for real records on a recording; never give or imply medical advice in a session. Recruit through appropriate channels, and include carers and people with low literacy.
 
 ## Law and regulation (risks to confirm, never findings)
-Health-data protection law, rules on software that counts as a medical device, clinical safety processes, advertising rules for health claims, accessibility duties of health providers. All differ by market and are for the regulatory and clinical owners to confirm.
+Health-data protection, software that counts as a medical device, clinical safety processes, health claims, accessibility duties of providers. The rows by market, with dates and sources: `references/law-and-standards.md`.
 
 ## Vocabulary
 Patient or person receiving care, carer, clinician, dose, reference range, triage, appointment, prescription, consent, record.
 
 ## Applying it by type of work
 - Research: separate what people say they do from what they do with treatment; diary methods suit long-term conditions.
-- Strategy and prioritisation: clinical safety items are never traded against convenience; a clinical owner signs off.
+- Strategy and prioritisation: clinical safety items are never traded against convenience; a clinical owner signs off. An AI feature is judged by what people do with it, not by how the model scores alone.
 - Design and IA: plain language, one decision at a time, units and dates always shown, an urgent-help route always reachable.
 - Experiments and persuasion: never test a variant that changes clinical content or nudges a health decision without clinical and ethical approval.
 

@@ -8,12 +8,13 @@
 
 # E-commerce pack
 
-The general skills of this library are written for any industry. This pack holds what e-commerce adds to them: e-commerce products (online shops, marketplaces, grocery and quick commerce, subscriptions). It is not a skill to run on its own. Scope is global: where law differs by market, the files name the regulators and laws of the US, EU, UK, China, India and the Gulf as starting points.
+The general skills of this library are written for any industry. This pack holds what e-commerce adds to them: e-commerce products (online shops, marketplaces, grocery and quick commerce, subscriptions). It is not a skill to run on its own. Scope is global: where law differs by market, the files name the regulators and laws of the US, EU, UK, China, India, Vietnam and the Gulf as starting points.
 
 ## How to use it
 1. Run the general skill the task calls for.
 2. Open the file in this pack named after that skill (table below); if there is none, open `references/domain-brief.md` and apply it on top of the skill: extra inputs to ask for, extra checks and codes, vocabulary, law. Where the skill and the pack differ, the stricter one applies. Codes: a bare skill code in a pack file (`ACT-01`) is that same check in this field's wording, and replaces the skill's wording and level. A code with this pack's tag (`ECOM-PAY-01`) is the pack's own check and adds to the skill. Report each problem once. When two packs, or a pack and the skill, describe the same problem under different codes, report it once, cite every code, and keep the strictest level.
-3. In the report, state that the e-commerce pack was applied.
+3. Markets and law: `references/law-and-standards.md`. Published research behind the checks: `references/xnm-design-benchmark-research.md`. Open them only when the task touches them.
+4. In the report, state that the e-commerce pack was applied.
 
 Legal points are risks for legal and compliance to confirm. Look up every law, date and threshold in the current source for the target market before it goes into a report.
 
@@ -66,14 +67,14 @@ Addresses, payment details, purchase history (which can reveal health, religion 
 Test with participants' own real shopping tasks where possible; a made-up task hides what matters in choice. Do not record real card details. Analytics and reviews are rich sources, with their bias stated.
 
 ## Law and regulation (risks to confirm, never findings)
-Pre-contract information, total price and delivery costs before the order, withdrawal and return rights, rules on reviews, discounts and reference prices, subscription cancellation, cookies and advertising consent, accessibility law for online shops. All differ by market.
+Information and total price before the order, duties, withdrawal and return, guarantees, reviews, reference prices, subscriptions, cookies, accessibility. The rows by market, with dates and sources: `references/law-and-standards.md`.
 
 ## Vocabulary
 Product listing page, product detail page, variant, basket or cart, guest checkout, order confirmation, returns, unit price, reference price.
 
 ## Applying it by type of work
 - Research: follow the whole journey to delivery and return, not only to the order button.
-- Strategy and metrics: conversion is not the only outcome; watch returns, contacts and repeat purchase.
+- Strategy and metrics: conversion is not the only outcome, because hidden costs raise it too; watch returns, contacts, disputes and repeat purchase.
 - Design and IA: category structure, filters and on-site search carry most of the findability; costs and delivery dates appear early.
 - Experiments and persuasion: urgency and scarcity must be true; never test a variant that hides cost or makes cancelling harder.
 
@@ -82,6 +83,39 @@ Consumer law for each market, payment and fraud, merchandising and catalogue dat
 
 ## In the report
 Say that the e-commerce pack was applied through its domain brief and that the pack has no checks specific to the skill that was run.
+
+---
+
+## File: `references/law-and-standards.md`
+
+# Law and standards for online shops
+
+Starting points for searching. Every row is a risk for legal to confirm, never a finding of violation. Read only the rows for the target market: where the goods go to and where the buyer lives, not where the shop is. State of 30 December 2026.
+
+"Official" means a page of the regulator or lawmaker was read. "Secondary" means a law firm or the press: confirm it in the text of the law first.
+
+## What touches the interface
+| Market | Rule and state | What it means for the design | Source |
+|---|---|---|---|
+| EU | Online withdrawal function (Consumer Rights Directive, Article 11a), since 19 June 2026 | ECOM-RET-02 | Secondary: https://chambers.com/articles/three-months-into-the-eu-withdrawal-button-regime-operational-impacts-for-online-traders |
+| EU | Notice on the legal guarantee and label for a maker's durability guarantee of more than two years, since 27 September 2026 (Regulation (EU) 2025/1960) | The notice is prominent; the label stands beside the product or opens in full with the first click. The form is fixed, do not redraw it in the house style. ECOM-PDP-06 | Secondary: https://www.noerr.com/en/insights/new-labelling-obligations-for-commercial-guarantees-offered-by-producers-and-legal-guarantee-of-conformity-under-the-empco-directive-action-needed-by-september-2026 |
+| EU | Customs duty of €3 per kind of item in parcels up to €150, since 1 July 2026, for a limited time | A basket of several kinds of goods costs several times €3. Say before payment whether it is included and who pays. ECOM-CHK-07 | Official: https://commission.europa.eu/news-and-media/news/ensuring-fairness-and-safety-eur3-customs-duty-low-value-parcels-2026-06-29_en |
+| EU | Digital Fairness Act: only a proposal, of 11 November 2026 | No duty yet. Use it to see where the law is heading, never as a requirement | Secondary: https://pitch.law/academy/news/2026-11-digital-fairness-act |
+| UK | Price transparency (Digital Markets, Competition and Consumers Act; guidance of November 2025) | The total with every compulsory charge from the first price on; delivery shown with it; a running total in the basket; extras only by an active choice. ECOM-CHK-02, ECOM-CART-02 | Secondary: https://www.osborneclarke.com/insights/uk-cma-finalises-guidance-price-transparency-under-dmcca-and-begins-enforcement-action |
+| UK | Subscriptions: new rules for contracts from 1 January 2027 | Key facts apart from the other terms; reminders before a trial turns into payment and about every six months, by e-mail or another lasting form and not by push alone; leaving online as easily as joining; a confirmation of the end within 24 hours; 14 days to change one's mind at the start and again after a trial or a yearly renewal. ECOM-SUB-01, ECOM-SUB-02 | Secondary: https://www.hsfkramer.com/notes/crt/2026-11/new-uk-subscription-contracts-regime-ready-to-go-on-1-january-2027 |
+| US | Subscriptions: the federal "click-to-cancel" rule of 2024 was struck down in July 2025; a new attempt began in March 2026, with no proposal by 10 December 2026. ROSCA and state laws apply | Do not cite the 2024 rule. Easy cancelling stays the safe design. ECOM-SUB-01 | Secondary: https://www.gibsondunn.com/wp-content/uploads/2026/02/ftc-restarts-negative-option-rulemaking-after-eighth-circuit-vacatur-enforcement-under-rosca-continues.pdf · https://www.getglued.co/updates/ftc-negative-option-rule-comment-deadline |
+| US | The duty exemption for parcels up to $800 is suspended for all countries since 29 August 2025 | Shops from abroad show the duty before payment. ECOM-CHK-07 | Official: https://www.federalregister.gov/documents/2026/06/24/2026-12670/indefinite-suspension-of-the-de-minimis-exemption-for-merchandise-arriving-through-all-modes-other |
+| India | E-commerce rules as amended in 2026, from 1 January 2027 | The guidelines of 2023 on 13 dark patterns become binding for platforms, with a yearly self-audit and a certificate on show. ECOM-TRU-01, ECOM-CART-02, ECOM-SUB-01 | Secondary: https://www.barandbench.com/law-firms/view-point/regulation-of-dark-patterns-and-e-commerce-platforms-how-not-to-build-a-case-against-yourself-before-1st-january-2027 |
+| Vietnam | E-Commerce Law 122/2025/QH15, since 1 July 2026; platforms already registered have time for their terms until 30 June 2027 | Before ordering: goods, tax, delivery and other costs as separate lines; how ranking works is public; reviews are shown in full and unaltered; sellers, also in live sales, are identified; the accepted terms can be opened later from the account. ECOM-CHK-02, ECOM-REV-01, ECOM-MKT-01 | Text: https://hethongphapluat.com/law-no-122-2025-qh15-dated-december-10-2025-on-electronic-commerce.html |
+
+## Named only: look up before use
+- US: FTC Act section 5, INFORM Consumers Act for marketplaces, state privacy laws, CAN-SPAM, ADA.
+- EU: Omnibus Directive (a price reduction refers to the lowest price of the previous 30 days; how reviews are checked and results ranked), Unfair Commercial Practices Directive, Digital Services Act (trader identity, ban on dark patterns for platforms), General Product Safety Regulation, Price Indication Directive, GDPR and ePrivacy, European Accessibility Act (shops in scope since 28 June 2025), strong customer authentication at checkout. UK: Consumer Contracts Regulations; rules on fake reviews.
+- China: E-Commerce Law, consumer rights law (seven-day return), PIPL. India: E-Commerce Rules 2020, Legal Metrology rules (MRP, origin), DPDP Act. Vietnam: Consumer Protection Law 19/2023 and Decree 55/2024, among others for the right to withdraw. Gulf: e-commerce and consumer law of each state.
+- Payments: PCI DSS; 3-D Secure flows.
+
+## Not checked, ask the specialist
+Food, medicine, alcohol, batteries and waste, product passports, sale by private persons, VAT and sales tax, and every market not named here.
 
 ---
 
@@ -103,6 +137,27 @@ Additions for e-commerce products (online shops, marketplaces, grocery and quick
 | V10 Language & region | Delivery to a country not served; currency switch mid-session; duties due on delivery; a restricted product for the destination |
 | V13 Safety & security | Suspected fraudulent order; account takeover with saved cards; repeated failed payments |
 | V14 Order and money | Partial shipment; split payment; partial refund; refund to an expired card; gift card plus card; return of a discounted bundle; delivery failed, parcel lost or damaged |
+
+## Hard cases
+Walk these through when the product has the function. Write what buyer, seller, carrier and support each see at that minute.
+
+| Case | Why it is hard | What the design must answer |
+|---|---|---|
+| Money taken, no order | Bank and shop disagree; the buyer orders again | Does the order exist, where will the answer appear and by when, when does the money come back |
+| Price or stock changes between basket and payment | The buyer decided on another sum | What changed, a new consent, never a silent change in either direction |
+| Part of an order goes back | Coupon, "3 for 2", free delivery from a sum | The refund before sending, line by line, and why it is less than the price |
+| One basket, three sellers | Three deliveries, three return rules, one payment | Who sends what and when, which rules apply to which line, whom to ask |
+| Duty asked for at the door | The buyer believes the shop has cheated or that it is a fraud | What was said before payment, how to tell a real request from a false one, what a refusal costs |
+| A trial turns into a subscription | The person forgot, or cancelled in the wrong place (app store or shop) | The reminder in time, where this contract is held, confirmation of the end |
+| Age check fails at the door | The buyer is away, somebody else opens | What happens to goods, costs and a second try |
+| "Delivered", but nothing is there | The photo shows another door; carrier and shop point at each other | One place to report it, who acts next, by which date |
+| A gift is returned | The receiver has no account and must not see the price; the giver should not be told | Return without the buyer's account, credit instead of the card |
+| Refund and dispute at the bank run together | The money comes twice or not at all | Which one counts and what the buyer has to do |
+| The seller vanishes or is suspended | Open orders, returns, guarantees | What the marketplace takes over, until when |
+| Order by an assistant or an automatic reorder | Nobody looked at the price or the variant | Limits set beforehand, confirmation, a way back |
+
+## Pairs that are often forgotten
+Order and change of the order · add a coupon and remove it · subscribe, pause, end · save a card and delete it · write a review and correct it · restock alert and its end · deliver and collect a return · guest order and later account.
 
 ---
 
@@ -146,6 +201,17 @@ Additions for e-commerce products (online shops, marketplaces, grocery and quick
 ## Targets
 The leading general marketplace and the leading specialist in the category, in each target market; a direct-to-consumer brand known for its checkout; a quick-commerce or grocery player if delivery slots matter. Local leaders differ by market, so pick per market rather than globally.
 
+## What published research supports
+Use these as reasons to look, not as rules, and say how far they reach.
+
+| Finding | Reach | Source |
+|---|---|---|
+| Buyers who saw the fees only at the end spent about 21% more and were 14% more likely to finish. Conversion rewards hiding the cost: it cannot be the only measure. ECOM-CHK-02 | Large field experiment on one US ticket platform, 2021 | https://newsroom.haas.berkeley.edu/research/buyer-beware-massive-experiment-shows-why-ticket-sellers-hit-you-with-hidden-fees-drip-pricing/ |
+| Mild dark patterns more than doubled sign-ups for a doubtful service, aggressive ones nearly quadrupled them. ECOM-CART-02 | US adults, experiment, 2021 | https://chicagounbound.uchicago.edu/law_and_economics/941/ |
+| About 70% of baskets are left. Named reasons: extra costs 40%, slow delivery 20%, no trust with the card 19%, forced account 18%, long checkout 17%. ECOM-CHK-01, ECOM-CHK-02 | Mean of 50 studies with different methods; reasons from a US survey, size not stated. Many who leave were only looking | https://baymard.com/blog/cart-abandonment-rate |
+| People given a delivery speed work out the date themselves and differ; a shown date is taken as a promise. ECOM-PDP-01 | Shop checkout | https://baymard.com/research-articles/shipping-speed-vs-delivery-date |
+| Information on fit (a virtual fitting room) raised sales and lowered returns. ECOM-PDP-04 | Field experiments in clothing; only the summary was read | Gallino and Moreno, 2018, doi 10.1287/msom.2017.0686 |
+
 ## Sources
 The live sites and apps (most of the funnel is public up to payment); store listings and release notes; help and returns pages; public usability research on e-commerce (for example Baymard Institute); pattern libraries; store reviews for pain points. Stop before paying; say that the payment step was not completed.
 
@@ -155,16 +221,8 @@ Search and filtering; product page content and order of information; price and d
 ## Technical constraints
 Commerce platform and its checkout limits; inventory and price latency; search engine; payment service provider and 3-D Secure; tax and duty calculation; address validation; fulfilment and carrier integrations; performance budgets on mobile networks.
 
-## Law and standards by market (starting points; legal to confirm)
-- EU: Consumer Rights Directive, including the online withdrawal function for distance contracts concluded online (Article 11a, added by Directive (EU) 2023/2673, applying since 19 June 2026); Omnibus Directive (price reductions must refer to the lowest price of the previous 30 days; disclosure of how reviews are verified and how results are ranked); Unfair Commercial Practices Directive; Digital Services Act (trader traceability on marketplaces, ban on dark patterns for platforms); General Product Safety Regulation; Price Indication Directive; GDPR and ePrivacy; European Accessibility Act (e-commerce services in scope since 28 June 2025); PSD2 strong customer authentication at checkout.
-- UK: Consumer Contracts Regulations; Digital Markets, Competition and Consumers Act (fake reviews, drip pricing, subscription rules).
-- US: FTC Act section 5; ROSCA for online subscriptions and automatic renewal. The FTC's 2024 "click-to-cancel" rule was vacated by a federal appeals court in July 2025 and the FTC reopened rulemaking in 2026, so check the current status; state automatic-renewal laws (California among them) apply meanwhile. Also the INFORM Consumers Act for marketplaces, state privacy laws, CAN-SPAM, ADA for accessibility.
-- India: Consumer Protection (E-Commerce) Rules 2020; Guidelines for Prevention and Regulation of Dark Patterns 2023; Legal Metrology (Packaged Commodities) Rules for MRP and origin; DPDP Act.
-- China: E-Commerce Law; Law on the Protection of Consumer Rights and Interests (seven-day return for online purchases); PIPL.
-- Gulf: each state's e-commerce and consumer protection law (for example the Saudi E-Commerce Law, UAE Federal Decree-Law on consumer protection).
-- Payments: PCI DSS; 3-D Secure flows.
-
-Sources checked December 2026 for the two dated items: https://chambers.com/articles/three-months-into-the-eu-withdrawal-button-regime-operational-impacts-for-online-traders · https://www.gibsondunn.com/wp-content/uploads/2026/02/ftc-restarts-negative-option-rulemaking-after-eighth-circuit-vacatur-enforcement-under-rosca-continues.pdf
+## Law and standards by market
+`references/law-and-standards.md`: the rows for the target market only.
 
 ---
 
@@ -261,6 +319,7 @@ Retail and marketplace shopping apps, grocery and quick commerce, subscriptions 
 | ECOM-PDP-03 | A discount shows the reference price it is measured against, and the reference is genuine | C |
 | ECOM-PDP-04 | Required choices (size, colour, quantity, personalisation) are clear before "add to cart", and a missing choice is pointed to, not answered with a generic error; a size guide gives measurements in the market's units | M |
 | ECOM-PDP-05 | A product that is out of stock stays findable, says so before the product page is opened where possible, and offers a restock alert or an alternative | m |
+| ECOM-PDP-06 | The legal guarantee, a guarantee of the maker and a paid extension are told apart; the paid one is never offered as if there were no other protection | M |
 | ECOM-CART-01 | The cart is kept across sessions and devices when signed in; changes in price or stock since adding are announced | M |
 | ECOM-CART-02 | Nothing is added to the cart that the user did not choose (insurance, donations, memberships) | C |
 | ECOM-CHK-01 | Guest checkout exists or the reason for requiring an account is given; account creation can wait until after the order | M |
@@ -277,26 +336,20 @@ Retail and marketplace shopping apps, grocery and quick commerce, subscriptions 
 | ECOM-ORD-03 | Until dispatch the order shows what can still be changed or cancelled and until when; an order split into several parcels shows each with its own status; a missed delivery states what happens next | M |
 | ECOM-ORD-04 | Pick-up in store or at a locker states where, opening hours, how long the order is held and what to bring, with a code that works offline | M |
 | ECOM-RET-01 | Return, cancel and refund start from the order, state cost, deadline and refund method, and show refund progress | C |
+| ECOM-RET-03 | Before a part of an order is returned, the refund is shown line by line: the share of a discount or bundle, delivery costs, a lost free-delivery threshold, gift card and card | M |
 | ECOM-RET-02 | Where a statutory withdrawal right applies, an online withdrawal function is easy to find for the whole period | C (EU) |
 | ECOM-SUB-01 | A subscription states price, billing period, renewal date and how to cancel before purchase; cancelling is as easy as subscribing | C |
+| ECOM-SUB-02 | A trial or a long renewal is announced in time to act, with date, amount and the way out, by a channel that stays (e-mail, not push alone); after cancelling, the end date and what still arrives are confirmed | C |
 | ECOM-REV-01 | Reviews say whether they come from verified buyers; ratings show count and distribution; incentivised reviews are labelled | M |
 | ECOM-MKT-01 | On a marketplace each listing shows who sells and who ships, and whether the seller is a business or a private person | C |
 | ECOM-TRU-01 | No false urgency or scarcity: timers, "only 2 left" and "5 people are viewing" reflect real data | C |
 | ECOM-NOTIF-01 | Order and delivery messages are separate from marketing and cannot be turned off together | M |
 
 ## Dark patterns to flag
-Drip pricing, confirm-shaming, pre-selected add-ons, forced account creation, disguised ads, hard-to-find cancel, nagging permission prompts, basket sneaking.
+Drip pricing (it sells more, so a rise in conversion never justifies it), confirm-shaming, pre-selected add-ons, forced account creation, disguised ads, hard-to-find cancel, nagging permission prompts, basket sneaking.
 
-## Law and standards by market (starting points; legal to confirm)
-- EU: Consumer Rights Directive, including the online withdrawal function for distance contracts concluded online (Article 11a, added by Directive (EU) 2023/2673, applying since 19 June 2026); Omnibus Directive (price reductions must refer to the lowest price of the previous 30 days; disclosure of how reviews are verified and how results are ranked); Unfair Commercial Practices Directive; Digital Services Act (trader traceability on marketplaces, ban on dark patterns for platforms); General Product Safety Regulation; Price Indication Directive; GDPR and ePrivacy; European Accessibility Act (e-commerce services in scope since 28 June 2025); PSD2 strong customer authentication at checkout.
-- UK: Consumer Contracts Regulations; Digital Markets, Competition and Consumers Act (fake reviews, drip pricing, subscription rules).
-- US: FTC Act section 5; ROSCA for online subscriptions and automatic renewal. The FTC's 2024 "click-to-cancel" rule was vacated by a federal appeals court in July 2025 and the FTC reopened rulemaking in 2026, so check the current status; state automatic-renewal laws (California among them) apply meanwhile. Also the INFORM Consumers Act for marketplaces, state privacy laws, CAN-SPAM, ADA for accessibility.
-- India: Consumer Protection (E-Commerce) Rules 2020; Guidelines for Prevention and Regulation of Dark Patterns 2023; Legal Metrology (Packaged Commodities) Rules for MRP and origin; DPDP Act.
-- China: E-Commerce Law; Law on the Protection of Consumer Rights and Interests (seven-day return for online purchases); PIPL.
-- Gulf: each state's e-commerce and consumer protection law (for example the Saudi E-Commerce Law, UAE Federal Decree-Law on consumer protection).
-- Payments: PCI DSS; 3-D Secure flows.
-
-Sources checked December 2026 for the two dated items: https://chambers.com/articles/three-months-into-the-eu-withdrawal-button-regime-operational-impacts-for-online-traders · https://www.gibsondunn.com/wp-content/uploads/2026/02/ftc-restarts-negative-option-rulemaking-after-eighth-circuit-vacatur-enforcement-under-rosca-continues.pdf
+## Law and standards by market
+`references/law-and-standards.md`: the rows for the target market only.
 
 ---
 
@@ -559,16 +612,8 @@ Besides the general kinds: prices and discounts, the order button, subscription 
 | Duties | Import charges your country may add |
 | Seller of record | The business you are buying from |
 
-## Law and standards by market (starting points; legal to confirm)
-- EU: Consumer Rights Directive, including the online withdrawal function for distance contracts concluded online (Article 11a, added by Directive (EU) 2023/2673, applying since 19 June 2026); Omnibus Directive (price reductions must refer to the lowest price of the previous 30 days; disclosure of how reviews are verified and how results are ranked); Unfair Commercial Practices Directive; Digital Services Act (trader traceability on marketplaces, ban on dark patterns for platforms); General Product Safety Regulation; Price Indication Directive; GDPR and ePrivacy; European Accessibility Act (e-commerce services in scope since 28 June 2025); PSD2 strong customer authentication at checkout.
-- UK: Consumer Contracts Regulations; Digital Markets, Competition and Consumers Act (fake reviews, drip pricing, subscription rules).
-- US: FTC Act section 5; ROSCA for online subscriptions and automatic renewal. The FTC's 2024 "click-to-cancel" rule was vacated by a federal appeals court in July 2025 and the FTC reopened rulemaking in 2026, so check the current status; state automatic-renewal laws (California among them) apply meanwhile. Also the INFORM Consumers Act for marketplaces, state privacy laws, CAN-SPAM, ADA for accessibility.
-- India: Consumer Protection (E-Commerce) Rules 2020; Guidelines for Prevention and Regulation of Dark Patterns 2023; Legal Metrology (Packaged Commodities) Rules for MRP and origin; DPDP Act.
-- China: E-Commerce Law; Law on the Protection of Consumer Rights and Interests (seven-day return for online purchases); PIPL.
-- Gulf: each state's e-commerce and consumer protection law (for example the Saudi E-Commerce Law, UAE Federal Decree-Law on consumer protection).
-- Payments: PCI DSS; 3-D Secure flows.
-
-Sources checked December 2026 for the two dated items: https://chambers.com/articles/three-months-into-the-eu-withdrawal-button-regime-operational-impacts-for-online-traders · https://www.gibsondunn.com/wp-content/uploads/2026/02/ftc-restarts-negative-option-rulemaking-after-eighth-circuit-vacatur-enforcement-under-rosca-continues.pdf
+## Law and standards by market
+`references/law-and-standards.md`: the rows for the target market only.
 
 ---
 
@@ -601,16 +646,8 @@ The app pack's groups DSC, PDP, CART, CHK, ORD, RET, SUB, REV, MKT and TRU apply
 | ECOM-INTL-01 | Country, language and currency are chosen separately and remembered; duties and delivery limits for the destination are shown before checkout | M |
 | ECOM-LEG-01 | Trader identity, contact details, terms, returns and privacy are reachable from every page | M |
 
-## Law and standards by market (starting points; legal to confirm)
-- EU: Consumer Rights Directive, including the online withdrawal function for distance contracts concluded online (Article 11a, added by Directive (EU) 2023/2673, applying since 19 June 2026); Omnibus Directive (price reductions must refer to the lowest price of the previous 30 days; disclosure of how reviews are verified and how results are ranked); Unfair Commercial Practices Directive; Digital Services Act (trader traceability on marketplaces, ban on dark patterns for platforms); General Product Safety Regulation; Price Indication Directive; GDPR and ePrivacy; European Accessibility Act (e-commerce services in scope since 28 June 2025); PSD2 strong customer authentication at checkout.
-- UK: Consumer Contracts Regulations; Digital Markets, Competition and Consumers Act (fake reviews, drip pricing, subscription rules).
-- US: FTC Act section 5; ROSCA for online subscriptions and automatic renewal. The FTC's 2024 "click-to-cancel" rule was vacated by a federal appeals court in July 2025 and the FTC reopened rulemaking in 2026, so check the current status; state automatic-renewal laws (California among them) apply meanwhile. Also the INFORM Consumers Act for marketplaces, state privacy laws, CAN-SPAM, ADA for accessibility.
-- India: Consumer Protection (E-Commerce) Rules 2020; Guidelines for Prevention and Regulation of Dark Patterns 2023; Legal Metrology (Packaged Commodities) Rules for MRP and origin; DPDP Act.
-- China: E-Commerce Law; Law on the Protection of Consumer Rights and Interests (seven-day return for online purchases); PIPL.
-- Gulf: each state's e-commerce and consumer protection law (for example the Saudi E-Commerce Law, UAE Federal Decree-Law on consumer protection).
-- Payments: PCI DSS; 3-D Secure flows.
-
-Sources checked December 2026 for the two dated items: https://chambers.com/articles/three-months-into-the-eu-withdrawal-button-regime-operational-impacts-for-online-traders · https://www.gibsondunn.com/wp-content/uploads/2026/02/ftc-restarts-negative-option-rulemaking-after-eighth-circuit-vacatur-enforcement-under-rosca-continues.pdf
+## Law and standards by market
+`references/law-and-standards.md`: the rows for the target market only.
 
 ---
 

@@ -8,12 +8,13 @@
 
 # SaaS / B2B pack
 
-The general skills of this library are written for any industry. This pack holds what SaaS / B2B adds to them: business software (SaaS web applications, admin consoles, dashboards, workflow and collaboration tools, developer-facing products). It is not a skill to run on its own. Scope is global: where law differs by market, the files name the regulators and laws of the US, EU, UK, China, India and the Gulf as starting points.
+The general skills of this library are written for any industry. This pack holds what SaaS / B2B adds to them: business software (SaaS web applications, admin consoles, dashboards, workflow and collaboration tools, developer-facing products). It is not a skill to run on its own. Scope is global: where law differs by market, the files name the regulators and laws of the US, EU, UK, China, India, Vietnam and the Gulf as starting points.
 
 ## How to use it
 1. Run the general skill the task calls for.
 2. Open the file in this pack named after that skill (table below); if there is none, open `references/domain-brief.md` and apply it on top of the skill: extra inputs to ask for, extra checks and codes, vocabulary, law. Where the skill and the pack differ, the stricter one applies. Codes: a bare skill code in a pack file (`ACT-01`) is that same check in this field's wording, and replaces the skill's wording and level. A code with this pack's tag (`SAAS-PAY-01`) is the pack's own check and adds to the skill. Report each problem once. When two packs, or a pack and the skill, describe the same problem under different codes, report it once, cite every code, and keep the strictest level.
-3. In the report, state that the SaaS / B2B pack was applied.
+3. Markets and law: `references/law-and-standards.md`. Published research behind the checks: `references/xnm-design-benchmark-research.md`. Open them only when the task touches them.
+4. In the report, state that the SaaS / B2B pack was applied.
 
 Legal points are risks for legal and compliance to confirm. Look up every law, date and threshold in the current source for the target market before it goes into a report.
 
@@ -66,7 +67,7 @@ Customer business data, employee data, audit logs; tenant separation; data resid
 Recruit by role and by level of experience, not by company; access goes through the customer organisation, so agree what may be recorded. Observe real work with real data where permitted, since made-up tasks miss the workflow. Usage analytics by role are a strong source.
 
 ## Law and regulation (risks to confirm, never findings)
-Contractual security and privacy terms, accessibility requirements in public-sector and enterprise procurement, employee-monitoring rules, records retention. For counsel and the security owner to confirm.
+Security and privacy terms of the contract, accessibility in procurement, switching and export, AI at work, monitoring of employees, retention. The rows by market, with dates and sources: `references/law-and-standards.md`.
 
 ## Vocabulary
 Workspace or tenant, role and permission, seat, single sign-on, audit log, bulk action, integration, plan and entitlement.
@@ -82,6 +83,38 @@ Security and permission model, accessibility conformance report for procurement,
 
 ## In the report
 Say that the SaaS / B2B pack was applied through its domain brief and that the pack has no checks specific to the skill that was run.
+
+---
+
+## File: `references/law-and-standards.md`
+
+# Law and standards for business software
+
+Starting points for searching. Every row is a risk for legal and the security owner to confirm, never a finding of violation. Read only the rows for the target market. State of 30 December 2026.
+
+**Contracts drive more than law here.** The customer's security questionnaire, data processing agreement, service levels and accessibility requirements are design constraints. Ask for them first.
+
+"Official" means a page of the regulator or lawmaker was read. "Secondary" means a law firm or the press: confirm it in the text of the law first.
+
+## What touches the interface
+| Market | Rule and state | What it means for the design | Source |
+|---|---|---|---|
+| EU | Data Act, switching between providers; covers SaaS, with partial exceptions such as custom-built services. Changes to it were proposed and not adopted when checked | Leaving is a flow, not a support ticket: notice of at most two months, change-over as a rule within 30 days, at least 30 days to fetch the data, then deletion; export in a structured, machine-readable form; no switching charges from 12 January 2027. SAAS-EXP-01, SAAS-EXP-02, SAAS-BILL-02 | Secondary: https://nordialaw.com/cloud-switching-data-act/ |
+| EU | AI Act: people are told they deal with an AI since 2 August 2026; duties for high-risk uses, among them hiring and the assessment of employees, from 2 December 2027 | An AI function that ranks, scores or assigns people needs an early look by legal. Employees and their representatives are informed before use; recognising emotions at work is as a rule forbidden. SAAS-AI-01, SAAS-MON-01 | Secondary: https://www.freshfields.com/en/our-thinking/blogs/technology-quotient/ai-in-the-workplace-outlook-for-2026-102meia (older than the change of dates) · for the dates: https://www.cosmhq.com/resources-posts/eu-ai-act-digital-omnibus-new-timeline-medical-devices |
+| EU | Accessibility in public purchasing: EN 301 549. Version 4.1.1 with WCAG 2.2 came out in September 2026; version 3.2.1 was still the one cited in law | Buyers will ask for either. State which version the conformance report uses. SAAS-A11Y-14 | Official: https://accessible-eu-centre.ec.europa.eu/content-corner/news/european-accessibility-standard-en-301-549-has-been-updated-2026-09-07_en |
+| US | ADA Title II, states and municipalities: WCAG 2.1 AA by 26 April 2027 (50,000 inhabitants or more) and 26 April 2028 (smaller) | Customers in the public sector pass the duty on to their suppliers. SAAS-A11Y-14 | Official: https://www.federalregister.gov/documents/2026/04/20/2026-07663/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web |
+| Vietnam | Personal Data Protection Law 91/2025/QH15, since 1 January 2026 | Technology that watches employees only within the law and with their knowledge; employee data is deleted when the contract ends, unless agreed or required otherwise. SAAS-MON-01, SAAS-ADM-01 | Text: https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Law-91-2025-QH15-Personal-Data-Protection-665440.aspx |
+| India | DPDP Act: most duties from May 2027 | The customer must be able to answer requests for access, correction and erasure in the product. SAAS-EXP-01 | Secondary: https://www.mondaq.com/india/data-protection/1708434/operationalising-indias-data-protection-regime-analysing-the-newly-notified-dpdp-rules-2025 |
+
+## Named only: look up before use
+- Privacy: GDPR and UK GDPR (the vendor is usually a processor; the product lets the customer meet access, erasure and export requests), CCPA/CPRA and other US state laws, PIPL and data localisation in China, the data protection laws of the Gulf states; ePrivacy for cookies.
+- EU: NIS2, and DORA for suppliers of financial firms: both reach the vendor mostly through the contract (incident notice, audit, exit).
+- Accessibility: Section 508 (US federal buyers), the European Accessibility Act where the service is for consumers, ADA. Buyers ask for a conformance report (VPAT / ACR).
+- Assurance that buyers ask for: SOC 2, ISO/IEC 27001 and 27701, CSA STAR; HIPAA, PCI DSS, FedRAMP by sector.
+- Subscriptions sold online to consumers or very small firms: rules on renewal and cancelling. The rows are in `xnm-ecommerce-pack`.
+
+## Not checked, ask the specialist
+Works council rights, retention periods, export control, electronic signatures and invoices, sector rules of the customer, and every market not named here.
 
 ---
 
@@ -102,6 +135,27 @@ Additions for business software (SaaS web applications, admin consoles, dashboar
 | V9 System | Integration disconnected or its token revoked; webhook failing; rate limit hit; partial outage of one module; a migration in progress |
 | V13 Safety & security | Permission revoked while the page is open; a shared link opened by an outsider; API key leaked; mass export by a departing user; SSO misconfiguration locking everyone out |
 | V14 Scale and commerce | Seat limit reached on invite; usage quota exceeded; payment failed; plan change in the middle of a period; a bulk action that would exceed a limit |
+
+## Hard cases
+Walk these through when the product has the function. Write what administrator, user, guest and the vendor's support each see at that minute.
+
+| Case | Why it is hard | What the design must answer |
+|---|---|---|
+| The last administrator has left the firm | Nobody can invite, pay or export | How the firm proves that it owns the workspace, who decides, how long it takes |
+| Single sign-on is down or set up wrongly | Everybody is locked out, the one who can repair it too | A way in for emergencies, set up beforehand, watched and logged |
+| Two firms merge, one is split | Same addresses, double records, different rights | What is joined, what stays apart, who wins on a conflict, a trial run |
+| A bulk action stops half way | 1,800 of 4,300 are changed, e-mails have gone out | Which ones, go on or go back, what cannot be taken back |
+| Downgrade with more data or seats than allowed | Somebody must decide what becomes read-only | Who chooses, until when, what the people concerned see |
+| A person leaves and owned everything | Automations, keys and shared links run in that name | What stops, what is handed over, before the account is closed |
+| An agent acted for a person | The person had rights to more than was meant | What was read and changed, on whose behalf, how to undo it |
+| Rights are withdrawn while the page is open | Unsaved work, a page that still shows data | What happens to the draft, what disappears at once |
+| Support works in the customer's workspace | Help is wanted, trust is at stake | Who asked, for how long, what is visible, where it is recorded |
+| Leaving the product | The export lacks history, comments, links between records | What comes along, in which form, how long there is still access, proof of deletion |
+| An import was wrong and is noticed after a week | People have worked on with the data since | What undo would destroy, a list of records changed since |
+| Payment failed in accounting, not at the user | Users see "suspended" and can do nothing | A neutral text for users, the action only for the billing role, time before data is closed |
+
+## Pairs that are often forgotten
+Invite and withdraw the invitation · give a role and take it away · connect and disconnect · import and undo · share a link and end it · archive and restore · create a key and replace it · switch a function on for all and off again · move in and move out.
 
 ---
 
@@ -145,6 +199,17 @@ Additions for business software (SaaS web applications, admin consoles, dashboar
 ## Targets
 The category leader, the strongest product-led challenger, and the suite incumbent the buyer already owns; plus one tool outside the category that power users love for the same interaction (tables, search, command palette, onboarding).
 
+## What published research supports
+Use these as reasons to look, not as rules, and say how far they reach.
+
+| Finding | Reach | Source |
+|---|---|---|
+| When a refusal of access said what was missing, administrators found the cause in 64% less time, and insecure repairs (opening more than needed) fell from 27 to 1. SAAS-ROLE-03 | 32 system administrators, real cases, USENIX Security 2023 | https://www.usenix.org/conference/usenixsecurity23/presentation/shen-bingyu-logging |
+| Warnings that always look the same wear off: after three weeks the risky request was refused in 55% instead of 87% of cases; with a changing look in 76%. SAAS-DEST-01 | 102 students, permission warnings on phones | https://misq.umn.edu/pub/skin/frontend/default/misq/pdf/V42I2/14124_RA_VanceJenkins.pdf |
+| Making people act on the important words before going on (for example type them) let 44 to 74% notice a changed text, against 20% or less. It costs time: keep it for what cannot be undone. SAAS-DEST-01 | Online experiments, SOUPS 2013 | https://microsoft.com/en-us/research/wp-content/uploads/2016/02/a6_Bravo-Lillo.pdf |
+| Attackers send approval requests until somebody taps "Yes"; entering a number from the sign-in screen is the advised answer. SAAS-MFA-01 | Advice of the US cybersecurity agency, not a study | https://www.cisa.gov/sites/default/files/publications/fact-sheet-implement-number-matching-in-mfa-applications-508c.pdf |
+| For about a month in 2025 a new AI connector could show one customer's data to users of another. SAAS-AI-01 | One reported incident of a work-management product | https://upguard.com/blog/asana-discloses-data-exposure-bug-in-mcp-server |
+
 ## Sources
 Public product documentation and help centres (the richest source for B2B), changelogs and release notes, pricing pages, public demos and interactive tours, recorded webinars, templates galleries, community forums, review sites for recurring complaints, trust and security pages, published accessibility conformance reports. Free trials may be used where the terms allow; do not misrepresent identity to obtain a demo.
 
@@ -154,13 +219,8 @@ Time to first value in a trial; onboarding and sample data; information architec
 ## Technical constraints
 Multi-tenancy and data isolation; permission model depth; real-time collaboration; performance with large data sets; SSO and provisioning; regional data hosting; API and webhook limits; browser support; white-labelling.
 
-## Law and standards by market (starting points; legal and security to confirm)
-- Contracts drive more than law here: the customer's security questionnaire, data processing agreement, service levels and accessibility requirements are design constraints. Ask for them.
-- Privacy: GDPR and UK GDPR (the vendor is usually a processor; the product must let the customer meet access, erasure and export requests); CCPA/CPRA and other US state laws; DPDP Act (India); PIPL and data localisation rules (China); the Gulf states' data protection laws.
-- EU: the Data Act (switching between data processing services and data portability; check the dates and the scope that apply); NIS2 and, for vendors to financial firms, DORA; the AI Act for AI features; ePrivacy for cookies in the product and the marketing site.
-- Accessibility: Section 508 (US federal buyers), EN 301 549 (EU public procurement), the European Accessibility Act where the service is consumer-facing, ADA. Buyers ask for a conformance report (VPAT / ACR) against WCAG.
-- Security and assurance frameworks buyers ask for: SOC 2, ISO/IEC 27001, ISO/IEC 27701, CSA STAR; sector add-ons such as HIPAA, PCI DSS, FedRAMP.
-- Subscriptions sold online to consumers or small businesses: automatic-renewal and cancellation rules of the market (EU consumer law, UK subscription rules, US ROSCA and state laws).
+## Law and standards by market
+`references/law-and-standards.md`: the rows for the target market only.
 
 ---
 
@@ -262,15 +322,10 @@ Mobile companions to business software: approvals, notifications, field work, lo
 | SAAS-LINK-01 | Deep links from email and chat open the item in the app, or on the web with a clear hand-off if the app cannot show it | M |
 | SAAS-PAR-01 | What mobile cannot do is stated with a route to the web, not left as a dead end | m |
 
-Administration is checked once, with the web checks. Where the app offers user management, billing and plan limits, the audit log, API keys, environments, shared editing or incident messages, apply the matching rows of `references/xnm-web-audit.md` (`SAAS-ADM`, `SAAS-BILL`, `SAAS-INT`, `SAAS-ROLE`, `SAAS-TEN-02`, `SAAS-COL-01`, `SAAS-INC-01`) and cite those codes; the same problem is never reported under two codes.
+Administration is checked once, with the web checks. Where the app offers user management, billing and plan limits, the audit log, API keys, environments, shared editing or incident messages, apply the matching rows of `references/xnm-web-audit.md` (`SAAS-ADM`, `SAAS-BILL`, `SAAS-INT`, `SAAS-ROLE`, `SAAS-TEN-02`, `SAAS-COL-01`, `SAAS-INC-01`, `SAAS-MFA-01`, `SAAS-AI-01`, `SAAS-MON-01`) and cite those codes; the same problem is never reported under two codes.
 
-## Law and standards by market (starting points; legal and security to confirm)
-- Contracts drive more than law here: the customer's security questionnaire, data processing agreement, service levels and accessibility requirements are design constraints. Ask for them.
-- Privacy: GDPR and UK GDPR (the vendor is usually a processor; the product must let the customer meet access, erasure and export requests); CCPA/CPRA and other US state laws; DPDP Act (India); PIPL and data localisation rules (China); the Gulf states' data protection laws.
-- EU: the Data Act (switching between data processing services and data portability; check the dates and the scope that apply); NIS2 and, for vendors to financial firms, DORA; the AI Act for AI features; ePrivacy for cookies in the product and the marketing site.
-- Accessibility: Section 508 (US federal buyers), EN 301 549 (EU public procurement), the European Accessibility Act where the service is consumer-facing, ADA. Buyers ask for a conformance report (VPAT / ACR) against WCAG.
-- Security and assurance frameworks buyers ask for: SOC 2, ISO/IEC 27001, ISO/IEC 27701, CSA STAR; sector add-ons such as HIPAA, PCI DSS, FedRAMP.
-- Subscriptions sold online to consumers or small businesses: automatic-renewal and cancellation rules of the market (EU consumer law, UK subscription rules, US ROSCA and state laws).
+## Law and standards by market
+`references/law-and-standards.md`: the rows for the target market only.
 
 ---
 
@@ -552,13 +607,8 @@ Besides the general kinds: destructive and bulk confirmations, permission and ro
 | Scope (API) | What a key or app is allowed to do |
 | Audit log | The record of who did what and when |
 
-## Law and standards by market (starting points; legal and security to confirm)
-- Contracts drive more than law here: the customer's security questionnaire, data processing agreement, service levels and accessibility requirements are design constraints. Ask for them.
-- Privacy: GDPR and UK GDPR (the vendor is usually a processor; the product must let the customer meet access, erasure and export requests); CCPA/CPRA and other US state laws; DPDP Act (India); PIPL and data localisation rules (China); the Gulf states' data protection laws.
-- EU: the Data Act (switching between data processing services and data portability; check the dates and the scope that apply); NIS2 and, for vendors to financial firms, DORA; the AI Act for AI features; ePrivacy for cookies in the product and the marketing site.
-- Accessibility: Section 508 (US federal buyers), EN 301 549 (EU public procurement), the European Accessibility Act where the service is consumer-facing, ADA. Buyers ask for a conformance report (VPAT / ACR) against WCAG.
-- Security and assurance frameworks buyers ask for: SOC 2, ISO/IEC 27001, ISO/IEC 27701, CSA STAR; sector add-ons such as HIPAA, PCI DSS, FedRAMP.
-- Subscriptions sold online to consumers or small businesses: automatic-renewal and cancellation rules of the market (EU consumer law, UK subscription rules, US ROSCA and state laws).
+## Law and standards by market
+`references/law-and-standards.md`: the rows for the target market only.
 
 ---
 
@@ -583,7 +633,7 @@ Business web applications: dashboards, tables and records, forms and workflows, 
 | SAAS-ONB-01 | First run leads to a first useful result with sample or imported data; empty states say what the area is for and how to start | M |
 | SAAS-ONB-02 | Inviting teammates, choosing roles and connecting a data source are part of setup, skippable and resumable | M |
 | SAAS-TEN-02 | Workspace, account and environment are always visible, and production, test and sandbox are unmistakable on every screen; switching never carries an unsaved action across | C |
-| SAAS-ROLE-03 | Roles and permissions are understandable: what each role can do is shown before assigning; a blocked action says why and who can change it | M |
+| SAAS-ROLE-03 | Roles and permissions are understandable: what each role can do is shown before assigning; a blocked action says why, which right is missing and who can give it, without revealing what the person may not know exists | M |
 | SAAS-ROLE-02 | The design covers every role's view of a screen, not only the admin's | M |
 | SAAS-ADM-01 | User management: invite, deactivate, transfer ownership, bulk actions, last-owner protection. An invitation states the role granted and any effect on the bill before confirming; pending invitations can be seen, resent and withdrawn. Removing a user asks what happens to what they own (transfer, archive, delete), ends their sessions and tokens, and records who removed them | C |
 | SAAS-ADM-02 | An audit log shows who did what, when and from where for security, administration and destructive actions; it can be filtered and exported, and is itself protected from editing | M |
@@ -591,10 +641,11 @@ Business web applications: dashboards, tables and records, forms and workflows, 
 | SAAS-TBL-01 | Data tables: sort, filter, search, column choice, saved views, sticky header, keyboard navigation, clear selection count | M |
 | SAAS-TBL-02 | Tables are specified for 0, 1, many and very many rows, with pagination or virtualisation and loading states | M |
 | SAAS-BULK-01 | Bulk actions state how many items are affected, including across pages, and show partial failure item by item | C |
-| SAAS-DEST-01 | Destructive actions name the object and the consequences, offer undo or a recovery period, and require typed confirmation only for the irreversible | C |
+| SAAS-DEST-01 | Destructive actions name the object and the consequences, offer undo or a recovery period, and require typed confirmation only for the irreversible, because a dialog seen daily is no longer read | C |
 | SAAS-FORM-01 | Long forms and settings: autosave or explicit save made obvious, unsaved-changes warning, validation that points to the field | M |
 | SAAS-IMP-01 | Import: template, column mapping, validation preview, row-level error report, and a way to undo the import | M |
 | SAAS-EXP-01 | Export in open formats for the customer's own data, including a full export for leaving the service | M |
+| SAAS-EXP-02 | Leaving is a designed flow: what the export contains and what not (history, attachments, automations, rights), how long the data can still be fetched, when it is deleted, and a proof of deletion | M |
 | SAAS-INT-01 | Integrations and API keys: scopes shown before granting; a key has a name, a scope and an expiry, shows when it was last used, is shown once, and can be rotated or revoked without breaking the others | C |
 | SAAS-BILL-01 | Plan, seats, usage against limits and the next invoice are visible to the billing role; approaching a limit warns before blocking; at the limit the product says what stopped, what still works and the options, and never drops data silently | M |
 | SAAS-BILL-02 | Upgrade, downgrade and cancel are self-serve where sign-up was, with what is lost (features, limits, data, history), when, how long data is kept and how to export it stated before confirming; no dark patterns at cancellation | C |
@@ -608,6 +659,9 @@ Business web applications: dashboards, tables and records, forms and workflows, 
 | SAAS-INC-01 | During an incident or degraded service the product says so in place, with what is affected and a link to the status page, instead of generic errors | M |
 | SAAS-SUP-01 | Support staff of the vendor who look into or act in a customer's workspace: the customer can see it, it is limited in time and rights, and the history names that person, not the customer's user | C |
 | SAAS-DEL-01 | An administrator of one unit manages only that unit, sees where their reach ends, and cannot give rights they do not have | C |
+| SAAS-MFA-01 | Sign-in requests cannot be approved by reflex: the request shows app, place and time and asks for a number from the sign-in screen; "This was not me" stops the attempt and tells the security owner; a lost second factor has a route that is not weaker than the sign-in | C |
+| SAAS-AI-01 | An assistant, agent or connector acts with the rights of the person who asked, never with more; it shows what it read and what it will change before a change that reaches others or cannot be undone; the audit log names person and agent; an administrator can limit and switch it off | C |
+| SAAS-MON-01 | Functions that show the activity or performance of single employees say to those employees what is recorded, who sees it and for how long; group figures are the default | M |
 
 ## The same problem, two codes
 `work-applications.md` in the references of `xnm-web-audit` has checks for the same ground. Where both describe one problem, report it once, cite both codes and keep the stricter level.
@@ -622,13 +676,8 @@ Business web applications: dashboards, tables and records, forms and workflows, 
 | `DATA-01` · `DATA-07` · `DATA-08` | `SAAS-COL-01` · `SAAS-ADM-02` · `SAAS-TEN-02` |
 | `EXCP-06` | `SAAS-INC-01` |
 
-## Law and standards by market (starting points; legal and security to confirm)
-- Contracts drive more than law here: the customer's security questionnaire, data processing agreement, service levels and accessibility requirements are design constraints. Ask for them.
-- Privacy: GDPR and UK GDPR (the vendor is usually a processor; the product must let the customer meet access, erasure and export requests); CCPA/CPRA and other US state laws; DPDP Act (India); PIPL and data localisation rules (China); the Gulf states' data protection laws.
-- EU: the Data Act (switching between data processing services and data portability; check the dates and the scope that apply); NIS2 and, for vendors to financial firms, DORA; the AI Act for AI features; ePrivacy for cookies in the product and the marketing site.
-- Accessibility: Section 508 (US federal buyers), EN 301 549 (EU public procurement), the European Accessibility Act where the service is consumer-facing, ADA. Buyers ask for a conformance report (VPAT / ACR) against WCAG.
-- Security and assurance frameworks buyers ask for: SOC 2, ISO/IEC 27001, ISO/IEC 27701, CSA STAR; sector add-ons such as HIPAA, PCI DSS, FedRAMP.
-- Subscriptions sold online to consumers or small businesses: automatic-renewal and cancellation rules of the market (EU consumer law, UK subscription rules, US ROSCA and state laws).
+## Law and standards by market
+`references/law-and-standards.md`: the rows for the target market only.
 
 ---
 

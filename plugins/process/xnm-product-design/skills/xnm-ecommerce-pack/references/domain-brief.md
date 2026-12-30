@@ -15,14 +15,14 @@ Addresses, payment details, purchase history (which can reveal health, religion 
 Test with participants' own real shopping tasks where possible; a made-up task hides what matters in choice. Do not record real card details. Analytics and reviews are rich sources, with their bias stated.
 
 ## Law and regulation (risks to confirm, never findings)
-Pre-contract information, total price and delivery costs before the order, withdrawal and return rights, rules on reviews, discounts and reference prices, subscription cancellation, cookies and advertising consent, accessibility law for online shops. All differ by market.
+Information and total price before the order, duties, withdrawal and return, guarantees, reviews, reference prices, subscriptions, cookies, accessibility. The rows by market, with dates and sources: `references/law-and-standards.md`.
 
 ## Vocabulary
 Product listing page, product detail page, variant, basket or cart, guest checkout, order confirmation, returns, unit price, reference price.
 
 ## Applying it by type of work
 - Research: follow the whole journey to delivery and return, not only to the order button.
-- Strategy and metrics: conversion is not the only outcome; watch returns, contacts and repeat purchase.
+- Strategy and metrics: conversion is not the only outcome, because hidden costs raise it too; watch returns, contacts, disputes and repeat purchase.
 - Design and IA: category structure, filters and on-site search carry most of the findability; costs and delivery dates appear early.
 - Experiments and persuasion: urgency and scarcity must be true; never test a variant that hides cost or makes cancelling harder.
 

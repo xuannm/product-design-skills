@@ -8,12 +8,13 @@
 
 # Fintech pack
 
-The general skills of this library are written for any industry. This pack holds what fintech adds to them: financial products (retail banking, payments, wallets, cards, lending, investing, insurance). It is not a skill to run on its own. Scope is global: where law differs by market, the files name the regulators and laws of the US, EU, UK, China, India and the Gulf as starting points.
+The general skills of this library are written for any industry. This pack holds what fintech adds to them: financial products (retail banking, payments, wallets, cards, lending, investing, insurance). It is not a skill to run on its own. Scope is global: where law differs by market, the files name the regulators and laws of the US, EU, UK, China, India, Singapore, Vietnam and the Gulf as starting points.
 
 ## How to use it
 1. Run the general skill the task calls for.
 2. Open the file in this pack named after that skill (table below); if there is none, open `references/domain-brief.md` and apply it on top of the skill: extra inputs to ask for, extra checks and codes, vocabulary, law. Where the skill and the pack differ, the stricter one applies. Codes: a bare skill code in a pack file (`ACT-01`) is that same check in this field's wording, and replaces the skill's wording and level. A code with this pack's tag (`FIN-PAY-01`) is the pack's own check and adds to the skill. Report each problem once. When two packs, or a pack and the skill, describe the same problem under different codes, report it once, cite every code, and keep the strictest level.
-3. In the report, state that the fintech pack was applied.
+3. Markets and law: `references/law-and-standards.md`. Published research behind the checks: `references/xnm-design-benchmark-research.md`. Open them only when the task touches them.
+4. In the report, state that the fintech pack was applied.
 
 Legal points are risks for legal and compliance to confirm. Look up every law, date and threshold in the current source for the target market before it goes into a report.
 
@@ -66,22 +67,66 @@ Account numbers, balances, transactions, identity documents, income, credit hist
 Never ask participants to sign in to real accounts on a shared recording, to show real balances, or to move real money; use test accounts and realistic fake data. Screen for financial vulnerability and plan support. Incentives must not look like inducement to take a product.
 
 ## Law and regulation (risks to confirm, never findings)
-Strong authentication and payee-verification rules, disclosure of fees, rates and risk, cooling-off and withdrawal rights, treatment of vulnerable customers, anti-money-laundering identity checks, accessibility law for banking services. All differ by market and are for compliance to confirm.
+Strong authentication and payee verification, disclosure of fees, rates and risk, cooling-off and withdrawal, vulnerable customers, identity checks against money laundering, accessibility. The rows by market, with dates and sources: `references/law-and-standards.md`.
 
 ## Vocabulary
 Pending and cleared, available balance, payee, standing order and direct debit, chargeback, representative rate, step-up authentication, identity verification.
 
 ## Applying it by type of work
 - Research: ask about the last real incident (a failed payment, a suspected fraud), not about attitudes to money.
-- Strategy and prioritisation: regulatory and fraud items are fixed constraints; trust is an outcome to measure.
+- Strategy and prioritisation: regulatory and fraud items are fixed constraints; trust is an outcome to measure. Protection has a price in genuine payments that are not completed: measure both.
 - Design and IA: users look first for balance, recent activity and the way to pay; fees and risk are shown before commitment; every money action states whether it can be reversed.
-- Experiments: never test a variant that hides a cost or weakens a warning; compliance signs off variants.
+- Experiments: never test a variant that hides a cost or weakens a warning; more trades, more credit or fewer cancellations are not a success by themselves; compliance signs off variants.
 
 ## What a specialist must still check
 Compliance review of disclosures and consent, fraud and security review, the regulator's rules for the specific product and market.
 
 ## In the report
 Say that the fintech pack was applied through its domain brief and that the pack has no checks specific to the skill that was run.
+
+---
+
+## File: `references/law-and-standards.md`
+
+# Law and standards for financial products
+
+Starting points for searching. Every row is a risk for compliance or counsel to confirm, never a finding of violation. Read only the rows for the target market. State of 30 December 2026.
+
+"Official" means a page of the regulator or lawmaker was read. "Secondary" means a law firm, a bank or the press: confirm it in the text of the law first.
+
+## What touches the interface
+| Market | Rule and state | What it means for the design | Source |
+|---|---|---|---|
+| EU | Payee verification for credit transfers: euro area since 9 October 2025, other member states by 9 July 2027 | Before the payment is authorised, free of charge, the payer sees one of: match, close match, no match, could not be checked. Four states to design, not two. FIN-PAY-02 | Official: https://www.ecb.europa.eu/paym/retail/instant_payments/html/instant_payments_regulation.ca.html |
+| EU | PSD2 with strong customer authentication applies today. The Payment Services Regulation and PSD3 were adopted by Parliament on 15 December 2026 and signed; not yet in the Official Journal at the time of checking. The Regulation applies 21 months after it enters into force | Plan for: spending limits the customer sets, a rise asked for remotely taking effect only after 4 hours, all charges shown before payment, one place to see and withdraw data permissions, a human to talk to and not only a chatbot, a refund route for impersonation of the bank. FIN-SEC-06, FIN-FEE-01, FIN-OB-01, FIN-DSP-01 | Official, on the deal: https://www.europarl.europa.eu/news/en/press-room/20251121IPR31540/payment-services-deal-more-protection-from-online-fraud-and-hidden-fees · Secondary, on the dates: https://www.stibbe.com/publications-and-insights/what-changes-now-that-the-european-parliament-has-adopted-psd3-and-the |
+| EU | Consumer Credit Directive 2023/2225, applies since 20 November 2026; covers pay-later and loans under €200 | Advertising carries the warning "Caution! Borrowing money costs money" or an equivalent; no agreement through pre-ticked boxes; 14 days to withdraw; where the assessment is automated, a person can be asked for. FIN-LND-01, FIN-LND-03, FIN-LND-05, FIN-WDR-01 | Official: https://eur-lex.europa.eu/EN/legal-content/summary/consumer-credit-agreements-2023.html |
+| EU | Withdrawal function for distance contracts, financial services included (Directive 2023/2673), since 19 June 2026 | FIN-WDR-01 | Secondary: https://www.hoganlovells.com/en/publications/eu-consumer-protection-law-update-new-mandatory-withdrawal-button-what-online-traders-need-to-know |
+| UK | Reimbursement of authorised push payment scams: up to £85,000 per claim, an excess of up to £100, for consumers, microbusinesses and charities, payments inside the UK | Reporting starts from the payment; the route says what is covered, what is asked and when an answer comes. FIN-DSP-01 | Official: https://www.psr.org.uk/information-for-consumers/app-scams-reimbursement-dashboard/ |
+| UK | Pay-later (deferred payment credit) is regulated since 15 July 2026 | Key information and the effect of a missed payment before the agreement; free debt advice named before enforcement; affordability checked for small sums too. FIN-LND-03, FIN-LND-04 | Official: https://www.fca.org.uk/firms/regulating-buy-now-pay-later · Secondary: https://www.freshfields.com/en/our-thinking/blogs/risk-and-compliance/uk-bnpl-regime-fca-publishes-final-rules-102mkqc |
+| UK | Promotions of crypto-assets | Risk warning on its own page with a clear way to leave; the cooling-off time shown neutrally, then an open choice to go on or leave; the knowledge questions do not steer and repeated tries are limited. FIN-INV-01 | Official: https://www.fca.org.uk/publications/good-and-poor-practice/assessing-compliance-back-end-cryptoasset-financial-promotions-rules |
+| UK | Consumer Duty and customers in vulnerable circumstances | Needs are recorded once and shared, so that nobody has to repeat them; telling is easy and its use is explained. FIN-VUL-01 | Official: https://www.fca.org.uk/publications/good-and-poor-practice/delivering-vulnerable-customers |
+| US | Regulation E, error resolution (12 CFR 1005.11): notice within 60 days of the statement; decision in 10 business days, or up to 45 days with a provisional credit in the first 10; longer for new accounts, card payments in shops and foreign transfers | The dispute flow shows which date applies, whether money was credited for the time being, and that it can be taken back. FIN-DSP-01 | Text of the rule: https://www.law.cornell.edu/cfr/text/12/1005.11 |
+| US | Open banking rule (section 1033): enforcement stopped by a court and the rule under reconsideration when last checked in June 2026 | Do not design to its dates. Clear consent and easy withdrawal stay good practice. FIN-OB-01 | Secondary: https://www.openbankingtracker.com/guides/section-1033-status |
+| India | Authentication of digital payments, since 1 April 2026: two different factors, one of them created for this payment (not where the card is present); exemptions exist | Design the second factor and its failure, not only the one-time code. ACT-03, PLAT-05 | Official: https://rbi.org.in/scripts/NotificationUser.aspx?Id=12898&Mode=0 |
+| India | Digital lending directions 2025 | Key fact statement; all matching offers with lender, amount, term, yearly rate, instalment and penalties, and the lenders that did not match; at least one day to step back; no access to contacts, files or call logs; no automatic rise of the limit; the complaints officer named in the app. FIN-LND-01 to FIN-LND-04 | Official: https://rbi.org.in/scripts/NotificationUser.aspx?Id=12848&Mode=0 |
+| Singapore | Shared Responsibility Framework for phishing, since 16 December 2024 | At least 12 hours of waiting after a new device or token before high-risk actions; alerts in real time; a channel open day and night to report and to block the account oneself. FIN-SEC-05, FIN-SEC-07 | Official: https://www.mas.gov.sg/news/media-releases/2024/mas-and-imda-announce-implementation-of-shared-responsibility-framework-from-16-december-2024 · Secondary, on the duties: https://www.dbs.com.sg/personal/support/general-shared-responsibility-framework.html |
+| Vietnam | Circular 50/2024/TT-NHNN, changed by 77/2025/TT-NHNN, since 1 March 2026 | The app stops on a rooted or unlocked phone, under a debugger or when it was altered, and tells the customer why. FIN-SEC-05 | Secondary: https://luatvietnam.vn/linh-vuc-khac/diem-moi-thong-tu-77-2025-tt-nhnn-ve-bao-mat-online-banking-883-106480-article.html |
+| Vietnam | Decision 2345/QD-NHNN, since 1 July 2024 | A biometric check above VND 10 million for one transfer or VND 20 million in a day, so a small transfer can need it too: say why. Design the failed face scan and the way without it. ACT-03 | Secondary: https://tapchicongthuong.vn/chinh-thuc-tu-1-7-2024--chuyen-tien-tren-10-trieu-dong-phai-xac-thuc-bang-khuon-mat--van-tay-122879.htm |
+| Vietnam | Personal Data Protection Law 91/2025/QH15, since 1 January 2026 | Consent for credit scoring; notice when account data leaks | Text: https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Law-91-2025-QH15-Personal-Data-Protection-665440.aspx |
+| UAE | The central bank had banks move away from codes by text message and e-mail by 31 March 2026 | Approval in the app; design the lost phone and roaming. PLAT-05 | Press: https://gulfnews.com/amp/story/living-in-uae%2Fbanking%2Fuae-banking-explained-how-online-payment-verification-works-without-sms-otps-1.500677143 |
+| Saudi Arabia | Consumer protection principles of the central bank | Complaints in the app with a reference number; reasons for a refusal; 30 days' notice of changes; a line open day and night for lost cards and fraud. FIN-DSP-01, FIN-LND-02 | Official: https://rulebook.sama.gov.sa/en/node/1989 |
+| China | Policy of 15 March 2026: all costs of a loan disclosed to the borrower, by 1 August 2026 | One figure for the whole cost, not interest here and service fees there. FIN-LND-01 | Press: https://www.caixinglobal.com/2026-04-01/china-tightens-grip-on-consumer-lending-platforms-to-force-down-interest-rates-102430039.html |
+| All | WCAG 2.2, 3.3.8 accessible authentication | Copying a code by hand does not pass as the only way. Paste and autofill work, also where the code has six separate boxes. PLAT-05 | Official: https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication-minimum.html |
+
+## Named only: look up before use
+- US: Regulation Z / TILA, UDAAP, GLBA, ECOA (notices of refusal), state money transmitter rules, ADA.
+- EU: MiCA, DORA, the anti-money-laundering package, GDPR, the European Accessibility Act (consumer banking in scope). UK: Payment Services Regulations 2017.
+- China: central bank rules for non-bank payment, real-name rules, PIPL; the rules on online marketing of financial products released in April 2026. India: NPCI rules for UPI, KYC direction, tokenisation, DPDP Act (most duties from May 2027).
+- Gulf: open banking frameworks of each state.
+- Everywhere: PCI DSS for card data; OWASP MASVS for mobile security; what may be said to a customer whose money is held for a money-laundering check.
+
+## Not checked, ask the specialist
+Insurance conduct rules, securities rules outside the UK, tax reporting, deposit protection wording, and every market not named here.
 
 ---
 
@@ -103,6 +148,26 @@ Additions for financial products (retail banking, payments, wallets, cards, lend
 | V10 Language & region | Change of country of residence; a currency not supported; a market where the product is not licensed |
 | V13 Safety & security | Wrong PIN repeatedly; SIM swap; new device; suspected account takeover; the user is being coached by a scammer on a call; sanctions or fraud hold; chargeback |
 | V14 Money | Insufficient funds; limit reached; partial success of a batch; returned payment; refund to a closed card; fee changes between quote and execution |
+
+## Hard cases
+Walk these through when the product has the function. A case is solved when the last column has an answer on the screen.
+
+| Case | Why it is hard | What the design must answer |
+|---|---|---|
+| Outcome unknown after "Send" | Neither app nor bank can say yet whether money moved; the user wants to try again | Where the state will appear and by when; do not pay twice; what to show the shop at the till |
+| Payee check: close match or not available | The payee may be right (maiden name, trading name) or a fraud | What was compared, what to ask the payee, and by which channel, not through the message that brought the account number |
+| The user is coached by a scammer on the phone | The user answers every question as told and trusts the caller more than the app | Buttons to stop, save or call the bank; a sentence naming the trick; no question whose "right" answer the scammer can dictate |
+| New phone abroad | Waiting period, no text messages in roaming, card as the only other way | What works at once, what waits until when, how to reach a person |
+| Limit raised for a purchase today | The rise takes effect later | The time before the request, another way to pay, no surprise at the till |
+| Account frozen before salary or rent | The reason may not be told; the bills go on | What still works, which payments will fail, whom to call; support sees the same wording |
+| One holder leaves or dies | Shared money, cards and standing orders; the other holder still needs access | What each may do from which day, which papers, what happens to cards and subscriptions |
+| Goods bought in instalments are partly returned | Shop and lender know different sums | New plan with each date, which instalment falls away, what is due until the shop confirms |
+| Refund and dispute at the same time | The money comes twice and one part is taken back | Which one counts, that a credit is for the time being, the date of the decision |
+| Face, fingerprint or document scan fails for good | Age, disability, injury, a changed face, no chip in the document | Another way of the same standing, not a dead end after three tries |
+| Exchange rate expires during approval by a second person | The maker saw another sum than the approver | Which rate counts, who must confirm again |
+
+## Pairs that are often forgotten
+Send and get back · freeze and unfreeze · add a payee and remove one · give access and take it away · raise a limit and lower it · open and close · accept credit and withdraw · payment alert and "this was not me".
 
 ---
 
@@ -144,7 +209,17 @@ Additions for financial products (retail banking, payments, wallets, cards, lend
 Additions for financial products (retail banking, payments, wallets, cards, lending, investing, insurance). Apply them on top of the skill; where the two differ, the stricter one applies. Codes not in the skill's own table are defined here. Laws and standards are starting points for searching and risks for legal to confirm, never findings of violation.
 
 ## Targets
-Incumbent banks' apps, digital-only banks, wallets and super-apps, payment schemes' own apps, brokers and robo-advisers, lenders and BNPL providers. Take leaders from each target market: payment habits differ sharply (cards and ACH in the US, instant account-to-account and wallets in the EU and UK, UPI in India, QR wallets in China, cash-on-delivery and wallets in the Gulf).
+Incumbent banks' apps, digital-only banks, wallets and super-apps, payment schemes' own apps, brokers and robo-advisers, lenders and BNPL providers. Take leaders from each target market: payment habits differ sharply (cards and ACH in the US, instant account-to-account and wallets in the EU and UK, UPI in India, QR wallets in China, instant transfers by QR in Vietnam, cash-on-delivery and wallets in the Gulf).
+
+## What published research supports
+Use these as reasons to look, not as rules, and say how far they reach.
+
+| Finding | Reach | Source |
+|---|---|---|
+| Against scams, ways to act beat words: buttons to cancel, save for later or call the bank cut fraudulent payments by 12 points (22% in the control group), with a risk-based warning by 18. Warning text alone gave 4 and wore off. The price: 7 to 20 points fewer genuine payments were completed. FIN-PAY-10 | 8,958 UK adults in a mock bank app, no real money | https://www.nottingham.ac.uk/cedex/documents/papers/cedex-discussion-paper-2023-08.pdf |
+| Push notifications raised the number of trades by 11%, points and a prize draw by 12%, and moved money to riskier investments; more so for people with low financial knowledge, women and ages 18 to 34. Flashing prices and leader boards had no significant effect. FIN-INV-04 | Over 9,000 people in a simulated trading app, UK regulator | https://www.fca.org.uk/publication/research-notes/research-note-digital-engagement-practices-trading-apps-experiment.pdf |
+| Only 4 in 10 customers in vulnerable circumstances had told a firm: silence is no proof that nobody needs help. FIN-VUL-01 | UK | https://www.fca.org.uk/publications/good-and-poor-practice/delivering-vulnerable-customers |
+| Partners use payment references, joint products and shared logins to control and threaten. FIN-JNT-02 | Design work with 12 people (6 survivors, 6 bank staff), UK: ideas, not proof of effect | https://openaccess.city.ac.uk/id/eprint/36260/1/Designing%20Out%20Economic%20Abuse%20Report%202025.pdf |
 
 ## Sources
 Store listings and release notes, help centres, fee schedules and terms, regulator registers, public complaints data where a regulator publishes it, pattern libraries, walkthrough videos. Most flows sit behind sign-up and identity checks: say which screens could not be seen.
@@ -155,16 +230,8 @@ Onboarding and identity verification (steps, time, documents); authentication an
 ## Technical constraints
 Payment scheme rules and cut-off times; core banking latency; open banking APIs and consent; tokenisation; device binding; fraud scoring; offline behaviour.
 
-## Law and standards by market (starting points; legal to confirm)
-- EU: PSD2 and strong customer authentication (SCA) apply today. PSD3 and the Payment Services Regulation were adopted by the European Parliament on 15 December 2026 and apply after a transition of about 21 months from entry into force; check which regime governs the release date. Also: Instant Payments Regulation (payee name check), MiCA for crypto-assets, DORA, the Consumer Credit Directive, the AML package, GDPR, the European Accessibility Act (consumer banking services are in scope), and the online withdrawal function for distance contracts including financial services (Directive (EU) 2023/2673, applying since 19 June 2026).
-- UK: FCA Consumer Duty, Payment Services Regulations 2017, APP fraud reimbursement rules, Confirmation of Payee.
-- US: Regulation E (electronic transfers and error resolution), Regulation Z / TILA (credit disclosures), UDAAP, GLBA (privacy), ECOA (adverse action notices), state money transmitter rules, ADA for accessibility.
-- India: RBI rules on digital lending, tokenisation and additional factor authentication; NPCI rules for UPI; KYC master direction; DPDP Act.
-- China: PBOC rules for non-bank payment institutions, real-name requirements, PIPL.
-- Gulf: the central bank of each state (for example SAMA, CBUAE) and its open banking and consumer protection frameworks.
-- Card data: PCI DSS. Security testing: OWASP MASVS for mobile.
-
-Sources checked December 2026 for the two dated items: https://finreg.aoshearman.com/european-parliament-adopts-payment-services-package · https://www.hoganlovells.com/en/publications/eu-consumer-protection-law-update-new-mandatory-withdrawal-button-what-online-traders-need-to-know
+## Law and standards by market
+`references/law-and-standards.md`: the rows for the target market only.
 
 ---
 
@@ -258,7 +325,7 @@ Retail banking, wallets, payments and transfers, cards, lending and buy-now-pay-
 | ACT-01 | A payment shows its real state: initiated, pending, completed, failed, returned, reversed. "Sent" is never shown as "received" | C |
 | ACT-03 | Step-up authentication before a new payee, a high-value transfer, a limit change or a device change | C |
 | FIN-PAY-01 | Before confirming: amount, currency, payee name, account identifier, all fees, exchange rate and expected arrival time on one screen | C |
-| FIN-PAY-02 | The payee's name is checked against the account where the scheme offers it, and a mismatch is explained before the user decides | C |
+| FIN-PAY-02 | The payee's name is checked against the account where the scheme offers it. Match, close match, no match and "could not be checked" each have their own message, and the last three are explained before the user decides | C |
 | FIN-PAY-03 | A scam warning that fits the payment purpose, shown at the moment of risk, not as a generic banner | M |
 | FIN-PAY-04 | Whether a payment can be cancelled or recalled is stated before sending; an irreversible payment says so | C |
 | FIN-PAY-05 | Scheduled and recurring payments: next date, end date, how to pause or cancel, what happens on insufficient funds | M |
@@ -266,6 +333,7 @@ Retail banking, wallets, payments and transfers, cards, lending and buy-now-pay-
 | FIN-PAY-07 | A payment cannot be sent twice by a double tap, a retry after a timeout, or going back to the confirmation screen. When the outcome is not known, the app says so, shows where the status will appear, and tells the user not to repeat the payment meanwhile | C |
 | FIN-PAY-08 | An international transfer shows both amounts (sent and received), the exchange rate and how long it is held, every fee including those other banks may take, and the expected arrival; a rate that expires during entry is refreshed in front of the user, not silently | C |
 | FIN-PAY-09 | A request for money, a payment link or a QR code shows who is asking and for what before the user pays, and a scanned code never starts a payment without a review step | C |
+| FIN-PAY-10 | A payment judged risky offers ways out as buttons next to "Continue": cancel, save for later, call the firm. A warning text alone is not enough. A payment judged normal is not slowed down | M |
 | FIN-BAL-01 | Available balance and booked balance are told apart; pending items are marked; the time of the last update is shown | M |
 | FIN-KYC-01 | Identity verification says which documents are accepted, why they are needed, how long review takes, and allows save and resume | M |
 | FIN-KYC-02 | A rejected or failed verification gives a reason the user can act on and a human route | M |
@@ -276,37 +344,36 @@ Retail banking, wallets, payments and transfers, cards, lending and buy-now-pay-
 | FIN-LND-02 | A decline gives the main reasons and what the user can do next, without blame | M |
 | FIN-LND-03 | Pay-later and instalment offers show every instalment with its date and amount, the total, late fees and the effect of a missed payment before acceptance; pay-later is never the pre-selected method, and paying early is possible without a penalty hidden in the flow | C |
 | FIN-LND-04 | A person who misses a payment or signals difficulty is shown the options (a payment plan, a pause, a contact route) in neutral wording, before any collections language | M |
+| FIN-LND-05 | Where a credit, limit or claim decision is automated, the person is told so and finds the way to a human who can look again | M |
 | FIN-INV-01 | Risk warnings and "capital at risk" statements appear at the point of decision, with past performance not presented as a forecast | C |
 | FIN-INV-02 | An order shows type, price or limit, fees, and estimated total; a market order states the price can move | C |
 | FIN-INV-03 | Transfers of crypto-assets and other payments that cannot be reversed name the network and check the address format, warn that a wrong address cannot be recovered, and show the network fee before sending | C |
+| FIN-INV-04 | Notifications, points, prize draws and celebrations do not reward trading more often or at higher risk | M |
 | FIN-INS-01 | Insurance: before purchase, a summary states what is covered, the main exclusions, the excess, the period and how to claim; cover that starts later or needs a waiting period says so | C |
 | FIN-INS-02 | A claim states what evidence is needed before starting, can be saved and resumed, shows its status and the expected time, and a refusal gives the reason and the route to challenge it | M |
 | FIN-SEC-01 | Session timeout with a warning; re-authentication keeps the user's place and unsent input | M |
 | FIN-SEC-02 | A list of signed-in devices with remote sign-out; alerts for a new device and a changed contact detail | M |
 | FIN-SEC-03 | Sensitive screens hide content in the app switcher and screenshots where the platform allows | m |
+| FIN-SEC-05 | When the app stops or limits itself (altered phone, new device, waiting period), it says why, until when, and how to reach the money and help meanwhile | C |
+| FIN-SEC-06 | Lowering a limit works at once; raising it is confirmed and says when it takes effect. The user learns of the delay when setting the limit, not when paying | M |
+| FIN-SEC-07 | A person who fears a takeover can block payments and access at any hour, also from another device; the screen says what stops, what still runs (standing orders, direct debits) and how to lift the block | C |
+| FIN-HOLD-01 | Held or frozen money: which sum, since when, what still works (salary, rent, cards), the next step and a contact. The wording is agreed with compliance, because some reasons may not be told | C |
 | FIN-OB-01 | Linking an account or sharing data with another provider states who receives it, which accounts and data, for how long, and how to stop; active connections are listed in one place with their expiry and a revoke action | C |
 | FIN-JNT-01 | Shared and business accounts show who can see and do what; a payment that needs a second approver shows its state to both people, with limits per role, and the activity list names who acted | M |
+| FIN-JNT-02 | Shared products are safe for a person under pressure from the other holder: abusive payment references can be hidden and reported, a new address or phone number is not shown to the other side, and there is a way to ask for help that leaves no visible trace | M |
 | FIN-CLS-01 | Closing an account states what happens to the balance, pending items, scheduled payments and statements, offers a data and statement export first, and confirms the closure in writing | M |
 | FIN-VUL-01 | There are findable routes for acting for someone else (power of attorney, bereavement) and for telling the firm about a circumstance that affects how it should communicate; they do not require signing in as the other person | M |
-| FIN-DSP-01 | Reporting fraud or disputing a transaction starts from the transaction itself and states the next steps and time frames | C |
+| FIN-DSP-01 | Reporting fraud or disputing a transaction starts from the transaction itself, gives a reference, and states the next steps and time frames, and whether a credit is final or for the time being | C |
 | FIN-FEE-01 | No fee, margin or exchange-rate mark-up appears for the first time after the user has committed | C |
 | NOTIF-02 | Transaction and security alerts cannot be switched off together with marketing | C |
 | FIN-NOTIF-01 | The text of a push notification never shows a full account number, a balance or a one-time code on the lock screen | C |
-| PLAT-05 | Authentication never relies on memorising or transcribing a code from another device with no alternative | M |
+| PLAT-05 | Authentication never relies on memorising or transcribing a code from another device with no alternative; code fields accept paste and autofill, split boxes included | M |
 
 ## Dark patterns to flag
 Pre-ticked add-ons (insurance, overdraft), urgency around credit offers, a cancel route that is harder than the sign-up, fees shown only in a tooltip.
 
-## Law and standards by market (starting points; legal to confirm)
-- EU: PSD2 and strong customer authentication (SCA) apply today. PSD3 and the Payment Services Regulation were adopted by the European Parliament on 15 December 2026 and apply after a transition of about 21 months from entry into force; check which regime governs the release date. Also: Instant Payments Regulation (payee name check), MiCA for crypto-assets, DORA, the Consumer Credit Directive, the AML package, GDPR, the European Accessibility Act (consumer banking services are in scope), and the online withdrawal function for distance contracts including financial services (Directive (EU) 2023/2673, applying since 19 June 2026).
-- UK: FCA Consumer Duty, Payment Services Regulations 2017, APP fraud reimbursement rules, Confirmation of Payee.
-- US: Regulation E (electronic transfers and error resolution), Regulation Z / TILA (credit disclosures), UDAAP, GLBA (privacy), ECOA (adverse action notices), state money transmitter rules, ADA for accessibility.
-- India: RBI rules on digital lending, tokenisation and additional factor authentication; NPCI rules for UPI; KYC master direction; DPDP Act.
-- China: PBOC rules for non-bank payment institutions, real-name requirements, PIPL.
-- Gulf: the central bank of each state (for example SAMA, CBUAE) and its open banking and consumer protection frameworks.
-- Card data: PCI DSS. Security testing: OWASP MASVS for mobile.
-
-Sources checked December 2026 for the two dated items: https://finreg.aoshearman.com/european-parliament-adopts-payment-services-package · https://www.hoganlovells.com/en/publications/eu-consumer-protection-law-update-new-mandatory-withdrawal-button-what-online-traders-need-to-know
+## Law and standards by market
+`references/law-and-standards.md`: the rows for the target market only.
 
 ---
 
@@ -576,16 +643,8 @@ Besides the general kinds: fees and rates, credit terms, risk warnings, consent 
 | Chargeback / dispute | Asking for a card payment to be reversed |
 | KYC / identity verification | Checking who you are, as the law requires |
 
-## Law and standards by market (starting points; legal to confirm)
-- EU: PSD2 and strong customer authentication (SCA) apply today. PSD3 and the Payment Services Regulation were adopted by the European Parliament on 15 December 2026 and apply after a transition of about 21 months from entry into force; check which regime governs the release date. Also: Instant Payments Regulation (payee name check), MiCA for crypto-assets, DORA, the Consumer Credit Directive, the AML package, GDPR, the European Accessibility Act (consumer banking services are in scope), and the online withdrawal function for distance contracts including financial services (Directive (EU) 2023/2673, applying since 19 June 2026).
-- UK: FCA Consumer Duty, Payment Services Regulations 2017, APP fraud reimbursement rules, Confirmation of Payee.
-- US: Regulation E (electronic transfers and error resolution), Regulation Z / TILA (credit disclosures), UDAAP, GLBA (privacy), ECOA (adverse action notices), state money transmitter rules, ADA for accessibility.
-- India: RBI rules on digital lending, tokenisation and additional factor authentication; NPCI rules for UPI; KYC master direction; DPDP Act.
-- China: PBOC rules for non-bank payment institutions, real-name requirements, PIPL.
-- Gulf: the central bank of each state (for example SAMA, CBUAE) and its open banking and consumer protection frameworks.
-- Card data: PCI DSS. Security testing: OWASP MASVS for mobile.
-
-Sources checked December 2026 for the two dated items: https://finreg.aoshearman.com/european-parliament-adopts-payment-services-package · https://www.hoganlovells.com/en/publications/eu-consumer-protection-law-update-new-mandatory-withdrawal-button-what-online-traders-need-to-know
+## Law and standards by market
+`references/law-and-standards.md`: the rows for the target market only.
 
 ---
 
@@ -617,16 +676,8 @@ Licence and markets; the required disclosures for each product page; which flows
 | PERF-02 | Rate tables, calculators and trading widgets stay responsive while data refreshes | M |
 | FIN-COOK-01 | The consent banner does not block access to the account area, and analytics do not run on authenticated pages without a lawful basis | M |
 
-## Law and standards by market (starting points; legal to confirm)
-- EU: PSD2 and strong customer authentication (SCA) apply today. PSD3 and the Payment Services Regulation were adopted by the European Parliament on 15 December 2026 and apply after a transition of about 21 months from entry into force; check which regime governs the release date. Also: Instant Payments Regulation (payee name check), MiCA for crypto-assets, DORA, the Consumer Credit Directive, the AML package, GDPR, the European Accessibility Act (consumer banking services are in scope), and the online withdrawal function for distance contracts including financial services (Directive (EU) 2023/2673, applying since 19 June 2026).
-- UK: FCA Consumer Duty, Payment Services Regulations 2017, APP fraud reimbursement rules, Confirmation of Payee.
-- US: Regulation E (electronic transfers and error resolution), Regulation Z / TILA (credit disclosures), UDAAP, GLBA (privacy), ECOA (adverse action notices), state money transmitter rules, ADA for accessibility.
-- India: RBI rules on digital lending, tokenisation and additional factor authentication; NPCI rules for UPI; KYC master direction; DPDP Act.
-- China: PBOC rules for non-bank payment institutions, real-name requirements, PIPL.
-- Gulf: the central bank of each state (for example SAMA, CBUAE) and its open banking and consumer protection frameworks.
-- Card data: PCI DSS. Security testing: OWASP MASVS for mobile.
-
-Sources checked December 2026 for the two dated items: https://finreg.aoshearman.com/european-parliament-adopts-payment-services-package · https://www.hoganlovells.com/en/publications/eu-consumer-protection-law-update-new-mandatory-withdrawal-button-what-online-traders-need-to-know
+## Law and standards by market
+`references/law-and-standards.md`: the rows for the target market only.
 
 ---
 

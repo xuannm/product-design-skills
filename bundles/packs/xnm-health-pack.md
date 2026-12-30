@@ -8,12 +8,13 @@
 
 # Health pack
 
-The general skills of this library are written for any industry. This pack holds what health adds to them: health products (patient apps and portals, telehealth, records, medication and condition management, wellness, clinician tools). It is not a skill to run on its own. Scope is global: where law differs by market, the files name the regulators and laws of the US, EU, UK, China, India and the Gulf as starting points.
+The general skills of this library are written for any industry. This pack holds what health adds to them: health products (patient apps and portals, telehealth, records, medication and condition management, wellness, clinician tools). It is not a skill to run on its own. Scope is global: where law differs by market, the files name the regulators and laws of the US, EU, UK, China, India, Vietnam and the Gulf as starting points.
 
 ## How to use it
 1. Run the general skill the task calls for.
 2. Open the file in this pack named after that skill (table below); if there is none, open `references/domain-brief.md` and apply it on top of the skill: extra inputs to ask for, extra checks and codes, vocabulary, law. Where the skill and the pack differ, the stricter one applies. Codes: a bare skill code in a pack file (`ACT-01`) is that same check in this field's wording, and replaces the skill's wording and level. A code with this pack's tag (`HLTH-PAY-01`) is the pack's own check and adds to the skill. Report each problem once. When two packs, or a pack and the skill, describe the same problem under different codes, report it once, cite every code, and keep the strictest level.
-3. In the report, state that the health pack was applied.
+3. Markets and law: `references/law-and-standards.md`. Published research behind the checks: `references/xnm-design-benchmark-research.md`. Open them only when the task touches them.
+4. In the report, state that the health pack was applied.
 
 Legal points are risks for legal and compliance to confirm. Look up every law, date and threshold in the current source for the target market before it goes into a report.
 
@@ -66,14 +67,14 @@ Health data is a special category almost everywhere: conditions, medication, res
 Ethics review may be required before research with patients; check first. Informed consent, the right to stop, and a plan for distress are mandatory. Never ask for real records on a recording; never give or imply medical advice in a session. Recruit through appropriate channels, and include carers and people with low literacy.
 
 ## Law and regulation (risks to confirm, never findings)
-Health-data protection law, rules on software that counts as a medical device, clinical safety processes, advertising rules for health claims, accessibility duties of health providers. All differ by market and are for the regulatory and clinical owners to confirm.
+Health-data protection, software that counts as a medical device, clinical safety processes, health claims, accessibility duties of providers. The rows by market, with dates and sources: `references/law-and-standards.md`.
 
 ## Vocabulary
 Patient or person receiving care, carer, clinician, dose, reference range, triage, appointment, prescription, consent, record.
 
 ## Applying it by type of work
 - Research: separate what people say they do from what they do with treatment; diary methods suit long-term conditions.
-- Strategy and prioritisation: clinical safety items are never traded against convenience; a clinical owner signs off.
+- Strategy and prioritisation: clinical safety items are never traded against convenience; a clinical owner signs off. An AI feature is judged by what people do with it, not by how the model scores alone.
 - Design and IA: plain language, one decision at a time, units and dates always shown, an urgent-help route always reachable.
 - Experiments and persuasion: never test a variant that changes clinical content or nudges a health decision without clinical and ethical approval.
 
@@ -82,6 +83,42 @@ Clinical safety review, medical-device classification, health-data protection, r
 
 ## In the report
 Say that the health pack was applied through its domain brief and that the pack has no checks specific to the skill that was run.
+
+---
+
+## File: `references/law-and-standards.md`
+
+# Law and standards for health products
+
+Starting points for searching. Every row is a risk for the regulatory, privacy and clinical safety owners to confirm, never a finding of violation. Read only the rows for the target market. State of 30 December 2026.
+
+"Official" means a page of the regulator or lawmaker was read. "Secondary" means a law firm, a journal or the press: confirm it in the text of the law first.
+
+**First question for every product:** is the software a medical device in the target market? If it diagnoses, treats, monitors or drives clinical decisions it may be, and then the device rules govern design, usability evidence and every later change. The stated purpose and what the function really does decide, not the word "wellness" in the store listing.
+
+## What touches the interface
+| Market | Rule and state | What it means for the design | Source |
+|---|---|---|---|
+| EU | AI Act after the change of July 2026: people are told they deal with an AI since 2 August 2026; duties for AI inside medical devices from 2 August 2028 | The label is due now. HLTH-AI-01 | Secondary: https://www.cosmhq.com/resources-posts/eu-ai-act-digital-omnibus-new-timeline-medical-devices |
+| EU | European Health Data Space, Regulation (EU) 2025/327, applies in stages: implementing acts by March 2027, patient summaries and prescriptions March 2029, images, laboratory results and discharge reports March 2031 | People can read their data at once and free of charge, add to it, ask for corrections, restrict which professionals see it, see who looked, and opt out of further use. When a person hides something, decide with the clinical safety owner what the clinician is told. HLTH-PHI-02, HLTH-PHI-05 | Official: https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space-regulation-ehds_en |
+| US | FDA guidance of January 2026 on decision support and general wellness | The exemption for decision support is about tools for clinicians; functions for patients are judged by other device policies. A wellness product may suggest seeing a professional, without naming a disease, calling a value abnormal or advising treatment. Alert texts and colours can turn a wellness function into a device: show them to the regulatory owner. HLTH-SAFE-02 | Secondary: https://www.dlapiper.com/en/insights/publications/2026/01/fda-updates-its-clinical-decision-support-and-general-wellness-guidances-key-points |
+| US | FDA safety notice of February 2025 on phone alerts of diabetes devices | Alerts were missed through phone settings, focus modes, headphones and system updates. HLTH-DEV-02 | Official: https://www.fda.gov/medical-devices/safety-communications/fda-alerts-patients-regularly-check-diabetes-related-smartphone-device-alert-settings-especially |
+| US | Section 504 rule of HHS: WCAG 2.1 AA for web and apps of recipients of HHS funding, by 11 May 2027 (15 or more employees) and 10 May 2028 (smaller) | HLTH-A11Y-12 | Official: https://www.federalregister.gov/documents/2026/05/11/2026-09266/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web |
+| US | Information blocking (21st Century Cures Act): changes proposed in 2026 stayed open when a first part became final in October 2026 | Delaying results on purpose needs a legal ground. Look up the present exceptions before designing a hold. HLTH-RES-01, HLTH-RES-03 | Official: https://www.hhs.gov/press-room/hhs-finalizes-hti-5-deregulatory-rule.html |
+| UK | NHS clinical risk standards DCB0129 (maker) and DCB0160 (user organisation): under review, consultation closed 11 September 2026, result not seen | Ask for the hazard log and link findings to it | Official: https://www.engage.england.nhs.uk/patient-safety/national-review-of-clinical-risk-management-standa/ |
+| UK | MHRA guidance on digital mental health technology, updated 29 July 2026 | Purpose and function together decide whether it is a device. HLTH-SAFE-02, HLTH-BEH-02 | Official: https://www.gov.uk/government/publications/digital-mental-health-technology-qualification-and-classification |
+| Vietnam | Law on Medical Examination and Treatment 15/2023/QH15 | People may read and copy their record and ask for a summary; an electronic record counts like a paper one; care at a distance is defined in the law. HLTH-PHI-02, HLTH-TELE-01 | Official text: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/214-vbhn-vpqh.signed.pdf |
+| Vietnam | Personal Data Protection Law 91/2025/QH15, since 1 January 2026 | Consent for health data; passing it to an insurer or another provider needs the person's written request; from the age of 7 the child agrees together with the representative. HLTH-PHI-01, HLTH-PHI-04 | Secondary: https://luatvietan.vn/bao-ve-du-lieu-benh-nhan-tai-phong-kham-va-co-so-y-te.html |
+| India | DPDP Act: most duties from May 2027; exceptions exist for care of children | Consent in plain words, as easy to withdraw as to give. HLTH-PHI-01 | Secondary: https://www.mondaq.com/india/data-protection/1708434/operationalising-indias-data-protection-regime-analysing-the-newly-notified-dpdp-rules-2025 |
+
+## Named only: look up before use
+- US: HIPAA and HITECH for covered entities and their associates; the FTC Health Breach Notification Rule and state laws (for example Washington's My Health My Data Act) for consumer apps outside HIPAA; ADA; COPPA.
+- EU: GDPR, Article 9; Medical Device Regulation (EU) 2017/745, with a revision under negotiation; European Accessibility Act; ePrivacy. UK: UK GDPR; MHRA rules for software; the NHS service manual.
+- China: PIPL; rules on internet diagnosis and treatment and on medical data. India: Ayushman Bharat Digital Mission standards; Telemedicine Practice Guidelines. Gulf: health data and telehealth rules of each state.
+- Standards: IEC 62366-1 (usability engineering), ISO 14971 (risk management), IEC 62304 (software life cycle), HL7 FHIR, WCAG.
+
+## Not checked, ask the specialist
+Age of consent and what a parent may see (differs by country, state and kind of care), licences for care across borders, advertising of medicines, electronic prescriptions, and every market not named here.
 
 ---
 
@@ -104,6 +141,27 @@ Additions for health products (patient apps and portals, telehealth, records, me
 | V12 Input | Tremor, pain, one hand, gloves; voice input in a shared room |
 | V13 Safety & security | User reports chest pain, self-harm or abuse in a free-text field; someone else has the user's phone; coerced access; lost device with records cached |
 | V14 Care | No slots available; referral rejected; medicine out of stock; cost not covered; test not done; follow-up never booked |
+
+## Hard cases
+Walk these through when the product has the function. What the person is told about health in each case comes from the clinical owner; the design makes sure that there is an answer.
+
+| Case | Why it is hard | What the design must answer |
+|---|---|---|
+| A serious result arrives on Friday night | The person sees it alone, the clinic is closed | Was a choice offered beforehand; has anybody reviewed it; whom to reach now, and when somebody will call |
+| A value just outside the range | Red and "abnormal" cause alarm; "fine" may be wrong | Distance from the range, the last values, a next step approved by a clinician, not only a colour |
+| A result is corrected later | The person has already acted on the first one | What changed, since when, who has been told; the old value stays visible as replaced |
+| The alarm did not sound | Focus mode, headphones, an update, an empty battery; person and carer each believe the other knows | Who is told next, how a lost connection differs from "all is well" |
+| Two clinicians changed one medicine | List, pharmacy and reminder say different things | Which entry counts, since when, whom to ask before the next dose |
+| Unit differs from the device or the country | mg/dL and mmol/L look plausible in the wrong field | Unit beside every value, a question about the implausible one, no silent conversion |
+| A child reaches the age of consent | Parents lose sight of bookings; earlier entries may be private | What changes on which day for each, what moves over, what stays hidden |
+| The carer is the one to be afraid of | Shared phone, shared password, messages read by another | Quiet ways to limit access, neutral notices, a safe contact |
+| Free text says "I do not want to live" | The form is read on Monday | What appears at once, which number for this place, who reads it and when, and that this is said before writing |
+| Two people with the same name or birth date | A search result looks right | A second feature to tell them apart, again before an order or a message |
+| The AI answers with confidence, in another language or for another country | Wrong number, medicine unknown here | Place asked for, limits stated, a person reachable |
+| A person dies | Reminders and invitations go on to the family | One place to report it, what stops at once, who may still see the record |
+
+## Pairs that are often forgotten
+Start and stop a medicine · give access and withdraw it · book and cancel · consent and withdraw · result and correction · alarm and all-clear · referral sent and referral refused · connect a device and replace it.
 
 ---
 
@@ -148,6 +206,20 @@ Additions for health products (patient apps and portals, telehealth, records, me
 ## Targets
 National or regional patient portals; the patient apps of large provider groups; telehealth services; pharmacy apps; condition-management apps with regulatory clearance; leading wellness apps for interaction patterns. Health systems differ by country (single payer, insurance-based, out-of-pocket), so compare within a market before comparing across.
 
+## What published research supports
+Use these as reasons to look, not as rules, and say how far they reach.
+
+| Finding | Reach | Source |
+|---|---|---|
+| 95.7% wanted to see their results at once, even before the clinician. More worry was reported by 16.5% of those with an abnormal result, 5.0% with a normal one: offer choice and context, not a general delay. HLTH-RES-03 | 8,139 portal users at four US centres; 18.8% answered | https://pmc.ncbi.nlm.nih.gov/articles/PMC10028486/ |
+| A second mark on the scale, "many doctors are not concerned until here", lowered the wish for urgent care for values just outside the range (35% against 48 to 58% for a liver value), but not for every test. HLTH-RES-02 | 1,618 US adults, invented results. The mark needs a clinical owner | https://www.jmir.org/2018/3/e98/ |
+| A language model alone named the condition in 94.9% of cases; people using it did so in fewer than 34.5%, no better than those without it. Test the person with the AI, never the model alone. HLTH-AI-01 | 1,298 UK adults, invented cases | https://pmc.ncbi.nlm.nih.gov/articles/PMC12920132/ |
+| Symptom checkers put the right diagnosis first in 19 to 38% and gave the right urgency in 49 to 90%. HLTH-INFO-02 | Review of 10 studies, 2022 | https://pmc.ncbi.nlm.nih.gov/articles/PMC9385087 |
+| Of 46 insulin calculators, 91% did not check the input, 59% calculated with values missing, 67% could give a wrong dose. HLTH-SAFE-08 | App stores in 2015; the apps have changed, the errors to look for have not | https://pmc.ncbi.nlm.nih.gov/articles/PMC4433091 |
+| 68% of hospitals offered a carer's account for adults, but in 45% of those asked, staff advised sharing the password; 19% let the patient limit what the carer sees. HLTH-PHI-05 | 102 US hospitals, 2018 | https://pmc.ncbi.nlm.nih.gov/articles/PMC7199170 |
+| Orders for the wrong patient were fewer where the record showed a photo: 133 against 186 per 100,000. HLTH-SAFE-05 | 2.56 million orders in one US emergency setting; a link, not proof of cause | https://pmc.ncbi.nlm.nih.gov/articles/PMC7658731 |
+| 98.6% of US hospital home pages sent data to third parties. HLTH-TRK-01 | About 3,750 home pages, 2021 | https://www.healthcaredive.com/news/study-finds-ubiquitous-third-party-tracking-on-hospital-websites-comprom/646744/ |
+
 ## Sources
 Store listings and release notes; public help pages; regulator databases of cleared or certified digital health products; published usability and clinical evaluation papers; national design systems for health services (for example the NHS service manual); pattern libraries. Most screens sit behind patient identity: say what could not be seen, and never use real patient accounts to capture screens.
 
@@ -157,17 +229,8 @@ Identity proofing and sign-in; proxy and carer access; booking and rebooking; pr
 ## Technical constraints
 Integration with the record system and its data model (FHIR resources, coding systems); identity services; latency of results; device and sensor accuracy; offline use in clinics; audit logging; medical device change control if applicable.
 
-## Law and standards by market (starting points; legal, privacy and clinical safety to confirm)
-- First question for every product: is the software a medical device in the target market? If it diagnoses, treats, monitors or drives clinical decisions it may be, and then the device rules below govern design, usability evidence and change control.
-- US: HIPAA and HITECH for covered entities and their business associates; the FTC Health Breach Notification Rule and state laws (for example Washington's My Health My Data Act) for consumer health apps outside HIPAA; 21st Century Cures Act rules on patient access and information blocking; FDA policy on software as a medical device and clinical decision support; Section 504 rule of HHS, which sets WCAG 2.1 AA for web and mobile apps of recipients of HHS funding, with compliance dates extended in May 2026 to 11 May 2027 (15 or more employees) and 10 May 2028 (smaller recipients); ADA; COPPA for children.
-- EU: GDPR, with health data as a special category (Article 9); Medical Device Regulation (EU) 2017/745 for software that qualifies; the AI Act for AI in medical devices; the European Health Data Space Regulation (EU) 2025/327, in force since March 2025 and applying in stages from 26 March 2027; European Accessibility Act; ePrivacy.
-- UK: UK GDPR; NHS clinical safety standards DCB0129 and DCB0160; MHRA rules for software as a medical device; the NHS service manual for patient-facing services.
-- India: DPDP Act; Ayushman Bharat Digital Mission standards; Telemedicine Practice Guidelines.
-- China: PIPL; rules on internet diagnosis and treatment and on medical data.
-- Gulf: each state's health data and telehealth rules (for example the UAE health data law, the Saudi PDPL).
-- Standards: IEC 62366-1 (usability engineering for medical devices), ISO 14971 (risk management), IEC 62304 (software life cycle), HL7 FHIR for data exchange, WCAG.
-
-Sources checked December 2026 for the two dated items: https://www.federalregister.gov/documents/2026/05/11/2026-09266/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web · https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space-regulation-ehds_en
+## Law and standards by market
+`references/law-and-standards.md`: the rows for the target market only.
 
 ---
 
@@ -268,11 +331,16 @@ Patient apps (booking, records, results, prescriptions, telehealth), condition a
 | HLTH-SAFE-05 | The patient whose data is shown is identified on every screen in a multi-profile or carer account | C |
 | HLTH-SAFE-06 | Decimal values are written so they cannot be misread: a leading zero before a decimal point, no trailing zero, the unit written out where an abbreviation is easily confused (micrograms, units), and a different unit system (mmol/L and mg/dL) never mixed on one screen | C |
 | HLTH-SAFE-07 | Free-text allergies, conditions and medicines entered by the user are shown back for confirmation, and the product never silently maps them to a coded term the user did not choose | M |
+| HLTH-SAFE-08 | A calculator that leads to a dose or a risk does not calculate with a missing or impossible value, shows the inputs it used beside the result, and names the formula and its source | C |
+| HLTH-SAFE-09 | Emergency numbers and crisis lines fit the place where the person is now, not the language of the app; if the place is not known, the product says so and lets the person choose | C |
 | HLTH-MED-01 | Medication shows name, strength, form, dose, route, frequency and duration as separate, unabbreviated items | C |
 | HLTH-MED-02 | Reminders say what happens to a missed dose only if a clinician-approved rule exists; otherwise they refer to the prescriber | C |
+| HLTH-MED-03 | A changed medicine or dose shows what changed, since when and who changed it; the old entry is marked as stopped, and its reminders end | C |
 | HLTH-RES-01 | A test result has plain-language context and a next step, and the product follows the organisation's policy on releasing sensitive results | M |
 | HLTH-RES-02 | A result shows its reference range and whether the range fits the person (age, sex, pregnancy) where the source system provides that; a trend chart marks the range, uses a consistent scale and does not join points across a change of method or unit | M |
+| HLTH-RES-03 | Where results can arrive before a clinician has seen them, the person chooses beforehand whether and when to be told, sees whether somebody has reviewed the result, and finds whom to ask; a corrected result says that it replaces an earlier one and what changed | M |
 | HLTH-DEV-01 | Readings from a connected device show the time of the reading, the device it came from and whether it was measured or typed in; a gap in data, a failed sync and a low sensor battery are shown as such, never as a normal value | C |
+| HLTH-DEV-02 | Where a missed alert can do harm, the app checks the phone's settings (notifications, focus mode, volume, headphones, battery saving), offers a test alarm, and warns in plain words when alerts will not come through, again after a system update | C |
 | HLTH-APPT-01 | Booking shows location or video, clinician, duration, cost or coverage, and how to cancel or rebook; reminders work without opening the app | M |
 | HLTH-APPT-02 | Preparation that affects safety or the validity of a test (fasting, stopping a medicine, bringing someone) is part of the confirmation and the reminder, not a link to a document | M |
 | HLTH-OFF-01 | What a person may need with no connection is available offline once loaded: the medication list, the care or emergency plan, appointment details and the clinic contact | M |
@@ -281,6 +349,7 @@ Patient apps (booking, records, results, prescriptions, telehealth), condition a
 | HLTH-PHI-02 | The user can see, download and correct their record, and see who accessed it where the system records that | M |
 | HLTH-PHI-03 | Notifications and lock-screen text never reveal a condition, medication or clinic name by default | C |
 | HLTH-PHI-04 | Shared-device and carer access: quick lock, timeout, delegated access with scope and revocation | M |
+| HLTH-PHI-05 | A carer has an own access, never the patient's password. The patient, where able, chooses what the carer sees; sensitive areas can be left out; the change at the age of consent is announced to both before it happens | C |
 | HLTH-ACC-01 | Text scaling, contrast, screen reader labels and large targets are treated as core: users include older, ill, stressed and low-vision people | C |
 | HLTH-ACC-02 | Reading level suits the general public; medical terms are explained on first use | M |
 | HLTH-BEH-01 | Tracking and goal features avoid harmful comparison, shaming and streak pressure, above all for weight, eating, mood and reproductive health | M |
@@ -288,17 +357,8 @@ Patient apps (booking, records, results, prescriptions, telehealth), condition a
 | HLTH-AI-01 | Output generated by AI is labelled, states its limits, cites its basis where possible and routes to a clinician for anything clinical | C |
 | CONS-01 | Units, reference ranges and terminology match the clinician-facing system that holds the record | M |
 
-## Law and standards by market (starting points; legal, privacy and clinical safety to confirm)
-- First question for every product: is the software a medical device in the target market? If it diagnoses, treats, monitors or drives clinical decisions it may be, and then the device rules below govern design, usability evidence and change control.
-- US: HIPAA and HITECH for covered entities and their business associates; the FTC Health Breach Notification Rule and state laws (for example Washington's My Health My Data Act) for consumer health apps outside HIPAA; 21st Century Cures Act rules on patient access and information blocking; FDA policy on software as a medical device and clinical decision support; Section 504 rule of HHS, which sets WCAG 2.1 AA for web and mobile apps of recipients of HHS funding, with compliance dates extended in May 2026 to 11 May 2027 (15 or more employees) and 10 May 2028 (smaller recipients); ADA; COPPA for children.
-- EU: GDPR, with health data as a special category (Article 9); Medical Device Regulation (EU) 2017/745 for software that qualifies; the AI Act for AI in medical devices; the European Health Data Space Regulation (EU) 2025/327, in force since March 2025 and applying in stages from 26 March 2027; European Accessibility Act; ePrivacy.
-- UK: UK GDPR; NHS clinical safety standards DCB0129 and DCB0160; MHRA rules for software as a medical device; the NHS service manual for patient-facing services.
-- India: DPDP Act; Ayushman Bharat Digital Mission standards; Telemedicine Practice Guidelines.
-- China: PIPL; rules on internet diagnosis and treatment and on medical data.
-- Gulf: each state's health data and telehealth rules (for example the UAE health data law, the Saudi PDPL).
-- Standards: IEC 62366-1 (usability engineering for medical devices), ISO 14971 (risk management), IEC 62304 (software life cycle), HL7 FHIR for data exchange, WCAG.
-
-Sources checked December 2026 for the two dated items: https://www.federalregister.gov/documents/2026/05/11/2026-09266/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web · https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space-regulation-ehds_en
+## Law and standards by market
+`references/law-and-standards.md`: the rows for the target market only.
 
 ---
 
@@ -575,17 +635,8 @@ Besides the general kinds: doses and medication instructions, results and their 
 | Triage | Deciding how soon you need to be seen |
 | Referral | Your doctor asking another service to see you |
 
-## Law and standards by market (starting points; legal, privacy and clinical safety to confirm)
-- First question for every product: is the software a medical device in the target market? If it diagnoses, treats, monitors or drives clinical decisions it may be, and then the device rules below govern design, usability evidence and change control.
-- US: HIPAA and HITECH for covered entities and their business associates; the FTC Health Breach Notification Rule and state laws (for example Washington's My Health My Data Act) for consumer health apps outside HIPAA; 21st Century Cures Act rules on patient access and information blocking; FDA policy on software as a medical device and clinical decision support; Section 504 rule of HHS, which sets WCAG 2.1 AA for web and mobile apps of recipients of HHS funding, with compliance dates extended in May 2026 to 11 May 2027 (15 or more employees) and 10 May 2028 (smaller recipients); ADA; COPPA for children.
-- EU: GDPR, with health data as a special category (Article 9); Medical Device Regulation (EU) 2017/745 for software that qualifies; the AI Act for AI in medical devices; the European Health Data Space Regulation (EU) 2025/327, in force since March 2025 and applying in stages from 26 March 2027; European Accessibility Act; ePrivacy.
-- UK: UK GDPR; NHS clinical safety standards DCB0129 and DCB0160; MHRA rules for software as a medical device; the NHS service manual for patient-facing services.
-- India: DPDP Act; Ayushman Bharat Digital Mission standards; Telemedicine Practice Guidelines.
-- China: PIPL; rules on internet diagnosis and treatment and on medical data.
-- Gulf: each state's health data and telehealth rules (for example the UAE health data law, the Saudi PDPL).
-- Standards: IEC 62366-1 (usability engineering for medical devices), ISO 14971 (risk management), IEC 62304 (software life cycle), HL7 FHIR for data exchange, WCAG.
-
-Sources checked December 2026 for the two dated items: https://www.federalregister.gov/documents/2026/05/11/2026-09266/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web · https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space-regulation-ehds_en
+## Law and standards by market
+`references/law-and-standards.md`: the rows for the target market only.
 
 ---
 
@@ -612,17 +663,8 @@ The app pack's groups SAFE, MED, RES, APPT, TELE, PHI, ACC, BEH and AI apply to 
 | HLTH-SRCH-01 | Finding a clinician or service: filters for location, availability, language, accessibility of the site, and coverage | M |
 | BOOK-02 | Slot selection shows the time zone for video visits and what to prepare | M |
 
-## Law and standards by market (starting points; legal, privacy and clinical safety to confirm)
-- First question for every product: is the software a medical device in the target market? If it diagnoses, treats, monitors or drives clinical decisions it may be, and then the device rules below govern design, usability evidence and change control.
-- US: HIPAA and HITECH for covered entities and their business associates; the FTC Health Breach Notification Rule and state laws (for example Washington's My Health My Data Act) for consumer health apps outside HIPAA; 21st Century Cures Act rules on patient access and information blocking; FDA policy on software as a medical device and clinical decision support; Section 504 rule of HHS, which sets WCAG 2.1 AA for web and mobile apps of recipients of HHS funding, with compliance dates extended in May 2026 to 11 May 2027 (15 or more employees) and 10 May 2028 (smaller recipients); ADA; COPPA for children.
-- EU: GDPR, with health data as a special category (Article 9); Medical Device Regulation (EU) 2017/745 for software that qualifies; the AI Act for AI in medical devices; the European Health Data Space Regulation (EU) 2025/327, in force since March 2025 and applying in stages from 26 March 2027; European Accessibility Act; ePrivacy.
-- UK: UK GDPR; NHS clinical safety standards DCB0129 and DCB0160; MHRA rules for software as a medical device; the NHS service manual for patient-facing services.
-- India: DPDP Act; Ayushman Bharat Digital Mission standards; Telemedicine Practice Guidelines.
-- China: PIPL; rules on internet diagnosis and treatment and on medical data.
-- Gulf: each state's health data and telehealth rules (for example the UAE health data law, the Saudi PDPL).
-- Standards: IEC 62366-1 (usability engineering for medical devices), ISO 14971 (risk management), IEC 62304 (software life cycle), HL7 FHIR for data exchange, WCAG.
-
-Sources checked December 2026 for the two dated items: https://www.federalregister.gov/documents/2026/05/11/2026-09266/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web · https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space-regulation-ehds_en
+## Law and standards by market
+`references/law-and-standards.md`: the rows for the target market only.
 
 ---
 
