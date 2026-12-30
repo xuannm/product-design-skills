@@ -27,7 +27,7 @@ This file is generated from the descriptions of the skills by `tools/sync_skills
 ## Strategy
 
 - `xnm`: Start here for product design: say what you need in plain words, in any language, or call xnm alone for a short menu
-- `xnm-design-workflows`: Carry a design job from its first input to results people can review: brief, research direction, prototype from requirements, design from engineering documents, design …. Not: `xnm`, `xnm-design-thinking-plan`
+- `xnm-design-workflows`: Carry a design job from its first input to results people can review, or lead somebody step by step from a feature idea to …. Not: `xnm`, `xnm-design-thinking-plan`
 - `xnm-discovery-plan`: Work out what has to be learned before deciding, and how: the problem, what is known and assumed, the research questions, the method that …. Not: `xnm-user-interviews`, `xnm-survey-design`, `xnm-usability-test-plan`, `xnm-research-review`, `xnm-ux-strategy`, `xnm-design-thinking-plan`, `xnm`
 - `xnm-prioritization`: Rank a given list of items with an explicit method and criteria. Not: `xnm-ux-roadmap`, `xnm-ux-strategy`
 - `xnm-ux-roadmap`: Build or review a UX roadmap. Not: `xnm-prioritization`, `xnm-ux-strategy`
@@ -52,8 +52,9 @@ This file is generated from the descriptions of the skills by `tools/sync_skills
 - `xnm-figma-to-prototype`: Build a working HTML prototype people can click through, from a brief, requirements, a screenshot, a technical description or a design in Figma, or …. Not: `xnm-prototype-plan`, `xnm-figma-production`, `xnm-prototype-device-packaging`, `xnm-browser-check`, `xnm-presentation-website`
 - `xnm-ideation`: Generate, structure and narrow design ideas for a defined problem, alone with the assistant or as a session plan. Not: `xnm-discovery-plan`, `xnm-prioritization`, `xnm-art-direction`, `xnm-workshop-plan`
 - `xnm-information-architecture`: Design the structure of a product or site: categories, labels, hierarchy, navigation model. Not: `xnm-navigation-review`, `xnm-search-ux-review`, `xnm-content-strategy`, `xnm-domain-model`, `xnm-interaction-flow-design`
+- `xnm-native-prototype`: Write a prototype as a real Android app or iPhone app with simulated data, from an agreed flow, screens or an HTML prototype, and …. Not: `xnm-figma-to-prototype`, `xnm-prototype-device-packaging`
 - `xnm-presentation-website`: Present a UX strategy as a website to show in a meeting: the direction, the list of use cases with IDs, a deep analysis …. Not: `xnm-findings-presentation`, `xnm-ux-strategy`, `xnm-use-case-writer`, `xnm-figma-to-prototype`
-- `xnm-prototype-device-packaging`: Put an HTML prototype on the phones and tablets of a user test: choose between a link, an installed web app and a wrapped …. Not: `xnm-figma-to-prototype`
+- `xnm-prototype-device-packaging`: Put an HTML prototype on the phones and tablets of a user test: choose between a link, an installed web app and a wrapped …. Not: `xnm-figma-to-prototype`, `xnm-native-prototype`
 - `xnm-prototype-plan`: Decide what to prototype, at which fidelity and with which tool, in order to answer a specific question at the lowest cost; then specify …. Not: `xnm-figma-to-prototype`, `xnm-usability-test-plan`, `xnm-spec-writer`
 - `xnm-prototype-test-readiness`: Check a prototype before a user test: every task completable, wrong turns recoverable, content realistic, reset and logging working, nothing private exposed, with a …. Not: `xnm-browser-check`, `xnm-usability-test-plan`, `xnm-heuristic-evaluation`
 - `xnm-technical-input-to-design`: Design within what the product can really do. Not: `xnm-requirements-analysis`, `xnm-spec-writer`, `xnm-design-decision-record`
@@ -72,7 +73,7 @@ This file is generated from the descriptions of the skills by `tools/sync_skills
 
 ## UI design
 
-- `xnm-art-direction`: Give a product or screen a visual direction of its own and turn it into decisions that can be built: idea, composition, type, colour …. Not: `xnm-visual-hierarchy-design`, `xnm-visual-design-review`, `xnm-ideation`, `xnm-concept-to-system`
+- `xnm-art-direction`: Choose which way a product or screen goes, in how it is arranged and how it looks, from what it is, how people use …. Not: `xnm-visual-hierarchy-design`, `xnm-visual-design-review`, `xnm-ideation`, `xnm-concept-to-system`
 - `xnm-color-system`: Build a product's colour system: palette, tonal scales, semantic roles, state colours, light and dark themes, with contrast checked. Not: `xnm-visual-design-review`, `xnm-design-tokens`
 - `xnm-data-visualization-design`: Design charts, dashboards, data tables and grids. Not: `xnm-ux-metrics-heart`, `xnm-ux-statistics`
 - `xnm-iconography-design`: Define and extend a product's icon set: when to use an icon, grid and stroke rules, sizes, naming, labels, states, and how to test …
@@ -87,7 +88,7 @@ This file is generated from the descriptions of the skills by `tools/sync_skills
 - `xnm-concept-to-system`: Turn an agreed look into a working design system: decisions with reasons, tokens with themes, the few components that are needed, proof on real …. Not: `xnm-art-direction`, `xnm-design-system-foundations`, `xnm-design-tokens`, `xnm-component-spec`, `xnm-figma-production`
 - `xnm-design-library-structure`: Structure a design-tool component library so that designers find, use and trust it: files and pages, component naming, variants and properties, layout behaviour, variables …. Not: `xnm-figma-production`, `xnm-design-system-lint`
 - `xnm-design-system-foundations`: Start, reset or cut a design system for a team: inventory what exists in the interface, decide scope, architecture, principles and the first release …. Not: `xnm-concept-to-system`, `xnm-design-system-governance`, `xnm-design-system-lint`
-- `xnm-design-system-governance`: Run a design system that has users: who decides, contributions, versions, deprecation and migration, what a change touches, audit of the whole system, design …. Not: `xnm-design-system-foundations`, `xnm-design-system-lint`, `xnm-design-release-notes`
+- `xnm-design-system-governance`: Run a design system that has users and find what to improve in it: doubles, missing variants, tokens in the wrong role, chances to …. Not: `xnm-design-system-foundations`, `xnm-design-system-lint`, `xnm-design-release-notes`
 - `xnm-design-tokens`: Design a token architecture: tiers, naming, types, values, themes and modes, and how tokens flow from design to code. Not: `xnm-concept-to-system`, `xnm-design-system-lint`, `xnm-color-system`
 - `xnm-pattern-library`: Document a recurring design solution as a pattern: the problem, when it applies, the solution built from components, variations, and what not to do. Not: `xnm-component-spec`, `xnm-content-strategy`
 - `xnm-theming-multibrand`: Design how one design system serves several brands, products or modes: what is shared, what a theme may change, the theme contract, and how …. Not: `xnm-design-tokens`, `xnm-concept-to-system`

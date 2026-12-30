@@ -127,6 +127,8 @@ A thing that goes somewhere is a link, whatever it looks like; a thing that does
 - States are drawn once in the component. Do they look different in each tone? Then they are needed there; otherwise note the rule.
 - Few in use is no proof against a variant; no purpose of its own is.
 
+**A variant that is missing** shows in use: the same change by hand on many instances, detached copies, a hole beside filled neighbours. `system_map.py find` in `xnm-design-system-governance` lists them; the table above says what each becomes.
+
 **Making it smaller without breaking:** keep names and values that remain; new properties with the former look as default; one test file with every use that exists today, before and after; take the old variants off only by the way of `change-and-migration.md` in the references of `xnm-design-system-governance`. Instances keep their settings only while names stay the same: try it on a copy.
 
 ## Which states

@@ -12,7 +12,7 @@ Read for "what does this change touch", "how do we move from old to new", "may I
 | Way over, way back | |
 | Who decides | owner, by name or role |
 
-**What reaches what.** Follow the references upwards from the thing that changes: raw value → roles → parts → screens. Ask at which level the change is meant: a raw value moves everything on it, a role only its purpose. "Changing the main colour" is often meant for the role. `token_tool.py diff old new --pages …` finds what hangs on it in the files given; say which products were not among them.
+**What reaches what.** Follow the references upwards from the thing that changes: raw value → roles → parts → screens. Ask at which level the change is meant: a raw value moves everything on it, a role only its purpose. "Changing the main colour" is often meant for the role. `token_tool.py diff old new --pages …` finds what hangs on it in the files given; say which products were not among them. For parts, and for tokens in Figma, `system_map.py impact` counts places, parts around it and screens (`analysis.md`).
 
 | Change | Is |
 |---|---|

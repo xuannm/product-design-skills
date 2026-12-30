@@ -1,6 +1,6 @@
 ---
 name: xnm-design-system-governance
-description: "Run a design system that has users: who decides, contributions, versions, deprecation and migration, what a change touches, audit of the whole system, design debt, health report and adoption measures, documentation and support. Use when changes must be managed, somebody asks for design debt or a health report, or a part is to be replaced, renamed, published or removed. Not for starting or cutting a system (use xnm-design-system-foundations), one Figma file against its system (use xnm-design-system-lint) or notes for a release (use xnm-design-release-notes)."
+description: "Run a design system that has users and find what to improve in it: doubles, missing variants, tokens in the wrong role, chances to reuse, and what each proposed change touches; also decisions, contributions, versions, migration, design debt and health report. Use when a system has grown wild, or a part is to be merged, replaced, renamed or removed. Not for starting or cutting a system (use xnm-design-system-foundations), one Figma file against its system (use xnm-design-system-lint) or notes for a release (use xnm-design-release-notes)."
 user-invocable: false
 ---
 
@@ -23,6 +23,14 @@ This skill carries no industry knowledge. Read the industry or topic from the re
 - The teams that use it and how they are organised.
 - Who maintains it, with how much time.
 - Pain reported by users: slow answers, breaking changes, missing components, local copies.
+
+## Which part of this skill
+| Asked for | Read when it is asked |
+|---|---|
+| What to improve, doubles, missing variants, wrong roles, reuse, proposals with their effect | `references/analysis.md`, with `scripts/system_map.js` and `scripts/system_map.py` |
+| How the system stands, design debt, health in numbers | `references/audit-and-health.md` |
+| One change, a move from old to new, "may we delete this" | `references/change-and-migration.md` |
+| How the system is run | the process below |
 
 ## Process
 1. **Choose the operating model** and write down who decides:
@@ -71,6 +79,7 @@ This skill carries no industry knowledge. Read the industry or topic from the re
 | DSG-09 | Adoption, fit and quality are measured and reviewed on a schedule |
 | DSG-11 | A share names what was looked at, out of what, and what could not be opened; a part is never reported as the whole |
 | DSG-12 | Nothing shared is published, replaced, renamed or deleted without its owner's yes |
+| DSG-13 | A proposed change says what it solves, which places, parts and screens it touches, what could not be counted and who decides |
 | DSG-10 | Users have one support channel with a response-time target and a visible roadmap |
 
 ## Weak and strong

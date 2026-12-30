@@ -12,8 +12,7 @@ Applies to iOS and Android apps in any industry. An industry pack, when one is l
 - App Store / Google Play page: description, screenshots, version history, rating and reviews
 - The brand's help centre, release notes and product blog
 - A pattern library (e.g. Mobbin) if the session has a connection: search by flow and screen
-- Walkthrough videos
-- Store reviews (pain points only; record the count and the period)
+- Walkthrough videos and store reviews: how to reach and read them in `public-feedback.md`; record the count and the period
 
 Always record the app version, operating system and store market.
 

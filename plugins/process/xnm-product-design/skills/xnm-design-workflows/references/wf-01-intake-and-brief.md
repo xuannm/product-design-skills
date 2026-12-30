@@ -10,7 +10,7 @@
 | Also uses | IN-2 earlier research, data or attempts; IN-3 known limits: time, budget, technology, law |
 | Before the start | Nothing. One sentence is enough to begin |
 | Skills | `xnm-discovery-plan`, `xnm-requirements-analysis` |
-| Leads to | WF-02, WF-03, WF-04 or WF-10, as named in the brief |
+| Leads to | WF-02, WF-03, WF-04, WF-10 or WF-12, as named in the brief; before a release WF-14 takes its goal from here |
 
 ## Steps
 | Step | Does | Skill | Takes | Makes | Goes on when | Quick |

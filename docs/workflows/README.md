@@ -5,7 +5,9 @@ A workflow takes a design job from what you have to a result others can review: 
 You do not have to choose one. Say what you need, as in [asking in plain words](../asking.md). This page shows what is there.
 
 - [Quick start in five minutes](#quick-start-in-five-minutes)
+- [All the way, step by step](#all-the-way-step-by-step)
 - [What you have, what you get, what to say](#what-you-have-what-you-get-what-to-say)
+- [From idea to release and back](#from-idea-to-release-and-back)
 - [One skill or a workflow](#one-skill-or-a-workflow)
 - [How a workflow runs](#how-a-workflow-runs)
 - [Going on another day](#going-on-another-day)
@@ -26,6 +28,27 @@ More: [guide for designers](designer-guide.md) with three tasks for the first we
 
 Want to go on tomorrow? Say "Give me the session card" and keep it with your files.
 
+## All the way, step by step
+You have only the name of a feature? Say "I want to design a feature that lets neighbours lend each other tools. Take me through it", or type `/xnm-product-design:xnm-new-feature`.
+
+| Stage | You get | You decide |
+| --- | --- | --- |
+| 1 Direction | a benchmark with real screens, a direction, slides to present | which way to go |
+| 2 Requirements | a brief and requirements | what is in and what is out |
+| 3 Flow and technology | two or three ways to solve it, all states, questions for developers | which flow |
+| 4 First prototype | a plain version you can click | whether the idea holds |
+| 5 Look and final screens | screens with all states and texts | which look |
+| 6 In the hand | a link, an installed web app, or Android or iPhone code | how close to the real app |
+| 7 Try and learn | a test plan, then the next version | what to change |
+
+- Each stage ends with one question, a few options and a recommendation. "You decide" is an answer.
+- Each stage says what the design asks of the technology and what nobody has confirmed yet.
+- What you have already is taken over. Skip a stage, stop, and go on another day with the session card.
+- All data is invented and all answers are simulated.
+- An iPhone app needs a Mac with Xcode and your own Apple account. Without paid membership it runs for 7 days. For Android a computer with Android Studio is enough. You press Install yourself.
+
+**Vietnamese:** "Mình muốn thiết kế tính năng cho hàng xóm mượn đồ của nhau. Dẫn mình đi từng bước tới bản chạy được trên điện thoại nhé."
+
 ## What you have, what you get, what to say
 The last column is for people who want to look inside. Nobody has to type it.
 
@@ -43,6 +66,8 @@ The last column is for people who want to look inside. Nobody has to type it.
 | a change, and work that rests on it | what is touched, updates in order, what to test again | "Legal wants a second consent. What does that break in our sign-up?" | [WF-10](../../plugins/process/xnm-product-design/skills/xnm-design-workflows/references/wf-10-change-and-impact.md) |
 | a brief, or a screen like any other | an interface with a look of its own, before and after | "This could be anybody's booking page. Make it ours, and let someone else criticise it before I see it." | [WF-11](../../plugins/process/xnm-product-design/skills/xnm-design-workflows/references/wf-11-visual-quality.md) |
 | findings, perhaps a requirement list | proposed requirements with evidence, conflicts with those that exist | "Our study on returns is done. What does it change in what we planned to build?" | [WF-12](../../plugins/process/xnm-product-design/skills/xnm-design-workflows/references/wf-12-research-to-requirements.md) |
+| an agreed flow or prototype | finished screens: states, texts, windows, notes for developers | "We settled how booking a room works. Draw the real screens now, the awkward cases too." | [WF-13](../../plugins/process/xnm-product-design/skills/xnm-design-workflows/references/wf-13-final-screens.md) |
+| a release that is near, or live | what to measure, what came of it, what to do next | "We go live on Monday. How will we know in six weeks whether it was worth it?" | [WF-14](../../plugins/process/xnm-product-design/skills/xnm-design-workflows/references/wf-14-release-and-learn.md) |
 
 In the same order, in Vietnamese:
 
@@ -58,8 +83,32 @@ In the same order, in Vietnamese:
 - **Vietnamese:** "Pháp chế muốn thêm một bước đồng ý, luồng đăng ký của mình hỏng chỗ nào?"
 - **Vietnamese:** "Trang đặt lịch này ai dùng cũng được, làm cho ra chất riêng, có người soát rồi hãy đưa mình."
 - **Vietnamese:** "Nghiên cứu về trả hàng xong rồi, những gì mình định làm phải đổi chỗ nào?"
+- **Vietnamese:** "Cách đặt phòng chốt rồi, vẽ màn hình thật đi, cả mấy trường hợp khó chịu nữa."
+- **Vietnamese:** "Thứ Hai lên sóng, sáu tuần nữa làm sao biết có đáng không?"
 
 A skill that is missing does not stop the work. Its step is done only as far as an installed skill covers it, and is marked as partial.
+
+## From idea to release and back
+Each workflow stands alone. Together they make the usual way of a feature; the finished results of one are the input of the next, and nobody types them again.
+
+```mermaid
+flowchart TB
+  brief["Brief<br/>WF-01"] --> learn["Direction or requirements<br/>WF-02, WF-12"]
+  learn --> try["Prototype<br/>WF-03, WF-04"]
+  try --> test["Tried with people<br/>WF-06"]
+  test --> screens["Final screens<br/>WF-13, WF-11 for the look"]
+  screens --> review["Review<br/>WF-05"]
+  review --> spec["Specification<br/>WF-07"]
+  spec --> handoff["Handoff<br/>WF-08"]
+  handoff --> qa["Check of the build<br/>WF-09"]
+  qa --> release["Release and learn<br/>WF-14"]
+  release -.->|"next round"| brief
+  release -.->|"change what is live<br/>WF-10"| screens
+```
+
+In words: a brief leads to a direction or to requirements, these to a prototype, which people try. Then the final screens are made, reviewed, specified, handed over and compared with the build. Around the release you say what should change and look whether it did. Dashed: from there the next round begins, or a change goes back to the screens. Begin where your material stands; a small change needs two or three of these.
+
+Texts, translations and accessibility have no workflow of their own. They are steps on the way: written and checked with the final screens, written down in the specification, looked at again in the handoff and in the build.
 
 ## One skill or a workflow
 | Your case | What runs |

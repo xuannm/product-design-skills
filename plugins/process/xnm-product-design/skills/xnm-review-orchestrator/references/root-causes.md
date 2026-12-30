@@ -48,7 +48,7 @@ For each cause:
 - **what it costs and what it could break**, and for whom;
 - **a quick repair**, if the cause cannot be changed now, called that, with what stays unresolved.
 
-**What first:** harm, loss and blocked tasks at once, by a quick repair if need be. Then the cause that resolves most for people in the main task at a bearable cost. A large change that rests on a guess gets its check first. For a long list: `xnm-prioritization`.
+**What first:** harm, loss and blocked tasks at once, by a quick repair if need be. Then the cause that resolves most for people in the main task at a bearable cost. A large change that rests on a guess gets its check first. How impact and effort are set: `deep-review.md`, part 6.
 
 ## Example (invented)
 A booking page for a hairdresser. Findings: #2 people choose a time and learn only then that their stylist is away; #5 "Any stylist" stands below the fold; #7 three different error texts for "not available"; #9 the back button loses the service chosen.
@@ -66,7 +66,7 @@ A booking page for a hairdresser. Findings: #2 people choose a time and learn on
 ## What lies behind it
 | Cause | Layer | Findings | For · against | Rival causes | How sure | Cheapest check |
 ## Improvements, in order
-| # | Change at the cause | Resolves | Remains | Costs, could break | Quick repair |
+| # | Change at the cause | Resolves | Remains | Impact | Effort | Costs, could break | Quick repair |
 ```
 Causes get letters (A, B, C); findings keep their numbers and their rows in the findings table. A short answer needs two or three sentences: this lies behind most of it, this shows it, this I would change first, this I would check before.
 

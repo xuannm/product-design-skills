@@ -39,6 +39,8 @@ Read this when two or more skills still fit after you have read their descriptio
 | "Which parts of this design are proven, which are guesses" | `xnm-research-repository` | `xnm-research-review`, whether one conclusion holds; `xnm-review-orchestrator`, what is wrong with the design |
 | "We released it, were we right", "write down what we expect" | `xnm-design-decision-record` | `xnm-ux-metrics-heart`, what to measure; `xnm-ab-test-plan`, when users can be split by chance |
 | "What do we know already", "add this to our file", "is this outdated" | `xnm-research-repository` | `xnm-research-synthesis`, which answers from the sources and keeps nothing |
+| "The flow is agreed, now make all the screens" | `xnm-design-workflows` (WF-13) | `xnm-figma-production`, for one screen or for a file that has to be put in order |
+| "It is live, did it help, what now?" | `xnm-design-workflows` (WF-14) | `xnm-ux-metrics-heart` for the measures alone; `xnm-behavior-analytics-review` for one funnel |
 | "Requirements out of these findings" | `xnm-design-workflows` (WF-12) | `xnm-requirements-analysis`, when wishes and documents are the source and not research |
 | "Set up our tech stack", "does our app support this", "what works on this platform instead", "we move to a new version, which screens does it touch" | `xnm-technical-input-to-design` | `xnm-nonfunctional-requirements`, for how good the product must be; `xnm-design-workflows` (WF-10), when documents are changed as well |
 | "Who are our users" | `xnm-persona-jtbd` | `xnm-journey-map-service-blueprint`, which maps one scenario over time |
@@ -51,6 +53,7 @@ Read this when two or more skills still fit after you have read their descriptio
 | "Open it and see whether it works", "show it at phone size", "are the faults gone", with an HTML file or an address | `xnm-browser-check` | `xnm-review-orchestrator`, which judges the design; `xnm-prototype-test-readiness`, which prepares sessions |
 | "Make it clickable", one screen or one flow | `xnm-figma-to-prototype`, also without Figma | `xnm-design-workflows`, when nobody asked for states, review and open questions as well |
 | "Show our UX strategy with the prototype", "a demo page for management", "every use case with its ID, analysed, and working" | `xnm-presentation-website` | `xnm-findings-presentation`, which makes slides or a report of results; `xnm-figma-to-prototype`, which makes only the prototype |
+| "Check our admin panel", "is our back office any good", "can the wrong person approve this" | `xnm-web-audit` | `xnm-interaction-flow-design`, when one behaviour is to be designed; `xnm-business-rules-decision-model`, when the rule itself is open |
 | "Is this accessible" | `xnm-accessibility-review` | the short accessibility screen inside the audits |
 | "What should we measure" | `xnm-ux-metrics-heart` | `xnm-ux-statistics`, which calculates |
 | "Where is the gap in the market", "what sets us apart", "whom do we serve first", "is our value proposition good" | `xnm-ux-strategy` | `xnm-design-benchmark-research`, which looks at products and pictures of others; `xnm-discovery-plan`, when nobody knows and it has to be found out |
@@ -65,12 +68,13 @@ Read this when two or more skills still fit after you have read their descriptio
 | "Talk to users" with a design to test | `xnm-usability-test-plan` | `xnm-user-interviews`, for needs and reasons |
 | "Is this easy to use" (principles, no users) | `xnm-heuristic-evaluation` | `xnm-usability-test-plan`, which needs people; `xnm-accessibility-review`, which needs its own criteria |
 | "One task, step by step, as a first-time user" | `xnm-cognitive-walkthrough-goms` | `xnm-heuristic-evaluation`, which looks at the whole |
+| "Which direction suits this product", "table or cards", "dense or airy", "guided or free", before anything is drawn | `xnm-art-direction` | `xnm-review-orchestrator`, which judges a design that exists; `xnm-ux-strategy`, which chooses whom to serve and what to offer; `xnm-ideation`, when solutions are still missing |
 | "It looks generic", "find us a look", "three directions" | `xnm-art-direction`; judging only whether it is generic `xnm-visual-design-review` | `xnm-ideation`, which finds ideas for functions; `xnm-design-system-foundations`, which orders what exists |
 | "Make a page, screen or prototype", also "beautiful", "not generic" | `xnm-figma-to-prototype`: build, open, look, improve | `xnm-art-direction`, when a direction is to be chosen; a chain of skills, which costs time and did not make the look better in our tests |
 | "Have somebody else criticise it and correct it", "before and after" | `xnm-design-workflows` (WF-11) | `xnm-visual-design-review`, which gives an opinion and changes nothing |
 | "It looks messy or flat" | `xnm-visual-design-review`; to compose it anew `xnm-visual-hierarchy-design` | `xnm-ui-pixel-qa`, which measures defects |
 | "Make a design system out of this", "is there something for this in our system" | `xnm-concept-to-system` | `xnm-design-system-foundations`, for a programme of several teams; `xnm-design-tokens`, for the tokens only |
-| "Find our design debt", "health report", "which parts are doubles", "plan the move to the new one", "may we delete this" | `xnm-design-system-governance` | `xnm-design-system-lint`, one file against its system; `xnm-component-spec`, one component |
+| "Find our design debt", "health report", "which parts are doubles", "which variants are missing", "is this token used for the right thing", "what does each of these changes touch", "plan the move to the new one", "may we delete this" | `xnm-design-system-governance` | `xnm-design-system-lint`, one file against its system; `xnm-component-spec`, one component |
 | "One library or several", "our architecture is too complicated" | `xnm-design-system-foundations` | `xnm-design-library-structure`, the order inside the design tool |
 | "Too many variants", "a component or a variant", "document this component" | `xnm-component-spec` | `xnm-design-library-structure`, for the whole library |
 | "Is our token file sound", "do design and code have the same values", "what happens when we change this colour" | `xnm-design-tokens` | `xnm-design-build-parity`, which compares pictures of a build |
@@ -127,6 +131,7 @@ Read this when two or more skills still fit after you have read their descriptio
 | | Make an idea, a requirement or a design something people can click | `xnm-figma-to-prototype` | `xnm-prototype-device-packaging` |
 | | Does the prototype or page run, and what is broken? | `xnm-browser-check` | `xnm-review-orchestrator` |
 | | Get the prototype onto phones and tablets | `xnm-prototype-device-packaging` | `xnm-prototype-test-readiness` |
+| | The prototype has to be a real Android or iPhone app, with simulated data | `xnm-native-prototype` | `xnm-prototype-test-readiness` |
 | | Is the prototype ready for participants? | `xnm-prototype-test-readiness` | `xnm-usability-test-plan` |
 | | A group has to produce something together | `xnm-workshop-plan` | |
 | Design the behaviour | What are the steps and screens of this task? | `xnm-interaction-flow-design` | `xnm-states-and-feedback-design` |

@@ -40,6 +40,21 @@ Business web applications: dashboards, tables and records, forms and workflows, 
 | SAAS-DENS-01 | Density and information hierarchy suit all-day use: scannable, consistent, with compact and comfortable options if offered | m |
 | SAAS-COL-01 | Where several people edit the same item: who else is here, when it was last saved, and what happens on a conflict are visible; nobody's work is overwritten without notice | M |
 | SAAS-INC-01 | During an incident or degraded service the product says so in place, with what is affected and a link to the status page, instead of generic errors | M |
+| SAAS-SUP-01 | Support staff of the vendor who look into or act in a customer's workspace: the customer can see it, it is limited in time and rights, and the history names that person, not the customer's user | C |
+| SAAS-DEL-01 | An administrator of one unit manages only that unit, sees where their reach ends, and cannot give rights they do not have | C |
+
+## The same problem, two codes
+`work-applications.md` in the references of `xnm-web-audit` has checks for the same ground. Where both describe one problem, report it once, cite both codes and keep the stricter level.
+
+| Check of the skill | Here |
+|---|---|
+| `CRUD-04`, `CRUD-05` | `SAAS-DEST-01` |
+| `PERM-01`, `PERM-03`, `PERM-04` | `SAAS-ROLE-02`, `SAAS-ROLE-03` |
+| `PERM-06` | `SAAS-ADM-01`, `SAAS-ADM-03`: the last owner or administrator |
+| `GRID-02`, `GRID-03`, `GRID-04`, `GRID-06` | `SAAS-TBL-01`, `SAAS-TBL-02` |
+| `MASS-01`, `MASS-03` · `MASS-05` · `MASS-06` | `SAAS-BULK-01` · `SAAS-STAT-01` · `SAAS-IMP-01` |
+| `DATA-01` · `DATA-07` · `DATA-08` | `SAAS-COL-01` · `SAAS-ADM-02` · `SAAS-TEN-02` |
+| `EXCP-06` | `SAAS-INC-01` |
 
 ## Law and standards by market (starting points; legal and security to confirm)
 - Contracts drive more than law here: the customer's security questionnaire, data processing agreement, service levels and accessibility requirements are design constraints. Ask for them.

@@ -31,7 +31,7 @@ This skill carries no industry knowledge. Read the industry or topic from the re
 3. Run the checks, group by rule and by component, report.
 4. If the user wants fixes applied (for example re-binding hard-coded colours to the nearest variable): list the planned changes, wait for consent, fix in small batches, report back.
 
-**No finding:** colours of a logo, a picture, a map or of content that is itself a colour; an exception that was agreed, with its reason and end (list it apart). **Certain or likely** stands at each finding: a value next to a token is likely a slip, not certainly. Pages that could not be read are "not checked". The system itself, across files: `audit-and-health.md` in the references of `xnm-design-system-governance`.
+**No finding:** colours of a logo, a picture, a map or of content that is itself a colour; an exception that was agreed, with its reason and end (list it apart). **Certain or likely** stands at each finding: a value next to a token is likely a slip, not certainly. Pages that could not be read are "not checked". DS-16 to DS-18 by script, and what a repair touches: `system_map.py` with `analysis.md` in the references of `xnm-design-system-governance`. The system itself, across files: `audit-and-health.md` in the references of `xnm-design-system-governance`.
 
 ## Checks
 | Code | Check | Level |
@@ -52,6 +52,8 @@ This skill carries no industry knowledge. Read the industry or topic from the re
 | DS-14 | Default layer names (`Frame 123`, `Rectangle 4`) in screens handed to dev | m |
 | DS-15 | Auto layout on components holding text, so they grow in translation | M |
 | DS-16 | Duplicate components for one function (two different primary buttons) | m |
+| DS-17 | A token used against its role, also when the colour is right today: a text role on a fill, a border role as a ground, a status colour as decoration, a primitive although a role exists | m (M where it misleads or breaks a mode) |
+| DS-18 | The same change by hand on several instances, or several detached copies of one part: a need the part does not meet | m |
 
 ## Proposed default conventions (if the team has none)
 - Pages: `00 Cover`, `01 Flows`, `10 <Feature>`…, `90 Archive`.
