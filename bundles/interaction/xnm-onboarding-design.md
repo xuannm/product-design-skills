@@ -55,7 +55,7 @@ After saving, deleting or sending, a person sees where it stands as far as that 
    Every piece of guidance can be skipped and found again.
 7. **Mark first value** when it happens: confirm it, and point to the next step that builds a habit (invite, schedule, connect).
 8. **Plan the return:** what brings the user back in the first week, tied to their own activity; see `xnm-notification-design`.
-9. **Plan re-onboarding:** new features for existing users, users who return after months, users who joined an existing team and skipped setup.
+9. **Plan re-onboarding:** new features for existing users, users who return after months, users who joined an existing team and skipped setup. A feature nobody uses, or used once and then dropped, a trial, a guest: read `references/adoption.md`.
 10. **Set the measures:** time to first value, completion of each step, first-week return; and a test plan with `xnm-usability-test-plan`.
 
 ## Rules

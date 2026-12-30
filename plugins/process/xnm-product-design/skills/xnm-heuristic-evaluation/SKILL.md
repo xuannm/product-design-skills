@@ -37,7 +37,7 @@ If the project keeps research (this conversation, its instructions, its files), 
 | N10 | Help | Short, in-context guidance that can be reviewed later? |
 
 ### B. Shneiderman's 8 golden rules (added when reviewing interaction)
-Consistency; shortcuts for experienced users; feedback for every action; dialogs with a clear end; simple error prevention and handling; easy reversal; the user in control; reduced short-term memory load.
+Consistency; usable by everybody (new and experienced, all ages, abilities and devices: explanations for some, shortcuts for others); feedback for every action; dialogs with a clear end; simple error prevention and handling; easy reversal; the user in control; reduced short-term memory load.
 
 ### C. Norman (when reviewing physical controls and voice assistants)
 Affordance (a button looks pressable), signifier (a sign of what to do), mapping (control ↔ effect, layout ↔ real position), feedback, constraint, conceptual model (the user understands what the system is doing), naming errors: slip (a hand error) vs mistake (a wrong understanding).

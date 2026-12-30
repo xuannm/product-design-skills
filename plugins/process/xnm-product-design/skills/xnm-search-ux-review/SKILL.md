@@ -29,6 +29,8 @@ No industry knowledge stands here. If the request names or shows an industry or 
 3. Review the interface against the checks.
 4. Summarise failure types and their share of the query set.
 
+When a search is designed, or how it behaves is the question (which kind of search, what the service must be asked, typing, results), read `references/search-behaviour.md`.
+
 ## Checks
 | Code | Check | Level |
 |---|---|---|
