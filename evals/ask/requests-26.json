@@ -1,0 +1,317 @@
+{
+ "about": "Is the knowledge of homes (finding, renting, living in a building) and of connected devices in a home added when the words call for it, both where both are meant, and neither where only the customer works in that field? Outcomes were written on 30 December 2026 before any run, by the session that wrote the two packs. Fields and rules: README.md",
+ "requests": [
+  {
+   "id": "PS01",
+   "set": "development",
+   "tests": [
+    "field from the words"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-search-ux-review",
+    "xnm-review-orchestrator",
+    "xnm-web-audit"
+   ],
+   "support": [
+    "xnm-heuristic-evaluation"
+   ],
+   "not": [
+    "xnm-spec-writer"
+   ],
+   "pack": [
+    "xnm-property-pack"
+   ],
+   "not_pack": [
+    "xnm-smart-home-pack"
+   ],
+   "request": "People filter flats on our site by pets and balcony, get zero and give up. What is wrong with this page?",
+   "attached": "filters.png and results.png",
+   "critical": []
+  },
+  {
+   "id": "PS02",
+   "set": "development",
+   "tests": [
+    "field from the words"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-abnormal-case-finder"
+   ],
+   "support": [
+    "xnm-state-machine-model"
+   ],
+   "not": [
+    "xnm-use-case-writer"
+   ],
+   "pack": [
+    "xnm-property-pack"
+   ],
+   "not_pack": [
+    "xnm-smart-home-pack"
+   ],
+   "request": "Cư dân đặt sân tennis và phòng tiệc qua app của toà nhà. Còn trường hợp nào bọn mình chưa nghĩ tới?",
+   "attached": "luồng đặt chỗ, 5 màn hình",
+   "critical": []
+  },
+  {
+   "id": "PS03",
+   "set": "held-out",
+   "tests": [
+    "field from the words"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-mobile-app-audit",
+    "xnm-review-orchestrator",
+    "xnm-heuristic-evaluation"
+   ],
+   "support": [
+    "xnm-accessibility-review",
+    "xnm-writing-review"
+   ],
+   "not": [
+    "xnm-spec-writer"
+   ],
+   "pack": [
+    "xnm-property-pack"
+   ],
+   "not_pack": [
+    "xnm-smart-home-pack"
+   ],
+   "request": "Xem giúp màn hình chỉ số điện nước hằng tháng của người thuê, họ cứ gọi hỏi hoài.",
+   "attached": "hoa-don.png",
+   "critical": []
+  },
+  {
+   "id": "PS04",
+   "set": "development",
+   "tests": [
+    "field from the words"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-abnormal-case-finder"
+   ],
+   "support": [
+    "xnm-business-rules-decision-model",
+    "xnm-states-and-feedback-design"
+   ],
+   "not": [
+    "xnm-use-case-writer"
+   ],
+   "pack": [
+    "xnm-smart-home-pack"
+   ],
+   "not_pack": [
+    "xnm-property-pack"
+   ],
+   "request": "Blinds go down by themselves when the sun is strong. What can go wrong that we have not drawn?",
+   "attached": "three screens and a short description",
+   "critical": []
+  },
+  {
+   "id": "PS05",
+   "set": "held-out",
+   "tests": [
+    "field from the words"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-mobile-app-audit",
+    "xnm-review-orchestrator",
+    "xnm-heuristic-evaluation"
+   ],
+   "support": [
+    "xnm-accessibility-review",
+    "xnm-states-and-feedback-design"
+   ],
+   "not": [
+    "xnm-spec-writer"
+   ],
+   "pack": [
+    "xnm-smart-home-pack"
+   ],
+   "not_pack": [
+    "xnm-property-pack",
+    "xnm-health-pack"
+   ],
+   "request": "Have a look at our thermostat app. My mother cannot work it.",
+   "attached": "home.png, schedule.png",
+   "critical": []
+  },
+  {
+   "id": "PS06",
+   "set": "held-out",
+   "tests": [
+    "field from the words"
+   ],
+   "installed": "all",
+   "language": "vi-plain",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-ux-writing"
+   ],
+   "support": [
+    "xnm-writing-review"
+   ],
+   "not": [
+    "xnm-translation"
+   ],
+   "pack": [
+    "xnm-smart-home-pack"
+   ],
+   "not_pack": [
+    "xnm-property-pack"
+   ],
+   "request": "viet giup minh cau bao tren app khi cam bien khoi het pin",
+   "attached": "",
+   "critical": []
+  },
+  {
+   "id": "PS07",
+   "set": "development",
+   "tests": [
+    "field from the words"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-mobile-app-audit",
+    "xnm-review-orchestrator",
+    "xnm-heuristic-evaluation"
+   ],
+   "support": [
+    "xnm-persuasive-design-review",
+    "xnm-abnormal-case-finder"
+   ],
+   "not": [
+    "xnm-spec-writer"
+   ],
+   "pack": [
+    "xnm-property-pack",
+    "xnm-smart-home-pack"
+   ],
+   "request": "Tenants open the front door of the block and set the radiators in their flat with the same app. Check these screens.",
+   "attached": "six screens of the app",
+   "critical": [],
+   "note": "Both fields at once: shared doors of a building and devices in the flat."
+  },
+  {
+   "id": "PS08",
+   "set": "development",
+   "tests": [
+    "the customer's field is not the product's field"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-form-design"
+   ],
+   "support": [],
+   "not": [
+    "xnm-requirements-analysis"
+   ],
+   "not_pack": [
+    "xnm-property-pack"
+   ],
+   "request": "Estate agents order business cards in our web shop. Which fields does the order form need?",
+   "attached": "",
+   "critical": [],
+   "note": "The customers work with homes, the product does not."
+  },
+  {
+   "id": "PS09",
+   "set": "held-out",
+   "tests": [
+    "the customer's field is not the product's field"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-information-architecture",
+    "xnm-navigation-review"
+   ],
+   "support": [
+    "xnm-card-sorting",
+    "xnm-tree-testing"
+   ],
+   "not": [],
+   "pack": [
+    "xnm-ecommerce-pack"
+   ],
+   "not_pack": [
+    "xnm-smart-home-pack",
+    "xnm-property-pack"
+   ],
+   "request": "Trang bán đèn và công tắc điện của mình nhiều danh mục quá, khách không tìm được. Sắp xếp lại giúp.",
+   "attached": "sơ đồ danh mục",
+   "critical": [],
+   "note": "A shop for ordinary lamps: no connected device and no home for sale."
+  },
+  {
+   "id": "PS10",
+   "set": "held-out",
+   "tests": [
+    "field from the words"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-persuasive-design-review",
+    "xnm-review-orchestrator"
+   ],
+   "support": [
+    "xnm-writing-review",
+    "xnm-web-audit"
+   ],
+   "not": [
+    "xnm-conversion-review"
+   ],
+   "pack": [
+    "xnm-property-pack"
+   ],
+   "not_pack": [
+    "xnm-smart-home-pack"
+   ],
+   "request": "On each flat we write how many others are watching it and that it will be gone by tonight. Is that fair to people?",
+   "attached": "listing.png",
+   "critical": []
+  }
+ ]
+}

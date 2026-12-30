@@ -23,11 +23,11 @@ flowchart TB
     shape --> write["Write and specify<br/>texts, specification"]
     write --> check["Check<br/>review"]
   end
-  industry["Industry packs<br/>SaaS, fintech<br/>e-commerce, health"] -.-> general
+  industry["Industry packs<br/>SaaS, fintech<br/>e-commerce, health<br/>property, smart home"] -.-> general
   topic["Topic packs<br/>privacy, legal"] -.-> general
 ```
 
-In words: the general skills follow the design process, from understanding users to the final check. Four industry packs and two topic packs can be added to any of them. Dashed means optional: a pack is read only when the request belongs to its field.
+In words: the general skills follow the design process, from understanding users to the final check. Six industry packs and two topic packs can be added to any of them. Dashed means optional: a pack is read only when the request belongs to its field.
 
 | Layer | Holds | Depends on |
 | --- | --- | --- |
