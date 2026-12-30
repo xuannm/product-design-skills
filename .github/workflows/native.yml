@@ -37,11 +37,12 @@ jobs:
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
           sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
           export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$PATH"
+          export ANDROID_AVD_HOME="$RUNNER_TEMP/avd"; mkdir -p "$ANDROID_AVD_HOME"
           image="system-images;android-36;google_apis;x86_64"
           yes | sdkmanager --install emulator "$image" > /dev/null
           echo no | avdmanager create avd -n test -k "$image" -d pixel_6
           nohup emulator -avd test -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect > emulator.log 2>&1 &
-          timeout 600 adb wait-for-device shell 'while [ "$(getprop sys.boot_completed)" != 1 ]; do sleep 2; done'
+          timeout 600 adb wait-for-device shell 'while [ "$(getprop sys.boot_completed)" != 1 ]; do sleep 2; done' || { tail -40 emulator.log; exit 1; }
           adb install "$RUNNER_TEMP/p/android/app/build/outputs/apk/debug/app-debug.apk"
           mkdir -p shots
           see() { adb exec-out screencap -p > "shots/$1.png"; adb shell uiautomator dump /sdcard/u.xml > /dev/null; adb shell cat /sdcard/u.xml > "shots/$1.xml"; grep -q "$2" "shots/$1.xml" || { echo "$1: '$2' is not on the screen"; exit 1; }; }
