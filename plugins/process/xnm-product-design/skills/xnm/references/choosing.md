@@ -68,6 +68,7 @@ Read this when two or more skills still fit after you have read their descriptio
 | "Talk to users" with a design to test | `xnm-usability-test-plan` | `xnm-user-interviews`, for needs and reasons |
 | "Is this easy to use" (principles, no users) | `xnm-heuristic-evaluation` | `xnm-usability-test-plan`, which needs people; `xnm-accessibility-review`, which needs its own criteria |
 | "One task, step by step, as a first-time user" | `xnm-cognitive-walkthrough-goms` | `xnm-heuristic-evaluation`, which looks at the whole |
+| "Which direction suits this product", "table or cards", "dense or airy", "guided or free", before anything is drawn | `xnm-art-direction` | `xnm-review-orchestrator`, which judges a design that exists; `xnm-ux-strategy`, which chooses whom to serve and what to offer; `xnm-ideation`, when solutions are still missing |
 | "It looks generic", "find us a look", "three directions" | `xnm-art-direction`; judging only whether it is generic `xnm-visual-design-review` | `xnm-ideation`, which finds ideas for functions; `xnm-design-system-foundations`, which orders what exists |
 | "Make a page, screen or prototype", also "beautiful", "not generic" | `xnm-figma-to-prototype`: build, open, look, improve | `xnm-art-direction`, when a direction is to be chosen; a chain of skills, which costs time and did not make the look better in our tests |
 | "Have somebody else criticise it and correct it", "before and after" | `xnm-design-workflows` (WF-11) | `xnm-visual-design-review`, which gives an opinion and changes nothing |

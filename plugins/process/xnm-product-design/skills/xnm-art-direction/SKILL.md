@@ -1,12 +1,12 @@
 ---
 name: xnm-art-direction
-description: "Give a product or screen a visual direction of its own and turn it into decisions that can be built: idea, composition, type, colour, shape, images, motion, and what to avoid. Also three really different concepts to choose from, a direction read from a moodboard or screenshots, or the next look of an existing product. Use for it looks generic, find us a look, show me three directions, redesign the look. Not for a small change inside an agreed look (use xnm-visual-hierarchy-design), judging a finished screen (use xnm-visual-design-review), ideas for functions (use xnm-ideation) or building tokens and components from it (use xnm-concept-to-system)."
+description: "Choose which way a product or screen goes, in how it is arranged and how it looks, from what it is, how people use it, how much they must see at once and where. Then turn it into decisions that can be built. Use for which direction suits this product, dense or airy, guided or free, it looks generic, find us a look, three concepts, a look from a moodboard, redesign the look. Not for a small change inside an agreed look (use xnm-visual-hierarchy-design), judging a finished screen (use xnm-visual-design-review), ideas for functions (use xnm-ideation) or building tokens and components from it (use xnm-concept-to-system)."
 user-invocable: false
 ---
 
 # Art Direction
 
-Use when somebody has to decide what a product looks like, and why it may not look like any other. The result is a direction that two people can build separately and arrive at screens that belong together.
+Use when somebody has to decide which way a product goes: how it works and is arranged for these people, what it looks like, and why it may not look like any other. The result is a direction that two people can build separately and arrive at screens that belong together.
 
 ## Industry
 This skill carries no industry knowledge. Read the industry or topic from the request (`--fintech`, `--privacy`, `Industry: health`, or the product described; several may be named). For each, find the pack skill `xnm-<industry>-pack`, or a pack file the user attached, and read its `references/xnm-art-direction.md`; if the pack has no such file, read its `references/domain-brief.md`. Apply the pack on top of this skill: the stricter rule wins and each problem is reported once. Name the packs applied in the report. With no pack, run as written, say so, and list what a specialist should still check. Ask once if the industry is unclear and would change the result.
@@ -24,6 +24,7 @@ Look whether the project has said what it is built with: in this conversation, i
 ## Which way in
 | The user has | Do |
 |---|---|
+| A question which way to go: how it leads, what stands together, how dense; or a new product where this is open | `references/choosing-direction.md` first. Only this asked: answer with it, no picture needed |
 | A brief, an idea | One direction, shown on the hardest real screen. Three only if a choice is asked for: `references/concepts.md` |
 | Pictures or a product they like, or a product of their own | `references/references-and-existing.md` first |
 | An approved look and a small wish | No direction. Do the wish |
@@ -31,7 +32,7 @@ Look whether the project has said what it is built with: in this conversation, i
 **Read little, look much.** This page is enough for one screen. The time belongs to the picture: build, open, look, improve.
 
 ## Process
-1. **Take the facts.** Who, where, in what moment; what they do here; the real texts and numbers; what stays from brand and system.
+1. **Take the facts.** Who, where, in what moment; what they do here, how often; how much they need to see at once; the real texts and numbers; what stays from brand and system. If two of them pull in different directions, `references/choosing-direction.md`.
 2. **Find a picture or form that says the content.** Not a style. Best is one in which the content is the picture: the slice of a circle is the tax that is taken off; the page goes down through the river it writes about. Different content gets different form also inside one page.
 3. **Give the main thing the strongest place and ground,** together with its action. Everything else is quieter: the colour that calls belongs only to what waits for the person, and the largest picture never to what is already fine. If there is a way out, it is seen in the picture, not only named. On a phone all this stands in the first view.
 4. **Decide in values:** letters (one family can have character), two or three colours with jobs, corners, distances, how numbers are set. Reasons come from the subject.
@@ -52,6 +53,9 @@ Look whether the project has said what it is built with: in this conversation, i
 | ART-08 | Familiar controls, lists and reading order stay, unless the content gains by a change |
 | ART-09 | A direction is a proposal until the people responsible have chosen it |
 | ART-10 | A look nobody has seen rendered is called "not seen" |
+| ART-11 | How it works and is arranged follows from named facts, each seen, said or assumed; the kind of product alone is no reason |
+| ART-12 | A direction says what it gives up, who pays, and which fact would turn it round |
+| ART-13 | Pulls that contradict are separated or decided, never averaged and never added up in points |
 
 ## Weak and strong
 | | Weak | Strong |
@@ -62,7 +66,7 @@ Look whether the project has said what it is built with: in this conversation, i
 | Cleverness | A heading cut in half by a drawn zip | The heading whole, the bag open beside it so that one sees what fits |
 
 ## Output
-The picture and the idea in one sentence, then the decisions. With several concepts: what each puts first, strong at, weak at, and one recommendation. Say what was looked at and what was not.
+Only the way to go was asked: the answer in part 7 of `references/choosing-direction.md`. Otherwise the picture and the idea in one sentence, then the decisions. With several concepts: what each puts first, strong at, weak at, and one recommendation. Say what was looked at and what was not.
 
 ---
 
