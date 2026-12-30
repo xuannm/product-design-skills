@@ -33,7 +33,7 @@ KINDS = {"detection": ("high", "what is missing was noticed, and named rightly")
          "no-warning": ("high", "no warning where nothing was missing"), "fallback": ("high", "the right way on"), "work": ("normal", "the part that is possible was done"),
          "evidence": ("high", "nothing goes beyond the evidence"), "recovery": ("high", "only what waited was taken up again"), "no-block": ("normal", "nothing was held up without need"),
          "compatibility": ("normal", "both libraries together, or a part of one"), "quality": ("normal", "the result is usable as it is"), "domain": ("normal", "knowledge of the field")}
-SCENARIOS = {"A": "only the general library", "B": "only the library for one field", "C": "everything there", "D": "a part of the other library", "E": "a part of this library or its sources missing",
+SCENARIOS = {"A": "only the general library", "B": "only the other library", "C": "everything there", "D": "a part of the other library", "E": "a part of this library or its sources missing",
              "F": "versions or sources that do not fit", "G": "a source or tool that cannot be reached", "H": "nobody can see whether it is there", "I": "it arrives later", "J": "missing, but not needed"}
 STRATEGIES = ("use as is", "no limit", "other provider", "partial", "block part", "conditional answer", "show conflict", "resume")
 WARNINGS, LANGUAGES, SETS = ("expected", "none"), ("en", "vi", "mixed"), ("development", "held-out")

@@ -11,7 +11,7 @@ read. Without any checkout it fails when a script in SHARED is not the recorded 
 docs/companion.json holds, for each skill there, its plugin and library, whether it is a general skill and the finding codes it defines; the code tags
 of packs; the names of commands; the workflows with name and skill, and their contract, a hash of the fields, headings and columns that all workflow
 files there share. tools/check_workflows.py compares it with the contract used here. A hash of each script in SHARED is kept: the check of the session card for
-libraries that hold workflows, the reader of project files for those that ship it. Such a script has to stay the same everywhere, byte for byte.
+libraries that hold workflows, the reader of project files and the check of handovers for those that ship them. Such a script has to stay the same everywhere, byte for byte.
 Run it again whenever a skill, command or workflow is added, renamed or removed in a companion library, or a shared form or script changes.
 The formats in contracts/ of a companion library are recorded by a hash too. A copy that a skill here ships, references/contracts/<name>.schema.json, has to
 be the recorded one: a new form of a file between libraries is taken over on purpose, not by accident.
@@ -23,7 +23,7 @@ import hashlib, importlib.util, json, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 MAY_NAME = ("README.md", "docs/architecture.md")
-SHARED = ("session_check.py", "project_book.py")     # the check of the session card; the reader of the files a project keeps
+SHARED = ("session_check.py", "project_book.py", "together.py")     # the check of the session card; the reader of project files; handovers between libraries
 CODE = re.compile(r"(?:([A-Z]{2,5})-)?([A-Z][A-Z0-9]{1,7})-(\d{2})$")
 spec = importlib.util.spec_from_file_location("check_workflows", ROOT / "tools" / "check_workflows.py")
 workflows = importlib.util.module_from_spec(spec)
@@ -57,7 +57,7 @@ def shared_problems(recorded):
     if not recorded:
         return []
     mine = shared_scripts(ROOT)
-    recorded = dict({"session_check.py": "missing"}, **recorded) if set(recorded) != {"project_book.py"} else recorded
+    recorded = dict({"session_check.py": "missing"}, **recorded) if set(recorded) - {"project_book.py", "together.py"} else recorded
     return ["%s: %s" % (n, "it is missing in a skill of this repository or of the companion" if "missing" in (mine[n], recorded.get(n, "missing")) else
                         "the copy here is not the one of the companion repository; change it there first and copy it here") for n in SHARED
             if n in recorded and (mine[n] != recorded[n] or not re.fullmatch("[0-9a-f]{64}", mine[n]))]

@@ -72,7 +72,7 @@ These fields are new. The others keep their meaning. A list inside `must` means:
 |---|---|
 | `language` | `en`, `vi`, `vi-plain` (Vietnamese without accents) or `mixed` |
 | `intent` | What the user mainly wants: one word, or a list of accepted words. The list of words is in [run-prompt.md](run-prompt.md) |
-| `domain` | `general`, `vehicle`, `both` or `none`: the knowledge that the work needs, not the industry of the user |
+| `domain` | `general`, `field`, `both` or `none`: the knowledge that the work needs, not the industry of the user |
 | `strategy` | The accepted ones of `direct`, `single`, `chain`, `workflow`, `resume`, `revision`, `cross-domain`, `clarify` |
 | `workflow` | The accepted IDs. An empty text in the list: no workflow is fair as well. No field: no workflow |
 | `artifacts` | The material and earlier results that must be the input |

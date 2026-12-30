@@ -49,7 +49,8 @@ MEASURES = (   # key, words in the report
 INTENTS = ("understand", "explain", "explore", "research", "analyze", "define", "create", "design", "prototype", "generate alternatives",
            "compare", "review", "critique", "audit", "validate", "improve", "rewrite", "translate", "document", "specify", "prepare handoff",
            "verify implementation", "investigate defects", "analyze change impact", "summarize", "plan", "resume", "update existing work", "none")
-DOMAINS = ("general", "vehicle", "both", "none")
+FIELD = pathlib.Path(__file__).resolve().parents[2] / "tools" / "local_checks.json"      # "field": the word a library uses for its own field in `domain`
+DOMAINS = ("general", "both", "none", "field") + tuple(filter(None, [json.loads(FIELD.read_text(encoding="utf-8")).get("field") if FIELD.exists() else None]))
 STRATEGIES = ("direct", "single", "chain", "workflow", "resume", "revision", "cross-domain", "clarify")
 ROUTE_FIELDS = {"intent": str, "domain": str, "strategy": str, "workflow": str, "asks": str, "artifacts_used": list,
                 "constraints_kept": list, "deliverables": list, "claims": list}

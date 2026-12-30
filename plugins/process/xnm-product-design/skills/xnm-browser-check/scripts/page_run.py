@@ -13,7 +13,7 @@
   --locale vi-VN       language of the browser (default en-US)       --scale 2          device pixels for each CSS pixel
   --timeout 10         seconds for loading, and at most for each step
   --out FOLDER         run.json and pictures (default: page-run); --format jpeg for smaller pictures
-  --profiles-file F    more window sizes, for example those of a companion library
+  --profiles-file F    more window sizes, for example those of your project
   --authorized URL     open this address although it is not on this computer; only with the consent of whoever runs it
   --allow-origin URL   let the page load from this origin too, for example a font server
 

@@ -10,7 +10,7 @@ You do not have to choose one. Say what you need, as in [asking in plain words](
 - [How a workflow runs](#how-a-workflow-runs)
 - [Going on another day](#going-on-another-day)
 - [Handing over to another person](#handing-over-to-another-person)
-- [With a library for one field](#with-a-library-for-one-field)
+- [With another library](#with-another-library)
 - [Examples to read](#examples-to-read)
 
 More: [guide for designers](designer-guide.md) with three tasks for the first week, and [guide for design leads](lead-guide.md).
@@ -112,25 +112,24 @@ What a card looks like: [guide for designers](designer-guide.md#the-session-card
 ## Handing over to another person
 Give the card, the files it names, and three sentences: what is decided, what is open, what to do first. The other person needs nothing from your chat. What a lead looks at, and what counts as an approval: [guide for design leads](lead-guide.md).
 
-## With a library for one field
-Some products need knowledge that the general skills do not have. It can come as a pack, or as a library with workflows of its own.
+## With another library
+Some jobs need knowledge that the general skills do not have. It can come as a pack, or from another library that you have installed, such as the one for [texts in several languages](../localization.md).
 
 ```mermaid
 flowchart TB
-  product["The product, and where it is used"] --> field{"Is its field covered<br/>by something installed?"}
-  field -->|"no"| general["General workflow"]
-  field -->|"by a pack"| pack["General workflow,<br/>pack applied in each step"]
-  field -->|"by a library with workflows"| own["Workflow of that library"]
-  own -.->|"parts it does not cover"| general
-  general --> result["One result,<br/>each problem once"]
+  request["Your request"] --> see{"Does something installed<br/>cover a part of it?"}
+  see -->|"no"| general["General workflow"]
+  see -->|"a pack"| pack["General workflow,<br/>pack applied in each step"]
+  see -->|"another entry skill"| own["It makes its part<br/>and gives it back"]
+  own --> result["One result,<br/>each problem once"]
+  general --> result
   pack --> result
-  own --> result
   general -.-> gaps["What a specialist<br/>should still check"]
 ```
 
-In words: the product and the place where it is used decide, not a word in your request. A pack such as `xnm-fintech-pack` adds rules to every step. A library with workflows of its own comes first for the parts it covers; general skills or a general workflow do the rest. Either way you get one result. Dashed: the general workflow is brought in only for parts that the other one leaves open, and when nothing covers the field, the answer lists what a specialist should check.
+In words: what you want and the material decide, not a word in your request. A pack such as `xnm-fintech-pack` adds rules to every step. Another library makes the part that its own description covers. One of them leads and gives you one answer. Dashed: when nothing covers a part, the answer lists what a specialist should check.
 
-How the packs work: [industry packs](../industry-packs.md). What each library may know of the other: [how the libraries work together](../architecture.md#how-the-libraries-work-together).
+You name no library and no skill for this. The rules for dividing, handing over and joining: [working with other installed libraries](../../plugins/process/xnm-product-design/skills/xnm/references/together.md). How the packs work: [industry packs](../industry-packs.md).
 
 ## Examples to read
 [Three worked examples](../examples/workflows/README.md) show whole jobs with input, results and session cards: a requirement that becomes a prototype, a design that goes to developers, an API that changes. All material in them is invented.

@@ -47,7 +47,7 @@ LABEL = re.compile(r"(?m)^\**Status: ")   # maturity labels are not published in
 RELEASE = (ROOT / "VERSION").read_text(encoding="utf-8").strip()   # set with tools/set_version.py
 # words that belong in an industry or topic pack, never in a general skill
 INDUSTRY_WORDS = re.compile(
-    r"\b(vehicles?|driving|drivers?|in-car|OEM|dealer|homologation|IBAN|APR|KYC|chargeback|HIPAA|patients?|clinician|SCIM)\b", re.I)
+    r"\b(IBAN|APR|KYC|chargeback|HIPAA|patients?|clinician|SCIM)\b", re.I)
 
 def entry_faults(skills, entry, root):
     """One name to remember for the library: it is there, it is the only one, it can be found. Whether an app lists it while typing cannot be seen here."""

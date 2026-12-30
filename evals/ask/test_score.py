@@ -185,7 +185,7 @@ case("required: one of a group is enough", value(either, dec3(strategy="chain", 
 case("required: a group without any of its skills", value(either, dec3(), "required") == [1, 2] and run([either], [dec3()])["measures"]["support_recall"] == [1, 2])
 case("required without must: one of the accepted first skills", value(req3(), dec3(first_skill="xnm-z", chain=["xnm-z"]), "required") == [0, 1])
 case("forbidden skill also costs the border measure", value(req3(tests=["installation"], **{"not": ["xnm-c-d"]}), dec3(chain=["xnm-a-b", "xnm-c-d"]), "across") == [0, 1])
-case("wrong domain", value(req3(tests=["wrong domain"]), dec3(domain="vehicle"), "domain") == [0, 1] and value(req3(tests=["wrong domain"]), dec3(domain="vehicle"), "across") == [0, 1])
+case("wrong domain", value(req3(tests=["wrong domain"]), dec3(domain="field"), "domain") == [0, 1] and value(req3(tests=["wrong domain"]), dec3(domain="field"), "across") == [0, 1])
 case("a request away from the border is not in that measure", value(req3(), dec3(), "across") == [0, 0])
 
 # several intents, limits, material: texts that somebody has to judge
