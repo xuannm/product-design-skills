@@ -50,6 +50,8 @@ This skill carries no industry knowledge. Read the industry or topic from the re
 8. **Have the designer confirm** the list: reasons, groupings and anything changed on purpose that the comparison could not see (a prototype interaction, a variable value).
 9. **Hand the log** to `xnm-design-release-notes`; update the specification with `xnm-spec-writer` and the traceability with `xnm-spec-traceability` where changes touch requirements.
 
+Rules, branches and criteria of flow boards are compared from the file of the flows, with the tests to run again: `flow-specs.md` in the references of `xnm-figma-production`. This skill compares the drawn screens.
+
 ## Rules
 | Code | Rule |
 |---|---|

@@ -46,6 +46,8 @@ Look whether the project keeps research: in this conversation, its instructions,
 3. Where the design does not show something (timeouts, limits, backend logic): write `[TO CONFIRM: specific question]` (light) or `[TBD – who – by when]` (V-model); never invent a value.
 4. End of document: open questions, grouped by who must answer (PO, dev, client, legal).
 
+A feature that the team reads as flows in Figma can carry its rules, data and criteria beside the screens: `flow-specs.md` in the references of `xnm-figma-production`. Use one of the two as the source, not both.
+
 ## Rules for both modes
 - **After each action** the spec says where one lands, how the result is seen, and what of the place before is kept (`after-the-action.md` in the references of `xnm-interaction-flow-design`).
 - **Pictures** to hand over: format by kind, widths, cut, words, what if it fails: `references/images.md`.
