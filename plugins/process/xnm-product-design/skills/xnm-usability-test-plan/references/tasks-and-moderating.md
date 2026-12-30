@@ -22,7 +22,7 @@ Check each task against this list: could the participant succeed by matching a w
 
 ## The session
 
-1. **Welcome.** Who you are, what will happen, how long. "We are testing the design, not you. Nothing you do is wrong." Ask consent to record.
+1. **Welcome.** Who you are, what will happen, how long. "We are testing the design, not you. Nothing you do is wrong." The consent form was read before; say once more what is recorded and who sees it, and ask again before the recording starts.
 2. **Warm-up questions** about their own context. They also check the screener.
 3. **Think-aloud instruction** (qualitative mode only): "As you go, say what you are looking at, what you are trying to do and what you expect to happen. I may stay quiet or remind you to keep talking. I cannot help during the tasks, but everything you run into is useful to us." Let them practise on something unrelated for a minute.
 4. **Tasks.** Read each one aloud and hand it over in writing.
@@ -65,3 +65,9 @@ Run it one or two days before the first session, with one person who has not see
 - [ ] The note-taking form captures what the analysis needs
 
 Change what failed, note what was changed, and exclude the pilot from the results. If the changes were large, pilot again.
+
+**Sources:** realistic tasks, acting instead of describing, no clues: Marieke McCloskey, "Turn User Goals into Task Scenarios for Usability Testing", Nielsen Norman Group (2014). The table for moderating and the checklist are common practice.
+
+---
+
+© 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

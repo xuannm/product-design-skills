@@ -80,6 +80,8 @@ A question about known things: the answer, then up to five entries. An update: t
 ## Needs a decision
 ```
 
+**Sources:** what others keep in a repository: Maria Rosala, "Research Repositories 101", Nielsen Norman Group (2024). Files, IDs and the script are our own.
+
 *Lite version: the scripts and test data are left out to keep this file small. Without them, record every script check as NOT_CHECKED; the full version is the file of the same name without `.lite`.*
 
 ---
@@ -94,7 +96,7 @@ Read with `xnm-research-repository`, or by a skill that reviews, specifies or de
 Not every one. Take those the work turns on, usually up to five: what the user has to do first, what is left out or hidden, the order of steps, what is asked of people, a default, a promise in the text, whatever is hard to undo or was disputed. A spacing, a component of the design system or a common convention needs no research.
 
 ## 2. Look it up
-1. By link: `research_book.py support <files>` lists decisions, requirements and solutions with their state; `--ids "REQ-4; DE-2"` only those on the screen.
+1. By link: `research_book.py support <files>` lists decisions, requirements and solutions with their state; `--ids "REQ-4; DEC-002"` only those on the screen.
 2. By meaning: `find --words` with the words of the screen and with those people use, also in the other languages of the files. A choice often has no ID, and an insight about it exists all the same.
 3. **Read the entry.** A link shows that somebody saw a connection, not that the evidence says it. Same users, same situation, same version?
 
@@ -205,7 +207,7 @@ Say of each file whether it was read whole, in part or not. A screen that was no
 | `look file` | what was understood |
 | `check files` | doubled IDs and words, IDs written differently, broken links, no source, other version, unclear dates, statements that rest on nothing or on something replaced, two definitions, private data (place only, not the content); predictions whose day has come, that cannot fail, that were written after the release, or whose result was not kept |
 | `trace files`, `trace files --from ID` | what rests on what |
-| `support files`, `support files --ids "REQ-1; DE-2"` | each decision, requirement and solution with one state: contradicted, replaced, old evidence, assumption, need shown (a solution), evidence; participants, sources, how sure |
+| `support files`, `support files --ids "REQ-1; DEC-002"` | each decision, requirement and solution with one state: contradicted, replaced, old evidence, assumption, need shown (a solution), evidence; participants, sources, how sure |
 | `tree files`, `--mermaid tree.md` | the tree of opportunities and its thin places, the most important first |
 | `find files --words "…"` | entries that hold the words, without accents and capitals. Search again with other words and languages; it does not know synonyms |
 | `compare new.csv files` | same, same words under another ID, ID taken, new |
@@ -237,7 +239,7 @@ Read with `xnm-research-repository`, or in workflow WF-12. The first steps (evid
 |---|---|---|---|
 | Insight | why something happens, for whom | IN- | `xnm-research-synthesis`, checked with `xnm-research-review` |
 | Need | what people have to get done, no solution | ND- | `xnm-persona-jtbd` |
-| Opportunity | where helping would matter most | OP- | `xnm-prioritization` |
+| Opportunity | a need chosen because helping there would matter most. In an opportunity tree both stand on one level | OP- | `opportunity-tree.md` in the references of `xnm-discovery-plan`; ranked with `xnm-prioritization` |
 | Principle | what a good solution here always does, so that two solutions can be compared | PR- | this page |
 | Hypothesis | if we …, then …, because …; wrong if … | HY- | `xnm-ideation` |
 | Requirement | what the product must do | as in the project, or `REQ-` | `xnm-requirements-analysis`, `xnm-spec-writer` |

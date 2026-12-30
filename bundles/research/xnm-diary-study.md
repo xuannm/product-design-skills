@@ -61,6 +61,8 @@ No industry knowledge stands here. If the request names or shows an industry or 
 ## Findings (only when entries are provided): timelines, themes, limits
 ```
 
+**Sources:** ways to trigger an entry, 5 to 12 people who are alike, pilot, pay in parts, talk at the end: Kim Flaherty, "Diary Studies", Nielsen Norman Group (2024).
+
 ---
 
 © 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

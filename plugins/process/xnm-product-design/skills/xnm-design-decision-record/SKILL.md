@@ -34,6 +34,7 @@ This skill carries no industry knowledge. Read the industry or topic from the re
    | Observed elsewhere | From a benchmark or published research; give the source |
    | Constraint | A requirement, a law, a technical limit; give the ID or the document |
    | Judgement | The team's experience; say whose |
+   Strength says where the evidence comes from. How sure a finding is, is another question: take over its level from `xnm-research-review` with its ID.
    Evidence that argues against the chosen option is recorded too.
 5. **Record the decision:** the option chosen, the reason in two or three sentences, and the trade-off accepted, in plain words: what was given up, and for whom.
 6. **Record who decided and how:** the person with the authority, those consulted, the date, and anyone who disagreed and why. A decision nobody owned is recorded as `not decided`.
@@ -89,6 +90,8 @@ And the list:
 ```
 | ID | Question | Decision | Date | Status |
 ```
+
+**Sources:** context, decision, status and consequences, and a new record instead of an edited one: Michael Nygard, "Documenting Architecture Decisions" (2011), here carried over from software to design. The prediction is our own addition.
 
 ---
 

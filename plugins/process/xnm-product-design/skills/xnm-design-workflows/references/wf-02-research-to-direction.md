@@ -15,7 +15,7 @@
 ## Steps
 | Step | Does | Skill | Takes | Makes | Goes on when | Quick |
 |---|---|---|---|---|---|---|
-| S1 | Orders the material and finds the patterns, with what was seen apart from what it may mean | `xnm-qualitative-analysis`; `xnm-research-synthesis` if several studies or notes and numbers speak to the same question | IN-1, IN-2 | R1 themes with evidence and gaps | every theme names its sources as "n of N", and what speaks against it stands beside it | yes, the strongest themes |
+| S1 | Orders the material and finds the patterns, with what was seen apart from what it may mean | `xnm-qualitative-analysis`; `xnm-research-synthesis` if several studies or notes and numbers speak to the same question | IN-1, IN-2 | R1 themes with evidence and gaps | every theme names its participants as "n of N", and what speaks against it stands beside it | yes, the strongest themes |
 | S2 | Checks what the numbers can carry. Only if a statement rests on numbers | `xnm-ux-statistics` | IN-2, IN-3 | R2 note on the numbers | every number used later has its sample and its uncertainty, or is marked as not usable | only for the main claim |
 | S3 | Says who the users are and what they try to get done | `xnm-persona-jtbd`; `xnm-journey-map-service-blueprint` if the experience crosses channels or teams | R1, R2, IN-4 | R3 user needs | every need points to a theme or is marked assumed | one to three needs, no persona |
 | S4 | Turns needs into opportunities and ranks them | `xnm-prioritization` | R1, R2, R3 | R4 ranked opportunities | each one is a need or an obstacle, not a feature, and its rank has a reason | yes, the first three |
@@ -34,7 +34,7 @@
 | No direction is wanted yet | Stop after S4 |
 
 ## When something is missing
-No research questions: work with "what stands in people's way" and say so. No information about the participants: leave the groups open and invent no persona. No numbers: say how many sources, never how common something is. Notes that hold only summaries: use them, without quotations.
+No research questions: work with "what stands in people's way" and say so. No information about the participants: leave the groups open and invent no persona. No numbers: say how many participants, never how common something is. Notes that hold only summaries: use them, without quotations.
 
 ## Results
 | Result | For whom | Made of |
@@ -46,7 +46,7 @@ No research questions: work with "what stands in people's way" and say so. No in
 | What research has not answered | researcher | R1, R2 |
 
 ## People
-Someone who was in the sessions checks the themes, because grouping by similar words can miss the meaning. The product owner chooses the direction. It stays a recommendation until then.
+Someone who was in the sessions checks the themes, because grouping by similar words can miss the meaning. The product owner chooses the direction. It stays a recommendation until then. The choice, what spoke against it and what would reopen it are kept with `xnm-design-decision-record`.
 
 ## Done when
 Every insight leads back to its sources, observation and interpretation are apart, the opportunities have an order with reasons, a direction is recommended or left out on purpose, and the gaps are named.

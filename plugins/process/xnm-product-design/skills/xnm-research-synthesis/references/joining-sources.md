@@ -51,7 +51,7 @@ The newest study does not win because it is new. An old careful one can still ho
 ## Matrix
 | Finding | Interviews (n, date) | Survey (n, base) | Analytics (unit, period) | Tickets | Relation | How sure, and why |
 |---|---|---|---|---|---|---|
-| F1 … | 5 of 8: P1, P3… | not asked | 34% of visits | same people as P1, P3 | complementary | fairly sure: two independent sources; mobile only |
+| F1 … | 5 of 8: P1, P3… | not asked | 34% of visits | same people as P1, P3 | complementary | moderate: two independent sources; mobile only |
 
 "Not asked", "no answer" and "no" are three different cells.
 

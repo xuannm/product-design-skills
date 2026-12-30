@@ -31,6 +31,8 @@ A field that the material does not fill stays empty or says "not stated". Names 
 | Hypothesis | could be wrong, with what would show it | If the newest is marked, nobody opens an old one in a test |
 | Recommendation | what to do | Mark the newest list |
 
+In the study book of `xnm-discovery-plan`: "said" with quotation marks is verbatim, without them a paraphrase; "seen" is an observation; "reading" is an interpretation.
+
 In an answer the kinds can stand in one paragraph as long as the wording shows which is which: "said", "did", "this suggests", "we have not tested". A participant's idea for a feature is a verbatim statement about a wish, not a requirement.
 
 ## Quoting

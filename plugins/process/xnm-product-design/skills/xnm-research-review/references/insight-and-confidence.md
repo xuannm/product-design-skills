@@ -77,6 +77,8 @@ Material: changes what may be concluded. Minor: worth correcting. Mention minor 
 | Assumption not named; limits missing; wording stronger than the evidence | minor to material |
 | Source not given although it can be found | minor |
 
+**Sources:** that the level belongs to a finding and comes from method, coherence, amount and fit of the data: compare GRADE-CERQual, Lewin and others, Implementation Science (2018), whose levels are high, moderate, low and very low. It was made for reviews of published studies; our levels, the ladder and the checks are our own.
+
 ---
 
 © 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

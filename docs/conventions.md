@@ -19,6 +19,10 @@ One set of names, IDs, levels and table layouts, so that the output of one skill
 | Check of a skill | `<GROUP>-<nn>` | `ACT-01` | A group belongs to one skill only (checked) |
 | Check of a pack | `<TAG>-<GROUP>-<nn>` | `FIN-PAY-01` | Tags: `SAAS`, `FIN`, `ECOM`, `HLTH`, `PRV`, `LGL` (checked) |
 | Finding | a running number within one report | `#7` | Becomes `id` when published |
+| Study | `Q`, `I`, `T`, `S`, `P` and a number; `SES-<nn>` | `Q1`, `I3`, `P01` | Research question, interview question, task, screener question, participant, session |
+| Research | `EV-`, `IN-`, `ND-`, `OP-`, `PR-`, `HY-`, `VA-` and a number | `EV-001`, `IN-07` | Evidence, insight, need, opportunity, principle, hypothesis, validation or prediction |
+| Opportunity tree | `OC-`, `OP-`, `SO-`, `AS-` and a number | `OC-01` | Outcome, opportunity, solution, assumption |
+| Decision | `DEC-<nnn>` | `DEC-012` | Written by `xnm-design-decision-record` |
 
 An ID is never reused for something else, and never renumbered when an item is removed.
 

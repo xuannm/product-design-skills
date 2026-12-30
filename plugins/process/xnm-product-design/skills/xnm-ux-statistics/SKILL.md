@@ -64,9 +64,9 @@ No industry knowledge stands here. If the request names or shows an industry or 
 | STAT-05 | Many comparisons on one dataset are corrected or flagged |
 | STAT-06 | Correlation is not reported as cause |
 | STAT-07 | Who was sampled, and who was not, is stated with every number |
+| STAT-08 | Computed results come from running the calculation, with the script where it has the case, never from estimation by eye |
 | STAT-09 | A sample size is given only with its assumptions: base rate or spread, precision or smallest difference that matters, significance level, power, design. What the user did not give is asked for or declared, with the result for two or three values |
 | STAT-10 | A margin of error or interval for a whole population needs a random draw from it, or a named model with checked assumptions. For volunteers, panels and quotas the figure describes those who answered |
-| STAT-08 | Computed results come from running the calculation, with the script where it has the case, never from estimation by eye |
 
 ## Weak and strong
 | | Weak | Strong |

@@ -31,7 +31,7 @@ No industry knowledge stands here. If the request names or shows an industry or 
    | Success rate | Share who ended at a correct location |
    | Directness | Share who got there without backtracking |
    | Time | How long it took |
-   | First click | Where people started: a wrong first click usually predicts failure |
+   | First click | Where people started: a wrong first click often goes with failure |
    | Paths and destinations | Where wrong answers ended, which shows competing labels |
 6. **Conclude:** labels that mislead, categories that overlap, items in the wrong place, and the changes to test again.
 
@@ -63,6 +63,8 @@ No industry knowledge stands here. If the request names or shows an industry or 
 ## Problems found: label, hierarchy or placement
 ## Recommended changes and what to re-test
 ```
+
+**Sources:** what success, directness and first click mean: Page Laubheimer, "Tree Testing Part 2: Interpreting the Results" (2024), and few people for reasons, more for figures: "Tree Testing: Evaluate Menu Labels and Categories" (2023), both Nielsen Norman Group. About 50 is our planning default: a rate then carries up to 14 points either way.
 
 ---
 

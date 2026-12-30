@@ -55,11 +55,13 @@ Build a matrix before saying "segment A does this": rows are people grouped by s
 - **The odd case.** Look for the person who does not fit and ask what is different: situation, role, tool, luck. It either limits the theme ("only where…"), changes it, or stays unexplained and is reported so. An outlier is not an error until a fault in the data is shown.
 
 ## Saturation
+It belongs to code book analysis and to counting new codes. In reflexive thematic analysis it is no fitting measure, since themes are made by reading and not found lying there: say instead why the material is rich and varied enough for the question.
+
 A claim that nothing new comes up needs all of: who was chosen and from which groups, the order of the sessions, analysis that went along with them, and a list showing in which session each code first appeared. Then: "the last three of nine sessions brought no new code on question 2; question 4 was still changing."
 
 Transcripts handed over in one pile show none of this. Then write: "Whether more interviews would add something cannot be told from this material." Never read saturation from the number of people alone, and never for a group from which nobody was asked.
 
-**Sources:** for themes as shared meaning, and against agreement figures in reflexive analysis: Virginia Braun and Victoria Clarke, "Answers to frequently asked questions about thematic analysis" (2019).
+**Sources:** for themes as shared meaning, and against agreement figures in reflexive analysis: Virginia Braun and Victoria Clarke, "Answers to frequently asked questions about thematic analysis" (2019). Against saturation there: the same authors, "To saturate or not to saturate? Questioning data saturation as a useful concept for thematic analysis and sample-size rationales", Qualitative Research in Sport, Exercise and Health (online 2019), read in its abstract.
 
 ---
 

@@ -40,12 +40,14 @@ Look whether the project keeps research: in this conversation, its instructions,
 
 State which method is used and why it fits the context and the team.
 
+Confidence in RICE is a planning figure of the team: fix before scoring which percentage stands for which kind of evidence, and keep the level from `xnm-research-review` (strong to insufficient) in words beside it. It never becomes a statement about the research.
+
 ## Process
 1. Agree the criteria and the scale, with a definition for each score value, before scoring anything.
 2. Score each item, writing the evidence beside each score. A score with no evidence is marked as a guess, and its confidence lowered.
 3. Rank, then look at the result critically: does anything rank high only through one generous guess? What changes if the least certain scores move by one step?
 4. Note dependencies that override the ranking.
-5. Record what was decided and what was dropped.
+5. Record what was decided and what was dropped; a choice that is costly, disputed or hard to undo with `xnm-design-decision-record`.
 
 ## Rules
 | Code | Rule |
@@ -61,7 +63,7 @@ State which method is used and why it fits the context and the team.
 | | Weak | Strong |
 |---|---|---|
 | Criteria | Agreed after seeing the scores | Criteria and what each score value means, fixed before scoring |
-| Score | "Impact: 5" with no reason | "Impact: 5: raised in 7 of 8 interviews and 31 tickets"; a guess marked as a guess |
+| Score | "Impact: 5" with no reason | "Impact: 5: people lose what they typed and start again (seen with 3 of 8 participants). Reach: 31 tickets in June." How bad and how many stand apart; a guess is marked as a guess |
 | Effort | Estimated by the person who wants the item | Estimated by the people who will build it |
 | Result | A ranked list presented as the decision | The ranking, which ranks depend on guesses, and the decision taken by its owner |
 | Method | RICE for five ideas in a workshop | A method that fits: a quick impact and effort grid for a first cut, RICE where reach data exists |
@@ -75,6 +77,8 @@ Method and why · Criteria and scales · Who scored
 ## Dependencies and constraints that change the order
 ## Decision: do now, do later, not doing, with owners
 ```
+
+**Sources:** RICE: Intercom, "RICE: Simple prioritization for product managers". The other methods are common practice; the rules are our own.
 
 ---
 

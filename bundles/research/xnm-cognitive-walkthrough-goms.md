@@ -73,6 +73,8 @@ Persona · Context · Steps · Estimated total <s> · Glances <n> · Total glanc
 ## Assumptions and limits of the estimate
 ```
 
+**Sources:** the four questions: Cathleen Wharton, John Rieman, Clayton Lewis and Peter Polson, "The Cognitive Walkthrough Method: A Practitioner's Guide" (1994). The operators: Stuart Card, Thomas Moran and Allen Newell, "The Keystroke-Level Model" (1980); the values for touch and glances are estimates to be replaced by your own.
+
 ---
 
 © 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

@@ -82,6 +82,11 @@ with tempfile.TemporaryDirectory() as tmp:
     for part in ("EV-001 stands 2 times", "'P77' is not in", "P01 was not in session SES-02", "'I9' does not exist", "P01 has notes, but consent", "P02 has withdrawn", "P01, Q1: marked as told"):
         check("found: " + part, code == 1 and part in wrong)
 
+    # a second study of the same project counts on, and each note names its study
+    run("make", study("second", id="ST-02", first_participant=7, first_evidence=201), tmp / "second")
+    later = k.read_book(tmp / "second" / "study-book.xlsx")
+    check("the second study counts on", later["Notes"][1][0] == "EV-201" and later["Notes"][1][9] == "ST-02" and later["Participants"][1][0] == "P07" and later["Coverage"][1][0] == "P07")
+
     # another language: the book is still read, because the hidden sheet knows what is what
     other = {key: ("ü " + v if isinstance(v, str) else ["ü " + x for x in v]) for key, v in k.L.items()}
     check("translated: %s" % run("make", study("t", labels=other, tasks=tasks, language="de"), tmp / "t")[1], run("status", tmp / "t" / "study-book.xlsx")[0] == 0)

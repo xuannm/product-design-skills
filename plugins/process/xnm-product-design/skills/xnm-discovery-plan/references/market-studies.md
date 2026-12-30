@@ -9,7 +9,7 @@ Read when the question is larger than one feature. First the decision, then the 
 | Who does this, how often, with what, what do they think of it | usage and attitudes | many, chosen with care | shares, occasions, what is used today | why |
 | Which groups exist | talks first to find what divides, then many to size the groups | few, then many | groups by need or behaviour | groups that stay true for ever |
 | What is hard, what do they do instead | needs | few and different | difficulties, ways round | how common |
-| Which need first | rate importance and how well it is met today, for needs that were found before | many | an order | needs nobody listed |
+| Which need first | importance and how well it is met today, for needs that were found before: `opportunity-score.md` in the references of `xnm-persona-jtbd`; many items against each other: `maxdiff.md` in the references of `xnm-survey-design` | many | an order | needs nobody listed |
 | Is this idea understood, does it matter | concept test: `concept-test.md` | few, or many to compare | what is unclear, for whom it matters | sales |
 | How are we seen | brand study, below | many; users and non-users apart | known, associated with, considered | the reason for a change |
 | How does it go after the start | use, support, short questions in place, talks with those who stopped | users and leavers | where it fails to keep its promise | the market |

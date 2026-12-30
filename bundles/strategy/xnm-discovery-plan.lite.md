@@ -25,7 +25,7 @@ No industry knowledge stands here. If the request names or shows an industry or 
 
 If one of these is missing, assume the likeliest, say so in the answer and go on. Ask only when two readings lead to different studies, and then one question.
 
-## Which of three jobs
+## Which job
 | Asked | Do |
 |---|---|
 | "We want to find out why…", "which method?", "how should I study this?" | Steps 1 to 5. Usually one page |
@@ -54,7 +54,7 @@ If one of these is missing, assume the likeliest, say so in the answer and go on
 5. **Method.** The question decides: does it ask what people do, can do, say, or how many, or what caused something? Then access, time, risk and what exists: `references/method-choice.md`. Recommend one way, say in a line why, what it cannot show, whom to recruit, and the runner-up with what would make it better. Then one line for each likely result: if we see this, we do that. Two results that lead to the same step mean a smaller study, or none.
 6. **Plan** who does what and by when, with a fixed end date and what counts as enough to decide. Discovery that never ends is a failure mode.
 7. **Synthesise** (`xnm-qualitative-analysis` for one set of notes, `xnm-research-synthesis` for several sources), then frame the problem: a problem statement, the outcomes wanted and how they would be measured (`xnm-ux-metrics-heart`), what is out of scope.
-8. **Decide next:** ideas (`xnm-ideation`), more research on a named gap, or stop because the problem is not worth solving. Stopping is a valid result.
+8. **Decide next:** ideas (`xnm-ideation`), more research on a named gap, or stop because the problem is not worth solving. Stopping is a valid result. Whichever it is, keep the decision with its evidence: `xnm-design-decision-record`.
 
 ## Rules
 | Code | Rule |
@@ -90,6 +90,8 @@ Short answer: the way to go and why · what it will not show · whom to ask and 
 ## Findings (once research is done), each labelled evidence or assumption
 ## Problem statement · Desired outcomes and measures · Out of scope
 ```
+
+**Sources:** understanding the problem before solutions, and that a discovery may end without a project: Maria Rosala, "Discovery: Definition", Nielsen Norman Group (2020). The levels of questions and the rules are common research practice; the references name their own sources.
 
 *Lite version: the scripts and test data are left out to keep this file small. Without them, record every script check as NOT_CHECKED; the full version is the file of the same name without `.lite`.*
 
@@ -155,7 +157,7 @@ Then help at once: two or three cases as a table ("if ± 5 points for all: …; 
 | which of two is better | difference that matters, spread, same or different people. Not a question of representing everybody |
 
 ## How many
-**To understand:** no number is a rule. Start with a few for each group that may really differ, analyse as you go, go on while something new comes, and say why you stopped. Wide question, different people, thin talk: more. Narrow question, alike, rich talk: fewer.
+**To understand:** no number is a rule. Start with a few for each group that may really differ, analyse as you go, go on while something new comes, and say why you stopped. Wide question, different people, thin talk, an interviewer new to it: more. Narrow question, alike, rich talk: fewer. A fixed number for each group is often more than needed.
 
 **To count:** the number follows from precision or the smallest difference that matters, base rate, level, power, design and how many will not answer; for groups, the number per group. If the whole population is small, that lowers it. Calculate with `xnm-ux-statistics`.
 
@@ -254,7 +256,7 @@ Read when the question is larger than one feature. First the decision, then the 
 | Who does this, how often, with what, what do they think of it | usage and attitudes | many, chosen with care | shares, occasions, what is used today | why |
 | Which groups exist | talks first to find what divides, then many to size the groups | few, then many | groups by need or behaviour | groups that stay true for ever |
 | What is hard, what do they do instead | needs | few and different | difficulties, ways round | how common |
-| Which need first | rate importance and how well it is met today, for needs that were found before | many | an order | needs nobody listed |
+| Which need first | importance and how well it is met today, for needs that were found before: `opportunity-score.md` in the references of `xnm-persona-jtbd`; many items against each other: `maxdiff.md` in the references of `xnm-survey-design` | many | an order | needs nobody listed |
 | Is this idea understood, does it matter | concept test: `concept-test.md` | few, or many to compare | what is unclear, for whom it matters | sales |
 | How are we seen | brand study, below | many; users and non-users apart | known, associated with, considered | the reason for a change |
 | How does it go after the start | use, support, short questions in place, talks with those who stopped | users and leavers | where it fails to keep its promise | the market |
@@ -342,11 +344,7 @@ Logs, tickets, search words, sales calls, an old study, a colleague at the count
 Access for all: a way to take part without a camera, without fast internet, with a screen reader or a helper, in their language, outside working hours; travel paid. A panel or tool that shuts people out is a sampling fault.
 
 ## How many people?
-Ways to choose them, and what each allows one to say: `choosing-people.md`.
-
-**To understand** (interviews, observation, qualitative tests): no formula gives the number. Decide by how different the people are, how wide the question is, and how much a missed case would cost. Start with a handful for each group that may really differ, analyse as you go, and go on while new sessions still change the picture. Say this, and that it shows what exists, not how common it is.
-
-**To measure:** the number follows from what must be told apart. Needed: the measure and its base rate, the margin of error wanted or the smallest difference that would change the decision, significance level and power, the design (same or different people, one or two sides), how many will drop out or not answer. If somebody cannot give them, show two or three cases with declared assumptions and let the difference decide. Calculate with `xnm-ux-statistics`; never quote a number as a rule. A large number does not repair a bad way of choosing people.
+To understand, no number is a rule; to measure, it is calculated from what must be told apart. Ways to choose people, how many, and what each allows one to say: `choosing-people.md`.
 
 ## What to hand over
 1. The way to go. 2. Why it fits this question. 3. The runner-up, and what would make it better. 4. What each costs in time and people, as far as known. 5. What it cannot show. 6. Whom to recruit, how, and who would be missed. 7. What to prepare. 8. How the material will be analysed, and which result leads to which decision.
@@ -367,6 +365,8 @@ Read with `xnm-discovery-plan` when somebody asks what to research next, when se
 | **Solution** | one way to meet this opportunity | an answer to the whole tree | `xnm-ideation` |
 | **Assumption** | what has to be true for the solution to work, as a sentence that can be wrong: "volunteers note every return on the same day" | "users will like it" | see below |
 | **Test** | the smallest look that can show the assumption wrong | a test of the whole idea | the method that fits: `method-choice.md` |
+
+Needs that already have an ID (`ND-`) stand on the level of opportunities and keep it; they are not written again as `OP-`.
 
 A child is a part of its parent: whoever solves it has solved a piece of the one above. Opportunities on one level do not overlap; the steps of what people go through are a good first level. Two parents fit: the wording is too wide.
 
@@ -499,7 +499,7 @@ Read with `xnm-discovery-plan` when somebody wants to run a study and needs the 
 2. **Ask once, in one message,** only for what changes the material and cannot be assumed: who decides what and by when; whom to ask; how it takes place and how long; what is recorded; and for the consent form: who is responsible and can be written to, how long data is kept and where, which services handle it, and whether an AI service will. Offer a suggestion for each. No answer: go on and leave the place open.
 3. **Write the content** with the skill that holds the method: questions and screener with `xnm-user-interviews`, tasks with `xnm-usability-test-plan`, a visit on site with its `contextual-inquiry.md`. Check it with `plan-check.md`: does every research question have something that asks it, and does each question serve one?
 4. **Describe the study** in `study.json`. `python scripts/study_kit.py example` prints a pattern with every field.
-   - IDs: `Q1` research question, `I1` interview question, `T1` task, `S1` screener, `A` group. The script gives participants `P01`, sessions `SES-01`, evidence `EV-001`. They stay the same to the end of the study.
+   - IDs: `Q1` research question, `I1` interview question, `T1` task, `S1` screener, `A` group. The script gives participants `P01`, sessions `SES-01`, evidence `EV-001`. They stay the same to the end of the study. A second study in the same project counts on, since two people with one code would be counted as one: `"id": "ST-02"`, `"first_participant": 7`, `"first_evidence": 201`.
    - `topic_for_people` is what participants read. It names the subject in their words and gives away neither the suspicion nor the answer hoped for.
    - What nobody said stays empty. The script writes "[to fill: …]" in yellow. An address, an amount, a date for deletion or a legal ground is **never** filled in from what seems likely.
 5. **Language.** Participants read their own. `python scripts/study_kit.py labels` prints every fixed text; translate them, keep the parts in braces, put them under `labels`. The consent form and the messages are read by somebody who speaks the language before they go out.
@@ -519,7 +519,7 @@ Without Python: give the texts of the files one after another, as tables to past
 - The incentive is paid also to those who stop early. It is told as an amount in the invitation, not as a surprise.
 
 ## During and after
-`python scripts/study_kit.py status study-book.xlsx` shows after each session who has spoken about what, what is thin, and what does not join. What to do with it: `during-the-study.md` in the references of `xnm-user-interviews`. Preparing recordings: `transcripts.md` in the references of `xnm-qualitative-analysis`. The notes sheet, saved as CSV, is an evidence register for that skill.
+`python scripts/study_kit.py status study-book.xlsx` shows after each session who has spoken about what, what is thin, and what does not join. What to do with it: `during-the-study.md` in the references of `xnm-user-interviews`. Preparing recordings: `transcripts.md` in the references of `xnm-qualitative-analysis`. The notes sheet, saved as CSV, is an evidence register for that skill. Where the project keeps its research, `research_book.py check study-book.xlsx` (scripts of `xnm-research-repository`) reads the notes as evidence, with the study as their source, and leaves the other sheets alone; an insight names their `EV-` IDs.
 
 **Sources:** what participants are told, separate records, withdrawal, other ways to agree: GOV.UK Service Manual, "Getting informed consent for user research" and "Managing user research data and participant privacy". What observers do and leave: Susan Farrell, "Observer Guidelines for Usability Research", Nielsen Norman Group (2016). The files and IDs are our own.
 

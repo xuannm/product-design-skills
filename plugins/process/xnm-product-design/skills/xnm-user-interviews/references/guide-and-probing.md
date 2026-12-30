@@ -9,7 +9,7 @@ Read with `xnm-user-interviews`. The sample is for an invented app that helps sm
 2. Where does the plan break during the week, and what do they do then?
 3. What do they use today, and what makes them keep or drop a tool?
 
-**Introduction (3 min).** Who I am; I did not design anything we discuss, so nothing you say will offend me; there are no right answers; you can skip a question or stop at any time; may I record, for my notes only?
+**Introduction (3 min).** Who I am and what this is about; there are no right answers; you can skip a question or stop at any time. The consent form was read before the session: say once more what is recorded, who will see it and how long it is kept, and ask again before the recording starts. Say "I did not design this, so nothing will offend me" only if it is true.
 
 **Warm-up (5 min).** "Tell me about your team and your role in it." · "What does a normal Monday look like?"
 
@@ -71,7 +71,10 @@ What an interviewer, memory or the wish to look good does to a result, and how t
 - Treating what people say they would do as what they will do.
 - Stopping at the first answer: the useful part is usually two probes deeper.
 - Counting: "4 of 6 said" describes this sample; it is not a share of the market.
-- Changing the research questions midway. Changing the wording of the guide after a pilot or between sessions is fine, and is recorded.
+- Changing the research questions silently midway: a new one is added openly, and earlier sessions count as "not asked". Changing the wording of the guide after a pilot or between sessions is fine, and is recorded.
 
 **Sources:** Steve Portigal, *Interviewing Users* (2nd edition); Nielsen Norman Group, "Writing an Effective Guide for a UX Interview" (2021), "How Many Participants for a UX Interview?" (2021) and "The Critical Incident Technique in UX" (2020).
 
+---
+
+© 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

@@ -56,7 +56,7 @@ Then help at once: two or three cases as a table ("if ± 5 points for all: …; 
 | which of two is better | difference that matters, spread, same or different people. Not a question of representing everybody |
 
 ## How many
-**To understand:** no number is a rule. Start with a few for each group that may really differ, analyse as you go, go on while something new comes, and say why you stopped. Wide question, different people, thin talk: more. Narrow question, alike, rich talk: fewer.
+**To understand:** no number is a rule. Start with a few for each group that may really differ, analyse as you go, go on while something new comes, and say why you stopped. Wide question, different people, thin talk, an interviewer new to it: more. Narrow question, alike, rich talk: fewer. A fixed number for each group is often more than needed.
 
 **To count:** the number follows from precision or the smallest difference that matters, base rate, level, power, design and how many will not answer; for groups, the number per group. If the whole population is small, that lowers it. Calculate with `xnm-ux-statistics`.
 

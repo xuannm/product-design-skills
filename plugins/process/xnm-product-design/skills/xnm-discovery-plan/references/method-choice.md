@@ -55,11 +55,7 @@ Logs, tickets, search words, sales calls, an old study, a colleague at the count
 Access for all: a way to take part without a camera, without fast internet, with a screen reader or a helper, in their language, outside working hours; travel paid. A panel or tool that shuts people out is a sampling fault.
 
 ## How many people?
-Ways to choose them, and what each allows one to say: `choosing-people.md`.
-
-**To understand** (interviews, observation, qualitative tests): no formula gives the number. Decide by how different the people are, how wide the question is, and how much a missed case would cost. Start with a handful for each group that may really differ, analyse as you go, and go on while new sessions still change the picture. Say this, and that it shows what exists, not how common it is.
-
-**To measure:** the number follows from what must be told apart. Needed: the measure and its base rate, the margin of error wanted or the smallest difference that would change the decision, significance level and power, the design (same or different people, one or two sides), how many will drop out or not answer. If somebody cannot give them, show two or three cases with declared assumptions and let the difference decide. Calculate with `xnm-ux-statistics`; never quote a number as a rule. A large number does not repair a bad way of choosing people.
+To understand, no number is a rule; to measure, it is calculated from what must be told apart. Ways to choose people, how many, and what each allows one to say: `choosing-people.md`.
 
 ## What to hand over
 1. The way to go. 2. Why it fits this question. 3. The runner-up, and what would make it better. 4. What each costs in time and people, as far as known. 5. What it cannot show. 6. Whom to recruit, how, and who would be missed. 7. What to prepare. 8. How the material will be analysed, and which result leads to which decision.

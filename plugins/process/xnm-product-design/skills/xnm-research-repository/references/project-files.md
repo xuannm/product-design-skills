@@ -59,7 +59,7 @@ Say of each file whether it was read whole, in part or not. A screen that was no
 | `look file` | what was understood |
 | `check files` | doubled IDs and words, IDs written differently, broken links, no source, other version, unclear dates, statements that rest on nothing or on something replaced, two definitions, private data (place only, not the content); predictions whose day has come, that cannot fail, that were written after the release, or whose result was not kept |
 | `trace files`, `trace files --from ID` | what rests on what |
-| `support files`, `support files --ids "REQ-1; DE-2"` | each decision, requirement and solution with one state: contradicted, replaced, old evidence, assumption, need shown (a solution), evidence; participants, sources, how sure |
+| `support files`, `support files --ids "REQ-1; DEC-002"` | each decision, requirement and solution with one state: contradicted, replaced, old evidence, assumption, need shown (a solution), evidence; participants, sources, how sure |
 | `tree files`, `--mermaid tree.md` | the tree of opportunities and its thin places, the most important first |
 | `find files --words "…"` | entries that hold the words, without accents and capitals. Search again with other words and languages; it does not know synonyms |
 | `compare new.csv files` | same, same words under another ID, ID taken, new |

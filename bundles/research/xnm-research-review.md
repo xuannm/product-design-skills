@@ -99,6 +99,8 @@ A question about one insight: verdict, reason, a better wording, one check; unde
 ## Who read what (only with a second reading)
 ```
 
+**Sources:** kinds of validity, biases and levels each have theirs in the references. What a review does not do, and the four outcomes, are our own judgement.
+
 ---
 
 ## File: `references/biases.md`
@@ -227,6 +229,8 @@ Material: changes what may be concluded. Minor: worth correcting. Mention minor 
 | Recommendation that follows from no finding | material for that recommendation |
 | Assumption not named; limits missing; wording stronger than the evidence | minor to material |
 | Source not given although it can be found | minor |
+
+**Sources:** that the level belongs to a finding and comes from method, coherence, amount and fit of the data: compare GRADE-CERQual, Lewin and others, Implementation Science (2018), whose levels are high, moderate, low and very low. It was made for reviews of published studies; our levels, the ladder and the checks are our own.
 
 ---
 

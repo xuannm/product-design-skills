@@ -1,6 +1,6 @@
 ---
 name: xnm-usability-test-plan
-description: "Plan and analyse a usability test with real participants, qualitative (find problems), quantitative (measure against targets) or both in separate phases, or a first-click test. Use when a design, prototype or product exists to test. Not for needs with no design (use xnm-user-interviews), live variants at scale (use xnm-ab-test-plan), a category structure (use xnm-tree-testing) expert inspection (use xnm-cognitive-walkthrough-goms or xnm-heuristic-evaluation) or checking that the prototype is ready (use xnm-prototype-test-readiness)."
+description: "Plan and analyse a usability test with real participants, qualitative (find problems), quantitative (measure against targets) or both in separate phases, or a first-click test. Use when a design, prototype or product exists to test. Not for needs with no design (use xnm-user-interviews), live variants at scale (use xnm-ab-test-plan), a category structure (use xnm-tree-testing), expert inspection (use xnm-cognitive-walkthrough-goms or xnm-heuristic-evaluation) or checking that the prototype is ready (use xnm-prototype-test-readiness)."
 ---
 
 # Usability Test Plan
@@ -35,20 +35,9 @@ The two modes answer different questions. Decide first which one the plan is, or
 | Not allowed | Percentages, averages, pass or fail verdicts, "users prefer" | Conclusions from a handful of people; reporting a point estimate without its interval |
 | Pass criteria | None. Agree instead what counts as a blocking problem | Yes, written before the test, each with its source |
 
-**Mixed** is right when the decision needs both "how well" and "why", and one phase cannot change what the other measures. The measured part decides the number of participants. Ways to do it, from the safest:
-
-| Way | How | What has to be controlled |
-|---|---|---|
-| Two groups | Some only measured, others think aloud | People and version alike in both. Nobody is in both counts |
-| Measure first, talk afterwards | All tasks silent under the quantitative protocol; then go back to single tasks with the recording or the screen | Nothing about the subject is asked before the last measured task. What people say afterwards is memory |
-| Measured tasks first, open tasks after | Fixed block, then a block with thinking aloud and probing | Only the first block is measured. The second uses other tasks or is reported as a second attempt |
-| One after the other | A qualitative round, repairs, then a measured round | New participants, a frozen version. Figures of the first round are not carried over |
-
-Not mixed: think-aloud and probing inside a task whose time, success or rating is reported as a measure. Thinking aloud made tasks about 20% longer in one series of studies and lowered ratings slightly; the effect on success differed from study to study. If it cannot be avoided, all versions compared get the same protocol, and the figures are not held against a silent benchmark. Write into the plan what could pass from one phase to the next (learning, tiredness, a hint in a question, a changed version) and how it is held off. The report keeps two parts of results, each with its own n, then one section on what they say together.
+**Mixed** is right when the decision needs both "how well" and "why", and one phase cannot change what the other measures. The measured part decides the number of participants. Never think-aloud or probing inside a task whose time, success or rating is reported as a measure. Four ways to do it, and what has to be controlled: `references/mixed.md`.
 
 Five participants with a success rate is still no mixed test: five can show that a problem exists, not how common it is. Explain that, and offer the mode that fits the decision.
-
-(Figures: MeasuringU, "10 key takeaways from the latest research on thinking aloud", 2023.)
 
 Whether an idea is understood and matters, and how to compare concepts fairly: `concept-test.md` in the references of `xnm-discovery-plan`. Getting through a prototype does not show that anybody wants it. Other methods for other questions: whether people start in the right place on a screen, a first-click test: `references/first-click.md`; whether they find it in the structure, `xnm-tree-testing`; an unmoderated remote test for scale in real conditions (quantitative mode); `xnm-ab-test-plan` for live variants.
 
@@ -89,6 +78,8 @@ One full session with someone outside the team, never skipped. It tests the test
 
 ## Step 5: Analyse and report
 Results are there: read `references/analysing.md` for the steps, the rating of severity and the report. In short: check the data and name what is missing before any result; qualitative, a list of problems with severity and "4 of 6", no percentages; mixed, each phase by its own rules; quantitative, each measure with its interval from `xnm-ux-statistics`, and a task passes only when the interval clears the threshold. Tie the results to earlier audit findings, state who was not tested, and never say that a design "meets" a standard whose procedure was not followed.
+
+**Sources:** a handful of people in rounds: Jakob Nielsen, "Why You Only Need to Test with 5 Users" (2000); about 40 for figures: Raluca Budiu and Kate Moran, "How Many Participants for Quantitative Usability Studies" (2021), both Nielsen Norman Group.
 
 ---
 

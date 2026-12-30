@@ -96,6 +96,8 @@ A question about one insight: verdict, reason, a better wording, one check; unde
 ## Who read what (only with a second reading)
 ```
 
+**Sources:** kinds of validity, biases and levels each have theirs in the references. What a review does not do, and the four outcomes, are our own judgement.
+
 ---
 
 © 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

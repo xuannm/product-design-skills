@@ -31,9 +31,10 @@ No industry knowledge stands here. If the request names or shows an industry or 
 4. **Build each point:** the claim as a full sentence (it becomes the headline), the evidence (a quote, a clip, a number with its base, a screenshot), what it means, and the recommendation.
 5. **Storyline.** Context and question, what was done (short), the main message, the findings that decide with what speaks against them, recommendations, next steps. Use a real participant's journey to carry the findings where it helps, without altering what happened.
 6. **Recommendations:** specific, ranked, each with an owner and a suggested next step; separate quick fixes from larger questions.
-7. **Limits.** Who was studied and who was not, what the method cannot show, confidence per finding.
+7. **Limits.** Who was studied and who was not, what the method cannot show, and for each finding how sure it is, with the levels of `xnm-research-review`.
 8. **Format:** a one-page summary for decision-makers; a deck for a meeting (one message per slide, headline states the point); a written report for the record; short clips where seeing is believing. Where a slide or document tool is connected and the user agrees, build it there; otherwise deliver the outline and content.
 9. **Prepare the session:** the likely objections and the evidence that answers each; what to ask of the audience at the end.
+10. **Afterwards:** write down what was decided, by whom and on which findings (`xnm-design-decision-record`), and what was put off. If an insight others will use again carries it, add what you expect to see after the release.
 
 ## Rules
 | Code | Rule |
@@ -44,8 +45,8 @@ No industry knowledge stands here. If the request names or shows an industry or 
 | PRES-04 | Findings, interpretations and recommendations are visibly distinct |
 | PRES-05 | Findings are chosen by their bearing on the decision. Counter-evidence that could change it stands in the main part, beside the claim it limits, and not only in the appendix or under limits |
 | PRES-06 | Nothing is dramatised or invented to make the story stronger |
-| PRES-08 | How sure a finding is, is said in words with the reason. It is kept apart from how serious or how frequent it is |
 | PRES-07 | Charts follow the data honestly: axes from zero where bars are used, no decoration that distorts |
+| PRES-08 | How sure a finding is, is said in words with the reason. It is kept apart from how serious or how frequent it is |
 
 ## Weak and strong
 | | Weak | Strong |
@@ -70,6 +71,8 @@ No industry knowledge stands here. If the request names or shows an industry or 
 ## Appendix: full findings list
 ## Session plan: objections and answers, the decision to request
 ```
+
+**Sources:** answer first, then what carries it, follows Barbara Minto, *The Pyramid Principle*. Choosing findings by the decision, with what speaks against it beside them, is our own rule.
 
 ---
 

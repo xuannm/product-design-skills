@@ -77,6 +77,8 @@ A question about known things: the answer, then up to five entries. An update: t
 ## Needs a decision
 ```
 
+**Sources:** what others keep in a repository: Maria Rosala, "Research Repositories 101", Nielsen Norman Group (2024). Files, IDs and the script are our own.
+
 ---
 
 © 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

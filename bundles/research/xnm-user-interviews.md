@@ -1,6 +1,6 @@
 # xnm-user-interviews
 
-> Plan, guide and analyse one-to-one user interviews, and visits where people are watched and asked while they work (contextual inquiry). Use when the team needs to understand people's experiences, needs and reasons, or how work is really done. Also to check an interview guide for bias or leading questions, to see after or during a session what is still missing, and to practise with an invented participant. Not for testing whether a design works (use xnm-usability-test-plan), for counting how many people do something (use xnm-survey-design), or for interviewing stakeholders about the business.
+> Plan and guide one-to-one user interviews, and visits where people are watched and asked while they work (contextual inquiry). Use when the team needs to understand people's experiences, needs and reasons, or how work is really done. Also to check an interview guide for bias or leading questions, to see after or during a session what is still missing, and to practise with an invented participant. Not for finding the themes in the notes (use xnm-qualitative-analysis), testing whether a design works (use xnm-usability-test-plan), counting how many people do something (use xnm-survey-design), or interviewing stakeholders about the business.
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -26,10 +26,10 @@ No industry knowledge stands here. If the request names or shows an industry or 
 ## Process
 1. **Research questions.** Three to five that the study must answer, for the team and not for participants. If the request came as a finished method or question, ask what will be decided with it. Read what exists first, and hear those who will use the result: what they believe, and what would surprise them.
 2. **Check the method.** How it is really done, on site: `references/contextual-inquiry.md`. Over days or weeks: `xnm-diary-study`. Why people changed to a product or left it: `switch-interview.md` in the references of `xnm-persona-jtbd`. Numbers: `xnm-survey-design`. A design: `xnm-usability-test-plan`.
-3. **Participants.** Who qualifies and who does not, and a screener. No number is right in general. Start with about five or six people, analyse as you go, and go on while new sessions still change the themes; plan a range, not a figure. More for a broad question, very different people or an interviewer new to it; fewer for a narrow question and people who are alike. A fixed number for each group is often more than needed. Say this reasoning in the plan. Choose for variety (`choosing-people.md` in the references of `xnm-discovery-plan`), and name who cannot be reached this way.
+3. **Participants.** Who qualifies and who does not, and a screener. Choose for variety, and name who cannot be reached this way. Plan a range with its reason, not a figure: start with about five or six, analyse as you go, and go on while new sessions still change the themes. What raises or lowers the number: `choosing-people.md` in the references of `xnm-discovery-plan`.
 4. **Guide.** A warm-up, then three to six topics, each with an opening question and probes, then a wrap-up. Put them in the order in which things happen to the person. Ask for one recent case, and for one that went well and one that went badly: extremes are remembered best, so also ask for the last ordinary one.
 5. **Cover.** Set research questions against interview questions. A research question without one is a gap; an interview question without one is left out.
-6. **Practise and pilot.** Alone with the assistant as an invented, difficult participant: `references/practice.md`. Then a pilot with a real person: wording, order, time. The research questions stay fixed for the whole study.
+6. **Practise and pilot.** Alone with the assistant as an invented, difficult participant: `references/practice.md`. Then a pilot with a real person: wording, order, time. The research questions are never changed silently; a new one is added openly, with the session from which it was asked.
 7. **Sessions.** One interviewer, one note-taker where possible. Record only with consent. Go where it happens if you can, and ask to be shown. After each one: what is covered, what is thin, what to ask next; with the participant's consent also short hints for the note-taker during the session: `references/during-the-study.md`.
 8. **Hand-off.** Recordings and raw transcripts are prepared first (`transcripts.md` in the references of `xnm-qualitative-analysis`). Notes or transcripts go to `xnm-qualitative-analysis`, each with code, date, group and the order of the session; without the order nobody can tell later whether the themes had settled.
 
@@ -64,6 +64,8 @@ It does not invent participants, answers or quotes, and it does not "simulate" i
 ## Session logistics and note-taking template
 ## Next step: analysis
 ```
+
+**Sources:** each reference names its own; the number of participants and critical incidents in `references/guide-and-probing.md`.
 
 ---
 
@@ -216,7 +218,7 @@ Read with `xnm-user-interviews`. The sample is for an invented app that helps sm
 2. Where does the plan break during the week, and what do they do then?
 3. What do they use today, and what makes them keep or drop a tool?
 
-**Introduction (3 min).** Who I am; I did not design anything we discuss, so nothing you say will offend me; there are no right answers; you can skip a question or stop at any time; may I record, for my notes only?
+**Introduction (3 min).** Who I am and what this is about; there are no right answers; you can skip a question or stop at any time. The consent form was read before the session: say once more what is recorded, who will see it and how long it is kept, and ask again before the recording starts. Say "I did not design this, so nothing will offend me" only if it is true.
 
 **Warm-up (5 min).** "Tell me about your team and your role in it." · "What does a normal Monday look like?"
 
@@ -278,7 +280,7 @@ What an interviewer, memory or the wish to look good does to a result, and how t
 - Treating what people say they would do as what they will do.
 - Stopping at the first answer: the useful part is usually two probes deeper.
 - Counting: "4 of 6 said" describes this sample; it is not a share of the market.
-- Changing the research questions midway. Changing the wording of the guide after a pilot or between sessions is fine, and is recorded.
+- Changing the research questions silently midway: a new one is added openly, and earlier sessions count as "not asked". Changing the wording of the guide after a pilot or between sessions is fine, and is recorded.
 
 **Sources:** Steve Portigal, *Interviewing Users* (2nd edition); Nielsen Norman Group, "Writing an Effective Guide for a UX Interview" (2021), "How Many Participants for a UX Interview?" (2021) and "The Critical Incident Technique in UX" (2020).
 

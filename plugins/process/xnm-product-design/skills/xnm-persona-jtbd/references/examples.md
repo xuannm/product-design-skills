@@ -8,7 +8,7 @@ Read with `xnm-persona-jtbd`. The product is an invented app that helps small te
 
 *Based on: 8 interviews with team leads (May), 212 support tickets tagged "planning" (Q1), product analytics for the plan screen (April). Items marked (A) are assumptions.*
 
-- **Context.** Leads six people in a company of forty. Plans the week on Sunday evening or early Monday, on her phone, in about twenty minutes (6 of 8 interviews). Re-plans two or three times a week when something slips (analytics: median 2.4 edits of the plan per week).
+- **Context.** Leads six people in a company of forty. Plans the week on Sunday evening or early Monday, on her phone, in about twenty minutes (6 of 8 participants). Re-plans two or three times a week when something slips (analytics: median 2.4 edits of the plan per week).
 - **Skill.** Comfortable with apps; does not read help pages; learns by trying (A).
 - **Experience goals.** Feel in control on Monday morning. Not be the bottleneck.
 - **End goals.** Everyone knows what they own this week. Nothing due this week is unassigned. Changes reach the people affected the same day.
@@ -24,7 +24,7 @@ Rank by how often the situation occurs, how much it matters, and how poorly it i
 
 | # | Job story | Frequency | Importance | Poorly served | Evidence |
 |---|---|---|---|---|---|
-| 1 | When a teammate is suddenly unavailable, I want to see what they were due to finish this week, so that I can reassign before others are blocked | 3 | 5 | 5 | 7 of 8 interviews |
+| 1 | When a teammate is suddenly unavailable, I want to see what they were due to finish this week, so that I can reassign before others are blocked | 3 | 5 | 5 | 7 of 8 participants |
 | 2 | When I plan the week, I want to see each person's load at a glance, so that nobody starts the week overbooked | 5 | 4 | 4 | 5 of 8; tickets |
 | 3 | When I change the plan, I want the people affected to be told, so that I do not have to message each one | 4 | 4 | 3 | 4 of 8 |
 | 4 | When Friday comes, I want to show what was done against the plan, so that my manager sees progress without a meeting | 2 | 3 | 2 | 2 of 8 (A: may be stronger for new leads) |
@@ -50,3 +50,7 @@ Design for goals; tasks are what the current design happens to require.
 - **Flattering.** Only pleasant traits. Real pain points and workarounds are what designs are judged against.
 - **Stale.** No date and no source. Put both on the page and a review date.
 - **Stereotyped.** A photo and a name that carry bias. Choose names and images that do not imply traits the data does not support.
+
+---
+
+© 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

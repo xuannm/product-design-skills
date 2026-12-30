@@ -68,6 +68,8 @@ A table per map (phases as columns, lanes as rows) and, where a FigJam or Figma 
 ## Failure points and hand-offs (blueprint)
 ```
 
+**Sources:** the parts of a map and the lanes and lines of a blueprint: Nielsen Norman Group, "Journey Mapping 101" and "Service Blueprints: Definition". Marking each cell as researched or assumed is our own rule.
+
 ---
 
 © 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

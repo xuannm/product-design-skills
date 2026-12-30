@@ -64,6 +64,8 @@ No industry knowledge stands here. If the request names or shows an industry or 
 ## (after the test) Results, quality checks, decision, what was learned
 ```
 
+**Sources:** deciding the measure and the end beforehand, guardrails, novelty and a split that is off: Ron Kohavi, Diane Tang and Ya Xu, *Trustworthy Online Controlled Experiments* (2020).
+
 ---
 
 © 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

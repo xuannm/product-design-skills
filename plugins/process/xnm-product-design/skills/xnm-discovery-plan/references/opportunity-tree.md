@@ -11,6 +11,8 @@ Read with `xnm-discovery-plan` when somebody asks what to research next, when se
 | **Assumption** | what has to be true for the solution to work, as a sentence that can be wrong: "volunteers note every return on the same day" | "users will like it" | see below |
 | **Test** | the smallest look that can show the assumption wrong | a test of the whole idea | the method that fits: `method-choice.md` |
 
+Needs that already have an ID (`ND-`) stand on the level of opportunities and keep it; they are not written again as `OP-`.
+
 A child is a part of its parent: whoever solves it has solved a piece of the one above. Opportunities on one level do not overlap; the steps of what people go through are a good first level. Two parents fit: the wording is too wide.
 
 ## Build it from what is there

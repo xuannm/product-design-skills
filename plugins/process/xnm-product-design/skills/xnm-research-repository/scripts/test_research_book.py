@@ -35,6 +35,11 @@ with tempfile.TemporaryDirectory() as t:
     check("template", code == 0, out)
     code, out = run("check", t / "all.xlsx", "--today", "2026-06-01")
     check("the example is sound", code == 0 and "0 points" in out and "9 sheets" in out, out)
+    # the notes of a study book of xnm-discovery-plan: evidence, without the lines that are numbered in advance
+    table(t / "Notes.csv", ["Evidence ID", "Participant", "Session", "Time", "Question", "Kind", "Words or observation", "Led answer", "Remark", "Source ID"], ["EV-001", "P01", "SES-01", "", "I1", "said", "On Sunday", "", "", "ST-01"], ["EV-002", "", "", "", "", "", "", "", "", "ST-01"])
+    table(t / "Studies.csv", ["Source ID", "Name"], ["ST-01", "Interviews"])
+    code, out = run("check", t / "Notes.csv", t / "Studies.csv")
+    check("a study book is read", code == 0 and "Notes: evidence" in out and "2 entries" in out and "0 points" in out, out)
     check("template is not overwritten", run("template", "all", t / "all.xlsx")[0] == 2)
     # a project with columns of its own, in two languages, headings not in the first row
     a = t / "alpha"

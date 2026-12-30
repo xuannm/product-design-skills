@@ -85,6 +85,8 @@ Data: <n> participants (who is counted, who is set apart and why), <n> sessions,
 ## Code book and evidence register (when wanted)
 ```
 
+**Sources:** steps from reading to themes: Maria Rosala, "Analyze Qualitative Data: Thematic Analysis", Nielsen Norman Group (2022); Virginia Braun and Victoria Clarke for reflexive analysis (`references/coding.md`). The four counting units are our own convention.
+
 ---
 
 © 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

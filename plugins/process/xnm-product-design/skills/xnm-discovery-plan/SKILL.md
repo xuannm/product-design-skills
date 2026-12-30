@@ -22,7 +22,7 @@ No industry knowledge stands here. If the request names or shows an industry or 
 
 If one of these is missing, assume the likeliest, say so in the answer and go on. Ask only when two readings lead to different studies, and then one question.
 
-## Which of three jobs
+## Which job
 | Asked | Do |
 |---|---|
 | "We want to find out why…", "which method?", "how should I study this?" | Steps 1 to 5. Usually one page |
@@ -51,7 +51,7 @@ If one of these is missing, assume the likeliest, say so in the answer and go on
 5. **Method.** The question decides: does it ask what people do, can do, say, or how many, or what caused something? Then access, time, risk and what exists: `references/method-choice.md`. Recommend one way, say in a line why, what it cannot show, whom to recruit, and the runner-up with what would make it better. Then one line for each likely result: if we see this, we do that. Two results that lead to the same step mean a smaller study, or none.
 6. **Plan** who does what and by when, with a fixed end date and what counts as enough to decide. Discovery that never ends is a failure mode.
 7. **Synthesise** (`xnm-qualitative-analysis` for one set of notes, `xnm-research-synthesis` for several sources), then frame the problem: a problem statement, the outcomes wanted and how they would be measured (`xnm-ux-metrics-heart`), what is out of scope.
-8. **Decide next:** ideas (`xnm-ideation`), more research on a named gap, or stop because the problem is not worth solving. Stopping is a valid result.
+8. **Decide next:** ideas (`xnm-ideation`), more research on a named gap, or stop because the problem is not worth solving. Stopping is a valid result. Whichever it is, keep the decision with its evidence: `xnm-design-decision-record`.
 
 ## Rules
 | Code | Rule |
@@ -87,6 +87,8 @@ Short answer: the way to go and why · what it will not show · whom to ask and 
 ## Findings (once research is done), each labelled evidence or assumption
 ## Problem statement · Desired outcomes and measures · Out of scope
 ```
+
+**Sources:** understanding the problem before solutions, and that a discovery may end without a project: Maria Rosala, "Discovery: Definition", Nielsen Norman Group (2020). The levels of questions and the rules are common research practice; the references name their own sources.
 
 ---
 

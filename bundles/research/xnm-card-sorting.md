@@ -21,7 +21,7 @@ No industry knowledge stands here. If the request names or shows an industry or 
 ## Inputs
 - The content inventory or feature list, and the user groups.
 - The decision to make: a new structure, a restructure of part of it, or names for existing groups.
-- The tool available (a xnm-card-sorting service, a spreadsheet, paper).
+- The tool available (a card-sorting service, a spreadsheet, paper).
 
 ## Process
 1. **Choose the type.**
@@ -64,6 +64,8 @@ No industry knowledge stands here. If the request names or shows an industry or 
 ## Candidate structure and labels, with agreement levels
 ## Open questions and the tree test to run next
 ```
+
+**Sources:** about 15 people, and what 30 add: Jakob Nielsen, "Card Sorting: How Many Users to Test", Nielsen Norman Group (2004), after a study by Tullis and Wood. The number of cards and the rules are common practice.
 
 ---
 

@@ -5,7 +5,7 @@ description: "Decide what to measure and build the scorecard. Use to define succ
 
 # UX Metrics (HEART)
 
-Use when you need to define "what success looks like" for a feature, choose the measures to track after a release, analyse analytics or survey data already collected, or show the value of a design change.
+Use when you need to define "what success looks like" for a feature, choose the measures to track after a release, or show the value of a design change.
 
 ## Industry
 No industry knowledge stands here. If the request names or shows an industry or topic (`--fintech`, `Industry: health`, the product itself), find each pack, `xnm-<industry>-pack` or a file the user attached, and apply its `references/xnm-ux-metrics-heart.md`, or else its `references/domain-brief.md`, on top: the stricter rule wins, each problem is reported once, the packs are named. No pack: go on, say so, and list what a specialist should check. Ask once if the industry is unclear and would change the result.
@@ -54,7 +54,7 @@ An industry pack can make some measures required (safety, compliance, risk). Usa
 1. Identify the decision that needs data (which option to ship? keep the feature? what to fix first?).
 2. Build the HEART × Goals-Signals-Metrics table for the feature; choose 3–5 main metrics, plus the measures an industry pack requires.
 3. Propose the analytics events to log (event name, properties, when it fires) for dev to implement; never log private content.
-4. If data exists (CSV/Excel/analytics export): clean it, compute the metrics, compare with the thresholds and the previous version, chart it, and warn about sample size and noise.
+4. If data exists (CSV/Excel/analytics export): fill the scorecard: value, threshold, previous version, period and base. Whether a number can be trusted and where people leave: `xnm-behavior-analytics-review`. Whether a difference is more than noise: `xnm-ux-statistics`.
 5. Scorecard per release. If the release was to show that an insight is right, write the expected value and what would be wrong **before** it, and compare afterwards: `prediction-and-result.md` in the references of `xnm-design-decision-record`.
 
 ## Output
@@ -67,6 +67,8 @@ Decision to support: <…>
 ## Interpretation and proposed actions
 ## Data limits and legal notes
 ```
+
+**Sources:** the five dimensions and goals, signals, metrics: Kerry Rodden, Hilary Hutchinson and Xin Fu, "Measuring the User Experience on a Large Scale", CHI (2010). The average of about 68 for SUS is the figure Jeff Sauro (MeasuringU) reports; use one from your own field where there is one.
 
 ---
 

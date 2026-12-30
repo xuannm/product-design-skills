@@ -37,6 +37,7 @@ This skill carries no industry knowledge. Read the industry or topic from the re
    | Observed elsewhere | From a benchmark or published research; give the source |
    | Constraint | A requirement, a law, a technical limit; give the ID or the document |
    | Judgement | The team's experience; say whose |
+   Strength says where the evidence comes from. How sure a finding is, is another question: take over its level from `xnm-research-review` with its ID.
    Evidence that argues against the chosen option is recorded too.
 5. **Record the decision:** the option chosen, the reason in two or three sentences, and the trade-off accepted, in plain words: what was given up, and for whom.
 6. **Record who decided and how:** the person with the authority, those consulted, the date, and anyone who disagreed and why. A decision nobody owned is recorded as `not decided`.
@@ -93,6 +94,8 @@ And the list:
 | ID | Question | Decision | Date | Status |
 ```
 
+**Sources:** context, decision, status and consequences, and a new record instead of an edited one: Michael Nygard, "Documenting Architecture Decisions" (2011), here carried over from software to design. The prediction is our own addition.
+
 ---
 
 ## File: `references/prediction-and-result.md`
@@ -107,7 +110,7 @@ Yes, if the decision rests on an insight that others will use again, was dispute
 ## Before the release
 | Field | Question | Example (invented) |
 |---|---|---|
-| Based on | which insight and which decision are at stake? | IN-07, DE-12 |
+| Based on | which insight and which decision are at stake? | IN-07, DEC-012 |
 | Expected | who will do what differently, by about how much? | calls about availability fall from about 40 to below 25 a week |
 | Measure | what is counted, out of what (`metric-record.md` in the references of `xnm-ux-metrics-heart`) | calls with the question "is it there?", noted by hand |
 | Before | several weeks, not one; **missing now is missing for ever** | 41, 38, 40, 42 |

@@ -133,9 +133,9 @@ EXAMPLE = {
               {"Item_ID": "SO-01", "Item_Type": "solution", "Statement": "Show when a tool was last checked", "Parent": "OP-01", "Status": "PROPOSED"},
               {"Item_ID": "SO-02", "Item_Type": "solution", "Statement": "Reserve a tool for two hours", "Parent": "OP-01", "Status": "PROPOSED"},
               {"Item_ID": "AS-01", "Item_Type": "assumption", "Statement": "Volunteers note every return on the same day", "Parent": "SO-01", "Confidence": "hypothesis", "If_Wrong": "sinks it", "Status": "PROPOSED"}],
-    "predictions": [{"Prediction_ID": "VA-01", "Expected": "Fewer calls about availability: from about 40 to below 25 a week", "Based_On": "DE-01; IN-01", "Measure": "Calls about availability, counted by hand", "Before": "41, 38, 40 and 42 in the four weeks before", "Wrong_If": "still 35 or more in weeks 5 to 8", "Compared_With": "calls about opening hours in the same weeks", "Written_On": "2026-04-02", "Released_On": "2026-05-04", "Look_On": "2026-06-29", "Status": "PROPOSED"}],
-    "decisions": [{"Decision_ID": "DE-01", "Decision": "Show when the state of a tool was last checked", "Based_On": "IN-01", "Owner": "Invented Person", "Date": "2026-04-02", "Status": "APPROVED"}],
-    "requirements": [{"Requirement_ID": "REQ-TOOL-001", "Requirement": "The tool page shows the time of the last check", "Based_On": "IN-01; DE-01", "Criteria": "The time is on the page and is not older than the last loan", "Status": "PROPOSED"}],
+    "predictions": [{"Prediction_ID": "VA-01", "Expected": "Fewer calls about availability: from about 40 to below 25 a week", "Based_On": "DEC-001; IN-01", "Measure": "Calls about availability, counted by hand", "Before": "41, 38, 40 and 42 in the four weeks before", "Wrong_If": "still 35 or more in weeks 5 to 8", "Compared_With": "calls about opening hours in the same weeks", "Written_On": "2026-04-02", "Released_On": "2026-05-04", "Look_On": "2026-06-29", "Status": "PROPOSED"}],
+    "decisions": [{"Decision_ID": "DEC-001", "Decision": "Show when the state of a tool was last checked", "Based_On": "IN-01", "Owner": "Invented Person", "Date": "2026-04-02", "Status": "APPROVED"}],
+    "requirements": [{"Requirement_ID": "REQ-TOOL-001", "Requirement": "The tool page shows the time of the last check", "Based_On": "IN-01; DEC-001", "Criteria": "The time is on the page and is not older than the last loan", "Status": "PROPOSED"}],
 }
 
 # ---- the reader of project_book.py, with the words of research instead of those of writing
@@ -247,6 +247,8 @@ def load(paths, maps=None):
             single.maps[p.name] = maps
         r, f, s = single.load()
         rows, faults, seen = rows + r, faults + f, seen + s
+    # a line of a study book that waits for a note: numbered in advance, nothing written in it
+    rows = [r for r in rows if r["_kind"] != "evidence" or any(v for k, v in r.items() if k in NAMES and k not in ("Evidence_ID", "Source_ID"))]
     return rows, faults, seen, facts
 
 

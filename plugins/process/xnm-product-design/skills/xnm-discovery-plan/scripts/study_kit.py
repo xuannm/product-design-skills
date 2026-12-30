@@ -17,7 +17,7 @@ import xml.etree.ElementTree as ET
 from xml.sax.saxutils import escape
 
 EXAMPLE = {
-    "id": "ST-01", "title": "How small teams plan their week (invented example)", "date": "2026-03-02", "language": "en",
+    "id": "ST-01", "first_participant": 1, "first_evidence": 1, "title": "How small teams plan their week (invented example)", "date": "2026-03-02", "language": "en",
     "method": "Interviews, 45 minutes, one to one", "why_method": "The question is how people do it today and why; nobody has seen it yet.",
     "cannot_show": "How many teams do it this way.",
     "decision": "Whether the next release helps with planning or with changes during the week", "decided_by": "Product lead, 30 March",
@@ -86,8 +86,8 @@ L = {
                 "Four units, never mixed: participant (one human being), session (one meeting), source (one file or study), event (one thing that happened). Support for a finding is counted in participants.",
                 "No names here. Who is behind a code stands only in the contacts file.", "Rehearsals and pilots do not belong in this file.", "The sheets and columns can be renamed only together with the hidden sheet."],
     "code": "Participant", "order": "Order", "status": "Status", "status_list": ["invited", "agreed", "not chosen", "withdrawn"], "sess_list": ["planned", "done", "cancelled", "not come"], "sid": "Session", "consent": "Consent", "consent_rec": "May be recorded", "consent_quote": "May be quoted", "consent_ai": "AI service allowed",
-    "needs": "Needs for taking part", "paid": "Thanked", "remark": "Remark", "ev": "Evidence", "qid": "Question", "kind": "Kind", "kinds": ["said", "seen", "reading"], "words": "Words or observation", "led": "Led answer",
-    "id": "ID", "text": "Text", "new": "What was new", "against": "What contradicts what we thought", "missing": "What is still missing", "change": "What to change for the next one", "name": "Name", "address": "E-mail or telephone", "found": "How found", "delete_on": "Delete on",
+    "needs": "Needs for taking part", "paid": "Thanked", "remark": "Remark", "ev": "Evidence ID", "src": "Source ID", "qid": "Question", "kind": "Kind", "kinds": ["said", "seen", "reading"], "words": "Words or observation", "led": "Led answer",
+    "id": "ID", "text": "Text", "ask": "Question", "new": "What was new", "against": "What contradicts what we thought", "missing": "What is still missing", "change": "What to change for the next one", "name": "Name", "address": "E-mail or telephone", "found": "How found", "delete_on": "Delete on",
 }
 FIELDS = ("topic", "minutes", "place", "incentive", "researcher", "organisation", "contact", "complaints", "recorded", "observed_by", "seen_by", "kept_until", "kept_where", "tools", "ai_tool", "travels_abroad")
 MARK = re.compile(r"(\[[^\]]+\])")
@@ -416,7 +416,8 @@ def make(d, asks, folder):
     places = [(e["id"] if d["groups"] else "") for e in d["groups"] for _ in range(int(e["people"]) if str(e.get("people", "")).isdigit() else 0)]
     planned = [str(e.get("group", "")) for e in d["sessions"]]
     count = min(max(len(places), len(d["sessions"]), 1), 200)
-    codes = ["P%02d" % i for i in range(1, count + 1)]
+    first = {x: int(d.get(x) or 1) if str(d.get(x) or 1).isdigit() else 1 for x in ("first_participant", "first_evidence")}      # a later study of the same project counts on
+    codes = ["P%02d" % i for i in range(first["first_participant"], first["first_participant"] + count)]
     ask = [("Q", q["id"], g(q, "text", q["id"]), "") for q in d["questions"]] + [("I", e["id"], g(e, "text", e["id"]), ", ".join(e.get("for", []))) for e in asks] + [("T", e["id"], g(e, "text", e["id"]), ", ".join(e.get("for", []))) for e in d["tasks"]]
     yn = [t["yes"], t["no"]]
     group_of = [(planned[i] if i < len(planned) and planned[i] else places[i] if i < len(places) and not any(planned) else "") for i in range(count)]
@@ -424,7 +425,7 @@ def make(d, asks, folder):
     dates = d["sessions"] + [{}] * count
     sessions = [["SES-%02d" % (i + 1), c, str(i + 1), str(dates[i].get("date", "")), str(dates[i].get("time", "")), "", ""] for i, c in enumerate(codes)]
     heads = {"s_people": ["code", "group", "status", "consent", "consent_rec", "consent_quote", "consent_ai", "needs", "remark"], "sessions": ["sid", "code", "order", "date", "time", "status", "remark"],
-             "s_notes": ["ev", "code", "sid", "time", "qid", "kind", "words", "led", "remark"], "s_cover": ["code"] + ["=" + q["id"] for q in d["questions"]], "s_quest": ["id", "text", "serves"],
+             "s_notes": ["ev", "code", "sid", "time", "qid", "kind", "words", "led", "remark", "src"], "s_cover": ["code"] + ["=" + q["id"] for q in d["questions"]], "s_quest": ["id", "ask", "serves"],
              "s_debrief": ["code", "new", "against", "missing", "change"]}
     top = {s: [x[1:] if x.startswith("=") else t[x] for x in cols] for s, cols in heads.items()}
     for s, row in top.items():
@@ -438,7 +439,7 @@ def make(d, asks, folder):
         (t["s_read"], None, [["%s %s" % (d.get("id", ""), d.get("title", ""))]] + [[x] for x in t["r_lines"]], [110], {}, False),
         (t["s_people"], top["s_people"], people, [12, 8, 13, 11, 12, 12, 12, 26, 30], {2: t["status_list"], 3: yn, 4: yn, 5: yn, 6: yn}, False),
         (t["sessions"], top["sessions"], sessions, [10, 12, 8, 12, 9, 13, 40], {1: codes, 5: t["sess_list"]}, False),
-        (t["s_notes"], top["s_notes"], [["EV-%03d" % i] + [""] * 8 for i in range(1, 201)], [10, 12, 10, 10, 10, 11, 70, 10, 30], {1: codes, 2: [x[0] for x in sessions], 4: [x[1] for x in ask], 5: t["kinds"], 7: yn}, False),
+        (t["s_notes"], top["s_notes"], [["EV-%03d" % i] + [""] * 8 + [str(d.get("id", ""))] for i in range(first["first_evidence"], first["first_evidence"] + 200)], [11, 12, 10, 10, 10, 11, 70, 10, 30, 11], {1: codes, 2: [x[0] for x in sessions], 4: [x[1] for x in ask], 5: t["kinds"], 7: yn}, False),
         (t["s_cover"], top["s_cover"], [[c] + [""] * len(d["questions"]) for c in codes], [8] + [10] * len(d["questions"]), {i: ["0", "1", "2"] for i in range(1, len(d["questions"]) + 1)}, False),
         (t["s_quest"], top["s_quest"], [[x[1], x[2], x[3]] for x in ask], [8, 90, 14], {}, False),
         (t["s_debrief"], top["s_debrief"], [[c, "", "", "", ""] for c in codes], [8, 40, 40, 40, 40], {}, False),

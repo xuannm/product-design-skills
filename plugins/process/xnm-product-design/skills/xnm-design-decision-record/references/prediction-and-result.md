@@ -8,7 +8,7 @@ Yes, if the decision rests on an insight that others will use again, was dispute
 ## Before the release
 | Field | Question | Example (invented) |
 |---|---|---|
-| Based on | which insight and which decision are at stake? | IN-07, DE-12 |
+| Based on | which insight and which decision are at stake? | IN-07, DEC-012 |
 | Expected | who will do what differently, by about how much? | calls about availability fall from about 40 to below 25 a week |
 | Measure | what is counted, out of what (`metric-record.md` in the references of `xnm-ux-metrics-heart`) | calls with the question "is it there?", noted by hand |
 | Before | several weeks, not one; **missing now is missing for ever** | 41, 38, 40, 42 |

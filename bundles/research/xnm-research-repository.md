@@ -80,6 +80,8 @@ A question about known things: the answer, then up to five entries. An update: t
 ## Needs a decision
 ```
 
+**Sources:** what others keep in a repository: Maria Rosala, "Research Repositories 101", Nielsen Norman Group (2024). Files, IDs and the script are our own.
+
 ---
 
 ## File: `references/evidence-for-design.md`
@@ -92,7 +94,7 @@ Read with `xnm-research-repository`, or by a skill that reviews, specifies or de
 Not every one. Take those the work turns on, usually up to five: what the user has to do first, what is left out or hidden, the order of steps, what is asked of people, a default, a promise in the text, whatever is hard to undo or was disputed. A spacing, a component of the design system or a common convention needs no research.
 
 ## 2. Look it up
-1. By link: `research_book.py support <files>` lists decisions, requirements and solutions with their state; `--ids "REQ-4; DE-2"` only those on the screen.
+1. By link: `research_book.py support <files>` lists decisions, requirements and solutions with their state; `--ids "REQ-4; DEC-002"` only those on the screen.
 2. By meaning: `find --words` with the words of the screen and with those people use, also in the other languages of the files. A choice often has no ID, and an insight about it exists all the same.
 3. **Read the entry.** A link shows that somebody saw a connection, not that the evidence says it. Same users, same situation, same version?
 
@@ -203,7 +205,7 @@ Say of each file whether it was read whole, in part or not. A screen that was no
 | `look file` | what was understood |
 | `check files` | doubled IDs and words, IDs written differently, broken links, no source, other version, unclear dates, statements that rest on nothing or on something replaced, two definitions, private data (place only, not the content); predictions whose day has come, that cannot fail, that were written after the release, or whose result was not kept |
 | `trace files`, `trace files --from ID` | what rests on what |
-| `support files`, `support files --ids "REQ-1; DE-2"` | each decision, requirement and solution with one state: contradicted, replaced, old evidence, assumption, need shown (a solution), evidence; participants, sources, how sure |
+| `support files`, `support files --ids "REQ-1; DEC-002"` | each decision, requirement and solution with one state: contradicted, replaced, old evidence, assumption, need shown (a solution), evidence; participants, sources, how sure |
 | `tree files`, `--mermaid tree.md` | the tree of opportunities and its thin places, the most important first |
 | `find files --words "…"` | entries that hold the words, without accents and capitals. Search again with other words and languages; it does not know synonyms |
 | `compare new.csv files` | same, same words under another ID, ID taken, new |
@@ -235,7 +237,7 @@ Read with `xnm-research-repository`, or in workflow WF-12. The first steps (evid
 |---|---|---|---|
 | Insight | why something happens, for whom | IN- | `xnm-research-synthesis`, checked with `xnm-research-review` |
 | Need | what people have to get done, no solution | ND- | `xnm-persona-jtbd` |
-| Opportunity | where helping would matter most | OP- | `xnm-prioritization` |
+| Opportunity | a need chosen because helping there would matter most. In an opportunity tree both stand on one level | OP- | `opportunity-tree.md` in the references of `xnm-discovery-plan`; ranked with `xnm-prioritization` |
 | Principle | what a good solution here always does, so that two solutions can be compared | PR- | this page |
 | Hypothesis | if we …, then …, because …; wrong if … | HY- | `xnm-ideation` |
 | Requirement | what the product must do | as in the project, or `REQ-` | `xnm-requirements-analysis`, `xnm-spec-writer` |
@@ -1565,9 +1567,9 @@ EXAMPLE = {
               {"Item_ID": "SO-01", "Item_Type": "solution", "Statement": "Show when a tool was last checked", "Parent": "OP-01", "Status": "PROPOSED"},
               {"Item_ID": "SO-02", "Item_Type": "solution", "Statement": "Reserve a tool for two hours", "Parent": "OP-01", "Status": "PROPOSED"},
               {"Item_ID": "AS-01", "Item_Type": "assumption", "Statement": "Volunteers note every return on the same day", "Parent": "SO-01", "Confidence": "hypothesis", "If_Wrong": "sinks it", "Status": "PROPOSED"}],
-    "predictions": [{"Prediction_ID": "VA-01", "Expected": "Fewer calls about availability: from about 40 to below 25 a week", "Based_On": "DE-01; IN-01", "Measure": "Calls about availability, counted by hand", "Before": "41, 38, 40 and 42 in the four weeks before", "Wrong_If": "still 35 or more in weeks 5 to 8", "Compared_With": "calls about opening hours in the same weeks", "Written_On": "2026-04-02", "Released_On": "2026-05-04", "Look_On": "2026-06-29", "Status": "PROPOSED"}],
-    "decisions": [{"Decision_ID": "DE-01", "Decision": "Show when the state of a tool was last checked", "Based_On": "IN-01", "Owner": "Invented Person", "Date": "2026-04-02", "Status": "APPROVED"}],
-    "requirements": [{"Requirement_ID": "REQ-TOOL-001", "Requirement": "The tool page shows the time of the last check", "Based_On": "IN-01; DE-01", "Criteria": "The time is on the page and is not older than the last loan", "Status": "PROPOSED"}],
+    "predictions": [{"Prediction_ID": "VA-01", "Expected": "Fewer calls about availability: from about 40 to below 25 a week", "Based_On": "DEC-001; IN-01", "Measure": "Calls about availability, counted by hand", "Before": "41, 38, 40 and 42 in the four weeks before", "Wrong_If": "still 35 or more in weeks 5 to 8", "Compared_With": "calls about opening hours in the same weeks", "Written_On": "2026-04-02", "Released_On": "2026-05-04", "Look_On": "2026-06-29", "Status": "PROPOSED"}],
+    "decisions": [{"Decision_ID": "DEC-001", "Decision": "Show when the state of a tool was last checked", "Based_On": "IN-01", "Owner": "Invented Person", "Date": "2026-04-02", "Status": "APPROVED"}],
+    "requirements": [{"Requirement_ID": "REQ-TOOL-001", "Requirement": "The tool page shows the time of the last check", "Based_On": "IN-01; DEC-001", "Criteria": "The time is on the page and is not older than the last loan", "Status": "PROPOSED"}],
 }
 
 # ---- the reader of project_book.py, with the words of research instead of those of writing
@@ -1679,6 +1681,8 @@ def load(paths, maps=None):
             single.maps[p.name] = maps
         r, f, s = single.load()
         rows, faults, seen = rows + r, faults + f, seen + s
+    # a line of a study book that waits for a note: numbered in advance, nothing written in it
+    rows = [r for r in rows if r["_kind"] != "evidence" or any(v for k, v in r.items() if k in NAMES and k not in ("Evidence_ID", "Source_ID"))]
     return rows, faults, seen, facts
 
 

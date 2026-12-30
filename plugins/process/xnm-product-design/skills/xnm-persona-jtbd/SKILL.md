@@ -5,7 +5,7 @@ description: "Build personas and Jobs-to-be-Done from user data, including switc
 
 # Persona & JTBD
 
-Use when you need to settle "who is this designed for, to do what" before drawing or reviewing; when reviewing a design from the viewpoint of a specific user group; or when writing a cross-channel journey map.
+Use when you need to settle "who is this designed for, to do what" before drawing or reviewing, or when reviewing a design from the viewpoint of a specific user group.
 
 ## Industry
 No industry knowledge stands here. If the request names or shows an industry or topic (`--fintech`, `Industry: health`, the product itself), find each pack, `xnm-<industry>-pack` or a file the user attached, and apply its `references/xnm-persona-jtbd.md`, or else its `references/domain-brief.md`, on top: the stricter rule wins, each problem is reported once, the packs are named. No pack: go on, say so, and list what a specialist should check. Ask once if the industry is unclear and would change the result.
@@ -40,7 +40,7 @@ Separate the main job, related jobs, emotional jobs, social jobs. Record a measu
 |---|---|---|
 | Persona built on demographics | "Anna, 34, married, lives in a city, likes yoga." | "Anna runs a team of six and plans their week on Sunday night, on her phone, in twenty minutes. She wants to start Monday without surprises." |
 | A task given as a goal | "Wants to export a report." | End goal: "Show my manager on Friday that the team is on track." The export is one way to get there |
-| A trait with no source | "Is frustrated by slow apps." | "Abandons planning when the list takes long to load (3 of 8 interviews; support tickets, March)." Or marked as an assumption |
+| A trait with no source | "Is frustrated by slow apps." | "Abandons planning when the list takes long to load (3 of 8 participants; support tickets, March)." Or marked as an assumption |
 | A job story that names the solution | "When I open the app, I want a dashboard, so that I see everything." | "When a teammate calls in sick, I want to see what they were due to finish this week, so that I can decide what to move." |
 | An outcome that cannot be observed | "…so that I feel organised." | "…so that nothing due this week is left without an owner." (the feeling goes with the experience goals) |
 | One persona for everyone | "The user wants simplicity and power." | Two personas with goals that conflict, and a decision on which is primary |
@@ -58,13 +58,15 @@ For each screen / flow: walk through with the eyes of each relevant persona and 
 ## Process
 1. Collect the user data available (ask the user; `xnm-qualitative-analysis` turns raw notes into themes). None → provisional.
 2. Say what the personas rest on: assumptions (provisional), interviews (they show which patterns exist, never what share of users each stands for), or a large survey with clusters. A share is given only in the last case.
-3. Write one persona for each pattern of behaviour that would change a design decision: often two to four, and a single one is acceptable. Do not add personas to reach a number, and merge two that would lead to the same design. Each has a name, background, context of use, tech skill, the 3 kinds of goals, pain points and a typical scenario. A quote is included only when it is a participant's own words, with the participant code, under the quoting rule of `xnm-qualitative-analysis`; with no such quote, leave the field out. Choose the primary persona for each channel.
+3. Write one persona for each pattern of behaviour that would change a design decision: often two to four, and a single one is acceptable. Do not add personas to reach a number, and merge two that would lead to the same design. Each has a name, background, context of use, tech skill, the 3 kinds of goals, pain points and a typical scenario. A quote is included only when it is a participant's own words, with the participant code, under the quoting rule of `xnm-qualitative-analysis`; with no such quote, leave the field out. Choose the primary persona for each interface.
 4. Write job stories for the feature in hand; rank by frequency × importance × how poorly served, and say that this is judgement; with survey answers, `references/opportunity-score.md`.
-5. Journey map (Excel, or FigJam through the Figma connection).
+5. If the review needs it, the short journey table above.
 6. Review the design by persona; report.
 
 ## Output
-Persona documents (1 page per persona), the ranked job-story list, the journey map, review findings by persona, and the list of assumptions to verify with research.
+Persona documents (1 page per persona), the ranked job-story list, the journey table if one was made, review findings by persona, and the list of assumptions to verify with research.
+
+**Sources:** goals, primary and negative persona: Alan Cooper and others, *About Face*. Provisional, qualitative and statistical personas and what each can claim: Page Laubheimer, "3 Persona Types: Lightweight, Qualitative, and Statistical", Nielsen Norman Group (2020). Switch interview and opportunity score have theirs in the references.
 
 ---
 

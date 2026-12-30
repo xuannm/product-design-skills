@@ -9,7 +9,7 @@ If the designer moderated, or the versions got unequal help, or people were unus
 ## Qualitative
 1. List every observation per participant and task; merge observations that are the same problem.
 2. For each problem: where it happens, what participants did and said, how many participants met it ("4 of 6 participants"; attempts are counted apart), and the likely cause.
-3. Rate severity from three questions: how many met it, how badly it hurt (failed the task, lost time, mild irritation), and whether people recover once they have seen it. Use Critical / Major / Minor.
+3. Rate severity from three questions: how many met it, how badly it hurt (failed the task, lost time, mild irritation), and whether people recover once they have seen it. Use Critical / Major / Minor, and write the count beside the level, not into it: what stops or harms one participant can be Critical.
 4. Report problems in order of severity, with a recommendation each, and what worked well. No percentages and no averages.
 
 ## Quantitative
@@ -39,8 +39,10 @@ If the designer moderated, or the versions got unequal help, or people were unus
 ## Mixed: Together | Task | Measured | Seen and said | Fits? | What follows |
 ## What worked well
 ## Limits of this study
-## Next step (fix and retest, or measure with a larger sample)
+## Next step (fix and retest, measure with a larger sample, or decide)
 ```
+
+**Sources:** how often, how badly and whether it stays once known: Jakob Nielsen, "Severity Ratings for Usability Problems", Nielsen Norman Group (1994). Writing the count beside the level is our own rule.
 
 ---
 

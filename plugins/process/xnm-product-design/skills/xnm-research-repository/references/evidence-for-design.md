@@ -6,7 +6,7 @@ Read with `xnm-research-repository`, or by a skill that reviews, specifies or de
 Not every one. Take those the work turns on, usually up to five: what the user has to do first, what is left out or hidden, the order of steps, what is asked of people, a default, a promise in the text, whatever is hard to undo or was disputed. A spacing, a component of the design system or a common convention needs no research.
 
 ## 2. Look it up
-1. By link: `research_book.py support <files>` lists decisions, requirements and solutions with their state; `--ids "REQ-4; DE-2"` only those on the screen.
+1. By link: `research_book.py support <files>` lists decisions, requirements and solutions with their state; `--ids "REQ-4; DEC-002"` only those on the screen.
 2. By meaning: `find --words` with the words of the screen and with those people use, also in the other languages of the files. A choice often has no ID, and an insight about it exists all the same.
 3. **Read the entry.** A link shows that somebody saw a connection, not that the evidence says it. Same users, same situation, same version?
 

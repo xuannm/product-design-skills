@@ -44,7 +44,7 @@ No industry knowledge stands here. If the request names or shows an industry or 
 | SYN-06 | A change over time is claimed only when question, group and measure stayed the same, or the difference is shown not to matter |
 | SYN-07 | Only an experiment, or a design as strong, shows a cause. Two things that move together, or follow each other, do not |
 | SYN-08 | A finding from one small group stays, with its group, above all when it concerns access, exclusion, privacy, money or harm |
-| SYN-09 | No figure for confidence. In words, with the reason: how sure and why |
+| SYN-09 | How sure is said with the levels of `xnm-research-review` (strong, moderate, weak, hypothesis, insufficient) and the reason, never with a figure |
 | SYN-10 | Quotations and counts follow `xnm-qualitative-analysis`: verbatim, original language kept, and its four units: participant, source, session, event. "Three sources" says nothing about how many participants, and the reverse |
 
 ## How much to show
@@ -75,6 +75,8 @@ Do not explain triangulation to the reader. Write the difference, not its name: 
 ## Single and small-group findings that matter
 ## Gaps (question, why it matters, cheapest way to close it)
 ```
+
+**Sources:** agreeing, adding to each other, contradicting and silent sources: Alicia O'Cathain, Elizabeth Murphy and Jon Nicholl, "Three techniques for integrating data in mixed methods studies", BMJ (2010). "Inconclusive" and the check that decides are our own addition.
 
 ---
 
@@ -133,7 +135,7 @@ The newest study does not win because it is new. An old careful one can still ho
 ## Matrix
 | Finding | Interviews (n, date) | Survey (n, base) | Analytics (unit, period) | Tickets | Relation | How sure, and why |
 |---|---|---|---|---|---|---|
-| F1 … | 5 of 8: P1, P3… | not asked | 34% of visits | same people as P1, P3 | complementary | fairly sure: two independent sources; mobile only |
+| F1 … | 5 of 8: P1, P3… | not asked | 34% of visits | same people as P1, P3 | complementary | moderate: two independent sources; mobile only |
 
 "Not asked", "no answer" and "no" are three different cells.
 

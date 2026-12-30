@@ -7,7 +7,7 @@ Read with `xnm-research-repository`, or in workflow WF-12. The first steps (evid
 |---|---|---|---|
 | Insight | why something happens, for whom | IN- | `xnm-research-synthesis`, checked with `xnm-research-review` |
 | Need | what people have to get done, no solution | ND- | `xnm-persona-jtbd` |
-| Opportunity | where helping would matter most | OP- | `xnm-prioritization` |
+| Opportunity | a need chosen because helping there would matter most. In an opportunity tree both stand on one level | OP- | `opportunity-tree.md` in the references of `xnm-discovery-plan`; ranked with `xnm-prioritization` |
 | Principle | what a good solution here always does, so that two solutions can be compared | PR- | this page |
 | Hypothesis | if we …, then …, because …; wrong if … | HY- | `xnm-ideation` |
 | Requirement | what the product must do | as in the project, or `REQ-` | `xnm-requirements-analysis`, `xnm-spec-writer` |
