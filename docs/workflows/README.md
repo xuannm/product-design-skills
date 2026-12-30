@@ -11,7 +11,7 @@ You do not have to choose one. Say what you need, as in [asking in plain words](
 - [Going on another day](#going-on-another-day)
 - [Handing over to another person](#handing-over-to-another-person)
 - [With a library for one field](#with-a-library-for-one-field)
-- [Examples to read, and what is not known](#examples-to-read-and-what-is-not-known)
+- [Examples to read](#examples-to-read)
 
 More: [guide for designers](designer-guide.md) with three tasks for the first week, and [guide for design leads](lead-guide.md).
 
@@ -132,10 +132,8 @@ In words: the product and the place where it is used decide, not a word in your 
 
 How the packs work: [industry packs](../industry-packs.md). What each library may know of the other: [how the libraries work together](../architecture.md#how-the-libraries-work-together).
 
-## Examples to read, and what is not known
+## Examples to read
 [Three worked examples](../examples/workflows/README.md) show whole jobs with input, results and session cards: a requirement that becomes a prototype, a design that goes to developers, an API that changes. All material in them is invented.
-
-The examples show what a workflow asks for. They are no proof of how well an assistant does it. The cases for that, and any results, are in [evals/workflows](../../evals/workflows/README.md). The check of the workflow files (`tools/check_workflows.py`) proves that steps, results and names fit together, not that a way of working is good.
 
 ---
 

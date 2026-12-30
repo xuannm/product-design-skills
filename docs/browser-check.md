@@ -111,15 +111,7 @@ flowchart TD
 
 Nothing of a field is built in here, and nothing here needs such a library. [How to add to it](../plugins/process/xnm-product-design/skills/xnm-browser-check/references/checks.md#another-library-can-add-to-this).
 
-## For maintainers
-| File | Is |
-| --- | --- |
-| `evals/browser/test_page_run.py` | Tests of the runner, and the scenarios of the three examples |
-| `evals/browser/test_page_check.py` | Pages with planted faults and sound pages; `--axe` adds the tests with axe-core |
-| `evals/browser/cases.json` | What an assistant should do, 64 cases, form checked without a browser |
-
-**A new check:** an entry in `checks.json`, its measurement in `measure.js` or `page_check.py`, a page that has the fault, and a sound page that looks like it. Then the table in `references/checks.md`.
-
+## When a run does not work
 | Message | Do |
 | --- | --- |
 | playwright is not installed | Set up, above |

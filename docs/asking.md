@@ -11,7 +11,6 @@ Say what you need as you would say it to a colleague, and add your material. You
 - [When a question comes back](#when-a-question-comes-back)
 - [When a skill is missing](#when-a-skill-is-missing)
 - [Why was this chosen?](#why-was-this-chosen)
-- [How it is tested](#how-it-is-tested)
 - [Known limits](#known-limits)
 
 ## How to start
@@ -22,7 +21,7 @@ Say what you need as you would say it to a colleague, and add your material. You
 | Codex | Type `$`, choose `xnm`, then write your request |
 | Assistants without plugins | Attach a file from [`bundles/`](../bundles), then write your request |
 
-The sentence without any name can be enough. The assistant then decides by itself whether it uses the library. With `xnm` or the plugin you have decided it. What an app offers while you type is up to the app and was not tested.
+The sentence without any name can be enough. The assistant then decides by itself whether it uses the library. With `xnm` or the plugin you have decided it.
 
 Three things make a request clear. None of them is a duty.
 
@@ -171,34 +170,12 @@ Names of skills stay out of the answer. If you want to see them, add `--explain`
 
 Use it when a result surprises you, or when you report a problem.
 
-## How it is tested
-Requests are written as people type them, together with the outcome that is right, before any run. An assistant then says for each request what it would do.
-
-```mermaid
-flowchart TB
-  write["Requests with their right outcomes,<br/>written before the run"] --> dev["Development set"]
-  write --> held["Held-out set"]
-  dev --> decide["An assistant decides<br/>what it would do"]
-  held -.->|"once, after the last change"| decide
-  decide --> count["score.py counts"]
-  decide --> mark["A marker judges limits,<br/>results, critical failures"]
-  count --> report["Points for each measure<br/>and each language"]
-  mark --> report
-  report --> stored["Stored in evals/results/"]
-  report -.->|"may lead to a change"| dev
-```
-
-In words: one half of the requests may be used to improve the text that chooses. The other half is held back and run once at the end. A script counts what can be counted, a marker judges the rest, and everything is stored. A person starts all of this; no push runs it. Dashed: a later or optional step.
-
-Requests, rules, measures and all reports: [evals/ask](../evals/ask/README.md). A result belongs to the version it was made with, so this page repeats no score. The requests on this page are not taken from the test sets.
-
 ## Known limits
 - The assistant chooses by reading, so it can choose wrongly, and the same request can lead to another skill on another day. Say what you wanted instead.
 - A right choice is not a good result. Check the evidence in the answer.
 - It knows only this conversation and the files it can open. It has no memory of another chat unless your assistant gives it one.
 - A link may lead to a place that it cannot open. Then it should say so. A picture or an export helps.
 - Abbreviations with two meanings are read by the material. If the answer took the wrong one, spell the word out once.
-- Vietnamese examples here and in the tests were written by an AI model. No native speaker is recorded as having checked them.
 
 ---
 

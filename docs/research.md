@@ -60,9 +60,6 @@ flowchart LR
 
 In words: every entry names the one it rests on, so a new piece of evidence shows which insights, decisions and requirements it touches. Steps nobody needs are left out. Dashed: the result of a validation is new evidence.
 
-## What was tested
-Invented cases and their results: [research evals](../evals/research/README.md). They show how an assistant treats prepared material. They do not show how good its research is with real people.
-
 ---
 
 © 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

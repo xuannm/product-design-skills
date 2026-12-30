@@ -82,11 +82,6 @@ In another chat nothing is remembered. Bring the session card or the files; the 
 ## Differences between platforms
 An assistant cannot always see which plugins are installed, and tools for files, code or a browser differ from one product and workspace to the next. That is why the rules ask what was really loaded, opened or run in this conversation, and not what should be there.
 
-## For maintainers
-- One table describes all dependencies: "The capabilities" in [missing.md](../plugins/process/xnm-product-design/skills/xnm-design-workflows/references/missing.md). A new step with a skill that can be missing needs a row there.
-- `python tools/check_dependencies.py` compares the table with the workflows: unknown skills and steps, missing ways on, circles, contradictions. It reads files. It cannot see what is installed for a user.
-- [evals/fallback](../evals/fallback/README.md) holds cases that ask an assistant. Only a run with a model shows whether the user is really told.
-
 ---
 
 © 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

@@ -69,9 +69,6 @@ Your own direction, patterns, exceptions, gates and weights can stand in a workb
 
 Points never make up for text nobody can read. Without a picture there are no points, and the answer says that nobody has seen it.
 
-## How it was tested
-Twelve invented products, built with the library before and after this part was added, photographed the same way and judged without names: [visual evals](../evals/visual/README.md). The first two versions were liked less than what was there before; the third, shorter one was preferred in 16 of 24 votes. That is a tendency from reviewers that are assistants themselves, no proof: [results](../evals/results/2026-12-28-visual-quality/README.md).
-
 ---
 
 © 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

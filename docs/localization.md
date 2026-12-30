@@ -41,25 +41,6 @@ flowchart TD
   C --> D["Design looked at again with the real texts"]
 ```
 
-The two formats are copies of the contracts of globalization-skills. `tools/companion.py --check` finds out when they no longer agree. A new number of a contract is a decision, not an update by itself.
-
-## Coming from the sixteen plugins
-Twelve skills and one command moved. Names, tables and statuses are the same.
-
-| Skill | Was in | Is in |
-| --- | --- | --- |
-| `xnm-translation`, `xnm-translation-qa`, `xnm-terminology-manager`, `xnm-context-builder`, `xnm-glob`, `xnm-consistency-checker`, `xnm-change-detection`, `xnm-visual-qa`, `xnm-competitor-benchmark`, `xnm-pipeline-eval`, `xnm-release-readiness` | `xnm-ux-writing` | `xnm-globalization` |
-| `xnm-translation-check`, command `xnm-check-translations` | the earlier review plugin, now part of `xnm-product-design` | `xnm-globalization` |
-
-1. Replace the old plugins of this library by `xnm-product-design`: [coming from the sixteen plugins](../README.md#coming-from-the-sixteen-plugins).
-2. If you translate, install `xnm-globalization`. If you do not, you are done.
-3. Archives uploaded by hand: replace the old ones. An old `xnm-ux-writing` beside `xnm-globalization` gives two skills of the same name.
-
-To go back, install the archives you had before and remove `xnm-globalization`.
-
-## Older measurements
-The runs of 27 December 2026 on translations and consistency stay under `evals/results/`, unchanged. They describe the skills as they were before the move, at the commits named in each report. Requests for routing written at that time stay as well: they hold for all libraries together. How requests are routed since the move: `evals/ask/requests-5.json`.
-
 ---
 
 © 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

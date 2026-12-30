@@ -92,11 +92,6 @@ None of them says whether the system is good or looks good.
 ## Figma
 The export for Figma is a plan: collections, modes, variables, aliases, styles. Written into Figma only with a connection that may write, in a file you named. "In Figma" is said after it was read back.
 
-## How it was tested
-Creating and extending: [Eight invented jobs](../evals/system/README.md): from a brief, a picture, a moodboard; using and extending a system; themes, languages, broken tokens. In a comparison without names the present state was chosen in 12 of 16 votes over the one before; most margins were slight: [results](../evals/results/2026-12-28-design-system/README.md).
-
-Using and looking after a system: [40 further cases](../evals/bench/cases/design-system-2026-12.json) and [24 requests](../evals/ask/requests-15.json): 95 % of the expected statements, against 91 % with an earlier state and 86 % without skills; the fitting skill in all 24: [results](../evals/results/2026-12-28-design-system-and-corrections/README.md). No design file was opened.
-
 ---
 
 © 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

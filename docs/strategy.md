@@ -53,9 +53,6 @@ In words: a goal of the business leads to a group of people, their need and an o
 | `xnm-interaction-flow-design` | how people decide, and interfaces that adapt |
 | `xnm-ux-metrics-heart` | one measure that means one thing |
 
-## What was tested
-[36 invented cases and 50 about daily software](../evals/practice-and-strategy.md). It says which comparisons have been run and which have not.
-
 ---
 
 © 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

@@ -38,15 +38,10 @@ In words: first it is settled which design and which build are compared, and whe
 | `annotate.py` | numbers and frames on a copy, and a page with the findings |
 | `qa_book.py` | the workbook, its count, and what changed between two states of it |
 
-On 42 planted deviations in 34 pairs of invented screens the comparison reported a place at each of them, refused the 4 pairs that do not fit, and was silent on 10 sound pairs, some with other content under a mask or another density: `python evals/build-check/make.py --script`. The deviations are plain, and the tolerance was set on these pairs. It finds places, not defects.
-
 The workbook: [empty](../templates/build-check/Design-Implementation-QA.xlsx) · [example](../templates/build-check/Design-Implementation-QA.example.xlsx) · [how to fill it in](../templates/build-check/README.md).
 
 ## What you will not get
 A percentage of likeness. A colour judged from a photograph. "Closed" on somebody's word. An order placed in a real shop to see the confirmation. A release: that is decided by the person responsible.
-
-## How it was tested
-[80 cases](../evals/build-check/README.md), 48 of them with pictures. In the 40 held-out ones two markers saw 127 of 134 statements met, 121 with an earlier state, 116 without skills; planted differences were found by all three. [Results and limits](../evals/results/2026-12-29-figma-and-build/README.md). Real products: not run.
 
 ---
 

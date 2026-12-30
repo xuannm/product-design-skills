@@ -5,10 +5,11 @@ The whole library in one plugin: 107 skills for product design, from the first q
 Say what you need in your own words and add your material. One name to remember: `xnm`, in Claude Code `/xnm-product-design:xnm`. Alone it shows a short menu.
 
 ```
-/plugin install xnm-product-design --marketplace xuannm/product-design-skills
+/plugin marketplace add xuannm/product-design-skills
+/plugin install xnm-product-design@product-design-skills
 ```
 
-Other assistants, updates, and the change from the sixteen earlier plugins: [getting started](https://github.com/xuannm/product-design-skills#getting-started).
+Other assistants and updates: [getting started](https://github.com/xuannm/product-design-skills#getting-started).
 
 | Step | For example |
 | --- | --- |

@@ -49,7 +49,7 @@ flowchart TD
 `figma_score.py` counts from the same reading: layout, components, variables, names, links. Whether the file follows your system, holds long text or is ready to hand over counts only when somebody looked; the share that was looked at stands beside the points. What is placed freely on purpose is noted as meant and does not come up again.
 
 ## Limits
-Publishing a library, merging a branch, bringing back an old version and playing a prototype stay with people. The tests of the scripts use readings made by hand. [Which scenarios were run in a real file](../evals/figma/README.md) is written down there, and which were not.
+Publishing a library, merging a branch, bringing back an old version and playing a prototype stay with people.
 
 ---
 

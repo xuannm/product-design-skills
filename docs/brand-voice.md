@@ -42,9 +42,6 @@ One sheet and three rows are enough. Your file is changed only after you have se
 ## In other languages
 Texts are written directly in the language of the product, not turned from English. Turning a finished text into another language, with checks, is [translation](localization.md), done by a library of its own that can read the same file.
 
-## How it was tested
-70 invented jobs: [writing evals](../evals/writing/README.md). Texts came out as good as with the library before, not better; new is that the file is read, checked and kept: [results](../evals/results/2026-12-28-writing/README.md).
-
 ---
 
 © 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

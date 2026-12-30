@@ -1,14 +1,77 @@
 # Architecture
 
-How the library is put together, how it is used, checked and distributed. The [README](../README.md) shows three more diagrams: [how it works](../README.md#how-it-works), [the two layers](../README.md#architecture) and [how a skill is chosen](../README.md#how-skills-are-chosen). Others stand where they explain something: [how a workflow runs](workflows/README.md#how-a-workflow-runs), [a library for one field](workflows/README.md#with-a-library-for-one-field), [prototype first](workflows/designer-guide.md#prototype-first), [from a draft to the hand-over](workflows/lead-guide.md#from-a-draft-to-the-hand-over), [what a request leads to](asking.md#what-a-request-leads-to), [follow-ups](asking.md#follow-ups) [how the choice is tested](asking.md#how-it-is-tested), [how the research skills hang together](research.md#how-the-skills-hang-together), [from a picture to a chance](benchmark.md#from-a-picture-to-a-chance), [what makes up the technical context](technical-context.md#the-file), [where states come from](states.md#where-it-comes-from), [from a goal to a measure](strategy.md#from-a-goal-to-a-measure) and [which page is read for what](practice.md#which-page-is-read-for-what).
+How the library is put together, how it is used, checked and distributed. Other diagrams stand where they explain something: [how a workflow runs](workflows/README.md#how-a-workflow-runs), [a library for one field](workflows/README.md#with-a-library-for-one-field), [prototype first](workflows/designer-guide.md#prototype-first), [from a draft to the hand-over](workflows/lead-guide.md#from-a-draft-to-the-hand-over), [what a request leads to](asking.md#what-a-request-leads-to), [follow-ups](asking.md#follow-ups) [how the research skills hang together](research.md#how-the-skills-hang-together), [from a picture to a chance](benchmark.md#from-a-picture-to-a-chance), [what makes up the technical context](technical-context.md#the-file), [where states come from](states.md#where-it-comes-from), [from a goal to a measure](strategy.md#from-a-goal-to-a-measure) and [which page is read for what](practice.md#which-page-is-read-for-what).
 
 In every diagram a dashed line means optional: it applies only in the case the text names. Each diagram is repeated in words below it.
 
+- [The two layers](#the-two-layers)
+- [How skills are chosen](#how-skills-are-chosen)
 - [Using the library across the design process](#using-the-library-across-the-design-process)
 - [Inside a skill](#inside-a-skill)
 - [How the libraries work together](#how-the-libraries-work-together)
 - [How quality is checked](#how-quality-is-checked)
 - [How the plugin is built and distributed](#how-the-plugin-is-built-and-distributed)
+
+## The two layers
+
+The library is one plugin with two layers: general skills hold the method, and packs hold the knowledge of a field that is added to it.
+
+```mermaid
+flowchart TB
+  subgraph general["General skills: the method"]
+    understand["Understand and decide<br/>research, strategy, analysis"] --> shape["Shape the solution<br/>design, interaction,<br/>interface, design systems"]
+    shape --> write["Write and specify<br/>texts, specification"]
+    write --> check["Check<br/>review"]
+  end
+  industry["Industry packs<br/>SaaS, fintech<br/>e-commerce, health"] -.-> general
+  topic["Topic packs<br/>privacy, legal"] -.-> general
+```
+
+In words: the general skills follow the design process, from understanding users to the final check. Four industry packs and two topic packs can be added to any of them. Dashed means optional: a pack is read only when the request belongs to its field.
+
+| Layer | Holds | Depends on |
+| --- | --- | --- |
+| General skills | The method. No industry knowledge | Nothing |
+| Industry packs | What one field adds: users, rules, vocabulary, typical failures, law | The general skills, by name |
+| Topic packs | Knowledge that cuts across fields: data privacy, legal risk | The general skills, by name |
+
+The dependency runs one way, so an industry can be added or removed without touching a general skill. Three rules keep packs safe to combine:
+
+1. **Every general skill responds to every pack.** A pack has detailed files for the skills it changes most and a domain brief that every other skill falls back on.
+2. **Finding codes never collide.** A pack's own checks carry its tag (`FIN-PAY-01`, `PRV-CNS-01`).
+3. **Each problem is reported once**, with every applicable code and the strictest level.
+
+More: [industry packs](industry-packs.md).
+
+## How skills are chosen
+
+What `/xnm-product-design:xnm` does with a request:
+
+```mermaid
+flowchart TB
+  ask["/xnm-product-design:xnm"] --> said{"Is there a request?"}
+  said -->|"no"| tasks["Greets and shows a short menu"]
+  said -->|"yes"| clear{"Is it clear, with the material it needs?"}
+  clear -->|"unclear"| question["Asks one question<br/>with two or three choices"]
+  question --> clear
+  clear -->|"material missing"| part["Names what is missing<br/>and does the possible part"]
+  clear -->|"yes"| installed{"Is a fitting skill installed?"}
+  installed -->|"no"| missing["Names what is missing and does<br/>what an installed skill covers"]
+  installed -->|"yes"| run["Follows the fewest skills<br/>that give the result"]
+  installed -->|"yes, for a job of several steps"| flow["Runs a workflow<br/>xnm-design-workflows"]
+  pack["Industry or topic pack"] -.-> run
+  run --> answer["One answer, result first"]
+  flow --> answer
+```
+
+In words: without a request you see a greeting and a menu of six lines. A clear request starts at once. An unclear one gets one question, and only when the choices lead to different work. Missing material or a missing skill is named, and the possible part is done. When no skill of the library fits, the answer says so. Dashed means optional: a pack is added when the field is clear from the product or from a flag; a workflow hands it to each of its skills.
+
+The choice is made by the assistant from the descriptions of the skills, so it can be wrong. Say what you wanted instead, or add `--explain` to see the reasons.
+
+- `xnm` chooses the skill for a request in plain words, and plans and runs a chain of skills for a larger goal.
+- `xnm-review-orchestrator` does the same for a design review, and `xnm-glob` for a translation project, in a [library that can be added](localization.md).
+- `xnm-design-workflows` carries a job of several steps to its result, or takes it up again. `xnm` hands over to it.
+- Skills that are easy to confuse name each other in their descriptions ("not for X, use Y"), so an assistant can tell them apart.
 
 ## Using the library across the design process
 
