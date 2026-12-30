@@ -32,6 +32,21 @@ ANSWER = (
     "- When nothing is wrong, say so plainly. A check that would be good to have is optional and does not hold up a yes.\n"
     "- Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not "
     "be judged.")
+# The same two sections in fewer words, for the research skills. Nothing that decides an answer is left out; the long form stands everywhere else.
+INDUSTRY_SHORT = (
+    "No industry knowledge stands here. If the request names or shows an industry or topic (`--fintech`, `Industry: health`, the product itself), "
+    "find each pack, `xnm-<industry>-pack` or a file the user attached, and apply its `references/{skill}.md`, or else its "
+    "`references/domain-brief.md`, on top: the stricter rule wins, each problem is reported once, the packs are named. No pack: go on, say so, "
+    "and list what a specialist should check. Ask once if the industry is unclear and would change the result.")
+ANSWER_SHORT = (
+    "- The result first, then what to do first, in the user's language and the form asked for. The template is for a full report; otherwise "
+    "leave out what is empty or only shows the work.\n"
+    "- Nothing wrong: say so plainly. An optional check does not hold up a yes.\n"
+    "- Always in: the evidence, risks to safety, privacy or money, contradictions, and what could not be judged.")
+SHORT_SKILLS = {"xnm-ab-test-plan", "xnm-behavior-analytics-review", "xnm-card-sorting", "xnm-diary-study", "xnm-discovery-plan", "xnm-findings-presentation",
+                "xnm-journey-map-service-blueprint", "xnm-persona-jtbd", "xnm-qualitative-analysis", "xnm-research-repository", "xnm-research-review",
+                "xnm-research-synthesis", "xnm-survey-design", "xnm-tree-testing", "xnm-usability-test-plan", "xnm-user-interviews", "xnm-ux-metrics-heart",
+                "xnm-ux-statistics"}
 # One conversion between the three ways a level is written, so that findings from different skills can be merged.
 LEVELS = (
     "Skills write levels in three ways. They are one scale:\n\n"
@@ -169,11 +184,11 @@ def render(path):
     # Skills carry no credit line: a section left in a skill is removed.
     text = re.sub(r"\n+## Credit line\n.*?(?=\n---\n)", "\n", text, count=1, flags=re.S)
     if "\n## Industry\n" in text:
-        section = INDUSTRY.replace("{skill}", name) + INDUSTRY_EXTRA.get(name, "")
+        section = (INDUSTRY_SHORT if name in SHORT_SKILLS else INDUSTRY).replace("{skill}", name) + INDUSTRY_EXTRA.get(name, "")
         text = re.sub(r"(\n## Industry\n).*?(?=\n## |\n---\n)", lambda m: m.group(1) + section + "\n", text, count=1, flags=re.S)
         text = re.sub(r"\n## The answer\n.*?(?=\n## |\n---\n)", "", text, count=1, flags=re.S)
         if name != "xnm":      # it has these rules under "Run and answer"
-            text = re.sub(r"(\n## Industry\n.*?)(?=\n## |\n---\n)", lambda m: m.group(1) + "\n## The answer\n" + ANSWER + "\n", text, count=1, flags=re.S)
+            text = re.sub(r"(\n## Industry\n.*?)(?=\n## |\n---\n)", lambda m: m.group(1) + "\n## The answer\n" + (ANSWER_SHORT if name in SHORT_SKILLS else ANSWER) + "\n", text, count=1, flags=re.S)
         text = re.sub(r"\n## Project limits\n.*?(?=\n## |\n---\n)", "", text, count=1, flags=re.S)
         text = re.sub(r"\n## In real use\n.*?(?=\n## |\n---\n)", "", text, count=1, flags=re.S)
         if name in REAL_SKILLS:

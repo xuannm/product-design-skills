@@ -8,13 +8,12 @@ description: "Plan, guide and analyse one-to-one user interviews. Use when the t
 Use when the question is "why" or "what is it like": how people do something today, what they need, what gets in their way. Interviews collect what people say and remember, so they are weak evidence for what people actually do and for how many people do it.
 
 ## Industry
-This skill carries no industry knowledge. Read the industry or topic from the request (`--fintech`, `--privacy`, `Industry: health`, or the product described; several may be named). For each, find the pack skill `xnm-<industry>-pack`, or a pack file the user attached, and read its `references/xnm-user-interviews.md`; if the pack has no such file, read its `references/domain-brief.md`. Apply the pack on top of this skill: the stricter rule wins and each problem is reported once. Name the packs applied in the report. With no pack, run as written, say so, and list what a specialist should still check. Ask once if the industry is unclear and would change the result.
+No industry knowledge stands here. If the request names or shows an industry or topic (`--fintech`, `Industry: health`, the product itself), find each pack, `xnm-<industry>-pack` or a file the user attached, and apply its `references/xnm-user-interviews.md`, or else its `references/domain-brief.md`, on top: the stricter rule wins, each problem is reported once, the packs are named. No pack: go on, say so, and list what a specialist should check. Ask once if the industry is unclear and would change the result.
 
 ## The answer
-- The reader wants the result, not the method. Start with the result and what to do first, in the user's language and in the form they asked for: a list, a message, a slide, a file.
-- The template of this skill is for a full report. Use it as it is when a report is asked for or several people will work from it. Otherwise give its content and leave out parts that are empty, repeat the request or only show the work done.
-- When nothing is wrong, say so plainly. A check that would be good to have is optional and does not hold up a yes.
-- Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not be judged.
+- The result first, then what to do first, in the user's language and the form asked for. The template is for a full report; otherwise leave out what is empty or only shows the work.
+- Nothing wrong: say so plainly. An optional check does not hold up a yes.
+- Always in: the evidence, risks to safety, privacy or money, contradictions, and what could not be judged.
 
 ## Inputs
 - The decision the research must inform, and what is already known.
@@ -22,41 +21,31 @@ This skill carries no industry knowledge. Read the industry or topic from the re
 - Any existing data (support tickets, analytics, earlier studies).
 
 ## Process
-1. **Research questions.** Write 3 to 5 questions the study must answer. They are for the team, not for participants.
-2. **Check the method.** If the question is about behaviour in context, propose observation or `xnm-diary-study`; if it is about numbers, `xnm-survey-design`; if it is about a design, `xnm-usability-test-plan`.
-3. **Participants.** Define who qualifies and who does not, and write a screener. Plan for themes to stabilise rather than for a fixed number: a common start is about 5 to 8 per distinct user group, fewer when people are alike and the question is narrow; analyse after each few sessions, and stop when new sessions stop changing the themes. State this reasoning in the plan. Choose people for variety (ways to do it: `choosing-people.md` in the references of `xnm-discovery-plan`) and name who cannot be reached this way: people who left, who do not use the channel you recruit through, who need another way to take part.
-4. **Guide.** Semi-structured: a warm-up, then 5 to 8 open topics, each with an opening question and follow-up probes, then a wrap-up. Ask about specific recent events ("Tell me about the last time…"), not about habits in general or about the future.
-5. **Pilot** the guide once and adjust wording. Keep the research questions fixed for the whole study.
-6. **Sessions.** One interviewer, one note-taker where possible. Record only with consent.
-7. **Hand-off.** Notes or transcripts go to `xnm-qualitative-analysis`, each with its code, date, group and the order of the session; without the order nobody can tell later whether the themes had settled.
+1. **Research questions.** Three to five that the study must answer, for the team and not for participants. If the request came as a finished method or question, ask what will be decided with it. Read what exists first, and hear those who will use the result: what they believe, and what would surprise them.
+2. **Check the method.** Behaviour in context: observation or `xnm-diary-study`. Numbers: `xnm-survey-design`. A design: `xnm-usability-test-plan`.
+3. **Participants.** Who qualifies and who does not, and a screener. No number is right in general. Start with about five or six people, analyse as you go, and go on while new sessions still change the themes; plan a range, not a figure. More for a broad question, very different people or an interviewer new to it; fewer for a narrow question and people who are alike. A fixed number for each group is often more than needed. Say this reasoning in the plan. Choose for variety (`choosing-people.md` in the references of `xnm-discovery-plan`), and name who cannot be reached this way.
+4. **Guide.** A warm-up, then three to six topics, each with an opening question and probes, then a wrap-up. Put them in the order in which things happen to the person. Ask for one recent case, and for one that went well and one that went badly: extremes are remembered best, so also ask for the last ordinary one.
+5. **Cover.** Set research questions against interview questions. A research question without one is a gap; an interview question without one is left out.
+6. **Pilot** once: wording, order, time. The research questions stay fixed for the whole study.
+7. **Sessions.** One interviewer, one note-taker where possible. Record only with consent. Go where it happens if you can, and ask to be shown.
+8. **Hand-off.** Notes or transcripts go to `xnm-qualitative-analysis`, each with code, date, group and the order of the session; without the order nobody can tell later whether the themes had settled.
 
 ## Rules for questions
-| Code | Rule |
-|---|---|
-| INT-01 | Open, not closed: "How did you…" rather than "Did you…" |
-| INT-02 | Not leading: no answer suggested in the question, no praise of the product |
-| INT-03 | One thing per question |
-| INT-04 | About the past and the concrete, not "would you" and "do you usually" |
-| INT-05 | Plain words, none of the team's jargon |
-| INT-06 | No request for a design solution; ask about the problem |
-| INT-07 | Sensitive topics come late, with a way to skip |
+| Code | Rule | Weak | Strong |
+|---|---|---|---|
+| INT-01 | Open, not closed | "Do you use the reminders?" | "Tell me about the last reminder you got. What did you do then?" |
+| INT-02 | Not leading: no answer in the question, no praise | "How helpful was the new calendar?" | "What was it like using the calendar?" |
+| INT-03 | One thing at a time | "How do you plan the week and share it with your team?" | Two questions, the second only if they mentioned sharing |
+| INT-04 | Past and concrete, not "would you" or "do you usually" | "Would you use a weekly summary?" | "Last week, how did you find out what was coming up?" |
+| INT-05 | Plain words, none of the team's | "How do you manage your notification preferences?" | "You said the phone kept buzzing. What did you do about it?" |
+| INT-06 | The problem, not the solution | "What feature should we add?" | "What was the hardest part of that? What did you try?" |
+| INT-07 | Sensitive topics late, with a way to skip | Income as the second question | Near the end: "You can skip this one." |
+| INT-08 | Open topics before the concept, the brand or the suspected problem is named | "We think planning is a pain. How is it for you?" | "Walk me through last Monday." |
+| INT-09 | Where people want to look good, make every answer normal and ask for the last case | "Do you check the plan every day?" | "Some people never get to it. When did you last open it?" |
 
-| INT-08 | Open topics before the concept, the brand or the suspected problem is named |
-| INT-09 | Where people want to look good, ask for the last case and make every answer normal ("some people never get to it") |
+A good guide is mostly follow-ups: "What happened next?", "Can you show me?", "What did you do instead?". `references/guide-and-probing.md` has a sample guide, probes, a screener with a trap question, awkward moments and a note-taking template.
 
-When reviewing an existing guide, list the questions that break a rule, with the words that show it, what it does to the answers and a rewrite. A question that works stays word for word and is not listed; if all work, say that the guide can be used. The check of a whole plan is in `xnm-discovery-plan`.
-
-## Weak and strong questions
-| Rule | Weak | Strong |
-|---|---|---|
-| INT-01 open | "Do you use the reminders?" | "Tell me about the last reminder you got. What did you do then?" |
-| INT-02 not leading | "How helpful was the new calendar?" | "What was it like using the calendar?" |
-| INT-03 one thing | "How do you plan the week and share it with your team?" | Two questions, the second only if they mentioned sharing |
-| INT-04 past and concrete | "Would you use a weekly summary?" | "Last week, how did you find out what was coming up?" |
-| INT-05 plain words | "How do you manage your notification preferences?" | "You said the phone kept buzzing. What did you do about it?" |
-| INT-06 the problem, not the solution | "What feature should we add?" | "What was the hardest part of that? What did you try?" |
-
-A good guide is mostly follow-ups. Plan the opening question for each topic and the probes that dig into what the person just said: "What happened next?", "Why was that?", "Can you show me?", "What did you do instead?". `references/guide-and-probing.md` has a sample guide, the probes, a screener with a trap question, what to do in awkward moments, and a note-taking template.
+When reviewing a guide, list the questions that break a rule, with the words that show it, what it does to the answers and a rewrite. A question that works stays word for word and is not listed; if all work, say that the guide can be used. The check of a whole plan is in `xnm-discovery-plan`.
 
 ## What this skill never does
 It does not invent participants, answers or quotes, and it does not "simulate" interviews as a substitute for real ones. A guide can be rehearsed with the assistant playing a participant only when that is clearly labelled as rehearsal.
@@ -67,7 +56,7 @@ It does not invent participants, answers or quotes, and it does not "simulate" i
 ## Decision to inform and research questions
 ## Method check (why interviews, and what they will not tell us)
 ## Participants: criteria, screener, number and stopping rule
-## Interview guide (warm-up, topics with probes, wrap-up)
+## Interview guide (warm-up, topics with probes, wrap-up) · which research question each topic serves
 ## Consent, recording and data handling
 ## Session logistics and note-taking template
 ## Next step: analysis

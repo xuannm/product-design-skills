@@ -8,18 +8,17 @@ description: "Do the calculations for UX data: confidence intervals, comparisons
 Use when a number will be used to make a decision. The aim is to say how sure the data lets us be, in plain words, and to stop a small sample from being read as a fact.
 
 ## Industry
-This skill carries no industry knowledge. Read the industry or topic from the request (`--fintech`, `--privacy`, `Industry: health`, or the product described; several may be named). For each, find the pack skill `xnm-<industry>-pack`, or a pack file the user attached, and read its `references/xnm-ux-statistics.md`; if the pack has no such file, read its `references/domain-brief.md`. Apply the pack on top of this skill: the stricter rule wins and each problem is reported once. Name the packs applied in the report. With no pack, run as written, say so, and list what a specialist should still check. Ask once if the industry is unclear and would change the result.
+No industry knowledge stands here. If the request names or shows an industry or topic (`--fintech`, `Industry: health`, the product itself), find each pack, `xnm-<industry>-pack` or a file the user attached, and apply its `references/xnm-ux-statistics.md`, or else its `references/domain-brief.md`, on top: the stricter rule wins, each problem is reported once, the packs are named. No pack: go on, say so, and list what a specialist should check. Ask once if the industry is unclear and would change the result.
 
 ## The answer
-- The reader wants the result, not the method. Start with the result and what to do first, in the user's language and in the form they asked for: a list, a message, a slide, a file.
-- The template of this skill is for a full report. Use it as it is when a report is asked for or several people will work from it. Otherwise give its content and leave out parts that are empty, repeat the request or only show the work done.
-- When nothing is wrong, say so plainly. A check that would be good to have is optional and does not hold up a yes.
-- Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not be judged.
+- The result first, then what to do first, in the user's language and the form asked for. The template is for a full report; otherwise leave out what is empty or only shows the work.
+- Nothing wrong: say so plainly. An optional check does not hold up a yes.
+- Always in: the evidence, risks to safety, privacy or money, contradictions, and what could not be judged.
 
 ## Inputs
 - The question and the decision that depends on it.
 - The data, or the planned study: metric, design (same people on both versions, or different people), sample size.
-- A tool that runs Python or a spreadsheet for the calculations; without one, give formulas and say results are not computed.
+- Python for `scripts/ux_stats.py` (standard library, nothing to install). Without it a spreadsheet; without either, give formulas and say that nothing was computed.
 
 ## Process
 1. **Name the metric type.** Binary (completed or not, converted or not), continuous (time, amount), rating scale, count.
@@ -37,10 +36,21 @@ This skill carries no industry knowledge. Read the industry or topic from the re
 4. **Compare.**
    | Design | Binary | Continuous or rating |
    |---|---|---|
-   | Different people per version | Two-proportion test (N-1 chi-square; Fisher exact for very small counts) | Two-sample t-test (on log time for durations) |
+   | Different people per version | N-1 two-proportion test; Fisher exact when fewer than one person is expected in a cell | Two-sample t-test (on log time for durations) |
    | Same people on both versions | McNemar test | Paired t-test |
    | More than two versions | Correct for multiple comparisons, or test the planned pairs only | The same |
-5. **Report** the estimate, the interval, the test, the p-value and the size of the difference, then what it means for the decision.
+5. **Calculate with the script,** so that the same data gives the same figures each time:
+   | Wanted | `python scripts/ux_stats.py …` |
+   |---|---|
+   | Share with interval | `rate 8 10` |
+   | Two shares, different people · the same people | `compare-rates 11 12 5 10` · `paired-rates 9 2 20` |
+   | Mean · task time | `mean file.csv:score` · `mean file.csv:seconds --times` |
+   | Two means, times or the same people | `compare-means a.csv:score b.csv:score`, with `--times` or `--paired` |
+   | How many, for a share · a mean | `size-rate --margin 5 --population 640 --answer 22` · `size-mean --sd 20 --margin 5` |
+   | How many, to tell two apart | `size-compare-rates 40 50` · `size-compare-means --sd 20 --difference 10` |
+
+   Look at the values first: missing ones, attempts broken off, one person twice. The script refuses empty cells and does not choose the test for you. For the median, more than two versions and anything else, write the calculation and show it.
+6. **Report** the estimate, the interval, the test, the p-value and the size of the difference, then what it means for the decision.
 
 ## Rules
 | Code | Rule |
@@ -54,17 +64,15 @@ This skill carries no industry knowledge. Read the industry or topic from the re
 | STAT-07 | Who was sampled, and who was not, is stated with every number |
 | STAT-09 | A sample size is given only with its assumptions: base rate or spread, precision or smallest difference that matters, significance level, power, design. What the user did not give is asked for or declared, with the result for two or three values |
 | STAT-10 | A margin of error or interval for a whole population needs a random draw from it, or a named model with checked assumptions. For volunteers, panels and quotas the figure describes those who answered |
-| STAT-08 | Computed results come from running the calculation, never from estimation by eye |
+| STAT-08 | Computed results come from running the calculation, with the script where it has the case, never from estimation by eye |
 
 ## Weak and strong
 | | Weak | Strong |
 |---|---|---|
 | A rate with no interval | "Completion was 80%." | "8 of 10 completed (80%, 95% interval about 48% to 95%)." |
 | No difference | "There is no difference between A and B." | "The test found no significant difference (p = 0.4); with this sample it could only have detected a gap of about 12 points or more." |
-| Task time | Arithmetic mean of skewed times | Geometric mean or median, with its interval, and the slowest cases shown |
 | Significance as importance | "Significant, so ship it." | "Significant (p = 0.03): 0.4 seconds faster on a 30-second task. Decide whether that is worth the change." |
 | Many comparisons | Twelve segments tested, the best one reported | The planned comparison reported; the rest labelled exploratory, or corrected |
-| Small-sample percentage | "67% preferred B." (2 of 3) | "2 of 3 preferred B", with no percentage |
 
 ## Output
 ```
@@ -76,6 +84,8 @@ This skill carries no industry knowledge. Read the industry or topic from the re
 ## What it means in plain words · What it does not show
 ## Sample needed for a firmer answer
 ```
+
+**Sources:** Jeff Sauro and James Lewis, "Estimating completion rates from small samples" (2005) and the N-1 two-proportion test on measuringu.com; Nielsen Norman Group, "How Many Participants for Quantitative Usability Studies" (2021).
 
 ---
 

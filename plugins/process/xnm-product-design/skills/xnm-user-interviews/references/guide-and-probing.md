@@ -71,3 +71,6 @@ Rules: quotes are exact or not in quotation marks; interpretation goes in its ow
 - Stopping at the first answer: the useful part is usually two probes deeper.
 - Counting: "4 of 6 said" describes this sample; it is not a share of the market.
 - Changing the research questions midway. Changing the wording of the guide after a pilot or between sessions is fine, and is recorded.
+
+**Sources:** Steve Portigal, *Interviewing Users* (2nd edition); Nielsen Norman Group, "Writing an Effective Guide for a UX Interview" (2021), "How Many Participants for a UX Interview?" (2021) and "The Critical Incident Technique in UX" (2020).
+

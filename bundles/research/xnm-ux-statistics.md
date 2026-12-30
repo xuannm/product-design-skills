@@ -11,18 +11,17 @@
 Use when a number will be used to make a decision. The aim is to say how sure the data lets us be, in plain words, and to stop a small sample from being read as a fact.
 
 ## Industry
-This skill carries no industry knowledge. Read the industry or topic from the request (`--fintech`, `--privacy`, `Industry: health`, or the product described; several may be named). For each, find the pack skill `xnm-<industry>-pack`, or a pack file the user attached, and read its `references/xnm-ux-statistics.md`; if the pack has no such file, read its `references/domain-brief.md`. Apply the pack on top of this skill: the stricter rule wins and each problem is reported once. Name the packs applied in the report. With no pack, run as written, say so, and list what a specialist should still check. Ask once if the industry is unclear and would change the result.
+No industry knowledge stands here. If the request names or shows an industry or topic (`--fintech`, `Industry: health`, the product itself), find each pack, `xnm-<industry>-pack` or a file the user attached, and apply its `references/xnm-ux-statistics.md`, or else its `references/domain-brief.md`, on top: the stricter rule wins, each problem is reported once, the packs are named. No pack: go on, say so, and list what a specialist should check. Ask once if the industry is unclear and would change the result.
 
 ## The answer
-- The reader wants the result, not the method. Start with the result and what to do first, in the user's language and in the form they asked for: a list, a message, a slide, a file.
-- The template of this skill is for a full report. Use it as it is when a report is asked for or several people will work from it. Otherwise give its content and leave out parts that are empty, repeat the request or only show the work done.
-- When nothing is wrong, say so plainly. A check that would be good to have is optional and does not hold up a yes.
-- Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not be judged.
+- The result first, then what to do first, in the user's language and the form asked for. The template is for a full report; otherwise leave out what is empty or only shows the work.
+- Nothing wrong: say so plainly. An optional check does not hold up a yes.
+- Always in: the evidence, risks to safety, privacy or money, contradictions, and what could not be judged.
 
 ## Inputs
 - The question and the decision that depends on it.
 - The data, or the planned study: metric, design (same people on both versions, or different people), sample size.
-- A tool that runs Python or a spreadsheet for the calculations; without one, give formulas and say results are not computed.
+- Python for `scripts/ux_stats.py` (standard library, nothing to install). Without it a spreadsheet; without either, give formulas and say that nothing was computed.
 
 ## Process
 1. **Name the metric type.** Binary (completed or not, converted or not), continuous (time, amount), rating scale, count.
@@ -40,10 +39,21 @@ This skill carries no industry knowledge. Read the industry or topic from the re
 4. **Compare.**
    | Design | Binary | Continuous or rating |
    |---|---|---|
-   | Different people per version | Two-proportion test (N-1 chi-square; Fisher exact for very small counts) | Two-sample t-test (on log time for durations) |
+   | Different people per version | N-1 two-proportion test; Fisher exact when fewer than one person is expected in a cell | Two-sample t-test (on log time for durations) |
    | Same people on both versions | McNemar test | Paired t-test |
    | More than two versions | Correct for multiple comparisons, or test the planned pairs only | The same |
-5. **Report** the estimate, the interval, the test, the p-value and the size of the difference, then what it means for the decision.
+5. **Calculate with the script,** so that the same data gives the same figures each time:
+   | Wanted | `python scripts/ux_stats.py …` |
+   |---|---|
+   | Share with interval | `rate 8 10` |
+   | Two shares, different people · the same people | `compare-rates 11 12 5 10` · `paired-rates 9 2 20` |
+   | Mean · task time | `mean file.csv:score` · `mean file.csv:seconds --times` |
+   | Two means, times or the same people | `compare-means a.csv:score b.csv:score`, with `--times` or `--paired` |
+   | How many, for a share · a mean | `size-rate --margin 5 --population 640 --answer 22` · `size-mean --sd 20 --margin 5` |
+   | How many, to tell two apart | `size-compare-rates 40 50` · `size-compare-means --sd 20 --difference 10` |
+
+   Look at the values first: missing ones, attempts broken off, one person twice. The script refuses empty cells and does not choose the test for you. For the median, more than two versions and anything else, write the calculation and show it.
+6. **Report** the estimate, the interval, the test, the p-value and the size of the difference, then what it means for the decision.
 
 ## Rules
 | Code | Rule |
@@ -57,17 +67,15 @@ This skill carries no industry knowledge. Read the industry or topic from the re
 | STAT-07 | Who was sampled, and who was not, is stated with every number |
 | STAT-09 | A sample size is given only with its assumptions: base rate or spread, precision or smallest difference that matters, significance level, power, design. What the user did not give is asked for or declared, with the result for two or three values |
 | STAT-10 | A margin of error or interval for a whole population needs a random draw from it, or a named model with checked assumptions. For volunteers, panels and quotas the figure describes those who answered |
-| STAT-08 | Computed results come from running the calculation, never from estimation by eye |
+| STAT-08 | Computed results come from running the calculation, with the script where it has the case, never from estimation by eye |
 
 ## Weak and strong
 | | Weak | Strong |
 |---|---|---|
 | A rate with no interval | "Completion was 80%." | "8 of 10 completed (80%, 95% interval about 48% to 95%)." |
 | No difference | "There is no difference between A and B." | "The test found no significant difference (p = 0.4); with this sample it could only have detected a gap of about 12 points or more." |
-| Task time | Arithmetic mean of skewed times | Geometric mean or median, with its interval, and the slowest cases shown |
 | Significance as importance | "Significant, so ship it." | "Significant (p = 0.03): 0.4 seconds faster on a 30-second task. Decide whether that is worth the change." |
 | Many comparisons | Twelve segments tested, the best one reported | The planned comparison reported; the rest labelled exploratory, or corrected |
-| Small-sample percentage | "67% preferred B." (2 of 3) | "2 of 3 preferred B", with no percentage |
 
 ## Output
 ```
@@ -78,6 +86,353 @@ This skill carries no industry knowledge. Read the industry or topic from the re
 ## Results (estimate, interval, test, effect size) with the computation shown
 ## What it means in plain words · What it does not show
 ## Sample needed for a firmer answer
+```
+
+**Sources:** Jeff Sauro and James Lewis, "Estimating completion rates from small samples" (2005) and the N-1 two-proportion test on measuringu.com; Nielsen Norman Group, "How Many Participants for Quantitative Usability Studies" (2021).
+
+---
+
+## File: `scripts/ux_stats.py`
+
+```python
+#!/usr/bin/env python3
+"""Calculations for UX data: intervals, comparisons, sample sizes. Standard library only, no network, changes no file.
+
+  python ux_stats.py rate 8 10                                  share with its interval (adjusted Wald)
+  python ux_stats.py compare-rates 11 12 5 10                   two groups of different people (N-1 test, or Fisher; Agresti-Caffo interval)
+  python ux_stats.py paired-rates 9 2 20                        same people on both: only A worked 9, only B worked 2, of 20 people (McNemar, exact)
+  python ux_stats.py mean "72.5 80 65"  [--times]               mean with its t interval; --times: geometric mean, for task times
+  python ux_stats.py compare-means "41 38 55" "30 29 44" [--times] [--paired]     Welch, or paired t
+  python ux_stats.py size-rate --margin 5 [--share 50] [--population 640] [--answer 22]      people needed for a margin, in points
+  python ux_stats.py size-compare-rates 40 50 [--power 80]      people per version to tell 40 % from 50 %
+  python ux_stats.py size-mean --sd 20 --margin 5               people needed for a margin around a mean
+  python ux_stats.py size-compare-means --sd 20 --difference 10 [--paired]        with --paired, sd is that of the differences
+
+Every call takes --confidence (default 95) and --json. Instead of a list of values: file.csv:column. Shares, margins and power are given in per cent.
+What it cannot see: whether people were drawn at random, whether the test was chosen before looking, whether a difference matters.
+Exit code: 0 calculated, 2 wrong call or unusable values.
+"""
+import argparse, csv, json, math, pathlib, re, sys
+from statistics import NormalDist, mean, stdev
+
+Z = NormalDist()
+
+
+class Bad(ValueError):
+    pass
+
+
+# --- t distribution -------------------------------------------------------------------------------------------------------------
+def beta_inc(a, b, x):
+    """Regularised incomplete beta function, by its continued fraction (Lentz)."""
+    if x <= 0 or x >= 1:
+        return 0.0 if x <= 0 else 1.0
+    if x > (a + 1) / (a + b + 2):
+        return 1 - beta_inc(b, a, 1 - x)
+    front = math.exp(math.lgamma(a + b) - math.lgamma(a) - math.lgamma(b) + a * math.log(x) + b * math.log1p(-x)) / a
+    tiny, c, d = 1e-300, 1.0, 1 - (a + b) * x / (a + 1)
+    d = 1 / (d or tiny)
+    h = d
+    for m in range(1, 10000):
+        for top in (m * (b - m) * x / ((a + 2 * m - 1) * (a + 2 * m)), -(a + m) * (a + b + m) * x / ((a + 2 * m) * (a + 2 * m + 1))):
+            d = 1 / ((1 + top * d) or tiny)
+            c = (1 + top / c) or tiny
+            h *= c * d
+        if abs(c * d - 1) < 1e-13:
+            break
+    return front * h
+
+
+def t_two_sided(t, df):
+    return 1.0 if t == 0 else beta_inc(df / 2, 0.5, df / (df + t * t))
+
+
+def t_quantile(p, df):
+    """The t with p of the distribution below it, for p of a half or more."""
+    low, high = 0.0, 1.0
+    while 1 - t_two_sided(high, df) / 2 < p:
+        high *= 2
+    for _ in range(100):
+        middle = (low + high) / 2
+        low, high = (middle, high) if 1 - t_two_sided(middle, df) / 2 < p else (low, middle)
+    return (low + high) / 2
+
+
+# --- calculations: each gives a dictionary ----------------------------------------------------------------------------------------
+def z_for(confidence):
+    return Z.inv_cdf(0.5 + confidence / 200)
+
+
+def count(x, n):
+    if n < 1 or not 0 <= x <= n:
+        raise Bad("%d of %d is not possible" % (x, n))
+
+
+def rate(x, n, confidence=95):
+    count(x, n)
+    z = z_for(confidence)
+    m = n + z * z
+    p = (x + z * z / 2) / m
+    e = z * math.sqrt(p * (1 - p) / m)
+    return {"method": "adjusted Wald", "count": x, "of": n, "share": x / n, "low": max(0.0, p - e), "high": min(1.0, p + e)}
+
+
+def fisher(x1, n1, x2, n2):
+    k, total = x1 + x2, math.comb(n1 + n2, x1 + x2)
+    chance = [math.comb(n1, i) * math.comb(n2, k - i) / total for i in range(max(0, k - n2), min(k, n1) + 1)]
+    seen = math.comb(n1, x1) * math.comb(n2, x2) / total
+    return min(1.0, sum(c for c in chance if c <= seen * (1 + 1e-9)))
+
+
+def compare_rates(x1, n1, x2, n2, confidence=95):
+    count(x1, n1), count(x2, n2)
+    n, k = n1 + n2, x1 + x2
+    expected = min(n1, n2) * min(k, n - k) / n
+    if expected >= 1:
+        p = k / n
+        z = (x1 / n1 - x2 / n2) * math.sqrt((n - 1) / n) / math.sqrt(p * (1 - p) * (1 / n1 + 1 / n2))
+        method, pv = "N-1 two-proportion test", 2 * Z.cdf(-abs(z))
+    else:                                    # fewer than one person expected in a cell
+        method, z, pv = "Fisher exact test", None, fisher(x1, n1, x2, n2)
+    q = z_for(confidence)
+    m1, m2 = n1 + q * q / 2, n2 + q * q / 2
+    a, b = (x1 + q * q / 4) / m1, (x2 + q * q / 4) / m2
+    e = q * math.sqrt(a * (1 - a) / m1 + b * (1 - b) / m2)
+    return {"method": method + "; Agresti-Caffo interval", "share_1": x1 / n1, "share_2": x2 / n2, "difference": x1 / n1 - x2 / n2,
+            "low": max(-1.0, a - b - e), "high": min(1.0, a - b + e), "z": z, "p": pv, "smallest_expected_count": expected}
+
+
+def paired_rates(only_a, only_b, n):
+    if min(only_a, only_b) < 0 or n < 1 or only_a + only_b > n:
+        raise Bad("the two groups that changed cannot be more than all people")
+    k = only_a + only_b
+    p = min(1.0, 2 * sum(math.comb(k, i) for i in range(min(only_a, only_b) + 1)) / 2 ** k) if k else 1.0
+    return {"method": "McNemar, exact", "only_1": only_a, "only_2": only_b, "same_on_both": n - k, "difference": (only_a - only_b) / n, "p": p}
+
+
+def usable(values, times=False, least=2):
+    if len(values) < least:
+        raise Bad("at least %d values are needed" % least)
+    if not all(math.isfinite(v) for v in values):
+        raise Bad("every value has to be a finite number")
+    if times and min(values) <= 0:
+        raise Bad("a time has to be above zero; leave out attempts that were broken off and report them separately")
+    return [math.log(v) for v in values] if times else list(values)
+
+
+def average(values, confidence=95, times=False):
+    v = usable(values, times)
+    m, half = mean(v), t_quantile(0.5 + confidence / 200, len(v) - 1) * stdev(v) / math.sqrt(len(v))
+    back = math.exp if times else (lambda x: x)
+    return {"method": "t interval on log times, transformed back" if times else "t interval", "n": len(v),
+            "geometric_mean" if times else "mean": back(m), "low": back(m - half), "high": back(m + half), "sd": stdev(values)}
+
+
+def compare_means(a, b, confidence=95, times=False, paired=False):
+    if paired and len(a) != len(b):
+        raise Bad("the same people need one value each for both versions, in the same order")
+    x, y = usable(a, times), usable(b, times)
+    if paired:
+        d = [i - j for i, j in zip(x, y)]
+        gap, se, df = mean(d), stdev(d) / math.sqrt(len(d)), len(d) - 1
+    else:
+        u, w = stdev(x) ** 2 / len(x), stdev(y) ** 2 / len(y)
+        gap, se = mean(x) - mean(y), math.sqrt(u + w)
+        df = (u + w) ** 2 / (u * u / (len(x) - 1) + w * w / (len(y) - 1)) if se else 1
+    if not se:
+        raise Bad("the values do not vary, so nothing can be tested")
+    half = t_quantile(0.5 + confidence / 200, df) * se
+    out = {"method": "paired t-test" if paired else "Welch t-test", "n_1": len(a), "n_2": len(b), "t": gap / se, "df": df, "p": t_two_sided(gap / se, df)}
+    if times:
+        out.update(method=out["method"] + " on log times", geometric_mean_1=math.exp(mean(x)), geometric_mean_2=math.exp(mean(y)),
+                   ratio=math.exp(gap), low=math.exp(gap - half), high=math.exp(gap + half))
+    else:
+        out.update(mean_1=mean(a), mean_2=mean(b), difference=gap, low=gap - half, high=gap + half)
+    return out
+
+
+def up(x):
+    return math.ceil(x - 1e-9)
+
+
+def share(value, name):
+    if not 0 < value < 100:
+        raise Bad("%s has to lie between 0 and 100 per cent" % name)
+    return value / 100
+
+
+def size_rate(margin, expected=50, population=None, answer=None, confidence=95):
+    e, p = share(margin, "the margin"), share(expected, "the share")
+    n = z_for(confidence) ** 2 * p * (1 - p) / e ** 2
+    if population is not None:
+        if population < 1:
+            raise Bad("the population has to be at least 1")
+        n = n / (1 + (n - 1) / population)
+    out = {"method": "normal approximation" + (", corrected for a small whole" if population else ""), "answers_needed": up(n)}
+    if answer is not None:
+        out["people_to_ask"] = up(up(n) / share(answer, "the share that answers"))
+        if population and out["people_to_ask"] > population:
+            out["not_reachable"] = "more than all %d people would have to be asked" % population
+    return out
+
+
+def size_compare_rates(p1, p2, power=80, confidence=95):
+    a, b, w = share(p1, "the first share"), share(p2, "the second share"), share(power, "the power")
+    if a == b:
+        raise Bad("the two shares are equal; give the smallest difference that would change the decision")
+    if w < 0.5:
+        raise Bad("a power below 50 per cent finds a real difference less often than a coin")
+    m = (a + b) / 2
+    n = (z_for(confidence) * math.sqrt(2 * m * (1 - m)) + Z.inv_cdf(w) * math.sqrt(a * (1 - a) + b * (1 - b))) ** 2 / (a - b) ** 2
+    return {"method": "two shares, two-sided, different people", "per_version": up(n), "together": 2 * up(n)}
+
+
+def positive(**named):
+    for name, v in named.items():
+        if not (math.isfinite(v) and v > 0):
+            raise Bad("%s has to be above zero" % name)
+
+
+def smallest(fits, limit=10 ** 7):
+    """The smallest n of 2 or more that fits; what fits stays fitting for every larger n."""
+    high = 2
+    while not fits(high):
+        high *= 2
+        if high > limit:
+            raise Bad("more than %d people would be needed" % limit)
+    low = high // 2
+    while high - low > 1:
+        middle = (low + high) // 2
+        low, high = (low, middle) if middle >= 2 and fits(middle) else (middle, high)
+    return max(2, high)
+
+
+def size_mean(sd, margin, confidence=95):
+    positive(sd=sd, margin=margin)
+    return {"method": "t interval", "people": smallest(lambda n: t_quantile(0.5 + confidence / 200, n - 1) * sd / math.sqrt(n) <= margin)}
+
+
+def size_compare_means(sd, difference, power=80, confidence=95, paired=False):
+    positive(sd=sd, difference=difference)
+    w = share(power, "the power")
+    if w < 0.5:
+        raise Bad("a power below 50 per cent finds a real difference less often than a coin")
+    groups = 1 if paired else 2
+
+    def fits(n):
+        df = groups * (n - 1)
+        return groups * ((t_quantile(0.5 + confidence / 200, df) + t_quantile(w, df)) * sd / difference) ** 2 <= n
+    n = smallest(fits)
+    return {"method": "paired t-test" if paired else "two-sample t-test", **({"people": n} if paired else {"per_version": n, "together": 2 * n})}
+
+
+# --- input and output -------------------------------------------------------------------------------------------------------------
+def read(text):
+    """Values from "1 2 3", "1, 2, 3" or file.csv:column."""
+    found = re.match(r"(.+\.(?:csv|tsv)):(.+)$", text, re.I)
+    if found:
+        path = pathlib.Path(found.group(1))
+        with path.open(encoding="utf-8-sig", newline="") as f:
+            first = f.readline()
+            f.seek(0)
+            rows = csv.DictReader(f, delimiter="\t" if path.suffix.lower() == ".tsv" else ";" if first.count(";") > first.count(",") else ",")
+            if found.group(2) not in (rows.fieldnames or []):
+                raise Bad("no column %r in %s; there are: %s" % (found.group(2), path.name, ", ".join(rows.fieldnames or [])))
+            parts = [(r[found.group(2)] or "").strip() for r in rows]
+        empty = parts.count("")
+        if empty:
+            raise Bad("%d empty cells in %r; decide first how missing values are treated, then give the values" % (empty, found.group(2)))
+    else:
+        parts = [p for p in re.split(r"[\s;]+|,\s+|,(?=\S)", text.strip()) if p]
+        if re.search(r"\d,\d", text) and re.search(r"[\s;]", re.sub(r",\s+", ",", text.strip())):
+            raise Bad("a comma inside a number is ambiguous; write 4.5 and not 4,5")
+    try:
+        return [float(p) for p in parts]
+    except ValueError as e:
+        raise Bad("not a number: %s" % str(e).split(": ")[-1])
+
+
+POINTS = {"share", "share_1", "share_2"}
+
+
+def show(kind, r, confidence):
+    def f(k, v):
+        if v is None:
+            return "none"
+        if isinstance(v, str) or isinstance(v, int):
+            return str(v)
+        if k == "p":
+            return "below 0.001" if v < 0.001 else "%.3f" % v
+        if "rates" in kind and k in ("difference", "low", "high"):
+            return "%+.1f points" % (100 * v)
+        if k in POINTS or (kind == "rate" and k in ("low", "high")):
+            return "%.1f %%" % (100 * v)
+        return "%.3f" % v if abs(v) < 10 else "%.1f" % v
+    lines = ["%s: %s" % (k.replace("_", " "), f(k, v)) for k, v in r.items() if k not in ("low", "high")]
+    if "low" in r:
+        lines.append("%g %% interval: %s to %s" % (confidence, f("low", r["low"]), f("high", r["high"])))
+    if "p" in r:
+        level = 1 - confidence / 100
+        lines.append("At this level a difference is %s." % ("shown; whether it matters is another question" if r["p"] < level else "not shown. That is not the same as no difference"))
+    if kind.startswith("size"):
+        lines.append("Holds only for the assumptions given. Add those who will drop out or whose data cannot be used.")
+    elif kind == "rate":
+        lines.append("The interval covers chance alone, not who was left out or did not answer.")
+    return "\n".join(lines)
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    sub = ap.add_subparsers(dest="kind", required=True)
+
+    def add(name, *numbers, **options):
+        p = sub.add_parser(name)
+        for n in numbers:
+            p.add_argument(n, type=options.get("type", int))
+        p.add_argument("--confidence", type=float, default=95)
+        p.add_argument("--json", action="store_true")
+        return p
+    add("rate", "x", "n")
+    add("compare-rates", "x1", "n1", "x2", "n2")
+    add("paired-rates", "only_a", "only_b", "n")
+    add("mean", "values", type=str).add_argument("--times", action="store_true")
+    p = add("compare-means", "a", "b", type=str)
+    p.add_argument("--times", action="store_true")
+    p.add_argument("--paired", action="store_true")
+    p = add("size-rate")
+    p.add_argument("--margin", type=float, required=True)
+    p.add_argument("--share", type=float, default=50)
+    p.add_argument("--population", type=int)
+    p.add_argument("--answer", type=float)
+    add("size-compare-rates", "p1", "p2", type=float).add_argument("--power", type=float, default=80)
+    p = add("size-mean")
+    p.add_argument("--sd", type=float, required=True)
+    p.add_argument("--margin", type=float, required=True)
+    p = add("size-compare-means")
+    p.add_argument("--sd", type=float, required=True)
+    p.add_argument("--difference", type=float, required=True)
+    p.add_argument("--power", type=float, default=80)
+    p.add_argument("--paired", action="store_true")
+    a = ap.parse_args(argv)
+    try:
+        if not 50 <= a.confidence < 100:
+            raise Bad("the confidence has to lie between 50 and 100 per cent")
+        c = a.confidence
+        r = {"rate": lambda: rate(a.x, a.n, c), "compare-rates": lambda: compare_rates(a.x1, a.n1, a.x2, a.n2, c),
+             "paired-rates": lambda: paired_rates(a.only_a, a.only_b, a.n), "mean": lambda: average(read(a.values), c, a.times),
+             "compare-means": lambda: compare_means(read(a.a), read(a.b), c, a.times, a.paired),
+             "size-rate": lambda: size_rate(a.margin, a.share, a.population, a.answer, c),
+             "size-compare-rates": lambda: size_compare_rates(a.p1, a.p2, a.power, c), "size-mean": lambda: size_mean(a.sd, a.margin, c),
+             "size-compare-means": lambda: size_compare_means(a.sd, a.difference, a.power, c, a.paired)}[a.kind]()
+    except (Bad, OSError, UnicodeDecodeError) as e:
+        print("Not calculated: %s" % e, file=sys.stderr)
+        return 2
+    print(json.dumps(r, indent=1) if a.json else show(a.kind, r, a.confidence))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
 ```
 
 ---

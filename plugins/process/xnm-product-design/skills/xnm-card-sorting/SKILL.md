@@ -8,13 +8,12 @@ description: "Plan and analyse a card sort, where users group items into categor
 Use when the team must decide how to group and label content or features and does not know how users think about them.
 
 ## Industry
-This skill carries no industry knowledge. Read the industry or topic from the request (`--fintech`, `--privacy`, `Industry: health`, or the product described; several may be named). For each, find the pack skill `xnm-<industry>-pack`, or a pack file the user attached, and read its `references/xnm-card-sorting.md`; if the pack has no such file, read its `references/domain-brief.md`. Apply the pack on top of this skill: the stricter rule wins and each problem is reported once. Name the packs applied in the report. With no pack, run as written, say so, and list what a specialist should still check. Ask once if the industry is unclear and would change the result.
+No industry knowledge stands here. If the request names or shows an industry or topic (`--fintech`, `Industry: health`, the product itself), find each pack, `xnm-<industry>-pack` or a file the user attached, and apply its `references/xnm-card-sorting.md`, or else its `references/domain-brief.md`, on top: the stricter rule wins, each problem is reported once, the packs are named. No pack: go on, say so, and list what a specialist should check. Ask once if the industry is unclear and would change the result.
 
 ## The answer
-- The reader wants the result, not the method. Start with the result and what to do first, in the user's language and in the form they asked for: a list, a message, a slide, a file.
-- The template of this skill is for a full report. Use it as it is when a report is asked for or several people will work from it. Otherwise give its content and leave out parts that are empty, repeat the request or only show the work done.
-- When nothing is wrong, say so plainly. A check that would be good to have is optional and does not hold up a yes.
-- Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not be judged.
+- The result first, then what to do first, in the user's language and the form asked for. The template is for a full report; otherwise leave out what is empty or only shows the work.
+- Nothing wrong: say so plainly. An optional check does not hold up a yes.
+- Always in: the evidence, risks to safety, privacy or money, contradictions, and what could not be judged.
 
 ## Inputs
 - The content inventory or feature list, and the user groups.
@@ -29,7 +28,7 @@ This skill carries no industry knowledge. Read the industry or topic from the re
    | Closed | sort cards into groups you give | Checking where items fit in fixed categories; a tree test usually answers the evaluation question better |
    | Hybrid | use your groups and may add their own | When some categories are fixed and others are open |
 2. **Write the cards.** 30 to 60 items at the same level of detail, in users' words, each understandable alone. Avoid repeating a word across cards that would cause grouping by wording.
-3. **Participants.** Plan for about 15 per user group; this is a planning default, not a guarantee. Judge stability from the data: report agreement per group of cards, list the cards people split on, and recruit more only where the groupings still change as participants are added. Run moderated sessions with a few of them to hear the reasoning.
+3. **Participants.** Plan for about 15 per user group to see how people think, 30 to 50 when figures of agreement are to be compared or generalised; these are planning defaults, not guarantees. Judge stability from the data: report agreement per group of cards, list the cards people split on, and recruit more only where the groupings still change as participants are added. Run moderated sessions with a few of them to hear the reasoning.
 4. **Run.** Ask participants to group what belongs together and to name each group; ask them to think aloud in moderated sessions; allow an "unsure" pile.
 5. **Analyse.** Which cards are grouped together most often (similarity matrix, dendrogram), which cards split opinion, the names participants gave and how often, cards that many could not place.
 6. **Conclude** with candidate groupings and labels, the items that need a second home or cross-links, and what to verify with `xnm-tree-testing`.

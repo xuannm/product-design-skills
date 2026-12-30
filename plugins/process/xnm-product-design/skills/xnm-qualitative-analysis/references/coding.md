@@ -55,6 +55,8 @@ A claim that nothing new comes up needs all of: who was chosen and from which gr
 
 Transcripts handed over in one pile show none of this. Then write: "Whether more interviews would add something cannot be told from this material." Never read saturation from the number of people alone, and never for a group from which nobody was asked.
 
+**Sources:** for themes as shared meaning, and against agreement figures in reflexive analysis: Virginia Braun and Victoria Clarke, "Answers to frequently asked questions about thematic analysis" (2019).
+
 ---
 
 © 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

@@ -11,13 +11,12 @@
 Use when you need to settle "who is this designed for, to do what" before drawing or reviewing; when reviewing a design from the viewpoint of a specific user group; or when writing a cross-channel journey map.
 
 ## Industry
-This skill carries no industry knowledge. Read the industry or topic from the request (`--fintech`, `--privacy`, `Industry: health`, or the product described; several may be named). For each, find the pack skill `xnm-<industry>-pack`, or a pack file the user attached, and read its `references/xnm-persona-jtbd.md`; if the pack has no such file, read its `references/domain-brief.md`. Apply the pack on top of this skill: the stricter rule wins and each problem is reported once. Name the packs applied in the report. With no pack, run as written, say so, and list what a specialist should still check. Ask once if the industry is unclear and would change the result.
+No industry knowledge stands here. If the request names or shows an industry or topic (`--fintech`, `Industry: health`, the product itself), find each pack, `xnm-<industry>-pack` or a file the user attached, and apply its `references/xnm-persona-jtbd.md`, or else its `references/domain-brief.md`, on top: the stricter rule wins, each problem is reported once, the packs are named. No pack: go on, say so, and list what a specialist should check. Ask once if the industry is unclear and would change the result.
 
 ## The answer
-- The reader wants the result, not the method. Start with the result and what to do first, in the user's language and in the form they asked for: a list, a message, a slide, a file.
-- The template of this skill is for a full report. Use it as it is when a report is asked for or several people will work from it. Otherwise give its content and leave out parts that are empty, repeat the request or only show the work done.
-- When nothing is wrong, say so plainly. A check that would be good to have is optional and does not hold up a yes.
-- Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not be judged.
+- The result first, then what to do first, in the user's language and the form asked for. The template is for a full report; otherwise leave out what is empty or only shows the work.
+- Nothing wrong: say so plainly. An optional check does not hold up a yes.
+- Always in: the evidence, risks to safety, privacy or money, contradictions, and what could not be judged.
 
 ## Principles (Cooper – About Face)
 - Personas are built from **data** (interviews, surveys, product analytics, support tickets, store reviews). No data → call it a **provisional persona**: every attribute is an assumption, each with how it will be checked, and it carries no quote.
@@ -56,10 +55,11 @@ For each screen / flow: walk through with the eyes of each relevant persona and 
 
 ## Process
 1. Collect the user data available (ask the user; `xnm-qualitative-analysis` turns raw notes into themes). None → provisional.
-2. Write one persona for each pattern of behaviour that would change a design decision: often two to four, and a single one is acceptable. Do not add personas to reach a number, and merge two that would lead to the same design. Each has a name, background, context of use, tech skill, the 3 kinds of goals, pain points and a typical scenario. A quote is included only when it is a participant's own words, with the participant code, under the quoting rule of `xnm-qualitative-analysis`; with no such quote, leave the field out. Choose the primary persona for each channel.
-3. Write job stories for the feature in hand; rank by frequency × importance × how poorly served.
-4. Journey map (Excel, or FigJam through the Figma connection).
-5. Review the design by persona; report.
+2. Say what the personas rest on: assumptions (provisional), interviews (they show which patterns exist, never what share of users each stands for), or a large survey with clusters. A share is given only in the last case.
+3. Write one persona for each pattern of behaviour that would change a design decision: often two to four, and a single one is acceptable. Do not add personas to reach a number, and merge two that would lead to the same design. Each has a name, background, context of use, tech skill, the 3 kinds of goals, pain points and a typical scenario. A quote is included only when it is a participant's own words, with the participant code, under the quoting rule of `xnm-qualitative-analysis`; with no such quote, leave the field out. Choose the primary persona for each channel.
+4. Write job stories for the feature in hand; rank by frequency × importance × how poorly served.
+5. Journey map (Excel, or FigJam through the Figma connection).
+6. Review the design by persona; report.
 
 ## Output
 Persona documents (1 page per persona), the ranked job-story list, the journey map, review findings by persona, and the list of assumptions to verify with research.

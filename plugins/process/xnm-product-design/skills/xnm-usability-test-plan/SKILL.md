@@ -8,13 +8,12 @@ description: "Plan and analyse a usability test with real participants, either q
 Use when real people must show what an expert review can only estimate: plan a usability test, write its tasks and script, or analyse the data from one.
 
 ## Industry
-This skill carries no industry knowledge. Read the industry or topic from the request (`--fintech`, `--privacy`, `Industry: health`, or the product described; several may be named). For each, find the pack skill `xnm-<industry>-pack`, or a pack file the user attached, and read its `references/xnm-usability-test-plan.md`; if the pack has no such file, read its `references/domain-brief.md`. Apply the pack on top of this skill: the stricter rule wins and each problem is reported once. Name the packs applied in the report. With no pack, run as written, say so, and list what a specialist should still check. Ask once if the industry is unclear and would change the result.
+No industry knowledge stands here. If the request names or shows an industry or topic (`--fintech`, `Industry: health`, the product itself), find each pack, `xnm-<industry>-pack` or a file the user attached, and apply its `references/xnm-usability-test-plan.md`, or else its `references/domain-brief.md`, on top: the stricter rule wins, each problem is reported once, the packs are named. No pack: go on, say so, and list what a specialist should check. Ask once if the industry is unclear and would change the result.
 
 ## The answer
-- The reader wants the result, not the method. Start with the result and what to do first, in the user's language and in the form they asked for: a list, a message, a slide, a file.
-- The template of this skill is for a full report. Use it as it is when a report is asked for or several people will work from it. Otherwise give its content and leave out parts that are empty, repeat the request or only show the work done.
-- When nothing is wrong, say so plainly. A check that would be good to have is optional and does not hold up a yes.
-- Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not be judged.
+- The result first, then what to do first, in the user's language and the form asked for. The template is for a full report; otherwise leave out what is empty or only shows the work.
+- Nothing wrong: say so plainly. An optional check does not hold up a yes.
+- Always in: the evidence, risks to safety, privacy or money, contradictions, and what could not be judged.
 
 ## Inputs
 - The goal of the test and the decision it must support.
@@ -51,7 +50,6 @@ A test cannot prove that a design is good; it can answer questions about it. A g
 | Given goal | Research questions |
 |---|---|
 | "Prove that the new booking page is intuitive" | 1. Do first-time customers find a free slot without help, and where do they look first? 2. What do they expect to happen after choosing a slot? 3. At which step do they stop, and what stops them? |
-| "Validate the redesign of the filter" | 1. Which filters do people try to use for the item they have in mind? 2. Do they notice that a filter is still active when the list is empty? |
 
 ## Step 3: Plan
 ```
@@ -74,39 +72,10 @@ A test cannot prove that a design is good; it can answer questions about it. A g
 Read `references/tasks-and-moderating.md` before writing the tasks and the script: it holds the rules for scenarios that do not lead, the think-aloud instructions, the neutral prompts, and the pilot checklist. Add a note-taking form (Excel) if the user needs one.
 
 ## Step 4: Pilot
-Run one full session before the real ones, with someone outside the team. The pilot tests the test, not the design. Fix the tasks, the prototype and the timing, and leave the pilot's data out of the results. Never skip it: a task that leads, a broken prototype path or a session that overruns wastes every session after it.
+One full session with someone outside the team, never skipped. It tests the test, not the design: fix tasks, prototype and timing, and leave its data out of the results.
 
-## Step 5: Analyse
-Check the data first (missing sessions, device faults, tasks the moderator helped with) and report it before any result.
-
-**Qualitative**
-1. List every observation per participant and task; merge observations that are the same problem.
-2. For each problem: where it happens, what participants did and said, how many met it ("4 of 6"), and the likely cause.
-3. Rate severity from three questions: how many met it, how badly it hurt (failed the task, lost time, mild irritation), and whether people recover once they have seen it. Use Critical / Major / Minor.
-4. Report problems in order of severity, with a recommendation each, and what worked well. No percentages and no averages.
-
-**Quantitative**
-1. Compute each measure per task with `xnm-ux-statistics`: success rate and its confidence interval, time as a geometric mean or median with its interval, ratings as a mean with its interval.
-2. Compare with the criteria written in the plan. A task passes only when the interval, not just the point estimate, clears the threshold; otherwise the result is "not shown".
-3. Charts: success and time per task with the interval and the threshold line.
-4. Explain numbers with observations where they exist, without mixing in the qualitative sample.
-
-**Both**
-- Tie the results back to the audit findings: confirmed, not confirmed, or new; update severity.
-- State the limits: who was tested and who was not, the setting, what the prototype could not show.
-- Never state that a design "meets" a standard when the method, the number of participants or the conditions do not follow that standard's procedure; write "indicative result".
-
-## Report
-```
-# Usability test – <feature> – <date> – Mode: <qualitative | quantitative>
-## Decision this supports · What was tested · Who took part (groups, n)
-## Data quality
-## Qualitative: Problems | # | Severity | Task and screen | What happened | Met by (n of N) | Quote | Recommendation |
-## Quantitative: Results per task | Task | n | Success (rate, interval) | Time (estimate, interval) | Rating | Criterion | Verdict |
-## What worked well
-## Limits of this study
-## Next step (fix and retest, or measure with a larger sample)
-```
+## Step 5: Analyse and report
+Results are there: read `references/analysing.md` for the steps, the rating of severity and the report. In short: check the data and name what is missing before any result; qualitative, a list of problems with severity and "4 of 6", no percentages; quantitative, each measure with its interval from `xnm-ux-statistics`, and a task passes only when the interval clears the threshold. Tie the results to earlier audit findings, state who was not tested, and never say that a design "meets" a standard whose procedure was not followed.
 
 ---
 

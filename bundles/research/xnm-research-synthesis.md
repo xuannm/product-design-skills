@@ -11,13 +11,12 @@
 Use when more than one source speaks about the same question. Two sources that disagree are often both right about different people, moments or versions; two that agree are sometimes the same source twice. Look at that first, then join.
 
 ## Industry
-This skill carries no industry knowledge. Read the industry or topic from the request (`--fintech`, `--privacy`, `Industry: health`, or the product described; several may be named). For each, find the pack skill `xnm-<industry>-pack`, or a pack file the user attached, and read its `references/xnm-research-synthesis.md`; if the pack has no such file, read its `references/domain-brief.md`. Apply the pack on top of this skill: the stricter rule wins and each problem is reported once. Name the packs applied in the report. With no pack, run as written, say so, and list what a specialist should still check. Ask once if the industry is unclear and would change the result.
+No industry knowledge stands here. If the request names or shows an industry or topic (`--fintech`, `Industry: health`, the product itself), find each pack, `xnm-<industry>-pack` or a file the user attached, and apply its `references/xnm-research-synthesis.md`, or else its `references/domain-brief.md`, on top: the stricter rule wins, each problem is reported once, the packs are named. No pack: go on, say so, and list what a specialist should check. Ask once if the industry is unclear and would change the result.
 
 ## The answer
-- The reader wants the result, not the method. Start with the result and what to do first, in the user's language and in the form they asked for: a list, a message, a slide, a file.
-- The template of this skill is for a full report. Use it as it is when a report is asked for or several people will work from it. Otherwise give its content and leave out parts that are empty, repeat the request or only show the work done.
-- When nothing is wrong, say so plainly. A check that would be good to have is optional and does not hold up a yes.
-- Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not be judged.
+- The result first, then what to do first, in the user's language and the form asked for. The template is for a full report; otherwise leave out what is empty or only shows the work.
+- Nothing wrong: say so plainly. An optional check does not hold up a yes.
+- Always in: the evidence, risks to safety, privacy or money, contradictions, and what could not be judged.
 
 ## Inputs
 - The sources: notes, survey, analytics, test results, tickets, earlier reports. For each: who, when, how collected, which product version.
@@ -30,7 +29,7 @@ This skill carries no industry knowledge. Read the industry or topic from the re
 3. **May they be compared?** Go through population, period, version, question, definition of the measure, unit, selection, quality, conditions: `references/joining-sources.md`. A difference that decides is stated beside the finding, not in an appendix. Recalculate figures whose parts are there, on the same base.
 4. **Read each source alone** and write down what it says to the question. Raw notes go through `xnm-qualitative-analysis`, analytics through `xnm-behavior-analytics-review`, figures through `xnm-ux-statistics`.
 5. **Join by finding, not by source.** For each finding give the relation: **convergent** (independent sources, same direction), **complementary** (each answers another part, such as how often and why), **contradictory** (cannot both hold for the same people, time and version), **inconclusive** (too weak or not comparable), **gap** (nobody asked).
-6. **Take a contradiction apart** before explaining it: other people? other time or version? other definition or base? said against done? one led, broken or selected? If one of these is shown in the material, say so. If not, list two or three explanations with what each would predict, and the one check that tells them apart. It stays open.
+6. **Take a contradiction apart** before explaining it: other people? other time or version? other definition or base? said against done? one led, broken or selected? If one of these is shown in the material, say so. If not, list two or three explanations with what each would predict, and the one check that tells them apart. **Before that check is made, write down which result would make you give up each account;** if none would, it is not a check. The cheapest look that separates them beats a second round of the study whose answer you prefer. It stays open until then.
 7. **Look for what the count hides:** needs people work around without naming them, a group in no source, a finding that holds only in one situation, a small group that is shut out or harmed.
 8. **Write** the answer: what can be said now, what cannot, what to find out next. Then the findings, strongest first, with sources and relation. Where two studies could not be compared, the next step is the one that makes the next comparison possible: the same question, group and definition once more.
 
@@ -62,8 +61,8 @@ Do not explain triangulation to the reader. Write the difference, not its name: 
 |---|---|---|
 | Said against done | "Users lie in surveys." | "81% of those who answered say they compare prices; 12% of visits open the comparison. The survey counts people over a month, the data single visits, so both can be true." |
 | Three sources agree | "Confirmed by interviews, tickets and reviews." | "Two sources: four of the tickets were written by people we also interviewed." |
-| Trend | "Satisfaction fell from 4.2 to 3.6." | "The first survey asked customers after a purchase, the second everybody. A fall is not shown." |
-| Contradiction | "On balance, users like it." | "New customers finish it, returning ones go round it. Together they look like 'half like it'." |
+| Better number, worse words | "Completion rose, ship it." | "More people finish, and several no longer know what they set up. Look at what happens after: corrections, calls, coming back." |
+| Wanted then, unused now | "They lied in the interviews." | "Nine of ten said they would use it; 4% do. First check whether people find it, then whether they need it." |
 | Next step | "More research is needed." | "Split the data by first and later visits. If the gap closes, the survey is explained and no study is needed." |
 
 ## Output

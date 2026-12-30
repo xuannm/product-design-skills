@@ -5,16 +5,15 @@ description: "Turn raw qualitative data (interview notes, transcripts, diary ent
 
 # Qualitative Analysis
 
-Use when there is a pile of text from real people and the team needs to know what it says. A capable reader finds the big themes without help. This skill is for what gets lost on the way: who may be counted, what somebody took back, the condition only one person mentioned, and words that say less than the headline.
+Any capable reader finds the big themes. This skill is for what gets lost on the way: who may be counted, what somebody took back, the condition only one person mentioned, and words that say less than the headline.
 
 ## Industry
-This skill carries no industry knowledge. Read the industry or topic from the request (`--fintech`, `--privacy`, `Industry: health`, or the product described; several may be named). For each, find the pack skill `xnm-<industry>-pack`, or a pack file the user attached, and read its `references/xnm-qualitative-analysis.md`; if the pack has no such file, read its `references/domain-brief.md`. Apply the pack on top of this skill: the stricter rule wins and each problem is reported once. Name the packs applied in the report. With no pack, run as written, say so, and list what a specialist should still check. Ask once if the industry is unclear and would change the result.
+No industry knowledge stands here. If the request names or shows an industry or topic (`--fintech`, `Industry: health`, the product itself), find each pack, `xnm-<industry>-pack` or a file the user attached, and apply its `references/xnm-qualitative-analysis.md`, or else its `references/domain-brief.md`, on top: the stricter rule wins, each problem is reported once, the packs are named. No pack: go on, say so, and list what a specialist should check. Ask once if the industry is unclear and would change the result.
 
 ## The answer
-- The reader wants the result, not the method. Start with the result and what to do first, in the user's language and in the form they asked for: a list, a message, a slide, a file.
-- The template of this skill is for a full report. Use it as it is when a report is asked for or several people will work from it. Otherwise give its content and leave out parts that are empty, repeat the request or only show the work done.
-- When nothing is wrong, say so plainly. A check that would be good to have is optional and does not hold up a yes.
-- Never leave out the evidence of a finding, a risk to safety, privacy or money, a contradiction in the material, or what could not be judged.
+- The result first, then what to do first, in the user's language and the form asked for. The template is for a full report; otherwise leave out what is empty or only shows the work.
+- Nothing wrong: say so plainly. An optional check does not hold up a yes.
+- Always in: the evidence, risks to safety, privacy or money, contradictions, and what could not be judged.
 
 ## Inputs
 - The data, with a source ID on every item (participant, date, channel). Without IDs, number the items and say so; never make up a person, a date or a segment.
@@ -31,10 +30,10 @@ Do steps 1 to 4 for yourself. Show them only when somebody asked for a code book
    - what the interviewer had **put into their mouth**. An answer to a leading question is marked as led and carries no theme alone;
    - what **weighs most for this person**, by what they say or what it cost them (nights, money, giving up), also if few share it;
    - **conditions**: place, device, network, money, body, language, other people. One mention is enough to break a solution.
-3. **Code and group.** Short labels for what is said, then groups that belong together by meaning, not by shared words. Which kind of coding fits, the code book and how it is revised: `references/coding.md`. Name each theme with a statement, not a topic.
-4. **Turn against your own themes.** For each: who says the opposite, who is silent on it, what else would explain it, what does not fit anywhere. Recount every "n of N" name by name. Recalculate every number in the material that carries a claim.
+3. **Code and group.** Short labels for what is said, then groups that belong together by meaning, not by shared words. Which kind of coding fits, the code book and how it is revised: `references/coding.md`. A theme is one idea that several passages share. It is a statement, not a topic and not one of the interview questions turned into a heading: "what people said about delivery" is a drawer, not a theme. Two ideas in one drawer are two themes.
+4. **Turn against your own themes.** For each: who says the opposite, who is silent on it, what else would explain it, what does not fit anywhere. Look whether the first or the longest interviews carry most of them, and read the others once more for what does not fit. Recount every "n of N" name by name. Recalculate every number in the material that carries a claim.
 5. **Write** the answer. For each theme: the statement, who supports it by ID, one or two quotations, what speaks against it, what it means for the design. Say beside the most frequent theme which one weighs most for those it hits, with their names. Then what one or two people said that matters all the same, then what the material cannot answer.
-6. **Check before sending.** Each quotation stands word for word in the source; each person named behind a claim said exactly this and not something near it; nobody from step 1 slipped back into a count; the conditions of step 2 are in the answer where they touch a recommendation. Then once from the sources to the answer, person by person: what each said is heaviest, took back, or got wrong against their own record is in the answer, or was left out on purpose because it changes nothing. A short answer gives it half a line, not a table. For files, `python scripts/evidence_check.py answer.md --sources <folder>` finds quotations that stand nowhere and people that do not exist.
+6. **Check before sending.** Each quotation stands word for word in the source; each person named behind a claim said exactly this and not something near it; nobody from step 1 slipped back into a count; the conditions of step 2 are in the answer where they touch a recommendation. Then back from the sources, person by person: what weighed most for them, what they took back, what their own record contradicts. It is in the answer, in half a line if need be, or left out on purpose because it changes nothing. For files, `python scripts/evidence_check.py answer.md --sources <folder>` finds quotations that stand nowhere and people that do not exist.
 
 ## Rules
 | Code | Rule |
@@ -43,9 +42,9 @@ Do steps 1 to 4 for yourself. Show them only when somebody asked for a code book
 | QA-02 | Counts are given as "n of N sources", never as percentages of a small sample. People are counted, not mentions |
 | QA-03 | Quotations are verbatim and attributed to a source ID; none is composed or tidied into a different meaning. A paraphrase has no quotation marks |
 | QA-04 | Contradicting evidence is reported with the theme, also when one person contradicts himself, or when what is said does not fit the figures, lists or records of the same person |
-| QA-05 | What people said is kept apart from what they were observed doing |
-| QA-06 | Findings stay inside what was studied; nothing is generalised to all users |
-| QA-07 | The analyst's interpretation is marked as such |
+| QA-05 | What people said is kept apart from what they were seen doing |
+| QA-06 | Nothing is generalised beyond those studied |
+| QA-07 | Interpretation is marked as such |
 | QA-08 | Frequency is not importance. A need of one person that concerns access, exclusion, privacy, safety, money or harm is reported in the main part |
 | QA-09 | A quotation in another language stands in the original, with a translation marked as such |
 | QA-10 | An ambiguous sentence is reported with its readings, not with the one that suits |
@@ -65,16 +64,12 @@ If the material does not carry the answer that was asked for, say so in the firs
 ## Weak and strong
 | | Weak | Strong |
 |---|---|---|
-| Theme as a topic | "Notifications" | "People turn notifications off after the first week because most are not about their own orders." |
-| Theme with no base | "Users feel overwhelmed." | "…(5 of 8 participants: P1, P2, P4, P6, P7); P3 said the opposite." |
+| Theme as a topic | "Notifications" | "People turn notifications off after a week because most are not about their own orders." (5 of 8: P1, P2, P4, P6, P7; P3 said the opposite) |
 | Claim spread too wide | "P1, P2 and P3 say it would not help" when only P1 said so | Each person with what this person said; the rest is your inference, and says so |
-| Quote | A tidy sentence nobody said | The participant's words, verbatim, with their ID, or no quotation marks |
 | Taken back | "P5 wants reminders." | "P5 asks for reminders first and withdraws it after telling how one went to the wrong family." |
 | One voice | Left out because it is one | "Only P6 has no signal where she works. The proposed solution fails there." |
-| Insight | "Improve search." (a fix) | "People search by the name on the box, which is not the name in the catalogue." |
 
-## Limits of this way of working
-Grouping by an assistant can still follow words where meaning differs, and no voice, face or silence is in a transcript. When the result carries a decision, say in one sentence that somebody who attended the sessions should check the themes; otherwise leave it out.
+When the result carries a decision, say in one sentence that somebody who attended the sessions should check the themes: a transcript holds no voice, face or silence.
 
 ## Output
 ```
