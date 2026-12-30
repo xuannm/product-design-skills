@@ -28,14 +28,14 @@
     "xnm-loc",
     "xnm-translate"
    ],
-   "marketplace": "localization-skills",
+   "marketplace": "globalization-skills",
    "plugins": [
     "xnm-globalization"
    ],
    "repository": "xuannm/globalization-skills"
   }
  ],
- "marketplace": "localization-skills",
+ "marketplace": "globalization-skills",
  "repository": "xuannm/globalization-skills",
  "shared": {
   "project_book.py": "db286f0931d500822d5fe4b10e5baa3387e24d1c4f1045c32444d7cd3d368ae4"
@@ -44,97 +44,97 @@
   "xnm-change-detection": {
    "codes": [],
    "general": true,
-   "library": "localization-skills",
+   "library": "globalization-skills",
    "plugin": "xnm-globalization"
   },
   "xnm-competitor-benchmark": {
    "codes": [],
    "general": true,
-   "library": "localization-skills",
+   "library": "globalization-skills",
    "plugin": "xnm-globalization"
   },
   "xnm-consistency-checker": {
    "codes": [],
    "general": true,
-   "library": "localization-skills",
+   "library": "globalization-skills",
    "plugin": "xnm-globalization"
   },
   "xnm-context-builder": {
    "codes": [],
    "general": true,
-   "library": "localization-skills",
+   "library": "globalization-skills",
    "plugin": "xnm-globalization"
   },
   "xnm-feature-naming": {
    "codes": [],
    "general": true,
-   "library": "localization-skills",
+   "library": "globalization-skills",
    "plugin": "xnm-globalization"
   },
   "xnm-glob": {
    "codes": [],
    "general": true,
-   "library": "localization-skills",
+   "library": "globalization-skills",
    "plugin": "xnm-globalization"
   },
   "xnm-global-ui": {
    "codes": [],
    "general": true,
-   "library": "localization-skills",
+   "library": "globalization-skills",
    "plugin": "xnm-globalization"
   },
   "xnm-i18n-readiness": {
    "codes": [],
    "general": true,
-   "library": "localization-skills",
+   "library": "globalization-skills",
    "plugin": "xnm-globalization"
   },
   "xnm-localization-project": {
    "codes": [],
    "general": true,
-   "library": "localization-skills",
+   "library": "globalization-skills",
    "plugin": "xnm-globalization"
   },
   "xnm-market-launch": {
    "codes": [],
    "general": true,
-   "library": "localization-skills",
+   "library": "globalization-skills",
    "plugin": "xnm-globalization"
   },
   "xnm-market-profile": {
    "codes": [],
    "general": true,
-   "library": "localization-skills",
+   "library": "globalization-skills",
    "plugin": "xnm-globalization"
   },
   "xnm-pipeline-eval": {
    "codes": [],
    "general": true,
-   "library": "localization-skills",
+   "library": "globalization-skills",
    "plugin": "xnm-globalization"
   },
   "xnm-project-knowledge": {
    "codes": [],
    "general": true,
-   "library": "localization-skills",
+   "library": "globalization-skills",
    "plugin": "xnm-globalization"
   },
   "xnm-release-readiness": {
    "codes": [],
    "general": true,
-   "library": "localization-skills",
+   "library": "globalization-skills",
    "plugin": "xnm-globalization"
   },
   "xnm-terminology-manager": {
    "codes": [],
    "general": true,
-   "library": "localization-skills",
+   "library": "globalization-skills",
    "plugin": "xnm-globalization"
   },
   "xnm-translation": {
    "codes": [],
    "general": true,
-   "library": "localization-skills",
+   "library": "globalization-skills",
    "plugin": "xnm-globalization"
   },
   "xnm-translation-check": {
@@ -150,19 +150,19 @@
     "L10N-09"
    ],
    "general": true,
-   "library": "localization-skills",
+   "library": "globalization-skills",
    "plugin": "xnm-globalization"
   },
   "xnm-translation-qa": {
    "codes": [],
    "general": true,
-   "library": "localization-skills",
+   "library": "globalization-skills",
    "plugin": "xnm-globalization"
   },
   "xnm-visual-qa": {
    "codes": [],
    "general": true,
-   "library": "localization-skills",
+   "library": "globalization-skills",
    "plugin": "xnm-globalization"
   }
  },
