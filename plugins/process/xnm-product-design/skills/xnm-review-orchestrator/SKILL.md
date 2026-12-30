@@ -57,7 +57,8 @@ Any industry:
 | Sign-up, pricing, checkout, upsell, retention or cancellation | xnm-persuasive-design-review |
 | The goal is more completed sign-ups or purchases on a landing page, pricing page or checkout | xnm-conversion-review |
 | The product has a chatbot, assistant, generative feature or agent | xnm-ai-experience-review |
-| A tool people work in: lists, forms, administration | `questions.md` in the references of xnm-abnormal-case-finder, only the lines whose thing is on the screen |
+| A tool people work in: records, roles, lists, approvals, administration | xnm-web-audit with its `work-applications.md`, first in the chain also in Quick mode; its two matrices go on to the other skills |
+| One list or form in an ordinary product | `questions.md` in the references of xnm-abnormal-case-finder, only the lines whose thing is on the screen |
 | Search is a main route to content | xnm-search-ux-review |
 | Menus and wayfinding | xnm-navigation-review |
 | Emails are part of the journey | xnm-email-review |

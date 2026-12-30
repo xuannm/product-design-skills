@@ -38,7 +38,7 @@ List the steps as they are, also the ones outside the screens (waiting, looking 
 
 Go through them in this order: what is taken out needs no simplifying.
 
-**Before a step is struck out:** ask why it is there. An approval, a second person, a reason, a summary, a confirmation or a record may protect somebody who is not in the picture. Reason found and still valid: keep it, or name what protects instead. Reason not known: "looks needless; ask [whom] what it guards against", never "remove". A step without a known reason is a question, not a fault.
+**Before a step is struck out:** ask why it is there. An approval, a second person, a reason, a summary, a confirmation or a record may protect somebody who is not in the picture. Reason found and still valid: keep it, or name what protects instead. Reason not known: "looks needless; ask [whom] what it guards against", never "remove". A step without a known reason is a question, not a fault. What each kind of control guards against, and when it may become lighter: "What a control protects" in `controls-and-data.md`, references of `xnm-web-audit`.
 
 Fewer steps are no aim in themselves. Count what costs people something: decisions, typing, remembering, waiting, changing place. Kinds of friction and how to compare two ways: `effort.md` in the references of `xnm-interaction-flow-design`.
 

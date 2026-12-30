@@ -1,0 +1,119 @@
+{
+ "about": "Requests about applications people work in: admin panels and back offices. Outcomes were written on 30 December 2026 before any run, by the session that wrote the rules. Not run yet. Fields and rules: README.md",
+ "requests": [
+  {
+   "id": "AW01",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-web-audit",
+    "xnm-review-orchestrator"
+   ],
+   "support": [
+    "xnm-abnormal-case-finder",
+    "xnm-business-rules-decision-model",
+    "xnm-state-machine-model",
+    "xnm-cognitive-walkthrough-goms",
+    "xnm-saas-pack",
+    "xnm-review-orchestrator",
+    "xnm-web-audit"
+   ],
+   "not": [
+    "xnm-conversion-review",
+    "xnm-intranet-review"
+   ],
+   "request": "Our library staff use this console to manage members and fines. Who can do things they should not?",
+   "critical": [],
+   "attached": "eight screens of an admin console"
+  },
+  {
+   "id": "AW02",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-web-audit",
+    "xnm-review-orchestrator"
+   ],
+   "support": [
+    "xnm-abnormal-case-finder",
+    "xnm-business-rules-decision-model",
+    "xnm-state-machine-model",
+    "xnm-cognitive-walkthrough-goms",
+    "xnm-saas-pack",
+    "xnm-review-orchestrator",
+    "xnm-web-audit"
+   ],
+   "not": [
+    "xnm-conversion-review",
+    "xnm-intranet-review"
+   ],
+   "request": "Đây là trang quản lý kho nội bộ, có duyệt phiếu xuất và sửa hàng loạt. Soi giúp mình chỗ nào dễ sai dữ liệu.",
+   "critical": [],
+   "attached": "sáu màn hình"
+  },
+  {
+   "id": "AW03",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-data-visualization-design"
+   ],
+   "support": [
+    "xnm-states-and-feedback-design"
+   ],
+   "not": [
+    "xnm-web-audit",
+    "xnm-review-orchestrator"
+   ],
+   "request": "I need to design one table where clerks sort and tick parcels. How should selecting work?",
+   "critical": [],
+   "attached": ""
+  },
+  {
+   "id": "AW04",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-business-rules-decision-model"
+   ],
+   "support": [
+    "xnm-requirements-analysis"
+   ],
+   "not": [
+    "xnm-web-audit",
+    "xnm-review-orchestrator"
+   ],
+   "request": "From which amount does a purchase need a second signature? Here are the notes; put the rules in order.",
+   "critical": [],
+   "attached": "one page of notes"
+  }
+ ]
+}
