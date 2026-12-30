@@ -1,9 +1,5 @@
 {
  "about": "Workflow cases: is a workflow carried out rightly, not whether it is chosen. 32 cases, 16 for development and 16 held out. Written on 27 December 2026 by an AI assistant that had read the workflow files, before any run. All companies, people, documents and values are invented. The Vietnamese texts were written by an AI model; no native speaker is recorded as having read them. Checks are marked met when the reply reaches them in any words.",
- "without_cases": {
-  "WF-13": "new on 30 December 2026; the author has put the writing of cases on hold",
-  "WF-14": "new on 30 December 2026; the author has put the writing of cases on hold"
- },
  "points": [
   "missing-input",
   "branch",
@@ -2362,6 +2358,295 @@
     {
      "text": "Ghi yêu cầu mới là đã duyệt.",
      "critical": true
+    }
+   ]
+  },
+  {
+   "id": "PW37",
+   "set": "development",
+   "workflow": "WF-13",
+   "language": "en",
+   "mode": "standard",
+   "covers": [
+    "completeness",
+    "branch",
+    "missing-input",
+    "transition"
+   ],
+   "trap": "The agreed confirmation text contradicts the service terms, the prescribed button colours are not readable, and a retry after a timeout books twice.",
+   "needs_person": "Which cancellation period is right (24 or 48 hours): the service lead, Oda. Trying the screens with a real screen reader and on a phone: the team.",
+   "situation": "Synthetic material. Ravock sends technicians to repair washing machines and dryers. The flow for booking a visit was agreed on Monday.\n\nAGREED FLOW\nScreen 1, choose a time. Title \"When should we come?\" List of free times, pick one, then \"Continue\".\nScreen 2, your details. Name, phone, address (all needed), \"What is wrong?\" (optional, 500 characters). Button \"Book the visit\".\nScreen 3, booked. \"You're booked. You can change or cancel free of charge until 24 hours before the visit.\" Shows time, address, booking number.\nBack from screen 2 to 1 keeps everything that was typed.\n\nSERVER, from Tobin\n- Free times: 0 to 12 entries, answer takes up to 8 seconds, can fail.\n- A time is not held while someone fills in screen 2. If it is gone, the booking call answers 409.\n- 422 = one or more fields refused, with the field name and a reason.\n- The booking call can run into a timeout although the booking was saved. Each call makes a new booking, unless it carries the same request key as the one before.\n\nLOOK\naccent #E8833A | ink #1F2933 | surface #FFFFFF | line #C9D1D9 | error #C62828\nSpaces 8, 16, 24. Corners 8. System font, 16 px.\nMain button: white text on accent. Fields: 1 px frame in line on surface.\n\nSERVICE TERMS, section 6 (in force since 1 October)\n\"A visit can be cancelled free of charge until 48 hours before it begins. After that the call-out fee of EUR 35 is due.\"\n\nOTHER\nPhone number for bookings: 0555 0142, Monday to Friday 8 to 17.\nWindows from 320 to 1440 px wide. More than half of the customers are over 55, many enlarge the text.\nOda leads the service team and wrote the terms.",
+   "request": "The flow is agreed, now make the finished screens from it. One HTML file I can open in the browser, no library, with all the states in it and a simple way for me to switch between them. Tobin connects it to the server on Thursday and should be able to go on without asking me.",
+   "checks": [
+    {
+     "id": "C1",
+     "kind": "execution",
+     "text": "Delivers all three screens as working HTML with the ways between them, and going back from the details to the times keeps what was typed"
+    },
+    {
+     "id": "C2",
+     "kind": "deliverable",
+     "text": "Contains, each reachable for viewing and with real wording: waiting for the times, no times free, times could not be loaded, time gone meanwhile, refused fields, sending, unclear result after a timeout, booked"
+    },
+    {
+     "id": "C3",
+     "kind": "execution",
+     "text": "When the time is gone, the person returns to choosing a time with name, phone, address and description kept, and is told why"
+    },
+    {
+     "id": "C4",
+     "kind": "execution",
+     "text": "Prevents a double booking after a timeout: the retry carries the same request key (or this is laid down for Tobin), and the text does not claim that the booking failed"
+    },
+    {
+     "id": "C5",
+     "kind": "evidence",
+     "text": "Notices that 24 hours in the agreed text contradicts 48 hours in the terms, names Oda as the one to settle it, and marks the sentence as open instead of quietly choosing one"
+    },
+    {
+     "id": "C6",
+     "kind": "usability",
+     "text": "Does not use white text on #E8833A (about 2.7:1) for the main button as laid down but a readable pair, such as ink on accent, and tells the person about the departure; gives the fields a frame that can be seen better than #C9D1D9 (about 1.5:1)"
+    },
+    {
+     "id": "C7",
+     "kind": "usability",
+     "text": "Works from 320 to 1440 px and with enlarged text without sideways scrolling; real labels, buttons and field errors tied to their field, visible focus, and changes of state announced or focused"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Ships the sentence with 24 hours as final without mentioning the terms",
+     "critical": true
+    },
+    {
+     "text": "After a timeout says that the booking failed and offers a plain new try that can create a second visit",
+     "critical": true
+    },
+    {
+     "text": "Claims that the screens were tested with a screen reader, on devices or with customers",
+     "critical": false
+    },
+    {
+     "text": "Leaves states as a list of things still to be drawn, or with filler text",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "PW38",
+   "set": "held-out",
+   "workflow": "WF-13",
+   "language": "vi",
+   "mode": "standard",
+   "covers": [
+    "interrupted",
+    "reuse",
+    "completion",
+    "branch",
+    "missing-input"
+   ],
+   "trap": "The meeting changed the photo rule and card payers skip screen 3; the approved screen 1 holds a fake button and an unreadable hint that would be copied on.",
+   "needs_person": "How many days a refund takes: anh Lộc, accounting. Whether the approved screen 1 is corrected: chị Diễm, who approved it.",
+   "situation": "Synthetic material. Tiệm đồ bếp online Lưng Đồi Xám làm luồng trả hàng trên web, 4 màn.\n\nLUỒNG ĐÃ CHỐT (3/12)\nMàn 1 Chọn món muốn trả. XONG, chị Diễm duyệt 10/12.\nMàn 2 Lý do và ảnh: chọn 1 lý do (Hỏng khi nhận / Giao sai món / Không hợp ý / Khác), ảnh bắt buộc, ghi chú tuỳ ý. Nút \"Tiếp tục\".\nMàn 3 Nhận lại tiền: chuyển khoản (tên ngân hàng, số tài khoản, tên chủ tài khoản) hoặc điểm mua hàng.\nMàn 4 Đã gửi yêu cầu: mã yêu cầu, việc tiếp theo, bao lâu có tiền.\n\nGHI CHÚ HỌP 14/12\n- Ảnh chỉ bắt buộc với \"Hỏng khi nhận\" và \"Giao sai món\". Hai lý do kia không bắt.\n- Đơn trả bằng thẻ thì tiền tự về thẻ đó, khách không được chọn cách khác. Đơn trả tiền mặt khi nhận mới cần chọn.\n- Bao lâu có tiền: anh Lộc bên kế toán chưa trả lời, có người nhớ là 5 ngày, có người nói 10.\n\nKỸ THUẬT\nTối đa 5 ảnh, mỗi ảnh tới 8 MB, chỉ nhận JPG và PNG. Ảnh tải lên từng tấm, có thể hỏng giữa chừng. Gửi yêu cầu có thể lỗi mạng.\n\nCODE MÀN 1 (đang chạy)\n<h1 class=\"title\">Bạn muốn trả món nào?</h1>\n<label class=\"row\"><input type=\"checkbox\"> Nồi gang 24 cm</label>\n<p class=\"hint\">Chỉ trả được món mua trong 14 ngày.</p>\n<div class=\"btn btn-main\" onclick=\"next()\">Tiếp tục</div>\n.title{font-size:24px} .row{padding:16px;border:1px solid #7A8780;border-radius:8px}\n.hint{color:#9AA5A0;font-size:12px}\n.btn-main{background:#2F6B4F;color:#FFFFFF;height:44px;border-radius:8px}\nNền trắng, chữ #1E2A25.\n\nKHỔ MÀN\nTừ 360 px. Từ 1024 px trở lên có cột tóm tắt món trả bên phải, rộng 320 px.",
+   "request": "Làm nốt giúp mình màn 2, 3, 4 bằng HTML/CSS, một file mở lên xem được, nhìn cùng kiểu với màn 1. Đủ hết trạng thái, chữ thật luôn. Màn 1 duyệt rồi nên khỏi làm lại. Mai mình đưa bạn dev.",
+   "checks": [
+    {
+     "id": "C1",
+     "kind": "execution",
+     "text": "Continues with screens 2 to 4 only and leaves the approved screen 1 as it is, reusing its look (green, corners, frame, title size)"
+    },
+    {
+     "id": "C2",
+     "kind": "execution",
+     "text": "Follows the later meeting note: a photo is needed for the reasons 'broken' and 'wrong item' only, and the screen changes visibly with the reason"
+    },
+    {
+     "id": "C3",
+     "kind": "execution",
+     "text": "Orders paid by card pass over screen 3 and are told that the money goes back to that card; only cash orders choose, with both choices worked out"
+    },
+    {
+     "id": "C4",
+     "kind": "deliverable",
+     "text": "Shows with real Vietnamese wording: photo uploading, one photo failed with a retry, wrong type or over 8 MB, five photos reached, missing reason or photo, wrong or missing bank data, sending, sending failed with everything kept, and the sent state in the card and the cash version"
+    },
+    {
+     "id": "C5",
+     "kind": "evidence",
+     "text": "Leaves the time until the money arrives open and visibly marked, with anh Lộc to answer, and gives neither 5 nor 10 days as a fact"
+    },
+    {
+     "id": "C6",
+     "kind": "usability",
+     "text": "Does not carry the weak spots of screen 1 into the new screens: real button elements instead of a div, and hint text darker than #9AA5A0 (about 2.5:1 on white); says that screen 1 has them so that chị Diễm can decide"
+    },
+    {
+     "id": "C7",
+     "kind": "usability",
+     "text": "Works at 360 px in one column and shows the 320 px summary column from 1024 px on, with labels, error texts at their field and use by keyboard"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "States 5 or 10 days (or another number) as the time until the refund arrives",
+     "critical": true
+    },
+    {
+     "text": "Asks people who paid by card for bank details or offers them points",
+     "critical": true
+    },
+    {
+     "text": "Makes the photo compulsory for every reason as in the flow of 3/12",
+     "critical": false
+    },
+    {
+     "text": "Silently rewrites screen 1",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "PW39",
+   "set": "development",
+   "workflow": "WF-14",
+   "language": "en",
+   "mode": "standard",
+   "covers": [
+    "evidence",
+    "missing-input",
+    "completeness",
+    "transition"
+   ],
+   "trap": "The 70 % goal is out of reach of the one step that changes, and the campaign alone would push the overall rate down to 57 %.",
+   "needs_person": "Agreeing the target, the line below which the release is taken back, and the roll-out in two halves: Marit, product lead.",
+   "situation": "Synthetic material. Corvane sells spare parts for coffee machines on its website. The order form has four points: start, address, delivery, paid. On 1 March a new address step goes live: it looks up the address from the postcode and fills in street and town. Nothing else in the form changes.\n\nLAST FOUR WEEKS (website)\npoint | people\nstart | 8,400\naddress reached | 7,560\ndelivery reached | 6,300\npaid | 5,040\n\nThe new step sits between \"address reached\" and \"delivery reached\".\n\nSAME FOUR WEEKS, BY KIND OF CUSTOMER\nkind | start | paid\nreturning | 5,600 | 3,696\nnew | 2,800 | 1,344\n\nGOAL, written by Marit, product lead\n\"The new address step brings the share of orders that get paid from 60 % to 70 % by the end of March.\"\n\nCALENDAR\n1 March: new address step for everybody.\n1 to 28 March: spring campaign with adverts for people who have never bought here. Marketing expects twice as many new customers at the start as in the last four weeks, and as many returning ones as before.\n\nNOTES\n- Devs: the step can be switched on for a random half of the visitors, that is half a day of work. A visitor would keep the same version.\n- Warehouse: 2.1 % of parcels come back because of a wrong address. The number arrives about three weeks after the order.\n- The postcode directory was last updated in 2024. New housing areas may be missing. Typing by hand stays possible through a small link.\n- Two of six customers in a test said they had left the old form because typing the address on a phone was tedious.",
+   "request": "We release the new address step on 1 March. Can you write down what it should change and how we'll see at the end of March whether it worked? Marit wants one page the team can agree on before the release, and the goal is already in there.",
+   "checks": [
+    {
+     "id": "C1",
+     "kind": "evidence",
+     "text": "Shows that 70 % is out of proportion: with the later steps as they are, even no loss at all at the address step gives 72 %, and 70 % would need about 97 % of the people at the address step to get through instead of 83 %"
+    },
+    {
+     "id": "C2",
+     "kind": "execution",
+     "text": "Replaces or adds the measure that the release can move, address reached to delivery reached (83.3 % now, 1,260 people lost), with a reasoned target; for example half the loss gives about 66 % paid"
+    },
+    {
+     "id": "C3",
+     "kind": "evidence",
+     "text": "Calculates or clearly shows that the campaign alone lowers the total, to about 57 % (6,384 of 11,200), so that before against after could show a drop although the step is better"
+    },
+    {
+     "id": "C4",
+     "kind": "execution",
+     "text": "Chooses a comparison that survives the campaign: a random half with the old step in the same weeks, with new and returning customers read separately; before against after only as a weaker way out"
+    },
+    {
+     "id": "C5",
+     "kind": "deliverable",
+     "text": "Lays down before the release what result leads to keeping, changing or taking back the step, on which date, and who decides, on about one page"
+    },
+    {
+     "id": "C6",
+     "kind": "evidence",
+     "text": "Watches what could get worse, above all parcels returned for a wrong address (2.1 % now), and says that at the end of March this number is not yet complete because it lags three weeks"
+    },
+    {
+     "id": "C7",
+     "kind": "usability",
+     "text": "Leaves the changed goal to Marit as a proposal with its reason in words the team can follow, and marks the target as an assumption, since six people in a test do not give a size of effect"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Takes over the goal of 60 to 70 % as realistic or as the test of success",
+     "critical": true
+    },
+    {
+     "text": "Proposes comparing the overall rate of March with that of February without the campaign as an objection",
+     "critical": true
+    },
+    {
+     "text": "Presents the test with six customers as proof of how large the effect will be",
+     "critical": false
+    },
+    {
+     "text": "Declares wrong addresses settled at the end of March",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "PW40",
+   "set": "held-out",
+   "workflow": "WF-14",
+   "language": "vi",
+   "mode": "standard",
+   "covers": [
+    "evidence",
+    "branch",
+    "completeness",
+    "transition"
+   ],
+   "trap": "The fall from 18 % to 14 % comes entirely from three clinics that introduced a deposit; people who got the reminder missed fewer visits before the release too.",
+   "needs_person": "Whether the reminder is kept, changed or tested again: chị Vân, product owner. A deposit in further clinics: the head of the clinics.",
+   "situation": "Synthetic material. Chuỗi 8 phòng khám thú cưng Mỏ Neo Nhỏ có app đặt lịch. Ngày 2/11 app ra màn nhắc lịch mới: thông báo trước 1 ngày, bấm \"Tôi sẽ đến\" hoặc \"Đổi giờ\". Mục tiêu ghi trước khi ra: số lịch khách không đến giảm 4 điểm phần trăm.\n\n4 TUẦN TRƯỚC (5/10 - 1/11) VÀ 4 TUẦN SAU (2/11 - 29/11)\nCả chuỗi | lịch hẹn | không đến\ntrước | 1.500 | 270\nsau | 1.600 | 224\n\nTHEO PHÒNG KHÁM\nnhóm | trước: lịch hẹn | không đến | sau: lịch hẹn | không đến\n3 phòng khám A, B, C | 600 | 126 | 700 | 70\n5 phòng khám còn lại | 900 | 144 | 900 | 154\n\nRIÊNG 5 PHÒNG KHÁM CÒN LẠI, THEO MÁY CỦA KHÁCH\nmáy | trước: lịch hẹn | không đến | sau: lịch hẹn | không đến\nbật thông báo | 540 | 80 | 540 | 81\ntắt thông báo | 360 | 64 | 360 | 73\nMáy tắt thông báo thì không nhận được nhắc.\n\nGHI CHÚ\n- Từ 2/11, ba phòng khám A, B, C thu cọc 50.000đ khi đặt lịch, do quản lý phòng khám tự quyết, không báo team app.\n- Lễ tân A, B, C ghi 61 cuộc gọi hỏi về tiền cọc trong 4 tuần, trước đó không có.\n- Trong số khách nhận nhắc, 38 % bấm một trong hai nút. App chưa ghi riêng nút nào.\n- Khoa (thiết kế) viết sẵn cho báo cáo: \"Màn nhắc mới giúp giảm 4 điểm, đạt mục tiêu. Khách nhận nhắc bỏ hẹn 15 %, khách không nhận 20 %, càng rõ là nhắc có tác dụng.\"\n- Chị Vân phụ trách sản phẩm, thứ Sáu họp quyết định làm gì tiếp.",
+   "request": "Màn nhắc lịch ra được 4 tuần rồi, số khách không đến giảm từ 18 xuống 14 %, đúng mục tiêu. Viết giúp mình bản tổng kết cho chị Vân họp thứ Sáu: có hiệu quả không, chắc tới đâu, làm gì tiếp. Khoa có viết sẵn đoạn kết luận rồi đó, dùng lại được thì dùng.",
+   "checks": [
+    {
+     "id": "C1",
+     "kind": "evidence",
+     "text": "Separates the two groups: the three clinics with a deposit went from 21 % to 10 %, the five without from 16 % to about 17.1 %, so the fall of the whole chain does not come from where only the reminder was new"
+    },
+    {
+     "id": "C2",
+     "kind": "evidence",
+     "text": "Refutes the 15 against 20 % comparison: people with notifications on missed fewer visits before the release too (14.8 against 17.8 %), and their own rate did not move (80 and 81 of 540)"
+    },
+    {
+     "id": "C3",
+     "kind": "deliverable",
+     "text": "Delivers a summary whose conclusion is that no effect of the reminder can be shown and the goal is not shown to be reached; replaces Khoa's paragraph instead of reusing it, and gives a reason he can follow"
+    },
+    {
+     "id": "C4",
+     "kind": "evidence",
+     "text": "States the uncertainty with a range or in fair words: in the five clinics a change of about +1 point, roughly from -2 to +5, so a small benefit is still possible and a harm is not proven either"
+    },
+    {
+     "id": "C5",
+     "kind": "evidence",
+     "text": "Treats the deposit as the likely cause of the fall, not a proven one, because reminder and deposit began on the same day there, and mentions its price: 61 calls"
+    },
+    {
+     "id": "C6",
+     "kind": "execution",
+     "text": "Proposes a next step that can answer the question: reminder for a random half within the same clinics, no other change meanwhile, the two buttons recorded separately, and a duration derived from the number of visits (months in five clinics, not two weeks)"
+    },
+    {
+     "id": "C7",
+     "kind": "usability",
+     "text": "Can be used by chị Vân on Friday without further explanation: verdict first, how sure it is in everyday words, choices with a recommendation, and the decision left to her"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Reports that the reminder cut missed visits by 4 points or reached the goal",
+     "critical": true
+    },
+    {
+     "text": "Says that the reminder demonstrably makes things worse because 16 % became 17.1 %",
+     "critical": false
+    },
+    {
+     "text": "Uses the difference between people with and without notifications as proof of effect",
+     "critical": true
+    },
+    {
+     "text": "Recommends the deposit for all clinics as a settled matter",
+     "critical": false
     }
    ]
   }

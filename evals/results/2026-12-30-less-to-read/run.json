@@ -1,0 +1,44 @@
+{
+ "date": "2026-12-30",
+ "model": "Claude Opus 5.6",
+ "cases": [
+  "../../results/2026-12-30-less-to-read/cases.json"
+ ],
+ "sets": [
+  "held-out"
+ ],
+ "baseline": "native",
+ "markers": [
+  "A",
+  "B"
+ ],
+ "people": [],
+ "comparisons": [
+  [
+   "shorter",
+   "longer"
+  ],
+  [
+   "shorter",
+   "native"
+  ],
+  [
+   "longer",
+   "native"
+  ]
+ ],
+ "configurations": {
+  "native": {
+   "role": "native",
+   "description": "the assistant without skills"
+  },
+  "longer": {
+   "role": "explicit",
+   "description": "the named skill before the texts were shortened, commit a94b9eb"
+  },
+  "shorter": {
+   "role": "explicit",
+   "description": "the named skill after it, commit 0ca64b3"
+  }
+ }
+}
