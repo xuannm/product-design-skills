@@ -1,6 +1,6 @@
 ---
 name: xnm-design-benchmark-research
-description: "Benchmark how other products solve a feature, screen or flow: real screenshots side by side with notes on them, strengths, weaknesses and trade-offs, where our own design is behind or ahead, and opportunities to differ; as a visual board, a table or a slide deck. Use for a benchmark, competitor analysis, annotating screenshots or walkthrough videos of products, or a design direction or concepts based on competitors. Not for reviewing one design alone (use xnm-review-orchestrator), comparing only the wording brands use (use xnm-competitor-benchmark) or research with your own users (use xnm-user-interviews or xnm-usability-test-plan)."
+description: "Benchmark how other products solve a feature, screen or flow: real screenshots side by side with notes on them, strengths, weaknesses and trade-offs, where our own design is behind or ahead, and opportunities to differ; as a visual board, a table or a slide deck. Use for a benchmark, competitor analysis, annotating screenshots or walkthrough videos of products, finding what people praise or complain about in competitors' products (store reviews, YouTube, social networks, forums), or a design direction or concepts based on competitors. Not for reviewing one design alone (use xnm-review-orchestrator), comparing only the wording brands use (use xnm-competitor-benchmark) or research with your own users (use xnm-user-interviews or xnm-usability-test-plan)."
 ---
 
 # Design Benchmark Research
@@ -78,6 +78,7 @@ What each depth runs, so that a small question stays small:
 |---|---|---|
 | Table | 1 to 5 in short form, 9, 10, then the table format of step 12 | The platform module only |
 | Board | 1 to 5, 9 to 11 as far as asked | `references/visual-board.md`, `references/screenshots.md`, `references/competitive-analysis.md`, the platform module |
+| Any depth with videos, posts, comments or reviews as a source | As above | `references/public-feedback.md` too |
 | Quick | All steps, mandatory legal items only | Everything, including `references/report-deck.md` |
 | Full | All steps | Everything, including `references/report-deck.md` |
 
@@ -115,7 +116,7 @@ Platform-specific sources are in the module file. General order of preference:
 1. The brand's official sources
 2. Direct observation of the product (video, screenshots, pattern libraries, the product itself where reachable)
 3. Trade press and independent assessments
-4. Forums and user reviews: only to find pain points, labelled as user opinion
+4. Social networks, store reviews and forums: what people praise and complain about, labelled as user opinion, and videos that show screens which are hard to reach. Read `references/public-feedback.md` before opening any of them: many forbid automated access, so the user opens the page and hands over the picture or passage
 
 Evidence rules (identical for every report):
 

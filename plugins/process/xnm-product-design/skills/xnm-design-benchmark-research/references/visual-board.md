@@ -13,7 +13,7 @@ Look which tools really exist before promising anything, and say in one line wha
 | a video and `ffmpeg` | `python scripts/visual_board.py frames video.mp4 --at 0:03,0:07.5 --out frames/`, or `--changes` |
 | Python | the board as one HTML file, checks, a plan for Figma |
 
-No sign-in, no way round a wall, no order, message or booking. A page that refuses is written down as not reached.
+No sign-in (the one exception: `public-feedback.md`), no way round a wall, no order, message or booking. A page that refuses is written down as not reached.
 
 ## The register
 Each picture: `id` (VE-01) · product · feature · **state shown** · platform · version · market · language · window or device · captured · published · address · `source_type` · time in the video · how taken · limits · what it may be used for. Empty means not known; never guess a version.
