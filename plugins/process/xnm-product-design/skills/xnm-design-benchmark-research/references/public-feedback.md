@@ -20,7 +20,7 @@ State of December 2026. Terms and login walls change: open the current terms bef
 | Source | Good for | Seen without an account | Terms on automated access | Way |
 |---|---|---|---|---|
 | YouTube | walkthroughs, screens behind a login, comments | videos, comments, search | forbidden without permission or a legal ground; no download [1] | **person**; YouTube Data API for comments: most data may be kept 30 days at most, then refreshed or deleted [2] |
-| Facebook | owner groups, Pages | some Pages; often a login | forbidden without permission, logged in or not [3] | **person** |
+| Facebook | user groups, Pages | some Pages; often a login | forbidden without permission, logged in or not [3] | **person** |
 | Instagram, Threads | short clips, reactions | little on Instagram, more on Threads; changes often | forbidden without permission; Threads also names manual collecting [3] | **person**, single posts |
 | TikTok | short clips, first impressions | public videos, partly comments | forbidden without written approval (US terms) [4] | **person** |
 | X | reactions to a release, outages | single posts, few replies, no search | crawling and scraping forbidden without written consent [5] | **person**, or its paid interface |
@@ -28,7 +28,7 @@ State of December 2026. Terms and login walls change: open the current terms bef
 | Reddit | long, reasoned threads | threads and search | forbidden without written consent [7]; public API reported to end in March 2027 [8] | **person** |
 | App Store | complaints by version and country | a selection of reviews | scraping, copying and analysing by automated or similar manual means forbidden [9] | **person**, a few reviews. Own app: App Store Connect |
 | Google Play | the same, with the maker's replies | a selection of reviews | not against the site's robots.txt [10] | look at robots.txt; else **person**. Own app: Play Console |
-| Zalo, Telegram, Discord, closed groups | local owner communities | almost nothing | differs. Zalo's terms name no scraping, but forbid third-party programs that were not approved [11] | **person** who is a member; gist only |
+| Zalo, Telegram, Discord, closed groups | local user communities | almost nothing | differs. Zalo's terms name no scraping, but forbid third-party programs that were not approved [11] | **person** who is a member; gist only |
 | Forums, review sites, trade press | long-term use, comparisons | mostly open | differs per site | read terms and robots.txt; if they allow it, page by page. Otherwise **person** |
 
 A source that is not listed: look up its terms and robots.txt first. Not found or not clear: **person**.
@@ -51,7 +51,7 @@ A source that is not listed: look up its terms and robots.txt first. Not found o
 
 ## Evidence and people
 - Video or post in the register: `source_type` `review`, or `marketing` if the maker published or paid for it; address with the time in the video, date published, version and market, or "unknown". Another person's version may be old or from another market.
-- Crop to the product. No faces, names, number plates, comments with names, or children.
+- Crop to the product. No faces, names, addresses, comments with names, or children.
 - Quote sparingly, a short passage with link and date. A quotation can be found again by search: for anything sensitive, and always for closed groups, only the gist, without link to the person or the group's name.
 - Never join a group under a false reason. Ask its administrators before studying it.
 - Keep the remarks only as long as the benchmark needs them. Collecting personal data can fall under privacy law even when it is public: a point for the user's legal team.
