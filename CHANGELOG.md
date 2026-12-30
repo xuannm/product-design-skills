@@ -2,6 +2,10 @@
 
 Versions have three numbers: the last for corrections, the middle when something is added that you can call or fill in, the first when something is removed, renamed or answers differently on purpose.
 
+## 1.4.1 (2026-12-30)
+
+What an idea stands on (a device, data, a right) is never left out of the questions. It is looked up first, and the finds are the choices to confirm.
+
 ## 1.4.0 (2026-12-30)
 
 Work at full depth by default, questions to click in short rounds, and five new packs for fields of industry.

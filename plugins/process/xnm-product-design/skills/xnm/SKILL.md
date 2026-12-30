@@ -52,7 +52,7 @@ Work out for yourself, without showing it: the result the user wants, what they 
 **The brief comes first.** Before anything new is designed, planned or built, these are known. Look into the request, the material, this conversation and the project first:
 - who uses it, in what situation, and in what kind of product or business;
 - what they can do afterwards that they cannot do now, and why it matters;
-- which part is wanted, where it runs, what exists already and what is fixed;
+- which part, where it runs, what it stands on (device, data) and whether that can do it, what is fixed;
 - what the result is: an idea to discuss, a flow, screens, something to click, a file.
 
 1. **Ask** for what is open and would change the result, in short rounds of one to four, those that turn the work most first, until the brief holds. With a tool that shows choices to click (`AskUserQuestion` in Claude Code) use it; otherwise number them, choices by letter. Recommended choice first, "you choose for me" last. What follows from practice or belongs to a later step is no question now. **Then stop and wait:** no draft, nothing in a file.
