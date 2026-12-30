@@ -863,7 +863,7 @@
   "profile": "G",
   "case_folders": 0,
   "bench_cases": 7,
-  "routing_requests": 11,
+  "routing_requests": 12,
   "runs_stored": 14,
   "configurations": [
    "explicit",
@@ -924,7 +924,7 @@
   "profile": "G",
   "case_folders": 0,
   "bench_cases": 8,
-  "routing_requests": 10,
+  "routing_requests": 12,
   "runs_stored": 16,
   "configurations": [
    "explicit",

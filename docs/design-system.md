@@ -12,6 +12,8 @@ A system made from one agreed look, the smallest addition to the one you have, o
 | A token file | "Is anything broken in here, and what happens if we change this green?" |
 | A light product | "We need dark mode. What do we have to change first?" |
 | A system that has grown wild | "What is wrong with our system, and what do we mend first?" |
+| Screens that use it | "Which variants are missing, and where did we build by hand what exists?" |
+| A list of proposals | "What does each of these touch, and which one first?" |
 | Parts that look alike | "Are these two the same? Which one stays?" |
 | A component with too many variants | "120 variants. Which ones do we really need?" |
 | Tokens in Figma and in code | "Where do the two differ?" |
@@ -21,6 +23,7 @@ A system made from one agreed look, the smallest addition to the one you have, o
 **Vietnamese:** "Từ màn hình này làm cho mình một design system, chỉ những gì cần thôi."
 **Vietnamese:** "Hệ thống của mình có sẵn cái nào dùng được cho chỗ này không, thiếu thì thêm ít nhất có thể."
 **Vietnamese:** "Đổi màu xanh này thì ảnh hưởng những chỗ nào?"
+**Vietnamese:** "Component nào đang bị trùng, còn thiếu variant nào, và sửa từng cái thì động tới đâu?"
 **Vietnamese:** "Hệ thống của mình đang hỏng chỗ nào nặng nhất, sửa gì trước?"
 
 ## Three ways
@@ -50,6 +53,8 @@ Where the library is, which side leads, who decides, what was agreed: in a workb
 | How is it? | what was looked at and what not, shares with their uncertainty, the few things that cost most, no grade |
 | Doubles | candidates with what speaks for and against; a person decides, nothing is merged |
 | Variants | what the properties multiply to, what is really used, what can become a property, a slot or a part of its own |
+| Use | the same change by hand, detached copies, tokens against their role, frames built like a part: each with its places and how sure it is |
+| Proposals | for each: what it solves, places, parts and screens it touches, in which mode the look changes, what could not be counted |
 | Design against code | same, different on purpose, different by mistake, only on one side; which side is right is not guessed |
 | A change | what it touches as far as the files show, who decides, steps, a time in which both exist, the way back |
 
@@ -83,6 +88,7 @@ Read are the [Design Tokens format](https://www.designtokens.org/) of October 20
 | --- | --- |
 | `token_bridge.py` in `xnm-design-tokens` | brings Figma variables or CSS into a token file; lays design beside code |
 | `component_tool.py` in `xnm-component-spec` | counts variants, offers possible doubles, lays components of design beside those of code |
+| `system_map.js` and `system_map.py` in `xnm-design-system-governance` | read how parts and variables are used in Figma, without changing anything; find candidates; count what each proposal touches |
 | `system_health.py` in `xnm-design-system-governance` | shares from a table you filled in, with the range that the unknown leaves open |
 
 `scripts/system_check.py` in `xnm-concept-to-system` compares the described components with those on the screens: described and never used, used and never described, variants and states without a description, screens that are missing from the proof.
