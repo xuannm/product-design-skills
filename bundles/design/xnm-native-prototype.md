@@ -88,7 +88,7 @@ Looked up on 30 December 2026. Look it up again before a date is promised.
 | `app/src/main/AndroidManifest.xml` | Name of the app. No permission for the network |
 | `build.gradle.kts`, `app/build.gradle.kts` | Versions and the ID |
 
-Versions, looked up on 30 December 2026: Android Gradle plugin 9.5.0 (needs Gradle 9.6.0 or newer and JDK 17), Kotlin 2.4.21, Compose BOM 2026.12.00, activity-compose 1.13.1, API level 37. Since version 9 the Android plugin compiles Kotlin itself: `org.jetbrains.kotlin.android` is not applied any more, and the Compose plugin has the version of Kotlin. Newer ones: Android Studio offers them; change them together.
+Versions, looked up on 30 December 2026: Android Gradle plugin 9.5.0 (needs Gradle 9.6.0 or newer and JDK 17), Kotlin 2.4.21, Compose BOM 2026.12.00, activity-compose 1.13.1, API level 37.1 to compile, 37 as target. Since version 9 the Android plugin compiles Kotlin itself: `org.jetbrains.kotlin.android` is not applied any more, and the Compose plugin has the version of Kotlin. Newer ones: Android Studio offers them; change them together.
 
 ## Build
 Android Studio: open the folder `android`, wait for the first download, press Run. Without it, with the Android SDK and Gradle installed:
@@ -271,7 +271,9 @@ plugins {
 }
 android {
     namespace = "prototype.app"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) { minorApiLevel = 1 }
+    }
     defaultConfig {
         applicationId = "__ID__"
         minSdk = 26

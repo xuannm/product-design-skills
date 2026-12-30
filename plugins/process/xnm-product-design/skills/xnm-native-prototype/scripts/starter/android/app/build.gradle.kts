@@ -4,7 +4,9 @@ plugins {
 }
 android {
     namespace = "prototype.app"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) { minorApiLevel = 1 }
+    }
     defaultConfig {
         applicationId = "__ID__"
         minSdk = 26
