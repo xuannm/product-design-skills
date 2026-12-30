@@ -1,6 +1,6 @@
 # xnm-art-direction
 
-> Choose which way a product or screen goes, in how it is arranged and how it looks, from what it is, how people use it, how much they must see at once and where. Then turn it into decisions that can be built: idea, composition, type, colour, shape, images, motion. Also three really different concepts, a direction from a moodboard or screenshots, or the next look of an existing product. Use for which direction suits this product, dense or airy, guided or free, it looks generic, find us a look, show me three directions. Not for a small change inside an agreed look (use xnm-visual-hierarchy-design), judging a finished screen (use xnm-visual-design-review), ideas for functions (use xnm-ideation) or building tokens and components from it (use xnm-concept-to-system).
+> Choose which way a product or screen goes, in how it is arranged and how it looks, from what it is, how people use it, how much they must see at once and where. Then turn it into decisions that can be built. Use for which direction suits this product, dense or airy, guided or free, it looks generic, find us a look, three concepts, a look from a moodboard, redesign the look. Not for a small change inside an agreed look (use xnm-visual-hierarchy-design), judging a finished screen (use xnm-visual-design-review), ideas for functions (use xnm-ideation) or building tokens and components from it (use xnm-concept-to-system).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -125,6 +125,8 @@ A line that would be equally true for a bank, a game and a clinic is not a decis
 For "which way should this go?", before anything is drawn: how it leads, what stands together, how dense, how familiar. The look comes after it. It works from the facts of this product; no collection of screens or styles is needed, and none is asked for.
 
 **Short question, short answer:** the direction, the two or three facts that decide it, what it costs, what would turn it round. The steps below are for a new product, a costly choice or a dispute.
+
+**Contents:** 1 facts · 2 count the information · 3 pulls · 4 contradictions · 5 candidates · 6 turn it round · 7 the answer · example · weak and strong · sources
 
 ## 1. Facts that can change the answer
 | About | Find out |

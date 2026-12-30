@@ -4,6 +4,8 @@ For "which way should this go?", before anything is drawn: how it leads, what st
 
 **Short question, short answer:** the direction, the two or three facts that decide it, what it costs, what would turn it round. The steps below are for a new product, a costly choice or a dispute.
 
+**Contents:** 1 facts · 2 count the information · 3 pulls · 4 contradictions · 5 candidates · 6 turn it round · 7 the answer · example · weak and strong · sources
+
 ## 1. Facts that can change the answer
 | About | Find out |
 |---|---|

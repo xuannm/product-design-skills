@@ -1,6 +1,6 @@
 ---
 name: xnm-art-direction
-description: "Choose which way a product or screen goes, in how it is arranged and how it looks, from what it is, how people use it, how much they must see at once and where. Then turn it into decisions that can be built: idea, composition, type, colour, shape, images, motion. Also three really different concepts, a direction from a moodboard or screenshots, or the next look of an existing product. Use for which direction suits this product, dense or airy, guided or free, it looks generic, find us a look, show me three directions. Not for a small change inside an agreed look (use xnm-visual-hierarchy-design), judging a finished screen (use xnm-visual-design-review), ideas for functions (use xnm-ideation) or building tokens and components from it (use xnm-concept-to-system)."
+description: "Choose which way a product or screen goes, in how it is arranged and how it looks, from what it is, how people use it, how much they must see at once and where. Then turn it into decisions that can be built. Use for which direction suits this product, dense or airy, guided or free, it looks generic, find us a look, three concepts, a look from a moodboard, redesign the look. Not for a small change inside an agreed look (use xnm-visual-hierarchy-design), judging a finished screen (use xnm-visual-design-review), ideas for functions (use xnm-ideation) or building tokens and components from it (use xnm-concept-to-system)."
 ---
 
 # Art Direction
