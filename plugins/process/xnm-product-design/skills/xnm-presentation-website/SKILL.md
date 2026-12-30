@@ -54,24 +54,24 @@ Look whether the project has said what it is built with: in this conversation, i
 Without a place to run Python: write the page by hand after the same structure (`references/files.md`, "What stands where"), with colours and logo as variables at the top.
 
 ## Rules
-The script reports these codes; WEB-11 to WEB-14 need eyes.
+The script reports these codes; PWS-11 to PWS-14 need eyes.
 
 | Code | Rule |
 |---|---|
-| WEB-01 | There are use cases, and every ID is there once |
-| WEB-02 | Each says who, what starts it, when it is done, and its steps; the strategy has a direction, and measures have a target and a way to measure |
-| WEB-03 | Each says what happens when it goes another way |
-| WEB-04 | Each names its design decisions, with the reason and the alternative it beat |
-| WEB-05 | What a use case rests on is named, assumed included; every text exists in every language |
-| WEB-06 | Each has something to see, and the prototype knows every step that points to it |
-| WEB-07 | A video has words that say what it shows |
-| WEB-08 | Prototypes load nothing from the network, so the demo runs without it |
-| WEB-09 | Name, logo, copyright, author and date are there, and come from the project's files |
-| WEB-10 | The brand's colours can be read on each other |
-| WEB-11 | What is simulated, invented or not decided is said on the page |
-| WEB-12 | The prototype uses the team's present design system; a new look is a decision of its own |
-| WEB-13 | The page can be shown with the keyboard alone, and nothing plays sound by itself |
-| WEB-14 | Nothing confidential leaves with the page: names, real customer data, dates of unreleased products |
+| PWS-01 | There are use cases, and every ID is there once |
+| PWS-02 | Each says who, what starts it, when it is done, and its steps; the strategy has a direction, and measures have a target and a way to measure |
+| PWS-03 | Each says what happens when it goes another way |
+| PWS-04 | Each names its design decisions, with the reason and the alternative it beat |
+| PWS-05 | What a use case rests on is named, assumed included; every text exists in every language |
+| PWS-06 | Each has something to see, and the prototype knows every step that points to it |
+| PWS-07 | A video has words that say what it shows |
+| PWS-08 | Prototypes load nothing from the network, so the demo runs without it |
+| PWS-09 | Name, logo, copyright, author and date are there, and come from the project's files |
+| PWS-10 | The brand's colours can be read on each other |
+| PWS-11 | What is simulated, invented or not decided is said on the page |
+| PWS-12 | The prototype uses the team's present design system; a new look is a decision of its own |
+| PWS-13 | The page can be shown with the keyboard alone, and nothing plays sound by itself |
+| PWS-14 | Nothing confidential leaves with the page: names, real customer data, dates of unreleased products |
 
 ## Weak and strong
 | | Weak | Strong |

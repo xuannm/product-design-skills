@@ -2,7 +2,7 @@
 """Build a presentation website from a content file and a brand file: strategy, use cases with IDs, their analysis, working prototypes, video. Standard library only, no network.
 
   python presentation_site.py example folder                                 an invented example: site.json, brand.json, logo, prototype
-  python presentation_site.py check folder/site.json                         gaps and faults (codes WEB-01 to WEB-10)
+  python presentation_site.py check folder/site.json                         gaps and faults (codes PWS-01 to PWS-10)
   python presentation_site.py build folder/site.json --out out-folder        index.html with its prototypes, pictures and videos beside it
   python presentation_site.py build folder/site.json --one-file page.html    everything in one file, to send
 
@@ -122,74 +122,74 @@ def findings(s):
     say = lambda code, level, where, text: out.append({"code": code, "level": level, "where": str(where), "finding": text})
     seen = [u["id"] for u in s.cases]
     if not seen:
-        say("WEB-01", "C", "use cases", "there is none")
+        say("PWS-01", "C", "use cases", "there is none")
     for x in sorted({i for i in seen if seen.count(i) > 1}):
-        say("WEB-01", "C", x, "this ID is there twice")
+        say("PWS-01", "C", x, "this ID is there twice")
     for u in s.cases:
         w, flow = u["id"], many(u.get("flow"))
         lacks = [k for k in ("actor", "goal", "trigger", "success") if not u.get(k)]
         if lacks:
-            say("WEB-02", "M", w, "not said: " + ", ".join(lacks))
+            say("PWS-02", "M", w, "not said: " + ", ".join(lacks))
         if len(flow) < 2:
-            say("WEB-02", "M", w, "the flow has fewer than two steps")
+            say("PWS-02", "M", w, "the flow has fewer than two steps")
         if not many(u.get("otherwise")):
-            say("WEB-03", "M", w, "nothing says what happens when it goes another way")
+            say("PWS-03", "M", w, "nothing says what happens when it goes another way")
         for x in many(u.get("decisions")):
             if not x.get("why") or not x.get("instead"):
-                say("WEB-04", "M", w, "a decision without its reason or without the alternative it beat")
+                say("PWS-04", "M", w, "a decision without its reason or without the alternative it beat")
         if not many(u.get("decisions")):
-            say("WEB-04", "m", w, "no design decision is named; the page describes, it does not argue")
+            say("PWS-04", "m", w, "no design decision is named; the page describes, it does not argue")
         if u.get("basis") not in BASIS:
-            say("WEB-05", "M", w, "basis must say what the use case rests on: " + ", ".join(BASIS))
+            say("PWS-05", "M", w, "basis must say what the use case rests on: " + ", ".join(BASIS))
         demo = u.get("demo") or {}
         if not demo and not u.get("video") and not u.get("picture"):
-            say("WEB-06", "M", w, "nothing to see: no prototype, video or picture")
+            say("PWS-06", "M", w, "nothing to see: no prototype, video or picture")
         if demo and demo.get("prototype") not in s.protos:
-            say("WEB-06", "C", w, 'prototype "%s" is not listed' % demo.get("prototype"))
+            say("PWS-06", "C", w, 'prototype "%s" is not listed' % demo.get("prototype"))
         elif demo:
             texts = [f.read_text(encoding="utf-8", errors="replace") for f in (s.dir / n for n in s.names(s.protos[demo["prototype"]])) if f.is_file()]
             for go in [demo.get("go")] + [x.get("go") for x in flow]:
                 if go and texts and not all(str(go).split(":")[0] in t for t in texts):
-                    say("WEB-06", "M", w, 'the prototype knows no place "%s"' % go)
+                    say("PWS-06", "M", w, 'the prototype knows no place "%s"' % go)
         for x in many(u.get("video")):
             if not x.get("transcript"):
-                say("WEB-07", "M", w, "a video without words that say what it shows")
+                say("PWS-07", "M", w, "a video without words that say what it shows")
     for m in many(d.get("strategy", {}).get("measures")):
         if m.get("target") in (None, "") or not m.get("how"):
-            say("WEB-02", "m", s.text(m.get("name"))[0], "a measure needs a target and how it is measured")
+            say("PWS-02", "m", s.text(m.get("name"))[0], "a measure needs a target and how it is measured")
     if not d.get("strategy", {}).get("direction"):
-        say("WEB-02", "M", "strategy", "no direction: the page shows features without the choice behind them")
+        say("PWS-02", "M", "strategy", "no direction: the page shows features without the choice behind them")
     for n, p in s.protos.items():
         for f in sorted(set(s.names(p))):
             if not (s.dir / f).is_file():
-                say("WEB-06", "C", "prototype " + n, "%s is not there" % f)
+                say("PWS-06", "C", "prototype " + n, "%s is not there" % f)
                 continue
             t = (s.dir / f).read_text(encoding="utf-8", errors="replace")
             if re.search(r"""<(?:script|img|iframe|video|source)\b[^>]*\bsrc=["']https?:|<link\b[^>]*\bhref=["']https?:|url\(["']?https?:""", t):
-                say("WEB-08", "M", "prototype " + n, "%s loads something from the network; the demo fails without it" % f)
+                say("PWS-08", "M", "prototype " + n, "%s loads something from the network; the demo fails without it" % f)
     for f in media(s):
         if not f.is_file():
-            say("WEB-06", "C", f.name, "the file is not there")
+            say("PWS-06", "C", f.name, "the file is not there")
         elif f.suffix.lower() not in TYPES:
-            say("WEB-06", "M", f.name, "this kind of file is not shown by every browser; use " + ", ".join(sorted(TYPES)))
+            say("PWS-06", "M", f.name, "this kind of file is not shown by every browser; use " + ", ".join(sorted(TYPES)))
     b = s.b
     for k in ("name", "logo", "copyright"):
         if not b.get(k):
-            say("WEB-09", "M", "brand", '"%s" is missing; the page goes without it' % k)
+            say("PWS-09", "M", "brand", '"%s" is missing; the page goes without it' % k)
     for k in ("author", "date", "version"):
         if not d.get(k):
-            say("WEB-09", "M", "content", '"%s" is missing' % k)
+            say("PWS-09", "M", "content", '"%s" is missing' % k)
     for x, y, why in (("accent", "paper", "buttons and marks"), ("ink", "paper", "text"), ("on_band", "band", "text on the band")):
         c = contrast(s.colours[x], s.colours[y])
         if c < 4.5:
-            say("WEB-10", "C" if c < 3 else "M", "brand", "%s %s on %s: contrast %.1f to 1, below 4.5 (%s)" % (x, s.colours[x], s.colours[y], c, why))
+            say("PWS-10", "C" if c < 3 else "M", "brand", "%s %s on %s: contrast %.1f to 1, below 4.5 (%s)" % (x, s.colours[x], s.colours[y], c, why))
     if len(s.langs) > 1:
         for x in s.langs:
             if x != "en" and len([k for k in UI if not d.get("labels", {}).get(x, {}).get(k)]):
-                say("WEB-05", "m", "labels", "%s: still in English: %s" % (x, ", ".join(k for k in UI if not d.get("labels", {}).get(x, {}).get(k))))
+                say("PWS-05", "m", "labels", "%s: still in English: %s" % (x, ", ".join(k for k in UI if not d.get("labels", {}).get(x, {}).get(k))))
     page(s, lambda f: "", {})
     for lang, where in s.missing:
-        say("WEB-05", "M", where or "text", "no text in '%s'" % lang)
+        say("PWS-05", "M", where or "text", "no text in '%s'" % lang)
     return sorted(out, key=lambda x: "CMm".index(x["level"]))
 
 

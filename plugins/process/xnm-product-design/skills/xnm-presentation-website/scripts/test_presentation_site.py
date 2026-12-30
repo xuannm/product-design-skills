@@ -54,23 +54,23 @@ class Site(unittest.TestCase):
     def test_findings(self):
         def first(k, v):
             return lambda d: d["use_cases"][0].__setitem__(k, v)
-        self.assertIn("WEB-01", self.codes(lambda d: d["use_cases"].append(d["use_cases"][0])))
-        self.assertIn("WEB-02", self.codes(first("trigger", "")))
-        self.assertIn("WEB-03", self.codes(first("otherwise", [])))
-        self.assertIn("WEB-04", self.codes(first("decisions", [{"choice": "x"}])))
-        self.assertIn("WEB-05", self.codes(first("basis", "sure")))
-        self.assertIn("WEB-05", self.codes(first("goal", {"en": "only English"})))
-        self.assertIn("WEB-06", self.codes(first("flow", [{"by": "person", "text": "a", "go": "nowhere-at-all"}, {"by": "system", "text": "b"}])))
-        self.assertIn("WEB-07", self.codes(first("video", {"file": "a.mp4"})))
-        self.assertIn("WEB-09", self.codes(lambda d: d.pop("author")))
+        self.assertIn("PWS-01", self.codes(lambda d: d["use_cases"].append(d["use_cases"][0])))
+        self.assertIn("PWS-02", self.codes(first("trigger", "")))
+        self.assertIn("PWS-03", self.codes(first("otherwise", [])))
+        self.assertIn("PWS-04", self.codes(first("decisions", [{"choice": "x"}])))
+        self.assertIn("PWS-05", self.codes(first("basis", "sure")))
+        self.assertIn("PWS-05", self.codes(first("goal", {"en": "only English"})))
+        self.assertIn("PWS-06", self.codes(first("flow", [{"by": "person", "text": "a", "go": "nowhere-at-all"}, {"by": "system", "text": "b"}])))
+        self.assertIn("PWS-07", self.codes(first("video", {"file": "a.mp4"})))
+        self.assertIn("PWS-09", self.codes(lambda d: d.pop("author")))
 
     def test_network_in_a_prototype_is_found(self):
         f = self.dir / "s" / "prototype.html"
         f.write_text(f.read_text(encoding="utf-8") + '<script src="https://example.com/a.js"></script>', encoding="utf-8")
-        self.assertIn("WEB-08", self.codes())
+        self.assertIn("PWS-08", self.codes())
 
     def test_brand_is_a_file_of_its_own(self):
-        self.assertIn("WEB-10", self.codes(brand={"colours": {"accent": "#ffff66"}}))
+        self.assertIn("PWS-10", self.codes(brand={"colours": {"accent": "#ffff66"}}))
         other = self.dir / "other.json"
         other.write_text(json.dumps({"name": "Lumen <b>", "copyright": "(c) Lumen", "colours": {"accent": "#7a1f5c"}}), encoding="utf-8")
         run("build", self.file, "--brand", other, "--out", self.dir / "o")
