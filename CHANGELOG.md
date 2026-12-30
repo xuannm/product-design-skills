@@ -2,8 +2,15 @@
 
 Versions have three numbers: the last for corrections, the middle when something is added that you can call or fill in, the first when something is removed, renamed or answers differently on purpose.
 
-## Not released yet
+## 1.3.0 (2026-12-30)
 
+`xnm` leads like an expert: it asks until the brief is clear, advises the way, and goes step by step. All skills keep their names.
+
+- **An intention is enough:** the entry skill acts as the expert. Its questions are in plain words and are answered with a letter, "not sure, you advise" is always one of the answers, and it recommends which result fits. Larger work gets a way in phases, and ends with one table: what passed, what needs a person, what holds it up.
+- **One job through several libraries, traceable:** requirements keep their ID, words and version from hand to hand, texts take the situation in which they are read along, every test names its requirement, nobody overwrites the conclusion of another owner, and an assistant approves nothing. `scripts/together.py` finds what broke on the way, lists what a changed requirement reaches (`impact`), and prints one report with the state of every part (`--report`). A part nobody could do is said, and the rest goes on.
+- **Questions first, then the design:** something new is no longer designed from the name of a feature. `xnm` and every skill that makes something ask in one message for what is open (who uses it, in what situation and kind of product, what it should change, which part, where it runs, what the result is), with choices to pick from, and wait for the answer. There is no limit to the number of questions. Being led is now the normal way for everything new or larger: they advise the way step by step, have it confirmed, and stop again where the next step rests on a choice. "Just draw it" skips the questions; small and clear jobs and reviews start at once, as before.
+- **A new feature has its ground before its screens:** a look at how others solve it and the journey of the person, as a hypothesis where there is no research, come before flow and screens.
+- **Figma:** the typeface is tried with the language of the screens before anything is built.
 - **Form design:** a condition that decides whether somebody can finish or be accepted is now asked and checked at the start, before the long part and before a payment. Until now the skill always put the easy questions first.
 
 ## 1.2.1 (2026-12-30)

@@ -45,11 +45,12 @@ The usual way of a feature: WF-01 → WF-02 or WF-12 → WF-03 or WF-04 → WF-0
 Another entry skill that can be loaded here may bring workflows of its own. Where its description covers the product, they come first for the parts they cover, and these remain for the rest. One of the two leads; the other gives its result back.
 
 ## Run a workflow
+0. **The brief holds, and the user is led.** Everything larger goes step by step with the user, not in one go, unless they want it so; each time say where we are ("step 2 of 5"), what is decided and what comes next. Known from the request, the material or this conversation: who uses it, in what situation and kind of product; what they can do afterwards; which part, where it runs, what is fixed; what the result is. Something is open that would change the result: ask for all of it in one message, numbered, as many as it takes, with choices and the one you would take, then stop and wait. With the answer advise the way, a line for each step and what it gives, and have it confirmed. Begin without questions only when the user wants none, and then name the assumptions first.
 1. **Pick it** by the result the user wants and by what exists. One question or one result needs a single skill, not a workflow. Two fit: take the one whose first input is there. Say in half a sentence what you start and what will come out, without the ID unless the user uses it.
 2. **Look for work that exists.** A session card (`references/session.md`), a prototype, a brief or a specification that was handed over counts as a finished step when it passes the gate of that step. Start at the first step whose result is missing or out of date. Never make a finished result again because the workflow lists it.
 3. **Follow the steps.** For each step load the named skill and follow it. Hand it exactly the results listed under "Takes". Steps that do not take each other's results may be combined or done in another order. Leave out a step when its condition does not hold, and say so in the card.
 4. **Check the gate** of a step before the next one uses its result. A gate that fails gets one repair with the same skill. If it fails again, mark the step blocked, say why, and go on with the parts that do not depend on it.
-5. **Stop where people act**: fieldwork, answers from engineering, approval. Hand over what they need and say what to bring back.
+5. **Stop where the user decides:** the next step rests on a choice, or would be costly to undo. Show the result, the options and your recommendation, and wait. A step that decides nothing goes on. **Stop where people act**: fieldwork, answers from engineering, approval. Hand over what they need and say what to bring back.
 6. **End with the result and the next action,** as under "What the user reads".
 
 ## Depth
@@ -72,7 +73,7 @@ First see whether the job needs it. The table covers the usual cases. Read `refe
 
 | Missing | Do |
 |---|---|
-| A required input | Name it and what it is needed for. Do the steps that do not need it. Ask one question only if nothing can start |
+| A required input | Name it and what it is needed for. Do the steps that do not need it. A part of the brief is asked for before the start (step 0 above), never assumed |
 | An optional input | Go on, and list what is less certain because of it |
 | A skill or its plugin | Say which plugin holds it; if you cannot see whether it is installed, say that. Do the step only as far as an installed skill honestly covers it, and mark its result `partial` |
 | Access to a tool (Figma, a build, a file store) | Say so and work from what can be read here: pictures, exports, text |

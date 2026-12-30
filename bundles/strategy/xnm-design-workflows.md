@@ -47,11 +47,12 @@ The usual way of a feature: WF-01 → WF-02 or WF-12 → WF-03 or WF-04 → WF-0
 Another entry skill that can be loaded here may bring workflows of its own. Where its description covers the product, they come first for the parts they cover, and these remain for the rest. One of the two leads; the other gives its result back.
 
 ## Run a workflow
+0. **The brief holds, and the user is led.** Everything larger goes step by step with the user, not in one go, unless they want it so; each time say where we are ("step 2 of 5"), what is decided and what comes next. Known from the request, the material or this conversation: who uses it, in what situation and kind of product; what they can do afterwards; which part, where it runs, what is fixed; what the result is. Something is open that would change the result: ask for all of it in one message, numbered, as many as it takes, with choices and the one you would take, then stop and wait. With the answer advise the way, a line for each step and what it gives, and have it confirmed. Begin without questions only when the user wants none, and then name the assumptions first.
 1. **Pick it** by the result the user wants and by what exists. One question or one result needs a single skill, not a workflow. Two fit: take the one whose first input is there. Say in half a sentence what you start and what will come out, without the ID unless the user uses it.
 2. **Look for work that exists.** A session card (`references/session.md`), a prototype, a brief or a specification that was handed over counts as a finished step when it passes the gate of that step. Start at the first step whose result is missing or out of date. Never make a finished result again because the workflow lists it.
 3. **Follow the steps.** For each step load the named skill and follow it. Hand it exactly the results listed under "Takes". Steps that do not take each other's results may be combined or done in another order. Leave out a step when its condition does not hold, and say so in the card.
 4. **Check the gate** of a step before the next one uses its result. A gate that fails gets one repair with the same skill. If it fails again, mark the step blocked, say why, and go on with the parts that do not depend on it.
-5. **Stop where people act**: fieldwork, answers from engineering, approval. Hand over what they need and say what to bring back.
+5. **Stop where the user decides:** the next step rests on a choice, or would be costly to undo. Show the result, the options and your recommendation, and wait. A step that decides nothing goes on. **Stop where people act**: fieldwork, answers from engineering, approval. Hand over what they need and say what to bring back.
 6. **End with the result and the next action,** as under "What the user reads".
 
 ## Depth
@@ -74,7 +75,7 @@ First see whether the job needs it. The table covers the usual cases. Read `refe
 
 | Missing | Do |
 |---|---|
-| A required input | Name it and what it is needed for. Do the steps that do not need it. Ask one question only if nothing can start |
+| A required input | Name it and what it is needed for. Do the steps that do not need it. A part of the brief is asked for before the start (step 0 above), never assumed |
 | An optional input | Go on, and list what is less certain because of it |
 | A skill or its plugin | Say which plugin holds it; if you cannot see whether it is installed, say that. Do the step only as far as an installed skill honestly covers it, and mark its result `partial` |
 | Access to a tool (Figma, a build, a file store) | Say so and work from what can be read here: pictures, exports, text |
@@ -117,18 +118,24 @@ Assume no memory between chats: if the user wants to resume and there is no card
 
 Read this when somebody brings a feature and wants to be led: "I want to design a feature called …", "take me through it from start to finish". It joins the workflows and skills; the method stays in them. The end is an HTML prototype, or an app on a phone, that behaves like the real thing with simulated data.
 
+**Contents:** Begin · The stages · The end of a stage · Technical notes in every stage · Stage 1: benchmark, strategy, slides · Stage 6: which way into the hand · At the end
+
 ## Begin
 Answer in one screen, before any stage:
-1. **What I understood:** the feature, for whom, the problem behind it. A name alone ("abc") says nothing about the problem: ask what a person can do afterwards that they cannot do now.
-2. **At most three questions,** each with the answer you will assume. Usually: who has which problem; what the prototype has to prove, and to whom; where it runs (browser, Android, iPhone).
+1. **What I understood:** the feature, for whom, the problem behind it. A name alone ("abc") says nothing about the problem.
+2. **Everything that is open, in one message:** numbered questions in plain words, each with two to four choices, the one you would take first and "not sure, you advise" last, as many as it takes. What the material or the conversation says is not asked. Usual ones: which kind of product or business; who uses it, where, and in what situation; what they can do afterwards that they cannot do now; what is in and what is out; what the prototype has to prove, and to whom; where it runs (browser, Android, iPhone); which research, design system or screens exist; who decides.
 3. **What exists already** and therefore falls away: a brief, research, a design system, screens, a prototype, a technical workbook. It is checked against the gate in the table, not made again.
-4. **The way:** the stages with one line each, which are left out and why. Then begin with the first. Do not wait for answers that have a sensible assumption.
+4. **The way you advise:** the stages with one line each: what the user gets, which you would leave out and why. The user may drop, add or reorder.
+
+**Then stop and wait for the answer.** No stage runs meanwhile, nothing is drawn, and an assumption does not take the place of a question. With the answer: say the brief back in three to five lines, with what is still open and who can answer it; ask about what the answers opened; adjust the way, and when the user has agreed to it begin with the first stage. Go on without questions only when the brief is complete or the user wants none; then the assumptions stand first in the answer.
+
+**No screen before the ground is there:** the brief, a look at how others solve it, and the journey of the person, each from what exists, made small in stages 1 and 2, or declined by the user.
 
 ## The stages
 | Stage | Skip it when | Runs | Ends with | Gate |
 |---|---|---|---|---|
 | 1 Direction | The direction is decided and written down, or the feature is a small change to something known | `xnm-discovery-plan` (what is known and what would sink it), `xnm-design-benchmark-research`, `xnm-ux-strategy`; the slides below | Problem, benchmark, direction, principles, what is not done; a deck | Every statement about users, market or rivals has a source or is called an assumption |
-| 2 Requirements | Requirements with scope exist | WF-01; WF-12 when research exists | Brief, requirements with IDs, what success is | Each requirement says who needs it and why; the scope says what is out |
+| 2 Journey and requirements | A journey, and requirements with scope, exist | `xnm-journey-map-service-blueprint`, without research as a hypothesis; WF-01; WF-12 when research exists | Journey with the moments that matter, brief, requirements with IDs, what success is | Each requirement says who needs it and why; the scope says what is out |
 | 3 Flow and technology | An agreed flow with its states exists | WF-04 with documents of engineering; without them `xnm-interaction-flow-design`, `xnm-states-and-feedback-design` and the feasibility check of `xnm-technical-input-to-design`; before the choice `solution-critique.md` of `xnm-review-orchestrator`: does each way serve the goal, which steps can go | Two or three ways to solve it, the chosen flow, state list, question register | No way rests on something known to be impossible; each unknown has an assumption and a way out |
 | 4 First prototype | A clickable one answers the question already | WF-03 | A plain HTML prototype of the main task with one or two failures | It was opened, and the main task can be completed |
 | 5 Look and final screens | The question is only whether the order works | WF-11 when the look is open; WF-13 | Screens with all states, texts and sizes, in the team's design | Barriers removed; every state of stage 3 has a screen |
@@ -168,7 +175,7 @@ What to look at in which stage:
 | Stage | Look for |
 |---|---|
 | 1 Direction | What rivals can do because of data, hardware or partners we may not have; what the promise needs (live data, location, payment, a model that answers); rules of the platform and the law that forbid it |
-| 2 Requirements | Data that must exist, who owns it, how old it may be; accounts and rights; number, speed and availability; personal data; other systems |
+| 2 Journey and requirements | Data that must exist, who owns it, how old it may be; accounts and rights; number, speed and availability; personal data; other systems |
 | 3 Flow and technology | Each step: which call or event, how long, how it fails, whether it can be undone or sent twice; no connection; two devices at once |
 | 4 First prototype | What is simulated and where the simulation is kinder than the truth |
 | 5 Look and final screens | Fonts and their licence, effects the platform does not have or older devices cannot carry, sizes of pictures, real lengths of texts and lists, components that exist in code |
@@ -495,7 +502,7 @@ Mark the changed input, follow "Rests on" downwards, and list the results to che
 | The request names a solution | Keep it as an idea, and state the problem it is meant to solve as an assumption |
 
 ## When something is missing
-No user named: take the likeliest from the request and mark it. No goal or measure: propose one as an assumption and ask the person who gave the request. Nobody named who decides: list it first under the open questions. No limits: say that time, budget and technology were not given. Ask before starting only if the request does not even show which product is meant.
+No user, situation, goal or kind of product named: ask for all of it in one message, each with choices, and wait before S1. The answer is "I do not know", or the user wants no questions: take the likeliest and mark it. No measure: propose one as an assumption. Nobody named who decides: list it first under the open questions. No limits: say that time, budget and technology were not given.
 
 ## Results
 | Result | For whom | Made of |
@@ -628,7 +635,7 @@ No pattern holds: say that the material does not carry a direction, and list wha
 | Feedback arrives later | Start again at S6 with the feedback as an input |
 
 ## When something is missing
-No target user: take the likeliest from the requirements, mark it. No design system: plain components, and say that the look is not a proposal. No technical limits: list the behaviour that engineering has to confirm. No requirement list at all, only an idea: write three to seven requirements as assumptions and have them confirmed with the prototype, not before it.
+No target user or purpose, and the requirements do not show it: ask before S1 and wait; mark it as assumed only when the user cannot say or wants no questions. No design system: plain components, and say that the look is not a proposal. No technical limits: list the behaviour that engineering has to confirm. No requirement list at all, only an idea: settle the brief with the user first, then write three to seven requirements from it, marked as assumptions, and have them confirmed with the prototype.
 
 ## Results
 | Result | For whom | Made of |
@@ -694,7 +701,7 @@ The prototype shows that a requirement cannot work: stop refining, state it with
 | There is only a diagram as a picture | Write down what was read from it and have engineering confirm that first |
 
 ## When something is missing
-No purpose or user: derive the likeliest task from the capabilities, mark it, ask the product owner. No owner on the engineering side: address the questions to a role. No design system: plain components. Nothing can be run here: say that the model was read, not checked by a script.
+No purpose or user: name the tasks that the capabilities allow, ask which one is meant and for whom, and wait. Nobody can say: take the likeliest, mark it, and list the question for the product owner. No owner on the engineering side: address the questions to a role. No design system: plain components. Nothing can be run here: say that the model was read, not checked by a script.
 
 ## Results
 | Result | For whom | Made of |

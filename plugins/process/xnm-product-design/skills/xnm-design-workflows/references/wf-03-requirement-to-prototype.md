@@ -34,7 +34,7 @@
 | Feedback arrives later | Start again at S6 with the feedback as an input |
 
 ## When something is missing
-No target user: take the likeliest from the requirements, mark it. No design system: plain components, and say that the look is not a proposal. No technical limits: list the behaviour that engineering has to confirm. No requirement list at all, only an idea: write three to seven requirements as assumptions and have them confirmed with the prototype, not before it.
+No target user or purpose, and the requirements do not show it: ask before S1 and wait; mark it as assumed only when the user cannot say or wants no questions. No design system: plain components, and say that the look is not a proposal. No technical limits: list the behaviour that engineering has to confirm. No requirement list at all, only an idea: settle the brief with the user first, then write three to seven requirements from it, marked as assumptions, and have them confirmed with the prototype.
 
 ## Results
 | Result | For whom | Made of |

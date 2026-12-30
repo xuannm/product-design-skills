@@ -29,7 +29,7 @@ If the project keeps research (this conversation, its instructions, its files), 
 ## Inputs
 - Whatever exists: a brief, notes, transcripts, tickets, emails, an existing specification, a contract, a current-state process.
 - Who asked for the work and who decides.
-- Ask at most three questions, and only those whose answer changes the scope.
+- Ask in one message everything whose answer changes the scope, with choices, and wait for it. The rest becomes an open question in the result.
 
 ## The four kinds of requirement
 Keep them apart; most confusion comes from mixing them.

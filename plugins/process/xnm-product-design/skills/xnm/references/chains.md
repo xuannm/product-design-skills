@@ -2,7 +2,7 @@
 
 Read this when a goal needs the result of one skill before the next, or fieldwork in between. A single task does not need it, and a goal in the table "Goals with a workflow" is run by `xnm-design-workflows`.
 
-**Contents:** What the material makes possible · What can run now · Goals with a workflow · Common chains · Before you start the chain · While it runs · At the end of a chain
+**Contents:** What the material makes possible · What can run now · Goals with a workflow · Common chains · A larger goal · Before you start the chain · While it runs · At the end of a chain
 
 ## What the material makes possible
 | What was handed over | It tells you | Skills it makes possible |
@@ -89,13 +89,20 @@ A `‖` marks where the run stops until people have done the fieldwork.
 | Write or translate interface text | `xnm-ux-writing` or `xnm-writing-review`; a translation: `localization.md` |
 | Run a session with a group | `xnm-workshop-plan` |
 
+## A larger goal
+Keep two things apart: the **project plan**, which may take weeks and is grouped into phases, and **this run**, the steps whose input exists now, usually one to three skills and never more than six. `references/chains.md` holds chains, goals with a workflow, and what each kind of material makes possible.
+
+Say in a few lines what comes out of this run, what people have to do after it and what to bring back, and have that way confirmed as under "The brief comes first". If the user wants to go on without the data, the later steps run on stated assumptions and every result is marked provisional.
+
 ## Before you start the chain
+- The brief holds; otherwise ask everything that is open first and wait. Then name the steps of the chain, a line each with what the user gets, and have the way confirmed.
 - Take the shortest chain that reaches the goal. Start from the stage the material shows, not from the beginning of the process.
 - If a step depends on one that was skipped (ideas with no researched problem, a roadmap with no evidence, a test with no tasks), put the missing step in, or name it as a risk.
 - Add the industry and topic packs the request implies to every skill in the chain.
 - If a skill in the chain is not installed, say which plugin holds it, and whether its single-file version from `bundles/` can be used instead.
 
 ## While it runs
+0. Between two steps show the result. The next step rests on a choice of the user, or would be costly to undo: stop with the options and your recommendation.
 1. Load each skill and follow it in full, as if the user had called it by name. Do not shorten its method beyond the depth that was asked for, and do not replace it with your own.
 2. Pass results forward: findings to `xnm-prioritization`, themes to `xnm-persona-jtbd`, a structure to `xnm-tree-testing`. Keep IDs, levels and the findings table as defined in the library's conventions, so that the next skill can read them.
 3. Stop at every `‖`: hand over the plan or guide and say what to bring back (notes, recordings, an export, a results file).

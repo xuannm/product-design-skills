@@ -25,7 +25,7 @@ No industry knowledge stands here. If the request names or shows an industry or 
 - Who decides, by when, and what already exists: research, data, earlier attempts.
 - Limits: time, money, access to people.
 
-If one of these is missing, assume the likeliest, say so in the answer and go on. Ask only when two readings lead to different studies, and then one question.
+What triggered the work, or the decision it serves, is missing: ask for all that is open in one message, with choices, and wait. A missing limit is no obstacle: say what you took and go on. The user wants no questions: take the likeliest and say so first.
 
 ## Which job
 | Asked | Do |

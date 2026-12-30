@@ -104,7 +104,7 @@ The same in Vietnamese, or in any other language:
 **What happens then**
 
 1. `xnm` reads your request and your files, and chooses the right skill. You do not have to know which one.
-2. If two readings would lead to different work, it asks you one question. Otherwise it starts.
+2. For something new it first asks what it has to know, all in one message with choices to pick from: who it is for, in what situation, what it should change, where it runs, what you want to get. It waits for your answer, then advises the steps and lets you confirm them, and stops again where a choice is yours. A small or clear job starts at once. In a hurry? Say "just draw it" and it names its assumptions instead.
 3. You get the result, and one suggestion for the next step. Send that sentence back to go on.
 
 Nothing to ask yet? Send `xnm` alone and you get a short menu.

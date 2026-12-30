@@ -80,6 +80,23 @@ LIMIT_SKILLS = {"xnm-interaction-flow-design", "xnm-states-and-feedback-design",
                 "xnm-prototype-plan", "xnm-figma-production", "xnm-figma-to-prototype", "xnm-presentation-website", "xnm-component-spec", "xnm-concept-to-system",
                 "xnm-design-tokens", "xnm-spec-writer", "xnm-requirements-analysis", "xnm-review-orchestrator", "xnm-design-build-parity"}
 
+# What has to be known before something new is designed. The entry skill has the long form; this holds when a skill is called by itself.
+BRIEF = (
+    "Something new starts with its brief. Known from the request, the material or this conversation, as far as it matters for this job: who "
+    "uses it, in what situation and what kind of product; what they can do afterwards that they cannot do now; which part, where it runs "
+    "and what is fixed; what the result is. The name of a feature is no brief. Something is open that would change the result: ask for "
+    "all of it in one message, numbered, as many as it takes, each with a few choices and the one you would take. Then stop and wait: no draft, nothing in a "
+    "file, no assumption in place of the question. Work of several steps: name the steps you advise and have them confirmed; stop again where the next one "
+    "rests on a choice of the user. No questions when the user wants none (the assumptions then stand first in the "
+    "answer), when the brief was settled before or came with the task, or when the job is small and clear, such as one text, one state, "
+    "a named change or a review.")
+BRIEF_SKILLS = {"xnm-interaction-flow-design", "xnm-information-architecture", "xnm-states-and-feedback-design", "xnm-microinteraction-design", "xnm-motion-design-spec",
+                "xnm-input-and-gesture-design", "xnm-notification-design", "xnm-form-design", "xnm-onboarding-design", "xnm-art-direction",
+                "xnm-responsive-adaptive-design", "xnm-visual-hierarchy-design", "xnm-data-visualization-design", "xnm-ideation", "xnm-search-ux-review",
+                "xnm-prototype-plan", "xnm-figma-production", "xnm-figma-to-prototype", "xnm-presentation-website",
+                "xnm-component-spec", "xnm-concept-to-system", "xnm-color-system", "xnm-typography-system", "xnm-iconography-design",
+                "xnm-journey-map-service-blueprint", "xnm-ux-strategy"}
+
 # Real use: the states nobody asked for by name. One short text for the skills that make something.
 REAL = (
     "After saving, deleting or sending, a person sees where it stands as far as that is confirmed: on its way, done, refused, not known. "
@@ -185,6 +202,12 @@ def hidden(text, name):
     return text if "\nuser-invocable: false" in head else head + "\nuser-invocable: false\n---\n" + rest
 
 
+def brief(text, name):
+    """The section `## The brief first`, before everything else that a skill for something new says."""
+    text = re.sub(r"\n## The brief first\n.*?(?=\n## |\n---\n)", "", text, count=1, flags=re.S)
+    return re.sub(r"\n## ", lambda m: "\n## The brief first\n" + BRIEF + "\n\n## ", text, count=1) if name in BRIEF_SKILLS else text
+
+
 def render(path):
     name = path.parts[-2]
     text = hidden(path.read_text(encoding="utf-8"), name)
@@ -213,6 +236,7 @@ def render(path):
             text = re.sub(r"(\n## The answer\n.*?)(?=\n## |\n---\n)", lambda m: m.group(1) + "\n## In real use\n" + REAL + "\n", text, count=1, flags=re.S)
         if name in LIMIT_SKILLS:
             text = re.sub(r"(\n## The answer\n.*?)(?=\n## |\n---\n)", lambda m: m.group(1) + "\n## Project limits\n" + LIMITS + "\n", text, count=1, flags=re.S)
+        text = brief(text, name)
     return text
 
 

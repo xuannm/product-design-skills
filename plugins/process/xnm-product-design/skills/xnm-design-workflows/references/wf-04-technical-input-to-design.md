@@ -34,7 +34,7 @@
 | There is only a diagram as a picture | Write down what was read from it and have engineering confirm that first |
 
 ## When something is missing
-No purpose or user: derive the likeliest task from the capabilities, mark it, ask the product owner. No owner on the engineering side: address the questions to a role. No design system: plain components. Nothing can be run here: say that the model was read, not checked by a script.
+No purpose or user: name the tasks that the capabilities allow, ask which one is meant and for whom, and wait. Nobody can say: take the likeliest, mark it, and list the question for the product owner. No owner on the engineering side: address the questions to a role. No design system: plain components. Nothing can be run here: say that the model was read, not checked by a script.
 
 ## Results
 | Result | For whom | Made of |

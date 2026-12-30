@@ -77,7 +77,7 @@ flowchart TB
   kind -->|"several results"| few["The fewest skills, in order"]
   kind -->|"finished work in several steps"| flow["A workflow"]
   kind -->|"a change to earlier work"| same["The earlier work goes on"]
-  kind -->|"not clear"| question["One question"]
+  kind -->|"something new,<br/>brief not clear"| question["The open questions,<br/>in one message"]
   question --> kind
   skill --> result["One result, the most important first"]
   few --> result
@@ -85,7 +85,7 @@ flowchart TB
   same --> result
 ```
 
-In words: a question about a term or about an earlier result is answered at once. One result takes one skill. Several results take the fewest skills that are needed. A piece of work whose steps build on each other, such as a prototype from requirements, runs as a [workflow](workflows/README.md). A change to earlier work keeps everything you did not mention. If the wish is not clear, you get one question.
+In words: a question about a term or about an earlier result is answered at once. One result takes one skill. Several results take the fewest skills that are needed. A piece of work whose steps build on each other, such as a prototype from requirements, runs as a [workflow](workflows/README.md). A change to earlier work keeps everything you did not mention. For something new whose brief is not clear, you get the open questions first, and the work waits for your answer.
 
 **The material decides too.** "Is this okay?" is a different job for a screen, a requirement list, a specification, an interface document or a finished build. If you name an aspect, such as the wording or the contrast, that aspect is looked at and nothing else.
 
@@ -132,9 +132,10 @@ A limit holds until you take it back. The newest instruction wins over an older 
 | "Tell me what is wrong, but leave the file alone." | Findings only. Nothing is redesigned |
 | "Leave the texts out of it." | No remarks on the wording |
 | "You choose." | The likeliest reading is taken and marked as assumed |
+| "Just draw it." | No questions about the brief. The assumptions stand first in the answer |
 | "The layout is fixed." | Proposals work within the layout |
 | "No document yet, I only want to see it." | A prototype, no specification |
-| "Do not ask me, use what is there." | No question if the material allows a start. Guesses are marked as guesses |
+| "Do not ask me, use what is there." | No question if the material allows a start. The assumptions stand first in the answer |
 
 - **Vietnamese:** "Góp ý thôi nhé, đừng động vào file." (comments only, do not touch the file)
 - **Vietnamese:** "Bố cục chốt rồi, chỉ xem phần chữ." (the layout is settled, look at the texts only)
@@ -154,7 +155,13 @@ Name the reader and the form if it matters: "for my manager, half a page", "as a
 The field of the product (a bank, a shop, a clinic) is taken from your material. You can also say it, or add a flag such as `--fintech`. See [industry packs](industry-packs.md).
 
 ## When a question comes back
-You get one question, with two or three choices, only in these cases:
+**You only know roughly what you want.** That is enough: "Our tenants keep calling about broken things. Make something for that." You get questions in plain words that you answer with a letter, and "not sure, you advise" is always one of the answers. The assistant recommends which result fits your purpose and which way leads there. You do not need the name of a skill or the order of the steps.
+
+**Something new is to be designed.** Before anything is drawn, the assistant has to know who uses it, in what situation and what kind of product; what they can do afterwards; which part you want and where it runs; and what you want to get. What your request or files do not say, it asks for in one message, with choices and the one it would take. It waits for your answer. Then it tells you which way it would go, step by step and what each step gives you; you confirm, drop or add steps. On the way it stops where the next step rests on a choice of yours. For a whole feature it looks at how others solve it and sketches the journey of the person before the screens.
+
+You save the round of questions by saying it at once: "Members of our choir, on their phones, often say too late that they cannot come. I want a flow for cancelling a rehearsal, no screens yet."
+
+**In other work** you get one question, with two or three choices, only in these cases:
 
 - The readings lead to different work and the material does not settle it. "Improve this" with nothing attached is one.
 - Several files are there and it is not clear which one you mean.
@@ -163,7 +170,7 @@ You get one question, with two or three choices, only in these cases:
 
 Answer with a word, a number or a file. The work then goes on; you do not start again. If the question misses the point, say what you wanted instead.
 
-In all other cases the assistant takes the likeliest reading, says so in half a sentence and begins.
+In all other cases, such as a review, a small change or one text, the assistant takes the likeliest reading, says so in half a sentence and begins.
 
 ## When a skill is missing
 With the plugin installed, all skills of this library are there. A skill can still be missing when it belongs to another library, or when you work with single files. Then the answer

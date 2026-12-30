@@ -70,6 +70,33 @@ for name, results, word in (("a result for another handover", [ONE, dict(TWO, **
     wrong = t.join(ASK, results)[1]
     case("found: " + name, any(word in x for x in wrong), wrong)
 
+# requirements from the first file to the last
+REQ = changed(ASK, lambda d: d.update(requirements=[{"id": "REQ-1", "text": "Says that nothing was booked", "version": "2"}, {"id": "REQ-2", "text": "Works offline"}],
+                                      parts=[{"id": "P1", "want": "flow", "requirements": ["REQ-1@2", "REQ-2"]}, {"id": "P2", "want": "texts", "needs": ["P1"]}, {"id": "P3", "want": "icon"}]))
+R1 = {"contract": "handoff-result/1", "for": "H1", "parts": [{"id": "P1", "outcome": "done", "requirements": ["REQ-1@2", "REQ-2"], "checked": "all paths end", "owner": "design"}],
+      "tests": [{"id": "T-1", "requirements": ["REQ-1@2"], "check": "refuse a payment"}]}
+R2 = {"contract": "handoff-result/1", "for": "H1", "parts": [{"id": "P2", "outcome": "done", "checked_by": "AI", "owner": "language"}, {"id": "P3", "outcome": "left out", "reason": "nobody here for it"}]}
+j, wrong = t.join(REQ, [R1, R2])
+case("requirements are traced to parts and tests, and one without a test is named", not wrong and j["requirements"][0]["tests"] == ["T-1"] and j["without_test"] == ["REQ-2"], (j, wrong))
+rep = t.report(REQ, j)
+case("one table: passed says what was checked, AI alone is no pass, a part without an owner stands in it, nothing is approved",
+     "passed: all paths end" in rep and "| checked by AI only | language |" in rep and "left out: nobody here for it" in rep and "2 of 3 parts hold it up" in rep, rep)
+case("a serious finding makes its part fail in the table, whatever the outcome says", "failed: x" in t.report(REQ, t.join(REQ, [changed(R1, lambda d: d.update(findings=[finding("P1-1", "Major")])), R2])[0]))
+hit = t.impact(REQ, [R1, R2], ["REQ-1"])
+case("a changed requirement reaches its part, the part that needs it and its test, and nothing else", hit["parts"] == ["P1"] and hit["through"] == ["P2"] and hit["tests"] == ["T-1"], hit)
+for name, change, word in (("a reworded requirement", lambda d: d.update(requirements=[{"id": "REQ-1", "text": "Says sorry"}]), "other words"),
+                           ("a requirement nobody handed over", lambda d: d["parts"][0].update(requirements=["REQ-1@2", "REQ-2", "REQ-9"]), "not handed over"),
+                           ("a result on an old version", lambda d: d["parts"][0].update(requirements=["REQ-1@1", "REQ-2"]), "look at it again"),
+                           ("a requirement that got lost", lambda d: d["parts"][0].update(requirements=["REQ-1@2"]), "no part of a result names it")):
+    wrong = t.join(REQ, [changed(R1, change), R2])[1]
+    case("found: " + name, any(word in x for x in wrong), wrong)
+for name, d, change, word in (("a test without a requirement", R1, lambda d: d["tests"][0].pop("requirements"), "names no requirement"),
+                              ("texts without their situation", REQ, lambda d: d["parts"][1].update(kind="texts"), "no context of use"),
+                              ("a situation with a gap", REQ, lambda d: d.update(context=[{"part": "P2", "place": "phone"}]), "time_to_read"),
+                              ("an approval by an assistant", R1, lambda d: d.update(decisions=[{"text": "approved", "by": "AI assistant", "where_said": "chat"}]), "no decision of a person")):
+    found = t.faults(changed(d, change))
+    case("found: " + name, any(word in x for x in found), found)
+
 with tempfile.TemporaryDirectory() as tmp:
     files = []
     for n, d in enumerate((ASK, ONE, TWO)):
@@ -80,6 +107,12 @@ with tempfile.TemporaryDirectory() as tmp:
     r = run("join", *files, "--markdown", "--out", out)
     case("from the command line: the table, the file and the count", r.returncode == 0 and "| 1 | CD-02, AB-01 | Major |" in r.stdout and "3 findings became 2" in r.stdout and json.loads(out.read_text(encoding="utf-8"))["whole"] == "done", r.stdout + r.stderr)
     case("results in the wrong order are refused", run("join", files[1], files[0]).returncode == 1)
+    for n, d in enumerate((REQ, R1, R2)):
+        files[n].write_text(json.dumps(d), encoding="utf-8")
+    r = run("impact", *files, "--changed", "REQ-1")
+    case("from the command line: what a change reaches, and the report", r.returncode == 0 and "Tests to run again: T-1" in r.stdout and "Not touched, as far as the files say: P3" in r.stdout
+         and "| Part | State |" in run("join", *files, "--report").stdout, r.stdout + r.stderr)
+    case("a change of an unknown requirement is refused", run("impact", *files, "--changed", "REQ-7").returncode == 1)
     files[0].write_text("{", encoding="utf-8")
     case("a broken file is no result", run("check", files[0]).returncode == 2)
 print("%d tests: %s" % (done, "ALL PASSED" if not bad else "%d FAILURES" % bad))

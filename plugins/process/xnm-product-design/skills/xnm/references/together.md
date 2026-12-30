@@ -28,13 +28,19 @@ Give the receiver everything it would otherwise have to ask or guess. In one con
 
 ```json
 {"contract": "handoff/1", "id": "H1", "goal": "Guests can pay without an account",
- "parts": [{"id": "P1", "want": "The three error texts in German and French"}],
+ "requirements": [{"id": "REQ-004", "text": "A failed payment says that nothing was booked", "version": "2", "source": "M1"}],
+ "parts": [{"id": "P1", "want": "The three error texts in German and French", "kind": "texts", "requirements": ["REQ-004@2"], "owner": "language"}],
+ "context": [{"part": "P1", "place": "Message above the button Pay, phone", "state": "The bank refused; the basket is kept", "reader": "Somebody who fears to pay twice",
+   "time_to_read": "about three seconds", "space": "two lines of 38 characters", "must_stay": "The amount and that nothing was booked"}],
  "material": [{"id": "M1", "what": "Error texts", "version": "v2, 3 May", "where": "errors.csv"}],
  "facts": [{"text": "The payment is not booked when this appears", "kind": "given", "source": "M1, row 4"}],
  "limits": ["The button label stays"], "language": "en", "depth": "standard"}
 ```
 
 - `kind` of a fact: `given`, `observed`, `assumed` or `open`. An assumption never becomes a fact on the way.
+- **Requirements keep their ID, their words and their version** through every step. A receiver changes none of them; a better wording or a new one is a proposal under `open`. No IDs yet: the lead gives them before the first handover (`REQ-001`, …), and they stay.
+- **Texts take their situation along:** `context` says for each part with texts where they stand, in which state they appear, who reads them and what that person is doing at that moment, how long they may look, how much room there is, and what must not change. A field of knowledge adds what its own owner names, such as rank or a rule. What nobody knows is written as "not known".
+- `needs`: the parts whose results a part takes. It shows later what a change reaches.
 - `limits`: what the user ruled out or fixed. They hold for every receiver.
 - A part whose owner has a file format of its own, such as a request for translation, uses that format. The file then stands under `material`.
 - Only what the part needs goes along. Personal data, passwords and confidential names stay where they are.
@@ -42,7 +48,8 @@ Give the receiver everything it would otherwise have to ask or guess. In one con
 ## 4. Give back
 ```json
 {"contract": "handoff-result/1", "for": "H1",
- "parts": [{"id": "P1", "outcome": "partial", "reason": "French has no approved terms", "result": "errors-de.csv"}],
+ "parts": [{"id": "P1", "outcome": "partial", "reason": "French has no approved terms", "result": "errors-de.csv", "requirements": ["REQ-004@2"], "checked_by": "AI", "confirm_by": "a native reader"}],
+ "tests": [{"id": "T-011", "requirements": ["REQ-004@2"], "check": "Refuse a payment: the message says that nothing was booked", "state": "not run"}],
  "findings": [{"id": "P1-1", "code": "", "level": "Major", "where": "PAY-030, message", "problem": "Says 'booked'",
    "evidence": "errors.csv, row 4", "fix": "Say 'not booked'", "confidence": "Measured", "verification": "Confirmed"}],
  "open": [{"question": "Which French term for 'guest'?", "who": "market lead"}],
@@ -51,6 +58,9 @@ Give the receiver everything it would otherwise have to ask or guess. In one con
 
 - `outcome`: `done`, `partial`, `blocked` or `left out`. All but `done` need a reason. Every part asked for gets one.
 - The ID of a finding begins with the ID of its part, so that no two are alike. `level` is Critical, Major, Minor or Best practice.
+- **Every test names the requirement it proves,** and says what is checked. `join` lists requirements without a test.
+- **Nobody overwrites the conclusion of another owner.** Who sees it differently writes a finding of their own that names the other under `contradicts`. Level, words and state of the other one stay.
+- `confirm_by`: the person or role whose yes is needed. `checked_by`: `AI` when only an assistant looked. `checked`: what was done to call it passed.
 - `decisions` hold only what a person decided: `text`, `by`, `when`, `where_said`.
 
 ## 5. Make one answer
@@ -61,7 +71,11 @@ Give the receiver everything it would otherwise have to ask or guess. In one con
 5. **One voice:** the user's language and form, the result first, one list of what is open with who can answer, one next step.
 6. **No names in what goes out.** Files, pages, designs, tickets and commit messages that other people read name no skill and no library, except when the user asks for it.
 
-Where Python can be run: `python scripts/together.py check <file>` tests a handover or a result, and `python scripts/together.py join <handover> <result> ...` joins results, counts that nothing was lost, and lists what does not fit. Two findings are joined when one names the other under `same_as`; that they are the same is your judgement, not the script's.
+**When a requirement changes:** the lead gives it the next version, finds everything that rests on it (parts, the parts that need those, tests, findings, decisions), says so before anything is made again, and hands out only that. The rest stays as it is.
+
+**When an owner is not there:** the work goes on. Its parts stand in the table as `left out` with what was therefore not made or not checked, in plain words and by part 1, never as passed.
+
+Where Python can be run: `python scripts/together.py check <file>` tests a handover or a result, and `python scripts/together.py join <handover> <result> ...` joins results, counts that nothing was lost, and lists what does not fit, among it a requirement that was reworded, is out of date or has no part. `--report` prints one table with the state of every part and who closes it. `impact <handover> <result> ... --changed REQ-004` lists what a change reaches. Two findings are joined when one names the other under `same_as`; that they are the same is your judgement, not the script's.
 
 ---
 

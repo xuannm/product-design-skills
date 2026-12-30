@@ -87,8 +87,8 @@ What each depth runs, so that a small question stays small:
 Missing information:
 
 - Anything other than Topic: choose a reasonable assumption and continue. Default markets: US/Canada, EU, Middle East, China and India. Research each market on its own; do not assume one market's product, wording or law applies to another. Platform: infer from the brief and the industry; if you cannot, mobile app is primary and web is secondary.
-- Stop to ask (once, all questions together, with suggested options) only when you do not understand what the topic is, or its name has several meanings and a wrong guess would spoil the whole study.
-- Before searching, send the user three to five lines: how you read the brief, the platform and assumptions you chose, and the format of the result: a comparison table in the conversation (Table), or a slide deck (Quick, Full). Then start; do not wait for approval. If the user corrects you midway, adjust.
+- Stop to ask (once, all questions together, with suggested options) when the topic or the kind of product is not clear, when its name fits several businesses, or when nothing says what the study is to decide: a wrong guess would spoil the whole study. Wait for the answer.
+- Before searching, send the user three to five lines: how you read the brief, the platform and assumptions you chose, and the format of the result: a comparison table in the conversation (Table), or a slide deck (Quick, Full). With the points above settled, start; these lines need no approval. If the user corrects you midway, adjust.
 
 Check at the start which tools this session has: a Figma connection (to build the deck), a browser you can drive and a Mobbin connection (to collect screenshots). Name whatever is missing in the opening message, with what it means for the report (table in `references/screenshots.md`), then carry on with what is available.
 
