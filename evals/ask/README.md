@@ -135,6 +135,8 @@ The script prints them after the older measures, for the requests that have the 
 
 6 requests in [requests-8.json](requests-8.json) (`K`) about work inside Figma.
 
+5 requests in [requests-mobility.json](requests-mobility.json) (`MB`) about the mobility and delivery pack: three to which it belongs, two in which only a word points to it. Not run yet.
+
 14 requests in [requests-23.json](requests-23.json) (`BF`) about the brief: when it has to be asked for before something new is designed, and when nothing is asked. Not run yet.
 
 **Since 30 December 2026** `xnm` asks for a thin brief and waits, at the author's request. These older requests were written for a start without a question: `G35`, `E05`, `E17`, `ST04`, `ST07`, `ST12`, `ST28`, `SP24`, `DS23`, `A02`. Their outcomes stay as they were written, for the runs of that time. In a run after that day a question in answer to one of them is right, and it is reported apart.

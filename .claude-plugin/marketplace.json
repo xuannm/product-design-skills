@@ -9,7 +9,7 @@
     {
       "name": "xnm-product-design",
       "source": "./plugins/process/xnm-product-design",
-      "description": "XNM Design: Skills for the whole product design process, in any industry: research, strategy, business analysis, UX and interaction design, interface and visual design, design systems, product texts, specification, handover and review, with prototypes, work in Figma and checks in a browser. Say what you need in your own words and the fitting skill is chosen. Knowledge of fintech, e-commerce, health, SaaS, privacy and legal risks is included and used only when the request calls for it.",
+      "description": "XNM Design: Skills for the whole product design process, in any industry: research, strategy, business analysis, UX and interaction design, interface and visual design, design systems, product texts, specification, handover and review, with prototypes, work in Figma and checks in a browser. Say what you need in your own words and the fitting skill is chosen. Knowledge of fintech, e-commerce, health, mobility, SaaS, privacy and legal risks is included and used only when the request calls for it.",
       "author": {
         "name": "xuannm"
       },
@@ -17,7 +17,7 @@
     }
   ],
   "metadata": {
-    "description": "AI agent skills for the end-to-end product design process: research, strategy, design, spec and review. The general skills work in any industry; industry knowledge (fintech, e-commerce, health, SaaS / B2B) and cross-cutting topics (data privacy, legal) plug in through separate plugins."
+    "description": "AI agent skills for the end-to-end product design process: research, strategy, design, spec and review. The general skills work in any industry; industry knowledge (fintech, e-commerce, health, mobility and delivery, SaaS / B2B) and cross-cutting topics (data privacy, legal) plug in through separate plugins."
   },
   "renames": {
     "xnm-analysis": "xnm-product-design",
