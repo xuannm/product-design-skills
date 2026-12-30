@@ -2,6 +2,18 @@
 
 Versions have three numbers: the last for corrections, the middle when something is added that you can call or fill in, the first when something is removed, renamed or answers differently on purpose.
 
+## Not released yet
+
+- **Form design:** a condition that decides whether somebody can finish or be accepted is now asked and checked at the start, before the long part and before a payment. Until now the skill always put the easy questions first.
+
+## 1.2.1 (2026-12-30)
+
+Corrections of the accessibility review and of the rules by Shneiderman, and four pages that their skills did not name.
+
+- **Accessibility review:** three more criteria of WCAG 2.2, 39 checks in all: instructions that rest on shape, place or sound alone (1.3.3), shortcuts of one key (2.1.4) and taking back a press (2.5.2). Audio description (1.2.5) is now named with captions.
+- **Heuristic evaluation:** the second rule by Shneiderman is the present one, usable by everybody, with shortcuts as a part of it.
+- **Pages that were easy to miss:** the skills for the foundations of a design system, search and onboarding now say when to read their pages on architecture, the configuration file, how a search behaves and features nobody uses.
+
 ## 1.2.0 (2026-12-30)
 
 From a feature idea to a prototype in the hand, deeper critique with causes, readable documents in Figma, and answers written for the person who reads them. All skills of 1.1.0 keep their names.

@@ -28,11 +28,12 @@ After saving, deleting or sending, a person sees where it stands as far as that 
 - What the form is for and what happens with each answer.
 - The fields the business asks for, and who asked for each.
 - Who fills it in, on which device, how often, and what they must fetch to answer (a card, a document, a number).
-- Existing form and its numbers, if any: completion, time, most common errors, most abandoned field.
+- Existing form and its numbers, if any: completion, time, most common errors, most abandoned field, and why entries are refused or sent back.
 
 ## Process
 1. **Question every field.** For each: who uses the answer, what happens if it is missing, can it be inferred, defaulted or asked later? Remove what has no user of the answer. Mark the rest required, or optional with the reason.
 2. **Group and order.** Group fields by topic in the order a person would say them. Easy and expected first; sensitive or effortful later, with the reason for asking next to the field.
+   **One exception goes before this order:** what decides whether the person can finish or be accepted at all, even if it is not easy to answer. Look for it in the conditions, the deadlines and the reasons for refusals: who may apply, an approval that takes time, a document that must cover an amount or a period. Ask it at the start, before the long part, an upload or a payment, and compare the answer with the rule at once. Not met: say so there, with what the person can do and by when; block only what is really excluded. Ask only what decides; the proof and other sensitive data keep their later place. What merely has to be fetched is announced at the start, not asked. No such condition: no extra question.
 3. **Choose the layout.** One column, unless practised people copy from something with two. Labels above fields. Related short fields (day, month, year) may share a row. Field width hints at answer length.
 4. **Choose the control for each field:**
    | Answer | Control |
@@ -89,12 +90,14 @@ After saving, deleting or sending, a person sees where it stands as far as that 
 | FMD-12 | Sending without an answer is not called failed, and does not invite to send again before looking |
 | FMD-13 | A value is set beforehand only where it is likely, seen and harmless when overlooked; else "Choose …" is no answer |
 | FMD-14 | Nothing is typed twice without a risk that needs it |
+| FMD-15 | A condition that would make the rest of the form useless is asked and checked before that effort and before any payment, with a way on for those who do not meet it |
 | FMD-11 | A long form saves progress, and says so |
 
 ## Weak and strong
 | | Weak | Strong |
 |---|---|---|
 | Fields | Title, middle name, fax, "How did you hear about us?" all required | Name, email, password; the survey question after sign-up, optional |
+| Order | Blood donation: name, address, place and time, then "Not possible after a recent tattoo" | The question about tattoos first; the answer gives the first possible day and offers a reminder |
 | Label | Placeholder "Email" that vanishes on typing | Label "Email" above the field; help "We send the receipt here" |
 | Phone | Rejects "+44 20 7946 0958" for containing spaces | Accepts it, stores digits |
 | Timing | "Invalid email" after the first letter | Checks on leaving the field |
@@ -108,7 +111,7 @@ After saving, deleting or sending, a person sees where it stands as far as that 
 ## Purpose and what happens with the answers
 ## Field table: field · required? · who uses it · control · input type / autocomplete · default · help text · validation · error messages
 ## Removed or deferred fields, with the reason
-## Groups and order
+## Groups and order, and what is asked first because it decides
 ## Validation timing and summary behaviour
 ## Primary action, progress and end state
 ## Open questions

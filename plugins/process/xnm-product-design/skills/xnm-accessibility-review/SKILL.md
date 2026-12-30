@@ -32,7 +32,7 @@ No industry knowledge stands here. If the request names or shows an industry or 
 5. Report every problem as a finding, then list what could not be judged because the material is missing.
 
 ## Checks
-The 36 checks cover the level A and AA criteria that a design or a rendered page can show. Criteria that need the code or assistive technology to judge are listed under "What a design review cannot settle".
+The 39 checks cover the level A and AA criteria that a design or a rendered page can show. Criteria that need the code or assistive technology to judge are listed under "What a design review cannot settle".
 Level: C blocks a task for some users, M makes it hard, m is a lesser barrier. Best practice: a problem that breaks no level A or AA criterion; name the related criterion, or write "none". WCAG criterion in brackets.
 
 ### Perceivable
@@ -42,7 +42,7 @@ Level: C blocks a task for some users, M makes it hard, m is a lesser barrier. B
 | AX-02 | Interface components, focus indicators and meaningful graphics at least 3:1 against adjacent colours (1.4.11) | M |
 | AX-03 | Information is never carried by colour alone: errors, status, links in text, charts (1.4.1) | M |
 | AX-04 | Every meaningful image, icon and chart has a text alternative specified; decorative ones are marked as such (1.1.1) | M |
-| AX-05 | Video has captions; audio has a transcript; nothing plays sound automatically without a control (1.2, 1.4.2) | M |
+| AX-05 | Video has captions, and audio description for what only the picture shows; audio has a transcript; nothing plays sound automatically without a control (1.2.1 to 1.2.5, 1.4.2) | M |
 | AX-06 | Headings, lists, tables and regions are identified so that structure does not depend on appearance (1.3.1) | M |
 | AX-07 | The reading and focus order is specified and matches the visual order (1.3.2, 2.4.3) | M |
 | AX-08 | Text can grow to 200% and the layout reflows at 320 CSS px without loss or two-way scrolling (1.4.4, 1.4.10) | M |
@@ -51,6 +51,7 @@ Level: C blocks a task for some users, M makes it hard, m is a lesser barrier. B
 | AX-29 | Text is real text, not a picture of text, except logos (1.4.5) | M |
 | AX-30 | Nothing is lost or clipped when users raise line height to 1.5, paragraph spacing to 2 times the font size, letter spacing to 0.12 and word spacing to 0.16 times the font size (1.4.12) | M |
 | AX-31 | Content that appears on hover or focus (tooltips, menus) can be dismissed, can be hovered itself, and stays until dismissed (1.4.13) | M |
+| AX-37 | Instructions do not rest on shape, colour, size, place or sound alone ("press the round button on the right"): the name of the control is there too (1.3.3) | M |
 
 ### Operable
 | Code | Check | Level |
@@ -66,6 +67,8 @@ Level: C blocks a task for some users, M makes it hard, m is a lesser barrier. B
 | AX-33 | Headings and labels describe the topic or purpose of what follows (2.4.6) | M |
 | AX-34 | The visible text of a control is contained in its accessible name, so that speech users can say what they see (2.5.3) | M |
 | AX-35 | Anything triggered by moving or shaking the device also has an on-screen control, and the motion trigger can be turned off (2.5.4) | M |
+| AX-38 | A shortcut of one letter, digit, punctuation mark or symbol can be turned off or changed to a combination with a key such as Ctrl, or works only while its component has the focus (2.1.4) | M |
+| AX-39 | A press with one pointer acts on release, so that moving away cancels it, or the action can be undone; acting on the press itself only where that is essential (2.5.2) | M |
 
 ### Understandable
 | Code | Check | Level |
@@ -92,7 +95,7 @@ Level: C blocks a task for some users, M makes it hard, m is a lesser barrier. B
 |---|---|---|
 | Contrast | "Low contrast on the form." | "Address form, hint text: #999999 on #FFFFFF = 2.8:1 at 14 px; needs 4.5:1 (AX-01)." |
 | No criterion broken | "None found", and a remark below the table | A row: "Level: Best practice · Related criterion: none · Problem: … · Fix: …" |
-| Verdict | "The page is WCAG compliant." | "29 of 36 checks passed on the design; 4 failed; 3 need the build and a screen reader." |
+| Verdict | "The page is WCAG compliant." | "32 of 39 checks passed on the design; 4 failed; 3 need the build and a screen reader." |
 | Target size | "Buttons are small." | "Close icon: tappable frame 20 × 20 px, nothing else within 24 px? No: Share is 8 px away (AX-12)." |
 | Colour alone | "Errors are red." | "An invalid field is marked only by a red border; no icon, no text (AX-03, AX-18)." |
 | Unverifiable from design | "Focus order is wrong." | "No focus order is annotated; cannot be judged from the file. To test on the build." |
@@ -137,7 +140,7 @@ List these for testing on the build: screen-reader output and announcements, rea
 ```
 # Accessibility review – <scope> – <date>
 Target: WCAG 2.2 AA · Platform · Source (Figma / URL) · Tools used
-Summary: C · M · m · Best practice · Checked <n> of 36 · Could not judge <n>
+Summary: C · M · m · Best practice · Checked <n> of 39 · Could not judge <n>
 ## Top issues by impact on users
 ## Findings
 | # | Code | WCAG | Level | Where (screen, node-id or URL) | Problem | Evidence | Proposed fix | Confidence |
