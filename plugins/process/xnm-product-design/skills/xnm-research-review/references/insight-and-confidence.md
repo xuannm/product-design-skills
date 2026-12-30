@@ -7,7 +7,7 @@ Read with `xnm-research-review`, or when insights are written for others to use.
 |---|---|---|
 | Evidence | what was said or recorded | "I type it into my own sheet first." (P2) |
 | Observation | what happened in one case | P2 keeps a second list beside the tool |
-| Finding | what happened across cases | 6 of 8 keep a second list |
+| Finding | what happened across cases | 6 of 8 participants keep a second list |
 | Interpretation | what it probably means | they do not rely on the tool to hold what they typed |
 | Insight | why it is so, for whom, in which situation, and what follows for the design | People who are interrupted often keep a second list because the tool forgets half-filled entries |
 | Need | what they have to get done, without a solution | to be able to stop in the middle and lose nothing |
@@ -65,7 +65,7 @@ Material: changes what may be concluded. Minor: worth correcting. Mention minor 
 |---|---|
 | Claim without evidence; evidence, person or figure that does not exist | material |
 | Quotation altered, shortened against its meaning, or an answer to a leading question shown without it | material when the claim rests on it |
-| Count or base wrong; mentions counted as people; the same source twice | material when the claim rests on it |
+| Count or base wrong; mentions, sessions or events counted as participants; the same source twice | material when the claim rests on it |
 | Contradicting evidence missing | material |
 | Cause without a design that can show it | material |
 | Carried over to another group, market, version | material |

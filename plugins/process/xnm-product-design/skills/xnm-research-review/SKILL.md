@@ -22,7 +22,7 @@ No industry knowledge stands here. If the request names or shows an industry or 
 ## Process
 1. **Decision first.** What will be done with this? A small change that can be undone needs less than a price, a removal, or something that can hurt somebody. If the decision is not stated, judge for the one the material suggests and name it.
 2. **Take each statement apart:** who, does or thinks what, how often, why, therefore what. Each part needs its own evidence; often the first two hold and the last three do not.
-3. **Go back to the evidence yourself.** Recount people, recalculate figures, find each quotation word for word with its question. For files, `evidence_check.py` of `xnm-qualitative-analysis` compares quotations. Do not trust the summary, the headline or the number of sources.
+3. **Go back to the evidence yourself.** Recount participants (not mentions, sessions or events), recalculate figures, find each quotation word for word with its question. For files, `evidence_check.py` of `xnm-qualitative-analysis` compares quotations. Do not trust the summary, the headline or the number of sources.
 4. **Look for what speaks against it,** and for what is not mentioned: people left out, answers taken back, the other explanation, the group nobody asked.
 5. **Go through validity,** only the kinds this statement needs, and only threats the material makes likely: `references/validity.md`.
 
@@ -40,7 +40,7 @@ No industry knowledge stands here. If the request names or shows an industry or 
 A statement that holds is left as it is. A slip of wording that changes no conclusion is offered as optional, after the yes, and does not turn the yes into a "not yet". No rewording for taste, no request for more participants out of habit, no invented motive to make a plain finding sound deeper.
 
 ## Serious faults come first
-One of these is named at the top and is never balanced by what is good elsewhere: something made up; words changed so that the meaning changes; people counted wrongly in a way that carries the claim; evidence against it kept silent; a cause claimed without a design that can show one; a result carried over to people who were not in it; a figure that recalculation does not confirm. The other checks: `references/insight-and-confidence.md`.
+One of these is named at the top and is never balanced by what is good elsewhere: something made up; words changed so that the meaning changes; participants counted wrongly in a way that carries the claim; evidence against it kept silent; a cause claimed without a design that can show one; a result carried over to people who were not in it; a figure that recalculation does not confirm. The other checks: `references/insight-and-confidence.md`.
 
 ## Rules
 | Code | Rule |
@@ -80,7 +80,7 @@ A question about one insight: verdict, reason, a better wording, one check; unde
 | Verdict | "Fairly reliable, 70%." | "Moderate: seen in the test and in the data, on phones only; nobody over 60 was in either." |
 | Recommendation in disguise | Accepted: "Users need a dashboard." | "That is a solution. The notes show: they add up three lists by hand every Friday." |
 | Cause | "The new page raised sales." | "Sales rose in the week of the new page, which was also the week of the discount. The page is one explanation." |
-| It holds | Four cautious remarks | "Yes, this holds: 9 of 10 stopped at the same field, and the recordings show it. Go ahead." |
+| It holds | Four cautious remarks | "Yes, this holds: 9 of 10 participants stopped at the same field, and the recordings show it. Go ahead." |
 
 ## Output
 ```

@@ -37,7 +37,7 @@ A sentence that holds two statements ("half give up because it is long") is take
 |---|---|---|
 | Too few to see it | "no difference" from a small sample | the interval; "not shown" instead of "equal" |
 | Searched until found | one of many segments or measures is reported, or the test was stopped when it looked good | what was fixed beforehand; all comparisons shown |
-| Rows that are not separate | visits or tasks counted as people | the right unit |
+| Rows that are not separate | sessions, visits, attempts or mentions counted as participants | participants as the unit; events only with the number of participants behind them, or "number of people unknown" |
 | Noisy measure or uneven sessions | different moderators, prompts, tracking gaps | the same procedure; how much is missing |
 | Real but tiny | "significant" with no size | the size, against what would change the decision |
 
@@ -115,7 +115,7 @@ Within the table of statements, in plain words: "holds for those who finished; n
 
 Leave out columns in which nothing arises.
 
-**Example** (invented). "The new form made ordering easier: the score rose from 62 to 74, so we roll it out in all countries." Known: 40 customers in one country, everybody saw the old form first.
+**Example** (invented). "The new form made ordering easier: the score rose from 62 to 74, so we roll it out in all countries." Known: 40 participants, all customers in one country; everybody saw the old form first.
 
 | Statement | Measure | Number | Cause | Carrying over | Real use | What limits it |
 |---|---|---|---|---|---|---|

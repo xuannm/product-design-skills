@@ -25,7 +25,7 @@ No industry knowledge stands here. If the request names or shows an industry or 
 ## Process
 1. **Decision first.** What will be done with this? A small change that can be undone needs less than a price, a removal, or something that can hurt somebody. If the decision is not stated, judge for the one the material suggests and name it.
 2. **Take each statement apart:** who, does or thinks what, how often, why, therefore what. Each part needs its own evidence; often the first two hold and the last three do not.
-3. **Go back to the evidence yourself.** Recount people, recalculate figures, find each quotation word for word with its question. For files, `evidence_check.py` of `xnm-qualitative-analysis` compares quotations. Do not trust the summary, the headline or the number of sources.
+3. **Go back to the evidence yourself.** Recount participants (not mentions, sessions or events), recalculate figures, find each quotation word for word with its question. For files, `evidence_check.py` of `xnm-qualitative-analysis` compares quotations. Do not trust the summary, the headline or the number of sources.
 4. **Look for what speaks against it,** and for what is not mentioned: people left out, answers taken back, the other explanation, the group nobody asked.
 5. **Go through validity,** only the kinds this statement needs, and only threats the material makes likely: `references/validity.md`.
 
@@ -43,7 +43,7 @@ No industry knowledge stands here. If the request names or shows an industry or 
 A statement that holds is left as it is. A slip of wording that changes no conclusion is offered as optional, after the yes, and does not turn the yes into a "not yet". No rewording for taste, no request for more participants out of habit, no invented motive to make a plain finding sound deeper.
 
 ## Serious faults come first
-One of these is named at the top and is never balanced by what is good elsewhere: something made up; words changed so that the meaning changes; people counted wrongly in a way that carries the claim; evidence against it kept silent; a cause claimed without a design that can show one; a result carried over to people who were not in it; a figure that recalculation does not confirm. The other checks: `references/insight-and-confidence.md`.
+One of these is named at the top and is never balanced by what is good elsewhere: something made up; words changed so that the meaning changes; participants counted wrongly in a way that carries the claim; evidence against it kept silent; a cause claimed without a design that can show one; a result carried over to people who were not in it; a figure that recalculation does not confirm. The other checks: `references/insight-and-confidence.md`.
 
 ## Rules
 | Code | Rule |
@@ -83,7 +83,7 @@ A question about one insight: verdict, reason, a better wording, one check; unde
 | Verdict | "Fairly reliable, 70%." | "Moderate: seen in the test and in the data, on phones only; nobody over 60 was in either." |
 | Recommendation in disguise | Accepted: "Users need a dashboard." | "That is a solution. The notes show: they add up three lists by hand every Friday." |
 | Cause | "The new page raised sales." | "Sales rose in the week of the new page, which was also the week of the discount. The page is one explanation." |
-| It holds | Four cautious remarks | "Yes, this holds: 9 of 10 stopped at the same field, and the recordings show it. Go ahead." |
+| It holds | Four cautious remarks | "Yes, this holds: 9 of 10 participants stopped at the same field, and the recordings show it. Go ahead." |
 
 ## Output
 ```
@@ -111,7 +111,7 @@ Read with `xnm-research-review`, or when insights are written for others to use.
 |---|---|---|
 | Evidence | what was said or recorded | "I type it into my own sheet first." (P2) |
 | Observation | what happened in one case | P2 keeps a second list beside the tool |
-| Finding | what happened across cases | 6 of 8 keep a second list |
+| Finding | what happened across cases | 6 of 8 participants keep a second list |
 | Interpretation | what it probably means | they do not rely on the tool to hold what they typed |
 | Insight | why it is so, for whom, in which situation, and what follows for the design | People who are interrupted often keep a second list because the tool forgets half-filled entries |
 | Need | what they have to get done, without a solution | to be able to stop in the middle and lose nothing |
@@ -169,7 +169,7 @@ Material: changes what may be concluded. Minor: worth correcting. Mention minor 
 |---|---|
 | Claim without evidence; evidence, person or figure that does not exist | material |
 | Quotation altered, shortened against its meaning, or an answer to a leading question shown without it | material when the claim rests on it |
-| Count or base wrong; mentions counted as people; the same source twice | material when the claim rests on it |
+| Count or base wrong; mentions, sessions or events counted as participants; the same source twice | material when the claim rests on it |
 | Contradicting evidence missing | material |
 | Cause without a design that can show it | material |
 | Carried over to another group, market, version | material |
@@ -269,7 +269,7 @@ A sentence that holds two statements ("half give up because it is long") is take
 |---|---|---|
 | Too few to see it | "no difference" from a small sample | the interval; "not shown" instead of "equal" |
 | Searched until found | one of many segments or measures is reported, or the test was stopped when it looked good | what was fixed beforehand; all comparisons shown |
-| Rows that are not separate | visits or tasks counted as people | the right unit |
+| Rows that are not separate | sessions, visits, attempts or mentions counted as participants | participants as the unit; events only with the number of participants behind them, or "number of people unknown" |
 | Noisy measure or uneven sessions | different moderators, prompts, tracking gaps | the same procedure; how much is missing |
 | Real but tiny | "significant" with no size | the size, against what would change the decision |
 
@@ -347,7 +347,7 @@ Within the table of statements, in plain words: "holds for those who finished; n
 
 Leave out columns in which nothing arises.
 
-**Example** (invented). "The new form made ordering easier: the score rose from 62 to 74, so we roll it out in all countries." Known: 40 customers in one country, everybody saw the old form first.
+**Example** (invented). "The new form made ordering easier: the score rose from 62 to 74, so we roll it out in all countries." Known: 40 participants, all customers in one country; everybody saw the old form first.
 
 | Statement | Measure | Number | Cause | Carrying over | Real use | What limits it |
 |---|---|---|---|---|---|---|
