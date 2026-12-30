@@ -22,7 +22,7 @@ One finding, in this order: **what is seen** (place, picture) → **what it give
 - **Taste is not a fault.** "Old-fashioned" is an opinion and is called one, with what it might do to this brand.
 - **A strength for whom?** The same dense table is a strength for somebody who works in it all day and a weakness for a first visit. Write both.
 - Nothing wrong found: say that it is good. A benchmark is not asked for a fault per product.
-- User reviews show what annoyed those who wrote, not how many are annoyed.
+- User reviews show what annoyed those who wrote, not how many are annoyed. Reading them: `public-feedback.md`.
 
 Common trade-offs, to look for the other half: simple – able to do much; quiet – found at once; fast – safe from mistakes; dense – readable; adaptable – the same everywhere; automatic – in one's own hands; expressive – clear; sells more – trusted; familiar – new; quick for experts – easy to learn; one for all – fitting each market.
 

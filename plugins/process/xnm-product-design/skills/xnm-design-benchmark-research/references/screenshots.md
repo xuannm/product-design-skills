@@ -20,13 +20,17 @@ In the opening message, say which tools are missing and which kind of image the 
 - Open the real page and capture at two widths: desktop (about 1440) and mobile (about 390).
 - Walk the feature's flow and capture each main step: entry point, main screen, and error or empty state where reachable.
 - Cookie banner: reject non-essential cookies, then capture.
-- Capture public pages only. Do not sign in, create accounts, or get past CAPTCHAs or paywalls.
+- Capture public pages only. Do not create accounts or get past CAPTCHAs or paywalls. Signed-in pages only when the user signs in themselves and the terms allow it: conditions in `public-feedback.md`.
 
 **Mobile app**
 
 - Mobbin first: search by app name plus screen or flow; download the high-resolution image, not the preview.
-- Add images from the App Store / Google Play page and the brand's help pages.
+- Add images from the App Store / Google Play page (who opens it: `public-feedback.md`) and the brand's help pages.
 - Apps cannot be installed and run, so deep states (errors, signed-in screens) are usually available only where Mobbin or a help page already shows them.
+
+**Video and social networks** (YouTube, Facebook, TikTok and others)
+
+- These networks forbid automated access: give the user a list of links and times, and work from the pictures or the screen recording they hand over. Source by source: `public-feedback.md`.
 
 A platform that an industry pack adds has its own collection notes in that pack.
 
