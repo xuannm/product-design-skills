@@ -35,6 +35,8 @@ Three things make a request clear. None of them is a duty.
 | know whether a screen works | "Would a new customer understand this page? Two screenshots attached." |
 | get to the cause | "We have repaired this booking page three times and people still get lost. What is behind it?" |
 | have the idea itself questioned | "Before we polish it: is one long page the right answer here? Argue for it first, then against." |
+| make it simpler | "Seven steps to report a broken lamp. Which ones can go, and what do we lose?" |
+| get a hard, fair review | "Expert review, please: only what you can show me, and what to do first for the least work." |
 | find gaps before others do | "Which situations did I forget in this sign-in flow?" |
 | hear what people said | "Eleven support chats are in this file. Which three complaints come up most?" |
 | check a conclusion | "Sales says everybody wants this. Is that shown anywhere in these notes?" |
@@ -49,6 +51,7 @@ The same in Vietnamese:
 
 - **Vietnamese:** "Trang này khách mới vào có hiểu không? Mình gửi kèm hai ảnh chụp."
 - **Vietnamese:** "Trang đặt lịch này sửa ba lần rồi mà khách vẫn rối, gốc của vấn đề nằm ở đâu?"
+- **Vietnamese:** "Giải pháp này có đúng mục tiêu kinh doanh không, bước nào bỏ được, còn cách nào khác không?"
 - **Vietnamese:** "Luồng đăng nhập này mình còn quên trường hợp nào?"
 - **Vietnamese:** "Trong file là mười một đoạn chat hỗ trợ. Khách phàn nàn điều gì nhiều nhất?"
 - **Vietnamese:** "Câu thông báo này nghe đáng sợ quá, viết lại nhẹ nhàng hơn, một câu thôi."
