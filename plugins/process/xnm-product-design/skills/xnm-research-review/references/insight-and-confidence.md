@@ -54,6 +54,8 @@ Think through what applies; write only what decides.
 | **Hypothesis** | Fits what is known, nobody has looked |
 | **Insufficient** | Cannot be told from this, in either direction |
 
+The level is never higher than the weakest kind of validity the statement needs (`validity.md`).
+
 One careful test can be strong for "this can go wrong here" and weak for "how often". The level belongs to a statement, not to a study. Low confidence with great harm is a reason to look at once, not to wait.
 
 ## Checks

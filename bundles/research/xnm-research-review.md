@@ -1,6 +1,6 @@
 # xnm-research-review
 
-> Check whether research conclusions hold and are enough to decide on: insights, findings, a report or your own reading, against the evidence. Use for questions such as is this insight reliable, challenge my conclusions, what am I assuming, can we decide on this data, or for a second reading by a separate session. Not for analysing raw notes (use xnm-qualitative-analysis), joining several sources (use xnm-research-synthesis), checking a plan or a guide before the study (use xnm-discovery-plan), a calculation alone (use xnm-ux-statistics) or a design (use xnm-review-orchestrator).
+> Check whether research conclusions hold and are enough to decide on: insights, findings, a report or your own reading, against the evidence. Use for questions such as is this insight reliable, challenge my conclusions, what am I assuming, how valid is this result, can we decide on this data, or for a second reading by a separate session. Not for analysing raw notes (use xnm-qualitative-analysis), joining several sources (use xnm-research-synthesis), checking a plan or a guide before the study (use xnm-discovery-plan), a calculation alone (use xnm-ux-statistics) or a design (use xnm-review-orchestrator).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -27,8 +27,18 @@ No industry knowledge stands here. If the request names or shows an industry or 
 2. **Take each statement apart:** who, does or thinks what, how often, why, therefore what. Each part needs its own evidence; often the first two hold and the last three do not.
 3. **Go back to the evidence yourself.** Recount people, recalculate figures, find each quotation word for word with its question. For files, `evidence_check.py` of `xnm-qualitative-analysis` compares quotations. Do not trust the summary, the headline or the number of sources.
 4. **Look for what speaks against it,** and for what is not mentioned: people left out, answers taken back, the other explanation, the group nobody asked.
-5. **Judge** each statement: holds · holds, but only for … · reword · not shown · wrong. Give the reason in one line and the wording that the evidence does carry.
-6. **Say what it is ready for** (below), and the smallest thing that would change this.
+5. **Go through validity,** only the kinds this statement needs, and only threats the material makes likely: `references/validity.md`.
+
+   | Kind | Question | Needed for |
+   |---|---|---|
+   | **Measure** | Does what was recorded stand for what is claimed? | every statement |
+   | **Number** | Is the pattern really there, and how large? | how many, differences, causes |
+   | **Cause** | Could something else have brought it about? | "because", "led to", "thanks to" |
+   | **Carrying over** | Does it hold for the people, places, versions and times of the decision? | how many, differences, forecasts, every wider use |
+   | **Real use** | Would they have done the same without us? | behaviour, problems, forecasts |
+   | **Meaning** | Is the reading of their words credible, and can it be followed back? | why, needs, themes |
+6. **Judge** each statement: holds · holds, but only for … · reword · not shown · wrong. Give the reason in one line and the wording that the evidence does carry.
+7. **Say what it is ready for** (below), and the smallest thing that would change this.
 
 A statement that holds is left as it is. A slip of wording that changes no conclusion is offered as optional, after the yes, and does not turn the yes into a "not yet". No rewording for taste, no request for more participants out of habit, no invented motive to make a plain finding sound deeper.
 
@@ -48,6 +58,8 @@ One of these is named at the top and is never balanced by what is good elsewhere
 | RVW-08 | A review in the same conversation is a second reading, not an independent one, and says so |
 | RVW-09 | Disagreement that the evidence does not settle is reported with both sides |
 | RVW-10 | What holds is said to hold, as plainly as what does not |
+| RVW-11 | Validity is judged for a statement and its use, never for a study as a whole. The weakest kind that the statement needs limits how sure it can be; strength in another kind does not make up for it |
+| RVW-12 | A threat counts when the material shows how it worked here and which way it pushed. One that is only possible is a question or is left out |
 
 ## Ready for what?
 | Outcome | Means |
@@ -79,6 +91,7 @@ A question about one insight: verdict, reason, a better wording, one check; unde
 ## Ready for <decision>: <outcome>, because …
 ## Serious faults
 ## Statement by statement | # | Statement | Verdict | Why (evidence) | Wording that holds |
+## Validity (only if asked for, or for a full report) | Statement | one column for each kind that arises | What limits it |
 ## What speaks against it, and other explanations
 ## What is assumed
 ## What would change the outcome
@@ -145,6 +158,8 @@ Think through what applies; write only what decides.
 | **Hypothesis** | Fits what is known, nobody has looked |
 | **Insufficient** | Cannot be told from this, in either direction |
 
+The level is never higher than the weakest kind of validity the statement needs (`validity.md`).
+
 One careful test can be strong for "this can go wrong here" and weak for "how often". The level belongs to a statement, not to a study. Low confidence with great harm is a reason to look at once, not to wait.
 
 ## Checks
@@ -186,7 +201,7 @@ Say beforehand what it costs in time if it is more than one extra session, and a
 |---|---|---|
 | **A Analyst** | sources, question | findings with evidence |
 | **B Second reader** | sources, question, nothing from A: no findings, themes, hopes or hints | findings of its own, with evidence |
-| **C Challenger** | sources, the joined findings | the strongest case against each: other explanation, missing people, passage that contradicts |
+| **C Challenger** | sources, the joined findings | the strongest case against each: other explanation, missing people, passage that contradicts, the weakest kind of validity (`validity.md`) |
 | **D Evidence check** | sources, list of claims and quotations | per claim: stands there, stands there differently, not found. A script does the letters |
 | **E Joiner** | all results, sources | the answer, with open disagreement |
 
@@ -210,6 +225,137 @@ Read again in this order: put the conclusions aside; go through the sources from
 
 | Point | First reading | Second reading | At the source | Result |
 |---|---|---|---|---|
+
+---
+
+## File: `references/validity.md`
+
+# Validity, one kind after another
+
+Read with `xnm-research-review` for a report, a decision with consequences, a cause, a comparison, a score, or when somebody asks how valid a result is. For one plain finding, run through it in your head and write only what decides.
+
+**Validity belongs to a statement, not to a study or a method.** The same test can carry "this can go wrong here" and not "this is why sales fell". So never "the study is valid": say which statement, for whom, for which decision.
+
+## 1. What kind of statement is it?
+It decides which kinds are looked at. The others do not arise; a study that wants to understand is not blamed for having no control group.
+
+| The statement says | Look at |
+|---|---|
+| **It happens:** this problem, need or behaviour exists | V1, V5; for what people said or meant also "Meaning" |
+| **How many, how often** | V1, V2, V4 |
+| **A differs from B; it went up** | V1, V2, V4; V3 as soon as a reason is given |
+| **This caused that** | V1, V2, V3; V4 and V5 for use elsewhere |
+| **A score of something unseen:** satisfaction, trust, effort, ease | V1 first and hardest, then as "how many" |
+| **Why, what it means to them** | Meaning, V1, V5 |
+| **They will do it** | V1 (does this sign foretell it?), V4, V5 |
+
+A sentence that holds two statements ("half give up because it is long") is taken apart first.
+
+## 2. The kinds
+**V1 Measure: does what was recorded stand for what the statement says?** (construct validity)
+
+| Threat | Looks like | What answers it |
+|---|---|---|
+| The idea is not defined | "engagement", "trust", "easy" with no meaning given | the definition, and the wording that uses the measure's own name |
+| A stand-in | time on page read as interest; clicks as success; "would use" as use | a second measure of another kind; the later behaviour itself |
+| Only one task, one item, one method | ease shown by one question after one task | another task, item or method that agrees |
+| The sign mixes two things | a long visit: absorbed or lost? | what separates the two, such as a recording or whether the goal was reached |
+| Reaction to being studied | politeness to the maker, watched behaviour, guessing what is wanted, the charm of the new | neutral person, logs, a look some weeks later |
+| Home-made scale | "UX score 8.2" | an established questionnaire, unaltered; or report the single items |
+
+**V2 Number: is the pattern really there, and how large?** (statistical conclusion validity)
+
+| Threat | Looks like | What answers it |
+|---|---|---|
+| Too few to see it | "no difference" from a small sample | the interval; "not shown" instead of "equal" |
+| Searched until found | one of many segments or measures is reported, or the test was stopped when it looked good | what was fixed beforehand; all comparisons shown |
+| Rows that are not separate | visits or tasks counted as people | the right unit |
+| Noisy measure or uneven sessions | different moderators, prompts, tracking gaps | the same procedure; how much is missing |
+| Real but tiny | "significant" with no size | the size, against what would change the decision |
+
+Calculations: `xnm-ux-statistics`.
+
+**V3 Cause: did this bring it about, and not something else?** (internal validity)
+
+| Threat | Looks like | What answers it |
+|---|---|---|
+| Order in time | heavy users rate it higher: which came first? | the sequence |
+| Different people | those who chose the new version were keener already | assignment by chance; the same people before and after |
+| Something else happened | a campaign, season, price, failure in the same weeks | a group without the change in the same period |
+| It would have changed anyway | people learn; a very bad week is followed by a normal one | a longer series before the change |
+| Who dropped out | only those who finished are compared | count from the start, for each group |
+| Practice and order | version B always second | order changed between people |
+| Measuring changed | new event definition, new wording | the same measure on both sides |
+
+**V4 Carrying over: does it hold for the people, places, versions and times of the decision?** (external validity)
+
+| Threat | Looks like | What answers it |
+|---|---|---|
+| Other people | customers for non-customers, experts for beginners, one country for all | somebody from the missing group; or the limit in the sentence |
+| Other version of the thing | a prototype, an early release, another price | what changed, and whether it touches the finding |
+| Other place, device or market | desktop for phone | one check there |
+| Other outcome | easier to use, therefore bought more | that outcome itself |
+| Other time | before a rule, a season or a competitor changed things | the date, and what has happened since |
+
+A few people chosen for their differences can show that something exists, and a mechanism may hold elsewhere. How common it is, they do not show.
+
+**V5 Real use: did people behave as they would without us?** (ecological validity)
+Compare five things with real life: **person** (own goal, own data, own money), **task** (theirs or given; told where to look?), **surroundings** (noise, hurry, interruption, other people), **thing** (device, connection, speed, real content), **help** (a moderator who waits, prompts or explains). Name only the difference that could change this statement. Nearer to life is not always better: a rough prototype at a desk is often enough to find a problem, and seldom enough for how long it takes, how often it happens or whether people will come back.
+
+**Meaning: is this reading of people's words to be trusted?** (for qualitative material, in place of V2 and V3; trustworthiness after Lincoln and Guba)
+
+| Ask | Looks sound | Looks weak |
+|---|---|---|
+| **Credible:** would they recognise themselves? | several passages for each person, a second source, cases that do not fit are discussed; participants were shown the reading | one quotation for each theme; the question suggested the answer |
+| **Transferable:** can a reader judge whether it fits elsewhere? | who, where, when and under which conditions is described | "users" |
+| **Dependable:** can the way from notes to theme be followed? | guide, changes to it and coding steps are kept | themes appear from nowhere |
+| **Confirmable:** does it come from the material, not from hope? | evidence IDs; the researchers say what they expected and their part in the product | the maker interviewed, read and concluded alone |
+
+That participants agree with a reading supports it and does not prove it. Do not ask such work for significance, a random sample or a percentage.
+
+## 3. Is the threat a real one here?
+A threat that can be imagined is no finding: every study has all of them. Three questions, and it is reported only if the first two are answered with something from the material:
+1. **How** would it have worked here, step by step?
+2. **What shows it,** or makes it likely? If the material is silent, it is a question to the author, not a fault.
+3. **Which way does it push?** Towards the claim: the claim loses. Against it: the claim holds in spite of it and may even be stronger (people were helped, and still failed). Unknown: say so.
+
+One cause of doubt is reported once, under the kind where it does most harm to the statement.
+
+## 4. The state of each kind
+| State | Means | What follows |
+|---|---|---|
+| **Holds** | the likely threats are answered by the design or the data | nothing to add |
+| **Limited** | holds within a border that can be named | the border goes into the sentence |
+| **Broken** | a real threat could by itself produce this result | not shown, or wrong; if the decision rests on it, a serious fault |
+| **Cannot be judged** | the material does not say | name the one thing to ask for |
+| **Does not arise** | this kind of statement does not need it | not mentioned |
+
+**The weakest kind that the statement needs sets the limit** for how sure it can be. A large sample does not repair a wrong measure, and a clean experiment does not carry its result to other people. No points, no sum, no average.
+
+- V1 broken: stop there. The other kinds would judge a statement about something else.
+- V3 broken, V1 and V2 hold: drop the "because", keep the difference.
+- V4 or V5 limited: keep the statement, name the group or situation; ready with limits.
+- Cannot be judged, and it could turn the decision: find out more first. Could not turn it: say it in half a line and go on.
+
+Strict control and closeness to life pull against each other. Do not ask one study for both: ask which one this decision needs more, and whether a second source covers the other.
+
+## 5. How to show it
+Within the table of statements, in plain words: "holds for those who finished; nobody who gave up was asked". The names of the kinds are for you, unless the reader uses them. For a full report or when validity was asked for, one row for each statement that matters:
+
+| Statement | Measure | Number | Cause | Carrying over | Real use | Meaning | What limits it |
+|---|---|---|---|---|---|---|---|
+
+Leave out columns in which nothing arises.
+
+**Example** (invented). "The new form made ordering easier: the score rose from 62 to 74, so we roll it out in all countries." Known: 40 customers in one country, everybody saw the old form first.
+
+| Statement | Measure | Number | Cause | Carrying over | Real use | What limits it |
+|---|---|---|---|---|---|---|
+| The new form is easier, because of the redesign, everywhere | holds: known questionnaire, unaltered | cannot be judged: no interval | broken: old form always first, practice pushes towards the claim | broken: one country for all | limited: invented orders | order of the forms |
+
+Wording that holds: "In one country, 40 customers rated the new form higher after having used the old one. Whether the form or the practice did it is open." Outcome: find out more first. Smallest check: the same test with half the people starting with the new form. The other countries come after that, beginning with the one whose addresses or payment differ most.
+
+**Sources:** V1 to V4 and most of their threats: William R. Shadish, Thomas D. Cook and Donald T. Campbell, "Experimental and Quasi-Experimental Designs for Generalized Causal Inference" (2002), here put into the words of product research, read through later articles that cite it: Matthay and Glymour, "A Graphical Catalog of Threats to Validity", Epidemiology (2020), and Petursdottir and Carr, Behavior Analysis in Practice (2018). Threats in UX studies: Raluca Budiu, "Internal vs. External Validity", Nielsen Norman Group (2021). Measures and scales: Jeff Sauro, "Assessing the Validity of Your Research", MeasuringU (2014). Real use: Marcilly and others, "Usability Evaluation Ecological Validity: Is More Always Better?", Healthcare (2024); it studied one device with 30 people. Meaning: the criteria of Lincoln and Guba as described by Korstjens and Moser, European Journal of General Practice (2017). The choice by kind of statement, the states, the rule of the weakest kind and the five things of real use are our own arrangement.
 
 ---
 

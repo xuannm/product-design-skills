@@ -16,7 +16,7 @@ Say beforehand what it costs in time if it is more than one extra session, and a
 |---|---|---|
 | **A Analyst** | sources, question | findings with evidence |
 | **B Second reader** | sources, question, nothing from A: no findings, themes, hopes or hints | findings of its own, with evidence |
-| **C Challenger** | sources, the joined findings | the strongest case against each: other explanation, missing people, passage that contradicts |
+| **C Challenger** | sources, the joined findings | the strongest case against each: other explanation, missing people, passage that contradicts, the weakest kind of validity (`validity.md`) |
 | **D Evidence check** | sources, list of claims and quotations | per claim: stands there, stands there differently, not found. A script does the letters |
 | **E Joiner** | all results, sources | the answer, with open disagreement |
 

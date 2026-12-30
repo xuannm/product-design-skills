@@ -1,6 +1,6 @@
 ---
 name: xnm-research-review
-description: "Check whether research conclusions hold and are enough to decide on: insights, findings, a report or your own reading, against the evidence. Use for questions such as is this insight reliable, challenge my conclusions, what am I assuming, can we decide on this data, or for a second reading by a separate session. Not for analysing raw notes (use xnm-qualitative-analysis), joining several sources (use xnm-research-synthesis), checking a plan or a guide before the study (use xnm-discovery-plan), a calculation alone (use xnm-ux-statistics) or a design (use xnm-review-orchestrator)."
+description: "Check whether research conclusions hold and are enough to decide on: insights, findings, a report or your own reading, against the evidence. Use for questions such as is this insight reliable, challenge my conclusions, what am I assuming, how valid is this result, can we decide on this data, or for a second reading by a separate session. Not for analysing raw notes (use xnm-qualitative-analysis), joining several sources (use xnm-research-synthesis), checking a plan or a guide before the study (use xnm-discovery-plan), a calculation alone (use xnm-ux-statistics) or a design (use xnm-review-orchestrator)."
 ---
 
 # Research Review
@@ -24,8 +24,18 @@ No industry knowledge stands here. If the request names or shows an industry or 
 2. **Take each statement apart:** who, does or thinks what, how often, why, therefore what. Each part needs its own evidence; often the first two hold and the last three do not.
 3. **Go back to the evidence yourself.** Recount people, recalculate figures, find each quotation word for word with its question. For files, `evidence_check.py` of `xnm-qualitative-analysis` compares quotations. Do not trust the summary, the headline or the number of sources.
 4. **Look for what speaks against it,** and for what is not mentioned: people left out, answers taken back, the other explanation, the group nobody asked.
-5. **Judge** each statement: holds · holds, but only for … · reword · not shown · wrong. Give the reason in one line and the wording that the evidence does carry.
-6. **Say what it is ready for** (below), and the smallest thing that would change this.
+5. **Go through validity,** only the kinds this statement needs, and only threats the material makes likely: `references/validity.md`.
+
+   | Kind | Question | Needed for |
+   |---|---|---|
+   | **Measure** | Does what was recorded stand for what is claimed? | every statement |
+   | **Number** | Is the pattern really there, and how large? | how many, differences, causes |
+   | **Cause** | Could something else have brought it about? | "because", "led to", "thanks to" |
+   | **Carrying over** | Does it hold for the people, places, versions and times of the decision? | how many, differences, forecasts, every wider use |
+   | **Real use** | Would they have done the same without us? | behaviour, problems, forecasts |
+   | **Meaning** | Is the reading of their words credible, and can it be followed back? | why, needs, themes |
+6. **Judge** each statement: holds · holds, but only for … · reword · not shown · wrong. Give the reason in one line and the wording that the evidence does carry.
+7. **Say what it is ready for** (below), and the smallest thing that would change this.
 
 A statement that holds is left as it is. A slip of wording that changes no conclusion is offered as optional, after the yes, and does not turn the yes into a "not yet". No rewording for taste, no request for more participants out of habit, no invented motive to make a plain finding sound deeper.
 
@@ -45,6 +55,8 @@ One of these is named at the top and is never balanced by what is good elsewhere
 | RVW-08 | A review in the same conversation is a second reading, not an independent one, and says so |
 | RVW-09 | Disagreement that the evidence does not settle is reported with both sides |
 | RVW-10 | What holds is said to hold, as plainly as what does not |
+| RVW-11 | Validity is judged for a statement and its use, never for a study as a whole. The weakest kind that the statement needs limits how sure it can be; strength in another kind does not make up for it |
+| RVW-12 | A threat counts when the material shows how it worked here and which way it pushed. One that is only possible is a question or is left out |
 
 ## Ready for what?
 | Outcome | Means |
@@ -76,6 +88,7 @@ A question about one insight: verdict, reason, a better wording, one check; unde
 ## Ready for <decision>: <outcome>, because …
 ## Serious faults
 ## Statement by statement | # | Statement | Verdict | Why (evidence) | Wording that holds |
+## Validity (only if asked for, or for a full report) | Statement | one column for each kind that arises | What limits it |
 ## What speaks against it, and other explanations
 ## What is assumed
 ## What would change the outcome
