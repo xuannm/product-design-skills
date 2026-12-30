@@ -1,6 +1,6 @@
 # xnm-usability-test-plan
 
-> Plan and analyse a usability test with real participants, either qualitative (find problems) or quantitative (measure against targets), or a first-click test. Use when a design, prototype or product exists to test. Not for needs with no design (use xnm-user-interviews), live variants at scale (use xnm-ab-test-plan), a category structure (use xnm-tree-testing) expert inspection (use xnm-cognitive-walkthrough-goms or xnm-heuristic-evaluation) or checking that the prototype is ready (use xnm-prototype-test-readiness).
+> Plan and analyse a usability test with real participants, qualitative (find problems), quantitative (measure against targets) or both in separate phases, or a first-click test. Use when a design, prototype or product exists to test. Not for needs with no design (use xnm-user-interviews), live variants at scale (use xnm-ab-test-plan), a category structure (use xnm-tree-testing) expert inspection (use xnm-cognitive-walkthrough-goms or xnm-heuristic-evaluation) or checking that the prototype is ready (use xnm-prototype-test-readiness).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -25,7 +25,7 @@ No industry knowledge stands here. If the request names or shows an industry or 
 - Time, and how many participants can be recruited from which user groups.
 
 ## Step 1: Choose the mode
-The two modes answer different questions and cannot share a sample size, a protocol or a report. Decide first, and say which one the plan is.
+The two modes answer different questions. Decide first which one the plan is, or whether it is a **mixed** one: both, in separate phases, each with its own number of participants, protocol and results.
 
 | | Qualitative (find and fix) | Quantitative (measure) |
 |---|---|---|
@@ -38,7 +38,20 @@ The two modes answer different questions and cannot share a sample size, a proto
 | Not allowed | Percentages, averages, pass or fail verdicts, "users prefer" | Conclusions from a handful of people; reporting a point estimate without its interval |
 | Pass criteria | None. Agree instead what counts as a blocking problem | Yes, written before the test, each with its source |
 
-If the request mixes the two ("test with five users and tell me the success rate"), explain the conflict and offer the mode that fits the decision. Five people can show that a problem exists; they cannot show how common it is.
+**Mixed** is right when the decision needs both "how well" and "why", and one phase cannot change what the other measures. The measured part decides the number of participants. Ways to do it, from the safest:
+
+| Way | How | What has to be controlled |
+|---|---|---|
+| Two groups | Some only measured, others think aloud | People and version alike in both. Nobody is in both counts |
+| Measure first, talk afterwards | All tasks silent under the quantitative protocol; then go back to single tasks with the recording or the screen | Nothing about the subject is asked before the last measured task. What people say afterwards is memory |
+| Measured tasks first, open tasks after | Fixed block, then a block with thinking aloud and probing | Only the first block is measured. The second uses other tasks or is reported as a second attempt |
+| One after the other | A qualitative round, repairs, then a measured round | New participants, a frozen version. Figures of the first round are not carried over |
+
+Not mixed: think-aloud and probing inside a task whose time, success or rating is reported as a measure. Thinking aloud made tasks about 20% longer in one series of studies and lowered ratings slightly; the effect on success differed from study to study. If it cannot be avoided, all versions compared get the same protocol, and the figures are not held against a silent benchmark. Write into the plan what could pass from one phase to the next (learning, tiredness, a hint in a question, a changed version) and how it is held off. The report keeps two parts of results, each with its own n, then one section on what they say together.
+
+Five participants with a success rate is still no mixed test: five can show that a problem exists, not how common it is. Explain that, and offer the mode that fits the decision.
+
+(Figures: MeasuringU, "10 key takeaways from the latest research on thinking aloud", 2023.)
 
 Whether an idea is understood and matters, and how to compare concepts fairly: `concept-test.md` in the references of `xnm-discovery-plan`. Getting through a prototype does not show that anybody wants it. Other methods for other questions: whether people start in the right place on a screen, a first-click test: `references/first-click.md`; whether they find it in the structure, `xnm-tree-testing`; an unmoderated remote test for scale in real conditions (quantitative mode); `xnm-ab-test-plan` for live variants.
 
@@ -56,10 +69,10 @@ A test cannot prove that a design is good; it can answer questions about it. A g
 
 ## Step 3: Plan
 ```
-# Test plan – <feature> – <date> – Mode: <qualitative | quantitative>
+# Test plan – <feature> – <date> – Mode: <qualitative | quantitative | mixed>
 1. The goal as given, the decision it must support, and the research questions that replace it (Q1, Q2 …)
 2. Scope: screens, version, what is real and what is faked in the prototype
-3. Mode and method, with the reason; environment (lab / remote / place of use)
+3. Mode and method, with the reason; mixed: the phases in order, n of each, and what keeps one from changing the other; environment (lab / remote / place of use)
 4. Participants: user groups, number per group, screening criteria, exclusions, incentive
 5. Tasks: | ID | Scenario as read to the participant | Start point | Success means | Stop rule | Research question | Linked audit finding |
 6. What is recorded
@@ -78,7 +91,7 @@ Read `references/tasks-and-moderating.md` before writing the tasks and the scrip
 One full session with someone outside the team, never skipped. It tests the test, not the design: fix tasks, prototype and timing, and leave its data out of the results.
 
 ## Step 5: Analyse and report
-Results are there: read `references/analysing.md` for the steps, the rating of severity and the report. In short: check the data and name what is missing before any result; qualitative, a list of problems with severity and "4 of 6", no percentages; quantitative, each measure with its interval from `xnm-ux-statistics`, and a task passes only when the interval clears the threshold. Tie the results to earlier audit findings, state who was not tested, and never say that a design "meets" a standard whose procedure was not followed.
+Results are there: read `references/analysing.md` for the steps, the rating of severity and the report. In short: check the data and name what is missing before any result; qualitative, a list of problems with severity and "4 of 6", no percentages; mixed, each phase by its own rules; quantitative, each measure with its interval from `xnm-ux-statistics`, and a task passes only when the interval clears the threshold. Tie the results to earlier audit findings, state who was not tested, and never say that a design "meets" a standard whose procedure was not followed.
 
 ---
 
@@ -92,7 +105,7 @@ Check the data first (missing sessions, device faults, tasks the moderator helpe
 
 ## Qualitative
 1. List every observation per participant and task; merge observations that are the same problem.
-2. For each problem: where it happens, what participants did and said, how many met it ("4 of 6"), and the likely cause.
+2. For each problem: where it happens, what participants did and said, how many participants met it ("4 of 6 participants"; attempts are counted apart), and the likely cause.
 3. Rate severity from three questions: how many met it, how badly it hurt (failed the task, lost time, mild irritation), and whether people recover once they have seen it. Use Critical / Major / Minor.
 4. Report problems in order of severity, with a recommendation each, and what worked well. No percentages and no averages.
 
@@ -100,7 +113,13 @@ Check the data first (missing sessions, device faults, tasks the moderator helpe
 1. Compute each measure per task with `xnm-ux-statistics` and its script: success rate and its confidence interval, time as a geometric mean or median with its interval, ratings as a mean with its interval.
 2. Compare with the criteria written in the plan. A task passes only when the interval, not just the point estimate, clears the threshold; otherwise the result is "not shown".
 3. Charts: success and time per task with the interval and the threshold line.
-4. Explain numbers with observations where they exist, without mixing in the qualitative sample.
+4. Explain numbers with observations where they exist, without counting the qualitative participants in.
+
+## Mixed
+1. Analyse each phase by its own rules, with its own n. A participant of the think-aloud phase is in no measured figure, and a comment made afterwards changes no measured result.
+2. Then join them for each task: the measure, the problems that may explain it, and whether they fit. "Success 61% (interval 47 to 74); 5 of 6 participants in the open phase overlooked the second step." The problem is a possible cause, not a proven one.
+3. They do not fit: say so, and look at what differed (people, order, version, protocol) before choosing one.
+4. Say what may have passed from one phase to the other after all.
 
 ## Both
 - Tie the results back to the audit findings: confirmed, not confirmed, or new; update severity.
@@ -109,11 +128,12 @@ Check the data first (missing sessions, device faults, tasks the moderator helpe
 
 ## Report
 ```
-# Usability test – <feature> – <date> – Mode: <qualitative | quantitative>
+# Usability test – <feature> – <date> – Mode: <qualitative | quantitative | mixed: phases, n of each>
 ## Decision this supports · What was tested · Who took part (groups, n)
 ## Data quality
-## Qualitative: Problems | # | Severity | Task and screen | What happened | Met by (n of N) | Quote | Recommendation |
+## Qualitative: Problems | # | Severity | Task and screen | What happened | Met by (n of N participants) | Quote | Recommendation |
 ## Quantitative: Results per task | Task | n | Success (rate, interval) | Time (estimate, interval) | Rating | Criterion | Verdict |
+## Mixed: Together | Task | Measured | Seen and said | Fits? | What follows |
 ## What worked well
 ## Limits of this study
 ## Next step (fix and retest, or measure with a larger sample)

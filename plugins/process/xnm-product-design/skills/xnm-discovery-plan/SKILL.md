@@ -1,6 +1,6 @@
 ---
 name: xnm-discovery-plan
-description: "Work out what has to be learned before deciding, and how: the problem, what is known and assumed, the research questions, the method that fits, whom to ask and what such a sample allows one to say; studies of a market, a concept or a brand. Use at the start of a project, when somebody asks which research to do, how to choose people, whether a concept is any good, or to check a research plan for bias before it runs. Not for writing one study's guide, form or tasks (use xnm-user-interviews, xnm-survey-design or xnm-usability-test-plan), judging finished conclusions (use xnm-research-review), deciding the direction (use xnm-ux-strategy), the whole project (use xnm-design-thinking-plan) or choosing a skill (use xnm)."
+description: "Work out what has to be learned before deciding, and how: the problem, what is known and assumed, the research questions, the method that fits, whom to ask and what such a sample allows one to say; studies of a market, a concept or a brand; and the set of Word and Excel files to run a study (plan, guide, invitations, consent draft, task cards, study book). Use at the start of a project, when somebody asks which research to do or wants the material prepared, how to choose people, whether a concept is any good, or to check a research plan for bias before it runs. Not for writing one study's guide, form or tasks (use xnm-user-interviews, xnm-survey-design or xnm-usability-test-plan), judging finished conclusions (use xnm-research-review), deciding the direction (use xnm-ux-strategy), the whole project (use xnm-design-thinking-plan) or choosing a skill (use xnm)."
 ---
 
 # Discovery Plan
@@ -28,6 +28,7 @@ If one of these is missing, assume the likeliest, say so in the answer and go on
 | "We want to find out why…", "which method?", "how should I study this?" | Steps 1 to 5. Usually one page |
 | "Plan the discovery" | All steps, the full template |
 | "Check this plan, these questions, this guide" | `references/plan-check.md`. What is right stays word for word; if nothing is wrong, say so |
+| "Prepare the study", "make the files", invitations, a consent form | `references/study-kit.md` and `scripts/study_kit.py`: one description, a folder of files with shared IDs |
 | "Is this concept any good?", "how do we test the idea?" | `references/concept-test.md`: a reading, a test, or both, never mixed up |
 | A market, customer groups, how a brand is seen, changes over time | `references/market-studies.md` |
 | "Whom do we ask?", "how many?", "is this representative?" | `references/choosing-people.md` |

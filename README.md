@@ -97,6 +97,7 @@ New to it? Read the [guide for designers](docs/workflows/designer-guide.md) or t
 | `/xnm-product-design:xnm-review-screen` | Reviews a screen |
 | `/xnm-product-design:xnm-find-edge-cases` | Finds missing cases and error states |
 | `/xnm-product-design:xnm-before-handover` | Checks a design before it goes to developers |
+| `/xnm-product-design:xnm-prepare-study` | Makes the Word and Excel files for a study |
 | `/xnm-product-design:xnm-learn-from-interviews` | Turns interview notes into findings |
 
 ## Skills

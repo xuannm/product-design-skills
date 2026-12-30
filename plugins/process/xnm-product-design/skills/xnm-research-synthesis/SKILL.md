@@ -21,7 +21,7 @@ No industry knowledge stands here. If the request names or shows an industry or 
 - Raw data is stronger than a report about it. With reports only, say that their analysis was taken over.
 
 ## Process
-1. **One line for each source, before any finding.** Who was in it and who could not be, when, version, what was asked or recorded, what one row counts (person, visit, event), how people came in, whether it shows what people **say** or what they **do**, and whether it was an **experiment**. Unknown stays "not stated".
+1. **One line for each source, before any finding.** Who was in it and who could not be, when, version, what was asked or recorded, what one row counts (participant, session, event), how people came in, whether it shows what people **say** or what they **do**, and whether it was an **experiment**. Unknown stays "not stated".
 2. **Which sources are one?** Two charts from one event, a report and the study it quotes, a ticket and the review of the same person, a survey sent to the people who were interviewed: one piece of evidence. Say which you treated as one.
 3. **May they be compared?** Go through population, period, version, question, definition of the measure, unit, selection, quality, conditions: `references/joining-sources.md`. A difference that decides is stated beside the finding, not in an appendix. Recalculate figures whose parts are there, on the same base.
 4. **Read each source alone** and write down what it says to the question. Raw notes go through `xnm-qualitative-analysis`, analytics through `xnm-behavior-analytics-review`, figures through `xnm-ux-statistics`.
@@ -42,7 +42,7 @@ No industry knowledge stands here. If the request names or shows an industry or 
 | SYN-07 | Only an experiment, or a design as strong, shows a cause. Two things that move together, or follow each other, do not |
 | SYN-08 | A finding from one small group stays, with its group, above all when it concerns access, exclusion, privacy, money or harm |
 | SYN-09 | No figure for confidence. In words, with the reason: how sure and why |
-| SYN-10 | Quotations and counts follow `xnm-qualitative-analysis`: verbatim, people and not mentions, original language kept |
+| SYN-10 | Quotations and counts follow `xnm-qualitative-analysis`: verbatim, original language kept, and its four units: participant, source, session, event. "Three sources" says nothing about how many participants, and the reverse |
 
 ## How much to show
 | Asked | Give |

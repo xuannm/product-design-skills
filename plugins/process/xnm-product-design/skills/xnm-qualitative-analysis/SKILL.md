@@ -1,6 +1,6 @@
 ---
 name: xnm-qualitative-analysis
-description: "Turn raw qualitative data (interview notes, transcripts, diary entries, observations, open answers, tickets) into themes and findings that lead back to the evidence. Use after data collection: to find patterns or pain points, to code or group observations, to make a code book, or to find the evidence behind one statement. Not for collecting the data (use xnm-user-interviews or xnm-diary-study), numbers (use xnm-ux-statistics), joining several studies or notes with numbers (use xnm-research-synthesis), judging whether finished conclusions hold (use xnm-research-review) or shaping findings for an audience (use xnm-findings-presentation)."
+description: "Turn raw qualitative data (interview notes, transcripts, diary entries, observations, open answers, tickets) into themes and findings that lead back to the evidence. Use after data collection: to prepare a transcript (speakers, times, codes instead of names), to find patterns or pain points, to code or group observations, to make a code book, or to find the evidence behind one statement. Not for collecting the data (use xnm-user-interviews or xnm-diary-study), numbers (use xnm-ux-statistics), joining several studies or notes with numbers (use xnm-research-synthesis), judging whether finished conclusions hold (use xnm-research-review) or shaping findings for an audience (use xnm-findings-presentation)."
 ---
 
 # Qualitative Analysis
@@ -23,6 +23,8 @@ No industry knowledge stands here. If the request names or shows an industry or 
 ## Process
 Do steps 1 to 4 for yourself. Show them only when somebody asked for a code book, a matrix or a report to work from.
 
+Raw transcripts with names, or recordings: `references/transcripts.md` first, **before a raw file is opened**.
+
 1. **Who and what is this?** For each source: who is speaking, do they belong to the group in question, do they tell their own experience or what they heard, when, which version, and how did they get in (friends of the team, volunteers, people who complained)? Set apart whoever is outside the group. One person in two sources is one person; the same complaint copied into three tickets is one piece of evidence.
 2. **Read each source to the end** before grouping. People correct themselves late. Note for each:
    - what they **did** last time against what they say they do or would do;
@@ -31,15 +33,15 @@ Do steps 1 to 4 for yourself. Show them only when somebody asked for a code book
    - what **weighs most for this person**, by what they say or what it cost them (nights, money, giving up), also if few share it;
    - **conditions**: place, device, network, money, body, language, other people. One mention is enough to break a solution.
 3. **Code and group.** Short labels for what is said, then groups that belong together by meaning, not by shared words. Which kind of coding fits, the code book and how it is revised: `references/coding.md`. If a wrong reading would be costly or the result will be disputed, a second person reads part of it alone and the differences are talked through: `references/two-readers.md`. A theme is one idea that several passages share. It is a statement, not a topic and not one of the interview questions turned into a heading: "what people said about delivery" is a drawer, not a theme. Two ideas in one drawer are two themes.
-4. **Turn against your own themes.** For each: who says the opposite, who is silent on it, what else would explain it, what does not fit anywhere. Look whether the first or the longest interviews carry most of them, and read the others once more for what does not fit. Recount every "n of N" name by name. Recalculate every number in the material that carries a claim.
+4. **Turn against your own themes.** For each: who says the opposite, who is silent on it, what else would explain it, what does not fit anywhere. Look whether the first or the longest interviews carry most of them, and read the others once more for what does not fit. Recount every "n of N participants" code by code. Recalculate every number in the material that carries a claim.
 5. **Write** the answer. For each theme: the statement, who supports it by ID, one or two quotations, what speaks against it, what it means for the design. Say beside the most frequent theme which one weighs most for those it hits, with their names. Then what one or two people said that matters all the same, then what the material cannot answer.
 6. **Check before sending.** Each quotation stands word for word in the source; each person named behind a claim said exactly this and not something near it; nobody from step 1 slipped back into a count; the conditions of step 2 are in the answer where they touch a recommendation. Then back from the sources, person by person: what weighed most for them, what they took back, what their own record contradicts. It is in the answer, in half a line if need be, or left out on purpose because it changes nothing. For files, `python scripts/evidence_check.py answer.md --sources <folder>` finds quotations that stand nowhere and people that do not exist.
 
 ## Rules
 | Code | Rule |
 |---|---|
-| QA-01 | Every theme is traceable to rows of data; a theme with one source is labelled as a single observation |
-| QA-02 | Counts are given as "n of N sources", never as percentages of a small sample. People are counted, not mentions |
+| QA-01 | Every theme is traceable to rows of data. A theme that one participant carries is labelled as a single observation, however many sessions or sources it appears in |
+| QA-02 | Support is counted in **participants**: "5 of 8 participants", with their codes, never as a percentage of a small sample. Sources, sessions and events are other units with other questions; each figure names its unit, and passages are never counted as support. The four are defined in `references/evidence-record.md` |
 | QA-03 | Quotations are verbatim and attributed to a source ID; none is composed or tidied into a different meaning. A paraphrase has no quotation marks |
 | QA-04 | Contradicting evidence is reported with the theme, also when one person contradicts himself, or when what is said does not fit the figures, lists or records of the same person |
 | QA-05 | What people said is kept apart from what they were seen doing |
@@ -64,7 +66,7 @@ If the material does not carry the answer that was asked for, say so in the firs
 ## Weak and strong
 | | Weak | Strong |
 |---|---|---|
-| Theme as a topic | "Notifications" | "People turn notifications off after a week because most are not about their own orders." (5 of 8: P1, P2, P4, P6, P7; P3 said the opposite) |
+| Theme as a topic | "Notifications" | "People turn notifications off after a week because most are not about their own orders." (5 of 8 participants: P1, P2, P4, P6, P7; P3 said the opposite) |
 | Claim spread too wide | "P1, P2 and P3 say it would not help" when only P1 said so | Each person with what this person said; the rest is your inference, and says so |
 | Taken back | "P5 wants reminders." | "P5 asks for reminders first and withdraws it after telling how one went to the wrong family." |
 | One voice | Left out because it is one | "Only P6 has no signal where she works. The proposed solution fails there." |
@@ -74,9 +76,9 @@ When the result carries a decision, say in one sentence that somebody who attend
 ## Output
 ```
 # Analysis – <study> – <date>
-Data: <n> people (who is counted, who is set apart and why), <n> observations · Question
+Data: <n> participants (who is counted, who is set apart and why), <n> sessions, <n> sources, <n> pieces of evidence · Question
 ## Answer
-## Themes (statement, support n of N with IDs, quotations, what speaks against it, implication)
+## Themes (statement, support n of N participants with IDs, quotations, what speaks against it, implication)
 ## Single voices that matter
 ## What did not fit
 ## How sure, and what the material cannot answer

@@ -16,7 +16,7 @@ TEXTS = {".md", ".txt", ".csv", ".tsv", ".json", ".vtt", ".srt", ".yaml", ".yml"
 QUOTES = [("“", "”"), ("„", "“"), ("„", "”"), ("«", "»"), ("「", "」"), ('"', '"')]
 FIELDS = {"id": ("evidence id", "id", "ev id"), "source": ("source id", "source", "file", "study"), "who": ("participant", "participant id", "person", "respondent"),
           "kind": ("kind", "kind of statement", "type of statement"), "words": ("words or observation", "words", "quotation", "quote", "original", "verbatim", "observation"),
-          "themes": ("themes", "theme", "associated themes"), "against": ("contradicted by", "contradicts", "contradictory evidence", "counterevidence")}
+          "session": ("session id", "session"), "themes": ("themes", "theme", "associated themes"), "against": ("contradicted by", "contradicts", "contradictory evidence", "counterevidence")}
 
 
 def flat(text):
@@ -133,7 +133,7 @@ def check_register(path, flats, say):
     rows, cols, get = records(path)
     if not cols["id"]:
         raise ValueError("%s: no column for the evidence ID; columns: %s" % (path, ", ".join(k for r in rows[:1] for k in r)))
-    ids, words, themes = collections.Counter(get(r, "id") for r in rows), collections.defaultdict(list), collections.defaultdict(lambda: [set(), 0, 0])
+    ids, words, themes = collections.Counter(get(r, "id") for r in rows), collections.defaultdict(list), collections.defaultdict(lambda: [set(), 0, 0, set(), set()])
     for i, n in ids.items():
         if not i:
             say("missing ID", "%d records" % n)
@@ -160,6 +160,9 @@ def check_register(path, flats, say):
                 say("link to evidence that does not exist", "%s -> %s" % (me, other))
         for t in filter(None, (x.strip() for x in re.split(r"[;,|]", get(r, "themes")))):
             themes[t][1] += 1
+            for at, field in ((3, "source"), (4, "session")):
+                if get(r, field):
+                    themes[t][at].add(get(r, field))
             if get(r, "who") and flat(get(r, "who")) not in ("unknown", "not stated"):
                 themes[t][0].add(get(r, "who"))
             else:
@@ -167,7 +170,7 @@ def check_register(path, flats, say):
     for (who, _), same in words.items():
         if len(same) > 1:
             say("the same words twice", "%s%s: count once" % (", ".join(same), " (%s)" % who if who else ""))
-    counts = {t: {"people": len(p), "records": n, "without a person": u} for t, (p, n, u) in themes.items()}
+    counts = {t: {"participants": len(p), "sources": len(s), "sessions": len(m) if cols["session"] else None, "records": n, "without a participant": u} for t, (p, n, u, s, m) in themes.items()}
     return n_quotes, counts
 
 
@@ -212,7 +215,7 @@ def main(argv=None):
     for x in found:
         print("%-38s %s" % (x["kind"], x["text"]))
     for t, c in sorted(counts.items()):
-        print("theme %s: %d people, %d records%s" % (t, c["people"], c["records"], ", %d without a person" % c["without a person"] if c["without a person"] else ""))
+        print("theme %s: %d participants, %d sources%s, %d records%s" % (t, c["participants"], c["sources"], "" if c["sessions"] is None else ", %d sessions" % c["sessions"], c["records"], ", %d without a participant" % c["without a participant"] if c["without a participant"] else ""))
     for u in unread:
         print("not checked: %s" % u)
     print("%d quotations looked up in %d sources, %d points found" % (n, len(sources), len(found)))

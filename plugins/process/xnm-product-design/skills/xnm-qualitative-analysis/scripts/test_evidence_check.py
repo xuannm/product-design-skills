@@ -41,7 +41,7 @@ with tempfile.TemporaryDirectory() as t:
     r = t / "register.csv"
     r.write_text("Evidence ID;Source ID;Participant;Kind;Words or observation;Themes;Contradicted by\nEV-1;P1;P1;verbatim;I scroll up until I find it;T1;EV-7\nEV-2;P1;P1;verbatim;I scroll up, until I find it!;T1;\nEV-2;;P2;paraphrase;unsure whether it is current;T1; T2;\n", encoding="utf-8")
     code, out = run(r, "--sources", notes, "--json", t / "r.json")
-    check("register faults: %s" % out, code == 1 and all(x in out for x in ("ID used twice", "no source", "the same words twice", "EV-1 -> EV-7", "theme T1: 2 people, 3 records")))
+    check("register faults: %s" % out, code == 1 and all(x in out for x in ("ID used twice", "no source", "the same words twice", "EV-1 -> EV-7", "theme T1: 2 participants, ", "3 records")))
     check("json", json.loads((t / "r.json").read_text(encoding="utf-8"))["quotations"] == 2)
     with zipfile.ZipFile(notes / "P3.docx", "w") as z:
         z.writestr("word/document.xml", "<w:document><w:p><w:r><w:t>It costs me </w:t></w:r><w:r><w:t>two evenings &amp; a day.</w:t></w:r></w:p></w:document>")

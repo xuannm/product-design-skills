@@ -42,10 +42,19 @@ In an answer the kinds can stand in one paragraph as long as the wording shows w
 - Another language: original first, then the translation in brackets. If the language of the answer differs, both stay. A word with two meanings is named.
 
 ## Counting
-1. Say what is counted: people, sessions, mentions, tickets, events. Never change the unit within a comparison.
-2. **One person counts once** for a statement, however often they say it and in however many sources they appear. Same e-mail, same shop, same story in the same words: probably one; say that it is an assumption.
+| Unit | Is | It answers | Written |
+|---|---|---|---|
+| **Participant** | one human being, with one code, however often they appear | How many support this? **The unit for every theme and finding** | "5 of 8 participants" |
+| **Source** | one file, study or set of data that evidence comes from | Where does it stand, and do independent sources agree? | "in 3 of 4 sources" |
+| **Session** | one meeting, visit or test round. One participant can have several; two participants can share one | Over what time, and in which session did a code first appear? | "new in session 6 of 9" |
+| **Event** | one thing that happened: an attempt, an order, an error, a diary entry, a ticket | How often does it happen? | "14 of 40 attempts, by 8 participants" |
+
+A **passage** or mention is a place in the text, no unit: twelve passages by two participants are two participants. Beside a count of events stands how many participants they come from, since one person can cause most of them.
+
+1. Say which unit is counted, and never change it within a comparison or a table column. Interviews with one person each: 8 sessions are 8 participants; say "participants" all the same.
+2. **One participant counts once** for a statement, however often they say it and in however many sources they appear. Same e-mail, same shop, same story in the same words: probably one; say that it is an assumption.
 3. The base is the people who could have said it: in the group, and asked. "3 of 5 shops that count themselves; the sixth person leads a chain and is set apart."
-4. "n of N", with the IDs. Of small groups no percentage and no "most users". The share in the sample says nothing about the share in the market.
+4. "n of N participants", with the IDs. No person is known (anonymous tickets, reviews, logs): count events, say "22 tickets, number of people unknown", and never add them to participants. Of small groups no percentage and no "most users". The share in the sample says nothing about the share in the market.
 5. A reported figure is recalculated when the parts are there. If the sum does not fit, show both.
 
 ## Checking by script
@@ -54,7 +63,7 @@ In an answer the kinds can stand in one paragraph as long as the wording shows w
 | Call | Finds |
 |---|---|
 | `evidence_check.py answer.md --sources notes/` | quotations that stand in no source; nearest passage; codes such as P7 that no source holds |
-| `evidence_check.py register.csv --sources notes/` | the same for a register, and doubled IDs, doubled words, missing source, links to evidence that does not exist, and a count of people and of mentions for each theme |
+| `evidence_check.py register.csv --sources notes/` | the same for a register, and doubled IDs, doubled words, missing source, links to evidence that does not exist, and for each theme the participants, the sources, the sessions (if there is a column for them) and the records |
 
 It compares letters. It cannot see that a true quotation is used for something its speaker did not mean. Say "checked by script" only when it ran.
 

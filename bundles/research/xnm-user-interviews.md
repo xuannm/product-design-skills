@@ -1,6 +1,6 @@
 # xnm-user-interviews
 
-> Plan, guide and analyse one-to-one user interviews, and visits where people are watched and asked while they work (contextual inquiry). Use when the team needs to understand people's experiences, needs and reasons, or how work is really done. Also to check an interview guide for bias or leading questions. Not for testing whether a design works (use xnm-usability-test-plan), for counting how many people do something (use xnm-survey-design), or for interviewing stakeholders about the business.
+> Plan, guide and analyse one-to-one user interviews, and visits where people are watched and asked while they work (contextual inquiry). Use when the team needs to understand people's experiences, needs and reasons, or how work is really done. Also to check an interview guide for bias or leading questions, to see after or during a session what is still missing, and to practise with an invented participant. Not for testing whether a design works (use xnm-usability-test-plan), for counting how many people do something (use xnm-survey-design), or for interviewing stakeholders about the business.
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -29,9 +29,9 @@ No industry knowledge stands here. If the request names or shows an industry or 
 3. **Participants.** Who qualifies and who does not, and a screener. No number is right in general. Start with about five or six people, analyse as you go, and go on while new sessions still change the themes; plan a range, not a figure. More for a broad question, very different people or an interviewer new to it; fewer for a narrow question and people who are alike. A fixed number for each group is often more than needed. Say this reasoning in the plan. Choose for variety (`choosing-people.md` in the references of `xnm-discovery-plan`), and name who cannot be reached this way.
 4. **Guide.** A warm-up, then three to six topics, each with an opening question and probes, then a wrap-up. Put them in the order in which things happen to the person. Ask for one recent case, and for one that went well and one that went badly: extremes are remembered best, so also ask for the last ordinary one.
 5. **Cover.** Set research questions against interview questions. A research question without one is a gap; an interview question without one is left out.
-6. **Pilot** once: wording, order, time. The research questions stay fixed for the whole study.
-7. **Sessions.** One interviewer, one note-taker where possible. Record only with consent. Go where it happens if you can, and ask to be shown.
-8. **Hand-off.** Notes or transcripts go to `xnm-qualitative-analysis`, each with code, date, group and the order of the session; without the order nobody can tell later whether the themes had settled.
+6. **Practise and pilot.** Alone with the assistant as an invented, difficult participant: `references/practice.md`. Then a pilot with a real person: wording, order, time. The research questions stay fixed for the whole study.
+7. **Sessions.** One interviewer, one note-taker where possible. Record only with consent. Go where it happens if you can, and ask to be shown. After each one: what is covered, what is thin, what to ask next; with the participant's consent also short hints for the note-taker during the session: `references/during-the-study.md`.
+8. **Hand-off.** Recordings and raw transcripts are prepared first (`transcripts.md` in the references of `xnm-qualitative-analysis`). Notes or transcripts go to `xnm-qualitative-analysis`, each with code, date, group and the order of the session; without the order nobody can tell later whether the themes had settled.
 
 ## Rules for questions
 | Code | Rule | Weak | Strong |
@@ -51,7 +51,7 @@ A good guide is mostly follow-ups: "What happened next?", "Can you show me?", "W
 When reviewing a guide, list the questions that break a rule, with the words that show it, what it does to the answers and a rewrite. A question that works stays word for word and is not listed; if all work, say that the guide can be used. The check of a whole plan is in `xnm-discovery-plan`.
 
 ## What this skill never does
-It does not invent participants, answers or quotes, and it does not "simulate" interviews as a substitute for real ones. A guide can be rehearsed with the assistant playing a participant only when that is clearly labelled as rehearsal.
+It does not invent participants, answers or quotes, and it does not "simulate" interviews as a substitute for real ones. A rehearsal with the assistant as participant is labelled as such from the first line to the last, and nothing from it becomes data.
 
 ## Output
 ```
@@ -139,6 +139,70 @@ Take along, with permission: a sketch of the place, photographs of notes, lists 
 
 ---
 
+## File: `references/during-the-study.md`
+
+# While the study runs: after each session, and help during one
+
+Read with `xnm-user-interviews` when sessions have begun: "what should I ask the next one?", "have we enough?", or notes from a session that is going on now.
+
+## A. After each session, about 15 minutes
+1. **Notes in order the same day.** Participant, session, question ID; said, seen and reading kept apart. Facts first, then what surprised.
+2. **Coverage.** For each research question: 0 not asked, 1 mentioned, 2 told with a real case. An opinion is a 1, however long it is. With a study kit: `study_kit.py status study-book.xlsx` (scripts of `xnm-discovery-plan`).
+3. **Answer in this form**, short enough to read before the next session:
+
+   | Question | Told with a case | What we know now | Still open | Next time |
+   |---|---|---|---|---|
+   | Q1 How is the week planned? | 4 of 5 participants | Done on Sunday, alone | Nobody from group B yet | Leave to 5 minutes |
+   | Q2 Where does it break? | 1 of 5 participants | One case of illness | What they do in the first hour | First topic, ask for the last case |
+
+   Then: what contradicts what the team believed, which answer was led and does not count, and **one to three** changes for the next session with the exact wording.
+4. **What may change:** order, wording, probes, time for each topic, whom to invite next. **What may not:** the research questions, silently. A new question that matters is added openly, with the note from which session on it was asked; "not asked" is then no "no". In a measured usability test nothing changes at all.
+5. **Look for the opposite.** After three or four sessions that agree, invite somebody for whom it should be otherwise, and ask for a case in which it was otherwise. Do not carry what earlier participants said into the question.
+
+**Is it enough?** Judge each question, not the study:
+
+| Looks like | Then |
+|---|---|
+| Last two or three sessions brought nothing new on it, the groups that matter are all in it, and cases against it were looked for | Enough for this question. Say with whom |
+| Nothing new, but all participants alike | Not enough: other people, not more of the same |
+| Still something new each time | Go on, or narrow the question |
+| Everybody mentions it, nobody tells a case | The question does not work. Change the wording |
+| The answer would no longer change the decision | Stop, whatever the number |
+
+A way to show it in a report: count the new themes in the last two or three sessions against those of the first four; about 5% or less new is often taken as little. In three interview data sets that was reached after about 6 to 12 interviews, more where people differed. It is a sign, not a proof, and it needs codes kept from the start (`coding.md` in the references of `xnm-qualitative-analysis`).
+
+## B. Help while a session is going on
+**Who:** the note-taker, or the interviewer in a planned break. Never the interviewer in the middle of a talk: somebody who reads a screen does not listen, and the participant sees it. Alone with the participant: no live help; ask "Let me look at my notes for a minute" near the end, and use it then.
+
+**Before the session:**
+- The participant has agreed that notes go to an AI service, which is a choice of its own in the consent form. No agreement, or not known: no live help. The note-taker works with the coverage sheet on paper.
+- Codes only. No name, employer or address is typed in.
+- Give the assistant the guide with its question IDs, the time available, and the topics that are off limits. Agree with the interviewer how a hint reaches them: a card, or a private message they look at when **they** want to.
+
+**What to paste:** the last notes in short form, and the minute: "min 22, I3: does it on Sunday, wife helps, 'I hate the printing'".
+
+**The answer: at most four lines, nothing else.** No introduction, no analysis, no praise.
+```
+OPEN: Q2 no case yet · Q3 not asked · 23 min left
+ASK: "You said you hate the printing. What happened the last time?"
+AGAIN: "Was that annoying?" led the answer. Later: "What was that like?"
+TIME: go to I5 by minute 30
+```
+- **One** question, at most two. It is open, short, neutral, about what this participant said, in their words. It follows the rules INT-01 to INT-09.
+- First what the participant brought up and nobody followed, then the most important research question without a case, then the rest.
+- A line with nothing to say is left out. Everything on course: "OPEN: nothing urgent. Let them talk."
+- No reading of mood, honesty or personality. No finding: one session, half heard.
+- **Signs of distress, or somebody wants to stop:** the answer is "Pause. Ask whether they want to go on", and no further question.
+- Something is not clear in the notes: say so, do not fill it in.
+
+Afterwards the hints are not part of the data. Questions asked because of a hint are marked in the notes, since they were not asked of the others.
+
+An assistant in a chat does not hear the talk; it knows what is pasted. A tool that listens and transcribes by itself is another matter: it needs the consent of everybody present and the approval of the organisation, and it mishears.
+
+**Sources:** new themes against the first sessions: Greg Guest, Emily Namey and Mario Chen, "A simple method to assess and report thematic saturation in qualitative research", PLoS ONE (2020). They tested it with individual interviews and themes found in the data, on three data sets. The table for "enough", the form of the live answer and its limits are our own judgement.
+
+---
+
 ## File: `references/guide-and-probing.md`
 
 # Interview guide, probing and the session
@@ -216,6 +280,62 @@ Rules: quotes are exact or not in quotation marks; interpretation goes in its ow
 - Changing the research questions midway. Changing the wording of the guide after a pilot or between sessions is fine, and is recorded.
 
 **Sources:** Steve Portigal, *Interviewing Users* (2nd edition); Nielsen Norman Group, "Writing an Effective Guide for a UX Interview" (2021), "How Many Participants for a UX Interview?" (2021) and "The Critical Incident Technique in UX" (2020).
+
+---
+
+## File: `references/practice.md`
+
+# Practising an interview with the assistant
+
+Read with `xnm-user-interviews` when somebody wants to rehearse: "play a participant", "let me practise", "how was my questioning?" It trains the interviewer and shows weak places in the guide. **It says nothing about users.**
+
+## The line that is not crossed
+- The first message says **"REHEARSAL: invented participant, no research data"**, and so does the feedback.
+- The invented person is called `REH-1`, never `P01`. Nothing of it goes into a study book, a persona, a finding, a quotation or "what users would say", also not "as a first idea". If somebody asks for that, refuse and offer real ways: `method-choice.md` in the references of `xnm-discovery-plan`.
+- It does not replace the pilot with a person. An assistant is more patient, better at words and less bored than people are.
+- No real person is played, and nobody is made up from a participant's data.
+
+## Set up, one message
+Ask only what is missing: the guide or the topic, how long (15 minutes or about ten questions is enough), what to practise. Then offer a person, or let the user choose; "surprise me" is allowed, and is told afterwards.
+
+| Person | Behaves like this | Practises |
+|---|---|---|
+| **Of few words** | "Fine." "It depends." Tells more only after silence or when asked for a case | Waiting, asking for the last time |
+| **Wants to please** | Praises, agrees with every suggestion, says what seems wanted. Takes it back when asked for a real case | Neutral wording, behaviour instead of opinion |
+| **Talks a lot** | Good stories, soon somewhere else | Leading back kindly |
+| **Only generalises** | "One always…", "people usually…" | "When was the last time?" |
+| **Knows it all** | Explains how the product should be built | From the solution to the problem |
+| **Sceptic** | "What happens with this?" "Is this about saving jobs?" | Honest answers, consent, calm |
+| **Contradicts themselves** | Says A early, tells of B later | Noticing, asking without accusing |
+| **Touchy subject** | Something hard comes up on the way | Slowing down, offering to leave it out or stop |
+
+Easy: one of these, mild. Hard: two together. No person is played as stupid, and no trait is tied to age, origin, sex or disability.
+
+## Playing
+1. Settle in silence, before the first answer: who this is, two or three real-sounding cases with details, one thing they will say **only** if asked well, and one contradiction. Keep to it.
+2. Answer as the person, in one to four sentences, and wait. Do not help, do not explain, do not go on to the next topic. No perfect summaries.
+3. React as people do: to a closed question "yes"; to a leading one, agreement; to two questions at once, an answer to the second; to a question with inside words, a guess; to silence (the user writes "…"), one more sentence, often the interesting one.
+4. "Pause" leaves the role: a short tip, then back. "Stop" or the end of the time ends it.
+5. Moderating a usability test can be practised in the same way: the person says what they do on the screen, gets stuck, and asks "Should I press this?"
+
+## Feedback
+Leave the role plainly. Short, about the questions and not the person, with their own words:
+```
+REHEARSAL: invented participant, no research data
+What worked: <one or two moments, quoted, and what they brought>
+Change first: <one thing>
+| Your question | What it did | Better |
+What you did not find out: <what the person held back, and which question would have opened it>
+Guide: <questions that did not work even when asked well>
+Next: <one exercise, same person or another>
+```
+- At most three questions in the table, the ones that cost most, by the rules INT-01 to INT-09. Nothing wrong: say so.
+- Count only what can be counted from the text: open and closed questions, follow-ups to something the person said, two questions at once. Share of words: the participant should have most of them by far. No total mark.
+- What cannot be judged in writing: voice, pace, face, real silence. For that, practise with a colleague and a recording, and let somebody listen to five minutes of it.
+
+**Good exercises:** only "What happened then?" and silence for five minutes · turn five closed questions of your guide into open ones and try them · find the one thing the person holds back · bring a talker back three times without hurting them.
+
+**Sources:** typical mistakes (interrupting, praise, hidden leading questions, hard changes of topic) and the participant speaking about 80% of the time: dscout People Nerds, "Qualitative interview mistakes". Choosing two or three skills for a practice, and feedback on a recording by an experienced researcher: GitLab Handbook, "Interview Carousel". The persons and the way of playing are our own.
 
 ---
 

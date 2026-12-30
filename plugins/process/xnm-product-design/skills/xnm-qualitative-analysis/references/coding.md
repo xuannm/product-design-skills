@@ -47,7 +47,7 @@ An assistant that codes twice in one conversation is one coder. Two of its runs 
 
 ## Across people and segments
 Build a matrix before saying "segment A does this": rows are people grouped by segment, columns are themes, cells hold what this person said, "said the opposite" or "not raised". Then:
-- **Not raised is not a no.** Say "4 raised it, 1 said the opposite, 3 were not asked or did not mention it".
+- **Not raised is not a no.** Say "of 8 participants 4 raised it, 1 said the opposite, 3 were not asked or did not mention it".
 - A difference between segments of two or three people is a hint. Say how many stand on each side.
 - If two traits go together (all new customers were also the young ones), say that they cannot be told apart.
 - **The odd case.** Look for the person who does not fit and ask what is different: situation, role, tool, luck. It either limits the theme ("only where…"), changes it, or stays unexplained and is reported so. An outlier is not an error until a fault in the data is shown.

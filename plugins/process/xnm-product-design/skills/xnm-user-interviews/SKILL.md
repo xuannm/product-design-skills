@@ -1,6 +1,6 @@
 ---
 name: xnm-user-interviews
-description: "Plan, guide and analyse one-to-one user interviews, and visits where people are watched and asked while they work (contextual inquiry). Use when the team needs to understand people's experiences, needs and reasons, or how work is really done. Also to check an interview guide for bias or leading questions. Not for testing whether a design works (use xnm-usability-test-plan), for counting how many people do something (use xnm-survey-design), or for interviewing stakeholders about the business."
+description: "Plan, guide and analyse one-to-one user interviews, and visits where people are watched and asked while they work (contextual inquiry). Use when the team needs to understand people's experiences, needs and reasons, or how work is really done. Also to check an interview guide for bias or leading questions, to see after or during a session what is still missing, and to practise with an invented participant. Not for testing whether a design works (use xnm-usability-test-plan), for counting how many people do something (use xnm-survey-design), or for interviewing stakeholders about the business."
 ---
 
 # User Interviews
@@ -26,9 +26,9 @@ No industry knowledge stands here. If the request names or shows an industry or 
 3. **Participants.** Who qualifies and who does not, and a screener. No number is right in general. Start with about five or six people, analyse as you go, and go on while new sessions still change the themes; plan a range, not a figure. More for a broad question, very different people or an interviewer new to it; fewer for a narrow question and people who are alike. A fixed number for each group is often more than needed. Say this reasoning in the plan. Choose for variety (`choosing-people.md` in the references of `xnm-discovery-plan`), and name who cannot be reached this way.
 4. **Guide.** A warm-up, then three to six topics, each with an opening question and probes, then a wrap-up. Put them in the order in which things happen to the person. Ask for one recent case, and for one that went well and one that went badly: extremes are remembered best, so also ask for the last ordinary one.
 5. **Cover.** Set research questions against interview questions. A research question without one is a gap; an interview question without one is left out.
-6. **Pilot** once: wording, order, time. The research questions stay fixed for the whole study.
-7. **Sessions.** One interviewer, one note-taker where possible. Record only with consent. Go where it happens if you can, and ask to be shown.
-8. **Hand-off.** Notes or transcripts go to `xnm-qualitative-analysis`, each with code, date, group and the order of the session; without the order nobody can tell later whether the themes had settled.
+6. **Practise and pilot.** Alone with the assistant as an invented, difficult participant: `references/practice.md`. Then a pilot with a real person: wording, order, time. The research questions stay fixed for the whole study.
+7. **Sessions.** One interviewer, one note-taker where possible. Record only with consent. Go where it happens if you can, and ask to be shown. After each one: what is covered, what is thin, what to ask next; with the participant's consent also short hints for the note-taker during the session: `references/during-the-study.md`.
+8. **Hand-off.** Recordings and raw transcripts are prepared first (`transcripts.md` in the references of `xnm-qualitative-analysis`). Notes or transcripts go to `xnm-qualitative-analysis`, each with code, date, group and the order of the session; without the order nobody can tell later whether the themes had settled.
 
 ## Rules for questions
 | Code | Rule | Weak | Strong |
@@ -48,7 +48,7 @@ A good guide is mostly follow-ups: "What happened next?", "Can you show me?", "W
 When reviewing a guide, list the questions that break a rule, with the words that show it, what it does to the answers and a rewrite. A question that works stays word for word and is not listed; if all work, say that the guide can be used. The check of a whole plan is in `xnm-discovery-plan`.
 
 ## What this skill never does
-It does not invent participants, answers or quotes, and it does not "simulate" interviews as a substitute for real ones. A guide can be rehearsed with the assistant playing a participant only when that is clearly labelled as rehearsal.
+It does not invent participants, answers or quotes, and it does not "simulate" interviews as a substitute for real ones. A rehearsal with the assistant as participant is labelled as such from the first line to the last, and nothing from it becomes data.
 
 ## Output
 ```

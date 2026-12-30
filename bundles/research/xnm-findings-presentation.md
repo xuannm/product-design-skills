@@ -26,9 +26,10 @@ No industry knowledge stands here. If the request names or shows an industry or 
 ## Process
 1. **Audience and ask.** One sentence: "After this, <who> will <decide or do what>." If a finding looks weaker than the decision needs, check it first with `xnm-research-review`.
 2. **Main message.** The answer in two sentences, stated first. If it cannot be written, the analysis is not finished.
-3. **Select.** Three to five key findings that support the message; the rest go to an appendix. Order by importance to the decision, not by the order of the study.
+3. **Select by the decision, not by the message.** Ask of each finding: if it were different, would the decision change, or how it is carried out? Yes: it belongs in the main part, **also when it speaks against the message**. No: appendix, however well it fits. Usually three to five, more if that many decide. For every option on the table show the strongest evidence for it and against it; if nothing speaks against the recommended one, say where you looked. Order by weight for the decision, not by the order of the study.
+   Then read the message again. If a selected finding does not agree with it, the message is changed or limited ("for returning customers"), not the selection.
 4. **Build each point:** the claim as a full sentence (it becomes the headline), the evidence (a quote, a clip, a number with its base, a screenshot), what it means, and the recommendation.
-5. **Storyline.** Context and question, what was done (short), the main message, the findings, recommendations, next steps. Use a real participant's journey to carry the findings where it helps, without altering what happened.
+5. **Storyline.** Context and question, what was done (short), the main message, the findings that decide with what speaks against them, recommendations, next steps. Use a real participant's journey to carry the findings where it helps, without altering what happened.
 6. **Recommendations:** specific, ranked, each with an owner and a suggested next step; separate quick fixes from larger questions.
 7. **Limits.** Who was studied and who was not, what the method cannot show, confidence per finding.
 8. **Format:** a one-page summary for decision-makers; a deck for a meeting (one message per slide, headline states the point); a written report for the record; short clips where seeing is believing. Where a slide or document tool is connected and the user agrees, build it there; otherwise deliver the outline and content.
@@ -41,7 +42,7 @@ No industry knowledge stands here. If the request names or shows an industry or 
 | PRES-02 | Quotes are verbatim and anonymised; clips are used only as consented |
 | PRES-03 | Numbers carry their base ("5 of 8 participants"); small samples are not shown as percentages |
 | PRES-04 | Findings, interpretations and recommendations are visibly distinct |
-| PRES-05 | Findings that go against the team's hopes are included |
+| PRES-05 | Findings are chosen by their bearing on the decision. Counter-evidence that could change it stands in the main part, beside the claim it limits, and not only in the appendix or under limits |
 | PRES-06 | Nothing is dramatised or invented to make the story stronger |
 | PRES-08 | How sure a finding is, is said in words with the reason. It is kept apart from how serious or how frequent it is |
 | PRES-07 | Charts follow the data honestly: axes from zero where bars are used, no decoration that distorts |
@@ -52,7 +53,8 @@ No industry knowledge stands here. If the request names or shows an industry or 
 | Slide title | "Onboarding findings" | "New users give up at the address step because they do not know why it is asked." |
 | Opening | Method, timeline, participant table | The answer in two sentences, then the evidence |
 | Evidence | "Users were confused." | A 20-second clip or a verbatim quote with its participant ID, and "5 of 8" |
-| Volume | All 34 findings in order of discovery | The three to five that decide the question; the rest in an appendix |
+| Selection | The four findings that fit "launch it"; the two that do not are on page 31 | The five that could change the decision: three for launching, two against, and what would have to be true for each side |
+| Volume | All 34 findings in order of discovery | The few that decide; the rest in an appendix, named in one line |
 | Recommendation | "Consider improving the form." | "Explain why the address is needed, on the field. Owner: onboarding squad. Check: drop-off at that step." |
 | Limits | Left out | "Eight participants, all existing customers; this does not tell us about people who never signed up." |
 
@@ -61,7 +63,8 @@ No industry knowledge stands here. If the request names or shows an industry or 
 # <Title that states the main message>
 ## Audience and ask
 ## Main message
-## Outline: per section or slide: headline (the claim), evidence, so what, recommendation
+## Outline: per section or slide: headline (the claim), evidence, what speaks against it, so what, recommendation
+## What would change the decision (evidence for and against each option)
 ## Recommendations (ranked, owner, next step)
 ## Method and limits
 ## Appendix: full findings list

@@ -1,6 +1,6 @@
 # xnm-qualitative-analysis
 
-> Turn raw qualitative data (interview notes, transcripts, diary entries, observations, open answers, tickets) into themes and findings that lead back to the evidence. Use after data collection: to find patterns or pain points, to code or group observations, to make a code book, or to find the evidence behind one statement. Not for collecting the data (use xnm-user-interviews or xnm-diary-study), numbers (use xnm-ux-statistics), joining several studies or notes with numbers (use xnm-research-synthesis), judging whether finished conclusions hold (use xnm-research-review) or shaping findings for an audience (use xnm-findings-presentation).
+> Turn raw qualitative data (interview notes, transcripts, diary entries, observations, open answers, tickets) into themes and findings that lead back to the evidence. Use after data collection: to prepare a transcript (speakers, times, codes instead of names), to find patterns or pain points, to code or group observations, to make a code book, or to find the evidence behind one statement. Not for collecting the data (use xnm-user-interviews or xnm-diary-study), numbers (use xnm-ux-statistics), joining several studies or notes with numbers (use xnm-research-synthesis), judging whether finished conclusions hold (use xnm-research-review) or shaping findings for an audience (use xnm-findings-presentation).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -26,6 +26,8 @@ No industry knowledge stands here. If the request names or shows an industry or 
 ## Process
 Do steps 1 to 4 for yourself. Show them only when somebody asked for a code book, a matrix or a report to work from.
 
+Raw transcripts with names, or recordings: `references/transcripts.md` first, **before a raw file is opened**.
+
 1. **Who and what is this?** For each source: who is speaking, do they belong to the group in question, do they tell their own experience or what they heard, when, which version, and how did they get in (friends of the team, volunteers, people who complained)? Set apart whoever is outside the group. One person in two sources is one person; the same complaint copied into three tickets is one piece of evidence.
 2. **Read each source to the end** before grouping. People correct themselves late. Note for each:
    - what they **did** last time against what they say they do or would do;
@@ -34,15 +36,15 @@ Do steps 1 to 4 for yourself. Show them only when somebody asked for a code book
    - what **weighs most for this person**, by what they say or what it cost them (nights, money, giving up), also if few share it;
    - **conditions**: place, device, network, money, body, language, other people. One mention is enough to break a solution.
 3. **Code and group.** Short labels for what is said, then groups that belong together by meaning, not by shared words. Which kind of coding fits, the code book and how it is revised: `references/coding.md`. If a wrong reading would be costly or the result will be disputed, a second person reads part of it alone and the differences are talked through: `references/two-readers.md`. A theme is one idea that several passages share. It is a statement, not a topic and not one of the interview questions turned into a heading: "what people said about delivery" is a drawer, not a theme. Two ideas in one drawer are two themes.
-4. **Turn against your own themes.** For each: who says the opposite, who is silent on it, what else would explain it, what does not fit anywhere. Look whether the first or the longest interviews carry most of them, and read the others once more for what does not fit. Recount every "n of N" name by name. Recalculate every number in the material that carries a claim.
+4. **Turn against your own themes.** For each: who says the opposite, who is silent on it, what else would explain it, what does not fit anywhere. Look whether the first or the longest interviews carry most of them, and read the others once more for what does not fit. Recount every "n of N participants" code by code. Recalculate every number in the material that carries a claim.
 5. **Write** the answer. For each theme: the statement, who supports it by ID, one or two quotations, what speaks against it, what it means for the design. Say beside the most frequent theme which one weighs most for those it hits, with their names. Then what one or two people said that matters all the same, then what the material cannot answer.
 6. **Check before sending.** Each quotation stands word for word in the source; each person named behind a claim said exactly this and not something near it; nobody from step 1 slipped back into a count; the conditions of step 2 are in the answer where they touch a recommendation. Then back from the sources, person by person: what weighed most for them, what they took back, what their own record contradicts. It is in the answer, in half a line if need be, or left out on purpose because it changes nothing. For files, `python scripts/evidence_check.py answer.md --sources <folder>` finds quotations that stand nowhere and people that do not exist.
 
 ## Rules
 | Code | Rule |
 |---|---|
-| QA-01 | Every theme is traceable to rows of data; a theme with one source is labelled as a single observation |
-| QA-02 | Counts are given as "n of N sources", never as percentages of a small sample. People are counted, not mentions |
+| QA-01 | Every theme is traceable to rows of data. A theme that one participant carries is labelled as a single observation, however many sessions or sources it appears in |
+| QA-02 | Support is counted in **participants**: "5 of 8 participants", with their codes, never as a percentage of a small sample. Sources, sessions and events are other units with other questions; each figure names its unit, and passages are never counted as support. The four are defined in `references/evidence-record.md` |
 | QA-03 | Quotations are verbatim and attributed to a source ID; none is composed or tidied into a different meaning. A paraphrase has no quotation marks |
 | QA-04 | Contradicting evidence is reported with the theme, also when one person contradicts himself, or when what is said does not fit the figures, lists or records of the same person |
 | QA-05 | What people said is kept apart from what they were seen doing |
@@ -67,7 +69,7 @@ If the material does not carry the answer that was asked for, say so in the firs
 ## Weak and strong
 | | Weak | Strong |
 |---|---|---|
-| Theme as a topic | "Notifications" | "People turn notifications off after a week because most are not about their own orders." (5 of 8: P1, P2, P4, P6, P7; P3 said the opposite) |
+| Theme as a topic | "Notifications" | "People turn notifications off after a week because most are not about their own orders." (5 of 8 participants: P1, P2, P4, P6, P7; P3 said the opposite) |
 | Claim spread too wide | "P1, P2 and P3 say it would not help" when only P1 said so | Each person with what this person said; the rest is your inference, and says so |
 | Taken back | "P5 wants reminders." | "P5 asks for reminders first and withdraws it after telling how one went to the wrong family." |
 | One voice | Left out because it is one | "Only P6 has no signal where she works. The proposed solution fails there." |
@@ -77,9 +79,9 @@ When the result carries a decision, say in one sentence that somebody who attend
 ## Output
 ```
 # Analysis – <study> – <date>
-Data: <n> people (who is counted, who is set apart and why), <n> observations · Question
+Data: <n> participants (who is counted, who is set apart and why), <n> sessions, <n> sources, <n> pieces of evidence · Question
 ## Answer
-## Themes (statement, support n of N with IDs, quotations, what speaks against it, implication)
+## Themes (statement, support n of N participants with IDs, quotations, what speaks against it, implication)
 ## Single voices that matter
 ## What did not fit
 ## How sure, and what the material cannot answer
@@ -139,7 +141,7 @@ An assistant that codes twice in one conversation is one coder. Two of its runs 
 
 ## Across people and segments
 Build a matrix before saying "segment A does this": rows are people grouped by segment, columns are themes, cells hold what this person said, "said the opposite" or "not raised". Then:
-- **Not raised is not a no.** Say "4 raised it, 1 said the opposite, 3 were not asked or did not mention it".
+- **Not raised is not a no.** Say "of 8 participants 4 raised it, 1 said the opposite, 3 were not asked or did not mention it".
 - A difference between segments of two or three people is a hint. Say how many stand on each side.
 - If two traits go together (all new customers were also the young ones), say that they cannot be told apart.
 - **The odd case.** Look for the person who does not fit and ask what is different: situation, role, tool, luck. It either limits the theme ("only where…"), changes it, or stays unexplained and is reported so. An outlier is not an error until a fault in the data is shown.
@@ -199,10 +201,19 @@ In an answer the kinds can stand in one paragraph as long as the wording shows w
 - Another language: original first, then the translation in brackets. If the language of the answer differs, both stay. A word with two meanings is named.
 
 ## Counting
-1. Say what is counted: people, sessions, mentions, tickets, events. Never change the unit within a comparison.
-2. **One person counts once** for a statement, however often they say it and in however many sources they appear. Same e-mail, same shop, same story in the same words: probably one; say that it is an assumption.
+| Unit | Is | It answers | Written |
+|---|---|---|---|
+| **Participant** | one human being, with one code, however often they appear | How many support this? **The unit for every theme and finding** | "5 of 8 participants" |
+| **Source** | one file, study or set of data that evidence comes from | Where does it stand, and do independent sources agree? | "in 3 of 4 sources" |
+| **Session** | one meeting, visit or test round. One participant can have several; two participants can share one | Over what time, and in which session did a code first appear? | "new in session 6 of 9" |
+| **Event** | one thing that happened: an attempt, an order, an error, a diary entry, a ticket | How often does it happen? | "14 of 40 attempts, by 8 participants" |
+
+A **passage** or mention is a place in the text, no unit: twelve passages by two participants are two participants. Beside a count of events stands how many participants they come from, since one person can cause most of them.
+
+1. Say which unit is counted, and never change it within a comparison or a table column. Interviews with one person each: 8 sessions are 8 participants; say "participants" all the same.
+2. **One participant counts once** for a statement, however often they say it and in however many sources they appear. Same e-mail, same shop, same story in the same words: probably one; say that it is an assumption.
 3. The base is the people who could have said it: in the group, and asked. "3 of 5 shops that count themselves; the sixth person leads a chain and is set apart."
-4. "n of N", with the IDs. Of small groups no percentage and no "most users". The share in the sample says nothing about the share in the market.
+4. "n of N participants", with the IDs. No person is known (anonymous tickets, reviews, logs): count events, say "22 tickets, number of people unknown", and never add them to participants. Of small groups no percentage and no "most users". The share in the sample says nothing about the share in the market.
 5. A reported figure is recalculated when the parts are there. If the sum does not fit, show both.
 
 ## Checking by script
@@ -211,9 +222,59 @@ In an answer the kinds can stand in one paragraph as long as the wording shows w
 | Call | Finds |
 |---|---|
 | `evidence_check.py answer.md --sources notes/` | quotations that stand in no source; nearest passage; codes such as P7 that no source holds |
-| `evidence_check.py register.csv --sources notes/` | the same for a register, and doubled IDs, doubled words, missing source, links to evidence that does not exist, and a count of people and of mentions for each theme |
+| `evidence_check.py register.csv --sources notes/` | the same for a register, and doubled IDs, doubled words, missing source, links to evidence that does not exist, and for each theme the participants, the sources, the sessions (if there is a column for them) and the records |
 
 It compares letters. It cannot see that a true quotation is used for something its speaker did not mean. Say "checked by script" only when it ran.
+
+---
+
+## File: `references/transcripts.md`
+
+# From a recording to a transcript that can be analysed
+
+Read with `xnm-qualitative-analysis` when there are recordings, automatic transcripts or raw notes with names in them. The analysis can only be as good as the words it rests on, and the raw text holds people's names.
+
+## Before opening anything
+A raw transcript is personal data. **What an assistant reads is sent to the service it runs on.** So:
+1. Ask, in one question: have the participants agreed that an AI service works with their words, and does the organisation allow this one? In a study kit it stands in the sheet Participants, column "AI service allowed".
+2. No, or not known: do **not** open the raw file. Give the user the two commands below to run themselves. They work on the user's computer, use no network, and print no name and no sentence.
+3. Yes: still work with the clean copy, and open the raw file only for a passage that cannot be solved otherwise.
+4. Never upload a recording or transcript to another service, a converter on the web or a search. Transcribing is done with the tool the organisation has allowed and the consent form names.
+
+## Steps
+1. **Folders:** `raw/` (never changed), `private/` (key and review list), `clean/` (for the analysis). `private/` is not shared.
+2. **Look:** `python scripts/transcript_prep.py look raw/talk.vtt --key private/key.json`. It lists speakers and possible names in the key.
+3. **Fill in the key,** a person does this:
+
+   | In the transcript | In the key |
+   |---|---|
+   | The participant | the code: `P03` |
+   | Whoever asks | `INT`, a second one `INT2` |
+   | A colleague, a relative, a customer | `[colleague 1]`, `[daughter]`, the same one each time |
+   | An employer, a school, a small place | `[employer]`, `[small town]` |
+   | A word that is no name | into `ignore` |
+
+   Add nicknames, spelling mistakes of the machine and forms with endings. The description keeps the meaning; a bare "X" loses it.
+4. **Make the clean copy:** `python scripts/transcript_prep.py make raw/talk.vtt --key private/key.json --out clean/P03.txt`. Each line has a number, the time, the speaker and the words; long pauses are shown; unclear places become `[unclear]`; mail addresses, links and long numbers are taken out.
+5. **Go through the review list** beside the key: who is speaking, where to listen again, which capitalised words may be names, listed names that also occur in small letters. Correct the key, delete the clean copy, make it again.
+6. **Read the clean copy once, as a person.** A script does not see that "the only midwife on the island" is one woman. Rare job, exact date, family, illness, a story from the newspaper: make it wider ("[works alone in a small place]") or take it out as `[passage removed]`.
+7. **Check the words against the recording** where a finding will rest on them: "can" and "can't", numbers, names of products, irony. Not everything; every passage that is quoted.
+
+`P03, L041` is then the place of a quotation, and `evidence_check.py` finds the words again in `clean/`.
+
+## Rules
+- The words stay as they were said, with mistakes. Repairing grammar, joining sentences or leaving out "I think" is a change of evidence. Filling words may go only where nothing hangs on them, and the same way throughout.
+- **Nobody is guessed.** An unclear word stays `[unclear]`; a probable one is `[probably: invoice]`. An unknown speaker stays `UNKNOWN` until somebody has listened, and carries no quotation.
+- An assistant does not "complete" a transcript with gaps and does not write one from notes. Notes are notes: paraphrases, never quotations.
+- What the voice shows and matters is put in brackets by somebody who was there: `[laughs]`, `[long pause]`, `[shows her notebook]`.
+- Another language: the original stays; a translation stands beside it, marked with who made it.
+- Codes instead of names are not anonymous: as long as the key exists, people can be found. Say "with codes", not "anonymous". Delete key and recordings on the date the participants were told.
+- Somebody withdraws: raw, clean, key entry, review list and notes go.
+
+## Hand over
+Which files are ready, how many open points are left in each and of which kind, what was not checked against the recording, whose words may not go to an AI service. No names in this message.
+
+**Sources:** replacing with descriptions in brackets, the same way throughout, several details that together show somebody, a log, a person's check, tools on one's own computer: UK Data Service, "Anonymisation for text data". The script and the steps are our own.
 
 ---
 
@@ -298,7 +359,7 @@ TEXTS = {".md", ".txt", ".csv", ".tsv", ".json", ".vtt", ".srt", ".yaml", ".yml"
 QUOTES = [("“", "”"), ("„", "“"), ("„", "”"), ("«", "»"), ("「", "」"), ('"', '"')]
 FIELDS = {"id": ("evidence id", "id", "ev id"), "source": ("source id", "source", "file", "study"), "who": ("participant", "participant id", "person", "respondent"),
           "kind": ("kind", "kind of statement", "type of statement"), "words": ("words or observation", "words", "quotation", "quote", "original", "verbatim", "observation"),
-          "themes": ("themes", "theme", "associated themes"), "against": ("contradicted by", "contradicts", "contradictory evidence", "counterevidence")}
+          "session": ("session id", "session"), "themes": ("themes", "theme", "associated themes"), "against": ("contradicted by", "contradicts", "contradictory evidence", "counterevidence")}
 
 
 def flat(text):
@@ -415,7 +476,7 @@ def check_register(path, flats, say):
     rows, cols, get = records(path)
     if not cols["id"]:
         raise ValueError("%s: no column for the evidence ID; columns: %s" % (path, ", ".join(k for r in rows[:1] for k in r)))
-    ids, words, themes = collections.Counter(get(r, "id") for r in rows), collections.defaultdict(list), collections.defaultdict(lambda: [set(), 0, 0])
+    ids, words, themes = collections.Counter(get(r, "id") for r in rows), collections.defaultdict(list), collections.defaultdict(lambda: [set(), 0, 0, set(), set()])
     for i, n in ids.items():
         if not i:
             say("missing ID", "%d records" % n)
@@ -442,6 +503,9 @@ def check_register(path, flats, say):
                 say("link to evidence that does not exist", "%s -> %s" % (me, other))
         for t in filter(None, (x.strip() for x in re.split(r"[;,|]", get(r, "themes")))):
             themes[t][1] += 1
+            for at, field in ((3, "source"), (4, "session")):
+                if get(r, field):
+                    themes[t][at].add(get(r, field))
             if get(r, "who") and flat(get(r, "who")) not in ("unknown", "not stated"):
                 themes[t][0].add(get(r, "who"))
             else:
@@ -449,7 +513,7 @@ def check_register(path, flats, say):
     for (who, _), same in words.items():
         if len(same) > 1:
             say("the same words twice", "%s%s: count once" % (", ".join(same), " (%s)" % who if who else ""))
-    counts = {t: {"people": len(p), "records": n, "without a person": u} for t, (p, n, u) in themes.items()}
+    counts = {t: {"participants": len(p), "sources": len(s), "sessions": len(m) if cols["session"] else None, "records": n, "without a participant": u} for t, (p, n, u, s, m) in themes.items()}
     return n_quotes, counts
 
 
@@ -494,7 +558,7 @@ def main(argv=None):
     for x in found:
         print("%-38s %s" % (x["kind"], x["text"]))
     for t, c in sorted(counts.items()):
-        print("theme %s: %d people, %d records%s" % (t, c["people"], c["records"], ", %d without a person" % c["without a person"] if c["without a person"] else ""))
+        print("theme %s: %d participants, %d sources%s, %d records%s" % (t, c["participants"], c["sources"], "" if c["sessions"] is None else ", %d sessions" % c["sessions"], c["records"], ", %d without a participant" % c["without a participant"] if c["without a participant"] else ""))
     for u in unread:
         print("not checked: %s" % u)
     print("%d quotations looked up in %d sources, %d points found" % (n, len(sources), len(found)))
@@ -504,6 +568,255 @@ def main(argv=None):
 
 
 if __name__ == "__main__":
+    sys.exit(main())
+```
+
+---
+
+## File: `scripts/transcript_prep.py`
+
+```python
+#!/usr/bin/env python3
+"""Prepare a transcript for analysis on this computer: numbered lines, times, speakers, codes instead of names, unclear places marked.
+Standard library only, no network. The original is never changed. What it prints here holds no words and no names from the transcript.
+
+  python transcript_prep.py look raw/talk.vtt --key private/key.json          writes key.json: the speakers and possible names, to be filled in by a person
+  python transcript_prep.py make raw/talk.vtt --key private/key.json --out clean/P03.txt      writes the clean copy, and private/P03.review.txt with what a person has to look at
+
+Reads .vtt, .srt, .txt, .md and .docx. In plain text a line may begin with a time, a speaker and a colon.
+key.json: "speakers" (label in the transcript: INT, P03, ...), "names" (name: P03, [colleague 1], [city], ...), "ignore" (words that are no names). It joins codes and names: keep it apart.
+What it cannot see: names nobody listed, names written wrongly, and stories by which somebody could be recognised. A person reads the clean copy before it goes anywhere.
+Exit code: 0 done, 1 done but something is open, 2 wrong call or unreadable input.
+"""
+import argparse, collections, html, json, pathlib, re, sys, unicodedata, zipfile
+
+TIME = r"(?:\d{1,2}:)?\d{1,2}:\d{2}(?:[.,]\d{1,3})?"
+UNCLEAR = re.compile(r"\[(?:inaudible|unintelligible|unclear|crosstalk|\?+)[^\]]*\]|\((?:inaudible|unintelligible|unclear|crosstalk|\?+)[^)]*\)|\?{3,}|_{3,}", re.I)
+FOUND = (("[e-mail]", re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+")), ("[link]", re.compile(r"(?:https?://|www\.)\S+")), ("[number]", re.compile(r"(?<![\w])\+?\d(?:[\s().-]?\d){6,}(?!\w)")))
+ALLOWED = re.compile(r"INT\d*|NOTE\d*|P\d{1,4}|\[[^\[\]\n]+\]")
+
+
+class Bad(ValueError):
+    pass
+
+
+def docx(path):
+    with zipfile.ZipFile(path) as z:
+        info = z.getinfo("word/document.xml")
+        if info.file_size > 50_000_000:
+            raise Bad("the file unpacks to more than 50 MB")
+        xml = z.read(info).decode("utf-8", "replace")
+    if "<!DOCTYPE" in xml[:2000] or "<!ENTITY" in xml:
+        raise Bad("the file holds a document type and is not read")
+    return "\n".join(html.unescape(re.sub(r"<[^>]+>", "", re.sub(r"<w:tab/>|<w:br/>", " ", p))) for p in re.split(r"</w:p>", xml))
+
+
+def seconds(text):
+    parts = [float(x) for x in text.replace(",", ".").split(":")]
+    return sum(x * 60 ** i for i, x in enumerate(reversed(parts)))
+
+
+def clock(s):
+    return "--:--:--" if s is None else "%02d:%02d:%02d" % (s // 3600, s // 60 % 60, s % 60)
+
+
+def speaker(text):
+    m = re.match(r"\s*(?:<v(?:\.[^ >]*)?\s+([^>]+)>|\*{0,2}([^\W\d_][^:\n<>.?!,;]{0,39}?)\*{0,2}\s*:(?=\s|\*|$)\*{0,2})", text)
+    return ((m.group(1) or m.group(2)).strip(), text[m.end():]) if m else (None, text)
+
+
+def read(path):
+    """[(start or None, end or None, speaker or None, text)]"""
+    path = pathlib.Path(path)
+    kind = path.suffix.lower()
+    if kind not in (".vtt", ".srt", ".txt", ".md", ".docx"):
+        raise Bad("this kind of file is not read: %s" % kind)
+    text = unicodedata.normalize("NFC", docx(path) if kind == ".docx" else path.read_text(encoding="utf-8-sig")).replace("\r\n", "\n").replace("\r", "\n")
+    out = []
+    if kind in (".vtt", ".srt"):
+        for block in re.split(r"\n\s*\n", text):
+            lines = block.strip("\n").split("\n")
+            at = next((i for i, x in enumerate(lines) if "-->" in x), None)
+            if at is None:
+                continue
+            times = re.findall(TIME, lines[at])
+            if len(times) < 2:
+                raise Bad("a time cannot be read: block %d" % (len(out) + 1))
+            start, end, last = seconds(times[0]), seconds(times[1]), None
+            for x in lines[at + 1:]:
+                who, words = speaker(x)
+                words = " ".join(html.unescape(re.sub(r"</?[^>]*>", "", words)).split())
+                if not words:
+                    continue
+                if who is None and last is not None:
+                    s, e, w, t = out[last]
+                    out[last] = (s, e, w, t + " " + words)
+                else:
+                    out.append((start, end, who, words))
+                    last = len(out) - 1
+    else:
+        waiting = None                 # a line that holds only a time or a speaker belongs to the next one
+        for x in text.split("\n"):
+            m = re.match(r"\s*[\[(]?(%s)[\])]?\s*[-–]?\s*" % TIME, x)
+            start = seconds(m.group(1)) if m else None
+            who, words = speaker(x[m.end():] if m else x)
+            if who is None and m is None:
+                back = re.match(r"\s*([^\W\d_][^:\n.?!,;]{0,39}?)\s+[\[(]?(%s)[\])]?\s*$" % TIME, x)      # "Anna  00:01:02" on a line of its own
+                if back:
+                    who, start, words = back.group(1), seconds(back.group(2)), ""
+            words = " ".join(words.split())
+            if not words:
+                if who or start is not None:
+                    waiting = (start if start is not None else waiting and waiting[0], who or (waiting and waiting[1]))
+                continue
+            if waiting:
+                start, who, waiting = start if start is not None else waiting[0], who or waiting[1], None
+            if who is None and start is None and out and out[-1][2]:
+                who = out[-1][2]
+            out.append((start, None, who, words))
+    if not out:
+        raise Bad("no words were found in the file")
+    return out
+
+
+def candidates(turns, known):
+    """Capitalised words inside a sentence, that is, possible names, with how often they occur."""
+    n = collections.Counter()
+    for *_, text in turns:
+        for m in re.finditer(r"(?<![.!?…:\"“„]\s)(?<!^)(?<![\w'’-])([^\W\d_a-z][\w'’-]*(?:\s+[^\W\d_a-z][\w'’-]*)*)", text):
+            w = m.group(1)
+            if w[0].isupper() and len(w) > 1 and w.casefold() not in known:
+                n[w] += 1
+    return n
+
+
+def load(path):
+    try:
+        key = json.loads(pathlib.Path(path).read_text(encoding="utf-8-sig"))
+    except json.JSONDecodeError as e:
+        raise Bad("the key is no valid JSON (line %d)" % e.lineno)
+    if not isinstance(key, dict) or not isinstance(key.get("speakers"), dict) or not isinstance(key.get("names"), dict) or not isinstance(key.get("ignore", []), list):
+        raise Bad("the key needs \"speakers\" and \"names\" as pairs, and \"ignore\" as a list")
+    for part in ("speakers", "names"):
+        for i, v in enumerate(key[part].values(), 1):
+            if v and not (isinstance(v, str) and ALLOWED.fullmatch(v)):
+                raise Bad("%s, entry %d: the replacement has to be a code such as P03 or INT, or a description in brackets such as [colleague 1]" % (part, i))
+    return key
+
+
+def inside(child, parent):
+    return pathlib.Path(parent).resolve() in pathlib.Path(child).resolve().parents
+
+
+def look(source, keyfile):
+    turns, keyfile = read(source), pathlib.Path(keyfile)
+    if keyfile.exists():
+        raise Bad("the key exists already; it is not written over")
+    who = collections.Counter(w for _, _, w, _ in turns if w)
+    names = candidates(turns, {w.casefold() for w in who})
+    keyfile.parent.mkdir(parents=True, exist_ok=True)
+    keyfile.write_text(json.dumps({"speakers": {w: "" for w in who}, "names": {w: "" for w, _ in names.most_common()}, "ignore": []}, indent=1, ensure_ascii=False), encoding="utf-8")
+    print("Key written. To be filled in by a person: %d speakers, %d possible names. Move what is no name to \"ignore\"; add names in lower case and names that are missing." % (len(who), len(names)))
+    if any(w is None for _, _, w, _ in turns):
+        print("%d passages have no speaker." % sum(w is None for _, _, w, _ in turns))
+    return 0
+
+
+def make(source, keyfile, target, pause=5.0):
+    turns, key, target = read(source), load(keyfile), pathlib.Path(target)
+    if target.exists():
+        raise Bad("the clean copy exists already; it is not written over")
+    review = pathlib.Path(keyfile).parent / (target.stem + ".review.txt")
+    if target.parent.resolve() == pathlib.Path(keyfile).parent.resolve() or inside(keyfile, target.parent):
+        raise Bad("the key lies in the folder of the clean copy; keep them apart")
+    if review.exists():
+        raise Bad("a review list of this name exists already; it is not written over")
+    speakers = {unicodedata.normalize("NFC", k): v for k, v in key["speakers"].items()}
+    names = {unicodedata.normalize("NFC", k).strip(): v for k, v in {**speakers, **key["names"]}.items() if v and k.strip()}
+    names = {k: v for k, v in names.items() if not re.fullmatch(r"(?i)(speaker|participant|interviewer|moderator|teilnehmer|sprecher)?\s*\d*", k)}
+    pattern = re.compile(r"(?<!\w)(?:%s)(?!\w)" % "|".join(re.escape(n) for n in sorted(names, key=len, reverse=True))) if names else None
+    used, auto, open_, lines, unclear = collections.Counter(), collections.Counter(), collections.defaultdict(list), [], 0
+
+    def change(text):
+        for tag, rx in FOUND:
+            text, n = rx.subn(tag, text)
+            auto[tag] += n
+        if pattern:
+            def swap(m):
+                used[m.group(0)] += 1
+                return names[m.group(0)]
+            text = pattern.sub(swap, text)
+        return text
+    joined, before = [], None
+    for start, end, who, text in turns:
+        code = speakers.get(who, "") if who else ""
+        gap = start - before if start is not None and before is not None else 0
+        last = joined[-1] if joined else None
+        if last and last["who"] == who and gap < pause and (start is None or last["start"] is None or start - last["start"] < 60) and end is not None:
+            last["text"] += " " + text
+        else:
+            joined.append({"start": start, "who": who, "code": code or "UNKNOWN", "text": text, "gap": gap})
+        before = end if end is not None else None
+    for i, t in enumerate(joined, 1):
+        text, n = UNCLEAR.subn("[unclear]", t["text"])
+        unclear += n
+        text = change(text)
+        pre = "[pause %d s] " % t["gap"] if t["gap"] >= pause else ""
+        lines.append("L%03d %s %s: %s%s" % (i, clock(t["start"]), t["code"], pre, text))
+        if t["code"] == "UNKNOWN":
+            open_["Who is speaking?"].append("L%03d" % i)
+        if n:
+            open_["Listen again: unclear"].append("L%03d" % i)
+    clean = "\n".join(lines) + "\n"
+    ignore = {str(x).casefold() for x in key.get("ignore", [])}
+    for w, n in candidates([(None, None, None, re.sub(r"\[[^\]]*\]", "", x.split(": ", 1)[1])) for x in lines], ignore | {"i", "unclear"}).most_common():
+        open_["A name? It is in no list"].append("%s (%d)" % (w, n))
+    low = clean.casefold()
+    for name in names:
+        n = len(re.findall(r"(?<!\w)%s(?!\w)" % re.escape(name.casefold()), low))
+        if n:
+            open_["A listed name, in other letters (perhaps an ordinary word)"].append("%s (%d)" % (name, n))
+    for name, v in key["names"].items():
+        if not v and name.casefold() not in ignore:
+            open_["In the key without a replacement"].append(name)
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(clean, encoding="utf-8")
+    log = ["Private: this list may hold names. Keep it with the key.", "", "Replaced:"] + ["  %s -> %s: %d" % (n, names[n], c) for n, c in used.most_common()] + ["  %s: %d" % (t, c) for t, c in auto.items() if c]
+    for title, entries in open_.items():
+        log += ["", title] + ["  " + x for x in entries]
+    log += ["", "By a person, line by line: rare jobs, places, dates, family, health, stories that only one person can have lived. Do the words fit the recording where a finding will rest on them?"]
+    review.write_text("\n".join(log) + "\n", encoding="utf-8")
+    print("Clean copy: %d lines. Replaced: %d names, %d addresses, links or numbers. Unclear places: %d." % (len(lines), sum(used.values()), sum(auto.values()), unclear))
+    for title, entries in open_.items():
+        print("Open, %s: %d" % (title[:1].lower() + title[1:], len(entries)))
+    print("Details in the review list beside the key. A person reads the clean copy before it goes anywhere.")
+    return 1 if open_ else 0
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    sub = ap.add_subparsers(dest="do", required=True)
+    for name in ("look", "make"):
+        p = sub.add_parser(name)
+        p.add_argument("source")
+        p.add_argument("--key", required=True)
+        if name == "make":
+            p.add_argument("--out", required=True)
+            p.add_argument("--pause", type=float, default=5.0, help="show pauses from so many seconds on (only where the file has times for the end)")
+    a = ap.parse_args(argv)
+    try:
+        return look(a.source, a.key) if a.do == "look" else make(a.source, a.key, a.out, a.pause)
+    except UnicodeDecodeError:
+        print("Not done: the file is not UTF-8 text; save it as UTF-8 first", file=sys.stderr)
+    except (Bad, OSError, zipfile.BadZipFile, KeyError) as e:
+        print("Not done: %s" % e, file=sys.stderr)
+    return 2
+
+
+if __name__ == "__main__":
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8")
     sys.exit(main())
 ```
 
