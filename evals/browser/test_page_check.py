@@ -205,6 +205,52 @@ if have:
     sound("a button that answers", page("<button>Send</button>", "button:hover{background:#ddd}"), args=("--view", "desktop", "--only", "BRC-33"))
     broken("a menu that disappears on a small screen", page("<nav style='overflow:hidden;height:52px;white-space:nowrap'>" + "<button>Section</button> " * 8 + "</nav>"), "BRC-02", "BRC-03", args=("--view", "mobile"))
     sound("a page on which Tab begins in the middle", page("<button>One</button><button>Two</button><button id=x>Gone</button><button>Three</button><button>Four</button><script>x.focus();x.remove()</script>", "button{margin:4px}"))
+    # ---- under a pointer
+    send = "<button class=k>Send the order</button>"
+    r, _ = broken("a button whose text fades under a pointer", page(send, ".k{transition:all .3s}.k:hover{color:#aaa;background:#eee}"), "BRC-41")
+    case("the values are those at the end of the transition", r["findings"][0]["measured"]["ink"] == "#aaaaaa" and r["findings"][0]["measured"]["back"] == "#eeeeee", r["findings"])
+    sound("a button that changes both colours", page(send, ".k:hover{color:#fff;background:#246}"))
+    broken("only the ground changes, through the card around the text", page("<div class=c><p class=t>Delivery on Friday</p></div>", ".c{padding:24px}@media(hover:hover){.c:hover{background:#333}}"), "BRC-41")
+    broken("a nested rule for the text inside", page("<a class=l href=#a>Read <span>the terms</span></a>", ".l{color:#0b3d91;&:hover span{color:#b9c7e6}}"), "BRC-41")
+    broken("a script changes the colour", page("<button onmouseenter=\"this.style.color='#ccc'\" onmouseleave=\"this.style.color=''\">Send</button>"), "BRC-41")
+    broken("a gradient comes under a pointer", page(send, ".k:hover{background:linear-gradient(#fff,#888)}"), "BRC-41", status="inconclusive")
+    broken("too pale already without a pointer: said once", page("<a class=p href=#a>Terms</a>", ".p{color:#999}.p:hover{color:#aaa}"), "BRC-11")
+    sound("a disabled button is not pointed at", page("<button class=k disabled>Send</button>", ".k:hover{color:#ccc}"))
+    r = call(page(send, ".k:hover{color:#ccc}"), "--view", "mobile")[1]
+    case("nothing hovers on a touch screen", r["results"]["BRC-41"] == {"mobile, light": "not applicable"}, r["results"]["BRC-41"])
+    # ---- structure and size of text
+    broken("a level of headings is left out", page("<h1>Stay</h1><p>Text</p><h2>Rooms</h2><p>Text</p><h4>Beds</h4><p>Text</p>"), "BRC-42")
+    broken("the same with roles", page("<h1>Stay</h1><p>Text</p><div role=heading aria-level=3>Rooms</div><p>Text</p>"), "BRC-42")
+    sound("back up by several levels, and a part that begins again", page("<h1>Stay</h1><h2>Rooms</h2><h3>Beds</h3><h4>Pillows</h4><h2>Meals</h2><h3>Breakfast</h3>"))
+    sound("a hidden heading in between does not count, one for screen readers does", page("<h1>Stay</h1><h4 hidden>Old</h4><h2 style='position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)'>Rooms</h2><h3>Beds</h3><p>Text</p>"))
+    fine = "<p style='font-size:%s'>Tickets can be returned until two days before the event.</p>"
+    broken("a sentence in tiny letters", page(fine % "9px"), "BRC-43")
+    sound("the same sentence a little larger", page(fine % "12px"))
+    broken("a tiny mark is only something to look at", page("<p>Room 4 <span style='font-size:9px'>NEW</span></p>"), "BRC-43", status="warning")
+    sound("a small number above the line", page("<p>Area 40 m<sup style='font-size:9px'>2</sup></p>"))
+    broken("a project can ask for more", page(fine % "13px"), "BRC-43", config={"thresholds": {"text": 14, "text_source": "guideline of the project"}})
+    # ---- patterns that make products look alike
+    broken("a title filled with a gradient", page("<h1 style='font-size:48px;background:linear-gradient(90deg,#7c3aed,#2563eb);-webkit-background-clip:text;background-clip:text;color:transparent'>Plan the week</h1>"), "BRC-44", status="warning")
+    sound("a title on a plain ground", page("<h1 style='font-size:48px;color:#5b21b6'>Plan the week</h1>"))
+    card = "<div %s style='width:300px;padding:16px;%s'><p>Three parcels wait for you</p></div>"
+    broken("a box with a stripe as border", page(card % ("", "border:1px solid #ddd;border-left:4px solid #2563eb;border-radius:8px")), "BRC-45", status="warning")
+    broken("a stripe drawn as shadow", page(card % ("", "background:#f3f4f6;box-shadow:inset 4px 0 0 #16a34a")), "BRC-45", status="warning")
+    broken("a stripe drawn by ::before", page(card % ("class=z", "border:1px solid #ddd;position:relative"), ".z::before{content:'';position:absolute;left:0;top:0;bottom:0;width:5px;background:#db2777}"), "BRC-45", status="warning")
+    sound("a message with a stripe", page(card % ("role=alert", "border:1px solid #ddd;border-left:4px solid #b91c1c")))
+    sound("a quotation", page("<blockquote style='border-left:4px solid #2563eb;background:#f3f4f6;padding:16px'>It arrived on time.</blockquote>"))
+    sound("a grey line at the side", page(card % ("", "border-left:4px solid #999;background:#f3f4f6")))
+    sound("the chosen one of a list", page("<div role=listbox aria-label=Mail>" + card % ("role=option aria-selected=true tabindex=0", "background:#eef;border-left:4px solid #2563eb") + "</div>"))
+    nest = "border:1px solid #bbb;border-radius:%dpx;padding:20px"
+    broken("a box in a box in a box", page("<h1>Trip</h1><p>Leaves on Monday from the north gate.</p><section style='%s'><h2>Day one</h2><div style='%s'><p>Morning</p><div style='%s'><p>Harbour walk</p><p>Two hours, with a guide.</p></div></div></section><p>Bring good shoes and a coat.</p>" % (nest % 24, nest % 12, nest % 4)), "BRC-46", status="warning")
+    sound("a box in a box, with a field and a button in it", page("<h1>Trip</h1><p>Leaves on Monday from the north gate.</p><section style='%s'><h2>Day one</h2><div style='%s'><p>Morning</p><label>Name <input></label> <button>Book</button></div></section><p>Bring good shoes and a coat.</p>" % (nest % 24, nest % 12)))
+    sound("a frame around the whole page is no box", page("<div style='%s'><h1>Trip</h1><section style='%s'><h2>Day one</h2><div style='%s'><p>Harbour walk</p></div></section></div>" % (nest % 40, nest % 24, nest % 12)))
+    trio = lambda tag, look, sign: "<h1 style='font-size:40px'>Parcels</h1><div style='display:flex;gap:24px'>" + "".join("<%s style='flex:1;%s'>%s<h2 style='font-size:20px'>%s</h2><p>%s</p></%s>" % (tag, look, sign, h, w, tag) for h, w in (("Fast", "Orders leave the same day."), ("Safe", "Every parcel is insured."), ("Fair", "Returns cost you nothing."))) + "</div>"
+    sign = "<span style='display:block;width:40px;height:40px;background:#dbeafe;border-radius:10px'><svg width=20 height=20 aria-hidden=true style='margin:10px'><circle cx=10 cy=10 r=8 /></svg></span>"
+    broken("three equal cards with a sign above the heading", page(trio("div", "border:1px solid #ddd;padding:24px", sign)), "BRC-47", status="warning")
+    broken("the same with emoji and without a frame", page(trio("article", "", "<div style='font-size:32px;width:40px'>&#128640;</div>")), "BRC-47", status="warning")
+    sound("the same three without a sign", page(trio("div", "border:1px solid #ddd;padding:24px", "")))
+    face = "<img alt='' width=48 height=48 src='data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7'>"
+    sound("three people with their pictures", page(trio("div", "border:1px solid #ddd;padding:24px", face)))
     # ---- longer texts
     stretch = "<button style='width:150px;height:44px;overflow:hidden;white-space:nowrap'>Add to order</button>"
     r, _ = broken("a button without room for a longer language", page(stretch), "BRC-03", args=every)

@@ -45,6 +45,13 @@
 | BRC-38 | One short word is left on the last line of a title | observation | standard | note |  |
 | BRC-39 | Numbers in a column are not set to be compared | observation | standard | note |  |
 | BRC-40 | Nothing leads in the first view | observation | standard | note |  |
+| BRC-41 | Text does not stand out while a pointer rests on it | measured | standard | major | WCAG 2.2, 1.4.3, in the state under a pointer |
+| BRC-42 | A heading level is left out | measured | standard | minor | related to WCAG 2.2, 1.3.1; technique G141. No criterion by itself |
+| BRC-43 | Text to be read is very small | measured | standard | major | none; the limit of 11 CSS pixels is set here and can be changed by the project |
+| BRC-44 | Letters filled with a gradient | observation | standard | note |  |
+| BRC-45 | A box with a coloured stripe at one side | observation | standard | note |  |
+| BRC-46 | Boxes in boxes in boxes | observation | standard | note |  |
+| BRC-47 | Equal blocks, each a small picture above a heading | observation | standard | note |  |
 
 - **measured**: the same page gives the same answer. **observation**: something to look at, never a fault by itself. **engine**: found by axe-core 4, given with `--axe`; without it the check reads `unverified`.
 - **quick** for a first idea, **standard** for everyday work, **comprehensive** for handover: more sizes, reduced motion, text at 200 %, longer texts and Vietnamese letters, both simulated.
@@ -67,7 +74,7 @@ One finding stands for one cause: the same check on the same component with the 
   "states": [{"name": "error", "start": "?state=error", "steps": []}],
   "dialogs": [{"open": {"role": "button", "name": "Delete"}}],
   "stretch": ["long", "vietnamese", "large-text", "rtl"],
-  "thresholds": {"target": 44, "target_source": "touch guideline of the project"},
+  "thresholds": {"target": 44, "target_source": "touch guideline of the project", "text": 12, "text_source": "type scale of the project"},
   "levels": {"BRC-08": "minor"},
   "exceptions": [{"check": "BRC-11", "where": "Terms", "reason": "brand colour until March", "by": "Ana, design lead"}],
   "fixed_display": false
@@ -88,6 +95,10 @@ One finding stands for one cause: the same check on the same component with the 
 | Focus | any visible change counts | whether the change is strong enough |
 | Keyboard | arrow keys inside lists, tabs and menus; radio groups | elements that get their click from a script and have no role: look for them by hand |
 | Targets | links in a sentence, room around a small target | the finger |
+| Under a pointer | disabled controls, touch screens, text that is too pale without a pointer (BRC-11 says that once) | what a pointer opens elsewhere on the page; more than 60 kinds of things |
+| Heading levels | going back up by several levels, hidden headings, the level the page begins with | whether a heading says what follows |
+| Small text | short marks are only something to look at; raised numbers, drawings | distance, eyesight and the real size on a device |
+| Look alike (BRC-44 to 47) | quotations, messages and chosen rows with a stripe; two boxes deep; a dialog or the frame of the page; blocks to choose from, or with photographs | whether the brief gives a reason. Never a fault: judge each with `xnm-visual-design-review` |
 | Equals that differ | fewer than four of a kind, more than one that differs | why |
 
 A simulated language shows where text has no room. It says nothing about a translation.

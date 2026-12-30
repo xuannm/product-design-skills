@@ -67,7 +67,7 @@ flowchart TD
 ```
 
 ## What is checked
-40 checks: layout, cut text, overlap, contrast, names, keyboard and focus, size of targets, motion, longer languages, Vietnamese letters, right to left, equal things that differ, and places where composition or finish may be weak. All of them, with their limits and the configuration of a project: [catalogue](../plugins/process/xnm-product-design/skills/xnm-browser-check/references/checks.md). Scenarios and evidence: [format](../plugins/process/xnm-product-design/skills/xnm-browser-check/references/scenarios.md).
+47 checks: layout, cut text, overlap, contrast, also under a pointer, very small text, heading levels, names, keyboard and focus, size of targets, motion, longer languages, Vietnamese letters, right to left, equal things that differ, and places where composition or finish may be weak or look like a template. All of them, with their limits and the configuration of a project: [catalogue](../plugins/process/xnm-product-design/skills/xnm-browser-check/references/checks.md). Scenarios and evidence: [format](../plugins/process/xnm-product-design/skills/xnm-browser-check/references/scenarios.md).
 
 | Set | For | Looks at |
 | --- | --- | --- |

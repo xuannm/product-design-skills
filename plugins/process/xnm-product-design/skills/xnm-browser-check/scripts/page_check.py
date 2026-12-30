@@ -71,8 +71,8 @@ def read_config(path, known):
         raise Wrong("checks: not known: %s" % ", ".join(sorted(set(c["checks"]) - set(known))))
     if set(c.get("stretch", [])) - set(STRETCH):
         raise Wrong("stretch: there are %s" % ", ".join(STRETCH))
-    if set(c.get("thresholds", {})) - {"target", "target_source"}:
-        raise Wrong("thresholds: only target, with target_source")
+    if set(c.get("thresholds", {})) - {"target", "target_source", "text", "text_source"}:
+        raise Wrong("thresholds: only target and text, each with its source (target_source, text_source)")
     names = set()
     for s in c.get("states", []):
         if not s.get("name") or s["name"] in names or not isinstance(s.get("steps", []), list):
@@ -206,6 +206,26 @@ def static_checks(book, tab, ctx, config, width, stretched=False):
     if book.on("BRC-33"):
         a = ask("answers")
         J("BRC-33", ctx, [item(f, "no rule for :hover or :active applies to it", "something changes when it is pointed at or pressed; a script may do that") for f in a["items"]] if not a["blind"] else [], bool(a["asked"]) and not a["blind"])
+    if book.on("BRC-42"):
+        h = ask("levels")
+        J("BRC-42", ctx, [item(f, "level %d comes after level %d (\"%s\")" % (f["level"], f["last"], f["before"]), "level %d; the size is set in the style" % (f["last"] + 1)) for f in h["items"]], h["asked"])
+    if book.on("BRC-43") and not stretched:
+        limits, bad = config.get("thresholds", {}), []
+        least, source = limits.get("text", 11), " (%s)" % limits["text_source"] if limits.get("text_source") else ""
+        for f in ask("small", least):
+            if f["runs"]:
+                bad.append(item(f, "\"%s\" is set in %g pixels" % (f["text"], f["size"]), "text to read in at least %g CSS pixels%s; 14 to 16 is usual" % (least, source), "%g" % f["size"], measured={"size": f["size"], "need": least}))
+            elif f["size"] < least - 1:
+                bad.append(item(f, "the short text \"%s\" is set in %g pixels" % (f["text"], f["size"]), "larger, or not needed to be read", "short %g" % f["size"], status="warning"))
+        J("BRC-43", ctx, bad)
+    if book.on("BRC-44"):
+        J("BRC-44", ctx, [item(f, "the letters of \"%s\" are filled with a gradient" % f["text"], "one colour, unless the gradient says something here") for f in ask("gradientText")])
+    if book.on("BRC-45"):
+        J("BRC-45", ctx, [item(f, "a stripe of %g pixels at its %s edge (%s)" % (f["wide"], f["side"], f["ink"]), "a sign that says what it means, or no stripe", f["ink"]) for f in ask("stripes")])
+    if book.on("BRC-46"):
+        J("BRC-46", ctx, [item(f, "boxes three deep, for example %s" % f["inner"], "one box; inside it headings, room and lines") for f in ask("boxes")])
+    if book.on("BRC-47"):
+        J("BRC-47", ctx, [item(f, "%d equal blocks, each with a small picture above a heading and a text" % f["n"], "size and place by weight, or a plain list; if they are equal and the pictures help, all is well") for f in ask("triplets")])
     if book.on("BRC-02", "BRC-05", "BRC-06", "BRC-18", "BRC-19", "BRC-22", "BRC-26"):
         cs = ask("controls")
         live = [c for c in cs if (c["drawn"] or c["stand"]) and not c["disabled"]]
@@ -340,6 +360,45 @@ def keyboard_checks(book, tab, ctx):
     book.judge("BRC-14", ctx, [item(c, "Tab never reaches it%s" % (" (tabindex is %d)" % c["tab"] if c["tab"] < 0 else ""), "it can be reached and used without a mouse", c["where"]) for c in missed], bool(names))
 
 
+def pointer_checks(book, ctx, view, make, most=60):
+    """Contrast of texts while a pointer rests on them, in a fresh page. What is too pale without a pointer is BRC-11."""
+    if not book.on("BRC-41"):
+        return
+    if view["touch"]:
+        book.set("BRC-41", ctx, "not applicable")                         # nothing hovers there
+        return
+    tab = make()
+    try:
+        ask, bad, looked = lambda what, arg=None: tab.page.evaluate("([w, a]) => window.__pageCheck(w, a)", [what, arg]), [], 0
+        n = ask("hoverable")
+        if n > most:
+            book.notes.append("%s: %d kinds of things to point at; the first %d were looked at for contrast under a pointer." % (ctx, n, most))
+        for i in range(min(n, most)):
+            tab.page.mouse.move(0, 0)
+            rest = {f["where"]: f for f in ask("hoverSeen", i)["parts"]}
+            at = ask("hoverAt", i)
+            if not at:
+                continue                                                  # it is gone or covered: BRC-06
+            tab.page.mouse.move(at["x"], at["y"])
+            now = ask("hoverSeen", i)
+            if not now["on"]:
+                continue
+            looked += 1
+            for f in now["parts"]:
+                was = rest.get(f["where"], {})
+                if f["exempt"] or was.get("ratio", 99) < was.get("need", 0):
+                    continue
+                if "why" in f:
+                    if "why" not in was:
+                        bad.append(item(f, "cannot be measured under a pointer: %s" % f["why"], "at least %s:1" % f["need"], f["why"], status="inconclusive"))
+                elif f["ratio"] < f["need"] and (f["ink"], f["back"]) != (was.get("ink"), was.get("back")):
+                    bad.append(item(f, "under a pointer %s on %s: %.2f:1 (\"%s\"%s)" % (f["ink"], f["back"], f["ratio"], f["text"], "; before %.2f:1" % was["ratio"] if "ratio" in was else ""), "at least %s:1 there too" % f["need"], f["ink"] + f["back"], measured={k: f[k] for k in ("ink", "back", "ratio", "need", "size", "weight")}))
+        same = {(f["where"], f["key"]): f for f in bad}
+        book.judge("BRC-41", ctx, list(same.values()), looked > 0)
+    finally:
+        tab.close()
+
+
 def dialog_checks(book, browser, source, setting, ctx, config, make):
     """Each dialog in a fresh page: open with the keyboard, walk, close with Escape."""
     if not book.on("BRC-17"):
@@ -464,6 +523,7 @@ def run(browser, source, views, themes, states, book, config, axe, folder, local
                     engine_checks(book, tab, ctx, axe)
                 finally:
                     tab.close()
+                pointer_checks(book, ctx, v, lambda: make(v, theme, state))
                 if not state["name"]:
                     dialog_checks(book, browser, source, None, ctx, config, lambda: make(v, theme, state))
                 if state["name"] or theme != themes[0]:
@@ -512,7 +572,7 @@ def consolidate(book, primary=()):
     groups = collections.OrderedDict()
     for f in book.found:
         generic = "." not in f.get("kin", "") or book.checks[f["check"]]["area"] in ("layout",) and f["check"] != "BRC-05"
-        who = f.get("kin") if not generic or f["check"] in ("BRC-11", "BRC-20", "BRC-23", "BRC-09") else f.get("shape") if f["check"] in ("BRC-03", "BRC-13") and f.get("shape") else f.get("where")
+        who = f.get("kin") if not generic or f["check"] in ("BRC-11", "BRC-20", "BRC-23", "BRC-09", "BRC-41") else f.get("shape") if f["check"] in ("BRC-03", "BRC-13") and f.get("shape") else f.get("where")
         key = (f["check"], f["status"], f.get("key") or "", who)
         groups.setdefault(key, []).append(f)
     out = []

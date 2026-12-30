@@ -16,6 +16,16 @@ python evals/browser/test_page_check.py --require --axe node_modules/axe-core/ax
 ```
 Without `--require` a missing browser ends the tests with "SKIP", which is no pass.
 
+## Measured on 30 December 2026: BRC-41 to BRC-47
+Run by the author's assistant with Chromium 159. The rules were written from the names of the faults; the pages were first opened by the script.
+
+| Pages | Result |
+| --- | --- |
+| 44 made for a test: 19 kinds of fault on two pages each, 6 sound | all 14 measurable kinds found on both pages, endless movement only in the set `comprehensive`; before, 11. All 5 kinds of look that is seen everywhere are named as something to look at; before, 1. No false fault on the sound pages |
+| 88 pages of free templates from npm (Start Bootstrap, Tabler, Gentelella), one size | Left-out heading levels: the same 19 pages as the rule heading-order of axe-core, none more, none less (69 without). Text too pale under a pointer on 11 pages, one more could not be measured; the ground was compared with the pixels of a picture on five of them and was the same. Two pages with blocks to look at: one was three people with photographs, now left out |
+
+The 44 pages share one arrangement and hold one fault each. Nobody has said what a person would call a pattern on the 88 pages, so what was missed there is not known.
+
 ## Cases
 64 cases, 24 for prototypes (PT) and 40 for visual checks (VQ), 30 of them held out. `expect` names skills of which one has to lead. `here` says what the assistant can do: drive a browser, only look at a preview, or neither. `mode` says whether a file may be changed. Written before any run; `expect` and `checks` are not changed after one.
 

@@ -207,6 +207,8 @@ None of these is forbidden. Each is right somewhere. A finding needs three thing
 | GEN-22 | The maker's own habit: one recipe for every product, whatever it sells | it suits this content, whatever was made before | seen side by side, products of one maker look alike; the single user does not notice | change it only for something this content does better |
 | GEN-23 | Unusual for its own sake: a title cut in two, a field nobody recognises, a metaphor with a caption, a list pulled apart | never | people read the design instead of the content | the familiar way, with character in type, picture and colour |
 
+`xnm-browser-check` finds places for four of them in a page that opens: gradient in letters (BRC-44, GEN-05), boxes three deep (BRC-46, GEN-02), equal blocks with a small picture above a heading (BRC-47, GEN-03 and GEN-13), nothing first (BRC-40, GEN-10); and a coloured stripe at the side of a box (BRC-45, near GEN-15). It says where; the three questions above stay with you.
+
 ## Tests
 - **Exchange:** change name and logo to those of a competitor. Still fine? Then name what is interchangeable, with the place.
 - **Grey and small:** what is left of the character?
