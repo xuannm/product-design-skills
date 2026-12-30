@@ -28,7 +28,7 @@ This skill carries no industry knowledge. Read the industry or topic from the re
 ## Process
 1. **Check the inputs.** A baseline without a confirmed change log gets notes that say "first baseline" or the notes wait; changes are never written from memory.
 2. **Write the summary first:** what this baseline is for, the three to five changes that matter most in plain words, what readers must do, and what is still open. A reader who stops after this page knows enough to act.
-3. **Plan the document** as portrait pages (A4, 595 × 842, so that it reads on a phone and prints):
+3. **Plan the document** as portrait pages (A4, 595 × 842, so that it reads on a phone and prints; text 12 or larger, tables 11, sources and page numbers 9.5; what does not fit goes onto a further page):
    | Page | Holds |
    |---|---|
    | Cover | Product, baseline name, date, author, status, link to the saved version |

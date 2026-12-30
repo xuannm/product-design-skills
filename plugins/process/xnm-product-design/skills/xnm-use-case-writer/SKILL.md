@@ -80,7 +80,7 @@ Priority: Must / Should / Could · Frequency of use: high / medium / low
 1. **UC catalogue** (Excel / doc): `UC-ID | Name | Channel | Actor | States allowed | Priority | No. of A | No. of E | REQ | ScreenID | Status (Draft/Review/Approved)`. Second sheet: detail of each UC in the template.
 2. **UC × state matrix** (the product's own states as columns): each cell is Allowed / Limited / Locked. Lets the team see restrictions at a glance.
 3. **FigJam diagram** (load the Figma diagram guidance first): flowchart for the main flow + A/E branches; sequence diagram when several systems are involved (client ↔ server ↔ third party). One diagram per UC, diagram name = UC-ID.
-4. **Storyboard in Figma** (only when the user agrees to write to the file; load the Figma writing guidance first): a page `UC Storyboard`, one row per UC: instances/clones of the screens in step order, the step number and action under each screen, A/E branches on the row below. Never edit the original screens.
+4. **Storyboard in Figma** (only when the user agrees to write to the file; load the Figma writing guidance first): a page `UC Storyboard`, one frame of 1920 × 1080 per UC, a second one after five steps, letters of 24 or larger: instances/clones of the screens in step order, the step number and action under each screen, A/E branches on the row below. Never edit the original screens.
 
 End with the open questions and the UCs still missing (suggest running `xnm-abnormal-case-finder`).
 

@@ -51,7 +51,7 @@ This skill carries no industry knowledge. Read the industry or topic from the re
 | What is left out | Silent | A short list of what is not on the roadmap, and why |
 
 ## Output
-A table (rows: themes; columns: horizon, problem, outcome, evidence, owner, measure, confidence) and, where a FigJam or Figma connection exists and the user agrees, the same as a board. Then:
+A table (rows: themes; columns: horizon, problem, outcome, evidence, owner, measure, confidence) and, where a Figma connection exists and the user agrees, the same as a page that can be shown: kind `roadmap` in `document-pages.md` in the references of `xnm-figma-production`. The table stays in the file it came from; the page shows horizons and themes. Then:
 ```
 ## Goals and scope of this roadmap
 ## Not on the roadmap, and why

@@ -70,6 +70,7 @@ A strategy for the experience joins four things: how the business wants to win, 
 | STR-11 | Where goals pull apart, one goes first and the price is said |
 
 ## Output
+**To show it, or as PDF:** 10 to 15 pages in Figma, each with one statement and its picture: the ask, why customers leave, where we stand, what we give up, principles as trade-offs, goal to work, journey, do and leave, from today to the target. Rules, an example and the script: `document-pages.md` in the references of `xnm-figma-production`. As text, short:
 ```
 # UX strategy – <product> – <period>
 ## Diagnosis (with evidence): who, need, what they use today, business

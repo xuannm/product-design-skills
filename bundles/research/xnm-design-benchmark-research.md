@@ -508,7 +508,7 @@ Slide writing rules:
 
 - The slide title is the slide's conclusion, not its subject ("Two of the five apps allow activation from the lock screen; the other three do not", not "Entry point comparison").
 - One idea per slide. Split any table beyond 6 rows or 6 columns.
-- Tables first, text second: anything that fits a table, matrix or diagram is not written as sentences. No paragraphs on a slide; word limits are in `references/slide-style.md`. Longer reasoning goes in the slide notes.
+- Pictures first: screens side by side, a chart, a map of positions. A table where values are looked up, one slide in five. What fits a picture or a table is not written as sentences. No paragraphs on a slide; word limits are in `references/slide-style.md`. Longer reasoning goes in the slide notes.
 - The evidence label and source sit at the foot of the slide that makes the claim; the full source list is in the appendix.
 
 ## Check before delivery
@@ -655,7 +655,7 @@ Each report is a record in the team's research library. The cover always carries
 
 - No logo, no brand colour.
 - Colours: one neutral blue accent `#2563EB`; title text `#0F172A`; body text `#1E293B`; secondary text `#64748B`; background `#FFFFFF`; tint `#F1F5F9`; rules `#E2E8F0`. Good `#16A34A`, medium `#D97706`, poor `#DC2626`.
-- Font: Inter throughout. Slide title 40–48 Bold; subtitle 24–28 SemiBold; body 20–24 Regular; table text 18–20; captions and sources 14–16.
+- Font: Inter throughout. Slide title 40–48 Bold; subtitle 24–28 SemiBold; body 28–32 Regular; table text 24; captions and sources 20 (on a slide 1920 wide; what does not fit is divided, not made smaller).
 - Cover and section slides: accent background, white text. Content slides: white background.
 
 ---

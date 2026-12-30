@@ -1,6 +1,6 @@
 ---
 name: xnm-figma-production
-description: "Build, change or check a design in Figma as real layers: automatic layout, named layers, editable text, components with properties, variables, styles, prototype links, and proof of what was written. Also find out what the Figma connection here can do, and prepare a hand-over when it cannot write. Use for put this into Figma, build these screens in Figma, change this in our file, is this file editable or ready for developers, what was detached, clean this file up. Not for deciding the look (use xnm-art-direction), organising a library (use xnm-design-library-structure), checking against a design system (use xnm-design-system-lint), an HTML prototype (use xnm-figma-to-prototype) or only the texts in a frame (use xnm-figma-english-editor)."
+description: "Build, change or check a design in Figma as real layers: automatic layout, named layers, editable text, components with properties, variables, styles, prototype links, and proof of what was written. Also find out what the Figma connection here can do, and prepare a hand-over when it cannot write. Use for put this into Figma, build these screens in Figma, change this in our file, is this file editable or ready for developers, what was detached, clean this file up. Also for a document in Figma (strategy, findings, journey map, blueprint) as slides or A4 pages for PDF. Not for deciding the look (use xnm-art-direction), organising a library (use xnm-design-library-structure), checking against a design system (use xnm-design-system-lint), an HTML prototype (use xnm-figma-to-prototype) or only the texts in a frame (use xnm-figma-english-editor)."
 ---
 
 # Figma Production
@@ -33,6 +33,8 @@ Look at the tools that are really there and sort them by `references/connection.
 | Reads only | Check, measure, and hand over the changes: `references/without-writing.md` |
 | None | Hand over; ask for an export or pictures if the present state matters |
 
+**A document, not a screen** (strategy, findings, roadmap, journey map, blueprint, spec, notes): it stands on pages of one size, slide or A4, with letters that can be read and a picture before a table. Rules, 17 kinds of pages and the script: `references/document-pages.md`.
+
 ## Whose file
 - **Writing needs a yes for this file.** "Build it in Figma" with a link is a yes for that file. Without a link: a new file, and the question which team it belongs to when there are several.
 - An existing file: read `references/changing.md` first. What was not named stays as it is.
@@ -60,6 +62,7 @@ Look at the tools that are really there and sort them by `references/connection.
 | FGP-07 | In an existing file only named layers are changed; before and after are compared by reading |
 | FGP-08 | The way back exists before the first change and is told |
 | FGP-09 | Checks that were not run, and tests that were only thought through, are listed as such |
+| FGP-10 | A document stands on pages (1920 × 1080 or A4), never in one long frame; nothing is made smaller to fit |
 
 ## Weak and strong
 | Weak | Strong |

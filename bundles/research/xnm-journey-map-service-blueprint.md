@@ -64,7 +64,7 @@ Then mark: steps where a failure reaches the customer, waits, hand-offs between 
 | Opportunity | "Make returns delightful." | "Put the return label in the order page; owner: fulfilment; measure: contacts about returns." |
 
 ## Output
-A table per map (phases as columns, lanes as rows) and, where a FigJam or Figma connection exists and the user agrees, the same drawn as a board. Then:
+A table per map (phases as columns, lanes as rows) and, where a Figma connection exists and the user agrees, the same drawn as pages: slides or A4, the feelings as a line, touches as icons, the lines of the blueprint between its lanes, letters that can be read. More than five phases go onto a further page. How: `document-pages.md` in the references of `xnm-figma-production`, kinds `journey` and `blueprint`. FigJam only for working on it together in a session. Then:
 ```
 ## Opportunities (ranked): pain point, phase, evidence, owner, measure
 ## Assumptions to validate, and with which method

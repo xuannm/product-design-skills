@@ -1,0 +1,438 @@
+{
+ "name": "UX strategy: Greenbox",
+ "format": "slide",
+ "font": "Inter",
+ "colors": {
+  "primary": "#0F4C3A",
+  "tint": "#EAF3EE",
+  "accent": "#E2562B",
+  "ink": "#14211C",
+  "soft": "#56665F",
+  "line": "#CFDCD5",
+  "good": "#1F7A54",
+  "bad": "#B3261E"
+ },
+ "pages": [
+  {
+   "kind": "cover",
+   "title": "Dinner without thinking about it",
+   "sub": "UX strategy for the vegetable box, next 18 months",
+   "by": "Greenbox, an invented company",
+   "date": "Draft for the decision in June"
+  },
+  {
+   "kind": "statement",
+   "title": "What we ask you to decide",
+   "text": "Win the third box, not the first order.",
+   "numbers": [
+    {
+     "value": "62%",
+     "label": "leave before the third box"
+    },
+    {
+     "value": "9/12",
+     "label": "did not know what to cook"
+    },
+    {
+     "value": "3",
+     "label": "bets instead of eleven projects"
+    }
+   ],
+   "source": "Invented example. Source: 12 interviews, May; order data, March to May"
+  },
+  {
+   "kind": "bars",
+   "title": "People leave because of the cooking, not because of the price",
+   "unit": "%",
+   "items": [
+    {
+     "label": "No idea what to cook",
+     "value": 41,
+     "mark": true
+    },
+    {
+     "label": "Too much left over",
+     "value": 27,
+     "mark": true
+    },
+    {
+     "label": "Delivery time",
+     "value": 14
+    },
+    {
+     "label": "Price",
+     "value": 11
+    },
+    {
+     "label": "Other",
+     "value": 7
+    }
+   ],
+   "source": "Invented example. Source: 12 interviews, May; order data, March to May"
+  },
+  {
+   "kind": "line",
+   "title": "After the third box, customers stay",
+   "unit": "%",
+   "max": 100,
+   "x": [
+    "Box 1",
+    "Box 2",
+    "Box 3",
+    "Box 4",
+    "Box 5",
+    "Box 6",
+    "Box 7"
+   ],
+   "series": [
+    {
+     "name": "All",
+     "values": [
+      100,
+      58,
+      38,
+      35,
+      33,
+      32,
+      31
+     ]
+    },
+    {
+     "name": "With recipe",
+     "values": [
+      100,
+      79,
+      66,
+      63,
+      61,
+      60,
+      59
+     ],
+     "mark": true
+    }
+   ],
+   "source": "Invented example. Source: 12 interviews, May; order data, March to May"
+  },
+  {
+   "kind": "quote",
+   "title": "What it sounds like",
+   "text": "The box is lovely. Then I stand there at six with a celeriac.",
+   "who": "P7, two children, left after box two",
+   "source": "Invented example. Source: 12 interviews, May; order data, March to May"
+  },
+  {
+   "kind": "map",
+   "title": "Nobody holds the place: fresh from the farm and decided for me",
+   "x": [
+    "I plan myself",
+    "Planned for me"
+   ],
+   "y": [
+    "Any origin",
+    "From the farm"
+   ],
+   "points": [
+    {
+     "name": "Supermarket",
+     "x": 0.15,
+     "y": 0.2
+    },
+    {
+     "name": "Meal kit",
+     "x": 0.85,
+     "y": 0.28
+    },
+    {
+     "name": "Weekly market",
+     "x": 0.08,
+     "y": 0.85
+    },
+    {
+     "name": "Greenbox",
+     "x": 0.72,
+     "y": 0.82,
+     "us": true,
+     "from": [
+      0.3,
+      0.66
+     ]
+    }
+   ],
+   "source": "Invented example. Judgement of the team, not yet tested with customers"
+  },
+  {
+   "kind": "canvas",
+   "title": "We give up choice in order to be better at the evening",
+   "factors": [
+    "Price",
+    "Choice",
+    "Freshness",
+    "Ideas",
+    "Little waste",
+    "Effort"
+   ],
+   "series": [
+    {
+     "name": "Meal kit",
+     "values": [
+      2,
+      3,
+      2.5,
+      4.5,
+      4,
+      4
+     ]
+    },
+    {
+     "name": "Supermarket",
+     "values": [
+      4.5,
+      5,
+      2,
+      1,
+      2,
+      1.5
+     ]
+    },
+    {
+     "name": "Greenbox",
+     "values": [
+      3,
+      1.5,
+      5,
+      4,
+      4.5,
+      3.5
+     ],
+     "us": true
+    }
+   ],
+   "source": "Invented example. Judgement of the team, not yet tested with customers"
+  },
+  {
+   "kind": "tradeoffs",
+   "title": "Three principles, and what each one costs",
+   "items": [
+    {
+     "left": "Decided for you",
+     "right": "Everything adjustable",
+     "at": 0.2,
+     "why": "One suggestion first. Changing it takes a second step."
+    },
+    {
+     "left": "Fits tonight",
+     "right": "Special dishes",
+     "at": 0.15,
+     "why": "30 minutes at most, even if it looks less grand."
+    },
+    {
+     "left": "New vegetables",
+     "right": "Known vegetables",
+     "at": 0.68,
+     "why": "One surprise in a box, never three."
+    }
+   ]
+  },
+  {
+   "kind": "tree",
+   "title": "Three bets lead to the third box",
+   "root": "Twice as many customers reach box three",
+   "branches": [
+    {
+     "label": "Tonight",
+     "leaves": [
+      "Dish on the day",
+      "Uses what is still there"
+     ]
+    },
+    {
+     "label": "Right amount",
+     "leaves": [
+      "Size by household",
+      "Pause in one step"
+     ]
+    },
+    {
+     "label": "Rescue",
+     "leaves": [
+      "What spoils first",
+      "Soup of the week"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "journey",
+   "title": "The box is a joy at the door and a worry at six",
+   "source": "Invented example. Source: 12 interviews, May; order data, March to May",
+   "phases": [
+    {
+     "name": "Order",
+     "does": "Compares sizes, takes the middle one",
+     "feels": 0.6,
+     "touch": [
+      "web"
+     ],
+     "pain": "Which size is right for four?",
+     "chance": "Ask for people, not for kilos",
+     "basis": "researched"
+    },
+    {
+     "name": "Receive",
+     "does": "Unpacks with the children",
+     "feels": 1.7,
+     "touch": [
+      "box",
+      "person"
+     ],
+     "chance": "Name one dish on the lid",
+     "basis": "researched"
+    },
+    {
+     "name": "Six o'clock",
+     "does": "Looks for a recipe on the phone",
+     "feels": -1.6,
+     "touch": [
+      "phone",
+      "clock"
+     ],
+     "pain": "Every recipe needs something else",
+     "chance": "A dish from what is there",
+     "basis": "researched"
+    },
+    {
+     "name": "End of week",
+     "does": "Throws away what is soft",
+     "feels": -1.1,
+     "touch": [
+      "box"
+     ],
+     "pain": "Bad conscience",
+     "chance": "Say on Thursday what to use first",
+     "basis": "researched"
+    },
+    {
+     "name": "Next box",
+     "does": "Forgets to pause, then cancels",
+     "feels": -0.4,
+     "touch": [
+      "mail",
+      "phone"
+     ],
+     "pain": "Cancelling is easier than pausing",
+     "chance": "Pause in the reminder itself",
+     "basis": "assumed"
+    }
+   ]
+  },
+  {
+   "kind": "blueprint",
+   "title": "The dish for tonight fails where stock and recipe do not meet",
+   "source": "Invented example. Judgement of the team, not yet tested with customers",
+   "steps": [
+    {
+     "name": "Box is packed",
+     "front": "Message: on its way",
+     "back": "Packs what the harvest gives",
+     "support": "Harvest list"
+    },
+    {
+     "name": "Box arrives",
+     "customer": "Takes it in",
+     "front": "Driver, lid with a dish",
+     "back": "Reports delivered",
+     "support": "Route planning"
+    },
+    {
+     "name": "Suggestion",
+     "customer": "Opens the app at five",
+     "front": "One dish, 30 minutes",
+     "back": "Matches content and recipe",
+     "support": "Real content of the box",
+     "fail": "support"
+    },
+    {
+     "name": "Cooking",
+     "customer": "Cooks, says what is left",
+     "front": "Steps, large letters",
+     "back": "Updates what is left",
+     "support": "Recipe library"
+    },
+    {
+     "name": "Next box",
+     "customer": "Keeps, changes, pauses",
+     "front": "Reminder with a pause",
+     "back": "Closes the order",
+     "support": "Payment",
+     "wait": "back"
+    }
+   ]
+  },
+  {
+   "kind": "choice",
+   "title": "What we do, and what we leave this year",
+   "yes": [
+    "One dish for tonight",
+    "Size by household",
+    "Pause in one step"
+   ],
+   "no": [
+    "Points and rewards",
+    "Own video channel",
+    "Boxes put together freely"
+   ]
+  },
+  {
+   "kind": "targets",
+   "title": "We know that it works when these three move",
+   "items": [
+    {
+     "label": "Customers who reach box three",
+     "from": 38,
+     "to": 60,
+     "unit": "%"
+    },
+    {
+     "label": "Customers who cook on the day of delivery",
+     "from": 22,
+     "to": 50,
+     "unit": "%"
+    },
+    {
+     "label": "Vegetables thrown away",
+     "from": 30,
+     "to": 15,
+     "unit": "%"
+    }
+   ],
+   "source": "Invented example. Source: 12 interviews, May; order data, March to May"
+  },
+  {
+   "kind": "roadmap",
+   "title": "Learn first, then build, then widen",
+   "lanes": [
+    {
+     "name": "Now",
+     "items": [
+      "Card with a dish in 200 boxes",
+      "Pause link in the reminder"
+     ]
+    },
+    {
+     "name": "Next",
+     "items": [
+      "Dish from the real content",
+      "Size by household"
+     ]
+    },
+    {
+     "name": "Later",
+     "items": [
+      "What spoils first",
+      "Open only if box three rises"
+     ]
+    }
+   ]
+  }
+ ]
+}

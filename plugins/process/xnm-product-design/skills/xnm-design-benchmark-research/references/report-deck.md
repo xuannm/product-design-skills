@@ -37,7 +37,7 @@ Slide writing rules:
 
 - The slide title is the slide's conclusion, not its subject ("Two of the five apps allow activation from the lock screen; the other three do not", not "Entry point comparison").
 - One idea per slide. Split any table beyond 6 rows or 6 columns.
-- Tables first, text second: anything that fits a table, matrix or diagram is not written as sentences. No paragraphs on a slide; word limits are in `references/slide-style.md`. Longer reasoning goes in the slide notes.
+- Pictures first: screens side by side, a chart, a map of positions. A table where values are looked up, one slide in five. What fits a picture or a table is not written as sentences. No paragraphs on a slide; word limits are in `references/slide-style.md`. Longer reasoning goes in the slide notes.
 - The evidence label and source sit at the foot of the slide that makes the claim; the full source list is in the appendix.
 
 ## Check before delivery
