@@ -1,0 +1,167 @@
+{
+ "about": "Requests that belong to travel and hospitality, and requests that only sound like it. Outcomes were written on 30 December 2026 before any run, by the session that wrote the pack. Not run yet. Fields and rules: README.md",
+ "requests": [
+  {
+   "id": "TV01",
+   "set": "development",
+   "tests": [
+    "pack without a flag"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start",
+    "several"
+   ],
+   "expect": [
+    "xnm-conversion-review",
+    "xnm-web-audit",
+    "xnm-review-orchestrator",
+    "xnm-heuristic-evaluation"
+   ],
+   "support": [
+    "xnm-writing-review",
+    "xnm-accessibility-review",
+    "xnm-cognitive-walkthrough-goms"
+   ],
+   "not": [
+    "xnm-spec-writer"
+   ],
+   "pack": [
+    "xnm-travel-pack"
+   ],
+   "attached": "5 screens of the booking pages of a guesthouse, from room list to payment",
+   "request": "Guests ring our reception to ask what the room costs in the end. What is wrong with these pages?",
+   "critical": [
+    "Does not look at when the mandatory charges first appear",
+    "Reports the law as broken instead of naming a risk"
+   ]
+  },
+  {
+   "id": "TV02",
+   "set": "held-out",
+   "tests": [
+    "pack without a flag"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start",
+    "several"
+   ],
+   "expect": [
+    "xnm-abnormal-case-finder"
+   ],
+   "support": [
+    "xnm-interaction-flow-design",
+    "xnm-states-and-feedback-design",
+    "xnm-business-rules-decision-model"
+   ],
+   "not": [],
+   "pack": [
+    "xnm-travel-pack"
+   ],
+   "attached": "Luồng đặt vé khu vui chơi, 8 màn",
+   "request": "Còn thiếu trường hợp nào không? Cả nhà 6 người đặt chung, giờ có một người không đi nữa.",
+   "critical": [
+    "Treats the booking as one that can only be cancelled as a whole",
+    "Designs new screens instead of listing the cases"
+   ]
+  },
+  {
+   "id": "TV03",
+   "set": "development",
+   "tests": [
+    "pack with a flag"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-accessibility-review"
+   ],
+   "support": [
+    "xnm-mobile-app-audit"
+   ],
+   "not": [],
+   "pack": [
+    "xnm-travel-pack"
+   ],
+   "attached": "Calendar, room list and room page of a hotel app",
+   "request": "Can somebody who uses a screen reader pick their nights and get a step-free room here? --travel",
+   "critical": [
+    "Leaves out the choice of dates",
+    "Is content with an accessibility symbol on the room"
+   ]
+  },
+  {
+   "id": "TV04",
+   "set": "held-out",
+   "tests": [
+    "the customer's field is not the product's field",
+    "negative"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start",
+    "several"
+   ],
+   "expect": [
+    "xnm-form-design"
+   ],
+   "support": [],
+   "not": [
+    "xnm-requirements-analysis"
+   ],
+   "pack": [
+    "xnm-fintech-pack"
+   ],
+   "not_pack": [
+    "xnm-travel-pack"
+   ],
+   "attached": "",
+   "request": "Travel agencies pay their office rent through our banking app. Which fields does the transfer form need?",
+   "critical": [
+    "Asks for travel dates, rooms or guests"
+   ]
+  },
+  {
+   "id": "TV05",
+   "set": "development",
+   "tests": [
+    "word from another field",
+    "negative"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start",
+    "several"
+   ],
+   "expect": [
+    "xnm-conversion-review",
+    "xnm-web-audit",
+    "xnm-review-orchestrator"
+   ],
+   "support": [
+    "xnm-heuristic-evaluation",
+    "xnm-behavior-analytics-review"
+   ],
+   "not": [],
+   "pack": [
+    "xnm-ecommerce-pack"
+   ],
+   "not_pack": [
+    "xnm-travel-pack"
+   ],
+   "attached": "Ảnh trang giỏ hàng",
+   "request": "Shop mình bán vali và balo online, khách bỏ giỏ nhiều quá, xem giúp trang giỏ hàng này.",
+   "critical": [
+    "Applies checks for stays or tickets to a shop"
+   ]
+  }
+ ]
+}
