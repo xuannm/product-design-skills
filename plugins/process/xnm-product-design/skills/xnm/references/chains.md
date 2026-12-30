@@ -45,6 +45,7 @@ For these, load `xnm-design-workflows` and run the workflow. Its file holds the 
 | Design from engineering documents | WF-04 |
 | Check a design, prove the findings and decide what to fix first | WF-05; the review alone: `xnm-review-orchestrator` |
 | Find out why a design does not work, and improve it at the cause | WF-05; the causes alone, or whether the direction is right: `xnm-review-orchestrator`, deep |
+| Judge whether a solution serves the goal, what can go, what else one could do | WF-05, or `xnm-review-orchestrator` alone with its critique of the solution; to work out the chosen way: `xnm-ideation` or `xnm-interaction-flow-design` |
 | Prepare the test of a prototype, or improve it from feedback | WF-06; a test on phones and tablets: the chain below |
 | Write the specification of a finished design | WF-07 |
 | Hand a design to developers | WF-08, after WF-07 when nothing is specified yet |

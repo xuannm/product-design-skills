@@ -128,7 +128,7 @@ Answer in one screen, before any stage:
 |---|---|---|---|---|
 | 1 Direction | The direction is decided and written down, or the feature is a small change to something known | `xnm-discovery-plan` (what is known and what would sink it), `xnm-design-benchmark-research`, `xnm-ux-strategy`; the slides below | Problem, benchmark, direction, principles, what is not done; a deck | Every statement about users, market or rivals has a source or is called an assumption |
 | 2 Requirements | Requirements with scope exist | WF-01; WF-12 when research exists | Brief, requirements with IDs, what success is | Each requirement says who needs it and why; the scope says what is out |
-| 3 Flow and technology | An agreed flow with its states exists | WF-04 with documents of engineering; without them `xnm-interaction-flow-design`, `xnm-states-and-feedback-design` and the feasibility check of `xnm-technical-input-to-design` | Two or three ways to solve it, the chosen flow, state list, question register | No way rests on something known to be impossible; each unknown has an assumption and a way out |
+| 3 Flow and technology | An agreed flow with its states exists | WF-04 with documents of engineering; without them `xnm-interaction-flow-design`, `xnm-states-and-feedback-design` and the feasibility check of `xnm-technical-input-to-design`; before the choice `solution-critique.md` of `xnm-review-orchestrator`: does each way serve the goal, which steps can go | Two or three ways to solve it, the chosen flow, state list, question register | No way rests on something known to be impossible; each unknown has an assumption and a way out |
 | 4 First prototype | A clickable one answers the question already | WF-03 | A plain HTML prototype of the main task with one or two failures | It was opened, and the main task can be completed |
 | 5 Look and final screens | The question is only whether the order works | WF-11 when the look is open; WF-13 | Screens with all states, texts and sizes, in the team's design | Barriers removed; every state of stage 3 has a screen |
 | 6 In the hand | A link is enough | The choice below | The prototype on the device, or the exact steps that are left to the user | NTP-06: what was built, started and installed is said apart |
@@ -755,7 +755,7 @@ An answer overturns the flow: go back to S3 for that part and keep the rest. No 
 | An earlier review exists | Say what is fixed, what remains and what is new. Old findings keep their numbers; new ones go on from the last. What was rejected with a reason is not raised again without something new |
 | Reviews disagree about the same point | Keep the higher level and give both reasons. If only users can settle it, it goes to WF-06 |
 | Many findings, or one that came back after a repair | S2 also names what lies behind them, with rival causes and how sure, and S4 puts changes at the cause first |
-| The question is whether this is the right solution at all | S2 with its deep review: what the design trades, the strongest case for it, keep, change one part or think again |
+| The question is whether this is the right solution at all | S2 as a critique of the solution (`solution-critique.md` in the references of `xnm-review-orchestrator`): does it serve the goal, which steps can go, what would be simpler, alternatives with what they cost. S3 and S4 only if faults were found too |
 | The fixes come back | Repeat S2 and S3 for the changed screens and those they lead to |
 
 ## When something is missing

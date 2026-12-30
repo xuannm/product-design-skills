@@ -1,6 +1,6 @@
 # xnm-review-orchestrator
 
-> Route and run a design review: choose the review skills that fit, run them, merge the findings into one report, find what causes them and what to improve. Use when asked to review a design and no single review skill is named, or why a design does not work. Not for work outside review (use xnm), research conclusions (use xnm-research-review) or for sending approved findings to the team (use xnm-review-publisher).
+> Route and run a design review: choose the review skills that fit, run them, merge the findings into one report, find what causes them and what to improve; judge the solution itself. Use when asked to review a design and no single review skill is named, why a design does not work, whether it serves the business goal, which steps are needless, or what a simpler way would be. Not for work outside review (use xnm), research conclusions (use xnm-research-review) or for sending approved findings to the team (use xnm-review-publisher).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -30,9 +30,9 @@ Work these out from the material and the request, and state in one line what you
 1. **Channel and industry**: mobile app · web · a channel an industry pack adds. The industry (a flag such as `--fintech`, or `Industry: health`) decides the industry pack each skill applies.
 2. **Stage**: exploration (flow not fixed) · fixing the flow · finishing the UI · before dev handover · after release.
 3. **Inputs available**: Figma links with node-ids (UX / UI), translation Excel, Word specs, use cases, test/analytics data, brand or client guideline.
-4. **Goal**: find release blockers · full review · compare options · prepare a critique · check one specific area.
+4. **Goal**: find release blockers · full review · compare options · is this the right solution, what can go, what else could one do (`references/solution-critique.md`; no chain of skills needed) · prepare a critique · check one specific area.
 5. **Markets and languages** (affects RTL and the law that applies).
-6. **Depth**: quick (one pass, at most three skills) · standard · deep (every relevant chain step, several separate looks, causes and the direction itself: `references/deep-review.md`). Taken from `--quick`, `--deep` or the user's words, such as "thorough", "what is really wrong here"; standard when nothing is said.
+6. **Depth**: quick (one pass, at most three skills) · standard · deep (every relevant chain step, several separate looks, evidence for and an attempt to refute every finding, causes, the solution itself, impact and effort: `references/deep-review.md`). Taken from `--quick`, `--deep` or the user's words, such as "thorough", "expert review", "what is really wrong here"; standard when nothing is said.
 
 ## Step 2 – Choose the chain of skills
 ### By stage
@@ -82,6 +82,7 @@ An industry pack adds the industry's own channel audit and topic skills; when a 
 - Run each skill in order; independent skills may run in parallel where the environment supports it (for example xnm-design-system-lint and xnm-ui-pixel-qa).
 - Bring every finding into the standard format of `xnm-review-publisher` (`id, rule_code, severity, screen_id, node_id, file_key, title, evidence, suggestion, confidence, verification, status`).
 - Write nothing to Figma until the user approves.
+- **No evidence, no finding.** Each has a place, what is seen there, its effect on somebody's task and what this rests on. Taste is no finding (`references/deep-review.md`, part 2).
 - **Try to refute before you report.** Open the place again for every critical finding (standard and deep: every major one too) and ask: is it there, would somebody meet it, is it meant, is it taken care of elsewhere? Drop, lower or narrow what does not stand. A risk to safety, money, data or access that cannot be proved becomes "to verify", never dropped. Deep: all of `references/deep-review.md`.
 
 ## Level conversion
@@ -101,7 +102,7 @@ Convert every finding to the published level before merging or publishing. When 
 2. **Look for what lies behind them** (standard and deep). Where several findings may have one cause, or one came back after a repair: `references/root-causes.md`. Two or three possible causes from different layers, what speaks for and against, how sure, the cheapest check, then the change at the cause. The findings keep their rows. No common cause: say nothing about it. Quick: one sentence, if a cause is plain to see.
 3. Order: safety → legal/compliance → task blockers → quality → cosmetics.
 4. Clearly separate **Measured** / **Inferred** / **To verify**.
-5. A one-page report for managers + an appendix per skill. If an earlier review is in the project, give each of its findings a state: fixed, remains, moved, rejected, accepted for now, not seen. **What was rejected with a reason is not raised again** unless the reason no longer holds, there is new evidence or somebody can be harmed. Details: `references/deep-review.md`, part 5.
+5. A one-page report for managers + an appendix per skill. If an earlier review is in the project, give each of its findings a state: fixed, remains, moved, rejected, accepted for now, not seen. **What was rejected with a reason is not raised again** unless the reason no longer holds, there is new evidence or somebody can be harmed. Details: `references/deep-review.md`, part 7.
 6. Save a run summary where the project already keeps such notes or the run is scheduled, otherwise offer it (for example `runs/<date>-<feature>.md`): scope, skills run, each finding with number, cause, state, decision and its reason.
 
 ## Overall report template
@@ -109,9 +110,9 @@ Convert every finding to the published level before merging or publishing. When 
 # Consolidated review – <feature> – <date>
 Channel · Industry · Stage · Market · Skills run: <list> · Skills skipped and why
 Summary: Critical <n> · Major <n> · Minor <n> · To verify <n>
-## The direction: keep · change one part · think again, and why (deep only)
+## The solution: serves the goal? what can go? keep · change one part · think again, and why (deep, or when asked)
 ## What lies behind it (cause, layer, findings, for and against, how sure, cheapest check)
-## Improvements in order (safety and legal first; at most 5; change at the cause, what it resolves, quick repair)
+## Improvements in order (safety and legal first; at most 5; change at the cause, what it resolves, impact, effort as an estimate, quick repair)
 ## Findings by screen (standard table)
 ## What works well
 ## Against the previous run (if any)
@@ -128,9 +129,9 @@ Standard mode, no questions; use the configuration saved in the project (file ke
 
 # A review that goes deep
 
-For `--deep`, "a thorough review", a costly or disputed decision, or a design that has been repaired several times. A quick review stays quick: it takes only "Try to refute it" for its critical findings.
+For `--deep`, "a thorough review", a costly or disputed decision, or a design that has been repaired several times. A quick review stays quick: it takes only part 2, and part 3 for its critical findings.
 
-**Order:** frame → separate looks → refute → causes → direction → last time → report.
+**Order:** frame → separate looks → evidence → refute → causes → solution → what first → last time → report. None of these is left out in a deep review; one that has no result gets one line that says so.
 
 ## 1. Separate looks
 Two experts who review the same screens find different faults: in eleven studies any two of them agreed on 5 to 65 % of the problems. One look, however careful, is one sample. So look several times, each time as somebody else and with another question.
@@ -151,14 +152,29 @@ Take three to five that fit the design and add the look of the industry pack. Th
 
 **Say what it was.** Several looks in one conversation are one reviewer with several questions, and several sessions of one model share their blind spots. Neither is "reviewed by five experts". Write: "looked at in four passes by one assistant".
 
-## 2. Try to refute it
-Take every critical and major finding, and each one whose repair is costly. **Go back to the material**, not to your own text: reading one's own reasons again mostly confirms them, and an assistant that corrects itself without looking anything up does not reliably get better.
+## 2. Only what has evidence
+A point enters the findings only with all four: **where** (screen, element, version), **what is seen there**, **what it does to whom in which task**, and **what this rests on**:
+
+| Rests on | Is | Can carry |
+|---|---|---|
+| **measured** | a value with its two inputs or its tool | the fact; the effect still needs a reason |
+| **data** | a test, analytics, tickets, with source, date, number of people | how often, for whom |
+| **rule** | a requirement, a standard, a decision on record, the design system, with its place | that it departs from it |
+| **observed** | seen in the picture, the file or the running page, and anybody can look | that it is there |
+| **inferred** | concluded: what a tap would do, what people will think | never more than "to verify" until somebody looks |
+
+No place, or nothing seen: out. Do not look for evidence for a point one likes; look at the place and write what is there.
+
+**Opinion, or a finding?** Take away "I", "feels", "modern", "clean", "dated", "nicer", "users will not like it". Is something left that somebody else can see, and a person whose task gets harder? If yes, write that. If no, it is taste: leave it out, or one line under "matters of taste" if the user asked for them. "Best practice" and "other apps do it" are no evidence either; name what goes wrong here.
+
+## 3. Try to refute it
+**Every finding, small ones too.** Critical and major ones get all six questions, minor ones the first three. **Go back to the material**, not to your own text: reading one's own reasons again mostly confirms them, and an assistant that corrects itself without looking anything up does not reliably get better.
 
 | Question | If not |
 |---|---|
 | Is it really there, at this place, in this version? | drop it |
 | Would somebody meet it in a real task? Who? | lower it or drop it |
-| Is it a fault, or is it meant? Look for a reason in the brief, the users, the brand, a decision on record | drop it, or say what the choice costs (part 4) |
+| Is it a fault, or is it meant? Look for a reason in the brief, the users, the brand, a decision on record | drop it, or say what the choice costs (part 5) |
 | Does something else on the screen or in the flow already take care of it? | drop it or make it narrower |
 | Does the principle named hold here? (`principles.md` in the references of `xnm-heuristic-evaluation`) | another reason, or none: then it is taste |
 | Is the repair better than what is there, also for the others who use it? | keep the finding, change the proposal |
@@ -169,20 +185,33 @@ Then ask the other way round: **what did no look see?** Screens nobody opened, s
 
 In the report one line: "Of 24 points, 17 stood; 4 were dropped, 3 are to be verified." Name a dropped point only if the reader is likely to raise it.
 
-## 3. Causes
+## 4. Causes
 `root-causes.md`. This is the main part of a deep review: the reader decides about causes, not about 17 rows.
 
-## 4. The direction, not only the faults
+## 5. The solution, not only the faults
 A design can be free of faults and still be the wrong answer; and one with faults can be right at the core.
 
-1. **What does it trade?** Name one to three trades with both sides and who pays: "Everything on one page: quick for those who come back, much at once for those who come first." No trade in sight: look at what the opposite design would do better.
+1. **What does it trade?** Name one to three trades with both sides and who pays: "Everything on one page: quick for those who come back, much at once for those who come first."
 2. **The strongest case for it.** Write in two or three sentences how its designer would defend it at their best, so that they would say "yes, that is why". Reasons on record go first; otherwise mark it as assumed. If you cannot, you have not understood it yet: ask before you judge.
-3. **Is there a direction that serves the goal better?** At most two, truly different in how the task is done, not in the look. For each: what gets better, what gets worse, what has to be true for it. No drawings and no redesign unless asked.
-4. **Verdict:** **keep the direction** and correct · **change one part** (which) · **think again** (why, and what first). Add what would change this verdict. To keep it is a full result; do not invent an alternative to have one.
+3. **Goal, needless steps, simpler ways, alternatives with what they cost:** `solution-critique.md`. In a deep review at least the goal and the steps; alternatives when the goal is not served, or served only in part.
+4. **Verdict:** **keep the direction** and correct · **change one part** (which) · **think again** (why, and what first). Add what would change this verdict. To keep it is a full result.
 
-A decision on record is quoted, and opened again only with new evidence. "Think again" shortly before the release also says what can still go out and what the delay costs. Points of the direction are for a person to decide and get no level; only faults have levels.
+A decision on record is quoted, and opened again only with new evidence. "Think again" shortly before the release also says what can still go out and what the delay costs. Points about the solution are for a person to decide and get no level; only faults have levels.
 
-## 5. What happened last time
+## 6. What first: impact and effort
+Put **improvements** in order, not single findings: one change at a cause can settle five.
+
+- **Impact:** high, if it removes a critical fault or helps most people in the main task; medium, if it helps some people there or most people elsewhere; low otherwise. Say in half a line why: which findings, whose task. Without data on how many, "most" is an assumption, called so.
+- **Effort:** small, if words, order or existing parts change on a screen or two; medium, if a part or a screen is made new; large, if the flow, the data, the service or several teams change. **This is an estimate from the design.** The people who will build it have the last word; ask them for the ones where the order hangs on it.
+
+| | Small effort | Large effort |
+|---|---|---|
+| **High impact** | **now** | **plan**, with a quick repair meanwhile |
+| **Low impact** | **with other work** at the same place | **leave**, and say so |
+
+Medium impact goes between. Critical faults and duties by law come first whatever the effort; if the real repair is large, its quick repair is first. An improvement that others need goes before them. More than about ten, or several people who decide: `xnm-prioritization`.
+
+## 7. What happened last time
 Look for an earlier review: `runs/`, a tracker of `xnm-review-publisher`, a critique record, decisions (`DEC-`). None: go on without a word about it. Otherwise give each earlier finding one state:
 
 | State | When | In the report |
@@ -198,10 +227,13 @@ New findings go on from the last number. **A rejected finding is raised again on
 
 Keep the record where the project already keeps such notes, otherwise offer to: number, finding, cause, state, decision and reason, date, who. Nothing goes into a design file or a tracker without a yes.
 
-## The report
-Order: verdict on the direction in one or two sentences → what lies behind it → improvements in order → the findings table → what works and stays → last time → not judged. Leave out what is empty. The first half page has to be enough for the person who decides.
+## The check before it goes out
+Where Python runs: write the review as JSON and run `python scripts/review_check.py review.json` (the form stands at the top of the script). It stops a finding without place, effect or evidence, one that nobody tried to refute, a cause without a rival, an alternative without a drawback, a critical fault that no improvement takes up, and an order that hides it. Correct what it names; do not fill a field only to get past it. It reads the form. **Whether the finding is true it cannot know**, and the report does not call itself "verified" because of it. Without Python go through the same points by hand and say so.
 
-**Sources:** how much evaluators differ: Morten Hertzum and Niels Ebbe Jacobsen, "The Evaluator Effect: A Chilling Fact About Usability Evaluation Methods", International Journal of Human-Computer Interaction 15 (2003). Self-correction without outside feedback: Jie Huang and others, "Large Language Models Cannot Self-Correct Reasoning Yet" (ICLR 2024), about reasoning tasks, carried over to reviews by us. The looks, the questions and the states are our own.
+## The report
+Order: verdict on the solution in one or two sentences → what lies behind it → improvements with impact, effort and what to do now → the findings table → what works and stays → last time → not judged. Leave out what is empty. The first half page has to be enough for the person who decides.
+
+**Sources:** how much evaluators differ: Morten Hertzum and Niels Ebbe Jacobsen, "The Evaluator Effect: A Chilling Fact About Usability Evaluation Methods", International Journal of Human-Computer Interaction 15 (2003). Self-correction without outside feedback: Jie Huang and others, "Large Language Models Cannot Self-Correct Reasoning Yet" (ICLR 2024), about reasoning tasks, carried over to reviews by us. The looks, the kinds of evidence, the questions, the scale for impact and effort and the states are our own judgement.
 
 ---
 
@@ -257,7 +289,7 @@ For each cause:
 - **what it costs and what it could break**, and for whom;
 - **a quick repair**, if the cause cannot be changed now, called that, with what stays unresolved.
 
-**What first:** harm, loss and blocked tasks at once, by a quick repair if need be. Then the cause that resolves most for people in the main task at a bearable cost. A large change that rests on a guess gets its check first. For a long list: `xnm-prioritization`.
+**What first:** harm, loss and blocked tasks at once, by a quick repair if need be. Then the cause that resolves most for people in the main task at a bearable cost. A large change that rests on a guess gets its check first. How impact and effort are set: `deep-review.md`, part 6.
 
 ## Example (invented)
 A booking page for a hairdresser. Findings: #2 people choose a time and learn only then that their stylist is away; #5 "Any stylist" stands below the fold; #7 three different error texts for "not available"; #9 the back button loses the service chosen.
@@ -275,11 +307,369 @@ A booking page for a hairdresser. Findings: #2 people choose a time and learn on
 ## What lies behind it
 | Cause | Layer | Findings | For · against | Rival causes | How sure | Cheapest check |
 ## Improvements, in order
-| # | Change at the cause | Resolves | Remains | Costs, could break | Quick repair |
+| # | Change at the cause | Resolves | Remains | Impact | Effort | Costs, could break | Quick repair |
 ```
 Causes get letters (A, B, C); findings keep their numbers and their rows in the findings table. A short answer needs two or three sentences: this lies behind most of it, this shows it, this I would change first, this I would check before.
 
 **Sources:** the five planes: Jesse James Garrett, *The Elements of User Experience* (2nd edition 2010); the layers "system" and "organisation" are added. Limits of asking "why" five times: Alan J. Card, "The problem with '5 whys'", BMJ Quality & Safety 26 (2017), written about health care. Rival explanations and looking for what speaks against them: Richards J. Heuer, *Psychology of Intelligence Analysis* (1999). In a test the full method showed mixed results against bias (Dhami, Belton and Mandel, Applied Cognitive Psychology, 2019), so only its questions are used here, without scores.
+
+---
+
+## File: `references/solution-critique.md`
+
+# Critique of the solution
+
+Not "is this screen well made?" but "is this the right thing to make, and is there too much of it?" Use it when somebody asks whether the approach is right, what could go, what would be simpler or what else one could do; before much money goes into a design; and as part 4 of `deep-review.md`. It works alone, from a flow, a prototype, a few screens or a description, without a full review.
+
+**Order:** goal → what the design does for it → needless steps → simpler → alternatives → recommendation. Stop where the question is answered: "what can go?" needs no alternatives.
+
+## 1. What is it for?
+Write one line for each goal, in the words of the business:
+
+**goal → who has to do what differently → what in this design brings that about → how one would see it**
+
+Goals come from the brief, requirements or strategy. None there: ask one question. No answer: take the most likely goal, call it **assumed**, and say what would change with another. A sentence such as "we need a dashboard" is a solution: ask what somebody will decide with it.
+
+Look for the place where the line breaks:
+
+| Break | Sign | Say |
+|---|---|---|
+| **Another problem is solved** | the design is good at something the goal does not need | which part of the goal nothing on the screens touches |
+| **Not to be solved here** | what holds people back is price, trust, delivery or a rule | what the design can still do, and who has to move first |
+| **A stand-in for the goal** | it raises clicks, visits or entries, not what they stood for | the real result, and a second measure that would show harm |
+| **Paid by somebody else** | support, the warehouse or the customer gets the work that is saved here | who, and how much, if known |
+| **Goals against each other** | one screen is to sell, inform and collect data | which one goes first; what the others lose |
+| **At the users' cost** | the goal is reached because people do not notice | `xnm-persuasive-design-review` |
+
+Result for each goal: **serves it · in part · does not · cannot be told from this material**, with the place that shows it.
+
+## 2. Is each step needed?
+List the steps as they are, also the ones outside the screens (waiting, looking something up, asking a colleague, a mail). For each: **what would be missing, and for whom, if it were gone?**
+
+| Answer | Then |
+|---|---|
+| nothing | **take out** |
+| the same thing as at another step | **combine** |
+| something, but not yet, or not for everybody | **move**: later, or only when it applies |
+| something the system already knows or can work out | **let the system do it**, shown and easy to correct |
+| a decision only this person can make | **keep**, make it easy |
+| protection from loss, error or fraud, a proof, a duty by law or contract | **keep**, as light as it can be |
+
+Go through them in this order: what is taken out needs no simplifying.
+
+**Before a step is struck out:** ask why it is there. An approval, a second person, a reason, a summary, a confirmation or a record may protect somebody who is not in the picture. Reason found and still valid: keep it, or name what protects instead. Reason not known: "looks needless; ask [whom] what it guards against", never "remove". A step without a known reason is a question, not a fault.
+
+Fewer steps are no aim in themselves. Count what costs people something: decisions, typing, remembering, waiting, changing place. Kinds of friction and how to compare two ways: `effort.md` in the references of `xnm-interaction-flow-design`.
+
+## 3. What could be simpler?
+People who improve something tend to add and overlook what could be taken away. So look for it on purpose, from large to small:
+
+1. **The whole:** could the need be met without this feature: by a default, a message, a rule, a part that exists?
+2. **Cases:** are rare cases shown to everybody? Is one screen serving two kinds of people?
+3. **Steps:** part 2.
+4. **Choices and fields:** which answer does nobody use afterwards? Which choice is nearly always the same?
+5. **On the screen:** what says the same thing twice?
+
+For each chance: what goes, who gains what, **who loses something**, and where the work goes. Complexity that only moves to support, to a later step or to the rare case is not simpler; say so. Then walk through the new way once with the worst exception and once with somebody who does it every day. If it breaks there, it is not simpler either.
+
+## 4. What else could one do?
+Whoever sees one design judges it more kindly than beside others. So set at least **the design as it is** and **the smallest version that meets the goal** side by side, and one or two that really work differently. Three or four columns are enough.
+
+Really different means that something else brings the result about. Ways to get there: another order · somebody else does it, or the system · earlier or later · decide first, correct afterwards · by exception instead of every time · another channel · remove the reason for the task. The same steps in another layout are no alternative.
+
+Describe each as a line of steps, not as a drawing, unless drawings are asked for. Compare all on the same lines:
+
+| | As it is | Smallest | Alternative |
+|---|---|---|---|
+| How it reaches the goal | | | |
+| First time · every day | | | |
+| When something goes wrong | | | |
+| What it needs: service, data, people, rules | | | |
+| Effort (estimate, or by the team) | | | |
+| **What gets worse, for whom** | | | |
+| What has to be true for it | | | |
+| How hard to take back | | | |
+
+Every column has something under "what gets worse". An alternative without a drawback has not been thought through. Limits of technology or law that are confirmed hold for all; one that breaks them is marked so, not hidden.
+
+## 5. Recommendation
+One sentence: **keep · take away · change one part · go another way**, and why it serves the goal best. Then: what is given up; **when the other choice would win**; the assumption on which most rests and the smallest way to check it before building. If two are close, say so, and name what decides.
+
+"Keep it" is a full result. Do not make up an alternative to have one, and do not call the newest one best. None of this is measured: it is an argument from the material, and says so. The decision is a person's; if it is costly or disputed, `xnm-design-decision-record` holds it. To work out the chosen way: `xnm-ideation` or `xnm-interaction-flow-design`; to put it to people: `xnm-prototype-plan`.
+
+## Weak and strong
+| | Weak | Strong |
+|---|---|---|
+| Goal | "It does not support business goals." | "The goal is fewer empty rooms. Nothing in the flow happens when nobody comes." |
+| Step | "Too many steps, remove the approval." | "The approval stops no empty room. Ask the office manager what else it guards against; if only double use, the calendar already prevents that." |
+| Simpler | "Simplify the form." | "Purpose and number of guests are asked and shown nowhere again. Take out both; the kitchen loses a hint it may use: ask." |
+| Alternative | "Consider a modern wizard." | "No approval; whoever does not check in within ten minutes loses the room. Worse for people who come late." |
+| Recommendation | "Option B is the best solution." | "B, if people can check in at the door. If not, the reminder with one press to cancel." |
+
+## Example (invented)
+Booking a meeting room. **Goal** (given): "Rooms are booked and stand empty; that has to stop." **Flow:** choose day → choose room → purpose, guests → send → office manager approves → mail → room is taken.
+
+**Goal:** does not serve it. The design controls who books; the trouble is who does not come. **Steps:** purpose and guests: used nowhere, take out after asking the kitchen. Approval: costs half a day of waiting, and no reason is on record: ask. Mail: combine with the calendar entry.
+
+| | As it is | Smallest | Release |
+|---|---|---|---|
+| Reaches the goal by | nothing | a reminder an hour before, "still needed?", one press to cancel | check-in at the door; free again after ten minutes |
+| Every day | wait for approval | book at once | book at once, one press at the door |
+| Goes wrong | manager is away | reminder is not read: room stays empty | somebody is late and loses the room |
+| Needs | the manager's time | calendar, message | a sign or a code at each door |
+| What gets worse | – as today – | relies on people's good will | strict to latecomers; cost per door |
+| Has to be true | approval changes who comes | people know an hour before | people accept losing a room |
+
+**Recommendation:** take the approval away if no other reason for it turns up, and begin with the reminder. It can be live soon and shows how many cancel. If rooms still stand empty, add the release. **Check first:** look at one week of bookings: how many of the empty ones were known to be off an hour before?
+
+## In the report
+```
+## Does it serve the goal? (goal, given or assumed · serves, in part, does not, cannot tell · place)
+## What can go (step · what it is for · take out, combine, move, system, keep · who loses something · to ask)
+## Alternatives (the table) 
+## Recommendation · given up · when the other wins · what to check first
+```
+Leave out what was not asked. A needless step that harms people now is also a finding with a level; the rest of this page has no levels.
+
+**Sources:** overlooking what could be taken away: Gabrielle Adams, Benjamin Converse, Andrew Hales and Leidy Klotz, "People systematically overlook subtractive changes", Nature 592 (2021). Judging one design or several: Maryam Tohidi, William Buxton, Ronald Baecker and Abigail Sellen, "Getting the Right Design and the Design Right" (CHI 2006); there it was users who judged, carried over to reviewers by us. The order take out, combine, rearrange, simplify: common in work improvement, see Art Smalley, "The Art of Lean" (Lean Enterprise Institute). Excess friction against justified friction: Cass Sunstein, "Sludge Audits" (Behavioural Public Policy). Read as abstracts or pages. The breaks, the table and the rules are our own.
+
+---
+
+## File: `scripts/review_check.py`
+
+```python
+#!/usr/bin/env python3
+"""Check the form of a deep design review before it goes out, and put its improvements in order. Standard library only.
+
+  python review_check.py review.json [--json report.json]      exit code 1 if there is a FAULT, 2 if the file cannot be read
+
+What it reads (parts a review does not have are left out; "findings" is always there, empty if nothing was found):
+{"material": [{"id": "P1", "what": "Booking, screen 4, version of 12 May, 390 wide"}],
+ "findings": [{"id": 1, "level": "critical | major | minor", "where": "summary, line 'Total'", "source": "P1",
+               "seen": "the cleaning fee appears here for the first time", "effect": "whoever compared prices pays more than expected",
+               "basis": "measured | data | rule | observed | inferred", "evidence": "4.1:1, #777 on #FFF; or test of 3 May, 8 people; or REQ-012",
+               "risk": false,
+               "refuted": {"looked": "P1", "against": "the fee could stand on the listing: it does not",
+                           "result": "stands | narrower | lower | to verify | dropped"}}],
+ "causes": [{"id": "A", "text": "the price is put together only at the end", "layer": "structure", "findings": [1, 4],
+             "sure": "confirmed | likely | guess", "shown": "where it was seen, if confirmed", "rivals": ["the text is unclear"], "check": "ask who sends the price"}],
+ "improvements": [{"id": "I1", "change": "show the full price from the listing on", "resolves": [1, 4], "cause": "A",
+                   "impact": "high | medium | low", "impact_why": "all who compare", "effort": "small | medium | large",
+                   "effort_by": "estimate | team", "order": 1, "quick": false, "order_why": ""}],
+ "steps": [{"step": "manager approves", "for": "what would be missing without it; empty if not known",
+            "do": "keep | take out | combine | move | system | ask", "protects": "", "instead": ""}],
+ "alternatives": [{"name": "as it is", "goal": "how it reaches the goal", "worse": "what gets worse, for whom", "needs": "what has to be true"}]}
+"evidence" is needed for measured, data and rule. FAULT: something that has to be there is missing or contradicts itself. LOOK: often wrong,
+sometimes right; somebody decides. It reads English words only when it looks for taste. It does not see the design: a review
+without a fault here is complete in form, not proven true.
+"""
+import json, pathlib, re, sys
+
+LEVELS, BASIS = ("critical", "major", "minor"), ("measured", "data", "rule", "observed", "inferred")
+RESULTS, SURE = ("stands", "narrower", "lower", "to verify", "dropped"), ("confirmed", "likely", "guess")
+SIZES, EFFORTS = ("high", "medium", "low"), ("small", "medium", "large")
+DO = ("keep", "take out", "combine", "move", "system", "ask")
+TASTE = re.compile(r"\b(ugly|dated|old-fashioned|modern|boring|beautiful|prett(?:y|ier)|nicer|clean(?:er)?|sleek|elegant|premium|looks? (?:bad|good|off|wrong)|"
+                   r"i (?:like|dislike|prefer|find)|i (?:don't|do not) like|feels? (?:off|wrong|heavy|cheap)|not intuitive|unintuitive|best practice)\b", re.I)
+
+
+class Wrong(Exception):
+    pass
+
+
+def text(x):
+    return x.strip() if isinstance(x, str) else ""
+
+
+def rows(d, name):
+    got = d.get(name, [])
+    if not isinstance(got, list) or not all(isinstance(r, dict) for r in got):
+        raise Wrong('"%s" has to be a list of objects' % name)
+    return got
+
+
+def listed(r, name):
+    got = r.get(name, [])
+    return [str(x) for x in got] if isinstance(got, list) else [str(got)]
+
+
+def check(d):
+    """[(kind, place, what)]"""
+    if not isinstance(d, dict) or "findings" not in d:
+        raise Wrong('no "findings"; write an empty list if nothing was found')
+    out = []
+    fault = lambda place, what: out.append(("FAULT", place, what))
+    look = lambda place, what: out.append(("LOOK", place, what))
+    material = {str(m.get("id")) for m in rows(d, "material")}
+    findings, causes, better = rows(d, "findings"), rows(d, "causes"), rows(d, "improvements")
+    for name, group in (("finding", findings), ("cause", causes), ("improvement", better)):
+        ids = [str(r.get("id", "")) for r in group]
+        for i in sorted({i for i in ids if ids.count(i) > 1 or not i}):
+            fault("%s %s" % (name, i or "?"), "no number of its own")
+    alive, dropped, to_verify = {}, set(), set()
+    for f in findings:
+        me, i = "finding %s" % f.get("id", "?"), str(f.get("id", ""))
+        for key, say in (("where", "no place"), ("seen", "nothing seen is written"), ("effect", "no effect on anybody")):
+            if not text(f.get(key)):
+                fault(me, say)
+        level, basis = f.get("level"), f.get("basis")
+        if level not in LEVELS:
+            fault(me, "level is none of: " + ", ".join(LEVELS))
+        if basis not in BASIS:
+            fault(me, "what it rests on is none of: " + ", ".join(BASIS))
+        if str(f.get("source", "")) not in material:
+            fault(me, "its source is not in the material")
+        if basis in ("measured", "data", "rule") and not text(f.get("evidence")):
+            fault(me, '"%s" without the value or the source' % basis)
+        if basis == "measured" and text(f.get("evidence")) and not re.search(r"\d", f["evidence"]):
+            fault(me, "measured, and no number")
+        ref = f.get("refuted") if isinstance(f.get("refuted"), dict) else {}
+        result = ref.get("result")
+        if not text(ref.get("against")) or result not in RESULTS:
+            fault(me, "nobody tried to refute it, or the result is missing")
+        elif str(ref.get("looked", "")) not in material:
+            fault(me, "refuted without going back to the material")
+        if result == "dropped":
+            dropped.add(i)
+            if f.get("risk"):
+                fault(me, 'a risk to safety, health, money, data or access is not dropped: "to verify"')
+            continue
+        alive[i] = f
+        if result == "to verify":
+            to_verify.add(i)
+        elif basis == "inferred":
+            fault(me, 'only inferred: "to verify" until somebody has looked')
+        for key in ("seen", "effect"):
+            word = TASTE.search(text(f.get(key)))
+            if word:
+                look(me, '"%s" may be taste: write what can be seen and whom it hinders' % word.group(0))
+    if len(findings) >= 8 and all((f.get("refuted") or {}).get("result") == "stands" for f in findings if isinstance(f.get("refuted"), dict)):
+        look("findings", "all %d stood: was refuting them meant seriously?" % len(findings))
+    known = {str(c.get("id")) for c in causes}
+    for c in causes:
+        me = "cause %s" % c.get("id", "?")
+        for i in listed(c, "findings"):
+            if i not in alive:
+                fault(me, "names finding %s, which is %s" % (i, "dropped" if i in dropped else "not there"))
+        if len(set(listed(c, "findings"))) < 2:
+            look(me, "stands behind fewer than two findings; is it needed?")
+        sure = c.get("sure")
+        if sure not in SURE:
+            fault(me, "how sure is none of: " + ", ".join(SURE))
+        elif sure == "confirmed" and not text(c.get("shown")):
+            fault(me, "confirmed, and not said where it was seen")
+        elif sure != "confirmed":
+            if not [r for r in listed(c, "rivals") if r.strip()]:
+                fault(me, "no rival cause was considered")
+            if not text(c.get("check")):
+                fault(me, "%s, and no way to check it" % sure)
+    settled, first = set(), {}
+    for b in better:
+        me = "improvement %s" % b.get("id", "?")
+        if not text(b.get("change")):
+            fault(me, "no change is named")
+        got = listed(b, "resolves")
+        if not got:
+            fault(me, "resolves no finding")
+        for i in got:
+            if i not in alive:
+                fault(me, "names finding %s, which is %s" % (i, "dropped" if i in dropped else "not there"))
+        if b.get("cause") and str(b["cause"]) not in known:
+            fault(me, "names cause %s, which is not there" % b["cause"])
+        if b.get("impact") not in SIZES or not text(b.get("impact_why")):
+            fault(me, "impact without a value or a reason")
+        if b.get("effort") not in EFFORTS or b.get("effort_by") not in ("estimate", "team"):
+            fault(me, 'effort without a value, or not said whether it is an "estimate" or from the "team"')
+        if not isinstance(b.get("order"), int) or isinstance(b.get("order"), bool):
+            fault(me, "no place in the order")
+        else:
+            if b["order"] in first:
+                fault(me, "has the same place as improvement %s" % first[b["order"]])
+            first.setdefault(b["order"], b.get("id"))
+        settled |= set(got)
+    critical = {i for i, f in alive.items() if f.get("level") == "critical" and i not in to_verify}
+    for i in sorted(critical - settled) if better or critical else []:
+        fault("finding %s" % i, "critical, and no improvement takes it up")
+    ordered = sorted((b for b in better if isinstance(b.get("order"), int)), key=lambda b: b["order"])
+    waiting = False
+    for b in ordered:
+        serious = bool(set(listed(b, "resolves")) & critical)
+        if serious and waiting:
+            fault("improvement %s" % b.get("id"), "settles a critical finding and stands behind one that does not; put it first, or give the reason in order_why there")
+        waiting = waiting or (not serious and not text(b.get("order_why")))
+    for a, b in zip(ordered, ordered[1:]):
+        if worth(b, critical) < worth(a, critical) and not text(a.get("order_why")) and not set(listed(b, "resolves")) & critical:
+            look("improvement %s" % a.get("id"), "stands before %s, which brings more for less; is there a reason?" % b.get("id"))
+    for s in rows(d, "steps"):
+        me = "step '%s'" % (text(s.get("step")) or "?")
+        if s.get("do") not in DO:
+            fault(me, "what to do is none of: " + ", ".join(DO))
+        if s.get("do") == "take out":
+            if text(s.get("protects")) and not text(s.get("instead")):
+                fault(me, "taken out although it protects something, and nothing is named instead")
+            elif not text(s.get("for")):
+                fault(me, 'taken out, and not said what it was for: "ask"')
+    for a in rows(d, "alternatives"):
+        me = "alternative '%s'" % (text(a.get("name")) or "?")
+        for key, say in (("goal", "not said how it reaches the goal"), ("worse", "nothing gets worse: not thought through"), ("needs", "not said what has to be true")):
+            if not text(a.get(key)):
+                fault(me, say)
+    if len(rows(d, "alternatives")) == 1:
+        fault("alternatives", "one alone is no comparison")
+    return out
+
+
+def worth(b, critical):
+    """Smaller comes first: critical, then more impact, then less effort."""
+    size = SIZES.index(b["impact"]) if b.get("impact") in SIZES else 1
+    work = EFFORTS.index(b["effort"]) if b.get("effort") in EFFORTS else 1
+    return (0 if set(listed(b, "resolves")) & critical else 1, size + work, size)
+
+
+def place(b, critical):
+    if set(listed(b, "resolves")) & critical:
+        return "now" if b.get("quick") or b.get("effort") != "large" else "now, with a quick repair first"
+    return {("high", "small"): "now", ("high", "large"): "plan", ("low", "small"): "with other work", ("low", "large"): "leave"}.get(
+        (b.get("impact"), b.get("effort")), "next")
+
+
+def counts(d):
+    got = [(f.get("refuted") or {}).get("result") if isinstance(f.get("refuted"), dict) else None for f in rows(d, "findings")]
+    return {r: got.count(r) for r in RESULTS if got.count(r)}
+
+
+def main(argv):
+    if not argv or argv[0].startswith("-"):
+        print(__doc__)
+        return 2
+    try:
+        d = json.loads(pathlib.Path(argv[0]).read_text(encoding="utf-8"))
+        found = check(d)
+    except (OSError, ValueError, Wrong) as why:
+        print("%s cannot be read as a review: %s" % (argv[0], why))
+        return 2
+    for kind, where, what in sorted(found):
+        print("%-6s %s: %s" % (kind, where, what))
+    faults = sum(k == "FAULT" for k, _, _ in found)
+    n = counts(d)
+    print("Of %d points: %s." % (len(d["findings"]), ", ".join("%d %s" % (v, k) for k, v in n.items()) or "none judged"))
+    alive = {str(f.get("id")): f for f in d["findings"] if isinstance(f.get("refuted"), dict) and f["refuted"].get("result") not in ("dropped", "to verify")}
+    critical = {i for i, f in alive.items() if f.get("level") == "critical"}
+    better = sorted(rows(d, "improvements"), key=lambda b: b["order"] if isinstance(b.get("order"), int) else 999)
+    for b in better:
+        print("  %s  %s: %s (impact %s, effort %s, %s)" % (b.get("order", "?"), b.get("id", "?"), place(b, critical), b.get("impact"), b.get("effort"), b.get("effort_by")))
+    if any(b.get("effort_by") == "estimate" for b in better):
+        print("Effort marked estimate comes from the design alone: ask the people who build it.")
+    print("%d FAULT, %d LOOK. This is the form of the review; whether a finding is true was not checked." % (faults, len(found) - faults))
+    if "--json" in argv[1:-1]:
+        pathlib.Path(argv[argv.index("--json") + 1]).write_text(json.dumps(
+            {"script": "review_check.py", "input": argv[0], "results": n, "found": [dict(zip(("kind", "where", "what"), f)) for f in found]}, indent=1, ensure_ascii=False), encoding="utf-8")
+    return 1 if faults else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))
+```
 
 ---
 
