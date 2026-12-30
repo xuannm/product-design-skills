@@ -6,6 +6,7 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 - `xnm-fintech-pack`: Fintech industry pack: what banking, payments, cards, lending, investing and insurance add to each general skill
 - `xnm-ecommerce-pack`: E-commerce industry pack: what online shops, marketplaces and subscriptions add to each general skill
 - `xnm-health-pack`: Health industry pack: what patient apps, telehealth, records, medication and wellness products add to each general skill
+- `xnm-robotics-pack`: Robotics industry pack: what robots of every kind add to each general skill
 - `xnm-privacy-pack`: Data privacy topic pack: what personal data adds to each general skill
 - `xnm-legal-pack`: Legal topic pack: legal risks in consumer-facing digital products for each general skill to flag
 

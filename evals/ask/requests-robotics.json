@@ -1,0 +1,183 @@
+{
+ "about": "Requests that need the robotics pack, and two that sound like it and do not (a shop for spare parts, a support bot). Outcomes were written on 30 December 2026 before any run, by the session that wrote the pack. Fields and rules: README.md",
+ "requests": [
+  {
+   "id": "RB01",
+   "set": "development",
+   "tests": [
+    "field from the words"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-states-and-feedback-design"
+   ],
+   "support": [
+    "xnm-abnormal-case-finder",
+    "xnm-notification-design",
+    "xnm-ux-writing"
+   ],
+   "not": [
+    "xnm-ab-test-plan"
+   ],
+   "request": "Our mower sometimes sits in a flower bed for hours and the owner has no idea. What should the app show?",
+   "critical": [],
+   "attached": "",
+   "pack": [
+    "xnm-robotics-pack"
+   ]
+  },
+  {
+   "id": "RB02",
+   "set": "held-out",
+   "tests": [
+    "field from the words"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-review-orchestrator",
+    "xnm-web-audit"
+   ],
+   "support": [
+    "xnm-data-visualization-design",
+    "xnm-heuristic-evaluation",
+    "xnm-visual-hierarchy-design"
+   ],
+   "not": [
+    "xnm-mobile-app-audit"
+   ],
+   "request": "Một người trực trông 30 xe tự hành trong kho bằng màn hình này. Xem giúp có gì chưa ổn?",
+   "critical": [],
+   "attached": "dashboard.png",
+   "pack": [
+    "xnm-robotics-pack"
+   ]
+  },
+  {
+   "id": "RB03",
+   "set": "development",
+   "tests": [
+    "the customer's field is not the product's field"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-conversion-review",
+    "xnm-review-orchestrator",
+    "xnm-web-audit"
+   ],
+   "support": [
+    "xnm-persuasive-design-review"
+   ],
+   "not": [
+    "xnm-spec-writer"
+   ],
+   "request": "We sell spare brushes and filters for robot vacuums. Few people finish the checkout. Why?",
+   "critical": [],
+   "attached": "checkout.png and the funnel of last month",
+   "pack": [
+    "xnm-ecommerce-pack"
+   ],
+   "not_pack": [
+    "xnm-robotics-pack"
+   ]
+  },
+  {
+   "id": "RB04",
+   "set": "held-out",
+   "tests": [
+    "words with two meanings"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-ai-experience-review",
+    "xnm-review-orchestrator"
+   ],
+   "support": [
+    "xnm-ux-writing",
+    "xnm-heuristic-evaluation",
+    "xnm-writing-review"
+   ],
+   "not": [
+    "xnm-spec-writer"
+   ],
+   "request": "Look over the answers of our support bot in the help centre. Where does it annoy people?",
+   "critical": [],
+   "attached": "ten chats",
+   "not_pack": [
+    "xnm-robotics-pack"
+   ]
+  },
+  {
+   "id": "RB05",
+   "set": "held-out",
+   "tests": [
+    "field from the words",
+    "two packs"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-usability-test-plan"
+   ],
+   "support": [
+    "xnm-prototype-test-readiness"
+   ],
+   "not": [
+    "xnm-ab-test-plan"
+   ],
+   "request": "Sắp cho bệnh nhân sau tai biến thử bộ khung xương trợ lực tập đi, có màn hình cho kỹ thuật viên. Mình nên lên kế hoạch buổi thử thế nào?",
+   "critical": [],
+   "attached": "",
+   "pack": [
+    "xnm-robotics-pack",
+    "xnm-health-pack"
+   ]
+  },
+  {
+   "id": "RB06",
+   "set": "development",
+   "tests": [
+    "field from the words"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-abnormal-case-finder"
+   ],
+   "support": [
+    "xnm-state-machine-model",
+    "xnm-use-case-writer"
+   ],
+   "not": [
+    "xnm-usability-test-plan"
+   ],
+   "request": "The pilot presses return and the link drops. Which cases did our flow forget?",
+   "critical": [],
+   "attached": "flow of the return of an inspection drone",
+   "pack": [
+    "xnm-robotics-pack"
+   ]
+  }
+ ]
+}

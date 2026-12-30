@@ -1,6 +1,6 @@
 # xnm-product-design
 
-The whole library in one plugin: 109 skills for product design, from the first question to the handover, in any industry.
+The whole library in one plugin: 110 skills for product design, from the first question to the handover, in any industry.
 
 Say what you need in your own words and add your material. One name to remember: `xnm`, in Claude Code `/xnm-product-design:xnm`. Alone it shows a short menu.
 
@@ -17,7 +17,7 @@ Other assistants and updates: [getting started](https://github.com/xuannm/produc
 | Design, interaction, interface | flows, forms, states, look, letters, colour, prototypes, work in Figma |
 | Design systems, texts, specification | tokens and components, voice and wording, use cases, unusual cases, handover |
 | Review | screens, whole apps and sites, accessibility, a running page in a browser, build against design |
-| Packs | fintech, e-commerce, health, SaaS, privacy, legal: added only when the request belongs there |
+| Packs | fintech, e-commerce, health, SaaS, robotics, privacy, legal: added only when the request belongs there |
 
 All skills with their descriptions: [catalogue](https://github.com/xuannm/product-design-skills/blob/main/SKILLS.md).
 

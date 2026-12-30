@@ -58,7 +58,7 @@
   "profile": "B",
   "case_folders": 0,
   "bench_cases": 1,
-  "routing_requests": 14,
+  "routing_requests": 15,
   "runs_stored": 2,
   "configurations": [
    "explicit",
@@ -97,7 +97,7 @@
   "profile": "A",
   "case_folders": 0,
   "bench_cases": 1,
-  "routing_requests": 0,
+  "routing_requests": 1,
   "runs_stored": 2,
   "configurations": [
    "explicit",
@@ -219,7 +219,7 @@
   "profile": "A",
   "case_folders": 1,
   "bench_cases": 0,
-  "routing_requests": 6,
+  "routing_requests": 7,
   "runs_stored": 9,
   "configurations": [
    "with-library",
@@ -294,7 +294,7 @@
   "profile": "J",
   "case_folders": 0,
   "bench_cases": 0,
-  "routing_requests": 36,
+  "routing_requests": 39,
   "runs_stored": 128,
   "configurations": [
    "native",
@@ -677,7 +677,7 @@
   "profile": "D",
   "case_folders": 0,
   "bench_cases": 28,
-  "routing_requests": 34,
+  "routing_requests": 36,
   "runs_stored": 56,
   "configurations": [
    "explicit",
@@ -748,7 +748,7 @@
   "profile": "D",
   "case_folders": 1,
   "bench_cases": 7,
-  "routing_requests": 13,
+  "routing_requests": 15,
   "runs_stored": 20,
   "configurations": [
    "native",
@@ -1014,7 +1014,7 @@
   "profile": "F",
   "case_folders": 1,
   "bench_cases": 0,
-  "routing_requests": 16,
+  "routing_requests": 17,
   "runs_stored": 0,
   "configurations": [],
   "class": "Not evaluated",
@@ -1026,7 +1026,7 @@
   "profile": "F",
   "case_folders": 0,
   "bench_cases": 1,
-  "routing_requests": 10,
+  "routing_requests": 11,
   "runs_stored": 2,
   "configurations": [
    "explicit",
@@ -1041,7 +1041,7 @@
   "profile": "G",
   "case_folders": 1,
   "bench_cases": 3,
-  "routing_requests": 26,
+  "routing_requests": 27,
   "runs_stored": 12,
   "configurations": [
    "native",
@@ -1171,7 +1171,7 @@
   "profile": "H",
   "case_folders": 0,
   "bench_cases": 1,
-  "routing_requests": 0,
+  "routing_requests": 1,
   "runs_stored": 2,
   "configurations": [
    "native",
@@ -1198,7 +1198,7 @@
   "profile": "H",
   "case_folders": 1,
   "bench_cases": 2,
-  "routing_requests": 8,
+  "routing_requests": 9,
   "runs_stored": 4,
   "configurations": [
    "native",
@@ -1338,7 +1338,7 @@
   "profile": "J",
   "case_folders": 0,
   "bench_cases": 3,
-  "routing_requests": 32,
+  "routing_requests": 36,
   "runs_stored": 6,
   "configurations": [
    "explicit",
@@ -1432,7 +1432,7 @@
   "profile": "H",
   "case_folders": 4,
   "bench_cases": 0,
-  "routing_requests": 17,
+  "routing_requests": 19,
   "runs_stored": 10,
   "configurations": [
    "with-library",
@@ -1510,6 +1510,18 @@
   "class": "Not evaluated",
   "rests_on": "1 case (1 held-out, 0 other): better 0, level 1, worse 0; explicit against native; fewer than 3 cases",
   "last_evaluation": "2026-12-27"
+ },
+ "xnm-robotics-pack": {
+  "plugin": "packs",
+  "profile": "J",
+  "case_folders": 0,
+  "bench_cases": 0,
+  "routing_requests": 0,
+  "runs_stored": 0,
+  "configurations": [],
+  "class": "Not evaluated",
+  "rests_on": "no case compared",
+  "last_evaluation": "never"
  },
  "xnm-privacy-pack": {
   "plugin": "packs",

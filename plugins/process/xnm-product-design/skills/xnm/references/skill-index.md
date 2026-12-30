@@ -14,7 +14,7 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 | UX writing | `xnm-figma-english-editor`, `xnm-ux-writing`, `xnm-writing-review` | `references/skills-ux-writing.md` |
 | Specification | `xnm-abnormal-case-finder`, `xnm-design-baseline`, `xnm-design-change-log`, `xnm-design-decision-record`, `xnm-design-release-notes`, `xnm-spec-traceability`, `xnm-spec-writer`, `xnm-use-case-writer` | `references/skills-specification.md` |
 | Review | `xnm-accessibility-review`, `xnm-ai-experience-review`, `xnm-browser-check`, `xnm-conversion-review`, `xnm-design-build-parity`, `xnm-design-critique-session`, `xnm-design-system-lint`, `xnm-email-review`, `xnm-heuristic-evaluation`, `xnm-intranet-review`, `xnm-mobile-app-audit`, `xnm-navigation-review`, `xnm-persuasive-design-review`, `xnm-review-orchestrator`, `xnm-review-publisher`, `xnm-rtl-ltr-bidi-review`, `xnm-search-ux-review`, `xnm-social-content-review`, `xnm-ui-pixel-qa`, `xnm-visual-design-review`, `xnm-web-audit`, `xnm-young-users-review` | `references/skills-review.md` |
-| Industry and topic packs | `xnm-saas-pack`, `xnm-fintech-pack`, `xnm-ecommerce-pack`, `xnm-health-pack`, `xnm-privacy-pack`, `xnm-legal-pack` | `references/skills-industry-and-topic-packs.md` |
+| Industry and topic packs | `xnm-saas-pack`, `xnm-fintech-pack`, `xnm-ecommerce-pack`, `xnm-health-pack`, `xnm-robotics-pack`, `xnm-privacy-pack`, `xnm-legal-pack` | `references/skills-industry-and-topic-packs.md` |
 
 ---
 
