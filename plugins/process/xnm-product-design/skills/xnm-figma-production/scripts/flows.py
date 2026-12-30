@@ -63,6 +63,8 @@ def valid(d):
         need(s, "screen " + k, "name")
         if bool(s.get("node")) == bool(s.get("ui")):
             raise Wrong('screen %s: either "node" (the ID of a frame or component in the file) or "ui" (a sketch)' % k)
+        if s.get("ui") and all(p.get("k") == "card" for p in s["ui"]):
+            raise Wrong('screen %s: a card alone is a part of a screen. Draw what it stands on before it ("map", "strip" or other parts)' % k)
     marks = [s.get("id", k) for k, s in d["screens"].items()]
     if len(set(marks)) != len(marks):
         raise Wrong("every screen needs an id of its own")
@@ -329,13 +331,16 @@ def page_of(d, c):
         key += ([["ink", w["k_alt"], 0, 1]] if any(e["kind"] == "alt" for e in c["branches"]) else []) + ([["bad", w["k_error"], 1, 1]] if any(e["kind"] == "error" for e in c["branches"]) else [])
     out = [{"kind": "about", "goal": c["goal"], "notes": c.get("notes", []), "facts": [[w[k], c[k]] for k in ("actor", "trigger", "before", "result", "fail") if c.get(k)]}]
     whole = c["moments"] if lanes else c["main"]
-    for i, (a, b) in enumerate(runs(len(whole), 3 if lanes else per)):
+    broad = lanes and any(x.get("w", 0) > 2 * x.get("h", 1) for x in lanes)              # very wide displays: two moments in a row, or nothing on them can be read
+    for i, (a, b) in enumerate([(n, min(n + 2, len(whole))) for n in range(0, len(whole), 2)] if broad else runs(len(whole), 3 if lanes else per)):
         some = [dict(m, no=str(a + k + 1), rules=at.get(str(a + k + 1))) for k, m in enumerate(whole[a:b])]
+        if broad and b < len(whole):
+            some[-1]["on"] = str(b + 1)
         for k, m in enumerate([] if lanes else some):
             go = [{"id": e["id"], "kind": e["kind"], "tap": e.get("tap")} for e in c["branches"] if e["from"] == a + k + 1] if k or not i else []       # a screen shown twice names its branches once
             if go:
                 m["go"] = go
-        out.append(dict({"kind": "lanes" if lanes else "path", "name": c["id"], "lanes" if lanes else "steps": lanes or some}, **({"moments": some} if lanes else {}), **({} if i else {"title": w["proves"], "key": key})))
+        out.append(dict({"kind": "lanes" if lanes else "path", "name": c["id"], "lanes" if lanes else "steps": lanes or some}, **({"moments": some, "cols": 2 if broad else 3} if lanes else {}), **({} if i else {"title": w["proves"], "key": key})))
     if not lanes and c["branches"]:
         groups, room = [[]], few
         for e in c["branches"]:
