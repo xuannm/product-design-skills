@@ -1,6 +1,6 @@
 ---
 name: xnm-research-review
-description: "Check whether research conclusions hold and are enough to decide on: insights, findings, a report or your own reading, against the evidence. Use for questions such as is this insight reliable, challenge my conclusions, what am I assuming, how valid is this result, can we decide on this data, or for a second reading by a separate session. Not for analysing raw notes (use xnm-qualitative-analysis), joining several sources (use xnm-research-synthesis), checking a plan or a guide before the study (use xnm-discovery-plan), a calculation alone (use xnm-ux-statistics) or a design (use xnm-review-orchestrator)."
+description: "Check whether research conclusions hold and are enough to decide on: insights, findings, a report or your own reading, against the evidence. Use for questions such as is this insight reliable, challenge my conclusions, what am I assuming, how valid is this result, is this biased, can we decide on this data, or for a second reading by a separate session. Not for analysing raw notes (use xnm-qualitative-analysis), joining several sources (use xnm-research-synthesis), checking a plan or a guide before the study (use xnm-discovery-plan), a calculation alone (use xnm-ux-statistics) or a design (use xnm-review-orchestrator)."
 ---
 
 # Research Review
@@ -34,6 +34,7 @@ No industry knowledge stands here. If the request names or shows an industry or 
    | **Carrying over** | Does it hold for the people, places, versions and times of the decision? | how many, differences, forecasts, every wider use |
    | **Real use** | Would they have done the same without us? | behaviour, problems, forecasts |
    | **Meaning** | Is the reading of their words credible, and can it be followed back? | why, needs, themes |
+   Then look for signs of eight biases: confirmation, interviewer, selection, survivorship, social desirability, recall, observer effect, and the allegiance of somebody who judges a solution of their own, you included: `references/biases.md`.
 6. **Judge** each statement: holds · holds, but only for … · reword · not shown · wrong. Give the reason in one line and the wording that the evidence does carry.
 7. **Say what it is ready for** (below), and the smallest thing that would change this.
 
@@ -56,7 +57,7 @@ One of these is named at the top and is never balanced by what is good elsewhere
 | RVW-09 | Disagreement that the evidence does not settle is reported with both sides |
 | RVW-10 | What holds is said to hold, as plainly as what does not |
 | RVW-11 | Validity is judged for a statement and its use, never for a study as a whole. The weakest kind that the statement needs limits how sure it can be; strength in another kind does not make up for it |
-| RVW-12 | A threat counts when the material shows how it worked here and which way it pushed. One that is only possible is a question or is left out |
+| RVW-12 | A threat counts when the material shows how it worked here and which way it pushed. One that is only possible is a question or is left out. The same for a bias: no sign, no mention |
 
 ## Ready for what?
 | Outcome | Means |

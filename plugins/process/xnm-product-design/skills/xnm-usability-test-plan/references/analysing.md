@@ -4,6 +4,8 @@ Read with `xnm-usability-test-plan` when the sessions are done.
 
 Check the data first (missing sessions, device faults, tasks the moderator helped with) and report it before any result.
 
+If the designer moderated, or the versions got unequal help, or people were unusually patient: signs and checks in `biases.md` in the references of `xnm-research-review`.
+
 ## Qualitative
 1. List every observation per participant and task; merge observations that are the same problem.
 2. For each problem: where it happens, what participants did and said, how many participants met it ("4 of 6 participants"; attempts are counted apart), and the likely cause.

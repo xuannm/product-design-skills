@@ -98,6 +98,8 @@ Read with `xnm-research-synthesis` when sources differ in kind or time, or when 
 | Conditions | Alone or watched, own device, real money? | Success in a moderated test, failure on a train |
 | Quality | Gaps, tracking faults, leading questions, few answers? | An event that stopped firing on one browser |
 
+Two sources with the same bias do not confirm each other. Signs and checks: `biases.md` in the references of `xnm-research-review`.
+
 Outcome for each pair: **join**, **join with the difference stated**, or **do not join** (report side by side). Missing information about a source is itself a limit: say what is not known and which way it could push the result.
 
 ## What each kind of evidence can carry

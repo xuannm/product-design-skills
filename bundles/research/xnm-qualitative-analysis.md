@@ -139,6 +139,8 @@ An assistant that codes twice in one conversation is one coder. Two of its runs 
 
 **Standpoint of the analyst** (where the reading matters): in two sentences, what the team hopes to hear, what the analyst built or believes, and where that may have coloured the grouping. An assistant names what the request already took for granted.
 
+Signs that a reading follows hope or a leading question: `biases.md` in the references of `xnm-research-review`.
+
 ## Across people and segments
 Build a matrix before saying "segment A does this": rows are people grouped by segment, columns are themes, cells hold what this person said, "said the opposite" or "not raised". Then:
 - **Not raised is not a no.** Say "of 8 participants 4 raised it, 1 said the opposite, 3 were not asked or did not mention it".

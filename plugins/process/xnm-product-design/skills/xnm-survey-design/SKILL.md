@@ -49,6 +49,8 @@ No industry knowledge stands here. If the request names or shows an industry or 
 ## Analysing results that are provided
 Check completion, speeders and straight-lining. Sample size and response rate stand with every figure, ranges beside point values, the whole distribution rather than only a mean. Weak differences are labelled so, and nothing is said about people who were not sampled: "62% of the 214 newsletter subscribers who answered (9% response rate) chose dark mode; subscribers are not typical of all customers", not "customers want dark mode (62%)". To be read beside other data: `xnm-research-synthesis`, with the exact question, who was invited and who answered.
 
+Those who gave up before the question, answers that sound good, and memory: signs and checks in `biases.md` in the references of `xnm-research-review`.
+
 When reviewing a questionnaire, change only what breaks a rule, and say which questions can stay.
 
 ## Output

@@ -87,6 +87,8 @@ A threat that can be imagined is no finding: every study has all of them. Three 
 2. **What shows it,** or makes it likely? If the material is silent, it is a question to the author, not a fault.
 3. **Which way does it push?** Towards the claim: the claim loses. Against it: the claim holds in spite of it and may even be stronger (people were helped, and still failed). Unknown: say so.
 
+The eight biases met most often in product research, with their signs and checks: `biases.md`.
+
 One cause of doubt is reported once, under the kind where it does most harm to the statement.
 
 ## 4. The state of each kind

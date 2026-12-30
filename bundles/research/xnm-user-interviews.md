@@ -271,6 +271,7 @@ Never ask "Do you plan your team's week?": it tells people the answer that gets 
 Rules: quotes are exact or not in quotation marks; interpretation goes in its own column; write a ten-line debrief within the hour (three things that surprised you, what to change in the guide, any quote to keep), and say what changed between sessions.
 
 ## Common mistakes
+What an interviewer, memory or the wish to look good does to a result, and how to see it in the notes: `biases.md` in the references of `xnm-research-review`.
 
 - Asking participants the research questions directly.
 - Filling silence.
