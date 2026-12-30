@@ -2,6 +2,32 @@
 
 Versions have three numbers: the last for corrections, the middle when something is added that you can call or fill in, the first when something is removed, renamed or answers differently on purpose.
 
+## 1.1.0 (2026-12-30)
+
+Research from the plan to the decision, more checks of a page in a browser, and corrections for Figma. The 107 skills keep their names.
+
+**New: research**
+
+- **Files for a study:** `/xnm-product-design:xnm-prepare-study` makes the plan, guide, messages, consent draft and notes in Word and Excel, with shared IDs.
+- **While a study runs:** what is covered after each session, and a rehearsal with an invented participant, marked as such.
+- **Transcripts:** a clean copy with codes in place of names, made on your own computer. Read it yourself before you pass it on: a name that nobody listed can remain.
+- **Calculations by script:** intervals, comparisons, sample sizes, the agreement of two readers, and MaxDiff surveys.
+- **More methods:** watching people at work, switch interviews, the opportunity score, first-click tests, tests that mix watching and measuring.
+- **Does it hold?** The research review looks at each kind of validity and at eight biases.
+- **From research to design:** which choices rest on evidence and which are assumptions, a prediction before a release and the comparison afterwards, and a tree of opportunities.
+
+**New: checks and Figma**
+
+- **Browser check:** contrast under a pointer, heading levels left out, and very small text are measured. Four patterns that make pages look alike are named as places to look at, never as faults.
+- **Figma:** scripts read variables with all their modes and take the inventory of a baseline.
+
+**Corrected**
+
+- **Figma:** a large page is read in parts. Texts with several styles, cut texts, moved screens and parts changed by hand are judged rightly.
+- **Research skills:** support is counted in participants everywhere, and how sure something is has one set of levels.
+
+**What to do:** update the plugin and start a new chat; the README says how. Research files made with 1.0.1 are read as before. A browser check can report more on the same page than it did. If you read the JSON of `evidence_check.py` with a program of your own, `people` is now `participants`, and `without a person` is `without a participant`.
+
 ## 1.0.1 (2026-12-29)
 
 **Checking a build, recommendation for acceptance:** two corrections in the workbook and in `qa_book.py`.
