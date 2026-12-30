@@ -2,6 +2,10 @@
 
 Versions have three numbers: the last for corrections, the middle when something is added that you can call or fill in, the first when something is removed, renamed or answers differently on purpose.
 
+## Not released yet
+
+- **Form design:** a condition that decides whether somebody can finish or be accepted is now asked and checked at the start, before the long part and before a payment. Until now the skill always put the easy questions first.
+
 ## 1.2.1 (2026-12-30)
 
 Corrections of the accessibility review and of the rules by Shneiderman, and four pages that their skills did not name.
