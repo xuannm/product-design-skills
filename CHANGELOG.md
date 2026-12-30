@@ -2,14 +2,17 @@
 
 Versions have three numbers: the last for corrections, the middle when something is added that you can call or fill in, the first when something is removed, renamed or answers differently on purpose.
 
-## Not released yet
+## 1.5.0 (2026-12-30)
 
-The four older industry packs (fintech, health, e-commerce, SaaS) are brought to the depth of the newer ones. All codes keep their meaning.
+A thin request now gets desk research and a proposal first, and only then the few questions that are left. The four older industry packs reach the depth of the newer ones.
 
+- **Research, propose, then ask:** `xnm` no longer asks how a feature should work before it has looked. It shows a short plan, looks up how others solve it, gives the findings with sources and a proposal with reasons, and asks what only you know. At the start it asks at most what aims the research.
+- **No choices to fill a list:** what no professional would take is not offered; what research answers is proposed, not asked. What a feature stands on still has to be confirmed by you.
 - **Law by market, with sources:** one page in each pack says what a rule means for the design, since when it applies, and whether an official text or only a law firm or the press was read. Vietnam is new in all four, Singapore in fintech. What was only named or not checked is listed as such. The list of laws that stood four times in each pack is gone.
 - **Hard cases:** eleven or twelve for each field, such as an unknown outcome after "Send", a serious result on a Friday night, a part of a discounted order sent back, or the last administrator who has left, and the pairs that are often forgotten.
 - **Research behind the checks:** what was found, with how many people, and how far it reaches.
 - **New checks:** among them ways out of a suspected scam, a frozen account, dose calculators with missing input, alerts silenced by the phone, a carer's own access, refund of a part of an order, reminders before a trial turns into payment, sign-in requests approved by reflex, and what an AI agent may do for a person.
+- **Codes** of the four packs keep their meaning.
 
 ## 1.4.1 (2026-12-30)
 
