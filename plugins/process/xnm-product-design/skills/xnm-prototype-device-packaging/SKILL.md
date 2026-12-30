@@ -1,6 +1,6 @@
 ---
 name: xnm-prototype-device-packaging
-description: "Put an HTML prototype on the phones and tablets of a user test: choose between a link, an installed web app and a wrapped native app, then prepare the files, the devices and the session setup. Use after the prototype is built. Not for building it (use xnm-figma-to-prototype) or for releasing a product."
+description: "Put an HTML prototype on the phones and tablets of a user test: choose between a link, an installed web app and a wrapped native app, then prepare the files, the devices and the session setup. Use after the prototype is built. Not for building it (use xnm-figma-to-prototype), an app written in Kotlin or Swift (use xnm-native-prototype) or for releasing a product."
 ---
 
 # Prototype Device Packaging
@@ -29,15 +29,16 @@ This skill carries no industry knowledge. Read the industry or topic from the re
    |---|---|---|---|
    | 1 · Link | A page in the browser | Remote unmoderated tests; participants' own devices; a quick first round | Browser bars visible; needs a connection unless the file is on the device |
    | 2 · Installed web app | An icon on the home screen that opens full screen and works offline | Lab or field tests on the team's devices; the prototype should feel like an app | A hosted HTTPS address for installation; a manifest and a service worker |
-   | 3 · Wrapped native app | A real installed app | The test needs native features, hardware keys, a kiosk, or distribution through a testing channel | A build computer, developer accounts, signing, more time |
+   | 3 · Wrapped native app | A real installed app that shows the web files | The test needs a device function, hardware keys, a kiosk, or distribution through a testing channel | A build computer, signing, for some ways a paid account, more time |
+   | Native code | An app of the platform | Its own controls, gestures or screen reader are part of the question | The screens once more for each platform: `xnm-native-prototype` |
    Do not go a level higher than the test needs: each level adds days and ways to fail.
 2. **Level 1, link.** Host the file at an address that is not indexed and can be withdrawn; or copy the file onto the device and open it locally. Check it in the exact browser the participants will use. For remote tests, give a short address and a fallback.
 3. **Level 2, installed web app.** Follow `references/web-app-install.md`: add a web app manifest (name, icons, `display` set to `standalone` or `fullscreen`, orientation, colours), a service worker that caches every file so that the prototype starts offline, serve over HTTPS, then install on each device from the browser's "Add to Home Screen" or "Install app". Start it once with the network off to prove that it works offline.
-4. **Level 3, wrapped native app.** Put the same web files in a native shell with a wrapper tool (Capacitor is the common choice), then:
+4. **Level 3, wrapped native app.** Put the same web files in a native shell with a wrapper tool (Capacitor is the common choice; commands and checks: `references/wrapped-app.md`), then:
    | Platform | Ways to get it onto test devices | Needs |
    |---|---|---|
    | Android | Install the APK file directly; or the store's internal testing channel | For a direct install, the device setting that allows installing from this source |
-   | iOS and iPadOS | TestFlight; or an ad hoc build for registered devices; or a direct install from the build computer by cable | A paid developer account; device registration for ad hoc builds; a Mac to build |
+   | iOS and iPadOS | TestFlight; or an ad hoc build for registered devices; or a direct install from the build computer by cable | A Mac to build, always. By cable to your own devices an Apple account without paid membership is enough, but the app ends after 7 days. TestFlight and ad hoc builds: a paid account; device registration for ad hoc |
    Store rules, tester limits and build expiry change: check the store's current documentation before promising a date. Build early; a first signing takes longer than expected.
 5. **Prepare each device** with the list in `references/device-setup.md`: charge, updates and notifications off, do-not-disturb on, brightness fixed, auto-lock long, orientation as tested, text size and language as the study needs, other apps closed, the prototype pinned to the screen (Guided Access on iOS, screen pinning on Android) when participants should not leave it.
 6. **Plan the recording:** screen recording on the device, or mirroring to a computer, plus the prototype's own log; where the files go after each session and who deletes them from the device.

@@ -38,6 +38,7 @@ For these, load `xnm-design-workflows` and run the workflow. Its file holds the 
 
 | Goal | Workflow |
 |---|---|
+| Be led from the name of a feature to a prototype in the browser or on a phone, with decisions on the way | the journey of `xnm-design-workflows` (`references/journey.md`) |
 | Turn a request or notes into a brief with scope and open questions | WF-01 |
 | Get from research already done to a direction for the design | WF-02 |
 | Get from requirements to a prototype | WF-03 |

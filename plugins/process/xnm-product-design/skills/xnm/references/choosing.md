@@ -129,6 +129,7 @@ Read this when two or more skills still fit after you have read their descriptio
 | | Make an idea, a requirement or a design something people can click | `xnm-figma-to-prototype` | `xnm-prototype-device-packaging` |
 | | Does the prototype or page run, and what is broken? | `xnm-browser-check` | `xnm-review-orchestrator` |
 | | Get the prototype onto phones and tablets | `xnm-prototype-device-packaging` | `xnm-prototype-test-readiness` |
+| | The prototype has to be a real Android or iPhone app, with simulated data | `xnm-native-prototype` | `xnm-prototype-test-readiness` |
 | | Is the prototype ready for participants? | `xnm-prototype-test-readiness` | `xnm-usability-test-plan` |
 | | A group has to produce something together | `xnm-workshop-plan` | |
 | Design the behaviour | What are the steps and screens of this task? | `xnm-interaction-flow-design` | `xnm-states-and-feedback-design` |

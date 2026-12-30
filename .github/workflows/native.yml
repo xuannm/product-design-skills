@@ -1,0 +1,99 @@
+name: Native starter
+
+# Builds the two projects that xnm-native-prototype begins with, starts them on an emulator and a simulator, and keeps pictures.
+# It shows that the starter builds with the tools of the runner. It shows nothing about a real device or a signature. See docs/ci.md.
+
+on:
+  push:
+    paths:
+      - "plugins/process/xnm-product-design/skills/xnm-native-prototype/scripts/**"
+      - ".github/workflows/native.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  START: plugins/process/xnm-product-design/skills/xnm-native-prototype/scripts/native_start.py
+  APP: com.example.toollibrary
+
+jobs:
+  android:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - name: Write and build
+        run: |
+          python3 "$START" android "$RUNNER_TEMP/p" --name "Tool library" --id "$APP" --build ci
+          cd "$RUNNER_TEMP/p/android"
+          (mkdir w && cd w && touch settings.gradle && gradle wrapper --gradle-version 9.6.0 -q && cp -r gradlew gradle .. )
+          rm -r w
+          ./gradlew assembleDebug lintDebug --no-daemon --warning-mode all
+      - name: Start on an emulator and walk the main task
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+          export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$PATH"
+          image="system-images;android-36;google_apis;x86_64"
+          yes | sdkmanager --install emulator "$image" > /dev/null
+          echo no | avdmanager create avd -n test -k "$image" -d pixel_6
+          nohup emulator -avd test -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect > emulator.log 2>&1 &
+          timeout 600 adb wait-for-device shell 'while [ "$(getprop sys.boot_completed)" != 1 ]; do sleep 2; done'
+          adb install "$RUNNER_TEMP/p/android/app/build/outputs/apk/debug/app-debug.apk"
+          mkdir -p shots
+          see() { adb exec-out screencap -p > "shots/$1.png"; adb shell uiautomator dump /sdcard/u.xml > /dev/null; adb shell cat /sdcard/u.xml > "shots/$1.xml"; grep -q "$2" "shots/$1.xml" || { echo "$1: '$2' is not on the screen"; exit 1; }; }
+          tap() { xy=$(python3 -c "import re,sys;t=open(sys.argv[1]).read();m=re.search(r'text=\"'+sys.argv[2]+r'\"[^>]*bounds=\"\[(\d+),(\d+)\]\[(\d+),(\d+)\]',t);a=list(map(int,m.groups()));print((a[0]+a[2])//2,(a[1]+a[3])//2)" "shots/$1.xml" "$2"); adb shell input tap $xy; sleep "${3:-3}"; }
+          adb shell am start -W -n "$APP/prototype.app.MainActivity"; sleep 5
+          see list "Cordless drill"; tap list "Cordless drill"
+          see free "Ask to borrow"; tap free "Ask to borrow"
+          see confirmed "Confirmed. Pick it up"
+          adb shell input keyevent BACK; sleep 2
+          see back "Yours to pick up"
+          for net in REFUSE:"Somebody else has it" FAIL:"was not sent" LOST:"No answer came"; do
+            adb shell am force-stop "$APP"; adb shell am start -W -n "$APP/prototype.app.MainActivity" --es screen ladder --es net "${net%%:*}"; sleep 3
+            see "start-${net%%:*}" "Ask to borrow"; tap "start-${net%%:*}" "Ask to borrow" 8
+            see "end-${net%%:*}" "${net#*:}"
+          done
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: ${{ !cancelled() }}
+        with:
+          name: android
+          path: shots
+          retention-days: 14
+
+  ios:
+    runs-on: macos-26
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - name: Write and build, for the simulator and, unsigned, for a device
+        run: |
+          python3 "$START" ios "$RUNNER_TEMP/p" --name "Tool library" --id "$APP" --build ci
+          cd "$RUNNER_TEMP/p/ios"
+          xcodebuild -version
+          xcodebuild -project Prototype.xcodeproj -scheme Prototype -sdk iphonesimulator -destination "generic/platform=iOS Simulator" -derivedDataPath build -quiet build
+          xcodebuild -project Prototype.xcodeproj -scheme Prototype -sdk iphoneos -destination "generic/platform=iOS" -derivedDataPath build CODE_SIGNING_ALLOWED=NO -quiet build
+      - name: Start in a simulator
+        run: |
+          mkdir -p shots
+          phone=$(xcrun simctl list devices available -j | python3 -c "import json,sys;d=json.load(sys.stdin)['devices'];print([x['udid'] for k in sorted(d) for x in d[k] if x['name'].startswith('iPhone')][-1])")
+          xcrun simctl bootstatus "$phone" -b
+          xcrun simctl install "$phone" "$RUNNER_TEMP/p/ios/build/Build/Products/Debug-iphonesimulator/Prototype.app"
+          for state in list drill info; do
+            xcrun simctl terminate "$phone" "$APP" 2> /dev/null || true
+            if [ $state = list ]; then xcrun simctl launch "$phone" "$APP"; else xcrun simctl launch "$phone" "$APP" -screen $state -net refuse; fi
+            sleep 8
+            xcrun simctl io "$phone" screenshot "shots/$state.png"
+            xcrun simctl spawn "$phone" launchctl list | grep -q "$APP" || { echo "the app is not running any more"; exit 1; }
+          done
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: ${{ !cancelled() }}
+        with:
+          name: ios
+          path: shots
+          retention-days: 14

@@ -2,7 +2,7 @@
 
 AI agent skills for the whole product design process: research, strategy, design, UX writing, specification and review. For any AI assistant and any industry.
 
-**108 skills in 1 plugin** · [Skill catalogue](SKILLS.md) · [Asking in plain words](docs/asking.md) · [Workflows](docs/workflows/README.md) · [Latest release](https://github.com/xuannm/product-design-skills/releases/latest)
+**109 skills in 1 plugin** · [Skill catalogue](SKILLS.md) · [Asking in plain words](docs/asking.md) · [Workflows](docs/workflows/README.md) · [Latest release](https://github.com/xuannm/product-design-skills/releases/latest)
 
 ## Getting started
 
@@ -94,6 +94,7 @@ New to it? Read the [guide for designers](docs/workflows/designer-guide.md) or t
 | Command | Does |
 | --- | --- |
 | `/xnm-product-design:xnm-start-design` | Plans the design work for a goal |
+| `/xnm-product-design:xnm-new-feature` | Carries one feature step by step to a prototype to try in the browser or on a phone |
 | `/xnm-product-design:xnm-review-screen` | Reviews a screen |
 | `/xnm-product-design:xnm-find-edge-cases` | Finds missing cases and error states |
 | `/xnm-product-design:xnm-before-handover` | Checks a design before it goes to developers |

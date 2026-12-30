@@ -1,6 +1,6 @@
 # xnm-prototype-device-packaging
 
-> Put an HTML prototype on the phones and tablets of a user test: choose between a link, an installed web app and a wrapped native app, then prepare the files, the devices and the session setup. Use after the prototype is built. Not for building it (use xnm-figma-to-prototype) or for releasing a product.
+> Put an HTML prototype on the phones and tablets of a user test: choose between a link, an installed web app and a wrapped native app, then prepare the files, the devices and the session setup. Use after the prototype is built. Not for building it (use xnm-figma-to-prototype), an app written in Kotlin or Swift (use xnm-native-prototype) or for releasing a product.
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -32,15 +32,16 @@ This skill carries no industry knowledge. Read the industry or topic from the re
    |---|---|---|---|
    | 1 · Link | A page in the browser | Remote unmoderated tests; participants' own devices; a quick first round | Browser bars visible; needs a connection unless the file is on the device |
    | 2 · Installed web app | An icon on the home screen that opens full screen and works offline | Lab or field tests on the team's devices; the prototype should feel like an app | A hosted HTTPS address for installation; a manifest and a service worker |
-   | 3 · Wrapped native app | A real installed app | The test needs native features, hardware keys, a kiosk, or distribution through a testing channel | A build computer, developer accounts, signing, more time |
+   | 3 · Wrapped native app | A real installed app that shows the web files | The test needs a device function, hardware keys, a kiosk, or distribution through a testing channel | A build computer, signing, for some ways a paid account, more time |
+   | Native code | An app of the platform | Its own controls, gestures or screen reader are part of the question | The screens once more for each platform: `xnm-native-prototype` |
    Do not go a level higher than the test needs: each level adds days and ways to fail.
 2. **Level 1, link.** Host the file at an address that is not indexed and can be withdrawn; or copy the file onto the device and open it locally. Check it in the exact browser the participants will use. For remote tests, give a short address and a fallback.
 3. **Level 2, installed web app.** Follow `references/web-app-install.md`: add a web app manifest (name, icons, `display` set to `standalone` or `fullscreen`, orientation, colours), a service worker that caches every file so that the prototype starts offline, serve over HTTPS, then install on each device from the browser's "Add to Home Screen" or "Install app". Start it once with the network off to prove that it works offline.
-4. **Level 3, wrapped native app.** Put the same web files in a native shell with a wrapper tool (Capacitor is the common choice), then:
+4. **Level 3, wrapped native app.** Put the same web files in a native shell with a wrapper tool (Capacitor is the common choice; commands and checks: `references/wrapped-app.md`), then:
    | Platform | Ways to get it onto test devices | Needs |
    |---|---|---|
    | Android | Install the APK file directly; or the store's internal testing channel | For a direct install, the device setting that allows installing from this source |
-   | iOS and iPadOS | TestFlight; or an ad hoc build for registered devices; or a direct install from the build computer by cable | A paid developer account; device registration for ad hoc builds; a Mac to build |
+   | iOS and iPadOS | TestFlight; or an ad hoc build for registered devices; or a direct install from the build computer by cable | A Mac to build, always. By cable to your own devices an Apple account without paid membership is enough, but the app ends after 7 days. TestFlight and ad hoc builds: a paid account; device registration for ad hoc |
    Store rules, tester limits and build expiry change: check the store's current documentation before promising a date. Build early; a first signing takes longer than expected.
 5. **Prepare each device** with the list in `references/device-setup.md`: charge, updates and notifications off, do-not-disturb on, brightness fixed, auto-lock long, orientation as tested, text size and language as the study needs, other apps closed, the prototype pinned to the screen (Guided Access on iOS, screen pinning on Android) when participants should not leave it.
 6. **Plan the recording:** screen recording on the device, or mirroring to a computer, plus the prototype's own log; where the files go after each session and who deletes them from the device.
@@ -185,6 +186,39 @@ Install and prove it:
 What to expect:
 - Data kept by the page (the log, if you store it) belongs to the installed app on that device; export it before removing the app.
 - An installed web app cannot use every native feature. If the test needs one that is missing on the target system, go to the wrapped native app.
+
+---
+
+## File: `references/wrapped-app.md`
+
+# Wrap an HTML prototype as an app
+
+Capacitor puts the web files into a native shell. The prototype stays HTML; a change is copied over, not written again. The controls are still those of a web page.
+
+## Needed
+Node (Capacitor 9 asks for 24 or newer, 8 for 22). Android: Android Studio. iPhone: a Mac with Xcode and an Apple account. Which versions belong together stands in Capacitor's "Environment setup"; look there first (looked up on 30 December 2026).
+
+## Steps
+```
+mkdir wrapped && cd wrapped && npm init -y
+mkdir www                                   the prototype goes in here, its first page is index.html
+npm install @capacitor/core @capacitor/android @capacitor/ios
+npm install -D @capacitor/cli
+npx cap init "Tool library" com.example.toollibrary --web-dir www
+npx cap add android
+npx cap add ios
+```
+After each change of the prototype: `npx cap sync`. Then `npx cap open android` or `npx cap open ios`, and build and install as in `references/android.md` and `references/ios.md` of `xnm-native-prototype`: cable, developer mode, signature and the 7 days are the same there.
+
+## Before the first session
+- [ ] All fonts, pictures and scripts lie in `www`; nothing is loaded from an address.
+- [ ] Nothing important lies under the camera, the rounded corners or the home bar: `viewport-fit=cover` and `env(safe-area-inset-…)`.
+- [ ] The back gesture of Android goes one screen back in the prototype and does not close the app.
+- [ ] The keyboard does not cover the field.
+- [ ] Links, zoom and the long press of the browser are off where the real app would not have them.
+- [ ] Network off, app closed, opened again: it starts and one task can be completed.
+
+A device function (camera, vibration, notification) needs a plugin of its own, and iOS a sentence that says why. Leave out what the test does not need.
 
 ---
 

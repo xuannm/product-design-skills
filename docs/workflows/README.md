@@ -5,6 +5,7 @@ A workflow takes a design job from what you have to a result others can review: 
 You do not have to choose one. Say what you need, as in [asking in plain words](../asking.md). This page shows what is there.
 
 - [Quick start in five minutes](#quick-start-in-five-minutes)
+- [All the way, step by step](#all-the-way-step-by-step)
 - [What you have, what you get, what to say](#what-you-have-what-you-get-what-to-say)
 - [From idea to release and back](#from-idea-to-release-and-back)
 - [One skill or a workflow](#one-skill-or-a-workflow)
@@ -26,6 +27,27 @@ More: [guide for designers](designer-guide.md) with three tasks for the first we
 5. Correct it in your own words: "The second screen is wrong, customers are already signed in there."
 
 Want to go on tomorrow? Say "Give me the session card" and keep it with your files.
+
+## All the way, step by step
+You have only the name of a feature? Say "I want to design a feature that lets neighbours lend each other tools. Take me through it", or type `/xnm-product-design:xnm-new-feature`.
+
+| Stage | You get | You decide |
+| --- | --- | --- |
+| 1 Direction | a benchmark with real screens, a direction, slides to present | which way to go |
+| 2 Requirements | a brief and requirements | what is in and what is out |
+| 3 Flow and technology | two or three ways to solve it, all states, questions for developers | which flow |
+| 4 First prototype | a plain version you can click | whether the idea holds |
+| 5 Look and final screens | screens with all states and texts | which look |
+| 6 In the hand | a link, an installed web app, or Android or iPhone code | how close to the real app |
+| 7 Try and learn | a test plan, then the next version | what to change |
+
+- Each stage ends with one question, a few options and a recommendation. "You decide" is an answer.
+- Each stage says what the design asks of the technology and what nobody has confirmed yet.
+- What you have already is taken over. Skip a stage, stop, and go on another day with the session card.
+- All data is invented and all answers are simulated.
+- An iPhone app needs a Mac with Xcode and your own Apple account. Without paid membership it runs for 7 days. For Android a computer with Android Studio is enough. You press Install yourself.
+
+**Vietnamese:** "Mình muốn thiết kế tính năng cho hàng xóm mượn đồ của nhau. Dẫn mình đi từng bước tới bản chạy được trên điện thoại nhé."
 
 ## What you have, what you get, what to say
 The last column is for people who want to look inside. Nobody has to type it.
