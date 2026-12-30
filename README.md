@@ -8,7 +8,7 @@ Your AI assistant works like an experienced product designer: it reviews screens
 
 **114 skills in 1 plugin.** For designers, product managers, researchers and developers. Any product, any language. You do not have to learn the skills.
 
-[How it works](#how-it-works) · [Example](#see-it-on-a-real-task) · [Install](#getting-started) · [Start here](#start-here) · [What you can ask](#what-you-can-ask) · [Problems](#when-something-goes-wrong) · [All skills](SKILLS.md) · [Latest release](https://github.com/xuannm/product-design-skills/releases/latest)
+[How it works](#how-it-works) · [Example](#see-it-on-a-real-task) · [Install](#getting-started) · [Start here](#start-here) · [What you can ask](#what-you-can-ask) · [What is inside](#what-is-inside) · [Problems](#when-something-goes-wrong) · [All skills](SKILLS.md) · [Latest release](https://github.com/xuannm/product-design-skills/releases/latest)
 
 ## How it works
 
@@ -188,6 +188,19 @@ In Claude the full command is `/xnm-product-design:` and the name in the last co
 | It cannot open your link | Attach a picture or an export |
 
 Still stuck? [Open an issue](https://github.com/xuannm/product-design-skills/issues) with your sentence and what you expected. Leave out confidential content.
+
+## What is inside
+
+```mermaid
+flowchart TD
+  brand["<b>XNM Design Intelligence</b>"] --> product["<b>Product Design Skills</b><br/>this library"]
+  brand --> glob["<b>Globalization Skills</b><br/>a library of its own:<br/>languages and markets"]
+  product --> general["<b>General design skills</b><br/>for any product:<br/>research, strategy<br/>design, texts<br/>specification, review"]
+  general -. "if your request<br/>is about one" .-> field["<b>Industry packs</b><br/>SaaS · fintech<br/>e-commerce<br/>health · travel<br/>mobility · property<br/>smart home<br/>robotics"]
+  general -. "in any industry" .-> topic["<b>Topic packs</b><br/>privacy · legal"]
+```
+
+One plugin holds the general skills and all packs. A pack adds what its field needs: users, rules, typical mistakes. Dashed means only when your request needs it. The two libraries work alone; with both installed they share a job and give one answer.
 
 ## More you can do
 
