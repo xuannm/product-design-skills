@@ -59,6 +59,13 @@ No card, but a prototype, a specification or a brief: enter it as a result, note
 ## Hand over to another person
 Give the card, the results it names, and three sentences: what is decided, what is open, what to do first. The receiver needs nothing from this chat.
 
+## From one workflow to the next
+"Leads to" names the next workflow and the results it takes. "Needs" and "Also uses" there say the same from the other side.
+1. Enter each result as an input of the new card, with its version and where it came from: `IN-2 | State inventory, R5 of WF-03 | v2 | states.md`.
+2. Its open questions, assumptions and decisions go over with it and keep their IDs. A screen, a text and a requirement keep theirs too.
+3. It passes the gate of the step that would make it, or that step is done again. A result is not made a second time because its name is another one here.
+4. What the next workflow expects and the last one did not make stands under Missing, on the first day and not at the end.
+
 ## After a change
 Mark the changed input, follow "Rests on" downwards, and list the results to check again. Make only those again. For a larger change use WF-10.
 

@@ -10,7 +10,7 @@
 | Also uses | IN-2 research questions or the brief; IN-3 numbers: survey, analytics; IN-4 what is known about the present product |
 | Before the start | Each piece of material can be told apart: who or which channel, when. If not, number the pieces and say what is unknown |
 | Skills | `xnm-qualitative-analysis`, `xnm-research-synthesis`, `xnm-ux-statistics`, `xnm-persona-jtbd`, `xnm-journey-map-service-blueprint`, `xnm-prioritization`, `xnm-ideation`, `xnm-findings-presentation` |
-| Leads to | WF-03 to try the direction, WF-01 if the problem turns out to be another one |
+| Leads to | WF-03 to try the direction, with R3 and R5 as its research; WF-12 if requirements are to come first, with R1; WF-01 if the problem turns out to be another one |
 
 ## Steps
 | Step | Does | Skill | Takes | Makes | Goes on when | Quick |

@@ -50,6 +50,7 @@ Look whether the project keeps research: in this conversation, its instructions,
 - **After each action** the spec says where one lands, how the result is seen, and what of the place before is kept (`after-the-action.md` in the references of `xnm-interaction-flow-design`).
 - **Pictures** to hand over: format by kind, widths, cut, words, what if it fails: `references/images.md`.
 - One behaviour per requirement, using "shall" (mandatory) / "should" (recommended); no vague words ("fast", "friendly"), no "etc.", no "if needed", without a measure.
+- **Accessibility is behaviour and stands in the spec,** not only in a review after the build: for each control its name, role, states and how it is used without a pointer; for each screen its title, the order of focus, where focus goes after an action, and what is announced when something changes by itself; what happens with enlarged text; which time limits can be extended. Take it from the notes of the designer or from `xnm-accessibility-review`. What nobody decided is `[TO CONFIRM]`, never left out.
 - Reference StringIDs instead of copying display text; if a text is not in the Excel yet, list it in the appendix "New strings to translate".
 - Do not describe colour or size (that belongs to the design system or the technical design) unless it is a safety requirement, such as a warning colour.
 - Keep old IDs when updating; a dropped requirement is marked `Deprecated`, and its ID is never reused.
@@ -62,6 +63,7 @@ Look whether the project keeps research: in this conversation, its instructions,
 | Design written as a requirement | "The Save button shall be blue and 48 px high." | "REQ-FRM-010 The system shall offer a Save action on every step. (Appearance: design system, Button/Primary.)" |
 | An invented value | "The session shall expire after 15 minutes." (not in the design) | "The session shall expire after `[TO CONFIRM: duration, owner: security]` of inactivity." |
 | Only the happy path | "The user shall be able to upload a photo." | Plus: too large, wrong format, no permission, no connection, upload interrupted, each as its own requirement |
+| Accessibility | "The screen shall be accessible." | "REQ-FRM-014 When saving fails, the system shall move focus to the first field with an error and announce its message." |
 | Vague condition | "If necessary, a warning shall be shown." | "When the remaining storage is below 5%, the system shall show warning STR-STO-003." |
 | The user as subject | "The user shall enter a valid email." | "The system shall reject an email address that fails the format check and show STR-ERR-012 next to the field." |
 
@@ -81,6 +83,9 @@ REQ-<F>-<nnn> [Mandatory] The system shall … (one testable behaviour per REQ)
 
 States
 Default · Loading · Empty · Error (each error type) · Offline · Disabled · Light/Dark · any state the industry pack requires
+
+Accessibility
+Title · Order of focus · Name and role of each control that is not plain text · Announced without moving focus · Enlarged text · Reduced motion
 
 Interruptions
 Incoming call · System alert · App sent to the background · Connection lost → behaviour and how to return
@@ -117,6 +122,7 @@ Every behaviour visible in Figma must have an FR; every FR must have a parent Sy
 | FRS-06 | StringIDs exist in the Excel; no hard text |
 | FRS-07 | No vague words, no "etc.", no "if needed" |
 | FRS-08 | Measures have units and tolerances |
+| FRS-09 | Every control has a name, a role and a way to use it without a pointer; every change that comes by itself says whether it is announced |
 
 V-model mode output: `FRS-<FEAT>.md`, the SysReq→FR→Screen matrix (Excel), the state diagram, the TBD list. The "PO to confirm" part is kept separate.
 

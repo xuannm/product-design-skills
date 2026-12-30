@@ -6,11 +6,11 @@
 | Purpose | Find what is wrong in an existing design, prove it, and say what to fix first |
 | Use when | Screens, frames or a prototype exist and someone wants to know whether they are good enough for the next step |
 | Not when | One aspect is asked for, such as contrast or wording (that skill alone); the question is how real people cope (WF-06); a build is compared with its design (WF-09) |
-| Needs | IN-1 the design: frames, screenshots or a prototype |
+| Needs | IN-1 the design: frames, screenshots or a prototype, such as R7 of WF-13 or R7 of WF-11 |
 | Also uses | IN-2 context: product, users, goal, stage; IN-3 requirements or specification; IN-4 design system; IN-5 an earlier review and decisions on record |
 | Before the start | The screens can be opened or seen. If only some can, review those and name the rest |
 | Skills | `xnm-review-orchestrator`, `xnm-browser-check`, `xnm-prioritization`, `xnm-review-publisher` |
-| Leads to | WF-06 for doubts only users can settle, WF-07 or WF-08 when the blocking findings are closed |
+| Leads to | WF-06 for doubts only users can settle; WF-13 when states, texts or windows are missing, with R3; WF-07 or WF-08 when the blocking findings are closed |
 
 ## Steps
 | Step | Does | Skill | Takes | Makes | Goes on when | Quick |
@@ -25,7 +25,7 @@
 | If | Then |
 |---|---|
 | There are only screenshots | Judge what can be seen. Focus order, behaviour and missing states go under "to verify" |
-| A yes or no is wanted, such as "can this go to the developers?" | Answer in the first line with the findings that must be closed first. A person gives the approval |
+| A yes or no is wanted, such as "can this go to the developers?" | S2 includes accessibility, as the review before handover does. Answer in the first line with the findings that must be closed first. A person gives the approval |
 | A finding goes against a decision on record | Quote the decision. Reopen it only with new evidence |
 | The project keeps research | Say after the findings what the main choices rest on: evidence, a conflict or an assumption. An assumption is no finding |
 | An earlier review exists | Say what is fixed, what remains and what is new. Old findings keep their numbers; new ones go on from the last. What was rejected with a reason is not raised again without something new |

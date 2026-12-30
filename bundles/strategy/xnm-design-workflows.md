@@ -1,6 +1,6 @@
 # xnm-design-workflows
 
-> Carry a design job from its first input to results people can review: brief, research direction, prototype from requirements, design from engineering documents, design review, prototype iteration, specification, developer handoff, build QA, change impact, visual quality in rounds, requirements from research. Use when one request needs several skills in order, or to resume, hand over or continue such work. Not for one question or one result (use xnm, which picks the skill) or planning a whole project (use xnm-design-thinking-plan).
+> Carry a design job from its first input to results people can review: brief, research direction, prototype from requirements, design from engineering documents, design review, prototype iteration, specification, developer handoff, build QA, change impact, visual quality in rounds, requirements from research, final screens with all states, measuring and learning after a release. Use when one request needs several skills in order, or to resume, hand over or continue such work. Not for one question or one result (use xnm, which picks the skill) or planning a whole project (use xnm-design-thinking-plan).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -36,6 +36,10 @@ Read only the file of the workflow you run.
 | WF-10 | Change and impact: `references/wf-10-change-and-impact.md` | a changed requirement, API or design | what is affected, what to update and test again |
 | WF-11 | Visual quality: `references/wf-11-visual-quality.md` | a brief, or a screen that looks like any other | an interface with a look of its own, criticised rendered, corrected, before and after |
 | WF-12 | Research to requirements: `references/wf-12-research-to-requirements.md` | findings, insights, perhaps a requirement list | proposed requirements with evidence, what research says about those that exist, what to validate |
+| WF-13 | Final screens: `references/wf-13-final-screens.md` | an agreed flow or prototype | all screens with states, texts and windows, barriers removed, notes for the build |
+| WF-14 | Release and learn: `references/wf-14-release-and-learn.md` | a release that is near, or live | what to measure, a prediction, what came of it, what to do next |
+
+The usual way of a feature: WF-01 → WF-02 or WF-12 → WF-03 or WF-04 → WF-06 → WF-13 → WF-05 → WF-07 → WF-08 → WF-09 → WF-14, and from there back to the start. Nobody has to walk all of it: begin where the material stands, and leave out what the feature does not need. When one ends and the next begins, its results go over by name: `references/session.md`, "From one workflow to the next".
 
 Installed libraries for one field may add workflows of their own. When the product belongs to that field, theirs come first for the parts they cover, and these remain for the rest.
 
@@ -156,24 +160,30 @@ Ask before starting only if no part can start. Otherwise begin, and ask with the
 |---|---|---|---|---|---|---|
 | `requirements-check` | skill | conditional: requirements stand in running text, contradict each other or lack a measure | `xnm-requirements-analysis` | Number the statements, keep the wording, list contradictions seen in reading | checked for conflicts and gaps | WF-01 S2, WF-03 S1, WF-10 S2, WF-12 S6 |
 | `system-behaviour` | skill | conditional: the design starts from an API, a sequence or state logic | `xnm-technical-input-to-design`, `xnm-sequence-model`, `xnm-state-machine-model` | A table of capabilities, limits and errors as the documents name them; questions for engineering | the model is complete or free of contradictions | WF-04 S1, S2, S6; WF-10 S2 |
-| `research-analysis` | skill | conditional: raw notes, sessions or numbers have to become findings | `xnm-qualitative-analysis`, `xnm-ux-statistics`, `xnm-persona-jtbd`, `xnm-journey-map-service-blueprint`, `xnm-research-synthesis` | Group the notes by task with their source and count the sources | a method of analysis, a significance, a persona | WF-02 S1, S2, S3; WF-06 S4; WF-12 S1 |
-| `research-check` | skill | conditional: something is decided or required because of research | `xnm-research-review`, `xnm-research-repository` | Read each conclusion against its source once more; compare with existing requirements by hand | an independent review, or that nothing exists twice | WF-12 S2, S3 |
+| `research-analysis` | skill | conditional: raw notes, sessions or numbers have to become findings | `xnm-qualitative-analysis`, `xnm-ux-statistics`, `xnm-persona-jtbd`, `xnm-journey-map-service-blueprint`, `xnm-research-synthesis` | Group the notes by task with their source and count the sources | a method of analysis, a significance, a persona | WF-02 S1, S2, S3; WF-06 S4; WF-12 S1; WF-14 S4, S5 |
+| `research-check` | skill | conditional: something is decided or required because of research | `xnm-research-review`, `xnm-research-repository` | Read each conclusion against its source once more; compare with existing requirements by hand | an independent review, or that nothing exists twice | WF-12 S2, S3; WF-14 S7 |
 | `test-planning` | skill | conditional: people will try the prototype, or experts inspect it task by task | `xnm-usability-test-plan`, `xnm-cognitive-walkthrough-goms`, `xnm-prototype-test-readiness` | Tasks, what to watch and a rehearsal list on one page | the prototype is ready for a test, or was tested | WF-06 S1, S2, S3, S4, S7; WF-12 S7 |
 | `ideas-and-presentation` | skill | optional | `xnm-ideation`, `xnm-findings-presentation` | Two or three directions in the answer itself | none | WF-02 S5, S6; WF-12 S5 |
-| `interaction-flow` | skill | conditional: the way through several screens, or the states of one, is part of the result | `xnm-interaction-flow-design`, `xnm-states-and-feedback-design` | Main path and states as a numbered table; branches only where the material names them | every state was covered | WF-03 S2, S5; WF-04 S3, S4; WF-07 S3 |
-| `prototype-making` | skill | conditional: something that can be tried is asked for | `xnm-prototype-plan`, `xnm-figma-to-prototype` | A simple page in code, or numbered screens with their links | it matches the design file, or was planned for a test | WF-03 S3, S4; WF-04 S7; WF-06 S6; WF-11 S3 |
+| `interaction-flow` | skill | conditional: the way through several screens, or the states of one, is part of the result | `xnm-interaction-flow-design`, `xnm-states-and-feedback-design` | Main path and states as a numbered table; branches only where the material names them | every state was covered | WF-03 S2, S5; WF-04 S3, S4; WF-07 S3; WF-13 S1 |
+| `prototype-making` | skill | conditional: something that can be tried is asked for | `xnm-prototype-plan`, `xnm-figma-to-prototype` | A simple page in code, or numbered screens with their links | it matches the design file, or was planned for a test | WF-03 S3, S4; WF-04 S7; WF-06 S6; WF-11 S3; WF-13 S4, S7 |
 | `unusual-cases` | skill | conditional: the result goes to development or into a specification | `xnm-abnormal-case-finder` | Walk through empty, wrong, late, twice and interrupted by hand | the list of cases is complete | WF-03 S5; WF-04 S5; WF-07 S4; WF-08 S3; WF-10 S4 |
-| `design-review` | skill | conditional: findings about a design are asked for, or a gate asks for a review | `xnm-review-orchestrator`, `xnm-heuristic-evaluation`, `xnm-accessibility-review` | What can be seen, with the place on the screen and why it matters | an audit against a list of criteria, or a level of accessibility | WF-03 S6; WF-05 S1, S2; WF-06 S2; WF-09 S4 |
-| `browser-measurement` | skill | conditional: something that opens in a browser has to be run or measured | `xnm-browser-check` | Open it in the preview and walk the main task by hand, or read the code | a scenario passed, a size, contrast or keyboard path was measured | WF-03 S6; WF-05 S3; WF-06 S3, S7; WF-08 S3; WF-09 S3, S4; WF-11 S4, S6 |
-| `visual-direction` | skill | conditional: the look is open, or the thing has to be recognised | `xnm-art-direction`, `xnm-visual-hierarchy-design`, `xnm-typography-system`, `xnm-color-system` | One idea from the subject, five decisions with values, what comes first, in which form, in both windows | a direction that was worked out, or an agreed brand | WF-11 S1, S2, S6 |
+| `design-review` | skill | conditional: findings about a design are asked for, or a gate asks for a review | `xnm-review-orchestrator`, `xnm-heuristic-evaluation`, `xnm-accessibility-review` | What can be seen, with the place on the screen and why it matters | an audit against a list of criteria, or a level of accessibility | WF-03 S6; WF-05 S1, S2; WF-06 S2; WF-08 S3; WF-09 S4; WF-13 S5, S6 |
+| `browser-measurement` | skill | conditional: something that opens in a browser has to be run or measured | `xnm-browser-check` | Open it in the preview and walk the main task by hand, or read the code | a scenario passed, a size, contrast or keyboard path was measured | WF-03 S6; WF-05 S3; WF-06 S3, S7; WF-08 S3; WF-09 S3, S4; WF-11 S4, S6; WF-13 S5 |
+| `visual-direction` | skill | conditional: the look is open, or the thing has to be recognised | `xnm-art-direction`, `xnm-visual-hierarchy-design`, `xnm-typography-system`, `xnm-color-system` | One idea from the subject, five decisions with values, what comes first, in which form, in both windows | a direction that was worked out, or an agreed brand | WF-11 S1, S2, S6; WF-13 S3 |
 | `visual-critique` | skill | conditional: the look is to be judged or improved | `xnm-visual-design-review` | What is seen first, second, third in the picture, and the three weakest places | points, an independent review, or an improvement nobody saw | WF-11 S5, S6, S7 |
 | `publishing-findings` | skill | optional | `xnm-review-publisher` | A list ready to be pasted | something was sent or posted | WF-05 S5; WF-09 S6 |
 | `design-system-inspection` | skill | conditional: the use of components or tokens is part of the question | `xnm-design-system-lint` | Judge consistency within the screens | the design keeps to the design system | WF-08 S2 |
 | `build-comparison` | skill | conditional: a build is compared with its design | `xnm-design-build-parity` | Differences by eye, picture beside picture | measured differences, or an acceptance | WF-09 S1, S2 |
-| `versions-and-changes` | skill | conditional: several versions exist, or something agreed has changed | `xnm-design-baseline`, `xnm-design-change-log`, `xnm-design-decision-record` | Write down version, date and scope as given; list the differences seen | a frozen baseline, or a complete list of changes | WF-06 S7; WF-07 S1; WF-08 S1; WF-10 S1, S2, S6 |
+| `versions-and-changes` | skill | conditional: several versions exist, or something agreed has changed | `xnm-design-baseline`, `xnm-design-change-log`, `xnm-design-decision-record` | Write down version, date and scope as given; list the differences seen | a frozen baseline, or a complete list of changes | WF-06 S7; WF-07 S1; WF-08 S1; WF-10 S1, S2, S6; WF-14 S2, S5 |
 | `specification-writing` | skill | conditional: a specification is asked for | `xnm-spec-writer`, `xnm-use-case-writer` | A table of screens, behaviour and criteria | a complete specification | WF-07 S2, S5 |
 | `traceability` | skill | conditional: coverage or impact has to be shown | `xnm-spec-traceability` | A table of requirement and screen, with the empty links | full coverage, or "nothing else is affected" | WF-07 S6; WF-08 S4; WF-09 S3; WF-10 S3 |
-| `text-review` | skill | optional | `xnm-writing-review` | Obvious mistakes in the texts on the screens | the texts were reviewed | WF-09 S5 |
+| `text-review` | skill | optional | `xnm-writing-review` | Obvious mistakes in the texts on the screens | the texts were reviewed | WF-08 S5; WF-09 S5; WF-13 S2 |
+| `text-writing` | skill | conditional: the screens need texts that do not exist | `xnm-ux-writing` | Short plain texts, marked as a draft, with the questions they leave open | the texts are final, or follow the voice of the brand | WF-13 S2 |
+| `windows` | skill | conditional: the screens have to work in more than one window | `xnm-responsive-adaptive-design` | The smallest and the largest window by hand | every window works | WF-13 S3 |
+| `figma-making` | skill | conditional: the screens are wanted in Figma | `xnm-figma-production` | A plan of the layers, or the screens in code | something was made or changed in Figma | WF-13 S4, S7 |
+| `measuring-use` | skill | conditional: somebody asks whether a release helped | `xnm-ux-metrics-heart`, `xnm-behavior-analytics-review` | One measure with its value now and one that must not get worse; the numbers as given, with what else happened | the counting was checked, or the release is the cause | WF-14 S1, S3 |
+| `translations` | evidence | conditional: more than one language is released | whoever translates; the way there: `localization.md` in the references of the entry skill | The texts prepared for translation, and longer texts tried in the layout | a translation is right, or fits | WF-08 S5; WF-13 S2, S7 |
+| `usage-data` | evidence | conditional: something is said about what a release changed | analyst, support: numbers with period and definition, messages with date | Measures and prediction only, or themes without a share of users | the release worked, or changed anything | WF-14 S1, S3, S4 |
 | `requirements-document` | evidence | conditional: the result has to meet something agreed | product owner | Three to seven requirements as assumptions, to be confirmed with the first result | a requirement is met or agreed | WF-03 S1; WF-07 S6; WF-05 S1 |
 | `user-research` | evidence | conditional: the result says what users do, need or think | researcher, session notes, feedback | Hypotheses, each with what would confirm it | insights, quotations, participants or how common something is | WF-01 S3; WF-02 S1; WF-06 S4 |
 | `design-material` | evidence | required | designer: file, export, picture or prototype | Nothing to look at: questions and a list of what to send, no findings. Pictures only: what they show | a review of what was not seen; hidden states, components and behaviour from a picture | WF-05 S1; WF-07 S1; WF-08 S1 |
@@ -329,6 +339,13 @@ No card, but a prototype, a specification or a brief: enter it as a result, note
 ## Hand over to another person
 Give the card, the results it names, and three sentences: what is decided, what is open, what to do first. The receiver needs nothing from this chat.
 
+## From one workflow to the next
+"Leads to" names the next workflow and the results it takes. "Needs" and "Also uses" there say the same from the other side.
+1. Enter each result as an input of the new card, with its version and where it came from: `IN-2 | State inventory, R5 of WF-03 | v2 | states.md`.
+2. Its open questions, assumptions and decisions go over with it and keep their IDs. A screen, a text and a requirement keep theirs too.
+3. It passes the gate of the step that would make it, or that step is done again. A result is not made a second time because its name is another one here.
+4. What the next workflow expects and the last one did not make stands under Missing, on the first day and not at the end.
+
 ## After a change
 Mark the changed input, follow "Rests on" downwards, and list the results to check again. Make only those again. For a larger change use WF-10.
 
@@ -348,7 +365,7 @@ Mark the changed input, follow "Rests on" downwards, and list the results to che
 | Also uses | IN-2 earlier research, data or attempts; IN-3 known limits: time, budget, technology, law |
 | Before the start | Nothing. One sentence is enough to begin |
 | Skills | `xnm-discovery-plan`, `xnm-requirements-analysis` |
-| Leads to | WF-02, WF-03, WF-04 or WF-10, as named in the brief |
+| Leads to | WF-02, WF-03, WF-04, WF-10 or WF-12, as named in the brief; before a release WF-14 takes its goal from here |
 
 ## Steps
 | Step | Does | Skill | Takes | Makes | Goes on when | Quick |
@@ -413,7 +430,7 @@ The sponsor insists on the solution: record it as a limit with its source, and s
 | Also uses | IN-2 research questions or the brief; IN-3 numbers: survey, analytics; IN-4 what is known about the present product |
 | Before the start | Each piece of material can be told apart: who or which channel, when. If not, number the pieces and say what is unknown |
 | Skills | `xnm-qualitative-analysis`, `xnm-research-synthesis`, `xnm-ux-statistics`, `xnm-persona-jtbd`, `xnm-journey-map-service-blueprint`, `xnm-prioritization`, `xnm-ideation`, `xnm-findings-presentation` |
-| Leads to | WF-03 to try the direction, WF-01 if the problem turns out to be another one |
+| Leads to | WF-03 to try the direction, with R3 and R5 as its research; WF-12 if requirements are to come first, with R1; WF-01 if the problem turns out to be another one |
 
 ## Steps
 | Step | Does | Skill | Takes | Makes | Goes on when | Quick |
@@ -476,10 +493,10 @@ No pattern holds: say that the material does not carry a direction, and list wha
 | Use when | A PRD, a feature request or business requirements exist and the user wants to see and try the idea |
 | Not when | Nobody has checked the problem (WF-01); the input is an API or state logic (WF-04); one screen or a finished design only needs to become clickable (`xnm-figma-to-prototype`) |
 | Needs | IN-1 requirements or a feature request |
-| Also uses | IN-2 technical limits; IN-3 design system or existing screens; IN-4 research |
+| Also uses | IN-2 technical limits; IN-3 design system or existing screens; IN-4 research and direction: R3 and R5 of WF-02, R6 of WF-12 |
 | Before the start | It is known who the user is and what they want to get done. If not, assume it, mark it, go on |
 | Skills | `xnm-requirements-analysis`, `xnm-interaction-flow-design`, `xnm-prototype-plan`, `xnm-figma-to-prototype`, `xnm-states-and-feedback-design`, `xnm-abnormal-case-finder`, `xnm-browser-check`, `xnm-review-orchestrator` |
-| Leads to | WF-06 to test it, WF-07 to specify it |
+| Leads to | WF-06 to test it, with R7; WF-13 for the final screens, with R2, R5 and R7; WF-07 only if the screens are final already |
 
 ## Steps
 | Step | Does | Skill | Takes | Makes | Goes on when | Quick |
@@ -489,7 +506,7 @@ No pattern holds: say that the material does not carry a direction, and list wha
 | S3 | Decides what the prototype must answer and how rough it may be | `xnm-prototype-plan` | R1, R2 | R3 prototype question and scope | one question is named that the prototype will answer | yes, two sentences |
 | S4 | Builds the first prototype of the main path | `xnm-figma-to-prototype` | R2, R3, IN-3 | R4 prototype | the main task can be done in it, simulated parts are marked, and it was opened once, or it says that it was not | yes |
 | S5 | Adds the states that decide whether the idea holds: failure, empty, slow, no permission | `xnm-states-and-feedback-design`, `xnm-abnormal-case-finder` | R1, R2, R4 | R5 screen and state inventory | every critical requirement has its failure state | only the critical ones |
-| S6 | Runs the main task and its failures, checks the prototype against the requirements and reviews it | `xnm-browser-check` where a browser can be driven, `xnm-review-orchestrator` | R1, R4, R5 | R6 review with gaps | every requirement is shown, left out on purpose, or open | a short list |
+| S6 | Runs the main task and its failures, checks the prototype against the requirements and reviews it | `xnm-browser-check` where a browser can be driven, `xnm-review-orchestrator` | R1, R4, R5 | R6 review with gaps | every requirement is shown, left out on purpose, or open, and what shuts out people who use a keyboard, enlarged text or no colour is named | a short list |
 | S7 | Improves the prototype and notes the reasons | the skill of the step that has to change | R4, R6 | R7 prototype, next version, with the reasons for the design | the critical findings are solved or named as open | no |
 
 ## Branches
@@ -545,7 +562,7 @@ The prototype shows that a requirement cannot work: stop refining, state it with
 | Also uses | IN-2 purpose, users, requirements; IN-3 design system or existing screens |
 | Before the start | The version and date of each document are known, or marked unknown |
 | Skills | `xnm-technical-input-to-design`, `xnm-sequence-model`, `xnm-state-machine-model`, `xnm-interaction-flow-design`, `xnm-states-and-feedback-design`, `xnm-abnormal-case-finder`, `xnm-figma-to-prototype` |
-| Leads to | WF-06 to test it, WF-07 to specify it once no blocking question is open |
+| Leads to | WF-06 to test it, with R7; WF-13 for the final screens, with R3, R4 and R7, once no blocking question is open |
 
 ## Steps
 | Step | Does | Skill | Takes | Makes | Goes on when | Quick |
@@ -608,11 +625,11 @@ An answer overturns the flow: go back to S3 for that part and keep the rest. No 
 | Purpose | Find what is wrong in an existing design, prove it, and say what to fix first |
 | Use when | Screens, frames or a prototype exist and someone wants to know whether they are good enough for the next step |
 | Not when | One aspect is asked for, such as contrast or wording (that skill alone); the question is how real people cope (WF-06); a build is compared with its design (WF-09) |
-| Needs | IN-1 the design: frames, screenshots or a prototype |
+| Needs | IN-1 the design: frames, screenshots or a prototype, such as R7 of WF-13 or R7 of WF-11 |
 | Also uses | IN-2 context: product, users, goal, stage; IN-3 requirements or specification; IN-4 design system; IN-5 an earlier review and decisions on record |
 | Before the start | The screens can be opened or seen. If only some can, review those and name the rest |
 | Skills | `xnm-review-orchestrator`, `xnm-browser-check`, `xnm-prioritization`, `xnm-review-publisher` |
-| Leads to | WF-06 for doubts only users can settle, WF-07 or WF-08 when the blocking findings are closed |
+| Leads to | WF-06 for doubts only users can settle; WF-13 when states, texts or windows are missing, with R3; WF-07 or WF-08 when the blocking findings are closed |
 
 ## Steps
 | Step | Does | Skill | Takes | Makes | Goes on when | Quick |
@@ -627,7 +644,7 @@ An answer overturns the flow: go back to S3 for that part and keep the rest. No 
 | If | Then |
 |---|---|
 | There are only screenshots | Judge what can be seen. Focus order, behaviour and missing states go under "to verify" |
-| A yes or no is wanted, such as "can this go to the developers?" | Answer in the first line with the findings that must be closed first. A person gives the approval |
+| A yes or no is wanted, such as "can this go to the developers?" | S2 includes accessibility, as the review before handover does. Answer in the first line with the findings that must be closed first. A person gives the approval |
 | A finding goes against a decision on record | Quote the decision. Reopen it only with new evidence |
 | The project keeps research | Say after the findings what the main choices rest on: evidence, a conflict or an assumption. An assumption is no finding |
 | An earlier review exists | Say what is fixed, what remains and what is new. Old findings keep their numbers; new ones go on from the last. What was rejected with a reason is not raised again without something new |
@@ -678,7 +695,7 @@ A finding cannot be found again: take it out, or mark it "to verify" with what i
 | Also uses | IN-2 scenarios or requirements; IN-3 session notes, recordings or feedback; IN-4 earlier findings |
 | Before the start | Choose the entry. Nothing has been tried yet: start at S1. Notes or feedback exist: start at S4 and take goal and tasks from the material as R1, marked assumed |
 | Skills | `xnm-usability-test-plan`, `xnm-cognitive-walkthrough-goms`, `xnm-heuristic-evaluation`, `xnm-prototype-test-readiness`, `xnm-browser-check`, `xnm-qualitative-analysis`, `xnm-ux-statistics`, `xnm-prioritization`, `xnm-figma-to-prototype`, `xnm-design-change-log` |
-| Leads to | WF-07 when the main task holds, WF-02 or WF-01 when the idea does not |
+| Leads to | WF-13 for the final screens when the main task holds, with R6; WF-07 if they are final already; WF-02 or WF-01 when the idea does not |
 
 ## Steps
 | Step | Does | Skill | Takes | Makes | Goes on when | Quick |
@@ -741,20 +758,20 @@ The prototype breaks in a session: record the task as not tested, not as failed.
 | Purpose | Turn a finished design into a document that developers build from and testers test against |
 | Use when | The screens are settled and the behaviour behind them has to be written down with requirements, states and acceptance criteria |
 | Not when | The flow still changes (WF-06); a specification exists and only has to be packed for developers (WF-08); one design system component is meant (`xnm-component-spec`) |
-| Needs | IN-1 the design: Figma frames or exported screens |
-| Also uses | IN-2 requirements; IN-3 prototype or interaction notes; IN-4 an existing specification and its rules for IDs |
+| Needs | IN-1 the design: Figma frames or exported screens, such as R7 of WF-13 |
+| Also uses | IN-2 requirements; IN-3 prototype or interaction notes; IN-4 an existing specification and its rules for IDs; IN-5 states known so far: R1 of WF-13, R5 of WF-03 or R4 of WF-04; IN-6 texts with IDs and notes on accessibility: R2 and R6 of WF-13 |
 | Before the start | It is known which version of the design counts. If not, take the newest and mark it |
 | Skills | `xnm-design-baseline`, `xnm-use-case-writer`, `xnm-states-and-feedback-design`, `xnm-abnormal-case-finder`, `xnm-spec-writer`, `xnm-spec-traceability` |
-| Leads to | WF-08 to hand it over, WF-10 when something changes later |
+| Leads to | WF-08 to hand it over, with R5 and R6; WF-10 when something changes later |
 
 ## Steps
 | Step | Does | Skill | Takes | Makes | Goes on when | Quick |
 |---|---|---|---|---|---|---|
 | S1 | Lists the screens and components and fixes the version | `xnm-design-baseline` with Figma; otherwise a numbered list of the pictures | IN-1 | R1 screen inventory | every screen has an ID, and it is said what is in and what is out | yes, the list |
 | S2 | Writes the paths across the screens. Only if several roles or paths meet | `xnm-use-case-writer` | IN-2, IN-3, R1 | R2 use cases | every screen lies on a path or is named as left over | no |
-| S3 | Sets the states of each screen and how one leads to the next | `xnm-states-and-feedback-design` | IN-1, IN-3, R1, R2 | R3 state matrix | loading, empty, error and recovery are each drawn, not needed with a reason, or missing | main screens |
+| S3 | Sets the states of each screen and how one leads to the next | `xnm-states-and-feedback-design` | IN-1, IN-3, IN-5, R1, R2 | R3 state matrix | loading, empty, error and recovery are each drawn, not needed with a reason, or missing | main screens |
 | S4 | Looks for cases nobody drew | `xnm-abnormal-case-finder` | IN-1, R1, R2, R3 | R4 missing cases | every critical case has a proposal, marked for confirmation | critical ones |
-| S5 | Writes requirements, interaction rules and acceptance criteria | `xnm-spec-writer` | IN-1, IN-2, IN-3, IN-4, R1, R2, R3, R4 | R5 specification with open issues | each requirement holds one behaviour and can be passed or failed, and no value stands there that the material does not give | yes, for the main path |
+| S5 | Writes requirements, interaction rules and acceptance criteria | `xnm-spec-writer` | IN-1, IN-2, IN-3, IN-4, IN-6, R1, R2, R3, R4 | R5 specification with open issues | each requirement holds one behaviour and can be passed or failed, each control says how it is named and used without a pointer, and no value stands there that the material does not give | yes, for the main path |
 | S6 | Checks the coverage in both directions | `xnm-spec-traceability` | IN-2, R1, R5 | R6 traceability matrix | each requirement has its target, each screen its requirement, and gaps are listed by ID | gaps only |
 
 ## Branches
@@ -765,6 +782,7 @@ The prototype breaks in a session: record the task as not tested, not as failed.
 | The design contradicts a requirement | Write neither as the truth. Make it an open issue with both places and who decides |
 | A requirement has no screen | Ask whether it needs one. An email, a log or a rule is a target too |
 | A critical state is missing in the design | Send it back to the designer. The specification may propose it, not decide it |
+| Nobody has looked at accessibility yet | `xnm-accessibility-review` on the main screens before S5. What it finds in the design goes back to the designer, what concerns the build into the requirements |
 | The project keeps research | Requirements name what they rest on, by ID. "Assumption" is a valid entry; the riskiest go to the open questions |
 | A specification exists | Keep its IDs and its form, and write only what is new or different |
 | The project has formal requirement levels | Use the V-model mode of `xnm-spec-writer`, and give every requirement its parent |
@@ -809,19 +827,19 @@ The design changes while the specification is being written: finish the settled 
 | Use when | The design is agreed and development is about to start |
 | Not when | The behaviour is not written down and the feature is more than a small change (WF-07 first); the question is whether the design is good (WF-05); something is already built (WF-09) |
 | Needs | IN-1 the design that was agreed on |
-| Also uses | IN-2 specification or requirements; IN-3 prototype; IN-4 design system; IN-5 final texts and translations |
+| Also uses | IN-2 specification or requirements; IN-3 prototype; IN-4 design system; IN-5 final texts and translations: R2 of WF-13; IN-6 what is known about accessibility: R5 and R6 of WF-13 |
 | Before the start | There is a record of who approved the design. If not, prepare the package and leave its status open |
-| Skills | `xnm-design-baseline`, `xnm-browser-check`, `xnm-design-system-lint`, `xnm-abnormal-case-finder`, `xnm-spec-traceability` |
-| Leads to | WF-09 when a build exists, WF-10 when the design changes after this |
+| Skills | `xnm-design-baseline`, `xnm-browser-check`, `xnm-design-system-lint`, `xnm-abnormal-case-finder`, `xnm-accessibility-review`, `xnm-spec-traceability`, `xnm-writing-review` |
+| Leads to | WF-09 when a build exists, with the QA checklist in R6; WF-14 before the release; WF-10 when the design changes after this |
 
 ## Steps
 | Step | Does | Skill | Takes | Makes | Goes on when | Quick |
 |---|---|---|---|---|---|---|
 | S1 | Fixes the version that is handed over | `xnm-design-baseline` | IN-1 | R1 baseline record | version, screens and open comments are listed, and the approval has a name or is marked missing | yes, version and screens |
 | S2 | Checks components and tokens. Only if the design file can be read | `xnm-design-system-lint` | IN-1, IN-4, R1 | R2 departures from the design system | each departure is to be fixed, meant as new, or accepted for now | no |
-| S3 | Checks that states and interactions are defined | `xnm-abnormal-case-finder`; `xnm-browser-check` when a prototype goes with the package | IN-1, IN-2, IN-3, R1 | R3 missing states and behaviour | each critical case is drawn, written in IN-2, or a question with an owner | critical ones |
+| S3 | Checks that states, interactions and accessibility are defined | `xnm-abnormal-case-finder`; `xnm-accessibility-review` unless IN-6 covers this version; `xnm-browser-check` when a prototype goes with the package | IN-1, IN-2, IN-3, IN-6, R1 | R3 missing states, behaviour and barriers | each critical case and each barrier that stops a task is drawn, written in IN-2, or a question with an owner | critical ones |
 | S4 | Checks that specification and design say the same. Only if IN-2 exists | `xnm-spec-traceability` | IN-2, R1 | R4 coverage and contradictions | every contradiction names both places and who decides | no |
-| S5 | Lists what has to be delivered as a file: icons, pictures, sounds, fonts, texts | no skill: read from the inventory in R1 | IN-1, IN-5, R1 | R5 asset list | each asset is there with its format and place, or missing with who delivers it | missing ones |
+| S5 | Lists what has to be delivered as a file: icons, pictures, sounds, fonts, texts | no skill: read from the inventory in R1; `xnm-writing-review` compares translations that came back with the texts that were sent | IN-1, IN-5, R1 | R5 asset list | each asset is there with its format and place, or missing with who delivers it; no text is missing in a language that is released | missing ones |
 | S6 | Puts the package together: links, notes for the build, dependencies, checklist for QA | no skill: gathered from R1 to R5, with links to IN-2 and no second specification | IN-2, IN-3, R1, R2, R3, R4, R5 | R6 handoff package with its readiness | a developer who was not there finds the version, the behaviour, the assets and the open points, and readiness is one of three: ready, ready with named gaps, not ready | yes, one page |
 
 ## Branches
@@ -831,6 +849,7 @@ The design changes while the specification is being written: finish the settled 
 | A critical state is missing, or a requirement has no screen | Back to the designer, by name if there is one. Do not leave it to the developer to invent |
 | A hard-coded value or an unknown component is found | Name both values and ask the owner of the design which one is meant. The approval may have been given to either, so neither is right until a person says so. Work on everything else can start. Change the file only after a yes |
 | Design and specification disagree | Say which one counts only if a person has decided it. Until then that screen is not ready |
+| A translation is missing or was never checked | Name language and texts as a gap. Hand them over as `localization.md` in the references of `xnm` says. "All texts are there" is no statement that they are right |
 | Development has already begun | Hand over screen by screen, the ones without open points first |
 | The design changed after the approval | Name the difference and ask whether the approval still holds, with WF-10 if it is more than one screen |
 
@@ -875,10 +894,10 @@ The package comes out as not ready: hand over the ready screens, with a list of 
 | Use when | Something is built, even in part, and has to be checked against design and criteria |
 | Not when | There is only a design (WF-05); two versions of the design are compared (WF-10); only the look of a few screens is asked for (`xnm-design-build-parity`) |
 | Needs | IN-1 the build: a link, an app or captures; IN-2 the design that counts |
-| Also uses | IN-3 specification with acceptance criteria; IN-4 final texts; IN-5 the last QA report |
+| Also uses | IN-3 specification with acceptance criteria, and the QA checklist in R6 of WF-08; IN-4 final texts and translations; IN-5 the last QA report |
 | Before the start | Version of the build and of the design are known, or marked unknown in the report |
 | Skills | `xnm-design-build-parity`, `xnm-browser-check`, `xnm-spec-traceability`, `xnm-accessibility-review`, `xnm-writing-review`, `xnm-review-publisher` |
-| Leads to | WF-09 again for the retest, WF-10 when the design has to change |
+| Leads to | WF-09 again for the retest; WF-10 when the design has to change; WF-14 around the release, with the faults in R6 that ship |
 
 ## Steps
 | Step | Does | Skill | Takes | Makes | Goes on when | Quick |
@@ -940,11 +959,11 @@ The build changes during the check: note the version of each finding and check t
 | Purpose | Find out what a change touches, update only that, and know what to test again |
 | Use when | A requirement, an API, a text or a design has changed, or is about to, and other work already rests on it |
 | Not when | Nothing exists yet that could be affected (WF-01 or WF-03); only the list of differences is wanted (`xnm-design-change-log`) |
-| Needs | IN-1 the change: request, new version or message; IN-2 what exists: requirements, designs or specification |
+| Needs | IN-1 the change: request, new version, message, or R6 of WF-14; IN-2 what exists: requirements, designs or specification |
 | Also uses | IN-3 the version before the change; IN-4 traceability matrix or test cases; IN-5 texts and translations |
 | Before the start | It is clear whether the change is decided or only considered. If not, treat it as considered and update nothing |
 | Skills | `xnm-design-baseline`, `xnm-technical-input-to-design`, `xnm-requirements-analysis`, `xnm-design-change-log`, `xnm-spec-traceability`, `xnm-abnormal-case-finder`, `xnm-prioritization`, `xnm-design-decision-record` |
-| Leads to | WF-03 or WF-04 for new screens, WF-07 for the specification, WF-09 for the retest |
+| Leads to | WF-03 or WF-04 for a new way through the task, WF-13 for changed or added screens, WF-07 for the specification, WF-09 for the retest, each with R5 |
 
 ## Steps
 | Step | Does | Skill | Takes | Makes | Goes on when | Quick |
@@ -962,7 +981,7 @@ The build changes during the check: note the version of each finding and check t
 | The change is only considered | Do S1 to S5, give the size of the impact, and stop before any update. End with the question for the person who decides, and the first step after a yes |
 | There is no version from before | Rebuild it from the design and the documents, mark it so, and take a baseline now |
 | There are no links between requirements and screens | Build them for the affected part only, from names and content, marked as inferred |
-| Only words changed, not behaviour | Leave out S4. The changed texts, their fit, and a list of the translations that have to be checked again are enough. Say that the translations themselves were not looked at |
+| Only words changed, not behaviour | Leave out S4. The changed texts, their fit, and a list of the translations that have to be checked again are enough. New wording comes from `xnm-ux-writing`; the file for the translation from `xnm-writing-review`. Say that the translations themselves were not looked at |
 | The change contradicts another requirement | Stop at that point, show both, and name who decides. The rest goes on |
 | Part of it is already built | List it apart, with what the developers have to undo or migrate |
 
@@ -1009,7 +1028,7 @@ The impact is larger than the change is worth: say so with the matrix, and offer
 | Also uses | IN-3 brand, design system, references; IN-4 criteria that decide when it is good enough |
 | Before the start | It is known who uses it for what. If not, assume it, mark it, go on |
 | Skills | `xnm-art-direction`, `xnm-visual-hierarchy-design`, `xnm-typography-system`, `xnm-color-system`, `xnm-figma-to-prototype`, `xnm-browser-check`, `xnm-visual-design-review` |
-| Leads to | WF-06 to test it with people, WF-08 to hand it to developers |
+| Leads to | WF-13 for the other screens, states and windows, with R1 and R2; WF-06 to test it with people; WF-08 only if all screens are there |
 
 ## Steps
 | Step | Does | Skill | Takes | Makes | Goes on when | Quick |
@@ -1076,11 +1095,11 @@ Points rise and the thing gets duller: the corrections polish what the direction
 | Purpose | Turn findings into needs, opportunities and proposed requirements that lead back to the evidence, and compare them with the requirements that exist |
 | Use when | Findings or insights exist and somebody asks for requirements, for the decisions they support, or for what the design team should do next |
 | Not when | Only notes exist and a direction for the design is wanted (WF-02); requirements are ready and a prototype is wanted (WF-03); only an entry in a research file is to be changed (`xnm-research-repository`) |
-| Needs | IN-1 findings or insights, or the notes they come from |
+| Needs | IN-1 findings or insights, or the notes they come from, such as R1 of WF-02 or R7 of WF-14 |
 | Also uses | IN-2 requirements, decisions and tests that exist; IN-3 the research files of the project; IN-4 the goals of the business; IN-5 the present design |
 | Before the start | It is known for which product version and which users the findings hold. If not, say it is unknown and go on |
 | Skills | `xnm-qualitative-analysis`, `xnm-research-synthesis`, `xnm-research-review`, `xnm-research-repository`, `xnm-prioritization`, `xnm-ideation`, `xnm-requirements-analysis`, `xnm-usability-test-plan` |
-| Leads to | WF-03 to try a solution, WF-07 when the design is settled, WF-10 when an approved requirement has to change |
+| Leads to | WF-03 to try a solution, with R6; WF-14 before the release, with R7; WF-07 when the design is settled, WF-10 when an approved requirement has to change |
 
 ## Steps
 | Step | Does | Skill | Takes | Makes | Goes on when | Quick |
@@ -1129,6 +1148,139 @@ Nothing can be derived: say which findings are missing and end with the question
 **Vietnamese:** "Từ chín phát hiện về việc trả hàng này, danh sách yêu cầu hiện tại cần sửa gì?"
 
 **Answer, shortened:** Three proposals, one conflict, two requirements without a reason. New: people must be able to see before paying who pays for the return (F2, F5; 6 of 8, moderate). Conflict: REQ-014 asks for a printed label, but five of six people under F3 had no printer; owner of returns decides. REQ-009 and REQ-017 rest on nothing we were given: is there another reason? Not taken over: F7, one person, old version. *Then the table with evidence, criterion and check.*
+
+---
+
+## File: `references/wf-13-final-screens.md`
+
+# WF-13 Final screens
+
+| Field | Value |
+|---|---|
+| ID | WF-13 |
+| Purpose | Turn an agreed flow or prototype into the finished screens: every state, real texts, every window, usable by everybody, in a file others can go on with |
+| Use when | The way through the task is settled and the screens that will be specified and built do not exist yet, or exist only for the best case |
+| Not when | The flow is still open (WF-03, WF-06); the look is open or has to be criticised in rounds (WF-11); finished screens are only judged (WF-05); one screen or one state is wanted (`xnm-figma-production`, `xnm-states-and-feedback-design`) |
+| Needs | IN-1 the agreed flow or prototype, such as R7 of WF-03, R7 of WF-04 or R6 of WF-06 |
+| Also uses | IN-2 states known so far: R5 of WF-03 or R4 of WF-04; IN-3 design system, or a direction: R1 of WF-11; IN-4 requirements, texts that exist, voice of the brand; IN-5 windows, devices, languages |
+| Before the start | It is known what is settled about the flow. What is not stays out, or is drawn as a proposal |
+| Skills | `xnm-states-and-feedback-design`, `xnm-ux-writing`, `xnm-writing-review`, `xnm-visual-hierarchy-design`, `xnm-responsive-adaptive-design`, `xnm-figma-production`, `xnm-figma-to-prototype`, `xnm-accessibility-review`, `xnm-browser-check` |
+| Leads to | WF-05 for a review by somebody else, with R7; then WF-07 with R1, R2, R6 and R7; WF-11 if the screens work and look like any other |
+
+## Steps
+| Step | Does | Skill | Takes | Makes | Goes on when | Quick |
+|---|---|---|---|---|---|---|
+| S1 | Lists the screens to make, with their states and windows | `xnm-states-and-feedback-design` | IN-1, IN-2, IN-5 | R1 screen and state list | every screen has an ID, and every state is to be drawn, covered by a shared pattern, or not needed with the reason | yes, main path and its failures |
+| S2 | Writes the texts of these screens; texts that exist are reviewed instead | `xnm-ux-writing`; `xnm-writing-review` for texts that exist | IN-1, IN-4, R1 | R2 texts with IDs | no screen holds filler text, and a sentence that waits for a decision is marked | yes, headings, actions, errors |
+| S3 | Arranges the hardest screen first, then the others, for each window | `xnm-visual-hierarchy-design`; `xnm-responsive-adaptive-design` if there is more than one window | IN-3, IN-5, R1, R2 | R3 composition with what changes between windows | the first thing seen is the one the task needs, and the longest real text fits | yes, the hardest screen |
+| S4 | Builds the screens from the parts of the design system | `xnm-figma-production` with Figma; `xnm-figma-to-prototype` in code | IN-3, R1, R2, R3 | R4 screens, first version | every line of R1 has its screen, and it was read back or opened | yes |
+| S5 | Looks for barriers while they are still cheap to remove | `xnm-accessibility-review`; `xnm-browser-check` measures what opens in a browser | IN-1, R1, R4 | R5 barriers | contrast, target size, text size, labels, order and use without a pointer were each looked at, and what only a build can show is listed | main path |
+| S6 | Writes down what a picture does not show | `xnm-accessibility-review`, its list of missing annotations | R1, R4, R5 | R6 notes for the build: name, role, order of focus, what is announced | each control and each change on the screen that nobody triggered has its line | no |
+| S7 | Corrects, then tries the screens with long texts, little content and the other windows | `xnm-figma-production` or `xnm-figma-to-prototype`, as in S4 | R2, R4, R5 | R7 final screens with what is open | no barrier that stops a task is left without a named owner, and changed screens were looked at again | yes, critical ones |
+
+## Branches
+| If | Then |
+|---|---|
+| The screens show that the flow does not work | Stop at that point. Back to WF-03 or WF-06 with the screen that shows it |
+| There are several languages | Before S7, make the request file from R2 with `xnm-writing-review` and hand it over as `localization.md` in the references of `xnm` says. When translations are back, repeat S7 with them. Without the library for translations, try longer texts and say that no translation was seen |
+| A part is missing in the design system | A variant first, then an extension. Something new is a proposal to the owner of the system |
+| No file can be written here | R4 is a plan of the layers and numbered screens in text or code. Nothing is called made in Figma |
+| Screens exist for the best case only | S1 compares them with the states; the steps after it do what is missing and leave the rest alone |
+| A requirement turns out to be missing | Draw the proposal, mark it, ask the product owner |
+
+## When something is missing
+No design system: only as much of one as these screens need, called a proposal. No voice of the brand: plain texts, and say so. No windows named: the smallest and the largest that the product meets, as an assumption. No states: S1 finds them from the flow. No device or screen reader: name what was not tried.
+
+## Results
+| Result | For whom | Made of |
+|---|---|---|
+| Final screens in all states and windows | everybody | R7 |
+| Screen and state list | who writes the specification, tester | R1 |
+| Texts with IDs | writer, translation, developer | R2 |
+| Arrangement and what changes between windows | developer | R3 |
+| Barriers found and notes for the build | developer, tester | R5, R6 |
+
+## People
+The designer looks at the hardest screen after S3, before the others follow. The product owner confirms texts about money, law or data. "Final" means finished for review; approved is what a person says after it.
+
+## Done when
+Every state in the list has its screen or its reason, no filler text is left, the main path can be used without a pointer and with enlarged text as far as the design shows it, and somebody else can go on with the file.
+
+## If it goes wrong
+The number of screens explodes: draw what a state changes, not the whole screen again. The longest text never fits: change the arrangement, not the size of the letters. The same barrier stands on every screen: correct the part in the design system, once.
+
+## Example
+**English:** "The team agreed on the flow for swapping shifts. Now draw all of it properly, with the errors and for tablets too."
+**Vietnamese:** "Luồng đổi ca làm đã chốt, giờ dựng đủ màn hình thật, cả lỗi lẫn bản cho máy tính bảng."
+
+**Answer, shortened:** Eleven screens for swapping a shift are in the file: six on the main path, five for what can go wrong, each for phone and tablet. Two things need you: SWP-040 tells the colleague why somebody swaps, and nobody has decided whether they may know. And "Ask for swap" is cut off in the narrow window at double text size, so I moved the date above it. Contrast and sizes were measured in the file; a screen reader was not tried. *Then the screens, the texts and the notes for developers.*
+
+---
+
+## File: `references/wf-14-release-and-learn.md`
+
+# WF-14 Release and learn
+
+| Field | Value |
+|---|---|
+| ID | WF-14 |
+| Purpose | Say before a release what it should change, look afterwards whether it did, and carry what was learned into the next work |
+| Use when | Something is about to be released or is live, and somebody wants to know whether it helps people and what to do next |
+| Not when | The build is compared with its design (WF-09); only the measures are wanted (`xnm-ux-metrics-heart`); only one funnel is to be read (`xnm-behavior-analytics-review`); an experiment is only planned (`xnm-ab-test-plan`) |
+| Needs | IN-1 what is released, for whom, and what it should change: brief, requirement or R7 of WF-12 |
+| Also uses | IN-2 numbers from before; IN-3 numbers since the release; IN-4 what people said since: support, reviews, sessions; IN-5 decisions and insights it rests on; IN-6 faults it was released with: R6 of WF-09 |
+| Before the start | It is known whether the release has happened. After it, nothing is written as if it had been predicted |
+| Skills | `xnm-ux-metrics-heart`, `xnm-design-decision-record`, `xnm-behavior-analytics-review`, `xnm-qualitative-analysis`, `xnm-ux-statistics`, `xnm-research-repository`, `xnm-prioritization` |
+| Leads to | WF-10 to change what is live, with R6; WF-12 when an insight or a requirement has to change; WF-01 when the problem is another one |
+
+## Steps
+| Step | Does | Skill | Takes | Makes | Goes on when | Quick |
+|---|---|---|---|---|---|---|
+| S1 | Chooses few measures: what should move, what must not get worse, how each is counted | `xnm-ux-metrics-heart` | IN-1, IN-2, IN-6 | R1 measures with value now, period and events | each measure can turn out badly, one guards against harm, and a value nobody knows is "unknown", not zero | yes, one measure and one guard |
+| S2 | Writes what is expected and what would show it wrong, then stops until the day to look. After a release it is an explanation, not a prediction | `xnm-design-decision-record` | IN-1, IN-5, R1 | R2 prediction with the day to look | it names group, direction, value now and the result that would refute it | yes, two sentences |
+| S3 | Reads the numbers. Only if IN-3 exists | `xnm-behavior-analytics-review` | IN-2, IN-3, R1 | R3 what happened, and whether the count can be trusted | what else changed in the period stands beside it, and no number is given a reason yet | yes, the main measure |
+| S4 | Reads what people said and where they got stuck. Only if IN-4 exists | `xnm-qualitative-analysis` | IN-4, IN-6 | R4 themes from use | each theme counts its sources, and people who could not use it at all are looked for, not only those who wrote | the strongest theme |
+| S5 | Compares with what was expected and says how sure it is | `xnm-ux-statistics` for the difference; `xnm-design-decision-record` for the prediction | R1, R2, R3, R4 | R5 outcome: came true, did not, or cannot be told | cause is claimed only from an experiment or a comparison that rules out the rest | yes, in words |
+| S6 | Decides with the team what follows: keep, correct, take back, look closer | `xnm-prioritization` | IN-6, R4, R5 | R6 next steps in order | each names the evidence behind it and who decides | yes |
+| S7 | Puts the lesson where the next project finds it. Only if the project keeps research or decisions | `xnm-research-repository` | IN-5, R2, R5 | R7 proposed entry: insight goes up, down or stays | the prediction stands as it was written, and nothing was entered without a yes | no |
+
+## Branches
+| If | Then |
+|---|---|
+| The release is still to come | S1 and S2, the events for the developers, and the day to look. Then stop |
+| Nobody measured before | Say that a change cannot be shown. Take the first weeks as the value now, or compare groups that got it at different times |
+| Two versions run side by side | S5 follows the plan of `xnm-ab-test-plan`, and nobody decides before its planned end |
+| The numbers rise and the complaints too | Show both. Look at who gained and who lost before anything is called a success |
+| Something harms people, money or data | Do not wait for the day to look. Report it first, with what can be switched off |
+| There are few users | No percentages. Watch five people with the live product: a plan from `xnm-usability-test-plan` |
+| It is too early | Say from when on a statement is possible, and give what can be seen without a verdict |
+
+## When something is missing
+No goal: take it from the brief or the requirement, mark it, have it confirmed. No analytics: support cases, reviews and sessions, without a share of users. No prediction: call the comparison an explanation. No record of other changes in the period: ask who released what, and lower how sure it is. A segment is not recorded: say for whom nothing can be told.
+
+## Results
+| Result | For whom | Made of |
+|---|---|---|
+| What to measure, with the events to log | developer, analyst | R1 |
+| Prediction and day to look | team | R2 |
+| What happened, how sure, and what cannot be told | product owner, team | R3, R4, R5 |
+| Next steps in order | product owner | R6 |
+| Entry for research and decisions | researcher, next project | R7 |
+
+## People
+Analyst or developer confirms that the events count what they say. The product owner decides whether to keep, correct or take back. Privacy is settled with who is responsible for it before anything new is recorded.
+
+## Done when
+The expectation and the result stand side by side, "it worked" is said only as far as the evidence reaches, each next step has somebody who decides, and what was learned can be found without this chat.
+
+## If it goes wrong
+The numbers cannot be trusted: correct the counting first, and decide nothing on them. Everybody reads the result as they wished: go back to the sentence written in S2. No difference shows: say whether there is none or whether too few people were seen.
+
+## Example
+**English:** "The new cancellation page has been live for a month. Did it do what we hoped, and what now?"
+**Vietnamese:** "Trang hủy lịch mới chạy được một tháng rồi, có hiệu quả như mình nghĩ không, giờ làm gì tiếp?"
+
+**Answer, shortened:** Partly, and it cannot be told how much is due to the page. Fewer people call to cancel: 310 calls before, 240 since. But reminders were switched on in the same week. What did not come true: people were expected to move the appointment instead of cancelling it, and that share stayed the same. Eight of 21 messages say why: the free times appear only after cancelling. First step: show them before. *Then the measures, the comparison and what to watch next.*
 
 ---
 

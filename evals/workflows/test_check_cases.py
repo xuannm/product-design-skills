@@ -51,6 +51,15 @@ def seen(name, change, *words):
 
 case("a sound file passes", w.check(sound(), KNOWN) == [])
 
+# ---- workflows that wait for their cases
+waiting = sound()
+waiting["without_cases"] = {"WF-77": "the author has put cases on hold"}
+case("a workflow that waits for its cases, with the reason, is no fault", w.check(waiting, dict(KNOWN, **{"WF-77": "xnm-new"})) == [])
+case("without that entry it is one", any("WF-77 has 0 cases" in f for f in w.check(sound(), dict(KNOWN, **{"WF-77": "xnm-new"}))))
+seen("waiting workflow that does not exist", lambda d, c: d.update(without_cases={"WF-99": "later"}), "without_cases names WF-99")
+seen("waiting without a reason", lambda d, c: d.update(without_cases={"WF-01": " "}), "gives no reason for WF-01")
+seen("waiting although it has cases", lambda d, c: d.update(without_cases={"WF-01": "later"}), "WF-01 has cases and stands under without_cases")
+
 # ---- fields and values
 seen("field missing", lambda d, c: c.pop("trap"), "T00: the field trap is missing")
 seen("field of the wrong type", lambda d, c: c.update(needs_person=None), "needs_person is not a str")

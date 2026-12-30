@@ -37,7 +37,7 @@ Work these out from the material and the request, and state in one line what you
 |---|---|
 | Exploration | xnm-persona-jtbd → xnm-design-benchmark-research (Table depth) → xnm-design-critique-session |
 | Fixing the flow | xnm-use-case-writer → xnm-abnormal-case-finder → xnm-cognitive-walkthrough-goms → xnm-heuristic-evaluation → xnm-spec-traceability |
-| Finishing the UI | xnm-design-system-lint → xnm-ui-pixel-qa → with several languages xnm-translation-check (→ xnm-rtl-ltr-bidi-review) → the channel audit |
+| Finishing the UI | xnm-design-system-lint → xnm-ui-pixel-qa → with several languages xnm-translation-check (→ xnm-rtl-ltr-bidi-review) → xnm-accessibility-review → the channel audit |
 | Before handover | the whole UI-finishing group + relevant topics + xnm-spec-traceability → xnm-review-publisher |
 | After release | xnm-ux-metrics-heart → xnm-usability-test-plan for flags still open |
 
@@ -52,7 +52,7 @@ Any industry:
 | Multi-step flows | xnm-cognitive-walkthrough-goms |
 | A lot of text / messages / errors | xnm-writing-review |
 | A build already exists | xnm-design-build-parity |
-| Accessibility is a stated goal, or the product must meet an accessibility law | xnm-accessibility-review (the audits then skip their own accessibility checks: `A11Y` and WFM-02 in `xnm-web-audit`; PLAT-01, -02, -03, -05, -06 and FRM-01 in `xnm-mobile-app-audit`) |
+| Accessibility is a stated goal, the product must meet an accessibility law, or the stage is finishing the UI or before handover | xnm-accessibility-review (the audits then skip their own accessibility checks: `A11Y` and WFM-02 in `xnm-web-audit`; PLAT-01, -02, -03, -05, -06 and FRM-01 in `xnm-mobile-app-audit`) |
 | The screens are hard to scan, crowded or flat, or could belong to any product | xnm-visual-design-review |
 | Sign-up, pricing, checkout, upsell, retention or cancellation | xnm-persuasive-design-review |
 | The goal is more completed sign-ups or purchases on a landing page, pricing page or checkout | xnm-conversion-review |

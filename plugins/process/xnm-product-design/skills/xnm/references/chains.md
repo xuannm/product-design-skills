@@ -21,6 +21,7 @@ Read this when a goal needs the result of one skill before the next, or fieldwor
 | A spec or requirements document | Handover or coverage is the question | `xnm-spec-traceability`, `xnm-abnormal-case-finder`, `xnm-use-case-writer` |
 | A translation spreadsheet or strings | Localisation | `xnm-glob`, `xnm-translation-check`; not installed: `localization.md` |
 | A technical workbook of the project, a stack, API or platform documents | Work inside what is possible | `xnm-technical-input-to-design`; every design skill reads it |
+| Numbers or messages since a release, or a date for one | The question is whether it helps | `xnm-design-workflows` (WF-14) |
 | A build, a staging link or a live URL | The product exists | `xnm-design-build-parity`, `xnm-web-audit`, `xnm-accessibility-review`, `xnm-search-ux-review` |
 | An HTML file or a prototype in code | It can be run | `xnm-browser-check`; to change it: `xnm-figma-to-prototype` |
 
@@ -50,6 +51,8 @@ For these, load `xnm-design-workflows` and run the workflow. Its file holds the 
 | Find out what a change affects | WF-10 |
 | Get to an interface with a look of its own, criticised rendered and corrected | WF-11; the direction alone: `xnm-art-direction` |
 | Get from findings to proposed requirements, and compare them with those that exist | WF-12 |
+| Turn an agreed flow or prototype into finished screens with all states, texts and windows | WF-13; one task from the idea to its screens: the chain below |
+| Say what a release should change, see whether it did, and decide what comes next | WF-14; proof by an experiment: the chain below |
 
 ## Common chains
 A `‖` marks where the run stops until people have done the fieldwork.
@@ -76,7 +79,6 @@ A `‖` marks where the run stops until people have done the fieldwork.
 | Test a Figma design with users on a device | `xnm-prototype-plan` → `xnm-usability-test-plan` (plan) → `xnm-figma-to-prototype` → `xnm-prototype-device-packaging` → `xnm-prototype-test-readiness` ‖ the sessions |
 | Release a new version of a design | `xnm-design-baseline` → `xnm-design-change-log` ‖ the designer confirms reasons → `xnm-design-release-notes` |
 | Get more visitors to sign up or buy | `xnm-behavior-analytics-review` (if data) → `xnm-conversion-review` → `xnm-ab-test-plan` ‖ with the numbers: `xnm-ux-statistics` |
-| See whether we were right, and learn from it | Before the release: `xnm-ux-metrics-heart` (value now) → `xnm-design-decision-record` (prediction) ‖ with the numbers: `xnm-design-decision-record` (comparison) → `xnm-research-repository` (the insight goes up, down or stays) |
 | Many needs and ideas, what to find out first | `xnm-discovery-plan` (opportunity tree) → `xnm-ideation` (only one solution so far) or the study it names ‖ |
 | Prove that a change worked | `xnm-ux-metrics-heart` → `xnm-ab-test-plan` or `xnm-usability-test-plan` (quantitative) ‖ with the numbers: `xnm-ux-statistics` → `xnm-findings-presentation` |
 | Write or translate interface text | `xnm-ux-writing` or `xnm-writing-review`; a translation: `localization.md` |

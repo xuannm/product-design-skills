@@ -7,19 +7,19 @@
 | Use when | The design is agreed and development is about to start |
 | Not when | The behaviour is not written down and the feature is more than a small change (WF-07 first); the question is whether the design is good (WF-05); something is already built (WF-09) |
 | Needs | IN-1 the design that was agreed on |
-| Also uses | IN-2 specification or requirements; IN-3 prototype; IN-4 design system; IN-5 final texts and translations |
+| Also uses | IN-2 specification or requirements; IN-3 prototype; IN-4 design system; IN-5 final texts and translations: R2 of WF-13; IN-6 what is known about accessibility: R5 and R6 of WF-13 |
 | Before the start | There is a record of who approved the design. If not, prepare the package and leave its status open |
-| Skills | `xnm-design-baseline`, `xnm-browser-check`, `xnm-design-system-lint`, `xnm-abnormal-case-finder`, `xnm-spec-traceability` |
-| Leads to | WF-09 when a build exists, WF-10 when the design changes after this |
+| Skills | `xnm-design-baseline`, `xnm-browser-check`, `xnm-design-system-lint`, `xnm-abnormal-case-finder`, `xnm-accessibility-review`, `xnm-spec-traceability`, `xnm-writing-review` |
+| Leads to | WF-09 when a build exists, with the QA checklist in R6; WF-14 before the release; WF-10 when the design changes after this |
 
 ## Steps
 | Step | Does | Skill | Takes | Makes | Goes on when | Quick |
 |---|---|---|---|---|---|---|
 | S1 | Fixes the version that is handed over | `xnm-design-baseline` | IN-1 | R1 baseline record | version, screens and open comments are listed, and the approval has a name or is marked missing | yes, version and screens |
 | S2 | Checks components and tokens. Only if the design file can be read | `xnm-design-system-lint` | IN-1, IN-4, R1 | R2 departures from the design system | each departure is to be fixed, meant as new, or accepted for now | no |
-| S3 | Checks that states and interactions are defined | `xnm-abnormal-case-finder`; `xnm-browser-check` when a prototype goes with the package | IN-1, IN-2, IN-3, R1 | R3 missing states and behaviour | each critical case is drawn, written in IN-2, or a question with an owner | critical ones |
+| S3 | Checks that states, interactions and accessibility are defined | `xnm-abnormal-case-finder`; `xnm-accessibility-review` unless IN-6 covers this version; `xnm-browser-check` when a prototype goes with the package | IN-1, IN-2, IN-3, IN-6, R1 | R3 missing states, behaviour and barriers | each critical case and each barrier that stops a task is drawn, written in IN-2, or a question with an owner | critical ones |
 | S4 | Checks that specification and design say the same. Only if IN-2 exists | `xnm-spec-traceability` | IN-2, R1 | R4 coverage and contradictions | every contradiction names both places and who decides | no |
-| S5 | Lists what has to be delivered as a file: icons, pictures, sounds, fonts, texts | no skill: read from the inventory in R1 | IN-1, IN-5, R1 | R5 asset list | each asset is there with its format and place, or missing with who delivers it | missing ones |
+| S5 | Lists what has to be delivered as a file: icons, pictures, sounds, fonts, texts | no skill: read from the inventory in R1; `xnm-writing-review` compares translations that came back with the texts that were sent | IN-1, IN-5, R1 | R5 asset list | each asset is there with its format and place, or missing with who delivers it; no text is missing in a language that is released | missing ones |
 | S6 | Puts the package together: links, notes for the build, dependencies, checklist for QA | no skill: gathered from R1 to R5, with links to IN-2 and no second specification | IN-2, IN-3, R1, R2, R3, R4, R5 | R6 handoff package with its readiness | a developer who was not there finds the version, the behaviour, the assets and the open points, and readiness is one of three: ready, ready with named gaps, not ready | yes, one page |
 
 ## Branches
@@ -29,6 +29,7 @@
 | A critical state is missing, or a requirement has no screen | Back to the designer, by name if there is one. Do not leave it to the developer to invent |
 | A hard-coded value or an unknown component is found | Name both values and ask the owner of the design which one is meant. The approval may have been given to either, so neither is right until a person says so. Work on everything else can start. Change the file only after a yes |
 | Design and specification disagree | Say which one counts only if a person has decided it. Until then that screen is not ready |
+| A translation is missing or was never checked | Name language and texts as a gap. Hand them over as `localization.md` in the references of `xnm` says. "All texts are there" is no statement that they are right |
 | Development has already begun | Hand over screen by screen, the ones without open points first |
 | The design changed after the approval | Name the difference and ask whether the approval still holds, with WF-10 if it is more than one screen |
 

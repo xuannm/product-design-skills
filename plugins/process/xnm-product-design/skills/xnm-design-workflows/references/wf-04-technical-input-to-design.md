@@ -10,7 +10,7 @@
 | Also uses | IN-2 purpose, users, requirements; IN-3 design system or existing screens |
 | Before the start | The version and date of each document are known, or marked unknown |
 | Skills | `xnm-technical-input-to-design`, `xnm-sequence-model`, `xnm-state-machine-model`, `xnm-interaction-flow-design`, `xnm-states-and-feedback-design`, `xnm-abnormal-case-finder`, `xnm-figma-to-prototype` |
-| Leads to | WF-06 to test it, WF-07 to specify it once no blocking question is open |
+| Leads to | WF-06 to test it, with R7; WF-13 for the final screens, with R3, R4 and R7, once no blocking question is open |
 
 ## Steps
 | Step | Does | Skill | Takes | Makes | Goes on when | Quick |

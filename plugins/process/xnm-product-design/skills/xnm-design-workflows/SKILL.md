@@ -1,6 +1,6 @@
 ---
 name: xnm-design-workflows
-description: "Carry a design job from its first input to results people can review: brief, research direction, prototype from requirements, design from engineering documents, design review, prototype iteration, specification, developer handoff, build QA, change impact, visual quality in rounds, requirements from research. Use when one request needs several skills in order, or to resume, hand over or continue such work. Not for one question or one result (use xnm, which picks the skill) or planning a whole project (use xnm-design-thinking-plan)."
+description: "Carry a design job from its first input to results people can review: brief, research direction, prototype from requirements, design from engineering documents, design review, prototype iteration, specification, developer handoff, build QA, change impact, visual quality in rounds, requirements from research, final screens with all states, measuring and learning after a release. Use when one request needs several skills in order, or to resume, hand over or continue such work. Not for one question or one result (use xnm, which picks the skill) or planning a whole project (use xnm-design-thinking-plan)."
 ---
 
 # Design Workflows
@@ -33,6 +33,10 @@ Read only the file of the workflow you run.
 | WF-10 | Change and impact: `references/wf-10-change-and-impact.md` | a changed requirement, API or design | what is affected, what to update and test again |
 | WF-11 | Visual quality: `references/wf-11-visual-quality.md` | a brief, or a screen that looks like any other | an interface with a look of its own, criticised rendered, corrected, before and after |
 | WF-12 | Research to requirements: `references/wf-12-research-to-requirements.md` | findings, insights, perhaps a requirement list | proposed requirements with evidence, what research says about those that exist, what to validate |
+| WF-13 | Final screens: `references/wf-13-final-screens.md` | an agreed flow or prototype | all screens with states, texts and windows, barriers removed, notes for the build |
+| WF-14 | Release and learn: `references/wf-14-release-and-learn.md` | a release that is near, or live | what to measure, a prediction, what came of it, what to do next |
+
+The usual way of a feature: WF-01 → WF-02 or WF-12 → WF-03 or WF-04 → WF-06 → WF-13 → WF-05 → WF-07 → WF-08 → WF-09 → WF-14, and from there back to the start. Nobody has to walk all of it: begin where the material stands, and leave out what the feature does not need. When one ends and the next begins, its results go over by name: `references/session.md`, "From one workflow to the next".
 
 Installed libraries for one field may add workflows of their own. When the product belongs to that field, theirs come first for the parts they cover, and these remain for the rest.
 

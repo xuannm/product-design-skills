@@ -6,11 +6,11 @@
 | Purpose | Find out what a change touches, update only that, and know what to test again |
 | Use when | A requirement, an API, a text or a design has changed, or is about to, and other work already rests on it |
 | Not when | Nothing exists yet that could be affected (WF-01 or WF-03); only the list of differences is wanted (`xnm-design-change-log`) |
-| Needs | IN-1 the change: request, new version or message; IN-2 what exists: requirements, designs or specification |
+| Needs | IN-1 the change: request, new version, message, or R6 of WF-14; IN-2 what exists: requirements, designs or specification |
 | Also uses | IN-3 the version before the change; IN-4 traceability matrix or test cases; IN-5 texts and translations |
 | Before the start | It is clear whether the change is decided or only considered. If not, treat it as considered and update nothing |
 | Skills | `xnm-design-baseline`, `xnm-technical-input-to-design`, `xnm-requirements-analysis`, `xnm-design-change-log`, `xnm-spec-traceability`, `xnm-abnormal-case-finder`, `xnm-prioritization`, `xnm-design-decision-record` |
-| Leads to | WF-03 or WF-04 for new screens, WF-07 for the specification, WF-09 for the retest |
+| Leads to | WF-03 or WF-04 for a new way through the task, WF-13 for changed or added screens, WF-07 for the specification, WF-09 for the retest, each with R5 |
 
 ## Steps
 | Step | Does | Skill | Takes | Makes | Goes on when | Quick |
@@ -28,7 +28,7 @@
 | The change is only considered | Do S1 to S5, give the size of the impact, and stop before any update. End with the question for the person who decides, and the first step after a yes |
 | There is no version from before | Rebuild it from the design and the documents, mark it so, and take a baseline now |
 | There are no links between requirements and screens | Build them for the affected part only, from names and content, marked as inferred |
-| Only words changed, not behaviour | Leave out S4. The changed texts, their fit, and a list of the translations that have to be checked again are enough. Say that the translations themselves were not looked at |
+| Only words changed, not behaviour | Leave out S4. The changed texts, their fit, and a list of the translations that have to be checked again are enough. New wording comes from `xnm-ux-writing`; the file for the translation from `xnm-writing-review`. Say that the translations themselves were not looked at |
 | The change contradicts another requirement | Stop at that point, show both, and name who decides. The rest goes on |
 | Part of it is already built | List it apart, with what the developers have to undo or migrate |
 

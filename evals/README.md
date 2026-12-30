@@ -101,7 +101,7 @@ States: PASSED, FAILED, SKIPPED (part of a check could not be done here), NOT RU
 | Human review | Which report do people prefer when they do not know which one used the library? | [human-review](human-review/PROTOCOL.md) |
 
 ## Workflow cases
-[workflows](workflows/README.md) holds 36 synthetic cases for the twelve workflows, 18 for development and 18 held out, with checks for execution, deliverable, evidence and usability, and a rubric for people. Runs are stored, see [results](#results). The check of the files says nothing about the quality of the work.
+[workflows](workflows/README.md) holds 36 synthetic cases for WF-01 to WF-12 (WF-13 and WF-14 have none yet), 18 for development and 18 held out, with checks for execution, deliverable, evidence and usability, and a rubric for people. Runs are stored, see [results](#results). The check of the files says nothing about the quality of the work.
 
 ## Visual work
 [visual](visual/README.md) holds twelve invented products for comparing two states of the library by their pictures, two weak designs with their corrected versions that are measured on every push, and three concepts that are one in three colours.

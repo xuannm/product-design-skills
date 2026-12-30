@@ -10,7 +10,7 @@
 | Also uses | IN-3 brand, design system, references; IN-4 criteria that decide when it is good enough |
 | Before the start | It is known who uses it for what. If not, assume it, mark it, go on |
 | Skills | `xnm-art-direction`, `xnm-visual-hierarchy-design`, `xnm-typography-system`, `xnm-color-system`, `xnm-figma-to-prototype`, `xnm-browser-check`, `xnm-visual-design-review` |
-| Leads to | WF-06 to test it with people, WF-08 to hand it to developers |
+| Leads to | WF-13 for the other screens, states and windows, with R1 and R2; WF-06 to test it with people; WF-08 only if all screens are there |
 
 ## Steps
 | Step | Does | Skill | Takes | Makes | Goes on when | Quick |

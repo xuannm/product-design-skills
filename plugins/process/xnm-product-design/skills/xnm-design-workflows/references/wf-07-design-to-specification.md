@@ -6,20 +6,20 @@
 | Purpose | Turn a finished design into a document that developers build from and testers test against |
 | Use when | The screens are settled and the behaviour behind them has to be written down with requirements, states and acceptance criteria |
 | Not when | The flow still changes (WF-06); a specification exists and only has to be packed for developers (WF-08); one design system component is meant (`xnm-component-spec`) |
-| Needs | IN-1 the design: Figma frames or exported screens |
-| Also uses | IN-2 requirements; IN-3 prototype or interaction notes; IN-4 an existing specification and its rules for IDs |
+| Needs | IN-1 the design: Figma frames or exported screens, such as R7 of WF-13 |
+| Also uses | IN-2 requirements; IN-3 prototype or interaction notes; IN-4 an existing specification and its rules for IDs; IN-5 states known so far: R1 of WF-13, R5 of WF-03 or R4 of WF-04; IN-6 texts with IDs and notes on accessibility: R2 and R6 of WF-13 |
 | Before the start | It is known which version of the design counts. If not, take the newest and mark it |
 | Skills | `xnm-design-baseline`, `xnm-use-case-writer`, `xnm-states-and-feedback-design`, `xnm-abnormal-case-finder`, `xnm-spec-writer`, `xnm-spec-traceability` |
-| Leads to | WF-08 to hand it over, WF-10 when something changes later |
+| Leads to | WF-08 to hand it over, with R5 and R6; WF-10 when something changes later |
 
 ## Steps
 | Step | Does | Skill | Takes | Makes | Goes on when | Quick |
 |---|---|---|---|---|---|---|
 | S1 | Lists the screens and components and fixes the version | `xnm-design-baseline` with Figma; otherwise a numbered list of the pictures | IN-1 | R1 screen inventory | every screen has an ID, and it is said what is in and what is out | yes, the list |
 | S2 | Writes the paths across the screens. Only if several roles or paths meet | `xnm-use-case-writer` | IN-2, IN-3, R1 | R2 use cases | every screen lies on a path or is named as left over | no |
-| S3 | Sets the states of each screen and how one leads to the next | `xnm-states-and-feedback-design` | IN-1, IN-3, R1, R2 | R3 state matrix | loading, empty, error and recovery are each drawn, not needed with a reason, or missing | main screens |
+| S3 | Sets the states of each screen and how one leads to the next | `xnm-states-and-feedback-design` | IN-1, IN-3, IN-5, R1, R2 | R3 state matrix | loading, empty, error and recovery are each drawn, not needed with a reason, or missing | main screens |
 | S4 | Looks for cases nobody drew | `xnm-abnormal-case-finder` | IN-1, R1, R2, R3 | R4 missing cases | every critical case has a proposal, marked for confirmation | critical ones |
-| S5 | Writes requirements, interaction rules and acceptance criteria | `xnm-spec-writer` | IN-1, IN-2, IN-3, IN-4, R1, R2, R3, R4 | R5 specification with open issues | each requirement holds one behaviour and can be passed or failed, and no value stands there that the material does not give | yes, for the main path |
+| S5 | Writes requirements, interaction rules and acceptance criteria | `xnm-spec-writer` | IN-1, IN-2, IN-3, IN-4, IN-6, R1, R2, R3, R4 | R5 specification with open issues | each requirement holds one behaviour and can be passed or failed, each control says how it is named and used without a pointer, and no value stands there that the material does not give | yes, for the main path |
 | S6 | Checks the coverage in both directions | `xnm-spec-traceability` | IN-2, R1, R5 | R6 traceability matrix | each requirement has its target, each screen its requirement, and gaps are listed by ID | gaps only |
 
 ## Branches
@@ -30,6 +30,7 @@
 | The design contradicts a requirement | Write neither as the truth. Make it an open issue with both places and who decides |
 | A requirement has no screen | Ask whether it needs one. An email, a log or a rule is a target too |
 | A critical state is missing in the design | Send it back to the designer. The specification may propose it, not decide it |
+| Nobody has looked at accessibility yet | `xnm-accessibility-review` on the main screens before S5. What it finds in the design goes back to the designer, what concerns the build into the requirements |
 | The project keeps research | Requirements name what they rest on, by ID. "Assumption" is a valid entry; the riskiest go to the open questions |
 | A specification exists | Keep its IDs and its form, and write only what is new or different |
 | The project has formal requirement levels | Use the V-model mode of `xnm-spec-writer`, and give every requirement its parent |

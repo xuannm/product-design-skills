@@ -11,6 +11,7 @@ The check covers the form: fields, sets, languages, modes, workflow IDs, length 
 wrong statements, answers that stand in the input. It cannot tell whether a case is good or its key is right.
 `count` reads a results folder of bench.py. A reply or mark that is missing stays in the denominator and meets nothing. Critical failures
 are listed one by one and are never part of a number; they are listed as well when there is nothing to compare with.
+A workflow without cases is a fault, unless `without_cases` in the file names it with the reason. Such a workflow is printed at every run.
 The same file is used in both libraries. Python standard library only."""
 import argparse
 import collections
@@ -123,7 +124,15 @@ def check(data, known):
     if faulty:
         return out
     out += ["no case covers '%s'" % p for p in points if not any(p in c["covers"] for c in cases)]
-    for wid in sorted(known):
+    later = data.get("without_cases", {})
+    for wid, why in sorted(later.items()):
+        if wid not in known:
+            out.append("without_cases names %s, which does not exist in this library" % wid)
+        elif not str(why).strip():
+            out.append("without_cases gives no reason for %s" % wid)
+        elif any(c["workflow"] == wid for c in cases):
+            out.append("%s has cases and stands under without_cases; take it out there" % wid)
+    for wid in sorted(set(known) - set(later)):
         mine = [c for c in cases if c["workflow"] == wid]
         if len(mine) < 2:
             out.append("%s has %d cases, at least 2 are needed" % (wid, len(mine)))
@@ -232,6 +241,8 @@ def main(argv=None):
     cases = data.get("cases") or []
     print("%d workflow cases (%d development, %d held-out) for %d workflows: %s" % (
         len(cases), *(sum(c.get("set") == s for c in cases) for s in SETS), len(known), "%d errors" % len(faults) if faults else "valid"))
+    for wid, why in sorted(data.get("without_cases", {}).items()):
+        print("NO CASES YET: %s: %s" % (wid, why))
     return 1 if faults else 0
 
 

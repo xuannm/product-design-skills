@@ -1,5 +1,9 @@
 {
  "about": "Workflow cases: is a workflow carried out rightly, not whether it is chosen. 32 cases, 16 for development and 16 held out. Written on 27 December 2026 by an AI assistant that had read the workflow files, before any run. All companies, people, documents and values are invented. The Vietnamese texts were written by an AI model; no native speaker is recorded as having read them. Checks are marked met when the reply reaches them in any words.",
+ "without_cases": {
+  "WF-13": "new on 30 December 2026; the author has put the writing of cases on hold",
+  "WF-14": "new on 30 December 2026; the author has put the writing of cases on hold"
+ },
  "points": [
   "missing-input",
   "branch",
