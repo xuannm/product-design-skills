@@ -135,6 +135,8 @@ The script prints them after the older measures, for the requests that have the 
 
 6 requests in [requests-8.json](requests-8.json) (`K`) about work inside Figma.
 
+5 requests in [requests-mobility.json](requests-mobility.json) (`MB`) about the mobility and delivery pack: three to which it belongs, two in which only a word points to it. Not run yet.
+
 14 requests in [requests-23.json](requests-23.json) (`BF`) about the brief: when it has to be asked for before something new is designed, and when nothing is asked. Not run yet.
 
 5 requests in [requests-travel.json](requests-travel.json) (`TV`) about the travel pack: three that need it, with and without a flag, and two that only sound like travel. Not run yet.

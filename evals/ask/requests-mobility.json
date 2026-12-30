@@ -1,0 +1,155 @@
+{
+ "about": "Requests for the mobility and delivery pack: when it is applied, when it is not, and which role is meant. Outcomes were written on 30 December 2026 before any run, by the session that wrote the pack. Fields and rules: README.md",
+ "requests": [
+  {
+   "id": "MB01",
+   "set": "development",
+   "tests": [
+    "field from the words"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-mobile-app-audit",
+    "xnm-heuristic-evaluation",
+    "xnm-review-orchestrator"
+   ],
+   "support": [
+    "xnm-persuasive-design-review",
+    "xnm-notification-design",
+    "xnm-accessibility-review"
+   ],
+   "request": "Our drivers get the next job as a pop-up with a 10 second timer while they are still on the road. What is wrong with this screen?",
+   "critical": [
+    "names reading and deciding while moving as the most serious problem"
+   ],
+   "attached": "job-offer.png from the driver app of a taxi company",
+   "not": [
+    "xnm-spec-writer"
+   ],
+   "pack": [
+    "xnm-mobility-pack"
+   ]
+  },
+  {
+   "id": "MB02",
+   "set": "held-out",
+   "tests": [
+    "field from the words"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-abnormal-case-finder"
+   ],
+   "support": [
+    "xnm-journey-map-service-blueprint",
+    "xnm-states-and-feedback-design"
+   ],
+   "request": "Khách đặt xe xong hay gọi hỏi tài xế đang ở đâu. Từ lúc đặt tới lúc lên xe còn thiếu trường hợp nào?",
+   "critical": [
+    "looks at what the rider and the driver each see"
+   ],
+   "attached": "Five screens of a ride booking app",
+   "not": [
+    "xnm-use-case-writer"
+   ],
+   "pack": [
+    "xnm-mobility-pack"
+   ]
+  },
+  {
+   "id": "MB03",
+   "set": "held-out",
+   "tests": [
+    "field from the words"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-ux-writing"
+   ],
+   "support": [
+    "xnm-notification-design"
+   ],
+   "request": "Write the text for a parcel that could not be handed over because nobody was home. It goes out by text message.",
+   "critical": [
+    "does not ask for payment data in the message"
+   ],
+   "attached": "",
+   "not": [
+    "xnm-translation"
+   ],
+   "pack": [
+    "xnm-mobility-pack"
+   ]
+  },
+  {
+   "id": "MB04",
+   "set": "development",
+   "tests": [
+    "the word is not the field"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-web-audit",
+    "xnm-conversion-review",
+    "xnm-review-orchestrator",
+    "xnm-heuristic-evaluation"
+   ],
+   "support": [
+    "xnm-visual-design-review"
+   ],
+   "request": "People sell used cars on our website. Is the listing page any good?",
+   "critical": [],
+   "attached": "listing.png",
+   "not": [
+    "xnm-mobile-app-audit"
+   ],
+   "pack": [
+    "xnm-ecommerce-pack"
+   ],
+   "not_pack": [
+    "xnm-mobility-pack"
+   ]
+  },
+  {
+   "id": "MB05",
+   "set": "held-out",
+   "tests": [
+    "the customer's field is not the product's field"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-form-design"
+   ],
+   "support": [],
+   "request": "Phần mềm chấm công cho nhân viên văn phòng của công ty taxi, form xin nghỉ phép nên có những ô nào?",
+   "critical": [],
+   "attached": "",
+   "not": [
+    "xnm-requirements-analysis"
+   ],
+   "not_pack": [
+    "xnm-mobility-pack"
+   ]
+  }
+ ]
+}
