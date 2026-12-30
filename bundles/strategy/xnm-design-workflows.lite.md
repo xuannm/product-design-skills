@@ -44,7 +44,7 @@ Read only the file of the workflow you run.
 
 The usual way of a feature: WF-01 → WF-02 or WF-12 → WF-03 or WF-04 → WF-06 → WF-13 → WF-05 → WF-07 → WF-08 → WF-09 → WF-14, and from there back to the start. Nobody has to walk all of it: begin where the material stands, and leave out what the feature does not need. When one ends and the next begins, its results go over by name: `references/session.md`, "From one workflow to the next".
 
-Installed libraries for one field may add workflows of their own. When the product belongs to that field, theirs come first for the parts they cover, and these remain for the rest.
+Another entry skill that can be loaded here may bring workflows of its own. Where its description covers the product, they come first for the parts they cover, and these remain for the rest. One of the two leads; the other gives its result back.
 
 ## Run a workflow
 1. **Pick it** by the result the user wants and by what exists. One question or one result needs a single skill, not a workflow. Two fit: take the one whose first input is there. Say in half a sentence what you start and what will come out, without the ID unless the user uses it.

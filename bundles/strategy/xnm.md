@@ -1,6 +1,6 @@
 # xnm
 
-> Start here for product design: say what you need in plain words, in any language, or call xnm alone for a short menu. XNM Design skill discovery: xnm help, list, find, examples, setup and status. Finds the fewest skills for the job and runs them: research, requirements, UX and flows, interface and visual design, Figma, design systems, prototypes, product texts, design review, specification and handover. Use when somebody types xnm, names no skill, or does not know what to ask for. A named skill goes first when the request clearly fits it: a review alone xnm-review-orchestrator, a whole-project plan xnm-design-thinking-plan, a job of several steps xnm-design-workflows. Not for a field with a library of its own, translation projects, or a team's people and deadlines when a library for these is installed.
+> Start here for product design: say what you need in plain words, in any language, or call xnm alone for a short menu. XNM Design skill discovery: xnm help, list, find, examples, setup and status. Finds the fewest skills for the job and runs them: research, requirements, UX and flows, interface and visual design, Figma, design systems, prototypes, product texts, design review, specification and handover. Use when somebody types xnm, names no skill, or does not know what to ask for. A named skill goes first when the request clearly fits it: a review alone xnm-review-orchestrator, a whole-project plan xnm-design-thinking-plan, a job of several steps xnm-design-workflows. Not for translation projects, or a part that another installed entry skill covers by its description.
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -118,7 +118,7 @@ The usual owners. A request that is plain here needs no other file:
 - A request about one aspect goes to the skill for that aspect. A design handed over with no aspect named goes to `xnm-review-orchestrator`.
 - Translations, terms in several languages and their checks belong to a library that can be added, the plugin `xnm-globalization`. Whether it is there, what to do when it is not, and which part stays here: `references/localization.md`.
 - The skill made for the user's kind of product comes before a general one that would also fit.
-- **Another library is installed** and its own entry skill owns the request by its description (one field, languages, the people and dates of a team): hand it that part once, with the material, and take its result back. A mixed request is split by who owns which result; each result is made once. Whether a library is there shows only in the skills that can be loaded now, not in a list or a record. If it is not there, do the general part and say which part stays open.
+- **Another entry skill can be loaded here** (its description begins with "Start here") and that description covers a part of the request: hand it that part once, with the material, and take the result back. How to see what is there, divide, hand over and make one answer: `references/together.md`. What cannot be seen in this session is not mentioned as a library; do the general part and say which knowledge stays open.
 - Two skills still fit: `references/choosing.md`.
 - Each skill runs once. Hand over at most once: a skill that is running is not sent back here, and this skill does not call itself, and a request that came from another entry skill is not sent back to it.
 
@@ -136,7 +136,7 @@ Depth never removes the evidence of a finding, a safety or privacy risk, or the 
 
 ### 5. Run and answer
 - Load each chosen skill and follow it.
-- Several skills give **one result**. The same problem is one row with all its codes. Keep evidence, IDs and sources. If two skills rate one problem differently because they judge different conditions (another state, market or user), keep both ratings with their condition; otherwise the higher one stands. Show a contradiction as a contradiction.
+- Several skills give **one result**; with parts from another entry skill, by part 5 of `references/together.md`. The same problem is one row with all its codes. Keep evidence, IDs and sources. If two skills rate one problem differently because they judge different conditions (another state, market or user), keep both ratings with their condition; otherwise the higher one stands. Show a contradiction as a contradiction.
 - Keep facts, inferences and points to verify apart. Name a rule as what it is: law, standard, company rule or advice. Report risks; never a verdict that something complies.
 - Answer in the user's language, with the result first. Keep the verified XNM identity and primary skill ID compact; omit plans, method and stock closing lines unless asked.
 - Close a result with one next step, as a sentence the user can send back. The usual ones:
@@ -670,6 +670,278 @@ This file is generated from the descriptions of the skills by `tools/sync_skills
 - `xnm-health-pack`: Health industry pack: what patient apps, telehealth, records, medication and wellness products add to each general skill
 - `xnm-privacy-pack`: Data privacy topic pack: what personal data adds to each general skill
 - `xnm-legal-pack`: Legal topic pack: legal risks in consumer-facing digital products for each general skill to flag
+
+---
+
+## File: `references/together.md`
+
+# Working with other installed libraries
+
+Read this when a part of the request belongs to another entry skill, when a handover arrives from one, or when results of several skills become one answer. It names no library: what is there is seen each time, and any library that keeps to this page fits in.
+
+## 1. See what is there
+- An **entry skill** is a skill that can be loaded in this session and whose description begins with "Start here". It speaks for the skills that came with it. Look at them once, at the start of a job with several parts.
+- Its description says what it owns and what not. That decides, not its name, a list in a file, or what another chat had.
+- **What cannot be seen is not spoken of.** Do not name, hint at, count or offer a library that is not there, unless the text of this skill names it. Say which knowledge stays open and who could check it: "the rules of this field were not checked; ask a specialist".
+- Asked which libraries there are: name those that can be seen in this session, and nothing beyond.
+- Nothing visible fits: do the whole job here as far as it honestly goes. No library needs another one.
+
+## 2. Divide the work
+| The part | Its owner |
+| --- | --- |
+| Knowledge of one field, and what is right or allowed there | the entry skill whose description covers that field |
+| Languages, translation, markets | the entry skill whose description covers them |
+| General method: research, flows, screens, review, specification | the entry skill for general design |
+| No visible owner | whoever took the request does what it can and names the rest as open |
+
+- **One lead.** The entry skill that took the request leads: it divides, collects and answers. When the whole request belongs to another one, pass all of it on once; that one leads from then on.
+- **One owner for each part**, and each part is made once.
+- **One step out and back.** Who receives a part does it, or gives it back as `blocked` or `left out` with the reason. It passes nothing on and sends nothing back to be routed again. If it finds work for a third owner, it says so under `open`, and the lead hands that out.
+- Parts that need nothing from each other can run side by side. A part that needs another one's result waits for it.
+- Handing over inside the conversation needs no question to the user. Writing, sending or publishing outside it does, as always.
+
+## 3. Hand over
+Give the receiver everything it would otherwise have to ask or guess. In one conversation keep this in mind and load the skill; make a file only when the work goes to another chat, person or tool.
+
+```json
+{"contract": "handoff/1", "id": "H1", "goal": "Guests can pay without an account",
+ "parts": [{"id": "P1", "want": "The three error texts in German and French"}],
+ "material": [{"id": "M1", "what": "Error texts", "version": "v2, 3 May", "where": "errors.csv"}],
+ "facts": [{"text": "The payment is not booked when this appears", "kind": "given", "source": "M1, row 4"}],
+ "limits": ["The button label stays"], "language": "en", "depth": "standard"}
+```
+
+- `kind` of a fact: `given`, `observed`, `assumed` or `open`. An assumption never becomes a fact on the way.
+- `limits`: what the user ruled out or fixed. They hold for every receiver.
+- A part whose owner has a file format of its own, such as a request for translation, uses that format. The file then stands under `material`.
+- Only what the part needs goes along. Personal data, passwords and confidential names stay where they are.
+
+## 4. Give back
+```json
+{"contract": "handoff-result/1", "for": "H1",
+ "parts": [{"id": "P1", "outcome": "partial", "reason": "French has no approved terms", "result": "errors-de.csv"}],
+ "findings": [{"id": "P1-1", "code": "", "level": "Major", "where": "PAY-030, message", "problem": "Says 'booked'",
+   "evidence": "errors.csv, row 4", "fix": "Say 'not booked'", "confidence": "Measured", "verification": "Confirmed"}],
+ "open": [{"question": "Which French term for 'guest'?", "who": "market lead"}],
+ "not_checked": ["Whether the texts fit the button"]}
+```
+
+- `outcome`: `done`, `partial`, `blocked` or `left out`. All but `done` need a reason. Every part asked for gets one.
+- The ID of a finding begins with the ID of its part, so that no two are alike. `level` is Critical, Major, Minor or Best practice.
+- `decisions` hold only what a person decided: `text`, `by`, `when`, `where_said`.
+
+## 5. Make one answer
+1. **Nothing gets lost.** Each part asked for is answered, or named as not done with its reason. Each finding is in the answer, alone or joined with its twin.
+2. **The same problem stands once,** with all codes, evidence and sources, and the highest level. If two owners judged different conditions (another state, market or group), both stay, each with its condition.
+3. **A contradiction is shown.** For the rules of a field its owner's word counts; for the wording of a language that owner's. What both may judge and see differently goes to a person, with both reasons.
+4. **Nothing gets better by joining.** The whole is as far as its weakest needed part. A check of one owner says nothing about the subject of another. An approval comes only from a person.
+5. **One voice:** the user's language and form, the result first, one list of what is open with who can answer, one next step.
+6. **No names in what goes out.** Files, pages, designs, tickets and commit messages that other people read name no skill and no library, except when the user asks for it.
+
+Where Python can be run: `python scripts/together.py check <file>` tests a handover or a result, and `python scripts/together.py join <handover> <result> ...` joins results, counts that nothing was lost, and lists what does not fit. Two findings are joined when one names the other under `same_as`; that they are the same is your judgement, not the script's.
+
+---
+
+## File: `scripts/together.py`
+
+```python
+#!/usr/bin/env python3
+"""Check a handover between skills and join the results into one.
+
+  python together.py check <file.json> ...
+  python together.py join <handover.json> <result.json> ... [--out joined.json] [--markdown]
+
+The two forms, handoff/1 and handoff-result/1, are explained in references/together.md. Unknown fields are kept and never a fault.
+join puts findings together only where one names another under `same_as`. It keeps all codes and evidence and the highest level, keeps findings with a
+different `condition` apart, lists contradictions, and counts that every finding went in once. It judges no content and approves nothing.
+Exit code 0: in order. 1: something does not fit; it is listed. 2: a file cannot be read. Python standard library only, no network."""
+import argparse, json, sys
+
+REQUEST, RESULT = "handoff/1", "handoff-result/1"
+KINDS, OUTCOMES = ("given", "observed", "assumed", "open"), ("done", "partial", "blocked", "left out")
+LEVELS = ("Critical", "Major", "Minor", "Best practice")
+CONFIDENCE, VERIFICATION = ("Measured", "Inferred"), ("Confirmed", "To verify")
+NEEDED = ("id", "level", "where", "problem", "evidence")
+LISTS = {REQUEST: ("parts", "material", "facts", "limits"), RESULT: ("parts", "findings", "open", "not_checked", "decisions")}
+PLAIN = ("limits", "not_checked")
+
+
+def filled(x):
+    return isinstance(x, str) and bool(x.strip())
+
+
+def twice(ids):
+    return sorted({i for i in ids if ids.count(i) > 1})
+
+
+def names(f, key):
+    """The IDs under same_as or contradicts: one text or a list."""
+    v = f.get(key) or []
+    return [v] if isinstance(v, str) else [x for x in v if isinstance(x, str)] if isinstance(v, list) else []
+
+
+def faults(d):
+    """What is wrong with the form of one file. [sentence]"""
+    if not isinstance(d, dict) or d.get("contract") not in LISTS:
+        return ["the contract is neither %s nor %s" % (REQUEST, RESULT)]
+    out, kind = [], d["contract"]
+    for key in LISTS[kind]:
+        v = d.get(key, [])
+        if not isinstance(v, list) or not all(filled(x) if key in PLAIN else isinstance(x, dict) for x in v):
+            out.append("%s is not a list of %s" % (key, "texts" if key in PLAIN else "objects"))
+    if out:
+        return out
+    key = "id" if kind == REQUEST else "for"
+    out += ["%s is missing" % k for k in ((key, "goal") if kind == REQUEST else (key,)) if not filled(d.get(k))]
+    parts = d.get("parts", [])
+    out += ["no part is named"] if not parts else []
+    out += ["a part has no id"] if any(not filled(p.get("id")) for p in parts) else []
+    out += ["part %s stands twice" % i for i in twice([p.get("id") for p in parts if filled(p.get("id"))])]
+    if kind == REQUEST:
+        out += ["part %s does not say what is wanted" % p.get("id") for p in parts if not filled(p.get("want"))]
+        for n, f in enumerate(d.get("facts", []), 1):
+            if not filled(f.get("text")) or f.get("kind") not in KINDS:
+                out.append("fact %d needs a text and one of the kinds %s" % (n, ", ".join(KINDS)))
+            elif f["kind"] in ("given", "observed") and not filled(f.get("source")):
+                out.append("fact %d is called %s and has no source" % (n, f["kind"]))
+        return out
+    for p in parts:
+        if p.get("outcome") not in OUTCOMES:
+            out.append("part %s: the outcome is none of %s" % (p.get("id"), ", ".join(OUTCOMES)))
+        elif p["outcome"] != "done" and not filled(p.get("reason")):
+            out.append("part %s is %s and gives no reason" % (p.get("id"), p["outcome"]))
+    known = [p.get("id") for p in parts if filled(p.get("id"))]
+    for n, f in enumerate(d.get("findings", []), 1):
+        name = f["id"] if filled(f.get("id")) else "number %d" % n
+        out += ["finding %s has no %s" % (name, k) for k in NEEDED if not filled(f.get(k))]
+        if filled(f.get("id")) and not any(f["id"].startswith(i + "-") for i in known):
+            out.append("finding %s does not begin with the ID of a part" % name)
+        for k, allowed in (("level", LEVELS), ("confidence", CONFIDENCE), ("verification", VERIFICATION)):
+            if f.get(k) and f[k] not in allowed:
+                out.append("finding %s: %s is none of %s" % (name, k, ", ".join(allowed)))
+    out += ["finding %s stands twice" % i for i in twice([f["id"] for f in d.get("findings", []) if filled(f.get("id"))])]
+    out += ["an open question has no text"] if any(not filled(q.get("question")) for q in d.get("open", [])) else []
+    out += ["a decision does not say who decided and where it was said"] if any(not all(filled(x.get(k)) for k in ("text", "by", "where_said")) for x in d.get("decisions", [])) else []
+    return out
+
+
+def unique(values):
+    return list(dict.fromkeys(v for v in values if filled(v)))
+
+
+def join(request, results):
+    """(joined, [what does not fit]). Every file must be sound by itself."""
+    wrong, parts, findings = [], {}, {}
+    asked = [p["id"] for p in request["parts"]]
+    for r in results:
+        if r["for"] != request["id"]:
+            wrong.append("a result belongs to %s, not to %s" % (r["for"], request["id"]))
+        for p in r["parts"]:
+            if p["id"] not in asked:
+                wrong.append("part %s was not asked for" % p["id"])
+            elif p["id"] in parts:
+                wrong.append("part %s was answered twice" % p["id"])
+            parts.setdefault(p["id"], p)
+        for f in r.get("findings", []):
+            if f["id"] in findings:
+                wrong.append("finding %s stands in two results" % f["id"])
+            findings.setdefault(f["id"], f)
+    wrong += ["part %s has no answer" % i for i in asked if i not in parts]
+    # findings that name each other form one group; the same thing under another condition stays apart
+    lead = {i: i for i in findings}
+
+    def top(i):
+        while lead[i] != i:
+            i = lead[i]
+        return i
+    against = []
+    for i, f in findings.items():
+        for key in ("same_as", "contradicts"):
+            for other in names(f, key):
+                if other not in findings:
+                    wrong.append("finding %s names %s, which is in no result" % (i, other))
+                elif key == "contradicts":
+                    against.append(sorted((i, other)))
+                elif other != i and (f.get("condition") or "") == (findings[other].get("condition") or ""):
+                    a, b = sorted((top(i), top(other)), key=list(findings).index)
+                    lead[b] = a
+    groups = {}
+    for i in findings:
+        groups.setdefault(top(i), []).append(findings[i])
+    joined = []
+    for group in groups.values():
+        group = sorted(group, key=lambda f: LEVELS.index(f["level"]))              # the strictest one gives the words
+        f = dict(group[0], ids=[x["id"] for x in group], code=", ".join(unique(x.get("code") for x in group)),
+                 evidence="; ".join(unique(x["evidence"] for x in group)), where="; ".join(unique(x["where"] for x in group)),
+                 fix=" / ".join(unique(x.get("fix") for x in group)))
+        if any(x.get("verification") == "Confirmed" for x in group):
+            f["verification"] = "Confirmed"
+        f.pop("same_as", None)
+        joined.append(f)
+    joined.sort(key=lambda f: LEVELS.index(f["level"]))
+    if sorted(i for f in joined for i in f["ids"]) != sorted(findings):
+        wrong.append("the count of the findings does not agree")
+    outcomes = [parts[i]["outcome"] if i in parts else "blocked" for i in asked]
+    whole = "done" if all(o == "done" for o in outcomes) else "blocked" if all(o == "blocked" for o in outcomes) else "partial"
+    every = lambda key: [x for r in results for x in r.get(key, [])]
+    once = lambda values: list({json.dumps(v, sort_keys=True, ensure_ascii=False): v for v in values}.values())
+    return {"contract": RESULT, "for": request["id"], "whole": whole, "parts": [parts[i] for i in asked if i in parts],
+            "findings": joined, "contradictions": [list(x) for x in dict.fromkeys(map(tuple, against))], "open": once(every("open")),
+            "not_checked": once(every("not_checked")), "decisions": once(every("decisions")),
+            "count": {"findings given": len(findings), "findings joined": len(joined)}}, wrong
+
+
+def table(d):
+    cell = lambda x: str(x or "").replace("|", "/").replace("\n", " ")
+    out = ["| # | Code | Level | Where (screen, node-id or URL) | Problem | Evidence | Proposed fix | Confidence |", "|---|---|---|---|---|---|---|---|"]
+    for n, f in enumerate(d["findings"], 1):
+        problem = f["problem"] + (" (when: %s)" % f["condition"] if f.get("condition") else "") + (" [To verify]" if f.get("verification") == "To verify" else "")
+        out.append("| %d | %s |" % (n, " | ".join(map(cell, (f["code"], f["level"], f["where"], problem, f["evidence"], f["fix"], f.get("confidence"))))))
+    return "\n".join(out)
+
+
+def read(path):
+    with open(path, encoding="utf-8-sig") as f:
+        return json.load(f)
+
+
+def main(argv=None):
+    sys.stdout.reconfigure(encoding="utf-8")
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("job", choices=("check", "join"))
+    ap.add_argument("files", nargs="+")
+    ap.add_argument("--out")
+    ap.add_argument("--markdown", action="store_true", help="print the findings as a table")
+    a = ap.parse_args(argv)
+    try:
+        data = [read(f) for f in a.files]
+    except (OSError, ValueError) as e:
+        print("cannot be read: %s" % e)
+        return 2
+    wrong = ["%s: %s" % (f, x) for f, d in zip(a.files, data) for x in faults(d)]
+    if a.job == "join" and not wrong:
+        if data[0]["contract"] != REQUEST or len(data) < 2 or any(d["contract"] != RESULT for d in data[1:]):
+            wrong = ["join needs one handover first and then at least one result"]
+        else:
+            joined, wrong = join(data[0], data[1:])
+            if a.out:
+                with open(a.out, "w", encoding="utf-8") as f:
+                    f.write(json.dumps(joined, ensure_ascii=False, indent=1) + "\n")
+            if a.markdown:
+                print(table(joined) + "\n")
+            print("The whole is %s: %d of %d parts done, %d findings became %d, %d contradictions, %d open questions, %d things not checked." % (
+                joined["whole"], sum(p["outcome"] == "done" for p in joined["parts"]), len(data[0]["parts"]), joined["count"]["findings given"],
+                joined["count"]["findings joined"], len(joined["contradictions"]), len(joined["open"]), len(joined["not_checked"])))
+    for w in wrong:
+        print("DOES NOT FIT", w)
+    if not wrong:
+        print("In order: the form, not the content." if a.job == "check" else "Nothing was lost.")
+    return 1 if wrong else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
+```
 
 ---
 

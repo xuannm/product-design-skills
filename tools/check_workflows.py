@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Check the workflow files of this library.  Run: python tools/check_workflows.py   (exit code 1 on any failure)
 
-A workflow is a file references/wf-NN-<slug>.md in a skill; a library for one field puts a prefix of its own in front (abc-wf-NN-<slug>.md).
+A workflow is a file references/wf-NN-<slug>.md in a skill; a library may put a prefix of its own in front (abc-wf-NN-<slug>.md).
 It names skills, it holds no method. tools/check_repo.py runs the same checks. They cover, for every skill that holds such files:
 - file name, title and field ID agree, and no ID exists twice, here or in the companion library (docs/companion.json)
 - the contract: the fields, headings and table columns in FIELDS, HEADINGS and COLUMNS, all of them, in this order, none empty.

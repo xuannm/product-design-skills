@@ -102,14 +102,14 @@ Without axe-core its rules read `unverified`. That is no pass.
 
 A finding that was meant so: record it as an exception with reason and person. A finding that is wrong: send the page and the line of `report.json`, so that it becomes a test.
 
-## For other libraries
+## For your own rules
 ```mermaid
 flowchart TD
-  L["Library for one field"] -- "own sizes, states, limits, events" --> E["Scripts of this skill"]
+  L["Your project"] -- "own sizes, states, limits, events" --> E["Scripts of this skill"]
   E -- "run.json, report.json" --> J["Its own judgement"]
 ```
 
-Nothing of a field is built in here, and nothing here needs such a library. [How to add to it](../plugins/process/xnm-product-design/skills/xnm-browser-check/references/checks.md#another-library-can-add-to-this).
+Nothing of one project is built in here. [How to add to it](../plugins/process/xnm-product-design/skills/xnm-browser-check/references/checks.md#adding-to-this).
 
 ## When a run does not work
 | Message | Do |

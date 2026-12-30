@@ -194,17 +194,17 @@ One finding stands for one cause: the same check on the same component with the 
 
 A simulated language shows where text has no room. It says nothing about a translation.
 
-## Another library can add to this
-A library for one field uses these scripts and does not copy them:
-- its own sizes with `--profiles-file`, in the form of `scripts/profiles.json`; extra fields such as a physical size are kept and not read here;
+## Adding to this
+A project or another skill uses these scripts and does not copy them:
+- its own sizes with `--profiles-file`, in the form of `scripts/profiles.json`; extra fields are kept and not read here;
 - its own states, thresholds with their source, levels and exceptions in a configuration;
 - events from outside with `emit`, and states with identifiers in `window.prototypeState`;
-- several displays as several pages or several views, joined by the same scenario names;
+- several pages or views, joined by the same scenario names;
 - its own judgement on top of `report.json` and `run.json`. The fields `format`, `check`, `status`, `contexts`, `measured` and `id` stay as they are; new fields may be added.
 
 For values of a design system or a comparison of two versions the same two files are the input: computed styles are read in the page, pictures and sums tell which version was seen.
 
-What a field requires, such as reading distance, brightness or rules of a market, belongs to that library. A browser measures none of it.
+What a project requires beyond that belongs to the project.
 
 ---
 
@@ -1672,7 +1672,7 @@ if __name__ == "__main__":
   --locale vi-VN       language of the browser (default en-US)       --scale 2          device pixels for each CSS pixel
   --timeout 10         seconds for loading, and at most for each step
   --out FOLDER         run.json and pictures (default: page-run); --format jpeg for smaller pictures
-  --profiles-file F    more window sizes, for example those of a companion library
+  --profiles-file F    more window sizes, for example those of your project
   --authorized URL     open this address although it is not on this computer; only with the consent of whoever runs it
   --allow-origin URL   let the page load from this origin too, for example a font server
 

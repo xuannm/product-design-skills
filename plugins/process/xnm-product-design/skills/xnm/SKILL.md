@@ -1,6 +1,6 @@
 ---
 name: xnm
-description: "Start here for product design: say what you need in plain words, in any language, or call xnm alone for a short menu. XNM Design skill discovery: xnm help, list, find, examples, setup and status. Finds the fewest skills for the job and runs them: research, requirements, UX and flows, interface and visual design, Figma, design systems, prototypes, product texts, design review, specification and handover. Use when somebody types xnm, names no skill, or does not know what to ask for. A named skill goes first when the request clearly fits it: a review alone xnm-review-orchestrator, a whole-project plan xnm-design-thinking-plan, a job of several steps xnm-design-workflows. Not for a field with a library of its own, translation projects, or a team's people and deadlines when a library for these is installed."
+description: "Start here for product design: say what you need in plain words, in any language, or call xnm alone for a short menu. XNM Design skill discovery: xnm help, list, find, examples, setup and status. Finds the fewest skills for the job and runs them: research, requirements, UX and flows, interface and visual design, Figma, design systems, prototypes, product texts, design review, specification and handover. Use when somebody types xnm, names no skill, or does not know what to ask for. A named skill goes first when the request clearly fits it: a review alone xnm-review-orchestrator, a whole-project plan xnm-design-thinking-plan, a job of several steps xnm-design-workflows. Not for translation projects, or a part that another installed entry skill covers by its description."
 ---
 
 # XNM: product design
@@ -115,7 +115,7 @@ The usual owners. A request that is plain here needs no other file:
 - A request about one aspect goes to the skill for that aspect. A design handed over with no aspect named goes to `xnm-review-orchestrator`.
 - Translations, terms in several languages and their checks belong to a library that can be added, the plugin `xnm-globalization`. Whether it is there, what to do when it is not, and which part stays here: `references/localization.md`.
 - The skill made for the user's kind of product comes before a general one that would also fit.
-- **Another library is installed** and its own entry skill owns the request by its description (one field, languages, the people and dates of a team): hand it that part once, with the material, and take its result back. A mixed request is split by who owns which result; each result is made once. Whether a library is there shows only in the skills that can be loaded now, not in a list or a record. If it is not there, do the general part and say which part stays open.
+- **Another entry skill can be loaded here** (its description begins with "Start here") and that description covers a part of the request: hand it that part once, with the material, and take the result back. How to see what is there, divide, hand over and make one answer: `references/together.md`. What cannot be seen in this session is not mentioned as a library; do the general part and say which knowledge stays open.
 - Two skills still fit: `references/choosing.md`.
 - Each skill runs once. Hand over at most once: a skill that is running is not sent back here, and this skill does not call itself, and a request that came from another entry skill is not sent back to it.
 
@@ -133,7 +133,7 @@ Depth never removes the evidence of a finding, a safety or privacy risk, or the 
 
 ### 5. Run and answer
 - Load each chosen skill and follow it.
-- Several skills give **one result**. The same problem is one row with all its codes. Keep evidence, IDs and sources. If two skills rate one problem differently because they judge different conditions (another state, market or user), keep both ratings with their condition; otherwise the higher one stands. Show a contradiction as a contradiction.
+- Several skills give **one result**; with parts from another entry skill, by part 5 of `references/together.md`. The same problem is one row with all its codes. Keep evidence, IDs and sources. If two skills rate one problem differently because they judge different conditions (another state, market or user), keep both ratings with their condition; otherwise the higher one stands. Show a contradiction as a contradiction.
 - Keep facts, inferences and points to verify apart. Name a rule as what it is: law, standard, company rule or advice. Report risks; never a verdict that something complies.
 - Answer in the user's language, with the result first. Keep the verified XNM identity and primary skill ID compact; omit plans, method and stock closing lines unless asked.
 - Close a result with one next step, as a sentence the user can send back. The usual ones:

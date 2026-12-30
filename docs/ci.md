@@ -49,15 +49,8 @@ flowchart TD
 
 Only the first word is a pass. The summary of each run shows them apart, with commit and version.
 
-## Both libraries
-```mermaid
-flowchart TD
-  A["A library for one field, main branch"] --> B["Reads this library at one commit"]
-  B --> C["Compares files, and installs both"]
-  C --> D["Result there, for this pair of commits"]
-```
-
-This library works alone and knows nothing about others. A library for one field that builds on it tests the two together in its own repository, with read access to this one. A change here is found there by a run once a day, or at once when somebody starts it by hand. Nothing here needs access to another repository.
+## With another library
+This library works alone, and nothing here needs access to another repository. `docs/companion.json` records names, formats and shared scripts of globalization-skills; the check compares the copies here with that record. After a change there, run `python tools/companion.py ../globalization-skills`.
 
 ## A release
 ```mermaid

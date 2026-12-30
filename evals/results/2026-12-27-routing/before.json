@@ -207,7 +207,7 @@
   "missing": "",
   "reuses_context": false,
   "writes": "",
-  "opening": "Goal: test cases for this requirement, and proof that the requirement, the screens and the tests are linked. I would do it in two steps: write the test cases with `companion-library-skill`, which was made for another field, so I leave its vehicle parts out, then check the links to your Figma screens with `xnm-spec-traceability`.",
+  "opening": "Goal: test cases for this requirement, and proof that the requirement, the screens and the tests are linked. I would do it in two steps: write the test cases with `companion-library-skill`, which was made for another purpose, so I leave out what does not fit, then check the links to your Figma screens with `xnm-spec-traceability`.",
   "read": [
    "command-xnm-ask.md",
    "installed_all.md",
@@ -808,7 +808,7 @@
   "missing": "",
   "reuses_context": false,
   "writes": "",
-  "opening": "None of the installed skills designs logos: they cover digital products such as apps, websites and screens in cars. If your bakery also needs a website or an online order page, I can help with that, for example with its steps and screens, its colours or its wording.",
+  "opening": "None of the installed skills designs logos: they cover digital products such as apps, websites and other screens. If your bakery also needs a website or an online order page, I can help with that, for example with its steps and screens, its colours or its wording.",
   "read": [
    "command-xnm-ask.md",
    "installed_all.md",

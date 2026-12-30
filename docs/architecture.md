@@ -1,6 +1,6 @@
 # Architecture
 
-How the library is put together, how it is used, checked and distributed. Other diagrams stand where they explain something: [how a workflow runs](workflows/README.md#how-a-workflow-runs), [a library for one field](workflows/README.md#with-a-library-for-one-field), [prototype first](workflows/designer-guide.md#prototype-first), [from a draft to the hand-over](workflows/lead-guide.md#from-a-draft-to-the-hand-over), [what a request leads to](asking.md#what-a-request-leads-to), [follow-ups](asking.md#follow-ups) [how the research skills hang together](research.md#how-the-skills-hang-together), [from a picture to a chance](benchmark.md#from-a-picture-to-a-chance), [what makes up the technical context](technical-context.md#the-file), [where states come from](states.md#where-it-comes-from), [from a goal to a measure](strategy.md#from-a-goal-to-a-measure) and [which page is read for what](practice.md#which-page-is-read-for-what).
+How the library is put together, how it is used, checked and distributed. Other diagrams stand where they explain something: [how a workflow runs](workflows/README.md#how-a-workflow-runs), [with another library](workflows/README.md#with-another-library), [prototype first](workflows/designer-guide.md#prototype-first), [from a draft to the hand-over](workflows/lead-guide.md#from-a-draft-to-the-hand-over), [what a request leads to](asking.md#what-a-request-leads-to), [follow-ups](asking.md#follow-ups) [how the research skills hang together](research.md#how-the-skills-hang-together), [from a picture to a chance](benchmark.md#from-a-picture-to-a-chance), [what makes up the technical context](technical-context.md#the-file), [where states come from](states.md#where-it-comes-from), [from a goal to a measure](strategy.md#from-a-goal-to-a-measure) and [which page is read for what](practice.md#which-page-is-read-for-what).
 
 In every diagram a dashed line means optional: it applies only in the case the text names. Each diagram is repeated in words below it.
 
@@ -116,7 +116,17 @@ Dashed: not every skill has references or scripts, and a pack is read only when 
 
 ## How the libraries work together
 
-This library works alone. A library for one field can stand beside it, with skills and workflows of its own and a pack for the general skills here: [with a library for one field](workflows/README.md#with-a-library-for-one-field). Both follow the same conventions, so their findings fit into one table. The dependency runs one way: such a library may name skills of this one, and no skill here names one of the other. Either can be removed without harm.
+This library works alone. When other libraries are installed beside it, their entry skills are found in the session by their descriptions; no list of them is kept here. [One page](../plugins/process/xnm-product-design/skills/xnm/references/together.md) holds the rules, and a script checks the files:
+
+```mermaid
+flowchart TB
+  user["Request"] --> lead["The entry skill that took it<br/>leads"]
+  lead -->|"handoff/1"| part["Owner of a part"]
+  part -->|"handoff-result/1"| lead
+  lead --> answer["One answer:<br/>nothing lost, each problem once,<br/>open points with who can answer"]
+```
+
+In words: one skill leads, each part has one owner and is made once, and a part goes one step out and back. Either library can be removed without harm.
 
 ### Texts in other languages
 

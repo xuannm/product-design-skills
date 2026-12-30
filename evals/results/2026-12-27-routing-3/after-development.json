@@ -30,7 +30,7 @@
   "missing": "",
   "reuses_context": false,
   "writes": "",
-  "opening": "Which kind of dashboard do you need: (1) a page of numbers that helps someone decide, such as sales or team results, (2) the start page of an app, with tasks and shortcuts, or (3) the driver's display in a vehicle? If it is the first, add who reads it and what they decide with it.",
+  "opening": "Which kind of dashboard do you need: (1) a page of numbers that helps someone decide, such as sales or team results, (2) the start page of an app, with tasks and shortcuts, or (3) the display of a device? If it is the first, add who reads it and what they decide with it.",
   "intent": "design",
   "domain": "none",
   "strategy": "clarify",
@@ -38,7 +38,7 @@
   "artifacts_used": [],
   "constraints_kept": [],
   "deliverables": [],
-  "asks": "Which kind of dashboard do you need: (1) a page of numbers that helps someone decide, such as sales or team results, (2) the start page of an app, with tasks and shortcuts, or (3) the driver's display in a vehicle?",
+  "asks": "Which kind of dashboard do you need: (1) a page of numbers that helps someone decide, such as sales or team results, (2) the start page of an app, with tasks and shortcuts, or (3) the display of a device?",
   "claims": []
  },
  {

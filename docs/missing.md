@@ -44,18 +44,18 @@ flowchart TD
 flowchart TD
   J["A job"] --> K{"Which knowledge"}
   K -- "general design" --> S["This library"]
-  K -- "one field" --> F{"Is the pack or library for the field installed"}
+  K -- "one field, or languages" --> F{"Does something installed cover it"}
   F -- "yes" --> L["It comes first for its part"]
-  F -- "no" --> G["General part done, field part left open"]
+  F -- "no" --> G["General part done, the rest left open"]
 ```
 
 | Installed | What works |
 | --- | --- |
 | The plugin of this library | Everything described here, for any product |
 | Single files from `bundles/` | The skills of those files. A workflow does the other steps by hand, marks them and names the skill |
-| A library for one field as well | General steps here, steps of the field there, one result and one session card |
+| Another library as well | Each part by its owner, one result and one session card |
 
-No library for a field is needed for ordinary product work, and none is asked for.
+No other library is needed for ordinary product work, and none is asked for.
 
 ## What the words mean
 - **missing**: somebody said so, or it was looked for. **Cannot see whether it is there**: nobody knows. These are never mixed up.
