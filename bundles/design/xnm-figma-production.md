@@ -1,6 +1,6 @@
 # xnm-figma-production
 
-> Build, change or check a design in Figma as real layers: automatic layout, named layers, editable text, components with properties, variables, styles, prototype links, and proof of what was written. Also find out what the Figma connection here can do, and prepare a hand-over when it cannot write. Use for put this into Figma, build these screens in Figma, change this in our file, is this file editable or ready for developers, what was detached, clean this file up. Also for a document in Figma (strategy, findings, journey map, blueprint) as slides or A4 pages for PDF. Not for deciding the look (use xnm-art-direction), organising a library (use xnm-design-library-structure), checking against a design system (use xnm-design-system-lint), an HTML prototype (use xnm-figma-to-prototype) or only the texts in a frame (use xnm-figma-english-editor).
+> Build, change or check a design in Figma as real layers: automatic layout, named layers, editable text, components with properties, variables, styles, prototype links, and proof of what was written. Also find out what the Figma connection here can do, and prepare a hand-over when it cannot write. Use for put this into Figma, build these screens in Figma, change this in our file, is this file editable or ready for developers, what was detached, clean this file up. Also for a document in Figma (strategy, findings, journey map, blueprint) as slides or A4 pages for PDF, and for the UX flows of a feature as boards with real screens (wireflow), one for each use case. Not for deciding the look (use xnm-art-direction), organising a library (use xnm-design-library-structure), checking against a design system (use xnm-design-system-lint), an HTML prototype (use xnm-figma-to-prototype) or only the texts in a frame (use xnm-figma-english-editor).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -38,6 +38,8 @@ Look at the tools that are really there and sort them by `references/connection.
 
 **A document, not a screen** (strategy, findings, roadmap, journey map, blueprint, spec, notes): it stands on pages of one size, slide or A4, with letters that can be read and a picture before a table. Rules, 17 kinds of pages and the script: `references/document-pages.md`.
 
+**The flows of a feature** (wireflow, screen flow, flow for developers): an overview, then one short board for each use case with real screens, arrows from the control that is used, and its states beside it. Never one long flow. Rules and script: `references/flow-pages.md`.
+
 ## Whose file
 - **Writing needs a yes for this file.** "Build it in Figma" with a link is a yes for that file. Without a link: a new file, and the question which team it belongs to when there are several.
 - An existing file: read `references/changing.md` first. What was not named stays as it is.
@@ -65,7 +67,7 @@ Look at the tools that are really there and sort them by `references/connection.
 | FGP-07 | In an existing file only named layers are changed; before and after are compared by reading |
 | FGP-08 | The way back exists before the first change and is told |
 | FGP-09 | Checks that were not run, and tests that were only thought through, are listed as such |
-| FGP-10 | A document stands on pages (1920 × 1080 or A4), never in one long frame; nothing is made smaller to fit |
+| FGP-10 | A document stands on pages (1920 × 1080 or A4), never in one long frame; nothing is made smaller to fit. Flows stand on one board for each use case |
 
 ## Weak and strong
 | Weak | Strong |
@@ -259,6 +261,82 @@ In Figma: menu File, "Export frames to PDF", for all frames of the page. The nam
 
 ---
 
+## File: `references/flow-pages.md`
+
+# The flows of a feature in Figma
+
+For "document the UX flow", "wireflow", "screen flow for the team", "flow for developers". A feature is told use case by use case: a short overview, then one board for each use case. It is never one long line of screens.
+
+## Rules
+| Code | Rule |
+|---|---|
+| FLW-01 | **One use case, one board.** A use case ends with a result the person came for. At most 6 phone screens (4 wide ones) on the main path. A result reached on the way is a use case of its own; steps that several use cases take (signing in, paying) are a shared part, drawn once and linked |
+| FLW-02 | **An overview comes first:** one page of 1920 × 1080 with the use cases by phase, their ID, status and size, each linked to its board. At most 12 use cases, 5 phases, 4 in a phase; more is more than one feature |
+| FLW-03 | Each board says beside the screens who does it, what starts it, what is needed before and when it is done. Its name is a verb with its object |
+| FLW-04 | The main path runs in one row from left to right. Other ways (A1, A2) and errors (E1, E2) stand in **one** row below, under the step they leave. From 4 screens on a branch becomes a use case and is linked |
+| FLW-05 | Every branch says where it goes: back to a step, on to another use case, or the end. A use case with a request to a service has at least one error; if nothing can go wrong, it is said why |
+| FLW-06 | An arrow begins at **the control that is used**, which is outlined, and carries the action in 6 words or fewer. What the system does alone is dashed and begins at no control. The condition of a branch: 14 words at most |
+| FLW-07 | What developers need and no arrow shows (states, limits, what is kept) stands in a table next to the board. On the board itself 5 notes at most |
+
+## What each reader opens
+| Reader | Opens | Finds |
+|---|---|---|
+| Who decides | `00 Overview` | which use cases there are, how far each is, what belongs together |
+| Design team | the board of a use case | real screens in order, the control, the branches |
+| Developers and testers | the board and `States and rules` beside it | every state with its condition, what it shows, what follows |
+
+Asked for one reader only: make that part, name the others in one line.
+
+## The page
+- **One Figma page for each feature,** one section for each use case, named `UC-01 Book a room`. A section can be linked to and marked as ready for development by itself, so a use case can be handed over while others are still a draft. A person sets that mark, not the assistant. For many features: a file for each area of the product.
+- **Horizontal** for screens side by side. A diagram of boxes and decisions without screens stays upright: `xnm-interaction-flow-design`.
+- **Board:** text column 720 wide, then columns of 390 for phones with 220 between them, 710 with 200 for wide screens. Space for the label of an arrow is planned, not found later. Boards have one height; the width follows the columns.
+- **Letters** 32 or larger on a board, 20 or larger on overview and table. Boards are for reading in Figma or on a large print; in a meeting show the overview, then one use case at a time.
+- **Colour means one thing:** blue what the person does, dark dashed what the system does, dark solid another way, red dashed what goes wrong. The line and the letter A or E say the same without colour. A key stands on every board.
+- **No arrow back across the page.** "Back to step 2" stands under the last screen of the branch.
+- **Screens stand once** as components or as the frames of the design; boards show copies. On a wide screen where only a part changes, showing that part beside the whole is enough.
+
+## Several displays or devices at once
+A phone and a door display, a till and a card reader, a watch and a phone: give the use case `lanes` (one for each display, one with `"words": true` for sound or voice) and `moments` as columns, at most 4. Read downwards it says what everything shows at the same moment; read across, what changes. Branches are then cards in words: what every display does.
+
+## Making it
+1. Read the use cases, or write them first (`xnm-use-case-writer`); a flow without its use cases is asked for in one line, or proposed and marked as a proposal.
+2. Take the screens there are. No screens yet: sketches from the parts below, marked as sketches on the board. Nothing invented is shown as the product.
+3. Write the file and check it. Every finding is solved in the content, by dividing, never by smaller letters.
+```
+python scripts/flows.py example flows.json
+python scripts/flows.py check flows.json
+python scripts/flows.py build flows.json --out parts/
+```
+4. Run `parts/1.js`, `2.js` … in order with the tool that runs code in the file. They write into a page of their own named after the feature and stop if it has content already. The answer names every board with its ID; `over` lists what does not fit, `missing` the controls that were not found by name. Both must be empty.
+5. Look at a picture of every board: does each arrow leave the right control, is any label on a screen, is a branch without a way on? Then follow the links of the overview.
+
+**Arrows are drawn lines.** A design file has no connectors for tools that write by code. If a screen is moved or changed, the arrows do not follow: change the file, build again on a new page, and take the old one out after a yes. In an existing flow page change only what was named.
+
+**Without a connection that writes:** hand over the checked file, the parts and the rules above; say that nothing is in Figma yet.
+
+## The file
+`example` writes a full one. In short:
+
+| Field | Holds |
+|---|---|
+| `name`, `title`, `goal`, `version`, `date`, `remark` | page name, headline and foot of every board. Say in `remark` if it is a proposal or invented |
+| `device` | `w`, `h` of the screens. Wider than high: wide columns |
+| `words`, `colors`, `font` | other language for the fixed words (`WORDS` in the script), the team's colours, its font |
+| `screens` | key: `name` and either `node` (ID of a frame or component in this file) or `ui` (a sketch); `w`, `h`, `zoom`, `dark`, `mid` where they differ |
+| `cases` | `id`, `name`, `phase` or `shared`, `status`, `goal`, `actor`, `trigger`, `before`, `result`, `notes`, `leads` |
+| `main`, and `screens` of a branch | steps: `screen`, `tap` (**name of the layer** of the control), `does`; `system: true` when nobody taps |
+| `branches` | `id`, `kind` (`alt`, `error`), `from` (step), `tap`, `when`, `screens`, `to` (step, use case or `end`), `then` for other words |
+| `states` | rows of four: screen, when, what it shows, what follows |
+| `lanes`, `moments` | in place of `main`, for several displays; branches then have `shows` in words |
+
+Parts of a sketch (`k`): `bar`, `head`, `text`, `value`, `field`, `button` (`kind`: main, second, off, busy, bad, link), `rows`, `chips`, `pic`, `done`, `note` (`tone`: good, bad), `side`, `push`, `sheet`. In a sketch `tap` is the text of the part.
+
+## Sources
+Arrows that start at the hotspot, and showing only the changed part on large screens: [NN/g, Wireflows](https://www.nngroup.com/articles/wireflows/), which also says that they suit screens that change, less a site of many static pages. A main path of 3 to 9 steps, and taking complex parts out into use cases of their own: [A. Cockburn, Writing Effective Use Cases, draft](https://kurzy.kpi.fei.tuke.sk/zsi/resources/CockburnBookDraft.pdf). Working in parts that are each of value: [I. Jacobson and others, Use-Case 2.0](https://queue.acm.org/detail.cfm?id=2912151). Sections and their status: [Figma, sections](https://help.figma.com/hc/en-us/articles/9771500257687-Organize-your-canvas-with-sections) and [Dev Mode statuses](https://help.figma.com/hc/en-us/articles/26781702258583-Dev-Mode-statuses-and-notifications). The other numbers here (columns, letters, words, 6 screens, 12 use cases) are our own judgement.
+
+---
+
 ## File: `references/production-ready.md`
 
 # Is this file ready for others?
@@ -338,6 +416,39 @@ A person builds from it in this order: variables, styles, components, screens, l
 If only reading is possible, read first and give the difference to what is there, not a whole new design.
 
 Later, when writing is possible, the same files are the plan. Until then no sentence says "synchronised", "imported" or "updated".
+
+---
+
+## File: `scripts/example-flows.json`
+
+```json
+{"name": "Study rooms", "title": "Study rooms: one short flow for each use case", "goal": "Readers of a library find a free room, keep it, and get in without asking at the desk.", "version": "Version 0.1", "date": "2026-12-30", "remark": "Invented example", "device": {"w": 390, "h": 844},
+  "screens": {
+  "find": {"name": "Find a room", "ui": [{"k": "head", "t": "Study rooms"}, {"k": "field", "t": "Day", "v": "Thursday 14 January"}, {"k": "chips", "items": ["2 people", "4 people", "8 people"], "on": 1, "off": []}, {"k": "rows", "pic": "pin", "items": [["Room Oak", "Floor 2, screen", "Free"], ["Room Elm", "Floor 3, whiteboard", "Free"]]}]},
+  "none": {"name": "No room left", "ui": [{"k": "head", "t": "Study rooms"}, {"k": "chips", "items": ["2 people", "4 people", "8 people"], "on": 2, "off": []}, {"k": "note", "t": "No room for 8 people on this day."}, {"k": "rows", "pic": "pin", "items": [["Friday 15 January", "3 rooms free", "Show"], ["Two rooms side by side", "4 people each", "Show"]]}]},
+  "time": {"name": "Choose a time", "ui": [{"k": "bar", "t": "Room Oak", "back": "Back"}, {"k": "pic", "t": "Photo of the room"}, {"k": "text", "t": "Floor 2, 4 seats, screen"}, {"k": "chips", "items": ["09:00", "10:00", "10:30", "11:00", "13:00"], "on": 2, "off": [0]}, {"k": "push"}, {"k": "button", "t": "Book 10:30"}]},
+  "done": {"name": "Room booked", "mid": true, "ui": [{"k": "done"}, {"k": "head", "t": "Room Oak is yours"}, {"k": "text", "t": "Thursday 14 January, 10:30 to 11:30. The door opens 10 minutes before."}, {"k": "button", "t": "See my bookings", "kind": "second"}]},
+  "gone": {"name": "Time just taken", "ui": [{"k": "bar", "t": "Room Oak", "back": "Back"}, {"k": "note", "t": "10:30 was just taken. Nothing is booked yet.", "tone": "bad"}, {"k": "text", "t": "Next free times"}, {"k": "chips", "items": ["11:00", "13:00", "13:30"], "on": 0, "off": []}, {"k": "push"}, {"k": "button", "t": "Book 11:00"}]},
+  "unsure": {"name": "No answer yet", "mid": true, "ui": [{"k": "done", "tone": "bad"}, {"k": "head", "t": "We got no answer"}, {"k": "text", "t": "The room may be booked. Look at your bookings before you try again."}, {"k": "button", "t": "Look at my bookings"}]},
+  "mine": {"name": "My bookings", "ui": [{"k": "head", "t": "My bookings"}, {"k": "rows", "pic": "pin", "items": [["Room Oak", "14 January, 10:30", "Open"], ["Room Elm", "18 January, 09:00", "Open"]]}]},
+  "one": {"name": "One booking", "ui": [{"k": "bar", "t": "Room Oak", "back": "Back"}, {"k": "pic", "t": "Photo of the room"}, {"k": "rows", "pic": "pin", "items": [["10:30 to 11:30", "Thursday 14 January"]]}, {"k": "push"}, {"k": "button", "t": "Cancel the booking", "kind": "link"}]},
+  "sure": {"name": "Cancel it?", "ui": [{"k": "bar", "t": "Room Oak", "back": "Back"}, {"k": "pic", "t": "Photo of the room"}, {"k": "rows", "pic": "pin", "items": [["10:30 to 11:30", "Thursday 14 January"]]}, {"k": "sheet", "t": "Question", "items": [{"k": "head", "t": "Cancel 10:30?", "size": 22}, {"k": "text", "t": "The time is free for others at once. This cannot be undone."}, {"k": "button", "t": "Cancel it", "kind": "bad"}, {"k": "button", "t": "Keep it", "kind": "second"}]}]},
+  "off": {"name": "Cancelled", "ui": [{"k": "head", "t": "My bookings"}, {"k": "note", "t": "Room Oak on 14 January is cancelled.", "tone": "good"}, {"k": "rows", "pic": "pin", "items": [["Room Elm", "18 January, 09:00", "Open"]]}]},
+  "stay": {"name": "Not cancelled", "ui": [{"k": "bar", "t": "Room Oak", "back": "Back"}, {"k": "note", "t": "Not cancelled: no connection. Your booking still holds.", "tone": "bad"}, {"k": "rows", "pic": "pin", "items": [["10:30 to 11:30", "Thursday 14 January"]]}, {"k": "push"}, {"k": "button", "t": "Try again"}]},
+  "sign": {"name": "Sign in", "ui": [{"k": "head", "t": "Sign in"}, {"k": "text", "t": "Your chosen time is kept for 5 minutes."}, {"k": "field", "t": "Email", "v": "lan@example.com"}, {"k": "push"}, {"k": "button", "t": "Send the code"}]},
+  "code": {"name": "Enter the code", "ui": [{"k": "bar", "t": "Enter the code", "back": "Back"}, {"k": "field", "t": "Code from the email", "v": "482 913"}, {"k": "button", "t": "Confirm"}]},
+  "wrong": {"name": "Wrong code", "ui": [{"k": "bar", "t": "Enter the code", "back": "Back"}, {"k": "field", "t": "Code from the email", "v": "482 918", "err": "This code is not right. 2 tries left."}, {"k": "button", "t": "Confirm"}]},
+  "p1": {"name": "Phone, at the door", "h": 480, "ui": [{"k": "head", "t": "Room Oak is ready"}, {"k": "text", "t": "You are at the door, floor 2."}, {"k": "push"}, {"k": "button", "t": "Open the door"}]},
+  "p2": {"name": "Phone, opening", "h": 480, "ui": [{"k": "head", "t": "Opening the door"}, {"k": "text", "t": "Asked, no answer yet."}, {"k": "push"}, {"k": "button", "t": "Asking the door", "kind": "busy"}]},
+  "p3": {"name": "Phone, open", "h": 480, "ui": [{"k": "done"}, {"k": "head", "t": "The door is open"}, {"k": "text", "t": "The room is yours until 11:30."}]},
+  "d1": {"name": "Door, reserved", "w": 1280, "h": 720, "zoom": 2, "dark": true, "mid": true, "ui": [{"k": "text", "t": "Room Oak"}, {"k": "value", "t": "10:30", "u": "reserved"}, {"k": "note", "t": "Open with the phone"}]},
+  "d2": {"name": "Door, opening", "w": 1280, "h": 720, "zoom": 2, "dark": true, "mid": true, "ui": [{"k": "text", "t": "Room Oak"}, {"k": "value", "t": "Opening", "u": ""}, {"k": "note", "t": "Please wait"}]},
+  "d3": {"name": "Door, in use", "w": 1280, "h": 720, "zoom": 2, "dark": true, "mid": true, "ui": [{"k": "text", "t": "Room Oak"}, {"k": "value", "t": "In use", "u": "until 11:30"}, {"k": "note", "t": "Opened at 10:28", "tone": "good"}]}},
+  "cases": [{"id": "UC-01", "name": "Book a room", "phase": "Before", "status": "Draft", "goal": "A fitting room is kept in less than a minute.", "actor": "Reader with a library card", "trigger": "Opens Study rooms, or a link in an invitation", "before": "Nothing: free rooms are shown without signing in", "result": "The service confirmed the booking and it stands in My bookings", "notes": ["Signing in (S-01) is asked at Book only, then it goes on at step 2.", "Two taps on Book make one booking.", "Back from step 2 keeps day and number of people."], "leads": ["UC-02", "UC-03"], "main": [{"screen": "find", "tap": "Room Oak", "does": "chooses a room"}, {"screen": "time", "tap": "Book 10:30", "does": "books the time"}, {"screen": "done"}], "branches": [{"id": "A1", "kind": "alt", "from": 1, "when": "No room is large enough", "screens": [{"screen": "none"}], "to": "1"}, {"id": "E1", "kind": "error", "from": 2, "when": "Someone else took this time", "screens": [{"screen": "gone"}], "to": "2"}, {"id": "E2", "kind": "error", "from": 2, "when": "No answer after Book", "screens": [{"screen": "unsure", "tap": "Look at my bookings", "does": "looks at bookings"}, {"screen": "mine"}], "to": "end"}], "states": [["Find a room", "Still loading", "Day and people can be changed, rows as grey shapes", "Rows appear in place"], ["Find a room", "No connection", "The last list with its time, and Try again", "Same place after loading"], ["Choose a time", "Time in the past", "Struck through, cannot be chosen", "Stays"], ["Choose a time", "Not signed in", "Book is there as usual", "S-01, then back to step 2"], ["Room booked", "Email not sent yet", "The booking, and that the email follows", "My bookings"]]},
+  {"id": "UC-02", "name": "Cancel a booking", "phase": "Before", "status": "Draft", "goal": "A room nobody needs is free for others.", "actor": "Reader who booked", "trigger": "Opens a booking in My bookings", "before": "The booking has not begun", "result": "The time is free again and the booking is gone from the list", "notes": ["It cannot be undone, so it is asked once, with the consequence."], "main": [{"screen": "one", "tap": "Cancel the booking", "does": "asks to cancel"}, {"screen": "sure", "tap": "Cancel it", "does": "confirms"}, {"screen": "off"}], "branches": [{"id": "E1", "kind": "error", "from": 2, "when": "No connection", "screens": [{"screen": "stay"}], "to": "2"}]},
+  {"id": "UC-03", "name": "Get in at the door", "phase": "On the day", "status": "Draft", "goal": "The door opens, and phone and door display say the same.", "actor": "Reader who booked", "trigger": "Is at the door up to 10 minutes before", "before": "A confirmed booking", "result": "The door is open and its display says In use", "notes": ["The phone says open only after the lock has confirmed it."], "lanes": [{"name": "Phone", "w": 390, "h": 480}, {"name": "Door display", "w": 1280, "h": 720}, {"name": "Sound", "words": true}], "moments": [{"name": "At the door", "event": "The phone knows the booking", "lane": "Phone", "tap": "Open the door", "shows": {"Phone": "p1", "Door display": "d1"}}, {"name": "Opening", "event": "The reader taps Open the door", "shows": {"Phone": "p2", "Door display": "d2"}}, {"name": "Inside", "event": "The lock confirms", "shows": {"Phone": "p3", "Door display": "d3", "Sound": "One short tone from the lock"}}], "branches": [{"id": "A1", "kind": "alt", "when": "Nobody comes for 15 minutes", "shows": "The room is free for others, the phone says so.", "to": "UC-01"}, {"id": "E1", "kind": "error", "when": "The lock does not answer", "shows": "Both displays say it is still closed. The phone shows a code for the keypad.", "to": "1"}]},
+  {"id": "S-01", "name": "Sign in with a code", "shared": true, "status": "Draft", "goal": "One way to sign in for every use case that needs an account.", "actor": "Reader who is not signed in", "trigger": "A step needs an account", "result": "Back at the same step, with everything entered", "main": [{"screen": "sign", "tap": "Send the code", "does": "asks for a code"}, {"screen": "code"}], "branches": [{"id": "E1", "kind": "error", "from": 2, "tap": "Confirm", "when": "Wrong code", "screens": [{"screen": "wrong"}], "to": "2"}]}]}
+```
 
 ---
 
@@ -811,6 +922,115 @@ for (const f of frames) {
   out.push({id: f.id, name: f.name, size: Math.round(f.width) + ' x ' + Math.round(f.height), words, smallest: least && least.size, findings: say});
 }
 return {pages: out.length, good: out.filter(x => x.findings && !x.findings.length).length, look_at: out.filter(x => !x.findings || x.findings.length)};
+
+---
+
+## File: `scripts/figma_flows.js`
+
+// Builds the flows of a feature in a Figma design file: one board for each use case, screens side by side, arrows from the control that is used, one overview. Real layers, colour variables, text styles, screens as components.
+// Made ready by flows.py, which puts the content in place of DECK and the job in place of JOB. Needs a tool that runs code in the file and may write. Writes only into a page of its own.
+const D = /*DECK*/null, JOB = /*JOB*/null, W = D.words, G = D.grid;
+const HEX = Object.assign({ink: '#16202B', paper: '#FFFFFF', ground: '#F3F5F8', soft: '#55636F', line: '#CBD3DB', action: '#1D4ED8', tint: '#E8EFFD', bad: '#B91C1C', badtint: '#FDECEC', good: '#1F7A54', goodtint: '#E6F4EC', note: '#FFF7E0', dark: '#10161D', darkcard: '#1E2833', darkline: '#6B7A8A', darksoft: '#B4C0CC', ui: '#0F5C4D', uitint: '#E3F1EE', onui: '#FFFFFF', darkui: '#7FD6C2'}, D.colors || {});
+const FAM = D.font || 'Inter', have = (await figma.listAvailableFontsAsync()).filter(f => f.fontName.family === FAM).map(f => f.fontName.style);
+const pick = (...s) => s.find(x => have.includes(x)), R = pick('Regular', 'Book', 'Roman'), B = pick('Semi Bold', 'SemiBold', 'Bold', 'Medium');
+if (!R || !B) throw new Error('The font ' + FAM + ' is not here in regular and bold. Name another in "font".');
+await figma.loadFontAsync({family: FAM, style: R}); await figma.loadFontAsync({family: FAM, style: B});
+const ROLE = {title: [72, 1], lead: [44, 0], name: [36, 1], body: [36, 0], strong: [36, 1], label: [32, 0], mark: [32, 1], ptitle: [52, 1], phead: [28, 1], pbody: [24, 0], pstrong: [24, 1], pnote: [20, 0]};
+let page = figma.root.children.find(p => p.name === D.name);
+if (JOB.first) { if (page) { await figma.setCurrentPageAsync(page); if (page.children.length) throw new Error('A page "' + D.name + '" with content is there already. Take another name, nothing was changed.'); } else { page = figma.createPage(); page.name = D.name; } }
+if (!page) throw new Error('Run the first part first.');
+await figma.setCurrentPageAsync(page);
+const cols = await figma.variables.getLocalVariableCollectionsAsync(); let col = cols.find(c => c.name === 'Flows: ' + D.name); const V = {};
+if (!col) { col = figma.variables.createVariableCollection('Flows: ' + D.name); for (const k in HEX) { const v = figma.variables.createVariable(k, col, 'COLOR'); v.scopes = ['ALL_FILLS', 'STROKE_COLOR']; v.setValueForMode(col.modes[0].modeId, figma.util.rgb(HEX[k])); V[k] = v; } }
+else for (const id of col.variableIds) { const v = await figma.variables.getVariableByIdAsync(id); V[v.name] = v; }
+const C = k => figma.variables.setBoundVariableForPaint({type: 'SOLID', color: figma.util.rgb(HEX[k])}, 'color', V[k]);
+const styles = await figma.getLocalTextStylesAsync(), ST = {}, late = [], over = [], missing = [];
+for (const k in ROLE) { const n = 'Flows ' + D.name + '/' + k; let s = styles.find(x => x.name === n); if (!s) { s = figma.createTextStyle(); s.name = n; s.fontName = {family: FAM, style: ROLE[k][1] ? B : R}; s.fontSize = ROLE[k][0]; s.lineHeight = {unit: 'PERCENT', value: ROLE[k][0] > 40 ? 115 : 130}; } ST[k] = s; }
+// helpers: T text of the board, U text inside a drawn screen, A automatic layout
+const put = (n, p, x, y) => { p.appendChild(n); if (x !== undefined) { n.x = x; n.y = y; } return n; };
+function fit(t, p, o) { if (o.w) { t.textAutoResize = 'HEIGHT'; t.resize(o.w, t.height); } else if (p.layoutMode && p.layoutMode !== 'NONE' && !o.hug) { t.textAutoResize = 'HEIGHT'; t.layoutSizingHorizontal = 'FILL'; } if (o.a) t.textAlignHorizontal = o.a; return t; }
+function T(p, s, role, o = {}) { const t = figma.createText(); t.fontName = ST[role].fontName; t.fontSize = ST[role].fontSize; t.lineHeight = ST[role].lineHeight; t.characters = String(s); t.fills = [C(o.c || 'ink')]; t.name = o.n || String(s).slice(0, 40); put(t, p, o.x, o.y); late.push([t, ST[role].id]); return fit(t, p, o); }
+function U(p, s, size, bold, c, o = {}) { const t = figma.createText(); t.fontName = {family: FAM, style: bold ? B : R}; t.fontSize = size; t.lineHeight = {unit: 'PERCENT', value: size > 30 ? 112 : 135}; t.characters = String(s); t.fills = [C(c)]; t.name = o.n || String(s).slice(0, 40); put(t, p); return fit(t, p, o); }
+function A(p, dir, o = {}) { const f = figma.createAutoLayout(dir === 'H' ? 'HORIZONTAL' : 'VERTICAL'); f.name = o.n || 'Group'; f.itemSpacing = o.g ?? 16; const q = o.p ?? 0; f.paddingLeft = f.paddingRight = o.px ?? q; f.paddingTop = f.paddingBottom = o.py ?? q; f.fills = o.f ? [C(o.f)] : []; if (o.s) { f.strokes = [C(o.s)]; f.strokeWeight = o.sw || 2; if (o.d) f.dashPattern = [10, 8]; } f.cornerRadius = o.r || 0;
+  put(f, p, o.x, o.y); if (o.w) { f.resize(o.w, Math.max(f.height, 1)); f.layoutSizingHorizontal = 'FIXED'; f.layoutSizingVertical = 'HUG'; } if (o.h) { f.resize(f.width, o.h); f.layoutSizingVertical = 'FIXED'; }
+  if (o.grow) f.layoutSizingHorizontal = 'FILL'; if (o.tall) f.layoutSizingVertical = 'FILL'; if (o.mid) f.counterAxisAlignItems = 'CENTER'; if (o.main) f.primaryAxisAlignItems = o.main; return f; }
+function svg(p, body, w, h, c, n, x, y, sw = 4) { const f = figma.createNodeFromSvg('<svg xmlns="http://www.w3.org/2000/svg" width="' + w + '" height="' + h + '" viewBox="0 0 ' + w + ' ' + h + '" fill="none" stroke="#000" stroke-width="' + sw + '" stroke-linecap="round" stroke-linejoin="round">' + body + '</svg>'); f.name = n; f.fills = []; f.clipsContent = false;
+  for (const v of f.findAll(q => 'strokes' in q && q.type !== 'FRAME' && q.type !== 'GROUP')) { if (v.strokes.length) v.strokes = [C(c)]; if (Array.isArray(v.fills) && v.fills.length) v.fills = [C(c)]; } return put(f, p, x, y); }
+// an arrow through points, with rounded corners and a solid head; o.dot: it begins with a dot on the control
+function Arrow(p, pts, c, n, o = {}) { const pad = 24, x0 = Math.min(...pts.map(q => q[0])) - pad, y0 = Math.min(...pts.map(q => q[1])) - pad, w = Math.max(...pts.map(q => q[0])) - x0 + pad, h = Math.max(...pts.map(q => q[1])) - y0 + pad, P = pts.map(q => [q[0] - x0, q[1] - y0]);
+  const e = P[P.length - 1], b = P[P.length - 2], L = Math.hypot(e[0] - b[0], e[1] - b[1]) || 1, ux = (e[0] - b[0]) / L, uy = (e[1] - b[1]) / L; let d = 'M' + P[0].join(' ');
+  for (let i = 1; i < P.length - 1; i++) { const a = P[i - 1], m = P[i], z = P[i + 1], l1 = Math.hypot(m[0] - a[0], m[1] - a[1]) || 1, l2 = Math.hypot(z[0] - m[0], z[1] - m[1]) || 1, r = Math.min(18, l1 / 2, l2 / 2); d += 'L' + (m[0] - (m[0] - a[0]) / l1 * r) + ' ' + (m[1] - (m[1] - a[1]) / l1 * r) + 'Q' + m.join(' ') + ' ' + (m[0] + (z[0] - m[0]) / l2 * r) + ' ' + (m[1] + (z[1] - m[1]) / l2 * r); }
+  d += 'L' + (e[0] - ux * 16) + ' ' + (e[1] - uy * 16);
+  const head = 'M' + e.join(' ') + 'L' + (e[0] - ux * 22 - uy * 12) + ' ' + (e[1] - uy * 22 + ux * 12) + 'L' + (e[0] - ux * 22 + uy * 12) + ' ' + (e[1] - uy * 22 - ux * 12) + 'Z';
+  return svg(p, '<path d="' + d + '"' + (o.dash ? ' stroke-dasharray="14 12"' : '') + '/><path d="' + head + '" fill="#000"/>' + (o.dot ? '<circle cx="' + P[0][0] + '" cy="' + P[0][1] + '" r="7" fill="#000"/>' : ''), w, h, c, n, x0, y0); }
+// a drawn screen: parts below each other. The words of a part are the name of its layer, so an arrow can begin there.
+const ICON = {back: '<path d="M15 5l-7 7 7 7"/>', next: '<path d="M9 5l7 7-7 7"/>', yes: '<path d="M4 13l5 5L20 6"/>', stop: '<circle cx="12" cy="12" r="9"/><path d="M12 7v6M12 16.5v.2"/>', pin: '<path d="M12 21c7-8 7-11 7-12a7 7 0 0 0-14 0c0 1 0 4 7 12z"/><circle cx="12" cy="9" r="2.5"/>', left: '<path d="M20 20v-7a4 4 0 0 0-4-4H5M10 4L5 9l5 5"/>', bolt: '<path d="M13 2L5 14h6l-1 8 8-12h-6z"/>', wait: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l4 2"/>'};
+const icon = (p, k, s, c) => { const f = svg(p, ICON[k] || ICON.next, 24, 24, c, 'Icon ' + k, undefined, undefined, 2); if (s !== 24) f.rescale(s / 24); return f; };
+function parts(f, list, dark) { const K = dark ? {t: 'paper', s: 'darksoft', l: 'darkline', c: 'darkcard', u: 'darkui', on: 'dark', ut: 'darkcard'} : {t: 'ink', s: 'soft', l: 'line', c: 'ground', u: 'ui', on: 'onui', ut: 'uitint'};
+  for (const p of list) { const k = p.k;
+    if (k === 'bar') { const r = A(f, 'H', {n: 'Top bar', g: 12, mid: 1, grow: 1}); if (p.back) { const b = A(r, 'H', {n: p.back}); icon(b, 'back', 24, K.t); } U(r, p.t, 20, 1, K.t); if (p.right) U(r, p.right, 15, 1, K.u, {hug: 1}); }
+    else if (k === 'head') U(f, p.t, p.size || 28, 1, K.t);
+    else if (k === 'text') U(f, p.t, 16, 0, K.s);
+    else if (k === 'value') { const r = A(f, 'H', {n: p.t, g: 10, grow: 1, main: p.a === 'CENTER' ? 'CENTER' : 'MIN'}); r.counterAxisAlignItems = 'BASELINE'; U(r, p.t, p.size || 64, 1, K.t, {hug: 1}); if (p.u) U(r, p.u, 24, 0, K.s, {hug: 1}); }
+    else if (k === 'field') { const g = A(f, 'V', {n: p.t, g: 6, grow: 1}); U(g, p.t, 14, 1, K.t); const b = A(g, 'H', {n: 'Entry', px: 16, py: 13, r: 12, s: p.err ? 'bad' : K.l, sw: p.err ? 2 : 1, grow: 1}); U(b, p.v || ' ', 16, 0, p.v ? K.t : K.s); if (p.err) U(g, p.err, 14, 1, 'bad'); }
+    else if (k === 'button') { const kind = p.kind || 'main', b = A(f, 'H', {n: p.t, px: 20, py: 15, r: 14, g: 10, main: 'CENTER', mid: 1, grow: 1, f: kind === 'main' || kind === 'busy' ? K.u : kind === 'off' ? K.c : kind === 'bad' ? 'bad' : null, s: kind === 'second' ? K.u : null, sw: 1.5}); if (kind === 'busy') icon(b, 'wait', 20, K.on); U(b, p.t, 17, 1, kind === 'second' || kind === 'link' ? K.u : kind === 'off' ? K.s : kind === 'bad' ? 'paper' : K.on, {hug: 1}); }
+    else if (k === 'rows') for (const x of p.items) { const r = A(f, 'H', {n: x[0], g: 14, p: 14, r: 14, mid: 1, grow: 1, s: K.l, sw: 1, f: dark ? K.c : 'paper'}); if (p.pic) { const q = A(r, 'H', {n: 'Picture', w: 52, h: 52, r: 10, f: K.ut, main: 'CENTER', mid: 1}); icon(q, p.pic, 24, K.u); } const v = A(r, 'V', {n: 'Words', g: 2, grow: 1}); U(v, x[0], 17, 1, K.t); if (x[1]) U(v, x[1], 14, 0, K.s); if (x[2]) U(r, x[2], 15, 1, K.u, {hug: 1}); }
+    else if (k === 'chips') { const r = A(f, 'H', {n: 'Choices', g: 10, grow: 1}); r.layoutWrap = 'WRAP'; r.counterAxisSpacing = 10; p.items.forEach((x, i) => { const on = p.on === i, off = (p.off || []).includes(i), b = A(r, 'H', {n: x, px: 16, py: 10, r: 12, f: on ? K.u : off ? K.c : null, s: on || off ? null : K.l, sw: 1}); const t = U(b, x, 15, 1, on ? K.on : off ? K.s : K.t, {hug: 1}); if (off) t.textDecoration = 'STRIKETHROUGH'; }); }
+    else if (k === 'pic') { const q = A(f, 'H', {n: p.t || 'Picture', h: p.h || 160, r: 16, f: K.ut, main: 'CENTER', mid: 1, grow: 1}); icon(q, p.icon || 'pin', 48, K.u); }
+    else if (k === 'done') { const q = A(f, 'H', {n: 'Sign', w: 72, h: 72, r: 36, f: p.tone === 'bad' ? 'badtint' : 'goodtint', main: 'CENTER', mid: 1}); icon(q, p.tone === 'bad' ? 'stop' : 'yes', 40, p.tone === 'bad' ? 'bad' : 'good'); }
+    else if (k === 'note') { const c = {bad: ['badtint', 'bad', 'stop'], good: ['goodtint', 'good', 'yes']}[p.tone] || [dark ? 'darkcard' : 'note', dark ? 'paper' : 'ink', 'wait']; const r = A(f, 'H', {n: p.t.slice(0, 40), g: 10, p: 14, r: 14, f: c[0], grow: 1}); icon(r, c[2], 22, c[1]); U(r, p.t, 15, 1, c[1]); }
+    else if (k === 'side') { const r = A(f, 'H', {n: 'Side by side', g: p.g || 32, grow: 1, tall: p.tall}); p.items.forEach(x => { const v = A(r, 'V', {n: 'Part', g: 14, grow: 1}); parts(v, x, dark); }); }
+    else if (k === 'push') { const s = A(f, 'V', {n: 'Room'}); s.layoutSizingHorizontal = 'FILL'; s.layoutSizingVertical = 'FILL'; }
+    else if (k === 'sheet') { const v = figma.createRectangle(); v.name = 'Dimmed'; f.appendChild(v); v.layoutPositioning = 'ABSOLUTE'; v.resize(f.width, f.height); v.x = v.y = 0; v.fills = [C('ink')]; v.opacity = .5; const b = A(f, 'V', {n: p.t || 'Sheet', g: 14, p: 24, f: dark ? 'darkcard' : 'paper'}); b.layoutPositioning = 'ABSOLUTE'; b.resize(f.width, 100); b.layoutSizingHorizontal = 'FIXED'; b.layoutSizingVertical = 'HUG'; b.topLeftRadius = b.topRightRadius = 24; parts(b, p.items, dark); b.x = 0; b.y = f.height - b.height; b.constraints = {horizontal: 'STRETCH', vertical: 'MAX'}; }
+  } }
+const made = [], section = (n, x, y) => { const s = figma.createSection(); s.name = n; page.appendChild(s); s.x = x; s.y = y; return s; };
+const board = (p, n, w, h, x, y) => { const f = figma.createFrame(); f.name = n; f.resize(w, h); f.fills = [C('ground')]; put(f, p, x, y); f.exportSettings = [{format: 'PDF'}]; made.push([n, f.id]); return f; };
+const pill = (p, s, f, c, o = {}) => { const b = A(p, 'H', Object.assign({n: s, px: 20, py: 8, r: 40, f, mid: 1, g: 10}, o)); if (o.icon) icon(b, o.icon, o.is || 28, c); T(b, s, o.role || 'mark', {c, hug: 1}); return b; };
+const link = (b, id) => { for (const t of b.findAll(q => q.type === 'TEXT')) t.hyperlink = {type: 'NODE', value: id}; };
+const source = {}; const known = () => { for (const c of page.findAllWithCriteria({types: ['COMPONENT']})) if (c.name.startsWith('Screen ')) source[c.name.slice(7).split(' · ')[0]] = c; };
+async function screen(p, key, x, y, w) { const s = D.screens[key]; let n; if (s.node) { const q = await figma.getNodeByIdAsync(s.node); if (!q) throw new Error('No layer ' + s.node + ' for the screen "' + key + '"'); n = q.type === 'COMPONENT' ? q.createInstance() : q.clone(); } else n = source[key].createInstance(); put(n, p); n.rescale(w / n.width); n.x = x; n.y = y; n.name = 'Screen: ' + s.name; return n; }
+function spot(b, s, name, where) { const q = s.findAll(z => z.name === name && z.visible); if (!q.length) { missing.push(where + ': no layer "' + name + '" in ' + s.name); return null; } const r = q[0].absoluteBoundingBox, o = b.absoluteBoundingBox; return {x: r.x - o.x, y: r.y - o.y, w: r.width, h: r.height}; }
+const ring = (b, r, c, n) => { const q = figma.createRectangle(); q.resize(r.w + 12, r.h + 12); q.fills = []; q.strokes = [C(c)]; q.strokeWeight = 4; q.cornerRadius = 14; q.name = n; return put(q, b, r.x - 6, r.y - 6); };
+// the screens, once each, as components
+if (JOB.screens) { let s = page.children.find(n => n.type === 'SECTION' && n.name === W.screens); const i0 = JOB.screens[0]; if (!s) s = section(W.screens, 7400, 0); const names = Object.keys(D.screens).filter(k => !D.screens[k].node); let x = 120, y = 120, tall = 0;
+  names.forEach((k, i) => { const q = D.screens[k], w = q.w || D.device.w, h = q.h || D.device.h; if (x + w > 4120 && x > 120) { x = 120; y += tall + 120; tall = 0; }
+    if (i >= i0 && i < JOB.screens[1]) { const z = q.zoom || 1, c = figma.createComponent(); c.name = 'Screen ' + k + ' · ' + q.name; c.layoutMode = 'VERTICAL'; c.resize(w / z, h / z); c.primaryAxisSizingMode = c.counterAxisSizingMode = 'FIXED'; c.itemSpacing = q.gap ?? 16; c.paddingLeft = c.paddingRight = w > h ? 48 : 24; c.paddingTop = w > h ? 36 : 56; c.paddingBottom = w > h ? 36 : 32; c.cornerRadius = w > h ? 20 : 36; c.clipsContent = true; c.fills = [C(q.dark ? 'dark' : 'paper')]; c.strokes = [C(q.dark ? 'darkline' : 'line')]; c.strokeWeight = 2; if (q.mid) c.primaryAxisAlignItems = 'CENTER'; put(c, s, x, y); parts(c, q.ui, q.dark);
+      const low = Math.max(0, ...c.children.filter(v => v.layoutPositioning !== 'ABSOLUTE').map(v => v.y + v.height)) * z; if (low > h - 8) over.push('screen ' + k + ': its content is ' + Math.round(low - h + 8) + ' px too high'); for (const t of c.findAll(v => v.type === 'TEXT')) { const m = t.absoluteBoundingBox, o = t.parent.absoluteBoundingBox; if (m.x + m.width > o.x + o.width + 2) over.push('screen ' + k + ': "' + t.characters.slice(0, 40) + '" is cut at the right'); } if (z !== 1) c.rescale(z); made.push([c.name, c.id]); }
+    x += w + 80; tall = Math.max(tall, h); });
+  s.resizeWithoutConstraints(4240, y + tall + 120); }
+known();
+// each use case: its board and its table of states
+for (const [id, top0] of JOB.uses || []) { const u = D.cases.find(c => c.id === id), S = section(u.id + ' ' + u.name, 0, top0), lanes = u.lanes, H = u.height, b = board(S, u.id + ' ' + W.flow, u.width, H, 120, 120), X = 920;
+  const side = A(b, 'V', {n: W.about, x: 120, y: 120, w: 720, g: 36}); const top = A(side, 'H', {n: 'ID', g: 16, mid: 1}); pill(top, u.id, 'ink', 'paper'); pill(top, u.status, 'paper', 'ink', {s: 'line'}); T(side, u.name, 'title'); T(side, u.goal, 'lead', {c: 'soft'});
+  const facts = A(side, 'V', {n: W.facts, g: 28, p: 36, r: 24, f: 'paper', grow: 1}); for (const k of ['actor', 'trigger', 'before', 'result']) if (u[k]) { const g = A(facts, 'V', {n: W[k], g: 4, grow: 1}); T(g, W[k], 'mark', {c: 'soft'}); T(g, u[k], 'body'); }
+  if (u.notes) { const g = A(side, 'V', {n: W.notes, g: 20, p: 36, r: 24, f: 'note', grow: 1}); T(g, W.notes, 'mark'); u.notes.forEach((x, i) => { const r = A(g, 'H', {n: 'Note ' + (i + 1), g: 16, grow: 1}); T(r, (i + 1) + '.', 'label', {hug: 1}); T(r, x, 'label'); }); }
+  const key = A(b, 'V', {n: W.key, g: 14, x: 120, y: 0, w: 720}); const kr = (c, t, dash) => { const r = A(key, 'H', {n: t, g: 20, mid: 1, grow: 1}), h = figma.createFrame(); h.resize(96, 48); h.fills = []; h.name = 'Sample'; r.appendChild(h); Arrow(h, [[8, 24], [90, 24]], c, 'Arrow', {dash, dot: c === 'action'}); T(r, t, 'label', {c: 'soft'}); }; kr('action', W.k_action); if (u.uses.system) kr('ink', W.k_system, 1); if (u.uses.alt && !lanes) kr('ink', W.k_alt); if (u.uses.error && !lanes) kr('bad', W.k_error, 1); T(key, D.stamp, 'label', {c: 'soft'}); key.y = H - 100 - key.height; if (side.y + side.height > key.y - 40) over.push(u.id + ': the text on the left is ' + Math.round(side.y + side.height + 40 - key.y) + ' px too high');
+  const badge = (p, s, c, x, y) => pill(p, s, c, 'paper', {x, y, px: 18, py: 6});
+  if (!lanes) { const cw = G.cw, pitch = cw + G.gap, sh = G.sh, at = c => X + c * pitch, y1 = 208, y2 = y1 + sh + 308, seen = {};
+    const cap = async (k, c, y, tag, color) => { const h = A(b, 'H', {n: 'Caption ' + tag, g: 14, mid: 1, x: at(c), y: y - 80, w: cw + 60}); pill(h, tag, color, 'paper', {px: 18, py: 6}); T(h, D.screens[k].name, 'name'); if (h.height > 74) { h.y = y - 14 - h.height; } return screen(b, k, at(c), y, cw); };
+    const step = (s, m, c, y, color, dash, n) => { let sy = y + sh / 2, sx = at(c) + cw + 6, r = null, from = null; if (m.tap) { r = spot(b, s, m.tap, u.id + ' ' + n); if (r) { ring(b, r, color, 'Used: ' + m.tap); sy = r.y + r.h / 2; sx = r.x + r.w + 6; if (sx < at(c) + cw - 70) { sy = r.y + r.h + 20; from = [r.x + r.w / 2, r.y + r.h + 6]; } } } const sys = !m.tap; Arrow(b, from ? [from, [from[0], sy], [at(c + 1) - 8, sy]] : [[sx, sy], [at(c + 1) - 8, sy]], sys ? 'ink' : color, 'Arrow ' + n, {dash: sys || dash, dot: !sys}); const t = T(b, m.does, 'label', {x: at(c) + cw + 16, y: 0, w: G.gap - 34, c: sys ? 'ink' : color}); t.y = sy - 18 - t.height; if (t.y < y) t.y = sy + 18; };
+    for (let i = 0; i < u.main.length; i++) { const m = u.main[i]; seen[i] = await cap(m.screen, i, y1, String(i + 1), 'action'); if (i < u.main.length - 1) step(seen[i], m, i, y1, 'action', 0, (i + 1) + ' to ' + (i + 2)); }
+    for (const e of u.branches) { const err = e.kind === 'error', color = err ? 'bad' : 'ink', o = seen[e.from - 1], ox = at(e.from - 1) + 40 + e.k * 40, tx = at(e.col) + 40, y0 = y1 + sh, ty = y0 + 26 + e.track * 22; if (e.tap) { const r = spot(b, o, e.tap, u.id + ' ' + e.id); if (r) { ring(b, r, color, 'Used: ' + e.tap); const g = badge(b, e.id, color, 0, 0); g.x = r.x + r.w + 2; g.y = r.y + r.h / 2 - g.height / 2; } }
+      Arrow(b, Math.abs(ox - tx) < 1 ? [[ox, y0 + 4], [ox, y2 - 96]] : [[ox, y0 + 4], [ox, ty], [tx, ty], [tx, y2 - 96]], color, 'Branch ' + e.id, {dash: err}); T(b, e.when, 'label', {c: color, x: tx + 22, y: y0 + 84, w: cw + G.gap - 80});
+      for (let i = 0; i < e.screens.length; i++) { const m = e.screens[i], s = await cap(m.screen, e.col + i, y2, e.id + (e.screens.length > 1 ? '.' + (i + 1) : ''), color); if (i < e.screens.length - 1) step(s, m, e.col + i, y2, color, err, e.id + '.' + (i + 1)); }
+      const t = A(b, 'H', {n: 'Then: ' + e.then, px: 20, py: 10, r: 14, g: 12, mid: 1, f: 'paper', s: color, x: at(e.col + e.screens.length - 1), y: y2 + sh + 22, w: cw}); icon(t, e.to === 'end' ? 'yes' : +e.to <= e.from ? 'left' : 'next', 28, color); T(t, e.then, 'mark', {c: color}); if (y2 + sh + 22 + t.height > H - 20) over.push(u.id + ' ' + e.id + ': the line under the screen is too long'); } }
+  else { const n = u.moments.length, gap = 120, cw = (3440 - gap * (n - 1)) / n, at = i => X + i * (cw + gap); let y = 120, tall = 0; const heads = u.moments.map((m, i) => { const h = A(b, 'V', {n: 'Moment ' + (i + 1), g: 10, x: at(i), y, w: cw}); const r = A(h, 'H', {n: 'Number', g: 14, mid: 1, grow: 1}); pill(r, String(i + 1), 'action', 'paper', {px: 18, py: 6}); T(r, m.name, 'name'); T(h, m.event, 'label', {c: 'soft'}); tall = Math.max(tall, h.height); return h; }); y += tall + 40; const got = {};
+    for (const l of lanes) { const h = l.words ? 0 : Math.min(l.h * cw / l.w, 640), lw = l.words ? cw : l.w * h / l.h; T(b, l.name, 'mark', {x: X, y, w: 3440, c: 'soft'}); y += 58; let low = h; for (let i = 0; i < n; i++) { const v = (u.moments[i].shows || {})[l.name]; if (l.words || !v || !D.screens[v]) { const f = A(b, 'V', {n: l.name + ' ' + (i + 1), p: 28, r: 20, main: 'CENTER', s: 'line', d: !l.words, f: l.words ? 'paper' : null, x: at(i), y, w: lw}); T(f, v || (l.words ? '–' : W.nothing), 'label', {c: v ? 'ink' : 'soft'}); if (h) { f.resize(lw, h); f.layoutSizingVertical = 'FIXED'; } low = Math.max(low, f.height); } else got[l.name + i] = await screen(b, v, at(i), y, lw); } y += low + 56; }
+    for (let i = 0; i < n - 1; i++) { const m = u.moments[i]; const hy = heads[i].y + 26; if (m.tap && got[m.lane + i]) { const r = spot(b, got[m.lane + i], m.tap, u.id + ' ' + (i + 1)); if (r) { ring(b, r, 'action', 'Used: ' + m.tap); const ex = at(i + 1) - 8, ry = r.y + r.h / 2, under = r.y + r.h + 6, right = got[m.lane + i].x + got[m.lane + i].width; if (r.x + r.w > right - 160) Arrow(b, [[r.x + r.w + 6, ry], [ex, ry]], 'action', 'Arrow ' + (i + 1) + ' to ' + (i + 2), {dot: 1}); else { const low = got[m.lane + i].y + got[m.lane + i].height + 24, mid = right + 50; Arrow(b, [[r.x + r.w / 2, under], [r.x + r.w / 2, low], [mid, low], [mid, ry], [ex, ry]], 'action', 'Arrow ' + (i + 1) + ' to ' + (i + 2), {dot: 1}); } } } else Arrow(b, [[at(i) + cw * .75, hy], [at(i + 1) - 16, hy]], 'ink', 'Arrow ' + (i + 1) + ' to ' + (i + 2), {dash: 1}); }
+    if (u.branches.length) { T(b, W.else, 'mark', {x: X, y, c: 'soft'}); y += 58; tall = 0; const w = (3440 - 40 * (u.branches.length - 1)) / u.branches.length; u.branches.forEach((e, i) => { const f = A(b, 'V', {n: e.id, g: 12, p: 28, r: 20, f: 'paper', s: e.kind === 'error' ? 'bad' : 'line', d: e.kind === 'error', x: X + i * (w + 40), y, w}); const r = A(f, 'H', {n: 'Head', g: 14, mid: 1, grow: 1}); pill(r, e.id, e.kind === 'error' ? 'bad' : 'ink', 'paper', {px: 18, py: 6}); T(r, e.when, 'strong'); T(f, e.shows, 'label'); T(f, e.then, 'mark', {c: e.kind === 'error' ? 'bad' : 'ink', n: 'Then: ' + e.then}); tall = Math.max(tall, f.height); }); y += tall; }
+    if (y > H - 60) over.push(u.id + ': the rows are ' + Math.round(y - H + 60) + ' px too high'); }
+  let right = u.width + 240; if (u.states) { u.states.forEach((rows, i) => { const f = board(S, u.id + ' ' + W.states + (u.states.length > 1 ? ' ' + (i + 1) : ''), 1920, 1080, right, 120 + i * 1200); f.fills = [C('paper')]; T(f, u.id + ' ' + W.states, 'ptitle', {x: 72, y: 64, w: 1776}); const t = A(f, 'V', {n: 'Table', g: 0, x: 72, y: 168, w: 1776}); const ws = [300, 440, 560, 0]; [W.head].concat(rows).forEach((r, j) => { const q = A(t, 'H', {n: j ? r[0] + ' ' + j : 'Head', g: 32, py: j ? 18 : 12, grow: 1}); if (j) { q.strokes = [C('line')]; q.strokeTopWeight = 2; q.strokeBottomWeight = q.strokeLeftWeight = q.strokeRightWeight = 0; } r.forEach((c, z) => T(q, c, j && z ? 'pbody' : 'pstrong', ws[z] ? {w: ws[z], c: j ? 'ink' : 'soft'} : {c: j ? 'ink' : 'soft'})); }); T(f, D.stamp, 'pnote', {c: 'soft', x: 72, y: 1020}); if (t.y + t.height > 1000) over.push(u.id + ' ' + W.states + ': the table is too high'); }); right += 1920 + 120; }
+  S.resizeWithoutConstraints(right, Math.max(H + 240, u.states ? u.states.length * 1200 + 120 : 0)); }
+// the overview comes last, because it leads to every board
+if (JOB.overview) { const S = section('00 ' + W.overview, 0, 0), f = board(S, '00 ' + W.overview, 1920, 1080, 120, 120); f.fills = [C('paper')]; const all = {}; for (const s of page.children) if (s.type === 'SECTION') for (const c of D.cases) if (s.name === c.id + ' ' + c.name) all[c.id] = s.children.find(z => z.type === 'FRAME').id;
+  T(f, D.title || D.name, 'ptitle', {x: 72, y: 60, w: 1776}); const g0 = T(f, D.goal, 'pbody', {x: 72, y: 128, w: 1500, c: 'soft'});
+  const n = D.phases.length, g = 24, w = (1776 - g * (n - 1)) / n, y = g0.y + g0.height + 32; let low = 0; const card = (p, c, o) => { const k = A(p, 'V', Object.assign({n: c.id + ' ' + c.name, g: 10, p: 20, r: 16, f: 'paper', s: 'line'}, o)); const h = A(k, 'H', {n: 'Head', g: 10, mid: 1, grow: 1}); pill(h, c.id, c.shared ? 'soft' : 'action', 'paper', {role: 'pnote', px: 12, py: 4}); T(h, c.status, 'pnote', {c: 'soft'}); T(k, c.name, 'phead'); T(k, c.count, 'pnote', {c: 'soft'}); if (c.next) T(k, c.next, 'pnote'); if (all[c.id]) link(k, all[c.id]); return k; };
+  D.phases.forEach((p, i) => { const v = A(f, 'V', {n: p, g: 16, p: 20, r: 20, f: 'ground', x: 72 + i * (w + g), y, w}); T(v, p, 'pstrong'); D.cases.filter(c => !c.shared && c.phase === p).forEach(c => card(v, c, {grow: 1})); low = Math.max(low, v.y + v.height); });
+  const shared = D.cases.filter(c => c.shared); if (shared.length) { const r = A(f, 'V', {n: W.shared, g: 16, p: 20, r: 20, s: 'line', d: 1, x: 72, y: low + 24, w: 1776}); T(r, W.shared, 'pstrong'); const q = A(r, 'H', {n: 'Row', g: 24, grow: 1}); shared.forEach(c => card(q, c, {w: 420})); low = r.y + r.height; }
+  T(f, D.stamp, 'pnote', {c: 'soft', x: 72, y: 1020}); if (low > 1000) over.push('overview: ' + Math.round(low - 1000) + ' px too high'); S.resizeWithoutConstraints(2160, 1320);
+  for (const c of D.cases) if (all[c.id]) { const b = await figma.getNodeByIdAsync(all[c.id]); for (const e of c.branches || []) if (all[e.to]) for (const t of b.findAll(z => z.name === 'Then: ' + e.then)) { if (t.type === 'TEXT') t.hyperlink = {type: 'NODE', value: all[e.to]}; else link(t, all[e.to]); } } }
+for (const [t, id] of late) await t.setTextStyleIdAsync(id);
+return {page: page.id, made, over, missing};
 
 ---
 
@@ -1406,6 +1626,308 @@ def main(argv=None):
     if o.json:
         pathlib.Path(o.json).write_text(json.dumps(r, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     return 1 if r["failed"] else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
+```
+
+---
+
+## File: `scripts/flows.py`
+
+```python
+#!/usr/bin/env python3
+"""Turn the use cases of a feature into flow boards for a Figma design file: checks the content, places the branches, and writes the code that builds the boards. Standard library only, no network.
+
+  python flows.py example flows.json                an invented feature with three use cases and one shared part, to begin from
+  python flows.py check flows.json                  what is too long, has no way out, or belongs into a use case of its own
+  python flows.py build flows.json --out parts/     1.js, 2.js ...: run them in order with the tool that runs code in a Figma file
+
+The rules and the form of the file stand in references/flow-pages.md. It builds nothing itself and does not know whether a flow is right.
+Exit code: 0 good, 1 there are findings (build still writes the parts), 2 wrong call or unreadable file.
+"""
+import argparse, copy, json, pathlib, sys
+
+HERE, SIZE = pathlib.Path(__file__).resolve().parent, 46000                          # a tool takes about 50 000 letters of code in one call
+WORDS = {"overview": "Overview", "screens": "Screens", "flow": "Flow", "states": "States and rules", "about": "About this use case", "facts": "Facts", "actor": "Who", "trigger": "Starts when", "before": "Needed before", "result": "Done when", "notes": "Notes for building", "key": "Key",
+         "k_action": "What the person does", "k_system": "What the system does", "k_alt": "Another way (A)", "k_error": "Goes wrong (E)", "back": "Back to {}", "go": "Goes on in {}", "end": "Ends here", "count": "{} screens, {} branches", "moments": "{} moments, {} branches", "next": "Leads to {}",
+         "shared": "Shared parts", "nothing": "Nothing shown", "else": "What else can happen", "sketch": "Screens are sketches", "head": ["Screen", "When", "What it shows", "What follows"]}
+COLS, WIDE = {"count": 6, "least": 3, "cw": 390, "gap": 220}, {"count": 4, "least": 2, "cw": 710, "gap": 200}   # both fill the 3440 px beside the text of a board
+CASES, PHASES, STACK, NOTES, ROWS, LABEL, MOMENTS = 12, 5, 4, 5, 7, 6, 4
+
+
+class Wrong(Exception):
+    pass
+
+
+def load(path):
+    try:
+        d = json.loads(pathlib.Path(path).read_text(encoding="utf-8"))
+    except (OSError, UnicodeDecodeError) as x:
+        raise Wrong("cannot read %s: %s" % (path, x))
+    except json.JSONDecodeError as x:
+        raise Wrong("%s is no valid JSON: %s" % (path, x))
+    return valid(d)
+
+
+def need(x, where, *names):
+    if not isinstance(x, dict):
+        raise Wrong("%s: an object is expected" % where)
+    for n in names:
+        if x.get(n) in (None, "", []):
+            raise Wrong('%s: "%s" is missing' % (where, n))
+
+
+def valid(d):
+    need(d, "the file", "name", "goal", "screens", "cases")
+    d["words"] = dict(WORDS, **d.get("words", {}))
+    d.setdefault("device", {"w": 390, "h": 844})
+    need(d["device"], "device", "w", "h")
+    for k, s in d["screens"].items():
+        need(s, "screen " + k, "name")
+        if bool(s.get("node")) == bool(s.get("ui")):
+            raise Wrong('screen %s: either "node" (the ID of a frame or component in the file) or "ui" (a sketch)' % k)
+    ids = [c.get("id") for c in d["cases"] if isinstance(c, dict)]
+    if len(set(ids)) != len(d["cases"]):
+        raise Wrong("every use case needs an id of its own")
+    for c in d["cases"]:
+        w = "use case %s" % c.get("id")
+        need(c, w, "id", "name", "goal")
+        c.setdefault("status", "Draft")
+        c.setdefault("branches", [])
+        if not c.get("shared"):
+            need(c, w, "phase")
+        if c.get("lanes"):
+            need(c, w, "moments")
+            for x in c["lanes"]:
+                need(x, w + ", lane", "name", *(() if x.get("words") else ("w", "h")))
+            names = {x["name"] for x in c["lanes"]}
+            for m in c["moments"]:
+                need(m, w + ", moment", "name", "event")
+                if set(m.get("shows", {})) - names or m.get("tap") and m.get("lane") not in names:
+                    raise Wrong("%s: moment %s names a lane that is not there" % (w, m["name"]))
+                for x in c["lanes"]:
+                    v = m.get("shows", {}).get(x["name"])
+                    if v and not x.get("words") and v not in d["screens"]:
+                        raise Wrong('%s: there is no screen "%s"' % (w, v))
+            for e in c["branches"]:
+                need(e, w + ", branch", "id", "kind", "when", "shows", "to")
+            steps, main = [], len(c["moments"])
+        else:
+            need(c, w, "main")
+            for e in c["branches"]:
+                need(e, w + ", branch", "id", "kind", "from", "when", "screens", "to")
+            steps, main = [m for part in [c["main"]] + [e["screens"] for e in c["branches"]] for m in part], len(c["main"])
+            for part in [c["main"]] + [e["screens"] for e in c["branches"]]:
+                for m in part[:-1]:
+                    need(m, w + ", step", "does")
+        for m in steps:
+            need(m, w + ", step", "screen")
+            if m["screen"] not in d["screens"]:
+                raise Wrong('%s: there is no screen "%s"' % (w, m["screen"]))
+        for e in c["branches"]:
+            if e["kind"] not in ("alt", "error"):
+                raise Wrong('%s %s: kind is "alt" or "error"' % (w, e["id"]))
+            if "from" in e and not 1 <= e["from"] <= main:
+                raise Wrong("%s %s: there is no step %s" % (w, e["id"], e["from"]))
+            to = str(e["to"])
+            if not (to == "end" or to in ids or to.isdigit() and 1 <= int(to) <= main):
+                raise Wrong('%s %s: "to" is a step, the ID of a use case or "end", not "%s"' % (w, e["id"], to))
+            e["to"] = to
+        for r in c.get("states", []):
+            if len(r) != 4:
+                raise Wrong("%s: a row of states has four cells" % w)
+        for x in c.get("leads", []):
+            if x not in ids:
+                raise Wrong("%s leads to %s, which is not there" % (w, x))
+    return d
+
+
+def grid(d):
+    g = dict(COLS if d["device"]["w"] <= d["device"]["h"] else WIDE)
+    g["sh"] = round(d["device"]["h"] * g["cw"] / d["device"]["w"])
+    return g
+
+
+def place(case, count):
+    """Gives every branch its column in the second row, as near below its step as there is room. Returns the branches without a place."""
+    taken, left = set(), []
+    for e in sorted(case["branches"], key=lambda e: e["from"]):
+        n, free = len(e["screens"]), None
+        for c in sorted(range(count - n + 1), key=lambda c: (abs(c - e["from"] + 1), c)):
+            if not taken & set(range(c, c + n)):
+                free = c
+                break
+        if free is None:
+            left.append(e["id"])
+            free = 0
+        taken |= set(range(free, free + n))
+        e["col"] = free
+    for i, e in enumerate(sorted(case["branches"], key=lambda e: -abs(e["col"] - e["from"] + 1))):
+        e["track"] = min(i, 2)                                                        # the farthest line runs highest, so lines from one screen do not cross
+    for step in {e["from"] for e in case["branches"]}:
+        for k, e in enumerate(sorted((e for e in case["branches"] if e["from"] == step), key=lambda e: e["col"])):
+            e["k"] = k
+    return left
+
+
+def screens_of(c):
+    return [x for m in c["moments"] for n, x in m.get("shows", {}).items() if not next(z for z in c["lanes"] if z["name"] == n).get("words") and x] if c.get("lanes") else [m["screen"] for p in [c["main"]] + [e["screens"] for e in c["branches"]] for m in p]
+
+
+def check(d):
+    out, g, say = [], grid(d), lambda w, code, text: out.append({"where": w, "code": code, "finding": text})
+    own, runs, words = [c for c in d["cases"] if not c.get("shared")], {}, lambda t: len(str(t).split())
+    if len(own) > CASES:
+        say("overview", "FLW-02", "%d use cases; more than %d is more than one feature: divide it" % (len(own), CASES))
+    phases = list(dict.fromkeys(c["phase"] for c in own))
+    if len(phases) > PHASES or any(sum(c["phase"] == p for c in own) > STACK for p in phases):
+        say("overview", "FLW-02", "at most %d phases with %d use cases each" % (PHASES, STACK))
+    for c in d["cases"]:
+        i, main = c["id"], c.get("moments") or c["main"]
+        most = MOMENTS if c.get("lanes") else g["count"]
+        if len(main) > most:
+            say(i, "FLW-01", "%d %s on the main path, %d at most: a goal reached on the way is a use case of its own, a part others use too is a shared part" % (len(main), "moments" if c.get("lanes") else "screens", most))
+        if not c.get("shared"):
+            for k in ("actor", "trigger", "result"):
+                if not c.get(k):
+                    say(i, "FLW-03", 'no "%s"' % k)
+        if words(c["name"]) > 7:
+            say(i, "FLW-03", "name with %d words; verb and object, 7 at most" % words(c["name"]))
+        if not any(e["kind"] == "error" for e in c["branches"]) and not c.get("no_error"):
+            say(i, "FLW-05", 'nothing goes wrong here? Add the branch, or say why there is none in "no_error"')
+        if c.get("lanes"):
+            if len(c["branches"]) > 3:
+                say(i, "FLW-04", "%d branches below the moments, 3 at most" % len(c["branches"]))
+        else:
+            for e in c["branches"]:
+                if len(e["screens"]) > 3:
+                    say(i, "FLW-04", "%s has %d screens; from 4 on it is a use case of its own" % (e["id"], len(e["screens"])))
+                if words(e["when"]) > 14:
+                    say(i, "FLW-06", "%s: the condition has %d words, 14 at most" % (e["id"], words(e["when"])))
+            left = place(c, g["count"]) if all(len(e["screens"]) <= g["count"] for e in c["branches"]) else ["the long one"]
+            if left:
+                say(i, "FLW-04", "no room in the row of branches for %s: %d screens fit" % (", ".join(left), g["count"]))
+            for part in [c["main"]] + [e["screens"] for e in c["branches"]]:
+                for m in part[:-1]:
+                    if words(m["does"]) > LABEL:
+                        say(i, "FLW-06", "'%s' has %d words, %d at most on an arrow" % (m["does"], words(m["does"]), LABEL))
+                    if not m.get("tap") and not m.get("system"):
+                        say(i, "FLW-06", "'%s' begins at no control: name it in \"tap\", or set \"system\" if nobody does it" % m["does"])
+                for a, b in zip(part, part[1:]):
+                    runs.setdefault((a["screen"], b["screen"]), set()).add(i)
+        if len(c.get("notes", [])) > NOTES:
+            say(i, "FLW-07", "%d notes, %d at most; the rest belongs into the states" % (len(c["notes"]), NOTES))
+        if c.get("status", "").lower().startswith("ready") and not c.get("states"):
+            say(i, "FLW-07", "called ready, but it has no states and rules")
+    for (a, b), who in runs.items():
+        if len(who) > 1:
+            say(", ".join(sorted(who)), "FLW-01", '"%s" and "%s" follow each other in more than one use case: make them a shared part' % (d["screens"][a]["name"], d["screens"][b]["name"]))
+    used = {x for c in d["cases"] for x in screens_of(c)}
+    for k in d["screens"]:
+        if k not in used:
+            say("screens", "FLW-01", '"%s" stands in no flow' % k)
+    return out
+
+
+def ready(d):
+    """The content as figma_flows.js reads it: places, words, texts that are put together."""
+    d, g = copy.deepcopy(d), grid(d)
+    w, d["grid"] = d["words"], g
+    own = [c for c in d["cases"] if not c.get("shared")]
+    d["phases"] = d.get("phases") or list(dict.fromkeys(c["phase"] for c in own))
+    sketch = any(s.get("ui") for s in d["screens"].values())
+    d["stamp"] = " · ".join(str(x) for x in (d.get("version"), d.get("date"), d.get("remark"), w["sketch"] if sketch else None) if x)
+    for c in d["cases"]:
+        lanes = c.get("lanes")
+        if not lanes:
+            place(c, g["count"])
+        steps = [] if lanes else [m for p in [c["main"]] + [e["screens"] for e in c["branches"]] for m in p[:-1]]
+        c["uses"] = {"system": any(not m.get("tap") for m in (c["moments"][:-1] if lanes else steps)), "alt": any(e["kind"] == "alt" for e in c["branches"]), "error": any(e["kind"] == "error" for e in c["branches"])}
+        for e in c["branches"]:
+            e["then"] = e.get("then") or (w["end"] if e["to"] == "end" else (w["back"] if e["to"].isdigit() else w["go"]).format(e["to"]))
+        c["count"] = (w["moments"] if lanes else w["count"]).format(len(c["moments"]) if lanes else len(set(screens_of(c))), len(c["branches"]))
+        to = list(dict.fromkeys(c.get("leads", []) + [e["to"] for e in c["branches"] if e["to"] != "end" and not e["to"].isdigit()]))
+        c["next"] = w["next"].format(", ".join(to)) if to else ""
+        c["height"] = 2424 if lanes else max(1800, 208 + 2 * g["sh"] + 308 + 220)
+        used = g["count"] if lanes else max([g["least"], len(c["main"])] + [e["col"] + len(e["screens"]) for e in c["branches"]])
+        c["width"] = 920 + used * (g["cw"] + g["gap"]) - g["gap"] + 120                # the boards have one height; the width follows the columns
+        rows = c.get("states")
+        if rows:
+            n = -(-len(rows) // ROWS)
+            c["states"] = [rows[i * len(rows) // n:(i + 1) * len(rows) // n] for i in range(n)]
+    return d
+
+
+def slim(d, job):
+    """Only what one part needs, so that it fits into one call."""
+    drawn, uses = [k for k, s in d["screens"].items() if not s.get("node")], {x[0] for x in job.get("uses", [])}
+    keep = set(drawn[slice(*job["screens"])]) if job.get("screens") else set()
+    light = lambda c: dict({k: v for k, v in c.items() if k in ("id", "name", "phase", "status", "shared", "count", "next")}, branches=[{"to": e["to"], "then": e["then"]} for e in c["branches"]])
+    return dict(d, screens={k: s if k in keep else {x: y for x, y in s.items() if x != "ui"} for k, s in d["screens"].items()}, cases=[c if c["id"] in uses else light(c) for c in d["cases"] if c["id"] in uses or job.get("overview")])
+
+
+def parts(d):
+    """The code for Figma, in as few parts as the size of one call allows: the screens, each use case, the overview."""
+    d = ready(d)
+    code = "\n".join(l for l in (HERE / "figma_flows.js").read_text(encoding="utf-8").split("\n") if not l.startswith("//"))
+    make = lambda job: code.replace("/*DECK*/null", json.dumps(slim(d, job), ensure_ascii=False, separators=(",", ":")), 1).replace("/*JOB*/null", json.dumps(job), 1)
+    todo, y = [("screens", i) for i in range(sum(not s.get("node") for s in d["screens"].values()))], 1560
+    for c in d["cases"]:
+        todo.append(("uses", [c["id"], y]))
+        y += max(c["height"] + 240, len(c.get("states") or []) * 1200 + 120) + 240
+    todo.append(("overview", True))
+    out, job, last = [], {"first": True}, None
+    for kind, x in todo:
+        new = copy.deepcopy(job)
+        if kind == "screens":
+            new["screens"] = [new.get("screens", [x])[0], x + 1]
+        elif kind == "uses":
+            new.setdefault("uses", []).append(x)
+        else:
+            new["overview"] = True
+        text = make(new)
+        if len(text) > SIZE and last:
+            out.append(last)
+            new = {"screens": [x, x + 1]} if kind == "screens" else {"uses": [x]} if kind == "uses" else {"overview": True}
+            text = make(new)
+        if len(text) > SIZE:
+            raise Wrong("%s alone is too large for one call: shorten its texts" % ("the overview" if kind == "overview" else "a screen" if kind == "screens" else x[0]))
+        job, last = new, text
+    return out + [last]
+
+
+def main():
+    for s in (sys.stdout, sys.stderr):
+        s.reconfigure(encoding="utf-8")
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("job", choices=("example", "check", "build"))
+    ap.add_argument("file", type=pathlib.Path)
+    ap.add_argument("--out", type=pathlib.Path)
+    a = ap.parse_args()
+    try:
+        if a.job == "example":
+            if a.file.exists():
+                raise Wrong("%s is there already; it is not replaced" % a.file)
+            a.file.write_text((HERE / "example-flows.json").read_text(encoding="utf-8"), encoding="utf-8")
+            print("Wrote %s" % a.file)
+            return 0
+        d = load(a.file)
+        found = check(d)
+        for x in found:
+            print("%s  %s  %s" % (x["code"], x["where"], x["finding"]))
+        print("%d use cases, %d screens: %s" % (len(d["cases"]), len(d["screens"]), "%d findings" % len(found) if found else "no finding"))
+        if a.job == "build":
+            folder = a.out or a.file.with_suffix("")
+            folder.mkdir(parents=True, exist_ok=True)
+            for i, text in enumerate(parts(d), 1):
+                (folder / ("%d.js" % i)).write_text(text, encoding="utf-8")
+                print("Wrote %s (%d letters)" % (folder / ("%d.js" % i), len(text)))
+        return 1 if found else 0
+    except (Wrong, OSError) as x:
+        print("Stopped: %s" % x, file=sys.stderr)
+        return 2
 
 
 if __name__ == "__main__":

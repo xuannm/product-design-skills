@@ -368,7 +368,7 @@
   "profile": "I",
   "case_folders": 0,
   "bench_cases": 0,
-  "routing_requests": 3,
+  "routing_requests": 4,
   "runs_stored": 0,
   "configurations": [],
   "class": "Not evaluated",
@@ -500,7 +500,7 @@
   "profile": "D",
   "case_folders": 0,
   "bench_cases": 32,
-  "routing_requests": 10,
+  "routing_requests": 12,
   "runs_stored": 4,
   "configurations": [
    "native",
@@ -665,7 +665,7 @@
   "profile": "D",
   "case_folders": 0,
   "bench_cases": 28,
-  "routing_requests": 32,
+  "routing_requests": 34,
   "runs_stored": 56,
   "configurations": [
    "explicit",

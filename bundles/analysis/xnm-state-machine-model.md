@@ -148,7 +148,7 @@ One style for every diagram this library draws, so that a set of models reads as
 ## What a good diagram does
 - **One question per diagram.** State it in the title ("Refund an order: to-be process"). If the diagram answers two questions, draw two.
 - **Small enough to read at once.** About 15 shapes at most. Past that, draw an overview and one detail diagram per part.
-- **Portrait first.** Diagrams are drawn to fit a tall page or a phone screen (about 9:16): the flow runs from top to bottom and the picture grows downwards, not sideways. A diagram that would be wider than it is tall is turned, split, or cut down. Use landscape only when the user asks, or for a slide.
+- **Portrait first.** Diagrams are drawn to fit a tall page or a phone screen (about 9:16): the flow runs from top to bottom and the picture grows downwards, not sideways. A diagram that would be wider than it is tall is turned, split, or cut down. Use landscape only when the user asks, for a slide, or where real screens stand side by side (a wireflow: main path from left to right, one board for each use case).
 - **One direction of reading.** Top to bottom for processes, state machines and class diagrams; sequence diagrams read downwards by nature, so keep their participants few (about four) to stay narrow. The normal path is a straight line; exceptions branch off to its side.
 - **Few crossings.** Reorder lanes, participants or classes until lines that cross are the exception. If a crossing cannot be avoided, the diagram is probably two diagrams.
 - **The words carry the meaning.** Every shape and every line is labelled in the language of the business. A reader should not need the text beside the diagram to understand it.
@@ -251,7 +251,7 @@ For an exception shape in a Mermaid flowchart add `classDef exception fill:#F9B9
 Render the diagram where a renderer exists and look at the picture, not only at the source. Check:
 1. No label is cut off or overlaps a line or another label.
 2. No line passes through a shape it does not belong to.
-3. The picture is taller than it is wide (unless landscape was asked for), the start is at the top, and the eye can follow the normal path without turning back.
+3. The picture is taller than it is wide (unless landscape was asked for or real screens stand side by side), the start is at the top, and the eye can follow the normal path without turning back.
 4. Every decision has a labelled line for each outcome; every line has an arrowhead where direction matters.
 5. Exceptions are marked by line style or label as well as colour.
 6. The title block is present.

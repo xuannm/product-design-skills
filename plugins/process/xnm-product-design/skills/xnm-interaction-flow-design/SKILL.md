@@ -1,6 +1,6 @@
 ---
 name: xnm-interaction-flow-design
-description: "Design the flow of one user task across screens: entry points, steps, decisions, exits and the unhappy paths, drawn as a screen flow; and how it behaves: where one lands after saving, whether the place, filter and entries are kept, popup or page, undo or confirm, slow, failed, broken off, changed by two people at once, work on a schedule, suggestions that adapt to the person. Use when a task needs a step-by-step design, for questions such as 'what happens after' or 'what happens if', or when a flow may have gaps. Not for site structure (use xnm-information-architecture) or for work across people and systems (use xnm-business-process-model)."
+description: "Design the flow of one user task across screens: entry points, steps, decisions, exits and the unhappy paths, drawn as a screen flow; and how it behaves: where one lands after saving, whether the place, filter and entries are kept, popup or page, undo or confirm, slow, failed, broken off, changed by two people at once, work on a schedule, suggestions that adapt to the person. Also divides a feature into use cases with one short flow each. Use when a task needs a step-by-step design, for questions such as 'what happens after' or 'what happens if', or when a flow may have gaps. Not for site structure (use xnm-information-architecture) or for work across people and systems (use xnm-business-process-model)."
 ---
 
 # Interaction Flow Design
@@ -46,13 +46,14 @@ Look whether the project keeps research: in this conversation, its instructions,
 | Personalised, suggested, filled in, automatic | `references/adaptive.md` |
 | A rule of psychology is used as a reason, or principles are wanted | `references/how-people-decide.md` |
 | Two ways to compare, "too many steps" | `references/effort.md` |
+| A whole feature, a flow that gets long, a flow for those who decide, the team or the developers | `references/screen-flow-notation.md` |
 
 One reference is enough for most questions. If two answers are right, say on what it hangs and recommend one.
 
 What codes and errors of a service mean for the person: `responses.md` in the references of `xnm-technical-input-to-design`. Links from outside, back, two tabs, app ended in the background: `platforms.md` in the references of `xnm-abnormal-case-finder`. Unknown behaviour of a service is an open question with an owner, never a promise.
 
 ## Process
-1. **State the outcome and the trigger.** One sentence each: what is true when the task is done, and what made the user start.
+1. **State the outcome and the trigger.** A feature with several outcomes is divided first: one use case for each result a person comes for, one short flow for each, and what several of them share once by itself. One sentence each: what is true when the task is done, and what made the user start.
 2. **List what the system must know** to produce the outcome. For each item decide: ask the user, infer it, use a default, or ask later. Everything asked is a cost.
 3. **Order the steps** by these rules, in this priority: what the user expects first; what later steps depend on; easy before hard; commitment (payment, permissions, account creation) as late as the task allows.
 4. **Choose the shape of the flow:**
@@ -65,7 +66,7 @@ What codes and errors of a service mean for the person: `responses.md` in the re
 5. **Design every exit.** For each step: back, cancel, close, timeout, loss of connection, leaving the product and returning. State what is kept and for how long.
 6. **Add the unhappy paths** where they start: wrong input, a rule that refuses, a missing permission, an empty result, a failure of a service, the same action sent twice.
 7. **Mark the moments that need care:** a decision that cannot be undone, a wait longer than a second, a handover to another product or device, the first success.
-8. **Draw the flow** as a screen flow: one box per screen or state, one arrow per user action or system event, labelled with the action. Follow `references/screen-flow-notation.md`.
+8. **Draw the flow** as a screen flow: one box per screen or state, one arrow per user action or system event, labelled with the action. Follow `references/screen-flow-notation.md`. With real screens in Figma: `flow-pages.md` in the references of `xnm-figma-production`.
 9. **Count and cut.** Count screens, inputs and decisions on the main path. For each, ask whether the outcome is worse without it. Remove, merge or defer.
 
 ## Rules
@@ -88,6 +89,7 @@ What codes and errors of a service mean for the person: `responses.md` in the re
 | IXF-16 | How an action stands is seen where the person looks next, or the text says why it is not there and leads to it. It never says more than is confirmed: accepted or sent is not done |
 | IXF-17 | Coming back from a detail or an edit keeps search, filter, order, page and position |
 | IXF-18 | A suggestion never becomes an act without the person switching it on; what people find by place does not move |
+| IXF-19 | A feature is drawn as one flow for each use case with an overview before them, never as one long flow |
 | IXF-09 | The end of the flow confirms the outcome and offers the most likely next task |
 
 ## Weak and strong

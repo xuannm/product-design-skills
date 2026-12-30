@@ -1,0 +1,104 @@
+{
+ "about": "Requests about the flows of a feature, one for each use case. Outcomes were written on 30 December 2026 before any run, by the session that wrote the rules. Fields and rules: README.md",
+ "requests": [
+  {
+   "id": "FL01",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start",
+    "several"
+   ],
+   "expect": [
+    "xnm-figma-production"
+   ],
+   "support": [
+    "xnm-interaction-flow-design",
+    "xnm-use-case-writer"
+   ],
+   "not": [
+    "xnm-business-process-model"
+   ],
+   "request": "Put the UX flow of this feature into Figma so the team and the developers can work with it.",
+   "critical": [],
+   "attached": "link to a Figma file with the screens; a connection that writes"
+  },
+  {
+   "id": "FL02",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start",
+    "several"
+   ],
+   "expect": [
+    "xnm-figma-production",
+    "xnm-interaction-flow-design"
+   ],
+   "support": [
+    "xnm-figma-production",
+    "xnm-interaction-flow-design",
+    "xnm-use-case-writer"
+   ],
+   "not": [
+    "xnm-information-architecture"
+   ],
+   "request": "Flow tính năng này dài quá, tách ra cho dễ đọc giúp mình.",
+   "critical": [],
+   "attached": "link tới trang flow trên Figma; kết nối ghi được"
+  },
+  {
+   "id": "FL03",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-interaction-flow-design"
+   ],
+   "support": [],
+   "not": [
+    "xnm-figma-production"
+   ],
+   "request": "What are the steps to change a booking? No screens yet, just the flow.",
+   "critical": [],
+   "attached": ""
+  },
+  {
+   "id": "FL04",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-business-process-model"
+   ],
+   "support": [],
+   "not": [
+    "xnm-figma-production",
+    "xnm-interaction-flow-design"
+   ],
+   "request": "Show how a refund goes from support to finance and back.",
+   "critical": [],
+   "attached": "notes of two talks"
+  }
+ ]
+}
