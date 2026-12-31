@@ -235,6 +235,8 @@ Open the page on the computer of the meeting, without network. Go through it onc
 
 For each page made with these skills: prototype, report, board, tool. Read before the first line is written, and once more before it goes out. A design system or an agreed look decides colours and type; the rest holds all the same.
 
+**Which rules for what.** Report, board, and the frame around a prototype: all. **The product itself** (screens of a prototype, a start page, an app): its look comes from its own direction, so HTM-02, 07, 09, 13, 14, 16, 17, 21, 23 and 24 do not bind it; a strong ground, very large letters or a face with character are right there when the direction says so. The others hold.
+
 ## Purpose first
 Write one sentence before building: **who opens this, to do what, and what do they know or have afterwards?** The top of the page answers three questions without scrolling: what is this, why does it exist, what can I do here. A page that begins with controls and no reason has missed this.
 
