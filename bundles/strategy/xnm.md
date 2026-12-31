@@ -379,6 +379,7 @@ Read this when two or more skills still fit after you have read their descriptio
 | "Which cases are missing", "which screens do I still need", "check the Figma file for missing states", "an Excel file for the states" | `xnm-abnormal-case-finder` | `xnm-states-and-feedback-design`, which designs the states once they are known; `xnm-review-orchestrator`, when the whole design is to be judged |
 | "Design the 404 page", "loading, empty and error", "what does one see when it fails" | `xnm-states-and-feedback-design` | `xnm-ux-writing`, for the words alone; `xnm-technical-input-to-design`, when a list of codes has to be read |
 | "A big table", "pages or lazy loading for this list", "select many rows", "export" | `xnm-data-visualization-design` | `xnm-responsive-adaptive-design`, for layouts in general; a chart, when a list is meant |
+| "A dashboard", "too many KPIs on one page", "which figure comes first" | `xnm-data-visualization-design` | `xnm-ux-metrics-heart`, which chooses what to measure; `xnm-behavior-analytics-review`, which reads the numbers |
 | "Test cases" or "coverage" | `xnm-spec-traceability`, with `xnm-abnormal-case-finder` for the cases | `xnm-usability-test-plan`, a test with people |
 | "Fix these words" that exist | `xnm-writing-review`; inside the Figma frame `xnm-figma-english-editor` | `xnm-ux-writing`, for words that do not exist yet |
 | "Same word everywhere" | `xnm-writing-review`; in several languages `xnm-consistency-checker`, for the list of terms `xnm-terminology-manager` | a review of the interface |

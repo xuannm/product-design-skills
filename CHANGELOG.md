@@ -7,6 +7,7 @@ Versions have three numbers: the last for corrections, the middle when something
 - **Imagery and motion, one method:** `xnm-art-direction` now says how to choose, shape, join and criticise pictures and movement for a product and its brand; "none" is a full answer. The skills for Figma, pages and prototypes, hierarchy, systems, motion, specifications and visual review, and the workflow for visual quality, point to it instead of holding rules of their own. It is opened only when a job has pictures or larger movement.
 - **Image tools in a fixed order:** what the project has, then an image tool that is connected (the built-in one in ChatGPT; in Claude a connector such as Figma), then licensed stock, then a finished prompt with an open stand-in. The assistant no longer imitates photographs in code, and asks before a call that costs.
 - **Limits of generated pictures:** they never stand for a real product, person, place or result.
+- **Dashboards, one method:** `xnm-data-visualization-design` now starts from what people do after looking (steering, analysis, operation, monitoring, telling others), gives each figure a role, and derives the arrangement from what is read together instead of a fixed layout. It checks that comparisons are fair (unfinished periods, targets, baselines, benchmarks), that totals agree, how far each filter reaches, and what is shown when a source stops. The page is opened only for dashboards.
 
 ## 1.7.0 (2026-12-31)
 
