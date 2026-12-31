@@ -1,6 +1,6 @@
 # xnm-user-interviews
 
-> Plan and guide one-to-one user interviews, and visits where people are watched and asked while they work (contextual inquiry). Use to understand experiences, needs and reasons or how work is really done; to check a guide for bias or leading questions, see what a session still lacks, or practise with an invented participant. Not for themes in the notes (xnm-qualitative-analysis), whether a design works (xnm-usability-test-plan), counting people (xnm-survey-design), or interviewing stakeholders about the business.
+> Plan and guide one-to-one user interviews, and visits where people are watched and asked while they work (contextual inquiry). Use to understand experiences, needs and reasons or how work is really done; to check a guide for bias or leading questions, see what a session still lacks, or practise with an invented participant. Not for themes in the notes (xnm-qualitative-analysis), whether a design works (xnm-usability-test-plan), counting people (xnm-survey-design), or interviewing stakeholders about the business (xnm-requirements-analysis).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 

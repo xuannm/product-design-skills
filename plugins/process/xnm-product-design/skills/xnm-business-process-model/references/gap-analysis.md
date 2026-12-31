@@ -21,7 +21,7 @@ Read when an as-is and a to-be process are compared, or when somebody asks what 
 - Part **working time** from **waiting time**. Mostly the wait is the larger part, and a faster step then changes little.
 - Give the median and a high value (nine of ten cases), not only the average: people complain about the slow tail.
 - **Right first time:** the share that passes without going back. For steps in a row the shares multiply: four steps at 90 % leave about 66 %.
-- Plausible? Open cases ≈ cases finished per day × days each takes, if the load is steady. Figures far from it have another scope or period.
+- Plausible? Open cases ≈ cases finished per day × days each takes on average (here the average, not the median), if the load is steady. Figures far from it have another scope or period.
 - Same period, same kind of case, and the source, for both sides. The to-be value is a target or an estimate and is called so.
 
 ## Checks

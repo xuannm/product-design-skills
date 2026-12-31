@@ -467,10 +467,22 @@ def main():
                 r = trace(data)
                 check("trace_check: no requirements (%s) never gives 0 gaps" % json.dumps(data)[:40],
                       r.returncode == 1 and " 0 gaps" not in r.stdout and "| no requirements |" in r.stdout, r.stdout[:200] + r.stderr[-200:])
-            for kind in ("sound", "voice", "state", "email", "log", "rule"):
+            for kind in ("sound", "voice", "state", "email", "log", "rule", "quality"):
                 r = trace({"requirements": [{"id": "R1"}, {"id": "R2", "targets": [{"kind": kind, "id": "X-1"}]}], "screens": scr,
                            "tests": [{"id": "T", "requirements": ["R1", "R2"]}]})
                 check("trace_check: a requirement met by a %s needs no screen" % kind, r.returncode == 0 and " 0 gaps" in r.stdout and "2 of 2 requirements" in r.stdout, r.stdout[:200] + r.stderr[-200:])
+            one = lambda **more: dict({"id": "R1"}, **more)
+            r = trace({"requirements": [one(serves=["StR-1"])], "goals": [{"id": "BRQ-1"}, {"id": "StR-1", "serves": ["BRQ-1"]}], "screens": scr, "tests": tst})
+            check("trace_check: a goal served through a stakeholder need is no gap", r.returncode == 0 and " 0 gaps" in r.stdout, r.stdout[:300])
+            r = trace({"requirements": [one(duty="tax law")], "goals": [{"id": "BRQ-1"}], "screens": scr, "tests": tst})
+            check("trace_check: a duty is a reason, and a goal nothing serves is a gap", "| goal without a requirement | BRQ-1 |" in r.stdout and "without a goal" not in r.stdout, r.stdout[:300])
+            for empty in ([], [{"id": "BRQ-1"}]):
+                r = trace({"requirements": [one()], "goals": empty, "screens": scr, "tests": tst})
+                check("trace_check: a requirement without a reason is a gap (%d goals)" % len(empty), r.returncode == 1 and "| requirement without a goal | R1 |" in r.stdout, r.stdout[:300])
+            r = trace({"requirements": [one(serves=["BRQ-9"])], "goals": [{"id": "BRQ-1"}], "screens": scr, "tests": tst})
+            check("trace_check: a goal that does not exist is an unknown reference", "| unknown reference | R1 |" in r.stdout, r.stdout[:300])
+            r = trace({"requirements": [one(serves=["BRQ-1"])], "screens": scr, "tests": tst})
+            check("trace_check: goals named but not listed are not checked, and it says so", NC in r.stdout and "goals" in r.stdout.split(NC)[-1], r.stdout[:300])
             r = trace({"requirements": [{"id": "R1", "targets": [{"kind": "sound", "id": "  "}]}], "tests": tst})
             check("trace_check: a target of kind sound that names nothing is a gap", r.returncode == 1 and "| requirement without its target | R1 |" in r.stdout, r.stdout[:200])
             for kind in ("email", "log", "rule"):

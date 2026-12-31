@@ -1,12 +1,12 @@
 ---
 name: xnm-domain-model
-description: "Build the domain model of a product: its business entities and how they relate, as a UML class diagram with a glossary, and an ERD when asked. Use when one word means two things, or before designing screens, forms or an API. Not for the menu and page structure (xnm-information-architecture) or the states an object passes through (xnm-state-machine-model)."
+description: "Build the domain model of a product: its business entities and how they relate, as a UML class diagram with a glossary, and an ERD when asked; also the quality, origin and move of data. Use when one word means two things, or before designing screens, forms or an API. Not for the menu and page structure (xnm-information-architecture) or the states an object passes through (xnm-state-machine-model)."
 user-invocable: false
 ---
 
 # Domain Model
 
-Use to fix what the business things are and how they relate, in the language of the business. This is a model of the problem, not a database design: no keys, no tables, no technical types. An ERD or data model is asked for, or data are stored, moved, joined or reported: build this model first, then go on with `references/erd.md`, which adds keys, history and the end of life; DOM-06 then holds for the domain model only.
+Use to fix what the business things are and how they relate, in the language of the business. This is a model of the problem, not a database design: no keys, no tables, no technical types. An ERD or data model is asked for, or data are stored, moved, joined or reported: build this model first, then go on with `references/erd.md`, which adds keys, history and the end of life; DOM-06 then holds for the domain model only. Are existing data good enough, where do they come from, who owns them, can they be moved: `references/data-in-use.md`, without a model first.
 
 ## Industry
 Works for any industry. One is named or shown (`--fintech`, `Industry: health`, the product itself): also apply each pack that is there, `xnm-<industry>-pack` or an attached file: its `references/xnm-domain-model.md`, else its `references/domain-brief.md`. The stricter rule wins, a problem is reported once, packs are named. No pack: say so, go on, list what a specialist should check. Ask once, and only if the industry is unclear and changes the result.
