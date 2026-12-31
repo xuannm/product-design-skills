@@ -67,6 +67,20 @@ code, out = run("read", file("m.css", ":root{--a:#fff;--b:var(--a);--shadow:0 1p
 case("what css hides is told: media, own places, other kinds", code == 1 and "@media" in out and ".card" in out and "--shadow" in out, out)
 m = json.loads((TMP / "m.json2").read_text())
 case("references of css stay references", m["css"]["b"]["$value"] == "{css.a}" and m["css"]["a"]["$value"] == "#fff", m)
+both = {"$extensions": {"xnm.modes": {"theme": ["light", "dark"], "brand": ["one", "two"]}},
+        "primitive": {"c": {"$type": "color", "a": {"$value": "#111111"}, "b": {"$value": "#222222"}, "d": {"$value": "#333333"}}},
+        "semantic": {"c": {"$type": "color", "own": {"$value": "{primitive.c.a}", "$extensions": {"xnm.same": True, "xnm.modes": {"two": "{primitive.c.b}"}}},
+                           "action": {"$value": "{semantic.c.own}", "$extensions": {"xnm.modes": {"dark": "{primitive.c.d}"}}}}},
+        "component": {"b": {"bg": {"$type": "color", "$value": "{semantic.c.action}"}}}}
+with contextlib.redirect_stdout(io.StringIO()):
+    tool.tt.main(["export", str(file("both.json", both)), "--to", "css", "--out", str(TMP / "both.css")])
+code, out = run("compare", TMP / "both.json", TMP / "both.css")
+case("css of token_tool.py for nested areas is the same as its tokens", code == 0 and "var(--_theme-light, " in (TMP / "both.css").read_text(), out)
+code, out = run("read", TMP / "both.css", "--out", TMP / "both2.json")
+m = json.loads((TMP / "both2.json").read_text())
+case("and comes back with the names of its first modes and without the switches", code == 0 and m["$extensions"]["xnm.modes"] == {"theme": ["light", "dark"], "brand": ["one", "two"]} and m["css"]["c-action"]["$extensions"]["xnm.modes"] == {"dark": "{css.c-d}"} and not [k for k in m["css"] if k.startswith("_")], out + json.dumps(m))
+code, out = run("compare", TMP / "both.json", file("both3.css", (TMP / "both.css").read_text().replace("var(--_theme-dark, var(--c-d))", "var(--_theme-dark, var(--c-b))")))
+case("a wrong value behind a switch is found", code == 1 and "semantic.c.action" in out, out)
 case("a broken file ends with 2", run("compare", file("no.json", "{"), TMP / "c.css")[0] == 2)
 v = lambda i: {"id": i, "name": i.lower(), "variableCollectionId": "C", "resolvedType": "FLOAT", "valuesByMode": {"m": 4}, "scopes": []}
 part = lambda *ids: {"variables": {i: v(i) for i in ids}, "variableCollections": {"C": {"id": "C", "name": "Space", "modes": [{"modeId": "m", "name": "Value"}], "defaultModeId": "m"}}, "total": 3}

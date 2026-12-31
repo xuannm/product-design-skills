@@ -16,6 +16,8 @@ to stay the same in every theme says {"xnm.same": true}.
 
 Read of 2025.10: $value, $type (also from the group), $root, $deprecated, aliases in braces, colours in srgb. Not followed, and said so as TKN-13: $ref, $extends,
 resolver files. Colours in other spaces are kept and called not checked. Files in another form, and code beside design: token_bridge.py.
+CSS: a mode is a mark on any element, <html data-theme="dark"> or <section data-theme="dark" data-brand="b">. Areas may lie in each other in any order and depth, and
+the first mode has its mark too (data-theme="light"), for a light area in a dark page. Names that begin with --_ are switches of the file: use none of them in a component.
 It reads and writes files here and talks to no design tool: a plan for Figma is a file, not a change in Figma.
 Exit code: 0 nothing failed, 1 something failed, 2 wrong call or file.
 """
@@ -135,6 +137,51 @@ def inner_refs(value):
         return [r for v in value for r in inner_refs(v)]
     m = REF.match(value) if isinstance(value, str) else None
     return [m.group(1)] if m else []
+
+
+def reached(t):
+    """{token: the dimensions that change it, itself or through what it points to in any mode}. A circle is caught by check before."""
+    got = {}
+    def of(n):
+        if n not in got:
+            got[n] = set(t.dims(n))
+            other = (t.all[n].get("$extensions") or {}).get("xnm.modes") or {}
+            for r in inner_refs([t.all[n]["$value"], *other.values()]):
+                got[n] |= of(r) if r in t.all else set()
+        return got[n]
+    return {n: of(n) for n in t.all}
+
+
+def css_blocks(t, order, lines):
+    """[(selector, lines)]. A property with var() is worked out where it is declared and inherited as a result, so what depends on a mode is declared again at each mark.
+
+    Changed by nothing: :root. Changed in one dimension and by nothing else: one block for each mode, the first one together with :root.
+    Follows others: once, at every mark of the dimensions that reach it. Changes itself and follows another dimension: there too, with a switch for each mode, because
+    an element that is marked for the brand only has to know the nearest theme, and no selector can say "nearest". A switch that is `initial` lets the fallback of its
+    var() through, one that is empty gives nothing."""
+    dims = reached(t)
+    itself = {n: next((d for d in t.modes if d in t.dims(n)), None) for n in order}
+    crossed = [n for n in order if itself[n] and len(dims[n]) > 1]
+    pairs = lambda n, m=None: [l[:-1].split(": ", 1) for l in lines(n, t.own(n, m))]
+    switch = lambda d, m: "--_" + re.sub(r"[^\w-]", "-", "%s-%s" % (d, m))
+    first, rest, follow = [(":root", [l for n in order if not dims[n] for l in lines(n, t.own(n))])], [], {}
+    for d, ms in t.modes.items():
+        plain, needs = [n for n in order if itself[n] == d and n not in crossed], any(itself[n] == d for n in crossed)
+        for i, m in enumerate(ms):
+            part = ["%s: %s;" % (switch(d, x), "initial" if x == m else "") for x in ms] if needs else []
+            part += [l for n in plain for l in lines(n, t.own(n, m if i else None))]
+            (rest if i else first).append(((":root, " if not i else "") + '[data-%s="%s"]' % (d, m), part))
+    for n in order:
+        if not dims[n] or itself[n] and n not in crossed:
+            continue
+        if n in crossed:
+            ms = t.modes[itself[n]]
+            ways = [dict(pairs(n, m if i else None)) for i, m in enumerate(ms)]
+            part = ["%s: %s;" % (p, " ".join("var(%s, %s)" % (switch(itself[n], m), w.get(p, ways[0].get(p, "initial"))) for m, w in zip(ms, ways))) for p in dict.fromkeys(p for w in ways for p in w)]
+        else:
+            part = lines(n, t.own(n))
+        follow.setdefault(", ".join([":root"] + ["[data-%s]" % d for d in t.modes if d in dims[n]]), []).extend(part)
+    return [b for b in first + rest + list(follow.items()) if b[1]]
 
 
 def css_name(name, tiers):
@@ -415,13 +462,7 @@ def export(t, to):
             return ["%s-%s: %s;" % (c, re.sub(r"([A-Z])", lambda m: "-" + m.group(1).lower(), k), css(v)) for k, v in value.items()]
         return ["%s: %s;" % (c, css(value))]
     if to == "css":
-        out = [":root {"] + ["  " + l for n in order for l in lines(n, t.own(n))] + ["}"]
-        for dim, ms in t.modes.items():
-            for m in ms[1:]:
-                part = ["  " + l for n in order if m in ((t.all[n].get("$extensions") or {}).get("xnm.modes") or {}) for l in lines(n, t.own(n, m))]
-                if part:
-                    out += ['[data-%s="%s"] {' % (dim, m)] + part + ["}"]
-        return "\n".join(out) + "\n"
+        return "".join("%s {\n%s}\n" % (sel, "".join("  %s\n" % l for l in part)) for sel, part in css_blocks(t, order, lines))
     if to == "js":
         return "export const tokens = " + json.dumps({".".join(n.split(".")[1:]): "var(%s)" % css_name(n, t.tier) for n in order if t.tier_of(n) != "primitive"}, indent=2) + ";\n"
     if to == "flat":

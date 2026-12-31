@@ -79,6 +79,8 @@ python token_tool.py inventory index.html style.css --tokens tokens.json
 python token_tool.py diff old.json new.json --pages index.html
 python token_tool.py export tokens.json --to css --out tokens.css
 ```
+In the CSS a mode is a mark on any element: `<html data-theme="dark">` for the page, `<section data-theme="light" data-brand="b">` for a part of it. Parts may lie in each other in any order.
+
 | Code | Finds |
 | --- | --- |
 | TKN-01, 02 | A key that stands twice, a token outside the tiers |
