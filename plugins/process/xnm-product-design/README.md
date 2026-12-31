@@ -35,7 +35,15 @@ If no skill starts, name it: `xnm`, in Claude Code `/xnm-product-design:xnm`. Al
 | Hand over to developers | A checked design and its specification | `xnm-before-handover`, `xnm-write-spec` |
 | Accept what was built | Scenarios for the acceptance test, or a report from its notes | `xnm-uat` |
 
-These ten are ready-made starts. Behind them stand skills for strategy, business analysis, interaction, layout, colour, type, icons, motion, charts, design systems, product texts, accessibility and work in Figma: [all skills](https://github.com/xuannm/product-design-skills/blob/main/SKILLS.md).
+**Also worth asking for:**
+
+- **Work under pressure:** control rooms, service desks, dispatch. What people must know for each decision, and how they find back after an interruption.
+- **Business processes in BPMN:** drawn, walked for dead ends and for parties that wait for each other, and saved as a `.bpmn` file for other tools.
+- **Photographs and illustrations:** what they say and promise, directions for the photographer, one manner for everybody who draws.
+- **Every window size:** what stays, moves or changes from a phone to a wide screen, and with large text.
+- **Product strategy:** what sets the product apart, what to give up for it, what one customer brings and costs, what to charge for.
+
+The ten in the table are ready-made starts. Behind them stand skills for strategy, business analysis, interaction, layout, colour, type, icons, motion, charts, design systems, product texts, accessibility and work in Figma: [all skills](https://github.com/xuannm/product-design-skills/blob/main/SKILLS.md).
 
 **Knowledge of a field** joins only when your request belongs there: fintech, e-commerce, health, SaaS, travel, mobility, property, smart home, robotics, data privacy and law.
 

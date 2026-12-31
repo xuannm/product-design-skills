@@ -11,6 +11,9 @@ Ask the question you have. Nobody has to know a framework, and a question gets a
 | an honest size | "How many people could this be for?" | the calculation, with every assumption named |
 | an idea judged | "Does this idea for sharing tools make sense?" | what is unclear, what would sink it, how to test it |
 | the right people to ask | "I can reach our newsletter readers. Is that enough?" | whom you miss, and what you may say afterwards |
+| to stay ahead | "What do we have that a bigger company could not simply rebuild?" | what is an advantage and what is only a lead, and what it costs to keep |
+| a price | "Our tuning app is free. What could cost money, and for whom?" | the unit to charge by, the packages, what one customer brings and costs |
+| to know if it fits | "Do people need us, or do they only like us?" | for which group it fits, on which acts of theirs that rests, what follows |
 | more use | "We built a calendar and hardly anybody opens it. Why?" | the step where people are lost, and what fits there |
 | something that adapts | "Could the app guess what people need next?" | whether it is worth it, and what happens when the guess is wrong |
 | to measure | "How will we know in autumn that this was right?" | a few measures that mean one thing, and one that must not get worse |
