@@ -1,12 +1,25 @@
 ---
 name: xnm-ai-experience-review
-description: "Review the experience of an AI feature in an app or web product. Use on designs, prototypes, transcripts or a live product. Not for copy alone (xnm-writing-review); for legal transparency duties add the legal pack."
+description: "Design or review the experience of an AI feature: assistant, generated content, an agent that acts, automatic work that people approve or take over. Use from the first idea to the live product. Not for guesses and personalisation without a model that writes or acts (xnm-interaction-flow-design) or copy alone (xnm-writing-review); for legal transparency duties add the legal pack."
 user-invocable: false
 ---
 
 # AI Experience Review
 
-Use when a product talks, generates or acts through an AI model. Such features fail differently from ordinary interfaces: the output varies, can be wrong with confidence, and may take actions. The review looks at how the design sets expectations, keeps the person in control and recovers from failure.
+Use when a product talks, generates or acts through an AI model. Such features fail differently from ordinary interfaces: the output varies, can be wrong with confidence, and may take actions. Design and review look at the same things: how it sets expectations, keeps the person in control and recovers from failure.
+
+## The brief first
+Something new needs a brief, taken first from the request, the material and this conversation, as far as it matters here: who uses it, in what situation, in what product; what they can do afterwards that they cannot now; which part, where it runs, what is fixed; what the result is. The name of a feature is none. **Thin brief:** first the desk research, planned and done, then findings with sources and a proposal with reasons; only then ask what is left and the user alone knows, never what a search or the trade answers, a later step needs, or no professional would choose. One to four questions a round, the weightiest first, as choices to click where a tool allows it, else by number and letter, your own choice first, "you choose for me" last. Stop and wait: no draft, no file. Several steps: name them, have them confirmed, stop where one rests on a choice. **No questions** when the user wants none (assumptions then stand first), the brief is settled, or the job is small and clear: one text, one state, a named change, a review.
+
+## Design or review?
+| The user has | Read | Result |
+|---|---|---|
+| an idea, a goal, "add AI to this" | `references/design-start.md` | the job, the form, behaviour by examples |
+| something that acts, takes many steps, runs in the background or starts by itself | also `references/agents.md` | mode for each action, one task from start to end, states |
+| people who approve, watch or take over | also `references/oversight.md` | where they stand, what they see, the handover |
+| a design, prototype, transcript or live product to judge | the process and checks below; for a proposed fix, the page above that fits | findings |
+
+One question ("should it ask before sending?") gets its answer from the one page, without the rest. A design is held against the checks before it is handed over; what engineering has not confirmed stays an open question. It reads mail, files or data about people: the privacy pack too, where it is there.
 
 ## Industry
 Written for any industry. One is named or shown (`--fintech`, `Industry: health`, the product itself): apply on top each pack that is there, `xnm-<industry>-pack` or a file the user attached: its `references/xnm-ai-experience-review.md`, else its `references/domain-brief.md`. The stricter rule wins, a problem is reported once, packs are named. No pack: say so, go on, list what a specialist should check. Ask only if the industry is unclear and changes the result, once.
@@ -26,7 +39,7 @@ Written for any industry. One is named or shown (`--fintech`, `Industry: health`
 - What the feature is for, what it can and cannot do, which actions it may take and with what permissions.
 - The system's known limits: sources it uses, how fresh they are, what it remembers.
 
-## Process
+## Process of a review
 1. State the feature's job and its limits in two sentences. If the team cannot, that is the first finding.
 2. Walk the main tasks, then the awkward ones: an out-of-scope request, an ambiguous one, a wrong answer, a refusal, a slow or failed response, an action the person did not intend.
 3. Apply the checks; quote the screen or the transcript turn as evidence.
@@ -68,11 +81,16 @@ Written for any industry. One is named or shown (`--fintech`, `Industry: health`
 ### Actions (agents)
 | Code | Check | Level |
 |---|---|---|
-| AIX-17 | Before an action that sends, pays, deletes, publishes or changes settings, the system shows exactly what it will do and waits for a yes | C |
+| AIX-17 | Before an action that sends, pays, deletes, publishes or changes settings, the system shows exactly what it will do and waits for a yes, or acts inside a rule the person has set for this kind of act, with a limit, and reports it | C |
 | AIX-18 | Permissions are granted per scope and can be revoked; the default is the narrowest | C |
 | AIX-19 | A running task shows its steps, can be paused or stopped, and reports the real result, including partial failure | M |
 | AIX-20 | Actions can be undone where the system allows; where not, the person is told before | C |
 | AIX-21 | Instructions found inside content (a page, a file, an email) are never followed as if the person gave them; the design shows where an instruction came from | C |
+| AIX-26 | How much is done without asking is settled for each kind of action by what a mistake costs and whether it can be undone; it can be seen and changed, and never grows by itself | C |
+| AIX-27 | A request for approval shows the act itself, what is unusual and the way back, and lets the person change it or ask for another way; requests are few enough to be read, and a yes holds only for what was shown | M |
+| AIX-28 | Work in the background is found again in one place, says when it needs the person, and has a settled safe end when nobody answers; silence is never a yes | C |
+| AIX-29 | What starts by itself has a trigger in plain words, limits for number, money and time, and one switch that stops it all | C |
+| AIX-30 | When a person takes over, they get what was wanted, done, promised and is open; the other side need not repeat it; it is clear who acts | M |
 
 ### Memory, privacy and trust
 | Code | Check | Level |
@@ -112,6 +130,8 @@ Summary: C · M · m
 ## To verify
 ```
 Add for agents: a table of actions (action, reach, confirmation, undo).
+
+For a design, instead: decision and reasons first, then what the section "Hand over" of each page used names, open questions with owner, and what the checks still find. An idea of a sentence or two gets the job, the table of actions and one task from start to end, no more.
 
 ---
 

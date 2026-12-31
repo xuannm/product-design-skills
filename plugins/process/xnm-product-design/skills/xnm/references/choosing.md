@@ -62,6 +62,7 @@ Read this when two or more skills still fit after you have read their descriptio
 | "Is this concept any good", "how do we test the idea", "whom do we ask", "is the sample representative" | `xnm-discovery-plan` | `xnm-usability-test-plan`, whether people get through it; `xnm-ux-statistics`, for the calculation |
 | "Why does nobody use this", "should we make a tour", "how do more people start using it" | `xnm-onboarding-design` | `xnm-conversion-review`, when visitors do not sign up or buy; `xnm-behavior-analytics-review`, when an export has to be read first |
 | "Should this be personalised", "can it do this by itself" | `xnm-interaction-flow-design` | `xnm-ai-experience-review`, when it writes, talks or acts through a model |
+| "Design our AI agent", "add an assistant", "when should it ask first", "who approves what the AI does", "hand over to a person" | `xnm-ai-experience-review`, which designs as well as judges | `xnm-interaction-flow-design`, for steps without AI; `xnm-business-process-model`, for who does what in the firm |
 | "Which design principles fit our product" | `xnm-ux-strategy` | `xnm-heuristic-evaluation`, which judges a design by general principles |
 | "Draw the use cases" | `xnm-use-case-model` | `xnm-use-case-writer`, which writes the steps of each one |
 | "Map the process" | `xnm-business-process-model` | `xnm-journey-map-service-blueprint`, which follows one customer's experience |

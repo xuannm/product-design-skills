@@ -130,7 +130,7 @@ What codes and errors of a service mean for the person: `responses.md` in the re
 
 # Interfaces that adapt, suggest or act by themselves
 
-For: should this be personalised, "for you", next best action, smart defaults, shortcuts by use, automation. A feature that writes or talks: also `xnm-ai-experience-review`.
+For: should this be personalised, "for you", next best action, smart defaults, shortcuts by use, automation. A feature that writes, talks or acts through a model: `xnm-ai-experience-review`, for an agent its `agents.md`.
 
 ## First: is it needed?
 Leave it out when the main task is already short, when nearly everybody does the same, or when plain means do it: the last value, recent things, a favourite the person sets, a good order. Name the gain in seconds, steps or errors **against that plain way**. Data that would have to be collected and time to build are the price.

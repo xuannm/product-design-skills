@@ -1,0 +1,90 @@
+{
+ "about": "Do requests to design an AI agent, automatic work or the people around it reach the AI skill, and do requests without a model stay away from it? Outcomes were written on 31 December 2026 before any run, by the session that changed the skill. Fields and rules: README.md",
+ "requests": [
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [
+    "xnm-state-machine-model",
+    "xnm-notification-design",
+    "xnm-interaction-flow-design"
+   ],
+   "id": "AG01",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-ai-experience-review"
+   ],
+   "not": [
+    "xnm-review-orchestrator"
+   ],
+   "request": "We want an agent that chases unpaid invoices for small firms: it reads the bookkeeping, writes to customers and can agree payment plans. Nothing is drawn yet. What should it be allowed to do alone, and what does the owner see?",
+   "attached": "none",
+   "critical": [
+    "sets how much it does alone for each kind of action, not for the whole agent",
+    "says what happens when the owner does not answer",
+    "treats payment plans as heavier than reminders"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [
+    "xnm-interaction-flow-design"
+   ],
+   "id": "AG02",
+   "set": "development",
+   "language": "vi",
+   "expect": [
+    "xnm-ai-experience-review"
+   ],
+   "not": [
+    "xnm-business-process-model"
+   ],
+   "request": "Nhân viên bên mình phải duyệt mấy trăm đề xuất hoàn tiền do AI soạn mỗi ngày, giờ ai cũng bấm đồng ý cho xong. Thiết kế lại chỗ này sao cho người ta thật sự kiểm tra?",
+   "attached": "none",
+   "critical": [
+    "lowers the number of requests before it improves the window",
+    "shows what is unusual in a case",
+    "proposes to measure with cases that hold a known mistake"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [
+    "xnm-notification-design"
+   ],
+   "id": "AG03",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-interaction-flow-design"
+   ],
+   "not": [
+    "xnm-ai-experience-review"
+   ],
+   "request": "Every Monday our system sends the stock report by itself. Where can people see whether it ran, and pause it over the holidays?",
+   "attached": "none",
+   "critical": [
+    "designs the schedule with last and next run",
+    "adds no AI"
+   ]
+  }
+ ]
+}

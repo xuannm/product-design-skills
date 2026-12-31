@@ -45,6 +45,7 @@ Read this when the question is where in the work somebody stands and what to sta
 | | How should one small moment, or motion, behave? | `xnm-microinteraction-design` or `xnm-motion-design-spec` | |
 | | Touch, mouse, keyboard: targets, gestures, shortcuts | `xnm-input-and-gesture-design` | `xnm-accessibility-review` |
 | | What deserves a notification, and when do we ask permission? | `xnm-notification-design` | |
+| | An AI assistant or agent: what it does by itself, when it asks, who takes over | `xnm-ai-experience-review` | `xnm-interaction-flow-design`, `xnm-state-machine-model` |
 | | How do new users reach first value? | `xnm-onboarding-design` | `xnm-usability-test-plan` |
 | Design the look | What should it look like at all; three concepts; a direction from a moodboard | `xnm-art-direction` | `xnm-design-workflows` (WF-11) |
 | | Spacing, grid, type, colour, icons as a system | `xnm-layout-grid-design`, `xnm-typography-system`, `xnm-color-system`, `xnm-iconography-design` | `xnm-design-tokens` |

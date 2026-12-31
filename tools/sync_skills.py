@@ -96,7 +96,7 @@ BRIEF_SKILLS = {"xnm-interaction-flow-design", "xnm-information-architecture", "
                 "xnm-responsive-adaptive-design", "xnm-visual-hierarchy-design", "xnm-data-visualization-design", "xnm-ideation", "xnm-search-ux-review",
                 "xnm-prototype-plan", "xnm-figma-production", "xnm-figma-to-prototype", "xnm-presentation-website",
                 "xnm-component-spec", "xnm-concept-to-system", "xnm-color-system", "xnm-typography-system", "xnm-iconography-design",
-                "xnm-journey-map-service-blueprint", "xnm-ux-strategy"}
+                "xnm-journey-map-service-blueprint", "xnm-ux-strategy", "xnm-ai-experience-review"}
 
 # Real use: the states nobody asked for by name. One short text for the skills that make something.
 REAL = (

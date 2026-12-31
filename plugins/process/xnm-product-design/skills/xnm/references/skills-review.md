@@ -3,7 +3,7 @@
 Generated from the descriptions of the skills by `tools/sync_skills.py`. It lists what the library holds, not what is installed. "Not" names the neighbours that a request may belong to instead.
 
 - `xnm-accessibility-review`: Accessibility review of an app or web design, or of a live page, against WCAG 2.2 level A and AA. Not: `xnm-mobile-app-audit`, `xnm-web-audit`, `xnm-browser-check`
-- `xnm-ai-experience-review`: Review the experience of an AI feature in an app or web product. Not: `xnm-writing-review`
+- `xnm-ai-experience-review`: Design or review the experience of an AI feature: assistant, generated content, an agent that acts, automatic work that people approve or take over. Not: `xnm-interaction-flow-design`, `xnm-writing-review`
 - `xnm-browser-check`: Open a prototype or web page in a real browser: pictures at several sizes, a click through its flows, and measured cut text, overlaps …. Not: `xnm-visual-design-review`, `xnm-accessibility-review`, `xnm-ui-pixel-qa`, `xnm-prototype-test-readiness`, `xnm-figma-to-prototype`, `xnm-design-build-parity`
 - `xnm-conversion-review`: Review a landing page, sign-up, pricing page or checkout for what keeps visitors from completing its action; every fix is a hypothesis to test. Not: `xnm-persuasive-design-review`, `xnm-ab-test-plan`
 - `xnm-design-build-parity`: Compare the real build with the approved design: differences marked on the picture, defect list or workbook, retest of a new build, states nobody …. Not: `xnm-usability-test-plan`, `xnm-ui-pixel-qa`, `xnm-design-system-lint`, `xnm-design-change-log`

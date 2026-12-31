@@ -57,6 +57,7 @@ One skill is the normal case, loaded straight from here. A second joins only whe
 | What a person goes through over time and channels | `xnm-journey-map-service-blueprint` |
 | Steps of a task; structure of a product | `xnm-interaction-flow-design`; `xnm-information-architecture` |
 | A form; a table, chart or dashboard | `xnm-form-design`; `xnm-data-visualization-design` |
+| An AI assistant or agent, designed or judged | `xnm-ai-experience-review` |
 | A look; a screen composed anew | `xnm-art-direction`; `xnm-visual-hierarchy-design` |
 | Something to click, a page | `xnm-figma-to-prototype` |
 | Layers in Figma; a design system out of a look | `xnm-figma-production`; `xnm-concept-to-system` |
@@ -353,6 +354,7 @@ Read this when two or more skills still fit after you have read their descriptio
 | "Is this concept any good", "how do we test the idea", "whom do we ask", "is the sample representative" | `xnm-discovery-plan` | `xnm-usability-test-plan`, whether people get through it; `xnm-ux-statistics`, for the calculation |
 | "Why does nobody use this", "should we make a tour", "how do more people start using it" | `xnm-onboarding-design` | `xnm-conversion-review`, when visitors do not sign up or buy; `xnm-behavior-analytics-review`, when an export has to be read first |
 | "Should this be personalised", "can it do this by itself" | `xnm-interaction-flow-design` | `xnm-ai-experience-review`, when it writes, talks or acts through a model |
+| "Design our AI agent", "add an assistant", "when should it ask first", "who approves what the AI does", "hand over to a person" | `xnm-ai-experience-review`, which designs as well as judges | `xnm-interaction-flow-design`, for steps without AI; `xnm-business-process-model`, for who does what in the firm |
 | "Which design principles fit our product" | `xnm-ux-strategy` | `xnm-heuristic-evaluation`, which judges a design by general principles |
 | "Draw the use cases" | `xnm-use-case-model` | `xnm-use-case-writer`, which writes the steps of each one |
 | "Map the process" | `xnm-business-process-model` | `xnm-journey-map-service-blueprint`, which follows one customer's experience |
@@ -785,7 +787,7 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 Generated from the descriptions of the skills by `tools/sync_skills.py`. It lists what the library holds, not what is installed. "Not" names the neighbours that a request may belong to instead.
 
 - `xnm-accessibility-review`: Accessibility review of an app or web design, or of a live page, against WCAG 2.2 level A and AA. Not: `xnm-mobile-app-audit`, `xnm-web-audit`, `xnm-browser-check`
-- `xnm-ai-experience-review`: Review the experience of an AI feature in an app or web product. Not: `xnm-writing-review`
+- `xnm-ai-experience-review`: Design or review the experience of an AI feature: assistant, generated content, an agent that acts, automatic work that people approve or take over. Not: `xnm-interaction-flow-design`, `xnm-writing-review`
 - `xnm-browser-check`: Open a prototype or web page in a real browser: pictures at several sizes, a click through its flows, and measured cut text, overlaps …. Not: `xnm-visual-design-review`, `xnm-accessibility-review`, `xnm-ui-pixel-qa`, `xnm-prototype-test-readiness`, `xnm-figma-to-prototype`, `xnm-design-build-parity`
 - `xnm-conversion-review`: Review a landing page, sign-up, pricing page or checkout for what keeps visitors from completing its action; every fix is a hypothesis to test. Not: `xnm-persuasive-design-review`, `xnm-ab-test-plan`
 - `xnm-design-build-parity`: Compare the real build with the approved design: differences marked on the picture, defect list or workbook, retest of a new build, states nobody …. Not: `xnm-usability-test-plan`, `xnm-ui-pixel-qa`, `xnm-design-system-lint`, `xnm-design-change-log`
@@ -919,6 +921,7 @@ Read this when the question is where in the work somebody stands and what to sta
 | | How should one small moment, or motion, behave? | `xnm-microinteraction-design` or `xnm-motion-design-spec` | |
 | | Touch, mouse, keyboard: targets, gestures, shortcuts | `xnm-input-and-gesture-design` | `xnm-accessibility-review` |
 | | What deserves a notification, and when do we ask permission? | `xnm-notification-design` | |
+| | An AI assistant or agent: what it does by itself, when it asks, who takes over | `xnm-ai-experience-review` | `xnm-interaction-flow-design`, `xnm-state-machine-model` |
 | | How do new users reach first value? | `xnm-onboarding-design` | `xnm-usability-test-plan` |
 | Design the look | What should it look like at all; three concepts; a direction from a moodboard | `xnm-art-direction` | `xnm-design-workflows` (WF-11) |
 | | Spacing, grid, type, colour, icons as a system | `xnm-layout-grid-design`, `xnm-typography-system`, `xnm-color-system`, `xnm-iconography-design` | `xnm-design-tokens` |

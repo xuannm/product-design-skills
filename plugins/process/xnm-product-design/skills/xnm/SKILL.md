@@ -54,6 +54,7 @@ One skill is the normal case, loaded straight from here. A second joins only whe
 | What a person goes through over time and channels | `xnm-journey-map-service-blueprint` |
 | Steps of a task; structure of a product | `xnm-interaction-flow-design`; `xnm-information-architecture` |
 | A form; a table, chart or dashboard | `xnm-form-design`; `xnm-data-visualization-design` |
+| An AI assistant or agent, designed or judged | `xnm-ai-experience-review` |
 | A look; a screen composed anew | `xnm-art-direction`; `xnm-visual-hierarchy-design` |
 | Something to click, a page | `xnm-figma-to-prototype` |
 | Layers in Figma; a design system out of a look | `xnm-figma-production`; `xnm-concept-to-system` |
