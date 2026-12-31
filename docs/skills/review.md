@@ -325,9 +325,9 @@ Three habits follow and all skills here share them. Each finding has a place, a 
 
 **The heart of it.** A build is a translation. It is never the same, and need not be. The question is whether something was lost on the way that people notice.
 
-**Foundation.** A comparison needs a tolerance fixed beforehand; else every difference is a fault or none. *Evidence: craft.* **In the skill:** same state on both sides, then what people notice.
+**Foundation.** A comparison needs a tolerance fixed beforehand; else every difference is a fault or none. For rights, [OWASP 2025](sources.md#owasp25) says that the service has to refuse, not only the screen. *Evidence: craft.* **In the skill:** same state on both sides, then what people notice; and a decided rule is tried the forbidden way.
 
-**Why in this order.** First it is made sure that one compares the same thing: same version, state, width and text. Otherwise one finds differences that are none. A script marks them on the picture, a person ranks them. Sometimes the build is right and the design is the thing to change.
+**Why in this order.** First it is made sure that one compares the same thing: same version, state, width and text. Otherwise one finds differences that are none. A script marks them on the picture, a person ranks them. Sometimes the build is right and the design is the thing to change. A rule is not proved by a hidden button: somebody without the right tries it, and the service has to refuse. That is no security test.
 
 - **Easy mistake:** eighty tickets for one pixel each, and the developers stop reading.
 - **Not for:** whether the design itself was good.

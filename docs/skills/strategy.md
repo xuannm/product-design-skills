@@ -49,7 +49,7 @@ Most waste in design is good work on the wrong thing. It happens because a solut
 
 **Foundation.** [Howard 1966](sources.md#howard66): information has a value only if it can change a choice, and it can be worth less than it costs. [Mitchell and others 1989](sources.md#mitchell89) found that people name more reasons when they imagine that something has already happened. *Evidence: strong.* **In the skill:** decision first, method last; and one looks back from an imagined failure.
 
-**Why in this order.** A solution in the request is turned back into its problem. Then comes the decision, then three lists: known, assumed, unknown. The study goes to what is uncertain and would hurt most if wrong. The method is chosen last, since it follows from the question.
+**Why in this order.** A solution in the request is turned back into its problem. Then comes the decision, then three lists: known, assumed, unknown. The study goes to what is uncertain and would hurt most if wrong. The method is chosen last, since it follows from the question. Before a plan starts, one imagines that it has failed and asks why; each cause taken on changes the plan today.
 
 - **Easy mistake:** "We need a survey." That is an answer; what was the question?
 - **Not for:** holding the talks themselves, or drawing the solution.
@@ -64,9 +64,9 @@ Most waste in design is good work on the wrong thing. It happens because a solut
 
 **The heart of it.** Strategy is choosing what not to do, as Michael Porter taught. An advantage is what others cannot copy or do not want to, because it would cost them what they live from. "Simple and modern" is no direction: nobody would choose the opposite.
 
-**Foundation.** [Porter 1996](sources.md#porter96): strategy means choosing to be different, and giving something up for it. *Evidence: model.* **In the skill:** each direction names what it leaves out and for whom it is not.
+**Foundation.** [Porter 1996](sources.md#porter96): strategy means choosing to be different, and giving something up for it. [Moore 1991](sources.md#moore91) says the same of the first customers: one narrow group, in which one member hears of the other. *Evidence: model.* **In the skill:** each direction names what it leaves out and for whom it is not.
 
-**Why in this order.** Diagnosis comes before the vision, or the vision heals an illness nobody has. Whoever pays, decides and uses are kept apart, since they are often three people. Each bet names the assumption that would bring it down, and that one is tested first.
+**Why in this order.** Diagnosis comes before the vision, or the vision heals an illness nobody has. Whoever pays, decides and uses are kept apart, since they are often three people. Each bet names the assumption that would bring it down, and that one is tested first. The first customers are chosen in the same way: few, near to each other, with a reason to act now.
 
 - **Easy mistake:** being first, or having many users, taken for a protection.
 - **Not for:** ranking a list, or a plan with dates.

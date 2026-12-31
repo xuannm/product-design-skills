@@ -21,7 +21,7 @@ One drawing cannot show everything, as one photograph cannot show a house. So th
 
 **Foundation.** [Zave and Jackson 1997](sources.md#zave97) separate what shall be true in the world from what the machine does, and from what one merely assumes about the world. *Evidence: strong.* **In the skill:** need, demand and assumption stand apart.
 
-**Why in this order.** First who is concerned, since a forgotten group speaks up after the launch. Then every statement is collected with its source, and the need is asked for behind it. Kinds are kept apart: why the organisation does it, what people need, what the thing must do. Then contradictions are shown, not smoothed. What was never said is a question and never quietly added.
+**Why in this order.** First who is concerned, since a forgotten group speaks up after the launch. Then every statement is collected with its source, and the need is asked for behind it. Kinds are kept apart: why the organisation does it, what people need, what the thing must do. Then contradictions are shown, not smoothed. What was never said is a question and never quietly added. A heap of customer requests is sorted by the difficulty behind them, not by the function they name, and those who asked get an answer.
 
 - **Easy mistake:** "The system shall be user-friendly." No test can fail it, so it asks for nothing.
 - **Not for:** the specification of finished screens.
@@ -68,7 +68,7 @@ One drawing cannot show everything, as one photograph cannot show a house. So th
 
 **Foundation.** [Little 1961](sources.md#little61) proved it: what lies in a process equals what comes in per time, times how long it stays. So waiting work can be counted. *Evidence: strong.* **In the skill:** time is written on the lines between the steps, too.
 
-**Why in this order.** A trigger and all ends come first, the unhappy ones too. Steps are written in a table before drawing, one action by one role. What nobody decides is asked for: no answer comes, somebody cancels midway. A script then walks every way through and finds where work gets stuck. That shows the drawing is free of such faults, not that it is how people work. For that somebody who does the work has to look at it.
+**Why in this order.** A trigger and all ends come first, the unhappy ones too. Steps are written in a table before drawing, one action by one role. What nobody decides is asked for: no answer comes, somebody cancels midway. A script then walks every way through and finds where work gets stuck. That shows the drawing is free of such faults, not that it is how people work. For that somebody who does the work has to look at it. Between two organisations each keeps its own drawing, and only messages cross.
 
 - **Easy mistake:** drawing the process of the handbook.
 - **Not for:** the life of one object, or the talk between systems.

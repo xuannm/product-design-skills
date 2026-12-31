@@ -15,9 +15,9 @@ A picture shows one moment, a product lives in all of them. Between the two lies
 
 **The heart of it.** Alistair Cockburn taught to write a use case as a contract over behaviour: a goal, a way there, and every end. The good end takes ten minutes to write. The others are the work.
 
-**Foundation.** [Cockburn 2000](sources.md#cockburn00): a use case is an agreement about behaviour, with every way it can end. *Evidence: model.* **In the skill:** good way first, then each step is asked what can go wrong.
+**Foundation.** [Cockburn 2000](sources.md#cockburn00): a use case is an agreement about behaviour, with every way it can end. [Wake 2003](sources.md#wake03) gave six marks of a good story, among them small and testable. *Evidence: model.* **In the skill:** good way first, then each step is asked what can go wrong.
 
-**Why in this order.** First who wants what and in which state the thing is, since a locked account has another story. Then steps, one person or the system, one act. At each step: what else could happen here? Each branch comes back or has an end that says what is true now. Money taken or not?
+**Why in this order.** First who wants what and in which state the thing is, since a locked account has another story. Then steps, one person or the system, one act. At each step: what else could happen here? Each branch comes back or has an end that says what is true now. If the team works with stories, the use case is cut along its ways, and afterwards one counts back whether each way has a story. Money taken or not?
 
 - **Easy mistake:** colours and buttons in the steps. They change every month, the goal does not.
 - **Not for:** the map of all goals.

@@ -77,12 +77,14 @@ Every work named in the lectures, once. What these works say is told here in our
 | <a id="miller68"></a>Miller 1968 | R. B. Miller, “Response time in man-computer conversational transactions”, AFIPS. [Record](https://doi.org/10.1145/1476589.1476628) | `xnm-microinteraction-design` | read in part for the skill, see its sources |
 | <a id="minto"></a>Minto 1978 | B. Minto, The Pyramid Principle. | `xnm-findings-presentation` | book or essay, not opened for these pages |
 | <a id="mitchell89"></a>Mitchell and others 1989 | D. J. Mitchell, J. E. Russo, N. Pennington, “Back to the future: temporal perspective in the explanation of events”, Journal of Behavioral Decision Making. [Record](https://doi.org/10.1002/bdm.3960020103) | `xnm-discovery-plan` | record checked |
+| <a id="moore91"></a>Moore 1991 | G. A. Moore, Crossing the Chasm. | `xnm-ux-strategy` | book or essay, not opened for these pages |
 | <a id="naur85"></a>Naur 1985 | P. Naur, “Programming as theory building”, Microprocessing and Microprogramming. [Record](https://doi.org/10.1016/0165-6074%2885%2990032-8) | `xnm-spec-writer` | record checked |
 | <a id="nielsen93"></a>Nielsen and Landauer 1993 | J. Nielsen, T. K. Landauer, “A mathematical model of the finding of usability problems”, INTERCHI. [Record](https://doi.org/10.1145/169059.169166) | `xnm-usability-test-plan` | record checked |
 | <a id="nielsen90"></a>Nielsen and Molich 1990 | J. Nielsen, R. Molich, “Heuristic evaluation of user interfaces”, CHI. [Record](https://doi.org/10.1145/97243.97281) | `xnm-heuristic-evaluation` | record checked |
 | <a id="nisbett77"></a>Nisbett and Wilson 1977 | R. E. Nisbett, T. D. Wilson, “Telling more than we can know”, Psychological Review. [Record](https://doi.org/10.1037/0033-295X.84.3.231) | `xnm-user-interviews` | record checked |
 | <a id="nissenbaum10"></a>Nissenbaum 2010 | H. Nissenbaum, Privacy in Context. | `xnm-privacy-pack` | book or essay, not opened for these pages |
 | <a id="oliver13"></a>Oliver 2013 | M. Oliver, “The social model of disability: thirty years on”, Disability & Society. [Record](https://doi.org/10.1080/09687599.2013.818773) | `xnm-accessibility-review` | record checked |
+| <a id="owasp25"></a>OWASP 2025 | OWASP Foundation, Top 10: A01 Broken Access Control. [Record](https://owasp.org/Top10/2025/A01_2025-Broken_Access_Control/) | `xnm-design-build-parity` | read in part for the skill, see its sources |
 | <a id="parnas72"></a>Parnas 1972 | D. L. Parnas, “On the criteria to be used in decomposing systems into modules”, Communications of the ACM. [Record](https://doi.org/10.1145/361598.361623) | opening lecture, `xnm-business-rules-decision-model`, `xnm-design-system-foundations`, `xnm-design-tokens`, `xnm-figma-production` | record checked |
 | <a id="parnas76"></a>Parnas 1976 | D. L. Parnas, “On the design and development of program families”, IEEE Transactions on Software Engineering. [Record](https://doi.org/10.1109/TSE.1976.233797) | `xnm-theming-multibrand` | record checked |
 | <a id="perrow84"></a>Perrow 1984 | C. Perrow, Normal Accidents. | `xnm-abnormal-case-finder` | book or essay, not opened for these pages |
@@ -105,6 +107,7 @@ Every work named in the lectures, once. What these works say is told here in our
 | <a id="tversky02"></a>Tversky and others 2002 | B. Tversky, J. B. Morrison, M. Betrancourt, “Animation: can it facilitate?”, International Journal of Human-Computer Studies. [Record](https://doi.org/10.1006/ijhc.2002.1017) | `xnm-motion-design-spec` | record checked |
 | <a id="virzi96"></a>Virzi and others 1996 | R. A. Virzi, J. L. Sokolov, D. Karis, “Usability problem identification using both low- and high-fidelity prototypes”, CHI. [Record](https://doi.org/10.1145/238386.238516) | `xnm-prototype-plan` | record checked |
 | <a id="wagemans12"></a>Wagemans and others 2012 | J. Wagemans and others, “A century of Gestalt psychology in visual perception: I”, Psychological Bulletin. [Record](https://doi.org/10.1037/a0029333) | `xnm-visual-design-review` | record checked |
+| <a id="wake03"></a>Wake 2003 | B. Wake, “INVEST in good stories, and SMART tasks”, XP123. | `xnm-use-case-writer` | read in part for the skill, see its sources |
 | <a id="zave97"></a>Zave and Jackson 1997 | P. Zave, M. Jackson, “Four dark corners of requirements engineering”, ACM Transactions on Software Engineering and Methodology. [Record](https://doi.org/10.1145/237432.237434) | `xnm-requirements-analysis` | record checked |
 
 ---
