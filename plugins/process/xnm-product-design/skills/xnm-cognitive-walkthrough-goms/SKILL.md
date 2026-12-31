@@ -1,6 +1,6 @@
 ---
 name: xnm-cognitive-walkthrough-goms
-description: "Expert inspection of one task, step by step, with no users. Use to predict where a first-time user will fail and how long an expert will take, before testing. Not for a broad review against principles (xnm-heuristic-evaluation), and not for testing with real people (xnm-usability-test-plan)."
+description: "Expert inspection of one task, step by step, with no users. Use to predict where a first-time user will fail, what anybody could do wrong where an error is costly, and how long an expert will take, before testing. Not for a broad review against principles (xnm-heuristic-evaluation), and not for testing with real people (xnm-usability-test-plan)."
 user-invocable: false
 ---
 
@@ -28,6 +28,8 @@ For each step of the flow, answer 4 questions (Wharton, Rieman, Lewis, Polson):
 3. Will the user recognise that the control leads to the effect they want? (are the label and icon clear?)
 4. After acting, will the user understand they are closer to the goal? (feedback)
 Score each question: Pass / Risk / Fail, with the reason and the assumption about the user (persona: first-time user, older user, occasional user). A "Fail" on question 2 or 3 is where the user gives up.
+
+**A wrong step costs money, health, rights or data, or cannot be taken back:** also ask what people who know the way could do wrong at each operation, who notices and until when it can be put right: `references/predicting-errors.md`.
 
 ## Part 2 – KLM-GOMS time estimate (Card, Moran, Newell), adjusted for touch
 Operators and reference values (replace with your own measurements if any; label as estimates):
@@ -73,6 +75,7 @@ Persona · Context · Steps · Estimated total <s> · Glances <n> · Total glanc
 ## Step table
 | # | Step | Screen (node-id) | Q1 | Q2 | Q3 | Q4 | KLM string | Time | Note |
 ## Expected drop-off points and why
+## Errors that would be costly (only when looked at): operation · what goes wrong · noticed by whom · put right until · remedy
 ## Proposals to cut steps / reduce glances (estimated saving)
 ## Assumptions and limits of the estimate
 ```

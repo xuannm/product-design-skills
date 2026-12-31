@@ -163,6 +163,8 @@ The script prints them after the older measures, for the requests that have the 
 
 3 requests in [requests-component-width.json](requests-component-width.json) (`CW`) about a component in places of different width: two that need the responsive skill, one that needs the grid. Not run yet.
 
+4 requests in [requests-failure.json](requests-failure.json) (`FS`) about a failure that spreads and costly errors of practised people: two that need these pages, two that belong to states and to a test with people. Not run yet.
+
 3 requests in [requests-ai-agents.json](requests-ai-agents.json) (`AG`) about AI agents and the people around them: two that need the AI skill, one about scheduled work without AI. Not run yet.
 
 9 requests in [requests-analysis.json](requests-analysis.json) (`BA`) about business analysis: today against tomorrow, BPMN with a party outside, decisions that hang together, an ERD, a business case, what a new policy touches, models that may contradict each other, and two that belong to the technology or to a ranking. Not run yet.

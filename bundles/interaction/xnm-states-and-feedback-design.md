@@ -32,6 +32,7 @@ Use without asking what the project has said about its technology and design sys
 | Skeleton or spinner, pages or endless scrolling, lazy loading, refreshing, live values | `references/loading.md` |
 | Which "nothing" is it, null or zero, no permission, session over, files, long jobs, offline, ways back | `references/data-and-recovery.md` |
 | States that look like another product or a kit, how loud each may be, what a disabled one keeps | `references/how-states-look.md` |
+| One failure touches several screens or roles; what still works, what shows that it is over | `failure-spread.md` in the references of `xnm-abnormal-case-finder` |
 | What does 404, 409, 501 or an error of the business mean here | `responses.md` in the references of `xnm-technical-input-to-design` |
 
 Draw what differs. A state that changes one part is a variant or a note beside the screen, not another screen.

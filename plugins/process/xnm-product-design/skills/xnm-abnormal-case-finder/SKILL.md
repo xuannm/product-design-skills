@@ -1,6 +1,6 @@
 ---
 name: xnm-abnormal-case-finder
-description: "Find what a design forgot: states, screens, edge, error and abnormal cases, and small practical details of daily use, from a brief, use case, screenshots, a Figma file or an API; most harmful first, with an Excel file for the coverage of states. Use for what did I forget, which screens or details are missing, edge cases, before handover. Not for writing the use cases (xnm-use-case-writer) or the spec (xnm-spec-writer), how one flow behaves (xnm-interaction-flow-design) or designing the empty, loading and error states (xnm-states-and-feedback-design)."
+description: "Find what a design forgot: states, screens, edge, error and abnormal cases, small practical details of daily use, and how far one failure spreads, from a brief, use case, screenshots, a Figma file or an API; most harmful first, with an Excel file for the coverage of states. Use for what did I forget, which screens or details are missing, edge cases, before handover. Not for writing the use cases (xnm-use-case-writer) or the spec (xnm-spec-writer), how one flow behaves (xnm-interaction-flow-design) or designing the empty, loading and error states (xnm-states-and-feedback-design)."
 user-invocable: false
 ---
 
@@ -22,7 +22,7 @@ Written for any industry. One is named or shown (`--fintech`, `Industry: health`
 **A result that is more than a short answer is handed over as an HTML report, unasked,** kind `audit`; the reply holds its conclusion in three to five lines. **The order is fixed: overview (the answer, key figures, a picture), figures as charts, problems in short, and only then the detail**, what next, and the full list in an appendix. Never a row of findings first. A template below says what belongs in, not in which order. Before the first line read `report.md` in the references of `xnm-presentation-website`; build with its `report_site.py` (`start`, `check` without a fault, `build`), and look at it once. In the reply only: a question, one element, a quick look, or the user wants it so. A form the user names (Word, slides, Figma) is kept, in the same order. Texts checked string by string, trackers and forms stay a workbook, designs stay in the design file.
 
 ## Principles
-- How far to go, ways to find cases, the statuses, reading a Figma file, the workbook: `references/finding-cases.md`. What only happens on phones or in browsers: `references/platforms.md`.
+- How far to go, ways to find cases, the statuses, reading a Figma file, the workbook: `references/finding-cases.md`. What only happens on phones or in browsers: `references/platforms.md`. Several services, or money, rights, health or data at stake: how far one fault reaches, what still works, where it stops, how one knows it is over: `references/failure-spread.md`.
 - A complete design gets a yes. Three cases that matter are better than thirty that could be thought of.
 - Generate cases from the **situation dimension matrix** below, not by free listing.
 - Keep only cases that **can happen for this feature** and **change what the user sees or does**. Drop pure backend cases that do not affect the UI.
@@ -64,7 +64,8 @@ An industry pack gives the sector's own abnormal values for each dimension.
 2. Choose the relevant dimensions and generate cases for each step × dimension. Merge similar cases.
 3. Score priority by **Consequence** first, then by likelihood where somebody knows it; "frequency not known" is an answer, an invented one is not. Consequence: Safety / Data or money loss / Flow blocked / Annoyance. Safety or money → Critical.
 4. Check against Figma: find the frame/variant showing the case (by name, component state, screenshot). Mark: Present / Partial / Missing / Not checked / Not applicable / Blocked by missing information. Partial means part of the handling is drawn and part is not (an error message with no way to recover, a loading state with no timeout): say which part exists and which is missing. Not checked means the file, page or variant could not be read; it is not counted as Missing.
-5. For missing cases: propose the behaviour + the kind of UI to draw (toast, dialog, empty state, banner, disabled + reason) + a suggested display string (short, giving the cause and the remedy).
+5. For each Critical case that starts with a failure: what ends it, and what shows that it is over? No answer is a finding of its own (`references/failure-spread.md`).
+6. For missing cases: propose the behaviour + the kind of UI to draw (toast, dialog, empty state, banner, disabled + reason) + a suggested display string (short, giving the cause and the remedy).
 
 ## Output
 ```

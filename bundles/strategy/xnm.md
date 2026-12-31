@@ -822,7 +822,7 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 
 Generated from the descriptions of the skills by `tools/sync_skills.py`. It lists what the library holds, not what is installed. "Not" names the neighbours that a request may belong to instead.
 
-- `xnm-abnormal-case-finder`: Find what a design forgot: states, screens, edge, error and abnormal cases, and small practical details of daily use, from a brief, use case …. Not: `xnm-use-case-writer`, `xnm-spec-writer`, `xnm-interaction-flow-design`, `xnm-states-and-feedback-design`
+- `xnm-abnormal-case-finder`: Find what a design forgot: states, screens, edge, error and abnormal cases, small practical details of daily use, and how far one failure spreads …. Not: `xnm-use-case-writer`, `xnm-spec-writer`, `xnm-interaction-flow-design`, `xnm-states-and-feedback-design`
 - `xnm-design-baseline`: Freeze a design in Figma as a named baseline: version name, a saved Figma version, an inventory of every frame, and a baseline record. Not: `xnm-design-change-log`, `xnm-design-release-notes`
 - `xnm-design-change-log`: List what changed in a Figma design between two baselines and record, for each change, what, where, why, who asked and what it affects. Not: `xnm-design-baseline`, `xnm-design-decision-record`, `xnm-change-detection`, `xnm-design-build-parity`
 - `xnm-design-decision-record`: Record a design decision so that it can be found, understood and reopened: the question, options, evidence, what was chosen and why, who decided …. Not: `xnm-design-change-log`, `xnm-technical-input-to-design`, `xnm-ux-metrics-heart`, `xnm-ab-test-plan`

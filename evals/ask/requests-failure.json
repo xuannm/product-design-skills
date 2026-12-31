@@ -1,0 +1,107 @@
+{
+ "about": "Do requests about a failure that spreads, and about costly errors of practised people, reach the two skills that hold them, and stay apart from drawing states and from testing with people? Outcomes were written on 31 December 2026 before any run, by the session that changed the skills. Fields and rules: README.md",
+ "requests": [
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [
+    "xnm-states-and-feedback-design",
+    "xnm-sequence-model"
+   ],
+   "set": "development",
+   "id": "FS01",
+   "language": "en",
+   "expect": [
+    "xnm-abnormal-case-finder"
+   ],
+   "request": "Our ticket shop depends on a seat map service, a payment provider and a mail sender. If one of them goes down on a sale day, what else breaks and what can people still do?",
+   "attached": "diagram of the services and 8 screens",
+   "critical": [
+    "parts what the purchase needs from what is an extra",
+    "follows at least one fault beyond the first screen to what ends it",
+    "says what shows that the failure is over"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [
+    "xnm-abnormal-case-finder",
+    "xnm-heuristic-evaluation"
+   ],
+   "set": "development",
+   "id": "FS02",
+   "language": "vi",
+   "expect": [
+    "xnm-cognitive-walkthrough-goms"
+   ],
+   "request": "Kế toán bên mình làm quen tay rồi mà vẫn sợ chi nhầm lương cho người khác. Xem từng thao tác giúp mình chỗ nào dễ bấm sai và có kịp sửa không.",
+   "attached": "5 màn hình của bước chi lương",
+   "critical": [
+    "takes the task apart into operations",
+    "says for each error who notices it and until when it can be put right",
+    "gives no invented percentage"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "set": "development",
+   "id": "FS03",
+   "language": "en",
+   "expect": [
+    "xnm-states-and-feedback-design"
+   ],
+   "not": [
+    "xnm-cognitive-walkthrough-goms"
+   ],
+   "request": "Draw what the photo album shows while pictures are loading and when there are none yet.",
+   "attached": "one screen of the album",
+   "critical": [
+    "designs the two states",
+    "does not start an analysis of how failures spread"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "set": "development",
+   "id": "FS04",
+   "language": "en",
+   "expect": [
+    "xnm-usability-test-plan"
+   ],
+   "not": [
+    "xnm-cognitive-walkthrough-goms"
+   ],
+   "request": "Eight nurses are free next week. I want to watch them enter a prescription and see which mistakes really happen.",
+   "attached": "link to a prototype",
+   "critical": [
+    "plans a test with people",
+    "does not hand over predicted errors as the result"
+   ]
+  }
+ ]
+}
