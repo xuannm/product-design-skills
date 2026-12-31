@@ -28,7 +28,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 - Colours currently in use.
 
 ## Process
-Colours still to be chosen, or correct and muddy, dull or loud: `references/colour-with-character.md`. An agreed art direction or brand decides first.
+Colours still to be chosen: `references/colour-with-character.md`. One complaint, such as muddy, dull or loud: the table there. Mixing a palette, or the table does not cure it: `references/colour-by-eye.md`. An agreed art direction or brand decides first.
 
 1. **Audit** the colours in use and group them by hue and by what they are used for.
 2. **Choose the base hues:** neutral (most of the interface), primary (brand and main actions), and the status hues danger, warning, success and info. Add an accent only with a job for it.
@@ -69,6 +69,7 @@ Colours still to be chosen, or correct and muddy, dull or loud: `references/colo
 | CLR-09 | The palette remains distinguishable under common colour vision deficiencies |
 | CLR-11 | Every hue has a job that can be said in one sentence; greys share one hue |
 | CLR-12 | Levels are told apart by the smallest means that is seen, not by ground, line and shadow together |
+| CLR-13 | Colours are judged at their place and size; on a coloured ground quiet text takes its hue, not plain grey |
 | CLR-10 | Primary colour is reserved for the main action and key highlights |
 
 ## Where the numbers come from

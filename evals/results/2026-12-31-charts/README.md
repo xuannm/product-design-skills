@@ -12,3 +12,5 @@ Marks and reasons: [first round](marks-round1.md), [second round](marks-round2.m
 **Read as:** no clear difference. In the small model the one criterion that went with the page was that a break sign does not repair a shortened axis (T3b); that sentence is now in the skill itself. The other lost marks do not follow the rules of the page, and the marker found slips in answers of both kinds. The page was left out.
 
 **What it does not show:** the tasks are nearly solved without the page, so they cannot show a gain on harder ones. They state the figures openly; a request in which nobody mentions the trap was not tried. Two answers for each version and model, one marker, no drawn charts, no person as judge. The final wording of the skill, without the page, was not run again.
+
+**Decided later the same day:** the page is back. The tasks could not show what it is for (uncertainty, small samples, a conclusion that turns when the grouping changes), and without it the skill said nothing about these. It is opened only when one of them is at hand, so an ordinary chart costs no more.
