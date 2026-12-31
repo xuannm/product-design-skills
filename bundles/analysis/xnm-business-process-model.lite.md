@@ -38,7 +38,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
    - messages, deadlines or changes of data drive the process, or BPMN is asked for: `references/events-and-bpmn.md`, with the symbols the script draws.
 5. **Record what the diagram cannot show**, in the step table: the input and output of each step, the system used, the rule applied (`xnm-business-rules-decision-model`), and for an as-is process the time taken and the waiting time where known. Use only figures the source gives; otherwise leave the cell empty and list the question.
 6. **Analyse** an as-is process: count the handovers between lanes, find the waits, the rework loops, the steps done twice, the decisions made late, the steps with no owner. For a to-be process, say for each change which finding it answers. Today and the goal both there, or "what is missing": `references/gap-analysis.md`.
-7. **Draw** (below), look at the result, and correct it. The script also walks every way through the process and prints lines with `flow:`: repair what is stuck, runs twice, has no way out, is cut off or never reached, or say why it is meant.
+7. **Draw** (below), look at the result, and correct it. The script also walks every way through the process and prints lines with `flow:`: repair what is stuck, runs twice, has no way out, is cut off or never reached, or say why it is meant. That is the logic of the flow, no proof that the process or the BPMN is right: say so when you report it.
 8. **Confirm** with someone who does the work. An as-is model built from documents alone is marked `Unconfirmed`.
 
 ## Drawing the diagram
@@ -50,6 +50,7 @@ Read `references/diagram-style.md` first: it holds the rules every diagram in th
 |---|---|---|
 | Web page | `python scripts/swimlane.py process.json process.html` | One file: the diagram, and the steps as a table. Pointing at a step shows only its lines |
 | Picture | `… process.svg` | For a document, a slide or a report (`report.md` in the references of `xnm-presentation-website`) |
+| Another BPMN tool | `… process.bpmn` | A BPMN 2.0 file with its picture: `references/bpmn-in-depth.md` |
 | Figma | `… process.js` | Code that builds the diagram in a design file: see below |
 
 **Where code can run**, write the process as JSON and draw it with `scripts/swimlane.py`. By default it draws a portrait diagram that fits a tall page or a phone screen: the lanes are columns, time runs from top to bottom, and the lines are routed at right angles around the steps. Add `"orientation": "landscape"` for lanes as rows, when the user asks for it or for a slide:
@@ -106,7 +107,7 @@ Look at the result, as a picture, before delivering: no label cut, every outcome
 | BPM-12 | It is said who may cancel or change it, up to which step, and what is undone and by whom | M |
 | BPM-13 | Where several things or people take part, it is said whether all are needed and what happens when only some succeed | M |
 
-BPM-14 to 18 stand in `gap-analysis.md`, BPM-19 to 23 in `events-and-bpmn.md`; they count only when that page was used.
+BPM-14 to 18 stand in `gap-analysis.md`, BPM-19 to 23 in `events-and-bpmn.md`, BPM-24 to 29 in `bpmn-in-depth.md`; they count only when that page was used.
 
 ## Weak and strong
 | | Weak | Strong |
@@ -127,6 +128,9 @@ Trigger: … · End results: … · Participants: … · Confirmed by: <name, da
 
 ## Steps
 | # | Lane | Step | Input | Output | System | Rule | Time / wait (source) |
+
+## Checked
+Flow walked by the script: <result> · for BPMN also: notation, schema, opened in <tool>: <yes, no, not done>
 
 ## Findings (as-is) or changes (to-be)
 | # | Where (step) | Finding or change | Evidence | Effect |
@@ -197,6 +201,142 @@ The states an object can be in while it waits or is cancelled belong to `xnm-sta
 
 ## Sources
 That a deadline that passes, work that fails, somebody who is not available, a signal from outside and a broken rule each need their own answer, planned when the process is designed: [N. Russell, W. van der Aalst, A. ter Hofstede, Workflow Exception Patterns](https://www.vdaalst.com/publications/p325.pdf). Several instances of one step, cancelling a step or the whole case, and the milestone after which something is no longer possible: [the workflow patterns, overview](https://en.wikipedia.org/wiki/Workflow_pattern). The questions and the ways of drawing are this library's own.
+
+---
+
+## File: `references/bpmn-in-depth.md`
+
+# BPMN in depth
+
+Read when a model in BPMN has more than one organisation, work done once for each item, interruptions, undoing or a rare way of joining; when it goes to another BPMN tool; or when somebody asks whether it is right. What the common symbols mean and how they are drawn: `events-and-bpmn.md`.
+
+**Contents:** what may be claimed · what a marker does · which event may stand where · once for each item · between organisations and how a message finds its case · rare ways to split and join · when the rules give way · to and from other tools · checks
+
+## What may be claimed
+Five different questions. Answer each by itself, in the report too; a yes to one is no yes to the next.
+
+| Question | Who answers | May be written |
+|---|---|---|
+| Can the steps be gone through? | `process_check.py`, lines `flow:` | "Flow walked: no fault found", with what the walk does not see |
+| Are the symbols used as the standard allows? | the same script, lines `bpmn:`, for what this file format holds | "Notation checked by the script and by this page" |
+| Is the file well formed? | the schema of the OMG | "Valid against the BPMN 2.0 schema" |
+| Does another tool read it? | that tool, opened | "Opens in <tool, version>" |
+| Is it how the work is or shall be? | the people who do and own the work | "Confirmed by <name, date>" |
+
+Never "valid BPMN", "verified" or "correct" from a clean walk. The walk knows no conditions, data, times or second case. It takes a deadline as always possible and a message as never lost.
+**Sound is not the same as right:** a process can end properly and still pay twice, or pay the wrong person. **Not sound is not always wrong:** work that is meant to be cut off or done twice is allowed when the model says so.
+
+## What a marker does
+| Where | Rule | Watch |
+|---|---|---|
+| Step, several lines in | Runs once for each marker that comes | Right behind a decision; twice behind a parallel split |
+| Step, several lines out | All start; lines with a condition only when it is true | At least one must be true, or a default line |
+| Exclusive split | First condition that is true, in the order given | None true and no default: the case fails. Conditions must cover all and not overlap, or their order is part of the rule |
+| Inclusive split | Every condition that is true | The same: a default for "none" |
+| Inclusive join | Waits only for markers that can still arrive | In loops tools differ: keep split and join of one block in pairs |
+| Parallel join | One marker from each line | A second marker on one line stays and joins the next round |
+| Event-based gateway | The first event wins, the others are no longer awaited | At least two; only awaited messages, deadlines, signals, conditions or receive tasks, no other line into them, no mixture of message events and receive tasks |
+| Plain end | Takes its own marker; the process is over when none is left | |
+| Terminate end | Takes all markers of its own process or sub-process; the level above goes on. In work done for each item it ends that one item | Messages already sent are not taken back |
+| Error end | Goes up to the nearest edge event that catches this error, and stops everything in between | Nobody catches it: the standard leaves the result open, so name a catcher |
+| Escalation | Goes up in the same way; the work below goes on unless the catcher interrupts | Nobody catches it: nothing happens |
+
+## Which event may stand where
+| Event | Starts a process | Awaited in the flow | On the edge | Sent in the flow | End |
+|---|---|---|---|---|---|
+| Message, signal | yes | yes | yes, both kinds | yes | yes |
+| Timer, condition | yes | yes | yes, both kinds | no | no |
+| Escalation | no | no | yes, both kinds | yes | yes |
+| Error | no | no | yes, always interrupting | no | yes |
+| Compensation | no | no | yes; it waits until the step is completed and interrupts nothing | yes | yes |
+| Cancel | no | no | only of a transaction | no | only in a transaction |
+| Plain | yes | no | no | yes, as a milestone reached | yes |
+
+An **event sub-process** starts by any of the first five, while its parent is at work; no line goes in or out. Interrupting: once, and it replaces the rest; an error always interrupts. Not interrupting: each time. Take it when the same thing may happen anywhere in the parent, an event on the edge when what follows lies outside.
+
+- **Message or signal:** a message goes to one receiver and finds its case. A signal goes to everybody who listens at that moment, in every process; who listens later has missed it. "The order was paid" for one order is a message.
+- **Timer:** a date, a period or a rhythm. A rhythm on the edge that does not interrupt fires again and again: say how often. From which moment it counts, and in which calendar, stands in the step table.
+- **Error or outcome:** the step gave a valid answer nobody likes (refused, not covered): gateway. The step could give no answer: error. A deadline is a timer and not an error.
+- **Compensation:** for completed steps only, normally last done first undone, with the data as they were then. A step that was interrupted or failed cleans up after itself. The handler has no line in or out but the dotted one.
+
+## Once for each item
+Four things have to be said, else it is a question to the owner: **over what** (each line of the order), **one by one or side by side**, **when it is enough**, **what happens to the rest and to a failure**.
+
+| Need | Model | Except |
+|---|---|---|
+| Number known when the step begins | Multi-instance over the list; the number is fixed at that moment | Items that come later are not in it |
+| Items are added while others are at work | A loop that asks "Another one?", or an event sub-process that does not interrupt and starts one for each | Not multi-instance |
+| Two of three are enough | Multi-instance with "until": the others are stopped at that moment | They must go on and only their result is ignored: say so, and let them end by themselves |
+| The first answer counts | The same with one | The late answers still arrive: say what they are told |
+| One failure stops all | The error leaves the step and stops the others | It shall stop only itself: catch it inside, for each item, and collect the failures |
+| Each depends on the one before, or they share something that only one can use | One by one | |
+| Approval by two people | Two may not be the same person: a rule, no symbol shows it | |
+| Each item has a life of its own (its own dates, its own end) | A process of its own for each, started by a message | |
+
+Markers inside the items do not mix with those outside: the step is over when the last needed item is.
+
+## Between organisations
+1. **One pool for each process that runs by itself.** Usually another organisation. Also a process of ours with another rhythm: orders come one at a time, the invoice run once a month; one pool for both is wrong, they are joined by messages or by shared data.
+2. **Its steps are not known, or not ours to say:** a closed pool, or here no lane and the party in the name of the event. Do not invent steps for others. Known: then also its start and its end.
+3. **Each side must be able to finish by itself.** Every wait for the other has a second way out: deadline, withdrawal, refusal. Both wait for each other: `process_check.py` finds it.
+4. **What does the other side know?** Whoever ends early (deadline, cancellation) tells the partner, or the partner works on for nothing.
+5. **An answer that comes too late** stays unread. Decide: ignored, answered, or opens a new case.
+6. **Many of them** (three suppliers): a pool with several participants, and for each its own request, its own answer, its own key. One "Answer received" for three offers is a fault that only this question finds.
+
+**How a message finds its case**
+| Ask | Weak | Strong |
+|---|---|---|
+| By which fact? | The customer's name; the date | A number both sides hold and that stands in every message; for each request its own, when one case asks several times |
+| Who sets it, and is it in the first message? | "The system knows" | "We send the claim number, the maker returns it" |
+| No case fits, or it is closed | Not said | To a person, or refused with a reason |
+| Two cases fit | Not said: with some engines chance decides | The key is unique among open cases, or a rule says which |
+| It comes before we wait for it | Lost without notice | Kept for a stated time, or we wait before we ask: a parallel split before the request |
+| It comes twice | Handled twice | Recognised by its own number, answered the same way, done once |
+| The start message comes again while the case is open | A second case | Joined to the first, or a second one on purpose |
+
+The standard says what a key is, not whether a message is kept or how a doubled one is found: that is the engine's part. It goes to the engineers as a requirement (`xnm-technical-input-to-design`, `xnm-sequence-model`).
+
+## Rare ways to split and join
+| Pattern | When | In BPMN | What to say with it |
+|---|---|---|---|
+| Deferred choice | The world decides, not our data | Event-based gateway | What the ways not taken do with a late event |
+| Synchronising merge | One or more ways, and all taken ones are needed | Inclusive split and join as a pair | |
+| Multiple merge | What follows is meant to run for each way | Parallel split, no join | "Runs once for each of …": the script reports it as "twice" |
+| Discriminator, N out of M | The first, or N, are enough | Same work for each: multi-instance with "until". Unlike work: a complex gateway, which few tools run, or a sub-process with a terminate end after the first | Are the others stopped, or do they end by themselves unheard? |
+| Cancel one step, a part, the case | Something makes the work needless | Interrupting event on the step, on a sub-process around the part, on the whole | What has been done and is undone, who hears of it |
+| Milestone | Allowed only while the case is in a state | No symbol: a condition or an event sub-process in the part where it is allowed | The step from which it is no longer allowed |
+| Interleaved, one at a time | Any order, never two together | No plain symbol: an ad hoc sub-process in sequence | Who picks the next one |
+| Critical section | Two cases may not do it at the same time | No symbol: a separate process that gives and takes back the right | What happens when it is never given back |
+| Free loop | Going back to several places | Exclusive gateways | What stops it, and what of the earlier result still counts |
+
+A pattern without a symbol is not forced into one: one sentence beside the diagram is clearer. A rare gateway that the readers do not know is replaced by a longer drawing they do know.
+
+## When the rules give way
+- **A finding that the facts rule out** (two decisions that ask the same thing can never differ): best redraw, so that it is asked once. Else write the fact beside it.
+- **For people to read:** plain steps, without start in the partner's pool, no task types. **For a system to run:** none of these shortcuts.
+- **As-is:** draw what happens, also when it is not sound. The fault is the finding; do not repair it in the picture.
+- **House rules on names** (ends as states, gateways as questions, no two with one name) are style: they help, and a team may have others. The lines marked `must` are the standard.
+
+## To and from other tools
+`python scripts/swimlane.py process.json process.bpmn` writes a BPMN 2.0 file with its picture, lanes as rows. Before handing over:
+1. Repair or explain every line `flow:` and `bpmn: must`.
+2. Check it against the schema where it is at hand (`xmllint --schema BPMN20.xsd process.bpmn`), and open it in the tool of the receiver. Look at it. Not possible: say that it has not been opened there.
+3. Say what is not in it: data objects, the inside of sub-processes and called processes, conditions as formulas, forms, services. It is marked as not executable; "until" and conditions are words and no formulas.
+4. From then on there are two files. Agree which one is changed; nothing is carried back by itself. This library does not read `.bpmn`: for a file from elsewhere build the JSON from it, and say what was left out.
+
+What the format here cannot hold (event sub-process, transaction, complex gateway, link, several participants in one pool, a sub-process drawn open): in the step table, or in the receiver's tool after the hand-over. It is never replaced silently by something that looks alike.
+
+## Checks
+| Code | Check | Level |
+|---|---|---|
+| BPM-24 | The report says for each of the five questions whether it was answered and by what; no "valid" or "correct" from the walk alone | C |
+| BPM-25 | Each awaited message has a key that is unique among open cases, a way out when it does not come, and an answer for early, late, doubled and unknown ones, or this is listed as not decided | M; C for money, rights or safety |
+| BPM-26 | Work done for each item says over what, in which order, when it is enough, and what happens to the rest and to a failure | M |
+| BPM-27 | Every split has a way for "none of these", every error a place that catches it | M |
+| BPM-28 | A rare pattern says what happens to the ways that are no longer needed | M |
+| BPM-29 | A `.bpmn` file was opened in another tool, or it is said that it was not; what is missing in it is named | M |
+
+**Sources:** OMG, BPMN 2.0.2, chapters on events, gateways, activities and execution semantics; [rules drawn from it, by page](https://cloud.trisotech.com/bpmnrulebook/bpmn-rule-book/event-gateways.html); B. Silver, BPMN Method and Style, [rules and style](https://method-and-style.pages.dev/blog/the-rules-of-bpmn); W. van der Aalst, A. ter Hofstede and others, [workflow patterns](https://en.wikipedia.org/wiki/Workflow_pattern); Camunda on [messages](https://docs.camunda.io/docs/components/concepts/messages/) and [recurring situations](https://camunda.com/best-practices/modeling-with-situation-patterns/), an example of how one engine fills what the standard leaves open; F. Corradini and others on [soundness between organisations](https://arxiv.org/abs/1809.06178v1). The wording, the checks and what the script looks at are our own.
 
 ---
 
@@ -328,7 +468,7 @@ If the picture could not be rendered and looked at, say so in the delivery; do n
 
 # Events, and the meaning of BPMN
 
-Read when a process is driven by what happens (messages, deadlines, changes of data) and not only by one step after another, or when BPMN is asked for. How waits, withdrawals and many items at once are handled: `beyond-the-happy-path.md`.
+Read when a process is driven by what happens (messages, deadlines, changes of data) and not only by one step after another, or when BPMN is asked for. How waits, withdrawals and many items at once are handled: `beyond-the-happy-path.md`. Several organisations, work for each item, rare joins, a file for another tool, or "is it valid?": `bpmn-in-depth.md`.
 
 ## Working from the events
 1. **Collect the events** first, before the steps: facts the business cares about, in the past tense ("payment received", "deadline passed"). A **command** ("pay") can be refused; an **event** has happened and cannot. A wrong one is corrected by a further event, not erased.
@@ -382,7 +522,7 @@ Notation does not repair an unclear process: events and rules first. By default 
     {"id": "a", "type": "action", "label": "Ask the manufacturer", "lane": "Service desk"},
     {"id": "m", "type": "action", "label": "Examine the claim", "lane": "Manufacturer"},
     {"id": "g", "type": "gateway", "gate": "event", "lane": "Service desk"},
-    {"id": "e", "type": "event", "event": "message", "label": "Answer received", "lane": "Service desk"},
+    {"id": "e", "type": "event", "event": "message", "label": "Answer received", "key": "claim number", "lane": "Service desk"},
     {"id": "t", "type": "event", "event": "timer", "label": "Deadline passed", "lane": "Service desk"},
     {"id": "r", "type": "action", "label": "Repair the device", "lane": "Service desk"},
     {"id": "x", "type": "event", "event": "error", "on": "r", "label": "No spare part", "lane": "Service desk"},
@@ -400,10 +540,14 @@ Notation does not repair an unclear process: events and rules first. By default 
 - `"on": "<step>"` sets an event on the edge of a step, with one line out; `"goes_on": true` when the step goes on.
 - `gate`: `event`, `parallel`, `inclusive`. One way out of several stays a `decision`.
 - `outside`: lanes that are pools of their own; lines to and from them become messages. A party whose steps nobody knows gets no lane: name it in the event ("Answer of the bank received").
-- Not drawn: the small marks of the task types (say it in `system` or `rule`), sub-processes with events on their edge, event sub-processes, multi-instance. Put them in the step table, and give a sub-process a diagram of its own.
+- On a step: `task`: `user`, `service`, `rule`, `send`, `receive`, `manual`, `script`, `call` (a shared process) or `sub` (a sub-process with a diagram of its own). `many`: `side by side` or `one by one`, with `until`: when it is enough. Both only where they tell the reader something.
+- `key` on an awaited message: the fact by which it finds its case. Not drawn; the script asks for it. A message may also go to an event on the edge: the line is drawn to its step.
+- In BPMN give `start` and `end` an `event` too, `none` for a plain one.
+- `… process.bpmn` instead of `.svg` writes a file for other BPMN tools.
+- Not drawn: event sub-processes, transactions, complex gateways, open sub-processes. Put them in the step table.
 
 ## Walk it with a marker
-`swimlane.py` does this for the lines when it draws, and `python scripts/process_check.py process.json` alone: every way, for each organisation by itself, with the choices that lead to a fault. It takes messages to arrive and knows no times, so the worst moment, a message that never comes and two facts that exclude each other stay yours. Where no code runs, by hand: put one marker at the start and move it: split doubles it, join waits for all. Do it for the normal case, each refusal, each deadline, and an event at the worst moment. Sound means: from everywhere the end can be reached, at the end no marker is left behind, and no step is never reached.
+`swimlane.py` does this for the lines when it draws, and `python scripts/process_check.py process.json` alone: every way, first for each organisation by itself, then together with their messages, with the choices that lead to a fault. It prints `flow:` (can it be gone through), `bpmn:` (is the notation used as the standard allows; `must` or `style`) and `ask:` (what somebody has to decide). **Nothing found is no proof of valid BPMN and none of a right process:** it knows no conditions, data, times, lost messages or second case. Those, the worst moment and two facts that exclude each other stay yours. Where no code runs, by hand: put one marker at the start and move it: split doubles it, join waits for all. Do it for the normal case, each refusal, each deadline, and an event at the worst moment. Sound means: from everywhere the end can be reached, at the end no marker is left behind, and no step is never reached.
 
 The result is a diagram with its tables for people to agree on, not a file that a process engine runs. Say so when somebody means to execute it.
 
@@ -539,11 +683,11 @@ for (const l of M.lines) {
 }
 for (const n of M.nodes) {
   if (n.symbol) { sign(steps, n.symbol, (n.kind === 'gateway' ? 'Gateway' : 'Event') + (n.label ? ': ' + n.label : '')); if (n.words) { const t = T(steps, n.symbol.text.join('\n'), 12, bold, 'ink', n.words[0], n.words[1]); t.name = 'Words: ' + n.label; if (!M.portrait) { t.textAlignHorizontal = 'CENTER'; t.x = n.box[0] + n.box[2] / 2 - t.width / 2; } } continue; }
-  const c = part(n), i = c.createInstance(); steps.appendChild(i); i.x = n.box[0]; i.y = n.box[1]; i.name = n.label || n.kind;
+  const c = part(n), i = c.createInstance(); steps.appendChild(i); i.x = n.box[0]; i.y = n.box[1]; i.name = n.label || n.kind; if (n.thick) i.strokeWeight = 3.5;
   const own = {}; for (const k of Object.keys(c.componentPropertyDefinitions)) own[k] = k.startsWith('Number') ? String(n.number) : n.label; if (Object.keys(own).length) i.setProperties(own);
   const t = i.findOne(x => x.type === 'TEXT' && x.name === 'Label'); if (t) { if (n.size === 11) t.fontSize = 11; if (t.height > n.box[3] * (n.type === 'decision' ? 0.6 : 0.95)) over.push(n.label); }
 }
-for (const s of M.attached) sign(steps, s, 'Event on the edge: ' + s.label);
+for (const s of [...M.attached, ...(M.marks || [])]) sign(steps, s, s.name || 'Event on the edge: ' + s.label);
 if (M.mark) T(root, 'xnm', 11, bold, 'muted', M.width - 54, M.height - 24);
 return {id: root.id, name: root.name, size: [M.width, M.height], lanes: pool.children.length, steps: M.nodes.length, lines: flow.children.length, outcomes: outs.children.length, parts: shelf ? shelf.id : null, made, over};
 

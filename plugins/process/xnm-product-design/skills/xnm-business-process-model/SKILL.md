@@ -36,7 +36,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
    - messages, deadlines or changes of data drive the process, or BPMN is asked for: `references/events-and-bpmn.md`, with the symbols the script draws.
 5. **Record what the diagram cannot show**, in the step table: the input and output of each step, the system used, the rule applied (`xnm-business-rules-decision-model`), and for an as-is process the time taken and the waiting time where known. Use only figures the source gives; otherwise leave the cell empty and list the question.
 6. **Analyse** an as-is process: count the handovers between lanes, find the waits, the rework loops, the steps done twice, the decisions made late, the steps with no owner. For a to-be process, say for each change which finding it answers. Today and the goal both there, or "what is missing": `references/gap-analysis.md`.
-7. **Draw** (below), look at the result, and correct it. The script also walks every way through the process and prints lines with `flow:`: repair what is stuck, runs twice, has no way out, is cut off or never reached, or say why it is meant.
+7. **Draw** (below), look at the result, and correct it. The script also walks every way through the process and prints lines with `flow:`: repair what is stuck, runs twice, has no way out, is cut off or never reached, or say why it is meant. That is the logic of the flow, no proof that the process or the BPMN is right: say so when you report it.
 8. **Confirm** with someone who does the work. An as-is model built from documents alone is marked `Unconfirmed`.
 
 ## Drawing the diagram
@@ -48,6 +48,7 @@ Read `references/diagram-style.md` first: it holds the rules every diagram in th
 |---|---|---|
 | Web page | `python scripts/swimlane.py process.json process.html` | One file: the diagram, and the steps as a table. Pointing at a step shows only its lines |
 | Picture | `… process.svg` | For a document, a slide or a report (`report.md` in the references of `xnm-presentation-website`) |
+| Another BPMN tool | `… process.bpmn` | A BPMN 2.0 file with its picture: `references/bpmn-in-depth.md` |
 | Figma | `… process.js` | Code that builds the diagram in a design file: see below |
 
 **Where code can run**, write the process as JSON and draw it with `scripts/swimlane.py`. By default it draws a portrait diagram that fits a tall page or a phone screen: the lanes are columns, time runs from top to bottom, and the lines are routed at right angles around the steps. Add `"orientation": "landscape"` for lanes as rows, when the user asks for it or for a slide:
@@ -104,7 +105,7 @@ Look at the result, as a picture, before delivering: no label cut, every outcome
 | BPM-12 | It is said who may cancel or change it, up to which step, and what is undone and by whom | M |
 | BPM-13 | Where several things or people take part, it is said whether all are needed and what happens when only some succeed | M |
 
-BPM-14 to 18 stand in `gap-analysis.md`, BPM-19 to 23 in `events-and-bpmn.md`; they count only when that page was used.
+BPM-14 to 18 stand in `gap-analysis.md`, BPM-19 to 23 in `events-and-bpmn.md`, BPM-24 to 29 in `bpmn-in-depth.md`; they count only when that page was used.
 
 ## Weak and strong
 | | Weak | Strong |
@@ -125,6 +126,9 @@ Trigger: … · End results: … · Participants: … · Confirmed by: <name, da
 
 ## Steps
 | # | Lane | Step | Input | Output | System | Rule | Time / wait (source) |
+
+## Checked
+Flow walked by the script: <result> · for BPMN also: notation, schema, opened in <tool>: <yes, no, not done>
 
 ## Findings (as-is) or changes (to-be)
 | # | Where (step) | Finding or change | Evidence | Effect |

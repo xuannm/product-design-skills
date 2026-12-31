@@ -1,6 +1,6 @@
 # Events, and the meaning of BPMN
 
-Read when a process is driven by what happens (messages, deadlines, changes of data) and not only by one step after another, or when BPMN is asked for. How waits, withdrawals and many items at once are handled: `beyond-the-happy-path.md`.
+Read when a process is driven by what happens (messages, deadlines, changes of data) and not only by one step after another, or when BPMN is asked for. How waits, withdrawals and many items at once are handled: `beyond-the-happy-path.md`. Several organisations, work for each item, rare joins, a file for another tool, or "is it valid?": `bpmn-in-depth.md`.
 
 ## Working from the events
 1. **Collect the events** first, before the steps: facts the business cares about, in the past tense ("payment received", "deadline passed"). A **command** ("pay") can be refused; an **event** has happened and cannot. A wrong one is corrected by a further event, not erased.
@@ -54,7 +54,7 @@ Notation does not repair an unclear process: events and rules first. By default 
     {"id": "a", "type": "action", "label": "Ask the manufacturer", "lane": "Service desk"},
     {"id": "m", "type": "action", "label": "Examine the claim", "lane": "Manufacturer"},
     {"id": "g", "type": "gateway", "gate": "event", "lane": "Service desk"},
-    {"id": "e", "type": "event", "event": "message", "label": "Answer received", "lane": "Service desk"},
+    {"id": "e", "type": "event", "event": "message", "label": "Answer received", "key": "claim number", "lane": "Service desk"},
     {"id": "t", "type": "event", "event": "timer", "label": "Deadline passed", "lane": "Service desk"},
     {"id": "r", "type": "action", "label": "Repair the device", "lane": "Service desk"},
     {"id": "x", "type": "event", "event": "error", "on": "r", "label": "No spare part", "lane": "Service desk"},
@@ -72,10 +72,14 @@ Notation does not repair an unclear process: events and rules first. By default 
 - `"on": "<step>"` sets an event on the edge of a step, with one line out; `"goes_on": true` when the step goes on.
 - `gate`: `event`, `parallel`, `inclusive`. One way out of several stays a `decision`.
 - `outside`: lanes that are pools of their own; lines to and from them become messages. A party whose steps nobody knows gets no lane: name it in the event ("Answer of the bank received").
-- Not drawn: the small marks of the task types (say it in `system` or `rule`), sub-processes with events on their edge, event sub-processes, multi-instance. Put them in the step table, and give a sub-process a diagram of its own.
+- On a step: `task`: `user`, `service`, `rule`, `send`, `receive`, `manual`, `script`, `call` (a shared process) or `sub` (a sub-process with a diagram of its own). `many`: `side by side` or `one by one`, with `until`: when it is enough. Both only where they tell the reader something.
+- `key` on an awaited message: the fact by which it finds its case. Not drawn; the script asks for it. A message may also go to an event on the edge: the line is drawn to its step.
+- In BPMN give `start` and `end` an `event` too, `none` for a plain one.
+- `… process.bpmn` instead of `.svg` writes a file for other BPMN tools.
+- Not drawn: event sub-processes, transactions, complex gateways, open sub-processes. Put them in the step table.
 
 ## Walk it with a marker
-`swimlane.py` does this for the lines when it draws, and `python scripts/process_check.py process.json` alone: every way, for each organisation by itself, with the choices that lead to a fault. It takes messages to arrive and knows no times, so the worst moment, a message that never comes and two facts that exclude each other stay yours. Where no code runs, by hand: put one marker at the start and move it: split doubles it, join waits for all. Do it for the normal case, each refusal, each deadline, and an event at the worst moment. Sound means: from everywhere the end can be reached, at the end no marker is left behind, and no step is never reached.
+`swimlane.py` does this for the lines when it draws, and `python scripts/process_check.py process.json` alone: every way, first for each organisation by itself, then together with their messages, with the choices that lead to a fault. It prints `flow:` (can it be gone through), `bpmn:` (is the notation used as the standard allows; `must` or `style`) and `ask:` (what somebody has to decide). **Nothing found is no proof of valid BPMN and none of a right process:** it knows no conditions, data, times, lost messages or second case. Those, the worst moment and two facts that exclude each other stay yours. Where no code runs, by hand: put one marker at the start and move it: split doubles it, join waits for all. Do it for the normal case, each refusal, each deadline, and an event at the worst moment. Sound means: from everywhere the end can be reached, at the end no marker is left behind, and no step is never reached.
 
 The result is a diagram with its tables for people to agree on, not a file that a process engine runs. Say so when somebody means to execute it.
 
