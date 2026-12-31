@@ -1,0 +1,316 @@
+== judgement 250 | A ladder of evidence: counted by a machine, judged by an expert, observed with people. Each sees what the ones before cannot.
+t 20 30 "Who can know this?" b
+box 20 54 136 56 "Measured|contrast 2.1 : 1" as
+box 172 54 136 56 "Judged|“nobody finds it”" s
+box 324 54 136 56 "Observed|4 of 5 did not" os
+line 158 82 168 82 >
+line 310 82 320 82 >
+t 88 134 "sure, and narrow" msq
+t 240 134 "wide, may be wrong" msq
+t 392 134 "true, and costly" msq
+line 20 154 460 154 q
+t 20 184 "Every finding says which of the three it is." 
+t 20 226 "Otherwise a guess is read like a measurement" sq
+
+== review-orchestrator 244 | Nine findings from several reviews lead back to three causes. One repair at the cause removes four of them.
+t 20 30 "Nine findings, three causes" b
+dot 40 66 6 w
+dot 40 88 6 w
+dot 40 110 6 w
+dot 40 132 6 w
+dot 40 160 6 q
+dot 40 182 6 q
+dot 40 200 6 q
+line 54 66 176 92 w
+line 54 88 176 97 w
+line 54 110 176 102 w
+line 54 132 176 108 w
+line 54 160 176 164 q
+line 54 182 176 170 q
+line 54 200 176 176 q
+box 180 78 130 44 "No hierarchy" as
+box 180 150 130 44 "Two names|for one thing" s
+line 312 100 346 100 a>
+t 352 96 "repair here," sa
+t 352 114 "four are gone" sa
+t 20 230 "Merged, ranked, and what was not judged is named" sq
+
+== heuristic-evaluation 236 | One expert finds about a third of the problems. Three experts alone, joined afterwards, find most of them.
+t 20 30 "Several, each alone" b
+dot 90 110 46 oa
+dot 90 110 4 a
+t 90 176 "one: a third" msq
+dot 270 92 42 oa
+dot 320 92 42 oa
+dot 295 130 42 oa
+t 295 194 "three: about two thirds" msa
+t 380 96 "joined" sq
+t 380 114 "afterwards" sq
+t 20 222 "A grounded opinion, not a measurement" sq
+
+== visual-design-review 240 | Squinting at a screen leaves only what is loud. Left the advertising remains, right the wished button.
+t 20 30 "Squint. What is left?" b
+box 20 54 90 120 "" o
+box 28 62 74 44 "" a
+box 28 114 50 8 "" 
+box 28 130 74 10 "" 
+box 28 150 34 14 "" 
+line 114 114 146 114 >
+box 150 54 90 120 "" o
+box 158 62 74 44 "" a
+t 195 194 "an advertisement" msw
+box 270 54 90 120 "" o
+box 278 62 74 10 "" 
+box 278 80 60 8 "" 
+box 278 146 74 20 "" a
+t 372 160 "“Book”" sa
+t 20 226 "Every fault has a place, a cause and a remedy" sq
+
+== design-critique-session 236 | A sentence in three parts: I see, it touches the goal, have you thought of. Beside it: I do not like it, which ends the talk.
+t 20 30 "From “I don’t like it” to help" b
+box 20 56 140 60 "I see:|three buttons|alike" s
+box 170 56 140 60 "The goal:|book in|one minute" s
+box 320 56 140 60 "Have you thought|of one leading?" as
+line 161 86 168 86 >
+line 311 86 318 86 >
+box 20 144 200 34 "“I don’t like the blue.”" ow
+line 222 161 262 161 wd>
+t 270 166 "and now?" w
+t 20 214 "The one who made it decides, later" sq
+
+== web-audit 236 | Four doors through which people enter a site: search, a link, an advertisement, the start page. Only one of them is the start page.
+t 20 30 "Hardly anybody comes through the front door" b
+box 20 52 110 30 "search" as
+box 20 88 110 30 "a link" as
+box 20 124 110 30 "an ad" as
+box 20 160 110 30 "start page" os
+line 132 67 226 100 a>
+line 132 103 226 110 a>
+line 132 139 226 122 a>
+line 132 175 226 132 q>
+box 230 80 100 70 "any page" o
+t 346 90 "Where am I?" s
+t 346 114 "What is this?" s
+t 346 138 "Is it for me?" s
+t 20 220 "Each page is somebody’s first" sq
+
+== mobile-app-audit 244 | A telephone held in one hand. The lower half is easy to reach, the upper corner hard. One hand, one minute, a poor network.
+t 20 30 "One hand, one minute, bad network" b
+box 40 50 90 160 "" o
+box 48 58 74 40 "far" osw
+box 48 104 74 44 "well" s
+box 48 154 74 48 "easy" a
+line 170 70 420 70 qd
+t 170 64 "a call comes in" s
+line 170 112 420 112 qd
+t 170 106 "a tunnel" s
+line 170 154 420 154 qd
+t 170 148 "the thumb slips" s
+line 170 196 420 196 qd
+t 170 190 "letters set large" s
+t 40 232 "The desk where it is drawn has none of these" sq
+
+== accessibility-review 244 | Three people meet the same barrier: always one hand, today an arm in plaster, now a child on the arm. One repair helps all three.
+t 20 30 "The same barrier, three people" b
+box 20 56 136 60 "always|one arm" s
+box 172 56 136 60 "this month|arm in plaster" s
+box 324 56 136 60 "now|a child on the arm" s
+line 88 118 200 150 a>
+line 240 118 240 150 a>
+line 392 118 280 150 a>
+box 150 154 180 36 "works with one hand" as
+t 20 220 "A picture shows half. The rest: keyboard, reader, people." sq
+
+== navigation-review 236 | Three questions on every page: where am I, what is there, how do I get back. The trail shows Home, Garden, Shears.
+t 20 30 "Three questions, on every page" b
+box 20 56 136 50 "Where am I?" a
+box 172 56 136 50 "What is here?" a
+box 324 56 136 50 "How do I|get back?" a
+t 20 140 "Home  ›  Garden  ›"
+t 160 140 "Shears" a
+t 20 162 "said by the page itself, not by memory" sq
+line 20 180 460 180 q
+t 20 208 "Lost with a good menu? Then the structure is wrong." s
+
+== search-ux-review 240 | Twenty real questions are put to a search. Twelve are answered at the top, five further down, three not at all. The three are read one by one.
+t 20 30 "Ask it twenty real questions" b
+box 20 60 264 44 "12 at once" a
+box 288 60 108 44 "5 below" s
+box 400 60 60 44 "3" ow
+line 430 106 430 126 w>
+t 460 144 "“bycicle”, “A-113”," esw
+t 460 162 "“can I bring my dog”" esw
+t 20 144 "spelling, code, a sentence:" s
+t 20 162 "three faults, three cures" s
+t 20 210 "What counts as right is written down before" sq
+
+== conversion-review 240 | Four things hold back a willing visitor: doubt, effort, distraction, surprise. Pushing harder is drawn as crossed out.
+t 20 30 "Release the brake, do not push" b
+box 20 60 100 40 "doubt" ow
+box 130 60 100 40 "effort" ow
+box 20 108 100 40 "distraction" osw
+box 130 108 100 40 "surprise" osw
+line 234 104 266 104 a>
+box 272 72 188 64 "“We expect fewer to leave|when the price for|delivery is shown first.”" as
+t 366 156 "a guess one can test" msa
+t 20 184 "“Only 2 left!” when there are 40" w
+t 20 218 "That is pushing, and it is found out" sq
+
+== persuasive-design-review 240 | A line between two sides. On the left a hint helps to do what the person wants. On the right it leads to what they would not choose with a clear view.
+t 20 30 "Would they thank you tomorrow?" b
+line 240 50 240 190 k
+box 20 56 204 40 "“Most take the small one.”" s
+box 20 104 204 40 "ticked: remind me" s
+t 122 176 "helps their aim" ma
+box 256 56 204 40 "“No, I like paying more.”" osw
+box 256 104 204 40 "ticked: insurance" osw
+t 358 176 "helps only ours" mw
+t 20 220 "Test: say it openly. Does it still work?" sq
+
+== ai-experience-review 244 | Two axes: how sure the machine is and what an error costs. Cheap and sure it acts, dear and unsure it asks or leaves it.
+t 20 30 "How much may it do alone?" b
+t 210 56 "error is cheap" msq
+t 370 56 "error is dear" msq
+t 20 96 "often right" s
+t 20 160 "often wrong" s
+box 132 66 156 54 "does it,|with Undo" as
+box 296 66 156 54 "proposes,|you confirm" s
+box 132 130 156 54 "drafts, marked|as a draft" s
+box 296 130 156 54 "leaves it" ow
+t 20 222 "It can be wrong and sound sure. The design must say so." sq
+
+== email-review 236 | An email has three moments: two lines in a crowded inbox, three seconds with pictures off, one act. Each can be the last.
+t 20 30 "Three moments, each may be the last" b
+box 20 56 136 70 "In the list|sender, 40 letters" s
+box 172 56 136 70 "3 seconds|pictures off" s
+box 324 56 136 70 "One act" a
+line 157 91 170 91 >
+line 309 91 322 91 >
+t 88 148 "who, why?" msq
+t 240 148 "still clear?" msq
+t 392 148 "and where to?" msq
+t 20 206 "Works without pictures, without colours, in the dark" sq
+
+== social-content-review 236 | A post is a door. Under it stands a question that waited two days for an answer. For everyone who reads it, this is the service.
+t 20 30 "The answer is part of the post" b
+box 20 54 300 40 "“New opening hours!”" s
+box 50 102 270 36 "“Also on Sunday?”" os
+box 80 146 240 36 "2 days: silence" osw
+t 336 70 "400 read it" sq
+t 336 124 "one asks" sq
+t 336 168 "400 see" sw
+t 20 214 "A post without a way on is a poster" sq
+
+== intranet-review 236 | An employee wants a day off. Searching takes six minutes, the act one. Times four hundred people is what the page costs.
+t 20 30 "Time is the only currency here" b
+box 20 62 330 44 "search 6 min" ow
+box 354 62 66 44 "act 1" as
+t 20 136 "× 400 people × 12 times a year"
+t 20 160 "= 480 hours of searching" w
+t 20 206 "Many visits may mean that nobody finds it" sq
+
+== young-users-review 240 | Four ages, four needs: before reading sounds and pictures, early readers short words, later being taken seriously, teenagers protection without a lecture.
+t 20 30 "Not small adults" b
+line 20 150 460 150 q>
+box 20 70 100 66 "3 to 5|hears, sees|taps" s
+box 130 70 100 66 "6 to 8|short words|literal" s
+box 240 70 100 66 "9 to 12|“no baby|stuff”" s
+box 350 70 100 66 "teenagers|quick, and|at risk" s
+t 20 172 "three years are a world" sq
+t 20 196 "Taken for real: an advertisement, a streak, a stranger" sw
+t 20 224 "Their good comes before their time in the app" sq
+
+== ui-pixel-qa 236 | Two rows of titles in four screens. Three stand at 24, one at 26. One jump of two is seen as unrest when turning the page.
+t 20 30 "One does not see it. One feels it." b
+box 20 60 96 110 "" o
+box 132 60 96 110 "" o
+box 244 60 96 110 "" o
+box 356 60 96 110 "" o
+t 30 92 "Title" 
+t 142 92 "Title" 
+t 254 104 "Title" w
+t 366 92 "Title" 
+line 24 97 112 97 q
+line 136 97 224 97 q
+line 248 109 336 109 w
+line 360 97 448 97 q
+t 292 190 "2 lower: it jumps" msw
+t 20 220 "Measured from the file, then looked at" sq
+
+== design-system-lint 236 | The same blue twice. One is joined to the system, one was typed by hand. Today they look alike, after the change of colour they do not.
+t 20 30 "Alike today" b
+box 20 56 120 44 "joined" a
+box 20 116 120 44 "typed in" a
+line 150 78 210 78 a>
+line 150 138 210 138 w>
+t 180 68 "new" msq
+box 220 56 120 44 "green" o
+box 220 116 120 44 "still blue" ow
+t 354 82 "follows" sa
+t 354 142 "left behind" sw
+t 20 206 "The eye cannot find it, so the file is read" sq
+
+== browser-check 240 | A page is opened at three widths. A script clicks through and measures. A person looks at the pictures.
+t 20 30 "Opened, clicked, measured" b
+box 20 56 50 90 "390" os
+box 80 56 80 90 "820" os
+box 170 56 120 90 "1440" os
+line 296 100 326 100 a>
+box 332 56 128 40 "cut: 2 texts" sow
+box 332 106 128 40 "keyboard: ok" s
+t 20 176 "The script finds what can be counted." 
+t 20 200 "Whether it is good, somebody has to look." a
+t 20 226 "Not run is written “not run”, never “passed”" sq
+
+== design-build-parity 240 | Design and build side by side. A title is in place, a gap differs, a font falls back. Each difference is marked and ranked by what people notice.
+t 20 30 "Different, or worse?" b
+box 20 54 120 130 "" o
+t 80 48 "design" msq
+box 32 66 96 20 "" a
+box 32 94 96 14 "" 
+box 32 116 96 14 "" 
+box 160 54 120 130 "" o
+t 220 48 "build" msq
+box 172 66 96 20 "" a
+box 172 102 96 14 "" ow
+box 172 140 70 14 "" ow
+line 284 109 304 109 w>
+line 284 147 304 147 w>
+t 310 114 "8 lower: who sees it?" s
+t 310 152 "text is cut: repair" sw
+t 20 220 "Same state, same width, same text, or no comparison" sq
+
+== rtl-ltr-bidi-review 240 | In an Arabic screen the arrow back turns round and the bar fills from the right. The clock, the telephone number and the play sign stay.
+t 20 30 "What follows the reading turns. The world stays." b
+box 20 56 200 110 "" oa
+t 120 50 "turns" msa
+line 60 86 140 86 a>
+t 180 91 "back" ms
+line 60 116 180 116 q
+line 110 116 180 116 k a
+t 120 150 "order, lists, sliders" msq
+box 260 56 200 110 "" o
+t 360 50 "stays" msq
+dot 300 92 16 o
+line 300 92 300 82
+line 300 92 308 92
+path "M340 82 L358 92 L340 102 Z"
+t 416 97 "+971 4" ms
+t 360 150 "clock, play, numbers, map" msq
+t 20 206 "Mixed lines are the hard part: a name in Latin letters" s
+t 20 226 "inside an Arabic sentence" s
+
+== review-publisher 240 | Findings pass a gate, your yes, and then go to three places, on the design, into a table and to a ticket, all with the same number.
+t 20 30 "One finding, one number, three places" b
+box 20 90 100 44 "9 findings" s
+line 122 112 148 112 >
+box 152 90 90 44 "your yes" a
+line 244 100 276 74 a>
+line 244 112 276 112 a>
+line 244 124 276 152 a>
+box 280 54 180 36 "UX-04 on the design" s
+box 280 95 180 36 "UX-04 in the table" s
+box 280 136 180 36 "UX-04 as a ticket" s
+t 197 158 "2 dropped," msq
+t 197 176 "with a reason" msq
+t 20 220 "What was refused does not come back next month" sq
