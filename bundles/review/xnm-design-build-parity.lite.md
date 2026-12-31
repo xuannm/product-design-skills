@@ -119,10 +119,13 @@ Old list and new pictures side by side: each open one: gone, still there, no evi
 
 ## May it be accepted?
 In this order:
-1. **Not ready:** an open S0, also one that is only a place of a milder cause, more S1 than agreed (nothing said: none), a failed gate. No number of passed cases outweighs it.
-2. **Insufficient evidence:** design or build not named, pictures of another build, too few cases looked at (nothing said: under 80 % of what applies), results without evidence.
-3. **Conditionally ready:** something is open, not tested or deferred. Say what, and what it risks.
-4. **Ready for acceptance:** looked at, nothing open.
+1. **Not ready:** an open S0, also one that is only a place of a milder cause, more S1 than agreed (nothing said: none), a failed gate, a main scenario of a UAT that failed. No number of passed cases outweighs it.
+2. **Safety decision open:** somebody may get hurt, and those responsible for safety have not decided. No recommendation until then; a retest does not replace it.
+3. **Insufficient evidence:** a main scenario not tried, design or build not named, pictures of another build, too few cases looked at (nothing said: under 80 % of what applies), results without evidence.
+4. **Conditionally ready:** something is open, not tested, deferred, or agreed and not covered. Say what, and what it risks.
+5. **Ready for acceptance:** looked at, nothing open.
+
+A workbook kept by hand counts dangers, main scenarios and gaps from 02-Baseline: `Possible dangers not decided`, `Main scenarios failed`, `Main scenarios not tested`, `Agreed and not covered`, each with its number.
 
 Points of what was tested say nothing about the rest; the share that was tested always stands beside them. Not tested, blocked and not applicable are never passed. No forecast of saved time, no "98 % pixel perfect". The answer is a recommendation; the person responsible accepts.
 
@@ -185,6 +188,8 @@ One file holds everything: `uat-data.json`. `python scripts/uat_report.py start 
 ## 1. Before
 - Build, design and specification by name and version, who accepts, what counts as enough (nothing said: 80 % tested, no open S1).
 - **Five to ten scenarios** from the specification and the design: the main tasks first, then what goes wrong in them, then what was mended since the last build. A scenario is a situation and an aim, no list of presses.
+- **Which must not fail?** Two to four get `"must": true`: people cannot do without them, or a failure costs money, data, rights or safety. Propose them; the designer confirms. No scores, no matrix.
+- **What has to be covered** you take from the specification, not from the designer: `"cover": {"requirements": [], "roles": [], "states": []}`, only what is in scope for this build; each scenario names its `role` and, where it matters, its `state` (offline, cancelled). What none has tried is named in the report. No specification: leave it empty and say that coverage is not known.
 - **Every expected result names its source** (requirement, frame, decision). Nothing says it: `"source": "not specified"`, the question, and the owner who answers it. Never fill the gap with what seems sensible; ask before the day.
 - Role, device, account, data and place for each scenario; how evidence is kept; what may not be recorded.
 
@@ -200,7 +205,7 @@ One row for each observation, written at once, as seen and not as explained:
 | `evidence`, `file`, `marks` | Recording with its time, picture, note; the place on the picture |
 | `role` | What the person does (buyer, nurse, designer), never a name |
 
-What every observation of this product has to say besides (a store, a shift, a role) stands once in `"also": {"store": "Store"}`; a pack of the industry names what its field needs.
+What every observation and every tried scenario of this product has to say besides (a store, a shift, a role) stands once in `"also": {"store": "Store"}`; a pack of the industry names what its field needs.
 
 The person tries, somebody else notes. No help before it is written down that help was needed. Stopped by data or a server: write it, put it right, repeat.
 
@@ -217,18 +222,18 @@ The person tries, somebody else notes. No help before it is written down that he
 | `opinion` | Taste of one person, no effect seen | Kept, nothing follows |
 | `unclear` | Not enough was seen | Say what would settle it |
 
-**What may hurt somebody** gets `"danger": true` and no severity: it stands first in the report, goes to its owner the same day, and those responsible for safety decide.
+**What may hurt somebody** gets `"danger": true` and no severity: it stands first in the report, goes to its owner the same day, and those responsible for safety decide. Until then there is no recommendation: "Safety decision open". A mended or closed one is still not decided. Their answer: `"decided": {"by", "on", "evidence", "result": "danger" or "no danger"}`. "danger" counts as S0 until it is verified; "no danger" gets a severity like any other. Never fill it in yourself.
 
 How often something happened does not make it serious, and once is enough for S0. One cause is one defect; its other places name it under `root`. For everything that is not finished: `action`, `owner`, `due`, `done_when`. Nobody named: say so, invent none.
 
 ## 4. The next build
-A new file for the new build, with `"earlier": ["uat-b1.json"]`. IDs stay. "Fixed" is `Ready for retest`; `Verified` needs `fixed_in` and `retest` with result and evidence of that build. Then the scenarios beside what was changed. A result of the old build says nothing about the new one and counts as not tested.
+A new file for the new build, with `"earlier": ["uat-b1.json"]`. IDs stay, and a danger that is not settled follows by itself. "Fixed" is `Ready for retest`; `Verified` needs `fixed_in` and `retest` with result and evidence of that build. Then the scenarios beside what was changed. A result of the old build says nothing about the new one and counts as not tested.
 
 ## What comes out
 | Call | Gives |
 |---|---|
 | `uat_report.py check uat-data.json` | What is missing or contradicts itself. Put it right first |
-| `uat_report.py page uat-data.json --out uat.html` | **The page people decide on,** one file without a network, for desk, phone and print: recommendation and reason; share tested, passed, failed, blocked, not tested; charts by severity, by class and from build to build; the main problems with their pictures; decisions with who takes them; action plan; what could not be tested and why; defects and design improvements in separate tables with a choice and a search |
+| `uat_report.py page uat-data.json --out uat.html` | **The page people decide on,** one file without a network, for desk, phone and print: recommendation and reason; main scenarios passed; share tested, passed, failed, blocked, not tested; charts by severity, by class and from build to build; the main problems with their pictures; decisions with who takes them; action plan; what could not be tested and why; defects and design improvements in separate tables with a choice and a search |
 | `uat_report.py book uat-data.json --out uat.xlsx` | The team's workbook of `acceptance.md`, filled: summary by formulas, scenarios, defects, actions |
 | `uat_report.py words` | The words of the page, to translate into `"words"`; `"language"` is the code. The words of the frame go into `"labels"`: `report.md` of `xnm-presentation-website` |
 
@@ -279,6 +284,21 @@ The page **recommends**. The person named under `accepted_by` accepts. Not teste
   }
  ],
  "decisions": [],
+ "cover": {
+  "requirements": [
+   "PU-020",
+   "PU-024",
+   "PU-031",
+   "PU-052",
+   "PU-090"
+  ],
+  "roles": [
+   "Sender"
+  ],
+  "states": [
+   "offline"
+  ]
+ },
  "scenarios": [
   {
    "id": "S-01",
@@ -289,7 +309,8 @@ The page **recommends**. The person named under `accepted_by` accepts. Not teste
    "source": "Specification 1.4, PU-020",
    "result": "failed",
    "evidence": "Recording 01",
-   "reason": ""
+   "reason": "",
+   "must": true
   },
   {
    "id": "S-02",
@@ -300,7 +321,8 @@ The page **recommends**. The person named under `accepted_by` accepts. Not teste
    "source": "Specification 1.4, PU-024",
    "result": "failed",
    "evidence": "Recording 02",
-   "reason": ""
+   "reason": "",
+   "must": true
   },
   {
    "id": "S-03",
@@ -311,7 +333,9 @@ The page **recommends**. The person named under `accepted_by` accepts. Not teste
    "source": "Design v1.4, frame \"Offline\"",
    "result": "failed",
    "evidence": "Recording 03, picture 7",
-   "reason": ""
+   "reason": "",
+   "must": true,
+   "state": "offline"
   },
   {
    "id": "S-04",
@@ -493,6 +517,21 @@ The page **recommends**. The person named under `accepted_by` accepts. Not teste
    "date": "2026-02-10"
   }
  ],
+ "cover": {
+  "requirements": [
+   "PU-020",
+   "PU-024",
+   "PU-031",
+   "PU-052",
+   "PU-090"
+  ],
+  "roles": [
+   "Sender"
+  ],
+  "states": [
+   "offline"
+  ]
+ },
  "scenarios": [
   {
    "id": "S-01",
@@ -503,7 +542,8 @@ The page **recommends**. The person named under `accepted_by` accepts. Not teste
    "source": "Specification 1.4, PU-020",
    "result": "passed",
    "evidence": "Recording 01",
-   "reason": ""
+   "reason": "",
+   "must": true
   },
   {
    "id": "S-02",
@@ -514,7 +554,8 @@ The page **recommends**. The person named under `accepted_by` accepts. Not teste
    "source": "Specification 1.4, PU-024",
    "result": "failed",
    "evidence": "Recording 02",
-   "reason": ""
+   "reason": "",
+   "must": true
   },
   {
    "id": "S-03",
@@ -525,7 +566,9 @@ The page **recommends**. The person named under `accepted_by` accepts. Not teste
    "source": "Design v1.4, frame \"Offline\"",
    "result": "failed",
    "evidence": "Recording 03, picture 7",
-   "reason": ""
+   "reason": "",
+   "must": true,
+   "state": "offline"
   },
   {
    "id": "S-04",

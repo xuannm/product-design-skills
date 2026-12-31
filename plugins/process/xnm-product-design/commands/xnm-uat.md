@@ -7,8 +7,8 @@ Material: $ARGUMENTS
 
 Use the skill `xnm-design-build-parity`, page `references/uat.md`.
 
-1. Before the test: five to ten scenarios, each expected result with its source; what nobody has specified becomes a question with an owner.
-2. Notes are handed over: one class for each observation, then the page and the workbook from one data file.
+1. Before the test: five to ten scenarios, each expected result with its source, two to four that must not fail; what nobody specified becomes a question with an owner.
+2. Notes handed over: one class for each observation, then page and workbook from one data file.
 3. A new build: the open points first, then what lies beside them.
 4. No build, specification or notes: ask for one in one question and stop.
 

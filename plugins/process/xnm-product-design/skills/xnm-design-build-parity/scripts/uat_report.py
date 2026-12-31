@@ -8,7 +8,8 @@
   python uat_report.py words                                              the words of the page in English, to translate for "words" in the file
 
 uat-data.json is the only source: page and workbook are made from it and never edited by hand. Fields and rules: references/uat.md. Earlier builds: "earlier": ["uat-b1.json"].
-"also": {"store": "Store"} names further facts that every observation of this product has to hold. "danger": true marks what may hurt somebody: first in the report, no severity here.
+"also": {"store": "Store"} names further facts that every observation of this product has to hold. "danger": true marks what may hurt somebody: first in the report, no severity here, open until "decided" names who said "danger" or "no danger"; it follows into later builds.
+"must": true marks the few scenarios that must not fail; "cover" lists requirements, roles and states that have to be tried.
 Severity, life of a defect, share that has to be tested and the recommendation are those of qa_book.py beside this file; there is no second scale here.
 The page is built with report_site.py, which is looked for in the skills beside this one, or given with --builder.
 Exit code: 0 good, 1 made or checked with something to put right, 2 wrong call or file. Standard library only.
@@ -27,8 +28,8 @@ NEEDS = ("title", "scenario", "time", "screen", "build", "device", "happened", "
 NOWHERE = "not specified"
 UNTIL = 5
 WORDS = {
-    "accept": "Recommendation: {word}", "why": "Why", "danger": "Possible danger, before everything else", "danger_text": "{title}. How often: {frequency}. Where: {state}. It goes to {owner} now; those responsible for safety decide its class, not this report.", "waiting": "A possible danger waits for the decision of those responsible for safety",
-    "ready": "Ready for acceptance", "conditional": "Conditionally ready", "insufficient": "Not enough evidence", "not_ready": "Not ready",
+    "accept": "Recommendation: {word}", "why": "Why", "danger": "Possible danger, before everything else", "must_mark": "main", "danger_text": "{title}. How often: {frequency}. Where: {state}. It goes to {owner} now; those responsible for safety decide its class, not this report.", "waiting": "A possible danger waits for the decision of those responsible for safety",
+    "ready": "Ready for acceptance", "hold": "No recommendation yet: a possible danger is not decided", "must": "Main scenarios passed", "r_must_failed": "{n} main scenarios failed", "r_must_open": "{n} main scenarios not tested or blocked", "r_gaps": "Not covered: {what}", "conditional": "Conditionally ready", "insufficient": "Not enough evidence", "not_ready": "Not ready",
     "r_s0": "{n} open S0: something blocks people, loses their work or endangers them", "r_s1": "{n} open S1, {allowed} allowed: a main task is hard or misunderstood", "r_share": "{n} % of the scenarios tested, {need} % needed", "r_unnamed": "Design or build is not named", "r_open": "{n} defects are open", "r_untested": "{n} scenarios are not tested or blocked", "r_entries": "{n} entries have to be put right", "r_failed": "{n} scenarios failed", "r_gate": "An area that must pass has failed", "r_none": "Everything was tested, nothing is open",
     "overview": "Overview", "figures": "Figures", "problems": "Problems in short", "detail": "Main problems", "next": "What next", "decide": "Decide", "appendix": "Lists", "actions": "Action plan", "untested": "Not tested", "defects": "Defects", "improvements": "Design improvements", "questions": "Open questions", "others": "Set aside", "scenarios": "Scenarios", "method": "How to read this",
     "share": "Tested", "passed": "Passed", "failed": "Failed", "blocked": "Blocked", "not_tested": "Not tested", "not_applicable": "Not applicable", "open_defects": "Open defects", "scenario_word": "scenarios",
@@ -37,7 +38,7 @@ WORDS = {
     "change": "Since build {build}: {resolved} resolved, {still} still open, {reopened} reopened, {new} new.", "gone": "{n} are gone from the list, which is not the same as resolved.",
     "id": "ID", "severity": "Severity", "class": "Class", "status": "Status", "title": "Observation", "screen": "Screen", "expected": "Expected", "source": "Source", "happened": "Happened", "effect": "Effect", "frequency": "How often", "evidence": "Evidence", "role": "Seen by", "seen": "Seen", "more": "Also", "device": "Device", "build": "Build", "time": "Time", "owner": "Owner", "due": "Due", "done_when": "Done when", "action": "Action", "from": "From", "scenario": "Scenario", "result": "Result", "reason": "Reason", "question": "Question", "missing": "not given", "where": "Where",
     "build defect": "Build defect", "possible build defect": "Possible build defect", "missing requirement": "Missing requirement", "design improvement": "Design improvement", "data or environment": "Data or surroundings", "opinion": "Opinion", "unclear": "Unclear",
-    "m_what": "What was tested", "m_who": "Who decides", "m_who_text": "This is a recommendation. {who} accepts.", "m_who_open": "This is a recommendation. Who accepts has not been named.", "m_people": "Taking part", "m_rule": "How the recommendation comes about", "m_rule_text": "An open S0, or more S1 than agreed: not ready. Too little tested, or design or build not named: not enough evidence. Anything open or untested: conditionally ready. Otherwise ready.", "m_right": "Entries to put right",
+    "m_what": "What was tested", "m_who": "Who decides", "m_who_text": "This is a recommendation. {who} accepts.", "m_who_open": "This is a recommendation. Who accepts has not been named.", "m_people": "Taking part", "m_rule": "How the recommendation comes about", "m_rule_text": "A failed main scenario, an open S0, or more S1 than agreed: not ready. A possible danger nobody has decided on: no recommendation yet. A main scenario or too much else not tested, or design or build not named: not enough evidence. Anything open or untested: conditionally ready. Otherwise ready.", "m_right": "Entries to put right",
 }
 
 
@@ -69,6 +70,10 @@ def load(path):
         for x in d.get(k, []):
             if not isinstance(x, dict) or not x.get("id"):
                 raise Wrong("%s: every entry of %s is an object with an id" % (path, k))
+    last = {}
+    for f in many(d.get("earlier")):
+        last.update({str(o["id"]): o for o in everything(load(path.parent / f))})
+    d["_carried"] = [o for o in last.values() if o.get("danger") and (not verdict_on(o) or live(o))]
     return d
 
 
@@ -83,34 +88,62 @@ def kind(o):
 
 
 def result(d, s):
-    """A result of another build says nothing about this one."""
+    """A result of another build says nothing about this one, nor does "passed" where nobody has said what was expected, or "not applicable" without a reason."""
     r = str(s.get("result", "") or "not tested").strip().lower()
+    if r == "passed" and not sourced(s) or r == "not applicable" and not s.get("reason"):
+        return "not tested"
     return "not tested" if r in ("passed", "failed") and s.get("build") and d.get("build") and str(s["build"]) != str(d["build"]) else r if r in RESULTS else "not tested"
+
+
+def verdict_on(o):
+    """What those responsible for safety said about a possible danger: "danger", "no danger", or "" as long as nobody is named."""
+    x = o.get("decided") or {}
+    return str(x.get("result", "")).strip().lower() if x.get("by") and str(x.get("result", "")).strip().lower() in ("danger", "no danger") else ""
+
+
+def gaps(d):
+    """What was agreed to be covered ("cover") and no scenario of this build has tried."""
+    tried, cover, more = [s for s in d.get("scenarios", []) if result(d, s) in ("passed", "failed")], d.get("cover") or {}, list(also(d))
+    if not isinstance(cover, dict):
+        raise Wrong('"cover" is an object with the lists requirements, roles and states')
+    held = lambda x, keys: any(re.search(r"(?<![\w-])%s(?![\w-])" % re.escape(str(x)), str(s.get(k, "")), re.I) for s in tried for k in keys)
+    return [str(x) for field, keys in (("requirements", ["source"]), ("roles", ["role"] + more), ("states", ["state"] + more)) for x in many(cover.get(field)) if not held(x, keys)]
+
+
+def musts(d, *results):
+    return [s for s in d.get("scenarios", []) if s.get("must") and (not results or result(d, s) in results)]
+
+
+def everything(d):
+    """The observations of this file, with the dangers of an earlier build that it no longer mentions."""
+    here = {str(o["id"]) for o in d.get("observations", [])}
+    return d.get("observations", []) + [o for o in d.get("_carried", []) if str(o["id"]) not in here]
 
 
 def rows(d):
     """The same data as rows of qa_book.py."""
     build, area = str(d.get("build", "") or ""), qa.AREAS
     base = [{"Entry": "Design", "Value": d.get("design", ""), "Approved by": d.get("design_approved_by", "")}, {"Entry": "Build", "Value": build}, {"Entry": qa.NEED, "Value": str(d.get("need_share", 80))}, {"Entry": qa.S1, "Value": str(d.get("s1_allowed", 0))}]
+    base += [{"Entry": e, "Value": str(n)} for e, n in ((qa.DANGER, len(dangers(d))), (qa.MUST_FAILED, len(musts(d, "failed"))), (qa.MUST_OPEN, len(musts(d, "blocked", "not tested"))), (qa.UNCOVERED, len(gaps(d)))) if n]
     by = collections.defaultdict(list)
-    for o in d.get("observations", []):
-        if CLASSES[kind(o)]:
+    for o in everything(d):
+        if CLASSES[kind(o)] or o.get("danger"):
             by[str(o.get("scenario", ""))].append(str(o["id"]))
     out = {k: [] for k in qa.tb.KIND}
     out["baseline"] = base
     for s in d.get("scenarios", []):
         r = result(d, s)
         out["matrix"].append({"Case ID": s["id"], "Screen": s.get("screen", ""), "State or case": s.get("title", ""), "Role": s.get("role", ""), "Area": s.get("area") if s.get("area") in area else "Interaction", "Result": r.capitalize(), "Build": s.get("build", "") or build, "Evidence": s.get("evidence", ""), "Defects": ", ".join(by[str(s["id"])]) if r == "failed" else "", "Notes": s.get("reason", ""), **{name: s.get(f, "") for f, name in also(d).items()}})
-    for o in d.get("observations", []):
+    for o in everything(d):
         k = kind(o)
-        if not CLASSES[k]:
+        if not CLASSES[k] and not o.get("danger"):
             continue
         again = o.get("retest") or {}
         columns = {c[0] for c in qa.tb.KIND["defects"]}
         more = "; ".join("%s: %s" % (name, o[f]) for f, name in also(d).items() if o.get(f) and name not in columns)
-        out["defects"].append({"Defect ID": o["id"], "Screen": o.get("screen", ""), "Build": o.get("build", ""), "Platform and device": o.get("device", ""), "Kind": CLASSES[k], "Area": o.get("area") if o.get("area") in area else "Interaction", "Severity": "" if o.get("danger") else o.get("severity", ""),
+        out["defects"].append({"Defect ID": o["id"], "Screen": o.get("screen", ""), "Build": o.get("build", ""), "Platform and device": o.get("device", ""), "Kind": "Suspected" if o.get("danger") and CLASSES[k] != "Defect" else CLASSES[k], "Area": o.get("area") if o.get("area") in area else "Interaction", "Severity": level_of(o),
                                "Expected": o.get("expected", "") + (" (%s)" % o["source"] if o.get("source") else ""), "Actual": o.get("happened", ""), "Evidence": o.get("evidence", ""), "Correction": o.get("action", ""), "Root": o.get("root", ""), "Probable owner": o.get("owner", ""), "Confidence": "Unclear" if k == "unclear" else "Likely" if k == "possible build defect" else "Confirmed",
-                               "Status": o.get("status", ""), "Assignee": o.get("owner", ""), "Reported": o.get("time", ""), "Fixed in build": o.get("fixed_in", ""), "Retest result": str(again.get("result", "")).capitalize(), "Retest evidence": again.get("evidence", ""), "Safety relevant": "To be decided by those responsible for safety" if o.get("danger") else "", **{name: o.get(f, "") for f, name in also(d).items() if name in columns},
+                               "Status": o.get("status", ""), "Assignee": o.get("owner", ""), "Reported": o.get("time", ""), "Fixed in build": o.get("fixed_in", ""), "Retest result": str(again.get("result", "")).capitalize(), "Retest evidence": again.get("evidence", ""), "Safety relevant": ("%s, says %s" % (verdict_on(o).capitalize(), o["decided"]["by"]) if verdict_on(o) else "To be decided by those responsible for safety") if o.get("danger") else "", **{name: o.get(f, "") for f, name in also(d).items() if name in columns},
                                "Notes": "; ".join(x for x in ("Effect: %s" % o["effect"] if o.get("effect") else "", "How often: %s" % o["frequency"] if o.get("frequency") else "", "Due: %s" % o["due"] if o.get("due") else "", "Done when: %s" % o["done_when"] if o.get("done_when") else "", more, str(o.get("exception", ""))) if x)})
     for x in many(d.get("exceptions")):
         out["exceptions"].append({"Exception ID": x.get("id", ""), "What differs": x.get("what", ""), "Reason": x.get("why", ""), "Approved by": x.get("approved_by", ""), "Until": x.get("until", "")})
@@ -119,8 +152,14 @@ def rows(d):
     return out
 
 
+def level_of(o):
+    """A possible danger has no severity until it is decided; a confirmed one is an S0."""
+    said = verdict_on(o)
+    return o.get("severity", "") if not o.get("danger") or said == "no danger" else "S0" if said else ""
+
+
 def live(o):
-    return qa.is_open({"Status": o.get("status", ""), "Kind": CLASSES[kind(o)] or "Improvement", "Severity": o.get("severity", "")})
+    return qa.is_open({"Status": o.get("status", ""), "Kind": CLASSES[kind(o)] or "Improvement", "Severity": level_of(o)})
 
 
 def undone(o):
@@ -129,15 +168,13 @@ def undone(o):
 
 
 def dangers(d):
-    return [o for o in d.get("observations", []) if o.get("danger") and str(o.get("status", "")).lower() not in qa.DONE]
+    """Possible dangers nobody has decided on. Closing one is no decision."""
+    return [o for o in everything(d) if o.get("danger") and not verdict_on(o)]
 
 
 def judged(d):
-    """The recommendation of qa_book.py. A possible danger nobody has decided on can never stand under "ready"."""
-    s = qa.summary(rows(d))
-    if dangers(d) and s["recommendation"] == "Ready for acceptance":
-        s["recommendation"] = "Conditionally ready"
-    return s
+    """The recommendation of qa_book.py, which also knows undecided dangers, main scenarios and gaps from its baseline."""
+    return qa.summary(rows(d))
 
 
 def check(d):
@@ -152,6 +189,10 @@ def check(d):
     cases, seen = d.get("scenarios", []), d.get("observations", [])
     if not 5 <= len(cases) <= 10:
         say("UAT-02", "m", "scenarios", "%d scenarios; five to ten can be done with care in one session" % len(cases))
+    if cases and not musts(d):
+        say("UAT-02", "m", "scenarios", 'none is marked "must": which one must not fail?')
+    for x in gaps(d):
+        say("UAT-02", "m", x, "agreed to be covered, and no scenario has tried it")
     for what, xs in (("scenario", cases), ("observation", seen)):
         ids = [str(x["id"]) for x in xs]
         for i in sorted({i for i in ids if ids.count(i) > 1}):
@@ -165,18 +206,23 @@ def check(d):
         r = str(s.get("result", "") or "not tested").lower()
         if r not in RESULTS:
             say("UAT-04", "C", s["id"], '"%s" is no result: %s' % (s["result"], ", ".join(RESULTS)))
-        if r in ("not tested", "blocked") and not s.get("reason"):
+        if r in ("not tested", "blocked", "not applicable") and not s.get("reason"):
             say("UAT-04", "M", s["id"], "%s, and nobody says why" % r)
         if r in ("passed", "failed"):
             if not s.get("evidence"):
                 say("UAT-04", "M", s["id"], "%s without evidence" % r)
             if s.get("build") and str(s["build"]) != str(d.get("build", "")):
                 say("UAT-04", "M", s["id"], "the result is of build %s and counts as not tested for %s" % (s["build"], d.get("build")))
+            lacks = [k for k in also(d) if not s.get(k)]
+            if lacks:
+                say("UAT-09", "M", s["id"], "tried, but not said: " + ", ".join(lacks))
             if r == "passed" and not sourced(s):
-                say("UAT-04", "M", s["id"], "passed against a result nobody has specified")
+                say("UAT-04", "M", s["id"], "passed against a result nobody has specified: counts as not tested")
         if r == "failed" and not any(str(o.get("scenario")) == str(s["id"]) for o in seen):
             say("UAT-04", "M", s["id"], "failed, and no observation says what happened")
     known = {str(s["id"]) for s in cases}
+    for o in everything(d)[len(seen):]:
+        say("UAT-07", "C", o["id"], "a danger of an earlier build that is not settled and is missing here: take it over")
     for o in seen:
         i = o["id"]
         lacks = [k for k in NEEDS if not o.get(k)]
@@ -191,10 +237,15 @@ def check(d):
             say("UAT-06", "C", i, "no specification or design says what was expected: this is a possible build defect")
         level = qa.severity({"Severity": o.get("severity", "")})
         if o.get("danger"):
-            if o.get("severity"):
+            if o.get("severity") and not verdict_on(o):
                 say("UAT-07", "M", i, "a possible danger gets no severity here; those responsible for safety decide")
             if not o.get("owner"):
                 say("UAT-07", "C", i, "a possible danger without an owner")
+            said = o.get("decided") or {}
+            if said and (not verdict_on(o) or not said.get("on") or not said.get("evidence")):
+                say("UAT-07", "C", i, '"decided" needs by (a name or role), on, evidence, and as result "danger" or "no danger"')
+            elif not said and str(o.get("status", "")).lower() in qa.DONE:
+                say("UAT-07", "C", i, "closed, and nobody responsible for safety has decided")
         elif kind(o) in DEFECT and level == "no severity":
             say("UAT-07", "M", i, "a defect without severity S0 to S4")
         if o.get("status") and str(o["status"]).lower() not in {w.lower() for w in next(c[3] for c in qa.tb.KIND["defects"] if c[0] == "Status")}:
@@ -215,21 +266,24 @@ def report(d, folder):
     """uat-data.json as the report.json of report_site.py."""
     own = d.get("words", {})
     W = lambda k, **v: (own.get(k) or WORDS[k]).format(**v)
-    s, seen, cases = judged(d), d.get("observations", []), d.get("scenarios", [])
-    word = {"Not ready": "not_ready", "Insufficient evidence": "insufficient", "Conditionally ready": "conditional"}.get(s["recommendation"], "ready")
+    s, seen, cases = judged(d), everything(d), d.get("scenarios", [])
+    word = {"Not ready": "not_ready", "Safety decision open": "hold", "Insufficient evidence": "insufficient", "Conditionally ready": "conditional"}.get(s["recommendation"], "ready")
     n = collections.Counter(result(d, x) for x in cases)
     apply = sum(v for k, v in n.items() if k != "not applicable")
-    level = lambda o: qa.severity({"Severity": o.get("severity", "")})
+    level = lambda o: qa.severity({"Severity": level_of(o)})
     src = {"source": "%s, %s" % (d.get("build") or W("missing"), d.get("released") or W("missing"))}
     lv, share, need, allowed = s["open_by_severity"], s["share_tested"], d.get("need_share", 80), d.get("s1_allowed", 0)
     why = [W("waiting")] if dangers(d) else []
     if word == "not_ready":
+        why += [W("r_must_failed", n=len(musts(d, "failed")))] if musts(d, "failed") else []
         why += [W("r_s0", n=lv["S0"])] if lv.get("S0") else []
         why += [W("r_s1", n=lv["S1"], allowed=allowed)] if lv.get("S1", 0) > allowed else []
     elif word == "insufficient":
+        why += [W("r_must_open", n=len(musts(d, "blocked", "not tested")))] if musts(d, "blocked", "not tested") else []
         why += [W("r_unnamed")] if not d.get("design") or not d.get("build") else []
         why += [W("r_share", n=share or 0, need=need)] if (share or 0) < need else []
     elif word == "conditional":
+        why += [W("r_gaps", what=", ".join(gaps(d)))] if gaps(d) else []
         why += [W("r_open", n=s["open"])] if s["open"] else []
         why += [W("r_untested", n=apply - n["passed"] - n["failed"])] if apply > n["passed"] + n["failed"] else []
         why += [W("r_failed", n=n["failed"])] if n["failed"] and not s["open"] else []
@@ -246,7 +300,8 @@ def report(d, folder):
     sections = []
     add = lambda i, menu, title, blocks, **more: sections.append({"id": i, "menu": menu, "title": title, "blocks": blocks, **more})
     first = [{"kind": "note", "tone": "danger", "title": W("danger"), "text": [W("danger_text", title=o.get("title", ""), frequency=say(o, "frequency"), state=", ".join(str(o[k]) for k in ("device", *also(d)) if o.get(k)) or W("missing"), owner=say(o, "owner")) for o in dangers(d)]}] if dangers(d) else []
-    first.append({"kind": "stats", **src, "items": [{"value": share or 0, "unit": "%", "label": W("share"), "note": "%d / %d %s" % (n["passed"] + n["failed"], apply, W("scenario_word"))}, {"value": n["passed"], "label": W("passed"), "level": "done"}, {"value": n["failed"], "label": W("failed"), "level": "critical"}, {"value": n["blocked"], "label": W("blocked"), "level": "major"}, {"value": n["not tested"], "label": W("not_tested"), "level": "best"}, {"value": s["open"], "label": W("open_defects")}]})
+    must = musts(d, "passed", "failed", "blocked", "not tested")
+    first.append({"kind": "stats", **src, "items": ([{"value": "%d / %d" % (len(musts(d, "passed")), len(must)), "label": W("must"), "level": "done" if len(musts(d, "passed")) == len(must) else "critical"}] if must else []) + [{"value": share or 0, "unit": "%", "label": W("share"), "note": "%d / %d %s" % (n["passed"] + n["failed"], apply, W("scenario_word"))}, {"value": n["passed"], "label": W("passed"), "level": "done"}, {"value": n["failed"], "label": W("failed"), "level": "critical"}, {"value": n["blocked"], "label": W("blocked"), "level": "major"}, {"value": n["not tested"], "label": W("not_tested"), "level": "best"}, {"value": s["open"], "label": W("open_defects")}]})
     pic = next((o for o in main if o.get("file")), None)
     if pic:
         first.append({"kind": "picture", "file": pic["file"], "caption": pic["title"], "marks": many(pic.get("marks")), "points": [W("happened") + ": " + say(pic, "happened"), W("expected") + ": " + say(pic, "expected")]})
@@ -305,7 +360,7 @@ def report(d, folder):
     if rest:
         add("others", W("others"), W("t_others"), [{"kind": "table", "head": [W("class")] + heads, "rows": [[W(kind(o))] + x for o, x in zip(rest, short(rest))]}], **group)
     if cases:
-        add("scenarios", W("scenarios"), W("t_scenarios"), [{"kind": "table", "head": [W(k) for k in ("id", "scenario", "expected", "source", "result", "evidence", "reason")], "rows": [[str(x["id"]), x.get("title", ""), x.get("expected") or "–", x["source"] if sourced(x) else W("missing"), W(result(d, x).replace(" ", "_")), x.get("evidence") or "–", x.get("reason") or "–"] for x in cases], "filter": [4]}], **group)
+        add("scenarios", W("scenarios"), W("t_scenarios"), [{"kind": "table", "head": [W(k) for k in ("id", "scenario", "expected", "source", "result", "evidence", "reason")], "rows": [[str(x["id"]), x.get("title", "") + (" (%s)" % W("must_mark") if x.get("must") else ""), x.get("expected") or "–", x["source"] if sourced(x) else W("missing"), W(result(d, x).replace(" ", "_")), x.get("evidence") or "–", x.get("reason") or "–"] for x in cases], "filter": [4]}], **group)
     facts = [{"title": W("m_what"), "text": ", ".join(str(d[k]) for k in ("product", "build", "design") if d.get(k))}, {"title": W("m_who"), "text": W("m_who_text", who=d["accepted_by"]) if d.get("accepted_by") else W("m_who_open")}, {"title": W("m_rule"), "text": W("m_rule_text")}]
     facts += [{"title": W("m_people"), "text": str(d["people"])}] if d.get("people") else []
     right = check(d)
@@ -342,21 +397,21 @@ def page(source, out, given=""):
 
 def book(d, out):
     say = lambda x, k: str(x.get(k, "") or "")
-    plan = [[say(o, "action"), "%s %s" % (o["id"], o.get("title", "")), kind(o), say(o, "owner"), say(o, "due"), say(o, "done_when"), say(o, "status")] for o in d.get("observations", []) if undone(o)] + [[say(x, "action"), say(x, "from"), "", say(x, "owner"), say(x, "due"), say(x, "done_when"), ""] for x in many(d.get("actions"))]
+    plan = [[say(o, "action"), "%s %s" % (o["id"], o.get("title", "")), kind(o), say(o, "owner"), say(o, "due"), say(o, "done_when"), say(o, "status")] for o in everything(d) if undone(o)] + [[say(x, "action"), say(x, "from"), "", say(x, "owner"), say(x, "due"), say(x, "done_when"), ""] for x in many(d.get("actions"))]
     known = {s for s, _, _ in qa.tb.SHEETS}
     first = max(int(s[:2]) for s in known) + 1
-    aside = [[o["id"], o.get("title", ""), kind(o), say(o, "happened"), say(o, "effect"), say(o, "role")] for o in d.get("observations", []) if not CLASSES[kind(o)]]
+    aside = [[o["id"], o.get("title", ""), kind(o), say(o, "happened"), say(o, "effect"), say(o, "role")] for o in everything(d) if not CLASSES[kind(o)] and not o.get("danger")]
     extra = [{"name": "%02d-Actions" % first, "rows": [["Action", "From", "Class", "Owner", "Due", "Done when", "Status"]] + plan, "head": 1},
-             {"name": "%02d-Scenarios" % (first + 1), "rows": [["Scenario ID", "Scenario", "Expected", "Source", "Question", "Owner of the question", "Result", "Evidence", "Reason"]] + [[str(x["id"]), say(x, "title"), say(x, "expected"), x["source"] if sourced(x) else NOWHERE, say(x, "question"), say(x, "owner"), result(d, x), say(x, "evidence"), say(x, "reason")] for x in d.get("scenarios", [])], "head": 1}]
+             {"name": "%02d-Scenarios" % (first + 1), "rows": [["Scenario ID", "Scenario", "Must pass", "Expected", "Source", "Question", "Owner of the question", "Result", "Evidence", "Reason"]] + [[str(x["id"]), say(x, "title"), "Yes" if x.get("must") else "", say(x, "expected"), x["source"] if sourced(x) else NOWHERE, say(x, "question"), say(x, "owner"), result(d, x), say(x, "evidence"), say(x, "reason")] for x in d.get("scenarios", [])], "head": 1}]
     extra += [{"name": "%02d-Set-Aside" % (first + 2), "rows": [["ID", "Observation", "Class", "Happened", "Effect", "Seen by"]] + aside, "head": 1}] if aside else []
     qa.template(pathlib.Path(out), rows=rows(d), extra=extra, says="Made from the data of the acceptance test of build %s, %s. Change the data file, not this workbook." % (d.get("build", "?"), d.get("released", "?")))
 
 
 def start():
     t = "TODO"
-    one = {"id": "S-01", "title": t, "screen": t, "role": t, "expected": t, "source": t, "result": "not tested", "build": t, "evidence": "", "reason": t}
+    one = {"id": "S-01", "title": t, "screen": t, "role": t, "expected": t, "source": t, "must": False, "state": "", "result": "not tested", "build": t, "evidence": "", "reason": t}
     seen = {"id": "O-01", "scenario": "S-01", "title": t, "time": t, "screen": t, "build": t, "device": t, "role": t, "expected": t, "source": t, "happened": t, "effect": t, "frequency": t, "evidence": t, "file": "", "class": "unclear", "severity": "", "status": "New", "action": t, "owner": t, "due": t, "done_when": t}
-    return {"product": t, "purpose": t, "design": t, "design_approved_by": t, "build": t, "accepted_by": t, "people": t, "need_share": 80, "s1_allowed": 0, "also": {}, "company": t, "department": t, "author": t, "version": "1.0", "released": t, "language": "en", "device": "", "earlier": [], "scenarios": [one], "observations": [seen], "decisions": [{"what": t, "advice": t, "who": t, "by": t}], "actions": []}
+    return {"product": t, "purpose": t, "design": t, "design_approved_by": t, "build": t, "accepted_by": t, "people": t, "need_share": 80, "s1_allowed": 0, "also": {}, "cover": {"requirements": [], "roles": [], "states": []}, "company": t, "department": t, "author": t, "version": "1.0", "released": t, "language": "en", "device": "", "earlier": [], "scenarios": [one], "observations": [seen], "decisions": [{"what": t, "advice": t, "who": t, "by": t}], "actions": []}
 
 
 def main(argv=None):

@@ -24,7 +24,7 @@ def codes(d, level="CM"):
 
 SCENE = {"id": "S-01", "title": "Order", "screen": "Cart", "expected": "A summary", "source": "Specification 2.1", "result": "passed", "build": "b2", "evidence": "Recording 1"}
 SEEN = {"id": "O-01", "scenario": "S-01", "title": "The total is missing", "time": "2026-01-01 10:00", "screen": "Cart", "build": "b2", "device": "Tablet", "role": "Buyer", "expected": "The total", "source": "Specification 2.2", "happened": "No total", "effect": "People guess", "frequency": "Once", "evidence": "Picture 1", "class": "build defect", "severity": "S2", "status": "New", "action": "Show it", "owner": "Team", "due": "2026-01-09", "done_when": "It is shown"}
-BASE = {"product": "Shop", "purpose": "Go or not", "design": "v2", "build": "b2", "accepted_by": "Lead", "company": "Orderly", "department": "Design", "author": "Mai Keller", "version": "1", "released": "2026-01-02", "scenarios": [dict(SCENE, id="S-0%d" % i) for i in range(1, 6)], "observations": []}
+BASE = {"product": "Shop", "purpose": "Go or not", "design": "v2", "build": "b2", "accepted_by": "Lead", "company": "Orderly", "department": "Design", "author": "Mai Keller", "version": "1", "released": "2026-01-02", "scenarios": [dict(SCENE, id="S-0%d" % i, must=i == 1) for i in range(1, 6)], "observations": []}
 case = lambda *obs, **more: {**copy.deepcopy(BASE), "observations": [dict(SEEN, **o) for o in obs], **more}
 word = lambda d: u.judged(d)["recommendation"]
 
@@ -65,6 +65,50 @@ check("a possible danger never stands under ready", word(danger) != "Ready for a
 check("it is the first thing on the page", page["sections"][0]["blocks"][0].get("tone") == "danger", page["sections"][0]["blocks"][0])
 check("it gets no severity here", ("UAT-07", "O-01") in codes(dict(danger, observations=[dict(danger["observations"][0], severity="S1")])))
 check("facts this product needs are asked for", ("UAT-09", "O-01") in codes(case({}, also={"store": "Store"})) and ("UAT-09", "O-01") not in codes(danger))
+
+check("a possible danger waits, whatever its class", all(word(case({"danger": True, "severity": "", "class": c})) == "Safety decision open" for c in u.CLASSES))
+check("a severity beside it makes nothing milder", word(case({"danger": True, "severity": "S0"})) == "Safety decision open")
+proof = {"fixed_in": "b2", "retest": {"result": "passed", "evidence": "Recording 2"}}
+said = lambda result, **more: case({"danger": True, "severity": "", "decided": {"by": "Safety lead", "on": "2026-01-03", "evidence": "Minutes 4", "result": result}, **more})
+closed = case({"danger": True, "severity": "", "status": "Closed", **proof})
+check("closing is no decision", word(closed) == "Safety decision open" and ("UAT-07", "O-01") in codes(closed))
+check("a decision without a name counts for nothing", word(case({"danger": True, "severity": "", "decided": {"result": "no danger"}})) == "Safety decision open")
+check("a confirmed danger is an S0", word(said("danger")) == "Not ready" and u.judged(said("danger"))["open_by_severity"] == {"S0": 1})
+check("mended and decided: closed", word(said("danger", status="Verified", **proof)) == "Ready for acceptance")
+check("no danger: an ordinary defect", word(said("no danger", severity="S2")) == "Conditionally ready")
+
+
+def one(**change):
+    d = copy.deepcopy(BASE)
+    d["scenarios"][0].update(change)
+    return d
+
+
+check("a main scenario not tested weighs more than the share", word(one(result="not tested", reason="No time")) == "Insufficient evidence")
+check("another one does not", word(one(result="not tested", reason="No time", must=False)) == "Conditionally ready")
+check("a failed main scenario: not ready", word(one(result="failed")) == "Not ready")
+check("not applicable needs a reason", word(one(result="not applicable", must=False)) == "Conditionally ready" and word(one(result="not applicable", must=False, reason="Not sold here")) == "Ready for acceptance")
+check("passed against nothing is not tested", word(one(source="not specified", must=False)) == "Conditionally ready")
+cover = dict(copy.deepcopy(BASE), cover={"requirements": ["Specification 2.1", "PU-2"], "roles": ["Buyer"], "states": ["offline"]})
+cover["scenarios"][1].update(source="PU-20", role="Buyer")
+check("what was agreed and not tried is named", u.gaps(cover) == ["PU-2", "offline"] and word(cover) == "Conditionally ready" and "PU-2, offline" in u.report(cover, HERE)["sections"][0]["lead"], u.gaps(cover))
+check("a tried scenario also says the facts of this product", ("UAT-09", "S-01") in codes(dict(BASE, also={"store": "Store"})))
+
+with tempfile.TemporaryDirectory() as t:
+    t = pathlib.Path(t)
+    put = lambda name, d, **more: (t / name).write_text(json.dumps(dict(d, **more)), encoding="utf-8")
+    put("b1.json", case({"danger": True, "severity": ""}), build="b1")
+    put("b2.json", BASE, earlier=["b1.json"])
+    d = u.load(t / "b2.json")
+    check("a danger follows into the next build", word(d) == "Safety decision open" and ("UAT-07", "O-01") in codes(d))
+    put("b2.json", said("no danger", status="Closed", **proof), earlier=["b1.json"])
+    put("b3.json", BASE, earlier=["b1.json", "b2.json"])
+    check("the latest word on it counts", word(u.load(t / "b3.json")) == "Ready for acceptance", u.judged(u.load(t / "b3.json")))
+    put("b2.json", said("danger"), earlier=["b1.json"])
+    check("a confirmed one that is still open follows too", word(u.load(t / "b3.json")) == "Not ready")
+    for name, d in (("danger", case({"danger": True, "severity": "", "class": "opinion"})), ("failed", one(result="failed")), ("open", one(result="blocked", reason="x")), ("gap", cover)):
+        u.book(d, t / (name + ".xlsx"))
+        check("workbook as page: " + name, qa.summary(qa.rows_of(t / (name + ".xlsx")))["recommendation"] == word(d))
 
 EX = HERE / "example-uat"
 data = u.load(EX / "uat-data.json")

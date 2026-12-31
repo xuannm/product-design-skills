@@ -13,8 +13,8 @@ is reported, and the defect counts. Open is everything but Verified, Closed and 
 they are S0. Not tested, blocked and not applicable are never passed; what does not apply is left out. Points for an area: passed of tested, weighted by sheet 06; an area without a
 tested case gives none, and the share that was looked at stands beside the sum.
 01-Summary comes to the same recommendation by formulas; test_qa_book.py compares the two when LibreOffice is there.
-Recommendation, in this order: Not ready (a failed gate, an open S0, more open S1 than 02-Baseline allows) · Insufficient evidence (no design or build named, too few cases
-tested; 80 % unless 02-Baseline says otherwise) · Conditionally ready (anything open or untested) · Ready for acceptance. It is a recommendation; people accept.
+Recommendation, in this order: Not ready (a failed gate or main scenario, an open S0, more open S1 than 02-Baseline allows) · Safety decision open (a possible danger nobody has
+decided on) · Insufficient evidence (a main scenario not tested, no design or build named, too few cases tested; 80 % unless 02-Baseline says otherwise) · Conditionally ready (anything open or untested) · Ready for acceptance. It is a recommendation; people accept.
 Exit code: 0 ready, 1 not ready or conditional, 2 wrong call or file, 3 insufficient evidence. Standard library only.
 """
 import argparse, collections, io, json, pathlib, re, sys, zipfile
@@ -24,6 +24,7 @@ import tech_book as tb
 
 LEVELS, WISH, LAST = ("S0", "S1", "S2", "S3", "S4"), ("improvement", "design question"), 2000
 NEED, S1 = "Share that has to be tested", "Open S1 allowed"
+DANGER, MUST_FAILED, MUST_OPEN, UNCOVERED = COUNTS = "Possible dangers not decided", "Main scenarios failed", "Main scenarios not tested", "Agreed and not covered"
 DONE, TESTED = ("verified", "closed", "accepted exception"), ("passed", "failed")
 SHEET = {k: s for s, k, _ in tb.SHEETS}
 AREAS = next(c[3] for c in tb.KIND["matrix"] if c[0] == "Area")
@@ -127,17 +128,20 @@ def summary(rows):
     gates = [r.get("Area", "") for r in rows["weights"] if str(r.get("Gate", "")).strip() and area.get(str(r.get("Area", "")).strip(), {}).get("tested", 0) > area.get(str(r.get("Area", "")).strip(), {}).get("passed", 0)]
     need, s1 = agreed(base, NEED, 80, wrong), agreed(base, S1, 0, wrong)
     need = 100 * need if 0 < need <= 1 else need                                       # a cell with the format per cent holds 0.8
+    danger, failed, untried, gap = (agreed(base, e, 0, wrong) for e in COUNTS)
     why = []
     unnamed = [x for x in ("design", "build") if not base.get(x)]
-    if level["S0"] or level["S1"] > s1 or gates:
+    if level["S0"] or level["S1"] > s1 or gates or failed:
         word = "Not ready"
-        why = (["%d open S0" % level["S0"]] if level["S0"] else []) + (["%d open S1, %d allowed" % (level["S1"], s1)] if level["S1"] > s1 else []) + ["gate failed: %s" % g for g in gates]
-    elif unnamed or share is None or share < need:
+        why = (["%d open S0" % level["S0"]] if level["S0"] else []) + (["%d open S1, %d allowed" % (level["S1"], s1)] if level["S1"] > s1 else []) + ["gate failed: %s" % g for g in gates] + (["%d main scenarios failed" % failed] if failed else [])
+    elif danger:
+        word, why = "Safety decision open", ["%d possible dangers not decided" % danger]
+    elif untried or unnamed or share is None or share < need:
         word = "Insufficient evidence"
-        why = ["%s is not named in 02-Baseline" % x for x in unnamed] + (["no case is listed"] if share is None else ["%d %% of the cases tested, %d %% needed" % (share, need)] if share < need else [])
-    elif open_ or tested < len(cases) or result["failed"] or wrong:
+        why = (["%d main scenarios not tested" % untried] if untried else []) + ["%s is not named in 02-Baseline" % x for x in unnamed] + (["no case is listed"] if share is None else ["%d %% of the cases tested, %d %% needed" % (share, need)] if share < need else [])
+    elif gap or open_ or tested < len(cases) or result["failed"] or wrong:
         word = "Conditionally ready"
-        why = (["%d defects open" % len(open_)] if open_ else []) + (["%d cases not tested or blocked" % (len(cases) - tested)] if tested < len(cases) else []) + (["entries to put right: %d" % len(wrong)] if wrong else []) + (["%d failed cases" % result["failed"]] if result["failed"] and not open_ else [])
+        why = (["%d agreed points not covered" % gap] if gap else []) + (["%d defects open" % len(open_)] if open_ else []) + (["%d cases not tested or blocked" % (len(cases) - tested)] if tested < len(cases) else []) + (["entries to put right: %d" % len(wrong)] if wrong else []) + (["%d failed cases" % result["failed"]] if result["failed"] and not open_ else [])
     else:
         word, why = "Ready for acceptance", ["%d of %d cases tested, nothing open" % (tested, len(cases))]
     return {"recommendation": word, "why": why, "cases": len(cases), "result": dict(result), "share_tested": share, "open": len(open_), "open_by_severity": dict(sorted(level.items())),
@@ -209,7 +213,7 @@ def formulas():
         rows.append(list(cells))
         heads.append(len(rows))
     rows += [["Summary. It counts by itself; type nothing here"], [""]]
-    put("word", "Recommendation", None, "In this order: S0, too many S1 or a failed gate; no baseline or too little tested; anything open or to put right; ready. People accept")
+    put("word", "Recommendation", None, "In this order: S0, too many S1, a failed gate or main scenario; a danger not decided; no baseline or too little tested; anything open or to put right; ready. People accept")
     rows.append([""])
     put("cases", "Cases that apply", '=SUM(%s*(%s<>"Not applicable"))' % (filled("matrix"), res))
     put("passed", "Passed", "=SUM(%s*1)" % is_(res, "Passed"))
@@ -231,6 +235,8 @@ def formulas():
     put("unnamed", "Design or build not named in 02-Baseline", "=%s+%s" % (named("Design"), named("Build")))
     put("need", "Share that has to be tested, per cent", "=" + agreed_(NEED, 80), "80 if 02-Baseline says nothing")
     put("s1", "Open S1 allowed", "=" + agreed_(S1, 0), "0 if 02-Baseline says nothing")
+    for k, e in zip(("danger", "mfail", "mopen", "gap"), COUNTS):
+        put(k, e, "=" + agreed_(e, 0), "From 02-Baseline; 0 if it says nothing")
     put("gates", "Failed gates", '=SUM((%s<>"")*ISNUMBER(MATCH(%s,IF(%s,TRIM(%s)),0)))' % (t("weights", "Gate"), t("weights", "Area"), is_(res, "Failed"), area), "A gate in 06-Weights whose area has a failed case")
     head("Entries to put right")
     first = len(rows) + 1
@@ -239,12 +245,12 @@ def formulas():
     put("w3", "Root that is no cause", '=SUM((%s<>"")*ISNA(MATCH(%s,IF(%s="",%s),0)))' % (root, root, root, did), "Not in the list, the defect itself, a circle, or only another place. These defects count")
     put("w4", "Passed or failed without evidence", '=SUM(%s*(%s="")*(%s=""))' % (is_(res, "Passed", "Failed"), ev, names))
     put("w5", "Failed, and no defect is named", '=SUM(%s*(%s=""))' % (is_(res, "Failed"), names))
-    put("w6", "Number in 02-Baseline that cannot be read", "=%s+%s" % (unread(NEED), unread(S1)))
+    put("w6", "Number in 02-Baseline that cannot be read", "=%s+%s" % (unread(NEED), unread(S1)) + "".join("+" + unread(e) for e in COUNTS))
     put("wrong", "To put right, all", "=SUM(B%d:B%d)" % (first, len(rows)))
     head("Area", "Passed", "Tested", "Cases")
     rows[int(at["need"][1:]) - 1][1] = "=IF(AND({0}>0,{0}<=1),100,1)*{0}".format(agreed_(NEED, 80))
     rows[int(at["places"][1:]) - 1][1] = '=SUM((%s<>"")*1)-%s' % (root, at["w3"])
-    rows[2][1] = '=IF(OR({S0}>0,{S1}>{s1},{gates}>0),"Not ready",IF(OR({unnamed}>0,{cases}=0,{share}<{need}),"Insufficient evidence",IF(OR({open}>0,{passed}+{failed}<{cases},{failed}>0,{wrong}>0),"Conditionally ready","Ready for acceptance")))'.format(**at)
+    rows[2][1] = '=IF(OR({S0}>0,{S1}>{s1},{gates}>0,{mfail}>0),"Not ready",IF({danger}>0,"Safety decision open",IF(OR({mopen}>0,{unnamed}>0,{cases}=0,{share}<{need}),"Insufficient evidence",IF(OR({gap}>0,{open}>0,{passed}+{failed}<{cases},{failed}>0,{wrong}>0),"Conditionally ready","Ready for acceptance"))))'.format(**at)
     res = ref("matrix", "Result")
     for a in AREAS:
         rows.append([a, '=COUNTIFS(%s,"%s",%s,"Passed")' % (area, a, res), '=COUNTIFS(%s,"%s",%s,"Passed")+COUNTIFS(%s,"%s",%s,"Failed")' % (area, a, res, area, a, res), '=COUNTIFS(%s,"%s",%s,"?*")-COUNTIFS(%s,"%s",%s,"Not applicable")' % (area, a, res, area, a, res)])

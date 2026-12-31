@@ -23,6 +23,21 @@
   }
  ],
  "decisions": [],
+ "cover": {
+  "requirements": [
+   "PU-020",
+   "PU-024",
+   "PU-031",
+   "PU-052",
+   "PU-090"
+  ],
+  "roles": [
+   "Sender"
+  ],
+  "states": [
+   "offline"
+  ]
+ },
  "scenarios": [
   {
    "id": "S-01",
@@ -33,7 +48,8 @@
    "source": "Specification 1.4, PU-020",
    "result": "failed",
    "evidence": "Recording 01",
-   "reason": ""
+   "reason": "",
+   "must": true
   },
   {
    "id": "S-02",
@@ -44,7 +60,8 @@
    "source": "Specification 1.4, PU-024",
    "result": "failed",
    "evidence": "Recording 02",
-   "reason": ""
+   "reason": "",
+   "must": true
   },
   {
    "id": "S-03",
@@ -55,7 +72,9 @@
    "source": "Design v1.4, frame \"Offline\"",
    "result": "failed",
    "evidence": "Recording 03, picture 7",
-   "reason": ""
+   "reason": "",
+   "must": true,
+   "state": "offline"
   },
   {
    "id": "S-04",

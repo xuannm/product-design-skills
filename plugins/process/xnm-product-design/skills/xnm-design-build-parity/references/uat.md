@@ -12,6 +12,8 @@ One file holds everything: `uat-data.json`. `python scripts/uat_report.py start 
 ## 1. Before
 - Build, design and specification by name and version, who accepts, what counts as enough (nothing said: 80 % tested, no open S1).
 - **Five to ten scenarios** from the specification and the design: the main tasks first, then what goes wrong in them, then what was mended since the last build. A scenario is a situation and an aim, no list of presses.
+- **Which must not fail?** Two to four get `"must": true`: people cannot do without them, or a failure costs money, data, rights or safety. Propose them; the designer confirms. No scores, no matrix.
+- **What has to be covered** you take from the specification, not from the designer: `"cover": {"requirements": [], "roles": [], "states": []}`, only what is in scope for this build; each scenario names its `role` and, where it matters, its `state` (offline, cancelled). What none has tried is named in the report. No specification: leave it empty and say that coverage is not known.
 - **Every expected result names its source** (requirement, frame, decision). Nothing says it: `"source": "not specified"`, the question, and the owner who answers it. Never fill the gap with what seems sensible; ask before the day.
 - Role, device, account, data and place for each scenario; how evidence is kept; what may not be recorded.
 
@@ -27,7 +29,7 @@ One row for each observation, written at once, as seen and not as explained:
 | `evidence`, `file`, `marks` | Recording with its time, picture, note; the place on the picture |
 | `role` | What the person does (buyer, nurse, designer), never a name |
 
-What every observation of this product has to say besides (a store, a shift, a role) stands once in `"also": {"store": "Store"}`; a pack of the industry names what its field needs.
+What every observation and every tried scenario of this product has to say besides (a store, a shift, a role) stands once in `"also": {"store": "Store"}`; a pack of the industry names what its field needs.
 
 The person tries, somebody else notes. No help before it is written down that help was needed. Stopped by data or a server: write it, put it right, repeat.
 
@@ -44,18 +46,18 @@ The person tries, somebody else notes. No help before it is written down that he
 | `opinion` | Taste of one person, no effect seen | Kept, nothing follows |
 | `unclear` | Not enough was seen | Say what would settle it |
 
-**What may hurt somebody** gets `"danger": true` and no severity: it stands first in the report, goes to its owner the same day, and those responsible for safety decide.
+**What may hurt somebody** gets `"danger": true` and no severity: it stands first in the report, goes to its owner the same day, and those responsible for safety decide. Until then there is no recommendation: "Safety decision open". A mended or closed one is still not decided. Their answer: `"decided": {"by", "on", "evidence", "result": "danger" or "no danger"}`. "danger" counts as S0 until it is verified; "no danger" gets a severity like any other. Never fill it in yourself.
 
 How often something happened does not make it serious, and once is enough for S0. One cause is one defect; its other places name it under `root`. For everything that is not finished: `action`, `owner`, `due`, `done_when`. Nobody named: say so, invent none.
 
 ## 4. The next build
-A new file for the new build, with `"earlier": ["uat-b1.json"]`. IDs stay. "Fixed" is `Ready for retest`; `Verified` needs `fixed_in` and `retest` with result and evidence of that build. Then the scenarios beside what was changed. A result of the old build says nothing about the new one and counts as not tested.
+A new file for the new build, with `"earlier": ["uat-b1.json"]`. IDs stay, and a danger that is not settled follows by itself. "Fixed" is `Ready for retest`; `Verified` needs `fixed_in` and `retest` with result and evidence of that build. Then the scenarios beside what was changed. A result of the old build says nothing about the new one and counts as not tested.
 
 ## What comes out
 | Call | Gives |
 |---|---|
 | `uat_report.py check uat-data.json` | What is missing or contradicts itself. Put it right first |
-| `uat_report.py page uat-data.json --out uat.html` | **The page people decide on,** one file without a network, for desk, phone and print: recommendation and reason; share tested, passed, failed, blocked, not tested; charts by severity, by class and from build to build; the main problems with their pictures; decisions with who takes them; action plan; what could not be tested and why; defects and design improvements in separate tables with a choice and a search |
+| `uat_report.py page uat-data.json --out uat.html` | **The page people decide on,** one file without a network, for desk, phone and print: recommendation and reason; main scenarios passed; share tested, passed, failed, blocked, not tested; charts by severity, by class and from build to build; the main problems with their pictures; decisions with who takes them; action plan; what could not be tested and why; defects and design improvements in separate tables with a choice and a search |
 | `uat_report.py book uat-data.json --out uat.xlsx` | The team's workbook of `acceptance.md`, filled: summary by formulas, scenarios, defects, actions |
 | `uat_report.py words` | The words of the page, to translate into `"words"`; `"language"` is the code. The words of the frame go into `"labels"`: `report.md` of `xnm-presentation-website` |
 

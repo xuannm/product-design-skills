@@ -4,6 +4,8 @@ Versions have three numbers: the last for corrections, the middle when something
 
 ## Not released
 
+- **UAT that says whether a build is ready, not only how much was tested:** two to four scenarios are marked as those that must not fail; one that failed means not ready, one not tried means not enough evidence, whatever the share. Requirements, roles and states taken from the specification are compared with what was tried, and gaps are named. "Not applicable" needs a reason, and "passed" against something nobody specified counts as not tested. Older data files still work; some get a stricter recommendation.
+- **A possible danger nobody has decided on** now gives "Safety decision open" on the page and in the workbook. Before, it could read "Conditionally ready", in the workbook even "Ready for acceptance", disappear with the next build, or be closed by a retest. It ends only with a named decision.
 - **Processes in Figma and as a web page:** `xnm-business-process-model` draws the same process as a picture, as one HTML file with the steps as a table, or as layers in a Figma design file: components, variables, texts that can be changed. No new skill.
 - **Process diagrams that look finished:** the script now looks for places where lines bend and cross little, joins lines that go to the same step, sets each outcome on its line, numbers the steps, and leaves no empty rows. Lighter colours, the same for all diagrams of the library (process, states, use cases, Mermaid).
 - **What a process forgets:** a new page for the cases nobody decides: no answer comes, somebody cancels or changes it midway, several things or people at once. What to ask, how to draw it, and what stays an open question. Three new codes, BPM-11 to BPM-13.

@@ -24,10 +24,13 @@ Old list and new pictures side by side: each open one: gone, still there, no evi
 
 ## May it be accepted?
 In this order:
-1. **Not ready:** an open S0, also one that is only a place of a milder cause, more S1 than agreed (nothing said: none), a failed gate. No number of passed cases outweighs it.
-2. **Insufficient evidence:** design or build not named, pictures of another build, too few cases looked at (nothing said: under 80 % of what applies), results without evidence.
-3. **Conditionally ready:** something is open, not tested or deferred. Say what, and what it risks.
-4. **Ready for acceptance:** looked at, nothing open.
+1. **Not ready:** an open S0, also one that is only a place of a milder cause, more S1 than agreed (nothing said: none), a failed gate, a main scenario of a UAT that failed. No number of passed cases outweighs it.
+2. **Safety decision open:** somebody may get hurt, and those responsible for safety have not decided. No recommendation until then; a retest does not replace it.
+3. **Insufficient evidence:** a main scenario not tried, design or build not named, pictures of another build, too few cases looked at (nothing said: under 80 % of what applies), results without evidence.
+4. **Conditionally ready:** something is open, not tested, deferred, or agreed and not covered. Say what, and what it risks.
+5. **Ready for acceptance:** looked at, nothing open.
+
+A workbook kept by hand counts dangers, main scenarios and gaps from 02-Baseline: `Possible dangers not decided`, `Main scenarios failed`, `Main scenarios not tested`, `Agreed and not covered`, each with its number.
 
 Points of what was tested say nothing about the rest; the share that was tested always stands beside them. Not tested, blocked and not applicable are never passed. No forecast of saved time, no "98 % pixel perfect". The answer is a recommendation; the person responsible accepts.
 
