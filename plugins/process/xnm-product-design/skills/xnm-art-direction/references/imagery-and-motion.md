@@ -2,6 +2,15 @@
 
 How to choose, shape, join and criticise photographs, illustrations and movement for this product and this brand. Its neighbours hold the rest: making or fetching a picture `making-pictures.md`; crops, formats, text alternatives, failure `images.md` of `xnm-spec-writer`; durations, easing, less motion `xnm-motion-design-spec`; icons `xnm-iconography-design`; charts `xnm-data-visualization-design`.
 
+**Deeper, one page for one question,** and only when parts 1 to 4 do not settle it:
+
+| The question | Open |
+|---|---|
+| What should the picture say; a metaphor; a series that tells; people and cultures | `what-a-picture-says.md` |
+| How to compose, photograph or crop it; how it joins layout and phone | `directing-pictures.md` |
+| Which kind of drawing, 2D or 3D; a manner several people can draw in | `illustration-system.md` |
+| Which of many; do they belong together; right but weak | `choosing-pictures.md` |
+
 ## 1. Choose: does it have a job
 Finish one sentence for each. **Picture:** "From this the person sees that …, and can then …" **Motion:** "Without it the person would not notice or understand that …" Nothing true comes out: leave it away. None is as good an answer as any other.
 
@@ -23,7 +32,7 @@ A trait of the brand is not a style. Carry it through until somebody could draw 
 | "Exact": parts are measured to a tenth | straight on, even light, the scale in view | short, straight, stops without swinging |
 | "By hand": each piece is different | close, light from one side, traces of work left in | follows the hand; settles softly |
 
-Then settle for all pictures: subject and moment · viewpoint and distance · light · colour, and which colour stays reserved for the action · material, or how it is drawn · what never appears. For all motion: what moves · from where to where · its manner in three words · what never moves. These are the lines Illustration, Photography and Motion in `brief.md`. A line that fits every competitor too is not decided yet.
+Then settle for all pictures: subject and moment · viewpoint and distance · light · colour, and which colour stays reserved for the action · material, or how it is drawn · what never appears. For all motion: what moves · from where to where · its manner in three words · what never moves. These are the lines Illustration, Photography and Motion in `brief.md`. A line that fits every competitor too is not decided yet. **A manner of its own** is two or three of these held in every picture, not all of them; it is there when somebody finds ours among a competitor's with the logo covered.
 
 ## 3. Join: one scene
 - **One leads.** In each view either the picture, the words or the movement is first; the others hold still or step back.
@@ -43,7 +52,7 @@ Look at pictures in the layout, small and enlarged, in both windows. Judge motio
 | Does it show this thing, this change, not anybody's? | **Replace,** with the sentence of part 1 for the new one |
 | Does it belong to the others and to the brand's decisions? | **Adjust;** else replace |
 | Does it hold with its words, in both windows, on repetition? | **Adjust** crop, place, length |
-| All yes | **Keep,** and say what it does |
+| All yes | **Keep,** and say what it does. Right, but weak or anybody's: part 4 of `choosing-pictures.md` |
 
 A finding names the place, the verdict and what it costs the person here. "Looks like AI", "dated" and "make it livelier" are none; a hand with six fingers, a product that does not exist or a menu one waits for every time are.
 

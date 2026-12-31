@@ -173,6 +173,8 @@ The script prints them after the older measures, for the requests that have the 
 
 4 requests in [requests-beauty.json](requests-beauty.json) (`BE`) about how good a page is, a wished feeling, why a poster works, and a survey that needs none of it. Not run yet.
 
+5 requests in [requests-pictures.json](requests-pictures.json) (`PCT`) about rules for several illustrators, a metaphor, an order for a photographer and people in a set of pictures, and one about image files that needs none of it. Not run yet.
+
 4 requests in [requests-process.json](requests-process.json) (`PD`) about a business process: drawn into Figma, as a page, looked through for what it forgets, and one that needs screens with arrows instead. Not run yet.
 
 3 requests in [requests-charts.json](requests-charts.json) (`CH`) about charts: bubbles that look too big, a total that runs against its parts, and one that is a calculation. Not run yet.

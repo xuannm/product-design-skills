@@ -35,8 +35,8 @@ picture or layout in words with sizes · what is first, second, third
 | Shape | corners, lines and their weights, what is round and why |
 | Surface | flat, layered, textured; when something may lift; borders or none |
 | Icons | whether at all; line, size, corner, with a word or not |
-| Illustration | subject, viewpoint, how it is drawn, what it is not used for |
-| Photography | what is shown, distance, light, people or none; what stands there while no photograph exists |
+| Illustration | kind, subject, viewpoint, form, line, light, its one peculiarity; what is fixed and what is free; what it is not used for |
+| Photography | what is shown, which moment, distance, light, people and what they do, or none; crop for the phone; what stands there while no photograph exists |
 | Motion | what moves, what it explains, how long, what never moves; with less motion |
 | Interaction | how it answers: quick and dry, or with a pause; what a press looks like; tone of messages |
 | Words | how it speaks: length, person, what it never says |
