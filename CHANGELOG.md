@@ -11,6 +11,9 @@ You pick how deep a job goes, with one click, and see what each level gives and 
 - **Results as pages:** research and reviews end as an HTML report with key figures, charts, before and after side by side, for every screen size, light and dark.
 - **Prototypes for studies:** plan, session, results and demo in one shell; whatever people look at is composed with a visual skill first.
 - **Surveys:** a corrected scale keeps the quality, thing and period it asks about.
+- **No pass by a spelling or by silence:** `scripts/together.py` took a part for passed when `checked_by` said anything but exactly `AI`, or nothing at all. Now `ai`, `Claude`, `GPT4` or "a script" count as a check without a person, and an empty, missing or "unknown" checker gives "not passed". A part passes only with a person or role, whose name stands in the report. `checked_by` can be a list when both looked.
+- **Required and optional checks:** an entry under `not_checked` can say `required`, `part` and `who`. A required one holds up its part or the whole and keeps the job from being done; an optional one is shown and holds nothing up. Files from before are still read: what is not marked counts as required, so a report that said "ready for a decision" can now say "open". A copy of the script from before this version refuses the new form instead of reading it wrongly.
+- **Robotics pack:** a file of its own for checking translations (`xnm-translation-check` of globalization-skills): the words for pause, cancel, protective stop and emergency stop stay apart in every language, "sent" does not become "done", left and right keep their point of view, and spoken commands are tried aloud. Until now the general brief stood in.
 
 ## 1.6.0 (2026-12-30)
 

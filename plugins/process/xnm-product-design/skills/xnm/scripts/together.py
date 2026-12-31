@@ -9,7 +9,8 @@ The two forms, handoff/1 and handoff-result/1, are explained in references/toget
 join puts findings together only where one names another under `same_as`. It keeps all codes and evidence and the highest level, keeps findings with a
 different `condition` apart, lists contradictions, and counts that every finding went in once. Requirements keep their ID and their words from the first
 file to the last: join finds one that was reworded, unknown, answered in an old version, or without a part or a test. impact names what rests on a changed
-requirement. --report prints one table with the state of every part and who closes it. It judges no content and approves nothing.
+requirement. --report prints one table with the state of every part and who closes it: a part passes only when a person is named under checked_by, and a
+required check that was not done holds it up. It judges no content and approves nothing.
 Exit code 0: in order. 1: something does not fit; it is listed. 2: a file cannot be read. Python standard library only, no network."""
 import argparse, json, re, sys
 
@@ -20,8 +21,10 @@ CONFIDENCE, VERIFICATION = ("Measured", "Inferred"), ("Confirmed", "To verify")
 NEEDED = ("id", "level", "where", "problem", "evidence")
 LISTS = {REQUEST: ("parts", "material", "facts", "limits", "requirements", "context"), RESULT: ("parts", "findings", "open", "not_checked", "decisions", "requirements", "tests")}
 USE = ("part", "place", "state", "reader", "time_to_read", "space", "must_stay")      # what a text means where it is read; "not known" is an answer
-NO_PERSON = re.compile(r"\b(ai|assistant|model|script|skill|claude|gpt|chatgpt|codex)\b", re.I)
-PLAIN = ("limits", "not_checked")
+# No letter before or after, so that "AI_CHECKED" and "GPT4" are found and "Mai" is not
+NO_PERSON = re.compile(r"(?<![^\W\d_])(ai|a\.i|assistant|model|script|skill|claude|anthropic|gpt|chatgpt|openai|codex|copilot|gemini|llm|bot|chatbot|subagent|automated|automatic|automatically)(?![^\W\d_])", re.I)
+NOBODY = re.compile(r"[\W_]*(none|nobody|no one|no|yes|true|false|unknown|not (known|said|named|given|checked)|n/?a|tbd|to be (named|defined|decided)|open|pending)?[\W_]*", re.I)
+PLAIN = ("limits",)
 
 
 def filled(x):
@@ -43,6 +46,18 @@ def rests(x):
     return {i.partition("@")[0]: i.partition("@")[2] for i in names(x, "requirements")}
 
 
+def checker(p):
+    """Who looked at a part: "person", "AI" or "" when nobody is named. checked_by is a text or a list; one person in the list is enough."""
+    v = p.get("checked_by")
+    said = [x for x in (v if isinstance(v, list) else [v]) if filled(x) and not NOBODY.fullmatch(x)]
+    return "person" if any(not NO_PERSON.search(x) for x in said) else "AI" if said else ""
+
+
+def unchecked(x):
+    """An entry of not_checked as an object. A text alone, the form of older files, does not say whether the check is required: "required" is then None."""
+    return {"text": x, "required": None} if isinstance(x, str) else dict(x, required=x.get("required"))
+
+
 def faults(d):
     """What is wrong with the form of one file. [sentence]"""
     if not isinstance(d, dict) or d.get("contract") not in LISTS:
@@ -50,8 +65,8 @@ def faults(d):
     out, kind = [], d["contract"]
     for key in LISTS[kind]:
         v = d.get(key, [])
-        if not isinstance(v, list) or not all(filled(x) if key in PLAIN else isinstance(x, dict) for x in v):
-            out.append("%s is not a list of %s" % (key, "texts" if key in PLAIN else "objects"))
+        if not isinstance(v, list) or not all(filled(x) if key in PLAIN else isinstance(x, dict) or key == "not_checked" and filled(x) for x in v):
+            out.append("%s is not a list of %s" % (key, "texts" if key in PLAIN else "texts or objects" if key == "not_checked" else "objects"))
     if out:
         return out
     key = "id" if kind == REQUEST else "for"
@@ -81,7 +96,14 @@ def faults(d):
             out.append("part %s: the outcome is none of %s" % (p.get("id"), ", ".join(OUTCOMES)))
         elif p["outcome"] != "done" and not filled(p.get("reason")):
             out.append("part %s is %s and gives no reason" % (p.get("id"), p["outcome"]))
+        if p.get("checked_by") is not None and not (isinstance(p["checked_by"], str) or isinstance(p["checked_by"], list) and all(isinstance(x, str) for x in p["checked_by"])):
+            out.append("part %s: checked_by is neither a text nor a list of texts" % p.get("id"))
     known = [p.get("id") for p in parts if filled(p.get("id"))]
+    for x in map(unchecked, d.get("not_checked", [])):
+        name = x["text"] if filled(x.get("text")) else "without a text"
+        out += ["a thing not checked has no text"] if not filled(x.get("text")) else []
+        out += ["not checked, %s: required is neither true nor false" % name] if x["required"] not in (None, True, False) or isinstance(x["required"], (int, float)) and not isinstance(x["required"], bool) else []
+        out += ["not checked, %s: part %s is not in this result" % (name, x["part"])] if x.get("part") is not None and x["part"] not in known else []
     for n, f in enumerate(d.get("findings", []), 1):
         name = f["id"] if filled(f.get("id")) else "number %d" % n
         out += ["finding %s has no %s" % (name, k) for k in NEEDED if not filled(f.get(k))]
@@ -180,6 +202,8 @@ def join(request, results):
     outcomes = [parts[i]["outcome"] if i in parts else "blocked" for i in asked]
     whole = "done" if all(o == "done" for o in outcomes) else "blocked" if all(o == "blocked" for o in outcomes) else "partial"
     every = lambda key: [x for r in results for x in r.get(key, [])]
+    if whole == "done" and any(unchecked(x)["required"] for x in every("not_checked")):
+        whole = "partial"
     once = lambda values: list({json.dumps(v, sort_keys=True, ensure_ascii=False): v for v in values}.values())
     return {"contract": RESULT, "for": request["id"], "whole": whole, "parts": [parts[i] for i in asked if i in parts],
             "findings": joined, "contradictions": [list(x) for x in dict.fromkeys(map(tuple, against))], "open": once(every("open")),
@@ -210,6 +234,8 @@ def report(request, d):
     """One table: every part asked for, its state, who closes it. A state is never better than its findings, and nothing here approves."""
     cell = lambda x: str(x or "").replace("|", "/").replace("\n", " ")
     given, out, holds = {p["id"]: p for p in d["parts"]}, ["| Part | State | Who closes it |", "|---|---|---|"], []
+    gaps = [unchecked(x) for x in d.get("not_checked", [])]                         # who does not say that a check is optional has not made it optional
+    unsaid = lambda x: "" if x["required"] else " (not said whether required)"
     for p in request["parts"]:
         a = given.get(p["id"], {"outcome": "blocked", "reason": "no answer"})
         mine = [f for f in d["findings"] if any(i.startswith(p["id"] + "-") for i in f["ids"])]
@@ -221,16 +247,26 @@ def report(request, d):
         elif a["outcome"] == "partial":
             state, waits = "partial: %s" % a["reason"], True
         elif filled(a.get("confirm_by")):
-            state, waits = "checked by AI only, needs confirmation" if a.get("checked_by") == "AI" else "needs confirmation", True
+            state, waits = "checked by AI only, needs confirmation" if checker(a) == "AI" else "needs confirmation", True
         elif doubt:
             state, waits = "needs review: " + doubt[0]["problem"], True
-        elif a.get("checked_by") == "AI":
+        elif checker(a) == "AI":
             state, waits = "checked by AI only", True
+        elif not checker(a):
+            state, waits = "not passed: it is not said who checked it", True
         else:
-            state, waits = "passed" + (": " + a["checked"] if filled(a.get("checked")) else ", without saying what was checked"), False
+            by = a["checked_by"] if isinstance(a["checked_by"], str) else ", ".join(filter(filled, a["checked_by"]))
+            state, waits = "passed" + (": " + a["checked"] if filled(a.get("checked")) else ", without saying what was checked") + " (checked by %s)" % by, False
+        missing = [x["text"] + unsaid(x) for x in gaps if x.get("part") == p["id"] and x["required"] is not False]
+        if missing:
+            state, waits = "required check not done: " + "; ".join(missing) + ("; " + state if waits else ""), True
         holds += [p["id"]] if waits else []
         out.append("| %s | %s | %s |" % (cell(p.get("name") or p["want"]), cell(state), cell(a.get("confirm_by") or a.get("owner") or p.get("owner") or "not named")))
-    out.append("| **The whole** | **%s** | a person |" % ("open: %d of %d parts hold it up" % (len(holds), len(request["parts"])) if holds or d["contradictions"] else "ready for a decision"))
+    loose = [x for x in gaps if x["required"] is not False and x.get("part") not in [p["id"] for p in request["parts"]]]
+    for x in loose + [x for x in gaps if x["required"] is False]:
+        out.append("| Not checked: %s | %s | %s |" % (cell(x["text"]), "optional, holds nothing up" if x["required"] is False else "required, holds up the whole" + unsaid(x), cell(x.get("who") or "not named")))
+    more = ", and %d required check%s not done" % (len(loose), " is" if len(loose) == 1 else "s are") if loose else ""
+    out.append("| **The whole** | **%s** | a person |" % ("open: %d of %d parts hold it up%s" % (len(holds), len(request["parts"]), more) if holds or loose or d["contradictions"] else "ready for a decision"))
     return "\n".join(out)
 
 
@@ -292,9 +328,9 @@ def main(argv=None):
                 print(table(joined) + "\n")
             if joined["without_test"]:
                 print("Requirements without a test: %s." % ", ".join(joined["without_test"]))
-            print("The whole is %s: %d of %d parts done, %d findings became %d, %d contradictions, %d open questions, %d things not checked." % (
+            print("The whole is %s: %d of %d parts done, %d findings became %d, %d contradictions, %d open questions, %d things not checked, %d of them optional." % (
                 joined["whole"], sum(p["outcome"] == "done" for p in joined["parts"]), len(data[0]["parts"]), joined["count"]["findings given"],
-                joined["count"]["findings joined"], len(joined["contradictions"]), len(joined["open"]), len(joined["not_checked"])))
+                joined["count"]["findings joined"], len(joined["contradictions"]), len(joined["open"]), len(joined["not_checked"]), sum(unchecked(x)["required"] is False for x in joined["not_checked"])))
     for w in wrong:
         print("DOES NOT FIT", w)
     if not wrong:
