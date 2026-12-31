@@ -159,6 +159,8 @@ The same value under two names is offered as "perhaps", never joined by itself. 
 
 Read when the tiers stand and the hard questions begin: one role or two, no token fits, a nested theme shows wrong colours, brand and dark mode want the same token. Forms of files and Figma: `formats-and-figma.md`.
 
+**Contents:** 1 a new role or not · 2 a component token · 3 what may point to what · 4 nested themes on the web · 5 two dimensions want the same token · 6 a token's life · misuse · good when
+
 ## 1. A new role, or one that exists?
 Equal values prove nothing. Ask in this order:
 
@@ -211,7 +213,18 @@ So a part of the page with another theme (dark band, preview of a brand, embedde
 :root, .brand-b { --action: var(--brand-action-light); }
 [data-theme="dark"], [data-theme="dark"] .brand-b { --action: var(--brand-action-dark); }
 ```
-A light area inside a dark page needs a mark of its own for light. `token_tool.py export --to css` writes themes for a **whole page** (marks on the root element) and does not repeat dependent roles for nested areas: let the project's own build write these selectors, or add them, and try brand and mode nested both ways.
+A light area inside a dark page needs a mark of its own for light. And such selectors only know *some* dark ancestor, not the **nearest** mark: in dark > light > brand the last rule still says dark.
+
+**`token_tool.py export --to css` does all this**, in any order and depth, with marks on one element or on several: `<section data-theme="light" data-brand="b">`. Every mode has its mark, the first too. A token that changes in one dimension stands in a block for each mode; one that only follows others is declared again at every mark that reaches it; one that changes itself *and* follows another dimension gets a switch for each mode, which hands the nearest theme down:
+
+```css
+:root, [data-theme="light"] { --_theme-light: initial; --_theme-dark: ; }
+[data-theme="dark"]         { --_theme-light: ; --_theme-dark: initial; }
+:root, [data-theme], [data-brand] {
+  --action: var(--_theme-light, var(--brand-action-light)) var(--_theme-dark, var(--brand-action-dark));
+}
+```
+`initial` lets the second part of `var()` through, empty gives nothing. So the empty properties are no leftovers: look whether they are still there after the project's build has made the file smaller. Not covered: roles that a product adds in its own CSS (declare them at the same marks), a theme set by `prefers-color-scheme` alone (set the mark from it), and marks inside a shadow root, which a style sheet of the page does not reach (the theme around it is inherited).
 
 Sign of this fault: raw values change in the area, buttons do not. Other platforms and design tools resolve by their own rules: try one nested area on each before the architecture is called done. What leaves the area in the document (menus, dialogs, tooltips drawn at the end of the page) loses its theme unless it is handed on.
 
@@ -288,7 +301,8 @@ return { meta: { variables, variableCollections }, total: list.length, next };
 
   python token_bridge.py read variables.json --out tokens.json       variables of Figma, as its REST interface or a plugin of the same shape gives them
                                                                      (figma_variables.js of this skill reads them in the file; several answers: name all files)
-  python token_bridge.py read theme.css --out tokens.json            custom properties of CSS; :root is the default, [data-theme="dark"] and .dark are modes
+  python token_bridge.py read theme.css --out tokens.json            custom properties of CSS; :root is the default, [data-theme="dark"] and .dark are modes;
+                                                                     the css that token_tool.py writes, with its switches for nested areas, comes back whole
   python token_bridge.py compare design.json code.(json|css) [--map names.json] [--tier primitive=core] [--json table.json]
 
 read keeps names, aliases, modes, descriptions, scopes and names for code, and lists everything it could not carry over. It guesses no tier: groups stay as
@@ -393,9 +407,35 @@ def from_figma(data):
 BLOCK = re.compile(r"([^{}]+)\{([^{}]*)\}")
 
 
+MARK = re.compile(r'\[data-([\w-]+)(?:="?([\w-]+)"?)?\]')
+
+
+def without_switches(blocks):
+    """token_tool.py writes `--x: var(--_theme-light, A) var(--_theme-dark, B)` for what follows two dimensions: here it is A in :root and B in dark again."""
+    of = {n: (d, m) for d, m, own in blocks for n, v in own.items() if n.startswith("--_") and v.strip() == "initial" and m}
+    out, more = [], []
+    for d, m, own in blocks:
+        keep = {}
+        for n, v in own.items():
+            if n in of:
+                continue
+            at = [(x.start(), x.end(), x.group(1)) for x in re.finditer(r"var\((--_[\w-]+),\s*", v) if x.group(1) in of]
+            if not at or at[0][0]:
+                keep[n] = v
+                continue
+            for i, (_, start, name) in enumerate(at):
+                part = v[start:at[i + 1][0] if i + 1 < len(at) else len(v)].strip()[:-1]
+                if i:
+                    more.append(of[name] + ({n: part},))
+                else:
+                    keep[n] = part
+        out.append((d, m, keep))
+    return out + more
+
+
 def css_modes(text):
-    """[(mode or None, {--name: value})] and what was passed over."""
-    text, out, left = re.sub(r"(?s)/\*.*?\*/", "", text), [], []
+    """[(dimension, mode, {--name: value})], and what was passed over. Without a mode it is :root. Last: {dimension: name of its first mode}, where :root shares a block with it."""
+    text, out, left, first = re.sub(r"(?s)/\*.*?\*/", "", text), [], [], {}
     if "@media" in text:
         left.append("rules inside @media are not told apart from the others; look at them by hand")
         text = re.sub(r"@media[^{]*\{((?:[^{}]*\{[^{}]*\})*)[^{}]*\}", " ", text)
@@ -403,18 +443,23 @@ def css_modes(text):
         sel, own = sel.strip(), dict(re.findall(r"(--[\w-]+)\s*:\s*([^;]+)", body))
         if not own:
             continue
-        m = re.search(r'\[data-([\w-]+)="?([\w-]+)"?\]', sel) or re.search(r"(?:^|[\s,(])\.()(?:theme-|mode-)([\w-]+)", sel) or re.search(r"(?:^|[\s,(])\.()(dark|light|high-contrast|compact|dense)\b", sel)
-        if sel in (":root", "html", ":host"):
+        sels = [s.strip() for s in sel.split(",")]
+        marks = [MARK.fullmatch(s) for s in sels if s not in (":root", "html", ":host")]
+        if len(marks) < len(sels) and all(marks):
+            out += [(x.group(1), x.group(2), {k: v for k, v in own.items() if k.startswith("--_")}) for x in marks if x.group(2)]
+            first.update({x.group(1): x.group(2) for x in marks if x.group(2)})
             out.append((None, None, own))
-        elif m:
+            continue
+        m = re.search(r'\[data-([\w-]+)="?([\w-]+)"?\]', sel) or re.search(r"(?:^|[\s,(])\.()(?:theme-|mode-)([\w-]+)", sel) or re.search(r"(?:^|[\s,(])\.()(dark|light|high-contrast|compact|dense)\b", sel)
+        if m:
             out.append((m.group(1) or "theme", m.group(2), own))
         else:
             left.append("%s: %d properties in a place of their own; not read" % (sel, len(own)))
-    return out, left
+    return without_switches(out), left, first
 
 
 def from_css(text):
-    blocks, left = css_modes(text)
+    blocks, left, first = css_modes(text)
     base, modes = {}, {}
     for d, m, own in blocks:
         if m is None:
@@ -438,7 +483,7 @@ def from_css(text):
             left.append("%s: %s is of a kind this script does not name; kept as text without $type" % (n, v.strip()[:60]))
         group[n[2:]] = tok
     for d, m, own in blocks:
-        if m is None:
+        if m is None or m == first.get(d) and not own:
             continue
         modes.setdefault(d, []).append(m) if m not in modes.get(d, []) else None
         for n, v in own.items():
@@ -448,7 +493,7 @@ def from_css(text):
             group[n[2:]].setdefault("$extensions", {}).setdefault("xnm.modes", {})[m] = value(v)
     tree = {"css": group}
     if modes:
-        tree["$extensions"] = {"xnm.modes": {d: ["default"] + ms for d, ms in modes.items()}}
+        tree["$extensions"] = {"xnm.modes": {d: [first.get(d, "default")] + ms for d, ms in modes.items()}}
     return tree, left
 
 
@@ -583,6 +628,8 @@ to stay the same in every theme says {"xnm.same": true}.
 
 Read of 2025.10: $value, $type (also from the group), $root, $deprecated, aliases in braces, colours in srgb. Not followed, and said so as TKN-13: $ref, $extends,
 resolver files. Colours in other spaces are kept and called not checked. Files in another form, and code beside design: token_bridge.py.
+CSS: a mode is a mark on any element, <html data-theme="dark"> or <section data-theme="dark" data-brand="b">. Areas may lie in each other in any order and depth, and
+the first mode has its mark too (data-theme="light"), for a light area in a dark page. Names that begin with --_ are switches of the file: use none of them in a component.
 It reads and writes files here and talks to no design tool: a plan for Figma is a file, not a change in Figma.
 Exit code: 0 nothing failed, 1 something failed, 2 wrong call or file.
 """
@@ -702,6 +749,51 @@ def inner_refs(value):
         return [r for v in value for r in inner_refs(v)]
     m = REF.match(value) if isinstance(value, str) else None
     return [m.group(1)] if m else []
+
+
+def reached(t):
+    """{token: the dimensions that change it, itself or through what it points to in any mode}. A circle is caught by check before."""
+    got = {}
+    def of(n):
+        if n not in got:
+            got[n] = set(t.dims(n))
+            other = (t.all[n].get("$extensions") or {}).get("xnm.modes") or {}
+            for r in inner_refs([t.all[n]["$value"], *other.values()]):
+                got[n] |= of(r) if r in t.all else set()
+        return got[n]
+    return {n: of(n) for n in t.all}
+
+
+def css_blocks(t, order, lines):
+    """[(selector, lines)]. A property with var() is worked out where it is declared and inherited as a result, so what depends on a mode is declared again at each mark.
+
+    Changed by nothing: :root. Changed in one dimension and by nothing else: one block for each mode, the first one together with :root.
+    Follows others: once, at every mark of the dimensions that reach it. Changes itself and follows another dimension: there too, with a switch for each mode, because
+    an element that is marked for the brand only has to know the nearest theme, and no selector can say "nearest". A switch that is `initial` lets the fallback of its
+    var() through, one that is empty gives nothing."""
+    dims = reached(t)
+    itself = {n: next((d for d in t.modes if d in t.dims(n)), None) for n in order}
+    crossed = [n for n in order if itself[n] and len(dims[n]) > 1]
+    pairs = lambda n, m=None: [l[:-1].split(": ", 1) for l in lines(n, t.own(n, m))]
+    switch = lambda d, m: "--_" + re.sub(r"[^\w-]", "-", "%s-%s" % (d, m))
+    first, rest, follow = [(":root", [l for n in order if not dims[n] for l in lines(n, t.own(n))])], [], {}
+    for d, ms in t.modes.items():
+        plain, needs = [n for n in order if itself[n] == d and n not in crossed], any(itself[n] == d for n in crossed)
+        for i, m in enumerate(ms):
+            part = ["%s: %s;" % (switch(d, x), "initial" if x == m else "") for x in ms] if needs else []
+            part += [l for n in plain for l in lines(n, t.own(n, m if i else None))]
+            (rest if i else first).append(((":root, " if not i else "") + '[data-%s="%s"]' % (d, m), part))
+    for n in order:
+        if not dims[n] or itself[n] and n not in crossed:
+            continue
+        if n in crossed:
+            ms = t.modes[itself[n]]
+            ways = [dict(pairs(n, m if i else None)) for i, m in enumerate(ms)]
+            part = ["%s: %s;" % (p, " ".join("var(%s, %s)" % (switch(itself[n], m), w.get(p, ways[0].get(p, "initial"))) for m, w in zip(ms, ways))) for p in dict.fromkeys(p for w in ways for p in w)]
+        else:
+            part = lines(n, t.own(n))
+        follow.setdefault(", ".join([":root"] + ["[data-%s]" % d for d in t.modes if d in dims[n]]), []).extend(part)
+    return [b for b in first + rest + list(follow.items()) if b[1]]
 
 
 def css_name(name, tiers):
@@ -982,13 +1074,7 @@ def export(t, to):
             return ["%s-%s: %s;" % (c, re.sub(r"([A-Z])", lambda m: "-" + m.group(1).lower(), k), css(v)) for k, v in value.items()]
         return ["%s: %s;" % (c, css(value))]
     if to == "css":
-        out = [":root {"] + ["  " + l for n in order for l in lines(n, t.own(n))] + ["}"]
-        for dim, ms in t.modes.items():
-            for m in ms[1:]:
-                part = ["  " + l for n in order if m in ((t.all[n].get("$extensions") or {}).get("xnm.modes") or {}) for l in lines(n, t.own(n, m))]
-                if part:
-                    out += ['[data-%s="%s"] {' % (dim, m)] + part + ["}"]
-        return "\n".join(out) + "\n"
+        return "".join("%s {\n%s}\n" % (sel, "".join("  %s\n" % l for l in part)) for sel, part in css_blocks(t, order, lines))
     if to == "js":
         return "export const tokens = " + json.dumps({".".join(n.split(".")[1:]): "var(%s)" % css_name(n, t.tier) for n in order if t.tier_of(n) != "primitive"}, indent=2) + ";\n"
     if to == "flat":

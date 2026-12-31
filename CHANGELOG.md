@@ -2,6 +2,10 @@
 
 Versions have three numbers: the last for corrections, the middle when something is added that you can call or fill in, the first when something is removed, renamed or answers differently on purpose.
 
+## Not released
+
+- **Tokens, CSS export:** a dark part in a light page, a light part in a dark one, a brand inside a theme and the other way round now get the right colours, in any order and depth. `token_tool.py export --to css` writes this by itself; before, only marks on the whole page worked. **What looks different in the file:** the first mode has a mark too (`:root, [data-theme="light"]`), tokens that follow a mode stand in blocks of their own after the modes and no longer in `:root {`, and names that begin with `--_` are switches of the file. Names and values of tokens are the same, and marks on `<html>` work as before. `token_bridge.py` reads the new form back, and `:root, [data-theme="light"]` of other files as the first mode.
+
 ## 1.8.1 (2026-12-31)
 
 Follows 1.7.0. The number 1.8.0 stood in the repository for some hours and was never released; whoever got it there receives everything with this version.

@@ -172,6 +172,65 @@ expect("a token that points to a deprecated one", "TKN-14", "use moss.700", lamb
 expect("a dimension that holds a word", "TKN-07", "is a dimension", lambda d: d["primitive"]["space"]["2"].update({"$value": "wide"}))
 expect("a curve out of range", "TKN-07", "cubicBezier", lambda d: d["primitive"].update(ease={"$type": "cubicBezier", "out": {"$value": [1.4, 0, 0, 1]}}))
 
+# ---- areas with another theme inside a page: a small cascade, so that no browser is needed
+def worked_out(css, nest):
+    """What each custom property comes to on the innermost element. nest: the marks of each element from <html> inwards. None: guaranteed invalid."""
+    rules = [([s.strip() for s in sel.split(",")], re.findall(r"(--[\w-]+): ?([^;]*);", body)) for sel, body in re.findall(r"([^{}]+)\{([^{}]*)\}", css)]
+    got = {}
+    for depth, marks in enumerate(nest):
+        hit = {":root"} if not depth else set()
+        hit |= {x for d, m in marks.items() for x in ("[data-%s]" % d, '[data-%s="%s"]' % (d, m))}
+        own, here = {}, dict(got)
+        for sels, body in rules:
+            if hit & set(sels):
+                own.update(body)
+        def value(n):
+            if n in own:
+                raw = own.pop(n)
+                here[n] = None if raw == "initial" else fill(raw)
+            return here.get(n)
+        def fill(raw):
+            while "var(" in raw:
+                a = raw.rindex("var(")
+                b = raw.index(")", a)
+                name, _, other = raw[a + 4:b].partition(",")
+                v = value(name.strip())
+                raw = raw[:a] + (other.strip() if v is None else v) + raw[b + 1:]
+            return raw.strip()
+        for n in list(own):
+            value(n)
+        got = here
+    return got
+
+
+import itertools, re
+c = lambda x, **m: dict({"$value": x}, **({"$extensions": dict(modes(**m), **{"xnm.same": True})} if m else {"$extensions": {"xnm.same": True}}))
+NEST = {"$extensions": {"xnm.modes": {"theme": ["light", "dark", "night"], "brand": ["one", "two"]}},
+        "primitive": {"c": dict({"$type": "color"}, **{k: {"$value": "#%s" % (k[1] * 6)} for k in ("p1", "p2", "p3", "p4", "p5", "p6", "p7")})},
+        "semantic": {"c": {"$type": "color", "brand-light": c("{primitive.c.p1}", two="{primitive.c.p2}"), "brand-dark": c("{primitive.c.p3}", two="{primitive.c.p4}"),
+                           "action": c("{semantic.c.brand-light}", dark="{semantic.c.brand-dark}", night="{primitive.c.p5}"), "text": c("{primitive.c.p6}", dark="{primitive.c.p7}"), "still": c("{primitive.c.p7}")}},
+        "component": {"button": {"bg": {"$type": "color", "$value": "{semantic.c.action}"}, "text": {"$type": "color", "$value": "{semantic.c.text}"}}}}
+code, css = run("export", file("nest.json", NEST), "--to", "css")
+t = tt.Tokens(TMP / "nest.json")
+def meant(n, at):
+    d = next(iter(t.dims(n)), None)
+    m = tt.REF.match(t.own(n, at[d] if d else None))
+    return meant(m.group(1), at) if m else t.own(n, at[d] if d else None)
+marks = [{}] + [{"theme": x} for x in ("light", "dark", "night")] + [{"brand": x} for x in ("one", "two")] + [{"theme": x, "brand": y} for x in ("light", "dark", "night") for y in ("one", "two")]
+wrong = []
+for nest in itertools.product(marks, repeat=3):
+    at = {"theme": "light", "brand": "one"}
+    for m in nest:
+        at.update(m)
+    have = worked_out(css, nest)
+    wrong += [(nest, n, have.get(tt.css_name(n, t.tier)), meant(n, at)) for n in t.all if have.get(tt.css_name(n, t.tier)) != meant(n, at)]
+case("themes and brands inside each other, in every order over three elements", code == 0 and len(marks) == 12 and not wrong, wrong[:3] or css)
+case("what no mode changes is written once", css.count("--c-still:") == 1 and css.count("--c-p1:") == 1 and css.count("--button-bg:") == 1, css)
+case("a switch only where a token changes itself and follows another dimension", "--_theme-dark: initial;" in css and "--_brand" not in css and css.count("var(--_theme-dark, ") == 1, css)
+code, css = run("export", TMP / "sound.json", "--to", "css")
+case("no switch where none is needed", "--_" not in css and ':root, [data-theme="light"] {' in css and ":root, [data-theme] {\n  --button-background: var(--color-action-default);" in css, css)
+case("a mode without a value of its own goes back to the first inside another", worked_out(run("export", TMP / "nest.json", "--to", "css")[1], [{"theme": "dark"}, {"theme": "night"}])["--c-text"] == "#666666")
+
 shutil.rmtree(TMP)
 print("%d tests: %s" % (done, "ALL PASSED" if not bad else "%d FAILURES" % bad))
 sys.exit(1 if bad else 0)

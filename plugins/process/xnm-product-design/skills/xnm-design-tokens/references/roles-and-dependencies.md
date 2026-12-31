@@ -2,6 +2,8 @@
 
 Read when the tiers stand and the hard questions begin: one role or two, no token fits, a nested theme shows wrong colours, brand and dark mode want the same token. Forms of files and Figma: `formats-and-figma.md`.
 
+**Contents:** 1 a new role or not · 2 a component token · 3 what may point to what · 4 nested themes on the web · 5 two dimensions want the same token · 6 a token's life · misuse · good when
+
 ## 1. A new role, or one that exists?
 Equal values prove nothing. Ask in this order:
 
@@ -54,7 +56,18 @@ So a part of the page with another theme (dark band, preview of a brand, embedde
 :root, .brand-b { --action: var(--brand-action-light); }
 [data-theme="dark"], [data-theme="dark"] .brand-b { --action: var(--brand-action-dark); }
 ```
-A light area inside a dark page needs a mark of its own for light. `token_tool.py export --to css` writes themes for a **whole page** (marks on the root element) and does not repeat dependent roles for nested areas: let the project's own build write these selectors, or add them, and try brand and mode nested both ways.
+A light area inside a dark page needs a mark of its own for light. And such selectors only know *some* dark ancestor, not the **nearest** mark: in dark > light > brand the last rule still says dark.
+
+**`token_tool.py export --to css` does all this**, in any order and depth, with marks on one element or on several: `<section data-theme="light" data-brand="b">`. Every mode has its mark, the first too. A token that changes in one dimension stands in a block for each mode; one that only follows others is declared again at every mark that reaches it; one that changes itself *and* follows another dimension gets a switch for each mode, which hands the nearest theme down:
+
+```css
+:root, [data-theme="light"] { --_theme-light: initial; --_theme-dark: ; }
+[data-theme="dark"]         { --_theme-light: ; --_theme-dark: initial; }
+:root, [data-theme], [data-brand] {
+  --action: var(--_theme-light, var(--brand-action-light)) var(--_theme-dark, var(--brand-action-dark));
+}
+```
+`initial` lets the second part of `var()` through, empty gives nothing. So the empty properties are no leftovers: look whether they are still there after the project's build has made the file smaller. Not covered: roles that a product adds in its own CSS (declare them at the same marks), a theme set by `prefers-color-scheme` alone (set the mark from it), and marks inside a shadow root, which a style sheet of the page does not reach (the theme around it is inherited).
 
 Sign of this fault: raw values change in the area, buttons do not. Other platforms and design tools resolve by their own rules: try one nested area on each before the architecture is called done. What leaves the area in the document (menus, dialogs, tooltips drawn at the end of the page) loses its theme unless it is handed on.
 

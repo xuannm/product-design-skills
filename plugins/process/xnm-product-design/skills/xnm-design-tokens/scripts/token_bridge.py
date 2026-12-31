@@ -3,7 +3,8 @@
 
   python token_bridge.py read variables.json --out tokens.json       variables of Figma, as its REST interface or a plugin of the same shape gives them
                                                                      (figma_variables.js of this skill reads them in the file; several answers: name all files)
-  python token_bridge.py read theme.css --out tokens.json            custom properties of CSS; :root is the default, [data-theme="dark"] and .dark are modes
+  python token_bridge.py read theme.css --out tokens.json            custom properties of CSS; :root is the default, [data-theme="dark"] and .dark are modes;
+                                                                     the css that token_tool.py writes, with its switches for nested areas, comes back whole
   python token_bridge.py compare design.json code.(json|css) [--map names.json] [--tier primitive=core] [--json table.json]
 
 read keeps names, aliases, modes, descriptions, scopes and names for code, and lists everything it could not carry over. It guesses no tier: groups stay as
@@ -108,9 +109,35 @@ def from_figma(data):
 BLOCK = re.compile(r"([^{}]+)\{([^{}]*)\}")
 
 
+MARK = re.compile(r'\[data-([\w-]+)(?:="?([\w-]+)"?)?\]')
+
+
+def without_switches(blocks):
+    """token_tool.py writes `--x: var(--_theme-light, A) var(--_theme-dark, B)` for what follows two dimensions: here it is A in :root and B in dark again."""
+    of = {n: (d, m) for d, m, own in blocks for n, v in own.items() if n.startswith("--_") and v.strip() == "initial" and m}
+    out, more = [], []
+    for d, m, own in blocks:
+        keep = {}
+        for n, v in own.items():
+            if n in of:
+                continue
+            at = [(x.start(), x.end(), x.group(1)) for x in re.finditer(r"var\((--_[\w-]+),\s*", v) if x.group(1) in of]
+            if not at or at[0][0]:
+                keep[n] = v
+                continue
+            for i, (_, start, name) in enumerate(at):
+                part = v[start:at[i + 1][0] if i + 1 < len(at) else len(v)].strip()[:-1]
+                if i:
+                    more.append(of[name] + ({n: part},))
+                else:
+                    keep[n] = part
+        out.append((d, m, keep))
+    return out + more
+
+
 def css_modes(text):
-    """[(mode or None, {--name: value})] and what was passed over."""
-    text, out, left = re.sub(r"(?s)/\*.*?\*/", "", text), [], []
+    """[(dimension, mode, {--name: value})], and what was passed over. Without a mode it is :root. Last: {dimension: name of its first mode}, where :root shares a block with it."""
+    text, out, left, first = re.sub(r"(?s)/\*.*?\*/", "", text), [], [], {}
     if "@media" in text:
         left.append("rules inside @media are not told apart from the others; look at them by hand")
         text = re.sub(r"@media[^{]*\{((?:[^{}]*\{[^{}]*\})*)[^{}]*\}", " ", text)
@@ -118,18 +145,23 @@ def css_modes(text):
         sel, own = sel.strip(), dict(re.findall(r"(--[\w-]+)\s*:\s*([^;]+)", body))
         if not own:
             continue
-        m = re.search(r'\[data-([\w-]+)="?([\w-]+)"?\]', sel) or re.search(r"(?:^|[\s,(])\.()(?:theme-|mode-)([\w-]+)", sel) or re.search(r"(?:^|[\s,(])\.()(dark|light|high-contrast|compact|dense)\b", sel)
-        if sel in (":root", "html", ":host"):
+        sels = [s.strip() for s in sel.split(",")]
+        marks = [MARK.fullmatch(s) for s in sels if s not in (":root", "html", ":host")]
+        if len(marks) < len(sels) and all(marks):
+            out += [(x.group(1), x.group(2), {k: v for k, v in own.items() if k.startswith("--_")}) for x in marks if x.group(2)]
+            first.update({x.group(1): x.group(2) for x in marks if x.group(2)})
             out.append((None, None, own))
-        elif m:
+            continue
+        m = re.search(r'\[data-([\w-]+)="?([\w-]+)"?\]', sel) or re.search(r"(?:^|[\s,(])\.()(?:theme-|mode-)([\w-]+)", sel) or re.search(r"(?:^|[\s,(])\.()(dark|light|high-contrast|compact|dense)\b", sel)
+        if m:
             out.append((m.group(1) or "theme", m.group(2), own))
         else:
             left.append("%s: %d properties in a place of their own; not read" % (sel, len(own)))
-    return out, left
+    return without_switches(out), left, first
 
 
 def from_css(text):
-    blocks, left = css_modes(text)
+    blocks, left, first = css_modes(text)
     base, modes = {}, {}
     for d, m, own in blocks:
         if m is None:
@@ -153,7 +185,7 @@ def from_css(text):
             left.append("%s: %s is of a kind this script does not name; kept as text without $type" % (n, v.strip()[:60]))
         group[n[2:]] = tok
     for d, m, own in blocks:
-        if m is None:
+        if m is None or m == first.get(d) and not own:
             continue
         modes.setdefault(d, []).append(m) if m not in modes.get(d, []) else None
         for n, v in own.items():
@@ -163,7 +195,7 @@ def from_css(text):
             group[n[2:]].setdefault("$extensions", {}).setdefault("xnm.modes", {})[m] = value(v)
     tree = {"css": group}
     if modes:
-        tree["$extensions"] = {"xnm.modes": {d: ["default"] + ms for d, ms in modes.items()}}
+        tree["$extensions"] = {"xnm.modes": {d: [first.get(d, "default")] + ms for d, ms in modes.items()}}
     return tree, left
 
 
