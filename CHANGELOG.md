@@ -2,13 +2,15 @@
 
 Versions have three numbers: the last for corrections, the middle when something is added that you can call or fill in, the first when something is removed, renamed or answers differently on purpose.
 
-## 1.8.0 (2026-12-31)
+## 1.8.1 (2026-12-31)
+
+Follows 1.7.0. The number 1.8.0 stood in the repository for some hours and was never released; whoever got it there receives everything with this version.
 
 A review, a process and a service go deeper, the look is judged and chosen with reasons, and the library costs less to load.
 
 - **What each skill is at heart:** a page explains [the research skills](docs/skills/research.md) one by one: the question, how it works and why, what it is not for, an example. Other groups follow.
 - **For the Gemini app and other assistants that take one skill:** each release has a third file, `xnm-product-design-gemini.zip`, the library as one skill within the limits of that app. The README also says how to install in GitHub Copilot, VS Code, Cursor and Gemini CLI. Not tried in the Gemini app itself.
-- **New to do with it:** choose between several designs, design an AI agent from the start, draw a process as BPMN and have every way through it checked, redesign a service and not only map it, read what product figures say.
+- **New to do with it:** choose between several designs, design an AI agent from the start, draw a process as BPMN, have every way through it checked and pass it on as a `.bpmn` file, weigh a product strategy and whether the business carries it, design for demanding work with many interruptions, direct pictures, arrange a screen anew for each window, redesign a service and not only map it, read what product figures say.
 - **Rules by market:** the legal and privacy packs now say what holds where, with source and date; Vietnam is in both.
 - **Seen anew:** pictures in the README, the method in pictures, and a full page inside the plugin.
 - **Same skills, same names.** Files of earlier versions still work; where a check became stricter, its line below says so.
