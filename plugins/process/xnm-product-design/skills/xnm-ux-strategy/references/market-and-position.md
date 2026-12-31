@@ -32,14 +32,16 @@ Say it in one line: for **whom**, in which **situation**, **what becomes better*
 - Which part rests on people's own words, which on our wish? Shown is a value only by acts: `product-market-fit.md` for a product in use, `concept-test.md` in the references of `xnm-discovery-plan` before.
 
 ## Standing somewhere
-A place in people's minds rests on what they compare and choose by. Find it in this order (after April Dunford, "A Quickstart Guide to Positioning"); starting from the category or the slogan is the usual fault:
-1. **What would they use if we did not exist?** What they really weigh, doing nothing and a spreadsheet included; not firms that only we think of.
-2. **What have we that these have not?** Facts, not praise.
-3. **So what?** What each of them makes possible, with proof. Several that lead to the same value are one.
-4. **Who cares about that much more than others,** and by what can one recognise them beforehand?
-5. **As what are we understood?** The category brings expectations, rivals and a price with it. A known one, or a corner of it, is understood at once; a new one has to be explained first, which takes time and money.
+A place in people's minds rests on what they compare and choose by. Four decisions, and what each needs first:
 
-Change one, and those after it are looked at again. Whether rivals can take the place: `advantage.md`.
+| To decide | Needs | Take care |
+|---|---|---|
+| **Against what do we stand?** | what they would use if we did not exist, as they weigh it: doing nothing and a spreadsheet included | not firms that only we think of |
+| **What do we promise?** | what we have and these have not, as facts, not praise; then what each of them makes possible, with proof | several that lead to the same value are one promise |
+| **Whom do we speak to first?** | who cares about this promise much more than others | by what can one recognise them beforehand? |
+| **What do we call ourselves?** | the three above | the category brings expectations, rivals and a price with it. A known one, or a corner of it, is understood at once; a new one has to be explained first, which takes time and money |
+
+Beginning with the name or the slogan is the usual fault: it rests on the other three (the thought is April Dunford's, "A Quickstart Guide to Positioning"). When one changes, look again at those that need it. Whether rivals can take the place: `advantage.md`.
 
 Before a map: do customers choose by these two things? A map is drawn only with a value for each product **measured or judged in the same way**, source beside it. Without values the axis stays open and the way to fill it is named. Own users' praise does not place us against others.
 

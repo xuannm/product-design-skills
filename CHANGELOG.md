@@ -17,6 +17,7 @@ A review, a process and a service go deeper, the look is judged and chosen with 
 
 Everything in detail:
 
+- **Arranged by what you have to decide:** the kinds of advantage by where they lie, the position by four decisions, the questions to practised people by what the design needs. Nothing left out, sources as before.
 - **Licences named:** `LICENSE` lists the two test samples that come from others, with their own licences.
 - **Places that told different things now agree:** waiting for an answer in BPMN, a process drawn as it is, asking about prices, questions inside a measured task, length of lines on a phone, few customers who stay, going on as now.
 - **One composition, many shapes:** `xnm-visual-hierarchy-design` has a page for screens that must be good, not only whole, in every window: name the relation a composition lives on, find other means for the focal point when size and room are gone, weigh balance anew, change the arrangement where a relation breaks and not where something overflows, keep the order of distances, give the widths between phone and desktop a composition of their own, and criticise all widths in one row. It also covers another amount (none, one, a few, many, very many) and another situation, and when a screen has to stand still. `xnm-typography-system` says how sizes follow the window and still zoom; the look before a screen goes out includes one width in the middle.

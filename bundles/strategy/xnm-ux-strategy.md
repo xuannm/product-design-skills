@@ -138,16 +138,18 @@ Go down the line and stop at the first "no". The place where it stops is the fin
 
 "No" at 1: the same as others. At 2: a property. At 3: liked, and does not carry itself yet. At 4: a **head start**; say how long it may last and what is to be built in that time. "They have not done it" is no answer to 4.
 
-| Claimed | Holds when | Often taken for it |
-|---|---|---|
-| Scale | the cost of one more falls with size, and a rival would lose money catching up | being large |
-| Network | each user makes it better **for the others**; say in which circle (city, team, trade) | many users |
-| A way of working rivals would harm themselves with | copying costs them present income | a rival who is slow |
-| Cost of changing | customers would lose something of worth they built up here | obstacles to leaving. These are no advantage but a fault (`xnm-persuasive-design-review`) |
-| Name | people pay more, or decide faster, for the same thing | being known |
-| Something only we have | right, data, place, licence; others cannot get it, and its price does not eat the gain | data nobody has shown a use for; people who can leave |
-| Way of doing things | grown over years; others know of it and still cannot do it | "we are efficient" |
-| Many choices that need each other | copying one brings nothing, copying all means giving up one's own way | a list of functions |
+What would hold a rival back? Look where it is said to lie; the place also says what has to be cared for.
+
+| It lies | Claimed | Holds when | Often taken for it |
+|---|---|---|---|
+| **with the customers** | the name | people pay more, or decide faster, for the same thing | being known |
+| | the cost of changing | customers would lose something of worth they built up here | obstacles to leaving. These are no advantage but a fault (`xnm-persuasive-design-review`) |
+| | the network | each user makes it better **for the others**; say in which circle (city, team, trade) | many users |
+| **with us** | something only we have | right, data, place, licence; others cannot get it, and its price does not eat the gain | data nobody has shown a use for; people who can leave |
+| | a way of doing things | grown over years; others know of it and still cannot do it | "we are efficient" |
+| | many choices that need each other | copying one brings nothing, copying all means giving up one's own way | a list of functions |
+| | size | the cost of one more falls with it, and a rival would lose money catching up | being large |
+| **with the rival** | harm to their own business | copying costs them present income | a rival who is slow |
 
 - **Better at the same thing** (faster, fewer errors, easier) is necessary and gets copied. Good design lasts as an advantage where it rests on something rivals would have to give up: no advertising, one kind of customer, a process behind it.
 - "First", "AI", "better experience", "our team" stop at 4 until somebody shows why others cannot or will not.
@@ -167,7 +169,7 @@ Write it so: "We give up **<what, whose income or wish>** to be **<what>** for *
 ## 4. "Disruptive"?
 The word (Christensen) means one path, not "new" or "successful": it starts with people served too much and too dearly, or with those who had nothing; it is at first worse by the usual measure, and enough for them; those on top have good reasons to look away; it gets better until their customers come too. If one is missing, it is an improvement in the old game, and the strong ones will answer: plan for that (step 5 in `strategic-choice.md`). The theory warns, it does not forecast: asked about 77 cases that were quoted for it, experts found all its elements in 7.
 
-**Sources:** five forces and what is none: Michael E. Porter with Jan W. Rivkin, "Understanding Industry Structure" (Harvard Business School, note 9-707-493, 2007). Better at the same against another position, trade-offs, choices that fit, the growth trap: Porter, "What Is Strategy?" (Harvard Business Review, 1996). Cannot or will not: Roger L. Martin, "How to Ace the Can't/Won't Test". That an advantage needs a gain and a barrier, and most lines of the table: Hamilton Helmer, *7 Powers* (2016), in our words. Disruption: Christensen, Raynor and McDonald, "What Is Disruptive Innovation?" (Harvard Business Review, 2015); 7 of 77: King and Baatartogtokh, "How Useful Is the Theory of Disruptive Innovation?" (MIT Sloan Management Review, 2015). The five questions in a line, the kinds of "no" and how sure are our arrangement.
+**Sources:** five forces and what is none: Michael E. Porter with Jan W. Rivkin, "Understanding Industry Structure" (Harvard Business School, note 9-707-493, 2007). Better at the same against another position, trade-offs, choices that fit, the growth trap: Porter, "What Is Strategy?" (Harvard Business Review, 1996). Cannot or will not: Roger L. Martin, "How to Ace the Can't/Won't Test". That an advantage needs a gain and a barrier, and most of the kinds in the table: Hamilton Helmer, *7 Powers* (2016); wording and order by where it lies are ours. Disruption: Christensen, Raynor and McDonald, "What Is Disruptive Innovation?" (Harvard Business Review, 2015); 7 of 77: King and Baatartogtokh, "How Useful Is the Theory of Disruptive Innovation?" (MIT Sloan Management Review, 2015). The five questions in a line, the kinds of "no" and how sure are our arrangement.
 
 ---
 
@@ -298,14 +300,16 @@ Say it in one line: for **whom**, in which **situation**, **what becomes better*
 - Which part rests on people's own words, which on our wish? Shown is a value only by acts: `product-market-fit.md` for a product in use, `concept-test.md` in the references of `xnm-discovery-plan` before.
 
 ## Standing somewhere
-A place in people's minds rests on what they compare and choose by. Find it in this order (after April Dunford, "A Quickstart Guide to Positioning"); starting from the category or the slogan is the usual fault:
-1. **What would they use if we did not exist?** What they really weigh, doing nothing and a spreadsheet included; not firms that only we think of.
-2. **What have we that these have not?** Facts, not praise.
-3. **So what?** What each of them makes possible, with proof. Several that lead to the same value are one.
-4. **Who cares about that much more than others,** and by what can one recognise them beforehand?
-5. **As what are we understood?** The category brings expectations, rivals and a price with it. A known one, or a corner of it, is understood at once; a new one has to be explained first, which takes time and money.
+A place in people's minds rests on what they compare and choose by. Four decisions, and what each needs first:
 
-Change one, and those after it are looked at again. Whether rivals can take the place: `advantage.md`.
+| To decide | Needs | Take care |
+|---|---|---|
+| **Against what do we stand?** | what they would use if we did not exist, as they weigh it: doing nothing and a spreadsheet included | not firms that only we think of |
+| **What do we promise?** | what we have and these have not, as facts, not praise; then what each of them makes possible, with proof | several that lead to the same value are one promise |
+| **Whom do we speak to first?** | who cares about this promise much more than others | by what can one recognise them beforehand? |
+| **What do we call ourselves?** | the three above | the category brings expectations, rivals and a price with it. A known one, or a corner of it, is understood at once; a new one has to be explained first, which takes time and money |
+
+Beginning with the name or the slogan is the usual fault: it rests on the other three (the thought is April Dunford's, "A Quickstart Guide to Positioning"). When one changes, look again at those that need it. Whether rivals can take the place: `advantage.md`.
 
 Before a map: do customers choose by these two things? A map is drawn only with a value for each product **measured or judged in the same way**, source beside it. Without values the axis stays open and the way to fill it is named. Own users' praise does not place us against others.
 
