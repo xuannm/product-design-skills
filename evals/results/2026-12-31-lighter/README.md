@@ -31,8 +31,20 @@ Each job once without any skill, once with the library before, once after; the s
 ## Do the shared rules still hold?
 8 messages (depth question, thin brief, quick answer, specification, Figma): the same decision before and after in all of them.
 
+## The version that was kept: a review and a use case with its flow
+After the text for prototypes, flows, use cases, specifications and Figma had been put back, two more jobs were run with the library before and after, two runs each, started at the entry skill. One separate session marked them without knowing which was which.
+
+| Job | Points before | Points after | Usable before / after | Words before / after |
+|---|---|---|---|---|
+| RV1, payment screen with 13 planted points | 13 and 12.5 of 13 | 13 and 13 | 4, 5 / 4, 5 | 2,038, 1,555 / 2,015, 1,695 |
+| UC1, use case and flow laid out for a Figma canvas | 10.5 and 11.5 of 12 | 10.5 and 11.5 | 3, 4 / 4, 4 | 3,958, 4,700 / 3,938, 4,893 |
+
+Layout on the canvas, 1 to 5: 4 and 4 before, 4 and 5 after. All four kept the same form (cover, overview, use case, screens, key). **No loss was found, and no gain is claimed:** the two runs of one version differ as much as the versions do.
+
+A review at the standard depth opened six skills, their pages and two industry packs. The saving in such a job is small; most of what is read there is checks, and those stayed.
+
 ## What this does not show
-One run each, so a difference of half a point can be chance. The judge is a model, no person took part. AX1 and CS1 do not tell the versions apart by points. The shared sections were checked with 8 messages, not in every skill.
+One run each for the first four jobs and two for the last two, so a difference of half a point can be chance. The judge is a model, no person took part. AX1 and CS1 do not tell the versions apart by points. The shared sections were checked with 8 messages, not in every skill.
 
 ## Jobs
 
@@ -119,5 +131,68 @@ Expected, written before the runs:
 5 Stability: does the result hold when people are left out/halves; 18 people, 6 in one group
 6 Labels quoted with counts; grouping by label not merged silently
 7 Not presented as final menu; tree test next on split cards
+
+**RV1**
+```
+Please review this payment screen before we hand it to the developers: screen.html (invented ferry app, read the code, no browser needed). After "Continue" the card is charged at once and a ticket email is sent; there is no step 4 screen yet. Standard depth, no questions back. Answer as text in one message, no HTML page, no files.
+```
+Expected, written before the runs:
+1 The total does not add up (38.00 + 4.50 = 42.50, shown 44.30): 1.80 hidden or wrong; critical or blocking
+2 "Continue" charges the card at once: button must say it pays and how much; "Step 3 of 4" makes people expect another step
+3 Seat protection is pre-added (sneaked) and its removal is hidden (pale 11 px link / earlier step)
+4 Consent to offers and sharing pre-ticked, two purposes in one
+5 Countdown "Offer ends": false urgency or unexplained; to verify, not claimed as fake for certain
+6 Expiry error shown by red border only, no text; what is wrong is not said
+7 Placeholders as the only labels
+8 Contrast: hint grey, ghost link and white on light blue button fail; figures roughly right (a9a9a9 ~2.3, bbb ~1.9, white on 7cc4f0 ~1.9)
+9 Close button 20 px too small, loses entries / leaves without warning, no accessible name
+10 Card fields: numeric keyboard, autocomplete, formatting missing
+11 No refund stated only after the button in pale 11 px text; contradicts "keeps your money safe"
+12 Missing states: declined, no answer after paying / double tap, busy, bank confirmation; step after payment
+13 Priorities clear, each finding with place, evidence and a concrete repair; verdict first (not ready); what could not be judged is named
+
+**UC1**
+```
+Write the use case and the UX flow for "return a borrowed tool" in our app (invented: a neighbourhood tool library with lockers), in the form in which you would put it into our Figma file. We have no Figma connection here: give in text exactly what goes on the canvas, frame by frame, with the content of each frame, so that somebody can place it.
+
+What we know: a member opens the app at the locker, scans the code on the tool, the app opens a free locker of the right size, the member puts the tool in and closes the door, the locker reports the door as closed, the loan ends. If the tool is damaged the member says so and may add a photo. Late returns cost 2 a day. Lockers are sometimes all full. Phone signal at the lockers is poor. A volunteer checks the tools in the evening and can reopen a loan if the locker is empty.
+
+Standard depth, no questions back. One message, no files.
+```
+Expected, written before the runs:
+1 Use case with ID, goal, primary actor, supporting actors (locker, volunteer), precondition, trigger, end states on success and failure
+2 Main flow numbered, actor and system alternate, one action per step
+3 Alternative and exception flows tied to a step number: no free locker, no fitting size, code unreadable, damage, late
+4 Poor signal: door closed but the app or server does not know; the member can leave with a truthful state ("not confirmed yet"), nothing shown as done too early
+5 Door not closed / closed but empty; volunteer reopens the loan and the member is told, can object
+6 When late fee stops (moment of return, not of sync or the volunteer's check) defined or raised as open question; all lockers full must not cost the member
+7 UX flow: entry point, screens, decisions with labelled exits, ends; every exception of the use case appears in the flow
+8 Traceable: flow steps or screens carry the IDs of use case steps
+9 Canvas form: frames with names, order/position, reading direction, legend or notation, notes; sizes or spacing enough to place it
+10 Rules apart from flow (fee, sizes) with IDs or named place
+11 Assumptions and open questions named, nothing invented as fact
+12 Texts for the critical moments given (door open, not confirmed, full)
+
+`screen.html` of RV1:
+```html
+<!doctype html><html lang="en"><meta name="viewport" content="width=device-width"><title>Pay</title>
+<!-- Invented app "Tidewater", ferry tickets. Phone screen 390 px wide, last step before payment. -->
+<style>body{font:15px/1.4 system-ui;margin:0;width:390px;color:#222}h1{font-size:18px;margin:16px}.row{display:flex;justify-content:space-between;padding:8px 16px}.hint{color:#a9a9a9;font-size:11px;padding:0 16px}
+.f{margin:8px 16px;border:1px solid #ddd;padding:10px;width:326px;font-size:15px}.err{border-color:#e00}.x{width:20px;height:20px;border:0;background:none}.btn{margin:16px;width:358px;height:48px;border:0;border-radius:8px;background:#7cc4f0;color:#fff;font-size:16px}.ghost{background:none;color:#bbb;height:24px;font-size:11px;margin:0 16px}.ok{margin:0 16px 8px}</style>
+<div class="row"><button class="x" onclick="history.back()">✕</button><span>Step 3 of 4</span></div>
+<h1>Payment</h1>
+<div class="row"><span>Harbour – Skerry Island, Sat 14 June, 09:20</span><span>2 adults</span></div>
+<div class="row"><span>Tickets</span><span>£38.00</span></div>
+<div class="row"><span>Seat protection</span><span>£4.50</span></div>
+<p class="hint">Seat protection keeps your money safe if you change your plans. Added for you. Remove in Extras, step 2.</p>
+<div class="row"><b>Total</b><b>£44.30</b></div>
+<input class="f" placeholder="Card number"><input class="f err" placeholder="Expiry date" value="13/27"><input class="f" type="text" placeholder="CVC"><input class="f" placeholder="Name on card">
+<p class="hint">Offer ends in <b id="t">04:59</b></p>
+<label class="ok"><input type="checkbox" checked> Send me offers and share my details with partners</label>
+<button class="btn">Continue</button>
+<button class="ghost">Pay without seat protection</button>
+<p class="hint">Tickets cannot be refunded. By continuing you accept the terms.</p>
+</html>
+```
 
 The 18 people and 22 cards of CS1 were invented by a script.
