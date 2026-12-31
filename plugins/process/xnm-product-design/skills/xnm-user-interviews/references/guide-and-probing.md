@@ -39,7 +39,7 @@ Read with `xnm-user-interviews`. The sample is for an invented app that helps sm
 |---|---|
 | "Which of these describes your work? (leads a team of 3 to 15 / works alone / leads more than 15 / none)" | Selects the group without revealing which answer qualifies |
 | "When did you last plan work for other people? (this week / this month / longer ago / never)" | Recent, real behaviour |
-| "Which of these tools have you used in the last month?" with one invented name in the list | Anyone who ticks the invented tool is answering to qualify: exclude |
+| "Which of these tools have you used in the last month?" with one invented name in the list | Anyone who ticks the invented tool is perhaps answering to qualify, or has mixed up a name: a sign, not a proof. Exclude with a second contradiction or after a short call |
 | "Do you or anyone in your household work in software design or market research?" | Excludes insiders |
 
 Never ask "Do you plan your team's week?": it tells people the answer that gets the incentive.
@@ -55,6 +55,14 @@ Never ask "Do you plan your team's week?": it tells people the answer that gets 
 | They generalise ("I always…") | "When was the last time? What happened?" | Accept the habit as fact |
 | Distress or a sensitive disclosure | Pause, acknowledge, offer to skip or stop | Push on for the data |
 | You notice you asked a leading question | Ask again neutrally and mark the first answer as led | Keep the answer |
+
+**Before a sensitive topic** (illness, debts, violence, losing work) settle with whoever is responsible: what is done when somebody is in danger, whom to call, which help to offer. Never promise full secrecy; its limit stands in the consent form and is said at the start. For the interviewer: few such talks a day, not alone, somebody to talk to afterwards, and the right to hand over.
+
+## Another language or culture
+- Somebody who lives there and speaks the language leads the talk; an interpreter is second best, since tone, hints and the quick follow-up get lost. Brief them on the aim, and ask for what was **said**, not a smooth summary.
+- Try the guide there first: which topics are private, who may speak for whom, whether a younger person or a guest may be contradicted, what a "yes" is worth. Ask for cases, not for opinions on the maker's work.
+- Analyse in the original language, or with the person who led the talk.
+- What eight people say is about these eight. "In this country people…" needs more than one group from it, and a look at what else differs: age, town, income, how practised they are.
 
 ## Note-taking template
 

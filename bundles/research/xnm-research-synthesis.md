@@ -36,7 +36,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 5. **Join by finding, not by source.** For each finding give the relation: **convergent** (independent sources, same direction), **complementary** (each answers another part, such as how often and why), **contradictory** (cannot both hold for the same people, time and version), **inconclusive** (too weak or not comparable), **gap** (nobody asked).
 6. **Take a contradiction apart** before explaining it: other people? other time or version? other definition or base? said against done? one led, broken or selected? If one of these is shown in the material, say so. If not, list two or three explanations with what each would predict, and the one check that tells them apart. **Before that check is made, write down which result would make you give up each account;** if none would, it is not a check. The cheapest look that separates them beats a second round of the study whose answer you prefer. It stays open until then.
 7. **Look for what the count hides:** needs people work around without naming them, a group in no source, a finding that holds only in one situation, a small group that is shut out or harmed.
-8. **Write** the answer: what can be said now, what cannot, what to find out next. Then the findings, strongest first, with sources and relation. Where two studies could not be compared, the next step is the one that makes the next comparison possible: the same question, group and definition once more.
+8. **Write** the answer: what can be said now, what cannot, what to find out next. Then the findings, strongest first, with sources and relation. Whether a further study is worth it at all: `enough-evidence.md` in the references of `xnm-discovery-plan`; planning two that fit together: its `combining-studies.md`. Where two studies could not be compared, the next step is the one that makes the next comparison possible: the same question, group and definition once more.
 
 ## Rules
 | Code | Rule |
@@ -136,6 +136,12 @@ Put them in order with version and question. Then sort each finding:
 | To confirm | matters for a decision and rests on one weak source |
 
 The newest study does not win because it is new. An old careful one can still hold where nothing changed.
+
+## Several figures for the same thing
+Three studies with 61%, 70% and 48%: put them side by side with interval, people, version and wording. Do not count how many studies were "significant", and do not take the plain average.
+- The intervals overlap widely and the conditions are alike: one range, from the lowest to the highest that still fits.
+- They differ more than chance allows: look for what differs (table above). That difference is the finding.
+- A weighted total (meta-analysis) only for studies alike in question and measure, and with somebody who knows the method.
 
 ## Matrix
 | Finding | Interviews (n, date) | Survey (n, base) | Analytics (unit, period) | Tickets | Relation | How sure, and why |

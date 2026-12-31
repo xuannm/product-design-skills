@@ -38,6 +38,7 @@ Read this when two or more skills still fit after you have read their descriptio
 | "Is this insight solid", "argue against it", "can we decide now" | `xnm-research-review` | `xnm-ux-statistics`, for a figure alone; `xnm-review-orchestrator`, for a design |
 | "Which research do we need", "how do I find this out" | `xnm-discovery-plan` | `xnm-user-interviews`, once interviews are settled |
 | "What should we research next", "opportunity tree", "which idea do we test first" | `xnm-discovery-plan` | `xnm-prioritization`, when the list only has to be put in order; `xnm-ideation`, when ideas are missing |
+| "How much evidence is enough", "can we stop researching", "which team's research first", "may designers do their own research" | `xnm-discovery-plan` | `xnm-research-review`, whether evidence that is there carries this conclusion |
 | "Which parts of this design are proven, which are guesses" | `xnm-research-repository` | `xnm-research-review`, whether one conclusion holds; `xnm-review-orchestrator`, what is wrong with the design |
 | "We released it, were we right", "write down what we expect" | `xnm-design-decision-record` | `xnm-ux-metrics-heart`, what to measure; `xnm-ab-test-plan`, when users can be split by chance |
 | "What do we know already", "add this to our file", "is this outdated" | `xnm-research-repository` | `xnm-research-synthesis`, which answers from the sources and keeps nothing |

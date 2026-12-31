@@ -34,7 +34,7 @@ Without Python: give the texts of the files one after another, as tables to past
 - Each choice by itself. Somebody may take part and refuse the recording: then notes only. A refusal of observers or of the AI service is entered in the study book and kept to.
 - Other ways to agree: read aloud with a spoken yes that is recorded, large print, a helper of their choice. What to prepare for whom: `including-people.md`.
 - Minors, and people who cannot decide alone, need a form of their own and the agreement of a parent or guardian. Employees whose boss invites them can hardly refuse: say to both sides that the boss does not learn who took part or said no.
-- Somebody withdraws: status "withdrawn" in the study book, then recording, transcript, notes and contact are deleted. The code is not used again.
+- Somebody withdraws: status "withdrawn" in the study book, then recording, transcript, notes and contact are deleted. The code is not used again. Quotations already taken into a repository or a report: what happens to them stands in the form, and is done (REPO-02 of `xnm-research-repository`).
 - The incentive is paid also to those who stop early. It is told as an amount in the invitation, not as a surprise.
 
 ## During and after

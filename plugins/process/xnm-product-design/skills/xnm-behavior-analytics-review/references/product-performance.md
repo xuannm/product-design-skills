@@ -37,7 +37,7 @@ Only totals or a screenshot of a chart: read what is there, name the look that i
 
 - **Down a column, not along the last line.** Newer against older groups at the same age shows whether the product got better. Along a line one sees the people age.
 - **Young groups are open, not lost.** A cell counts only when all its people have had the time.
-- **Level or only slow?** It has levelled off when the loss from one period to the next stays within chance for several periods in more than one group. Then two figures: at which height, and from when.
+- **Level or only slow?** It has levelled off when the loss from one period to the next, taken at the bad end of its interval, stays below a border set beforehand, for several periods and in more than one group. "Within chance" is not enough: with 100 people in a group a fall from 40% to 35% is within chance as well. Small groups: "cannot be told yet". Then two figures: at which height, and from when.
 - **An average over groups moves when the mix moves.** Compare within a source, plan or device before calling it better.
 - **Who is not in it:** people from before the file begins, those who refused tracking, those who left before the first event.
 

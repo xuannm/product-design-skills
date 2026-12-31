@@ -48,6 +48,12 @@ Put them in order with version and question. Then sort each finding:
 
 The newest study does not win because it is new. An old careful one can still hold where nothing changed.
 
+## Several figures for the same thing
+Three studies with 61%, 70% and 48%: put them side by side with interval, people, version and wording. Do not count how many studies were "significant", and do not take the plain average.
+- The intervals overlap widely and the conditions are alike: one range, from the lowest to the highest that still fits.
+- They differ more than chance allows: look for what differs (table above). That difference is the finding.
+- A weighted total (meta-analysis) only for studies alike in question and measure, and with somebody who knows the method.
+
 ## Matrix
 | Finding | Interviews (n, date) | Survey (n, base) | Analytics (unit, period) | Tickets | Relation | How sure, and why |
 |---|---|---|---|---|---|---|

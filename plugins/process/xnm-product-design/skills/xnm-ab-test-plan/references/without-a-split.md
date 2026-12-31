@@ -10,7 +10,7 @@ In this order: a split · **a release in steps, with the order drawn by lot** (c
 |---|---|---|---|
 | a group that did not get it, and figures from before for both | **change of the one minus change of the other** | without the release both would have moved alike | the 6 to 12 periods before: did they run side by side? |
 | no such group, a long even series | **the series before, carried on**, against what came | nothing else happened at that time | 12 periods or more, season in it; a measure that should not move |
-| a limit that decides who gets it, such as orders above 50 | **those just above and just below** | they are alike | nobody can place themselves on the right side |
+| a limit that decides who gets it, such as accounts opened before a day nobody knew of | **those just above and just below** | they are alike | nobody can place themselves on the right side. Shoppers fill up a basket to pass "free delivery from 50", so that limit would not do |
 | only users against non-users of a feature | nearly nothing: those who chose it differ | that all that matters was recorded, which is seldom so | the same people **before** they used it: were they ahead already? |
 | before and after, one figure each | description only | | |
 
@@ -27,7 +27,7 @@ In this order: a split · **a release in steps, with the order drawn by lot** (c
 ## What may be said
 | Came through | Say |
 |---|---|
-| comparison group, ran side by side before, 1 to 5 clean | "probably about +3 points through the change" |
+| comparison group, ran side by side before, 1 to 5 clean, and larger than the usual ups and downs of the difference (6) | "probably about +3 points through the change" |
 | series only, clean | "since the release about +3 points; no other reason found among …" |
 | one test failed or could not be made | "cannot be told", with what would be needed |
 
