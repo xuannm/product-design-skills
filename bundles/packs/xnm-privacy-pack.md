@@ -1,6 +1,6 @@
 # xnm-privacy-pack
 
-> Data privacy topic pack: what personal data (consent, permissions, cookies, sharing, tracking, children) adds to each general skill. Risks for privacy counsel, never findings of violation. Loaded when the request says --privacy. Not a skill to run alone.
+> Data privacy topic pack: what personal data (consent, permissions, cookies, sharing, tracking, children) adds to each general skill. Risks for privacy counsel, never findings of violation. Called by --privacy. Never alone.
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 

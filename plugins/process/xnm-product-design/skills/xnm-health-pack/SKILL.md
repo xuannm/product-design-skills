@@ -1,6 +1,6 @@
 ---
 name: xnm-health-pack
-description: "Health industry pack: what patient apps, telehealth, records, medication and wellness products add to each general skill. Design checks only, no medical advice. Loaded on top of a general skill when the request says --health. Not a skill to run alone."
+description: "Health industry pack: what patient apps, telehealth, records, medication and wellness products add to each general skill. Design checks only, no medical advice. Goes on top of a general skill, called by --health. Never alone."
 user-invocable: false
 ---
 

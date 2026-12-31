@@ -1,6 +1,6 @@
 # xnm-smart-home-pack
 
-> Smart home industry pack: what connected devices in a home (light, heating, locks, cameras, alarms, energy, automations, shared access) add to each general skill. Design checks only, no product safety approval. Loaded on top of a general skill when the request says --smart-home. Not for finding or renting a home or running a building (xnm-property-pack), nor for robots that move (xnm-robotics-pack). Not a skill to run alone.
+> Smart home industry pack: what connected devices in a home (light, heating, locks, cameras, alarms, energy, automations, shared access) add to each general skill. Design checks only, no product safety approval. Goes on top of a general skill, called by --smart-home. Not for finding or renting a home or running a building (xnm-property-pack), nor for robots that move (xnm-robotics-pack). Never alone.
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 

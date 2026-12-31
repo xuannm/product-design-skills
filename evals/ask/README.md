@@ -177,6 +177,8 @@ The script prints them after the older measures, for the requests that have the 
 
 3 requests in [requests-charts.json](requests-charts.json) (`CH`) about charts: bubbles that look too big, a total that runs against its parts, and one that is a calculation. Not run yet.
 
+6 requests in [requests-service.json](requests-service.json) (`SV`) about changing a whole service, notes for developers, shared alarms and card sorts with two groups; two belong to a neighbour. The choice by description alone is recorded in [the results](../results/2026-12-31-lighter/README.md); no full run yet.
+
 4 requests in [requests-options.json](requests-options.json) (`CO`) about choosing between designs: two that need the comparison, one list to put in order, and one choice that is already made. Not run yet.
 
 **Since 30 December 2026** `xnm` asks for a thin brief and waits, at the author's request. These older requests were written for a start without a question: `G35`, `E05`, `E17`, `ST04`, `ST07`, `ST12`, `ST28`, `SP24`, `DS23`, `A02`. Their outcomes stay as they were written, for the runs of that time. In a run after that day a question in answer to one of them is right, and it is reported apart.
@@ -186,6 +188,7 @@ The script prints them after the older measures, for the requests that have the 
 | --- | --- | --- |
 | 27 December 2026 | second | [routing](../results/2026-12-27-routing/README.md), [counted again with the corrected script](../results/2026-12-27-routing/recount.md) |
 | 27 December 2026 | third | [routing by intent](../results/2026-12-27-routing-3/README.md) |
+| 31 December 2026 | 68 requests of several sets, by description only | [a lighter library](../results/2026-12-31-lighter/README.md) |
 
 ---
 

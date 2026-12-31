@@ -1,6 +1,6 @@
 # xnm-accessibility-review
 
-> Accessibility review of an app or web design, or of a live page, against WCAG 2.2 level A and AA. Use for a dedicated accessibility pass or before an accessibility statement. Not for the short accessibility screen inside a full audit (xnm-mobile-app-audit or xnm-web-audit) or a quick measured scan (xnm-browser-check).
+> Accessibility review of an app or web design, or of a live page, against WCAG 2.2 level A and AA; also accessibility notes for developers. Use for a dedicated pass or before an accessibility statement. Not for the short accessibility screen inside a full audit (xnm-mobile-app-audit or xnm-web-audit) or a quick measured scan (xnm-browser-check).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -11,14 +11,14 @@
 Use when accessibility is the question. A design review catches a large share of problems early and cheaply, and cannot catch all of them: some only show in code, with a screen reader, or with a person who relies on one. The report keeps the two apart.
 
 ## Industry
-Written for any industry. One is named or shown (`--fintech`, `Industry: health`, the product itself): apply on top each pack that is there, `xnm-<industry>-pack` or a file the user attached: its `references/xnm-accessibility-review.md`, else its `references/domain-brief.md`. The stricter rule wins, a problem is reported once, packs are named. No pack: say so, go on, list what a specialist should check. Ask only if the industry is unclear and changes the result, once.
+Works for any industry. One is named or shown (`--fintech`, `Industry: health`, the product itself): also apply each pack that is there, `xnm-<industry>-pack` or an attached file: its `references/xnm-accessibility-review.md`, else its `references/domain-brief.md`. The stricter rule wins, a problem is reported once, packs are named. No pack: say so, go on, list what a specialist should check. Ask once, and only if the industry is unclear and changes the result.
 
 ## The answer
-- **Conclusion first**, then evidence, what is to be decided and by whom, next step; in the user's language and form. Who decides gets verdict, risk and choice; who designs what, where and why; who builds values, states and criteria. The reader changes order, length and words, never a finding or its level.
-- **The user picks the depth,** in any words. Nothing said and the job is a screen, a flow, a document or more: before the work one question with one answer to click (`AskUserQuestion`; no such tool: A, B, C), then wait. Quick: the few points that matter. Standard: all main ones, serious ones checked again. Deep: every case, state and source. Say what each leaves out and mark the one you advise: deep where an error can harm people, rights, privacy, money or data, for many linked screens, roles or markets, before a release or handover; else standard. How: `depth.md` of `xnm`. No question for one element (quick), a depth already chosen or handed over, "you choose", or nobody there to answer: take what you would advise. A risk is looked at closely at every depth.
-- **No longer than needed,** and nothing nobody asked for. The template is for a report that is asked for or shared, without empty parts or the work done.
-- **Always in:** evidence, a risk to safety, privacy or money, a contradiction, what could not be judged. Nothing wrong: say so plainly; an optional check holds up no yes.
-- Close with one next step, one line the user can send back, without a skill name; none for a bare result.
+- **Conclusion first**, then evidence, what to decide and who decides, next step; in the user's language and form. A decider gets verdict, risk, choice; a designer what, where, why; a builder values, states, criteria. Findings and levels are the same for every reader.
+- **The user picks the depth,** in any words. None named and the job is a screen, a flow, a document or more: first one question to click (`AskUserQuestion`, else A, B, C), then wait. Quick: the few points that matter. Standard: all main ones, serious ones checked again. Deep: every case, state, source. Say what each leaves out and advise one: deep where an error harms people, rights, privacy, money or data, for many linked screens, roles or markets, before a release or handover; else standard. How: `depth.md` of `xnm`. Take your own advice without asking for one element (quick), at "you choose", or with nobody there; a depth handed over holds. Risks get a close look at every depth.
+- **Short:** say each thing once, and nothing nobody asked for. The template is for a report asked for or shared, without empty parts or the work done.
+- **Always in:** evidence, risks to safety, privacy or money, contradictions, what could not be judged. Nothing wrong: say so; an optional check holds up no yes.
+- Close with one next step to send back, no skill name; none for a bare result.
 
 ## The result as a page
 **A result that is more than a short answer is handed over as an HTML report, unasked,** kind `audit`; the reply holds its conclusion in three to five lines. **The order is fixed: overview (the answer, key figures, a picture), figures as charts, problems in short, and only then the detail**, what next, and the full list in an appendix. Never a row of findings first. A template below says what belongs in, not in which order. Before the first line read `report.md` in the references of `xnm-presentation-website`; build with its `report_site.py` (`start`, `check` without a fault, `build`), and look at it once. In the reply only: a question, one element, a quick look, or the user wants it so. A form the user names (Word, slides, Figma) is kept, in the same order. Texts checked string by string, trackers and forms stay a workbook, designs stay in the design file.
@@ -106,22 +106,9 @@ Level: C blocks a task for some users, M makes it hard, m is a lesser barrier. B
 | Unverifiable from design | "Focus order is wrong." | "No focus order is annotated; cannot be judged from the file. To test on the build." |
 | Fix | "Make it accessible." | "Add a visible label above each field and move the hint below it." |
 
-## Overlap with the channel audits
-`xnm-web-audit` (group `A11Y`) and `xnm-mobile-app-audit` (part of group `PLAT`) carry a short accessibility screen. When this skill runs on the same screens, those checks are not run a second time: report the problem once, under the `AX` code, and cite the audit's code only if a report from that audit already exists.
-
-| This skill | `xnm-web-audit` | `xnm-mobile-app-audit` |
-|---|---|---|
-| AX-01, AX-02 | A11Y-01 | PLAT-02 |
-| AX-03, AX-04 | A11Y-05 | – |
-| AX-05 | A11Y-09 | – |
-| AX-08 | A11Y-10 | PLAT-03 |
-| AX-11 | A11Y-03 | – |
-| AX-12 | A11Y-02 | PLAT-01 |
-| AX-13 | A11Y-04 | PLAT-06 |
-| AX-17 | A11Y-06, WFM-02 | FRM-01 |
-| AX-18, AX-19 | A11Y-06 | – |
-| AX-20 | A11Y-07 | PLAT-05 |
-| AX-21 | A11Y-08 | – |
+## More, when it applies
+- Asked for notes or annotations for developers, or AX-25 or AX-26 fails: `references/notes-for-developers.md`.
+- `xnm-web-audit` or `xnm-mobile-app-audit` runs on the same screens: `references/channel-audits.md`. A problem is reported once, under its `AX` code.
 
 ## What a design review cannot settle
 List these for testing on the build: screen-reader output and announcements, real focus order, zoom and reflow in the browser, behaviour with voice control and switch access, captions' accuracy, and anything that depends on code. Recommend testing with people who use assistive technology; a review does not replace it. How to find them, hold the sessions and read the result: `including-people.md` in the references of `xnm-discovery-plan`.
@@ -153,6 +140,46 @@ Summary: C · M · m · Best practice · Checked <n> of 39 · Could not judge <n
 ## To test on the build and with assistive technology
 ## Risks for legal to confirm
 ```
+
+Asked to repair or build it afterwards: new work, its owner is in the table of `xnm`.
+
+---
+
+## File: `references/channel-audits.md`
+
+# Overlap with the channel audits
+`xnm-web-audit` (group `A11Y`) and `xnm-mobile-app-audit` (part of group `PLAT`) carry a short accessibility screen. When this skill runs on the same screens, those checks are not run a second time: report the problem once, under the `AX` code, and cite the audit's code only if a report from that audit already exists.
+
+| This skill | `xnm-web-audit` | `xnm-mobile-app-audit` |
+|---|---|---|
+| AX-01, AX-02 | A11Y-01 | PLAT-02 |
+| AX-03, AX-04 | A11Y-05 | – |
+| AX-05 | A11Y-09 | – |
+| AX-08 | A11Y-10 | PLAT-03 |
+| AX-11 | A11Y-03 | – |
+| AX-12 | A11Y-02 | PLAT-01 |
+| AX-13 | A11Y-04 | PLAT-06 |
+| AX-17 | A11Y-06, WFM-02 | FRM-01 |
+| AX-18, AX-19 | A11Y-06 | – |
+| AX-20 | A11Y-07 | PLAT-05 |
+| AX-21 | A11Y-08 | – |
+
+---
+
+## File: `references/notes-for-developers.md`
+
+# Accessibility notes for developers
+
+What a team needs to build a screen without asking back.
+
+First what the design itself has to change, then per part, native elements before ARIA:
+- **Each control:** element or role, name (with the row or person it acts on), states, keys, what is announced and in which words. An `aria-label` hides the visible text, also when that changes ("Saving…"). Composite parts (combobox, tabs, menu, grid) follow the ARIA Authoring Practices (https://www.w3.org/WAI/ARIA/apg/), one named pattern each.
+- **Focus** whenever something opens, closes or disappears: dialog, chip, deleted row, bar, last item. Never lost to the top of the page.
+- **Announcements:** one status region, there from the start; a dialog needs its own, since the page behind is inert. One message for an action, none for every row that loads.
+- **Unavailable:** the reason as text in place, not on hover.
+- **Messages with an action** (Undo) stay until closed, or the action is also elsewhere.
+- **Selection:** what "all" covers, the mixed state, how the keyboard gets from the rows to the actions.
+- End with what to test: keyboard, 200 % and 320 px, a named screen reader with its browser.
 
 ---
 

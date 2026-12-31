@@ -1,6 +1,6 @@
 # xnm-travel-pack
 
-> Travel and hospitality industry pack: what hotels, holiday rentals, tours, attraction and event tickets, and trips of families and groups add to each general skill. Loaded on top of a general skill when the request says --travel or --hospitality. Not a skill to run alone. Not for rides and delivery (xnm-mobility-pack), homes to live in (xnm-property-pack), nor basket and card payment (xnm-ecommerce-pack).
+> Travel and hospitality industry pack: what hotels, holiday rentals, tours, attraction and event tickets, and trips of families and groups add to each general skill. Goes on top of a general skill, called by --travel or --hospitality. Never alone. Not for rides and delivery (xnm-mobility-pack), homes to live in (xnm-property-pack), nor basket and card payment (xnm-ecommerce-pack).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 

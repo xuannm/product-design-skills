@@ -1,6 +1,6 @@
 ---
 name: xnm-robotics-pack
-description: "Robotics industry pack: what robots of every kind (home, companion, warehouse, delivery and service, industrial, medical and care, drones, field, humanoid) add to each general skill. Covers apps, consoles, remote control and signals to people nearby, not mechanics or certification. Loaded on top of a general skill when the request says --robotics. Not for orders, couriers and tracking (xnm-mobility-pack), nor for lights, locks and routines of a home (xnm-smart-home-pack). Not a skill to run alone."
+description: "Robotics industry pack: what robots of every kind (home, companion, warehouse, delivery and service, industrial, medical and care, drones, field, humanoid) add to each general skill. Covers apps, consoles, remote control and signals to people nearby, not mechanics or certification. Goes on top of a general skill, called by --robotics. Not for orders, couriers and tracking (xnm-mobility-pack), nor for lights, locks and routines of a home (xnm-smart-home-pack). Never alone."
 user-invocable: false
 ---
 

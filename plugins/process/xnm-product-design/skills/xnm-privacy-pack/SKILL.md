@@ -1,6 +1,6 @@
 ---
 name: xnm-privacy-pack
-description: "Data privacy topic pack: what personal data (consent, permissions, cookies, sharing, tracking, children) adds to each general skill. Risks for privacy counsel, never findings of violation. Loaded when the request says --privacy. Not a skill to run alone."
+description: "Data privacy topic pack: what personal data (consent, permissions, cookies, sharing, tracking, children) adds to each general skill. Risks for privacy counsel, never findings of violation. Called by --privacy. Never alone."
 user-invocable: false
 ---
 

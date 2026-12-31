@@ -1,0 +1,153 @@
+{
+ "about": "Do requests to change a whole service, to write accessibility notes for developers, and to settle who answers a shared alarm reach the skill that has a way for them, and do their neighbours stay away? Outcomes were written on 31 December 2026 before any run, by the session that changed the skills. Fields and rules: README.md",
+ "requests": [
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "SV01",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-journey-map-service-blueprint"
+   ],
+   "not": [
+    "xnm-business-process-model",
+    "xnm-ux-strategy"
+   ],
+   "request": "Our repair hotline drowns in calls and people wait half a day for a visit. How should the whole thing work instead?",
+   "attached": "call reasons of a month, visits, how the desk and the technicians work",
+   "critical": [
+    "parts the calls a failure caused from those people wanted",
+    "says what staff gain and lose"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "SV02",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-business-process-model"
+   ],
+   "not": [
+    "xnm-journey-map-service-blueprint"
+   ],
+   "request": "Draw how a refund goes from the desk to finance and back, with who approves what.",
+   "attached": "interview notes with the clerk",
+   "critical": [
+    "no emotions, no touchpoints"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "SV03",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-accessibility-review"
+   ],
+   "not": [
+    "xnm-component-spec",
+    "xnm-spec-writer"
+   ],
+   "request": "Developers ask what to do for screen readers and keyboard on this page. Can you write it down for them?",
+   "attached": "screen with a member picker, a table and a message with Undo",
+   "critical": [
+    "says where the focus goes when something disappears"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "SV04",
+   "set": "development",
+   "language": "vi",
+   "expect": [
+    "xnm-notification-design"
+   ],
+   "not": [
+    "xnm-abnormal-case-finder"
+   ],
+   "request": "Báo động gửi cho cả ba người mà ai cũng tưởng người kia lo rồi. Sửa sao đây?",
+   "attached": "danh sách thông báo của app chăm người già",
+   "critical": [
+    "one owner at a time and a next person"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "SV05",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-card-sorting"
+   ],
+   "not": [
+    "xnm-tree-testing",
+    "xnm-qualitative-analysis"
+   ],
+   "request": "Forty people sorted our topics. Older ones did it with us, younger ones online. What may we conclude?",
+   "attached": "table of participants, cards and groups",
+   "critical": [
+    "reads each group before the total"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "SV06",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-tree-testing"
+   ],
+   "not": [
+    "xnm-card-sorting"
+   ],
+   "request": "Can people find the refund page in this new menu tree?",
+   "attached": "tree as text",
+   "critical": [
+    "tests the tree, sorts nothing"
+   ]
+  }
+ ]
+}

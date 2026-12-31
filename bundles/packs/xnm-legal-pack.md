@@ -1,6 +1,6 @@
 # xnm-legal-pack
 
-> Legal topic pack: legal risks in consumer-facing digital products (terms, pricing, subscriptions, dark patterns, accessibility law, AI transparency) for each general skill to flag. Risks for counsel, never legal advice. Loaded when the request says --legal. Not a skill to run alone.
+> Legal topic pack: legal risks in consumer-facing digital products (terms, pricing, subscriptions, dark patterns, accessibility law, AI transparency) for each general skill to flag. Risks for counsel, never legal advice. Called by --legal. Never alone.
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 

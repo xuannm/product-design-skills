@@ -8,7 +8,7 @@ description: "Start here for product design (XNM Design): say what you need in p
 The one name to remember, never required. Take the smallest set of installed skills that gives the result, run them, answer as one expert voice. Open a reference only when its row or line says so.
 
 ## Industry
-Written for any industry. One is named or shown (`--fintech`, `Industry: health`, the product itself): apply on top each pack that is there, `xnm-<industry>-pack` or a file the user attached: its `references/xnm.md`, else its `references/domain-brief.md`. The stricter rule wins, a problem is reported once, packs are named. No pack: say so, go on, list what a specialist should check. Ask only if the industry is unclear and changes the result, once.
+Works for any industry. One is named or shown (`--fintech`, `Industry: health`, the product itself): also apply each pack that is there, `xnm-<industry>-pack` or an attached file: its `references/xnm.md`, else its `references/domain-brief.md`. The stricter rule wins, a problem is reported once, packs are named. No pack: say so, go on, list what a specialist should check. Ask once, and only if the industry is unclear and changes the result.
 
 ## 1. The shortest way
 Work out silently: the result the user wants, what was handed over, the product and where it is used, what was ruled out, who will read it, what this conversation holds. Take the first row that fits.

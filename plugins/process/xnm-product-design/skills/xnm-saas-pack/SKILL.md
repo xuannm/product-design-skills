@@ -1,6 +1,6 @@
 ---
 name: xnm-saas-pack
-description: "SaaS / B2B industry pack: what business software (tenancy, roles, administration, billing, integrations) adds to each general skill. Loaded on top of a general skill when the request says --saas or --b2b. Not a skill to run alone."
+description: "SaaS / B2B industry pack: what business software (tenancy, roles, administration, billing, integrations) adds to each general skill. Goes on top of a general skill, called by --saas or --b2b. Never alone."
 user-invocable: false
 ---
 

@@ -13,7 +13,7 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 - `xnm-prototype-device-packaging`: Put an HTML prototype on the phones and tablets of a user test: choose between a link, an installed web app and a wrapped …. Not: `xnm-figma-to-prototype`, `xnm-native-prototype`
 - `xnm-prototype-plan`: Decide what to prototype, at which fidelity and with which tool, in order to answer a specific question at the lowest cost; then specify …. Not: `xnm-figma-to-prototype`, `xnm-usability-test-plan`, `xnm-spec-writer`
 - `xnm-prototype-test-readiness`: Check a prototype before a user test: every task completable, wrong turns recoverable, content realistic, reset and logging working, nothing private exposed, with a …. Not: `xnm-browser-check`, `xnm-usability-test-plan`, `xnm-heuristic-evaluation`
-- `xnm-technical-input-to-design`: Design within what the product can really do: read engineering documents into flows, states and questions for engineering; keep the project's technology, devices, limits …. Not: `xnm-requirements-analysis`, `xnm-spec-writer`, `xnm-design-decision-record`
+- `xnm-technical-input-to-design`: Design within what the product can really do: read engineering documents into flows, states and questions for engineering; keep the project's technology and limits …. Not: `xnm-requirements-analysis`, `xnm-spec-writer`, `xnm-design-decision-record`
 - `xnm-workshop-plan`: Plan a design workshop. Not: `xnm-ideation`, `xnm-design-critique-session`
 
 ---

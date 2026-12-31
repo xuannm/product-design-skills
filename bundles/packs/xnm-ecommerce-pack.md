@@ -1,6 +1,6 @@
 # xnm-ecommerce-pack
 
-> E-commerce industry pack: what online shops, marketplaces and subscriptions add to each general skill. Loaded on top of a general skill when the request says --ecommerce. Not a skill to run alone.
+> E-commerce industry pack: what online shops, marketplaces and subscriptions add to each general skill. Goes on top of a general skill, called by --ecommerce. Never alone.
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 

@@ -11,14 +11,14 @@
 Use when the team must decide how to group and label content or features and does not know how users think about them.
 
 ## Industry
-Written for any industry. One is named or shown (`--fintech`, `Industry: health`, the product itself): apply on top each pack that is there, `xnm-<industry>-pack` or a file the user attached: its `references/xnm-card-sorting.md`, else its `references/domain-brief.md`. The stricter rule wins, a problem is reported once, packs are named. No pack: say so, go on, list what a specialist should check. Ask only if the industry is unclear and changes the result, once.
+Works for any industry. One is named or shown (`--fintech`, `Industry: health`, the product itself): also apply each pack that is there, `xnm-<industry>-pack` or an attached file: its `references/xnm-card-sorting.md`, else its `references/domain-brief.md`. The stricter rule wins, a problem is reported once, packs are named. No pack: say so, go on, list what a specialist should check. Ask once, and only if the industry is unclear and changes the result.
 
 ## The answer
-- **Conclusion first**, then evidence, what is to be decided and by whom, next step; in the user's language and form. Who decides gets verdict, risk and choice; who designs what, where and why; who builds values, states and criteria. The reader changes order, length and words, never a finding or its level.
-- **The user picks the depth,** in any words. Nothing said and the job is a screen, a flow, a document or more: before the work one question with one answer to click (`AskUserQuestion`; no such tool: A, B, C), then wait. Quick: the few points that matter. Standard: all main ones, serious ones checked again. Deep: every case, state and source. Say what each leaves out and mark the one you advise: deep where an error can harm people, rights, privacy, money or data, for many linked screens, roles or markets, before a release or handover; else standard. How: `depth.md` of `xnm`. No question for one element (quick), a depth already chosen or handed over, "you choose", or nobody there to answer: take what you would advise. A risk is looked at closely at every depth.
-- **No longer than needed,** and nothing nobody asked for. The template is for a report that is asked for or shared, without empty parts or the work done.
-- **Always in:** evidence, a risk to safety, privacy or money, a contradiction, what could not be judged. Nothing wrong: say so plainly; an optional check holds up no yes.
-- Close with one next step, one line the user can send back, without a skill name; none for a bare result.
+- **Conclusion first**, then evidence, what to decide and who decides, next step; in the user's language and form. A decider gets verdict, risk, choice; a designer what, where, why; a builder values, states, criteria. Findings and levels are the same for every reader.
+- **The user picks the depth,** in any words. None named and the job is a screen, a flow, a document or more: first one question to click (`AskUserQuestion`, else A, B, C), then wait. Quick: the few points that matter. Standard: all main ones, serious ones checked again. Deep: every case, state, source. Say what each leaves out and advise one: deep where an error harms people, rights, privacy, money or data, for many linked screens, roles or markets, before a release or handover; else standard. How: `depth.md` of `xnm`. Take your own advice without asking for one element (quick), at "you choose", or with nobody there; a depth handed over holds. Risks get a close look at every depth.
+- **Short:** say each thing once, and nothing nobody asked for. The template is for a report asked for or shared, without empty parts or the work done.
+- **Always in:** evidence, risks to safety, privacy or money, contradictions, what could not be judged. Nothing wrong: say so; an optional check holds up no yes.
+- Close with one next step to send back, no skill name; none for a bare result.
 
 ## The result as a page
 **A result that is more than a short answer is handed over as an HTML report, unasked,** kind `study`; the reply holds its conclusion in three to five lines. **The order is fixed: overview (the answer, key figures, a picture), figures as charts, problems in short, and only then the detail**, what next, and the full list in an appendix. Never a row of findings first. A template below says what belongs in, not in which order. Before the first line read `report.md` in the references of `xnm-presentation-website`; build with its `report_site.py` (`start`, `check` without a fault, `build`), and look at it once. In the reply only: a question, one element, a quick look, or the user wants it so. A form the user names (Word, slides, Figma) is kept, in the same order. Texts checked string by string, trackers and forms stay a workbook, designs stay in the design file.
@@ -39,6 +39,10 @@ Written for any industry. One is named or shown (`--fintech`, `Industry: health`
 3. **Participants.** Plan for about 15 per user group to see how people think, 30 to 50 when figures of agreement are to be compared or generalised; these are planning defaults, not guarantees. Judge stability from the data: report agreement per group of cards, list the cards people split on, and recruit more only where the groupings still change as participants are added. Run moderated sessions with a few of them to hear the reasoning.
 4. **Run.** Ask participants to group what belongs together and to name each group; ask them to think aloud in moderated sessions; allow an "unsure" pile.
 5. **Analyse.** Which cards are grouped together most often (similarity matrix, dendrogram), which cards split opinion, the names participants gave and how often, cards that many could not place.
+   - **Look at each participant group first,** then at the total: a card that one group puts here and the other there is no 60 % agreement. Groups that also differed in method or recruiting: the cause stays open.
+   - **Agreement** is the share who put two cards together, averaged over the pairs of a group. Names that mean the same are merged openly, with the original counts.
+   - **How firm:** draw the participants again many times by script and report which cards keep their company; those that move are open, whatever the average.
+   - Everybody made the same number of groups, or nobody left a card out: ask whether the tool or the instruction forced it.
 6. **Conclude** with candidate groupings and labels, the items that need a second home or cross-links, and what to verify with `xnm-tree-testing`.
 
 ## Rules
@@ -48,6 +52,7 @@ Written for any industry. One is named or shown (`--fintech`, `Industry: health`
 | CS-02 | The analysis reports agreement levels, not one "winning" structure presented as fact |
 | CS-03 | Participant labels are quoted as given |
 | CS-04 | A card sort informs the structure; it does not design it. Business rules and content strategy also apply |
+| CS-06 | Participant groups are compared before they are pooled; how firm each grouping is comes from a calculation with its method named (linkage; whether a p value is corrected), not from the look of the diagram |
 | CS-05 | Results from fewer than 15 participants per group are labelled as indicative |
 
 ## Weak and strong

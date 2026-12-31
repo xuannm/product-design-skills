@@ -1,6 +1,6 @@
 ---
 name: xnm-ecommerce-pack
-description: "E-commerce industry pack: what online shops, marketplaces and subscriptions add to each general skill. Loaded on top of a general skill when the request says --ecommerce. Not a skill to run alone."
+description: "E-commerce industry pack: what online shops, marketplaces and subscriptions add to each general skill. Goes on top of a general skill, called by --ecommerce. Never alone."
 user-invocable: false
 ---
 

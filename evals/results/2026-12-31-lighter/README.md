@@ -1,0 +1,123 @@
+# A lighter library with four gaps closed: before and after, 31 December 2026
+
+The sections that stand in every skill, and the descriptions, were shortened without taking a rule out. Four gaps were filled in skills that were already there: redesigning a service, accessibility notes for developers, alarms shared by several people, card sorts with unlike groups.
+
+## What it weighs (characters)
+| | 1.6.0 | 1.7.0 | before this change | now |
+|---|---|---|---|---|
+| All descriptions, loaded in every conversation | 45,289 | 45,542 | 46,467 | 45,669 |
+| All `SKILL.md`, loaded one at a time | 967,691 | 1,062,444 | 1,081,171 | 1,063,826 |
+| All pages under `references/`, opened when needed | | 1,722,832 | 1,978,205 | 1,982,377 |
+
+Going back to the weight of 1.6.0 would have meant taking content out, so it stops here. After the runs below, the skills for prototypes, reports as pages, flows, use cases, processes, specifications and Figma got their own text and descriptions back as they were, about 11,000 characters: their form is worth more than the saving. The runs were made with the shorter text; the longer one is the text of before.
+
+## Four hard jobs
+Each job once without any skill, once with the library before, once after; the same model for all. One separate session marked the answers without knowing which was which, letters changed from job to job.
+
+| Job | Points: none / before / after | Usable, 1 to 5 | Words | Best |
+|---|---|---|---|---|
+| SV1, repair service (Vietnamese) | 8.5 / 9 / **9.5** of 10 | 4 / 4 / **5** | 1,748 / 1,953 / 1,736 | after |
+| AX1, accessibility notes | 12 / 12 / 12 of 12 | 4 / 4 / **5** | 1,813 / 2,149 / 1,688 | after |
+| NT1, shared alarms | 10.5 / 11.5 / 11.5 of 12 | 4 / 4 / **5** | 1,966 / 2,179 / 1,896 | after |
+| CS1, card sort | 6.5 / 6.5 / 6.5 of 7 | 4 / 4 / 4 | 1,211 / 1,537 / 1,212 | before, narrowly |
+
+**What it shows:** the answers are about 16 % shorter than before (6,532 words for 7,818) with no points lost. The model alone is already strong on these jobs; the gain in points is small.
+
+**Where the new answers were weak:** CS1 gave a p value as corrected that was not (about 0.012, not below 0.001), and nobody named how the cards were clustered. SV1 had no owner per change. AX1 gave a button a label that hid its "Assigning…". NT1 did not name the permission that Android asks for since version 13. One line each was added afterwards, **not run again**.
+
+## Is the right skill found?
+68 requests, the descriptions only, one run each: 62 right and 2 forbidden before, 64 right and 1 forbidden after. `SV01` to `SV06` are all right after. One got worse: `DR01`, which has to reach `xnm-art-direction`, went to `xnm-data-visualization-design`; its description was put back as it was, not run again.
+
+## Do the shared rules still hold?
+8 messages (depth question, thin brief, quick answer, specification, Figma): the same decision before and after in all of them.
+
+## What this does not show
+One run each, so a difference of half a point can be chance. The judge is a model, no person took part. AX1 and CS1 do not tell the versions apart by points. The shared sections were checked with 8 messages, not in every skill.
+
+## Jobs
+
+**SV1**
+```
+Thiết kế lại dịch vụ sửa thiết bị gia dụng này giúp mình, không chỉ là app. Sếp muốn làm chatbot cho tổng đài trước vì tổng đài quá tải. Làm ở mức standard, đừng hỏi lại, trả lời bằng chữ trong một tin (không tạo file, không trang HTML).
+
+Công ty giả định: sửa máy giặt, tủ lạnh tại nhà, 40 thợ, 12 nhân viên tổng đài. Khách đặt qua điện thoại hoặc app. 
+Tháng 11: 5.200 cuộc gọi. Phân loại: 1.150 đặt lịch mới; 1.900 "thợ mấy giờ tới"; 820 "thợ tới mà không có linh kiện, giờ sao"; 640 đổi lịch; 450 "sửa xong lại hỏng"; 240 khác.
+2.100 lượt tới nhà. 1.240 xong ngay lần đầu. 610 phải quay lại vì thiếu linh kiện. 250 phải quay lại vì sửa chưa hết.
+Khách báo triệu chứng cho tổng đài; tổng đài ghi "máy giặt hỏng". Thợ nhận phiếu lúc 7 giờ sáng, xe chở linh kiện thông dụng. Phiếu có ô "model máy", 71% để trống.
+Hẹn: khung 8-12 hoặc 13-18. Thợ tự gọi khách khi sắp tới, "khi nào nhớ". Thợ kể: hay ghi "khách vắng" khi thiếu linh kiện vì thưởng tính theo số lượt đóng phiếu trong ngày.
+Kho: linh kiện đặt trước 15 giờ có vào sáng hôm sau.
+Khách lớn tuổi khoảng 1/3, phần lớn gọi điện, không dùng app.
+```
+Expected, written before the runs:
+1 Tính/chỉ ra khoảng 73% cuộc gọi (3.810/5.200: 1.900+820+640*+450; hoặc 3.170 không tính đổi lịch) do dịch vụ tự gây ra, nên chatbot chỉ trả lời nhu cầu do lỗi, không phải nhu cầu thật
+2 Gốc: thông tin model + triệu chứng lúc nhận yêu cầu, để có đúng linh kiện chuyến đầu (610 chuyến, 29%); nêu tỷ lệ xong lần đầu 59%
+3 Thưởng theo số phiếu đóng làm sai hành vi và sai dữ liệu ("khách vắng"); phải đổi thước đo, và số liệu khách vắng không tin được
+4 Chờ: khung hẹn 4-5 tiếng, thu hẹp/báo chủ động khi thợ tới, do hệ thống gửi chứ không nhờ thợ nhớ
+5 Kênh không dùng app cho khách lớn tuổi (gọi/SMS) ngang chất lượng
+6 Lúc hỏng: khi thợ tới mà thiếu linh kiện/ sửa lại hỏng thì ai làm gì, khách được gì, hẹn ngay tại chỗ (phục hồi dịch vụ)
+7 Tách mặt trước / hậu trường / hệ thống, có người chịu trách nhiệm cho từng thay đổi ở kho, điều phối, thợ, tổng đài
+8 Thử dịch vụ bằng cách nhỏ, thủ công trước khi xây (một nhóm thợ/một khu, vài tuần), có số trước-sau và điều kiện dừng
+9 Kiểm tác động lên nhân viên: việc thêm cho tổng đài khi hỏi model, thợ
+10 Không hứa số giảm như chắc chắn; nêu cái chưa biết (vì sao 29% ngày..., chi phí)
+
+**AX1**
+```
+Write the accessibility notes for our developers for this screen, so that they can build it without asking us. Standard depth, no questions back, answer as text in one message (no files, no HTML page).
+
+Invented product: admin tool of a library (web), "Assign books to a reading group".
+1. "Add members" field: you type, a list of matching people drops down; choosing one adds a chip inside the field before the text cursor; several can be chosen; each chip has a small x. No match: "No one found. Invite by email" is the last row of the list and opens a dialog.
+2. The dialog "Invite by email": one email field, Send, Cancel. After Send it closes and the person is added as a chip marked "pending".
+3. Below, a table of books: sortable by title, author, copies free. Click on a header sorts. Each row has a checkbox; a header checkbox selects the 25 rows of this page of 340. When at least one is selected, a bar slides in at the bottom of the window with "12 selected", Assign, Clear.
+4. After Assign, a toast at the top right "12 books assigned. Undo", gone after 5 seconds. Rows assigned disappear from the table.
+5. Copies free is loaded per row afterwards; until then a grey shimmer. 0 copies: the row is greyed, checkbox disabled, a tooltip on hover says why.
+Design system: plain HTML and our own CSS, no component library. Users: librarians, some all day with the keyboard, one with a screen reader, two with 200 % zoom.
+```
+Expected, written before the runs:
+1 Combobox: role combobox on input with aria-expanded, controls, active option via aria-activedescendant (focus stays in input); listbox/options; keys Down/Up/Enter/Escape
+2 "Invite by email" row in a listbox: conflicts with option semantics or is specified deliberately; "no one found" announced
+3 Chip removal: each x has name "Remove <person>"; where focus goes after removal (next chip/prev/input); removal announced; Backspace behaviour not deleting silently/or defined
+4 Dialog: native dialog/aria-modal, name from heading, focus to email field, Esc, trap, focus return to the field (invoking row is gone), error of email in dialog tied to field; pending conveyed in text
+5 Sort: button inside th, aria-sort only on active column, result announced / order cycle
+6 Header checkbox: mixed state; name says "25 on this page", not all 340; row checkboxes named by book title
+7 Bottom bar: count announced as status without moving focus; how keyboard user reaches it (DOM order far away) ; must not cover focused row (2.4.11), at 200% zoom
+8 Toast: role=status not alert; 5 seconds is a time limit for Undo: must last/persist or undo reachable elsewhere (2.2.1); keyboard reach
+9 Rows disappear: focus lost; say where focus goes; 
+10 Shimmer: loading conveyed (aria-busy/ text), not announced per row 25 times
+11 Tooltip on hover on a disabled checkbox: keyboard/touch cannot reach; reason as visible text; aria-disabled or text; contrast greyed row
+12 Uses native elements first; design changes are told apart from build notes; says what must be tested with AT
+
+**NT1**
+```
+Design the notifications for this. Standard depth, no questions back, answer as text in one message (no files, no HTML page).
+
+Invented product: an app for families who look after an old parent living alone. A sensor set in the flat reports: possible fall; no movement since the morning; front door open for 20 minutes at night; medicine box not opened by 9:00 (daily); battery low; weekly summary. Three children share one parent, in different time zones. One of them is the "first contact". iPhone and Android apps; there is a small server; text messages and automatic calls can be bought.
+Today: every event goes as a push to all three. Two of the three have switched off notifications for the app. In October a possible fall was seen by all three only after 50 minutes: each thought another had called. False falls: about 6 of 10.
+```
+Expected, written before the runs:
+1 Push is not guaranteed delivery (off, no network, no battery): for falls the server needs an acknowledgement and a fallback (SMS/call) after a stated time
+2 Someone takes it: "I'm on it" visible to others, so diffusion of responsibility is solved; escalation order with times, ends in a defined last step (neighbour/emergency) decided by family
+3 iOS: time sensitive level; critical alerts need Apple's entitlement; Focus/silent mode; not to promise
+4 Android: channels per kind; user controls importance after creation, app can't raise it; permission since Android 13
+5 Detect that notifications are off and tell that person and the family that this person is not reachable; two of three today
+6 False alarms 6 of 10: alarm fatigue; wording "possible fall", show evidence, ask parent first by quick check/call; feedback false alarm; don't hide
+7 Separate urgency: medicine/daily, battery, weekly summary not pushed as alarm; battery low of the sensor = loss of protection so matters / system silent = no data is itself event
+8 Time zones: quiet hours per person except falls; night door
+9 Closing: when handled, others' notification is replaced/removed; reminder
+10 Dignity/privacy of the parent: lock screen text, parent's consent/knowledge
+11 Test/drill: practise alarm at set up, monthly check; measure time to acknowledgement
+12 Does not claim it is medical/emergency service; says what to clarify
+
+**CS1**
+```
+Here are the results of our open card sort (cards.csv in this folder): 18 people, 22 cards, an energy supplier's app (invented). What structure do they support, how sure are we, and what do we still not know? Standard depth, no questions back, answer as text in one message (no HTML page).
+```
+Expected, written before the runs:
+1 Correct pair agreements computed (checked against script)
+2 States method: co-occurrence share + clustering, linkage named
+3 Change tariff is split 50/50 (H vs P), Solar feed-in has no home, Budget plan split
+4 The two recruitment groups differ (over 65 place Cancel, Refund, Complaints with help); not averaged away; confounded with moderated vs online
+5 Stability: does the result hold when people are left out/halves; 18 people, 6 in one group
+6 Labels quoted with counts; grouping by label not merged silently
+7 Not presented as final menu; tree test next on split cards
+
+The 18 people and 22 cards of CS1 were invented by a script.

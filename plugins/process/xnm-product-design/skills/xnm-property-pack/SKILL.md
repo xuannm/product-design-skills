@@ -1,6 +1,6 @@
 ---
 name: xnm-property-pack
-description: "Property industry pack: what finding, buying, selling and renting a home, and living in a managed building (charges, repairs, visitors, access) add to each general skill. Loaded on top of a general skill when the request says --property. Not for hotels and holiday stays (xnm-travel-pack), nor for controlling devices in a home (xnm-smart-home-pack). Not a skill to run alone."
+description: "Property industry pack: what finding, buying, selling and renting a home, and living in a managed building (charges, repairs, visitors, access) add to each general skill. Goes on top of a general skill, called by --property. Not for hotels and holiday stays (xnm-travel-pack), nor for controlling devices in a home (xnm-smart-home-pack). Never alone."
 user-invocable: false
 ---
 

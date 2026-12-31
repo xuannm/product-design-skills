@@ -1,6 +1,6 @@
 # xnm-health-pack
 
-> Health industry pack: what patient apps, telehealth, records, medication and wellness products add to each general skill. Design checks only, no medical advice. Loaded on top of a general skill when the request says --health. Not a skill to run alone.
+> Health industry pack: what patient apps, telehealth, records, medication and wellness products add to each general skill. Design checks only, no medical advice. Goes on top of a general skill, called by --health. Never alone.
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 

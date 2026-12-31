@@ -1,6 +1,6 @@
 ---
 name: xnm-legal-pack
-description: "Legal topic pack: legal risks in consumer-facing digital products (terms, pricing, subscriptions, dark patterns, accessibility law, AI transparency) for each general skill to flag. Risks for counsel, never legal advice. Loaded when the request says --legal. Not a skill to run alone."
+description: "Legal topic pack: legal risks in consumer-facing digital products (terms, pricing, subscriptions, dark patterns, accessibility law, AI transparency) for each general skill to flag. Risks for counsel, never legal advice. Called by --legal. Never alone."
 user-invocable: false
 ---
 

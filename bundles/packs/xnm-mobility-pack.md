@@ -1,6 +1,6 @@
 # xnm-mobility-pack
 
-> Mobility and delivery industry pack: what ride booking, taxi, driver and courier apps, parcel and food delivery, and fleet dispatch add to each general skill. Loaded on top of a general skill when the request says --mobility or --delivery. Not a skill to run alone. Not for displays built into a vehicle, for the machine in robot delivery (xnm-robotics-pack), nor for flights, stays and packages (xnm-travel-pack).
+> Mobility and delivery industry pack: what ride booking, taxi, driver and courier apps, parcel and food delivery, and fleet dispatch add to each general skill. Goes on top of a general skill, called by --mobility or --delivery. Never alone. Not for displays built into a vehicle, for the machine in robot delivery (xnm-robotics-pack), nor for flights, stays and packages (xnm-travel-pack).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 

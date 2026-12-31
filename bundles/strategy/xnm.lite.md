@@ -11,7 +11,7 @@
 The one name to remember, never required. Take the smallest set of installed skills that gives the result, run them, answer as one expert voice. Open a reference only when its row or line says so.
 
 ## Industry
-Written for any industry. One is named or shown (`--fintech`, `Industry: health`, the product itself): apply on top each pack that is there, `xnm-<industry>-pack` or a file the user attached: its `references/xnm.md`, else its `references/domain-brief.md`. The stricter rule wins, a problem is reported once, packs are named. No pack: say so, go on, list what a specialist should check. Ask only if the industry is unclear and changes the result, once.
+Works for any industry. One is named or shown (`--fintech`, `Industry: health`, the product itself): also apply each pack that is there, `xnm-<industry>-pack` or an attached file: its `references/xnm.md`, else its `references/domain-brief.md`. The stricter rule wins, a problem is reported once, packs are named. No pack: say so, go on, list what a specialist should check. Ask once, and only if the industry is unclear and changes the result.
 
 ## 1. The shortest way
 Work out silently: the result the user wants, what was handed over, the product and where it is used, what was ruled out, who will read it, what this conversation holds. Take the first row that fits.
@@ -719,7 +719,7 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 - `xnm-prototype-device-packaging`: Put an HTML prototype on the phones and tablets of a user test: choose between a link, an installed web app and a wrapped …. Not: `xnm-figma-to-prototype`, `xnm-native-prototype`
 - `xnm-prototype-plan`: Decide what to prototype, at which fidelity and with which tool, in order to answer a specific question at the lowest cost; then specify …. Not: `xnm-figma-to-prototype`, `xnm-usability-test-plan`, `xnm-spec-writer`
 - `xnm-prototype-test-readiness`: Check a prototype before a user test: every task completable, wrong turns recoverable, content realistic, reset and logging working, nothing private exposed, with a …. Not: `xnm-browser-check`, `xnm-usability-test-plan`, `xnm-heuristic-evaluation`
-- `xnm-technical-input-to-design`: Design within what the product can really do: read engineering documents into flows, states and questions for engineering; keep the project's technology, devices, limits …. Not: `xnm-requirements-analysis`, `xnm-spec-writer`, `xnm-design-decision-record`
+- `xnm-technical-input-to-design`: Design within what the product can really do: read engineering documents into flows, states and questions for engineering; keep the project's technology and limits …. Not: `xnm-requirements-analysis`, `xnm-spec-writer`, `xnm-design-decision-record`
 - `xnm-workshop-plan`: Plan a design workshop. Not: `xnm-ideation`, `xnm-design-critique-session`
 
 ---
@@ -771,15 +771,15 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 - `xnm-behavior-analytics-review`: Read the data of a live product and turn it into findings, causes to check and improvements worth making: activation, retention, cohorts, engagement, churn …. Not: `xnm-ux-metrics-heart`, `xnm-ux-statistics`, `xnm-ab-test-plan`
 - `xnm-card-sorting`: Plan and analyse a card sort, where users group items into categories. Not: `xnm-tree-testing`, `xnm-information-architecture`
 - `xnm-cognitive-walkthrough-goms`: Expert inspection of one task, step by step, with no users. Not: `xnm-heuristic-evaluation`, `xnm-usability-test-plan`
-- `xnm-design-benchmark-research`: Benchmark how other products solve a feature, screen or flow: real screenshots side by side with notes, strengths, weaknesses and trade-offs, where our design …. Not: `xnm-review-orchestrator`, `xnm-competitor-benchmark`, `xnm-user-interviews`, `xnm-usability-test-plan`
+- `xnm-design-benchmark-research`: Benchmark how other products solve a feature, screen or flow: real screenshots side by side with notes, strengths, weaknesses, where ours is behind or …. Not: `xnm-review-orchestrator`, `xnm-competitor-benchmark`, `xnm-user-interviews`, `xnm-usability-test-plan`
 - `xnm-diary-study`: Plan and analyse a diary study. Not: `xnm-user-interviews`, `xnm-usability-test-plan`
 - `xnm-findings-presentation`: Turn research or review results into a presentation or report that leads to a decision. Not: `xnm-qualitative-analysis`, `xnm-ux-statistics`, `xnm-presentation-website`, `xnm-review-publisher`
-- `xnm-journey-map-service-blueprint`: Build a customer journey map and a service blueprint on top of it. Not: `xnm-persona-jtbd`, `xnm-business-process-model`
+- `xnm-journey-map-service-blueprint`: Build a customer journey map and a service blueprint on top of it, and redesign the service behind them. Not: `xnm-persona-jtbd`, `xnm-business-process-model`
 - `xnm-persona-jtbd`: Build personas and Jobs-to-be-Done from user data, including switch interviews and the opportunity score, and review a design from one user's point of view. Not: `xnm-journey-map-service-blueprint`, `xnm-user-interviews`
-- `xnm-qualitative-analysis`: Turn raw qualitative data into themes and findings that lead back to the evidence. Not: `xnm-user-interviews`, `xnm-diary-study`, `xnm-ux-statistics`, `xnm-research-synthesis`, `xnm-research-review`, `xnm-findings-presentation`
-- `xnm-research-repository`: Keep what a project has learned in its own Excel, CSV or JSON files and use it again: evidence, insights, studies, code book, decisions …. Not: `xnm-qualitative-analysis`, `xnm-research-synthesis`, `xnm-research-review`, `xnm-requirements-analysis`
+- `xnm-qualitative-analysis`: Turn raw qualitative data into themes and findings with their evidence. Not: `xnm-user-interviews`, `xnm-diary-study`, `xnm-ux-statistics`, `xnm-research-synthesis`, `xnm-research-review`, `xnm-findings-presentation`
+- `xnm-research-repository`: Keep what a project has learned in its own Excel, CSV or JSON files and use it again: evidence, insights, decisions, predictions and the …. Not: `xnm-qualitative-analysis`, `xnm-research-synthesis`, `xnm-research-review`, `xnm-requirements-analysis`
 - `xnm-research-review`: Check whether research conclusions hold and are enough to decide on: insights, findings, a report or your own reading, against the evidence. Not: `xnm-qualitative-analysis`, `xnm-research-synthesis`, `xnm-discovery-plan`, `xnm-ux-statistics`, `xnm-review-orchestrator`
-- `xnm-research-synthesis`: Bring together what several studies or kinds of data say about one question: interviews with surveys, tests with analytics, feedback with tickets, old studies …. Not: `xnm-qualitative-analysis`, `xnm-behavior-analytics-review`, `xnm-ux-statistics`, `xnm-research-review`, `xnm-research-repository`, `xnm-findings-presentation`
+- `xnm-research-synthesis`: Bring together what several studies or kinds of data say about one question: interviews with surveys, tests with analytics, old studies with new ones. Not: `xnm-qualitative-analysis`, `xnm-behavior-analytics-review`, `xnm-ux-statistics`, `xnm-research-review`, `xnm-research-repository`, `xnm-findings-presentation`
 - `xnm-survey-design`: Design or review a survey for product research. Not: `xnm-user-interviews`, `xnm-usability-test-plan`
 - `xnm-tree-testing`: Plan and analyse a tree test, where users look for items in a text-only category structure. Not: `xnm-card-sorting`, `xnm-information-architecture`, `xnm-usability-test-plan`
 - `xnm-usability-test-plan`: Plan and analyse a usability test with real participants, qualitative, quantitative or both, or a first-click test. Not: `xnm-user-interviews`, `xnm-ab-test-plan`, `xnm-tree-testing`, `xnm-cognitive-walkthrough-goms`, `xnm-heuristic-evaluation`, `xnm-prototype-test-readiness`
@@ -795,11 +795,11 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 
 Generated from the descriptions of the skills by `tools/sync_skills.py`. It lists what the library holds, not what is installed. "Not" names the neighbours that a request may belong to instead.
 
-- `xnm-accessibility-review`: Accessibility review of an app or web design, or of a live page, against WCAG 2.2 level A and AA. Not: `xnm-mobile-app-audit`, `xnm-web-audit`, `xnm-browser-check`
+- `xnm-accessibility-review`: Accessibility review of an app or web design, or of a live page, against WCAG 2.2 level A and AA; also accessibility notes for …. Not: `xnm-mobile-app-audit`, `xnm-web-audit`, `xnm-browser-check`
 - `xnm-ai-experience-review`: Design or review the experience of an AI feature: assistant, generated content, an agent that acts, automatic work that people approve or take over. Not: `xnm-interaction-flow-design`, `xnm-writing-review`
 - `xnm-browser-check`: Open a prototype or web page in a real browser: pictures at several sizes, a click through its flows, and measured cut text, overlaps …. Not: `xnm-visual-design-review`, `xnm-accessibility-review`, `xnm-ui-pixel-qa`, `xnm-prototype-test-readiness`, `xnm-figma-to-prototype`, `xnm-design-build-parity`
 - `xnm-conversion-review`: Review a landing page, sign-up, pricing page or checkout for what keeps visitors from completing its action; every fix is a hypothesis to test. Not: `xnm-persuasive-design-review`, `xnm-ab-test-plan`
-- `xnm-design-build-parity`: Compare the real build with the approved design: differences marked on the picture, defect list or workbook, retest of a new build, states nobody …. Not: `xnm-usability-test-plan`, `xnm-ui-pixel-qa`, `xnm-design-system-lint`, `xnm-design-change-log`
+- `xnm-design-build-parity`: Compare the real build with the approved design: differences marked on the picture, defect list, retest of a new build, recommendation for UI acceptance. Not: `xnm-usability-test-plan`, `xnm-ui-pixel-qa`, `xnm-design-system-lint`, `xnm-design-change-log`
 - `xnm-design-critique-session`: Facilitate a design critique, as a meeting or in writing without one. Not: `xnm-heuristic-evaluation`, `xnm-visual-design-review`, `xnm-workshop-plan`
 - `xnm-design-system-lint`: Check a Figma file against its design system. Not: `xnm-figma-production`, `xnm-ui-pixel-qa`, `xnm-visual-design-review`, `xnm-design-build-parity`, `xnm-design-tokens`
 - `xnm-email-review`: Review product and marketing emails as part of the experience. Not: `xnm-writing-review`
@@ -808,7 +808,7 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 - `xnm-mobile-app-audit`: Checklist audit of an iOS or Android app design. Not: `xnm-web-audit`, `xnm-heuristic-evaluation`, `xnm-accessibility-review`
 - `xnm-navigation-review`: Review the navigation of an app or site. Not: `xnm-information-architecture`, `xnm-tree-testing`, `xnm-search-ux-review`
 - `xnm-persuasive-design-review`: Review how a design uses psychology to influence decisions, and flag deceptive patterns with a fair alternative. Not: `xnm-conversion-review`
-- `xnm-review-orchestrator`: Route and run a design review: choose the review skills that fit, run them, merge the findings into one report, find what causes them …. Not: `xnm`, `xnm-research-review`, `xnm-review-publisher`
+- `xnm-review-orchestrator`: Route and run a design review: choose the review skills that fit, run them, merge the findings into one report with causes and improvements …. Not: `xnm`, `xnm-research-review`, `xnm-review-publisher`
 - `xnm-review-publisher`: Send approved review findings to where the team works: Figma annotations, an Excel tracker, tickets, a summary. Not: `xnm-findings-presentation`, `xnm-design-release-notes`
 - `xnm-rtl-ltr-bidi-review`: Check right-to-left and bidirectional behaviour in designs. Not: `xnm-visual-qa`, `xnm-translation-check`
 - `xnm-search-ux-review`: Design or review the search of an app or site: field, suggestions, Enter and Escape, scope, filters, names without accents, codes, results, nothing found …. Not: `xnm-information-architecture`, `xnm-data-visualization-design`, `xnm-navigation-review`
@@ -826,10 +826,10 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 
 Generated from the descriptions of the skills by `tools/sync_skills.py`. It lists what the library holds, not what is installed. "Not" names the neighbours that a request may belong to instead.
 
-- `xnm-abnormal-case-finder`: Find what a design forgot: states, screens, edge, error and abnormal cases, small practical details of daily use, and how far one failure spreads …. Not: `xnm-use-case-writer`, `xnm-spec-writer`, `xnm-interaction-flow-design`, `xnm-states-and-feedback-design`
+- `xnm-abnormal-case-finder`: Find what a design forgot: states, screens, edge, error and abnormal cases, details of daily use, and how far one failure spreads, from a …. Not: `xnm-use-case-writer`, `xnm-spec-writer`, `xnm-interaction-flow-design`, `xnm-states-and-feedback-design`
 - `xnm-design-baseline`: Freeze a design in Figma as a named baseline: version name, a saved Figma version, an inventory of every frame, and a baseline record. Not: `xnm-design-change-log`, `xnm-design-release-notes`
 - `xnm-design-change-log`: List what changed in a Figma design between two baselines and record, for each change, what, where, why, who asked and what it affects. Not: `xnm-design-baseline`, `xnm-design-decision-record`, `xnm-change-detection`, `xnm-design-build-parity`
-- `xnm-design-decision-record`: Record a design decision so that it can be found, understood and reopened: the question, options, evidence, what was chosen and why, who decided …. Not: `xnm-design-change-log`, `xnm-technical-input-to-design`, `xnm-ux-metrics-heart`, `xnm-ab-test-plan`
+- `xnm-design-decision-record`: Record a design decision so that it can be found, understood and reopened: options, evidence, what was chosen and why, who decided, and what …. Not: `xnm-design-change-log`, `xnm-technical-input-to-design`, `xnm-ux-metrics-heart`, `xnm-ab-test-plan`
 - `xnm-design-release-notes`: Turn a baseline and its change log into release notes built in Figma and exportable as PDF, and mark every change on the design …. Not: `xnm-design-baseline`, `xnm-review-publisher`
 - `xnm-spec-traceability`: Build a traceability matrix between specs, Figma UX and Figma UI. Not: `xnm-spec-writer`, `xnm-design-build-parity`
 - `xnm-spec-writer`: Write or complete the spec for an app, web or embedded UI from Figma: screens, requirements with IDs, states, acceptance criteria. Not: `xnm-requirements-analysis`, `xnm-use-case-writer`, `xnm-abnormal-case-finder`, `xnm-spec-traceability`, `xnm-component-spec`, `xnm-technical-input-to-design`
@@ -845,10 +845,10 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 
 - `xnm`: Start here for product design: say what you need in plain words, in any language, or call xnm alone for a short menu; also …
 - `xnm-design-workflows`: Carry a design job from its first input to results people can review, or lead somebody step by step from a feature idea to …. Not: `xnm`, `xnm-design-thinking-plan`
-- `xnm-discovery-plan`: Work out what has to be learned before deciding, and how: problem, assumptions, research questions, the method that fits, whom to ask and what …. Not: `xnm-user-interviews`, `xnm-survey-design`, `xnm-usability-test-plan`, `xnm-research-review`, `xnm-ux-strategy`, `xnm-design-thinking-plan`, `xnm`
+- `xnm-discovery-plan`: Work out what has to be learned before deciding, and how: problem, assumptions, research questions, method, whom to ask and what such a sample …. Not: `xnm-user-interviews`, `xnm-survey-design`, `xnm-usability-test-plan`, `xnm-research-review`, `xnm-ux-strategy`, `xnm-design-thinking-plan`, `xnm`
 - `xnm-prioritization`: Rank a given list of items with an explicit method and criteria. Not: `xnm-review-orchestrator`, `xnm-ux-roadmap`, `xnm-ux-strategy`
 - `xnm-ux-roadmap`: Build or review a UX roadmap. Not: `xnm-prioritization`, `xnm-ux-strategy`
-- `xnm-ux-strategy`: Set or review the direction of a product and its experience: why it exists, which customers first, where the market leaves room, what sets …. Not: `xnm-ux-roadmap`, `xnm-prioritization`, `xnm-design-benchmark-research`, `xnm-discovery-plan`
+- `xnm-ux-strategy`: Set or review the direction of a product and its experience: why it exists, which customers first, what sets it apart, whether the value …. Not: `xnm-ux-roadmap`, `xnm-prioritization`, `xnm-design-benchmark-research`, `xnm-discovery-plan`
 
 ---
 
