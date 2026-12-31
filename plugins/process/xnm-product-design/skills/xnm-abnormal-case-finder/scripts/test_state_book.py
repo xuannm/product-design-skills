@@ -48,6 +48,9 @@ with tempfile.TemporaryDirectory() as t:
     check("sheets", names == ["00-Guide", "01-Screens", "02-Components", "03-UI-States", "04-API-Errors", "05-Edge-Cases", "06-Data-Loading", "07-Recovery", "08-Figma-Coverage", "09-Test-Cases", "10-Summary"], names)
     for f in (a, e):
         z = zipfile.ZipFile(f)
+        held = len(ET.fromstring(z.read("xl/styles.xml")).find("{http://schemas.openxmlformats.org/spreadsheetml/2006/main}cellXfs"))
+        used = {int(n) for x in z.namelist() if x.startswith("xl/worksheets/sheet") for n in re.findall(r'<c [^>]*?s="(\d+)"', z.read(x).decode())}
+        check("every style in use is in the file", max(used) < held, (max(used), held))
         check("no macro, no link to another file", not [x for x in z.namelist() if "vba" in x.lower() or "externalLink" in x])
         for x in z.namelist():
             ET.fromstring(z.read(x))

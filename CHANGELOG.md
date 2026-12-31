@@ -65,6 +65,8 @@ Versions have three numbers: the last for corrections, the middle when something
 - **Fewer fixed numbers in type:** rules are parted into what must hold and what is only a start; the example scale is two different products instead of one to copy.
 - **Vietnamese titles corrected:** a line height of 1.15 was given as enough; stacked capitals such as U+1EA8 need up to about 1.35 of the size, or the upper mark is cut and the letter reads as another one.
 - **One place for it:** the look before a screen goes out, the visual review, the finish and the art direction point to these pages.
+- **The workbook for states and edge cases** (`Design-State-Coverage.xlsx`) named cell styles that are not in the file, so a program could refuse to open it. Corrected, and a test looks for it. The content is unchanged; make a new copy if yours does not open.
+- **Scripts say what is wrong:** the checks that ended in a Python error for a file that is missing or cannot be read now say so in one line and end with code 2; `--help` prints how to use them.
 
 ## 1.7.0 (2026-12-31)
 

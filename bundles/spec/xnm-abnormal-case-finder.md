@@ -1513,6 +1513,7 @@ if __name__ == "__main__":
 Works with a workbook or CSV of your own. Nothing that was not looked at counts as designed. Exit code: 0 nothing open, 1 something is open, 2 wrong call or unreadable file.
 """
 import argparse, collections, html, io, json, pathlib, re, sys, zipfile
+import xml.etree.ElementTree as ET
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import tech_book as tb
@@ -1648,6 +1649,10 @@ def summary_sheet(rows, screens):
     return out
 
 
+# Own styles, set behind those of the template. In this order: number, share, verdict, a note that may run over, heading of a number
+OWN = b'<xf applyAlignment="1"><alignment vertical="top"/></xf><xf numFmtId="9" applyNumberFormat="1" applyAlignment="1"><alignment vertical="top"/></xf><xf fontId="2" applyFont="1"/><xf fontId="3" applyFont="1" applyAlignment="1"><alignment vertical="top"/></xf><xf fontId="1" fillId="2" applyFont="1" applyFill="1" applyAlignment="1"><alignment horizontal="right" vertical="center" wrapText="1"/></xf>'
+
+
 def write(path, example=False):
     path = pathlib.Path(path)
     held = {s["kind"]: [dict(zip([c["name"] for c in s["columns"]], x)) for x in s["example"]] if example else [] for s in tb.DEF["sheets"]}
@@ -1658,25 +1663,28 @@ def write(path, example=False):
     tb.template(path, example, [{"name": "10-Summary", "rows": plain, "head": 0, "widths": [40, 14, 14, 14, 14, 16, 18, 14, 50], "styles": {1: 4, 2: 5, **{h: 1 for h in heads}}}])
     number = len(tb.SHEETS) + 2
     z, out = zipfile.ZipFile(io.BytesIO(path.read_bytes())), io.BytesIO()
+    first = len(ET.fromstring(z.read("xl/styles.xml")).find("{http://schemas.openxmlformats.org/spreadsheetml/2006/main}cellXfs"))
+    figure, share, verdict, note, heading = range(first, first + 5)
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as n:
         for i in z.infolist():
             data = z.read(i.filename)
-            if i.filename == "xl/styles.xml":      # 6: number, 7: share, 8: verdict, 9: a note that may run over, 10: heading of a number
-                data = re.sub(rb'<cellXfs count="6">(.*?)</cellXfs>', rb'<cellXfs count="11">\1<xf applyAlignment="1"><alignment vertical="top"/></xf><xf numFmtId="9" applyNumberFormat="1" applyAlignment="1"><alignment vertical="top"/></xf><xf fontId="2" applyFont="1"/><xf fontId="3" applyFont="1" applyAlignment="1"><alignment vertical="top"/></xf><xf fontId="1" fillId="2" applyFont="1" applyFill="1" applyAlignment="1"><alignment horizontal="right" vertical="center" wrapText="1"/></xf></cellXfs>', data)
+            if i.filename == "xl/styles.xml":
+                data, k = re.subn(rb'<cellXfs count="\d+">(.*?)</cellXfs>', lambda m: b'<cellXfs count="%d">%s%s</cellXfs>' % (first + 5, m.group(1), OWN), data)
+                assert k == 1, "styles"
             if i.filename == "xl/worksheets/sheet%d.xml" % number:
                 text = data.decode("utf-8")
                 for r, row in enumerate(cells, 1):
                     for c, x in enumerate(row, 1):
                         if isinstance(x, tuple):
                             ref = book.col_letters(c) + str(r)
-                            style = 8 if r == 4 else 7 if (row[0] in ("Looked at", "Designed") and c == 2) or c == 8 else 6
+                            style = verdict if r == 4 else share if (row[0] in ("Looked at", "Designed") and c == 2) or c == 8 else figure
                             value = x[1]
                             new = '<c r="%s" s="%d"%s><f>%s</f><v>%s</v></c>' % (ref, style, ' t="str"' if isinstance(value, str) else "", book.esc(x[0]).replace("&quot;", '"'), book.esc(value) if isinstance(value, str) else repr(value))
                             text, k = re.subn(r'<c r="%s" [^>]*>.*?</c>' % ref, lambda m: new, text, count=1)
                             assert k == 1, ref
                 for r, row in enumerate(cells, 1):
                     for c, x in enumerate(row, 1):
-                        new = 10 if r in heads and 1 < c < 9 and x != "How it is counted" else 9 if r not in heads and c == 3 and isinstance(x, str) or r == 2 else 0
+                        new = heading if r in heads and 1 < c < 9 and x != "How it is counted" else note if r not in heads and c == 3 and isinstance(x, str) or r == 2 else 0
                         if new:
                             text = re.sub(r'(<c r="%s%d" s=)"\d+"' % (book.col_letters(c), r), r'\1"%d"' % new, text, count=1)
                 data = text.encode("utf-8")
