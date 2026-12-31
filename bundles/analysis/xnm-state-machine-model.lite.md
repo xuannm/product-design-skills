@@ -49,6 +49,7 @@ Read `references/diagram-style.md` first.
     {"id": "approved", "name": "Approved"},
     {"id": "paid", "name": "Paid", "final": true},
     {"id": "failed", "name": "Failed", "exception": true},
+    {"id": "byhand", "name": "To settle by hand", "exception": true},
     {"id": "refused", "name": "Refused", "final": true, "exception": true}
   ],
   "initial": "requested",
@@ -56,9 +57,11 @@ Read `references/diagram-style.md` first.
     {"from": "requested", "to": "approved", "label": "agent approves [within 30 days]"},
     {"from": "approved", "to": "paid", "label": "payment confirmed"},
     {"from": "requested", "to": "refused", "label": "agent refuses [outside policy]"},
-    {"from": "approved", "to": "failed", "label": "payment rejected"},
+    {"from": "approved", "to": "failed", "label": "payment fails"},
     {"from": "failed", "to": "approved", "label": "agent retries [fewer than 3 attempts]"},
-    {"from": "failed", "to": "refused", "label": "agent gives up"}
+    {"from": "failed", "to": "byhand", "label": "agent gives up"},
+    {"from": "byhand", "to": "paid", "label": "paid another way"},
+    {"from": "requested", "to": "requested", "label": "5 days open / remind", "timeout": true}
   ]
 }
 ```
@@ -68,13 +71,16 @@ Read `references/diagram-style.md` first.
 ```mermaid
 stateDiagram-v2
   direction TB
+  state "To settle by hand" as ByHand
   [*] --> Requested : customer asks for a refund
+  Requested --> Requested : 5 days open / remind
   Requested --> Approved : agent approves [within 30 days]
   Requested --> Refused : agent refuses [outside policy]
   Approved --> Paid : payment confirmed
-  Approved --> Failed : payment rejected
+  Approved --> Failed : payment fails
   Failed --> Approved : agent retries [fewer than 3 attempts]
-  Failed --> Refused : agent gives up
+  Failed --> ByHand : agent gives up
+  ByHand --> Paid : paid another way
   Paid --> [*]
   Refused --> [*]
 ```
@@ -82,11 +88,12 @@ stateDiagram-v2
 - At most about 10 states. Where a group of states shares the same exits (for example every open state can be cancelled), say so in a note and in the table instead of drawing one arrow per state.
 
 ## Check the machine
-The same JSON file can be checked before anyone reviews the picture: `python scripts/flow_check.py machine.json`. It reports, as errors, a state that cannot be reached, a state with no way out that is not final, a state from which no end can be reached, a failure state with no way back, two transitions for one event that can both apply, and a transition without an event; and, as points to review, guards that must be checked to exclude each other and listed events that a state neither answers nor ignores. After the findings it prints one state-by-event table (states as rows, events as columns, each cell the next state, `ignored` or `?`) and gives the number of `?` cells: those are the cases nobody has decided (STM-06). Last, it lists every transition it took for a timeout because of its wording, so that a wrong reading can be seen and corrected with `"timeout": true`. A check that could not run is printed under "Not checked" with the reason: copy those lines into the report, never count them as passed. Optional fields make it stricter:
+The same JSON file can be checked before anyone reviews the picture: `python scripts/flow_check.py machine.json`. It reports, as errors, a state that cannot be reached, a state with no way out that is not final, a state from which no end can be reached, a failure state with no way back, two transitions for one event that can both apply, and a transition without an event; and, as points to review, guards that must be checked to exclude each other and listed events that a state neither answers nor ignores. After the findings it prints one state-by-event table (states as rows, events as columns, each cell the next state, `ignored`, `not possible` or `?`) and gives the number of `?` cells: those are the cases nobody has decided (STM-06). Final states are not in this table and are named below it: ask each event of them too (a paid refund is cancelled). Last, it lists every transition it took for a timeout because of its wording, so that a wrong reading can be seen and corrected with `"timeout": true`. A check that could not run is printed under "Not checked" with the reason: copy those lines into the report, never count them as passed. Optional fields make it stricter:
 
 | Field | Where | Effect |
 |---|---|---|
 | `"events": ["connection lost"]` | top level | Every state must answer each of these events, or list it in its `"ignores"` |
+| `"ignores": [...]`, `"not_possible": [...]` | a state | Events that change nothing here, and events that cannot happen here: two different answers, both decided |
 | `"waits": true` | a state | The state waits for a person, so it needs a transition to another state for a timeout or no response |
 | `"timeout": true` | a transition | Marks the transition as the timeout. This is the reliable way. Without it the label is read: words such as "times out" or "does not respond", or "after 10 s" with a unit of time, in the event or the guard; "after 2 taps" is not a timeout |
 | `"feedback": "banner + chime"` | a transition | What tells the user that the state changed |
@@ -111,9 +118,9 @@ The script checks structure only. It cannot know whether a guard is right, wheth
 | | Weak | Strong |
 |---|---|---|
 | State | "Check refund", "Refund screen" | "Requested", "Approved", "Paid" |
-| Transition | An arrow with no label | "payment rejected" from Approved to Failed, action: notify the agent |
+| Transition | An arrow with no label | "payment fails" from Approved to Failed, action: notify the agent |
 | Guards | Two arrows "agent decides" from Requested | "agent approves [within 30 days]" and "agent refuses [outside policy]"; what if the agent approves outside 30 days is listed as not decided |
-| Dead end | "Failed" with no arrow out | "Failed → Approved: agent retries [fewer than 3 attempts]" and "Failed → Refused: agent gives up" |
+| Dead end | "Failed" with no arrow out | "Failed → Approved: agent retries [fewer than 3 attempts]" and "Failed → To settle by hand: agent gives up". Not "Refused": the refund was approved, and the money is still owed |
 | Table | No table | Cell (Paid, customer cancels) = "not decided: can a paid refund be reversed? Owner: finance lead" |
 
 ## Output

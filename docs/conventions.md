@@ -11,13 +11,17 @@ One set of names, IDs, levels and table layouts, so that the output of one skill
 | String | the product's own StringID | `STR-PAY-014` | In the data files of `xnm-ux-writing` the column is `String_ID`, and `Key` identifies one position of a string |
 | Requirement, light spec | `REQ-<FEATURE>-<nnn>` | `REQ-PAY-012` | Written by `xnm-spec-writer` |
 | Requirement, V-model | `StR-`, `SysReq-`, `FR-<FEAT>-<SCREEN>-<nnn>` | `FR-PAY-HOM010-003` | One level per prefix |
-| Any requirement ID | whole match of `\b(?:REQ|FR|SysReq|StR)(?:[-_][A-Z0-9]{1,10})*[-_]\d{1,4}\b`, or the general pattern in `xnm-spec-traceability` when the prefixes are not known | `REQ-001`, `FR-12` | An ID never loses its prefix; references to standards (`ISO-9241-110`) are not requirement IDs |
+| Any requirement ID | whole match of `\b(?:REQ|FR|NFR|SysReq|StR|BRQ)(?:[-_][A-Z0-9]{1,10})*[-_]\d{1,4}\b`, or the general pattern in `xnm-spec-traceability` when the prefixes are not known | `REQ-001`, `FR-12` | An ID never loses its prefix; references to standards (`ISO-9241-110`) are not requirement IDs |
 | Use case | `UC-<FEATURE>-<nn>` | `UC-PAY-03` | |
 | Business requirement | `BRQ-<FEATURE>-<nn>` | `BRQ-RFD-01` | Why the organisation does the work, with its measure |
 | Business rule | `BR-<AREA>-<nn>` | `BR-RFD-03` | Kept in the rule catalogue of `xnm-business-rules-decision-model`. `BR-` always means a rule, never a requirement |
 | Non-functional requirement | `NFR-<FEATURE>-<nnn>` | `NFR-SRCH-001` | |
 | Check of a skill | `<GROUP>-<nn>` | `ACT-01` | A group belongs to one skill only (checked) |
 | Check of a pack | `<TAG>-<GROUP>-<nn>` | `FIN-PAY-01` | Tags: `SAAS`, `FIN`, `ECOM`, `HLTH`, `TRVL`, `MOB`, `PROP`, `SMH`, `ROBO`, `PRV`, `LGL` (checked) |
+| Assumption, constraint | `AS-<nn>`, `CON-<nn>` | `AS-03` | With owner and the date by which it is settled |
+| Change | `CHG-<nnn>` | `CHG-014` | One count for design, requirements and rules |
+| User story | `US-<FEATURE>-<nn>` | `US-RFD-02` | |
+| Acceptance criterion | `AC-<FEATURE>-<nnn>-<n>`; of a use case or story `AC-UC-…-<n>`, `AC-US-…-<n>` | `AC-PAY-012-1` | The number of its requirement, then a count. An NFR has a verification instead |
 | Finding | a running number within one report | `#7` | Becomes `id` when published |
 | Study | `Q`, `I`, `T`, `S`, `P` and a number; `SES-<nn>` | `Q1`, `I3`, `P01` | Research question, interview question, task, screener question, participant, session |
 | Research | `EV-`, `IN-`, `ND-`, `OP-`, `PR-`, `HY-`, `VA-` and a number | `EV-001`, `IN-07` | Evidence, insight, need, opportunity, principle, hypothesis, validation or prediction |
@@ -75,6 +79,15 @@ A skill may add columns of its own between them (for example `WCAG`, `Principle`
 | Finding verification | whether the finding is established | Confirmed, To verify |
 | Finding status | the decision of the team after review | Accepted, Rejected (with reason) |
 | Confidence | how the finding was established | Measured, Inferred |
+| Requirement, use case | how far it is settled | Draft, Verified, Validated by <name, date>, Agreed in v<n> by <name, date>, Deprecated <date, reason> |
+| Priority | what is wanted first | Must, Should, Could, Won't this time. A legal duty is Must and is not ranked |
+| Obligation | the wording in a specification | Mandatory (shall): agreed for this version, whatever its priority; Recommended (should): may be left out. Never called a level |
+| Business rule | whether it holds | proposed, in force, ended; with the dates and which date of a case counts |
+| Not decided | somebody has the right to settle it and has not | with who decides and until when |
+| Not known | a fact nobody here has | with who could know |
+| Not confirmed, Unconfirmed | written down, and those concerned have not said yes | with whom to ask |
+| Assumed | taken as true for now, work rests on it | `AS-<nn>`, owner, date |
+| TBD | a figure still to be set | with what is needed to set it |
 | Open question in a spec | a value the design does not give | `[TO CONFIRM: question]`, or `[TBD – who – by when]` in V-model documents |
 | Pack applied | in every report | the packs named, or "no pack" |
 

@@ -51,7 +51,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 3. **Take targets from a source**: a current measurement, a contract, a standard, a business figure, or a decision by the owner. If nobody has a figure, write the requirement with the target `TBD`, say what would be needed to set it (a baseline measurement, a benchmark, a decision), and list it. A guessed number that looks official is worse than a visible gap.
 4. **Attach each requirement** to what it applies to: the whole solution, a use case, a step or a screen. "Fast" for a search and for a monthly export are different requirements.
 5. **Look for trade-offs** between requirements (stronger sign-in against quicker access; richer pages against load time; longer retention against privacy) and put each in front of the people who decide.
-6. **Give IDs** `NFR-<FEAT>-<nnn>` and a priority. State which are constraints (must be met for release) and which are goals.
+6. **Give IDs** `NFR-<FEAT>-<nnn>` (one given in the analysis is kept), what each serves or which duty it meets, a priority (Must / Should / Could / Won't this time) and a status (Draft / Verified / Validated by / Agreed in v<n> by <name, date> / Deprecated). A time limit inside one behaviour belongs to the functional requirement. State which are constraints (must be met for release) and which are goals.
 
 ## Checks
 | Code | Check | Level |
@@ -70,7 +70,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 | | Weak | Strong |
 |---|---|---|
 | Performance | "Search must be fast." | "NFR-SRCH-001 With 200 concurrent users and 2 million products, 95% of searches show the first results within 1.5 s on a mid-range phone on 4G. Verified by load test. Source: current p95 of 2.8 s (ops dashboard, Dec); target set by the product owner." |
-| Availability | "The system must always be available." | "NFR-ORD-004 Ordering is available 99.9% of each month, 06:00–24:00 local time, outside announced maintenance. Verified by uptime monitoring. Source: support contract §4." |
+| Availability | "The system must always be available." | "NFR-ORD-004 Ordering is available 99.9% of each month, 06:00–24:00 local time, outside maintenance announced 3 days before, at most 4 hours a month; an outage of the payment provider does not count and is reported apart. Verified by uptime monitoring. Source: support contract §4." |
 | No figure | "Pages load in 2 seconds." (nobody measured anything) | "Target TBD. Needed: a baseline from analytics for the five main pages, then a decision by the product owner." |
 | Usability | "Easy to use." | "NFR-RFD-002 8 of 10 first-time customers ask for a refund without help in under 3 minutes. Verified by `xnm-usability-test-plan` (quantitative mode)." |
 | Scope | "Supports all browsers." | "The two latest versions of the four browsers that make up 97% of visits (analytics, last 90 days), listed by name." |
@@ -84,7 +84,7 @@ Sources: … · Packs applied: <list or none>
 | Category | Applies / Does not apply / Not known | Reason or question |
 
 ## Requirements
-| ID | Category | Applies to | Context | Stimulus | Response | Measure and target | Verification | Source | Owner | Priority |
+| ID | Category | Applies to | Context | Stimulus | Response | Measure and target | Verification | Source | Serves (BRQ, StR) or duty | Owner | Priority | Status |
 
 ## Targets still to set
 | ID | What is needed to set it | Who |

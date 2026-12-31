@@ -33,7 +33,7 @@ After saving, deleting or sending, a person sees where it stands as far as that 
 ```
 UC-<FEAT>-<nn>  <Name: verb + object, e.g. "Play a playlist from the phone">
 Channel: App | Web | Device / embedded UI | Voice
-Primary actor: End user (which role) | Admin | Support agent | System
+Primary actor: End user (which role) | Admin | Support agent | Time (a schedule) | Outside system   ← never the system that is described
 Secondary actors: other devices, cloud, third-party services…
 User goal: <one sentence>
 States allowed: <the product, device or account states in which the UC is available>   ← state how behaviour differs
@@ -48,9 +48,9 @@ Exception flows: E1 (at step n) <error/incident> → <system handling> → <fina
 Interruptions: incoming call, system alert, app sent to the background, connection lost midway → behaviour + how to resume
 Postconditions: success / failure
 Non-functional requirements: response time, maximum steps, accessibility
-Links: REQ-… · ScreenID · main StringIDs
-Acceptance criteria: Given / When / Then (at least 1 for the main flow, 1 for each E)
-Priority: Must / Should / Could · Frequency of use: high / medium / low
+Links: REQ-… · NFR-… · BR-… (name the rule, do not copy its number) · ScreenID · main StringIDs
+Acceptance criteria: AC-UC-<FEAT>-<nn>-<n> Given / When / Then (at least 1 for the main flow, 1 for each A and each E)
+Priority: Must / Should / Could / Won't this time · Frequency of use: high / medium / low
 ```
 
 **User stories** for a backlog: `references/user-stories.md`.
@@ -83,7 +83,7 @@ Priority: Must / Should / Could · Frequency of use: high / medium / low
 | UC-08 | Two UCs with conflicting behaviour on the same screen | M |
 
 ## Presentation
-1. **UC catalogue** (Excel / doc): `UC-ID | Name | Channel | Actor | States allowed | Priority | No. of A | No. of E | REQ | ScreenID | Status (Draft/Review/Approved)`. Second sheet: detail of each UC in the template.
+1. **UC catalogue** (Excel / doc): `UC-ID | Name | Channel | Actor | States allowed | Priority | No. of A | No. of E | REQ | ScreenID | Status (Draft / Verified / Validated by / Agreed in v<n> by <name, date> / Deprecated)`. An existing catalogue keeps its own status words; an approval without a name and a date is asked about. Second sheet: detail of each UC in the template.
 2. **UC × state matrix** (the product's own states as columns): each cell is Allowed / Limited / Locked. Lets the team see restrictions at a glance.
 3. **FigJam diagram** (load the Figma diagram guidance first): flowchart for the main flow + A/E branches; sequence diagram when several systems are involved (client ↔ server ↔ third party). One diagram per UC, diagram name = UC-ID.
 4. **Flow boards in Figma** (only when the user agrees to write to the file; load the Figma writing guidance first): an overview of the UCs on one page, then one board for each UC: its screens in step order from left to right, arrows from the control that is used, A/E branches in one row below, trigger and result beside it. Steps that several UCs share are drawn once and linked. Never one long flow for the feature; never edit the original screens. Rules and script: `flow-pages.md` in the references of `xnm-figma-production`; without that skill what stands here is enough.
@@ -102,7 +102,7 @@ Read when a team works with stories and use cases, requirements or a flow exist.
 US-<FEAT>-<nn>  <what somebody can do afterwards>
 As <role in a situation>, I want <what to reach>, so that <what is better then>.
 From: UC-… step/branch · REQ-… · rule BR-…
-Done when: Given … when … then … (the good case, each branch taken in, the refusal)
+Done when: AC-US-<FEAT>-<nn>-<n> Given … when … then … (the good case, each branch taken in, the refusal)
 Not in it: … · Open: …
 ```
 

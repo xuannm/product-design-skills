@@ -56,6 +56,8 @@ Notation does not repair an unclear process: events and rules first. By default 
     {"id": "g", "type": "gateway", "gate": "event", "lane": "Service desk"},
     {"id": "e", "type": "event", "event": "message", "label": "Answer received", "key": "claim number", "lane": "Service desk"},
     {"id": "t", "type": "event", "event": "timer", "label": "Deadline passed", "lane": "Service desk"},
+    {"id": "d", "type": "decision", "label": "Claim accepted?", "lane": "Service desk"},
+    {"id": "q", "type": "action", "label": "Agree with the customer who pays", "exception": true, "lane": "Service desk"},
     {"id": "r", "type": "action", "label": "Repair the device", "lane": "Service desk"},
     {"id": "x", "type": "event", "event": "error", "on": "r", "label": "No spare part", "lane": "Service desk"},
     {"id": "o", "type": "action", "label": "Offer a replacement", "exception": true, "lane": "Service desk"},
@@ -63,11 +65,14 @@ Notation does not repair an unclear process: events and rules first. By default 
   ],
   "edges": [
     {"from": "s", "to": "a"}, {"from": "a", "to": "m"}, {"from": "a", "to": "g"}, {"from": "g", "to": "e"},
-    {"from": "g", "to": "t"}, {"from": "m", "to": "e"}, {"from": "e", "to": "r"}, {"from": "t", "to": "r"},
+    {"from": "g", "to": "t"}, {"from": "m", "to": "e"}, {"from": "e", "to": "d"}, {"from": "t", "to": "q"},
+    {"from": "d", "to": "r", "label": "Yes"}, {"from": "d", "to": "q", "label": "No"}, {"from": "q", "to": "n"},
     {"from": "r", "to": "n"}, {"from": "x", "to": "o"}, {"from": "o", "to": "n"}
   ]
 }
 ```
+An answer is not yet a yes, and a passed deadline is none either: so neither leads straight to the repair here. If a rule says what silence means, name it at the line.
+
 - `event`: `message`, `timer`, `error`, `signal`, `escalation`, `condition`, `compensation`, `none`; `"send": true` for one we send. A `start` or `end` takes the same, an end also `terminate`.
 - `"on": "<step>"` sets an event on the edge of a step, with one line out; `"goes_on": true` when the step goes on.
 - `gate`: `event`, `parallel`, `inclusive`. One way out of several stays a `decision`.

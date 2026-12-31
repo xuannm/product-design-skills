@@ -9,6 +9,14 @@ Versions have three numbers: the last for corrections, the middle when something
 - **Calculations that were asked for and not given:** the interval when the same people tried both versions, how many people "did not get worse" needs, what weights and whole groups do to the precision (`xnm-ux-statistics`, `xnm-discovery-plan`).
 - **Places that disagreed:** reaching the first value instead of finishing the tour, a tree test with people from a panel, the example that credited a feature from before and after alone, a question in the sample interview guide. Asking everybody about difficulties with seeing, hearing or moving can itself be health data: what to settle first. For group talks the library says that it holds no method.
 
+- **Business analysis, from skill to skill:** what one skill writes down, the next one now has a place for.
+  - `xnm-spec-writer` takes analysed requirements with their IDs and has a part for those without a screen (a rule, a message, a record, a quality, a legal duty).
+  - Rules carry a status and dates, and say which date of a case counts. A changed rule leads `xnm-design-workflows` (WF-10) to cases already running and to old records. Every change has a `CHG-` ID; a test counts for it only after it was adapted.
+  - Non-functional requirements say what they serve and how far they are settled; use cases name their rules; every branch has a criterion; assumptions and open questions have an owner and a date.
+  - One set of words for status, priority, obligation and what is open. An existing list keeps its own. A legal duty is not ranked.
+  - `trace_check.py` leaves out what is Deprecated or Won't this time when the file says so, names it, and finds screens and tests that still point to a dropped requirement. `flow_check.py` knows `not_possible` and names the final states. Files without the new fields give the same findings.
+- **Examples put right:** an approved refund whose payment fails no longer ends as "Refused"; a passed deadline or any answer no longer counts as a yes in the BPMN example; the sequence has its "not eligible"; an availability target limits its maintenance.
+
 ## 1.8.1 (2026-12-31)
 
 Follows 1.7.0. The number 1.8.0 stood in the repository for some hours and was never released; whoever got it there receives everything with this version.

@@ -361,6 +361,13 @@ def main():
             check("flow_check: one state-by-event table with ? cells, counted in the summary",
                   "## State-by-event table" in r.stdout and re.search(r"\d+ undecided cells", r.stdout) and "| ? |" in r.stdout)
             check("flow_check: 'event not handled' is kept for listed events", "| event not handled | Paying |" in r.stdout)
+            f = tmp / "np.json"
+            f.write_text(json.dumps({"title": "t", "initial": "a", "states": [{"id": "a", "name": "Asked", "ignores": ["ping"], "not_possible": ["refund", "ask"]}, {"id": "b", "name": "Done", "final": True}],
+                                     "events": ["refund", "ping"], "transitions": [{"from": "a", "to": "b", "label": "ask"}]}), encoding="utf-8")
+            r = run([fc, f])
+            check("flow_check: 'not possible' is a decided cell, apart from 'ignored', and final states are named",
+                  "| Asked | Done | ignored | not possible |" in r.stdout and " 0 undecided cells" in r.stdout and "Final states, not in the table: Done" in r.stdout, r.stdout[:400])
+            check("flow_check: an event called not possible that has a transition is said", "| said twice | Asked |" in r.stdout, r.stdout[:400])
             # inputs meant to make it miss a problem
             check("flow_check: 'after 5' with no unit is not a timeout", waits("after 5") is True)
             check("flow_check: 'expires in' text or 'session times out' is a timeout", waits("session times out") is False)
@@ -481,6 +488,12 @@ def main():
                 check("trace_check: a requirement without a reason is a gap (%d goals)" % len(empty), r.returncode == 1 and "| requirement without a goal | R1 |" in r.stdout, r.stdout[:300])
             r = trace({"requirements": [one(serves=["BRQ-9"])], "goals": [{"id": "BRQ-1"}], "screens": scr, "tests": tst})
             check("trace_check: a goal that does not exist is an unknown reference", "| unknown reference | R1 |" in r.stdout, r.stdout[:300])
+            r = trace({"requirements": [one(), {"id": "R2", "status": "Deprecated 2026-01-02, replaced"}, {"id": "R3", "priority": "Won't this time"}], "screens": scr, "tests": tst})
+            check("trace_check: dropped and postponed requirements are left out and named", r.returncode == 0 and "1 of 1 requirements" in r.stdout and "- R2: Deprecated" in r.stdout and "- R3: Won't this time" in r.stdout, r.stdout[:400])
+            r = trace({"requirements": [one(status="Deprecated")], "screens": scr, "tests": tst})
+            check("trace_check: a file with only dropped requirements never passes, and what still names them is a gap", r.returncode == 1 and "| no requirements |" in r.stdout and "| points to a dropped requirement |" in r.stdout, r.stdout[:400])
+            r = trace({"requirements": [one(serves=["BRQ-1"], priority="Won't"), {"id": "R4", "duty": "law"}], "goals": [{"id": "BRQ-1"}], "screens": [{"id": "s", "requirements": ["R1", "R4"]}], "tests": [{"id": "T", "requirements": ["R4"]}]})
+            check("trace_check: a goal served only by a postponed requirement is a gap", "| goal without a requirement | BRQ-1 |" in r.stdout, r.stdout[:400])
             r = trace({"requirements": [one(serves=["BRQ-1"])], "screens": scr, "tests": tst})
             check("trace_check: goals named but not listed are not checked, and it says so", NC in r.stdout and "goals" in r.stdout.split(NC)[-1], r.stdout[:300])
             r = trace({"requirements": [{"id": "R1", "targets": [{"kind": "sound", "id": "  "}]}], "tests": tst})

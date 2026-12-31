@@ -49,7 +49,7 @@ python3 plugins/process/xnm-product-design/skills/xnm-state-machine-model/script
 
 ## State-by-event table
 
-Each `?` is a case nobody has decided: fill it as a next state, ignored or not possible. Final states are left out.
+Each `?` is a case nobody has decided: fill it as a next state, ignored ("ignores") or not possible ("not_possible"). Final states are left out.
 
 | State | answer extended | answer reserved, limit or check_due | member agrees | member checks again | member chooses extend | member goes back | member tries again | no answer after 15 seconds |
 |---|---|---|---|---|---|---|---|---|
@@ -58,6 +58,8 @@ Each `?` is a case nobody has decided: fill it as a next state, ignored or not p
 | Waiting for the answer | Extended | Refused | ? | ? | ? | ? | ? | Result not known |
 | Result not known | ? | ? | ? | Extended / Not extended / Result not known | ? | ? | ? | ? |
 | Not extended | ? | ? | ? | ? | ? | ? | Confirm extension | ? |
+
+Final states, not in the table: Extended, Refused. Ask of each event what happens when it comes then.
 
 ## Not checked
 

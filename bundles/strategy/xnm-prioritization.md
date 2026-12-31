@@ -80,7 +80,7 @@ Method and why · Criteria and scales · Who scored
 ## Scored table (item, scores, evidence per score, total, rank)
 ## Sensitivity: which ranks depend on guesses
 ## Dependencies and constraints that change the order
-## Decision: do now, do later, not doing, with owners
+## Decision: do now, do later, not doing, with owners (in a list of requirements: in this version, Won't this time, Deprecated)
 ```
 
 **Sources:** RICE: Intercom, "RICE: Simple prioritization for product managers". The other methods are common practice; the rules are our own.

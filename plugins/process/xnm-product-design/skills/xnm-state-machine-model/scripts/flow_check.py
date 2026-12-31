@@ -10,6 +10,7 @@ is the event, the text inside is the guard. Optional fields make the check stric
                                                           transition for it, or by naming it in  "ignores": [...]
   on a state:   "waits": true          the state waits for a person: it needs a transition for a timeout or no response
                 "ignores": ["..."]     events that are deliberately ignored in this state
+                "not_possible": ["..."]  events that cannot happen in this state
   on a transition:  "feedback": "chime + banner"         what tells the user that the state changed
                     "timeout": true                      the transition fires when time runs out or nobody responds; this is
                                                          the reliable way to mark it. Without it the label is read: words such
@@ -22,9 +23,9 @@ What it reports:
            can be reached; a failure state with no way back; two transitions for one event that can both apply;
            a transition without an event; a waiting state with no timeout; a silent change where feedback is required
   review   guards on one event that must be checked to exclude each other and to cover every case; a required event that
-           a state neither answers nor ignores
+           a state neither answers nor ignores nor calls not possible
 After the findings it prints ONE state-by-event table: states as rows, events as columns, each cell the next state,
-"ignored" or "?". The summary gives the number of "?" cells. A transition from a state to itself does not end a wait.
+"ignored", "not possible" or "?". Final states are named below it. The summary gives the number of "?" cells. A transition from a state to itself does not end a wait.
 Last, it lists every transition that it took for a timeout because of its wording, so that a wrong reading can be seen.
 A check that could not run is listed under "Not checked", with the reason.
 The script checks structure. Whether a guard is right, or a missing transition matters, is for people to decide.
@@ -124,9 +125,12 @@ def check(spec):
             continue
         handled = set(by_state.get(i, {}))
         ignored = {e.lower() for e in s.get("ignores", [])}
+        never = {e.lower() for e in s.get("not_possible", [])}
         for e in required:
-            if e not in handled and e not in ignored:
+            if e not in handled and e not in ignored and e not in never:
                 add("review", "event not handled", name(i), "Required event '%s' has no transition here and is not listed as ignored." % e)
+        for e in sorted(never & (handled | ignored)):
+            add("review", "said twice", name(i), "Event '%s' is called not possible here, and is also answered or ignored." % e)
         if s.get("waits") and not any(is_timeout(t) for t in trans if t["from"] == i and t["to"] != i):
             add("error", "waits for ever", name(i), "The state waits for a person and has no transition for a timeout or no response.")
     if spec.get("require_feedback"):
@@ -141,10 +145,11 @@ def check(spec):
         if s.get("final"):
             continue
         ignored = {e.lower() for e in s.get("ignores", [])}
+        never = {e.lower() for e in s.get("not_possible", [])}
         cells = []
         for e in columns:
             targets = sorted({name(to) for _, to in by_state.get(i, {}).get(e, [])})
-            cells.append(" / ".join(targets) if targets else "ignored" if e in ignored else "?")
+            cells.append(" / ".join(targets) if targets else "ignored" if e in ignored else "not possible" if e in never else "?")
         unknown += cells.count("?")
         rows.append((name(i), cells))
     worded = ["%s → %s: %s" % (name(t["from"]), name(t["to"]), t.get("label", "")) for t in trans
@@ -179,10 +184,13 @@ def main():
             print("| %d | %s | %s | %s | %s |" % (n, f["level"], f["kind"], f["where"], f["text"]))
     if columns and rows:
         print("\n## State-by-event table\n")
-        print("Each `?` is a case nobody has decided: fill it as a next state, ignored or not possible. Final states are left out.\n")
+        print("Each `?` is a case nobody has decided: fill it as a next state, ignored (\"ignores\") or not possible (\"not_possible\"). Final states are left out.\n")
         print("| State | %s |\n|---|%s" % (" | ".join(columns), "---|" * len(columns)))
         for state, cells in rows:
             print("| %s | %s |" % (state, " | ".join(cells)))
+        ends = [s.get("name", s["id"]) for s in spec["states"] if s.get("final")]
+        if ends:
+            print("\nFinal states, not in the table: %s. Ask of each event what happens when it comes then." % ", ".join(ends))
     if worded:
         print("\n## Read as a timeout from the wording\n")
         print("These transitions were taken for timeouts because of their words. Check each; mark the real ones with \"timeout\": true.\n")

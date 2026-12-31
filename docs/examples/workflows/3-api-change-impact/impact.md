@@ -63,11 +63,13 @@ python3 plugins/process/xnm-product-design/skills/xnm-state-machine-model/script
 
 ## State-by-event table
 
-Each `?` is a case nobody has decided: fill it as a next state, ignored or not possible. Final states are left out.
+Each `?` is a case nobody has decided: fill it as a next state, ignored ("ignores") or not possible ("not_possible"). Final states are left out.
 
 | State | event begins | expires_at is reached | recipient accepts | recipient declines | sender shows the ticket at the door | sender takes the offer back |
 |---|---|---|---|---|---|---|
 | pending | ? | expired | accepted | declined | ? | cancelled |
+
+Final states, not in the table: accepted, declined, expired, cancelled. Ask of each event what happens when it comes then.
 
 ## Not checked
 
