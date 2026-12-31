@@ -5,7 +5,8 @@ Usage:  python swimlane.py process.json process.svg       a picture
         python swimlane.py process.json process.html      a page: the diagram with its steps as a table, one file, nothing loaded from outside
         python swimlane.py process.json process.js        code that builds the diagram in a Figma design file: run it with the tool that
                                                           runs code in the file
-All three come from the same layout.
+        python swimlane.py process.json process.bpmn      a BPMN 2.0 file for other tools: see bpmn_file.py
+The first three come from the same layout; the fourth has the lanes as rows, which every tool can read.
 
 The JSON file:
 {
@@ -35,6 +36,10 @@ BPMN, on top of the types above (decision is the exclusive gateway):
   {"type": "event", "event": "timer", "label": "10 days over", "on": "a2"}   on the edge of step a2, with one line of its own that leaves
       there; "goes_on": true when the step is not interrupted
   "outside": ["Manufacturer"] at the top names the lanes that are pools of their own: lines to and from them are message flows
+  on a step: "task": user, service, rule, send, receive, manual, script, call (a shared process that is called) or sub (a process of its own
+      drawn elsewhere); "many": "side by side" or "one by one" when it is done once for each item, with "until": when it is enough
+  "notation": "bpmn" at the top when none of these is used and the file is still meant as BPMN
+  "key" on an awaited message: the fact by which it finds its case; not drawn, process_check.py asks for it
 Add "mark": true to the description to draw a small visible mark, "xnm", in the bottom right corner; by default there is none.
 A label that does not fit its shape stops the script with a message; text is never cut silently.
 
@@ -58,10 +63,11 @@ COLORS = {"ink": "#1B2538", "muted": "#5A6678", "line": "#475467", "paper": "#FF
           "failure": "#FDECEB", "failureline": "#C5352B", "failureink": "#7F1D1D"}
 C = COLORS
 WORDS = {"steps": "Steps", "no": "No.", "who": "Who", "step": "Step", "next": "Then", "end": "End", "input": "Input", "output": "Output", "system": "System",
-         "rule": "Rule", "time": "Time or wait", "note": "Note", "hint": "Point at a step to follow its lines; select it to go to its row."}
-DETAILS = ("input", "output", "system", "rule", "time", "note")
+         "rule": "Rule", "time": "Time or wait", "until": "Enough when", "note": "Note", "hint": "Point at a step to follow its lines; select it to go to its row."}
+DETAILS = ("input", "output", "system", "rule", "time", "until", "note")
 EVENTS = ("message", "timer", "error", "signal", "escalation", "condition", "compensation", "none")
 GATES = ("parallel", "event", "inclusive")
+TASKS = ("user", "service", "rule", "send", "receive", "manual", "script", "call", "sub")
 RING, GATE = 16, 22                                   # half the size of an event and of a gateway
 NODE_W, NODE_H, DEC_W, DEC_H = 168, 56, 164, 88
 PAD, HEAD, SIDE = 32, 44, 132                         # margin of the picture; the lane names as a row on top, or as a column on the left
@@ -103,6 +109,10 @@ def prepare(spec):
             stop("gateway %s: \"gate\" is one of %s; for one way out of several use a decision" % (n["id"], ", ".join(GATES)))
         if round_one(n) and n.get("event") not in EVENTS + (("terminate",) if t == "end" else ()):
             stop("event %s: \"event\" is one of %s" % (n["id"], ", ".join(EVENTS)))
+        if n.get("task", "user") not in TASKS or n.get("many", "one by one") not in ("one by one", "side by side"):
+            stop("step %s: \"task\" is one of %s; \"many\" is \"one by one\" or \"side by side\"" % (n["id"], ", ".join(TASKS)))
+        if ("task" in n or "many" in n) and (t != "action" or n.get("object")):
+            stop("%s: only a step has \"task\" or \"many\"" % n["id"])
     on = {n["id"]: n for n in spec["nodes"] if "on" in n}
     host = {n["id"]: n for n in spec["nodes"] if n.get("type", "action") == "action" and not n.get("object")}
     edges = []
@@ -111,13 +121,17 @@ def prepare(spec):
             stop("%s: only an event with a label can sit on the edge, and only on a step" % i)
         if n["event"] == "none" or (n["event"] == "error" and n.get("goes_on")):
             stop("%s: %s" % (i, "an error always interrupts the step" if n["event"] == "error" else "an event on the edge needs a kind"))
-        if sum(e["from"] == i for e in spec["edges"]) != 1 or any(e["to"] == i for e in spec["edges"]):
+        if sum(e["from"] == i for e in spec["edges"]) != 1:
             stop("%s: an event on the edge has one line out and none in" % i)
     lane, apart = {n["id"]: n["lane"] for n in spec["nodes"]}, spec.get("outside", [])
     for e in spec["edges"]:
         a, b = lane.get(e["from"]), lane.get(e["to"])
         if a != b and (a in apart or b in apart):
             e = dict(e, message=True)
+        if e["to"] in on:                             # a message can come to it; it is drawn to its step
+            if not e.get("message"):
+                stop("%s: an event on the edge has one line out and none in; only a message from another organisation can go to it" % e["to"])
+            e = dict(e, into=e["to"], to=on[e["to"]]["on"])
         edges.append(dict(e, label=on[e["from"]]["label"], attached=on[e["from"]], **{"from": on[e["from"]]["on"]}) if e["from"] in on else e)
     return dict(spec, nodes=[n for n in spec["nodes"] if n["id"] not in on], edges=edges)
 
@@ -154,6 +168,31 @@ def symbol(cx, cy, n, at="flow"):
     move = lambda x, y: [round(cx + x, 1), round(cy + y, 1)]
     return {"id": n["id"], "red": bool(n.get("exception")), "circles": [move(x, y) + rest for x, y, *rest in out["circles"]],
             "shapes": [[[move(*p) for p in points], closed, full] for points, closed, full in out["shapes"]]}
+
+
+def marks(n, box, taken):
+    """The small signs on a step: its kind at the top right, the way it is repeated and what lies behind it at the bottom."""
+    x, y, w, h = box
+    lines = lambda *ls: [[list(map(list, l)), False, False] for l in ls]
+    sheet = [[-5, -5], [5, -5], [5, 5], [-5, 5]]
+    signs = {"user": ([[0, -3, 2.8, 1.2, False, False]], [[[[-5.5, 6], [-5.5, 3.4], [-3, 1.4], [3, 1.4], [5.5, 3.4], [5.5, 6]], True, False]]),
+             "service": ([[0, 0, 4.4, 1.2, False, False], [0, 0, 1.6, 1.2, False, False]], lines(*[[[4.4 * a, 4.4 * b], [6.6 * a, 6.6 * b]] for a, b in ((1, 0), (.7, .7), (0, 1), (-.7, .7), (-1, 0), (-.7, -.7), (0, -1), (.7, -.7))])),
+             "rule": ([], [[sheet, True, False]] + lines([[-5, -2], [5, -2]], [[-5, 1.5], [5, 1.5]], [[-1.5, -2], [-1.5, 5]])),
+             "send": ([], [[[[-6, -4], [6, -4], [6, 4], [-6, 4]], True, True], [[[-6, -4], [0, 1], [6, -4]], False, "paper"]]),
+             "receive": ([], [[[[-6, -4], [6, -4], [6, 4], [-6, 4]], True, False], [[[-6, -4], [0, 1], [6, -4]], False, False]]),
+             "script": ([], [[sheet, True, False]] + lines([[-2.5, -2], [2.5, -2]], [[-2.5, 0.5], [2.5, 0.5]], [[-2.5, 3], [1, 3]])),
+             "manual": ([], [[[[-6, 0], [-2, -4], [0, -4], [-1.5, -2], [6, -2], [6, 0], [2, 0], [5, 0], [5, 2], [2, 2], [4, 2], [4, 4], [-3, 4], [-6, 2]], True, False]]),
+             "more": ([], [[[[-4, -4], [4, -4], [4, 4], [-4, 4]], True, False]] + lines([[-2.5, 0], [2.5, 0]], [[0, -2.5], [0, 2.5]])),
+             "side by side": ([], lines(*[[[a, -4], [a, 4]] for a in (-3, 0, 3)])),
+             "one by one": ([], lines(*[[[-4, a], [4, a]] for a in (-3, 0, 3)]))}
+    task, out = n.get("task"), []
+    low = [k for k in ("more" if task in ("call", "sub") else None, n.get("many")) if k]
+    spots = [(task, x + w - 14, y + 13)] * (task in signs) + [(k, x + w / 2 + (m - (len(low) - 1) / 2) * 14 - (34 if taken else 0), y + h - 7) for m, k in enumerate(low)]
+    for k, cx, cy in spots:
+        move = lambda a, b: [round(cx + a, 1), round(cy + b, 1)]
+        out.append({"id": n["id"], "host": n["id"], "red": bool(n.get("exception")), "name": "Mark: " + (k if k != "more" else task), "label": "%s, %s" % (n.get("label", ""), k if k != "more" else task),
+                    "circles": [move(a, b) + rest for a, b, *rest in signs[k][0]], "shapes": [[[move(*q) for q in points], closed, full] for points, closed, full in signs[k][1]]})
+    return out
 
 
 def ranks(nodes, edges):
@@ -255,6 +294,8 @@ class Plan:
             return 11, 11
         if t in ("fork", "join"):
             return 60 if self.portrait else 34, 3
+        if "small" in self.nodes[i]:                  # a decision for a BPMN file: its question stands outside
+            return GATE, GATE
         w, h = (DEC_W, DEC_H) if t == "decision" else (NODE_W, NODE_H)
         return (w / 2, h / 2) if self.portrait else (h / 2, w / 2)
 
@@ -542,7 +583,7 @@ def layout(spec):
                 w = max(map(len, text)) * 6.48
                 item["words"] = [round(v, 1) for v in ([cx + RING + 6, cy - 8 * len(text), w, 16 * len(text)] if portrait else [cx - w / 2, cy + RING + 5, w, 16 * len(text)])]
                 item["symbol"]["text"] = text
-        if t in ("action", "decision"):
+        if t in ("action", "decision") and "small" not in n:
             number += kind != "object"                # an object is no step
             item["number"] = number if kind != "object" and spec.get("numbers", True) else 0
             size, width, most = (12, 98, 3) if t == "decision" else (13, NODE_W - 44, 2)
@@ -551,6 +592,11 @@ def layout(spec):
                 size, most, text = 11, 3, wrap(item["label"], NODE_W - 40, 11)
             if len(text) > most or max(map(len, text)) * size * 0.54 > width + 24:
                 stop("%s '%s': the label is too long to fit (about %d characters at most); shorten it" % ("decision" if t == "decision" else "step", i, 40 if t == "decision" else 60))
+            if n.get("many") or n.get("task") in ("call", "sub"):
+                if len(text) > 2:
+                    stop("step '%s': the label leaves no room for the sign below it; shorten it" % i)
+            if n.get("task") == "call":
+                item["thick"] = True
             item["text"], item["size"] = text, size
         out["nodes"].append(item)
     failed = {n["id"] for n in out["nodes"] if n["kind"] == "failure"}
@@ -561,6 +607,9 @@ def layout(spec):
             out["attached"].append(dict(symbol(*place(*p["points"][0]), e["attached"], "edge"), host=e["from"], label=e["label"]))
         a, b = lane_of[e["from"]], lane_of[e["to"]]
         out["lines"].append({"message": bool(e.get("message")), "from": e["from"], "to": e["to"], "label": e.get("label", ""), "failure": e["to"] in failed, "points": [list(place(*q)) for q in p["points"]]})
+    signs = [m for item in out["nodes"] for n in nodes if n["id"] == item["id"] for m in marks(n, item["box"], any(abs(a["circles"][0][0] - item["box"][0] - NODE_W / 2) + abs(a["circles"][0][1] - item["box"][1] - NODE_H) < 20 for a in out["attached"]))]
+    if signs:
+        out["marks"] = signs
     labels(out)
     return out
 
@@ -683,7 +732,7 @@ def svg(d, on_page=False):
         elif k in ("fork", "join"):
             out.append('<rect x="%s" y="%s" width="%s" height="%s" rx="3" fill="%s"/>' % (x, y, bw, bh, C["ink"]))
         else:
-            look = 'fill="%s" stroke="%s" stroke-width="1.5"%s' % (C[k], C[k + "line"], ' stroke-dasharray="5 3"' if k == "failure" else "")
+            look = 'fill="%s" stroke="%s" stroke-width="%s"%s' % (C[k], C[k + "line"], "3.5" if n.get("thick") else "1.5", ' stroke-dasharray="5 3"' if k == "failure" else "")
             if on_page and n["number"]:
                 out.append('<a href="#step-%d">' % n["number"])
             if n["type"] == "decision":
@@ -697,7 +746,7 @@ def svg(d, on_page=False):
             if on_page and n["number"]:
                 out.append("</a>")
         out.append("</g>")
-    for s in d["attached"]:
+    for s in d["attached"] + d.get("marks", []):
         out.append('<g class="node" data-id="%s"><title>%s</title>%s</g>' % (escape(s["host"]), escape(s["label"]), drawn(s)))
     for l in d["lines"]:
         if l["label"]:
@@ -772,7 +821,12 @@ if __name__ == "__main__":
         sys.exit(__doc__)
     with open(sys.argv[1], encoding="utf-8") as fh:
         process = json.load(fh)
-    made = {".js": figma, ".html": page}.get(pathlib.Path(sys.argv[2]).suffix, draw)(process)
+    kind = pathlib.Path(sys.argv[2]).suffix
+    if kind == ".bpmn":
+        from bpmn_file import write
+        made = write(process)
+    else:
+        made = {".js": figma, ".html": page}.get(kind, draw)(process)
     with open(sys.argv[2], "w", encoding="utf-8") as fh:
         fh.write(made)
     print("wrote", sys.argv[2])
@@ -781,6 +835,6 @@ if __name__ == "__main__":
             print("%d\t%s\t%s" % (item["number"], item["lane"], item["label"]))
     try:                                              # the drawing is done; this only says what is wrong with the flow
         from process_check import report
-        print("\n".join(report(prepare(process))))
+        print("\n".join(report(prepare(process))[0]))
     except ImportError:
         print("flow: not checked, process_check.py is not beside this script")

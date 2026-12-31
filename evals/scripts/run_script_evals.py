@@ -582,9 +582,9 @@ def main():
             def flow(arrows, message=(), **types):
                 ids = dict.fromkeys(i for a in arrows.split() for i in a.split(">"))
                 nodes = [dict({"id": i, "lane": "M" if i in message else "L", "type": {"s": "start", "e": "end"}.get(i[0], "action")}, **types.get(i, {})) for i in ids]
-                (tmp / "fl.json").write_text(json.dumps({"lanes": ["L", "M"], "outside": ["M"], "nodes": nodes, "edges": [dict(zip(("from", "to"), a.split(">"))) for a in arrows.split()]}), encoding="utf-8")
+                (tmp / "fl.json").write_text(json.dumps({"lanes": ["L", "M"], "outside": ["M"] if message else [], "nodes": nodes, "edges": [dict(zip(("from", "to"), a.split(">"))) for a in arrows.split()]}), encoding="utf-8")
                 r = run([d / "scripts" / "process_check.py", tmp / "fl.json"])
-                return r.returncode, sorted({x.split(": ")[1] for x in r.stdout.splitlines()}) if r.returncode == 1 else r.stdout + r.stderr
+                return r.returncode, sorted({x.split(": ")[1] for x in r.stdout.splitlines() if x.startswith(("flow: ", "bpmn: must")) and "every way was walked" not in x}) if r.returncode == 1 else r.stdout + r.stderr
             F, J, D, plain = {"type": "fork"}, {"type": "join"}, {"type": "decision"}, {"type": "end", "event": "none"}
             G = {"type": "gateway", "gate": "inclusive"}
             edge = lambda event, **more: dict({"type": "event", "event": event, "on": "a", "label": "Edge"}, **more)
@@ -607,6 +607,48 @@ def main():
                     ("an interruption that comes back", flow("s>a a>b x>b b>e", x=edge("timer"))),
                     ("undoing, which needs no end", flow("s>a a>e x>b", x=edge("compensation")))):
                 check("process_check.py: nothing is said against " + what, got[0] == 0, str(got))
+            # between organisations, the use of the notation, and the file for other tools
+            begin, told_, get = {"type": "start", "event": "none"}, {"type": "start", "event": "message", "label": "Told"}, {"type": "event", "event": "message", "label": "Answer", "key": "number"}
+            late, choose, clock = dict(get, label="Late"), {"type": "gateway", "gate": "event"}, {"type": "event", "event": "timer", "label": "Too late"}
+            other = ("n", "nb", "ne", "n1", "nw")
+            two = lambda ours, theirs, **t: flow(ours + " " + theirs, message=other, n=t.pop("n", told_), ne=plain, e=plain, **t)
+            for what, expect, got in (
+                    ("two that wait for each other", ["message"], two("s>g g>a a>e", "n>nw nw>nb nb>ne nb>g a>nw", s=begin, n=begin, g=get, nw=dict(get, label="Order"))),
+                    ("an answer that is not sent in one case", ["message"], two("s>a a>g g>e", "n>n1 n1>nb n1>ne nb>ne a>n nb>g", s=begin, g=get, n1=D)),
+                    ("nobody who can begin", ["message"], two("s>a a>e", "n>nb nb>ne a>n nb>s", s=dict(told_, label="Go"))),
+                    ("an event-based gateway that leads to a step", ["must"], two("s>g g>a g>c a>e c>e", "n>nb nb>ne a>n", s=begin, g=choose, c=clock)),
+                    ("a deadline as an end", ["must"], flow("s>a a>e", s=begin, e={"type": "end", "event": "timer"})),
+                    ("an error in the middle of the flow", ["must"], flow("s>a a>x x>e", s=begin, e=plain, x={"type": "event", "event": "error"}))):
+                check("process_check.py: " + what, got == (1, expect), str(got))
+            got = two("s>a a>g g>c g>b c>e b>e", "n>nb nb>ne a>n nb>c", s=begin, g=choose, c=get, b=clock)
+            check("process_check.py: a late answer is a question and no fault", got[0] == 0 and "when nobody waits for it any more" in got[1], str(got))
+            got = two("s>a a>e x>b b>e", "n>nb nb>ne a>n nb>x", s=begin, x=edge("message", key="number"))
+            check("process_check.py: an answer may interrupt the step that asked", got[0] == 0, str(got))
+            got = flow("s>f f>a f>b a>e b>e2", s=begin, f={"type": "gateway", "gate": "parallel"})
+            check("process_check.py: in BPMN a plain end ends its own line, also when the file does not say so", got[0] == 0 and "drawn as in an activity diagram" in got[1], str(got))
+            check("process_check.py: a clean walk says that it is no validation of BPMN", "no full validation of BPMN" in got[1])
+            rich = json.loads(json.dumps(bpmn))
+            next(n for n in rich["nodes"] if n["id"] == "a").update(task="send", many="side by side", until="first <answer>")
+            next(n for n in rich["nodes"] if n["id"] == "r").update(task="call", note="a & b")
+            rich["title"] = 'Claims & "repairs"'
+            import xml.etree.ElementTree as ET
+            for what, spec in (("BPMN", rich), ("an activity diagram", json.loads(re.search(r"```json\n(.*?)```", (d / "SKILL.md").read_text(encoding="utf-8"), re.S).group(1)))):
+                (tmp / "bf.json").write_text(json.dumps(spec), encoding="utf-8")
+                r = run([d / "scripts" / "swimlane.py", tmp / "bf.json", tmp / "bf.bpmn"])
+                tree = ET.fromstring((tmp / "bf.bpmn").read_text(encoding="utf-8")) if r.returncode == 0 else ET.Element("x")
+                ids = [x.get("id") for x in tree.iter() if x.get("id")]
+                refs = [x.get(k) for x in tree.iter() for k in ("sourceRef", "targetRef", "bpmnElement", "processRef", "attachedToRef", "messageRef", "errorRef") if x.get(k)] + [x.text for x in tree.iter() if x.tag.endswith(("}incoming", "}outgoing", "}flowNodeRef"))]
+                shown = {x.get("bpmnElement") for x in tree.iter()}
+                parts = {x.get("id") for p in tree if p.tag.endswith("}process") for x in p if not x.tag.endswith("}laneSet")}
+                check("swimlane.py: %s as a .bpmn file: ids once, every reference leads somewhere, everything has its place in the picture" % what,
+                      bool(parts) and len(ids) == len(set(ids)) and not set(refs) - set(ids) and not parts - shown, r.stderr[-300:])
+                text = (tmp / "bf.bpmn").read_text(encoding="utf-8") if r.returncode == 0 else ""
+                if what == "BPMN":
+                    check("swimlane.py: a .bpmn file keeps pools, messages, the interrupting event, the kind of a step and its items",
+                          all(w in text for w in ("<messageFlow", 'cancelActivity="true"', "<callActivity", "<sendTask", 'isSequential="false"', "first &lt;answer&gt;", "a &amp; b", 'isExecutable="false"')) and text.count("<participant") == 2)
+            (tmp / "bf.json").write_text(json.dumps(rich), encoding="utf-8")
+            r = run([d / "scripts" / "swimlane.py", tmp / "bf.json", tmp / "bf.svg"])
+            check("swimlane.py: the signs of a step are drawn", r.returncode == 0 and (tmp / "bf.svg").read_text(encoding="utf-8").count("side by side") == 1 and 'stroke-width="3.5"' in (tmp / "bf.svg").read_text(encoding="utf-8"), r.stderr)
             r = run([d / "scripts" / "swimlane.py", tmp / "fl.json", tmp / "fl.svg"])
             check("swimlane.py: draws and then says how the flow stands", r.returncode == 0 and "flow: every way was walked" in r.stdout, r.stdout[-300:] + r.stderr)
             check("swimlane.py: an unknown event, gateway or type is refused", all(draw(c)[0].returncode != 0 for c in ({"e": {"event": "mail"}}, {"g": {"gate": "exclusive"}}, {"a": {"type": "task"}})))
