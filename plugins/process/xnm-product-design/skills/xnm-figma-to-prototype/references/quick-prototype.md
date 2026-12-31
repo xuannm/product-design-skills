@@ -48,6 +48,7 @@ Start from the task and the design system of the project. Without one, decide a 
 - Habits that make every page look alike, to be used only with a reason: colour gradients, a card around everything, cards in cards, shadows everywhere, rows of numbers nobody asked for, small pictures from the emoji set as icons, explaining text above each part.
 - Every control that looks usable does something. What is out of scope answers, or looks switched off and says why.
 - Labels, headings and focus that work without a mouse. Text of at least 4.5:1 contrast.
+- What the browser draws belongs to the page: `color-scheme` for its theme, `accent-color` from its main colour, fields in its typeface. Selection, scrollbar, underline: "What the browser draws" in `finish.md` of `xnm-visual-hierarchy-design`.
 
 ## States and showing them
 Include the states the feature can really be in, among: loading, empty, one, many, error, waiting, confirmed, refused, no answer, disabled, selected. Give each an address (`?state=error`) or an event, so that it can be shown and checked.

@@ -56,7 +56,7 @@ One element or one complaint: name the cause, change that, say what stays; `refe
    | Five seconds | Show it briefly to someone | They can say what the screen is for and what to do |
    | Count | Count distinct sizes, weights, colours | Few, and each maps to a level |
    | Real content | Longest name, empty field, 200 rows | The hierarchy holds |
-7. **Finish it.** Built here: part 3 of `visual-gate.md` of `xnm-visual-design-review` first. Enlarge the three places the eye meets first: `references/finish.md`.
+7. **Finish it.** Built here: part 3 of `visual-gate.md` of `xnm-visual-design-review` first. Enlarge the three places the eye meets first: `references/finish.md`; for a running page also its part on what the browser draws (selection, scrollbar, underline, native controls).
 8. **Annotate the result:** which element is at which level and which tool expresses it, so that the reasoning can be reviewed and reused.
 
 ## Rules
@@ -178,7 +178,26 @@ The last look, enlarged, after the arrangement is right. Take the three places t
 
 **Effects** (see-through grounds, gradients, texture, glow) stay when they show depth, state or material that belongs to the subject. Take one away and look: if nothing is missed, it goes.
 
-`xnm-browser-check` measures a part of this on a running page: near edges, breaking labels, headings adrift, middles, corners, single words, columns of numbers, a first view where nothing leads. These are places to look at. A page without any can still be dull.
+## What the browser draws
+Only for something that runs in a browser. The aim is that these parts belong to the page, not that each is restyled: the system's own look is right until it clashes with the ground or the brand. A colour comes from the roles the project has. What is changed is ours to check, in light and in dark.
+
+| Part | Right when |
+|---|---|
+| Light or dark | `color-scheme` names the theme the page shows, and changes with a switch. This comes first: it turns fields, lists, date pickers and scrollbars dark together. Without it they stay white on a dark page |
+| Tick, radio, slider, progress | `accent-color` takes the main colour of the theme; seen on, off, half (a tick for some of many) and disabled. Rebuilt only when the design needs what this cannot do; then all states and the keyboard are ours too |
+| Fields and lists | they take the typeface of the page; seen filled in by the browser, refused, disabled and with the list open. The open list and the calendar belong to the system |
+| Selected text | left alone on screens for work and reading. Coloured for a brand: ground and text set together, text 4.5:1, and the marked place told from the page around it at 3:1, also on coloured parts |
+| Writing mark | follows the text. `caret-color` only when it is lost on the ground |
+| Scrollbar | on screens for work the system's, in the right theme. Coloured only where it disturbs: `scrollbar-color`, handle 3:1 on its track. Not thinner where people drag it, never hidden while more is there, not rebuilt in script |
+| Underline of links | clear of the letters: `text-underline-offset` in `em`, about 0.15 to 0.3, tried with g, y and marks below (U+1EA1, U+1ED9). Nearer to its own line than to the next; as thick as a thin stroke |
+| Focus | an `outline` with `outline-offset`, following the corner. A ring made only of shadow disappears where the system sets its own colours |
+
+Numbers in columns: `type-in-use.md` of `xnm-typography-system`. **Look once** with one word selected, one field focused, one list scrolled, in each theme, and with forced colours on. Not seen is "not checked".
+
+Sources: MDN on `color-scheme`, `scrollbar-color`, `::selection`; WCAG 2.2, 1.4.3 and 1.4.11; W3C Internationalization, Styling underlines. The offsets are our own rule.
+
+## What can be measured
+`xnm-browser-check` measures a part of the first table on a running page: near edges, breaking labels, headings adrift, middles, corners, single words, columns of numbers, a first view where nothing leads. These are places to look at. A page without any can still be dull.
 
 ---
 

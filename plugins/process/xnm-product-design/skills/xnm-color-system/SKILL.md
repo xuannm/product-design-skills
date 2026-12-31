@@ -50,7 +50,7 @@ When colours are still to be chosen: `references/colour-with-character.md` on gr
    | Disabled content | No minimum, but still discernible |
    Fix failures by moving a step on the scale, not by inventing a colour.
 6. **Design the states** of interactive colours: hover and pressed as steps on the same scale; focus as a ring that reads on every surface; selected distinct from hover; disabled lower in contrast without becoming invisible.
-7. **Build the dark theme** as its own mapping, not an inversion: dark grey surfaces rather than pure black, lighter surfaces for higher elevation, less saturated colours, primary and status at lighter steps, the same contrast minimums.
+7. **Build the dark theme** as its own mapping, not an inversion: dark grey surfaces rather than pure black, lighter surfaces for higher elevation, less saturated colours, primary and status at lighter steps, the same contrast minimums. On the web the theme also sets `color-scheme`, or fields and scrollbars stay light.
 8. **Never rely on colour alone.** Each status has an icon and a word; each chart series has a label or a pattern; links in text are underlined or otherwise marked. Check the palette with simulated red-green and blue-yellow colour vision deficiency.
 9. **Set the data colours** apart from the interface colours: a categorical set of up to about eight distinguishable hues, a sequential scale, and a diverging scale; see `xnm-data-visualization-design`.
 10. **Write usage rules:** how much primary on a screen, what colour never means, and tokens named by role.
