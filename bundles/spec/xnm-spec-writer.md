@@ -37,6 +37,7 @@ If the project keeps research (conversation, instructions, files), look up the f
 ## Inputs
 - Figma UX link (flow, prototype) and UI link with `node-id`.
 - Existing spec (if any) to keep IDs and style; the ID convention (default `REQ-<FEATURE>-<nnn>` in light mode, `FR-<FEAT>-<SCREEN>-<nnn>` in V-model mode); the ScreenID/StringID convention.
+- Analysed requirements, business rules, non-functional requirements and use cases, if there are any: they are kept with their IDs and words, new ones continue the count, and a `Draft` is marked as one. Asked for none and none came: say that the requirements were read from the design.
 - Translation Excel to get StringIDs.
 - V-model mode also takes: the SysRS, use cases, and the alert or notification table if the product has one.
 - Desired format: Word (.docx), a doc, Markdown or Excel. Ask if unclear. V-model mode defaults to Markdown.
@@ -56,7 +57,8 @@ A feature that the team reads as flows in Figma can carry its rules, data and cr
 - **Accessibility is behaviour and stands in the spec,** not only in a review after the build: for each control its name, role, states and how it is used without a pointer; for each screen its title, the order of focus, where focus goes after an action, and what is announced when something changes by itself; what happens with enlarged text; which time limits can be extended. Take it from the notes of the designer or from `xnm-accessibility-review`. What nobody decided is `[TO CONFIRM]`, never left out.
 - Reference StringIDs instead of copying display text; if a text is not in the Excel yet, list it in the appendix "New strings to translate".
 - Do not describe colour or size (that belongs to the design system or the technical design) unless it is a safety requirement, such as a warning colour.
-- Keep old IDs when updating; a dropped requirement is marked `Deprecated`, and its ID is never reused.
+- Keep old IDs when updating; a dropped requirement is marked `Deprecated`, and its ID is never reused. A rule is named by its `BR-` ID; its number is not copied into five places.
+- `[Mandatory]` (shall) is what is agreed for this version, whatever its rank (Must, Should); `[Recommended]` (should) only what may be left out without a new agreement. A legal duty is always mandatory.
 
 ## Weak and strong requirements
 | | Weak | Strong |
@@ -93,10 +95,11 @@ Title · Order of focus · Name and role of each control that is not plain text 
 Interruptions
 Incoming call · System alert · App sent to the background · Connection lost → behaviour and how to return
 
-Acceptance criteria (Given / When / Then)
+Acceptance criteria
+AC-<F>-<nnn>-<n> Given … when … then … (the number of its REQ, then a count)
 ```
 
-Light mode output: scope, flow diagram (optionally FigJam), a spec per screen, the new-strings appendix, the open-questions list. State clearly which parts are inferred from the design and need PO confirmation.
+Light mode output: scope, flow diagram (optionally FigJam), a spec per screen, **requirements without a screen** (a rule, a message or email, a record, an interface, a quality, a legal duty: ID, text, what it applies to, criterion or check), the requirements received that are not in this version, with the reason, the new-strings appendix, the open-questions list. State clearly which parts are inferred from the design and need PO confirmation.
 
 ## V-model mode: FRS structure
 1. **Feature overview**: purpose, channel, SysReqs covered, version scope.
@@ -110,7 +113,7 @@ Light mode output: scope, flow diagram (optionally FigJam), a spec per screen, t
 9. **Traceability**: tables FR → SysReq, FR → ScreenID/node-id, FR → UC.
 
 ### Attributes of each FR
-`FR-<FEAT>-<SCREEN>-<nnn>` · EARS statement (as in the SysRS, but at software level: "The app shall…", "The web client shall…") · Parent SysReq · ScreenID / node-id · Condition (product state) · Priority · Verification method · Acceptance criterion (Given/When/Then) · Status.
+`FR-<FEAT>-<SCREEN>-<nnn>` · EARS statement (as in the SysRS, but at software level: "The app shall…", "The web client shall…") · Parent SysReq · ScreenID / node-id · Condition (product state) · Priority (Must / Should / Could / Won't this time) · Verification method · Acceptance criterion (`AC-…-<n>`, Given/When/Then) · Status (Draft / Verified / Validated by / Agreed in v<n> by <name, date> / Deprecated).
 
 Every behaviour visible in Figma must have an FR; every FR must have a parent SysReq (otherwise it is gold-plating → ask the PO).
 
@@ -178,10 +181,10 @@ Read with `xnm-spec-writer`. The product is an invented app that helps small tea
 | Event | When <trigger>, the system shall … | When the user moves a task to another day, the system shall save the change and show the new day within 1 s. |
 | State | While <state>, the system shall … | While the device is offline, the system shall show the last synced plan and mark it "Not synced". |
 | Optional feature | Where <feature is present>, the system shall … | Where the team has enabled workload limits, the system shall mark a person whose tasks exceed the limit. |
-| Unwanted behaviour | If <condition>, then the system shall … | If saving a change fails, then the system shall keep the change on screen, mark it "Not saved" and offer Retry. |
+| Unwanted behaviour | If <condition>, then the system shall … | If saving a change fails, then the system shall return the task to its original day and offer Retry. |
 | Combined | While <state>, when <trigger>, the system shall … | While a sync is in progress, when the user edits a task, the system shall queue the edit and apply it after the sync. |
 
-One pattern, one behaviour, one ID. If a sentence needs "and", it is usually two requirements.
+One pattern, one behaviour, one ID. If a sentence needs "and", it is usually two requirements. One result and how it is shown may stand together ("save the date and show the card in that day"); two results that can fail apart may not ("cancel the appointment" and "start the refund").
 
 ## A worked screen (light mode)
 

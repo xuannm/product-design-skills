@@ -6,6 +6,14 @@ Versions have three numbers: the last for corrections, the middle when something
 
 - **Tokens, CSS export:** a dark part in a light page, a light part in a dark one, a brand inside a theme and the other way round now get the right colours, in any order and depth. `token_tool.py export --to css` writes this by itself; before, only marks on the whole page worked. **What looks different in the file:** the first mode has a mark too (`:root, [data-theme="light"]`), tokens that follow a mode stand in blocks of their own after the modes and no longer in `:root {`, and names that begin with `--_` are switches of the file. Names and values of tokens are the same, and marks on `<html>` work as before. `token_bridge.py` reads the new form back, and `:root, [data-theme="light"]` of other files as the first mode.
 
+- **Business analysis, from skill to skill:** what one skill writes down, the next one now has a place for.
+  - `xnm-spec-writer` takes analysed requirements with their IDs and has a part for those without a screen (a rule, a message, a record, a quality, a legal duty).
+  - Rules carry a status and dates, and say which date of a case counts. A changed rule leads `xnm-design-workflows` (WF-10) to cases already running and to old records. Every change has a `CHG-` ID; a test counts for it only after it was adapted.
+  - Non-functional requirements say what they serve and how far they are settled; use cases name their rules; every branch has a criterion; assumptions and open questions have an owner and a date.
+  - One set of words for status, priority, obligation and what is open. An existing list keeps its own. A legal duty is not ranked.
+  - `trace_check.py` leaves out what is Deprecated or Won't this time when the file says so, names it, and finds screens and tests that still point to a dropped requirement. `flow_check.py` knows `not_possible` and names the final states. Files without the new fields give the same findings.
+- **Examples put right:** an approved refund whose payment fails no longer ends as "Refused"; a passed deadline or any answer no longer counts as a yes in the BPMN example; the sequence has its "not eligible"; an availability target limits its maintenance.
+
 ## 1.8.1 (2026-12-31)
 
 Follows 1.7.0. The number 1.8.0 stood in the repository for some hours and was never released; whoever got it there receives everything with this version.

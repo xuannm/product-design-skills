@@ -29,6 +29,7 @@
 | There is no version from before | Rebuild it from the design and the documents, mark it so, and take a baseline now |
 | There are no links between requirements and screens | Build them for the affected part only, from names and content, marked as inferred |
 | Only words changed, not behaviour | Leave out S4. The changed texts, their fit, and a list of the translations that have to be checked again are enough. New wording comes from `xnm-ux-writing`; the file for the translation from `xnm-writing-review`. Say that the translations themselves were not looked at |
+| A rule, right, price, duty or role changes | In S3 also `change-impact.md` of `xnm-requirements-analysis`: cases already running, old records, who loses what, from which date it counts |
 | The change contradicts another requirement | Stop at that point, show both, and name who decides. The rest goes on |
 | Part of it is already built | List it apart, with what the developers have to undo or migrate |
 

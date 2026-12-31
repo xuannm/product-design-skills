@@ -6,7 +6,7 @@ Read when a team works with stories and use cases, requirements or a flow exist.
 US-<FEAT>-<nn>  <what somebody can do afterwards>
 As <role in a situation>, I want <what to reach>, so that <what is better then>.
 From: UC-… step/branch · REQ-… · rule BR-…
-Done when: Given … when … then … (the good case, each branch taken in, the refusal)
+Done when: AC-US-<FEAT>-<nn>-<n> Given … when … then … (the good case, each branch taken in, the refusal)
 Not in it: … · Open: …
 ```
 
