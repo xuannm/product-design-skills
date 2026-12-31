@@ -38,7 +38,7 @@ Take the smallest one that answers the question. Nothing said: interactive, main
 - **"Nicer, but keep the flow":** steps, texts and rules stay; say what of the look changed and why.
 
 ## Work that looks made on purpose
-Rules for every page, purpose, type of 14 to 16, room and windows: `html-page.md` in the references of `xnm-presentation-website`. A demonstration for others, or anything that will be tried with people: take the shell, `prototype-shell.md`.
+How every page works (purpose, room, windows, controls; its house look is for reports, not for the product): `html-page.md` in the references of `xnm-presentation-website`. A demonstration for others, or anything that will be tried with people: take the shell, `prototype-shell.md`.
 
 How much direction and critique the job needs: part 1 of `visual-gate.md` of `xnm-visual-design-review`.
 
