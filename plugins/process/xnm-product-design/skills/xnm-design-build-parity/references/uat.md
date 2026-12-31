@@ -15,6 +15,7 @@ One file holds everything: `uat-data.json`. `python scripts/uat_report.py start 
 - **Which must not fail?** Two to four get `"must": true`: people cannot do without them, or a failure costs money, data, rights or safety. Propose them; the designer confirms. No scores, no matrix.
 - **What has to be covered** you take from the specification, not from the designer: `"cover": {"requirements": [], "roles": [], "states": []}`, only what is in scope for this build; each scenario names its `role` and, where it matters, its `state` (offline, cancelled). What none has tried is named in the report. No specification: leave it empty and say that coverage is not known.
 - **Every expected result names its source** (requirement, frame, decision). Nothing says it: `"source": "not specified"`, the question, and the owner who answers it. Never fill the gap with what seems sensible; ask before the day.
+- **Data without doubles:** one value for each group the product treats alike (a basket below the limit for free delivery, one above), and the edge where a limit decides; ways to find them: `finding-cases.md` of `xnm-abnormal-case-finder`. You choose, the designer adds nothing. Every combination is the testers' work.
 - Role, device, account, data and place for each scenario; how evidence is kept; what may not be recorded.
 
 ## 2. During
@@ -51,7 +52,9 @@ The person tries, somebody else notes. No help before it is written down that he
 How often something happened does not make it serious, and once is enough for S0. One cause is one defect; its other places name it under `root`. For everything that is not finished: `action`, `owner`, `due`, `done_when`. Nobody named: say so, invent none.
 
 ## 4. The next build
-A new file for the new build, with `"earlier": ["uat-b1.json"]`. IDs stay, and a danger that is not settled follows by itself. "Fixed" is `Ready for retest`; `Verified` needs `fixed_in` and `retest` with result and evidence of that build. Then the scenarios beside what was changed. A result of the old build says nothing about the new one and counts as not tested.
+A new file for the new build, with `"earlier": ["uat-b1.json"]`. IDs stay, and a danger that is not settled follows by itself. "Fixed" is `Ready for retest`; `Verified` needs `fixed_in` and `retest` with result and evidence of that build. A result of the old build says nothing about the new one and counts as not tested.
+
+**What to try again:** with five to ten scenarios, all of them if there is time. If not, propose in this order: what was mended · the `must` ones · those that share a component, a rule or data with the change · the rest. What is left out stays `not tested`, with the reason. Nobody says what was changed: ask; until then nothing is called untouched.
 
 ## What comes out
 | Call | Gives |

@@ -13,7 +13,7 @@ Ask first what happens if we are wrong, **to whom**, and whether it can really b
 | **Costly or slow to take back** (structure, price, a promise, months of work) | moderate evidence that the problem exists in the groups concerned; the solution watched in use by some of them; somebody has looked for the opposite | exact shares, unless the choice hangs on a share |
 | **Harms somebody, shuts people out, touches health, money, rights or safety, or cannot be taken back** | strong evidence for each statement the harm hangs on, from two methods that do not share a weakness; those most at risk are in it; the specialist responsible has agreed; a start in steps, with a limit at which it stops | – |
 
-- Not sure which row: take the lower one.
+- Not sure which row: take the stricter one, with the greater harm.
 - A duty is no research question. Law, safety rules and access are met whatever a study says.
 - The table sets a floor by judgement; it is no standard. A field with rules of its own (medicine, vehicles, finance) keeps to those.
 

@@ -48,7 +48,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 |---|---|
 | TT-01 | Task wording never contains the target label or an obvious synonym of it |
 | TT-02 | Correct answers are fixed before data is seen |
-| TT-03 | Rates are reported with the number of participants and, for measured studies, a margin of error |
+| TT-03 | Rates are reported with the number of participants and, for measured studies, an interval; people from a panel or an open link: worded as in STAT-10 of `xnm-ux-statistics` |
 | TT-04 | A difference between two trees is called a difference only when the sample supports it |
 | TT-05 | A tree test evaluates the hierarchy alone: real pages add search, layout and links, so results are confirmed later on a design |
 

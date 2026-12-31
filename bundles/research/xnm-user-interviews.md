@@ -287,7 +287,7 @@ Read with `xnm-user-interviews`. The sample is for an invented app that helps sm
 
 **Introduction (3 min).** Who I am and what this is about; there are no right answers; you can skip a question or stop at any time. The consent form was read before the session: say once more what is recorded, who will see it and how long it is kept, and ask again before the recording starts. Say "I did not design this, so nothing will offend me" only if it is true.
 
-**Warm-up (5 min).** "Tell me about your team and your role in it." · "What does a normal Monday look like?"
+**Warm-up (5 min).** "Tell me about your team and your role in it." · "Walk me through last Monday."
 
 **Topic 1: the last planning session (10 min).** Opening: "Think of the last time you planned the team's week. Walk me through it from the start." Probes: where were you · who else was involved · what did you have open · what took longest · what did you leave out and why.
 
