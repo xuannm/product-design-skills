@@ -37,6 +37,7 @@ Named after the skill they add to: `references/xnm.md`, `references/xnm-review-o
 | Other skills | Pack file |
 | --- | --- |
 | `xnm-ux-writing`, `xnm-writing-review`, `xnm-figma-english-editor` | `references/xnm-ux-writing.md` |
+| `xnm-translation-check` of the plugin `xnm-globalization` | `references/xnm-translation-check.md` |
 | any other general skill | `references/domain-brief.md` |
 
 ---

@@ -529,7 +529,7 @@ Work of several phases ends with one table, so that nobody takes a draft for fin
 | Part | State | Who closes it |
 |---|---|---|
 
-- States: `passed`, with what was checked · `needs review` · `needs confirmation` · `failed` · `checked by AI only` · `waiting` · `blocked`.
+- States: `passed`, with what was checked and which person checked it · `not passed`, when nobody is named · `required check not done` · `needs review` · `needs confirmation` · `failed` · `checked by AI only` · `waiting` · `blocked`.
 - The whole is as far as its weakest needed part. A good result of one part says nothing about another. An approval comes only from a person.
 - Below it: what to do first about what is not passed, as one sentence the person can send back.
 
@@ -939,14 +939,17 @@ Give the receiver everything it would otherwise have to ask or guess. In one con
  "findings": [{"id": "P1-1", "code": "", "level": "Major", "where": "PAY-030, message", "problem": "Says 'booked'",
    "evidence": "errors.csv, row 4", "fix": "Say 'not booked'", "confidence": "Measured", "verification": "Confirmed"}],
  "open": [{"question": "Which French term for 'guest'?", "who": "market lead"}],
- "not_checked": ["Whether the texts fit the button"]}
+ "not_checked": [{"text": "Whether the texts fit the message on a phone", "required": true, "part": "P1", "who": "design"},
+   {"text": "How it reads in a dark theme", "required": false}]}
 ```
 
 - `outcome`: `done`, `partial`, `blocked` or `left out`. All but `done` need a reason. Every part asked for gets one.
 - The ID of a finding begins with the ID of its part, so that no two are alike. `level` is Critical, Major, Minor or Best practice.
 - **Every test names the requirement it proves,** and says what is checked. `join` lists requirements without a test.
 - **Nobody overwrites the conclusion of another owner.** Who sees it differently writes a finding of their own that names the other under `contradicts`. Level, words and state of the other one stay.
-- `confirm_by`: the person or role whose yes is needed. `checked_by`: `AI` when only an assistant looked. `checked`: what was done to call it passed.
+- `confirm_by`: the person or role whose yes is needed. `checked`: what was done to call it passed.
+- `checked_by`: `AI` when only an assistant, a model or a script looked, otherwise the person or role; a list when both did. **A part passes only with a person here.** Left out, empty or "unknown", it does not pass.
+- `not_checked`: `text`, `required` (true or false), and if known `part` and `who`. **Required** is what the goal, a requirement, a rule of the field or the safety of people needs; it holds up its part, or the whole when it names none. **Optional** is shown and holds nothing up. Only what is marked `false` is optional: a plain text, as in older files, counts as required.
 - `decisions` hold only what a person decided: `text`, `by`, `when`, `where_said`.
 
 ## 5. Make one answer

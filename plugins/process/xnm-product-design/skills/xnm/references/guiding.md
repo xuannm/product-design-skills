@@ -68,7 +68,7 @@ Work of several phases ends with one table, so that nobody takes a draft for fin
 | Part | State | Who closes it |
 |---|---|---|
 
-- States: `passed`, with what was checked · `needs review` · `needs confirmation` · `failed` · `checked by AI only` · `waiting` · `blocked`.
+- States: `passed`, with what was checked and which person checked it · `not passed`, when nobody is named · `required check not done` · `needs review` · `needs confirmation` · `failed` · `checked by AI only` · `waiting` · `blocked`.
 - The whole is as far as its weakest needed part. A good result of one part says nothing about another. An approval comes only from a person.
 - Below it: what to do first about what is not passed, as one sentence the person can send back.
 
