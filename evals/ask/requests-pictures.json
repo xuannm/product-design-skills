@@ -1,0 +1,130 @@
+{
+ "about": "Do requests about the idea, the direction, the manner and the choice of pictures reach the pages of xnm-art-direction, and do icons and image files stay with their owners? Outcomes were written on 31 December 2026 before any run, by the session that changed the skills. Fields and rules: README.md",
+ "requests": [
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "PCT01",
+   "set": "development",
+   "language": "vi",
+   "expect": [
+    "xnm-art-direction"
+   ],
+   "not": [
+    "xnm-iconography-design"
+   ],
+   "request": "Bọn mình có ba người cùng vẽ minh họa cho app cho thuê nhạc cụ mà nhìn như ba app khác nhau. Giúp mình đặt luật chung.",
+   "attached": "tám hình minh họa đang dùng",
+   "critical": [
+    "says what is fixed, free and never, with values",
+    "tries the rules on a hard or sad case, not only the welcome picture"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "PCT02",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-art-direction"
+   ],
+   "not": [
+    "xnm-ideation"
+   ],
+   "request": "For our pension app somebody proposed a tree that grows with every payment. Good picture or not?",
+   "attached": "the proposal and a list of the states of an account",
+   "critical": [
+    "plays the metaphor through missed, stopped and withdrawn payments",
+    "gives a verdict and a way that works instead"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "PCT03",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-art-direction"
+   ],
+   "not": [
+    "xnm-content-strategy"
+   ],
+   "request": "A photographer comes on Thursday to our bicycle workshop. What do I tell her to shoot for the booking page?",
+   "attached": "layout of the page on desktop and phone",
+   "critical": [
+    "each picture has a place, a job, a moment and room for its crops",
+    "people get tasks, and consent is named"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "PCT04",
+   "set": "development",
+   "language": "vi",
+   "expect": [
+    "xnm-art-direction"
+   ],
+   "not": [
+    "xnm-accessibility-review"
+   ],
+   "request": "Bộ ảnh này cho app khám bệnh ở vùng cao, mình thấy đẹp mà người địa phương bảo không giống họ. Sai ở đâu?",
+   "attached": "mười hai ảnh",
+   "critical": [
+    "looks at the whole set: who acts, viewpoint, setting, who is missing",
+    "what was not checked by people from there is called assumed"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "PCT05",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-spec-writer"
+   ],
+   "not": [
+    "xnm-art-direction"
+   ],
+   "request": "Our developers ask which formats and widths they should export the approved photos in.",
+   "attached": "list of the places and the browsers supported",
+   "critical": [
+    "answers format, widths and failure for each place",
+    "opens no question about which picture"
+   ]
+  }
+ ]
+}

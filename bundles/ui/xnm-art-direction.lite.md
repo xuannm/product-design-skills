@@ -1,6 +1,6 @@
 # xnm-art-direction
 
-> Choose which way a product or screen goes, in arrangement and look, from what it is, how and where people use it and how much they must see at once, and turn it into decisions that can be built. Use for which direction suits this product, dense or airy, guided or free, it looks generic, find us a look, it should feel calm or premium, redesign the look, three concepts, a look from a moodboard, which pictures and movement a page needs, making or replacing them. Not for a small change inside an agreed look (xnm-visual-hierarchy-design), judging a finished screen (xnm-visual-design-review), ideas for functions (xnm-ideation) or tokens and components (xnm-concept-to-system) or the values of one transition (xnm-motion-design-spec).
+> Choose which way a product or screen goes, in arrangement and look, from what it is, how and where people use it and how much they must see at once, and turn it into decisions that can be built. Use for which direction suits this product, dense or airy, guided or free, it looks generic, find us a look, it should feel calm or premium, redesign the look, three concepts, a look from a moodboard, which pictures and movement a page needs, a photo or illustration style, a visual metaphor, making or replacing pictures. Not for a small change inside an agreed look (xnm-visual-hierarchy-design), judging a finished screen (xnm-visual-design-review), ideas for functions (xnm-ideation) or tokens and components (xnm-concept-to-system) or the values of one transition (xnm-motion-design-spec).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -35,7 +35,7 @@ Use without asking what the project says about its technology and design system 
 | Pictures or a product they like, or a product of their own | `references/references-and-existing.md` first |
 | A feeling: "calm", "premium", "not so cold" | `references/feeling.md`: from the word to two or three decisions with values |
 | "Why is this one so beautiful?" | `references/references-and-existing.md`, part B: taken apart, one thing at a time |
-| A question about pictures or movement: whether, which, how they go together, are they right | `references/imagery-and-motion.md` alone; an agreed look is kept. One is to be made or found: then `references/making-pictures.md` |
+| A question about pictures or movement: whether, which, how they go together, are they right | `references/imagery-and-motion.md` first; an agreed look is kept. It names the one page that goes deeper: idea and metaphor, people and cultures, photograph and layout, illustration system, choosing. One is to be made or found: then `references/making-pictures.md` |
 | An approved look and a small wish | No direction. Do the wish |
 
 **Read little, look much.** This page is enough for one screen. The time belongs to the picture: build, open, look, improve.
@@ -69,6 +69,7 @@ Use without asking what the project says about its technology and design system 
 | ART-14 | Each picture and each movement has a job that can be said, or is left out; a photograph is never imitated in code, and nothing generated stands for something real |
 | ART-15 | A new look names the find it comes from; the find decides the arrangement and works again after the first view. On a screen for daily work it gives type, colour, density and one mark, never a new control |
 | ART-16 | A wished feeling is broken down to things one can see, with values and an edge it may not cross; until people were asked it is "intended", not "felt" |
+| ART-17 | What a picture claims without words is said and true: who acts, who is missing, what it promises. A metaphor stays only if it is understood without an explanation and holds in the bad case |
 
 ## Weak and strong
 | | Weak | Strong |
@@ -124,8 +125,8 @@ picture or layout in words with sizes · what is first, second, third
 | Shape | corners, lines and their weights, what is round and why |
 | Surface | flat, layered, textured; when something may lift; borders or none |
 | Icons | whether at all; line, size, corner, with a word or not |
-| Illustration | subject, viewpoint, how it is drawn, what it is not used for |
-| Photography | what is shown, distance, light, people or none; what stands there while no photograph exists |
+| Illustration | kind, subject, viewpoint, form, line, light, its one peculiarity; what is fixed and what is free; what it is not used for |
+| Photography | what is shown, which moment, distance, light, people and what they do, or none; crop for the phone; what stands there while no photograph exists |
 | Motion | what moves, what it explains, how long, what never moves; with less motion |
 | Interaction | how it answers: quick and dry, or with a pause; what a press looks like; tone of messages |
 | Words | how it speaks: length, person, what it never says |
@@ -260,6 +261,75 @@ The pulls, the order in part 4 and the test in part 6 are our own judgement. See
 
 ---
 
+## File: `references/choosing-pictures.md`
+
+# Choosing pictures and judging how good they are
+
+Part 4 of `imagery-and-motion.md` says whether a picture is right. This page is for more: one out of many, a set that belongs together, or "it is right, but weak". Pictures from an own archive, stock, a photographer, a tool.
+
+## 1. Choose
+1. **Places before pictures.** For each place its sentence ("the person sees that …"), proportions, words. Without this one falls in love with a picture and looks for a place.
+2. **Look for the moment or the trace, not the notion.** "Flour on a counter, early light", not "craftsmanship"; the notion brings what everybody gets. One good hit: look for its series, same place and same author, before searching further.
+3. **Wide, then narrow.** About ten for a place that matters, one of them quite literal and one unexpected; three for a small one. All in a row, small, without words. Out goes, quickly: not true, no right to it, fits every competitor, only the notion.
+4. **Two or three finalists in the layout,** with real words, real crop, phone. The most beautiful alone often loses here.
+5. **Then the set:** part 2.
+6. **Write one sentence for each:** why this one, and what nearly won. It helps the next person more than a mood board. Stock: look whether a competitor uses it.
+
+**Nothing good is there:** fewer pictures. One strong picture shown large beats six fair ones; type alone beats one that is only fair. Say what would have to be taken or drawn.
+
+## 2. As a set
+Lay them all out, names covered. Hold **two or three things the same**, let the others change on purpose:
+
+| | Mostly the same | Should change |
+|---|---|---|
+| Photographs | light, treatment, nearness to people | distance, subject, moment |
+| Drawings | form, light, colours | viewpoint, subject |
+
+All the same: a catalogue. Nothing the same: a collection. **A splendid picture that breaks the set** goes, or it becomes the leading one and the rest follows it; it never stays as an exception. Count who acts and who is missing (part 4 of `what-a-picture-says.md`): that only shows in the set.
+
+**Belongs to this brand?** Three pictures as unlike as possible, without logo, among three of the nearest competitor: does somebody find ours, and by what? If only by the colour, the manner is not decided yet.
+
+## 3. Right, finished, its own
+| Level | One sees |
+|---|---|
+| **Right** | true, has a job, the thing is recognised, words can be read |
+| **Finished** | one first place; light, edge and tone are decided; nothing in it by accident; crops hold; enlarged there is no fault |
+| **Its own** | one can say it in a sentence that names the subject; a second look finds something; with the competitor's name it would be wrong |
+
+Openings and offers need the third; products to compare, steps and empty states are done with the second. A row of products that each want to be special cannot be compared.
+
+## 4. Right but weak: why, and the smallest correction
+Take away before adding. A new picture is the last line, not the first.
+
+| Seen | Mostly because | Do first |
+|---|---|---|
+| Nothing holds the eye | two first places, or none | crop to one; darken or empty the rest |
+| Could be anywhere | ground unsharp or empty, no trace of use | the place back in, or one true detail |
+| Posed | an expression instead of a task; everybody sees the camera | the moment before or after; hands |
+| Flat | thing and ground equally light | another ground or side light; not more contrast over all |
+| Swims in the page | no edge, no tone in common | edge to a text edge; ground from its quiet part |
+| Heavy, shouts at the words | strongest contrast at the picture's edge, or colour of the action in it | crop it off, take that colour back |
+| Belongs to another product | other light, distance or manner than its neighbours | another crop first, then treatment, then another picture |
+| Clever, not understood | metaphor needs words | side by side instead of replaced; else literal |
+| Drawn, but stiff | everything the same thickness, size, distance; nothing overlaps | one thing clearly larger, one overlap |
+| Overloaded | each idea of the meeting is in it | take things out until the sentence breaks, put the last one back |
+| Too smooth, too perfect | no weight, no wear, light from everywhere | one direction of light, contact with the ground, one trace; generated: also `making-pictures.md` |
+
+**Look at faults enlarged:** hands, eyes, lettering, edges of cut-outs (light seams, hair), shadows that run in two directions, feet that do not stand, things touching by accident, stripes in even areas, a joint in the middle of a face when it is cropped.
+
+## 5. The judgement
+Place · verdict (keep, adjust, replace, out) · what is seen · what it costs the person here · the smallest correction · **what must stay**. What only you like is a preference and is called so. How people read it nobody knows until some were asked: "what is this about? who is it for?", before any explanation.
+
+| Weak | Strong |
+|---|---|
+| "Feels like stock, find something more authentic" | "Adjust. Two men shake hands before a blurred office; it says 'business', not 'your tools are back by Friday'. Same shoot, picture 14: the tool with its label. Keep the side light" |
+| "Make the illustration pop" | "Adjust. Tool, hand and shelf are equally large. Hand and tool to double size, shelf cut by the edge. Two tones stay" |
+
+## What this rests on
+Fillers are passed over, pictures with information are looked at: Nielsen, in `imagery-and-motion.md`. Whether a picture is generated or taken matters less than fit and care where it stands for nothing real: 77 people in the USA, six pictures on the page of an invented company, ten seconds each (Banawa, 2026, https://nngroup.com/articles/ai-generated-images); that says nothing about pictures of goods or persons one can really meet. The rest is practice of picture editing, put in order by us; not tested with users.
+
+---
+
 ## File: `references/concepts.md`
 
 # Three concepts
@@ -278,6 +348,83 @@ Then the pictures side by side, small, names covered: can somebody say in a few 
 
 ## Show
 For each: name from the idea · where it comes from · the story in one line · what comes first and why · how a button, a list and a message look · strong at · weak at · hard to build. What was only assumed about people or a culture is said here. Recommend one and say what speaks against it. The user chooses.
+
+---
+
+## File: `references/directing-pictures.md`
+
+# Directing pictures: composition, photograph, layout
+
+For a picture whose job and idea stand. Part 1 holds for photographs and drawings, part 2 for photographs, part 3 for every picture that meets text and controls.
+
+## 1. Compose
+| Decide | One way | Other way | Goes wrong |
+|---|---|---|---|
+| **Place of the main thing** | middle: calm, facing us, survives most crops | beside the middle: it looks, points or moves somewhere, or words need the room. The room lies **in front of** it | off the middle only because of a rule of thirds |
+| **Distance** | near: touch, material, presence | far: place, size, relation | near loses where we are; far is nothing on a phone |
+| **Viewpoint** | eye level: a person like us | from above: order, overview; from below: power; straight on: exact | people from above in one group, at eye level in another |
+| **Depth** | flat, one plane: clear, graphic, exact | something in front, thing, ground: one is there | an unsharp front that hides what one came to see |
+| **Edge** | the thing whole: to judge it, to recognise it | clearly cut: nearness, force | cut at a joint, or just touching the edge |
+
+- **Off the ground by lightness first,** then by colour, sharpness, outline. Look in grey and at 80 pixels: can the thing still be named?
+- **One first place.** Faces, hands, lettering and the strongest contrast draw the eye whether wanted or not. Two of them compete: turn one, darken it, take it out.
+- **Looks and lines lead to the words or the action,** never out of the page.
+- **Everything in the frame says something or leaves it.** First clear the ground, then add at most one thing that tells about people or time.
+
+**In an interface** a picture is seen small, briefly, beside controls. What a poster may leave to the second look has to work here at the first: one thing, one relation.
+
+## 2. Direct a photograph
+**Light says most.**
+
+| Light | Gives | Costs |
+|---|---|---|
+| soft, from all sides | facts, comparison, products in a row | flat, no hour of the day |
+| from one side, a window | material, work of the hand, morning or evening | half of it in shadow; hard to repeat over months |
+| hard sun | force, heat, graphic shadows | skin and words suffer |
+| from behind | mood, outline | the thing itself is lost |
+
+**Sharpness.** Only the thing sharp: it is separated, and could be anywhere; the usual way out of a poor place. All sharp: place and use can be believed; the place must be cleared.
+
+**People get a task, not an expression.** "Close the crate and look whether the label is right", not "look confident". Looking at us: greeting, team, help. Looking at the thing: the work, the product. Real people of the subject before models, if they agree and know the use.
+
+**Colour comes from things, clothes and place,** chosen before the shot. The colour of the main action does not appear large. One treatment joins tones; it never joins viewpoints, distances or kinds of light.
+
+**The order, one line for each picture:**
+```
+place on the screen, all proportions · job (one sentence) · what must be seen, where it may be cut · moment, and the ones before and after · distance, viewpoint · light · people: who, doing what, consent · calm side for words: left, right, none · never in it
+```
+Order each scene in three distances, once without people and once with room on the other side: that costs minutes there and a new day later.
+
+**Little money:** one subject in one light at three distances before six subjects. **Pictures by users or shops:** ask for few things that can be done: beside a window, plain ground, the thing whole, as far away as the outline shows. Then the same proportion and ground for all; no filter that changes what is on sale.
+
+## 3. Into the layout
+Choose the role of the picture, then its size:
+
+| Role | Strong at | Costs, and when not |
+|---|---|---|
+| **Ground** for the whole view | place, mood, one sentence | words need a calm area in every crop: a thing that fills the frame can never be ground; not over forms, long text, changing content |
+| **Beside** words | thing and reason together | the usual look; needs an uneven division and one that leads |
+| **Cut out,** standing on the page | the thing as thing; words may come near | clean edge and one direction of shadow; not where the place is the message |
+| **Breaks out** of column or edge | the one accent of a page | the second one takes the force from the first |
+| **Small, in a row** | finding again | same distance, ground and proportion; no mood |
+
+- **Join it by an edge or a tone.** An edge in the picture (table, horizon, look) meets an edge of the text; the ground of the page comes from its quiet part. If nothing joins them, it is a picture in a box: then give it a plain one.
+- **Size follows what there is to see.** One large and few small, not three equal. A picture with nothing to discover gets smaller, not larger.
+- **Two or three proportions for the whole product,** and corners as in the system. A picture that tells something is not pressed into a circle.
+- **A veil over the picture so that words can be read** is the last means. First move the words off it, then use another crop, then another picture. If it stays: only under the words, measured at the brightest spot.
+- **The phone gets its own crop, or its own picture.** Say for each: what must stay, what may go. The thing can no longer be named at that width: nearer, or another one. In between, one picture with a fixed point holds as long as its four edges do: go round them at every width; a rim or a head that just touches needs clear room or a clear cut.
+- **Dark theme:** pictures on white shine like lamps: another ground or cut out, not a grey veil.
+- **Worst case first:** longest title, picture by a user, no picture. Holds only with the best picture: change the layout.
+
+## What this rests on
+| Used for | Source | How far it goes |
+|---|---|---|
+| Middle preferred; room in front of what faces sideways; no rule of thirds | Palmer and others, https://palmerlab.berkeley.edu/spatial.html | Laboratory, single things in an empty frame; a title or a reason can turn the preference |
+| Looks lead | Banner study 2017, https://pmc.ncbi.nlm.nih.gov/articles/PMC5454066 | 137 people, one perfume; a look towards the product made a glance at it about four times as likely, not longer |
+| Viewpoint, distance and look as relation to the viewer | Kress, van Leeuwen, "Reading Images"; angle also CDC (in `what-a-picture-says.md`) | Theory and practice; effects vary |
+| Same exposure, contrast, detail in a set | Krause, 2023, https://www.nngroup.com/articles/imagery-in-visual-design/ | Advice with examples |
+
+The tables of light and roles are practice of the trade, put in order by us.
 
 ---
 
@@ -469,11 +616,90 @@ The four sides, the card and the numbers in it are our own judgement.
 
 ---
 
+## File: `references/illustration-system.md`
+
+# An illustration system
+
+For choosing how something is drawn, for a manner of one's own, and for drawings that several people or tools make over years. It holds rules, no store of drawings. One single drawing needs only parts 1 and 3. Icons: `xnm-iconography-design`.
+
+## 1. Which kind
+First: does it have to be drawn? What can be photographed and is for sale is photographed. A drawing where something is left out on purpose, cannot be seen, or must not show a real person.
+
+| Kind | Strong at | Costs | Not when |
+|---|---|---|---|
+| **Diagram** | parts, order, cause | little mood | it is only there for mood |
+| **Line** | light, near to text, small sizes, quick to change | thin beside heavy type and photographs | it has to carry a whole view alone |
+| **Flat areas** | clear at a distance, themes, dark and light | easily anybody's: character must come from form and subject | material or depth is the point |
+| **Drawn with light, grain, brush** | time, warmth, a hand | one author; hard to extend, small sizes blur | twenty people have to add to it |
+| **Isometric** | systems, places with many parts, nothing hides anything | cold; people become pawns; tempts to fill | one person, one feeling, a phone |
+| **3D** | form, space, material, turning; one thing from many sides | model, light and camera as further rules; heavy; each change is rendered; dates fast | a flat drawing says the same. "Looks premium" is no reason |
+| **Photograph and drawing** | the real thing plus what cannot be seen | two trades; one has to lead | both are only decoration |
+
+**3D only if turning, depth or material is the content,** or one object comes back in many views. Test: draw it flat in ten minutes; is something missing that people need? 2D and 3D in one product: each has a fixed job (3D for the thing itself, 2D for steps), never by taste of the day.
+
+**As real as recognition needs, no more.** A detail that is interesting and off the subject draws away from it. Exact where people compare with the thing in their hand (which screw, which side), simple elsewhere.
+
+## 2. The grammar
+From the find and the traits of the brand (`identity.md`; part 2 of `imagery-and-motion.md`). Each line gets a value, and one of three words: **fixed**, **free within**, **never**.
+
+| Line | Decide | Example (invented: repair shops lend tools) |
+|---|---|---|
+| Form | built from which shapes, corners, how exact | fixed: outlines as cut from card, no perfect circles |
+| Line | thickness for each size, ends, open or closed | fixed: 2 px at spot, 3 px at scene, cut ends; never an outline round everything |
+| Area, light | number of tones, where light comes from, shadow | fixed: two tones, light from upper left; never a gradient |
+| Space | viewpoint, a ground or none | free within: from the front or straight from above |
+| Colour | which, how many at once, what is reserved | fixed: ink, paper, one of three; never the colours of action and error |
+| People | proportion, face, hands, what may vary | free within: age, body, dress; fixed: hands correct and busy |
+| Things | from which world | fixed: tools people here really own; never gears, clouds, plants in pots |
+| Detail | how much, where | fixed: one worn place on each tool |
+
+**One peculiarity carries the manner** (here the worn place, and cut card). Two are possible, three are a costume. It comes from the subject, works in one colour, and could not be moved to the competitor. Small heads on long limbs, floating leaves and blobs, smooth plastic figures belong to nobody.
+
+**Fixed too much:** every picture the same, and new subjects cannot be drawn. **Too little:** a collection. When in doubt fix form, light and colour, leave viewpoint and subject free.
+
+## 3. Sizes are levels, not scales
+| Level | Holds | Where |
+|---|---|---|
+| **Spot** | one thing, one idea, no place; recognisable at its real size | message, banner, small empty state |
+| **Scene** | one action, one place, at most two people | first use, empty main screen, explanation |
+| **Opening** | a story or metaphor with a second look | start, campaign, few times in a product |
+
+Each level is drawn for itself: smaller means fewer things and a relatively stronger line. Fixed sizes for each level, few; one product uses 72, 144 and 288 px (GitLab). Error, payment, bad news: a spot that helps, or none. The same person sees it daily: smaller, quieter, or none.
+
+## 4. Make it hold
+1. **Try it on the three hardest,** not on the welcome: a person using the thing; a notion nobody can see; the sad case (refused, lost, over). A manner that can only be cheerful is not finished. Turning the cheerful thing upside down is no sad case: at small size nobody knows what it is.
+2. **Seen in the product:** beside its type, icons and photographs, light and dark, at real size. Line and corners answer the type and the icons without copying them.
+3. **Let somebody else draw the fourth** from the written rules alone, or a tool from rules and approved ones. Lay the four in a row without names: can one tell which is the foreign one, and by what? That line of the grammar is missing.
+4. **Parts to combine, or drawn anew?** Parts (hands, tools, places) for spots: quick, even, soon the same. Scenes are composed anew. A figure with exchanged heads is seen as such after the third.
+5. **Say who decides,** when no drawing is needed, where the sources lie, whose rights they are, and how one asks for a new one.
+
+**An old set:** first take out what has no job; often half is gone. Then new manner by whole areas, the most seen first, never one new beside three old in the same view. A changed colour does not join two manners.
+
+## What this rests on
+| Used for | Source | How far it goes |
+|---|---|---|
+| Interesting details off the subject cost understanding | Sundar, Adesope, 2020, https://news.wsu.edu/press-release/2020/03/19/seductive-details-inhibit-learning | 58 studies, over 7,500 students; about learning, carried over to explaining drawings |
+| Literal for the complicated, metaphor for the large ones; few or many tones by level | IBM Design Language, https://www.ibm.com/design/language/illustration/tips-and-techniques | Platform practice |
+| Few fixed sizes | GitLab, https://design.gitlab.com/product-foundations/illustration | One product, looked at in December 2026 |
+
+Kinds, grammar and the test with a fourth drawing are our own judgement from practice.
+
+---
+
 ## File: `references/imagery-and-motion.md`
 
 # Imagery and motion
 
 How to choose, shape, join and criticise photographs, illustrations and movement for this product and this brand. Its neighbours hold the rest: making or fetching a picture `making-pictures.md`; crops, formats, text alternatives, failure `images.md` of `xnm-spec-writer`; durations, easing, less motion `xnm-motion-design-spec`; icons `xnm-iconography-design`; charts `xnm-data-visualization-design`.
+
+**Deeper, one page for one question,** and only when parts 1 to 4 do not settle it:
+
+| The question | Open |
+|---|---|
+| What should the picture say; a metaphor; a series that tells; people and cultures | `what-a-picture-says.md` |
+| How to compose, photograph or crop it; how it joins layout and phone | `directing-pictures.md` |
+| Which kind of drawing, 2D or 3D; a manner several people can draw in | `illustration-system.md` |
+| Which of many; do they belong together; right but weak | `choosing-pictures.md` |
 
 ## 1. Choose: does it have a job
 Finish one sentence for each. **Picture:** "From this the person sees that …, and can then …" **Motion:** "Without it the person would not notice or understand that …" Nothing true comes out: leave it away. None is as good an answer as any other.
@@ -496,7 +722,7 @@ A trait of the brand is not a style. Carry it through until somebody could draw 
 | "Exact": parts are measured to a tenth | straight on, even light, the scale in view | short, straight, stops without swinging |
 | "By hand": each piece is different | close, light from one side, traces of work left in | follows the hand; settles softly |
 
-Then settle for all pictures: subject and moment · viewpoint and distance · light · colour, and which colour stays reserved for the action · material, or how it is drawn · what never appears. For all motion: what moves · from where to where · its manner in three words · what never moves. These are the lines Illustration, Photography and Motion in `brief.md`. A line that fits every competitor too is not decided yet.
+Then settle for all pictures: subject and moment · viewpoint and distance · light · colour, and which colour stays reserved for the action · material, or how it is drawn · what never appears. For all motion: what moves · from where to where · its manner in three words · what never moves. These are the lines Illustration, Photography and Motion in `brief.md`. A line that fits every competitor too is not decided yet. **A manner of its own** is two or three of these held in every picture, not all of them; it is there when somebody finds ours among a competitor's with the logo covered.
 
 ## 3. Join: one scene
 - **One leads.** In each view either the picture, the words or the movement is first; the others hold still or step back.
@@ -516,7 +742,7 @@ Look at pictures in the layout, small and enlarged, in both windows. Judge motio
 | Does it show this thing, this change, not anybody's? | **Replace,** with the sentence of part 1 for the new one |
 | Does it belong to the others and to the brand's decisions? | **Adjust;** else replace |
 | Does it hold with its words, in both windows, on repetition? | **Adjust** crop, place, length |
-| All yes | **Keep,** and say what it does |
+| All yes | **Keep,** and say what it does. Right, but weak or anybody's: part 4 of `choosing-pictures.md` |
 
 A finding names the place, the verdict and what it costs the person here. "Looks like AI", "dated" and "make it livelier" are none; a hand with six fingers, a product that does not exist or a menu one waits for every time are.
 
@@ -534,7 +760,7 @@ People look at pictures that carry information and pass over fillers: Nielsen, 2
 
 # Getting or making a picture
 
-Open this only when a photograph or illustration is really needed (part 1 of `imagery-and-motion.md`) and its direction stands (part 2).
+Open this only when a photograph or illustration is really needed (part 1 of `imagery-and-motion.md`) and its direction stands (part 2). What it says is still open: `what-a-picture-says.md`; viewpoint, light or crop: `directing-pictures.md`. A better prompt repairs neither.
 
 ## Where it comes from
 A tool the user or project named goes first. Otherwise the first that fits:
@@ -633,6 +859,100 @@ References that contradict each other: name the contradiction and choose by the 
 6. **Name the price:** which screens, components and pictures have to follow, and what looks wrong in the meantime.
 
 Facts, prices, texts and functions do not change with the look.
+
+---
+
+## File: `references/what-a-picture-says.md`
+
+# What a picture says
+
+For a picture that has a job (part 1 of `imagery-and-motion.md`) but no idea yet; for a metaphor, a series that tells something, or people and cultures in pictures. Open the part you need. How it is taken or drawn: `directing-pictures.md`, `illustration-system.md`.
+
+## 1. Three readings
+Write them before choosing, and again before keeping:
+
+| Reading | Example |
+|---|---|
+| **Shown:** what anybody could list | a woman, a laptop, a window, morning |
+| **Understood:** what these people conclude, here | works alone, young, has time |
+| **Promised:** what the product now claims | "this is done in peace, in five minutes" |
+
+The third must be the one wanted, and true. A picture always allows several readings; the words decide how many are left:
+
+| Words and picture | For | Goes wrong when |
+|---|---|---|
+| The words **fix** one reading | proof, instruction, risk, anything to decide by | they only name what one sees anyway |
+| Each gives **half**, the sense comes from both | an opening, a story, a campaign | one half is missing: picture not loaded, read aloud, cropped. Fact and action therefore always stand in the words |
+| Both say **the same** | never | one of them goes, mostly the picture |
+
+**A trace often says more than the thing or a sign:** flour on the counter, a folded corner, an empty cup. It shows that something has happened, and it belongs to this place. But it needs size and surroundings: as a spot of 72 px a ring left by a cup is an oval, and the cup itself is better. An agreed sign (padlock, tick) is quickest and least your own: leave it to the icons.
+
+## 2. Literal or metaphor
+**Literal is the default.** A metaphor when the thing cannot be seen, or its honest picture is the same for all competitors, **and** people have a moment to look, **and** a wrong reading costs nothing. Not for error, payment, consent, health results, safety or instructions.
+
+1. **Say it as a sentence:** "A is like B, because both …" The end of the sentence is the one thing to be understood. No end, no metaphor.
+2. **B from the everyday life of these people,** something one can touch. Write down what else B brings: a shield also says that there is danger, a money box is there to be broken. If the unwanted part is stronger, take another B.
+3. **Play it through all states:** nothing yet, half, done, failed, taken back. A plant that grows with every payment has to die when somebody cannot pay. If one state hurts or is absurd, use it for one picture and not for the product.
+4. **Choose how the two are joined:**
+
+| Joined | Effect | Use |
+|---|---|---|
+| side by side | understood at once, little surprise | explaining, small sizes |
+| grown into one, both still seen | a second look that is rewarded | openings; needs size and clean drawing |
+| one stands for the other, which is absent | the missing one has to be guessed | only where page and words name it |
+
+5. **One world for one product.** A path in the introduction, a plant in the progress and a rocket at the end are three.
+
+Rocket, light bulb, handshake, puzzle, summit: they name the notion, never the product. **Test:** five seconds without words, "what is this about?"; then with the words. If it needs a caption that explains it, go back to literal. Nobody asked: "assumed".
+
+## 3. The moment, and the series
+**One picture holds one moment;** the person adds the rest. The peak leaves nothing to add.
+
+| Moment | Says | For |
+|---|---|---|
+| just before: the hand above the bell | expectation | invitation, nothing here yet |
+| the decisive grip | how it is done | instruction |
+| just after: the boots by the door | it has worked; what it took | offer, result, confirmation |
+
+**A series:**
+- From one picture to the next change **one** of these: moment, distance, subject, place. What stays the same makes the change readable.
+- Wide, middle, near: where are we, who does what, the proof. Only middle distance is the usual reason why a series is dull.
+- Take each picture away once. The story still runs: it stays away.
+- On a screen people skip, come in the middle and stop early: each picture also holds alone, and the first already says what the thing is.
+- The last one leads into the product itself: the real first screen or the real thing, not another drawing of joy.
+
+## 4. People and cultures
+**Does a person have to be there?** Hands, the place, the thing in use often say more and cast nobody. A person where it is about a relation, about size, or about who will be there for you.
+
+Look at the **whole set**, not at one picture:
+
+| Look at | Ask |
+|---|---|
+| Who acts | Who does, knows, decides? Who is helped, watched, or decorates? Always the same group? |
+| How one looks at them | From above, from below, at eye level; near or far; do they look at us or are they looked at? The same for all groups? |
+| Setting | An ordinary day now, or always festival dress, poverty, village? |
+| Details | Sockets, uniforms, traffic side, money, gestures, how a table is laid. One wrong detail makes it a foreign picture |
+| Who is missing | Which of the real users never appear: age, body, disability, skin, kind of work? |
+
+- **Exact beats symbolic.** One kitchen that somebody there would recognise, not a flag, a hat or a pattern. The group mixed by quota and smiling in every picture is a cliché too.
+- **Drawing everybody blue and without a face does not answer the question.** Hair, clothes and roles still tell. Vary what people do before what colour they have.
+- **Light is set for the darkest and the lightest skin in the picture,** and both are looked at on a real screen.
+- **Nobody's face beside illness, debt, crime or violence** unless this person agreed to this use. A general release is not enough.
+- **Until somebody who belongs to them has seen it, it is "assumed".** One person is no proof for a country.
+
+**One set for all markets, or several?** The same everywhere: idea, viewpoint, light, manner. Exchanged: people, homes, food, money, gestures, as soon as the picture shows daily life. The thing itself mostly stays. There is no recipe such as "Asia wants more background": measured differences are small and overlap (below). What holds in a market: `xnm-market-culture` of globalization-skills, if installed; without it, name it as open.
+
+## What this rests on
+| Used for | Source | How far it goes |
+|---|---|---|
+| What is shown and what is understood; words that fix or complete | Barthes, "Rhetoric of the Image", 1964 | Theory, from one advertisement |
+| Three ways of joining | Phillips, McQuarrie, "Beyond Visual Metaphor", 2004 | An order of advertisements by how much they ask of the viewer |
+| Grown into one is liked most, replaced least and harder to understand | Study of 2020, https://pmc.ncbi.nlm.nih.gov/articles/PMC7235424 | 43 students, 28 printed advertisements; not interfaces |
+| The moment before the peak | Lessing, "Laocoon", 1766 | Theory of painting and sculpture |
+| Dignity, angle, consent for this use | CDC, guiding principles for visual products, https://www.cdc.gov/globalhealth/equity/guide/visual-products.html | Practice of a health authority |
+| Differences between cultures are small | Profile pictures, East Asia and USA, https://pmc.ncbi.nlm.nih.gov/articles/PMC3505229 | 200 and 312 young people; the face took 7.5 to 8.8 % of the picture against 12.4 to 12.7 %; under 5 % of the variation goes with culture |
+
+The conditions, the states and the questions in the tables are our own judgement.
 
 ---
 

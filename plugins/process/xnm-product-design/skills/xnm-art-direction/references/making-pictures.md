@@ -1,6 +1,6 @@
 # Getting or making a picture
 
-Open this only when a photograph or illustration is really needed (part 1 of `imagery-and-motion.md`) and its direction stands (part 2).
+Open this only when a photograph or illustration is really needed (part 1 of `imagery-and-motion.md`) and its direction stands (part 2). What it says is still open: `what-a-picture-says.md`; viewpoint, light or crop: `directing-pictures.md`. A better prompt repairs neither.
 
 ## Where it comes from
 A tool the user or project named goes first. Otherwise the first that fits:
