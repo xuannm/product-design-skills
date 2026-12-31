@@ -1,0 +1,142 @@
+== pack 240 | A general skill in the middle knows how to look. A pack laid over it adds the users, rules and typical mistakes of a field. The stricter rule wins.
+t 20 30 "The craft, and the field on top" b
+box 50 124 300 46 "general skill: how to look at a form" s
+box 50 70 300 46 "pack: what a form for a loan must say" a
+line 360 147 400 147 q
+line 360 93 400 93 a
+t 406 98 "field" sa
+t 406 152 "craft" sq
+t 20 200 "Where they differ, the stricter one holds." s
+t 20 222 "No pack? Then it says what a specialist should look at" sq
+
+== fintech-pack 236 | Between pressing pay and money arriving lies a time in which nobody knows. Three words for three states: sent, pending, arrived.
+t 20 30 "Where is my money now?" b
+box 20 60 110 44 "sent" s
+box 184 60 110 44 "pending" ow
+box 350 60 110 44 "arrived" a
+line 132 82 180 82 >
+line 296 82 346 82 >
+t 240 126 "hours, or a night" msw
+t 20 164 "“Done” may stand only here" s
+line 210 160 400 160 400 110 a>
+t 20 212 "An error costs money, a doubt costs a second payment" sq
+
+== health-pack 236 | Two readings of the same line. 2.5 mg read without its point becomes 25. In health the unclear is dangerous.
+t 20 30 "Read wrongly is taken wrongly" b
+box 20 60 130 60 "2.5 mg" o
+line 152 78 206 70 a>
+line 152 104 206 122 w>
+t 214 74 "2.5 mg" a
+t 214 128 "25 mg" hw
+t 300 126 "tired, small letters" sw
+t 20 170 "Read by people who are ill, afraid or helping others" s
+t 20 212 "The design checks clearness. The medicine is for experts." sq
+
+== ecommerce-pack 236 | The price on the product page and the price at the end. Between them delivery and a fee appear, and the basket is left.
+t 20 30 "The price is a promise" b
+box 20 90 100 70 "29.00" 
+line 124 125 160 125 >
+box 166 80 100 80 "29.00|+ 4.90" 
+line 270 125 306 125 w>
+box 312 60 100 100 "29.00|+ 4.90|+ 1.50" ow
+t 70 180 "product" msq
+t 216 180 "basket" msq
+t 362 180 "last step" msw
+t 20 214 "All of it early, or trust ends at the last step" sq
+
+== saas-pack 236 | Three roles look at the same page. The buyer, the administrator and the one who works there all day want different things.
+t 20 30 "Who pays is not who uses" b
+box 20 60 136 56 "Buyer|is it worth it?" s
+box 172 60 136 56 "Administrator|who may do what?" s
+box 324 60 136 56 "Everyday user|get it done" as
+line 88 118 200 150 q
+line 240 118 240 150 q
+line 392 118 280 150 q
+box 160 154 160 34 "the same page" os
+t 20 216 "One click here can touch four hundred people" sq
+
+== travel-pack 236 | A journey as a line from dream to coming home. The booking is a short moment, most of the trouble lies after it.
+t 20 30 "The booking is the smallest part" b
+box 30 84 120 32 "dream, compare" s
+box 156 84 50 32 "book" as
+box 212 84 130 32 "change, delay" osw
+box 348 84 102 32 "back home" s
+t 277 140 "abroad, no network," msw
+t 277 158 "with children" msw
+t 20 206 "Whose time zone? Which part can be refunded?" sq
+
+== mobility-pack 236 | One ride with two people. What makes the rider quick can hurry the driver. The app stands between them.
+t 20 30 "Two people in one ride" b
+dot 60 100 20 o
+t 60 140 "rider" m
+dot 420 100 20 o
+t 420 140 "driver" m
+box 170 76 140 48 "the app" a
+line 82 100 166 100 a<>
+line 314 100 398 100 a<>
+t 124 88 "how soon?" msq
+t 460 66 "what do I earn?" esq
+t 460 162 "on a bicycle, in the rain" esw
+t 20 212 "Every gain on one side is asked about on the other" sq
+
+== property-pack 236 | A flat is looked at for minutes and lived in for years. On the first day pictures count, afterwards bills, repairs and neighbours.
+t 20 30 "Seen for minutes, lived in for years" b
+box 20 70 60 50 "seek" as
+box 86 70 374 50 "live: bills, repairs, keys, neighbours" s
+t 20 146 "large numbers," sq
+t 20 164 "false offers" sw
+t 200 146 "who pays for the repair?" sq
+t 200 164 "who may open the door?" sw
+t 20 210 "Once in a life for one, every day for the agent" sq
+
+== smart-home-pack 236 | One house, several people. One turned the heating down from afar, another sits in the cold and does not know why.
+t 20 30 "A house has more than one user" b
+box 60 60 200 100 "" o
+t 160 82 "17°" hw
+t 160 110 "“Why is it cold?”" ms
+dot 160 136 9 o
+dot 400 100 9 o
+line 386 104 266 110 w>
+t 400 134 "from the office" msq
+t 332 90 "“save!”" msw
+t 60 186 "It must also work by hand, and without the cloud" s
+t 20 216 "Who may do what, and who gets to know it?" sq
+
+== robotics-pack 240 | A robot at a crossing with a passer by who has never bought it. Its light says what it will do next.
+t 20 30 "It meets people who never chose it" b
+box 40 80 80 60 "robot" a
+line 124 110 230 110 a>
+dot 330 100 12 o
+line 330 112 330 146
+line 316 126 344 126
+t 80 164 "will turn left" msa
+t 330 170 "a passer-by" msq
+t 180 100 "what will it do?" msw
+t 20 200 "Words on a display help only the owner." s
+t 20 222 "And stopping must always work, for everybody" sq
+
+== privacy-pack 236 | Data on a way: asked for, used, passed on, deleted. At each point one question. Consent at the beginning alone does not answer the others.
+t 20 30 "Not one yes, but a whole way" b
+box 20 60 98 44 "ask" a
+box 134 60 98 44 "use" s
+box 248 60 98 44 "pass on" sow
+box 362 60 98 44 "delete" s
+line 119 82 131 82 >
+line 233 82 245 82 >
+line 347 82 359 82 >
+t 69 126 "do we need it?" msq
+t 183 126 "only for this?" msq
+t 297 126 "does she know?" msw
+t 411 126 "really gone?" msq
+t 20 168 "What was never collected cannot be lost" 
+t 20 210 "“No” has to be as easy as “yes”" sq
+
+== legal-pack 236 | The design points at a risk, a person of the law decides. The skill stands on the left of the line.
+t 20 30 "It points. It does not judge." b
+box 20 60 180 70 "seen: the end of the|trial is not named" sow
+line 204 95 262 95 >
+box 268 60 192 70 "a lawyer decides:|is this allowed here?" s
+line 234 50 234 140 qd
+t 110 154 "with place and source" msq
+t 364 154 "for this market, today" msq
+t 20 206 "Laws change. Each date is looked up anew." sq

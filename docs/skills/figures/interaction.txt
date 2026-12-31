@@ -1,0 +1,123 @@
+== gulfs 240 | A person and a system, with a gap between them in both directions. Going there: what can I do here? Coming back: what has happened?
+t 20 30 "Two gaps to bridge" b
+box 20 84 100 76 "Person|with a goal" o
+box 360 84 100 76 "System" a
+curve 124 96 240 66 356 96 a>
+curve 356 148 240 178 124 148 a>
+t 240 56 "What can I do here?" m
+t 240 204 "What has happened?" m
+t 240 126 "every skill builds one of the bridges" msq
+
+== interaction-flow-design 244 | A straight way from wish to done, with three bends: back, broken off, no answer. Each bend returns to the way with everything kept.
+t 20 30 "The way, and every way it can bend" b
+box 20 60 84 40 "Want" o
+box 138 60 84 40 "Choose" a
+box 256 60 84 40 "Pay" a
+box 374 60 86 40 "Done" a
+line 106 80 134 80 a>
+line 224 80 252 80 a>
+line 342 80 370 80 a>
+curve 280 102 240 140 190 104 >
+t 240 156 "back: all kept" msq
+curve 320 102 344 134 330 160 w
+t 330 178 "no answer?" mw
+t 330 196 "“We are asking the bank”" msa
+t 20 226 "Never call it done before it is" sq
+
+== form-design 244 | Nine fields are questioned. Each is asked who uses the answer. Four stay. The one that can exclude somebody comes first.
+t 20 30 "Who uses this answer?" b
+box 20 54 150 26 "Date of travel" s
+box 20 84 150 26 "Email" s
+box 20 114 150 26 "Name" s
+box 20 144 150 26 "Title" sow
+box 20 174 150 26 "How did you hear?" sow
+line 176 128 206 128 a>
+box 214 54 246 34 "Passport valid 6 months?" as
+t 214 106 "first, because it can stop everything" sa
+box 214 122 120 32 "Date" s
+box 340 122 120 32 "Name" s
+box 214 160 246 32 "Email: we send the ticket there" s
+t 20 228 "Every field costs, and each error twice" sq
+
+== states-and-feedback-design 250 | One screen in six states: ideal, empty, loading, partly there, too much, failed. Only the first is usually drawn.
+t 20 30 "Five states nobody drew" b
+box 20 50 140 70 "Ideal" a
+box 170 50 140 70 "Empty|What is this for?" sd
+box 320 50 140 70 "Loading|still there?" sd
+box 20 134 140 70 "Half there|which half?" sd
+box 170 134 140 70 "Too much|names of 60 letters" sd
+box 320 134 140 70 "Failed|what is safe?" sdw
+t 20 232 "Ideal is a state like the others, only rarer than you think" sq
+
+== microinteraction-design 236 | A circle of four: trigger, rule, answer, repetition. The answer comes within a tenth of a second.
+t 20 30 "One small moment, four parts" b
+box 40 60 120 40 "Trigger" a
+box 300 60 120 40 "Rule" 
+box 300 150 120 40 "Answer" 
+box 40 150 120 40 "Next time" 
+line 162 80 296 80 a>
+line 360 102 360 146 >
+line 298 170 164 170 >
+line 100 148 100 104 >
+t 230 72 "touch" msq
+t 372 130 "< 0.1 s" sa
+t 230 190 "quieter each time" msq
+t 20 222 "The first may explain, the hundredth must be fast" sq
+
+== motion-design-spec 236 | Two curves of place against time. Coming in starts fast and settles softly. Going out starts softly and leaves fast.
+t 20 30 "Motion answers: where did it come from?" b
+line 40 60 40 170 210 170 q
+curve 40 170 60 118 90 86 130 70 210 62 a
+t 125 192 "comes in: brakes" msa
+line 270 60 270 170 440 170 q
+curve 270 170 330 164 370 146 402 112 420 62 a
+t 355 192 "goes out: speeds up" msa
+t 48 56 "place" sq
+t 214 186 "time" sq
+t 20 220 "No answer to give? Then it is only waiting" sq
+
+== input-and-gesture-design 236 | A small cross drawn 16 wide has a target of 48. A finger covers about nine millimetres. A swipe has a visible button that does the same.
+t 20 30 "The finger is larger than the sign" b
+box 40 60 96 96 "" d
+line 76 96 100 120 a
+line 100 96 76 120 a
+t 88 176 "drawn 16, touched 48" msq
+box 210 66 180 48 "Milk" ol
+line 340 90 286 90 a>
+box 396 66 60 48 "Delete" as
+t 210 138 "swipe: quick, and hidden" sq
+box 210 150 180 48 "Milk" ol
+t 370 180 "⋮" ha
+t 398 178 "same," sq
+t 398 194 "visible" sq
+t 20 220 "Every gesture has a twin you can see" sq
+
+== notification-design 244 | Four fields: does the person have to act, and does it lose value with time. Only both together may interrupt.
+t 20 30 "May it interrupt?" b
+t 210 56 "cannot wait" msq
+t 370 56 "can wait" msq
+box 136 66 154 56 "Interrupt|“Gate has changed”" as
+box 298 66 154 56 "Keep it there|“Bill is ready”" s
+box 136 130 154 56 "Show quietly|“Taxi is near”" s
+box 298 130 154 56 "Do not send|“We miss you”" sow
+t 20 98 "must act" s
+t 20 162 "need not" s
+t 20 224 "Would they have asked for it?" sq
+
+== onboarding-design 236 | Two ways to the first value. One goes over tour, account, questions and permission. The other begins with an example and asks for the account when there is something to keep.
+t 20 30 "How far is it to the first good moment?" b
+box 20 56 76 34 "Tour" sow
+box 104 56 76 34 "Account" sow
+box 188 56 76 34 "Questions" sow
+box 272 56 76 34 "Allow?" sow
+dot 420 73 14 o
+line 350 73 402 73 wd>
+box 20 126 100 34 "Example" as
+dot 180 143 14 a
+line 122 143 162 143 a>
+t 206 138 "first invoice sent" sa
+line 206 150 330 150 q
+box 336 126 120 34 "Save? Account" s
+t 180 178 "value" msa
+t 420 104 "value" msq
+t 20 216 "Teach when it is needed, not before" sq

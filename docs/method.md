@@ -57,6 +57,8 @@ How the library works and why it was built like this. For everyday use you need 
 - It writes nothing into your files before your yes.
 - Results vary between runs and models.
 
+**Go deeper:** [the lectures](skills/README.md) take every skill by itself, with the theory it stands on.
+
 ---
 
 © 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

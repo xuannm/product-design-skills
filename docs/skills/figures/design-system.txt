@@ -1,0 +1,131 @@
+== system-layers 236 | Four layers, tokens, components, patterns and products. A decision goes up once from below, needs come down from above.
+t 20 30 "Decide once, use everywhere" b
+box 60 50 360 34 "Products: what people touch" o
+box 60 88 360 34 "Patterns: how a problem is solved" s
+box 60 126 360 34 "Components: parts with a contract" s
+box 60 164 360 34 "Tokens: decisions with a name" a
+line 40 196 40 54 a>
+line 440 54 440 196 >
+t 40 218 "decisions" msa
+t 440 218 "needs" msq
+
+== design-system-foundations 236 | Thirty seven buttons were counted in the products. Eight remain that differ in meaning.
+t 20 30 "Count first" b
+box 20 56 46 20 "" o
+box 72 54 52 24 "" o
+box 130 58 40 18 "" a
+box 176 54 48 26 "" ow
+box 20 86 52 22 "" a
+box 78 84 40 28 "" o
+box 124 88 48 20 "" ow
+box 178 86 46 22 "" o
+box 20 118 40 24 "" ow
+box 66 116 56 28 "" a
+box 128 120 44 20 "" o
+box 178 118 46 24 "" a
+t 122 172 "37 buttons" mw
+line 240 98 290 98 a>
+box 306 60 150 30 "Main" a
+box 306 96 150 30 "Second" o
+box 306 132 150 30 "Danger" ow
+t 380 184 "8, each with a meaning" msa
+t 20 218 "The number convinces, a principle does not" sq
+
+== concept-to-system 236 | From one agreed screen come decisions, then parts. The proof is a screen nobody had planned.
+t 20 30 "The proof is a screen nobody planned" b
+box 20 60 90 80 "one agreed|picture" os
+line 112 100 136 100 >
+box 140 60 90 80 "decisions,|reasons" s
+line 232 100 256 100 >
+box 260 60 80 80 "parts" s
+line 342 100 366 100 a>
+box 370 60 90 80 "a new|screen" a
+t 415 164 "still itself?" msa
+line 415 172 415 192 185 192 185 146 wd>
+t 300 212 "if not, a decision is missing" msw
+
+== design-tokens 240 | Without names a blue stands in forty places. With a name it stands in one, and forty places ask for the name.
+t 20 30 "A name in between" b
+box 20 60 60 26 "#25E" osw
+box 86 60 60 26 "#25E" osw
+box 152 60 60 26 "#24E" osw
+box 20 92 60 26 "#25E" osw
+box 86 92 60 26 "#26F" osw
+box 152 92 60 26 "#25E" osw
+t 116 142 "40 places, 3 blues" msw
+box 330 56 130 30 "blue 600" os
+box 330 106 130 30 "action, main" as
+box 250 156 60 26 "" 
+box 322 156 60 26 "" 
+box 394 156 60 26 "" 
+line 395 102 395 90 a>
+line 280 152 350 140 q
+line 352 152 378 140 q
+line 424 152 410 140 q
+t 20 200 "It says what it is for: “action”, not “blue”." s
+t 20 222 "Then the blue may become green" sq
+
+== component-spec 240 | A button taken apart: sign, label, area to touch. Beside it the questions of the contract: what if the label is long, if it loads, if nobody may press it?
+t 20 30 "A part is a contract" b
+box 40 80 170 50 "" d
+box 50 88 150 34 "Send" a
+dot 72 105 6 o
+line 72 86 72 66 q
+t 72 60 "optional" msq
+line 125 86 125 66 q
+t 140 60 "label" msq
+t 125 150 "touch: 48 high" msq
+box 250 54 210 28 "What if the text is long?" s
+box 250 88 210 28 "What while it loads?" s
+box 250 122 210 28 "How with the keyboard?" s
+box 250 156 210 28 "When take another part?" s
+t 20 216 "The drawing shows one moment, the contract all of them" sq
+
+== design-library-structure 232 | A designer searches for a button. Found in ten seconds it stays connected. Not found, a copy is made, detached from the system.
+t 20 30 "What is not found is built again" b
+box 20 84 110 44 "“button”" o
+line 132 98 176 76 a>
+line 132 114 176 142 w>
+box 180 52 130 44 "found: 10 s" as
+box 180 122 130 44 "not found" osw
+line 312 74 336 74 a>
+line 312 144 336 144 w>
+box 340 52 120 44 "stays|connected" s
+box 340 122 120 44 "a copy, and|on its own" sow
+t 20 206 "Same name in design and in code" sq
+
+== pattern-library 236 | Three screens ask before deleting in three ways. The pattern holds the problem, one solution with its reason, and when not to use it.
+t 20 30 "One problem, solved once" b
+box 20 54 130 32 "“Sure?”" os
+box 20 92 130 32 "“OK / Cancel”" os
+box 20 130 130 32 "nothing asked" osw
+line 154 108 184 108 a>
+box 190 54 270 108 "Can it be undone?|Yes: do it, offer Undo.|No: say what is lost,|and name the act on the button." as
+t 325 184 "with its reason, so one may depart" msq
+t 20 216 "It comes back, it works, and it says when not" sq
+
+== theming-multibrand 240 | Two brands share the skeleton: structure, behaviour, meaning of red. They differ in colour, type and corners. A contract says what each must fill in.
+t 20 30 "One skeleton, two faces" b
+box 20 54 200 60 "Brand A" a
+box 260 54 200 60 "Brand B" ow
+t 240 88 "≠" m
+line 120 116 120 136 q
+line 360 116 360 136 q
+box 20 140 440 50 "shared: structure, behaviour, meaning of red,|contrast, names" s
+t 20 214 "What varies has a name, a type and a limit" sq
+
+== design-system-governance 240 | A need comes in. Can a part do it? Use it. With a small addition others want too? Contribute. New, and shared or hard to get right? Propose. Otherwise build it locally and look again.
+t 20 30 "What happens to a new need?" b
+box 20 56 210 32 "A part can do it" s
+box 270 56 190 32 "Use it" as
+box 20 94 210 32 "Nearly, others need it too" s
+box 270 94 190 32 "Extend it" as
+box 20 132 210 32 "New, shared or risky" s
+box 270 132 190 32 "Propose it" as
+box 20 170 210 32 "Only here" s
+box 270 170 190 32 "Build it here, write it down" os
+line 232 72 266 72 >
+line 232 110 266 110 >
+line 232 148 266 148 >
+line 232 186 266 186 >
+t 20 226 "An answer in days, or teams go their own way" sq

@@ -1,0 +1,184 @@
+== design-thinking-plan 236 | Two diamonds. The first opens and closes on the problem, the second opens and closes on the solution. An arrow goes back from the end to the middle.
+t 20 30 "Open twice, close twice" b
+line 30 116 130 60 230 116 130 172 30 116 a
+line 250 116 350 60 450 116 350 172 250 116 a
+t 130 112 "Which" m
+t 130 130 "problem?" m
+t 350 112 "Which" m
+t 350 130 "solution?" m
+line 440 146 440 206 240 206 240 150 wd>
+t 340 198 "the test says: wrong problem" msw
+
+== workshop-plan 236 | Three phases on a time line: everybody alone in silence, then sharing, then deciding. If talk comes first, one loud voice sets the direction.
+t 20 30 "Alone first, then together" b
+box 20 56 130 60 "In silence|everybody writes" as
+box 166 56 130 60 "Share|group, discuss" s
+box 312 56 148 60 "Decide|vote, then name|who does what" s
+line 20 134 460 134 q>
+t 20 164 "Talk comes first:" w
+dot 180 160 14 w
+dot 214 160 5 q
+dot 234 160 5 q
+dot 254 160 5 q
+dot 274 160 5 q
+t 292 165 "one voice, five nods" w
+t 20 212 "No result you could name? A letter would do." sq
+
+== ideation 236 | First many different ideas spread out without judgement, then criteria narrow them to two or three directions. Judging too early leaves only the obvious one.
+t 20 30 "First many, then few" b
+line 30 118 230 58
+line 30 118 230 178
+line 230 58 420 100
+line 230 178 420 136
+line 230 52 230 184 qd
+dot 110 112 5 a
+dot 140 130 5 a
+dot 165 98 5 a
+dot 185 140 5 a
+dot 205 86 5 a
+dot 205 118 5 a
+dot 200 160 5 a
+dot 300 108 5 a
+dot 330 128 5 a
+dot 400 108 7 a
+dot 400 128 7 a
+t 120 206 "nobody judges" msq
+t 340 206 "criteria judge" msq
+
+== technical-input-to-design 236 | On the left what the system can do: answers in up to nine seconds. In the middle the person's view. On the right what the design makes of it: say it is on its way and let them go on.
+t 20 30 "A limit is material, not an excuse" b
+box 20 58 130 76 "The system:|answers in up|to 9 seconds" s
+box 175 58 130 76 "The person:|has it worked?" s
+box 330 58 130 76 "The design:|“on its way”,|and go on" as
+line 152 96 171 96 >
+line 307 96 326 96 a>
+line 85 138 85 170 d
+t 20 188 "stated, inferred or not known?" sw
+t 20 216 "What nobody knows is a question to engineering" sq
+
+== information-architecture 244 | The same 12 things ordered by department and by what people want to do. Only the second lets a newcomer guess where the invoice is.
+t 20 30 "Structure first, menu later" b
+t 20 58 "by department" sq
+box 20 68 96 32 "Finance" os
+box 20 106 96 32 "Logistics" os
+box 20 144 96 32 "Service" os
+t 130 128 "Where is" s
+t 130 144 "my invoice?" sw
+t 270 58 "by what people do" sa
+box 270 68 190 32 "Order" s
+box 270 106 190 32 "Pay and prove" as
+box 270 144 190 32 "Send back" s
+t 270 198 "invoice, receipt, tax" sa
+t 20 226 "The menu shows a part of the structure" sq
+
+== content-strategy 236 | One hundred pages are sorted. Thirty are kept, twenty improved, fifteen merged, thirty five taken away after a check.
+t 20 30 "Less, and somebody looks after it" b
+box 20 60 130 50 "keep 30" a
+box 154 60 86 50 "better 20" s
+box 244 60 64 50 "join 15" s
+box 312 60 148 50 "remove 35?" ow
+line 386 112 386 136 w>
+t 386 154 "Links? A duty to keep it?" msw
+line 85 112 85 136 >
+t 20 154 "owner and next date" s
+t 20 206 "No owner, and it is old in a year" sq
+
+== prototype-plan 240 | Four sliders, look, content, interaction and breadth. For the question can they find it only the content stands high, the rest low.
+t 20 30 "“Can they find it?”" b
+t 20 74 "Look"
+t 20 108 "Words"
+t 20 142 "Interaction"
+t 20 176 "Breadth"
+line 130 69 440 69 q
+line 130 103 440 103 q
+line 130 137 440 137 q
+line 130 171 440 171 q
+dot 160 69 9 q
+dot 420 103 9 a
+dot 270 137 9 a
+dot 220 171 9 a
+t 440 60 "grey boxes will do" esq
+t 20 218 "Only as real as the question needs" sq
+
+== figma-to-prototype 236 | A picture of a form shows one moment. In a working prototype the person types, is stopped, repairs and comes back.
+t 20 30 "A picture agrees with everybody" b
+box 20 58 110 120 "a picture:|one moment,|all is well" os
+box 190 58 80 40 "type" as
+box 300 58 80 40 "stopped" sow
+box 300 138 80 40 "repair" as
+box 190 138 80 40 "done" as
+line 272 78 296 78 >
+line 340 100 340 134 w>
+line 298 158 274 158 a>
+line 230 100 230 134 >
+t 394 82 "why?" sw
+t 394 162 "how?" sa
+t 20 214 "People show what they mean when it goes wrong" sq
+
+== native-prototype 236 | Steps of a ladder: a link, an installed web page, a wrapped app, a native app. Each step costs more. Go no higher than the question demands.
+t 20 30 "No step higher than the question" b
+box 20 150 100 40 "Link" s
+box 130 120 100 70 "On the home|screen" s
+box 240 90 100 100 "In a shell" s
+box 350 56 110 134 "Native" a
+t 20 140 "words, order" sq
+t 130 110 "full screen" sq
+t 240 80 "camera" sq
+t 350 48 "gestures, reader" sa
+t 20 218 "Each step costs days, and has new ways to fail" sq
+
+== prototype-device-packaging 230 | Three things break a session: the network goes, an update appears, a browser bar shows. Each is taken away beforehand.
+t 20 30 "The session tests the design, not the network" b
+box 20 60 136 46 "no network" ow
+box 172 60 136 46 "browser bar" ow
+box 324 60 136 46 "update" ow
+line 88 108 88 136 a>
+line 240 108 240 136 a>
+line 392 108 392 136 a>
+box 20 140 136 46 "all files|on the device" as
+box 172 140 136 46 "opens full|screen" as
+box 324 140 136 46 "switched off|for the day" as
+t 20 214 "Prove it once with the network off" sq
+
+== prototype-test-readiness 236 | A path with four steps. The way straight on works. At the second step a wrong turn ends in nothing, and there the session would end.
+t 20 30 "Walk the wrong turns first" b
+dot 50 90 12 a
+dot 170 90 12 a
+dot 290 90 12 a
+dot 410 90 12 a
+line 64 90 154 90 a>
+line 184 90 274 90 a>
+line 304 90 394 90 a>
+line 170 104 170 156 w>
+t 170 178 "✕" mw
+t 190 162 "nothing answers here" sw
+line 290 104 290 126 350 126 350 98 >
+t 362 126 "and back" sq
+t 20 216 "You know the way. The guest does not." sq
+
+== figma-production 236 | The word Save becomes the longer German word Speichern. In a drawing with loose layers the text runs over the edge. With automatic layout the button grows.
+t 20 30 "Change one word and look" b
+t 20 60 "loose layers" sq
+box 20 72 74 40 "Save" o
+line 104 92 128 92 >
+box 136 72 74 40 "" ow
+t 146 97 "Speichern" w
+t 260 60 "built to last" sa
+box 260 72 74 40 "Save" a
+line 342 92 362 92 a>
+box 368 72 92 40 "Speichern" a
+t 136 134 "runs over" sw
+t 368 134 "grows with it" sa
+line 20 160 460 160 q
+t 20 188 "A frame is good when the next person can" s
+t 20 206 "change it without repairing the rest" s
+
+== presentation-website 236 | Three things side by side for one use case: the reason, the steps, and the prototype that moves with the step chosen.
+t 20 30 "Why, what, and see it move" b
+box 20 60 120 110 "Why|guests wait at|the desk at 3" s
+box 156 60 130 32 "1 arrive" s
+box 156 98 130 32 "2 show the code" as
+box 156 136 130 32 "3 get the key" s
+line 290 114 336 114 a<>
+box 342 60 118 110 "the prototype|at step 2" o
+t 20 208 "People agree to what they have seen, not to a word" sq

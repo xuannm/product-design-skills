@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="280" viewBox="0 0 480 240" role="img" aria-label="Two screens with the same six parts. On the left all are equally loud and the eye finds no beginning. On the right one is large, two support it, three are quiet.">
+<style>svg{--ink:#15202b;--soft:#51606d;--line:#b9c4cd;--hair:#dbe2e7;--paper:#ffffff;--panel:#f3f6f8;--accent:#1d4fd7;--fill:#1d4fd7;--on:#ffffff;--bad:#b3420f}@media (prefers-color-scheme:dark){svg{--ink:#e9eef3;--soft:#a5b2bd;--line:#4b5965;--hair:#2d3842;--paper:#161d25;--panel:#1a222b;--accent:#93b4ff;--fill:#2f5fe3;--on:#ffffff;--bad:#ff9d6b}}
+text{font:400 15px Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;fill:var(--ink)}.b{font-weight:600}.s{font-size:13px}.h{font-size:21px;font-weight:600}.q{fill:var(--soft)}.a{fill:var(--accent)}.w{fill:var(--bad)}.F{fill:var(--on)}.m{text-anchor:middle}.e{text-anchor:end}.i{fill:none;stroke:var(--soft);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}</style>
+<defs><marker id="n" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 .8 9 5 0 9.2z" fill="var(--soft)"/></marker><marker id="ac" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 .8 9 5 0 9.2z" fill="var(--accent)"/></marker><marker id="wa" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 .8 9 5 0 9.2z" fill="var(--bad)"/></marker></defs>
+<rect x=".5" y=".5" width="479" height="239" rx="12" fill="var(--paper)" stroke="var(--hair)"/>
+<rect x="20" y="50" width="200" height="36" rx="8" fill="none" stroke="var(--bad)" stroke-width="1.6"/>
+<rect x="20" y="92" width="200" height="36" rx="8" fill="none" stroke="var(--bad)" stroke-width="1.6"/>
+<rect x="20" y="134" width="200" height="36" rx="8" fill="none" stroke="var(--bad)" stroke-width="1.6"/>
+<rect x="250" y="50" width="210" height="60" rx="8" fill="var(--panel)"/>
+<rect x="250" y="120" width="210" height="40" rx="8" fill="var(--fill)"/>
+<path class="i" d="M20 200L460 200" style="stroke:var(--line)"/>
+<text x="20" y="30" class="b">When everything calls, nobody is heard</text>
+<text x="120" y="73.2" class="m w">Total</text>
+<text x="120" y="115.2" class="m w">Date</text>
+<text x="120" y="157.2" class="m w">Pay</text>
+<text x="355" y="85.2" class="m">48.00</text>
+<text x="262" y="70" class="q s">Total</text>
+<text x="355" y="145.2" class="F m">Pay</text>
+<text x="355" y="182" class="m q s">due on 3 May</text>
+<text x="20" y="226" class="s">Lower the rest before you raise the one</text>
+</svg>

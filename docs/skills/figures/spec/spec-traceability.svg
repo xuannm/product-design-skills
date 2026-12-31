@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="280" viewBox="0 0 480 240" role="img" aria-label="Requirements on the left, screens on the right, joined by lines. One requirement has no screen, one screen has no requirement.">
+<style>svg{--ink:#15202b;--soft:#51606d;--line:#b9c4cd;--hair:#dbe2e7;--paper:#ffffff;--panel:#f3f6f8;--accent:#1d4fd7;--fill:#1d4fd7;--on:#ffffff;--bad:#b3420f}@media (prefers-color-scheme:dark){svg{--ink:#e9eef3;--soft:#a5b2bd;--line:#4b5965;--hair:#2d3842;--paper:#161d25;--panel:#1a222b;--accent:#93b4ff;--fill:#2f5fe3;--on:#ffffff;--bad:#ff9d6b}}
+text{font:400 15px Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;fill:var(--ink)}.b{font-weight:600}.s{font-size:13px}.h{font-size:21px;font-weight:600}.q{fill:var(--soft)}.a{fill:var(--accent)}.w{fill:var(--bad)}.F{fill:var(--on)}.m{text-anchor:middle}.e{text-anchor:end}.i{fill:none;stroke:var(--soft);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}</style>
+<defs><marker id="n" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 .8 9 5 0 9.2z" fill="var(--soft)"/></marker><marker id="ac" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 .8 9 5 0 9.2z" fill="var(--accent)"/></marker><marker id="wa" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 .8 9 5 0 9.2z" fill="var(--bad)"/></marker></defs>
+<rect x=".5" y=".5" width="479" height="239" rx="12" fill="var(--paper)" stroke="var(--hair)"/>
+<rect x="40" y="54" width="120" height="30" rx="8" fill="var(--panel)"/>
+<rect x="40" y="92" width="120" height="30" rx="8" fill="var(--panel)"/>
+<rect x="40" y="130" width="120" height="30" rx="8" fill="none" stroke="var(--bad)" stroke-width="1.6"/>
+<rect x="320" y="54" width="120" height="30" rx="8" fill="var(--panel)"/>
+<rect x="320" y="92" width="120" height="30" rx="8" fill="var(--panel)"/>
+<rect x="320" y="130" width="120" height="30" rx="8" fill="none" stroke="var(--bad)" stroke-width="1.6"/>
+<path class="i" d="M162 69L316 69" style="stroke:var(--accent)"/>
+<path class="i" d="M162 107L316 107" style="stroke:var(--accent)"/>
+<path class="i" d="M162 76L316 100" style="stroke:var(--accent)"/>
+<text x="20" y="30" class="b">Two holes, seen at once</text>
+<text x="100" y="73.5" class="m s">REQ-01</text>
+<text x="100" y="111.5" class="m s">REQ-02</text>
+<text x="100" y="149.6" class="m s w">REQ-03</text>
+<text x="380" y="73.5" class="m s">Basket</text>
+<text x="380" y="111.5" class="m s">Payment</text>
+<text x="380" y="149.6" class="m s w">Coupon</text>
+<text x="100" y="182" class="m s w">nobody drew it</text>
+<text x="380" y="182" class="m s w">nobody asked for it</text>
+<text x="20" y="222" class="q s">A line proves the link, not that it is right</text>
+</svg>

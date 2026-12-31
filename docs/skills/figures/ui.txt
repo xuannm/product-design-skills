@@ -1,0 +1,115 @@
+== visual-hierarchy-design 240 | Two screens with the same six parts. On the left all are equally loud and the eye finds no beginning. On the right one is large, two support it, three are quiet.
+t 20 30 "When everything calls, nobody is heard" b
+box 20 50 200 36 "Total" ow
+box 20 92 200 36 "Date" ow
+box 20 134 200 36 "Pay" ow
+box 250 50 210 60 "48.00" 
+t 262 70 "Total" sq
+box 250 120 210 40 "Pay" a
+t 355 182 "due on 3 May" msq
+line 20 200 460 200 q
+t 20 226 "Lower the rest before you raise the one" s
+
+== art-direction 236 | A word, calm, leads to three questions and three decisions with values: one thing on a screen, much air, slow movement. What it is not stands beside it.
+t 20 30 "A feeling becomes a decision" b
+box 20 80 90 50 "“calm”" o
+line 112 92 156 66 >
+line 112 105 156 105 >
+line 112 118 156 144 >
+box 160 50 160 34 "one thing at a time" as
+box 160 88 160 34 "32 between groups" as
+box 160 126 160 34 "nothing blinks" as
+box 336 50 124 110 "and it is not:|pale grey,|a lotus flower" osw
+t 20 206 "Two people build it apart, and it belongs together" sq
+
+== color-system 244 | Three layers: a value, a role and a component. Components ask for the role. In the dark theme only the arrow between role and value moves.
+t 20 30 "Ask for the role, never for the paint" b
+box 20 60 120 40 "red 600" o
+box 20 118 120 40 "red 300" o
+box 190 88 120 42 "danger text" a
+box 360 60 100 40 "message" s
+box 360 118 100 40 "field" s
+line 356 80 314 100 >
+line 356 138 314 118 >
+line 186 102 144 82 a>
+line 186 116 144 136 d>
+t 80 52 "light" msq
+t 80 178 "dark" msq
+t 20 212 "4.5 : 1 for text is measured, not felt" s
+t 20 230 "and never colour alone" sq
+
+== typography-system 240 | The same paragraph twice. With lines of 110 characters the eye loses the next line. With 60 it finds it. Line height follows the length.
+t 20 30 "The eye has to find the next line" b
+line 20 60 460 60 q
+line 20 72 460 72 q
+line 20 84 460 84 q
+curve 456 60 250 66 24 82 wd>
+t 20 106 "110 letters, tight: it lands on the wrong one" sw
+line 20 136 250 136 k q
+line 20 154 250 154 k q
+line 20 172 250 172 k q
+curve 246 136 130 146 24 153 a>
+t 268 150 "60 letters," sa
+t 268 168 "room between" sa
+t 20 220 "Set the running text first, then all the others beside it" sq
+
+== layout-grid-design 236 | Five equal gaps say nothing. Small gaps inside and larger gaps between make two groups without any line.
+t 20 30 "Space says what belongs together" b
+box 20 52 180 26 "Street" os
+box 20 90 180 26 "Town" os
+box 20 128 180 26 "Card" os
+box 20 166 180 26 "Expires" os
+t 214 124 "?" hw
+box 262 52 198 26 "Street" s
+box 262 82 198 26 "Town" s
+box 262 136 198 26 "Card" s
+box 262 166 198 26 "Expires" s
+line 250 54 250 106 a
+line 250 138 250 190 a
+t 20 220 "Inside 4, between 28. No box, no line needed." sq
+
+== responsive-adaptive-design 240 | On a wide window list and detail stand side by side. On a narrow one they are two steps. Nothing is missing, only the arrangement differs.
+t 20 30 "Not smaller, but arranged anew" b
+box 20 52 230 120 "" o
+box 28 60 76 104 "List" s
+box 110 60 132 104 "Detail" a
+box 296 52 70 120 "" o
+box 301 60 60 104 "List" s
+box 390 52 70 120 "" o
+box 395 60 60 104 "Detail" as
+line 367 112 387 112 >
+t 135 192 "side by side" msq
+t 378 192 "one after the other" msq
+t 20 224 "The break comes where the content breaks, not at a device" sq
+
+== iconography-design 236 | A magnifying glass and a house are read at once. A gear with an arrow could mean four things and needs its word.
+t 20 30 "Faster than a word? Only a few" b
+dot 60 88 14 oa
+line 70 98 82 110 ak
+path "M150 92 L172 74 L194 92 M156 90 V110 H188 V90" a
+t 70 138 "search" msa
+t 172 138 "home" msa
+dot 330 92 16 ow
+line 330 70 330 76 w
+line 330 108 330 114 w
+line 308 92 314 92 w
+line 346 92 370 92 w>
+t 336 138 "send settings?" msw
+t 336 156 "export? sync?" msw
+line 240 60 240 160 q
+t 20 196 "The rest gets its word beside it." s
+t 20 216 "One width of line, one grid, one hand" sq
+
+== data-visualization-design 240 | The same two values, 52 and 55, drawn twice. With an axis that begins at 50 the second looks more than twice as large. With an axis from zero they are nearly equal.
+t 20 30 "The same two numbers" b
+line 40 60 40 170 210 170 q
+box 60 126 50 44 "52" ow
+box 130 60 50 110 "55" ow
+t 34 174 "50" esw
+t 125 194 "“doubled!”" msw
+line 270 60 270 170 440 170 q
+box 290 76 50 94 "52" a
+box 360 70 50 100 "55" a
+t 264 174 "0" esa
+t 350 194 "nearly equal" msa
+t 20 224 "Length is read as an amount, so it has to begin at zero" sq

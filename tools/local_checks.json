@@ -15,10 +15,32 @@
    "xnm-prototype-device-packaging": "a developer's computer"
   },
   "join": {
-   "xnm-analysis": ["xnm-business-process-model", "xnm-business-rules-decision-model", "xnm-domain-model", "xnm-nonfunctional-requirements", "xnm-requirements-analysis", "xnm-sequence-model", "xnm-state-machine-model", "xnm-use-case-model"]
+   "xnm-analysis": [
+    "xnm-business-process-model",
+    "xnm-business-rules-decision-model",
+    "xnm-domain-model",
+    "xnm-nonfunctional-requirements",
+    "xnm-requirements-analysis",
+    "xnm-sequence-model",
+    "xnm-state-machine-model",
+    "xnm-use-case-model"
+   ]
   }
  },
- "pack_wide": ["law-and-standards", "design-by-market", "robot-core", "type-companion", "type-drones", "type-field", "type-home", "type-humanoid", "type-industrial", "type-logistics", "type-medical-care", "type-public"],
+ "pack_wide": [
+  "law-and-standards",
+  "design-by-market",
+  "robot-core",
+  "type-companion",
+  "type-drones",
+  "type-field",
+  "type-home",
+  "type-humanoid",
+  "type-industrial",
+  "type-logistics",
+  "type-medical-care",
+  "type-public"
+ ],
  "confusable": [
   [
    "xnm-persona-jtbd",
@@ -373,13 +395,23 @@
   ],
   [
    "repository",
-   "The pages that explain the skills have a card for every skill of their area",
+   "The lectures have a card for every skill, each with its foundation and listed sources",
    "tools/check_skill_pages.py"
   ],
   [
    "repository",
-   "Tests of the check of these pages",
+   "Tests of the check of the lectures",
    "tools/test_check_skill_pages.py"
+  ],
+  [
+   "repository",
+   "The figures of the lectures belong to their sources and fit",
+   "tools/draw_figures.py --check"
+  ],
+  [
+   "repository",
+   "Tests of the drawing of these figures",
+   "tools/test_draw_figures.py"
   ],
   [
    "repository",

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="284" viewBox="0 0 480 244" role="img" aria-label="A table with two conditions and an outcome. Three combinations have an answer, the fourth is empty: late and damaged. Nobody has decided it.">
+<style>svg{--ink:#15202b;--soft:#51606d;--line:#b9c4cd;--hair:#dbe2e7;--paper:#ffffff;--panel:#f3f6f8;--accent:#1d4fd7;--fill:#1d4fd7;--on:#ffffff;--bad:#b3420f}@media (prefers-color-scheme:dark){svg{--ink:#e9eef3;--soft:#a5b2bd;--line:#4b5965;--hair:#2d3842;--paper:#161d25;--panel:#1a222b;--accent:#93b4ff;--fill:#2f5fe3;--on:#ffffff;--bad:#ff9d6b}}
+text{font:400 15px Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;fill:var(--ink)}.b{font-weight:600}.s{font-size:13px}.h{font-size:21px;font-weight:600}.q{fill:var(--soft)}.a{fill:var(--accent)}.w{fill:var(--bad)}.F{fill:var(--on)}.m{text-anchor:middle}.e{text-anchor:end}.i{fill:none;stroke:var(--soft);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}</style>
+<defs><marker id="n" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 .8 9 5 0 9.2z" fill="var(--soft)"/></marker><marker id="ac" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 .8 9 5 0 9.2z" fill="var(--accent)"/></marker><marker id="wa" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 .8 9 5 0 9.2z" fill="var(--bad)"/></marker></defs>
+<rect x=".5" y=".5" width="479" height="243" rx="12" fill="var(--paper)" stroke="var(--hair)"/>
+<rect x="20" y="50" width="140" height="32" rx="8" fill="var(--panel)"/>
+<rect x="164" y="50" width="140" height="32" rx="8" fill="var(--panel)"/>
+<rect x="308" y="50" width="152" height="32" rx="8" fill="var(--fill)"/>
+<rect x="314" y="180" width="140" height="30" rx="8" fill="none" stroke="var(--bad)" stroke-width="1.6"/>
+<path class="i" d="M20 114L460 114" style="stroke:var(--line)"/>
+<path class="i" d="M20 144L460 144" style="stroke:var(--line)"/>
+<path class="i" d="M20 174L460 174" style="stroke:var(--line)"/>
+<text x="20" y="30" class="b">The table shows what nobody decided</text>
+<text x="90" y="70.5" class="m s">In time?</text>
+<text x="234" y="70.5" class="m s">Damaged?</text>
+<text x="384" y="70.5" class="F m s">Refund</text>
+<text x="90" y="106" class="m">yes</text>
+<text x="234" y="106" class="m">no</text>
+<text x="384" y="106" class="m">full</text>
+<text x="90" y="136" class="m">yes</text>
+<text x="234" y="136" class="m">yes</text>
+<text x="384" y="136" class="m">full</text>
+<text x="90" y="166" class="m">no</text>
+<text x="234" y="166" class="m">no</text>
+<text x="384" y="166" class="m">none</text>
+<text x="90" y="200" class="m">no</text>
+<text x="234" y="200" class="m">yes</text>
+<text x="384" y="200.2" class="m w">?</text>
+<text x="20" y="232" class="q s">2 × 2 = 4 cases. Count them, and the hole shows.</text>
+</svg>
