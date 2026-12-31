@@ -34,7 +34,7 @@ The first three belong to `xnm-prototype-device-packaging`. Native costs the sam
 4. **Build the screens from the platform's controls** (Material 3, SwiftUI) with the team's colours and type on top. Every state in the state list gets its screen; every state can be opened directly by its name.
 5. **Simulate honestly.** Each request has the answers ok, slow, failed, refused, and none at all. "Done" stands on the screen only after the answer. A waiting time or limit nobody confirmed is an assumption with its `TQ-` in a comment beside the number.
 6. **Moderator's page:** build label, the next answer, start again from the beginning, give out the log. The participant does not need it.
-7. **Build it, start it, walk the tasks.** Where that is possible here, do it and look at the pictures. Where it is not, say which command the user runs, and write "not built" at the top.
+7. **Build it, start it, walk the tasks.** Where that is possible here, do it, and take the pictures through part 3 of `visual-gate.md` of `xnm-visual-design-review`. Where it is not, say which command the user runs, and write "not built" at the top.
 8. **Bring it to the device** as the reference of the platform says, then the device list in `xnm-prototype-device-packaging`, then `xnm-prototype-test-readiness`.
 9. **Say what it proves.** That people understand and manage it: yes, after a test. That it can be built, is fast enough or the server answers like this: no. List what is simulated beside what engineering has to confirm.
 

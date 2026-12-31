@@ -18,9 +18,10 @@ Take the smallest one that answers the question. Nothing said: interactive, main
 1. **One sentence:** who does what here, and what is the prototype to show? Take it from the material. Ask only if two answers would give two different prototypes.
 2. **List what is given:** requirements, limits, texts, tokens, an existing project. What cannot be opened is missing, whatever its name promises. Decisions that were made stay.
 3. **The smallest path** that makes the main task work, with one way that goes wrong. Three to seven screens or states are usually enough.
-4. **Build it now.** No long specification first. Fill gaps with assumptions that can be taken back, and keep a list of those that change the behaviour.
+4. **Build it now.** No long specification first, only the three lines of part 2 in `visual-gate.md` of `xnm-visual-design-review` (Quick: they are enough). Fill gaps with assumptions that can be taken back, and keep a list of those that change the behaviour.
 5. **Open it.** With `xnm-browser-check` if a browser can be driven; otherwise ask the user to open it once, and say that it was not run.
-6. **Correct what is broken,** at most three rounds. Then hand over.
+6. **Correct what is broken,** at most three rounds.
+7. **Look at it:** the gate, part 3 of the same page, one round. That it works does not say that it looks right. Then hand over.
 
 ## Form
 | Given | Build |
@@ -39,7 +40,7 @@ Take the smallest one that answers the question. Nothing said: interactive, main
 ## Work that looks made on purpose
 Rules for every page, purpose, type of 14 to 16, room and windows: `html-page.md` in the references of `xnm-presentation-website`. A demonstration for others, or anything that will be tried with people: take the shell, `prototype-shell.md`.
 
-Asked for a direction to choose or for real alternatives in look: `xnm-art-direction`. Asked for an independent critique with corrections: WF-11 of `xnm-design-workflows`. Otherwise build at once; this page is enough.
+How much direction and critique the job needs: part 1 of `visual-gate.md` of `xnm-visual-design-review`.
 
 Start from the task and the design system of the project. Without one, decide a few things and keep to them: one family of type with clear steps, one spacing step, one accent colour, one kind of corner.
 - The most important thing is the largest or the first. Everything else is quieter.
@@ -66,7 +67,7 @@ Keep `window.prototypeState` up to date with the state in plain names. Then a sc
 Payments, orders, messages and saving are simulated. Nothing leaves the page. No real personal data.
 
 ## Hand over
-The file; what can be tried, in one line; what is simulated or assumed; what was run and seen, and what was not; the next question. For engineering also: scenarios with their results, states that were checked and not checked, known limits. Do not paste a long account of the work.
+The file; what can be tried, in one line; what is simulated or assumed; what was run and seen, the gate in one line, and what was not checked; the next question. For engineering also: scenarios with their results, states that were checked and not checked, known limits. Do not paste a long account of the work.
 
 To go on in another chat, bring the file and its scenarios. The session card of `xnm-design-workflows` names the version, the decisions, what is simulated and what is open.
 

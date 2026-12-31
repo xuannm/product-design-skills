@@ -56,7 +56,7 @@ One element or one complaint: name the cause, change that, say what stays; `refe
    | Five seconds | Show it briefly to someone | They can say what the screen is for and what to do |
    | Count | Count distinct sizes, weights, colours | Few, and each maps to a level |
    | Real content | Longest name, empty field, 200 rows | The hierarchy holds |
-7. **Finish it.** Enlarge the three places the eye meets first: `references/finish.md`.
+7. **Finish it.** Built here: part 3 of `visual-gate.md` of `xnm-visual-design-review` first. Enlarge the three places the eye meets first: `references/finish.md`.
 8. **Annotate the result:** which element is at which level and which tool expresses it, so that the reasoning can be reviewed and reused.
 
 ## Rules

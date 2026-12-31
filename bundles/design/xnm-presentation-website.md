@@ -266,7 +266,7 @@ Write one sentence before building: **who opens this, to do what, and what do th
 | HTM-13 | It looks like the website of a careful company: white ground, a wide first picture that shows the thing itself, one solid button, corners of 4 to 6, much room around few things. The manner may be learned from good sites; no name, logo, colour code, text or picture of another company goes in |
 
 ## Before it goes out
-Open it in the three windows, take a picture of each and look (`critique.md` of `xnm-visual-design-review`): what is seen first, is it the purpose, what is too large, what is covered, what is empty. Correct, look again. Then press every control once.
+Open it in the three windows, take a picture of each and look, through part 3 of `visual-gate.md` of `xnm-visual-design-review`: what is seen first, is it the purpose, what is too large, what is covered, what is empty. Correct, look again. Then press every control once.
 
 | Weak | Strong |
 |---|---|

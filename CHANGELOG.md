@@ -6,6 +6,7 @@ Versions have three numbers: the last for corrections, the middle when something
 
 - **Imagery and motion, one method:** `xnm-art-direction` now says how to choose, shape, join and criticise pictures and movement for a product and its brand; "none" is a full answer. The skills for Figma, pages and prototypes, hierarchy, systems, motion, specifications and visual review, and the workflow for visual quality, point to it instead of holding rules of their own. It is opened only when a job has pictures or larger movement.
 - **Image tools in a fixed order:** what the project has, then an image tool that is connected (the built-in one in ChatGPT; in Claude a connector such as Figma), then licensed stock, then a finished prompt with an open stand-in. The assistant no longer imitates photographs in code, and asks before a call that costs.
+- **One way to make a screen:** the entry skill, Figma, HTML and native prototypes, the quick prototype and the workflows WF-03, WF-11 and WF-13 said different things about direction before building and critique after. Now one short page decides how much a job needs, from nothing for a small repair to a critique by somebody else, asks for three lines before building and six answers on pictures after, and holds for Figma and HTML alike. The quick prototype no longer ends when it works. How strong a design speaks follows what the screen is for; brief, brand and system go before taste.
 - **Limits of generated pictures:** they never stand for a real product, person, place or result.
 
 ## 1.7.0 (2026-12-31)

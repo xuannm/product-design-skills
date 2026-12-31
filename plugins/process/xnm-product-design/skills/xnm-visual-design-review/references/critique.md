@@ -59,8 +59,8 @@ Look at both for the task before reading which is new. For each: what is seen fi
 ## Marked pictures
 If the places matter ("mark it", several findings, for somebody who was not there): `python scripts/annotate.py findings.json --out review/` draws numbers and frames on a copy and writes a page with the findings beside it; the form stands at the top of the script. One cause with many places: `also`. Regions from the page or a design file are `measured`, those placed by eye `estimated` and drawn with a broken line: look at the result once, a frame beside the thing is worse than none. No picture of one's own to write on: number the findings and name the places. In the design file or a tracker: `xnm-review-publisher`, after a yes. A picture has no node IDs.
 
-## Before one's own work goes out
-After building something with a picture to look at: look at it with this page once, correct what is serious, look again. Two rounds as a rule, then the better version, not the later one. Said as "I looked at it and corrected …"; a judgement by somebody else needs a session of its own or a person (`rubric.md`).
+## One's own work
+Before it is built and before it goes out: `visual-gate.md`, alone. This page only when a finding there needs more.
 
 ---
 

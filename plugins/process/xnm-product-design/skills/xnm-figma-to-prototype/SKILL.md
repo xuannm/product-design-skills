@@ -35,9 +35,8 @@ Naming a skill is not loading it, and a script of one's own does not replace it.
 | Load | When | Ran? | What came out |
 |---|---|---|---|
 | `html-page.md` in the references of `xnm-presentation-website` | before the first line of HTML | | the purpose in one sentence |
-| `xnm-visual-hierarchy-design` | before a screen that no design shows, or that is arranged anew | | what is seen first |
+| `visual-gate.md` of `xnm-visual-design-review` | before the first screen (parts 1 and 2) and before it goes out (part 3) | | the three lines; the gate in one line; what was corrected |
 | `xnm-browser-check` | before the first test in a browser | | scenarios passed of all, sizes |
-| `critique.md` of `xnm-visual-design-review` | before it goes out, on pictures of a wide, a middle and a small window | | what was corrected |
 | `xnm-prototype-test-readiness` | for a study, before the hand-over | | go, go with workarounds, no-go |
 
 ## Inputs
@@ -72,7 +71,7 @@ Naming a skill is not loading it, and a script of one's own does not replace it.
    | Log | Every screen change, tap, input and error with a timestamp, kept on the device and exportable as a file |
    | Version | Build name and date shown on a hidden info screen |
    The log records what was done, not who did it: no names, no typed personal data.
-8. **Check against the design** frame by frame at the test device's size: layout, text, colour, states. List every deliberate difference. Where a picture of the page can be taken, look at it once as a critic, large and small window (`critique.md` in the references of `xnm-visual-design-review`): correct what is serious, look again, at most two rounds, and keep the better version, not the later one. A screen that no design shows is composed with `xnm-visual-hierarchy-design` first.
+8. **Check against the design** frame by frame at the test device's size: layout, text, colour, states. List every deliberate difference. Then the gate of `visual-gate.md` of `xnm-visual-design-review`. A screen that no design shows gets its three lines, or the skill named there, before it is built.
 9. **Walk every task** from start to success and through each wrong turn, on the target device. Where a browser can be driven, write the walks as scenarios and let `xnm-browser-check` run them at the sizes of the test. Then run `xnm-prototype-test-readiness`.
 10. **Hand over** the file, the screen map, the list of what is faked and how, and the known limits to tell participants.
 
@@ -93,6 +92,7 @@ Naming a skill is not loading it, and a script of one's own does not replace it.
 | FTP-12 | With room, tasks, prototype and controls stand side by side and stay open; nothing covers the prototype |
 | FTP-13 | The researcher sees which task, screen and situation hold now, and what a press will do |
 | FTP-15 | Sound and vibration are there if and only if the design asks for them; then each named moment has its cue, is also seen, and stands in the log: `references/sound-haptic.md` |
+| FTP-16 | Every screen no design shows is directed and arranged before it is built, and nothing goes out, also not a quick one, without the gate: `visual-gate.md` of `xnm-visual-design-review` |
 | FTP-14 | One theme through the flow, chosen from the scene (a breakfast order is no night screen); the other theme only as marked pairs |
 
 ## Weak and strong

@@ -53,18 +53,13 @@ This table goes into the hand-over, filled in. Load each **before** the action b
 | Load | When | Ran? | What came out |
 |---|---|---|---|
 | `references/document-pages.md` | before the first page of a document | | format, pages with a picture |
-| `xnm-visual-hierarchy-design`, or `xnm-art-direction` without a look | before a screen that is new or arranged anew | | what is seen first |
+| `visual-gate.md` of `xnm-visual-design-review` | before the first screen (parts 1 and 2) and after building (part 3) | | the three lines; the gate in one line; what was corrected |
 | `references/new-in-system.md` | before a new function in a system that is there | | the ideas compared, what is new and why |
 | `sound-haptic.md` of `xnm-figma-to-prototype` | only when the brief, the specification or the present product has a sound or vibration at a moment of these screens; otherwise this row is left out | | the cues, and where each is marked |
 | `imagery-and-motion.md` in the references of `xnm-art-direction` | only when a photograph, illustration or larger movement is chosen or made; otherwise this row is left out | | where each comes from, what is still open |
 | `xnm-design-system-lint` | after building with a system | | values that are not from it |
-| `critique.md` of `xnm-visual-design-review` | after building, on pictures | | what was corrected |
 
-This skill makes sound layers, not a good screen. For every screen that is new, or whose arrangement changes:
-1. **Before:** compose it with `xnm-visual-hierarchy-design`: what is seen first, the one main action, what is left out. No look yet: `xnm-art-direction`. A design system does not answer this; how a new function keeps to it and is still the best page: `references/new-in-system.md`.
-2. **After:** look at it with `critique.md` of `xnm-visual-design-review`, correct, look again.
-
-Not installed: do both by hand, and say so. One text, one state, a repair that moves nothing: not needed. The answer names what ran.
+This skill makes sound layers, not a good screen: that comes from `visual-gate.md` of `xnm-visual-design-review`, the same for Figma and HTML. A design system does not answer it; how a new function keeps to one and is still the best page: `references/new-in-system.md`. Not installed: do it by hand, and say so. The answer names what ran.
 
 ## Process
 1. **Read what is there:** pages, components, variables, styles, how layers are named. With a system: use its parts; search the connected libraries before drawing a button. Without one: only as much system as the screens need, from `xnm-concept-to-system`.
@@ -73,7 +68,7 @@ Not installed: do both by hand, and say so. One text, one state, a repair that m
 4. **Variables and styles first,** then components, then screens from instances: `references/building.md`. If `token_tool.py export --to figma` of `xnm-design-tokens` wrote a plan, follow it.
 5. **Build in steps that can be repeated,** each giving back the IDs it made. After an error look at what is there before trying again; a half-made step is finished or taken out, not built twice.
 6. **Read back.** Run `scripts/figma_read.js` in the file with the tool that runs code, save the answer, then `python scripts/figma_qa.py check reading.json --wants frames=4,components=6`. A large page comes in several answers: while `next` is not empty, run it again with `ROOTS` = `next` and name all files behind `check`. A reading with something left to read is not complete.
-7. **Look.** A picture of every screen, taken from the file, beside the source. Structure can be right and the screen wrong, and the other way round.
+7. **Look.** A picture of every screen, taken from the file, beside the source; then the gate. Structure can be right and the screen wrong, and the other way round.
 8. **Try it:** a text twice as long, a wider frame, the other theme, on a copy that is removed afterwards. That shows more than any list.
 9. **Correct** in the component or variable, not on the instance. Three rounds at most, the rest is listed.
 
@@ -90,7 +85,7 @@ Not installed: do both by hand, and say so. One text, one state, a repair that m
 | FGP-08 | The way back exists before the first change and is told |
 | FGP-09 | Checks that were not run, and tests that were only thought through, are listed as such |
 | FGP-10 | A document stands on pages (1920 × 1080 or A4), never in one long frame; nothing is made smaller than its format says. Flows: one page for each use case, 1920 wide, as high as it needs |
-| FGP-11 | A screen that is new or arranged anew was composed with a visual skill before it was built and looked at with one afterwards; the answer says which, or that none ran |
+| FGP-11 | A screen that is new or arranged anew is directed and arranged before it is built and goes through the gate after: `visual-gate.md` of `xnm-visual-design-review`; the answer says what ran, or that nothing did |
 | FGP-12 | One theme through a flow, chosen from the scene; the other theme stands as pairs in a part of its own. Before the hand-over the theme (variable mode) of every frame is read and the odd one named |
 | FGP-13 | Every prototype link is read back: which layer carries it, how large it is, where it leads. A link found by its text alone can sit on another layer with the same word |
 | FGP-15 | Sound and vibration stand beside the screens and on a page of their own if and only if the design asks for them: `sound-haptic.md` in the references of `xnm-figma-to-prototype` |

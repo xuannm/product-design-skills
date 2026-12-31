@@ -13,7 +13,7 @@ Best: a session of its own, or a person, that gets the brief, the limits, the ag
 
 ## Order of the review
 1. **First seconds:** what is seen first, second, third; what is this; whom is it for; one word for the impression.
-2. **Gates**, each `pass`, `fail` or `not checked`: main task can be done · text readable, contrast · nothing cut, covered or off the page · works by keyboard and touch · requirements and facts of the brief kept · brand and system kept. A failed gate is not made up for by points.
+2. **Gates**, each `pass`, `fail` or `not checked`: the six lines of `visual-gate.md` · main task can be done · works by keyboard and touch · requirements and facts of the brief kept. A failed gate is not made up for by points.
 3. **Points** below, each with what was seen and where.
 4. **Findings:** defect (measured, or breaks a requirement), weakness (a principle and its effect), taste (kept apart, no points lost).
 5. **Doubt:** how sure, and what would change the judgement.

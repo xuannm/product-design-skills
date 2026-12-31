@@ -16,10 +16,10 @@ The new part has to look as if it had always been there, and be the best page in
 3. **Two or three ideas** that differ in what comes first and how it is told, all in the same system, each as one screen with real content. Not three colours. Rules: `xnm-art-direction`; arrangement: `xnm-visual-hierarchy-design`. Choose by the task and say why.
 4. **Give the new parts the most care.** Drawn to the end, in the colours of the system, one light and one line for all; every state; both themes. A drawing carries something: place, progress, meaning. Decoration goes.
 5. **Beside the originals.** One picture with an old screen on each side of the new one, same size. Can one tell which is new? By a wrong corner, grey or distance: correct it. By a better idea: right.
-6. **Check:** values against the system with `xnm-design-system-lint`; the look with `critique.md` of `xnm-visual-design-review`, on pictures.
+6. **Check:** values against the system with `xnm-design-system-lint`; the look with `visual-gate.md` of `xnm-visual-design-review`.
 7. **New parts are a proposal** to whoever owns the system: name, reason, states, where else they could serve.
 
-**The gate. A new screen that looks like another product is not handed over.** Read these from two finished screens and from the new one, and compare values, not impressions:
+**Part of line 5 there. A new screen that looks like another product is not handed over.** Read these from two finished screens and from the new one, and compare values, not impressions:
 
 | Read | Must |
 |---|---|

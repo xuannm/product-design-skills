@@ -44,6 +44,8 @@ More laws of seeing, with their limits (common region, von Restorff, banner blin
 | Nothing said, "what is wrong here", "polish it", "which of the two" | The process below, with `references/critique.md`: what a finding holds, how far to go, when nothing is wrong |
 | "Before release", "rate it", rounds of correction | Also `references/rubric.md`: gates, points with evidence, a separate reviewer where one can be started, comparison of versions |
 
+The maker looks at own work: `references/visual-gate.md` alone.
+
 "Does it look generic", "is it made by a machine": `references/generic-patterns.md` alone.
 
 "Mark it on the picture": `references/critique.md`, `scripts/annotate.py`. The project keeps its direction, patterns, gates and weights in a workbook: read it first; `assets/Visual-Review-Config.xlsx` is an empty one, never required.
