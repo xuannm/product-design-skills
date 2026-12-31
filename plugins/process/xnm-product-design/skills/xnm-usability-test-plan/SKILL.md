@@ -79,6 +79,8 @@ A test cannot prove that a design is good; it can answer questions about it. A g
 ```
 Read `references/tasks-and-moderating.md` before writing the tasks and the script: it holds the rules for scenarios that do not lead, the think-aloud instructions, the neutral prompts, and the pilot checklist. Add a note-taking form (Excel) if the user needs one. People with a screen reader, enlarged text, an interpreter or a helper, or who read with difficulty: `including-people.md` in the references of `xnm-discovery-plan`, also for thinking aloud and for times, which are not pooled with those of others.
 
+Load (NASA-TLX), overview, noticing, or getting back after an interruption is to be measured: `references/measuring-load.md`.
+
 ## Step 4: Pilot
 One full session with someone outside the team, never skipped. It tests the test, not the design: fix tasks, prototype and timing, and leave its data out of the results.
 

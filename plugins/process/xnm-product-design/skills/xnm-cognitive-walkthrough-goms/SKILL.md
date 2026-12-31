@@ -1,6 +1,6 @@
 ---
 name: xnm-cognitive-walkthrough-goms
-description: "Expert inspection of one task, step by step, with no users. Use to predict where a first-time user will fail, what anybody could do wrong where an error is costly, and how long an expert will take, before testing. Not for a broad review against principles (xnm-heuristic-evaluation), and not for testing with real people (xnm-usability-test-plan)."
+description: "Expert inspection of one task, step by step, with no users. Use to predict where a first-time user will fail, what anybody could do wrong where an error is costly, what is missed in demanding work with much to watch and many interruptions, and how long an expert will take, before testing. Not for a broad review against principles (xnm-heuristic-evaluation), and not for testing with real people (xnm-usability-test-plan)."
 user-invocable: false
 ---
 
@@ -30,6 +30,8 @@ For each step of the flow, answer 4 questions (Wharton, Rieman, Lewis, Polson):
 Score each question: Pass / Risk / Fail, with the reason and the assumption about the user (persona: first-time user, older user, occasional user). A "Fail" on question 2 or 3 is where the user gives up.
 
 **A wrong step costs money, health, rights or data, or cannot be taken back:** also ask what people who know the way could do wrong at each operation, who notices and until when it can be put right: `references/predicting-errors.md`.
+
+**Several things to watch at once, often interrupted, decisions under pressure** (dispatch, support, operations, clinics): what people must know, may miss and need to get back into the work: `references/demanding-work.md`. The result is a prediction; no workload score without people.
 
 ## Part 2 – KLM-GOMS time estimate (Card, Moran, Newell), adjusted for touch
 Operators and reference values (replace with your own measurements if any; label as estimates):

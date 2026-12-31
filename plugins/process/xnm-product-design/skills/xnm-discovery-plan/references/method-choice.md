@@ -8,6 +8,7 @@ Read with `xnm-discovery-plan`. Go through the four steps; most cases are decide
 | What happens, where, how often, in the live product | recorded behaviour | `xnm-behavior-analytics-review` | asking people |
 | Why, what it is like, what they try to do | people telling a real, recent case | `xnm-user-interviews` | a survey, analytics |
 | How it is really done, with what tools, interruptions, people | seeing it where it happens | contextual inquiry (watch, and ask while they work): `contextual-inquiry.md` in the references of `xnm-user-interviews` | an interview in a meeting room |
+| How practised people judge a difficult case | one hard case, taken apart turn by turn | `expert-decisions.md` in the references of `xnm-user-interviews` | "how do you decide?" |
 | Why people changed to a product, or left it | one real change, told from the first thought on | switch interview: `switch-interview.md` in the references of `xnm-persona-jtbd` | a list of reasons to tick |
 | Which of many things matter most to people | a forced choice from many | MaxDiff: `maxdiff.md` in the references of `xnm-survey-design` | rating each one: all are important |
 | Which needs are important and badly served | importance and satisfaction from many | `opportunity-score.md` in the references of `xnm-persona-jtbd`, after interviews | the loudest wishes |

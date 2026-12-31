@@ -273,6 +273,8 @@ A public page is used once by many. A work tool is used by few, all day. What is
 
 A tool has several of them. Judge each role by its own. A screen that tries to serve watching and entering at once serves neither.
 
+Watching several things under pressure, or interrupted all the time: `demanding-work.md` in the references of `xnm-cognitive-walkthrough-goms`.
+
 ## Walk it like the hundredth time
 Take the most frequent task with real-looking values. For each step write: looks where · decides what · types what · remembers what · waits · changes screen or program. Then mark:
 - **carried over by head or paper** from one screen to another: the first thing to repair;

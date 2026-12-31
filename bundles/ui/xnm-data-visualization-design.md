@@ -178,6 +178,8 @@ The kind follows from **what happens after the look**, not from the reader's tit
 | **Monitoring** | nothing, mostly; on an exception, at once | the exception; else one calm sign that all is well **and that the data is arriving** | now, with enough past to see a turn | every value equally loud; green while the feed is dead |
 | **Telling others** (public, customers) | understanding, trust | the finding in words | what the finding needs | experts' terms, filters nobody asked for |
 
+Watched beside other work, or decided on in minutes: what people must know, what may be loud, too many alarms: `demanding-work.md` in the references of `xnm-cognitive-walkthrough-goms`.
+
 Two kinds in one brief are normal. One leads; the other becomes a page or level of its own on the same definitions. No average of both: "When pulls contradict" in `choosing-direction.md` of `xnm-art-direction`.
 
 ## 2. Questions before figures

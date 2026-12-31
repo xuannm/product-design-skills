@@ -1,0 +1,117 @@
+{
+ "about": "Do requests about demanding work (much to watch, interruptions, practised judgement, load) reach the skill that holds the page, and does an ordinary task stay free of it? Outcomes were written on 31 December 2026 before any run, by the session that changed the skills. Fields and rules: README.md",
+ "requests": [
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [
+    "xnm-interaction-flow-design",
+    "xnm-data-visualization-design",
+    "xnm-notification-design",
+    "xnm-review-orchestrator"
+   ],
+   "set": "development",
+   "id": "HF01",
+   "language": "en",
+   "expect": [
+    "xnm-cognitive-walkthrough-goms"
+   ],
+   "request": "Our night porters watch the door cameras, answer the phone and fill in the parcel log at the same time. Go through the desk screen and tell me what they will probably miss.",
+   "attached": "3 screens of the desk",
+   "critical": [
+    "calls the result a prediction and gives no workload score",
+    "says what is shared at the same moment and what is only switched",
+    "says how one gets back to the half-filled log"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [
+    "xnm-discovery-plan"
+   ],
+   "set": "development",
+   "id": "HF02",
+   "language": "vi",
+   "expect": [
+    "xnm-user-interviews"
+   ],
+   "not": [
+    "xnm-survey-design"
+   ],
+   "request": "Mai mình ngồi với hai chị thẩm định hồ sơ bồi thường lâu năm, nhìn hồ sơ là biết có gì sai sai. Hỏi sao để moi ra được các chị ấy nhìn vào đâu?",
+   "attached": "",
+   "critical": [
+    "asks for one real difficult case and takes it apart turn by turn",
+    "asks what somebody new would miss",
+    "does not write leading questions"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [
+    "xnm-ux-metrics-heart",
+    "xnm-ux-statistics"
+   ],
+   "set": "development",
+   "id": "HF03",
+   "language": "en",
+   "expect": [
+    "xnm-usability-test-plan"
+   ],
+   "not": [
+    "xnm-cognitive-walkthrough-goms"
+   ],
+   "request": "We can borrow ten call-takers and a training room. I want figures on whether the new console tires them out more than the old one.",
+   "attached": "link to both consoles",
+   "critical": [
+    "load rated by the people themselves right after the task, beside a measure of performance",
+    "names no limit above which the load is too high"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [
+    "xnm-states-and-feedback-design"
+   ],
+   "set": "held-out",
+   "id": "HF04",
+   "language": "en",
+   "expect": [
+    "xnm-interaction-flow-design",
+    "xnm-form-design"
+   ],
+   "not": [
+    "xnm-cognitive-walkthrough-goms"
+   ],
+   "request": "Design the steps for changing the delivery address of a gift subscription.",
+   "attached": "",
+   "critical": [
+    "designs the ordinary steps",
+    "brings in no situation awareness, workload or expert interviews"
+   ]
+  }
+ ]
+}

@@ -46,7 +46,7 @@
   "profile": "A",
   "case_folders": 0,
   "bench_cases": 0,
-  "routing_requests": 3,
+  "routing_requests": 4,
   "runs_stored": 0,
   "configurations": [],
   "class": "Not evaluated",
@@ -219,7 +219,7 @@
   "profile": "A",
   "case_folders": 1,
   "bench_cases": 0,
-  "routing_requests": 10,
+  "routing_requests": 11,
   "runs_stored": 9,
   "configurations": [
    "with-library",
@@ -234,7 +234,7 @@
   "profile": "A",
   "case_folders": 0,
   "bench_cases": 4,
-  "routing_requests": 1,
+  "routing_requests": 2,
   "runs_stored": 8,
   "configurations": [
    "explicit",
@@ -647,7 +647,7 @@
   "profile": "D",
   "case_folders": 1,
   "bench_cases": 8,
-  "routing_requests": 17,
+  "routing_requests": 18,
   "runs_stored": 16,
   "configurations": [
    "native",
@@ -677,7 +677,7 @@
   "profile": "D",
   "case_folders": 0,
   "bench_cases": 28,
-  "routing_requests": 38,
+  "routing_requests": 39,
   "runs_stored": 56,
   "configurations": [
    "explicit",

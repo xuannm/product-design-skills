@@ -45,7 +45,7 @@ An industry pack can make some measures required (safety, compliance, risk). Usa
 - **SUS** (10 items, 0–100; the commonly cited average is about 68) after a usability test.
 - **UMUX-Lite** (2 items) when it must be short, in the app.
 - **SEQ** (1 item after each task, 1–7).
-- **NASA-TLX** for workload.
+- **NASA-TLX** for the load people felt, right after a demanding task. No agreed limit, never filled in for them; this and measures of overview and interruptions: `measuring-load.md` in the references of `xnm-usability-test-plan`.
 - NPS/CSAT: use with care; they do not replace task measures.
 - A scale that was changed or translated, or markets compared by a score: `measurement.md` in the references of `xnm-survey-design`.
 

@@ -47,6 +47,7 @@ If the project keeps research (conversation, instructions, files), look up the f
 |---|---|
 | After saving, deleting, approving: where to, how is it seen, what is kept, coming back later | `references/after-the-action.md` |
 | Popup, side part, page, new tab; which kind of message; ask or undo; no right to it | `references/where-it-opens.md` |
+| People are called away in the middle of a step, or watch several things while doing it | part 4 of `demanding-work.md` in the references of `xnm-cognitive-walkthrough-goms` |
 | Schedules, jobs, approvals, logs, administration | `references/scheduled-work.md` |
 | Personalised, suggested, filled in, automatic | `references/adaptive.md` |
 | A rule of psychology is used as a reason, or principles are wanted | `references/how-people-decide.md` |
