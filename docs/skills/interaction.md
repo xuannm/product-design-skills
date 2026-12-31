@@ -17,6 +17,8 @@ Whoever uses a product stands before two gaps. Going there: what can I do here, 
 
 **The heart of it.** A flow is not a row of screens. It is a promise: you get there, and whatever happens on the way, you do not lose what you had. The good way is short to draw. The quality lies in the bends.
 
+**Foundation.** [Altmann and Trafton 2002](sources.md#altmann02): after an interruption the goal has to be called up again, and cues on the spot help. *Evidence: strong.* **In the skill:** what was entered is kept, and every step says where one is.
+
 **Why in this order.** Where do people come from, and what do they hold in their hands? Then the shortest safe way. Then every step is asked: back, broken off, no answer, twice, by two people? What is not confirmed is never called done. "Sent" and "arrived" are two things.
 
 - **Easy mistake:** counting steps. Three clear ones are shorter than one that makes people think.
@@ -29,6 +31,8 @@ Whoever uses a product stands before two gaps. Going there: what can I do here, 
 ![Nine fields are questioned. Each is asked who uses the answer. Four stay. The one that can exclude somebody comes first.](figures/interaction/form-design.svg)
 
 **The heart of it.** A form is an exchange: people give effort and data and want something for it. Every field raises the price. The question "who uses this answer?" removes more than any beautiful layout.
+
+**Foundation.** A form is an exchange with a price for each field. Rules for labels and errors come from many single tests, no one theory. *Evidence: craft.* **In the skill:** each field is asked for its use, then left out, inferred or asked.
 
 **Why in this order.** First take away, then arrange. Easy things come first, as in any conversation. One exception stands above it: what can exclude somebody has to come at once. Learning at the end that it was in vain is worse than a hard question at the beginning. Errors stand beside the field and say how to repair.
 
@@ -45,6 +49,8 @@ Whoever uses a product stands before two gaps. Going there: what can I do here, 
 
 **The heart of it.** We design with twelve lovely entries. People begin with none, end with four thousand, and sit in a tunnel in between. The ideal case is one state among many.
 
+**Foundation.** [Hutchins and others 1985](sources.md#hutchins85) describe the distance between what somebody wants and what the system shows. After each act one has to see what happened. *Evidence: model.* **In the skill:** all states of a screen as a list, before the ideal one is drawn.
+
 **Why in this order.** All states are listed and only what truly cannot happen is crossed out. "Nothing" is taken apart, because "nothing yet", "nothing found" and "not allowed to see it" need three different answers. What people had already seen stays, even if loading it anew fails.
 
 - **Easy mistake:** "Something went wrong." What did, and is my text still there?
@@ -57,6 +63,8 @@ Whoever uses a product stands before two gaps. Going there: what can I do here, 
 ![A circle of four: trigger, rule, answer, repetition. The answer comes within a tenth of a second.](figures/interaction/microinteraction-design.svg)
 
 **The heart of it.** Trust comes from small answers. Dan Saffer took them apart: trigger, rule, feedback, and what changes over time. Below about a tenth of a second an answer feels like our own doing; that has been known since Robert Miller's work in 1968.
+
+**Foundation.** [Miller 1968](sources.md#miller68) gave limits for waiting, about a tenth of a second to feel direct, about one to keep the thread. [Saffer 2013](sources.md#saffer13) took small interactions apart. *Evidence: strong.* **In the skill:** trigger, rule, answer, and what happens the hundredth time.
 
 **Why in this order.** One job in one sentence; an "and" means two. Then the rule with its edges: twice quickly, no connection, the opposite at once. The sign is as quiet as possible. And it is thought of the hundredth time, when charm has become waiting.
 
@@ -71,6 +79,8 @@ Whoever uses a product stands before two gaps. Going there: what can I do here, 
 
 **The heart of it.** Things do not vanish in the world; they go somewhere. A movement shows where something came from and where it is now, so that nobody has to search. Old animators at Disney knew that nothing starts or stops abruptly. A screen follows the same eye.
 
+**Foundation.** [Tversky and others 2002](sources.md#tversky02) looked at studies on animation and found little proof that it explains better, often because it is too fast. It does help to show where something went. *Evidence: mixed.* **In the skill:** each movement names its job, and there is a version without.
+
 **Why in this order.** First the purpose, and without one the movement goes. Then length, by the way it travels. What comes in brakes, as if it had arrived; what leaves speeds up, as it no longer matters. For people who become dizzy there is a version without travel that says the same.
 
 - **Easy mistake:** half a second, eighty times a day.
@@ -83,6 +93,8 @@ Whoever uses a product stands before two gaps. Going there: what can I do here, 
 ![A small cross drawn 16 wide has a target of 48. A finger covers about nine millimetres. A swipe has a visible button that does the same.](figures/interaction/input-and-gesture-design.svg)
 
 **The heart of it.** Paul Fitts measured it in 1954: a target is reached faster the larger and the nearer it is. A finger covers about nine millimetres and hides what it touches. And a gesture has no sign; whoever does not know it does not find it.
+
+**Foundation.** [Fitts 1954](sources.md#fitts54): the time to hit a target grows with its distance and falls with its size. It is one of the best confirmed laws of the field. *Evidence: strong.* **In the skill:** size and place from use, and a visible way beside each gesture.
 
 **Why in this order.** First which ways of input there are. Then targets: the sign may be small, the place that answers may not. Then every gesture gets a visible twin. This helps those who cannot swipe and those who never knew. The keyboard shows its place at all times.
 
@@ -99,6 +111,8 @@ Whoever uses a product stands before two gaps. Going there: what can I do here, 
 
 **The heart of it.** Newcomers do not want to learn your product. They want to have sent the invoice. Everything before that is a toll. John Carroll observed that people skip instructions and begin; so let them begin.
 
+**Foundation.** [Carroll and Carrithers 1984](sources.md#carroll84): beginners learned faster when advanced functions were blocked at first and their mistakes led nowhere bad. *Evidence: mixed.* **In the skill:** straight to the first result, explaining where it is needed.
+
 **Why in this order.** First what "it was worth it" means, as something one can see. Then everything on the way there is asked: needed now, later, or only by us? An example stands in place of emptiness. The account is asked for when there is something to keep. Explanations come at the moment they are needed.
 
 - **Easy mistake:** five screens of praise with a "Skip" that everybody presses.
@@ -111,6 +125,8 @@ Whoever uses a product stands before two gaps. Going there: what can I do here, 
 ![Four fields: does the person have to act, and does it lose value with time. Only both together may interrupt.](figures/interaction/notification-design.svg)
 
 **The heart of it.** Attention belongs to the other person. Whoever takes it for something unimportant pays with the next important message, since people switch off all of them at once.
+
+**Foundation.** [Bailey and Konstan 2006](sources.md#bailey06): an interruption in the middle of a task costs more time, mistakes and irritation than one at a break. *Evidence: strong.* **In the skill:** what deserves it, then the moment, then the tone.
 
 **Why in this order.** Two questions sort nearly everything: must they do something, and does it lose value with time? Only two times yes may interrupt. Permission is asked when its use is plain, not at the first start. If several people get the same message, it says who takes it, or each thinks the other one did.
 

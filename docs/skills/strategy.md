@@ -15,6 +15,8 @@ Most waste in design is good work on the wrong thing. It happens because a solut
 
 **The heart of it.** People name a thing and mean a result. "The prototype failed, why?" contains the word prototype and asks for reasons. Whoever listens for words builds a second prototype.
 
+**Foundation.** [Furnas and others 1987](sources.md#furnas87) asked people to name everyday things for a computer. Any two chose the same word in fewer than one of five cases. *Evidence: strong.* **In the skill:** nobody has to know a name; the wish is read, not the word.
+
 **Why in this order.** First the result, then the fewest skills that give it, since each further one costs time and brings its own opinion. What can be found out is looked up; you are asked only what you alone know. A small, clear request starts at once.
 
 - **Easy mistake:** learning the names of the skills. You need not.
@@ -26,7 +28,9 @@ Most waste in design is good work on the wrong thing. It happens because a solut
 
 ![Three steps hand on a result. Between them stands a gate where a person decides. A fault found late goes back to the step where it began.](figures/strategy/design-workflows.svg)
 
-**The heart of it.** Between two steps something is always lost: why a field is there, who wanted it. A chain is as good as its hand-overs. Barry Boehm found early that a fault costs more the later it is found.
+**The heart of it.** Between two steps something is always lost: why a field is there, who wanted it. A chain is as good as its hand-overs. What is lost there is seldom seen before the end.
+
+**Foundation.** That late faults cost many times more has been taught since the 1970s. [Menzies and others 2017](sources.md#menzies17) looked at 171 projects and did not find it there as a rule. *Evidence: mixed.* **In the skill:** the order rests on handing over well, not on that rule.
 
 **Why in this order.** Every step gives a result the next one can use, and a person decides in between. A fault goes back to the step where it began. If a button is wrong because a need was misread, a better button does not help.
 
@@ -43,6 +47,8 @@ Most waste in design is good work on the wrong thing. It happens because a solut
 
 **The heart of it.** Research is worth its price only when an answer could change what you do. Curiosity is no reason, and neither is a method somebody likes.
 
+**Foundation.** [Howard 1966](sources.md#howard66): information has a value only if it can change a choice, and it can be worth less than it costs. [Mitchell and others 1989](sources.md#mitchell89) found that people name more reasons when they imagine that something has already happened. *Evidence: strong.* **In the skill:** decision first, method last; and one looks back from an imagined failure.
+
 **Why in this order.** A solution in the request is turned back into its problem. Then comes the decision, then three lists: known, assumed, unknown. The study goes to what is uncertain and would hurt most if wrong. The method is chosen last, since it follows from the question.
 
 - **Easy mistake:** "We need a survey." That is an answer; what was the question?
@@ -58,6 +64,8 @@ Most waste in design is good work on the wrong thing. It happens because a solut
 
 **The heart of it.** Strategy is choosing what not to do, as Michael Porter taught. An advantage is what others cannot copy or do not want to, because it would cost them what they live from. "Simple and modern" is no direction: nobody would choose the opposite.
 
+**Foundation.** [Porter 1996](sources.md#porter96): strategy means choosing to be different, and giving something up for it. *Evidence: model.* **In the skill:** each direction names what it leaves out and for whom it is not.
+
 **Why in this order.** Diagnosis comes before the vision, or the vision heals an illness nobody has. Whoever pays, decides and uses are kept apart, since they are often three people. Each bet names the assumption that would bring it down, and that one is tested first.
 
 - **Easy mistake:** being first, or having many users, taken for a protection.
@@ -71,6 +79,8 @@ Most waste in design is good work on the wrong thing. It happens because a solut
 
 **The heart of it.** A score looks like knowledge even when it is a feeling with a decimal point. The value of the method lies elsewhere: people have to say what they think matters, before they see who wins.
 
+**Foundation.** [Dawes 1979](sources.md#dawes79) showed that simple sums of a few criteria often do better than an expert’s overall feeling, even with rough weights. [Fischer 1995](sources.md#fischer95) shows that weights shift with the range on the scale. *Evidence: strong.* **In the skill:** criteria before scores, and the ranking is tried with other weights.
+
 **Why in this order.** Criteria and scale are agreed before anything is scored, otherwise they are bent to fit the favourite. Each score shows what it rests on. Then the skill turns the least certain ones a little. If the order changes, the two are level, and one of them needs a closer look rather than a third decimal.
 
 - **Easy mistake:** counting one thing twice under two names.
@@ -83,6 +93,8 @@ Most waste in design is good work on the wrong thing. It happens because a solut
 ![Three columns, now, next and later. Now holds a detailed problem with owner and measure, later only a rough one. Dates end where knowledge ends.](figures/strategy/ux-roadmap.svg)
 
 **The heart of it.** A roadmap is a promise about problems, not a delivery plan. A list of features with dates pretends to know in January what will be learned in May.
+
+**Foundation.** [Buehler and others 1994](sources.md#buehler94): people expect to be done earlier than they are, also when they know how it went the last time. *Evidence: strong.* **In the skill:** problems and order, not dates; the past counts more than the plan.
 
 **Why in this order.** Wishes are first turned back into the problem behind them, then gathered into themes. What lies near is precise, what lies far stays rough: that is honest and leaves room to learn. What was left out is written down as well, or it comes back every month.
 

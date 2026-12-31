@@ -17,6 +17,8 @@ A number brings a design close. The eye, on the real words, finishes it. That is
 
 **The heart of it.** "Modern and clean" is what remains when nobody decides. A character comes from the thing: who uses it, where, how often, and what only this product has to show. The best form is often the content itself.
 
+**Foundation.** [Hekkert and others 2003](sources.md#hekkert03): people like what is as new as possible and still recognisable as its kind. *Evidence: mixed.* **In the skill:** three directions that differ in idea, and one thing kept familiar.
+
 **Why in this order.** First the facts, since a tool for a whole working day and a page for one visit pull in opposite directions. Then a form that says the content, not a style from a collection. A feeling is turned into two or three decisions that can be measured. All is tried on the hardest real screen, because an empty one flatters every direction.
 
 - **Easy mistake:** looking at five beautiful products and becoming the sixth.
@@ -29,6 +31,8 @@ A number brings a design close. The eye, on the real words, finishes it. That is
 ![Two screens with the same six parts. On the left all are equally loud and the eye finds no beginning. On the right one is large, two support it, three are quiet.](figures/ui/visual-hierarchy-design.svg)
 
 **The heart of it.** Emphasis is a comparison. If five things are loud, none is. So one makes the important thing stronger by making the others quieter.
+
+**Foundation.** [Treisman and Gelade 1980](sources.md#treisman80): one difference, in colour, size or direction, is seen at once; a combination has to be searched for. *Evidence: strong.* **In the skill:** one thing stands out, by one clear difference.
 
 **Why in this order.** The screen gets its purpose in one sentence, then a rank with three levels at most. Things are grouped before they are styled, for a wrong group cannot be repaired by colour. The means are used sparingly: place, size, weight, and colour late. At the end one squints: what is still there?
 
@@ -45,6 +49,8 @@ A number brings a design close. The eye, on the real words, finishes it. That is
 
 **The heart of it.** Nearness is the strongest sign of belonging, stronger than colour and line. Whoever sets all gaps alike has said that everything has equally little to do with everything.
 
+**Foundation.** [Kubovy and others 1998](sources.md#kubovy98) measured that grouping follows the relation of distances and falls quickly with it. *Evidence: strong.* **In the skill:** gaps within a group are clearly smaller than those between.
+
 **Why in this order.** First what is in use is collected, usually thirty different gaps. Then a short scale in which each step clearly differs. Then the rule that carries all others: inside smaller than between, at every level. Columns come after that. They help people who build, the eye does not see them.
 
 - **Easy mistake:** boxes around everything, because the gaps do not speak.
@@ -57,6 +63,8 @@ A number brings a design close. The eye, on the real words, finishes it. That is
 ![The same paragraph twice. With lines of 110 characters the eye loses the next line. With 60 it finds it. Line height follows the length.](figures/ui/typography-system.svg)
 
 **The heart of it.** Reading is jumping. The eye flies back at the end of each line and has to land on the right one. Length of line, height of line and size depend on each other; none is right alone. About 45 to 75 letters in a line has proved itself, as Robert Bringhurst describes.
+
+**Foundation.** [Rayner 1998](sources.md#rayner98) on how eyes jump while reading; [Dyson 2004](sources.md#dyson04) finds no single best length of line on screens. *Evidence: strong.* **In the skill:** size, length and height of line are set together and read, not only looked at.
 
 **Why in this order.** First the running text at its real width in the real language, since most of an interface is that. Every other size is judged beside it. Then few roles, because five sizes one can tell apart say more than twelve. At the end the eye corrects what the numbers leave uneven.
 
@@ -71,6 +79,8 @@ A number brings a design close. The eye, on the real words, finishes it. That is
 
 **The heart of it.** We never see a colour alone, only beside its neighbours. Josef Albers filled a book with one colour that looks like two. A single value can therefore be neither right nor wrong. And not everybody sees it: about one man in twelve sees red and green differently.
 
+**Foundation.** [Birch 2012](sources.md#birch12): about eight in a hundred men of European origin see red and green less well, elsewhere fewer. [Albers 1963](sources.md#albers63) shows how neighbours change a colour. *Evidence: strong.* **In the skill:** roles and contrast before taste, and never colour alone.
+
 **Why in this order.** First what a colour is for, then which one. Between paint and part stands a role, "danger text". In the dark theme only the way from role to value changes, and nothing has to be drawn again. Contrast is measured for each pair that meets. The eye decides the rest: muddy, dull, loud.
 
 - **Easy mistake:** red as the only sign of an error.
@@ -83,6 +93,8 @@ A number brings a design close. The eye, on the real words, finishes it. That is
 ![A magnifying glass and a house are read at once. A gear with an arrow could mean four things and needs its word.](figures/ui/iconography-design.svg)
 
 **The heart of it.** Nobody understands a sign by itself; it was learned. For search, home and closing the whole world has learned it. For "reconcile account" nobody has.
+
+**Foundation.** [Isherwood and others 2007](sources.md#isherwood07): at first it matters how near the picture is to its meaning, later how well one knows it. *Evidence: strong.* **In the skill:** a word beside it wherever the sign is not known by everybody.
 
 **Why in this order.** Each concept first has to earn its sign. Then rules for the drawing: one grid, one width of line, one perspective, so that they come from one hand. A circle is drawn a little larger than a square, because the eye finds it smaller. Then strangers are asked what it means, without the word.
 
@@ -97,6 +109,8 @@ A number brings a design close. The eye, on the real words, finishes it. That is
 
 **The heart of it.** A page is no picture but a set of relations. In another space it is not made smaller, it is arranged anew. Ethan Marcotte took the thought from architecture, where walls answer to people.
 
+**Foundation.** [Marcotte 2010](sources.md#marcotte10) proposed flexible grids instead of fixed pages. That is a way of building, not a finding. *Evidence: model.* **In the skill:** breaks come from the content, and the important things survive.
+
 **Why in this order.** What matters is ranked first, since a narrow window shows it in this order. Then one pulls the window until something breaks; there is the border, not at the width of a telephone in fashion. Nothing disappears on a small screen. People there want the same and have less room. Large letters are treated like a small window.
 
 - **Easy mistake:** a comparing table that turns into cards. Now nobody can compare.
@@ -109,6 +123,8 @@ A number brings a design close. The eye, on the real words, finishes it. That is
 ![The same two values, 52 and 55, drawn twice. With an axis that begins at 50 the second looks more than twice as large. With an axis from zero they are nearly equal.](figures/ui/data-visualization-design.svg)
 
 **The heart of it.** The eye compares lengths very well, angles badly and areas hardly at all; William Cleveland and Robert McGill measured it. A bar says "so much" with its length. Cut off its foot and it lies, even if every number is right.
+
+**Foundation.** [Cleveland and McGill 1984](sources.md#cleveland84): position and length are read more exactly than angle, area or shade. Repeated many times since. *Evidence: strong.* **In the skill:** question, then form, and bars begin at zero.
 
 **Why in this order.** First the question, then the answer as a sentence with the real data. If the sentence is enough, no chart is needed. Otherwise the form follows from the question: comparing, change, share, relation. An estimate shows its range, a gap in the data stays a gap. What the chart says stands above it as a sentence.
 

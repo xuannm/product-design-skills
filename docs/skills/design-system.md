@@ -17,6 +17,8 @@ A design system is not a collection of buttons. It is a memory of decisions. Som
 
 **The heart of it.** A system answers a pain. Without pain it is a hobby, and nobody uses it. So one begins with what is there: screens cut up and laid side by side, as Brad Frost does with his inventory.
 
+**Foundation.** [Parnas 1972](sources.md#parnas72): parts are cut so that each hides one decision that may change. *Evidence: model.* **In the skill:** inventory first, then the few decisions that all share.
+
 **Why in this order.** Counting comes first. "37 buttons" convinces those who pay, "consistency" does not. Then the smallest scope that takes away the worst pain. Then principles over which one could disagree. The first parts are proved in a real product before the second ones are built.
 
 - **Easy mistake:** two years of building before anybody uses it.
@@ -29,6 +31,8 @@ A design system is not a collection of buttons. It is a memory of decisions. Som
 ![From one agreed screen come decisions, then parts. The proof is a screen nobody had planned.](figures/design-system/concept-to-system.svg)
 
 **The heart of it.** A picture shows results, a system needs the reasons. The gap of 32 in the picture could be chance or law. Only when it is known why does a screen come out right that nobody had planned.
+
+**Foundation.** From one example many rules can be drawn, and all fit. Only a second and third screen decides between them. *Evidence: craft.* **In the skill:** a rule counts when it also gives a screen nobody had drawn.
 
 **Why in this order.** First it is looked whether a system already exists, because a second one beside it is worse than none. A sound one is left as it is, a gap gets an addition. Only if there is nothing is a new one made: decisions, then values, then parts. Then comes the test with a strange screen.
 
@@ -45,6 +49,8 @@ A design system is not a collection of buttons. It is a memory of decisions. Som
 
 **The heart of it.** A name in between makes the change possible. Computer science knows it as a proverb: every problem can be solved by one more level of indirection. "Main action" points to blue today and to green tomorrow, and nobody has to search.
 
+**Foundation.** [Parnas 1972](sources.md#parnas72) again: a name hides the value behind it, so that the value can change alone. *Evidence: model.* **In the skill:** names by purpose, in layers, and few of them.
+
 **Why in this order.** Raw values below, roles above them, and a third layer only where a part has to differ. The name says what for, not what it looks like: "red" is a lie as soon as it turns orange. How values get from design to code belongs to it, or the two drift apart.
 
 - **Easy mistake:** three layers for one small product.
@@ -57,6 +63,8 @@ A design system is not a collection of buttons. It is a memory of decisions. Som
 ![A button taken apart: sign, label, area to touch. Beside it the questions of the contract: what if the label is long, if it loads, if nobody may press it?](figures/design-system/component-spec.svg)
 
 **The heart of it.** A drawing shows a part on a good day. Whoever builds it meets the others: long text, no text, loading, no right to it, no mouse. Without an answer everyone finds one, and each another.
+
+**Foundation.** [Meyer 1992](sources.md#meyer92): a part and its users have a contract, what goes in, what comes out, what always holds. *Evidence: model.* **In the skill:** all states and limits, not only the picture.
 
 **Why in this order.** First the right to exist: three places that need it. Then its limits, when to take another part. Then names that are the same in design and code. Then the states that can really occur, not all there are. The last question is how it is used without seeing it.
 
@@ -71,6 +79,8 @@ A design system is not a collection of buttons. It is a memory of decisions. Som
 
 **The heart of it.** The architect Christopher Alexander collected solutions that return and wrote down for each the problem and the reason. The reason is the point. With it one may depart when the case is another; without it one may only copy.
 
+**Foundation.** [Alexander and others 1977](sources.md#alexander77): a solution is kept together with its problem and the place where it holds. *Evidence: model.* **In the skill:** no pattern without the case in which it is wrong.
+
 **Why in this order.** Only what occurs at least three times is written. The existing solutions are laid side by side, and often one of them is good. Then: problem, when, when not, solution, reason. "When not" is the line most often read.
 
 - **Easy mistake:** a pattern nobody has used yet.
@@ -83,6 +93,8 @@ A design system is not a collection of buttons. It is a memory of decisions. Som
 ![A designer searches for a button. Found in ten seconds it stays connected. Not found, a copy is made, detached from the system.](figures/design-system/design-library-structure.svg)
 
 **The heart of it.** People take the shortest way. If the part is found in ten seconds they use it. If not, they build one, and nobody will ever hear of it.
+
+**Foundation.** [Pirolli and Card 1999](sources.md#pirolli99): people go on searching as long as it seems worth it, and leave when it does not. *Evidence: model.* **In the skill:** names as people search for them, tried with real searches.
 
 **Why in this order.** Files are divided by what changes together. Names are the same as in code, since a second name is a second thing. What is not meant for use stays hidden. Then it is tried: longest text, narrow width, a stranger who searches.
 
@@ -99,6 +111,8 @@ A design system is not a collection of buttons. It is a memory of decisions. Som
 
 **The heart of it.** A brand is recognised by little: a colour, a type, a shape, a voice. Everything else can be shared, and people are glad when things work alike. Every freedom has a price that is paid with each change.
 
+**Foundation.** [Parnas 1976](sources.md#parnas76): first what the whole family shares, then what differs. *Evidence: model.* **In the skill:** few places may differ, and each is there on purpose.
+
 **Why in this order.** First the reasons for change are separated: brand, light and dark, density, platform. Then a contract: a brand has to fill in these names, within these limits. Contrast and the meaning of red are not for sale. A new brand is tested on the hardest screens and not on the start page.
 
 - **Easy mistake:** one exception for the largest client, then another.
@@ -111,6 +125,8 @@ A design system is not a collection of buttons. It is a memory of decisions. Som
 ![A need comes in. Can a part do it? Use it. With a small addition others want too? Contribute. New and needed in three places? Propose. Otherwise build it locally and look again.](figures/design-system/design-system-governance.svg)
 
 **The heart of it.** A system dies in two ways. It says no to everything, and the teams leave. Or yes to everything, and it is a heap. In between stands a way that is short and known.
+
+**Foundation.** Experience of teams; no study was looked up. A way that is longer than doing it oneself is not taken. *Evidence: craft.* **In the skill:** a short way for a wish, and reasons for each no.
 
 **Why in this order.** It is settled who decides, then what happens to a need, with a time for every answer. "Only here" is an honest answer too, if it is written down. What goes away is announced, with a replacement and a date. Improvements are looked for in the use, not in the parts: what is detached shows what is missing.
 

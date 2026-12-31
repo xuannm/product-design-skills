@@ -13,11 +13,12 @@ A description:
     curve x y x y ... flags       the same as a smooth line; f fills the area below it, down to the last height given
     dot x y r flags               a filled accent, w fault, o outline, q quiet
     path "M..." flags             anything else
-A line that begins with # is a remark. The accent colour is that of docs/pictures/pictures.css.
+A line that begins with # is a remark. The accent colour is that of docs/pictures/pictures.css;
+docs/skills/figures/colours.json may set another where the accent looks like a fault.
 
 --check finds: a figure not drawn from its present description; text that leaves its box or the figure, lies on other text or has a line through it; a figure no page
 shows, a page that shows one that does not exist, words for blind readers that are missing. Whether a figure is true or good, only a reader sees."""
-import html, pathlib, re, sys
+import json, html, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 W, SIZE = 480, {"s": 13, "h": 21}
@@ -74,7 +75,7 @@ def texts(fig):
             step = size + 4
             y = n[1] + n[3] / 2 - step * (len(rows) - 1) / 2 + size * .35
             for i, row in enumerate(rows):
-                yield (n[0] + 10 if "l" in fl else n[0] + n[2] / 2), y + i * step, row, "".join(c for c in fl if c in "sb") + ("" if "l" in fl else "m") + ("F" if "a" in fl else "w" if "w" in fl else ""), n[2] - 8
+                yield (n[0] + 10 if "l" in fl else n[0] + n[2] / 2), y + i * step, row, "".join(c for c in fl if c in "sb") + ("" if "l" in fl else "m") + ("w" if "w" in fl else "" if "a" not in fl else "a" if set("od") & set(fl) else "F"), n[2] - 8
 
 
 def size(fl):
@@ -149,7 +150,10 @@ def faults(fig):
 def colours(root):
     css = (root / "docs" / "pictures" / "pictures.css").read_text(encoding="utf-8")
     pick = lambda block, bad: ";".join("--%s:%s" % (k, re.search(r"--%s:([^;]+);" % k, block).group(1).strip()) for k in ("ink", "soft", "line", "hair", "paper", "panel", "accent", "fill", "on")) + ";--bad:" + bad
-    return pick(re.search(r":root\s*{(.*?)}", css, re.S).group(1), "#b3420f"), pick(re.search(r"\.dark\s*{(.*?)}", css, re.S).group(1), "#ff9d6b")
+    own = root / "docs" / "skills" / "figures" / "colours.json"
+    own = json.loads(own.read_text(encoding="utf-8")) if own.is_file() else {}
+    add = lambda name: "".join(";--%s:%s" % pair for pair in sorted(own.get(name, {}).items()))
+    return pick(re.search(r":root\s*{(.*?)}", css, re.S).group(1), "#b3420f") + add("light"), pick(re.search(r"\.dark\s*{(.*?)}", css, re.S).group(1), "#ff9d6b") + add("dark")
 
 
 def main(argv=None, root=ROOT):

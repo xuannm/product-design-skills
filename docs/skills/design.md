@@ -15,6 +15,8 @@ Nobody can judge a design by imagining it, neither its maker nor its users. We t
 
 **The heart of it.** We open twice and close twice: once for the problem, once for the solution. The British Design Council drew this as a double diamond. Most projects that are stuck skipped the first one and are now improving an answer to a question nobody asked.
 
+**Foundation.** [Rittel and Webber 1973](sources.md#rittel73): with planning problems the question is only understood while one tries answers. There is no final formula, and no trial is without consequence. *Evidence: model.* **In the skill:** the problem is opened again when the trials contradict it.
+
 **Why in this order.** First the skill looks which phases rest on evidence. A phase that already has a result is not run again for form. Every phase gets a question and a condition for its end. The way back is planned too: which result would send us to the beginning?
 
 - **Easy mistake:** taking the phases for a staircase.
@@ -27,6 +29,8 @@ Nobody can judge a design by imagining it, neither its maker nor its users. We t
 ![Three phases on a time line: everybody alone in silence, then sharing, then deciding. If talk comes first, one loud voice sets the direction.](figures/design/workshop-plan.svg)
 
 **The heart of it.** In a group the first voice sets the direction, and the highest-paid one does it best. Thinking in silence before talking keeps six opinions alive instead of one.
+
+**Foundation.** [Diehl and Stroebe 1987](sources.md#diehl87): groups that talk have fewer ideas than the same people alone, above all because only one can speak at a time. *Evidence: strong.* **In the skill:** silence and writing first, talk afterwards.
 
 **Why in this order.** First the result, "at the end we have …". If no one can name it, a letter would do. Then who has to be there: those who know, those who do, the one who decides. Alone, then together, then a decision, and a fifth of the time stays free, because the good part always takes longer.
 
@@ -41,6 +45,8 @@ Nobody can judge a design by imagining it, neither its maker nor its users. We t
 
 **The heart of it.** The first idea is the one everybody has. Alex Osborn separated finding from judging, since judgement is quick and ideas are shy. Good directions often come late, when the obvious is used up.
 
+**Foundation.** [Diehl and Stroebe 1987](sources.md#diehl87) for thinking alone first; [Jansson and Smith 1991](sources.md#jansson91) for the pull of the first example. *Evidence: strong.* **In the skill:** many directions before judging, and examples come late.
+
 **Why in this order.** The question is set neither too wide nor so narrow that it holds the answer. Then quantity, alone and in rounds. Only then criteria. Two or three different directions go on and not one, because a comparison shows more than a single yes.
 
 - **Easy mistake:** three versions of the same idea.
@@ -53,6 +59,8 @@ Nobody can judge a design by imagining it, neither its maker nor its users. We t
 ![On the left what the system can do: answers in up to nine seconds. In the middle the person's view. On the right what the design makes of it: say it is on its way and let them go on.](figures/design/technical-input-to-design.svg)
 
 **The heart of it.** A technical limit is material, like the grain of wood. It asks for another design, not for a worse one. A design that ignores it will be redesigned by accident during the build.
+
+**Foundation.** [Acar and others 2019](sources.md#acar19) reviewed studies on limits and creativity: some limits help, too many choke. The middle is best, but nobody can say where it lies. *Evidence: mixed.* **In the skill:** limits are sorted into fixed, movable and only believed.
 
 **Why in this order.** First what the system can say and do, each with its source. Stated, inferred and not known stay apart, because a guess in this list becomes a promise on a screen. Then each answer of the system is read from the side of the person. What is missing goes to engineering as a short, exact question.
 
@@ -69,6 +77,8 @@ Nobody can judge a design by imagining it, neither its maker nor its users. We t
 
 **The heart of it.** A menu is only the visible part of a structure, as a door is of a house. If things lie in the wrong rooms, no door helps. Louis Rosenfeld and Peter Morville made this a craft of its own.
 
+**Foundation.** [Rosenfeld and Morville 1998](sources.md#rosenfeld98) made it a craft. The theory below it is [Rosch 1975](sources.md#rosch75): people group round typical examples, not by definitions. *Evidence: strong.* **In the skill:** structure from people’s groups, tested before it is painted.
+
 **Why in this order.** First what there is, then the few things most people come for. The measure for a good structure is written down before the first one is drawn. Two or three are compared that differ in principle, not in labels. Labels come from the words of the people, and the menu last.
 
 - **Easy mistake:** the organisation chart as a menu.
@@ -81,6 +91,8 @@ Nobody can judge a design by imagining it, neither its maker nor its users. We t
 ![One hundred pages are sorted. Thirty are kept, twenty improved, fifteen merged, thirty five taken away after a check.](figures/design/content-strategy.svg)
 
 **The heart of it.** Content is not finished when it is published; that is when it starts to age. Every page is a promise to look after it. Kristina Halvorson's lesson is that less, well kept, serves more.
+
+**Foundation.** A rule of publishing houses: each text has an owner, a purpose and an end. No study was looked up for it. *Evidence: craft.* **In the skill:** inventory first, and no page without somebody to look after it.
 
 **Why in this order.** First look at what is there, since most of it nobody knows. Then what people come for. Then one sentence that allows a no. Before something is removed, links, duties and owners are checked. At the end every kind of content has a person and a date.
 
@@ -97,6 +109,8 @@ Nobody can judge a design by imagining it, neither its maker nor its users. We t
 
 **The heart of it.** A prototype is a question with a shape. How real it must be follows from the question alone. A finished look costs days, and then people discuss the blue.
 
+**Foundation.** [Virzi and others 1996](sources.md#virzi96) found with rough and with finished prototypes largely the same problems. This holds for flow and words, not for feel or speed. *Evidence: mixed.* **In the skill:** the question decides how finished it must be.
+
 **Why in this order.** The question first. Then four measures are set one by one: look, words, interaction, breadth. For "Can they find it?" the words have to be real and the look may be grey. What will not be tested is left out openly.
 
 - **Easy mistake:** one beautiful screen to test a flow of six.
@@ -109,6 +123,8 @@ Nobody can judge a design by imagining it, neither its maker nor its users. We t
 ![A picture of a form shows one moment. In a working prototype the person types, is stopped, repairs and comes back.](figures/design/figma-to-prototype.svg)
 
 **The heart of it.** A picture agrees with everybody. Only something that can be typed into, mistyped and left halfway contradicts you.
+
+**Foundation.** [Schön 1983](sources.md#schon83) describes designing as a talk with the material: one makes a move, and the situation answers. *Evidence: model.* **In the skill:** early to something that can answer back.
 
 **Why in this order.** The purpose in one sentence, then the way through with its likely wrong turns, then the look. It runs in a real browser before you see it, since code that looks right is not yet right. What is only simulated is said.
 
@@ -123,6 +139,8 @@ Nobody can judge a design by imagining it, neither its maker nor its users. We t
 
 **The heart of it.** Hands know their telephone. The back gesture, the keyboard, a screen reader: a web page can imitate them but never quite be them. When the question is about these, only native will do. Otherwise it is an expensive way to the same answer.
 
+**Foundation.** A web page can only imitate what the system of a telephone does itself. That follows from how they are built, not from a study. *Evidence: craft.* **In the skill:** first the question whether it needs real behaviour at all.
+
 **Why in this order.** First comes the question whether something lighter is enough. One platform, only the screens of the tasks. All answers of the server come from one file and can be set to slow, refused or failed.
 
 - **Easy mistake:** taking the prototype for the first version of the product.
@@ -136,6 +154,8 @@ Nobody can judge a design by imagining it, neither its maker nor its users. We t
 
 **The heart of it.** A session has one guest and one hour. Whatever fails that has nothing to do with the design steals from both.
 
+**Foundation.** The logic of every experiment: what varies and does not belong to the question is noise. *Evidence: craft.* **In the skill:** same devices, same state, tried on the spot.
+
 **Why in this order.** The lightest way that takes the risks away: a link, a page on the home screen, a shell around it. Every step up costs days. At the end the network is switched off and it is started once more, because "it should work offline" is a hope.
 
 - **Easy mistake:** testing on the machine where it was built.
@@ -148,6 +168,8 @@ Nobody can judge a design by imagining it, neither its maker nor its users. We t
 ![A path with four steps. The way straight on works. At the second step a wrong turn ends in nothing, and there the session would end.](figures/design/prototype-test-readiness.svg)
 
 **The heart of it.** The maker walks the right way without noticing it. The guest does not know that way and takes the next best. So the check begins where the maker never goes.
+
+**Foundation.** [Camerer and others 1989](sources.md#camerer89): knowledge cannot be put aside. The maker does not see where others turn off. *Evidence: strong.* **In the skill:** somebody else, or a script, goes the wrong ways first.
 
 **Why in this order.** Each task to its end, then the three most likely wrong turns, then everything that looks as if it could be touched. Then the opposite danger: does something give the answer away? A task called "Save a trip" and a button "Save a trip" test reading.
 
@@ -164,6 +186,8 @@ Nobody can judge a design by imagining it, neither its maker nor its users. We t
 
 **The heart of it.** A frame has two sides: what one sees and how it is built. The second shows with the first change. A longer word, another width, and either everything moves along or somebody repairs.
 
+**Foundation.** [Parnas 1972](sources.md#parnas72) is the pattern: what may change is kept in one place, so that a change stays small. *Evidence: craft.* **In the skill:** built from parts and rules, and tried with longer words.
+
 **Why in this order.** First it looks what is there, because a second button beside the first is the beginning of disorder. Then layout, components, variables, and at the end it reads back what it has built. If there is no access to write, it says so and hands over a plan.
 
 - **Easy mistake:** a perfect picture made of loose layers.
@@ -176,6 +200,8 @@ Nobody can judge a design by imagining it, neither its maker nor its users. We t
 ![Three things side by side for one use case: the reason, the steps, and the prototype that moves with the step chosen.](figures/design/presentation-website.svg)
 
 **The heart of it.** People agree to words and picture different things. When reason, steps and moving prototype stand side by side, they all look at the same thing, and the objection comes now and not after the launch.
+
+**Foundation.** [Star and Griesemer 1989](sources.md#star89) call things that several groups can use, each in its own way, boundary objects. *Evidence: model.* **In the skill:** reason, steps and a working prototype on one page.
 
 **Why in this order.** It begins with what the audience shall decide. Three to eight cases of real people follow, each with something to see. A step and the prototype move together. What is open is shown as open.
 

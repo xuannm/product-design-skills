@@ -13,6 +13,8 @@ People do not read an interface. They look for the next step and stop at words o
 
 **The heart of it.** Before words come facts. "Something went wrong" is not bad style; it is missing knowledge. Whoever knows what happened, what is safe and what can be done now has nearly written the sentence.
 
+**Foundation.** [Grice 1975](sources.md#grice75): in a talk we expect the other to say enough, not too much, truly and to the point. *Evidence: model.* **In the skill:** facts first, then the sentence, then what one can do.
+
 **Why in this order.** First what the system really does and in which states it speaks. Nothing is promised that it does not keep. Then the voice of the brand, from your own texts and not from the air. Then one clear sentence for each place. The verb on the button is the same as in the question above it, so that one can answer without reading twice.
 
 - **Easy mistake:** jokes in an error. The person has just lost something.
@@ -26,6 +28,8 @@ People do not read an interface. They look for the next step and stop at words o
 
 **The heart of it.** The writer knows what was meant and therefore reads it there. A stranger has only the words. To review is to read like somebody who does not know.
 
+**Foundation.** [Camerer and others 1989](sources.md#camerer89): who knows it believes others see it too. [Glenberg and others 1982](sources.md#glenberg82) show that readers also believe they understood when they did not. *Evidence: strong.* **In the skill:** read as a stranger, and ask what happens next instead of whether it is clear.
+
 **Why in this order.** First the text is held against what really happens, since a beautiful false sentence is the worst. Then meaning, safety, tone. Then all texts of a way once more in the order in which people meet them, because many faults lie between two good sentences. Only what gets better is changed; taste is called taste.
 
 - **Easy mistake:** changing everything to show that one has worked.
@@ -38,6 +42,8 @@ People do not read an interface. They look for the next step and stop at words o
 ![The text in the frame is repaired in place. Before writing the place, the room and the neighbours are read, after writing it is read back.](figures/ux-writing/figma-english-editor.svg)
 
 **The heart of it.** A list of better sentences is work for somebody else. Repaired in place it is done. But whoever writes in another person's file has to touch exactly what was asked for, and nothing beside it.
+
+**Foundation.** Editors’ rule: change what was asked for and leave a trace. *Evidence: craft.* **In the skill:** the text is read back after writing, and nothing else is touched.
 
 **Why in this order.** First it is settled which part is meant. Then the place is read: neighbours, state, room. Then only this text is written, and read back, because a command that was sent is not yet a text that stands there. If it does not fit, it says so and does not make the letters smaller.
 

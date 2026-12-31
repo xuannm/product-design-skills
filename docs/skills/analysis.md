@@ -19,6 +19,8 @@ One drawing cannot show everything, as one photograph cannot show a house. So th
 
 **The heart of it.** People bring solutions, because solutions can be pictured. The need behind them is worth more: it stays true when the solution is replaced.
 
+**Foundation.** [Zave and Jackson 1997](sources.md#zave97) separate what shall be true in the world from what the machine does, and from what one merely assumes about the world. *Evidence: strong.* **In the skill:** need, demand and assumption stand apart.
+
 **Why in this order.** First who is concerned, since a forgotten group speaks up after the launch. Then every statement is collected with its source, and the need is asked for behind it. Kinds are kept apart: why the organisation does it, what people need, what the thing must do. Then contradictions are shown, not smoothed. What was never said is a question and never quietly added.
 
 - **Easy mistake:** "The system shall be user-friendly." No test can fail it, so it asks for nothing.
@@ -31,6 +33,8 @@ One drawing cannot show everything, as one photograph cannot show a house. So th
 ![The word fast becomes a sentence with a condition, an event, a figure and a way to test it.](figures/analysis/nonfunctional-requirements.svg)
 
 **The heart of it.** "Fast", "secure" and "reliable" are wishes. They become requirements when somebody could be shown to have failed them.
+
+**Foundation.** [Glinz 2007](sources.md#glinz07) shows how confused the term is and orders it by what one can check: performance, qualities, limits. *Evidence: model.* **In the skill:** for each quality a situation, a measure and a limit.
 
 **Why in this order.** First a walk through the kinds of quality, so that none is forgotten, and most are allowed not to matter. Then a small scene for each: when, what happens, how well, how often. The figure needs a source, such as a measurement or a contract. Without one it stays open and has an owner.
 
@@ -47,6 +51,8 @@ One drawing cannot show everything, as one photograph cannot show a house. So th
 
 **The heart of it.** The border is the most useful line of the drawing. Most quarrels of a project are about what lies just beyond it. Ivar Jacobson's use case asks from outside: with what goal does somebody come?
 
+**Foundation.** [Jacobson and others 1992](sources.md#jacobson92) describe a system from outside, by what its actors want. *Evidence: model.* **In the skill:** border first, then actors, then goals.
+
 **Why in this order.** Border, then roles, then goals. Each goal passes a test: does the person leave with something of value? "Log in" fails, since nobody comes to log in. What was left out is written down with its reason.
 
 - **Easy mistake:** a list of functions with little figures beside it.
@@ -59,6 +65,8 @@ One drawing cannot show everything, as one photograph cannot show a house. So th
 ![Two lanes, desk and finance. A request goes from the desk to finance, waits for four days, is approved in ten minutes and comes back.](figures/analysis/business-process-model.svg)
 
 **The heart of it.** In most processes work takes minutes and waiting takes days. The waiting is not in anybody's task, therefore nobody sees it. It lies on the lines between the lanes.
+
+**Foundation.** [Little 1961](sources.md#little61) proved it: what lies in a process equals what comes in per time, times how long it stays. So waiting work can be counted. *Evidence: strong.* **In the skill:** time is written on the lines between the steps, too.
 
 **Why in this order.** A trigger and all ends come first, the unhappy ones too. Steps are written in a table before drawing, one action by one role. What nobody decides is asked for: no answer comes, somebody cancels midway. A script then walks every way through and finds where work gets stuck. That shows the drawing is free of such faults, not that it is how people work. For that somebody who does the work has to look at it.
 
@@ -75,6 +83,8 @@ One drawing cannot show everything, as one photograph cannot show a house. So th
 
 **The heart of it.** When one word means three things, three departments build three things and all are right. Eric Evans calls the cure a language shared by everyone, from the talk to the code.
 
+**Foundation.** [Evans 2003](sources.md#evans03): one language from the talk to the code, valid within a border. [Furnas and others 1987](sources.md#furnas87) shows how far words lie apart without it. *Evidence: model.* **In the skill:** words first, then relations, then numbers of each.
+
 **Why in this order.** All nouns are collected with their source, then sorted: a thing of its own, a fact about a thing, a role, a state, a second name. Each gets one sentence and a counter-example. Then two questions for each pair: can one exist without the other, and can there be more than one? These sound childish and find the expensive mistakes.
 
 - **Easy mistake:** beginning with the tables of a database. They say how something is stored, not what it is.
@@ -87,6 +97,8 @@ One drawing cannot show everything, as one photograph cannot show a house. So th
 ![An order goes from requested to approved to paid. A table of states and events has two empty cells: cancelled while approved, and cancelled when paid.](figures/analysis/state-machine-model.svg)
 
 **The heart of it.** Whether something is allowed depends on where a thing stands in its life. David Harel's state charts made this visible. The drawing shows the ways that somebody thought of. The table of states and events also shows those nobody thought of.
+
+**Foundation.** [Harel 1987](sources.md#harel87) extended the state diagrams of mathematics with nesting and states side by side, so that they stay readable. *Evidence: strong.* **In the skill:** a table of states and events, in which no cell is empty.
 
 **Why in this order.** One object only. States first, tested by a sentence: "The refund is …". Then what happens to it from outside. Then every cell of the table is filled: next state, ignored, not possible, or not decided. A guess is never written into a cell.
 
@@ -101,6 +113,8 @@ One drawing cannot show everything, as one photograph cannot show a house. So th
 
 **The heart of it.** Two systems never fail like one. A silence can mean "not received", "still working" or "done, but the answer was lost". The one who asked cannot tell these apart, and may ask twice.
 
+**Foundation.** [Saltzer and others 1984](sources.md#saltzer84): whether something really arrived only the two ends can know, not the line between them. *Evidence: strong.* **In the skill:** for each message: what if no answer comes, what if it comes twice?
+
 **Why in this order.** One case and one level. First the good way, every question with its answer. Then four questions for every message that crosses a border: no answer, an error, twice, too late? And each time: what does the person see meanwhile?
 
 - **Easy mistake:** drawing only the good way.
@@ -113,6 +127,8 @@ One drawing cannot show everything, as one photograph cannot show a house. So th
 ![A table with two conditions and an outcome. Three combinations have an answer, the fourth is empty: late and damaged. Nobody has decided it.](figures/analysis/business-rules-decision-model.svg)
 
 **The heart of it.** A rule is what the business would keep even if all software were replaced. Hidden in a screen or a drawing it cannot be changed, only searched for.
+
+**Foundation.** [Huysmans and others 2011](sources.md#huysmans11) let people work with tables, trees and rules; tables were often the quickest and surest. [Parnas 1972](sources.md#parnas72) for keeping rules apart from their use. *Evidence: mixed.* **In the skill:** conditions as columns, and gaps and doubles are counted.
 
 **Why in this order.** Rules are collected from everything that says "must" or "only if", and each becomes one sentence with an owner. Decisions with several conditions become a table, because the number of cases can be counted. An empty row is a question to the owner. Every limit says on which side the limit itself falls: is the thirtieth day still in time?
 

@@ -16,7 +16,8 @@ For maintainers: what runs on GitHub, what each result shows, and how to run the
 | Benchmark | Cases, stored folders, scores counted again, known misses | `evals/bench/bench.py`, `evals/workflows/check_regressions.py` |
 | Native starter | The Android and the iPhone project of `xnm-native-prototype` build with the tools of the runner, start on an emulator and a simulator, and the main task on Android gives the right words for each answer. Only when that skill's scripts change. Nothing about a real phone or a signature | `.github/workflows/native.yml` |
 | Pictures | Every picture of the documentation belongs to its source, and names only skills that exist. Whether it is right and looks good, a person sees | `tools/draw_pictures.py --check` |
-| Pages about the skills | A page in `docs/skills/` has one card for every skill of its area, each with a question, a limit and an example. Whether a card is true, a reader sees | `tools/check_skill_pages.py` |
+| Lectures | `docs/skills/` has one card for every skill, with a question, its foundation and how firm it is, a limit and an example; every work named is listed in `sources.md`. Whether a card is true, a reader sees | `tools/check_skill_pages.py` |
+| Figures of the lectures | They belong to their source, have a description, are shown on a page, and no text leaves its box or is crossed by a line | `tools/draw_figures.py --check` |
 | Packages | Every archive for Claude, ChatGPT and the Gemini app (there the library as one skill, `tools/one_skill.py`) is valid and builds twice to the same bytes | `tools/build_packages.py` |
 | Installation | The command-line tools of Claude Code and Codex install the plugins and see exactly the skills of the folders | `tools/install_test.py` |
 | Kept out | Texts the author keeps out are in no file, version, commit message or pull request | `tools/check_kept_out.py`, on GitHub |
