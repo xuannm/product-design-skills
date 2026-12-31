@@ -4,6 +4,7 @@ Versions have three numbers: the last for corrections, the middle when something
 
 ## Not released
 
+- **UAT, fewer doubles and a clear order for the next build:** one value stands for a group the product treats alike, and when time is short the scenarios are tried again in a fixed order, the rest named as not tested. Nothing more to fill in.
 - **Tokens, CSS export:** a dark part in a light page, a light part in a dark one, a brand inside a theme and the other way round now get the right colours, in any order and depth. `token_tool.py export --to css` writes this by itself; before, only marks on the whole page worked. **What looks different in the file:** the first mode has a mark too (`:root, [data-theme="light"]`), tokens that follow a mode stand in blocks of their own after the modes and no longer in `:root {`, and names that begin with `--_` are switches of the file. Names and values of tokens are the same, and marks on `<html>` work as before. `token_bridge.py` reads the new form back, and `:root, [data-theme="light"]` of other files as the first mode.
 
 ## 1.8.1 (2026-12-31)
