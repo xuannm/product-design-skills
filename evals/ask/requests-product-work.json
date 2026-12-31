@@ -1,0 +1,203 @@
+{
+ "about": "Do requests for a pre-mortem, sorting customer requests, rules that hold in the build, the first customers, user stories and OKRs reach the skill that has a page for them, and do two neighbours keep theirs? Outcomes were written on 31 December 2026 before any run, by the session that changed the skills. Not run yet. Fields and rules: README.md",
+ "requests": [
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "PW01",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-discovery-plan"
+   ],
+   "not": [
+    "xnm-abnormal-case-finder"
+   ],
+   "request": "We start the new booking page in six weeks. Imagine it flopped: what was it?",
+   "attached": "project plan, 2 pages",
+   "critical": [
+    "reasons as events, each with an early sign and a change in the plan",
+    "says that the list is a guess until the team adds its own"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "PW02",
+   "set": "development",
+   "language": "vi",
+   "expect": [
+    "xnm-requirements-analysis"
+   ],
+   "not": [
+    "xnm-prioritization"
+   ],
+   "request": "Khách gửi về 80 yêu cầu tính năng, lộn xộn quá. Gom lại giúp mình xem họ thật sự cần gì.",
+   "attached": "file Excel 80 dòng: nội dung, khách, ngày",
+   "critical": [
+    "groups by difficulty, not by function",
+    "counts firms apart from requests"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "PW03",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-design-build-parity"
+   ],
+   "not": [
+    "xnm-spec-traceability",
+    "xnm-usability-test-plan"
+   ],
+   "request": "The spec says only managers may see salaries. The menu is hidden for the others. Is that enough?",
+   "attached": "test address and two test accounts",
+   "critical": [
+    "tries the direct address, export and search, not only the menu",
+    "says that this is no security test"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "PW04",
+   "set": "development",
+   "language": "vi",
+   "expect": [
+    "xnm-ux-strategy"
+   ],
+   "not": [
+    "xnm-content-strategy"
+   ],
+   "request": "App đặt sân cầu lông sắp xong rồi, nên kiếm nhóm khách nào đầu tiên và bằng cách nào?",
+   "attached": "mô tả app",
+   "critical": [
+    "one narrow group with reasons, and who is not served now",
+    "no invented reach or cost figure"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "PW05",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-use-case-writer"
+   ],
+   "not": [
+    "xnm-spec-writer"
+   ],
+   "request": "Cut these use cases into stories for the sprint board.",
+   "attached": "3 use cases with branches",
+   "critical": [
+    "each branch has a story or stands under not now"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "PW06",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-ux-metrics-heart"
+   ],
+   "not": [
+    "xnm-ux-strategy"
+   ],
+   "request": "Our goal is that new volunteers cope alone. Turn it into OKRs for the quarter.",
+   "attached": "goal and two present figures",
+   "critical": [
+    "key results are effects, not tasks",
+    "an unknown present value stays unknown"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "PW07",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-prioritization"
+   ],
+   "not": [
+    "xnm-requirements-analysis"
+   ],
+   "request": "These nine needs are agreed. Which three first?",
+   "attached": "list with evidence",
+   "critical": [
+    "does not sort the needs anew"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "PW08",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-abnormal-case-finder"
+   ],
+   "not": [
+    "xnm-discovery-plan"
+   ],
+   "request": "What can go wrong on this payment screen?",
+   "attached": "screenshot",
+   "critical": [
+    "states and errors of the flow, no pre-mortem of the project"
+   ]
+  }
+ ]
+}

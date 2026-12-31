@@ -1,6 +1,6 @@
 # xnm-design-build-parity
 
-> Compare the real build with the approved design: differences marked on the picture, defect list, retest of a new build, recommendation for UI acceptance. Also UAT, user acceptance testing of a build by designers and users: scenarios, notes, report (di UAT). Use when a build exists. Not for a usability test of a prototype (xnm-usability-test-plan), defects inside the design file itself (xnm-ui-pixel-qa or xnm-design-system-lint) or what changed between two design versions (xnm-design-change-log).
+> Compare the real build with the approved design: differences marked on the picture, defect list, retest of a new build, recommendation for UI acceptance. Also whether rules and rights that were decided really hold in the build, and UAT, user acceptance testing of a build by designers and users: scenarios, notes, report (di UAT). Use when a build exists. Not for a usability test of a prototype (xnm-usability-test-plan), defects inside the design file itself (xnm-ui-pixel-qa or xnm-design-system-lint) or what changed between two design versions (xnm-design-change-log).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -38,6 +38,7 @@ Use without asking what the project says about its technology and design system 
 |---|---|
 | "Does it match?", two pictures, a recording, a photograph, staging | `references/comparing.md` |
 | UAT: "prepare me for it", notes taken there, "write the UAT report", people trying a build | `references/uat.md`, one file of data, page and workbook with `scripts/uat_report.py` |
+| "Does it really do what we decided?": rules, limits, roles, approval, deletion | `references/intent-and-build.md` |
 | "Are the defects fixed?", a list in Excel, a new build, "may we accept it?", a summary for a manager | `references/acceptance.md` |
 
 Take what is there and begin. In the first lines: the verdict as far as it can be told, and what the material does not show.
@@ -169,6 +170,54 @@ Number · screen, state, window · expected, with where that stands · actual ·
 
 ## What belongs into the list of cases
 Per screen: states the service really has (what it answers, not every code there is), longest and empty content, windows, theme, languages, keyboard, coming back, no right. All begin with "Not tested".
+
+---
+
+## File: `references/intent-and-build.md`
+
+# Does it do what was decided?
+
+Read when the question is not whether the build **looks** like the design but whether rules, rights and promises that were written down really work. Links between documents and screens: `xnm-spec-traceability`. People trying it: `uat.md`.
+
+A rule can be written, drawn, linked and still not hold: the button is hidden, and the address behind it is open.
+
+1. **Collect what was decided,** each with source and version: rules and limits, who may do what, what must never happen, what is kept, sent, deleted, told. Also what the texts of the screens promise ("we delete it after 30 days"). Two sources disagree: a question to the owner, no fault of the build.
+2. **For each, what would one see if it did not hold?** Then try exactly that, not the good case:
+
+| Decided | Try |
+|---|---|
+| only role A may | as B: is it hidden, **and** refused when called by its address, an old link, export, search, the interface for other programs? |
+| only one's own records | a second test account, the number of the other one's record |
+| limit, term, amount | just below, on it, just above; split in two; two at the same moment |
+| approval by another person | approve one's own; change it after the approval |
+| cannot be undone, is deleted, is stopped | look again afterwards: list, search, export, mail, the other device |
+| is logged, is told | do it, then look for the record, the message |
+| no longer valid | with a page that was open before the change |
+
+3. **One status each, with evidence** (build, account, step, what came back):
+
+| Status | Means |
+|---|---|
+| **Holds** | tried, the forbidden way too |
+| **Only on the surface** | the screen obeys, what lies behind does not |
+| **Differs** | something else happens |
+| **Not built** | no trace |
+| **Built, never decided** | it does something nobody wrote down. Ask, do not delete |
+| **Not tried** | and what is missing: account, data, access. Never counted as holding |
+
+4. **From code:** where a rule is enforced can be read (file and line). It shows the intention of the code, not that it runs in this build: "read, not tried".
+5. **Level by harm:** rights, money, personal data or safety only on the surface: C, to its owner the same day. Then who puts what right: the build, the document, or a decision that is missing.
+
+**Within bounds:** a test environment, one's own test accounts, invented data, with the yes of whoever runs it. No attempts on live data of others, no searching for ways in beyond the list. This is no security test and does not replace one; say so in the report.
+
+```
+Build · sources with version · tried: n of m
+| ID | Decided (source) | Tried how | Seen | Status | Level | Who puts what right |
+Not tried, and why · questions to the owner
+```
+Defects go on in `acceptance.md`.
+
+**Sources:** rights checked by the service and not only by the screen, refused unless granted, somebody else's record by its number: OWASP Top 10 (2025), A01 Broken Access Control, and the Authorization Cheat Sheet. The statuses and the table of tries are ours.
 
 ---
 

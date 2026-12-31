@@ -31,7 +31,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 
 ## Process
 1. **Establish goals.** Why this roadmap, for whom, covering what scope and period.
-2. **Gather inputs.** Collect the problems to be solved from research and from the people who hold them. Rewrite feature requests as the problem behind them.
+2. **Gather inputs.** Collect the problems to be solved from research and from the people who hold them. Rewrite feature requests as the problem behind them (`customer-requests.md` in the references of `xnm-requirements-analysis`).
 3. **Create themes.** Cluster related problems. Name each theme as a problem or outcome ("New users cannot finish setup"), not as a solution.
 4. **Prioritise themes** with agreed criteria and a scoring method (`xnm-prioritization`).
 5. **Visualise and share.** Place themes on time horizons (for example now, next, later) rather than fixed dates. For each theme: the problem, the user and business outcome, the owner, the evidence, and how success is measured.

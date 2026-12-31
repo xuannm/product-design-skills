@@ -41,7 +41,7 @@ Strike out what would only be nice. If all the rest were true, would everybody c
 - **What cannot be known beforehand** (how a market will be in three years) is not proven by data about the past. Call it a bet: how much is lost if it fails, and what is seen first.
 
 ## 5. The other side moves too
-For the possibility that leads: who loses by it? What is their cheapest answer (lower the price, give it away with something else, copy, block a channel, wait)? How soon? Does our choice still stand then? Then imagine that it failed after two years and write the three likeliest reasons; each becomes a line in the table or a sign to watch.
+For the possibility that leads: who loses by it? What is their cheapest answer (lower the price, give it away with something else, copy, block a channel, wait)? How soon? Does our choice still stand then? Then imagine that it failed after two years and write the three likeliest reasons; each becomes a line in the table or a sign to watch. With the team, or for a plan: `pre-mortem.md` in the references of `xnm-discovery-plan`.
 
 ## 6. Choose
 - No totals. Side by side: which conditions hold, which are open, what is given up, what a mistake costs, whether one can go back.

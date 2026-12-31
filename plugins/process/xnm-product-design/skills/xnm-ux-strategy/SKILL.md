@@ -1,6 +1,6 @@
 ---
 name: xnm-ux-strategy
-description: "Set or review the direction of a product and its experience: why it exists, which customers first, competitive advantage, value proposition, business model, pricing and unit economics, product-market fit, principles, and what not to do. Use for a product or UX strategy, positioning, market size and whether it is worth it, a choice between business directions, or when design work is a list of unrelated requests. Not for scheduling work (xnm-ux-roadmap), ranking items (xnm-prioritization), rivals' screens (xnm-design-benchmark-research) or finding out something nobody knows yet (xnm-discovery-plan)."
+description: "Set or review the direction of a product and its experience: why it exists, which customers first, competitive advantage, value proposition, business model, pricing and unit economics, product-market fit, first customers and going to market, principles, and what not to do. Use for a product or UX strategy, positioning, market size and whether it is worth it, a choice between business directions, or when design work is a list of unrelated requests. Not for scheduling work (xnm-ux-roadmap), ranking items (xnm-prioritization), rivals' screens (xnm-design-benchmark-research) or finding out something nobody knows yet (xnm-discovery-plan)."
 user-invocable: false
 ---
 
@@ -39,6 +39,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 | `references/business-model.md` | who pays, decides and uses; plans, trials, platforms, organisations; choosing a model; whether an idea fits the business |
 | `references/price-and-unit.md` | what one customer brings and costs, payback, price, what it is counted by, packages |
 | `references/product-market-fit.md` | whether it fits, for whom, and what follows |
+| `references/first-customers.md` | going to market: whom to win first, how to reach them, what brings the next one |
 
 A strategy for the experience joins four things: how the business wants to win, a value others do not give, research that has tested it, and an experience that keeps the promise (after Levy, *UX Strategy*, O'Reilly 2015). Where one is missing, say which.
 

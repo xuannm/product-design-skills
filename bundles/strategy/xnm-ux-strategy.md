@@ -1,6 +1,6 @@
 # xnm-ux-strategy
 
-> Set or review the direction of a product and its experience: why it exists, which customers first, competitive advantage, value proposition, business model, pricing and unit economics, product-market fit, principles, and what not to do. Use for a product or UX strategy, positioning, market size and whether it is worth it, a choice between business directions, or when design work is a list of unrelated requests. Not for scheduling work (xnm-ux-roadmap), ranking items (xnm-prioritization), rivals' screens (xnm-design-benchmark-research) or finding out something nobody knows yet (xnm-discovery-plan).
+> Set or review the direction of a product and its experience: why it exists, which customers first, competitive advantage, value proposition, business model, pricing and unit economics, product-market fit, first customers and going to market, principles, and what not to do. Use for a product or UX strategy, positioning, market size and whether it is worth it, a choice between business directions, or when design work is a list of unrelated requests. Not for scheduling work (xnm-ux-roadmap), ranking items (xnm-prioritization), rivals' screens (xnm-design-benchmark-research) or finding out something nobody knows yet (xnm-discovery-plan).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -41,6 +41,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 | `references/business-model.md` | who pays, decides and uses; plans, trials, platforms, organisations; choosing a model; whether an idea fits the business |
 | `references/price-and-unit.md` | what one customer brings and costs, payback, price, what it is counted by, packages |
 | `references/product-market-fit.md` | whether it fits, for whom, and what follows |
+| `references/first-customers.md` | going to market: whom to win first, how to reach them, what brings the next one |
 
 A strategy for the experience joins four things: how the business wants to win, a value others do not give, research that has tested it, and an experience that keeps the promise (after Levy, *UX Strategy*, O'Reilly 2015). Where one is missing, say which.
 
@@ -221,6 +222,43 @@ Two questions that change much: **own or shared** (on a shared or rented thing: 
 **Figures.** Revenue, cost, numbers of customers and shares that pay come from the user, with their date. What is missing is named with the question that would find it. A "usual" rate from other companies is not put in its place, not even as an example that looks like a forecast. "Does it pay?" without these figures is answered with: what it hangs on, how to find out, the smallest step that shows it.
 
 A rival doing the same shows that they decided so. It does not show that it pays them.
+
+---
+
+## File: `references/first-customers.md`
+
+# The first customers, and how to reach them
+
+Read for going to market: whom to win first, how, and what makes one customer bring the next. It ends before campaigns, media plans and sales scripts. What the product stands for: `market-and-position.md`. Whether it is time to grow: `product-market-fit.md`.
+
+## Whom first
+Choose **one group narrow enough that its members know of each other,** not the largest. Two or three candidates side by side, with evidence or "assumed" in each cell:
+
+| Ask | Falls out when |
+|---|---|
+| Have they a reason to act **now**? | it would be nice, some day |
+| Can we solve the **whole** task soon, with what others must add? | half of it stays with them |
+| Who decides and pays, and do we get to them? | nobody can name the person |
+| What do they use today, and does that let them go? | nobody has beaten it for them |
+| Do they talk to each other, and would one be a reference for the next? | each has to be won from the start |
+| What comes after them: which neighbour has the same task? | a dead end, however nice |
+
+A "no" to one of the first four is not made up for by the rest. Say who is **not** served now, and what is answered when they ask. The first who take everything new are easily won and are no proof for the careful ones.
+
+## How
+1. **Where are they already** when the difficulty strikes: a place, a tool, a person they ask? Start there. One or two ways, not eight.
+2. **Does the way fit the price?** A visit by a person does not pay for a small sum; a large purchase with several deciders does not happen by a button. Contribution and payback: `price-and-unit.md`.
+3. **The first ones by hand:** fetch them one by one, set it up with them, watch. It does not scale and is meant to teach. Note what was done by hand, or the result is taken for the product's.
+4. **What has to be there on the day:** page that says the one thing, first use (`xnm-onboarding-design`), price, help, the way out, somebody who answers. Missing: smaller start.
+5. **Say beforehand** what is seen by when if it works, what means stop, and what must not get worse.
+
+## What brings the next one
+Is there a circle: somebody uses it → by that something arises (an invitation, a shared result, a page that is found, money for the next step) → which brings somebody new who uses it too? Write it with the figure at each arrow, or "not known". **Look for the weakest arrow.** Most products have none at first; then growth is bought or worked for, and that is said. A circle is honest when the one who shares gains by it and the one who receives has asked or can refuse; no address books, no messages in somebody's name (`xnm-persuasive-design-review`).
+
+## Answer
+Whom first and why, whom not · what they hear in one sentence · the one or two ways · what is done by hand · signs, stop, date · the assumption that brings it down and its test. No figures about reach, share or cost of winning without a source.
+
+**Sources:** one narrow group first, reason to act, the whole task, the next group: Geoffrey Moore, *Crossing the Chasm*; his checklist also judges competition, partners, ways of selling and price. By hand first: Paul Graham, "Do Things that Don't Scale" (2013). Circles: Balfour, Winters, Kwok and Chen, "Growth Loops are the New Funnels" (Reforge). The limits and the order are ours.
 
 ---
 
@@ -452,7 +490,7 @@ Strike out what would only be nice. If all the rest were true, would everybody c
 - **What cannot be known beforehand** (how a market will be in three years) is not proven by data about the past. Call it a bet: how much is lost if it fails, and what is seen first.
 
 ## 5. The other side moves too
-For the possibility that leads: who loses by it? What is their cheapest answer (lower the price, give it away with something else, copy, block a channel, wait)? How soon? Does our choice still stand then? Then imagine that it failed after two years and write the three likeliest reasons; each becomes a line in the table or a sign to watch.
+For the possibility that leads: who loses by it? What is their cheapest answer (lower the price, give it away with something else, copy, block a channel, wait)? How soon? Does our choice still stand then? Then imagine that it failed after two years and write the three likeliest reasons; each becomes a line in the table or a sign to watch. With the team, or for a plan: `pre-mortem.md` in the references of `xnm-discovery-plan`.
 
 ## 6. Choose
 - No totals. Side by side: which conditions hold, which are open, what is given up, what a mistake costs, whether one can go back.

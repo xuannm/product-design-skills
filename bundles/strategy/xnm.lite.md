@@ -356,10 +356,15 @@ Read this when two or more skills still fit after you have read their descriptio
 | "Show our UX strategy with the prototype", "a demo page for management", "every use case with its ID, analysed, and working" | `xnm-presentation-website` | `xnm-findings-presentation`, which makes slides or a report of results; `xnm-figma-to-prototype`, which makes only the prototype |
 | "Check our admin panel", "is our back office any good", "can the wrong person approve this" | `xnm-web-audit` | `xnm-interaction-flow-design`, when one behaviour is to be designed; `xnm-business-rules-decision-model`, when the rule itself is open |
 | "Is this accessible" | `xnm-accessibility-review` | the short accessibility screen inside the audits |
-| "What should we measure", "our north star", "a metric tree" | `xnm-ux-metrics-heart` | `xnm-ux-statistics`, which calculates; `xnm-behavior-analytics-review`, when the figures are there and are to be read |
+| "What should we measure", "our north star", "a metric tree", "write our OKRs" | `xnm-ux-metrics-heart` | `xnm-ux-statistics`, which calculates; `xnm-behavior-analytics-review`, when the figures are there and are to be read |
 | "Do people stay", "why did this number drop", "what do our numbers say we should improve", "how much would it bring" | `xnm-behavior-analytics-review` | `xnm-prioritization`, when the list exists and only the order is wanted; `xnm-discovery-plan`, when there are no figures; `xnm-ab-test-plan`, whether a change caused it |
 | "Where is the gap in the market", "what sets us apart", "whom do we serve first", "is our value proposition good", "can rivals copy this", "is this market worth it", "which of these business directions" | `xnm-ux-strategy` | `xnm-design-benchmark-research`, which looks at products and pictures of others; `xnm-discovery-plan`, when nobody knows and it has to be found out |
 | "What should we charge", "which plans", "does it pay per customer", "do we have product-market fit" | `xnm-ux-strategy` | `xnm-conversion-review`, how the page with plans is laid out; `xnm-requirements-analysis`, one investment or change; `xnm-behavior-analytics-review`, counting who stays; `xnm-survey-design`, the questions themselves |
+| "Whom do we win first", "how do we go to market" | `xnm-ux-strategy` | `xnm-content-strategy`, what to publish; `xnm-conversion-review`, visitors who do not sign up |
+| "What could make this fail", "a pre-mortem" | `xnm-discovery-plan` | `xnm-abnormal-case-finder`, what goes wrong inside a flow; `xnm-ux-strategy`, when directions are weighed |
+| "Customers keep asking for this", "sort these feature requests" | `xnm-requirements-analysis` | `xnm-prioritization`, when the needs are clear and only the order is wanted; `xnm-qualitative-analysis`, for interviews |
+| "Does the build really stick to our rules", "can a normal user still get in there" | `xnm-design-build-parity` | `xnm-spec-traceability`, which links documents and screens; `xnm-business-rules-decision-model`, when the rule itself is open |
+| "User stories out of this", "put it in our backlog" | `xnm-use-case-writer` | `xnm-requirements-analysis`, when needs are not clear yet |
 | "Is this concept any good", "how do we test the idea", "whom do we ask", "is the sample representative" | `xnm-discovery-plan` | `xnm-usability-test-plan`, whether people get through it; `xnm-ux-statistics`, for the calculation |
 | "Why does nobody use this", "should we make a tour", "how do more people start using it" | `xnm-onboarding-design` | `xnm-conversion-review`, when visitors do not sign up or buy; `xnm-behavior-analytics-review`, when an export has to be read first |
 | "Should this be personalised", "can it do this by itself" | `xnm-interaction-flow-design` | `xnm-ai-experience-review`, when it writes, talks or acts through a model |
@@ -787,7 +792,7 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 - `xnm-tree-testing`: Plan and analyse a tree test, where users look for items in a text-only category structure. Not: `xnm-card-sorting`, `xnm-information-architecture`, `xnm-usability-test-plan`
 - `xnm-usability-test-plan`: Plan and analyse a usability test with real participants, qualitative, quantitative or both, or a first-click test. Not: `xnm-user-interviews`, `xnm-ab-test-plan`, `xnm-tree-testing`, `xnm-cognitive-walkthrough-goms`, `xnm-heuristic-evaluation`, `xnm-prototype-test-readiness`
 - `xnm-user-interviews`: Plan and guide one-to-one user interviews, and visits where people are watched and asked while they work. Not: `xnm-qualitative-analysis`, `xnm-usability-test-plan`, `xnm-survey-design`
-- `xnm-ux-metrics-heart`: Decide what to measure: success of a feature or product, scorecard, north star metric, metric tree. Not: `xnm-ux-statistics`, `xnm-behavior-analytics-review`, `xnm-ab-test-plan`
+- `xnm-ux-metrics-heart`: Decide what to measure: success of a feature or product, scorecard, north star metric, metric tree, OKRs. Not: `xnm-ux-statistics`, `xnm-behavior-analytics-review`, `xnm-ab-test-plan`
 - `xnm-ux-statistics`: Do the calculations for UX data: confidence intervals, comparisons, sample sizes, reliability of a scale. Not: `xnm-ux-metrics-heart`, `xnm-ab-test-plan`, `xnm-behavior-analytics-review`, `xnm-qualitative-analysis`
 
 ---
@@ -836,7 +841,7 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 - `xnm-design-release-notes`: Turn a baseline and its change log into release notes built in Figma and exportable as PDF, and mark every change on the design …. Not: `xnm-design-baseline`, `xnm-review-publisher`
 - `xnm-spec-traceability`: Build a traceability matrix between specs, Figma UX and Figma UI. Not: `xnm-spec-writer`, `xnm-design-build-parity`
 - `xnm-spec-writer`: Write or complete the spec for an app, web or embedded UI from Figma: screens, requirements with IDs, states, acceptance criteria. Not: `xnm-requirements-analysis`, `xnm-use-case-writer`, `xnm-abnormal-case-finder`, `xnm-spec-traceability`, `xnm-component-spec`, `xnm-technical-input-to-design`
-- `xnm-use-case-writer`: Write, normalise and present use cases. Not: `xnm-use-case-model`, `xnm-spec-writer`, `xnm-abnormal-case-finder`
+- `xnm-use-case-writer`: Write, normalise and present use cases, and cut them into user stories. Not: `xnm-use-case-model`, `xnm-spec-writer`, `xnm-abnormal-case-finder`
 
 ---
 

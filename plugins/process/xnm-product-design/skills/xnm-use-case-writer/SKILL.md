@@ -1,6 +1,6 @@
 ---
 name: xnm-use-case-writer
-description: "Write, normalise and present use cases. Use to describe how actors reach a goal. Not for the map of actors and goals with its use-case diagram (xnm-use-case-model), the screen-by-screen spec with requirement IDs (xnm-spec-writer), or hunting missing cases in an existing flow (xnm-abnormal-case-finder)."
+description: "Write, normalise and present use cases, and cut them into user stories. Use to describe how actors reach a goal. Not for the map of actors and goals with its use-case diagram (xnm-use-case-model), the screen-by-screen spec with requirement IDs (xnm-spec-writer), or hunting missing cases in an existing flow (xnm-abnormal-case-finder)."
 user-invocable: false
 ---
 
@@ -50,6 +50,8 @@ Links: REQ-… · ScreenID · main StringIDs
 Acceptance criteria: Given / When / Then (at least 1 for the main flow, 1 for each E)
 Priority: Must / Should / Could · Frequency of use: high / medium / low
 ```
+
+**User stories** for a backlog: `references/user-stories.md`.
 
 ## Writing rules
 - One action by one actor per step; no detailed UI description (colour, position) in a flow, only a pointer to the ScreenID.

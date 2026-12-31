@@ -9,7 +9,7 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 - `xnm-design-release-notes`: Turn a baseline and its change log into release notes built in Figma and exportable as PDF, and mark every change on the design …. Not: `xnm-design-baseline`, `xnm-review-publisher`
 - `xnm-spec-traceability`: Build a traceability matrix between specs, Figma UX and Figma UI. Not: `xnm-spec-writer`, `xnm-design-build-parity`
 - `xnm-spec-writer`: Write or complete the spec for an app, web or embedded UI from Figma: screens, requirements with IDs, states, acceptance criteria. Not: `xnm-requirements-analysis`, `xnm-use-case-writer`, `xnm-abnormal-case-finder`, `xnm-spec-traceability`, `xnm-component-spec`, `xnm-technical-input-to-design`
-- `xnm-use-case-writer`: Write, normalise and present use cases. Not: `xnm-use-case-model`, `xnm-spec-writer`, `xnm-abnormal-case-finder`
+- `xnm-use-case-writer`: Write, normalise and present use cases, and cut them into user stories. Not: `xnm-use-case-model`, `xnm-spec-writer`, `xnm-abnormal-case-finder`
 
 ---
 

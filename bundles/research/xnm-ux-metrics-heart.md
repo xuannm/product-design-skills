@@ -1,6 +1,6 @@
 # xnm-ux-metrics-heart
 
-> Decide what to measure: success of a feature or product, scorecard, north star metric, metric tree. Use to define success and to track it. Not for the calculations and significance of the numbers (xnm-ux-statistics), reading the data: retention, churn, funnels, why a figure moved (xnm-behavior-analytics-review), or planning an experiment (xnm-ab-test-plan).
+> Decide what to measure: success of a feature or product, scorecard, north star metric, metric tree, OKRs. Use to define success and to track it. Not for the calculations and significance of the numbers (xnm-ux-statistics), reading the data: retention, churn, funnels, why a figure moved (xnm-behavior-analytics-review), or planning an experiment (xnm-ab-test-plan).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -38,7 +38,7 @@ For each chosen dimension: **Goal** (the user books without doubt) → **Signal*
 
 Defining one measure so that it means one thing, usual ones with their traps, goals that do harm, and the line from a business goal to a measure: `references/metric-record.md`. For each main measure: what counts, out of whom, over what time, the value now or **"not known" with how to get it**, and one that must not get worse. A present value or a target that nobody gave is not filled in.
 
-A product that several teams steer, a north star, a metric tree: `references/north-star-and-tree.md`. One feature or release needs none.
+A product that several teams steer, a north star, a metric tree: `references/north-star-and-tree.md`. One feature or release needs none. Objectives and key results: `references/okr.md`.
 
 ## Measures an industry requires
 An industry pack can make some measures required (safety, compliance, risk). Usage data is personal data: state the legal basis, anonymisation and user consent – legal must confirm.
@@ -205,6 +205,34 @@ How it is shown: "Rank of the figures" in `dashboards.md` of `xnm-data-visualiza
 | Line | "NPS drives retention" | "~ goes together in two cohorts; not tried" |
 
 **Sources:** value for customers, ahead of income, in reach of the teams, three to five inputs; downloads, page views and daily users as bad examples: Amplitude, "What makes a good vs bad north star metric". Parts that reckon against parts that influence, leading and late measures, an owner for each: Mixpanel, "Metric trees best practices"; that scores on the lines show no cause: Mixpanel Docs, "Metric trees". The tests with a good and a bad month and the grades of proof are ours.
+
+---
+
+## File: `references/okr.md`
+
+# OKRs out of goals and measures
+
+Read when the organisation works with objectives and key results. They are a way to write down a goal that has been chosen; they do not choose it (`xnm-ux-strategy`) and do not define the measure (`metric-record.md`).
+
+**Objective:** what is better for whom by the end of the period, in one sentence without a figure. **Key results,** two to four: by which figures one would see it, each **from → to, until, out of whom, source, owner**.
+
+1. Take the goal and the measures that exist. No goal: first that.
+2. **A key result is an effect, not a piece of work.** Test: could we do all of it and nobody be better off? Then it is a task: "release the new search", "hold ten interviews". Tasks stand below as the way we try, and may change.
+3. **One of them guards:** what must not get worse while the others rise.
+4. **Today's value is known,** or the first key result is to know it. Never fill in a start or a target nobody gave: "from **not known** (count from 1 March)".
+5. **Within reach of this team,** and seen within the period. Income and staying over a year move too late: take the step before, and say that the link is believed or shown.
+6. **Few:** one to three objectives for a team. What is not in it is said.
+7. **Say which kind:** a promise (to be met) or a stretch (about two thirds is good). Mixed up, one is punished for courage. Not a mark for a person.
+
+| Weak | Strong (invented) |
+|---|---|
+| O: "Improve onboarding" | O: "New volunteers manage their first evening alone" |
+| KR: "Ship the new guide" | KR: "Calls for help on the first evening: from 9 to 4 of 10, by 30 June, from the desk's book" |
+| KR: "Satisfaction +20%" | Guard: "Wrong entries stay below 2 of 100" |
+
+At the end: reached or not, what moved it as far as one can tell, what we now believe. `prediction-and-result.md` in the references of `xnm-design-decision-record`.
+
+**Sources:** effects instead of activities, few, about 60 to 70% as good for ambitious ones, no judgement of people: Google re:Work, "Set goals with OKRs". The guard and "not known" are ours.
 
 ---
 
