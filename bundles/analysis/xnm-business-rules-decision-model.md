@@ -36,7 +36,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
    | Decision | Gives an outcome from several conditions | "Whether a refund is approved automatically, by an agent, or refused." |
    | Authorisation | Says who may do what | "Only a team lead may approve a refund above the agent limit." |
 
-3. **Write each rule** as one sentence that is: about one thing; stated in business terms from the `xnm-domain-model`; testable with a yes or no; free of how it is enforced (no screen, button or system name). Give it an ID `BR-<AREA>-<nn>`, its source, its owner (who may change it) what happens when it is broken, if the source says, and from when it holds. A changed rule keeps its ID and gets a new line with its own dates: old cases are still judged by the old one, unless its owner says otherwise.
+3. **Write each rule** as one sentence that is: about one thing; stated in business terms from the `xnm-domain-model`; testable with a yes or no; free of how it is enforced (no screen, button or system name). Give it an ID `BR-<AREA>-<nn>`, its source, its owner (who may change it), what happens when it is broken, if the source says, and from when it holds. A changed rule keeps its ID and gets a new line with its own dates: old cases are still judged by the old one, unless its owner says otherwise.
 4. **Model each decision as a table.** For a decision with two or more conditions:
    - list the conditions (inputs), each with its possible values, covering every case without overlap ("0–30 days", "31 days or more");
    - list the outcomes;
