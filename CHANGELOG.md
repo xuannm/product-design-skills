@@ -4,6 +4,9 @@ Versions have three numbers: the last for corrections, the middle when something
 
 ## Not released
 
+- **Processes in Figma and as a web page:** `xnm-business-process-model` draws the same process as a picture, as one HTML file with the steps as a table, or as layers in a Figma design file: components, variables, texts that can be changed. No new skill.
+- **Process diagrams that look finished:** the script now looks for places where lines bend and cross little, joins lines that go to the same step, sets each outcome on its line, numbers the steps, and leaves no empty rows. Lighter colours, the same for all diagrams of the library (process, states, use cases, Mermaid).
+- **What a process forgets:** a new page for the cases nobody decides: no answer comes, somebody cancels or changes it midway, several things or people at once. What to ask, how to draw it, and what stays an open question. Three new codes, BPM-11 to BPM-13.
 - **Surfaces, and what to take away:** `xnm-visual-hierarchy-design` has a page for screens that look flat, dirty, heavy or noisy: what truly lies above what, one means for it (step of ground, line, shadow, see-through, full colour) chosen by content and by the character of the product, how to draw it in light and dark, when a texture has a reason. It says in which order to take things away and, just as much, where to stop.
 - **Icons that look even:** `xnm-iconography-design` now says how to balance shapes for the eye, how the stroke follows size and the text beside it, where a set gets its own voice, and what to do when one is missing.
 - **How states look:** `xnm-states-and-feedback-design` now also covers the look of loading, empty, error, success, disabled, busy and selected: one product in every state, and loudness by what it means for the person. Disabled stays readable.

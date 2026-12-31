@@ -177,23 +177,23 @@ Colour is used sparingly and never alone: whatever colour says, a label, a line 
 
 | Use | Fill | Outline | Text |
 |---|---|---|---|
-| Step, state, use case | blue `#9BD3F7` | `#3E6E8E`, 1.6 px, rounded corners (10 px) | `#1F3B52`, semibold |
-| Data object (the thing the steps work on, with its status: `Post [Draft]`) | green `#8FD6C4` | `#1F2937`, 2 px, nearly square corners (4 px) | `#111827`, bold |
-| Good end (a final state that is not a failure) | green `#8FD6C4` | `#1F2937` | `#111827` |
-| Decision | orange `#FDDCA9` | `#1F2937` | `#111827` |
-| Exception or failure path | `#F9B9B7` | `#B91C1C`, dashed | `#7F1D1D` |
-| Lane or system header | dark `#3B4048` | – | white, bold |
-| Lane body | greys from `#D9DBDF` (first lane) to `#F8F9FA` (last), one step lighter per lane | `#9CA3AF` | – |
-| Lines and arrows | – | `#1F2937`, 1.7 px, rounded corners, solid filled arrowhead | – |
-| Label on a line | white at about 85 %, no outline | – | `#111827` |
-| Start and end | `#111827` dot; ring with a dot | – | – |
-| Notes and open questions | `#FFFBEB` | `#D97706` | `#111827` |
+| Step, state, use case | blue `#EAF2FF` | `#4A7BD0`, 1.5 px, rounded corners (10 px) | `#17305C`, semibold |
+| Data object (the thing the steps work on, with its status: `Post [Draft]`) | green `#E2F5ED` | `#1F8062`, 1.5 px, nearly square corners (3 px) | `#0F4A39`, bold |
+| Good end (a final state that is not a failure) | green `#E2F5ED` | `#1F8062` | `#0F4A39` |
+| Decision | orange `#FFF2D9` | `#B7751A` | `#573706` |
+| Exception or failure path | red `#FDECEB` | `#C5352B`, dashed | `#7F1D1D` |
+| Lane or system header | dark `#26334A` | – | white, semibold |
+| Lane body | white and `#F5F7FA` in turn | `#D3DAE4` | – |
+| Lines and arrows | – | `#475467`, 1.5 px, rounded corners, solid filled arrowhead; `#C5352B` where a process line leads into a failure step | – |
+| Label on a line | white | `#D3DAE4` in a process, none elsewhere | `#1B2538` |
+| Start and end | `#1B2538` dot; ring with a dot | – | – |
+| Notes and open questions | `#FFFBEB` | `#D97706` | `#1B2538` |
 
-- Typeface: Inter, or the nearest sans-serif available; title 18 px bold, shape names 13 px semibold, labels 11.5 to 12 px; never below 11 px at the size it will be read.
-- Shapes are flat, filled with colour and outlined: no shadows, no gradients, no glow, no decorative curves. The grey lanes stay behind; the coloured shapes carry the content.
-- Lines are dark, so that the flow is the first thing the eye follows; they run straight or at right angles with 8 px rounded corners and end in a solid arrowhead.
+- Typeface: Inter, or the nearest sans-serif available; title 18 to 20 px bold, shape names 13 px semibold, labels 11.5 to 12 px; never below 11 px at the size it will be read.
+- Shapes are flat, filled with colour and outlined: no shadows, no gradients, no glow, no decorative curves. The lanes stay behind; the outlined shapes carry the content.
+- Lines are darker than anything behind them, so that the eye can follow the flow; they run straight or at right angles with rounded corners and end in a solid arrowhead. Lines to the same step may join; other lines never share a way.
 - One colour, one meaning: blue is something done or a state, green is an object or a good end, orange is a decision, red (always dashed) is a failure.
-- Text contrast is at least 4.5:1 against its fill; every outline is at least 3:1 against the lane behind it.
+- Text contrast is at least 4.5:1 against its fill; every outline of a shape is at least 3:1 against the lane behind it.
 
 ## Title block
 Every diagram carries, in or directly under the picture: a title, what kind of model it is (as-is or to-be; business or system level), a version and a date. A diagram built from documents alone and not yet confirmed by the people who know says `Unconfirmed`.
@@ -211,43 +211,44 @@ config:
   themeVariables:
     fontFamily: "Inter, Arial, sans-serif"
     fontSize: 14px
-    primaryColor: "#9BD3F7"
-    primaryBorderColor: "#3E6E8E"
-    primaryTextColor: "#1F3B52"
-    lineColor: "#1F2937"
-    secondaryColor: "#8FD6C4"
-    secondaryBorderColor: "#1F2937"
-    secondaryTextColor: "#111827"
-    tertiaryColor: "#F1F2F4"
-    tertiaryBorderColor: "#9CA3AF"
-    clusterBkg: "#F1F2F4"
-    clusterBorder: "#9CA3AF"
+    primaryColor: "#EAF2FF"
+    primaryBorderColor: "#4A7BD0"
+    primaryTextColor: "#17305C"
+    lineColor: "#475467"
+    secondaryColor: "#E2F5ED"
+    secondaryBorderColor: "#1F8062"
+    secondaryTextColor: "#0F4A39"
+    tertiaryColor: "#F5F7FA"
+    tertiaryBorderColor: "#D3DAE4"
+    clusterBkg: "#F5F7FA"
+    clusterBorder: "#D3DAE4"
     edgeLabelBackground: "#FFFFFF"
     noteBkgColor: "#FFFBEB"
     noteBorderColor: "#D97706"
-    noteTextColor: "#111827"
-    actorBkg: "#9BD3F7"
-    actorBorder: "#3E6E8E"
-    actorTextColor: "#1F3B52"
-    actorLineColor: "#6B7280"
-    signalColor: "#1F2937"
-    signalTextColor: "#111827"
-    labelBoxBkgColor: "#3B4048"
-    labelBoxBorderColor: "#3B4048"
+    noteTextColor: "#1B2538"
+    actorBkg: "#EAF2FF"
+    actorBorder: "#4A7BD0"
+    actorTextColor: "#17305C"
+    actorLineColor: "#5A6678"
+    signalColor: "#475467"
+    signalTextColor: "#1B2538"
+    labelBoxBkgColor: "#26334A"
+    labelBoxBorderColor: "#26334A"
     labelTextColor: "#FFFFFF"
-    activationBkgColor: "#FDDCA9"
-    activationBorderColor: "#1F2937"
-    classText: "#1F3B52"
+    activationBkgColor: "#FFF2D9"
+    activationBorderColor: "#B7751A"
+    classText: "#17305C"
   sequence:
     mirrorActors: false
 ---
 ```
-For an exception shape in a Mermaid flowchart add `classDef exception fill:#F9B9B7,stroke:#B91C1C,color:#7F1D1D,stroke-dasharray:4 3;` and apply it with `:::exception`; for an object or a good end, `classDef object fill:#8FD6C4,stroke:#1F2937,color:#111827,font-weight:bold;`; for a decision, `classDef decision fill:#FDDCA9,stroke:#1F2937,color:#111827;`.
+For an exception shape in a Mermaid flowchart add `classDef exception fill:#FDECEB,stroke:#C5352B,color:#7F1D1D,stroke-dasharray:4 3;` and apply it with `:::exception`; for an object or a good end, `classDef object fill:#E2F5ED,stroke:#1F8062,color:#0F4A39,font-weight:bold;`; for a decision, `classDef decision fill:#FFF2D9,stroke:#B7751A,color:#573706;`.
 
 ## Choosing the format
 | Situation | Use |
 |---|---|
 | Code can run, and the diagram is a swimlane process, a use-case diagram or a state machine | The skill's own script, which writes an SVG with a controlled layout |
+| A process is wanted as a web page or as layers in Figma | The same script of `xnm-business-process-model`: it writes the page, or the code that builds the layers |
 | Class and sequence diagrams, and any diagram where no code can run | Mermaid with the theme above |
 | No code can run and no renderer is available | Mermaid source in a code block, plus the model as tables, and a note that the picture was not rendered |
 | The team works on a whiteboard tool and a connection to it exists | Build the diagram there, after the user approves what will be written |

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<style>
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; background: {{lane2}}; color: {{ink}}; font: 16px/1.5 {{font}}, "Helvetica Neue", Arial, sans-serif; }
+main { max-width: 1240px; margin: 0 auto; padding: 48px 32px 80px; }
+h1 { margin: 0; font-size: 32px; line-height: 1.25; letter-spacing: -.01em; text-wrap: balance; }
+h2 { margin: 56px 0 16px; font-size: 20px; }
+p { margin: 6px 0 0; color: {{muted}}; }
+.picture { margin-top: 32px; overflow-x: auto; }
+.picture svg { display: block; height: auto; max-width: 100%; margin: 0 auto; }
+.hint { font-size: 14px; margin-top: 14px; text-align: center; }
+.node, .line { transition: opacity .15s; }
+.quiet .node:not(.on), .quiet .line:not(.on) { opacity: .22; }
+svg a { cursor: pointer; outline: none; }
+svg a:focus-visible > :first-child { stroke-width: 3.5; }
+table { width: 100%; border-collapse: separate; border-spacing: 0; background: {{paper}}; border: 1px solid {{edge}}; border-radius: 12px; overflow: hidden; font-size: 15px; }
+th { text-align: left; font-size: 13px; font-weight: 600; background: {{head}}; color: {{paper}}; padding: 12px 16px; }
+td { padding: 12px 16px; border-top: 1px solid {{edge}}; vertical-align: top; overflow-wrap: break-word; }
+td:first-child { font-variant-numeric: tabular-nums; color: {{muted}}; }
+td:nth-child(3) { font-weight: 600; }
+.then { white-space: nowrap; margin-right: 10px; }
+td a { color: {{stepline}}; font-weight: 600; }
+tr:target td { background: {{step}}; }
+tr { scroll-margin-top: 24px; }
+.kind { display: inline-block; width: 11px; height: 11px; margin-right: 10px; border: 1.5px solid; border-radius: 3px; }
+.kind.step { background: {{step}}; border-color: {{stepline}}; }
+.kind.object { background: {{object}}; border-color: {{objectline}}; border-radius: 0; }
+.kind.decision { background: {{decision}}; border-color: {{decisionline}}; transform: rotate(45deg) scale(.86); border-radius: 0; }
+.kind.failure { background: {{failure}}; border-color: {{failureline}}; border-style: dashed; }
+@media (max-width: 720px) {
+  main { padding: 28px 16px 56px; }
+  h1 { font-size: 26px; }
+  .picture { margin-inline: -16px; padding-inline: 16px; }
+  .picture svg { max-width: none; width: auto; margin: 0; }
+  thead { display: none; }
+  table, tbody, tr, td { display: block; }
+  tr { border-top: 1px solid {{edge}}; padding: 10px 16px; }
+  tr:first-child { border-top: 0; }
+  td { border: 0; padding: 3px 0; }
+  td:empty { display: none; }
+  td:nth-child(n+4)::before, td:nth-child(2)::before { content: attr(data-head) ": "; color: {{muted}}; }
+}
+@media (prefers-reduced-motion: reduce) { .node, .line { transition: none; } }
+@media print { body { background: none; } main { max-width: none; padding: 0; } .hint { display: none; } .picture { overflow: visible; } .picture svg { max-width: 100%; max-height: 92vh; } tr { break-inside: avoid; } }
+</style>
+</head>
+<body>
+<main>
+<h1>{{title}}</h1>
+<p>{{subtitle}}</p>
+<div class="picture" tabindex="0" role="region" aria-label="{{title}}">
+{{picture}}
+</div>
+<p class="hint">{{hint}}</p>
+{{table}}
+</main>
+<script>
+// pointing at a step, or reaching it with the keyboard, leaves only its own lines and their other ends in full colour
+const svg = document.querySelector('.picture svg');
+const show = id => { const keep = new Set([id]); for (const l of svg.querySelectorAll('.line')) { const on = l.dataset.from === id || l.dataset.to === id; l.classList.toggle('on', on); if (on) keep.add(l.dataset.from).add(l.dataset.to); } for (const n of svg.querySelectorAll('.node')) n.classList.toggle('on', keep.has(n.dataset.id)); svg.classList.toggle('quiet', !!id); };
+for (const n of svg.querySelectorAll('.node')) { n.addEventListener('mouseenter', () => show(n.dataset.id)); n.addEventListener('mouseleave', () => show('')); n.addEventListener('focusin', e => { if (e.target.matches(':focus-visible')) show(n.dataset.id); }); n.addEventListener('focusout', () => show('')); }
+</script>
+</body>
+</html>

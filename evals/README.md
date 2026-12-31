@@ -63,7 +63,7 @@ Each input file describes a design with known problems placed in it, and one or 
 
   | Script | Skill | What the evals check |
   | --- | --- | --- |
-  | `swimlane.py` | `xnm-business-process-model` | The skill's example draws, portrait, no warning, no mark unless asked; a label too long is refused |
+  | `swimlane.py` | `xnm-business-process-model` | The skill's example draws, portrait, no warning, no mark unless asked; a label too long is refused; no line runs through a step; the page holds every step as a row and loads nothing; the code for Figma holds the drawing |
   | `state_diagram.py` | `xnm-state-machine-model` | The same four checks |
   | `usecase_diagram.py` | `xnm-use-case-model` | The same four checks |
   | `flow_check.py` | `xnm-state-machine-model` | Unreachable states, dead ends, failures with no way back, conflicting transitions, listed events not handled, silent changes; what counts as a timeout (a number needs a unit of time, a self-loop does not end a wait, `"timeout": true`); the single state-by-event table |

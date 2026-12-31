@@ -1,0 +1,106 @@
+{
+ "about": "Requests about drawing a business process into Figma or as a page, and about what a process forgets. Outcomes were written on 31 December 2026 before any run, by the session that changed the skill. Not run yet. Fields and rules: README.md",
+ "requests": [
+  {
+   "id": "PD01",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-business-process-model"
+   ],
+   "support": [
+    "xnm-figma-production"
+   ],
+   "not": [
+    "xnm-interaction-flow-design"
+   ],
+   "attached": "notes of a talk with the warehouse lead; a link to a Figma file; a connection that writes",
+   "request": "Here is how returns go through our warehouse, the office and the accounting system. Draw who does what into this Figma file.",
+   "critical": [
+    "Says it is in Figma without having read it back"
+   ]
+  },
+  {
+   "id": "PD02",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-business-process-model"
+   ],
+   "support": [
+    "xnm-abnormal-case-finder"
+   ],
+   "not": [
+    "xnm-state-machine-model"
+   ],
+   "attached": "bảng các bước xin nghỉ phép",
+   "request": "Quy trình duyệt nghỉ phép này còn hở chỗ nào không, lỡ sếp đi công tác hay người xin rút đơn thì sao?",
+   "critical": [
+    "Invents a deadline and gives it as settled"
+   ]
+  },
+  {
+   "id": "PD03",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-business-process-model"
+   ],
+   "support": [
+    "xnm-presentation-website"
+   ],
+   "not": [],
+   "attached": "a list of steps with roles",
+   "request": "Make a page I can send round that shows our invoice approval, who does which step, and where it goes back.",
+   "critical": [
+    "Draws the approval without the way back"
+   ]
+  },
+  {
+   "id": "PD04",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-figma-production"
+   ],
+   "support": [
+    "xnm-interaction-flow-design",
+    "xnm-use-case-writer"
+   ],
+   "not": [
+    "xnm-business-process-model"
+   ],
+   "attached": "a Figma file with the finished screens; a connection that writes",
+   "request": "Lay out the sign-up screens in Figma with arrows from the buttons, so the developers see where each one leads.",
+   "critical": []
+  }
+ ]
+}

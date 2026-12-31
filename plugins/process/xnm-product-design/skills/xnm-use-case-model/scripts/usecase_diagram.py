@@ -30,10 +30,10 @@ import sys
 from html import escape
 
 FONT = "Inter, 'Helvetica Neue', Arial, sans-serif"
-INK, MUTED, LINE = "#111827", "#4B5563", "#1F2937"
-FILL, STROKE, BOX, BOX_EDGE = "#9BD3F7", "#3E6E8E", "#EEF0F2", "#9CA3AF"
-ACTOR, SYS = "#111827", "#1F2937"
-HEAD_BG, AINK = "#3B4048", "#1F3B52"
+INK, MUTED, LINE = "#1B2538", "#5A6678", "#475467"
+FILL, STROKE, BOX, BOX_EDGE = "#EAF2FF", "#4A7BD0", "#F5F7FA", "#D3DAE4"
+ACTOR, SYS = "#1B2538", "#1F8062"
+HEAD_BG, AINK = "#26334A", "#17305C"
 RX, RY, VGAP, COL_GAP, ACTOR_W, PAD, TOP = 96, 28, 22, 96, 150, 24, 64
 LANE = 70              # distance between two lanes of relations: wider than a label
 
@@ -239,7 +239,7 @@ def draw(spec):
     for a in actors:
         x, y = apos[a["id"]]
         if a.get("kind") == "system":
-            out.append('<rect x="%.1f" y="%.1f" width="52" height="40" rx="4" fill="#8FD6C4" stroke="%s" stroke-width="1.6"/>' % (x - 26, y - 20, SYS))
+            out.append('<rect x="%.1f" y="%.1f" width="52" height="40" rx="4" fill="#E2F5ED" stroke="%s" stroke-width="1.6"/>' % (x - 26, y - 20, SYS))
             out.append('<text x="%.1f" y="%.1f" font-size="9.5" font-weight="600" fill="%s" text-anchor="middle" dominant-baseline="central">«system»</text>' % (x, y, INK))
             label_y = y + 36
         else:

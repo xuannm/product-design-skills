@@ -1,6 +1,6 @@
 ---
 name: xnm-business-process-model
-description: "Model a business process as a UML activity diagram with swimlanes. Use to understand or redesign how work flows across people and systems. Not for: one customer's experience over time with emotions and touchpoints (xnm-journey-map-service-blueprint), messages exchanged between systems (xnm-sequence-model) or the screens of one user task (xnm-interaction-flow-design)."
+description: "Model a business process as a UML activity diagram with swimlanes, as a picture, a web page or editable layers in Figma. Use to understand or redesign how work flows across people and systems. Not for: one customer's experience over time with emotions and touchpoints (xnm-journey-map-service-blueprint), messages exchanged between systems (xnm-sequence-model) or the screens of one user task (xnm-interaction-flow-design)."
 user-invocable: false
 ---
 
@@ -31,7 +31,8 @@ Written for any industry. One is named or shown (`--fintech`, `Industry: health`
    - decision: a question with named outcomes; every outcome leads somewhere;
    - parallel work: a fork where work splits and a join where it comes together again;
    - exceptions: what happens when a step fails or an outcome is "no"; they are part of the process, not noise;
-   - loops: where work goes back, and what stops the loop.
+   - loops: where work goes back, and what stops the loop;
+   - what nobody decides: no answer comes, somebody cancels or changes it midway, there are several at once. Read `references/beyond-the-happy-path.md` and ask it of each step that waits, commits or handles more than one.
 5. **Record what the diagram cannot show**, in the step table: the input and output of each step, the system used, the rule applied (`xnm-business-rules-decision-model`), and for an as-is process the time taken and the waiting time where known. Use only figures the source gives; otherwise leave the cell empty and list the question.
 6. **Analyse** an as-is process: count the handovers between lanes, find the waits, the rework loops, the steps done twice, the decisions made late, the steps with no owner. For a to-be process, say for each change which finding it answers.
 7. **Draw** (below), look at the result, and correct it.
@@ -39,6 +40,14 @@ Written for any industry. One is named or shown (`--fintech`, `Industry: health`
 
 ## Drawing the diagram
 Read `references/diagram-style.md` first: it holds the rules every diagram in this plugin follows.
+
+**Where it goes.** What the user names; else a web page where somebody will read it, a picture for a document. All come from one file and one layout:
+
+| Wanted | Command | Result |
+|---|---|---|
+| Web page | `python scripts/swimlane.py process.json process.html` | One file: the diagram, and the steps as a table. Pointing at a step shows only its lines |
+| Picture | `… process.svg` | For a document, a slide or a report (`report.md` in the references of `xnm-presentation-website`) |
+| Figma | `… process.js` | Code that builds the diagram in a design file: see below |
 
 **Where code can run**, write the process as JSON and draw it with `scripts/swimlane.py`. By default it draws a portrait diagram that fits a tall page or a phone screen: the lanes are columns, time runs from top to bottom, and the lines are routed at right angles around the steps. Add `"orientation": "landscape"` for lanes as rows, when the user asks for it or for a slide:
 ```json
@@ -63,7 +72,15 @@ Read `references/diagram-style.md` first: it holds the rules every diagram in th
   ]
 }
 ```
-`python scripts/swimlane.py process.json process.svg`. Node types: `start`, `end`, `action`, `decision`, `fork`, `join`; `"exception": true` marks an exception step; `"object": true` on an action node draws a data object, the thing the steps work on, named with its status (`Post [Draft]`). Open the SVG (or convert it to PNG) and look at it before delivering: check that no label is cut, that no line runs through a step, and that the reading order is top to bottom. A label too long for its shape stops the script with a message: shorten it. If a line takes a confusing route, change the order of the lanes so that lanes which exchange most work are neighbours, or split the process in two.
+Node types: `start`, `end`, `action`, `decision`, `fork`, `join`; `"exception": true` marks an exception step; `"object": true` on an action node draws a data object, the thing the steps work on, named with its status (`Post [Draft]`). The script finds the places of the steps itself, numbers them as they are read and prints the numbers: use them in the step table. For the page, a node can also carry `input`, `output`, `system`, `rule`, `time` and `note`, which become columns; in another language give `lang` and `words`.
+
+Look at the result, as a picture, before delivering: no label cut, every outcome beside its line, reading order top to bottom. A label too long for its shape stops the script with a message: shorten it. It warns when an outcome has no clear place. If a line takes a confusing route, change the order of the lanes so that lanes which exchange most work are neighbours, or split the process in two.
+
+**In Figma.** A link to a file with "draw it there" is a yes for that file; without a link, make a new one and say where it is. Run `process.js` unchanged with the tool that runs code in the file; it needs a connection that writes (`connection.md` in the references of `xnm-figma-production`).
+- It adds one frame beside what is there: steps are instances of components with their text as a property, colours are variables, lines and outcomes are named layers. A second diagram on the page uses the same parts.
+- Read the answer: numbers of lanes, steps and lines as in the file, `over` empty (texts that do not fit). Then look at a picture of the frame.
+- **Lines are drawn and do not follow a step that is moved.** Texts and colours are changed in Figma; for another order or a new step change the JSON and build again beside the old one, which is removed only after a yes. Say this when handing over.
+- No connection that writes: deliver the page or the picture, and say that nothing is in Figma.
 
 **Where no code can run**, give the same model as a Mermaid flowchart with one subgraph per lane, using the theme in `references/diagram-style.md`, and say that lanes drawn this way are not aligned as bands.
 
@@ -82,6 +99,9 @@ Read `references/diagram-style.md` first: it holds the rules every diagram in th
 | BPM-08 | As-is and to-be are separate diagrams, each labelled with version and date | M |
 | BPM-09 | Times, volumes and rates come from a source; none is estimated without saying so | C |
 | BPM-10 | The diagram has been looked at after drawing, and follows `references/diagram-style.md` | M |
+| BPM-11 | Every step that waits for somebody or for another system says how long and what happens then, or stands under the open questions | M |
+| BPM-12 | It is said who may cancel or change it, up to which step, and what is undone and by whom | M |
+| BPM-13 | Where several things or people take part, it is said whether all are needed and what happens when only some succeed | M |
 
 ## Weak and strong
 | | Weak | Strong |
@@ -98,7 +118,7 @@ Read `references/diagram-style.md` first: it holds the rules every diagram in th
 Trigger: … · End results: … · Participants: … · Confirmed by: <name, date> | Unconfirmed
 
 ## Diagram
-<the SVG or PNG file, or the Mermaid source>
+<the page, the picture, the link to the Figma frame, or the Mermaid source>
 
 ## Steps
 | # | Lane | Step | Input | Output | System | Rule | Time / wait (source) |

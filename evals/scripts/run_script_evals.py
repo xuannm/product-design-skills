@@ -492,6 +492,25 @@ def main():
             spec.write_text(json.dumps(long_spec), encoding="utf-8")
             r = run([script, spec, svg])
             check("%s: a label too long is refused with a message, never cut" % script.name, r.returncode != 0 and "too long" in (r.stderr + r.stdout))
+        d = skill_dir("xnm-business-process-model")
+        if d:
+            spec = json.loads(re.search(r"```json\n(.*?)```", (d / "SKILL.md").read_text(encoding="utf-8"), re.S).group(1))
+            spec["nodes"][3]["rule"] = "BR-01 <script>"
+            spec["title"] = "Refund {{table}} & more"
+            (tmp / "bp.json").write_text(json.dumps(spec), encoding="utf-8")
+            r = run([d / "scripts" / "swimlane.py", tmp / "bp.json", tmp / "bp.html"])
+            text = (tmp / "bp.html").read_text(encoding="utf-8") if r.returncode == 0 else ""
+            steps = [n for n in spec["nodes"] if n["type"] in ("action", "decision")]
+            check("swimlane.py: the page has a row for each step, and its drawing", text.count('<tr id="step-') == len(steps) and "<svg" in text, r.stderr.strip())
+            check("swimlane.py: the page loads nothing, and what the file says stays text", not re.search(r'(src|href)="(?!#)', text) and "BR-01 &lt;script&gt;" in text and "Refund {{table}} &amp; more" in text)
+            r = run([d / "scripts" / "swimlane.py", tmp / "bp.json", tmp / "bp.js"])
+            text = (tmp / "bp.js").read_text(encoding="utf-8") if r.returncode == 0 else ""
+            m = re.search(r"const M = (.*), HEX = ", text)
+            drawn = json.loads(m.group(1)) if m else {"nodes": [], "lines": []}
+            check("swimlane.py: the code for Figma holds every step and line", len(drawn["nodes"]) == len(spec["nodes"]) and len(drawn["lines"]) == len(spec["edges"]), r.stderr.strip())
+            through = [(l["from"], l["to"], n["id"]) for l in drawn["lines"] for a, b in zip(l["points"], l["points"][1:]) for n in drawn["nodes"]
+                       if max(a[0], b[0]) > n["box"][0] + 1 and min(a[0], b[0]) < n["box"][0] + n["box"][2] - 1 and max(a[1], b[1]) > n["box"][1] + 1 and min(a[1], b[1]) < n["box"][1] + n["box"][3] - 1]
+            check("swimlane.py: no line runs through a step", bool(drawn["lines"]) and not through, str(through))
         d = skill_dir("xnm-information-architecture")
         if d:
             def ia(text, tasks=None, name="s.txt"):

@@ -38,10 +38,10 @@ import sys
 from html import escape
 
 FONT = "Inter, 'Helvetica Neue', Arial, sans-serif"
-INK, MUTED, LINE = "#111827", "#4B5563", "#1F2937"
-FILL, STROKE, AINK = "#9BD3F7", "#3E6E8E", "#1F3B52"
-EFILL, ESTROKE, EINK = "#8FD6C4", "#1F2937", "#111827"     # a final state that is not a failure
-XFILL, XSTROKE, XINK = "#F9B9B7", "#B91C1C", "#7F1D1D"
+INK, MUTED, LINE = "#1B2538", "#5A6678", "#475467"
+FILL, STROKE, AINK = "#EAF2FF", "#4A7BD0", "#17305C"
+EFILL, ESTROKE, EINK = "#E2F5ED", "#1F8062", "#0F4A39"     # a final state that is not a failure
+XFILL, XSTROKE, XINK = "#FDECEB", "#C5352B", "#7F1D1D"
 NODE_W, NODE_H, GAP, ROW_H, PAD, TOP = 136, 50, 200, 112, 28, 70
 KV, KH = 3, 2          # routing channels in each gap between columns, and between rows
 
