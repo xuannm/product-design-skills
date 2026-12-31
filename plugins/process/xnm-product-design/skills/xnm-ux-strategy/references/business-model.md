@@ -31,9 +31,16 @@ One person may hold several roles, or each role another person. Write down for e
 
 Two questions that change much: **own or shared** (on a shared or rented thing: no accounts by default, nothing left behind for the next person) and **often or once a year** (what comes once a year is not learned: it has to explain itself every time).
 
+## Choosing or changing the model
+1. The value stays, the model varies: write two or three that would carry the same value, each in one line: who gets the value · who pays, for what, how often · how they hear of it and get it · what we must have and do · what costs most.
+2. Do the parts carry each other? A low price with sale in person, a free plan with costly service, income from advertising with a promise of calm: name the pair that fights.
+3. What does this model reward **us** for? If we earn more when people get less (forgotten subscriptions, more time spent, more errors), it will show in the design sooner or later.
+4. Which part, if wrong, brings it down: that they want it, that we can do it, or that it pays? Check in this order unless another one is plainly the weakest (`strategic-choice.md`).
+5. Changing a running one: who loses, what was promised to them, can both run side by side, and does the new one eat the old? If it does, better we than a rival, but say how much.
+
 ## Checking an idea against the business
 1. What has to be done for it every day, by whom? (support, content, checking, delivery)
-2. What does one more user cost, and what does one more bring? Unknown is a fine answer; a guess is not.
+2. What does one more user cost, and what does one more bring? Unknown is a fine answer; a guess is not. Reckoning it, and prices: `price-and-unit.md`.
 3. On whom does it hang? (a partner, a store, a data source) What if they change the terms?
 4. Who earns less by it, inside or outside?
 

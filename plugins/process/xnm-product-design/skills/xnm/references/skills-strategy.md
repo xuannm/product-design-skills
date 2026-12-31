@@ -7,7 +7,7 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 - `xnm-discovery-plan`: Work out what has to be learned before deciding, and how: problem, assumptions, research questions, method, whom to ask and what such a sample …. Not: `xnm-user-interviews`, `xnm-survey-design`, `xnm-usability-test-plan`, `xnm-research-review`, `xnm-ux-strategy`, `xnm-design-thinking-plan`, `xnm`
 - `xnm-prioritization`: Rank a given list of items with an explicit method and criteria. Not: `xnm-review-orchestrator`, `xnm-ux-roadmap`, `xnm-ux-strategy`
 - `xnm-ux-roadmap`: Build or review a UX roadmap. Not: `xnm-prioritization`, `xnm-ux-strategy`
-- `xnm-ux-strategy`: Set or review the direction of a product and its experience: why it exists, which customers first, what sets it apart, whether the value …. Not: `xnm-ux-roadmap`, `xnm-prioritization`, `xnm-design-benchmark-research`, `xnm-discovery-plan`
+- `xnm-ux-strategy`: Set or review the direction of a product and its experience: why it exists, which customers first, competitive advantage, value proposition, business model, pricing …. Not: `xnm-ux-roadmap`, `xnm-prioritization`, `xnm-design-benchmark-research`, `xnm-discovery-plan`
 
 ---
 

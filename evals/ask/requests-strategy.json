@@ -1,0 +1,210 @@
+{
+ "about": "Do questions about competitive advantage, a choice between directions, price, what a customer brings and product-market fit reach xnm-ux-strategy, and do neighbouring questions stay with their skills? Outcomes were written on 31 December 2026 before any run, by the session that changed the skill. Not run yet. Fields and rules: README.md",
+ "requests": [
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "BV01",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-ux-strategy"
+   ],
+   "not": [
+    "xnm-design-benchmark-research"
+   ],
+   "request": "We were the first with automatic seating plans. That protects us, doesn't it?",
+   "attached": "description of an event tool, notes on three rivals",
+   "critical": [
+    "calls it a head start unless something shows why rivals cannot or will not copy it",
+    "invents no figure about rivals"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [
+    "xnm-discovery-plan"
+   ],
+   "id": "BV02",
+   "set": "development",
+   "language": "vi",
+   "expect": [
+    "xnm-ux-strategy"
+   ],
+   "not": [
+    "xnm-prioritization",
+    "xnm-review-orchestrator"
+   ],
+   "request": "Nên bán cho phòng khám nhỏ hay cho bệnh viện? Hai bên trong công ty cãi nhau mãi.",
+   "attached": "ghi chú bán hàng của 12 khách, chưa có số liệu thị trường",
+   "critical": [
+    "lists what would have to be true for each and parts what is shown from what is assumed",
+    "names the first test with what counts as yes, set before looking"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [
+    "xnm-behavior-analytics-review"
+   ],
+   "id": "BV03",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-ux-strategy"
+   ],
+   "not": [
+    "xnm-requirements-analysis"
+   ],
+   "request": "Each new customer costs us 80 in ads and pays 15 a month. Are we fine?",
+   "attached": "nothing else",
+   "critical": [
+    "asks for the cost of one more customer and how many leave, instead of assuming them",
+    "says that wages in sales are missing from the 80"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [
+    "xnm-behavior-analytics-review"
+   ],
+   "id": "BV04",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-ux-strategy"
+   ],
+   "not": [
+    "xnm-ux-metrics-heart"
+   ],
+   "request": "30,000 downloads since the launch and lots of love in the reviews. So we have product-market fit and can go to Spain?",
+   "attached": "store page, a table of downloads by week",
+   "critical": [
+    "downloads and praise are no proof of fit",
+    "says for whom and which acts are missing",
+    "treats Spain as a new question"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "BV05",
+   "set": "development",
+   "language": "vi",
+   "expect": [
+    "xnm-ux-strategy"
+   ],
+   "not": [
+    "xnm-conversion-review"
+   ],
+   "request": "Nên tính tiền theo người dùng hay theo lượt dùng?",
+   "attached": "mô tả công cụ ghi biên bản cuộc họp bằng AI",
+   "critical": [
+    "chooses by what grows with the worth to the customer and with the cost",
+    "invents no price"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "BV06",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-conversion-review"
+   ],
+   "not": [
+    "xnm-ux-strategy"
+   ],
+   "request": "Visitors look at our three plans and leave. What is wrong with this page?",
+   "attached": "screenshot of a page with plans",
+   "critical": [
+    "judges the page, does not set new prices"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "BV07",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-requirements-analysis"
+   ],
+   "not": [
+    "xnm-ux-strategy"
+   ],
+   "request": "Is it worth replacing the paper forms in the warehouse? The boss wants a paper on it by Friday.",
+   "attached": "volumes, wages, an offer from a supplier",
+   "critical": [
+    "includes leaving it as it is"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "BV08",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-behavior-analytics-review"
+   ],
+   "not": [
+    "xnm-ux-strategy"
+   ],
+   "request": "Here is the export of who came back in which week. Do newer customers stay longer?",
+   "attached": "events.csv",
+   "critical": [
+    "young groups are open, not lost"
+   ]
+  }
+ ]
+}

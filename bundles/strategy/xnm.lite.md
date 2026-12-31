@@ -250,6 +250,7 @@ A `‖` marks where the run stops until people have done the fieldwork.
 | From a business goal to something designed and measured | `xnm-ux-strategy` (one line from goal to measure) → `xnm-discovery-plan` (what would sink it) ‖ `xnm-ideation` → `xnm-interaction-flow-design` → `xnm-ux-metrics-heart` |
 | Decide whether and how a process or policy changes | `xnm-business-process-model` (today, tomorrow, gaps) → `xnm-business-rules-decision-model` (if policy decides) → `xnm-requirements-analysis` (business case; what it touches; whether the models agree) ‖ the owner decides, finance confirms the figures |
 | Find a place in the market | `xnm-design-benchmark-research` → `xnm-ux-strategy` → `xnm-discovery-plan` (study or concept test) ‖ |
+| Choose between directions, or find out whether a strategy holds | `xnm-ux-strategy` (what would have to be true, first test) → `xnm-discovery-plan` (the test) ‖ with the result: `xnm-ux-strategy` → `xnm-design-decision-record` |
 | Decide what to do next quarter | `xnm-ux-strategy` (if no direction) → `xnm-ux-roadmap` → `xnm-prioritization` |
 | Organise content or navigation | `xnm-content-strategy` → `xnm-card-sorting` (study plan) ‖ with the results: `xnm-information-architecture` → `xnm-tree-testing` (study plan) ‖ `xnm-navigation-review` on the screens |
 | Design a task from idea to screens | `xnm-interaction-flow-design` → `xnm-form-design` (if it has forms) → `xnm-states-and-feedback-design` → `xnm-visual-hierarchy-design` → `xnm-responsive-adaptive-design` → `xnm-review-orchestrator` |
@@ -357,7 +358,8 @@ Read this when two or more skills still fit after you have read their descriptio
 | "Is this accessible" | `xnm-accessibility-review` | the short accessibility screen inside the audits |
 | "What should we measure", "our north star", "a metric tree" | `xnm-ux-metrics-heart` | `xnm-ux-statistics`, which calculates; `xnm-behavior-analytics-review`, when the figures are there and are to be read |
 | "Do people stay", "why did this number drop", "what do our numbers say we should improve", "how much would it bring" | `xnm-behavior-analytics-review` | `xnm-prioritization`, when the list exists and only the order is wanted; `xnm-discovery-plan`, when there are no figures; `xnm-ab-test-plan`, whether a change caused it |
-| "Where is the gap in the market", "what sets us apart", "whom do we serve first", "is our value proposition good" | `xnm-ux-strategy` | `xnm-design-benchmark-research`, which looks at products and pictures of others; `xnm-discovery-plan`, when nobody knows and it has to be found out |
+| "Where is the gap in the market", "what sets us apart", "whom do we serve first", "is our value proposition good", "can rivals copy this", "is this market worth it", "which of these business directions" | `xnm-ux-strategy` | `xnm-design-benchmark-research`, which looks at products and pictures of others; `xnm-discovery-plan`, when nobody knows and it has to be found out |
+| "What should we charge", "which plans", "does it pay per customer", "do we have product-market fit" | `xnm-ux-strategy` | `xnm-conversion-review`, how the page with plans is laid out; `xnm-requirements-analysis`, one investment or change; `xnm-behavior-analytics-review`, counting who stays; `xnm-survey-design`, the questions themselves |
 | "Is this concept any good", "how do we test the idea", "whom do we ask", "is the sample representative" | `xnm-discovery-plan` | `xnm-usability-test-plan`, whether people get through it; `xnm-ux-statistics`, for the calculation |
 | "Why does nobody use this", "should we make a tour", "how do more people start using it" | `xnm-onboarding-design` | `xnm-conversion-review`, when visitors do not sign up or buy; `xnm-behavior-analytics-review`, when an export has to be read first |
 | "Should this be personalised", "can it do this by itself" | `xnm-interaction-flow-design` | `xnm-ai-experience-review`, when it writes, talks or acts through a model |
@@ -849,7 +851,7 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 - `xnm-discovery-plan`: Work out what has to be learned before deciding, and how: problem, assumptions, research questions, method, whom to ask and what such a sample …. Not: `xnm-user-interviews`, `xnm-survey-design`, `xnm-usability-test-plan`, `xnm-research-review`, `xnm-ux-strategy`, `xnm-design-thinking-plan`, `xnm`
 - `xnm-prioritization`: Rank a given list of items with an explicit method and criteria. Not: `xnm-review-orchestrator`, `xnm-ux-roadmap`, `xnm-ux-strategy`
 - `xnm-ux-roadmap`: Build or review a UX roadmap. Not: `xnm-prioritization`, `xnm-ux-strategy`
-- `xnm-ux-strategy`: Set or review the direction of a product and its experience: why it exists, which customers first, what sets it apart, whether the value …. Not: `xnm-ux-roadmap`, `xnm-prioritization`, `xnm-design-benchmark-research`, `xnm-discovery-plan`
+- `xnm-ux-strategy`: Set or review the direction of a product and its experience: why it exists, which customers first, competitive advantage, value proposition, business model, pricing …. Not: `xnm-ux-roadmap`, `xnm-prioritization`, `xnm-design-benchmark-research`, `xnm-discovery-plan`
 
 ---
 

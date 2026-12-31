@@ -21,7 +21,7 @@ Three numbers, each narrower: everybody with the task (TAM), those this product 
 | Input | Value | Kind | Source, date, what if it is half |
 |---|---|---|---|
 
-Kind is **found** (source named), **calculated** (formula shown) or **assumed**. One assumed factor makes the result an assumption. Missing inputs stay as letters in the formula, with where they could be found; an invented number is worse on a slide than a gap. A pilot of a few dozen people carries no share of a market.
+Kind is **found** (source named), **calculated** (formula shown) or **assumed**. One assumed factor makes the result an assumption. Missing inputs stay as letters in the formula, with where they could be found; an invented number is worse on a slide than a gap. A pilot of a few dozen people carries no share of a market. Large is not yet worth it: who keeps the money in this field, `advantage.md`.
 
 ## Is the value proposition any good?
 Say it in one line: for **whom**, in which **situation**, **what becomes better**, against **what they do today**, and **why one should believe it**. Then:
@@ -29,10 +29,19 @@ Say it in one line: for **whom**, in which **situation**, **what becomes better*
 - Is it an outcome of the person or a property of the product ("smart", "integrated")?
 - Which word is not proven? Numbers of customers, awards, "number one" have to be true.
 - Does the product keep it in the first use? (`xnm-onboarding-design`)
-- Which part rests on people's own words, which on our wish?
+- Which part rests on people's own words, which on our wish? Shown is a value only by acts: `product-market-fit.md` for a product in use, `concept-test.md` in the references of `xnm-discovery-plan` before.
 
 ## Standing somewhere
-A place in people's minds rests on what they compare and choose by. Before a map: do customers choose by these two things? A map is drawn only with a value for each product **measured or judged in the same way**, source beside it. Without values the axis stays open and the way to fill it is named. Own users' praise does not place us against others.
+A place in people's minds rests on what they compare and choose by. Find it in this order (after April Dunford, "A Quickstart Guide to Positioning"); starting from the category or the slogan is the usual fault:
+1. **What would they use if we did not exist?** What they really weigh, doing nothing and a spreadsheet included; not firms that only we think of.
+2. **What have we that these have not?** Facts, not praise.
+3. **So what?** What each of them makes possible, with proof. Several that lead to the same value are one.
+4. **Who cares about that much more than others,** and by what can one recognise them beforehand?
+5. **As what are we understood?** The category brings expectations, rivals and a price with it. A known one, or a corner of it, is understood at once; a new one has to be explained first, which takes time and money.
+
+Change one, and those after it are looked at again. Whether rivals can take the place: `advantage.md`.
+
+Before a map: do customers choose by these two things? A map is drawn only with a value for each product **measured or judged in the same way**, source beside it. Without values the axis stays open and the way to fill it is named. Own users' praise does not place us against others.
 
 ## What to do otherwise
 Take the list of what everybody in this field offers and ask of each: **take away · reduce · make better · keep as it is · add**. (The questions eliminate, reduce, raise, create come from Kim and Mauborgne, Blue Ocean Strategy; "keep" is added here, because what already works is easily lost.) At least one line under "take away" or "reduce", or the plan only grows.
