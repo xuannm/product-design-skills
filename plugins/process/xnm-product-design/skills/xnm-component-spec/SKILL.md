@@ -1,6 +1,6 @@
 ---
 name: xnm-component-spec
-description: "Specify one reusable UI component so that design and code match: purpose, anatomy, variants, properties, states, behaviour, content rules, accessibility and tokens. Use when adding or documenting a component in a design system. Not for choosing which components a system needs (xnm-concept-to-system), specifying a product feature (xnm-spec-writer) or a multi-component solution (xnm-pattern-library)."
+description: "Specify one reusable UI component so that design and code match: purpose, anatomy, variants, properties, states, behaviour, content rules, accessibility and tokens. Use when adding or documenting a component in a design system, judging whether a proposed one is needed, or when one has grown too complex. Not for choosing which components a system needs (xnm-concept-to-system), specifying a product feature (xnm-spec-writer) or a multi-component solution (xnm-pattern-library)."
 user-invocable: false
 ---
 
@@ -34,7 +34,7 @@ After saving, deleting or sending, a person sees where it stands as far as that 
 - The existing design and code versions, if any.
 
 ## Process
-1. **Justify the component.** Name the user need and at least three places it is used. If an existing component with one more variant would do, extend that instead.
+1. **Justify the component.** Name the user need and the places it is used: three, or one with a reason why it cannot wait. If an existing component with one more variant would do, extend that instead. Reuse, compose, extend, replace, fork or new; judging a proposal; special or for all: `references/new-or-not.md`.
 2. **Define purpose and boundaries:** what it is for, when to use it, when to use something else (and what).
 3. **Draw the anatomy:** each part, named; which parts are required, optional or slots for other components.
 4. **Define the properties** as the public interface, the same in design and code:
@@ -45,7 +45,7 @@ After saving, deleting or sending, a person sees where it stands as far as that 
    | Boolean | `disabled`, `loading`, `fullWidth` | Positive names; default false |
    | Content | `label`, `icon`, `helpText` | State limits and what happens when exceeded |
    | Slot | `leading`, `trailing`, `children` | Say what may go in |
-   Avoid properties that combine into meaningless states; avoid a property per use case. What becomes a variant, a property, a mode or another component, which combinations are left out, which states a kind needs, doubles: `references/variants.md`, with `scripts/component_tool.py`.
+   Avoid properties that combine into meaningless states; avoid a property per use case. What becomes a variant, a property, a mode or another component, which combinations are left out, which states a kind needs, doubles: `references/variants.md`, with `scripts/component_tool.py`. Properties or composition, what a slot may hold, who keeps the state, what users of the part may rely on, a part grown too complex: `references/component-contract.md`.
 5. **Define the states it needs, not every state there is:** default, hover, focus, pressed, selected, disabled, loading, read-only, error, plus empty and overflow for containers. A component that shows data also has: loading, loading more, partly there, failed with a way on, no permission, no picture, longest content; one that acts: busy, done, refused. Cross out what cannot happen. Give each a visual and say how it is announced.
 6. **Describe behaviour:** what each interaction does with pointer, touch and keyboard; focus movement; timing; how it responds to its container's width, with thresholds measured on the container and not on the window, if it stands in places of different width (`component-width.md` in the references of `xnm-responsive-adaptive-design`); how content wraps, truncates or scrolls; right-to-left layout.
 7. **Specify accessibility:** role and name, states exposed, the keyboard pattern, focus visibility, target size, contrast, and what authors must supply (a label, alternative text).
@@ -59,16 +59,17 @@ A part of the documentation that would be empty is left out. Owner, code link an
 ## Rules
 | Code | Rule |
 |---|---|
-| CMP-01 | The component is justified by a need and at least three real uses |
-| CMP-02 | Property names and values are identical in the design library and in code |
-| CMP-03 | Every interactive state is designed and specified, including focus and disabled |
+| CMP-01 | The component is justified by a need and three real uses, or by one and a stated reason not to wait (hard to get right and harmful when wrong, required everywhere, others build on it) |
+| CMP-02 | What exists in both the design library and code has the same name and values; what exists on one side only is listed with the reason |
+| CMP-03 | Every state this component can really have is designed and specified; focus always, for anything that can be operated |
 | CMP-04 | Behaviour is specified for pointer, touch and keyboard |
 | CMP-05 | Role, accessible name, exposed states and keyboard pattern are stated |
 | CMP-06 | Every visual value comes from a token |
 | CMP-07 | Content limits and overflow behaviour are stated and shown with the longest realistic content |
 | CMP-08 | "When not to use" names the alternative |
 | CMP-09 | The component works in every theme, at 200 % text size, and mirrored for right-to-left |
-| CMP-10 | Variants are few and each has a distinct purpose; a new variant needs the same justification as a new component |
+| CMP-11 | The contract says what is public, what a slot accepts, and which part of accessibility the user of the component has to supply |
+| CMP-10 | Variants are few and each has a distinct purpose; a new variant needs two places or a stated reason (`new-or-not.md`) |
 
 ## Weak and strong
 | | Weak | Strong |

@@ -43,7 +43,7 @@ Take what is there and begin. In the first lines: the verdict as far as it can b
 
 ## Process
 0. **Baseline.** Which approved design, which build, same window, theme, language, state? If not, stop comparing sizes: `references/comparing.md`.
-1. **Pair build captures ↔ Figma frames by ScreenID/state; report missing pairs (a state not in the build, or a build screen not in Figma).
+1. **Pair build captures ↔ Figma frames by ScreenID/state;** report missing pairs (a state not in the build, or a build screen not in Figma).
 2. **Image comparison** by `scripts/image_compare.py`; moving content (clock, map, names, amounts) under a mask. Look at each place it reports: most are something, some are nothing.
 3. **Structured comparison** when data exists: for web read the DOM/computed styles (font, colour, size) through a browser; for apps and embedded Android use a layout dump if dev provides one (Android `uiautomator dump`, layout inspector).
 4. **Classify the differences**:

@@ -22,9 +22,20 @@ Each layer, library or board costs every week: publishing, versions, questions. 
 | central team | one hand | waits, far from the products |
 | shared by teams (federated) | close to the need | nobody has time unless it is given |
 
+**Built on somebody else's library?**
+| Base | Fits when | You keep |
+|---|---|---|
+| the platform's own controls | they do the job | least: words, tokens |
+| a library of behaviour without a look | own look, but keyboard and focus not built by yourself | the look, and following its major versions |
+| a finished, styled library | internal tools, small team, its look is acceptable | the distance between its taste and yours; it grows with each override |
+| all by yourself | behaviour nobody offers | everything: accessibility, devices, years |
+
+Compare by burden of accessibility, how far theming reaches, who follows its versions, price of leaving. Its licence and whether it is still kept up are looked at first. **Its interface is not your contract** unless you accept that its breaking changes become yours: own names in front where it may be exchanged, else use it openly and say so.
+
 **Copies** of a library are the dearest choice: from the first day they drift apart. Take them only where law, contract or a sale parts the products for good.
 
 ## Where does a thing belong
+What each layer answers for and which way dependencies run: `layers.md`.
 | It is | Belongs in |
 |---|---|
 | a value with a purpose | foundation: token |

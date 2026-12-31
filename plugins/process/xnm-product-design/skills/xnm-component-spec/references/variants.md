@@ -18,7 +18,7 @@ For "too many variants", "one component or two", "what do we make properties of"
 A thing that goes somewhere is a link, whatever it looks like; a thing that does something is a button.
 
 ## Count
-`python scripts/component_tool.py variants components.json` multiplies the properties, takes off what is not allowed and points at properties that are better solved above. A large number is a reason to look, not a fault: many variants are right when each has a picture of its own and somebody finds it.
+`python scripts/component_tool.py variants components.json` multiplies the properties, takes off what is not allowed and points at properties that are better solved above. A large number is a reason to look, not a fault: many variants are right when each has a picture of its own and somebody finds it. Properties that keep growing: `component-contract.md`.
 
 - **Combinations that make no sense** are listed (`not_allowed`) and not drawn. A combination that is missing by accident is a gap.
 - States are drawn once in the component. Do they look different in each tone? Then they are needed there; otherwise note the rule.

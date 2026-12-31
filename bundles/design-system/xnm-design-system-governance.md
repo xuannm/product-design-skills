@@ -1,6 +1,6 @@
 # xnm-design-system-governance
 
-> Run a design system that has users and find what to improve in it: doubles, missing variants, tokens in the wrong role, chances to reuse, and what each proposed change touches; also contributions, versions, migration, design debt and health. Use when a system has grown wild, or a part is to be merged, replaced, renamed or removed. Not for starting or cutting a system (xnm-design-system-foundations), one Figma file against its system (xnm-design-system-lint) or notes for a release (xnm-design-release-notes).
+> Run a design system that has users and find what to improve in it: doubles, missing variants, tokens in the wrong role, chances to reuse, and what each proposed change touches; also decision rights, contributions, exceptions, conflicts between consistency and other aims, versions, migration, drift between design and code, adoption, design debt. Use when a system has grown wild, teams avoid it or disagree, or a part is to be merged, replaced or removed. Not for starting or cutting a system (xnm-design-system-foundations), one Figma file against its system (xnm-design-system-lint) or notes for a release (xnm-design-release-notes).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -35,7 +35,14 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 | What to improve, doubles, missing variants, wrong roles, reuse, proposals with their effect | `references/analysis.md`, with `scripts/system_map.js` and `scripts/system_map.py` |
 | How the system stands, design debt, health in numbers | `references/audit-and-health.md` |
 | One change, a move from old to new, "may we delete this" | `references/change-and-migration.md` |
+| Large replacements, versions, two majors at once, teams that do not move, two systems becoming one, retiring | `references/living-system.md` |
+| Who decides, contributions of different size, two teams want opposite things, exceptions, escalation | `references/rights-and-exceptions.md` |
+| Two good aims against each other; keep the rule, allow an exception or change the system | `references/trade-offs.md` |
+| Design and code differ, which one leads | `references/design-and-code.md` |
+| Teams do not use it, use without quality, is it worth it | `references/adoption.md` |
 | How the system is run | the process below |
+
+Open the page of the question, not all of them.
 
 ## Process
 1. **Choose the operating model** and write down who decides:
@@ -50,11 +57,12 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
    |---|---|
    | Can an existing component do it as is? | Use it |
    | With a small extension that others would use? | Contribute the extension |
-   | Is it new, and needed in three or more places? | Propose a new component |
+   | Is it new, and needed in three or more places, or hard to get right and harmful when wrong? | Propose a new component |
    | Is it specific to one product? | Build it locally from tokens; record it; review later |
+   How to judge each, and yes, not yet or no to a proposal: `new-or-not.md` in the references of `xnm-component-spec`. The weight of the process follows the size of the change.
 3. **Write the contribution process** with a time limit on each step: proposal (need, evidence, uses) → triage → design and specification with `xnm-component-spec` → review (design, code, accessibility, content) → build in both libraries → documentation → release. State the criteria for acceptance and who signs off.
-4. **Set versioning.** Semantic versioning for the code and token packages: patch for fixes, minor for additions, major for breaking changes. The design library states which code version it matches. Define what counts as breaking: removing or renaming a component, property or token; changing default behaviour; a visual change that alters layout.
-5. **Set the deprecation steps:** announce with the reason and the replacement; mark as deprecated in design and code, with a warning; keep working for a stated period or number of releases; provide a migration guide or an automated change where possible; remove in a major version.
+4. **Set versioning.** Semantic versioning for the code and token packages: patch for fixes, minor for additions, major for breaking changes. The design library states which code version it matches. Define what counts as breaking: removing or renaming a component, property or token; changing default behaviour; a visual change that alters layout or the contrast of what others put on it.
+5. **Set the deprecation steps:** announce with the reason and the replacement; mark as deprecated in design and code, with a warning; keep working for a stated time, set by the slowest user who counts; provide a migration guide or an automated change where possible; remove in a major version.
 6. **Write release notes** for every release: added, changed, deprecated, removed, fixed; whether users must act; before and after pictures for visual changes.
 7. **Set the documentation standard** for every component and pattern: purpose and usage, properties, states, accessibility, content rules, do and do not, code and design links, status (`experimental`, `stable`, `deprecated`), change log. Nothing is `stable` without it.
 8. **Set up support:** one channel for questions, office hours, a public backlog and roadmap, a response-time target.
@@ -62,7 +70,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 10. **Measure and review:**
     | Measure | Shows |
     |---|---|
-    | Adoption: share of product screens or code using system components and tokens | Reach |
+    | Adoption: uses of system parts out of the places where one would have fitted (`references/adoption.md`) | Reach |
     | Detach and override rates | Fit |
     | Time to build a standard screen | Efficiency |
     | Consistency and accessibility defects in products | Quality |
@@ -77,7 +85,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 | DSG-02 | There is one written path from a product need to use, extend, add or build locally |
 | DSG-03 | Each contribution step has an owner and a time limit |
 | DSG-04 | Packages follow semantic versioning, and breaking changes are defined in writing |
-| DSG-05 | Nothing is removed without deprecation: notice, replacement, period, migration guide |
+| DSG-05 | Nothing is removed without deprecation: notice, replacement or the reason why there is none, period, migration guide |
 | DSG-06 | Every release has notes that say whether users must act |
 | DSG-07 | A component is `stable` only with complete documentation and design and code in parity |
 | DSG-08 | Local components are recorded and reviewed for promotion or convergence |
@@ -85,6 +93,8 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 | DSG-11 | A share names what was looked at, out of what, and what could not be opened; a part is never reported as the whole |
 | DSG-12 | Nothing shared is published, replaced, renamed or deleted without its owner's yes |
 | DSG-13 | A proposed change says what it solves, which places, parts and screens it touches, what could not be counted and who decides |
+| DSG-14 | Safety, law, honest information and the agreed level of accessibility, and no loss of data or money without warning are floors: no exception and no trade-off goes below them |
+| DSG-15 | A trade-off names what is given up, who bears it, and how and until when it can be undone |
 | DSG-10 | Users have one support channel with a response-time target and a visible roadmap |
 
 ## Weak and strong
@@ -93,10 +103,10 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 | Decisions | "Ask around" | Named maintainers; a weekly triage of 30 minutes |
 | Contribution | Requests vanish into a chat | A form, triage within 5 working days, status visible on a board |
 | Local needs | Teams fork the button | "Build locally from tokens, register it; reviewed for promotion each quarter" |
-| Breaking change | A property renamed in a minor release | Major version; the old name works for two releases with a warning and a migration guide |
-| Release notes | "Various fixes" | "Changed: Select now opens on Down arrow. Action: none. Deprecated: `Dropdown`, use `Select` by v5" |
+| Breaking change | A property renamed in a minor release | Major version; the old name works until a stated major and day, with a warning and a migration guide |
+| Release notes | "Various fixes" | "Changed (major): Select opens on Down arrow instead of changing the value. Action: update keyboard tests and help texts. Deprecated: `Dropdown`, use `Select` by v5" |
 | Status | Everything looks equally finished | `experimental`, `stable`, `deprecated` on every component |
-| Measure | "People seem to like it" | "71 % of screens use system components; Table detached in 38 % of uses: redesign planned" |
+| Measure | "People seem to like it" | "In the 24 screens looked at, a system part stands in 142 of 200 places where one fits (71 %); mobile was not seen. Table detached in 19 of 50 uses: redesign planned" |
 
 ## Output
 ```
@@ -112,6 +122,74 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 ## Quality gates
 ## Measures, baselines and review cadence
 ```
+
+---
+
+## File: `references/adoption.md`
+
+# Used, used well, and worth it
+
+Read for "teams do not use it", "how much is it used", "does the system pay", coverage, reuse, work with developers. Shares and how to count them honestly: `audit-and-health.md`.
+
+## 1. Four questions that are often one number
+| Question | Shows | Does not show |
+|---|---|---|
+| **Coverage:** could the system have built it? | gaps of the system | whether it was used |
+| **Adoption:** uses of system parts out of the places where one would have fitted | reach, knowledge, trust | whether rightly |
+| **Quality of use:** right part for the purpose, unchanged, right role, accessibility kept in the whole | understanding, fit | whether users gain |
+| **Effect:** faults, time, people succeed | worth | which part did it |
+
+Read them **in this order**. Low use at low coverage is no matter of discipline. High use at poor quality is worse than it looks: the wrong part a hundred times. 90 % of use may be buttons and icons, while the hard parts (table, date, form) are built by hand: count by kind and by difficulty, not all together.
+
+**Quality of use needs eyes:** a small, honest sample of screens (main tasks, newest, one from each team), for each: fitting part? changed, why? right role? whole operable by keyboard, headings in order? A script sees that a part is there, not that it is the right one.
+
+**Not faults:** detached for a try · own part, registered · a changed value the system offers for change. **Counts as a fault of the system:** the same change in many places.
+
+## 2. Why do they not use it?
+Watch somebody build one real screen, then ask. "We had no time" is the answer to every question.
+
+| Cause | Seen as | Helps | Does not help |
+|---|---|---|---|
+| **Not known** | builds what exists; other word in the search | name by the task, synonyms, examples of whole screens | another announcement |
+| **Not there** | asks, waits, builds | next part by need of the teams; way for own parts | rules |
+| **Does not fit** | takes and changes it | look for the common need, slot or variant | forbidding changes |
+| **Too dear to start** | old technology, large first step | one part or only the tokens; help with the first screen | "whole or not at all" |
+| **No trust** | keeps a copy; burnt by an update | stable releases, answers in time, repair what hurt | a campaign |
+| **No gain for them** | "good for the company" | do the work for them, or have their goals changed | arguments |
+| **Too slow** | decides without you | answer in days, let them go ahead with a rule for coming back | more reviews |
+| **Does not want to** | taste, former system | hear it: a part may be true; then whoever leads the product decides | persuading for ever |
+
+Several causes: repair in the order fit, trust, start, knowledge. Making something known that does not fit costs trust. **An order from above** works for floors (accessibility, law, brand) and to end a double life; it brings use, not good use, and hides the causes you would have learned from.
+
+**A team that is right not to use it:** another kind of product, near its end, or an experiment that shall be thrown away. Say so, and take it out of the count.
+
+## 3. For those who build
+Developers and designers are the users; their way counts like any other: from need to right part (minutes) · from part to first working use · from upgrade to "nothing broken" · from question to answer. Watch three people for each once a half-year. Usual obstacles: example does not run, error message without a way on, types or properties not explained where one types, design and code with two names, update without a list of what to do.
+
+## 4. Is it worth it?
+- **Compare like with like:** same kind of screen, same people or teams, before and after; say what else changed. Speed of the system's own fans is no proof.
+- **Figures from elsewhere are no forecast.** Known ones come from small, favourable trials: one maker of a design tool found designers 34 % faster with a fitting system and called it the upper end; one agency's 8 developers built one form in 2 hours instead of 4.2 (median), and accessibility did **not** improve for all of them. Your own first screen teaches more.
+- **Also count the cost:** keeping, moving, waiting, learning, parts nobody uses.
+- **Look at people who use the products:** faults of the kind the system should prevent; do they fall where it is used, and not elsewhere? If not, it saves work, which is also worth something, but say only that.
+- **What would show that it does not help?** Name it before counting.
+
+**A figure that becomes a goal goes bad.** Pay for share, and people wrap old things in new names. Beside each figure stands the one that would suffer: share and quality of use; number of contributions and parts nobody keeps; speed and faults. No ranking of teams; it ends the honest answers.
+
+**Asked for one share ("90 % by summer"):** accept the wish behind it, not the number. Offer three figures instead: *coverage* of the main tasks, owned by the system team, since teams cannot use what is not there · *use where it is covered*, from today's measured base and by area, with products near their end left out · *one effect in the products*, such as accessibility defects that come back. If one share must be reported all the same: with its base, the quality of use from the sample beside it, and no bonus on it.
+
+## 5. What to do with it
+| Coverage | Use | Quality | Means | Next |
+|---|---|---|---|---|
+| low | low | | too early to demand | build the two or three parts that open a whole task |
+| high | low | | cause from part 2 | watch, then one team with help |
+| high | high | low | not understood, or wrong defaults | examples, "when not", better defaults; compositions, not more parts |
+| high | high | high, no effect | solves something nobody suffers from, or measured wrongly | ask what hurts |
+| low | high | high | trusted, small | grow by need, protect it |
+
+## Good when
+Each figure says out of what, and what was not seen · one can name the cause for each team, not one for all · the next step differs by cause · somebody outside believes the case, since its limits stand in it.
+
+Sources, read on 31 December 2026: [Figma, measuring the value](https://www.figma.com/blog/measuring-the-value-of-design-systems/) (own product, one scenario, number of people not given); [Sparkbox](https://sparkbox.com/foundry/design_system_roi_impact_of_design_systems_business_value_carbon_design_system) (8 developers, same order of tasks for all, ranked by colleagues). Good parts do not make a good whole: [Nathan Curtis](https://medium.com/eightshapes-llc/accessible-design-systems-dont-guarantee-accessible-products-3478e3a462ba), [GOV.UK](https://design-system.service.gov.uk/community/accessibility-strategy). A measure that becomes a target: Goodhart's law. Causes, order and the last table: our judgement.
 
 ---
 
@@ -136,14 +214,14 @@ The script finds, a person decides. Open one real place of each before it become
 
 | Group | Is one when | Is none when | Answer |
 |---|---|---|---|
-| **DUP** doubles | a change to one would always be right for the other | they look alike and mean different things, or change for different reasons | keep the one with more states, better access and wider use; carry over what only the other can; **or keep both and say in the documentation when which** |
+| **DUP** doubles | a change to one would always be right for the other | they look alike and mean different things, or change for different reasons | keep the one with more states, better accessibility and wider use; carry over what only the other can; **or keep both and say in the documentation when which** |
 | **GAP** hole in the grid | the neighbours have it and the case occurs | the combination makes no sense: write it down as not allowed | draw it, or `not_allowed` |
 | **GAP** same change by hand, detached parts | several teams or screens need the same thing | one designer's habit; the part could do it and nobody knew | ask what they needed; then the order in `variants.md` of `xnm-component-spec`: mode, text, swap, on and off, slot, variant, own part. Or explain what exists |
 | **ROL** wrong role | the token's purpose and its place differ, also when the colour is right today | the system allows it in writing | the role that fits; if none does, that is a missing role, not a wrong choice |
 | **REU** built by hand like a part | same purpose as the part | purpose differs | use the part; first ask why it was not used |
 | **REU** same build, no part | one purpose, several products or many screens | alike by chance; a list on one screen | see below |
 
-**Right colour, wrong role** is the fault that hides best: it looks sound until a theme, a brand or one of the two roles changes. Say in which mode it shows; `impact` with `rebind` compares the values. Text roles on fills, border roles as grounds, a status colour as decoration, `on-` colours away from their ground, the token of one part inside another.
+**Right colour, wrong role** is the fault that hides best: it looks sound until a theme, a brand or one of the two roles changes. Say in which mode it shows; `impact` with `rebind` compares the values. Text roles on fills, border roles as backgrounds, a status colour as decoration, `on-` colours away from their background, the token of one part inside another.
 
 **Where a repeated build belongs**
 | Seen | Becomes |
@@ -152,7 +230,7 @@ The script finds, a person decides. Open one real place of each before it become
 | again and again in one product, with its content | a recipe of that product, made of the system's parts |
 | in several products, free of their content | a part of the system: `xnm-component-spec` |
 
-A part that needs a new switch for each user was the wrong one: take it apart again, let each case keep what it needs, then look for what is really common. Two copies cost less than one wrong part.
+A part that needs a new property for each user was the wrong one: take it apart again, let each case keep what it needs, then look for what is really common. Two copies cost less than one wrong part.
 
 **Certain** is only what was read (a raw value, a variable that is gone). **Likely** needs one look, **ask** needs a person who knows the purpose. Do not raise a level because the number is large.
 
@@ -210,7 +288,7 @@ Write down before the first finding: which files, pages, products, code; which n
 |---|---|---|
 | read | from the file, variables, code | is, has, count |
 | seen | from a picture | looks like; no names, bindings, detached parts |
-| not reached | no access, not given | not checked. Never "missing", never "fine" |
+| not reached | could not be opened, or was not given | not checked. Never "missing", never "fine" |
 | not known | who else uses it, why it is so | a question with a name |
 
 Part of a library read is part of an audit, and is called that in the first line.
@@ -222,30 +300,66 @@ Only as wide as the question. For each thing: ID that stays · name · kind (tok
 | Kind | Look for | Tool | Easily wrong |
 |---|---|---|---|
 | Tokens | doubles, broken or circular references, missing themes, typed values, skipped layers, old ones still in use | `token_tool.py check`, `inventory` | two roles with one value are two decisions |
-| Use | the same change by hand, detached parts, roles used against their purpose, frames built like a part | `system_map.py find`: `analysis.md` | a repetition is a question, not a fault |
+| Use | the same change by hand, detached parts, roles used against their purpose, frames built like a part; on running pages colours, sizes, distances outside the scale | `system_map.py find`: `analysis.md`; on a running page `xnm-browser-check`, as far as it has checks for the project's scales | a repetition is a question, not a fault |
 | Components | two for one purpose, variants nobody needs, missing states, own copies | `component_tool.py variants`, `similar` in `xnm-component-spec` | alike in look is not alike in purpose |
 | Look | nearly equal sizes, distances, colours, icons | counting, then eyes | an exception with a reason |
 | Behaviour | the same act behaves in two ways; focus, errors, undo | walk the main tasks | platforms may differ |
-| Access, languages | contrast, keyboard, names, enlarged and long text, right to left, letters of the script | measured where possible | contrast on pictures |
+| Accessibility, languages | contrast, keyboard, names, enlarged and long text, right to left, letters of the script | measured where possible | contrast on pictures |
 | Documentation | older than the part, dead links, nobody named | dates | |
 | Code | design only, code only, other names, values, defaults | `token_bridge.py compare`, `component_tool.py compare` | same thing with two names |
 
 **No fault:** values of logos, pictures, maps, content that is itself a colour; something agreed with a reason and an end (note it, with the end); a platform's own way; few uses. Nothing found is a result.
 
+## What kind of fault, and where it began
+A symptom on a screen is repaired on the screen for one user, at its source for all. Ask upwards until the answer no longer changes:
+
+| Pattern of the places | Usually began in | Repair there |
+|---|---|---|
+| all uses of one role, in one theme | value or pair of a token | token |
+| all uses of one part, in every product | the part | part, then its users take the version |
+| same change by hand, several teams | a need the part does not meet | `analysis.md`, group GAP |
+| one product only | how it was built, an old version, an own copy | product |
+| one screen | slip | screen |
+| parts are right, the whole is wrong | composition: no pattern, or not known | pattern, example |
+| same fault comes back after repair | process: nothing stops it | see below |
+
+**System, build, or allowed?**
+| | Shown by | Goes to |
+|---|---|---|
+| Fault of the system | rightly used, still wrong | keeper of the system |
+| Fault of the use | the system can do it, documentation says so, it was not done | product. **Many teams make it: treat it as a fault of the system** |
+| Allowed exception | recorded, reason still holds, no floor broken | listed apart, with its day |
+| Expired exception | recorded, reason or day is gone | back to who agreed |
+| Not decidable | reason unknown | a question with a name, no finding |
+
+**Severity = harm × reach × growth,** in words, not multiplied: who is stopped or misled (C, M, m) · how many places and products hang on it · does it spread with each new screen. A small fault in a much used token goes before a large one on a page nobody opens; a fault that shuts people out of a main task goes before both, also at one place.
+
+## Accessibility that got worse
+Look after each release, theme and large repair; parts that were right stay unlooked at.
+
+1. **What changed, and what hangs on it:** a role → all its pairs in all modes; a part → keys, focus, name, announcement in each state; a shell (dialog, menu) → everything opened in it.
+2. **Against the last good state,** not only against the standard: something still passing may have lost a name or a way.
+3. **Three levels:** the part alone · the part in its usual neighbourhood (order of headings, two of them on a page, focus on closing) · one main task by keyboard and with a screen reader. Good parts make bad wholes.
+4. **What a script finds is a part of it.** "No faults found" names what was looked at by hand.
+5. A new barrier in something released: C or M by who is stopped, to its keeper the same day; the former version is offered until it is mended.
+
+## So that it does not come back
+For each cause the cheapest step that would have caught it: the right way is the easiest (default, example) → cannot be written wrongly (types, required name) → found while building (`token_tool.py check`, a check for raw values) → seen at review → counted in the next audit. One repair, one step. A rule in a document is the weakest: it only helps people who read it at that moment.
+
 ## A finding
 `ID | level | certain or likely | what, where, evidence | hits which parts and whom | repair | hangs on | what has to move | how to see that it is right`
 
-Order: people shut out or misled → grows with each new screen → costs work again and again → looks untidy. How often it occurs is counted or "not counted". Fit it to the time the team has; the rest is a list, not a plan.
+Order: people shut out or misled → grows with each new screen → blocks planned work → costs work again and again → looks untidy. Paying debt while its source still runs, and debt from moving: `living-system.md`. How often it occurs is counted or "not counted". Fit it to the time the team has; the rest is a list, not a plan.
 
 ## Health in numbers
 Only what somebody will act on; three to five questions. For each: why, what counts, out of what, what is left out, date.
 
 | Question | Yes means | Out of |
 |---|---|---|
-| Built from the system | every part of the screen comes from it, or is listed as an exception | screens in use |
+| Fully built from the system (stricter than adoption in `adoption.md`) | every part of the screen comes from it, or is listed as an exception | screens in use |
 | Bound to values | colour, distance, type hang on tokens | places looked at |
 | States complete | the states this part needs exist | parts |
-| Documented | purpose, properties, access, newer than the last change | parts |
+| Documented | purpose, properties, accessibility, newer than the last change | parts |
 | Design equals code | compared, no open difference | parts that have both |
 | Off the old one | no longer uses it | places that used it at the start |
 
@@ -290,7 +404,7 @@ A change of behaviour that looks the same is the most dangerous: no tool shows i
 3. For each team: what a script can do (names), what a hand must (behaviour), how long about, only if they said so.
 4. Checked: pictures before and after, keyboard, the main task, the longest text, each theme.
 5. Counted: places that used the old one at the start, still using it now.
-6. Old one off only when the count is zero **and** those who could not be seen have been asked, in a version that says so.
+6. Old one off, in a version that says so, when those who could not be seen have been asked **and** every use that is left has moved or has a written decision: stays on the last supported version, until when, who keeps it.
 
 **Way back:** the former version stays available; who decides to go back, by what sign.
 
@@ -299,8 +413,348 @@ Publishing or replacing a shared library, deleting or renaming what is published
 
 "No hits" means: not used where we looked. Such things are candidates; mark, wait, ask, then remove.
 
-## Exceptions
-Recorded with what, where, why, who agreed, until when. An exception that turns up a third time is a missing part.
+Exceptions, and who may grant them: `rights-and-exceptions.md`. Versions, large replacements, moves that got stuck: `living-system.md`.
+
+---
+
+## File: `references/design-and-code.md`
+
+# Design and code: one system in two forms
+
+Read when both sides exist and part from each other, or before saying which one leads. Comparing files: `token_bridge.py compare` (`xnm-design-tokens`), `component_tool.py compare` (`xnm-component-spec`). Comparing pictures of a build: `xnm-design-build-parity`.
+
+## 1. Who leads is decided for each kind of fact
+"Figma is the source of truth" or "code is" are both wrong as a whole. Lead belongs where the fact is decided **and** can be checked.
+
+| Fact | Usually leads | Not when |
+|---|---|---|
+| Values of tokens | one neutral file; both sides are written from it | a single team: the side that changes them daily, with an automatic way to the other |
+| Names of parts, properties, values | the written contract (`component-contract.md` of `xnm-component-spec`) | the part already ships: code, since others build on its names |
+| Look of each state | design | rendered text, native parts: the platform |
+| Behaviour, keys, focus, timing | the contract, proved in code | |
+| Role and name for assistive technology | the contract; design writes what is not visible | |
+| What is in the product today | code that is released | |
+| What is agreed for tomorrow | design marked with its version | |
+
+One fact, one lead, one direction. **Both directions** only with a rule for the case that both changed. A lead nobody can check is a wish.
+
+## 2. The table of names
+One row for each part: name in design, name in code, lead, version on each side, properties (same word or "only here, because"), slots, status, last compared on. It holds the differences that are *intended*. Everything not in it that differs is drift. A link from a design part to its code shows people and tools the right part; **it does not check that both agree**.
+
+## 3. They differ: which side is right?
+Do not ask "design or code", ask what was decided last and why.
+
+| Seen | Likely | Do |
+|---|---|---|
+| code differs, design newer | not built yet | plan with a version; until then design shows both |
+| code differs, code newer | repaired in code: real text, accessibility, platform | look for the reason; often design has to follow |
+| both changed since the last comparison | two decisions | bring both reasons to the owner; no mean value |
+| only one value of a series differs | slip | repair |
+| the same difference in all products | the contract is not buildable, or not known | change the contract |
+| nobody knows | | decide anew by the need, and write it down |
+
+**Never repaired silently towards design:** a difference in code that serves contrast, focus, larger text, a name for screen readers, or the platform's own behaviour.
+
+**Severity by consequence,** not by distance in pixels: misleads or shuts out > other behaviour under the same name > breaks in a theme or language > visible beside its neighbour > only measurable.
+
+## 4. What one side cannot say
+| Design tools show badly | Say it as |
+|---|---|
+| behaviour over time, focus, keys | table in the contract |
+| content that grows | shortest and longest case, rule for wrapping |
+| values between two windows | least, greatest, what grows |
+| order for reading | numbers |
+| platform's own control | a stand-in, marked as such; never judged by its pixels |
+
+| Code hides | Say it as |
+|---|---|
+| why a value is so | description of the token |
+| which combinations are meant | list of those allowed |
+| which old forms still work | status |
+
+Do not force likeness where the tool cannot do it: a library in Figma with 300 variants, so that it "has everything the code has", is worse for its users.
+
+## 5. Keep it from happening again
+In rising cost; stop at the first that is enough:
+1. **One source, written out** to both sides: values cannot part.
+2. **Names compared by a script** before a release: only missing, extra, renamed.
+3. **Pictures compared** for the parts in all states and themes, with the approved ones.
+4. **"Done" includes both:** a change is finished when design, code, words and table of names agree, or the open side has a day.
+5. **A look at the products** now and then: parts can agree and still be used wrongly.
+
+A gate stops only for what is certain (name gone, role missing, contrast under the limit). What needs eyes is shown, not stopped, or people learn to switch the gate off.
+
+**Tracing back:** from a released part one can reach its contract, its design with version and the decision behind it; from a decision one can reach where it is built. More links than somebody keeps up are worse than few.
+
+## 6. Tools that build from the system
+Assistants and generators take what is written, not what everybody knows. For them the gaps count double: names that agree, "when not to use" in words, a list of allowed values, examples of whole compositions, deprecated parts marked as such. Check what comes out like the work of a new colleague: parts invented, raw values, right part for the wrong purpose.
+
+## Good when
+For any fact somebody can say who leads · intended differences are written down, others are found before users find them · two people sort the same difference into the same row of part 3 · nobody edits a written-out file by hand.
+
+**Example (invented).** The field has a grey border in design, a darker one in code. History: darkened in June, because the design had 1.9 : 1 against white. So: design follows, the role gets the darker value in the source, both are written anew, the table shows "compared", and the check of pairs gets this pair, so that it cannot come back.
+
+Sources, read on 31 December 2026: what the link between part and code does: [Figma, Code Connect](https://developers.figma.com/docs/code-connect). Ready only when design, code, documentation and kit are complete: [Carbon, component checklist](https://carbondesignsystem.com/contributing/component-checklist). What design files leave out: [GitHub](https://github.blog/engineering/user-experience/design-system-annotations-part-1-how-accessibility-gets-left-out-of-components/). Leads, reading of differences and order of means: our judgement.
+
+---
+
+## File: `references/living-system.md`
+
+# Changing a system that is running
+
+Read for versions, compatibility, two majors at once, large replacements, teams that do not move, two systems becoming one, debt from moving, retiring. One single change, its reach and the way over: `change-and-migration.md`; read that first.
+
+## 1. What a version promises
+| Has its own number | Promise |
+|---|---|
+| tokens, icons | names stay; same purpose for the same name |
+| parts in code | the public list of `component-contract.md` (`xnm-component-spec`) |
+| design library | names, properties, what stays of changes by hand; **states which code version it shows**; an update can be put off, but new inserts come from the published version (below) |
+| patterns, documentation | date and status |
+
+**One number for all parts, or one each?** One for all: tested together, easy to say, one break concerns everybody. One each only with many unlike products that move at their own speed: then name sets that were tried together, and expect two versions of one part in one page. Tokens and icons can go alone.
+
+**Is it breaking?** Ask what a careful user of the public contract would have to do, or would see fail.
+
+| Change | Breaks when |
+|---|---|
+| background of a part | text or picture of others lies on it, or it lies on theirs |
+| text colour | it stands on a background the system does not own |
+| type, weight, letter spacing | labels wrap or are cut in tight places |
+| outer size, distance, display | neighbours move. Inside a closed part: no |
+| default, keys, focus, event | nearly always |
+| role, accessible name | tests and reading aloud rely on it; still do it when it was wrong |
+| meaning of a sign | always, for people |
+
+**A repair that breaks.** A fault in accessibility, security or meaning is not kept for the sake of compatibility. Repair it, in the smallest visible form, say it loudly, also for the version still supported; where a team has worked round the fault, tell them what to take out. A number does not replace that message.
+
+**Which number for it?** The old behaviour contradicted the written contract: a patch, with the message on top. The contract itself changes: a major; where the harm cannot wait, the supported version gets it too, listed as an exception to the promise.
+
+**Two majors in the design tool.** A designer may put off an update of a library, but what is newly inserted comes from the version that is published now. Teams on the old major then draw parts they cannot build. So, while two majors are supported: two published libraries, each with its major in the name. Copy the old one **before** the new one goes out; it gets repairs only. Each product file switches on the library its code uses. Already published over it: bring the old state back from the version history as a library of its own, and expect to swap files by hand; try it on one file first, since what survives a swap depends on equal names. It goes with the last supported day of the code.
+
+## 2. How to replace something large
+| Way | Right when | Danger |
+|---|---|---|
+| **Same name, inside renewed** | contract can stay | hidden dependence on the inside: compare pictures of all known uses |
+| **New beside old** | contract changes; many teams | both for ever: needs end and count |
+| **Feature flag, off at first; on with the next major** | teams want to try early, in parts | combinations of flags: few, each with an end |
+| **Layer that speaks the old language to the new part** | uses are many and alike | the layer becomes a product: it takes nothing new |
+| **Area by area** | users see one area as a whole | people meet both: choose areas by their way, not by the plan |
+| **All at once** | few uses, one team, or a mixture would mislead or shut out | no way back: rehearse, choose the hour |
+
+**Do not redesign and move at once.** First to the new part with the old look, then the look. Otherwise nobody can tell a fault from an intention. Exception: the old look is itself the harm.
+
+**No interruption for the products:** old works until the last supported day · the first use of the new one costs a team less than an hour to try · nobody moves during their own peak or launch · way back tried, not only planned · faults of the new go before wishes for it.
+
+## 3. How long does the old one live?
+Not by habit ("two releases") but by the slowest user who counts: how often do they release, can installed versions be reached at all, who pays for an outside partner. Short when the old one harms, long when it only costs. **Each supported version costs every repair again:** say how many there are at most (often the present and the one before), what the old one still gets (security and accessibility, no additions), and the day.
+
+Apps on devices, mails, printed or embedded things cannot be recalled: for them "removed" means "no longer made".
+
+## 4. Teams that do not move
+Whether four in ten are stuck or the last one. Many at once is seldom their fault: look first at what the new one cannot do, and at the price of the first step. Then name the cause for each: no owner any more · blocked by something else · it does what the new one cannot · not worth it to them · unknown.
+
+| Cause | Do |
+|---|---|
+| new one cannot do it | the need was missed: repair, or a valid exception |
+| no owner | whoever answers for the product decides: move, freeze, or switch off |
+| not worth it to them | true for them, dear for all: the system moves it, or pays by keeping it. Say which |
+| frozen product near its end | leave it on the old one, cut off from new versions, with a day |
+| unknown | mark in the product, count again |
+
+**Half moved is the dearest state:** two to learn, two to keep, users meet both. Do not start a new large move before the last has an end, unless the new one makes it pointless. **Stopping a move is a decision as well:** say what stays for ever and who keeps it.
+
+## 5. Two systems become one
+After a merger, or when two grew side by side.
+1. **Should they?** Same people using both, or shared teams and plans: yes. Users and plans never meet: leave them apart, share at most floors and tokens.
+2. **No winner as a whole.** For each layer choose the better *contract*: names of roles from one, table from the other. One named person decides; otherwise it is decided by who is larger.
+3. **Roles before parts.** Map both sets to shared roles and give both libraries the shared values: they look related before one part has moved. Here the look goes first, by values only and as a release of its own; the parts follow without a second change of look. The rule of part 2 stands: never both in one step. What has no partner is a gap or a purpose the other lacks.
+4. **Then parts, by task,** those people meet in both products first; by the ways in part 2.
+5. From the day of the decision new needs go into the joined system; the old ones get repairs only. Each keeps an end and a keeper until then.
+
+## 6. Three debts, kept apart
+| | Is | Interest |
+|---|---|---|
+| Design debt | users meet doubles, contradictions, gaps | errors, support, relearning |
+| Technical debt | inside is hard to change | each change slower |
+| Migration debt | old and new both live | every repair twice; grows with each new use of the old |
+
+**Pay first what charges interest now:** grows with each new screen, or is in the way of planned work. Debt in a place nobody touches can wait, and that is written down. **Stop the growth before clearing up:** old parts no longer offered, a warning at new use. A part cleaned while the source still runs is cleaned again next year. Repairs that ride along with planned work are cheap; a "clean-up quarter" without a goal for users is the first thing to be cut.
+
+## 7. Retiring
+Reason · replacement, or "none, and why" · no longer offered · warning with replacement and day · help for those who are left · off, in a version that says so · name never used for something else · the decision stays findable. Retire the documentation too: an old page found by search brings the old part back.
+
+## Good when
+A team can tell from the note in two minutes whether it must act · nobody was surprised by a repair · the number of old uses falls and is not refilled · every coexistence has a day · the way back was used once, if only as a rehearsal.
+
+**Example (invented).** Dialog from own code to the platform's element. Contract stays but for the event on closing. Way: same name, inside renewed, behind a feature flag; three teams try. Found: two products had placed a menu by reaching for an inner class. Not our promise, but known: both get a slot before the flag is on for all. After the next major the old inside goes. The outside partner releases twice a year: gets repairs for the old one until its second release.
+
+Sources, read on 31 December 2026: when look, type and distance break others: Nathan Curtis, [Visual breaking change](https://medium.com/p/1e9109fac9c4). One number or many: [Brad Frost](https://bradfrost.com/blog/post/design-system-versioning-single-library-or-individual-components/). Flags off at first, on with the next major: [Carbon](https://carbondesignsystem.com/components/overview/feature-flags/). Staying on the last version when an old platform is needed, list of what to do: [GOV.UK Frontend 5](https://frontend.design-system.service.gov.uk/v5/changes-to-govuk-frontend-v5). [Semantic Versioning](https://semver.org/). Choice of the way, the two libraries, joining two systems, order of debts: our judgement.
+
+---
+
+## File: `references/rights-and-exceptions.md`
+
+# Who decides, and what happens when people disagree
+
+Read for decision rights, contributions of different size, contradicting needs, exceptions, escalation. The model and the process for contributions stand in the skill; weighing the matter itself: `trade-offs.md`.
+
+## 1. Which model
+Choose by three facts, not by fashion: **how much a difference harms** (rights, safety, brand under contract → more central), **where the knowledge is** (special users, many domains → more shared), **who has time that somebody pays for**. Contributions "beside the job" are no model.
+
+| Model | Fails by | Early sign | Then |
+|---|---|---|---|
+| Central | queue, far from the products | teams build round it; requests older than two releases | give single areas to teams, with the right to decide |
+| Federated | nobody is free, parts drift | reviews wait, three styles inside the core | named keepers with paid time; one person with the last word |
+| Hybrid | unclear who decides what | the same question twice, two answers | the table below |
+
+Structure follows the organisation: a system shared by teams that never talk will show their borders. Change the model when the sign lasts, not after one quarrel.
+
+## 2. Rights by kind of change
+One name for each cell; a group is heard, a person decides.
+
+| Change | Decides | Must be heard | May stop it |
+|---|---|---|---|
+| repair, contract kept | keeper of the part | | |
+| addition, default as before | keeper of the part | design, code, accessibility | whoever answers for accessibility |
+| new part or role | keeper of the system | teams who need it, teams who will get it | whoever answers for accessibility or has to keep it |
+| breaking | keeper of the system, with a plan for moving | all who use it, as far as known | a team that is harmed and has no way over: until there is one |
+| meaning of a sign, core pattern | keeper of the system with product leads | support, research | |
+| brand | owner of the brand | keeper of the system | whoever answers for accessibility |
+| departing locally from a "must" that is no floor | keeper of the rule | the team | whoever answers for accessibility |
+| departing locally from a "should" | **the team**, in writing | | |
+
+**A stop carries its reason and the condition under which it ends.** Whoever decides is the one who answers for what follows; a right without the duty to keep it going is only a veto.
+
+Decide as low as the effect reaches: hits one product → there; several → the system; can hardly be undone → higher and slower. Easy to undo → decide today, look again.
+
+## 3. As much process as weight
+| Contribution | Way | Not needed |
+|---|---|---|
+| repair, text, missing state | change, one look, out with the next release | proposal, meeting |
+| small addition | short need, talk before building, look at design, code, accessibility | full research |
+| large addition, new part | need agreed first, then concept, then build; keeper named; starts `experimental` | |
+| a finished part, unasked | welcome as evidence of the need; **not** as something that must be taken | |
+
+Talk before anybody builds: a no after three weeks of work costs the next contribution. Say who finishes: the giver, the system, or both. Often the need is the contribution and the core builds it; count that as one.
+
+## 4. Two products want opposite things
+1. Say each as **who, task, condition, what goes wrong**, without a solution.
+2. Look for the condition that differs. Found: a property, a variation, or two parts, each with "when". Only the default is in dispute: `new-or-not.md` of `xnm-component-spec`, part 4.
+3. Not found: one is taste, habit or an old promise. Evidence decides: tasks done, errors, reach. No evidence: the way that is easier to leave.
+4. The one who does not get it hears what they do now, and what would open the question again.
+5. Write it down (`xnm-design-decision-record`).
+
+The largest product is not right by size: its case is often the best known and least typical. Nor is the mean of both wishes a solution; it fits nobody.
+
+## 5. An exception asked for
+| Ask | Leads to |
+|---|---|
+| Does the system fail this user, or this plan? | user: likely valid. Plan: for a time |
+| What is lost by keeping the rule, what by breaking it, for whom? | the weighing in `trade-offs.md` |
+| Could the next team say the same? | then it is a change of the system, not an exception |
+| Can it be taken back, by whom, when? | day, name, sign |
+
+**Asked to go below a floor** (`trade-offs.md`, part 2): the system does not grant it, whatever the date. Measure first: text needs 4.5 : 1, large text, controls and icons that carry meaning 3 : 1 (WCAG 2.2, level AA). Then say what *can* ship by then: a brand colour that is too pale stays on the logo, decoration and large areas, and a darker relative carries text, controls and icons with a meaning; a part that is not accessible waits, or the older one stays. If somebody ships it anyway, that is a **known defect** accepted by the person who answers for law and risk, by name, with a day for the repair. It is not an exception and never stands in that register.
+
+Answer in days, not weeks: whoever waits builds anyway. A register with what, where, why, until when; look through it on a set day. **Expired and still there** is a decision nobody took: renew with a reason, repair, or make it the rule.
+
+Kinds of exception, and what is not open to one: `one-or-several.md` of `xnm-pattern-library`. 
+
+## 6. Disagreement goes up, once
+Keeper of the part → keeper of the system → **one named person above both**, with a time at each step. What goes up: the question in one sentence, both options at their best, what is agreed, what each costs, what happens if nothing is decided. The one above chooses between them or says what is missing; no third design from above. After that both carry it. Risks to people do not wait for the order of steps.
+
+## Good when
+Any team can say who decides on its wish and by when · refusals have a way on · small repairs are out in days · "must" is rarely departed from and "should" often enough to learn from · the keeper can be away for a month.
+
+**Too stiff:** requests fall, own parts rise, exceptions asked for after release. **Too loose:** every wish is taken, properties grow, nobody can say what the system would refuse. Both look like peace.
+
+Sources, read on 31 December 2026: steps with product teams, one-offs that stay with the product: [Brad Frost](https://bradfrost.com/blog/post/a-design-system-governance-process/). Concerns with and without evidence, disagreement in levels: [GOV.UK, accessibility strategy](https://design-system.service.gov.uk/community/accessibility-strategy). Tiers instead of single permissions: [A List Apart](https://alistapart.com/article/design-dialects-breaking-the-rules-not-the-system/). Table of rights, signs and questions: our judgement.
+
+---
+
+## File: `references/trade-offs.md`
+
+# When good aims contradict each other
+
+Read when two sound arguments stand against each other: consistent or usable here, flexible or maintainable, beautiful or fast, brand or contrast, one part for all or two. Rights and who decides: `rights-and-exceptions.md`. A choice between finished designs of a screen: `xnm-review-orchestrator`.
+
+## 1. First: is there a conflict?
+Many end here. Ask:
+- **Are both talking about the same people, task and condition?** If not: two cases, two answers.
+- **Is one a limit and one a wish?** A limit is kept; the search goes on within it.
+- **Is it the rule that disturbs, or its only form so far?** The purpose may be kept in another form.
+- **Is "consistency" the word for "we have always done it so"?** Ask what a user would do wrong if it differed.
+
+## 2. What is not weighed
+These are floors. No gain elsewhere pays for going below:
+1. safety, law, rights, honest information;
+2. accessibility: people can perceive, operate and understand it, by the level that was agreed;
+3. no loss of data or money without warning; a way back or a clear last step.
+
+Two floors against each other (a time limit for security against people who need longer): never "one wins", but another design, with those who answer for both. Asked to go below one by a date: `rights-and-exceptions.md`, part 5.
+
+Above the floors **there is no fixed order.** It depends on what the thing is for.
+
+## 3. Weigh
+For each option, one line each:
+
+| | Ask |
+|---|---|
+| Who gains, who pays | users of the product, of others, teams, keepers; **the one who pays is seldom in the room** |
+| How often, how bad | a small nuisance daily for many can weigh more than a large one that is rare; an irreversible one is looked at by itself |
+| How far | this screen, product, all; new users or those with a habit |
+| How long | cost of building once, of keeping always; what every later change has to respect |
+| **Way back** | can we undo it, until when, what has been built on it by then |
+| How sure | seen, measured, assumed |
+
+**Easy to undo and small:** try it, with a day to look. **Hard to undo and unsure:** first buy knowledge or a way back (behind a feature flag, one product, `experimental`). **Hard to undo and sure:** decide, slowly, once. No total of points: say what turned it.
+
+## 4. The usual pairs
+| Pair | Leans to the first when | Leans to the second when | Often both |
+|---|---|---|---|
+| **Consistency ↔ usability here** | people move between the places; the sign carries meaning; errors are costly | the task differs in kind (watching many, one in a hurry); evidence shows the usual part fails | same meaning, words and behaviour; other density or arrangement |
+| **Consistency ↔ character** | working screens, controls, states | arrival, telling, brand; content is the subject | controls from the system, stage free |
+| **Accessibility ↔ look** | always, up to the floor; beyond it by who uses it | the finding is about taste, not a barrier | nearly always: another relative of the colour, another means |
+| **Flexible ↔ easy to keep** | uses are truly unlike and hard to foresee | many teams, strict limits, few keepers | common by properties, uncommon by parts beneath |
+| **One part for all ↔ fitting each** | they change for the same reasons | a property for each user | shared abilities, separate parts |
+| **Fast now ↔ sound later** | learning, can be taken back, few build on it | others will build on it; data, names, meaning | small and sound, not wide and provisional |
+| **Beautiful ↔ quick to load and respond** | the picture is the content and the place in the page is held | the task waits; weak devices, poor connection | cheaper form first, richer when there; without a jump |
+| **Stable ↔ better** | many have a habit; the gain is small or unproved | the fault shuts out, misleads, or grows with each screen | new beside old, for a stated time |
+| **Dense ↔ calm** | comparing, all day, experts | rare, first time, a single decision | density as a choice |
+
+## 5. Keep the rule, allow an exception, or change the system?
+| | Keep | Exception | Change |
+|---|---|---|---|
+| The need is met by a rightly used system | ✓ | | |
+| Rule fits in general, this case lies outside its reason | | ✓, recorded | |
+| Deadline or old technology, **no floor touched** | | ✓, with a day | |
+| Third case with the same reason; or one case that shows the reason itself to be wrong | | | ✓ |
+| The rule harms people | | at once, here | ✓, everywhere |
+| Nobody knows the reason of the rule any more | keep, until it is found or asked for | | then change or strike |
+
+**Do not strike a rule because nobody has needed it lately:** those for rare, serious cases are quiet by nature.
+
+**Two rules contradict each other:** the narrower one, made for this case, goes before the general one; a floor before both; the reason before the wording. Then repair the text, or the next team meets it too.
+
+## 6. Stiff and loose
+| Too stiff | Too loose |
+|---|---|
+| the right result needs a permission | the wrong result needs none |
+| screens fit the system, not the task | screens fit the task, and no two fit each other |
+| **Loosen** at the level that hurts: a "must" becomes a "should", an inside becomes a slot | **Tighten** where difference harms people, not where it is only visible |
+
+Move one thing at a time, or nobody learns what helped.
+
+## The decision, written
+What is asked · for whom, when · floors kept · options at their best, with "leave it" · what turned it, and how sure · **what is given up and who bears it** · how far, how to undo · what would open it again · who decided.
+
+## Good when
+The other side recognises its argument in your text · the loss is named · another person with the same facts would reach it, or see at which point they differ · nothing is called a principle that is a preference.
+
+**Example (invented).** A control room wants rows of 24 with small buttons; the system says 32 and targets of 24 by 24. *Conflict?* Different condition: eight hours, mouse, 60 rows compared. *Floor:* the target. *Options:* (a) keep 32: 40 rows, scrolling breaks the comparison, seen in four sessions; (b) exception with 18-high buttons: under *the floor this team agreed*, out (WCAG itself would allow them with enough space around; eight hours of mouse work make misses costly); (c) a density mode "compact" with rows of 28 and targets of 24, **and** a property of the table that shows actions on the row in use, also by keyboard and menu. *Turned it:* watching came first, and a second product has the same task. *Given up:* one more density and one more property to try; actions are found less easily by newcomers. *Undo:* both start in one part, the table. *Opened again if:* touch screens arrive.
+
+Sources: the floors rest on law and standards that hold for the product; targets of 24 by 24 CSS px: [WCAG 2.2, 2.5.8, level AA](https://www.w3.org/TR/WCAG22/), with its exceptions. Departing where it helps people succeed, and learning from it: [A List Apart](https://alistapart.com/article/design-dialects-breaking-the-rules-not-the-system/), read on 31 December 2026. Pairs, questions and the table keep, exception, change: our judgement, to be argued with.
 
 ---
 

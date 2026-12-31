@@ -400,6 +400,117 @@
       for (const e of kids) { const b = build(e), l = run[run.length - 1]; if (!b) { take(); continue; } if (l && (kin(l.e) !== kin(e) || Math.abs(l.w - b.w) > 4 || Math.abs(l.pic - b.pic) > 4)) take(); run.push({ e, ...b }); } take(); }
     return out; };
 
+  // ---- type, colour and room: what a craftsman would measure. Limits come in as arguments; they stand in checks.json.
+  const lab = c => { const f = v => { v /= 255; return v <= 0.04045 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; }, [r, g, b] = c.map(f);
+    const l = Math.cbrt(0.4122214708 * r + 0.5363325363 * g + 0.0514459 * b), m = Math.cbrt(0.2119034982 * r + 0.6806995451 * g + 0.1073969566 * b), s = Math.cbrt(0.0883024619 * r + 0.2817188376 * g + 0.6299787005 * b);
+    return [0.2104542553 * l + 0.793617785 * m - 0.0040720468 * s, 1.9779984951 * l - 2.428592205 * m + 0.4505937099 * s, 0.0259040371 * l + 0.7827717662 * m - 0.8086757660 * s]; };      // OKLab, B. Ottosson 2020
+  const lch = c => { const [L, a, b] = lab(c.slice(0, 3)); return { L, C: Math.hypot(a, b), h: (Math.atan2(b, a) * 180 / Math.PI + 360) % 360 }; };
+  const apart = (a, b) => Math.hypot(...lab(a).map((v, i) => v - lab(b)[i]));
+  const wideScript = t => (t.match(/[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]/g) || []).length > t.length * 0.3;
+  const capitals = t => t === t.toUpperCase() && t !== t.toLowerCase();
+  const spaced = s => (parseFloat(s.letterSpacing) || 0) / parseFloat(s.fontSize);
+  const leading = s => (parseFloat(s.lineHeight) || parseFloat(s.fontSize) * 1.2) / parseFloat(s.fontSize);
+  const inkOf = e => behind(e).colour ? over(rgba(style(e).color), behind(e).colour) : rgba(style(e).color);
+  /* Blocks that hold text themselves and no other block: a paragraph with its links and bold words is one. */
+  const blocks = () => blocks.kept || (blocks.kept = all('body *').filter(e => own_text(e) && seen(e) && inPlay(e) && !/^inline|contents/.test(style(e).display) && !e.closest('svg,pre,code,kbd,samp,textarea,select,[aria-hidden=true]') && ![...e.children].some(c => !/^inline|none|contents/.test(style(c).display) && text(c))));
+  const isTitle = e => e.matches('h1,h2,h3,h4,h5,h6,[role=heading]');
+  /* How many letters stand in the widest line. */
+  const measureOf = e => { const l = lines(e), t = text(e), sum = l.reduce((n, r) => n + r.w, 0); return { n: l.length, letters: sum ? Math.round(Math.max(...l.map(r => r.w)) / (sum / t.length)) : 0, t }; };
+
+  /* What there is to look at, so that a check without a subject is not called passed. */
+  M.subjects = () => ({ text: blocks().length > 0, heads: all('h1,h2,h3,h4,h5,h6').some(seen), fields: all('input[placeholder],textarea[placeholder]').some(shown), links: all('p a[href],li a[href],dd a[href],td a[href]').some(seen), buttons: all('button,a[href],[role=button],input[type=submit]').some(shown), boxes: all('body *').some(e => seen(e)) });
+
+  M.longLines = ([latin, wide]) => blocks().filter(e => !isTitle(e) && !e.matches('td,th')).map(e => { const m = measureOf(e), most = wideScript(m.t) ? wide : latin; return m.n > 1 && m.letters > most ? fact(e, { letters: m.letters, n: m.n, most }) : null; }).filter(Boolean);
+
+  /* Two sizes of one family so near that the step cannot be seen. */
+  M.steps = least => { const by = new Map(); for (const e of blocks()) { const s = style(e), f = s.fontFamily.split(',')[0], n = Math.round(parseFloat(s.fontSize) * 10) / 10; if (!by.has(f)) by.set(f, new Map()); const m = by.get(f); if (!m.has(n)) m.set(n, []); m.get(n).push(e); }
+    const out = []; for (const m of by.values()) { const v = [...m.keys()].sort((a, b) => a - b); for (let i = 1; i < v.length; i++) if (v[i] / v[i - 1] < least) out.push(fact(m.get(v[i])[0], { small: v[i - 1], large: v[i], a: m.get(v[i - 1]).length, b: m.get(v[i]).length })); } return out; };
+
+  /* Headings that are smaller than one of a lower rank, or look like the text they stand over. */
+  M.ranks = () => { const h = all('h1,h2,h3,h4,h5,h6').filter(e => seen(e) && inPlay(e) && text(e)).map(e => ({ e, n: +e.tagName[1], size: parseFloat(style(e).fontSize) })), out = [];
+    const group = e => e.closest('article,aside,nav,footer,section,dialog') || document.body;
+    for (const x of h) { const low = h.find(y => y.n > x.n && y.size > x.size + 0.5 && (group(x.e) === group(y.e) || group(x.e).contains(y.e))); if (low) out.push(fact(x.e, { kind: 'order', n: x.n, size: x.size, other: low.n, bigger: low.size }));
+      else { const p = x.e.nextElementSibling; if (p && p.matches('p,ul,ol') && seen(p)) { const a = style(x.e), t = p.matches('p') ? p : p.querySelector('li') || p, b = style(t); if (parseFloat(a.fontSize) <= parseFloat(b.fontSize) && +a.fontWeight <= +b.fontWeight && a.color === b.color && a.fontFamily === b.fontFamily && a.textTransform === b.textTransform && a.fontStyle === b.fontStyle) out.push(fact(x.e, { kind: 'plain', n: x.n, size: x.size })); } } }
+    return out; };
+
+  M.shouting = most => blocks().filter(e => { const t = text(e); return t.length > most && t.split(' ').length > 5 && capitals(t); }).map(e => fact(e, { n: text(e).length, text: text(e).slice(0, 60) }));
+
+  M.spacing = ([loose, tight, title]) => blocks().map(e => { const s = style(e), t = text(e), v = spaced(s), size = parseFloat(s.fontSize), f = why => fact(e, { em: Math.round(v * 1000) / 1000, why, text: t.slice(0, 60) }); if (!v) return null;
+    if (/[\u0600-\u06ff\u0750-\u077f]/.test(t)) return f('joined'); if (capitals(t) && v > 0) return null; if (size >= 24) return v < -title - 0.0005 ? f('title') : null;
+    return t.length < 40 ? null : v > loose + 0.0005 ? f('loose') : v < -tight - 0.0005 ? f('tight') : null; }).filter(Boolean);
+
+  M.justified = few => blocks().filter(e => style(e).textAlign === 'justify' && style(e).hyphens !== 'auto' && !wideScript(text(e))).map(e => { const m = measureOf(e); return m.n > 2 && m.letters < few ? fact(e, { letters: m.letters }) : null; }).filter(Boolean);
+
+  /* Titles of several lines. Stacked marks (Ẩ, Ễ) need more room than plain letters. */
+  M.titles = ([low, marks, high]) => blocks().filter(e => parseFloat(style(e).fontSize) >= 28 && lines(e).length > 1).map(e => { const v = leading(style(e)), least = /[ẤẦẨẪẬẮẰẲẴẶẾỀỂỄỆỐỒỔỖỘ]/.test(text(e)) ? marks : low; return v < least - 0.005 || v > high + 0.005 ? fact(e, { rel: Math.round(v * 100) / 100, least, high }) : null; }).filter(Boolean);
+
+  M.centred = most => blocks().filter(e => /center/.test(style(e).textAlign) && !isTitle(e) && !e.matches('td,th,button,a')).map(e => { const n = lines(e).length; return n > most ? fact(e, { n }) : null; }).filter(Boolean);
+
+  M.fieldText = least => all('input:not([type=hidden]):not([type=checkbox]):not([type=radio]):not([type=range]):not([type=color]):not([type=file]):not([type=submit]):not([type=button]):not([type=reset]):not([type=image]),select,textarea').filter(e => shown(e) && !readerOnly(e) && !disabled(e) && parseFloat(style(e).fontSize) < least - 0.05).map(e => fact(e, { size: Math.round(parseFloat(style(e).fontSize) * 10) / 10 }));
+
+  /* A link inside a sentence that only its colour tells apart. */
+  M.quietLinks = least => all('p a[href],li a[href],dd a[href],td a[href]').filter(e => seen(e) && inPlay(e) && text(e)).map(e => { const p = e.closest('p,li,dd,td'), rest = [...p.childNodes].filter(n => n.nodeType === 3).map(n => n.data).join('').trim(); if (rest.length < 20 || style(e).display !== 'inline') return null;
+    const s = style(e), q = style(e.parentElement), bare = x => x.textDecorationLine === 'none' || clear(x.textDecorationColor);
+    if (![e, ...e.querySelectorAll('*')].every(x => bare(style(x))) || parseFloat(s.borderBottomWidth) > 0 || s.backgroundImage !== 'none' || !clear(s.backgroundColor) || s.fontWeight !== q.fontWeight || s.fontStyle !== q.fontStyle || e.querySelector('svg,img') || ['::before', '::after'].some(k => !/^(none|normal)$/.test(getComputedStyle(e, k).content))) return null;
+    const back = behind(e); if (back.why) return null; const a = over(rgba(s.color), back.colour), b = over(rgba(q.color), back.colour), r = Math.floor(ratio(a, b) * 100) / 100; return r < least ? fact(e, { ratio: r, ink: hex(a), beside: hex(b) }) : null; }).filter(Boolean);
+
+  M.hints = least => all('input[placeholder],textarea[placeholder]').filter(e => shown(e) && !readerOnly(e) && !disabled(e) && inPlay(e) && !e.value && e.placeholder.trim()).map(e => { const s = getComputedStyle(e, '::placeholder'), back = behind(e), f = fact(e, { hint: e.placeholder.slice(0, 60) }); if (back.why) return Object.assign(f, { why: back.why });
+    const c = rgba(s.color); if (c[3] * +s.opacity < 0.05) return null;      // kept invisible while a floating label stands there
+    const ink = over([c[0], c[1], c[2], c[3] * +s.opacity], back.colour); f.ratio = Math.floor(ratio(ink, back.colour) * 100) / 100; f.ink = hex(ink); f.back = hex(back.colour); return f.ratio < least ? f : null; }).filter(Boolean);
+
+  // ---- colours in use, by the job they do
+  const used = () => { if (used.kept) return used.kept; const out = []; const put = (e, job, c) => { const v = rgba(c); if (v[3] > 0.02) out.push({ e, job, v, hex: hex(v) }); };
+    for (const e of textParts()) put(e, 'text', style(e).color);
+    for (const e of all('body,body *')) { if (e.closest('svg') || e !== document.body && !seen(e)) continue; const s = style(e); put(e, 'ground', s.backgroundColor); for (const k of sides) if (line(s, k) > 0) { put(e, 'line', s['border' + k + 'Color']); break; } }
+    return used.kept = out; };
+  const same = (a, b) => a.every((v, i) => i > 2 || Math.abs(v - b[i]) <= 2);
+
+  M.offPalette = list => { const known = list.map(rgba), m = new Map(); for (const u of used()) if (!known.some(k => same(k, u.v))) { const key = u.job + u.hex; if (!m.has(key)) { const near = known.map((k, i) => [apart(k, u.v), list[i]]).sort((a, b) => a[0] - b[0])[0]; m.set(key, { first: u, near: near[1], n: 0 }); } if (m.has(u.job + u.hex)) m.get(u.job + u.hex).n++; }
+    return [...m.values()].map(x => fact(x.first.e, { ink: x.first.hex, job: x.first.job, near: x.near, n: x.n })); };
+  M.offType = ({ sizes, fonts }) => { const m = new Map(), put = (e, what, v) => m.has(what + v) || m.set(what + v, fact(e, { what, value: v })); const names = (fonts || []).map(f => f.toLowerCase());
+    for (const e of textParts()) { const s = style(e), n = parseFloat(s.fontSize), f = s.fontFamily.split(',')[0].replace(/["']/g, '').trim(); if (sizes && !sizes.some(x => Math.abs(x - n) < 0.3)) put(e, 'size', Math.round(n * 10) / 10 + ' pixels'); if (fonts && !names.includes(f.toLowerCase())) put(e, 'font', f); } return [...m.values()]; };
+  M.offScale = ({ spacing, corners }) => { const m = new Map(), put = (e, what, v) => { const k = what + v; if (!m.has(k)) m.set(k, fact(e, { what, value: v, n: 0 })); m.get(k).n++; };
+    for (const e of all('body *')) { if (e.closest('svg') || !seen(e)) continue; const s = style(e), b = box(e);
+      if (spacing) for (const [k, what] of [['paddingTop', 'inner space'], ['paddingRight', 'inner space'], ['paddingBottom', 'inner space'], ['paddingLeft', 'inner space'], ['marginTop', 'outer space'], ['marginBottom', 'outer space'], ['rowGap', 'gap'], ['columnGap', 'gap']]) { const v = Math.round(parseFloat(s[k]) * 10) / 10; if (v > 1 && !(/inline/.test(s.display) && /margin(T|B)|padding(T|B)/.test(k)) && !spacing.some(x => Math.abs(x - v) < 0.6)) put(e, what, v); }
+      const r = parseFloat(s.borderTopLeftRadius); if (corners && r && !/%/.test(s.borderTopLeftRadius) && r < Math.min(b.w, b.h) / 2 - 0.5 && !corners.some(x => Math.abs(x - r) < 0.6)) put(e, 'corner', Math.round(r * 10) / 10); }
+    return [...m.values()]; };
+
+  /* Two colours with the same job that nobody can tell apart. */
+  M.twins = most => { const out = []; for (const job of ['text', 'ground', 'line']) { const m = new Map(); for (const u of used()) if (u.job === job && u.v[3] > 0.99) { if (!m.has(u.hex)) m.set(u.hex, { u, n: 0 }); m.get(u.hex).n++; } const v = [...m.values()].sort((a, b) => b.n - a.n);
+      for (let i = 0; i < v.length; i++) for (let j = i + 1; j < v.length; j++) { const d = apart(v[i].u.v, v[j].u.v); if (d < most) out.push(fact(v[j].u.e, { job, a: v[i].u.hex, na: v[i].n, b: v[j].u.hex, nb: v[j].n })); } } return out; };
+  /* Families of strong hues. Messages and pictures are not counted. */
+  M.hues = () => { const v = used().filter(u => u.v[3] > 0.5 && !u.e.closest('[role=alert],[role=status],[role=img],figure,[data-status]')).map(u => ({ u, c: lch(u.v) })).filter(x => x.c.C > 0.09).sort((a, b) => a.c.h - b.c.h); if (!v.length) return { n: 0 }; const f = [[v[0]]];
+    for (const x of v.slice(1)) { const g = f[f.length - 1]; x.c.h - g[g.length - 1].c.h > 20 ? f.push([x]) : g.push(x); } if (f.length > 1 && v[0].c.h + 360 - v[v.length - 1].c.h <= 20) f[0].push(...f.pop());
+    return { n: f.length, first: f.map(g => g[0].u.hex), item: fact(f[f.length - 1][0].u.e) }; };
+  M.greyOnColour = () => textParts().filter(inPlay).map(e => { const back = behind(e); if (back.why || disabled(e)) return null; const i = lch(inkOf(e)), g = lch(back.colour); return i.C < 0.022 && i.L > 0.4 && i.L < 0.86 && g.C > 0.06 ? fact(e, { ink: hex(inkOf(e)), back: hex(back.colour) }) : null; }).filter(Boolean);
+
+  // ---- more patterns that make products look alike
+  const stops = s => (s.match(/(rgba?|color|oklch|oklab|lab|lch|hsla?)\([^()]*\)/g) || []).map(rgba).filter(c => c[3] > 0.3);
+  M.violet = () => all('body,body *').filter(e => (e === document.body || seen(e)) && !e.closest('svg') && /gradient/.test(style(e).backgroundImage) && !/text/.test(style(e).webkitBackgroundClip || '') && box(e).w * box(e).h >= 1500).map(e => { const c = stops(style(e).backgroundImage), h = c.map(lch).filter(x => x.C > 0.1); if (h.length < 2 || !h.every(x => x.h > 250 && x.h < 345) || Math.max(...h.map(x => x.h)) < 280 || Math.max(...h.map(x => x.h)) - Math.min(...h.map(x => x.h)) < 12) return null; return fact(e, { from: hex(c[0]), to: hex(c[c.length - 1]) }); }).filter(Boolean);
+  M.glow = () => all('body *').filter(e => seen(e) && style(e).boxShadow !== 'none').map(e => { for (const x of style(e).boxShadow.split(/,(?![^(]*\))/)) { const ink = (/\w+\([^)]*\)/.exec(x) || [''])[0], [dx, dy, blur] = (x.replace(/\w+\([^)]*\)/g, '').match(/-?[\d.]+px/g) || []).map(parseFloat); if (/inset/.test(x) || !ink || !(blur >= 12) || Math.max(Math.abs(dx), Math.abs(dy)) > blur / 4) continue; const c = rgba(ink); if (c[3] >= 0.2 && lch(c).C > 0.08) return fact(e, { ink: hex(c), blur }); } return null; }).filter(Boolean);
+  /* A small label in capitals or wide letters above one heading after the other. */
+  M.kickers = () => { const hit = all('h1,h2,h3').filter(seen).map(h => { const p = h.previousElementSibling; if (!p || !seen(p) || p.matches('nav,ol,ul,time,a,button') || p.querySelector('a,button,time')) return null; const s = style(p.children.length === 1 && !own_text(p) ? p.children[0] : p), t = text(p), a = box(p), b = box(h); return t && t.length <= 32 && lines(p).length === 1 && a.y + a.h <= b.y + 2 && b.y - a.y - a.h < 32 && parseFloat(s.fontSize) <= Math.min(15, parseFloat(style(h).fontSize) * 0.75) && (capitals(t) || spaced(s) >= 0.04) ? p : null; }).filter(Boolean);
+    return hit.length > 2 ? [fact(hit[0], { n: hit.length, first: hit.slice(0, 3).map(text) })] : []; };
+
+  // ---- room
+  /* Text that nearly touches the side of the box it stands in. */
+  M.cramped = least => { const out = []; for (const e of blocks()) { if (e.closest('table,[role=grid],[role=table]')) continue; const l = lines(e); if (!l.length) continue; const size = parseFloat(style(e).fontSize); let at = null, side = [0, 0];
+      for (const p of [e, ...parents(e)]) { if (p === document.body) break; const s = style(p); if (scrolls(p, 'X')) break; const own = k => line(s, k) > 0; let ground = false; if (!clear(s.backgroundColor)) { const o = behind(p, false), i = behind(p); ground = !o.why && !i.why && hex(o.colour) !== hex(i.colour); }
+        if (ground || own('Left') && own('Right')) { at = p; side = ['Left', 'Right'].map(k => line(s, k)); break; } }
+      if (!at || box(at).w < 48 || /inline$/.test(style(at).display)) continue; const b = box(at), x = Math.min(...l.map(r => r.x)) - b.x - side[0], y = b.x + b.w - side[1] - Math.max(...l.map(r => r.x + r.w)), rtl = style(e).direction === 'rtl', room = lines(e).length > 1 || /center/.test(style(e).textAlign) ? Math.min(x, y) : rtl ? y : x;
+      if (room >= -1 && room < size * least - 0.5) out.push(fact(e, { room: Math.round(Math.max(room, 0) * 10) / 10, size, by: where(at) })); } return out; };
+  M.windowEdge = ([small, large]) => { const w = document.documentElement.clientWidth, least = w <= 480 ? small : large; return blocks().filter(e => text(e).length >= 20 && ![...parents(e)].some(p => scrolls(p, 'X') || p.matches('table'))).map(e => { const l = lines(e); if (l.length < 2 && !isTitle(e)) return null; const x = Math.min(Math.min(...l.map(r => r.x)), /center/.test(style(e).textAlign) || l.length > 1 ? w - Math.max(...l.map(r => r.x + r.w)) : 1e9); return x >= -1 && x < least - 0.5 ? fact(e, { room: Math.max(0, Math.round(x)), least }) : null; }).filter(Boolean); };
+  /* Headings with as much room below as above, all over the page: nothing shows where a part begins. */
+  M.evenRoom = () => { const got = all('h2,h3,h4').filter(seen).map(h => { const p = h.previousElementSibling, n = h.nextElementSibling; if (!p || !n || !seen(p) || !seen(n)) return null; const a = box(p), b = box(h), c = box(n), above = b.y - a.y - a.h, below = c.y - b.y - b.h; return above >= 0 && below >= 0 && b.y >= a.y + a.h - 1 && c.y >= b.y + b.h - 1 && !p.matches('h1,h2,h3,h4') && text(p).length > 24 ? { h, above, below } : null; }).filter(Boolean);
+    const even = got.filter(x => Math.abs(x.above - x.below) <= Math.max(2, x.below * 0.15)); return got.length > 2 && even.length >= got.length * 0.8 ? [fact(even[0].h, { n: even.length, of: got.length, room: Math.round(even[0].above) })] : []; };
+  /* Two or more filled buttons of one look side by side: which one is meant? */
+  M.rivals = () => { const loud = e => { const o = behind(e, false), i = behind(e); return !clear(style(e).backgroundColor) && !o.why && !i.why && ratio(o.colour, i.colour) >= 3; }, out = []; const by = new Map();
+    for (const e of all('button,a[href],[role=button],input[type=submit]')) if (shown(e) && !readerOnly(e) && !disabled(e) && inPlay(e) && !e.closest('[role=tablist],[role=toolbar],[role=group],[role=radiogroup],[role=menu],[role=listbox],nav,li,td') && !e.matches('[aria-pressed],[aria-selected],[role=tab],[aria-expanded]') && (text(e).length > 1 || e.tagName === 'INPUT') && loud(e)) { const p = e.parentElement; if (!by.has(p)) by.set(p, []); by.get(p).push(e); }
+    for (const [p, list] of by) { const first = list.filter(e => style(e).backgroundColor === style(list[0]).backgroundColor); if (first.length > 1 && first.length < 5 && new Set(first.map(name)).size > 1) out.push(fact(p, { n: first.length, names: first.map(e => name(e).slice(0, 30)) })); } return out; };
+  /* Where the neighbours of what is pointed at stand, on the page. */
+  M.around = n => { const e = window.__hover[n], out = {}; let x = e; for (let i = 0; x && x !== document.body && i < 3; i++, x = x.parentElement) for (const s of x.parentElement ? x.parentElement.children : []) if (s !== x && shown(s) && !/absolute|fixed/.test(style(s).position) && ![s, ...parents(s)].some(p => p.getAnimations().length)) { const b = box(s); out[where(s)] = [b.x + scrollX, b.y + scrollY]; } return out; };
+  M.hovered = n => fact(window.__hover[n]);
+
   // ---- longer texts, for the stress test. The page is reloaded afterwards.
   const WIDE = { a: 'ä', e: 'ë', i: 'ï', o: 'ö', u: 'ü', A: 'Ä', E: 'Ë', I: 'Ï', O: 'Ö', U: 'Ü' };
   M.stretch = how => { const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT), nodes = [];

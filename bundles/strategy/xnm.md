@@ -384,10 +384,12 @@ Read this when two or more skills still fit after you have read their descriptio
 | "Have somebody else criticise it and correct it", "before and after" | `xnm-design-workflows` (WF-11) | `xnm-visual-design-review`, which gives an opinion and changes nothing |
 | "It looks messy or flat" | `xnm-visual-design-review`; to compose it anew `xnm-visual-hierarchy-design` | `xnm-ui-pixel-qa`, which measures defects |
 | "Make a design system out of this", "is there something for this in our system" | `xnm-concept-to-system` | `xnm-design-system-foundations`, for a programme of several teams; `xnm-design-tokens`, for the tokens only |
-| "Find our design debt", "health report", "which parts are doubles", "which variants are missing", "is this token used for the right thing", "what does each of these changes touch", "plan the move to the new one", "may we delete this" | `xnm-design-system-governance` | `xnm-design-system-lint`, one file against its system; `xnm-component-spec`, one component |
-| "One library or several", "our architecture is too complicated" | `xnm-design-system-foundations` | `xnm-design-library-structure`, the order inside the design tool |
-| "Too many variants", "a component or a variant", "document this component" | `xnm-component-spec` | `xnm-design-library-structure`, for the whole library |
-| "Is our token file sound", "do design and code have the same values", "what happens when we change this colour" | `xnm-design-tokens` | `xnm-design-build-parity`, which compares pictures of a build |
+| "Find our design debt", "health report", "which parts are doubles", "which variants are missing", "is this token used for the right thing", "what does each of these changes touch", "plan the move to the new one", "may we delete this", "teams do not use it", "who decides", "may we make an exception", "consistent or usable", "design and code have drifted apart" | `xnm-design-system-governance` | `xnm-design-system-lint`, one file against its system; `xnm-component-spec`, one component |
+| "One library or several", "our architecture is too complicated", "what may depend on what" | `xnm-design-system-foundations` | `xnm-design-library-structure`, the order inside the design tool |
+| "Too many variants", "a component or a variant", "document this component", "do we need a new component", "properties or slots" | `xnm-component-spec` | `xnm-design-library-structure`, for the whole library |
+| "Is our token file sound", "do design and code have the same values", "what happens when we change this colour", "one role or two", "brand and dark mode clash" | `xnm-design-tokens` | `xnm-design-build-parity`, which compares pictures of a build |
+| "Three patterns for the same task, which one is the standard" | `xnm-pattern-library` | `xnm-component-spec`, one part |
+| "Same on web, iOS and Android?", "several brands" | `xnm-theming-multibrand` | `xnm-responsive-adaptive-design`, one screen in several windows |
 | "Things are out of line, text is cut" | `xnm-ui-pixel-qa` | `xnm-design-system-lint`, which checks tokens and components |
 | "UAT", "people try the build, may it go out" | `xnm-design-build-parity`, its page for UAT | `xnm-usability-test-plan`, which asks whether a design is understood; a test drive that customers book is a feature of a shop |
 | "Does the build match the design" | `xnm-design-build-parity` | `xnm-design-change-log`, which compares two designs |
@@ -700,11 +702,11 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 - `xnm-component-spec`: Specify one reusable UI component so that design and code match: purpose, anatomy, variants, properties, states, behaviour, content rules, accessibility and tokens. Not: `xnm-concept-to-system`, `xnm-spec-writer`, `xnm-pattern-library`
 - `xnm-concept-to-system`: Turn an agreed look into a working design system: decisions with reasons, tokens with themes, the few components needed, proof on real screens; or …. Not: `xnm-art-direction`, `xnm-design-system-foundations`, `xnm-design-tokens`, `xnm-component-spec`, `xnm-figma-production`
 - `xnm-design-library-structure`: Structure a design-tool component library so that designers find, use and trust it: files and pages, component naming, variants and properties, layout behaviour, variables …. Not: `xnm-figma-production`, `xnm-design-system-lint`
-- `xnm-design-system-foundations`: Start, reset or cut a design system for a team: inventory of the interface, scope, architecture, principles, first release, the case for it, and …. Not: `xnm-concept-to-system`, `xnm-design-system-governance`, `xnm-design-system-lint`
+- `xnm-design-system-foundations`: Start, reset or cut a design system for a team: inventory of the interface, scope, architecture, foundations that fit each other, principles, first release …. Not: `xnm-concept-to-system`, `xnm-design-system-governance`, `xnm-design-system-lint`
 - `xnm-design-system-governance`: Run a design system that has users and find what to improve in it: doubles, missing variants, tokens in the wrong role, chances to …. Not: `xnm-design-system-foundations`, `xnm-design-system-lint`, `xnm-design-release-notes`
 - `xnm-design-tokens`: Design a token architecture: tiers, naming, types, values, themes and modes, and how tokens flow from design to code. Not: `xnm-concept-to-system`, `xnm-design-system-lint`, `xnm-color-system`
 - `xnm-pattern-library`: Document a recurring design solution as a pattern: the problem, when it applies, the solution built from components, variations, and what not to do. Not: `xnm-component-spec`, `xnm-content-strategy`
-- `xnm-theming-multibrand`: Design how one design system serves several brands, products or modes: what is shared, what a theme may change, the theme contract, and how …. Not: `xnm-design-tokens`, `xnm-concept-to-system`
+- `xnm-theming-multibrand`: Design how one design system serves several brands, products, platforms or modes: what is shared, what a theme may change, the theme contract, and …. Not: `xnm-design-tokens`, `xnm-concept-to-system`
 
 ---
 

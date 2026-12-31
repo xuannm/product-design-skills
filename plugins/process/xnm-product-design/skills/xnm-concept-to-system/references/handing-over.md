@@ -8,7 +8,7 @@ One file, `tokens.json`, is the source. Everything else is written from it and n
 | JavaScript, frameworks | `--to js`: names that point to the CSS properties | yes, a file |
 | Tools that want plain values | `--to flat`: every mode resolved | yes, a file |
 | Figma | `--to figma`: collections, modes, variables, aliases, names for code, styles | **a plan only** |
-| iOS, Android | from the flat file with the team's own tool; px become pt or dp | no |
+| iOS, Android | from the flat file with the team's own tool; sizes become pt or dp, text sp on Android and scaling text styles on iOS | no |
 
 ## Into Figma
 With a connection that may write, and after the user named the file: create collections and modes, then primitives, then semantic with aliases, then component tokens; text and effect styles; then components with properties of the same names as in `components.json`. Read back what is there and compare counts, modes and five values. Only then say it is in Figma, with the file and the numbers.

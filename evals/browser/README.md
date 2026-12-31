@@ -26,6 +26,17 @@ Run by the author's assistant with Chromium 159. The rules were written from the
 
 The 44 pages share one arrangement and hold one fault each. Nobody has said what a person would call a pattern on the 88 pages, so what was missed there is not known.
 
+## Measured on 31 December 2026: BRC-48 to BRC-72
+Rules and pages by the same assistant, so the first line shows only that each rule does what it says.
+
+| Pages | Result |
+| --- | --- |
+| Those of `test_page_check.py` | 100 of 100 planted faults found, for all rules together; no false fault on 72 sound pages |
+| The 44 pages above, which were not written for these rules, two sizes | No fault. Hints on 4 pages: sizes 17 beside 16 and 14 beside 13.3 (4 pages, true), and, in a first run, two filled buttons with only a symbol (2 pages; since then left out) |
+| 39 pages of the free templates above, one size of a desk, without a project list | Faults: links told only by colour on 9 pages, pale hints in fields on 9. A first run named 3 pages more, where a hint is kept invisible under a floating label; corrected. Hints most often: sizes close together on 12 pages, long lines on 10, headings out of rank on 6. Of the 21 rules that could be asked there, 7 named nothing |
+
+Nobody but the assistant has judged whether these hints are useful. The limits marked as judgement in the catalogue are not calibrated on people.
+
 ## Cases
 64 cases, 24 for prototypes (PT) and 40 for visual checks (VQ), 30 of them held out. `expect` names skills of which one has to lead. `here` says what the assistant can do: drive a browser, only look at a preview, or neither. `mode` says whether a file may be changed. Written before any run; `expect` and `checks` are not changed after one.
 

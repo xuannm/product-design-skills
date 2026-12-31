@@ -5,7 +5,7 @@
 ## Use
 1. Name the system, its version and where its truth lies, in half a sentence. Two sources disagree: show both with place and date, ask which holds; a confirmed entry is not overwritten by a message.
 2. Take what the task needs: rules, parts, tokens, limits, open points. Unknown stays unknown.
-3. What the project has agreed goes before general advice, exceptions too. Raise it again only for access, safety, law or loss.
+3. What the project has agreed goes before general advice, exceptions too. Raise it again only for accessibility, safety, law or loss.
 
 ## The workbook
 `assets/Design-System-Config.xlsx`, and `.example.xlsx` with an invented system. Not reachable: `python scripts/tech_book.py template Design-System-Config.xlsx`; no Python: `templates/design-system/` of the repository, or a table with the same headings. Own workbooks, headings and languages work too.

@@ -1,6 +1,6 @@
 ---
 name: xnm-design-system-foundations
-description: "Start, reset or cut a design system for a team: inventory of the interface, scope, architecture (one library or several, layers, owners), principles, first release, the case for it, and a configuration file with its facts. Use before building tokens and components, or when a system has stalled. Not for a first system from one look or a few screens (xnm-concept-to-system), running an established system, its audit or health (xnm-design-system-governance) or checking a file against one (xnm-design-system-lint)."
+description: "Start, reset or cut a design system for a team: inventory of the interface, scope, architecture (one library or several, layers, dependencies, owners), foundations that fit each other, principles, first release, the case for it, and a configuration file with its facts. Use before building tokens and components, or when a system has stalled. Not for a first system from one look or a few screens (xnm-concept-to-system), running an established system, its audit or health (xnm-design-system-governance) or checking a file against one (xnm-design-system-lint)."
 user-invocable: false
 ---
 
@@ -48,9 +48,10 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
    | Guidance | Principles, content and accessibility rules, how to contribute |
 4. **Settle the character.** A system that starts new needs an agreed direction (`xnm-art-direction`); an existing one has a character that is found and named, not replaced.
    **Write three to five design principles** that settle real disagreements. A principle is useful when its opposite is also reasonable and when it tells two designers which of two options to choose.
+   **Let the foundations fit each other:** order in which they are decided, equal in number or equal to the eye, where an optical correction lives: `references/foundations-together.md`.
 5. **Choose what to build first** from the inventory: the elements used most, that vary most, and that carry the most risk (forms, buttons, colour and type). Plan a first release small enough to ship in weeks and to be adopted by one real product team.
 6. **Choose the operating model:** a central team, contributors from product teams, or a mix; who decides; who maintains code and design libraries. See `xnm-design-system-governance`.
-7. **Decide what is shared and what is not.** One source of truth for tokens; components in design and in code named and structured alike; products may extend but not fork silently. One library or several, how many layers, who owns what: read `references/architecture.md`. Facts that stand nowhere (which side leads, who decides, agreed exceptions), or a configuration file of the project: read `references/design-config.md`.
+7. **Decide what is shared and what is not.** One source of truth for tokens; components in design and in code named and structured alike; products may extend but not fork silently. One library or several, how many layers, who owns what, building on somebody else's library: read `references/architecture.md`. What each layer answers for, what may depend on what, too much or too little abstraction, where others may extend: `references/layers.md`. Facts that stand nowhere (which side leads, who decides, agreed exceptions), or a configuration file of the project: read `references/design-config.md`.
 8. **Plan adoption** with the first team: migration path, support, and how feedback returns.
 9. **Write the roadmap** in releases, each with what ships, who adopts it and what is measured.
 
@@ -65,6 +66,7 @@ For a first system made from one agreed look or a few screens, use `xnm-concept-
 | DSF-04 | Each principle settles a choice; platitudes are removed |
 | DSF-05 | The first release is adopted by a real product team before the second is planned in detail |
 | DSF-06 | Design and code use the same names and structure for the same thing |
+| DSF-08 | Dependencies run one way, from what changes often to what changes seldom; no shared part knows a product |
 | DSF-07 | Ownership, decision rights and maintenance are assigned to named roles |
 
 ## Weak and strong
