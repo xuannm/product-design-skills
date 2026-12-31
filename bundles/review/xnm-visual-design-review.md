@@ -50,6 +50,8 @@ The maker looks at own work: `references/visual-gate.md` alone.
 
 Only the letters are in question, or a finding on them needs its cause: `optical-setting.md` in the references of `xnm-typography-system`.
 
+"Good, average or like all the others?", "clean but dull", "to the next level": `references/levels.md`: correct, polished or distinctive, which one this screen needs, and the step that leads there. The word also stands in the conclusion of a longer review.
+
 "Does it look generic", "is it made by a machine": `references/generic-patterns.md` alone.
 
 "Mark it on the picture": `references/critique.md`, `scripts/annotate.py`. The project keeps its direction, patterns, gates and weights in a workbook: read it first; `assets/Visual-Review-Config.xlsx` is an empty one, never required.
@@ -167,7 +169,7 @@ A value comes from the project's tokens, from the page or the file. From a pictu
 | "redesign", with leave to do so | arrangement and flow, with a reason for each larger change | facts, tasks, what people know it by |
 | "show directions" | two or three that differ in what comes first, arrangement, letters and mood: `xnm-art-direction` | content |
 
-Nothing said: the smallest that answers the question. "More premium", "less boring", "like X" is a wish for a feeling: say what it can mean for this product in one sentence, then decisions with values. It is not a wish for black, gold, glass or a serif.
+Nothing said: the smallest that answers the question. "More premium", "less boring", "like X" is a wish for a feeling: say what it can mean for this product in one sentence, then decisions with values (`feeling.md` of `xnm-art-direction`). It is not a wish for black, gold, glass or a serif.
 
 ## What good means here
 A table of habits, no recipes. The project's own words go first.
@@ -244,6 +246,58 @@ Priority by effect on task and recognition: **first** (the main thing is lost, o
 
 ---
 
+## File: `references/levels.md`
+
+# Correct, polished, distinctive
+
+One word for where a screen stands, and the step that leads on. For "is this good or only average", "it is clean but dull", "how do we get it to the next level". It is no second scale: the words sum up the lines of `rubric.md`, and can be said without points when a picture was opened.
+
+## The three
+| Level | One sees | Lines of `rubric.md` |
+|---|---|---|
+| **Not yet correct** | something cut, unreadable, or the wrong thing first | a gate failed, a critical finding, or `composition`, `typography`, `hierarchy` or `usability` below 2 |
+| **Correct** | the right thing is first, all is readable, the task can be done. Mostly: even distances, sizes one step apart, each section built alike; or a strong idea with loose edges | gates passed, those four at least 2 |
+| **Polished** | enlarged anywhere, it holds: few distances with clear jumps, edges that go through, numbers and lines set with care, the same thing always the same, also in the empty and the long case | all but `direction` and `originality` at least 3, no major finding open |
+| **Distinctive** | somebody describes it afterwards in a sentence without "clean" or "modern", and the sentence names the subject. With a rival's name on it, it is wrong at a place one can point to. The idea works again after the first view | polished, and `direction` and `originality` at least 3 |
+
+**Always name what holds it back,** or three very different pages are all "correct":
+- One line at 2, the rest in order: "one line short of polished" or "one line short of distinctive", with the line: "only the way to book the other two walks is missing". Mend that, leave the look alone.
+- An idea, and several weak lines: "correct, with an idea of its own, held back by finish and rhythm". Mend these and keep the idea; smoothing it down to the usual page is a loss.
+- Not seen (phone, long texts, contrast): the level holds "as far as seen", and what is missing is named.
+
+**False signs.** Shadows, gradients, glass and movement are no polish; they often cover distances nobody decided. Strange is not distinctive: if people read the design instead of the content, it is GEN-23 in `generic-patterns.md`. Much empty space is neither.
+
+## Which level it needs
+| Screen | Aim |
+|---|---|
+| wins somebody or shows something: start, offer, campaign, result, first empty state | distinctive |
+| daily work: list, table, settings, long form | polished; what is its own sits in letters, density, edges and one colour |
+| payment, consent, error, bad news, public service | polished and quiet; standing out there is a fault |
+| a trial to answer one question, a tool for a few colleagues | correct |
+
+A product can be distinctive while most of its screens are polished. The level reached is held against the aim: a polished payment page is finished, not "only polished".
+
+## The step up
+| From | Mostly missing | Do |
+|---|---|---|
+| Not yet correct | one first thing, room for real content | the failed gate, then `critique.md`. No look before that |
+| Correct or polished, but it should be distinctive, and `direction` is 0 or 1 | an idea. **Finishing never gets there,** and the page polished now is thrown away later | first a find from the subject that decides the arrangement: `identity.md` of `xnm-art-direction`. Then the craft |
+| Correct to polished | decisions about distance, size and edge | take away before adding. Three distances with jumps, two or three edges, few sizes with clear steps (`composition.md`, `finish.md` of `xnm-visual-hierarchy-design`); then the letters enlarged (`optical-setting.md` of `xnm-typography-system`) |
+| The idea is there, but timid | courage at one place | one thing gets bolder, its neighbours quieter; the idea works once more after the first view |
+
+**Safe and dull** is polished without a decision anybody could disagree with. Ask: what does this page refuse? Which sentence of the brief would have led to another page? No answer: that is the finding.
+
+## The verdict
+Level, the aim, the one or two places that show it, the one step that leads on. Not a row of adjectives. Between two levels: the lower one, and what is missing.
+
+| Weak | Strong |
+|---|---|
+| "Beautiful, modern, a little generic. 7/10" | "Polished; it should be distinctive, since it is the page that wins members. Letters and distances hold when enlarged. But with the name of any other library it would still be right: the opening is a sentence and a photograph of shelves. Next: let the thing only this one has, books lent by neighbours, decide the opening." |
+
+It is the judgement of one reviewer. Whether people remember a page is known only when they are asked some days later.
+
+---
+
 ## File: `references/rubric.md`
 
 # Reviewing a rendered design, with points
@@ -287,6 +341,8 @@ Give each line 0 to 4 for what is seen; the weight makes the points (weight × v
 What was measured (contrast, cut text, near edges) goes to the gates and findings, what an eye judges to the points, what is only liked to "taste", what nobody saw to "not checked". Tokens, documents and rules are no points: only the picture is.
 
 A project may set other weights; they add up to 100 and are named in the report (`--weights`, or sheet 04 of `assets/Visual-Review-Config.xlsx`; its gates and exceptions hold too). Reviews made before with nine criteria (`aesthetics`, `readiness` among them) are still added up with their own weights; the two kinds are not compared. Restraint is not a fault: a form for a public office can earn 4 in `direction` by being plain.
+
+**The level in one word** (correct, polished, distinctive) follows from these lines and is printed with the sum: `levels.md`. It is held against what the screen needs; not every screen has to be distinctive.
 
 Points are an estimate by one reviewer. Differences below about 5 are noise. They are compared only between reviews with the same brief, windows and weights.
 
@@ -2257,12 +2313,39 @@ def tell(r):
         out.append("  no points: %s" % r["why"])
     else:
         out.append("  %s of 100 points, an estimate%s" % (r["points"], "; the design is not ready, whatever the points say" if blocked(r) else ""))
+        if level(r):
+            out.append("  level: %s" % level(r))
         if r["left"]:
             out.append("  seen: %d %% of what counts; left out: %s" % (r["seen"], ", ".join("%s (%s)" % x for x in sorted(r["left"].items()))))
         if r["unsure"]:
             out.append("  judged with little certainty: %s" % ", ".join(r["unsure"]))
         out.append("  weakest: %s" % ", ".join("%s %g" % x for x in sorted(r["scores"].items(), key=lambda x: x[1])[:3]))
     return "\n".join(out)
+
+
+def level(r):
+    """correct, polished or distinctive, from the lines of the rubric (references/levels.md); "" where nothing can be said"""
+    s, base, own = r["scores"], ("composition", "typography", "hierarchy", "usability"), ("direction", "originality")
+    if r["points"] is None or not any(r["gates"].values()) or "aesthetics" in s or "readiness" in s:
+        return ""
+    if blocked(r) or any(s.get(k, 2) < 2 for k in base):
+        return "not yet correct"
+    if r["gates"]["not checked"]:
+        return "open, gates were not checked"
+    unseen = [k for k in WEIGHTS if r["left"].get(k) == "not checked"]
+    if [k for k in base if k in unseen]:
+        return "open, not checked: %s" % ", ".join(k for k in base if k in unseen)
+    voice = all(s.get(k, 0) >= 3 for k in own)
+    low = [k for k in WEIGHTS if k not in own and s.get(k, 3) < 3]
+    if low or r["open"]["major"]:
+        if len(low) == 1 and s[low[0]] >= 2 and not r["open"]["major"]:
+            return "one line short of %s: %s" % ("distinctive" if voice else "polished", low[0])
+        return "correct%s: %s" % (", with an idea of its own, held back by" if voice else "; to polished", ", ".join(low + r["open"]["major"])) + ("; if it is to be distinctive, the idea comes first" if s.get("direction", 2) < 2 else "")
+    if [k for k in unseen if k not in own]:
+        return "correct at least; for polished not checked: %s" % ", ".join(k for k in unseen if k not in own)
+    if voice:
+        return "distinctive"
+    return "polished; to distinctive, where the screen needs it: %s" % ", ".join(k + (" (%s)" % r["left"][k] if k in r["left"] else "") for k in own if s.get(k, 0) < 3)
 
 
 def blocked(r):

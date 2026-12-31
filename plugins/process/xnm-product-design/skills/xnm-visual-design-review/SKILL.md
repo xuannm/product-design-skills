@@ -48,6 +48,8 @@ The maker looks at own work: `references/visual-gate.md` alone.
 
 Only the letters are in question, or a finding on them needs its cause: `optical-setting.md` in the references of `xnm-typography-system`.
 
+"Good, average or like all the others?", "clean but dull", "to the next level": `references/levels.md`: correct, polished or distinctive, which one this screen needs, and the step that leads there. The word also stands in the conclusion of a longer review.
+
 "Does it look generic", "is it made by a machine": `references/generic-patterns.md` alone.
 
 "Mark it on the picture": `references/critique.md`, `scripts/annotate.py`. The project keeps its direction, patterns, gates and weights in a workbook: read it first; `assets/Visual-Review-Config.xlsx` is an empty one, never required.

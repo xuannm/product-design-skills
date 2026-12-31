@@ -171,6 +171,8 @@ The script prints them after the older measures, for the requests that have the 
 
 4 requests in [requests-identity.json](requests-identity.json) (`ID`) about identity, the rhythm of a long page, and a small change that needs neither. Not run yet.
 
+4 requests in [requests-beauty.json](requests-beauty.json) (`BE`) about how good a page is, a wished feeling, why a poster works, and a survey that needs none of it. Not run yet.
+
 4 requests in [requests-process.json](requests-process.json) (`PD`) about a business process: drawn into Figma, as a page, looked through for what it forgets, and one that needs screens with arrows instead. Not run yet.
 
 4 requests in [requests-options.json](requests-options.json) (`CO`) about choosing between designs: two that need the comparison, one list to put in order, and one choice that is already made. Not run yet.

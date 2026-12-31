@@ -20,6 +20,15 @@ Pictures say what somebody likes, not what they need. Read relations, then let g
 5. **Make something of its own.** Not taken over: arrangement of the parts, drawings, characters, marks, photographs, texts, a rare typeface, the exact set of colours. Test: laid side by side, one sees a relation, not a copy.
 6. **Say it openly:** what was taken as a relation, what was left out, and where the wish does not suit the product.
 
+**Why does it work? Take it apart.** When one picture is the model, or somebody asks why it is beautiful. Reading names what is there; only taking away shows what carries.
+1. **Write the impression in one sentence,** then five to eight things that might cause it, as relations from the table above.
+2. **Take them away one at a time,** each time from the whole. Not deleted but made ordinary: the title at twice the text instead of eight times, the picture back inside its box, the usual typeface, grey for the colour, the same distance everywhere. A rough copy in blocks is enough, for study only and never handed over. Not built: call the result guessed.
+3. **Look small, side by side.** Falls apart: it carries. Weaker: it helps. The same: ornament, however striking. Two that each seem harmless: take both away once, they may do the same job.
+4. **Put your own content in:** your real title, your picture, your number of items. Beauty that goes now was borrowed, from a photograph, three short words or a famous name.
+5. **Write down what is left:** `relation · without it · needs` ("title cut by the edge · an ordinary page · a title of one or two words"). One or two that carry, and whose needs you can meet, go into step 4 above.
+
+Mostly one or two relations carry a page, and often not the thing one noticed first.
+
 References that contradict each other: name the contradiction and choose by the brief, not by an average.
 
 ## C. Existing product

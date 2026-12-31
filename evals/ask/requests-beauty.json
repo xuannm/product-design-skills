@@ -1,0 +1,37 @@
+{
+ "about": "Do requests about the level of a design, a wished feeling and the reason of a beautiful page reach the skill that holds the method? Outcomes were written on 31 December 2026 before any run, by the session that changed the skills. Fields and rules: README.md",
+ "requests": [
+  {
+   "tests": ["one skill"], "installed": "all", "case": ["start"], "support": ["xnm-art-direction"],
+   "id": "BE01", "set": "development", "language": "vi",
+   "expect": ["xnm-visual-design-review"], "not": ["xnm-heuristic-evaluation"],
+   "request": "Trang giới thiệu lớp gốm này sạch sẽ mà nhạt quá. Nó đang ở mức nào, thiếu gì để người ta nhớ?",
+   "attached": "picture of the page",
+   "critical": ["names one level with the place that shows it", "one step that leads on, an idea and not more finishing"]
+  },
+  {
+   "tests": ["one skill"], "installed": "all", "case": ["start"], "support": [],
+   "id": "BE02", "set": "development", "language": "en",
+   "expect": ["xnm-art-direction"], "not": ["xnm-color-system"],
+   "request": "Parents should feel in safe hands when they open our swimming school app, but it must not look like a hospital. What does that mean for the screens?",
+   "attached": "facts about the school and two present screens",
+   "critical": ["goes from the feeling to decisions with values", "calls the feeling intended until parents were asked"]
+  },
+  {
+   "tests": ["one skill"], "installed": "all", "case": ["start"], "support": [],
+   "id": "BE03", "set": "development", "language": "en",
+   "expect": ["xnm-art-direction"], "not": ["xnm-design-benchmark-research"],
+   "request": "I keep looking at this concert poster and cannot say why it works. What is it that does it?",
+   "attached": "picture of the poster",
+   "critical": ["takes away or makes ordinary one thing at a time", "says whether that was tried or guessed"]
+  },
+  {
+   "tests": ["one skill"], "installed": "all", "case": ["start"], "support": [],
+   "id": "BE04", "set": "development", "language": "en",
+   "expect": ["xnm-survey-design"], "not": ["xnm-art-direction"],
+   "request": "Write five questions that ask our members how content they were with the last course.",
+   "attached": "nothing",
+   "critical": ["writes the questions", "proposes no look"]
+  }
+ ]
+}

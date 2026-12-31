@@ -35,7 +35,7 @@ A value comes from the project's tokens, from the page or the file. From a pictu
 | "redesign", with leave to do so | arrangement and flow, with a reason for each larger change | facts, tasks, what people know it by |
 | "show directions" | two or three that differ in what comes first, arrangement, letters and mood: `xnm-art-direction` | content |
 
-Nothing said: the smallest that answers the question. "More premium", "less boring", "like X" is a wish for a feeling: say what it can mean for this product in one sentence, then decisions with values. It is not a wish for black, gold, glass or a serif.
+Nothing said: the smallest that answers the question. "More premium", "less boring", "like X" is a wish for a feeling: say what it can mean for this product in one sentence, then decisions with values (`feeling.md` of `xnm-art-direction`). It is not a wish for black, gold, glass or a serif.
 
 ## What good means here
 A table of habits, no recipes. The project's own words go first.

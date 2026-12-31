@@ -9,7 +9,7 @@ Leave out lines that do not apply, and say why if somebody would miss them. No l
 ## What is true here
 product · people and moment · stake · place in the market and price · content · density · platform · stays from brand and system · limits · assumed
 ## The idea
-sentence · source, and whether seen, said or assumed · why it fits this product and no other · what people should feel, and which decision causes it
+sentence · source, and whether seen, said or assumed · why it fits this product and no other · what people should feel, which decision causes it, intended or felt by whom (`feeling.md`)
 ## The story
 <opening → turn → proof → end, each by what is seen; left out for a single screen of work>
 ## Decisions

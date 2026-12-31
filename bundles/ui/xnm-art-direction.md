@@ -1,6 +1,6 @@
 # xnm-art-direction
 
-> Choose which way a product or screen goes, in arrangement and look, from what it is, how and where people use it and how much they must see at once, and turn it into decisions that can be built. Use for which direction suits this product, dense or airy, guided or free, it looks generic, find us a look, redesign the look, three concepts, a look from a moodboard, which pictures and movement a page needs, making or replacing them. Not for a small change inside an agreed look (xnm-visual-hierarchy-design), judging a finished screen (xnm-visual-design-review), ideas for functions (xnm-ideation) or tokens and components (xnm-concept-to-system) or the values of one transition (xnm-motion-design-spec).
+> Choose which way a product or screen goes, in arrangement and look, from what it is, how and where people use it and how much they must see at once, and turn it into decisions that can be built. Use for which direction suits this product, dense or airy, guided or free, it looks generic, find us a look, it should feel calm or premium, redesign the look, three concepts, a look from a moodboard, which pictures and movement a page needs, making or replacing them. Not for a small change inside an agreed look (xnm-visual-hierarchy-design), judging a finished screen (xnm-visual-design-review), ideas for functions (xnm-ideation) or tokens and components (xnm-concept-to-system) or the values of one transition (xnm-motion-design-spec).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -33,6 +33,8 @@ Use without asking what the project has said about its technology and design sys
 | A brief, an idea | One direction, shown on the hardest real screen. Three only if a choice is asked for: `references/concepts.md` |
 | No look yet, or one that could be anybody's; a character, a story, roots in a culture, a material or a place | `references/identity.md`, for one direction or for several |
 | Pictures or a product they like, or a product of their own | `references/references-and-existing.md` first |
+| A feeling: "calm", "premium", "not so cold" | `references/feeling.md`: from the word to two or three decisions with values |
+| "Why is this one so beautiful?" | `references/references-and-existing.md`, part B: taken apart, one thing at a time |
 | A question about pictures or movement: whether, which, how they go together, are they right | `references/imagery-and-motion.md` alone; an agreed look is kept. One is to be made or found: then `references/making-pictures.md` |
 | An approved look and a small wish | No direction. Do the wish |
 
@@ -66,6 +68,7 @@ Use without asking what the project has said about its technology and design sys
 | ART-13 | Pulls that contradict are separated or decided, never averaged and never added up in points |
 | ART-14 | Each picture and each movement has a job that can be said, or is left out; a photograph is never imitated in code, and nothing generated stands for something real |
 | ART-15 | A new look names the find it comes from; the find decides the arrangement and works again after the first view. On a screen for daily work it gives type, colour, density and one mark, never a new control |
+| ART-16 | A wished feeling is broken down to things one can see, with values and an edge it may not cross; until people were asked it is "intended", not "felt" |
 
 ## Weak and strong
 | | Weak | Strong |
@@ -93,7 +96,7 @@ Leave out lines that do not apply, and say why if somebody would miss them. No l
 ## What is true here
 product · people and moment · stake · place in the market and price · content · density · platform · stays from brand and system · limits · assumed
 ## The idea
-sentence · source, and whether seen, said or assumed · why it fits this product and no other · what people should feel, and which decision causes it
+sentence · source, and whether seen, said or assumed · why it fits this product and no other · what people should feel, which decision causes it, intended or felt by whom (`feeling.md`)
 ## The story
 <opening → turn → proof → end, each by what is seen; left out for a single screen of work>
 ## Decisions
@@ -273,6 +276,74 @@ Then the pictures side by side, small, names covered: can somebody say in a few 
 
 ## Show
 For each: name from the idea · where it comes from · the story in one line · what comes first and why · how a button, a list and a message look · strong at · weak at · hard to build. What was only assumed about people or a culture is said here. Recommend one and say what speaks against it. The user chooses.
+
+---
+
+## File: `references/feeling.md`
+
+# From a feeling to a form
+
+For "it should feel calm, premium, young, trustworthy", or when a direction has a feeling and no decisions. The way is taken from Kansei engineering, made small: break the word down until one can see it, then ask people whether they feel it.
+
+**First what happens, then how it looks.** A hidden price, an unexplained wait or a lost entry is felt more strongly than any colour. If the feeling is lost there, say so and mend that first.
+
+## 1. Three words, not ten
+- **Who feels it, at which moment, about what?** "Calm" for somebody waiting for a test result is not the calm of a hotel.
+- **One that leads, one beside it, and the edge:** what it may not become. "Calm, exact, not sleepy." The edge does the most work: it says when to stop.
+- Mark each word seen, said or assumed. "Modern", "clean", "user-friendly" are no feelings: ask what the person would say or do if it had worked.
+
+## 2. Down to what one can see
+Each word goes down three steps. Stop when two people would build the same.
+
+| Word | Means here | One sees | Value |
+|---|---|---|---|
+| calm | I know at once whether I must do something | one sentence first, nothing beside it | 28 px, alone in the upper third; next text 16 px |
+| | nothing pushes me | no red while nothing is wrong, no counter | one dark green, only on the action |
+| exact | they took care with my numbers | value, unit and usual range on one line | numbers of equal width, right edge |
+| not sleepy | there is a next step | the action in the first view | filled, full width on the phone |
+
+A branch that ends in a mood ("soft atmosphere") is not finished. A value that would also follow from the opposite word is no answer to this one.
+
+## 3. Which means
+Choose two or three that carry the leading word; the rest stays neutral. Tendencies to try, not a dictionary:
+
+| Means | One way | The other way |
+|---|---|---|
+| Difference between largest and smallest | small: quiet, even, factual | large: sure of itself, urgent, festive |
+| Distance and density | wide: calm, costly, or empty | tight: busy, capable, or cramped |
+| Lightness and strength of colour | light, broken: friendly, mild | dark or strong: serious, forceful, excited |
+| Form | round: friendly, soft | angular, straight: exact, strict |
+| Letters | light, open: airy, distant | heavy, tight: loud, near |
+| Picture | from afar, even light: overview, distance | near, light from one side: touch, presence |
+| Movement | slow, few: composed | quick, short: alert |
+| Words | whole sentences: in conversation | few words: in command |
+
+**A colour has no fixed meaning.** Lightness and strength count beside the hue, one colour goes with several feelings, and red means luck, sale or danger by the place where it stands. "Blue, for trust" is no reason. What the people know from this subject goes before the table.
+
+**Two words that pull apart** ("playful and serious") are not mixed into something lukewarm. Give each its means or its place: strict in order and numbers, playful in the drawing; serious where money moves, light where it has arrived.
+
+## 4. Do people feel it?
+Until somebody was asked it is **intended, not felt**. The maker's own look, and an assistant's, is a guess. First try it on two versions that differ in one means only: does the word move? If not, that means does not carry it.
+
+Then with people it is made for, about a picture or a page, before they know what was intended:
+1. A list of up to about 25 words in their language: the three of yours, the edge, neighbours, and at least four in ten unfavourable. Mixed anew for each person; no words about function or speed.
+2. Each chooses the five that fit best, then says for two of them **what on the page** made them choose it. That answer leads back to a value.
+3. Count the share of people who chose at least one of your words, and look at the unfavourable ones. Beside it the same for the present page or a rival; a number alone says little.
+
+With five to eight people one hears reasons; for shares: `xnm-survey-design` and `xnm-ux-statistics`. If they name another feeling and it serves the task as well, change the word, not the page.
+
+## Say it
+The word · what it means here · the two or three decisions that carry it, with values · its edge · intended, or felt by whom. "Premium" comes out as: few things, each finished; the thing itself large and near; no price in a badge. Not as black, gold and a serif.
+
+## What this rests on
+| Used for | Source | How far it goes |
+|---|---|---|
+| Words broken down, tied to properties, then tested | Kansei engineering, Nagamachi, since the 1970s; steps by Schütte, https://en.wikipedia.org/wiki/Kansei_engineering | A method for physical products with many samples and statistics. Here only its order of steps, without the reckoning |
+| Colour | Jonauskaite, Mohr, review of 132 articles, 42,266 people, 64 countries, https://pmc.ncbi.nlm.nih.gov/articles/PMC12325498/ | Lighter goes with pleasant, darker with unpleasant; most links go many to many. Mostly what people associate, not what they feel in use |
+| Round and angular | Chuquichambi and others 2022, Annals of the New York Academy of Sciences 1518, 61 studies | Round is liked more, on average by a middling amount (g = 0.39), very different between studies. About liking, not about interfaces |
+| Choosing words | Benedek, Miner at Microsoft; shorter lists: https://www.nngroup.com/articles/microsoft-desirability-toolkit/ | Practice. The original has 118 words. People can take a word in a sense of their own: hence the question why |
+
+The other rows of the table in part 3 are our own judgement.
 
 ---
 
@@ -527,6 +598,15 @@ Pictures say what somebody likes, not what they need. Read relations, then let g
 4. **Choose two or three relations** that serve the task and drop the rest. A poster is seen once from far away; a screen is used every day from near.
 5. **Make something of its own.** Not taken over: arrangement of the parts, drawings, characters, marks, photographs, texts, a rare typeface, the exact set of colours. Test: laid side by side, one sees a relation, not a copy.
 6. **Say it openly:** what was taken as a relation, what was left out, and where the wish does not suit the product.
+
+**Why does it work? Take it apart.** When one picture is the model, or somebody asks why it is beautiful. Reading names what is there; only taking away shows what carries.
+1. **Write the impression in one sentence,** then five to eight things that might cause it, as relations from the table above.
+2. **Take them away one at a time,** each time from the whole. Not deleted but made ordinary: the title at twice the text instead of eight times, the picture back inside its box, the usual typeface, grey for the colour, the same distance everywhere. A rough copy in blocks is enough, for study only and never handed over. Not built: call the result guessed.
+3. **Look small, side by side.** Falls apart: it carries. Weaker: it helps. The same: ornament, however striking. Two that each seem harmless: take both away once, they may do the same job.
+4. **Put your own content in:** your real title, your picture, your number of items. Beauty that goes now was borrowed, from a photograph, three short words or a famous name.
+5. **Write down what is left:** `relation · without it · needs` ("title cut by the edge · an ordinary page · a title of one or two words"). One or two that carry, and whose needs you can meet, go into step 4 above.
+
+Mostly one or two relations carry a page, and often not the thing one noticed first.
 
 References that contradict each other: name the contradiction and choose by the brief, not by an average.
 

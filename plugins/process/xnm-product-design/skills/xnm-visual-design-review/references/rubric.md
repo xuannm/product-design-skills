@@ -40,6 +40,8 @@ What was measured (contrast, cut text, near edges) goes to the gates and finding
 
 A project may set other weights; they add up to 100 and are named in the report (`--weights`, or sheet 04 of `assets/Visual-Review-Config.xlsx`; its gates and exceptions hold too). Reviews made before with nine criteria (`aesthetics`, `readiness` among them) are still added up with their own weights; the two kinds are not compared. Restraint is not a fault: a form for a public office can earn 4 in `direction` by being plain.
 
+**The level in one word** (correct, polished, distinctive) follows from these lines and is printed with the sum: `levels.md`. It is held against what the screen needs; not every screen has to be distinctive.
+
 Points are an estimate by one reviewer. Differences below about 5 are noise. They are compared only between reviews with the same brief, windows and weights.
 
 `python scripts/visual_score.py review.json` adds up, refuses points without pictures, and shows failed gates before the sum. `python scripts/visual_score.py compare round-1.json round-2.json` says which version to keep and whether another round is worth it.

@@ -92,5 +92,23 @@ with tempfile.TemporaryDirectory() as t:
     code, out = one("few", lambda s: s.update({k: {"skip": "not checked", "why": "x"} for k in ("composition", "typography")}))
     check("too little seen, no points", code == 3 and "only 68 %" in out, out)
     check("left out without a reason", one("bad", lambda s: s.update(rhythm={"skip": "not checked"}))[0] == 2)
+    for name, change, want in (("three everywhere", {}, "level: distinctive"), ("no idea", {"originality": 2}, "level: polished; to distinctive, where the screen needs it: originality"),
+                               ("one weak craft line", {"rhythm": 2, "originality": 2}, "level: one line short of polished: rhythm"), ("an idea with one weak line", {"usability": 2}, "level: one line short of distinctive: usability"), ("an idea with weak craft", {"finish": 1, "rhythm": 2}, "level: correct, with an idea of its own, held back by: rhythm, finish"),
+                               ("no idea and weak craft", {"direction": 1, "finish": 2, "rhythm": 2}, "to polished: rhythm, finish; if it is to be distinctive, the idea comes first"),
+                               ("the main task is hidden", {"usability": 1}, "level: not yet correct")):
+        code, out = one("lv", lambda s: s.update({k: {"value": x, "seen": "x"} for k, x in change.items()}))
+        check("level: " + name, want in out, out)
+    out = one("lv", lambda s: s.update(finish={"skip": "not checked", "why": "x"}))[1]
+    check("level: what was not looked at is not claimed", "level: correct at least; for polished not checked: finish" in out, out)
+    out = one("lv", lambda s: s.update(originality={"skip": "not applicable", "why": "a payment page"}))[1]
+    check("level: originality left out gives polished", "level: polished" in out and "originality (not applicable)" in out, out)
+r = {"points": 90, "left": {}, "scores": {c: 4 for c in v.WEIGHTS}, "open": {l: [] for l in v.LEVELS}, "gates": {"pass": ["a"], "fail": ["b"], "not checked": []}}
+check("level: a failed gate is not yet correct", v.level(r) == "not yet correct")
+r["gates"].update(fail=[], **{"not checked": ["b"]})
+check("level: an unchecked gate leaves it open", v.level(r).startswith("open"))
+r["gates"]["not checked"], r["open"]["major"] = [], ["F1"]
+check("level: an open major is not polished", v.level(r).startswith("correct"))
+r["scores"] = {c: 3 for c in v.EARLIER}
+check("level: none for the nine earlier criteria", v.level(r) == "")
 print("%d tests: %s" % (done, "ALL PASSED" if not bad else "%d FAILURES" % bad))
 sys.exit(1 if bad else 0)

@@ -1,6 +1,6 @@
 ---
 name: xnm-art-direction
-description: "Choose which way a product or screen goes, in arrangement and look, from what it is, how and where people use it and how much they must see at once, and turn it into decisions that can be built. Use for which direction suits this product, dense or airy, guided or free, it looks generic, find us a look, redesign the look, three concepts, a look from a moodboard, which pictures and movement a page needs, making or replacing them. Not for a small change inside an agreed look (xnm-visual-hierarchy-design), judging a finished screen (xnm-visual-design-review), ideas for functions (xnm-ideation) or tokens and components (xnm-concept-to-system) or the values of one transition (xnm-motion-design-spec)."
+description: "Choose which way a product or screen goes, in arrangement and look, from what it is, how and where people use it and how much they must see at once, and turn it into decisions that can be built. Use for which direction suits this product, dense or airy, guided or free, it looks generic, find us a look, it should feel calm or premium, redesign the look, three concepts, a look from a moodboard, which pictures and movement a page needs, making or replacing them. Not for a small change inside an agreed look (xnm-visual-hierarchy-design), judging a finished screen (xnm-visual-design-review), ideas for functions (xnm-ideation) or tokens and components (xnm-concept-to-system) or the values of one transition (xnm-motion-design-spec)."
 user-invocable: false
 ---
 
@@ -31,6 +31,8 @@ Use without asking what the project has said about its technology and design sys
 | A brief, an idea | One direction, shown on the hardest real screen. Three only if a choice is asked for: `references/concepts.md` |
 | No look yet, or one that could be anybody's; a character, a story, roots in a culture, a material or a place | `references/identity.md`, for one direction or for several |
 | Pictures or a product they like, or a product of their own | `references/references-and-existing.md` first |
+| A feeling: "calm", "premium", "not so cold" | `references/feeling.md`: from the word to two or three decisions with values |
+| "Why is this one so beautiful?" | `references/references-and-existing.md`, part B: taken apart, one thing at a time |
 | A question about pictures or movement: whether, which, how they go together, are they right | `references/imagery-and-motion.md` alone; an agreed look is kept. One is to be made or found: then `references/making-pictures.md` |
 | An approved look and a small wish | No direction. Do the wish |
 
@@ -64,6 +66,7 @@ Use without asking what the project has said about its technology and design sys
 | ART-13 | Pulls that contradict are separated or decided, never averaged and never added up in points |
 | ART-14 | Each picture and each movement has a job that can be said, or is left out; a photograph is never imitated in code, and nothing generated stands for something real |
 | ART-15 | A new look names the find it comes from; the find decides the arrangement and works again after the first view. On a screen for daily work it gives type, colour, density and one mark, never a new control |
+| ART-16 | A wished feeling is broken down to things one can see, with values and an edge it may not cross; until people were asked it is "intended", not "felt" |
 
 ## Weak and strong
 | | Weak | Strong |

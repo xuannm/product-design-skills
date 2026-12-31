@@ -93,12 +93,39 @@ def tell(r):
         out.append("  no points: %s" % r["why"])
     else:
         out.append("  %s of 100 points, an estimate%s" % (r["points"], "; the design is not ready, whatever the points say" if blocked(r) else ""))
+        if level(r):
+            out.append("  level: %s" % level(r))
         if r["left"]:
             out.append("  seen: %d %% of what counts; left out: %s" % (r["seen"], ", ".join("%s (%s)" % x for x in sorted(r["left"].items()))))
         if r["unsure"]:
             out.append("  judged with little certainty: %s" % ", ".join(r["unsure"]))
         out.append("  weakest: %s" % ", ".join("%s %g" % x for x in sorted(r["scores"].items(), key=lambda x: x[1])[:3]))
     return "\n".join(out)
+
+
+def level(r):
+    """correct, polished or distinctive, from the lines of the rubric (references/levels.md); "" where nothing can be said"""
+    s, base, own = r["scores"], ("composition", "typography", "hierarchy", "usability"), ("direction", "originality")
+    if r["points"] is None or not any(r["gates"].values()) or "aesthetics" in s or "readiness" in s:
+        return ""
+    if blocked(r) or any(s.get(k, 2) < 2 for k in base):
+        return "not yet correct"
+    if r["gates"]["not checked"]:
+        return "open, gates were not checked"
+    unseen = [k for k in WEIGHTS if r["left"].get(k) == "not checked"]
+    if [k for k in base if k in unseen]:
+        return "open, not checked: %s" % ", ".join(k for k in base if k in unseen)
+    voice = all(s.get(k, 0) >= 3 for k in own)
+    low = [k for k in WEIGHTS if k not in own and s.get(k, 3) < 3]
+    if low or r["open"]["major"]:
+        if len(low) == 1 and s[low[0]] >= 2 and not r["open"]["major"]:
+            return "one line short of %s: %s" % ("distinctive" if voice else "polished", low[0])
+        return "correct%s: %s" % (", with an idea of its own, held back by" if voice else "; to polished", ", ".join(low + r["open"]["major"])) + ("; if it is to be distinctive, the idea comes first" if s.get("direction", 2) < 2 else "")
+    if [k for k in unseen if k not in own]:
+        return "correct at least; for polished not checked: %s" % ", ".join(k for k in unseen if k not in own)
+    if voice:
+        return "distinctive"
+    return "polished; to distinctive, where the screen needs it: %s" % ", ".join(k + (" (%s)" % r["left"][k] if k in r["left"] else "") for k in own if s.get(k, 0) < 3)
 
 
 def blocked(r):
