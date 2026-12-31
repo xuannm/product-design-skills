@@ -9,7 +9,7 @@ Additions for products that collect or use personal data (accounts, permissions,
 - Defaults: the initial state of every sharing and visibility setting, with the reason.
 - Rights: how access, correction, export, deletion and objection are reached from this feature.
 - Third parties: SDKs and embedded services involved, and what loads before a choice.
-- Regional variants: which markets see which version of the flow.
+- Regional variants: which markets see which version of the flow; for each variant the row in `law-and-standards.md`, the date from which it holds, and who confirmed it. The form is in part 5 of `design-by-market.md`.
 
 ## Rules
 - A requirement that adds a data item or a recipient is marked for privacy review, and may need an impact assessment.

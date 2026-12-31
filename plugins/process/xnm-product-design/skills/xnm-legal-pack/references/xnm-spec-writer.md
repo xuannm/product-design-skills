@@ -8,7 +8,7 @@ Additions for consumer-facing digital products (terms and assent, pricing and su
 - Price: components, taxes, fees, currency, trial and renewal logic, what is shown at each step.
 - Exit: cancel, withdraw, refund and complaint paths, with their time limits and confirmations.
 - Labels: where advertising, sponsored, AI and generated-content labels appear, with fixed wording.
-- Market variants: which markets see which flow, text and button wording.
+- Market variants: which markets see which flow, text and button wording; for each variant the row in `law-and-standards.md`, the date from which it holds, and who confirmed it. The form is in part 5 of `design-by-market.md`.
 - Accessibility: the conformance target the law sets, as acceptance criteria.
 
 ## Rules

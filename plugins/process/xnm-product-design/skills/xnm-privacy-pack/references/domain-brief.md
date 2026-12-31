@@ -15,7 +15,7 @@ Special categories (health, biometrics, beliefs, sexual life, origin), precise l
 Research is itself data processing: collect the minimum, get informed consent, state retention, pseudonymise notes and recordings, restrict access, and delete on schedule. Do not bring real customer data into an AI tool without the privacy owner's approval. Screen-sharing exposes participants' data: use test accounts.
 
 ## Law and regulation (risks to confirm, never findings)
-Data-protection laws differ by market in consent, legitimate use, children's ages, opt-out signals and transfer rules. Every legal point is a risk for the privacy owner to confirm.
+Data-protection laws differ by market in consent, legitimate use, children's ages, opt-out signals and transfer rules. Every legal point is a risk for the privacy owner to confirm. The rows by market, with dates and sources: `references/law-and-standards.md`.
 
 ## Vocabulary
 Personal data, purpose, consent, legitimate use, opt-out, data subject rights, retention, processor and controller, privacy notice.
@@ -23,6 +23,7 @@ Personal data, purpose, consent, legitimate use, opt-out, data subject rights, r
 ## Applying it by type of work
 - Research: add a data plan to every study (what is collected, where it is kept, when it is deleted).
 - Strategy and prioritisation: privacy obligations are constraints, not backlog items to rank.
+- Design of flows and screens: start with `references/design-by-market.md`.
 - Design and IA: ask for data at the moment of need with the reason; privacy settings are findable in one place; refusing is as easy as accepting.
 - Experiments and analytics: tracking for tests may itself need consent; never test a variant that makes refusal harder.
 

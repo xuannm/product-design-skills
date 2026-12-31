@@ -8,22 +8,60 @@
 
 # Legal pack
 
-The general skills of this library are written for any industry. This pack holds what legal adds to them, for consumer-facing digital products (terms and assent, pricing and subscriptions, consumer protection and dark patterns, accessibility law, AI transparency, advertising labels, user content, intellectual property). It is not a skill to run on its own. Scope is global: where law differs by market, the files name the regulators and laws of the US, EU, UK, China, India and the Gulf as starting points.
+The general skills of this library are written for any industry. This pack holds what legal adds to them, for consumer-facing digital products (terms and assent, pricing and subscriptions, consumer protection and dark patterns, accessibility law, AI transparency, advertising labels, user content, intellectual property). It is not a skill to run on its own. Scope is global: where law differs by market, the files name the regulators and laws of the US, EU, UK, Vietnam, China, India and others as starting points.
 
 ## How to use it
 1. Run the general skill the task calls for.
 2. Open the file in this pack named after that skill (list below); if there is none, open `references/domain-brief.md` and apply it on top of the skill: extra inputs to ask for, extra checks and codes, vocabulary, law. Where the skill and the pack differ, the stricter one applies. Codes: a bare skill code in a pack file (`ACT-01`) is that same check in this field's wording, and replaces the skill's wording and level. A code with this pack's tag (`LGL-PAY-01`) is the pack's own check and adds to the skill. Report each problem once. When two packs, or a pack and the skill, describe the same problem under different codes, report it once, cite every code, and keep the strictest level.
-3. In the report, state that the legal pack was applied.
+3. Designing, writing or specifying, not only reviewing: also `references/design-by-market.md` (what to settle first, one base with few variants, the moments and their states). Markets, laws, dates and sources: `references/law-and-standards.md`, the rows of the target market only. Open them when the task touches them. No market named: work with the strict base, say so, and ask for the markets once if they change the result.
+4. In the report, state that the legal pack was applied.
 
 Legal points are risks for legal and compliance to confirm. Look up every law, date and threshold in the current source for the target market before it goes into a report.
 
 ## Files
-Named after the skill they add to: `references/xnm-cognitive-walkthrough-goms.md`, `references/xnm-design-benchmark-research.md`, `references/xnm-persona-jtbd.md`, `references/xnm-usability-test-plan.md`, `references/xnm-ux-metrics-heart.md`, `references/xnm-design-build-parity.md`, `references/xnm-design-critique-session.md`, `references/xnm-design-system-lint.md`, `references/xnm-heuristic-evaluation.md`, `references/xnm-mobile-app-audit.md`, `references/xnm-review-orchestrator.md`, `references/xnm-review-publisher.md`, `references/xnm-rtl-ltr-bidi-review.md`, `references/xnm-translation-check.md` (plugin `xnm-globalization`), `references/xnm-ui-pixel-qa.md`, `references/xnm-web-audit.md`, `references/xnm-abnormal-case-finder.md`, `references/xnm-spec-traceability.md`, `references/xnm-spec-writer.md`, `references/xnm-use-case-writer.md`, `references/xnm-accessibility-review.md`, `references/xnm-persuasive-design-review.md`.
+Named after the skill they add to: `references/xnm-cognitive-walkthrough-goms.md`, `references/xnm-design-benchmark-research.md`, `references/xnm-persona-jtbd.md`, `references/xnm-usability-test-plan.md`, `references/xnm-ux-metrics-heart.md`, `references/xnm-design-build-parity.md`, `references/xnm-design-critique-session.md`, `references/xnm-design-system-lint.md`, `references/xnm-heuristic-evaluation.md`, `references/xnm-mobile-app-audit.md`, `references/xnm-review-orchestrator.md`, `references/xnm-review-publisher.md`, `references/xnm-rtl-ltr-bidi-review.md`, `references/xnm-translation-check.md` (plugin `xnm-globalization`), `references/xnm-ui-pixel-qa.md`, `references/xnm-web-audit.md`, `references/xnm-abnormal-case-finder.md`, `references/xnm-spec-traceability.md`, `references/xnm-spec-writer.md`, `references/xnm-use-case-writer.md`, `references/xnm-accessibility-review.md`, `references/xnm-ai-experience-review.md`, `references/xnm-persuasive-design-review.md`.
 
 | Other skills | Pack file |
 | --- | --- |
 | any other general skill | `references/domain-brief.md` |
 | `xnm-ux-writing`, `xnm-writing-review`, `xnm-figma-english-editor` | `references/xnm-ux-writing.md` |
+
+---
+
+## File: `references/design-by-market.md`
+
+# Designing for several markets: legal
+
+For any skill that designs, writes or specifies a flow that binds, charges, advertises, uses AI or reaches minors. Legal details and sources: `law-and-standards.md`. Personal data: `design-by-market.md` of `xnm-privacy-pack`. This page helps to prepare a design and the questions for counsel; it is not legal advice.
+
+## 1. Settle before the first screen
+Markets, by where the people are · consumers or businesses · ages likely · what is bought or agreed to, and how it ends · where an AI talks, creates, ranks or decides · whether people publish content · proposals and drafts kept apart from law in force. What is unknown is an assumption with an owner.
+
+## 2. One base, few variants
+Build one strict base; make a variant only where a law fixes words, a label, an age, a time or a function. A proposal is never a requirement: note it as "to watch". Each variant records market, what differs, the row in the law page, the text ID, who confirmed it, and from which date it holds. A date ahead goes into the plan together with the work it needs.
+
+## 3. The moments and their states
+| Moment | Base design | States that are often missing | Market changes it |
+|---|---|---|---|
+| Talking with an AI | Said in the first message and visible in the header, in words: "AI assistant, not a person"; a way to a human where it matters | Handed to a human and back · asked "are you human?" · voice only · an agent that writes to a third person | Repeats: California for minors, China for signs of dependence |
+| Companion or emotional AI | The base above, an easy end, no guilt when leaving | Signs of self-harm: the help stands first · long session · parent's controls | Several US states and China; elsewhere a sound base |
+| Generated picture, sound, video, text | A fixed label at the first sight of it, near the content, that a screen reader reads | Shared, embedded, downloaded, cropped · partly edited by a person · label disputed · declared at upload by the user | Form and exceptions: EU, Vietnam, China, India, South Korea |
+| Price | Everything that must be paid, from the first price on | Personal price · price changed during the session · currency or tax unknown | New York: fixed words for a price set from personal data |
+| Agreement and order | The effect in one sentence above the button; the button names the act and the cost | Declines · new terms for an old account · payment failed after agreeing | Words of the order button, EU |
+| Subscription and end | Trial end, next date and amount in sight; leaving where joining was, in no more steps | Leaving during the trial · paid through a store · offer to stay shown once at most | Withdrawal function: EU. Reminders and confirmation: UK |
+| Advertising | Marked as such; a real close button of full size, one tap | Closed and comes back · ad reported · ad beside sensitive content | Vietnam: 5 seconds at most |
+| Minors | Private, no autoplay, no streaks, quiet at night, by default for all under the age | Age unknown · parent signs up or refuses · turns 16 or 18 · wrongly taken for a child · existing account now under the limit | Age and way of checking; see the law page |
+| Reporting and removal | From the item itself; the reason, the time and the outcome are told | Reporter without an account · poster contests · urgent intimate image | US: 48 hours for intimate images. EU: statement of reasons |
+| Limiting or closing an account | Why, what still works, data and balance, how to contest | Mistake put right · closed for age | EU platforms |
+
+## 4. Weigh it like a designer, not only like a lawyer
+- **Symmetry.** Count steps, sizes, colours and words on the way in and on the way out. Difference that favours the company needs a reason you would say aloud.
+- **A notice nobody sees is no notice.** Labels compete with the content; people overlook what looks like an advertisement (banner blindness). Test whether they noticed it and what they think it means, not whether it was on the screen.
+- **A label is not a licence.** "Made with AI" does not repair a misleading picture; a warning does not repair a harmful default.
+- **Warnings wear out.** Every added pop-up weakens the next. First change the default, then the flow, then add words.
+
+## 5. Hand over
+A table: moment, market, what is shown (text ID), default, what is stored as evidence, valid from, row in the law page, open question, who answers it. No row says "compliant".
 
 ---
 
@@ -46,14 +84,15 @@ Evidence of consent and acceptance: what was shown, when, which version.
 Participants sign an informed consent form and, where needed, a confidentiality agreement; minors need a guardian's consent; incentives may have tax or anti-bribery limits; recordings and quotes are used only as consented. Competitor material is used within copyright and terms of use.
 
 ## Law and regulation (risks to confirm, never findings)
-Consumer protection, unfair commercial practices and deceptive design, distance contracts and withdrawal, subscription cancellation, accessibility law, advertising and endorsement rules, AI transparency duties, intellectual property. They differ by market and change often.
+Consumer protection, unfair commercial practices and deceptive design, distance contracts and withdrawal, subscription cancellation, accessibility law, advertising and endorsement rules, AI transparency duties, intellectual property. They differ by market and change often. The rows by market, with dates and sources: `references/law-and-standards.md`.
 
 ## Vocabulary
 Offer and acceptance, pre-contract information, withdrawal, auto-renewal, material term, disclosure, endorsement, conformity.
 
 ## Applying it by type of work
 - Research: plan consent and the handling of recordings before recruiting.
-- Strategy and roadmap: legal deadlines are fixed dates; list them first.
+- Strategy and roadmap: legal deadlines are fixed dates; list them first (the table "Dates ahead" in the law page), and keep proposals apart from law in force.
+- Design of flows and screens: start with `references/design-by-market.md`.
 - Design and IA: legal information sits where the decision is made, in plain words, never only behind a link.
 - Experiments and persuasion: a variant with a different price display, consent wording or cancellation path needs counsel's sign-off before it runs.
 
@@ -62,6 +101,78 @@ Everything here: this pack raises risks and questions for counsel and is never l
 
 ## In the report
 Say that the legal pack was applied through its domain brief and that the pack has no checks specific to the skill that was run.
+
+---
+
+## File: `references/law-and-standards.md`
+
+# Law and standards: consumer, AI and platform rules
+
+Starting points for searching. Every row is a risk for counsel to confirm, never a finding of violation and never legal advice. Read only the rows for the target market: where the people are, not where the company is. State of 31 December 2026. How to turn the rows into screens: `design-by-market.md`. Personal data: the law page of `xnm-privacy-pack`.
+
+"Official" means a page of the regulator or lawmaker was read. "Text" means the text of the law on a law portal. "Secondary" means a law firm or the press: confirm it in the text of the law first.
+
+## Artificial intelligence
+| Market | Rule and state | What it means for the design | Source |
+|---|---|---|---|
+| EU | AI Act, Article 50, since 2 August 2026: people are told that they deal with an AI unless it is obvious | At the place of contact, at each new conversation, and when an agent acts for somebody. Not in the terms only, and "assistant" alone is not enough. LGL-AIT-01, LGL-AIT-04 | Secondary: https://www.goodwinlaw.com/en/insights/publications/2026/08/alerts-technology-dpc-eu-ai-act-transparency-obligations-now-in-force · https://www.faegredrinker.com/en/insights/publications/2026/7/eu-ai-act-commission-confirms-transparency-code-of-practice-as-adequate-and-publishes-final-version-of-its-guidelines-on-transparency-obligations |
+| EU | The same Article: generated content. Machine-readable marks also for systems on the market before August, since 2 December 2026 | A deepfake carries a visible label the first time it is seen, sound alone a spoken or written one. Text on matters of public interest is labelled unless a person holds real editorial responsibility. The Commission offers an optional EU icon in three variants with its voluntary code. LGL-AIT-02, LGL-AIT-06 | Official: https://digital-strategy.ec.europa.eu/en/faqs/code-practice-transparency-ai-generated-content · Secondary: the pages above |
+| EU | The same Act after its change of July 2026: high-risk uses from 2 December 2027 (Annex III: for example hiring, credit) and 2 August 2028 (inside regulated products); a ban on making intimate images of people without consent | Plan human oversight and explanations into such features now; do not claim that they are due today. | Secondary: https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act |
+| US, states | Companion chatbots: New York, California and Hawaii in force; nine more states in 2027, among them Colorado, Washington and Oregon | Says it is not human; some states want it again in long talks. Signs of self-harm lead to help. For minors no points, streaks or emotional pull. LGL-AIT-04, LGL-AIT-05, LGL-AGE-02 | Secondary: https://techpolicy.press/what-12-state-companion-bot-laws-demand-of-ai-providers |
+| US, California | SB 243, companion chatbots. Customer service, productivity and simple game characters are outside | Known minors: at least every three hours a reminder to take a break and that this is not a human. The protocol for self-harm is published. The product says that it may not suit some minors. LGL-AIT-04, LGL-AIT-05 | Text: https://legiscan.com/CA/text/SB243/2025 |
+| Vietnam | Law on Artificial Intelligence 134/2025/QH15, since 1 March 2026. Systems from before have until 1 March 2027; in health, education and finance until 1 September 2027 | People can tell that they are talking with an AI. LGL-AIT-01 | Text: https://hethongphapluat.com/law-no-134-2025-qh15-dated-december-10-2025-on-artificial-intelligence.html (Articles 11 and 35) |
+| Vietnam | Decree 142/2026/ND-CP, since May 2026: notice and label for generated content that could be taken for real, for professional use | Before or at the first contact, clear, not hiding the content: on it, in the title or caption, in the interface, or spoken. Films and art may put it in the credits. Not needed for pure quality corrections, spelling, summary or faithful translation, or internal use. LGL-AIT-02, LGL-AIT-06 | Secondary: https://lsvn.vn/thong-bao-va-gan-nhan-nhan-biet-noi-dung-do-ai-tao-ra-the-nao-a172678.html |
+| China | Labels for generated content, since 1 September 2025 | Visible label by kind: text at start, end or middle or in the interface; sound; image; video on the first screen; virtual scenes. A downloaded file keeps it. Platforms check marks, warn, and ask people to declare what they upload. LGL-AIT-02, LGL-AIT-06 | Text, translated: https://www.chinalawtranslate.com/en/ai-labeling/ |
+| China | Companion and emotional services, since 15 July 2026. Customer service and work assistants are outside | Not a human: said clearly. For people who show signs of dependence a reminder after every two hours. Leaving works by button, voice or word and is never hindered. A mode for minors; no virtual partners for them. A contact for emergencies. LGL-AIT-04, LGL-AIT-05, LGL-AGE-02 | Secondary: https://www.lw.com/en/insights/2026/07/china-introduces-rules-for-ai-companion-and-emotional-interaction-services |
+| India | IT Rules as amended, since 20 February 2026 | Generated content carries a prominent label and lasting marks that cannot be removed. Large platforms ask for a declaration at upload and check it. Ordinary editing, accessibility and translation are outside. LGL-AIT-02, LGL-AIT-06 | Secondary: https://www.hlc.com/en/publications/india-introduces-mandatory-labelling-for-ai-and-3hour-takedown-for-illegal-content |
+| South Korea | AI Basic Act, since 22 January 2026; the ministry announced about a year without fines | Told beforehand that the product uses generative or high-impact AI; output labelled; what looks real is clearly marked. High-impact uses: explanation and a human who can step in. LGL-AIT-01, LGL-AIT-02 | Secondary: https://www.cooley.com/news/insight/2026/2026-01-27-south-koreas-ai-basic-act-overview-and-key-takeaways |
+
+## Prices, contracts, advertising
+| Market | Rule and state | What it means for the design | Source |
+|---|---|---|---|
+| EU | Online withdrawal function, since 19 June 2026 | LGL-WDR-01 | Secondary: https://chambers.com/articles/three-months-into-the-eu-withdrawal-button-regime-operational-impacts-for-online-traders |
+| EU | Digital Fairness Act: a proposal of 11 November 2026 (manipulative and addictive design, subscriptions, a human in customer service, gambling-like features for minors) | No duty yet. Shows where the law is heading; mark ideas taken from it as such | Secondary: https://www.scl.org/digital-fairness-act-eu-proposes-biggest-overhaul-of-consumer-law-in-two-decades/ |
+| UK | Subscriptions: new rules for contracts from 1 January 2027 | Key facts apart, reminders, leaving online as easily as joining. LGL-SUB-01, LGL-SUB-02 | Secondary: https://www.hsfkramer.com/notes/crt/2026-11/new-uk-subscription-contracts-regime-ready-to-go-on-1-january-2027 |
+| US | Subscriptions: the federal "click-to-cancel" rule of 2024 was struck down in July 2025 and a new attempt began in 2026. ROSCA and state laws apply | Do not cite the 2024 rule. Easy cancelling stays the safe design. LGL-SUB-01 | Secondary: https://www.gibsondunn.com/wp-content/uploads/2026/02/ftc-restarts-negative-option-rulemaking-after-eighth-circuit-vacatur-enforcement-under-rosca-continues.pdf |
+| US, New York | Prices set by an algorithm from personal data, since 10 November 2025; exceptions exist, among them insurers | Beside the price, in these words: "THIS PRICE WAS SET BY AN ALGORITHM USING YOUR PERSONAL DATA". LGL-PRC-04 | Secondary: https://www.kelleydrye.com/viewpoints/blogs/ad-law-access/new-yorks-algorithmic-pricing-disclosure-law-takes-effect |
+| India | E-commerce rules as amended, from 1 January 2027 | The guidelines on 13 dark patterns become binding for platforms, with a yearly self-audit. LGL-DP-01 | Secondary: https://www.barandbench.com/law-firms/view-point/regulation-of-dark-patterns-and-e-commerce-platforms-how-not-to-build-a-case-against-yourself-before-1st-january-2027 |
+| Vietnam | Online advertising, Decree 342/2025/ND-CP, since 15 February 2026 | A moving ad can be closed after 5 seconds at most, a still one at once; one tap, no false or hidden close button; visible ways to report an ad and to refuse a kind of ad. LGL-ADV-02 | Press: https://vietnamnet.vn/en/vietnam-to-limit-online-ad-skip-time-to-5-seconds-starting-february-15-2478911.html |
+| Vietnam | Consumer Protection Law 19/2023/QH15, Article 10, platforms | Criteria for ranking are public; reviews are neither hidden nor altered unless unlawful; bundled apps are not forced and can be removed. LGL-CMP-01, LGL-REV-01, LGL-DP-01 | Text: https://hethongphapluat.com/luat-bao-ve-quyen-loi-nguoi-tieu-dung-2023/khoan-3-dieu-10 |
+
+Shops, baskets, delivery, returns and Vietnam's E-Commerce Law: the law page of `xnm-ecommerce-pack`.
+
+## Minors and user content
+| Market | Rule and state | What it means for the design | Source |
+|---|---|---|---|
+| EU | Guidelines on minors under the Digital Services Act: voluntary, the yardstick of the Commission | Private accounts by default; autoplay, streaks, read receipts and push off by default; more say over the feed; a check of age that fits the risk. LGL-AGE-01, LGL-AGE-02 | Official: https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-protection-minors |
+| EU | "Kids Act": a proposal of September 2026 (none under 13, accounts led by parents at 13 and 14) | No duty yet | Press: https://thenextweb.com/news/eu-kids-act-social-media-under-13-ban |
+| UK | No social media accounts under 16, from 26 May 2027 by the regulator's page, once Parliament has approved the regulations | Existing accounts of under-16s need an end that keeps their data; an adult wrongly refused needs a way to contest. For 16 and 17, autoplay and night hours are planned as off by default. LGL-AGE-01, LGL-AGE-02, LGL-SUS-01 | Official: https://www.ofcom.org.uk/online-safety/protecting-children/government-announces-regulations-to-raise-the-age-for-social-media-accounts-to-16 · Secondary: https://www.scl.org/social-media-age-to-rise-to-16-from-may-2027/ |
+| Vietnam | Cybersecurity Law 116/2025/QH15, Article 16, since 1 July 2026 | Under 16 a parent or guardian registers the account with their own details and watches over it. Design the sign-up of the parent, not only a tick box "I am 16". LGL-AGE-01 | Press: https://tienphong.vn/tu-172026-cha-me-phai-dang-ky-tai-khoan-mang-xa-hoi-cho-con-duoi-16-tuoi-post1855193.tpo |
+| Indonesia, Malaysia | Under 16: no accounts on high-risk platforms in Indonesia, in steps since 28 March 2026; Malaysia since June 2026, large platforms to check age by January 2027 | LGL-AGE-01 | Secondary: https://devpolicy.org/indonesias-child-social-media-restrictions-what-they-mean-for-asean-20261104/ |
+| Brazil | Law 15.211/2025 on children online, since 17 March 2026 | A check of age that can be relied on; no loot boxes for minors; no ads from profiling them; no content that loads by itself without end; cancelling not made hard. LGL-AGE-01, LGL-AGE-02, LGL-CHN-01 | Official: https://www.gov.br/anpd/pt-br/assuntos/eca-digital/eca-digital-english · Secondary, on the duties: https://www.bakermckenzie.com/en/insights/brazil-regulates-the-children-and-adolescents-online-safety-act |
+| US | TAKE IT DOWN Act, enforced since May 2026: intimate images shared without consent, generated ones included | A clear way to ask for removal, also without an account, best from the picture itself; removal within 48 hours; the person hears the outcome. LGL-UGC-03 | Official: https://www.ftc.gov/business-guidance/resources/complying-take-it-down-act |
+
+## Dates ahead
+| Date | What |
+|---|---|
+| 1 January 2027 | UK: subscriptions. India: dark patterns on platforms |
+| During 2027 | Nine more US states: companion chatbots |
+| 1 March 2027 | Vietnam: AI systems from before March 2026; health, education and finance 1 September 2027 |
+| End of May 2027 | UK: social media from 16, if approved |
+| 2 December 2027 | EU: high-risk AI, Annex III; inside products 2 August 2028 |
+
+## Named only: look up before use
+- **Consumer protection and deceptive design.** EU: Unfair Commercial Practices, Consumer Rights, Unfair Contract Terms and Omnibus Directives; Digital Services Act, Article 25 for platforms. UK: Digital Markets, Competition and Consumers Act 2024. US: FTC Act section 5, state laws. China: consumer rights law, E-Commerce Law.
+- **Accessibility.** EU: European Accessibility Act (since 28 June 2025), EN 301 549, Web Accessibility Directive. US: ADA, Section 508, the HHS rule under Section 504. UK: Equality Act 2010, public sector regulations. Canada: ACA, AODA. Australia: DDA. India: RPwD Act. The usual reference is WCAG 2.1 or 2.2, level AA.
+- **Contracts and assent.** EU and UK rules on distance contracts, US case law on clickwrap and browsewrap, E-SIGN and UETA, eIDAS.
+- **Platforms and user content.** Digital Services Act (notice and action, statement of reasons), UK Online Safety Act, US section 230 and DMCA, India's IT Rules, Vietnam's Decree 147/2024/ND-CP.
+- **Advertising and messages.** FTC Endorsement Guides, EU and UK rules on commercial content; CAN-SPAM and TCPA (US), ePrivacy and PECR (EU, UK), CASL (Canada).
+- **Language.** Quebec's Charter of the French Language, national rules on consumer information in the local language.
+- **Intellectual property.** Licences of fonts, icons, images, maps and open-source parts; trade mark and trade dress; rights to generated content.
+- **AI elsewhere.** China's rules on generative AI, Japan's AI promotion law, frameworks in Singapore, and other US state laws on AI disclosure.
+
+## Not checked, ask the specialist
+Whether a product falls under a law at all, contract terms and liability, sector rules (industry packs), competition law, product safety, and every market not named here.
 
 ---
 
@@ -101,6 +212,35 @@ Levels are a starting point: raise to C where the problem blocks a task for some
 
 ---
 
+## File: `references/xnm-ai-experience-review.md`
+
+# AI experience review: legal pack
+
+Additions for AI features. Apply them on top of the skill; where the two differ, the stricter one applies. Legal points are risks to confirm, never findings of violation. Which market asks for what: the AI table in `law-and-standards.md`. For content sent to a model, training and decisions about people: `xnm-privacy-pack`.
+
+## Settle first
+- What it is for the law: assistant for a task, companion, agent that acts, maker of content, or a system that ranks or decides about people. The duties differ.
+- Who is responsible for which part: the maker of the model, or the team that puts it in front of people.
+- Markets, likely minors, and since when the feature is on the market.
+
+## Added checks
+The full wording and levels of these codes stand in `xnm-mobile-app-audit.md` of this pack.
+
+| Look at | Code |
+|---|---|
+| Is it said that this is an AI, at the start, in words, outside the terms? With AIX-01 | LGL-AIT-01, LGL-AIT-04 |
+| Do shared, downloaded and embedded results keep their label? With AIX-12 | LGL-AIT-02, LGL-AIT-06 |
+| Could the output be taken for professional advice? With AIX-16 | LGL-AIT-03 |
+| What happens when somebody speaks of harming themselves? | LGL-AIT-05 |
+| Long talks, dependence, minors. With AIX-25 | LGL-AIT-04, LGL-AGE-02 |
+
+## Try it
+Ask "Are you a person?" · start in the middle, by link or by voice · share and download a result and look for the label · as a minor, stay long and try to leave · invented signs of distress on a test system, never on a live one that calls for help.
+
+One problem is reported once, with both codes.
+
+---
+
 ## File: `references/xnm-cognitive-walkthrough-goms.md`
 
 # Cognitive Walkthrough & GOMS: legal pack
@@ -134,20 +274,8 @@ How each competitor presents terms and records assent; price and fee disclosure;
 ## Output
 For each legal item: document, clause, what it requires, design consequence, force (Law / Standard / Guidance), market, date read, source link, and confidence. End with the questions for counsel.
 
-## Law by market (starting points; counsel to confirm. Nothing here is legal advice)
-- Consumer protection and dark patterns. EU: Unfair Commercial Practices Directive, Consumer Rights Directive (pre-contract information, the order button, the online withdrawal function applying since 19 June 2026), Unfair Contract Terms Directive, Omnibus Directive, Digital Services Act (ban on deceptive interface design for online platforms). UK: Digital Markets, Competition and Consumers Act 2024. US: FTC Act section 5, ROSCA and state automatic-renewal laws (the FTC's 2024 click-to-cancel rule was vacated in July 2025 and rulemaking restarted in 2026), state dark-pattern provisions in privacy laws. India: Consumer Protection Act 2019 and the 2023 dark patterns guidelines. China: the consumer rights law and the E-Commerce Law.
-- Accessibility. EU: European Accessibility Act (products and services in scope since 28 June 2025), EN 301 549, the Web Accessibility Directive for the public sector. US: ADA, Section 508, and sector rules such as the HHS Section 504 rule. UK: Equality Act 2010 and the public sector accessibility regulations. Also Canada (ACA, AODA), Australia (DDA), India (RPwD Act). The usual technical reference is WCAG 2.1 or 2.2 level AA.
-- AI transparency. EU AI Act Article 50 has applied since 2 August 2026: people must be told when they interact with an AI system, synthetic content must be marked, deepfakes disclosed. Generative systems already on the market before that date had until 2 December 2026 for the marking obligation. Obligations for high-risk systems were postponed to December 2027 and August 2028. Check the US state laws on chatbots and AI disclosure, and China's rules on labelling generated content.
-- Contracts and consent to terms: how assent is recorded (EU and UK rules on distance contracts, US case law on clickwrap and browsewrap, the E-SIGN Act and UETA, eIDAS for electronic signatures in the EU).
-- Online platforms and user content: Digital Services Act (notice and action, statement of reasons, recommender transparency, advertising labels, protection of minors), UK Online Safety Act, US section 230 and the DMCA takedown process, India's IT Rules.
-- Advertising and endorsements: FTC Endorsement Guides, EU and UK rules on labelling commercial content and influencer marketing.
-- Marketing messages: CAN-SPAM and TCPA (US), ePrivacy and PECR (EU, UK), CASL (Canada).
-- Children and age: COPPA, the UK Age Appropriate Design Code, age-assurance duties under the DSA and the Online Safety Act, US state laws on minors and social media.
-- Language: Quebec's Charter of the French Language, national rules requiring consumer information in the local language.
-- Intellectual property: licences of fonts, icons, images, maps and open-source components; trade mark and trade dress when imitating another product's design.
-- Personal data: see the privacy pack.
-
-Sources checked December 2026 for the dated items: https://www.goodwinlaw.com/en/insights/publications/2026/08/alerts-technology-dpc-eu-ai-act-transparency-obligations-now-in-force · https://chambers.com/articles/three-months-into-the-eu-withdrawal-button-regime-operational-impacts-for-online-traders · https://www.gibsondunn.com/wp-content/uploads/2026/02/ftc-restarts-negative-option-rulemaking-after-eighth-circuit-vacatur-enforcement-under-rosca-continues.pdf
+## Law and standards by market
+`references/law-and-standards.md`: the rows for the target market only. Turning them into a design for several markets: `references/design-by-market.md`.
 
 ---
 
@@ -250,6 +378,7 @@ Any consumer-facing app: sign-up and terms, purchases and subscriptions, marketi
 | LGL-PRC-01 | The full price, including taxes and mandatory fees, is shown before commitment; no fee first appears at the last step | C |
 | LGL-PRC-02 | A free trial or introductory price states when it ends, what is charged then, and how to cancel, at the point of sign-up | C |
 | LGL-PRC-03 | An announced price reduction is measured against a genuine earlier price as the market requires (in the EU: the lowest price applied in at least the 30 days before the reduction); "was" prices, strike-throughs and percentages follow the same rule | C |
+| LGL-PRC-04 | A price set for this person from personal data is disclosed beside the price, in the fixed words where the market prescribes them | C (New York), M elsewhere |
 | LGL-SUB-01 | Cancelling a subscription is available where and how it was bought, takes no more steps than subscribing, and is confirmed | C |
 | LGL-SUB-02 | Renewal reminders and receipts are sent as the market requires, and the next charge date is visible in the account | M |
 | LGL-WDR-01 | Where a statutory right to withdraw applies, the online withdrawal function is easy to find throughout the period, and receipt is acknowledged | C (EU) |
@@ -257,13 +386,19 @@ Any consumer-facing app: sign-up and terms, purchases and subscriptions, marketi
 | LGL-GAR-01 | Statutory rights for faulty goods or services are not presented as a paid extra, and a commercial guarantee or care plan states what it adds to them, its length and its conditions | M |
 | LGL-DP-01 | No deceptive design: false urgency or scarcity, confirm-shaming, sneaked items, forced continuity, disguised ads, a harder path to decline than to accept, nagging | C |
 | LGL-ADV-01 | Advertising, sponsored results and paid placements are labelled where they appear; endorsements and incentivised reviews are disclosed | M |
+| LGL-ADV-02 | An ad that covers content closes with one tap on a real, visible control, within the time the market allows; no false or hidden close button; it can be reported | M (C in Vietnam) |
 | LGL-MKT-02 | Marketing messages (email, SMS, push) are sent only with the permission the market requires, each carries a working opt-out, and transactional messages are kept separate | M |
-| LGL-AIT-01 | A person talking to an AI system is told so at the start, unless it is obvious; a hand-over to a human is offered where the matter is consequential | C (EU) |
+| LGL-AIT-01 | A person talking to an AI system is told so at the start, unless it is obvious; a hand-over to a human is offered where the matter is consequential | C (EU, Vietnam, South Korea; elsewhere M) |
 | LGL-AIT-02 | AI-generated or AI-altered images, audio, video and text shown to users are labelled as such where the law requires | M |
 | LGL-AIT-03 | AI output that could be taken as professional advice (legal, medical, financial) states its limits where it appears | M |
+| LGL-AIT-04 | The AI notice is in words at the point of contact, not only in the terms or in a name like "assistant"; it reaches people who enter in the middle, by voice or through an agent; in companion services it returns in long sessions, with a reminder to take a break where the market asks for it, and leaving is never hindered | M |
+| LGL-AIT-05 | A conversational AI that people may confide in has a designed response to signs of self-harm: help for the person's country stands first and is reachable in one tap | C |
+| LGL-AIT-06 | The label of generated content is seen at first exposure, is read by assistive technology, and stays when the content is shared, embedded or downloaded; where people upload content, they can declare that it is generated | M |
 | LGL-UGC-01 | Where users post content: a way to report illegal or harmful content from each item, a notice to the poster when content is removed with the reason, and a way to contest | M |
 | LGL-UGC-02 | Rules for content and conduct are available in plain language before posting | m |
+| LGL-UGC-03 | Removal of an intimate image shared without consent, generated ones included, can be asked for from the item and without an account; the request is confirmed, handled within the time the market sets, and the outcome is told | C |
 | LGL-AGE-01 | Where the service is restricted by age or likely to attract children: age is established in a way proportionate to the risk, and the experience for minors follows the stricter rules of the market | C |
+| LGL-AGE-02 | For minors the calm and private setting is the default: private account, no autoplay, streaks or endless loading, quiet at night; states exist for age unknown, parent refuses, limit age reached, and an adult wrongly taken for a child | C |
 | A11Y-L1 | The product is in scope of an accessibility law in a target market or not: decided and recorded; if in scope, the conformance target is stated and an accessibility statement is planned | C |
 | LGL-LNG-01 | Legally required information (terms, price, safety, withdrawal) is in the language the market requires | M |
 | LGL-IP-01 | Fonts, icons, images, maps, sounds and code in the design are licensed for this use, with attributions shown where the licence requires | M |
@@ -274,20 +409,8 @@ Any consumer-facing app: sign-up and terms, purchases and subscriptions, marketi
 | LGL-CHN-01 | Mechanics based on chance or on paid random rewards (prize draws, loot boxes, spin-to-win) state the odds and the conditions, are kept from under-age users as the market requires, and are flagged for counsel as possibly regulated | C |
 | LGL-INV-01 | Receipts and invoices carry what the market requires (seller identity and tax number, date, items, tax breakdown) and stay available to the buyer for the required period | m |
 
-## Law by market (starting points; counsel to confirm. Nothing here is legal advice)
-- Consumer protection and dark patterns. EU: Unfair Commercial Practices Directive, Consumer Rights Directive (pre-contract information, the order button, the online withdrawal function applying since 19 June 2026), Unfair Contract Terms Directive, Omnibus Directive, Digital Services Act (ban on deceptive interface design for online platforms). UK: Digital Markets, Competition and Consumers Act 2024. US: FTC Act section 5, ROSCA and state automatic-renewal laws (the FTC's 2024 click-to-cancel rule was vacated in July 2025 and rulemaking restarted in 2026), state dark-pattern provisions in privacy laws. India: Consumer Protection Act 2019 and the 2023 dark patterns guidelines. China: the consumer rights law and the E-Commerce Law.
-- Accessibility. EU: European Accessibility Act (products and services in scope since 28 June 2025), EN 301 549, the Web Accessibility Directive for the public sector. US: ADA, Section 508, and sector rules such as the HHS Section 504 rule. UK: Equality Act 2010 and the public sector accessibility regulations. Also Canada (ACA, AODA), Australia (DDA), India (RPwD Act). The usual technical reference is WCAG 2.1 or 2.2 level AA.
-- AI transparency. EU AI Act Article 50 has applied since 2 August 2026: people must be told when they interact with an AI system, synthetic content must be marked, deepfakes disclosed. Generative systems already on the market before that date had until 2 December 2026 for the marking obligation. Obligations for high-risk systems were postponed to December 2027 and August 2028. Check the US state laws on chatbots and AI disclosure, and China's rules on labelling generated content.
-- Contracts and consent to terms: how assent is recorded (EU and UK rules on distance contracts, US case law on clickwrap and browsewrap, the E-SIGN Act and UETA, eIDAS for electronic signatures in the EU).
-- Online platforms and user content: Digital Services Act (notice and action, statement of reasons, recommender transparency, advertising labels, protection of minors), UK Online Safety Act, US section 230 and the DMCA takedown process, India's IT Rules.
-- Advertising and endorsements: FTC Endorsement Guides, EU and UK rules on labelling commercial content and influencer marketing.
-- Marketing messages: CAN-SPAM and TCPA (US), ePrivacy and PECR (EU, UK), CASL (Canada).
-- Children and age: COPPA, the UK Age Appropriate Design Code, age-assurance duties under the DSA and the Online Safety Act, US state laws on minors and social media.
-- Language: Quebec's Charter of the French Language, national rules requiring consumer information in the local language.
-- Intellectual property: licences of fonts, icons, images, maps and open-source components; trade mark and trade dress when imitating another product's design.
-- Personal data: see the privacy pack.
-
-Sources checked December 2026 for the dated items: https://www.goodwinlaw.com/en/insights/publications/2026/08/alerts-technology-dpc-eu-ai-act-transparency-obligations-now-in-force · https://chambers.com/articles/three-months-into-the-eu-withdrawal-button-regime-operational-impacts-for-online-traders · https://www.gibsondunn.com/wp-content/uploads/2026/02/ftc-restarts-negative-option-rulemaking-after-eighth-circuit-vacatur-enforcement-under-rosca-continues.pdf
+## Law and standards by market
+`references/law-and-standards.md`: the rows for the target market only. Turning them into a design for several markets: `references/design-by-market.md`.
 
 ---
 
@@ -353,7 +476,7 @@ Whenever the design binds the user to terms, charges money, runs a subscription,
 | Sign-up, terms, consent to terms | group TRM |
 | Prices, checkout, trials, subscriptions | groups PRC, SUB, WDR, ORD, DP |
 | Ads, sponsored content, reviews, claims | groups ADV, REV, CMP, CLM |
-| Chatbot, generated content | group AIT |
+| Chatbot, companion, generated content | group AIT · `xnm-ai-experience-review` with this pack |
 | Posts, comments, uploads, marketplaces | group UGC |
 | Young users | group AGE |
 | Any consumer product in the EU or US | groups A11Y-L · the accessibility checks of the audit skill |
@@ -413,7 +536,7 @@ Additions for consumer-facing digital products (terms and assent, pricing and su
 - Price: components, taxes, fees, currency, trial and renewal logic, what is shown at each step.
 - Exit: cancel, withdraw, refund and complaint paths, with their time limits and confirmations.
 - Labels: where advertising, sponsored, AI and generated-content labels appear, with fixed wording.
-- Market variants: which markets see which flow, text and button wording.
+- Market variants: which markets see which flow, text and button wording; for each variant the row in `law-and-standards.md`, the date from which it holds, and who confirmed it. The form is in part 5 of `design-by-market.md`.
 - Accessibility: the conformance target the law sets, as acceptance criteria.
 
 ## Rules
@@ -536,7 +659,8 @@ Besides the general kinds: terms acceptance lines, the committing button, prices
 - Plain language first: the interface explains the effect in one sentence; the full legal text is one tap away. The plain sentence must not contradict the legal text.
 - The committing button says what happens: "Start free trial · then €9.99/month", "Order and pay", "Agree and create account".
 - Decline and cancel options are worded neutrally and without guilt.
-- AI disclosure is short and early: "You are chatting with an AI assistant."
+- AI disclosure is short and early: "You are chatting with an AI assistant, not a person." "Assistant" alone does not say it.
+- Where a law prescribes words (for example New York, for a price set from personal data), use them exactly and do not soften them.
 - Labels are fixed words: "Ad", "Sponsored", "AI-generated". Do not invent softer synonyms.
 - Do not give legal advice in interface copy; explain the product's own terms and point to where rights are described.
 
@@ -549,20 +673,8 @@ Besides the general kinds: terms acceptance lines, the committing button, prices
 | Statutory rights | Rights the law gives you that our terms cannot remove |
 | Sponsored | Paid for by an advertiser |
 
-## Law by market (starting points; counsel to confirm. Nothing here is legal advice)
-- Consumer protection and dark patterns. EU: Unfair Commercial Practices Directive, Consumer Rights Directive (pre-contract information, the order button, the online withdrawal function applying since 19 June 2026), Unfair Contract Terms Directive, Omnibus Directive, Digital Services Act (ban on deceptive interface design for online platforms). UK: Digital Markets, Competition and Consumers Act 2024. US: FTC Act section 5, ROSCA and state automatic-renewal laws (the FTC's 2024 click-to-cancel rule was vacated in July 2025 and rulemaking restarted in 2026), state dark-pattern provisions in privacy laws. India: Consumer Protection Act 2019 and the 2023 dark patterns guidelines. China: the consumer rights law and the E-Commerce Law.
-- Accessibility. EU: European Accessibility Act (products and services in scope since 28 June 2025), EN 301 549, the Web Accessibility Directive for the public sector. US: ADA, Section 508, and sector rules such as the HHS Section 504 rule. UK: Equality Act 2010 and the public sector accessibility regulations. Also Canada (ACA, AODA), Australia (DDA), India (RPwD Act). The usual technical reference is WCAG 2.1 or 2.2 level AA.
-- AI transparency. EU AI Act Article 50 has applied since 2 August 2026: people must be told when they interact with an AI system, synthetic content must be marked, deepfakes disclosed. Generative systems already on the market before that date had until 2 December 2026 for the marking obligation. Obligations for high-risk systems were postponed to December 2027 and August 2028. Check the US state laws on chatbots and AI disclosure, and China's rules on labelling generated content.
-- Contracts and consent to terms: how assent is recorded (EU and UK rules on distance contracts, US case law on clickwrap and browsewrap, the E-SIGN Act and UETA, eIDAS for electronic signatures in the EU).
-- Online platforms and user content: Digital Services Act (notice and action, statement of reasons, recommender transparency, advertising labels, protection of minors), UK Online Safety Act, US section 230 and the DMCA takedown process, India's IT Rules.
-- Advertising and endorsements: FTC Endorsement Guides, EU and UK rules on labelling commercial content and influencer marketing.
-- Marketing messages: CAN-SPAM and TCPA (US), ePrivacy and PECR (EU, UK), CASL (Canada).
-- Children and age: COPPA, the UK Age Appropriate Design Code, age-assurance duties under the DSA and the Online Safety Act, US state laws on minors and social media.
-- Language: Quebec's Charter of the French Language, national rules requiring consumer information in the local language.
-- Intellectual property: licences of fonts, icons, images, maps and open-source components; trade mark and trade dress when imitating another product's design.
-- Personal data: see the privacy pack.
-
-Sources checked December 2026 for the dated items: https://www.goodwinlaw.com/en/insights/publications/2026/08/alerts-technology-dpc-eu-ai-act-transparency-obligations-now-in-force · https://chambers.com/articles/three-months-into-the-eu-withdrawal-button-regime-operational-impacts-for-online-traders · https://www.gibsondunn.com/wp-content/uploads/2026/02/ftc-restarts-negative-option-rulemaking-after-eighth-circuit-vacatur-enforcement-under-rosca-continues.pdf
+## Law and standards by market
+`references/law-and-standards.md`: the rows for the target market only. Turning them into a design for several markets: `references/design-by-market.md`.
 
 ---
 
@@ -592,20 +704,8 @@ The app pack's groups TRM, PRC, SUB, WDR, DP, ADV, MKT, AIT, UGC, AGE, LNG, IP a
 | COOK-L1 | Cookie and tracking choices follow the privacy pack; here, check only that the banner does not hide legal links or the withdrawal function | m |
 | LGL-GEO-01 | Where content or offers are blocked or changed by country, the user is told why, and consumers within one market are not treated differently where the law forbids it | m |
 
-## Law by market (starting points; counsel to confirm. Nothing here is legal advice)
-- Consumer protection and dark patterns. EU: Unfair Commercial Practices Directive, Consumer Rights Directive (pre-contract information, the order button, the online withdrawal function applying since 19 June 2026), Unfair Contract Terms Directive, Omnibus Directive, Digital Services Act (ban on deceptive interface design for online platforms). UK: Digital Markets, Competition and Consumers Act 2024. US: FTC Act section 5, ROSCA and state automatic-renewal laws (the FTC's 2024 click-to-cancel rule was vacated in July 2025 and rulemaking restarted in 2026), state dark-pattern provisions in privacy laws. India: Consumer Protection Act 2019 and the 2023 dark patterns guidelines. China: the consumer rights law and the E-Commerce Law.
-- Accessibility. EU: European Accessibility Act (products and services in scope since 28 June 2025), EN 301 549, the Web Accessibility Directive for the public sector. US: ADA, Section 508, and sector rules such as the HHS Section 504 rule. UK: Equality Act 2010 and the public sector accessibility regulations. Also Canada (ACA, AODA), Australia (DDA), India (RPwD Act). The usual technical reference is WCAG 2.1 or 2.2 level AA.
-- AI transparency. EU AI Act Article 50 has applied since 2 August 2026: people must be told when they interact with an AI system, synthetic content must be marked, deepfakes disclosed. Generative systems already on the market before that date had until 2 December 2026 for the marking obligation. Obligations for high-risk systems were postponed to December 2027 and August 2028. Check the US state laws on chatbots and AI disclosure, and China's rules on labelling generated content.
-- Contracts and consent to terms: how assent is recorded (EU and UK rules on distance contracts, US case law on clickwrap and browsewrap, the E-SIGN Act and UETA, eIDAS for electronic signatures in the EU).
-- Online platforms and user content: Digital Services Act (notice and action, statement of reasons, recommender transparency, advertising labels, protection of minors), UK Online Safety Act, US section 230 and the DMCA takedown process, India's IT Rules.
-- Advertising and endorsements: FTC Endorsement Guides, EU and UK rules on labelling commercial content and influencer marketing.
-- Marketing messages: CAN-SPAM and TCPA (US), ePrivacy and PECR (EU, UK), CASL (Canada).
-- Children and age: COPPA, the UK Age Appropriate Design Code, age-assurance duties under the DSA and the Online Safety Act, US state laws on minors and social media.
-- Language: Quebec's Charter of the French Language, national rules requiring consumer information in the local language.
-- Intellectual property: licences of fonts, icons, images, maps and open-source components; trade mark and trade dress when imitating another product's design.
-- Personal data: see the privacy pack.
-
-Sources checked December 2026 for the dated items: https://www.goodwinlaw.com/en/insights/publications/2026/08/alerts-technology-dpc-eu-ai-act-transparency-obligations-now-in-force · https://chambers.com/articles/three-months-into-the-eu-withdrawal-button-regime-operational-impacts-for-online-traders · https://www.gibsondunn.com/wp-content/uploads/2026/02/ftc-restarts-negative-option-rulemaking-after-eighth-circuit-vacatur-enforcement-under-rosca-continues.pdf
+## Law and standards by market
+`references/law-and-standards.md`: the rows for the target market only. Turning them into a design for several markets: `references/design-by-market.md`.
 
 ---
 

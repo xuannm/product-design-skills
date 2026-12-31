@@ -1,6 +1,6 @@
 {
  "entry": "xnm",
- "pack_wide": ["law-and-standards", "robot-core", "type-companion", "type-drones", "type-field", "type-home", "type-humanoid", "type-industrial", "type-logistics", "type-medical-care", "type-public"],
+ "pack_wide": ["law-and-standards", "design-by-market", "robot-core", "type-companion", "type-drones", "type-field", "type-home", "type-humanoid", "type-industrial", "type-logistics", "type-medical-care", "type-public"],
  "confusable": [
   [
    "xnm-persona-jtbd",

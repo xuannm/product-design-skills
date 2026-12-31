@@ -6,12 +6,13 @@ user-invocable: false
 
 # Data privacy pack
 
-The general skills of this library are written for any industry. This pack holds what data privacy adds to them, for products that collect or use personal data (accounts, permissions, consent and cookies, sharing, tracking, personalisation, AI features, children's data). It is not a skill to run on its own. Scope is global: where law differs by market, the files name the regulators and laws of the US, EU, UK, China, India and the Gulf as starting points.
+The general skills of this library are written for any industry. This pack holds what data privacy adds to them, for products that collect or use personal data (accounts, permissions, consent and cookies, sharing, tracking, personalisation, AI features, children's data). It is not a skill to run on its own. Scope is global: where law differs by market, the files name the regulators and laws of the US, EU, UK, Vietnam, China, India and others as starting points.
 
 ## How to use it
 1. Run the general skill the task calls for.
 2. Open the file in this pack named after that skill (list below); if there is none, open `references/domain-brief.md` and apply it on top of the skill: extra inputs to ask for, extra checks and codes, vocabulary, law. Where the skill and the pack differ, the stricter one applies. Codes: a bare skill code in a pack file (`ACT-01`) is that same check in this field's wording, and replaces the skill's wording and level. A code with this pack's tag (`PRV-PAY-01`) is the pack's own check and adds to the skill. Report each problem once. When two packs, or a pack and the skill, describe the same problem under different codes, report it once, cite every code, and keep the strictest level.
-3. In the report, state that the data privacy pack was applied.
+3. Designing, writing or specifying, not only reviewing: also `references/design-by-market.md` (what to settle first, one base with few variants, the moments and their states). Markets, laws, dates and sources: `references/law-and-standards.md`, the rows of the target market only. Open them when the task touches them. No market named: work with the strict base, say so, and ask for the markets once if they change the result.
+4. In the report, state that the data privacy pack was applied.
 
 Legal points are risks for legal and compliance to confirm. Look up every law, date and threshold in the current source for the target market before it goes into a report.
 
