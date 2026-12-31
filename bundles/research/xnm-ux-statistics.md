@@ -61,6 +61,8 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
    | How many, for a share · a mean | `size-rate --margin 5 --population 640 --answer 22` · `size-mean --sd 20 --margin 5` |
    | How many, to tell two apart | `size-compare-rates 40 50` · `size-compare-means --sd 20 --difference 10` |
 
+   `paired-rates` gives no interval. Reckon it and show it: a = (only 1 + 1)/(n + 2), b = (only 2 + 1)/(n + 2); interval = (a − b) ± 1.96 × √((a + b − (a − b)²)/(n + 2)), with 1.645 for 90% (Bonett and Price). For `9 2 20`: about +3 to +61 points. With few people it can lie above zero while the test does not show a difference: then say "not shown". Never put the same people into `compare-rates`.
+
    Look at the values first: missing ones, attempts broken off, one person twice. What alpha and ICC do not show, and when groups may be compared: `measurement.md` in the references of `xnm-survey-design`. The script refuses empty cells and does not choose the test for you. For the median, more than two versions and anything else, write the calculation and show it.
 6. **Judge it.** "Is it as good as before?", a difference between groups, missing answers, several rows for each person, many comparisons, adjusting for other causes, "nobody had the problem": `references/judging-results.md`.
 7. **Report** the estimate, the interval, the test, the p-value and the size of the difference, then what it means for the decision.
@@ -128,6 +130,7 @@ A missing difference is no proof of equality. It has to be shown:
 2. **Look at the whole interval,** not the middle. Not worse: its bad end is still inside the border. Equal: both ends are.
 3. Usual level: the 90% interval, which is a test at 5% on each side (`--confidence 90`); 95% is stricter. Fix it beforehand.
 4. Bad end outside: **not shown**, whatever p says. This needs more people than expected, the more the tighter the border.
+5. **How many:** `size-compare-rates <base> <base + border> --confidence 90` comes close, a little on the high side, if in truth nothing changes. Base 3%, border 0.5 points: about 15,600 for each version. If you expect it to get slightly worse, far more.
 
 Example (invented): errors 3.0% before, 3.3% now, 90% interval of the change −0.2 to +0.8 points. Not significant. With a border of +0.5 it is **not** shown that nothing got worse.
 

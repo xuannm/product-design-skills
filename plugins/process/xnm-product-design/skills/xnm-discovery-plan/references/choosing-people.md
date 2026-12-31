@@ -17,9 +17,13 @@ Read when people have to be chosen, or a sample is to be judged. Two different t
 |---|---|---|
 | everybody | few people, all reachable | who does not answer? |
 | random draw | a good list | small groups hardly turn up |
-| random in layers | small groups matter, or are to be compared | give each layer its true weight in the total |
+| random in layers | small groups matter, or are to be compared | give each layer its true weight in the total; uneven weights widen the interval (below) |
 | every n-th | a long list or a flow of visitors | an order in the list that repeats |
-| whole groups (teams, schools) | no list of persons, travel costs | people in a group are alike: more people for the same precision |
+| whole groups (teams, schools) | no list of persons, travel costs | people in a group are alike: more people for the same precision (below) |
+
+What this costs, before a margin is stated or a number planned:
+- **Weights:** reckon with (sum of the weights)² ÷ (sum of the squared weights) in place of the number of answers. 200 people with weight 0.5 and 100 with weight 2 count like 200, not 300.
+- **Whole groups:** multiply the number by 1 + (m − 1) × r, m being the people asked in each group and r how alike they are (intraclass correlation). r not known: show it for 0.02, 0.05 and 0.1. With 20 from each firm and r = 0.05 it takes nearly twice as many. More groups help more than more people in each.
 
 **Without** (most product research):
 

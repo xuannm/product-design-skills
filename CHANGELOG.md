@@ -2,6 +2,12 @@
 
 Versions have three numbers: the last for corrections, the middle when something is added that you can call or fill in, the first when something is removed, renamed or answers differently on purpose.
 
+## Not released
+
+- **Research, read a second time by somebody new:** comparing two designs, the softer rule "above zero, and the best estimate at least 15" was offered as equal; it turns down a good design in about half of the studies, and this now stands beside it. "Take the lower one" for the evidence a decision needs now says the stricter one.
+- **Calculations that were asked for and not given:** the interval when the same people tried both versions, how many people "did not get worse" needs, what weights and whole groups do to the precision (`xnm-ux-statistics`, `xnm-discovery-plan`).
+- **Places that disagreed:** reaching the first value instead of finishing the tour, a tree test with people from a panel, the example that credited a feature from before and after alone, a question in the sample interview guide. Asking everybody about difficulties with seeing, hearing or moving can itself be health data: what to settle first. For group talks the library says that it holds no method.
+
 ## 1.8.1 (2026-12-31)
 
 Follows 1.7.0. The number 1.8.0 stood in the repository for some hours and was never released; whoever got it there receives everything with this version.

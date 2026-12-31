@@ -128,9 +128,13 @@ Read when people have to be chosen, or a sample is to be judged. Two different t
 |---|---|---|
 | everybody | few people, all reachable | who does not answer? |
 | random draw | a good list | small groups hardly turn up |
-| random in layers | small groups matter, or are to be compared | give each layer its true weight in the total |
+| random in layers | small groups matter, or are to be compared | give each layer its true weight in the total; uneven weights widen the interval (below) |
 | every n-th | a long list or a flow of visitors | an order in the list that repeats |
-| whole groups (teams, schools) | no list of persons, travel costs | people in a group are alike: more people for the same precision |
+| whole groups (teams, schools) | no list of persons, travel costs | people in a group are alike: more people for the same precision (below) |
+
+What this costs, before a margin is stated or a number planned:
+- **Weights:** reckon with (sum of the weights)² ÷ (sum of the squared weights) in place of the number of answers. 200 people with weight 0.5 and 100 with weight 2 count like 200, not 300.
+- **Whole groups:** multiply the number by 1 + (m − 1) × r, m being the people asked in each group and r how alike they are (intraclass correlation). r not known: show it for 0.02, 0.05 and 0.1. With 20 from each firm and r = 0.05 it takes nearly twice as many. More groups help more than more people in each.
 
 **Without** (most product research):
 
@@ -328,7 +332,7 @@ Ask first what happens if we are wrong, **to whom**, and whether it can really b
 | **Costly or slow to take back** (structure, price, a promise, months of work) | moderate evidence that the problem exists in the groups concerned; the solution watched in use by some of them; somebody has looked for the opposite | exact shares, unless the choice hangs on a share |
 | **Harms somebody, shuts people out, touches health, money, rights or safety, or cannot be taken back** | strong evidence for each statement the harm hangs on, from two methods that do not share a weakness; those most at risk are in it; the specialist responsible has agreed; a start in steps, with a limit at which it stops | – |
 
-- Not sure which row: take the lower one.
+- Not sure which row: take the stricter one, with the greater harm.
 - A duty is no research question. Law, safety rules and access are met whatever a study says.
 - The table sets a floor by judgement; it is no standard. A field with rules of its own (medicine, vehicles, finance) keeps to those.
 
@@ -416,7 +420,7 @@ The first is the default. Once a year with "the disabled users" is no substitute
 Older is not a difficulty in itself. Among people of 75 some do everything online and some nothing: choose by experience, sight, hearing and hands, not by age alone.
 
 ## 2. Finding them
-- **Ask everybody the same question,** in the screener: "Is any of these difficult for you, even with glasses or a hearing aid: seeing, hearing, moving about, using your hands, remembering or concentrating, reading, speaking?" with *no, some, a lot, cannot do it, rather not say*. Then: "Do you use anything that helps you with a phone or computer?" Many who have a difficulty do not call themselves disabled. **No diagnosis is asked for:** it is not needed, and it is health data.
+- **Ask everybody the same question,** in the screener: "Is any of these difficult for you, even with glasses or a hearing aid: seeing, hearing, moving about, using your hands, remembering or concentrating, reading, speaking?" with *no, some, a lot, cannot do it, rather not say*. Then: "Do you use anything that helps you with a phone or computer?" Many who have a difficulty do not call themselves disabled. **No diagnosis is asked for:** it is not needed, and it is health data. The answers to these two questions can be health data as well: say why you ask, leave them optional, get a separate consent where the law asks for it, have it confirmed by whoever is responsible for data, and delete the answers of people who are not invited.
 - **Reading:** do not test it and do not name it as the reason. Ask, for instance, how sure somebody feels filling in forms alone, or who helps with letters. Schooling or income are only rough signs.
 - **Where:** organisations of disabled people, libraries, adult education, advice centres, clubs for older people, relatives and helpers. By telephone, on paper and in person. An online panel finds those who already manage online. An organisation that opens a door is paid or thanked too.
 - **Time:** allow a month, for rare needs six to eight weeks.
@@ -530,7 +534,7 @@ Read with `xnm-discovery-plan`. Go through the four steps; most cases are decide
 | Why people changed to a product, or left it | one real change, told from the first thought on | switch interview: `switch-interview.md` in the references of `xnm-persona-jtbd` | a list of reasons to tick |
 | Which of many things matter most to people | a forced choice from many | MaxDiff: `maxdiff.md` in the references of `xnm-survey-design` | rating each one: all are important |
 | Which needs are important and badly served | importance and satisfaction from many | `opportunity-score.md` in the references of `xnm-persona-jtbd`, after interviews | the loudest wishes |
-| How a group speaks about it: words, norms, where they disagree | group talk, 5 to 8 people who are alike, several groups | | single interviews for what one says only among others. A group shows neither what each person does nor how many think so, and is wrong for shameful topics or where a boss sits in |
+| How a group speaks about it: words, norms, where they disagree | people talking with each other | group talk, 5 to 8 people who are alike, several groups. No skill here holds this method: say so | single interviews: they miss what is said only among others. A group in turn shows neither what each person does nor how many think so (count groups, not heads), and is wrong for shameful topics or where a boss sits in |
 | How it develops over days or weeks | entries close to the moment | `xnm-diary-study` | one interview: memory tidies up |
 | How many think, know, own, prefer | an answer from many, chosen with care | `xnm-survey-design` | ten interviews |
 | Can they use it, where does it go wrong | people doing tasks | `xnm-usability-test-plan`, qualitative | their opinion, expert opinion |

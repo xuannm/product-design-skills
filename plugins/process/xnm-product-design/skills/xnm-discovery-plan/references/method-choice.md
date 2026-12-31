@@ -12,7 +12,7 @@ Read with `xnm-discovery-plan`. Go through the four steps; most cases are decide
 | Why people changed to a product, or left it | one real change, told from the first thought on | switch interview: `switch-interview.md` in the references of `xnm-persona-jtbd` | a list of reasons to tick |
 | Which of many things matter most to people | a forced choice from many | MaxDiff: `maxdiff.md` in the references of `xnm-survey-design` | rating each one: all are important |
 | Which needs are important and badly served | importance and satisfaction from many | `opportunity-score.md` in the references of `xnm-persona-jtbd`, after interviews | the loudest wishes |
-| How a group speaks about it: words, norms, where they disagree | group talk, 5 to 8 people who are alike, several groups | | single interviews for what one says only among others. A group shows neither what each person does nor how many think so, and is wrong for shameful topics or where a boss sits in |
+| How a group speaks about it: words, norms, where they disagree | people talking with each other | group talk, 5 to 8 people who are alike, several groups. No skill here holds this method: say so | single interviews: they miss what is said only among others. A group in turn shows neither what each person does nor how many think so (count groups, not heads), and is wrong for shameful topics or where a boss sits in |
 | How it develops over days or weeks | entries close to the moment | `xnm-diary-study` | one interview: memory tidies up |
 | How many think, know, own, prefer | an answer from many, chosen with care | `xnm-survey-design` | ten interviews |
 | Can they use it, where does it go wrong | people doing tasks | `xnm-usability-test-plan`, qualitative | their opinion, expert opinion |

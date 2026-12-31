@@ -26,7 +26,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 |---|---|---|
 | Happiness | Attitude, satisfaction | SUS/UMUX-Lite after a test; in-app CSAT after a task; store ratings; post-release survey |
 | Engagement | Level of use | Sessions per week; depth of use; features switched on |
-| Adoption | New users of a feature | % of new users finishing onboarding within 7 days; % using a new feature after its release |
+| Adoption | New users of a feature | % of new users reaching the first act of value within 7 days (not: finishing the tour); % of those it is meant for using a new feature after its release |
 | Retention | Coming back, in the rhythm of the need | % still active in month 3; % still using a feature after 1 month (switching it off = a poor signal) |
 | Task success | Effectiveness | Completion rate, time, errors, abandonments |
 All 5 dimensions are not required; choose the ones that serve the decision.
