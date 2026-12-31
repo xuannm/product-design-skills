@@ -58,7 +58,7 @@ Read a file when the step in hand needs it. If a file is missing, state the limi
 - `references/channels.md`: rules by channel (device display, mobile, web, voice) and the checks against real conditions.
 - `references/globalization.md`: what makes a text translatable: variables, plurals, numbers, dates, writing direction.
 - `references/en-checklist.md`: checklist items 1–7 for an English sentence.
-- `references/copy-guide.md`: principles, templates by message type and review codes CP-01 to CP-10 for interface copy.
+- `references/copy-guide.md`: principles, templates by message type and review codes CP-01 to CP-11 for interface copy.
 - `references/localization-handoff.md`: what a text needs before it is translated, how to hand it over, and what to look at when it comes back.
 - `references/contracts/`: the form of the files that are handed over and come back, as JSON Schema.
 - `scripts/localization_request.py` makes the request file for a translation and compares what comes back.

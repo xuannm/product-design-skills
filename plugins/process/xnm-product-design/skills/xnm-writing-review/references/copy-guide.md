@@ -40,6 +40,7 @@ Rules, templates and review codes for interface text: button labels, titles, war
 | CP-08 | Concatenated strings / unnamed placeholders / untranslatable text | M |
 | CP-09 | Tone off-brand, or a joke in a warning | m |
 | CP-10 | Inconsistent capitalisation, punctuation, units | m |
+| CP-11 | Texts that follow each other do not fit: the next one answers another action than the button named, two places state different things about the same case, or a cost, a wait or a point of no return is told only after the commitment | C (money, data, safety, rights, no way back) / M |
 
 ## Glossary
 Keep a glossary as you write or review (term → standard wording → note) and return it with the result. It goes along when texts are handed over for translation.

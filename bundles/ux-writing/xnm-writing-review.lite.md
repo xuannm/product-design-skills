@@ -1,6 +1,6 @@
 # xnm-writing-review
 
-> Review or polish existing UX copy, in any language, for usability, brand voice, tone, safety meaning and readiness for translation. Use when the copy exists and you want findings and rewrites in a table, with no file changed. Not for writing copy that does not exist yet (xnm-ux-writing), not for changing the Figma file (xnm-figma-english-editor), and not for judging a translation (xnm-translation-qa).
+> Review or polish existing UX copy, single texts or the words of a whole flow in order, in any language, for usability, brand voice, tone, safety meaning and readiness for translation. Use when the copy exists and you want findings and rewrites in a table, with no file changed. Not for writing copy that does not exist yet (xnm-ux-writing), not for changing the Figma file (xnm-figma-english-editor), and not for judging a translation (xnm-translation-qa).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -10,13 +10,14 @@
 
 ## What to do
 
-- Compare the verbatim text with the confirmed behavior and go through the whole checklist in references/en-checklist.md and the review codes (CP-01 to CP-10) in references/copy-guide.md.
+- Compare the verbatim text with the confirmed behavior and go through the whole checklist in references/en-checklist.md and the review codes (CP-01 to CP-11) in references/copy-guide.md.
 - Voice and tone against references/voice.md: with a file of the project quote the entry; without one judge tone by the situation only, and never call a text "off-brand".
 - Texts in another language than English are judged in that language, by references/any-language.md, not by an English translation of them.
 - Change only where there is a specific improvement. A preference is called one.
 - Keep good sentences as they are.
 - Asked whether the same thing is called the same everywhere: group the texts by concept, action and state, list each group with more than one wording in the table Consistency, and propose one standard. Different words for a button and a state can both be right. For several languages use xnm-consistency-checker, if `xnm-globalization` is installed.
 - Check the title together with its buttons, the sentence before and after, the recovery condition and the points easily misread in translation.
+- Two or more texts that follow each other in one task (screens, messages, emails): after the single texts, read them once more in that order by references/flow-review.md. Order not known: say the flow was not judged, do not guess it.
 
 For each defect give the code, the level, and a rewrite (before → after) with the character count.
 
@@ -58,7 +59,8 @@ Read a file when the step in hand needs it. If a file is missing, state the limi
 - `references/channels.md`: rules by channel (device display, mobile, web, voice) and the checks against real conditions.
 - `references/globalization.md`: what makes a text translatable: variables, plurals, numbers, dates, writing direction.
 - `references/en-checklist.md`: checklist items 1–7 for an English sentence.
-- `references/copy-guide.md`: principles, templates by message type and review codes CP-01 to CP-10 for interface copy.
+- `references/copy-guide.md`: principles, templates by message type and review codes CP-01 to CP-11 for interface copy.
+- `references/flow-review.md`: reading the texts of one task in the order people meet them. Read when two or more follow each other.
 - `references/localization-handoff.md`: what a text needs before it is translated, how to hand it over, and what to look at when it comes back.
 - `references/contracts/`: the form of the files that are handed over and come back, as JSON Schema.
 - `scripts/localization_request.py` makes the request file for a translation and compares what comes back.
@@ -531,6 +533,7 @@ Rules, templates and review codes for interface text: button labels, titles, war
 | CP-08 | Concatenated strings / unnamed placeholders / untranslatable text | M |
 | CP-09 | Tone off-brand, or a joke in a warning | m |
 | CP-10 | Inconsistent capitalisation, punctuation, units | m |
+| CP-11 | Texts that follow each other do not fit: the next one answers another action than the button named, two places state different things about the same case, or a cost, a wait or a point of no return is told only after the commitment | C (money, data, safety, rights, no way back) / M |
 
 ## Glossary
 Keep a glossary as you write or review (term → standard wording → note) and return it with the result. It goes along when texts are handed over for translation.
@@ -584,6 +587,38 @@ When unsure, take the higher level. It goes along when texts are handed over for
 | `Status` of a text | `DRAFT`, `CHECKED`, `BLOCKED`, `HOLD`, `PENDING_REVIEW`, `APPROVED` (a person only) |
 | `Sync` | `IN_SYNC`, `PENDING_SYNC` |
 | `Fit_Evidence` | `REAL`, `DRAFT`, `PSEUDO` |
+
+---
+
+## File: `references/flow-review.md`
+
+# Reading the words of a flow
+
+Every sentence can be right and the flow still wrong: "Preview order" leads to "Order placed". This pass finds only what shows between texts. What one text shows alone is reported once, under its own code.
+
+## When
+Two or more texts one person meets one after the other in one task, with the order known from the request, numbered screens, a flow or prototype links. Position on a canvas, file order and row order are not an order. Order unclear: say "flow not judged, order missing" and ask for it; the review of the single texts goes on. Judge only the branches that were given, and name those that were not.
+
+## How
+Write down the path in one line of keys. At each step ask what a person now believes: what happened, what comes next, what it costs, whether there is a way back. Then compare with the next text:
+
+| Look at | It breaks when | Code |
+|---|---|---|
+| Promise and answer | The next title or message answers another action, object or amount than the button named | CP-11 |
+| State | Screen, message, email and history say different things about the same case at the same time. "Sent", then later "Confirmed", is progress, not a contradiction | CP-05 if one claims more than is confirmed, else CP-11 |
+| Before the commitment | A fee, a wait, a condition or a point of no return is first told after the button that commits | CP-11 |
+| Recovery | After an error, a cancel or a time-out the text leaves open what happened to money or entries, or where one goes on | CP-03 |
+| Name | The same thing changes its name on the way | CP-04, table Consistency |
+
+## Report
+- One row for each break, not one for each text it touches. `Key` is the text to change; `Evidence` quotes both texts with their keys.
+- Which of the two is true comes from the confirmed behaviour. Not known: `HOLD`, with the question, and a rewrite for each possible answer only if short.
+- A rewrite never invents a fee, a time, kept data or a way back. What is not known is a question.
+- Words cannot mend a wrong step. Steps, order, or what is kept: hand on to `xnm-interaction-flow-design`. A state that has no screen or message: `xnm-states-and-feedback-design`. One line each, no redesign here.
+- Nothing breaks: say so in one line, with the path that was read.
+
+## Where this comes from
+People choose by what the words lead them to expect ([information scent](https://www.nngroup.com/articles/information-scent/)) and judge the result against it ([gulf of evaluation](https://www.nngroup.com/articles/two-ux-gulfs-evaluation-execution/)). For steps with legal, financial or data consequences: [WCAG 2.2, 3.3.4](https://www.w3.org/TR/WCAG22/#error-prevention-legal-financial-data), level AA.
 
 ---
 
@@ -642,6 +677,7 @@ Say it in your own words. When the sources are already in the Project, add only 
 - Languages: Write it in Vietnamese and English, both natural.
 - Designer: Fix the English directly in frame [URL]. Keep the layout.
 - Review: Review the wording and whether it can be translated; do not edit the file yet.
+- Flow: Here are the texts from the first screen to the last email, in order. Does each one fit the one before?
 - Same words: Is the same thing called the same everywhere on these screens?
 - Hand over: Prepare these texts for translation into [languages].
 - Returned: Here is the result of the translation. Is everything there?

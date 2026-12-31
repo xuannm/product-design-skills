@@ -18,7 +18,7 @@ CREDIT = "© 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID
 BASE = ["contract.md", "workflow.md", "menu.md", "evidence.md", "schemas.md"]
 NEEDS = {
     "xnm-ux-writing": ["voice.md", "any-language.md", "channels.md", "globalization.md", "en-checklist.md", "copy-guide.md", "localization-handoff.md", "contracts", "scripts:localization_request,test_localization_request,project_book,test_project_book"],
-    "xnm-writing-review": ["voice.md", "any-language.md", "channels.md", "globalization.md", "en-checklist.md", "copy-guide.md", "localization-handoff.md", "contracts", "scripts:localization_request,project_book"],
+    "xnm-writing-review": ["voice.md", "any-language.md", "channels.md", "globalization.md", "en-checklist.md", "copy-guide.md", "flow-review.md", "localization-handoff.md", "contracts", "scripts:localization_request,project_book"],
     "xnm-figma-english-editor": ["voice.md", "any-language.md", "channels.md", "en-checklist.md", "figma-fit.md", "localization-handoff.md", "contracts", "scripts:localization_request,project_book"],
 }
 ABOUT = {
@@ -32,7 +32,8 @@ ABOUT = {
     "channels.md": "rules by channel (device display, mobile, web, voice) and the checks against real conditions.",
     "globalization.md": "what makes a text translatable: variables, plurals, numbers, dates, writing direction.",
     "en-checklist.md": "checklist items 1–7 for an English sentence.",
-    "copy-guide.md": "principles, templates by message type and review codes CP-01 to CP-10 for interface copy.",
+    "copy-guide.md": "principles, templates by message type and review codes CP-01 to CP-11 for interface copy.",
+    "flow-review.md": "reading the texts of one task in the order people meet them. Read when two or more follow each other.",
     "localization-handoff.md": "what a text needs before it is translated, how to hand it over, and what to look at when it comes back.",
     "contracts": "the form of the files that are handed over and come back, as JSON Schema.",
     "figma-fit.md": "checklist items 8–10 and how to measure fit in Figma.",
