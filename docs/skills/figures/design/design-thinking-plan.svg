@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="275" viewBox="0 0 480 236" role="img" aria-label="Two diamonds. The first opens and closes on the problem, the second opens and closes on the solution. An arrow goes back from the end to the middle.">
+<style>svg{--ink:#15202b;--soft:#51606d;--line:#b9c4cd;--hair:#dbe2e7;--paper:#ffffff;--panel:#f3f6f8;--accent:#1d4fd7;--fill:#1d4fd7;--on:#ffffff;--bad:#b3420f}@media (prefers-color-scheme:dark){svg{--ink:#e9eef3;--soft:#a5b2bd;--line:#4b5965;--hair:#2d3842;--paper:#161d25;--panel:#1a222b;--accent:#93b4ff;--fill:#2f5fe3;--on:#ffffff;--bad:#ff9d6b}}
+text{font:400 15px Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;fill:var(--ink)}.b{font-weight:600}.s{font-size:13px}.h{font-size:21px;font-weight:600}.q{fill:var(--soft)}.a{fill:var(--accent)}.w{fill:var(--bad)}.F{fill:var(--on)}.m{text-anchor:middle}.e{text-anchor:end}.i{fill:none;stroke:var(--soft);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}</style>
+<defs><marker id="n" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 .8 9 5 0 9.2z" fill="var(--soft)"/></marker><marker id="ac" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 .8 9 5 0 9.2z" fill="var(--accent)"/></marker><marker id="wa" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 .8 9 5 0 9.2z" fill="var(--bad)"/></marker></defs>
+<rect x=".5" y=".5" width="479" height="235" rx="12" fill="var(--paper)" stroke="var(--hair)"/>
+<path class="i" d="M30 116L130 60L230 116L130 172L30 116" style="stroke:var(--accent)"/>
+<path class="i" d="M250 116L350 60L450 116L350 172L250 116" style="stroke:var(--accent)"/>
+<path class="i" d="M440 146L440 206L240 206L240 150" style="stroke:var(--bad);stroke-dasharray:5 5" marker-end="url(#wa)"/>
+<text x="20" y="30" class="b">Open twice, close twice</text>
+<text x="130" y="112" class="m">Which</text>
+<text x="130" y="130" class="m">problem?</text>
+<text x="350" y="112" class="m">Which</text>
+<text x="350" y="130" class="m">solution?</text>
+<text x="340" y="198" class="m s w">the test says: wrong problem</text>
+</svg>

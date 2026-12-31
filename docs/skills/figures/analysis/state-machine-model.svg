@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="291" viewBox="0 0 480 250" role="img" aria-label="An order goes from requested to approved to paid. A table of states and events has two empty cells: cancelled while approved, and cancelled when paid.">
+<style>svg{--ink:#15202b;--soft:#51606d;--line:#b9c4cd;--hair:#dbe2e7;--paper:#ffffff;--panel:#f3f6f8;--accent:#1d4fd7;--fill:#1d4fd7;--on:#ffffff;--bad:#b3420f}@media (prefers-color-scheme:dark){svg{--ink:#e9eef3;--soft:#a5b2bd;--line:#4b5965;--hair:#2d3842;--paper:#161d25;--panel:#1a222b;--accent:#93b4ff;--fill:#2f5fe3;--on:#ffffff;--bad:#ff9d6b}}
+text{font:400 15px Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;fill:var(--ink)}.b{font-weight:600}.s{font-size:13px}.h{font-size:21px;font-weight:600}.q{fill:var(--soft)}.a{fill:var(--accent)}.w{fill:var(--bad)}.F{fill:var(--on)}.m{text-anchor:middle}.e{text-anchor:end}.i{fill:none;stroke:var(--soft);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}</style>
+<defs><marker id="n" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 .8 9 5 0 9.2z" fill="var(--soft)"/></marker><marker id="ac" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 .8 9 5 0 9.2z" fill="var(--accent)"/></marker><marker id="wa" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 .8 9 5 0 9.2z" fill="var(--bad)"/></marker></defs>
+<rect x=".5" y=".5" width="479" height="249" rx="12" fill="var(--paper)" stroke="var(--hair)"/>
+<rect x="20" y="50" width="110" height="34" rx="8" fill="var(--panel)"/>
+<rect x="185" y="50" width="110" height="34" rx="8" fill="var(--fill)"/>
+<rect x="350" y="50" width="110" height="34" rx="8" fill="var(--panel)"/>
+<path class="i" d="M132 67L181 67" style="stroke:var(--soft)" marker-end="url(#n)"/>
+<path class="i" d="M297 67L346 67" style="stroke:var(--soft)" marker-end="url(#n)"/>
+<path class="i" d="M20 108L460 108" style="stroke:var(--line)"/>
+<rect x="344" y="168" width="92" height="24" rx="8" fill="none" stroke="var(--bad)" stroke-width="1.6"/>
+<rect x="344" y="196" width="92" height="24" rx="8" fill="none" stroke="var(--bad)" stroke-width="1.6"/>
+<text x="20" y="30" class="b">What may happen in which state?</text>
+<text x="75" y="72.2" class="m">Requested</text>
+<text x="240" y="72.2" class="F m">Approved</text>
+<text x="405" y="72.2" class="m">Paid</text>
+<text x="250" y="130" class="m q s">approve</text>
+<text x="390" y="130" class="m q s">cancel</text>
+<text x="20" y="156" class="s">Requested</text>
+<text x="250" y="156" class="m s">Approved</text>
+<text x="390" y="156" class="m s">Cancelled</text>
+<text x="20" y="184" class="s">Approved</text>
+<text x="250" y="184" class="m s">ignored</text>
+<text x="390" y="185.2" class="m w">?</text>
+<text x="20" y="212" class="s">Paid</text>
+<text x="250" y="212" class="m s">not possible</text>
+<text x="390" y="213.2" class="m w">?</text>
+<text x="20" y="238" class="q s">Empty cells are questions nobody asked</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="275" viewBox="0 0 480 236" role="img" aria-label="A survey says the export is loved, the data says hardly anybody uses it. Asked who took part, both are right: the survey went to administrators only.">
+<style>svg{--ink:#15202b;--soft:#51606d;--line:#b9c4cd;--hair:#dbe2e7;--paper:#ffffff;--panel:#f3f6f8;--accent:#1d4fd7;--fill:#1d4fd7;--on:#ffffff;--bad:#b3420f}@media (prefers-color-scheme:dark){svg{--ink:#e9eef3;--soft:#a5b2bd;--line:#4b5965;--hair:#2d3842;--paper:#161d25;--panel:#1a222b;--accent:#93b4ff;--fill:#2f5fe3;--on:#ffffff;--bad:#ff9d6b}}
+text{font:400 15px Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;fill:var(--ink)}.b{font-weight:600}.s{font-size:13px}.h{font-size:21px;font-weight:600}.q{fill:var(--soft)}.a{fill:var(--accent)}.w{fill:var(--bad)}.F{fill:var(--on)}.m{text-anchor:middle}.e{text-anchor:end}.i{fill:none;stroke:var(--soft);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}</style>
+<defs><marker id="n" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 .8 9 5 0 9.2z" fill="var(--soft)"/></marker><marker id="ac" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 .8 9 5 0 9.2z" fill="var(--accent)"/></marker><marker id="wa" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 .8 9 5 0 9.2z" fill="var(--bad)"/></marker></defs>
+<rect x=".5" y=".5" width="479" height="235" rx="12" fill="var(--paper)" stroke="var(--hair)"/>
+<rect x="20" y="54" width="200" height="48" rx="8" fill="var(--panel)"/>
+<rect x="260" y="54" width="200" height="48" rx="8" fill="var(--panel)"/>
+<path class="i" d="M224 78L256 78" style="stroke:var(--bad)" marker-end="url(#wa)" marker-start="url(#wa)"/>
+<path class="i" d="M120 104L200 144" style="stroke:var(--soft)" marker-end="url(#n)"/>
+<path class="i" d="M360 104L280 144" style="stroke:var(--soft)" marker-end="url(#n)"/>
+<rect x="130" y="148" width="220" height="52" rx="8" fill="var(--fill)"/>
+<text x="20" y="30" class="b">Two sources disagree. Who was asked?</text>
+<text x="120" y="74" class="m s">Survey:</text>
+<text x="120" y="91" class="m s">“the export is great”</text>
+<text x="360" y="74" class="m s">Data:</text>
+<text x="360" y="91" class="m s">3 % use the export</text>
+<text x="240" y="170.1" class="F m s">Administrators love it.</text>
+<text x="240" y="187.1" class="F m s">The others never see it.</text>
+<text x="240" y="222" class="m q s">Never an average of the two</text>
+</svg>

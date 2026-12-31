@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="280" viewBox="0 0 480 240" role="img" aria-label="Design and build side by side. A title is in place, a gap differs, a font falls back. Each difference is marked and ranked by what people notice.">
+<style>svg{--ink:#15202b;--soft:#51606d;--line:#b9c4cd;--hair:#dbe2e7;--paper:#ffffff;--panel:#f3f6f8;--accent:#1d4fd7;--fill:#1d4fd7;--on:#ffffff;--bad:#b3420f}@media (prefers-color-scheme:dark){svg{--ink:#e9eef3;--soft:#a5b2bd;--line:#4b5965;--hair:#2d3842;--paper:#161d25;--panel:#1a222b;--accent:#93b4ff;--fill:#2f5fe3;--on:#ffffff;--bad:#ff9d6b}}
+text{font:400 15px Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;fill:var(--ink)}.b{font-weight:600}.s{font-size:13px}.h{font-size:21px;font-weight:600}.q{fill:var(--soft)}.a{fill:var(--accent)}.w{fill:var(--bad)}.F{fill:var(--on)}.m{text-anchor:middle}.e{text-anchor:end}.i{fill:none;stroke:var(--soft);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}</style>
+<defs><marker id="n" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 .8 9 5 0 9.2z" fill="var(--soft)"/></marker><marker id="ac" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 .8 9 5 0 9.2z" fill="var(--accent)"/></marker><marker id="wa" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 .8 9 5 0 9.2z" fill="var(--bad)"/></marker></defs>
+<rect x=".5" y=".5" width="479" height="239" rx="12" fill="var(--paper)" stroke="var(--hair)"/>
+<rect x="20" y="54" width="120" height="130" rx="8" fill="none" stroke="var(--line)" stroke-width="1.6"/>
+<rect x="32" y="66" width="96" height="20" rx="8" fill="var(--fill)"/>
+<rect x="32" y="94" width="96" height="14" rx="8" fill="var(--panel)"/>
+<rect x="32" y="116" width="96" height="14" rx="8" fill="var(--panel)"/>
+<rect x="160" y="54" width="120" height="130" rx="8" fill="none" stroke="var(--line)" stroke-width="1.6"/>
+<rect x="172" y="66" width="96" height="20" rx="8" fill="var(--fill)"/>
+<rect x="172" y="102" width="96" height="14" rx="8" fill="none" stroke="var(--bad)" stroke-width="1.6"/>
+<rect x="172" y="140" width="70" height="14" rx="8" fill="none" stroke="var(--bad)" stroke-width="1.6"/>
+<path class="i" d="M284 109L304 109" style="stroke:var(--bad)" marker-end="url(#wa)"/>
+<path class="i" d="M284 147L304 147" style="stroke:var(--bad)" marker-end="url(#wa)"/>
+<text x="20" y="30" class="b">Different, or worse?</text>
+<text x="80" y="48" class="m q s">design</text>
+<text x="220" y="48" class="m q s">build</text>
+<text x="310" y="114" class="s">8 lower: who sees it?</text>
+<text x="310" y="152" class="s w">text is cut: repair</text>
+<text x="20" y="220" class="q s">Same state, same width, same text, or no comparison</text>
+</svg>

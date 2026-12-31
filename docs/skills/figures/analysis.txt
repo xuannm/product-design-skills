@@ -1,0 +1,160 @@
+== analysis-map 262 | One order in a shop seen in six ways: who wants what, how the work goes, which things there are, which states one thing has, which rule decides, who talks to whom.
+t 20 30 "One order, looked at from six sides" b
+dot 240 140 40 a
+t 240 145 "Order" mF
+box 20 60 140 44 "Who wants what?|use cases" s
+box 20 118 140 44 "How does it run?|process" s
+box 20 176 140 44 "Which things?|domain" s
+box 320 60 140 44 "Which state?|state machine" s
+box 320 118 140 44 "What decides?|rules" s
+box 320 176 140 44 "Who tells whom?|sequence" s
+line 162 86 206 118 q
+line 162 140 198 140 q
+line 162 196 206 164 q
+line 318 86 274 118 q
+line 318 140 282 140 q
+line 318 196 274 164 q
+t 240 248 "Where two views disagree, somebody has not decided yet" msq
+
+== requirements-analysis 240 | A wish, a red button please, is asked why twice and leads to a need: stop the machine before somebody is hurt. From the need lead several solutions.
+t 20 30 "Ask what the wish is for" b
+box 20 60 124 48 "“A red button,|please.”" s
+line 146 84 178 84 >
+t 161 76 "why?" msq
+box 182 60 124 48 "“To stop|the belt.”" s
+line 308 84 340 84 >
+t 323 76 "why?" msq
+box 344 60 116 48 "Nobody|gets hurt" as
+line 402 112 402 136 a>
+box 300 140 160 34 "Stops within 0.5 s" s
+t 310 196 "can be tested" sa
+line 82 112 82 136 wd
+t 20 156 "built as asked:" sw
+t 20 174 "red, and too slow" sw
+t 20 224 "The need outlives every solution" sq
+
+== business-process-model 250 | Two lanes, desk and finance. A request goes from the desk to finance, waits for four days, is approved in ten minutes and comes back.
+t 20 30 "Work takes minutes, waiting takes days" b
+line 20 50 460 50 q
+line 20 126 460 126 q
+line 20 206 460 206 q
+t 28 68 "Desk" sq
+t 28 144 "Finance" sq
+box 70 74 90 36 "Request" s
+box 200 144 100 36 "4 days" dsw
+box 326 144 96 36 "Approve" as
+line 115 112 115 162 196 162 w>
+line 302 162 322 162 >
+line 374 142 374 114 >
+box 334 74 80 36 "Pay" s
+t 374 198 "10 minutes" msa
+t 20 230 "Look at the lines between the lanes, not at the boxes" sq
+
+== business-rules-decision-model 244 | A table with two conditions and an outcome. Three combinations have an answer, the fourth is empty: late and damaged. Nobody has decided it.
+t 20 30 "The table shows what nobody decided" b
+box 20 50 140 32 "In time?" s
+box 164 50 140 32 "Damaged?" s
+box 308 50 152 32 "Refund" as
+t 90 106 "yes" m
+t 234 106 "no" m
+t 384 106 "full" m
+t 90 136 "yes" m
+t 234 136 "yes" m
+t 384 136 "full" m
+t 90 166 "no" m
+t 234 166 "no" m
+t 384 166 "none" m
+t 90 200 "no" m
+t 234 200 "yes" m
+box 314 180 140 30 "?" ow
+line 20 114 460 114 q
+line 20 144 460 144 q
+line 20 174 460 174 q
+t 20 232 "2 × 2 = 4 cases. Count them, and the hole shows." sq
+
+== domain-model 244 | Three departments say customer and mean three things: who pays, who uses, who signed. The model gives each its own name.
+t 20 30 "One word, three things" b
+dot 90 118 44 ow
+t 90 123 "“customer”" msw
+line 136 100 196 72 >
+line 136 118 196 118 >
+line 136 136 196 164 >
+t 166 74 "sales" msq
+box 200 54 120 36 "Payer" a
+box 200 100 120 36 "User" a
+box 200 146 120 36 "Signatory" a
+t 334 77 "0 or more users" s
+t 334 123 "exactly 1 payer" s
+t 334 169 "signs 1 contract" s
+t 20 222 "Ask both ways: can one exist without the other?" sq
+
+== state-machine-model 250 | An order goes from requested to approved to paid. A table of states and events has two empty cells: cancelled while approved, and cancelled when paid.
+t 20 30 "What may happen in which state?" b
+box 20 50 110 34 "Requested" 
+box 185 50 110 34 "Approved" a
+box 350 50 110 34 "Paid"
+line 132 67 181 67 >
+line 297 67 346 67 >
+line 20 108 460 108 q
+t 250 130 "approve" msq
+t 390 130 "cancel" msq
+t 20 156 "Requested" s
+t 250 156 "Approved" ms
+t 390 156 "Cancelled" ms
+t 20 184 "Approved" s
+t 250 184 "ignored" ms
+box 344 168 92 24 "?" ow
+t 20 212 "Paid" s
+t 250 212 "not possible" ms
+box 344 196 92 24 "?" ow
+t 20 238 "Empty cells are questions nobody asked" sq
+
+== sequence-model 250 | Three parties exchange messages in time. A request to the bank gets no answer. The question is what the customer sees meanwhile.
+t 20 30 "What if no answer comes?" b
+box 20 48 90 30 "Customer" s
+box 195 48 90 30 "Shop" s
+box 370 48 90 30 "Bank" s
+line 65 80 65 236 qd
+line 240 80 240 236 qd
+line 415 80 415 236 qd
+line 67 108 236 108 a>
+t 152 101 "pay" ms
+line 242 138 411 138 a>
+t 327 131 "charge" ms
+line 411 170 300 170 wd
+t 290 176 "✕" w
+t 348 162 "silence" msw
+line 236 212 69 212 w>
+t 152 204 "sees what?" msw
+
+== use-case-model 244 | Inside the border of a system stand three goals, outside the people and the bank. Log in is a step and no goal, and stands crossed out.
+t 20 30 "Goals inside, people outside" b
+box 140 50 200 174 "" o
+t 240 70 "Tool library" msq
+dot 60 120 9 o
+line 60 130 60 156 
+line 46 140 74 140
+t 60 178 "Member" ms
+box 160 82 160 32 "Borrow a tool" as
+box 160 122 160 32 "Report damage" as
+box 160 170 160 32 "Log in" osw
+line 78 124 156 100
+line 78 134 156 138
+box 376 92 84 36 "Bank" s
+line 374 108 324 100
+t 240 218 "a step, no goal" msw
+
+== nonfunctional-requirements 236 | The word fast becomes a sentence with a condition, an event, a figure and a way to test it.
+t 20 30 "“It has to be fast”" b
+box 20 54 104 56 "When?|Monday, 8 am" s
+box 132 54 104 56 "What?|a search" s
+box 244 54 104 56 "How well?|within 2 s" as
+box 356 54 104 56 "How often?|95 of 100" as
+line 72 116 72 136 q
+line 184 116 184 136 q
+line 296 116 296 136 q
+line 408 116 408 136 q
+line 72 136 408 136 q
+line 240 136 240 154 a>
+box 130 158 220 34 "a test can say yes or no" o
+t 20 220 "Nobody argues about 2 s. Everybody argues about fast." sq

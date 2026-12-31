@@ -1,0 +1,280 @@
+== user-interviews 216 | Two questions side by side. Would you use it leads to a guess about the future. Tell me about last Tuesday leads to a real case with place, reason and trouble.
+t 20 30 "What you ask decides what you hear" b
+box 20 48 210 40 "“Would you use this?”" ow
+box 250 48 210 40 "“Tell me about last time.”" a
+line 125 90 125 112 w>
+line 355 90 355 112 a>
+t 125 136 "a polite guess" mw
+t 125 156 "about the future" mqs
+box 250 118 210 78 "Tuesday, in the shop,|the list was wrong,|so I phoned instead" s
+
+== diary-study 220 | The same two weeks twice: the daily notes go up and down, the memory at the end keeps only the peak and the last day.
+t 20 30 "Two weeks, twice told" b
+curve 30 120 70 90 110 128 150 70 190 122 230 135 270 60 310 118 350 104 390 128 440 86 a
+dot 70 90 4 a
+dot 150 70 4 a
+dot 270 60 4 a
+dot 440 86 4 a
+line 30 150 450 150 q
+t 30 172 "day 1" sq
+t 450 172 "day 14" esq
+t 30 58 "notes of the same evening" sa
+line 270 198 440 198 qd
+dot 270 198 6 w
+dot 440 198 6 w
+t 256 203 "memory keeps the peak and the end" esw
+
+== survey-design 224 | A path read from right to left: first the decision, then the figure it needs, then the question. A question without a decision is left out.
+t 20 30 "Written backwards" b
+box 20 56 120 56 "Question"
+box 180 56 120 56 "Figure|it gives"
+box 340 56 120 56 "Decision|it changes" a
+line 338 84 304 84 a>
+line 178 84 144 84 a>
+t 400 134 "begin here" msa
+box 20 156 120 44 "Nice to know" ow
+line 144 178 300 178 wd>
+t 312 183 "no decision: leave it out" sw
+
+== card-sorting 232 | The same six cards sorted twice. The company makes the groups Cards and Payments. A customer makes the groups I lost something and I want to pay.
+t 20 30 "The same cards, two heads" b
+t 20 58 "The company" sq
+box 20 68 100 70 "Card|New card|Block card" so
+box 130 68 100 70 "Payment|Transfer|Refund" so
+t 75 160 "Cards" mq
+t 180 160 "Payments" mq
+t 250 58 "A customer" sa
+box 250 68 100 70 "Block card|New card|Refund" s
+box 360 68 100 70 "Card|Payment|Transfer" s
+t 300 160 "Trouble" ma
+t 410 160 "Paying" ma
+line 20 180 460 180 q
+t 240 208 "A menu follows the head of the person who searches" ms
+
+== usability-test-plan 250 | A curve: the first five participants show most of the faults that many people meet. A second task is measuring, for which many people are needed.
+t 20 30 "Finding faults, or measuring?" b
+line 50 60 50 190 450 190 q
+curve 50 190 95 142 140 112 185 95 230 85 300 77 440 70 a
+dot 230 85 6 a
+line 230 92 230 190 ad
+t 230 210 "5 people" msa
+t 250 116 "most faults that" s
+t 250 133 "many people meet" s
+t 440 210 "15" mqs
+t 60 58 "faults found" sq
+t 20 236 "A percentage needs 40 people and more, working in silence." sq
+
+== behavior-analytics-review 236 | A funnel of four steps, 100, 82, 44 and 40 people. The place of the loss is known. Three possible reasons are guesses.
+t 20 30 "The number shows where, never why" b
+box 20 54 80 120 "100"
+box 112 76 80 98 "82"
+box 204 121 80 53 "44" a
+box 296 126 80 48 "40"
+line 196 66 240 112 w>
+t 200 58 "here: a finding" sw
+t 60 194 "Basket" msq
+t 152 194 "Address" msq
+t 244 194 "Payment" msq
+t 336 194 "Done" msq
+t 390 92 "Why?" b
+t 390 114 "form?" sq
+t 390 132 "price?" sq
+t 390 150 "trust?" sq
+t 20 222 "Three guesses, each with a way to rule it out" s
+
+== tree-testing 236 | A menu as a bare tree. The right path goes over Billing to Receipts. Most people open Account first and have to come back.
+t 20 30 "Only words, so the fault is in the words" b
+box 185 48 110 34 "Home" o
+box 40 112 120 34 "Account" ow
+box 180 112 120 34 "Billing" a
+box 320 112 120 34 "Help" o
+box 180 180 120 34 "Receipts" a
+line 200 84 104 108 w>
+line 240 84 240 108 a>
+line 280 84 376 108 q
+line 240 148 240 176 a>
+t 100 168 "7 of 10 begin here" msw
+t 100 186 "and turn back" msw
+
+== ab-test-plan 240 | The measured difference over three weeks swings widely in the first days and comes to rest near zero. Whoever stops at the early peak finds an effect that is not there.
+t 20 30 "Whoever looks daily, stops at a lucky day" b
+line 40 130 450 130 q
+curve 40 130 65 92 90 70 120 108 150 158 185 146 220 118 260 124 300 136 350 128 400 131 450 129 a
+dot 90 70 6 w
+t 104 64 "stopped here: “it works!”" sw
+line 450 56 450 196 ad
+t 442 80 "planned end" esa
+t 40 212 "day 1" sq
+t 450 212 "day 21" esq
+t 40 178 "no difference is the line" sq
+
+== design-benchmark-research 230 | Four products compared on the same points. All four do the first thing, which makes it a habit and no proof. Nobody does the third, which may be a chance.
+t 20 30 "What all do is a habit, not a proof" b
+t 214 58 "A" mq
+t 264 58 "B" mq
+t 314 58 "C" mq
+t 364 58 "D" mq
+t 20 90 "Names first"
+t 20 130 "Start with amount"
+t 20 170 "Undo a split"
+dot 214 85 9 a
+dot 264 85 9 a
+dot 314 85 9 a
+dot 364 85 9 a
+dot 214 125 9 o
+dot 264 125 9 a
+dot 314 125 9 o
+dot 364 125 9 o
+dot 214 165 9 o
+dot 264 165 9 o
+dot 314 165 9 o
+dot 364 165 9 o
+t 386 90 "habit" sq
+t 386 130 "a bet" sq
+t 386 170 "a chance?" sa
+t 20 212 "Same points for all, a source for each dot" sq
+
+== cognitive-walkthrough-goms 236 | Four gates a newcomer passes at each step: want it, see it, recognise it, notice that it worked. Here the third gate is closed because the button is called Preferences.
+t 20 30 "Four gates at every step" b
+box 20 60 95 60 "Do they|want it?" 
+box 130 60 95 60 "Do they|see it?"
+box 240 60 105 60 "Do they|recognise it?" ow
+box 360 60 100 60 "Do they see|it worked?" do
+line 115 90 126 90 >
+line 225 90 236 90 >
+line 350 74 350 106 kw
+t 292 144 "“Preferences”" mw
+t 292 162 "they look for “Messages”" msw
+line 20 184 460 184 q
+t 20 212 "Time of an expert: point 1.1 s + think 1.35 s + press 0.2 s" s
+
+== qualitative-analysis 240 | Many quotes are first grouped, then raised to a statement. A quote that contradicts stays beside it and changes the statement.
+t 20 30 "From quotes to a theme" b
+box 20 56 130 30 "“I wait all day”" s
+box 20 94 130 30 "“it says 8 to 18”" s
+box 20 132 130 30 "“I asked my mum”" s
+box 20 180 130 30 "“I don’t mind”" so
+box 190 92 90 34 "Delivery" ow
+t 235 144 "a drawer" msw
+line 152 109 186 109 >
+line 284 109 312 109 >
+box 316 68 144 82 "They plan the day|around a time|they don’t trust" as
+t 388 168 "a theme" msa
+line 152 195 388 195 388 174 d>
+t 200 214 "speaks against it: for whom is it not so?" sq
+
+== ux-statistics 220 | Eight of ten people succeeded. The range that fits this goes from 48 to 95 per cent. With 80 of 100 it goes only from 71 to 87.
+t 20 30 "80 % is not 80 %" b
+line 130 160 450 160 q
+t 130 180 "40 %" msq
+t 290 180 "70 %" msq
+t 450 180 "100 %" msq
+t 20 84 "8 of 10"
+line 173 79 423 79 wk
+dot 343 79 6 w
+t 300 64 "48 to 95" msw
+t 20 134 "80 of 100"
+line 295 129 381 129 ak
+dot 343 129 6 a
+t 338 114 "71 to 87" msa
+t 20 206 "The bar is what the truth may be" sq
+
+== research-synthesis 236 | A survey says the export is loved, the data says hardly anybody uses it. Asked who took part, both are right: the survey went to administrators only.
+t 20 30 "Two sources disagree. Who was asked?" b
+box 20 54 200 48 "Survey:|“the export is great”" s
+box 260 54 200 48 "Data:|3 % use the export" s
+line 224 78 256 78 w<>
+line 120 104 200 144 >
+line 360 104 280 144 >
+box 130 148 220 52 "Administrators love it.|The others never see it." as
+t 240 222 "Never an average of the two" msq
+
+== research-review 244 | A sentence taken apart into who, what, how often and why. The first two are carried by evidence, the last two are not.
+t 20 30 "“Users want dark mode”" b
+box 20 56 100 40 "Who" a
+box 130 56 100 40 "What" a
+box 240 56 100 40 "How often" ow
+box 350 56 110 40 "Why" ow
+t 70 118 "night workers" ms
+t 180 118 "asked for it" ms
+t 290 118 "3 of 8" msw
+t 405 118 "nobody asked" msw
+line 20 140 460 140 q
+t 20 168 "Easy to take back?" 
+t 220 168 "Enough to try it." a
+t 20 196 "Hard to take back?"
+t 220 196 "Ask first, why at night." w
+t 20 226 "The decision sets how much proof is needed" sq
+
+== persona-jtbd 236 | Two people of different age and income share one job and need the same design. Two people of the same age have different jobs and need different ones.
+t 20 30 "Alike is who tries to do the same" b
+dot 70 78 16 o
+dot 70 148 16 o
+dot 70 208 16 o
+t 100 83 "Ana, 24, student" s
+t 100 153 "Karl, 61, manager" s
+t 100 213 "Lea, 24, student" s
+box 290 92 170 48 "Move the work of|a sick colleague" as
+box 290 186 170 40 "See my own hours" s
+line 224 80 286 106 a>
+line 232 148 286 126 a>
+line 224 208 286 206 >
+
+== journey-map-service-blueprint 250 | Above a line the parcel return as the customer sees it, with a drop in mood while waiting. Below the line the cause: a stamp that waits three days between two teams.
+t 20 30 "The bad moment begins behind the line" b
+curve 40 78 130 70 220 84 320 128 440 92 a
+dot 320 128 6 w
+t 52 60 "send it back" sq
+t 334 146 "where is my money?" sw
+line 20 166 460 166 d
+t 20 160 "seen" sq
+t 20 184 "not seen" sq
+box 90 194 110 38 "Goods in" s
+box 260 194 120 38 "3 days: stamp" sow
+line 202 213 256 213 w>
+line 320 190 320 156 w>
+
+== ux-metrics-heart 236 | From a goal to a sign to a measure. A second measure watches that nothing gets worse. Starting from the figures at hand is the wrong way round.
+t 20 30 "Goal, sign, measure" b
+box 20 54 126 60 "Goal|plan the week|calmly" s
+box 177 54 126 60 "Sign|a plan gets|finished" s
+box 334 54 126 60 "Measure|plans finished|per week" as
+line 148 84 173 84 a>
+line 305 84 330 84 a>
+line 397 118 397 146 d
+box 334 150 126 44 "Must not rise:|calls for help" so
+box 20 150 180 44 "“Time in app”|is easy to count" sow
+t 110 216 "easy is not the same as useful" msw
+
+== findings-presentation 232 | Forty findings are sorted by one question: does it bear on the decision? Four remain, one of them speaks against the plan. The rest goes to the appendix.
+t 20 30 "Forty findings, one decision" b
+box 20 60 110 110 "40 findings"
+line 134 114 176 114 >
+t 225 108 "Does it bear" ms
+t 225 126 "on the decision?" ms
+line 276 106 306 84 a>
+line 276 132 306 172 >
+box 310 52 38 38 "+" a
+box 354 52 38 38 "+" a
+box 398 52 38 38 "+" a
+box 354 96 38 38 "−" ow
+t 400 121 "against us," sw
+t 400 136 "and shown" sw
+box 310 156 126 34 "Appendix: 36" so
+t 20 214 "Leave out what is beside the point, never what is against it" sq
+
+== research-repository 232 | A chain from evidence to insight to decision to requirement. New evidence against the insight shows at once which two requirements rest on it.
+t 20 30 "What rests on what" b
+box 20 90 96 44 "Evidence" s
+box 138 90 96 44 "Insight" sow
+box 256 90 96 44 "Decision" s
+box 374 60 86 40 "REQ-12" sa
+box 374 124 86 40 "REQ-31" sa
+line 118 112 134 112 >
+line 236 112 252 112 >
+line 354 106 370 86 >
+line 354 118 370 140 >
+box 118 172 136 40 "New test: not so" sow
+line 186 168 186 138 w>
+t 274 197 "look at these two again" sw
+line 416 184 416 168 w>

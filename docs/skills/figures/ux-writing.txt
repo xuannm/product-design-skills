@@ -1,0 +1,31 @@
+== ux-writing 236 | A message in three parts: what happened, what it means for you, what you can do. Beside it the usual sentence that says none of it.
+t 20 30 "What happened, and what now?" b
+box 20 54 160 116 "Error 402.|Operation|failed." ow
+box 210 54 250 34 "Your card has expired." s
+box 210 94 250 34 "Your seats are held until 18:00." s
+box 210 134 250 36 "Use another card" a
+line 184 112 206 112 >
+t 20 206 "Words come from what the system really does" sq
+
+== writing-review 236 | Three screens in order. The button says Save, the next says Submit, the message says Sent. Each sentence is fine alone, together they leave a doubt.
+t 20 30 "Each word fine, together a doubt" b
+box 20 60 120 56 "button|“Save”" s
+box 180 60 120 56 "next screen|“Submit”" s
+box 340 60 120 56 "message|“Sent”" s
+line 142 88 176 88 w>
+line 302 88 336 88 w>
+t 240 146 "Saved, or sent? To whom?" mw
+box 160 164 160 30 "“Send” · “Sent”" as
+t 20 220 "Read in the order in which people meet it" sq
+
+== figma-english-editor 232 | The text in the frame is repaired in place. Before writing the place, the room and the neighbours are read, after writing it is read back.
+t 20 30 "Repair in place, then read it back" b
+box 20 60 100 56 "Read|and around it" s
+box 136 60 100 56 "Does it fit?|28 letters" s
+box 252 60 100 56 "Write|only this" as
+box 368 60 92 56 "Read back" s
+line 121 88 134 88 >
+line 237 88 250 88 >
+line 353 88 366 88 >
+t 20 156 "All other layers stay untouched" 
+t 20 206 "Which part? One frame, one page or all, is asked first" sq

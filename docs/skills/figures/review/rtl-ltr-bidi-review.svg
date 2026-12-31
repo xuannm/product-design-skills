@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="280" viewBox="0 0 480 240" role="img" aria-label="In an Arabic screen the arrow back turns round and the bar fills from the right. The clock, the telephone number and the play sign stay.">
+<style>svg{--ink:#15202b;--soft:#51606d;--line:#b9c4cd;--hair:#dbe2e7;--paper:#ffffff;--panel:#f3f6f8;--accent:#1d4fd7;--fill:#1d4fd7;--on:#ffffff;--bad:#b3420f}@media (prefers-color-scheme:dark){svg{--ink:#e9eef3;--soft:#a5b2bd;--line:#4b5965;--hair:#2d3842;--paper:#161d25;--panel:#1a222b;--accent:#93b4ff;--fill:#2f5fe3;--on:#ffffff;--bad:#ff9d6b}}
+text{font:400 15px Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;fill:var(--ink)}.b{font-weight:600}.s{font-size:13px}.h{font-size:21px;font-weight:600}.q{fill:var(--soft)}.a{fill:var(--accent)}.w{fill:var(--bad)}.F{fill:var(--on)}.m{text-anchor:middle}.e{text-anchor:end}.i{fill:none;stroke:var(--soft);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}</style>
+<defs><marker id="n" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 .8 9 5 0 9.2z" fill="var(--soft)"/></marker><marker id="ac" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 .8 9 5 0 9.2z" fill="var(--accent)"/></marker><marker id="wa" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 .8 9 5 0 9.2z" fill="var(--bad)"/></marker></defs>
+<rect x=".5" y=".5" width="479" height="239" rx="12" fill="var(--paper)" stroke="var(--hair)"/>
+<rect x="20" y="56" width="200" height="110" rx="8" fill="none" stroke="var(--accent)" stroke-width="1.6"/>
+<path class="i" d="M60 86L140 86" style="stroke:var(--accent)" marker-end="url(#ac)"/>
+<path class="i" d="M60 116L180 116" style="stroke:var(--line)"/>
+<path class="i" d="M110 116L180 116" style="stroke:var(--accent);stroke-width:3"/>
+<rect x="260" y="56" width="200" height="110" rx="8" fill="none" stroke="var(--line)" stroke-width="1.6"/>
+<circle cx="300" cy="92" r="16" fill="var(--paper)" stroke="var(--soft)" stroke-width="1.8"/>
+<path class="i" d="M300 92L300 82" style="stroke:var(--soft)"/>
+<path class="i" d="M300 92L308 92" style="stroke:var(--soft)"/>
+<path class="i" d="M340 82 L358 92 L340 102 Z" style="stroke:var(--soft)"/>
+<text x="20" y="30" class="b">What follows the reading turns. The world stays.</text>
+<text x="120" y="50" class="a m s">turns</text>
+<text x="180" y="91" class="m s">back</text>
+<text x="120" y="150" class="m q s">order, lists, sliders</text>
+<text x="360" y="50" class="m q s">stays</text>
+<text x="416" y="97" class="m s">+971 4</text>
+<text x="360" y="150" class="m q s">clock, play, numbers, map</text>
+<text x="20" y="206" class="s">Mixed lines are the hard part: a name in Latin letters</text>
+<text x="20" y="226" class="s">inside an Arabic sentence</text>
+</svg>

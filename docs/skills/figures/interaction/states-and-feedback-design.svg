@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="291" viewBox="0 0 480 250" role="img" aria-label="One screen in six states: ideal, empty, loading, partly there, too much, failed. Only the first is usually drawn.">
+<style>svg{--ink:#15202b;--soft:#51606d;--line:#b9c4cd;--hair:#dbe2e7;--paper:#ffffff;--panel:#f3f6f8;--accent:#1d4fd7;--fill:#1d4fd7;--on:#ffffff;--bad:#b3420f}@media (prefers-color-scheme:dark){svg{--ink:#e9eef3;--soft:#a5b2bd;--line:#4b5965;--hair:#2d3842;--paper:#161d25;--panel:#1a222b;--accent:#93b4ff;--fill:#2f5fe3;--on:#ffffff;--bad:#ff9d6b}}
+text{font:400 15px Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;fill:var(--ink)}.b{font-weight:600}.s{font-size:13px}.h{font-size:21px;font-weight:600}.q{fill:var(--soft)}.a{fill:var(--accent)}.w{fill:var(--bad)}.F{fill:var(--on)}.m{text-anchor:middle}.e{text-anchor:end}.i{fill:none;stroke:var(--soft);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}</style>
+<defs><marker id="n" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 .8 9 5 0 9.2z" fill="var(--soft)"/></marker><marker id="ac" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 .8 9 5 0 9.2z" fill="var(--accent)"/></marker><marker id="wa" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 .8 9 5 0 9.2z" fill="var(--bad)"/></marker></defs>
+<rect x=".5" y=".5" width="479" height="249" rx="12" fill="var(--paper)" stroke="var(--hair)"/>
+<rect x="20" y="50" width="140" height="70" rx="8" fill="var(--fill)"/>
+<rect x="170" y="50" width="140" height="70" rx="8" fill="none" stroke="var(--line)" stroke-width="1.6" stroke-dasharray="5 5"/>
+<rect x="320" y="50" width="140" height="70" rx="8" fill="none" stroke="var(--line)" stroke-width="1.6" stroke-dasharray="5 5"/>
+<rect x="20" y="134" width="140" height="70" rx="8" fill="none" stroke="var(--line)" stroke-width="1.6" stroke-dasharray="5 5"/>
+<rect x="170" y="134" width="140" height="70" rx="8" fill="none" stroke="var(--line)" stroke-width="1.6" stroke-dasharray="5 5"/>
+<rect x="320" y="134" width="140" height="70" rx="8" fill="none" stroke="var(--bad)" stroke-width="1.6" stroke-dasharray="5 5"/>
+<text x="20" y="30" class="b">Five states nobody drew</text>
+<text x="90" y="90.2" class="F m">Ideal</text>
+<text x="240" y="81" class="m s">Empty</text>
+<text x="240" y="98" class="m s">What is this for?</text>
+<text x="390" y="81" class="m s">Loading</text>
+<text x="390" y="98" class="m s">still there?</text>
+<text x="90" y="165.1" class="m s">Half there</text>
+<text x="90" y="182.1" class="m s">which half?</text>
+<text x="240" y="165.1" class="m s">Too much</text>
+<text x="240" y="182.1" class="m s">names of 60 letters</text>
+<text x="390" y="165.1" class="m s w">Failed</text>
+<text x="390" y="182.1" class="m s w">what is safe?</text>
+<text x="20" y="232" class="q s">Ideal is a state like the others, only rarer than you think</text>
+</svg>

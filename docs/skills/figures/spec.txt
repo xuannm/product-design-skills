@@ -1,0 +1,107 @@
+== use-case-writer 240 | A straight line of steps with two branches: another way that comes back, and a failure that ends well or badly but with a stated end.
+t 20 30 "A story with all its endings" b
+dot 50 84 11 a
+dot 150 84 11 a
+dot 250 84 11 a
+dot 350 84 11 a
+line 63 84 135 84 a>
+line 163 84 235 84 a>
+line 263 84 335 84 a>
+t 350 62 "goal" msa
+curve 150 98 200 136 246 100 >
+t 200 150 "another way, and back" msq
+line 350 98 350 150 w>
+t 350 172 "fails: what is" msw
+t 350 188 "true now?" msw
+t 20 222 "Each step: one person or the system, one act" sq
+
+== spec-writer 240 | A designer's picture becomes sentences with one behaviour each, a number and a test. What the picture does not show becomes a question with a name.
+t 20 30 "One sentence, one behaviour, one test" b
+box 20 56 96 110 "the picture" o
+line 118 86 146 86 >
+line 118 136 146 136 w>
+box 150 54 310 56 "REQ-07: After 3 wrong codes the|entry shall be locked for 15 min." s
+t 305 128 "a tester can say yes or no" msa
+box 150 140 310 34 "To confirm: who unlocks it? (Mai)" osw
+t 20 212 "What is not in the picture is asked, never invented" sq
+
+== abnormal-case-finder 244 | Paying is held against five sides: person, device, network, data, time. Each gives a case. Three of thirty matter.
+t 20 30 "Turn one thing at a time" b
+box 180 88 120 50 "Pay" a
+box 20 52 130 34 "presses twice" os
+box 20 96 130 34 "two devices" os
+box 20 140 130 34 "network goes" os
+box 330 52 130 34 "0.00 to pay" os
+box 330 96 130 34 "midnight" os
+box 330 140 130 34 "card replaced" os
+line 152 69 178 96 q
+line 152 113 178 113 q
+line 152 157 178 130 q
+line 328 69 302 96 q
+line 328 113 302 113 q
+line 328 157 302 130 q
+t 20 204 "Can it happen here? Does anybody see it?" s
+t 20 226 "Twice yes, and it stays. Three good cases beat thirty." sq
+
+== spec-traceability 240 | Requirements on the left, screens on the right, joined by lines. One requirement has no screen, one screen has no requirement.
+t 20 30 "Two holes, seen at once" b
+box 40 54 120 30 "REQ-01" s
+box 40 92 120 30 "REQ-02" s
+box 40 130 120 30 "REQ-03" osw
+box 320 54 120 30 "Basket" s
+box 320 92 120 30 "Payment" s
+box 320 130 120 30 "Coupon" osw
+line 162 69 316 69 a
+line 162 107 316 107 a
+line 162 76 316 100 a
+t 100 182 "nobody drew it" msw
+t 380 182 "nobody asked for it" msw
+t 20 222 "A line proves the link, not that it is right" sq
+
+== design-baseline 232 | A design keeps moving along a line. At one point it is frozen with a name and a list of its contents. The line goes on.
+t 20 30 "A point one can measure from" b
+curve 30 100 100 84 180 110 260 90 340 106 450 80 a>
+dot 180 110 8 a
+line 180 122 180 140 q
+box 90 144 180 44 "Checkout 2.1|14 March, 38 frames" as
+t 262 64 "work goes on" sq
+t 20 216 "Without a fixed point, “changed” has no meaning" sq
+
+== design-change-log 240 | Seven differences in the file are one change for people: a card can now be stored. The machine finds the differences, a person gives the reason.
+t 20 30 "Seven differences, one change" b
+dot 40 70 6 q
+dot 62 88 6 q
+dot 40 106 6 q
+dot 84 70 6 q
+dot 84 106 6 q
+dot 62 124 6 q
+dot 106 88 6 q
+t 72 156 "found by a script" msq
+line 126 96 164 96 a>
+box 170 56 290 78 "CHG-012: A card can be stored.|Why: many type it every month.|Who: Ola. Touches: spec, help." s
+t 315 156 "why: only a person knows" msa
+t 20 196 "“Reason not known” is an honest entry" s
+t 20 218 "It answers one question: do I have to do something?" sq
+
+== design-decision-record 240 | Two options on a scale with their reasons. One was chosen. Beside it stands what would open the question again.
+t 20 30 "Not only what, but against what" b
+box 20 56 200 70 "Price first|+ fewer turn back (test)|− account asked later" as
+box 260 56 200 70 "Account first|+ easy to save|− 3 of 8 left" os
+t 120 146 "chosen, by Ines" msa
+box 20 160 440 34 "Open it again when: guests can pay without an account" s
+t 20 222 "In a year nobody remembers why. Except this page." sq
+
+== design-release-notes 236 | A page for people in a hurry: what is new, what you must do, and what is open come first, the pictures before and after later.
+t 20 30 "The first page is enough" b
+box 20 52 130 140 "" o
+box 30 62 110 34 "3 changes" as
+box 30 100 110 34 "you must…" as
+box 30 138 110 34 "open" s
+line 156 122 186 122 >
+box 192 52 80 140 "before" s
+box 284 52 80 140 "" s
+t 324 180 "after" ms
+box 294 100 60 26 "1" ow
+t 380 118 "marked" sw
+t 380 134 "in place" sw
+t 20 218 "Who stops after page one knows what to do" sq
