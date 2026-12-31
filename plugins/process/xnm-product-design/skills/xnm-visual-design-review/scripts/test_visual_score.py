@@ -16,7 +16,7 @@ def check(name, ok, seen=""):
 
 
 def review(version, value=3, gates="pass", major=(), **k):
-    x = {"version": version, "reviewer": "separate session", "pictures": ["a.png"], "gates": [{"name": "main task", "result": "pass", "evidence": "run"}, {"name": "text readable", "result": gates, "evidence": "BRC-11"}],
+    x = {"version": version, "reviewer": "separate session", "pictures": ["a.png"], "gates": [{"key": k, "result": gates if k == "readable" else "pass", "evidence": "seen"} for k in v.GATES],
          "scores": {c: {"value": value, "seen": "something"} for c in v.WEIGHTS}, "findings": [{"id": m, "level": "major", "where": "top", "seen": "x"} for m in major]}
     x.update(k)
     return x
@@ -39,7 +39,7 @@ with tempfile.TemporaryDirectory() as t:
     code, out = run(review("r1"))
     check("three everywhere gives 75", code == 0 and "75.0 of 100" in out and "an estimate" in out, out)
     code, out = run(review("r1", 4, "fail"))
-    check("full points do not make up for a failed gate", code == 1 and "GATE FAILED: text readable" in out and "not ready" in out, out)
+    check("full points do not make up for a failed gate", code == 1 and "GATE FAILED: readable" in out and "not ready" in out, out)
     code, out = run(review("r1", 4, findings=[{"id": "F1", "level": "critical", "where": "x", "seen": "y"}]))
     check("nor for a critical finding", code == 1 and "not ready" in out, out)
     code, out = run(review("r1", pictures=[]))
@@ -52,7 +52,44 @@ with tempfile.TemporaryDirectory() as t:
     code, out = run(review("r1", scores=old), review("r2"))
     check("points of the two kinds are not compared", code == 2 and "not compared" in out, out)
     check("the ten criteria add up to 100", sum(v.WEIGHTS.values()) == 100 and len(v.WEIGHTS) == 10)
-    check("no gates at all is said", "no gate was named" in run(dict(review("r1"), gates=[]))[1])
+    def without(x, *keys):
+        return dict(x, gates=[g for g in x["gates"] if g["key"] not in keys])
+
+    def level(out):
+        return next((l for l in out.split("\n") if "level:" in l), "")
+
+    for left in list(v.GATES):
+        code, out = run(without(review("r1", 4), left))
+        check("left out: %s, so no level and no exit code 0" % left, code == 3 and "not in the file, so not checked: %s" % left in out and "level: open" in level(out) and left in level(out) and "distinctive" not in level(out), out)
+    code, out = run(dict(review("r1", 4), gates=[]))
+    check("no gates at all: all nine are missing", code == 3 and "level: open" in out and all(k in out for k in v.GATES), out)
+    code, out = run(dict(review("r1", 4), gates=[{"name": "text readable", "result": "pass", "evidence": "x"}, {"name": "pretty", "result": "pass", "evidence": "x"}]))
+    check("a gate worded another way does not pass for a required one", code == 3 and "readable" in level(out), out)
+    code, out = run(without(review("r1", 4, "fail"), "task"))
+    check("a failed gate counts, also when another is missing", code == 1 and "not yet correct" in level(out), out)
+    code, out = run(review("r1", 2, major=["F1"]), without(review("r2", 4), "input"))
+    check("goal reached with a gate missing: no stop, and the gate is named", code == 3 and "Stop" not in out and "first check input" in out, out)
+    code, out = run(review("r1", 3, "fail"), without(review("r2", 3), "readable"))
+    check("a failed gate is not repaired by leaving it out", "Keep: r1" in out and "not checked again for: readable" in out and code == 1, out)
+    one_window = review("r1", 4)
+    one_window["gates"][3] = {"key": "windows", "result": "not applicable", "why": "a screen on one device"}
+    code, out = run(one_window)
+    check("a gate that does not apply, with its reason, holds nothing up", code == 0 and "does not apply: windows" in out and "level: distinctive" in out, out)
+    for name, g in (("without a reason", {"key": "windows", "result": "not applicable"}), ("that holds for every design", {"key": "readable", "result": "not applicable", "why": "x"})):
+        check("not applicable is refused for a gate " + name, run(dict(without(review("r1"), g["key"]), gates=without(review("r1"), g["key"])["gates"] + [g]))[0] == 2)
+    twice = review("r1")
+    check("the same gate twice is refused", run(dict(twice, gates=twice["gates"] + [{"key": "Readable", "result": "fail", "evidence": "x"}]))[0] == 2)
+    check("a gate without key and name is refused", run(dict(twice, gates=twice["gates"] + [{"result": "pass", "evidence": "x"}]))[0] == 2)
+    (t / "own.json").write_text('["no web fonts"]')
+    own = ("--gates", str(t / "own.json"))
+    check("a gate of the project is required too", run(review("r1", 4), options=own)[0] == 3)
+    code, out = run(dict(twice, gates=twice["gates"] + [{"name": "No web fonts", "result": "pass", "evidence": "x"}]), options=own)
+    check("and passes when it was checked", code == 0, out)
+    assets = pathlib.Path(v.__file__).resolve().parent.parent / "assets"
+    code, out = run(twice, options=("--gates", str(assets / "Visual-Review-Config.example.xlsx")))
+    check("gates of the project's workbook", code == 3 and "GAT-01, GAT-02" in out, out)
+    check("an empty workbook adds none", run(twice, options=("--gates", str(assets / "Visual-Review-Config.xlsx")))[0] == 0)
+    check("a workbook that is not there is said", run(twice, options=("--gates", str(t / "no.xlsx")))[0] == 2)
     for name, change in (("a value of 5", {"scores": dict(review("x")["scores"], colour={"value": 5, "seen": "x"})}), ("points without what was seen", {"scores": dict(review("x")["scores"], colour={"value": 3, "seen": " "})}),
                          ("an unknown criterion", {"scores": {"wow": {"value": 3, "seen": "x"}}}), ("a reviewer nobody knows", {"reviewer": "an expert panel"}), ("a gate without evidence", {"gates": [{"name": "a", "result": "pass"}]})):
         check(name + " is refused", run(dict(review("r1"), **change))[0] == 2)
@@ -100,9 +137,11 @@ with tempfile.TemporaryDirectory() as t:
         check("level: " + name, want in out, out)
     out = one("lv", lambda s: s.update(finish={"skip": "not checked", "why": "x"}))[1]
     check("level: what was not looked at is not claimed", "level: correct at least; for polished not checked: finish" in out, out)
+    out = one("lv", lambda s: s.update(rhythm={"value": 2, "seen": "x"}, finish={"skip": "not checked", "why": "x"}))[1]
+    check("level: one weak line and one not looked at is not 'one line short'", "one line short" not in out and "level: correct" in out, out)
     out = one("lv", lambda s: s.update(originality={"skip": "not applicable", "why": "a payment page"}))[1]
     check("level: originality left out gives polished", "level: polished" in out and "originality (not applicable)" in out, out)
-r = {"points": 90, "left": {}, "scores": {c: 4 for c in v.WEIGHTS}, "open": {l: [] for l in v.LEVELS}, "gates": {"pass": ["a"], "fail": ["b"], "not checked": []}}
+r = {"points": 90, "left": {}, "scores": {c: 4 for c in v.WEIGHTS}, "open": {l: [] for l in v.LEVELS}, "missing": [], "gates": {"pass": ["a"], "fail": ["b"], "not checked": []}}
 check("level: a failed gate is not yet correct", v.level(r) == "not yet correct")
 r["gates"].update(fail=[], **{"not checked": ["b"]})
 check("level: an unchecked gate leaves it open", v.level(r).startswith("open"))

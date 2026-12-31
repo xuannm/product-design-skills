@@ -13,7 +13,7 @@ Best: a session of its own, or a person, that gets the brief, the limits, the ag
 
 ## Order of the review
 1. **First seconds:** what is seen first, second, third; what is this; whom is it for; one word for the impression.
-2. **Gates**, each `pass`, `fail` or `not checked`: the six lines of `visual-gate.md` · main task can be done · works by keyboard and touch · requirements and facts of the brief kept. A failed gate is not made up for by points.
+2. **Gates**, each `pass`, `fail` or `not checked`: the six lines of `visual-gate.md` (`first`, `readable`, `whole`, `windows`, `family`, `habit`) · main task can be done (`task`) · works by keyboard and touch (`input`) · requirements and facts of the brief kept (`brief`) · the project's own. All are named by key; one left out counts as not checked, and then there is no level and no "done". `not applicable` with `why` only for `windows`, `family`, `input`. A failed gate is not made up for by points.
 3. **Points** below, each with what was seen and where.
 4. **Findings:** defect (measured, or breaks a requirement), weakness (a principle and its effect), taste (kept apart, no points lost).
 5. **Doubt:** how sure, and what would change the judgement.
@@ -38,7 +38,7 @@ Give each line 0 to 4 for what is seen; the weight makes the points (weight × v
 
 What was measured (contrast, cut text, near edges) goes to the gates and findings, what an eye judges to the points, what is only liked to "taste", what nobody saw to "not checked". Tokens, documents and rules are no points: only the picture is.
 
-A project may set other weights; they add up to 100 and are named in the report (`--weights`, or sheet 04 of `assets/Visual-Review-Config.xlsx`; its gates and exceptions hold too). Reviews made before with nine criteria (`aesthetics`, `readiness` among them) are still added up with their own weights; the two kinds are not compared. Restraint is not a fault: a form for a public office can earn 4 in `direction` by being plain.
+A project may set other weights; they add up to 100 and are named in the report (`--weights`, or sheet 04 of `assets/Visual-Review-Config.xlsx`; its exceptions hold too, and its gates are required: `--gates` with that file). Reviews made before with nine criteria (`aesthetics`, `readiness` among them) are still added up with their own weights; the two kinds are not compared. Restraint is not a fault: a form for a public office can earn 4 in `direction` by being plain.
 
 **The level in one word** (correct, polished, distinctive) follows from these lines and is printed with the sum: `levels.md`. It is held against what the screen needs; not every screen has to be distinctive.
 
@@ -48,7 +48,7 @@ Points are an estimate by one reviewer. Differences below about 5 are noise. The
 
 ```json
 {"version": "round 1", "reviewer": "separate session", "pictures": ["r1/desktop.png", "r1/mobile.png"],
- "gates": [{"name": "text readable", "result": "pass", "evidence": "page_check, BRC-11"}],
+ "gates": [{"key": "readable", "result": "pass", "evidence": "page_check, BRC-11"}, {"key": "input", "result": "not checked"}],
  "scores": {"composition": {"value": 2, "seen": "the total and four tiles have one size", "where": "desktop, first view"}},
  "findings": [{"id": "F1", "level": "major", "kind": "weakness", "where": "mobile, top", "seen": "the filter comes before the answer"}]}
 ```

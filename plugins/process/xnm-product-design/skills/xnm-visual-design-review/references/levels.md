@@ -6,14 +6,14 @@ One word for where a screen stands, and the step that leads on. For "is this goo
 | Level | One sees | Lines of `rubric.md` |
 |---|---|---|
 | **Not yet correct** | something cut, unreadable, or the wrong thing first | a gate failed, a critical finding, or `composition`, `typography`, `hierarchy` or `usability` below 2 |
-| **Correct** | the right thing is first, all is readable, the task can be done. Mostly: even distances, sizes one step apart, each section built alike; or a strong idea with loose edges | gates passed, those four at least 2 |
+| **Correct** | the right thing is first, all is readable, the task can be done. Mostly: even distances, sizes one step apart, each section built alike; or a strong idea with loose edges | every gate checked and passed, those four at least 2 |
 | **Polished** | enlarged anywhere, it holds: few distances with clear jumps, edges that go through, numbers and lines set with care, the same thing always the same, also in the empty and the long case | all but `direction` and `originality` at least 3, no major finding open |
 | **Distinctive** | somebody describes it afterwards in a sentence without "clean" or "modern", and the sentence names the subject. With a rival's name on it, it is wrong at a place one can point to. The idea works again after the first view | polished, and `direction` and `originality` at least 3 |
 
 **Always name what holds it back,** or three very different pages are all "correct":
 - One line at 2, the rest in order: "one line short of polished" or "one line short of distinctive", with the line: "only the way to book the other two walks is missing". Mend that, leave the look alone.
 - An idea, and several weak lines: "correct, with an idea of its own, held back by finish and rhythm". Mend these and keep the idea; smoothing it down to the usual page is a loss.
-- Not seen (phone, long texts, contrast): the level holds "as far as seen", and what is missing is named.
+- A gate not checked (contrast, phone, keyboard): no level yet. "Looks polished; open until contrast and keyboard are checked."
 
 **False signs.** Shadows, gradients, glass and movement are no polish; they often cover distances nobody decided. Strange is not distinctive: if people read the design instead of the content, it is GEN-23 in `generic-patterns.md`. Much empty space is neither.
 

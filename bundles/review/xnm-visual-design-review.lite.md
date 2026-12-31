@@ -246,14 +246,14 @@ One word for where a screen stands, and the step that leads on. For "is this goo
 | Level | One sees | Lines of `rubric.md` |
 |---|---|---|
 | **Not yet correct** | something cut, unreadable, or the wrong thing first | a gate failed, a critical finding, or `composition`, `typography`, `hierarchy` or `usability` below 2 |
-| **Correct** | the right thing is first, all is readable, the task can be done. Mostly: even distances, sizes one step apart, each section built alike; or a strong idea with loose edges | gates passed, those four at least 2 |
+| **Correct** | the right thing is first, all is readable, the task can be done. Mostly: even distances, sizes one step apart, each section built alike; or a strong idea with loose edges | every gate checked and passed, those four at least 2 |
 | **Polished** | enlarged anywhere, it holds: few distances with clear jumps, edges that go through, numbers and lines set with care, the same thing always the same, also in the empty and the long case | all but `direction` and `originality` at least 3, no major finding open |
 | **Distinctive** | somebody describes it afterwards in a sentence without "clean" or "modern", and the sentence names the subject. With a rival's name on it, it is wrong at a place one can point to. The idea works again after the first view | polished, and `direction` and `originality` at least 3 |
 
 **Always name what holds it back,** or three very different pages are all "correct":
 - One line at 2, the rest in order: "one line short of polished" or "one line short of distinctive", with the line: "only the way to book the other two walks is missing". Mend that, leave the look alone.
 - An idea, and several weak lines: "correct, with an idea of its own, held back by finish and rhythm". Mend these and keep the idea; smoothing it down to the usual page is a loss.
-- Not seen (phone, long texts, contrast): the level holds "as far as seen", and what is missing is named.
+- A gate not checked (contrast, phone, keyboard): no level yet. "Looks polished; open until contrast and keyboard are checked."
 
 **False signs.** Shadows, gradients, glass and movement are no polish; they often cover distances nobody decided. Strange is not distinctive: if people read the design instead of the content, it is GEN-23 in `generic-patterns.md`. Much empty space is neither.
 
@@ -305,7 +305,7 @@ Best: a session of its own, or a person, that gets the brief, the limits, the ag
 
 ## Order of the review
 1. **First seconds:** what is seen first, second, third; what is this; whom is it for; one word for the impression.
-2. **Gates**, each `pass`, `fail` or `not checked`: the six lines of `visual-gate.md` · main task can be done · works by keyboard and touch · requirements and facts of the brief kept. A failed gate is not made up for by points.
+2. **Gates**, each `pass`, `fail` or `not checked`: the six lines of `visual-gate.md` (`first`, `readable`, `whole`, `windows`, `family`, `habit`) · main task can be done (`task`) · works by keyboard and touch (`input`) · requirements and facts of the brief kept (`brief`) · the project's own. All are named by key; one left out counts as not checked, and then there is no level and no "done". `not applicable` with `why` only for `windows`, `family`, `input`. A failed gate is not made up for by points.
 3. **Points** below, each with what was seen and where.
 4. **Findings:** defect (measured, or breaks a requirement), weakness (a principle and its effect), taste (kept apart, no points lost).
 5. **Doubt:** how sure, and what would change the judgement.
@@ -330,7 +330,7 @@ Give each line 0 to 4 for what is seen; the weight makes the points (weight × v
 
 What was measured (contrast, cut text, near edges) goes to the gates and findings, what an eye judges to the points, what is only liked to "taste", what nobody saw to "not checked". Tokens, documents and rules are no points: only the picture is.
 
-A project may set other weights; they add up to 100 and are named in the report (`--weights`, or sheet 04 of `assets/Visual-Review-Config.xlsx`; its gates and exceptions hold too). Reviews made before with nine criteria (`aesthetics`, `readiness` among them) are still added up with their own weights; the two kinds are not compared. Restraint is not a fault: a form for a public office can earn 4 in `direction` by being plain.
+A project may set other weights; they add up to 100 and are named in the report (`--weights`, or sheet 04 of `assets/Visual-Review-Config.xlsx`; its exceptions hold too, and its gates are required: `--gates` with that file). Reviews made before with nine criteria (`aesthetics`, `readiness` among them) are still added up with their own weights; the two kinds are not compared. Restraint is not a fault: a form for a public office can earn 4 in `direction` by being plain.
 
 **The level in one word** (correct, polished, distinctive) follows from these lines and is printed with the sum: `levels.md`. It is held against what the screen needs; not every screen has to be distinctive.
 
@@ -340,7 +340,7 @@ Points are an estimate by one reviewer. Differences below about 5 are noise. The
 
 ```json
 {"version": "round 1", "reviewer": "separate session", "pictures": ["r1/desktop.png", "r1/mobile.png"],
- "gates": [{"name": "text readable", "result": "pass", "evidence": "page_check, BRC-11"}],
+ "gates": [{"key": "readable", "result": "pass", "evidence": "page_check, BRC-11"}, {"key": "input", "result": "not checked"}],
  "scores": {"composition": {"value": 2, "seen": "the total and four tiles have one size", "where": "desktop, first view"}},
  "findings": [{"id": "F1", "level": "major", "kind": "weakness", "where": "mobile, top", "seen": "the filter comes before the answer"}]}
 ```
