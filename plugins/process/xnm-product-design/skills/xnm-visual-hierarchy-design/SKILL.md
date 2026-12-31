@@ -30,7 +30,7 @@ Use without asking what the project has said about its technology and design sys
 - The layout, type and colour systems in force, if they exist.
 
 ## Process
-One element or one complaint: name the cause, change that, say what stays; `references/composition.md` has the table "It feels wrong". For a whole screen or page, or one that looks like every other, read all of it first: what comes first, arrangement by task, rhythm through the page or a run of screens, the one accent, the small window. Heavy, dirty or noisy, cards and shadows everywhere, or the material still open: `references/surfaces.md`. An agreed art direction is kept; without one and with a new product, `xnm-art-direction` comes before.
+One element or one complaint: name the cause, change that, say what stays; `references/composition.md` has the table "It feels wrong". For a whole screen or page, or one that looks like every other, read all of it first: what comes first, arrangement by task, rhythm through the page or a run of screens, the one accent, the small window. Heavy, dirty or noisy, cards and shadows everywhere, or the material still open: `references/surfaces.md`. A record, a long form or a workplace with much on it: `references/dense-screens.md`. An agreed art direction is kept; without one and with a new product, `xnm-art-direction` comes before.
 
 1. **Write the screen's job** in one sentence, and the one thing a user should see first.
 2. **Rank the content** in three levels, no more: primary (one thing, or one group), secondary (what supports it), tertiary (everything that must be present but need not be noticed). Rank the actions too: one primary action, a few secondary, the rest in menus.

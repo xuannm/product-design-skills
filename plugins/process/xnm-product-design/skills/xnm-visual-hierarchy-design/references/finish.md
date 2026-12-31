@@ -6,6 +6,7 @@ The last look, enlarged, after the arrangement is right. Take the three places t
 |---|---|
 | Small picture and label | one middle for the eye: an uneven shape sits off the middle of its box; more than one icon uneven: `drawing-and-balance.md` in the references of `xnm-iconography-design`; the stroke is as heavy as the letters beside it |
 | Padding of a button | sides about twice the height above and below; with a picture on one side a little less there |
+| Button without a ground | its word stands on the edge of the fields and texts above, not its invisible box; the area to press may reach beyond |
 | Corner inside a corner | inner = outer less the distance; from about 16 pixels apart they are free |
 | Mixed line | text of different size stands on one baseline, not on one middle; units smaller, with a fixed space |
 | Large title, number or button text | edge, middle and spacing are right for the eye: `optical-setting.md` in the references of `xnm-typography-system` |

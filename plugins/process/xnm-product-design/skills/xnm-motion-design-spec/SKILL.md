@@ -56,7 +56,7 @@ Use without asking what the project has said about its technology and design sys
    | Opacity or colour only | Linear | `linear` |
    Use springs where the platform offers them and the element follows a finger. Bounce and overshoot only where the brand character asks for it, never on error or on anything urgent.
 4. **Choreograph.** One focal movement at a time. Related elements move together; a list may stagger by 20 to 40 ms per item, capped so that the whole takes no longer than `slow`. Outgoing content leaves before incoming content arrives, or they cross-fade.
-   Say for each movement what happens when it is broken off, turned round half-way or started again: from where it is, never from the beginning; the control answers during the movement. Values are recommendations until they ran on a device.
+   Say for each movement what happens when it is broken off, turned round half-way or started again: from where it is, never from the beginning; the control answers during the movement. The cases, and what to build them with: `changing-state.md` in the references of `xnm-microinteraction-design`. Values are recommendations until they ran on a device.
 5. **Design the reduced-motion version** for people who ask their system for less motion: replace movement, scaling and parallax with a short fade or an instant change; keep feedback and state changes visible. Anything that moves for more than 5 seconds on its own can be paused.
 6. **Protect performance.** Animate position, scale, rotation and opacity; avoid animating layout. A motion that cannot hold the display's frame rate on the weakest target device is simplified.
 7. **Write the spec table** and name tokens, so that the same values are used everywhere.

@@ -30,6 +30,7 @@ What is missing does not stop the review: read roles and records from the screen
 | Seen | Skill or reference |
 |---|---|
 | Table, filter, selection | `data-tables.md` in the references of `xnm-data-visualization-design` |
+| A record or long form that is hard to scan | `dense-screens.md` in the references of `xnm-visual-hierarchy-design` |
 | Overview with key figures | `dashboards.md` there |
 | Where one lands, undo or confirm, two people at once | `after-the-action.md`, `behaviour.md` of `xnm-interaction-flow-design` |
 | Schedules, jobs, queues, log | `scheduled-work.md` of `xnm-interaction-flow-design` |
