@@ -8,8 +8,14 @@ For designers, researchers, product owners, analysts and writers, in any industr
 
 ## Start in a minute
 1. Open a new chat after installing.
-2. Say what you need, and attach a picture, a link, notes or a document.
+2. Call it, say what you need, and attach a picture, a link, notes or a document.
 3. Read the result. Then say "repair it", "look closer at this" or "what comes next?"
+
+| In | Type this, then your request |
+| --- | --- |
+| Claude | `/xnm-product-design:xnm` |
+| ChatGPT | `@`, then choose `xnm` |
+| Codex | `$xnm` |
 
 Try one of these:
 
@@ -18,7 +24,7 @@ Try one of these:
 - "Which cases did I forget in this sign-in flow?"
 - "Turn this one-page brief into a prototype I can click through."
 
-If no skill starts, name it: `xnm`, in Claude Code `/xnm-product-design:xnm`. Alone it shows a short menu.
+Often it starts without being called. Called alone, it shows a short menu.
 
 ## Jobs it does
 

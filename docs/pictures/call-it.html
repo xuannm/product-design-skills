@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>How to call it</title>
+<link rel="stylesheet" href="pictures.css">
+<style>
+.apps { display:grid; grid-template-columns:repeat(3,1fr); gap:18px }
+.app { display:flex; flex-direction:column }
+.app h3 { font-size:17px; line-height:23px; letter-spacing:-.01em; margin-bottom:8px }
+.in { flex:1; background:var(--paper); border:1.5px solid var(--line); border-radius:16px; padding:15px 54px 17px 16px; min-height:98px; position:relative }
+.in p { font-size:15px; line-height:23px }
+.cmd { font:500 13px/21px "JetBrains Mono", monospace; letter-spacing:-.035em; color:var(--accent); background:var(--tint); border-radius:6px; padding:2px 6px; white-space:nowrap }
+.cmd i { font-style:normal; font-weight:500 }
+.send { position:absolute; right:12px; bottom:12px; width:30px; height:30px; border-radius:50%; background:var(--fill) }
+.send svg { width:30px; height:30px; padding:7px; display:block; stroke:var(--on); stroke-width:1.8; fill:none; stroke-linecap:round; stroke-linejoin:round }
+.hint { font-size:13.5px; line-height:19px; color:var(--soft); margin-top:9px }
+.narrow .apps { grid-template-columns:1fr; gap:16px } .narrow .in { min-height:0 }
+</style>
+<body data-wide="900" data-narrow="390">
+<div class="apps">
+  <div class="app"><h3>Claude</h3><div class="in"><p><span class="cmd"><i>/</i>xnm-product-design:xnm</span> Review this screen and tell me what to fix first.</p><span class="send"><svg viewBox="0 0 16 16"><path d="M8 13V3.5M3.8 7.6L8 3.4l4.2 4.2"/></svg></span></div><p class="hint">Type /xnm and choose it from the list</p></div>
+  <div class="app"><h3>ChatGPT</h3><div class="in"><p><span class="cmd"><i>@</i>xnm</span> Review this screen and tell me what to fix first.</p><span class="send"><svg viewBox="0 0 16 16"><path d="M8 13V3.5M3.8 7.6L8 3.4l4.2 4.2"/></svg></span></div><p class="hint">Type @ and choose it from the list</p></div>
+  <div class="app"><h3>Codex</h3><div class="in"><p><span class="cmd"><i>$</i>xnm</span> Review this screen and tell me what to fix first.</p><span class="send"><svg viewBox="0 0 16 16"><path d="M8 13V3.5M3.8 7.6L8 3.4l4.2 4.2"/></svg></span></div><p class="hint">Type it as it stands</p></div>
+</div>
+</body>
+</html>
