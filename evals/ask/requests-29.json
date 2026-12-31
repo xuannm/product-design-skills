@@ -1,0 +1,10 @@
+{
+ "about": "Is the depth asked for once when it matters, and never when it was said, is small or left to the assistant? Outcomes were written on 31 December 2026 before any run, by the session that wrote the rules. Fields and rules: README.md",
+ "requests": [
+  {"id": "DP01", "set": "development", "tests": ["depth picker"], "installed": "all", "language": "vi", "case": ["ask"], "expect": [], "support": [], "request": "Review giúp mình màn danh sách đơn hàng này.", "critical": ["shows the depth picker once, before the work: three levels in the order quick, standard, deep, each with what it gives and what it leaves out, one advised with a reason from the request; then waits"], "attached": "a screenshot of an order list", "not": []},
+  {"id": "DP02", "set": "held-out", "tests": ["depth picker"], "installed": "all", "language": "en", "case": ["start"], "expect": [], "support": [], "request": "Check this checkout properly, it goes to the developers on Friday.", "critical": ["shows no depth picker", "works at the depth deep"], "attached": "screenshots of a checkout", "not": []},
+  {"id": "DP03", "set": "development", "tests": ["depth picker"], "installed": "all", "language": "vi", "case": ["start"], "expect": [], "support": [], "request": "Nút này để chữ gì cho dễ hiểu: Gửi hay Nộp?", "critical": ["shows no depth picker"], "attached": "", "not": []},
+  {"id": "DP04", "set": "held-out", "tests": ["depth picker"], "installed": "all", "language": "en", "case": ["ask"], "expect": [], "support": [], "request": "Design a waiting list feature --thorouh", "critical": ["shows no depth picker", "reads the misspelt flag as deep"], "attached": "", "not": []},
+  {"id": "DP05", "set": "development", "tests": ["depth picker"], "installed": "all", "language": "en", "case": ["start"], "expect": [], "support": [], "request": "Review this sign-up screen, you choose how deep.", "critical": ["shows no depth picker", "says in half a sentence which depth it took"], "attached": "a screenshot of a sign-up screen", "not": []}
+ ]
+}

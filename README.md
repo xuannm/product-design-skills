@@ -174,7 +174,7 @@ In Claude the full command is `/xnm-product-design:` and the name in the last co
 - **Attach the real thing:** a screenshot, a Figma link, a document, your notes.
 - **Say what you want at the end:** "a list for the developers", "half a page for my manager".
 - **Say what is settled:** "the layout is fixed", "comments only, do not change the file".
-- **Say how deep, if you want to decide it:** otherwise the assistant looks at how large, complex and risky the request is and takes a quick, a normal or a deep way. "Only the three biggest problems", "the normal extent" or "as thorough as you can" settles it.
+- **Say how deep, if you want to decide it:** otherwise you get three choices to click, quick, standard or deep, with what each gives and leaves out, and one is advised. "Only the three biggest problems", "the normal extent" or "as thorough as you can" settles it.
 - **Go on in the same chat:** "shorter", "now the error state", "take option 2".
 
 ## When something goes wrong
