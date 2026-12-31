@@ -41,9 +41,9 @@ Written for any industry. One is named or shown (`--fintech`, `Industry: health`
 | Code | Rule | Weak | Strong |
 |---|---|---|---|
 | SUR-01 | One idea per question | "Rate the speed and accuracy of results." | Two questions |
-| SUR-02 | Neutral wording that still measures the same thing: useful stays useful and does not become easy | "How useful do you find our improved search?" | "How useful or not useful is the search for what you need to do?" |
+| SUR-02 | Neutral wording. A corrected question or scale still measures the same: the quality asked about (useful stays useful and does not become easy), the thing it is asked of and the period. A change on purpose is named | "How useful do you find our improved search?" | "How useful or not useful is the search for what you need to do?" |
 | SUR-03 | Options complete, not overlapping, with "none" or "does not apply" where real | "Which device do you use?" Phone / Laptop | …plus Tablet, Other, "I don't use it" |
-| SUR-04 | Scales balanced, labelled, the same way throughout | Excellent / Very good / Good / Fair | Very difficult / Difficult / Neither / Easy / Very easy |
+| SUR-04 | Scales balanced, labelled, the same way throughout | Excellent / Very good / Good / Fair | Very poor / Poor / Neither poor nor good / Good / Very good |
 | SUR-05 | A specific short period or the last occasion | "How many times did you contact support last year?" | "In the last 30 days, did you contact support?" then how many times |
 | SUR-06 | An answer about the future is no forecast | "Would you use it?" as demand | What they did, paid or gave up last time |
 | SUR-07 | Nothing required that people may not know or want to say | Income, required | "Prefer not to say" |
@@ -53,7 +53,7 @@ Written for any industry. One is named or shown (`--fintech`, `Industry: health`
 | SUR-11 | Where one answer looks better (health, money, diligence), both are made acceptable | "Do you read the terms?" | "Some people read them, others skip them. What did you do last time?" |
 | SUR-12 | Ask about the thing itself, not for agreement with a statement: people tend to agree. A standard instrument keeps its form | "The app is easy to use. Agree?" | "How easy or difficult is the app to use?" |
 | SUR-13 | Options without a natural order change place from person to person; scales keep theirs | The same brand always first | Order drawn for each person |
-| SUR-14 | To measure change, the words, the place in the questionnaire, the way of asking and the group stay the same | A better wording in the second wave | The old one kept; the new one beside it once |
+| SUR-14 | To measure change, the words, the scale, the place in the questionnaire, the way of asking and the group stay the same. If one has to change, whether old results still compare is judged anew; not shown: a new series (`references/measurement.md`, part 1) | A better wording or scale in the second wave, the line drawn on | The old one kept; or both once in the same wave, each for a random half, and the break marked |
 | SUR-15 | A score made of several items comes with its reliability in this data; scores of groups or languages are ranked only if the scale was shown to work alike in them | "Satisfaction: A 4.4, B 3.8, so A is happier" | "A answered 0.6 higher; whether the scale works alike was not checked" |
 
 ## Analysing results that are provided
@@ -75,7 +75,7 @@ When reviewing a questionnaire, change only what breaks a rule, and say which qu
 ## Findings (only when data is provided), with sample sizes and limits
 ```
 
-**Sources:** Pew Research Center, "Writing Survey Questions" (order, agreement, options, pretest, change over time).
+**Sources:** Pew Research Center, "Writing Survey Questions" (order, agreement, options, pretest, change over time, two versions for random halves).
 
 ---
 
@@ -155,6 +155,8 @@ Question and list word for word and where the items came from; who was asked, ho
 
 Read when several answers are added to one score, when a questionnaire is shortened, changed or translated, when scores are followed over time, or when groups, countries or languages are set side by side. Whether the score measures the right thing at all: `validity.md` (V1) in the references of `xnm-research-review`. Calculations: `scripts/ux_stats.py` of `xnm-ux-statistics`.
 
+**Contents:** 1 Take, change or make a scale, and what happens to older results · 2 Is it steady? · 3 May the groups be compared? · 4 When it cannot be shown · 5 How to report it
+
 Three questions, in this order. A no ends the way:
 1. **Does it measure what we mean?** (validity)
 2. **Would it give the same again?** (reliability)
@@ -171,6 +173,15 @@ A scale can be steady and wrong, like a clock that is always ten minutes fast. I
 | **One question** | often enough for something plain and concrete ("How easy was this task?"). Its steadiness can only be shown by asking again |
 
 Items that say the same thing in other words raise the figure and tell nothing new.
+
+**Your own question or scale is changed, and older results exist.** Other labels, another number of points, another order, another period or another thing asked about can each move the figures while nobody's opinion has moved.
+1. **Is it the same question still?** Quality asked about, thing and period as before: go on. One of them differs: it is a new question with a new series, and the old results answer the old one.
+2. **Is the change worth the break?** A scale that leans to one side is worth correcting; a nicer word seldom is.
+3. **Run both once,** in the same wave, each for a random half. The gap between the halves is what the change does, with its interval (`xnm-ux-statistics`). Not both to the same person one after the other: the first answer colours the second. A gap that is not significant does not show that the two are alike; say how large a gap could have been missed.
+4. **No such run:** two series, the break marked in the chart and in the text, no "up" or "down" across it. The same for a target or a share such as "top two answers" that was set on the old scale.
+5. **Old figures are not recalculated by stretching** (4 points drawn out to 5): that takes the steps to be equally far apart and leaves out what the labels say. Joining series is work for a specialist, and is reported as an estimate.
+
+Example: Excellent / Very good / Good / Fair becomes Very poor / Poor / Neither poor nor good / Good / Very good. It still asks about quality, but "Good" was next to the lowest answer and is now next to the highest. The old share of "Good" and the new one are not to be compared.
 
 ## 2. Is it steady?
 | What could make it waver | Look at | Script |
@@ -238,7 +249,7 @@ Name and version of the scale, changes, language, how it was asked · people in 
 | "Alpha is 0.9, so it measures trust." | "The items go together. That it is trust rests on the interviews and on who left afterwards." |
 | "Country A 4.4, country B 3.8: people in A are happier." | "A answered 0.6 higher. Not checked whether the scale works alike; both finish the task equally often." |
 
-**Sources:** what alpha assumes, omega: Daniel McNeish, "Thanks Coefficient Alpha, We'll Take It From Here", Psychological Methods (2018). Two items: Eisinga, te Grotenhuis and Pelzer, International Journal of Public Health (2013). Repeat, ICC for absolute agreement: Qin and others, Quality of Life Research (2019); words for its size, interval, 30 people: Koo and Li, Journal of Chiropractic Medicine (2016). Steps of invariance, what each allows, how often it holds: Putnick and Bornstein, Developmental Review (2016). Use of scales by country: Anne-Wil Harzing, "What if fully agree doesn't mean the same thing across cultures?" (2017), on her study of 26 countries (2006); remedies and effects: Van Vaerenbergh and Thomas, International Journal of Public Opinion Research (2013). Questionnaires in several languages: Cross-Cultural Survey Guidelines, University of Michigan, chapter on translation. The order of questions, the first look by item and part 4 are our own. The examples are invented.
+**Sources:** a changed question, two versions for random halves: Pew Research Center, "Writing Survey Questions"; series broken by a changed scale, and how differently they can be joined: de Jonge, Kamesaka and Veenhoven, Survey Research Methods (2021). What alpha assumes, omega: Daniel McNeish, "Thanks Coefficient Alpha, We'll Take It From Here", Psychological Methods (2018). Two items: Eisinga, te Grotenhuis and Pelzer, International Journal of Public Health (2013). Repeat, ICC for absolute agreement: Qin and others, Quality of Life Research (2019); words for its size, interval, 30 people: Koo and Li, Journal of Chiropractic Medicine (2016). Steps of invariance, what each allows, how often it holds: Putnick and Bornstein, Developmental Review (2016). Use of scales by country: Anne-Wil Harzing, "What if fully agree doesn't mean the same thing across cultures?" (2017), on her study of 26 countries (2006); remedies and effects: Van Vaerenbergh and Thomas, International Journal of Public Opinion Research (2013). Questionnaires in several languages: Cross-Cultural Survey Guidelines, University of Michigan, chapter on translation. The order of questions, the steps for a changed question, the first look by item and part 4 are our own. The examples are invented.
 
 ---
 

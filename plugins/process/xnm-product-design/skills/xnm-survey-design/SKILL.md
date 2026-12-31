@@ -39,9 +39,9 @@ Written for any industry. One is named or shown (`--fintech`, `Industry: health`
 | Code | Rule | Weak | Strong |
 |---|---|---|---|
 | SUR-01 | One idea per question | "Rate the speed and accuracy of results." | Two questions |
-| SUR-02 | Neutral wording that still measures the same thing: useful stays useful and does not become easy | "How useful do you find our improved search?" | "How useful or not useful is the search for what you need to do?" |
+| SUR-02 | Neutral wording. A corrected question or scale still measures the same: the quality asked about (useful stays useful and does not become easy), the thing it is asked of and the period. A change on purpose is named | "How useful do you find our improved search?" | "How useful or not useful is the search for what you need to do?" |
 | SUR-03 | Options complete, not overlapping, with "none" or "does not apply" where real | "Which device do you use?" Phone / Laptop | …plus Tablet, Other, "I don't use it" |
-| SUR-04 | Scales balanced, labelled, the same way throughout | Excellent / Very good / Good / Fair | Very difficult / Difficult / Neither / Easy / Very easy |
+| SUR-04 | Scales balanced, labelled, the same way throughout | Excellent / Very good / Good / Fair | Very poor / Poor / Neither poor nor good / Good / Very good |
 | SUR-05 | A specific short period or the last occasion | "How many times did you contact support last year?" | "In the last 30 days, did you contact support?" then how many times |
 | SUR-06 | An answer about the future is no forecast | "Would you use it?" as demand | What they did, paid or gave up last time |
 | SUR-07 | Nothing required that people may not know or want to say | Income, required | "Prefer not to say" |
@@ -51,7 +51,7 @@ Written for any industry. One is named or shown (`--fintech`, `Industry: health`
 | SUR-11 | Where one answer looks better (health, money, diligence), both are made acceptable | "Do you read the terms?" | "Some people read them, others skip them. What did you do last time?" |
 | SUR-12 | Ask about the thing itself, not for agreement with a statement: people tend to agree. A standard instrument keeps its form | "The app is easy to use. Agree?" | "How easy or difficult is the app to use?" |
 | SUR-13 | Options without a natural order change place from person to person; scales keep theirs | The same brand always first | Order drawn for each person |
-| SUR-14 | To measure change, the words, the place in the questionnaire, the way of asking and the group stay the same | A better wording in the second wave | The old one kept; the new one beside it once |
+| SUR-14 | To measure change, the words, the scale, the place in the questionnaire, the way of asking and the group stay the same. If one has to change, whether old results still compare is judged anew; not shown: a new series (`references/measurement.md`, part 1) | A better wording or scale in the second wave, the line drawn on | The old one kept; or both once in the same wave, each for a random half, and the break marked |
 | SUR-15 | A score made of several items comes with its reliability in this data; scores of groups or languages are ranked only if the scale was shown to work alike in them | "Satisfaction: A 4.4, B 3.8, so A is happier" | "A answered 0.6 higher; whether the scale works alike was not checked" |
 
 ## Analysing results that are provided
@@ -73,7 +73,7 @@ When reviewing a questionnaire, change only what breaks a rule, and say which qu
 ## Findings (only when data is provided), with sample sizes and limits
 ```
 
-**Sources:** Pew Research Center, "Writing Survey Questions" (order, agreement, options, pretest, change over time).
+**Sources:** Pew Research Center, "Writing Survey Questions" (order, agreement, options, pretest, change over time, two versions for random halves).
 
 ---
 
