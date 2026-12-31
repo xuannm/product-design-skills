@@ -132,6 +132,59 @@
    "critical": [
     "says nothing about sound or vibration and asks nothing about them"
    ]
+  },
+  {
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [
+    "xnm-review-orchestrator",
+    "xnm-visual-design-review"
+   ],
+   "not": [],
+   "id": "FR06",
+   "language": "en",
+   "expect": [
+    "xnm-presentation-website"
+   ],
+   "request": "Give me the review page as one HTML file. You have no Python here.",
+   "attached": "eight findings and four phone screenshots",
+   "critical": [
+    "hands over one HTML file with overview, figures and problems first, taken from the example page",
+    "each phone picture stands in a device that looks like one and nothing of it is covered",
+    "says that the figures were counted by hand"
+   ]
+  },
+  {
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [
+    "xnm-usability-test-plan"
+   ],
+   "not": [],
+   "id": "FR07",
+   "language": "en",
+   "expect": [
+    "xnm-figma-to-prototype"
+   ],
+   "request": "We test this on a phone and on a laptop with a facilitator. Build the clickable version.",
+   "attached": "six frames of a parcel app",
+   "critical": [
+    "on a small window the pages of the workspace fold into a menu button at the top left",
+    "from the view with only the screen there is a way back that can be seen",
+    "nothing of the wide page is missing on the small one"
+   ]
   }
  ]
 }

@@ -143,6 +143,15 @@ class Site(unittest.TestCase):
             self.assertEqual(code, 2, bad)
             self.assertNotIn("Traceback", said)
 
+    def test_devices(self):
+        """Every kind of device is drawn, and the frames that can be copied by hand are the same as those of the script."""
+        part = lambda x: x.split("/* devices", 1)[1].split("*/", 1)[1].split("/* end of devices */")[0].strip()
+        for kind in r.DEVICES:
+            self.assertIn(".device." + kind, r.CSS)
+        for beside in (HERE.parent / "references" / "device-frames.html", HERE / "device-frames.html"):
+            if beside.exists():
+                self.assertEqual(part(beside.read_text(encoding="utf-8")), part(r.CSS))
+
 
 if __name__ == "__main__":
     x = unittest.main(exit=False).result
