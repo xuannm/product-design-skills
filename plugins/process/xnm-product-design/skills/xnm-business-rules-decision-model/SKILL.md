@@ -1,6 +1,6 @@
 ---
 name: xnm-business-rules-decision-model
-description: "Find, write and test business rules, and model decisions as decision tables. Use when behaviour depends on policy: who is eligible, what is allowed, how a price or limit is set. Not for requirements in general (xnm-requirements-analysis) or the error and edge situations of a flow (xnm-abnormal-case-finder)."
+description: "Find, write and test business rules, and model decisions as decision tables or in DMN. Use when behaviour depends on policy: who is eligible, what is allowed, how a price or limit is set. Not for requirements in general (xnm-requirements-analysis) or the error and edge situations of a flow (xnm-abnormal-case-finder)."
 user-invocable: false
 ---
 
@@ -44,6 +44,8 @@ Written for any industry. One is named or shown (`--fintech`, `Industry: health`
    - Complete: count the combinations (the product of the number of values of each condition) and check each is covered by a row. A missing combination is a question for the owner, never a row you fill in.
    - Consistent: no two rows match the same case with different outcomes, unless the table is ordered.
    - Boundaries: each limit says which side the limit itself falls on ("30 days or fewer").
+   - Where code can run, let `scripts/decision_table.py` find gaps and overlaps (form of the file: `references/dmn.md`); by hand only for a small table.
+   DMN is asked for, one decision needs another, several rows may apply, an input can be unknown, or rules change while cases run: `references/dmn.md`.
 6. **Find the conflicts** between rules from different sources, and rules that no one owns. List them with who decides.
 7. **Link** each rule to the process step, use case or requirement that applies it, so that a change of rule shows what it touches.
 

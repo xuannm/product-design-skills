@@ -37,26 +37,39 @@ function part(n) {
   return c;
 }
 
+// an event or a gateway of BPMN, drawn as layers of one frame
+const sign = (p, s, title) => {
+  const pts = [...s.circles.flatMap(c => [[c[0] - c[2], c[1] - c[2]], [c[0] + c[2], c[1] + c[2]]]), ...s.shapes.flatMap(q => q[0])], x0 = Math.min(...pts.map(q => q[0])), y0 = Math.min(...pts.map(q => q[1])), ink = s.red ? 'failureline' : 'ink';
+  const f = box(p, title, [x0, y0, Math.max(...pts.map(q => q[0])) - x0, Math.max(...pts.map(q => q[1])) - y0]);
+  const rings = () => { for (const [x, y, r, w, dash, full] of s.circles) { const e = figma.createEllipse(); f.appendChild(e); e.resize(2 * r, 2 * r); e.x = x - r - x0; e.y = y - r - y0; e.fills = [C(full ? ink : 'paper')]; e.strokes = [C(ink)]; e.strokeWeight = w; e.strokeAlign = 'CENTER'; if (dash) e.dashPattern = [4, 2.5]; e.name = 'Ring'; } };
+  const gate = title.startsWith('Gateway'); if (!gate) rings();
+  s.shapes.forEach(([q, closed, full], i) => { const a = Math.min(...q.map(z => z[0])), b = Math.min(...q.map(z => z[1])), v = figma.createVector(); f.appendChild(v); v.vectorPaths = [{windingRule: closed ? 'NONZERO' : 'NONE', data: 'M ' + q.map(z => (z[0] - a) + ' ' + (z[1] - b)).join(' L ') + (closed ? ' Z' : '')}]; v.x = a - x0; v.y = b - y0; v.fills = closed ? [C(full === true ? ink : 'paper')] : []; v.strokes = [C(full === 'paper' ? 'paper' : ink)]; v.strokeWeight = 1.2; v.strokeJoin = 'ROUND'; v.name = 'Mark'; if (gate && !i) rings(); });
+  return f;
+};
+
 for (const n of M.nodes) name[n.id] = n.label || n.kind;
 const root = box(figma.currentPage, M.title || 'Process', [right, 0, M.width, M.height], 'paper'); made.push(root.id);
 if (M.title) T(root, M.title, 20, bold, 'ink', 32, 28).name = 'Title'; if (M.subtitle) T(root, M.subtitle, 13, reg, 'muted', 32, 58).name = 'Version';
 const pool = box(root, 'Lanes', M.pool, 'lane1', 'edge'); pool.cornerRadius = 12; pool.clipsContent = true;
 for (const [i, l] of M.lanes.entries()) {
-  const at = b => [b[0] - M.pool[0], b[1] - M.pool[1], b[2], b[3]], f = box(pool, 'Lane: ' + l.name, at(l.box), 'lane' + (l.shade + 1)), h = box(f, 'Name', [0, 0, l.head[2], l.head[3]], 'head'); middle(h);
+  const at = b => [b[0] - M.pool[0], b[1] - M.pool[1], b[2], b[3]], f = box(pool, 'Lane: ' + l.name, at(l.box), 'lane' + (l.shade + 1)), h = box(f, 'Name', [0, 0, l.head[2], l.head[3]], l.outside ? 'muted' : 'head'); middle(h);
   const t = words(h, l.name, 13, 'paper', l.head[2] - 24); if (t.height > l.head[3]) over.push(l.name);
   const rule = (p, c) => { p.strokes = [C(c)]; p.strokeTopWeight = p.strokeRightWeight = p.strokeBottomWeight = p.strokeLeftWeight = 0; if (i) p[M.portrait ? 'strokeLeftWeight' : 'strokeTopWeight'] = 1; }; rule(f, 'edge'); rule(h, 'headline');
+  if (l.apart) box(root, 'Between two pools', M.portrait ? [l.box[0] - 4, l.box[1], 8, l.box[3]] : [l.box[0], l.box[1] - 4, l.box[2], 8], 'edge');
 }
 const flow = box(root, 'Lines', [0, 0, M.width, M.height]), steps = box(root, 'Steps', [0, 0, M.width, M.height]), outs = box(root, 'Outcomes', [0, 0, M.width, M.height]);
 for (const l of M.lines) {
   const xs = l.points.map(p => p[0]), ys = l.points.map(p => p[1]), x = Math.min(...xs), y = Math.min(...ys), v = figma.createVector(), last = l.points.length - 1; flow.appendChild(v); v.name = name[l.from] + ' → ' + name[l.to];
-  await v.setVectorNetworkAsync({vertices: l.points.map((p, i) => ({x: p[0] - x, y: p[1] - y, strokeCap: i === last ? 'ARROW_EQUILATERAL' : 'NONE', cornerRadius: i && i < last ? 10 : 0})), segments: l.points.slice(1).map((p, i) => ({start: i, end: i + 1})), regions: []});
-  v.x = x; v.y = y; v.fills = []; v.strokes = [C(l.failure ? 'failureline' : 'line')]; v.strokeWeight = 1.5;
+  await v.setVectorNetworkAsync({vertices: l.points.map((p, i) => ({x: p[0] - x, y: p[1] - y, strokeCap: i === last ? (l.message ? 'ARROW_LINES' : 'ARROW_EQUILATERAL') : 'NONE', cornerRadius: i && i < last ? 10 : 0})), segments: l.points.slice(1).map((p, i) => ({start: i, end: i + 1})), regions: []});
+  v.x = x; v.y = y; v.fills = []; v.strokes = [C(l.failure ? 'failureline' : 'line')]; v.strokeWeight = 1.5; if (l.message) { v.dashPattern = [6, 4]; v.name = 'Message: ' + v.name; }
   if (l.label) { const f = box(outs, 'Outcome: ' + l.label, l.at, 'paper', 'edge'); f.cornerRadius = 10; middle(f); f.layoutMode = 'HORIZONTAL'; f.paddingLeft = f.paddingRight = 7; f.primaryAxisSizingMode = 'AUTO'; T(f, l.label, 12, bold, l.failure ? 'failureink' : 'ink', 0, 0); f.x = l.at[0] + (l.at[2] - f.width) / 2; }
 }
 for (const n of M.nodes) {
+  if (n.symbol) { sign(steps, n.symbol, (n.kind === 'gateway' ? 'Gateway' : 'Event') + (n.label ? ': ' + n.label : '')); if (n.words) { const t = T(steps, n.symbol.text.join('\n'), 12, bold, 'ink', n.words[0], n.words[1]); t.name = 'Words: ' + n.label; if (!M.portrait) { t.textAlignHorizontal = 'CENTER'; t.x = n.box[0] + n.box[2] / 2 - t.width / 2; } } continue; }
   const c = part(n), i = c.createInstance(); steps.appendChild(i); i.x = n.box[0]; i.y = n.box[1]; i.name = n.label || n.kind;
   const own = {}; for (const k of Object.keys(c.componentPropertyDefinitions)) own[k] = k.startsWith('Number') ? String(n.number) : n.label; if (Object.keys(own).length) i.setProperties(own);
   const t = i.findOne(x => x.type === 'TEXT' && x.name === 'Label'); if (t) { if (n.size === 11) t.fontSize = 11; if (t.height > n.box[3] * (n.type === 'decision' ? 0.6 : 0.95)) over.push(n.label); }
 }
+for (const s of M.attached) sign(steps, s, 'Event on the edge: ' + s.label);
 if (M.mark) T(root, 'xnm', 11, bold, 'muted', M.width - 54, M.height - 24);
-return {id: root.id, name: root.name, size: [M.width, M.height], lanes: pool.children.length, steps: steps.children.length, lines: flow.children.length, outcomes: outs.children.length, parts: shelf ? shelf.id : null, made, over};
+return {id: root.id, name: root.name, size: [M.width, M.height], lanes: pool.children.length, steps: M.nodes.length, lines: flow.children.length, outcomes: outs.children.length, parts: shelf ? shelf.id : null, made, over};

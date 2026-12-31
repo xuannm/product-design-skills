@@ -244,6 +244,7 @@ A `‖` marks where the run stops until people have done the fieldwork.
 | Make an existing flow better | `xnm-behavior-analytics-review` (if data) + `xnm-review-orchestrator` → `xnm-prioritization` → `xnm-ideation` or direct fixes → `xnm-usability-test-plan` (plan) ‖ |
 | Analyse what must be built, before design | This run: `xnm-requirements-analysis` → `xnm-business-process-model` → `xnm-use-case-model` → `xnm-domain-model`, plus at most two of the next group, chosen by the gaps found ‖ validation by the stakeholders. Later phase, each only where needed: `xnm-state-machine-model` (an object with statuses), `xnm-business-rules-decision-model` (policy decides), `xnm-sequence-model` (systems exchange messages), `xnm-nonfunctional-requirements` (before sign-off) |
 | From a business goal to something designed and measured | `xnm-ux-strategy` (one line from goal to measure) → `xnm-discovery-plan` (what would sink it) ‖ `xnm-ideation` → `xnm-interaction-flow-design` → `xnm-ux-metrics-heart` |
+| Decide whether and how a process or policy changes | `xnm-business-process-model` (today, tomorrow, gaps) → `xnm-business-rules-decision-model` (if policy decides) → `xnm-requirements-analysis` (business case; what it touches; whether the models agree) ‖ the owner decides, finance confirms the figures |
 | Find a place in the market | `xnm-design-benchmark-research` → `xnm-ux-strategy` → `xnm-discovery-plan` (study or concept test) ‖ |
 | Decide what to do next quarter | `xnm-ux-strategy` (if no direction) → `xnm-ux-roadmap` → `xnm-prioritization` |
 | Organise content or navigation | `xnm-content-strategy` → `xnm-card-sorting` (study plan) ‖ with the results: `xnm-information-architecture` → `xnm-tree-testing` (study plan) ‖ `xnm-navigation-review` on the screens |
@@ -360,6 +361,8 @@ Read this when two or more skills still fit after you have read their descriptio
 | "Which design principles fit our product" | `xnm-ux-strategy` | `xnm-heuristic-evaluation`, which judges a design by general principles |
 | "Draw the use cases" | `xnm-use-case-model` | `xnm-use-case-writer`, which writes the steps of each one |
 | "Map the process" | `xnm-business-process-model` | `xnm-journey-map-service-blueprint`, which follows one customer's experience |
+| "Compare today's process with the new one", "where is the gap", "draw it in BPMN" | `xnm-business-process-model` | `xnm-requirements-analysis`, when the whole change is judged: worth it, feasible, whom it touches |
+| "Business case", "is it feasible", "who is affected if we change this policy", "do our process, rules and data agree" | `xnm-requirements-analysis` | `xnm-ux-strategy`, for the direction of a product; `xnm-technical-input-to-design`, whether the technology carries it; `xnm-design-workflows` (WF-10), when documents and screens are to be followed up |
 | "What do we need to build" with no design yet | `xnm-requirements-analysis` | `xnm-spec-writer`, which specifies a finished design |
 | "Why don't people sign up or buy" | `xnm-conversion-review` | `xnm-persuasive-design-review`, which judges whether an influence technique is honest |
 | "Talk to users" with a design to test | `xnm-usability-test-plan` | `xnm-user-interviews`, for needs and reasons |
@@ -667,9 +670,9 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 
 Generated from the descriptions of the skills by `tools/sync_skills.py`. It lists what the library holds, not what is installed. "Not" names the neighbours that a request may belong to instead.
 
-- `xnm-business-process-model`: Model a business process as a UML activity diagram with swimlanes, as a picture, a web page or editable layers in Figma. Not: `xnm-journey-map-service-blueprint`, `xnm-sequence-model`, `xnm-interaction-flow-design`
-- `xnm-business-rules-decision-model`: Find, write and test business rules, and model decisions as decision tables. Not: `xnm-requirements-analysis`, `xnm-abnormal-case-finder`
-- `xnm-domain-model`: Build the domain model of a product: its business entities and how they relate, as a UML class diagram with a glossary. Not: `xnm-information-architecture`, `xnm-state-machine-model`
+- `xnm-business-process-model`: Model a business process as a UML activity diagram with swimlanes or in BPMN, as a picture, a web page or editable layers in …. Not: `xnm-journey-map-service-blueprint`, `xnm-sequence-model`, `xnm-interaction-flow-design`
+- `xnm-business-rules-decision-model`: Find, write and test business rules, and model decisions as decision tables or in DMN. Not: `xnm-requirements-analysis`, `xnm-abnormal-case-finder`
+- `xnm-domain-model`: Build the domain model of a product: its business entities and how they relate, as a UML class diagram with a glossary, and an …. Not: `xnm-information-architecture`, `xnm-state-machine-model`
 - `xnm-nonfunctional-requirements`: Turn quality words into measurable non-functional requirements with a scenario, a target and a way to verify. Not: `xnm-requirements-analysis`, `xnm-accessibility-review`
 - `xnm-requirements-analysis`: Turn raw input into analysed requirements: classified, testable, traced, checked for conflicts and gaps. Not: `xnm-spec-writer`, `xnm-nonfunctional-requirements`, `xnm-technical-input-to-design`
 - `xnm-sequence-model`: Model one scenario as a UML sequence diagram with an interface list and failure handling. Not: `xnm-business-process-model`, `xnm-state-machine-model`

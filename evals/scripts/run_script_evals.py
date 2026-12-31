@@ -24,6 +24,49 @@ def run(args):
     return subprocess.run([sys.executable, "-B"] + [str(a) for a in args], capture_output=True, text=True)
 
 
+def decision_table_evals(tmp):
+    """decision_table.py on the example of its own page, then one fault at a time."""
+    d = skill_dir("xnm-business-rules-decision-model")
+    if not d:
+        return
+    script, f = d / "scripts" / "decision_table.py", tmp / "table.json"
+    good = json.loads(re.search(r"```json\n(.*?)```", (d / "references" / "dmn.md").read_text(encoding="utf-8"), re.S).group(1))
+
+    def out(change=None):
+        table = json.loads(json.dumps(good))
+        if change:
+            change(table)
+        f.write_text(json.dumps(table), encoding="utf-8")
+        return run([script, f])
+
+    def test(row, name, value):
+        return lambda t: t["rows"][row]["when"].update({name: value})
+
+    def first(t):
+        t["hit"] = "F"
+        t["rows"][0]["when"] = {"days": "<= 30"}
+
+    r = out()
+    check("decision_table: the page's own example has no error", r.returncode == 0 and "8 of 8" in r.stdout, r.stdout[:200])
+    for what, change, expect in (
+            ("a day nobody covers", test(2, "days", "> 31"), "No row for: days 31"),
+            ("two rows for one case under U", test(1, "returned", ["yes", "no"]), "Rows 1 and 2 both apply to: days [0..30], returned = yes"),
+            ("a limit claimed by two rows", test(2, "days", ">= 30"), "Rows 1 and 3 both apply to: days 30, returned = yes"),
+            ("a row never reached under F", first, "Row 2 is never reached"),
+            ("a value outside the range", test(2, "days", "< 0"), "lies outside its range"),
+            ("an answer that is not allowed", lambda t: t["rows"][0].update(then="Maybe"), '"Maybe", which is not among the answers')):
+        r = out(change)
+        check("decision_table: finds " + what, r.returncode == 1 and expect in r.stdout, r.stdout[:300])
+    r = out(lambda t: t["inputs"][0].pop("unknown"))
+    check("decision_table: asks what happens when an input is unknown", r.returncode == 0 and "unknown" in r.stdout, r.stdout[:300])
+    r = out(lambda t: t["inputs"][0].pop("whole"))
+    check("decision_table: numbers that are not whole leave no gap at a limit", r.returncode == 0, r.stdout[:300])
+    r = out(lambda t: t["inputs"].extend({"name": "x%d" % i, "values": ["a", "b"], "unknown": "a"} for i in range(17)))
+    check("decision_table: too many combinations are named as not checked", "Not checked" in r.stdout and "No errors" not in r.stdout, r.stdout[:300])
+    r = out(test(0, "days", "soon"))
+    check("decision_table: a test it cannot read ends with code 2", r.returncode == 2 and "soon" in r.stdout, r.stdout[:200])
+
+
 def session_evals(tmp):
     """session_check.py of the workflows on made-up cards: one sound card, then one fault at a time."""
     d = skill_dir("xnm-design-workflows")
@@ -511,6 +554,31 @@ def main():
             through = [(l["from"], l["to"], n["id"]) for l in drawn["lines"] for a, b in zip(l["points"], l["points"][1:]) for n in drawn["nodes"]
                        if max(a[0], b[0]) > n["box"][0] + 1 and min(a[0], b[0]) < n["box"][0] + n["box"][2] - 1 and max(a[1], b[1]) > n["box"][1] + 1 and min(a[1], b[1]) < n["box"][1] + n["box"][3] - 1]
             check("swimlane.py: no line runs through a step", bool(drawn["lines"]) and not through, str(through))
+            # BPMN: the example of the page draws, and what the notation forbids is refused
+            bpmn = json.loads(re.search(r"```json\n(.*?)```", (d / "references" / "events-and-bpmn.md").read_text(encoding="utf-8"), re.S).group(1))
+
+            def draw(change=None, **more):
+                s = json.loads(json.dumps(bpmn))
+                s.update(more)
+                for n in s["nodes"]:
+                    n.update((change or {}).get(n["id"], {}))
+                (tmp / "bn.json").write_text(json.dumps(s), encoding="utf-8")
+                r = run([d / "scripts" / "swimlane.py", tmp / "bn.json", tmp / "bn.js"])
+                m = re.search(r"const M = (.*), HEX = ", (tmp / "bn.js").read_text(encoding="utf-8")) if r.returncode == 0 else None
+                return r, json.loads(m.group(1)) if m else {"nodes": [], "lines": [], "attached": []}
+            for way in ("portrait", "landscape"):
+                r, m = draw(orientation=way)
+                check("swimlane.py: BPMN example draws, %s, without a warning" % way, r.returncode == 0 and "warning" not in r.stderr and len(m["lines"]) == len(bpmn["edges"]), r.stderr.strip())
+                check("swimlane.py: lines to another pool are messages, the others not, %s" % way, {(l["from"], l["to"]) for l in m["lines"] if l["message"]} == {("a", "m"), ("m", "e")})
+                ends = {}
+                for l in m["lines"]:
+                    ends.setdefault((l["to"], l["message"]), set()).add(tuple(l["points"][-1]))
+                check("swimlane.py: a message does not run into the end of another line, %s" % way, bool(ends) and not any(ends[k] & ends.get((k[0], not k[1]), set()) for k in ends))
+                check("swimlane.py: an event on the edge belongs to its step, %s" % way, [(a["id"], a["host"]) for a in m["attached"]] == [("x", "r")])
+            check("swimlane.py: an error that lets the step go on is refused", "always interrupts" in draw({"x": {"goes_on": True}})[0].stderr)
+            check("swimlane.py: a deadline that lets the step go on is drawn", draw({"x": {"event": "timer", "goes_on": True}})[0].returncode == 0)
+            check("swimlane.py: an event on the edge of something that is no step is refused", "only on a step" in draw({"x": {"on": "g"}})[0].stderr)
+            check("swimlane.py: an unknown event, gateway or type is refused", all(draw(c)[0].returncode != 0 for c in ({"e": {"event": "mail"}}, {"g": {"gate": "exclusive"}}, {"a": {"type": "task"}})))
         d = skill_dir("xnm-information-architecture")
         if d:
             def ia(text, tasks=None, name="s.txt"):
@@ -625,6 +693,8 @@ def main():
         check("rows_outside: unsupported rows do not", "Decision: keep the rule" in judged("not supported", "real"))
     with tempfile.TemporaryDirectory() as tmp:
         session_evals(pathlib.Path(tmp))
+    with tempfile.TemporaryDirectory() as tmp:
+        decision_table_evals(pathlib.Path(tmp))
     workflow_example_evals()
     failed = [x for x in results if not x[1]]
     for name, ok, detail in results:

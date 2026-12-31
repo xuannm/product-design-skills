@@ -28,6 +28,13 @@ Steps and decisions, not objects, are numbered as they are read, from the start 
 "numbers": false leaves them out.
 For the page a node can also carry "input", "output", "system", "rule", "time", "note": they become columns of the table.
 "words" replaces the fixed words of the page (see WORDS), "lang" names its language, "font" another typeface.
+BPMN, on top of the types above (decision is the exclusive gateway):
+  {"type": "event", "event": "timer", "label": "3 days over"}    in the flow: message, timer, error, signal, escalation, condition,
+      compensation or none; "send": true for one that is sent and not awaited. start and end take "event" and "label" too, end also "terminate"
+  {"type": "gateway", "gate": "event"}                           parallel, event or inclusive
+  {"type": "event", "event": "timer", "label": "10 days over", "on": "a2"}   on the edge of step a2, with one line of its own that leaves
+      there; "goes_on": true when the step is not interrupted
+  "outside": ["Manufacturer"] at the top names the lanes that are pools of their own: lines to and from them are message flows
 Add "mark": true to the description to draw a small visible mark, "xnm", in the bottom right corner; by default there is none.
 A label that does not fit its shape stops the script with a message; text is never cut silently.
 
@@ -53,6 +60,9 @@ C = COLORS
 WORDS = {"steps": "Steps", "no": "No.", "who": "Who", "step": "Step", "next": "Then", "end": "End", "input": "Input", "output": "Output", "system": "System",
          "rule": "Rule", "time": "Time or wait", "note": "Note", "hint": "Point at a step to follow its lines; select it to go to its row."}
 DETAILS = ("input", "output", "system", "rule", "time", "note")
+EVENTS = ("message", "timer", "error", "signal", "escalation", "condition", "compensation", "none")
+GATES = ("parallel", "event", "inclusive")
+RING, GATE = 16, 22                                   # half the size of an event and of a gateway
 NODE_W, NODE_H, DEC_W, DEC_H = 168, 56, 164, 88
 PAD, HEAD, SIDE = 32, 44, 132                         # margin of the picture; the lane names as a row on top, or as a column on the left
 GAP, TRACK, EDGE = 48, 16, 28                         # between two steps; between two lines side by side; between a step and the rim
@@ -76,6 +86,74 @@ def wrap(text, width_px, size=13):
     if cur:
         lines.append(cur)
     return lines or [""]
+
+
+def round_one(n):
+    """Drawn as a BPMN circle: an event, or a start or end that says which."""
+    return n.get("type") == "event" or (n.get("type") in ("start", "end") and "event" in n)
+
+
+def prepare(spec):
+    """Check the BPMN parts. An event on the edge of a step has no place of its own: its line leaves the step, and it sits where the line begins."""
+    for n in spec["nodes"]:
+        t = n.get("type", "action")
+        if t not in ("start", "end", "action", "decision", "fork", "join", "event", "gateway"):
+            stop("node %s: there is no type '%s'" % (n["id"], t))
+        if t == "gateway" and n.get("gate") not in GATES:
+            stop("gateway %s: \"gate\" is one of %s; for one way out of several use a decision" % (n["id"], ", ".join(GATES)))
+        if round_one(n) and n.get("event") not in EVENTS + (("terminate",) if t == "end" else ()):
+            stop("event %s: \"event\" is one of %s" % (n["id"], ", ".join(EVENTS)))
+    on = {n["id"]: n for n in spec["nodes"] if "on" in n}
+    host = {n["id"]: n for n in spec["nodes"] if n.get("type", "action") == "action" and not n.get("object")}
+    edges = []
+    for i, n in on.items():
+        if n.get("type") != "event" or n["on"] not in host or not n.get("label"):
+            stop("%s: only an event with a label can sit on the edge, and only on a step" % i)
+        if n["event"] == "none" or (n["event"] == "error" and n.get("goes_on")):
+            stop("%s: %s" % (i, "an error always interrupts the step" if n["event"] == "error" else "an event on the edge needs a kind"))
+        if sum(e["from"] == i for e in spec["edges"]) != 1 or any(e["to"] == i for e in spec["edges"]):
+            stop("%s: an event on the edge has one line out and none in" % i)
+    lane, apart = {n["id"]: n["lane"] for n in spec["nodes"]}, spec.get("outside", [])
+    for e in spec["edges"]:
+        a, b = lane.get(e["from"]), lane.get(e["to"])
+        if a != b and (a in apart or b in apart):
+            e = dict(e, message=True)
+        edges.append(dict(e, label=on[e["from"]]["label"], attached=on[e["from"]], **{"from": on[e["from"]]["on"]}) if e["from"] in on else e)
+    return dict(spec, nodes=[n for n in spec["nodes"] if n["id"] not in on], edges=edges)
+
+
+def symbol(cx, cy, n, at="flow"):
+    """Circles [x, y, radius, line, dashed, filled] and shapes [points, closed, filled] of an event or a gateway."""
+    if n.get("type") == "gateway":
+        g, r = n["gate"], GATE
+        out = {"circles": [], "shapes": [[[[-r, 0], [0, -r], [r, 0], [0, r]], True, False]]}
+        if g == "parallel":
+            out["shapes"] += [[[[-9, 0], [9, 0]], False, False], [[[0, -9], [0, 9]], False, False]]
+        else:
+            out["circles"] = [[0, 0, 11 if g == "event" else 9, 1.5 if g == "event" else 2.5, False, False]]
+            if g == "event":
+                out["shapes"].append([[[0, -6.5], [6.2, -2], [3.8, 5.3], [-3.8, 5.3], [-6.2, -2]], True, False])
+    else:
+        k, r, dash = n["event"], RING if at != "edge" else 14, bool(n.get("goes_on"))
+        end, full = n.get("type") == "end", n.get("type") == "end" or bool(n.get("send"))
+        out = {"circles": [[0, 0, r, 3.2 if end else 1.5, dash, False]], "shapes": []}
+        if n.get("type") == "event":
+            out["circles"].append([0, 0, r - 3, 1.2, dash, False])
+        if k == "timer":
+            out["circles"].append([0, 0, 7, 1.2, False, False])
+        if k == "terminate":
+            out["circles"].append([0, 0, 9, 1, False, True])
+        out["shapes"] += {
+            "message": [[[[-7, -5], [7, -5], [7, 5], [-7, 5]], True, full], [[[-7, -5], [0, 1], [7, -5]], False, "paper" if full else False]],
+            "timer": [[[[0, -4.5], [0, 0], [3.5, 1.5]], False, False]],
+            "error": [[[[-6, 6], [-3, -6], [2, 0.5], [6, -6], [3, 6], [-2, -0.5]], True, full]],
+            "signal": [[[[0, -7], [6.5, 5], [-6.5, 5]], True, full]],
+            "escalation": [[[[0, -7], [5.5, 6], [0, 0.5], [-5.5, 6]], True, full]],
+            "condition": [[[[-5, -6.5], [5, -6.5], [5, 6.5], [-5, 6.5]], True, False]] + [[[[-3, y], [3, y]], False, False] for y in (-3.5, 0, 3.5)],
+            "compensation": [[[[0, -5], [0, 5], [-7, 0]], True, full], [[[7, -5], [7, 5], [0, 0]], True, full]]}.get(k, [])
+    move = lambda x, y: [round(cx + x, 1), round(cy + y, 1)]
+    return {"id": n["id"], "red": bool(n.get("exception")), "circles": [move(x, y) + rest for x, y, *rest in out["circles"]],
+            "shapes": [[[move(*p) for p in points], closed, full] for points, closed, full in out["shapes"]]}
 
 
 def ranks(nodes, edges):
@@ -112,7 +190,7 @@ STEP = {"F": (0, 1), "B": (0, -1), "P": (1, 0), "M": (-1, 0)}
 OPPOSITE = {"F": "B", "B": "F", "P": "M", "M": "P"}
 
 
-def route(size, blocked, used, sides, edge, src, dst, forward, kinds):
+def route(size, blocked, used, sides, edge, src, dst, forward, kinds, message=False):
     """The cheapest way from src to dst. Joining a line that goes to the same step is cheap, sharing a way with any other line is dear."""
     a, b = edge
     heap, seen, count = [], {}, itertools.count()
@@ -123,6 +201,7 @@ def route(size, blocked, used, sides, edge, src, dst, forward, kinds):
         if kinds[0] in ("fork", "join"):              # a bar is left on its far side, by all lines
             cost += 0 if d == "F" else 200
         else:
+            cost += 200 * (kinds[0] == "event" and d == "P")   # its words stand there
             cost += 60 * ("out" in taken) + 30 * ("in" in taken)
         heapq.heappush(heap, (cost, next(count), src, d, (src,)))
     while heap:
@@ -142,12 +221,14 @@ def route(size, blocked, used, sides, edge, src, dst, forward, kinds):
             if q == dst:
                 side = OPPOSITE[nd]
                 add += {"B": 0, "P": 1, "M": 1, "F": 25}[side] if forward else {"B": 3, "P": 0, "M": 0, "F": 8}[side]
-                add += 200 * (kinds[1] in ("fork", "join") and side != "B") + 30 * ("out" in sides.get((b, side), ()))
+                add += 200 * ((kinds[1] in ("fork", "join") and side != "B") or (kinds[1] == "event" and side == "P")) + 30 * ("out" in sides.get((b, side), ()))
             others = used.get((min(p, q), max(p, q)), ())
-            if b in others:
+            mine = (b, message)
+            if mine in others:
                 add -= 0.5
             channel = (p[0] % 2 == 0 and p[0] == q[0]) or (p[1] % 2 == 0 and p[1] == q[1])
-            add += (3 if channel else 40) * len([x for x in others if x != b and not (kinds[0] == "fork" and p == src)])
+            last = (p[0] == q[0] == dst[0]) or (p[1] == q[1] == dst[1])      # a message and another line may run in side by side
+            add += sum(3 if channel or (last and x[0] == b) else 40 for x in others if x != mine and not (kinds[0] == "fork" and p == src))
             heapq.heappush(heap, (cost + add, next(count), q, nd, path + (q,)))
     return None
 
@@ -168,6 +249,8 @@ class Plan:
     def half(self, i):
         """Half the size of a shape: across, along."""
         t = self.nodes[i].get("type", "action")
+        if t == "gateway" or round_one(self.nodes[i]):
+            return (GATE, GATE) if t == "gateway" else (RING, RING)
         if t in ("start", "end"):
             return 11, 11
         if t in ("fork", "join"):
@@ -175,12 +258,17 @@ class Plan:
         w, h = (DEC_W, DEC_H) if t == "decision" else (NODE_W, NODE_H)
         return (w / 2, h / 2) if self.portrait else (h / 2, w / 2)
 
+    def room(self, i, ax):
+        """What a shape takes with its words, along one axis."""
+        words = round_one(self.nodes[i]) and self.nodes[i].get("label")
+        return max(2 * self.half(i)[ax], (48 if ax else 0) if self.portrait else (max(map(len, wrap(words, 120, 12))) * 6.48 + 14 if ax else 134)) if words else 2 * self.half(i)[ax]
+
     def lay(self, edges):
         blocked, used, sides, self.paths = set(self.at.values()), {}, {}, []
         near = sorted(edges, key=lambda e: ((e["from"], e["to"]) in self.back, abs(self.at[e["from"]][0] - self.at[e["to"]][0]) + abs(self.at[e["from"]][1] - self.at[e["to"]][1])))
         for e in near:
             a, b = e["from"], e["to"]
-            path = route(self.size, blocked, used, sides, (a, b), self.at[a], self.at[b], self.at[b][1] > self.at[a][1], [self.nodes[i].get("type", "action") for i in (a, b)])
+            path = route(self.size, blocked, used, sides, (a, b), self.at[a], self.at[b], self.at[b][1] > self.at[a][1], ["event" if round_one(self.nodes[i]) else self.nodes[i].get("type", "action") for i in (a, b)], bool(e.get("message")))
             if path is None:
                 return False
             way = lambda p, q: next(d for d, v in STEP.items() if v == (q[0] - p[0], q[1] - p[1]))
@@ -188,10 +276,19 @@ class Plan:
             sides.setdefault((a, d0), set()).add("out")
             sides.setdefault((b, d1), set()).add("in")
             for p, q in zip(path, path[1:]):
-                used.setdefault((min(p, q), max(p, q)), []).append(b)
+                used.setdefault((min(p, q), max(p, q)), []).append((b, bool(e.get("message"))))
             turns = [path[0]] + [q for p, q, r in zip(path, path[1:], path[2:]) if (p[0] == q[0]) != (q[0] == r[0])] + [path[-1]]
             self.paths.append({"edge": e, "turns": turns, "sides": (d0, d1)})
         self.sides = sides
+        # where a message and another line come in at one side of a step, one of them moves aside
+        ends = {}
+        for k, p in enumerate(self.paths):
+            ends.setdefault((p["edge"]["to"], p["sides"][1]), []).append(k)
+        self.aside = set()
+        for ks in ends.values():
+            kinds = [[k for k in ks if bool(self.paths[k]["edge"].get("message")) == m] for m in (True, False)]
+            if all(kinds):
+                self.aside.update(next((g for g in kinds if all(len(self.paths[k]["turns"]) > 2 for k in g)), ()))
         return True
 
     def measure(self, best):
@@ -202,7 +299,7 @@ class Plan:
                 ax = 0 if a[0] == b[0] else 1         # the axis on which this piece stands still
                 if a[ax] % 2 == 0:
                     lo, hi = sorted((a[1 - ax], b[1 - ax]))
-                    channels.setdefault((ax, a[ax]), []).append([lo, hi, p["edge"]["to"], [(k, n)]])
+                    channels.setdefault((ax, a[ax]), []).append([lo, hi, (p["edge"]["to"], bool(p["edge"].get("message"))), [(k, n)]])
         self.track, groups_of = {}, {}
         for key, pieces in channels.items():
             groups = []
@@ -240,8 +337,13 @@ class Plan:
             pos, mid = 0.0, []
             extent = {}
             for i, p in self.at.items():
-                extent[p[ax]] = max(extent.get(p[ax], 0), 2 * self.half(i)[ax])
+                extent[p[ax]] = max(extent.get(p[ax], 0), self.room(i, ax))
             decides = {self.at[i][1] for i, n in self.nodes.items() if n.get("type") == "decision"}
+            says = {}                                 # the longest words on a line that leaves this row
+            for p in self.paths:
+                if "attached" in p["edge"] or self.at[p["edge"]["from"]][1] in decides:
+                    r = self.at[p["edge"]["from"]][1]
+                    says[r] = max(says.get(r, 0), len(p["edge"].get("label", "")))
             for g in range(self.size[ax]):
                 if g % 2:
                     s = extent.get(g, 0) if ax else max(extent.get(g, 0), NODE_W if self.portrait else NODE_H)
@@ -249,7 +351,9 @@ class Plan:
                     t = tracks.get((ax, g), 0)
                     s = EDGE + TRACK * t if g in (0, self.size[ax] - 1) else GAP + TRACK * max(0, t - 1)
                     if ax and g - 1 in decides:
-                        s += 12 if self.portrait else 24
+                        s += 12 if self.portrait else max(24, says.get(g - 1, 0) * 6.7 + 40 - GAP)
+                    elif ax and g - 1 in says:        # an event sits on the edge there, with its words after it
+                        s += 24 if self.portrait else says[g - 1] * 6.7 + 56 - GAP
                 mid.append((pos, pos + s))
                 pos += s
             self.mid.append(mid)
@@ -263,6 +367,7 @@ class Plan:
                     for who in group[3]:
                         self.shift[who] = off
         centre = lambda ax, g: sum(self.mid[ax][g]) / 2
+        rows_of = lambda p, ax: centre(ax, p["turns"][-3][ax])
         self.centre = {i: (centre(0, p[0]), centre(1, p[1])) for i, p in self.at.items()}
         for k, p in enumerate(self.paths):
             t, pts = p["turns"], []
@@ -278,8 +383,15 @@ class Plan:
                 if len(still) > 1 and side in "FB" and self.nodes[node].get("type") in ("fork", "join"):
                     other = self.centre[a if node == b else b][0] - self.centre[node][0]
                     still[n][1] += (other > 1) * 36 - (other < -1) * 36 if self.portrait else (other > 1) * 20 - (other < -1) * 20
+            slip = 0
+            if k in self.aside:                       # towards the side it comes from, so that the two do not cross
+                ax, was = still[-1]
+                slip = 9 if len(still) < 2 or rows_of(p, ax) >= was else -9
+                still[-1][1] += slip
             def end(i, d):
                 h, c = self.half(i), self.centre[i]
+                if slip and i == b and d == p["sides"][1] and round_one(self.nodes[i]):
+                    h = [(RING ** 2 - slip ** 2) ** 0.5] * 2
                 return {"F": (1, c[1] + h[1]), "B": (1, c[1] - h[1]), "P": (0, c[0] + h[0]), "M": (0, c[0] - h[0])}[d]
             rows = [end(a, p["sides"][0])] + still + [end(b, p["sides"][1])]
             for u, v in zip(rows, rows[1:]):
@@ -382,6 +494,11 @@ def search(spec, portrait):
 
 def layout(spec):
     """The finished drawing as numbers: lanes, steps, lines with their labels. The three outputs only draw it."""
+    spec = prepare(spec)
+    outside = spec.get("outside", [])
+    for name in outside:
+        if name not in spec["lanes"]:
+            stop("outside: '%s' is not in lanes" % name)
     lanes, nodes, edges = spec["lanes"], spec["nodes"], spec["edges"]
     ids = {n["id"] for n in nodes}
     for n in nodes:
@@ -397,7 +514,7 @@ def layout(spec):
     place = (lambda c, t: (round(x0 + c, 1), round(y0 + t, 1))) if portrait else (lambda c, t: (round(x0 + t, 1), round(y0 + c, 1)))
     right, bottom = place(*plan.total)
     out = {"title": spec.get("title", ""), "subtitle": spec.get("subtitle", ""), "font": spec.get("font", "Inter"), "mark": bool(spec.get("mark")), "width": right + PAD, "height": bottom + PAD,
-           "pool": [PAD, top, right - PAD, bottom - top], "portrait": portrait, "lanes": [], "nodes": [], "lines": [], "crossings": plan.crossings}
+           "pool": [PAD, top, right - PAD, bottom - top], "portrait": portrait, "lanes": [], "nodes": [], "attached": [], "lines": [], "crossings": plan.crossings}
     edge = [0] + [sum(plan.mid[0][2 * c]) / 2 for c in plan.first[1:]] + [plan.total[0]]
     for k, name in enumerate(lanes):
         a, b = edge[k], edge[k + 1]
@@ -406,7 +523,8 @@ def layout(spec):
         text = wrap(name, head[2] - 24)
         if len(text) > (2 if portrait else 4):
             stop("lane '%s': the name is too long to fit; shorten it" % name)
-        out["lanes"].append({"name": name, "text": text, "box": [round(v, 1) for v in box], "head": [round(v, 1) for v in head], "shade": k % 2})
+        out["lanes"].append({"name": name, "text": text, "box": [round(v, 1) for v in box], "head": [round(v, 1) for v in head], "shade": k % 2,
+                             "outside": name in outside, "apart": k > 0 and name != lanes[k - 1] and (name in outside or lanes[k - 1] in outside)})
     number = 0
     for n in sorted(nodes, key=lambda n: (round(plan.centre[n["id"]][1]), plan.centre[n["id"]][0])):
         t, i = n.get("type", "action"), n["id"]
@@ -415,6 +533,15 @@ def layout(spec):
         hc, ht = plan.half(i)
         hw, hh = (hc, ht) if portrait else (ht, hc)
         item = {"id": i, "type": t, "kind": kind, "label": n.get("label", ""), "lane": n["lane"], "box": [round(cx - hw, 1), round(cy - hh, 1), 2 * hw, 2 * hh]}
+        if t == "gateway" or round_one(n):
+            item["kind"], item["symbol"] = t, symbol(cx, cy, n)
+            if item["label"] and t != "gateway":
+                text = wrap(item["label"], 84 if portrait else 120, 12)
+                if len(text) > 3 or max(map(len, text)) * 6.48 > (96 if portrait else 130):
+                    stop("event '%s': the label is too long to fit (3 lines of about 13 characters); shorten it" % i)
+                w = max(map(len, text)) * 6.48
+                item["words"] = [round(v, 1) for v in ([cx + RING + 6, cy - 8 * len(text), w, 16 * len(text)] if portrait else [cx - w / 2, cy + RING + 5, w, 16 * len(text)])]
+                item["symbol"]["text"] = text
         if t in ("action", "decision"):
             number += kind != "object"                # an object is no step
             item["number"] = number if kind != "object" and spec.get("numbers", True) else 0
@@ -427,9 +554,13 @@ def layout(spec):
             item["text"], item["size"] = text, size
         out["nodes"].append(item)
     failed = {n["id"] for n in out["nodes"] if n["kind"] == "failure"}
+    lane_of = {n["id"]: n["lane"] for n in nodes}
     for p in plan.paths:
         e = p["edge"]
-        out["lines"].append({"from": e["from"], "to": e["to"], "label": e.get("label", ""), "failure": e["to"] in failed, "points": [list(place(*q)) for q in p["points"]]})
+        if "attached" in e:
+            out["attached"].append(dict(symbol(*place(*p["points"][0]), e["attached"], "edge"), host=e["from"], label=e["label"]))
+        a, b = lane_of[e["from"]], lane_of[e["to"]]
+        out["lines"].append({"message": bool(e.get("message")), "from": e["from"], "to": e["to"], "label": e.get("label", ""), "failure": e["to"] in failed, "points": [list(place(*q)) for q in p["points"]]})
     labels(out)
     return out
 
@@ -437,7 +568,7 @@ def layout(spec):
 def labels(d):
     """Put each outcome on its own line, near the decision, clear of steps, other lines and other outcomes."""
     hit = lambda a, b, m=0: a[0] < b[0] + b[2] + m and b[0] < a[0] + a[2] + m and a[1] < b[1] + b[3] + m and b[1] < a[1] + a[3] + m
-    boxes = [n["box"] for n in d["nodes"]]
+    boxes = [n["box"] for n in d["nodes"]] + [n["words"] for n in d["nodes"] if "words" in n] + [[s["circles"][0][0] - 14, s["circles"][0][1] - 14, 28, 28] for s in d["attached"]]
     segs = [(k, [min(a[0], b[0]), min(a[1], b[1]), abs(a[0] - b[0]), abs(a[1] - b[1])]) for k, l in enumerate(d["lines"]) for a, b in zip(l["points"], l["points"][1:])]
     put = []
     for k, l in enumerate(d["lines"]):
@@ -485,13 +616,29 @@ def bend(points, r=10):
     return d + "L%.1f %.1f" % tuple(points[-1])
 
 
+def drawn(s):
+    """An event or a gateway as SVG."""
+    ink = C["failureline" if s["red"] else "ink"]
+    paint = lambda full: C["paper"] if full == "paper" else ink
+    circle = lambda c: '<circle cx="%s" cy="%s" r="%s" fill="%s" stroke="%s" stroke-width="%s"%s/>' % (c[0], c[1], c[2], ink if c[5] else C["paper"], ink, c[3], ' stroke-dasharray="4 2.5"' if c[4] else "")
+    shape = lambda p, closed, full: '<path d="M%s%s" fill="%s" stroke="%s" stroke-width="1.2" stroke-linejoin="round"/>' % (
+        "L".join("%s %s" % tuple(q) for q in p), "z" if closed else "", (ink if full else C["paper"]) if closed else "none", paint(full))
+    parts = [shape(*x) for x in s["shapes"]]
+    if s["circles"] and len(s["shapes"]) and len(s["shapes"][0][0]) == 4 and s["shapes"][0][0][0][0] == s["circles"][0][0] - GATE:
+        return parts[0] + "".join(map(circle, s["circles"])) + "".join(parts[1:])
+    return "".join(map(circle, s["circles"])) + "".join(parts)
+
+
 def svg(d, on_page=False):
     w, h = d["width"], d["height"]
     font = "%s, 'Helvetica Neue', Arial, sans-serif" % d["font"]
     out = ['<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" viewBox="0 0 %d %d" font-family="%s" role="img" aria-label="%s">' % (w, h, w, h, escape(font), escape(d["title"] or "Process")),
            "<defs>%s<clipPath id=\"pool\"><rect x=\"%s\" y=\"%s\" width=\"%s\" height=\"%s\" rx=\"12\"/></clipPath></defs>" % ("".join(
                '<marker id="%s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 .8L10 5L0 9.2z" fill="%s"/></marker>' % (i, c)
-               for i, c in (("arrow", C["line"]), ("arrow-failure", C["failureline"]))), *d["pool"]),
+               for i, c in (("arrow", C["line"]), ("arrow-failure", C["failureline"]))) + ("" if not any(l["message"] for l in d["lines"]) else
+               '<marker id="message-end" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 1L9 5L1 9z" fill="%s" stroke="%s"/></marker>'
+               '<marker id="message-start" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><circle cx="5" cy="5" r="4" fill="%s" stroke="%s"/></marker>'
+               % (C["paper"], C["line"], C["paper"], C["line"])), *d["pool"]),
            "" if on_page else '<rect width="100%%" height="100%%" fill="%s"/>' % C["paper"]]
     if d["title"]:
         out.append('<text x="%d" y="%d" font-size="20" font-weight="700" letter-spacing="-0.2" fill="%s">%s</text>' % (PAD, PAD + 16, C["ink"], escape(d["title"])))
@@ -500,25 +647,36 @@ def svg(d, on_page=False):
     out.append('<g clip-path="url(#pool)">')
     rect = lambda b, fill: '<rect x="%s" y="%s" width="%s" height="%s" fill="%s"/>' % (*b, fill)
     for l in d["lanes"]:
-        out += [rect(l["box"], C["lane%d" % (l["shade"] + 1)]), rect(l["head"], C["head"])]
+        out += [rect(l["box"], C["lane%d" % (l["shade"] + 1)]), rect(l["head"], C["muted" if l["outside"] else "head"])]
     for l in d["lanes"][1:]:
         x, y, bw, bh = l["box"]
         hx, hy, hw, hh = l["head"]
         for end, color in (((x, y + bh) if d["portrait"] else (x + bw, y), C["edge"]), ((hx, hy + hh) if d["portrait"] else (hx + hw, hy), C["headline"])):
             out.append('<path d="M%s %sL%s %s" stroke="%s"/>' % (x, y, *end, color))
+        if l["apart"]:                                # two pools, not two lanes of one
+            out.append(rect([x - 4, y, 8, bh] if d["portrait"] else [x, y - 4, bw, 8], C["edge"]))
     out.append("</g>")
     out.append('<rect x="%s" y="%s" width="%s" height="%s" rx="12" fill="none" stroke="%s"/>' % (*d["pool"], C["edge"]))
     for l in d["lanes"]:
         x, y, bw, bh = l["head"]
         out.append(text_block(x + bw / 2, y + bh / 2, l["text"], 13, 600, C["paper"]))
     for l in d["lines"]:
+        if l["message"]:
+            out.append('<path class="line" data-from="%s" data-to="%s" d="%s" fill="none" stroke="%s" stroke-width="1.5" stroke-dasharray="6 4" marker-start="url(#message-start)" marker-end="url(#message-end)"/>'
+                       % (escape(l["from"]), escape(l["to"]), bend(l["points"]), C["line"]))
+            continue
         out.append('<path class="line" data-from="%s" data-to="%s" d="%s" fill="none" stroke="%s" stroke-width="1.5" marker-end="url(#%s)"/>'
                    % (escape(l["from"]), escape(l["to"]), bend(l["points"]), C["failureline" if l["failure"] else "line"], "arrow-failure" if l["failure"] else "arrow"))
     for n in d["nodes"]:
         x, y, bw, bh = n["box"]
         cx, cy, k = x + bw / 2, y + bh / 2, n["kind"]
         out.append('<g class="node" data-id="%s">' % escape(n["id"]))
-        if k == "start":
+        if "symbol" in n:
+            out.append(drawn(n["symbol"]))
+            if "words" in n:
+                wx, wy, ww, wh = n["words"]
+                out.append(text_block(wx if d["portrait"] else cx, wy + wh / 2, n["symbol"]["text"], 12, 600, C["ink"], "start" if d["portrait"] else "middle"))
+        elif k == "start":
             out.append('<circle cx="%s" cy="%s" r="10" fill="%s"/>' % (cx, cy, C["ink"]))
         elif k == "end":
             out.append('<circle cx="%s" cy="%s" r="10.2" fill="%s" stroke="%s" stroke-width="1.6"/><circle cx="%s" cy="%s" r="6" fill="%s"/>' % (cx, cy, C["paper"], C["ink"], cx, cy, C["ink"]))
@@ -539,6 +697,8 @@ def svg(d, on_page=False):
             if on_page and n["number"]:
                 out.append("</a>")
         out.append("</g>")
+    for s in d["attached"]:
+        out.append('<g class="node" data-id="%s"><title>%s</title>%s</g>' % (escape(s["host"]), escape(s["label"]), drawn(s)))
     for l in d["lines"]:
         if l["label"]:
             x, y, bw, bh = l["at"]
@@ -555,6 +715,7 @@ def draw(spec):
 
 def page(spec):
     """One HTML file: the diagram, and its steps as a table that says the same in words."""
+    spec = prepare(spec)
     d, words, given = layout(spec), dict(WORDS, **spec.get("words", {})), {n["id"]: n for n in spec["nodes"]}
     d["title"], title, d["subtitle"], sub = "", d["title"], "", d["subtitle"]
     cut = d["pool"][1] - 1                            # the page carries the title, so the picture begins with the lanes
@@ -572,8 +733,10 @@ def page(spec):
                 found.append('<span class="then">%s<a href="#step-%d">%d</a></span>' % (before, t["number"], t["number"]))
             elif t["kind"] == "object" and e["to"] not in seen:
                 found.append(before + escape(t["label"]) + ", " + then(e["to"], (*seen, i)))
-            elif t["kind"] == "end":
+            elif t["type"] == "end":
                 found.append(before + escape(t["label"] or words["end"]))
+            elif t["kind"] == "event" and t["label"] and e["to"] not in seen:
+                found.append(before + escape(t["label"]) + ", " + then(e["to"], (*seen, i)))
             elif e["to"] not in seen:                 # a bar has no row: name what comes after it
                 found.append(before + then(e["to"], (*seen, i)))
         return " ".join(found)

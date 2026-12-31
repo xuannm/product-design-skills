@@ -1,6 +1,6 @@
 # xnm-requirements-analysis
 
-> Turn raw input (a brief, meeting notes, interviews, tickets, a list of wishes) into analysed requirements: classified, testable, traced, checked for conflicts and gaps. Use before design or specification. Not for the screen-by-screen spec of a finished design (xnm-spec-writer) quality attributes alone (xnm-nonfunctional-requirements) or design from engineering documents (xnm-technical-input-to-design).
+> Turn raw input (a brief, meeting notes, interviews, tickets, a list of wishes) into analysed requirements: classified, testable, traced, checked for conflicts and gaps. Also business case and feasibility, the impact of a business change, and whether process, rules, data and states agree. Use before design or specification. Not for the screen-by-screen spec of a finished design (xnm-spec-writer), quality attributes alone (xnm-nonfunctional-requirements) or design from engineering documents (xnm-technical-input-to-design).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -30,6 +30,15 @@ If the project keeps research (this conversation, its instructions, its files), 
 - Whatever exists: a brief, notes, transcripts, tickets, emails, an existing specification, a contract, a current-state process.
 - Who asked for the work and who decides.
 - Ask in one message everything whose answer changes the scope, with choices, and wait for it. The rest becomes an open question in the result.
+
+## Beyond the list
+Open only the page that is asked for or that a finding calls for; without raw input to analyse, it stands alone and the process below is left out.
+
+| Asked | Page |
+|---|---|
+| Is it worth it, can it be done, which option | `references/business-case.md` |
+| What does this change touch, for whom, shall we do it | `references/change-impact.md` |
+| Do process, rules, data, states and requirements agree | `references/model-consistency.md`; also before a specification rests on two or more models |
 
 ## The four kinds of requirement
 Keep them apart; most confusion comes from mixing them.
@@ -109,6 +118,158 @@ In: … · Out: … · Outside parties and systems: …
 ## Design ideas and project tasks noted (not requirements)
 ```
 Export the tables to Excel when the team needs to track them. Suggest the next model to build, and `xnm-spec-writer` once a design exists.
+
+---
+
+## File: `references/business-case.md`
+
+# Is it worth it, and can it be done?
+
+Read for a business case, a feasibility study, or "should we do this at all". It prepares a decision; the sponsor takes it, and finance owns the figures. Direction and position of a product: `xnm-ux-strategy`. Ranking many items: `xnm-prioritization`. How many people a problem touches, from product data: `xnm-behavior-analytics-review`.
+
+## Method
+1. **The decision:** what is to be decided, by whom, until when, and what money or time it releases. Often it is only the next step, and then only that has to be justified.
+2. **The need, without the solution.** Whose problem, how large, since when, with evidence. "We have no app" is a missing solution.
+3. **Options, at least three:** leave it as it is · the smallest that reaches the goal, also without software (a rule, a role, training) · the proposal; a larger one if somebody wants it. All are measured against the first. "As it is" is a forecast: volume grows, contracts end, people leave; not free, and not painted black.
+4. **Must-haves first.** What an option has to fulfil is written down before the options are judged. One that fails is out, whatever else it offers.
+5. **Can it be done?** For each option left:
+
+   | Side | Ask |
+   |---|---|
+   | Technical | Does it exist, fit and carry the load? `xnm-technical-input-to-design` |
+   | Data | Are they there, good enough, allowed for this use? |
+   | Operation | Who runs it on an ordinary Monday, at the peak, when it fails? |
+   | People | Do those who must work differently gain or lose? Who can do it, and has time? |
+   | Law and contract | What has to be cleared, by whom? Flag it, do not conclude |
+   | Time | What must be finished first? Which date is fixed, and why? |
+   | Money | Is it there in the year it is needed, also for running it? |
+
+   Status: yes, on condition, no, not known; with evidence. **No average:** one "no" that cannot be moved ends the option. "Not known" gets the smallest test that settles it, its upper cost, and beforehand which result means stop.
+6. **Benefits as a chain:** what the solution allows → who does what differently → which result changes → what that is worth. The middle is where cases fail. Each benefit has an owner, today's value, the time it starts and how it is measured.
+   - Part them: **money that really stays** · **time set free** · **loss or risk avoided** · **not in money**. Time set free is money only if somebody says what happens with it.
+   - The same benefit counts once: faster handling and fewer staff hours are often one.
+   - Write down who is worse off.
+7. **Costs over the whole life:** build or buy, change to work, moving data, both ways side by side, training, the time of our own people, running, support, changes, switching off. Money already spent is left out: it is gone in every option.
+8. **Calculate only with figures that were given.** Low, likely and high, each with source and date; the formula is shown; all options over the same period. Discount rate and period come from finance. A missing figure stays empty with the question that would find it. A "usual" return of other firms is not put in its place.
+9. **Try to break it.** Which two or three assumptions carry the result? How far may each fall until the answer turns over? Late by half a year, half the use, costs at the high end: does it still hold? Estimates of one's own project tend to be too good; compare with similar ones that are finished.
+10. **Recommend:** go · go to the next point of decision, on conditions · stop · leave it as it is. With what would change your mind, what you do not know, and when somebody checks whether the benefit came.
+
+**Without figures** the answer is not "no case": say what it hangs on, which one figure would decide, the cheapest way to get it.
+
+## Example (invented)
+A form saves 6 minutes in each of 20,000 cases a year: 2,000 hours. One hour costs 30, building it 90,000, running it nothing extra. All hours used: 60,000 a year, paid back after 1.5 years. The decision looks at three years, so 30,000 a year are needed: it holds only while at least half of the freed hours are really used for something. **That is the question for the head of operations,** not the 6 minutes.
+
+## Checks
+| Code | Check | Level |
+|---|---|---|
+| REQA-10 | Options include leaving it as it is, as a forecast, and one without new software or the reason why there is none | M |
+| REQA-11 | Every figure has source, date and range; none is invented; formulas are shown | C |
+| REQA-12 | Feasibility is judged side by side, with evidence, without an average; a blocker stands in the verdict | C |
+| REQA-13 | Every benefit has a chain, an owner, today's value and a measure; none counts twice; freed time is not called money by itself | M |
+| REQA-14 | Costs cover the whole life and the change-over; money already spent is out | M |
+| REQA-15 | The point where the answer turns over is given for the assumptions that carry it | M |
+
+## Output
+```
+# Business case – <change> – <date> – for decision by <name> until <date>
+Recommendation, in three sentences: what, why, on which conditions
+## Need and goal (today → wanted)
+## Options | What | Must-haves met | Benefit | Cost over <period> | Largest risk |
+## Feasibility | Side | Status | Evidence | Condition or test |
+## Benefits | Benefit | Kind | Chain | Today | Target | From when | Owner |
+## What the result hangs on | Assumption | Low – likely – high | Turns over at | Source |
+## Not known · who is worse off · when the benefit is checked
+```
+A benefit becomes a business requirement (`BRQ-`) with the same measure.
+
+**Sources:** IIBA, BABOK Guide v3, on value and recommendation, including to do nothing; HM Treasury, The Green Book, on the comparison with business as usual, sunk costs, optimism and values at which the answer turns. The wording and the checks are our own.
+
+---
+
+## File: `references/change-impact.md`
+
+# What does a change touch?
+
+Read when a requirement, rule, role, process or system changes and somebody asks what follows, for whom, and whether to do it. Only the technology or the design changes: `feasibility.md` of `xnm-technical-input-to-design` and WF-10 of `xnm-design-workflows`.
+
+## Method
+1. **Say the change in one line:** before → after, from when, why, asked by whom, source. "New refund policy" is no change; "refund up to 60 days instead of 30, from 1 March" is.
+2. **Follow the traces** from the thing that changes:
+   - what **names** it: requirements, rules, steps, screens, texts, tests, manuals, contracts;
+   - what **uses its result**: later steps, other decisions, reports, partners, bills, pay;
+   - what **says the same elsewhere**: the same rule in another channel, country, form, spreadsheet or in people's heads;
+   - what **assumed the old state**: limits, staffing, stock, deadlines, promises to customers.
+   Go on from each hit until nothing changes any more. IDs help (`trace_check.py` of `xnm-spec-traceability`); what has no ID is found by asking those who do the work.
+3. **Look at each area once:** customers · roles, authority, workload · process and handovers · rules and controls · data, old records and reports · events and interfaces · screens and texts · law and contracts · support and training · measures and targets · other changes at the same time. Mark each: **touched** (shown) · **perhaps** (reason) · **looked at, not touched** · **not known** (who knows). An area left out in silence reads as "nothing".
+4. **For each group of people:** what do they stop, start, do differently, keep? How many, how often? **What do they lose:** time, a say, income, routine, standing? What else changes for them in the same weeks? Averages over groups hide the one that carries the change. A group that must act so that the benefit comes, and gains nothing, is the largest risk.
+5. **Cases already running.** For each open state (`xnm-state-machine-model`): old way to the end, new way from now, or by choice? Which date counts: application, event or decision? Who tells those concerned? Old records: move, keep, or mark?
+6. **Rate by what happens,** not by a sum of points: **work or a right stops** · **work is done differently** · **to know about**. Beside it: can it be taken back, until when, how.
+7. **Decide.** Benefit, cost with the work done again, delay for what is promised, urgency (law, safety, a date), and what happens without it. Choices: accept · a smaller version · later · refuse. The owner of the thing decides, not the analyst; the decision goes to `xnm-design-decision-record` when it is costly or disputed.
+8. **Afterwards:** bring requirements, models, rules, tests and texts to one new version; check them with `model-consistency.md`. Agree how one will see that people really work the new way, and what makes us go back.
+
+## Checks
+| Code | Check | Level |
+|---|---|---|
+| REQA-16 | The change is stated as before and after, with date, reason and source | M |
+| REQA-17 | Every area is marked touched, perhaps, not touched or not known; the list says what it rests on | M |
+| REQA-18 | Running cases and old records have a rule and a date that counts, or an open question with its owner | C |
+| REQA-19 | Each group touched has what stops, starts, stays and is lost; a group that loses is named | M |
+| REQA-20 | Taking it back is described, or the point after which it is impossible | M; C for money, rights or safety |
+
+## Weak and strong
+| | Weak | Strong |
+|---|---|---|
+| Result | "Impact: high (7.5 of 10)" | "Stops work: 40 open refunds between day 31 and 60 have no rule. Done differently: support. Not known: the partner shops' contract." |
+| People | "Users need training." | "Shift leads lose the right to refuse and get the complaints. Nobody has spoken with them." |
+
+## Output
+Verdict first: accept, smaller, later or refuse, with the one thing that must be settled before. Then
+`| # | Area | What is touched (ID) | Before → after | Who | Mark | Effect | To do, owner | Until |`
+and running cases, groups, taking it back, not known.
+
+---
+
+## File: `references/model-consistency.md`
+
+# Do the models tell the same story?
+
+Read when two or more models of one subject exist (process, use cases, rules, domain model or ERD, state machine, sequence, requirements), before a specification, or after a change to one of them. Compare only what is there. A missing model is a finding only when a question hangs on it.
+
+## Method
+1. **Same subject?** Scope, as-is or to-be, version, date and level of each. Different ones are not compared: that is the first finding.
+2. **Names first.** List actors, things, states, events and answers from each model side by side. One word for two things and two words for one cause most of the other contradictions. The glossary of `xnm-domain-model` decides.
+3. **Lay them against each other** (table below), in both directions.
+4. **Tell three cases through all models at once:** the normal one, a refusal, and an event at the worst moment (cancelled while being paid). Note at each step: who, state, rule, data, message. Where the story breaks is a finding that comparing lists does not show.
+5. **Do not choose the winner.** Give both statements with their places and sources, and who decides. The newer, prettier or more detailed model is not the right one for that. Then correct all models that say it, not one.
+
+## What has to agree
+| Between | Must hold | Sign of trouble |
+|---|---|---|
+| Process · use cases | Each step a system supports is part of a use case; its actor is the lane | A use case no step needs; the agent approves in one, the team lead in the other |
+| Process · rules | Each decision names its rule or table; its outgoing lines are exactly the answers of the table | Table: approve, examine, refuse. Diagram: Yes, No |
+| Process · data | What a step needs was made by an earlier step or comes in from outside; what is made is used | A check needs the income nobody asked for |
+| Process · states | Each change of status is made by a step or event; the object ends in a state that fits the end of the process | Process ended, order still "Open" |
+| Events · states | Each event has an answer in each state; a deadline has the same length everywhere | 14 days in the diagram, 10 in the rule |
+| Rules · data | Each condition is a fact in the model, with the same unit and the same allowed values, known at the time of the decision | "Good customer" exists only in the rule |
+| Rules · roles | Who may decide in the rule has the step; nobody approves their own request unless a source allows it | Limit for the team lead, but the step lies with the agent |
+| States · data | Status values are the states, no more; what a state requires is mandatory there, not always | "Paid" without a date of payment; "On hold" only in the list of codes |
+| How many · process | "None or many" in the data has its loop and its empty case in the process | Several refunds for one order, the process ends after the first |
+| Sequence · process | Same order across parties; each message has its event; failures lead to a path that exists | The provider rejects, the process knows only success |
+| Requirements · models | Each requirement is found in a model, each exception of a model in a requirement or an open question | An exception everybody knows and nobody has written down |
+| Goal · data | What the business requirement or the case measures can be measured with data the process records | "Median waiting time" without a recorded start |
+
+## Checks
+| Code | Check | Level |
+|---|---|---|
+| REQA-21 | Compared models have the same scope, time and level, or the difference is the first finding | M |
+| REQA-22 | Every pair that exists was laid side by side both ways; pairs not checked are named | M |
+| REQA-23 | Three cases were told through all models, one of them with an event at the worst moment | M |
+| REQA-24 | Each contradiction shows both statements with place and source, and who decides; none was settled silently | C |
+
+## Output
+Verdict: consistent, or which contradictions block the next step. Then
+`| # | Code | Level | Between | Model A says (place) | Model B says (place) | What goes wrong | Who decides |`
+Levels: C when money, a right, safety or a stuck case hangs on it; M when somebody would build it wrongly; m for names. Then pairs not checked, and why.
 
 ---
 

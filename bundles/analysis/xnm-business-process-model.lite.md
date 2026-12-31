@@ -1,6 +1,6 @@
 # xnm-business-process-model
 
-> Model a business process as a UML activity diagram with swimlanes, as a picture, a web page or editable layers in Figma. Use to understand or redesign how work flows across people and systems. Not for: one customer's experience over time with emotions and touchpoints (xnm-journey-map-service-blueprint), messages exchanged between systems (xnm-sequence-model) or the screens of one user task (xnm-interaction-flow-design).
+> Model a business process as a UML activity diagram with swimlanes or in BPMN, as a picture, a web page or editable layers in Figma. Use to understand or redesign how work flows across people and systems, to find the gaps between today and the goal, or to start from events. Not for: one customer's experience over time with emotions and touchpoints (xnm-journey-map-service-blueprint), messages exchanged between systems (xnm-sequence-model) or the screens of one user task (xnm-interaction-flow-design).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -34,9 +34,10 @@ Written for any industry. One is named or shown (`--fintech`, `Industry: health`
    - parallel work: a fork where work splits and a join where it comes together again;
    - exceptions: what happens when a step fails or an outcome is "no"; they are part of the process, not noise;
    - loops: where work goes back, and what stops the loop;
-   - what nobody decides: no answer comes, somebody cancels or changes it midway, there are several at once. Read `references/beyond-the-happy-path.md` and ask it of each step that waits, commits or handles more than one.
+   - what nobody decides: no answer comes, somebody cancels or changes it midway, there are several at once. Read `references/beyond-the-happy-path.md` and ask it of each step that waits, commits or handles more than one;
+   - messages, deadlines or changes of data drive the process, or BPMN is asked for: `references/events-and-bpmn.md`, with the symbols the script draws.
 5. **Record what the diagram cannot show**, in the step table: the input and output of each step, the system used, the rule applied (`xnm-business-rules-decision-model`), and for an as-is process the time taken and the waiting time where known. Use only figures the source gives; otherwise leave the cell empty and list the question.
-6. **Analyse** an as-is process: count the handovers between lanes, find the waits, the rework loops, the steps done twice, the decisions made late, the steps with no owner. For a to-be process, say for each change which finding it answers.
+6. **Analyse** an as-is process: count the handovers between lanes, find the waits, the rework loops, the steps done twice, the decisions made late, the steps with no owner. For a to-be process, say for each change which finding it answers. Today and the goal both there, or "what is missing": `references/gap-analysis.md`.
 7. **Draw** (below), look at the result, and correct it.
 8. **Confirm** with someone who does the work. An as-is model built from documents alone is marked `Unconfirmed`.
 
@@ -74,7 +75,7 @@ Read `references/diagram-style.md` first: it holds the rules every diagram in th
   ]
 }
 ```
-Node types: `start`, `end`, `action`, `decision`, `fork`, `join`; `"exception": true` marks an exception step; `"object": true` on an action node draws a data object, the thing the steps work on, named with its status (`Post [Draft]`). The script finds the places of the steps itself, numbers them as they are read and prints the numbers: use them in the step table. For the page, a node can also carry `input`, `output`, `system`, `rule`, `time` and `note`, which become columns; in another language give `lang` and `words`.
+Node types: `start`, `end`, `action`, `decision`, `fork`, `join` (for BPMN also `event`, `gateway`: `references/events-and-bpmn.md`); `"exception": true` marks an exception step; `"object": true` on an action node draws a data object, the thing the steps work on, named with its status (`Post [Draft]`). The script finds the places of the steps itself, numbers them as they are read and prints the numbers: use them in the step table. For the page, a node can also carry `input`, `output`, `system`, `rule`, `time` and `note`, which become columns; in another language give `lang` and `words`.
 
 Look at the result, as a picture, before delivering: no label cut, every outcome beside its line, reading order top to bottom. A label too long for its shape stops the script with a message: shorten it. It warns when an outcome has no clear place. If a line takes a confusing route, change the order of the lanes so that lanes which exchange most work are neighbours, or split the process in two.
 
@@ -104,6 +105,8 @@ Look at the result, as a picture, before delivering: no label cut, every outcome
 | BPM-11 | Every step that waits for somebody or for another system says how long and what happens then, or stands under the open questions | M |
 | BPM-12 | It is said who may cancel or change it, up to which step, and what is undone and by whom | M |
 | BPM-13 | Where several things or people take part, it is said whether all are needed and what happens when only some succeed | M |
+
+BPM-14 to 18 stand in `gap-analysis.md`, BPM-19 to 23 in `events-and-bpmn.md`; they count only when that page was used.
 
 ## Weak and strong
 | | Weak | Strong |
@@ -321,6 +324,149 @@ If the picture could not be rendered and looked at, say so in the delivery; do n
 
 ---
 
+## File: `references/events-and-bpmn.md`
+
+# Events, and the meaning of BPMN
+
+Read when a process is driven by what happens (messages, deadlines, changes of data) and not only by one step after another, or when BPMN is asked for. How waits, withdrawals and many items at once are handled: `beyond-the-happy-path.md`.
+
+## Working from the events
+1. **Collect the events** first, before the steps: facts the business cares about, in the past tense ("payment received", "deadline passed"). A **command** ("pay") can be refused; an **event** has happened and cannot. A wrong one is corrected by a further event, not erased.
+2. **Sort them:** message from outside · time (a date, a period, a rhythm) · data reaching a value · broadcast to whoever listens · failure of a step · result of a step.
+3. **Write the reaction** as "whenever … [if …], … does …". An event nobody reacts to is noise or a gap. A step that follows from no event and no step is a gap too. Two reactions to one event: does their order matter? Reactions that set each other off need an end.
+4. **Which case does it belong to?** Name the fact that joins event and case (order number and not the name). Then: no case fits, several fit, the case is closed.
+5. **Four questions for each event from outside:** never, late, twice, in the wrong order. Twice must not pay twice.
+6. **Two at the same moment:** the customer cancels while the agent approves. Say which counts, by what (arrival, time of the act), and what the loser is told.
+7. **Undoing:** for each effect outside (money, goods, a message sent) who takes it back, and how. Name the point after which it cannot be undone. Undoing is a step of its own that can fail too.
+8. **Hold it against the life cycle** (`xnm-state-machine-model`): each event has an answer in each state of the object.
+
+`| Event | Kind | From | Joins the case by | Whenever … then … | Never / late / twice / wrong order | Source |`
+What no source settles is "not decided", with who decides.
+
+## BPMN: what each means
+Notation does not repair an unclear process: events and rules first. By default draw the activity diagram; take BPMN when asked, or when messages between organisations, deadlines and interruptions are the point.
+
+| The business says | BPMN | Common mistake |
+|---|---|---|
+| Another organisation, or a party whose steps we do not know | A pool of its own, closed; only messages (dashed) go to it | Departments of one process as pools; a sequence flow across pools; a message flow inside one |
+| A role in our process | A lane; it says who, nothing about order | A lane for a system that only stores |
+| It starts by a message, at a time, when a value is reached | Message, timer or conditional start | A plain start that hides the trigger |
+| Our data decide | Exclusive gateway (one), inclusive (one or more), parallel (all, no condition) | A gateway that does the checking: the task or rule before it finds the answer, the gateway only routes |
+| Whatever happens first decides | Event-based gateway, followed directly by the awaited events | An exclusive gateway "Answered?" with nobody there to ask |
+| Remind after 3 days, the work goes on | Timer on the edge of the task, not interrupting (dashed) | An interrupting one: the reminder ends the task |
+| After 10 days it is over | Timer on the edge, interrupting (solid) | No path after it |
+| It cannot be completed | Error on the edge; always interrupts | An error for an ordinary "no": that is an outcome with a gateway |
+| Somebody must know, the work may go on | Escalation | An error, which stops it |
+| It may happen at any time in this part | Event on the edge of a sub-process, or an event sub-process | The same line drawn from every step |
+| Take back what was done | Compensation; reaches only completed steps | Expected to undo the step that has just failed |
+| Once for each item | Multi-instance, one after another or side by side, with when it is enough | A loop with no count |
+| This path is finished | Plain end: other paths go on | A terminate end where others still work: it stops all of them, in this process or sub-process |
+
+**Splits and joins.** Exclusive split and parallel join: waits for ever. Parallel split and exclusive merge: what follows runs twice. An inclusive split needs an inclusive join. One gateway splits or joins, never both.
+
+**Sub-process:** its different ends have names, and the gateway after it has the same ones.
+
+**Naming:** task verb and object; event what has happened; message a noun; end the state reached; gateway for data a question with its answers on the lines; parallel and event-based gateways none.
+
+## Drawing it
+`scripts/swimlane.py` draws the symbols in the same file format as the other processes. This is the part that is new:
+```json
+{
+  "title": "Handle a warranty claim",
+  "lanes": ["Service desk", "Manufacturer"],
+  "outside": ["Manufacturer"],
+  "nodes": [
+    {"id": "s", "type": "start", "event": "message", "label": "Claim received", "lane": "Service desk"},
+    {"id": "a", "type": "action", "label": "Ask the manufacturer", "lane": "Service desk"},
+    {"id": "m", "type": "action", "label": "Examine the claim", "lane": "Manufacturer"},
+    {"id": "g", "type": "gateway", "gate": "event", "lane": "Service desk"},
+    {"id": "e", "type": "event", "event": "message", "label": "Answer received", "lane": "Service desk"},
+    {"id": "t", "type": "event", "event": "timer", "label": "Deadline passed", "lane": "Service desk"},
+    {"id": "r", "type": "action", "label": "Repair the device", "lane": "Service desk"},
+    {"id": "x", "type": "event", "event": "error", "on": "r", "label": "No spare part", "lane": "Service desk"},
+    {"id": "o", "type": "action", "label": "Offer a replacement", "exception": true, "lane": "Service desk"},
+    {"id": "n", "type": "end", "event": "none", "label": "Claim closed", "lane": "Service desk"}
+  ],
+  "edges": [
+    {"from": "s", "to": "a"}, {"from": "a", "to": "m"}, {"from": "a", "to": "g"}, {"from": "g", "to": "e"},
+    {"from": "g", "to": "t"}, {"from": "m", "to": "e"}, {"from": "e", "to": "r"}, {"from": "t", "to": "r"},
+    {"from": "r", "to": "n"}, {"from": "x", "to": "o"}, {"from": "o", "to": "n"}
+  ]
+}
+```
+- `event`: `message`, `timer`, `error`, `signal`, `escalation`, `condition`, `compensation`, `none`; `"send": true` for one we send. A `start` or `end` takes the same, an end also `terminate`.
+- `"on": "<step>"` sets an event on the edge of a step, with one line out; `"goes_on": true` when the step goes on.
+- `gate`: `event`, `parallel`, `inclusive`. One way out of several stays a `decision`.
+- `outside`: lanes that are pools of their own; lines to and from them become messages. A party whose steps nobody knows gets no lane: name it in the event ("Answer of the bank received").
+- Not drawn: sub-processes with events on their edge, event sub-processes, multi-instance. Put them in the step table, and give a sub-process a diagram of its own.
+
+## Walk it with a marker
+Put one marker at the start and move it by hand: split doubles it, join waits for all. Do it for the normal case, each refusal, each deadline, and an event at the worst moment. Sound means: from everywhere the end can be reached, at the end no marker is left behind, and no step is never reached.
+
+The result is a diagram with its tables for people to agree on, not a file that a process engine runs. Say so when somebody means to execute it.
+
+## Checks
+| Code | Check | Level |
+|---|---|---|
+| BPM-19 | Every event names what joins it to its case, and what happens when it is missing, late, repeated or out of order, or is listed as not decided | M; C for money, rights or safety |
+| BPM-20 | Events that can compete have a stated winner and an answer for the loser | M |
+| BPM-21 | Every effect outside has a way back or a named point of no return | M; C for money, rights or safety |
+| BPM-22 | Splits and joins match; the walk leaves no marker waiting or behind | C |
+| BPM-23 | In BPMN: pools, message flows, interrupting and not interrupting events mean what the table says | M |
+
+**Sources:** OMG, BPMN 2.0.2, for the meaning of the symbols; B. Silver, BPMN Method and Style, for named end states; A. Brandolini, EventStorming, for events and "whenever"; W. van der Aalst for soundness. The wording and the checks are our own.
+
+---
+
+## File: `references/gap-analysis.md`
+
+# From today to tomorrow: gap analysis of a process
+
+Read when an as-is and a to-be process are compared, or when somebody asks what has to change to reach a target.
+
+## Before comparing
+- **Comparable:** both models have the same trigger, the same end results, the same kind of case and the same level of detail. Otherwise the differences come from the drawing.
+- **True today:** follow a few real cases from start to end, one that went wrong among them. Where the procedure, what people say and the cases differ, all three are noted; the as-is model shows what the cases show.
+- **A target:** the result that is to improve, its measure, today's value and the wanted one, and what must not get worse (errors, control, load on another team). No target: it is a list of differences, and the first question is what better means.
+
+## Method
+1. **Pair the steps by the result they give,** not by their names. Every step of both models gets one row and one word: keep, change, move (another role), merge, split, automate, remove, add. A step of today without a partner is removed on purpose or was forgotten: say which.
+2. **Look for what a removed or moved step carried** besides its work: a check, a second pair of eyes, evidence for an audit, a record another team reads, the only moment somebody noticed an error. It is placed elsewhere, or its loss is accepted by a named owner.
+3. **Compare beyond the steps:** results and measures · roles and who may decide · rules · data and its quality · systems · events and waits · exceptions · controls · volume at peak. Skip a line with no difference.
+4. **Find the cause before the remedy.** Ask why until you reach something that can be changed, with evidence for each link; where the evidence ends, write "assumed" and how to check it. Several causes may hold at once. Name the kind: rule, role, information, system, skill, capacity, incentive. Test: if only the tool changed, would the gap come back?
+5. **Find the constraint.** Faster work in front of the slowest point only makes its queue longer. Say which step limits the whole today, and which would limit it after the change.
+6. **Write each gap** so that it can be closed: today, tomorrow, evidence, cause, effect, what closes it, what it depends on, how one sees that it is closed. The remedy may be a rule, a role or training; software is one of several.
+7. **Decide: close, close in part, accept.** An accepted gap has an owner and a reason. Rank with `xnm-prioritization`; what other gaps depend on goes first.
+8. **The time between.** Not everything changes at once: say which mixed state runs meanwhile, whether it works on its own, and what happens to cases already running (`change-impact.md` of `xnm-requirements-analysis`).
+
+## Reading the figures
+- Part **working time** from **waiting time**. Mostly the wait is the larger part, and a faster step then changes little.
+- Give the median and a high value (nine of ten cases), not only the average: people complain about the slow tail.
+- **Right first time:** the share that passes without going back. For steps in a row the shares multiply: four steps at 90 % leave about 66 %.
+- Plausible? Open cases ≈ cases finished per day × days each takes, if the load is steady. Figures far from it have another scope or period.
+- Same period, same kind of case, and the source, for both sides. The to-be value is a target or an estimate and is called so.
+
+## Checks
+| Code | Check | Level |
+|---|---|---|
+| BPM-14 | As-is and to-be have the same trigger, results, kind of case and level of detail | C |
+| BPM-15 | Every step of both models is paired or marked removed or added, on purpose | M |
+| BPM-16 | What a removed or moved step controlled or recorded has a new place, or an owner who accepts the loss | C |
+| BPM-17 | Every gap has evidence, a cause marked shown or assumed, and a sign that it is closed | M |
+| BPM-18 | Remedies answer causes; "a new system" is not the answer to a missing rule or owner | M |
+
+## Weak and strong
+| | Weak | Strong |
+|---|---|---|
+| Gap | "Manual today, automated tomorrow." | "Refunds wait 2 to 3 days for the second signature (12 of 15 cases, March). Cause, shown: the limit for one signature dates from when orders were smaller. Closed by: a new limit, finance lead decides. Seen closed: median wait under 4 hours." |
+| Removed step | "Second check dropped." | "The second check also caught wrong account numbers (3 of 15). It moves to the entry of the account." |
+
+## Output
+`| # | Today (step) | Tomorrow (step) | Word | Gap | Evidence | Cause (shown / assumed) | Closed by | Depends on | Seen closed when | Decision, owner |`
+First the verdict in two sentences: what holds the process back, and which few gaps reach the target. Then the table, controls that moved, the time between, open questions.
+
+---
+
 ## File: `scripts/figma_swimlane.js`
 
 // Builds a swimlane diagram in a Figma design file as layers that can be edited: steps are instances of components, colours are variables, texts are text.
@@ -362,29 +508,42 @@ function part(n) {
   return c;
 }
 
+// an event or a gateway of BPMN, drawn as layers of one frame
+const sign = (p, s, title) => {
+  const pts = [...s.circles.flatMap(c => [[c[0] - c[2], c[1] - c[2]], [c[0] + c[2], c[1] + c[2]]]), ...s.shapes.flatMap(q => q[0])], x0 = Math.min(...pts.map(q => q[0])), y0 = Math.min(...pts.map(q => q[1])), ink = s.red ? 'failureline' : 'ink';
+  const f = box(p, title, [x0, y0, Math.max(...pts.map(q => q[0])) - x0, Math.max(...pts.map(q => q[1])) - y0]);
+  const rings = () => { for (const [x, y, r, w, dash, full] of s.circles) { const e = figma.createEllipse(); f.appendChild(e); e.resize(2 * r, 2 * r); e.x = x - r - x0; e.y = y - r - y0; e.fills = [C(full ? ink : 'paper')]; e.strokes = [C(ink)]; e.strokeWeight = w; e.strokeAlign = 'CENTER'; if (dash) e.dashPattern = [4, 2.5]; e.name = 'Ring'; } };
+  const gate = title.startsWith('Gateway'); if (!gate) rings();
+  s.shapes.forEach(([q, closed, full], i) => { const a = Math.min(...q.map(z => z[0])), b = Math.min(...q.map(z => z[1])), v = figma.createVector(); f.appendChild(v); v.vectorPaths = [{windingRule: closed ? 'NONZERO' : 'NONE', data: 'M ' + q.map(z => (z[0] - a) + ' ' + (z[1] - b)).join(' L ') + (closed ? ' Z' : '')}]; v.x = a - x0; v.y = b - y0; v.fills = closed ? [C(full === true ? ink : 'paper')] : []; v.strokes = [C(full === 'paper' ? 'paper' : ink)]; v.strokeWeight = 1.2; v.strokeJoin = 'ROUND'; v.name = 'Mark'; if (gate && !i) rings(); });
+  return f;
+};
+
 for (const n of M.nodes) name[n.id] = n.label || n.kind;
 const root = box(figma.currentPage, M.title || 'Process', [right, 0, M.width, M.height], 'paper'); made.push(root.id);
 if (M.title) T(root, M.title, 20, bold, 'ink', 32, 28).name = 'Title'; if (M.subtitle) T(root, M.subtitle, 13, reg, 'muted', 32, 58).name = 'Version';
 const pool = box(root, 'Lanes', M.pool, 'lane1', 'edge'); pool.cornerRadius = 12; pool.clipsContent = true;
 for (const [i, l] of M.lanes.entries()) {
-  const at = b => [b[0] - M.pool[0], b[1] - M.pool[1], b[2], b[3]], f = box(pool, 'Lane: ' + l.name, at(l.box), 'lane' + (l.shade + 1)), h = box(f, 'Name', [0, 0, l.head[2], l.head[3]], 'head'); middle(h);
+  const at = b => [b[0] - M.pool[0], b[1] - M.pool[1], b[2], b[3]], f = box(pool, 'Lane: ' + l.name, at(l.box), 'lane' + (l.shade + 1)), h = box(f, 'Name', [0, 0, l.head[2], l.head[3]], l.outside ? 'muted' : 'head'); middle(h);
   const t = words(h, l.name, 13, 'paper', l.head[2] - 24); if (t.height > l.head[3]) over.push(l.name);
   const rule = (p, c) => { p.strokes = [C(c)]; p.strokeTopWeight = p.strokeRightWeight = p.strokeBottomWeight = p.strokeLeftWeight = 0; if (i) p[M.portrait ? 'strokeLeftWeight' : 'strokeTopWeight'] = 1; }; rule(f, 'edge'); rule(h, 'headline');
+  if (l.apart) box(root, 'Between two pools', M.portrait ? [l.box[0] - 4, l.box[1], 8, l.box[3]] : [l.box[0], l.box[1] - 4, l.box[2], 8], 'edge');
 }
 const flow = box(root, 'Lines', [0, 0, M.width, M.height]), steps = box(root, 'Steps', [0, 0, M.width, M.height]), outs = box(root, 'Outcomes', [0, 0, M.width, M.height]);
 for (const l of M.lines) {
   const xs = l.points.map(p => p[0]), ys = l.points.map(p => p[1]), x = Math.min(...xs), y = Math.min(...ys), v = figma.createVector(), last = l.points.length - 1; flow.appendChild(v); v.name = name[l.from] + ' → ' + name[l.to];
-  await v.setVectorNetworkAsync({vertices: l.points.map((p, i) => ({x: p[0] - x, y: p[1] - y, strokeCap: i === last ? 'ARROW_EQUILATERAL' : 'NONE', cornerRadius: i && i < last ? 10 : 0})), segments: l.points.slice(1).map((p, i) => ({start: i, end: i + 1})), regions: []});
-  v.x = x; v.y = y; v.fills = []; v.strokes = [C(l.failure ? 'failureline' : 'line')]; v.strokeWeight = 1.5;
+  await v.setVectorNetworkAsync({vertices: l.points.map((p, i) => ({x: p[0] - x, y: p[1] - y, strokeCap: i === last ? (l.message ? 'ARROW_LINES' : 'ARROW_EQUILATERAL') : 'NONE', cornerRadius: i && i < last ? 10 : 0})), segments: l.points.slice(1).map((p, i) => ({start: i, end: i + 1})), regions: []});
+  v.x = x; v.y = y; v.fills = []; v.strokes = [C(l.failure ? 'failureline' : 'line')]; v.strokeWeight = 1.5; if (l.message) { v.dashPattern = [6, 4]; v.name = 'Message: ' + v.name; }
   if (l.label) { const f = box(outs, 'Outcome: ' + l.label, l.at, 'paper', 'edge'); f.cornerRadius = 10; middle(f); f.layoutMode = 'HORIZONTAL'; f.paddingLeft = f.paddingRight = 7; f.primaryAxisSizingMode = 'AUTO'; T(f, l.label, 12, bold, l.failure ? 'failureink' : 'ink', 0, 0); f.x = l.at[0] + (l.at[2] - f.width) / 2; }
 }
 for (const n of M.nodes) {
+  if (n.symbol) { sign(steps, n.symbol, (n.kind === 'gateway' ? 'Gateway' : 'Event') + (n.label ? ': ' + n.label : '')); if (n.words) { const t = T(steps, n.symbol.text.join('\n'), 12, bold, 'ink', n.words[0], n.words[1]); t.name = 'Words: ' + n.label; if (!M.portrait) { t.textAlignHorizontal = 'CENTER'; t.x = n.box[0] + n.box[2] / 2 - t.width / 2; } } continue; }
   const c = part(n), i = c.createInstance(); steps.appendChild(i); i.x = n.box[0]; i.y = n.box[1]; i.name = n.label || n.kind;
   const own = {}; for (const k of Object.keys(c.componentPropertyDefinitions)) own[k] = k.startsWith('Number') ? String(n.number) : n.label; if (Object.keys(own).length) i.setProperties(own);
   const t = i.findOne(x => x.type === 'TEXT' && x.name === 'Label'); if (t) { if (n.size === 11) t.fontSize = 11; if (t.height > n.box[3] * (n.type === 'decision' ? 0.6 : 0.95)) over.push(n.label); }
 }
+for (const s of M.attached) sign(steps, s, 'Event on the edge: ' + s.label);
 if (M.mark) T(root, 'xnm', 11, bold, 'muted', M.width - 54, M.height - 24);
-return {id: root.id, name: root.name, size: [M.width, M.height], lanes: pool.children.length, steps: steps.children.length, lines: flow.children.length, outcomes: outs.children.length, parts: shelf ? shelf.id : null, made, over};
+return {id: root.id, name: root.name, size: [M.width, M.height], lanes: pool.children.length, steps: M.nodes.length, lines: flow.children.length, outcomes: outs.children.length, parts: shelf ? shelf.id : null, made, over};
 
 ---
 

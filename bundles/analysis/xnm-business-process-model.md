@@ -1,6 +1,6 @@
 # xnm-business-process-model
 
-> Model a business process as a UML activity diagram with swimlanes, as a picture, a web page or editable layers in Figma. Use to understand or redesign how work flows across people and systems. Not for: one customer's experience over time with emotions and touchpoints (xnm-journey-map-service-blueprint), messages exchanged between systems (xnm-sequence-model) or the screens of one user task (xnm-interaction-flow-design).
+> Model a business process as a UML activity diagram with swimlanes or in BPMN, as a picture, a web page or editable layers in Figma. Use to understand or redesign how work flows across people and systems, to find the gaps between today and the goal, or to start from events. Not for: one customer's experience over time with emotions and touchpoints (xnm-journey-map-service-blueprint), messages exchanged between systems (xnm-sequence-model) or the screens of one user task (xnm-interaction-flow-design).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -34,9 +34,10 @@ Written for any industry. One is named or shown (`--fintech`, `Industry: health`
    - parallel work: a fork where work splits and a join where it comes together again;
    - exceptions: what happens when a step fails or an outcome is "no"; they are part of the process, not noise;
    - loops: where work goes back, and what stops the loop;
-   - what nobody decides: no answer comes, somebody cancels or changes it midway, there are several at once. Read `references/beyond-the-happy-path.md` and ask it of each step that waits, commits or handles more than one.
+   - what nobody decides: no answer comes, somebody cancels or changes it midway, there are several at once. Read `references/beyond-the-happy-path.md` and ask it of each step that waits, commits or handles more than one;
+   - messages, deadlines or changes of data drive the process, or BPMN is asked for: `references/events-and-bpmn.md`, with the symbols the script draws.
 5. **Record what the diagram cannot show**, in the step table: the input and output of each step, the system used, the rule applied (`xnm-business-rules-decision-model`), and for an as-is process the time taken and the waiting time where known. Use only figures the source gives; otherwise leave the cell empty and list the question.
-6. **Analyse** an as-is process: count the handovers between lanes, find the waits, the rework loops, the steps done twice, the decisions made late, the steps with no owner. For a to-be process, say for each change which finding it answers.
+6. **Analyse** an as-is process: count the handovers between lanes, find the waits, the rework loops, the steps done twice, the decisions made late, the steps with no owner. For a to-be process, say for each change which finding it answers. Today and the goal both there, or "what is missing": `references/gap-analysis.md`.
 7. **Draw** (below), look at the result, and correct it.
 8. **Confirm** with someone who does the work. An as-is model built from documents alone is marked `Unconfirmed`.
 
@@ -74,7 +75,7 @@ Read `references/diagram-style.md` first: it holds the rules every diagram in th
   ]
 }
 ```
-Node types: `start`, `end`, `action`, `decision`, `fork`, `join`; `"exception": true` marks an exception step; `"object": true` on an action node draws a data object, the thing the steps work on, named with its status (`Post [Draft]`). The script finds the places of the steps itself, numbers them as they are read and prints the numbers: use them in the step table. For the page, a node can also carry `input`, `output`, `system`, `rule`, `time` and `note`, which become columns; in another language give `lang` and `words`.
+Node types: `start`, `end`, `action`, `decision`, `fork`, `join` (for BPMN also `event`, `gateway`: `references/events-and-bpmn.md`); `"exception": true` marks an exception step; `"object": true` on an action node draws a data object, the thing the steps work on, named with its status (`Post [Draft]`). The script finds the places of the steps itself, numbers them as they are read and prints the numbers: use them in the step table. For the page, a node can also carry `input`, `output`, `system`, `rule`, `time` and `note`, which become columns; in another language give `lang` and `words`.
 
 Look at the result, as a picture, before delivering: no label cut, every outcome beside its line, reading order top to bottom. A label too long for its shape stops the script with a message: shorten it. It warns when an outcome has no clear place. If a line takes a confusing route, change the order of the lanes so that lanes which exchange most work are neighbours, or split the process in two.
 
@@ -104,6 +105,8 @@ Look at the result, as a picture, before delivering: no label cut, every outcome
 | BPM-11 | Every step that waits for somebody or for another system says how long and what happens then, or stands under the open questions | M |
 | BPM-12 | It is said who may cancel or change it, up to which step, and what is undone and by whom | M |
 | BPM-13 | Where several things or people take part, it is said whether all are needed and what happens when only some succeed | M |
+
+BPM-14 to 18 stand in `gap-analysis.md`, BPM-19 to 23 in `events-and-bpmn.md`; they count only when that page was used.
 
 ## Weak and strong
 | | Weak | Strong |
@@ -319,6 +322,149 @@ If the picture could not be rendered and looked at, say so in the delivery; do n
 
 ---
 
+## File: `references/events-and-bpmn.md`
+
+# Events, and the meaning of BPMN
+
+Read when a process is driven by what happens (messages, deadlines, changes of data) and not only by one step after another, or when BPMN is asked for. How waits, withdrawals and many items at once are handled: `beyond-the-happy-path.md`.
+
+## Working from the events
+1. **Collect the events** first, before the steps: facts the business cares about, in the past tense ("payment received", "deadline passed"). A **command** ("pay") can be refused; an **event** has happened and cannot. A wrong one is corrected by a further event, not erased.
+2. **Sort them:** message from outside · time (a date, a period, a rhythm) · data reaching a value · broadcast to whoever listens · failure of a step · result of a step.
+3. **Write the reaction** as "whenever … [if …], … does …". An event nobody reacts to is noise or a gap. A step that follows from no event and no step is a gap too. Two reactions to one event: does their order matter? Reactions that set each other off need an end.
+4. **Which case does it belong to?** Name the fact that joins event and case (order number and not the name). Then: no case fits, several fit, the case is closed.
+5. **Four questions for each event from outside:** never, late, twice, in the wrong order. Twice must not pay twice.
+6. **Two at the same moment:** the customer cancels while the agent approves. Say which counts, by what (arrival, time of the act), and what the loser is told.
+7. **Undoing:** for each effect outside (money, goods, a message sent) who takes it back, and how. Name the point after which it cannot be undone. Undoing is a step of its own that can fail too.
+8. **Hold it against the life cycle** (`xnm-state-machine-model`): each event has an answer in each state of the object.
+
+`| Event | Kind | From | Joins the case by | Whenever … then … | Never / late / twice / wrong order | Source |`
+What no source settles is "not decided", with who decides.
+
+## BPMN: what each means
+Notation does not repair an unclear process: events and rules first. By default draw the activity diagram; take BPMN when asked, or when messages between organisations, deadlines and interruptions are the point.
+
+| The business says | BPMN | Common mistake |
+|---|---|---|
+| Another organisation, or a party whose steps we do not know | A pool of its own, closed; only messages (dashed) go to it | Departments of one process as pools; a sequence flow across pools; a message flow inside one |
+| A role in our process | A lane; it says who, nothing about order | A lane for a system that only stores |
+| It starts by a message, at a time, when a value is reached | Message, timer or conditional start | A plain start that hides the trigger |
+| Our data decide | Exclusive gateway (one), inclusive (one or more), parallel (all, no condition) | A gateway that does the checking: the task or rule before it finds the answer, the gateway only routes |
+| Whatever happens first decides | Event-based gateway, followed directly by the awaited events | An exclusive gateway "Answered?" with nobody there to ask |
+| Remind after 3 days, the work goes on | Timer on the edge of the task, not interrupting (dashed) | An interrupting one: the reminder ends the task |
+| After 10 days it is over | Timer on the edge, interrupting (solid) | No path after it |
+| It cannot be completed | Error on the edge; always interrupts | An error for an ordinary "no": that is an outcome with a gateway |
+| Somebody must know, the work may go on | Escalation | An error, which stops it |
+| It may happen at any time in this part | Event on the edge of a sub-process, or an event sub-process | The same line drawn from every step |
+| Take back what was done | Compensation; reaches only completed steps | Expected to undo the step that has just failed |
+| Once for each item | Multi-instance, one after another or side by side, with when it is enough | A loop with no count |
+| This path is finished | Plain end: other paths go on | A terminate end where others still work: it stops all of them, in this process or sub-process |
+
+**Splits and joins.** Exclusive split and parallel join: waits for ever. Parallel split and exclusive merge: what follows runs twice. An inclusive split needs an inclusive join. One gateway splits or joins, never both.
+
+**Sub-process:** its different ends have names, and the gateway after it has the same ones.
+
+**Naming:** task verb and object; event what has happened; message a noun; end the state reached; gateway for data a question with its answers on the lines; parallel and event-based gateways none.
+
+## Drawing it
+`scripts/swimlane.py` draws the symbols in the same file format as the other processes. This is the part that is new:
+```json
+{
+  "title": "Handle a warranty claim",
+  "lanes": ["Service desk", "Manufacturer"],
+  "outside": ["Manufacturer"],
+  "nodes": [
+    {"id": "s", "type": "start", "event": "message", "label": "Claim received", "lane": "Service desk"},
+    {"id": "a", "type": "action", "label": "Ask the manufacturer", "lane": "Service desk"},
+    {"id": "m", "type": "action", "label": "Examine the claim", "lane": "Manufacturer"},
+    {"id": "g", "type": "gateway", "gate": "event", "lane": "Service desk"},
+    {"id": "e", "type": "event", "event": "message", "label": "Answer received", "lane": "Service desk"},
+    {"id": "t", "type": "event", "event": "timer", "label": "Deadline passed", "lane": "Service desk"},
+    {"id": "r", "type": "action", "label": "Repair the device", "lane": "Service desk"},
+    {"id": "x", "type": "event", "event": "error", "on": "r", "label": "No spare part", "lane": "Service desk"},
+    {"id": "o", "type": "action", "label": "Offer a replacement", "exception": true, "lane": "Service desk"},
+    {"id": "n", "type": "end", "event": "none", "label": "Claim closed", "lane": "Service desk"}
+  ],
+  "edges": [
+    {"from": "s", "to": "a"}, {"from": "a", "to": "m"}, {"from": "a", "to": "g"}, {"from": "g", "to": "e"},
+    {"from": "g", "to": "t"}, {"from": "m", "to": "e"}, {"from": "e", "to": "r"}, {"from": "t", "to": "r"},
+    {"from": "r", "to": "n"}, {"from": "x", "to": "o"}, {"from": "o", "to": "n"}
+  ]
+}
+```
+- `event`: `message`, `timer`, `error`, `signal`, `escalation`, `condition`, `compensation`, `none`; `"send": true` for one we send. A `start` or `end` takes the same, an end also `terminate`.
+- `"on": "<step>"` sets an event on the edge of a step, with one line out; `"goes_on": true` when the step goes on.
+- `gate`: `event`, `parallel`, `inclusive`. One way out of several stays a `decision`.
+- `outside`: lanes that are pools of their own; lines to and from them become messages. A party whose steps nobody knows gets no lane: name it in the event ("Answer of the bank received").
+- Not drawn: sub-processes with events on their edge, event sub-processes, multi-instance. Put them in the step table, and give a sub-process a diagram of its own.
+
+## Walk it with a marker
+Put one marker at the start and move it by hand: split doubles it, join waits for all. Do it for the normal case, each refusal, each deadline, and an event at the worst moment. Sound means: from everywhere the end can be reached, at the end no marker is left behind, and no step is never reached.
+
+The result is a diagram with its tables for people to agree on, not a file that a process engine runs. Say so when somebody means to execute it.
+
+## Checks
+| Code | Check | Level |
+|---|---|---|
+| BPM-19 | Every event names what joins it to its case, and what happens when it is missing, late, repeated or out of order, or is listed as not decided | M; C for money, rights or safety |
+| BPM-20 | Events that can compete have a stated winner and an answer for the loser | M |
+| BPM-21 | Every effect outside has a way back or a named point of no return | M; C for money, rights or safety |
+| BPM-22 | Splits and joins match; the walk leaves no marker waiting or behind | C |
+| BPM-23 | In BPMN: pools, message flows, interrupting and not interrupting events mean what the table says | M |
+
+**Sources:** OMG, BPMN 2.0.2, for the meaning of the symbols; B. Silver, BPMN Method and Style, for named end states; A. Brandolini, EventStorming, for events and "whenever"; W. van der Aalst for soundness. The wording and the checks are our own.
+
+---
+
+## File: `references/gap-analysis.md`
+
+# From today to tomorrow: gap analysis of a process
+
+Read when an as-is and a to-be process are compared, or when somebody asks what has to change to reach a target.
+
+## Before comparing
+- **Comparable:** both models have the same trigger, the same end results, the same kind of case and the same level of detail. Otherwise the differences come from the drawing.
+- **True today:** follow a few real cases from start to end, one that went wrong among them. Where the procedure, what people say and the cases differ, all three are noted; the as-is model shows what the cases show.
+- **A target:** the result that is to improve, its measure, today's value and the wanted one, and what must not get worse (errors, control, load on another team). No target: it is a list of differences, and the first question is what better means.
+
+## Method
+1. **Pair the steps by the result they give,** not by their names. Every step of both models gets one row and one word: keep, change, move (another role), merge, split, automate, remove, add. A step of today without a partner is removed on purpose or was forgotten: say which.
+2. **Look for what a removed or moved step carried** besides its work: a check, a second pair of eyes, evidence for an audit, a record another team reads, the only moment somebody noticed an error. It is placed elsewhere, or its loss is accepted by a named owner.
+3. **Compare beyond the steps:** results and measures · roles and who may decide · rules · data and its quality · systems · events and waits · exceptions · controls · volume at peak. Skip a line with no difference.
+4. **Find the cause before the remedy.** Ask why until you reach something that can be changed, with evidence for each link; where the evidence ends, write "assumed" and how to check it. Several causes may hold at once. Name the kind: rule, role, information, system, skill, capacity, incentive. Test: if only the tool changed, would the gap come back?
+5. **Find the constraint.** Faster work in front of the slowest point only makes its queue longer. Say which step limits the whole today, and which would limit it after the change.
+6. **Write each gap** so that it can be closed: today, tomorrow, evidence, cause, effect, what closes it, what it depends on, how one sees that it is closed. The remedy may be a rule, a role or training; software is one of several.
+7. **Decide: close, close in part, accept.** An accepted gap has an owner and a reason. Rank with `xnm-prioritization`; what other gaps depend on goes first.
+8. **The time between.** Not everything changes at once: say which mixed state runs meanwhile, whether it works on its own, and what happens to cases already running (`change-impact.md` of `xnm-requirements-analysis`).
+
+## Reading the figures
+- Part **working time** from **waiting time**. Mostly the wait is the larger part, and a faster step then changes little.
+- Give the median and a high value (nine of ten cases), not only the average: people complain about the slow tail.
+- **Right first time:** the share that passes without going back. For steps in a row the shares multiply: four steps at 90 % leave about 66 %.
+- Plausible? Open cases ≈ cases finished per day × days each takes, if the load is steady. Figures far from it have another scope or period.
+- Same period, same kind of case, and the source, for both sides. The to-be value is a target or an estimate and is called so.
+
+## Checks
+| Code | Check | Level |
+|---|---|---|
+| BPM-14 | As-is and to-be have the same trigger, results, kind of case and level of detail | C |
+| BPM-15 | Every step of both models is paired or marked removed or added, on purpose | M |
+| BPM-16 | What a removed or moved step controlled or recorded has a new place, or an owner who accepts the loss | C |
+| BPM-17 | Every gap has evidence, a cause marked shown or assumed, and a sign that it is closed | M |
+| BPM-18 | Remedies answer causes; "a new system" is not the answer to a missing rule or owner | M |
+
+## Weak and strong
+| | Weak | Strong |
+|---|---|---|
+| Gap | "Manual today, automated tomorrow." | "Refunds wait 2 to 3 days for the second signature (12 of 15 cases, March). Cause, shown: the limit for one signature dates from when orders were smaller. Closed by: a new limit, finance lead decides. Seen closed: median wait under 4 hours." |
+| Removed step | "Second check dropped." | "The second check also caught wrong account numbers (3 of 15). It moves to the entry of the account." |
+
+## Output
+`| # | Today (step) | Tomorrow (step) | Word | Gap | Evidence | Cause (shown / assumed) | Closed by | Depends on | Seen closed when | Decision, owner |`
+First the verdict in two sentences: what holds the process back, and which few gaps reach the target. Then the table, controls that moved, the time between, open questions.
+
+---
+
 ## File: `scripts/figma_swimlane.js`
 
 // Builds a swimlane diagram in a Figma design file as layers that can be edited: steps are instances of components, colours are variables, texts are text.
@@ -360,29 +506,42 @@ function part(n) {
   return c;
 }
 
+// an event or a gateway of BPMN, drawn as layers of one frame
+const sign = (p, s, title) => {
+  const pts = [...s.circles.flatMap(c => [[c[0] - c[2], c[1] - c[2]], [c[0] + c[2], c[1] + c[2]]]), ...s.shapes.flatMap(q => q[0])], x0 = Math.min(...pts.map(q => q[0])), y0 = Math.min(...pts.map(q => q[1])), ink = s.red ? 'failureline' : 'ink';
+  const f = box(p, title, [x0, y0, Math.max(...pts.map(q => q[0])) - x0, Math.max(...pts.map(q => q[1])) - y0]);
+  const rings = () => { for (const [x, y, r, w, dash, full] of s.circles) { const e = figma.createEllipse(); f.appendChild(e); e.resize(2 * r, 2 * r); e.x = x - r - x0; e.y = y - r - y0; e.fills = [C(full ? ink : 'paper')]; e.strokes = [C(ink)]; e.strokeWeight = w; e.strokeAlign = 'CENTER'; if (dash) e.dashPattern = [4, 2.5]; e.name = 'Ring'; } };
+  const gate = title.startsWith('Gateway'); if (!gate) rings();
+  s.shapes.forEach(([q, closed, full], i) => { const a = Math.min(...q.map(z => z[0])), b = Math.min(...q.map(z => z[1])), v = figma.createVector(); f.appendChild(v); v.vectorPaths = [{windingRule: closed ? 'NONZERO' : 'NONE', data: 'M ' + q.map(z => (z[0] - a) + ' ' + (z[1] - b)).join(' L ') + (closed ? ' Z' : '')}]; v.x = a - x0; v.y = b - y0; v.fills = closed ? [C(full === true ? ink : 'paper')] : []; v.strokes = [C(full === 'paper' ? 'paper' : ink)]; v.strokeWeight = 1.2; v.strokeJoin = 'ROUND'; v.name = 'Mark'; if (gate && !i) rings(); });
+  return f;
+};
+
 for (const n of M.nodes) name[n.id] = n.label || n.kind;
 const root = box(figma.currentPage, M.title || 'Process', [right, 0, M.width, M.height], 'paper'); made.push(root.id);
 if (M.title) T(root, M.title, 20, bold, 'ink', 32, 28).name = 'Title'; if (M.subtitle) T(root, M.subtitle, 13, reg, 'muted', 32, 58).name = 'Version';
 const pool = box(root, 'Lanes', M.pool, 'lane1', 'edge'); pool.cornerRadius = 12; pool.clipsContent = true;
 for (const [i, l] of M.lanes.entries()) {
-  const at = b => [b[0] - M.pool[0], b[1] - M.pool[1], b[2], b[3]], f = box(pool, 'Lane: ' + l.name, at(l.box), 'lane' + (l.shade + 1)), h = box(f, 'Name', [0, 0, l.head[2], l.head[3]], 'head'); middle(h);
+  const at = b => [b[0] - M.pool[0], b[1] - M.pool[1], b[2], b[3]], f = box(pool, 'Lane: ' + l.name, at(l.box), 'lane' + (l.shade + 1)), h = box(f, 'Name', [0, 0, l.head[2], l.head[3]], l.outside ? 'muted' : 'head'); middle(h);
   const t = words(h, l.name, 13, 'paper', l.head[2] - 24); if (t.height > l.head[3]) over.push(l.name);
   const rule = (p, c) => { p.strokes = [C(c)]; p.strokeTopWeight = p.strokeRightWeight = p.strokeBottomWeight = p.strokeLeftWeight = 0; if (i) p[M.portrait ? 'strokeLeftWeight' : 'strokeTopWeight'] = 1; }; rule(f, 'edge'); rule(h, 'headline');
+  if (l.apart) box(root, 'Between two pools', M.portrait ? [l.box[0] - 4, l.box[1], 8, l.box[3]] : [l.box[0], l.box[1] - 4, l.box[2], 8], 'edge');
 }
 const flow = box(root, 'Lines', [0, 0, M.width, M.height]), steps = box(root, 'Steps', [0, 0, M.width, M.height]), outs = box(root, 'Outcomes', [0, 0, M.width, M.height]);
 for (const l of M.lines) {
   const xs = l.points.map(p => p[0]), ys = l.points.map(p => p[1]), x = Math.min(...xs), y = Math.min(...ys), v = figma.createVector(), last = l.points.length - 1; flow.appendChild(v); v.name = name[l.from] + ' → ' + name[l.to];
-  await v.setVectorNetworkAsync({vertices: l.points.map((p, i) => ({x: p[0] - x, y: p[1] - y, strokeCap: i === last ? 'ARROW_EQUILATERAL' : 'NONE', cornerRadius: i && i < last ? 10 : 0})), segments: l.points.slice(1).map((p, i) => ({start: i, end: i + 1})), regions: []});
-  v.x = x; v.y = y; v.fills = []; v.strokes = [C(l.failure ? 'failureline' : 'line')]; v.strokeWeight = 1.5;
+  await v.setVectorNetworkAsync({vertices: l.points.map((p, i) => ({x: p[0] - x, y: p[1] - y, strokeCap: i === last ? (l.message ? 'ARROW_LINES' : 'ARROW_EQUILATERAL') : 'NONE', cornerRadius: i && i < last ? 10 : 0})), segments: l.points.slice(1).map((p, i) => ({start: i, end: i + 1})), regions: []});
+  v.x = x; v.y = y; v.fills = []; v.strokes = [C(l.failure ? 'failureline' : 'line')]; v.strokeWeight = 1.5; if (l.message) { v.dashPattern = [6, 4]; v.name = 'Message: ' + v.name; }
   if (l.label) { const f = box(outs, 'Outcome: ' + l.label, l.at, 'paper', 'edge'); f.cornerRadius = 10; middle(f); f.layoutMode = 'HORIZONTAL'; f.paddingLeft = f.paddingRight = 7; f.primaryAxisSizingMode = 'AUTO'; T(f, l.label, 12, bold, l.failure ? 'failureink' : 'ink', 0, 0); f.x = l.at[0] + (l.at[2] - f.width) / 2; }
 }
 for (const n of M.nodes) {
+  if (n.symbol) { sign(steps, n.symbol, (n.kind === 'gateway' ? 'Gateway' : 'Event') + (n.label ? ': ' + n.label : '')); if (n.words) { const t = T(steps, n.symbol.text.join('\n'), 12, bold, 'ink', n.words[0], n.words[1]); t.name = 'Words: ' + n.label; if (!M.portrait) { t.textAlignHorizontal = 'CENTER'; t.x = n.box[0] + n.box[2] / 2 - t.width / 2; } } continue; }
   const c = part(n), i = c.createInstance(); steps.appendChild(i); i.x = n.box[0]; i.y = n.box[1]; i.name = n.label || n.kind;
   const own = {}; for (const k of Object.keys(c.componentPropertyDefinitions)) own[k] = k.startsWith('Number') ? String(n.number) : n.label; if (Object.keys(own).length) i.setProperties(own);
   const t = i.findOne(x => x.type === 'TEXT' && x.name === 'Label'); if (t) { if (n.size === 11) t.fontSize = 11; if (t.height > n.box[3] * (n.type === 'decision' ? 0.6 : 0.95)) over.push(n.label); }
 }
+for (const s of M.attached) sign(steps, s, 'Event on the edge: ' + s.label);
 if (M.mark) T(root, 'xnm', 11, bold, 'muted', M.width - 54, M.height - 24);
-return {id: root.id, name: root.name, size: [M.width, M.height], lanes: pool.children.length, steps: steps.children.length, lines: flow.children.length, outcomes: outs.children.length, parts: shelf ? shelf.id : null, made, over};
+return {id: root.id, name: root.name, size: [M.width, M.height], lanes: pool.children.length, steps: M.nodes.length, lines: flow.children.length, outcomes: outs.children.length, parts: shelf ? shelf.id : null, made, over};
 
 ---
 
@@ -419,6 +578,13 @@ Steps and decisions, not objects, are numbered as they are read, from the start 
 "numbers": false leaves them out.
 For the page a node can also carry "input", "output", "system", "rule", "time", "note": they become columns of the table.
 "words" replaces the fixed words of the page (see WORDS), "lang" names its language, "font" another typeface.
+BPMN, on top of the types above (decision is the exclusive gateway):
+  {"type": "event", "event": "timer", "label": "3 days over"}    in the flow: message, timer, error, signal, escalation, condition,
+      compensation or none; "send": true for one that is sent and not awaited. start and end take "event" and "label" too, end also "terminate"
+  {"type": "gateway", "gate": "event"}                           parallel, event or inclusive
+  {"type": "event", "event": "timer", "label": "10 days over", "on": "a2"}   on the edge of step a2, with one line of its own that leaves
+      there; "goes_on": true when the step is not interrupted
+  "outside": ["Manufacturer"] at the top names the lanes that are pools of their own: lines to and from them are message flows
 Add "mark": true to the description to draw a small visible mark, "xnm", in the bottom right corner; by default there is none.
 A label that does not fit its shape stops the script with a message; text is never cut silently.
 
@@ -444,6 +610,9 @@ C = COLORS
 WORDS = {"steps": "Steps", "no": "No.", "who": "Who", "step": "Step", "next": "Then", "end": "End", "input": "Input", "output": "Output", "system": "System",
          "rule": "Rule", "time": "Time or wait", "note": "Note", "hint": "Point at a step to follow its lines; select it to go to its row."}
 DETAILS = ("input", "output", "system", "rule", "time", "note")
+EVENTS = ("message", "timer", "error", "signal", "escalation", "condition", "compensation", "none")
+GATES = ("parallel", "event", "inclusive")
+RING, GATE = 16, 22                                   # half the size of an event and of a gateway
 NODE_W, NODE_H, DEC_W, DEC_H = 168, 56, 164, 88
 PAD, HEAD, SIDE = 32, 44, 132                         # margin of the picture; the lane names as a row on top, or as a column on the left
 GAP, TRACK, EDGE = 48, 16, 28                         # between two steps; between two lines side by side; between a step and the rim
@@ -467,6 +636,74 @@ def wrap(text, width_px, size=13):
     if cur:
         lines.append(cur)
     return lines or [""]
+
+
+def round_one(n):
+    """Drawn as a BPMN circle: an event, or a start or end that says which."""
+    return n.get("type") == "event" or (n.get("type") in ("start", "end") and "event" in n)
+
+
+def prepare(spec):
+    """Check the BPMN parts. An event on the edge of a step has no place of its own: its line leaves the step, and it sits where the line begins."""
+    for n in spec["nodes"]:
+        t = n.get("type", "action")
+        if t not in ("start", "end", "action", "decision", "fork", "join", "event", "gateway"):
+            stop("node %s: there is no type '%s'" % (n["id"], t))
+        if t == "gateway" and n.get("gate") not in GATES:
+            stop("gateway %s: \"gate\" is one of %s; for one way out of several use a decision" % (n["id"], ", ".join(GATES)))
+        if round_one(n) and n.get("event") not in EVENTS + (("terminate",) if t == "end" else ()):
+            stop("event %s: \"event\" is one of %s" % (n["id"], ", ".join(EVENTS)))
+    on = {n["id"]: n for n in spec["nodes"] if "on" in n}
+    host = {n["id"]: n for n in spec["nodes"] if n.get("type", "action") == "action" and not n.get("object")}
+    edges = []
+    for i, n in on.items():
+        if n.get("type") != "event" or n["on"] not in host or not n.get("label"):
+            stop("%s: only an event with a label can sit on the edge, and only on a step" % i)
+        if n["event"] == "none" or (n["event"] == "error" and n.get("goes_on")):
+            stop("%s: %s" % (i, "an error always interrupts the step" if n["event"] == "error" else "an event on the edge needs a kind"))
+        if sum(e["from"] == i for e in spec["edges"]) != 1 or any(e["to"] == i for e in spec["edges"]):
+            stop("%s: an event on the edge has one line out and none in" % i)
+    lane, apart = {n["id"]: n["lane"] for n in spec["nodes"]}, spec.get("outside", [])
+    for e in spec["edges"]:
+        a, b = lane.get(e["from"]), lane.get(e["to"])
+        if a != b and (a in apart or b in apart):
+            e = dict(e, message=True)
+        edges.append(dict(e, label=on[e["from"]]["label"], attached=on[e["from"]], **{"from": on[e["from"]]["on"]}) if e["from"] in on else e)
+    return dict(spec, nodes=[n for n in spec["nodes"] if n["id"] not in on], edges=edges)
+
+
+def symbol(cx, cy, n, at="flow"):
+    """Circles [x, y, radius, line, dashed, filled] and shapes [points, closed, filled] of an event or a gateway."""
+    if n.get("type") == "gateway":
+        g, r = n["gate"], GATE
+        out = {"circles": [], "shapes": [[[[-r, 0], [0, -r], [r, 0], [0, r]], True, False]]}
+        if g == "parallel":
+            out["shapes"] += [[[[-9, 0], [9, 0]], False, False], [[[0, -9], [0, 9]], False, False]]
+        else:
+            out["circles"] = [[0, 0, 11 if g == "event" else 9, 1.5 if g == "event" else 2.5, False, False]]
+            if g == "event":
+                out["shapes"].append([[[0, -6.5], [6.2, -2], [3.8, 5.3], [-3.8, 5.3], [-6.2, -2]], True, False])
+    else:
+        k, r, dash = n["event"], RING if at != "edge" else 14, bool(n.get("goes_on"))
+        end, full = n.get("type") == "end", n.get("type") == "end" or bool(n.get("send"))
+        out = {"circles": [[0, 0, r, 3.2 if end else 1.5, dash, False]], "shapes": []}
+        if n.get("type") == "event":
+            out["circles"].append([0, 0, r - 3, 1.2, dash, False])
+        if k == "timer":
+            out["circles"].append([0, 0, 7, 1.2, False, False])
+        if k == "terminate":
+            out["circles"].append([0, 0, 9, 1, False, True])
+        out["shapes"] += {
+            "message": [[[[-7, -5], [7, -5], [7, 5], [-7, 5]], True, full], [[[-7, -5], [0, 1], [7, -5]], False, "paper" if full else False]],
+            "timer": [[[[0, -4.5], [0, 0], [3.5, 1.5]], False, False]],
+            "error": [[[[-6, 6], [-3, -6], [2, 0.5], [6, -6], [3, 6], [-2, -0.5]], True, full]],
+            "signal": [[[[0, -7], [6.5, 5], [-6.5, 5]], True, full]],
+            "escalation": [[[[0, -7], [5.5, 6], [0, 0.5], [-5.5, 6]], True, full]],
+            "condition": [[[[-5, -6.5], [5, -6.5], [5, 6.5], [-5, 6.5]], True, False]] + [[[[-3, y], [3, y]], False, False] for y in (-3.5, 0, 3.5)],
+            "compensation": [[[[0, -5], [0, 5], [-7, 0]], True, full], [[[7, -5], [7, 5], [0, 0]], True, full]]}.get(k, [])
+    move = lambda x, y: [round(cx + x, 1), round(cy + y, 1)]
+    return {"id": n["id"], "red": bool(n.get("exception")), "circles": [move(x, y) + rest for x, y, *rest in out["circles"]],
+            "shapes": [[[move(*p) for p in points], closed, full] for points, closed, full in out["shapes"]]}
 
 
 def ranks(nodes, edges):
@@ -503,7 +740,7 @@ STEP = {"F": (0, 1), "B": (0, -1), "P": (1, 0), "M": (-1, 0)}
 OPPOSITE = {"F": "B", "B": "F", "P": "M", "M": "P"}
 
 
-def route(size, blocked, used, sides, edge, src, dst, forward, kinds):
+def route(size, blocked, used, sides, edge, src, dst, forward, kinds, message=False):
     """The cheapest way from src to dst. Joining a line that goes to the same step is cheap, sharing a way with any other line is dear."""
     a, b = edge
     heap, seen, count = [], {}, itertools.count()
@@ -514,6 +751,7 @@ def route(size, blocked, used, sides, edge, src, dst, forward, kinds):
         if kinds[0] in ("fork", "join"):              # a bar is left on its far side, by all lines
             cost += 0 if d == "F" else 200
         else:
+            cost += 200 * (kinds[0] == "event" and d == "P")   # its words stand there
             cost += 60 * ("out" in taken) + 30 * ("in" in taken)
         heapq.heappush(heap, (cost, next(count), src, d, (src,)))
     while heap:
@@ -533,12 +771,14 @@ def route(size, blocked, used, sides, edge, src, dst, forward, kinds):
             if q == dst:
                 side = OPPOSITE[nd]
                 add += {"B": 0, "P": 1, "M": 1, "F": 25}[side] if forward else {"B": 3, "P": 0, "M": 0, "F": 8}[side]
-                add += 200 * (kinds[1] in ("fork", "join") and side != "B") + 30 * ("out" in sides.get((b, side), ()))
+                add += 200 * ((kinds[1] in ("fork", "join") and side != "B") or (kinds[1] == "event" and side == "P")) + 30 * ("out" in sides.get((b, side), ()))
             others = used.get((min(p, q), max(p, q)), ())
-            if b in others:
+            mine = (b, message)
+            if mine in others:
                 add -= 0.5
             channel = (p[0] % 2 == 0 and p[0] == q[0]) or (p[1] % 2 == 0 and p[1] == q[1])
-            add += (3 if channel else 40) * len([x for x in others if x != b and not (kinds[0] == "fork" and p == src)])
+            last = (p[0] == q[0] == dst[0]) or (p[1] == q[1] == dst[1])      # a message and another line may run in side by side
+            add += sum(3 if channel or (last and x[0] == b) else 40 for x in others if x != mine and not (kinds[0] == "fork" and p == src))
             heapq.heappush(heap, (cost + add, next(count), q, nd, path + (q,)))
     return None
 
@@ -559,6 +799,8 @@ class Plan:
     def half(self, i):
         """Half the size of a shape: across, along."""
         t = self.nodes[i].get("type", "action")
+        if t == "gateway" or round_one(self.nodes[i]):
+            return (GATE, GATE) if t == "gateway" else (RING, RING)
         if t in ("start", "end"):
             return 11, 11
         if t in ("fork", "join"):
@@ -566,12 +808,17 @@ class Plan:
         w, h = (DEC_W, DEC_H) if t == "decision" else (NODE_W, NODE_H)
         return (w / 2, h / 2) if self.portrait else (h / 2, w / 2)
 
+    def room(self, i, ax):
+        """What a shape takes with its words, along one axis."""
+        words = round_one(self.nodes[i]) and self.nodes[i].get("label")
+        return max(2 * self.half(i)[ax], (48 if ax else 0) if self.portrait else (max(map(len, wrap(words, 120, 12))) * 6.48 + 14 if ax else 134)) if words else 2 * self.half(i)[ax]
+
     def lay(self, edges):
         blocked, used, sides, self.paths = set(self.at.values()), {}, {}, []
         near = sorted(edges, key=lambda e: ((e["from"], e["to"]) in self.back, abs(self.at[e["from"]][0] - self.at[e["to"]][0]) + abs(self.at[e["from"]][1] - self.at[e["to"]][1])))
         for e in near:
             a, b = e["from"], e["to"]
-            path = route(self.size, blocked, used, sides, (a, b), self.at[a], self.at[b], self.at[b][1] > self.at[a][1], [self.nodes[i].get("type", "action") for i in (a, b)])
+            path = route(self.size, blocked, used, sides, (a, b), self.at[a], self.at[b], self.at[b][1] > self.at[a][1], ["event" if round_one(self.nodes[i]) else self.nodes[i].get("type", "action") for i in (a, b)], bool(e.get("message")))
             if path is None:
                 return False
             way = lambda p, q: next(d for d, v in STEP.items() if v == (q[0] - p[0], q[1] - p[1]))
@@ -579,10 +826,19 @@ class Plan:
             sides.setdefault((a, d0), set()).add("out")
             sides.setdefault((b, d1), set()).add("in")
             for p, q in zip(path, path[1:]):
-                used.setdefault((min(p, q), max(p, q)), []).append(b)
+                used.setdefault((min(p, q), max(p, q)), []).append((b, bool(e.get("message"))))
             turns = [path[0]] + [q for p, q, r in zip(path, path[1:], path[2:]) if (p[0] == q[0]) != (q[0] == r[0])] + [path[-1]]
             self.paths.append({"edge": e, "turns": turns, "sides": (d0, d1)})
         self.sides = sides
+        # where a message and another line come in at one side of a step, one of them moves aside
+        ends = {}
+        for k, p in enumerate(self.paths):
+            ends.setdefault((p["edge"]["to"], p["sides"][1]), []).append(k)
+        self.aside = set()
+        for ks in ends.values():
+            kinds = [[k for k in ks if bool(self.paths[k]["edge"].get("message")) == m] for m in (True, False)]
+            if all(kinds):
+                self.aside.update(next((g for g in kinds if all(len(self.paths[k]["turns"]) > 2 for k in g)), ()))
         return True
 
     def measure(self, best):
@@ -593,7 +849,7 @@ class Plan:
                 ax = 0 if a[0] == b[0] else 1         # the axis on which this piece stands still
                 if a[ax] % 2 == 0:
                     lo, hi = sorted((a[1 - ax], b[1 - ax]))
-                    channels.setdefault((ax, a[ax]), []).append([lo, hi, p["edge"]["to"], [(k, n)]])
+                    channels.setdefault((ax, a[ax]), []).append([lo, hi, (p["edge"]["to"], bool(p["edge"].get("message"))), [(k, n)]])
         self.track, groups_of = {}, {}
         for key, pieces in channels.items():
             groups = []
@@ -631,8 +887,13 @@ class Plan:
             pos, mid = 0.0, []
             extent = {}
             for i, p in self.at.items():
-                extent[p[ax]] = max(extent.get(p[ax], 0), 2 * self.half(i)[ax])
+                extent[p[ax]] = max(extent.get(p[ax], 0), self.room(i, ax))
             decides = {self.at[i][1] for i, n in self.nodes.items() if n.get("type") == "decision"}
+            says = {}                                 # the longest words on a line that leaves this row
+            for p in self.paths:
+                if "attached" in p["edge"] or self.at[p["edge"]["from"]][1] in decides:
+                    r = self.at[p["edge"]["from"]][1]
+                    says[r] = max(says.get(r, 0), len(p["edge"].get("label", "")))
             for g in range(self.size[ax]):
                 if g % 2:
                     s = extent.get(g, 0) if ax else max(extent.get(g, 0), NODE_W if self.portrait else NODE_H)
@@ -640,7 +901,9 @@ class Plan:
                     t = tracks.get((ax, g), 0)
                     s = EDGE + TRACK * t if g in (0, self.size[ax] - 1) else GAP + TRACK * max(0, t - 1)
                     if ax and g - 1 in decides:
-                        s += 12 if self.portrait else 24
+                        s += 12 if self.portrait else max(24, says.get(g - 1, 0) * 6.7 + 40 - GAP)
+                    elif ax and g - 1 in says:        # an event sits on the edge there, with its words after it
+                        s += 24 if self.portrait else says[g - 1] * 6.7 + 56 - GAP
                 mid.append((pos, pos + s))
                 pos += s
             self.mid.append(mid)
@@ -654,6 +917,7 @@ class Plan:
                     for who in group[3]:
                         self.shift[who] = off
         centre = lambda ax, g: sum(self.mid[ax][g]) / 2
+        rows_of = lambda p, ax: centre(ax, p["turns"][-3][ax])
         self.centre = {i: (centre(0, p[0]), centre(1, p[1])) for i, p in self.at.items()}
         for k, p in enumerate(self.paths):
             t, pts = p["turns"], []
@@ -669,8 +933,15 @@ class Plan:
                 if len(still) > 1 and side in "FB" and self.nodes[node].get("type") in ("fork", "join"):
                     other = self.centre[a if node == b else b][0] - self.centre[node][0]
                     still[n][1] += (other > 1) * 36 - (other < -1) * 36 if self.portrait else (other > 1) * 20 - (other < -1) * 20
+            slip = 0
+            if k in self.aside:                       # towards the side it comes from, so that the two do not cross
+                ax, was = still[-1]
+                slip = 9 if len(still) < 2 or rows_of(p, ax) >= was else -9
+                still[-1][1] += slip
             def end(i, d):
                 h, c = self.half(i), self.centre[i]
+                if slip and i == b and d == p["sides"][1] and round_one(self.nodes[i]):
+                    h = [(RING ** 2 - slip ** 2) ** 0.5] * 2
                 return {"F": (1, c[1] + h[1]), "B": (1, c[1] - h[1]), "P": (0, c[0] + h[0]), "M": (0, c[0] - h[0])}[d]
             rows = [end(a, p["sides"][0])] + still + [end(b, p["sides"][1])]
             for u, v in zip(rows, rows[1:]):
@@ -773,6 +1044,11 @@ def search(spec, portrait):
 
 def layout(spec):
     """The finished drawing as numbers: lanes, steps, lines with their labels. The three outputs only draw it."""
+    spec = prepare(spec)
+    outside = spec.get("outside", [])
+    for name in outside:
+        if name not in spec["lanes"]:
+            stop("outside: '%s' is not in lanes" % name)
     lanes, nodes, edges = spec["lanes"], spec["nodes"], spec["edges"]
     ids = {n["id"] for n in nodes}
     for n in nodes:
@@ -788,7 +1064,7 @@ def layout(spec):
     place = (lambda c, t: (round(x0 + c, 1), round(y0 + t, 1))) if portrait else (lambda c, t: (round(x0 + t, 1), round(y0 + c, 1)))
     right, bottom = place(*plan.total)
     out = {"title": spec.get("title", ""), "subtitle": spec.get("subtitle", ""), "font": spec.get("font", "Inter"), "mark": bool(spec.get("mark")), "width": right + PAD, "height": bottom + PAD,
-           "pool": [PAD, top, right - PAD, bottom - top], "portrait": portrait, "lanes": [], "nodes": [], "lines": [], "crossings": plan.crossings}
+           "pool": [PAD, top, right - PAD, bottom - top], "portrait": portrait, "lanes": [], "nodes": [], "attached": [], "lines": [], "crossings": plan.crossings}
     edge = [0] + [sum(plan.mid[0][2 * c]) / 2 for c in plan.first[1:]] + [plan.total[0]]
     for k, name in enumerate(lanes):
         a, b = edge[k], edge[k + 1]
@@ -797,7 +1073,8 @@ def layout(spec):
         text = wrap(name, head[2] - 24)
         if len(text) > (2 if portrait else 4):
             stop("lane '%s': the name is too long to fit; shorten it" % name)
-        out["lanes"].append({"name": name, "text": text, "box": [round(v, 1) for v in box], "head": [round(v, 1) for v in head], "shade": k % 2})
+        out["lanes"].append({"name": name, "text": text, "box": [round(v, 1) for v in box], "head": [round(v, 1) for v in head], "shade": k % 2,
+                             "outside": name in outside, "apart": k > 0 and name != lanes[k - 1] and (name in outside or lanes[k - 1] in outside)})
     number = 0
     for n in sorted(nodes, key=lambda n: (round(plan.centre[n["id"]][1]), plan.centre[n["id"]][0])):
         t, i = n.get("type", "action"), n["id"]
@@ -806,6 +1083,15 @@ def layout(spec):
         hc, ht = plan.half(i)
         hw, hh = (hc, ht) if portrait else (ht, hc)
         item = {"id": i, "type": t, "kind": kind, "label": n.get("label", ""), "lane": n["lane"], "box": [round(cx - hw, 1), round(cy - hh, 1), 2 * hw, 2 * hh]}
+        if t == "gateway" or round_one(n):
+            item["kind"], item["symbol"] = t, symbol(cx, cy, n)
+            if item["label"] and t != "gateway":
+                text = wrap(item["label"], 84 if portrait else 120, 12)
+                if len(text) > 3 or max(map(len, text)) * 6.48 > (96 if portrait else 130):
+                    stop("event '%s': the label is too long to fit (3 lines of about 13 characters); shorten it" % i)
+                w = max(map(len, text)) * 6.48
+                item["words"] = [round(v, 1) for v in ([cx + RING + 6, cy - 8 * len(text), w, 16 * len(text)] if portrait else [cx - w / 2, cy + RING + 5, w, 16 * len(text)])]
+                item["symbol"]["text"] = text
         if t in ("action", "decision"):
             number += kind != "object"                # an object is no step
             item["number"] = number if kind != "object" and spec.get("numbers", True) else 0
@@ -818,9 +1104,13 @@ def layout(spec):
             item["text"], item["size"] = text, size
         out["nodes"].append(item)
     failed = {n["id"] for n in out["nodes"] if n["kind"] == "failure"}
+    lane_of = {n["id"]: n["lane"] for n in nodes}
     for p in plan.paths:
         e = p["edge"]
-        out["lines"].append({"from": e["from"], "to": e["to"], "label": e.get("label", ""), "failure": e["to"] in failed, "points": [list(place(*q)) for q in p["points"]]})
+        if "attached" in e:
+            out["attached"].append(dict(symbol(*place(*p["points"][0]), e["attached"], "edge"), host=e["from"], label=e["label"]))
+        a, b = lane_of[e["from"]], lane_of[e["to"]]
+        out["lines"].append({"message": bool(e.get("message")), "from": e["from"], "to": e["to"], "label": e.get("label", ""), "failure": e["to"] in failed, "points": [list(place(*q)) for q in p["points"]]})
     labels(out)
     return out
 
@@ -828,7 +1118,7 @@ def layout(spec):
 def labels(d):
     """Put each outcome on its own line, near the decision, clear of steps, other lines and other outcomes."""
     hit = lambda a, b, m=0: a[0] < b[0] + b[2] + m and b[0] < a[0] + a[2] + m and a[1] < b[1] + b[3] + m and b[1] < a[1] + a[3] + m
-    boxes = [n["box"] for n in d["nodes"]]
+    boxes = [n["box"] for n in d["nodes"]] + [n["words"] for n in d["nodes"] if "words" in n] + [[s["circles"][0][0] - 14, s["circles"][0][1] - 14, 28, 28] for s in d["attached"]]
     segs = [(k, [min(a[0], b[0]), min(a[1], b[1]), abs(a[0] - b[0]), abs(a[1] - b[1])]) for k, l in enumerate(d["lines"]) for a, b in zip(l["points"], l["points"][1:])]
     put = []
     for k, l in enumerate(d["lines"]):
@@ -876,13 +1166,29 @@ def bend(points, r=10):
     return d + "L%.1f %.1f" % tuple(points[-1])
 
 
+def drawn(s):
+    """An event or a gateway as SVG."""
+    ink = C["failureline" if s["red"] else "ink"]
+    paint = lambda full: C["paper"] if full == "paper" else ink
+    circle = lambda c: '<circle cx="%s" cy="%s" r="%s" fill="%s" stroke="%s" stroke-width="%s"%s/>' % (c[0], c[1], c[2], ink if c[5] else C["paper"], ink, c[3], ' stroke-dasharray="4 2.5"' if c[4] else "")
+    shape = lambda p, closed, full: '<path d="M%s%s" fill="%s" stroke="%s" stroke-width="1.2" stroke-linejoin="round"/>' % (
+        "L".join("%s %s" % tuple(q) for q in p), "z" if closed else "", (ink if full else C["paper"]) if closed else "none", paint(full))
+    parts = [shape(*x) for x in s["shapes"]]
+    if s["circles"] and len(s["shapes"]) and len(s["shapes"][0][0]) == 4 and s["shapes"][0][0][0][0] == s["circles"][0][0] - GATE:
+        return parts[0] + "".join(map(circle, s["circles"])) + "".join(parts[1:])
+    return "".join(map(circle, s["circles"])) + "".join(parts)
+
+
 def svg(d, on_page=False):
     w, h = d["width"], d["height"]
     font = "%s, 'Helvetica Neue', Arial, sans-serif" % d["font"]
     out = ['<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" viewBox="0 0 %d %d" font-family="%s" role="img" aria-label="%s">' % (w, h, w, h, escape(font), escape(d["title"] or "Process")),
            "<defs>%s<clipPath id=\"pool\"><rect x=\"%s\" y=\"%s\" width=\"%s\" height=\"%s\" rx=\"12\"/></clipPath></defs>" % ("".join(
                '<marker id="%s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 .8L10 5L0 9.2z" fill="%s"/></marker>' % (i, c)
-               for i, c in (("arrow", C["line"]), ("arrow-failure", C["failureline"]))), *d["pool"]),
+               for i, c in (("arrow", C["line"]), ("arrow-failure", C["failureline"]))) + ("" if not any(l["message"] for l in d["lines"]) else
+               '<marker id="message-end" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 1L9 5L1 9z" fill="%s" stroke="%s"/></marker>'
+               '<marker id="message-start" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><circle cx="5" cy="5" r="4" fill="%s" stroke="%s"/></marker>'
+               % (C["paper"], C["line"], C["paper"], C["line"])), *d["pool"]),
            "" if on_page else '<rect width="100%%" height="100%%" fill="%s"/>' % C["paper"]]
     if d["title"]:
         out.append('<text x="%d" y="%d" font-size="20" font-weight="700" letter-spacing="-0.2" fill="%s">%s</text>' % (PAD, PAD + 16, C["ink"], escape(d["title"])))
@@ -891,25 +1197,36 @@ def svg(d, on_page=False):
     out.append('<g clip-path="url(#pool)">')
     rect = lambda b, fill: '<rect x="%s" y="%s" width="%s" height="%s" fill="%s"/>' % (*b, fill)
     for l in d["lanes"]:
-        out += [rect(l["box"], C["lane%d" % (l["shade"] + 1)]), rect(l["head"], C["head"])]
+        out += [rect(l["box"], C["lane%d" % (l["shade"] + 1)]), rect(l["head"], C["muted" if l["outside"] else "head"])]
     for l in d["lanes"][1:]:
         x, y, bw, bh = l["box"]
         hx, hy, hw, hh = l["head"]
         for end, color in (((x, y + bh) if d["portrait"] else (x + bw, y), C["edge"]), ((hx, hy + hh) if d["portrait"] else (hx + hw, hy), C["headline"])):
             out.append('<path d="M%s %sL%s %s" stroke="%s"/>' % (x, y, *end, color))
+        if l["apart"]:                                # two pools, not two lanes of one
+            out.append(rect([x - 4, y, 8, bh] if d["portrait"] else [x, y - 4, bw, 8], C["edge"]))
     out.append("</g>")
     out.append('<rect x="%s" y="%s" width="%s" height="%s" rx="12" fill="none" stroke="%s"/>' % (*d["pool"], C["edge"]))
     for l in d["lanes"]:
         x, y, bw, bh = l["head"]
         out.append(text_block(x + bw / 2, y + bh / 2, l["text"], 13, 600, C["paper"]))
     for l in d["lines"]:
+        if l["message"]:
+            out.append('<path class="line" data-from="%s" data-to="%s" d="%s" fill="none" stroke="%s" stroke-width="1.5" stroke-dasharray="6 4" marker-start="url(#message-start)" marker-end="url(#message-end)"/>'
+                       % (escape(l["from"]), escape(l["to"]), bend(l["points"]), C["line"]))
+            continue
         out.append('<path class="line" data-from="%s" data-to="%s" d="%s" fill="none" stroke="%s" stroke-width="1.5" marker-end="url(#%s)"/>'
                    % (escape(l["from"]), escape(l["to"]), bend(l["points"]), C["failureline" if l["failure"] else "line"], "arrow-failure" if l["failure"] else "arrow"))
     for n in d["nodes"]:
         x, y, bw, bh = n["box"]
         cx, cy, k = x + bw / 2, y + bh / 2, n["kind"]
         out.append('<g class="node" data-id="%s">' % escape(n["id"]))
-        if k == "start":
+        if "symbol" in n:
+            out.append(drawn(n["symbol"]))
+            if "words" in n:
+                wx, wy, ww, wh = n["words"]
+                out.append(text_block(wx if d["portrait"] else cx, wy + wh / 2, n["symbol"]["text"], 12, 600, C["ink"], "start" if d["portrait"] else "middle"))
+        elif k == "start":
             out.append('<circle cx="%s" cy="%s" r="10" fill="%s"/>' % (cx, cy, C["ink"]))
         elif k == "end":
             out.append('<circle cx="%s" cy="%s" r="10.2" fill="%s" stroke="%s" stroke-width="1.6"/><circle cx="%s" cy="%s" r="6" fill="%s"/>' % (cx, cy, C["paper"], C["ink"], cx, cy, C["ink"]))
@@ -930,6 +1247,8 @@ def svg(d, on_page=False):
             if on_page and n["number"]:
                 out.append("</a>")
         out.append("</g>")
+    for s in d["attached"]:
+        out.append('<g class="node" data-id="%s"><title>%s</title>%s</g>' % (escape(s["host"]), escape(s["label"]), drawn(s)))
     for l in d["lines"]:
         if l["label"]:
             x, y, bw, bh = l["at"]
@@ -946,6 +1265,7 @@ def draw(spec):
 
 def page(spec):
     """One HTML file: the diagram, and its steps as a table that says the same in words."""
+    spec = prepare(spec)
     d, words, given = layout(spec), dict(WORDS, **spec.get("words", {})), {n["id"]: n for n in spec["nodes"]}
     d["title"], title, d["subtitle"], sub = "", d["title"], "", d["subtitle"]
     cut = d["pool"][1] - 1                            # the page carries the title, so the picture begins with the lanes
@@ -963,8 +1283,10 @@ def page(spec):
                 found.append('<span class="then">%s<a href="#step-%d">%d</a></span>' % (before, t["number"], t["number"]))
             elif t["kind"] == "object" and e["to"] not in seen:
                 found.append(before + escape(t["label"]) + ", " + then(e["to"], (*seen, i)))
-            elif t["kind"] == "end":
+            elif t["type"] == "end":
                 found.append(before + escape(t["label"] or words["end"]))
+            elif t["kind"] == "event" and t["label"] and e["to"] not in seen:
+                found.append(before + escape(t["label"]) + ", " + then(e["to"], (*seen, i)))
             elif e["to"] not in seen:                 # a bar has no row: name what comes after it
                 found.append(before + then(e["to"], (*seen, i)))
         return " ".join(found)

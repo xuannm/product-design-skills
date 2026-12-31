@@ -67,6 +67,8 @@ Read this when two or more skills still fit after you have read their descriptio
 | "Which design principles fit our product" | `xnm-ux-strategy` | `xnm-heuristic-evaluation`, which judges a design by general principles |
 | "Draw the use cases" | `xnm-use-case-model` | `xnm-use-case-writer`, which writes the steps of each one |
 | "Map the process" | `xnm-business-process-model` | `xnm-journey-map-service-blueprint`, which follows one customer's experience |
+| "Compare today's process with the new one", "where is the gap", "draw it in BPMN" | `xnm-business-process-model` | `xnm-requirements-analysis`, when the whole change is judged: worth it, feasible, whom it touches |
+| "Business case", "is it feasible", "who is affected if we change this policy", "do our process, rules and data agree" | `xnm-requirements-analysis` | `xnm-ux-strategy`, for the direction of a product; `xnm-technical-input-to-design`, whether the technology carries it; `xnm-design-workflows` (WF-10), when documents and screens are to be followed up |
 | "What do we need to build" with no design yet | `xnm-requirements-analysis` | `xnm-spec-writer`, which specifies a finished design |
 | "Why don't people sign up or buy" | `xnm-conversion-review` | `xnm-persuasive-design-review`, which judges whether an influence technique is honest |
 | "Talk to users" with a design to test | `xnm-usability-test-plan` | `xnm-user-interviews`, for needs and reasons |

@@ -165,6 +165,8 @@ The script prints them after the older measures, for the requests that have the 
 
 3 requests in [requests-ai-agents.json](requests-ai-agents.json) (`AG`) about AI agents and the people around them: two that need the AI skill, one about scheduled work without AI. Not run yet.
 
+9 requests in [requests-analysis.json](requests-analysis.json) (`BA`) about business analysis: today against tomorrow, BPMN with a party outside, decisions that hang together, an ERD, a business case, what a new policy touches, models that may contradict each other, and two that belong to the technology or to a ranking. Not run yet.
+
 4 requests in [requests-identity.json](requests-identity.json) (`ID`) about identity, the rhythm of a long page, and a small change that needs neither. Not run yet.
 
 4 requests in [requests-process.json](requests-process.json) (`PD`) about a business process: drawn into Figma, as a page, looked through for what it forgets, and one that needs screens with arrows instead. Not run yet.

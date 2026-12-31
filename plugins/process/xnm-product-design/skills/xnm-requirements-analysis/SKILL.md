@@ -1,6 +1,6 @@
 ---
 name: xnm-requirements-analysis
-description: "Turn raw input (a brief, meeting notes, interviews, tickets, a list of wishes) into analysed requirements: classified, testable, traced, checked for conflicts and gaps. Use before design or specification. Not for the screen-by-screen spec of a finished design (xnm-spec-writer) quality attributes alone (xnm-nonfunctional-requirements) or design from engineering documents (xnm-technical-input-to-design)."
+description: "Turn raw input (a brief, meeting notes, interviews, tickets, a list of wishes) into analysed requirements: classified, testable, traced, checked for conflicts and gaps. Also business case and feasibility, the impact of a business change, and whether process, rules, data and states agree. Use before design or specification. Not for the screen-by-screen spec of a finished design (xnm-spec-writer), quality attributes alone (xnm-nonfunctional-requirements) or design from engineering documents (xnm-technical-input-to-design)."
 user-invocable: false
 ---
 
@@ -28,6 +28,15 @@ If the project keeps research (this conversation, its instructions, its files), 
 - Whatever exists: a brief, notes, transcripts, tickets, emails, an existing specification, a contract, a current-state process.
 - Who asked for the work and who decides.
 - Ask in one message everything whose answer changes the scope, with choices, and wait for it. The rest becomes an open question in the result.
+
+## Beyond the list
+Open only the page that is asked for or that a finding calls for; without raw input to analyse, it stands alone and the process below is left out.
+
+| Asked | Page |
+|---|---|
+| Is it worth it, can it be done, which option | `references/business-case.md` |
+| What does this change touch, for whom, shall we do it | `references/change-impact.md` |
+| Do process, rules, data, states and requirements agree | `references/model-consistency.md`; also before a specification rests on two or more models |
 
 ## The four kinds of requirement
 Keep them apart; most confusion comes from mixing them.
