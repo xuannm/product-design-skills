@@ -14,7 +14,7 @@ Read this when a goal needs the result of one skill before the next, or fieldwor
 | Files in which the project keeps its research | Look up, add, compare, find what is old | `xnm-research-repository` |
 | Interview notes, transcripts, tickets, open survey answers | Data exists and needs analysis | `xnm-qualitative-analysis`, then `xnm-persona-jtbd` or `xnm-journey-map-service-blueprint` |
 | Numbers: survey results, test measures, an experiment readout | A claim needs checking | `xnm-ux-statistics`, `xnm-ab-test-plan` |
-| Analytics, funnels, heatmaps, recordings | A live product with behaviour data | `xnm-behavior-analytics-review` |
+| Analytics, retention, cohorts, churn, funnels, heatmaps, recordings | A live product with behaviour data | `xnm-behavior-analytics-review` |
 | Meeting notes, a brief full of wishes, an old requirements document | Needs must be analysed before design | `xnm-requirements-analysis`, then the model the gaps call for |
 | A description of how work is done today, a procedure, a policy | The business itself must be understood | `xnm-business-process-model`, `xnm-business-rules-decision-model`, `xnm-domain-model` |
 | A list of findings, ideas or requests | A choice is needed | `xnm-prioritization`, `xnm-ux-roadmap` |
@@ -85,6 +85,7 @@ A `‖` marks where the run stops until people have done the fieldwork.
 | Release a new version of a design | `xnm-design-baseline` → `xnm-design-change-log` ‖ the designer confirms reasons → `xnm-design-release-notes` |
 | Get more visitors to sign up or buy | `xnm-behavior-analytics-review` (if data) → `xnm-conversion-review` → `xnm-ab-test-plan` ‖ with the numbers: `xnm-ux-statistics` |
 | Many needs and ideas, what to find out first | `xnm-discovery-plan` (opportunity tree) → `xnm-ideation` (only one solution so far) or the study it names ‖ |
+| From product figures to an improvement | `xnm-behavior-analytics-review` (cause, size) → `xnm-discovery-plan` (if the reason is a guess) ‖ or `xnm-ideation` → `xnm-design-decision-record` (what is expected) ‖ after the release WF-14 |
 | Prove that a change worked | `xnm-ux-metrics-heart` → `xnm-ab-test-plan` or `xnm-usability-test-plan` (quantitative) ‖ with the numbers: `xnm-ux-statistics` → `xnm-findings-presentation` |
 | Write or translate interface text | `xnm-ux-writing` or `xnm-writing-review`; a translation: `localization.md` |
 | Run a session with a group | `xnm-workshop-plan` |

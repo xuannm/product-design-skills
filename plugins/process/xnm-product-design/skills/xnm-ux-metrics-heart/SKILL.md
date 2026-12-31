@@ -1,6 +1,6 @@
 ---
 name: xnm-ux-metrics-heart
-description: "Decide what to measure and build the scorecard. Use to define success for a product or feature and to track it. Not for the calculations and significance of the numbers (xnm-ux-statistics), reading funnels, heatmaps and recordings (xnm-behavior-analytics-review), or planning an experiment (xnm-ab-test-plan)."
+description: "Decide what to measure: success of a feature or product, scorecard, north star metric, metric tree. Use to define success and to track it. Not for the calculations and significance of the numbers (xnm-ux-statistics), reading the data: retention, churn, funnels, why a figure moved (xnm-behavior-analytics-review), or planning an experiment (xnm-ab-test-plan)."
 user-invocable: false
 ---
 
@@ -27,7 +27,7 @@ Written for any industry. One is named or shown (`--fintech`, `Industry: health`
 | Happiness | Attitude, satisfaction | SUS/UMUX-Lite after a test; in-app CSAT after a task; store ratings; post-release survey |
 | Engagement | Level of use | Sessions per week; depth of use; features switched on |
 | Adoption | New users of a feature | % of new users finishing onboarding within 7 days; % using a new feature after its release |
-| Retention | Coming back | % still active in month 3; % still using a feature after 1 month (switching it off = a poor signal) |
+| Retention | Coming back, in the rhythm of the need | % still active in month 3; % still using a feature after 1 month (switching it off = a poor signal) |
 | Task success | Effectiveness | Completion rate, time, errors, abandonments |
 All 5 dimensions are not required; choose the ones that serve the decision.
 
@@ -35,6 +35,8 @@ All 5 dimensions are not required; choose the ones that serve the decision.
 For each chosen dimension: **Goal** (the user books without doubt) → **Signal** (fewer returns to check the status; fewer support contacts about bookings) → **Metric** (status checks per booking; booking tickets per 1,000 users per month). For each metric record: how it is collected (product analytics, survey, lab test), frequency, target threshold, owner, risk of misreading.
 
 Defining one measure so that it means one thing, usual ones with their traps, goals that do harm, and the line from a business goal to a measure: `references/metric-record.md`. For each main measure: what counts, out of whom, over what time, the value now or **"not known" with how to get it**, and one that must not get worse. A present value or a target that nobody gave is not filled in.
+
+A product that several teams steer, a north star, a metric tree: `references/north-star-and-tree.md`. One feature or release needs none.
 
 ## Measures an industry requires
 An industry pack can make some measures required (safety, compliance, risk). Usage data is personal data: state the legal basis, anonymisation and user consent – legal must confirm.

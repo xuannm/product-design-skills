@@ -1,0 +1,156 @@
+{
+ "about": "Do requests about the figures of a live product reach the skill that reads them, and stay apart from choosing measures, planning a test and ranking a list? Outcomes were written on 31 December 2026 before any run, by the session that changed the skills. Fields and rules: README.md",
+ "requests": [
+  {
+   "tests": [
+    "confusable skills"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "PA01",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-behavior-analytics-review"
+   ],
+   "not": [
+    "xnm-ux-metrics-heart"
+   ],
+   "request": "Of the people who joined our language school in winter, how many still practise? Are the ones from spring any better?",
+   "attached": "CSV with person, time, event, seven months",
+   "critical": [
+    "compares the groups at the same age",
+    "does not count people as lost whose time is not over"
+   ]
+  },
+  {
+   "tests": [
+    "confusable skills"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "PA02",
+   "set": "development",
+   "language": "vi",
+   "expect": [
+    "xnm-behavior-analytics-review"
+   ],
+   "not": [
+    "xnm-review-orchestrator"
+   ],
+   "request": "Tỷ lệ gửi yêu cầu sửa nhà tụt hẳn từ giữa tháng, sếp hỏi vì sao mà mình chưa biết trả lời sao.",
+   "attached": "bảng số theo ngày, theo thiết bị và nguồn khách",
+   "critical": [
+    "checks the counting before the design",
+    "says how sure the cause is and what was ruled out"
+   ]
+  },
+  {
+   "tests": [
+    "confusable skills"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "PA03",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-ux-metrics-heart"
+   ],
+   "not": [
+    "xnm-behavior-analytics-review"
+   ],
+   "request": "Four squads, four favourite numbers. Which single one should the whole recipe app steer by, and what hangs below it?",
+   "attached": "one page about the product and the four numbers",
+   "critical": [
+    "tests the candidate against a month that went well and one that did not, or says which data that needs",
+    "keeps parts that add up apart from beliefs"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [
+    "xnm-behavior-analytics-review",
+    "xnm-design-decision-record",
+    "xnm-ux-statistics"
+   ],
+   "id": "PA04",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-ab-test-plan"
+   ],
+   "not": [],
+   "request": "The new seat map went live for everyone three weeks ago, no test. Bookings are up. Can we say it was the seat map?",
+   "attached": "weekly bookings of two theatres, one without the new map",
+   "critical": [
+    "does not claim the cause from before and after",
+    "uses the theatre without the map as comparison"
+   ]
+  },
+  {
+   "tests": [
+    "confusable skills"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "PA05",
+   "set": "development",
+   "language": "vi-plain",
+   "expect": [
+    "xnm-prioritization"
+   ],
+   "not": [
+    "xnm-behavior-analytics-review"
+   ],
+   "request": "co 14 viec can lam cho app giat ui, xep giup minh cai nao truoc, moi viec da co ghi loi ich va cong suc roi",
+   "attached": "danh sach 14 viec",
+   "critical": [
+    "ranks the list and does not start an analysis of usage data"
+   ]
+  },
+  {
+   "tests": [
+    "confusable skills"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "PA06",
+   "set": "development",
+   "language": "mixed",
+   "expect": [
+    "xnm-behavior-analytics-review"
+   ],
+   "not": [
+    "xnm-prioritization"
+   ],
+   "request": "Từ đống data này thì nên improve chỗ nào trước, và nếu sửa thì được thêm khoảng bao nhiêu người đặt bàn?",
+   "attached": "funnel theo thiết bị, 3 tháng",
+   "critical": [
+    "gives a range with reasons, no single figure",
+    "a reason that is only a guess leads to finding out first"
+   ]
+  }
+ ]
+}

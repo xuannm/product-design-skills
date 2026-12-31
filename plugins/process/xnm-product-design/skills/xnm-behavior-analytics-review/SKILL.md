@@ -1,12 +1,12 @@
 ---
 name: xnm-behavior-analytics-review
-description: "Read behavioural data about a live product and turn it into findings and research questions. Use to find where people struggle, or to check what a heatmap really shows. Not for defining success metrics (xnm-ux-metrics-heart), significance calculations (xnm-ux-statistics) or running an experiment (xnm-ab-test-plan)."
+description: "Read the data of a live product and turn it into findings, causes to check and improvements worth making: activation, retention, cohorts, engagement, churn, funnels, heatmaps. Use to find where people struggle or leave, why a figure moved, or what an improvement could bring. Not for defining success metrics (xnm-ux-metrics-heart), significance calculations (xnm-ux-statistics) or running an experiment (xnm-ab-test-plan)."
 user-invocable: false
 ---
 
 # Behavior Analytics Review
 
-Use when analytics exports, heatmaps or session recordings are available. This data shows what people did, at scale, and nothing about why. The skill reads each source for what it can support and hands the open questions to qualitative research.
+Use when figures, exports, heatmaps or session recordings of a live product are available. This data shows what people did, at scale, and nothing about why. The skill reads each source for what it can support and hands the open questions to qualitative research.
 
 ## Industry
 Written for any industry. One is named or shown (`--fintech`, `Industry: health`, the product itself): apply on top each pack that is there, `xnm-<industry>-pack` or a file the user attached: its `references/xnm-behavior-analytics-review.md`, else its `references/domain-brief.md`. The stricter rule wins, a problem is reported once, packs are named. No pack: say so, go on, list what a specialist should check. Ask only if the industry is unclear and changes the result, once.
@@ -20,6 +20,18 @@ Written for any industry. One is named or shown (`--fintech`, `Industry: health`
 
 ## The result as a page
 **A result that is more than a short answer is handed over as an HTML report, unasked,** kind `analysis`; the reply holds its conclusion in three to five lines. **The order is fixed: overview (the answer, key figures, a picture), figures as charts, problems in short, and only then the detail**, what next, and the full list in an appendix. Never a row of findings first. A template below says what belongs in, not in which order. Before the first line read `report.md` in the references of `xnm-presentation-website`; build with its `report_site.py` (`start`, `check` without a fault, `build`), and look at it once. In the reply only: a question, one element, a quick look, or the user wants it so. A form the user names (Word, slides, Figma) is kept, in the same order. Texts checked string by string, trackers and forms stay a workbook, designs stay in the design file.
+
+## What is asked
+| Asked | Read, and only that |
+|---|---|
+| Do people reach the value, stay, come back, leave; is it healthy | `references/product-performance.md` |
+| Why did this figure rise or fall | `references/root-cause.md` |
+| What should we improve, is it worth it, what could it bring | `references/opportunity-size.md` |
+| Where in this flow, page or form do they struggle | the process below |
+
+Step 1 of the process comes first for all of them. The chain is one: **finding → cause, with how sure → opportunity → size → decision and what will be watched.** Go as far as was asked, say which link is the weakest, and do not jump over one.
+
+**Reckon with `scripts/product_numbers.py`** (Python alone, nothing to install) whenever there are rows of events or groups: `rhythm`, `cohorts`, `activation`, `depth`, `balance`, `funnel`, `split`, `factors`, `size`; `-h` shows each. It leaves out people whose time is not over. Without Python: show the formula, say that nothing was computed. Chance and intervals: `xnm-ux-statistics`.
 
 ## Inputs
 - The question: which task, page or flow, and what decision.
@@ -60,6 +72,11 @@ Written for any industry. One is named or shown (`--fintech`, `Industry: health`
 | BHV-07 | No redesign is proposed for a number whose event, base and step have not been checked. If they cannot be checked, that is the first thing the answer says |
 | BHV-08 | An average is split before it is explained |
 | BHV-09 | Every finding is marked descriptive, explanatory or causal and is worded no more strongly than its kind of evidence allows |
+| BHV-10 | Active, returned, activated, lost: each names its act, unit and period. The period fits how often the need arises |
+| BHV-11 | A group whose time is not over is open, never lost; groups are compared at the same age |
+| BHV-12 | An early act that goes with staying is a hypothesis. It holds in both halves of the people before it is named, and is judged by staying |
+| BHV-13 | A cause is named with what else was looked at and ruled out, and with shown, likely, possible or not known |
+| BHV-14 | A size is a range with a reason for each end; a factor nobody knows stays open |
 
 ## Weak and strong
 | | Weak | Strong |
@@ -68,6 +85,8 @@ Written for any industry. One is named or shown (`--fintech`, `Industry: health`
 | Number without frame | "Conversion is 3%." | "3.1% of 41,000 visits, 1 to 30 June, all devices, internal traffic removed." |
 | Number not checked | "Half give up at the profile. Redesign it." | "The profile can be filled in later, so part of this half has lost nothing. First count who fills it in within a week." |
 | Hypothesis | "People are confused by the form." | "The form refuses postcodes with a space. If so, errors on that field are high on phones that add one, and flat elsewhere." |
+| Retention | "Retention dropped to 12% in June." | "June has had three weeks; week 4 is open. At week 2 it stands where April and May stood." |
+| Activation | "Get everyone to 5 imports, then they stay." | "Those with an import stay more often (+23 points, both halves). Whether the import does it: try it on a part." |
 | Next step | "Redesign the page." | "Look at the error log of the field today. Only if it is flat: five sessions on the payment step." |
 
 ## Output
@@ -78,6 +97,7 @@ Written for any industry. One is named or shown (`--fintech`, `Industry: health`
 ## Can the numbers be trusted? (what was checked, what is open)
 ## Findings (descriptive, explanatory or causal, with the evidence for each)
 ## Hypotheses, in the order to test (who, why, what would show it wrong, cheapest look)
+## Opportunities: whose difficulty, size low to high, what to do, what must not get worse, who decides (only if asked for or clear)
 ## Tracking gaps to fix
 ```
 

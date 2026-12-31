@@ -188,7 +188,7 @@ Read this when a goal needs the result of one skill before the next, or fieldwor
 | Files in which the project keeps its research | Look up, add, compare, find what is old | `xnm-research-repository` |
 | Interview notes, transcripts, tickets, open survey answers | Data exists and needs analysis | `xnm-qualitative-analysis`, then `xnm-persona-jtbd` or `xnm-journey-map-service-blueprint` |
 | Numbers: survey results, test measures, an experiment readout | A claim needs checking | `xnm-ux-statistics`, `xnm-ab-test-plan` |
-| Analytics, funnels, heatmaps, recordings | A live product with behaviour data | `xnm-behavior-analytics-review` |
+| Analytics, retention, cohorts, churn, funnels, heatmaps, recordings | A live product with behaviour data | `xnm-behavior-analytics-review` |
 | Meeting notes, a brief full of wishes, an old requirements document | Needs must be analysed before design | `xnm-requirements-analysis`, then the model the gaps call for |
 | A description of how work is done today, a procedure, a policy | The business itself must be understood | `xnm-business-process-model`, `xnm-business-rules-decision-model`, `xnm-domain-model` |
 | A list of findings, ideas or requests | A choice is needed | `xnm-prioritization`, `xnm-ux-roadmap` |
@@ -259,6 +259,7 @@ A `‖` marks where the run stops until people have done the fieldwork.
 | Release a new version of a design | `xnm-design-baseline` → `xnm-design-change-log` ‖ the designer confirms reasons → `xnm-design-release-notes` |
 | Get more visitors to sign up or buy | `xnm-behavior-analytics-review` (if data) → `xnm-conversion-review` → `xnm-ab-test-plan` ‖ with the numbers: `xnm-ux-statistics` |
 | Many needs and ideas, what to find out first | `xnm-discovery-plan` (opportunity tree) → `xnm-ideation` (only one solution so far) or the study it names ‖ |
+| From product figures to an improvement | `xnm-behavior-analytics-review` (cause, size) → `xnm-discovery-plan` (if the reason is a guess) ‖ or `xnm-ideation` → `xnm-design-decision-record` (what is expected) ‖ after the release WF-14 |
 | Prove that a change worked | `xnm-ux-metrics-heart` → `xnm-ab-test-plan` or `xnm-usability-test-plan` (quantitative) ‖ with the numbers: `xnm-ux-statistics` → `xnm-findings-presentation` |
 | Write or translate interface text | `xnm-ux-writing` or `xnm-writing-review`; a translation: `localization.md` |
 | Run a session with a group | `xnm-workshop-plan` |
@@ -349,7 +350,8 @@ Read this when two or more skills still fit after you have read their descriptio
 | "Show our UX strategy with the prototype", "a demo page for management", "every use case with its ID, analysed, and working" | `xnm-presentation-website` | `xnm-findings-presentation`, which makes slides or a report of results; `xnm-figma-to-prototype`, which makes only the prototype |
 | "Check our admin panel", "is our back office any good", "can the wrong person approve this" | `xnm-web-audit` | `xnm-interaction-flow-design`, when one behaviour is to be designed; `xnm-business-rules-decision-model`, when the rule itself is open |
 | "Is this accessible" | `xnm-accessibility-review` | the short accessibility screen inside the audits |
-| "What should we measure" | `xnm-ux-metrics-heart` | `xnm-ux-statistics`, which calculates |
+| "What should we measure", "our north star", "a metric tree" | `xnm-ux-metrics-heart` | `xnm-ux-statistics`, which calculates; `xnm-behavior-analytics-review`, when the figures are there and are to be read |
+| "Do people stay", "why did this number drop", "what do our numbers say we should improve", "how much would it bring" | `xnm-behavior-analytics-review` | `xnm-prioritization`, when the list exists and only the order is wanted; `xnm-discovery-plan`, when there are no figures; `xnm-ab-test-plan`, whether a change caused it |
 | "Where is the gap in the market", "what sets us apart", "whom do we serve first", "is our value proposition good" | `xnm-ux-strategy` | `xnm-design-benchmark-research`, which looks at products and pictures of others; `xnm-discovery-plan`, when nobody knows and it has to be found out |
 | "Is this concept any good", "how do we test the idea", "whom do we ask", "is the sample representative" | `xnm-discovery-plan` | `xnm-usability-test-plan`, whether people get through it; `xnm-ux-statistics`, for the calculation |
 | "Why does nobody use this", "should we make a tour", "how do more people start using it" | `xnm-onboarding-design` | `xnm-conversion-review`, when visitors do not sign up or buy; `xnm-behavior-analytics-review`, when an export has to be read first |
@@ -759,7 +761,7 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 Generated from the descriptions of the skills by `tools/sync_skills.py`. It lists what the library holds, not what is installed. "Not" names the neighbours that a request may belong to instead.
 
 - `xnm-ab-test-plan`: Plan an A/B or multivariate experiment on a live product and read its result. Not: `xnm-usability-test-plan`, `xnm-ux-statistics`, `xnm-ux-metrics-heart`
-- `xnm-behavior-analytics-review`: Read behavioural data about a live product and turn it into findings and research questions. Not: `xnm-ux-metrics-heart`, `xnm-ux-statistics`, `xnm-ab-test-plan`
+- `xnm-behavior-analytics-review`: Read the data of a live product and turn it into findings, causes to check and improvements worth making: activation, retention, cohorts, engagement, churn …. Not: `xnm-ux-metrics-heart`, `xnm-ux-statistics`, `xnm-ab-test-plan`
 - `xnm-card-sorting`: Plan and analyse a card sort, where users group items into categories. Not: `xnm-tree-testing`, `xnm-information-architecture`
 - `xnm-cognitive-walkthrough-goms`: Expert inspection of one task, step by step, with no users. Not: `xnm-heuristic-evaluation`, `xnm-usability-test-plan`
 - `xnm-design-benchmark-research`: Benchmark how other products solve a feature, screen or flow: real screenshots side by side with notes, strengths, weaknesses and trade-offs, where our design …. Not: `xnm-review-orchestrator`, `xnm-competitor-benchmark`, `xnm-user-interviews`, `xnm-usability-test-plan`
@@ -775,7 +777,7 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 - `xnm-tree-testing`: Plan and analyse a tree test, where users look for items in a text-only category structure. Not: `xnm-card-sorting`, `xnm-information-architecture`, `xnm-usability-test-plan`
 - `xnm-usability-test-plan`: Plan and analyse a usability test with real participants, qualitative, quantitative or both, or a first-click test. Not: `xnm-user-interviews`, `xnm-ab-test-plan`, `xnm-tree-testing`, `xnm-cognitive-walkthrough-goms`, `xnm-heuristic-evaluation`, `xnm-prototype-test-readiness`
 - `xnm-user-interviews`: Plan and guide one-to-one user interviews, and visits where people are watched and asked while they work. Not: `xnm-qualitative-analysis`, `xnm-usability-test-plan`, `xnm-survey-design`
-- `xnm-ux-metrics-heart`: Decide what to measure and build the scorecard. Not: `xnm-ux-statistics`, `xnm-behavior-analytics-review`, `xnm-ab-test-plan`
+- `xnm-ux-metrics-heart`: Decide what to measure: success of a feature or product, scorecard, north star metric, metric tree. Not: `xnm-ux-statistics`, `xnm-behavior-analytics-review`, `xnm-ab-test-plan`
 - `xnm-ux-statistics`: Do the calculations for UX data: confidence intervals, comparisons, sample sizes, reliability of a scale. Not: `xnm-ux-metrics-heart`, `xnm-ab-test-plan`, `xnm-behavior-analytics-review`, `xnm-qualitative-analysis`
 
 ---

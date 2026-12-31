@@ -19,6 +19,8 @@ Say what you want to know, or hand over what you have. Nobody has to name a meth
 | a design and research of your own | "Which parts of this checkout do we know, and which do we only believe?" | the main choices with evidence, conflict or assumption |
 | a release ahead | "We go live on Monday. Write down what we think will happen." | a prediction that can turn out wrong, with the value now and the day to look |
 | numbers after a release | "Two months later: were we right about the reminder?" | what came, which link broke, whether the insight goes up, down or stays |
+| product figures | "Here is an export of who did what since spring. Do people stay, and what should we improve first?" | who comes back and who leaves, the weakest link, what a repair could bring as a range |
+| a figure that fell | "Fewer people finish booking since last Tuesday. What happened?" | where it sits, what was ruled out, how sure the cause is, what would prove it |
 | scores from several countries | "Our rating is higher in Spain than in Japan. Are they happier there?" | whether the scale holds, what may be compared, a sentence that is true |
 | many needs and ideas | "There are twenty things we could look into. Which one first?" | a tree of needs, ideas and assumptions, one thing to find out first |
 | findings and a requirement list | "What should change in the list because of this?" | proposals with evidence; nobody approves them but you |
@@ -36,6 +38,10 @@ Say what you want to know, or hand over what you have. Nobody has to name a meth
 **Vietnamese:** "Trong màn thanh toán này, chỗ nào mình biết chắc, chỗ nào chỉ là đoán?"
 
 **Vietnamese:** "Ra mắt được hai tháng rồi, hồi đó mình nghĩ có đúng không?"
+
+**Vietnamese:** "Số người đặt lịch giảm từ thứ ba tuần trước, tìm giúp mình vì sao với."
+
+**Vietnamese:** "Đây là dữ liệu dùng app từ mùa xuân, khách có quay lại không và nên sửa gì trước?"
 
 **Vietnamese:** "Có hai chục thứ muốn tìm hiểu, nên bắt đầu từ cái nào?"
 

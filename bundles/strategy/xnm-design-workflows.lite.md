@@ -1356,7 +1356,7 @@ The number of screens explodes: draw what a state changes, not the whole screen 
 | If | Then |
 |---|---|
 | The release is still to come | S1 and S2, the events for the developers, and the day to look. Then stop |
-| Nobody measured before | Say that a change cannot be shown. Take the first weeks as the value now, or compare groups that got it at different times |
+| Nobody measured before | Say that a change cannot be shown. Take the first weeks as the value now, or compare groups that got it at different times (`without-a-split.md` of `xnm-ab-test-plan`) |
 | Two versions run side by side | S5 follows the plan of `xnm-ab-test-plan`, and nobody decides before its planned end |
 | The numbers rise and the complaints too | Show both. Look at who gained and who lost before anything is called a success |
 | Something harms people, money or data | Do not wait for the day to look. Report it first, with what can be switched off |

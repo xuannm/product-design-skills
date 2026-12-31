@@ -3,7 +3,7 @@
 Generated from the descriptions of the skills by `tools/sync_skills.py`. It lists what the library holds, not what is installed. "Not" names the neighbours that a request may belong to instead.
 
 - `xnm-ab-test-plan`: Plan an A/B or multivariate experiment on a live product and read its result. Not: `xnm-usability-test-plan`, `xnm-ux-statistics`, `xnm-ux-metrics-heart`
-- `xnm-behavior-analytics-review`: Read behavioural data about a live product and turn it into findings and research questions. Not: `xnm-ux-metrics-heart`, `xnm-ux-statistics`, `xnm-ab-test-plan`
+- `xnm-behavior-analytics-review`: Read the data of a live product and turn it into findings, causes to check and improvements worth making: activation, retention, cohorts, engagement, churn …. Not: `xnm-ux-metrics-heart`, `xnm-ux-statistics`, `xnm-ab-test-plan`
 - `xnm-card-sorting`: Plan and analyse a card sort, where users group items into categories. Not: `xnm-tree-testing`, `xnm-information-architecture`
 - `xnm-cognitive-walkthrough-goms`: Expert inspection of one task, step by step, with no users. Not: `xnm-heuristic-evaluation`, `xnm-usability-test-plan`
 - `xnm-design-benchmark-research`: Benchmark how other products solve a feature, screen or flow: real screenshots side by side with notes, strengths, weaknesses and trade-offs, where our design …. Not: `xnm-review-orchestrator`, `xnm-competitor-benchmark`, `xnm-user-interviews`, `xnm-usability-test-plan`
@@ -19,7 +19,7 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 - `xnm-tree-testing`: Plan and analyse a tree test, where users look for items in a text-only category structure. Not: `xnm-card-sorting`, `xnm-information-architecture`, `xnm-usability-test-plan`
 - `xnm-usability-test-plan`: Plan and analyse a usability test with real participants, qualitative, quantitative or both, or a first-click test. Not: `xnm-user-interviews`, `xnm-ab-test-plan`, `xnm-tree-testing`, `xnm-cognitive-walkthrough-goms`, `xnm-heuristic-evaluation`, `xnm-prototype-test-readiness`
 - `xnm-user-interviews`: Plan and guide one-to-one user interviews, and visits where people are watched and asked while they work. Not: `xnm-qualitative-analysis`, `xnm-usability-test-plan`, `xnm-survey-design`
-- `xnm-ux-metrics-heart`: Decide what to measure and build the scorecard. Not: `xnm-ux-statistics`, `xnm-behavior-analytics-review`, `xnm-ab-test-plan`
+- `xnm-ux-metrics-heart`: Decide what to measure: success of a feature or product, scorecard, north star metric, metric tree. Not: `xnm-ux-statistics`, `xnm-behavior-analytics-review`, `xnm-ab-test-plan`
 - `xnm-ux-statistics`: Do the calculations for UX data: confidence intervals, comparisons, sample sizes, reliability of a scale. Not: `xnm-ux-metrics-heart`, `xnm-ab-test-plan`, `xnm-behavior-analytics-review`, `xnm-qualitative-analysis`
 
 ---

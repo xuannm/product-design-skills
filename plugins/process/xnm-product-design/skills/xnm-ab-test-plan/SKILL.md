@@ -28,7 +28,7 @@ Written for any industry. One is named or shown (`--fintech`, `Industry: health`
 - Constraints: legal, brand, technical, audiences that must be excluded.
 
 ## Process
-1. **Is an experiment the right tool?** Enough traffic to reach the sample in a reasonable time; a metric that responds within the test; a change that can be assigned at random; a decision that depends on the result. If not, say so and propose another method.
+1. **Is an experiment the right tool?** Enough traffic to reach the sample in a reasonable time; a metric that responds within the test; a change that can be assigned at random; a decision that depends on the result. If not, say so and propose another method. Already live for everybody, or no split possible: `references/without-a-split.md`, the best comparison that is left and how to try to break it.
 2. **Hypothesis:** "Because <evidence>, changing <what> for <whom> will move <metric> by at least <amount>."
 3. **Metrics:** one primary metric that reflects user value; guardrail metrics that must not get worse (errors, refunds, cancellations, contacts to support, speed); diagnostic metrics to explain.
 4. **Design:** unit of assignment (person, account, session), split, audiences, exposure point; one change per variant unless the plan is multivariate.
@@ -44,6 +44,7 @@ Written for any industry. One is named or shown (`--fintech`, `Industry: health`
 | ABT-03 | A variant that wins on the primary metric and harms a guardrail is not a win |
 | ABT-04 | Segments found after the fact are hypotheses for a new test, not conclusions |
 | ABT-05 | No variant hides a cost, weakens a warning, makes refusal or cancellation harder, or treats people unfairly; price and consent variants need sign-off from the owners of legal and privacy |
+| ABT-09 | Without a split by chance no effect is stated from before and after alone; the comparison, what it rests on and the tests it passed stand in the same sentence or beside it |
 | ABT-06 | Novelty effects are considered: a short test on returning users can mislead |
 | ABT-07 | An inconclusive result is reported as such, with what difference the test could detect |
 | ABT-08 | Results are recorded where the team can find them, including the losers, and go back to the insight they were to test (`prediction-and-result.md` in the references of `xnm-design-decision-record`) |
