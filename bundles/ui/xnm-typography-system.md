@@ -268,6 +268,13 @@ Sources: Vietnamese: D. Truong, Vietnamese Typography, https://www.vietnamesetyp
 - **Place and room first,** then weight, then size, then colour. Lower the rest before raising the one.
 - **Test:** small and in grey, then with the words made unreadable. Can title, text, label and value still be told apart, and is the first the right one? A tool passes with small steps, a page that wants to win somebody needs large ones.
 
+## Sizes that follow the window
+- **Only what is to be seen follows.** Titles and one large number grow with the window; text to be read, labels and tables keep their size, at most one small step. So the jump between title and text is smaller on the phone (each step about 1.2 times the last, when wide about 1.33; a start).
+- **Two ends, then the way.** Set the title by eye at the narrowest and the widest real place, with the longest real words; between them it runs evenly (`clamp()`), or it steps where the arrangement changes. It runs in open pages; in tools fixed steps, so that rows and columns stand.
+- **Measure the place,** not the window, if the title stands in a column (`cqi` instead of `vw`).
+- **Zoom must still work:** the middle value holds a part in `rem`, never `vw` alone, and the largest size is at most 2.5 times the smallest. Then try 200 % and 500 % in the browser.
+- **Line height and spacing go along:** tighter as it grows. Look half-way too: a title of two lines at both ends can have four in the middle.
+
 **Numbers** that are compared or change have equal width (`tabular-nums`); one large number standing alone looks better with its own widths. Units are smaller, with a fixed space, in the form of the language. A minus is a minus, not a hyphen.
 
 ## Line breaks
@@ -278,6 +285,8 @@ Sources: Vietnamese: D. Truong, Vietnamese Typography, https://www.vietnamesetyp
 - Hyphens only in running text, in narrow columns, with the language set; never in titles, names or buttons.
 
 **Too long?** Wrap, then shorten the words, then give room, then cut with the whole text in reach. Letters are not shrunk below the smallest role.
+
+Sources for sizes that follow the window: Barvian, Smashing Magazine 2023, https://smashingmagazine.com/2023/11/addressing-accessibility-concerns-fluid-type (2.5 times, worked out for WCAG 1.4.4, not part of it); Utopia, https://utopia.fyi/blog/designing-with-fluid-type-scales/ (1.2 and 1.333 as an example).
 
 ---
 

@@ -395,7 +395,7 @@ First the evidence: pictures of the finished thing, whole, at the right size. Bl
 | 1 | **First things first:** small and in grey, line 2 of part 2 is still what one sees | first view | the frame |
 | 2 | **Readable:** contrast holds on every ground and in every state shown | `xnm-browser-check` | both colour values from the file; on photographs "about" |
 | 3 | **Whole:** nothing cut, covered or off the edge, also with the longest real text | `xnm-browser-check` | a copy with longer text, narrower; then removed |
-| 4 | **Each window it is for** is arranged for itself | about 390 and 1440 wide | a frame for each |
+| 4 | **Each window it is for** is arranged for itself | about 390 and 1440 wide; once between, if the arrangement changes on the way | a frame for each |
 | 5 | **One family:** sizes, distances, colours, corners come from the look; the three places the eye meets first, enlarged, sit right (if not: `finish.md` of `xnm-visual-hierarchy-design`; letters: `optical-setting.md` of `xnm-typography-system`) | page and variables | values against variables |
 | 6 | **Nothing by habit:** no picture, movement, box or effect without a job; parts with different jobs differ in form | seen running | movement: not checked |
 

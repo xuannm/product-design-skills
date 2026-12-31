@@ -58,7 +58,7 @@ One place on a page may break the rule that all else keeps: leave the edge, grow
 - Space, then alignment, then a line, then a ground, then a box.
 - Few edges, held through the page. What leaves them does so clearly.
 
-**The small window** is made for itself: the main thing and its action in the first view, no squeezed header, the ways to go on near the thumb. What stood beside may go below, behind a tap, or away; say which.
+**The small window** is made for itself: the main thing and its action in the first view, no squeezed header, the ways to go on near the thumb. What stood beside may go below or behind a tap; say which. More than two windows, a page that has to be beautiful in each, widths between, or an amount and a situation that change: `adapting.md`.
 
 **Real content.** The longest name, a title of three lines, a large and a negative amount, no picture, nothing yet, an error, text a third longer. Say which were tried, and that invented content is invented.
 

@@ -30,7 +30,7 @@ Use without asking what the project says about its technology and design system 
 - The layout, type and colour systems in force, if they exist.
 
 ## Process
-One element or one complaint: name the cause, change that, say what stays; `references/composition.md` has the table "It feels wrong". For a whole screen or page, or one that looks like every other, read all of it first. Heavy, dirty or noisy, cards and shadows everywhere, or the material still open: `references/surfaces.md`. A record, long form or workplace: `references/dense-screens.md`. An agreed art direction is kept; without one and with a new product, `xnm-art-direction` comes before.
+One element or one complaint: name the cause, change that, say what stays; `references/composition.md` has the table "It feels wrong". For a whole screen or page, or one that looks like every other, read all of it first. Heavy, dirty or noisy, cards and shadows everywhere, or the material still open: `references/surfaces.md`. A record, long form or workplace: `references/dense-screens.md`. Several windows, widths between them, or another amount or situation: `references/adapting.md`. An agreed art direction is kept; without one and with a new product, `xnm-art-direction` comes before.
 
 1. **Write the screen's job** in one sentence, and the one thing a user should see first.
 2. **Rank the content** in three levels, no more: primary (one thing, or one group), secondary (what supports it), tertiary (everything that must be present but need not be noticed). Rank the actions too: one primary action, a few secondary, the rest in menus.
@@ -69,7 +69,7 @@ One element or one complaint: name the cause, change that, say what stays; `refe
 | VHI-07 | Labels are quieter than the values they describe |
 | VHI-08 | The hierarchy holds with real, long, missing and numerous content |
 | VHI-09 | The arrangement follows from content and task, and one sentence says why it is this one and not the usual one |
-| VHI-10 | The small window has a composition of its own with the same first thing |
+| VHI-10 | Each window has a composition of its own with the same first thing; none is only the stretched, squeezed or stacked rest of another, also between the drawn widths |
 | VHI-12 | Balance is judged by eye: a heavy side has its counterweight, and an empty half has a reason |
 | VHI-13 | Distances come in few steps with clear jumps; a heading is nearer to its own text than to the text before |
 | VHI-14 | On a long page or a run of screens the form changes where the job changes; at most one accent breaks the rule, and it says what the page is about |
