@@ -1,6 +1,6 @@
 ---
 name: xnm-review-orchestrator
-description: "Route and run a design review: choose the review skills that fit, run them, merge the findings into one report with causes and improvements; judge the solution itself; choose between several designs of one thing. Use when asked to review a design and no single review skill is named, which option to take and what it gives up, why a design does not work, whether it serves the business goal, which steps are needless, or what a simpler way would be. Not for work outside review (xnm), research conclusions (xnm-research-review) or for sending approved findings to the team (xnm-review-publisher)."
+description: "Review a design, or choose between several designs of one thing: picks the review skills that fit, runs them, merges the findings into one report with causes and improvements; judges the solution itself. Use when asked to review a design and no single review skill is named, which option to take and what it gives up, why a design does not work, whether it serves the business goal, which steps are needless, or what a simpler way would be. Not for work outside review (xnm), research conclusions (xnm-research-review) or for sending approved findings to the team (xnm-review-publisher)."
 user-invocable: false
 ---
 

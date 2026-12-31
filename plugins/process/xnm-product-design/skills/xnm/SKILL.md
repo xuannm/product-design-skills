@@ -49,6 +49,7 @@ One skill is the normal case, loaded straight from here. A second joins only whe
 |---|---|
 | What is wrong with a design, no aspect named | `xnm-review-orchestrator` |
 | Which of several designs to take, more than one quick point | `xnm-review-orchestrator` |
+| A reviewed screen repaired: its Figma file; a picture or page | `xnm-figma-production`; `xnm-figma-to-prototype` |
 | One aspect of a design | `xnm-accessibility-review`, `xnm-visual-design-review`, `xnm-writing-review`, `xnm-conversion-review` |
 | A website or admin panel checked item by item | `xnm-web-audit` |
 | Forgotten cases or states | `xnm-abnormal-case-finder` |
