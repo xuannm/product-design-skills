@@ -67,7 +67,7 @@ A text is a string, or one for each language. Other kinds of `blocks`:
 
 Rows: `bars` `{"label", "value"}`, with `mark` for the one that matters; `stack` and `heat` `{"label", "values"}` with `series`; `line` `{"label", "value"}` or `values`; `change` `{"label", "before", "after"}`; `outcomes` `{"label", "results": ["done", "helped", "failed"]}`; `priority` `{"label", "effect", "effort"}` with low, middle, high. `marks` are places on a picture as shares: `{"x": 0.1, "y": 0.2, "w": 0.3, "h": 0.1}`.
 
-`brand.json` beside it: `name`, `logo` and `logo_on_band` (for dark ground), `colours` (`accent`, `ink`, `paper`), `font`, `copyright`. No logo: a **mark from the initials of the author**. It stands for the paper; no company logo is ever invented or taken from the web.
+`brand.json` beside it: `name`, `logo` and `logo_on_band` (for dark ground), `colours` (`accent`, `ink`, `paper`), `font`, `font_head` (titles), `copyright`. No logo: a **mark from the initials of the author**. It stands for the paper; no company logo is ever invented or taken from the web.
 
 ## What the check says
 | Code | |

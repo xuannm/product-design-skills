@@ -32,6 +32,7 @@ The top bar holds the logo (the team's, or a mark from the initials of the autho
 - **Several fingers:** `fingers: 3` in `STUDY`. The page Check then has a pad that shows how many the display really takes.
 - A prototype that is there already moves into this file; an own console beside it is not kept.
 - **Sound and vibration,** only when the design asks for them: `cues`, by `sound-haptic.md`.
+- **A trial run or a wrong press in the results:** the researcher leaves out the row. It turns grey, no longer counts, can be taken back, and stands in the file with "Counted: no". A session is not deleted one by one, so that nobody has to ask later where a person went; "Clear all" empties the device before a study. Say in the report how many were left out and why.
 - `success` is the name of a screen or a function. `rec('error', 'what')` counts an error.
 - Addresses: `?task=T1` starts a task, `?demo` the demo, `?plain` shows only the screen.
 
