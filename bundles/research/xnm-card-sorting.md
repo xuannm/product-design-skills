@@ -41,7 +41,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 5. **Analyse.** Which cards are grouped together most often (similarity matrix, dendrogram), which cards split opinion, the names participants gave and how often, cards that many could not place.
    - **Look at each participant group first,** then at the total: a card that one group puts here and the other there is no 60 % agreement. Groups that also differed in method or recruiting: the cause stays open.
    - **Agreement** is the share who put two cards together, averaged over the pairs of a group. Names that mean the same are merged openly, with the original counts.
-   - **How firm:** draw the participants again many times by script and report which cards keep their company; those that move are open, whatever the average.
+   - **How firm:** draw the participants again many times by script and report which cards keep their company; those that move are open, whatever the average. This skill brings no script: write the calculation and show it, or say "firmness not checked".
    - Everybody made the same number of groups, or nobody left a card out: ask whether the tool or the instruction forced it.
 6. **Conclude** with candidate groupings and labels, the items that need a second home or cross-links, and what to verify with `xnm-tree-testing`.
 

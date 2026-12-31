@@ -52,7 +52,7 @@ People put cards into groups and name the groups. A menu built like the company 
 ### Usability test · `xnm-usability-test-plan`
 **Can people use it, and what stops them?**
 
-"Prove that it is good" is turned into questions that can also end badly for the design. Then one of two ways is chosen: a few people who think aloud, to find faults, or many people in silence, to measure. Mixed in one task they spoil each other, because talking changes time and success.
+"Prove that it is good" is turned into questions that can also end badly for the design. Then one of two ways is chosen: a few people who think aloud, to find faults, or many people in silence, to measure. Mixed in one task they spoil each other, because talking changes time and success. To compare two designs, the size of the gap that decides is settled before anybody is invited.
 
 - **Not for:** what people need before there is a design.
 - **Example:** Five people book a table. Four look for the number of guests in the wrong place: a fault found, but no percentage.
@@ -76,7 +76,7 @@ Only the words of the menu are shown, no layout and no search. So a failure belo
 ### A/B test · `xnm-ab-test-plan`
 **Which version does better, by how much?**
 
-Chance decides who sees what, so that nothing else can explain the difference. Measure, size and end are fixed beforehand: whoever looks every day and stops at a good moment finds effects that are not there. Some figures must not get worse.
+Chance decides who sees what, so that nothing else can explain the difference. Measure, size and end are fixed beforehand: whoever looks every day and stops at a good moment finds effects that are not there. Some figures must not get worse, and "nothing significant" does not show that they did not.
 
 - **Not for:** products with little traffic, and the question why.
 - **Example:** A shorter sign-up brings more accounts and also more refunds: not a win.
@@ -112,7 +112,7 @@ Every source is read to the end before grouping, since people correct themselves
 ### Calculating · `xnm-ux-statistics`
 **How sure can this number make us?**
 
-Each estimate comes with its range. With few people the range is wide, and seeing it stops a small sample from being read as a fact. The sums are done by a script, so the same data gives the same figures.
+Each estimate comes with its range. With few people the range is wide, and seeing it stops a small sample from being read as a fact. The sums are done by a script, so the same data gives the same figures. Then comes what the figure means: whether the difference is large enough to matter, and whether "no difference found" shows anything.
 
 - **Not for:** choosing what to measure.
 - **Example:** 8 of 10 finished the task. That fits roughly anything from 48% to 95% of all users.
@@ -170,7 +170,7 @@ The answer stands first. A finding is chosen because it bears on the decision, a
 ### Research memory · `xnm-research-repository`
 **What do we already know?**
 
-It reads your own Excel, CSV or JSON files as they are and links evidence to insights, decisions and requirements. So a new result shows what rests on it. Nothing is written without your yes, and old entries stay with a note.
+It reads your own Excel, CSV or JSON files as they are and links evidence to insights, decisions and requirements. So a new result shows what rests on it. Nothing is written without your yes, and old entries stay with a note, except where somebody withdraws. An old finding is not dropped by its age but by what has changed since.
 
 - **Not for:** raw notes.
 - **Example:** A new test contradicts an insight of last year: two requirements rest on it and need another look.

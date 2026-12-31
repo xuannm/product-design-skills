@@ -81,6 +81,8 @@ A test cannot prove that a design is good; it can answer questions about it. A g
 ```
 Read `references/tasks-and-moderating.md` before writing the tasks and the script: it holds the rules for scenarios that do not lead, the think-aloud instructions, the neutral prompts, and the pilot checklist. Add a note-taking form (Excel) if the user needs one. People with a screen reader, enlarged text, an interpreter or a helper, or who read with difficulty: `including-people.md` in the references of `xnm-discovery-plan`, also for thinking aloud and for times, which are not pooled with those of others.
 
+Two or more designs are compared: `references/comparing-designs.md` before tasks and people are fixed: same or different people, order, what else must be alike.
+
 Load (NASA-TLX), overview, noticing, or getting back after an interruption is to be measured: `references/measuring-load.md`.
 
 ## Step 4: Pilot
@@ -107,7 +109,16 @@ If the designer moderated, or the versions got unequal help, or people were unus
 1. List every observation per participant and task; merge observations that are the same problem.
 2. For each problem: where it happens, what participants did and said, how many participants met it ("4 of 6 participants"; attempts are counted apart), and the likely cause.
 3. Rate severity from three questions: how many met it, how badly it hurt (failed the task, lost time, mild irritation), and whether people recover once they have seen it. Use Critical / Major / Minor, and write the count beside the level, not into it: what stops or harms one participant can be Critical.
-4. Report problems in order of severity, with a recommendation each, and what worked well. No percentages and no averages.
+4. **Fault, need or taste?** They lead to different work.
+
+   | Heard or seen | Is | Then |
+   |---|---|---|
+   | tried to do it and could not, went wrong, needed help | a usability problem | in the list, with severity |
+   | could do it, and says that something else is what they need | a need, or a wish | ask for the last real case; out of the list, on to `xnm-user-interviews` or the requirements |
+   | could do it, and would like it otherwise | taste | noted apart; no severity, no change on one voice |
+   | says it was easy, and failed | the failure counts | the ease is a finding about what they noticed |
+5. **Two people make the list** where it carries a decision: each alone from the same recordings, then joined. Across studies in which evaluators watched the same sessions, any two shared a median of 59% of the problems (27% over all studies). One list by one person is one reading.
+6. Report problems in order of severity, with a recommendation each, and what worked well. No percentages and no averages.
 
 ## Quantitative
 1. Compute each measure per task with `xnm-ux-statistics` and its script: success rate and its confidence interval, time as a geometric mean or median with its interval, ratings as a mean with its interval.
@@ -139,7 +150,79 @@ If the designer moderated, or the versions got unequal help, or people were unus
 ## Next step (fix and retest, measure with a larger sample, or decide)
 ```
 
-**Sources:** how often, how badly and whether it stays once known: Jakob Nielsen, "Severity Ratings for Usability Problems", Nielsen Norman Group (1994). Writing the count beside the level is our own rule.
+**Sources:** how often, how badly and whether it stays once known: Jakob Nielsen, "Severity Ratings for Usability Problems", Nielsen Norman Group (1994). How far two evaluators agree: Jeff Sauro, "How Large Is the Evaluator Effect in Usability Testing?", MeasuringU (2018), 33 studies. Writing the count beside the level, and the table of fault, need and taste, are our own.
+
+---
+
+## File: `references/comparing-designs.md`
+
+# Comparing two or more designs fairly
+
+Read with `xnm-usability-test-plan` when a test is to say which design does better, before tasks and people are fixed. Live, with chance assigning real users: `xnm-ab-test-plan`. Ideas on paper: `concept-test.md` in the references of `xnm-discovery-plan`. Which design to take when nobody can be tested: `xnm-review-orchestrator`.
+
+The aim: when the result differs, the **design** is the only thing left that can explain it.
+
+## 1. From the word to the measure
+| Step | Example (invented) |
+|---|---|
+| Claim | "B is easier" |
+| Meant here | a first-time customer changes a booking without help |
+| Seen by | done or not by the written rule; wrong turns; time of those who finish; one question on ease |
+| **Main measure, one** | done without help |
+| Difference that would decide | at least 15 points more; below that A stays, since rebuilding costs |
+| Would speak against it | done more often, and more wrong bookings |
+
+A measure that does not touch the word ("time on page" for easy) is thrown out now. Two measures of different kind for a word that matters.
+
+## 2. The same people on both, or different ones?
+| | Same people on all (within) | Different people for each (between) |
+|---|---|---|
+| Take it when | people are few, and one design teaches little about the other | seeing one spoils the other: learning, first impression, a surprise, a habit; or the session gets too long |
+| Gains | far fewer people: each is compared with themselves | no traces of the other design |
+| Price | order, learning, tiredness; ratings drift apart, since side by side the weaker looks worse than alone | many more people; groups may differ by chance |
+| Ratings say | which of the two is preferred | how each is judged by itself |
+
+The kind that fits a claim about **first use** is different people, or only each person's first design.
+
+## 3. Order
+- **Two designs:** half begin with A, half with B, by lot. Everybody A first shows nothing: practice and design cannot be told apart.
+- **Three or more:** a balanced Latin square, in which each stands equally often in each place and follows each other one equally often (one square for an even number of designs, two for an odd one). The number of people is a multiple of its rows.
+- **Tasks too:** two sets of equal difficulty, swapped between the designs; otherwise the second time is remembered.
+- **Changing the order spreads the effect of the order; it does not remove it.** If A helps for B more than B for A, the comparison stays skewed. **Look:** is the gap the same in both orders? Compare also only what each person saw first. They do not fit: report the first ones, as a comparison of different people with a smaller number.
+
+## 4. What else must be alike
+| Differs without being meant | Remedy |
+|---|---|
+| finish, speed, real content, faults: one is a prototype, one the product | same state for both, or the claim is about this state |
+| practice: people know A from daily use | newcomers; or practice with B before; or say that it measures the change-over. Old users mostly do worse with anything new at first |
+| help and tone of the moderator | script; count each help; at best somebody who made neither |
+| tasks taken from the strengths of one design | tasks from what people come to do, written before looking at B |
+| time of day, device, place, moderator tied to one design | spread both evenly over all |
+| who drops out | count everybody who began, for each design |
+| several changes in B | the result holds for the bundle. Which part did it is open |
+
+**By lot** means a list drawn beforehand, not "every second one" and not "whoever fits". With small groups draw separately for each kind that matters (newcomers, practised), so that both get as many.
+
+## 5. How many people, how many tasks
+People: from the difference in part 1, with `size-compare-rates` or `size-compare-means` of `xnm-ux-statistics`. Both reckon with different people for each design. The same people on both: for means `--paired` with the spread of the **differences**; for done or not done it depends on how many change sides (McNemar), so show that calculation. **This number shows that there is a difference, not that it exceeds the one that decides:** if B is truly 15 points better, the whole interval lies above 15 in only about 1 study of 40. Either plan with the gap you expect minus the gap that decides, or agree beforehand that "above zero, and the best estimate at least 15" is enough. Too many for the means at hand: change the claim, not the reckoning. A round to find faults in both is honest and often more useful.
+
+**Tasks are a sample as well.** Three tasks on which B wins show it for these three. For "B is better" take several that differ, show the result of each, and treat a result carried by one task as one about that task.
+
+## 6. Write down before the first person
+Main measure and the difference that decides · design, order, how drawn · who counts, what is left out · what is done with failures and missing times · which groups are looked at · **what happens if no difference is shown**: keep A, the cheaper one, or test on. Pilot with both orders.
+
+## 7. What may be said
+| Seen | Say |
+|---|---|
+| the interval lies beyond the difference that decides | "B: more finish, 18 to 40 points, for first-time customers on phones in these four tasks" |
+| above zero, but may be smaller than what decides | "B does better; whether by enough is open" |
+| zero inside | "no difference shown; up to … points either way are possible". "Equal" needs its own proof: part 2 of `judging-results.md` in the references of `xnm-ux-statistics` |
+| success and preference part | both, side by side. What people like is a finding of its own and decides nothing about use |
+| order or drop-outs differ | that first, then the figure |
+
+Six people for each design: "in A 4 of 6 overlooked the date, in B 1 of 6", and why. No winner by numbers.
+
+**Sources:** same or different people, sample, ratings side by side: Jeff Sauro, "Comparing Between and Within Subjects Studies", MeasuringU (2015). Balanced Latin squares and one design helping the other: I. Scott MacKenzie, "Within-subjects vs. Between-subjects Designs: Which to Use?", York University (2013). Tasks or examples as a sample: Judd, Westfall and Kenny, Journal of Personality and Social Psychology (2012), read in its abstract. The two squares for an odd number are textbook knowledge. The table of what must be alike, the order of steps and the wording are our own.
 
 ---
 
@@ -167,7 +250,7 @@ It does not fit when the way in lies behind something a picture does not show: a
    |---|---|
    | "Where would you click to see your orders?" (the menu says Orders) | "The shoes you bought last week do not fit. You want your money back. Where do you click first?" |
 4. **The right areas, before anybody clicks.** Mark every place that really leads there, also the second-best way and search, and write down why. Moving an area after seeing the clicks makes the result worthless. A click just beside a target is counted by a rule set now.
-5. **People** from the real group. With a handful, moderated, you learn why; for a share that means something, about 30 or more for each version is a common start, and `xnm-ux-statistics` gives the number for the margin needed. Newcomers and those who know the product are looked at apart.
+5. **People** from the real group. With a handful, moderated, you learn why; for a share that means something, about 30 or more is a common start for one picture; between two versions 30 each show only gaps of about 33 points (50% against 83%, at 80% power), and `xnm-ux-statistics` gives the number for the margin needed. Newcomers and those who know the product are looked at apart.
 6. **Order** of tasks changed from person to person. One picture seen many times teaches itself.
 7. **Pilot** with two or three people: is the task understood, does the picture load at full size, are the areas right?
 
@@ -223,7 +306,7 @@ For a test of demanding work: several things to watch, interruptions, decisions 
 - **Measure load and performance together.** They can part: good results with high effort leave no reserve; a dull watch can be rated as hard.
 - **Practised people,** and practice with the new design before measuring; otherwise the test shows that it is new.
 - **The worst hour,** built with people of the trade: how many cases, which calls, which rare event. A quiet screen proves nothing.
-- **Same tasks and order for both designs,** or the order changed from person to person.
+- **Tasks of equal difficulty for both designs,** and which design comes first is drawn by lot: `comparing-designs.md`, part 3.
 - **Thinking aloud** is itself a second task: not while load, time or noticing is measured.
 - **Freezing, questions and ratings disturb** too: not all in one run, and task time and success come from a run without questions inside the task. Put the most important measure first.
 - **With people really at work:** never interrupt or freeze real cases that can do harm. Simulation, or watching and asking afterwards.

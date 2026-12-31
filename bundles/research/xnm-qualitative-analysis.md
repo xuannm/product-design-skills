@@ -112,6 +112,7 @@ Take one, at most two. The question decides, then what the data allows.
 | **Reflexive thematic analysis** | An open question, rich talk, the reading of the analyst is part of the result | Themes as statements about meaning |
 | **Code book analysis with several coders** | Categories must be applied the same way by different people, or counted over time | Stable codes, a measure of agreement |
 | **Framework analysis** | Set questions, named segments, a decision with a date | A matrix: people or segments as rows, themes as columns, a summary with source in each cell |
+| **Grounded theory** | Nobody can explain yet how it comes about, and people can still be chosen by what the analysis lacks | A model of what leads to what, from constant comparison. Without sampling and analysis going back and forth it is open coding, and is called that |
 | **Content count** | Many tickets or open answers, "how often" | Counts of clear categories, with the base |
 
 | Kind of code | Is | For example |
@@ -143,6 +144,8 @@ Take one, at most two. The question decides, then what the data allows.
 How to do it, step by step, and what to do with differences: `two-readers.md`.
 
 An assistant that codes twice in one conversation is one coder. Two of its runs are no independent coders, and no kappa is reported for them as if they were.
+
+**Shares from codes an assistant gave** (hundreds of tickets, open answers): before they are used, a person codes a random sample without seeing the assistant's codes, about 100 items, more for rare codes. Report for each code how many were missed and how many wrongly given; a code that fails is repaired and tried on new items, or its share is left out.
 
 **Standpoint of the analyst** (where the reading matters): in two sentences, what the team hopes to hear, what the analyst built or believes, and where that may have coloured the grouping. An assistant names what the request already took for granted.
 

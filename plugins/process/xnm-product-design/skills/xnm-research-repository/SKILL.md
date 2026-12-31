@@ -30,7 +30,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
    |---|---|
    | "What do we already know about…?" | Search by words and by meaning, also in the other languages of the files. Answer first, then the entries with IDs, date, version, how sure. Say what nobody has looked at |
    | "Add this" / "compare with what we have" | Sort each new finding: new · confirms · contradicts · changes (what happened in between?) · holds only for some · the same evidence again · not clear. The script finds equal IDs and words, you find equal meaning |
-   | "What is outdated?" | By the project's own rule: versions in use, an age it has set. No rule: show version and date, and say what would have to be known. Old is not wrong |
+   | "What is outdated?" | By the project's own rule: versions in use, an age it has set. No rule, or an old result is to carry a new decision: `references/still-valid.md`, by what the finding rests on. Old is not wrong |
    | "Which decisions, requirements or parts of this design have evidence?" | `support`, then look whether the named evidence really says it: `references/evidence-for-design.md`. A link is not a reason, an assumption not a fault |
    | "Did it turn out as we thought?", numbers after a release | `prediction-and-result.md` in the references of `xnm-design-decision-record`; enter the result as evidence |
    | "Where do we stand with our needs and ideas?" | `tree`, read with `opportunity-tree.md` in the references of `xnm-discovery-plan` |
@@ -43,7 +43,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 | Code | Rule |
 |---|---|
 | REPO-01 | Nothing in a project file is changed, added or deleted without a yes to this very change |
-| REPO-02 | History stays: an entry is not overwritten but marked as replaced, with the ID of the new one and the reason |
+| REPO-02 | History stays: an entry is not overwritten but marked as replaced, with the ID of the new one and the reason. **Exception:** somebody withdraws, or the day promised for deletion has come. Then, after a yes, the words and traces of this person go from the register, its history, former files and exports, as far as the consent form promised; the ID stays, marked "withdrawn", and insights that used it are counted again. The script does not do this in former files: name them |
 | REPO-03 | IDs, columns, sheet names, formulas and rows that are not concerned stay as they are |
 | REPO-04 | Two projects are never mixed, not as examples either |
 | REPO-05 | A finding becomes a requirement only as a proposal. Approval is given by a person and is entered with the name |

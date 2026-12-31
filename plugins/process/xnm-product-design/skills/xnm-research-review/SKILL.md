@@ -26,7 +26,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 - The decision that waits for it, what it costs to be wrong, and whether it can be taken back.
 
 ## Process
-1. **Decision first.** What will be done with this? A small change that can be undone needs less than a price, a removal, or something that can hurt somebody. If the decision is not stated, judge for the one the material suggests and name it.
+1. **Decision first.** What will be done with this? A small change that can be undone needs less than a price, a removal, or something that can hurt somebody; the least for each: `enough-evidence.md` in the references of `xnm-discovery-plan`. If the decision is not stated, judge for the one the material suggests and name it.
 2. **Take each statement apart:** who, does or thinks what, how often, why, therefore what. Each part needs its own evidence; often the first two hold and the last three do not.
 3. **Go back to the evidence yourself.** Recount participants (not mentions, sessions or events), recalculate figures, find each quotation word for word with its question. For files, `evidence_check.py` of `xnm-qualitative-analysis` compares quotations. Do not trust the summary, the headline or the number of sources.
 4. **Look for what speaks against it,** and for what is not mentioned: people left out, answers taken back, the other explanation, the group nobody asked.

@@ -12,6 +12,7 @@ Read with `xnm-discovery-plan`. Go through the four steps; most cases are decide
 | Why people changed to a product, or left it | one real change, told from the first thought on | switch interview: `switch-interview.md` in the references of `xnm-persona-jtbd` | a list of reasons to tick |
 | Which of many things matter most to people | a forced choice from many | MaxDiff: `maxdiff.md` in the references of `xnm-survey-design` | rating each one: all are important |
 | Which needs are important and badly served | importance and satisfaction from many | `opportunity-score.md` in the references of `xnm-persona-jtbd`, after interviews | the loudest wishes |
+| How a group speaks about it: words, norms, where they disagree | group talk, 5 to 8 people who are alike, several groups | | single interviews for what one says only among others. A group shows neither what each person does nor how many think so, and is wrong for shameful topics or where a boss sits in |
 | How it develops over days or weeks | entries close to the moment | `xnm-diary-study` | one interview: memory tidies up |
 | How many think, know, own, prefer | an answer from many, chosen with care | `xnm-survey-design` | ten interviews |
 | Can they use it, where does it go wrong | people doing tasks | `xnm-usability-test-plan`, qualitative | their opinion, expert opinion |
@@ -27,7 +28,7 @@ Read with `xnm-discovery-plan`. Go through the four steps; most cases are decide
 | Can a newcomer work it out step by step; how long for an expert | `xnm-cognitive-walkthrough-goms`. GOMS only for practised, error-free routine | no users needed | proof about real people |
 | How others solve it | `xnm-design-benchmark-research` | | whether it works for your users |
 
-Terms that help: **exploring** (what is the problem) or **evaluating** (is this right); **said** or **done**; **few and deep** or **many and countable**. If a question needs both, split it: two questions, two methods, in an order in which the first makes the second smaller.
+Terms that help: **exploring** (what is the problem) or **evaluating** (is this right); **said** or **done**; **few and deep** or **many and countable**. If a question needs both, split it: two questions, two methods, in an order in which the first makes the second smaller: `combining-studies.md`.
 
 ## 2. What is there already?
 Logs, tickets, search words, sales calls, an old study, a colleague at the counter. An hour with them often answers the "where" and "how many" and leaves one "why". Check date, version and who is missing. Say which part of the question is then settled.
@@ -37,12 +38,12 @@ Logs, tickets, search words, sales calls, an old study, a colleague at the count
 |---|---|
 | Two or three days | Five or six short sessions with the right people, or existing data. Not a survey that nobody has piloted |
 | Few people exist or can be reached (specialists, a rare condition) | Longer sessions, several contacts with the same people, people who work with them as second-hand source, marked so |
-| No access to users | Say what cannot be learned. Support staff, logs, an expert walkthrough: hypotheses, not findings. Never invented users |
+| No access to users | Say what cannot be learned. Support staff, logs, an expert walkthrough: hypotheses, not findings. Never invented users: in comparisons by Nielsen Norman Group answers made by AI were too favourable, shallow and too much alike, and showed differences between groups that people did not have |
 | Only a sketch | Test understanding and order, not speed or taste |
 | A realistic prototype | Tasks from start to end |
 | Live product | Real behaviour first, then sessions on the step where it breaks |
 | A mistake can hurt, exclude or cost much | More direct evidence, more varied people, a second method that does not share the weakness of the first |
-| Easy to undo, cheap to build | Try it with a few, watch, take it back if wrong. A study may cost more than the mistake |
+| Easy to undo, cheap to build | Try it with a few, watch, take it back if wrong. A study may cost more than the mistake: `enough-evidence.md` |
 | Sensitive topic | One to one, their choice of place and channel, no group; support ready |
 
 ## 4. How to hold it

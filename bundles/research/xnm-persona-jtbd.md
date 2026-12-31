@@ -106,8 +106,8 @@ Rank by how often the situation occurs, how much it matters, and how poorly it i
 
 | # | Job story | Frequency | Importance | Poorly served | Evidence |
 |---|---|---|---|---|---|
-| 1 | When a teammate is suddenly unavailable, I want to see what they were due to finish this week, so that I can reassign before others are blocked | 3 | 5 | 5 | 7 of 8 participants |
-| 2 | When I plan the week, I want to see each person's load at a glance, so that nobody starts the week overbooked | 5 | 4 | 4 | 5 of 8; tickets |
+| 1 | When I plan the week, I want to see each person's load at a glance, so that nobody starts the week overbooked | 5 | 4 | 4 | 5 of 8; tickets |
+| 2 | When a teammate is suddenly unavailable, I want to see what they were due to finish this week, so that I can reassign before others are blocked | 3 | 5 | 5 | 7 of 8 participants |
 | 3 | When I change the plan, I want the people affected to be told, so that I do not have to message each one | 4 | 4 | 3 | 4 of 8 |
 | 4 | When Friday comes, I want to show what was done against the plan, so that my manager sees progress without a meeting | 2 | 3 | 2 | 2 of 8 (A: may be stronger for new leads) |
 

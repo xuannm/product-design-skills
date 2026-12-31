@@ -199,7 +199,7 @@ Only totals or a screenshot of a chart: read what is there, name the look that i
 
 - **Down a column, not along the last line.** Newer against older groups at the same age shows whether the product got better. Along a line one sees the people age.
 - **Young groups are open, not lost.** A cell counts only when all its people have had the time.
-- **Level or only slow?** It has levelled off when the loss from one period to the next stays within chance for several periods in more than one group. Then two figures: at which height, and from when.
+- **Level or only slow?** It has levelled off when the loss from one period to the next, taken at the bad end of its interval, stays below a border set beforehand, for several periods and in more than one group. "Within chance" is not enough: with 100 people in a group a fall from 40% to 35% is within chance as well. Small groups: "cannot be told yet". Then two figures: at which height, and from when.
 - **An average over groups moves when the mix moves.** Compare within a source, plan or device before calling it better.
 - **Who is not in it:** people from before the file begins, those who refused tracking, those who left before the first event.
 
@@ -365,12 +365,12 @@ Split by what **existed before the change**: platform, version, source, new or k
 ## 5. What happened at that time?
 Line up releases, flags, prices, campaigns, faults, competitors, holidays, law. Then test each candidate against the facts, in a table:
 
-| Candidate | Began on the day? | Hits only those who fell? | Explains the size? | Would also have moved | Did it? |
+| Candidate | Began on the day, or after the delay this cause would need? | Hits only those who fell? | Explains the size? | Would also have moved | Did it? |
 |---|---|---|---|---|---|
 | New address form, 4 May | yes, 14:00 | yes, phones | yes: 71% to 58% at that step | errors on the postcode | up four times |
 | End of the campaign, 1 May | no, 3 days earlier | no, all sources | a fifth at most | visitors | down 6% |
 
-A candidate that fails one of the first three is out or carries only a part. **Look for the one thing that would speak against the favourite.** Two causes at once are common: say what each explains and what remains unexplained.
+The delay is stated before looking, with its reason: a new price reaches cancellations only at the next renewal. A candidate that fails one of the first three is out or carries only a part. **Look for the one thing that would speak against the favourite.** Two causes at once are common: say what each explains and what remains unexplained.
 
 ## 6. How sure
 | Word | Needs |

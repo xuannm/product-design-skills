@@ -1,6 +1,6 @@
 # xnm-discovery-plan
 
-> Work out what has to be learned before deciding, and how: problem, assumptions, research questions, method, whom to ask and what such a sample can say; studies of a market, concept or brand; the opportunity solution tree; the Word and Excel files a study needs (plan, guide, invitations, consent draft, study book). Use at the start of a project, for which research to do next, how to choose people or include disabled, older or low-literacy ones, whether a concept is any good, a pre-mortem of a plan, or to check a research plan for bias. Not for one study's guide, form or tasks (xnm-user-interviews, xnm-survey-design, xnm-usability-test-plan), judging finished conclusions (xnm-research-review), the direction (xnm-ux-strategy), the whole project (xnm-design-thinking-plan) or choosing a skill (xnm).
+> Work out what has to be learned before deciding, and how: problem, assumptions, research questions, method, whom to ask and what such a sample can say; studies of a market, concept or brand; the opportunity solution tree; the Word and Excel files a study needs (plan, guide, invitations, consent draft, study book). Use at the start of a project, for which research comes first and who may do it, how much evidence a decision needs, how to choose people or include disabled, older or low-literacy ones, whether a concept is any good, a pre-mortem, or to check a research plan for bias. Not for one study's guide, form or tasks (xnm-user-interviews, xnm-survey-design, xnm-usability-test-plan), judging finished conclusions (xnm-research-review), the direction (xnm-ux-strategy), the whole project (xnm-design-thinking-plan) or choosing a skill (xnm).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -39,6 +39,9 @@ What triggered the work, or the decision it serves, is missing: ask what is open
 | "Prepare the study", "make the files", invitations, a consent form | `references/study-kit.md` and `scripts/study_kit.py`: one description, a folder of files with shared IDs |
 | "Is this concept any good?", "how do we test the idea?" | `references/concept-test.md`: a reading, a test, or both, never mixed up |
 | "What should we research next?" with needs, ideas or a backlog on the table; an opportunity solution tree | `references/opportunity-tree.md`: one thing to find out first, and why |
+| "How sure do we have to be?", "can we stop researching?", hardly any time, people or money, a decision already made | `references/enough-evidence.md`: the least evidence by what being wrong would do |
+| Several teams or questions want research, a research roadmap, regular talks with users, colleagues doing research | `references/research-programme.md` |
+| Two or more studies that build on each other | `references/combining-studies.md` |
 | "What could make this fail?", a pre-mortem of a feature, release or plan | `references/pre-mortem.md` |
 | A market, customer groups, how a brand is seen, changes over time | `references/market-studies.md` |
 | "Whom do we ask?", "how many?", "is this representative?" | `references/choosing-people.md` |
@@ -59,7 +62,7 @@ What triggered the work, or the decision it serves, is missing: ask what is open
    | Criterion | Go on with the change flow if people looked for it before they cancelled, in most of the cases we see |
    A question is repaired when it holds its answer, names a solution, asks for everything at once, or cannot be answered by the method chosen.
 5. **Method.** The question decides: does it ask what people do, can do, say, or how many, or what caused something? Then access, time, risk and what exists: `references/method-choice.md`. Recommend one way, say in a line why, what it cannot show, whom to recruit, and the runner-up with what would make it better. Then one line for each likely result: if we see this, we do that. Two results that lead to the same step mean a smaller study, or none.
-6. **Plan** who does what and by when, with a fixed end date and what counts as enough to decide. Discovery that never ends is a failure mode.
+6. **Plan** who does what and by when, with a fixed end date and what counts as enough to decide (`references/enough-evidence.md` when being wrong is dear or nobody agrees). Discovery that never ends is a failure mode.
 7. **Synthesise** (`xnm-qualitative-analysis` for one set of notes, `xnm-research-synthesis` for several sources), then frame the problem: a problem statement, the outcomes wanted and how they would be measured (`xnm-ux-metrics-heart`), what is out of scope.
 8. **Decide next:** ideas (`xnm-ideation`), more research on a named gap, or stop because the problem is not worth solving. Stopping is a valid result. Whichever it is, keep the decision with its evidence: `xnm-design-decision-record`.
 
@@ -135,6 +138,7 @@ Read when people have to be chosen, or a sample is to be judged. Two different t
 | on purpose, very different | what are all the ways this goes? | choose along 2 or 3 things that may change the answer, and fill the corners |
 | on purpose, alike | one narrow question, depth | says nothing about others |
 | on purpose, extreme or failed | where does it break? | rare by choice: say so |
+| on purpose, one after the other (theoretical sampling) | an explanation is growing, and the last talks say who could overturn or complete it | needs analysis between the talks; write down why each was chosen |
 | passed on by others | hidden or rare groups | all know each other: start from several places; nobody hands over names without asking |
 | quotas | the mix has to look right | right on the traits that were set, unknown on the rest. **Quotas do not make it random** |
 | panel, open link | quick numbers for a direction | those who like to answer, who are often online, who care strongly |
@@ -158,7 +162,7 @@ Then help at once: two or three cases as a table ("if ± 5 points for all: …; 
 | no list | say what can still be claimed; look for a list; otherwise describe those who answered |
 | each group for itself | number per group first, then the total with weights |
 | interviews | no number for representativeness; variety, and why one stops |
-| test to find faults | not a share: a fault that stops somebody is real with one person |
+| test to find faults | not a share: a fault that stops somebody is real with one person. The number decides what is missed: five people miss a fault that hits 1 in 10 in about 6 of 10 rounds |
 | which of two is better | difference that matters, spread, same or different people. Not a question of representing everybody |
 
 ## How many
@@ -169,7 +173,7 @@ Then help at once: two or three cases as a table ("if ± 5 points for all: …; 
 ## Margin of error
 It describes the chance of a random draw. For people who chose themselves, a panel or quotas it is **not** written as if it had been one. The guidance of the American Association for Public Opinion Research (2016) allows a measure of precision there only together with the model behind it, its assumptions and how they were checked. Without that write: "Of the 640 visitors who clicked on the question at the exit, 44 % …; how all visitors think is not known."
 
-**More answers do not repair a leaning.** A thousand wrong ones are more convincing, not more right.
+**More answers do not repair a leaning.** A thousand wrong ones are more convincing, not more right. Nor is a high share of answers proof of a good sample, or a low one of a bad: what counts is whether those who stayed silent differ in the thing asked about.
 
 ## Who is missing
 Compare those who answered with something known about all: how long a customer, how often, region, device. Name those who left, who never came, who do not use this channel, language, hours or tool. Those whom a channel or a tool shuts out, and how to reach them: `including-people.md`. If the leaning is tied to the topic, it is the main finding about the study. Weighting mends known traits only.
@@ -177,7 +181,64 @@ Compare those who answered with something known about all: how long a customer, 
 ## The screener
 Ask for behaviour lately, among several choices, so that nobody sees which answer is wanted. Who is in, who is out, why. No more personal data than the choice needs. Say what it is about, how long, the thank-you, how to stop, and that a no has no consequence. People who depend on the one who asks (staff, pupils, tenants) need a way to refuse unseen.
 
-**Source:** AAPOR, Guidance on Reporting Precision for Nonprobability Samples, April 2016. The rest is common practice in survey and qualitative research.
+**Source:** AAPOR, Guidance on Reporting Precision for Nonprobability Samples, April 2016. More or fewer talks by aim, people, theory, quality of the talk and analysis: Malterud, Siersma and Guassora, "Sample Size in Qualitative Interview Studies: Guided by Information Power", Qualitative Health Research (2016), read in its abstract. Share of answers and leaning: Nishimura, Wagner and Elliott, International Statistical Review (2016). The rest is common practice in survey and qualitative research.
+
+---
+
+## File: `references/combining-studies.md`
+
+# One study after another, or two at once
+
+Read with `xnm-discovery-plan` when one method cannot answer the question alone and the studies have to be planned together. Results that exist already: `xnm-research-synthesis`. Measuring and thinking aloud inside one usability test: `mixed.md` in the references of `xnm-usability-test-plan`.
+
+**First: is a second study needed?** Only if it answers what the first cannot, and the decision hangs on it. Two studies on one half-understood question give two half answers.
+
+## 1. Four ways
+| Way | Take it when | What the first hands on | Goes wrong when |
+|---|---|---|---|
+| **Figures, then talks** (explanatory sequential) | you know what happens and not why | whom to talk to, chosen by what they did or answered; which result needs explaining | only those with a surprising figure are asked, or only those who gladly talk |
+| **Talks, then figures** (exploratory sequential) | you do not yet know what to count, or in whose words | items, answers, groups, hypotheses in people's words | items are taken from three talks and never piloted; the survey asks only what was already found |
+| **Both at the same time** (convergent) | time is short, or something passing has to be seen from two sides | nothing: each is analysed alone, then they are joined | they asked about different things, so there is nothing to join |
+| **A small one inside a large one** (embedded) | an experiment or a rollout is running, and how it is lived matters | a few talks with people from each version, also those who stopped | the talks change how people act in the measured part |
+
+The order follows from what is known least. In doubt talk first: a wrong item cannot be repaired after 800 answers.
+
+## 2. Plan the joint before the first study
+The usual fault: two good studies, and nobody thought about how they meet. Write down:
+1. **What is joined,** question by question: a table with an empty column for each study. A row that only one can fill is meant so, or a gap.
+2. **The same thing defined alike.** "Gave up" in the talks and "abandoned" in the log have to mean one act and one period.
+3. **The same people, or others?** The same: explains individuals, but the first study colours the second; ask permission for the second contact at the start. Others: cleaner, explains groups only.
+4. **Whom from the first goes into the second:** some typical, some at both ends, some who **contradict** the main result. Those who agree to a second talk differ from the rest; say how.
+5. **What each may say alone.** Each has the size, the people and the rules of its own kind. Twelve talks do not become a share because a survey stands beside them.
+6. **The stop between them.** What result of the first makes the second unnecessary or different? Time and money for the joining itself: often forgotten.
+
+## 3. Three kinds of second look
+| Second | Guards against | Does not guard against |
+|---|---|---|
+| **method** | the weakness of the first, if the second does not share it | a question asked wrongly in both |
+| **source** (other people, place, time) | something true only there | a method that misleads everywhere |
+| **reader** (`two-readers.md` in the references of `xnm-qualitative-analysis`) | one person's reading | bad material |
+
+An interview and a survey are both what people **say**. For "do they do it", the second look has to be at what they do.
+
+## 4. When the results meet
+| They | Means | Then |
+|---|---|---|
+| **agree** | firmer, if they do not share people, period and weakness | say what still limits both |
+| **add** | each explains a part the other cannot see | one statement from both, with who said what |
+| **disagree** | often the most useful result | not an average, not the "better" method. People, time, definition, said or done: step 6 of `xnm-research-synthesis` |
+
+**More research instead of a conclusion** when all three hold: the open point would turn the decision; the material cannot settle it, not even read again; and you can name the look that would, with the result expected under each explanation. Otherwise report both sides and decide with limits (`enough-evidence.md`).
+
+**Example** (invented). Half of all new members of a sports club never book a course. Why?
+| | Log, first | Ten talks, second |
+|---|---|---|
+| Chosen | all 900 who joined in spring | 4 who never booked, 3 who booked once, 3 who book weekly although they fit the picture of those who do not |
+| Says | those who joined by themselves book half as often as those who came with a friend | "I did not know whether I was good enough for it" (5 of 10, one of them books weekly) |
+| Together | the difference is shown; that it is about daring is a **possible** reason, told by few | next: say on the course page who it is for, for half of the new members |
+Had the talks shown only a lack of time, the second step would have been another one.
+
+**Sources:** the ways to combine, passing on people or questions, and agreeing, adding, disagreeing: Michael Fetters, Leslie Curry and John Creswell, "Achieving Integration in Mixed Methods Designs: Principles and Practices", Health Services Research (2013). The traps, the list in part 2 and the test for "more research" are our own judgement.
 
 ---
 
@@ -245,6 +306,92 @@ A **fake door** (a button for something that does not exist) says at once that i
 |---|---|---|---|---|---|---|---|
 
 Few people: "5 of 8 said back …". Verdict: go on · change this and ask again · drop · not known yet.
+
+---
+
+## File: `references/enough-evidence.md`
+
+# How much evidence does this decision need?
+
+Read with `xnm-discovery-plan` when somebody asks how sure one has to be, whether to go on researching, or what to do with too little time, people or money. Whether evidence that is there carries a statement: `xnm-research-review`; its levels and its four outcomes are used here.
+
+Two mistakes cost about the same: deciding on air, and studying what no result would change.
+
+## 1. The minimum follows from the harm
+Ask first what happens if we are wrong, **to whom**, and whether it can really be taken back. "We can switch it off" is not taking it back for somebody who has lost money, data or trust.
+
+| If we are wrong | At least | Not needed |
+|---|---|---|
+| **Small, soon seen, taken back within days** | the reason in a sentence, called an assumption; a measure and a day to look at it | a study |
+| **Costly or slow to take back** (structure, price, a promise, months of work) | moderate evidence that the problem exists in the groups concerned; the solution watched in use by some of them; somebody has looked for the opposite | exact shares, unless the choice hangs on a share |
+| **Harms somebody, shuts people out, touches health, money, rights or safety, or cannot be taken back** | strong evidence for each statement the harm hangs on, from two methods that do not share a weakness; those most at risk are in it; the specialist responsible has agreed; a start in steps, with a limit at which it stops | – |
+
+- Not sure which row: take the lower one.
+- A duty is no research question. Law, safety rules and access are met whatever a study says.
+- The table sets a floor by judgement; it is no standard. A field with rules of its own (medicine, vehicles, finance) keeps to those.
+
+**The minimum is asked of each statement, not of the project.** Most plans prove the first one well and leave out the last two:
+
+| Statement | Carried by | Not carried by |
+|---|---|---|
+| The problem exists, for these people | real cases told or seen | a wish list, our own experience |
+| It is common or dear enough | logs, a survey, tickets with their base | "5 of 6 interviewees" |
+| This solution removes it | people using it | evidence for the problem |
+| It does no harm elsewhere | looking for harm: guard measures, those who depend on the old way | nobody complained |
+
+## 2. Is another study worth it?
+Four questions. One no, and it is left out or cut down.
+1. **Can a result turn the decision?** Write down the possible results and the step after each.
+2. **Is that result likely enough?** Everything known points one way and the choice is far from the border: more research makes the report surer, not the decision.
+3. **Does it arrive in time,** and can it still be acted on?
+4. **Does it cost less than being wrong,** the waiting included? Waiting harms people too when the present state is bad.
+
+All yes: the **smallest** look that could turn it, not the best study one could imagine.
+
+## 3. When to stop
+| Stop | No reason to stop |
+|---|---|
+| the minimum of part 1 is met for each statement | the number planned is reached and the last sessions still changed the picture |
+| what is left would not turn the choice | it says what we hoped for |
+| what is left is learned faster by a careful start | the date has come. Then decide **with limits**, and do not call it enough |
+| the method cannot answer it: more of the same will not either | everybody agrees, and all of them are alike |
+
+Stopping because the problem is not worth solving is a result.
+
+## 4. Too little time, people or money
+**Quick on purpose** makes the question smaller. **Careless** keeps the question and makes the method worse.
+
+| May shrink | Never shrinks |
+|---|---|
+| the number of questions: one instead of five | the fit between question and method |
+| the groups: one, named | the right people: no colleagues in place of users |
+| the finish of prototype and report | neutral questions, tasks that do not lead |
+| length and number of sessions | consent, safety, data protection |
+| the width of the claim | the sentence that says what is not known |
+
+| Situation | Do | Do not |
+|---|---|---|
+| Decision in three days | own data and earlier studies on day 1, five sessions on the riskiest step on days 2 and 3; decide with limits | a survey without a pilot |
+| Hardly anybody can be reached | longer and repeated talks with the few, their documents, people who work with them, marked second-hand; pay well; ask what kept others away | colleagues, invented or simulated users |
+| Few figures, rare events | describe each case; say what the number could have missed (`judging-results.md` in the references of `xnm-ux-statistics`) | a percentage, a "trend" |
+| The choice is made already | say so. Research can still ask how, for whom, and at what sign to stop | a study "to confirm" |
+| Somebody powerful is sure | before the study ask which result would change their mind, and write it down with the limit. None: it is a decision by position, recorded as one | arguing about the sample afterwards |
+| Two sides want opposite things | find out whether they differ on **facts** (a study can settle it) or on **aims** (it cannot: name who decides) | a study as referee in a dispute about aims |
+| Results come, and the method is suddenly in doubt | test the doubt: how would it have worked, which way does it push? Same severity as for a welcome result | a second study until it fits |
+
+## 5. Deciding while it is open
+Usually neither "yes" nor "more research" but a decision with conditions:
+```
+We do <what> for <whom>, until <date>. It rests on: <statement: level> …
+Not known: <…>. If that is wrong: <harm, to whom>
+We stop or turn back when: <measure, limit>. Watched by <name>, looked at on <date>
+Not covered: <groups, markets, uses>
+```
+Without a limit, a name and a date it is a yes in disguise. How to write the expectation so that it can fail: `prediction-and-result.md` in the references of `xnm-design-decision-record`.
+
+**Example** (invented). A library app wants to drop the reminder by text message; the notification in the app is to be enough. "Little used" is well shown: 6% of loans. But who are they? Whoever misses the reminder pays a fee, and those without the app have nothing else. So the statement "nobody loses anything" needs strong evidence, and there is none. Not a survey of app users: they are the wrong people. Smallest look: how many of the 6% have never opened the app, one query, and a call to eight of them. **Until then:** drop it only for those who opened the app in the last month and can switch it on again; stop if late returns in this group rise by more than a tenth.
+
+**Sources:** that research is worth something only where it can turn a decision, and more so the likelier and dearer the mistake: Fenwick and others, "Value of Information Analysis for Research Decisions", report 1 of the ISPOR task force, Value in Health (2020). That work calculates it; here it is only a way of asking. The rows, the floor for each, and parts 3 to 5 are our own judgement.
 
 ---
 
@@ -381,6 +528,7 @@ Read with `xnm-discovery-plan`. Go through the four steps; most cases are decide
 | Why people changed to a product, or left it | one real change, told from the first thought on | switch interview: `switch-interview.md` in the references of `xnm-persona-jtbd` | a list of reasons to tick |
 | Which of many things matter most to people | a forced choice from many | MaxDiff: `maxdiff.md` in the references of `xnm-survey-design` | rating each one: all are important |
 | Which needs are important and badly served | importance and satisfaction from many | `opportunity-score.md` in the references of `xnm-persona-jtbd`, after interviews | the loudest wishes |
+| How a group speaks about it: words, norms, where they disagree | group talk, 5 to 8 people who are alike, several groups | | single interviews for what one says only among others. A group shows neither what each person does nor how many think so, and is wrong for shameful topics or where a boss sits in |
 | How it develops over days or weeks | entries close to the moment | `xnm-diary-study` | one interview: memory tidies up |
 | How many think, know, own, prefer | an answer from many, chosen with care | `xnm-survey-design` | ten interviews |
 | Can they use it, where does it go wrong | people doing tasks | `xnm-usability-test-plan`, qualitative | their opinion, expert opinion |
@@ -396,7 +544,7 @@ Read with `xnm-discovery-plan`. Go through the four steps; most cases are decide
 | Can a newcomer work it out step by step; how long for an expert | `xnm-cognitive-walkthrough-goms`. GOMS only for practised, error-free routine | no users needed | proof about real people |
 | How others solve it | `xnm-design-benchmark-research` | | whether it works for your users |
 
-Terms that help: **exploring** (what is the problem) or **evaluating** (is this right); **said** or **done**; **few and deep** or **many and countable**. If a question needs both, split it: two questions, two methods, in an order in which the first makes the second smaller.
+Terms that help: **exploring** (what is the problem) or **evaluating** (is this right); **said** or **done**; **few and deep** or **many and countable**. If a question needs both, split it: two questions, two methods, in an order in which the first makes the second smaller: `combining-studies.md`.
 
 ## 2. What is there already?
 Logs, tickets, search words, sales calls, an old study, a colleague at the counter. An hour with them often answers the "where" and "how many" and leaves one "why". Check date, version and who is missing. Say which part of the question is then settled.
@@ -406,12 +554,12 @@ Logs, tickets, search words, sales calls, an old study, a colleague at the count
 |---|---|
 | Two or three days | Five or six short sessions with the right people, or existing data. Not a survey that nobody has piloted |
 | Few people exist or can be reached (specialists, a rare condition) | Longer sessions, several contacts with the same people, people who work with them as second-hand source, marked so |
-| No access to users | Say what cannot be learned. Support staff, logs, an expert walkthrough: hypotheses, not findings. Never invented users |
+| No access to users | Say what cannot be learned. Support staff, logs, an expert walkthrough: hypotheses, not findings. Never invented users: in comparisons by Nielsen Norman Group answers made by AI were too favourable, shallow and too much alike, and showed differences between groups that people did not have |
 | Only a sketch | Test understanding and order, not speed or taste |
 | A realistic prototype | Tasks from start to end |
 | Live product | Real behaviour first, then sessions on the step where it breaks |
 | A mistake can hurt, exclude or cost much | More direct evidence, more varied people, a second method that does not share the weakness of the first |
-| Easy to undo, cheap to build | Try it with a few, watch, take it back if wrong. A study may cost more than the mistake |
+| Easy to undo, cheap to build | Try it with a few, watch, take it back if wrong. A study may cost more than the mistake: `enough-evidence.md` |
 | Sensitive topic | One to one, their choice of place and channel, no group; support ready |
 
 ## 4. How to hold it
@@ -594,6 +742,80 @@ Left alone, and why · not known
 
 ---
 
+## File: `references/research-programme.md`
+
+# Which research first, and who does it
+
+Read with `xnm-discovery-plan` when several teams or questions compete for research, when a research roadmap is wanted, when contact with users is to become regular, or when people who are not researchers want to do studies. One product with one goal: `opportunity-tree.md`. How sure a single decision has to be: `enough-evidence.md`.
+
+## 1. From requests to questions
+Requests arrive as methods ("we need a survey"). Turn each into one line: **decision · who takes it · by when · what they would do if the answer were the opposite · what is known already.** Then:
+- known already: give the answer (`xnm-research-repository`), check its age, done;
+- no decision, or it is taken: back to whoever asked, with that reason;
+- the same gap behind several requests: one question, all of them named.
+
+## 2. The order
+Compare in words, side by side. No points: they hide that harm and convenience are not of one kind.
+
+| | What to do about the problem is fairly clear | It is unclear |
+|---|---|---|
+| **Being wrong is cheap** | build, measure, no study | a quick look, or somebody from the team with help |
+| **Being wrong is dear** | test the solution early and more than once | research first; the researcher's time belongs here |
+
+Within a field, in this order:
+1. somebody could be harmed or shut out, and nobody has looked;
+2. several decisions wait for the same answer;
+3. the decision falls soon **and** the answer can still come in time. Too late for it: do not start, say what goes unexamined;
+4. the answer will hold for long (how people work, what they need) before one that ends with the next release.
+
+- What rests on another answer comes after it: no test of details before the need is shown.
+- Loudness, rank and the date of the request are no reasons. Say openly what was not taken, and what is decided there without research.
+- Keep a fixed part of the time for a question nobody asked for. A programme made only of requests never finds the group no team is thinking of.
+
+## 3. A roadmap of questions
+| Question | Decision, owner, date | Known, how sure | Way, smallest | Who does it | State |
+|---|---|---|---|---|---|
+
+Three columns of time are enough: now, next, later. Under "later" stands no method; it depends on what comes first. Look at it again when a result, a date or the strategy changes. Finished means: the decision was taken with it, or somebody said why not.
+
+## 4. Regular contact with users
+A few conversations every week or two keep a team near real life and catch changes early. **Good for** open questions, first looks at drafts, noticing something new. **Not for** shares, comparisons, a verdict on a release, or a hard question in small slices.
+
+What goes wrong, and the remedy:
+- **always the same friendly customers:** change who is invited; each month somebody who left, who is new, who has difficulties;
+- **every talk about our idea:** first their last real case, then the draft;
+- **the last talk steers the week:** nothing is changed on one voice, unless it shows harm; read the notes together every four to six weeks (`xnm-qualitative-analysis`);
+- **asked too often:** one list of who was asked when, for all teams.
+
+## 5. Who may do what
+It depends on what a mistake would do and whether anybody would notice it, not on the job title.
+
+| Study | Who | Support |
+|---|---|---|
+| Short usability test of a draft, open talks about a last case | anybody, once trained and watched in a first session | script to start from, somebody to ask |
+| Interviews that carry a larger decision, a survey, a card sort or tree test | team member and researcher together | the researcher sees plan and questions before, and conclusions after |
+| Choice of method, measured comparison, experiment, scales, joining several studies, new markets | researcher or analyst | a second reader for costly decisions |
+| Children, illness, debts, violence, people who depend on us, risk of harm | experienced researcher, with whoever is responsible for protection and data | rules agreed before anybody is invited |
+
+- The maker of a design may test it, says so, and does not read the notes alone.
+- Errors of a beginner that nobody sees in the report: leading questions, the wrong people, the first idea confirmed. So look at the plan and at two recordings, not at the slides.
+- A researcher who only approves plans becomes a bottleneck. Lower rows are checked by sample.
+
+## 6. Three short looks at quality
+| When | Look | With |
+|---|---|---|
+| before the first invitation | does the chain hold: decision, question, method, people, analysis? | `plan-check.md` |
+| after the first session or the first answers | does it bring what is needed, was anybody led? | `during-the-study.md` in the references of `xnm-user-interviews` |
+| before anybody decides on it | does the evidence carry the statement, for this decision? | `xnm-research-review` |
+
+The same for everybody: names of files and IDs, consent, where results are kept, when raw material is deleted. **Not** the same: guides, methods, length of a report.
+
+**Is the programme any good?** Which decisions went another way because of it, which predictions held, what was decided without looking and went wrong. The number of studies or conversations says how busy people were.
+
+**Sources:** clearness of the problem against risk: Jeanette Fuccella, a matrix for prioritising research (2021), read through a summary by Ananda Nadya (UX Collective, 2022), changed here. Simple tests for trained team members, choice of method and figures for the experienced, coaching: Kara Pernice, "Democratize User Research in 5 Steps", Nielsen Norman Group (2022). The order within a field, the four rows of part 5, the looks at quality and the rhythm are our own judgement.
+
+---
+
 ## File: `references/study-kit.md`
 
 # The study kit: every file a study needs, from one description
@@ -632,7 +854,7 @@ Without Python: give the texts of the files one after another, as tables to past
 - Each choice by itself. Somebody may take part and refuse the recording: then notes only. A refusal of observers or of the AI service is entered in the study book and kept to.
 - Other ways to agree: read aloud with a spoken yes that is recorded, large print, a helper of their choice. What to prepare for whom: `including-people.md`.
 - Minors, and people who cannot decide alone, need a form of their own and the agreement of a parent or guardian. Employees whose boss invites them can hardly refuse: say to both sides that the boss does not learn who took part or said no.
-- Somebody withdraws: status "withdrawn" in the study book, then recording, transcript, notes and contact are deleted. The code is not used again.
+- Somebody withdraws: status "withdrawn" in the study book, then recording, transcript, notes and contact are deleted. The code is not used again. Quotations already taken into a repository or a report: what happens to them stands in the form, and is done (REPO-02 of `xnm-research-repository`).
 - The incentive is paid also to those who stop early. It is told as an amount in the invitation, not as a surprise.
 
 ## During and after
