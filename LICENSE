@@ -10,4 +10,10 @@ Summary (not a substitute for the full license text at the link above):
 - You must credit the author (xuannm) and link to the original repository.
 - You may not distribute modified versions.
 
+Third-party parts keep their own licence, not CC BY-ND 4.0:
+- evals/external-key/sample: UK Government Digital Service, MIT License, text in
+  evals/external-key/LICENSE-GDS.
+- evals/demoted-findings/sample-2: W3C, W3C Software and Document License, text in
+  evals/demoted-findings/LICENSE-W3C.
+
 Origin ID: udt-d82cbdd0c0c5
