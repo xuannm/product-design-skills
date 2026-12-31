@@ -58,6 +58,7 @@ This table goes into the hand-over, filled in. Load each **before** the action b
 | `xnm-visual-hierarchy-design`, or `xnm-art-direction` without a look | before a screen that is new or arranged anew | | what is seen first |
 | `references/new-in-system.md` | before a new function in a system that is there | | the ideas compared, what is new and why |
 | `sound-haptic.md` of `xnm-figma-to-prototype` | only when the brief, the specification or the present product has a sound or vibration at a moment of these screens; otherwise this row is left out | | the cues, and where each is marked |
+| `imagery-and-motion.md` in the references of `xnm-art-direction` | only when a photograph, illustration or larger movement is chosen or made; otherwise this row is left out | | where each comes from, what is still open |
 | `xnm-design-system-lint` | after building with a system | | values that are not from it |
 | `critique.md` of `xnm-visual-design-review` | after building, on pictures | | what was corrected |
 
@@ -153,7 +154,7 @@ Pages only when there is something for them. A usual order when there is much: s
 Take values from the page itself (sizes, colours, fonts as computed), not from a picture. An import gives a quick picture to compare with; the design is then built from components beside it and the import is removed or marked as reference.
 
 ## Pictures and icons
-Icons as vector shapes, one component each. Photographs as image fills, with a name that says what is in them. No picture yet: a marked empty place with its size.
+Icons as vector shapes, one component each. Photographs as image fills, with a name that says what is in them. Which picture, and where it comes from: `imagery-and-motion.md` in the references of `xnm-art-direction`. No picture yet: a calm stand-in in the right size and tone, its layer named as open, the finished prompt in the hand-over.
 
 ---
 
@@ -200,6 +201,7 @@ Sort the tools you have by what they do. Names differ between connections and ch
 | New file | an empty file, in drafts or a project | `create_new_file` | ask for the team when there are several |
 | Way back | a named version, a branch | `save_file_version`, `create_branch` | branches only in some plans; no tool is known here that brings an old version back: a person does it in the history |
 | Pictures into the file | images for fills | `upload_assets` | rights to the picture |
+| New pictures in the file | a photograph or illustration made from a prompt | `generate_image`; `generate_vector_illustration` for simple shapes that stay editable | costs credits: ask first, by `making-pictures.md` in the references of `xnm-art-direction` |
 
 **Account.** The seat decides: a view seat reads and may not write, and calls may be limited. Two connected accounts are two lists of tools; use the one that owns the file.
 

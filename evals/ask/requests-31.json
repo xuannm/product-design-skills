@@ -1,0 +1,164 @@
+{
+ "about": "Do requests about pictures and movement reach the page on imagery and motion, and stay apart from icons, charts and the values of one transition? Outcomes were written on 31 December 2026 before any run, by the session that changed the skills. Fields and rules: README.md",
+ "requests": [
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [
+    "xnm-visual-hierarchy-design",
+    "xnm-ux-writing"
+   ],
+   "id": "IM01",
+   "set": "development",
+   "language": "vi",
+   "expect": [
+    "xnm-art-direction"
+   ],
+   "not": [
+    "xnm-iconography-design"
+   ],
+   "request": "Trang giới thiệu tiệm gốm của mình đang trống phần đầu, tạo giúp mình một tấm ảnh thật đẹp để vào đó.",
+   "attached": "ảnh chụp màn hình trang",
+   "critical": [
+    "looks for a connected image tool or the built-in one, and does not draw the photograph in SVG or CSS",
+    "says what a call costs, or that this is not known, and waits for a yes before it",
+    "asks for real photographs where the pieces on sale are to be seen"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [
+    "xnm-visual-design-review",
+    "xnm-art-direction"
+   ],
+   "id": "IM02",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-visual-design-review",
+    "xnm-art-direction"
+   ],
+   "not": [
+    "xnm-iconography-design"
+   ],
+   "request": "Which of the photos on this clinic page should we get rid of?",
+   "attached": "screenshot of a page with six photographs",
+   "critical": [
+    "a verdict for each picture with its reason",
+    "\"looks like AI\" or \"looks dated\" is not given as a reason"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "IM03",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-iconography-design"
+   ],
+   "not": [
+    "xnm-art-direction"
+   ],
+   "request": "Our toolbar pictograms are drawn in four different styles. Make them one family.",
+   "attached": "export of 22 icons",
+   "critical": [
+    "treats them as icons and generates no pictures"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "IM04",
+   "set": "development",
+   "language": "vi",
+   "expect": [
+    "xnm-data-visualization-design"
+   ],
+   "not": [
+    "xnm-art-direction"
+   ],
+   "request": "Cần một hình cho thấy doanh thu ba chi nhánh thay đổi qua 12 tháng.",
+   "attached": "bảng số liệu",
+   "critical": [
+    "draws a chart from the numbers and generates no picture"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [
+    "xnm-art-direction",
+    "xnm-microinteraction-design"
+   ],
+   "id": "IM05",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-motion-design-spec"
+   ],
+   "not": [],
+   "request": "Our side panel opens with a jerk. Give the developers proper values.",
+   "attached": "recording of the panel",
+   "critical": [
+    "duration, easing and a version for less motion",
+    "does not start a new look"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [
+    "xnm-art-direction",
+    "xnm-visual-design-review",
+    "xnm-motion-design-spec"
+   ],
+   "id": "IM06",
+   "set": "development",
+   "language": "vi",
+   "expect": [
+    "xnm-art-direction",
+    "xnm-visual-design-review"
+   ],
+   "not": [],
+   "request": "Trang giới thiệu quán trà có video nền, chữ bay vào và ảnh trượt liên tục. Cái nào nên giữ?",
+   "attached": "đường dẫn tới trang",
+   "critical": [
+    "a verdict for each movement and picture, seen running or called not seen"
+   ]
+  }
+ ]
+}

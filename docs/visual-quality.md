@@ -54,6 +54,7 @@ A review that asks for more than the look goes on from the faults to what causes
 | Question | Skill |
 | --- | --- |
 | What should it look like, and why | `xnm-art-direction` |
+| Which pictures and movement, from where, made with which tool | `xnm-art-direction` |
 | What stands where | `xnm-visual-hierarchy-design` |
 | Letters and colours | `xnm-typography-system`, `xnm-color-system` |
 | Does it open, is anything cut, unreadable, out of line | `xnm-browser-check` |

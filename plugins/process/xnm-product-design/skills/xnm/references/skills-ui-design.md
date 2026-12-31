@@ -2,7 +2,7 @@
 
 Generated from the descriptions of the skills by `tools/sync_skills.py`. It lists what the library holds, not what is installed. "Not" names the neighbours that a request may belong to instead.
 
-- `xnm-art-direction`: Choose which way a product or screen goes, in arrangement and look, from what it is, how and where people use it and how …. Not: `xnm-visual-hierarchy-design`, `xnm-visual-design-review`, `xnm-ideation`, `xnm-concept-to-system`
+- `xnm-art-direction`: Choose which way a product or screen goes, in arrangement and look, from what it is, how and where people use it and how …. Not: `xnm-visual-hierarchy-design`, `xnm-visual-design-review`, `xnm-ideation`, `xnm-concept-to-system`, `xnm-motion-design-spec`
 - `xnm-color-system`: Build a product's colour system: palette, tonal scales, semantic roles, state colours, light and dark themes, with contrast checked. Not: `xnm-visual-design-review`, `xnm-design-tokens`
 - `xnm-data-visualization-design`: Design charts, dashboards, data tables and grids. Not: `xnm-ux-metrics-heart`, `xnm-ux-statistics`
 - `xnm-iconography-design`: Define and extend a product's icon set: when to use an icon, grid and stroke rules, sizes, naming, labels, states, and how to test …

@@ -260,9 +260,10 @@ Write one sentence before building: **who opens this, to do what, and what do th
 | HTM-22 | A list or table is there for somebody who does something with it; the page says for whom and what. Otherwise it goes, or is folded away |
 | HTM-23 | **A heading of a group in a menu is seen to be one:** a line above it, smaller and bolder in the accent, no hand and no ground under the pointer, its entries set in below it. It never looks like an entry that does not answer. What can be pressed looks pressable, everything else does not |
 | HTM-24 | The name of the page and what it is stand on one line with a fine line between them, name bold, the rest lighter. Two lines only where there is no room |
+| HTM-25 | **Pictures and movement have a job here,** or there are none; no photograph is imitated in SVG or CSS. Before one is chosen or made: `imagery-and-motion.md` in the references of `xnm-art-direction` |
 | HTM-11 | Pointer, touch and keyboard work; focus can be seen; text has a contrast of 4.5 to 1 |
 | HTM-12 | One theme through a flow, chosen from the scene it tells. The other theme is shown as pairs in a part of its own |
-| HTM-13 | It looks like the website of a careful company: white ground, a wide first picture, one solid button, corners of 4 to 6, much room around few things. The manner may be learned from good sites; no name, logo, colour code, text or picture of another company goes in |
+| HTM-13 | It looks like the website of a careful company: white ground, a wide first picture that shows the thing itself, one solid button, corners of 4 to 6, much room around few things. The manner may be learned from good sites; no name, logo, colour code, text or picture of another company goes in |
 
 ## Before it goes out
 Open it in the three windows, take a picture of each and look (`critique.md` of `xnm-visual-design-review`): what is seen first, is it the purpose, what is too large, what is covered, what is empty. Correct, look again. Then press every control once.

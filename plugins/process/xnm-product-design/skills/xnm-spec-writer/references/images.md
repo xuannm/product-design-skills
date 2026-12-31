@@ -1,6 +1,6 @@
 # Pictures in a hand-over
 
-For: which format, how large, how cut, what if it fails. The project's list of browsers, its design system and its budget go before what stands here.
+For: which format, how large, how cut, what if it fails. The project's list of browsers, its design system and its budget go before what stands here. Which picture at all: `imagery-and-motion.md` in the references of `xnm-art-direction`.
 
 | Picture | Usually | Look at |
 |---|---|---|

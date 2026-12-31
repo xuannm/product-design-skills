@@ -166,7 +166,7 @@ The last look, enlarged, after the arrangement is right. Take the three places t
 | Mixed line | text of different size stands on one baseline, not on one middle; units smaller, with a fixed space |
 | Table | words left, numbers right or at the decimal, the heading over its column, one line height in all rows |
 | Fields in a row | same height, labels on one line, buttons end with the fields |
-| Picture | the thing itself is not cut; faces and horizons at like height in a row; one treatment for all |
+| Picture | the thing itself is not cut; faces and horizons at like height in a row; one treatment for all. Which picture, and what moves: `imagery-and-motion.md` in the references of `xnm-art-direction` |
 | No picture | a drawn stand-in or nothing. An empty box is unfinished |
 | Line, ground, shadow | one of them parts two things, not two. Shadow only for what lies above |
 | Shades of one ground | told apart from far away, or the same |

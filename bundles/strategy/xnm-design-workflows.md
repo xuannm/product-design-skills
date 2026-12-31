@@ -1139,7 +1139,7 @@ The impact is larger than the change is worth: say so with the matrix, and offer
 ## Steps
 | Step | Does | Skill | Takes | Makes | Goes on when | Quick |
 |---|---|---|---|---|---|---|
-| S1 | Decides the direction, or takes the approved one as it is; three concepts only if a choice is wanted | `xnm-art-direction` | IN-1, IN-2, IN-3 | R1 direction with its signature and limits | every decision has a value, and what must stay is listed | yes, idea and five decisions |
+| S1 | Decides the direction, or takes the approved one as it is, with pictures and motion where the screen needs them; three concepts only if a choice is wanted | `xnm-art-direction` | IN-1, IN-2, IN-3 | R1 direction with its signature and limits | every decision has a value, and what must stay is listed | yes, idea and five decisions |
 | S2 | Arranges the hardest screen, large and small | `xnm-visual-hierarchy-design`; letters and colours by `xnm-typography-system` and `xnm-color-system` where they are still open | R1, IN-2 | R2 composition: what comes first, form, both windows | one sentence says why this arrangement; where it is unusual, what the user gains by it | yes, what comes first |
 | S3 | Builds it with real content and the main states | `xnm-figma-to-prototype`; in a project its own components | R1, R2, IN-2, IN-3 | R3 version 1 | it opens, and the main task can be done | yes |
 | S4 | Opens it, measures it and takes the pictures: windows, states, themes | `xnm-browser-check` | R3 | R4 pictures and measurements of this version | every picture names version, window, theme and state, or it says that nothing could be rendered | yes, two windows |
@@ -1160,7 +1160,7 @@ The impact is larger than the change is worth: say so with the matrix, and offer
 | The user likes it as it is | Stop. Failed gates are still named |
 
 ## When something is missing
-No brand: the direction is a proposal, say so. No content: write plausible, marked examples; no invented results, customers or numbers of users. No criteria: gates passed and no major finding; with points, 80 of 100 as an estimate. No font: look at the replacement and name it. No pictures from the project: say what each should show, or draw something simple and exact.
+No brand: the direction is a proposal, say so. No content: write plausible, marked examples; no invented results, customers or numbers of users. No criteria: gates passed and no major finding; with points, 80 of 100 as an estimate. No font: look at the replacement and name it. No pictures from the project: `making-pictures.md` of `xnm-art-direction`.
 
 ## Results
 | Result | For whom | Made of |

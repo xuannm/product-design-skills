@@ -29,7 +29,7 @@ Use without asking what the project has said about its technology and design sys
 ## Inputs
 - The transitions or components concerned; recordings or prototypes if they exist.
 - Platforms and their conventions; performance limits of the weakest target device.
-- Brand character in a few words (calm, precise, lively), if motion should express it.
+- The agreed direction for motion, if there is one. Whether something should move at all, and in which manner for this brand and beside these pictures: `imagery-and-motion.md` in the references of `xnm-art-direction`.
 
 ## Process
 1. **Give each motion a purpose** from this list, or remove it:

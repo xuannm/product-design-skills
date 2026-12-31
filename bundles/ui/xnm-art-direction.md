@@ -1,6 +1,6 @@
 # xnm-art-direction
 
-> Choose which way a product or screen goes, in arrangement and look, from what it is, how and where people use it and how much they must see at once, and turn it into decisions that can be built. Use for which direction suits this product, dense or airy, guided or free, it looks generic, find us a look, redesign the look, three concepts, a look from a moodboard. Not for a small change inside an agreed look (xnm-visual-hierarchy-design), judging a finished screen (xnm-visual-design-review), ideas for functions (xnm-ideation) or tokens and components (xnm-concept-to-system).
+> Choose which way a product or screen goes, in arrangement and look, from what it is, how and where people use it and how much they must see at once, and turn it into decisions that can be built. Use for which direction suits this product, dense or airy, guided or free, it looks generic, find us a look, redesign the look, three concepts, a look from a moodboard, which pictures and movement a page needs, making or replacing them. Not for a small change inside an agreed look (xnm-visual-hierarchy-design), judging a finished screen (xnm-visual-design-review), ideas for functions (xnm-ideation) or tokens and components (xnm-concept-to-system) or the values of one transition (xnm-motion-design-spec).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -32,6 +32,7 @@ Use without asking what the project has said about its technology and design sys
 | A question which way to go: how it leads, what stands together, how dense; or a new product where this is open | `references/choosing-direction.md` first. Only this asked: answer with it, no picture needed |
 | A brief, an idea | One direction, shown on the hardest real screen. Three only if a choice is asked for: `references/concepts.md` |
 | Pictures or a product they like, or a product of their own | `references/references-and-existing.md` first |
+| A question about pictures or movement: whether, which, how they go together, are they right | `references/imagery-and-motion.md` alone; an agreed look is kept. One is to be made or found: then `references/making-pictures.md` |
 | An approved look and a small wish | No direction. Do the wish |
 
 **Read little, look much.** This page is enough for one screen. The time belongs to the picture: build, open, look, improve.
@@ -41,6 +42,7 @@ Use without asking what the project has said about its technology and design sys
 2. **Find a picture or form that says the content.** Not a style. Best is one in which the content is the picture: the slice of a circle is the tax that is taken off; the page goes down through the river it writes about. Different content gets different form also inside one page.
 3. **Give the main thing the strongest place and ground,** together with its action. Everything else is quieter: the colour that calls belongs only to what waits for the person, and the largest picture never to what is already fine. If there is a way out, it is seen in the picture, not only named. On a phone all this stands in the first view.
 4. **Decide in values:** letters (one family can have character), two or three colours with jobs, corners, distances, how numbers are set. Reasons come from the subject.
+   Photographs, illustrations or movement beyond plain feedback: `references/imagery-and-motion.md` before the first is chosen, `references/making-pictures.md` only when one is made.
 5. **Build it whole,** with real content, large and small window, and with joy in the details: a drawing one looks at twice, a line break that sits, a colour of this season or place.
 6. **Open it and look.** What is seen first? Does it need an explanation? Is a title in one piece, a field a field? Is anything there only to be special? Is everything to be read there at once, not faded in? If it feels wrong and you cannot say why, the page on composition in `xnm-visual-hierarchy-design` has the reasons and the smallest correction. Then enlarged: letters, corners, seams (the page on finish in `xnm-visual-hierarchy-design`). Correct, once or twice. `xnm-browser-check` finds cut text and contrast.
 7. **Say it in a few lines** for the people who go on: `references/brief.md` when several will build from it.
@@ -61,6 +63,7 @@ Use without asking what the project has said about its technology and design sys
 | ART-11 | How it works and is arranged follows from named facts, each seen, said or assumed; the kind of product alone is no reason |
 | ART-12 | A direction says what it gives up, who pays, and which fact would turn it round |
 | ART-13 | Pulls that contradict are separated or decided, never averaged and never added up in points |
+| ART-14 | Each picture and each movement has a job that can be said, or is left out; a photograph is never imitated in code, and nothing generated stands for something real |
 
 ## Weak and strong
 | | Weak | Strong |
@@ -260,6 +263,114 @@ The pulls, the order in part 4 and the test in part 6 are our own judgement. See
 **Another colour, letter or corner on the same arrangement is one concept.** Write down from top to bottom what stands on each screen: "big number, list, two buttons" three times is one. `python scripts/concept_check.py concept-1.html concept-2.html concept-3.html` compares the pages without colours; it finds copies and says nothing about quality.
 
 For each: name from the idea · what comes first and why · how a button, a list and a message look · strong at · weak at · hard to build. Recommend one and say what speaks against it. The user chooses.
+
+---
+
+## File: `references/imagery-and-motion.md`
+
+# Imagery and motion
+
+How to choose, shape, join and criticise photographs, illustrations and movement for this product and this brand. Its neighbours hold the rest: making or fetching a picture `making-pictures.md`; crops, formats, text alternatives, failure `images.md` of `xnm-spec-writer`; durations, easing, less motion `xnm-motion-design-spec`; icons `xnm-iconography-design`; charts `xnm-data-visualization-design`.
+
+## 1. Choose: does it have a job
+Finish one sentence for each. **Picture:** "From this the person sees that …, and can then …" **Motion:** "Without it the person would not notice or understand that …" Nothing true comes out: leave it away. None is as good an answer as any other.
+
+| In this moment the person | Picture | Motion |
+|---|---|---|
+| judges what they get: product, room, dish, team | real, several views, enlargeable | only what they steer: turn, enlarge, compare |
+| needs proof: customer, result, before and after | the real one with its source, or words | none, or a real recording |
+| learns how something works or is done | drawing or diagram with only what matters | the one step that a still cannot show, repeatable |
+| meets something that cannot be photographed: a service, a risk | illustration with a job, or a diagram | cause and effect, once |
+| is to feel a place, a time, a brand | one strong picture from the world of the subject | one slow, quiet movement at most, never in front of the action |
+| works: form, table, settings, many times a day | none | only answers and changes of state |
+| is worried or in a hurry: payment, error, health | none, or what helps to decide | almost none; nothing playful |
+
+## 2. Shape: from the brand to decisions
+A trait of the brand is not a style. Carry it through until somebody could draw or build it, and through pictures and motion alike:
+
+| Trait, with its proof in this product | In pictures | In motion |
+|---|---|---|
+| "Exact": parts are measured to a tenth | straight on, even light, the scale in view | short, straight, stops without swinging |
+| "By hand": each piece is different | close, light from one side, traces of work left in | follows the hand; settles softly |
+
+Then settle for all pictures: subject and moment · viewpoint and distance · light · colour, and which colour stays reserved for the action · material, or how it is drawn · what never appears. For all motion: what moves · from where to where · its manner in three words · what never moves. These are the lines Illustration, Photography and Motion in `brief.md`. A line that fits every competitor too is not decided yet.
+
+## 3. Join: one scene
+- **One leads.** In each view either the picture, the words or the movement is first; the others hold still or step back.
+- **One kind of picture leads** the product; a second needs a job of its own (photographs for things, drawings for steps). Different origins get the same light, tone and nearness, or are not mixed.
+- **The picture leads to the words or the action.** Words on it only in a calm area planned for them in every crop, measured at the worst spot.
+- **Motion continues the picture:** it starts at the thing that was touched, keeps its shape and crop on the way, and ends where the eye is needed next. Entrances for every section on scrolling, drifting backgrounds and moving pictures beside text have no such reason.
+- **The still version is composed first.** It has to be right alone: for less motion, a slow connection, a print.
+- **Strength follows frequency:** strong where something is seen once, quiet where it is seen daily.
+
+## 4. Criticise
+Look at pictures in the layout, small and enlarged, in both windows. Judge motion **running**, at its real speed, then again broken off half-way and at the tenth time; from a still or from code it is "not seen". Stop at the first no.
+
+| Question | If no |
+|---|---|
+| True, and is there a right to use it? | **Out** |
+| Cover the picture, switch off the motion: is something missing? | **Out,** with nothing in its place |
+| Does it show this thing, this change, not anybody's? | **Replace,** with the sentence of part 1 for the new one |
+| Does it belong to the others and to the brand's decisions? | **Adjust;** else replace |
+| Does it hold with its words, in both windows, on repetition? | **Adjust** crop, place, length |
+| All yes | **Keep,** and say what it does |
+
+A finding names the place, the verdict and what it costs the person here. "Looks like AI", "dated" and "make it livelier" are none; a hand with six fingers, a product that does not exist or a menu one waits for every time are.
+
+| Weak | Strong |
+|---|---|
+| "Add a hero image and some animation, it feels empty" | "The page sells one loaf a day: the loaf, large, as it is today. It does not move. When it is sold out, the button changes in place" |
+| "Smiling people replaced by better smiling people" | "Out. Nobody misses it, and the opening hours move into the first view" |
+
+## What this rests on
+People look at pictures that carry information and pass over fillers: Nielsen, 2010, https://www.nngroup.com/articles/photos-as-web-content/ (eye tracking on a few pages; the number of people is not given). The tables and the order of questions are our own judgement.
+
+---
+
+## File: `references/making-pictures.md`
+
+# Getting or making a picture
+
+Open this only when a photograph or illustration is really needed (part 1 of `imagery-and-motion.md`) and its direction stands (part 2).
+
+## Where it comes from
+A tool the user or project named goes first. Otherwise the first that fits:
+
+1. **What the project has:** photographs, screens, library.
+2. **An image tool that is connected here,** for what may be generated (below). Look at the tools really there, also those that load on demand.
+3. **Licensed stock,** connected or chosen by the user; before 2 where real people or places are to be seen. Note source and licence.
+4. **None:** hand over the finished prompt, proportions, text alternative and place, and name what could be connected. In the page stands a calm stand-in in the right proportions and tone, listed as open.
+
+**The assistant does not imitate a photograph or a rich illustration** in SVG, CSS or code. It draws what consists of lines and areas: diagrams, plain figures, simple shapes.
+
+## Which tool
+Decide by: can it do this **kind** (photograph, editable vector, words in the picture, changing a given one) · does it take a **reference picture**, if several must match · can a **stronger model** be chosen · does the result land **where the work goes on** · cost.
+
+| Here | Use |
+|---|---|
+| ChatGPT, Codex | the built-in image generation |
+| Claude or another assistant, design in Figma | Figma `generate_image` for photographs and illustrations; `generate_vector_illustration` for simple drawings that stay editable |
+| The same, result needed as a file, or a certain model wanted | a connector that offers many models, such as an AI gateway or Figma Weave |
+| A given picture is to be cut out, extended, retouched | an editing connector such as Adobe; whether it also generates stands in its own tool list |
+
+No model is the best for everything, and the order changes within weeks. For a picture that matters, look at a current ranking by people's preference among the models that can be chosen here; it shows general liking, not fit with this brand.
+
+**Before the first call that costs** money or credits: name tool, number of pictures and what is known of the price, and wait for a yes; it covers that number. Nothing confidential and no picture of a person goes to an outside tool without consent.
+
+## From direction to prompt
+Whole sentences, the most important first: use and proportions · subject, doing what, where · viewpoint and distance · light · colours and material · where it stays calm for words · what must not appear. Describe what is seen; no living artist or other brand as the style. Words of the interface are never part of the picture.
+
+- Weak: "Modern bakery hero, beautiful, 4k, professional."
+- Strong: "Wide opening picture for a village bakery's order page, 16:9. A baker's hands lift one dark rye loaf from a wooden peel. Eye level, an arm's length away. Early daylight from a window on the left, soft shadows. Flour white, warm grey, brown crust. The right third is a plain, unlit wall. No faces, no lettering, no logos."
+
+**A picture that matters:** two to four versions of one direction, compared in the layout. Then one correction at a time; the approved one is the reference for the next. Three rounds without success: the direction or the kind is wrong, not the wording. A small picture: one is enough.
+
+**Enlarge each one:** hands, eyes, lettering, reflections, joints, number of things, whether the tool or device could work. Then part 4 of `imagery-and-motion.md`.
+
+## What a generated picture may not do
+- **Stand for something real:** the product on sale, a customer, an employee, a place one can book, a result, an event. In a draft it is marked and replaced before release. 60 % of 2,273 online shoppers in the USA said generated product pictures would make them less confident (Baymard, June 2026, as reported by https://petapixel.com/2026/11/03/ai-generated-product-photos-are-putting-off-online-shoppers-study-finds/; what they say, not what they buy).
+- **Show a real person or a mark** without a right to it, or repeat a cliché about who does which work.
+- **Hide its origin.** The mark in the file stays. Duties to label and rights to the picture differ by market and tool: name them as open for a specialist (`xnm-legal-pack` where it is there).
 
 ---
 

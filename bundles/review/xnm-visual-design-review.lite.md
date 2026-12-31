@@ -74,7 +74,7 @@ A judgement on how something looks needs a picture that was opened. With code or
 | VD-08 | Emphasis is scarce; when everything is bold, nothing is | m |
 | VD-09 | The composition is balanced, or its imbalance serves the hierarchy | m |
 | VD-10 | Density suits the task: neither crowded nor so sparse that related content is split | m |
-| VD-11 | Images and illustrations support the content and do not compete with it | m |
+| VD-11 | Images, illustrations and movement support the content and do not compete with it. Verdict for each: keep, adjust, replace or out, by part 4 of `imagery-and-motion.md` in the references of `xnm-art-direction` | m; M where people decide by it, or it misleads |
 | VD-12 | The screen is consistent with the other screens of the product | M |
 | VD-13 | It could not carry another product's name without anybody noticing (codes GEN-01 to GEN-23) | m; M where recognition is the aim |
 | VD-16 | Pictures and labels, corners inside corners, line breaks, seams and stand-ins hold when enlarged | m |

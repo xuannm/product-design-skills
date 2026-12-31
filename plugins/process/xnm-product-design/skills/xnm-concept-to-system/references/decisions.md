@@ -12,7 +12,7 @@ Each line of the result: decision · value · reason from the concept · rules o
 | Shape | One rule for corners and lines, and where it is broken on purpose | Two parts side by side look like relatives |
 | Depth | What may lie above what, and how it is shown: ground, line or shadow, not all three | Dark theme: still seen |
 | Material and texture | Only when the idea needs one, and where | Text on it stays readable |
-| Icons and pictures | Weight, corners, size; what a picture may show; what stands there when there is none | Next to the text: same weight |
+| Icons and pictures | Weight, corners, size; what a picture may show; what stands there when there is none. How they and motion are chosen: `imagery-and-motion.md` in the references of `xnm-art-direction` | Next to the text: same weight |
 | Motion | What moves and what it explains; durations; what happens with reduced motion | Without it nothing is lost |
 | Interaction | How the parts say "I can be used", focus, selected, busy | Keyboard only |
 | Density | One, or two with a reason: many rows a day against once a week | Targets keep their size |

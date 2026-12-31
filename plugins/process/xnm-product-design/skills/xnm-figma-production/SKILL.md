@@ -56,6 +56,7 @@ This table goes into the hand-over, filled in. Load each **before** the action b
 | `xnm-visual-hierarchy-design`, or `xnm-art-direction` without a look | before a screen that is new or arranged anew | | what is seen first |
 | `references/new-in-system.md` | before a new function in a system that is there | | the ideas compared, what is new and why |
 | `sound-haptic.md` of `xnm-figma-to-prototype` | only when the brief, the specification or the present product has a sound or vibration at a moment of these screens; otherwise this row is left out | | the cues, and where each is marked |
+| `imagery-and-motion.md` in the references of `xnm-art-direction` | only when a photograph, illustration or larger movement is chosen or made; otherwise this row is left out | | where each comes from, what is still open |
 | `xnm-design-system-lint` | after building with a system | | values that are not from it |
 | `critique.md` of `xnm-visual-design-review` | after building, on pictures | | what was corrected |
 

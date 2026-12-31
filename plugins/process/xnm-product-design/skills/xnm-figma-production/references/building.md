@@ -36,7 +36,7 @@ Pages only when there is something for them. A usual order when there is much: s
 Take values from the page itself (sizes, colours, fonts as computed), not from a picture. An import gives a quick picture to compare with; the design is then built from components beside it and the import is removed or marked as reference.
 
 ## Pictures and icons
-Icons as vector shapes, one component each. Photographs as image fills, with a name that says what is in them. No picture yet: a marked empty place with its size.
+Icons as vector shapes, one component each. Photographs as image fills, with a name that says what is in them. Which picture, and where it comes from: `imagery-and-motion.md` in the references of `xnm-art-direction`. No picture yet: a calm stand-in in the right size and tone, its layer named as open, the finished prompt in the hand-over.
 
 ---
 

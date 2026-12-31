@@ -1,6 +1,6 @@
 ---
 name: xnm-art-direction
-description: "Choose which way a product or screen goes, in arrangement and look, from what it is, how and where people use it and how much they must see at once, and turn it into decisions that can be built. Use for which direction suits this product, dense or airy, guided or free, it looks generic, find us a look, redesign the look, three concepts, a look from a moodboard. Not for a small change inside an agreed look (xnm-visual-hierarchy-design), judging a finished screen (xnm-visual-design-review), ideas for functions (xnm-ideation) or tokens and components (xnm-concept-to-system)."
+description: "Choose which way a product or screen goes, in arrangement and look, from what it is, how and where people use it and how much they must see at once, and turn it into decisions that can be built. Use for which direction suits this product, dense or airy, guided or free, it looks generic, find us a look, redesign the look, three concepts, a look from a moodboard, which pictures and movement a page needs, making or replacing them. Not for a small change inside an agreed look (xnm-visual-hierarchy-design), judging a finished screen (xnm-visual-design-review), ideas for functions (xnm-ideation) or tokens and components (xnm-concept-to-system) or the values of one transition (xnm-motion-design-spec)."
 user-invocable: false
 ---
 
@@ -30,6 +30,7 @@ Use without asking what the project has said about its technology and design sys
 | A question which way to go: how it leads, what stands together, how dense; or a new product where this is open | `references/choosing-direction.md` first. Only this asked: answer with it, no picture needed |
 | A brief, an idea | One direction, shown on the hardest real screen. Three only if a choice is asked for: `references/concepts.md` |
 | Pictures or a product they like, or a product of their own | `references/references-and-existing.md` first |
+| A question about pictures or movement: whether, which, how they go together, are they right | `references/imagery-and-motion.md` alone; an agreed look is kept. One is to be made or found: then `references/making-pictures.md` |
 | An approved look and a small wish | No direction. Do the wish |
 
 **Read little, look much.** This page is enough for one screen. The time belongs to the picture: build, open, look, improve.
@@ -39,6 +40,7 @@ Use without asking what the project has said about its technology and design sys
 2. **Find a picture or form that says the content.** Not a style. Best is one in which the content is the picture: the slice of a circle is the tax that is taken off; the page goes down through the river it writes about. Different content gets different form also inside one page.
 3. **Give the main thing the strongest place and ground,** together with its action. Everything else is quieter: the colour that calls belongs only to what waits for the person, and the largest picture never to what is already fine. If there is a way out, it is seen in the picture, not only named. On a phone all this stands in the first view.
 4. **Decide in values:** letters (one family can have character), two or three colours with jobs, corners, distances, how numbers are set. Reasons come from the subject.
+   Photographs, illustrations or movement beyond plain feedback: `references/imagery-and-motion.md` before the first is chosen, `references/making-pictures.md` only when one is made.
 5. **Build it whole,** with real content, large and small window, and with joy in the details: a drawing one looks at twice, a line break that sits, a colour of this season or place.
 6. **Open it and look.** What is seen first? Does it need an explanation? Is a title in one piece, a field a field? Is anything there only to be special? Is everything to be read there at once, not faded in? If it feels wrong and you cannot say why, the page on composition in `xnm-visual-hierarchy-design` has the reasons and the smallest correction. Then enlarged: letters, corners, seams (the page on finish in `xnm-visual-hierarchy-design`). Correct, once or twice. `xnm-browser-check` finds cut text and contrast.
 7. **Say it in a few lines** for the people who go on: `references/brief.md` when several will build from it.
@@ -59,6 +61,7 @@ Use without asking what the project has said about its technology and design sys
 | ART-11 | How it works and is arranged follows from named facts, each seen, said or assumed; the kind of product alone is no reason |
 | ART-12 | A direction says what it gives up, who pays, and which fact would turn it round |
 | ART-13 | Pulls that contradict are separated or decided, never averaged and never added up in points |
+| ART-14 | Each picture and each movement has a job that can be said, or is left out; a photograph is never imitated in code, and nothing generated stands for something real |
 
 ## Weak and strong
 | | Weak | Strong |

@@ -14,6 +14,7 @@ Sort the tools you have by what they do. Names differ between connections and ch
 | New file | an empty file, in drafts or a project | `create_new_file` | ask for the team when there are several |
 | Way back | a named version, a branch | `save_file_version`, `create_branch` | branches only in some plans; no tool is known here that brings an old version back: a person does it in the history |
 | Pictures into the file | images for fills | `upload_assets` | rights to the picture |
+| New pictures in the file | a photograph or illustration made from a prompt | `generate_image`; `generate_vector_illustration` for simple shapes that stay editable | costs credits: ask first, by `making-pictures.md` in the references of `xnm-art-direction` |
 
 **Account.** The seat decides: a view seat reads and may not write, and calls may be limited. Two connected accounts are two lists of tools; use the one that owns the file.
 
