@@ -34,7 +34,6 @@ What is missing does not stop the review: read roles and records from the screen
 | Where one lands, undo or confirm, two people at once | `after-the-action.md`, `behaviour.md` of `xnm-interaction-flow-design` |
 | Schedules, jobs, queues, log | `scheduled-work.md` of `xnm-interaction-flow-design` |
 | Entry forms | `xnm-form-design`, its `form-cases.md` |
-| Record to scan | `dense-screens.md` of `xnm-visual-hierarchy-design` |
 | Empty, partial, refused, long jobs | `data-and-recovery.md` of `xnm-states-and-feedback-design` |
 | A record with many states | `xnm-state-machine-model` |
 | Rules for approval, validity | `xnm-business-rules-decision-model` |

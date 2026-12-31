@@ -401,7 +401,7 @@ First the evidence: pictures of the finished thing, whole, at the right size. Bl
 
 Each line: `pass`, `fail`, or `not checked` with the reason. A fail is corrected at its cause (the component, the variable, the arrangement), then it and whatever the correction touched is looked at again. The better version stays, not the later. Rounds used up: name what is left. The same fault twice: the decision in part 2 is wrong.
 
-**Open only when it is the matter.** In `xnm-visual-hierarchy-design`: record, long form, workplace `dense-screens.md`; noise, cards, depth `surfaces.md`. Else: could be anybody's `generic-patterns.md` here; colours muddy or loud `colour-by-eye.md` of `xnm-color-system`; uneven icons `drawing-and-balance.md` of `xnm-iconography-design`; empty, waiting, failed `how-states-look.md` of `xnm-states-and-feedback-design`; an app, before line 1 of part 2 `platform-look.md` of `xnm-native-prototype`.
+**Open only when it is the matter.** Noise, cards, depth `surfaces.md` of `xnm-visual-hierarchy-design`; could be anybody's `generic-patterns.md` here; colours muddy or loud `colour-with-character.md` of `xnm-color-system`; uneven icons `drawing-and-balance.md` of `xnm-iconography-design`; empty, waiting, failed `how-states-look.md` of `xnm-states-and-feedback-design`; an app, before line 1 of part 2 `platform-look.md` of `xnm-native-prototype`.
 
 **In the hand-over, one line:** "Looked at 390 and 1440. Corrected: the total was smaller than the date. Not checked: movement." An open fail stands in the first sentence. No picture possible: "nobody has seen this yet". It is the maker's own look; passing says nothing about beauty.
 
