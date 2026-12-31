@@ -4,7 +4,7 @@
 Three numbers, X.Y.Z:  Z for corrections and changed text;  Y for new skills, commands or plugins;  X when a skill is renamed or removed.
 It writes VERSION, the version in both manifests of every plugin (for Claude and for ChatGPT) and a dated entry in CHANGELOG.md. Claude Code
 gives installed users a new copy only when this number changes, so bring it to main together with a release and never without one.
-On main, .github/workflows/packages.yml publishes release vX.Y.Z when somebody starts it by hand with the box "release".
+Release vX.Y.Z is published from main by .github/workflows/packages.yml; how it is started stands in docs/ci.md.
 """
 import datetime, json, pathlib, re, sys
 
