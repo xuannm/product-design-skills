@@ -1,0 +1,79 @@
+== choosing 226 | A sentence, the prototype failed, why, goes past the word prototype to the wished result, reasons, and from there to the one skill that gives reasons.
+t 20 30 "Listen for the result, not for the word" b
+box 20 60 170 60 "“The prototype|failed. Why?”"
+line 192 78 250 78 wd>
+t 262 83 "build a prototype" w
+line 192 104 250 118 a>
+box 256 100 90 38 "reasons" o
+line 348 119 376 119 a>
+box 380 100 80 38 "one skill" as
+t 20 176 "Fewest skills that give the whole result." 
+t 20 200 "What can be found out is not asked." q
+
+== design-workflows 232 | Three steps hand on a result. Between them stands a gate where a person decides. A fault found late goes back to the step where it began.
+t 20 30 "Each step hands on a result" b
+box 20 60 104 50 "Needs" a
+box 186 60 104 50 "Flow" a
+box 352 60 108 50 "Prototype" a
+line 126 85 182 85 a>
+line 292 85 348 85 a>
+dot 154 85 9 o
+dot 320 85 9 o
+t 154 128 "you decide" msq
+t 320 128 "you decide" msq
+line 406 114 406 172 72 172 72 114 wd>
+t 240 194 "a fault goes back to where it began" msw
+
+== discovery-plan 236 | Three heaps, known, assumed and unknown. Only what is both uncertain and would change the decision is worth a study.
+t 20 30 "What is worth finding out?" b
+line 70 50 70 190 450 190 q
+box 262 58 180 60 "Study this" a
+box 78 58 176 60 "Leave it:|changes nothing" so
+box 78 124 176 60 "Forget it" so
+box 262 124 180 60 "Test it cheaply|on the way" s
+t 260 212 "would change the decision: more" msq
+t 60 90 "not" esq
+t 60 106 "known" esq
+t 60 160 "known" esq
+
+== prioritization 232 | Four ideas with scores as ranges. The first two overlap, so they are level. One generous guess would turn the order.
+t 20 30 "A score is a range" b
+t 20 74 "Idea A"
+line 150 69 400 69 wk
+dot 310 69 5 w
+t 20 110 "Idea B"
+line 220 105 330 105 ak
+dot 290 105 5 a
+t 20 146 "Idea C"
+line 120 141 190 141 ak
+dot 160 141 5 a
+t 410 74 "a guess" sw
+t 340 110 "measured" sa
+line 110 164 440 164 q>
+t 440 184 "worth more" esq
+t 20 212 "A and B are level. Find out more about A first." s
+
+== ux-roadmap 232 | Three columns, now, next and later. Now holds a detailed problem with owner and measure, later only a rough one. Dates end where knowledge ends.
+t 20 30 "Problems in order, not features by date" b
+t 85 58 "Now" ma
+t 240 58 "Next" mq
+t 395 58 "Later" mq
+box 20 70 136 104 "New users cannot|finish the setup|owner: Mai|measure: day 1" as
+box 172 70 136 104 "Teams lose|track of|changes" s
+box 324 70 136 104 "Work from|abroad?" ds
+line 20 192 460 192 q>
+t 20 214 "sure" sq
+t 460 214 "open" esq
+
+== ux-strategy 240 | Three circles meet: people need it, we can do it, others do not give it. The middle is the place to be. Beside it stands the list of what will not be done.
+t 20 30 "A choice hurts a little" b
+dot 110 100 52 o
+dot 170 100 52 o
+dot 140 150 52 o
+t 90 92 "needed" ms
+t 190 92 "we can" ms
+t 140 186 "others don’t" ms
+dot 140 116 10 a
+line 154 114 262 90 a>
+t 268 90 "here" a
+box 270 112 186 84 "We will not:|serve everybody|be the cheapest" ow
