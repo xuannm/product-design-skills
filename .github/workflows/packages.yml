@@ -12,6 +12,7 @@ on:
       - "plugins/**"
       - ".claude-plugin/**"
       - "tools/build_packages.py"
+      - "tools/one_skill.py"
       - ".github/workflows/packages.yml"
   workflow_dispatch:
 
@@ -104,6 +105,6 @@ jobs:
           version = pathlib.Path("VERSION").read_text().strip()
           entry = re.search(r"(?ms)^## %s \([^)]*\)\n(.*?)(?=^## |^---|\Z)" % re.escape(version), pathlib.Path("CHANGELOG.md").read_text(encoding="utf-8"))
           print(entry.group(1).strip())
-          print("\nFiles ending in -claude.zip are for Claude, files ending in -chatgpt.zip for ChatGPT. The README says how to install them.")
+          print("\nFiles ending in -claude.zip are for Claude, files ending in -chatgpt.zip for ChatGPT, files ending in -gemini.zip for the Gemini app and other assistants that take one skill. The README says how to install them.")
           EOF
           gh release create "v$version" dist/* --target "$GITHUB_SHA" --title "$version" --notes-file "$RUNNER_TEMP/notes.md" --latest

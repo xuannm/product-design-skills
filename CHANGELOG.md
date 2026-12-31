@@ -6,6 +6,8 @@ Versions have three numbers: the last for corrections, the middle when something
 
 A review, a process and a service go deeper, the look is judged and chosen with reasons, and the library costs less to load.
 
+- **What each skill is at heart:** a page explains [the research skills](docs/skills/research.md) one by one: the question, how it works and why, what it is not for, an example. Other groups follow.
+- **For the Gemini app and other assistants that take one skill:** each release has a third file, `xnm-product-design-gemini.zip`, the library as one skill within the limits of that app. The README also says how to install in GitHub Copilot, VS Code, Cursor and Gemini CLI. Not tried in the Gemini app itself.
 - **New to do with it:** choose between several designs, design an AI agent from the start, draw a process as BPMN and have every way through it checked, redesign a service and not only map it, read what product figures say.
 - **Rules by market:** the legal and privacy packs now say what holds where, with source and date; Vietnam is in both.
 - **Seen anew:** pictures in the README, the method in pictures, and a full page inside the plugin.

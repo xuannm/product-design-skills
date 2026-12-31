@@ -60,6 +60,18 @@ for platform in bp.PLATFORMS:
         link.create_system, link.external_attr = 3, 0o120777 << 16
         z.writestr(link, "/etc/hosts")
     case(platform + ": symbolic link", any("symbolic link" in x for x in bp.check_archive(buf.getvalue(), PLUGIN, platform)[0]))
+one = bp.package(PLUGIN, bp.ONE)
+case("gemini: a sound package passes", not bp.check_archive(bp.archive(one), PLUGIN, bp.ONE)[0])
+case("gemini: two builds give the same bytes", bp.archive(one) == bp.archive(bp.package(PLUGIN, bp.ONE)))
+TEXT = "\n".join(v.decode("utf-8") for v in one.values())
+LEFT = bp.one_skill.settings()[1]
+NAMES = {p.parent.name for p in (PLUGIN / "skills").glob("*/SKILL.md")} - set(LEFT) - {bp.one_skill.settings()[0]}
+case("gemini: every skill that is not left out is in it, once", all(TEXT.count("# Skill: %s\n" % s) == 1 for s in NAMES))
+case("gemini: what is left out is named with its reason", all("`%s` (needs %s)" % x in one["SKILL.md"].decode("utf-8") for x in LEFT.items()))
+case("gemini: SKILL.md not in the main folder", reported({("x/" + k): v for k, v in one.items()}, bp.ONE, "main folder"))
+case("gemini: a skill missing", reported({k: v for k, v in one.items() if k != sorted(one)[-1]}, bp.ONE, "missing"))
+case("gemini: too many files", reported({**one, **{"x%d.md" % i: b"" for i in range(101)}}, bp.ONE, "at most 100"))
+case("gemini: a format the app may refuse", reported({**one, "a.zip": b""}, bp.ONE, "neither .md nor .txt"))
 HEAD = b"---\nname: a\ndescription: \"b\"\nuser-invocable: false\n---\n"
 BODY = b"\n```\n---\nuser-invocable: false\n---\n```\n"
 case("chatgpt: the field that hides a skill in Claude Code is taken from the head only",

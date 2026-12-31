@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Which research skill answers what</title>
+<link rel="stylesheet" href="pictures.css">
+<style>
+.map { display:grid; grid-template-columns:104px 1fr 1fr; gap:10px }
+.top { font-size:15px; font-weight:600; padding:0 0 2px 18px } .top span { font-weight:400; color:var(--soft) }
+.side { font-size:15px; line-height:20px; font-weight:600; align-self:center }
+.q { background:var(--panel); border-radius:12px; padding:14px 18px 13px; display:grid; grid-template-columns:1fr 1fr; gap:4px 18px; align-content:start }
+.q p, .go p { font-size:14px; line-height:19px } .q .skill, .go .skill { display:block; color:var(--accent); font-size:12.5px; line-height:19px }
+.alone { grid-column:2 / 4; border:2px dashed var(--line); border-radius:12px; padding:11px 18px; display:grid; grid-template-columns:1fr 1fr; gap:4px 28px }
+.alone p { font-size:14px; line-height:19px } .alone .skill { display:block; line-height:19px }
+.then { margin:20px 0 9px; font-size:15px; font-weight:600 } .then span { font-weight:400; color:var(--soft) }
+.go { display:grid; grid-template-columns:repeat(4,1fr); border-radius:12px; overflow:hidden; background:var(--fill); color:var(--on) }
+.go div { padding:14px 16px 14px } .go div + div { border-left:1.5px solid var(--on-soft) } .go .skill { color:var(--on); white-space:normal } .go b { font-size:16px } .go p { color:var(--on-soft); margin:2px 0 6px }
+.narrow .map { grid-template-columns:1fr; gap:8px } .narrow .top, .narrow .side.w { display:none } .narrow .q { grid-template-columns:1fr; gap:8px } .narrow .alone { grid-column:auto; grid-template-columns:1fr; gap:8px } .narrow .side { margin-top:6px }
+.narrow .go { grid-template-columns:1fr } .narrow .go div + div { border-left:0; border-top:1.5px solid var(--on-soft) }
+.kind { display:none } .narrow .kind { display:block; font-size:13px; font-weight:600; color:var(--soft) }
+</style>
+<body data-wide="900" data-narrow="390">
+<div class="map">
+  <div class="side w"></div><div class="top">Why, and what goes wrong <span>· a few people</span></div><div class="top">How many, how much <span>· many people</span></div>
+  <div class="side">What people say</div>
+  <div class="q"><div class="kind">Why · a few people</div><p>What is it like?<span class="skill">xnm-user-interviews</span></p><p>And over weeks?<span class="skill">xnm-diary-study</span></p></div>
+  <div class="q"><div class="kind">How many · many people</div><p>How many think so?<span class="skill">xnm-survey-design</span></p><p>What belongs together?<span class="skill">xnm-card-sorting</span></p></div>
+  <div class="side">What people do</div>
+  <div class="q"><div class="kind">What goes wrong · a few people</div><p>Can they use it, and what stops them?<span class="skill">xnm-usability-test-plan</span></p></div>
+  <div class="q"><div class="kind">How many · many people</div><p>Where do they leave?<span class="skill">xnm-behavior-analytics-<wbr>review</span></p><p>Can they find it?<span class="skill">xnm-tree-testing</span></p><p>Which version is better?<span class="skill">xnm-ab-test-plan</span></p></div>
+  <div class="side">Without people</div>
+  <div class="alone"><p>How do others solve it?<span class="skill">xnm-design-benchmark-research</span></p><p>Where would a newcomer get stuck?<span class="skill">xnm-cognitive-walkthrough-goms</span></p></div>
+</div>
+<p class="then">Then <span>from what came in to what changes</span></p>
+<div class="go">
+  <div><b>Read it</b><p>themes, figures</p><span class="skill">xnm-qualitative-analysis</span><span class="skill">xnm-ux-statistics</span></div>
+  <div><b>Join it</b><p>sources that agree or not</p><span class="skill">xnm-research-synthesis</span></div>
+  <div><b>Doubt it</b><p>does it carry the decision?</p><span class="skill">xnm-research-review</span></div>
+  <div><b>Use it, keep it</b><p>people, journeys, measures</p><span class="skill">xnm-persona-jtbd</span><span class="skill">xnm-journey-map-<wbr>service-blueprint</span><span class="skill">xnm-ux-metrics-heart</span><span class="skill">xnm-findings-presentation</span><span class="skill">xnm-research-repository</span></div>
+</div>
+</body>
+</html>
