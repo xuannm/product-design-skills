@@ -1,6 +1,6 @@
 # Research: from a question to a decision
 
-Say what you want to know, or hand over what you have. Nobody has to name a method.
+Say what you want to know, or hand over what you have. Nobody has to name a method. How each method works and why stands in [research skills explained](skills/research.md).
 
 ## What to say
 | You have | Say | You get |

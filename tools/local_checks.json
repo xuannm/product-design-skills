@@ -1,5 +1,23 @@
 {
  "entry": "xnm",
+ "one_skill": {
+  "leave_out": {
+   "xnm-figma-production": "a connection to Figma",
+   "xnm-figma-english-editor": "a connection to Figma",
+   "xnm-design-baseline": "a connection to Figma",
+   "xnm-design-change-log": "a connection to Figma",
+   "xnm-design-release-notes": "a connection to Figma",
+   "xnm-design-system-lint": "a connection to Figma",
+   "xnm-ui-pixel-qa": "a connection to Figma",
+   "xnm-review-publisher": "a connection to Figma or another workplace of the team",
+   "xnm-browser-check": "a browser it can steer",
+   "xnm-native-prototype": "a developer's computer",
+   "xnm-prototype-device-packaging": "a developer's computer"
+  },
+  "join": {
+   "xnm-analysis": ["xnm-business-process-model", "xnm-business-rules-decision-model", "xnm-domain-model", "xnm-nonfunctional-requirements", "xnm-requirements-analysis", "xnm-sequence-model", "xnm-state-machine-model", "xnm-use-case-model"]
+  }
+ },
  "pack_wide": ["law-and-standards", "design-by-market", "robot-core", "type-companion", "type-drones", "type-field", "type-home", "type-humanoid", "type-industrial", "type-logistics", "type-medical-care", "type-public"],
  "confusable": [
   [
@@ -352,6 +370,16 @@
    "repository",
    "Pictures of the documentation fit their sources and name real skills",
    "tools/draw_pictures.py --check"
+  ],
+  [
+   "repository",
+   "The pages that explain the skills have a card for every skill of their area",
+   "tools/check_skill_pages.py"
+  ],
+  [
+   "repository",
+   "Tests of the check of these pages",
+   "tools/test_check_skill_pages.py"
   ],
   [
    "repository",

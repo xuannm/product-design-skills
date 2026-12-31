@@ -114,6 +114,47 @@ codex plugin add xnm-product-design@product-design-skills
 </details>
 
 <details>
+<summary><b>GitHub Copilot, VS Code, Cursor, Gemini CLI</b></summary>
+
+**GitHub Copilot CLI**
+
+```
+copilot plugin marketplace add xuannm/product-design-skills
+copilot plugin install xnm-product-design@product-design-skills
+```
+
+**VS Code:** open the Command Palette, choose **Chat: Install Plugin from Source** and enter `https://github.com/xuannm/product-design-skills`.
+
+**Cursor,** with [Node.js](https://nodejs.org) installed:
+
+```
+npx skills add xuannm/product-design-skills --skill '*' -a cursor -g
+```
+
+**Gemini CLI**
+
+```
+gemini skills install https://github.com/xuannm/product-design-skills --path plugins/process/xnm-product-design/skills
+```
+
+The three commands were tried on 31 December 2026 and brought in every skill. The way through VS Code comes from its documentation and was not tried.
+
+</details>
+
+<details>
+<summary><b>Gemini app, and assistants that take one skill</b></summary>
+
+1. Download `xnm-product-design-gemini.zip` from the [latest release](https://github.com/xuannm/product-design-skills/releases/latest). Do not unpack it.
+2. Open [gemini.google.com](https://gemini.google.com) on a computer. On the page **Skills** choose **Create** → **Upload**, pick the file, then **Create**.
+3. Start a new chat and say what you need. The skill can also be picked with `/`.
+
+The whole library is one skill here, because Gemini takes one skill in an upload. Most scripts are left out: what they would have checked is reported as not checked. Skills that need a connection to Figma, a browser to steer or a developer's computer are not in it.
+
+For the assistant of your organisation: if it takes a skill with a `SKILL.md`, give it the same file. If it takes only documents, unpack the file, add its contents as knowledge, and put the text of `SKILL.md` into the instructions.
+
+</details>
+
+<details>
 <summary><b>Any other assistant, or no way to install</b></summary>
 
 Attach a file from [`bundles/`](bundles) to your chat. Each file is one complete skill. An assistant that can open repositories finds its instructions in [AGENTS.md](AGENTS.md).
@@ -231,6 +272,7 @@ One plugin holds the general skills and all packs. A pack adds what its field ne
 | Topic | Guide |
 | --- | --- |
 | How it works and why, in pictures | [The method](docs/method.md) |
+| What each skill is at heart, and why | [Research skills](docs/skills/research.md); other groups follow |
 | How to ask, with many examples | [Asking in plain words](docs/asking.md) |
 | A job of several steps, from a brief to the handover | [Workflows](docs/workflows/README.md), [for designers](docs/workflows/designer-guide.md), [for design leads](docs/workflows/lead-guide.md) |
 | A first review, shown in full | [Example](docs/examples/first-review/README.md) |

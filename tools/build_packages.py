@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Build one installable package per plugin and platform.
 
-    python tools/build_packages.py            write dist/<plugin>-claude.zip, dist/<plugin>-chatgpt.zip, SHA256SUMS and report.json
+    python tools/build_packages.py            write dist/<plugin>-claude.zip, dist/<plugin>-chatgpt.zip,
+                                              dist/<plugin>-gemini.zip, SHA256SUMS and report.json
     python tools/build_packages.py --version 1.2.0   also fail unless every plugin.json is at that version (used for a release tag)
     python tools/build_packages.py --verify <dist>   check finished archives on disk: sums, report, commit and content. Used before a release
     python tools/build_packages.py --check    validate the manifests and test-build every package in memory; write nothing
@@ -12,6 +13,8 @@ plugins/ stays the only source. A package holds the same skill files, byte for b
 - ChatGPT: plugin.json at the root of the archive (Agent Plugins 1.0.0, with the settings under extensions.com.openai), skills/, README.md,
   LICENSE and any CHANGELOG.md. Commands are left out: Agent Plugins 1.0.0 has two component types, skills and MCP servers. The line
   `user-invocable: false` at the head of a skill is left out too: it keeps a skill out of the menu of Claude Code and is no field of Agent Skills
+- Gemini: no plugin but one skill that holds the others as text files, made by tools/one_skill.py. For the Gemini app, which takes one skill in an
+  upload, and for any other assistant that takes one skill or a set of text files
 - README.md: links that leave the plugin folder are turned into links to the repository, because an archive holds one plugin only
 
 The same commit gives the same bytes: files are sorted, stored without compression and carry one fixed date.
@@ -23,9 +26,12 @@ Rules checked, with the page each comes from (read 27 December 2026):
 - https://claude.com/docs/plugins/overview  and  /docs/plugins/platform-support           one .claude-plugin/plugin.json, 200 MB, 5,000 files
 This is package validation. It does not show that a plugin installs: tools/install_test.py does that for the two command-line tools.
 """
-import hashlib, io, json, pathlib, re, subprocess, sys, zipfile
+import hashlib, importlib.util, io, json, pathlib, re, subprocess, sys, zipfile
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+_spec = importlib.util.spec_from_file_location("one_skill", ROOT / "tools" / "one_skill.py")
+one_skill = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(one_skill)
 PLUGINS, DIST = ROOT / "plugins", ROOT / "dist"
 SCHEMA = "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json"
 PORTABLE = {"$schema", "name", "version", "description", "author", "homepage", "repository", "license", "keywords", "extensions"}
@@ -38,8 +44,9 @@ SKIP_DIRS, SKIP_SUFFIX = {"__pycache__", ".git"}, {".pyc", ".pyo"}
 DEVELOPMENT = re.compile(r"(^|/)(\.git|\.github|\.claude|\.env[^/]*|\.npmrc|\.netrc|node_modules|__pycache__|evals|dist|AGENTS\.md|CLAUDE\.md|\.DS_Store)(/|$)|\.(pem|key|p12|pyc)$")
 SECRET = re.compile(rb"gh[pousr]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{40,}|sk-(?:ant-|proj-)?[A-Za-z0-9_-]{32,}|AKIA[0-9A-Z]{16}|xox[abprs]-[A-Za-z0-9-]{20,}|-----BEGIN [A-Z ]*PRIVATE KEY-----")
 MAX_FILES, MAX_BYTES = 5000, 200 * 1024 * 1024
+ONE = "gemini"                                         # one skill for assistants without plugins
 LINK = re.compile(r"(\]\()((?:\.\./)+)([^)\s]+)(\))")
-PLATFORMS = ("claude", "chatgpt")
+PLATFORMS = ("claude", "chatgpt")                     # packages that are plugins
 HIDDEN = re.compile(rb"\A(---\n(?:(?!---\n).*\n)*?)user-invocable: false\n")      # only in the head of a SKILL.md, never in its text
 FIELDS = {"name", "description", "license", "compatibility", "metadata", "allowed-tools"}      # Agent Skills
 
@@ -137,6 +144,8 @@ def skill_files(plugin, platform="claude"):
 
 def package(plugin, platform):
     """Return {path in archive: bytes} for one plugin and platform."""
+    if platform == ONE:
+        return one_skill.package(plugin)
     files = skill_files(plugin, platform)
     for name in DOCS:
         if (plugin / name).exists():
@@ -189,6 +198,10 @@ def check_archive(data, plugin, platform):
     for i in infos:
         if i.external_attr >> 16 & 0o170000 == 0o120000:
             say("%s is a symbolic link" % i.filename)
+    if platform == ONE:
+        for m in one_skill.check(files, plugin):
+            say(m)
+        return out, ["SKILL.md"], len(files)
     want = {"claude": ".claude-plugin/plugin.json", "chatgpt": "plugin.json"}[platform]
     manifests = [n for n in files if pathlib.PurePosixPath(n).name == "plugin.json"]
     if manifests != [want]:
@@ -244,7 +257,7 @@ def run():
         problems += check_manifests(plugin)
         if any(p.startswith(plugin.name + ": plugin.json: repository") for p in problems):
             continue
-        for platform in PLATFORMS:
+        for platform in PLATFORMS + (ONE,):
             data = archive(package(plugin, platform))
             if data != archive(package(plugin, platform)):
                 problems.append("%s-%s.zip: two builds differ" % (plugin.name, platform))
@@ -264,7 +277,7 @@ def verify(folder, commit=""):
         return ["%s holds no report.json or no SHA256SUMS" % folder], {}
     report, out, plugins = load(folder / "report.json"), [], {p.name: p for p in plugin_dirs()}
     sums = dict(reversed(line.split("  ", 1)) for line in (folder / "SHA256SUMS").read_text(encoding="utf-8").split("\n") if line)
-    found, want = {p.name for p in folder.glob("*.zip")}, {"%s-%s.zip" % (p, x) for p in plugins for x in PLATFORMS}
+    found, want = {p.name for p in folder.glob("*.zip")}, {"%s-%s.zip" % (p, x) for p in plugins for x in PLATFORMS + (ONE,)}
     out += ["%s is missing" % n for n in sorted(want - found)] + ["%s belongs to no plugin" % n for n in sorted(found - want)]
     if set(sums) != found or {r["file"] for r in report["packages"]} != found:
         out.append("SHA256SUMS, report.json and the folder do not name the same archives")
@@ -299,7 +312,7 @@ def main():
     for p in problems:
         print("FAIL", p)
     skills = sum(r["skills"] for r in rows if r["platform"] == "chatgpt")
-    print("%d packages for %d plugins, %d skills in each platform's set: %s" % (len(rows), len(rows) // 2, skills, "VALID" if not problems else "%d FAILURES" % len(problems)))
+    print("%d packages for %d plugins, %d skills in the sets for Claude and ChatGPT: %s" % (len(rows), len({r["plugin"] for r in rows}), skills, "VALID" if not problems else "%d FAILURES" % len(problems)))
     if problems or "--check" in sys.argv:
         return 1 if problems else 0
     DIST.mkdir(exist_ok=True)
