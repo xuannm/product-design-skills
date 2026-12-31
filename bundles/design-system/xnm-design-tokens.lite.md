@@ -61,7 +61,7 @@ Use without asking what the project says about its technology and design system 
 | Code | Rule |
 |---|---|
 | TOK-01 | Components and screens use semantic or component tokens, never reference tokens or raw values, save for listed exceptions with an end (a colour that is content, a logo, a data scale) |
-| TOK-02 | Every token name follows the one naming pattern, in the same order |
+| TOK-02 | Every token name follows the pattern of its tier, in the same order |
 | TOK-03 | Semantic names describe purpose, not appearance |
 | TOK-04 | Every semantic token has a value in every theme and mode |
 | TOK-05 | Theme dimensions (colour mode, density, brand) combine without a token per combination; where two set the same token, the order is written and people's own settings come last and win |
@@ -213,7 +213,7 @@ So a part of the page with another theme (dark band, preview of a brand, embedde
 :root, .brand-b { --action: var(--brand-action-light); }
 [data-theme="dark"], [data-theme="dark"] .brand-b { --action: var(--brand-action-dark); }
 ```
-A light area inside a dark page needs a mark of its own for light. Have these selectors written by the export, not by hand, and try brand and mode nested both ways.
+A light area inside a dark page needs a mark of its own for light. `token_tool.py export --to css` writes themes for a **whole page** (marks on the root element) and does not repeat dependent roles for nested areas: let the project's own build write these selectors, or add them, and try brand and mode nested both ways.
 
 Sign of this fault: raw values change in the area, buttons do not. Other platforms and design tools resolve by their own rules: try one nested area on each before the architecture is called done. What leaves the area in the document (menus, dialogs, tooltips drawn at the end of the page) loses its theme unless it is handed on.
 

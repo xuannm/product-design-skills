@@ -60,7 +60,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 | THM-01 | Dimensions of variation are independent and combine through tokens |
 | THM-02 | Themes change token values only; structure, behaviour and accessibility of components are shared. Platforms keep their own habits, by `across-platforms.md` |
 | THM-03 | A written theme contract lists required tokens and the constraints every theme must meet |
-| THM-04 | Every theme passes the contrast pairs in every colour mode |
+| THM-04 | Every theme passes the contrast pairs in every colour mode and contrast setting |
 | THM-05 | At least two strongly different themes are maintained as references and tested with every component |
 | THM-06 | Status colours keep their meaning and stay distinguishable from brand colours in every theme |
 | THM-07 | The user's system preference for dark mode and contrast is followed unless the user chooses otherwise |

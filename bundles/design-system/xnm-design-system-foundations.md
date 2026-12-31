@@ -53,7 +53,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
    **Let the foundations fit each other:** order in which they are decided, equal in number or equal to the eye, where an optical correction lives: `references/foundations-together.md`.
 5. **Choose what to build first** from the inventory: the elements used most, that vary most, and that carry the most risk (forms, buttons, colour and type). Plan a first release small enough to ship in weeks and to be adopted by one real product team.
 6. **Choose the operating model:** a central team, contributors from product teams, or a mix; who decides; who maintains code and design libraries. See `xnm-design-system-governance`.
-7. **Decide what is shared and what is not.** One source of truth for tokens; components in design and in code named and structured alike; products may extend but not fork silently. One library or several, how many layers, who owns what: read `references/architecture.md`. What each layer answers for, what may depend on what, too much or too little abstraction, where others may extend: `references/layers.md`. Facts that stand nowhere (which side leads, who decides, agreed exceptions), or a configuration file of the project: read `references/design-config.md`.
+7. **Decide what is shared and what is not.** One source of truth for tokens; components in design and in code named and structured alike; products may extend but not fork silently. One library or several, how many layers, who owns what, building on somebody else's library: read `references/architecture.md`. What each layer answers for, what may depend on what, too much or too little abstraction, where others may extend: `references/layers.md`. Facts that stand nowhere (which side leads, who decides, agreed exceptions), or a configuration file of the project: read `references/design-config.md`.
 8. **Plan adoption** with the first team: migration path, support, and how feedback returns.
 9. **Write the roadmap** in releases, each with what ships, who adopts it and what is measured.
 
@@ -172,7 +172,7 @@ Recommended cut in a picture or five lines · why not smaller, why not larger ·
 ## Use
 1. Name the system, its version and where its truth lies, in half a sentence. Two sources disagree: show both with place and date, ask which holds; a confirmed entry is not overwritten by a message.
 2. Take what the task needs: rules, parts, tokens, limits, open points. Unknown stays unknown.
-3. What the project has agreed goes before general advice, exceptions too. Raise it again only for access, safety, law or loss.
+3. What the project has agreed goes before general advice, exceptions too. Raise it again only for accessibility, safety, law or loss.
 
 ## The workbook
 `assets/Design-System-Config.xlsx`, and `.example.xlsx` with an invented system. Not reachable: `python scripts/tech_book.py template Design-System-Config.xlsx`; no Python: `templates/design-system/` of the repository, or a table with the same headings. Own workbooks, headings and languages work too.
@@ -248,7 +248,7 @@ Order of importance: same meaning and behaviour, then same role in the hierarchy
 |---|---|---|
 | line height of a script against the step of 4 or 8 | marks above and below are not cut | round the height of the **block** to the step, not the line |
 | corner of the brand against dense tables | the content is not clipped | full corner on the outside, small or none inside |
-| brand colour against contrast | the limit | brand on large areas and marks, a darker relative for text and controls |
+| brand colour against contrast | the limit | brand on the logo, decoration and large areas; a darker relative for text, controls and icons that carry meaning |
 | density against targets | the target | the visible part shrinks, the area that answers does not; areas may not overlap |
 | level by shadow against a dark theme | the level is seen | another means in that theme, same role |
 | motion with character against reduced motion | the person's setting | same change of state, no travel |

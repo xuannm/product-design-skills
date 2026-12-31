@@ -35,7 +35,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 | What to improve, doubles, missing variants, wrong roles, reuse, proposals with their effect | `references/analysis.md`, with `scripts/system_map.js` and `scripts/system_map.py` |
 | How the system stands, design debt, health in numbers | `references/audit-and-health.md` |
 | One change, a move from old to new, "may we delete this" | `references/change-and-migration.md` |
-| Large replacements, versions and compatibility, moves that got stuck, retiring | `references/living-system.md` |
+| Large replacements, versions, two majors at once, teams that do not move, two systems becoming one, retiring | `references/living-system.md` |
 | Who decides, contributions of different size, two teams want opposite things, exceptions, escalation | `references/rights-and-exceptions.md` |
 | Two good aims against each other; keep the rule, allow an exception or change the system | `references/trade-offs.md` |
 | Design and code differ, which one leads | `references/design-and-code.md` |
@@ -93,7 +93,7 @@ Open the page of the question, not all of them.
 | DSG-11 | A share names what was looked at, out of what, and what could not be opened; a part is never reported as the whole |
 | DSG-12 | Nothing shared is published, replaced, renamed or deleted without its owner's yes |
 | DSG-13 | A proposed change says what it solves, which places, parts and screens it touches, what could not be counted and who decides |
-| DSG-14 | Safety, law, honest information and the agreed level of access are floors: no exception and no trade-off goes below them |
+| DSG-14 | Safety, law, honest information and the agreed level of accessibility, and no loss of data or money without warning are floors: no exception and no trade-off goes below them |
 | DSG-15 | A trade-off names what is given up, who bears it, and how and until when it can be undone |
 | DSG-10 | Users have one support channel with a response-time target and a visible roadmap |
 
@@ -216,14 +216,14 @@ The script finds, a person decides. Open one real place of each before it become
 
 | Group | Is one when | Is none when | Answer |
 |---|---|---|---|
-| **DUP** doubles | a change to one would always be right for the other | they look alike and mean different things, or change for different reasons | keep the one with more states, better access and wider use; carry over what only the other can; **or keep both and say in the documentation when which** |
+| **DUP** doubles | a change to one would always be right for the other | they look alike and mean different things, or change for different reasons | keep the one with more states, better accessibility and wider use; carry over what only the other can; **or keep both and say in the documentation when which** |
 | **GAP** hole in the grid | the neighbours have it and the case occurs | the combination makes no sense: write it down as not allowed | draw it, or `not_allowed` |
 | **GAP** same change by hand, detached parts | several teams or screens need the same thing | one designer's habit; the part could do it and nobody knew | ask what they needed; then the order in `variants.md` of `xnm-component-spec`: mode, text, swap, on and off, slot, variant, own part. Or explain what exists |
 | **ROL** wrong role | the token's purpose and its place differ, also when the colour is right today | the system allows it in writing | the role that fits; if none does, that is a missing role, not a wrong choice |
 | **REU** built by hand like a part | same purpose as the part | purpose differs | use the part; first ask why it was not used |
 | **REU** same build, no part | one purpose, several products or many screens | alike by chance; a list on one screen | see below |
 
-**Right colour, wrong role** is the fault that hides best: it looks sound until a theme, a brand or one of the two roles changes. Say in which mode it shows; `impact` with `rebind` compares the values. Text roles on fills, border roles as grounds, a status colour as decoration, `on-` colours away from their ground, the token of one part inside another.
+**Right colour, wrong role** is the fault that hides best: it looks sound until a theme, a brand or one of the two roles changes. Say in which mode it shows; `impact` with `rebind` compares the values. Text roles on fills, border roles as backgrounds, a status colour as decoration, `on-` colours away from their background, the token of one part inside another.
 
 **Where a repeated build belongs**
 | Seen | Becomes |
@@ -232,7 +232,7 @@ The script finds, a person decides. Open one real place of each before it become
 | again and again in one product, with its content | a recipe of that product, made of the system's parts |
 | in several products, free of their content | a part of the system: `xnm-component-spec` |
 
-A part that needs a new switch for each user was the wrong one: take it apart again, let each case keep what it needs, then look for what is really common. Two copies cost less than one wrong part.
+A part that needs a new property for each user was the wrong one: take it apart again, let each case keep what it needs, then look for what is really common. Two copies cost less than one wrong part.
 
 **Certain** is only what was read (a raw value, a variable that is gone). **Likely** needs one look, **ask** needs a person who knows the purpose. Do not raise a level because the number is large.
 
@@ -290,7 +290,7 @@ Write down before the first finding: which files, pages, products, code; which n
 |---|---|---|
 | read | from the file, variables, code | is, has, count |
 | seen | from a picture | looks like; no names, bindings, detached parts |
-| not reached | no accessibility, not given | not checked. Never "missing", never "fine" |
+| not reached | could not be opened, or was not given | not checked. Never "missing", never "fine" |
 | not known | who else uses it, why it is so | a question with a name |
 
 Part of a library read is part of an audit, and is called that in the first line.
@@ -302,7 +302,7 @@ Only as wide as the question. For each thing: ID that stays · name · kind (tok
 | Kind | Look for | Tool | Easily wrong |
 |---|---|---|---|
 | Tokens | doubles, broken or circular references, missing themes, typed values, skipped layers, old ones still in use | `token_tool.py check`, `inventory` | two roles with one value are two decisions |
-| Use | the same change by hand, detached parts, roles used against their purpose, frames built like a part; on running pages colours, sizes, distances outside the scale | `system_map.py find`: `analysis.md`; `xnm-browser-check` with the project's scales | a repetition is a question, not a fault |
+| Use | the same change by hand, detached parts, roles used against their purpose, frames built like a part; on running pages colours, sizes, distances outside the scale | `system_map.py find`: `analysis.md`; on a running page `xnm-browser-check`, as far as it has checks for the project's scales | a repetition is a question, not a fault |
 | Components | two for one purpose, variants nobody needs, missing states, own copies | `component_tool.py variants`, `similar` in `xnm-component-spec` | alike in look is not alike in purpose |
 | Look | nearly equal sizes, distances, colours, icons | counting, then eyes | an exception with a reason |
 | Behaviour | the same act behaves in two ways; focus, errors, undo | walk the main tasks | platforms may differ |
@@ -504,14 +504,14 @@ Sources, read on 31 December 2026: what the link between part and code does: [Fi
 
 # Changing a system that is running
 
-Read for versions, compatibility, large replacements, moves that got stuck, debt from moving. One single change, its reach and the way over: `change-and-migration.md`; read that first.
+Read for versions, compatibility, two majors at once, large replacements, teams that do not move, two systems becoming one, debt from moving, retiring. One single change, its reach and the way over: `change-and-migration.md`; read that first.
 
 ## 1. What a version promises
 | Has its own number | Promise |
 |---|---|
 | tokens, icons | names stay; same purpose for the same name |
 | parts in code | the public list of `component-contract.md` (`xnm-component-spec`) |
-| design library | names, properties, what stays of changes by hand; **states which code version it shows**, since the tool forces no version on its users |
+| design library | names, properties, what stays of changes by hand; **states which code version it shows**; an update can be put off, but new inserts come from the published version (below) |
 | patterns, documentation | date and status |
 
 **One number for all parts, or one each?** One for all: tested together, easy to say, one break concerns everybody. One each only with many unlike products that move at their own speed: then name sets that were tried together, and expect two versions of one part in one page. Tokens and icons can go alone.
@@ -570,9 +570,9 @@ Whether four in ten are stuck or the last one. Many at once is seldom their faul
 After a merger, or when two grew side by side.
 1. **Should they?** Same people using both, or shared teams and plans: yes. Users and plans never meet: leave them apart, share at most floors and tokens.
 2. **No winner as a whole.** For each layer choose the better *contract*: names of roles from one, table from the other. One named person decides; otherwise it is decided by who is larger.
-3. **Roles before parts.** Map both sets to shared roles and give both libraries the shared values: they look related before one part has moved. What has no partner is a gap or a purpose the other lacks.
+3. **Roles before parts.** Map both sets to shared roles and give both libraries the shared values: they look related before one part has moved. Here the look goes first, by values only and as a release of its own; the parts follow without a second change of look. The rule of part 2 stands: never both in one step. What has no partner is a gap or a purpose the other lacks.
 4. **Then parts, by task,** those people meet in both products first; by the ways in part 2.
-5. From the day of the decision neither old one takes additions. Each keeps an end and a keeper until then.
+5. From the day of the decision new needs go into the joined system; the old ones get repairs only. Each keeps an end and a keeper until then.
 
 ## 6. Three debts, kept apart
 | | Is | Interest |
@@ -618,12 +618,12 @@ One name for each cell; a group is heard, a person decides.
 | Change | Decides | Must be heard | May stop it |
 |---|---|---|---|
 | repair, contract kept | keeper of the part | | |
-| addition, default as before | keeper of the part | design, code, accessibility | accessibility |
-| new part or role | keeper of the system | teams who need it, teams who will get it | accessibility, whoever has to keep it |
+| addition, default as before | keeper of the part | design, code, accessibility | whoever answers for accessibility |
+| new part or role | keeper of the system | teams who need it, teams who will get it | whoever answers for accessibility or has to keep it |
 | breaking | keeper of the system, with a plan for moving | all who use it, as far as known | a team that is harmed and has no way over: until there is one |
 | meaning of a sign, core pattern | keeper of the system with product leads | support, research | |
-| brand | owner of the brand | keeper of the system | accessibility |
-| departing locally from a "must" that is no floor | keeper of the rule | the team | accessibility |
+| brand | owner of the brand | keeper of the system | whoever answers for accessibility |
+| departing locally from a "must" that is no floor | keeper of the rule | the team | whoever answers for accessibility |
 | departing locally from a "should" | **the team**, in writing | | |
 
 **A stop carries its reason and the condition under which it ends.** Whoever decides is the one who answers for what follows; a right without the duty to keep it going is only a veto.
@@ -657,11 +657,12 @@ The largest product is not right by size: its case is often the best known and l
 | Could the next team say the same? | then it is a change of the system, not an exception |
 | Can it be taken back, by whom, when? | day, name, sign |
 
-**Asked to go below a floor** (accessibility, law, honest information, safety): the system does not grant it, whatever the date. Say what *can* ship by then: a brand colour that is too pale stays on large areas and marks, and a darker relative carries text and controls; a part that is not accessible waits, or the older one stays. If somebody ships it anyway, that is a **known defect** accepted by the person who answers for law and risk, by name, with a day for the repair. It is not an exception and never stands in that register.
+**Asked to go below a floor** (`trade-offs.md`, part 2): the system does not grant it, whatever the date. Measure first: text needs 4.5 : 1, large text, controls and icons that carry meaning 3 : 1 (WCAG 2.2, level AA). Then say what *can* ship by then: a brand colour that is too pale stays on the logo, decoration and large areas, and a darker relative carries text, controls and icons with a meaning; a part that is not accessible waits, or the older one stays. If somebody ships it anyway, that is a **known defect** accepted by the person who answers for law and risk, by name, with a day for the repair. It is not an exception and never stands in that register.
 
 Answer in days, not weeks: whoever waits builds anyway. A register with what, where, why, until when; look through it on a set day. **Expired and still there** is a decision nobody took: renew with a reason, repair, or make it the rule.
 
 Kinds of exception, and what is not open to one: `one-or-several.md` of `xnm-pattern-library`. 
+
 ## 6. Disagreement goes up, once
 Keeper of the part → keeper of the system → **one named person above both**, with a time at each step. What goes up: the question in one sentence, both options at their best, what is agreed, what each costs, what happens if nothing is decided. The one above chooses between them or says what is missing; no third design from above. After that both carry it. Risks to people do not wait for the order of steps.
 

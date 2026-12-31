@@ -211,7 +211,7 @@ Read when a team says "the system does not have this", for a proposal, or when t
 | **Extend** | same purpose; the default stays; others can use it; it can be said in one line without a product's name | the new behaviour contradicts the old, or a property would only be true for one user | every user reads one more choice |
 | **New** | another purpose, behaviour or role for screen readers | it differs in look only | design, code, accessibility, documentation, for ever |
 | **Replace** | the old one cannot be repaired within its contract | it is only unfashionable | both exist until the last use is gone |
-| **Fork** | law, contract, a sale or a deadline parts the ways, and somebody answers for the copy | "the core team is slow": then that is the problem | repairs, accessibility and themes no longer arrive |
+| **Fork** | law, contract, a sale or a deadline parts the ways, and somebody answers for the copy | "the core team is slow": then that is the problem | repairs and themes no longer arrive, those for accessibility neither |
 
 **Three tests between extend and new:** would a change to one always be right for the other? · can the name stay? · does the existing text "when to use" still hold? Three yes: extend. One no: new, perhaps sharing base parts beneath.
 
@@ -223,7 +223,7 @@ Read when a team says "the system does not have this", for a proposal, or when t
 | the need can be said without the product's words | it names an object only this product has |
 | other teams have built it, or have it on their plans | "others will surely want it" |
 | it would change for the same reasons everywhere | it changes with this product's business |
-| wrong use harms: money, accessibility, privacy | |
+| wrong use costs people money or privacy, or shuts them out | |
 
 **How many uses?** Variant or new value of a property: two places, or a reason. New shared component: three, or a reason. **Both are signs, not laws.** They protect from guessing at a shared form too early. Do not wait when it is hard to get right and harmful when wrong (date entry, consent, payment, an overlay), when law or platform requires it everywhere, or when others would be built on it. Even three are **not enough** when they are alike by chance or belong to one team and one plan.
 
