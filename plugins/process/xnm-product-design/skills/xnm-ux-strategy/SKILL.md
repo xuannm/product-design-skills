@@ -21,6 +21,9 @@ Written for any industry. One is named or shown (`--fintech`, `Industry: health`
 - **Always in:** evidence, a risk to safety, privacy or money, a contradiction, what could not be judged. Nothing wrong: say so plainly; an optional check holds up no yes.
 - Close with one next step, one line the user can send back, without a skill name; none for a bare result.
 
+## The result as a page
+**A result that is more than a short answer is handed over as an HTML report, unasked,** kind `plan`; the reply holds its conclusion in three to five lines. **The order is fixed: overview (the answer, key figures, a picture), figures as charts, problems in short, and only then the detail**, what next, and the full list in an appendix. Never a row of findings first. A template below says what belongs in, not in which order. Before the first line read `report.md` in the references of `xnm-presentation-website`; build with its `report_site.py` (`start`, `check` without a fault, `build`), and look at it once. In the reply only: a question, one element, a quick look, or the user wants it so. A form the user names (Word, slides, Figma) is kept, in the same order. Texts checked string by string, trackers and forms stay a workbook, designs stay in the design file.
+
 ## How much
 | Asked | Answer |
 |---|---|
@@ -75,7 +78,7 @@ A strategy for the experience joins four things: how the business wants to win, 
 | STR-11 | Where goals pull apart, one goes first and the price is said |
 
 ## Output
-**To show it, or as PDF:** 10 to 15 pages in Figma, each with one statement and its picture: the ask, why customers leave, where we stand, what we give up, principles as trade-offs, goal to work, journey, do and leave, from today to the target. Rules, an example and the script: `document-pages.md` in the references of `xnm-figma-production`. As text, short:
+**Asked for in Figma, as slides or PDF:** 10 to 15 pages, each with one statement and its picture: the ask, why customers leave, where we stand, what we give up, principles as trade-offs, goal to work, journey, do and leave, from today to the target. Rules, an example and the script: `document-pages.md` in the references of `xnm-figma-production`. As text, short:
 ```
 # UX strategy – <product> – <period>
 ## Diagnosis (with evidence): who, need, what they use today, business

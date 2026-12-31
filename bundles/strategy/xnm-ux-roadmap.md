@@ -20,6 +20,9 @@ Written for any industry. One is named or shown (`--fintech`, `Industry: health`
 - **Always in:** evidence, a risk to safety, privacy or money, a contradiction, what could not be judged. Nothing wrong: say so plainly; an optional check holds up no yes.
 - Close with one next step, one line the user can send back, without a skill name; none for a bare result.
 
+## The result as a page
+**A result that is more than a short answer is handed over as an HTML report, unasked,** kind `plan`; the reply holds its conclusion in three to five lines. **The order is fixed: overview (the answer, key figures, a picture), figures as charts, problems in short, and only then the detail**, what next, and the full list in an appendix. Never a row of findings first. A template below says what belongs in, not in which order. Before the first line read `report.md` in the references of `xnm-presentation-website`; build with its `report_site.py` (`start`, `check` without a fault, `build`), and look at it once. In the reply only: a question, one element, a quick look, or the user wants it so. A form the user names (Word, slides, Figma) is kept, in the same order. Texts checked string by string, trackers and forms stay a workbook, designs stay in the design file.
+
 ## Inputs
 - The goals the roadmap serves (`xnm-ux-strategy`, product goals).
 - Inputs to sort: research findings, audit findings, support themes, requests from other teams, technical debt in the experience.
@@ -55,7 +58,7 @@ Written for any industry. One is named or shown (`--fintech`, `Industry: health`
 | What is left out | Silent | A short list of what is not on the roadmap, and why |
 
 ## Output
-A table (rows: themes; columns: horizon, problem, outcome, evidence, owner, measure, confidence) and, where a Figma connection exists and the user agrees, the same as a page that can be shown: kind `roadmap` in `document-pages.md` in the references of `xnm-figma-production`. The table stays in the file it came from; the page shows horizons and themes. Then:
+A table (rows: themes; columns: horizon, problem, outcome, evidence, owner, measure, confidence) in the report. Asked for in Figma: the same as a page: kind `roadmap` in `document-pages.md` in the references of `xnm-figma-production`. The table stays in the file it came from; the page shows horizons and themes. Then:
 ```
 ## Goals and scope of this roadmap
 ## Not on the roadmap, and why

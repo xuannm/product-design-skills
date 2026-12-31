@@ -21,6 +21,9 @@ Written for any industry. One is named or shown (`--fintech`, `Industry: health`
 - **Always in:** evidence, a risk to safety, privacy or money, a contradiction, what could not be judged. Nothing wrong: say so plainly; an optional check holds up no yes.
 - Close with one next step, one line the user can send back, without a skill name; none for a bare result.
 
+## The result as a page
+**A result that is more than a short answer is handed over as an HTML report, unasked,** kind `analysis`; the reply holds its conclusion in three to five lines. **The order is fixed: overview (the answer, key figures, a picture), figures as charts, problems in short, and only then the detail**, what next, and the full list in an appendix. Never a row of findings first. A template below says what belongs in, not in which order. Before the first line read `report.md` in the references of `xnm-presentation-website`; build with its `report_site.py` (`start`, `check` without a fault, `build`), and look at it once. In the reply only: a question, one element, a quick look, or the user wants it so. A form the user names (Word, slides, Figma) is kept, in the same order. Texts checked string by string, trackers and forms stay a workbook, designs stay in the design file.
+
 ## Inputs
 - The actor (persona or segment) and the scenario with its goal and expectations.
 - Research to base it on: interviews, diary entries, support data, analytics. Without research, the map is a hypothesis map and is labelled so.
@@ -67,7 +70,7 @@ Then mark: steps where a failure reaches the customer, waits, hand-offs between 
 | Opportunity | "Make returns delightful." | "Put the return label in the order page; owner: fulfilment; measure: contacts about returns." |
 
 ## Output
-A table per map (phases as columns, lanes as rows) and, where a Figma connection exists and the user agrees, the same drawn as pages: slides or A4, the feelings as a line, touches as icons, the lines of the blueprint between its lanes, letters that can be read. More than five phases go onto a further page. How: `document-pages.md` in the references of `xnm-figma-production`, kinds `journey` and `blueprint`. FigJam only for working on it together in a session. Then:
+A table per map (phases as columns, lanes as rows) in the report, the map as a picture in the overview. Asked for in Figma: the same drawn as pages: slides or A4, the feelings as a line, touches as icons, the lines of the blueprint between its lanes, letters that can be read. More than five phases go onto a further page. How: `document-pages.md` in the references of `xnm-figma-production`, kinds `journey` and `blueprint`. FigJam only for working on it together in a session. Then:
 ```
 ## Opportunities (ranked): pain point, phase, evidence, owner, measure
 ## Assumptions to validate, and with which method

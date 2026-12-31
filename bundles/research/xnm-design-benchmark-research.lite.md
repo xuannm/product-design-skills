@@ -33,6 +33,9 @@ Written for any industry. One is named or shown (`--fintech`, `Industry: health`
 - **Always in:** evidence, a risk to safety, privacy or money, a contradiction, what could not be judged. Nothing wrong: say so plainly; an optional check holds up no yes.
 - Close with one next step, one line the user can send back, without a skill name; none for a bare result.
 
+## The result as a page
+**A result that is more than a short answer is handed over as an HTML report, unasked,** kind `benchmark`; the reply holds its conclusion in three to five lines. **The order is fixed: overview (the answer, key figures, a picture), figures as charts, problems in short, and only then the detail**, what next, and the full list in an appendix. Never a row of findings first. A template below says what belongs in, not in which order. Before the first line read `report.md` in the references of `xnm-presentation-website`; build with its `report_site.py` (`start`, `check` without a fault, `build`), and look at it once. In the reply only: a question, one element, a quick look, or the user wants it so. A form the user names (Word, slides, Figma) is kept, in the same order. Texts checked string by string, trackers and forms stay a workbook, designs stay in the design file.
+
 ## 1. Take the brief
 
 Extract:
@@ -61,7 +64,7 @@ Missing information:
 
 - Anything other than Topic: choose a reasonable assumption and continue. Default markets: US/Canada, EU, Middle East, China and India. Research each market on its own; do not assume one market's product, wording or law applies to another. Platform: infer from the brief and the industry; if you cannot, mobile app is primary and web is secondary.
 - Stop to ask (once, all questions together, with suggested options) when the topic or the kind of product is not clear, when its name fits several businesses, or when nothing says what the study is to decide: a wrong guess would spoil the whole study. Wait for the answer.
-- Before searching, send the user three to five lines: how you read the brief, the platform and assumptions you chose, and the format of the result: a comparison table in the conversation (Table), or a slide deck (Quick, Full). With the points above settled, start; these lines need no approval. If the user corrects you midway, adjust.
+- Before searching, send the user three to five lines: how you read the brief, the platform and assumptions you chose, and the format of the result: a comparison table in the conversation (Table), or a report website (Quick, Full). With the points above settled, start; these lines need no approval. If the user corrects you midway, adjust.
 
 Check at the start which tools this session has: a Figma connection (to build the deck), a browser you can drive and a Mobbin connection (to collect screenshots). Name whatever is missing in the opening message, with what it means for the report (table in `references/screenshots.md`), then carry on with what is available.
 

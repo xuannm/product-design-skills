@@ -20,9 +20,12 @@ Written for any industry. One is named or shown (`--fintech`, `Industry: health`
 - **Always in:** evidence, a risk to safety, privacy or money, a contradiction, what could not be judged. Nothing wrong: say so plainly; an optional check holds up no yes.
 - Close with one next step, one line the user can send back, without a skill name; none for a bare result.
 
+## The result as a page
+**A result that is more than a short answer is handed over as an HTML report, unasked,** kind `review`; the reply holds its conclusion in three to five lines. **The order is fixed: overview (the answer, key figures, a picture), figures as charts, problems in short, and only then the detail**, what next, and the full list in an appendix. Never a row of findings first. A template below says what belongs in, not in which order. Before the first line read `report.md` in the references of `xnm-presentation-website`; build with its `report_site.py` (`start`, `check` without a fault, `build`), and look at it once. In the reply only: a question, one element, a quick look, or the user wants it so. A form the user names (Word, slides, Figma) is kept, in the same order. Texts checked string by string, trackers and forms stay a workbook, designs stay in the design file.
+
 ## Required conditions
 - Publish only findings the user has **approved**. If not yet approved, present the list as a numbered table and ask: accept all / choose by number / drop by number. Record the reason for rejected items: it improves the rules, and the next review does not raise the item again without something new.
-- Ask for the destination (one or several): Figma, Excel, Jira CSV, summary.
+- The report for people to read is the page above, without asking. Ask for the destination of the repair work (one or several): Figma, Excel, Jira CSV.
 - Before every write to Figma: state the file, the page and the number of nodes to be added; wait for consent.
 
 ## Level conversion
@@ -50,11 +53,10 @@ Load the Figma writing guidance before every write call.
 - **Way A (preferred): an annotation attached to the node**, if the file's Plugin API supports annotations: content `[<severity>] <rule_code> – <title>` + the proposed fix. Never change the node's design properties. Setting annotations replaces the whole list of the layer: read it first and keep what is there. Groups and sections hold none: use the nearest layer and name the group in the text. To take one back, set the earlier list again.
 - **Way B: a page `Review – <date>`**: for each screen with defects, create a frame holding a copy (clone) of the screen, numbered markers at the defective nodes, and note cards on the right (code, level, problem, evidence, proposal). Marker colour by level: Critical red, Major orange, Minor blue. One frame of 1920 × 1080 per screen, main text about 16, more than eight cards on a further one; a summary frame of the same size first.
 - **Way C: a review on pages,** by `document-pages.md` of `xnm-figma-production`, opened before the first page: conclusion and what stays, then each larger finding with its screen before and after, the new way through, decisions, and only then the full table. Main text about 16. Captions say what is better in words; codes and finding numbers stand in the table at the end only. No improved screen exists: the present one with the place marked, and the change in words.
-- **Outside Figma, for people who open it in a browser:** the same review as a report website, `report.md` in the references of `xnm-presentation-website`.
 - Never delete or edit an original design layer. Keep the list of nodes created so they can be removed.
 
 ## Destination 2 – Tracking Excel
-openpyxl, one sheet `Findings` with the standard format columns + `Owner`, `Due`, `Fix status`, `Link` (Figma URL `https://www.figma.com/design/<file_key>/?node-id=<node-id with : replaced by ->`). Turn on the filter, freeze the header, colour the level column. A sheet `Summary` counting by level × screen × rule.
+openpyxl, one sheet `Findings` with the standard format columns + `Owner`, `Due`, `Fix status`, `Link` (Figma URL `https://www.figma.com/design/<file_key>/?node-id=<node-id with : replaced by ->`). First a sheet `Dashboard`: the answer, key figures, two charts (by screen and by rule, stacked by level) and the problems in short. Then `Findings`: filter, header that stays, coloured levels, every second row in a light tone, thin lines between the columns, widths by content, wrapped text, rows as high as their text. No sheet for each kind of finding.
 
 ## Destination 3 – Jira CSV
 Critical and Major only (unless the user wants Minor too). Columns: `Summary, Description, Issue Type, Priority, Labels, Component`.

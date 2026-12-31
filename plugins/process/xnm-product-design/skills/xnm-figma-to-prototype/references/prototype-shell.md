@@ -12,7 +12,7 @@
 | **Check** | What can be tested without a person: gaps in the plan, ways without a screen, dead controls, missing words |
 | **About** | Build, what is simulated, each screen with the frame it comes from |
 
-The top bar holds the logo (the team's, or a mark from the initials of the author) and the language switch at the right; the footer stays in place and names author, version, created and changed. Ask for the author once.
+The top bar holds the logo (the team's, or a mark from the initials of the author) and the language switch and light or dark at the right (it changes the workspace, never the prototype); the footer stays in place and names author, version, created and changed. Ask for the author once.
 
 **Room decides what is seen.** Wide window: all three columns stay open, nothing covers the prototype. Middle: prototype and one column; in an upright window a wide display stands above and both columns below it. Small, or the participant's device: one at a time, and three quick taps in the top left corner (or Shift + I) bring the controls back. "Second window" puts the controls on another screen of the same computer.
 
@@ -31,6 +31,7 @@ The top bar holds the logo (the team's, or a mark from the initials of the autho
 - **Screens drawn by a script** (a map, a slider, a wide display with a scene): leave the sections empty, `productDraw(name)` gives the HTML, `productShow(name)` wires it, controls carry `data-act` and `data-name`. `productColumns` adds columns to the results, for example the number of fingers or how long somebody held; keep the values in `run.data`.
 - **Several fingers:** `fingers: 3` in `STUDY`. The page Check then has a pad that shows how many the display really takes.
 - A prototype that is there already moves into this file; an own console beside it is not kept.
+- **Sound and vibration,** only when the design asks for them: `cues`, by `sound-haptic.md`.
 - `success` is the name of a screen or a function. `rec('error', 'what')` counts an error.
 - Addresses: `?task=T1` starts a task, `?demo` the demo, `?plain` shows only the screen.
 
@@ -38,7 +39,7 @@ The top bar holds the logo (the team's, or a mark from the initials of the autho
 Times, screens, names of controls, places of taps, results, notes. Typed text is never kept, only its length. Results stay in this browser until they are deleted; export them after each day.
 
 ## Not covered
-No sound or screen recording, no several devices in one table, no proof of a real device. Gestures of several fingers and long presses are written in part 5 with pointer events and tried on the device itself.
+No recording of voice or screen, no several devices in one table, no proof of a real device. Gestures of several fingers and long presses are written in part 5 with pointer events and tried on the device itself.
 
 ---
 

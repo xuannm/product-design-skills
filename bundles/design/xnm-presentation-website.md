@@ -209,9 +209,11 @@ Write one sentence before building: **who opens this, to do what, and what do th
 | HTM-04 | Looked at in a wide, a middle and a small window (about 1440, 1024, 390). Nothing runs out sideways |
 | HTM-05 | Every control says what it does and shows its present state. A switch shows all its values. Something with an effect elsewhere says what will be seen there |
 | HTM-06 | One main action in a view, the rest quieter. Order comes from space and alignment, then from lines, last from boxes |
-| HTM-07 | Quiet ground, one accent, thin lines. No emoji as icons, no gradients or shadows without a job, no card around everything |
+| HTM-07 | Quiet ground, one accent, thin lines. No emoji as icons, no gradients or shadows without a job, no card around everything. No large areas of a strong brand colour: bars, menu and opening stay light, the accent stands in buttons, the chosen item and charts |
 | HTM-08 | Real words. No placeholder, no text that explains the page's own making |
 | HTM-09 | **Top bar and footer stay in place** while the page moves, and both carry the same light tone, a little different from the content (the accent at about 8 %), so that the frame and the page are told apart at once; text on it keeps 4.5 to 1. Top left a logo as on any website: the team's own, or a mark from the initials of the author. Footer: author, version, created, changed. What is simulated or assumed is said |
+| HTM-14 | **Light and dark:** a switch with two icons, sun and moon, beside the languages at the top right; the choice is kept. Both are looked at: text, charts, logo, chosen buttons. A prototype keeps the theme of its design; only the frame around it changes |
+| HTM-15 | **Tables can be read and used:** the head stays, every second row has a light tone, thin lines between the columns, a press on the head sorts, and from nine rows on there is a search |
 | HTM-10 | Several languages: a switch at the top right, the language of the reader first, then English, and every text in both |
 | HTM-11 | Pointer, touch and keyboard work; focus can be seen; text has a contrast of 4.5 to 1 |
 | HTM-12 | One theme through a flow, chosen from the scene it tells. The other theme is shown as pairs in a part of its own |
@@ -235,60 +237,89 @@ The sizes are our own rule for pages read at a desk; the contrast is WCAG 2.2, 1
 
 # A report as a website
 
-For a design review, a benchmark, findings or a strategy that people read by themselves and decide on. It looks like a website and not like a list of tests: logo at the top left, title, **language switch at the top right** (the language of the reader, then English), **menu on the left**, one section at a time, **top bar and footer that stay in place**. The footer names author, version, created and changed.
+For whatever people read by themselves and decide on: a review, an audit, results of a study, a comparison, an analysis, a plan, the state of a project. It looks like a website: logo at the top left, title, **language switch at the top right** (the language of the reader, then English) and light or dark beside it, as icons, **menu on the left**, one section at a time, top bar and footer that stay in place and carry a light tone of their own. The footer names author, version, created and changed. One file, nothing from the network.
 
 ```
-python scripts/report_site.py example my-report                      a complete invented review
+python scripts/report_site.py kinds                                         the kinds and their order
+python scripts/report_site.py start my-report --kind audit --lang vi,en     the empty order; what is to be written says TODO
 python scripts/report_site.py check my-report/report.json
 python scripts/report_site.py build my-report/report.json --one-file report.html
 ```
-Without a place to run Python: write the page by hand in this frame, by `html-page.md`.
+No place to run Python: the same order and frame in one HTML file by hand. No file can be handed over at all: the same order in the reply.
 
-## The order
-Conclusion with one large picture and what stays · one section for each larger finding, before and after · the new way through · what has to be decided and by whom · appendix with the full list, what was checked and what was not. A benchmark: conclusion · the same moment in each product, side by side, with source · patterns and what each costs · what we take and what we leave · decisions · appendix with matrix and sources.
+## The order, always
+A reader who stops after any section has understood as much as the time allowed. **Never a row of findings first.**
+
+| | Section | Holds |
+|---|---|---|
+| 1 | **Overview** | The answer as one sentence, three to five key figures, one large picture |
+| 2 | **Figures** | Two to five charts, each with a sentence as its title: where, how serious, what about, against what |
+| 3 | **Problems in short** | Three to seven problems that lie behind the findings, the heaviest first: whom it hits, how many findings, the way to the detail. Then what to do first |
+| 4 | **Detail** | One section for each larger problem: before and after, or the place marked, evidence, change |
+| 5 | **What next** | What has to be decided, our advice, who, by when |
+| 6 | **Appendix** | All findings with level, place and search; how it was done; what could not be judged |
+
+`kinds` prints how a study, a comparison and a plan differ. A small job has fewer sections, in the same order: one problem needs no list of problems.
+
+## Charts
+**Say in the title what the chart shows** ("Half of the problems stand on the pause page"), not its subject ("Problems by page").
+
+| To show | Kind |
+|---|---|
+| Amounts beside each other, with an aim or an interval | `bars`, `goal`, `low` and `high` |
+| Parts of several wholes, such as level by screen | `stack` |
+| Parts of one whole | `share` |
+| A course over time, up to six lines | `line` |
+| Many against many: product by criterion | `heat`; a gap is a word such as "not seen", never 0 |
+| Then and now | `change` |
+| Who managed what, few people | `outcomes`: a mark for each person, no percentages |
+| Effect against effort | `priority` |
+
+- Figures about findings are **counted by the script** (`"from": "findings"`, `by` = `area`, `theme` or `level`); type none of them, also not in a sentence before you have looked at the built page.
+- One axis from zero. No second axis, no pie with many slices, no three dimensions. A colour keeps its meaning through the report. Every chart has a source, and a table behind it.
+- Nothing to count (four talks, one idea): no invented figures; `"no_figures": "why"`, and the problems follow the overview.
 
 ## report.json
 | Key | Meaning |
 |---|---|
-| `title`, `purpose`, `status` | Name of the paper; who reads it and what they decide afterwards; kind of paper (draft, invented, confidential) |
-| `about` | `review`: the check asks for a screen before and after |
+| `about` | The kind. `review`: the check asks for a screen before and after |
+| `title`, `purpose`, `status` | Name of the paper; who reads it and what they decide afterwards; draft, invented, confidential |
 | `languages`, `labels` | Codes, the reader's language first: `["vi", "en"]`; words of the frame for each: `{"vi": {"author": "..."}}`. `check` lists what is missing |
 | `author`, `version`, `created`, `changed` | Stand in the footer. Ask for the author once; never invent a name |
+| `findings` | The one list of everything found: `id`, `level` (`critical`, `major`, `minor`, `best`), `title`, `area`, `theme`, `where`, `problem`, `evidence`, `effect`, `fix`, `confidence`, `code`, and `file` with `marks` |
 | `sections` | `id` (address), `title` (a sentence that says the point), `menu` (short), `lead`, `group` (heading in the menu), `appendix`, `blocks` |
 
-A text is a string, or one for each language. Kinds of `blocks`:
+A text is a string, or one for each language. Other kinds of `blocks`:
 
 | Kind | Holds |
 |---|---|
-| `picture` | `file`, `caption`, `marks`, and `points` beside it |
-| `compare` | `before` and `after`, each `file`, `caption`, `marks`; `points` below |
-| `flow` | `items`: `file`, `title`, `text`, in order |
-| `cards` | `items`: `title`, `text`, `file` if there is one |
-| `bars` | `items`: `label`, `value`, `mark`; `unit`, `source` |
-| `quote` | `text`, `who`, `source` |
-| `decisions` | `items`: `what`, `advice`, `who`, `by` |
-| `table` | `head`, `rows`; for the appendix |
-| `text`, `note` | One or several paragraphs, `points` |
+| `stats` | `items`: `value`, `label`, `unit`, `note`; or `"from": "findings"` |
+| `charts` | `items`: charts side by side; `"wide": true` takes the whole width |
+| `issues` | `items`: `title`, `text`, `findings` (ids behind it), `section` (its detail) |
+| `findings` | The full list; `only`: some ids |
+| `picture`, `compare`, `flow` | `file`, `caption`, `marks`, `points`; `before` and `after`; `items` in order |
+| `facts` | `items`: `title`, `text`, `points`; for a plan or a method |
+| `cards`, `quote`, `decisions` | `title`, `text`, `file`; `text`, `who`, `source`; `what`, `advice`, `who`, `by` |
+| `table`, `text`, `note` | `head`, `rows`, for the appendix, with stripes, sorting and a search from nine rows on; paragraphs |
 
-`marks` are places on the picture as shares: `{"x": 0.1, "y": 0.2, "w": 0.3, "h": 0.1}`. A press opens the picture large.
+Rows: `bars` `{"label", "value"}`, with `mark` for the one that matters; `stack` and `heat` `{"label", "values"}` with `series`; `line` `{"label", "value"}` or `values`; `change` `{"label", "before", "after"}`; `outcomes` `{"label", "results": ["done", "helped", "failed"]}`; `priority` `{"label", "effect", "effort"}` with low, middle, high. `marks` are places on a picture as shares: `{"x": 0.1, "y": 0.2, "w": 0.3, "h": 0.1}`.
 
-## Logo
-The brand comes from `brand.json` (`files.md`). No logo there: the page draws a **mark from the initials of the author**. It stands for the paper; it is no company logo, and none is ever invented or taken from the web.
+`brand.json` beside it: `name`, `logo` and `logo_on_band` (for dark ground), `colours` (`accent`, `ink`, `paper`), `font`, `copyright`. No logo: a **mark from the initials of the author**. It stands for the paper; no company logo is ever invented or taken from the web.
 
 ## What the check says
 | Code | |
 |---|---|
-| RPT-01 | It says who reads it and for what |
-| RPT-02 | Author, version, created, logo; colours that can be read |
-| RPT-03 | Every section has one address |
-| RPT-04 | The first section, and most of the others, show something |
-| RPT-05 | Tables in one section of five at most; full lists in the appendix |
-| RPT-06 | Pictures are there and have words; a review has a before and after |
-| RPT-07 | Titles short, every text in every language |
-| RPT-08 | Numbers and quotes have a source |
-| RPT-09 | No "(findings 6, 10)": say and show the thing itself |
+| RPT-01, 02, 03 | Purpose; author, version, created, logo, colours that can be read; one address for each section |
+| RPT-04, 05, 06 | Something to see in the overview and most sections; tables in the appendix; pictures are there and have words |
+| RPT-07, 08, 09 | Short titles, every text in every language; figures and quotes with a source; no "(findings 6, 10)" to look up |
+| RPT-10 | Nothing says TODO any more |
+| RPT-11 | Overview, figures, problems in short, then the detail |
+| RPT-12 | Every finding has place, evidence and change; every critical or major one stands behind a problem in short |
 
-It does not know whether a statement is true or a picture shows what the caption says. Look at each section in a wide, a middle and a small window.
+It does not know whether a statement is true, or a chart title fits its bars. Look at each section in a wide and a small window, and read the titles alone, one after the other: they must tell the story.
+
+## What stays another file
+Texts checked string by string, trackers, forms to fill in, data: a workbook. Designs: the design file. Requirements and test specifications: the document the project uses. Slides, Word, PDF or Figma when somebody asks for them: the same order.
 
 ---
 
@@ -999,20 +1030,55 @@ go('box');
    "previous": "Retour",
    "following": "Suite",
    "source": "Source",
-   "decide": "À décider",
    "who": "Qui",
    "by": "Avant le",
    "advice": "Notre avis",
    "larger": "Agrandir",
    "close": "Fermer",
-   "language": "Langue"
+   "language": "Langue",
+   "critical": "Critique",
+   "major": "Majeur",
+   "minor": "Mineur",
+   "best": "Bonne pratique",
+   "problem": "Problème",
+   "evidence": "Preuve",
+   "effect": "Effet",
+   "fix": "Changement proposé",
+   "where": "Où",
+   "confidence": "Certitude",
+   "code": "Règle",
+   "level": "Niveau",
+   "all": "Tous",
+   "search": "Chercher",
+   "table": "En tableau",
+   "detail": "Voir le détail",
+   "findings": "Constats",
+   "none": "Rien ne correspond à ce choix.",
+   "download": "Télécharger la liste (CSV)",
+   "counted": "compté dans la liste des constats",
+   "other": "Non précisé",
+   "done": "Seul",
+   "helped": "Avec aide",
+   "failed": "Pas réussi",
+   "of": "sur",
+   "effort": "Effort",
+   "gain": "Effet pour les gens",
+   "low": "faible",
+   "middle": "moyen",
+   "high": "élevé",
+   "first": "À faire d’abord",
+   "expand": "Tout ouvrir",
+   "light": "Clair",
+   "dark": "Sombre",
+   "theme": "Apparence",
+   "rows": "lignes"
   }
  },
  "sections": [
   {
-   "id": "summary",
+   "id": "overview",
    "menu": {
-    "en": "Summary",
+    "en": "Overview",
     "fr": "En bref"
    },
    "title": {
@@ -1024,6 +1090,10 @@ go('box');
     "fr": "Mettre le saut à côté de la date du prochain panier et dire ce qu’il coûte avant d’appuyer. Le panier et ses prix ne changent pas."
    },
    "blocks": [
+    {
+     "kind": "stats",
+     "from": "findings"
+    },
     {
      "kind": "picture",
      "file": "box-after.svg",
@@ -1045,10 +1115,177 @@ go('box');
    ]
   },
   {
+   "id": "figures",
+   "menu": {
+    "en": "Figures",
+    "fr": "Chiffres"
+   },
+   "title": {
+    "en": "Half of the problems stand on the page where people pause",
+    "fr": "La moitié des problèmes se trouve sur la page Pause"
+   },
+   "lead": {
+    "en": "Four of the eight are major. Nothing blocks people completely, but wording and missing certainty lead them to the wrong button.",
+    "fr": "Quatre sur huit sont majeurs. Rien ne bloque complètement, mais les mots et le manque de certitude mènent au mauvais bouton."
+   },
+   "blocks": [
+    {
+     "kind": "charts",
+     "items": [
+      {
+       "kind": "stack",
+       "wide": true,
+       "title": {
+        "en": "Pause has the most problems, Your box the same number of major ones",
+        "fr": "Pause a le plus de problèmes, Votre panier autant de majeurs"
+       },
+       "from": "findings",
+       "by": "area",
+       "name": {
+        "en": "Place",
+        "fr": "Lieu"
+       }
+      },
+      {
+       "kind": "share",
+       "title": {
+        "en": "Four of eight are major",
+        "fr": "Quatre sur huit sont majeurs"
+       },
+       "from": "findings"
+      },
+      {
+       "kind": "bars",
+       "title": {
+        "en": "Finding and being sure weigh more than wording",
+        "fr": "Trouver et être sûr pèsent plus que les mots"
+       },
+       "from": "findings",
+       "by": "theme",
+       "name": {
+        "en": "Theme",
+        "fr": "Thème"
+       },
+       "measure": {
+        "en": "Findings",
+        "fr": "Constats"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "problems",
+   "menu": {
+    "en": "Problems in short",
+    "fr": "Problèmes en bref"
+   },
+   "title": {
+    "en": "Three things lie behind the eight findings",
+    "fr": "Trois choses expliquent les huit constats"
+   },
+   "blocks": [
+    {
+     "kind": "issues",
+     "items": [
+      {
+       "title": {
+        "en": "The way to skip is hidden",
+        "fr": "Le chemin pour sauter est caché"
+       },
+       "text": {
+        "en": "It stands at the end of the page and asks for dates people have to work out.",
+        "fr": "Il est en bas de page et demande des dates à calculer."
+       },
+       "findings": [
+        "R-01",
+        "R-06",
+        "R-08"
+       ],
+       "section": "find"
+      },
+      {
+       "title": {
+        "en": "The words frighten",
+        "fr": "Les mots font peur"
+       },
+       "text": {
+        "en": "No price, and a sentence that sounds like the end of the subscription.",
+        "fr": "Pas de prix, et une phrase qui sonne comme la fin de l’abonnement."
+       },
+       "findings": [
+        "R-02",
+        "R-03"
+       ],
+       "section": "fear"
+      },
+      {
+       "title": {
+        "en": "Nobody can be sure it worked",
+        "fr": "Personne n’est sûr que cela a marché"
+       },
+       "text": {
+        "en": "The last moment, the result and the way back are not shown.",
+        "fr": "Le dernier moment, le résultat et le retour ne sont pas montrés."
+       },
+       "findings": [
+        "R-04",
+        "R-05",
+        "R-07"
+       ],
+       "section": "way"
+      }
+     ]
+    },
+    {
+     "kind": "priority",
+     "title": {
+      "en": "Two small changes settle most of it",
+      "fr": "Deux petits changements règlent l’essentiel"
+     },
+     "items": [
+      {
+       "label": {
+        "en": "Skip beside the next date",
+        "fr": "Saut à côté de la date"
+       },
+       "effect": "high",
+       "effort": "low"
+      },
+      {
+       "label": {
+        "en": "Say cost and next box",
+        "fr": "Dire le coût et le prochain panier"
+       },
+       "effect": "high",
+       "effort": "low"
+      },
+      {
+       "label": {
+        "en": "Way back until Tuesday",
+        "fr": "Retour jusqu’à mardi"
+       },
+       "effect": "middle",
+       "effort": "middle"
+      },
+      {
+       "label": {
+        "en": "Groups in Settings",
+        "fr": "Groupes dans les réglages"
+       },
+       "effect": "low",
+       "effort": "low"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "find",
    "group": {
-    "en": "What we found",
-    "fr": "Ce que nous avons vu"
+    "en": "Detail",
+    "fr": "Détail"
    },
    "menu": {
     "en": "The skip is hidden",
@@ -1237,7 +1474,11 @@ go('box');
       }
      ]
     }
-   ]
+   ],
+   "group": {
+    "en": "Decide",
+    "fr": "Décider"
+   }
   },
   {
    "id": "list",
@@ -1252,79 +1493,7 @@ go('box');
    },
    "blocks": [
     {
-     "kind": "table",
-     "head": [
-      "ID",
-      {
-       "en": "Level",
-       "fr": "Niveau"
-      },
-      {
-       "en": "Where",
-       "fr": "Où"
-      },
-      {
-       "en": "What",
-       "fr": "Quoi"
-      },
-      {
-       "en": "Change",
-       "fr": "Changement"
-      }
-     ],
-     "rows": [
-      [
-       "R-01",
-       {
-        "en": "Major",
-        "fr": "Majeur"
-       },
-       {
-        "en": "Your box",
-        "fr": "Votre panier"
-       },
-       {
-        "en": "Skip only as a line of 13 px, grey on white",
-        "fr": "Saut seulement en ligne de 13 px, gris sur blanc"
-       },
-       {
-        "en": "Action beside the next date",
-        "fr": "Action à côté de la prochaine date"
-       }
-      ],
-      [
-       "R-02",
-       {
-        "en": "Major",
-        "fr": "Majeur"
-       },
-       "Pause",
-       {
-        "en": "Technical words, cost not said",
-        "fr": "Mots techniques, coût absent"
-       },
-       {
-        "en": "Say date, cost, next box",
-        "fr": "Dire date, coût, prochain panier"
-       }
-      ],
-      [
-       "R-03",
-       {
-        "en": "Minor",
-        "fr": "Mineur"
-       },
-       "Pause",
-       {
-        "en": "No way back after Confirm",
-        "fr": "Pas de retour après Confirmer"
-       },
-       {
-        "en": "Take it back until Tuesday",
-        "fr": "Annuler jusqu’à mardi"
-       }
-      ]
-     ]
+     "kind": "findings"
     },
     {
      "kind": "note",
@@ -1334,6 +1503,306 @@ go('box');
      }
     }
    ]
+  }
+ ],
+ "findings": [
+  {
+   "id": "R-01",
+   "level": "major",
+   "title": {
+    "en": "The skip is only a grey line at the end of the page",
+    "fr": "Le saut n’est qu’une ligne grise en bas de page"
+   },
+   "area": {
+    "en": "Your box",
+    "fr": "Votre panier"
+   },
+   "theme": {
+    "en": "Finding the way",
+    "fr": "Trouver le chemin"
+   },
+   "where": {
+    "en": "Last line",
+    "fr": "Dernière ligne"
+   },
+   "evidence": {
+    "en": "13 px, contrast 2.6 to 1, below six other entries",
+    "fr": "13 px, contraste de 2,6 pour 1, sous six autres entrées"
+   },
+   "effect": {
+    "en": "People who are away do not find it and stop the subscription",
+    "fr": "Les personnes absentes ne le trouvent pas et arrêtent l’abonnement"
+   },
+   "fix": {
+    "en": "The action beside the date of the next box",
+    "fr": "L’action à côté de la date du prochain panier"
+   },
+   "confidence": {
+    "en": "Measured in the design",
+    "fr": "Mesuré dans la maquette"
+   },
+   "file": "box-before.svg",
+   "marks": [
+    {
+     "x": 0.04,
+     "y": 0.86,
+     "w": 0.62,
+     "h": 0.05
+    }
+   ]
+  },
+  {
+   "id": "R-02",
+   "level": "major",
+   "title": {
+    "en": "The page does not say what a skipped week costs",
+    "fr": "La page ne dit pas ce que coûte une semaine sautée"
+   },
+   "area": {
+    "en": "Pause page",
+    "fr": "Page Pause"
+   },
+   "theme": {
+    "en": "Wording",
+    "fr": "Les mots"
+   },
+   "where": {
+    "en": "Below the dates",
+    "fr": "Sous les dates"
+   },
+   "evidence": {
+    "en": "No word about money on the whole page",
+    "fr": "Pas un mot sur l’argent sur toute la page"
+   },
+   "effect": {
+    "en": "People fear they pay twice, or lose their price",
+    "fr": "On craint de payer deux fois ou de perdre son prix"
+   },
+   "fix": {
+    "en": "\"You pay nothing for this week\" above the button",
+    "fr": "« Vous ne payez rien cette semaine » au-dessus du bouton"
+   },
+   "confidence": {
+    "en": "Judged",
+    "fr": "Estimé"
+   },
+   "file": "skip-before.svg"
+  },
+  {
+   "id": "R-03",
+   "level": "major",
+   "title": {
+    "en": "\"Status will be changed\" sounds like the end of the subscription",
+    "fr": "« Le statut sera modifié » sonne comme la fin de l’abonnement"
+   },
+   "area": {
+    "en": "Pause page",
+    "fr": "Page Pause"
+   },
+   "theme": {
+    "en": "Wording",
+    "fr": "Les mots"
+   },
+   "where": {
+    "en": "Text above Confirm",
+    "fr": "Texte au-dessus de Confirmer"
+   },
+   "evidence": {
+    "en": "A word of the system, no word about the next box",
+    "fr": "Un mot du système, rien sur le prochain panier"
+   },
+   "effect": {
+    "en": "People leave the page and write to the service",
+    "fr": "On quitte la page et on écrit au service client"
+   },
+   "fix": {
+    "en": "Say which box is left out and when the next one comes",
+    "fr": "Dire quel panier est omis et quand vient le suivant"
+   },
+   "confidence": {
+    "en": "Judged",
+    "fr": "Estimé"
+   }
+  },
+  {
+   "id": "R-04",
+   "level": "major",
+   "title": {
+    "en": "The last moment to skip is not shown",
+    "fr": "Le dernier moment pour sauter n’est pas indiqué"
+   },
+   "area": {
+    "en": "Your box",
+    "fr": "Votre panier"
+   },
+   "theme": {
+    "en": "Being sure",
+    "fr": "Être sûr"
+   },
+   "where": {
+    "en": "Next to the date",
+    "fr": "À côté de la date"
+   },
+   "evidence": {
+    "en": "The rule \"Tuesday, 8 pm\" stands only in the terms",
+    "fr": "La règle « mardi 20 h » n’est que dans les conditions"
+   },
+   "effect": {
+    "en": "People try on Wednesday and get a box they do not want",
+    "fr": "On essaie le mercredi et on reçoit un panier non voulu"
+   },
+   "fix": {
+    "en": "\"Change it until Tuesday, 8 pm\" under the date",
+    "fr": "« Modifiable jusqu’au mardi 20 h » sous la date"
+   },
+   "confidence": {
+    "en": "Measured in the design",
+    "fr": "Mesuré dans la maquette"
+   }
+  },
+  {
+   "id": "R-05",
+   "level": "minor",
+   "title": {
+    "en": "There is no way back after Confirm",
+    "fr": "Pas de retour possible après Confirmer"
+   },
+   "area": {
+    "en": "Pause page",
+    "fr": "Page Pause"
+   },
+   "theme": {
+    "en": "Being sure",
+    "fr": "Être sûr"
+   },
+   "where": {
+    "en": "After Confirm",
+    "fr": "Après Confirmer"
+   },
+   "evidence": {
+    "en": "The page closes and shows nothing",
+    "fr": "La page se ferme et n’affiche rien"
+   },
+   "effect": {
+    "en": "People open it again to see whether it worked",
+    "fr": "On la rouvre pour voir si cela a marché"
+   },
+   "fix": {
+    "en": "Say what was done, with a way to take it back",
+    "fr": "Dire ce qui a été fait, avec un moyen d’annuler"
+   },
+   "confidence": {
+    "en": "Measured in the design",
+    "fr": "Mesuré dans la maquette"
+   }
+  },
+  {
+   "id": "R-06",
+   "level": "minor",
+   "title": {
+    "en": "Two dates have to be worked out for one week",
+    "fr": "Il faut calculer deux dates pour une semaine"
+   },
+   "area": {
+    "en": "Pause page",
+    "fr": "Page Pause"
+   },
+   "theme": {
+    "en": "Finding the way",
+    "fr": "Trouver le chemin"
+   },
+   "where": {
+    "en": "From and until",
+    "fr": "Du et au"
+   },
+   "evidence": {
+    "en": "Two date fields for a case that is always seven days",
+    "fr": "Deux champs de date pour un cas qui fait toujours sept jours"
+   },
+   "effect": {
+    "en": "More work, and wrong weeks",
+    "fr": "Plus de travail, et de mauvaises semaines"
+   },
+   "fix": {
+    "en": "Name the week, no date fields",
+    "fr": "Nommer la semaine, sans champ de date"
+   },
+   "confidence": {
+    "en": "Measured in the design",
+    "fr": "Mesuré dans la maquette"
+   }
+  },
+  {
+   "id": "R-07",
+   "level": "minor",
+   "title": {
+    "en": "The mail does not name the next box",
+    "fr": "L’e-mail ne nomme pas le prochain panier"
+   },
+   "area": {
+    "en": "Confirmation mail",
+    "fr": "E-mail de confirmation"
+   },
+   "theme": {
+    "en": "Being sure",
+    "fr": "Être sûr"
+   },
+   "where": {
+    "en": "Subject line",
+    "fr": "Objet"
+   },
+   "evidence": {
+    "en": "The subject says \"Your account\"",
+    "fr": "L’objet dit « Votre compte »"
+   },
+   "effect": {
+    "en": "People cannot tell later which week was skipped",
+    "fr": "On ne sait plus quelle semaine a été sautée"
+   },
+   "fix": {
+    "en": "Date of the next box in the subject",
+    "fr": "La date du prochain panier dans l’objet"
+   },
+   "confidence": {
+    "en": "Measured in the design",
+    "fr": "Mesuré dans la maquette"
+   }
+  },
+  {
+   "id": "R-08",
+   "level": "best",
+   "title": {
+    "en": "Settings holds seven entries without groups",
+    "fr": "Les réglages ont sept entrées sans groupes"
+   },
+   "area": {
+    "en": "Your box",
+    "fr": "Votre panier"
+   },
+   "theme": {
+    "en": "Finding the way",
+    "fr": "Trouver le chemin"
+   },
+   "where": {
+    "en": "Settings",
+    "fr": "Réglages"
+   },
+   "evidence": {
+    "en": "Seven entries of the same weight",
+    "fr": "Sept entrées de même poids"
+   },
+   "effect": {
+    "en": "Slower to read",
+    "fr": "Plus lent à lire"
+   },
+   "fix": {
+    "en": "Two groups: box, account",
+    "fr": "Deux groupes : panier, compte"
+   },
+   "confidence": {
+    "en": "Judged",
+    "fr": "Estimé"
+   }
   }
  ]
 }
@@ -1744,73 +2213,91 @@ if __name__ == "__main__":
 
 ---
 
-## File: `scripts/report.css`
-
-/* A report as a website. Colours, font and logo come from the brand file; nothing of a brand stands here. */
-*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}body{--soft:color-mix(in srgb,var(--ink) 66%,var(--paper));--line:color-mix(in srgb,var(--ink) 13%,var(--paper));--wash:color-mix(in srgb,var(--ink) 4%,var(--paper));--tint:color-mix(in srgb,var(--accent) 8%,var(--paper));--edge:color-mix(in srgb,var(--accent) 8%,var(--paper));--edge-line:color-mix(in srgb,var(--accent) 22%,var(--paper));margin:0;height:100vh;height:100dvh;overflow:hidden;display:grid;grid-template:72px minmax(0,1fr) 40px / 264px minmax(0,1fr);background:var(--paper);color:var(--ink);font:16px/1.6 var(--font)}
-h1,h2,h3,p,ul,ol,dl,dd,figure,blockquote{margin:0;padding:0}h1{font-size:clamp(30px,3.4vw,44px);line-height:1.12;letter-spacing:-.02em;font-weight:650;text-wrap:balance}h2{font-size:28px;line-height:1.2;letter-spacing:-.012em;font-weight:650;text-wrap:balance}h3{font-size:16px;line-height:1.4;font-weight:650}button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-#bar{grid-column:1/-1;display:flex;align-items:center;gap:20px;padding:0 28px;border-bottom:1px solid var(--edge-line);background:var(--edge)}.home{flex:none;display:flex;align-items:center;color:inherit;text-decoration:none}.logo{height:34px;width:auto;max-width:180px;display:block}.name{font-weight:600;font-size:15px;padding-left:20px;border-left:1px solid var(--line);margin-right:auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.langs{flex:none;display:flex;padding:3px;border-radius:5px;background:color-mix(in srgb,var(--paper) 65%,transparent)}.langs button{border:0;background:none;min-width:42px;min-height:34px;border-radius:3px;font-size:14px;color:var(--soft)}.langs [aria-pressed=true]{background:var(--paper);color:var(--accent);font-weight:600;box-shadow:0 1px 2px rgba(0,0,0,.14)}#menu{display:none;border:1px solid var(--line);background:none;border-radius:4px;min-height:40px;padding:0 14px;font-size:14px}
-#side{overflow:auto;padding:24px 0;border-right:1px solid var(--line);font-size:14px;line-height:1.4}#side a{display:block;padding:9px 20px 9px 28px;color:var(--soft);text-decoration:none;border-left:3px solid transparent}#side a:hover{color:var(--ink);background:var(--wash)}#side [aria-current]{color:var(--ink);font-weight:600;border-left-color:var(--accent);background:var(--tint)}.group{padding:20px 20px 6px 31px;font-size:13px;color:var(--soft)}.group:first-child{padding-top:0}
-main{overflow:auto;position:relative}section{display:none;padding:48px 56px 40px;max-width:1240px}section.now{display:block}section>header{margin-bottom:32px}.lead{margin-top:12px;font-size:18px;line-height:1.55;color:var(--soft);max-width:44em}.status{font-size:14px;color:var(--soft);margin-bottom:14px}section.first{max-width:none;padding-top:0}.open{margin:0 -56px 40px!important;padding:56px;background:linear-gradient(180deg,var(--tint),color-mix(in srgb,var(--accent) 2%,var(--paper)))}.open>*{max-width:22em}.open .lead{max-width:40em}
-section>*+*{margin-top:32px}.text p+p{margin-top:12px}.text,.note{max-width:44em}.points{padding-left:18px;max-width:46em}.points li+li{margin-top:6px}.note{padding:16px 20px;background:var(--wash);border-radius:4px}figcaption,.cap{font-size:15px;line-height:1.5;margin-top:12px}figcaption b{display:block}.before>figcaption .before{color:#a3341f}.after>figcaption .after{color:#1f7044}
-.shot{position:relative;display:block;width:100%;padding:0;border:1px solid var(--line);border-radius:6px;background:var(--wash);overflow:hidden;cursor:zoom-in}.shot>span{position:relative;display:table;margin:0 auto}.shot img{display:block;max-width:100%;width:auto;height:auto;max-height:min(560px,62vh)}.one ul{margin-top:12px}.shot i{position:absolute;border:3px solid var(--accent);border-radius:6px}.shot.none{display:grid;place-items:center;min-height:240px;color:var(--soft);border-style:dashed;cursor:default}.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}.one{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:36px;align-items:center}
-.flow{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px;counter-reset:s}.flow li{counter-increment:s}.flow figcaption b::before{content:counter(s) ". "}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:32px}.cards h3{margin:14px 0 4px}.cards p{color:var(--soft);font-size:15px}
-.bars{display:grid;gap:12px;max-width:820px}.bars>div{display:grid;grid-template-columns:minmax(120px,220px) minmax(0,1fr) auto;align-items:center;gap:16px}.bars i{height:22px;border-radius:0 3px 3px 0;background:color-mix(in srgb,var(--ink) 24%,var(--paper));width:auto}.bars>div{display:flex}.bars span{flex:0 0 220px}.bars .on i{background:var(--accent)}.bars b{font-variant-numeric:tabular-nums}.src{font-size:13px;color:var(--soft);margin-top:12px!important}blockquote p{font-size:22px;line-height:1.45;max-width:34em}blockquote footer{margin-top:8px;color:var(--soft);font-size:15px}
-.decide{display:grid;gap:0;border-top:1px solid var(--line)}.decide>div{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:8px 40px;padding:20px 0;border-bottom:1px solid var(--line)}.decide dl{display:grid;gap:8px;font-size:15px}.decide dl div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px}dt{color:var(--soft)}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.5}th{text-align:left;font-weight:500;font-size:13px;color:var(--soft);padding:0 18px 8px 0}td{padding:12px 18px 12px 0;border-top:1px solid var(--line);vertical-align:top}
-.near{display:flex;justify-content:space-between;gap:12px;padding:8px 56px 48px;max-width:1240px}.near button{min-height:44px;padding:0 20px;border-radius:4px;border:1px solid var(--line);background:none;font-size:15px}.near button:last-child{background:var(--accent);border-color:var(--accent);color:var(--paper);font-weight:600;margin-left:auto}.near button[hidden]{display:none}
-#foot{grid-column:1/-1;display:flex;align-items:center;gap:28px;padding:0 28px;border-top:1px solid var(--edge-line);background:var(--edge);font-size:13px;color:var(--soft);white-space:nowrap;overflow-x:auto;scrollbar-width:none}#foot span{flex:none}#foot b{font-weight:500;color:var(--ink)}.last{margin-left:auto}
-#big{border:0;padding:0;width:100vw;height:100vh;max-width:none;max-height:none;background:rgba(12,16,22,.92)}#big>div{width:100%;height:100%;display:grid;place-items:center;padding:56px 24px 24px}#big img{max-width:100%;max-height:calc(100vh - 80px);display:block}#big button{position:absolute;right:20px;top:12px;min-height:40px;padding:0 16px;border-radius:4px;border:1px solid #fff;background:none;color:#fff;z-index:1}
-@media(max-width:1000px){body{grid-template-columns:minmax(0,1fr)}#menu{display:block}#side{display:none;position:fixed;z-index:9;left:0;top:72px;bottom:40px;width:min(320px,88vw);background:var(--paper);box-shadow:16px 0 40px rgba(0,0,0,.18)}#side.on{display:block}section{padding:36px 32px 28px}.open{margin:0 -32px 32px!important;padding:40px 32px}.near{padding:8px 32px 40px}}
-@media(max-width:640px){#bar{padding:0 14px;gap:10px}.name{display:none}#menu{margin-left:auto}section{padding:28px 18px 24px}.open{margin:0 -18px 28px!important;padding:32px 18px}.two,.one,.decide>div{grid-template-columns:minmax(0,1fr)}.near{padding:8px 18px 32px}#foot{padding:0 14px;gap:18px}.bars span{flex-basis:110px}h2{font-size:24px}}
-@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}@media print{@page{size:A4 landscape;margin:12mm}body{display:block;height:auto;overflow:visible}#side,.near,#menu,.langs,#big{display:none!important}main{overflow:visible}section{display:block;break-before:page;padding:0}section.first{break-before:auto}.open{margin:0!important}figure,.decide>div,tr{break-inside:avoid}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
-
----
-
-## File: `scripts/report.js`
-
-// One section at a time with its own address, two languages, pictures that open large.
-{
-  const D = JSON.parse(document.getElementById('data').textContent), all = s => [...document.querySelectorAll(s)], side = document.getElementById('side'), main = document.querySelector('main'), big = document.getElementById('big'), menu = document.getElementById('menu'), parts = all('section');
-  let lang = 0; const store = {get() { try { return localStorage.getItem('report-lang'); } catch { return null; } }, set(v) { try { localStorage.setItem('report-lang', v); } catch { /* private window */ } }};
-  const at = () => Math.max(0, parts.findIndex(p => p.id === location.hash.slice(1))), shut = () => { side.classList.remove('on'); menu.setAttribute('aria-expanded', 'false'); };
-  function show() { const i = at(); parts.forEach((p, k) => p.classList.toggle('now', k === i)); all('#side a').forEach(a => { if (a.hash.slice(1) === parts[i].id) { a.setAttribute('aria-current', 'page'); a.scrollIntoView({block: 'nearest'}); } else a.removeAttribute('aria-current'); }); all('[data-near]').forEach(b => { b.hidden = !parts[i + +b.dataset.near]; }); main.scrollTo({top: 0, behavior: 'instant'}); shut(); }
-  function speak(n) { lang = n; store.set(D.langs[n]); document.documentElement.lang = D.langs[n]; document.title = D.title[n]; const w = D.words[D.langs[n]]; all('[data-t]').forEach(x => { x.textContent = w[+x.dataset.t]; }); all('[data-lang]').forEach(b => b.setAttribute('aria-pressed', +b.dataset.lang === n)); }
-  addEventListener('hashchange', show);
-  document.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) { if (!side.contains(e.target)) shut(); return; } if (b.dataset.lang) speak(+b.dataset.lang); else if (b.dataset.near) location.hash = parts[at() + +b.dataset.near].id; else if (b === menu) menu.setAttribute('aria-expanded', side.classList.toggle('on')); else if (b.matches('.shot')) { big.querySelector('div').replaceChildren(b.querySelector('img').cloneNode()); big.showModal(); } else if (big.contains(b)) big.close(); });
-  big.addEventListener('click', e => { if (e.target.tagName !== 'IMG') big.close(); });
-  addEventListener('keydown', e => { if (e.target.closest('input,textarea') || big.open || e.ctrlKey || e.metaKey || e.altKey) return; const s = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (s && parts[at() + s]) location.hash = parts[at() + s].id; });
-  const wish = D.langs.indexOf(store.get()); if (wish > 0) speak(wish); show();
-}
-
----
-
 ## File: `scripts/report_site.py`
 
 ```python
 #!/usr/bin/env python3
-"""Build a report as a website: logo, fixed top bar, menu on the left, language switch at the top right, fixed footer with author, version and dates. For a design review, a benchmark, findings, a strategy on paper. Standard library only, no network.
+"""Build a report as a website that opens on one overview, then figures as charts, then the problems in short, and only then the detail. For a design
+review, an audit, a study, a comparison, an analysis, a plan, a state of a project. One file, standard library only, no network.
 
-  python report_site.py example folder                                an invented design review: report.json, brand.json, logo, pictures
-  python report_site.py check folder/report.json                      gaps and faults (codes RPT-01 to RPT-09)
-  python report_site.py build folder/report.json --one-file page.html one file to send
-  python report_site.py build folder/report.json --out out-folder     index.html with its pictures beside it
+  python report_site.py kinds                                          the kinds of report and the order of their sections
+  python report_site.py start folder --kind audit --lang en,de         a report.json with that order; what is to be written says TODO
+  python report_site.py check folder/report.json                       gaps and faults (codes RPT-01 to RPT-12)
+  python report_site.py build folder/report.json --one-file page.html  one file to send
+  python report_site.py build folder/report.json --out out-folder      index.html with its pictures beside it
+  python report_site.py example folder                                 an invented report, where one lies beside this script
 
-Texts, languages and the brand file work as in presentation_site.py. The form of the file stands in references/report.md.
-Exit code: 0 good, 1 findings (built all the same), 2 wrong call or unreadable file.
+Every text is a string, or one string for each language: {"en": "...", "de": "..."}; the first of "languages" is that of the reader. The brand is a file of
+its own (--brand FILE, else brand.json beside the content). Figures about problems are counted from the list "findings", never typed. The form of the
+file stands in references/report.md. Exit code: 0 good, 1 findings (built all the same), 2 wrong call or unreadable file.
 """
-import argparse, base64, html, json, pathlib, re, shutil, sys
+import argparse, base64, collections, html, json, pathlib, re, shutil, sys
 
 sys.dont_write_bytecode = True
 HERE = pathlib.Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE))
-import presentation_site as p  # noqa: E402
-
-UI = {"author": "Author", "version": "Version", "created": "Created", "changed": "Changed", "before": "Before", "after": "After", "menu": "Contents", "appendix": "Appendix", "previous": "Back", "following": "Next", "source": "Source", "decide": "To decide", "who": "Who", "by": "By when", "advice": "Our advice", "larger": "Show larger", "close": "Close", "language": "Language"}
-KINDS = ("text", "picture", "compare", "flow", "cards", "bars", "quote", "table", "decisions", "note")
-SEEN = ("picture", "compare", "flow", "bars")
+UI = {"author": "Author", "version": "Version", "created": "Created", "changed": "Changed", "before": "Before", "after": "After", "menu": "Contents", "appendix": "Appendix", "previous": "Back", "following": "Next", "source": "Source",
+      "who": "Who", "by": "By when", "advice": "Our advice", "larger": "Show larger", "close": "Close", "language": "Language", "critical": "Critical", "major": "Major", "minor": "Minor", "best": "Best practice", "problem": "Problem",
+      "evidence": "Evidence", "effect": "Effect", "fix": "Proposed change", "where": "Where", "confidence": "How sure", "code": "Rule", "level": "Level", "all": "All", "search": "Search", "table": "As a table", "detail": "See the detail",
+      "findings": "Findings", "none": "Nothing fits this choice.", "download": "Download the list (CSV)", "counted": "counted from the list of findings", "other": "Not named", "done": "Alone", "helped": "With help", "failed": "Not done", "of": "of",
+      "effort": "Effort", "gain": "Effect on people", "low": "low", "middle": "middle", "high": "high", "first": "Do first", "expand": "Open all", "light": "Light", "dark": "Dark", "theme": "Appearance", "rows": "rows"}
+LEVELS = {"critical": "#b72b35", "major": "#ec8a35", "minor": "#4f8ad0", "best": "#b4bdc7"}
+NIGHT = {"critical": "#e0646b", "major": "#ee9a52", "minor": "#6ea4e4", "best": "#7d8894", "done": "#3fae7f", "helped": "#ee9a52", "failed": "#e0646b"}
+RESULTS = {"done": "#1f7a54", "helped": "#ec8a35", "failed": "#b72b35"}
+SERIES = ("#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17")
+SERIES_NIGHT = ("#338ced", "#e76624", "#00a888", "#d28e05", "#e24d8b", "#0aac23")
+CHARTS = ("bars", "stack", "share", "line", "heat", "change")
+KINDS = ("text", "picture", "compare", "flow", "cards", "quote", "table", "decisions", "note", "stats", "charts", "issues", "findings", "facts", "outcomes", "priority") + CHARTS
+SEEN = ("picture", "compare", "flow", "stats", "charts", "outcomes", "priority") + CHARTS
+FIGURES = ("charts", "outcomes") + CHARTS
+TYPES = {".svg": "image/svg+xml", ".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".webp": "image/webp", ".gif": "image/gif", ".woff2": "font/woff2"}
+BRAND = {"accent": "#2447d8", "ink": "#12151c", "paper": "#ffffff", "band": "#12151c", "on_band": "#ffffff"}
 LOOK_UP = re.compile(r"[(\[](?:[^()\[\]]*\W)?(?:nos?\.?|nr\.?|#|findings?|issues?|errors?|defects?|lỗi|mục|befunde?|fehler)\s*#?\d+(?:\s*(?:,|–|-|and|và|und)\s*\d+)*[^()\[\]]*[)\]]", re.I)
-many, e = p.many, lambda x: html.escape(str(x), quote=True)
+TODO = re.compile(r"\b(?:TODO|lorem ipsum|TBD)\b", re.I)
+ICON = {"light": '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M18.5 5.5l-1.7 1.7M7.2 16.8l-1.7 1.7"/></svg>',
+        "dark": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2z"/></svg>'}
+COMMA = {"vi", "de", "fr", "es", "it", "pt", "nl", "ru", "pl", "cs", "da", "sv", "nb", "fi", "tr", "id", "uk", "el", "hu", "ro"}
+
+# The order of each kind of report: overview, figures, problems in short, then the detail. (id, name in the menu, group, what belongs there, blocks)
+FRONT = [("overview", "Overview", "", "the answer in one sentence", ["stats", "picture"]), ("figures", "Figures", "", "what the figures show, as a sentence", ["charts"]), ("problems", "Problems in short", "", "what lies behind most of it", ["issues", "priority"])]
+BACK = [("next", "What next", "Decide", "what has to be decided, and by whom", ["decisions"]), ("all", "All findings", "Appendix", "every finding", ["findings"]), ("method", "How it was done", "Appendix", "what was looked at, how, and what could not be judged", ["facts"])]
+OUTLINES = {
+    "review": ("a design review", FRONT + [("detail-1", "First problem", "Detail", "the first large problem, as a sentence", ["compare"])] + BACK),
+    "audit": ("a check against rules, item by item", FRONT + [("detail-1", "First problem", "Detail", "the first large problem, as a sentence", ["picture"])] + BACK),
+    "study": ("results of a test, interviews or a survey", FRONT[:1] + [("figures", "Figures", "", "who managed what, as a sentence", ["outcomes", "charts"])] + FRONT[2:] + [("detail-1", "First insight", "Detail", "the first insight, as a sentence", ["quote", "picture"])] + BACK),
+    "benchmark": ("a comparison with other products", [FRONT[0], ("figures", "Figures", "", "who does what, as a sentence", ["heat", "charts"]), ("problems", "What we learn", "", "patterns to take, to leave, and gaps", ["cards"]), ("detail-1", "First moment", "Detail", "the same moment in each product, as a sentence", ["flow"])] + BACK[:1] + [("all", "Matrix", "Appendix", "every product and criterion", ["table"]), BACK[2]]),
+    "analysis": ("an analysis of data, a risk or a process", FRONT + [("detail-1", "First point", "Detail", "the first large point, as a sentence", ["bars"])] + BACK),
+    "plan": ("a plan of a study, a roadmap, a strategy", [("overview", "Overview", "", "what is decided at the end, and why now", ["facts"]), ("figures", "At a glance", "", "what is known today", ["charts"]), ("problems", "Questions", "", "what we do not know yet", ["cards"]), ("detail-1", "How", "Detail", "the way, step by step", ["facts"])] + BACK[:1] + BACK[2:]),
+    "status": ("where a project stands", FRONT + [("detail-1", "First blocker", "Detail", "what holds the most up, as a sentence", ["text"])] + BACK),
+}
+
+
+class Wrong(Exception):
+    pass
+
+
+def many(x):
+    return [] if x in (None, "") else x if isinstance(x, list) else [x]
+
+
+def load(path):
+    try:
+        return json.loads(pathlib.Path(path).read_text(encoding="utf-8"))
+    except (OSError, UnicodeDecodeError) as x:
+        raise Wrong("cannot read %s: %s" % (path, x))
+    except json.JSONDecodeError as x:
+        raise Wrong("%s is no valid JSON: %s" % (path, x))
+
+
+def light(c):
+    return sum(k * (v / 12.92 if v <= .04045 else ((v + .055) / 1.055) ** 2.4) for k, v in zip((.2126, .7152, .0722), (int(c[i:i + 2], 16) / 255 for i in (1, 3, 5))))
+
+
+def contrast(a, b):
+    x, y = sorted((light(a), light(b)), reverse=True)
+    return (x + .05) / (y + .05)
+
+
+e = lambda x: html.escape(str(x), quote=True)
 
 
 def initials(name):
@@ -1824,27 +2311,119 @@ def mark(name):
     return '<svg class="logo" viewBox="0 0 36 36" role="img" aria-label="%s"><path d="M0 0h36v26L26 36H0z" fill="var(--accent)"/><text x="18" y="23.5" text-anchor="middle" font-size="15" font-weight="700" fill="var(--paper)">%s</text></svg>' % (e(i), e(i))
 
 
-class Report(p.Site):
+class Report:
     def __init__(self, path, brand=None):
-        super().__init__(path, brand)
+        self.dir, self.d = pathlib.Path(path).resolve().parent, load(path)
+        if not isinstance(self.d, dict) or not self.d.get("title"):
+            raise Wrong('the report needs "title"')
+        self.langs = self.d.get("languages") or ["en"]
+        if not isinstance(self.langs, list) or not all(isinstance(x, str) and re.fullmatch(r"[a-z]{2,3}(-[A-Za-z0-9]+)*", x) for x in self.langs):
+            raise Wrong('"languages" is a list of codes such as ["vi", "en"]; the first one is that of the reader')
+        b = pathlib.Path(brand).resolve() if brand else self.dir / self.d.get("brand", "brand.json")
+        if brand and not b.exists():
+            raise Wrong("no brand file at %s" % b)
+        self.brand_dir, self.b = b.parent, load(b) if b.exists() else {}
+        self.colours = dict(BRAND, **self.b.get("colours", {}))
+        for k, v in self.colours.items():
+            if not re.fullmatch(r"#[0-9a-fA-F]{6}", str(v)):
+                raise Wrong('brand: colour "%s" must be written like #2447d8' % k)
+        self.words, self.missing = {x: [] for x in self.langs}, []
+        self.found = many(self.d.get("findings"))
+        for i, f in enumerate(self.found, 1):
+            if not isinstance(f, dict) or not f.get("id") or not f.get("title"):
+                raise Wrong('finding number %d needs "id" and "title"' % i)
+            if f.get("level") not in LEVELS:
+                raise Wrong('finding "%s": level is one of %s' % (f["id"], ", ".join(LEVELS)))
         self.parts = many(self.d.get("sections"))
         if not self.parts:
-            raise p.Wrong('the report needs "sections"')
+            raise Wrong('the report needs "sections"')
         for i, s in enumerate(self.parts, 1):
             if not isinstance(s, dict) or not re.fullmatch(r"[a-z0-9][a-z0-9-]*", str(s.get("id", ""))) or not s.get("title"):
-                raise p.Wrong('section %d needs "title" and an "id" of small letters, digits and hyphens' % i)
-            for b in many(s.get("blocks")):
+                raise Wrong('section %d needs "title" and an "id" of small letters, digits and hyphens' % i)
+            for b in blocks(s):
                 if not isinstance(b, dict) or b.get("kind") not in KINDS:
-                    raise p.Wrong('section "%s": kind must be one of %s' % (s["id"], ", ".join(KINDS)))
+                    raise Wrong('section "%s": kind must be one of %s' % (s["id"], ", ".join(KINDS)))
+
+    # texts: the page carries the reader's language; the others lie in a list and are put in by script
+    def text(self, x, where=""):
+        if x is None:
+            x = ""
+        if not isinstance(x, dict):
+            return [str(x)] * len(self.langs)
+        for lang in self.langs:
+            if not x.get(lang) and (lang, where) not in self.missing:
+                self.missing.append((lang, where))
+        first = next((x[k] for k in self.langs if x.get(k)), "")
+        return [str(x.get(k) or first) for k in self.langs]
+
+    def keep(self, v):
+        for k, lang in enumerate(self.langs):
+            self.words[lang].append(v[k])
+        return len(self.words[self.langs[0]]) - 1
+
+    def t(self, x, tag="span", cls="", where=""):
+        v = x if isinstance(x, tuple) else self.text(x, where)
+        attr = ' class="%s"' % cls if cls else ""
+        if len(set(v)) > 1:
+            attr += ' data-t="%d"' % self.keep(v)
+        return "<%s%s>%s</%s>" % (tag, attr, e(v[0]), tag)
 
     def ui(self, key):
         mine = self.d.get("labels", {})
         return {x: mine.get(x, {}).get(key) or UI[key] for x in self.langs}
 
+    def u(self, key, tag="span", cls=""):
+        return self.t(self.ui(key), tag, cls)
+
+    def num(self, v, unit=""):
+        """A number as people of each language write it."""
+        out = []
+        for lang in self.langs:
+            s = "{:,.10g}".format(v) if isinstance(v, (int, float)) else str(v)
+            if lang.split("-")[0] in COMMA:
+                s = s.replace(",", "\u2009").replace(".", ",")
+            out.append(s + unit)
+        return tuple(out)
+
+    def join(self, *parts, sep=" "):
+        """Parts in every language, put together; each a text, a number from num(), or a plain string."""
+        rows = [p if isinstance(p, tuple) else self.text(p) for p in parts]
+        return tuple(sep.join(r[i] for r in rows if r[i]) for i in range(len(self.langs)))
+
+
+def blocks(s):
+    return many(s.get("blocks"))
+
+
+def inner(b):
+    """A block and the charts inside it."""
+    return [b] + (many(b.get("items")) if b["kind"] == "charts" else [])
+
 
 def shots(b):
     k = b["kind"]
     return [b] if k == "picture" else [b["before"], b["after"]] if k == "compare" else many(b.get("items")) if k in ("flow", "cards") else []
+
+
+def key(x):
+    return json.dumps(x, sort_keys=True, ensure_ascii=False) if isinstance(x, dict) else str(x)
+
+
+def counted(r, by="area", split=True):
+    """Problems counted by one of their fields, most serious first: [(name, {level: number})]."""
+    names, n = {}, collections.defaultdict(collections.Counter)
+    for f in r.found:
+        x = f.get(by) or r.ui("other")
+        names[key(x)] = x
+        n[key(x)][f["level"]] += 1
+    order = sorted(n, key=lambda k: tuple(-n[k][lv] for lv in LEVELS))
+    return [(names[k], n[k]) for k in order]
+
+
+def behind(r, issue):
+    """The findings of an issue."""
+    ids = {str(x) for x in many(issue.get("findings"))}
+    return [f for f in r.found if str(f["id"]) in ids]
 
 
 def findings(r):
@@ -1861,10 +2440,10 @@ def findings(r):
     for x in sorted({i for i in ids if ids.count(i) > 1}):
         say("RPT-03", "C", x, "this id is there twice")
     main = [s for s in r.parts if not s.get("appendix")]
-    kinds = lambda s: [b["kind"] for b in many(s.get("blocks"))]
-    if main and not set(kinds(main[0])) & set(SEEN):
-        say("RPT-04", "M", main[0]["id"], "the first section shows no picture")
-    bare = [s["id"] for s in main if not set(kinds(s)) & set(SEEN)]
+    kinds = lambda s: [b["kind"] for b in blocks(s)]
+    if main and not set(kinds(main[0])) & set(SEEN + ("facts",)):
+        say("RPT-04", "M", main[0]["id"], "the overview shows no figure and no picture")
+    bare = [s["id"] for s in main if not set(kinds(s)) & set(SEEN + ("issues", "decisions", "facts", "findings"))]
     if len(bare) * 2 > len(main):
         say("RPT-04", "M", "report", "%d of %d sections show nothing to look at: %s" % (len(bare), len(main), ", ".join(bare)))
     tables = [s["id"] for s in main if "table" in kinds(s)]
@@ -1875,7 +2454,7 @@ def findings(r):
     for s in r.parts:
         if len(r.text(s["title"])[0].split()) > 16:
             say("RPT-07", "m", s["id"], "a title of more than 16 words")
-        for b in many(s.get("blocks")):
+        for b in blocks(s):
             for x in shots(b):
                 if b["kind"] != "cards" and not x.get("file"):
                     say("RPT-06", "M", s["id"], "a picture is missing: %s" % r.text(x.get("caption") or x.get("title"))[0])
@@ -1883,12 +2462,54 @@ def findings(r):
                     say("RPT-06", "C", s["id"], "%s is not there" % x["file"])
                 if x.get("file") and not (x.get("alt") or x.get("caption") or x.get("title")):
                     say("RPT-06", "M", s["id"], "%s has no words that say what it shows" % x["file"])
-            if b["kind"] in ("bars", "quote") and not b.get("source"):
-                say("RPT-08", "M", s["id"], "numbers or a quote without a source")
-            if b["kind"] != "table" and not s.get("appendix"):
-                hit = LOOK_UP.search(json.dumps(b, ensure_ascii=False))
+            for c in inner(b):
+                if (c.get("kind") in CHARTS + ("quote", "outcomes") or c.get("kind") == "stats") and c.get("from") != "findings" and not (c.get("source") or b.get("source")):
+                    say("RPT-08", "M", s["id"], "figures or a quote without a source")
+                if c.get("kind") in CHARTS and not c.get("title") and b["kind"] == "charts":
+                    say("RPT-08", "M", s["id"], "a chart without a title that says what it shows")
+                if c.get("from") == "findings" and not r.found:
+                    say("RPT-12", "M", s["id"], 'counts "findings", and there are none')
+            if b["kind"] not in ("table", "findings") and not s.get("appendix"):
+                hit = LOOK_UP.search(json.dumps({k: v for k, v in b.items() if k != "items" or b["kind"] != "issues"}, ensure_ascii=False))
                 if hit:
                     say("RPT-09", "M", s["id"], "'%s' has to be looked up; say and show the thing itself" % hit.group(0))
+    left = len(TODO.findall(json.dumps(d, ensure_ascii=False)))
+    if left:
+        say("RPT-10", "C", "report", "%d places are still to be written (TODO)" % left)
+    # overview, figures, problems in short, detail
+    pos = lambda want: next((i for i, s in enumerate(main) if set(kinds(s)) & set(want)), None)
+    figures, short, full = pos(FIGURES), pos(("issues",)), pos(("findings",))
+    if figures is None and not d.get("no_figures"):
+        say("RPT-11", "M", "report", 'no figures as charts; if there is nothing to count, say why in "no_figures"')
+    elif figures is not None and figures > 2:
+        say("RPT-11", "M", main[figures]["id"], "the figures come after the detail; they belong right after the overview")
+    if r.found:
+        if short is None:
+            say("RPT-11", "M", "report", '%d findings and no "issues" block that says in short what lies behind them' % len(r.found))
+        elif short > 3 or full is not None and full < short:
+            say("RPT-11", "M", main[short]["id"], "the problems in short belong before the detail")
+        if not any("findings" in kinds(s) for s in r.parts):
+            say("RPT-12", "M", "report", "the list of findings is shown nowhere")
+        known = {str(f["id"]) for f in r.found}
+        seen = [str(f["id"]) for f in r.found]
+        for x in sorted({i for i in seen if seen.count(i) > 1}):
+            say("RPT-12", "C", x, "this finding is there twice")
+        told = set()
+        for s in r.parts:
+            for b in blocks(s):
+                for i in many(b.get("items")) if b["kind"] == "issues" else []:
+                    mine = {str(x) for x in many(i.get("findings"))}
+                    told |= mine
+                    for x in sorted(mine - known):
+                        say("RPT-12", "C", s["id"], 'names the finding "%s", which is not in the list' % x)
+                    if i.get("section") and i["section"] not in ids:
+                        say("RPT-12", "C", s["id"], 'leads to the section "%s", which is not there' % i["section"])
+        for f in r.found:
+            lacks = [k for k in ("where", "evidence", "fix") if not f.get(k)]
+            if lacks:
+                say("RPT-12", "M", f["id"], "not said: " + ", ".join(lacks))
+            if short is not None and f["level"] in ("critical", "major") and str(f["id"]) not in told:
+                say("RPT-12", "M", f["id"], "a %s finding that no problem in short names" % f["level"])
     page(r, lambda f: "")
     for lang, where in r.missing:
         say("RPT-07", "M", where or "text", "no text in '%s'" % lang)
@@ -1897,22 +2518,200 @@ def findings(r):
         if gap:
             say("RPT-07", "m", "labels", "%s: still in English: %s" % (x, ", ".join(gap)))
     for a, b in (("accent", "paper"), ("ink", "paper")):
-        c = p.contrast(r.colours[a], r.colours[b])
+        c = contrast(r.colours[a], r.colours[b])
         if c < 4.5:
             say("RPT-02", "M", "brand", "%s on %s: contrast %.1f to 1, below 4.5" % (a, b, c))
     return sorted(out, key=lambda x: "CMm".index(x["level"]))
 
 
+# ---- figures. Bars and tables are HTML, so that they can be read, printed and scaled; only a line is a drawing
+def tip(r, *parts):
+    """Words shown when a mark is pointed at."""
+    return ' data-tip="%d"' % r.keep(r.join(*parts, sep="\n"))
+
+
+def legend(r, names, colours, w):
+    return '<ul class="legend">%s</ul>' % "".join('<li><i style="background:%s"></i>%s</li>' % (c, r.t(n, where=w)) for n, c in zip(names, colours)) if len(names) > 1 else ""
+
+
+def as_table(r, head, rows, w):
+    cell = lambda x, tag: r.t(x, tag, where=w) if not isinstance(x, (int, float)) else r.t(r.num(x), tag)
+    return '<details class="astable"><summary>%s</summary><div class="scroll"><table><thead><tr>%s</tr></thead><tbody>%s</tbody></table></div></details>' % (
+        r.u("table"), "".join(cell(x, "th") for x in head), "".join("<tr>%s</tr>" % "".join(cell(x, "td") for x in row) for row in rows))
+
+
+def data_of(r, c):
+    """Rows and series of a chart: given, or counted from the findings by area, theme or level."""
+    if c.get("from") != "findings":
+        return many(c.get("items")), many(c.get("series")), many(c.get("colours"))
+    if c["kind"] in ("share",) or c.get("by") == "level":
+        n = collections.Counter(f["level"] for f in r.found)
+        return [{"label": r.ui(k), "value": n[k], "colour": "var(--%s)" % k, "plain": LEVELS[k]} for k in LEVELS if n[k]], [], []
+    rows, used = counted(r, c.get("by", "area")), [k for k in LEVELS if any(f["level"] == k for f in r.found)]
+    if c["kind"] == "bars":
+        return sorted(({"label": a, "value": sum(n.values())} for a, n in rows), key=lambda x: -x["value"]), [], []
+    return [{"label": a, "values": [n[k] for k in used]} for a, n in rows], [r.ui(k) for k in used], ["var(--%s)" % k for k in used]
+
+
+def chart(r, c, w):
+    k, unit = c["kind"], str(c.get("unit", ""))
+    items, series, colours = data_of(r, c)
+    colours = colours or ["var(--s%d)" % i for i in range(len(SERIES))]
+    if len(series) > len(colours):
+        raise Wrong('section "%s": a chart takes at most %d series; put the rest together as "other" or make several charts' % (w, len(colours)))
+    val = lambda v: r.num(v, unit)
+    if k == "bars":
+        top = c.get("top") or max([x.get("high", x["value"]) for x in items] + [0]) or 1
+        any_on = any(x.get("mark") for x in items)
+        row = lambda x: '<li%s tabindex="0"%s>%s<span class="track"><i style="width:%.2f%%%s"></i>%s</span>%s</li>' % (
+            ' class="on"' if x.get("mark") or not any_on else "", tip(r, x["label"], val(x["value"]), x.get("note", "")), r.t(x["label"], "span", "lbl", w), 100 * x["value"] / top, ";background:" + x["colour"] if x.get("colour") else "",
+            '<u style="left:%.2f%%;width:%.2f%%"></u>' % (100 * x["low"] / top, 100 * (x["high"] - x["low"]) / top) if "low" in x and "high" in x else "", r.t(val(x["value"]), "b"))
+        goal = '<p class="goal">%s</p>' % r.t(r.join(c["goal"].get("label", ""), val(c["goal"]["value"]))) if c.get("goal") else ""
+        line = ' style="--goal:%.4f"' % (c["goal"]["value"] / top) if c.get("goal") else ""
+        body = '<ul class="bars%s"%s>%s</ul>%s' % (" aim" if c.get("goal") else "", line, "".join(row(x) for x in items), goal)
+        table = as_table(r, [c.get("name", ""), c.get("measure", unit)], [[x["label"], val(x["value"])] for x in items], w)
+    elif k == "stack":
+        full = max([sum(x["values"]) for x in items] + [0]) or 1
+        body = legend(r, series, colours, w) + '<ul class="bars stack">%s</ul>' % "".join('<li>%s<span class="track">%s</span>%s</li>' % (r.t(x["label"], "span", "lbl", w), "".join(
+            '<i tabindex="0" style="width:%.2f%%;background:%s"%s></i>' % (100 * v / full, colours[i], tip(r, x["label"], r.join(series[i], val(v)))) for i, v in enumerate(x["values"]) if v), r.t(val(sum(x["values"])), "b")) for x in items)
+        table = as_table(r, [c.get("name", "")] + series, [[x["label"]] + [val(v) for v in x["values"]] for x in items], w)
+    elif k == "share":
+        total = sum(x["value"] for x in items) or 1
+        tone = lambda i, x: x.get("colour") or colours[i % len(colours)]
+        ground = lambda i, x: x.get("plain") or x.get("colour") or SERIES[i % len(SERIES)]
+        ink = lambda q: "#fff" if q.startswith("#") and contrast(q, "#ffffff") >= 4.2 else "#12151c"
+        body = '<div class="share">%s</div><ul class="legend wide">%s</ul>' % ("".join('<i tabindex="0" style="flex:%s;background:%s;color:%s"%s>%s</i>' % (x["value"], tone(i, x), ink(ground(i, x)), tip(r, x["label"], r.join(val(x["value"]), r.num(round(100 * x["value"] / total), "%"), sep=" · ")),
+            r.t(r.num(round(100 * x["value"] / total), "%")) if x["value"] / total > .08 else "") for i, x in enumerate(items) if x["value"]),
+            "".join('<li><i style="background:%s"></i>%s<b>%s</b></li>' % (tone(i, x), r.t(x["label"], where=w), r.t(val(x["value"]))) for i, x in enumerate(items)))
+        table = ""
+    elif k == "heat":
+        low, high = 0, max([v for x in items for v in x["values"] if isinstance(v, (int, float))] + [0]) or 1
+        high = c.get("top") or high
+        cell = lambda x, i, v: '<td tabindex="0"%s style="%s">%s</td>' % (tip(r, x["label"], r.join(series[i], val(v) if isinstance(v, (int, float)) else v)), "--p:%d%%;color:%s" % (round(8 + 84 * v / high), "#fff" if v / high > .55 else "var(--ink)") if isinstance(v, (int, float)) else "--p:0%", r.t(val(v) if isinstance(v, (int, float)) else v or "–"))
+        body = '<div class="scroll"><table class="heat"><thead><tr><th></th>%s</tr></thead><tbody>%s</tbody></table></div>' % ("".join(r.t(s, "th", where=w) for s in series), "".join("<tr%s>%s%s</tr>" % (' class="on"' if x.get("mark") else "", r.t(x["label"], "th", where=w), "".join(cell(x, i, v) for i, v in enumerate(x["values"]))) for x in items))
+        table = ""
+    elif k == "change":
+        top = c.get("top") or max([max(x["before"], x["after"]) for x in items] + [0]) or 1
+        body = legend(r, [c.get("was") or r.ui("before"), c.get("now") or r.ui("after")], ["var(--was)", "var(--fill)"], w) + '<ul class="bars dumb">%s</ul>' % "".join(
+            '<li tabindex="0"%s>%s<span class="track"><s style="left:%.2f%%;width:%.2f%%"></s><em style="left:%.2f%%"></em><em class="now" style="left:%.2f%%"></em></span>%s</li>' % (tip(r, x["label"], r.join(val(x["before"]), "→", val(x["after"]))), r.t(x["label"], "span", "lbl", w),
+            100 * min(x["before"], x["after"]) / top, 100 * abs(x["after"] - x["before"]) / top, 100 * x["before"] / top, 100 * x["after"] / top, r.t(val(x["after"]), "b")) for x in items)
+        table = as_table(r, [c.get("name", ""), c.get("was") or r.ui("before"), c.get("now") or r.ui("after")], [[x["label"], val(x["before"]), val(x["after"])] for x in items], w)
+    else:                                                                   # line: items are the points in time, series the lines
+        if not series:
+            series, items = [c.get("title", "")], [dict(x, values=[x["value"]]) for x in items]
+        nums = [v for x in items for v in x["values"] if v is not None]
+        top, W, H, L, R, B = nice(max(nums + [0]) or 1), 1000 if c.get("wide") else 480, 260, 40, 48, 28
+        X = lambda i: L + (W - L - R) * (i / max(1, len(items) - 1))
+        Y = lambda v: 12 + (H - 12 - B) * (1 - v / top)
+        tint = ["var(--accent)"] if len(series) == 1 else colours
+        grid = "".join('<path d="M%d %.1fH%d" class="grid"/>%s' % (L, Y(top * q / 4), W - R, svg(r, r.num(round(top * q / 4, 6), unit), L - 8, Y(top * q / 4) + 4, "end")) for q in range(0, 5, 2 if top < 4 else 1))
+        step = max(1, -(-len(items) // 7))
+        names = "".join(svg(r, x["label"], X(i), H - 6, "middle") for i, x in enumerate(items) if i % step == 0 or i == len(items) - 1)
+        lines = ""
+        for s in range(len(series)):
+            at = [(X(i), Y(x["values"][s]), x["values"][s]) for i, x in enumerate(items) if x["values"][s] is not None]
+            if at:
+                lines += '<path d="M%s" fill="none" stroke="%s" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="%.1f" cy="%.1f" r="4.5" fill="%s" stroke="var(--paper)" stroke-width="2"/>' % ("L".join("%.1f %.1f" % p[:2] for p in at), tint[s], at[-1][0], at[-1][1], tint[s])
+                lines += svg(r, val(at[-1][2]), at[-1][0] + 10, at[-1][1] + 4, "start", "end") if len(series) == 1 else ""
+        half = (W - L - R) / max(1, len(items) - 1) / 2
+        hits = "".join('<g class="hit" tabindex="0"%s><rect x="%.1f" y="0" width="%.1f" height="%d"/><path d="M%.1f 12V%d"/></g>' % (tip(r, x["label"], *[r.join(n if len(series) > 1 else "", val(x["values"][s])) for s, n in enumerate(series) if x["values"][s] is not None]), X(i) - half, 2 * half, H - B, X(i), H - B) for i, x in enumerate(items))
+        body = legend(r, series, tint, w) + '<div class="scroll"><svg class="line" viewBox="0 0 %d %d" role="img" aria-label="%s">%s%s%s%s</svg></div>' % (W, H, e(r.text(c.get("title", ""))[0]), grid, names, lines, hits)
+        table = as_table(r, [c.get("name", "")] + series, [[x["label"]] + ["–" if v is None else val(v) for v in x["values"]] for x in items], w)
+    said = r.join(c["source"]) if c.get("source") else r.join(r.ui("counted")) if c.get("from") == "findings" else None
+    return '<figure class="chart%s">%s%s%s%s%s</figure>' % (" full" if c.get("wide") else "", r.t(c["title"], "h3", where=w) if c.get("title") else "", r.t(c["note"], "p", "sub", w) if c.get("note") else "", body, table, '<p class="src">%s: %s</p>' % (r.u("source"), r.t(said)) if said else "")
+
+
+def nice(v):
+    """The next round number above, for an axis."""
+    p = 10 ** (len(str(int(v))) - 1) if v >= 1 else 1
+    return next(q * p for q in (1, 2, 4, 5, 8, 10, 20) if q * p >= v)
+
+
+def svg(r, x, X, Y, anchor, cls=""):
+    v = x if isinstance(x, tuple) else r.text(x)
+    return '<text x="%.1f" y="%.1f" text-anchor="%s"%s%s>%s</text>' % (X, Y, anchor, ' class="%s"' % cls if cls else "", ' data-t="%d"' % r.keep(v) if len(set(v)) > 1 else "", e(v[0]))
+
+
+def tag(r, level):
+    return '<span class="tag %s"><i></i>%s</span>' % (level, r.u(level))
+
+
+def stats(r, b, w):
+    if b.get("from") == "findings":
+        n = collections.Counter(f["level"] for f in r.found)
+        items = [{"value": len(r.found), "label": r.ui("findings")}] + [{"value": n[k], "label": r.ui(k), "level": k} for k in LEVELS if n[k] or k in ("critical", "major")] + many(b.get("items"))
+    else:
+        items = many(b["items"])
+    one = lambda x: '<div>%s%s%s</div>' % (r.t(x["value"] if isinstance(x["value"], (str, dict)) else r.num(x["value"], str(x.get("unit", ""))), "b"), '<p class="label">%s%s</p>' % ('<i class="dot %s"></i>' % x["level"] if x.get("level") in LEVELS else "", r.t(x["label"], where=w)), r.t(x["note"], "p", "sub", w) if x.get("note") else "")
+    src = '<p class="src">%s: %s</p>' % (r.u("source"), r.t(b["source"], where=w)) if b.get("source") else ""
+    return '<div class="stats">%s</div>%s' % ("".join(one(x) for x in items), src)
+
+
+def issues(r, b, w):
+    """The problems in short: what it is, how serious, how many findings stand behind it, and the way to the detail."""
+    out = []
+    for x in many(b["items"]):
+        mine = behind(r, x)
+        level = x.get("level") or next((k for k in LEVELS if any(f["level"] == k for f in mine)), None)
+        size = r.join(r.num(len(mine)), r.ui("findings"), sep=" ") if mine else None
+        out.append('<li>%s<div>%s%s</div><p class="meta">%s%s%s</p></li>' % (tag(r, level) if level else "<span></span>", r.t(x["title"], "h3", where=w), r.t(x.get("text", ""), "p", where=w), r.t(size, "span") if size else "", " · " if size and x.get("section") else "", '<a href="#%s">%s</a>' % (e(x["section"]), r.u("detail")) if x.get("section") else ""))
+    return '<ol class="issues">%s</ol>' % "".join(out)
+
+
+def listed(r, b, w, shot):
+    """Every finding, closed, with a choice of level and place, a search and a table to take away."""
+    want = {str(x) for x in many(b.get("only"))}
+    items = sorted((f for f in r.found if not want or str(f["id"]) in want), key=lambda f: list(LEVELS).index(f["level"]))
+    used = [k for k in LEVELS if any(f["level"] == k for f in items)]
+    places = [a for a, _ in counted(r, "area")] if any(f.get("area") for f in items) else []
+    rows = ""
+    for f in items:
+        facts = "".join('<div>%s%s</div>' % (r.u(k, "dt"), r.t(f[k], "dd", where=f["id"])) for k in ("problem", "evidence", "effect", "fix", "confidence", "code") if f.get(k))
+        rows += '<details class="finding" data-level="%s" data-area="%d"><summary>%s<span class="what">%s</span>%s</summary><div class="body">%s<dl>%s</dl></div></details>' % (f["level"], [key(a) for a in places].index(key(f.get("area") or r.ui("other"))) if places else 0, tag(r, f["level"]), r.t(f["title"], where=f["id"]), r.t(f.get("where", ""), "span", "at", f["id"]), shot(f, "") if f.get("file") else "", facts)
+    chips = '<div class="chips" role="group"><button data-level="" aria-pressed="true">%s <b>%d</b></button>%s</div>' % (r.u("all"), len(items), "".join('<button data-level="%s" aria-pressed="false"><i class="dot %s"></i>%s <b>%d</b></button>' % (k, k, r.u(k), sum(f["level"] == k for f in items)) for k in used))
+    pick = '<label>%s<select><option value="">–</option>%s</select></label>' % (r.u("where"), "".join('<option value="%d"%s>%s</option>' % (i, ' data-t="%d"' % r.keep(r.join(a)) if len(set(r.join(a))) > 1 else "", e(r.join(a)[0])) for i, a in enumerate(places))) if len(places) > 1 else ""
+    sheet = [[r.join(r.ui(k)) for k in ("level", "where", "problem", "evidence", "effect", "fix", "confidence", "code")]] + [[r.join(r.ui(f["level"])), r.join(f.get("where", "")), r.join(f["title"], f.get("problem", ""), sep=". ")] + [r.join(f.get(k, "")) for k in ("evidence", "effect", "fix", "confidence", "code")] for f in items]
+    csv = [[[c[i] for c in row] for row in sheet] for i in range(len(r.langs))]
+    return '<div class="filter">%s%s<label>%s<input type="search"></label><button class="plain" data-open>%s</button><button class="plain" data-csv>%s</button></div><div class="list">%s</div><p class="empty" hidden>%s</p><script type="application/json" class="sheet">%s</script>' % (
+        chips, pick, r.u("search"), r.u("expand"), r.u("download"), rows, r.u("none"), json.dumps(csv, ensure_ascii=False).replace("<", "\\u003c"))
+
+
+def outcomes(r, b, w):
+    """Who managed what: one mark for each person, so that a small number is never shown as a percentage."""
+    rows = ""
+    for x in many(b["items"]):
+        got = [v if isinstance(v, dict) else {"result": v} for v in x["results"]]
+        ok = sum(v["result"] == "done" for v in got)
+        rows += '<li>%s<span class="marks">%s</span><b>%s</b>%s</li>' % (r.t(x["label"], "span", "lbl", w), "".join('<i tabindex="0" class="%s"%s></i>' % (v["result"], tip(r, v.get("who", ""), r.ui(v["result"]), v.get("note", ""))) for v in got), r.t(r.join(r.num(ok), r.ui("of"), r.num(len(got)))), r.t(x["note"], "p", "sub", w) if x.get("note") else "")
+    return '<figure class="chart full">%s%s<ul class="outcomes">%s</ul>%s</figure>' % (r.t(b["title"], "h3", where=w) if b.get("title") else "", legend(r, [r.ui(k) for k in RESULTS], ["var(--%s)" % k for k in RESULTS], w), rows, '<p class="src">%s: %s</p>' % (r.u("source"), r.t(b["source"], where=w)) if b.get("source") else "")
+
+
+def priority(r, b, w):
+    """Effect against effort in nine fields; what to do first stands at the top left."""
+    names, cells = ("low", "middle", "high"), collections.defaultdict(list)
+    for x in many(b["items"]):
+        cells[(x["effect"], x["effort"])].append(x)
+    grid = "".join('<div class="axis">%s</div>%s' % (r.u(a), "".join('<div class="cell%s">%s%s</div>' % (" best" if (a, q) == ("high", "low") else "", r.u("first", "p", "hint") if (a, q) == ("high", "low") else "", "".join(r.t(x["label"], "span", "chip", w) for x in cells[(a, q)])) for q in names)) for a in reversed(names))
+    return '<figure class="chart full">%s<div class="prio"><p class="up">%s</p><div class="nine">%s<div></div>%s</div><p class="right">%s</p></div></figure>' % (r.t(b["title"], "h3", where=w) if b.get("title") else "", r.u("gain"), grid, "".join('<div class="axis x">%s</div>' % r.u(q) for q in names), r.u("effort"))
+
+
 def page(r, src):
     d, t, u = r.d, r.t, r.u
     r.words = {x: [] for x in r.langs}
-    logo = '<img class="logo" src="%s" alt="%s">' % (e(src(r.brand_dir / r.b["logo"])), e(r.b.get("name", ""))) if r.b.get("logo") else mark(r.text(d.get("author") or d["title"])[0])
+    pic = lambda f, cls: '<img class="logo%s" src="%s" alt="%s">' % (cls, e(src(r.brand_dir / f)), e(r.b.get("name", "")))
+    day, night_ = r.b.get("logo"), r.b.get("logo_on_band")                  # the second one is for dark ground
+    logo = (pic(day, " day") + pic(night_, " night") if day and night_ else pic(day or night_, " plate" if day else "")) if day or night_ else mark(r.text(d.get("author") or d["title"])[0])
 
     def shot(x, w, cls=""):
         words = r.text(x.get("alt") or x.get("caption") or x.get("title"))[0]
         marks = "".join('<i style="left:%.2f%%;top:%.2f%%;width:%.2f%%;height:%.2f%%"></i>' % tuple(100 * float(m[k]) for k in "xywh") for m in many(x.get("marks")))
-        inner = '<button class="shot" title="%s"><span><img src="%s" alt="%s">%s</span></button>' % (UI["larger"], e(src(r.dir / x["file"])), e(words), marks) if x.get("file") else '<div class="shot none">%s</div>' % e(words)
-        return '<figure class="%s">%s%s</figure>' % (cls, inner, w)
+        inside = '<button class="shot" title="%s"><span><img src="%s" alt="%s">%s</span></button>' % (UI["larger"], e(src(r.dir / x["file"])), e(words), marks) if x.get("file") else '<div class="shot none">%s</div>' % e(words)
+        return '<figure class="%s">%s%s</figure>' % (cls, inside, w)
+
+    def data_table(head, rows, w, cls=""):
+        """A table people can read and use: head that stays, stripes, sorted by a press on its head, and a search where it is long."""
+        search = '<div class="find"><label>%s<input type="search"></label><span><b>%d</b> %s</span></div>' % (u("search"), len(rows), u("rows")) if len(rows) > 8 else ""
+        return '<div class="data">%s<div class="scroll"><table class="grid-lines"><thead><tr>%s</tr></thead><tbody>%s</tbody></table></div></div>' % (search, "".join('<th aria-sort="none"><button>%s</button></th>' % t(x, where=w) for x in head), "".join("<tr>%s</tr>" % "".join(t(x, "td", where=w) for x in row) for row in rows))
 
     def source(b, w):
         return '<p class="src">%s: %s</p>' % (u("source"), t(b["source"], where=w)) if b.get("source") else ""
@@ -1920,6 +2719,16 @@ def page(r, src):
     def block(b, w):
         k = b["kind"]
         points = lambda: '<ul class="points">%s</ul>' % "".join(t(x, "li", where=w) for x in many(b.get("points"))) if b.get("points") else ""
+        if k in CHARTS:
+            return chart(r, b, w)
+        if k == "charts":
+            return '<div class="grid">%s</div>' % "".join(chart(r, c, w) for c in many(b["items"]))
+        if k in ("stats", "issues", "outcomes", "priority"):
+            return {"stats": stats, "issues": issues, "outcomes": outcomes, "priority": priority}[k](r, b, w)
+        if k == "findings":
+            return listed(r, b, w, shot)
+        if k == "facts":
+            return '<div class="facts">%s</div>' % "".join('<div%s>%s%s%s</div>' % (' class="full"' if x.get("wide") else "", t(x["title"], "h3", where=w), "".join(t(y, "p", where=w) for y in many(x.get("text"))), '<ul class="points">%s</ul>' % "".join(t(y, "li", where=w) for y in many(x["points"])) if x.get("points") else "") for x in many(b["items"]))
         if k == "text":
             return '<div class="text">%s%s</div>' % ("".join(t(x, "p", where=w) for x in many(b.get("text"))), points())
         if k == "note":
@@ -1932,42 +2741,41 @@ def page(r, src):
             return '<ol class="flow">%s</ol>' % "".join("<li>%s</li>" % shot(x, "<figcaption>%s %s</figcaption>" % (t(x.get("title", ""), "b", where=w), t(x.get("text", ""), where=w))) for x in many(b["items"]))
         if k == "cards":
             return '<div class="cards">%s</div>' % "".join("<div>%s%s%s</div>" % (shot(x, "") if x.get("file") else "", t(x["title"], "h3", where=w), t(x.get("text", ""), "p", where=w)) for x in many(b["items"]))
-        if k == "bars":
-            top = max([x["value"] for x in b["items"]] + [0]) or 1
-            return '<div class="bars">%s</div>%s' % ("".join('<div%s>%s<i style="width:%.1f%%"></i><b>%s</b></div>' % (' class="on"' if x.get("mark") else "", t(x["label"], where=w), 62 * x["value"] / top, e("{:g}".format(x["value"])) + e(b.get("unit", ""))) for x in b["items"]), source(b, w))
         if k == "quote":
             return '<blockquote>%s<footer>%s</footer></blockquote>%s' % (t(b["text"], "p", where=w), t(b.get("who", ""), where=w), source(b, w))
         if k == "decisions":
             return '<div class="decide">%s</div>' % "".join('<div>%s<dl>%s</dl></div>' % (t(x["what"], "h3", where=w), "".join("<div>%s%s</div>" % (u(a, "dt"), t(x[a], "dd", where=w)) for a in ("advice", "who", "by") if x.get(a))) for x in many(b["items"]))
-        return '<div class="scroll"><table><thead><tr>%s</tr></thead><tbody>%s</tbody></table></div>%s' % ("".join(t(x, "th", where=w) for x in b["head"]), "".join("<tr>%s</tr>" % "".join(t(x, "td", where=w) for x in row) for row in b["rows"]), source(b, w))
+        return data_table(b["head"], b["rows"], w) + source(b, w)
 
-    menu, body, late = [], [], False
+    menu, body, late, group = [], [], False, None
     for i, s in enumerate(r.parts):
         if s.get("appendix") and not late:
             late = True
             menu.append(u("appendix", "p", "group"))
-        elif s.get("group"):
+        elif s.get("group") and key(s["group"]) != group:
             menu.append(t(s["group"], "p", "group", s["id"]))
+        group = key(s["group"]) if s.get("group") else group
         menu.append('<a href="#%s">%s</a>' % (s["id"], t(s.get("menu") or s["title"], where=s["id"])))
         lead = t(s["lead"], "p", "lead", s["id"]) if s.get("lead") else ""
         if i:
             head = "<header>%s%s</header>" % (t(s["title"], "h2", where=s["id"]), lead)
         else:
             head = '<header class="open">%s%s%s</header>' % (t(d["status"], "p", "status", "status") if d.get("status") else "", t(s["title"], "h1", where=s["id"]), lead or t(d.get("purpose", ""), "p", "lead", "purpose"))
-        body.append('<section id="%s"%s>%s%s</section>' % (s["id"], "" if i else ' class="first"', head, "".join(block(b, s["id"]) for b in many(s.get("blocks")))))
+        body.append('<section id="%s"%s>%s%s</section>' % (s["id"], "" if i else ' class="first"', head, "".join(block(b, s["id"]) for b in blocks(s))))
     langs = '<div class="langs" role="group" aria-label="%s">%s</div>' % (UI["language"], "".join('<button data-lang="%d" lang="%s" aria-pressed="%s">%s</button>' % (i, x, "false" if i else "true", x.upper()) for i, x in enumerate(r.langs))) if len(r.langs) > 1 else ""
+    pair = '<div class="langs theme" role="group" aria-label="%s">%s</div>' % (UI["theme"], "".join('<button data-theme-to="%s" aria-label="%s" title="%s" aria-pressed="%s">%s</button>' % (k, UI[k], UI[k], "true" if k == "light" else "false", ICON[k]) for k in ("light", "dark")))
     facts = "".join("<span>%s <b>%s</b></span>" % (u(k), t(d[k], where=k)) for k in ("author", "version", "created", "changed") if d.get(k))
     face = "".join('@font-face{font-family:"%s";src:url("%s") format("woff2");font-weight:%s}' % (e(f.get("family", r.b.get("font", "Brand"))), src(r.brand_dir / f["file"]), e(f.get("weight", "100 900"))) for f in many(r.b.get("font_files")))
-    look = face + ":root{" + "".join("--%s:%s;" % (k.replace("_", "-"), v) for k, v in r.colours.items()) + '--font:%sInter,system-ui,"Segoe UI",Arial,sans-serif}' % ('"%s",' % re.sub(r'["<>;{}]', "", r.b["font"]) if r.b.get("font") else "")
+    night = "[data-theme=dark]{" + "".join("--%s:%s;" % x for x in list(NIGHT.items()) + [("s%d" % i, c) for i, c in enumerate(SERIES_NIGHT)]) + "}"
+    look = face + ":root{" + "".join("--%s:%s;" % (k.replace("_", "-"), v) for k, v in r.colours.items()) + "--accent0:%s;" % r.colours["accent"] + "".join("--%s:%s;" % x for x in list(LEVELS.items()) + list(RESULTS.items()) + [("s%d" % i, c) for i, c in enumerate(SERIES)]) + '--font:%sInter,system-ui,"Segoe UI",Arial,sans-serif}' % ('"%s",' % re.sub(r'["<>;{}]', "", r.b["font"]) if r.b.get("font") else "")
     near = '<div class="near"><button data-near="-1">%s</button><button data-near="1">%s</button></div>' % (u("previous"), u("following"))
     name, more, notice, close = t(d["title"], "b", "name", "title"), u("menu"), t(r.b.get("copyright", "")) + " " + t(r.b.get("notice", "")), u("close")
-    data = json.dumps({"langs": r.langs, "words": r.words, "title": r.text(d["title"]), "close": r.text(r.ui("close"))}, ensure_ascii=False).replace("<", "\\u003c")
+    data = json.dumps({"langs": r.langs, "words": r.words, "title": r.text(d["title"])}, ensure_ascii=False).replace("<", "\\u003c")
     # the list of words is complete only now: nothing that calls t() may stand below
     return ('<!doctype html><html lang="%s"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>%s</title><style>%s\n%s</style></head><body>'
-            '<header id="bar"><a class="home" href="#%s">%s</a>%s<button id="menu" aria-expanded="false">%s</button>%s</header><nav id="side" aria-label="%s">%s</nav><main>%s%s</main>'
-            '<footer id="foot">%s<span class="last">%s</span></footer><dialog id="big"><button>%s</button><div></div></dialog><script type="application/json" id="data">%s</script><script>%s</script></body></html>') % (
-        r.langs[0], e(r.text(d["title"])[0]), look, (HERE / "report.css").read_text(encoding="utf-8"), r.parts[0]["id"], logo, name, more, langs, UI["menu"], "".join(menu), "".join(body), near, facts,
-        notice, close, data, (HERE / "report.js").read_text(encoding="utf-8"))
+            '<header id="bar"><a class="home" href="#%s">%s</a>%s<button id="menu" aria-expanded="false">%s</button>%s%s</header><nav id="side" aria-label="%s">%s</nav><main>%s%s</main>'
+            '<footer id="foot">%s<span class="last">%s</span></footer><dialog id="big"><button>%s</button><div></div></dialog><div id="tip" hidden></div><script type="application/json" id="data">%s</script><script>%s</script></body></html>') % (
+        r.langs[0], e(r.text(d["title"])[0]), look + night, CSS, r.parts[0]["id"], logo, name, more, langs, pair, UI["menu"], "".join(menu), "".join(body), near, facts, notice, close, data, JS)
 
 
 def content(f):
@@ -1988,7 +2796,7 @@ def build(r, out, one):
 
         def inside(f):
             f = pathlib.Path(f)
-            return "data:%s;base64,%s" % (p.TYPES.get(f.suffix.lower(), "application/octet-stream"), base64.b64encode(content(f)).decode()) if f.is_file() else ""
+            return "data:%s;base64,%s" % (TYPES.get(f.suffix.lower(), "application/octet-stream"), base64.b64encode(content(f)).decode()) if f.is_file() else ""
         one.write_text(page(r, inside), encoding="utf-8")
         return one
     out, taken = pathlib.Path(out), {}
@@ -2007,38 +2815,161 @@ def build(r, out, one):
     return out / "index.html"
 
 
+def start(kind, langs):
+    """A report.json with the order of its kind. Everything that has to be written says TODO, and the check does not let it pass."""
+    say = lambda x: "TODO " + x if len(langs) == 1 else {k: "TODO " + x for k in langs}
+    name = lambda x: x if langs == ["en"] else {k: x if k == "en" else "TODO " + x for k in langs}
+    body = {"stats": {"from": "findings"}, "picture": {"file": "TODO.png", "caption": say("what it shows")}, "charts": {"items": [{"kind": "stack", "title": say("where the problems are, as a sentence"), "from": "findings", "by": "area", "wide": True}, {"kind": "share", "title": say("how serious they are, as a sentence"), "from": "findings"}, {"kind": "bars", "title": say("what they are about, as a sentence"), "from": "findings", "by": "theme"}]},
+            "issues": {"items": [{"title": say("one problem, as a sentence"), "text": say("whom it hits and why"), "findings": ["1"], "section": "detail-1"}]}, "priority": {"items": [{"label": say("a change"), "effect": "high", "effort": "low"}]},
+            "compare": {"before": {"file": "TODO.png", "caption": say("what is wrong here")}, "after": {"file": "TODO.png", "caption": say("what is better")}}, "decisions": {"items": [{"what": say("what has to be decided"), "advice": say("our advice"), "who": say("who decides"), "by": "TODO"}]},
+            "findings": {}, "facts": {"items": [{"title": say("a question of the plan or the method"), "text": say("the answer; what nobody decided is called open")}]}, "outcomes": {"items": [{"label": say("a task"), "results": ["done", "helped", "failed"]}], "source": say("test, date, number of people")},
+            "quote": {"text": say("what somebody said, word by word"), "who": "P01", "source": say("session, date")}, "heat": {"title": say("who does what, as a sentence"), "series": [say("a criterion")], "items": [{"label": say("a product"), "values": [0]}], "source": say("where it was seen, and when")},
+            "cards": {"items": [{"title": say("one point"), "text": say("in two sentences")}]}, "flow": {"items": [{"file": "TODO.png", "title": say("a product"), "text": say("what it does here")}]}, "table": {"head": [say("a column")], "rows": [[say("a value")]]},
+            "bars": {"title": say("the figure, as a sentence"), "items": [{"label": say("a group"), "value": 0}], "source": say("where the figures come from")}, "text": {"text": [say("what is known, and what it rests on")]}}
+    parts = []
+    for i, menu, group, point, kinds in OUTLINES[kind][1]:
+        s = {"id": i, "menu": name(menu), "title": say(point), "lead": say("one or two sentences")}
+        s.update({"appendix": True} if group == "Appendix" else {"group": name(group)} if group else {})
+        parts.append(dict(s, blocks=[dict({"kind": k}, **json.loads(json.dumps(body[k]))) for k in kinds]))
+    listed_too = any(k in ("issues", "findings") for p in parts for k in (b["kind"] for b in p["blocks"]))
+    d = {"about": kind, "languages": langs, "title": say("name of the report"), "status": say("draft, or for decision"), "purpose": say("who reads this, and what they decide afterwards"), "author": "TODO", "version": "0.1", "created": "TODO", "labels": {k: {x: "TODO " + UI[x] for x in UI} for k in langs if k != "en"}, "sections": parts}
+    if listed_too:
+        d["findings"] = [{"id": "1", "level": "major", "title": say("the problem, as a sentence"), "area": say("screen or part"), "theme": say("what it is about"), "where": say("the exact place"), "evidence": say("what was seen or measured"), "effect": say("whom it hits, and how"), "fix": say("the change"), "confidence": say("measured, or judged")}]
+    elif any(b.get("from") == "findings" or any(c.get("from") == "findings" for c in b.get("items", []) if isinstance(c, dict)) for p in parts for b in p["blocks"]):
+        for p in parts:
+            for b in p["blocks"]:
+                if b["kind"] == "stats":
+                    b.pop("from", None)
+                    b.update(items=[{"value": 0, "label": say("a figure that matters")}], source=say("where the figures come from"))
+                if b["kind"] == "charts":
+                    b["items"] = [dict({"kind": "bars"}, **json.loads(json.dumps(body["bars"])))]
+    return d
+
+
 def main():
     for x in (sys.stdout, sys.stderr):
         x.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("job", choices=("example", "check", "build"))
-    ap.add_argument("path")
-    for x in ("--brand", "--out", "--one-file"):
+    ap.add_argument("job", choices=("kinds", "start", "example", "check", "build"))
+    ap.add_argument("path", nargs="?")
+    for x in ("--brand", "--out", "--one-file", "--kind"):
         ap.add_argument(x)
+    ap.add_argument("--lang", default="en")
     a = ap.parse_args()
     try:
-        if a.job == "example":
-            if pathlib.Path(a.path).exists():
-                raise p.Wrong("%s is there already; nothing is replaced" % a.path)
-            shutil.copytree(HERE / "example-report", a.path)
-            for f in ("brand.json", "logo.svg", "logo-on-band.svg"):
-                shutil.copyfile(HERE / "example" / f, pathlib.Path(a.path) / f)
-            print("Wrote %s" % a.path)
+        if a.job == "kinds":
+            for k, (what, parts) in OUTLINES.items():
+                print("%-10s %s: %s" % (k, what, " > ".join(p[1] for p in parts)))
+            return 0
+        if not a.path:
+            raise Wrong("say which folder or file")
+        if a.job in ("example", "start"):
+            to = pathlib.Path(a.path)
+            if to.exists():
+                raise Wrong("%s is there already; nothing is replaced" % to)
+            if a.job == "example":
+                if not (HERE / "example-report").is_dir():
+                    raise Wrong('no example lies beside this script; use "start"')
+                shutil.copytree(HERE / "example-report", to)
+            else:
+                if a.kind not in OUTLINES:
+                    raise Wrong("--kind is one of %s" % ", ".join(OUTLINES))
+                to.mkdir(parents=True)
+                (to / "report.json").write_text(json.dumps(start(a.kind, a.lang.split(",")), ensure_ascii=False, indent=1), encoding="utf-8")
+            print("Wrote %s" % to)
             return 0
         r = Report(a.path, a.brand)
         found = findings(r)
         for x in found:
             print("%s  %s  %s: %s" % (x["level"], x["code"], x["where"], x["finding"]))
-        print("%d sections, languages %s: %s" % (len(r.parts), ", ".join(r.langs), "%d findings" % len(found) if found else "no finding"))
+        print("%d sections, %d findings listed, languages %s: %s" % (len(r.parts), len(r.found), ", ".join(r.langs), "%d faults in the report" % len(found) if found else "no fault in the report"))
         if a.job == "build":
             if not a.out and not a.one_file:
-                raise p.Wrong("say where to: --out FOLDER or --one-file FILE")
+                raise Wrong("say where to: --out FOLDER or --one-file FILE")
             made = build(r, a.out, a.one_file)
             print("Wrote %s (%.1f MB)" % (made, made.stat().st_size / 1e6))
         return 1 if found else 0
-    except (p.Wrong, OSError, KeyError, TypeError, AttributeError, ValueError) as x:
-        print("Stopped: %s" % (x if isinstance(x, (p.Wrong, OSError)) else "the file does not have the expected form (%s: %s); see references/report.md" % (type(x).__name__, x)), file=sys.stderr)
+    except (Wrong, OSError, KeyError, TypeError, AttributeError, ValueError, IndexError) as x:
+        print("Stopped: %s" % (x if isinstance(x, (Wrong, OSError)) else "the file does not have the expected form (%s: %s); see references/report.md" % (type(x).__name__, x)), file=sys.stderr)
         return 2
+
+
+# ---- the look and the behaviour of the page. Colours, font and logo come from the brand file; nothing of a brand stands here
+CSS = r"""/* A report as a website. Colours, font and logo come from the brand file; nothing of a brand stands here. */
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}body{--soft:color-mix(in srgb,var(--ink) 66%,var(--paper));--line:color-mix(in srgb,var(--ink) 13%,var(--paper));--wash:color-mix(in srgb,var(--ink) 4%,var(--paper));--tint:color-mix(in srgb,var(--accent) 8%,var(--paper));--edge:color-mix(in srgb,var(--accent) 8%,var(--paper));--edge-line:color-mix(in srgb,var(--accent) 22%,var(--paper));--fill:var(--accent);--was:#a9b3be;margin:0;height:100vh;height:100dvh;overflow:hidden;display:grid;grid-template:72px minmax(0,1fr) 40px / 264px minmax(0,1fr);background:var(--paper);color:var(--ink);font:16px/1.6 var(--font)}
+h1,h2,h3,p,ul,ol,dl,dd,figure,blockquote{margin:0;padding:0}h1{font-size:clamp(26px,2.6vw,34px);line-height:1.18;letter-spacing:-.015em;font-weight:650;text-wrap:balance}h2{font-size:24px;line-height:1.25;letter-spacing:-.012em;font-weight:650;text-wrap:balance}h3{font-size:16px;line-height:1.4;font-weight:650}button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+#bar{grid-column:1/-1;display:flex;align-items:center;gap:20px;padding:0 28px;border-bottom:1px solid var(--edge-line);background:var(--edge)}.home{flex:none;display:flex;align-items:center;color:inherit;text-decoration:none}.logo{height:34px;width:auto;max-width:180px;display:block}.name{font-weight:600;font-size:15px;padding-left:20px;border-left:1px solid var(--line);margin-right:auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.langs{flex:none;display:flex;padding:3px;border-radius:5px;background:color-mix(in srgb,var(--paper) 65%,transparent)}.langs button{border:0;background:none;min-width:42px;min-height:34px;border-radius:3px;font-size:14px;color:var(--soft)}.langs [aria-pressed=true]{background:var(--paper);color:var(--accent);font-weight:600;box-shadow:0 1px 2px rgba(0,0,0,.14)}#menu{display:none;flex:none;border:1px solid var(--line);background:none;border-radius:4px;min-height:40px;padding:0 14px;font-size:14px}
+#side{overflow:auto;padding:24px 0;border-right:1px solid var(--line);font-size:14px;line-height:1.4}#side a{display:block;padding:9px 20px 9px 28px;color:var(--soft);text-decoration:none;border-left:3px solid transparent}#side a:hover{color:var(--ink);background:var(--wash)}#side [aria-current]{color:var(--ink);font-weight:600;border-left-color:var(--accent);background:var(--tint)}.group{padding:20px 20px 6px 31px;font-size:13px;color:var(--soft)}.group:first-child{padding-top:0}
+main{overflow:auto;position:relative}section{display:none;padding:44px 56px 40px;max-width:1240px}section.now{display:block}section>header{margin-bottom:32px}.lead{margin-top:10px;font-size:17px;line-height:1.55;color:var(--soft);max-width:44em}.status{font-size:14px;color:var(--soft);margin-bottom:14px}section.first{max-width:none;padding-top:0}.open{margin:0 -56px 36px!important;padding:44px 56px 40px;background:linear-gradient(180deg,var(--tint),color-mix(in srgb,var(--accent) 2%,var(--paper)))}.open>*{max-width:30em}.open .lead{max-width:40em}
+section>*+*{margin-top:32px}.text p+p{margin-top:12px}.text,.note{max-width:44em}.points{padding-left:18px;max-width:46em}.points li+li{margin-top:6px}.note{padding:16px 20px;background:var(--wash);border-radius:4px}figcaption,.cap{font-size:15px;line-height:1.5;margin-top:12px}figcaption b{display:block}.before>figcaption .before{color:var(--critical)}.after>figcaption .after{color:var(--done)}
+.shot{position:relative;display:block;width:100%;padding:0;border:1px solid var(--line);border-radius:6px;background:var(--wash);overflow:hidden;cursor:zoom-in}.shot>span{position:relative;display:table;margin:0 auto}.shot img{display:block;max-width:100%;width:auto;height:auto;max-height:min(560px,62vh)}.one ul{margin-top:12px}.shot i{position:absolute;border:3px solid var(--accent);border-radius:6px}.shot.none{display:grid;place-items:center;min-height:240px;color:var(--soft);border-style:dashed;cursor:default}.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}.one{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:36px;align-items:center}
+.flow{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px;counter-reset:s}.flow li{counter-increment:s}.flow figcaption b::before{content:counter(s) ". "}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:32px}.cards h3{margin:14px 0 4px}.cards p{color:var(--soft);font-size:15px}
+.src{font-size:13px;color:var(--soft);margin-top:12px!important}blockquote p{font-size:20px;line-height:1.45;max-width:34em}blockquote footer{margin-top:8px;color:var(--soft);font-size:15px}
+.decide{display:grid;gap:0;border-top:1px solid var(--line)}.decide>div{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:8px 40px;padding:20px 0;border-bottom:1px solid var(--line)}.decide dl{display:grid;gap:8px;font-size:15px}.decide dl div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px}dt{color:var(--soft)}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.5}th{text-align:left;font-weight:500;font-size:13px;color:var(--soft);padding:0 18px 8px 0}td{padding:12px 18px 12px 0;border-top:1px solid var(--line);vertical-align:top}
+.near{display:flex;justify-content:space-between;gap:12px;padding:8px 56px 48px;max-width:1240px}.near button{min-height:44px;padding:0 20px;border-radius:4px;border:1px solid var(--line);background:none;font-size:15px}.near button:last-child{background:var(--fill);border-color:var(--fill);color:#fff;font-weight:600;margin-left:auto}.near button[hidden]{display:none}
+#foot{grid-column:1/-1;display:flex;align-items:center;gap:28px;padding:0 28px;border-top:1px solid var(--edge-line);background:var(--edge);font-size:13px;color:var(--soft);white-space:nowrap;overflow-x:auto;scrollbar-width:none}#foot span{flex:none}#foot b{font-weight:500;color:var(--ink)}.last{margin-left:auto}
+#big{border:0;padding:0;width:100vw;height:100vh;max-width:none;max-height:none;background:rgba(12,16,22,.92)}#big>div{width:100%;height:100%;display:grid;place-items:center;padding:56px 24px 24px}#big img{max-width:100%;max-height:calc(100vh - 80px);display:block}#big button{position:absolute;right:20px;top:12px;min-height:40px;padding:0 16px;border-radius:4px;border:1px solid #fff;background:none;color:#fff;z-index:1}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:24px 0;border:1px solid var(--line);border-radius:8px;padding:22px 0}.stats>div{padding:0 24px;border-left:1px solid var(--line)}.stats>div:first-child{border-left:0}.stats b{display:block;font-size:34px;line-height:1.1;font-weight:650;letter-spacing:-.02em}.stats .label{margin-top:6px;font-size:14px;line-height:1.4}.sub{font-size:14px;line-height:1.5;color:var(--soft)}
+.dot,.legend i,.tag i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:8px;flex:none}.critical.dot,.critical>i{background:var(--critical)}.major.dot,.major>i{background:var(--major)}.minor.dot,.minor>i{background:var(--minor)}.best.dot,.best>i{background:var(--best)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.chart{border:1px solid var(--line);border-radius:8px;padding:22px 24px 18px}.chart.full{grid-column:1/-1}.chart h3{font-size:16px}.chart>.sub{margin-top:4px}.chart>h3+*,.chart>.sub+*{margin-top:18px}.chart>h3+.sub{margin-top:4px}
+.legend{list-style:none;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--soft)}.legend li{display:flex;align-items:center}.legend+*{margin-top:16px}.legend.wide{margin-top:16px;display:grid;gap:8px;font-size:14px}.legend.wide b{margin-left:auto;color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
+.bars{list-style:none;display:grid;gap:12px;position:relative}.bars li{display:grid;grid-template-columns:minmax(90px,32%) minmax(0,1fr) minmax(36px,auto);align-items:center;gap:14px;font-size:14px;line-height:1.35}.bars b{font-weight:600;font-variant-numeric:tabular-nums}.track{position:relative;display:flex;gap:2px;height:20px}.track i{display:block;height:100%;background:color-mix(in srgb,var(--ink) 22%,var(--paper));border-radius:0 4px 4px 0}.bars .on .track i{background:var(--fill)}.stack .track i{border-radius:0}.stack .track i:last-child{border-radius:0 4px 4px 0}.track u{position:absolute;top:50%;height:2px;background:var(--ink);transform:translateY(-1px)}.track u::before,.track u::after{content:"";position:absolute;top:-4px;height:10px;width:2px;background:var(--ink)}.track u::before{left:0}.track u::after{right:0}
+.aim .track::after{content:"";position:absolute;left:calc(var(--goal)*100%);top:-6px;bottom:-6px;border-left:1.5px dashed var(--soft)}.goal{font-size:13px;color:var(--soft);margin-top:10px!important}.goal::before{content:"";display:inline-block;width:18px;border-top:1.5px dashed var(--soft);margin-right:8px;vertical-align:middle}
+.dumb .track{align-items:center;background:linear-gradient(var(--line),var(--line)) center/100% 1px no-repeat}.dumb s{position:absolute;height:4px;background:color-mix(in srgb,var(--accent) 35%,var(--paper))}.dumb em{position:absolute;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--was);border:2px solid var(--paper)}.dumb em.now{background:var(--fill)}
+.share{display:flex;gap:2px;height:36px}.share i{display:flex;align-items:center;padding:0 10px;font:600 14px/1 var(--font);border-radius:4px;min-width:4px;overflow:hidden}
+.heat{font-size:14px;table-layout:fixed;min-width:460px}.heat thead th:first-child{width:24%}.heat thead th{text-align:center}.heat th{color:var(--ink);font-size:13px;vertical-align:bottom;padding:0 8px 8px}.heat tbody th{font-size:14px;text-align:left;vertical-align:middle;padding:0 14px 0 0}.heat td{border:2px solid var(--paper);border-radius:6px;padding:10px 8px;text-align:center;font-variant-numeric:tabular-nums;background:color-mix(in srgb,var(--fill) var(--p),var(--paper))}.heat .on th{font-weight:700}
+.line{display:block;width:100%;height:auto;overflow:visible}.line text{font:12px var(--font);fill:var(--soft)}.line .end{font-weight:600;font-size:13px;fill:var(--ink)}.line .grid{display:inline;stroke:var(--line);fill:none}.hit rect{fill:transparent}.hit path{stroke:var(--soft);opacity:0}.hit:hover path,.hit:focus path{opacity:.6}.hit{outline:0}
+.astable{margin-top:16px;font-size:13px}.astable summary{cursor:pointer;color:var(--soft);width:max-content}.astable .scroll{margin-top:10px}.astable table{font-size:14px}.astable th,.astable td{padding:7px 12px;border-right:1px solid var(--line)}.astable table{border:1px solid var(--line)}.astable tr:nth-child(even) td{background:var(--wash)}.chart .src{margin-top:10px!important}
+.issues{list-style:none;border-top:1px solid var(--line)}.issues li{display:grid;grid-template-columns:112px minmax(0,1fr) auto;gap:6px 24px;padding:18px 0;border-bottom:1px solid var(--line);align-items:baseline}.issues p{color:var(--soft);font-size:15px;max-width:46em;margin-top:3px}.issues .meta{font-size:14px;white-space:nowrap;margin:0}.issues a{color:var(--accent);font-weight:600;text-decoration:none}.issues a:hover{text-decoration:underline}.tag{display:inline-flex;align-items:center;font-size:13px;font-weight:600;white-space:nowrap}
+.filter{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;font-size:14px}.chips{display:flex;flex-wrap:wrap;gap:6px}.chips button,.plain{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border:1px solid var(--line);border-radius:5px;background:none;font-size:14px}.chips b{margin-left:6px;font-weight:600}.chips [aria-pressed=true]{border-color:var(--accent);background:var(--tint);font-weight:600}.filter label{display:flex;align-items:center;gap:8px;color:var(--soft)}.filter input,.filter select{font:inherit;color:var(--ink);min-height:36px;border:1px solid var(--line);border-radius:5px;padding:0 10px;background:var(--paper);max-width:220px}.filter+.list{margin-top:18px}
+.list{border-top:1px solid var(--line)}.finding.even{background:var(--wash)}.finding{border-bottom:1px solid var(--line)}.finding summary{display:grid;grid-template-columns:112px minmax(0,1fr) minmax(0,240px) 16px;gap:4px 24px;align-items:baseline;padding:13px 12px;cursor:pointer;list-style:none;font-size:15px}.finding summary::-webkit-details-marker{display:none}.finding summary::after{content:"+";color:var(--soft);font-size:18px;line-height:1}.finding[open] summary::after{content:"–"}.finding summary:hover{background:var(--wash)}.what{font-weight:600}.at{color:var(--soft);font-size:14px}.finding .body{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px;padding:4px 12px 24px 148px}.finding dl{display:grid;gap:10px;align-content:start;font-size:15px}.finding dl div{display:grid;grid-template-columns:128px minmax(0,1fr);gap:12px}.empty{color:var(--soft)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px 56px}.facts .full{grid-column:1/-1}.facts p,.facts ul{margin-top:4px;color:color-mix(in srgb,var(--ink) 86%,var(--paper));font-size:15px}
+.outcomes{list-style:none;display:grid;gap:0}.outcomes li{display:grid;grid-template-columns:minmax(120px,34%) minmax(0,1fr) auto;gap:4px 16px;align-items:center;padding:12px 0;border-top:1px solid var(--line);font-size:15px}.outcomes li:first-child{border-top:0}.outcomes .sub{grid-column:2/-1}.marks{display:flex;flex-wrap:wrap;gap:6px}.marks i{width:20px;height:20px;border-radius:50%;background:var(--done)}.marks .helped{background:linear-gradient(90deg,var(--helped) 50%,color-mix(in srgb,var(--helped) 28%,var(--paper)) 50%)}.marks .failed{background:none;border:3px solid var(--failed)}
+.prio{display:grid;grid-template-columns:24px minmax(0,1fr);gap:6px 10px}.up{writing-mode:vertical-rl;transform:rotate(180deg);text-align:center;font-size:13px;color:var(--soft)}.right{grid-column:2;text-align:center;font-size:13px;color:var(--soft)}.nine{display:grid;grid-template-columns:auto repeat(3,minmax(0,1fr));gap:4px}.axis{font-size:13px;color:var(--soft);align-self:center;padding-right:8px}.axis.x{text-align:center;padding:4px 0 0}.cell{min-height:84px;background:var(--wash);border-radius:5px;padding:10px;display:flex;flex-wrap:wrap;gap:6px;align-content:flex-start}.cell.best{background:var(--tint);box-shadow:inset 0 0 0 1.5px var(--accent)}.hint{width:100%;font-size:13px;font-weight:600;color:var(--accent)}.chip{background:var(--paper);border:1px solid var(--line);border-radius:4px;padding:4px 9px;font-size:14px;line-height:1.35}
+#tip{position:fixed;z-index:20;max-width:300px;padding:8px 12px;border-radius:6px;background:var(--ink);color:var(--paper);font-size:13px;line-height:1.5;white-space:pre-line;pointer-events:none}#tip[hidden]{display:none}
+@media(max-width:1000px){body{grid-template-columns:minmax(0,1fr)}#menu{display:block}#side{display:none;position:fixed;z-index:9;left:0;top:72px;bottom:40px;width:min(320px,88vw);background:var(--paper);box-shadow:16px 0 40px rgba(0,0,0,.18)}#side.on{display:block}section{padding:36px 32px 28px}.open{margin:0 -32px 32px!important;padding:40px 32px}.near{padding:8px 32px 40px}}
+.grid-lines{border:1px solid var(--line)}.data .scroll{max-height:70vh;overflow:auto;border-radius:8px}.grid-lines th{position:sticky;top:0;z-index:1;background:var(--tint);text-align:left;padding:0;border-bottom:1px solid var(--line);border-right:1px solid var(--line)}.grid-lines th button{width:100%;border:0;background:none;text-align:left;font-size:14px;font-weight:650;padding:11px 26px 11px 14px;position:relative}.grid-lines th button::after{content:"";position:absolute;right:11px;top:50%;width:7px;height:7px;border:solid var(--soft);border-width:0 1.5px 1.5px 0;transform:translateY(-70%) rotate(45deg);opacity:.4}.grid-lines [aria-sort=ascending] button::after{transform:translateY(-20%) rotate(225deg);opacity:1}.grid-lines [aria-sort=descending] button::after{opacity:1}.grid-lines td{padding:11px 14px;vertical-align:top;border-right:1px solid var(--line)}.grid-lines .even{background:var(--wash)}.grid-lines tbody tr:hover{background:var(--tint)}.find{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:12px;font-size:14px;color:var(--soft)}.find label{display:flex;align-items:center;gap:10px}
+/* dark: the same page on another ground; the brand's accent is lifted so that it can be read */
+html{color-scheme:light}html[data-theme=dark]{color-scheme:dark;--paper:#161b21;--ink:#e7ebef;--accent:color-mix(in srgb,var(--accent0) 50%,#fff)}[data-theme=dark] body{--fill:color-mix(in srgb,var(--accent0) 82%,#fff);--was:#6b7682;--tint:color-mix(in srgb,var(--accent) 13%,var(--paper));--edge:color-mix(in srgb,var(--accent) 9%,#1c232b);--edge-line:#36414c}.night{display:none}[data-theme=dark] .day{display:none}[data-theme=dark] .night{display:block}[data-theme=dark] .plate{background:#fff;border-radius:4px;padding:3px 7px}[data-theme=dark] .langs{background:#141a20}[data-theme=dark] .langs [aria-pressed=true]{background:#3a4753;color:#fff}
+.theme{margin-left:-8px}.theme svg{width:18px;height:18px;display:block;margin:auto;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.langs button{min-width:38px}
+input[type=search]{font:inherit;color:var(--ink);min-height:36px;border:1px solid var(--line);border-radius:5px;padding:0 10px;background:var(--paper)}
+@media(max-width:1180px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.theme{margin-left:-4px}.langs button{min-width:32px}.line text{font-size:17px}.line .end{font-size:18px}#bar .logo{max-width:112px}.issues li,.finding summary{grid-template-columns:minmax(0,1fr) auto}.issues li>div,.issues .meta,.finding .what,.finding .at{grid-column:1/-1}.finding summary::after{grid-row:1;grid-column:2}.finding .body{padding-left:0}.finding dl div{grid-template-columns:minmax(0,1fr);gap:0}.chart{padding:18px 16px 14px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats>div{padding:0 16px}.stats>div:nth-child(odd){border-left:0}.outcomes li{grid-template-columns:minmax(0,1fr) auto}.outcomes .marks{grid-column:1/-1;grid-row:2}.outcomes .sub{grid-column:1/-1}.axis{font-size:12px;padding-right:2px}.cell{padding:6px}.chip{font-size:12px;padding:3px 6px}#bar{padding:0 14px;gap:10px}.name{display:none}#menu{margin-left:auto}section{padding:28px 18px 24px}.open{margin:0 -18px 28px!important;padding:32px 18px}.two,.one,.decide>div{grid-template-columns:minmax(0,1fr)}.near{padding:8px 18px 32px}#foot{padding:0 14px;gap:18px}h2{font-size:21px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}@media print{.filter,.astable{display:none!important}.chart,.issues li,.finding{break-inside:avoid}@page{size:A4 landscape;margin:12mm}body{display:block;height:auto;overflow:visible}#side,.near,#menu,.langs,#big{display:none!important}main{overflow:visible}section{display:block;break-before:page;padding:0}section.first{break-before:auto}.open{margin:0!important}figure,.decide>div,tr{break-inside:avoid}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+"""
+JS = r"""// One section at a time with its own address, two languages, pictures that open large.
+{
+  const D = JSON.parse(document.getElementById('data').textContent), all = s => [...document.querySelectorAll(s)], side = document.getElementById('side'), main = document.querySelector('main'), big = document.getElementById('big'), menu = document.getElementById('menu'), parts = all('section');
+  let lang = 0; const store = {get() { try { return localStorage.getItem('report-lang'); } catch { return null; } }, set(v) { try { localStorage.setItem('report-lang', v); } catch { /* private window */ } }};
+  const at = () => Math.max(0, parts.findIndex(p => p.id === location.hash.slice(1))), shut = () => { side.classList.remove('on'); menu.setAttribute('aria-expanded', 'false'); };
+  function show() { const i = at(); parts.forEach((p, k) => p.classList.toggle('now', k === i)); all('#side a').forEach(a => { if (a.hash.slice(1) === parts[i].id) { a.setAttribute('aria-current', 'page'); a.scrollIntoView({block: 'nearest'}); } else a.removeAttribute('aria-current'); }); all('[data-near]').forEach(b => { b.hidden = !parts[i + +b.dataset.near]; }); main.scrollTo({top: 0, behavior: 'instant'}); shut(); }
+  function speak(n) { lang = n; store.set(D.langs[n]); document.documentElement.lang = D.langs[n]; document.title = D.title[n]; hide(); const w = D.words[D.langs[n]]; all('[data-t]').forEach(x => { x.textContent = w[+x.dataset.t]; }); all('[data-lang]').forEach(b => b.setAttribute('aria-pressed', +b.dataset.lang === n)); }
+  const root = document.documentElement, paint = k => { root.dataset.theme = k; all('[data-theme-to]').forEach(b => b.setAttribute('aria-pressed', b.dataset.themeTo === k)); };
+  const tint = rows => { let n = 0; rows.forEach(x => { if (!x.hidden) x.classList.toggle('even', n++ % 2 === 1); }); };
+  addEventListener('hashchange', show);
+  document.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) { if (!side.contains(e.target)) shut(); return; } if (b.dataset.lang) speak(+b.dataset.lang), show(); else if (b.dataset.themeTo) { paint(b.dataset.themeTo); try { localStorage.setItem('report-theme', b.dataset.themeTo); } catch { /* private window */ } } else if (b.dataset.near) location.hash = parts[at() + +b.dataset.near].id; else if (b === menu) menu.setAttribute('aria-expanded', side.classList.toggle('on')); else if (b.matches('.shot')) { big.querySelector('div').replaceChildren(b.querySelector('img').cloneNode()); big.showModal(); } else if (big.contains(b)) big.close(); });
+  big.addEventListener('click', e => { if (e.target.tagName !== 'IMG') big.close(); });
+  addEventListener('keydown', e => { if (e.target.closest('input,textarea,select') || big.open || e.ctrlKey || e.metaKey || e.altKey) return; const s = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (s && parts[at() + s]) location.hash = parts[at() + s].id; });
+  // a word on every mark that is pointed at or reached with the keyboard
+  const tip = document.getElementById('tip'); function hide() { tip.hidden = true; }
+  const point = (x, X, Y) => { tip.textContent = D.words[D.langs[lang]][+x.dataset.tip]; tip.hidden = false; const b = tip.getBoundingClientRect(); tip.style.left = Math.max(8, Math.min(innerWidth - b.width - 8, X + 14)) + 'px'; tip.style.top = (Y + 18 + b.height > innerHeight ? Y - b.height - 12 : Y + 18) + 'px'; };
+  addEventListener('pointermove', e => { const x = e.target.closest && e.target.closest('[data-tip]'); if (x) point(x, e.clientX, e.clientY); else hide(); });
+  addEventListener('focusin', e => { const x = e.target.closest('[data-tip]'); if (x && x.matches(':focus-visible')) { const b = x.getBoundingClientRect(); point(x, b.left + b.width / 2, b.bottom - 8); } else hide(); }); main.addEventListener('scroll', hide);
+  // the list of findings: level, place, search, open all, take away
+  all('.filter').forEach(f => { const list = f.nextElementSibling, rows = [...list.children], chips = [...f.querySelectorAll('[data-level]')], area = f.querySelector('select'), find = f.querySelector('input'); let level = '';
+    const sift = () => { const w = find.value.trim().toLowerCase(); let n = 0; rows.forEach(r => { const on = (!level || r.dataset.level === level) && (!area || !area.value || r.dataset.area === area.value) && (!w || r.textContent.toLowerCase().includes(w)); r.hidden = !on; n += on; }); tint(rows); list.nextElementSibling.hidden = n > 0; };
+    f.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; if ('level' in b.dataset) { level = b.dataset.level; chips.forEach(c => c.setAttribute('aria-pressed', c === b)); sift(); } else if ('open' in b.dataset) { const some = rows.some(r => !r.hidden && !r.open); rows.forEach(r => { if (!r.hidden) r.open = some; }); } else if ('csv' in b.dataset) { const s = JSON.parse(f.parentNode.querySelector('.sheet').textContent)[lang], a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(['\ufeff' + s.map(r => r.map(c => '"' + c.replace(/^([=+@-])/, "'$1").replace(/"/g, '""') + '"').join(',')).join('\r\n')], {type: 'text/csv'})); a.download = 'findings.csv'; a.click(); } });
+    tint(rows); find.addEventListener('input', sift); if (area) area.addEventListener('change', sift); });
+  // tables: stripes that hold while somebody searches, order by a press on the head
+  all('.data').forEach(d => { const body = d.querySelector('tbody'), rows = [...body.rows], heads = [...d.querySelectorAll('th')], find = d.querySelector('input'), many = d.querySelector('.find b'); tint(rows); const value = (x, i) => { const s = x.cells[i].textContent.trim(), n = parseFloat(s.replace(/[\s\u2009]/g, '').replace(',', '.')); return /^[-+]?[\d.,\s\u2009]+\D{0,4}$/.test(s) && !isNaN(n) ? n : s; };
+    heads.forEach((h, i) => h.firstChild.addEventListener('click', () => { const up = h.getAttribute('aria-sort') !== 'ascending'; heads.forEach(x => x.setAttribute('aria-sort', 'none')); h.setAttribute('aria-sort', up ? 'ascending' : 'descending'); rows.sort((a, b) => { const x = value(a, i), y = value(b, i); return (typeof x === 'number' && typeof y === 'number' ? x - y : String(x).localeCompare(String(y), D.langs[lang], {numeric: true})) * (up ? 1 : -1); }); body.append(...rows); tint(rows); }));
+    if (find) find.addEventListener('input', () => { const w = find.value.trim().toLowerCase(); let n = 0; rows.forEach(x => { x.hidden = w && !x.textContent.toLowerCase().includes(w); n += !x.hidden; }); many.textContent = n; tint(rows); }); });
+  let old = null; try { old = localStorage.getItem('report-theme'); } catch { /* private window */ } paint(old === 'dark' ? 'dark' : 'light');
+  addEventListener('beforeprint', () => paint('light')); addEventListener('beforeprint', () => all('.finding').forEach(x => { x.open = true; }));
+  const wish = D.langs.indexOf(store.get()); if (wish > 0) speak(wish); show();
+}
+"""
 
 
 if __name__ == "__main__":

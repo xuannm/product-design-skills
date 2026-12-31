@@ -20,6 +20,9 @@ Written for any industry. One is named or shown (`--fintech`, `Industry: health`
 - **Always in:** evidence, a risk to safety, privacy or money, a contradiction, what could not be judged. Nothing wrong: say so plainly; an optional check holds up no yes.
 - Close with one next step, one line the user can send back, without a skill name; none for a bare result.
 
+## The result as a page
+**A result that is more than a short answer is handed over as an HTML report, unasked,** kind `study`; the reply holds its conclusion in three to five lines. **The order is fixed: overview (the answer, key figures, a picture), figures as charts, problems in short, and only then the detail**, what next, and the full list in an appendix. Never a row of findings first. A template below says what belongs in, not in which order. Before the first line read `report.md` in the references of `xnm-presentation-website`; build with its `report_site.py` (`start`, `check` without a fault, `build`), and look at it once. In the reply only: a question, one element, a quick look, or the user wants it so. A form the user names (Word, slides, Figma) is kept, in the same order. Texts checked string by string, trackers and forms stay a workbook, designs stay in the design file.
+
 ## Inputs
 - The findings, with their evidence (quotes, clips, numbers, screenshots) and method.
 - The audience: who they are, what they already believe, what they must decide, how much time they will give.
@@ -34,7 +37,7 @@ Written for any industry. One is named or shown (`--fintech`, `Industry: health`
 5. **Storyline.** Context and question, what was done (short), the main message, the findings that decide with what speaks against them, recommendations, next steps. Use a real participant's journey to carry the findings where it helps, without altering what happened.
 6. **Recommendations:** specific, ranked, each with an owner and a suggested next step; separate quick fixes from larger questions.
 7. **Limits.** Who was studied and who was not, what the method cannot show, and for each finding how sure it is, with the levels of `xnm-research-review`.
-8. **Format:** a one-page summary for decision-makers; a deck for a meeting (one message per slide, headline states the point); a written report for the record; short clips where seeing is believing. Where a slide or document tool is connected and the user agrees, build it there (in Figma as pages, main text about 16 for a report and 32 for a projected deck, a chart or picture before a table: `document-pages.md` in the references of `xnm-figma-production`, opened before the first page; for a browser as a report website: `report.md` in the references of `xnm-presentation-website`); otherwise deliver the outline and content.
+8. **Format:** the HTML report above, which people read by themselves and which can be shown in a meeting; short clips where seeing is believing. A deck (one message per slide, headline states the point), Word or Figma when the user asks for it, built where such a tool is connected (in Figma as pages, main text about 16 for a report and 32 for a projected deck, a chart or picture before a table: `document-pages.md` in the references of `xnm-figma-production`, opened before the first page; otherwise deliver the outline and content.
 9. **Prepare the session:** the likely objections and the evidence that answers each; what to ask of the audience at the end.
 10. **Afterwards:** write down what was decided, by whom and on which findings (`xnm-design-decision-record`), and what was put off. If an insight others will use again carries it, add what you expect to see after the release.
 

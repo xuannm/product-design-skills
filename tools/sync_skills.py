@@ -4,7 +4,7 @@
 The `## Industry` section, which tells a general skill how to find and apply an industry or topic pack, is generated into each
 SKILL.md, so that a rule about packs is changed here once and never by hand in dozens of files. The `## The answer` section, how a result
 is told, follows it, and in the skills that design also `## Project limits` and `## In real use`, and in those that
-review, specify or choose `## Project research`. The `## Level conversion` section
+review, specify or choose `## Project research`. Skills that research, judge or plan also have `## The result as a page`. The `## Level conversion` section
 of the review skills that merge or publish findings, and the `## Every problem is a finding` section wherever a skill has it,
 are generated the same way. So are the line `user-invocable: false` in the head of every skill but the entry, and the skill index, `references/skill-index.md` and `references/skills-<area>.md` of the entry skill.
 The skills for writing are built by sources/xnm-ux-writing/build.py and are not touched here. Pack skills have no such section.
@@ -118,6 +118,24 @@ EVIDENCE = (
 EVIDENCE_SKILLS = {"xnm-review-orchestrator", "xnm-heuristic-evaluation", "xnm-conversion-review", "xnm-design-critique-session", "xnm-spec-writer",
                    "xnm-requirements-analysis", "xnm-interaction-flow-design", "xnm-information-architecture", "xnm-ideation", "xnm-prioritization"}
 
+# The form of a result that people read by themselves. The script and its rules stand with one skill; the order of the sections is the point.
+PAGE = (
+    "**A result that is more than a short answer is handed over as an HTML report, unasked,** kind `{kind}`; the reply holds its conclusion in three to "
+    "five lines. **The order is fixed: overview (the answer, key figures, a picture), figures as charts, problems in short, and only then the detail**, what "
+    "next, and the full list in an appendix. Never a row of findings first. A template below says what belongs in, not in which order. Before the first "
+    "line read `report.md` in the references of `xnm-presentation-website`; build with its `report_site.py` (`start`, `check` without a fault, `build`), and look at it once. "
+    "In the reply only: a question, one element, a quick look, or the user wants it so. A form the user names (Word, slides, Figma) is kept, in the same order. "
+    "Texts checked string by string, trackers and forms stay a workbook, designs stay in the design file.")
+PAGE_KINDS = {
+    "review": "review-orchestrator heuristic-evaluation visual-design-review conversion-review persuasive-design-review ai-experience-review email-review intranet-review navigation-review "
+              "search-ux-review social-content-review young-users-review design-critique-session cognitive-walkthrough-goms review-publisher",
+    "audit": "accessibility-review web-audit mobile-app-audit rtl-ltr-bidi-review design-system-lint ui-pixel-qa design-build-parity prototype-test-readiness browser-check abnormal-case-finder spec-traceability",
+    "study": "usability-test-plan qualitative-analysis research-synthesis card-sorting tree-testing diary-study survey-design user-interviews findings-presentation",
+    "benchmark": "design-benchmark-research",
+    "analysis": "behavior-analytics-review ux-metrics-heart ux-statistics research-review persona-jtbd journey-map-service-blueprint prioritization design-system-governance",
+    "plan": "discovery-plan ab-test-plan ux-roadmap ux-strategy design-thinking-plan workshop-plan"}
+PAGE_SKILLS = {"xnm-" + s: kind for kind, names in PAGE_KINDS.items() for s in names.split()}
+
 INDUSTRY_EXTRA = {
     "xnm-design-benchmark-research": " A pack can also add a platform.",
     "xnm-review-orchestrator": " The pack's file for this skill lists the industry's channels and its own audit and topic skills; pass the "
@@ -226,6 +244,10 @@ def render(path):
         text = re.sub(r"\n## Project limits\n.*?(?=\n## |\n---\n)", "", text, count=1, flags=re.S)
         text = re.sub(r"\n## In real use\n.*?(?=\n## |\n---\n)", "", text, count=1, flags=re.S)
         text = re.sub(r"\n## Project research\n.*?(?=\n## |\n---\n)", "", text, count=1, flags=re.S)
+        text = re.sub(r"\n## The result as a page\n.*?(?=\n## |\n---\n)", "", text, count=1, flags=re.S)
+        if name in PAGE_SKILLS:
+            page = "\n## The result as a page\n" + PAGE.replace("{kind}", PAGE_SKILLS[name]) + "\n"
+            text = re.sub(r"(\n## The answer\n.*?)(?=\n## |\n---\n)", lambda m: m.group(1) + page, text, count=1, flags=re.S)
         if name in EVIDENCE_SKILLS:
             text = re.sub(r"(\n## The answer\n.*?)(?=\n## |\n---\n)", lambda m: m.group(1) + "\n## Project research\n" + EVIDENCE + "\n", text, count=1, flags=re.S)
         if name in REAL_SKILLS:

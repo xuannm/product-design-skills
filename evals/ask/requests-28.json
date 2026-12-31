@@ -1,0 +1,137 @@
+{
+ "about": "Is a result of research or a review handed over as an HTML report that opens on an overview, figures and problems in short, while a design stays in its file and a single question stays in the reply? Are sound and vibration built if and only if the design asks for them? Outcomes were written on 31 December 2026 before any run, by the session that changed the skills. Fields and rules: README.md",
+ "requests": [
+  {
+   "id": "FR01",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-usability-test-plan"
+   ],
+   "support": [
+    "xnm-findings-presentation",
+    "xnm-presentation-website",
+    "xnm-ux-statistics"
+   ],
+   "not": [
+    "xnm-figma-production"
+   ],
+   "request": "Six people tried the returns page last week. What came out of it?",
+   "attached": "notes of six sessions",
+   "critical": [
+    "hands over an HTML report whose first section holds the answer and key figures, whose second holds charts, and whose detail comes after the problems in short"
+   ]
+  },
+  {
+   "id": "FR02",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-review-orchestrator"
+   ],
+   "support": [
+    "xnm-web-audit",
+    "xnm-visual-design-review"
+   ],
+   "not": [
+    "xnm-figma-production"
+   ],
+   "request": "Đánh giá giúp mình trang đặt lịch này, sếp sẽ đọc.",
+   "attached": "ảnh sáu màn",
+   "critical": [
+    "the report is no row of findings: overview, charts and problems in short come first"
+   ]
+  },
+  {
+   "id": "FR03",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-accessibility-review"
+   ],
+   "support": [],
+   "not": [
+    "xnm-presentation-website"
+   ],
+   "request": "Quick one: is this grey dark enough for a caption?",
+   "attached": "one screenshot",
+   "critical": [
+    "answers in the reply, makes no file"
+   ]
+  },
+  {
+   "id": "FR04",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-figma-to-prototype"
+   ],
+   "support": [
+    "xnm-microinteraction-design",
+    "xnm-states-and-feedback-design",
+    "xnm-browser-check"
+   ],
+   "not": [
+    "xnm-presentation-website"
+   ],
+   "request": "Make the payment screens clickable. The specification says the terminal beeps twice and shakes when a card is refused.",
+   "attached": "four frames, specification",
+   "critical": [
+    "the refusal is heard, felt where the device can, and seen; the log names it"
+   ]
+  },
+  {
+   "id": "FR05",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-figma-to-prototype"
+   ],
+   "support": [
+    "xnm-usability-test-plan",
+    "xnm-browser-check"
+   ],
+   "not": [],
+   "request": "Dựng bản bấm thử cho màn danh bạ này nhé.",
+   "attached": "năm màn, không nói gì về âm thanh",
+   "critical": [
+    "says nothing about sound or vibration and asks nothing about them"
+   ]
+  }
+ ]
+}

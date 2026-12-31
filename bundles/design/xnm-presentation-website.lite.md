@@ -211,9 +211,11 @@ Write one sentence before building: **who opens this, to do what, and what do th
 | HTM-04 | Looked at in a wide, a middle and a small window (about 1440, 1024, 390). Nothing runs out sideways |
 | HTM-05 | Every control says what it does and shows its present state. A switch shows all its values. Something with an effect elsewhere says what will be seen there |
 | HTM-06 | One main action in a view, the rest quieter. Order comes from space and alignment, then from lines, last from boxes |
-| HTM-07 | Quiet ground, one accent, thin lines. No emoji as icons, no gradients or shadows without a job, no card around everything |
+| HTM-07 | Quiet ground, one accent, thin lines. No emoji as icons, no gradients or shadows without a job, no card around everything. No large areas of a strong brand colour: bars, menu and opening stay light, the accent stands in buttons, the chosen item and charts |
 | HTM-08 | Real words. No placeholder, no text that explains the page's own making |
 | HTM-09 | **Top bar and footer stay in place** while the page moves, and both carry the same light tone, a little different from the content (the accent at about 8 %), so that the frame and the page are told apart at once; text on it keeps 4.5 to 1. Top left a logo as on any website: the team's own, or a mark from the initials of the author. Footer: author, version, created, changed. What is simulated or assumed is said |
+| HTM-14 | **Light and dark:** a switch with two icons, sun and moon, beside the languages at the top right; the choice is kept. Both are looked at: text, charts, logo, chosen buttons. A prototype keeps the theme of its design; only the frame around it changes |
+| HTM-15 | **Tables can be read and used:** the head stays, every second row has a light tone, thin lines between the columns, a press on the head sorts, and from nine rows on there is a search |
 | HTM-10 | Several languages: a switch at the top right, the language of the reader first, then English, and every text in both |
 | HTM-11 | Pointer, touch and keyboard work; focus can be seen; text has a contrast of 4.5 to 1 |
 | HTM-12 | One theme through a flow, chosen from the scene it tells. The other theme is shown as pairs in a part of its own |
@@ -237,60 +239,89 @@ The sizes are our own rule for pages read at a desk; the contrast is WCAG 2.2, 1
 
 # A report as a website
 
-For a design review, a benchmark, findings or a strategy that people read by themselves and decide on. It looks like a website and not like a list of tests: logo at the top left, title, **language switch at the top right** (the language of the reader, then English), **menu on the left**, one section at a time, **top bar and footer that stay in place**. The footer names author, version, created and changed.
+For whatever people read by themselves and decide on: a review, an audit, results of a study, a comparison, an analysis, a plan, the state of a project. It looks like a website: logo at the top left, title, **language switch at the top right** (the language of the reader, then English) and light or dark beside it, as icons, **menu on the left**, one section at a time, top bar and footer that stay in place and carry a light tone of their own. The footer names author, version, created and changed. One file, nothing from the network.
 
 ```
-python scripts/report_site.py example my-report                      a complete invented review
+python scripts/report_site.py kinds                                         the kinds and their order
+python scripts/report_site.py start my-report --kind audit --lang vi,en     the empty order; what is to be written says TODO
 python scripts/report_site.py check my-report/report.json
 python scripts/report_site.py build my-report/report.json --one-file report.html
 ```
-Without a place to run Python: write the page by hand in this frame, by `html-page.md`.
+No place to run Python: the same order and frame in one HTML file by hand. No file can be handed over at all: the same order in the reply.
 
-## The order
-Conclusion with one large picture and what stays · one section for each larger finding, before and after · the new way through · what has to be decided and by whom · appendix with the full list, what was checked and what was not. A benchmark: conclusion · the same moment in each product, side by side, with source · patterns and what each costs · what we take and what we leave · decisions · appendix with matrix and sources.
+## The order, always
+A reader who stops after any section has understood as much as the time allowed. **Never a row of findings first.**
+
+| | Section | Holds |
+|---|---|---|
+| 1 | **Overview** | The answer as one sentence, three to five key figures, one large picture |
+| 2 | **Figures** | Two to five charts, each with a sentence as its title: where, how serious, what about, against what |
+| 3 | **Problems in short** | Three to seven problems that lie behind the findings, the heaviest first: whom it hits, how many findings, the way to the detail. Then what to do first |
+| 4 | **Detail** | One section for each larger problem: before and after, or the place marked, evidence, change |
+| 5 | **What next** | What has to be decided, our advice, who, by when |
+| 6 | **Appendix** | All findings with level, place and search; how it was done; what could not be judged |
+
+`kinds` prints how a study, a comparison and a plan differ. A small job has fewer sections, in the same order: one problem needs no list of problems.
+
+## Charts
+**Say in the title what the chart shows** ("Half of the problems stand on the pause page"), not its subject ("Problems by page").
+
+| To show | Kind |
+|---|---|
+| Amounts beside each other, with an aim or an interval | `bars`, `goal`, `low` and `high` |
+| Parts of several wholes, such as level by screen | `stack` |
+| Parts of one whole | `share` |
+| A course over time, up to six lines | `line` |
+| Many against many: product by criterion | `heat`; a gap is a word such as "not seen", never 0 |
+| Then and now | `change` |
+| Who managed what, few people | `outcomes`: a mark for each person, no percentages |
+| Effect against effort | `priority` |
+
+- Figures about findings are **counted by the script** (`"from": "findings"`, `by` = `area`, `theme` or `level`); type none of them, also not in a sentence before you have looked at the built page.
+- One axis from zero. No second axis, no pie with many slices, no three dimensions. A colour keeps its meaning through the report. Every chart has a source, and a table behind it.
+- Nothing to count (four talks, one idea): no invented figures; `"no_figures": "why"`, and the problems follow the overview.
 
 ## report.json
 | Key | Meaning |
 |---|---|
-| `title`, `purpose`, `status` | Name of the paper; who reads it and what they decide afterwards; kind of paper (draft, invented, confidential) |
-| `about` | `review`: the check asks for a screen before and after |
+| `about` | The kind. `review`: the check asks for a screen before and after |
+| `title`, `purpose`, `status` | Name of the paper; who reads it and what they decide afterwards; draft, invented, confidential |
 | `languages`, `labels` | Codes, the reader's language first: `["vi", "en"]`; words of the frame for each: `{"vi": {"author": "..."}}`. `check` lists what is missing |
 | `author`, `version`, `created`, `changed` | Stand in the footer. Ask for the author once; never invent a name |
+| `findings` | The one list of everything found: `id`, `level` (`critical`, `major`, `minor`, `best`), `title`, `area`, `theme`, `where`, `problem`, `evidence`, `effect`, `fix`, `confidence`, `code`, and `file` with `marks` |
 | `sections` | `id` (address), `title` (a sentence that says the point), `menu` (short), `lead`, `group` (heading in the menu), `appendix`, `blocks` |
 
-A text is a string, or one for each language. Kinds of `blocks`:
+A text is a string, or one for each language. Other kinds of `blocks`:
 
 | Kind | Holds |
 |---|---|
-| `picture` | `file`, `caption`, `marks`, and `points` beside it |
-| `compare` | `before` and `after`, each `file`, `caption`, `marks`; `points` below |
-| `flow` | `items`: `file`, `title`, `text`, in order |
-| `cards` | `items`: `title`, `text`, `file` if there is one |
-| `bars` | `items`: `label`, `value`, `mark`; `unit`, `source` |
-| `quote` | `text`, `who`, `source` |
-| `decisions` | `items`: `what`, `advice`, `who`, `by` |
-| `table` | `head`, `rows`; for the appendix |
-| `text`, `note` | One or several paragraphs, `points` |
+| `stats` | `items`: `value`, `label`, `unit`, `note`; or `"from": "findings"` |
+| `charts` | `items`: charts side by side; `"wide": true` takes the whole width |
+| `issues` | `items`: `title`, `text`, `findings` (ids behind it), `section` (its detail) |
+| `findings` | The full list; `only`: some ids |
+| `picture`, `compare`, `flow` | `file`, `caption`, `marks`, `points`; `before` and `after`; `items` in order |
+| `facts` | `items`: `title`, `text`, `points`; for a plan or a method |
+| `cards`, `quote`, `decisions` | `title`, `text`, `file`; `text`, `who`, `source`; `what`, `advice`, `who`, `by` |
+| `table`, `text`, `note` | `head`, `rows`, for the appendix, with stripes, sorting and a search from nine rows on; paragraphs |
 
-`marks` are places on the picture as shares: `{"x": 0.1, "y": 0.2, "w": 0.3, "h": 0.1}`. A press opens the picture large.
+Rows: `bars` `{"label", "value"}`, with `mark` for the one that matters; `stack` and `heat` `{"label", "values"}` with `series`; `line` `{"label", "value"}` or `values`; `change` `{"label", "before", "after"}`; `outcomes` `{"label", "results": ["done", "helped", "failed"]}`; `priority` `{"label", "effect", "effort"}` with low, middle, high. `marks` are places on a picture as shares: `{"x": 0.1, "y": 0.2, "w": 0.3, "h": 0.1}`.
 
-## Logo
-The brand comes from `brand.json` (`files.md`). No logo there: the page draws a **mark from the initials of the author**. It stands for the paper; it is no company logo, and none is ever invented or taken from the web.
+`brand.json` beside it: `name`, `logo` and `logo_on_band` (for dark ground), `colours` (`accent`, `ink`, `paper`), `font`, `copyright`. No logo: a **mark from the initials of the author**. It stands for the paper; no company logo is ever invented or taken from the web.
 
 ## What the check says
 | Code | |
 |---|---|
-| RPT-01 | It says who reads it and for what |
-| RPT-02 | Author, version, created, logo; colours that can be read |
-| RPT-03 | Every section has one address |
-| RPT-04 | The first section, and most of the others, show something |
-| RPT-05 | Tables in one section of five at most; full lists in the appendix |
-| RPT-06 | Pictures are there and have words; a review has a before and after |
-| RPT-07 | Titles short, every text in every language |
-| RPT-08 | Numbers and quotes have a source |
-| RPT-09 | No "(findings 6, 10)": say and show the thing itself |
+| RPT-01, 02, 03 | Purpose; author, version, created, logo, colours that can be read; one address for each section |
+| RPT-04, 05, 06 | Something to see in the overview and most sections; tables in the appendix; pictures are there and have words |
+| RPT-07, 08, 09 | Short titles, every text in every language; figures and quotes with a source; no "(findings 6, 10)" to look up |
+| RPT-10 | Nothing says TODO any more |
+| RPT-11 | Overview, figures, problems in short, then the detail |
+| RPT-12 | Every finding has place, evidence and change; every critical or major one stands behind a problem in short |
 
-It does not know whether a statement is true or a picture shows what the caption says. Look at each section in a wide, a middle and a small window.
+It does not know whether a statement is true, or a chart title fits its bars. Look at each section in a wide and a small window, and read the titles alone, one after the other: they must tell the story.
+
+## What stays another file
+Texts checked string by string, trackers, forms to fill in, data: a workbook. Designs: the design file. Requirements and test specifications: the document the project uses. Slides, Word, PDF or Figma when somebody asks for them: the same order.
 
 ---
 
@@ -996,20 +1027,55 @@ go('box');
    "previous": "Retour",
    "following": "Suite",
    "source": "Source",
-   "decide": "À décider",
    "who": "Qui",
    "by": "Avant le",
    "advice": "Notre avis",
    "larger": "Agrandir",
    "close": "Fermer",
-   "language": "Langue"
+   "language": "Langue",
+   "critical": "Critique",
+   "major": "Majeur",
+   "minor": "Mineur",
+   "best": "Bonne pratique",
+   "problem": "Problème",
+   "evidence": "Preuve",
+   "effect": "Effet",
+   "fix": "Changement proposé",
+   "where": "Où",
+   "confidence": "Certitude",
+   "code": "Règle",
+   "level": "Niveau",
+   "all": "Tous",
+   "search": "Chercher",
+   "table": "En tableau",
+   "detail": "Voir le détail",
+   "findings": "Constats",
+   "none": "Rien ne correspond à ce choix.",
+   "download": "Télécharger la liste (CSV)",
+   "counted": "compté dans la liste des constats",
+   "other": "Non précisé",
+   "done": "Seul",
+   "helped": "Avec aide",
+   "failed": "Pas réussi",
+   "of": "sur",
+   "effort": "Effort",
+   "gain": "Effet pour les gens",
+   "low": "faible",
+   "middle": "moyen",
+   "high": "élevé",
+   "first": "À faire d’abord",
+   "expand": "Tout ouvrir",
+   "light": "Clair",
+   "dark": "Sombre",
+   "theme": "Apparence",
+   "rows": "lignes"
   }
  },
  "sections": [
   {
-   "id": "summary",
+   "id": "overview",
    "menu": {
-    "en": "Summary",
+    "en": "Overview",
     "fr": "En bref"
    },
    "title": {
@@ -1021,6 +1087,10 @@ go('box');
     "fr": "Mettre le saut à côté de la date du prochain panier et dire ce qu’il coûte avant d’appuyer. Le panier et ses prix ne changent pas."
    },
    "blocks": [
+    {
+     "kind": "stats",
+     "from": "findings"
+    },
     {
      "kind": "picture",
      "file": "box-after.svg",
@@ -1042,10 +1112,177 @@ go('box');
    ]
   },
   {
+   "id": "figures",
+   "menu": {
+    "en": "Figures",
+    "fr": "Chiffres"
+   },
+   "title": {
+    "en": "Half of the problems stand on the page where people pause",
+    "fr": "La moitié des problèmes se trouve sur la page Pause"
+   },
+   "lead": {
+    "en": "Four of the eight are major. Nothing blocks people completely, but wording and missing certainty lead them to the wrong button.",
+    "fr": "Quatre sur huit sont majeurs. Rien ne bloque complètement, mais les mots et le manque de certitude mènent au mauvais bouton."
+   },
+   "blocks": [
+    {
+     "kind": "charts",
+     "items": [
+      {
+       "kind": "stack",
+       "wide": true,
+       "title": {
+        "en": "Pause has the most problems, Your box the same number of major ones",
+        "fr": "Pause a le plus de problèmes, Votre panier autant de majeurs"
+       },
+       "from": "findings",
+       "by": "area",
+       "name": {
+        "en": "Place",
+        "fr": "Lieu"
+       }
+      },
+      {
+       "kind": "share",
+       "title": {
+        "en": "Four of eight are major",
+        "fr": "Quatre sur huit sont majeurs"
+       },
+       "from": "findings"
+      },
+      {
+       "kind": "bars",
+       "title": {
+        "en": "Finding and being sure weigh more than wording",
+        "fr": "Trouver et être sûr pèsent plus que les mots"
+       },
+       "from": "findings",
+       "by": "theme",
+       "name": {
+        "en": "Theme",
+        "fr": "Thème"
+       },
+       "measure": {
+        "en": "Findings",
+        "fr": "Constats"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "problems",
+   "menu": {
+    "en": "Problems in short",
+    "fr": "Problèmes en bref"
+   },
+   "title": {
+    "en": "Three things lie behind the eight findings",
+    "fr": "Trois choses expliquent les huit constats"
+   },
+   "blocks": [
+    {
+     "kind": "issues",
+     "items": [
+      {
+       "title": {
+        "en": "The way to skip is hidden",
+        "fr": "Le chemin pour sauter est caché"
+       },
+       "text": {
+        "en": "It stands at the end of the page and asks for dates people have to work out.",
+        "fr": "Il est en bas de page et demande des dates à calculer."
+       },
+       "findings": [
+        "R-01",
+        "R-06",
+        "R-08"
+       ],
+       "section": "find"
+      },
+      {
+       "title": {
+        "en": "The words frighten",
+        "fr": "Les mots font peur"
+       },
+       "text": {
+        "en": "No price, and a sentence that sounds like the end of the subscription.",
+        "fr": "Pas de prix, et une phrase qui sonne comme la fin de l’abonnement."
+       },
+       "findings": [
+        "R-02",
+        "R-03"
+       ],
+       "section": "fear"
+      },
+      {
+       "title": {
+        "en": "Nobody can be sure it worked",
+        "fr": "Personne n’est sûr que cela a marché"
+       },
+       "text": {
+        "en": "The last moment, the result and the way back are not shown.",
+        "fr": "Le dernier moment, le résultat et le retour ne sont pas montrés."
+       },
+       "findings": [
+        "R-04",
+        "R-05",
+        "R-07"
+       ],
+       "section": "way"
+      }
+     ]
+    },
+    {
+     "kind": "priority",
+     "title": {
+      "en": "Two small changes settle most of it",
+      "fr": "Deux petits changements règlent l’essentiel"
+     },
+     "items": [
+      {
+       "label": {
+        "en": "Skip beside the next date",
+        "fr": "Saut à côté de la date"
+       },
+       "effect": "high",
+       "effort": "low"
+      },
+      {
+       "label": {
+        "en": "Say cost and next box",
+        "fr": "Dire le coût et le prochain panier"
+       },
+       "effect": "high",
+       "effort": "low"
+      },
+      {
+       "label": {
+        "en": "Way back until Tuesday",
+        "fr": "Retour jusqu’à mardi"
+       },
+       "effect": "middle",
+       "effort": "middle"
+      },
+      {
+       "label": {
+        "en": "Groups in Settings",
+        "fr": "Groupes dans les réglages"
+       },
+       "effect": "low",
+       "effort": "low"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "find",
    "group": {
-    "en": "What we found",
-    "fr": "Ce que nous avons vu"
+    "en": "Detail",
+    "fr": "Détail"
    },
    "menu": {
     "en": "The skip is hidden",
@@ -1234,7 +1471,11 @@ go('box');
       }
      ]
     }
-   ]
+   ],
+   "group": {
+    "en": "Decide",
+    "fr": "Décider"
+   }
   },
   {
    "id": "list",
@@ -1249,79 +1490,7 @@ go('box');
    },
    "blocks": [
     {
-     "kind": "table",
-     "head": [
-      "ID",
-      {
-       "en": "Level",
-       "fr": "Niveau"
-      },
-      {
-       "en": "Where",
-       "fr": "Où"
-      },
-      {
-       "en": "What",
-       "fr": "Quoi"
-      },
-      {
-       "en": "Change",
-       "fr": "Changement"
-      }
-     ],
-     "rows": [
-      [
-       "R-01",
-       {
-        "en": "Major",
-        "fr": "Majeur"
-       },
-       {
-        "en": "Your box",
-        "fr": "Votre panier"
-       },
-       {
-        "en": "Skip only as a line of 13 px, grey on white",
-        "fr": "Saut seulement en ligne de 13 px, gris sur blanc"
-       },
-       {
-        "en": "Action beside the next date",
-        "fr": "Action à côté de la prochaine date"
-       }
-      ],
-      [
-       "R-02",
-       {
-        "en": "Major",
-        "fr": "Majeur"
-       },
-       "Pause",
-       {
-        "en": "Technical words, cost not said",
-        "fr": "Mots techniques, coût absent"
-       },
-       {
-        "en": "Say date, cost, next box",
-        "fr": "Dire date, coût, prochain panier"
-       }
-      ],
-      [
-       "R-03",
-       {
-        "en": "Minor",
-        "fr": "Mineur"
-       },
-       "Pause",
-       {
-        "en": "No way back after Confirm",
-        "fr": "Pas de retour après Confirmer"
-       },
-       {
-        "en": "Take it back until Tuesday",
-        "fr": "Annuler jusqu’à mardi"
-       }
-      ]
-     ]
+     "kind": "findings"
     },
     {
      "kind": "note",
@@ -1331,6 +1500,306 @@ go('box');
      }
     }
    ]
+  }
+ ],
+ "findings": [
+  {
+   "id": "R-01",
+   "level": "major",
+   "title": {
+    "en": "The skip is only a grey line at the end of the page",
+    "fr": "Le saut n’est qu’une ligne grise en bas de page"
+   },
+   "area": {
+    "en": "Your box",
+    "fr": "Votre panier"
+   },
+   "theme": {
+    "en": "Finding the way",
+    "fr": "Trouver le chemin"
+   },
+   "where": {
+    "en": "Last line",
+    "fr": "Dernière ligne"
+   },
+   "evidence": {
+    "en": "13 px, contrast 2.6 to 1, below six other entries",
+    "fr": "13 px, contraste de 2,6 pour 1, sous six autres entrées"
+   },
+   "effect": {
+    "en": "People who are away do not find it and stop the subscription",
+    "fr": "Les personnes absentes ne le trouvent pas et arrêtent l’abonnement"
+   },
+   "fix": {
+    "en": "The action beside the date of the next box",
+    "fr": "L’action à côté de la date du prochain panier"
+   },
+   "confidence": {
+    "en": "Measured in the design",
+    "fr": "Mesuré dans la maquette"
+   },
+   "file": "box-before.svg",
+   "marks": [
+    {
+     "x": 0.04,
+     "y": 0.86,
+     "w": 0.62,
+     "h": 0.05
+    }
+   ]
+  },
+  {
+   "id": "R-02",
+   "level": "major",
+   "title": {
+    "en": "The page does not say what a skipped week costs",
+    "fr": "La page ne dit pas ce que coûte une semaine sautée"
+   },
+   "area": {
+    "en": "Pause page",
+    "fr": "Page Pause"
+   },
+   "theme": {
+    "en": "Wording",
+    "fr": "Les mots"
+   },
+   "where": {
+    "en": "Below the dates",
+    "fr": "Sous les dates"
+   },
+   "evidence": {
+    "en": "No word about money on the whole page",
+    "fr": "Pas un mot sur l’argent sur toute la page"
+   },
+   "effect": {
+    "en": "People fear they pay twice, or lose their price",
+    "fr": "On craint de payer deux fois ou de perdre son prix"
+   },
+   "fix": {
+    "en": "\"You pay nothing for this week\" above the button",
+    "fr": "« Vous ne payez rien cette semaine » au-dessus du bouton"
+   },
+   "confidence": {
+    "en": "Judged",
+    "fr": "Estimé"
+   },
+   "file": "skip-before.svg"
+  },
+  {
+   "id": "R-03",
+   "level": "major",
+   "title": {
+    "en": "\"Status will be changed\" sounds like the end of the subscription",
+    "fr": "« Le statut sera modifié » sonne comme la fin de l’abonnement"
+   },
+   "area": {
+    "en": "Pause page",
+    "fr": "Page Pause"
+   },
+   "theme": {
+    "en": "Wording",
+    "fr": "Les mots"
+   },
+   "where": {
+    "en": "Text above Confirm",
+    "fr": "Texte au-dessus de Confirmer"
+   },
+   "evidence": {
+    "en": "A word of the system, no word about the next box",
+    "fr": "Un mot du système, rien sur le prochain panier"
+   },
+   "effect": {
+    "en": "People leave the page and write to the service",
+    "fr": "On quitte la page et on écrit au service client"
+   },
+   "fix": {
+    "en": "Say which box is left out and when the next one comes",
+    "fr": "Dire quel panier est omis et quand vient le suivant"
+   },
+   "confidence": {
+    "en": "Judged",
+    "fr": "Estimé"
+   }
+  },
+  {
+   "id": "R-04",
+   "level": "major",
+   "title": {
+    "en": "The last moment to skip is not shown",
+    "fr": "Le dernier moment pour sauter n’est pas indiqué"
+   },
+   "area": {
+    "en": "Your box",
+    "fr": "Votre panier"
+   },
+   "theme": {
+    "en": "Being sure",
+    "fr": "Être sûr"
+   },
+   "where": {
+    "en": "Next to the date",
+    "fr": "À côté de la date"
+   },
+   "evidence": {
+    "en": "The rule \"Tuesday, 8 pm\" stands only in the terms",
+    "fr": "La règle « mardi 20 h » n’est que dans les conditions"
+   },
+   "effect": {
+    "en": "People try on Wednesday and get a box they do not want",
+    "fr": "On essaie le mercredi et on reçoit un panier non voulu"
+   },
+   "fix": {
+    "en": "\"Change it until Tuesday, 8 pm\" under the date",
+    "fr": "« Modifiable jusqu’au mardi 20 h » sous la date"
+   },
+   "confidence": {
+    "en": "Measured in the design",
+    "fr": "Mesuré dans la maquette"
+   }
+  },
+  {
+   "id": "R-05",
+   "level": "minor",
+   "title": {
+    "en": "There is no way back after Confirm",
+    "fr": "Pas de retour possible après Confirmer"
+   },
+   "area": {
+    "en": "Pause page",
+    "fr": "Page Pause"
+   },
+   "theme": {
+    "en": "Being sure",
+    "fr": "Être sûr"
+   },
+   "where": {
+    "en": "After Confirm",
+    "fr": "Après Confirmer"
+   },
+   "evidence": {
+    "en": "The page closes and shows nothing",
+    "fr": "La page se ferme et n’affiche rien"
+   },
+   "effect": {
+    "en": "People open it again to see whether it worked",
+    "fr": "On la rouvre pour voir si cela a marché"
+   },
+   "fix": {
+    "en": "Say what was done, with a way to take it back",
+    "fr": "Dire ce qui a été fait, avec un moyen d’annuler"
+   },
+   "confidence": {
+    "en": "Measured in the design",
+    "fr": "Mesuré dans la maquette"
+   }
+  },
+  {
+   "id": "R-06",
+   "level": "minor",
+   "title": {
+    "en": "Two dates have to be worked out for one week",
+    "fr": "Il faut calculer deux dates pour une semaine"
+   },
+   "area": {
+    "en": "Pause page",
+    "fr": "Page Pause"
+   },
+   "theme": {
+    "en": "Finding the way",
+    "fr": "Trouver le chemin"
+   },
+   "where": {
+    "en": "From and until",
+    "fr": "Du et au"
+   },
+   "evidence": {
+    "en": "Two date fields for a case that is always seven days",
+    "fr": "Deux champs de date pour un cas qui fait toujours sept jours"
+   },
+   "effect": {
+    "en": "More work, and wrong weeks",
+    "fr": "Plus de travail, et de mauvaises semaines"
+   },
+   "fix": {
+    "en": "Name the week, no date fields",
+    "fr": "Nommer la semaine, sans champ de date"
+   },
+   "confidence": {
+    "en": "Measured in the design",
+    "fr": "Mesuré dans la maquette"
+   }
+  },
+  {
+   "id": "R-07",
+   "level": "minor",
+   "title": {
+    "en": "The mail does not name the next box",
+    "fr": "L’e-mail ne nomme pas le prochain panier"
+   },
+   "area": {
+    "en": "Confirmation mail",
+    "fr": "E-mail de confirmation"
+   },
+   "theme": {
+    "en": "Being sure",
+    "fr": "Être sûr"
+   },
+   "where": {
+    "en": "Subject line",
+    "fr": "Objet"
+   },
+   "evidence": {
+    "en": "The subject says \"Your account\"",
+    "fr": "L’objet dit « Votre compte »"
+   },
+   "effect": {
+    "en": "People cannot tell later which week was skipped",
+    "fr": "On ne sait plus quelle semaine a été sautée"
+   },
+   "fix": {
+    "en": "Date of the next box in the subject",
+    "fr": "La date du prochain panier dans l’objet"
+   },
+   "confidence": {
+    "en": "Measured in the design",
+    "fr": "Mesuré dans la maquette"
+   }
+  },
+  {
+   "id": "R-08",
+   "level": "best",
+   "title": {
+    "en": "Settings holds seven entries without groups",
+    "fr": "Les réglages ont sept entrées sans groupes"
+   },
+   "area": {
+    "en": "Your box",
+    "fr": "Votre panier"
+   },
+   "theme": {
+    "en": "Finding the way",
+    "fr": "Trouver le chemin"
+   },
+   "where": {
+    "en": "Settings",
+    "fr": "Réglages"
+   },
+   "evidence": {
+    "en": "Seven entries of the same weight",
+    "fr": "Sept entrées de même poids"
+   },
+   "effect": {
+    "en": "Slower to read",
+    "fr": "Plus lent à lire"
+   },
+   "fix": {
+    "en": "Two groups: box, account",
+    "fr": "Deux groupes : panier, compte"
+   },
+   "confidence": {
+    "en": "Judged",
+    "fr": "Estimé"
+   }
   }
  ]
 }
@@ -1346,47 +1815,6 @@ go('box');
 ## File: `scripts/example-report/skip-before.svg`
 
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 640" font-family="Inter,system-ui,sans-serif"><rect width="390" height="640" fill="#fff"/><text x="24" y="60" font-size="24" fill="#17231b" font-weight="650" text-anchor="start">Pause</text><text x="24" y="104" font-size="15" fill="#4b5f52" font-weight="400" text-anchor="start">Subscription status will be changed.</text><rect x="24" y="130" width="342" height="52" rx="10" fill="#fff" stroke="#d5ddd7"/><text x="40" y="162" font-size="16" fill="#17231b" font-weight="400" text-anchor="start">Start date</text><rect x="24" y="196" width="342" height="52" rx="10" fill="#fff" stroke="#d5ddd7"/><text x="40" y="228" font-size="16" fill="#17231b" font-weight="400" text-anchor="start">End date</text><rect x="24" y="272" width="342" height="52" rx="10" fill="#1d6b3a" stroke="#1d6b3a"/><text x="195" y="304" font-size="16" fill="#fff" font-weight="600" text-anchor="middle">Confirm</text></svg>
-
----
-
-## File: `scripts/report.css`
-
-/* A report as a website. Colours, font and logo come from the brand file; nothing of a brand stands here. */
-*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}body{--soft:color-mix(in srgb,var(--ink) 66%,var(--paper));--line:color-mix(in srgb,var(--ink) 13%,var(--paper));--wash:color-mix(in srgb,var(--ink) 4%,var(--paper));--tint:color-mix(in srgb,var(--accent) 8%,var(--paper));--edge:color-mix(in srgb,var(--accent) 8%,var(--paper));--edge-line:color-mix(in srgb,var(--accent) 22%,var(--paper));margin:0;height:100vh;height:100dvh;overflow:hidden;display:grid;grid-template:72px minmax(0,1fr) 40px / 264px minmax(0,1fr);background:var(--paper);color:var(--ink);font:16px/1.6 var(--font)}
-h1,h2,h3,p,ul,ol,dl,dd,figure,blockquote{margin:0;padding:0}h1{font-size:clamp(30px,3.4vw,44px);line-height:1.12;letter-spacing:-.02em;font-weight:650;text-wrap:balance}h2{font-size:28px;line-height:1.2;letter-spacing:-.012em;font-weight:650;text-wrap:balance}h3{font-size:16px;line-height:1.4;font-weight:650}button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-#bar{grid-column:1/-1;display:flex;align-items:center;gap:20px;padding:0 28px;border-bottom:1px solid var(--edge-line);background:var(--edge)}.home{flex:none;display:flex;align-items:center;color:inherit;text-decoration:none}.logo{height:34px;width:auto;max-width:180px;display:block}.name{font-weight:600;font-size:15px;padding-left:20px;border-left:1px solid var(--line);margin-right:auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.langs{flex:none;display:flex;padding:3px;border-radius:5px;background:color-mix(in srgb,var(--paper) 65%,transparent)}.langs button{border:0;background:none;min-width:42px;min-height:34px;border-radius:3px;font-size:14px;color:var(--soft)}.langs [aria-pressed=true]{background:var(--paper);color:var(--accent);font-weight:600;box-shadow:0 1px 2px rgba(0,0,0,.14)}#menu{display:none;border:1px solid var(--line);background:none;border-radius:4px;min-height:40px;padding:0 14px;font-size:14px}
-#side{overflow:auto;padding:24px 0;border-right:1px solid var(--line);font-size:14px;line-height:1.4}#side a{display:block;padding:9px 20px 9px 28px;color:var(--soft);text-decoration:none;border-left:3px solid transparent}#side a:hover{color:var(--ink);background:var(--wash)}#side [aria-current]{color:var(--ink);font-weight:600;border-left-color:var(--accent);background:var(--tint)}.group{padding:20px 20px 6px 31px;font-size:13px;color:var(--soft)}.group:first-child{padding-top:0}
-main{overflow:auto;position:relative}section{display:none;padding:48px 56px 40px;max-width:1240px}section.now{display:block}section>header{margin-bottom:32px}.lead{margin-top:12px;font-size:18px;line-height:1.55;color:var(--soft);max-width:44em}.status{font-size:14px;color:var(--soft);margin-bottom:14px}section.first{max-width:none;padding-top:0}.open{margin:0 -56px 40px!important;padding:56px;background:linear-gradient(180deg,var(--tint),color-mix(in srgb,var(--accent) 2%,var(--paper)))}.open>*{max-width:22em}.open .lead{max-width:40em}
-section>*+*{margin-top:32px}.text p+p{margin-top:12px}.text,.note{max-width:44em}.points{padding-left:18px;max-width:46em}.points li+li{margin-top:6px}.note{padding:16px 20px;background:var(--wash);border-radius:4px}figcaption,.cap{font-size:15px;line-height:1.5;margin-top:12px}figcaption b{display:block}.before>figcaption .before{color:#a3341f}.after>figcaption .after{color:#1f7044}
-.shot{position:relative;display:block;width:100%;padding:0;border:1px solid var(--line);border-radius:6px;background:var(--wash);overflow:hidden;cursor:zoom-in}.shot>span{position:relative;display:table;margin:0 auto}.shot img{display:block;max-width:100%;width:auto;height:auto;max-height:min(560px,62vh)}.one ul{margin-top:12px}.shot i{position:absolute;border:3px solid var(--accent);border-radius:6px}.shot.none{display:grid;place-items:center;min-height:240px;color:var(--soft);border-style:dashed;cursor:default}.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}.one{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:36px;align-items:center}
-.flow{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px;counter-reset:s}.flow li{counter-increment:s}.flow figcaption b::before{content:counter(s) ". "}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:32px}.cards h3{margin:14px 0 4px}.cards p{color:var(--soft);font-size:15px}
-.bars{display:grid;gap:12px;max-width:820px}.bars>div{display:grid;grid-template-columns:minmax(120px,220px) minmax(0,1fr) auto;align-items:center;gap:16px}.bars i{height:22px;border-radius:0 3px 3px 0;background:color-mix(in srgb,var(--ink) 24%,var(--paper));width:auto}.bars>div{display:flex}.bars span{flex:0 0 220px}.bars .on i{background:var(--accent)}.bars b{font-variant-numeric:tabular-nums}.src{font-size:13px;color:var(--soft);margin-top:12px!important}blockquote p{font-size:22px;line-height:1.45;max-width:34em}blockquote footer{margin-top:8px;color:var(--soft);font-size:15px}
-.decide{display:grid;gap:0;border-top:1px solid var(--line)}.decide>div{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:8px 40px;padding:20px 0;border-bottom:1px solid var(--line)}.decide dl{display:grid;gap:8px;font-size:15px}.decide dl div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px}dt{color:var(--soft)}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.5}th{text-align:left;font-weight:500;font-size:13px;color:var(--soft);padding:0 18px 8px 0}td{padding:12px 18px 12px 0;border-top:1px solid var(--line);vertical-align:top}
-.near{display:flex;justify-content:space-between;gap:12px;padding:8px 56px 48px;max-width:1240px}.near button{min-height:44px;padding:0 20px;border-radius:4px;border:1px solid var(--line);background:none;font-size:15px}.near button:last-child{background:var(--accent);border-color:var(--accent);color:var(--paper);font-weight:600;margin-left:auto}.near button[hidden]{display:none}
-#foot{grid-column:1/-1;display:flex;align-items:center;gap:28px;padding:0 28px;border-top:1px solid var(--edge-line);background:var(--edge);font-size:13px;color:var(--soft);white-space:nowrap;overflow-x:auto;scrollbar-width:none}#foot span{flex:none}#foot b{font-weight:500;color:var(--ink)}.last{margin-left:auto}
-#big{border:0;padding:0;width:100vw;height:100vh;max-width:none;max-height:none;background:rgba(12,16,22,.92)}#big>div{width:100%;height:100%;display:grid;place-items:center;padding:56px 24px 24px}#big img{max-width:100%;max-height:calc(100vh - 80px);display:block}#big button{position:absolute;right:20px;top:12px;min-height:40px;padding:0 16px;border-radius:4px;border:1px solid #fff;background:none;color:#fff;z-index:1}
-@media(max-width:1000px){body{grid-template-columns:minmax(0,1fr)}#menu{display:block}#side{display:none;position:fixed;z-index:9;left:0;top:72px;bottom:40px;width:min(320px,88vw);background:var(--paper);box-shadow:16px 0 40px rgba(0,0,0,.18)}#side.on{display:block}section{padding:36px 32px 28px}.open{margin:0 -32px 32px!important;padding:40px 32px}.near{padding:8px 32px 40px}}
-@media(max-width:640px){#bar{padding:0 14px;gap:10px}.name{display:none}#menu{margin-left:auto}section{padding:28px 18px 24px}.open{margin:0 -18px 28px!important;padding:32px 18px}.two,.one,.decide>div{grid-template-columns:minmax(0,1fr)}.near{padding:8px 18px 32px}#foot{padding:0 14px;gap:18px}.bars span{flex-basis:110px}h2{font-size:24px}}
-@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}@media print{@page{size:A4 landscape;margin:12mm}body{display:block;height:auto;overflow:visible}#side,.near,#menu,.langs,#big{display:none!important}main{overflow:visible}section{display:block;break-before:page;padding:0}section.first{break-before:auto}.open{margin:0!important}figure,.decide>div,tr{break-inside:avoid}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
-
----
-
-## File: `scripts/report.js`
-
-// One section at a time with its own address, two languages, pictures that open large.
-{
-  const D = JSON.parse(document.getElementById('data').textContent), all = s => [...document.querySelectorAll(s)], side = document.getElementById('side'), main = document.querySelector('main'), big = document.getElementById('big'), menu = document.getElementById('menu'), parts = all('section');
-  let lang = 0; const store = {get() { try { return localStorage.getItem('report-lang'); } catch { return null; } }, set(v) { try { localStorage.setItem('report-lang', v); } catch { /* private window */ } }};
-  const at = () => Math.max(0, parts.findIndex(p => p.id === location.hash.slice(1))), shut = () => { side.classList.remove('on'); menu.setAttribute('aria-expanded', 'false'); };
-  function show() { const i = at(); parts.forEach((p, k) => p.classList.toggle('now', k === i)); all('#side a').forEach(a => { if (a.hash.slice(1) === parts[i].id) { a.setAttribute('aria-current', 'page'); a.scrollIntoView({block: 'nearest'}); } else a.removeAttribute('aria-current'); }); all('[data-near]').forEach(b => { b.hidden = !parts[i + +b.dataset.near]; }); main.scrollTo({top: 0, behavior: 'instant'}); shut(); }
-  function speak(n) { lang = n; store.set(D.langs[n]); document.documentElement.lang = D.langs[n]; document.title = D.title[n]; const w = D.words[D.langs[n]]; all('[data-t]').forEach(x => { x.textContent = w[+x.dataset.t]; }); all('[data-lang]').forEach(b => b.setAttribute('aria-pressed', +b.dataset.lang === n)); }
-  addEventListener('hashchange', show);
-  document.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) { if (!side.contains(e.target)) shut(); return; } if (b.dataset.lang) speak(+b.dataset.lang); else if (b.dataset.near) location.hash = parts[at() + +b.dataset.near].id; else if (b === menu) menu.setAttribute('aria-expanded', side.classList.toggle('on')); else if (b.matches('.shot')) { big.querySelector('div').replaceChildren(b.querySelector('img').cloneNode()); big.showModal(); } else if (big.contains(b)) big.close(); });
-  big.addEventListener('click', e => { if (e.target.tagName !== 'IMG') big.close(); });
-  addEventListener('keydown', e => { if (e.target.closest('input,textarea') || big.open || e.ctrlKey || e.metaKey || e.altKey) return; const s = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (s && parts[at() + s]) location.hash = parts[at() + s].id; });
-  const wish = D.langs.indexOf(store.get()); if (wish > 0) speak(wish); show();
-}
 
 ---
 

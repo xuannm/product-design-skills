@@ -62,7 +62,7 @@ Naming a skill is not loading it, and a script of one's own does not replace it.
    | Likely wrong turns | Enough that the participant can go wrong and recover |
    | Everything else visible | Present, and answering with a neutral "Not part of this test" message, never a dead tap |
 5. **Build one self-contained file,** from a copy of `references/prototype-shell.html`, by `references/prototype-shell.md`: HTML, styles and script in one file, images embedded, no network requests, no framework needed. Design variables become CSS custom properties with the same names. Screens are sections shown one at a time; state is held in memory.
-6. **Make it behave like the real thing where the question depends on it:** real text entry with the right keyboard, validation with the designed messages, scrolling and fixed bars, the designed loading delay where waiting is part of the experience, and the platform's back behaviour.
+6. **Make it behave like the real thing where the question depends on it:** real text entry with the right keyboard, validation with the designed messages, scrolling and fixed bars, the designed loading delay where waiting is part of the experience, and the platform's back behaviour. The design names a sound or a vibration: read `references/sound-haptic.md` and build it. It names none: leave it out without a word.
 7. **Fill in the study, not only the screens.** The shell opens with the plan: topic, why, what is decided and by whom, questions, method and its reason, who takes part, measures with their aim, words before and after, limits. Take it from `xnm-usability-test-plan` or from the user; what is not known stays empty and is named, never invented. Each situation is a switch that shows all its values, the present one, and what will be seen.
    **The instruments are in the shell;** keep them, and keep them off the participant's screen:
    | Instrument | Behaviour |
@@ -92,6 +92,7 @@ Naming a skill is not loading it, and a script of one's own does not replace it.
 | FTP-11 | The study can be read from the page itself: why, what is decided, questions, method, people, measures, limits; gaps are shown as gaps |
 | FTP-12 | With room, tasks, prototype and controls stand side by side and stay open; nothing covers the prototype |
 | FTP-13 | The researcher sees which task, screen and situation hold now, and what a press will do |
+| FTP-15 | Sound and vibration are there if and only if the design asks for them; then each named moment has its cue, is also seen, and stands in the log: `references/sound-haptic.md` |
 | FTP-14 | One theme through the flow, chosen from the scene (a breakfast order is no night screen); the other theme only as marked pairs |
 
 ## Weak and strong

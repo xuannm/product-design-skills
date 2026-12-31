@@ -33,20 +33,55 @@
    "previous": "Retour",
    "following": "Suite",
    "source": "Source",
-   "decide": "À décider",
    "who": "Qui",
    "by": "Avant le",
    "advice": "Notre avis",
    "larger": "Agrandir",
    "close": "Fermer",
-   "language": "Langue"
+   "language": "Langue",
+   "critical": "Critique",
+   "major": "Majeur",
+   "minor": "Mineur",
+   "best": "Bonne pratique",
+   "problem": "Problème",
+   "evidence": "Preuve",
+   "effect": "Effet",
+   "fix": "Changement proposé",
+   "where": "Où",
+   "confidence": "Certitude",
+   "code": "Règle",
+   "level": "Niveau",
+   "all": "Tous",
+   "search": "Chercher",
+   "table": "En tableau",
+   "detail": "Voir le détail",
+   "findings": "Constats",
+   "none": "Rien ne correspond à ce choix.",
+   "download": "Télécharger la liste (CSV)",
+   "counted": "compté dans la liste des constats",
+   "other": "Non précisé",
+   "done": "Seul",
+   "helped": "Avec aide",
+   "failed": "Pas réussi",
+   "of": "sur",
+   "effort": "Effort",
+   "gain": "Effet pour les gens",
+   "low": "faible",
+   "middle": "moyen",
+   "high": "élevé",
+   "first": "À faire d’abord",
+   "expand": "Tout ouvrir",
+   "light": "Clair",
+   "dark": "Sombre",
+   "theme": "Apparence",
+   "rows": "lignes"
   }
  },
  "sections": [
   {
-   "id": "summary",
+   "id": "overview",
    "menu": {
-    "en": "Summary",
+    "en": "Overview",
     "fr": "En bref"
    },
    "title": {
@@ -58,6 +93,10 @@
     "fr": "Mettre le saut à côté de la date du prochain panier et dire ce qu’il coûte avant d’appuyer. Le panier et ses prix ne changent pas."
    },
    "blocks": [
+    {
+     "kind": "stats",
+     "from": "findings"
+    },
     {
      "kind": "picture",
      "file": "box-after.svg",
@@ -79,10 +118,177 @@
    ]
   },
   {
+   "id": "figures",
+   "menu": {
+    "en": "Figures",
+    "fr": "Chiffres"
+   },
+   "title": {
+    "en": "Half of the problems stand on the page where people pause",
+    "fr": "La moitié des problèmes se trouve sur la page Pause"
+   },
+   "lead": {
+    "en": "Four of the eight are major. Nothing blocks people completely, but wording and missing certainty lead them to the wrong button.",
+    "fr": "Quatre sur huit sont majeurs. Rien ne bloque complètement, mais les mots et le manque de certitude mènent au mauvais bouton."
+   },
+   "blocks": [
+    {
+     "kind": "charts",
+     "items": [
+      {
+       "kind": "stack",
+       "wide": true,
+       "title": {
+        "en": "Pause has the most problems, Your box the same number of major ones",
+        "fr": "Pause a le plus de problèmes, Votre panier autant de majeurs"
+       },
+       "from": "findings",
+       "by": "area",
+       "name": {
+        "en": "Place",
+        "fr": "Lieu"
+       }
+      },
+      {
+       "kind": "share",
+       "title": {
+        "en": "Four of eight are major",
+        "fr": "Quatre sur huit sont majeurs"
+       },
+       "from": "findings"
+      },
+      {
+       "kind": "bars",
+       "title": {
+        "en": "Finding and being sure weigh more than wording",
+        "fr": "Trouver et être sûr pèsent plus que les mots"
+       },
+       "from": "findings",
+       "by": "theme",
+       "name": {
+        "en": "Theme",
+        "fr": "Thème"
+       },
+       "measure": {
+        "en": "Findings",
+        "fr": "Constats"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "problems",
+   "menu": {
+    "en": "Problems in short",
+    "fr": "Problèmes en bref"
+   },
+   "title": {
+    "en": "Three things lie behind the eight findings",
+    "fr": "Trois choses expliquent les huit constats"
+   },
+   "blocks": [
+    {
+     "kind": "issues",
+     "items": [
+      {
+       "title": {
+        "en": "The way to skip is hidden",
+        "fr": "Le chemin pour sauter est caché"
+       },
+       "text": {
+        "en": "It stands at the end of the page and asks for dates people have to work out.",
+        "fr": "Il est en bas de page et demande des dates à calculer."
+       },
+       "findings": [
+        "R-01",
+        "R-06",
+        "R-08"
+       ],
+       "section": "find"
+      },
+      {
+       "title": {
+        "en": "The words frighten",
+        "fr": "Les mots font peur"
+       },
+       "text": {
+        "en": "No price, and a sentence that sounds like the end of the subscription.",
+        "fr": "Pas de prix, et une phrase qui sonne comme la fin de l’abonnement."
+       },
+       "findings": [
+        "R-02",
+        "R-03"
+       ],
+       "section": "fear"
+      },
+      {
+       "title": {
+        "en": "Nobody can be sure it worked",
+        "fr": "Personne n’est sûr que cela a marché"
+       },
+       "text": {
+        "en": "The last moment, the result and the way back are not shown.",
+        "fr": "Le dernier moment, le résultat et le retour ne sont pas montrés."
+       },
+       "findings": [
+        "R-04",
+        "R-05",
+        "R-07"
+       ],
+       "section": "way"
+      }
+     ]
+    },
+    {
+     "kind": "priority",
+     "title": {
+      "en": "Two small changes settle most of it",
+      "fr": "Deux petits changements règlent l’essentiel"
+     },
+     "items": [
+      {
+       "label": {
+        "en": "Skip beside the next date",
+        "fr": "Saut à côté de la date"
+       },
+       "effect": "high",
+       "effort": "low"
+      },
+      {
+       "label": {
+        "en": "Say cost and next box",
+        "fr": "Dire le coût et le prochain panier"
+       },
+       "effect": "high",
+       "effort": "low"
+      },
+      {
+       "label": {
+        "en": "Way back until Tuesday",
+        "fr": "Retour jusqu’à mardi"
+       },
+       "effect": "middle",
+       "effort": "middle"
+      },
+      {
+       "label": {
+        "en": "Groups in Settings",
+        "fr": "Groupes dans les réglages"
+       },
+       "effect": "low",
+       "effort": "low"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "find",
    "group": {
-    "en": "What we found",
-    "fr": "Ce que nous avons vu"
+    "en": "Detail",
+    "fr": "Détail"
    },
    "menu": {
     "en": "The skip is hidden",
@@ -271,7 +477,11 @@
       }
      ]
     }
-   ]
+   ],
+   "group": {
+    "en": "Decide",
+    "fr": "Décider"
+   }
   },
   {
    "id": "list",
@@ -286,79 +496,7 @@
    },
    "blocks": [
     {
-     "kind": "table",
-     "head": [
-      "ID",
-      {
-       "en": "Level",
-       "fr": "Niveau"
-      },
-      {
-       "en": "Where",
-       "fr": "Où"
-      },
-      {
-       "en": "What",
-       "fr": "Quoi"
-      },
-      {
-       "en": "Change",
-       "fr": "Changement"
-      }
-     ],
-     "rows": [
-      [
-       "R-01",
-       {
-        "en": "Major",
-        "fr": "Majeur"
-       },
-       {
-        "en": "Your box",
-        "fr": "Votre panier"
-       },
-       {
-        "en": "Skip only as a line of 13 px, grey on white",
-        "fr": "Saut seulement en ligne de 13 px, gris sur blanc"
-       },
-       {
-        "en": "Action beside the next date",
-        "fr": "Action à côté de la prochaine date"
-       }
-      ],
-      [
-       "R-02",
-       {
-        "en": "Major",
-        "fr": "Majeur"
-       },
-       "Pause",
-       {
-        "en": "Technical words, cost not said",
-        "fr": "Mots techniques, coût absent"
-       },
-       {
-        "en": "Say date, cost, next box",
-        "fr": "Dire date, coût, prochain panier"
-       }
-      ],
-      [
-       "R-03",
-       {
-        "en": "Minor",
-        "fr": "Mineur"
-       },
-       "Pause",
-       {
-        "en": "No way back after Confirm",
-        "fr": "Pas de retour après Confirmer"
-       },
-       {
-        "en": "Take it back until Tuesday",
-        "fr": "Annuler jusqu’à mardi"
-       }
-      ]
-     ]
+     "kind": "findings"
     },
     {
      "kind": "note",
@@ -368,6 +506,306 @@
      }
     }
    ]
+  }
+ ],
+ "findings": [
+  {
+   "id": "R-01",
+   "level": "major",
+   "title": {
+    "en": "The skip is only a grey line at the end of the page",
+    "fr": "Le saut n’est qu’une ligne grise en bas de page"
+   },
+   "area": {
+    "en": "Your box",
+    "fr": "Votre panier"
+   },
+   "theme": {
+    "en": "Finding the way",
+    "fr": "Trouver le chemin"
+   },
+   "where": {
+    "en": "Last line",
+    "fr": "Dernière ligne"
+   },
+   "evidence": {
+    "en": "13 px, contrast 2.6 to 1, below six other entries",
+    "fr": "13 px, contraste de 2,6 pour 1, sous six autres entrées"
+   },
+   "effect": {
+    "en": "People who are away do not find it and stop the subscription",
+    "fr": "Les personnes absentes ne le trouvent pas et arrêtent l’abonnement"
+   },
+   "fix": {
+    "en": "The action beside the date of the next box",
+    "fr": "L’action à côté de la date du prochain panier"
+   },
+   "confidence": {
+    "en": "Measured in the design",
+    "fr": "Mesuré dans la maquette"
+   },
+   "file": "box-before.svg",
+   "marks": [
+    {
+     "x": 0.04,
+     "y": 0.86,
+     "w": 0.62,
+     "h": 0.05
+    }
+   ]
+  },
+  {
+   "id": "R-02",
+   "level": "major",
+   "title": {
+    "en": "The page does not say what a skipped week costs",
+    "fr": "La page ne dit pas ce que coûte une semaine sautée"
+   },
+   "area": {
+    "en": "Pause page",
+    "fr": "Page Pause"
+   },
+   "theme": {
+    "en": "Wording",
+    "fr": "Les mots"
+   },
+   "where": {
+    "en": "Below the dates",
+    "fr": "Sous les dates"
+   },
+   "evidence": {
+    "en": "No word about money on the whole page",
+    "fr": "Pas un mot sur l’argent sur toute la page"
+   },
+   "effect": {
+    "en": "People fear they pay twice, or lose their price",
+    "fr": "On craint de payer deux fois ou de perdre son prix"
+   },
+   "fix": {
+    "en": "\"You pay nothing for this week\" above the button",
+    "fr": "« Vous ne payez rien cette semaine » au-dessus du bouton"
+   },
+   "confidence": {
+    "en": "Judged",
+    "fr": "Estimé"
+   },
+   "file": "skip-before.svg"
+  },
+  {
+   "id": "R-03",
+   "level": "major",
+   "title": {
+    "en": "\"Status will be changed\" sounds like the end of the subscription",
+    "fr": "« Le statut sera modifié » sonne comme la fin de l’abonnement"
+   },
+   "area": {
+    "en": "Pause page",
+    "fr": "Page Pause"
+   },
+   "theme": {
+    "en": "Wording",
+    "fr": "Les mots"
+   },
+   "where": {
+    "en": "Text above Confirm",
+    "fr": "Texte au-dessus de Confirmer"
+   },
+   "evidence": {
+    "en": "A word of the system, no word about the next box",
+    "fr": "Un mot du système, rien sur le prochain panier"
+   },
+   "effect": {
+    "en": "People leave the page and write to the service",
+    "fr": "On quitte la page et on écrit au service client"
+   },
+   "fix": {
+    "en": "Say which box is left out and when the next one comes",
+    "fr": "Dire quel panier est omis et quand vient le suivant"
+   },
+   "confidence": {
+    "en": "Judged",
+    "fr": "Estimé"
+   }
+  },
+  {
+   "id": "R-04",
+   "level": "major",
+   "title": {
+    "en": "The last moment to skip is not shown",
+    "fr": "Le dernier moment pour sauter n’est pas indiqué"
+   },
+   "area": {
+    "en": "Your box",
+    "fr": "Votre panier"
+   },
+   "theme": {
+    "en": "Being sure",
+    "fr": "Être sûr"
+   },
+   "where": {
+    "en": "Next to the date",
+    "fr": "À côté de la date"
+   },
+   "evidence": {
+    "en": "The rule \"Tuesday, 8 pm\" stands only in the terms",
+    "fr": "La règle « mardi 20 h » n’est que dans les conditions"
+   },
+   "effect": {
+    "en": "People try on Wednesday and get a box they do not want",
+    "fr": "On essaie le mercredi et on reçoit un panier non voulu"
+   },
+   "fix": {
+    "en": "\"Change it until Tuesday, 8 pm\" under the date",
+    "fr": "« Modifiable jusqu’au mardi 20 h » sous la date"
+   },
+   "confidence": {
+    "en": "Measured in the design",
+    "fr": "Mesuré dans la maquette"
+   }
+  },
+  {
+   "id": "R-05",
+   "level": "minor",
+   "title": {
+    "en": "There is no way back after Confirm",
+    "fr": "Pas de retour possible après Confirmer"
+   },
+   "area": {
+    "en": "Pause page",
+    "fr": "Page Pause"
+   },
+   "theme": {
+    "en": "Being sure",
+    "fr": "Être sûr"
+   },
+   "where": {
+    "en": "After Confirm",
+    "fr": "Après Confirmer"
+   },
+   "evidence": {
+    "en": "The page closes and shows nothing",
+    "fr": "La page se ferme et n’affiche rien"
+   },
+   "effect": {
+    "en": "People open it again to see whether it worked",
+    "fr": "On la rouvre pour voir si cela a marché"
+   },
+   "fix": {
+    "en": "Say what was done, with a way to take it back",
+    "fr": "Dire ce qui a été fait, avec un moyen d’annuler"
+   },
+   "confidence": {
+    "en": "Measured in the design",
+    "fr": "Mesuré dans la maquette"
+   }
+  },
+  {
+   "id": "R-06",
+   "level": "minor",
+   "title": {
+    "en": "Two dates have to be worked out for one week",
+    "fr": "Il faut calculer deux dates pour une semaine"
+   },
+   "area": {
+    "en": "Pause page",
+    "fr": "Page Pause"
+   },
+   "theme": {
+    "en": "Finding the way",
+    "fr": "Trouver le chemin"
+   },
+   "where": {
+    "en": "From and until",
+    "fr": "Du et au"
+   },
+   "evidence": {
+    "en": "Two date fields for a case that is always seven days",
+    "fr": "Deux champs de date pour un cas qui fait toujours sept jours"
+   },
+   "effect": {
+    "en": "More work, and wrong weeks",
+    "fr": "Plus de travail, et de mauvaises semaines"
+   },
+   "fix": {
+    "en": "Name the week, no date fields",
+    "fr": "Nommer la semaine, sans champ de date"
+   },
+   "confidence": {
+    "en": "Measured in the design",
+    "fr": "Mesuré dans la maquette"
+   }
+  },
+  {
+   "id": "R-07",
+   "level": "minor",
+   "title": {
+    "en": "The mail does not name the next box",
+    "fr": "L’e-mail ne nomme pas le prochain panier"
+   },
+   "area": {
+    "en": "Confirmation mail",
+    "fr": "E-mail de confirmation"
+   },
+   "theme": {
+    "en": "Being sure",
+    "fr": "Être sûr"
+   },
+   "where": {
+    "en": "Subject line",
+    "fr": "Objet"
+   },
+   "evidence": {
+    "en": "The subject says \"Your account\"",
+    "fr": "L’objet dit « Votre compte »"
+   },
+   "effect": {
+    "en": "People cannot tell later which week was skipped",
+    "fr": "On ne sait plus quelle semaine a été sautée"
+   },
+   "fix": {
+    "en": "Date of the next box in the subject",
+    "fr": "La date du prochain panier dans l’objet"
+   },
+   "confidence": {
+    "en": "Measured in the design",
+    "fr": "Mesuré dans la maquette"
+   }
+  },
+  {
+   "id": "R-08",
+   "level": "best",
+   "title": {
+    "en": "Settings holds seven entries without groups",
+    "fr": "Les réglages ont sept entrées sans groupes"
+   },
+   "area": {
+    "en": "Your box",
+    "fr": "Votre panier"
+   },
+   "theme": {
+    "en": "Finding the way",
+    "fr": "Trouver le chemin"
+   },
+   "where": {
+    "en": "Settings",
+    "fr": "Réglages"
+   },
+   "evidence": {
+    "en": "Seven entries of the same weight",
+    "fr": "Sept entrées de même poids"
+   },
+   "effect": {
+    "en": "Slower to read",
+    "fr": "Plus lent à lire"
+   },
+   "fix": {
+    "en": "Two groups: box, account",
+    "fr": "Deux groupes : panier, compte"
+   },
+   "confidence": {
+    "en": "Judged",
+    "fr": "Estimé"
+   }
   }
  ]
 }

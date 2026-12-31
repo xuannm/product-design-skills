@@ -38,7 +38,7 @@ Look at the tools that are really there and sort them by `references/connection.
 | Reads only | Check, measure, and hand over the changes: `references/without-writing.md` |
 | None | Hand over; ask for an export or pictures if the present state matters |
 
-**A document, not a screen** (strategy, findings, roadmap, journey map, blueprint, spec, notes): it stands on pages of one size, slide or A4, with main text of about 16 for a report and 32 for a projected deck, and a picture before a table; a review shows each larger finding before and after. Rules, 18 kinds of pages and the script: `references/document-pages.md`. Open it before the first page is drawn, also when another skill sent you here.
+**A document, not a screen** (strategy, findings, roadmap, journey map, blueprint, spec, notes): results of research and reviews go out as an HTML report (`report.md` in the references of `xnm-presentation-website`) unless Figma, slides or PDF were asked for. In Figma it stands on pages of one size, slide or A4, with main text of about 16 for a report and 32 for a projected deck, and a picture before a table; a review shows each larger finding before and after. Rules, 18 kinds of pages and the script: `references/document-pages.md`. Open it before the first page is drawn, also when another skill sent you here.
 
 **The flows of a feature** (wireflow, screen flow, flow for developers): a document of numbered pages of one width, with cover, a history that writes itself and an overview, then one page for each use case: real screens, arrows from the control that is used, branches, states. Never one long flow, and one PDF at the end. Rules and script: `references/flow-pages.md`. For developers and testers it carries business rules, data, rights and acceptance criteria under one chain of IDs, gives test cases in Excel, is checked before the hand-over and marks what changed between two versions: `references/flow-specs.md`.
 
@@ -55,6 +55,7 @@ This table goes into the hand-over, filled in. Load each **before** the action b
 | `references/document-pages.md` | before the first page of a document | | format, pages with a picture |
 | `xnm-visual-hierarchy-design`, or `xnm-art-direction` without a look | before a screen that is new or arranged anew | | what is seen first |
 | `references/new-in-system.md` | before a new function in a system that is there | | the ideas compared, what is new and why |
+| `sound-haptic.md` of `xnm-figma-to-prototype` | only when the brief, the specification or the present product has a sound or vibration at a moment of these screens; otherwise this row is left out | | the cues, and where each is marked |
 | `xnm-design-system-lint` | after building with a system | | values that are not from it |
 | `critique.md` of `xnm-visual-design-review` | after building, on pictures | | what was corrected |
 
@@ -91,6 +92,7 @@ Not installed: do both by hand, and say so. One text, one state, a repair that m
 | FGP-11 | A screen that is new or arranged anew was composed with a visual skill before it was built and looked at with one afterwards; the answer says which, or that none ran |
 | FGP-12 | One theme through a flow, chosen from the scene; the other theme stands as pairs in a part of its own. Before the hand-over the theme (variable mode) of every frame is read and the odd one named |
 | FGP-13 | Every prototype link is read back: which layer carries it, how large it is, where it leads. A link found by its text alone can sit on another layer with the same word |
+| FGP-15 | Sound and vibration stand beside the screens and on a page of their own if and only if the design asks for them: `sound-haptic.md` in the references of `xnm-figma-to-prototype` |
 | FGP-14 | New screens and finished ones look like one product: colours, theme, type, corners, bars, density and icons were compared by value, by the gate in `references/new-in-system.md`. What differs without a reason is corrected before the hand-over |
 
 ## Weak and strong

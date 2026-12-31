@@ -3,6 +3,7 @@
 Read this when a report is asked for, when several people work from it, or when no person is there to answer.
 
 ## Report template
+The order for the reader is that of `report.md` in the references of `xnm-presentation-website`: overview with key figures, charts, problems in short (the causes), one section for each larger problem, what next, and the list of all findings in the appendix. This is what goes in:
 ```
 # Consolidated review – <feature> – <date>
 Channel · Industry · Stage · Market · Skills run: <list> · Skills skipped and why

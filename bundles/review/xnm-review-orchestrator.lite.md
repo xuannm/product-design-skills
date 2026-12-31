@@ -26,6 +26,9 @@ Use without asking what the project has said about its technology and design sys
 ## Project research
 If the project keeps research (this conversation, its instructions, its files), look up the few choices this work turns on, up to five, and say in half a line each what they rest on: evidence (IDs, how sure), evidence against it (both sides), another reason such as law, contract, technology or convention, or an assumption, which is no fault, has no level and holds nothing up. Evidence for a need does not show that this solution meets it. Once in a job. No research: go on without a word about it. How: `evidence-for-design.md` in the references of `xnm-research-repository`.
 
+## The result as a page
+**A result that is more than a short answer is handed over as an HTML report, unasked,** kind `review`; the reply holds its conclusion in three to five lines. **The order is fixed: overview (the answer, key figures, a picture), figures as charts, problems in short, and only then the detail**, what next, and the full list in an appendix. Never a row of findings first. A template below says what belongs in, not in which order. Before the first line read `report.md` in the references of `xnm-presentation-website`; build with its `report_site.py` (`start`, `check` without a fault, `build`), and look at it once. In the reply only: a question, one element, a quick look, or the user wants it so. A form the user names (Word, slides, Figma) is kept, in the same order. Texts checked string by string, trackers and forms stay a workbook, designs stay in the design file.
+
 ## Step 1 – Diagnosis
 Work these out from the material and the request; state in one line what you assumed. Ask, once and briefly, only for what is missing and would change which skills run.
 1. **Channel and industry:** mobile app, web, or a channel an industry pack adds. The industry decides the pack each skill applies.
@@ -78,7 +81,7 @@ Convert every finding to the published level before merging or publishing. When 
 3. Order: safety → legal and compliance → task blockers → quality → cosmetics.
 4. Keep **Measured**, **Inferred** and **To verify** apart.
 5. An earlier review in the project: give each of its findings a state (fixed, remains, moved, rejected, accepted for now, not seen). **What was rejected with a reason is not raised again** unless the reason no longer holds, there is new evidence or somebody can be harmed (`references/deep-review.md`, part 7).
-6. A report that is asked for or shared: one page for managers and an appendix per skill, `references/report-template.md`; the same page for a run on a schedule. Shown in Figma, as slides or PDF: way C of `xnm-review-publisher`, screens before and after instead of tables.
+6. The report is the page above; what belongs in stands in `references/report-template.md`, also for a run on a schedule. Shown in Figma, as slides or PDF: way C of `xnm-review-publisher`, screens before and after instead of tables.
    Asked to improve or build what was reviewed: that is new work with its own owner and a visual skill, not a last step of the review. Go by the table of `xnm`.
 7. Save a run summary where the project already keeps such notes or the run is scheduled, otherwise offer it (for example `runs/<date>-<feature>.md`): scope, skills run, each finding with number, cause, state, decision and its reason.
 
@@ -207,6 +210,7 @@ Order: verdict on the solution in one or two sentences → what lies behind it �
 Read this when a report is asked for, when several people work from it, or when no person is there to answer.
 
 ## Report template
+The order for the reader is that of `report.md` in the references of `xnm-presentation-website`: overview with key figures, charts, problems in short (the causes), one section for each larger problem, what next, and the list of all findings in the appendix. This is what goes in:
 ```
 # Consolidated review – <feature> – <date>
 Channel · Industry · Stage · Market · Skills run: <list> · Skills skipped and why

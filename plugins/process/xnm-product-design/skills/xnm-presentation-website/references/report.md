@@ -1,59 +1,88 @@
 # A report as a website
 
-For a design review, a benchmark, findings or a strategy that people read by themselves and decide on. It looks like a website and not like a list of tests: logo at the top left, title, **language switch at the top right** (the language of the reader, then English), **menu on the left**, one section at a time, **top bar and footer that stay in place**. The footer names author, version, created and changed.
+For whatever people read by themselves and decide on: a review, an audit, results of a study, a comparison, an analysis, a plan, the state of a project. It looks like a website: logo at the top left, title, **language switch at the top right** (the language of the reader, then English) and light or dark beside it, as icons, **menu on the left**, one section at a time, top bar and footer that stay in place and carry a light tone of their own. The footer names author, version, created and changed. One file, nothing from the network.
 
 ```
-python scripts/report_site.py example my-report                      a complete invented review
+python scripts/report_site.py kinds                                         the kinds and their order
+python scripts/report_site.py start my-report --kind audit --lang vi,en     the empty order; what is to be written says TODO
 python scripts/report_site.py check my-report/report.json
 python scripts/report_site.py build my-report/report.json --one-file report.html
 ```
-Without a place to run Python: write the page by hand in this frame, by `html-page.md`.
+No place to run Python: the same order and frame in one HTML file by hand. No file can be handed over at all: the same order in the reply.
 
-## The order
-Conclusion with one large picture and what stays · one section for each larger finding, before and after · the new way through · what has to be decided and by whom · appendix with the full list, what was checked and what was not. A benchmark: conclusion · the same moment in each product, side by side, with source · patterns and what each costs · what we take and what we leave · decisions · appendix with matrix and sources.
+## The order, always
+A reader who stops after any section has understood as much as the time allowed. **Never a row of findings first.**
+
+| | Section | Holds |
+|---|---|---|
+| 1 | **Overview** | The answer as one sentence, three to five key figures, one large picture |
+| 2 | **Figures** | Two to five charts, each with a sentence as its title: where, how serious, what about, against what |
+| 3 | **Problems in short** | Three to seven problems that lie behind the findings, the heaviest first: whom it hits, how many findings, the way to the detail. Then what to do first |
+| 4 | **Detail** | One section for each larger problem: before and after, or the place marked, evidence, change |
+| 5 | **What next** | What has to be decided, our advice, who, by when |
+| 6 | **Appendix** | All findings with level, place and search; how it was done; what could not be judged |
+
+`kinds` prints how a study, a comparison and a plan differ. A small job has fewer sections, in the same order: one problem needs no list of problems.
+
+## Charts
+**Say in the title what the chart shows** ("Half of the problems stand on the pause page"), not its subject ("Problems by page").
+
+| To show | Kind |
+|---|---|
+| Amounts beside each other, with an aim or an interval | `bars`, `goal`, `low` and `high` |
+| Parts of several wholes, such as level by screen | `stack` |
+| Parts of one whole | `share` |
+| A course over time, up to six lines | `line` |
+| Many against many: product by criterion | `heat`; a gap is a word such as "not seen", never 0 |
+| Then and now | `change` |
+| Who managed what, few people | `outcomes`: a mark for each person, no percentages |
+| Effect against effort | `priority` |
+
+- Figures about findings are **counted by the script** (`"from": "findings"`, `by` = `area`, `theme` or `level`); type none of them, also not in a sentence before you have looked at the built page.
+- One axis from zero. No second axis, no pie with many slices, no three dimensions. A colour keeps its meaning through the report. Every chart has a source, and a table behind it.
+- Nothing to count (four talks, one idea): no invented figures; `"no_figures": "why"`, and the problems follow the overview.
 
 ## report.json
 | Key | Meaning |
 |---|---|
-| `title`, `purpose`, `status` | Name of the paper; who reads it and what they decide afterwards; kind of paper (draft, invented, confidential) |
-| `about` | `review`: the check asks for a screen before and after |
+| `about` | The kind. `review`: the check asks for a screen before and after |
+| `title`, `purpose`, `status` | Name of the paper; who reads it and what they decide afterwards; draft, invented, confidential |
 | `languages`, `labels` | Codes, the reader's language first: `["vi", "en"]`; words of the frame for each: `{"vi": {"author": "..."}}`. `check` lists what is missing |
 | `author`, `version`, `created`, `changed` | Stand in the footer. Ask for the author once; never invent a name |
+| `findings` | The one list of everything found: `id`, `level` (`critical`, `major`, `minor`, `best`), `title`, `area`, `theme`, `where`, `problem`, `evidence`, `effect`, `fix`, `confidence`, `code`, and `file` with `marks` |
 | `sections` | `id` (address), `title` (a sentence that says the point), `menu` (short), `lead`, `group` (heading in the menu), `appendix`, `blocks` |
 
-A text is a string, or one for each language. Kinds of `blocks`:
+A text is a string, or one for each language. Other kinds of `blocks`:
 
 | Kind | Holds |
 |---|---|
-| `picture` | `file`, `caption`, `marks`, and `points` beside it |
-| `compare` | `before` and `after`, each `file`, `caption`, `marks`; `points` below |
-| `flow` | `items`: `file`, `title`, `text`, in order |
-| `cards` | `items`: `title`, `text`, `file` if there is one |
-| `bars` | `items`: `label`, `value`, `mark`; `unit`, `source` |
-| `quote` | `text`, `who`, `source` |
-| `decisions` | `items`: `what`, `advice`, `who`, `by` |
-| `table` | `head`, `rows`; for the appendix |
-| `text`, `note` | One or several paragraphs, `points` |
+| `stats` | `items`: `value`, `label`, `unit`, `note`; or `"from": "findings"` |
+| `charts` | `items`: charts side by side; `"wide": true` takes the whole width |
+| `issues` | `items`: `title`, `text`, `findings` (ids behind it), `section` (its detail) |
+| `findings` | The full list; `only`: some ids |
+| `picture`, `compare`, `flow` | `file`, `caption`, `marks`, `points`; `before` and `after`; `items` in order |
+| `facts` | `items`: `title`, `text`, `points`; for a plan or a method |
+| `cards`, `quote`, `decisions` | `title`, `text`, `file`; `text`, `who`, `source`; `what`, `advice`, `who`, `by` |
+| `table`, `text`, `note` | `head`, `rows`, for the appendix, with stripes, sorting and a search from nine rows on; paragraphs |
 
-`marks` are places on the picture as shares: `{"x": 0.1, "y": 0.2, "w": 0.3, "h": 0.1}`. A press opens the picture large.
+Rows: `bars` `{"label", "value"}`, with `mark` for the one that matters; `stack` and `heat` `{"label", "values"}` with `series`; `line` `{"label", "value"}` or `values`; `change` `{"label", "before", "after"}`; `outcomes` `{"label", "results": ["done", "helped", "failed"]}`; `priority` `{"label", "effect", "effort"}` with low, middle, high. `marks` are places on a picture as shares: `{"x": 0.1, "y": 0.2, "w": 0.3, "h": 0.1}`.
 
-## Logo
-The brand comes from `brand.json` (`files.md`). No logo there: the page draws a **mark from the initials of the author**. It stands for the paper; it is no company logo, and none is ever invented or taken from the web.
+`brand.json` beside it: `name`, `logo` and `logo_on_band` (for dark ground), `colours` (`accent`, `ink`, `paper`), `font`, `copyright`. No logo: a **mark from the initials of the author**. It stands for the paper; no company logo is ever invented or taken from the web.
 
 ## What the check says
 | Code | |
 |---|---|
-| RPT-01 | It says who reads it and for what |
-| RPT-02 | Author, version, created, logo; colours that can be read |
-| RPT-03 | Every section has one address |
-| RPT-04 | The first section, and most of the others, show something |
-| RPT-05 | Tables in one section of five at most; full lists in the appendix |
-| RPT-06 | Pictures are there and have words; a review has a before and after |
-| RPT-07 | Titles short, every text in every language |
-| RPT-08 | Numbers and quotes have a source |
-| RPT-09 | No "(findings 6, 10)": say and show the thing itself |
+| RPT-01, 02, 03 | Purpose; author, version, created, logo, colours that can be read; one address for each section |
+| RPT-04, 05, 06 | Something to see in the overview and most sections; tables in the appendix; pictures are there and have words |
+| RPT-07, 08, 09 | Short titles, every text in every language; figures and quotes with a source; no "(findings 6, 10)" to look up |
+| RPT-10 | Nothing says TODO any more |
+| RPT-11 | Overview, figures, problems in short, then the detail |
+| RPT-12 | Every finding has place, evidence and change; every critical or major one stands behind a problem in short |
 
-It does not know whether a statement is true or a picture shows what the caption says. Look at each section in a wide, a middle and a small window.
+It does not know whether a statement is true, or a chart title fits its bars. Look at each section in a wide and a small window, and read the titles alone, one after the other: they must tell the story.
+
+## What stays another file
+Texts checked string by string, trackers, forms to fill in, data: a workbook. Designs: the design file. Requirements and test specifications: the document the project uses. Slides, Word, PDF or Figma when somebody asks for them: the same order.
 
 ---
 
