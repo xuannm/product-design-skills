@@ -370,8 +370,6 @@ Line up releases, flags, prices, campaigns, faults, competitors, holidays, law. 
 | New address form, 4 May | yes, 14:00 | yes, phones | yes: 71% to 58% at that step | errors on the postcode | up four times |
 | End of the campaign, 1 May | no, 3 days earlier | no, all sources | a fifth at most | visitors | down 6% |
 
-**Who lived with the change and did not move?** Look for the group that had it for the whole time the measure counts, and for the group that never had it. The first held steady: the favourite is weakened, and this is often the shortest proof for a room. The measure ripens over weeks: list which entry groups had the change in all, some or none of that time.
-
 The delay is stated before looking, with its reason: a new price reaches cancellations only at the next renewal. A candidate that fails one of the first three is out or carries only a part. **Look for the one thing that would speak against the favourite.** Two causes at once are common: say what each explains and what remains unexplained.
 
 ## 6. How sure
@@ -385,9 +383,7 @@ The delay is stated before looking, with its reason: a new price reaches cancell
 "Why" that lies in people's heads is not in the log: five talks with those who stopped (`xnm-user-interviews`).
 
 ## Answer
-What moved and by how much, where it sits, the cause with its word, what was ruled out, what to do now and what would prove it. A share fell: say also what the number of people behind it did.
-
-**Before it goes out,** hold every figure of the text against its table: same group, same weeks, same base. A range ("45 to 48") covers every group the sentence speaks of, or names the one that is outside.
+What moved and by how much, where it sits, the cause with its word, what was ruled out, what to do now and what would prove it.
 
 **Example.** "Likely the new address form. The share that orders fell by 0.5 points; 0.4 of them come from phones, inside the group and not by other visitors. It began on 4 May at 14:00 with the form, and postcode errors rose four times. The end of the campaign explains at most 0.1. Switch the form back for half of the phones today: if it is the form, their share returns within two days."
 
