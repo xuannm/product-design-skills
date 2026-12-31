@@ -267,6 +267,16 @@ Still stuck? [Open an issue](https://github.com/xuannm/product-design-skills/iss
 
 One plugin holds the general skills and all packs. A pack adds what its field needs: users, rules, typical mistakes. Dashed means only when your request needs it. The two libraries work alone; with both installed they share a job and give one answer.
 
+## More you can ask
+
+| You have | You get | Say, for example |
+| --- | --- | --- |
+| A place where people watch, decide and are interrupted | What they must know for each decision, what disturbs them, how they find back; what is predicted stays apart from what was measured | "In our control room for water pumps, alarms come in bunches. What should be seen first?" |
+| A process with several parties | A BPMN drawing walked for dead ends and for two who wait for each other, also as a `.bpmn` file for other tools | "Draw how our library borrows a book from another library. We need the file too." |
+| A product that needs pictures | What they say and promise, directions for a photographer, one manner several people can draw in | "Which pictures suit an app for choirs, and what should they not promise?" |
+| A layout for one size | What stays, moves or changes on other windows and with large text | "Our planner works on a laptop. What happens on a phone and on a foldable?" |
+| A hard choice about the product | What sets it apart, what is given up, what one customer brings, what would have to be true | "What can our recipe service give up to be clearly better at one thing?" |
+
 ## More you can do
 
 | Topic | Guide |
