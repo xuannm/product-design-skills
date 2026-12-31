@@ -1,12 +1,12 @@
 # Finish
 
-The last look, enlarged, after the arrangement is right. Take the three places the eye meets first; correct what you see, not every line below.
+After the arrangement is right: enlarge the three places the eye meets first; correct what you see, not every line below.
 
 | Place | Right when |
 |---|---|
 | Small picture and label | one middle for the eye: an uneven shape sits off the middle of its box; more than one icon uneven: `drawing-and-balance.md` in the references of `xnm-iconography-design`; the stroke is as heavy as the letters beside it |
 | Padding of a button | sides about twice the height above and below; with a picture on one side a little less there |
-| Button without a ground | its word stands on the edge of the fields and texts above, not its invisible box; the area to press may reach beyond |
+| Button without a ground | its word, not its invisible box, stands on the edge of what is above |
 | Corner inside a corner | inner = outer less the distance; from about 16 pixels apart they are free |
 | Mixed line | text of different size stands on one baseline, not on one middle; units smaller, with a fixed space |
 | Large title, number or button text | edge, middle and spacing are right for the eye: `optical-setting.md` in the references of `xnm-typography-system` |
@@ -19,7 +19,7 @@ The last look, enlarged, after the arrangement is right. Take the three places t
 | Seams between parts | a line, colour or shape that crosses goes through or ends on purpose |
 | Pictures of one family | one stroke, one corner, one fill, one angle |
 
-**Meant or by accident?** Three like cases make a rule, one is a slip. Something odd that carries the idea stays.
+**Meant?** Three like cases make a rule, one is a slip. What carries the idea stays.
 
 **Effects** (see-through grounds, gradients, texture, glow): take one away and look. Nothing missed: it goes. When they are right: part 4 of `surfaces.md`.
 
@@ -42,7 +42,7 @@ Numbers in columns: `type-in-use.md` of `xnm-typography-system`. **Look once** w
 Sources: MDN on `color-scheme`, `scrollbar-color`, `::selection`; WCAG 2.2, 1.4.3 and 1.4.11; W3C Internationalization, Styling underlines. The offsets are our own rule.
 
 ## What can be measured
-`xnm-browser-check` measures a part of the first table on a running page: near edges, breaking labels, headings adrift, middles, corners, single words, columns of numbers, a first view where nothing leads. These are places to look at. A page without any can still be dull.
+`xnm-browser-check` measures a part of the first table on a running page: near edges, breaking labels, headings adrift, middles, corners, single words, columns of numbers, a first view where nothing leads. Places to look at.
 
 ---
 

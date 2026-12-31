@@ -56,7 +56,7 @@ Use without asking what the project has said about its technology and design sys
    | Opacity or colour only | Linear | `linear` |
    Use springs where the platform offers them and the element follows a finger. Bounce and overshoot only where the brand character asks for it, never on error or on anything urgent.
 4. **Choreograph.** One focal movement at a time. Related elements move together; a list may stagger by 20 to 40 ms per item, capped so that the whole takes no longer than `slow`. Outgoing content leaves before incoming content arrives, or they cross-fade.
-   Say for each movement what happens when it is broken off, turned round half-way or started again: from where it is, never from the beginning; the control answers during the movement. The cases, and what to build them with: `changing-state.md` in the references of `xnm-microinteraction-design`. Values are recommendations until they ran on a device.
+   Say for each movement what happens when it is broken off, turned round or started again: from where it is, never from the beginning; the control answers meanwhile (`changing-state.md` of `xnm-microinteraction-design`). Values are recommendations until they ran on a device.
 5. **Design the reduced-motion version** for people who ask their system for less motion: replace movement, scaling and parallax with a short fade or an instant change; keep feedback and state changes visible. Anything that moves for more than 5 seconds on its own can be paused.
 6. **Protect performance.** Animate position, scale, rotation and opacity; avoid animating layout. A motion that cannot hold the display's frame rate on the weakest target device is simplified.
 7. **Write the spec table** and name tokens, so that the same values are used everywhere.
@@ -92,9 +92,9 @@ Every number in this skill carries one of the four labels of `docs/conventions.m
 |---|---|---|
 | Purpose | Everything fades and slides "to feel modern" | The sheet rises from the button that opened it and returns to it |
 | Duration | 800 ms dialog on every open | 250 ms in, 200 ms out |
-| Easing | Linear slide that looks mechanical | Decelerate in, accelerate out |
+| Easing | Linear slide | Decelerate in, accelerate out |
 | Choreography | Twelve list items each bounce in turn for 2 s | Items fade up with a 30 ms stagger, done in 300 ms |
-| Reduced motion | Not considered; parallax still runs | Movement replaced by a 150 ms fade; state changes remain visible |
+| Reduced motion | Parallax still runs | Movement replaced by a 150 ms fade; state changes remain visible |
 | Spec | "Make it smooth" | Table with element, property, from, to, duration token, easing token, delay, reduced-motion value |
 
 ## Output

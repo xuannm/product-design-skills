@@ -402,19 +402,19 @@ What is missing does not stop the review: read roles and records from the screen
 ## Which skill goes deeper
 | Seen | Skill or reference |
 |---|---|
-| Table, filter, selection | `data-tables.md` in the references of `xnm-data-visualization-design` |
-| A record or long form that is hard to scan | `dense-screens.md` in the references of `xnm-visual-hierarchy-design` |
-| Overview with key figures | `dashboards.md` there |
+| Table, filter, selection | `data-tables.md` of `xnm-data-visualization-design` |
+| Key figures | `dashboards.md` there |
 | Where one lands, undo or confirm, two people at once | `after-the-action.md`, `behaviour.md` of `xnm-interaction-flow-design` |
 | Schedules, jobs, queues, log | `scheduled-work.md` of `xnm-interaction-flow-design` |
-| Entry forms | `xnm-form-design`, with its `form-cases.md` |
+| Entry forms | `xnm-form-design`, its `form-cases.md` |
+| Record to scan | `dense-screens.md` of `xnm-visual-hierarchy-design` |
 | Empty, partial, refused, long jobs | `data-and-recovery.md` of `xnm-states-and-feedback-design` |
 | A record with many states | `xnm-state-machine-model` |
-| Rules decide who approves or what is valid | `xnm-business-rules-decision-model` |
-| Nobody can say how the work runs across people | `xnm-business-process-model` |
-| A frequent task that feels slow | `xnm-cognitive-walkthrough-goms`, `effort.md` of `xnm-interaction-flow-design` |
+| Rules for approval, validity | `xnm-business-rules-decision-model` |
+| Unclear how work runs across people | `xnm-business-process-model` |
+| A frequent task is slow | `xnm-cognitive-walkthrough-goms`, `effort.md` of `xnm-interaction-flow-design` |
 | Keyboard, screen reader, dense grids | `xnm-accessibility-review` |
-| Cases that nobody drew | `xnm-abnormal-case-finder` |
+| Cases nobody drew | `xnm-abnormal-case-finder` |
 | Is this step or this solution needed at all? | `solution-critique.md` in the references of `xnm-review-orchestrator`. What a control protects: `controls-and-data.md` |
 
 A skill that is not installed: do its part with the checks here and say so.

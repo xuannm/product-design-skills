@@ -28,11 +28,11 @@ Written for any industry. One is named or shown (`--fintech`, `Industry: health`
 - Colours currently in use.
 
 ## Process
-When colours are still to be chosen: `references/colour-with-character.md` on ground and ink, an accent with a job, surfaces and the dark theme. A palette mixed anew, or one that passes its checks and looks muddy, dull, loud or thrown together: `references/colour-by-eye.md` on shares, strength, greys, neighbours and what to correct first. An agreed art direction or brand decides first.
+Colours still to be chosen: `references/colour-with-character.md`. Mixing a palette, or one that is correct and looks muddy, dull or loud: `references/colour-by-eye.md`. An agreed art direction or brand decides first.
 
 1. **Audit** the colours in use and group them by hue and by what they are used for.
 2. **Choose the base hues:** neutral (most of the interface), primary (brand and main actions), and the status hues danger, warning, success and info. Add an accent only with a job for it.
-3. **Build a tonal scale** for each hue: 10 to 12 steps from near-white to near-black, even in perceived lightness. Build it in a perceptual colour space (OKLCH or similar), so that step 600 of every hue has nearly the same contrast against white; nearly is not equal, so step 5 still measures each pair.
+3. **Build a tonal scale** for each hue: 10 to 12 steps from near-white to near-black, even in perceived lightness. Build it in a perceptual colour space (OKLCH or similar), so that step 600 of every hue has nearly the same contrast against white; step 5 measures it.
 4. **Define the roles** and map each to a step, per theme:
    | Role group | Roles |
    |---|---|
@@ -69,7 +69,7 @@ When colours are still to be chosen: `references/colour-with-character.md` on gr
 | CLR-09 | The palette remains distinguishable under common colour vision deficiencies |
 | CLR-11 | Every hue has a job that can be said in one sentence; greys share one hue |
 | CLR-12 | Levels are told apart by the smallest means that is seen, not by ground, line and shadow together |
-| CLR-13 | Colours are judged at their place, size and ground, by comparing two versions; on a coloured ground quiet text and lines take its hue, not plain grey |
+| CLR-13 | Colours are judged at their place and size; on a coloured ground quiet text takes its hue, not plain grey |
 | CLR-10 | Primary colour is reserved for the main action and key highlights |
 
 ## Where the numbers come from
@@ -87,12 +87,10 @@ Every number in this skill carries one of the four labels of `docs/conventions.m
 | | Weak | Strong |
 |---|---|---|
 | Structure | 43 hex values named `blue2`, `blueNew`, `blueFinal` | Six hues × 11 steps, and 40 roles mapped to them |
-| Use | Component uses `#2563EB` | Component uses `action-primary` |
 | Contrast | Light grey placeholder text at 2.3:1 | Secondary text at 4.6:1 |
 | Status | Red text alone marks an error | Red text, an error icon and the word "Error" |
 | Dark theme | Colours inverted; pure black with neon brand colour | Grey 900 surfaces, lighter raised surfaces, primary at step 300 |
 | Meaning | Green for "success", for "new" and for the brand | Green means success only |
-| Emphasis | Five primary-coloured buttons on one screen | One primary action; the rest neutral |
 
 ## Output
 ```

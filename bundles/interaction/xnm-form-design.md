@@ -39,7 +39,7 @@ After saving, deleting or sending, a person sees where it stands as far as that 
 1. **Question every field.** For each: who uses the answer, what happens if it is missing, can it be inferred, defaulted or asked later? Remove what has no user of the answer. Mark the rest required, or optional with the reason.
 2. **Group and order.** Group fields by topic in the order a person would say them. Easy and expected first; sensitive or effortful later, with the reason for asking next to the field.
    **One exception goes before this order:** what decides whether the person can finish or be accepted at all, even if it is not easy to answer. Look for it in the conditions, the deadlines and the reasons for refusals: who may apply, an approval that takes time, a document that must cover an amount or a period. Ask it at the start, before the long part, an upload or a payment, and compare the answer with the rule at once. Not met: say so there, with what the person can do and by when; block only what is really excluded. Ask only what decides; the proof and other sensitive data keep their later place. What merely has to be fetched is announced at the start, not asked. No such condition: no extra question.
-3. **Choose the layout.** One column, unless practised people copy from something with two. Labels above fields. Related short fields (day, month, year) may share a row. Field width hints at answer length. Many parts, or a form beside a record: how it stays easy to scan is in `dense-screens.md` in the references of `xnm-visual-hierarchy-design`.
+3. **Choose the layout.** One column, unless practised people copy from something with two. Labels above fields. Related short fields (day, month, year) may share a row. Field width hints at answer length. Many parts, or beside a record: `dense-screens.md` of `xnm-visual-hierarchy-design`.
 4. **Choose the control for each field:**
    | Answer | Control |
    |---|---|
@@ -101,14 +101,14 @@ After saving, deleting or sending, a person sees where it stands as far as that 
 ## Weak and strong
 | | Weak | Strong |
 |---|---|---|
-| Fields | Title, middle name, fax, "How did you hear about us?" all required | Name, email, password; the survey question after sign-up, optional |
+| Fields | Title, middle name, fax, "How did you hear about us?" all required | Name, email, password; the survey after sign-up, optional |
 | Order | Blood donation: name, address, place and time, then "Not possible after a recent tattoo" | The question about tattoos first; the answer gives the first possible day and offers a reminder |
-| Label | Placeholder "Email" that vanishes on typing | Label "Email" above the field; help "We send the receipt here" |
+| Label | Placeholder "Email" that vanishes | Label above; help "We send the receipt here" |
 | Phone | Rejects "+44 20 7946 0958" for containing spaces | Accepts it, stores digits |
-| Timing | "Invalid email" after the first letter | Checks on leaving the field |
-| Message | "Error in field" in red | "Enter the 3-digit code on the back of the card" with an icon, beside the field |
-| Button | Grey "Submit" that does nothing until all is valid | "Pay £24.00", enabled; pressing shows what is missing |
-| Failure | Page reloads empty | All answers kept; focus on a summary linking to the two fields to fix |
+| Timing | "Invalid" after the first letter | On leaving the field |
+| Message | "Error in field" in red | "Enter the 3-digit code on the back of the card", icon, at the field |
+| Button | Grey "Submit" until all is valid | "Pay £24.00", enabled; pressing shows what is missing |
+| Failure | Page reloads empty | All answers kept; focus on a summary linking to the errors |
 
 ## Output
 ```

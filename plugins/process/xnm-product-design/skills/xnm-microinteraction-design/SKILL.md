@@ -48,7 +48,7 @@ Use without asking what the project has said about its technology and design sys
    Use the least intrusive channel that works: visual first, then haptic, then sound. Never sound alone.
 5. **Design for repetition.** The first time may explain; the hundredth must be fast and quiet. Decide what shortens, what is remembered, and whether an advanced shortcut appears.
 6. **Check the edges:** double activation, activation during loading, loss of connection midway, the opposite action sent immediately after, use with keyboard and with a screen reader.
-   It works and still feels abrupt or made of parts, or it can be turned back, repeated or refused while it moves: `references/changing-state.md`.
+   It feels abrupt, or can be turned back or refused while it moves: `references/changing-state.md`.
 7. **Specify** in a state table, so that it can be built and tested.
 
 ## Rules
@@ -61,7 +61,6 @@ Use without asking what the project has said about its technology and design sys
 | MIC-05 | Rapid repeats and the opposite action in quick succession leave the state the user last chose |
 | MIC-06 | Anything delightful on first use does not slow the hundredth use |
 | MIC-07 | Every state is reachable and announced with keyboard and assistive technology |
-| MIC-09 | Broken off, turned back or given a new target, a change goes on from where it is; the state is right at once, whatever the picture still does |
 | MIC-08 | A system-started microinteraction has a frequency limit and a way to turn it off |
 
 ## Weak and strong
@@ -69,9 +68,8 @@ Use without asking what the project has said about its technology and design sys
 |---|---|---|
 | Job | "Favourite, share and add to list" in one control | "Save this item for later" |
 | Toggle | Switch plus a separate Save button | Switch applies at once, label confirms "Notifications on"; reverts with a reason if it fails |
-| Saving | Modal "Saved successfully! OK" each time | Quiet "Saved" beside the title; "Saving…" while in progress; a clear message only on failure |
+| Saving | Modal "Saved! OK" each time | Quiet "Saved" beside the title; "Saving…" while in progress; a clear message only on failure |
 | Password | Rules shown only after a failed submit | Rules listed, each ticks as it is met; show-password control |
-| Smart default | Empty date field | Today preselected; last used account preselected |
 | Repetition | Celebration animation of 2 s on every completed item | Small tick at once; a fuller moment only at a milestone |
 
 ## Output
