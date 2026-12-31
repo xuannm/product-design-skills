@@ -779,3 +779,8 @@ if __name__ == "__main__":
     for item in layout(process)["nodes"]:
         if item.get("number"):
             print("%d\t%s\t%s" % (item["number"], item["lane"], item["label"]))
+    try:                                              # the drawing is done; this only says what is wrong with the flow
+        from process_check import report
+        print("\n".join(report(prepare(process))))
+    except ImportError:
+        print("flow: not checked, process_check.py is not beside this script")

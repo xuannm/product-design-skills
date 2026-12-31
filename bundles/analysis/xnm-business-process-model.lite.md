@@ -38,7 +38,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
    - messages, deadlines or changes of data drive the process, or BPMN is asked for: `references/events-and-bpmn.md`, with the symbols the script draws.
 5. **Record what the diagram cannot show**, in the step table: the input and output of each step, the system used, the rule applied (`xnm-business-rules-decision-model`), and for an as-is process the time taken and the waiting time where known. Use only figures the source gives; otherwise leave the cell empty and list the question.
 6. **Analyse** an as-is process: count the handovers between lanes, find the waits, the rework loops, the steps done twice, the decisions made late, the steps with no owner. For a to-be process, say for each change which finding it answers. Today and the goal both there, or "what is missing": `references/gap-analysis.md`.
-7. **Draw** (below), look at the result, and correct it.
+7. **Draw** (below), look at the result, and correct it. The script also walks every way through the process and prints lines with `flow:`: repair what is stuck, runs twice, has no way out, is cut off or never reached, or say why it is meant.
 8. **Confirm** with someone who does the work. An as-is model built from documents alone is marked `Unconfirmed`.
 
 ## Drawing the diagram
@@ -359,6 +359,8 @@ Notation does not repair an unclear process: events and rules first. By default 
 | Somebody must know, the work may go on | Escalation | An error, which stops it |
 | It may happen at any time in this part | Event on the edge of a sub-process, or an event sub-process | The same line drawn from every step |
 | Take back what was done | Compensation; reaches only completed steps | Expected to undo the step that has just failed |
+| A person does it, a system does it, a table of rules decides it | User task, service task, business rule task (the table: `xnm-business-rules-decision-model`) | One task in which a person and a system act: two tasks |
+| Several processes use the same part | Call activity: a process of its own, kept once | Copied into each diagram, or a sub-process, which belongs to one process only |
 | Once for each item | Multi-instance, one after another or side by side, with when it is enough | A loop with no count |
 | This path is finished | Plain end: other paths go on | A terminate end where others still work: it stops all of them, in this process or sub-process |
 
@@ -398,10 +400,10 @@ Notation does not repair an unclear process: events and rules first. By default 
 - `"on": "<step>"` sets an event on the edge of a step, with one line out; `"goes_on": true` when the step goes on.
 - `gate`: `event`, `parallel`, `inclusive`. One way out of several stays a `decision`.
 - `outside`: lanes that are pools of their own; lines to and from them become messages. A party whose steps nobody knows gets no lane: name it in the event ("Answer of the bank received").
-- Not drawn: sub-processes with events on their edge, event sub-processes, multi-instance. Put them in the step table, and give a sub-process a diagram of its own.
+- Not drawn: the small marks of the task types (say it in `system` or `rule`), sub-processes with events on their edge, event sub-processes, multi-instance. Put them in the step table, and give a sub-process a diagram of its own.
 
 ## Walk it with a marker
-Put one marker at the start and move it by hand: split doubles it, join waits for all. Do it for the normal case, each refusal, each deadline, and an event at the worst moment. Sound means: from everywhere the end can be reached, at the end no marker is left behind, and no step is never reached.
+`swimlane.py` does this for the lines when it draws, and `python scripts/process_check.py process.json` alone: every way, for each organisation by itself, with the choices that lead to a fault. It takes messages to arrive and knows no times, so the worst moment, a message that never comes and two facts that exclude each other stay yours. Where no code runs, by hand: put one marker at the start and move it: split doubles it, join waits for all. Do it for the normal case, each refusal, each deadline, and an event at the worst moment. Sound means: from everywhere the end can be reached, at the end no marker is left behind, and no step is never reached.
 
 The result is a diagram with its tables for people to agree on, not a file that a process engine runs. Say so when somebody means to execute it.
 

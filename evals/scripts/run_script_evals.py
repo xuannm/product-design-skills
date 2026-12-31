@@ -578,6 +578,37 @@ def main():
             check("swimlane.py: an error that lets the step go on is refused", "always interrupts" in draw({"x": {"goes_on": True}})[0].stderr)
             check("swimlane.py: a deadline that lets the step go on is drawn", draw({"x": {"event": "timer", "goes_on": True}})[0].returncode == 0)
             check("swimlane.py: an event on the edge of something that is no step is refused", "only on a step" in draw({"x": {"on": "g"}})[0].stderr)
+            # the walk through every way: each fault is found, by its kind, and sound processes are left alone
+            def flow(arrows, message=(), **types):
+                ids = dict.fromkeys(i for a in arrows.split() for i in a.split(">"))
+                nodes = [dict({"id": i, "lane": "M" if i in message else "L", "type": {"s": "start", "e": "end"}.get(i[0], "action")}, **types.get(i, {})) for i in ids]
+                (tmp / "fl.json").write_text(json.dumps({"lanes": ["L", "M"], "outside": ["M"], "nodes": nodes, "edges": [dict(zip(("from", "to"), a.split(">"))) for a in arrows.split()]}), encoding="utf-8")
+                r = run([d / "scripts" / "process_check.py", tmp / "fl.json"])
+                return r.returncode, sorted({x.split(": ")[1] for x in r.stdout.splitlines()}) if r.returncode == 1 else r.stdout + r.stderr
+            F, J, D, plain = {"type": "fork"}, {"type": "join"}, {"type": "decision"}, {"type": "end", "event": "none"}
+            G = {"type": "gateway", "gate": "inclusive"}
+            edge = lambda event, **more: dict({"type": "event", "event": event, "on": "a", "label": "Edge"}, **more)
+            for what, expect, got in (
+                    ("a choice that meets in a join is stuck, and what follows never runs", ["never", "stuck"], flow("s>d d>a d>b a>j b>j j>e", d=D, j=J)),
+                    ("a fork that meets without a join runs twice, and the end may cut the second off", ["cut off", "twice"], flow("s>f f>a f>b a>c b>c c>e", f=F)),
+                    ("a loop that nothing leaves", ["no way out"], flow("s>d d>e d>a a>b b>a", d=D)),
+                    ("an end while another line is at work", ["cut off"], flow("s>f f>a f>b a>e b>e2", f=F)),
+                    ("a step no line leads to", ["never"], flow("s>a a>e b>e")),
+                    ("a step no line leaves", ["dead end"], flow("s>d d>a d>e", d=D)),
+                    ("a reminder that joins the main line again runs twice", ["twice"], flow("s>a a>b x>b b>e", x=edge("timer", goes_on=True))),
+                    ("a step of ours that only a message leads to", ["dead end", "never"], flow("s>a a>m m>b b>e", message=("m",)))):
+                check("process_check.py: " + what, got == (1, expect), str(got))
+            for what, got in (
+                    ("fork and join", flow("s>f f>a f>b a>j b>j j>e", f=F, j=J)),
+                    ("ends that end only their own line", flow("s>f f>a f>b a>e b>e2", f=F, e=plain, e2=plain)),
+                    ("one or more, joined by the same", flow("s>g g>a g>b a>h b>h h>e", g=G, h=G)),
+                    ("a loop with a way out", flow("s>a a>d d>a2 a2>a d>e", d=D)),
+                    ("a reminder with an end of its own", flow("s>a a>e x>b b>e2", x=edge("timer", goes_on=True), e=plain, e2=plain)),
+                    ("an interruption that comes back", flow("s>a a>b x>b b>e", x=edge("timer"))),
+                    ("undoing, which needs no end", flow("s>a a>e x>b", x=edge("compensation")))):
+                check("process_check.py: nothing is said against " + what, got[0] == 0, str(got))
+            r = run([d / "scripts" / "swimlane.py", tmp / "fl.json", tmp / "fl.svg"])
+            check("swimlane.py: draws and then says how the flow stands", r.returncode == 0 and "flow: every way was walked" in r.stdout, r.stdout[-300:] + r.stderr)
             check("swimlane.py: an unknown event, gateway or type is refused", all(draw(c)[0].returncode != 0 for c in ({"e": {"event": "mail"}}, {"g": {"gate": "exclusive"}}, {"a": {"type": "task"}})))
         d = skill_dir("xnm-information-architecture")
         if d:
