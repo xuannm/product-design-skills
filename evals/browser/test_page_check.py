@@ -318,6 +318,7 @@ if have:
     sound("the same headings without labels", page(parts("", "")))
     look("text at the very side of its box", page("<div style='background:#e5e7eb;padding:12px 2px;width:300px'>Three parcels wait for you</div>"), "BRC-68")
     sound("the same with room", page("<div style='background:#e5e7eb;padding:12px 16px;width:300px'>Three parcels wait for you</div>"))
+    sound("a large number with the margin of the page", page("<div style='background:#fbe9c8;padding:24px 20px;width:360px;font-size:50px;line-height:1.1'>865.50</div>"))
     look("text at the edge of a phone", page("<p>%s</p>" % words, "body{margin:4px}"), "BRC-69", args=("--view", "mobile"))
     sound("text with a margin on a phone", page("<p>%s</p>" % words, "body{margin:16px}"), args=("--view", "mobile"))
     even = "<h1 style='font-size:40px'>Trip</h1><p>Leaves on Monday from the gate.</p>" + "".join("<h2 style='font-size:24px;margin:%s'>%s</h2><p style='margin:0'>Leaves on Monday from the gate.</p>" % ("%s", x) for x in ("Day one", "Day two", "Day three"))

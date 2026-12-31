@@ -322,7 +322,7 @@ def craft_checks(book, ask, ctx, config, width, touch):
     if book.on("BRC-67"):
         J("BRC-67", ctx, [item(f, "%d headings, each with a small label above it: %s" % (f["n"], ", ".join("\"%s\"" % x for x in f["first"])), "a label only where it says something the heading does not") for f in ask("kickers")], has["heads"])
     if book.on("BRC-68"):
-        J("BRC-68", ctx, [item(f, "%g pixels between letters of %g and the side of %s" % (f["room"], f["size"], f["by"]), "at least %g of the size%s" % (limit(config, "cramped"), said("cramped"))) for f in ask("cramped", limit(config, "cramped"))], has["text"])
+        J("BRC-68", ctx, [item(f, "%g pixels between letters of %g and the side of %s" % (f["room"], f["size"], f["by"]), "at least %g of the size%s; %g pixels are enough for any size" % (limit(config, "cramped"), said("cramped"), limit(config, "edge_large"))) for f in ask("cramped", [limit(config, "cramped"), limit(config, "edge_large")])], has["text"])
     if book.on("BRC-69"):
         J("BRC-69", ctx, [item(f, "%d pixels to the edge of the window" % f["room"], "at least %g" % f["least"]) for f in ask("windowEdge", n("edge_small", "edge_large"))], has["text"])
     if book.on("BRC-70"):

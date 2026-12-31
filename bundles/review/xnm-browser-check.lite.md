@@ -208,7 +208,7 @@ The numbers stand in `scripts/checks.json` under `limits`, not in the code. A pr
 | `hues` | BRC-63 | 4 | families of hue | Judgement of this library |
 | `cramped` | BRC-68 | 0.5 | of the size of the letters | Judgement of this library |
 | `edge_small` | BRC-69 | 12 | CSS pixels, windows up to 480 | Judgement of this library |
-| `edge_large` | BRC-69 | 16 | CSS pixels | Judgement of this library |
+| `edge_large` | BRC-68, BRC-69 | 16 | CSS pixels | Judgement of this library |
 | `jump` | BRC-72 | 1 | CSS pixels | what can be seen |
 
 The same number is not right for every page:
@@ -457,7 +457,7 @@ The sum changes with the files. Evidence with another sum belongs to another ver
   "BRC-65": {"name": "A gradient from violet to blue or pink as a ground", "area": "look alike", "kind": "observation", "level": "note", "set": "standard", "fix": "One ground whose colour comes from the subject. GEN-05 in xnm-visual-design-review.", "again": "Which sentence of the brief explains it?"},
   "BRC-66": {"name": "A coloured glow around a box", "area": "look alike", "kind": "observation", "level": "note", "set": "standard", "fix": "A neutral shadow if it lies above something, else none. GEN-07 in xnm-visual-design-review.", "again": "Take it away: what is no longer known?"},
   "BRC-67": {"name": "A small label in capitals above heading after heading", "area": "look alike", "kind": "observation", "level": "note", "set": "standard", "fix": "Keep it where it tells something the heading does not.", "again": "Cover the labels: what is missing?"},
-  "BRC-68": {"name": "Text nearly touches the side of its box", "area": "layout", "kind": "observation", "level": "note", "set": "standard", "fix": "More room at the sides than between the lines.", "again": "Look at the edge, not at the words.", "limits": ["cramped"]},
+  "BRC-68": {"name": "Text nearly touches the side of its box", "area": "layout", "kind": "observation", "level": "note", "set": "standard", "fix": "More room at the sides than between the lines.", "again": "Look at the edge, not at the words.", "limits": ["cramped", "edge_large"]},
   "BRC-69": {"name": "Text runs to the edge of the window", "area": "layout", "kind": "observation", "level": "note", "set": "standard", "fix": "A margin of 16 pixels on phones, more on larger windows.", "again": "Hold the phone: does the thumb cover letters?", "limits": ["edge_small", "edge_large"]},
   "BRC-70": {"name": "Headings have as much room below as above", "area": "layout", "kind": "observation", "level": "note", "set": "standard", "fix": "Clearly more room above a heading than below it. GEN-17 in xnm-visual-design-review.", "again": "Squint: how many parts has the page?"},
   "BRC-71": {"name": "Several filled buttons of one look side by side", "area": "layout", "kind": "observation", "level": "note", "set": "standard", "fix": "One leads; the others get a line or plain text. If all are equal, none is filled.", "again": "Which one is pressed first?"},
@@ -975,11 +975,11 @@ The sum changes with the files. Evidence with another sum belongs to another ver
 
   // ---- room
   /* Text that nearly touches the side of the box it stands in. */
-  M.cramped = least => { const out = []; for (const e of blocks()) { if (e.closest('table,[role=grid],[role=table]')) continue; const l = lines(e); if (!l.length) continue; const size = parseFloat(style(e).fontSize); let at = null, side = [0, 0];
+  M.cramped = ([least, enough]) => { const out = []; for (const e of blocks()) { if (e.closest('table,[role=grid],[role=table]')) continue; const l = lines(e); if (!l.length) continue; const size = parseFloat(style(e).fontSize); let at = null, side = [0, 0];
       for (const p of [e, ...parents(e)]) { if (p === document.body) break; const s = style(p); if (scrolls(p, 'X')) break; const own = k => line(s, k) > 0; let ground = false; if (!clear(s.backgroundColor)) { const o = behind(p, false), i = behind(p); ground = !o.why && !i.why && hex(o.colour) !== hex(i.colour); }
         if (ground || own('Left') && own('Right')) { at = p; side = ['Left', 'Right'].map(k => line(s, k)); break; } }
       if (!at || box(at).w < 48 || /inline$/.test(style(at).display)) continue; const b = box(at), x = Math.min(...l.map(r => r.x)) - b.x - side[0], y = b.x + b.w - side[1] - Math.max(...l.map(r => r.x + r.w)), rtl = style(e).direction === 'rtl', room = lines(e).length > 1 || /center/.test(style(e).textAlign) ? Math.min(x, y) : rtl ? y : x;
-      if (room >= -1 && room < size * least - 0.5) out.push(fact(e, { room: Math.round(Math.max(room, 0) * 10) / 10, size, by: where(at) })); } return out; };
+      if (room >= -1 && room < Math.min(size * least, enough) - 0.5) out.push(fact(e, { room: Math.round(Math.max(room, 0) * 10) / 10, size, by: where(at) })); } return out; };
   M.windowEdge = ([small, large]) => { const w = document.documentElement.clientWidth, least = w <= 480 ? small : large; return blocks().filter(e => text(e).length >= 20 && ![...parents(e)].some(p => scrolls(p, 'X') || p.matches('table'))).map(e => { const l = lines(e); if (l.length < 2 && !isTitle(e)) return null; const x = Math.min(Math.min(...l.map(r => r.x)), /center/.test(style(e).textAlign) || l.length > 1 ? w - Math.max(...l.map(r => r.x + r.w)) : 1e9); return x >= -1 && x < least - 0.5 ? fact(e, { room: Math.max(0, Math.round(x)), least }) : null; }).filter(Boolean); };
   /* Headings with as much room below as above, all over the page: nothing shows where a part begins. */
   M.evenRoom = () => { const got = all('h2,h3,h4').filter(seen).map(h => { const p = h.previousElementSibling, n = h.nextElementSibling; if (!p || !n || !seen(p) || !seen(n)) return null; const a = box(p), b = box(h), c = box(n), above = b.y - a.y - a.h, below = c.y - b.y - b.h; return above >= 0 && below >= 0 && b.y >= a.y + a.h - 1 && c.y >= b.y + b.h - 1 && !p.matches('h1,h2,h3,h4') && text(p).length > 24 ? { h, above, below } : null; }).filter(Boolean);
