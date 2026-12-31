@@ -4,6 +4,8 @@ For colours that pass every check and still look cheap, muddy, loud or thrown to
 
 One complaint about colours that exist: parts 6 and 7 are enough.
 
+**Contents:** 1 Shares · 2 Three dials · 3 Greys · 4 Neighbours · 5 Same number, not the same to the eye · 6 What is wrong, and what to do first · 7 Look · Sources
+
 ## 1. Shares before colours
 How much of each matters more than which. Write the shares down, then compare them with the picture:
 
@@ -32,10 +34,12 @@ Greys cover most of the screen.
 - **Warm or cool on purpose.** Lean to the main colour for one closed family, or a little away from it so that it stands out. Reason first: photographs of people and food sit well on warm greys, instruments and dense figures on neutral or cool ones.
 - **A little.** Chroma in OKLCH about 0.004 to 0.012 near white, up to 0.02 in the middle and dark. Seen as grey, felt as a colour: right. Named "beige" or "bluish": a colour, and then meant as one.
 - **One lean through all:** ground, lines, quiet text, shadow. A cool line on a warm ground looks dirty.
+- Pure white beside a warm ground looks blue. Use it only for what shall come forward.
 
 Example, invented, light to dark: warm `#fdf7f3 #ece7e3 #847f7b #25211e`, cool `#f4f9fe #e4e8ed #7d8185 #1f2225`. Never mixed in one theme.
 
 ## 4. A colour is what its neighbours make of it
+Judge it at its place, in its size, never as a swatch.
 
 | What happens | So |
 |---|---|
@@ -43,6 +47,7 @@ Example, invented, light to dark: warm `#fdf7f3 #ece7e3 #847f7b #25211e`, cool `
 | The same accent looks darker on white and brighter on dark | Two values for one role, matched side by side until they look like one colour |
 | Small, thin things lose colour: a dot, a hairline, an icon | More chroma or more depth for them; the same colour as a large area is taken down |
 | Two full colours of like lightness flicker at their common edge (red on blue, red on green) | Part them by lightness, or put a neutral between |
+| A strong area beside it makes a middle colour look grey | Calm the strong one, not raise the middle one |
 | A photograph brings colours of its own | Take the ground from its quiet part, or stay neutral; the accent is one that the picture has not |
 
 ## 5. Same number, not the same to the eye
@@ -71,6 +76,7 @@ One correction, then look again.
 - **Two versions side by side that differ in one dial.** Alone every version looks right after a minute; look away, then again.
 - **All of one kind in a row:** greys, status, series, both themes.
 - **At its worst place:** smallest size, coloured ground, beside the loudest real picture, dim and bright display. One screen is one screen: say which it was.
+- Whoever has no picture gives values as a proposal and says "not seen".
 
 **Weak:** "Added a teal accent for freshness." **Strong:** "Ground leans to the green of the subject at chroma 0.01; quiet text on the green bar is a pale green instead of grey; the only warm colour is the closed beach."
 
@@ -81,6 +87,7 @@ One correction, then look again.
 | On a coloured ground the neutral point moves towards that ground | Ekroll and others, 2002, https://pmc.ncbi.nlm.nih.gov/articles/PMC130637 | Research, a few trained observers, patches at one luminance |
 | Smaller and thinner marks need a larger difference | Szafir, 2018, https://cmci.colorado.edu/visualab/VisColors/ | Research, crowdsourced, points, bars and lines in charts. Telling apart, not beauty |
 | Full colours look brighter than their luminance | Corney and others, 2009, https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2659800/ | Research, laboratory; how much depends on hue, person and surround |
+| Judging colour by comparing, at its place | Josef Albers, *Interaction of Color*, 1963 | Teaching practice, no measurement |
 | Fullest lightness per hue, contrast at 0.6 | calculated with the published OKLab formulas for sRGB, chroma up to 0.15 for the contrast | On wide-gamut displays the peaks lie elsewhere |
 
 Shares, chroma of greys, drift of hues and the table in part 6 are our own judgement.
