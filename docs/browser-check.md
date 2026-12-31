@@ -12,6 +12,7 @@
 | QA engineer | "Run the scenarios in all sizes and give me the report." |
 
 **Vietnamese:** "Mở bản này lên xem có chỗ nào bị vỡ trên điện thoại không."
+**Vietnamese:** "Đo giúp mình cỡ chữ, bảng màu và khoảng cách của trang này, chỗ nào lệch hệ thống."
 **Vietnamese:** "Bật chế độ tối, kiểm tra chữ có đọc được không."
 **Vietnamese:** "Chỉ xem và liệt kê lỗi, đừng sửa file."
 **Vietnamese:** "Mình sửa rồi, kiểm tra lại mấy lỗi lần trước."
@@ -67,7 +68,7 @@ flowchart TD
 ```
 
 ## What is checked
-47 checks: layout, cut text, overlap, contrast, also under a pointer, very small text, heading levels, names, keyboard and focus, size of targets, motion, longer languages, Vietnamese letters, right to left, equal things that differ, and places where composition or finish may be weak or look like a template. All of them, with their limits and the configuration of a project: [catalogue](../plugins/process/xnm-product-design/skills/xnm-browser-check/references/checks.md). Scenarios and evidence: [format](../plugins/process/xnm-product-design/skills/xnm-browser-check/references/scenarios.md).
+72 checks: layout, cut text, overlap, contrast, also under a pointer, very small text, heading levels, names, keyboard and focus, size of targets, motion, longer languages, Vietnamese letters, right to left, equal things that differ, sizes and spacing of type, line length, colours that nearly match, room around text, values outside the project's own lists of colours, sizes and distances, and places where composition or finish may be weak or look like a template. All of them, with their limits and the configuration of a project: [catalogue](../plugins/process/xnm-product-design/skills/xnm-browser-check/references/checks.md). Scenarios and evidence: [format](../plugins/process/xnm-product-design/skills/xnm-browser-check/references/scenarios.md).
 
 | Set | For | Looks at |
 | --- | --- | --- |
