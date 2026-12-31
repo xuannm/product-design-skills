@@ -22,6 +22,8 @@ WORDS = {"label", "text", "content", "title", "icon", "language", "locale"}
 def load(path):
     data = json.loads(pathlib.Path(path).read_text(encoding="utf-8"))
     parts = data["components"] if isinstance(data, dict) else data
+    if not parts:
+        raise ValueError("%s lists no components, so nothing was compared" % path)
     for c in parts:
         c["name"], c.setdefault("properties", {})
         if isinstance(c["properties"], list):

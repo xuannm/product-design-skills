@@ -55,6 +55,7 @@ for name, w in (("another name", "button in code"), ("a property with another na
     case("compare: " + name, w in out and code == 1, out)
 case("what was not compared is said", "behaviour, look and access were not" in out, out)
 case("a wrong form ends with 2", run("variants", file("w.json", one({"name": "A", "properties": ["size"]})))[0] == 2)
+case("no components is no pass", [run(*x)[0] for x in (("variants", file("n.json", [])), ("similar", file("n.json", [])), ("compare", file("n.json", []), file("n.json", [])))] == [2, 2, 2])
 
 print("%d tests: %s" % (done, "ALL PASSED" if not bad else "%d FAILED" % bad))
 sys.exit(1 if bad else 0)

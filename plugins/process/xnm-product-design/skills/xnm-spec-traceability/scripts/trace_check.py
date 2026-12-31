@@ -130,3 +130,6 @@ if __name__ == "__main__":
     except (OSError, UnicodeDecodeError, json.JSONDecodeError) as why:
         print("The file cannot be read: %s" % why)
         sys.exit(2)
+    except (KeyError, TypeError, AttributeError) as why:
+        print("The file does not have the expected form: %r" % why)
+        sys.exit(2)

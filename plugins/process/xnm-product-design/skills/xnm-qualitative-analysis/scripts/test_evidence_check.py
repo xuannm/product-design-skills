@@ -48,6 +48,9 @@ with tempfile.TemporaryDirectory() as t:
     a.write_text('P3: "It costs me two evenings & a day."', encoding="utf-8")
     check("docx", run(a, "--sources", notes)[0] == 0)
     check("no source", run(a, "--sources", t / "nothing")[0] == 2)
+    (t / "bare.md").write_text("People like it.", encoding="utf-8")
+    code, said = run(t / "bare.md", "--sources", notes)
+    check("an answer without quotation and person is not passed", code == 2 and "not shown" in said)
     before = {p.name: p.read_bytes() for p in notes.iterdir()}
     run(a, "--sources", notes)
     check("sources untouched", before == {p.name: p.read_bytes() for p in notes.iterdir()})

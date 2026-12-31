@@ -207,7 +207,9 @@ def main(argv=None):
             if held:
                 for p in sorted(used - held):
                     say("person who is in no source", p)
-            elif used:
+            if not n and not used:
+                raise ValueError("%s holds no quotation and no person, so nothing was looked up. Evidence is not shown" % a.file)
+            if used and not held:
                 unread.append("the sources carry no codes such as %s: people were not checked" % sorted(used)[0])
     except (OSError, ValueError, UnicodeDecodeError, json.JSONDecodeError, re.error) as e:
         print("cannot check: %s" % e)
