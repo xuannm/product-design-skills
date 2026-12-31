@@ -1,6 +1,6 @@
 # Prototype shell for a study or a demonstration
 
-`prototype-shell.html` beside this page is a complete example (invented): a plan, a session, results, a demo, a check. **Copy the file and replace its parts 1, 3, 4 and 5.** Parts 2 and 6 are the workspace of the researcher; they stay as they are. Do not write a console of your own. One file, nothing from the network.
+`prototype-shell.html` beside this page is a complete example (invented): a plan, a session, results, a demo, a check. **Copy the file and replace its parts 1, 3, 4 and 5.** Parts 2 and 6 are the workspace of the researcher; they stay as they are, except for the words of another language in `UI`. Do not write a console of your own. One file, nothing from the network.
 
 ## What the researcher gets
 | Page | For |
@@ -14,7 +14,7 @@
 
 The top bar holds the logo (the team's, or a mark from the initials of the author) and the language switch at the right; the footer stays in place and names author, version, created and changed. Ask for the author once.
 
-**Room decides what is seen.** Wide window: all three columns stay open, nothing covers the prototype. Middle: prototype and one column. Small, or the participant's device: one at a time, and three quick taps in the top left corner (or Shift + I) bring the controls back. "Second window" puts the controls on another screen of the same computer.
+**Room decides what is seen.** Wide window: all three columns stay open, nothing covers the prototype. Middle: prototype and one column; in an upright window a wide display stands above and both columns below it. Small, or the participant's device: one at a time, and three quick taps in the top left corner (or Shift + I) bring the controls back. "Second window" puts the controls on another screen of the same computer.
 
 ## What to replace
 | Part | Holds |
@@ -27,6 +27,10 @@ The top bar holds the logo (the team's, or a mark from the initials of the autho
 - **Plan:** from `xnm-usability-test-plan` or what the user said. What nobody decided stays empty; the page shows "Not decided yet" and Check names it. Never fill in a reason, a number of people or an aim.
 - **Situations** are what the researcher changes around the person (connection, role, an empty account, a message that comes in). Each is a switch with **all its values, the one that holds now, and one sentence on what will be seen and how it goes back**. A button that only says "Scenario 3" leaves the researcher guessing.
 - **Languages:** the team's language first, then English. A text is a string or `{en: '...', xx: '...'}`; words of the workspace for another language go into `UI`.
+- **Settings** of the prototype itself (length of a long press, distance of a slide) are situations with `setting: true`; they stand folded below the others. `words` gives a value its label: `words: {off: {en: 'None'}}`. `STUDY.screens` gives the screens names that people understand.
+- **Screens drawn by a script** (a map, a slider, a wide display with a scene): leave the sections empty, `productDraw(name)` gives the HTML, `productShow(name)` wires it, controls carry `data-act` and `data-name`. `productColumns` adds columns to the results, for example the number of fingers or how long somebody held; keep the values in `run.data`.
+- **Several fingers:** `fingers: 3` in `STUDY`. The page Check then has a pad that shows how many the display really takes.
+- A prototype that is there already moves into this file; an own console beside it is not kept.
 - `success` is the name of a screen or a function. `rec('error', 'what')` counts an error.
 - Addresses: `?task=T1` starts a task, `?demo` the demo, `?plain` shows only the screen.
 

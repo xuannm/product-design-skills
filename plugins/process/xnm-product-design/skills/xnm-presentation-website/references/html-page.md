@@ -16,7 +16,7 @@ Write one sentence before building: **who opens this, to do what, and what do th
 | HTM-06 | One main action in a view, the rest quieter. Order comes from space and alignment, then from lines, last from boxes |
 | HTM-07 | Quiet ground, one accent, thin lines. No emoji as icons, no gradients or shadows without a job, no card around everything |
 | HTM-08 | Real words. No placeholder, no text that explains the page's own making |
-| HTM-09 | **Top bar and footer stay in place** while the page moves. Top left a logo as on any website: the team's own, or a mark from the initials of the author. Footer: author, version, created, changed. What is simulated or assumed is said |
+| HTM-09 | **Top bar and footer stay in place** while the page moves, and both carry the same light tone, a little different from the content (the accent at about 8 %), so that the frame and the page are told apart at once; text on it keeps 4.5 to 1. Top left a logo as on any website: the team's own, or a mark from the initials of the author. Footer: author, version, created, changed. What is simulated or assumed is said |
 | HTM-10 | Several languages: a switch at the top right, the language of the reader first, then English, and every text in both |
 | HTM-11 | Pointer, touch and keyboard work; focus can be seen; text has a contrast of 4.5 to 1 |
 | HTM-12 | One theme through a flow, chosen from the scene it tells. The other theme is shown as pairs in a part of its own |
