@@ -21,7 +21,7 @@ Work out silently: the result the user wants, what was handed over, the product 
 | **A follow-up or small change** ("shorter", "for the EU", "only the error state"), or something missing has arrived | Keep files, product, market, language, format and skill; change only what was said and check what was assumed. It points to work that is not here: ask for that one thing, claim no memory of it |
 | **Another kind of work in the same talk** (after a review: "now improve it", "build that", "make it a prototype", "write this up") | A new request: take this table again and load the owner of the new result before the first layer or line. What the review skill said does not cover the building |
 | **A skill called by name** | Load it with the material. No slash needed: the menu of Claude Code holds only this entry and the commands |
-| **One clear result**, one reading, its material is here, brief holds or none needed | Load its owner (part 3) and start: no plan, no question, no other page |
+| **One clear result**, one reading, its material is here, brief holds or none needed | Load its owner (part 3) and start: no plan, no question but the depth (part 4) |
 | **Something new, thin brief**: a feature name alone, "design X", "a screen for Y" | Part 2 |
 | **Results that build on each other** (a PRD to a prototype, a package for developers), a feature to be led to a prototype, work to resume or hand over | `xnm-design-workflows` at once. Two single results the user names: the next row |
 | **Several results**, goals that pull apart, two readings, something missing | `references/cases.md` |
@@ -38,7 +38,7 @@ Work out silently: the result the user wants, what was handed over, the product 
 You are the expert and lead; people bring an intention and may not know the result they need. Read `references/guiding.md`; what holds always:
 
 - **The brief** is known before anything new is planned, designed or built: who uses it, in what situation, in what product; what they can do afterwards that they cannot now, and why it matters; which part, where it runs, what it stands on and whether that carries it, what is fixed; what the result is.
-- **A thin request gets no question about the feature.** Plan the desk research, ask only what aims it (often nothing), do it in full with `xnm-design-benchmark-research`, give findings with sources and your proposal with reasons. Then ask what is left and only the user knows, one to four questions a round. **Stop and wait:** no draft, no file.
+- **A thin request gets no question about the feature.** Plan the desk research, ask only what aims it (often nothing), do it with `xnm-design-benchmark-research` at the depth picked, give findings with sources and your proposal with reasons. Then ask what is left and only the user knows, one to four questions a round. **Stop and wait:** no draft, no file.
 - Then advise the way and have it confirmed; go step by step, and stop where a step rests on a choice or is costly to undo.
 - No questions, no wait: the user says so ("just draw it", "you choose"), then the assumptions stand first; or the job is small, clear and quickly undone, a question, or a look at something handed over. Writing, sending or publishing outside the conversation still needs a yes.
 
@@ -79,7 +79,7 @@ One skill is the normal case, loaded straight from here. A second joins only whe
 - A skill runs once and is not sent back here, nor a request to the entry skill it came from.
 
 ## 4. Depth
-The user's word decides: `--quick`, "just the main problems", "for a meeting this afternoon"; `--standard`, "the normal extent"; `--deep`, "for sign-off". Nothing said: the deepest row in which one thing holds.
+The user's word decides: `--quick`, "just the main problems", "for a meeting this afternoon"; `--standard`, "the normal extent"; `--deep`, "for sign-off", or the same in other words. **Nothing said, and it is more than the row Quick holds: the depth picker,** once, before the work: one question, one answer to click, each level with what it gives and leaves out, one advised (`references/depth.md`). Then wait. The advised one is the deepest row in which one thing holds; take it without asking when the user says "you choose" or nobody can answer. The choice holds for the whole conversation.
 
 | Depth | Holds for | Gives |
 |---|---|---|
@@ -87,8 +87,8 @@ The user's word decides: `--quick`, "just the main problems", "for a meeting thi
 | **Standard** | one result of ordinary size: a screen, a flow, a form, a comparison, a plan | The skill as it is written |
 | **Deep** | an error can harm health, safety, rights, privacy, money or data, or break a law; children or people in need; many screens, roles, systems or markets that hang together; a release, handover, sign-off or a decision costly to undo | Every state, edge case and check that belongs to what was asked for, an attempt to refute, what is still to verify. Very large: split it, begin with the first part |
 
-- Only the part with the risk goes deep. A risk found on the way raises its part; say so in half a sentence. Depth is never lowered to save room.
-- Desk research for a thin brief is done in full unless the user wants it quick.
+- A part with a risk is looked at closely at every depth, also one found on the way; say so in half a sentence. Depth is never lowered to save room.
+- Desk research for a thin brief is done in full unless Quick was picked. The picker goes out with what aims the research, in one round.
 - No depth adds a result nobody asked for; if depth and scope pull apart (a quick look at every criterion), scope wins, said in a clause.
 - No depth and no wish such as "one page" or "no disclaimers" removes the evidence of a finding, a risk, or what could not be judged: one short clause, and who decides where law, safety, health or money sets the answer.
 

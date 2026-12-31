@@ -2,6 +2,16 @@
 
 Versions have three numbers: the last for corrections, the middle when something is added that you can call or fill in, the first when something is removed, renamed or answers differently on purpose.
 
+## Not released yet
+
+You pick how deep a job goes, with one click, and see what each level gives and leaves out. Results of research and reviews are pages people like to read.
+
+- **Depth to click:** a job of a screen, a file or more that says nothing about depth gets one question with three choices, quick, standard and deep. Each says what you get and what is left out, and one is advised. Any wording counts as an answer ("just have a look", `--deep`), also a misspelt one. One element or a question starts at once. You are asked once in a conversation; "you choose" leaves it to the assistant. Where the app has no choices to click, a letter is enough.
+- **Risk is looked at in any case:** money, access, health and personal data are checked closely also at quick.
+- **Results as pages:** research and reviews end as an HTML report with key figures, charts, before and after side by side, for every screen size, light and dark.
+- **Prototypes for studies:** plan, session, results and demo in one shell; whatever people look at is composed with a visual skill first.
+- **Surveys:** a corrected scale keeps the quality, thing and period it asks about.
+
 ## 1.6.0 (2026-12-30)
 
 The library reads less for the same work, and chooses the depth by complexity, scope and risk.
