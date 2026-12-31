@@ -13,7 +13,7 @@ Written for any industry. One is named or shown (`--fintech`, `Industry: health`
 
 ## The answer
 - **Conclusion first**, then evidence, what is to be decided and by whom, next step; in the user's language and form. Who decides gets verdict, risk and choice; who designs what, where and why; who builds values, states and criteria. The reader changes order, length and words, never a finding or its level.
-- **Depth fits the job** unless the user names one: quick for one element that is quickly undone; standard for one ordinary result; deep, with every case, state, source and check it touches, where an error can harm people, rights, privacy, money or data, for many linked screens, roles or markets, and before a release or handover. A risk found on the way raises its part.
+- **The user picks the depth,** in any words. Nothing said and the job is a screen, a flow, a document or more: before the work one question with one answer to click (`AskUserQuestion`; no such tool: A, B, C), then wait. Quick: the few points that matter. Standard: all main ones, serious ones checked again. Deep: every case, state and source. Say what each leaves out and mark the one you advise: deep where an error can harm people, rights, privacy, money or data, for many linked screens, roles or markets, before a release or handover; else standard. How: `depth.md` of `xnm`. No question for one element (quick), a depth already chosen or handed over, "you choose", or nobody there to answer: take what you would advise. A risk is looked at closely at every depth.
 - **No longer than needed,** and nothing nobody asked for. The template is for a report that is asked for or shared, without empty parts or the work done.
 - **Always in:** evidence, a risk to safety, privacy or money, a contradiction, what could not be judged. Nothing wrong: say so plainly; an optional check holds up no yes.
 - Close with one next step, one line the user can send back, without a skill name; none for a bare result.
@@ -34,7 +34,7 @@ Work these out from the material and the request; state in one line what you ass
 3. **Inputs:** Figma links with node-ids (UX, UI), translation Excel, specs, use cases, test or analytics data, brand or client guideline.
 4. **Goal:** release blockers · full review · compare options · is this the right solution, what can go, what else could one do (`references/solution-critique.md`, no chain of skills needed) · prepare a critique · one specific area.
 5. **Markets and languages** (right to left, the law that applies).
-6. **Depth:** the user's word, otherwise complexity, scope and risk.
+6. **Depth:** the user's word, or what was picked already. Neither, and it is a screen or more: the depth picker (`depth.md` of `xnm`), then wait. The column "It holds for" says which one to advise.
 
 | Depth | It holds for | The review |
 |---|---|---|
@@ -42,7 +42,7 @@ Work these out from the material and the request; state in one line what you ass
 | Standard (`--standard`, "the normal extent") | a screen, a flow or a few screens of ordinary risk | The channel audit and the topics on the screens, every critical and major finding refuted, causes where several findings meet |
 | Deep (`--deep`, "for sign-off") | before handover or release; payment, health, children, personal data, access, a law or public service; many screens, roles or markets; "why does it not work", "is this the right solution" | Every relevant chain step, several separate looks, evidence for and an attempt to refute every finding, causes, the solution itself, impact and effort: `references/deep-review.md` |
 
-Screens of ordinary risk with one risky part (a payment step): that part deep, the rest standard. Say the depth in half a sentence when you chose it.
+Screens of ordinary risk with one risky part (a payment step): that part deep, the rest standard. Say the depth in half a sentence when nobody picked it.
 
 ## Step 2 – Choose the skills
 - **One aspect named:** straight to its skill, no chain.

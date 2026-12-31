@@ -144,15 +144,15 @@ A limit holds until you take it back. The newest instruction wins over an older 
 Three things are said even when you ask for less: a risk to safety, privacy or money, a contradiction in your material, and what could not be judged.
 
 ## How deep, and for whom
-You need not say it. The assistant takes the depth that fits the request and the risk in it; your word always decides.
+Say it in any words, or say nothing: then you get three choices to click, with what each gives and leaves out, and one is advised. You are asked once in a conversation; a small thing starts at once, and "you choose" leaves it to the assistant.
 
-| Depth | Say, or type | Without a word, for | You get |
+| Depth | Say, or type | Advised for | You get |
 |---|---|---|---|
 | Quick | "only the big problems", "I need it in ten minutes", `--quick` | one element, state, sentence or question that is quickly undone | The three to five points that matter most, and what was not looked at |
 | Standard | "the normal extent", `--standard` | one result of ordinary size: a screen, a flow, a form | The usual work of the skill, without full coverage |
 | Deep | "as thorough as you can", `--deep` | health, safety, rights, privacy, money or data at stake; many linked screens, roles or markets; before a release or handover | All states, edge cases, coverage and what is still to check. It takes longer; the answer still begins with the conclusion |
 
-If only one part carries a risk, such as the payment step, only that part goes deep.
+If one part carries a risk, such as the payment step, it is looked at closely whatever you pick.
 
 Name the reader and the form if it matters: "for my manager, half a page", "as a list for the developers". The order, the length and the words change. The findings do not.
 

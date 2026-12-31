@@ -85,7 +85,7 @@ Everything an assistant reads for a job takes room from the job itself. So the l
 
 - **The shortest way first.** A question gets an answer without a skill. A request that one skill clearly fits goes to that skill and past the entry. `xnm` opens its own references only for the rarer cases: something new, several goals, two readings, something missing.
 - **One level of routing.** A specialist does not route again. An orchestrator loads the skill of a step when the step begins.
-- **Depth is chosen, not fixed.** The user's word decides. Otherwise complexity, scope and risk do, and the part with the risk goes deep. Room is never a reason for less depth.
+- **Depth is chosen by the user,** by a word or from three choices to click. Complexity, scope and risk say which one is advised, and a part with a risk is looked at closely at every depth. Room is never a reason for less depth.
 - **A rule stands once.** Rules that every skill needs because it can run alone are generated into it from `tools/sync_skills.py`, so each word there counts about a hundred times.
 - **What is never moved or cut to save room:** an expert rule, a threshold with its source, an exception, a rule of safety, privacy, money or law. A rule that decides whether a reference is needed stands in the skill, not in the reference.
 
