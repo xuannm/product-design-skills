@@ -325,7 +325,7 @@
   "profile": "B",
   "case_folders": 0,
   "bench_cases": 1,
-  "routing_requests": 7,
+  "routing_requests": 8,
   "runs_stored": 2,
   "configurations": [
    "explicit",
@@ -1082,7 +1082,7 @@
   "profile": "I",
   "case_folders": 0,
   "bench_cases": 1,
-  "routing_requests": 2,
+  "routing_requests": 3,
   "runs_stored": 2,
   "configurations": [
    "explicit",
@@ -1338,7 +1338,7 @@
   "profile": "J",
   "case_folders": 0,
   "bench_cases": 3,
-  "routing_requests": 48,
+  "routing_requests": 50,
   "runs_stored": 6,
   "configurations": [
    "explicit",

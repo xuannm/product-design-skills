@@ -57,7 +57,7 @@ They will. **Never take the average**: half dense and half guided serves neither
 2. **Separate, if the conflict lies between situations:** by role (two views on the same data), by time (led at first, shorter later), by depth (overview, then detail), by moment (quick everywhere, slow at the one heavy step). Each separation costs building and learning: say so. A switch for the user is the last way; many never find it.
 3. **Otherwise decide** for the main situation and write who pays and how much.
 
-No points and no weighted sums. The numbers would be invented and would look like a measurement.
+No points and no weighted sums. The numbers would be invented and would look like a measurement. Once the options are drawn and can be walked through: `compare-options.md` in the references of `xnm-review-orchestrator`.
 
 ## 5. Two or three candidates
 Each comes from another answer to one of these: Who leads, product or person? What is it ordered by: thing, task, time, place, person? What stands together? Different facts put first give different candidates; different colours do not. One is always **what is there today, or the usual way**: it needs no learning, so another has to be better by more than taste. If the facts leave only one, say that and why the nearest other one falls; invent no loser.

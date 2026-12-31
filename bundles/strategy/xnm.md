@@ -51,6 +51,7 @@ One skill is the normal case, loaded straight from here. A second joins only whe
 | The user wants | Skill |
 |---|---|
 | What is wrong with a design, no aspect named | `xnm-review-orchestrator` |
+| Which of several designs to take, more than one quick point | `xnm-review-orchestrator` |
 | One aspect of a design | `xnm-accessibility-review`, `xnm-visual-design-review`, `xnm-writing-review`, `xnm-conversion-review` |
 | A website or admin panel checked item by item | `xnm-web-audit` |
 | Forgotten cases or states | `xnm-abnormal-case-finder` |
@@ -368,6 +369,7 @@ Read this when two or more skills still fit after you have read their descriptio
 | "Talk to users" with a design to test | `xnm-usability-test-plan` | `xnm-user-interviews`, for needs and reasons |
 | "Is this easy to use" (principles, no users) | `xnm-heuristic-evaluation` | `xnm-usability-test-plan`, which needs people; `xnm-accessibility-review`, which needs its own criteria |
 | "One task, step by step, as a first-time user" | `xnm-cognitive-walkthrough-goms` | `xnm-heuristic-evaluation`, which looks at the whole |
+| "Settle between these drafts for us", "is the longer variant worth its price", with designs that exist | `xnm-review-orchestrator` | `xnm-visual-design-review`, when only the look differs; `xnm-prioritization`, for different things in one list; `xnm-ab-test-plan`, when visitors are to decide; `xnm-design-decision-record`, when the choice is made |
 | "Which direction suits this product", "table or cards", "dense or airy", "guided or free", before anything is drawn | `xnm-art-direction` | `xnm-review-orchestrator`, which judges a design that exists; `xnm-ux-strategy`, which chooses whom to serve and what to offer; `xnm-ideation`, when solutions are still missing |
 | "It looks generic", "find us a look", "three directions" | `xnm-art-direction`; judging only whether it is generic `xnm-visual-design-review` | `xnm-ideation`, which finds ideas for functions; `xnm-design-system-foundations`, which orders what exists |
 | "Make a page, screen or prototype", also "beautiful", "not generic" | `xnm-figma-to-prototype`: build, open, look, improve | `xnm-art-direction`, when a direction is to be chosen; a chain of skills, which costs time and did not make the look better in our tests |
@@ -842,7 +844,7 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 - `xnm`: Start here for product design: say what you need in plain words, in any language, or call xnm alone for a short menu; also …
 - `xnm-design-workflows`: Carry a design job from its first input to results people can review, or lead somebody step by step from a feature idea to …. Not: `xnm`, `xnm-design-thinking-plan`
 - `xnm-discovery-plan`: Work out what has to be learned before deciding, and how: problem, assumptions, research questions, the method that fits, whom to ask and what …. Not: `xnm-user-interviews`, `xnm-survey-design`, `xnm-usability-test-plan`, `xnm-research-review`, `xnm-ux-strategy`, `xnm-design-thinking-plan`, `xnm`
-- `xnm-prioritization`: Rank a given list of items with an explicit method and criteria. Not: `xnm-ux-roadmap`, `xnm-ux-strategy`
+- `xnm-prioritization`: Rank a given list of items with an explicit method and criteria. Not: `xnm-review-orchestrator`, `xnm-ux-roadmap`, `xnm-ux-strategy`
 - `xnm-ux-roadmap`: Build or review a UX roadmap. Not: `xnm-prioritization`, `xnm-ux-strategy`
 - `xnm-ux-strategy`: Set or review the direction of a product and its experience: why it exists, which customers first, where the market leaves room, what sets …. Not: `xnm-ux-roadmap`, `xnm-prioritization`, `xnm-design-benchmark-research`, `xnm-discovery-plan`
 

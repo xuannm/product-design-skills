@@ -73,7 +73,7 @@ Describe each as a line of steps, not as a drawing, unless drawings are asked fo
 | What has to be true for it | | | |
 | How hard to take back | | | |
 
-Every column has something under "what gets worse". An alternative without a drawback has not been thought through. Limits of technology or law that are confirmed hold for all; one that breaks them is marked so, not hidden.
+Every column has something under "what gets worse". An alternative without a drawback has not been thought through. Limits of technology or law that are confirmed hold for all; one that breaks them is marked so, not hidden. If two or more stay in the race and the choice is disputed or costly: `compare-options.md`.
 
 ## 5. Recommendation
 One sentence: **keep · take away · change one part · go another way**, and why it serves the goal best. Then: what is given up; **when the other choice would win**; the assumption on which most rests and the smallest way to check it before building. If two are close, say so, and name what decides.

@@ -1,6 +1,6 @@
 # xnm-review-orchestrator
 
-> Route and run a design review: choose the review skills that fit, run them, merge the findings into one report, find what causes them and what to improve; judge the solution itself. Use when asked to review a design and no single review skill is named, why a design does not work, whether it serves the business goal, which steps are needless, or what a simpler way would be. Not for work outside review (xnm), research conclusions (xnm-research-review) or for sending approved findings to the team (xnm-review-publisher).
+> Route and run a design review: choose the review skills that fit, run them, merge the findings into one report, find what causes them and what to improve; judge the solution itself; choose between several designs of one thing. Use when asked to review a design and no single review skill is named, which option to take and what it gives up, why a design does not work, whether it serves the business goal, which steps are needless, or what a simpler way would be. Not for work outside review (xnm), research conclusions (xnm-research-review) or for sending approved findings to the team (xnm-review-publisher).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -34,7 +34,7 @@ Work these out from the material and the request; state in one line what you ass
 1. **Channel and industry:** mobile app, web, or a channel an industry pack adds. The industry decides the pack each skill applies.
 2. **Stage:** exploration (flow not fixed) · fixing the flow · finishing the UI · before dev handover · after release.
 3. **Inputs:** Figma links with node-ids (UX, UI), translation Excel, specs, use cases, test or analytics data, brand or client guideline.
-4. **Goal:** release blockers · full review · compare options · is this the right solution, what can go, what else could one do (`references/solution-critique.md`, no chain of skills needed) · prepare a critique · one specific area.
+4. **Goal:** release blockers · full review · which of several designs to take (`references/compare-options.md`, no chain of skills needed) · is this the right solution, what can go, what else could one do (`references/solution-critique.md`, no chain of skills needed) · prepare a critique · one specific area.
 5. **Markets and languages** (right to left, the law that applies).
 6. **Depth:** the user's word, or what was picked already. Neither, and it is a screen or more: the depth picker (`depth.md` of `xnm`), then wait. The column "It holds for" says which one to advise.
 
@@ -84,6 +84,111 @@ Convert every finding to the published level before merging or publishing. When 
 6. The report is the page above; what belongs in stands in `references/report-template.md`, also for a run on a schedule. Shown in Figma, as slides or PDF: way C of `xnm-review-publisher`, screens before and after instead of tables.
    Asked to improve or build what was reviewed: that is new work with its own owner and a visual skill, not a last step of the review. Go by the table of `xnm`.
 7. Save a run summary where the project already keeps such notes or the run is scheduled, otherwise offer it (for example `runs/<date>-<feature>.md`): scope, skills run, each finding with number, cause, state, decision and its reason.
+
+---
+
+## File: `references/compare-options.md`
+
+# Choosing between designs
+
+For two or more designs, flows or ways of the same thing: which one, and why. Not for a list of features (`xnm-prioritization`), a direction before anything is drawn (`choosing-direction.md` of `xnm-art-direction`), how two pictures look (`xnm-visual-design-review`), whether to pay for it at all (`business-case.md` of `xnm-requirements-analysis`) or a running experiment (`xnm-ab-test-plan`).
+
+**Two options and one fact that decides: say it in three sentences and stop.** The steps are for options that each win somewhere, a dispute, or a choice costly to undo.
+
+**Contents:** 1 same footing · 2 what must hold · 3 situations · 4 criteria · 5 judge · 6 given up · 7 turn it round · 8 recommend · weak and strong · sources
+
+## 1. The same footing
+- Write the question and the goal it serves. Goal missing: take the likeliest, call it assumed.
+- Put beside the options what is there today, or the usual way. It is the **reference**.
+- Same task, real content, window and state for all. One is drawn further than the others: say so; polish is no evidence, and a state nobody drew is "not shown", not "missing".
+- Two that differ only in detail are one. If you made one of them, say so.
+
+## 2. What must hold
+A must is a line that no advantage makes up for: harm, access for everybody, law, a contract, a **confirmed** technical or business limit, the main task can be finished. Each has a source and a test with yes or no. Often there is none: then skip this part, invent none. "Should feel modern" and "the team prefers" are criteria at most; if somebody called one a must, answer that by name.
+
+| Result | Then |
+|---|---|
+| holds | goes on |
+| fails, can be repaired | compare the repaired version, with what the repair costs and takes away |
+| fails, cannot be repaired | **out**, however good the rest is; stays in the report with the reason |
+| not known | goes on, marked; nothing is recommended without this check as its condition |
+
+All fail: say so, and do not crown the least bad. A business limit can be lifted by the person who owns it, by name; harm and law are not ours to weigh.
+
+**Limits that are no must are costs.** Ask three ways: to **build** (parts, data, services, time), for the **business** (rules, contracts, money, brand), to **run** (who answers, checks, translates and keeps it up, on the first day and a year later). The last is forgotten most. Each is confirmed, said or assumed; effort comes from those who do the work, or is called a guess.
+
+## 3. Situations
+Three to five, taken from research, support or logs, else assumed and called so: the usual one · the first time · when it goes wrong · the largest real case · the people it serves worst. For each: who, how often, what a mistake costs. Walk every option through every situation, step by step, and note **where it breaks**.
+
+Do not average. An option that is a little better every day and fails in the rare case that costs money or trust has that failure in the first lines of the answer. If the options win in different situations, look first whether both can be had: by role, by moment, by window.
+
+## 4. Criteria
+Three to six, fixed before judging:
+- **From the goal, as a result for somebody:** "finds the free slot while on the phone", not "uses a calendar", "clean" or "intuitive".
+- **Each once.** "Fast", "few steps" and "efficient" are one; split in three it counts three times.
+- **It tells these options apart.** Where all are alike it decides nothing here, however important it is: name it and leave it out.
+- **Importance:** decisive, important or minor, with the reason from the goal. Ask: "all options are at their worst everywhere; what would you lift to its best first?" That weighs the difference that is really there, not the word. Whoever owns the goal sets it; until then it is your proposal and called so.
+
+## 5. Judge
+One criterion through all options, then the next, so that a good impression does not spread. Against the reference: much better, better, same, worse, much worse. In every cell **what was seen and what it rests on**: measured · observed elsewhere · constraint · judgement (as in `xnm-design-decision-record`) · **not known**, which is a fair entry and never "same".
+
+Judgement gives a range ("same to better"), not a point. What a study of another product showed is no measurement of this one, and a number proves only what was measured: that all finished does not show that they understood. Several judges: each alone first, then talk about the cells where they differ.
+
+**Words first.** The table of words is the result; usually it is enough. Marks only for three options or more, four criteria or more, or people who weigh differently, and only to test the choice: by `scripts/compare_options.py`, which works out part 7 and prints no totals. No decimals, percentages or "8.4 against 7.9": the difference would come from the marks, not from the designs.
+
+## 6. What is given up
+- One that is nowhere better than another and somewhere worse falls out.
+- For the rest, in pairs: **gets · gives up · who pays · how often · can it be softened**. Every option gives something up; one that does not has not been looked at.
+- Name the exchange: "One tap less every day against twelve wrong orders a month: worth it?" Only the owner of the goal can answer, and this question is worth more than the table.
+- Taking the best part of another option makes a **new option**: it gets a column of its own and goes through parts 2 and 3 as well. Often the two parts do not live together.
+
+## 7. Turn it round
+Does the choice still stand when
+1. all criteria count the same, and each in turn counts more or less;
+2. each uncertain cell comes out against the leader;
+3. somebody else's order of importance is taken (support, business, the second group of users)?
+
+**Firm:** nothing turns it; if it all hangs on one criterion, name it. **Depends:** name what turns it and to which option. If it is an importance, more study does not help: the owner decides. If it is a cell, that is the thing to find out, cheaply. **Close:** say so; take the one easier to undo, or try both with people (`xnm-usability-test-plan`; live and with enough visitors `xnm-ab-test-plan`). What could not turn the choice needs no further look.
+
+The result goes against your own judgement: look for the criterion that is missing, add it openly and judge all options again. Never move importance until the favourite wins.
+
+## 8. Recommend
+One of: **choose** · choose **if** (condition, who checks) · **combine** · **both**, by situation · **try first** · **none**. Then, as much as the reader needs, each point in one place only:
+
+```
+Choose: <option>, because <the one or two differences that decide>
+Gives up: <what, who pays, how it is softened>
+Out: <option: the must it fails, source> 
+| What decides (importance) | <reference> | A | B |      what was seen, what it rests on
+Breaks: <situation: which option, where>
+How sure: firm | depends on … | close · turns to <option> if …
+To decide or check: <question, by whom, cheapest way>
+```
+It is an argument from the material and not a measurement; a person decides. Costly or disputed: `xnm-design-decision-record` keeps it, with what turns it round as "Reopen when".
+
+## Weak and strong
+| | Weak | Strong |
+|---|---|---|
+| Must | "Must be simple" | "Works by keyboard: contract, annex 2. B cannot: dragging is the only way" |
+| Criterion | "Usability 30 %" | "Sees a double booking before saving: decisive, each one cancels a class" |
+| Cell | "B: 4 out of 5" | "B: worse. The clash shows only after saving (seen, screen 6)" |
+| Given up | "A is slightly less flexible" | "A: the two planners lose moving by hand, about 30 times a day (said)" |
+| Sure | "A wins with 7.9 to 7.4" | "A, unless speed for the planners counts more than clashes. That is the head of planning's decision" |
+| Out | "C scored lowest" | "C was best for speed and is out: it shows patients' names in the corridor" |
+
+## What this rests on
+| Used for | Source | How far it goes |
+|---|---|---|
+| Options that fail a must go; closely ranked ones all go to the person who decides; doubt matters only if it could change the order | NASA, Systems Engineering Handbook, 6.8, https://www.nasa.gov/reference/6-8-decision-analysis | Practice of engineering, carried over to design by us |
+| Importance from the difference that is there; change one input at a time | UK Government Analysis Function, "An Introductory Guide to MCDA", https://analysisfunction.civilservice.gov.uk/policy-store/an-introductory-guide-to-mcda | Guidance for public spending; its weighing in numbers is not taken over |
+| Importance asked for by the bare word ignores that difference | Fischer 1995, https://doi.org/10.1006/obhd.1995.1048 | Research: two experiments, read in summary |
+| What is split into parts gets more weight | Weber, Eisenführ, von Winterfeldt 1988, https://doi.org/10.1287/mnsc.34.4.431 | Research, read in summary |
+| Each thing judged by itself, the whole last | Kahneman, Lovallo, Sibony, "A Structured Approach to Strategic Decisions", MIT Sloan Management Review 2019 | Judgement resting on research into interviews |
+| Trading one thing against another; dropping what is nowhere better | Hammond, Keeney, Raiffa, "Even Swaps", Harvard Business Review 1998 | A method, read in summary |
+| Trying a structure on situations, noting where qualities pull apart | Software Engineering Institute, Architecture Tradeoff Analysis Method | Practice for software, carried over by us |
+| Comparing with a reference in words | Stuart Pugh, *Total Design* (1991) | A known method, not read again |
+
+The number of criteria and situations, the ranges and the kinds of answer are our own judgement.
 
 ---
 
@@ -432,7 +537,7 @@ Describe each as a line of steps, not as a drawing, unless drawings are asked fo
 | What has to be true for it | | | |
 | How hard to take back | | | |
 
-Every column has something under "what gets worse". An alternative without a drawback has not been thought through. Limits of technology or law that are confirmed hold for all; one that breaks them is marked so, not hidden.
+Every column has something under "what gets worse". An alternative without a drawback has not been thought through. Limits of technology or law that are confirmed hold for all; one that breaks them is marked so, not hidden. If two or more stay in the race and the choice is disputed or costly: `compare-options.md`.
 
 ## 5. Recommendation
 One sentence: **keep · take away · change one part · go another way**, and why it serves the goal best. Then: what is given up; **when the other choice would win**; the assumption on which most rests and the smallest way to check it before building. If two are close, say so, and name what decides.
@@ -474,6 +579,205 @@ Booking a meeting room. **Goal** (given): "Rooms are booked and stand empty; tha
 Leave out what was not asked. A needless step that harms people now is also a finding with a level; the rest of this page has no levels.
 
 **Sources:** overlooking what could be taken away: Gabrielle Adams, Benjamin Converse, Andrew Hales and Leidy Klotz, "People systematically overlook subtractive changes", Nature 592 (2021). Judging one design or several: Maryam Tohidi, William Buxton, Ronald Baecker and Abigail Sellen, "Getting the Right Design and the Design Right" (CHI 2006); there it was users who judged, carried over to reviewers by us. The order take out, combine, rearrange, simplify: common in work improvement, see Art Smalley, "The Art of Lean" (Lean Enterprise Institute). Excess friction against justified friction: Cass Sunstein, "Sludge Audits" (Behavioural Public Policy). Read as abstracts or pages. The breaks, the table and the rules are our own.
+
+---
+
+## File: `scripts/compare_options.py`
+
+```python
+#!/usr/bin/env python3
+"""Turn a comparison of designs round: does the choice stand when importance or doubtful cells change? Standard library only.
+
+  python compare_options.py options.json [--json result.json]      exit code 1 if something is missing, 2 if the file cannot be read
+
+{"reference": "today", "options": ["today", "A", "B"],
+ "musts": [{"name": "works by keyboard", "source": "contract, annex 2", "results": {"today": "holds", "A": "holds", "B": "fails"}}],
+ "criteria": [{"name": "sees a clash before saving", "importance": "decisive | important | minor", "why": "each one cancels a class",
+               "cells": {"A": {"is": "much better", "basis": "measured", "seen": "test of 3 May, 6 of 6"},
+                         "B": {"is": ["same", "better"], "basis": "judgement", "seen": "the clash is a colour only"}}}],
+ "views": {"support": {"sees a clash before saving": "minor"}}}
+Results of a must: holds, fails, not known. "is", against the reference: much worse, worse, same, better, much better, or a range of two.
+Basis: measured, observed elsewhere, constraint, judgement, not known (then "is" is left out: anything is possible).
+The reference has no cells. "views": how somebody else sees the importance; what is not named stays.
+The words are turned into marks only to find what turns the order. No totals are printed: they would look like a measurement.
+"""
+import json, pathlib, sys
+
+WORDS = {"much worse": -2, "worse": -1, "same": 0, "better": 1, "much better": 2}
+LEVELS, SPACINGS = ("minor", "important", "decisive"), ((1, 2, 4), (1, 2, 3), (1, 3, 9))
+BASIS, RESULTS = ("measured", "observed elsewhere", "constraint", "judgement", "not known"), ("holds", "fails", "not known")
+
+
+class Wrong(Exception):
+    pass
+
+
+def span(cell):
+    """The lowest and highest mark a cell allows."""
+    if cell.get("basis") == "not known":
+        return (-2, 2)
+    words = cell["is"] if isinstance(cell["is"], list) else [cell["is"]]
+    marks = [WORDS[w] for w in words]
+    return (min(marks), max(marks))
+
+
+def faults(d):
+    out, options = [], d["options"]
+    if len(options) < 2 or len(set(options)) != len(options):
+        out.append("two options or more, each with its own name")
+    if d.get("reference") not in options:
+        out.append("the reference is one of the options")
+    for m in d.get("musts", []):
+        if not str(m.get("source") or "").strip():
+            out.append("must '%s': no source; without one it is a wish and belongs to the criteria" % m.get("name"))
+        for o in options:
+            if m.get("results", {}).get(o) not in RESULTS:
+                out.append("must '%s', %s: holds, fails or not known" % (m.get("name"), o))
+    names = [c.get("name") for c in d["criteria"]]
+    if not names or None in names or len(set(names)) != len(names):
+        out.append("one criterion or more, each with its own name")
+    for c in d["criteria"]:
+        if c.get("importance") not in LEVELS:
+            out.append("criterion '%s': decisive, important or minor" % c.get("name"))
+        if not str(c.get("why") or "").strip():
+            out.append("criterion '%s': why it is that important" % c.get("name"))
+        for o in options:
+            if o == d.get("reference"):
+                continue
+            x, at = c.get("cells", {}).get(o), "'%s', %s" % (c.get("name"), o)
+            if not isinstance(x, dict) or x.get("basis") not in BASIS:
+                out.append("%s: a cell with its basis (%s)" % (at, ", ".join(BASIS)))
+                continue
+            words = x.get("is") if isinstance(x.get("is"), list) else [x.get("is")]
+            if x["basis"] != "not known" and (len(words) not in (1, 2) or any(w not in WORDS for w in words)):
+                out.append("%s: one of %s, or a range of two" % (at, ", ".join(WORDS)))
+            if x["basis"] != "not known" and not str(x.get("seen") or "").strip():
+                out.append("%s: what was seen" % at)
+    for who, view in d.get("views", {}).items():
+        out += ["view of %s: '%s' is no criterion with a level" % (who, k) for k, v in view.items() if k not in names or v not in LEVELS]
+    return out
+
+
+def leaders(options, spans, weights, push=None):
+    """Who leads. push = (criterion or None for all, option): there the option gets its lowest mark, the others their highest."""
+    total = {}
+    for o in options:
+        total[o] = 0
+        for c, w in weights.items():
+            low, high = spans[c][o]
+            pushed = push and push[0] in (None, c)
+            total[o] += w * (low + high if not pushed else 2 * low if o == push[1] else 2 * high)
+    top = max(total.values())
+    return [o for o in options if total[o] == top]
+
+
+def study(d):
+    ref = d["reference"]
+    out = {o: [m["name"] for m in d.get("musts", []) if m["results"][o] == "fails"] for o in d["options"]}
+    unknown = {o: [m["name"] for m in d.get("musts", []) if m["results"][o] == "not known"] for o in d["options"]}
+    spans = {c["name"]: {o: (0, 0) if o == ref else span(c["cells"][o]) for o in d["options"]} for c in d["criteria"]}
+    level = {c["name"]: LEVELS.index(c["importance"]) for c in d["criteria"]}
+    live = [o for o in d["options"] if not out[o]]
+    r = {"out": {o: m for o, m in out.items() if m}, "to check": {o: m for o, m in unknown.items() if m and o in live}, "live": live}
+    if not live:
+        return dict(r, verdict="none", leads=[], turns=[])
+    alike = [c for c in spans if len({spans[c][o] for o in live}) == 1 and spans[c][live[0]][0] == spans[c][live[0]][1]]
+    r["alike"] = alike if len(live) > 1 else []
+
+    def weigh(levels, spacing=SPACINGS[0]):
+        return {c: spacing[n] for c, n in levels.items()}
+    base = leaders(live, spans, weigh(level))
+    r["leads"], r["would lead"] = base, [o for o in leaders(d["options"], spans, weigh(level)) if o in r["out"]]
+    r["beaten"] = {b: a for b in live for a in live if a != b and all(spans[c][a][0] >= spans[c][b][1] for c in spans)
+                   and any(spans[c][a][0] > spans[c][b][1] for c in spans)}
+    if len(live) == 1:
+        return dict(r, verdict="only one left", turns=[], hangs={}, all_doubts=[])
+    if len(base) > 1:
+        return dict(r, verdict="close", turns=[], hangs={}, all_doubts=[])
+    tries = [("all criteria count the same", "importance", {c: 1 for c in spans}, None)]
+    tries += [("other distances between the levels", "importance", weigh(level, s), None) for s in SPACINGS[1:]]
+    hangs = {}
+    for c in spans:
+        if c in alike:
+            continue
+        if level[c] < 2:
+            tries.append(("'%s' counts more" % c, "importance", weigh(dict(level, **{c: level[c] + 1})), None))
+        if level[c] > 0:
+            tries.append(("'%s' counts less" % c, "importance", weigh(dict(level, **{c: level[c] - 1})), None))
+        without = leaders(live, spans, dict(weigh(level), **{c: 0}))
+        if without != base:
+            hangs[c] = without
+        if any(spans[c][o][0] != spans[c][o][1] for o in live):
+            tries.append(("the doubt in '%s' goes against %s" % (c, base[0]), "cell", weigh(level), (c, base[0])))
+    for who, view in d.get("views", {}).items():
+        tries.append(("the importance as %s sees it" % who, "importance", weigh(dict(level, **{k: LEVELS.index(v) for k, v in view.items()})), None))
+    turns = []
+    for what, kind, weights, push in tries:
+        now = leaders(live, spans, weights, push)
+        if now != base and (what, kind, now) not in turns:
+            turns.append((what, kind, now))
+    every = leaders(live, spans, weigh(level), (None, base[0]))
+    return dict(r, verdict="depends" if turns else "firm", turns=turns, hangs=hangs, tried=len(tries), all_doubts=every if every != base else [])
+
+
+def show(d, r):
+    names = lambda x: " and ".join(x)
+    for o, m in r["out"].items():
+        print("OUT       %s: fails %s%s" % (o, names(m), "; it would have led, so say this first" if o in r.get("would lead", []) else ""))
+    for o, m in r["to check"].items():
+        print("TO CHECK  %s: not known whether it holds: %s; only a condition can recommend it" % (o, names(m)))
+    if r["verdict"] == "none":
+        print("NONE      every option fails a must. Do not recommend the least bad one.")
+        return
+    for c in r["alike"]:
+        print("ALIKE     '%s' does not tell the options apart: name it, decide nothing by it" % c)
+    for b, a in r["beaten"].items():
+        print("BEATEN    %s: nowhere better than %s, somewhere worse" % (b, a))
+    if r["verdict"] == "only one left":
+        print("LEFT      %s is the only one that holds every must. That does not make it good: look at it against %s." % (r["leads"][0], d["reference"]))
+    elif r["verdict"] == "close":
+        print("CLOSE     %s lead together. Take the one easier to undo, or try them." % names(r["leads"]))
+    else:
+        print("LEADS     %s" % r["leads"][0])
+        for what, kind, now in r["turns"]:
+            print("TURNS     %s -> %s (%s)" % (what, names(now), "ask who owns the goal" if kind == "importance" else "find this out"))
+        for c, now in r["hangs"].items():
+            print("HANGS ON  '%s': without it %s; so this criterion and its cells have to be right" % (c, names(now)))
+        if r["all_doubts"]:
+            print("DOUBTS    all of them against %s at once -> %s" % (r["leads"][0], names(r["all_doubts"])))
+        print("%-9s %s" % (r["verdict"].upper(), "none of %d single changes turns it" % r["tried"] if r["verdict"] == "firm" else "on the lines marked TURNS"))
+    cells = [c["cells"][o]["basis"] for c in d["criteria"] for o in r["live"] if o != d["reference"]]
+    weak = sum(b in ("judgement", "not known") for b in cells)
+    if cells:
+        print("RESTS ON  %d of %d cells are judgement or not known%s" % (weak, len(cells), ": firm here means firm in opinion, not proven" if 2 * weak > len(cells) else ""))
+    print("This works out what follows from the entries. Whether they are true was not checked.")
+
+
+def main(argv):
+    if not argv or argv[0] in ("-h", "--help"):
+        print(__doc__)
+        return 0 if argv else 2
+    try:
+        d = json.loads(pathlib.Path(argv[0]).read_text(encoding="utf-8"))
+        if not isinstance(d, dict) or not isinstance(d.get("options"), list) or not isinstance(d.get("criteria"), list):
+            raise Wrong("it needs options and criteria")
+        missing = faults(d)
+    except (OSError, ValueError, TypeError, AttributeError, Wrong) as why:
+        print("%s cannot be read as a comparison: %s" % (argv[0], why))
+        return 2
+    if missing:
+        print("\n".join("MISSING   " + m for m in missing))
+        return 1
+    r = study(d)
+    show(d, r)
+    if "--json" in argv[1:-1]:
+        pathlib.Path(argv[argv.index("--json") + 1]).write_text(json.dumps(dict({"script": "compare_options.py", "input": argv[0]}, **r), indent=1, ensure_ascii=False), encoding="utf-8")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))
+```
 
 ---
 

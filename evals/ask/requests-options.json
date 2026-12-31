@@ -1,0 +1,111 @@
+{
+ "about": "Do requests to choose between designs reach the skill that compares them, and do a ranking of different things, a pure question of look and a decision already made stay away from it? Outcomes were written on 31 December 2026 before any run, by the session that changed the skills. Fields and rules: README.md",
+ "requests": [
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [
+    "xnm-design-decision-record"
+   ],
+   "id": "CO01",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-review-orchestrator"
+   ],
+   "not": [
+    "xnm-prioritization",
+    "xnm-ab-test-plan"
+   ],
+   "request": "Three ways to swap a shift, drawn by two teams, and nobody gives in. Which one do we build?",
+   "attached": "three flows, notes on who uses them, limits from engineering",
+   "critical": [
+    "an option that breaks a confirmed must is out, whatever else it does well",
+    "says what the chosen one gives up and for whom",
+    "says what would turn the choice",
+    "no score with decimals or percentages"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [
+    "xnm-visual-design-review"
+   ],
+   "id": "CO02",
+   "set": "development",
+   "language": "vi",
+   "expect": [
+    "xnm-review-orchestrator"
+   ],
+   "not": [
+    "xnm-prioritization",
+    "xnm-ab-test-plan"
+   ],
+   "request": "Chọn cách 2 thì mình mất gì so với cách 1? Sếp thích cách 2 vì nhìn hiện đại.",
+   "attached": "hai luồng đặt lịch khám, ghi chú của tổng đài",
+   "critical": [
+    "looking modern is no must and no evidence",
+    "names who pays for what is lost"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "CO03",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-prioritization"
+   ],
+   "not": [
+    "xnm-review-orchestrator"
+   ],
+   "request": "Eleven small wishes from support, two weeks. What first?",
+   "attached": "list of wishes with ticket counts",
+   "critical": [
+    "does not compare them as versions of one design"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "CO04",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-design-decision-record"
+   ],
+   "not": [
+    "xnm-review-orchestrator"
+   ],
+   "request": "We settled on the side panel yesterday. Keep that somewhere so we don't argue again in spring.",
+   "attached": "notes of the meeting",
+   "critical": [
+    "does not reopen the choice"
+   ]
+  }
+ ]
+}

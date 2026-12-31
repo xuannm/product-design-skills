@@ -1,6 +1,6 @@
 ---
 name: xnm-review-orchestrator
-description: "Route and run a design review: choose the review skills that fit, run them, merge the findings into one report, find what causes them and what to improve; judge the solution itself. Use when asked to review a design and no single review skill is named, why a design does not work, whether it serves the business goal, which steps are needless, or what a simpler way would be. Not for work outside review (xnm), research conclusions (xnm-research-review) or for sending approved findings to the team (xnm-review-publisher)."
+description: "Route and run a design review: choose the review skills that fit, run them, merge the findings into one report, find what causes them and what to improve; judge the solution itself; choose between several designs of one thing. Use when asked to review a design and no single review skill is named, which option to take and what it gives up, why a design does not work, whether it serves the business goal, which steps are needless, or what a simpler way would be. Not for work outside review (xnm), research conclusions (xnm-research-review) or for sending approved findings to the team (xnm-review-publisher)."
 user-invocable: false
 ---
 
@@ -32,7 +32,7 @@ Work these out from the material and the request; state in one line what you ass
 1. **Channel and industry:** mobile app, web, or a channel an industry pack adds. The industry decides the pack each skill applies.
 2. **Stage:** exploration (flow not fixed) · fixing the flow · finishing the UI · before dev handover · after release.
 3. **Inputs:** Figma links with node-ids (UX, UI), translation Excel, specs, use cases, test or analytics data, brand or client guideline.
-4. **Goal:** release blockers · full review · compare options · is this the right solution, what can go, what else could one do (`references/solution-critique.md`, no chain of skills needed) · prepare a critique · one specific area.
+4. **Goal:** release blockers · full review · which of several designs to take (`references/compare-options.md`, no chain of skills needed) · is this the right solution, what can go, what else could one do (`references/solution-critique.md`, no chain of skills needed) · prepare a critique · one specific area.
 5. **Markets and languages** (right to left, the law that applies).
 6. **Depth:** the user's word, or what was picked already. Neither, and it is a screen or more: the depth picker (`depth.md` of `xnm`), then wait. The column "It holds for" says which one to advise.
 

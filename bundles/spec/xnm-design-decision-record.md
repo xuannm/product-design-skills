@@ -30,7 +30,7 @@ Written for any industry. One is named or shown (`--fintech`, `Industry: health`
 ## Process
 1. **Decide whether it deserves a record.** Record a decision when it is hard to reverse, was disputed, departs from a pattern or a guideline, trades one user group or goal against another, or rests on evidence that may change. Routine choices that follow the design system need none.
 2. **State the question** as one sentence that could have been answered differently: "Do we ask for the account before or after showing the price?"
-3. **List the options** actually considered, at least two, each with what it would mean for the user and what it would cost. Include "do nothing" where it was a real option.
+3. **List the options** actually considered, at least two, each with what it would mean for the user and what it would cost. Include "do nothing" where it was a real option. An option that was out because it broke a must stands with that must and its source, also if it was best for the rest. Not compared yet: `compare-options.md` in the references of `xnm-review-orchestrator`.
 4. **Attach the evidence** to each option, with its source and its strength:
    | Strength | Meaning |
    |---|---|
@@ -42,7 +42,7 @@ Written for any industry. One is named or shown (`--fintech`, `Industry: health`
    Evidence that argues against the chosen option is recorded too.
 5. **Record the decision:** the option chosen, the reason in two or three sentences, and the trade-off accepted, in plain words: what was given up, and for whom.
 6. **Record who decided and how:** the person with the authority, those consulted, the date, and anyone who disagreed and why. A decision nobody owned is recorded as `not decided`.
-7. **State what would reopen it:** the conditions under which the decision should be looked at again (a metric below a value, a new regulation, a technical limit removed, a date).
+7. **State what would reopen it:** the conditions under which the decision should be looked at again (a metric below a value, a new regulation, a technical limit removed, a date, somebody ranking what matters differently, if that would have turned the choice).
 8. **Say what you expect,** if the decision rests on an insight others will use again, was disputed, or is costly to undo: who will do what differently, the value now, which result would show it wrong, when to look. Afterwards compare, find the link that broke, and propose what it changes in the insight: `references/prediction-and-result.md`. A routine decision gets no prediction.
 9. **Link it:** to the screens (frame names and node IDs), to the requirements (`REQ-`), to review findings, to the changes that implement it (`CHG-` in `xnm-design-change-log`), and to earlier decisions it replaces.
 10. **Give it an ID** that is never reused (`DEC-001`) and a status: `proposed`, `decided`, `superseded by DEC-…`, `reversed`. A record is never edited to say something else: a new record supersedes it.

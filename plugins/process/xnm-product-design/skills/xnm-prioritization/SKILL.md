@@ -1,6 +1,6 @@
 ---
 name: xnm-prioritization
-description: "Rank a given list of items (problems, findings, ideas, features) with an explicit method and criteria. Use when a team must choose what to do first. Not for placing work on a timeline with themes and owners (xnm-ux-roadmap) or deciding the direction (xnm-ux-strategy)."
+description: "Rank a given list of items (problems, findings, ideas, features) with an explicit method and criteria. Use when a team must choose what to do first. Not for choosing between designs of the same thing (xnm-review-orchestrator), placing work on a timeline with themes and owners (xnm-ux-roadmap) or deciding the direction (xnm-ux-strategy)."
 user-invocable: false
 ---
 
@@ -45,9 +45,9 @@ State which method is used and why it fits the context and the team.
 Confidence in RICE is a planning figure of the team: fix before scoring which percentage stands for which kind of evidence, and keep the level from `xnm-research-review` (strong to insufficient) in words beside it. It never becomes a statement about the research.
 
 ## Process
-1. Agree the criteria and the scale, with a definition for each score value, before scoring anything.
+1. Agree the criteria and the scale, with a definition for each score value, before scoring anything. Each criterion once: two names for one thing count it twice.
 2. Score each item, writing the evidence beside each score. A score with no evidence is marked as a guess, and its confidence lowered.
-3. Rank, then look at the result critically: does anything rank high only through one generous guess? What changes if the least certain scores move by one step?
+3. Rank, then look at the result critically: does anything rank high only through one generous guess? What changes if the least certain scores move by one step, or if a criterion counts more or less? Items closer than that are level: say so, no decimals.
 4. Note dependencies that override the ranking.
 5. Record what was decided and what was dropped; a choice that is costly, disputed or hard to undo with `xnm-design-decision-record`.
 
