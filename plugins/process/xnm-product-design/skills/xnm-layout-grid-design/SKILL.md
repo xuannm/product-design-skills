@@ -50,12 +50,12 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 6. **Define regions and templates** for each kind of page: where navigation, header, primary content, secondary content and actions sit, what scrolls and what stays, and how regions collapse on smaller windows.
 7. **Define density modes** if the product needs them: comfortable and compact, as a change of spacing and row-height tokens, not of the grid.
 8. **Set sizing rules for components:** heights on the base unit (32, 40, 48), text on a 4 px baseline rhythm, icons in fixed boxes (16, 20, 24).
-9. **Document the exceptions allowed** (optical alignment of icons, full-bleed media) so that everything else can be held to the system.
+9. **Document the exceptions allowed** (optical alignment of icons, full-bleed media) so that everything else can be held to the system. Where a correction by eye belongs: `foundations-together.md` in the references of `xnm-design-system-foundations`.
 
 ## Rules
 | Code | Rule |
 |---|---|
-| LAY-01 | All spacing comes from the scale; no values between its steps |
+| LAY-01 | All spacing comes from the scale; no values between its steps, save for the documented exceptions of step 9 |
 | LAY-02 | Space within a group is smaller than space between groups, at every level |
 | LAY-03 | Each window class has a defined grid: columns, margins, gutters |
 | LAY-04 | Elements align to column edges and to each other; each screen has few alignment lines |

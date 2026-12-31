@@ -49,13 +49,13 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 6. **Bind everything to variables and styles:** colour, spacing, radius and type from the foundations; no local values. Set up variable collections and modes to match the token tiers and themes in `xnm-design-tokens`.
 7. **Make it findable:** descriptions with synonyms on each component ("dropdown, select, picker"), a cover and index page, consistent thumbnails.
 8. **Test before publishing:** insert each component, change every property, resize it, fill it with long and short content, switch every mode; fix anything that breaks or needs detaching.
-9. **Publish with discipline:** work on a branch or a draft page; publish in batches with notes on what changed and whether action is needed; never rename or delete a published component or property without the deprecation steps in `xnm-design-system-governance`.
+9. **Publish with discipline:** work on a branch or a draft page; publish in batches with notes on what changed and whether action is needed; two supported majors are two libraries (`living-system.md` in the references of `xnm-design-system-governance`); never rename or delete a published component or property without the deprecation steps in `xnm-design-system-governance`.
 10. **Watch usage:** library analytics for inserts and detaches; a high detach rate on a component is a defect report.
 
 ## Rules
 | Code | Rule |
 |---|---|
-| LIB-01 | Component and property names match the code library |
+| LIB-01 | Component and property names match the code library; what exists on one side only is listed with the reason |
 | LIB-02 | Every component page follows one layout and links to the specification and the code |
 | LIB-03 | Internal building blocks are hidden from the published assets |
 | LIB-04 | Components resize and reflow by layout rules without being detached |
@@ -74,7 +74,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 | Resizing | Fixed-width button; longer label overflows | Hugs its label, fills when asked, wraps at a set maximum |
 | Values | Local hex colours and typed spacing | Variables for every value; modes for light and dark |
 | Finding | Search for "dropdown" returns nothing | `Select` described as "dropdown, picker, combobox" |
-| Publishing | Silent publish that renames a property and breaks 300 instances | Release notes; old property kept and marked deprecated for two releases |
+| Publishing | Silent publish that renames a property and breaks 300 instances | Release notes; old property kept and marked deprecated until the stated major |
 | Feedback | Nobody knows what is detached | Monthly look at detach rates; the top three fixed |
 
 ## Output

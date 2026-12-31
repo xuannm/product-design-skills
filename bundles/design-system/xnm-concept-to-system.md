@@ -37,7 +37,7 @@ Look for a system before making one: token files, variables, a library, a brand 
 | Traces of one: repeated values, no names | **C**, from `inventory` | What is used most is kept, unless the concept says otherwise |
 | A sound system and a wish to "modernise" | **A** | Nothing until the need is known. Say that it is sound, and what shows it |
 
-An approved system is not replaced because another would look better. Whoever asks for a new look on top of it gets B, and the reason and the cost of a change as a separate proposal for its owner. The user's word goes before this table. If two systems are found, ask which one counts.
+An approved system is not replaced because another would look better. Whoever asks for a new look on top of it gets B, and the reason and the cost of a change as a separate proposal for its owner. The user's word goes before this table. If two systems are found, ask which one counts; if they are to be joined: `living-system.md` in the references of `xnm-design-system-governance`, part 5.
 
 For A and B read `references/existing-system.md`. For C read `references/decisions.md`.
 
@@ -132,11 +132,11 @@ Try in this order, and stop at the first that works:
 2. An existing part with other content, or two existing parts together.
 3. An existing property used for the first time here.
 4. A new value for an existing property (a variant, a size).
-5. A new semantic token that points to an existing primitive.
+5. A new semantic token that points to an existing raw value.
 6. A new component made from existing tokens.
-7. A new primitive.
+7. A new raw value (reference token).
 
-From 4 on it is a change to the system: need, at least two places or a strong reason for one, and who decides.
+From 4 on it is a change to the system: need, at least two places or a strong reason for one, and who decides. A new shared component asks for more: `new-or-not.md` in the references of `xnm-component-spec`, also for replacing and forking.
 
 **Nothing to add** is a good answer: show the existing part filled in for this case.
 
@@ -173,7 +173,7 @@ One file, `tokens.json`, is the source. Everything else is written from it and n
 | JavaScript, frameworks | `--to js`: names that point to the CSS properties | yes, a file |
 | Tools that want plain values | `--to flat`: every mode resolved | yes, a file |
 | Figma | `--to figma`: collections, modes, variables, aliases, names for code, styles | **a plan only** |
-| iOS, Android | from the flat file with the team's own tool; px become pt or dp | no |
+| iOS, Android | from the flat file with the team's own tool; sizes become pt or dp, text sp on Android and scaling text styles on iOS | no |
 
 ## Into Figma
 With a connection that may write, and after the user named the file: create collections and modes, then primitives, then semantic with aliases, then component tokens; text and effect styles; then components with properties of the same names as in `components.json`. Read back what is there and compare counts, modes and five values. Only then say it is in Figma, with the file and the numbers.

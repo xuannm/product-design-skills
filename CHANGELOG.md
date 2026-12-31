@@ -17,6 +17,13 @@ A review, a process and a service go deeper, the look is judged and chosen with 
 
 Everything in detail:
 
+- **Design systems in depth:** the hard questions of a running system each have a page that is opened only for them, in the skills that exist; no new skill and no kit of parts.
+  - Architecture: what each layer answers for and what may depend on what; building on somebody else's library; foundations that fit each other, and when the eye goes before the number (`xnm-design-system-foundations`).
+  - Tokens: one role or two, what may point to what, themes inside themes, brand and dark mode on the same token, right value with the wrong meaning (`xnm-design-tokens`).
+  - Components: properties or slots, several axes of states, what users of a part may rely on; reuse, compose, extend, replace, fork or new, and how to answer a proposal (`xnm-component-spec`).
+  - Patterns: what becomes standard, how binding a rule is, several for one problem (`xnm-pattern-library`). Platforms: what stays the same, what belongs to the platform (`xnm-theming-multibrand`).
+  - Running it: who decides, exceptions and floors, trade-offs, design and code that drift apart, large replacements, two supported majors, joining two systems, use against good use; the audit follows a fault to where it began and looks for accessibility that got worse (`xnm-design-system-governance`).
+  - Corrected: three uses are a sign and no law; names in design and code agree for what both have, the rest is listed; the time an old version lives follows its slowest users and not "two releases"; contrast is a dimension of its own beside light and dark; the lint no longer reports large text, disabled controls or well spaced small targets as failures of WCAG. New codes DSF-08, TOK-11, CMP-11, PAT-09, THM-11, DSG-14 and DSG-15. Read and argued, checked by an independent reading, not yet tried on tasks.
 - **Arranged by what you have to decide:** the kinds of advantage by where they lie, the position by four decisions, the questions to practised people by what the design needs. Nothing left out, sources as before.
 - **Licences named:** `LICENSE` lists the two test samples that come from others, with their own licences.
 - **Places that told different things now agree:** waiting for an answer in BPMN, a process drawn as it is, asking about prices, questions inside a measured task, length of lines on a phone, few customers who stay, going on as now.

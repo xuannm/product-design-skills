@@ -35,7 +35,7 @@ Look for a system before making one: token files, variables, a library, a brand 
 | Traces of one: repeated values, no names | **C**, from `inventory` | What is used most is kept, unless the concept says otherwise |
 | A sound system and a wish to "modernise" | **A** | Nothing until the need is known. Say that it is sound, and what shows it |
 
-An approved system is not replaced because another would look better. Whoever asks for a new look on top of it gets B, and the reason and the cost of a change as a separate proposal for its owner. The user's word goes before this table. If two systems are found, ask which one counts.
+An approved system is not replaced because another would look better. Whoever asks for a new look on top of it gets B, and the reason and the cost of a change as a separate proposal for its owner. The user's word goes before this table. If two systems are found, ask which one counts; if they are to be joined: `living-system.md` in the references of `xnm-design-system-governance`, part 5.
 
 For A and B read `references/existing-system.md`. For C read `references/decisions.md`.
 

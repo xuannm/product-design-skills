@@ -1,6 +1,6 @@
 ---
 name: xnm-theming-multibrand
-description: "Design how one design system serves several brands, products or modes: what is shared, what a theme may change, the theme contract, and how a new theme is created and tested. Use for multi-brand, white-label, dark mode or density needs. Not for the token tiers themselves (xnm-design-tokens) or adding dark mode to one product (xnm-concept-to-system)."
+description: "Design how one design system serves several brands, products, platforms or modes: what is shared, what a theme may change, the theme contract, and how a new theme is created and tested. Use for multi-brand, white-label, dark mode, density, or web with iOS and Android. Not for the token tiers themselves (xnm-design-tokens) or adding dark mode to one product (xnm-concept-to-system)."
 user-invocable: false
 ---
 
@@ -29,9 +29,10 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
    | Dimension | Typical values | Changes |
    |---|---|---|
    | Brand | A, B, customer-defined | Colours, typefaces, radius, some imagery |
-   | Colour mode | Light, dark, high contrast | Colour roles, elevation |
+   | Colour mode | Light, dark | Colour roles, elevation |
+   | Contrast | Standard, increased | Text, line and focus roles, in light **and** dark |
    | Density | Comfortable, compact | Spacing and size tokens |
-   | Platform | Web, iOS, Android | Platform conventions, type, units |
+   | Platform | Web, iOS, Android | Values: units, type sizes. Behaviour differs too, so a platform is more than a theme: `references/across-platforms.md` |
    A component's look is the combination of one value per dimension, resolved through tokens.
    One collection for each reason to change; how to keep the modes from multiplying, and limits of the plan: `formats-and-figma.md` in the references of `xnm-design-tokens`. A look for a season or a campaign is a few values and pictures for a stated time, no library.
 2. **Decide what is shared and what may vary.**
@@ -46,6 +47,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 4. **Design the reference themes** (at least two that differ strongly) alongside the components, so that hidden assumptions (white backgrounds, a single radius, text on brand colour being white) surface early.
 5. **Define how a theme is made:** start from a small set of inputs (brand colours, typeface, radius, density) and derive scales and roles by rule; then adjust by hand where the rule fails; then run the checks.
 6. **Define the checks for every theme:** all contract tokens present; contrast pairs pass in every mode; every component renders in every state without clipping with the theme's typeface; focus ring visible on every surface; status colours distinguishable from brand colours; visual comparison of all components against the reference.
+   A theme inside another on one page, and brand and mode on the same token: `roles-and-dependencies.md` in the references of `xnm-design-tokens`.
 7. **Decide switching:** when the theme is chosen (build time or run time), how the user's system setting for dark mode and contrast is followed, how a preference is stored, and that no flash of the wrong theme appears on load.
 8. **Set limits for customer-made themes:** which inputs they may set, automatic contrast correction or refusal, a preview, and what stays under the system's control.
 9. **Plan upkeep:** a new token or component must be supplied for every theme before release; themes are versioned with the system.
@@ -54,14 +56,15 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 | Code | Rule |
 |---|---|
 | THM-01 | Dimensions of variation are independent and combine through tokens |
-| THM-02 | Themes change token values only; structure, behaviour and accessibility of components are shared |
+| THM-02 | Themes change token values only; structure, behaviour and accessibility of components are shared. Platforms keep their own habits, by `across-platforms.md` |
 | THM-03 | A written theme contract lists required tokens and the constraints every theme must meet |
-| THM-04 | Every theme passes the contrast pairs in every colour mode |
+| THM-04 | Every theme passes the contrast pairs in every colour mode and contrast setting |
 | THM-05 | At least two strongly different themes are maintained as references and tested with every component |
 | THM-06 | Status colours keep their meaning and stay distinguishable from brand colours in every theme |
 | THM-07 | The user's system preference for dark mode and contrast is followed unless the user chooses otherwise |
 | THM-08 | A new token or component ships with values for every supported theme |
 | THM-10 | Where the brand's colour comes near a status colour, the status keeps its meaning and the two are told apart by more than colour |
+| THM-11 | Differences between platforms are listed with their reason; meaning, words, order and rights are the same on all |
 | THM-09 | Customer-made themes are limited to stated inputs and cannot break contrast minimums |
 
 ## Weak and strong
