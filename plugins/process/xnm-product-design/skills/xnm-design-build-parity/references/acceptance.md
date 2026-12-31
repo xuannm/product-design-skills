@@ -34,6 +34,15 @@ A workbook kept by hand counts dangers, main scenarios and gaps from 02-Baseline
 
 Points of what was tested say nothing about the rest; the share that was tested always stands beside them. Not tested, blocked and not applicable are never passed. No forecast of saved time, no "98 % pixel perfect". The answer is a recommendation; the person responsible accepts.
 
+## The list for whoever repairs it
+It is read without the report beside it. **Go through the agreed conditions, not through the findings:** each half of each condition ("saved, and within six minutes") is shown, or has its line, also when the pictures show no defect.
+
+`No. | seen, in which build and how often | what it must do (which condition) | closed when, with the number agreed | who | by when`
+
+- "Closed when" asks neither more nor less than what was agreed. Anything stricter is marked as a wish.
+- No date or no name in the material: an open place that somebody has to fill, before it is sent.
+- What we saw little of (few people, one place, one device) stands in the summary for those who decide.
+
 **For a manager,** five to eight lines: the recommendation and its reason · how much was looked at · open by severity, against the last build · causes with many places · what is not known · the next two steps.
 
 ---

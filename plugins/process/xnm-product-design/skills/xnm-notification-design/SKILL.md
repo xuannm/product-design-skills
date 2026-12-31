@@ -45,6 +45,7 @@ Whether it should be a message at all, or a line at the place: `where-it-opens.m
    Events the user caused themselves a moment ago are confirmed in the interface, not by notification.
 3. **Choose the channel** by urgency and by where the user is. One event, one channel by default; fall back to a second channel only when the first was not seen and the event still matters.
    **Several people, one event** (family, team, on call): one person is asked, not all told. Only an answer counts as taken ("I'm on it"), never sent, delivered or opened; no answer in a stated time: the next person, then a defined last step. The others see who has it. A yes without a result runs out and is asked again; it ends with an outcome.
+   **Harm that comes faster than the chain:** add up what passes until somebody can act: time to answer, every wait before the next person, the way there. Longer than the time until harm: call several at once, or the one who can act first together with the one who can solve it; one takes over, the others see it and may stand down only then. Reckon it for the worst week too: first person silent, the nearest away. A gap that is left stands in the table of calls itself, not in a note beside it.
    **Where a missed message does harm,** push alone is not enough: it can be switched off, silenced or not arrive. Add a second channel (call, text) that is tested at set-up, show who cannot be reached now, and report the source's own silence, which else looks like "all is well". What may break through silent mode is the platform's and the person's decision (iOS critical alerts need Apple's approval; Android asks for permission from version 13 on, and the app cannot raise a channel's importance later): check, do not promise.
    Seen or dealt with in one place, it disappears in the others. What is over is taken back or marked as over, not left standing. Two messages never contradict each other: the newer state replaces the older message.
    **People busy with demanding work** (dispatch, support, clinics): when it may come, how they get back to the step they left, too many alarms: parts 4 and 5 of `demanding-work.md` in the references of `xnm-cognitive-walkthrough-goms`.
@@ -72,6 +73,7 @@ Whether it should be a message at all, or a line at the place: `where-it-opens.m
 | NTFD-09 | Seen on one device is seen on all; badges tell the truth |
 | NTFD-11 | An event several people receive has one owner at a time, a visible taking-over and a next person after a stated time |
 | NTFD-12 | Where a miss does harm: a second tested channel, a sign for silence of the source, and wording that says what is known ("possible"); false alarms are counted beside missed ones |
+| NTFD-13 | Where harm has a time: the longest chain, with every wait and the way there, stays below that time whoever is on duty; else several are called at once |
 | NTFD-10 | Promotional messages are separate from service messages and need their own consent where the law asks |
 
 ## Weak and strong

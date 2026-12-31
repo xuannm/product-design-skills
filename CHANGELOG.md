@@ -6,6 +6,8 @@ Versions have three numbers: the last for corrections, the middle when something
 
 - **Tokens, CSS export:** a dark part in a light page, a light part in a dark one, a brand inside a theme and the other way round now get the right colours, in any order and depth. `token_tool.py export --to css` writes this by itself; before, only marks on the whole page worked. **What looks different in the file:** the first mode has a mark too (`:root, [data-theme="light"]`), tokens that follow a mode stand in blocks of their own after the modes and no longer in `:root {`, and names that begin with `--_` are switches of the file. Names and values of tokens are the same, and marks on `<html>` work as before. `token_bridge.py` reads the new form back, and `:root, [data-theme="light"]` of other files as the first mode.
 
+- **After a round of graded tasks:** a process between two organisations is drawn as two sides with named messages, and an answer that comes too late gets a way of its own, also without BPMN (`xnm-business-process-model`). Alarms where harm comes faster than the chain of calls ring several people at once (NTFD-13). A figure that moved is held against the group that lived with the change for the whole time, and every figure of the text against its table (`xnm-behavior-analytics-review`). The list for whoever repairs a build goes through each half of each agreed condition, with name and date (`xnm-design-build-parity`).
+
 ## 1.8.1 (2026-12-31)
 
 Follows 1.7.0. The number 1.8.0 stood in the repository for some hours and was never released; whoever got it there receives everything with this version.

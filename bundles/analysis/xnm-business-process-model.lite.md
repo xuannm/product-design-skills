@@ -35,6 +35,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
    - exceptions: what happens when a step fails or an outcome is "no"; they are part of the process, not noise;
    - loops: where work goes back, and what stops the loop;
    - what nobody decides: no answer comes, somebody cancels or changes it midway, there are several at once. Read `references/beyond-the-happy-path.md` and ask it of each step that waits, commits or handles more than one;
+   - **two organisations, or anybody whose work is not ours to direct:** each side is a process of its own with its own start and end; what passes between them is a named message, never one line of work running through both. Read "Between organisations" in `references/bpmn-in-depth.md`, also when nobody asked for BPMN;
    - messages, deadlines or changes of data drive the process, or BPMN is asked for: `references/events-and-bpmn.md`, with the symbols the script draws.
 5. **Record what the diagram cannot show**, in the step table: the input and output of each step, the system used, the rule applied (`xnm-business-rules-decision-model`), and for an as-is process the time taken and the waiting time where known. Use only figures the source gives; otherwise leave the cell empty and list the question.
 6. **Analyse** an as-is process: count the handovers between lanes, find the waits, the rework loops, the steps done twice, the decisions made late, the steps with no owner. For a to-be process, say for each change which finding it answers. Today and the goal both there, or "what is missing": `references/gap-analysis.md`.
@@ -154,7 +155,7 @@ Go through the steps and ask only what can really happen there and changes who d
 **In BPMN** a wait is not a decision: an event-based gateway, or a timer on the edge of the task (`events-and-bpmn.md`). The decisions "Answer in 2 days?" below are for the plain activity diagram.
 
 ## Nobody answers
-Ask at every step that waits for a person, another organisation or a system.
+Ask at every step that waits for a person, another organisation or a system. The other side is an organisation: also "Between organisations" in `bpmn-in-depth.md`; whoever stops waiting tells the partner.
 
 | Ask | Then in the model |
 |---|---|
@@ -163,7 +164,7 @@ Ask at every step that waits for a person, another organisation or a system.
 | Who takes over when the person is away or has left? | A step in the lane of the role that takes over |
 | Does silence mean yes, no, or nothing? | An outcome of its own. Silence is not drawn as a yes unless a rule says so |
 | What is held meanwhile (a room, an amount, a place), and when is it let go? | A step "Release …" on the way out |
-| What if the answer comes after the time is over? | A line in the table: accepted, refused, or starts anew |
+| What if the answer comes after the time is over? | It happened before, or something was let go meanwhile: a way of its own in the picture, from the late answer to its end, with what the other side is told. Else a line in the table: accepted, refused, or starts anew |
 | A system does not answer: did it do the work or not? | "Outcome known?" before a second try, so that nothing is paid or sent twice |
 
 ## Somebody stops or changes it midway

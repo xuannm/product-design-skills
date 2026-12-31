@@ -7,7 +7,7 @@ Go through the steps and ask only what can really happen there and changes who d
 **In BPMN** a wait is not a decision: an event-based gateway, or a timer on the edge of the task (`events-and-bpmn.md`). The decisions "Answer in 2 days?" below are for the plain activity diagram.
 
 ## Nobody answers
-Ask at every step that waits for a person, another organisation or a system.
+Ask at every step that waits for a person, another organisation or a system. The other side is an organisation: also "Between organisations" in `bpmn-in-depth.md`; whoever stops waiting tells the partner.
 
 | Ask | Then in the model |
 |---|---|
@@ -16,7 +16,7 @@ Ask at every step that waits for a person, another organisation or a system.
 | Who takes over when the person is away or has left? | A step in the lane of the role that takes over |
 | Does silence mean yes, no, or nothing? | An outcome of its own. Silence is not drawn as a yes unless a rule says so |
 | What is held meanwhile (a room, an amount, a place), and when is it let go? | A step "Release …" on the way out |
-| What if the answer comes after the time is over? | A line in the table: accepted, refused, or starts anew |
+| What if the answer comes after the time is over? | It happened before, or something was let go meanwhile: a way of its own in the picture, from the late answer to its end, with what the other side is told. Else a line in the table: accepted, refused, or starts anew |
 | A system does not answer: did it do the work or not? | "Outcome known?" before a second try, so that nothing is paid or sent twice |
 
 ## Somebody stops or changes it midway
