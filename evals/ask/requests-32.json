@@ -1,0 +1,134 @@
+{
+ "about": "Do requests about dashboards reach the page on dashboards, and stay apart from choosing measures, reading numbers and a single chart? Outcomes were written on 31 December 2026 before any run, by the session that changed the skills. Fields and rules: README.md",
+ "requests": [
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [
+    "xnm-visual-hierarchy-design",
+    "xnm-states-and-feedback-design"
+   ],
+   "id": "DB01",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-data-visualization-design"
+   ],
+   "not": [
+    "xnm-ux-metrics-heart"
+   ],
+   "request": "The lab managers open this overview every morning and nobody can say what it tells them. Rework it.",
+   "attached": "one page with 18 tiles",
+   "critical": [
+    "the kind follows from what the managers do after looking",
+    "the arrangement has a reason taken from their questions, not from a usual layout"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [
+    "xnm-states-and-feedback-design"
+   ],
+   "id": "DB02",
+   "set": "held-out",
+   "language": "vi",
+   "expect": [
+    "xnm-data-visualization-design"
+   ],
+   "not": [
+    "xnm-ux-metrics-heart",
+    "xnm-behavior-analytics-review"
+   ],
+   "request": "Trang tổng quan của đội kho cứ đầu tháng là báo giảm 80%, ai cũng hoảng. Sửa cách hiển thị giúp mình.",
+   "attached": "một ảnh màn hình",
+   "critical": [
+    "the unfinished month is named as the likely cause and compared with the same part elapsed",
+    "the target is the one for this date"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [
+    "xnm-states-and-feedback-design"
+   ],
+   "id": "DB03",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-data-visualization-design"
+   ],
+   "not": [
+    "xnm-notification-design"
+   ],
+   "request": "Screen on the wall for the people who watch our pumps. What should be on it when nothing is wrong?",
+   "attached": "",
+   "critical": [
+    "a calm state that also shows that data is arriving",
+    "a stopped source is unknown, not healthy"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "DB04",
+   "set": "held-out",
+   "language": "en",
+   "expect": [
+    "xnm-ux-metrics-heart"
+   ],
+   "not": [
+    "xnm-data-visualization-design"
+   ],
+   "request": "We want to know whether the new booking step helps people. What should we count?",
+   "attached": "",
+   "critical": [
+    "few measures, with one that must not get worse"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "DB05",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-data-visualization-design"
+   ],
+   "not": [],
+   "request": "One line chart of water use by week. The axis starts at 900, is that all right?",
+   "attached": "",
+   "critical": [
+    "answers for the one chart, without a dashboard method"
+   ]
+  }
+ ]
+}

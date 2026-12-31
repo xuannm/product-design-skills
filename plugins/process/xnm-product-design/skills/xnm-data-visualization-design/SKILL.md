@@ -1,6 +1,6 @@
 ---
 name: xnm-data-visualization-design
-description: "Design charts, dashboards, data tables and grids. Charts: the form from the question, axes, scales, colour, labels, accessible alternative. Tables people work in: columns, sorting, filters, pages or lazy loading, selection, bulk actions, editing, export, small screens. Use for numbers that people decide by, admin lists and large tables. Not for choosing which metrics to track (xnm-ux-metrics-heart) or for analysing the data (xnm-ux-statistics)."
+description: "Design charts, dashboards, data tables and grids. Charts: the form from the question, axes, scales, colour, labels, accessible alternative. Dashboards: kind, rank of key figures, arrangement, fair comparisons, filters. Tables people work in: columns, sorting, filters, pages or lazy loading, selection, bulk actions, editing, export, small screens. Use for numbers that people decide by, admin lists and large tables. Not for choosing which metrics to track (xnm-ux-metrics-heart) or for analysing the data (xnm-ux-statistics)."
 user-invocable: false
 ---
 
@@ -28,7 +28,7 @@ Use without asking what the project has said about its technology and design sys
 After saving, deleting or sending, a person sees where it stands as far as that is confirmed: on its way, done, refused, not known. Accepted or sent is never shown as done; what is confirmed is said plainly, with no waiting state nobody needs. The earlier place is as it was, and there is a way on. What others must not learn is protected by the design itself (who sees or hears it, what stays on the device, who gets it), not by a note. Unasked, think through what this task can really meet: nothing there, loading, failed, too much, not allowed, broken off, no answer after a change. The three to seven that matter go into the result as a variant, a state or a short note, not as a screen each; a first idea gets two or three in a line. Name what a service would have to offer for it; invent nothing it does not. The whole list: `xnm-abnormal-case-finder`; how a state looks and reads: `xnm-states-and-feedback-design`.
 
 ## Which kind
-A table that people search, filter, select in or edit, an admin list, a grid: read `references/data-tables.md` and work with that; the rest of this skill is for charts and dashboards. No chart where nobody asked for one.
+A table that people search, filter, select in or edit, an admin list, a grid: read `references/data-tables.md` and work with that. A page of several figures that people come back to, new or to be judged: read `references/dashboards.md` first; the steps below then serve its single charts. One chart needs neither. No chart where nobody asked for one.
 
 ## Inputs
 - The audience, what they decide with this data, and how often they look.
@@ -63,7 +63,7 @@ A table that people search, filter, select in or edit, an admin list, a grid: re
 6. **Write the text.** A title that states the finding or the question; axis labels with units; the time range, source and last update; a note for anything missing or estimated.
 7. **Design the states:** no data, loading, partial data, a single point, extreme outliers, very long labels, negative values.
 8. **Design the interaction** only where it helps: hover or tap for exact values, filter and time range, drill-down to detail. Everything shown on hover is also reachable by keyboard and touch.
-9. **Compose the dashboard.** The most important number first; related charts grouped; consistent time range and filters across the page; no more than fits one question set, with the rest a level down.
+9. **Several views on one page:** `references/dashboards.md`: kind, rank of the figures, arrangement, comparisons, filters.
 10. **Provide the accessible alternative:** a text summary of the main finding, a data table or download, sufficient contrast (3:1) for the marks needed to read the chart, and keyboard access to data points when the chart is interactive.
 11. **Design the tables** that sit beside charts: text left-aligned, numbers right-aligned with tabular figures and the same decimals, headers aligned with their columns, a fixed header, sort shown on the column, and row height by density.
 
@@ -102,7 +102,7 @@ A table that people search, filter, select in or edit, an admin list, a grid: re
 ## Audience, decision, frequency of use
 ## Questions and the one-sentence answers
 ## Per view: question · form and reason · fields · axes and scales · colour · title and labels · interaction · states
-## Dashboard layout and shared filters
+## Dashboard: kind · questions and acts · role of each figure · arrangement and its reason · comparisons · reach of filters · the five days
 ## Tables: columns, alignment, sorting, density
 ## Accessible alternative per chart
 ## Open questions about the data (freshness, gaps, definitions)
