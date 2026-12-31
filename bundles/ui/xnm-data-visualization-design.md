@@ -30,7 +30,7 @@ Use without asking what the project has said about its technology and design sys
 After saving, deleting or sending, a person sees where it stands as far as that is confirmed: on its way, done, refused, not known. Accepted or sent is never shown as done; what is confirmed is said plainly, with no waiting state nobody needs. The earlier place is as it was, and there is a way on. What others must not learn is protected by the design itself (who sees or hears it, what stays on the device, who gets it), not by a note. Unasked, think through what this task can really meet: nothing there, loading, failed, too much, not allowed, broken off, no answer after a change. The three to seven that matter go into the result as a variant, a state or a short note, not as a screen each; a first idea gets two or three in a line. Name what a service would have to offer for it; invent nothing it does not. The whole list: `xnm-abnormal-case-finder`; how a state looks and reads: `xnm-states-and-feedback-design`.
 
 ## Which kind
-A table that people search, filter, select in or edit, an admin list, a grid: read `references/data-tables.md` and work with that. A page of several figures that people come back to, new or to be judged: read `references/dashboards.md` first; the steps below then serve its single charts. One chart needs neither. No chart where nobody asked for one.
+A table that people search, filter, select in or edit, an admin list, a grid: read `references/data-tables.md` and work with that. A page of several figures that people come back to, new or to be judged: read `references/dashboards.md` first; the steps below then serve its single charts. One chart needs neither. If step 2 does not settle the form, figures could mislead, or a chart is to be judged: open `references/choosing-and-judging.md`. No chart where nobody asked for one.
 
 ## Inputs
 - The audience, what they decide with this data, and how often they look.
@@ -51,9 +51,9 @@ A table that people search, filter, select in or edit, an admin list, a grid: re
    | How is one quantity distributed? | Histogram or box plot |
    | Exact values, many attributes | Table |
    | Where? | Map, only when location is the point |
-   Avoid 3D, dual axes with different scales, and gauges that spend space on one number.
-3. **Set axes and scales honestly.** Bars start at zero. Lines may start elsewhere when the change matters more than the size, with the axis clearly labelled. Time runs left to right at even intervals. Same measure, same scale across small charts that are compared.
-4. **Reduce to the data.** Remove borders, heavy gridlines, backgrounds, redundant legends. Label series directly at the line or bar where possible. Round numbers to what the decision needs; state units once.
+   Exact values: position and length before angle, area and colour. A pattern among many: colour may win. Avoid 3D, dual axes and gauges.
+3. **Set axes and scales honestly.** Bars start at zero. Lines may start elsewhere, but that enlarges a change too: fit the range to the change that matters and label it. Time runs at even intervals. Same measure, same scale across small charts that are compared.
+4. **Reduce to the data.** Remove borders, heavy gridlines, backgrounds. Label series directly, not in a legend, where possible. Round to what the decision needs; units once.
 5. **Use colour to mean something.**
    | Data | Palette |
    |---|---|
@@ -62,12 +62,12 @@ A table that people search, filter, select in or edit, an admin list, a grid: re
    | Above and below a midpoint | Two hues diverging from a neutral |
    | One thing to notice | Grey for all, one colour for the focus |
    Keep one colour per category across the whole product. Never rely on colour alone: add direct labels, shapes or patterns, and check with simulated colour vision deficiency.
-6. **Write the text.** A title that states the finding or the question; axis labels with units; the time range, source and last update; a note for anything missing or estimated.
+6. **Write the text.** A title that states the finding or the question; axis labels with units; time range, source and last update; a note for anything missing or estimated.
 7. **Design the states:** no data, loading, partial data, a single point, extreme outliers, very long labels, negative values.
-8. **Design the interaction** only where it helps: hover or tap for exact values, filter and time range, drill-down to detail. Everything shown on hover is also reachable by keyboard and touch.
-9. **Several views on one page:** `references/dashboards.md`: kind, rank of the figures, arrangement, comparisons, filters.
+8. **Design the interaction** only where it helps: hover or tap for exact values, filter and time range, drill-down to detail. Everything shown on hover is reachable by keyboard and touch.
+9. **Several views on one page:** `references/dashboards.md`.
 10. **Provide the accessible alternative:** a text summary of the main finding, a data table or download, sufficient contrast (3:1) for the marks needed to read the chart, and keyboard access to data points when the chart is interactive.
-11. **Design the tables** that sit beside charts: text left-aligned, numbers right-aligned with tabular figures and the same decimals, headers aligned with their columns, a fixed header, sort shown on the column, and row height by density.
+11. **Design the tables** that sit beside charts: text left, DVZ-11, headers aligned with their columns and fixed, sort shown on the column.
 
 ## Rules
 | Code | Rule |
@@ -109,6 +109,51 @@ A table that people search, filter, select in or edit, an admin list, a grid: re
 ## Accessible alternative per chart
 ## Open questions about the data (freshness, gaps, definitions)
 ```
+
+---
+
+## File: `references/choosing-and-judging.md`
+
+# Choosing and judging a chart
+
+Rules for the cases the table in the skill does not settle: which form, does it mislead, is it good. An ordinary bar or line chart needs only rules 4 to 7.
+
+**When two rules pull apart,** the earlier line wins: 1 true and readable by everybody · 2 answers the question · 3 as exact as the decision needs · 4 easy to read · 5 looks good or is remembered.
+
+## Rules
+| Code | When | Do | Unless | Check |
+|---|---|---|---|---|
+| DVZ-21 | the main value needs a form | carry it by the highest that is free: position on one scale, length, angle, area, strength of colour. Kinds: place, then hue, then shape | the reader needs the pattern among many values (matrix, map: colour may win) or the parts of one whole (stack, small pie, labelled) | say which: exact value or pattern |
+| DVZ-22 | size stands for a value | put the value into the area; the radius follows its square root | – | twice the value, twice the area |
+| DVZ-23 | a rate, an average or a small group is shown | name the base and the number of cases; few cases: show each as a dot | – | can a reader tell 4 of 5 from 400 of 500? |
+| DVZ-24 | groups are joined, classes or a period chosen, values smoothed | make the choice another reasonable way: by group, other class width, one period earlier | – | the conclusion turns: show both, or say it at the chart |
+| DVZ-25 | the axis does not start at zero | dots or a line, not bars; fit the range to the change that matters and state it | – | a sign for the break does not repair it: read the size of the change off the picture, compare with the figures |
+| DVZ-26 | uncertainty could change the decision | a dot with an interval, a forecast with a band, and say what the band is | lay readers: counts, "3 of 10". No interval known: say so, draw none | averages with intervals are not bars |
+| DVZ-27 | lines or kinds are too many to follow | one in question: colour it, the rest grey. Whole courses compared: small charts, same scale | few lines compared at the same moment stay together | each can be named without going back to a key |
+| DVZ-28 | a rare, dense or interactive form is tempting | first two simple charts | they cannot answer it, and readers return often or get one line on how to read it | the finding and any warning are visible without hover or click |
+| DVZ-29 | two things move together | say "together with" | a study shows the cause | no "because" in title, arrow or note |
+
+Calculation behind these: `xnm-ux-statistics`. Periods, targets and totals: parts 6 and 7 of `dashboards.md`.
+
+## More questions, more forms
+| Question | Form | Not when |
+|---|---|---|
+| What changed between two moments? | two joined dots per item, or slopes | only the change counts: sorted bars of the difference |
+| How far from the target? | bar with a mark; many units: difference from zero, sorted | target and value differ in period or selection |
+| Who rose or fell in rank? | lines of rank, one or two in colour | distances matter: rank hides them |
+| How did the mix change? | 100 % columns, the part in question on the baseline; many periods: a line per share | the total changed too: show it beside |
+| What made up the change? | waterfall | the parts do not add up |
+
+## Judge it
+Go down the order of priority; a fault high up is not made good further down, and there is no total score. For line 2, somebody who does not know the chart says in one sentence what it shows, without the title: it should be the intended sentence. Nobody there: say that the reading is your own. A finding names the place, what a reader would wrongly believe, and the repair. Good as it is: say so.
+
+## Sources
+The findings behind the rules; the rest is judgement from practice.
+- DVZ-21: Cleveland and McGill 1984, repeated by Heer and Bostock 2010, https://homes.cs.washington.edu/~jheer/files/2010-MTurk-CHI.pdf; kinds and amounts, Munzner, https://cs.ubc.ca/~tmm/talks/vad/VAD-marks.pdf; the exception, partly the authors' judgement, Bertini and others 2020, https://arxiv.org/abs/2008.11310
+- DVZ-25: Correll and others 2020, lines enlarge a change as bars do, https://arxiv.org/abs/1907.02035
+- DVZ-26: Correll and Gleicher 2014, https://pmc.ncbi.nlm.nih.gov/articles/PMC6214189; counts, Franconeri and others 2021, https://www.psychologicalscience.org/publications/visual-data-communication.html
+- DVZ-27: Javed and others 2010, https://cs.au.dk/~elm/pdf/multilinevis.pdf
+- Showing it to somebody else: makers overrate what others see, Xiong and others 2020, https://visualcognition.psych.northwestern.edu/publications/XiongCurse2020.pdf
 
 ---
 

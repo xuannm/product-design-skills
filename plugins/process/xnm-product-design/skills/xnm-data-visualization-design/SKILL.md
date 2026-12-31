@@ -28,7 +28,7 @@ Use without asking what the project has said about its technology and design sys
 After saving, deleting or sending, a person sees where it stands as far as that is confirmed: on its way, done, refused, not known. Accepted or sent is never shown as done; what is confirmed is said plainly, with no waiting state nobody needs. The earlier place is as it was, and there is a way on. What others must not learn is protected by the design itself (who sees or hears it, what stays on the device, who gets it), not by a note. Unasked, think through what this task can really meet: nothing there, loading, failed, too much, not allowed, broken off, no answer after a change. The three to seven that matter go into the result as a variant, a state or a short note, not as a screen each; a first idea gets two or three in a line. Name what a service would have to offer for it; invent nothing it does not. The whole list: `xnm-abnormal-case-finder`; how a state looks and reads: `xnm-states-and-feedback-design`.
 
 ## Which kind
-A table that people search, filter, select in or edit, an admin list, a grid: read `references/data-tables.md` and work with that. A page of several figures that people come back to, new or to be judged: read `references/dashboards.md` first; the steps below then serve its single charts. One chart needs neither. No chart where nobody asked for one.
+A table that people search, filter, select in or edit, an admin list, a grid: read `references/data-tables.md` and work with that. A page of several figures that people come back to, new or to be judged: read `references/dashboards.md` first; the steps below then serve its single charts. One chart needs neither. If step 2 does not settle the form, figures could mislead, or a chart is to be judged: open `references/choosing-and-judging.md`. No chart where nobody asked for one.
 
 ## Inputs
 - The audience, what they decide with this data, and how often they look.
@@ -49,9 +49,9 @@ A table that people search, filter, select in or edit, an admin list, a grid: re
    | How is one quantity distributed? | Histogram or box plot |
    | Exact values, many attributes | Table |
    | Where? | Map, only when location is the point |
-   Avoid 3D, dual axes with different scales, and gauges that spend space on one number.
-3. **Set axes and scales honestly.** Bars start at zero. Lines may start elsewhere when the change matters more than the size, with the axis clearly labelled. Time runs left to right at even intervals. Same measure, same scale across small charts that are compared.
-4. **Reduce to the data.** Remove borders, heavy gridlines, backgrounds, redundant legends. Label series directly at the line or bar where possible. Round numbers to what the decision needs; state units once.
+   Exact values: position and length before angle, area and colour. A pattern among many: colour may win. Avoid 3D, dual axes and gauges.
+3. **Set axes and scales honestly.** Bars start at zero. Lines may start elsewhere, but that enlarges a change too: fit the range to the change that matters and label it. Time runs at even intervals. Same measure, same scale across small charts that are compared.
+4. **Reduce to the data.** Remove borders, heavy gridlines, backgrounds. Label series directly, not in a legend, where possible. Round to what the decision needs; units once.
 5. **Use colour to mean something.**
    | Data | Palette |
    |---|---|
@@ -60,12 +60,12 @@ A table that people search, filter, select in or edit, an admin list, a grid: re
    | Above and below a midpoint | Two hues diverging from a neutral |
    | One thing to notice | Grey for all, one colour for the focus |
    Keep one colour per category across the whole product. Never rely on colour alone: add direct labels, shapes or patterns, and check with simulated colour vision deficiency.
-6. **Write the text.** A title that states the finding or the question; axis labels with units; the time range, source and last update; a note for anything missing or estimated.
+6. **Write the text.** A title that states the finding or the question; axis labels with units; time range, source and last update; a note for anything missing or estimated.
 7. **Design the states:** no data, loading, partial data, a single point, extreme outliers, very long labels, negative values.
-8. **Design the interaction** only where it helps: hover or tap for exact values, filter and time range, drill-down to detail. Everything shown on hover is also reachable by keyboard and touch.
-9. **Several views on one page:** `references/dashboards.md`: kind, rank of the figures, arrangement, comparisons, filters.
+8. **Design the interaction** only where it helps: hover or tap for exact values, filter and time range, drill-down to detail. Everything shown on hover is reachable by keyboard and touch.
+9. **Several views on one page:** `references/dashboards.md`.
 10. **Provide the accessible alternative:** a text summary of the main finding, a data table or download, sufficient contrast (3:1) for the marks needed to read the chart, and keyboard access to data points when the chart is interactive.
-11. **Design the tables** that sit beside charts: text left-aligned, numbers right-aligned with tabular figures and the same decimals, headers aligned with their columns, a fixed header, sort shown on the column, and row height by density.
+11. **Design the tables** that sit beside charts: text left, DVZ-11, headers aligned with their columns and fixed, sort shown on the column.
 
 ## Rules
 | Code | Rule |

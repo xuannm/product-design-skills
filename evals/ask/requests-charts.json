@@ -1,0 +1,79 @@
+{
+ "about": "Do requests about the form and the honesty of a chart reach the skill for charts, and stay apart from the calculation itself? Outcomes were written on 31 December 2026 before any run, by the session that changed the skill. Fields and rules: README.md",
+ "requests": [
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "CH01",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-data-visualization-design"
+   ],
+   "not": [
+    "xnm-ux-statistics"
+   ],
+   "request": "Bubbles for the revenue of our 14 regions, and people say the big ones look far too big. What is going on?",
+   "attached": "a picture of the bubble chart",
+   "critical": [
+    "asks or checks whether the value was put into the radius",
+    "offers a form that compares the regions more exactly"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [
+    "xnm-ux-statistics",
+    "xnm-behavior-analytics-review"
+   ],
+   "id": "CH02",
+   "set": "held-out",
+   "language": "en",
+   "expect": [
+    "xnm-data-visualization-design"
+   ],
+   "not": [],
+   "request": "Waiting time fell overall, yet every clinic says theirs went up. Can I show the board this one line?",
+   "attached": "a line chart and a table by clinic and month",
+   "critical": [
+    "names the changed mix as a possible reason and does not let the one line stand alone"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "CH03",
+   "set": "held-out",
+   "language": "en",
+   "expect": [
+    "xnm-ux-statistics"
+   ],
+   "not": [
+    "xnm-data-visualization-design"
+   ],
+   "request": "Is the difference between 41 of 60 and 52 of 65 more than chance?",
+   "attached": "",
+   "critical": [
+    "an interval or a test, no chart design"
+   ]
+  }
+ ]
+}
