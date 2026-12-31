@@ -381,7 +381,7 @@ Read for unit economics, "does it pay per customer", pricing, plans and packages
 |---|---|---|
 | what they pay now, lost and won offers, discounts given | real choices | only those who came |
 | talk about the last purchase: who approved, from which budget, against what | how it is decided, words | not how many |
-| "What would you pay?", steps of price, choice tasks (conjoint) | differences between groups and packages | too high: in 77 studies with consumer goods by about 21% on average, indirect ways more than direct ones. The spread is wide, so it is no figure to take off |
+| "What would you pay?", steps of price, choice tasks (conjoint, with a specialist) | differences between groups and packages | too high: in 77 studies with consumer goods by about 21% on average, indirect ways more than direct ones. The spread is wide, so it is no figure to take off |
 | four questions on too cheap and too dear | which prices seem odd | not how many buy |
 | a real offer, new customers first | acts | needs numbers and time. Different prices for the same thing at the same time: law and trust first |
 
@@ -497,7 +497,7 @@ For the possibility that leads: who loses by it? What is their cheapest answer (
 - **Easy to undo:** choose soon and learn by doing. **Hard to undo** (a name, a price promise, moving customers, a long contract): the conditions that bring it down are shown first, or the step is made smaller.
 - **Release in stages:** what is spent now, what must be seen by which day to go on, and **what makes us stop**, written while nobody is in love with it yet.
 - Two are level: say so, and name the one fact that would part them.
-- Then test the actions against each other: does each help another, does one undo another, which present work ends? If nothing ends, nothing was chosen.
+- Then test the actions against each other: does each help another, does one undo another, which present work ends? If nothing ends, nothing was chosen, unless going on as now was the choice: then say which requests are refused.
 
 The person with the authority decides; the choice is kept with `xnm-design-decision-record`.
 

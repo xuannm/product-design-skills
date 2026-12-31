@@ -530,7 +530,7 @@ A warm-up question may be closed. An open question about the last time is not le
 | Loaded words | "the annoying form", "our improved search" | neutral name |
 | Two in one | "fast and easy" | two items |
 | Solution in the question | "Would a reminder help?" | "What happened the last time you forgot?" |
-| Guess about the future | "Would you pay for…" | what they paid, did or gave up last time |
+| Guess about the future | "Would you pay for…" | what they paid, did or gave up last time. A price study may ask it to compare groups or packages, never as a forecast (`price-and-unit.md` of `xnm-ux-strategy`) |
 | Priming | the concept, the brand or the problem is named before the open questions | open questions first, the concept last |
 | Order | the same version always first; the general rating after a list of complaints | change the order; general before particular |
 | Wish to please | "Do you check your data regularly?"; the maker of the design asks; the boss listens | normalise ("some people do, others never get to it"), ask for the last case, neutral person |

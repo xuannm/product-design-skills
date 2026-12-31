@@ -93,7 +93,7 @@ Look at the result, as a picture, before delivering: no label cut, every outcome
 ## Checks
 | Code | Check | Level |
 |---|---|---|
-| BPM-01 | One start trigger; every path reaches an end; no step is a dead end | C |
+| BPM-01 | One start trigger (in BPMN for each pool that is drawn open); every path reaches an end; no step is a dead end. As-is: a break that really happens stays in the picture and is a finding about the process, not a fault of the model | C |
 | BPM-02 | Every step is in the lane of the participant who does it; no step sits on a line between lanes | M |
 | BPM-03 | Every decision is a question, and each outgoing line carries its outcome; the outcomes cover every case | C |
 | BPM-04 | Every fork has its join, or the model says why the branches never meet | M |
@@ -150,6 +150,8 @@ The steps feed `xnm-use-case-model` (each step a system supports is a candidate 
 Yes, no and "goes wrong" are usually drawn. What is missing is what nobody decides: silence, a change of mind, and more than one of something. Open this page for every to-be process, and for an as-is process where people say "that depends" or "we sort it out by phone".
 
 Go through the steps and ask only what can really happen there and changes who does what. Three cases that matter are better than a full list. **The answer comes from the people who own the process:** a period, a limit or a right that no source gives is an open question, never a number of your own.
+
+**In BPMN** a wait is not a decision: an event-based gateway, or a timer on the edge of the task (`events-and-bpmn.md`). The decisions "Answer in 2 days?" below are for the plain activity diagram.
 
 ## Nobody answers
 Ask at every step that waits for a person, another organisation or a system.
@@ -557,7 +559,7 @@ The result is a diagram with its tables for people to agree on, not a file that 
 | BPM-19 | Every event names what joins it to its case, and what happens when it is missing, late, repeated or out of order, or is listed as not decided | M; C for money, rights or safety |
 | BPM-20 | Events that can compete have a stated winner and an answer for the loser | M |
 | BPM-21 | Every effect outside has a way back or a named point of no return | M; C for money, rights or safety |
-| BPM-22 | Splits and joins match; the walk leaves no marker waiting or behind | C |
+| BPM-22 | Splits and joins match; the walk leaves no marker waiting or behind; as-is: as in BPM-01 | C |
 | BPM-23 | In BPMN: pools, message flows, interrupting and not interrupting events mean what the table says | M |
 
 **Sources:** OMG, BPMN 2.0.2, for the meaning of the symbols; B. Silver, BPMN Method and Style, for named end states; A. Brandolini, EventStorming, for events and "whenever"; W. van der Aalst for soundness. The wording and the checks are our own.

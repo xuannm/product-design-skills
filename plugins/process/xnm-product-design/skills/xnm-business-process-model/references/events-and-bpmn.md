@@ -89,7 +89,7 @@ The result is a diagram with its tables for people to agree on, not a file that 
 | BPM-19 | Every event names what joins it to its case, and what happens when it is missing, late, repeated or out of order, or is listed as not decided | M; C for money, rights or safety |
 | BPM-20 | Events that can compete have a stated winner and an answer for the loser | M |
 | BPM-21 | Every effect outside has a way back or a named point of no return | M; C for money, rights or safety |
-| BPM-22 | Splits and joins match; the walk leaves no marker waiting or behind | C |
+| BPM-22 | Splits and joins match; the walk leaves no marker waiting or behind; as-is: as in BPM-01 | C |
 | BPM-23 | In BPMN: pools, message flows, interrupting and not interrupting events mean what the table says | M |
 
 **Sources:** OMG, BPMN 2.0.2, for the meaning of the symbols; B. Silver, BPMN Method and Style, for named end states; A. Brandolini, EventStorming, for events and "whenever"; W. van der Aalst for soundness. The wording and the checks are our own.

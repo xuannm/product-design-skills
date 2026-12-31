@@ -17,6 +17,7 @@ A review, a process and a service go deeper, the look is judged and chosen with 
 
 Everything in detail:
 
+- **Places that told different things now agree:** waiting for an answer in BPMN, a process drawn as it is, asking about prices, questions inside a measured task, length of lines on a phone, few customers who stay, going on as now.
 - **One composition, many shapes:** `xnm-visual-hierarchy-design` has a page for screens that must be good, not only whole, in every window: name the relation a composition lives on, find other means for the focal point when size and room are gone, weigh balance anew, change the arrangement where a relation breaks and not where something overflows, keep the order of distances, give the widths between phone and desktop a composition of their own, and criticise all widths in one row. It also covers another amount (none, one, a few, many, very many) and another situation, and when a screen has to stand still. `xnm-typography-system` says how sizes follow the window and still zoom; the look before a screen goes out includes one width in the middle.
 - **Pictures of its own instead of generated diagrams** in the README, and a new page, [the method in pictures](docs/method.md): how a request is read, how skills hand on their results, look first and then ask, what a finding consists of, and who judges a design, each with the reason.
 - **The example drawn anew:** the sign-up screen now belongs to a product, shows the error in words and does not end with the button ([case](docs/examples/case-sign-up/README.md)).

@@ -61,7 +61,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 | LAY-02 | Space within a group is smaller than space between groups, at every level |
 | LAY-03 | Each window class has a defined grid: columns, margins, gutters |
 | LAY-04 | Elements align to column edges and to each other; each screen has few alignment lines |
-| LAY-05 | Lines of running text stay within 45 to 75 characters |
+| LAY-05 | Lines of running text stay within 45 to 75 characters (on a phone from about 35) |
 | LAY-06 | Content has a maximum width on large windows |
 | LAY-07 | Each page template states what scrolls, what stays fixed, and how regions collapse |
 | LAY-08 | Component heights and icon boxes sit on the base unit |

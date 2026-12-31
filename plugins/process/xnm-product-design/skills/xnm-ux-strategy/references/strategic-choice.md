@@ -48,7 +48,7 @@ For the possibility that leads: who loses by it? What is their cheapest answer (
 - **Easy to undo:** choose soon and learn by doing. **Hard to undo** (a name, a price promise, moving customers, a long contract): the conditions that bring it down are shown first, or the step is made smaller.
 - **Release in stages:** what is spent now, what must be seen by which day to go on, and **what makes us stop**, written while nobody is in love with it yet.
 - Two are level: say so, and name the one fact that would part them.
-- Then test the actions against each other: does each help another, does one undo another, which present work ends? If nothing ends, nothing was chosen.
+- Then test the actions against each other: does each help another, does one undo another, which present work ends? If nothing ends, nothing was chosen, unless going on as now was the choice: then say which requests are refused.
 
 The person with the authority decides; the choice is kept with `xnm-design-decision-record`.
 

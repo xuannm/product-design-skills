@@ -236,12 +236,14 @@ People who do the work now and whom colleagues ask when it gets difficult; years
 | Novice | "What would somebody in their first month have done here?" |
 | Turn | "What would have made you do something else?" |
 
+"What would" is allowed here because it is about the case just told, not about the future (exception to INT-04).
+
 ## 3. What experience adds (15 minutes)
 Choose three or four, each with "When was the last time?":
 
 | About | Ask |
 |---|---|
-| Before and after | "Have you come into a situation and known how it got there and where it was heading?" |
+| Before and after | "Tell me about a time when you came in and knew at once how it got there and where it was heading." |
 | The whole | "What do you keep an eye on all the time, whatever you are doing?" |
 | Noticing | "What catches your eye that others pass by?" |
 | Ways of one's own | "How do you get it done with less effort than the instructions say?" |

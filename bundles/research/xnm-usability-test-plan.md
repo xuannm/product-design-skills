@@ -225,7 +225,7 @@ For a test of demanding work: several things to watch, interruptions, decisions 
 - **The worst hour,** built with people of the trade: how many cases, which calls, which rare event. A quiet screen proves nothing.
 - **Same tasks and order for both designs,** or the order changed from person to person.
 - **Thinking aloud** is itself a second task: not while load, time or noticing is measured.
-- **Freezing, questions and ratings disturb** too: not all in one run. Put the most important measure first.
+- **Freezing, questions and ratings disturb** too: not all in one run, and task time and success come from a run without questions inside the task. Put the most important measure first.
 - **With people really at work:** never interrupt or freeze real cases that can do harm. Simulation, or watching and asking afterwards.
 
 ## What the result may say
