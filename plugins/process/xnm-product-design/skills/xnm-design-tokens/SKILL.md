@@ -33,7 +33,7 @@ Use without asking what the project says about its technology and design system 
    |---|---|---|---|
    | Reference (primitive) | Raw values with neutral names | `color.blue.600 = #2563EB` | Semantic tokens only |
    | Semantic (alias) | A role, pointing to a reference token | `color.action.primary = {color.blue.600}` | Components and screens |
-   | Component | A decision for one component, pointing to a semantic token | `button.primary.background = {color.action.primary}` | That component only |
+   | Component | A decision for one component, pointing to a semantic token; named `component.variant.property.state` | `button.primary.background = {color.action.primary}` | That component only |
    Take only the tiers the project needs: raw values and roles are enough for one product. A sound set is called sound; a missing component tier is no fault.
    Components and screens never use reference tokens directly. Add component tokens only where a component must differ from the semantic default or be themed on its own.
 2. **Set the naming pattern** and keep it in one order, for example `category.role.variant.state`:
@@ -47,25 +47,27 @@ Use without asking what the project says about its technology and design system 
 3. **List the token types** and their units: colour, dimension, font family, font weight, line height, letter spacing, duration, easing, shadow, border, plus composite types for typography and shadow.
 4. **Model themes and modes** as different values for the same semantic names. Reference tokens are shared; a theme is a mapping. Keep the dimensions separate (colour mode, density, brand) so that they combine without a token per combination.
 5. **Write the values** with a description for each semantic token: what it is for and what it must not be used for.
-6. **Define the pipeline.** One source of truth in a platform-neutral format (JSON in the Design Tokens Community Group format or similar); design-tool variables and code outputs (CSS custom properties, platform resources) are generated from it or synchronised with it, with a stated direction. Units are converted per platform (px to rem, dp, pt).
+6. **Define the pipeline.** One source of truth in a platform-neutral format (JSON in the Design Tokens Community Group format or similar); design-tool variables and code outputs (CSS custom properties, platform resources) are generated from it or synchronised with it, with a stated direction. Units are converted per platform (sizes: px to dp or pt; text to the unit that follows the person's setting: rem on the web, sp on Android, text styles that scale on iOS).
 7. **Plan change.** Tokens are an interface: adding is safe; renaming and removing are breaking changes and follow the deprecation steps in `xnm-design-system-governance`.
-8. **Check the set.** With files: `python scripts/token_tool.py check tokens.json --pages <css and html>` finds broken and circular references, tiers that are skipped, names, missing modes, contrast of the named pairs, values written into pages; `diff` shows what a change reaches; `export` writes CSS, JavaScript, plain values and a plan for Figma variables. Exit codes and form of the file stand at its top. What it calls not checked was not checked. Without it, by hand: every semantic token resolves in every theme; no component references a primitive; no two semantic tokens have the same purpose; contrast pairs hold in every theme.
+8. **Check the set.** With files: `python scripts/token_tool.py check tokens.json --pages <css and html>` finds broken and circular references, tiers that are skipped, names, missing modes, contrast of the named pairs, values written into pages; `diff` shows what a change reaches; `export` writes CSS, JavaScript, plain values and a plan for Figma variables. Exit codes and form of the file stand at its top. What it calls not checked was not checked. Without it, by hand: every semantic token resolves in every theme; no component references a raw value (reference token); no two semantic tokens have the same purpose; contrast pairs hold in every theme.
 
 9. **Other forms, Figma, code.** Token files of 2025.10, variables exported from Figma, custom properties of CSS, design beside code, modes and plans: `references/formats-and-figma.md`, with `scripts/token_bridge.py`. What could not be carried over is told.
-10. **"What does this change touch?"** Ask or tell apart: the raw value, or the role. Follow the references up to the screens you were given, and name the products you cannot see.
+10. **Hard questions between tokens:** one role or two, no token fits, a component token or not, what may point to what, a nested theme with wrong colours, brand and mode on the same token, right value with the wrong meaning: `references/roles-and-dependencies.md`.
+11. **"What does this change touch?"** Ask or tell apart: the raw value, or the role. Follow the references up to the screens you were given, and name the products you cannot see.
 
 ## Rules
 | Code | Rule |
 |---|---|
-| TOK-01 | Components and screens reference semantic or component tokens, never reference tokens or raw values |
-| TOK-02 | Every token name follows the one naming pattern, in the same order |
+| TOK-01 | Components and screens use semantic or component tokens, never reference tokens or raw values, save for listed exceptions with an end (a colour that is content, a logo, a data scale) |
+| TOK-02 | Every token name follows the pattern of its tier, in the same order |
 | TOK-03 | Semantic names describe purpose, not appearance |
 | TOK-04 | Every semantic token has a value in every theme and mode |
-| TOK-05 | Theme dimensions (colour mode, density, brand) combine without duplicating tokens per combination |
+| TOK-05 | Theme dimensions (colour mode, density, brand) combine without a token per combination; where two set the same token, the order is written and people's own settings come last and win |
 | TOK-06 | Each semantic token has a description of intended use |
 | TOK-07 | There is one source of truth and a stated direction of synchronisation between design and code |
 | TOK-08 | Renaming or removing a token follows a deprecation period with an alias |
 | TOK-10 | No token is called unused, safe to delete or safe to rename while a place that may use it was not searched |
+| TOK-11 | A changed purpose is a new token; an old name never gets a new meaning |
 | TOK-09 | Component tokens exist only where the component needs its own decision |
 
 ## Weak and strong
@@ -77,7 +79,7 @@ Use without asking what the project says about its technology and design system 
 | Themes | `button-bg-dark-compact-brandB` | `button.primary.background`, resolved by mode, density and brand |
 | Description | None | "Text on the primary action background. Not for body text on surfaces." |
 | Source | Values edited by hand in the design tool and in CSS | One token file; both sides generated from it |
-| Change | Token renamed overnight, builds break | Old name kept as an alias for two releases, marked deprecated |
+| Change | Token renamed overnight, builds break | Old name kept as an alias, marked deprecated, until the stated major and day |
 
 ## Output
 ```

@@ -15,11 +15,11 @@ Try in this order, and stop at the first that works:
 2. An existing part with other content, or two existing parts together.
 3. An existing property used for the first time here.
 4. A new value for an existing property (a variant, a size).
-5. A new semantic token that points to an existing primitive.
+5. A new semantic token that points to an existing raw value.
 6. A new component made from existing tokens.
-7. A new primitive.
+7. A new raw value (reference token).
 
-From 4 on it is a change to the system: need, at least two places or a strong reason for one, and who decides.
+From 4 on it is a change to the system: need, at least two places or a strong reason for one, and who decides. A new shared component asks for more: `new-or-not.md` in the references of `xnm-component-spec`, also for replacing and forking.
 
 **Nothing to add** is a good answer: show the existing part filled in for this case.
 

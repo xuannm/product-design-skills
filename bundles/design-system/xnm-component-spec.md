@@ -1,6 +1,6 @@
 # xnm-component-spec
 
-> Specify one reusable UI component so that design and code match: purpose, anatomy, variants, properties, states, behaviour, content rules, accessibility and tokens. Use when adding or documenting a component in a design system. Not for choosing which components a system needs (xnm-concept-to-system), specifying a product feature (xnm-spec-writer) or a multi-component solution (xnm-pattern-library).
+> Specify one reusable UI component so that design and code match: purpose, anatomy, variants, properties, states, behaviour, content rules, accessibility and tokens. Use when adding or documenting a component in a design system, judging whether a proposed one is needed, or when one has grown too complex. Not for choosing which components a system needs (xnm-concept-to-system), specifying a product feature (xnm-spec-writer) or a multi-component solution (xnm-pattern-library).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -36,7 +36,7 @@ After saving, deleting or sending, a person sees where it stands as far as that 
 - The existing design and code versions, if any.
 
 ## Process
-1. **Justify the component.** Name the user need and at least three places it is used. If an existing component with one more variant would do, extend that instead.
+1. **Justify the component.** Name the user need and the places it is used: three, or one with a reason why it cannot wait. If an existing component with one more variant would do, extend that instead. Reuse, compose, extend, replace, fork or new; judging a proposal; special or for all: `references/new-or-not.md`.
 2. **Define purpose and boundaries:** what it is for, when to use it, when to use something else (and what).
 3. **Draw the anatomy:** each part, named; which parts are required, optional or slots for other components.
 4. **Define the properties** as the public interface, the same in design and code:
@@ -47,7 +47,7 @@ After saving, deleting or sending, a person sees where it stands as far as that 
    | Boolean | `disabled`, `loading`, `fullWidth` | Positive names; default false |
    | Content | `label`, `icon`, `helpText` | State limits and what happens when exceeded |
    | Slot | `leading`, `trailing`, `children` | Say what may go in |
-   Avoid properties that combine into meaningless states; avoid a property per use case. What becomes a variant, a property, a mode or another component, which combinations are left out, which states a kind needs, doubles: `references/variants.md`, with `scripts/component_tool.py`.
+   Avoid properties that combine into meaningless states; avoid a property per use case. What becomes a variant, a property, a mode or another component, which combinations are left out, which states a kind needs, doubles: `references/variants.md`, with `scripts/component_tool.py`. Properties or composition, what a slot may hold, who keeps the state, what users of the part may rely on, a part grown too complex: `references/component-contract.md`.
 5. **Define the states it needs, not every state there is:** default, hover, focus, pressed, selected, disabled, loading, read-only, error, plus empty and overflow for containers. A component that shows data also has: loading, loading more, partly there, failed with a way on, no permission, no picture, longest content; one that acts: busy, done, refused. Cross out what cannot happen. Give each a visual and say how it is announced.
 6. **Describe behaviour:** what each interaction does with pointer, touch and keyboard; focus movement; timing; how it responds to its container's width, with thresholds measured on the container and not on the window, if it stands in places of different width (`component-width.md` in the references of `xnm-responsive-adaptive-design`); how content wraps, truncates or scrolls; right-to-left layout.
 7. **Specify accessibility:** role and name, states exposed, the keyboard pattern, focus visibility, target size, contrast, and what authors must supply (a label, alternative text).
@@ -61,16 +61,17 @@ A part of the documentation that would be empty is left out. Owner, code link an
 ## Rules
 | Code | Rule |
 |---|---|
-| CMP-01 | The component is justified by a need and at least three real uses |
-| CMP-02 | Property names and values are identical in the design library and in code |
-| CMP-03 | Every interactive state is designed and specified, including focus and disabled |
+| CMP-01 | The component is justified by a need and three real uses, or by one and a stated reason not to wait (hard to get right and harmful when wrong, required everywhere, others build on it) |
+| CMP-02 | What exists in both the design library and code has the same name and values; what exists on one side only is listed with the reason |
+| CMP-03 | Every state this component can really have is designed and specified; focus always, for anything that can be operated |
 | CMP-04 | Behaviour is specified for pointer, touch and keyboard |
 | CMP-05 | Role, accessible name, exposed states and keyboard pattern are stated |
 | CMP-06 | Every visual value comes from a token |
 | CMP-07 | Content limits and overflow behaviour are stated and shown with the longest realistic content |
 | CMP-08 | "When not to use" names the alternative |
 | CMP-09 | The component works in every theme, at 200 % text size, and mirrored for right-to-left |
-| CMP-10 | Variants are few and each has a distinct purpose; a new variant needs the same justification as a new component |
+| CMP-11 | The contract says what is public, what a slot accepts, and which part of accessibility the user of the component has to supply |
+| CMP-10 | Variants are few and each has a distinct purpose; a new variant needs two places or a stated reason (`new-or-not.md`) |
 
 ## Weak and strong
 | | Weak | Strong |
@@ -102,6 +103,164 @@ A part of the documentation that would be empty is left out. Owner, code link an
 
 ---
 
+## File: `references/component-contract.md`
+
+# The contract of a component
+
+Read when the inside is the question: properties or composition, what a slot may hold, who keeps the state, what users of the part may rely on. Which difference becomes a variant: `variants.md`. Whether the part should exist: `new-or-not.md`.
+
+## 1. Properties or composition
+**The common case by properties, the uncommon by composition.**
+
+| Give a property when | Give a place for content when |
+|---|---|
+| most uses need it and the choices are few | what stands there differs in kind, not in degree |
+| the system must guarantee the result (contrast, order, name) | the system can guarantee it for the frame alone |
+| changing it changes meaning (`variant="danger"`) | the user knows the content better than the system |
+
+| Sign of too many properties | Sign of too much freedom |
+|---|---|
+| properties that only make sense together, or exclude each other | every team builds the same content again, slightly differently |
+| names with position (`secondIconLeftSmall`) | headings, order and focus go wrong inside |
+| each release adds one for one team | nobody can say what the part looks like |
+
+**Way out of a part with too many:** group uses by what they really show; keep properties for the largest groups; open one or two places; offer the common fillings as ready examples or as recipes of the product. Not all at once: the old properties stay and are built on the new places.
+
+A property that excludes another is modelled as **one** property with values (`status: idle, loading, error`), so that the senseless combination cannot be written.
+
+## 2. A slot is a contract too
+| Settle | Example |
+|---|---|
+| Name by role, not by place | `actions`, not `bottom-right` |
+| What may stand in it, how many | one to three buttons; no links styled as buttons |
+| What happens when empty | the place closes, with its distance |
+| Who owns the distance | **the outer part**: gaps between children, padding round them. A child brings no outer margin |
+| What it passes on | size, density, theme, disabled, heading level; and what it does not |
+| Reading and focus order | order of the slots, whatever the picture |
+| Too much | wrap, scroll or cut, and how the rest is reached |
+| Who answers for accessibility | frame: role, group, name. Filling: its own name. **Write down which half is not guaranteed** |
+
+Nothing that can be pressed goes into something that can be pressed: a card that is a link as a whole has no slot for buttons, or it is not a link as a whole.
+
+## 3. States: several short lists, not one long one
+Different questions have different answers at the same time; one property `state` cannot hold "focused, wrong and read-only".
+
+| Axis | Values |
+|---|---|
+| Can it be used | yes, only read, not available |
+| What is being done to it | nothing, pointed at, focused, pressed, dragged |
+| Is what it holds right | unknown, being checked, right, warning, wrong |
+| Is it chosen or open | no, partly, yes |
+| Where are its data | none yet, loading, there, out of date, failed |
+
+- **Combine only what can happen,** and say what wins where two axes want the same mark. A usual order: not available covers pointed at and pressed; wrong keeps its sign while focused; **focus is shown over everything**, so it needs a means of its own (a ring), not the border colour that "wrong" uses.
+- **Not available:** say why, and what would make it available. Can people find it with the keyboard? A field that will be needed: keep it reachable and explain it. A thing they can never do: leave it out.
+- **Who holds the state:** the part, when nobody else needs it (open, pointed at); the user of the part, when it is data or other parts follow it (chosen, value). Never both. Say which, what the start is, and which event tells of a change.
+- **What survives** a new value from outside, a change of shape, a reload: text being typed, place in a list, focus.
+
+## 4. Content and space shape it
+Text is an input nobody controls. For each text: shortest, usual, longest seen, longest language, none. For each list: none, one, usual, very many. Then one decision for each: grow, wrap, cut with a way to the whole, scroll, change shape. A part that depends on its width says so for *its* width (`component-width.md` of `xnm-responsive-adaptive-design`). Direction by start and end, never left and right. Texts inside the part (close, loading, 3 of 10) are given from outside, or they stay in one language for ever.
+
+## 5. What users of the part may rely on
+Whatever can be seen will be relied on by somebody (Hyrum's law). Say it, before they find out.
+
+| Public: changes by the rules of versions | Not public: may change any time |
+|---|---|
+| names, values, defaults; events and when they come; slots; tokens offered for theming; role, name, keys, focus; outer size and how it grows | inner layers and their names, class names, order of inner elements, inner tokens |
+
+**Ways out, in order:** `layers.md` in the references of `xnm-design-system-foundations`, part 4. Free styles or class names passed to the inside look generous and make every inside public; offer them only if you are ready to keep it. Pass through what the platform needs (an ID, a label, a description, test marks), or people will wrap the part and break its accessibility.
+
+**Constraints that help are loud and early:** a missing name is an error while building, not a note in a document.
+
+## 6. Same in design and in code, and where not
+The same **thing** has the same **word**. That does not mean the same list:
+
+| Only in design | Only in code | In both |
+|---|---|---|
+| pictures of pointed at, focused, pressed | events, value, loading of data, IDs | purpose, variant, size, status, slots, defaults |
+| example content | name for screen readers when not visible: design writes it beside the part | what is required |
+
+Each intended difference is a line in the table of names (`design-and-code.md` of `xnm-design-system-governance`). A difference that is not on it is a fault.
+
+## Too complex?
+Not the number of properties decides, but: can somebody new build the three commonest uses without help; does one change need tests in places it has nothing to do with; are there combinations nobody has seen. Two yes to the last two: take apart by **behaviour**. A field that chooses one, chooses many and creates new ones is three behaviours over one list.
+
+## Good when
+Common use is one line; the uncommon needs no copy · no senseless combination can be written · every empty, long, wrong, loading and refused case has an answer · the public list is written · accessibility of the frame is tried with a real filling.
+
+**Example (invented).** `Banner` has `icon`, `showIcon`, `link`, `linkText`, `button`, `secondButton`, `dismissible`, `compact`. 90 % use tone, text, one action. New: `tone`, `dismissible`, text as content, a slot `actions` (0 to 2). `showIcon` goes: the tone brings the icon, since colour alone may not carry the meaning. `compact` goes: density does it. Kept until the next major: `link`, drawn inside `actions`.
+
+Sources, read on 31 December 2026: common by properties, uncommon by composition; what a slot can declare: Nathan Curtis, [Configuration collapse](https://nathanacurtis.substack.com/p/configuration-collapse), [Slots](https://nathanacurtis.substack.com/p/slots-in-design-systems). Three ways of adapting one part: [Spotify](https://engineering.atspotify.com/2023/5/multiple-layers-of-abstraction-in-design-systems). What good parts still leave to their users: [GitHub](https://github.blog/engineering/user-experience/design-system-annotations-part-1-how-accessibility-gets-left-out-of-components/). [Hyrum's law](https://www.hyrumslaw.com/). Axes, order of marks and tests: our judgement.
+
+---
+
+## File: `references/new-or-not.md`
+
+# Reuse, compose, extend, replace, fork, or new
+
+Read when a team says "the system does not have this", for a proposal, or when two parts compete. The steps of the smallest addition stand in `existing-system.md` of `xnm-concept-to-system`; this page says how to judge each.
+
+## 1. Hear the need, not the part
+"We need a compact select" is an answer. Ask: who does what with which content, how often, what goes wrong with the existing part, seen where? Many requests end here: the part can do it, or the content was the problem. A picture from another product is no need.
+
+## 2. Which way
+| Way | Right when | Wrong when | Later cost |
+|---|---|---|---|
+| **Reuse** | purpose and behaviour fit; looks differ only by habit | people must learn that it means something else here | none |
+| **Compose** existing parts | the need is an arrangement for one business object | the pieces have to share state or one keyboard order: then it is a part | the product keeps it |
+| **Extend** | same purpose; the default stays; others can use it; it can be said in one line without a product's name | the new behaviour contradicts the old, or a property would only be true for one user | every user reads one more choice |
+| **New** | another purpose, behaviour or role for screen readers | it differs in look only | design, code, accessibility, documentation, for ever |
+| **Replace** | the old one cannot be repaired within its contract | it is only unfashionable | both exist until the last use is gone |
+| **Fork** | law, contract, a sale or a deadline parts the ways, and somebody answers for the copy | "the core team is slow": then that is the problem | repairs, accessibility and themes no longer arrive |
+
+**Three tests between extend and new:** would a change to one always be right for the other? · can the name stay? · does the existing text "when to use" still hold? Three yes: extend. One no: new, perhaps sharing base parts beneath.
+
+**A fork has an end or an owner.** Write: from which version, why, what is changed, who brings repairs over, on what day it is looked at again. Without that it is not a fork but a loss.
+
+## 3. Special, or for all?
+| Points to shared | Points to special |
+|---|---|
+| the need can be said without the product's words | it names an object only this product has |
+| other teams have built it, or have it on their plans | "others will surely want it" |
+| it would change for the same reasons everywhere | it changes with this product's business |
+| wrong use harms: money, accessibility, privacy | |
+
+**How many uses?** Variant or new value of a property: two places, or a reason. New shared component: three, or a reason. **Both are signs, not laws.** They protect from guessing at a shared form too early. Do not wait when it is hard to get right and harmful when wrong (date entry, consent, payment, an overlay), when law or platform requires it everywhere, or when others would be built on it. Even three are **not enough** when they are alike by chance or belong to one team and one plan.
+
+Undecided: build it in the product, from tokens and with the names a shared part would have; register it; look again when a second one turns up. That is a decision, not a refusal.
+
+## 4. A proposal: yes, not yet, no
+| Has to be there | |
+|---|---|
+| Useful | the need with real cases, more than the asking team or a reason from part 3 |
+| Unique | what was tried from the system and where it fails; better than what it would replace, and by what |
+| Usable | accessible as agreed, and tried with people, some with disabilities; or said openly that it was not, and it starts as `experimental` |
+| Consistent | made of existing tokens and parts; same words for the same thing |
+| Versatile | holds with other content, languages, widths, themes than the first case |
+| Carried | who keeps it in design and in code, after the first team has moved on |
+
+- **Yes:** what, from whom, in which release, with which status.
+- **Not yet:** the one thing that is missing, and what the team does until then.
+- **No,** with a reason that helps: exists already (show it filled in) · solves it at the wrong level (needs a token, content, a pattern) · would let users do something harmful · costs more than the need. A no names the way that is open.
+
+Say no **to the form, not to the need.** The same need refused twice and built by hand twice was judged wrongly.
+
+**Two teams want opposite things** of one part: first look for the hidden difference (rare or daily use, touch or mouse, few or thousands). If it is real, it is a property or two parts, with "when which". If it is taste, the evidence decides, else the owner. A property added only to keep both quiet makes everybody else choose.
+
+**Same behaviours, only the default is in dispute:** the property exists once. The core keeps the default that fails more gently (loses nothing, hides nothing); the other product sets its own in **one** place, a thin recipe or its configuration, not on every use. No default is harmless: make the property required. Changing the default of the core is a breaking change, also when most would like it.
+
+## 5. Out again
+A part is a candidate for retiring when its purpose is gone, another does it better, or nobody can keep it. Little use alone is no reason: a part for a rare, serious case is used rarely. The way: `living-system.md` of `xnm-design-system-governance`.
+
+## Good when
+The need stands there without a component's name · the ways that were refused have a reason · the cost for those who did not ask is said · somebody can come back in a year and see why.
+
+**Example (invented).** Support wants a select with search, 4,000 customers. The shared `Select` holds up to about 50 fixed choices. Extend with `searchable`? Keys change (typing filters instead of jumping), data load late, "nothing found" appears, and "when to use" no longer holds: **new part** `Combobox`, sharing the list and overlay beneath. Only support needs it now, but keyboard and announcements are hard to get right: not left to the product, built together as `experimental`. Refused: `Select searchable`, since twelve teams would inherit late loading.
+
+Sources, read on 31 December 2026: useful, unique, usable, consistent, versatile: [GOV.UK Design System, contribution criteria](https://design-system.service.gov.uk/community/contribution-criteria). Parts, recipes, one-offs and who carries them: [Brad Frost](https://bradfrost.com/blog/post/a-design-system-governance-process/). "Carried", the tests and the number of uses: our judgement.
+
+---
+
 ## File: `references/variants.md`
 
 # Which differences become a variant
@@ -124,7 +283,7 @@ For "too many variants", "one component or two", "what do we make properties of"
 A thing that goes somewhere is a link, whatever it looks like; a thing that does something is a button.
 
 ## Count
-`python scripts/component_tool.py variants components.json` multiplies the properties, takes off what is not allowed and points at properties that are better solved above. A large number is a reason to look, not a fault: many variants are right when each has a picture of its own and somebody finds it.
+`python scripts/component_tool.py variants components.json` multiplies the properties, takes off what is not allowed and points at properties that are better solved above. A large number is a reason to look, not a fault: many variants are right when each has a picture of its own and somebody finds it. Properties that keep growing: `component-contract.md`.
 
 - **Combinations that make no sense** are listed (`not_allowed`) and not drawn. A combination that is missing by accident is a gap.
 - States are drawn once in the component. Do they look different in each tone? Then they are needed there; otherwise note the rule.

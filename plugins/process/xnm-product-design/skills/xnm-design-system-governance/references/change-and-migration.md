@@ -29,7 +29,7 @@ A change of behaviour that looks the same is the most dangerous: no tool shows i
 3. For each team: what a script can do (names), what a hand must (behaviour), how long about, only if they said so.
 4. Checked: pictures before and after, keyboard, the main task, the longest text, each theme.
 5. Counted: places that used the old one at the start, still using it now.
-6. Old one off only when the count is zero **and** those who could not be seen have been asked, in a version that says so.
+6. Old one off, in a version that says so, when those who could not be seen have been asked **and** every use that is left has moved or has a written decision: stays on the last supported version, until when, who keeps it.
 
 **Way back:** the former version stays available; who decides to go back, by what sign.
 
@@ -38,8 +38,7 @@ Publishing or replacing a shared library, deleting or renaming what is published
 
 "No hits" means: not used where we looked. Such things are candidates; mark, wait, ask, then remove.
 
-## Exceptions
-Recorded with what, where, why, who agreed, until when. An exception that turns up a third time is a missing part.
+Exceptions, and who may grant them: `rights-and-exceptions.md`. Versions, large replacements, moves that got stuck: `living-system.md`.
 
 ---
 

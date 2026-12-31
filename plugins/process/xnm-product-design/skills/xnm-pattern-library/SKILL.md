@@ -1,6 +1,6 @@
 ---
 name: xnm-pattern-library
-description: "Document a recurring design solution as a pattern: the problem, when it applies, the solution built from components, variations, and what not to do. Use when teams solve the same task in different ways. Not for one component (xnm-component-spec) or for the content of a page (xnm-content-strategy)."
+description: "Document a recurring design solution as a pattern: the problem, when it applies, the solution built from components, variations, and what not to do. Use when teams solve the same task in different ways, or to decide what becomes standard and what may depart. Not for one component (xnm-component-spec) or for the content of a page (xnm-content-strategy)."
 user-invocable: false
 ---
 
@@ -37,6 +37,7 @@ After saving, deleting or sending, a person sees where it stands as far as that 
    | Data | Lists, tables, detail views, dashboards |
    | Account | Sign-in, permissions, settings |
    | Help | Onboarding, hints, contact |
+   When a solution becomes the standard, how binding it is, several patterns for one problem, exceptions, signs of falling apart: `references/one-or-several.md`.
 2. **Compare the existing solutions** side by side and choose or compose the one to keep, with evidence where there is any.
 3. **Write the pattern:**
    - **Problem**: what the user is trying to do, in one or two sentences.
@@ -54,12 +55,13 @@ After saving, deleting or sending, a person sees where it stands as far as that 
 ## Rules
 | Code | Rule |
 |---|---|
-| PAT-01 | A pattern exists for a problem found in at least three places |
+| PAT-01 | A pattern exists for a problem found in at least three places, or for one whose wrong solution harms people |
 | PAT-02 | The problem is stated from the user's side, not as a component name |
 | PAT-03 | "Do not use when" names the alternative pattern |
 | PAT-04 | The solution is built from existing components; a missing component is requested, not improvised |
 | PAT-05 | Variations are defined by stated conditions, not left to taste |
 | PAT-06 | Accessibility is specified for the whole interaction, including focus after each step |
+| PAT-09 | Each rule says whether it must, should or may be followed; "must" names the harm it prevents |
 | PAT-07 | Each pattern records its evidence and its open questions |
 | PAT-08 | Exceptions in the products are listed with a reason or a date to converge |
 

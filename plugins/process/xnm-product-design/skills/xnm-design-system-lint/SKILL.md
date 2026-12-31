@@ -32,7 +32,9 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 3. Run the checks, group by rule and by component, report.
 4. If the user wants fixes applied (for example re-binding hard-coded colours to the nearest variable): list the planned changes, wait for consent, fix in small batches, report back.
 
-**No finding:** colours of a logo, a picture, a map or of content that is itself a colour; an exception that was agreed, with its reason and end (list it apart). **Certain or likely** stands at each finding: a value next to a token is likely a slip, not certainly. Pages that could not be read are "not checked". DS-16 to DS-18 by script, and what a repair touches: `system_map.py` with `analysis.md` in the references of `xnm-design-system-governance`. The system itself, across files: `audit-and-health.md` in the references of `xnm-design-system-governance`.
+A running page measured against the palette, type scale and distances of the project: `xnm-browser-check`, as far as its `references/checks.md` lists checks against a project's own scales; what it finds is sorted by the same page. Not run is "not checked".
+
+**No finding:** colours of a logo, a picture, a map or of content that is itself a colour; an exception that was agreed, with its reason and end (list it apart). **Certain or likely** stands at each finding: a value next to a token is likely a slip, not certainly. Pages that could not be read are "not checked". DS-16 to DS-18 by script, and what a repair touches: `system_map.py` with `analysis.md` in the references of `xnm-design-system-governance`. The system itself, across files, and whether a departure is a fault of the system, of its use, or allowed: `audit-and-health.md` in the references of `xnm-design-system-governance`.
 
 ## Checks
 | Code | Check | Level |
@@ -42,10 +44,10 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 | DS-03 | Spacing, radius, size outside the token scale | m |
 | DS-04 | An instance detached or overridden so it no longer updates from the library | M |
 | DS-05 | Variables have every required mode (Light/Dark, or the product's own modes); no empty values | M |
-| DS-06 | Text/background token pairs meet the contrast threshold in both modes (≥4.5:1 text, ≥3:1 UI, WCAG 2.2 AA; an industry pack may set a stricter one) | M |
+| DS-06 | Text/background token pairs meet the contrast threshold in every mode and contrast setting the product has (≥4.5:1 text, ≥3:1 for large text from 24 px, or 18.66 px bold, and for UI, WCAG 2.2 AA; disabled controls and logos are exempt; an industry pack may set a stricter one) | M |
 | DS-07 | Each component has the states its kind and input method need, not every state in the list: a static indicator needs none beyond default; a button needs default, pressed, focused, disabled (and loading if it starts something slow; hover where a pointer is used); a selectable item adds selected; an input adds error | M |
 | DS-08 | A clearly visible focus state for keyboard / D-pad / switch control | M |
-| DS-09 | Component touch targets meet the platform's threshold: iOS 44 pt; Android 48 dp; web ≥24 CSS px | M |
+| DS-09 | Component touch targets meet the platform's threshold: iOS 44 pt; Android 48 dp; web ≥24 CSS px (WCAG 2.2, 2.5.8; smaller ones pass there with enough space around, inside a sentence, or drawn by the browser: then no finding of the standard, at most one of the team's own rule) | M |
 | DS-10 | Icons from the shared set, at grid sizes | m |
 | DS-11 | Status and warning symbols use the standard component, not a free redraw | M |
 | DS-12 | Frame names start with the ScreenID (`MED-020 Now Playing`) | m (blocks automatic tracing) |
@@ -53,13 +55,13 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 | DS-14 | Default layer names (`Frame 123`, `Rectangle 4`) in screens handed to dev | m |
 | DS-15 | Auto layout on components holding text, so they grow in translation | M |
 | DS-16 | Duplicate components for one function (two different primary buttons) | m |
-| DS-17 | A token used against its role, also when the colour is right today: a text role on a fill, a border role as a ground, a status colour as decoration, a primitive although a role exists | m (M where it misleads or breaks a mode) |
+| DS-17 | A token used against its role, also when the colour is right today: a text role on a fill, a border role as a background, a status colour as decoration, a primitive although a role exists | m (M where it misleads or breaks a mode) |
 | DS-18 | The same change by hand on several instances, or several detached copies of one part: a need the part does not meet | m |
 
 ## Proposed default conventions (if the team has none)
 - Pages: `00 Cover`, `01 Flows`, `10 <Feature>`…, `90 Archive`.
 - Screen frames: `<ScreenID> <Name> / <State> / <Mode>`, for example `MED-020 Now Playing / Error / Dark`.
-- Variables: `color/<role>/<variant>` (for example `color/text/primary`, `color/alert/critical`), modes `Light`, `Dark`.
+- Variables: `color/<role>/<variant>` (for example `color/text/primary`, `color/status/critical`), modes `Light`, `Dark`.
 
 ## Weak and strong
 | | Weak | Strong |

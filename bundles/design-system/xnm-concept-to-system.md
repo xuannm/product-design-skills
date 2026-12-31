@@ -132,11 +132,11 @@ Try in this order, and stop at the first that works:
 2. An existing part with other content, or two existing parts together.
 3. An existing property used for the first time here.
 4. A new value for an existing property (a variant, a size).
-5. A new semantic token that points to an existing primitive.
+5. A new semantic token that points to an existing raw value.
 6. A new component made from existing tokens.
-7. A new primitive.
+7. A new raw value (reference token).
 
-From 4 on it is a change to the system: need, at least two places or a strong reason for one, and who decides.
+From 4 on it is a change to the system: need, at least two places or a strong reason for one, and who decides. A new shared component asks for more: `new-or-not.md` in the references of `xnm-component-spec`, also for replacing and forking.
 
 **Nothing to add** is a good answer: show the existing part filled in for this case.
 
@@ -173,7 +173,7 @@ One file, `tokens.json`, is the source. Everything else is written from it and n
 | JavaScript, frameworks | `--to js`: names that point to the CSS properties | yes, a file |
 | Tools that want plain values | `--to flat`: every mode resolved | yes, a file |
 | Figma | `--to figma`: collections, modes, variables, aliases, names for code, styles | **a plan only** |
-| iOS, Android | from the flat file with the team's own tool; px become pt or dp | no |
+| iOS, Android | from the flat file with the team's own tool; sizes become pt or dp, text sp on Android and scaling text styles on iOS | no |
 
 ## Into Figma
 With a connection that may write, and after the user named the file: create collections and modes, then primitives, then semantic with aliases, then component tokens; text and effect styles; then components with properties of the same names as in `components.json`. Read back what is there and compare counts, modes and five values. Only then say it is in Figma, with the file and the numbers.

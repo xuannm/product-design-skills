@@ -19,11 +19,17 @@ A system made from one agreed look, the smallest addition to the one you have, o
 | Tokens in Figma and in code | "Where do the two differ?" |
 | A change | "We want to rename this. Who is touched, and in which order?" |
 | Two products | "One library or two?" |
+| A wish for a new component | "Do we need this, or does something we have do it?" |
+| Two teams that disagree | "Both want another default for the table. How do we decide?" |
+| A request for an exception | "May this team depart from the rule, and until when?" |
+| Several platforms | "What has to be the same on web, iOS and Android, and what not?" |
+| Teams that stay away | "Why does nobody use our system, and what helps?" |
 
 **Vietnamese:** "Từ màn hình này làm cho mình một design system, chỉ những gì cần thôi."
 **Vietnamese:** "Hệ thống của mình có sẵn cái nào dùng được cho chỗ này không, thiếu thì thêm ít nhất có thể."
 **Vietnamese:** "Đổi màu xanh này thì ảnh hưởng những chỗ nào?"
 **Vietnamese:** "Component nào đang bị trùng, còn thiếu variant nào, và sửa từng cái thì động tới đâu?"
+**Vietnamese:** "Hai team đòi hai kiểu mặc định khác nhau cho cùng cái bảng, quyết sao đây?"
 **Vietnamese:** "Hệ thống của mình đang hỏng chỗ nào nặng nhất, sửa gì trước?"
 
 ## Three ways
@@ -56,6 +62,11 @@ Where the library is, which side leads, who decides, what was agreed: in a workb
 | Use | the same change by hand, detached copies, tokens against their role, frames built like a part: each with its places and how sure it is |
 | Proposals | for each: what it solves, places, parts and screens it touches, in which mode the look changes, what could not be counted |
 | Design against code | same, different on purpose, different by mistake, only on one side; which side is right is not guessed |
+| A new part or not | reuse, compose, extend, replace, fork or new, with the cost for those who did not ask |
+| Good aims against each other | which are floors that are not weighed, what turned the choice, what is given up and by whom, how to undo it |
+| Exceptions and disagreement | who decides, what is never an exception, when an exception means that the rule has to change |
+| A large replacement | the way that fits, how long both exist, what to do with teams that do not move |
+| Use | why teams stay away, whether use is good use, what a figure does not show |
 | A change | what it touches as far as the files show, who decides, steps, a time in which both exist, the way back |
 
 Nothing is published, replaced or deleted without a yes to exactly that.

@@ -1,6 +1,6 @@
 # xnm-design-system-foundations
 
-> Start, reset or cut a design system for a team: inventory of the interface, scope, architecture (one library or several, layers, owners), principles, first release, the case for it, and a configuration file with its facts. Use before building tokens and components, or when a system has stalled. Not for a first system from one look or a few screens (xnm-concept-to-system), running an established system, its audit or health (xnm-design-system-governance) or checking a file against one (xnm-design-system-lint).
+> Start, reset or cut a design system for a team: inventory of the interface, scope, architecture (one library or several, layers, dependencies, owners), foundations that fit each other, principles, first release, the case for it, and a configuration file with its facts. Use before building tokens and components, or when a system has stalled. Not for a first system from one look or a few screens (xnm-concept-to-system), running an established system, its audit or health (xnm-design-system-governance) or checking a file against one (xnm-design-system-lint).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -50,9 +50,10 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
    | Guidance | Principles, content and accessibility rules, how to contribute |
 4. **Settle the character.** A system that starts new needs an agreed direction (`xnm-art-direction`); an existing one has a character that is found and named, not replaced.
    **Write three to five design principles** that settle real disagreements. A principle is useful when its opposite is also reasonable and when it tells two designers which of two options to choose.
+   **Let the foundations fit each other:** order in which they are decided, equal in number or equal to the eye, where an optical correction lives: `references/foundations-together.md`.
 5. **Choose what to build first** from the inventory: the elements used most, that vary most, and that carry the most risk (forms, buttons, colour and type). Plan a first release small enough to ship in weeks and to be adopted by one real product team.
 6. **Choose the operating model:** a central team, contributors from product teams, or a mix; who decides; who maintains code and design libraries. See `xnm-design-system-governance`.
-7. **Decide what is shared and what is not.** One source of truth for tokens; components in design and in code named and structured alike; products may extend but not fork silently. One library or several, how many layers, who owns what: read `references/architecture.md`. Facts that stand nowhere (which side leads, who decides, agreed exceptions), or a configuration file of the project: read `references/design-config.md`.
+7. **Decide what is shared and what is not.** One source of truth for tokens; components in design and in code named and structured alike; products may extend but not fork silently. One library or several, how many layers, who owns what: read `references/architecture.md`. What each layer answers for, what may depend on what, too much or too little abstraction, where others may extend: `references/layers.md`. Facts that stand nowhere (which side leads, who decides, agreed exceptions), or a configuration file of the project: read `references/design-config.md`.
 8. **Plan adoption** with the first team: migration path, support, and how feedback returns.
 9. **Write the roadmap** in releases, each with what ships, who adopts it and what is measured.
 
@@ -67,6 +68,7 @@ For a first system made from one agreed look or a few screens, use `xnm-concept-
 | DSF-04 | Each principle settles a choice; platitudes are removed |
 | DSF-05 | The first release is adopted by a real product team before the second is planned in detail |
 | DSF-06 | Design and code use the same names and structure for the same thing |
+| DSF-08 | Dependencies run one way, from what changes often to what changes seldom; no shared part knows a product |
 | DSF-07 | Ownership, decision rights and maintenance are assigned to named roles |
 
 ## Weak and strong
@@ -133,9 +135,20 @@ Each layer, library or board costs every week: publishing, versions, questions. 
 | central team | one hand | waits, far from the products |
 | shared by teams (federated) | close to the need | nobody has time unless it is given |
 
+**Built on somebody else's library?**
+| Base | Fits when | You keep |
+|---|---|---|
+| the platform's own controls | they do the job | least: words, tokens |
+| a library of behaviour without a look | own look, but keyboard and focus not built by yourself | the look, and following its major versions |
+| a finished, styled library | internal tools, small team, its look is acceptable | the distance between its taste and yours; it grows with each override |
+| all by yourself | behaviour nobody offers | everything: accessibility, devices, years |
+
+Compare by burden of accessibility, how far theming reaches, who follows its versions, price of leaving. Its licence and whether it is still kept up are looked at first. **Its interface is not your contract** unless you accept that its breaking changes become yours: own names in front where it may be exchanged, else use it openly and say so.
+
 **Copies** of a library are the dearest choice: from the first day they drift apart. Take them only where law, contract or a sale parts the products for good.
 
 ## Where does a thing belong
+What each layer answers for and which way dependencies run: `layers.md`.
 | It is | Belongs in |
 |---|---|
 | a value with a purpose | foundation: token |
@@ -175,6 +188,138 @@ Recommended cut in a picture or five lines · why not smaller, why not larger ·
 **Filling it in from words or documents:** list the changes (sheet, row, before, after, source), wait for a yes, write, read again. Not said: `Unknown`. Tokens and components stay where they are; the file points to them. Own columns, sheets and formulas are kept. The form of `changes.json` stands at the top of `project_book.py`.
 
 Technology and its limits belong in the technical configuration (`xnm-technical-input-to-design`); one fact stands in one place.
+
+---
+
+## File: `references/foundations-together.md`
+
+# Foundations that fit together
+
+Read when every foundation is sound alone and screens still look as if from several systems, or when somebody argues "it is off the grid" against "it looks wrong". One foundation in depth: `xnm-typography-system`, `xnm-color-system`, `xnm-layout-grid-design`, `xnm-iconography-design`, `xnm-motion-design-spec`, `xnm-art-direction`.
+
+## 1. What hangs on what
+Decide in this order; a later line is worked out from the earlier ones, not chosen beside them.
+
+| Decide | It sets | Check |
+|---|---|---|
+| Reading size and its line height, with the hardest script | the smallest vertical step that comes back everywhere | distances and line heights share a step |
+| Height of the standard control = line height + padding above and below | rows, fields, bars, icon boxes | field and button side by side are equal; target size is kept |
+| Distances: inside a part < between parts < between groups | layout, density | squint: groups without lines |
+| Weight of text | stroke of icons, thickness of lines | an icon beside its word is neither louder nor paler |
+| Corner of the standard control | larger parts and inner parts, by their distance | two parts side by side look related |
+| Backgrounds | text and line roles, levels of height | each pair measured, in each theme |
+| Levels: what lies above what | shadow, line or lighter background; order of layers; dimming behind | same level, same means |
+| Size and distance of what moves | duration | large and far takes longer |
+| Pictures and drawings | corner, line and colour share with the parts around them | one picture beside a card: one family |
+
+**A change goes the same way.** A typeface with taller letters moves control height, rows, icon size and optical centring. A denser mode moves distances and heights, not reading size or targets. Whoever changes a line lists the lines below it and looks at them; most "random" inconsistencies are a change that stopped half way.
+
+## 2. Equal in number or equal to the eye
+Users compare what they see. The number is there so that many people reach the same result without looking.
+
+| The number leads | The eye leads |
+|---|---|
+| what repeats, aligns or is built by many: distances, columns, heights, sizes of text | what differs in shape or weight: icons in a row, letters in a button, a circle beside a square |
+| what has a limit: contrast, target size, smallest text, zoom | what stands alone and large: title, number, mark |
+| what code works out: density, scaling, other languages | colours of equal rank: equal steps in a colour space are a start, not proof |
+
+**A limit is never corrected by eye.** "It looks readable" does not change a ratio; "the ratio passes" does not prove that it reads well. Both have to hold.
+
+**Where a correction lives** decides whether the system survives it:
+1. In the **drawing** (empty room in the icon, side bearings of the font). Nobody downstream knows of it.
+2. In the **component** (a button with an icon has less padding on that side), as a named token with its reason.
+3. As a **rule with a condition** ("circles are drawn 2 larger than squares in the same box").
+4. On the **screen**: only for a unique composition, noted there.
+
+The same correction by hand on three screens is a missing rule of kind 1 to 3. **Not a correction:** a value moved by 1 because it "felt better", without saying what the eye compares it with. The test: two people, both versions unlabelled and at real size, name the same one. If they do not, the number stays.
+
+## 3. Consistent, or only the same
+| | Look | Do |
+|---|---|---|
+| Same value, looks different | equal grey on white and on tint; 16 above a heading and above a picture; one weight light on dark | judge the effect, set the value for each context as a role |
+| Different value, looks the same | 14 and 15; two near greys | join them; the difference carries nothing |
+| Different value, meant to differ | a title page beside a table | keep, and make the difference clear enough to be seen as meant |
+| Same look, other behaviour | a card that opens and one that does not | the worst kind: change the look |
+
+Order of importance: same meaning and behaviour, then same role in the hierarchy, then same proportions, then same values. Measured sameness without the first two is a tidy screen that misleads.
+
+## 4. Two foundations disagree
+| Conflict | First | Then |
+|---|---|---|
+| line height of a script against the step of 4 or 8 | marks above and below are not cut | round the height of the **block** to the step, not the line |
+| corner of the brand against dense tables | the content is not clipped | full corner on the outside, small or none inside |
+| brand colour against contrast | the limit | brand on large areas and marks, a darker relative for text and controls |
+| density against targets | the target | the visible part shrinks, the area that answers does not; areas may not overlap |
+| level by shadow against a dark theme | the level is seen | another means in that theme, same role |
+| motion with character against reduced motion | the person's setting | same change of state, no travel |
+
+If the same conflict returns, the foundation is wrong for this product, not the screens.
+
+## Good when
+Five different screens lie side by side in grey and in colour, and strangers sort them into one family · each off-scale value has a place in part 2 · a changed foundation comes with the list of what followed · nobody needs a ruler to defend a decision, or an "I feel" to break one.
+
+Sources: drawing sizes, letters, surfaces: the pages of the skills named above with their sources. Difference between identical and consistent in what people recognise: [WCAG 2.2, Understanding 3.2.4](https://www.w3.org/WAI/WCAG22/Understanding/consistent-identification.html), read on 31 December 2026. Order of decisions, places of a correction and the test with two people: our judgement.
+
+---
+
+## File: `references/layers.md`
+
+# What each layer answers for
+
+Read when layers have blurred: a component knows about one product, a token about one screen, every change reaches everything. How many libraries, and who runs them: `architecture.md`.
+
+## 1. One question for each layer
+| Layer | Decides | Must not know | Changes because |
+|---|---|---|---|
+| Raw values | which values exist at all | what they are for | the look is redrawn |
+| Roles | what a value is for, in every theme | which component or product uses it | a purpose appears, splits or ends |
+| Base parts: text, box, stack, icon, focus handling, overlay (not the raw values, which token files call "primitive") | one technical ability, once and correctly | what is being done with it | platform or accessibility practice changes |
+| Components | one job for the user, with states and behaviour | the business object, the page, where its data comes from | the job is understood better |
+| Compositions of one product (recipes) | how components serve one business object: invoice card, member picker | other products | that business changes |
+| Patterns | how a task runs across components and time | how a component is built | evidence about the task |
+| Templates | regions and order of a kind of page | the content | the kind of page changes |
+
+A layer is worth having when things on both sides change for **different reasons** and at **different speed**. If two layers always change together, they are one. Small systems need raw values, roles and components; the others are named when the first case hurts.
+
+## 2. Dependency
+1. **Downwards only.** A component uses roles and base parts; a role never names a component; the core never imports a recipe. An arrow that points up means that something stands in the wrong layer: move it, do not add a property.
+2. **Towards what changes less.** Many depend on it: it has to be stable. Changes weekly: nothing shared may hang on it.
+3. **Skipping is allowed only where the layer between has nothing to say.** A screen may take a role for its own layout. It may not take a raw value, because then the theme no longer reaches it.
+4. **Sideways with care.** A component made of others (a date field from field, button, calendar) follows their public properties, never their inside. Otherwise a repair in the button breaks the date field.
+5. **Count what hangs on it** before a layer or part is called stable: the more depend on it, the more its change needs the way of `living-system.md` in the references of `xnm-design-system-governance`.
+
+## 3. Is this abstraction right?
+| Sign | Means | Do |
+|---|---|---|
+| one more property for each new user | too much joined | take apart into smaller parts, let each case compose |
+| every user overrides the same thing | a decision taken in the wrong place | give it up as an extension point, or change the default |
+| nobody can say its purpose without "and" | two things | split by purpose |
+| a wrapper that only passes on | too little | remove it, unless it holds the defaults of one product, or protects from a foreign library that may be exchanged |
+| a name from one product in the core | leak upwards | rename by purpose, or move it out |
+| the same repair in three parts | a missing base part | take the ability out: focus trap, overlay, live message |
+
+Wait with an abstraction until the cases are there; two copies cost less than one wrong part. **Do not wait** for what is hard to get right and harmful when wrong: focus, overlays, dates, names for screen readers, right to left. Those are built once from the first use.
+
+## 4. Room to extend, on purpose
+Every part says where others may go on, in this order; each step costs more to keep than the one before.
+
+1. **Theme:** other values for the same roles.
+2. **Properties:** a choice the system has thought through.
+3. **Slots and composition:** own content in a place with rules.
+4. **Base parts beneath:** own arrangement, same behaviour and accessibility.
+5. **From roles alone:** own part. It is recorded, and its team answers for keyboard, names and later changes.
+
+What is not on the list (reaching into the inside, copying the source) is not forbidden by wish but unsupported by name: it may break with any release. A step that many need and that is missing is work for the system.
+
+## 5. When it grows
+Split a package when a team has to take changes it cannot use, or when one part has to move faster than the rest; not because it is large. Tokens and icons are often parted first, since platforms use them without the components. Every split adds combinations that nobody has tested: name the sets that are tried together.
+
+## Good when
+Each part has one layer and one owner · no arrow points up · for a new need the team can say in a minute where it belongs · a new theme touches values only · a new product touches no core part.
+
+**Example (invented).** The core has `OrderCard` with `isSubscription`, `showRefund`, `partnerLogo`. Two products use it, each half of it. Wrong: a fourth property. Right: `Card` in the core with places for heading, content and actions; `OrderCard` and `SubscriptionCard` as recipes of their products; the list of amounts, used by both in the same way, becomes a part of its own. Cost: one release in which both exist.
+
+Sources, read on 31 December 2026: configuration, slots and own composition as a scale: [Spotify](https://engineering.atspotify.com/2023/5/multiple-layers-of-abstraction-in-design-systems). Tokens and icons with versions of their own: [Brad Frost](https://bradfrost.com/blog/post/design-system-versioning-single-library-or-individual-components/). The direction of dependencies is common software practice; the tables are our judgement.
 
 ---
 

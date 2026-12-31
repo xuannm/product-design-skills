@@ -45,7 +45,7 @@ Take what is there and begin. In the first lines: the verdict as far as it can b
 
 ## Process
 0. **Baseline.** Which approved design, which build, same window, theme, language, state? If not, stop comparing sizes: `references/comparing.md`.
-1. **Pair build captures ↔ Figma frames by ScreenID/state; report missing pairs (a state not in the build, or a build screen not in Figma).
+1. **Pair build captures ↔ Figma frames by ScreenID/state;** report missing pairs (a state not in the build, or a build screen not in Figma).
 2. **Image comparison** by `scripts/image_compare.py`; moving content (clock, map, names, amounts) under a mask. Look at each place it reports: most are something, some are nothing.
 3. **Structured comparison** when data exists: for web read the DOM/computed styles (font, colour, size) through a browser; for apps and embedded Android use a layout dump if dev provides one (Android `uiautomator dump`, layout inspector).
 4. **Classify the differences**:
@@ -157,7 +157,7 @@ Points of what was tested say nothing about the rest; the share that was tested 
 | Can it be accepted? | `acceptance.md`. A recommendation; people accept |
 
 ## The baseline first
-Which design, which version, approved by whom · which build · window, density, theme, language, role, state, data. Different window, theme, language, state: **not compared one to one**; say which picture is needed. What holds all the same (a wrong word, a missing part) can be told. Build ahead of the approved version, two documents that contradict each other: no defect and no pass, a question to the owner, with both sources.
+Which design, which version, approved by whom · which build · window, density, theme, language, role, state, data. Different window, theme, language, state: **not compared one to one**; say which picture is needed. What holds all the same (a wrong word, a missing part) can be told. Build ahead of the approved version, two documents that contradict each other: no defect and no pass, a question to the owner, with both sources. The same difference in many products, or no telling which side leads: `design-and-code.md` in the references of `xnm-design-system-governance`.
 
 **No defect:** letters drawn a little thinner or sharper, another density, other names, amounts and dates, a deviation with a name under it and a date until when. An agreed deviation is told as agreed.
 
@@ -175,7 +175,7 @@ Values (size, colour, family) come from the page, the file or the script. From a
 ## A finding
 Number · screen, state, window · expected, with where that stands · actual · place in the picture · severity · what to change · how sure.
 - **One cause, one finding,** with all its places. A wrong token on many screens is one. Things that may come from one cause (a font that did not load, and texts that overflow) are linked as "perhaps" and looked at again after the first is mended.
-- **Severity** by consequence: S0 blocks, loses or endangers · S1 a main task is hard or misunderstood · S2 noticeable · S3 small · S4 a wish. When it is mended is another column.
+- **Severity** by consequence: S0 blocks, loses or endangers · S1 a main task is hard or misunderstood · S2 noticeable · S3 small · S4 a wish. In the levels of the other skills: S0 C, S1 M, S2 and S3 m, S4 no fault. When it is mended is another column.
 - **Cause and owner** are guesses until somebody has looked at more than a picture. Say what would tell them apart.
 
 ## What belongs into the list of cases

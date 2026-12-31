@@ -17,14 +17,14 @@ The script finds, a person decides. Open one real place of each before it become
 
 | Group | Is one when | Is none when | Answer |
 |---|---|---|---|
-| **DUP** doubles | a change to one would always be right for the other | they look alike and mean different things, or change for different reasons | keep the one with more states, better access and wider use; carry over what only the other can; **or keep both and say in the documentation when which** |
+| **DUP** doubles | a change to one would always be right for the other | they look alike and mean different things, or change for different reasons | keep the one with more states, better accessibility and wider use; carry over what only the other can; **or keep both and say in the documentation when which** |
 | **GAP** hole in the grid | the neighbours have it and the case occurs | the combination makes no sense: write it down as not allowed | draw it, or `not_allowed` |
 | **GAP** same change by hand, detached parts | several teams or screens need the same thing | one designer's habit; the part could do it and nobody knew | ask what they needed; then the order in `variants.md` of `xnm-component-spec`: mode, text, swap, on and off, slot, variant, own part. Or explain what exists |
 | **ROL** wrong role | the token's purpose and its place differ, also when the colour is right today | the system allows it in writing | the role that fits; if none does, that is a missing role, not a wrong choice |
 | **REU** built by hand like a part | same purpose as the part | purpose differs | use the part; first ask why it was not used |
 | **REU** same build, no part | one purpose, several products or many screens | alike by chance; a list on one screen | see below |
 
-**Right colour, wrong role** is the fault that hides best: it looks sound until a theme, a brand or one of the two roles changes. Say in which mode it shows; `impact` with `rebind` compares the values. Text roles on fills, border roles as grounds, a status colour as decoration, `on-` colours away from their ground, the token of one part inside another.
+**Right colour, wrong role** is the fault that hides best: it looks sound until a theme, a brand or one of the two roles changes. Say in which mode it shows; `impact` with `rebind` compares the values. Text roles on fills, border roles as backgrounds, a status colour as decoration, `on-` colours away from their background, the token of one part inside another.
 
 **Where a repeated build belongs**
 | Seen | Becomes |
@@ -33,7 +33,7 @@ The script finds, a person decides. Open one real place of each before it become
 | again and again in one product, with its content | a recipe of that product, made of the system's parts |
 | in several products, free of their content | a part of the system: `xnm-component-spec` |
 
-A part that needs a new switch for each user was the wrong one: take it apart again, let each case keep what it needs, then look for what is really common. Two copies cost less than one wrong part.
+A part that needs a new property for each user was the wrong one: take it apart again, let each case keep what it needs, then look for what is really common. Two copies cost less than one wrong part.
 
 **Certain** is only what was read (a raw value, a variable that is gone). **Likely** needs one look, **ask** needs a person who knows the purpose. Do not raise a level because the number is large.
 
