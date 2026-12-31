@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>A finding that can be checked</title>
+<link rel="stylesheet" href="pictures.css">
+<style>
+.f { display:grid; grid-template-columns:228px 1fr; column-gap:30px; align-items:stretch }
+.scene { background:#ffffff; border:1.5px solid var(--line); border-radius:14px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px; color:#15202b; font-size:12.5px }
+.bt { width:168px; height:46px; border-radius:8px; color:#fff; font-weight:600; font-size:15px; display:flex; align-items:center; justify-content:center }
+.r { display:grid; grid-template-columns:92px 1fr; column-gap:16px; padding:9px 0; border-top:1px solid var(--hair); font-size:15px; line-height:21px } .r:first-child { border:0; padding-top:2px } .r:last-child { padding-bottom:2px }
+.r b { color:var(--accent) }
+.narrow .f { grid-template-columns:1fr; row-gap:14px } .narrow .scene { flex-direction:row; padding:18px 10px; gap:14px } .narrow .bt { width:150px } .narrow .scene svg { transform:rotate(-90deg) } .narrow .r { grid-template-columns:78px 1fr; column-gap:10px }
+</style>
+<body data-wide="900" data-narrow="390">
+<div class="f">
+  <div class="scene"><div class="bt" style="background:#93C5FD">Submit</div><svg width="16" height="18" viewBox="0 0 16 18" fill="none" stroke="#51606d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v13M3 10l5 5 5-5"/></svg><div class="bt" style="background:#2563EB">Create account</div></div>
+  <div>
+    <div class="r"><b>Seen</b><p>The main button looks switched off</p></div>
+    <div class="r"><b>Measured</b><p>White on pale blue has a contrast of 1.8:1</p></div>
+    <div class="r"><b>Compared</b><p>Text of this size needs 4.5:1, by WCAG 2.2</p></div>
+    <div class="r"><b>Repair</b><p>A stronger blue gives 5.2:1, and the words say what happens</p></div>
+    <div class="r"><b>Open</b><p>Do more people finish? Only a test with users can tell</p></div>
+  </div>
+</div>
+</body>
+</html>

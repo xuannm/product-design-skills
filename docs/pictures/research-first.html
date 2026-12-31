@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>It looks first, then asks</title>
+<link rel="stylesheet" href="pictures.css">
+<style>
+.lanes { display:grid; grid-template-columns:54px 1fr 1.5fr 1.15fr 1.1fr; grid-template-rows:auto 26px auto; column-gap:20px }
+.name { font-size:14px; font-weight:600; color:var(--soft); align-self:center }
+.b { border-radius:12px; padding:14px 16px; font-size:14px; line-height:20px } .b b { display:block; font-size:15.5px; margin-bottom:2px }
+.u { border:1.5px solid var(--accent); } .x { background:var(--panel) } .go { background:var(--fill); color:var(--on) }
+.j { position:relative } .j::before { content:""; position:absolute; left:30px; top:0; bottom:7px; width:2px; background:var(--accent) } .j::after { content:""; position:absolute; left:25px; bottom:0; border:6px solid transparent; border-bottom:0; border-top:9px solid var(--accent) }
+.j.up::before { top:7px; bottom:0 } .j.up::after { bottom:auto; top:0; border-top:0; border-bottom:9px solid var(--accent) }
+.far { margin-left:-112px }
+.narrow .far { margin-left:0 } .narrow .j { margin-left:0 !important }
+.narrow .lanes { display:flex; flex-direction:column; gap:0 } .narrow .name { display:none } .narrow .j { height:26px } .narrow .j.up { transform:scaleY(-1) }
+</style>
+<body data-wide="900" data-narrow="390">
+<div class="lanes">
+  <p class="name">You</p>
+  <div class="b u" style="grid-column:2;order:1"><b>One sentence</b>“We want gift cards in our shop.”</div>
+  <div class="b u far" style="grid-column:4;order:5"><b>A few clicks</b>only what nobody can look up: budget, deadline, taste</div>
+  <div class="j" style="grid-column:2;grid-row:2;order:2"></div><div class="j up" style="grid-column:3;grid-row:2;margin-left:calc(100% - 60px);order:4"></div><div class="j" style="grid-column:4;grid-row:2;margin-left:calc(100% - 60px);order:6"></div>
+  <p class="name" style="grid-row:3">xnm</p>
+  <div class="b x" style="grid-column:2 / 4;grid-row:3;order:3"><b>Looks how others solve it, then proposes</b>findings with their sources, a brief with its reasons, and one to four questions. Then it waits.</div>
+  <div class="b go" style="grid-column:4 / 6;grid-row:3;order:7"><b>Goes on, step by step</b>and stops again where a choice is yours</div>
+</div>
+</body>
+</html>

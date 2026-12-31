@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>How skills work together</title>
+<link rel="stylesheet" href="pictures.css">
+<style>
+.line { display:grid; grid-template-columns:repeat(5,1fr); column-gap:18px; position:relative }
+.st { position:relative }
+.st h3 { font-size:17px; line-height:23px; letter-spacing:-.01em }
+.st .skill { white-space:normal; font-size:12px; line-height:16px; height:34px; display:block; color:var(--soft); margin-top:2px }
+.track { position:relative; height:22px; margin:6px -18px 8px 0 }
+.track::before { content:""; position:absolute; left:0; right:0; top:9px; height:3px; background:var(--accent) }
+.track::after { content:""; position:absolute; left:0; top:3px; width:15px; height:15px; border-radius:50%; background:var(--accent) }
+.st:last-child .track { margin-right:0 } .st:last-child .track::before { right:auto; width:10px }
+.made { background:var(--panel); border-radius:12px; padding:14px 14px 12px; height:134px }
+.made svg { width:100%; height:62px }
+.made p { font-size:13.5px; line-height:18px; margin-top:9px }
+.back { display:grid; grid-template-columns:repeat(5,1fr); column-gap:18px; height:44px }
+.back div { grid-column:3 / 6; margin:0 78px 0 78px; border:2px solid var(--accent); border-top:0; border-radius:0 0 12px 12px; position:relative; height:27px }
+.back div::before { content:""; position:absolute; left:-6.5px; top:-1px; border:5.5px solid transparent; border-top:0; border-bottom:9px solid var(--accent) }
+.back span { position:absolute; left:50%; bottom:-11px; transform:translateX(-50%); background:var(--ground); padding:0 10px; font-size:14px; white-space:nowrap }
+:root { --ground:#ffffff } .dark { --ground:#0d1117 }
+.foot { display:flex; gap:34px; font-size:14px; color:var(--soft); margin-top:10px } .foot b { color:var(--ink) }
+.narrow .line { grid-template-columns:1fr } .narrow .st { display:grid; grid-template-columns:32px 1fr 112px; grid-template-rows:auto 1fr; min-height:94px }
+.narrow .track { grid-column:1; grid-row:1 / 3; height:auto; margin:0 } .narrow .track::before { left:6px; width:3px; right:auto; top:8px; bottom:-8px; height:auto } .narrow .track::after { top:4px }
+.narrow .st:last-child .track::before { display:none }
+.narrow .st > div:first-child { grid-column:2; grid-row:1 } .narrow .st .skill { height:auto; font-size:11.5px; white-space:nowrap }
+.narrow .made { display:contents } .narrow .made svg { grid-column:3; grid-row:1 / 3; height:74px; background:var(--panel); border-radius:10px; padding:9px 10px } .narrow .made p { grid-column:2; grid-row:2; margin-top:3px }
+.narrow .back { display:none } .narrow .foot { display:block } .narrow .foot p { margin-bottom:6px }
+</style>
+<body data-wide="900" data-narrow="390">
+<div class="line">
+  <div class="st"><div><h3>Requirements</h3><span class="skill">xnm-requirements-<wbr>analysis</span></div><div class="track"></div>
+    <div class="made"><svg class="mini" viewBox="0 0 110 62"><rect class="p" x="24" y="2" width="62" height="58" rx="5"/><path class="a" d="M33 16l3 3 6-7M33 32l3 3 6-7"/><path class="l" d="M50 16h27M50 32h27M50 47h18"/><circle cx="37" cy="47" r="3.6"/></svg><p>A list, each with its source</p></div></div>
+  <div class="st"><div><h3>Flow</h3><span class="skill">xnm-interaction-<wbr>flow-design</span></div><div class="track"></div>
+    <div class="made"><svg class="mini" viewBox="0 0 110 62"><rect class="p" x="2" y="8" width="26" height="18" rx="4"/><path d="M28 17h13"/><path class="p a" d="M54 4l13 13-13 13-13-13z"/><path d="M67 17h15M54 30v14h28"/><rect class="p" x="82" y="8" width="26" height="18" rx="4"/><rect class="p" x="82" y="35" width="26" height="18" rx="4"/></svg><p>The main path and where it turns</p></div></div>
+  <div class="st"><div><h3>Prototype</h3><span class="skill">xnm-figma-to-<wbr>prototype</span></div><div class="track"></div>
+    <div class="made"><svg class="mini" viewBox="0 0 110 62"><rect class="p" x="38" y="2" width="34" height="58" rx="6"/><rect class="l" x="44" y="10" width="22" height="16" rx="2"/><path class="l" d="M44 33h22M44 39h14"/><rect class="f" x="44" y="46" width="22" height="7" rx="2"/><path class="p" d="M62 50l13 5-5 2-2 5z"/></svg><p>Something people can tap through</p></div></div>
+  <div class="st"><div><h3>Forgotten cases</h3><span class="skill">xnm-abnormal-<wbr>case-finder</span></div><div class="track"></div>
+    <div class="made"><svg class="mini" viewBox="0 0 110 62"><rect class="p" x="8" y="6" width="28" height="48" rx="5"/><rect class="p" x="41" y="6" width="28" height="48" rx="5"/><rect class="p" x="74" y="6" width="28" height="48" rx="5"/><path class="a" d="M55 20v9M55 35v.5"/><path class="l" d="M15 20h14M15 27h9M48 44h14"/><path class="l" stroke-dasharray="1 4" d="M80 28h16"/></svg><p>Failed, empty, slow, not allowed</p></div></div>
+  <div class="st"><div><h3>Review</h3><span class="skill">xnm-review-<wbr>orchestrator</span></div><div class="track"></div>
+    <div class="made"><svg class="mini" viewBox="0 0 110 62"><rect class="p" x="26" y="3" width="34" height="56" rx="6"/><path class="l" d="M33 15h20M33 22h13M33 40h20"/><circle class="f" cx="60" cy="16" r="7"/><circle class="f" cx="60" cy="40" r="7"/><path class="l" d="M74 16h16M74 40h11"/></svg><p>What does not hold yet, in order</p></div></div>
+</div>
+<div class="back"><div><span>What does not hold goes back</span></div></div>
+<div class="foot"><p><b>Each step takes what the last one made.</b> You see it before the next begins.</p><p class="only-narrow">What does not hold in the review goes back to the prototype.</p></div>
+</body>
+</html>

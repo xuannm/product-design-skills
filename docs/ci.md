@@ -15,6 +15,7 @@ For maintainers: what runs on GitHub, what each result shows, and how to run the
 | Browser, run | Pages with planted faults, sound pages, scenarios of the examples, rules of axe-core | `evals/browser/test_page_run.py`, `test_page_check.py` |
 | Benchmark | Cases, stored folders, scores counted again, known misses | `evals/bench/bench.py`, `evals/workflows/check_regressions.py` |
 | Native starter | The Android and the iPhone project of `xnm-native-prototype` build with the tools of the runner, start on an emulator and a simulator, and the main task on Android gives the right words for each answer. Only when that skill's scripts change. Nothing about a real phone or a signature | `.github/workflows/native.yml` |
+| Pictures | Every picture of the documentation belongs to its source, and names only skills that exist. Whether it is right and looks good, a person sees | `tools/draw_pictures.py --check` |
 | Packages | Every archive for Claude and ChatGPT is valid and builds twice to the same bytes | `tools/build_packages.py` |
 | Installation | The command-line tools of Claude Code and Codex install the plugins and see exactly the skills of the folders | `tools/install_test.py` |
 | Kept out | Texts the author keeps out are in no file, version, commit message or pull request | `tools/check_kept_out.py`, on GitHub |

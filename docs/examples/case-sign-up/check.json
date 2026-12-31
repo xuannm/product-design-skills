@@ -6,13 +6,13 @@
  "states": [
   {"name": "short-password", "steps": [
    {"do": "type", "target": {"label": "Email"}, "text": "ines@example.com"},
-   {"do": "type", "target": {"label": "Password"}, "text": "drill"},
+   {"do": "type", "target": {"label": "Password"}, "text": "tide5"},
    {"do": "click", "target": {"role": "button", "name": "Create account"}}]},
   {"name": "sent-empty", "steps": [
    {"do": "click", "target": {"role": "button", "name": "Create account"}}]},
   {"name": "created", "clock": true, "steps": [
    {"do": "type", "target": {"label": "Email"}, "text": "ines@example.com"},
-   {"do": "type", "target": {"label": "Password"}, "text": "drill-and-saw"},
+   {"do": "type", "target": {"label": "Password"}, "text": "tide-and-anchor"},
    {"do": "click", "target": {"role": "button", "name": "Create account"}},
    {"do": "advance", "ms": 1000}]}
  ]

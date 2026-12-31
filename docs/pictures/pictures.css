@@ -1,0 +1,20 @@
+/* The look of all pictures. One library changes only --accent, --fill and --tint in :root and .dark. */
+:root { --ink:#15202b; --soft:#51606d; --line:#b9c4cd; --hair:#dbe2e7; --paper:#ffffff; --panel:#f3f6f8;
+        --accent:#1d4fd7; --fill:#1d4fd7; --tint:#e8eefc; --on:#ffffff; --on-soft:#d3defa; }
+.dark { --ink:#e9eef3; --soft:#a5b2bd; --line:#4b5965; --hair:#2d3842; --paper:#161d25; --panel:#1a222b;
+        --accent:#93b4ff; --fill:#2f5fe3; --tint:#1a2a4d; --on:#ffffff; --on-soft:#d9e3ff; }
+@page { margin:0 }
+* { box-sizing:border-box; margin:0; padding:0 }
+html { background:transparent }
+body { font:400 15px/1.45 Inter, sans-serif; color:var(--ink); padding:6px 4px 8px; font-feature-settings:"cv11","ss03" }
+b { font-weight:600 }
+.soft { color:var(--soft) }
+.skill { font:500 12.5px/1.4 "JetBrains Mono", monospace; letter-spacing:-.035em; color:var(--accent); white-space:nowrap }
+.over { font-size:13px; font-weight:600; color:var(--soft) }
+.only-narrow { display:none } .narrow .only-narrow { display:block } .narrow .only-wide { display:none !important }
+/* Parts used by several pictures */
+.you { display:inline-flex; align-items:center; gap:7px; font-size:13.5px; font-weight:600 }
+.you::before { content:""; width:11px; height:11px; border-radius:50%; border:3px solid var(--accent); background:var(--paper) }
+svg.mini { display:block; stroke:var(--ink); stroke-width:1.6; fill:none; stroke-linecap:round; stroke-linejoin:round }
+svg.mini .f { fill:var(--accent); stroke:none } svg.mini .a { stroke:var(--accent); stroke-width:2.2 } svg.mini .p { fill:var(--paper) } svg.mini .l { stroke:var(--line) }
+.card { background:#fff } .card body { background:#fff; box-sizing:border-box; padding:28px 32px }

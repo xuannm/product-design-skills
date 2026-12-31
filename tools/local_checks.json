@@ -350,6 +350,11 @@
  "checks": [
   [
    "repository",
+   "Pictures of the documentation fit their sources and name real skills",
+   "tools/draw_pictures.py --check"
+  ],
+  [
+   "repository",
    "Tests of the look for texts that stay out",
    "tools/test_check_kept_out.py"
   ],

@@ -27,6 +27,13 @@ How to get from "it works" to "that is ours": a direction, an arrangement that f
 A small change in an agreed look needs none of this: just say it.
 
 ## The way
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="pictures/critic-narrow-dark.svg">
+  <source media="(max-width: 640px)" srcset="pictures/critic-narrow.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="pictures/critic-dark.svg">
+  <img src="pictures/critic.svg" alt="One session builds. Another one criticises from the pictures and the goal alone. What does not hold goes back, and after three rounds at most the best version stays.">
+</picture>
+
 ```mermaid
 flowchart TD
   B["Brief, or an existing screen"] --> D["Direction:<br/>an idea from the subject"]

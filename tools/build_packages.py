@@ -143,8 +143,13 @@ def package(plugin, platform):
             files[name] = (plugin / name).read_bytes()
     if "README.md" in files:
         files["README.md"] = adapt_readme(files["README.md"].decode("utf-8"), plugin).encode("utf-8")
+    for p in sorted((plugin / "assets").glob("*.svg")):                    # the pictures of the README
+        files["assets/" + p.name] = p.read_bytes()
     if platform == "claude":
         files[".claude-plugin/plugin.json"] = (plugin / ".claude-plugin" / "plugin.json").read_bytes()
+        icon = load(plugin / ".claude-plugin" / "plugin.json").get("icon")
+        if icon:
+            files[pathlib.PurePosixPath(icon).as_posix()] = (plugin / icon).read_bytes()
         for p in sorted((plugin / "commands").glob("*.md")):
             files["commands/" + p.name] = p.read_bytes()
     else:
@@ -190,6 +195,8 @@ def check_archive(data, plugin, platform):
         say("must hold exactly one manifest, %s; found %s" % (want, manifests))
     elif json.loads(files[want])["name"] != plugin.name:
         say("the manifest has another name")
+    elif platform == "claude" and pathlib.PurePosixPath(json.loads(files[want]).get("icon") or want).as_posix() not in files:
+        say("the icon of the manifest is not in the archive")
     source = skill_files(plugin, platform)
     for n in sorted(set(source) | {n for n in files if n.startswith("skills/")}):
         if source.get(n) != files.get(n):

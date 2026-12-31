@@ -1,6 +1,6 @@
 # Architecture
 
-How the library is put together, how it is used, checked and distributed. Other diagrams stand where they explain something: [how a workflow runs](workflows/README.md#how-a-workflow-runs), [with another library](workflows/README.md#with-another-library), [prototype first](workflows/designer-guide.md#prototype-first), [from a draft to the hand-over](workflows/lead-guide.md#from-a-draft-to-the-hand-over), [what a request leads to](asking.md#what-a-request-leads-to), [follow-ups](asking.md#follow-ups) [how the research skills hang together](research.md#how-the-skills-hang-together), [from a picture to a chance](benchmark.md#from-a-picture-to-a-chance), [what makes up the technical context](technical-context.md#the-file), [where states come from](states.md#where-it-comes-from), [from a goal to a measure](strategy.md#from-a-goal-to-a-measure) and [which page is read for what](practice.md#which-page-is-read-for-what).
+How the library is put together, how it is used, checked and distributed. The short way in is [the method in pictures](method.md). Other diagrams stand where they explain something: [how a workflow runs](workflows/README.md#how-a-workflow-runs), [with another library](workflows/README.md#with-another-library), [prototype first](workflows/designer-guide.md#prototype-first), [from a draft to the hand-over](workflows/lead-guide.md#from-a-draft-to-the-hand-over), [what a request leads to](asking.md#what-a-request-leads-to), [follow-ups](asking.md#follow-ups) [how the research skills hang together](research.md#how-the-skills-hang-together), [from a picture to a chance](benchmark.md#from-a-picture-to-a-chance), [what makes up the technical context](technical-context.md#the-file), [where states come from](states.md#where-it-comes-from), [from a goal to a measure](strategy.md#from-a-goal-to-a-measure) and [which page is read for what](practice.md#which-page-is-read-for-what).
 
 In every diagram a dashed line means optional: it applies only in the case the text names. Each diagram is repeated in words below it.
 
@@ -16,16 +16,12 @@ In every diagram a dashed line means optional: it applies only in the case the t
 
 The library is one plugin with two layers: general skills hold the method, and packs hold the knowledge of a field that is added to it.
 
-```mermaid
-flowchart TB
-  subgraph general["General skills: the method"]
-    understand["Understand and decide<br/>research, strategy, analysis"] --> shape["Shape the solution<br/>design, interaction,<br/>interface, design systems"]
-    shape --> write["Write and specify<br/>texts, specification"]
-    write --> check["Check<br/>review"]
-  end
-  industry["Industry packs<br/>SaaS, fintech<br/>e-commerce, health<br/>travel, mobility<br/>property, smart home<br/>robotics"] -.-> general
-  topic["Topic packs<br/>privacy, legal"] -.-> general
-```
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="pictures/inside-narrow-dark.svg">
+  <source media="(max-width: 640px)" srcset="pictures/inside-narrow.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="pictures/inside-dark.svg">
+  <img src="pictures/inside.svg" alt="xnm is the one entry. Behind it stand skills to understand, shape, write and check. Knowledge of a field, such as fintech or health, joins when needed. Globalization Skills can be added.">
+</picture>
 
 In words: the general skills follow the design process, from understanding users to the final check. Industry packs and topic packs can be added to any of them. Dashed means optional: a pack is read only when the request belongs to its field.
 

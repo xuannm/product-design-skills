@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>A sign-up screen, before and after</title>
+<link rel="stylesheet" href="pictures.css">
+<style>
+body { padding:0; color:#15202b }
+.p { background:#e6ebf1; padding:24px 26px; border-radius:16px; display:grid; grid-template-columns:repeat(3,360px); column-gap:34px }
+h2 { font-size:19px; line-height:25px; letter-spacing:-.01em } h2 + p { font-size:15px; color:#475563; margin-bottom:14px }
+.s { position:relative; width:360px; height:680px; background:#fff; border:1.5px solid #b9c4cd; border-radius:22px }
+.s iframe { width:100%; height:677px; border:0; border-radius:21px; display:block } .s img { display:block; width:357px; border-radius:21px; height:677px; object-fit:cover; object-position:top }
+.n { font-style:normal; position:absolute; width:27px; height:27px; border-radius:50%; background:#6d28d9; color:#fff; font-weight:700; font-size:15px; display:flex; align-items:center; justify-content:center; box-shadow:0 0 0 2.500px #fff }
+</style>
+<body data-wide="1200" data-views="wide">
+<div class="p">
+  <div><h2>Before</h2><p>Six problems, in the order of repair</p><div class="s"><img src="../examples/first-review/screen.svg" alt="">
+    <i class="n" style="left:316px;top:127px">5</i><i class="n" style="left:316px;top:182px">2</i><i class="n" style="left:316px;top:264px">6</i><i class="n" style="left:310px;top:339px">1</i><i class="n" style="left:158px;top:372px">3</i><i class="n" style="left:320px;top:372px">4</i></div></div>
+  <div><h2>After, with a password that is too short</h2><p>Gone: two fields (6) and “Reset” (4)</p><div class="s"><iframe name="wrong" src="../examples/case-sign-up/after.html"></iframe>
+    <i class="n" style="left:72px;top:206px" id="n5">5</i><i class="n" style="left:324px;top:391px" id="n2">2</i><i class="n" style="left:266px;top:440px" id="n1">1</i><i class="n" style="left:322px;top:472px" id="n3">3</i></div></div>
+  <div><h2>After, done</h2><p>What was kept, and where to go now</p><div class="s"><iframe name="done" src="../examples/case-sign-up/after.html"></iframe></div></div>
+</div>
+<script type="application/json" id="steps">[
+ {"frame": "wrong", "fill": "#email", "with": "ines@example.com"}, {"frame": "wrong", "fill": "#password", "with": "tide5"}, {"frame": "wrong", "click": "#send"}, {"frame": "wrong", "click": "h1"},
+ {"frame": "done", "fill": "#email", "with": "ines@example.com"}, {"frame": "done", "fill": "#password", "with": "tide-and-anchor"}, {"frame": "done", "click": "#send"}, {"wait": 1000}
+]</script>
+</body>
+</html>

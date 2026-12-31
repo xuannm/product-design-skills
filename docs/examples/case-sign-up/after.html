@@ -3,54 +3,72 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Create your account</title>
+<title>Create your account, Skerry</title>
 <style>
-:root { --ink:#111827; --soft:#4b5563; --line:#6b7280; --act:#2563eb; --bad:#b91c1c }
+:root { --ink:#13233a; --soft:#4c5b70; --line:#6b7a90; --act:#2563eb; --deep:#17408f; --sky:#dcebfb; --bad:#b42318; --bad-ground:#fef3f1 }
 * { box-sizing:border-box }
 body { margin:0; font:16px/1.5 Inter, Arial, sans-serif; color:var(--ink); background:#fff }
-main { max-width:390px; margin:0 auto; padding:40px 24px }
-h1 { font-size:26px; line-height:1.25; margin:0 0 4px }
+main { max-width:390px; min-height:100vh; margin:0 auto; background:#fff }
+h1 { font-size:28px; line-height:34px; letter-spacing:-.02em; margin:0 }
 p { margin:0 }
-.sub, .help { color:var(--soft) }
-.field { margin-top:20px }
+.scene { display:block; width:100%; height:auto; background:var(--sky) }
+form, #done { padding:18px 24px 20px }
+.sub { margin-top:4px; color:var(--soft) }
+.field { margin-top:18px }
+.top { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline; column-gap:12px }
 label { font-weight:600 }
-.help { font-size:14px }
-input[type=email], input[type=password], input[type=text] { width:100%; height:48px; margin-top:6px; padding:0 14px; font:inherit; color:inherit; border:1px solid var(--line); border-radius:8px; background:#fff }
+.help { font-size:14px; color:var(--soft) }
+.field input { width:100%; height:52px; margin-top:6px; padding:0 16px; font:inherit; color:inherit; border:1.5px solid var(--line); border-radius:10px; background:#fff }
 .pass { position:relative }
-.pass input { padding-right:76px }
-.pass button { position:absolute; right:4px; bottom:2px; height:44px; min-width:64px; border:0; background:none; font:600 14px Inter, Arial, sans-serif; color:var(--act); cursor:pointer }
-[aria-invalid=true] { border:2px solid var(--bad) !important }
-.error { display:flex; gap:8px; margin-top:6px; font-size:14px; color:var(--bad) }
+.pass input { padding-right:84px }
+.pass button { position:absolute; right:4px; bottom:4px; height:44px; min-width:68px; border:0; border-radius:8px; background:none; font:600 15px Inter, Arial, sans-serif; color:var(--act); cursor:pointer }
+.field input[aria-invalid=true] { border:2px solid var(--bad); background:var(--bad-ground) }
+.error { display:flex; gap:8px; margin-top:8px; font-size:15px; line-height:20px; color:var(--bad) }
 .error[hidden] { display:none }
-.error svg { flex:none; margin-top:2px }
-.offers { display:flex; gap:12px; align-items:flex-start; min-height:44px; margin-top:20px; padding-top:10px; font-weight:400; cursor:pointer }
+.error svg { flex:none; margin-top:1px }
+.offers { display:flex; gap:12px; align-items:center; min-height:48px; margin-top:14px; font-weight:400; cursor:pointer }
 .offers input { width:24px; height:24px; margin:0; flex:none; accent-color:var(--act) }
-.main { width:100%; min-height:48px; margin-top:20px; border:0; border-radius:8px; background:var(--act); color:#fff; font:600 16px Inter, Arial, sans-serif; cursor:pointer }
+.main { display:flex; align-items:center; justify-content:center; width:100%; min-height:52px; margin-top:14px; border:0; border-radius:10px; background:var(--act); color:#fff; font:600 17px Inter, Arial, sans-serif; text-decoration:none; cursor:pointer }
 .terms { margin-top:12px; font-size:14px; color:var(--soft) }
-.signin { margin-top:16px }
+.signin { margin-top:14px; padding-top:8px; border-top:1px solid #dfe5ec }
 a { color:var(--act) }
-.signin a { display:inline-block; padding:10px 4px }
-.main:hover { background:#1d4ed8 }
-.main:active { background:#1e40af }
+.signin a { display:inline-block; padding:10px 4px; font-weight:600 }
+.facts { margin:22px 0 10px; padding:0; list-style:none }
+.facts li { display:grid; grid-template-columns:24px 1fr; gap:12px; padding:13px 0; border-top:1px solid #dfe5ec }
+.facts svg { margin-top:1px }
+.facts span { display:block; font-size:15px; color:var(--soft); overflow-wrap:anywhere }
+.later { display:block; margin-top:6px; padding:12px; text-align:center; font-weight:600 }
+.main:hover { background:#1d4ed8; color:#fff }
+.main:active { background:#1e40af; color:#fff }
 .main:disabled { background:#4b5563; cursor:default }
-.pass button:hover, a:hover { color:#1e40af; text-decoration:underline }
-.pass button:active, a:active { color:#111827 }
+.pass button:hover, a:not(.main):hover { color:#1e40af; text-decoration:underline }
+.pass button:active, a:not(.main):active { color:#13233a }
 :focus-visible { outline:3px solid var(--act); outline-offset:2px }
+h1:focus-visible { outline:0 }
 </style>
 </head>
 <body>
 <main>
+  <svg class="scene" id="scene" viewBox="0 12 390 116" aria-hidden="true">
+    <rect width="390" height="132" fill="#dcebfb"/>
+    <circle cx="306" cy="60" r="19" fill="#fff"/>
+    <path d="M0 88c24-3 40-20 66-20 22 0 30 11 50 11 14 0 20-7 34-7 22 0 34 15 58 16h182v44H0z" fill="#a9c8ec"/>
+    <path d="M210 88c12-1 20-9 34-9 16 0 22 8 40 9z" fill="#86afe0"/>
+    <rect y="88" width="390" height="44" fill="#2f66c8"/>
+    <path d="M0 101h70M96 97h60M262 99h128M20 116h88M176 121h70M288 114h72" stroke="#7fa8ec" stroke-width="2" stroke-linecap="round"/>
+    <g id="boat"><path d="M203 24v70" stroke="#13233a" stroke-width="3" stroke-linecap="round"/><path d="M199 30v53h-37c18-13 31-30 37-53z" fill="#fff"/><path d="M208 38c17 12 27 28 30 45h-30z" fill="#17408f"/><path d="M160 92h87c-4 11-11 17-20 17h-45c-10 0-18-6-22-17z" fill="#13233a"/><path d="M164 98h79" stroke="#fff" stroke-width="2"/></g>
+    <text x="24" y="44" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="700" fill="#13233a" letter-spacing="-.3">Skerry</text>
+  </svg>
   <form id="form" novalidate>
     <h1>Create your account</h1>
-    <p class="sub">All you need is an email and a password.</p>
+    <p class="sub">To book a boat and find your trips again.</p>
     <div class="field">
       <label for="email">Email</label>
       <input id="email" type="email" autocomplete="email" required aria-describedby="email-error">
       <p class="error" id="email-error" hidden></p>
     </div>
     <div class="field">
-      <label for="password">Password</label>
-      <p class="help" id="rule">At least 8 characters</p>
+      <div class="top"><label for="password">Password</label><span class="help" id="rule">At least 8 characters</span></div>
       <div class="pass">
         <input id="password" type="password" autocomplete="new-password" required aria-describedby="rule password-error">
         <button type="button" id="show" aria-label="Show password">Show</button>
@@ -64,16 +82,23 @@ a { color:var(--act) }
   </form>
   <section id="done" hidden>
     <h1 tabindex="-1">Your account is ready</h1>
-    <p class="sub" id="who"></p>
+    <p class="sub">You are signed in.</p>
+    <ul class="facts">
+      <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.500"/><path d="M4 7l8 6 8-6"/></svg><div><b>Your email</b><span id="who"></span></div></li>
+      <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16.500V11a6 6 0 0 1 12 0v5.500l1.500 1.500h-15zM10 21h4"/></svg><div><b>Offers by email</b><span id="mail"></span></div></li>
+      <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.500" width="10" height="19" rx="2.500"/><path d="M11 18.500h2"/></svg><div><b>Phone number</b><span>We ask when you book, so that the harbour can reach you.</span></div></li>
+    </ul>
+    <a class="main" href="#boats">Find a boat</a>
+    <a class="later" href="#settings">Change my settings</a>
   </section>
 </main>
 <script>
 // An invented product. Nothing is sent: the answer of the server is simulated.
 const $ = id => document.getElementById(id);
-const icon = '<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#b91c1c"/><path d="M8 4v5M8 11v1.5" stroke="#fff" stroke-width="2"/></svg>';
+const icon = '<svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="9" fill="#b42318"/><path d="M9 4.600v5M9 12.600v.600" stroke="#fff" stroke-width="2.200" stroke-linecap="round"/></svg>';
 const rules = {
   email: v => !v.trim() ? 'Enter your email address.' : /^\S+@\S+\.\S+$/.test(v.trim()) ? '' : 'Enter an address with an @ and a dot, such as name@example.com.',
-  password: v => !v ? 'Choose a password with at least 8 characters.' : v.length < 8 ? `Use at least 8 characters. You have ${v.length}.` : ''
+  password: v => !v ? 'Choose a password with at least 8 characters.' : v.length < 8 ? `Add ${8 - v.length} more character${v.length === 7 ? '' : 's'}. ${v.length} of 8 so far.` : ''
 };
 function check(id) {
   const text = rules[id]($(id).value), out = $(id + '-error');
@@ -97,7 +122,8 @@ $('form').addEventListener('submit', e => {
   if ($('send').disabled) return;
   $('send').disabled = true; $('send').textContent = 'Creating your account…';
   setTimeout(() => {
-    $('form').hidden = true; $('done').hidden = false; $('who').textContent = 'You are signed in as ' + $('email').value.trim() + '.';
+    $('form').hidden = true; $('done').hidden = false; $('who').textContent = $('email').value.trim();
+    $('mail').textContent = $('offers').checked ? 'On. You can switch them off at any time.' : 'Off, as you left it.';
     document.querySelector('#done h1').focus();
   }, 800);
 });

@@ -4,6 +4,9 @@ Versions have three numbers: the last for corrections, the middle when something
 
 ## Not released
 
+- **Pictures of its own instead of generated diagrams** in the README, and a new page, [the method in pictures](docs/method.md): how a request is read, how skills hand on their results, look first and then ask, what a finding consists of, and who judges a design, each with the reason.
+- **The example drawn anew:** the sign-up screen now belongs to a product, shows the error in words and does not end with the button ([case](docs/examples/case-sign-up/README.md)).
+- **A page of its own for the plugin:** the README inside the plugin, which a directory shows as its page, now has a start in a minute, a table of jobs with their names, how it works and why, and the limits. Descriptions for Claude and ChatGPT are rewritten.
 - **The command `xnm-review-screen` no longer decides the depth for you:** it was always quick, also for a payment page. Now your word counts, or you are asked. Two or more versions of a screen are compared instead of reviewed one by one. The description of `xnm-review-orchestrator` says this first, where it is still seen when a long list is cut short.
 - **"Repair it" after a review** has its line in the table of `xnm`: in the Figma file, or as a page when there is only a picture. Findings and depth are kept.
 - **The flow of a process is walked by a script:** when `xnm-business-process-model` draws, it now also goes every way through the process and says where a join waits for ever, a step runs twice, a loop has no way out, an end cuts other work off, or a step is never reached, with the choices that lead there. The drawings stay as they are. The BPMN page also tells tasks for people, systems and rules apart, and a shared process that others call.

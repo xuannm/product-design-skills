@@ -46,6 +46,7 @@ for platform in bp.PLATFORMS:
     case(platform + ": changed skill text", reported({**good, SKILL: good[SKILL] + b"x"}, platform, "differs from the source"))
     case(platform + ": skill that is not in the source", reported({**good, "skills/xnm-new/SKILL.md": good[SKILL]}, platform, "differs from the source"))
     case(platform + ": path that leaves the package", reported({**good, "../x.md": b""}, platform, "unsafe path"))
+    case(platform + ": picture of the README is packed", not (PLUGIN / "assets").is_dir() or any(n.startswith("assets/") for n in good))
     case(platform + ": link to a file that is not packed", reported({**good, "README.md": b"[a](docs/none.md)"}, platform, "not in the archive"))
     case(platform + ": licence left out", reported({k: v for k, v in good.items() if k != "LICENSE"}, platform, "LICENSE missing"))
     case(platform + ": development file in the package", reported({**good, "evals/notes.txt": b""}, platform, "development or credential file"))

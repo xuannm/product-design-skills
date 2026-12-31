@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "xnm-product-design",
   "version": "1.7.0",
-  "description": "XNM Design: Skills for the whole product design process, in any industry: research, strategy, business analysis, UX and interaction design, interface and visual design, design systems, product texts, specification, handover and review, with prototypes, work in Figma and checks in a browser. Say what you need in your own words and the fitting skill is chosen. Knows fintech, e-commerce, health, SaaS, travel, mobility, property, smart homes, robotics, privacy and law, used only when needed.",
+  "description": "A design partner from the first question to the handover. Say what you need in your own words; the fitting skills are chosen, every finding shows its evidence, and you decide. Research, strategy, business analysis, flows, interface and visual design, design systems, product texts, prototypes, Figma, accessibility, specification and review. Adds knowledge of fintech, e-commerce, health, SaaS, travel, mobility, property, smart home, robotics, privacy and law only when needed.",
   "author": {
     "name": "xuannm",
     "url": "https://github.com/xuannm"
@@ -40,8 +40,8 @@
     "com.openai": {
       "interface": {
         "displayName": "XNM Product Design",
-        "shortDescription": "From research to handover",
-        "longDescription": "XNM Product Design: Skills for the whole product design process, in any industry: research, strategy, business analysis, UX and interaction design, interface and visual design, design systems, product texts, specification, handover and review, with prototypes, work in Figma and checks in a browser. Say what you need in your own words and the fitting skill is chosen. Knows fintech, e-commerce, health, SaaS, travel, mobility, property, smart homes, robotics, privacy and law, used only when needed.",
+        "shortDescription": "From question to handover",
+        "longDescription": "XNM Product Design is a design partner for the whole way from the first question to the handover. Say in your own words what you need, add a picture, a link, notes or a document, and it takes the skills that fit.\n\nWHO IT IS FOR\nDesigners, researchers, product owners, business analysts and writers, in any industry.\n\nWHAT IT DOES\n• Research: plan interviews, surveys and tests, and turn notes into findings with evidence\n• Strategy and analysis: requirements, priorities, processes, business rules\n• Design: flows, forms, states, layout, colour, type, icons, motion, charts, design systems\n• Prototypes people can use in a browser or on a phone, and real layers in Figma\n• Texts: product copy, voice, error messages\n• Review: screens, whole apps and sites, accessibility, build against design\n• Handover: specifications, unusual cases, acceptance tests\n\nKnowledge of fintech, e-commerce, health, SaaS, travel, mobility, property, smart home, robotics, privacy and law joins only when the request belongs there.\n\nHOW IT WORKS\nIt reads the result you want and takes the fewest skills that give it. It looks up what can be found out and asks only what you alone know. Facts, conclusions and open points stay apart, so that every finding can be checked.\n\nLIMITS\nIt does not replace a test with users, or a specialist for law, medicine or finance. It changes no file or ticket before your yes. Work in Figma needs a Figma connection. Results vary between runs.\n\nStart with: xnm",
         "developerName": "xuannm",
         "category": "Productivity",
         "brandColor": "#2563EB",

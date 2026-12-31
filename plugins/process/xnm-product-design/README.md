@@ -1,34 +1,59 @@
-# xnm-product-design
+# XNM Product Design
 
-The whole library in one plugin: 114 skills for product design, from the first question to the handover, in any industry.
+A design partner for the whole way from the first question to the handover. Say in your own words what you need and add what you have. It takes the skills that fit, does the work step by step, and shows for every finding what it rests on. You decide.
 
-Say what you need in your own words and add your material. One name to remember: `xnm`, in Claude Code `/xnm-product-design:xnm`. Alone it shows a short menu.
+For designers, researchers, product owners, analysts and writers, in any industry. 114 skills, one name to remember: `xnm`.
 
-```
-/plugin marketplace add xuannm/product-design-skills
-/plugin install xnm-product-design@product-design-skills
-```
+![The sentence “Guests give up when they pay for a room. What do we repair first?” is read in four parts: the question, the field, the result and the material. xnm chooses xnm-conversion-review and xnm-travel-pack, leaves two other skills for later or out, and gives one list, the worst first. You decide.](assets/how-it-works.svg)
 
-Other assistants and updates: [getting started](https://github.com/xuannm/product-design-skills#getting-started).
+## Start in a minute
+1. Open a new chat after installing.
+2. Say what you need, and attach a picture, a link, notes or a document.
+3. Read the result. Then say "repair it", "look closer at this" or "what comes next?"
 
-| Step | For example |
-| --- | --- |
-| Research, strategy, analysis | plan and evaluate interviews and tests, decide what comes first, model processes and rules |
-| Design, interaction, interface | flows, forms, states, look, letters, colour, prototypes, work in Figma |
-| Design systems, texts, specification | tokens and components, voice and wording, use cases, unusual cases, handover |
-| Review | screens, whole apps and sites, accessibility, a running page in a browser, build against design |
-| Packs | fintech, e-commerce, health, SaaS, travel, mobility, property, smart home, robotics, privacy, legal: added only when the request belongs there |
-
-All skills with their descriptions: [catalogue](https://github.com/xuannm/product-design-skills/blob/main/SKILLS.md).
-
-## Try it
+Try one of these:
 - "Review this screen and tell me what to fix first." Attach a picture or a Figma link.
 - "Here are my notes from six interviews. What did we learn, and how sure are we?"
 - "Which cases did I forget in this sign-in flow?"
 - "Turn this one-page brief into a prototype I can click through."
 
+If no skill starts, name it: `xnm`, in Claude Code `/xnm-product-design:xnm`. Alone it shows a short menu.
+
+## Jobs it does
+
+| You want | You get | Name it directly |
+| --- | --- | --- |
+| Begin a project | The present stage, the next steps and what is missing | `xnm-start-design` |
+| Know what people need | Findings from interviews, each with its evidence | `xnm-learn-from-interviews` |
+| Prepare a study | Plan, guide, messages, consent draft and note sheet as Word and Excel files | `xnm-prepare-study` |
+| See how others solve it | Products side by side, and what to learn from them | `xnm-compare-competitors` |
+| Think a task through | The steps, decisions and exits as a drawn flow | `xnm-draw-flow` |
+| Try a new feature | A prototype people can use in a browser or on a phone | `xnm-new-feature` |
+| Repair a screen | The faults in the order of repair, with measured values | `xnm-review-screen` |
+| Forget nothing | Missing states, errors and unusual cases | `xnm-find-edge-cases` |
+| Hand over to developers | A checked design and its specification | `xnm-before-handover`, `xnm-write-spec` |
+| Accept what was built | Scenarios for the acceptance test, or a report from its notes | `xnm-uat` |
+
+These ten are ready-made starts. Behind them stand skills for strategy, business analysis, interaction, layout, colour, type, icons, motion, charts, design systems, product texts, accessibility and work in Figma: [all skills](https://github.com/xuannm/product-design-skills/blob/main/SKILLS.md).
+
+**Knowledge of a field** joins only when your request belongs there: fintech, e-commerce, health, SaaS, travel, mobility, property, smart home, robotics, data privacy and law.
+
+## How it works, and why
+- **It reads the result you want, not single words.** "The prototype failed, why?" asks for reasons, not for a prototype. The fewest skills that give the result are taken.
+- **It looks first, then asks.** What can be found out is looked up. You are asked the few things only you know. A small or clear job starts at once.
+- **Skills hand on their results.** Requirements, flow, prototype, forgotten cases and review build on each other. A fault goes back to the step where it began.
+- **Every finding can be checked.** Facts, conclusions and open points stay apart, so that you can disagree with one and keep the rest.
+- **Who made a design does not judge it.** When the look is the job and your assistant offers separate sessions, a second session criticises from the pictures and the goal alone.
+
+[The method in pictures](https://github.com/xuannm/product-design-skills/blob/main/docs/method.md) · [A whole case, before and after](https://github.com/xuannm/product-design-skills/blob/main/docs/examples/case-sign-up/README.md)
+
+## What it does not do
+- It does not replace a test with users, or a specialist for law, medicine or finance. It names the question for them.
+- It changes no design file, ticket or document before your yes.
+- Results vary between runs and models.
+
 ## What you need
-A Figma connection for skills that read or write design files, web search for research, Python for skills with scripts. A skill says what it could not do without them. Texts in several languages are done with a library of its own, which is optional: [localization](https://github.com/xuannm/product-design-skills/blob/main/docs/localization.md).
+Nothing for most jobs. A Figma connection for skills that read or write design files, web search for research, Python for skills with scripts. An answer says what could not be done without them. For several languages there is a library of its own, which is optional: [localization](https://github.com/xuannm/product-design-skills/blob/main/docs/localization.md).
 
 ## What it runs, reads and sends
 - **No server, account, hook or connector of its own.** The plugin is instructions, Python scripts, two scripts that read a page or a Figma file, and Excel templates. It sends nothing to its author and has no telemetry.
@@ -40,11 +65,10 @@ A Figma connection for skills that read or write design files, web search for re
 
 [Privacy policy](https://github.com/xuannm/product-design-skills/blob/main/PRIVACY.md) · [Terms](https://github.com/xuannm/product-design-skills/blob/main/TERMS.md)
 
-## Help
-If a skill does not start, name it: `/xnm-product-design:xnm`. If a script does not run, the answer says what is missing, usually Python or a package. For anything else, [open an issue](https://github.com/xuannm/product-design-skills/issues), without confidential material.
+## Help and updates
+Installing in other assistants, and updates: [getting started](https://github.com/xuannm/product-design-skills#getting-started). If a script does not run, the answer says what is missing, usually Python or a package. For anything else, [open an issue](https://github.com/xuannm/product-design-skills/issues), without confidential material.
 
-## License
-CC BY-ND 4.0, see `LICENSE`.
+License: CC BY-ND 4.0, see `LICENSE`.
 
 ---
 

@@ -8,42 +8,60 @@ Your AI assistant works like an experienced product designer: it reviews screens
 
 **114 skills in 1 plugin.** For designers, product managers, researchers and developers. Any product, any language. You do not have to learn the skills.
 
-[How it works](#how-it-works) · [Example](#see-it-on-a-real-task) · [Install](#getting-started) · [Start here](#start-here) · [What you can ask](#what-you-can-ask) · [What is inside](#what-is-inside) · [Problems](#when-something-goes-wrong) · [All skills](SKILLS.md) · [Latest release](https://github.com/xuannm/product-design-skills/releases/latest)
+[How it works](#how-it-works) · [Example](#see-it-on-a-real-task) · [Why it works this way](#why-it-works-this-way) · [Install](#getting-started) · [Start here](#start-here) · [What you can ask](#what-you-can-ask) · [What is inside](#what-is-inside) · [Problems](#when-something-goes-wrong) · [All skills](SKILLS.md) · [Latest release](https://github.com/xuannm/product-design-skills/releases/latest)
 
 ## How it works
 
-```mermaid
-flowchart TD
-  you["You say what you want.<br/>A rough idea is enough"] --> ask["xnm asks what is unclear.<br/>You pick an answer, or<br/>say: you choose for me"]
-  ask --> plan["It proposes the steps"]
-  plan --> ok{"Do you agree?"}
-  ok -- "change it" --> plan
-  ok -- "yes" --> work["<b>It works step by step</b><br/>114 skills: research, design,<br/>reviews, specifications"]
-  work -- "a choice is yours" --> pick["You choose"]
-  pick --> work
-  work -. "if you added it" .-> glob["<b>Globalization Skills</b><br/>languages and markets"]
-  glob --> one
-  work --> one["One result, with its evidence<br/>and what is still open"]
-  one --> check["<b>You check and decide</b>"]
-```
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="docs/pictures/how-it-works-narrow-dark.svg">
+  <source media="(max-width: 640px)" srcset="docs/pictures/how-it-works-narrow.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/pictures/how-it-works-dark.svg">
+  <img src="docs/pictures/how-it-works.svg" alt="The sentence “Guests give up when they pay for a room. What do we repair first?” is read in four parts: the question, the field, the result and the material. xnm chooses xnm-conversion-review and xnm-travel-pack, leaves two other skills for later or out, and gives one list, the worst first. You decide.">
+</picture>
 
-You see the result of a step before the next one builds on it; you can stop or turn at any point. A small, clear request skips the questions and the plan.
+It reads what you mean, not single words, and takes the fewest skills that give the result. For something new it proposes the steps first and waits for your yes.
+
+### Skills that work together
+
+A larger job goes through several skills. Here from requirements to something people can try:
+
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="docs/pictures/together-narrow-dark.svg">
+  <source media="(max-width: 640px)" srcset="docs/pictures/together-narrow.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/pictures/together-dark.svg">
+  <img src="docs/pictures/together.svg" alt="Five skills in a row, from requirements to flow, prototype, forgotten cases and review. Each takes what the last one made; what does not hold in the review goes back to the prototype.">
+</picture>
+
+You can stop or turn at any point. A small, clear request goes straight to one skill.
 
 ## See it on a real task
 
-**One sentence:** "Review this screen and tell me what to fix first." The product is invented.
+**One sentence:** "Review this screen and tell me what to fix first." The product, a rental for small boats, is invented.
 
-<a href="docs/examples/case-sign-up/README.md"><img src="docs/examples/case-sign-up/before-after.png" width="640" alt="A sign-up screen before, with six numbered problems, and after, with two labelled fields, a readable error and one clear button"></a>
+<a href="docs/examples/case-sign-up/README.md"><img src="docs/pictures/case-sign-up.svg" width="100%" alt="Before: a sign-up form with four faint fields, a red field without words, a ticked box and two pale buttons. After: the page of Skerry, a boat rental, with two labelled fields, the error “Add 3 more characters. 5 of 8 so far.”, an empty box and one strong button. Done: “Your account is ready”, with email, offers off, and “Find a boat”."></a>
 
 | | |
 | --- | --- |
 | **First design** | Four fields without labels, a box already ticked, two buttons that look the same |
 | **What the AI found** | Consent nobody gave (1), an error that explains nothing (2), a main button that looks switched off: contrast 1.8:1, needed 4.5:1 (3) |
-| **What was decided** | Ask only for email and password. Offers only by choice. No "Reset". The button stays active and says what it does |
-| **After** | Two fields instead of four, contrast 5.2:1, an error that says how to repair it. Checked again in a browser |
+| **What was decided** | Ask only for email and password. Offers only by choice. No "Reset". The button stays active and says what it does. The phone number is asked at the first booking |
+| **After** | Two fields instead of four, contrast 5.2:1, an error that says how to repair it, and a next step when it is done. Checked again in a browser |
 | **Still for people** | Legal looks at the consent, the team at the password rule, and a test with users shows whether more people finish. Nobody has measured that yet |
 
 [Read the whole case](docs/examples/case-sign-up/README.md), with what was turned down and why, and the new screen to try.
+
+## Why it works this way
+
+**It looks first, then asks.** Most of what a designer would ask can be found out. So you answer only what nobody else can know.
+
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="docs/pictures/research-first-narrow-dark.svg">
+  <source media="(max-width: 640px)" srcset="docs/pictures/research-first-narrow.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/pictures/research-first-dark.svg">
+  <img src="docs/pictures/research-first.svg" alt="You say one sentence. xnm looks how others solve it, proposes a brief with reasons and asks one to four questions. After a few clicks from you it goes on step by step.">
+</picture>
+
+**Every finding can be checked,** and **who made a design does not judge it.** [The method in pictures](docs/method.md) shows both, and why.
 
 ## Getting started
 
@@ -199,14 +217,12 @@ Still stuck? [Open an issue](https://github.com/xuannm/product-design-skills/iss
 
 ## What is inside
 
-```mermaid
-flowchart TD
-  brand["<b>XNM Design Intelligence</b>"] --> product["<b>Product Design Skills</b><br/>this library"]
-  brand --> glob["<b>Globalization Skills</b><br/>a library of its own:<br/>languages and markets"]
-  product --> general["<b>General design skills</b><br/>for any product:<br/>research, strategy<br/>design, texts<br/>specification, review"]
-  general -. "if your request<br/>is about one" .-> field["<b>Industry packs</b><br/>SaaS · fintech<br/>e-commerce<br/>health · travel<br/>mobility · property<br/>smart home<br/>robotics"]
-  general -. "in any industry" .-> topic["<b>Topic packs</b><br/>privacy · legal"]
-```
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="docs/pictures/inside-narrow-dark.svg">
+  <source media="(max-width: 640px)" srcset="docs/pictures/inside-narrow.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/pictures/inside-dark.svg">
+  <img src="docs/pictures/inside.svg" alt="xnm is the one entry. Behind it stand skills to understand, shape, write and check. Knowledge of a field, such as fintech or health, joins when needed. Globalization Skills can be added.">
+</picture>
 
 One plugin holds the general skills and all packs. A pack adds what its field needs: users, rules, typical mistakes. Dashed means only when your request needs it. The two libraries work alone; with both installed they share a job and give one answer.
 
@@ -214,6 +230,7 @@ One plugin holds the general skills and all packs. A pack adds what its field ne
 
 | Topic | Guide |
 | --- | --- |
+| How it works and why, in pictures | [The method](docs/method.md) |
 | How to ask, with many examples | [Asking in plain words](docs/asking.md) |
 | A job of several steps, from a brief to the handover | [Workflows](docs/workflows/README.md), [for designers](docs/workflows/designer-guide.md), [for design leads](docs/workflows/lead-guide.md) |
 | A first review, shown in full | [Example](docs/examples/first-review/README.md) |
