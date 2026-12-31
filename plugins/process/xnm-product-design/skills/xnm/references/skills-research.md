@@ -18,7 +18,7 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 - `xnm-survey-design`: Design or review a survey for product research. Not: `xnm-user-interviews`, `xnm-usability-test-plan`
 - `xnm-tree-testing`: Plan and analyse a tree test, where users look for items in a text-only category structure. Not: `xnm-card-sorting`, `xnm-information-architecture`, `xnm-usability-test-plan`
 - `xnm-usability-test-plan`: Plan and analyse a usability test with real participants, qualitative, quantitative or both, or a first-click test. Not: `xnm-user-interviews`, `xnm-ab-test-plan`, `xnm-tree-testing`, `xnm-cognitive-walkthrough-goms`, `xnm-heuristic-evaluation`, `xnm-prototype-test-readiness`
-- `xnm-user-interviews`: Plan and guide one-to-one user interviews, and visits where people are watched and asked while they work. Not: `xnm-qualitative-analysis`, `xnm-usability-test-plan`, `xnm-survey-design`, `xnm-requirements-analysis`
+- `xnm-user-interviews`: Plan and guide one-to-one user interviews, focus groups, and visits where people are watched and asked while they work. Not: `xnm-qualitative-analysis`, `xnm-usability-test-plan`, `xnm-survey-design`, `xnm-requirements-analysis`
 - `xnm-ux-metrics-heart`: Decide what to measure: success of a feature or product, scorecard, north star metric, metric tree, OKRs. Not: `xnm-ux-statistics`, `xnm-behavior-analytics-review`, `xnm-ab-test-plan`
 - `xnm-ux-statistics`: Do the calculations for UX data: confidence intervals, comparisons, sample sizes, reliability of a scale. Not: `xnm-ux-metrics-heart`, `xnm-ab-test-plan`, `xnm-behavior-analytics-review`, `xnm-qualitative-analysis`
 

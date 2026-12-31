@@ -133,6 +133,7 @@ Read when people have to be chosen, or a sample is to be judged. Two different t
 What this costs, before a margin is stated or a number planned:
 - **Weights:** reckon with (sum of the weights)² ÷ (sum of the squared weights) in place of the number of answers. 200 people with weight 0.5 and 100 with weight 2 count like 200, not 300.
 - **Whole groups:** multiply the number by 1 + (m − 1) × r, m being the people asked in each group and r how alike they are (intraclass correlation). r not known: show it for 0.02, 0.05 and 0.1. With 20 from each firm and r = 0.05 it takes nearly twice as many. More groups help more than more people in each.
+- Both are first estimates. Unequal groups, fewer than about 30 of them, a few very large weights: `limits-of-formulas.md` part 7, in the references of `xnm-ux-statistics`.
 
 **Without** (most product research):
 
@@ -532,7 +533,7 @@ Read with `xnm-discovery-plan`. Go through the four steps; most cases are decide
 | Why people changed to a product, or left it | one real change, told from the first thought on | switch interview: `switch-interview.md` in the references of `xnm-persona-jtbd` | a list of reasons to tick |
 | Which of many things matter most to people | a forced choice from many | MaxDiff: `maxdiff.md` in the references of `xnm-survey-design` | rating each one: all are important |
 | Which needs are important and badly served | importance and satisfaction from many | `opportunity-score.md` in the references of `xnm-persona-jtbd`, after interviews | the loudest wishes |
-| How a group speaks about it: words, norms, where they disagree | people talking with each other | group talk, 5 to 8 people who are alike, several groups. No skill here holds this method: say so | single interviews: they miss what is said only among others. A group in turn shows neither what each person does nor how many think so (count groups, not heads), and is wrong for shameful topics or where a boss sits in |
+| How a group speaks about it: words, norms, where they disagree | people talking with each other | focus group, 5 to 8 people who are alike, several groups: `focus-groups.md` in the references of `xnm-user-interviews` | single interviews: they miss what is said only among others. A group in turn shows neither what each person does nor how many think so (count groups, not heads), and is wrong where being heard by the others can harm somebody, or where a boss sits in |
 | How it develops over days or weeks | entries close to the moment | `xnm-diary-study` | one interview: memory tidies up |
 | How many think, know, own, prefer | an answer from many, chosen with care | `xnm-survey-design` | ten interviews |
 | Can they use it, where does it go wrong | people doing tasks | `xnm-usability-test-plan`, qualitative | their opinion, expert opinion |
@@ -564,7 +565,7 @@ Logs, tickets, search words, sales calls, an old study, a colleague at the count
 | Live product | Real behaviour first, then sessions on the step where it breaks |
 | A mistake can hurt, exclude or cost much | More direct evidence, more varied people, a second method that does not share the weakness of the first |
 | Easy to undo, cheap to build | Try it with a few, watch, take it back if wrong. A study may cost more than the mistake: `enough-evidence.md` |
-| Sensitive topic | One to one, their choice of place and channel, no group; support ready |
+| Sensitive topic | One to one is the safe start, their choice of place and channel, support ready. A group only of people who share the experience, and never where being heard by the others can harm somebody: `focus-groups.md` part 1 |
 
 ## 4. How to hold it
 | Choice | Take the first when | The second when |

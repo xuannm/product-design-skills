@@ -379,6 +379,7 @@ Read this when two or more skills still fit after you have read their descriptio
 | "Business case", "is it feasible", "who is affected if we change this policy", "do our process, rules and data agree" | `xnm-requirements-analysis` | `xnm-ux-strategy`, for the direction of a product; `xnm-technical-input-to-design`, whether the technology carries it; `xnm-design-workflows` (WF-10), when documents and screens are to be followed up |
 | "What do we need to build" with no design yet | `xnm-requirements-analysis` | `xnm-spec-writer`, which specifies a finished design |
 | "Why don't people sign up or buy" | `xnm-conversion-review` | `xnm-persuasive-design-review`, which judges whether an influence technique is honest |
+| "Run a focus group", "ask a group what they think" | `xnm-user-interviews` | `xnm-usability-test-plan`, when it is whether a design works; `xnm-survey-design`, how many; `xnm-workshop-plan`, when the team decides or makes something |
 | "Talk to users" with a design to test | `xnm-usability-test-plan` | `xnm-user-interviews`, for needs and reasons |
 | "Is this easy to use" (principles, no users) | `xnm-heuristic-evaluation` | `xnm-usability-test-plan`, which needs people; `xnm-accessibility-review`, which needs its own criteria |
 | "One task, step by step, as a first-time user" | `xnm-cognitive-walkthrough-goms` | `xnm-heuristic-evaluation`, which looks at the whole |
@@ -796,7 +797,7 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 - `xnm-survey-design`: Design or review a survey for product research. Not: `xnm-user-interviews`, `xnm-usability-test-plan`
 - `xnm-tree-testing`: Plan and analyse a tree test, where users look for items in a text-only category structure. Not: `xnm-card-sorting`, `xnm-information-architecture`, `xnm-usability-test-plan`
 - `xnm-usability-test-plan`: Plan and analyse a usability test with real participants, qualitative, quantitative or both, or a first-click test. Not: `xnm-user-interviews`, `xnm-ab-test-plan`, `xnm-tree-testing`, `xnm-cognitive-walkthrough-goms`, `xnm-heuristic-evaluation`, `xnm-prototype-test-readiness`
-- `xnm-user-interviews`: Plan and guide one-to-one user interviews, and visits where people are watched and asked while they work. Not: `xnm-qualitative-analysis`, `xnm-usability-test-plan`, `xnm-survey-design`, `xnm-requirements-analysis`
+- `xnm-user-interviews`: Plan and guide one-to-one user interviews, focus groups, and visits where people are watched and asked while they work. Not: `xnm-qualitative-analysis`, `xnm-usability-test-plan`, `xnm-survey-design`, `xnm-requirements-analysis`
 - `xnm-ux-metrics-heart`: Decide what to measure: success of a feature or product, scorecard, north star metric, metric tree, OKRs. Not: `xnm-ux-statistics`, `xnm-behavior-analytics-review`, `xnm-ab-test-plan`
 - `xnm-ux-statistics`: Do the calculations for UX data: confidence intervals, comparisons, sample sizes, reliability of a scale. Not: `xnm-ux-metrics-heart`, `xnm-ab-test-plan`, `xnm-behavior-analytics-review`, `xnm-qualitative-analysis`
 
