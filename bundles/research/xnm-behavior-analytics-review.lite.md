@@ -259,7 +259,7 @@ Active now = kept + new + back after a pause. Lost = active before and not now. 
 |---|---|---|---|
 | many | few | well | way to first value. The usual best place: they already come |
 | many | many | badly | value that lasts, or a need that is rare |
-| few | many | well | being found; the product is in order |
+| few | many | well | who stays and why, and whether they also pay, renew or bring others (`product-market-fit.md` of `xnm-ux-strategy`); shown: being found |
 | wrong ones | few | badly | the promise on the way in |
 | all level | | | a new group, or leave it and guard it |
 

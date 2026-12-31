@@ -1,6 +1,6 @@
 # xnm-requirements-analysis
 
-> Turn raw input (a brief, meeting notes, interviews, tickets, a list of wishes) into analysed requirements: classified, testable, traced, checked for conflicts and gaps. Also business case and feasibility, the impact of a business change, and whether process, rules, data and states agree. Use before design or specification. Not for the screen-by-screen spec of a finished design (xnm-spec-writer), quality attributes alone (xnm-nonfunctional-requirements) or design from engineering documents (xnm-technical-input-to-design).
+> Turn raw input (a brief, meeting notes, interviews, tickets, a list of wishes) into analysed requirements: classified, testable, traced, checked for conflicts and gaps. Also sorting customer requests by need, business case and feasibility, the impact of a business change, and whether process, rules, data and states agree. Use before design or specification. Not for the screen-by-screen spec of a finished design (xnm-spec-writer), quality attributes alone (xnm-nonfunctional-requirements) or design from engineering documents (xnm-technical-input-to-design).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -36,6 +36,7 @@ Open only the page that is asked for or that a finding calls for; without raw in
 
 | Asked | Page |
 |---|---|
+| A heap of requests from customers, support or sales: what is behind them, what to answer | `references/customer-requests.md` |
 | Is it worth it, can it be done, which option | `references/business-case.md` |
 | What does this change touch, for whom, shall we do it | `references/change-impact.md` |
 | Do process, rules, data, states and requirements agree | `references/model-consistency.md`; also before a specification rests on two or more models |
@@ -226,6 +227,30 @@ Read when a requirement, rule, role, process or system changes and somebody asks
 Verdict first: accept, smaller, later or refuse, with the one thing that must be settled before. Then
 `| # | Area | What is touched (ID) | Before → after | Who | Mark | Effect | To do, owner | Until |`
 and running cases, groups, taking it back, not known.
+
+---
+
+## File: `references/customer-requests.md`
+
+# What customers ask for
+
+Read when a heap of requests from customers, support, sales or reviews is to be sorted and answered. Public reviews: `public-feedback.md` in the references of `xnm-design-benchmark-research`. The order of the needs afterwards: `xnm-prioritization`.
+
+A request is a solution somebody thought of, for a difficulty they seldom name. Not an order, and not noise.
+
+1. **Take apart, one row each:** words as written · who (kind of customer, role, paying or not, how long) · where it came in · what they were trying to do · what they do instead today · what it costs them. Not said: empty, never guessed.
+2. **Faults out first.** Something broken, unsafe or against a promise is no wish; it goes to its owner today. A thing that exists and was not found is a finding about the way to it.
+3. **Group by the difficulty, not by the function.** "Export to Excel", "more columns" and "print" may be one: "my manager wants to see it and has no access". And one word may hide three: five who say "calendar" want five things. A group whose need nobody stated is called a guess, with the question that settles it: "When did you last miss it? What did you do then?"
+4. **Read the number rightly.** Say people, companies and requests apart; ten mails of one firm are one firm. The heap shows who **writes**: many, loud, new, large. Missing are those who left, gave up or do not know that one may ask. So "at least 14 customers in 9 firms", not "14% want it". A sale that hangs on it is a fact about one sale.
+5. **Decide for each need:** solve (find several ways: `xnm-ideation`) · find out first · there is a way already, show it · not ours, with the reason · one customer's own: an exception costs for ever. Frequent is not grave, and grave may be rare: access, safety, money and data stand beside the list.
+6. **Answer those who asked:** what was understood, what happens or not, why. No date nobody has promised. A clear no is better than "on our list". Tell them when it is there.
+
+| Need (in their words) | Stated or guessed | Asked for | Who: people · firms · kind | What they do today | Decision, reason | Answer to them |
+|---|---|---|---|---|---|---|
+
+IDs and words of the original stay; a need that is taken on becomes a stakeholder requirement (`StR-`) with these requests as its source.
+
+**Sources:** loud few, groups mixed, paying and free taken alike, and the request taken for the need: Des Traynor, "5 mistakes we all make with product feedback" (Intercom). The need behind a wish for a function: Sagan Schultz, "Building what customers need" (Linear, 2025). Steps and table are ours.
 
 ---
 

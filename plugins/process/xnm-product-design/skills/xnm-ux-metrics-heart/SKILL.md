@@ -1,6 +1,6 @@
 ---
 name: xnm-ux-metrics-heart
-description: "Decide what to measure: success of a feature or product, scorecard, north star metric, metric tree. Use to define success and to track it. Not for the calculations and significance of the numbers (xnm-ux-statistics), reading the data: retention, churn, funnels, why a figure moved (xnm-behavior-analytics-review), or planning an experiment (xnm-ab-test-plan)."
+description: "Decide what to measure: success of a feature or product, scorecard, north star metric, metric tree, OKRs. Use to define success and to track it. Not for the calculations and significance of the numbers (xnm-ux-statistics), reading the data: retention, churn, funnels, why a figure moved (xnm-behavior-analytics-review), or planning an experiment (xnm-ab-test-plan)."
 user-invocable: false
 ---
 
@@ -36,7 +36,7 @@ For each chosen dimension: **Goal** (the user books without doubt) → **Signal*
 
 Defining one measure so that it means one thing, usual ones with their traps, goals that do harm, and the line from a business goal to a measure: `references/metric-record.md`. For each main measure: what counts, out of whom, over what time, the value now or **"not known" with how to get it**, and one that must not get worse. A present value or a target that nobody gave is not filled in.
 
-A product that several teams steer, a north star, a metric tree: `references/north-star-and-tree.md`. One feature or release needs none.
+A product that several teams steer, a north star, a metric tree: `references/north-star-and-tree.md`. One feature or release needs none. Objectives and key results: `references/okr.md`.
 
 ## Measures an industry requires
 An industry pack can make some measures required (safety, compliance, risk). Usage data is personal data: state the legal basis, anonymisation and user consent – legal must confirm.

@@ -1,6 +1,6 @@
 ---
 name: xnm-design-build-parity
-description: "Compare the real build with the approved design: differences marked on the picture, defect list, retest of a new build, recommendation for UI acceptance. Also UAT, user acceptance testing of a build by designers and users: scenarios, notes, report (di UAT). Use when a build exists. Not for a usability test of a prototype (xnm-usability-test-plan), defects inside the design file itself (xnm-ui-pixel-qa or xnm-design-system-lint) or what changed between two design versions (xnm-design-change-log)."
+description: "Compare the real build with the approved design: differences marked on the picture, defect list, retest of a new build, recommendation for UI acceptance. Also whether rules and rights that were decided really hold in the build, and UAT, user acceptance testing of a build by designers and users: scenarios, notes, report (di UAT). Use when a build exists. Not for a usability test of a prototype (xnm-usability-test-plan), defects inside the design file itself (xnm-ui-pixel-qa or xnm-design-system-lint) or what changed between two design versions (xnm-design-change-log)."
 user-invocable: false
 ---
 
@@ -36,6 +36,7 @@ Use without asking what the project says about its technology and design system 
 |---|---|
 | "Does it match?", two pictures, a recording, a photograph, staging | `references/comparing.md` |
 | UAT: "prepare me for it", notes taken there, "write the UAT report", people trying a build | `references/uat.md`, one file of data, page and workbook with `scripts/uat_report.py` |
+| "Does it really do what we decided?": rules, limits, roles, approval, deletion | `references/intent-and-build.md` |
 | "Are the defects fixed?", a list in Excel, a new build, "may we accept it?", a summary for a manager | `references/acceptance.md` |
 
 Take what is there and begin. In the first lines: the verdict as far as it can be told, and what the material does not show.

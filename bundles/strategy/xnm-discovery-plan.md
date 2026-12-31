@@ -1,6 +1,6 @@
 # xnm-discovery-plan
 
-> Work out what has to be learned before deciding, and how: problem, assumptions, research questions, method, whom to ask and what such a sample can say; studies of a market, concept or brand; the opportunity solution tree; the Word and Excel files a study needs (plan, guide, invitations, consent draft, study book). Use at the start of a project, for which research to do next, how to choose people or include disabled, older or low-literacy ones, whether a concept is any good, or to check a research plan for bias. Not for one study's guide, form or tasks (xnm-user-interviews, xnm-survey-design, xnm-usability-test-plan), judging finished conclusions (xnm-research-review), the direction (xnm-ux-strategy), the whole project (xnm-design-thinking-plan) or choosing a skill (xnm).
+> Work out what has to be learned before deciding, and how: problem, assumptions, research questions, method, whom to ask and what such a sample can say; studies of a market, concept or brand; the opportunity solution tree; the Word and Excel files a study needs (plan, guide, invitations, consent draft, study book). Use at the start of a project, for which research to do next, how to choose people or include disabled, older or low-literacy ones, whether a concept is any good, a pre-mortem of a plan, or to check a research plan for bias. Not for one study's guide, form or tasks (xnm-user-interviews, xnm-survey-design, xnm-usability-test-plan), judging finished conclusions (xnm-research-review), the direction (xnm-ux-strategy), the whole project (xnm-design-thinking-plan) or choosing a skill (xnm).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -39,6 +39,7 @@ What triggered the work, or the decision it serves, is missing: ask what is open
 | "Prepare the study", "make the files", invitations, a consent form | `references/study-kit.md` and `scripts/study_kit.py`: one description, a folder of files with shared IDs |
 | "Is this concept any good?", "how do we test the idea?" | `references/concept-test.md`: a reading, a test, or both, never mixed up |
 | "What should we research next?" with needs, ideas or a backlog on the table; an opportunity solution tree | `references/opportunity-tree.md`: one thing to find out first, and why |
+| "What could make this fail?", a pre-mortem of a feature, release or plan | `references/pre-mortem.md` |
 | A market, customer groups, how a brand is seen, changes over time | `references/market-studies.md` |
 | "Whom do we ask?", "how many?", "is this representative?" | `references/choosing-people.md` |
 | Disabled or older people, people who read with difficulty or are unsure with technology: finding, inviting, holding sessions, what it shows | `references/including-people.md` |
@@ -529,7 +530,7 @@ A warm-up question may be closed. An open question about the last time is not le
 | Loaded words | "the annoying form", "our improved search" | neutral name |
 | Two in one | "fast and easy" | two items |
 | Solution in the question | "Would a reminder help?" | "What happened the last time you forgot?" |
-| Guess about the future | "Would you pay for…" | what they paid, did or gave up last time |
+| Guess about the future | "Would you pay for…" | what they paid, did or gave up last time. A price study may ask it to compare groups or packages, never as a forecast (`price-and-unit.md` of `xnm-ux-strategy`) |
 | Priming | the concept, the brand or the problem is named before the open questions | open questions first, the concept last |
 | Order | the same version always first; the general rating after a list of complaints | change the order; general before particular |
 | Wish to please | "Do you check your data regularly?"; the maker of the design asks; the boss listens | normalise ("some people do, others never get to it"), ask for the last case, neutral person |
@@ -555,6 +556,41 @@ The verdict first: run it · run it after these corrections · this study cannot
 `| # | Where | What is wrong | What it does to the result | Instead |`
 
 Then the unchanged parts in one line. A corrected version of the whole only if asked for, or if more than about a third of the items change; changed lines are marked.
+
+---
+
+## File: `references/pre-mortem.md`
+
+# It has failed. Why?
+
+Read for a pre-mortem of a feature, a release, a study or a plan, before the work begins and while it can still change. A choice of direction: `strategic-choice.md` in the references of `xnm-ux-strategy`. States and errors inside a flow: `xnm-abnormal-case-finder`.
+
+"What could go wrong?" brings polite doubts. "It is <date>, and it **has** failed: what happened?" allows people to say what they keep to themselves.
+
+1. **Say what failed means here,** with a day: "Three months after the start, four of five have gone back to the old way." Missed, harmful and successful with the wrong people are three different failures.
+2. **Everybody writes alone first,** five minutes, reasons as events: "support was told on the day itself", not "communication". Then in turn, one each, until none is left. The one responsible speaks first about their own plan; no defence.
+3. **Look where nobody looked:** they do not want it · cannot use it · it does not run or is late · it does not pay, or is not allowed · it harms somebody · nobody was told, trained or answerable · something outside changed.
+4. **Sort in words,** no points multiplied:
+
+| | Means | Then |
+|---|---|---|
+| **Brings it down, and likely or unknown** | the plan does not survive it | change the plan, or find out first |
+| **Brings it down, unlikely** | | a sign to watch, and what is done then |
+| **Loud, and small** | much spoken of, little harm | say so, leave it |
+| **Not said aloud** | known to all, on no list | on the list, with somebody who takes it up |
+
+5. **At most five are taken on.** Each: cause · **earliest sign**, and where one would see it · what changes in the plan **now** · who · by when. A worry without a change is not finished. Danger to people, rights or money of others is taken on whatever its number.
+6. Look again half-way: which signs are there?
+
+**Done by an assistant alone** it is a list of guesses from the material: call it that, name for each what in the material points to it, and what only the team can know. It does not replace the round.
+
+```
+Failed means: … · on: …
+| Cause (what happened) | Points to it | Earliest sign | Change in the plan now | Who, until |
+Left alone, and why · not known
+```
+
+**Sources:** the round, the order and the failure taken as given: Gary Klein, "Performing a Project Premortem" (Harvard Business Review, 2007). The 30% often quoted from there goes back to a study of 1989 on explaining events; it is no promise for projects. The seven places, the table and the limit of five are ours.
 
 ---
 

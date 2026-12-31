@@ -1,6 +1,6 @@
 # xnm-ux-strategy
 
-> Set or review the direction of a product and its experience: why it exists, which customers first, competitive advantage, value proposition, business model, pricing and unit economics, product-market fit, principles, and what not to do. Use for a product or UX strategy, positioning, market size and whether it is worth it, a choice between business directions, or when design work is a list of unrelated requests. Not for scheduling work (xnm-ux-roadmap), ranking items (xnm-prioritization), rivals' screens (xnm-design-benchmark-research) or finding out something nobody knows yet (xnm-discovery-plan).
+> Set or review the direction of a product and its experience: why it exists, which customers first, competitive advantage, value proposition, business model, pricing and unit economics, product-market fit, first customers and going to market, principles, and what not to do. Use for a product or UX strategy, positioning, market size and whether it is worth it, a choice between business directions, or when design work is a list of unrelated requests. Not for scheduling work (xnm-ux-roadmap), ranking items (xnm-prioritization), rivals' screens (xnm-design-benchmark-research) or finding out something nobody knows yet (xnm-discovery-plan).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -41,6 +41,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 | `references/business-model.md` | who pays, decides and uses; plans, trials, platforms, organisations; choosing a model; whether an idea fits the business |
 | `references/price-and-unit.md` | what one customer brings and costs, payback, price, what it is counted by, packages |
 | `references/product-market-fit.md` | whether it fits, for whom, and what follows |
+| `references/first-customers.md` | going to market: whom to win first, how to reach them, what brings the next one |
 
 A strategy for the experience joins four things: how the business wants to win, a value others do not give, research that has tested it, and an experience that keeps the promise (after Levy, *UX Strategy*, O'Reilly 2015). Where one is missing, say which.
 
@@ -137,16 +138,18 @@ Go down the line and stop at the first "no". The place where it stops is the fin
 
 "No" at 1: the same as others. At 2: a property. At 3: liked, and does not carry itself yet. At 4: a **head start**; say how long it may last and what is to be built in that time. "They have not done it" is no answer to 4.
 
-| Claimed | Holds when | Often taken for it |
-|---|---|---|
-| Scale | the cost of one more falls with size, and a rival would lose money catching up | being large |
-| Network | each user makes it better **for the others**; say in which circle (city, team, trade) | many users |
-| A way of working rivals would harm themselves with | copying costs them present income | a rival who is slow |
-| Cost of changing | customers would lose something of worth they built up here | obstacles to leaving. These are no advantage but a fault (`xnm-persuasive-design-review`) |
-| Name | people pay more, or decide faster, for the same thing | being known |
-| Something only we have | right, data, place, licence; others cannot get it, and its price does not eat the gain | data nobody has shown a use for; people who can leave |
-| Way of doing things | grown over years; others know of it and still cannot do it | "we are efficient" |
-| Many choices that need each other | copying one brings nothing, copying all means giving up one's own way | a list of functions |
+What would hold a rival back? Look where it is said to lie; the place also says what has to be cared for.
+
+| It lies | Claimed | Holds when | Often taken for it |
+|---|---|---|---|
+| **with the customers** | the name | people pay more, or decide faster, for the same thing | being known |
+| | the cost of changing | customers would lose something of worth they built up here | obstacles to leaving. These are no advantage but a fault (`xnm-persuasive-design-review`) |
+| | the network | each user makes it better **for the others**; say in which circle (city, team, trade) | many users |
+| **with us** | something only we have | right, data, place, licence; others cannot get it, and its price does not eat the gain | data nobody has shown a use for; people who can leave |
+| | a way of doing things | grown over years; others know of it and still cannot do it | "we are efficient" |
+| | many choices that need each other | copying one brings nothing, copying all means giving up one's own way | a list of functions |
+| | size | the cost of one more falls with it, and a rival would lose money catching up | being large |
+| **with the rival** | harm to their own business | copying costs them present income | a rival who is slow |
 
 - **Better at the same thing** (faster, fewer errors, easier) is necessary and gets copied. Good design lasts as an advantage where it rests on something rivals would have to give up: no advertising, one kind of customer, a process behind it.
 - "First", "AI", "better experience", "our team" stop at 4 until somebody shows why others cannot or will not.
@@ -166,7 +169,7 @@ Write it so: "We give up **<what, whose income or wish>** to be **<what>** for *
 ## 4. "Disruptive"?
 The word (Christensen) means one path, not "new" or "successful": it starts with people served too much and too dearly, or with those who had nothing; it is at first worse by the usual measure, and enough for them; those on top have good reasons to look away; it gets better until their customers come too. If one is missing, it is an improvement in the old game, and the strong ones will answer: plan for that (step 5 in `strategic-choice.md`). The theory warns, it does not forecast: asked about 77 cases that were quoted for it, experts found all its elements in 7.
 
-**Sources:** five forces and what is none: Michael E. Porter with Jan W. Rivkin, "Understanding Industry Structure" (Harvard Business School, note 9-707-493, 2007). Better at the same against another position, trade-offs, choices that fit, the growth trap: Porter, "What Is Strategy?" (Harvard Business Review, 1996). Cannot or will not: Roger L. Martin, "How to Ace the Can't/Won't Test". That an advantage needs a gain and a barrier, and most lines of the table: Hamilton Helmer, *7 Powers* (2016), in our words. Disruption: Christensen, Raynor and McDonald, "What Is Disruptive Innovation?" (Harvard Business Review, 2015); 7 of 77: King and Baatartogtokh, "How Useful Is the Theory of Disruptive Innovation?" (MIT Sloan Management Review, 2015). The five questions in a line, the kinds of "no" and how sure are our arrangement.
+**Sources:** five forces and what is none: Michael E. Porter with Jan W. Rivkin, "Understanding Industry Structure" (Harvard Business School, note 9-707-493, 2007). Better at the same against another position, trade-offs, choices that fit, the growth trap: Porter, "What Is Strategy?" (Harvard Business Review, 1996). Cannot or will not: Roger L. Martin, "How to Ace the Can't/Won't Test". That an advantage needs a gain and a barrier, and most of the kinds in the table: Hamilton Helmer, *7 Powers* (2016); wording and order by where it lies are ours. Disruption: Christensen, Raynor and McDonald, "What Is Disruptive Innovation?" (Harvard Business Review, 2015); 7 of 77: King and Baatartogtokh, "How Useful Is the Theory of Disruptive Innovation?" (MIT Sloan Management Review, 2015). The five questions in a line, the kinds of "no" and how sure are our arrangement.
 
 ---
 
@@ -224,6 +227,43 @@ A rival doing the same shows that they decided so. It does not show that it pays
 
 ---
 
+## File: `references/first-customers.md`
+
+# The first customers, and how to reach them
+
+Read for going to market: whom to win first, how, and what makes one customer bring the next. It ends before campaigns, media plans and sales scripts. What the product stands for: `market-and-position.md`. Whether it is time to grow: `product-market-fit.md`.
+
+## Whom first
+Choose **one group narrow enough that its members know of each other,** not the largest. Two or three candidates side by side, with evidence or "assumed" in each cell:
+
+| Ask | Falls out when |
+|---|---|
+| Have they a reason to act **now**? | it would be nice, some day |
+| Can we solve the **whole** task soon, with what others must add? | half of it stays with them |
+| Who decides and pays, and do we get to them? | nobody can name the person |
+| What do they use today, and does that let them go? | nobody has beaten it for them |
+| Do they talk to each other, and would one be a reference for the next? | each has to be won from the start |
+| What comes after them: which neighbour has the same task? | a dead end, however nice |
+
+A "no" to one of the first four is not made up for by the rest. Say who is **not** served now, and what is answered when they ask. The first who take everything new are easily won and are no proof for the careful ones.
+
+## How
+1. **Where are they already** when the difficulty strikes: a place, a tool, a person they ask? Start there. One or two ways, not eight.
+2. **Does the way fit the price?** A visit by a person does not pay for a small sum; a large purchase with several deciders does not happen by a button. Contribution and payback: `price-and-unit.md`.
+3. **The first ones by hand:** fetch them one by one, set it up with them, watch. It does not scale and is meant to teach. Note what was done by hand, or the result is taken for the product's.
+4. **What has to be there on the day:** page that says the one thing, first use (`xnm-onboarding-design`), price, help, the way out, somebody who answers. Missing: smaller start.
+5. **Say beforehand** what is seen by when if it works, what means stop, and what must not get worse.
+
+## What brings the next one
+Is there a circle: somebody uses it → by that something arises (an invitation, a shared result, a page that is found, money for the next step) → which brings somebody new who uses it too? Write it with the figure at each arrow, or "not known". **Look for the weakest arrow.** Most products have none at first; then growth is bought or worked for, and that is said. A circle is honest when the one who shares gains by it and the one who receives has asked or can refuse; no address books, no messages in somebody's name (`xnm-persuasive-design-review`).
+
+## Answer
+Whom first and why, whom not · what they hear in one sentence · the one or two ways · what is done by hand · signs, stop, date · the assumption that brings it down and its test. No figures about reach, share or cost of winning without a source.
+
+**Sources:** one narrow group first, reason to act, the whole task, the next group: Geoffrey Moore, *Crossing the Chasm*; his checklist also judges competition, partners, ways of selling and price. By hand first: Paul Graham, "Do Things that Don't Scale" (2013). Circles: Balfour, Winters, Kwok and Chen, "Growth Loops are the New Funnels" (Reforge). The limits and the order are ours.
+
+---
+
 ## File: `references/market-and-position.md`
 
 # Market, position, being different
@@ -260,14 +300,16 @@ Say it in one line: for **whom**, in which **situation**, **what becomes better*
 - Which part rests on people's own words, which on our wish? Shown is a value only by acts: `product-market-fit.md` for a product in use, `concept-test.md` in the references of `xnm-discovery-plan` before.
 
 ## Standing somewhere
-A place in people's minds rests on what they compare and choose by. Find it in this order (after April Dunford, "A Quickstart Guide to Positioning"); starting from the category or the slogan is the usual fault:
-1. **What would they use if we did not exist?** What they really weigh, doing nothing and a spreadsheet included; not firms that only we think of.
-2. **What have we that these have not?** Facts, not praise.
-3. **So what?** What each of them makes possible, with proof. Several that lead to the same value are one.
-4. **Who cares about that much more than others,** and by what can one recognise them beforehand?
-5. **As what are we understood?** The category brings expectations, rivals and a price with it. A known one, or a corner of it, is understood at once; a new one has to be explained first, which takes time and money.
+A place in people's minds rests on what they compare and choose by. Four decisions, and what each needs first:
 
-Change one, and those after it are looked at again. Whether rivals can take the place: `advantage.md`.
+| To decide | Needs | Take care |
+|---|---|---|
+| **Against what do we stand?** | what they would use if we did not exist, as they weigh it: doing nothing and a spreadsheet included | not firms that only we think of |
+| **What do we promise?** | what we have and these have not, as facts, not praise; then what each of them makes possible, with proof | several that lead to the same value are one promise |
+| **Whom do we speak to first?** | who cares about this promise much more than others | by what can one recognise them beforehand? |
+| **What do we call ourselves?** | the three above | the category brings expectations, rivals and a price with it. A known one, or a corner of it, is understood at once; a new one has to be explained first, which takes time and money |
+
+Beginning with the name or the slogan is the usual fault: it rests on the other three (the thought is April Dunford's, "A Quickstart Guide to Positioning"). When one changes, look again at those that need it. Whether rivals can take the place: `advantage.md`.
 
 Before a map: do customers choose by these two things? A map is drawn only with a value for each product **measured or judged in the same way**, source beside it. Without values the axis stays open and the way to fill it is named. Own users' praise does not place us against others.
 
@@ -343,7 +385,7 @@ Read for unit economics, "does it pay per customer", pricing, plans and packages
 |---|---|---|
 | what they pay now, lost and won offers, discounts given | real choices | only those who came |
 | talk about the last purchase: who approved, from which budget, against what | how it is decided, words | not how many |
-| "What would you pay?", steps of price, choice tasks (conjoint) | differences between groups and packages | too high: in 77 studies with consumer goods by about 21% on average, indirect ways more than direct ones. The spread is wide, so it is no figure to take off |
+| "What would you pay?", steps of price, choice tasks (conjoint, with a specialist) | differences between groups and packages | too high: in 77 studies with consumer goods by about 21% on average, indirect ways more than direct ones. The spread is wide, so it is no figure to take off |
 | four questions on too cheap and too dear | which prices seem odd | not how many buy |
 | a real offer, new customers first | acts | needs numbers and time. Different prices for the same thing at the same time: law and trust first |
 
@@ -452,14 +494,14 @@ Strike out what would only be nice. If all the rest were true, would everybody c
 - **What cannot be known beforehand** (how a market will be in three years) is not proven by data about the past. Call it a bet: how much is lost if it fails, and what is seen first.
 
 ## 5. The other side moves too
-For the possibility that leads: who loses by it? What is their cheapest answer (lower the price, give it away with something else, copy, block a channel, wait)? How soon? Does our choice still stand then? Then imagine that it failed after two years and write the three likeliest reasons; each becomes a line in the table or a sign to watch.
+For the possibility that leads: who loses by it? What is their cheapest answer (lower the price, give it away with something else, copy, block a channel, wait)? How soon? Does our choice still stand then? Then imagine that it failed after two years and write the three likeliest reasons; each becomes a line in the table or a sign to watch. With the team, or for a plan: `pre-mortem.md` in the references of `xnm-discovery-plan`.
 
 ## 6. Choose
 - No totals. Side by side: which conditions hold, which are open, what is given up, what a mistake costs, whether one can go back.
 - **Easy to undo:** choose soon and learn by doing. **Hard to undo** (a name, a price promise, moving customers, a long contract): the conditions that bring it down are shown first, or the step is made smaller.
 - **Release in stages:** what is spent now, what must be seen by which day to go on, and **what makes us stop**, written while nobody is in love with it yet.
 - Two are level: say so, and name the one fact that would part them.
-- Then test the actions against each other: does each help another, does one undo another, which present work ends? If nothing ends, nothing was chosen.
+- Then test the actions against each other: does each help another, does one undo another, which present work ends? If nothing ends, nothing was chosen, unless going on as now was the choice: then say which requests are refused.
 
 The person with the authority decides; the choice is kept with `xnm-design-decision-record`.
 

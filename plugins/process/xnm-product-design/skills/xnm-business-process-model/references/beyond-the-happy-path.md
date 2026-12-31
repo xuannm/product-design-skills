@@ -4,6 +4,8 @@ Yes, no and "goes wrong" are usually drawn. What is missing is what nobody decid
 
 Go through the steps and ask only what can really happen there and changes who does what. Three cases that matter are better than a full list. **The answer comes from the people who own the process:** a period, a limit or a right that no source gives is an open question, never a number of your own.
 
+**In BPMN** a wait is not a decision: an event-based gateway, or a timer on the edge of the task (`events-and-bpmn.md`). The decisions "Answer in 2 days?" below are for the plain activity diagram.
+
 ## Nobody answers
 Ask at every step that waits for a person, another organisation or a system.
 

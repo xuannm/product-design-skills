@@ -91,7 +91,7 @@ Look at the result, as a picture, before delivering: no label cut, every outcome
 ## Checks
 | Code | Check | Level |
 |---|---|---|
-| BPM-01 | One start trigger; every path reaches an end; no step is a dead end | C |
+| BPM-01 | One start trigger (in BPMN for each pool that is drawn open); every path reaches an end; no step is a dead end. As-is: a break that really happens stays in the picture and is a finding about the process, not a fault of the model | C |
 | BPM-02 | Every step is in the lane of the participant who does it; no step sits on a line between lanes | M |
 | BPM-03 | Every decision is a question, and each outgoing line carries its outcome; the outcomes cover every case | C |
 | BPM-04 | Every fork has its join, or the model says why the branches never meet | M |

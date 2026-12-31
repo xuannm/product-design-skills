@@ -184,6 +184,8 @@ The script prints them after the older measures, for the requests that have the 
 4 requests in [requests-demanding-work.json](requests-demanding-work.json) (`HF`) about demanding work: a desk with much to watch, how practised people judge, load measured with people, and an ordinary task that needs none of it. Not run yet.
 8 requests in [requests-strategy.json](requests-strategy.json) (`BV`) about competitive advantage, a choice between directions, price, what a customer brings and product-market fit; three belong to a neighbour. Not run yet.
 
+8 requests in [requests-product-work.json](requests-product-work.json) (`PW`) about a pre-mortem, customer requests, rules in the build, first customers, user stories and OKRs; two belong to a neighbour. Not run yet.
+
 4 requests in [requests-options.json](requests-options.json) (`CO`) about choosing between designs: two that need the comparison, one list to put in order, and one choice that is already made. Not run yet.
 
 **Since 30 December 2026** `xnm` asks for a thin brief and waits, at the author's request. These older requests were written for a start without a question: `G35`, `E05`, `E17`, `ST04`, `ST07`, `ST12`, `ST28`, `SP24`, `DS23`, `A02`. Their outcomes stay as they were written, for the runs of that time. In a run after that day a question in answer to one of them is right, and it is reported apart.

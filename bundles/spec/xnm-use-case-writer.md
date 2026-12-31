@@ -1,6 +1,6 @@
 # xnm-use-case-writer
 
-> Write, normalise and present use cases. Use to describe how actors reach a goal. Not for the map of actors and goals with its use-case diagram (xnm-use-case-model), the screen-by-screen spec with requirement IDs (xnm-spec-writer), or hunting missing cases in an existing flow (xnm-abnormal-case-finder).
+> Write, normalise and present use cases, and cut them into user stories. Use to describe how actors reach a goal. Not for the map of actors and goals with its use-case diagram (xnm-use-case-model), the screen-by-screen spec with requirement IDs (xnm-spec-writer), or hunting missing cases in an existing flow (xnm-abnormal-case-finder).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -53,6 +53,8 @@ Acceptance criteria: Given / When / Then (at least 1 for the main flow, 1 for ea
 Priority: Must / Should / Could · Frequency of use: high / medium / low
 ```
 
+**User stories** for a backlog: `references/user-stories.md`.
+
 ## Writing rules
 - One action by one actor per step; no detailed UI description (colour, position) in a flow, only a pointer to the ScreenID.
 - Every UC has the "States allowed" line, and a flow for a state change in the middle of the task where one can happen.
@@ -87,6 +89,38 @@ Priority: Must / Should / Could · Frequency of use: high / medium / low
 4. **Flow boards in Figma** (only when the user agrees to write to the file; load the Figma writing guidance first): an overview of the UCs on one page, then one board for each UC: its screens in step order from left to right, arrows from the control that is used, A/E branches in one row below, trigger and result beside it. Steps that several UCs share are drawn once and linked. Never one long flow for the feature; never edit the original screens. Rules and script: `flow-pages.md` in the references of `xnm-figma-production`; without that skill what stands here is enough.
 
 End with the open questions and the UCs still missing (suggest running `xnm-abnormal-case-finder`).
+
+---
+
+## File: `references/user-stories.md`
+
+# User stories out of what is there
+
+Read when a team works with stories and use cases, requirements or a flow exist. A story is a small piece of work and a reminder to talk; it replaces neither the use case nor the rule. No source yet: `xnm-requirements-analysis` first.
+
+```
+US-<FEAT>-<nn>  <what somebody can do afterwards>
+As <role in a situation>, I want <what to reach>, so that <what is better then>.
+From: UC-… step/branch · REQ-… · rule BR-…
+Done when: Given … when … then … (the good case, each branch taken in, the refusal)
+Not in it: … · Open: …
+```
+
+1. **Cut along the use case.** The main flow, thin, from start to end, is the first story; then branches, exceptions and rules, each by itself. Not by screen, layer or profession: "database for bookings" gives nobody anything.
+2. **Too large?** Cut by: branch · rule · kind of data · role · by hand first, by itself later. Each piece can be shown to somebody.
+3. **A good one** stands by itself as far as possible, leaves the way open, is worth something to somebody, can be estimated by those who build it, is small, can be tested (INVEST).
+4. **What belongs to all** (access, speed, privacy, logging) is part of "done" for every story, not a story for later.
+5. **Afterwards count back:** every branch and rule of the use case has a story or stands under "not now". A list of stories hides what is missing.
+
+| Weak | Strong |
+|---|---|
+| "As a user I want a filter so that I can filter." | "As a volunteer at the desk I want to see only tools that are back, so that I promise nobody one that is out." |
+| "As the system I want to send a mail" | the person who gets it, and what for; else a rule or a technical task, called so |
+| Done when: "works well" | "Given the tool is out, when I open the list, then it is not in it" |
+
+"So that" not in the source: a question, not an invention. Estimates come from the team. Acceptance criteria in depth: `requirements-examples.md` in the references of `xnm-spec-writer`.
+
+**Sources:** INVEST: Bill Wake, "INVEST in Good Stories, and SMART Tasks" (2003). A card as a promise to talk: Ron Jeffries, "Essential XP: Card, Conversation, Confirmation" (2001). Counting back is ours.
 
 ---
 

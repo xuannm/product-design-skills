@@ -46,7 +46,7 @@ Read for unit economics, "does it pay per customer", pricing, plans and packages
 |---|---|---|
 | what they pay now, lost and won offers, discounts given | real choices | only those who came |
 | talk about the last purchase: who approved, from which budget, against what | how it is decided, words | not how many |
-| "What would you pay?", steps of price, choice tasks (conjoint) | differences between groups and packages | too high: in 77 studies with consumer goods by about 21% on average, indirect ways more than direct ones. The spread is wide, so it is no figure to take off |
+| "What would you pay?", steps of price, choice tasks (conjoint, with a specialist) | differences between groups and packages | too high: in 77 studies with consumer goods by about 21% on average, indirect ways more than direct ones. The spread is wide, so it is no figure to take off |
 | four questions on too cheap and too dear | which prices seem odd | not how many buy |
 | a real offer, new customers first | acts | needs numbers and time. Different prices for the same thing at the same time: law and trust first |
 

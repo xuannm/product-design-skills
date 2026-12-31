@@ -41,14 +41,14 @@ Strike out what would only be nice. If all the rest were true, would everybody c
 - **What cannot be known beforehand** (how a market will be in three years) is not proven by data about the past. Call it a bet: how much is lost if it fails, and what is seen first.
 
 ## 5. The other side moves too
-For the possibility that leads: who loses by it? What is their cheapest answer (lower the price, give it away with something else, copy, block a channel, wait)? How soon? Does our choice still stand then? Then imagine that it failed after two years and write the three likeliest reasons; each becomes a line in the table or a sign to watch.
+For the possibility that leads: who loses by it? What is their cheapest answer (lower the price, give it away with something else, copy, block a channel, wait)? How soon? Does our choice still stand then? Then imagine that it failed after two years and write the three likeliest reasons; each becomes a line in the table or a sign to watch. With the team, or for a plan: `pre-mortem.md` in the references of `xnm-discovery-plan`.
 
 ## 6. Choose
 - No totals. Side by side: which conditions hold, which are open, what is given up, what a mistake costs, whether one can go back.
 - **Easy to undo:** choose soon and learn by doing. **Hard to undo** (a name, a price promise, moving customers, a long contract): the conditions that bring it down are shown first, or the step is made smaller.
 - **Release in stages:** what is spent now, what must be seen by which day to go on, and **what makes us stop**, written while nobody is in love with it yet.
 - Two are level: say so, and name the one fact that would part them.
-- Then test the actions against each other: does each help another, does one undo another, which present work ends? If nothing ends, nothing was chosen.
+- Then test the actions against each other: does each help another, does one undo another, which present work ends? If nothing ends, nothing was chosen, unless going on as now was the choice: then say which requests are refused.
 
 The person with the authority decides; the choice is kept with `xnm-design-decision-record`.
 

@@ -22,19 +22,18 @@ People who do the work now and whom colleagues ask when it gets difficult; years
 | Novice | "What would somebody in their first month have done here?" |
 | Turn | "What would have made you do something else?" |
 
-## 3. What experience adds (15 minutes)
-Choose three or four, each with "When was the last time?":
+"What would" is allowed here because it is about the case just told, not about the future (exception to INT-04).
 
-| About | Ask |
+## 3. What experience adds (15 minutes)
+Choose by what the design has to decide, three or four questions, each with "When was the last time?":
+
+| The design has to decide | Ask |
 |---|---|
-| Before and after | "Have you come into a situation and known how it got there and where it was heading?" |
-| The whole | "What do you keep an eye on all the time, whatever you are doing?" |
-| Noticing | "What catches your eye that others pass by?" |
-| Ways of one's own | "How do you get it done with less effort than the instructions say?" |
-| Making do | "When did you have to leave the usual way?" |
-| Oneself | "How do you notice that you are getting overloaded or are on the wrong track?" |
-| Something odd | "When did something look normal and you knew that it was not?" |
-| Tools | "When did the system say one thing and you believed another?" |
+| **What to show, and where** | "What do you keep an eye on all the time, whatever you are doing?" · "What catches your eye that others pass by?" |
+| **What belongs together,** so that a case is understood at a look | "Tell me about a time when you came in and knew at once how it got there and where it was heading." |
+| **When to warn,** and how far the system is believed | "When did something look normal and you knew that it was not?" · "When did the system say one thing and you believed another?" |
+| **What to shorten or leave open** | "How do you get it done with less effort than the instructions say?" · "When did you have to leave the usual way?" |
+| **How much at once** | "How do you notice that you are getting overloaded or are on the wrong track?" |
 
 ## 4. Or: one invented case for all
 When cases are secret, too different or too long ago: prepare one difficult case with somebody from the trade, show it step by step, and ask the questions of step 2 at each turn. Everybody gets the same one, so answers can be laid side by side. Difficult matters more than lifelike. Say in the report that the case was made up.
@@ -55,7 +54,7 @@ What the design may do with it: show the sign · put signs that belong together 
 - A way round the rules may be told in confidence. It goes into the report without the person, and a danger is dealt with by the rule agreed before.
 - In the authors' own trial, newcomers to the method got useful material from firefighters; reviewers from naval electronic warfare did not agree enough among themselves.
 
-**Sources:** ACTA, its four parts and its trial: Militello, Hutton, Pliske, Knight, Klein and Randel, report for the US Navy (1997), https://apps.dtic.mil/sti/pdfs/ADA335225.pdf, read in large part; the questions are reworded. When intuition can be trusted: Kahneman and Klein (2009), summary only, https://pubmed.ncbi.nlm.nih.gov/19739881/. Number of people, minutes and the table to the design are our own judgement.
+**Sources:** ACTA, its four parts and its trial: Militello, Hutton, Pliske, Knight, Klein and Randel, report for the US Navy (1997), https://apps.dtic.mil/sti/pdfs/ADA335225.pdf, read in large part; the questions are reworded, and those of part 3 arranged by what the design has to decide. When intuition can be trusted: Kahneman and Klein (2009), summary only, https://pubmed.ncbi.nlm.nih.gov/19739881/. Number of people, minutes and the table to the design are our own judgement.
 
 ---
 
