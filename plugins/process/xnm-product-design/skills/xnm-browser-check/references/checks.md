@@ -110,7 +110,7 @@ The numbers stand in `scripts/checks.json` under `limits`, not in the code. A pr
 | `hues` | BRC-63 | 4 | families of hue | Judgement of this library |
 | `cramped` | BRC-68 | 0.5 | of the size of the letters | Judgement of this library |
 | `edge_small` | BRC-69 | 12 | CSS pixels, windows up to 480 | Judgement of this library |
-| `edge_large` | BRC-69 | 16 | CSS pixels | Judgement of this library |
+| `edge_large` | BRC-68, BRC-69 | 16 | CSS pixels | Judgement of this library |
 | `jump` | BRC-72 | 1 | CSS pixels | what can be seen |
 
 The same number is not right for every page:
