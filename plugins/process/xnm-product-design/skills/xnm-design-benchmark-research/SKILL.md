@@ -50,7 +50,7 @@ Extract:
 |---|---|---|---|---|
 | **Table** | How others do something, no deliverable named; an answer soon; no Figma; the research for a thin brief | 4 to 8 targets, one task | 1 to 5 in short form (for a thin brief in full, with `references/public-feedback.md` and the laws and platform rules that apply), 9, 10, the table format of step 12 | The platform module only |
 | **Board** | They want to see it, hand over screenshots or a video, ask for notes on pictures, strengths and weaknesses, chances | 2 to 6 products, one task or screen; an HTML page, Figma or FigJam. Pictures given and only notes wanted: that is all, no search, no matrix | 1 to 5, 9 to 11 as far as asked | `references/visual-board.md`, `references/screenshots.md`, `references/competitive-analysis.md`, the platform module |
-| **Quick** | A deck or report, wanted short | 4 targets, one platform, mandatory legal items only, 12 to 15 slides | All, same structure as Full | `references/full-study.md`, then every file its steps name |
+| **Quick** | A report or deck, wanted short | 4 targets, one platform, mandatory legal items only, 12 to 15 slides | All, same structure as Full | `references/full-study.md`, then every file its steps name |
 | **Full** | A deck, a report or a study | 6 to 10 targets, all applicable dimensions, full legal review, 25 to 40 slides | All | The same |
 
 Videos, posts, comments or reviews as a source, at any depth: `references/public-feedback.md` too. If pictures can be had, a Table brings the two or three that show the difference instead of describing them.
@@ -157,7 +157,9 @@ The format was chosen once, in step 1. A destination the user names is kept; if 
 
 **Board:** follow `references/visual-board.md`. `scripts/visual_board.py` checks the register and builds the page.
 
-**Quick or Full: a slide deck built directly in Figma,** by "The deck" in `references/full-study.md`.
+**Quick or Full: a report website,** unless the user named slides or Figma: logo, menu on the left, the reader's language and English, fixed top bar and footer, main text of 16. By `report.md` in the references of `xnm-presentation-website`, with `report_site.py`; content and order from `references/report-deck.md`. The products are shown at the same moment side by side; matrix, scores and sources stand in the appendix.
+
+**Slides or Figma named: a deck built directly in Figma,** by "The deck" in `references/full-study.md`.
 
 **Table: a compact report in the conversation or a document.** It uses this format and skips steps 6 to 8 as said there:
 
@@ -189,7 +191,7 @@ Board: `visual_board.py check` has nothing left to put right, the page was opene
 
 ## 14. Delivery
 
-In the chat reply write only: the Figma link (Quick and Full; for Table depth the table itself is the reply; for a board the file or link that was opened again), three to five key findings, the main recommendation, the assumptions you chose, and the list of images to paste by hand if any. End with one line of things the user can ask for next, such as going deeper on one brand, adding a market, or adding a brand to the matrix. When revising, edit that same Figma file, raise the version on the cover and add a one-line change note.
+In the chat reply write only: the report or the Figma link (Quick and Full; for Table depth the table itself is the reply; for a board the file or link that was opened again), three to five key findings, the main recommendation, the assumptions you chose, and the list of images to paste by hand if any. End with one line of things the user can ask for next, such as going deeper on one brand, adding a market, or adding a brand to the matrix. When revising, edit that same Figma file, raise the version on the cover and add a one-line change note.
 
 ---
 

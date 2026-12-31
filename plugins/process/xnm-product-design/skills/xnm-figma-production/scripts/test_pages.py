@@ -47,6 +47,23 @@ class Pages(unittest.TestCase):
             with self.assertRaises(pages.Wrong):
                 pages.valid(bad)
 
+    def test_review_shows_before_and_after(self):
+        pair = {"kind": "compare", "title": "The skip is found", "before": {"caption": "last line"}, "after": {"caption": "beside the date"}, "points": ["one press"]}
+        table = {"kind": "table", "title": "All", "head": ["a"], "rows": [["x"]]}
+        self.assertEqual(codes(doc(pair, table, about="review", format="report")), set())
+        self.assertIn("PAG-04", codes(doc(table, pair, about="review", format="report")))
+        self.assertIn("PAG-08", codes(doc({"kind": "statement", "title": "t", "text": "x"}, about="review", format="report")))
+        self.assertIn("PAG-10", codes(doc(dict(pair, points=["All are open (findings 6, 10, 15)"]), format="report")))
+        for bad in (dict(pair, after={}), dict(pair, before={"caption": "c", "marks": [{"x": 2, "y": 0, "w": 1, "h": 1}]})):
+            with self.assertRaises(pages.Wrong):
+                pages.valid(doc(bad))
+
+    def test_report_has_small_letters_and_room(self):
+        words = {"kind": "statement", "title": "t", "text": "w " * 150}
+        self.assertIn("PAG-03", codes(doc(words)))
+        self.assertNotIn("PAG-03", codes(doc(words, format="report")))
+        self.assertEqual(pages.valid({"name": "T", "pages": [words]})["format"], "report")
+
     def test_wrong_files(self):
         for bad in ({}, doc(), doc({"kind": "pie", "title": "t"}), doc({"kind": "bars", "title": "t"}), doc({"kind": "line", "title": "t", "x": ["a", "b"], "series": [{"name": "n", "values": [1]}]}),
                     doc({"kind": "bars", "title": "t", "items": [{"label": "a", "value": 0}]}), dict(doc({"kind": "cover", "title": "t"}), format="a5")):

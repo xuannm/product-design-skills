@@ -1,133 +1,41 @@
-# Prototype shell
+# Prototype shell for a study or a demonstration
 
-A starting point for a test prototype in one file. Copy it, replace the screens, keep the instruments. It uses nothing from the network.
+`prototype-shell.html` beside this page is a complete example (invented): a plan, a session, results, a demo, a check. **Copy the file and replace its parts 1, 3, 4 and 5.** Parts 2 and 6 are the workspace of the researcher; they stay as they are. Do not write a console of your own. One file, nothing from the network.
 
-How it works:
-- Each screen is a `<section data-screen="name">`. `go('name')` shows it and records the change.
-- Any element with `data-go="name"` navigates on tap. Any element with `data-out` shows the neutral out-of-scope message.
-- `state` holds everything the participant enters. `reset()` clears it and returns to the first screen.
-- Moderator controls: triple-tap the top left corner (or press `Shift+I`) to open the info screen, which has `Reset` and `Export log`; with a keyboard, `Shift+R` resets and `Shift+L` exports the log as a JSON file. Export the log before resetting: a reset starts a new log.
-- The log records screen changes, taps on named elements, field changes (the field's name and length, never the text) and validation errors.
+## What the researcher gets
+| Page | For |
+|---|---|
+| **Plan** (opens first) | Topic, why this study, what will be decided and by whom, research questions, what is expected, method and why this one, who takes part, tasks, what is measured with its aim, words before and after, limits |
+| **Session** | Tasks with the words to read aloud on the left, the prototype in the middle, situation, time, result, ease and notes on the right |
+| **Results** | For each task how many did it alone, median time and ease; every run in a table; CSV, JSON, copy |
+| **Demo** | One story, step by step, the same every time; arrow keys; never counted as a result |
+| **Check** | What can be tested without a person: gaps in the plan, ways without a screen, dead controls, missing words |
+| **About** | Build, what is simulated, each screen with the frame it comes from |
 
-```html
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Prototype</title>
-<style>
-  :root { --color-surface:#fff; --color-text:#111827; --color-action:#2563eb; --space-4:16px; --radius:10px; }
-  * { box-sizing:border-box; }
-  html, body { margin:0; height:100%; font:16px/1.5 system-ui, sans-serif; color:var(--color-text); background:var(--color-surface);
-               -webkit-tap-highlight-color:transparent; overscroll-behavior:none; }
-  section[data-screen] { display:none; min-height:100%; padding:calc(var(--space-4) + env(safe-area-inset-top)) var(--space-4) var(--space-4); }
-  section[data-screen].on { display:block; }
-  button { font:inherit; min-height:48px; padding:0 20px; border:0; border-radius:var(--radius); background:var(--color-action); color:#fff; }
-  input { font:inherit; width:100%; min-height:48px; padding:0 12px; border:1px solid #6b7280; border-radius:var(--radius); }
-  .error { color:#b91c1c; }
-  #toast { position:fixed; left:16px; right:16px; bottom:calc(16px + env(safe-area-inset-bottom)); padding:12px 16px; border-radius:var(--radius);
-           background:#111827; color:#fff; display:none; }
-  #corner { position:fixed; top:0; left:0; width:56px; height:56px; z-index:9; }
-</style>
-</head>
-<body>
-<div id="corner" aria-hidden="true"></div>
+The top bar holds the logo (the team's, or a mark from the initials of the author) and the language switch at the right; the footer stays in place and names author, version, created and changed. Ask for the author once.
 
-<section data-screen="start">
-  <h1>Refund an order</h1>
-  <button data-go="reason" data-name="start-refund">Start a refund</button>
-  <p><a href="#" data-out data-name="help">Help</a></p>
-</section>
+**Room decides what is seen.** Wide window: all three columns stay open, nothing covers the prototype. Middle: prototype and one column. Small, or the participant's device: one at a time, and three quick taps in the top left corner (or Shift + I) bring the controls back. "Second window" puts the controls on another screen of the same computer.
 
-<section data-screen="reason">
-  <h1>Why are you returning it?</h1>
-  <label for="reason">Reason</label>
-  <input id="reason" name="reason" autocomplete="off">
-  <p class="error" id="reason-error" role="alert"></p>
-  <button id="send" data-name="send-refund">Send request</button>
-  <p><a href="#" data-go="start" data-name="back">Back</a></p>
-</section>
+## What to replace
+| Part | Holds |
+|---|---|
+| 1 | Colours and type of the product. The workspace keeps its own quiet look; `--lab-accent` may take the colour of the team |
+| 3 | Screens: `<section data-screen="name" data-from="frame">`. `data-go` leads on, `data-out` answers "Not part of this test", `data-name` names a control in the log, `data-t` marks a text for other languages |
+| 4 | `STUDY`: plan, tasks, situations, demo, what is faked, languages, size of the device |
+| 5 | Behaviour of the screens, and `productReset` that clears everything a person left |
 
-<section data-screen="done">
-  <h1>Request sent</h1>
-  <p>We will answer within 2 working days.</p>
-</section>
+- **Plan:** from `xnm-usability-test-plan` or what the user said. What nobody decided stays empty; the page shows "Not decided yet" and Check names it. Never fill in a reason, a number of people or an aim.
+- **Situations** are what the researcher changes around the person (connection, role, an empty account, a message that comes in). Each is a switch with **all its values, the one that holds now, and one sentence on what will be seen and how it goes back**. A button that only says "Scenario 3" leaves the researcher guessing.
+- **Languages:** the team's language first, then English. A text is a string or `{en: '...', xx: '...'}`; words of the workspace for another language go into `UI`.
+- `success` is the name of a screen or a function. `rec('error', 'what')` counts an error.
+- Addresses: `?task=T1` starts a task, `?demo` the demo, `?plain` shows only the screen.
 
-<section data-screen="info">
-  <h1>Prototype</h1>
-  <p id="build"></p>
-  <button id="export" data-name="export-log">Export log</button>
-  <button id="reset" data-name="reset">Reset</button>
-  <p><a href="#" data-go="start" data-name="close-info">Close</a></p>
-</section>
+## What is kept
+Times, screens, names of controls, places of taps, results, notes. Typed text is never kept, only its length. Results stay in this browser until they are deleted; export them after each day.
 
-<div id="toast" role="status"></div>
+## Not covered
+No sound or screen recording, no several devices in one table, no proof of a real device. Gestures of several fingers and long presses are written in part 5 with pointer events and tried on the device itself.
 
-<script>
-  var BUILD = 'refund-test-a · 2026-01-15';
-  var FIRST = 'start';
-  var state = {}, log = [], t0 = Date.now(), current = null;
+---
 
-  function record(type, detail) { log.push({ t: Date.now() - t0, screen: current, type: type, detail: detail || '' }); }
-  function go(name) {
-    var all = document.querySelectorAll('section[data-screen]');
-    for (var i = 0; i < all.length; i++) all[i].classList.toggle('on', all[i].getAttribute('data-screen') === name);
-    current = name; window.scrollTo(0, 0); record('screen', name);
-  }
-  function toast(text) {
-    var el = document.getElementById('toast'); el.textContent = text; el.style.display = 'block';
-    clearTimeout(toast.timer); toast.timer = setTimeout(function () { el.style.display = 'none'; }, 2500);
-  }
-  function reset() {
-    state = {}; record('reset');
-    var fields = document.querySelectorAll('input, textarea, select');
-    for (var i = 0; i < fields.length; i++) fields[i].value = '';
-    var errs = document.querySelectorAll('.error'); for (var j = 0; j < errs.length; j++) errs[j].textContent = '';
-    log = []; t0 = Date.now(); go(FIRST);
-  }
-  function exportLog() {
-    var blob = new Blob([JSON.stringify({ build: BUILD, exported: new Date().toISOString(), events: log }, null, 2)], { type: 'application/json' });
-    var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'prototype-log-' + Date.now() + '.json';
-    document.body.appendChild(a); a.click(); a.remove();
-  }
-
-  document.addEventListener('click', function (e) {
-    var el = e.target.closest('[data-go], [data-out], [data-name]'); if (!el) return;
-    if (el.hasAttribute('data-name')) record('tap', el.getAttribute('data-name'));
-    if (el.hasAttribute('data-out')) { e.preventDefault(); toast('Not part of this test'); }
-    if (el.hasAttribute('data-go')) { e.preventDefault(); go(el.getAttribute('data-go')); }
-  });
-  document.addEventListener('change', function (e) {
-    if (e.target.name) { state[e.target.name] = e.target.value; record('input', e.target.name + ' · ' + e.target.value.length + ' characters'); }
-  });
-  document.addEventListener('keydown', function (e) {
-    if (!e.shiftKey || /INPUT|TEXTAREA/.test(e.target.tagName)) return;
-    if (e.key === 'R') reset(); if (e.key === 'L') exportLog(); if (e.key === 'I') go('info');
-  });
-  var taps = [];
-  document.getElementById('corner').addEventListener('click', function () {
-    var now = Date.now(); taps = taps.filter(function (t) { return now - t < 800; }); taps.push(now);
-    if (taps.length >= 3) { taps = []; go('info'); }
-  });
-  document.getElementById('export').addEventListener('click', exportLog);
-  document.getElementById('reset').addEventListener('click', reset);
-
-  // screen logic of this prototype
-  document.getElementById('send').addEventListener('click', function () {
-    var value = document.getElementById('reason').value.trim();
-    if (!value) { document.getElementById('reason-error').textContent = 'Tell us why you are returning it'; record('error', 'reason empty'); return; }
-    state.reason = value; go('done');
-  });
-
-  document.getElementById('build').textContent = 'Build ' + BUILD + ' · this is a prototype for a user test.';
-  go(FIRST);
-</script>
-</body>
-</html>
-```
-
-Notes:
-- On the info screen, `Close` returns to the start without clearing anything; `Reset` clears the state and the log.
-- Keep script to plain functions like these, so that anyone on the team can change a screen an hour before a session.
-- Embed images as data URIs or inline SVG, so that the file still works when it is sent by itself.
+© 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

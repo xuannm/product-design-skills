@@ -38,7 +38,7 @@ Look at the tools that are really there and sort them by `references/connection.
 | Reads only | Check, measure, and hand over the changes: `references/without-writing.md` |
 | None | Hand over; ask for an export or pictures if the present state matters |
 
-**A document, not a screen** (strategy, findings, roadmap, journey map, blueprint, spec, notes): it stands on pages of one size, slide or A4, with letters that can be read and a picture before a table. Rules, 17 kinds of pages and the script: `references/document-pages.md`.
+**A document, not a screen** (strategy, findings, roadmap, journey map, blueprint, spec, notes): it stands on pages of one size, slide or A4, with main text of about 16 for a report and 32 for a projected deck, and a picture before a table; a review shows each larger finding before and after. Rules, 18 kinds of pages and the script: `references/document-pages.md`. Open it before the first page is drawn, also when another skill sent you here.
 
 **The flows of a feature** (wireflow, screen flow, flow for developers): a document of numbered pages of one width, with cover, a history that writes itself and an overview, then one page for each use case: real screens, arrows from the control that is used, branches, states. Never one long flow, and one PDF at the end. Rules and script: `references/flow-pages.md`. For developers and testers it carries business rules, data, rights and acceptance criteria under one chain of IDs, gives test cases in Excel, is checked before the hand-over and marks what changed between two versions: `references/flow-specs.md`.
 
@@ -46,6 +46,23 @@ Look at the tools that are really there and sort them by `references/connection.
 - **Writing needs a yes for this file.** "Build it in Figma" with a link is a yes for that file. Without a link: a new file, and the question which team it belongs to when there are several.
 - An existing file: read `references/changing.md` first. What was not named stays as it is.
 - Never: write into a library that others use, publish, merge a branch, delete pages, or touch comments, unless that was asked for in these words.
+
+## The look, before and after
+This table goes into the hand-over, filled in. Load each **before** the action beside it; "not run" needs its reason.
+
+| Load | When | Ran? | What came out |
+|---|---|---|---|
+| `references/document-pages.md` | before the first page of a document | | format, pages with a picture |
+| `xnm-visual-hierarchy-design`, or `xnm-art-direction` without a look | before a screen that is new or arranged anew | | what is seen first |
+| `references/new-in-system.md` | before a new function in a system that is there | | the ideas compared, what is new and why |
+| `xnm-design-system-lint` | after building with a system | | values that are not from it |
+| `critique.md` of `xnm-visual-design-review` | after building, on pictures | | what was corrected |
+
+This skill makes sound layers, not a good screen. For every screen that is new, or whose arrangement changes:
+1. **Before:** compose it with `xnm-visual-hierarchy-design`: what is seen first, the one main action, what is left out. No look yet: `xnm-art-direction`. A design system does not answer this; how a new function keeps to it and is still the best page: `references/new-in-system.md`.
+2. **After:** look at it with `critique.md` of `xnm-visual-design-review`, correct, look again.
+
+Not installed: do both by hand, and say so. One text, one state, a repair that moves nothing: not needed. The answer names what ran.
 
 ## Process
 1. **Read what is there:** pages, components, variables, styles, how layers are named. With a system: use its parts; search the connected libraries before drawing a button. Without one: only as much system as the screens need, from `xnm-concept-to-system`.
@@ -70,7 +87,11 @@ Look at the tools that are really there and sort them by `references/connection.
 | FGP-07 | In an existing file only named layers are changed; before and after are compared by reading |
 | FGP-08 | The way back exists before the first change and is told |
 | FGP-09 | Checks that were not run, and tests that were only thought through, are listed as such |
-| FGP-10 | A document stands on pages (1920 × 1080 or A4), never in one long frame; nothing is made smaller to fit. Flows: one page for each use case, 1920 wide, as high as it needs |
+| FGP-10 | A document stands on pages (1920 × 1080 or A4), never in one long frame; nothing is made smaller than its format says. Flows: one page for each use case, 1920 wide, as high as it needs |
+| FGP-11 | A screen that is new or arranged anew was composed with a visual skill before it was built and looked at with one afterwards; the answer says which, or that none ran |
+| FGP-12 | One theme through a flow, chosen from the scene; the other theme stands as pairs in a part of its own. Before the hand-over the theme (variable mode) of every frame is read and the odd one named |
+| FGP-13 | Every prototype link is read back: which layer carries it, how large it is, where it leads. A link found by its text alone can sit on another layer with the same word |
+| FGP-14 | New screens and finished ones look like one product: colours, theme, type, corners, bars, density and icons were compared by value, by the gate in `references/new-in-system.md`. What differs without a reason is corrected before the hand-over |
 
 ## Weak and strong
 | Weak | Strong |

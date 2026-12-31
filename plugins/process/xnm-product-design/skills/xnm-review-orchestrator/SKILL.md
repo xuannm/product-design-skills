@@ -76,7 +76,8 @@ Convert every finding to the published level before merging or publishing. When 
 3. Order: safety → legal and compliance → task blockers → quality → cosmetics.
 4. Keep **Measured**, **Inferred** and **To verify** apart.
 5. An earlier review in the project: give each of its findings a state (fixed, remains, moved, rejected, accepted for now, not seen). **What was rejected with a reason is not raised again** unless the reason no longer holds, there is new evidence or somebody can be harmed (`references/deep-review.md`, part 7).
-6. A report that is asked for or shared: one page for managers and an appendix per skill, `references/report-template.md`; the same page for a run on a schedule.
+6. A report that is asked for or shared: one page for managers and an appendix per skill, `references/report-template.md`; the same page for a run on a schedule. Shown in Figma, as slides or PDF: way C of `xnm-review-publisher`, screens before and after instead of tables.
+   Asked to improve or build what was reviewed: that is new work with its own owner and a visual skill, not a last step of the review. Go by the table of `xnm`.
 7. Save a run summary where the project already keeps such notes or the run is scheduled, otherwise offer it (for example `runs/<date>-<feature>.md`): scope, skills run, each finding with number, cause, state, decision and its reason.
 
 ---

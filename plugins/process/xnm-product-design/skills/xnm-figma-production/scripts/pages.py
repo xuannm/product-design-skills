@@ -12,14 +12,16 @@ import argparse, copy, json, pathlib, re, sys
 
 HERE, SIZE = pathlib.Path(__file__).resolve().parent, 46000                          # a tool takes about 50 000 letters of code in one call
 NEEDS = {"cover": (), "statement": ("text",), "bars": ("items",), "line": ("x", "series"), "map": ("x", "y", "points"), "canvas": ("factors", "series"), "targets": ("items",), "tradeoffs": ("items",), "cards": ("items",),
-         "choice": ("yes", "no"), "roadmap": ("lanes",), "tree": ("root", "branches"), "quote": ("text", "who"), "picture": ("caption", "points"), "table": ("head", "rows"), "journey": ("phases",), "blueprint": ("steps",)}
+         "choice": ("yes", "no"), "roadmap": ("lanes",), "tree": ("root", "branches"), "quote": ("text", "who"), "picture": ("caption", "points"), "compare": ("before", "after"), "table": ("head", "rows"), "journey": ("phases",), "blueprint": ("steps",)}
 MOST = {"bars": ("items", 8, 12), "targets": ("items", 4, 6), "tradeoffs": ("items", 4, 6), "cards": ("items", 4, 4), "roadmap": ("lanes", 4, 3), "tree": ("branches", 5, 3), "table": ("rows", 6, 10), "journey": ("phases", 5, 3), "blueprint": ("steps", 5, 3)}   # list, most on a slide, most on an A4 page
+ROOMY = {"table": 14, "bars": 12, "cards": 5}                                      # a report has small letters: more entries on a page
 FIELDS = {"bars": ("items", ("label", "value")), "targets": ("items", ("label", "from", "to")), "tradeoffs": ("items", ("left", "right", "at")), "cards": ("items", ("title",)), "roadmap": ("lanes", ("name", "items")), "tree": ("branches", ("label",)),
           "journey": ("phases", ("name", "feels")), "blueprint": ("steps", ("name",)), "map": ("points", ("name", "x", "y")), "line": ("series", ("name", "values")), "canvas": ("series", ("name", "values"))}
 CELL = {"journey": 14, "blueprint": 11, "table": 12, "tree": 9, "roadmap": 14, "cards": 24}                             # most words in one cell
 WORDS_IN = {"text", "title", "label", "does", "pain", "chance", "customer", "front", "back", "support", "why", "note", "caption", "name", "left", "right", "who", "root"}
 BELOW = ("statement", "bars", "line", "map", "canvas", "targets", "tradeoffs", "cards", "choice", "roadmap", "tree", "quote", "table")         # may stand below another part on an A4 page
 PICTURED = set(NEEDS) - {"cover", "statement", "quote", "table", "choice"}
+LOOK_UP = re.compile(r"[(\[](?:[^()\[\]]*\W)?(?:nos?\.?|nr\.?|#|findings?|issues?|errors?|defects?|lỗi|mục|befunde?|fehler)\s*#?\d+(?:\s*(?:,|–|-|and|và|und)\s*\d+)*[^()\[\]]*[)\]]|\b[A-Z]{2,5}-\d{1,3}\b", re.I)   # "(findings 6, 10)", "PAG-04": the reader has to look it up
 FIGURE = re.compile(r"\d+(?:[.,]\d+)?\s?%|\b\d+ (?:of|in|von|trên) \d+\b", re.I)
 
 
@@ -40,8 +42,8 @@ def load(path):
 def valid(d):
     if not isinstance(d, dict) or not d.get("name") or not isinstance(d.get("pages"), list) or not d["pages"]:
         raise Wrong('the file needs "name" and a list "pages"')
-    if d.setdefault("format", "slide") not in ("slide", "a4"):
-        raise Wrong('format is "slide" (1920 x 1080) or "a4" (1240 x 1754)')
+    if d.setdefault("format", "report") not in ("report", "slide", "a4"):
+        raise Wrong('format is "report" (1920 x 1080, small letters), "slide" (1920 x 1080, projected) or "a4" (1240 x 1754)')
     for i, p in enumerate(d["pages"], 1):
         more = p.get("also", []) if isinstance(p, dict) else []
         if more and (d["format"] != "a4" or not isinstance(more, list) or len(more) > 2 or p.get("kind") == "cover"):
@@ -61,6 +63,13 @@ def valid(d):
                 for k in need:
                     if not isinstance(x, dict) or x.get(k) is None:
                         raise Wrong('page %d (%s): every entry of "%s" needs "%s"' % (i, kind, name, k))
+        if kind == "compare" and any(not isinstance(p[k], dict) or not p[k].get("caption") for k in ("before", "after")):
+            raise Wrong('page %d (compare): "before" and "after" each need a "caption"' % i)
+        if kind in ("picture", "compare"):
+            for x in ([p] if kind == "picture" else [p["before"], p["after"]]):
+                for m in x.get("marks", []):
+                    if not isinstance(m, dict) or any(not isinstance(m.get(k), (int, float)) or not 0 <= m[k] <= 1 for k in "xywh"):
+                        raise Wrong('page %d (%s): a mark needs "x", "y", "w" and "h" from 0 to 1' % (i, kind))
         if kind in ("line", "canvas"):
             n = len(p["x"] if kind == "line" else p["factors"])
             for x in p["series"]:
@@ -83,7 +92,7 @@ def divide(d):
             out.append(p)
             continue
         name, slide, a4 = MOST[p["kind"]]
-        most, rows = a4 if d["format"] == "a4" else slide, p[name]
+        most, rows = a4 if d["format"] == "a4" else ROOMY.get(p["kind"], slide) if d["format"] == "report" else slide, p[name]
         parts = -(-len(rows) // most)
         size, more, at = len(rows) // parts, len(rows) % parts, 0                       # evenly: 6 become 3 and 3, not 5 and 1
         for i in range(parts):
@@ -98,7 +107,7 @@ def texts(x, key=""):
     """(name of the field, text) of everything that is read on a page"""
     if isinstance(x, dict):
         for k, v in x.items():
-            if k not in ("kind", "also", "source", "icon", "touch", "fail", "wait", "basis", "unit"):
+            if k not in ("kind", "also", "source", "icon", "touch", "fail", "wait", "basis", "unit", "node"):
                 yield from texts(v, k)
     elif isinstance(x, list):
         for v in x:
@@ -116,17 +125,17 @@ def check(d):
         kind, all_text = p["kind"], list(texts(p))
         if count(p["title"]) > 16:
             say(i, "PAG-02", "title with %d words; 16 at most, one statement" % count(p["title"]))
-        limit, total = {"journey": 170, "blueprint": 170, "table": 130, "tree": 110, "roadmap": 110}.get(kind, 85) * (1.3 if d["format"] == "a4" else 1), sum(count(t) for k, t in all_text if t != p["title"])
+        limit, total = {"journey": 170, "blueprint": 170, "table": 130, "tree": 110, "roadmap": 110}.get(kind, 85) * {"a4": 1.3, "report": 2.2}.get(d["format"], 1), sum(count(t) for k, t in all_text if t != p["title"])
         if total > limit:
             say(i, "PAG-03", "%d words beside the title; about %d fit and are read" % (total, limit))
-        cell = CELL.get(kind)
+        cell = CELL.get(kind, 0) * (2 if d["format"] == "report" else 1)
         if cell:
             for k, t in all_text:
                 if count(t) > cell and t not in (p["title"], p.get("note")):
                     say(i, "PAG-03", "'%s...' has %d words; %d at most in one field here" % (" ".join(t.split()[:4]), count(t), cell))
         if whole.get("also") and kind in MOST and len(p[MOST[kind][0]]) > MOST[kind][2]:
             say(i, "PAG-03", "%d entries in a part that shares its page; give it a page of its own" % len(p[MOST[kind][0]]))
-        if kind == "table" and len(p["head"]) > (6 if d["format"] == "slide" else 4):
+        if kind == "table" and len(p["head"]) > (4 if d["format"] == "a4" else 6):
             say(i, "PAG-04", "%d columns: divide, or show what matters as a picture" % len(p["head"]))
         if kind == "map" and len(p["points"]) > 9:
             say(i, "PAG-03", "%d points; nine at most can be told apart" % len(p["points"]))
@@ -134,6 +143,13 @@ def check(d):
             say(i, "PAG-03", "eight factors and four lines at most")
         if kind != "cover" and not (p.get("source") or whole.get("source")) and (kind in ("bars", "line", "targets", "map", "canvas", "quote") or any(FIGURE.search(t) for _, t in all_text)):
             say(i, "PAG-05", "a number, a comparison or a quote without source")
+        if kind == "compare" and len(p.get("points", [])) > 3:
+            say(i, "PAG-08", "%d points; three at most: what it does to people, what changed" % len(p["points"]))
+        if kind != "table":
+            for k, t in all_text:
+                hit = LOOK_UP.search(t)
+                if hit:
+                    say(i, "PAG-10", "'%s' has to be looked up; say the thing itself, numbers and codes belong in the list at the end" % hit.group(0))
         if kind == "journey" and any(x.get("basis") not in ("researched", "assumed") for x in p["phases"]):
             say(i, "PAG-05", "a phase does not say whether it is researched or assumed")
     inner = [p for _, p, _ in flat if p["kind"] != "cover"]
@@ -142,7 +158,14 @@ def check(d):
         say(0, "PAG-04", "%d of %d pages are tables; one in five at most" % (tables, len(inner)))
     if len(inner) > 3 and pictured * 2 < len(inner):
         say(0, "PAG-04", "only %d of %d pages carry a chart, a map or a picture" % (pictured, len(inner)))
-    if d["format"] == "slide" and len(pages) > 20:
+    if d.get("about") == "review":
+        shown = [i for i, p, _ in flat if p["kind"] in ("compare", "picture")]
+        if not any(p["kind"] == "compare" for p in inner):
+            say(0, "PAG-08", "a review without a screen before and after")
+        early = [i for i, p, _ in flat if p["kind"] == "table" and shown and i < max(shown)]
+        if early:
+            say(early[0], "PAG-04", "a table before the pictures; in a review the full list stands at the end")
+    if d["format"] != "a4" and len(pages) > 20:
         say(0, "PAG-06", "%d pages: what is not needed for the decision goes into an appendix of its own" % len(pages))
     return out
 
@@ -183,7 +206,7 @@ def main():
         found = check(d)
         for x in found:
             print("%s  %s  %s" % (x["code"], "page %d" % x["page"] if x["page"] else "document", x["finding"]))
-        print("%d pages, %s: %s" % (len(d["pages"]), "1920 x 1080" if d["format"] == "slide" else "1240 x 1754", "%d findings" % len(found) if found else "no finding"))
+        print("%d pages, %s: %s" % (len(d["pages"]), {"slide": "1920 x 1080, projected", "report": "1920 x 1080, report", "a4": "1240 x 1754"}[d["format"]], "%d findings" % len(found) if found else "no finding"))
         if a.job == "build":
             folder = a.out or a.file.with_suffix("")
             folder.mkdir(parents=True, exist_ok=True)

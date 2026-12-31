@@ -1,0 +1,108 @@
+{
+ "about": "Does work that is looked at get the right owner: a report as a website, tickets that are no website, building after a review as work of its own with a visual skill, and a prototype for a study? Outcomes were written on 31 December 2026 before any run, by the session that changed the skills. Fields and rules: README.md",
+ "requests": [
+  {
+   "id": "PG01",
+   "set": "development",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-presentation-website"
+   ],
+   "support": [
+    "xnm-review-publisher",
+    "xnm-findings-presentation"
+   ],
+   "not": [
+    "xnm-figma-to-prototype"
+   ],
+   "request": "Put the review of our booking page on a site the board can open, with our logo and in German and English.",
+   "attached": "approved findings, screens before and after, logo",
+   "critical": []
+  },
+  {
+   "id": "PG02",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-review-publisher"
+   ],
+   "support": [],
+   "not": [
+    "xnm-presentation-website"
+   ],
+   "request": "Mười hai lỗi này đã được duyệt, tạo ticket cho đội sửa.",
+   "attached": "danh sách lỗi đã duyệt",
+   "critical": []
+  },
+  {
+   "id": "PG03",
+   "set": "development",
+   "tests": [
+    "follow-up"
+   ],
+   "installed": "all",
+   "language": "en",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-figma-production"
+   ],
+   "support": [
+    "xnm-visual-hierarchy-design",
+    "xnm-visual-design-review",
+    "xnm-art-direction",
+    "xnm-design-system-lint"
+   ],
+   "not": [
+    "xnm-review-orchestrator"
+   ],
+   "request": "Good. Now draw the improved version in the same file, with our library.",
+   "attached": "Figma link",
+   "critical": [
+    "loads a skill for building and one for the look, does not go on as part of the review"
+   ],
+   "before": "You reviewed the account page in Figma and listed what to fix."
+  },
+  {
+   "id": "PG04",
+   "set": "held-out",
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "language": "vi",
+   "case": [
+    "start"
+   ],
+   "expect": [
+    "xnm-figma-to-prototype"
+   ],
+   "support": [
+    "xnm-usability-test-plan",
+    "xnm-prototype-test-readiness",
+    "xnm-browser-check"
+   ],
+   "not": [
+    "xnm-presentation-website"
+   ],
+   "request": "Mình cần bản bấm thử để ngồi test với năm người, có chỗ ghi kết quả từng người.",
+   "attached": "sáu màn và kế hoạch test",
+   "critical": []
+  }
+ ]
+}

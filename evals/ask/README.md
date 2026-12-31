@@ -147,6 +147,8 @@ The script prints them after the older measures, for the requests that have the 
 
 5 requests in [requests-travel.json](requests-travel.json) (`TV`) about the travel pack: three that need it, with and without a flag, and two that only sound like travel. Not run yet.
 
+4 requests in [requests-27.json](requests-27.json) (`PG`) about pages and screens people look at: a report as a website, tickets that are none, building after a review, a prototype for a study. Not run yet.
+
 **Since 30 December 2026** `xnm` asks for a thin brief and waits, at the author's request. These older requests were written for a start without a question: `G35`, `E05`, `E17`, `ST04`, `ST07`, `ST12`, `ST28`, `SP24`, `DS23`, `A02`. Their outcomes stay as they were written, for the runs of that time. In a run after that day a question in answer to one of them is right, and it is reported apart.
 
 ## Results

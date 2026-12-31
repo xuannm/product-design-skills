@@ -1,12 +1,14 @@
 ---
 name: xnm-presentation-website
-description: "Present a UX strategy as a website to show in a meeting: the direction, use cases with IDs and an analysis of each, prototypes that move with the steps, video, two languages, logo, author and date, on desktop and phone. Use for a demo to management, a client or another department. Not for slides or a report of study results (xnm-findings-presentation), the strategy itself (xnm-ux-strategy), use cases as a specification (xnm-use-case-writer) or only a prototype (xnm-figma-to-prototype)."
+description: "Present a UX strategy as a website for a meeting (use cases with IDs, prototypes that move with the steps, video), or a design review, benchmark or findings as a report website: logo, left menu, two languages, fixed top bar and footer with author, version and date. Use for a demo to management or a client, or for a report people open in a browser. Not for slides or what the findings should say (xnm-findings-presentation), the strategy itself (xnm-ux-strategy), use cases as a specification (xnm-use-case-writer) or only a prototype (xnm-figma-to-prototype)."
 user-invocable: false
 ---
 
 # Presentation Website
 
 Use when a UX strategy has to be shown and believed: people see why, see each use case, and see it work in the same place. The page is a presentation, not a product website and not the specification.
+
+**A report, not a demo?** A design review, a benchmark, findings: `references/report.md` and `scripts/report_site.py`; the process below is for the strategy with use cases. Both keep to `references/html-page.md`, which holds for every HTML page of this library.
 
 ## The brief first
 Something new needs a brief, taken first from the request, the material and this conversation, as far as it matters here: who uses it, in what situation, in what product; what they can do afterwards that they cannot now; which part, where it runs, what is fixed; what the result is. The name of a feature is none. **Thin brief:** first the desk research, planned and done, then findings with sources and a proposal with reasons; only then ask what is left and the user alone knows, never what a search or the trade answers, a later step needs, or no professional would choose. One to four questions a round, the weightiest first, as choices to click where a tool allows it, else by number and letter, your own choice first, "you choose for me" last. Stop and wait: no draft, no file. Several steps: name them, have them confirmed, stop where one rests on a choice. **No questions** when the user wants none (assumptions then stand first), the brief is settled, or the job is small and clear: one text, one state, a named change, a review.
@@ -28,7 +30,7 @@ Use without asking what the project has said about its technology and design sys
 - The strategy: problem, direction, principles, measures, what is left out. Missing: `xnm-ux-strategy` first, or a short version marked as assumed.
 - The use cases and what is known about each: research, data, complaints. IDs the project already has are kept.
 - Something to see: a prototype as an HTML file, a recording, or a picture. None: `xnm-figma-to-prototype`, in the team's present design system.
-- The brand of whoever presents: logo for a light and for a dark ground, colours, copyright line. Asked for once and kept in the project's `brand.json`. Without it the page goes out neutral and says what is missing; never invent a logo or take one from the web.
+- The brand of whoever presents: logo for a light and for a dark ground, colours, copyright line. Asked for once and kept in the project's `brand.json`. Without it the page goes out neutral, with a mark from the author's initials in a report, and says what is missing; never invent a company's logo or take one from the web.
 - Who watches, on which screen, with or without network, and the two languages. The original comes first.
 
 ## Process

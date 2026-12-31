@@ -1,6 +1,6 @@
 # xnm-presentation-website
 
-> Present a UX strategy as a website to show in a meeting: the direction, use cases with IDs and an analysis of each, prototypes that move with the steps, video, two languages, logo, author and date, on desktop and phone. Use for a demo to management, a client or another department. Not for slides or a report of study results (xnm-findings-presentation), the strategy itself (xnm-ux-strategy), use cases as a specification (xnm-use-case-writer) or only a prototype (xnm-figma-to-prototype).
+> Present a UX strategy as a website for a meeting (use cases with IDs, prototypes that move with the steps, video), or a design review, benchmark or findings as a report website: logo, left menu, two languages, fixed top bar and footer with author, version and date. Use for a demo to management or a client, or for a report people open in a browser. Not for slides or what the findings should say (xnm-findings-presentation), the strategy itself (xnm-ux-strategy), use cases as a specification (xnm-use-case-writer) or only a prototype (xnm-figma-to-prototype).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -9,6 +9,8 @@
 # Presentation Website
 
 Use when a UX strategy has to be shown and believed: people see why, see each use case, and see it work in the same place. The page is a presentation, not a product website and not the specification.
+
+**A report, not a demo?** A design review, a benchmark, findings: `references/report.md` and `scripts/report_site.py`; the process below is for the strategy with use cases. Both keep to `references/html-page.md`, which holds for every HTML page of this library.
 
 ## The brief first
 Something new needs a brief, taken first from the request, the material and this conversation, as far as it matters here: who uses it, in what situation, in what product; what they can do afterwards that they cannot now; which part, where it runs, what is fixed; what the result is. The name of a feature is none. **Thin brief:** first the desk research, planned and done, then findings with sources and a proposal with reasons; only then ask what is left and the user alone knows, never what a search or the trade answers, a later step needs, or no professional would choose. One to four questions a round, the weightiest first, as choices to click where a tool allows it, else by number and letter, your own choice first, "you choose for me" last. Stop and wait: no draft, no file. Several steps: name them, have them confirmed, stop where one rests on a choice. **No questions** when the user wants none (assumptions then stand first), the brief is settled, or the job is small and clear: one text, one state, a named change, a review.
@@ -30,7 +32,7 @@ Use without asking what the project has said about its technology and design sys
 - The strategy: problem, direction, principles, measures, what is left out. Missing: `xnm-ux-strategy` first, or a short version marked as assumed.
 - The use cases and what is known about each: research, data, complaints. IDs the project already has are kept.
 - Something to see: a prototype as an HTML file, a recording, or a picture. None: `xnm-figma-to-prototype`, in the team's present design system.
-- The brand of whoever presents: logo for a light and for a dark ground, colours, copyright line. Asked for once and kept in the project's `brand.json`. Without it the page goes out neutral and says what is missing; never invent a logo or take one from the web.
+- The brand of whoever presents: logo for a light and for a dark ground, colours, copyright line. Asked for once and kept in the project's `brand.json`. Without it the page goes out neutral, with a mark from the author's initials in a report, and says what is missing; never invent a company's logo or take one from the web.
 - Who watches, on which screen, with or without network, and the two languages. The original comes first.
 
 ## Process
@@ -186,6 +188,107 @@ if (location.hash === '#embed' || document.documentElement.hasAttribute('data-em
 
 ## Before the meeting
 Open the page on the computer of the meeting, without network. Go through it once with the arrow keys. Check both languages, the date and the version. Keep the one-file version and a recording as a reserve.
+
+---
+
+## File: `references/html-page.md`
+
+# Every HTML page that is handed over
+
+For each page made with these skills: prototype, report, board, tool. Read before the first line is written, and once more before it goes out. A design system or an agreed look decides colours and type; the rest holds all the same.
+
+## Purpose first
+Write one sentence before building: **who opens this, to do what, and what do they know or have afterwards?** The top of the page answers three questions without scrolling: what is this, why does it exist, what can I do here. A page that begins with controls and no reason has missed this.
+
+## Rules
+| Code | Rule |
+|---|---|
+| HTM-01 | The first screen says what the page is for, and shows its main thing or its one main action |
+| HTM-02 | Type: main text 14 to 16, secondary 13, headings 16 to 28, one family, three weights at most. Larger only for one number, a title page or a projector |
+| HTM-03 | The room is used. In a wide window what belongs together stands side by side and stays open. Something is hidden behind a button only when there is no room; no panel covers what one is working on |
+| HTM-04 | Looked at in a wide, a middle and a small window (about 1440, 1024, 390). Nothing runs out sideways |
+| HTM-05 | Every control says what it does and shows its present state. A switch shows all its values. Something with an effect elsewhere says what will be seen there |
+| HTM-06 | One main action in a view, the rest quieter. Order comes from space and alignment, then from lines, last from boxes |
+| HTM-07 | Quiet ground, one accent, thin lines. No emoji as icons, no gradients or shadows without a job, no card around everything |
+| HTM-08 | Real words. No placeholder, no text that explains the page's own making |
+| HTM-09 | **Top bar and footer stay in place** while the page moves. Top left a logo as on any website: the team's own, or a mark from the initials of the author. Footer: author, version, created, changed. What is simulated or assumed is said |
+| HTM-10 | Several languages: a switch at the top right, the language of the reader first, then English, and every text in both |
+| HTM-11 | Pointer, touch and keyboard work; focus can be seen; text has a contrast of 4.5 to 1 |
+| HTM-12 | One theme through a flow, chosen from the scene it tells. The other theme is shown as pairs in a part of its own |
+| HTM-13 | It looks like the website of a careful company: white ground, a wide first picture, one solid button, corners of 4 to 6, much room around few things. The manner may be learned from good sites; no name, logo, colour code, text or picture of another company goes in |
+
+## Before it goes out
+Open it in the three windows, take a picture of each and look (`critique.md` of `xnm-visual-design-review`): what is seen first, is it the purpose, what is too large, what is covered, what is empty. Correct, look again. Then press every control once.
+
+| Weak | Strong |
+|---|---|
+| A white page with large buttons and "Start test" | Why the study exists and what it decides, then the way to the session |
+| A panel over the design, opened and closed for each step | Tasks, design and controls side by side |
+| "Scenario 3" | A switch "Connection: On, Off", Off marked, "The next request is not sent. Back to On: it is sent again" |
+| Everything 20 to 28 px | 14 to 16 for reading, one number at 32 |
+
+The sizes are our own rule for pages read at a desk; the contrast is WCAG 2.2, 1.4.3.
+
+---
+
+## File: `references/report.md`
+
+# A report as a website
+
+For a design review, a benchmark, findings or a strategy that people read by themselves and decide on. It looks like a website and not like a list of tests: logo at the top left, title, **language switch at the top right** (the language of the reader, then English), **menu on the left**, one section at a time, **top bar and footer that stay in place**. The footer names author, version, created and changed.
+
+```
+python scripts/report_site.py example my-report                      a complete invented review
+python scripts/report_site.py check my-report/report.json
+python scripts/report_site.py build my-report/report.json --one-file report.html
+```
+Without a place to run Python: write the page by hand in this frame, by `html-page.md`.
+
+## The order
+Conclusion with one large picture and what stays · one section for each larger finding, before and after · the new way through · what has to be decided and by whom · appendix with the full list, what was checked and what was not. A benchmark: conclusion · the same moment in each product, side by side, with source · patterns and what each costs · what we take and what we leave · decisions · appendix with matrix and sources.
+
+## report.json
+| Key | Meaning |
+|---|---|
+| `title`, `purpose`, `status` | Name of the paper; who reads it and what they decide afterwards; kind of paper (draft, invented, confidential) |
+| `about` | `review`: the check asks for a screen before and after |
+| `languages`, `labels` | Codes, the reader's language first: `["vi", "en"]`; words of the frame for each: `{"vi": {"author": "..."}}`. `check` lists what is missing |
+| `author`, `version`, `created`, `changed` | Stand in the footer. Ask for the author once; never invent a name |
+| `sections` | `id` (address), `title` (a sentence that says the point), `menu` (short), `lead`, `group` (heading in the menu), `appendix`, `blocks` |
+
+A text is a string, or one for each language. Kinds of `blocks`:
+
+| Kind | Holds |
+|---|---|
+| `picture` | `file`, `caption`, `marks`, and `points` beside it |
+| `compare` | `before` and `after`, each `file`, `caption`, `marks`; `points` below |
+| `flow` | `items`: `file`, `title`, `text`, in order |
+| `cards` | `items`: `title`, `text`, `file` if there is one |
+| `bars` | `items`: `label`, `value`, `mark`; `unit`, `source` |
+| `quote` | `text`, `who`, `source` |
+| `decisions` | `items`: `what`, `advice`, `who`, `by` |
+| `table` | `head`, `rows`; for the appendix |
+| `text`, `note` | One or several paragraphs, `points` |
+
+`marks` are places on the picture as shares: `{"x": 0.1, "y": 0.2, "w": 0.3, "h": 0.1}`. A press opens the picture large.
+
+## Logo
+The brand comes from `brand.json` (`files.md`). No logo there: the page draws a **mark from the initials of the author**. It stands for the paper; it is no company logo, and none is ever invented or taken from the web.
+
+## What the check says
+| Code | |
+|---|---|
+| RPT-01 | It says who reads it and for what |
+| RPT-02 | Author, version, created, logo; colours that can be read |
+| RPT-03 | Every section has one address |
+| RPT-04 | The first section, and most of the others, show something |
+| RPT-05 | Tables in one section of five at most; full lists in the appendix |
+| RPT-06 | Pictures are there and have words; a review has a before and after |
+| RPT-07 | Titles short, every text in every language |
+| RPT-08 | Numbers and quotes have a source |
+| RPT-09 | No "(findings 6, 10)": say and show the thing itself |
+
+It does not know whether a statement is true or a picture shows what the caption says. Look at each section in a wide, a middle and a small window.
 
 ---
 
@@ -840,6 +943,416 @@ go('box');
 
 ---
 
+## File: `scripts/example-report/box-after.svg`
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 640" font-family="Inter,system-ui,sans-serif"><rect width="390" height="640" fill="#fff"/><text x="24" y="60" font-size="24" fill="#17231b" font-weight="650" text-anchor="start">Your box</text><rect x="24" y="90" width="342" height="150" rx="10" fill="#eaf4ed" stroke="#eaf4ed"/><text x="44" y="124" font-size="14" fill="#4b5f52" font-weight="400" text-anchor="start">Next box</text><text x="44" y="156" font-size="22" fill="#17231b" font-weight="650" text-anchor="start">Thursday, 12 March</text><text x="44" y="184" font-size="15" fill="#4b5f52" font-weight="400" text-anchor="start">Change it until Tuesday, 8 pm</text><rect x="44" y="196" width="140" height="32" rx="6" fill="#fff" stroke="#1d6b3a"/><text x="114" y="217" font-size="14" fill="#1d6b3a" font-weight="600" text-anchor="middle">Skip this week</text><rect x="24" y="262" width="342" height="62" rx="10" fill="#fff" stroke="#d5ddd7"/><text x="40" y="299" font-size="16" fill="#17231b" font-weight="400" text-anchor="start">Contents</text><rect x="24" y="336" width="342" height="62" rx="10" fill="#fff" stroke="#d5ddd7"/><text x="40" y="373" font-size="16" fill="#17231b" font-weight="400" text-anchor="start">Payment</text><rect x="24" y="410" width="342" height="62" rx="10" fill="#fff" stroke="#d5ddd7"/><text x="40" y="447" font-size="16" fill="#17231b" font-weight="400" text-anchor="start">Address</text><rect x="24" y="484" width="342" height="62" rx="10" fill="#fff" stroke="#d5ddd7"/><text x="40" y="521" font-size="16" fill="#17231b" font-weight="400" text-anchor="start">Settings</text></svg>
+
+---
+
+## File: `scripts/example-report/box-before.svg`
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 640" font-family="Inter,system-ui,sans-serif"><rect width="390" height="640" fill="#fff"/><text x="24" y="60" font-size="24" fill="#17231b" font-weight="650" text-anchor="start">Your box</text><rect x="24" y="90" width="342" height="62" rx="10" fill="#fff" stroke="#d5ddd7"/><text x="40" y="127" font-size="16" fill="#17231b" font-weight="400" text-anchor="start">Contents</text><rect x="24" y="164" width="342" height="62" rx="10" fill="#fff" stroke="#d5ddd7"/><text x="40" y="201" font-size="16" fill="#17231b" font-weight="400" text-anchor="start">Payment</text><rect x="24" y="238" width="342" height="62" rx="10" fill="#fff" stroke="#d5ddd7"/><text x="40" y="275" font-size="16" fill="#17231b" font-weight="400" text-anchor="start">Address</text><rect x="24" y="312" width="342" height="62" rx="10" fill="#fff" stroke="#d5ddd7"/><text x="40" y="349" font-size="16" fill="#17231b" font-weight="400" text-anchor="start">Recipes</text><rect x="24" y="386" width="342" height="62" rx="10" fill="#fff" stroke="#d5ddd7"/><text x="40" y="423" font-size="16" fill="#17231b" font-weight="400" text-anchor="start">Invite friends</text><rect x="24" y="460" width="342" height="62" rx="10" fill="#fff" stroke="#d5ddd7"/><text x="40" y="497" font-size="16" fill="#17231b" font-weight="400" text-anchor="start">Settings</text><text x="24" y="570" font-size="13" fill="#8b978f" font-weight="400" text-anchor="start">Pause, change or stop: see Settings</text></svg>
+
+---
+
+## File: `scripts/example-report/done.svg`
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 640" font-family="Inter,system-ui,sans-serif"><rect width="390" height="640" fill="#fff"/><text x="24" y="60" font-size="24" fill="#17231b" font-weight="650" text-anchor="start">12 March is skipped</text><text x="24" y="104" font-size="16" fill="#17231b" font-weight="400" text-anchor="start">Your next box: Thursday, 19 March.</text><text x="24" y="130" font-size="15" fill="#4b5f52" font-weight="400" text-anchor="start">You can take it back until Tuesday, 8 pm.</text><rect x="24" y="160" width="342" height="52" rx="10" fill="#fff" stroke="#1d6b3a"/><text x="195" y="192" font-size="16" fill="#1d6b3a" font-weight="600" text-anchor="middle">Take it back</text></svg>
+
+---
+
+## File: `scripts/example-report/report.json`
+
+```json
+{
+ "about": "review",
+ "languages": [
+  "en",
+  "fr"
+ ],
+ "title": {
+  "en": "Skipping a box, design review",
+  "fr": "Sauter un panier, revue de design"
+ },
+ "status": {
+  "en": "Invented example",
+  "fr": "Exemple inventé"
+ },
+ "purpose": {
+  "en": "For the product team: what keeps people from skipping a week, and the change to agree on.",
+  "fr": "Pour l’équipe produit : ce qui empêche de sauter une semaine, et le changement à décider."
+ },
+ "author": "Mai Keller",
+ "version": "1.0",
+ "created": "2026-03-02",
+ "changed": "2026-03-04",
+ "labels": {
+  "fr": {
+   "author": "Auteur",
+   "version": "Version",
+   "created": "Créé le",
+   "changed": "Modifié le",
+   "before": "Avant",
+   "after": "Après",
+   "menu": "Sommaire",
+   "appendix": "Annexe",
+   "previous": "Retour",
+   "following": "Suite",
+   "source": "Source",
+   "decide": "À décider",
+   "who": "Qui",
+   "by": "Avant le",
+   "advice": "Notre avis",
+   "larger": "Agrandir",
+   "close": "Fermer",
+   "language": "Langue"
+  }
+ },
+ "sections": [
+  {
+   "id": "summary",
+   "menu": {
+    "en": "Summary",
+    "fr": "En bref"
+   },
+   "title": {
+    "en": "People stop the whole subscription because they do not find how to skip one week",
+    "fr": "Les gens arrêtent tout l’abonnement parce qu’ils ne trouvent pas comment sauter une semaine"
+   },
+   "lead": {
+    "en": "Put the skip beside the date of the next box, and say what it costs before people press. The box itself and its prices stay as they are.",
+    "fr": "Mettre le saut à côté de la date du prochain panier et dire ce qu’il coûte avant d’appuyer. Le panier et ses prix ne changent pas."
+   },
+   "blocks": [
+    {
+     "kind": "picture",
+     "file": "box-after.svg",
+     "caption": {
+      "en": "The new start: date, last moment and the skip in one place",
+      "fr": "Le nouveau départ : date, dernier moment et saut au même endroit"
+     },
+     "points": [
+      {
+       "en": "Stays: the calm list, the green of the brand, one box a week.",
+       "fr": "Reste : la liste calme, le vert de la marque, un panier par semaine."
+      },
+      {
+       "en": "New: the next box comes first, with its one frequent action.",
+       "fr": "Nouveau : le prochain panier d’abord, avec son action la plus fréquente."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "find",
+   "group": {
+    "en": "What we found",
+    "fr": "Ce que nous avons vu"
+   },
+   "menu": {
+    "en": "The skip is hidden",
+    "fr": "Le saut est caché"
+   },
+   "title": {
+    "en": "The way to skip stands in small grey letters under six other things",
+    "fr": "Le chemin pour sauter est écrit en petit et gris sous six autres choses"
+   },
+   "blocks": [
+    {
+     "kind": "compare",
+     "before": {
+      "file": "box-before.svg",
+      "caption": {
+       "en": "The only hint is the last line, and it leads to Settings.",
+       "fr": "Le seul indice est la dernière ligne, et elle mène aux réglages."
+      },
+      "marks": [
+       {
+        "x": 0.04,
+        "y": 0.86,
+        "w": 0.62,
+        "h": 0.05
+       }
+      ]
+     },
+     "after": {
+      "file": "box-after.svg",
+      "caption": {
+       "en": "The date of the next box is seen first, the skip stands beside it.",
+       "fr": "La date du prochain panier se voit d’abord, le saut est à côté."
+      },
+      "marks": [
+       {
+        "x": 0.1,
+        "y": 0.3,
+        "w": 0.38,
+        "h": 0.06
+       }
+      ]
+     },
+     "points": [
+      {
+       "en": "People who were away for a week looked in Payment and Address first.",
+       "fr": "Les personnes absentes une semaine ont d’abord cherché dans Paiement et Adresse."
+      },
+      {
+       "en": "Now the action is on the first page and needs no search.",
+       "fr": "L’action est maintenant sur la première page, sans recherche."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fear",
+   "menu": {
+    "en": "The words frighten",
+    "fr": "Les mots font peur"
+   },
+   "title": {
+    "en": "\"Status will be changed\" makes people think they lose the subscription",
+    "fr": "« Le statut sera modifié » fait croire que l’on perd l’abonnement"
+   },
+   "blocks": [
+    {
+     "kind": "compare",
+     "before": {
+      "file": "skip-before.svg",
+      "caption": {
+       "en": "Two dates to work out, and no word about money.",
+       "fr": "Deux dates à calculer, et pas un mot sur l’argent."
+      }
+     },
+     "after": {
+      "file": "skip-after.svg",
+      "caption": {
+       "en": "What happens, what it costs and when the next box comes.",
+       "fr": "Ce qui se passe, ce que cela coûte et quand vient le prochain panier."
+      }
+     },
+     "points": [
+      {
+       "en": "One question instead of a form with two dates.",
+       "fr": "Une question au lieu d’un formulaire avec deux dates."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "way",
+   "menu": {
+    "en": "The new way",
+    "fr": "Le nouveau chemin"
+   },
+   "title": {
+    "en": "Two presses, and a way back until Tuesday evening",
+    "fr": "Deux touches, et un retour possible jusqu’au mardi soir"
+   },
+   "blocks": [
+    {
+     "kind": "flow",
+     "items": [
+      {
+       "file": "box-after.svg",
+       "title": {
+        "en": "See the next box",
+        "fr": "Voir le prochain panier"
+       },
+       "text": {
+        "en": "The date and the last moment are there without a search.",
+        "fr": "La date et le dernier moment sont là sans chercher."
+       }
+      },
+      {
+       "file": "skip-after.svg",
+       "title": {
+        "en": "Decide",
+        "fr": "Décider"
+       },
+       "text": {
+        "en": "The cost is said before the press.",
+        "fr": "Le coût est dit avant d’appuyer."
+       }
+      },
+      {
+       "file": "done.svg",
+       "title": {
+        "en": "Be sure",
+        "fr": "Être sûr"
+       },
+       "text": {
+        "en": "The new date is confirmed, and it can be taken back.",
+        "fr": "La nouvelle date est confirmée, et on peut revenir en arrière."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "decide",
+   "menu": {
+    "en": "To decide",
+    "fr": "À décider"
+   },
+   "title": {
+    "en": "Two decisions before it is built",
+    "fr": "Deux décisions avant de construire"
+   },
+   "blocks": [
+    {
+     "kind": "decisions",
+     "items": [
+      {
+       "what": {
+        "en": "How late can a box still be skipped?",
+        "fr": "Jusqu’à quand peut-on sauter un panier ?"
+       },
+       "advice": {
+        "en": "Tuesday, 8 pm, as long as the kitchen can still change its order.",
+        "fr": "Mardi 20 h, tant que la cuisine peut changer sa commande."
+       },
+       "who": {
+        "en": "Head of the kitchen",
+        "fr": "Responsable de la cuisine"
+       },
+       "by": "2026-03-13"
+      },
+      {
+       "what": {
+        "en": "May people skip several weeks at once?",
+        "fr": "Peut-on sauter plusieurs semaines d’un coup ?"
+       },
+       "advice": {
+        "en": "Not in the first version; one week covers what people asked for.",
+        "fr": "Pas dans la première version ; une semaine couvre la demande."
+       },
+       "who": {
+        "en": "Product lead",
+        "fr": "Responsable produit"
+       },
+       "by": "2026-03-13"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "list",
+   "appendix": true,
+   "menu": {
+    "en": "All findings",
+    "fr": "Tous les constats"
+   },
+   "title": {
+    "en": "All findings, for those who repair",
+    "fr": "Tous les constats, pour ceux qui corrigent"
+   },
+   "blocks": [
+    {
+     "kind": "table",
+     "head": [
+      "ID",
+      {
+       "en": "Level",
+       "fr": "Niveau"
+      },
+      {
+       "en": "Where",
+       "fr": "Où"
+      },
+      {
+       "en": "What",
+       "fr": "Quoi"
+      },
+      {
+       "en": "Change",
+       "fr": "Changement"
+      }
+     ],
+     "rows": [
+      [
+       "R-01",
+       {
+        "en": "Major",
+        "fr": "Majeur"
+       },
+       {
+        "en": "Your box",
+        "fr": "Votre panier"
+       },
+       {
+        "en": "Skip only as a line of 13 px, grey on white",
+        "fr": "Saut seulement en ligne de 13 px, gris sur blanc"
+       },
+       {
+        "en": "Action beside the next date",
+        "fr": "Action à côté de la prochaine date"
+       }
+      ],
+      [
+       "R-02",
+       {
+        "en": "Major",
+        "fr": "Majeur"
+       },
+       "Pause",
+       {
+        "en": "Technical words, cost not said",
+        "fr": "Mots techniques, coût absent"
+       },
+       {
+        "en": "Say date, cost, next box",
+        "fr": "Dire date, coût, prochain panier"
+       }
+      ],
+      [
+       "R-03",
+       {
+        "en": "Minor",
+        "fr": "Mineur"
+       },
+       "Pause",
+       {
+        "en": "No way back after Confirm",
+        "fr": "Pas de retour après Confirmer"
+       },
+       {
+        "en": "Take it back until Tuesday",
+        "fr": "Annuler jusqu’à mardi"
+       }
+      ]
+     ]
+    },
+    {
+     "kind": "note",
+     "text": {
+      "en": "Not judged: use with a screen reader, and very long names of recipes. Nothing here was measured with people; the example is invented.",
+      "fr": "Non évalué : lecteur d’écran et noms de recettes très longs. Rien n’a été mesuré avec des personnes ; l’exemple est inventé."
+     }
+    }
+   ]
+  }
+ ]
+}
+```
+
+---
+
+## File: `scripts/example-report/skip-after.svg`
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 640" font-family="Inter,system-ui,sans-serif"><rect width="390" height="640" fill="#fff"/><text x="24" y="60" font-size="24" fill="#17231b" font-weight="650" text-anchor="start">Skip a week?</text><text x="24" y="104" font-size="16" fill="#17231b" font-weight="400" text-anchor="start">No box on Thursday, 12 March.</text><text x="24" y="130" font-size="16" fill="#17231b" font-weight="400" text-anchor="start">You pay nothing for that week.</text><text x="24" y="156" font-size="16" fill="#17231b" font-weight="400" text-anchor="start">The next one comes on 19 March.</text><rect x="24" y="190" width="342" height="52" rx="10" fill="#1d6b3a" stroke="#1d6b3a"/><text x="195" y="222" font-size="16" fill="#fff" font-weight="600" text-anchor="middle">Skip this week</text><text x="195" y="276" font-size="16" fill="#1d6b3a" font-weight="600" text-anchor="middle">Keep the box</text></svg>
+
+---
+
+## File: `scripts/example-report/skip-before.svg`
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 640" font-family="Inter,system-ui,sans-serif"><rect width="390" height="640" fill="#fff"/><text x="24" y="60" font-size="24" fill="#17231b" font-weight="650" text-anchor="start">Pause</text><text x="24" y="104" font-size="15" fill="#4b5f52" font-weight="400" text-anchor="start">Subscription status will be changed.</text><rect x="24" y="130" width="342" height="52" rx="10" fill="#fff" stroke="#d5ddd7"/><text x="40" y="162" font-size="16" fill="#17231b" font-weight="400" text-anchor="start">Start date</text><rect x="24" y="196" width="342" height="52" rx="10" fill="#fff" stroke="#d5ddd7"/><text x="40" y="228" font-size="16" fill="#17231b" font-weight="400" text-anchor="start">End date</text><rect x="24" y="272" width="342" height="52" rx="10" fill="#1d6b3a" stroke="#1d6b3a"/><text x="195" y="304" font-size="16" fill="#fff" font-weight="600" text-anchor="middle">Confirm</text></svg>
+
+---
+
 ## File: `scripts/presentation_site.py`
 
 ```python
@@ -1222,6 +1735,309 @@ def main():
         return 1 if found else 0
     except (Wrong, OSError, KeyError, TypeError, AttributeError) as x:
         print("Stopped: %s" % (x if isinstance(x, (Wrong, OSError)) else "the content file does not have the expected form (%s: %s); see references/files.md" % (type(x).__name__, x)), file=sys.stderr)
+        return 2
+
+
+if __name__ == "__main__":
+    sys.exit(main())
+```
+
+---
+
+## File: `scripts/report.css`
+
+/* A report as a website. Colours, font and logo come from the brand file; nothing of a brand stands here. */
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}body{--soft:color-mix(in srgb,var(--ink) 66%,var(--paper));--line:color-mix(in srgb,var(--ink) 13%,var(--paper));--wash:color-mix(in srgb,var(--ink) 4%,var(--paper));--tint:color-mix(in srgb,var(--accent) 8%,var(--paper));margin:0;height:100vh;height:100dvh;overflow:hidden;display:grid;grid-template:72px minmax(0,1fr) 40px / 264px minmax(0,1fr);background:var(--paper);color:var(--ink);font:16px/1.6 var(--font)}
+h1,h2,h3,p,ul,ol,dl,dd,figure,blockquote{margin:0;padding:0}h1{font-size:clamp(30px,3.4vw,44px);line-height:1.12;letter-spacing:-.02em;font-weight:650;text-wrap:balance}h2{font-size:28px;line-height:1.2;letter-spacing:-.012em;font-weight:650;text-wrap:balance}h3{font-size:16px;line-height:1.4;font-weight:650}button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+#bar{grid-column:1/-1;display:flex;align-items:center;gap:20px;padding:0 28px;border-bottom:1px solid var(--line);background:var(--paper)}.home{flex:none;display:flex;align-items:center;color:inherit;text-decoration:none}.logo{height:34px;width:auto;max-width:180px;display:block}.name{font-weight:600;font-size:15px;padding-left:20px;border-left:1px solid var(--line);margin-right:auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.langs{flex:none;display:flex;padding:3px;border-radius:5px;background:var(--wash)}.langs button{border:0;background:none;min-width:42px;min-height:34px;border-radius:3px;font-size:14px;color:var(--soft)}.langs [aria-pressed=true]{background:var(--paper);color:var(--accent);font-weight:600;box-shadow:0 1px 2px rgba(0,0,0,.14)}#menu{display:none;border:1px solid var(--line);background:none;border-radius:4px;min-height:40px;padding:0 14px;font-size:14px}
+#side{overflow:auto;padding:24px 0;border-right:1px solid var(--line);font-size:14px;line-height:1.4}#side a{display:block;padding:9px 20px 9px 28px;color:var(--soft);text-decoration:none;border-left:3px solid transparent}#side a:hover{color:var(--ink);background:var(--wash)}#side [aria-current]{color:var(--ink);font-weight:600;border-left-color:var(--accent);background:var(--tint)}.group{padding:20px 20px 6px 31px;font-size:13px;color:var(--soft)}.group:first-child{padding-top:0}
+main{overflow:auto;position:relative}section{display:none;padding:48px 56px 40px;max-width:1240px}section.now{display:block}section>header{margin-bottom:32px}.lead{margin-top:12px;font-size:18px;line-height:1.55;color:var(--soft);max-width:44em}.status{font-size:14px;color:var(--soft);margin-bottom:14px}section.first{max-width:none;padding-top:0}.open{margin:0 -56px 40px!important;padding:56px;background:linear-gradient(180deg,var(--tint),color-mix(in srgb,var(--accent) 2%,var(--paper)))}.open>*{max-width:22em}.open .lead{max-width:40em}
+section>*+*{margin-top:32px}.text p+p{margin-top:12px}.text,.note{max-width:44em}.points{padding-left:18px;max-width:46em}.points li+li{margin-top:6px}.note{padding:16px 20px;background:var(--wash);border-radius:4px}figcaption,.cap{font-size:15px;line-height:1.5;margin-top:12px}figcaption b{display:block}.before>figcaption .before{color:#a3341f}.after>figcaption .after{color:#1f7044}
+.shot{position:relative;display:block;width:100%;padding:0;border:1px solid var(--line);border-radius:6px;background:var(--wash);overflow:hidden;cursor:zoom-in}.shot>span{position:relative;display:table;margin:0 auto}.shot img{display:block;max-width:100%;width:auto;height:auto;max-height:min(560px,62vh)}.one ul{margin-top:12px}.shot i{position:absolute;border:3px solid var(--accent);border-radius:6px}.shot.none{display:grid;place-items:center;min-height:240px;color:var(--soft);border-style:dashed;cursor:default}.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}.one{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:36px;align-items:center}
+.flow{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px;counter-reset:s}.flow li{counter-increment:s}.flow figcaption b::before{content:counter(s) ". "}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:32px}.cards h3{margin:14px 0 4px}.cards p{color:var(--soft);font-size:15px}
+.bars{display:grid;gap:12px;max-width:820px}.bars>div{display:grid;grid-template-columns:minmax(120px,220px) minmax(0,1fr) auto;align-items:center;gap:16px}.bars i{height:22px;border-radius:0 3px 3px 0;background:color-mix(in srgb,var(--ink) 24%,var(--paper));width:auto}.bars>div{display:flex}.bars span{flex:0 0 220px}.bars .on i{background:var(--accent)}.bars b{font-variant-numeric:tabular-nums}.src{font-size:13px;color:var(--soft);margin-top:12px!important}blockquote p{font-size:22px;line-height:1.45;max-width:34em}blockquote footer{margin-top:8px;color:var(--soft);font-size:15px}
+.decide{display:grid;gap:0;border-top:1px solid var(--line)}.decide>div{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:8px 40px;padding:20px 0;border-bottom:1px solid var(--line)}.decide dl{display:grid;gap:8px;font-size:15px}.decide dl div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px}dt{color:var(--soft)}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.5}th{text-align:left;font-weight:500;font-size:13px;color:var(--soft);padding:0 18px 8px 0}td{padding:12px 18px 12px 0;border-top:1px solid var(--line);vertical-align:top}
+.near{display:flex;justify-content:space-between;gap:12px;padding:8px 56px 48px;max-width:1240px}.near button{min-height:44px;padding:0 20px;border-radius:4px;border:1px solid var(--line);background:none;font-size:15px}.near button:last-child{background:var(--accent);border-color:var(--accent);color:var(--paper);font-weight:600;margin-left:auto}.near button[hidden]{display:none}
+#foot{grid-column:1/-1;display:flex;align-items:center;gap:28px;padding:0 28px;border-top:1px solid var(--line);background:var(--paper);font-size:13px;color:var(--soft);white-space:nowrap;overflow-x:auto;scrollbar-width:none}#foot span{flex:none}#foot b{font-weight:500;color:var(--ink)}.last{margin-left:auto}
+#big{border:0;padding:0;width:100vw;height:100vh;max-width:none;max-height:none;background:rgba(12,16,22,.92)}#big>div{width:100%;height:100%;display:grid;place-items:center;padding:56px 24px 24px}#big img{max-width:100%;max-height:calc(100vh - 80px);display:block}#big button{position:absolute;right:20px;top:12px;min-height:40px;padding:0 16px;border-radius:4px;border:1px solid #fff;background:none;color:#fff;z-index:1}
+@media(max-width:1000px){body{grid-template-columns:minmax(0,1fr)}#menu{display:block}#side{display:none;position:fixed;z-index:9;left:0;top:72px;bottom:40px;width:min(320px,88vw);background:var(--paper);box-shadow:16px 0 40px rgba(0,0,0,.18)}#side.on{display:block}section{padding:36px 32px 28px}.open{margin:0 -32px 32px!important;padding:40px 32px}.near{padding:8px 32px 40px}}
+@media(max-width:640px){#bar{padding:0 14px;gap:10px}.name{display:none}#menu{margin-left:auto}section{padding:28px 18px 24px}.open{margin:0 -18px 28px!important;padding:32px 18px}.two,.one,.decide>div{grid-template-columns:minmax(0,1fr)}.near{padding:8px 18px 32px}#foot{padding:0 14px;gap:18px}.bars span{flex-basis:110px}h2{font-size:24px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}@media print{@page{size:A4 landscape;margin:12mm}body{display:block;height:auto;overflow:visible}#side,.near,#menu,.langs,#big{display:none!important}main{overflow:visible}section{display:block;break-before:page;padding:0}section.first{break-before:auto}.open{margin:0!important}figure,.decide>div,tr{break-inside:avoid}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+
+---
+
+## File: `scripts/report.js`
+
+// One section at a time with its own address, two languages, pictures that open large.
+{
+  const D = JSON.parse(document.getElementById('data').textContent), all = s => [...document.querySelectorAll(s)], side = document.getElementById('side'), main = document.querySelector('main'), big = document.getElementById('big'), menu = document.getElementById('menu'), parts = all('section');
+  let lang = 0; const store = {get() { try { return localStorage.getItem('report-lang'); } catch { return null; } }, set(v) { try { localStorage.setItem('report-lang', v); } catch { /* private window */ } }};
+  const at = () => Math.max(0, parts.findIndex(p => p.id === location.hash.slice(1))), shut = () => { side.classList.remove('on'); menu.setAttribute('aria-expanded', 'false'); };
+  function show() { const i = at(); parts.forEach((p, k) => p.classList.toggle('now', k === i)); all('#side a').forEach(a => { if (a.hash.slice(1) === parts[i].id) { a.setAttribute('aria-current', 'page'); a.scrollIntoView({block: 'nearest'}); } else a.removeAttribute('aria-current'); }); all('[data-near]').forEach(b => { b.hidden = !parts[i + +b.dataset.near]; }); main.scrollTo({top: 0, behavior: 'instant'}); shut(); }
+  function speak(n) { lang = n; store.set(D.langs[n]); document.documentElement.lang = D.langs[n]; document.title = D.title[n]; const w = D.words[D.langs[n]]; all('[data-t]').forEach(x => { x.textContent = w[+x.dataset.t]; }); all('[data-lang]').forEach(b => b.setAttribute('aria-pressed', +b.dataset.lang === n)); }
+  addEventListener('hashchange', show);
+  document.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) { if (!side.contains(e.target)) shut(); return; } if (b.dataset.lang) speak(+b.dataset.lang); else if (b.dataset.near) location.hash = parts[at() + +b.dataset.near].id; else if (b === menu) menu.setAttribute('aria-expanded', side.classList.toggle('on')); else if (b.matches('.shot')) { big.querySelector('div').replaceChildren(b.querySelector('img').cloneNode()); big.showModal(); } else if (big.contains(b)) big.close(); });
+  big.addEventListener('click', e => { if (e.target.tagName !== 'IMG') big.close(); });
+  addEventListener('keydown', e => { if (e.target.closest('input,textarea') || big.open || e.ctrlKey || e.metaKey || e.altKey) return; const s = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (s && parts[at() + s]) location.hash = parts[at() + s].id; });
+  const wish = D.langs.indexOf(store.get()); if (wish > 0) speak(wish); show();
+}
+
+---
+
+## File: `scripts/report_site.py`
+
+```python
+#!/usr/bin/env python3
+"""Build a report as a website: logo, fixed top bar, menu on the left, language switch at the top right, fixed footer with author, version and dates. For a design review, a benchmark, findings, a strategy on paper. Standard library only, no network.
+
+  python report_site.py example folder                                an invented design review: report.json, brand.json, logo, pictures
+  python report_site.py check folder/report.json                      gaps and faults (codes RPT-01 to RPT-09)
+  python report_site.py build folder/report.json --one-file page.html one file to send
+  python report_site.py build folder/report.json --out out-folder     index.html with its pictures beside it
+
+Texts, languages and the brand file work as in presentation_site.py. The form of the file stands in references/report.md.
+Exit code: 0 good, 1 findings (built all the same), 2 wrong call or unreadable file.
+"""
+import argparse, base64, html, json, pathlib, re, shutil, sys
+
+sys.dont_write_bytecode = True
+HERE = pathlib.Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import presentation_site as p  # noqa: E402
+
+UI = {"author": "Author", "version": "Version", "created": "Created", "changed": "Changed", "before": "Before", "after": "After", "menu": "Contents", "appendix": "Appendix", "previous": "Back", "following": "Next", "source": "Source", "decide": "To decide", "who": "Who", "by": "By when", "advice": "Our advice", "larger": "Show larger", "close": "Close", "language": "Language"}
+KINDS = ("text", "picture", "compare", "flow", "cards", "bars", "quote", "table", "decisions", "note")
+SEEN = ("picture", "compare", "flow", "bars")
+LOOK_UP = re.compile(r"[(\[](?:[^()\[\]]*\W)?(?:nos?\.?|nr\.?|#|findings?|issues?|errors?|defects?|lỗi|mục|befunde?|fehler)\s*#?\d+(?:\s*(?:,|–|-|and|và|und)\s*\d+)*[^()\[\]]*[)\]]", re.I)
+many, e = p.many, lambda x: html.escape(str(x), quote=True)
+
+
+def initials(name):
+    w = re.sub(r"\(.*?\)", "", name).split() or ["?"]
+    return (w[0][0] + (w[-1][0] if len(w) > 1 else "")).upper()
+
+
+def mark(name):
+    """No logo given: a mark from the initials of the author. It stands for the paper and is never shown as the logo of a company."""
+    i = initials(name)
+    return '<svg class="logo" viewBox="0 0 36 36" role="img" aria-label="%s"><path d="M0 0h36v26L26 36H0z" fill="var(--accent)"/><text x="18" y="23.5" text-anchor="middle" font-size="15" font-weight="700" fill="var(--paper)">%s</text></svg>' % (e(i), e(i))
+
+
+class Report(p.Site):
+    def __init__(self, path, brand=None):
+        super().__init__(path, brand)
+        self.parts = many(self.d.get("sections"))
+        if not self.parts:
+            raise p.Wrong('the report needs "sections"')
+        for i, s in enumerate(self.parts, 1):
+            if not isinstance(s, dict) or not re.fullmatch(r"[a-z0-9][a-z0-9-]*", str(s.get("id", ""))) or not s.get("title"):
+                raise p.Wrong('section %d needs "title" and an "id" of small letters, digits and hyphens' % i)
+            for b in many(s.get("blocks")):
+                if not isinstance(b, dict) or b.get("kind") not in KINDS:
+                    raise p.Wrong('section "%s": kind must be one of %s' % (s["id"], ", ".join(KINDS)))
+
+    def ui(self, key):
+        mine = self.d.get("labels", {})
+        return {x: mine.get(x, {}).get(key) or UI[key] for x in self.langs}
+
+
+def shots(b):
+    k = b["kind"]
+    return [b] if k == "picture" else [b["before"], b["after"]] if k == "compare" else many(b.get("items")) if k in ("flow", "cards") else []
+
+
+def findings(r):
+    out, d = [], r.d
+    say = lambda c, l, w, t: out.append({"code": c, "level": l, "where": str(w), "finding": t})
+    if not d.get("purpose"):
+        say("RPT-01", "M", "report", '"purpose" is missing: who reads this, and what do they know or decide afterwards')
+    for k in ("author", "version", "created"):
+        if not d.get(k):
+            say("RPT-02", "M", "footer", '"%s" is missing' % k)
+    if not r.b.get("logo"):
+        say("RPT-02", "m", "brand", "no logo: a mark from the initials of the author stands in its place")
+    ids = [s["id"] for s in r.parts]
+    for x in sorted({i for i in ids if ids.count(i) > 1}):
+        say("RPT-03", "C", x, "this id is there twice")
+    main = [s for s in r.parts if not s.get("appendix")]
+    kinds = lambda s: [b["kind"] for b in many(s.get("blocks"))]
+    if main and not set(kinds(main[0])) & set(SEEN):
+        say("RPT-04", "M", main[0]["id"], "the first section shows no picture")
+    bare = [s["id"] for s in main if not set(kinds(s)) & set(SEEN)]
+    if len(bare) * 2 > len(main):
+        say("RPT-04", "M", "report", "%d of %d sections show nothing to look at: %s" % (len(bare), len(main), ", ".join(bare)))
+    tables = [s["id"] for s in main if "table" in kinds(s)]
+    if len(tables) > 1 and len(tables) * 5 > len(main):
+        say("RPT-05", "M", ", ".join(tables), "tables in %d of %d sections; full lists belong in the appendix" % (len(tables), len(main)))
+    if d.get("about") == "review" and not any("compare" in kinds(s) for s in main):
+        say("RPT-06", "M", "report", "a review without a screen before and after")
+    for s in r.parts:
+        if len(r.text(s["title"])[0].split()) > 16:
+            say("RPT-07", "m", s["id"], "a title of more than 16 words")
+        for b in many(s.get("blocks")):
+            for x in shots(b):
+                if b["kind"] != "cards" and not x.get("file"):
+                    say("RPT-06", "M", s["id"], "a picture is missing: %s" % r.text(x.get("caption") or x.get("title"))[0])
+                if x.get("file") and not (r.dir / x["file"]).is_file():
+                    say("RPT-06", "C", s["id"], "%s is not there" % x["file"])
+                if x.get("file") and not (x.get("alt") or x.get("caption") or x.get("title")):
+                    say("RPT-06", "M", s["id"], "%s has no words that say what it shows" % x["file"])
+            if b["kind"] in ("bars", "quote") and not b.get("source"):
+                say("RPT-08", "M", s["id"], "numbers or a quote without a source")
+            if b["kind"] != "table" and not s.get("appendix"):
+                hit = LOOK_UP.search(json.dumps(b, ensure_ascii=False))
+                if hit:
+                    say("RPT-09", "M", s["id"], "'%s' has to be looked up; say and show the thing itself" % hit.group(0))
+    page(r, lambda f: "")
+    for lang, where in r.missing:
+        say("RPT-07", "M", where or "text", "no text in '%s'" % lang)
+    for x in r.langs:
+        gap = [k for k in UI if x != "en" and not d.get("labels", {}).get(x, {}).get(k)]
+        if gap:
+            say("RPT-07", "m", "labels", "%s: still in English: %s" % (x, ", ".join(gap)))
+    for a, b in (("accent", "paper"), ("ink", "paper")):
+        c = p.contrast(r.colours[a], r.colours[b])
+        if c < 4.5:
+            say("RPT-02", "M", "brand", "%s on %s: contrast %.1f to 1, below 4.5" % (a, b, c))
+    return sorted(out, key=lambda x: "CMm".index(x["level"]))
+
+
+def page(r, src):
+    d, t, u = r.d, r.t, r.u
+    r.words = {x: [] for x in r.langs}
+    logo = '<img class="logo" src="%s" alt="%s">' % (e(src(r.brand_dir / r.b["logo"])), e(r.b.get("name", ""))) if r.b.get("logo") else mark(r.text(d.get("author") or d["title"])[0])
+
+    def shot(x, w, cls=""):
+        words = r.text(x.get("alt") or x.get("caption") or x.get("title"))[0]
+        marks = "".join('<i style="left:%.2f%%;top:%.2f%%;width:%.2f%%;height:%.2f%%"></i>' % tuple(100 * float(m[k]) for k in "xywh") for m in many(x.get("marks")))
+        inner = '<button class="shot" title="%s"><span><img src="%s" alt="%s">%s</span></button>' % (UI["larger"], e(src(r.dir / x["file"])), e(words), marks) if x.get("file") else '<div class="shot none">%s</div>' % e(words)
+        return '<figure class="%s">%s%s</figure>' % (cls, inner, w)
+
+    def source(b, w):
+        return '<p class="src">%s: %s</p>' % (u("source"), t(b["source"], where=w)) if b.get("source") else ""
+
+    def block(b, w):
+        k = b["kind"]
+        points = lambda: '<ul class="points">%s</ul>' % "".join(t(x, "li", where=w) for x in many(b.get("points"))) if b.get("points") else ""
+        if k == "text":
+            return '<div class="text">%s%s</div>' % ("".join(t(x, "p", where=w) for x in many(b.get("text"))), points())
+        if k == "note":
+            return '<aside class="note">%s</aside>' % t(b["text"], "p", where=w)
+        if k == "picture":
+            return '<div class="one">%s<div>%s%s</div></div>' % (shot(b, ""), t(b.get("caption", ""), "p", "cap", w), points()) if b.get("points") else shot(b, t(b.get("caption", ""), "figcaption", where=w), "full")
+        if k == "compare":
+            return '<div class="two">%s</div>%s' % ("".join(shot(b[x], '<figcaption>%s %s</figcaption>' % (u(x, "b", x), t(b[x].get("caption", ""), where=w)), x) for x in ("before", "after")), points())
+        if k == "flow":
+            return '<ol class="flow">%s</ol>' % "".join("<li>%s</li>" % shot(x, "<figcaption>%s %s</figcaption>" % (t(x.get("title", ""), "b", where=w), t(x.get("text", ""), where=w))) for x in many(b["items"]))
+        if k == "cards":
+            return '<div class="cards">%s</div>' % "".join("<div>%s%s%s</div>" % (shot(x, "") if x.get("file") else "", t(x["title"], "h3", where=w), t(x.get("text", ""), "p", where=w)) for x in many(b["items"]))
+        if k == "bars":
+            top = max([x["value"] for x in b["items"]] + [0]) or 1
+            return '<div class="bars">%s</div>%s' % ("".join('<div%s>%s<i style="width:%.1f%%"></i><b>%s</b></div>' % (' class="on"' if x.get("mark") else "", t(x["label"], where=w), 62 * x["value"] / top, e("{:g}".format(x["value"])) + e(b.get("unit", ""))) for x in b["items"]), source(b, w))
+        if k == "quote":
+            return '<blockquote>%s<footer>%s</footer></blockquote>%s' % (t(b["text"], "p", where=w), t(b.get("who", ""), where=w), source(b, w))
+        if k == "decisions":
+            return '<div class="decide">%s</div>' % "".join('<div>%s<dl>%s</dl></div>' % (t(x["what"], "h3", where=w), "".join("<div>%s%s</div>" % (u(a, "dt"), t(x[a], "dd", where=w)) for a in ("advice", "who", "by") if x.get(a))) for x in many(b["items"]))
+        return '<div class="scroll"><table><thead><tr>%s</tr></thead><tbody>%s</tbody></table></div>%s' % ("".join(t(x, "th", where=w) for x in b["head"]), "".join("<tr>%s</tr>" % "".join(t(x, "td", where=w) for x in row) for row in b["rows"]), source(b, w))
+
+    menu, body, late = [], [], False
+    for i, s in enumerate(r.parts):
+        if s.get("appendix") and not late:
+            late = True
+            menu.append(u("appendix", "p", "group"))
+        elif s.get("group"):
+            menu.append(t(s["group"], "p", "group", s["id"]))
+        menu.append('<a href="#%s">%s</a>' % (s["id"], t(s.get("menu") or s["title"], where=s["id"])))
+        lead = t(s["lead"], "p", "lead", s["id"]) if s.get("lead") else ""
+        if i:
+            head = "<header>%s%s</header>" % (t(s["title"], "h2", where=s["id"]), lead)
+        else:
+            head = '<header class="open">%s%s%s</header>' % (t(d["status"], "p", "status", "status") if d.get("status") else "", t(s["title"], "h1", where=s["id"]), lead or t(d.get("purpose", ""), "p", "lead", "purpose"))
+        body.append('<section id="%s"%s>%s%s</section>' % (s["id"], "" if i else ' class="first"', head, "".join(block(b, s["id"]) for b in many(s.get("blocks")))))
+    langs = '<div class="langs" role="group" aria-label="%s">%s</div>' % (UI["language"], "".join('<button data-lang="%d" lang="%s" aria-pressed="%s">%s</button>' % (i, x, "false" if i else "true", x.upper()) for i, x in enumerate(r.langs))) if len(r.langs) > 1 else ""
+    facts = "".join("<span>%s <b>%s</b></span>" % (u(k), t(d[k], where=k)) for k in ("author", "version", "created", "changed") if d.get(k))
+    face = "".join('@font-face{font-family:"%s";src:url("%s") format("woff2");font-weight:%s}' % (e(f.get("family", r.b.get("font", "Brand"))), src(r.brand_dir / f["file"]), e(f.get("weight", "100 900"))) for f in many(r.b.get("font_files")))
+    look = face + ":root{" + "".join("--%s:%s;" % (k.replace("_", "-"), v) for k, v in r.colours.items()) + '--font:%sInter,system-ui,"Segoe UI",Arial,sans-serif}' % ('"%s",' % re.sub(r'["<>;{}]', "", r.b["font"]) if r.b.get("font") else "")
+    near = '<div class="near"><button data-near="-1">%s</button><button data-near="1">%s</button></div>' % (u("previous"), u("following"))
+    name, more, notice, close = t(d["title"], "b", "name", "title"), u("menu"), t(r.b.get("copyright", "")) + " " + t(r.b.get("notice", "")), u("close")
+    data = json.dumps({"langs": r.langs, "words": r.words, "title": r.text(d["title"]), "close": r.text(r.ui("close"))}, ensure_ascii=False).replace("<", "\\u003c")
+    # the list of words is complete only now: nothing that calls t() may stand below
+    return ('<!doctype html><html lang="%s"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>%s</title><style>%s\n%s</style></head><body>'
+            '<header id="bar"><a class="home" href="#%s">%s</a>%s<button id="menu" aria-expanded="false">%s</button>%s</header><nav id="side" aria-label="%s">%s</nav><main>%s%s</main>'
+            '<footer id="foot">%s<span class="last">%s</span></footer><dialog id="big"><button>%s</button><div></div></dialog><script type="application/json" id="data">%s</script><script>%s</script></body></html>') % (
+        r.langs[0], e(r.text(d["title"])[0]), look, (HERE / "report.css").read_text(encoding="utf-8"), r.parts[0]["id"], logo, name, more, langs, UI["menu"], "".join(menu), "".join(body), near, facts,
+        notice, close, data, (HERE / "report.js").read_text(encoding="utf-8"))
+
+
+def content(f):
+    """The file. A drawing that names no size of its own gets one from its viewBox; without it a browser shows it with no width."""
+    raw = f.read_bytes()
+    if f.suffix.lower() == ".svg":
+        s = raw.decode("utf-8", errors="replace")
+        head, box = re.search(r"<svg\b[^>]*>", s), re.search(r'viewBox="[\d.+-]+[ ,]+[\d.+-]+[ ,]+([\d.]+)[ ,]+([\d.]+)"', s)
+        if head and box and not re.search(r"\swidth=", head.group(0)):
+            raw = (s[:head.start()] + head.group(0).replace("<svg", '<svg width="%s" height="%s"' % box.groups(), 1) + s[head.end():]).encode("utf-8")
+    return raw
+
+
+def build(r, out, one):
+    if one:
+        one = pathlib.Path(one)
+        one.parent.mkdir(parents=True, exist_ok=True)
+
+        def inside(f):
+            f = pathlib.Path(f)
+            return "data:%s;base64,%s" % (p.TYPES.get(f.suffix.lower(), "application/octet-stream"), base64.b64encode(content(f)).decode()) if f.is_file() else ""
+        one.write_text(page(r, inside), encoding="utf-8")
+        return one
+    out, taken = pathlib.Path(out), {}
+    (out / "media").mkdir(parents=True, exist_ok=True)
+
+    def put(f):
+        f = pathlib.Path(f).resolve()
+        if f.is_file() and f not in taken:
+            name = f.name
+            while name in taken.values():
+                name = "x-" + name
+            (out / "media" / name).write_bytes(content(f))
+            taken[f] = name
+        return "media/" + taken[f] if f in taken else ""
+    (out / "index.html").write_text(page(r, put), encoding="utf-8")
+    return out / "index.html"
+
+
+def main():
+    for x in (sys.stdout, sys.stderr):
+        x.reconfigure(encoding="utf-8")
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("job", choices=("example", "check", "build"))
+    ap.add_argument("path")
+    for x in ("--brand", "--out", "--one-file"):
+        ap.add_argument(x)
+    a = ap.parse_args()
+    try:
+        if a.job == "example":
+            if pathlib.Path(a.path).exists():
+                raise p.Wrong("%s is there already; nothing is replaced" % a.path)
+            shutil.copytree(HERE / "example-report", a.path)
+            for f in ("brand.json", "logo.svg", "logo-on-band.svg"):
+                shutil.copyfile(HERE / "example" / f, pathlib.Path(a.path) / f)
+            print("Wrote %s" % a.path)
+            return 0
+        r = Report(a.path, a.brand)
+        found = findings(r)
+        for x in found:
+            print("%s  %s  %s: %s" % (x["level"], x["code"], x["where"], x["finding"]))
+        print("%d sections, languages %s: %s" % (len(r.parts), ", ".join(r.langs), "%d findings" % len(found) if found else "no finding"))
+        if a.job == "build":
+            if not a.out and not a.one_file:
+                raise p.Wrong("say where to: --out FOLDER or --one-file FILE")
+            made = build(r, a.out, a.one_file)
+            print("Wrote %s (%.1f MB)" % (made, made.stat().st_size / 1e6))
+        return 1 if found else 0
+    except (p.Wrong, OSError, KeyError, TypeError, AttributeError, ValueError) as x:
+        print("Stopped: %s" % (x if isinstance(x, (p.Wrong, OSError)) else "the file does not have the expected form (%s: %s); see references/report.md" % (type(x).__name__, x)), file=sys.stderr)
         return 2
 
 

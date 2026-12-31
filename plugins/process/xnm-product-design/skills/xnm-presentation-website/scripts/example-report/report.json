@@ -1,0 +1,373 @@
+{
+ "about": "review",
+ "languages": [
+  "en",
+  "fr"
+ ],
+ "title": {
+  "en": "Skipping a box, design review",
+  "fr": "Sauter un panier, revue de design"
+ },
+ "status": {
+  "en": "Invented example",
+  "fr": "Exemple inventé"
+ },
+ "purpose": {
+  "en": "For the product team: what keeps people from skipping a week, and the change to agree on.",
+  "fr": "Pour l’équipe produit : ce qui empêche de sauter une semaine, et le changement à décider."
+ },
+ "author": "Mai Keller",
+ "version": "1.0",
+ "created": "2026-03-02",
+ "changed": "2026-03-04",
+ "labels": {
+  "fr": {
+   "author": "Auteur",
+   "version": "Version",
+   "created": "Créé le",
+   "changed": "Modifié le",
+   "before": "Avant",
+   "after": "Après",
+   "menu": "Sommaire",
+   "appendix": "Annexe",
+   "previous": "Retour",
+   "following": "Suite",
+   "source": "Source",
+   "decide": "À décider",
+   "who": "Qui",
+   "by": "Avant le",
+   "advice": "Notre avis",
+   "larger": "Agrandir",
+   "close": "Fermer",
+   "language": "Langue"
+  }
+ },
+ "sections": [
+  {
+   "id": "summary",
+   "menu": {
+    "en": "Summary",
+    "fr": "En bref"
+   },
+   "title": {
+    "en": "People stop the whole subscription because they do not find how to skip one week",
+    "fr": "Les gens arrêtent tout l’abonnement parce qu’ils ne trouvent pas comment sauter une semaine"
+   },
+   "lead": {
+    "en": "Put the skip beside the date of the next box, and say what it costs before people press. The box itself and its prices stay as they are.",
+    "fr": "Mettre le saut à côté de la date du prochain panier et dire ce qu’il coûte avant d’appuyer. Le panier et ses prix ne changent pas."
+   },
+   "blocks": [
+    {
+     "kind": "picture",
+     "file": "box-after.svg",
+     "caption": {
+      "en": "The new start: date, last moment and the skip in one place",
+      "fr": "Le nouveau départ : date, dernier moment et saut au même endroit"
+     },
+     "points": [
+      {
+       "en": "Stays: the calm list, the green of the brand, one box a week.",
+       "fr": "Reste : la liste calme, le vert de la marque, un panier par semaine."
+      },
+      {
+       "en": "New: the next box comes first, with its one frequent action.",
+       "fr": "Nouveau : le prochain panier d’abord, avec son action la plus fréquente."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "find",
+   "group": {
+    "en": "What we found",
+    "fr": "Ce que nous avons vu"
+   },
+   "menu": {
+    "en": "The skip is hidden",
+    "fr": "Le saut est caché"
+   },
+   "title": {
+    "en": "The way to skip stands in small grey letters under six other things",
+    "fr": "Le chemin pour sauter est écrit en petit et gris sous six autres choses"
+   },
+   "blocks": [
+    {
+     "kind": "compare",
+     "before": {
+      "file": "box-before.svg",
+      "caption": {
+       "en": "The only hint is the last line, and it leads to Settings.",
+       "fr": "Le seul indice est la dernière ligne, et elle mène aux réglages."
+      },
+      "marks": [
+       {
+        "x": 0.04,
+        "y": 0.86,
+        "w": 0.62,
+        "h": 0.05
+       }
+      ]
+     },
+     "after": {
+      "file": "box-after.svg",
+      "caption": {
+       "en": "The date of the next box is seen first, the skip stands beside it.",
+       "fr": "La date du prochain panier se voit d’abord, le saut est à côté."
+      },
+      "marks": [
+       {
+        "x": 0.1,
+        "y": 0.3,
+        "w": 0.38,
+        "h": 0.06
+       }
+      ]
+     },
+     "points": [
+      {
+       "en": "People who were away for a week looked in Payment and Address first.",
+       "fr": "Les personnes absentes une semaine ont d’abord cherché dans Paiement et Adresse."
+      },
+      {
+       "en": "Now the action is on the first page and needs no search.",
+       "fr": "L’action est maintenant sur la première page, sans recherche."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fear",
+   "menu": {
+    "en": "The words frighten",
+    "fr": "Les mots font peur"
+   },
+   "title": {
+    "en": "\"Status will be changed\" makes people think they lose the subscription",
+    "fr": "« Le statut sera modifié » fait croire que l’on perd l’abonnement"
+   },
+   "blocks": [
+    {
+     "kind": "compare",
+     "before": {
+      "file": "skip-before.svg",
+      "caption": {
+       "en": "Two dates to work out, and no word about money.",
+       "fr": "Deux dates à calculer, et pas un mot sur l’argent."
+      }
+     },
+     "after": {
+      "file": "skip-after.svg",
+      "caption": {
+       "en": "What happens, what it costs and when the next box comes.",
+       "fr": "Ce qui se passe, ce que cela coûte et quand vient le prochain panier."
+      }
+     },
+     "points": [
+      {
+       "en": "One question instead of a form with two dates.",
+       "fr": "Une question au lieu d’un formulaire avec deux dates."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "way",
+   "menu": {
+    "en": "The new way",
+    "fr": "Le nouveau chemin"
+   },
+   "title": {
+    "en": "Two presses, and a way back until Tuesday evening",
+    "fr": "Deux touches, et un retour possible jusqu’au mardi soir"
+   },
+   "blocks": [
+    {
+     "kind": "flow",
+     "items": [
+      {
+       "file": "box-after.svg",
+       "title": {
+        "en": "See the next box",
+        "fr": "Voir le prochain panier"
+       },
+       "text": {
+        "en": "The date and the last moment are there without a search.",
+        "fr": "La date et le dernier moment sont là sans chercher."
+       }
+      },
+      {
+       "file": "skip-after.svg",
+       "title": {
+        "en": "Decide",
+        "fr": "Décider"
+       },
+       "text": {
+        "en": "The cost is said before the press.",
+        "fr": "Le coût est dit avant d’appuyer."
+       }
+      },
+      {
+       "file": "done.svg",
+       "title": {
+        "en": "Be sure",
+        "fr": "Être sûr"
+       },
+       "text": {
+        "en": "The new date is confirmed, and it can be taken back.",
+        "fr": "La nouvelle date est confirmée, et on peut revenir en arrière."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "decide",
+   "menu": {
+    "en": "To decide",
+    "fr": "À décider"
+   },
+   "title": {
+    "en": "Two decisions before it is built",
+    "fr": "Deux décisions avant de construire"
+   },
+   "blocks": [
+    {
+     "kind": "decisions",
+     "items": [
+      {
+       "what": {
+        "en": "How late can a box still be skipped?",
+        "fr": "Jusqu’à quand peut-on sauter un panier ?"
+       },
+       "advice": {
+        "en": "Tuesday, 8 pm, as long as the kitchen can still change its order.",
+        "fr": "Mardi 20 h, tant que la cuisine peut changer sa commande."
+       },
+       "who": {
+        "en": "Head of the kitchen",
+        "fr": "Responsable de la cuisine"
+       },
+       "by": "2026-03-13"
+      },
+      {
+       "what": {
+        "en": "May people skip several weeks at once?",
+        "fr": "Peut-on sauter plusieurs semaines d’un coup ?"
+       },
+       "advice": {
+        "en": "Not in the first version; one week covers what people asked for.",
+        "fr": "Pas dans la première version ; une semaine couvre la demande."
+       },
+       "who": {
+        "en": "Product lead",
+        "fr": "Responsable produit"
+       },
+       "by": "2026-03-13"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "list",
+   "appendix": true,
+   "menu": {
+    "en": "All findings",
+    "fr": "Tous les constats"
+   },
+   "title": {
+    "en": "All findings, for those who repair",
+    "fr": "Tous les constats, pour ceux qui corrigent"
+   },
+   "blocks": [
+    {
+     "kind": "table",
+     "head": [
+      "ID",
+      {
+       "en": "Level",
+       "fr": "Niveau"
+      },
+      {
+       "en": "Where",
+       "fr": "Où"
+      },
+      {
+       "en": "What",
+       "fr": "Quoi"
+      },
+      {
+       "en": "Change",
+       "fr": "Changement"
+      }
+     ],
+     "rows": [
+      [
+       "R-01",
+       {
+        "en": "Major",
+        "fr": "Majeur"
+       },
+       {
+        "en": "Your box",
+        "fr": "Votre panier"
+       },
+       {
+        "en": "Skip only as a line of 13 px, grey on white",
+        "fr": "Saut seulement en ligne de 13 px, gris sur blanc"
+       },
+       {
+        "en": "Action beside the next date",
+        "fr": "Action à côté de la prochaine date"
+       }
+      ],
+      [
+       "R-02",
+       {
+        "en": "Major",
+        "fr": "Majeur"
+       },
+       "Pause",
+       {
+        "en": "Technical words, cost not said",
+        "fr": "Mots techniques, coût absent"
+       },
+       {
+        "en": "Say date, cost, next box",
+        "fr": "Dire date, coût, prochain panier"
+       }
+      ],
+      [
+       "R-03",
+       {
+        "en": "Minor",
+        "fr": "Mineur"
+       },
+       "Pause",
+       {
+        "en": "No way back after Confirm",
+        "fr": "Pas de retour après Confirmer"
+       },
+       {
+        "en": "Take it back until Tuesday",
+        "fr": "Annuler jusqu’à mardi"
+       }
+      ]
+     ]
+    },
+    {
+     "kind": "note",
+     "text": {
+      "en": "Not judged: use with a screen reader, and very long names of recipes. Nothing here was measured with people; the example is invented.",
+      "fr": "Non évalué : lecteur d’écran et noms de recettes très longs. Rien n’a été mesuré avec des personnes ; l’exemple est inventé."
+     }
+    }
+   ]
+  }
+ ]
+}

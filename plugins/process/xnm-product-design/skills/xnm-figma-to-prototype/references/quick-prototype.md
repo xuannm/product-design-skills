@@ -37,6 +37,8 @@ Take the smallest one that answers the question. Nothing said: interactive, main
 - **"Nicer, but keep the flow":** steps, texts and rules stay; say what of the look changed and why.
 
 ## Work that looks made on purpose
+Rules for every page, purpose, type of 14 to 16, room and windows: `html-page.md` in the references of `xnm-presentation-website`. A demonstration for others, or anything that will be tried with people: take the shell, `prototype-shell.md`.
+
 Asked for a direction to choose or for real alternatives in look: `xnm-art-direction`. Asked for an independent critique with corrections: WF-11 of `xnm-design-workflows`. Otherwise build at once; this page is enough.
 
 Start from the task and the design system of the project. Without one, decide a few things and keep to them: one family of type with clear steps, one spacing step, one accent colour, one kind of corner.

@@ -31,6 +31,17 @@ Use without asking what the project has said about its technology and design sys
 ## In real use
 After saving, deleting or sending, a person sees where it stands as far as that is confirmed: on its way, done, refused, not known. Accepted or sent is never shown as done; what is confirmed is said plainly, with no waiting state nobody needs. The earlier place is as it was, and there is a way on. What others must not learn is protected by the design itself (who sees or hears it, what stays on the device, who gets it), not by a note. Unasked, think through what this task can really meet: nothing there, loading, failed, too much, not allowed, broken off, no answer after a change. The three to seven that matter go into the result as a variant, a state or a short note, not as a screen each; a first idea gets two or three in a line. Name what a service would have to offer for it; invent nothing it does not. The whole list: `xnm-abnormal-case-finder`; how a state looks and reads: `xnm-states-and-feedback-design`.
 
+## Must be loaded, and shown
+Naming a skill is not loading it, and a script of one's own does not replace it. Load each at its moment, **before** the action, and hand over this table filled in. A line that did not run says "not run" with the reason; without the table the work is not called done.
+
+| Load | When | Ran? | What came out |
+|---|---|---|---|
+| `html-page.md` in the references of `xnm-presentation-website` | before the first line of HTML | | the purpose in one sentence |
+| `xnm-visual-hierarchy-design` | before a screen that no design shows, or that is arranged anew | | what is seen first |
+| `xnm-browser-check` | before the first test in a browser | | scenarios passed of all, sizes |
+| `critique.md` of `xnm-visual-design-review` | before it goes out, on pictures of a wide, a middle and a small window | | what was corrected |
+| `xnm-prototype-test-readiness` | for a study, before the hand-over | | go, go with workarounds, no-go |
+
 ## Inputs
 - What it is built from: the Figma file or frames (a link with a Figma connection, or exported images), requirements, a brief, a technical description, or an existing prototype or project.
 - The prototype plan and the test tasks: which question the prototype answers and what each task's success looks like. Without them, ask for the tasks first; see `xnm-prototype-plan` and `xnm-usability-test-plan`.
@@ -52,9 +63,10 @@ After saving, deleting or sending, a person sees where it stands as far as that 
    | The main path of each task | Fully, with real content |
    | Likely wrong turns | Enough that the participant can go wrong and recover |
    | Everything else visible | Present, and answering with a neutral "Not part of this test" message, never a dead tap |
-5. **Build one self-contained file,** starting from `references/prototype-shell.md`: HTML, styles and script in one file, images embedded, no network requests, no framework needed. Design variables become CSS custom properties with the same names. Screens are sections shown one at a time; state is held in memory.
+5. **Build one self-contained file,** from a copy of `references/prototype-shell.html`, by `references/prototype-shell.md`: HTML, styles and script in one file, images embedded, no network requests, no framework needed. Design variables become CSS custom properties with the same names. Screens are sections shown one at a time; state is held in memory.
 6. **Make it behave like the real thing where the question depends on it:** real text entry with the right keyboard, validation with the designed messages, scrolling and fixed bars, the designed loading delay where waiting is part of the experience, and the platform's back behaviour.
-7. **Add the test instruments,** hidden from the participant:
+7. **Fill in the study, not only the screens.** The shell opens with the plan: topic, why, what is decided and by whom, questions, method and its reason, who takes part, measures with their aim, words before and after, limits. Take it from `xnm-usability-test-plan` or from the user; what is not known stays empty and is named, never invented. Each situation is a switch that shows all its values, the present one, and what will be seen.
+   **The instruments are in the shell;** keep them, and keep them off the participant's screen:
    | Instrument | Behaviour |
    |---|---|
    | Reset | A gesture or key the moderator knows returns to the start and clears all state |
@@ -62,7 +74,7 @@ After saving, deleting or sending, a person sees where it stands as far as that 
    | Log | Every screen change, tap, input and error with a timestamp, kept on the device and exportable as a file |
    | Version | Build name and date shown on a hidden info screen |
    The log records what was done, not who did it: no names, no typed personal data.
-8. **Check against the design** frame by frame at the test device's size: layout, text, colour, states. List every deliberate difference. Where a picture of the page can be taken, look at it once as a critic, large and small window (`critique.md` in the references of `xnm-visual-design-review`): correct what is serious, look again, at most two rounds, and keep the better version, not the later one.
+8. **Check against the design** frame by frame at the test device's size: layout, text, colour, states. List every deliberate difference. Where a picture of the page can be taken, look at it once as a critic, large and small window (`critique.md` in the references of `xnm-visual-design-review`): correct what is serious, look again, at most two rounds, and keep the better version, not the later one. A screen that no design shows is composed with `xnm-visual-hierarchy-design` first.
 9. **Walk every task** from start to success and through each wrong turn, on the target device. Where a browser can be driven, write the walks as scenarios and let `xnm-browser-check` run them at the sizes of the test. Then run `xnm-prototype-test-readiness`.
 10. **Hand over** the file, the screen map, the list of what is faked and how, and the known limits to tell participants.
 
@@ -79,6 +91,10 @@ After saving, deleting or sending, a person sees where it stands as far as that 
 | FTP-08 | Faked behaviour is listed, so that nobody mistakes the prototype's behaviour for a decision |
 | FTP-09 | Differences from the design are deliberate and listed |
 | FTP-10 | The prototype is labelled as a prototype inside its info screen and is not reused as production code |
+| FTP-11 | The study can be read from the page itself: why, what is decided, questions, method, people, measures, limits; gaps are shown as gaps |
+| FTP-12 | With room, tasks, prototype and controls stand side by side and stay open; nothing covers the prototype |
+| FTP-13 | The researcher sees which task, screen and situation hold now, and what a press will do |
+| FTP-14 | One theme through the flow, chosen from the scene (a breakfast order is no night screen); the other theme only as marked pairs |
 
 ## Weak and strong
 | | Weak | Strong |
@@ -95,6 +111,8 @@ After saving, deleting or sending, a person sees where it stands as far as that 
 ```
 # Prototype – <concept> – build <name> – <date>
 ## Question and tasks it supports
+## Skills loaded: table above, filled in
+## Study: why · decision · questions · method · people · measures · limits, or what is not decided
 ## Screen map: screen or state · design frame (node ID) · how it is reached · assumption?
 ## Scope: built fully · wrong turns · out of scope
 ## What is faked, and how
@@ -107,141 +125,321 @@ After saving, deleting or sending, a person sees where it stands as far as that 
 
 ---
 
-## File: `references/prototype-shell.md`
+## File: `references/prototype-shell.html`
 
-# Prototype shell
-
-A starting point for a test prototype in one file. Copy it, replace the screens, keep the instruments. It uses nothing from the network.
-
-How it works:
-- Each screen is a `<section data-screen="name">`. `go('name')` shows it and records the change.
-- Any element with `data-go="name"` navigates on tap. Any element with `data-out` shows the neutral out-of-scope message.
-- `state` holds everything the participant enters. `reset()` clears it and returns to the first screen.
-- Moderator controls: triple-tap the top left corner (or press `Shift+I`) to open the info screen, which has `Reset` and `Export log`; with a keyboard, `Shift+R` resets and `Shift+L` exports the log as a JSON file. Export the log before resetting: a reset starts a new log.
-- The log records screen changes, taps on named elements, field changes (the field's name and length, never the text) and validation errors.
-
-```html
 <!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Prototype</title>
+<title>Refund an order</title>
 <style>
-  :root { --color-surface:#fff; --color-text:#111827; --color-action:#2563eb; --space-4:16px; --radius:10px; }
-  * { box-sizing:border-box; }
-  html, body { margin:0; height:100%; font:16px/1.5 system-ui, sans-serif; color:var(--color-text); background:var(--color-surface);
-               -webkit-tap-highlight-color:transparent; overscroll-behavior:none; }
-  section[data-screen] { display:none; min-height:100%; padding:calc(var(--space-4) + env(safe-area-inset-top)) var(--space-4) var(--space-4); }
-  section[data-screen].on { display:block; }
-  button { font:inherit; min-height:48px; padding:0 20px; border:0; border-radius:var(--radius); background:var(--color-action); color:#fff; }
-  input { font:inherit; width:100%; min-height:48px; padding:0 12px; border:1px solid #6b7280; border-radius:var(--radius); }
-  .error { color:#b91c1c; }
-  #toast { position:fixed; left:16px; right:16px; bottom:calc(16px + env(safe-area-inset-bottom)); padding:12px 16px; border-radius:var(--radius);
-           background:#111827; color:#fff; display:none; }
-  #corner { position:fixed; top:0; left:0; width:56px; height:56px; z-index:9; }
+/* ---- 1. the product: replace with the variables of the design ---- */
+:root { --surface:#ffffff; --text:#16202b; --soft:#55636f; --action:#1d5fd1; --line:#d9dfe5; --bad:#b3261e; --radius:12px; }
+:is(#stage, .product) { background:var(--surface); color:var(--text); font:16px/1.5 Inter, system-ui, sans-serif; }
+:is(#stage, .product) section { padding:calc(24px + env(safe-area-inset-top)) 20px 24px; }
+:is(#stage, .product) h1 { font-size:24px; line-height:1.25; font-weight:650; margin:0 0 16px; }
+:is(#stage, .product) button { font:600 16px Inter, system-ui, sans-serif; min-height:48px; padding:0 20px; border:0; border-radius:var(--radius); background:var(--action); color:#fff; cursor:pointer; }
+:is(#stage, .product) button.quiet { background:none; color:var(--action); padding:0; }
+:is(#stage, .product) .order { display:flex; justify-content:space-between; align-items:center; gap:12px; width:100%; margin:0 0 10px; padding:14px 16px; border:1px solid var(--line); background:var(--surface); color:var(--text); text-align:left; font-weight:400; }
+:is(#stage, .product) .order b { font-weight:600; }
+:is(#stage, .product) input { font:inherit; width:100%; min-height:48px; padding:0 14px; border:1px solid #6b7280; border-radius:var(--radius); }
+:is(#stage, .product) .error { color:var(--bad); min-height:24px; margin:6px 0 14px; }
+
+/* ---- 2. the research workspace: leave as it is; --lab-accent may take the colour of the team ---- */
+:root { --lab-accent:#2f5bd7; --ink:#19222c; --mute:#5c6976; --rule:#e1e6eb; --bg:#f3f5f7; --wash:#f7f9fa; }
+* { box-sizing:border-box; min-width:0; }
+html, body { margin:0; height:100%; overflow:hidden; overscroll-behavior:none; -webkit-tap-highlight-color:transparent; }
+body { background:var(--bg); color:var(--ink); font:14px/1.5 Inter, system-ui, "Segoe UI", sans-serif; }
+[hidden] { display:none !important; }
+#app { display:grid; height:100%; grid-template:64px minmax(0,1fr) 40px / minmax(0,1fr); }
+#bar { grid-column:1 / -1; display:flex; align-items:center; gap:8px; padding:0 24px; background:#fff; border-bottom:1px solid var(--rule); }
+#bar .logo { display:flex; align-items:center; gap:12px; margin-right:28px; font-size:15px; font-weight:650; white-space:nowrap; } .logo svg, .logo img { height:34px; width:auto; display:block; }
+#foot { grid-column:1 / -1; grid-row:3; display:flex; align-items:center; gap:8px 28px; padding:0 24px; background:#fff; border-top:1px solid var(--rule); font-size:13px; color:var(--mute); white-space:nowrap; overflow-x:auto; scrollbar-width:none; } #foot span, .logo svg, #bar nav button { flex:none; } #foot b { font-weight:500; color:var(--ink); } #foot :last-child { margin-left:auto; } #bar nav { display:flex; height:100%; margin-right:auto; overflow-x:auto; scrollbar-width:none; }
+#bar nav button { border:0; border-radius:0; background:none; min-height:63px; padding:0 14px; color:var(--mute); font-weight:500; } #bar nav [aria-selected=true] { color:var(--ink); font-weight:600; box-shadow:inset 0 -2px 0 var(--lab-accent); }
+.lab button { font:500 14px/1.2 Inter, system-ui, "Segoe UI", sans-serif; min-height:36px; padding:0 12px; border:1px solid #cdd5dc; border-radius:5px; background:#fff; color:var(--ink); cursor:pointer; }
+.lab button:hover { background:var(--wash); } .lab button.main { background:var(--lab-accent); border-color:var(--lab-accent); color:#fff; font-weight:600; } .lab button.text { border-color:transparent; background:none; color:var(--mute); padding:0 6px; }
+.lab button:disabled { opacity:.45; cursor:default; } .lab :focus-visible { outline:2px solid var(--lab-accent); outline-offset:2px; }
+.seg { flex:none; display:flex; padding:3px; border-radius:6px; background:#e9edf1; } .lab .seg button { flex:1; min-height:32px; border:0; background:none; border-radius:4px; color:var(--mute); padding:0 10px; white-space:nowrap; } .lab .seg [aria-pressed=true] { background:#fff; color:var(--ink); font-weight:600; box-shadow:0 1px 2px rgba(25,34,44,.18); }
+#dock { overflow:auto; background:#fff; } .pane { padding:20px; } .pane h2 { font-size:15px; font-weight:650; margin:0 0 10px; } .pane > * + section { margin-top:22px; } .pane h3 { font-size:14px; font-weight:600; margin:0 0 8px; } .lab p { margin:0; } .mute { color:var(--mute); font-size:13px; }
+.head { display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:14px; } .head h2 { margin:0; }
+.task { border-top:1px solid var(--rule); } .task:last-of-type { border-bottom:1px solid var(--rule); } .lab .task > button { display:flex; align-items:center; gap:10px; width:100%; min-height:46px; padding:8px 0; border:0; background:none; text-align:left; } .task > button b { font-weight:600; } .mark { margin-left:auto; font-size:13px; color:var(--mute); }
+.task .in { padding:0 0 18px; } .say { font-size:16px; line-height:1.5; margin:2px 0 10px !important; padding-left:12px; border-left:2px solid var(--lab-accent); } .task .in button.main { width:100%; margin-top:14px; min-height:40px; }
+.live { display:flex; align-items:baseline; gap:10px; } .live b { font-size:32px; line-height:1.1; font-weight:600; font-variant-numeric:tabular-nums; } .counts { display:flex; gap:18px; margin-top:6px; } .counts b { font-weight:600; font-variant-numeric:tabular-nums; }
+.lab textarea { width:100%; min-height:72px; padding:9px 11px; font:inherit; border:1px solid #cdd5dc; border-radius:8px; resize:vertical; } .row { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+#bench { position:relative; overflow:hidden; display:flex; align-items:center; justify-content:center; } #frame { position:relative; overflow:hidden; background:#fff; border-radius:18px; box-shadow:0 0 0 1px rgba(25,34,44,.1), 0 24px 60px -24px rgba(25,34,44,.35); } #stage, .product { overflow:auto; transform-origin:0 0; } #stage section[data-screen] { display:none; min-height:100%; } #stage section.on, .product section.on { display:block; }
+#toast { position:absolute; left:50%; bottom:24px; transform:translateX(-50%); padding:10px 16px; border-radius:10px; background:#19222c; color:#fff; font:500 14px Inter, system-ui, sans-serif; white-space:nowrap; display:none; z-index:5; }
+#corner { position:fixed; left:0; top:0; width:64px; height:64px; z-index:6; } #handle { position:fixed; z-index:7; right:0; top:50%; transform:translateY(-50%); writing-mode:vertical-rl; border-radius:10px 0 0 10px !important; min-height:120px !important; background:#19222c !important; color:#fff !important; border:0 !important; }
+#demo { position:absolute; left:50%; bottom:14px; transform:translateX(-50%); z-index:8; display:flex; align-items:center; gap:10px; width:min(720px,calc(100% - 24px)); padding:8px 10px; border-radius:12px; background:#fff; box-shadow:0 0 0 1px var(--rule), 0 12px 32px -12px rgba(25,34,44,.4); } #demo p { flex:1; } .pointed { outline:3px solid #e08a00 !important; outline-offset:3px; }
+.story { list-style:none; margin:0; padding:0; } .story button { display:block; width:100%; text-align:left; border:0; padding:9px 10px; line-height:1.45; } .story [aria-current] { background:#eef2fd; font-weight:600; }
+#page { grid-column:1 / -1; overflow:auto; background:#fff; } #page > div { max-width:1120px; margin:0 auto; padding:44px 32px 72px; } #page > div:empty { display:none; } #page .hero { max-width:none; padding:0; margin:0; background:linear-gradient(180deg,#eef2f7,#f7f9fb); } .hero > div { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,420px); gap:48px; align-items:center; max-width:1120px; margin:0 auto; padding:0 32px; min-height:340px; } .hero .words { padding:44px 0; } .hero h1 { font-size:34px !important; line-height:1.15 !important; } .shotbox { align-self:end; height:320px; overflow:hidden; display:flex; justify-content:center; } .shotbox > div { flex:none; border-radius:18px 18px 0 0; background:#fff; box-shadow:0 0 0 1px rgba(25,34,44,.1), 0 20px 50px -20px rgba(25,34,44,.4); overflow:hidden; pointer-events:none; margin-top:28px; } #page h1 { font-size:26px; line-height:1.25; font-weight:650; letter-spacing:-.01em; margin:0 0 8px; text-wrap:balance; } #page h2 { font-size:16px; font-weight:650; margin:36px 0 10px; } #page .lead { font-size:16px; color:var(--mute); max-width:64ch; }
+.plan { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr)); gap:32px 56px; margin-top:32px; } .plan h2 { margin:0 0 6px !important; } .plan ul, .plan ol { margin:0; padding-left:18px; } .plan li + li { margin-top:4px; } .plan .full { grid-column:1 / -1; } .ask { padding:20px 24px; border-radius:12px; background:#eef2fd; } .ask p { font-size:17px; line-height:1.45; max-width:62ch; } .gap { color:#9a5b00; }
+.lab table { width:100%; border-collapse:collapse; } .lab th { text-align:left; font-weight:500; font-size:13px; color:var(--mute); padding:0 16px 8px 0; white-space:nowrap; } .lab th::first-letter { text-transform:uppercase; } .lab td { padding:10px 16px 10px 0; border-top:1px solid var(--rule); vertical-align:top; font-variant-numeric:tabular-nums; } .wide { overflow-x:auto; }
+.sum { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:24px 40px; margin:28px 0 8px; } .sum b.big { display:block; font-size:34px; line-height:1.15; font-weight:600; } .dots { display:flex; gap:5px; margin:10px 0 6px; } .dots i { width:14px; height:14px; border-radius:50%; border:2px solid var(--lab-accent); } .dots .done { background:var(--lab-accent); } .dots .helped { background:linear-gradient(90deg,var(--lab-accent) 50%,transparent 50%); } .dots .failed { border-color:#9aa5b0; }
+.checks { list-style:none; padding:0; margin:20px 0; } .checks li { padding:9px 0 9px 28px; border-top:1px solid var(--rule); position:relative; } .checks li::before { content:"✓"; position:absolute; left:4px; color:#1f7a54; font-weight:700; } .checks .no::before { content:"✕"; color:#b3261e; }
+/* how the parts stand: wide = tasks, screen, controls; mid = screen and one column; small = one at a time */
+[data-view=work][data-size=wide] #app { grid-template-columns:304px minmax(0,1fr) 320px; } [data-size=wide] #dock { display:contents; } [data-size=wide] .pane { overflow:auto; background:#fff; grid-row:2; } [data-size=wide] #left { grid-column:1; border-right:1px solid var(--rule); } [data-size=wide] #right { grid-column:3; border-left:1px solid var(--rule); } [data-size=wide] #bench { grid-column:2; grid-row:2; }
+[data-view=work][data-size=mid] #app { grid-template-columns:minmax(0,1fr) 332px; } [data-size=mid] #dock { grid-column:2; grid-row:2; border-left:1px solid var(--rule); } [data-size=mid] #bench { grid-column:1; grid-row:2; } [data-size=mid] #right, [data-size=small] #right { border-bottom:1px solid var(--rule); } [data-size=mid] #dock, [data-size=small] #dock { display:flex; flex-direction:column; } [data-run] #right { order:-1; }
+[data-view=work][data-size=small] #bench { display:none; } [data-view=page] #bench, [data-view=page] #dock { display:none !important; } [data-view=person] #bar, [data-view=person] #foot, [data-view=person] #dock { display:none !important; } [data-view=person] #app { grid-template:minmax(0,1fr) / minmax(0,1fr); } [data-view=person] #bench { grid-area:1 / 1; }
+[data-view=story][data-size=wide] #app, [data-view=story][data-size=mid] #app { grid-template-columns:320px minmax(0,1fr); } [data-view=story] #dock { display:block !important; grid-column:1; grid-row:2; border-right:1px solid var(--rule); } [data-view=story] #bench { grid-column:2; grid-row:2; padding-bottom:76px; } [data-view=story] #right { display:none; }  [data-view=story][data-size=small] #dock { display:none !important; } [data-view=story][data-size=small] #bench { grid-column:1; }
+.remote #app { grid-template-columns:minmax(0,1fr) minmax(0,1fr) !important; } .remote #dock { display:contents !important; } .remote .pane { overflow:auto; background:#fff; grid-row:2; order:0 !important; border-bottom:0 !important; } .remote #right { border-left:1px solid var(--rule); } .remote #bench { display:none !important; } .remote #left { grid-column:1; } .remote #right { grid-column:2; }
+@media (pointer:coarse) { .lab button { min-height:44px; } .lab .seg button { min-height:40px; } }
+@media (max-width:720px) { #bar { padding:0 10px; } #bar .logo span { display:none; } #bar .logo { margin-right:4px; } #foot { gap:16px; padding:0 12px; } #page > div { padding:24px 16px 60px; } .hero > div { grid-template-columns:minmax(0,1fr); padding:0 16px; gap:0; } .hero .words { padding:28px 0; } .shotbox { display:none; } }
+@media print { html, body { overflow:visible; height:auto; } #bar, .noprint { display:none !important; } #app { display:block; } }
 </style>
 </head>
-<body>
-<div id="corner" aria-hidden="true"></div>
+<body data-view="page" data-size="wide">
+<div id="app">
+<header id="bar" class="lab"></header>
+<div id="dock"><aside id="left" class="pane lab"></aside><aside id="right" class="pane lab"></aside></div>
+<div id="bench"><div id="frame"><div id="stage">
 
-<section data-screen="start">
-  <h1>Refund an order</h1>
-  <button data-go="reason" data-name="start-refund">Start a refund</button>
-  <p><a href="#" data-out data-name="help">Help</a></p>
+<!-- ---- 3. the screens: replace. data-from names the frame of the design ---- -->
+<section data-screen="orders" data-from="Orders (invented)">
+  <h1 data-t="orders">Your orders</h1>
+  <button class="order" data-go="order" data-name="order-kettle"><span><b data-t="kettle">Kettle, steel</b><br><span data-t="came">Arrived 4 March</span></span><span>48.00</span></button>
+  <button class="order" data-go="other" data-name="order-lamp"><span><b data-t="lamp">Desk lamp</b><br><span data-t="way">On its way</span></span><span>35.50</span></button>
+  <p><button class="quiet" data-out data-name="help" data-t="help">Help</button></p>
 </section>
-
-<section data-screen="reason">
-  <h1>Why are you returning it?</h1>
-  <label for="reason">Reason</label>
-  <input id="reason" name="reason" autocomplete="off">
+<section data-screen="order" data-from="Order (invented)">
+  <button class="quiet" data-go="orders" data-name="back" data-t="back">Back</button>
+  <h1 data-t="kettle">Kettle, steel</h1><p data-t="paid">48.00, paid by card</p>
+  <button data-go="reason" data-name="start-refund" data-t="send">Send it back</button>
+</section>
+<section data-screen="other" data-from="assumption">
+  <button class="quiet" data-go="orders" data-name="back" data-t="back">Back</button>
+  <h1 data-t="lamp">Desk lamp</h1><p data-t="wait">It can be sent back once it has arrived.</p>
+</section>
+<section data-screen="reason" data-from="Reason (invented)">
+  <button class="quiet" data-go="order" data-name="back" data-t="back">Back</button>
+  <h1 data-t="why">Why are you sending it back?</h1>
+  <label for="reason" data-t="reason">Reason</label><input id="reason" name="reason" autocomplete="off">
   <p class="error" id="reason-error" role="alert"></p>
-  <button id="send" data-name="send-refund">Send request</button>
-  <p><a href="#" data-go="start" data-name="back">Back</a></p>
+  <button id="send" data-name="send-refund" data-t="request">Send request</button>
 </section>
-
-<section data-screen="done">
-  <h1>Request sent</h1>
-  <p>We will answer within 2 working days.</p>
+<section data-screen="done" data-from="Done (invented)">
+  <h1 data-t="sent">Request sent</h1><p data-t="answer">We answer within 2 working days.</p>
+  <button data-go="orders" data-name="to-orders" data-t="toorders">To your orders</button>
 </section>
-
-<section data-screen="info">
-  <h1>Prototype</h1>
-  <p id="build"></p>
-  <button id="export" data-name="export-log">Export log</button>
-  <button id="reset" data-name="reset">Reset</button>
-  <p><a href="#" data-go="start" data-name="close-info">Close</a></p>
+<section data-screen="offline" data-from="assumption">
+  <h1 data-t="off">No connection</h1><p data-t="offtext">Nothing was sent. Your reason is kept.</p>
+  <button data-go="reason" data-name="retry" data-t="again">Try again</button>
 </section>
-
-<div id="toast" role="status"></div>
+</div><div id="toast" role="status"></div></div><div id="demo" class="lab" hidden></div></div>
+<main id="page" class="lab"></main>
+<footer id="foot"></footer>
+</div>
+<div id="corner" aria-hidden="true"></div>
+<div class="lab"><button id="handle" hidden></button></div>
 
 <script>
-  var BUILD = 'refund-test-a · 2026-01-15';
-  var FIRST = 'start';
-  var state = {}, log = [], t0 = Date.now(), current = null;
+{
+/* ---- 4. what this study is about: replace. A text is a string, or one for each language: {en: '...', fr: '...'} ---- */
+const STUDY = {
+  name: 'Refund an order', build: 'refund-a, 2026-01-15', first: 'orders',
+  author: 'Mai Keller (invented)', version: '1.0', created: '2026-01-15', changed: '',   // stand in the footer of every page
+  logo: '',                               // a data: address of the team's logo; empty: a mark from the initials of the author
+  frame: [390, 780],                      // size of the device in CSS pixels; null: fills the room there is
+  languages: ['en', 'fr'],                // language of the team and English; one entry: no switch
+  // why there is a study at all. What nobody has decided stays empty: the page and the check say so
+  plan: {
+    topic: 'Sending one article back in the shop app',
+    why: 'One refund in three ends in a call. Before the page is built we want to know whether people find the way alone.',
+    decision: 'Build this flow as it is, change the start, or go back to one form for all orders.', decider: 'Product lead, after the sessions',
+    questions: ['Do people find where a refund begins, without help?', 'Do they notice when nothing was sent?'],
+    expect: ['Most people open the order first. If they go to Help, the start is in the wrong place.'],
+    method: 'Moderated usability test, one person at a time, thinking aloud', methodWhy: 'We need to see where people look and why. A survey or numbers would only show that they stop.',
+    people: 'People who bought online in the last 6 months, half of them over 55', count: 6, setup: 'Quiet room, phone, 20 minutes each, screen recorded after a yes',
+    measures: [['Done without help', 'T1: 5 of 6 or more'], ['Notices that nothing was sent', 'T2: all 6'], ['Ease, 1 to 7, asked after each task', 'median 5 or more']],
+    welcome: 'Thank you for coming. We test the page, not you. Please say aloud what you think. You can stop at any time.',
+    before: ['Yes to taking part and to the recording', 'Phone on the table, notifications off', 'Nothing on the screen from the person before'],
+    close: ['What was the hardest moment?', 'What did you expect that was not there?'],
+    limits: ['Six people show problems, not how frequent they are.', 'Prices and orders are invented, so nobody loses money here.']
+  },
+  // the words are read aloud. success: the screen, or a function
+  tasks: [
+    { id: 'T1', name: 'Send the kettle back', start: 'orders', success: 'done', limit: 180, say: 'The kettle you bought does not work. Please do what you would do now.', watch: 'Do they open the order, or look for Help first?' },
+    { id: 'T2', name: 'Finish without a connection', start: 'reason', before: () => { state.net = 'off'; }, success: 'done', limit: 120, say: 'You are on this page. Please send your request.', watch: 'Do they notice that nothing was sent?' }
+  ],
+  // what can be changed around the person: each shows which value holds now, and says what will be seen
+  situations: [
+    { name: 'Connection', values: ['On', 'Off'], get: () => state.net === 'off' ? 'Off' : 'On', set: v => { state.net = v.toLowerCase(); }, see: () => state.net === 'off' ? 'The next request is not sent, and the page says so. It comes back by itself after that.' : 'Requests go out. Choose Off, then let the person send.' }
+  ],
+  // a demonstration that works every time: go to a screen, say something, point at a control by its name
+  demo: [
+    { go: 'orders', say: 'Two orders. The broken kettle is the first.', point: 'order-kettle' },
+    { go: 'order', say: 'One main action: send it back.', point: 'start-refund' },
+    { go: 'reason', say: 'One question, nothing else.', point: 'send-refund' },
+    { go: 'offline', say: 'Without a connection people see that nothing was sent.', point: 'retry' },
+    { go: 'done', say: 'Sent, and when an answer comes.' }
+  ],
+  faked: ['Orders, prices and answers are invented.', 'Nothing is sent anywhere.', 'Help is out of scope and says so.']
+};
+const WORDS = { fr: { orders: 'Vos commandes', kettle: 'Bouilloire en acier', came: 'Arrivée le 4 mars', lamp: 'Lampe de bureau', way: 'En route', help: 'Aide', back: 'Retour', paid: '48,00, payé par carte', send: 'Renvoyer', wait: 'Vous pourrez la renvoyer après son arrivée.', why: 'Pourquoi la renvoyez-vous ?', reason: 'Raison', request: 'Envoyer la demande', sent: 'Demande envoyée', answer: 'Réponse sous 2 jours ouvrés.', toorders: 'Vers vos commandes', off: 'Pas de connexion', offtext: 'Rien n’a été envoyé. Votre raison est gardée.', again: 'Réessayer', missing: 'Dites-nous pourquoi', out: 'Ne fait pas partie de ce test' } };
+let state = { net: 'on' };
 
-  function record(type, detail) { log.push({ t: Date.now() - t0, screen: current, type: type, detail: detail || '' }); }
-  function go(name) {
-    var all = document.querySelectorAll('section[data-screen]');
-    for (var i = 0; i < all.length; i++) all[i].classList.toggle('on', all[i].getAttribute('data-screen') === name);
-    current = name; window.scrollTo(0, 0); record('screen', name);
-  }
-  function toast(text) {
-    var el = document.getElementById('toast'); el.textContent = text; el.style.display = 'block';
-    clearTimeout(toast.timer); toast.timer = setTimeout(function () { el.style.display = 'none'; }, 2500);
-  }
-  function reset() {
-    state = {}; record('reset');
-    var fields = document.querySelectorAll('input, textarea, select');
-    for (var i = 0; i < fields.length; i++) fields[i].value = '';
-    var errs = document.querySelectorAll('.error'); for (var j = 0; j < errs.length; j++) errs[j].textContent = '';
-    log = []; t0 = Date.now(); go(FIRST);
-  }
-  function exportLog() {
-    var blob = new Blob([JSON.stringify({ build: BUILD, exported: new Date().toISOString(), events: log }, null, 2)], { type: 'application/json' });
-    var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'prototype-log-' + Date.now() + '.json';
-    document.body.appendChild(a); a.click(); a.remove();
-  }
+/* ---- 5. how the screens behave: replace ---- */
+const productScript = () => {
+  $('send').addEventListener('click', () => {
+    if (!$('reason').value.trim()) { $('reason-error').textContent = tr('missing', 'Tell us why'); rec('error', 'reason empty'); return; }
+    $('reason-error').textContent = '';
+    if (state.net === 'off') { state.net = 'on'; go('offline'); } else go('done');
+  });
+};
+const productReset = () => { $('reason').value = ''; $('reason-error').textContent = ''; };
 
-  document.addEventListener('click', function (e) {
-    var el = e.target.closest('[data-go], [data-out], [data-name]'); if (!el) return;
-    if (el.hasAttribute('data-name')) record('tap', el.getAttribute('data-name'));
-    if (el.hasAttribute('data-out')) { e.preventDefault(); toast('Not part of this test'); }
-    if (el.hasAttribute('data-go')) { e.preventDefault(); go(el.getAttribute('data-go')); }
-  });
-  document.addEventListener('change', function (e) {
-    if (e.target.name) { state[e.target.name] = e.target.value; record('input', e.target.name + ' · ' + e.target.value.length + ' characters'); }
-  });
-  document.addEventListener('keydown', function (e) {
-    if (!e.shiftKey || /INPUT|TEXTAREA/.test(e.target.tagName)) return;
-    if (e.key === 'R') reset(); if (e.key === 'L') exportLog(); if (e.key === 'I') go('info');
-  });
-  var taps = [];
-  document.getElementById('corner').addEventListener('click', function () {
-    var now = Date.now(); taps = taps.filter(function (t) { return now - t < 800; }); taps.push(now);
-    if (taps.length >= 3) { taps = []; go('info'); }
-  });
-  document.getElementById('export').addEventListener('click', exportLog);
-  document.getElementById('reset').addEventListener('click', reset);
+/* ---- 6. the instruments: leave as they are. Another language: add its words to UI ---- */
+const UI = {
+  en: { plan: 'Plan', session: 'Session', results: 'Results', demo: 'Demo', check: 'Check', about: 'About', tasks: 'Tasks', next: 'Next person', start: 'Start task', restart: 'Start again', read: 'Read aloud', watch: 'Watch', person: 'Person', give: 'Show only the screen', second: 'Second window', controls: 'Controls', handle: 'Show the button "Controls" on the screen', situations: 'Situation', now: 'Screen now', running: 'running', reached: 'reached', idle: 'Choose a task and press Start.', taps: 'taps', outside: 'out of scope or empty', errors: 'errors', result: 'Result', done: 'Alone', helped: 'With help', failed: 'Not done', ease: 'How easy was it?', hard: 'very hard', easy: 'very easy', note: 'Note', notehint: 'What you saw. No names.', save: 'Save note', limit: 'time is up', open: 'open', none: 'No results yet', nonetext: 'They stay on this device and hold no names and no typed text.', task: 'Task', time: 'Time', median: 'median', easeshort: 'Ease', way: 'Way', csv: 'Table (CSV)', json: 'Everything (JSON)', copy: 'Copy table', clear: 'Delete all', sure: 'Press again to delete', copied: 'Copied.', of: 'of', alone: 'alone', target: 'Aim', play: 'Start the demo', story: 'The story', back: 'Back', on: 'Next', end: 'End', ready: 'Ready for a session', fix: 'Put right before a session', device: 'This device', map: 'Screens and where they come from', faked: 'What is simulated', build: 'Build', noproduct: 'A prototype for a study, not product code.', topic: 'Topic', why: 'Why this study', decision: 'What will be decided', decider: 'By', questions: 'Research questions', expect: 'What we expect', method: 'Method', people: 'Who takes part', setup: 'Setting', measures: 'What we measure', welcome: 'Before the first task', close: 'After the last task', limits: 'What this cannot show', missing: 'Not decided yet', author: 'Author', version: 'Version', created: 'Created', changed: 'Changed', begin: 'Go to the session', tasklist: 'Tasks and when they are done', persons: 'people' },
+  fr: { plan: 'Plan', session: 'Séance', results: 'Résultats', demo: 'Démo', check: 'Contrôle', about: 'À propos', tasks: 'Tâches', next: 'Personne suivante', start: 'Commencer', restart: 'Recommencer', read: 'À lire', watch: 'Observer', person: 'Personne', give: 'Écran seul', second: 'Autre fenêtre', controls: 'Commandes', handle: 'Montrer le bouton « Commandes » sur l’écran', situations: 'Situation', now: 'Écran actuel', running: 'en cours', reached: 'atteint', idle: 'Choisissez une tâche, puis Commencer.', taps: 'touches', outside: 'hors sujet ou vides', errors: 'erreurs', result: 'Résultat', done: 'Seul', helped: 'Avec aide', failed: 'Pas réussi', ease: 'Était-ce facile ?', hard: 'très difficile', easy: 'très facile', note: 'Note', notehint: 'Ce que vous avez vu. Pas de noms.', save: 'Garder la note', limit: 'temps écoulé', open: 'ouvert', none: 'Pas encore de résultats', nonetext: 'Ils restent sur cet appareil, sans noms ni textes saisis.', task: 'Tâche', time: 'Temps', median: 'médiane', easeshort: 'Facilité', way: 'Chemin', csv: 'Tableau (CSV)', json: 'Tout (JSON)', copy: 'Copier le tableau', clear: 'Tout effacer', sure: 'Appuyer encore pour effacer', copied: 'Copié.', of: 'sur', alone: 'seuls', target: 'But', play: 'Lancer la démo', story: 'L’histoire', back: 'Retour', on: 'Suite', end: 'Fin', ready: 'Prêt pour une séance', fix: 'À corriger avant une séance', device: 'Cet appareil', map: 'Écrans et leur origine', faked: 'Ce qui est simulé', build: 'Version', noproduct: 'Un prototype pour une étude, pas du code de produit.', topic: 'Sujet', why: 'Pourquoi cette étude', decision: 'Ce qui sera décidé', decider: 'Par', questions: 'Questions de recherche', expect: 'Ce que nous attendons', method: 'Méthode', people: 'Participants', setup: 'Cadre', measures: 'Ce que nous mesurons', welcome: 'Avant la première tâche', close: 'Après la dernière tâche', limits: 'Ce que l’étude ne montre pas', missing: 'Pas encore décidé', author: 'Auteur', version: 'Version', created: 'Créé le', changed: 'Modifié le', begin: 'Vers la séance', tasklist: 'Tâches et fin de chaque tâche', persons: 'personnes' }
+};
+const $ = id => document.getElementById(id), all = (s, r) => [...(r || document).querySelectorAll(s)], stage = $('stage'), body = document.body;
+const esc = s => String(s).replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
+const KEY = 'proto-' + STUDY.build, REMOTE = location.hash === '#console' && window.opener;
+const keep = v => { try { if (v === undefined) return JSON.parse(localStorage.getItem(KEY)) || []; localStorage.setItem(KEY, JSON.stringify(v)); } catch (e) { return []; } };
+let runs = keep() || [], run = null, screen = '', tab = 'plan', lang = 0, only = false, handle = true, pick = 0, step = -1, other = null, sit = '';
+let person = runs.reduce((m, r) => Math.max(m, r.person), 0) || 1;
+const code = () => STUDY.languages[lang], u = k => (UI[code()] || UI.en)[k] || UI.en[k], S = x => x && typeof x === 'object' && !Array.isArray(x) ? x[code()] || x.en || '' : x || '', tr = (k, d) => (WORDS[code()] || {})[k] || d;
+const secs = r => ((r.end || Date.now()) - r.t0) / 1000, clock = s => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0'), P = n => 'P' + String(n).padStart(2, '0');
+function rec(type, detail) { if (!run || run.end && type !== 'note') return; run.events.push({ t: Date.now() - run.t0, screen, type, detail: detail || '' }); if (type === 'error') run.errors++; }
+const store = () => { keep(runs); show(); };
 
-  // screen logic of this prototype
-  document.getElementById('send').addEventListener('click', function () {
-    var value = document.getElementById('reason').value.trim();
-    if (!value) { document.getElementById('reason-error').textContent = 'Tell us why you are returning it'; record('error', 'reason empty'); return; }
-    state.reason = value; go('done');
-  });
+// ---- the prototype
+function toast(t) { const e = $('toast'); e.textContent = t; e.style.display = 'block'; clearTimeout(toast.x); toast.x = setTimeout(() => { e.style.display = 'none'; }, 2200); }
+function go(name) {
+  const s = all('section[data-screen]', stage).find(x => x.dataset.screen === name); if (!s) { toast('?' + name); return; }
+  all('section[data-screen]', stage).forEach(x => x.classList.toggle('on', x === s)); screen = name; stage.scrollTop = 0; rec('screen', name);
+  if (run && !run.end) { const t = STUDY.tasks.find(x => x.id === run.task); if (typeof t.success === 'function' ? t.success(name) : t.success === name) { run.end = Date.now(); run.result = run.result || 'done'; keep(runs); } }
+  window.prototypeState = Object.assign({ screen, task: run && !run.end ? run.task : '' }, state); show();
+}
+function clean(to) { state = { net: 'on' }; productReset(); $('toast').style.display = 'none'; if (to) go(to); }
+function begin(id) { const t = STUDY.tasks.find(x => x.id === id); endDemo(); run = null; clean(); run = { person, task: id, at: new Date().toISOString(), build: STUDY.build, lang: code(), t0: Date.now(), end: 0, result: '', ease: '', taps: 0, outside: 0, errors: 0, note: '', events: [] }; runs.push(run); pick = STUDY.tasks.indexOf(t); if (t.before) t.before(); tab = 'session'; if (size() === 'small') only = true; go(t.start); store(); }
+stage.addEventListener('click', e => { const el = e.target.closest('[data-go],[data-out],[data-name],button,a,input,select,textarea,label'); if (run && !run.end) { run.taps++; if (!el || el.hasAttribute('data-out')) run.outside++; }
+  const r = stage.getBoundingClientRect(); rec('tap', (el ? el.dataset.name || el.id || el.tagName.toLowerCase() : 'empty') + ' ' + Math.round((e.clientX - r.left) / r.width * 100) + '/' + Math.round((e.clientY - r.top) / r.height * 100));
+  if (el && el.hasAttribute('data-out')) toast(tr('out', 'Not part of this test')); if (el && el.dataset.go) go(el.dataset.go); else show(); });
+stage.addEventListener('change', e => { if (e.target.name) rec('input', e.target.name + ', ' + String(e.target.value).length + ' characters'); });   // never the text itself
 
-  document.getElementById('build').textContent = 'Build ' + BUILD + ' · this is a prototype for a user test.';
-  go(FIRST);
+// ---- how the parts stand
+function size() { const w = innerWidth, f = STUDY.frame ? Math.min(STUDY.frame[0], 760) : 700; return w >= 304 + 320 + f + 48 ? 'wide' : w >= 332 + Math.min(f, 420) + 32 ? 'mid' : 'small'; }
+function fit() { body.dataset.size = size(); body.toggleAttribute('data-run', !!run); body.dataset.view = only ? 'person' : tab === 'demo' ? 'story' : tab === 'session' ? 'work' : 'page'; $('corner').hidden = !only; $('handle').hidden = !(only && handle) || step >= 0;
+  const f = STUDY.frame, b = $('bench'), fr = $('frame'); if (!b.clientWidth) return; const pad = only && f && innerWidth <= f[0] + 60 || !f && only ? 0 : 24, W = b.clientWidth - pad * 2, H = b.clientHeight - pad * 2 - (step >= 0 ? 76 : 0);
+  let w = W, h = H, k = 1; if (f && pad) { if (f[0] < 600) { w = Math.min(f[0], W); h = Math.min(f[1], H); } else { k = Math.min(W / f[0], H / f[1], 1.5); w = f[0]; h = f[1]; } }
+  stage.style.width = w + 'px'; stage.style.height = h + 'px'; stage.style.transform = k === 1 ? '' : 'scale(' + k + ')'; fr.style.width = w * k + 'px'; fr.style.height = h * k + 'px'; fr.style.borderRadius = pad ? '' : 0; }
+
+// ---- the demonstration: one story, the same every time, never counted
+function demoTo(i) { if (i < 0 || i >= STUDY.demo.length) return; run = null; step = i; tab = 'demo'; const d = STUDY.demo[i]; if (i === 0) clean(); if (d.run) d.run(); go(d.go || screen); }
+function endDemo() { step = -1; $('demo').hidden = true; all('.pointed').forEach(x => x.classList.remove('pointed')); }
+function drawDemo() { all('.pointed').forEach(x => x.classList.remove('pointed')); $('demo').hidden = step < 0; if (step < 0) return; const d = STUDY.demo[step], p = d.point && all('[data-name="' + d.point + '"]', stage).find(x => x.offsetParent); if (p) p.classList.add('pointed');
+  $('demo').innerHTML = `<button data-a="demo" data-v="${step - 1}"${step ? '' : ' disabled'}>${u('back')}</button><p>${esc(S(d.say))}</p><span class="mute">${step + 1}/${STUDY.demo.length}</span><button class="main" data-a="demo" data-v="${step + 1}"${step + 1 < STUDY.demo.length ? '' : ' disabled'}>${u('on')}</button><button class="text" data-a="enddemo">${u('end')}</button>`; }
+
+// ---- is it fit for a session: what can be seen without a person
+function checks() { const names = all('section[data-screen]', stage).map(s => s.dataset.screen), out = [], say = (ok, t, more) => out.push([ok, t + (ok || !more ? '' : ': ' + more)]), p = STUDY.plan || {};
+  const holes = ['why', 'decision', 'decider', 'questions', 'method', 'people', 'count', 'measures', 'limits'].filter(k => !p[k] || Array.isArray(p[k]) && !p[k].length); say(!holes.length, 'The plan says why, for whom, how, and what is decided', 'missing ' + holes.join(', ')); const sig = ['author', 'version', 'created'].filter(k => !STUDY[k]); say(!sig.length, 'The footer names author, version and date', 'missing ' + sig.join(', '));
+  const lost = all('[data-go]', stage).map(e => e.dataset.go).filter(n => !names.includes(n)); say(!lost.length, 'Every way leads to a screen', lost.join(', '));
+  const dead = all('button, a', stage).filter(b => !b.dataset.go && !b.hasAttribute('data-out') && !b.id); say(!dead.length, 'No dead control', dead.map(b => b.textContent.trim().slice(0, 24)).join(', '));
+  const bad = STUDY.tasks.filter(t => !names.includes(t.start) || typeof t.success === 'string' && !names.includes(t.success)); say(!bad.length, 'Every task has its start and its end', bad.map(t => t.id).join(', '));
+  const tell = STUDY.demo.filter(d => d.go && !names.includes(d.go) || d.point && !all('[data-name="' + d.point + '"]', stage).length); say(!tell.length, 'The demo finds its screens and controls', tell.map(d => d.go || d.point).join(', '));
+  const mute = STUDY.situations.filter(s => !s.see || !s.values.includes(s.get())); say(!mute.length, 'Every situation shows its value and says what will be seen', mute.map(s => S(s.name)).join(', '));
+  say(!/lorem ipsum|xxx|<name>/i.test(stage.textContent), 'No placeholder text'); say(!all('script[src],link[href],img[src^="http"]').length, 'Loads nothing from the network');
+  const none = STUDY.languages.filter(l => l !== 'en').flatMap(l => all('[data-t]', stage).map(e => e.dataset.t).filter(k => !(WORDS[l] || {})[k]).map(k => l + ' ' + k)); say(!none.length, 'Every text of the screens in every language', [...new Set(none)].slice(0, 6).join(', '));
+  let ok = true; try { localStorage.setItem(KEY + '-t', '1'); localStorage.removeItem(KEY + '-t'); } catch (e) { ok = false; } say(ok, 'Results survive a new load of the page'); return out; }
+
+// ---- what is written on the pages
+const cols = () => [[u('person'), r => P(r.person)], [u('task'), r => r.task], [u('result'), r => u(r.result || 'open')], [u('time') + ' (s)', r => r.end ? secs(r).toFixed(1) : ''], [u('taps'), r => r.taps], [u('outside'), r => r.outside], [u('errors'), r => r.errors], [u('easeshort'), r => r.ease], [u('way'), r => r.events.filter(e => e.type === 'screen').map(e => e.detail).join(' > ')], [u('note'), r => r.note]];
+const csv = () => [cols().map(c => c[0]), ...runs.map(r => cols().map(c => c[1](r)))].map(l => l.map(v => '"' + String(v).replace(/^([=+@-])/, "'$1").replace(/"/g, '""') + '"').join(',')).join('\r\n');
+const mid = a => { a = a.slice().sort((x, y) => x - y); return a.length % 2 ? a[(a.length - 1) / 2] : (a[a.length / 2 - 1] + a[a.length / 2]) / 2; };
+const list = (x, tag) => (x || []).length ? `<${tag || 'ul'}>${x.map(i => `<li>${esc(S(i))}</li>`).join('')}</${tag || 'ul'}>` : gap(), gap = () => `<p class="gap">${u('missing')}</p>`, text = x => x ? `<p>${esc(S(x))}</p>` : gap();
+const situations = () => STUDY.situations.map((s, i) => `<section><h3>${esc(S(s.name))}</h3><div class="seg">${s.values.map(v => `<button data-a="set" data-v="${i}|${esc(v)}" aria-pressed="${s.get() === v}">${esc(v)}</button>`).join('')}</div><p class="mute" style="margin-top:8px">${esc(S(typeof s.see === 'function' ? s.see() : s.see))}</p></section>`).join('');
+const lastOf = id => runs.filter(r => r.person === person && r.task === id).pop();
+function drawLeft() { if (tab === 'demo') { $('left').innerHTML = `<h2>${u('story')}</h2><ol class="story">${STUDY.demo.map((d, i) => `<li><button data-a="demo" data-v="${i}"${i === step ? ' aria-current="step"' : ''}>${i + 1}. ${esc(S(d.say))}</button></li>`).join('')}</ol>${step < 0 ? `<button class="main" data-a="demo" data-v="0" style="margin-top:16px">${u('play')}</button>` : ''}`; return; }
+  $('left').innerHTML = `<div class="head"><h2>${u('person')} ${P(person)}</h2><button data-a="person">${u('next')}</button></div>` + STUDY.tasks.map((t, i) => { const r = lastOf(t.id); return `<div class="task"><button data-a="pick" data-v="${i}" aria-expanded="${i === pick}"><b>${esc(t.id)}</b><span>${esc(S(t.name))}</span><span class="mark">${r ? u(r.result || (r.end ? 'open' : 'running')) : ''}</span></button>${i === pick ? `<div class="in"><p class="mute">${u('read')}</p><p class="say">${esc(S(t.say))}</p><p class="mute">${u('watch')}: ${esc(S(t.watch))}</p><button class="main" data-a="begin" data-v="${esc(t.id)}">${u(r ? 'restart' : 'start')}</button></div>` : ''}</div>`; }).join('') +
+    (REMOTE ? '' : `<section class="row"><button data-a="only">${u('give')}</button><button data-a="second">${u('second')}</button></section><label class="row mute" style="margin-top:12px;flex-wrap:nowrap"><input type="checkbox" id="showhandle"${handle ? ' checked' : ''}><span>${u('handle')}</span></label>`); }
+function drawRight() { const r = run, n = $('note'), typed = n && document.activeElement === n ? [n.value, n.selectionStart] : null, t = r && STUDY.tasks.find(x => x.id === r.task);
+  $('right').innerHTML = (r ? `<div class="live"><b id="clock">${clock(secs(r))}</b><span class="mute">${esc(r.task)}, ${r.end ? u('reached') : t.limit && secs(r) > t.limit ? u('limit') : u('running')}</span></div><div class="counts mute"><span><b>${r.taps}</b> ${u('taps')}</span><span><b>${r.outside}</b> ${u('outside')}</span><span><b>${r.errors}</b> ${u('errors')}</span></div>` : `<p class="mute">${u('idle')}</p>`) + `<p class="mute" style="margin-top:6px">${u('now')}: ${esc(screen)}</p>` + (REMOTE ? sit : situations()) +
+    (r ? `<section><h3>${u('result')}</h3><div class="seg">${['done', 'helped', 'failed'].map(k => `<button data-a="result" data-v="${k}" aria-pressed="${r.result === k}">${u(k)}</button>`).join('')}</div></section><section><h3>${u('ease')}</h3><div class="seg">${[1, 2, 3, 4, 5, 6, 7].map(k => `<button data-a="ease" data-v="${k}" aria-pressed="${+r.ease === k}">${k}</button>`).join('')}</div><div class="head mute" style="margin:4px 0 0"><span>${u('hard')}</span><span>${u('easy')}</span></div></section><section><h3>${u('note')}</h3><textarea id="note" placeholder="${u('notehint')}">${esc(r.note)}</textarea><button data-a="note" style="margin-top:8px">${u('save')}</button></section>` : '');
+  if (typed && $('note')) { $('note').value = typed[0]; $('note').focus(); $('note').setSelectionRange(typed[1], typed[1]); } }
+const page = {
+  plan: () => { const p = STUDY.plan || {}; return `</div><div class="hero"><div><div class="words"><p class="mute">${u('plan')}</p><h1>${esc(S(p.topic) || S(STUDY.name))}</h1><p class="lead">${p.why ? esc(S(p.why)) : `<span class="gap">${u('missing')}</span>`}</p><p class="noprint" style="margin-top:24px"><button class="main" data-a="tab" data-v="session">${u('begin')}</button></p></div><div class="shotbox" aria-hidden="true"><div id="peek"></div></div></div></div><div><div class="plan" style="margin-top:0"><div class="full ask"><h2>${u('decision')}</h2>${text(p.decision)}<p class="mute" style="font-size:14px;margin-top:6px">${u('decider')}: ${p.decider ? esc(S(p.decider)) : `<span class="gap">${u('missing')}</span>`}</p></div><div><h2>${u('questions')}</h2>${list(p.questions, 'ol')}</div><div><h2>${u('expect')}</h2>${list(p.expect)}</div><div><h2>${u('method')}</h2>${text(p.method)}<p class="mute" style="margin-top:6px">${esc(S(p.methodWhy))}</p></div><div><h2>${u('people')}</h2><p>${p.count ? '<b>' + esc(p.count) + ' ' + u('persons') + '.</b> ' : ''}${esc(S(p.people))}</p>${p.people && p.count ? '' : gap()}<p class="mute" style="margin-top:6px">${esc(S(p.setup))}</p></div><div class="full"><h2>${u('tasklist')}</h2><div class="wide"><table><tbody>${STUDY.tasks.map(t => `<tr><td><b>${esc(t.id)}</b></td><td>${esc(S(t.name))}</td><td class="mute">${esc(S(t.watch))}</td></tr>`).join('')}</tbody></table></div></div><div><h2>${u('measures')}</h2>${(p.measures || []).length ? `<table><tbody>${p.measures.map(m => `<tr><td>${esc(S(m[0]))}</td><td><b>${esc(S(m[1]))}</b></td></tr>`).join('')}</tbody></table>` : gap()}</div><div><h2>${u('limits')}</h2>${list(p.limits)}</div><div><h2>${u('welcome')}</h2><p class="say">${esc(S(p.welcome))}</p>${list(p.before)}</div><div><h2>${u('close')}</h2>${list(p.close)}</div></div>`; },
+  results: () => runs.length ? `<h1>${u('results')}</h1><div class="sum">${STUDY.tasks.map(t => { const r = runs.filter(x => x.task === t.id && x.result), ok = r.filter(x => x.result === 'done'), e = r.filter(x => x.ease); return `<div><p class="mute">${esc(t.id)} ${esc(S(t.name))}</p><b class="big">${r.length ? ok.length + ' ' + u('of') + ' ' + r.length : '–'}</b><div class="dots">${r.map(x => `<i class="${x.result}" title="${P(x.person)}: ${u(x.result)}"></i>`).join('')}</div><p class="mute">${r.length ? u('alone') : u('none')}${ok.length ? `, ${u('median')} ${mid(ok.map(secs)).toFixed(0)} s` : ''}${e.length ? `, ${u('easeshort').toLowerCase()} ${mid(e.map(x => +x.ease))}` : ''}</p></div>`; }).join('')}</div>${(STUDY.plan || {}).measures ? `<h2>${u('target')}</h2><table><tbody>${STUDY.plan.measures.map(m => `<tr><td>${esc(S(m[0]))}</td><td>${esc(S(m[1]))}</td></tr>`).join('')}</tbody></table>` : ''}<h2>${u('session')}</h2><div class="wide"><table><thead><tr>${cols().map(c => `<th>${esc(c[0])}</th>`).join('')}</tr></thead><tbody id="rows">${runs.map(r => `<tr>${cols().map(c => `<td>${esc(c[1](r))}</td>`).join('')}</tr>`).join('')}</tbody></table></div><div class="row noprint" style="margin-top:20px"><button class="main" data-a="csv">${u('csv')}</button><button data-a="json">${u('json')}</button><button data-a="copy">${u('copy')}</button><button class="text" data-a="clear">${u('clear')}</button></div><div id="out" style="margin-top:12px"></div>` : `<h1>${u('none')}</h1><p class="lead">${u('nonetext')}</p>`,
+  check: () => { const c = checks(); return `<h1>${u(c.every(x => x[0]) ? 'ready' : 'fix')}</h1><ul class="checks">${c.map(x => `<li${x[0] ? '' : ' class="no"'}>${esc(x[1])}</li>`).join('')}</ul><p class="mute">${u('device')}: ${innerWidth} × ${innerHeight} px, ${navigator.maxTouchPoints || 0} touch points</p>`; },
+  about: () => `<h1>${esc(S(STUDY.name))}</h1><p class="lead">${u('build')} ${esc(STUDY.build)}. ${u('noproduct')}</p><h2>${u('faked')}</h2>${list(STUDY.faked)}<h2>${u('map')}</h2><table><tbody>${all('section[data-screen]', stage).map(s => `<tr><td>${esc(s.dataset.screen)}</td><td>${esc(s.dataset.from || 'assumption')}</td></tr>`).join('')}</tbody></table>`
+};
+// no logo given: a mark from the initials of the author. It is a mark of the paper, never the logo of a company
+const logo = () => { if (STUDY.logo) return `<img src="${esc(STUDY.logo)}" alt="">`; const w = String(S(STUDY.author) || S(STUDY.name)).replace(/\(.*?\)/g, '').trim().split(/\s+/), i = (w[0][0] + (w.length > 1 ? w[w.length - 1][0] : '')).toUpperCase(); return `<svg viewBox="0 0 36 36" role="img" aria-label="${esc(i)}"><path d="M0 0h36v26L26 36H0z" fill="var(--lab-accent)"/><text x="18" y="23.5" text-anchor="middle" font-size="15" font-weight="700" fill="#fff" font-family="Inter,system-ui,sans-serif">${esc(i)}</text></svg>`; };
+function peek() { const p = $('peek'), first = all('section[data-screen]', stage).find(x => x.dataset.screen === STUDY.first); if (!p || !first) return; const f = STUDY.frame || [1280, 800], k = Math.min(400 / f[0], 1) * (f[0] < 600 ? .8 : 1), c = stage.cloneNode(false), s = first.cloneNode(true); s.classList.add('on'); all('[id]', s).forEach(x => x.removeAttribute('id')); c.style.cssText = `width:${f[0]}px;height:${f[1]}px;transform:scale(${k});overflow:hidden`; c.inert = true; c.append(s); const r = document.createElement('div'); r.style.cssText = `width:${f[0] * k}px;height:${f[1] * k}px`; r.append(c); p.replaceChildren(r); p.style.width = f[0] * k + 'px'; c.removeAttribute('id'); c.className = 'product'; }
+function show() { fit(); $('foot').innerHTML = [['author', S(STUDY.author)], ['version', STUDY.version], ['created', STUDY.created], ['changed', STUDY.changed]].filter(x => x[1] || x[0] !== 'changed').map(x => `<span>${u(x[0])} <b>${esc(x[1] || '?')}</b></span>`).join('') + `<span>${u('noproduct')}</span>`;
+  $('bar').innerHTML = `<div class="logo">${logo()}<span>${esc(S(STUDY.name))}</span></div><nav role="tablist">${['plan', 'session', 'results', 'demo', 'check', 'about'].map(n => `<button role="tab" data-a="tab" data-v="${n}" aria-selected="${n === tab}">${u(n)}</button>`).join('')}</nav>${STUDY.languages.length > 1 ? `<div class="seg" role="group" aria-label="Language">${STUDY.languages.map((l, i) => `<button data-a="lang" data-v="${i}" lang="${l}" aria-pressed="${i === lang}">${l.toUpperCase()}</button>`).join('')}</div>` : ''}`;
+  $('handle').textContent = u('controls'); $('page').hidden = body.dataset.view !== 'page'; if (page[tab]) { if (page.last !== tab + lang || tab === 'results' && !$('out')?.firstChild) $('page').innerHTML = '<div>' + page[tab]() + '</div>'; page.last = tab + lang; if (tab === 'plan') peek(); } else page.last = ''; if (!only) { drawLeft(); drawRight(); } drawDemo(); fit(); send(); }
+function language(i) { lang = i; document.documentElement.lang = code(); all('[data-t]', stage).forEach(e => { if (!e.dataset.o) e.dataset.o = e.textContent; e.textContent = tr(e.dataset.t, e.dataset.o); }); show(); }
+function file(name, t, type) { try { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([t], { type })); a.download = name; body.appendChild(a); a.click(); a.remove(); } catch (e) { plain(t); } }
+function plain(t) { const b = $('out'); b.innerHTML = '<textarea readonly></textarea>'; b.firstChild.value = t; b.firstChild.select(); }
+const DO = {
+  tab: v => { only = false; if (tab === 'demo' && v !== 'demo') endDemo(); tab = v; page.last = ''; $('page').scrollTop = 0; if (v === 'session' && !run && !REMOTE) go(screen || STUDY.first); else show(); }, lang: v => language(+v), begin, pick: v => { pick = pick === +v ? -1 : +v; show(); }, only: () => { only = true; show(); }, demo: v => demoTo(+v), enddemo: () => { endDemo(); show(); },
+  person: () => { person = runs.reduce((m, r) => Math.max(m, r.person), 0) + 1; run = null; pick = 0; clean(STUDY.first); }, set: v => { const k = v.indexOf('|'), s = STUDY.situations[+v.slice(0, k)], to = v.slice(k + 1); if (s.get() !== to) { rec('situation', S(s.name) + ': ' + s.get() + ' > ' + to); s.set(to); } show(); },
+  result: v => { if (run) { run.result = v; if (!run.end) run.end = Date.now(); store(); } }, ease: v => { if (run) { run.ease = v; store(); } }, note: v => { if (run) { run.note = v; rec('note', v); store(); } },
+  csv: () => file('results.csv', '\ufeff' + csv(), 'text/csv'), json: () => file('results.json', JSON.stringify({ study: STUDY.name, plan: STUDY.plan, build: STUDY.build, exported: new Date().toISOString(), runs }, null, 1), 'application/json'),
+  copy: () => { const t = csv(); (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => { $('out').textContent = u('copied'); }, () => plain(t)); },
+  clear: (v, b) => { if (!b.dataset.sure) { b.dataset.sure = 1; b.textContent = u('sure'); } else if (REMOTE) toMain('wipe'); else DO.wipe(); }, wipe: () => { runs = []; run = null; person = 1; page.last = ''; store(); }, second: () => { other = window.open(location.href.split('#')[0] + '#console', 'console', 'width=860,height=820'); }
+};
+const toMain = (a, v) => window.opener.postMessage({ proto: a, v }, '*'), LOCAL = ['tab', 'pick', 'lang', 'csv', 'json', 'copy', 'clear'];
+document.addEventListener('click', e => { const b = e.target.closest('[data-a]'); if (!b || stage.contains(b)) return; const a = b.dataset.a, v = a === 'note' ? $('note').value : b.dataset.v; if (REMOTE && !LOCAL.includes(a)) toMain(a, v); else DO[a](v, b); });
+document.addEventListener('change', e => { if (e.target.id === 'showhandle') handle = e.target.checked; });
+$('handle').addEventListener('click', () => { only = false; tab = 'session'; show(); });
+let taps = []; $('corner').addEventListener('click', () => { const n = Date.now(); taps = taps.filter(t => n - t < 900).concat(n); if (taps.length > 2) { taps = []; only = false; tab = 'session'; show(); } });
+document.addEventListener('keydown', e => { if (/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) return; if (e.shiftKey && e.key.toUpperCase() === 'I') { only = !only; if (tab !== 'demo') tab = 'session'; show(); } if (step < 0) return; if (['ArrowRight', 'PageDown'].includes(e.key)) { e.preventDefault(); demoTo(step + 1); } if (['ArrowLeft', 'PageUp'].includes(e.key)) demoTo(step - 1); if (e.key === 'Escape') DO.enddemo(); });
+// ---- the console in a second window shows this window's state and sends its presses here
+function send() { if (other && !other.closed && !REMOTE) other.postMessage({ now: { runs, i: runs.indexOf(run), person, pick, screen, sit: situations() } }, '*'); }
+addEventListener('message', e => { const m = e.data || {}; if (REMOTE) { if (e.source === window.opener && m.now) { ({ runs, person, screen, sit } = m.now); run = runs[m.now.i] || null; show(); } } else if (other && e.source === other && m.proto) { if (m.proto === 'hello') send(); else if (DO[m.proto] && !['second', 'only', 'tab'].includes(m.proto)) DO[m.proto](m.v); } });
+setInterval(() => { const c = $('clock'); if (c && run && !run.end) c.textContent = clock(secs(run)); }, 500);
+addEventListener('resize', () => { fit(); });
+productScript(); const q = new URLSearchParams(location.search);
+if (REMOTE) { body.classList.add('remote'); tab = 'session'; document.title = S(STUDY.name) + ' (console)'; toMain('hello'); show(); } else { go(STUDY.first); if (q.get('task')) begin(q.get('task')); else if (q.has('demo')) demoTo(0); else if (q.has('plain')) DO.only(); }
+}
 </script>
 </body>
 </html>
-```
 
-Notes:
-- On the info screen, `Close` returns to the start without clearing anything; `Reset` clears the state and the log.
-- Keep script to plain functions like these, so that anyone on the team can change a screen an hour before a session.
-- Embed images as data URIs or inline SVG, so that the file still works when it is sent by itself.
+---
+
+## File: `references/prototype-shell.md`
+
+# Prototype shell for a study or a demonstration
+
+`prototype-shell.html` beside this page is a complete example (invented): a plan, a session, results, a demo, a check. **Copy the file and replace its parts 1, 3, 4 and 5.** Parts 2 and 6 are the workspace of the researcher; they stay as they are. Do not write a console of your own. One file, nothing from the network.
+
+## What the researcher gets
+| Page | For |
+|---|---|
+| **Plan** (opens first) | Topic, why this study, what will be decided and by whom, research questions, what is expected, method and why this one, who takes part, tasks, what is measured with its aim, words before and after, limits |
+| **Session** | Tasks with the words to read aloud on the left, the prototype in the middle, situation, time, result, ease and notes on the right |
+| **Results** | For each task how many did it alone, median time and ease; every run in a table; CSV, JSON, copy |
+| **Demo** | One story, step by step, the same every time; arrow keys; never counted as a result |
+| **Check** | What can be tested without a person: gaps in the plan, ways without a screen, dead controls, missing words |
+| **About** | Build, what is simulated, each screen with the frame it comes from |
+
+The top bar holds the logo (the team's, or a mark from the initials of the author) and the language switch at the right; the footer stays in place and names author, version, created and changed. Ask for the author once.
+
+**Room decides what is seen.** Wide window: all three columns stay open, nothing covers the prototype. Middle: prototype and one column. Small, or the participant's device: one at a time, and three quick taps in the top left corner (or Shift + I) bring the controls back. "Second window" puts the controls on another screen of the same computer.
+
+## What to replace
+| Part | Holds |
+|---|---|
+| 1 | Colours and type of the product. The workspace keeps its own quiet look; `--lab-accent` may take the colour of the team |
+| 3 | Screens: `<section data-screen="name" data-from="frame">`. `data-go` leads on, `data-out` answers "Not part of this test", `data-name` names a control in the log, `data-t` marks a text for other languages |
+| 4 | `STUDY`: plan, tasks, situations, demo, what is faked, languages, size of the device |
+| 5 | Behaviour of the screens, and `productReset` that clears everything a person left |
+
+- **Plan:** from `xnm-usability-test-plan` or what the user said. What nobody decided stays empty; the page shows "Not decided yet" and Check names it. Never fill in a reason, a number of people or an aim.
+- **Situations** are what the researcher changes around the person (connection, role, an empty account, a message that comes in). Each is a switch with **all its values, the one that holds now, and one sentence on what will be seen and how it goes back**. A button that only says "Scenario 3" leaves the researcher guessing.
+- **Languages:** the team's language first, then English. A text is a string or `{en: '...', xx: '...'}`; words of the workspace for another language go into `UI`.
+- `success` is the name of a screen or a function. `rec('error', 'what')` counts an error.
+- Addresses: `?task=T1` starts a task, `?demo` the demo, `?plain` shows only the screen.
+
+## What is kept
+Times, screens, names of controls, places of taps, results, notes. Typed text is never kept, only its length. Results stay in this browser until they are deleted; export them after each day.
+
+## Not covered
+No sound or screen recording, no several devices in one table, no proof of a real device. Gestures of several fingers and long presses are written in part 5 with pointer events and tried on the device itself.
 
 ---
 
@@ -286,6 +484,8 @@ Take the smallest one that answers the question. Nothing said: interactive, main
 - **"Nicer, but keep the flow":** steps, texts and rules stay; say what of the look changed and why.
 
 ## Work that looks made on purpose
+Rules for every page, purpose, type of 14 to 16, room and windows: `html-page.md` in the references of `xnm-presentation-website`. A demonstration for others, or anything that will be tried with people: take the shell, `prototype-shell.md`.
+
 Asked for a direction to choose or for real alternatives in look: `xnm-art-direction`. Asked for an independent critique with corrections: WF-11 of `xnm-design-workflows`. Otherwise build at once; this page is enough.
 
 Start from the task and the design system of the project. Without one, decide a few things and keep to them: one family of type with clear steps, one spacing step, one accent colour, one kind of corner.

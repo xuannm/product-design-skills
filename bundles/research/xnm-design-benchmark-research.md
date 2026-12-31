@@ -52,7 +52,7 @@ Extract:
 |---|---|---|---|---|
 | **Table** | How others do something, no deliverable named; an answer soon; no Figma; the research for a thin brief | 4 to 8 targets, one task | 1 to 5 in short form (for a thin brief in full, with `references/public-feedback.md` and the laws and platform rules that apply), 9, 10, the table format of step 12 | The platform module only |
 | **Board** | They want to see it, hand over screenshots or a video, ask for notes on pictures, strengths and weaknesses, chances | 2 to 6 products, one task or screen; an HTML page, Figma or FigJam. Pictures given and only notes wanted: that is all, no search, no matrix | 1 to 5, 9 to 11 as far as asked | `references/visual-board.md`, `references/screenshots.md`, `references/competitive-analysis.md`, the platform module |
-| **Quick** | A deck or report, wanted short | 4 targets, one platform, mandatory legal items only, 12 to 15 slides | All, same structure as Full | `references/full-study.md`, then every file its steps name |
+| **Quick** | A report or deck, wanted short | 4 targets, one platform, mandatory legal items only, 12 to 15 slides | All, same structure as Full | `references/full-study.md`, then every file its steps name |
 | **Full** | A deck, a report or a study | 6 to 10 targets, all applicable dimensions, full legal review, 25 to 40 slides | All | The same |
 
 Videos, posts, comments or reviews as a source, at any depth: `references/public-feedback.md` too. If pictures can be had, a Table brings the two or three that show the difference instead of describing them.
@@ -159,7 +159,9 @@ The format was chosen once, in step 1. A destination the user names is kept; if 
 
 **Board:** follow `references/visual-board.md`. `scripts/visual_board.py` checks the register and builds the page.
 
-**Quick or Full: a slide deck built directly in Figma,** by "The deck" in `references/full-study.md`.
+**Quick or Full: a report website,** unless the user named slides or Figma: logo, menu on the left, the reader's language and English, fixed top bar and footer, main text of 16. By `report.md` in the references of `xnm-presentation-website`, with `report_site.py`; content and order from `references/report-deck.md`. The products are shown at the same moment side by side; matrix, scores and sources stand in the appendix.
+
+**Slides or Figma named: a deck built directly in Figma,** by "The deck" in `references/full-study.md`.
 
 **Table: a compact report in the conversation or a document.** It uses this format and skips steps 6 to 8 as said there:
 
@@ -191,7 +193,7 @@ Board: `visual_board.py check` has nothing left to put right, the page was opene
 
 ## 14. Delivery
 
-In the chat reply write only: the Figma link (Quick and Full; for Table depth the table itself is the reply; for a board the file or link that was opened again), three to five key findings, the main recommendation, the assumptions you chose, and the list of images to paste by hand if any. End with one line of things the user can ask for next, such as going deeper on one brand, adding a market, or adding a brand to the matrix. When revising, edit that same Figma file, raise the version on the cover and add a one-line change note.
+In the chat reply write only: the report or the Figma link (Quick and Full; for Table depth the table itself is the reply; for a board the file or link that was opened again), three to five key findings, the main recommendation, the assumptions you chose, and the list of images to paste by hand if any. End with one line of things the user can ask for next, such as going deeper on one brand, adding a market, or adding a brand to the matrix. When revising, edit that same Figma file, raise the version on the cover and add a one-line change note.
 
 ---
 
@@ -393,7 +395,7 @@ Follow the list in the module file, filtered by target market. That list is a st
 For each item: document name, specific clause, what it requires, design consequence, force (Law / Standard / Recommendation), source link. End this part with the sentence: this is a research summary and needs confirmation from legal before decisions are final.
 
 ## The deck
-**Quick or Full: a slide deck built directly in Figma.** Read `references/report-deck.md` and follow it: how the deck is built natively in Figma from the user's template, the fixed structure of 15 parts, the slide writing rules, and the check before delivery. Read `references/slide-style.md` as that file says.
+**Slides or Figma named: a slide deck built directly in Figma.** Nothing named: the report website of step 12, with the same parts. For the deck read `references/report-deck.md` and follow it: how the deck is built natively in Figma from the user's template, the fixed structure of 15 parts, the slide writing rules, and the check before delivery. Read `references/slide-style.md` as that file says.
 
 When the user asked for a deck (Quick or Full) and the session has no Figma connection: still do all the research, deliver the content slide by slide (title + content) in the conversation, and say clearly that a Figma connection is needed to build the deck; once connected, the user only has to say "build the slides in Figma". Do not switch to another file format unless the user asks.
 
@@ -680,7 +682,7 @@ This skill contains no company's brand identity. Identity comes from the user's 
 2. A library or design system already enabled in the user's Figma, if they say to use it
 3. The neutral style at the end of this file
 
-When there is a template, the template decides: logo, colours, fonts, cover layout, table style. Read the template before building (colour styles, text styles, layouts, components), then build the new slides from exactly those. The "Tables first" and "Concise wording" rules below still apply on any template.
+When there is a template, the template decides: logo, colours, fonts, cover layout, table style. Read the template before building (colour styles, text styles, layouts, components), then build the new slides from exactly those. The "Pictures first" and "Concise wording" rules below still apply on any template.
 
 Never write the user's template link, colour values or brand name into any file of this skill.
 
@@ -696,15 +698,15 @@ Never write the user's template link, colour values or brand name into any file 
 - Generous white space. One main idea per slide.
 - Left-aligned. No justified text. No all-caps except short labels.
 
-## Tables first, text second
+## Pictures first, then tables
 
-Prefer tables, matrices, flow diagrams and comparison cards. Use plain text only where a table is impossible.
+Show the screen, the flow or the chart, and say in one line what it shows. Tables are for values that are looked up or compared cell by cell: one page in five at most, the full ones in the appendix. Next to a statement about a screen stands that screen, not its number.
 
-- Competitor profile: two-column table (criterion | observation), with a flow diagram of boxes joined by arrows.
+- Competitor profile: the flow as real screens joined by arrows, with three or four observations beside the place they are about.
 - Technical and legal constraints: table (constraint | requirement | design consequence | force | source).
 - Comparison: brands × criteria matrix, cells coloured by score and carrying the number.
 - Patterns: cards side by side (name | brands | strengths | weaknesses).
-- Recommendations: table (recommendation | grounds | priority Must/Should/Could).
+- Recommendations: one card each, with the screen it is taken from or a sketch; the table (recommendation | grounds | priority Must/Should/Could) in the appendix.
 - Risks and open questions: table (item | impact | who answers).
 
 Table style: header row in the primary colour with contrasting text; body rows alternating white and a light tint; thin horizontal rules, no vertical rules; at most 6 rows × 6 columns per slide, split beyond that.
@@ -737,6 +739,8 @@ Each report is a record in the team's research library. The cover always carries
 # Pictures, notes on pictures, and the board
 
 Read with `xnm-design-benchmark-research` when pictures are collected, annotated or shown together. Collecting is in `screenshots.md`; this page says how a picture becomes evidence and a board.
+
+The page is held to `html-page.md` in the references of `xnm-presentation-website`: purpose first, main text 14 to 16, author, version and date in the footer.
 
 ## What can be done here
 Look which tools really exist before promising anything, and say in one line what is missing.

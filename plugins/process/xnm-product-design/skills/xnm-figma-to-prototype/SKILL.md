@@ -29,6 +29,17 @@ Use without asking what the project has said about its technology and design sys
 ## In real use
 After saving, deleting or sending, a person sees where it stands as far as that is confirmed: on its way, done, refused, not known. Accepted or sent is never shown as done; what is confirmed is said plainly, with no waiting state nobody needs. The earlier place is as it was, and there is a way on. What others must not learn is protected by the design itself (who sees or hears it, what stays on the device, who gets it), not by a note. Unasked, think through what this task can really meet: nothing there, loading, failed, too much, not allowed, broken off, no answer after a change. The three to seven that matter go into the result as a variant, a state or a short note, not as a screen each; a first idea gets two or three in a line. Name what a service would have to offer for it; invent nothing it does not. The whole list: `xnm-abnormal-case-finder`; how a state looks and reads: `xnm-states-and-feedback-design`.
 
+## Must be loaded, and shown
+Naming a skill is not loading it, and a script of one's own does not replace it. Load each at its moment, **before** the action, and hand over this table filled in. A line that did not run says "not run" with the reason; without the table the work is not called done.
+
+| Load | When | Ran? | What came out |
+|---|---|---|---|
+| `html-page.md` in the references of `xnm-presentation-website` | before the first line of HTML | | the purpose in one sentence |
+| `xnm-visual-hierarchy-design` | before a screen that no design shows, or that is arranged anew | | what is seen first |
+| `xnm-browser-check` | before the first test in a browser | | scenarios passed of all, sizes |
+| `critique.md` of `xnm-visual-design-review` | before it goes out, on pictures of a wide, a middle and a small window | | what was corrected |
+| `xnm-prototype-test-readiness` | for a study, before the hand-over | | go, go with workarounds, no-go |
+
 ## Inputs
 - What it is built from: the Figma file or frames (a link with a Figma connection, or exported images), requirements, a brief, a technical description, or an existing prototype or project.
 - The prototype plan and the test tasks: which question the prototype answers and what each task's success looks like. Without them, ask for the tasks first; see `xnm-prototype-plan` and `xnm-usability-test-plan`.
@@ -50,9 +61,10 @@ After saving, deleting or sending, a person sees where it stands as far as that 
    | The main path of each task | Fully, with real content |
    | Likely wrong turns | Enough that the participant can go wrong and recover |
    | Everything else visible | Present, and answering with a neutral "Not part of this test" message, never a dead tap |
-5. **Build one self-contained file,** starting from `references/prototype-shell.md`: HTML, styles and script in one file, images embedded, no network requests, no framework needed. Design variables become CSS custom properties with the same names. Screens are sections shown one at a time; state is held in memory.
+5. **Build one self-contained file,** from a copy of `references/prototype-shell.html`, by `references/prototype-shell.md`: HTML, styles and script in one file, images embedded, no network requests, no framework needed. Design variables become CSS custom properties with the same names. Screens are sections shown one at a time; state is held in memory.
 6. **Make it behave like the real thing where the question depends on it:** real text entry with the right keyboard, validation with the designed messages, scrolling and fixed bars, the designed loading delay where waiting is part of the experience, and the platform's back behaviour.
-7. **Add the test instruments,** hidden from the participant:
+7. **Fill in the study, not only the screens.** The shell opens with the plan: topic, why, what is decided and by whom, questions, method and its reason, who takes part, measures with their aim, words before and after, limits. Take it from `xnm-usability-test-plan` or from the user; what is not known stays empty and is named, never invented. Each situation is a switch that shows all its values, the present one, and what will be seen.
+   **The instruments are in the shell;** keep them, and keep them off the participant's screen:
    | Instrument | Behaviour |
    |---|---|
    | Reset | A gesture or key the moderator knows returns to the start and clears all state |
@@ -60,7 +72,7 @@ After saving, deleting or sending, a person sees where it stands as far as that 
    | Log | Every screen change, tap, input and error with a timestamp, kept on the device and exportable as a file |
    | Version | Build name and date shown on a hidden info screen |
    The log records what was done, not who did it: no names, no typed personal data.
-8. **Check against the design** frame by frame at the test device's size: layout, text, colour, states. List every deliberate difference. Where a picture of the page can be taken, look at it once as a critic, large and small window (`critique.md` in the references of `xnm-visual-design-review`): correct what is serious, look again, at most two rounds, and keep the better version, not the later one.
+8. **Check against the design** frame by frame at the test device's size: layout, text, colour, states. List every deliberate difference. Where a picture of the page can be taken, look at it once as a critic, large and small window (`critique.md` in the references of `xnm-visual-design-review`): correct what is serious, look again, at most two rounds, and keep the better version, not the later one. A screen that no design shows is composed with `xnm-visual-hierarchy-design` first.
 9. **Walk every task** from start to success and through each wrong turn, on the target device. Where a browser can be driven, write the walks as scenarios and let `xnm-browser-check` run them at the sizes of the test. Then run `xnm-prototype-test-readiness`.
 10. **Hand over** the file, the screen map, the list of what is faked and how, and the known limits to tell participants.
 
@@ -77,6 +89,10 @@ After saving, deleting or sending, a person sees where it stands as far as that 
 | FTP-08 | Faked behaviour is listed, so that nobody mistakes the prototype's behaviour for a decision |
 | FTP-09 | Differences from the design are deliberate and listed |
 | FTP-10 | The prototype is labelled as a prototype inside its info screen and is not reused as production code |
+| FTP-11 | The study can be read from the page itself: why, what is decided, questions, method, people, measures, limits; gaps are shown as gaps |
+| FTP-12 | With room, tasks, prototype and controls stand side by side and stay open; nothing covers the prototype |
+| FTP-13 | The researcher sees which task, screen and situation hold now, and what a press will do |
+| FTP-14 | One theme through the flow, chosen from the scene (a breakfast order is no night screen); the other theme only as marked pairs |
 
 ## Weak and strong
 | | Weak | Strong |
@@ -93,6 +109,8 @@ After saving, deleting or sending, a person sees where it stands as far as that 
 ```
 # Prototype – <concept> – build <name> – <date>
 ## Question and tasks it supports
+## Skills loaded: table above, filled in
+## Study: why · decision · questions · method · people · measures · limits, or what is not decided
 ## Screen map: screen or state · design frame (node ID) · how it is reached · assumption?
 ## Scope: built fully · wrong turns · out of scope
 ## What is faked, and how

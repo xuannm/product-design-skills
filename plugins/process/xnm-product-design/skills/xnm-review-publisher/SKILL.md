@@ -43,9 +43,12 @@ Convert every finding to the published level before merging or publishing. When 
 If the review named causes, publish them as a list of their own, each with the numbers of its findings; every finding keeps its row. In a tracker, one ticket per cause with its findings linked is usually easier to plan than one per finding: offer it.
 
 ## Destination 1 – Figma
+**First: who reads it.** Repair work goes on the layers (way A) or beside them (way B). A review that people are to read, follow and decide on is a document (way C); both can be wanted.
 Load the Figma writing guidance before every write call.
 - **Way A (preferred): an annotation attached to the node**, if the file's Plugin API supports annotations: content `[<severity>] <rule_code> – <title>` + the proposed fix. Never change the node's design properties. Setting annotations replaces the whole list of the layer: read it first and keep what is there. Groups and sections hold none: use the nearest layer and name the group in the text. To take one back, set the earlier list again.
-- **Way B: a page `Review – <date>`**: for each screen with defects, create a frame holding a copy (clone) of the screen, numbered markers at the defective nodes, and note cards on the right (code, level, problem, evidence, proposal). Marker colour by level: Critical red, Major orange, Minor blue. One frame of 1920 × 1080 per screen, texts of 24 or larger, more than eight cards on a further one; a summary frame of the same size first.
+- **Way B: a page `Review – <date>`**: for each screen with defects, create a frame holding a copy (clone) of the screen, numbered markers at the defective nodes, and note cards on the right (code, level, problem, evidence, proposal). Marker colour by level: Critical red, Major orange, Minor blue. One frame of 1920 × 1080 per screen, main text about 16, more than eight cards on a further one; a summary frame of the same size first.
+- **Way C: a review on pages,** by `document-pages.md` of `xnm-figma-production`, opened before the first page: conclusion and what stays, then each larger finding with its screen before and after, the new way through, decisions, and only then the full table. Main text about 16. Captions say what is better in words; codes and finding numbers stand in the table at the end only. No improved screen exists: the present one with the place marked, and the change in words.
+- **Outside Figma, for people who open it in a browser:** the same review as a report website, `report.md` in the references of `xnm-presentation-website`.
 - Never delete or edit an original design layer. Keep the list of nodes created so they can be removed.
 
 ## Destination 2 – Tracking Excel

@@ -40,7 +40,7 @@ Look at the tools that are really there and sort them by `references/connection.
 | Reads only | Check, measure, and hand over the changes: `references/without-writing.md` |
 | None | Hand over; ask for an export or pictures if the present state matters |
 
-**A document, not a screen** (strategy, findings, roadmap, journey map, blueprint, spec, notes): it stands on pages of one size, slide or A4, with letters that can be read and a picture before a table. Rules, 17 kinds of pages and the script: `references/document-pages.md`.
+**A document, not a screen** (strategy, findings, roadmap, journey map, blueprint, spec, notes): it stands on pages of one size, slide or A4, with main text of about 16 for a report and 32 for a projected deck, and a picture before a table; a review shows each larger finding before and after. Rules, 18 kinds of pages and the script: `references/document-pages.md`. Open it before the first page is drawn, also when another skill sent you here.
 
 **The flows of a feature** (wireflow, screen flow, flow for developers): a document of numbered pages of one width, with cover, a history that writes itself and an overview, then one page for each use case: real screens, arrows from the control that is used, branches, states. Never one long flow, and one PDF at the end. Rules and script: `references/flow-pages.md`. For developers and testers it carries business rules, data, rights and acceptance criteria under one chain of IDs, gives test cases in Excel, is checked before the hand-over and marks what changed between two versions: `references/flow-specs.md`.
 
@@ -48,6 +48,23 @@ Look at the tools that are really there and sort them by `references/connection.
 - **Writing needs a yes for this file.** "Build it in Figma" with a link is a yes for that file. Without a link: a new file, and the question which team it belongs to when there are several.
 - An existing file: read `references/changing.md` first. What was not named stays as it is.
 - Never: write into a library that others use, publish, merge a branch, delete pages, or touch comments, unless that was asked for in these words.
+
+## The look, before and after
+This table goes into the hand-over, filled in. Load each **before** the action beside it; "not run" needs its reason.
+
+| Load | When | Ran? | What came out |
+|---|---|---|---|
+| `references/document-pages.md` | before the first page of a document | | format, pages with a picture |
+| `xnm-visual-hierarchy-design`, or `xnm-art-direction` without a look | before a screen that is new or arranged anew | | what is seen first |
+| `references/new-in-system.md` | before a new function in a system that is there | | the ideas compared, what is new and why |
+| `xnm-design-system-lint` | after building with a system | | values that are not from it |
+| `critique.md` of `xnm-visual-design-review` | after building, on pictures | | what was corrected |
+
+This skill makes sound layers, not a good screen. For every screen that is new, or whose arrangement changes:
+1. **Before:** compose it with `xnm-visual-hierarchy-design`: what is seen first, the one main action, what is left out. No look yet: `xnm-art-direction`. A design system does not answer this; how a new function keeps to it and is still the best page: `references/new-in-system.md`.
+2. **After:** look at it with `critique.md` of `xnm-visual-design-review`, correct, look again.
+
+Not installed: do both by hand, and say so. One text, one state, a repair that moves nothing: not needed. The answer names what ran.
 
 ## Process
 1. **Read what is there:** pages, components, variables, styles, how layers are named. With a system: use its parts; search the connected libraries before drawing a button. Without one: only as much system as the screens need, from `xnm-concept-to-system`.
@@ -72,7 +89,11 @@ Look at the tools that are really there and sort them by `references/connection.
 | FGP-07 | In an existing file only named layers are changed; before and after are compared by reading |
 | FGP-08 | The way back exists before the first change and is told |
 | FGP-09 | Checks that were not run, and tests that were only thought through, are listed as such |
-| FGP-10 | A document stands on pages (1920 × 1080 or A4), never in one long frame; nothing is made smaller to fit. Flows: one page for each use case, 1920 wide, as high as it needs |
+| FGP-10 | A document stands on pages (1920 × 1080 or A4), never in one long frame; nothing is made smaller than its format says. Flows: one page for each use case, 1920 wide, as high as it needs |
+| FGP-11 | A screen that is new or arranged anew was composed with a visual skill before it was built and looked at with one afterwards; the answer says which, or that none ran |
+| FGP-12 | One theme through a flow, chosen from the scene; the other theme stands as pairs in a part of its own. Before the hand-over the theme (variable mode) of every frame is read and the odd one named |
+| FGP-13 | Every prototype link is read back: which layer carries it, how large it is, where it leads. A link found by its text alone can sit on another layer with the same word |
+| FGP-14 | New screens and finished ones look like one product: colours, theme, type, corners, bars, density and icons were compared by value, by the gate in `references/new-in-system.md`. What differs without a reason is corrected before the hand-over |
 
 ## Weak and strong
 | Weak | Strong |
@@ -207,16 +228,28 @@ For everything that is read or shown and not built: a strategy, findings, a road
 
 A long frame that is scrolled for minutes, with letters of 12, is the usual result when a document is written into Figma without a rule. Nobody can print it, show it or point at "page 4".
 
+## Which format
+| Format | For | Main text |
+|---|---|---|
+| **report**, 1920 × 1080 | read by each person on a screen, in Figma or as PDF: a design review, findings, a strategy, a spec. **Nothing said: this one** | 16 |
+| **slide**, 1920 × 1080 | shown to a room or in a call, somebody speaks to it | 32 |
+| **A4**, 1240 × 1754 | printed, filed | 32, which is about 15 pt on paper |
+
+The small letters of a report leave room for large pictures, not for more text. It is no slide: before it is projected, build it anew as `slide`.
+
 ## Rules
 | Code | Rule |
 |---|---|
-| PAG-01 | One format through the whole document: **slide** 1920 × 1080 for a meeting, **A4** 1240 × 1754 for reading and printing. Too much for a page: a further page, never a longer frame |
-| PAG-02 | Letters at these sizes or larger: title 52, main text 32, dense cells of a table or a map 24, source and page number 20. If it does not fit, words go or the page is divided. Letters are never made smaller |
-| PAG-03 | One statement a page, and the title says it as a sentence ("Customers leave because of cooking, not because of price"). About 85 words on a slide, 110 on A4; a map or a blueprint may carry more |
-| PAG-04 | A picture before words: chart, map, journey, tree, screen. A table only where single values are looked up; one page in five at most |
+| PAG-01 | One format through the whole document. Too much for a page: a further page, never a longer frame |
+| PAG-02 | Letters by format. **Report:** title 32, heads 20, main text and tables 16, source and page number 14. **Slide and A4:** title 52, main text 32, dense cells of a table or a map 24, source and page number 20. If it does not fit, words go or the page is divided. Letters are never made smaller |
+| PAG-03 | One statement a page, and the title says it as a sentence ("Customers leave because of cooking, not because of price"). About 85 words on a slide, 110 on A4, 190 in a report; a map or a blueprint may carry more |
+| PAG-04 | A picture before words: chart, map, journey, tree, screen. A table only where single values are looked up; one page in five at most, and in a review only behind the pictures |
 | PAG-05 | Every number, comparison and quote has its source at the foot. What is assumed says so on the page |
 | PAG-06 | The order leads to a decision: what is asked, why, the choice, what follows. What is not needed for it goes into an appendix |
 | PAG-07 | "It exports as PDF" is said after one export was opened, or it is said that this was not tried |
+| PAG-08 | **A finding stands beside its picture.** Each larger finding of a review has a page with the screen before and after, side by side, the place marked on it, what it does to people and what was changed. A new screen without an old one: the screen, large, and one sentence why |
+| PAG-09 | **The page is used.** Content reaches down to two thirds at least. Emptier: the picture grows, or two pages become one; no text is added to fill it |
+| PAG-10 | **Nobody has to look anything up.** No codes and no numbers of findings in captions, titles or running text ("(findings 6, 10, 15)"). Say the thing itself in words and show it. Numbers and codes stand in the full list at the end |
 
 **On a wall** letters are read from far away: New York City's guide to slide decks asks for 24 points when a deck is projected, which is 48 px on a page of 1920. Main text of 32 suits a screen, a call and a PDF. For a hall take the large kinds (statement, bars, line, quote, cards), and show a journey map or blueprint one part at a time.
 
@@ -236,10 +269,30 @@ A long frame that is scrolled for minutes, with letters of 12, is the usual resu
 | Now, next, later | `roadmap` |
 | One person through time: does, feels, touches, goes wrong, chance | `journey` |
 | Who does what behind it, where it fails | `blueprint` |
+| What was wrong and what it is now | `compare` |
 | A voice, a screen, three or four things side by side | `quote`, `picture`, `cards` |
 | Values that are looked up | `table` |
 
 Nothing measured: no `bars` and no `line`. A `map` or `canvas` from the team's own judgement says so in its source.
+
+## A design review on pages
+It is read like a presentation of a design, not like a test record.
+
+| Page | Holds |
+|---|---|
+| 1 | The conclusion in two sentences, what is good and stays, the new design as one large picture |
+| 2 to 4, at most 6 | One larger finding each, as `compare`. Several findings with one cause share a page |
+| next | The new way through: the screens in order, each with one line on what is better for the person |
+| next | What has to be decided, by whom |
+| Appendix | The full list with levels and codes, what was checked, what could not be judged |
+
+The screens are real: copies of the frames in the file, or exports. The pages carry no more than the reader needs to agree or object; whoever repairs works from the appendix or the tracker.
+
+| Weak | Strong |
+|---|---|
+| Nine pages, eight of them tables | Three pairs of screens, then one table at the end |
+| Under a screen: "Filter improved. (findings 3, 8, 12)" | Under a screen: "The filter stays while the list moves; before, people scrolled back up to change it" |
+| A table above, the lower half empty | Two screens of 850 wide, two lines under each |
 
 ## With the script
 Needs a connection that runs code in the file, and a yes for this file.
@@ -250,19 +303,21 @@ python scripts/pages.py build strategy.json --out parts/
 ```
 Run the parts in order in the same file; each is one call. They make a page of their own, named like the document, with real layers, colour variables, text styles, one component for the foot and PDF as export of every frame. A page of that name with something on it is not touched.
 
-What comes back as `over` does not fit: shorten or divide and build again. Then **look at every page**: whether a line cuts a word and whether the statement is right is seen, not computed.
+What comes back as `over` does not fit: shorten or divide and build again. `empty` names pages that are used by less than two thirds. Then **look at every page**: whether a line cuts a word and whether the statement is right is seen, not computed.
 
-**The file:** `name`, `format` (`slide` or `a4`), `font`, `colors` (`primary`, `tint`, `accent`, `ink`, `soft`, `line`, `good`, `bad`), `words` (the fixed words in the language of the document) and `pages`. Each page has `kind`, `title`, `source` and the fields that the example shows. Lists that are too long are divided evenly. On A4 one or two smaller parts may stand below the first: `"also": [{"kind": "bars", ...}]`.
+`compare` has `before` and `after`, each with `caption` and, best, `node`: the ID of a frame in the same file, which is copied into the page at the right size (the original is not touched). `marks` are places on it from 0 to 1: `{"x": 0.1, "y": 0.2, "w": 0.3, "h": 0.1}`. `points` (three at most) say what it does to people and what changed. `picture` takes `node` and `marks` too. Without `node` a marked empty place is drawn; what comes back as `no_picture` still needs one. `"about": "review"` in the file checks the pages against the order above.
+
+**The file:** `name`, `format` (`report`, `slide` or `a4`; without it `report`), `font`, `colors` (`primary`, `tint`, `accent`, `ink`, `soft`, `line`, `good`, `bad`), `words` (the fixed words in the language of the document) and `pages`. Each page has `kind`, `title`, `source` and the fields that the example shows. Lists that are too long are divided evenly. On A4 one or two smaller parts may stand below the first: `"also": [{"kind": "bars", ...}]`.
 
 **Without a connection that writes:** give the pages as text, title and picture of each, or a deck in the form that was asked for. Do not say that something is in Figma.
 
 ## A document that is already there
-`scripts/figma_document.js` reads the frames of a page in the file and names what is too long, too small, too full or cut off. It changes nothing. Then propose the pages; the old frame stays until somebody says that it may go.
+`scripts/figma_document.js` reads the frames of a page in the file and names what is too long, too small, too full, too empty, cut off, without a picture, or full of codes. Set `READ` to `slide` when it is projected. Letters inside copied screens are not counted. It changes nothing. Then propose the pages; the old frame stays until somebody says that it may go.
 
 ## As PDF
 In Figma: menu File, "Export frames to PDF", for all frames of the page. The names begin with 01, 02 …; look at the order of the finished file before it is sent.
 
-**Sources:** letters for a projected deck: NYC Mayor's Office for People with Disabilities, "Accessible Slide Decks" (24 points, one idea a slide, little text). The sizes, the number of words and "one table in five" are our own rules.
+**Sources:** letters for a projected deck: NYC Mayor's Office for People with Disabilities, "Accessible Slide Decks" (24 points, one idea a slide, little text). The other sizes, the number of words, "one table in five" and the order of a review are our own rules.
 
 ---
 
@@ -437,6 +492,52 @@ Rules with several conditions: `xnm-business-rules-decision-model`. The life of 
 
 ## Sources
 Given, when, then, and a result that can be seen from outside, not a record in a database: [Cucumber, Gherkin reference](https://cucumber.io/docs/gherkin/reference/). A test on each side of a limit is boundary value analysis, one of the black-box techniques of the [ISTQB Foundation Level](https://www.istqb.org/certifications/certified-tester-foundation-level). The IDs, the pages and the look before the hand-over are our own arrangement.
+
+---
+
+## File: `references/new-in-system.md`
+
+# A new function in a design system that is there
+
+The new part has to look as if it had always been there, and be the best page in the product. Both come from the same work: the system gives the material, the design gives the idea. A page made only of existing parts is correct and forgettable; a page with a look of its own is a foreign body.
+
+## What is fixed, what is open
+| From the system, unchanged | Open, and worth the work |
+|---|---|
+| Colours, type, spacing, corners, icons, buttons, bars, themes | What stands first, how large, and what is left out |
+| Places people know: where Back is, where messages come | The arrangement: the one large thing, the rhythm, the room around it |
+| Words and names of the product | The picture: an illustration, a map, a chart, a real object made for this function |
+| Warnings and their colours, always | The moment it is remembered by: arriving, finishing, turning a page |
+
+## Way
+1. **Look before drawing.** Open the three best finished screens of the product and name what makes them good: size of the largest thing, density, how pictures are used, how much is empty. The new part has to stand beside them.
+2. **List what the function needs,** and next to each: part that is there · variant · extension · new. New only when the first three fail at the task, with the reason.
+3. **Two or three ideas** that differ in what comes first and how it is told, all in the same system, each as one screen with real content. Not three colours. Rules: `xnm-art-direction`; arrangement: `xnm-visual-hierarchy-design`. Choose by the task and say why.
+4. **Give the new parts the most care.** Drawn to the end, in the colours of the system, one light and one line for all; every state; both themes. A drawing carries something: place, progress, meaning. Decoration goes.
+5. **Beside the originals.** One picture with an old screen on each side of the new one, same size. Can one tell which is new? By a wrong corner, grey or distance: correct it. By a better idea: right.
+6. **Check:** values against the system with `xnm-design-system-lint`; the look with `critique.md` of `xnm-visual-design-review`, on pictures.
+7. **New parts are a proposal** to whoever owns the system: name, reason, states, where else they could serve.
+
+**The gate. A new screen that looks like another product is not handed over.** Read these from two finished screens and from the new one, and compare values, not impressions:
+
+| Read | Must |
+|---|---|
+| Ground, panels, text, accent; theme | be the same variables, in the same theme |
+| Typeface, sizes, weights | come from the same steps; no size that stands nowhere else |
+| Corners, lines, shadows, transparency | have the same values |
+| Bars at the edge, Back, Close, main button | stand in the same place, same size, same part |
+| Distances and density | lie between the calmest and the fullest finished screen |
+| Icons and drawings | have the same line, weight and way of filling |
+
+One line differs without a written reason from the task: correct it, then build on. Beauty never comes from leaving the system.
+
+| Weak | Strong |
+|---|---|
+| A grid of equal cards, because the library has a card | One large picture of today's meal, the rest of the week small beneath it |
+| New pastel tones brought in for friendliness | New tones inside the illustration only; the page keeps the colours of the system |
+| "All parts from the library", nothing remembered | All parts from the library, one new drawing that explains the function at a glance |
+
+Order and limits are our own judgement. That people expect a product to work like what they know: Nielsen Norman Group, usability heuristic 4, "Consistency and standards".
 
 ---
 
@@ -1006,9 +1107,11 @@ Later, when writing is possible, the same files are the plan. Until then no sent
 
 ## File: `scripts/figma_document.js`
 
-// Reads a document that is already in a Figma file and says where it is no page: too long, letters too small, too full, cut off. Changes nothing.
+// Reads a document that is already in a Figma file and says where it is no page: too long, letters too small, too full, too empty, cut off, without a picture, full of codes. Changes nothing.
 // Run it with the tool that runs code in the file. IDS: frames to look at; empty: every frame that lies directly on the page PAGE (empty: the present page).
-const PAGE = '', IDS = [];
+// READ: 'report' (each person reads it on a screen, main text about 16) or 'slide' (projected). Letters inside copied screens (frames named "Screen: ...") are not counted.
+const PAGE = '', IDS = [], READ = 'report';
+const LEAST = READ === 'slide' ? 20 : 14, MANY = READ === 'slide' ? 170 : 380, CODE = /[(\[](?:[^()\[\]]*[^\p{L}])?(?:nos?\.?|nr\.?|#|findings?|issues?|errors?|defects?|lỗi|mục|befunde?|fehler)\s*#?\d+(?:\s*(?:,|–|-|and|và|und)\s*\d+)*[^()\[\]]*[)\]]/iu;
 if (PAGE) await figma.setCurrentPageAsync(await figma.getNodeByIdAsync(PAGE));
 const frames = IDS.length ? await Promise.all(IDS.map(i => figma.getNodeByIdAsync(i))) : figma.currentPage.children.filter(n => n.type === 'FRAME' || n.type === 'SECTION'), out = [];
 for (const f of frames) {
@@ -1016,19 +1119,26 @@ for (const f of frames) {
   const tall = f.height > f.width, unit = (tall ? 1240 : 1920) / f.width, long = f.height / f.width, say = [];     // letters are compared as if the page were 1920 or 1240 wide
   if (long > 1.6) say.push('PAG-01 ' + Math.round(f.width) + ' x ' + Math.round(f.height) + ': ' + (long / 1.414).toFixed(1) + ' A4 pages in one frame; divide it');
   else if (f.width / f.height > 2.4) say.push('PAG-01 ' + (f.width / f.height / 1.778).toFixed(1) + ' slides side by side in one frame; divide it');
-  let words = 0, small = 0, least = null, cut = 0; const box = f.absoluteBoundingBox;
+  let words = 0, small = 0, least = null, cut = 0, codes = 0, low = 0; const box = f.absoluteBoundingBox;
+  const inScreen = n => { for (let q = n.parent; q && q !== f; q = q.parent) if (q.name.startsWith('Screen: ')) return true; return false; };
+  const shows = f.findOne(n => n.visible && (n.name.startsWith('Screen: ') || n.type === 'VECTOR' && n.width > 200 || Array.isArray(n.fills) && n.fills.some(p => p.type === 'IMAGE' && p.visible !== false) && n.width * n.height > f.width * f.height * .04));
+  for (const n of f.findAll(n => n.visible && !('children' in n) || n.name.startsWith('Screen: '))) { const b = n.absoluteBoundingBox; if (b && box && b.y + b.height < box.y + box.height * .94) low = Math.max(low, (b.y + b.height - box.y) / box.height); }
   for (const t of f.findAllWithCriteria({types: ['TEXT']})) {
-    if (!t.visible || !t.characters.trim()) continue;
+    if (!t.visible || !t.characters.trim() || inScreen(t)) continue;
+    if (CODE.test(t.characters)) codes++;
     words += t.characters.trim().split(/\s+/).length;
-    for (const g of t.getStyledTextSegments(['fontSize'])) { const s = g.fontSize * unit; if (s < 20) small++; if (!least || s < least.size) least = {size: Math.round(s * 10) / 10, text: g.characters.trim().slice(0, 40), id: t.id}; }
+    for (const g of t.getStyledTextSegments(['fontSize'])) { const s = g.fontSize * unit; if (s < LEAST - .01) small++; if (!least || s < least.size) least = {size: Math.round(s * 10) / 10, text: g.characters.trim().slice(0, 40), id: t.id}; }
     const b = t.absoluteBoundingBox; if (b && box && (b.x + b.width > box.x + box.width + 2 || b.y + b.height > box.y + box.height + 2 || b.x < box.x - 2 || b.y < box.y - 2)) cut++;
   }
-  if (small) say.push('PAG-02 ' + small + ' texts below 20 px (measured on a page ' + (tall ? 1240 : 1920) + ' wide); the smallest: ' + least.size + ' "' + least.text + '" ' + least.id);
-  if (words > (tall ? 260 : 170)) say.push('PAG-03 ' + words + ' words on one page');
+  if (small) say.push('PAG-02 ' + small + ' texts below ' + LEAST + ' px (measured on a page ' + (tall ? 1240 : 1920) + ' wide); the smallest: ' + least.size + ' "' + least.text + '" ' + least.id);
+  if (words > (tall ? 260 : MANY)) say.push('PAG-03 ' + words + ' words on one page');
+  if (low && low < .62 && long <= 1.6) say.push('PAG-09 content ends at ' + Math.round(low * 100) + ' % of the height; a larger picture, or two pages in one');
+  if (codes) say.push('PAG-10 ' + codes + ' texts send the reader to look up a number; say and show the thing itself');
   if (cut) say.push('PAG-01 ' + cut + ' texts reach over the edge');
-  out.push({id: f.id, name: f.name, size: Math.round(f.width) + ' x ' + Math.round(f.height), words, smallest: least && least.size, findings: say});
+  out.push({id: f.id, name: f.name, size: Math.round(f.width) + ' x ' + Math.round(f.height), words, smallest: least && least.size, picture: !!shows, findings: say});
 }
-return {pages: out.length, good: out.filter(x => x.findings && !x.findings.length).length, look_at: out.filter(x => !x.findings || x.findings.length)};
+const bare = out.filter(x => x.picture === false).length;
+return {pages: out.length, without_picture: bare, note: bare * 2 > out.length ? 'PAG-04 more than half of the pages show no picture' : '', good: out.filter(x => x.findings && !x.findings.length).length, look_at: out.filter(x => !x.findings || x.findings.length)};
 
 ---
 
@@ -1172,7 +1282,7 @@ return {page: page.id, made, over, missing};
 
 ## File: `scripts/figma_pages.js`
 
-// Builds a document in a Figma design file as pages: 1920 x 1080 (slides) or 1240 x 1754 (A4). Real layers, colour variables, text styles, one component for the foot.
+// Builds a document in a Figma design file as pages: 1920 x 1080 (report with small letters, or slides) or 1240 x 1754 (A4). Real layers, colour variables, text styles, one component for the foot.
 // Made ready by pages.py, which puts the content in place of DECK and FROM. Needs a tool that runs code in the file and may write. Writes only into a page of its own.
 const D = /*DECK*/null, FROM = /*FROM*/0;
 const [W, H] = D.format === 'a4' ? [1240, 1754] : [1920, 1080], M = 72, CW = W - 2 * M;
@@ -1182,6 +1292,8 @@ const pick = (...s) => s.find(x => have.includes(x)); const R = pick('Regular', 
 if (!R || !B) throw new Error('The font ' + FAM + ' is not here in regular and bold. Name another in "font".');
 await figma.loadFontAsync({family: FAM, style: R}); await figma.loadFontAsync({family: FAM, style: B});
 const ROLE = {cover: [96, 1], big: [76, 1], title: [52, 1], number: [88, 1], head: [36, 1], body: [32, 0], strong: [32, 1], cell: [24, 0], cellhead: [24, 1], note: [20, 0]};
+if (D.format === 'report') Object.assign(ROLE, {cover: [72, 1], big: [36, 1], title: [32, 1], number: [48, 1], head: [20, 1], body: [16, 0], strong: [16, 1], cell: [16, 0], cellhead: [16, 1], note: [14, 0]});
+const HB = Math.round(ROLE.body[0] * .6);      // half a line of main text
 // page, variables, styles
 let page = figma.root.children.find(p => p.name === D.name);
 if (page && FROM === 0) { await figma.setCurrentPageAsync(page); if (page.children.length) throw new Error('A page "' + D.name + '" with content is there already. Take another name, nothing was changed.'); }
@@ -1214,6 +1326,13 @@ const Path = (p, pts, c, w, h, sw, n, d) => Svg(p, '<path d="M' + pts.map(q => q
 const even = t => { const w = t.width, h = t.height; if (h < t.fontSize * 1.8) return t; let q = w; while (q > w * .5) { t.resize(q - 40, t.height); if (t.height > h + 2) { t.resize(q, h); break; } q -= 40; } return t; };
 const Icon = (p, k, s, c, o) => Svg(p, ICON[k] || ICON.idea, s, s, c, Object.assign({n: 'Icon ' + k}, o));
 const fmt = v => typeof v === 'number' ? String(Math.round(v * 100) / 100) : v;
+// a screen: a copy of a frame of this file where its ID is given, otherwise a marked empty place. The original is not touched.
+const SRC = {}, blank = [];
+for (const s of D.pages) for (const q of [s, s.before, s.after]) if (q && q.node && !SRC[q.node]) SRC[q.node] = await figma.getNodeByIdAsync(q.node);
+function Shot(p, w, h, q) { const n = q.node && SRC[q.node], f = figma.createFrame(); f.cornerRadius = 12; f.clipsContent = true;
+  if (n && 'clone' in n && n.width) { const c = n.type === 'COMPONENT' ? n.createInstance() : n.clone(), k = Math.min(w / c.width, h / c.height); f.name = 'Screen: ' + q.caption; f.fills = []; f.appendChild(c); c.rescale(k); f.resize(Math.max(1, c.width), Math.max(1, c.height)); c.x = 0; c.y = 0; f.strokes = [C('line')]; f.strokeWeight = 2; }
+  else { f.name = 'Put the picture here: ' + q.caption; f.resize(w, h); f.fills = [C('tint')]; f.strokes = [C('line')]; f.strokeWeight = 3; f.dashPattern = [12, 10]; blank.push(q.caption); T(f, q.caption, 'body', {x: 40, y: h / 2 - HB, w: w - 80, a: 'CENTER', c: 'soft'}); }
+  for (const m of q.marks || []) Box(f, m.x * f.width, m.y * f.height, m.w * f.width, m.h * f.height, null, {s: 'accent', sw: 5, r: 8, n: 'Mark'}); return place(f, p); }
 // the foot, once as a component
 let foot = page.findOne(n => n.type === 'COMPONENT' && n.name === 'Page foot');
 if (!foot) { foot = figma.createComponent(); foot.name = 'Page foot'; foot.layoutMode = 'HORIZONTAL'; foot.resize(CW, 30); foot.primaryAxisSizingMode = 'FIXED'; foot.counterAxisSizingMode = 'AUTO'; foot.itemSpacing = 40; foot.fills = []; page.appendChild(foot); foot.x = -CW - 200; foot.y = 0;
@@ -1223,13 +1342,13 @@ const prop = Object.keys(foot.componentPropertyDefinitions);
 const cells = (n, gap, w = CW) => (w - gap * (n - 1)) / n, tall = H > W;
 const KIND = {
   statement(b, h, s) { even(T(b, s.text, 'big', {c: 'primary', w: CW})); if (s.numbers) { const r = A(b, tall ? 'V' : 'H', {n: 'Numbers', g: 32, grow: 1}); const m = s.numbers.map(x => { const c = A(r, 'V', {n: x.label, g: 8, p: 36, f: 'tint', r: 20, grow: 1}); T(c, x.value, 'number', {c: 'accent'}); T(c, x.label, 'body'); return c; }); if (!tall) m.forEach(c => { c.layoutSizingVertical = 'FILL'; }); } },
-  bars(b, h, s) { const n = s.items.length, step = Math.max(56, Math.min((h - 10) / n, 170)), lw = CW * (tall ? .34 : .28), max = Math.max(...s.items.map(x => x.value)), p = Plot(b, CW, step * n, 'Bar chart'); s.items.forEach((x, i) => { const y = i * step, bh = Math.min(step * .6, 92), w = (CW - lw - 200) * x.value / max; T(p, x.label, 'body', {x: 0, y: y + step / 2 - 19, w: lw - 28}); Box(p, lw, y + (step - bh) / 2, w, bh, x.mark ? 'accent' : 'primary', {r: 6, n: 'Bar ' + x.label}); T(p, fmt(x.value) + (s.unit || ''), 'strong', {x: lw + w + 18, y: y + step / 2 - 19, c: x.mark ? 'accent' : 'ink'}); }); },
+  bars(b, h, s) { const n = s.items.length, step = Math.max(56, Math.min((h - 10) / n, 170)), lw = CW * (tall ? .34 : .28), max = Math.max(...s.items.map(x => x.value)), p = Plot(b, CW, step * n, 'Bar chart'); s.items.forEach((x, i) => { const y = i * step, bh = Math.min(step * .6, 92), w = (CW - lw - 200) * x.value / max; T(p, x.label, 'body', {x: 0, y: y + step / 2 - HB, w: lw - 28}); Box(p, lw, y + (step - bh) / 2, w, bh, x.mark ? 'accent' : 'primary', {r: 6, n: 'Bar ' + x.label}); T(p, fmt(x.value) + (s.unit || ''), 'strong', {x: lw + w + 18, y: y + step / 2 - HB, c: x.mark ? 'accent' : 'ink'}); }); },
   line(b, h, s) { const L = 90, r = 260, ph = Math.min(h, tall ? 800 : h), w = CW - L - r, hh = ph - 70, p = Plot(b, CW, ph, 'Line chart'), v = s.series.flatMap(x => x.values), top = s.max || Math.max(...v) * 1.1, X = i => L + w * i / (s.x.length - 1), Y = q => 10 + (hh - 10) * (1 - q / top);
     for (let i = 0; i <= 4; i++) { const q = top * i / 4; Line(p, L, Y(q), L + w, Y(q), 'line'); T(p, fmt(Math.round(q * 10) / 10) + (s.unit || ''), 'note', {x: 0, y: Y(q) - 13, c: 'soft', w: L - 14, a: 'RIGHT'}); } s.x.forEach((t, i) => T(p, t, 'note', {x: X(i) - 80, y: hh + 24, w: 160, a: 'CENTER', c: 'soft'}));
     for (const x of s.series) { const c = x.mark ? 'accent' : 'primary'; Path(p, x.values.map((q, i) => [X(i), Y(q)]), c, CW, ph, x.mark ? 8 : 5, x.name); x.values.forEach((q, i) => Dot(p, X(i), Y(q), 18, c)); T(p, fmt(x.values.at(-1)) + (s.unit || ''), 'head', {x: L + w + 24, y: Y(x.values.at(-1)) - 40, w: r - 24, c}); T(p, x.name, 'cellhead', {x: L + w + 24, y: Y(x.values.at(-1)) + 8, w: r - 24, c}); } },
   map(b, h, s) { const w = Math.min(CW, tall ? CW : h * 1.75), hh = tall ? Math.min(h, w) : h, p = Plot(b, CW, hh, 'Map'), x0 = (CW - w) / 2; Box(p, x0, 34, w, hh - 74, 'tint', {r: 16, n: 'Field'}); const cx = x0 + w / 2, t = 34, d = hh - 74; Line(p, cx, t, cx, t + d, 'line', {w: 3}); Line(p, x0, t + d / 2, x0 + w, t + d / 2, 'line', {w: 3});
     T(p, s.y[1], 'cellhead', {x: cx - 300, y: 0, w: 600, a: 'CENTER', c: 'soft'}); T(p, s.y[0], 'cellhead', {x: cx - 300, y: hh - 32, w: 600, a: 'CENTER', c: 'soft'}); T(p, s.x[0], 'cellhead', {x: x0 + 20, y: t + d / 2 + 10, w: 240, c: 'soft'}); T(p, s.x[1], 'cellhead', {x: x0 + w - 260, y: t + d / 2 + 10, w: 240, a: 'RIGHT', c: 'soft'});
-    for (const q of s.points) { const px = x0 + 60 + (w - 120) * q.x, py = t + 40 + (d - 80) * (1 - q.y); if (q.from) { const fx = x0 + 60 + (w - 120) * q.from[0], fy = t + 40 + (d - 80) * (1 - q.from[1]); Line(p, fx, fy, px, py, 'accent', {w: 5, d: 1}); Dot(p, fx, fy, 30, 'paper', {s: 'accent'}); } Dot(p, px, py, q.us ? 56 : 34, q.us ? 'accent' : 'primary', {n: q.name}); const left = q.x > .72; T(p, q.name, q.us ? 'strong' : 'body', {x: left ? px - 340 : px + (q.us ? 40 : 28), y: py - 19, w: 300, a: left ? 'RIGHT' : 'LEFT', c: q.us ? 'accent' : 'ink'}); } },
+    for (const q of s.points) { const px = x0 + 60 + (w - 120) * q.x, py = t + 40 + (d - 80) * (1 - q.y); if (q.from) { const fx = x0 + 60 + (w - 120) * q.from[0], fy = t + 40 + (d - 80) * (1 - q.from[1]); Line(p, fx, fy, px, py, 'accent', {w: 5, d: 1}); Dot(p, fx, fy, 30, 'paper', {s: 'accent'}); } Dot(p, px, py, q.us ? 56 : 34, q.us ? 'accent' : 'primary', {n: q.name}); const left = q.x > .72; T(p, q.name, q.us ? 'strong' : 'body', {x: left ? px - 340 : px + (q.us ? 40 : 28), y: py - HB, w: 300, a: left ? 'RIGHT' : 'LEFT', c: q.us ? 'accent' : 'ink'}); } },
   canvas(b, h, s) { const L = 90, r = tall ? 40 : 40, w = CW - L - r, ph = Math.min(h, 900), hh = ph - 110, p = Plot(b, CW, ph, 'Strategy canvas'), n = s.factors.length, X = i => L + w * (i + .5) / n, Y = q => 66 + (hh - 80) * (1 - q / 5); T(p, D.words?.high || 'high', 'note', {x: 0, y: Y(5) - 13, c: 'soft', w: 76}); T(p, D.words?.low || 'low', 'note', {x: 0, y: Y(0) - 13, c: 'soft', w: 76});
     s.factors.forEach((f, i) => { Line(p, X(i), Y(5), X(i), Y(0), 'line'); T(p, f, 'cellhead', {x: X(i) - w / n / 2 + 6, y: hh + 8, w: w / n - 12, a: 'CENTER'}); }); let lx = L; const them = s.series.filter(x => !x.us && !x.next); for (const x of s.series) { const c = x.us ? 'accent' : x.next ? 'good' : them.indexOf(x) % 2 ? 'primary' : 'soft'; Path(p, x.values.map((q, i) => [X(i), Y(q)]), c, CW, ph, x.us || x.next ? 7 : 4, x.name, !x.us && !x.next); x.values.forEach((q, i) => Dot(p, X(i), Y(q), x.us || x.next ? 24 : 16, c)); Box(p, lx, 12, 40, 8, c, {r: 4, n: 'Key'}); const t = T(p, x.name, 'cellhead', {x: lx + 52, y: 0, c, hug: 1}); lx += 52 + t.width + 48; } },
   targets(b, h, s) { const n = s.items.length, step = Math.max(180, Math.min(h / n, 270)), p = Plot(b, CW, step * n, 'From today to the target'); s.items.forEach((x, i) => { const y = i * step, m = x.max || 100, w = CW - 40, X = v => 20 + w * v / m, u = x.unit || ''; T(p, x.label, 'strong', {x: 0, y, w: CW}); const ly = y + step * .62; Box(p, 20, ly - 6, w, 12, 'tint', {r: 6, n: 'Scale'}); Box(p, Math.min(X(x.from), X(x.to)), ly - 6, Math.abs(X(x.to) - X(x.from)), 12, 'accent', {r: 6, n: 'Way'}); Dot(p, X(x.from), ly, 34, 'paper', {s: 'primary', sw: 6, n: 'Today'}); Dot(p, X(x.to), ly, 40, 'accent', {n: 'Target'});
@@ -1241,7 +1360,10 @@ const KIND = {
   tree(b, h, s) { const n = s.branches.length, gap = 28, w = cells(n, gap), p = Plot(b, CW, 100, 'Tree'), rw = Math.min(CW * .62, 980); const root = A(p, 'V', {n: 'Goal', p: 28, f: 'primary', r: 16, x: (CW - rw) / 2, y: 0, w: rw}); T(root, s.root, 'head', {c: 'paper', a: 'CENTER'}); let low = 0; const y0 = root.height, y1 = y0 + 64, mid = y0 + 32; Line(p, CW / 2, y0, CW / 2, mid, 'soft', {w: 4}); if (n > 1) Line(p, w / 2, mid, CW - w / 2, mid, 'soft', {w: 4});
     s.branches.forEach((x, i) => { const X = i * (w + gap); Line(p, X + w / 2, mid, X + w / 2, y1, 'soft', {w: 4}); const c = A(p, 'V', {n: x.label, p: 24, f: 'tint', r: 14, x: X, y: y1, w}); T(c, x.label, 'strong', {c: 'primary', a: 'CENTER'}); let y = y1 + c.height + 20; for (const t of x.leaves || []) { const q = A(p, 'V', {n: t, p: 20, s: 'line', f: 'paper', r: 12, x: X, y, w}); T(q, t, w > 420 ? 'body' : 'cell', {a: 'CENTER'}); y += q.height + 18; } low = Math.max(low, y); }); p.resize(CW, low); },
   quote(b, h, s) { const d = tall ? 200 : 340, r = A(b, 'H', {n: 'Quote', g: tall ? 40 : 72, grow: 1, mid: 1}), f = Plot(r, d, d, 'Person'); Dot(f, d / 2, d / 2, d, 'tint'); Icon(f, 'person', d * .6, 'primary', {x: d * .2, y: d * .19}); const t = A(r, 'V', {n: 'Words', g: 24, grow: 1}); T(t, '“' + s.text + '”', tall ? 'head' : 'big', {c: 'primary'}); T(t, s.who, 'body', {c: 'soft'}); },
-  picture(b, h, s) { const r = A(b, tall ? 'V' : 'H', {n: 'Picture and points', g: 48, grow: 1}), w = tall ? CW : CW * .62, f = figma.createFrame(); f.name = 'Put the picture here: ' + s.caption; f.resize(w, tall ? h * .55 : h - 10); f.fills = [C('tint')]; f.strokes = [C('line')]; f.strokeWeight = 3; f.dashPattern = [12, 10]; f.cornerRadius = 16; r.appendChild(f); T(f, s.caption, 'body', {x: 40, y: f.height / 2 - 20, w: w - 80, a: 'CENTER', c: 'soft'}); const q = A(r, 'V', {n: 'Points', g: 28, grow: 1}); s.points.forEach((t, i) => { const l = A(q, 'H', {n: t, g: 22, grow: 1}); const m = Plot(l, 52, 52, 'Mark'); Dot(m, 26, 26, 52, 'accent'); T(m, i + 1, 'cellhead', {x: 0, y: 11, w: 52, a: 'CENTER', c: 'paper'}); T(l, t, 'body'); }); },
+  picture(b, h, s) { const r = A(b, tall ? 'V' : 'H', {n: 'Picture and points', g: 48, grow: 1}), w = tall ? CW : CW * (D.format === 'report' ? .74 : .62); Shot(r, w, tall ? h * .55 : h - 10, s); const q = A(r, 'V', {n: 'Points', g: 28, grow: 1}); s.points.forEach((t, i) => { const l = A(q, 'H', {n: t, g: 22, grow: 1}); const m = Plot(l, 52, 52, 'Mark'); Dot(m, 26, 26, 52, 'accent'); T(m, i + 1, 'cellhead', {x: 0, y: 11, w: 52, a: 'CENTER', c: 'paper'}); T(l, t, 'body'); }); },
+  compare(b, h, s) { const g = 40, w = tall ? CW : cells(2, g), line = ROLE.body[0] * 1.3, text = (s.points || []).length ? line * 2 * s.points.length + 24 : 0, ph = Math.max(160, tall ? (h - text) / 2 - line * 4 : h - text - line * 4), r = A(b, tall ? 'V' : 'H', {n: 'Before and after', g, grow: 1}); if (!tall) r.counterAxisAlignItems = 'MIN';
+    for (const [k, c] of [['before', 'bad'], ['after', 'good']]) { const q = A(r, 'V', {n: k, g: 12, grow: 1}); T(q, D.words?.[k] || (k === 'before' ? 'Before' : 'After'), 'head', {c}); Shot(q, w, ph, s[k]); T(q, s[k].caption, 'body'); }
+    if (text) { const q = A(b, 'V', {n: 'What it means', g: 10, grow: 1}); s.points.forEach(t => T(q, t, 'body')); } },
   table(b, h, s) { const t = A(b, 'V', {n: 'Table', g: 0, grow: 1}); [s.head, ...s.rows].forEach((row, i) => { const r = A(t, 'H', {n: i ? 'Row ' + i : 'Head', g: 24, px: 20, py: 18, f: i ? (i % 2 ? 'paper' : 'tint') : 'primary', grow: 1}); row.forEach((x, k) => T(r, x, i && k ? 'cell' : 'cellhead', {c: i ? 'ink' : 'paper'})); }); },
   journey(b, h, s) { const L = 168, g = 14, n = s.phases.length, w = (CW - L - g * n) / n, p = Plot(b, CW, h, 'Journey map'), X = i => L + g + i * (w + g), wd = Object.assign({does: 'Does', feels: 'Feels', touch: 'Touches', pain: 'Goes wrong', chance: 'Chance', assumed: 'assumed'}, D.words); let y = 0;
     const lab = (t, yy) => T(p, t, 'cellhead', {x: 0, y: yy, w: L - 10, c: 'soft'}); let top = 0; const heads = s.phases.map((x, i) => { const c = A(p, 'V', {n: 'Phase ' + x.name, p: 16, f: 'primary', r: 12, x: X(i), y: 0, w}); T(c, x.name, 'strong', {c: 'paper'}); top = Math.max(top, c.height); return c; }); heads.forEach(c => { c.layoutSizingVertical = 'FIXED'; c.resize(w, top); }); y = top + 14;
@@ -1259,9 +1381,9 @@ for (let i = FROM; i < D.pages.length; i++) { if (D.upto !== undefined && i >= D
   if (s.kind === 'cover') { f.fills = [C('primary')]; f.primaryAxisAlignItems = 'SPACE_BETWEEN'; f.paddingTop = f.paddingBottom = 110; for (const [d, o] of [[980, .06], [660, .08], [340, .12]]) { const e = figma.createEllipse(); e.resize(d, d); e.fills = [C('paper')]; e.opacity = o; e.name = 'Ring'; f.appendChild(e); e.layoutPositioning = 'ABSOLUTE'; e.x = W - 300 - d / 2; e.y = H * (tall ? .24 : .5) - d / 2; } T(f, s.by || '', 'body', {c: 'paper'}); const c = A(f, 'V', {n: 'Title', g: 32, grow: 1}); Box(c, undefined, undefined, 120, 12, 'accent', {r: 6, n: 'Mark'}); even(T(c, s.title, 'cover', {c: 'paper', w: CW * (tall ? 1 : .72)})); if (s.sub) even(T(c, s.sub, 'head', {c: 'paper', w: CW * (tall ? 1 : .66)})); T(f, s.date || '', 'body', {c: 'paper'}); report.push({page: i + 1, over: 0}); continue; }
   f.fills = [C('paper')]; T(f, s.title, 'title', {c: 'ink', n: 'Title'}); const b = A(f, 'V', {n: 'Body', g: 40, grow: 1, tall: 1}); const ft = foot.createInstance(); f.appendChild(ft); ft.layoutSizingHorizontal = 'FILL'; ft.setProperties({[prop.find(x => x.startsWith('source'))]: s.source || ' ', [prop.find(x => x.startsWith('page'))]: String(i + 1)}); const more = s.also || [], room = b.height - (s.note ? 60 : 0); KIND[s.kind](b, more.length ? room / (more.length + 1) : room, s); more.forEach((x, n) => { T(b, x.title, 'head', {c: 'ink'}); const left = room - b.children.reduce((q, c) => q + c.height + b.itemSpacing, 0); KIND[x.kind](b, Math.max(120, left / (more.length - n)), x); }); if (s.note) T(b, s.note, 'body', {c: 'soft', n: 'Note'});
   if (!tall && !['line', 'map', 'canvas'].includes(s.kind)) b.primaryAxisAlignItems = 'CENTER'; 
-  const used = b.children.reduce((q, c) => q + c.height, 0) + b.itemSpacing * (b.children.length - 1); report.push({page: i + 1, over: Math.max(0, Math.round(used - b.height))}); }
+  const used = b.children.reduce((q, c) => q + c.height, 0) + b.itemSpacing * (b.children.length - 1); report.push({page: i + 1, over: Math.max(0, Math.round(used - b.height)), full: Math.round(used / b.height * 100)}); }
 for (const [t, id] of late) if (!t.removed) await t.setTextStyleIdAsync(id);
-return {page: page.id, frames: made, over: report.filter(x => x.over > 2), note: 'over = pixels that do not fit: shorten or divide that page, never make the letters smaller'};
+return {page: page.id, frames: made, over: report.filter(x => x.over > 2), empty: report.filter(x => x.full < 67), no_picture: blank, note: 'over = pixels that do not fit: shorten or divide that page, never make the letters smaller. empty = less than two thirds used: a larger picture, or two pages in one. no_picture = still needs its screen'};
 
 ---
 
@@ -2654,14 +2776,16 @@ import argparse, copy, json, pathlib, re, sys
 
 HERE, SIZE = pathlib.Path(__file__).resolve().parent, 46000                          # a tool takes about 50 000 letters of code in one call
 NEEDS = {"cover": (), "statement": ("text",), "bars": ("items",), "line": ("x", "series"), "map": ("x", "y", "points"), "canvas": ("factors", "series"), "targets": ("items",), "tradeoffs": ("items",), "cards": ("items",),
-         "choice": ("yes", "no"), "roadmap": ("lanes",), "tree": ("root", "branches"), "quote": ("text", "who"), "picture": ("caption", "points"), "table": ("head", "rows"), "journey": ("phases",), "blueprint": ("steps",)}
+         "choice": ("yes", "no"), "roadmap": ("lanes",), "tree": ("root", "branches"), "quote": ("text", "who"), "picture": ("caption", "points"), "compare": ("before", "after"), "table": ("head", "rows"), "journey": ("phases",), "blueprint": ("steps",)}
 MOST = {"bars": ("items", 8, 12), "targets": ("items", 4, 6), "tradeoffs": ("items", 4, 6), "cards": ("items", 4, 4), "roadmap": ("lanes", 4, 3), "tree": ("branches", 5, 3), "table": ("rows", 6, 10), "journey": ("phases", 5, 3), "blueprint": ("steps", 5, 3)}   # list, most on a slide, most on an A4 page
+ROOMY = {"table": 14, "bars": 12, "cards": 5}                                      # a report has small letters: more entries on a page
 FIELDS = {"bars": ("items", ("label", "value")), "targets": ("items", ("label", "from", "to")), "tradeoffs": ("items", ("left", "right", "at")), "cards": ("items", ("title",)), "roadmap": ("lanes", ("name", "items")), "tree": ("branches", ("label",)),
           "journey": ("phases", ("name", "feels")), "blueprint": ("steps", ("name",)), "map": ("points", ("name", "x", "y")), "line": ("series", ("name", "values")), "canvas": ("series", ("name", "values"))}
 CELL = {"journey": 14, "blueprint": 11, "table": 12, "tree": 9, "roadmap": 14, "cards": 24}                             # most words in one cell
 WORDS_IN = {"text", "title", "label", "does", "pain", "chance", "customer", "front", "back", "support", "why", "note", "caption", "name", "left", "right", "who", "root"}
 BELOW = ("statement", "bars", "line", "map", "canvas", "targets", "tradeoffs", "cards", "choice", "roadmap", "tree", "quote", "table")         # may stand below another part on an A4 page
 PICTURED = set(NEEDS) - {"cover", "statement", "quote", "table", "choice"}
+LOOK_UP = re.compile(r"[(\[](?:[^()\[\]]*\W)?(?:nos?\.?|nr\.?|#|findings?|issues?|errors?|defects?|lỗi|mục|befunde?|fehler)\s*#?\d+(?:\s*(?:,|–|-|and|và|und)\s*\d+)*[^()\[\]]*[)\]]|\b[A-Z]{2,5}-\d{1,3}\b", re.I)   # "(findings 6, 10)", "PAG-04": the reader has to look it up
 FIGURE = re.compile(r"\d+(?:[.,]\d+)?\s?%|\b\d+ (?:of|in|von|trên) \d+\b", re.I)
 
 
@@ -2682,8 +2806,8 @@ def load(path):
 def valid(d):
     if not isinstance(d, dict) or not d.get("name") or not isinstance(d.get("pages"), list) or not d["pages"]:
         raise Wrong('the file needs "name" and a list "pages"')
-    if d.setdefault("format", "slide") not in ("slide", "a4"):
-        raise Wrong('format is "slide" (1920 x 1080) or "a4" (1240 x 1754)')
+    if d.setdefault("format", "report") not in ("report", "slide", "a4"):
+        raise Wrong('format is "report" (1920 x 1080, small letters), "slide" (1920 x 1080, projected) or "a4" (1240 x 1754)')
     for i, p in enumerate(d["pages"], 1):
         more = p.get("also", []) if isinstance(p, dict) else []
         if more and (d["format"] != "a4" or not isinstance(more, list) or len(more) > 2 or p.get("kind") == "cover"):
@@ -2703,6 +2827,13 @@ def valid(d):
                 for k in need:
                     if not isinstance(x, dict) or x.get(k) is None:
                         raise Wrong('page %d (%s): every entry of "%s" needs "%s"' % (i, kind, name, k))
+        if kind == "compare" and any(not isinstance(p[k], dict) or not p[k].get("caption") for k in ("before", "after")):
+            raise Wrong('page %d (compare): "before" and "after" each need a "caption"' % i)
+        if kind in ("picture", "compare"):
+            for x in ([p] if kind == "picture" else [p["before"], p["after"]]):
+                for m in x.get("marks", []):
+                    if not isinstance(m, dict) or any(not isinstance(m.get(k), (int, float)) or not 0 <= m[k] <= 1 for k in "xywh"):
+                        raise Wrong('page %d (%s): a mark needs "x", "y", "w" and "h" from 0 to 1' % (i, kind))
         if kind in ("line", "canvas"):
             n = len(p["x"] if kind == "line" else p["factors"])
             for x in p["series"]:
@@ -2725,7 +2856,7 @@ def divide(d):
             out.append(p)
             continue
         name, slide, a4 = MOST[p["kind"]]
-        most, rows = a4 if d["format"] == "a4" else slide, p[name]
+        most, rows = a4 if d["format"] == "a4" else ROOMY.get(p["kind"], slide) if d["format"] == "report" else slide, p[name]
         parts = -(-len(rows) // most)
         size, more, at = len(rows) // parts, len(rows) % parts, 0                       # evenly: 6 become 3 and 3, not 5 and 1
         for i in range(parts):
@@ -2740,7 +2871,7 @@ def texts(x, key=""):
     """(name of the field, text) of everything that is read on a page"""
     if isinstance(x, dict):
         for k, v in x.items():
-            if k not in ("kind", "also", "source", "icon", "touch", "fail", "wait", "basis", "unit"):
+            if k not in ("kind", "also", "source", "icon", "touch", "fail", "wait", "basis", "unit", "node"):
                 yield from texts(v, k)
     elif isinstance(x, list):
         for v in x:
@@ -2758,17 +2889,17 @@ def check(d):
         kind, all_text = p["kind"], list(texts(p))
         if count(p["title"]) > 16:
             say(i, "PAG-02", "title with %d words; 16 at most, one statement" % count(p["title"]))
-        limit, total = {"journey": 170, "blueprint": 170, "table": 130, "tree": 110, "roadmap": 110}.get(kind, 85) * (1.3 if d["format"] == "a4" else 1), sum(count(t) for k, t in all_text if t != p["title"])
+        limit, total = {"journey": 170, "blueprint": 170, "table": 130, "tree": 110, "roadmap": 110}.get(kind, 85) * {"a4": 1.3, "report": 2.2}.get(d["format"], 1), sum(count(t) for k, t in all_text if t != p["title"])
         if total > limit:
             say(i, "PAG-03", "%d words beside the title; about %d fit and are read" % (total, limit))
-        cell = CELL.get(kind)
+        cell = CELL.get(kind, 0) * (2 if d["format"] == "report" else 1)
         if cell:
             for k, t in all_text:
                 if count(t) > cell and t not in (p["title"], p.get("note")):
                     say(i, "PAG-03", "'%s...' has %d words; %d at most in one field here" % (" ".join(t.split()[:4]), count(t), cell))
         if whole.get("also") and kind in MOST and len(p[MOST[kind][0]]) > MOST[kind][2]:
             say(i, "PAG-03", "%d entries in a part that shares its page; give it a page of its own" % len(p[MOST[kind][0]]))
-        if kind == "table" and len(p["head"]) > (6 if d["format"] == "slide" else 4):
+        if kind == "table" and len(p["head"]) > (4 if d["format"] == "a4" else 6):
             say(i, "PAG-04", "%d columns: divide, or show what matters as a picture" % len(p["head"]))
         if kind == "map" and len(p["points"]) > 9:
             say(i, "PAG-03", "%d points; nine at most can be told apart" % len(p["points"]))
@@ -2776,6 +2907,13 @@ def check(d):
             say(i, "PAG-03", "eight factors and four lines at most")
         if kind != "cover" and not (p.get("source") or whole.get("source")) and (kind in ("bars", "line", "targets", "map", "canvas", "quote") or any(FIGURE.search(t) for _, t in all_text)):
             say(i, "PAG-05", "a number, a comparison or a quote without source")
+        if kind == "compare" and len(p.get("points", [])) > 3:
+            say(i, "PAG-08", "%d points; three at most: what it does to people, what changed" % len(p["points"]))
+        if kind != "table":
+            for k, t in all_text:
+                hit = LOOK_UP.search(t)
+                if hit:
+                    say(i, "PAG-10", "'%s' has to be looked up; say the thing itself, numbers and codes belong in the list at the end" % hit.group(0))
         if kind == "journey" and any(x.get("basis") not in ("researched", "assumed") for x in p["phases"]):
             say(i, "PAG-05", "a phase does not say whether it is researched or assumed")
     inner = [p for _, p, _ in flat if p["kind"] != "cover"]
@@ -2784,7 +2922,14 @@ def check(d):
         say(0, "PAG-04", "%d of %d pages are tables; one in five at most" % (tables, len(inner)))
     if len(inner) > 3 and pictured * 2 < len(inner):
         say(0, "PAG-04", "only %d of %d pages carry a chart, a map or a picture" % (pictured, len(inner)))
-    if d["format"] == "slide" and len(pages) > 20:
+    if d.get("about") == "review":
+        shown = [i for i, p, _ in flat if p["kind"] in ("compare", "picture")]
+        if not any(p["kind"] == "compare" for p in inner):
+            say(0, "PAG-08", "a review without a screen before and after")
+        early = [i for i, p, _ in flat if p["kind"] == "table" and shown and i < max(shown)]
+        if early:
+            say(early[0], "PAG-04", "a table before the pictures; in a review the full list stands at the end")
+    if d["format"] != "a4" and len(pages) > 20:
         say(0, "PAG-06", "%d pages: what is not needed for the decision goes into an appendix of its own" % len(pages))
     return out
 
@@ -2825,7 +2970,7 @@ def main():
         found = check(d)
         for x in found:
             print("%s  %s  %s" % (x["code"], "page %d" % x["page"] if x["page"] else "document", x["finding"]))
-        print("%d pages, %s: %s" % (len(d["pages"]), "1920 x 1080" if d["format"] == "slide" else "1240 x 1754", "%d findings" % len(found) if found else "no finding"))
+        print("%d pages, %s: %s" % (len(d["pages"]), {"slide": "1920 x 1080, projected", "report": "1920 x 1080, report", "a4": "1240 x 1754"}[d["format"]], "%d findings" % len(found) if found else "no finding"))
         if a.job == "build":
             folder = a.out or a.file.with_suffix("")
             folder.mkdir(parents=True, exist_ok=True)

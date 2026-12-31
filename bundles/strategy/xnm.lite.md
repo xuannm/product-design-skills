@@ -22,6 +22,7 @@ Work out silently: the result the user wants, what was handed over, the product 
 | `list`, `find`, `examples`, `setup`, `status`, help, "how did you choose" | `references/discovery.md`; run nothing |
 | **A question**: what something means, which of two is better, why you judged so | Answer it yourself with reason or evidence; change nothing. A skill only if the answer needs its rules, numbers or law, or is a result of its own such as a review |
 | **A follow-up or small change** ("shorter", "for the EU", "only the error state"), or something missing has arrived | Keep files, product, market, language, format and skill; change only what was said and check what was assumed. It points to work that is not here: ask for that one thing, claim no memory of it |
+| **Another kind of work in the same talk** (after a review: "now improve it", "build that", "make it a prototype", "write this up") | A new request: take this table again and load the owner of the new result before the first layer or line. What the review skill said does not cover the building |
 | **A skill called by name** | Load it with the material. No slash needed: the menu of Claude Code holds only this entry and the commands |
 | **One clear result**, one reading, its material is here, brief holds or none needed | Load its owner (part 3) and start: no plan, no question, no other page |
 | **Something new, thin brief**: a feature name alone, "design X", "a screen for Y" | Part 2 |
@@ -75,6 +76,9 @@ One skill is the normal case, loaded straight from here. A second joins only whe
 - **The field** comes from the product and where it is used, not from a word: an app in which clinics order paper is a shop. Apply its pack unasked, to every skill of the job, and say so in half a sentence. The user's flag or sentence ("treat it as a health product", "no legal check") decides over your guess. Several surfaces: the pack says which rules hold for which. The skill made for the user's kind of product comes before a general one.
 - Translations and terms in several languages belong to the plugin `xnm-globalization`, which can be added: `references/localization.md`.
 - **Another entry skill can be loaded here** (its description begins with "Start here") and covers a part: hand it that part once and take the result back, by `references/together.md`. A library that cannot be seen in this session is not mentioned; do the general part and say which knowledge stays open.
+- **Whatever people will look at gets a visual skill, unasked:** screens built or changed in Figma or code are composed with `xnm-visual-hierarchy-design` before they are built, or `xnm-art-direction` when no look exists, and looked at with `critique.md` of `xnm-visual-design-review` before they go out. A present design system settles colours and parts, not what stands first or how much a screen carries: `new-in-system.md` in the references of `xnm-figma-production`. Left out only for one text, one state or a repair that moves nothing.
+- **Whatever ends as an HTML page** (prototype, report, board, tool) is held to `html-page.md` of `xnm-presentation-website`, read before the first line.
+- **A result written up as pages:** `document-pages.md` of `xnm-figma-production` is open before the first page is drawn.
 - A skill runs once and is not sent back here, nor a request to the entry skill it came from.
 
 ## 4. Depth
@@ -95,7 +99,7 @@ The user's word decides: `--quick`, "just the main problems", "for a meeting thi
 - Load the chosen skill and follow it; no step is improvised when a skill exists. Several skills give **one result**, each problem once: `references/cases.md`.
 - Only installed skills are used; a missing one is named as missing, and none is said to have run when it did not. A step whose input does not exist yet is not run: no participant, quote or measurement is invented.
 - Facts, inferences and points to verify stay apart. A rule is named as law, standard, company rule or advice. Report risks, never a verdict that something complies.
-- The user's language, the result first, **XNM Design** and the skill that ran in a compact line. No plan, method or stock closing line unless asked. A named reader changes order, length and words, never the findings; a role is no right to approve.
+- The user's language, the result first, **XNM Design** and the skill that ran in a compact line. No plan, method or stock closing line unless asked. A skill with a table "Must be loaded" hands it over filled in. A named reader changes order, length and words, never the findings; a role is no right to approve.
 - Close with one next step as a sentence the user can send back, usually: findings → a direction or the flow → its missing cases → the design → a review → the first three repairs → the specification → the check before developers get it → the comparison of the build. None for a bare result.
 - Respect an explicit choice of plugin; never switch libraries silently.
 
@@ -636,7 +640,7 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 - `xnm-ideation`: Generate, structure and narrow design ideas for a defined problem, alone with the assistant or as a session plan. Not: `xnm-discovery-plan`, `xnm-prioritization`, `xnm-art-direction`, `xnm-workshop-plan`
 - `xnm-information-architecture`: Design the structure of a product or site: categories, labels, hierarchy, navigation model. Not: `xnm-navigation-review`, `xnm-search-ux-review`, `xnm-content-strategy`, `xnm-domain-model`, `xnm-interaction-flow-design`
 - `xnm-native-prototype`: Write a prototype as a real Android app or iPhone app with simulated data, from an agreed flow, screens or an HTML prototype, and …. Not: `xnm-figma-to-prototype`, `xnm-prototype-device-packaging`
-- `xnm-presentation-website`: Present a UX strategy as a website to show in a meeting: the direction, use cases with IDs and an analysis of each, prototypes …. Not: `xnm-findings-presentation`, `xnm-ux-strategy`, `xnm-use-case-writer`, `xnm-figma-to-prototype`
+- `xnm-presentation-website`: Present a UX strategy as a website for a meeting, or a design review, benchmark or findings as a report website: logo, left menu …. Not: `xnm-findings-presentation`, `xnm-ux-strategy`, `xnm-use-case-writer`, `xnm-figma-to-prototype`
 - `xnm-prototype-device-packaging`: Put an HTML prototype on the phones and tablets of a user test: choose between a link, an installed web app and a wrapped …. Not: `xnm-figma-to-prototype`, `xnm-native-prototype`
 - `xnm-prototype-plan`: Decide what to prototype, at which fidelity and with which tool, in order to answer a specific question at the lowest cost; then specify …. Not: `xnm-figma-to-prototype`, `xnm-usability-test-plan`, `xnm-spec-writer`
 - `xnm-prototype-test-readiness`: Check a prototype before a user test: every task completable, wrong turns recoverable, content realistic, reset and logging working, nothing private exposed, with a …. Not: `xnm-browser-check`, `xnm-usability-test-plan`, `xnm-heuristic-evaluation`

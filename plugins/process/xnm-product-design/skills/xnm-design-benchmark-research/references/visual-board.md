@@ -2,6 +2,8 @@
 
 Read with `xnm-design-benchmark-research` when pictures are collected, annotated or shown together. Collecting is in `screenshots.md`; this page says how a picture becomes evidence and a board.
 
+The page is held to `html-page.md` in the references of `xnm-presentation-website`: purpose first, main text 14 to 16, author, version and date in the footer.
+
 ## What can be done here
 Look which tools really exist before promising anything, and say in one line what is missing.
 

@@ -10,7 +10,7 @@ This skill contains no company's brand identity. Identity comes from the user's 
 2. A library or design system already enabled in the user's Figma, if they say to use it
 3. The neutral style at the end of this file
 
-When there is a template, the template decides: logo, colours, fonts, cover layout, table style. Read the template before building (colour styles, text styles, layouts, components), then build the new slides from exactly those. The "Tables first" and "Concise wording" rules below still apply on any template.
+When there is a template, the template decides: logo, colours, fonts, cover layout, table style. Read the template before building (colour styles, text styles, layouts, components), then build the new slides from exactly those. The "Pictures first" and "Concise wording" rules below still apply on any template.
 
 Never write the user's template link, colour values or brand name into any file of this skill.
 
@@ -26,15 +26,15 @@ Never write the user's template link, colour values or brand name into any file 
 - Generous white space. One main idea per slide.
 - Left-aligned. No justified text. No all-caps except short labels.
 
-## Tables first, text second
+## Pictures first, then tables
 
-Prefer tables, matrices, flow diagrams and comparison cards. Use plain text only where a table is impossible.
+Show the screen, the flow or the chart, and say in one line what it shows. Tables are for values that are looked up or compared cell by cell: one page in five at most, the full ones in the appendix. Next to a statement about a screen stands that screen, not its number.
 
-- Competitor profile: two-column table (criterion | observation), with a flow diagram of boxes joined by arrows.
+- Competitor profile: the flow as real screens joined by arrows, with three or four observations beside the place they are about.
 - Technical and legal constraints: table (constraint | requirement | design consequence | force | source).
 - Comparison: brands × criteria matrix, cells coloured by score and carrying the number.
 - Patterns: cards side by side (name | brands | strengths | weaknesses).
-- Recommendations: table (recommendation | grounds | priority Must/Should/Could).
+- Recommendations: one card each, with the screen it is taken from or a sketch; the table (recommendation | grounds | priority Must/Should/Could) in the appendix.
 - Risks and open questions: table (item | impact | who answers).
 
 Table style: header row in the primary colour with contrasting text; body rows alternating white and a light tint; thin horizontal rules, no vertical rules; at most 6 rows × 6 columns per slide, split beyond that.

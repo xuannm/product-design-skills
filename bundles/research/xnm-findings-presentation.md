@@ -34,7 +34,7 @@ Written for any industry. One is named or shown (`--fintech`, `Industry: health`
 5. **Storyline.** Context and question, what was done (short), the main message, the findings that decide with what speaks against them, recommendations, next steps. Use a real participant's journey to carry the findings where it helps, without altering what happened.
 6. **Recommendations:** specific, ranked, each with an owner and a suggested next step; separate quick fixes from larger questions.
 7. **Limits.** Who was studied and who was not, what the method cannot show, and for each finding how sure it is, with the levels of `xnm-research-review`.
-8. **Format:** a one-page summary for decision-makers; a deck for a meeting (one message per slide, headline states the point); a written report for the record; short clips where seeing is believing. Where a slide or document tool is connected and the user agrees, build it there (in Figma as pages, with a chart or picture before a table: `document-pages.md` in the references of `xnm-figma-production`); otherwise deliver the outline and content.
+8. **Format:** a one-page summary for decision-makers; a deck for a meeting (one message per slide, headline states the point); a written report for the record; short clips where seeing is believing. Where a slide or document tool is connected and the user agrees, build it there (in Figma as pages, main text about 16 for a report and 32 for a projected deck, a chart or picture before a table: `document-pages.md` in the references of `xnm-figma-production`, opened before the first page; for a browser as a report website: `report.md` in the references of `xnm-presentation-website`); otherwise deliver the outline and content.
 9. **Prepare the session:** the likely objections and the evidence that answers each; what to ask of the audience at the end.
 10. **Afterwards:** write down what was decided, by whom and on which findings (`xnm-design-decision-record`), and what was put off. If an insight others will use again carries it, add what you expect to see after the release.
 
@@ -49,6 +49,7 @@ Written for any industry. One is named or shown (`--fintech`, `Industry: health`
 | PRES-06 | Nothing is dramatised or invented to make the story stronger |
 | PRES-07 | Charts follow the data honestly: axes from zero where bars are used, no decoration that distorts |
 | PRES-08 | How sure a finding is, is said in words with the reason. It is kept apart from how serious or how frequent it is |
+| PRES-09 | A finding about a screen shows the screen, before and after where both exist, with the place marked. Captions and titles name the thing, never only a code or the number of a finding |
 
 ## Weak and strong
 | | Weak | Strong |
