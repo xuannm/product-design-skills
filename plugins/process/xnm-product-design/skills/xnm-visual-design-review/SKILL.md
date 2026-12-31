@@ -46,6 +46,8 @@ More laws of seeing, with their limits (common region, von Restorff, banner blin
 
 The maker looks at own work: `references/visual-gate.md` alone.
 
+Only the letters are in question, or a finding on them needs its cause: `optical-setting.md` in the references of `xnm-typography-system`.
+
 "Does it look generic", "is it made by a machine": `references/generic-patterns.md` alone.
 
 "Mark it on the picture": `references/critique.md`, `scripts/annotate.py`. The project keeps its direction, patterns, gates and weights in a workbook: read it first; `assets/Visual-Review-Config.xlsx` is an empty one, never required.

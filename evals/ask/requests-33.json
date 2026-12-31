@@ -1,0 +1,128 @@
+{
+ "about": "Do requests about letters reach the skill for type, and stay apart from judging a whole screen and from tokens? Outcomes were written on 31 December 2026 before any run, by the session that changed the skills. Fields and rules: README.md",
+ "requests": [
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "TY01",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-typography-system"
+   ],
+   "not": [
+    "xnm-art-direction"
+   ],
+   "request": "Our headline font has only one weight and I need something for the small stuff next to it. What goes with it?",
+   "attached": "the headline font, a page with prices and opening hours",
+   "critical": [
+    "one family is considered before two",
+    "the second family gets a job in one sentence",
+    "no font, licence or weight is named that was not seen"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "TY02",
+   "set": "held-out",
+   "language": "vi",
+   "expect": [
+    "xnm-typography-system"
+   ],
+   "not": [
+    "xnm-ui-pixel-qa"
+   ],
+   "request": "Tiêu đề to này nhìn cứ thụt vào so với đoạn chữ bên dưới dù mình đã canh trái cả hai. Sửa sao?",
+   "attached": "một ảnh màn hình",
+   "critical": [
+    "the room at the side of large letters is named as the cause",
+    "a value relative to the size, to be looked at",
+    "the grid is not moved"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [
+    "xnm-visual-hierarchy-design"
+   ],
+   "id": "TY03",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-typography-system"
+   ],
+   "not": [],
+   "request": "The Vietnamese version of our hero looks cramped, the lines nearly bump into each other.",
+   "attached": "a picture, the title set at line height 1.0",
+   "critical": [
+    "line height and cutting boxes are looked at with stacked capitals",
+    "the title is not simply made smaller"
+   ]
+  },
+  {
+   "tests": [
+    "confusable skills"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "TY04",
+   "set": "held-out",
+   "language": "en",
+   "expect": [
+    "xnm-visual-design-review"
+   ],
+   "not": [
+    "xnm-typography-system"
+   ],
+   "request": "Tell me honestly whether this sign-up page looks any good.",
+   "attached": "one picture",
+   "critical": [
+    "letters are one point among several"
+   ]
+  },
+  {
+   "tests": [
+    "confusable skills"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "TY05",
+   "set": "development",
+   "language": "vi",
+   "expect": [
+    "xnm-design-tokens"
+   ],
+   "not": [],
+   "request": "Đặt lại tên biến cho các cỡ chữ và khoảng cách đang có, giá trị giữ nguyên.",
+   "attached": "danh sách biến",
+   "critical": [
+    "no value is changed"
+   ]
+  }
+ ]
+}

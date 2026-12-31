@@ -32,7 +32,7 @@ First the evidence: pictures of the finished thing, of this version, whole, at t
 | 2 | **Readable:** contrast holds on every ground and in every state shown | `xnm-browser-check` | both colour values from the file; on photographs "about" |
 | 3 | **Whole:** nothing cut, covered or off the edge, also with the longest real text | `xnm-browser-check` | a copy with longer text, narrower; then removed |
 | 4 | **Each window it is for** is arranged for itself | about 390 and 1440 wide | a frame for each |
-| 5 | **One family:** sizes, distances, colours, corners come from the look, no single values | page and variables | values against variables |
+| 5 | **One family:** sizes, distances, colours, corners come from the look, no single values; the largest text sits well for the eye (if not: `optical-setting.md` of `xnm-typography-system`) | page and variables | values against variables |
 | 6 | **Nothing without a job,** nothing that could stand in anybody's product by habit: pictures, movement, boxes, effects | seen running | movement: not checked |
 
 Each line: `pass`, `fail`, or `not checked` with the reason. A fail is corrected at its cause (the component, the variable, the arrangement), then this line and whatever the correction touched are looked at again. The better version stays, not the later one. Rounds used up: stop and name what is left. The same fault twice: the decision in part 2 is wrong, not its execution.

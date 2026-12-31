@@ -164,6 +164,7 @@ The last look, enlarged, after the arrangement is right. Take the three places t
 | Padding of a button | sides about twice the height above and below; with a picture on one side a little less there |
 | Corner inside a corner | inner = outer less the distance; from about 16 pixels apart they are free |
 | Mixed line | text of different size stands on one baseline, not on one middle; units smaller, with a fixed space |
+| Large title, number or button text | edge, middle and spacing are right for the eye: `optical-setting.md` in the references of `xnm-typography-system` |
 | Table | words left, numbers right or at the decimal, the heading over its column, one line height in all rows |
 | Fields in a row | same height, labels on one line, buttons end with the fields |
 | Picture | the thing itself is not cut; faces and horizons at like height in a row; one treatment for all. Which picture, and what moves: `imagery-and-motion.md` in the references of `xnm-art-direction` |

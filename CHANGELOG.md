@@ -9,6 +9,10 @@ Versions have three numbers: the last for corrections, the middle when something
 - **One way to make a screen:** the entry skill, Figma, HTML and native prototypes, the quick prototype and the workflows WF-03, WF-11 and WF-13 said different things about direction before building and critique after. Now one short page decides how much a job needs, from nothing for a small repair to a critique by somebody else, asks for three lines before building and six answers on pictures after, and holds for Figma and HTML alike. The quick prototype no longer ends when it works. How strong a design speaks follows what the screen is for; brief, brand and system go before taste.
 - **Limits of generated pictures:** they never stand for a real product, person, place or result.
 - **Dashboards, one method:** `xnm-data-visualization-design` now starts from what people do after looking (steering, analysis, operation, monitoring, telling others), gives each figure a role, and derives the arrangement from what is read together instead of a fixed layout. It checks that comparisons are fair (unfinished periods, targets, baselines, benchmarks), that totals agree, how far each filter reaches, and what is shown when a source stops. The page is opened only for dashboards.
+- **Letters set by eye:** `xnm-typography-system` now also helps to choose and pair typefaces, and to set letter spacing, kerning, line height, edges and line breaks on the rendered words, with a table from what looks off to its cause. Each of the four pages is opened only when the job needs it. No list of fonts.
+- **Fewer fixed numbers in type:** rules are parted into what must hold and what is only a start; the example scale is two different products instead of one to copy.
+- **Vietnamese titles corrected:** a line height of 1.15 was given as enough; stacked capitals such as U+1EA8 need up to about 1.35 of the size, or the upper mark is cut and the letter reads as another one.
+- **One place for it:** the look before a screen goes out, the visual review, the finish and the art direction point to these pages.
 
 ## 1.7.0 (2026-12-31)
 
