@@ -8,6 +8,7 @@ Follows 1.7.0. The number 1.8.0 stood in the repository for some hours and was n
 
 A review, a process and a service go deeper, the look is judged and chosen with reasons, and the library costs less to load.
 
+- **How to call it** stands at the top of the README and on the page of the plugin: what to type in Claude, ChatGPT and Codex, with an example. In Claude the short name is enough to find it in the list.
 - **The lectures:** [twelve short lectures](docs/skills/README.md) explain why the library is built as it is, and every one of its 114 skills: the thought behind it, the theory it stands on and how firm that is, why the steps have this order, with a figure for each. They are for people; the skills do not read them.
 - **For the Gemini app and other assistants that take one skill:** each release has a third file, `xnm-product-design-gemini.zip`, the library as one skill within the limits of that app. The README also says how to install in GitHub Copilot, VS Code, Cursor and Gemini CLI. Not tried in the Gemini app itself.
 - **New to do with it:** choose between several designs, design an AI agent from the start, draw a process as BPMN, have every way through it checked and pass it on as a `.bpmn` file, weigh a product strategy and whether the business carries it, design for demanding work with many interruptions, direct pictures, arrange a screen anew for each window, redesign a service and not only map it, read what product figures say.
