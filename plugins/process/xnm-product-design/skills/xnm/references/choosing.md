@@ -81,6 +81,7 @@ Read this when two or more skills still fit after you have read their descriptio
 | "Too many variants", "a component or a variant", "document this component" | `xnm-component-spec` | `xnm-design-library-structure`, for the whole library |
 | "Is our token file sound", "do design and code have the same values", "what happens when we change this colour" | `xnm-design-tokens` | `xnm-design-build-parity`, which compares pictures of a build |
 | "Things are out of line, text is cut" | `xnm-ui-pixel-qa` | `xnm-design-system-lint`, which checks tokens and components |
+| "UAT", "people try the build, may it go out" | `xnm-design-build-parity`, its page for UAT | `xnm-usability-test-plan`, which asks whether a design is understood; a test drive that customers book is a feature of a shop |
 | "Does the build match the design" | `xnm-design-build-parity` | `xnm-design-change-log`, which compares two designs |
 | "Put this into Figma", "change this in our file", "can others work with this file" | `xnm-figma-production` | `xnm-figma-to-prototype`, which makes a page to click; `xnm-design-system-lint`, which checks against a system |
 | "What changed" in a Figma design | `xnm-design-change-log` | `xnm-change-detection`, which finds text to translate again, where `xnm-globalization` is installed |

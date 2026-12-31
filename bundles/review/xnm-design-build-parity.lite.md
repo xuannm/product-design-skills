@@ -1,6 +1,6 @@
 # xnm-design-build-parity
 
-> Compare the real build (captures from a device, staging site or test bench) with the approved design: differences marked on the picture, defect list or workbook, retest of a new build, states nobody checked, recommendation for UI acceptance. Use when a build exists. Not for defects inside the design file itself (xnm-ui-pixel-qa or xnm-design-system-lint) or what changed between two design versions (xnm-design-change-log).
+> Compare the real build (captures from a device, staging site or test bench) with the approved design: differences marked on the picture, defect list or workbook, retest of a new build, states nobody checked, recommendation for UI acceptance. Also UAT, user acceptance testing of a build by designers and users: scenarios, notes, report (di UAT, lai thu ban build). Use when a build exists. Not for a usability test of a prototype (xnm-usability-test-plan), defects inside the design file itself (xnm-ui-pixel-qa or xnm-design-system-lint) or what changed between two design versions (xnm-design-change-log).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -37,6 +37,7 @@ Use without asking what the project has said about its technology and design sys
 | Asked | Read |
 |---|---|
 | "Does it match?", two pictures, a recording, a photograph, staging | `references/comparing.md` |
+| UAT: "prepare me for it", notes taken there, "write the UAT report", people trying a build | `references/uat.md`, one file of data, page and workbook with `scripts/uat_report.py` |
 | "Are the defects fixed?", a list in Excel, a new build, "may we accept it?", a summary for a manager | `references/acceptance.md` |
 
 Take what is there and begin. In the first lines: the verdict as far as it can be told, and what the material does not show.
@@ -165,6 +166,654 @@ Number · screen, state, window · expected, with where that stands · actual ·
 
 ## What belongs into the list of cases
 Per screen: states the service really has (what it answers, not every code there is), longest and empty content, windows, theme, languages, keyboard, coming back, no right. All begin with "Not tested".
+
+---
+
+## File: `references/uat.md`
+
+# Acceptance test with people: UAT
+
+For designers who go to a UAT, run one, or have to say afterwards whether a build may go out. Comparing pictures is `comparing.md`; life of a defect, retest and the recommendation are `acceptance.md`, used here as they stand: there is no second scale.
+
+**English:** "I am going to the UAT of the pick-up app tomorrow. Prepare me."
+**Vietnamese:** "Mai mình đi UAT, chuẩn bị giúp mình mấy tình huống để thử."
+
+What people try out here is a **build that exists**, against what was agreed. Whether an idea or a prototype is understood is a usability test: `xnm-usability-test-plan`. "Test drive" as something a customer books is a feature, no UAT.
+
+One file holds everything: `uat-data.json`. `python scripts/uat_report.py start uat-data.json` writes it empty, `scripts/example-uat/` holds an invented one with two builds.
+
+## 1. Before
+- Build, design and specification by name and version, who accepts, what counts as enough (nothing said: 80 % tested, no open S1).
+- **Five to ten scenarios** from the specification and the design: the main tasks first, then what goes wrong in them, then what was mended since the last build. A scenario is a situation and an aim, no list of presses.
+- **Every expected result names its source** (requirement, frame, decision). Nothing says it: `"source": "not specified"`, the question, and the owner who answers it. Never fill the gap with what seems sensible; ask before the day.
+- Role, device, account, data and place for each scenario; how evidence is kept; what may not be recorded.
+
+## 2. During
+One row for each observation, written at once, as seen and not as explained:
+
+| Field | Holds |
+|---|---|
+| `scenario`, `time`, `screen`, `build`, `device` | Which one, when, where. Another build is another row |
+| `happened` | What was seen or said, in order. No cause |
+| `expected`, `source` | From the scenario. Something else happened than was planned: look it up, or leave `source` empty |
+| `effect`, `frequency` | What it did to the person or the work; "3 of 4 people", "twice in one try" |
+| `evidence`, `file`, `marks` | Recording with its time, picture, note; the place on the picture |
+| `role` | What the person does (buyer, nurse, designer), never a name |
+
+What every observation of this product has to say besides (a store, a shift, a role) stands once in `"also": {"store": "Store"}`; a pack of the industry names what its field needs.
+
+The person tries, somebody else notes. No help before it is written down that help was needed. Stopped by data or a server: write it, put it right, repeat.
+
+## 3. After
+**One class each.** Two things in one row are two rows.
+
+| `class` | When | Then |
+|---|---|---|
+| `build defect` | It differs from a source that is named | Severity S0 to S4, life of a defect |
+| `possible build defect` | It looks wrong, and nothing says what was expected | Severity, and somebody finds the source or decides |
+| `missing requirement` | People need an answer nobody has given | A question with an owner; no fault of the developers |
+| `design improvement` | Built as agreed, and it could be better | Its own table, to the designer |
+| `data or environment` | Test data, server, device | Put right, repeated; not counted |
+| `opinion` | Taste of one person, no effect seen | Kept, nothing follows |
+| `unclear` | Not enough was seen | Say what would settle it |
+
+**What may hurt somebody** gets `"danger": true` and no severity: it stands first in the report, goes to its owner the same day, and those responsible for safety decide.
+
+How often something happened does not make it serious, and once is enough for S0. One cause is one defect; its other places name it under `root`. For everything that is not finished: `action`, `owner`, `due`, `done_when`. Nobody named: say so, invent none.
+
+## 4. The next build
+A new file for the new build, with `"earlier": ["uat-b1.json"]`. IDs stay. "Fixed" is `Ready for retest`; `Verified` needs `fixed_in` and `retest` with result and evidence of that build. Then the scenarios beside what was changed. A result of the old build says nothing about the new one and counts as not tested.
+
+## What comes out
+| Call | Gives |
+|---|---|
+| `uat_report.py check uat-data.json` | What is missing or contradicts itself. Put it right first |
+| `uat_report.py page uat-data.json --out uat.html` | **The page people decide on,** one file without a network, for desk, phone and print: recommendation and reason; share tested, passed, failed, blocked, not tested; charts by severity, by class and from build to build; the main problems with their pictures; decisions with who takes them; action plan; what could not be tested and why; defects and design improvements in separate tables with a choice and a search |
+| `uat_report.py book uat-data.json --out uat.xlsx` | The team's workbook of `acceptance.md`, filled: summary by formulas, scenarios, defects, actions |
+| `uat_report.py words` | The words of the page, to translate into `"words"`; `"language"` is the code. The words of the frame go into `"labels"`: `report.md` of `xnm-presentation-website` |
+
+Both are made anew from the data and never edited by hand. Look at the page once, wide and small, before it is sent.
+
+**No place to run Python:** the same classes and the same order by hand. The page from a copy of `report-example.html` in the references of `xnm-presentation-website`: overview, figures, problems, main problems, decide, lists. Count by hand and say so.
+
+The page **recommends**. The person named under `accepted_by` accepts. Not tested, blocked and unclear are never told as passed, and the recommendation is no proof of law or safety.
+
+---
+
+## File: `scripts/example-uat/no-message.svg`
+
+<svg width="390" height="640" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 640" font-family="Inter,system-ui,sans-serif"><rect width="390" height="640" fill="#fff"/><text x="24" y="60" font-size="24" fill="#131c2b" font-weight="650">Your booking</text><rect x="24" y="92" width="342" height="110" rx="8" fill="#f2f5f8"/><text x="40" y="126" font-size="14" fill="#5a6675" font-weight="400">Pick-up</text><text x="40" y="154" font-size="18" fill="#131c2b" font-weight="600">Tomorrow, 8 to 10</text><text x="40" y="182" font-size="14" fill="#5a6675" font-weight="400">Harbour Street 12</text><rect x="24" y="560" width="342" height="52" rx="8" fill="#0b6b57"/><text x="142" y="592" font-size="16" fill="#fff" font-weight="600">Book pick-up</text></svg>
+
+---
+
+## File: `scripts/example-uat/slot-lost.svg`
+
+<svg width="390" height="640" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 640" font-family="Inter,system-ui,sans-serif"><rect width="390" height="640" fill="#fff"/><text x="24" y="60" font-size="24" fill="#131c2b" font-weight="650">Choose a time</text><rect x="24" y="92" width="342" height="58" rx="8" fill="#fff" stroke="#ccd4dd"/><text x="40" y="128" font-size="16" fill="#131c2b" font-weight="400">Today, 14 to 16</text><rect x="24" y="160" width="342" height="58" rx="8" fill="#fff" stroke="#ccd4dd"/><text x="40" y="196" font-size="16" fill="#131c2b" font-weight="400">Today, 16 to 18</text><rect x="24" y="228" width="342" height="58" rx="8" fill="#fff" stroke="#ccd4dd"/><text x="40" y="264" font-size="16" fill="#131c2b" font-weight="400">Tomorrow, 8 to 10</text><rect x="24" y="560" width="342" height="52" rx="8" fill="#0b6b57"/><text x="158" y="592" font-size="16" fill="#fff" font-weight="600">Confirm</text></svg>
+
+---
+
+## File: `scripts/example-uat/uat-b1.json`
+
+{
+ "product": "Parcelbee pick-up (invented)",
+ "purpose": "The product owner decides whether build 2 goes to the pilot in one city.",
+ "status": "Invented example",
+ "design": "Pick-up flow v1.4",
+ "design_approved_by": "Design lead",
+ "accepted_by": "The product owner",
+ "people": "Four people who send parcels for a small shop, one designer, one person who takes notes",
+ "need_share": 80,
+ "s1_allowed": 0,
+ "company": "Parcelbee",
+ "department": "Product Design",
+ "author": "Ilse Brandt",
+ "language": "en",
+ "device": "phone",
+ "build": "b1",
+ "version": "1.0",
+ "released": "2026-01-28",
+ "builds": [
+  {
+   "build": "b1",
+   "date": "2026-01-27"
+  }
+ ],
+ "decisions": [],
+ "scenarios": [
+  {
+   "id": "S-01",
+   "title": "Book a pick-up for tomorrow morning",
+   "screen": "Booking",
+   "role": "Sender",
+   "expected": "A summary with day, time and address, then a confirmation",
+   "source": "Specification 1.4, PU-020",
+   "result": "failed",
+   "evidence": "Recording 01",
+   "reason": ""
+  },
+  {
+   "id": "S-02",
+   "title": "Change the time before confirming",
+   "screen": "Choose a time",
+   "role": "Sender",
+   "expected": "Going back keeps the address and the number of parcels",
+   "source": "Specification 1.4, PU-024",
+   "result": "failed",
+   "evidence": "Recording 02",
+   "reason": ""
+  },
+  {
+   "id": "S-03",
+   "title": "Book with a poor connection",
+   "screen": "Your booking",
+   "role": "Sender",
+   "expected": "\"Not sent yet\" and a way to send again",
+   "source": "Design v1.4, frame \"Offline\"",
+   "result": "failed",
+   "evidence": "Recording 03, picture 7",
+   "reason": ""
+  },
+  {
+   "id": "S-04",
+   "title": "Cancel a pick-up on the same day",
+   "screen": "Your booking",
+   "role": "Sender",
+   "expected": "",
+   "source": "not specified",
+   "result": "blocked",
+   "evidence": "",
+   "reason": "Nobody has said until when cancelling is free",
+   "question": "Until when can a pick-up be cancelled without a fee?",
+   "owner": "Product owner"
+  },
+  {
+   "id": "S-05",
+   "title": "Send more than ten parcels",
+   "screen": "Booking",
+   "role": "Sender",
+   "expected": "A field for the number, up to 50",
+   "source": "Specification 1.4, PU-031",
+   "result": "not tested",
+   "evidence": "",
+   "reason": "No time left in the first session"
+  },
+  {
+   "id": "S-06",
+   "title": "Use the app with large letters",
+   "screen": "All screens",
+   "role": "Sender",
+   "expected": "No text is cut at 200 %",
+   "source": "Specification 1.4, PU-090",
+   "result": "not tested",
+   "evidence": "",
+   "reason": "The test telephone was not set up for it"
+  },
+  {
+   "id": "S-07",
+   "title": "Follow the driver on the map",
+   "screen": "On the way",
+   "role": "Sender",
+   "expected": "The place is renewed at least each minute",
+   "source": "Specification 1.4, PU-052",
+   "result": "not tested",
+   "evidence": "",
+   "reason": "No time left in the first session"
+  }
+ ],
+ "observations": [
+  {
+   "id": "O-02",
+   "scenario": "S-02",
+   "title": "Going back empties the address",
+   "time": "2026-02-10 10:18",
+   "build": "b1",
+   "device": "Android 15, 6.1 inch",
+   "role": "Sender",
+   "class": "build defect",
+   "severity": "S1",
+   "status": "New",
+   "short": "Address is lost",
+   "screen": "Choose a time",
+   "expected": "Address and number of parcels stay",
+   "source": "Specification 1.4, PU-024",
+   "happened": "After Back the address had to be typed again",
+   "effect": "Two people gave up and started anew",
+   "frequency": "3 of 4 people",
+   "evidence": "Recording 02",
+   "file": "slot-lost.svg",
+   "marks": [],
+   "action": "Keep the entries while the booking is open",
+   "owner": "App team",
+   "due": "2026-02-17",
+   "done_when": "Back and forward three times: address and number are unchanged"
+  },
+  {
+   "id": "O-04",
+   "scenario": "S-04",
+   "title": "Nobody has said until when cancelling is free",
+   "time": "2026-02-10 10:26",
+   "build": "b1",
+   "device": "Android 15, 6.1 inch",
+   "role": "Sender",
+   "class": "missing requirement",
+   "severity": "",
+   "status": "New",
+   "screen": "Your booking",
+   "happened": "The app cancels at once and shows no fee",
+   "effect": "People ask whether they pay",
+   "frequency": "4 of 4 people",
+   "evidence": "Notes 04",
+   "question": "Until when can a pick-up be cancelled without a fee?",
+   "action": "Decide the rule and write it down",
+   "owner": "Product owner",
+   "due": "2026-02-13",
+   "done_when": "The rule stands in the specification with the words people see"
+  },
+  {
+   "id": "O-08",
+   "scenario": "S-01",
+   "title": "The house number was cut",
+   "time": "2026-02-10 10:42",
+   "build": "b1",
+   "device": "Android 15, 6.1 inch",
+   "role": "Sender",
+   "class": "build defect",
+   "severity": "S2",
+   "status": "New",
+   "screen": "Booking",
+   "expected": "The whole address is shown",
+   "source": "Design v1.4, frame \"Summary\"",
+   "happened": "Long street names hid the number",
+   "effect": "The driver would not find the door",
+   "frequency": "2 of 4 people",
+   "evidence": "Recording b1-01",
+   "owner": "App team",
+   "action": "Wrap the address",
+   "due": "2026-02-06",
+   "done_when": "A street of 40 letters shows its number"
+  },
+  {
+   "id": "O-09",
+   "scenario": "S-03",
+   "title": "The app closes when the connection breaks",
+   "time": "2026-02-10 10:46",
+   "build": "b1",
+   "device": "Android 15, 6.1 inch",
+   "role": "Sender",
+   "class": "build defect",
+   "severity": "S0",
+   "status": "New",
+   "screen": "Your booking",
+   "expected": "\"Not sent yet\" and a way to send again",
+   "source": "Design v1.4, frame \"Offline\"",
+   "happened": "The app closed and the entries were gone",
+   "effect": "People start again from nothing",
+   "frequency": "4 of 4 people",
+   "evidence": "Recording b1-03",
+   "action": "Handle the lost connection",
+   "owner": "App team",
+   "due": "2026-02-06",
+   "done_when": "The app stays open in flight mode"
+  }
+ ]
+}
+
+---
+
+## File: `scripts/example-uat/uat-data.json`
+
+{
+ "product": "Parcelbee pick-up (invented)",
+ "purpose": "The product owner decides whether build 2 goes to the pilot in one city.",
+ "status": "Invented example",
+ "design": "Pick-up flow v1.4",
+ "design_approved_by": "Design lead",
+ "accepted_by": "The product owner",
+ "people": "Four people who send parcels for a small shop, one designer, one person who takes notes",
+ "need_share": 80,
+ "s1_allowed": 0,
+ "company": "Parcelbee",
+ "department": "Product Design",
+ "author": "Ilse Brandt",
+ "language": "en",
+ "device": "phone",
+ "build": "b2",
+ "version": "2.0",
+ "released": "2026-02-11",
+ "earlier": [
+  "uat-b1.json"
+ ],
+ "builds": [
+  {
+   "build": "b1",
+   "date": "2026-01-27"
+  },
+  {
+   "build": "b2",
+   "date": "2026-02-10"
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "S-01",
+   "title": "Book a pick-up for tomorrow morning",
+   "screen": "Booking",
+   "role": "Sender",
+   "expected": "A summary with day, time and address, then a confirmation",
+   "source": "Specification 1.4, PU-020",
+   "result": "passed",
+   "evidence": "Recording 01",
+   "reason": ""
+  },
+  {
+   "id": "S-02",
+   "title": "Change the time before confirming",
+   "screen": "Choose a time",
+   "role": "Sender",
+   "expected": "Going back keeps the address and the number of parcels",
+   "source": "Specification 1.4, PU-024",
+   "result": "failed",
+   "evidence": "Recording 02",
+   "reason": ""
+  },
+  {
+   "id": "S-03",
+   "title": "Book with a poor connection",
+   "screen": "Your booking",
+   "role": "Sender",
+   "expected": "\"Not sent yet\" and a way to send again",
+   "source": "Design v1.4, frame \"Offline\"",
+   "result": "failed",
+   "evidence": "Recording 03, picture 7",
+   "reason": ""
+  },
+  {
+   "id": "S-04",
+   "title": "Cancel a pick-up on the same day",
+   "screen": "Your booking",
+   "role": "Sender",
+   "expected": "",
+   "source": "not specified",
+   "result": "blocked",
+   "evidence": "",
+   "reason": "Nobody has said until when cancelling is free",
+   "question": "Until when can a pick-up be cancelled without a fee?",
+   "owner": "Product owner"
+  },
+  {
+   "id": "S-05",
+   "title": "Send more than ten parcels",
+   "screen": "Booking",
+   "role": "Sender",
+   "expected": "A field for the number, up to 50",
+   "source": "Specification 1.4, PU-031",
+   "result": "passed",
+   "evidence": "Recording 05",
+   "reason": ""
+  },
+  {
+   "id": "S-06",
+   "title": "Use the app with large letters",
+   "screen": "All screens",
+   "role": "Sender",
+   "expected": "No text is cut at 200 %",
+   "source": "Specification 1.4, PU-090",
+   "result": "not tested",
+   "evidence": "",
+   "reason": "The test telephone was not set up for it"
+  },
+  {
+   "id": "S-07",
+   "title": "Follow the driver on the map",
+   "screen": "On the way",
+   "role": "Sender",
+   "expected": "The place is renewed at least each minute",
+   "source": "Specification 1.4, PU-052",
+   "result": "passed",
+   "evidence": "Recording 07",
+   "reason": ""
+  }
+ ],
+ "observations": [
+  {
+   "id": "O-01",
+   "scenario": "S-03",
+   "title": "Without a connection the booking looks sent",
+   "time": "2026-02-10 10:14",
+   "build": "b2",
+   "device": "Android 15, 6.1 inch",
+   "role": "Sender",
+   "class": "build defect",
+   "severity": "S1",
+   "status": "New",
+   "short": "Looks sent",
+   "screen": "Your booking",
+   "expected": "\"Not sent yet\" and a way to send again",
+   "source": "Design v1.4, frame \"Offline\"",
+   "happened": "The button turned grey, no message appeared. Two people closed the app and believed the pick-up was booked",
+   "effect": "The shop waits for a driver who was never ordered",
+   "frequency": "4 of 4 people",
+   "evidence": "Recording 03, picture 7",
+   "file": "no-message.svg",
+   "marks": [
+    {
+     "x": 0.05,
+     "y": 0.86,
+     "w": 0.9,
+     "h": 0.1
+    }
+   ],
+   "action": "Show the state \"Not sent yet\" with \"Send again\"",
+   "owner": "App team",
+   "due": "2026-02-17",
+   "done_when": "Booking in flight mode shows the message, and is sent once when the connection is back"
+  },
+  {
+   "id": "O-02",
+   "scenario": "S-02",
+   "title": "Going back empties the address",
+   "time": "2026-02-10 10:18",
+   "build": "b2",
+   "device": "Android 15, 6.1 inch",
+   "role": "Sender",
+   "class": "build defect",
+   "severity": "S1",
+   "status": "New",
+   "short": "Address is lost",
+   "screen": "Choose a time",
+   "expected": "Address and number of parcels stay",
+   "source": "Specification 1.4, PU-024",
+   "happened": "After Back the address had to be typed again",
+   "effect": "Two people gave up and started anew",
+   "frequency": "3 of 4 people",
+   "evidence": "Recording 02",
+   "file": "slot-lost.svg",
+   "marks": [],
+   "action": "Keep the entries while the booking is open",
+   "owner": "App team",
+   "due": "2026-02-17",
+   "done_when": "Back and forward three times: address and number are unchanged"
+  },
+  {
+   "id": "O-03",
+   "scenario": "S-01",
+   "title": "The confirmation takes several seconds",
+   "time": "2026-02-10 10:22",
+   "build": "b2",
+   "device": "Android 15, 6.1 inch",
+   "role": "Sender",
+   "class": "possible build defect",
+   "severity": "S2",
+   "status": "New",
+   "screen": "Booking",
+   "expected": "",
+   "source": "",
+   "happened": "Four to six seconds without a sign",
+   "effect": "Two people pressed again",
+   "frequency": "2 of 4 people",
+   "evidence": "Recording 01",
+   "action": "Agree a time limit, then measure",
+   "owner": "Product owner",
+   "due": "2026-02-14",
+   "done_when": "A limit stands in the specification and the build is measured against it"
+  },
+  {
+   "id": "O-04",
+   "scenario": "S-04",
+   "title": "Nobody has said until when cancelling is free",
+   "time": "2026-02-10 10:26",
+   "build": "b2",
+   "device": "Android 15, 6.1 inch",
+   "role": "Sender",
+   "class": "missing requirement",
+   "severity": "",
+   "status": "New",
+   "screen": "Your booking",
+   "happened": "The app cancels at once and shows no fee",
+   "effect": "People ask whether they pay",
+   "frequency": "4 of 4 people",
+   "evidence": "Notes 04",
+   "question": "Until when can a pick-up be cancelled without a fee?",
+   "action": "Decide the rule and write it down",
+   "owner": "Product owner",
+   "due": "2026-02-13",
+   "done_when": "The rule stands in the specification with the words people see"
+  },
+  {
+   "id": "O-05",
+   "scenario": "S-05",
+   "title": "People want to repeat the last pick-up",
+   "time": "2026-02-10 10:30",
+   "build": "b2",
+   "device": "Android 15, 6.1 inch",
+   "role": "Sender",
+   "class": "design improvement",
+   "severity": "S4",
+   "status": "New",
+   "screen": "Booking",
+   "happened": "Three people looked for \"same as last week\"",
+   "effect": "Shops with a fixed rhythm type the same each time",
+   "frequency": "3 of 4 people",
+   "evidence": "Notes 05",
+   "action": "Try a shortcut in the next design round",
+   "owner": "Design",
+   "due": "2026-03-10",
+   "done_when": "A tested proposal exists"
+  },
+  {
+   "id": "O-06",
+   "scenario": "S-07",
+   "title": "The map showed yesterday's driver once",
+   "time": "2026-02-10 10:34",
+   "build": "b2",
+   "device": "Android 15, 6.1 inch",
+   "role": "Sender",
+   "class": "data or environment",
+   "severity": "",
+   "status": "Closed",
+   "screen": "On the way",
+   "happened": "The test server still held data of the day before",
+   "effect": "None for the test: repeated with fresh data",
+   "frequency": "Once",
+   "evidence": "Recording 07",
+   "owner": "Test support"
+  },
+  {
+   "id": "O-07",
+   "scenario": "S-01",
+   "title": "The green is too dark",
+   "time": "2026-02-10 10:38",
+   "build": "b2",
+   "device": "Android 15, 6.1 inch",
+   "role": "Sender",
+   "class": "opinion",
+   "severity": "",
+   "status": "New",
+   "screen": "Booking",
+   "happened": "One person would like a lighter green",
+   "effect": "None seen",
+   "frequency": "1 of 4 people",
+   "evidence": "Notes 01",
+   "owner": "Design"
+  },
+  {
+   "id": "O-08",
+   "scenario": "S-01",
+   "title": "The house number was cut",
+   "time": "2026-02-10 10:42",
+   "build": "b1",
+   "device": "Android 15, 6.1 inch",
+   "role": "Sender",
+   "class": "build defect",
+   "severity": "S2",
+   "status": "Verified",
+   "screen": "Booking",
+   "expected": "The whole address is shown",
+   "source": "Design v1.4, frame \"Summary\"",
+   "happened": "Long street names hid the number",
+   "effect": "The driver would not find the door",
+   "frequency": "2 of 4 people",
+   "evidence": "Recording b1-01",
+   "owner": "App team",
+   "fixed_in": "b2",
+   "retest": {
+    "result": "passed",
+    "evidence": "Recording 01, 02:10"
+   }
+  },
+  {
+   "id": "O-09",
+   "scenario": "S-03",
+   "title": "The app closes when the connection breaks",
+   "time": "2026-02-10 10:46",
+   "build": "b1",
+   "device": "Android 15, 6.1 inch",
+   "role": "Sender",
+   "class": "build defect",
+   "severity": "S0",
+   "status": "Verified",
+   "screen": "Your booking",
+   "expected": "\"Not sent yet\" and a way to send again",
+   "source": "Design v1.4, frame \"Offline\"",
+   "happened": "The app closed and the entries were gone",
+   "effect": "People start again from nothing",
+   "frequency": "4 of 4 people",
+   "evidence": "Recording b1-03",
+   "action": "Handle the lost connection",
+   "owner": "App team",
+   "due": "2026-02-06",
+   "done_when": "The app stays open in flight mode",
+   "fixed_in": "b2",
+   "retest": {
+    "result": "passed",
+    "evidence": "Recording 03"
+   }
+  }
+ ],
+ "decisions": [
+  {
+   "what": "Does build 2 go to the pilot?",
+   "advice": "Not yet: first the message without a connection and the lost address, then repeat S-02 and S-03",
+   "who": "Product owner",
+   "by": "2026-02-13"
+  },
+  {
+   "what": "Until when is cancelling free?",
+   "advice": "Until two hours before the pick-up, to be checked with the drivers",
+   "who": "Product owner",
+   "by": "2026-02-13"
+  }
+ ],
+ "actions": [
+  {
+   "action": "Set up a telephone with large letters",
+   "from": "S-06",
+   "owner": "Test support",
+   "due": "2026-02-16",
+   "done_when": "S-06 can be tested"
+  }
+ ]
+}
 
 ---
 

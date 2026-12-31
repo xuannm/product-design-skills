@@ -66,7 +66,7 @@ One skill is the normal case, loaded straight from here. A second joins only whe
 | A list put in order | `xnm-prioritization` |
 | New words; words repaired | `xnm-ux-writing`; `xnm-writing-review` |
 | A finished design specified | `xnm-spec-writer` |
-| The build compared with the design | `xnm-design-build-parity` |
+| The build compared with the design; a UAT prepared or reported | `xnm-design-build-parity` |
 
 - "Check this" with something other than a design (requirements, a specification, an API, a build, notes, numbers), or two skills still fit: `references/choosing.md`. Only the stage is known: `references/stages.md`.
 - Not in the table: the installed `xnm-` skill whose description fits, with what it says it is not for. Descriptions cut short or not visible: the area in `references/skill-index.md`, then only the file it names. A catalogue does not show what is installed.

@@ -997,7 +997,7 @@ The package comes out as not ready: hand over the ready screens, with a list of 
 | ID | WF-09 |
 | Purpose | Find out where a build departs from what was agreed, who has to fix it, and how to see that it is fixed |
 | Use when | Something is built, even in part, and has to be checked against design and criteria |
-| Not when | There is only a design (WF-05); two versions of the design are compared (WF-10); only the look of a few screens is asked for (`xnm-design-build-parity`) |
+| Not when | There is only a design (WF-05); two versions of the design are compared (WF-10); only the look of a few screens, or only a UAT, is asked for (`xnm-design-build-parity`) |
 | Needs | IN-1 the build: a link, an app or captures; IN-2 the design that counts |
 | Also uses | IN-3 specification with acceptance criteria, and the QA checklist or test workbook in R6 of WF-08; IN-4 final texts and translations; IN-5 the last QA report |
 | Before the start | Version of the build and of the design are known, or marked unknown in the report |
@@ -1024,6 +1024,7 @@ The package comes out as not ready: hand over the ready screens, with a list of 
 | A criterion has several parts and one could not be seen | The criterion is not checked as a whole. Name the part that was seen to hold and what would settle the rest |
 | The difference was agreed during development | Ask for the source, record it with `xnm-design-decision-record`, and have the design follow |
 | Somebody asks whether it can be released | A recommendation, with what has to be fixed first. The decision is a person's: name who takes it |
+| People of the business try the build (UAT) | Prepare and report it with `uat.md` of `xnm-design-build-parity`; its defects join R6 under their IDs, ideas for the design do not |
 | Fixes come back | Test their conditions and the neighbours that use the same part, not everything |
 
 ## When something is missing

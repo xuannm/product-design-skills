@@ -164,6 +164,7 @@ Find the line that looks like your situation. Say it in your own words, or use t
 | A flow | The cases and errors it forgets | "What happens here when something goes wrong?" | `xnm-find-edge-cases` |
 | A finished design | A specification | "Write down how these screens behave." | `xnm-write-spec` |
 | A design and its specification | Ready for developers or not | "Can this go to the developers?" | `xnm-before-handover` |
+| A build, or notes of people trying it | Scenarios for the UAT, or its report | "We try the new version on Thursday. Prepare me." | `xnm-uat` |
 
 In Claude the full command is `/xnm-product-design:` and the name in the last column. In other apps say the sentence.
 

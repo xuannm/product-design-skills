@@ -1,6 +1,6 @@
 ---
 name: xnm-design-build-parity
-description: "Compare the real build (captures from a device, staging site or test bench) with the approved design: differences marked on the picture, defect list or workbook, retest of a new build, states nobody checked, recommendation for UI acceptance. Use when a build exists. Not for defects inside the design file itself (xnm-ui-pixel-qa or xnm-design-system-lint) or what changed between two design versions (xnm-design-change-log)."
+description: "Compare the real build (captures from a device, staging site or test bench) with the approved design: differences marked on the picture, defect list or workbook, retest of a new build, states nobody checked, recommendation for UI acceptance. Also UAT, user acceptance testing of a build by designers and users: scenarios, notes, report (di UAT, lai thu ban build). Use when a build exists. Not for a usability test of a prototype (xnm-usability-test-plan), defects inside the design file itself (xnm-ui-pixel-qa or xnm-design-system-lint) or what changed between two design versions (xnm-design-change-log)."
 user-invocable: false
 ---
 
@@ -35,6 +35,7 @@ Use without asking what the project has said about its technology and design sys
 | Asked | Read |
 |---|---|
 | "Does it match?", two pictures, a recording, a photograph, staging | `references/comparing.md` |
+| UAT: "prepare me for it", notes taken there, "write the UAT report", people trying a build | `references/uat.md`, one file of data, page and workbook with `scripts/uat_report.py` |
 | "Are the defects fixed?", a list in Excel, a new build, "may we accept it?", a summary for a manager | `references/acceptance.md` |
 
 Take what is there and begin. In the first lines: the verdict as far as it can be told, and what the material does not show.

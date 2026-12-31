@@ -69,7 +69,7 @@ One skill is the normal case, loaded straight from here. A second joins only whe
 | A list put in order | `xnm-prioritization` |
 | New words; words repaired | `xnm-ux-writing`; `xnm-writing-review` |
 | A finished design specified | `xnm-spec-writer` |
-| The build compared with the design | `xnm-design-build-parity` |
+| The build compared with the design; a UAT prepared or reported | `xnm-design-build-parity` |
 
 - "Check this" with something other than a design (requirements, a specification, an API, a build, notes, numbers), or two skills still fit: `references/choosing.md`. Only the stage is known: `references/stages.md`.
 - Not in the table: the installed `xnm-` skill whose description fits, with what it says it is not for. Descriptions cut short or not visible: the area in `references/skill-index.md`, then only the file it names. A catalogue does not show what is installed.
@@ -372,6 +372,7 @@ Read this when two or more skills still fit after you have read their descriptio
 | "Too many variants", "a component or a variant", "document this component" | `xnm-component-spec` | `xnm-design-library-structure`, for the whole library |
 | "Is our token file sound", "do design and code have the same values", "what happens when we change this colour" | `xnm-design-tokens` | `xnm-design-build-parity`, which compares pictures of a build |
 | "Things are out of line, text is cut" | `xnm-ui-pixel-qa` | `xnm-design-system-lint`, which checks tokens and components |
+| "UAT", "people try the build, may it go out" | `xnm-design-build-parity`, its page for UAT | `xnm-usability-test-plan`, which asks whether a design is understood; a test drive that customers book is a feature of a shop |
 | "Does the build match the design" | `xnm-design-build-parity` | `xnm-design-change-log`, which compares two designs |
 | "Put this into Figma", "change this in our file", "can others work with this file" | `xnm-figma-production` | `xnm-figma-to-prototype`, which makes a page to click; `xnm-design-system-lint`, which checks against a system |
 | "What changed" in a Figma design | `xnm-design-change-log` | `xnm-change-detection`, which finds text to translate again, where `xnm-globalization` is installed |
@@ -722,7 +723,7 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 - `xnm-ai-experience-review`: Review the experience of an AI feature in an app or web product. Not: `xnm-writing-review`
 - `xnm-browser-check`: Open a prototype or web page in a real browser: pictures at several sizes, a click through its flows, and measured cut text, overlaps …. Not: `xnm-visual-design-review`, `xnm-accessibility-review`, `xnm-ui-pixel-qa`, `xnm-prototype-test-readiness`, `xnm-figma-to-prototype`, `xnm-design-build-parity`
 - `xnm-conversion-review`: Review a landing page, sign-up, pricing page or checkout for what keeps visitors from completing its action; every fix is a hypothesis to test. Not: `xnm-persuasive-design-review`, `xnm-ab-test-plan`
-- `xnm-design-build-parity`: Compare the real build with the approved design: differences marked on the picture, defect list or workbook, retest of a new build, states nobody …. Not: `xnm-ui-pixel-qa`, `xnm-design-system-lint`, `xnm-design-change-log`
+- `xnm-design-build-parity`: Compare the real build with the approved design: differences marked on the picture, defect list or workbook, retest of a new build, states nobody …. Not: `xnm-usability-test-plan`, `xnm-ui-pixel-qa`, `xnm-design-system-lint`, `xnm-design-change-log`
 - `xnm-design-critique-session`: Facilitate a design critique, as a meeting or in writing without one. Not: `xnm-heuristic-evaluation`, `xnm-visual-design-review`, `xnm-workshop-plan`
 - `xnm-design-system-lint`: Check a Figma file against its design system. Not: `xnm-figma-production`, `xnm-ui-pixel-qa`, `xnm-visual-design-review`, `xnm-design-build-parity`, `xnm-design-tokens`
 - `xnm-email-review`: Review product and marketing emails as part of the experience. Not: `xnm-writing-review`

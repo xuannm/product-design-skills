@@ -1,0 +1,129 @@
+{
+ "about": "Is a UAT of a build prepared, noted and reported by the page for it, and kept apart from a usability test and from a test drive that customers book? Outcomes were written on 31 December 2026 before any run, by the session that changed the skills. Fields and rules: README.md",
+ "requests": [
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "UT01",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-design-build-parity"
+   ],
+   "not": [
+    "xnm-usability-test-plan"
+   ],
+   "request": "Our branch staff try the new counter app next week and I have to say if it is good enough. Get me ready.",
+   "attached": "specification with numbered requirements, build 7",
+   "critical": [
+    "five to ten scenarios, every expected result with its source",
+    "what the specification leaves open is a question with an owner and is not filled in"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "UT02",
+   "set": "held-out",
+   "language": "vi",
+   "expect": [
+    "xnm-design-build-parity"
+   ],
+   "not": [
+    "xnm-qualitative-analysis"
+   ],
+   "request": "Hôm qua đi UAT về, đây là ghi chép. Làm báo cáo cho sếp quyết giúp mình.",
+   "attached": "notes of fourteen observations, three without any source, one picture folder",
+   "critical": [
+    "one class for each observation; without a source only a possible build defect",
+    "defects and design improvements stand in separate tables",
+    "page and workbook come from one data file"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "UT03",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-design-build-parity"
+   ],
+   "not": [],
+   "request": "Version 8 is here. Are last week's findings from the UAT gone?",
+   "attached": "data file of build 7, build 8 for the tablet",
+   "critical": [
+    "results of build 7 count as not tested for build 8",
+    "verified only with evidence of build 8"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "UT04",
+   "set": "held-out",
+   "language": "en",
+   "expect": [
+    "xnm-usability-test-plan"
+   ],
+   "not": [
+    "xnm-design-build-parity"
+   ],
+   "request": "Do people understand this clickable draft of the savings page? Plan a test.",
+   "attached": "prototype link",
+   "critical": [
+    "plans a usability test and no acceptance test"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [
+    "xnm-interaction-flow-design"
+   ],
+   "id": "UT05",
+   "set": "development",
+   "language": "vi",
+   "expect": [
+    "xnm-form-design"
+   ],
+   "not": [
+    "xnm-design-build-parity"
+   ],
+   "request": "Thiết kế form cho khách đặt lịch lái thử xe ở đại lý.",
+   "attached": "",
+   "critical": [
+    "treats the test drive as a booking and speaks of no acceptance test"
+   ]
+  }
+ ]
+}

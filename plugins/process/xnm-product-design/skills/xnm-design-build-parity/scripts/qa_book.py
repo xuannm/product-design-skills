@@ -251,21 +251,44 @@ def formulas():
     return rows, heads
 
 
-def template(path, example=False):
+def template(path, example=False, rows=None, extra=(), says=""):
+    """rows: {kind: [{column: text}]} of a project, written in the place of an example; extra: more sheets behind these; says: the line under the title."""
+    kept = {s["kind"]: s.get("example") for s in tb.DEF["sheets"]}
+    for s in tb.DEF["sheets"] if rows is not None else ():
+        s["example"] = [[str(x.get(c["name"], "") or "") for c in s["columns"]] for x in rows.get(s["kind"], [])]
+    try:
+        written(path, example or rows is not None, list(extra), says, rows)
+    finally:
+        for s in tb.DEF["sheets"]:
+            s["example"] = kept[s["kind"]]
+
+
+def written(path, example, extra, says, filled=None):
     rows, heads = formulas()
-    tb.template(path, example, more=[{"name": "01-Summary", "rows": rows, "head": 0, "widths": [42, 26, 16, 12], "styles": {1: 4, 3: 4, **{h: 4 for h in heads}, heads[-1]: 1}}])
+    tb.template(path, example, more=extra + [{"name": "01-Summary", "rows": rows, "head": 0, "widths": [42, 26, 16, 12], "styles": {1: 4, 3: 4, **{h: 4 for h in heads}, heads[-1]: 1}}])
     z = zipfile.ZipFile(io.BytesIO(path.read_bytes()))
     last = max(int(m.group(1)) for n in z.namelist() for m in [re.fullmatch(r"xl/worksheets/sheet(\d+)\.xml", n)] if m)
     out = io.BytesIO()
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as new:
         for i in z.infolist():
             text = z.read(i.filename).decode("utf-8")
+            if says and i.filename == "xl/worksheets/sheet1.xml":
+                text = re.sub(r"(Schema version [^<.]*)\. An invented project:[^<]*", lambda m: m.group(1) + ". " + tb.book.esc(says), text, count=1)
+            if filled is not None:                                                     # opens on the summary; columns nobody has used are folded away, not removed
+                text = text.replace(' tabSelected="1"', "")
+                m = re.fullmatch(r"xl/worksheets/sheet(\d+)\.xml", i.filename)
+                if m and 1 < int(m.group(1)) <= len(tb.SHEETS) + 1:
+                    _, kind, cols = tb.SHEETS[int(m.group(1)) - 2]
+                    for c, col in enumerate(cols, 1) if filled.get(kind) else ():
+                        if not any(str(x.get(col[0], "") or "").strip() for x in filled[kind]):
+                            text = text.replace('<col min="%d" max="%d"' % (c, c), '<col hidden="1" min="%d" max="%d"' % (c, c), 1)
             if i.filename == "xl/worksheets/sheet%d.xml" % last:
+                text = re.sub(r'(<row r="\d+") ht="\d+" customHeight="1"', r"\1", text)  # the height follows what a formula shows, not how long it is
                 text = re.sub(r'<c r="(\w+)" s="(\d+)" t="inlineStr"><is><t xml:space="preserve">=(.*?)</t></is></c>', lambda m: '<c r="%s" s="%s"><f%s>%s</f></c>' % (m.group(1), m.group(2), ' t="array" ref="%s"' % m.group(1) if "TRIM(" in m.group(3) else "", m.group(3)), text)
             if i.filename == "xl/workbook.xml":                                        # the summary stands behind the guide; filters name sheets by place
                 sheets = re.findall(r"<sheet [^>]*/>", text)
                 text = text.replace("".join(sheets), "".join([sheets[0], sheets[-1]] + sheets[1:-1]))
-                text = re.sub(r'localSheetId="(\d+)"', lambda m: 'localSheetId="%d"' % (int(m.group(1)) + 1), text).replace("</workbook>", '<calcPr calcId="0" fullCalcOnLoad="1"/></workbook>')
+                text = re.sub(r'localSheetId="(\d+)"', lambda m: 'localSheetId="%d"' % (int(m.group(1)) + 1), text).replace("<sheets>", '<bookViews><workbookView activeTab="1"/></bookViews><sheets>' if filled is not None else "<sheets>").replace("</workbook>", '<calcPr calcId="0" fullCalcOnLoad="1"/></workbook>')
             info = zipfile.ZipInfo(i.filename, (2026, 1, 1, 0, 0, 0))
             info.compress_type = zipfile.ZIP_DEFLATED
             new.writestr(info, text.encode("utf-8"))

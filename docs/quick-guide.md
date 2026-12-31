@@ -14,6 +14,7 @@ Remember one name: **`xnm`**. Write it, then say what you need, in any language.
 | A flow | What it forgets | "What happens here when something goes wrong?" | `/xnm-product-design:xnm-find-edge-cases` |
 | A finished design | A specification | "Write down how these screens behave." | `/xnm-product-design:xnm-write-spec` |
 | A design and its specification | Ready or not | "Can this go to the developers?" | `/xnm-product-design:xnm-before-handover` |
+| A build, or notes of people trying it | Scenarios for the UAT, or its report | "We try the new version on Thursday. Prepare me." | `/xnm-product-design:xnm-uat` |
 | Anything else, or no idea where to begin | The right start | "Here is what I have. What now?" | `/xnm-product-design:xnm` |
 
 In Vietnamese:
@@ -28,6 +29,7 @@ In Vietnamese:
 - **Vietnamese:** "Chỗ này lỡ có lỗi thì sao?"
 - **Vietnamese:** "Viết rõ các màn hình này hoạt động thế nào."
 - **Vietnamese:** "Bản này đưa cho dev được chưa?"
+- **Vietnamese:** "Thứ Năm tụi mình thử bản mới, chuẩn bị giúp mình."
 
 ## Good to know
 - **Research and a proposal first, then a few questions.** For something new it looks up how others solve it and proposes a brief. Then you get the few questions that are left, with choices to click where the app offers that, and nothing is drawn before you answer. Then you get the steps it advises, and confirm them; it stops again where a choice is yours. Say who it is for, what it should change and where it runs, and there is less to ask. "Just draw it" skips the questions.
