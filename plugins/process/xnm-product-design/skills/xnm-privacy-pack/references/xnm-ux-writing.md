@@ -16,6 +16,8 @@ Besides the general kinds: consent requests, permission explanations, cookie ban
 - The two choices are parallel and neutral: "Allow" / "Don't allow", "Accept" / "Refuse". Never "Yes, improve my experience" against "No, I don't care about my privacy".
 - Name the action on the toggle in the positive: "Share my activity with friends", not "Don't hide my activity".
 - Say who: name the recipient or the category of recipients, not "partners".
+- Before a decision by a system: what it decides, what it looks at, and how to refuse or reach a human. "To improve our service" is not a purpose.
+- An opt-out that was honoured is confirmed in words: "Opt-out request honored" in California, also when the browser sent it.
 - Deletion text says what is deleted, what is kept, for how long and why.
 - Plain words for legal ideas, with the legal term available in the full notice.
 
@@ -29,17 +31,9 @@ Besides the general kinds: consent requests, permission explanations, cookie ban
 | Data controller | The company that decides how your data is used |
 | Withdraw consent | Change your mind |
 
-## Law by market (starting points; privacy counsel or the data protection officer to confirm)
-- EU and EEA: GDPR (lawful basis, consent conditions, transparency, data subject rights, data protection by design and by default, impact assessments, automated decisions); ePrivacy Directive for cookies and similar technologies. A reform of the cookie and consent rules (the "Digital Omnibus" on data) was still in negotiation in late 2026 and is not law: the existing rules apply. EU AI Act transparency duties apply to AI features (see the legal pack).
-- UK: UK GDPR, Data Protection Act 2018, Data (Use and Access) Act 2025, PECR for cookies and marketing, the Age Appropriate Design Code.
-- US: no federal comprehensive law. Twenty states had comprehensive privacy laws in effect in 2026 (more follow in 2027), and twelve of them require honouring a universal opt-out signal such as Global Privacy Control. California's CCPA/CPRA adds rules on opt-out, sensitive data, dark patterns and automated decision-making. Sector laws: HIPAA (health), GLBA (finance), FERPA (education), VPPA (video), state biometric laws such as Illinois BIPA, state consumer health data laws. Children: COPPA, whose amended rule has required compliance since 22 April 2026 (separate parental consent for disclosure to third parties, retention limits).
-- India: DPDP Act 2023 with the DPDP Rules 2025, phased in: consent manager provisions from November 2026, the main obligations (notice, consent, security, breach reporting, children) from May 2027.
-- China: PIPL (separate consent for sensitive data, sharing and cross-border transfer), Data Security Law, rules on minors and on app permissions.
-- Brazil: LGPD. Canada: PIPEDA and Quebec's Law 25. Japan: APPI. South Korea: PIPA. Gulf: the Saudi PDPL, the UAE federal data protection law and the free-zone regimes. Check each target market; this list is not complete.
-- Platform rules that act like law for apps: Apple's App Tracking Transparency, privacy nutrition labels and account deletion requirement; Google Play's Data safety form and account deletion requirement.
-- Standards and guidance: ISO/IEC 27701, ISO 31700 (privacy by design for consumer goods and services), EDPB guidelines on consent, on dark patterns and on data protection by design, the NIST Privacy Framework.
+## Law and standards by market
+`references/law-and-standards.md`: the rows for the target market only. Turning them into a design for several markets: `references/design-by-market.md`.
 
-Sources checked December 2026 for the dated items: https://www.europarl.europa.eu/legislative-train/spotlight-JD26/file-digital-package · https://www.enzuzo.com/blog/us-state-privacy-laws · https://www.hunton.com/privacy-and-cybersecurity-law-blog/coppa-rule-amendment-compliance-deadline-approaches · https://chambers.com/articles/s-r-data-india-s-digital-personal-data-protection-regime-takes-effect
 ---
 
 © 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

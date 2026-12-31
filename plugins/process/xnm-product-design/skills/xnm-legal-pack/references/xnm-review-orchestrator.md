@@ -15,7 +15,7 @@ Whenever the design binds the user to terms, charges money, runs a subscription,
 | Sign-up, terms, consent to terms | group TRM |
 | Prices, checkout, trials, subscriptions | groups PRC, SUB, WDR, ORD, DP |
 | Ads, sponsored content, reviews, claims | groups ADV, REV, CMP, CLM |
-| Chatbot, generated content | group AIT |
+| Chatbot, companion, generated content | group AIT · `xnm-ai-experience-review` with this pack |
 | Posts, comments, uploads, marketplaces | group UGC |
 | Young users | group AGE |
 | Any consumer product in the EU or US | groups A11Y-L · the accessibility checks of the audit skill |

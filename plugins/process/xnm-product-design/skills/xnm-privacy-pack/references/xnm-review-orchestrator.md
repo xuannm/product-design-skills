@@ -16,8 +16,9 @@ Whenever the design collects personal data, asks for a permission, shows a conse
 | Permission prompts | PRIV-03 · `xnm-writing-review` |
 | Consent, cookies, tracking | groups CNS, COOK, TRK, GPC, DP |
 | Sharing, social features, visibility | groups SHR, VIS |
-| Settings, account deletion | groups RGT, RET, PRIV-04 |
-| Children or teens | group CHD |
+| Settings, account deletion | groups RGT, SET, RET, PRIV-04 |
+| Identity check | group ID |
+| Children or teens, age signals | groups CHD, AGE |
 | AI, recommendations, scoring | groups ADM, AI |
 
 ## Merge order
