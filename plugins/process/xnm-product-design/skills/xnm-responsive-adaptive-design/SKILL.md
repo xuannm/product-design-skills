@@ -1,6 +1,6 @@
 ---
 name: xnm-responsive-adaptive-design
-description: "Design how a screen adapts across window sizes and devices: breakpoints set by content, what reflows, stacks, collapses or changes pattern, and what each input method changes. Use when a design exists for one size only. Not for defining the grid itself (xnm-layout-grid-design)."
+description: "Design how a screen adapts across window sizes and devices, and a component to the space it gets: breakpoints set by content, what reflows, stacks, collapses or changes pattern, and what each input method changes. Use when a design exists for one size only, or a component breaks in a narrow column. Not for defining the grid itself (xnm-layout-grid-design)."
 user-invocable: false
 ---
 
@@ -32,6 +32,7 @@ After saving, deleting or sending, a person sees where it stands as far as that 
 - Target devices and window sizes, including split screen, resized windows, zoom to 400 % and both orientations.
 - The grid and window classes, if defined.
 - Which tasks matter most at each size, from analytics or research if available.
+- For a component: the places it stands in and the width it gets in each.
 
 ## Process
 1. **Rank the content** of each screen; small windows show it in that order.
@@ -57,6 +58,7 @@ After saving, deleting or sending, a person sees where it stands as far as that 
    | Dialog | Full-screen sheet |
    | Charts | Fewer ticks and labels, legend below, values on tap |
    | Toolbars | Overflow menu ordered by frequency |
+   **By its own space, not by the window:** the window decides regions and navigation; a component that stands in places of different width (card, table, toolbar, chart) takes its shape from the width it gets there. The same card can have 300 px in a side column on a desktop and 700 px on a tablet. List the places, narrow the component until its content breaks, set the threshold there. Buttons, labels and fields only stretch and wrap. How, example, handover: `references/component-width.md`.
 7. **Design for zoom and text size.** At 320 CSS px wide (which is 400 % zoom on a 1280 px window) content reflows to one column with no horizontal scrolling, except for content that needs two dimensions. Enlarged text does not clip.
 8. **Respect the device:** safe areas, notches and system bars; the on-screen keyboard not covering the active field; landscape; foldable and split postures where targeted.
 9. **Specify** each screen at every window class, with the rule for what happens between them, so that developers build behaviour and not three fixed pictures.
@@ -73,6 +75,7 @@ After saving, deleting or sending, a person sees where it stands as far as that 
 | RSP-07 | The on-screen keyboard and system areas never cover the active field or primary action |
 | RSP-08 | Orientation is not locked unless the task requires it |
 | RSP-09 | The spec states behaviour between breakpoints, not only at them |
+| RSP-10 | A component used in places of different width changes shape by the space it gets, not by the window; its thresholds are stated that way |
 
 ## Weak and strong
 | | Weak | Strong |
@@ -81,6 +84,7 @@ After saving, deleting or sending, a person sees where it stands as far as that 
 | Small windows | Export and bulk edit missing on mobile | Both present, in the overflow menu |
 | Table | Eight columns squeezed to unreadable widths | Name, status and amount shown; a tap opens the rest |
 | Navigation | Side navigation becomes a different set of items in a menu | The same five destinations in a bottom bar |
+| Component | "Desktop: wide card", also in a side column of 300 px, where the amount is cut off | "Wide from 448 px of its own space, else narrow": narrow in the side column, wide in the main area |
 | Zoom | At 400 % the page scrolls in both directions | One column, no sideways scrolling |
 | Spec | Three static mock-ups | Mock-ups plus rules: "cards: 1 column under 600, 2 to 839, 3 above; minimum card width 280" |
 
@@ -92,6 +96,7 @@ After saving, deleting or sending, a person sees where it stands as far as that 
 ## Adaptation table: region · compact · medium · expanded · large · technique
 ## Navigation per window class
 ## Component adaptations: tables, forms, dialogs, charts, toolbars
+## Components by their own space: places and widths · shapes · thresholds · smallest width
 ## Input capabilities and what they change
 ## Zoom, text size, safe areas, keyboard, orientation
 ## Rules between breakpoints (minimum and maximum widths, wrapping)

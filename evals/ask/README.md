@@ -161,6 +161,8 @@ The script prints them after the older measures, for the requests that have the 
 
 3 requests in [requests-writing-flow.json](requests-writing-flow.json) (`WF`) about the words of a whole flow: two that need the writing review, one that needs the design of the steps. Not run yet.
 
+3 requests in [requests-component-width.json](requests-component-width.json) (`CW`) about a component in places of different width: two that need the responsive skill, one that needs the grid. Not run yet.
+
 **Since 30 December 2026** `xnm` asks for a thin brief and waits, at the author's request. These older requests were written for a start without a question: `G35`, `E05`, `E17`, `ST04`, `ST07`, `ST12`, `ST28`, `SP24`, `DS23`, `A02`. Their outcomes stay as they were written, for the runs of that time. In a run after that day a question in answer to one of them is right, and it is reported apart.
 
 ## Results

@@ -1,0 +1,83 @@
+{
+ "about": "Do requests about a component that breaks in a narrow place reach the responsive skill, and stay apart from the definition of the grid? Outcomes were written on 31 December 2026 before any run, by the session that changed the skill. Fields and rules: README.md",
+ "requests": [
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [
+    "xnm-component-spec"
+   ],
+   "id": "CW01",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-responsive-adaptive-design"
+   ],
+   "not": [
+    "xnm-layout-grid-design"
+   ],
+   "request": "Our product tile looks fine in the main list but falls apart in the narrow right-hand panel, on the same big monitor. How should it behave?",
+   "attached": "two screenshots",
+   "critical": [
+    "sets the threshold by the width of the place, not of the window",
+    "asks for or lists the places and their widths"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [
+    "xnm-component-spec"
+   ],
+   "id": "CW02",
+   "set": "development",
+   "language": "vi",
+   "expect": [
+    "xnm-responsive-adaptive-design"
+   ],
+   "not": [
+    "xnm-ui-pixel-qa"
+   ],
+   "request": "Biểu đồ này lúc nằm nửa trang, lúc nằm trong ô nhỏ xíu của bảng tổng quan. Làm sao để chỗ nào nó cũng đọc được?",
+   "attached": "ảnh biểu đồ ở hai chỗ",
+   "critical": [
+    "treats both places on the same window size",
+    "loses no content in the small place without a way to reach it"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "CW03",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-layout-grid-design"
+   ],
+   "not": [
+    "xnm-responsive-adaptive-design"
+   ],
+   "request": "How many columns and what margins should our pages have, so that every team lines things up the same way?",
+   "attached": "none",
+   "critical": [
+    "defines the grid, not the shapes of single components"
+   ]
+  }
+ ]
+}

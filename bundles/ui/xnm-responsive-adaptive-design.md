@@ -1,6 +1,6 @@
 # xnm-responsive-adaptive-design
 
-> Design how a screen adapts across window sizes and devices: breakpoints set by content, what reflows, stacks, collapses or changes pattern, and what each input method changes. Use when a design exists for one size only. Not for defining the grid itself (xnm-layout-grid-design).
+> Design how a screen adapts across window sizes and devices, and a component to the space it gets: breakpoints set by content, what reflows, stacks, collapses or changes pattern, and what each input method changes. Use when a design exists for one size only, or a component breaks in a narrow column. Not for defining the grid itself (xnm-layout-grid-design).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -34,6 +34,7 @@ After saving, deleting or sending, a person sees where it stands as far as that 
 - Target devices and window sizes, including split screen, resized windows, zoom to 400 % and both orientations.
 - The grid and window classes, if defined.
 - Which tasks matter most at each size, from analytics or research if available.
+- For a component: the places it stands in and the width it gets in each.
 
 ## Process
 1. **Rank the content** of each screen; small windows show it in that order.
@@ -59,6 +60,7 @@ After saving, deleting or sending, a person sees where it stands as far as that 
    | Dialog | Full-screen sheet |
    | Charts | Fewer ticks and labels, legend below, values on tap |
    | Toolbars | Overflow menu ordered by frequency |
+   **By its own space, not by the window:** the window decides regions and navigation; a component that stands in places of different width (card, table, toolbar, chart) takes its shape from the width it gets there. The same card can have 300 px in a side column on a desktop and 700 px on a tablet. List the places, narrow the component until its content breaks, set the threshold there. Buttons, labels and fields only stretch and wrap. How, example, handover: `references/component-width.md`.
 7. **Design for zoom and text size.** At 320 CSS px wide (which is 400 % zoom on a 1280 px window) content reflows to one column with no horizontal scrolling, except for content that needs two dimensions. Enlarged text does not clip.
 8. **Respect the device:** safe areas, notches and system bars; the on-screen keyboard not covering the active field; landscape; foldable and split postures where targeted.
 9. **Specify** each screen at every window class, with the rule for what happens between them, so that developers build behaviour and not three fixed pictures.
@@ -75,6 +77,7 @@ After saving, deleting or sending, a person sees where it stands as far as that 
 | RSP-07 | The on-screen keyboard and system areas never cover the active field or primary action |
 | RSP-08 | Orientation is not locked unless the task requires it |
 | RSP-09 | The spec states behaviour between breakpoints, not only at them |
+| RSP-10 | A component used in places of different width changes shape by the space it gets, not by the window; its thresholds are stated that way |
 
 ## Weak and strong
 | | Weak | Strong |
@@ -83,6 +86,7 @@ After saving, deleting or sending, a person sees where it stands as far as that 
 | Small windows | Export and bulk edit missing on mobile | Both present, in the overflow menu |
 | Table | Eight columns squeezed to unreadable widths | Name, status and amount shown; a tap opens the rest |
 | Navigation | Side navigation becomes a different set of items in a menu | The same five destinations in a bottom bar |
+| Component | "Desktop: wide card", also in a side column of 300 px, where the amount is cut off | "Wide from 448 px of its own space, else narrow": narrow in the side column, wide in the main area |
 | Zoom | At 400 % the page scrolls in both directions | One column, no sideways scrolling |
 | Spec | Three static mock-ups | Mock-ups plus rules: "cards: 1 column under 600, 2 to 839, 3 above; minimum card width 280" |
 
@@ -94,10 +98,75 @@ After saving, deleting or sending, a person sees where it stands as far as that 
 ## Adaptation table: region · compact · medium · expanded · large · technique
 ## Navigation per window class
 ## Component adaptations: tables, forms, dialogs, charts, toolbars
+## Components by their own space: places and widths · shapes · thresholds · smallest width
 ## Input capabilities and what they change
 ## Zoom, text size, safe areas, keyboard, orientation
 ## Rules between breakpoints (minimum and maximum widths, wrapping)
 ```
+
+---
+
+## File: `references/component-width.md`
+
+# Components that follow the space they get
+
+For a component that stands in places of different width. The window decides the page: regions, columns, navigation. The space a component gets decides its shape. A wide window does not mean a wide place.
+
+## Which components need it
+| Component | What to do |
+|---|---|
+| Stands in places of clearly different width and has parts to arrange: card, table, toolbar, chart, filter bar, form group | Work out its shapes, as below |
+| Button, label, field, badge, plain text | No threshold: it stretches within limits and wraps |
+| Exists once, at page level: top bar, main navigation | Follows the window |
+
+First try without a threshold: fluid width, wrapping, a minimum column width. A threshold is for a change of arrangement that wrapping cannot give.
+
+## Working out the shapes
+1. **List the places** and the real width in each: the inner width of the region, without its padding, at every window class, also with a side panel open. Take it from the layout or measure it; an unknown width is a question.
+2. **Narrow it slowly with the hardest content:** longest name, largest amount, all actions, longest language. Note the width at which it breaks and what breaks. The threshold lies just above.
+3. **Keep few shapes,** two, seldom three. A threshold that no place ever crosses is dropped.
+4. **Say what changes** in each shape: order, arrangement, what moves behind a control. Nothing is lost, reading and focus order still match what is seen.
+5. **Below the narrowest shape:** the smallest width the component stands. A place narrower than that gets another component, or the page changes.
+
+Pointer, touch and target size follow the input, never the width of the component.
+
+## Example (invented)
+An order card: number, status, amount, two actions.
+
+| Window | Place | Space for the card | By window (from 840) | By its own space (from 448) |
+|---|---|---|---|---|
+| 1440 | side column | 300 | wide shape, amount cut off | narrow shape, fits |
+| 1440 | main area | 900 | wide | wide |
+| 800 | main area | 700 | narrow, half empty | wide, fits |
+
+Found by narrowing: under about 440 the amount wraps under the status, so the threshold is 448 (28 rem). Narrow: number and status in one line, amount below, actions side by side at the bottom. Wide: all in one row.
+
+## Handover
+Per component: places and widths · shapes with their thresholds, measured on the place and not on the window · what changes · smallest width · content it was tried with. The shape follows from the space, so nobody sets it in code; if the design library draws it as a variant, say so there.
+
+For the web this is a size container query:
+
+```css
+.order-slot { container: order / inline-size; }
+.order-card { display: grid; }
+@container order (min-width: 28rem) {
+  .order-card { grid-template-columns: 1fr auto auto auto; }
+}
+```
+
+- The element that is measured is an ancestor; a component cannot ask for its own width. It needs a wrapper.
+- `inline-size` makes the wrapper ignore the width of its content: where the parent takes its width from the content (a flex item, `fit-content`) it can shrink to nothing. Give it a width or let it grow.
+- The width counted is that inside the padding of the wrapper.
+- A threshold in `rem` grows with the text size a user sets, so the narrow shape comes earlier. One in `px` does not.
+- The narrow shape stands outside the query, so a browser without support shows that one.
+
+Other platforms: the same rule, by whatever tells a component the space it is given; ask the developers what that is. Not known: name the thresholds and leave the means open.
+
+## Check
+Put the component in each of its places, then: just under and just over each threshold · longest content · text at 200 % · page at 400 % zoom · side panel opened and closed · right-to-left if offered. Nothing cut off, nothing lost, focus stays on the same element when the shape changes.
+
+## Sources
+Read on 31 December 2026: W3C, [CSS Conditional Rules 5](https://www.w3.org/TR/css-conditional-5/) (draft); MDN, [CSS container queries](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Container_queries); web.dev, [The new responsive](https://web.dev/articles/new-responsive) (page by window, component by container); V. Ayomipo, [Smashing Magazine, 2026](https://smashingmagazine.com/2026/09/stop-treating-css-container-queries-traditional-media-queries/). The points on wrapper, padding, shrinking and `rem` were also tried in Chrome on that day. "Two, seldom three shapes" is judgement; the widths in the example are invented.
 
 ---
 

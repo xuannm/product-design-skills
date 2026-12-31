@@ -852,7 +852,7 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 - `xnm-data-visualization-design`: Design charts, dashboards, data tables and grids. Not: `xnm-ux-metrics-heart`, `xnm-ux-statistics`
 - `xnm-iconography-design`: Define and extend a product's icon set: when to use an icon, grid and stroke rules, sizes, naming, labels, states, and how to test …
 - `xnm-layout-grid-design`: Define the layout system of a product: spacing scale, grid, columns, margins, breakpoints, density and page templates. Not: `xnm-ui-pixel-qa`, `xnm-responsive-adaptive-design`
-- `xnm-responsive-adaptive-design`: Design how a screen adapts across window sizes and devices: breakpoints set by content, what reflows, stacks, collapses or changes pattern, and what each …. Not: `xnm-layout-grid-design`
+- `xnm-responsive-adaptive-design`: Design how a screen adapts across window sizes and devices, and a component to the space it gets: breakpoints set by content, what reflows …. Not: `xnm-layout-grid-design`
 - `xnm-typography-system`: Choose and pair typefaces, set a product's type system and set letters by eye: spacing, kerning, optical alignment, line breaks. Not: `xnm-visual-design-review`, `xnm-ux-writing`
 - `xnm-visual-hierarchy-design`: Compose a screen so that the eye goes where it should: rank the content, then use size, weight, contrast, space, position and grouping to …. Not: `xnm-visual-design-review`, `xnm-art-direction`
 
