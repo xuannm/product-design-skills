@@ -191,7 +191,7 @@ flowchart TB
   release --> upload["Upload in Claude or ChatGPT"]
 ```
 
-In words: the three skills for writing are built from their source, every other skill is edited in place. Assistants that read the repository follow the branch `main`. The workflow `packages.yml` builds the archives and publishes a release when `VERSION` holds a new number. `bundles/` holds each skill as one file for assistants without plugins.
+In words: the three skills for writing are built from their source, every other skill is edited in place. Assistants that read the repository follow the branch `main`; Claude Code takes a new copy from there only when the version in the manifest of the plugin has changed. The workflow `packages.yml` builds the archives and publishes a release when `VERSION` holds a new number. `bundles/` holds each skill as one file for assistants without plugins.
 
 | Step | Automatic | By hand |
 | --- | --- | --- |

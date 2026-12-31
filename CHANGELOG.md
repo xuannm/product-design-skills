@@ -2,7 +2,7 @@
 
 Versions have three numbers: the last for corrections, the middle when something is added that you can call or fill in, the first when something is removed, renamed or answers differently on purpose.
 
-## Not released yet
+## 1.7.0 (2026-12-31)
 
 You pick how deep a job goes, with one click, and see what each level gives and leaves out. Results of research and reviews are pages people like to read.
 
@@ -15,6 +15,7 @@ You pick how deep a job goes, with one click, and see what each level gives and 
 - **Required and optional checks:** an entry under `not_checked` can say `required`, `part` and `who`. A required one holds up its part or the whole and keeps the job from being done; an optional one is shown and holds nothing up. Files from before are still read: what is not marked counts as required, so a report that said "ready for a decision" can now say "open". A copy of the script from before this version refuses the new form instead of reading it wrongly.
 - **Robotics pack:** a file of its own for checking translations (`xnm-translation-check` of globalization-skills): the words for pause, cancel, protective stop and emergency stop stay apart in every language, "sent" does not become "done", left and right keep their point of view, and spoken commands are tried aloud. Until now the general brief stood in.
 - **Name of the plugin:** Claude and ChatGPT show it as XNM Product Design. The plugin, its skills and commands keep their names.
+- **Version in Claude:** the plugin now carries the number of its release, so Claude Code shows which one you have. There, an installed copy changes with the next release and no longer with every change in between. The README says how to get new releases by themselves.
 
 ## 1.6.0 (2026-12-30)
 

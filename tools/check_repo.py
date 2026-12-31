@@ -16,9 +16,9 @@ What it checks, for every plugin:
 - findings tables: every table that starts with # and Code has the standard columns of docs/conventions.md, in order
 - shared parts: the Industry section of every general skill equals what tools/sync_skills.py generates, so the copies cannot drift apart
 - descriptions: skills that are easy to confuse (the CONFUSABLE pairs below) each name the other in their description
-- versions: no version in the Claude plugin manifests and marketplace entries, so that installed users follow the commits
-  (https://code.claude.com/docs/en/plugins/loading.md#versions-and-updates); the other manifest is at the
-  version in the file VERSION, which has an entry in CHANGELOG.md (tools/set_version.py sets all three)
+- versions: both manifests of a plugin are at the version in the file VERSION, which has an entry in CHANGELOG.md (tools/set_version.py sets
+  all of them). Claude Code shows this number and updates installed users when it changes; a marketplace entry has none, since the manifest
+  goes before it (https://code.claude.com/docs/en/plugins/loading.md#versions-and-updates)
 - manifests: the two plugin manifests agree, and the marketplace lists every plugin
 - packages: tools/build_packages.py builds a valid archive of every plugin for Claude and for ChatGPT, with every skill in it
 - generated files: SKILLS.md and every file under bundles/ are rebuilt in memory and compared byte for byte with what is committed
@@ -126,13 +126,10 @@ def front(text):
 
 
 def main():
-    for mf in sorted(PLUGINS.glob("*/*/.claude-plugin/plugin.json")):
-        if "version" in json.loads(mf.read_text(encoding="utf-8")):
-            err("%s: must not set a version, or installed users stop receiving commits" % mf.relative_to(ROOT))
     for entry in json.loads((ROOT / ".claude-plugin" / "marketplace.json").read_text(encoding="utf-8"))["plugins"]:
         if "version" in entry:
-            err("marketplace entry %s: must not set a version, or installed users stop receiving commits" % entry["name"])
-    for mf in sorted(PLUGINS.glob("*/*/plugin.json")):
+            err("marketplace entry %s: must not set a version; it stands in the manifest of the plugin" % entry["name"])
+    for mf in sorted(PLUGINS.glob("*/*/plugin.json")) + sorted(PLUGINS.glob("*/*/.claude-plugin/plugin.json")):
         if json.loads(mf.read_text(encoding="utf-8")).get("version") != RELEASE:
             err("%s: version must be %s, as in VERSION (tools/set_version.py)" % (mf.relative_to(ROOT), RELEASE))
     if not re.search(r"(?m)^## %s \(" % re.escape(RELEASE), (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")):

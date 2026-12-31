@@ -64,7 +64,7 @@ flowchart TD
 
 - Only evidence of the same commit counts. Results of another commit, of a part of the checks or of files that were not committed count as missing.
 - The archives are built once. What was checked is what is published.
-- A new number is set only with `tools/set_version.py`, when the author asks for a release.
+- A new number is set only with `tools/set_version.py`, when the author asks for a release. It reaches people who installed the plugin in Claude Code as soon as it is on `main`: let the checks pass on a branch first, then bring it to `main` and release at once.
 
 ## On a computer
 ```

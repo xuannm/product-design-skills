@@ -2,8 +2,9 @@
 """Set the version of the library.  Run: python tools/set_version.py 1.0.2 "What changed, in one sentence."
 
 Three numbers, X.Y.Z:  Z for corrections and changed text;  Y for new skills, commands or plugins;  X when a skill is renamed or removed.
-It writes VERSION, the version of every plugin.json (the manifest for ChatGPT) and a dated entry in CHANGELOG.md. The Claude manifests carry
-no version on purpose, so that Claude follows every commit. Once this is on main, .github/workflows/packages.yml publishes release vX.Y.Z.
+It writes VERSION, the version in both manifests of every plugin (for Claude and for ChatGPT) and a dated entry in CHANGELOG.md. Claude Code
+gives installed users a new copy only when this number changes, so bring it to main together with a release and never without one.
+On main, .github/workflows/packages.yml publishes release vX.Y.Z when somebody starts it by hand with the box "release".
 """
 import datetime, json, pathlib, re, sys
 
@@ -18,7 +19,7 @@ def main():
     if tuple(map(int, new.split("."))) <= tuple(map(int, current.split("."))):
         sys.exit("The version is %s; the new one must be higher." % current)
     (ROOT / "VERSION").write_text(new + "\n", encoding="utf-8")
-    for f in sorted(ROOT.glob("plugins/*/*/plugin.json")) + sorted(ROOT.glob("sources/*/src/plugin.json")):
+    for f in sorted(ROOT.glob("plugins/*/*/plugin.json")) + sorted(ROOT.glob("plugins/*/*/.claude-plugin/plugin.json")) + sorted(ROOT.glob("sources/*/src/plugin.json")):
         d = json.loads(f.read_text(encoding="utf-8"))
         d["version"] = new
         f.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
