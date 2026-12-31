@@ -44,7 +44,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
    |---|---|---|
    | Different people per version | N-1 two-proportion test; Fisher exact when fewer than one person is expected in a cell | Two-sample t-test (on log time for durations) |
    | Same people on both versions | McNemar test | Paired t-test |
-   | More than two versions | Correct for multiple comparisons, or test the planned pairs only | The same |
+   | More than two versions | Test the planned pairs only, or correct for multiple comparisons (Holm: `references/judging-results.md`) | The same |
 5. **Calculate with the script,** so that the same data gives the same figures each time:
    | Wanted | `python scripts/ux_stats.py …` |
    |---|---|
@@ -60,7 +60,8 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
    | How many, to tell two apart | `size-compare-rates 40 50` · `size-compare-means --sd 20 --difference 10` |
 
    Look at the values first: missing ones, attempts broken off, one person twice. What alpha and ICC do not show, and when groups may be compared: `measurement.md` in the references of `xnm-survey-design`. The script refuses empty cells and does not choose the test for you. For the median, more than two versions and anything else, write the calculation and show it.
-6. **Report** the estimate, the interval, the test, the p-value and the size of the difference, then what it means for the decision.
+6. **Judge it.** "Is it as good as before?", a difference between groups, missing answers, several rows for each person, many comparisons, adjusting for other causes, "nobody had the problem": `references/judging-results.md`.
+7. **Report** the estimate, the interval, the test, the p-value and the size of the difference, then what it means for the decision.
 
 ## Rules
 | Code | Rule |
@@ -74,7 +75,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 | STAT-07 | Who was sampled, and who was not, is stated with every number |
 | STAT-08 | Computed results come from running the calculation, with the script where it has the case, never from estimation by eye |
 | STAT-09 | A sample size is given only with its assumptions: base rate or spread, precision or smallest difference that matters, significance level, power, design. What the user did not give is asked for or declared, with the result for two or three values |
-| STAT-10 | A margin of error or interval for a whole population needs a random draw from it, or a named model with checked assumptions. For volunteers, panels and quotas the figure describes those who answered |
+| STAT-10 | A margin of error or interval for a whole population needs a random draw from it, or a named model with checked assumptions. For volunteers, panels and quotas the figure describes those who answered. An interval may stand beside it with the words "chance alone, for people like these", never as a margin for everybody |
 
 ## Weak and strong
 | | Weak | Strong |

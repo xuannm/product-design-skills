@@ -11,7 +11,7 @@ Read when an ERD or data model is asked for, or when data are stored, moved, joi
 6. **Kinds of a thing:** can one be two kinds at once? must it be one of them? can it change its kind? Kinds that differ only in a status are no kinds.
 7. **Trees** (category in category, manager of a manager): how deep, one parent or several, no circle, what happens to the children when the parent goes.
 8. **Why empty?** Not yet known, does not apply and not wanted to say are three things. One empty field for all three makes rules and reports wrong.
-9. **End of life.** What happens to the parts when the whole goes: forbidden, go with it, stay without it? Archived or erased, after how long, on whose word? Mark personal data (`xnm-privacy-pack` where it is there). Something that others refer to is ended, not deleted.
+9. **End of life.** What happens to the parts when the whole goes: forbidden, go with it, stay without it? Archived or erased, after how long, on whose word? Mark personal data (`xnm-privacy-pack` where it is there). Something that others refer to is ended, not deleted; its personal data are still erased or made unrecognisable when their time is over. What must be kept, and how long: a question for whoever is responsible for privacy.
 10. **Lists of codes:** who owns them, valid from and to; a withdrawn code stays readable in old records.
 11. **Units:** an amount has its currency, a measure its unit, a moment its time zone; a day (a birthday) has none.
 

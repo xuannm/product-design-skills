@@ -15,7 +15,7 @@ For a test of demanding work: several things to watch, interruptions, decisions 
 - **Measure load and performance together.** They can part: good results with high effort leave no reserve; a dull watch can be rated as hard.
 - **Practised people,** and practice with the new design before measuring; otherwise the test shows that it is new.
 - **The worst hour,** built with people of the trade: how many cases, which calls, which rare event. A quiet screen proves nothing.
-- **Same tasks and order for both designs,** or the order changed from person to person.
+- **Tasks of equal difficulty for both designs,** and which design comes first is drawn by lot: `comparing-designs.md`, part 3.
 - **Thinking aloud** is itself a second task: not while load, time or noticing is measured.
 - **Freezing, questions and ratings disturb** too: not all in one run, and task time and success come from a run without questions inside the task. Put the most important measure first.
 - **With people really at work:** never interrupt or freeze real cases that can do harm. Simulation, or watching and asking afterwards.

@@ -12,16 +12,21 @@ The JSON file lists what exists and what points to what:
 }
 A requirement that names no "targets" needs a screen. One that is met by something else says by what, and needs no screen:
   {"id": "REQ-007", "title": "Tell the user aloud", "targets": [{"kind": "voice", "id": "PROMPT-12"}]}
-Kinds: screen, sound, voice, state, email, log, rule, interface. Every target listed is needed: a sound and a screen are two targets.
+Kinds: screen, sound, voice, state, email, log, rule, interface, quality. Every target listed is needed: a sound and a screen are two targets.
 For kind "screen" the link is the one in "screens"; for the others "id" names the sound, the turn of the dialogue, the state,
-the email, the log record, the system rule or the interface.
+the email, the log record, the system rule, the interface, or for a quality (speed, availability) what it applies to.
+Business and stakeholder requirements are met by other requirements, not by a screen. They stand in a list of their own:
+  "goals": [{"id": "BRQ-01"}, {"id": "StR-001", "serves": ["BRQ-01"]}]
+and a requirement says "serves": ["StR-001"], or "duty": "tax law, keeping invoices" when a law or contract asks for it.
 Screens can come from a baseline inventory (the frame IDs and names), changes from a design change log.
 
 What it reports:
   no requirements                  the file lists none, so nothing was traced
   requirement without a screen     it needs a screen and no screen names it
   requirement without its target   it is met by one of the other kinds, and none is named
-  unknown target kind              the kind is none of the eight
+  unknown target kind              the kind is none of the nine
+  goal without a requirement       nothing serves the goal (only when "goals" is there)
+  requirement without a goal       it serves no goal and names no duty (only when "goals" is there)
   requirement without a test       no test names the requirement; an empty or missing list of tests means every one
   screen without a requirement     the screen names no requirement: unrequested design, or a missing requirement
   change without a test            no test names the change
@@ -36,7 +41,7 @@ Only the Python standard library is used.
 import json
 import sys
 
-KINDS = ("screen", "sound", "voice", "state", "email", "log", "rule", "interface")
+KINDS = ("screen", "sound", "voice", "state", "email", "log", "rule", "interface", "quality")
 
 
 def main():
@@ -46,6 +51,7 @@ def main():
         data = json.load(fh)
     reqs, screens = data.get("requirements") or [], data.get("screens") or []
     tests, changes = data.get("tests") or [], data.get("changes") or []
+    goals = data.get("goals") or []
     found, unchecked = [], []
     if data.get("screens") is None:
         unchecked.append("requirements against screens: the file has no list of screens")
@@ -53,8 +59,10 @@ def main():
         unchecked.append("what the tests cover: the file has no list of tests; every requirement and change is reported as untested")
     if data.get("changes") is None:
         unchecked.append("design changes against tests: the file has no list of changes")
+    if data.get("goals") is None and any(r.get("serves") for r in reqs):
+        unchecked.append("requirements against goals: requirements name what they serve, but the file has no list of goals")
     add = lambda kind, where, text: found.append((kind, where, text))
-    for label, items in (("requirements", reqs), ("screens", screens), ("tests", tests), ("changes", changes)):
+    for label, items in (("requirements", reqs), ("screens", screens), ("tests", tests), ("changes", changes), ("goals", goals)):
         seen = set()
         for x in items:
             if x["id"] in seen:
@@ -72,6 +80,23 @@ def main():
     with_screen = {r for s in screens for r in s.get("requirements", []) or [] if r in req_ids}
     if not reqs:
         add("no requirements", "requirements", "The file lists no requirement: nothing was traced.")
+    if data.get("goals") is not None:
+        goal_ids, served = {g["id"] for g in goals}, set()
+        for x in goals + reqs:
+            serves = x.get("serves") or []
+            if isinstance(serves, str):
+                serves = [serves]
+            for ref in serves:
+                if ref not in goal_ids or ref == x["id"]:
+                    add("unknown reference", x["id"], "Serves '%s', which is not another entry in the list of goals." % ref)
+                else:
+                    served.add(ref)
+        for g in goals:
+            if g["id"] not in served:
+                add("goal without a requirement", g["id"], "%s: nothing serves it." % (g.get("title") or "No title"))
+        for r in reqs:
+            if not r.get("serves") and not str(r.get("duty") or "").strip():
+                add("requirement without a goal", r["id"], "%s: it serves no goal and names no duty: its reason is missing, or it is not needed." % (r.get("title") or "No title"))
     has_target = set()
     for r in reqs:
         targets = r.get("targets") or [{"kind": "screen"}]

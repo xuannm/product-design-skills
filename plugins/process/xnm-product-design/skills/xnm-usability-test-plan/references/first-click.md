@@ -20,7 +20,7 @@ It does not fit when the way in lies behind something a picture does not show: a
    |---|---|
    | "Where would you click to see your orders?" (the menu says Orders) | "The shoes you bought last week do not fit. You want your money back. Where do you click first?" |
 4. **The right areas, before anybody clicks.** Mark every place that really leads there, also the second-best way and search, and write down why. Moving an area after seeing the clicks makes the result worthless. A click just beside a target is counted by a rule set now.
-5. **People** from the real group. With a handful, moderated, you learn why; for a share that means something, about 30 or more for each version is a common start, and `xnm-ux-statistics` gives the number for the margin needed. Newcomers and those who know the product are looked at apart.
+5. **People** from the real group. With a handful, moderated, you learn why; for a share that means something, about 30 or more is a common start for one picture; between two versions 30 each show only gaps of about 33 points (50% against 83%, at 80% power), and `xnm-ux-statistics` gives the number for the margin needed. Newcomers and those who know the product are looked at apart.
 6. **Order** of tasks changed from person to person. One picture seen many times teaches itself.
 7. **Pilot** with two or three people: is the task understood, does the picture load at full size, are the areas right?
 

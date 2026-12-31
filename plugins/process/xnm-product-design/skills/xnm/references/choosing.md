@@ -38,6 +38,7 @@ Read this when two or more skills still fit after you have read their descriptio
 | "Is this insight solid", "argue against it", "can we decide now" | `xnm-research-review` | `xnm-ux-statistics`, for a figure alone; `xnm-review-orchestrator`, for a design |
 | "Which research do we need", "how do I find this out" | `xnm-discovery-plan` | `xnm-user-interviews`, once interviews are settled |
 | "What should we research next", "opportunity tree", "which idea do we test first" | `xnm-discovery-plan` | `xnm-prioritization`, when the list only has to be put in order; `xnm-ideation`, when ideas are missing |
+| "How much evidence is enough", "can we stop researching", "which team's research first", "may designers do their own research" | `xnm-discovery-plan` | `xnm-research-review`, whether evidence that is there carries this conclusion |
 | "Which parts of this design are proven, which are guesses" | `xnm-research-repository` | `xnm-research-review`, whether one conclusion holds; `xnm-review-orchestrator`, what is wrong with the design |
 | "We released it, were we right", "write down what we expect" | `xnm-design-decision-record` | `xnm-ux-metrics-heart`, what to measure; `xnm-ab-test-plan`, when users can be split by chance |
 | "What do we know already", "add this to our file", "is this outdated" | `xnm-research-repository` | `xnm-research-synthesis`, which answers from the sources and keeps nothing |
@@ -64,6 +65,8 @@ Read this when two or more skills still fit after you have read their descriptio
 | "Whom do we win first", "how do we go to market" | `xnm-ux-strategy` | `xnm-content-strategy`, what to publish; `xnm-conversion-review`, visitors who do not sign up |
 | "What could make this fail", "a pre-mortem" | `xnm-discovery-plan` | `xnm-abnormal-case-finder`, what goes wrong inside a flow; `xnm-ux-strategy`, when directions are weighed |
 | "Customers keep asking for this", "sort these feature requests" | `xnm-requirements-analysis` | `xnm-prioritization`, when the needs are clear and only the order is wanted; `xnm-qualitative-analysis`, for interviews |
+| "What should I ask our stakeholders", "two departments want opposite things", "which diagrams do we need at all", "is this old system still worth it" | `xnm-requirements-analysis` | `xnm-user-interviews`, when customers or users are asked; `xnm-workshop-plan`, for the agenda of a meeting; `xnm-design-workflows` (WF-14), for one release |
+| "Can we trust this data", "why do two reports differ", "plan moving the records" | `xnm-domain-model` | `xnm-behavior-analytics-review`, when usage figures are to be read |
 | "Does the build really stick to our rules", "can a normal user still get in there" | `xnm-design-build-parity` | `xnm-spec-traceability`, which links documents and screens; `xnm-business-rules-decision-model`, when the rule itself is open |
 | "User stories out of this", "put it in our backlog" | `xnm-use-case-writer` | `xnm-requirements-analysis`, when needs are not clear yet |
 | "Is this concept any good", "how do we test the idea", "whom do we ask", "is the sample representative" | `xnm-discovery-plan` | `xnm-usability-test-plan`, whether people get through it; `xnm-ux-statistics`, for the calculation |

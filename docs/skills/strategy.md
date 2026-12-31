@@ -49,7 +49,7 @@ Most waste in design is good work on the wrong thing. It happens because a solut
 
 **Foundation.** [Howard 1966](sources.md#howard66): information has a value only if it can change a choice, and it can be worth less than it costs. [Mitchell and others 1989](sources.md#mitchell89) found that people name more reasons when they imagine that something has already happened. *Evidence: strong.* **In the skill:** decision first, method last; and one looks back from an imagined failure.
 
-**Why in this order.** A solution in the request is turned back into its problem. Then comes the decision, then three lists: known, assumed, unknown. The study goes to what is uncertain and would hurt most if wrong. The method is chosen last, since it follows from the question. Before a plan starts, one imagines that it has failed and asks why; each cause taken on changes the plan today.
+**Why in this order.** A solution in the request is turned back into its problem. Then comes the decision, then three lists: known, assumed, unknown. The study goes to what is uncertain and would hurt most if wrong. How much evidence is enough follows from that harm, too. The method is chosen last, since it follows from the question. Before a plan starts, one imagines that it has failed and asks why; each cause taken on changes the plan today.
 
 - **Easy mistake:** "We need a survey." That is an answer; what was the question?
 - **Not for:** holding the talks themselves, or drawing the solution.
@@ -79,9 +79,9 @@ Most waste in design is good work on the wrong thing. It happens because a solut
 
 **The heart of it.** A score looks like knowledge even when it is a feeling with a decimal point. The value of the method lies elsewhere: people have to say what they think matters, before they see who wins.
 
-**Foundation.** [Dawes 1979](sources.md#dawes79) showed that simple sums of a few criteria often do better than an expert’s overall feeling, even with rough weights. [Fischer 1995](sources.md#fischer95) shows that weights shift with the range on the scale. *Evidence: strong.* **In the skill:** criteria before scores, and the ranking is tried with other weights.
+**Foundation.** [Dawes 1979](sources.md#dawes79) showed that simple sums of a few criteria often do better than an expert’s overall feeling, even with rough weights. [Fischer 1995](sources.md#fischer95) shows that weights shift with the range on the scale. [Reinertsen 2009](sources.md#reinertsen09) puts a price on waiting. *Evidence: strong.* **In the skill:** criteria before scores, and the ranking is tried with other weights.
 
-**Why in this order.** Criteria and scale are agreed before anything is scored, otherwise they are bent to fit the favourite. Each score shows what it rests on. Then the skill turns the least certain ones a little. If the order changes, the two are level, and one of them needs a closer look rather than a third decimal.
+**Why in this order.** Criteria and scale are agreed before anything is scored, otherwise they are bent to fit the favourite. Each score shows what it rests on. Then the skill turns the least certain ones a little. If the order changes, the two are level, and one of them needs a closer look rather than a third decimal. Where time decides, the question is another: what is lost for each week without it?
 
 - **Easy mistake:** counting one thing twice under two names.
 - **Not for:** deciding the direction itself.

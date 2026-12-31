@@ -34,12 +34,12 @@ Split by what **existed before the change**: platform, version, source, new or k
 ## 5. What happened at that time?
 Line up releases, flags, prices, campaigns, faults, competitors, holidays, law. Then test each candidate against the facts, in a table:
 
-| Candidate | Began on the day? | Hits only those who fell? | Explains the size? | Would also have moved | Did it? |
+| Candidate | Began on the day, or after the delay this cause would need? | Hits only those who fell? | Explains the size? | Would also have moved | Did it? |
 |---|---|---|---|---|---|
 | New address form, 4 May | yes, 14:00 | yes, phones | yes: 71% to 58% at that step | errors on the postcode | up four times |
 | End of the campaign, 1 May | no, 3 days earlier | no, all sources | a fifth at most | visitors | down 6% |
 
-A candidate that fails one of the first three is out or carries only a part. **Look for the one thing that would speak against the favourite.** Two causes at once are common: say what each explains and what remains unexplained.
+The delay is stated before looking, with its reason: a new price reaches cancellations only at the next renewal. A candidate that fails one of the first three is out or carries only a part. **Look for the one thing that would speak against the favourite.** Two causes at once are common: say what each explains and what remains unexplained.
 
 ## 6. How sure
 | Word | Needs |

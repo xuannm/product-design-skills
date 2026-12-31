@@ -32,7 +32,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 1. **Prepare the tree.** Include the whole hierarchy to the depth users would navigate; leave out search, cross-links and visual cues.
 2. **Write tasks.** One per key item, phrased as a goal in the user's words without using the labels in the tree. Around 8 to 10 tasks per participant, in random order. Start with an easy warm-up task, which also helps screen out careless answers in an unmoderated study.
 3. **Define the correct answers** for each task before running, including every acceptable location.
-4. **Participants.** For measured results and for comparing two trees, plan for about 50 per tree as a default; when comparing two trees, state first the smallest difference in success that would change the decision, and say what a sample of this size can and cannot show (`xnm-ux-statistics`). Report direct success, success after backtracking, failure and abandonment separately; for a qualitative check with a moderator, a handful per user group is enough to hear why people go wrong.
+4. **Participants.** For measured results and for comparing two trees, plan for about 50 per tree as a default; when comparing two trees, state first the smallest difference in success that would change the decision, and calculate the number for it (`xnm-ux-statistics`). 50 per tree suits one rate; between two trees it shows only gaps of about 27 points (50% against 77%, at 80% power). Report direct success, success after backtracking, failure and abandonment separately; for a qualitative check with a moderator, a handful per user group is enough to hear why people go wrong.
 5. **Analyse per task,** each user group before the total:
    | Measure | Meaning |
    |---|---|
@@ -59,7 +59,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 | Correct answer | Decided after seeing the results | Every acceptable destination written down before the test |
 | Tree | The top two levels only | The full structure to the level where the answer lives, as plain text, with no visual design |
 | Reading a result | "70% success, so the label works." | "70% reached it, but only 35% went there directly; most first opened Account and came back: the label under Billing is not expected there." |
-| Sample | 6 participants, reported as percentages | Enough for the comparison intended (around 50 for numbers); with fewer, report paths and counts only |
+| Sample | 6 participants, reported as percentages | Around 50 for a single rate, for a comparison the number calculated for the gap that matters; with fewer, report paths and counts only |
 
 ## Output
 ```

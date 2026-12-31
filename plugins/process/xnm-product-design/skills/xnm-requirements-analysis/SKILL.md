@@ -1,6 +1,6 @@
 ---
 name: xnm-requirements-analysis
-description: "Turn raw input (a brief, meeting notes, interviews, tickets, a list of wishes) into analysed requirements: classified, testable, traced, checked for conflicts and gaps. Also sorting customer requests by need, business case and feasibility, the impact of a business change, and whether process, rules, data and states agree. Use before design or specification. Not for the screen-by-screen spec of a finished design (xnm-spec-writer), quality attributes alone (xnm-nonfunctional-requirements) or design from engineering documents (xnm-technical-input-to-design)."
+description: "Turn raw input (a brief, meeting notes, interviews, tickets, a list of wishes) into analysed requirements: classified, testable, traced, checked for conflicts and gaps. Also drawing out what stakeholders have not said and settling their conflicts, how much analysis and which models, customer requests by need, business case, the impact of a change, whether models agree, and whether a running system was worth it. Use before design or specification. Not for the screen-by-screen spec of a finished design (xnm-spec-writer), quality attributes alone (xnm-nonfunctional-requirements) or design from engineering documents (xnm-technical-input-to-design)."
 user-invocable: false
 ---
 
@@ -34,9 +34,12 @@ Open only the page that is asked for or that a finding calls for; without raw in
 
 | Asked | Page |
 |---|---|
+| It is still in people's heads or an old system, something seems to be missing, those involved want different things | `references/drawing-out.md` |
+| How much analysis, which models, how detailed, for which way of delivery; what is inside and outside; several departments | `references/how-much-analysis.md` |
 | A heap of requests from customers, support or sales: what is behind them, what to answer | `references/customer-requests.md` |
 | Is it worth it, can it be done, which option | `references/business-case.md` |
 | What does this change touch, for whom, shall we do it | `references/change-impact.md` |
+| It is in use: was it worth it; keep, improve, replace or end it | `references/does-it-work.md` |
 | Do process, rules, data, states and requirements agree | `references/model-consistency.md`; also before a specification rests on two or more models |
 
 ## The four kinds of requirement
@@ -53,23 +56,23 @@ Keep them apart; most confusion comes from mixing them.
 A design decision ("a blue button", "use a dropdown") and a project task ("train the agents") are neither: record them in their own lists.
 
 ## Process
-1. **Stakeholders.** List every group that uses, pays for, operates, supports, regulates or is affected by the result. For each: what they need, their influence on the decision, and who speaks for them. A group with no named person is a risk.
-2. **Scope and context.** Draw the boundary: what is inside the solution, which people and systems sit outside and exchange something with it, and what is explicitly out of scope. A use-case diagram from `xnm-use-case-model` shows this on one page.
+1. **Stakeholders.** List every group that uses, pays for, operates, supports, regulates or is affected by the result. For each: what they need, their influence, what they may decide, and who speaks for them. A group with no named person is a risk.
+2. **Scope and context.** Draw the boundary: what is inside the solution, which people and systems sit outside and exchange something with it, and what is explicitly out of scope. On one page: the context picture in `references/how-much-analysis.md` (what is exchanged), or a use-case diagram from `xnm-use-case-model` (who wants what).
 3. **Extract.** Read every source and pull out each statement of need. Keep the source and, where there is one, the exact words. Do not add requirements nobody stated; a need you think is missing goes to the gap list in step 6 as a question.
 4. **Classify** each statement into the kinds above, or into: assumption, constraint, business rule (hand to `xnm-business-rules-decision-model`), design decision, open question.
 5. **Rewrite** each requirement so that it is:
-   - **atomic**: one need; split on "and", "or", "as well as";
+   - **atomic**: one need; split where "and", "or", "as well as" join two needs, never inside one condition ("returned and below the limit") or one choice ("by card or invoice");
    - **unambiguous**: no "fast", "easy", "user-friendly", "etc.", "if possible", "as appropriate";
    - **testable**: someone could write a test that passes or fails;
    - **free of solution** unless the solution is a real constraint;
-   - **traced**: its source and the business requirement it serves.
-   Give IDs in the library's format: `BRQ-<FEAT>-<nn>` for business requirements, `StR-<FEAT>-<nnn>` for stakeholder requirements, `REQ-<FEAT>-<nnn>` for solution requirements. `BR-` is kept for business rules and is never used for a requirement.
+   - **traced**: its source, and the business requirement it serves or the duty (law, contract, standard) it meets.
+   Give IDs in the library's format: `BRQ-<FEAT>-<nn>` for business requirements, `StR-<FEAT>-<nnn>` for stakeholder requirements, `REQ-<FEAT>-<nnn>` for functional and transition requirements, `NFR-<FEAT>-<nnn>` for non-functional ones; one requirement has one ID. `BR-` is kept for business rules and is never used for a requirement.
 6. **Analyse the set**, not only each line:
    - conflicts: two requirements that cannot both hold; say who has to decide;
    - duplicates and near-duplicates;
    - gaps: walk the process (`xnm-business-process-model`), the life cycle of each main object (`xnm-state-machine-model`) and create / read / change / remove / list for each entity (`xnm-domain-model`), and note what no requirement covers;
-   - orphans: a solution requirement that serves no business or stakeholder requirement is either missing its reason or is not needed.
-7. **Verify and validate.** Verify: each requirement meets the quality rules of step 5. Validate: each one, if delivered, moves a business requirement, and its stakeholder confirms it. An assistant can verify; only the stakeholders validate. Mark every requirement `Draft`, `Verified` or `Validated by <name, date>`; never mark one validated on a person's behalf.
+   - orphans: a solution requirement that serves no business or stakeholder requirement and meets no duty is either missing its reason or is not needed.
+7. **Verify and validate.** Verify: each requirement meets the quality rules of step 5. Validate: each one, if delivered, moves a business requirement or meets a duty, and its stakeholder confirms it. An assistant can verify; only the stakeholders validate. Mark every requirement `Draft`, `Verified` or `Validated by <name, date>`; never mark one validated on a person's behalf. Validated says the need is right, not that it will be built: that is `Agreed in v<n> by <who decides>`. Changed text goes back to `Draft`; what no longer holds is `Withdrawn <date, reason>`.
 8. **Prioritise** with the method the team already uses, or Must / Should / Could / Won't this time. A set in which everything is Must is not prioritised: ask what would be cut first.
 
 ## Checks
@@ -77,13 +80,13 @@ A design decision ("a blue button", "use a dropdown") and a project task ("train
 |---|---|---|
 | REQA-01 | Every requirement has an ID, a kind, a source and a status | M |
 | REQA-02 | Every requirement is atomic and testable; vague words are replaced by a measure or raised as a question | M |
-| REQA-03 | Every solution requirement traces up to a stakeholder or business requirement | M |
+| REQA-03 | Every solution requirement traces up to a stakeholder or business requirement, or to a named duty | M |
 | REQA-04 | Every business requirement has a measure and a target | M |
 | REQA-05 | Conflicts are listed with the person who decides, not resolved silently | C |
 | REQA-06 | Assumptions and constraints are listed apart from requirements | m |
 | REQA-07 | No requirement was added that no source supports; proposed additions are in the gap list as questions | C |
 | REQA-08 | Out of scope is written down | M |
-| REQA-09 | Nothing is marked validated without a named person and a date | C |
+| REQA-09 | Nothing is marked validated or agreed without a named person and a date | C |
 
 ## Weak and strong
 | | Weak | Strong |

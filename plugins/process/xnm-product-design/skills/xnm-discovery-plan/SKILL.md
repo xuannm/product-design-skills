@@ -1,6 +1,6 @@
 ---
 name: xnm-discovery-plan
-description: "Work out what has to be learned before deciding, and how: problem, assumptions, research questions, method, whom to ask and what such a sample can say; studies of a market, concept or brand; the opportunity solution tree; the Word and Excel files a study needs (plan, guide, invitations, consent draft, study book). Use at the start of a project, for which research to do next, how to choose people or include disabled, older or low-literacy ones, whether a concept is any good, a pre-mortem of a plan, or to check a research plan for bias. Not for one study's guide, form or tasks (xnm-user-interviews, xnm-survey-design, xnm-usability-test-plan), judging finished conclusions (xnm-research-review), the direction (xnm-ux-strategy), the whole project (xnm-design-thinking-plan) or choosing a skill (xnm)."
+description: "Work out what has to be learned before deciding, and how: problem, assumptions, research questions, method, whom to ask and what such a sample can say; studies of a market, concept or brand; the opportunity solution tree; the Word and Excel files a study needs (plan, guide, invitations, consent draft, study book). Use at the start of a project, for which research comes first and who may do it, how much evidence a decision needs, how to choose people or include disabled, older or low-literacy ones, whether a concept is any good, a pre-mortem, or to check a research plan for bias. Not for one study's guide, form or tasks (xnm-user-interviews, xnm-survey-design, xnm-usability-test-plan), judging finished conclusions (xnm-research-review), the direction (xnm-ux-strategy), the whole project (xnm-design-thinking-plan) or choosing a skill (xnm)."
 user-invocable: false
 ---
 
@@ -37,6 +37,9 @@ What triggered the work, or the decision it serves, is missing: ask what is open
 | "Prepare the study", "make the files", invitations, a consent form | `references/study-kit.md` and `scripts/study_kit.py`: one description, a folder of files with shared IDs |
 | "Is this concept any good?", "how do we test the idea?" | `references/concept-test.md`: a reading, a test, or both, never mixed up |
 | "What should we research next?" with needs, ideas or a backlog on the table; an opportunity solution tree | `references/opportunity-tree.md`: one thing to find out first, and why |
+| "How sure do we have to be?", "can we stop researching?", hardly any time, people or money, a decision already made | `references/enough-evidence.md`: the least evidence by what being wrong would do |
+| Several teams or questions want research, a research roadmap, regular talks with users, colleagues doing research | `references/research-programme.md` |
+| Two or more studies that build on each other | `references/combining-studies.md` |
 | "What could make this fail?", a pre-mortem of a feature, release or plan | `references/pre-mortem.md` |
 | A market, customer groups, how a brand is seen, changes over time | `references/market-studies.md` |
 | "Whom do we ask?", "how many?", "is this representative?" | `references/choosing-people.md` |
@@ -57,7 +60,7 @@ What triggered the work, or the decision it serves, is missing: ask what is open
    | Criterion | Go on with the change flow if people looked for it before they cancelled, in most of the cases we see |
    A question is repaired when it holds its answer, names a solution, asks for everything at once, or cannot be answered by the method chosen.
 5. **Method.** The question decides: does it ask what people do, can do, say, or how many, or what caused something? Then access, time, risk and what exists: `references/method-choice.md`. Recommend one way, say in a line why, what it cannot show, whom to recruit, and the runner-up with what would make it better. Then one line for each likely result: if we see this, we do that. Two results that lead to the same step mean a smaller study, or none.
-6. **Plan** who does what and by when, with a fixed end date and what counts as enough to decide. Discovery that never ends is a failure mode.
+6. **Plan** who does what and by when, with a fixed end date and what counts as enough to decide (`references/enough-evidence.md` when being wrong is dear or nobody agrees). Discovery that never ends is a failure mode.
 7. **Synthesise** (`xnm-qualitative-analysis` for one set of notes, `xnm-research-synthesis` for several sources), then frame the problem: a problem statement, the outcomes wanted and how they would be measured (`xnm-ux-metrics-heart`), what is out of scope.
 8. **Decide next:** ideas (`xnm-ideation`), more research on a named gap, or stop because the problem is not worth solving. Stopping is a valid result. Whichever it is, keep the decision with its evidence: `xnm-design-decision-record`.
 

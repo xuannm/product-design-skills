@@ -31,17 +31,18 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 1. **Is an experiment the right tool?** Enough traffic to reach the sample in a reasonable time; a metric that responds within the test; a change that can be assigned at random; a decision that depends on the result. If not, say so and propose another method. Already live for everybody, or no split possible: `references/without-a-split.md`, the best comparison that is left and how to try to break it.
 2. **Hypothesis:** "Because <evidence>, changing <what> for <whom> will move <metric> by at least <amount>."
 3. **Metrics:** one primary metric that reflects user value; guardrail metrics that must not get worse (errors, refunds, cancellations, contacts to support, speed); diagnostic metrics to explain.
-4. **Design:** unit of assignment (person, account, session), split, audiences, exposure point; one change per variant unless the plan is multivariate.
-5. **Sample and duration:** from baseline, smallest effect worth detecting, significance level and power (`xnm-ux-statistics`); run whole weeks to cover weekly cycles; fix the stopping rule in advance.
-6. **Quality checks before reading results:** the split matches the planned ratio; both variants were recorded correctly; no overlapping experiment distorts it. If a check fails (the split is off, or one variant recorded events differently), do not read the effect: put the conclusion on hold, record who verifies the cause, which period and which users are affected, and the condition for analysing again.
-7. **Analysis and decision:** effect with confidence interval on the primary metric; guardrails; planned segments only; then ship, iterate or stop, with the reason.
+4. **Design:** unit of assignment (person, account, session), split, audiences, exposure point; one change per variant, a multivariate plan, or a bundle when the decision is about the bundle: then no single part gets the credit.
+5. **Sample and duration:** from baseline, smallest effect worth detecting, significance level and power (`xnm-ux-statistics`); size each guardrail for its border too (one with a low base rate and a tight border can need more people than the primary metric). Out of reach: say so before the start, and decide whether to release in steps with a limit for stopping instead. Run whole weeks to cover weekly cycles; fix the stopping rule in advance.
+6. **Quality checks before reading results:** the split matches the planned ratio (chi-square test against the plan; p below about 0.001 means hold: with 100,000 people at 50/50, a side more than about 520 away from 50,000); both variants were recorded correctly; no overlapping experiment distorts it. If a check fails (the split is off, or one variant recorded events differently), do not read the effect: put the conclusion on hold, record who verifies the cause, which period and which users are affected, and the condition for analysing again.
+7. **Analysis and decision:** effect with confidence interval on the primary metric; guardrails against their border; planned segments only; then ship, iterate or stop, with the reason.
 
 ## Rules
 | Code | Rule |
 |---|---|
 | ABT-01 | The hypothesis, primary metric, sample size and stopping rule are written before the test starts |
-| ABT-02 | The test is not stopped early because the result looks good, unless a sequential method was planned |
-| ABT-03 | A variant that wins on the primary metric and harms a guardrail is not a win |
+| ABT-02 | The test is not stopped early because the result looks good, unless a sequential method was planned. Stopping for harm or broken recording is always allowed: the limit, who watches it and how often are fixed before the start. After such a stop no gain is claimed on the primary metric |
+| ABT-03 | A variant that wins on the primary metric and harms a guardrail is not a win. "No significant harm" is no proof of safety: each guardrail gets the largest worsening that is acceptable, fixed before the start, and its interval has to stay within it |
+| ABT-10 | The figures are reckoned in the unit that was split: people split and visits counted, or shops split and customers counted, makes chance look like an effect. If one version reaches the people of the other (shared stock, chats, sellers), split whole groups |
 | ABT-04 | Segments found after the fact are hypotheses for a new test, not conclusions |
 | ABT-05 | No variant hides a cost, weakens a warning, makes refusal or cancellation harder, or treats people unfairly; price and consent variants need sign-off from the owners of legal and privacy |
 | ABT-09 | Without a split by chance no effect is stated from before and after alone; the comparison, what it rests on and the tests it passed stand in the same sentence or beside it |
@@ -56,7 +57,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 | Primary metric | Clicks on the changed button | The outcome the user and the business care about (orders completed), with clicks as a diagnostic |
 | Guardrail | None | Refunds, cancellations, support contacts and page speed must not get worse |
 | Stopping | "Stop when it reaches significance." | A sample size and a duration of whole weeks fixed in advance, or a sequential method chosen before the start |
-| Variant | Three changes bundled in B | One change per variant, or a planned multivariate design |
+| Variant | Three changes bundled in B | One change per variant, a planned multivariate design, or a redesign judged as a whole, with nothing said about its parts |
 | Conclusion | "B won on mobile users in one country." (found afterwards) | The planned result first; the segment noted as a hypothesis for a new test |
 
 ## Output
@@ -71,7 +72,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 ## (after the test) Results, quality checks, decision, what was learned
 ```
 
-**Sources:** deciding the measure and the end beforehand, guardrails, novelty and a split that is off: Ron Kohavi, Diane Tang and Ya Xu, *Trustworthy Online Controlled Experiments* (2020).
+**Sources:** deciding the measure and the end beforehand, guardrails, novelty and a split that is off: Ron Kohavi, Diane Tang and Ya Xu, *Trustworthy Online Controlled Experiments* (2020). A border for guardrails: Mårten Schultzberg, "Better Product Decisions with Guardrail Metrics", Spotify (2024). Unit of the split and of the figures: Deng, Knoblich and Lu (2018), https://arxiv.org/abs/1803.06336. How to reckon both: `judging-results.md` in the references of `xnm-ux-statistics`.
 
 ---
 

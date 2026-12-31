@@ -10,7 +10,16 @@ If the designer moderated, or the versions got unequal help, or people were unus
 1. List every observation per participant and task; merge observations that are the same problem.
 2. For each problem: where it happens, what participants did and said, how many participants met it ("4 of 6 participants"; attempts are counted apart), and the likely cause.
 3. Rate severity from three questions: how many met it, how badly it hurt (failed the task, lost time, mild irritation), and whether people recover once they have seen it. Use Critical / Major / Minor, and write the count beside the level, not into it: what stops or harms one participant can be Critical.
-4. Report problems in order of severity, with a recommendation each, and what worked well. No percentages and no averages.
+4. **Fault, need or taste?** They lead to different work.
+
+   | Heard or seen | Is | Then |
+   |---|---|---|
+   | tried to do it and could not, went wrong, needed help | a usability problem | in the list, with severity |
+   | could do it, and says that something else is what they need | a need, or a wish | ask for the last real case; out of the list, on to `xnm-user-interviews` or the requirements |
+   | could do it, and would like it otherwise | taste | noted apart; no severity, no change on one voice |
+   | says it was easy, and failed | the failure counts | the ease is a finding about what they noticed |
+5. **Two people make the list** where it carries a decision: each alone from the same recordings, then joined. Across studies in which evaluators watched the same sessions, any two shared a median of 59% of the problems (27% over all studies). One list by one person is one reading.
+6. Report problems in order of severity, with a recommendation each, and what worked well. No percentages and no averages.
 
 ## Quantitative
 1. Compute each measure per task with `xnm-ux-statistics` and its script: success rate and its confidence interval, time as a geometric mean or median with its interval, ratings as a mean with its interval.
@@ -42,7 +51,7 @@ If the designer moderated, or the versions got unequal help, or people were unus
 ## Next step (fix and retest, measure with a larger sample, or decide)
 ```
 
-**Sources:** how often, how badly and whether it stays once known: Jakob Nielsen, "Severity Ratings for Usability Problems", Nielsen Norman Group (1994). Writing the count beside the level is our own rule.
+**Sources:** how often, how badly and whether it stays once known: Jakob Nielsen, "Severity Ratings for Usability Problems", Nielsen Norman Group (1994). How far two evaluators agree: Jeff Sauro, "How Large Is the Evaluator Effect in Usability Testing?", MeasuringU (2018), 33 studies. Writing the count beside the level, and the table of fault, need and taste, are our own.
 
 ---
 

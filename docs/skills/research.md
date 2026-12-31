@@ -90,7 +90,7 @@ All examples are invented.
 
 **Foundation.** [Nielsen and Landauer 1993](sources.md#nielsen93) modelled how each new session finds fewer new problems. The often quoted “five users” is an average from their projects, not a law; rare or hard problems need more. *Evidence: mixed.* **In the skill:** the number of people follows from the question, and finding problems is kept apart from measuring.
 
-**Why in this order.** One question decides first: find faults, or measure? Thinking aloud shows the reason and changes the time, so the two are never mixed in one task. "Prove that it is good" is turned into questions that can also end badly, otherwise the test was a ceremony.
+**Why in this order.** One question decides first: find faults, or measure? Thinking aloud shows the reason and changes the time, so the two are never mixed in one task. "Prove that it is good" is turned into questions that can also end badly, otherwise the test was a ceremony. To compare two designs, the size of the gap that decides is settled before anybody is invited.
 
 - **Easy mistake:** "80% succeeded" from five people.
 - **Not for:** what people need before there is a design.
@@ -135,7 +135,7 @@ All examples are invented.
 
 **Foundation.** [Fisher 1935](sources.md#fisher35) gave the argument: only chance makes two groups alike in everything one has not thought of. *Evidence: strong.* **In the skill:** size and end of the test are fixed before it starts, or chance no longer protects.
 
-**Why in this order.** Measure, size and end are fixed beforehand. Differences swing widely in the first days; whoever looks daily and stops at a good moment finds effects that are not there. Some figures are named that must not get worse, since a win can be paid for elsewhere.
+**Why in this order.** Measure, size and end are fixed beforehand. Differences swing widely in the first days; whoever looks daily and stops at a good moment finds effects that are not there. Some figures are named that must not get worse, since a win can be paid for elsewhere. "Nothing significant" does not show that they did not.
 
 - **Easy mistake:** "no difference found" read as "they are the same". The test may have been too small to see it.
 - **Not for:** products with little traffic, and the question why.
@@ -197,9 +197,9 @@ All examples are invented.
 
 **The heart of it.** You measured these ten people. You want to know about all the others. Between the two lies a range, and an honest number brings its range with it. With few people the range is wide; that is no shame, it is the information.
 
-**Foundation.** [Agresti and Coull 1998](sources.md#agresti98) compared ways of drawing the range round a share and showed that a simple correction does well also with few people. *Evidence: strong.* **In the skill:** a number is given with its range, and small samples get the method made for them.
+**Foundation.** [Agresti and Coull 1998](sources.md#agresti98) compared ways of drawing the range round a share and showed that a simple correction does well also with few people. [Lakens 2017](sources.md#lakens17) explains how to show that two things are alike enough; finding no difference does not show it. *Evidence: strong.* **In the skill:** a number is given with its range, and small samples get the method made for them.
 
-**Why in this order.** The kind of data decides the calculation: yes or no, times, ratings each have their own. A difference is asked for its size before it is asked whether it is chance, since a certain but tiny difference changes nothing. A script does the sums, so the same data gives the same figures.
+**Why in this order.** The kind of data decides the calculation: yes or no, times, ratings each have their own. A difference is asked for its size before it is asked whether it is chance, since a certain but tiny difference changes nothing. A script does the sums, so the same data gives the same figures. Then comes what the figure means: whether the difference matters, and whether "no difference found" shows anything.
 
 - **Easy mistake:** "significant" heard as "important".
 - **Not for:** choosing what to measure.
@@ -276,7 +276,7 @@ All examples are invented.
 
 **Foundation.** [Rodden and others 2010](sources.md#rodden10) propose to go from goal to signal to metric, from their work at one company. [Strathern 1997](sources.md#strathern97) put the warning into words that a measure loses its worth when it becomes the target. *Evidence: mixed.* **In the skill:** goals first, and beside each metric one that would show the damage.
 
-**Why in this order.** From the goal to a sign of it in what people do, and from there to a figure. That is the way of the HEART framework from Google. Each main measure gets a partner that must not get worse, so that success cannot be bought.
+**Why in this order.** From the goal to a sign of it in what people do, and from there to a figure. That is the way of the HEART framework from Google. Each main measure gets a partner that must not get worse, so that success cannot be bought. If the team works with objectives and key results (OKRs), a key result names an effect and never a piece of work.
 
 - **Easy mistake:** time in the app. It rises when people are lost, too.
 - **Not for:** calculating or explaining figures.
@@ -306,7 +306,7 @@ All examples are invented.
 
 **Foundation.** Nobody has proved a best form. The idea is that of argument in general: a claim is kept together with what supports it. *Evidence: craft.* **In the skill:** evidence, insight and decision get numbers and stay linked.
 
-**Why in this order.** Your own Excel, CSV or JSON files are read as they are; a system nobody fills is no memory. New entries are linked, not only stored. Old ones stay with a note, because knowing why we were wrong is knowledge too. Nothing is written without your yes.
+**Why in this order.** Your own Excel, CSV or JSON files are read as they are; a system nobody fills is no memory. New entries are linked, not only stored. Old ones stay with a note, because knowing why we were wrong is knowledge too; only somebody who withdraws is taken out. A finding is dropped not by its age but by what has changed since. Nothing is written without your yes.
 
 - **Easy mistake:** an archive of reports. It keeps everything and answers nothing.
 - **Not for:** raw notes.

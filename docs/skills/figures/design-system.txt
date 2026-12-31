@@ -102,7 +102,7 @@ box 20 130 130 32 "nothing asked" osw
 line 154 108 184 108 a>
 box 190 54 270 108 "Can it be undone?|Yes: do it, offer Undo.|No: say what is lost,|and name the act on the button." as
 t 325 184 "with its reason, so one may depart" msq
-t 20 216 "Three places and more, or it is no pattern" sq
+t 20 216 "It comes back, it works, and it says when not" sq
 
 == theming-multibrand 240 | Two brands share the skeleton: structure, behaviour, meaning of red. They differ in colour, type and corners. A contract says what each must fill in.
 t 20 30 "One skeleton, two faces" b

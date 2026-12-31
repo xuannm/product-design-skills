@@ -19,9 +19,9 @@ One drawing cannot show everything, as one photograph cannot show a house. So th
 
 **The heart of it.** People bring solutions, because solutions can be pictured. The need behind them is worth more: it stays true when the solution is replaced.
 
-**Foundation.** [Zave and Jackson 1997](sources.md#zave97) separate what shall be true in the world from what the machine does, and from what one merely assumes about the world. *Evidence: strong.* **In the skill:** need, demand and assumption stand apart.
+**Foundation.** [Zave and Jackson 1997](sources.md#zave97) separate what shall be true in the world from what the machine does, and from what one merely assumes about the world. [Davis and others 2006](sources.md#davis06) compared ways of asking: interviews do well, but the studies are few and unrepeated. [DeLone and McLean 1992](sources.md#delone92) sorted what success of a system can mean, from its quality to its effect. *Evidence: mixed.* **In the skill:** need, demand and assumption stand apart.
 
-**Why in this order.** First who is concerned, since a forgotten group speaks up after the launch. Then every statement is collected with its source, and the need is asked for behind it. Kinds are kept apart: why the organisation does it, what people need, what the thing must do. Then contradictions are shown, not smoothed. What was never said is a question and never quietly added. A heap of customer requests is sorted by the difficulty behind them, not by the function they name, and those who asked get an answer.
+**Why in this order.** First who is concerned, since a forgotten group speaks up after the launch. Then every statement is collected with its source, and the need is asked for behind it. Kinds are kept apart: why the organisation does it, what people need, what the thing must do. Then contradictions are shown, not smoothed. What was never said is a question and never quietly added. People leave out what they take for granted, so the work is watched and rare cases are gone through. A heap of customer requests is sorted by the difficulty behind them, not by the function they name, and those who asked get an answer. When it runs, three things are asked apart: is it there, is it used, was it worth it?
 
 - **Easy mistake:** "The system shall be user-friendly." No test can fail it, so it asks for nothing.
 - **Not for:** the specification of finished screens.
@@ -83,9 +83,9 @@ One drawing cannot show everything, as one photograph cannot show a house. So th
 
 **The heart of it.** When one word means three things, three departments build three things and all are right. Eric Evans calls the cure a language shared by everyone, from the talk to the code.
 
-**Foundation.** [Evans 2003](sources.md#evans03): one language from the talk to the code, valid within a border. [Furnas and others 1987](sources.md#furnas87) shows how far words lie apart without it. *Evidence: model.* **In the skill:** words first, then relations, then numbers of each.
+**Foundation.** [Evans 2003](sources.md#evans03): one language from the talk to the code, valid within a border. [Furnas and others 1987](sources.md#furnas87) shows how far words lie apart without it. [Wang and Strong 1996](sources.md#wang96) asked those who use data what good means: more than correct, it has to fit the use. *Evidence: model.* **In the skill:** words first, then relations, then numbers of each.
 
-**Why in this order.** All nouns are collected with their source, then sorted: a thing of its own, a fact about a thing, a role, a state, a second name. Each gets one sentence and a counter-example. Then two questions for each pair: can one exist without the other, and can there be more than one? These sound childish and find the expensive mistakes.
+**Why in this order.** All nouns are collected with their source, then sorted: a thing of its own, a fact about a thing, a role, a state, a second name. Each gets one sentence and a counter-example. Then two questions for each pair: can one exist without the other, and can there be more than one? These sound childish and find the expensive mistakes. Whether data are good is asked last, and only for a use: good enough for what?
 
 - **Easy mistake:** beginning with the tables of a database. They say how something is stored, not what it is.
 - **Not for:** what happens to one thing over time.
