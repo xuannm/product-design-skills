@@ -8,7 +8,7 @@ python scripts/report_site.py start my-report --kind audit --lang vi,en     the 
 python scripts/report_site.py check my-report/report.json
 python scripts/report_site.py build my-report/report.json --one-file report.html
 ```
-No place to run Python: the same order and frame in one HTML file by hand. No file can be handed over at all: the same order in the reply.
+**No place to run Python** (many assistants in a chat): copy `report-example.html` where it lies beside this page, a finished invented report with style and script in it. Keep the head, the bars, the style and the script; replace the sections inside `<main>`, the links in the menu, the names and the footer; count the figures by hand and say so. Not there: take the text of `CSS` and `JS` out of `scripts/report_site.py`. The result is the same page, whichever assistant made it. No file can be handed over at all: the same order in the reply.
 
 ## The order, always
 A reader who stops after any section has understood as much as the time allowed. **Never a row of findings first.**
@@ -50,7 +50,7 @@ A reader who stops after any section has understood as much as the time allowed.
 | `title`, `purpose`, `status` | Name of the paper; who reads it and what they decide afterwards; draft, invented, confidential |
 | `languages`, `labels` | Codes, the reader's language first: `["vi", "en"]`; words of the frame for each: `{"vi": {"author": "..."}}`. `check` lists what is missing |
 | `company`, `department`, `author`, `version`, `released`, `classification` | Stand in the footer, in one short line: company and department, author, version with the day it was released, and how it may be passed on (`Confidential` unless said otherwise). Ask once for what is missing; never invent a name |
-| `device` | What the screens run on: `phone`, `tablet`, `laptop`, `browser`, `display` (built in, a vehicle or a kiosk). Draws the device around every picture; a single picture can say another one, or `""`. Leave it out when the picture already shows a device or is no screen |
+| `device` | What the screens run on: `phone`, `tablet`, `laptop`, `monitor`, `browser`, `display` (built in, a vehicle or a kiosk). Draws the device around every picture, a bar with the time above a phone's picture in the colour of the picture (none where the picture is a whole screen already), and covers nothing of it; a single picture can say another one, or `""`. Leave it out when the picture already shows a device or is no screen |
 | `findings` | The one list of everything found: `id`, `level` (`critical`, `major`, `minor`, `best`), `title`, `area`, `theme`, `where`, `problem`, `evidence`, `effect`, `fix`, `confidence`, `code`, and `file` with `marks` |
 | `sections` | `id` (address), `title` (a sentence that says the point), `menu` (short), `lead`, `group` (heading in the menu), `appendix`, `blocks` |
 
