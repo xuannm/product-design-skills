@@ -32,7 +32,7 @@ Use without asking what the project has said about its technology and design sys
 - The layout, type and colour systems in force, if they exist.
 
 ## Process
-One element or one complaint: name the cause, change that, say what stays; `references/composition.md` has the table "It feels wrong". For a whole screen or page, or one that looks like every other, read all of it first: what comes first, arrangement by task, rhythm, the small window. An agreed art direction is kept; without one and with a new product, `xnm-art-direction` comes before.
+One element or one complaint: name the cause, change that, say what stays; `references/composition.md` has the table "It feels wrong". For a whole screen or page, or one that looks like every other, read all of it first: what comes first, arrangement by task, rhythm through the page or a run of screens, the one accent, the small window. An agreed art direction is kept; without one and with a new product, `xnm-art-direction` comes before.
 
 1. **Write the screen's job** in one sentence, and the one thing a user should see first.
 2. **Rank the content** in three levels, no more: primary (one thing, or one group), secondary (what supports it), tertiary (everything that must be present but need not be noticed). Rank the actions too: one primary action, a few secondary, the rest in menus.
@@ -74,6 +74,7 @@ One element or one complaint: name the cause, change that, say what stays; `refe
 | VHI-10 | The small window has a composition of its own with the same first thing |
 | VHI-12 | Balance is judged by eye: a heavy side has its counterweight, and an empty half has a reason |
 | VHI-13 | Distances come in few steps with clear jumps; a heading is nearer to its own text than to the text before |
+| VHI-14 | On a long page or a run of screens the form changes where the job changes; at most one accent breaks the rule, and it says what the page is about |
 | VHI-11 | What the eye meets first, second and third is read off a rendered picture, or is called not checked |
 
 ## Weak and strong
@@ -131,13 +132,31 @@ Symmetry is for one calm statement. Otherwise a heavy side needs a counterweight
 | Restless | many edges; grounds or colours without a job | bring blocks to two or three edges, take grounds away |
 | Scattered | distances inside groups like those between | halve inside, or double between |
 | Empty half | the weight lies on one side, or a picture box holds nothing | give the main thing that room, or make the window narrower; no filler |
-| Long and grey | every section has the same head, size and rhythm | one section changes scale or ground, one goes, two join |
+| Long and grey | every section has the same head, size and rhythm | "Rhythm" below: join what does one job, drop one, let the one that matters change scale or ground |
 | The wrong thing is first | a filled button, the only colour, or a picture before the main thing | take ground or colour from it |
 | Squeezed at the top | too many short things in one row | keep two, move the rest |
 | Looks too low although centred | the eye puts the middle higher | raise it by 3 to 5 of 100 |
 
-## Rhythm and density
+## Density
 Three distances with clear jumps, about 1 : 2 : 4: inside a group, between groups, between parts. A heading stands nearer to its own text than to the text before. Work done all day is dense: small distances, strong edges, no boxes. A visit once a year is wide. More room is not better; room says what belongs together. Where dense meets wide, one edge goes through.
+
+## Rhythm: a long page, a run of screens
+Write the parts as one line first, each with its job and its strength: `claim, loud · proof, dense · terms, quiet · act, middle`.
+- **The form changes when the job changes,** and only then. Parts with the same job look the same, like rows of a list; left and right by turns is no rhythm. The third "picture beside text" says that nobody asked what this part has to do: a course becomes an axis, a share is counted out, a limit is a mark on a scale, a time is one large line.
+- **After a loud part a quiet one.** Two loud neighbours cancel each other; three quiet ones read as one long one: join them.
+- **Change one or two things,** of ground, width, scale, density, picture; edges, letters and colours go through.
+- **Length follows weight:** what matters more gets more room, not every part the same height.
+- **A run of screens:** title, progress and action keep their place. The steps are alike; at most one is loud, the decision or the result. In daily work the rhythm is that nothing jumps.
+
+Look: the whole page 200 pixels wide, or all screens in a row. Can one count the parts, and see where it is loud and where it rests?
+
+## The accent
+One place on a page may break the rule that all else keeps: leave the edge, grow far beyond the scale, change the ground, move. It says the one thing this page is about, so it is the main thing or touches it; if it could be moved to another page, it is decoration.
+- Break one rule, clearly. Half broken looks like a mistake.
+- **Its colour is not spent elsewhere:** not on an axis, a count or things already chosen; a row of filled blocks outshouts the button.
+- **The rest holds still.** If the accent is not felt, take from its neighbours before it gets louder.
+- On a long page a second, smaller one may stand at the end, with the action.
+- On a screen for work the accent belongs to the data: what is late, wrong, or next. Nothing is: none.
 
 ## Build
 - The first thing is twice the text around it, or alone, or the only one on a strong ground. 18 beside 16 is an accident.

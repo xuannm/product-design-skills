@@ -29,6 +29,7 @@ Use without asking what the project has said about its technology and design sys
 |---|---|
 | A question which way to go: how it leads, what stands together, how dense; or a new product where this is open | `references/choosing-direction.md` first. Only this asked: answer with it, no picture needed |
 | A brief, an idea | One direction, shown on the hardest real screen. Three only if a choice is asked for: `references/concepts.md` |
+| No look yet, or one that could be anybody's; a character, a story, roots in a culture, a material or a place | `references/identity.md`, for one direction or for several |
 | Pictures or a product they like, or a product of their own | `references/references-and-existing.md` first |
 | A question about pictures or movement: whether, which, how they go together, are they right | `references/imagery-and-motion.md` alone; an agreed look is kept. One is to be made or found: then `references/making-pictures.md` |
 | An approved look and a small wish | No direction. Do the wish |
@@ -37,7 +38,7 @@ Use without asking what the project has said about its technology and design sys
 
 ## Process
 1. **Take the facts.** Who, where, in what moment; what they do here, how often; how much they need to see at once; the real texts and numbers; what stays from brand and system. If two of them pull in different directions, `references/choosing-direction.md`.
-2. **Find a picture or form that says the content.** Not a style. Best is one in which the content is the picture: the slice of a circle is the tax that is taken off; the page goes down through the river it writes about. Different content gets different form also inside one page.
+2. **Find a picture or form that says the content.** Not a style. Best is one in which the content is the picture: the slice of a circle is the tax that is taken off; the page goes down through the river it writes about. Nothing comes, or only what everybody would do: `references/identity.md`. Different content gets different form also inside one page.
 3. **Give the main thing the strongest place and ground,** together with its action. Everything else is quieter: the colour that calls belongs only to what waits for the person, and the largest picture never to what is already fine. If there is a way out, it is seen in the picture, not only named. On a phone all this stands in the first view.
 4. **Decide in values:** letters (one family can have character; typeface open or a second one wanted: `choosing-type.md` in the references of `xnm-typography-system`), two or three colours with jobs, corners, distances, how numbers are set. Reasons come from the subject.
    Photographs, illustrations or movement beyond plain feedback: `references/imagery-and-motion.md` before the first is chosen, `references/making-pictures.md` only when one is made.
@@ -62,6 +63,7 @@ Use without asking what the project has said about its technology and design sys
 | ART-12 | A direction says what it gives up, who pays, and which fact would turn it round |
 | ART-13 | Pulls that contradict are separated or decided, never averaged and never added up in points |
 | ART-14 | Each picture and each movement has a job that can be said, or is left out; a photograph is never imitated in code, and nothing generated stands for something real |
+| ART-15 | A new look names the find it comes from; the find decides the arrangement and works again after the first view. On a screen for daily work it gives type, colour, density and one mark, never a new control |
 
 ## Weak and strong
 | | Weak | Strong |

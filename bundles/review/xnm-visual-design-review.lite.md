@@ -309,7 +309,7 @@ Take the first row that fits. The depth the user picked makes a row shorter, nev
 | A new screen, page or product without a look | `xnm-art-direction`, one direction; it fills the three lines | gate, up to two rounds |
 | The look itself is the job, or somebody else is to judge it | WF-11 of `xnm-design-workflows` | its own rounds, up to three |
 
-**Quick:** the three lines without loading another skill, two pictures, one round. **Several screens:** direction once, the hardest screen first; the others follow it, and the gate looks at all of them side by side. **What an earlier step or skill has decided or checked is taken over,** not done again, as long as the thing has not changed since.
+**Quick:** the three lines without loading another skill, two pictures, one round. **Several screens:** direction once, the hardest screen first; the others follow it, and the gate looks at all of them side by side, name and logo covered: one family? If not, part 7 of `identity.md` of `xnm-art-direction`. **What an earlier step or skill has decided or checked is taken over,** not done again, as long as the thing has not changed since.
 
 ## 2. Before: three lines
 Written before the first layer or line of code. If one reads like a mood, it is not decided.

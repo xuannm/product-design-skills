@@ -9,11 +9,13 @@ Leave out lines that do not apply, and say why if somebody would miss them. No l
 ## What is true here
 product · people and moment · stake · place in the market and price · content · density · platform · stays from brand and system · limits · assumed
 ## The idea
-sentence · why it fits this product and no other · what people should feel, and which decision causes it
+sentence · source, and whether seen, said or assumed · why it fits this product and no other · what people should feel, and which decision causes it
+## The story
+<opening → turn → proof → end, each by what is seen; left out for a single screen of work>
 ## Decisions
 | Area | Decision, with values | Because | Rules out |
 ## The signature
-what · where it appears · where it must not · what it means
+what · where it is strong, quiet, absent · what it means · seen on three unlike screens without the logo: yes, no, not tried
 ## Never here
 | Pattern | Why not here | Instead |
 ## The hardest screen

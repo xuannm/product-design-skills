@@ -30,7 +30,7 @@ Use without asking what the project has said about its technology and design sys
 - The layout, type and colour systems in force, if they exist.
 
 ## Process
-One element or one complaint: name the cause, change that, say what stays; `references/composition.md` has the table "It feels wrong". For a whole screen or page, or one that looks like every other, read all of it first: what comes first, arrangement by task, rhythm, the small window. An agreed art direction is kept; without one and with a new product, `xnm-art-direction` comes before.
+One element or one complaint: name the cause, change that, say what stays; `references/composition.md` has the table "It feels wrong". For a whole screen or page, or one that looks like every other, read all of it first: what comes first, arrangement by task, rhythm through the page or a run of screens, the one accent, the small window. An agreed art direction is kept; without one and with a new product, `xnm-art-direction` comes before.
 
 1. **Write the screen's job** in one sentence, and the one thing a user should see first.
 2. **Rank the content** in three levels, no more: primary (one thing, or one group), secondary (what supports it), tertiary (everything that must be present but need not be noticed). Rank the actions too: one primary action, a few secondary, the rest in menus.
@@ -72,6 +72,7 @@ One element or one complaint: name the cause, change that, say what stays; `refe
 | VHI-10 | The small window has a composition of its own with the same first thing |
 | VHI-12 | Balance is judged by eye: a heavy side has its counterweight, and an empty half has a reason |
 | VHI-13 | Distances come in few steps with clear jumps; a heading is nearer to its own text than to the text before |
+| VHI-14 | On a long page or a run of screens the form changes where the job changes; at most one accent breaks the rule, and it says what the page is about |
 | VHI-11 | What the eye meets first, second and third is read off a rendered picture, or is called not checked |
 
 ## Weak and strong

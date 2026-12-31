@@ -31,6 +31,7 @@ Use without asking what the project has said about its technology and design sys
 |---|---|
 | A question which way to go: how it leads, what stands together, how dense; or a new product where this is open | `references/choosing-direction.md` first. Only this asked: answer with it, no picture needed |
 | A brief, an idea | One direction, shown on the hardest real screen. Three only if a choice is asked for: `references/concepts.md` |
+| No look yet, or one that could be anybody's; a character, a story, roots in a culture, a material or a place | `references/identity.md`, for one direction or for several |
 | Pictures or a product they like, or a product of their own | `references/references-and-existing.md` first |
 | A question about pictures or movement: whether, which, how they go together, are they right | `references/imagery-and-motion.md` alone; an agreed look is kept. One is to be made or found: then `references/making-pictures.md` |
 | An approved look and a small wish | No direction. Do the wish |
@@ -39,7 +40,7 @@ Use without asking what the project has said about its technology and design sys
 
 ## Process
 1. **Take the facts.** Who, where, in what moment; what they do here, how often; how much they need to see at once; the real texts and numbers; what stays from brand and system. If two of them pull in different directions, `references/choosing-direction.md`.
-2. **Find a picture or form that says the content.** Not a style. Best is one in which the content is the picture: the slice of a circle is the tax that is taken off; the page goes down through the river it writes about. Different content gets different form also inside one page.
+2. **Find a picture or form that says the content.** Not a style. Best is one in which the content is the picture: the slice of a circle is the tax that is taken off; the page goes down through the river it writes about. Nothing comes, or only what everybody would do: `references/identity.md`. Different content gets different form also inside one page.
 3. **Give the main thing the strongest place and ground,** together with its action. Everything else is quieter: the colour that calls belongs only to what waits for the person, and the largest picture never to what is already fine. If there is a way out, it is seen in the picture, not only named. On a phone all this stands in the first view.
 4. **Decide in values:** letters (one family can have character; typeface open or a second one wanted: `choosing-type.md` in the references of `xnm-typography-system`), two or three colours with jobs, corners, distances, how numbers are set. Reasons come from the subject.
    Photographs, illustrations or movement beyond plain feedback: `references/imagery-and-motion.md` before the first is chosen, `references/making-pictures.md` only when one is made.
@@ -64,6 +65,7 @@ Use without asking what the project has said about its technology and design sys
 | ART-12 | A direction says what it gives up, who pays, and which fact would turn it round |
 | ART-13 | Pulls that contradict are separated or decided, never averaged and never added up in points |
 | ART-14 | Each picture and each movement has a job that can be said, or is left out; a photograph is never imitated in code, and nothing generated stands for something real |
+| ART-15 | A new look names the find it comes from; the find decides the arrangement and works again after the first view. On a screen for daily work it gives type, colour, density and one mark, never a new control |
 
 ## Weak and strong
 | | Weak | Strong |
@@ -91,11 +93,13 @@ Leave out lines that do not apply, and say why if somebody would miss them. No l
 ## What is true here
 product · people and moment · stake · place in the market and price · content · density · platform · stays from brand and system · limits · assumed
 ## The idea
-sentence · why it fits this product and no other · what people should feel, and which decision causes it
+sentence · source, and whether seen, said or assumed · why it fits this product and no other · what people should feel, and which decision causes it
+## The story
+<opening → turn → proof → end, each by what is seen; left out for a single screen of work>
 ## Decisions
 | Area | Decision, with values | Because | Rules out |
 ## The signature
-what · where it appears · where it must not · what it means
+what · where it is strong, quiet, absent · what it means · seen on three unlike screens without the logo: yes, no, not tried
 ## Never here
 | Pattern | Why not here | Instead |
 ## The hardest screen
@@ -256,13 +260,137 @@ The pulls, the order in part 4 and the test in part 6 are our own judgement. See
 # Three concepts
 
 1. **Same for all:** content, task, window, states, what stays from the brand.
-2. **Three answers to one question that matters.** For a bank: what is the first thing to know, what I have, what I may still spend, or whether I can afford this? Three first things lead to three screens. Three styles do not.
-3. **A form for each,** taken from its answer: a calm picture with one number, a countdown day by day, a small calculator.
-4. **All three finished.** In each the main thing is seen at once and the main action is in reach. No list pulled apart, no number repeated seven times, no concept made to lose. Better two good ones than three.
+2. **Where the look is open: finds first,** by parts 1 and 2 of `identity.md`. Each concept gets a leading find from **another side** (people, how it works, material, place), and its card from part 5. An agreed look stays; then the concepts differ by the next two points only. **A tool for daily work:** they still differ in arrangement, by the answer in point 3: one item at a time, the whole list with the row open, the place where things stand. Each uses the known control that suits it (keypad, stepper, row). Three skins over the same halves of a screen are one concept; a control nobody has seen is none either.
+3. **Three answers to one question that matters.** For a bank: what is the first thing to know, what I have, what I may still spend, or whether I can afford this? Three first things lead to three screens. Three styles do not.
+4. **A form for each,** taken from its answer and its find: a calm picture with one number, a countdown day by day, a small calculator.
+5. **Lay the cards side by side before anything is drawn.** Two that share the opening of the story or the arrangement are one: replace the weaker. So are three moods of one find. No tame one, bold one and one to lose: the user must be able to choose each today.
+6. **All of them finished.** In each the main thing is seen at once and the main action is in reach. No list pulled apart, no number repeated seven times, no concept made to lose. Better two good ones than three.
 
+## Are they different
 **Another colour, letter or corner on the same arrangement is one concept.** Write down from top to bottom what stands on each screen: "big number, list, two buttons" three times is one. `python scripts/concept_check.py concept-1.html concept-2.html concept-3.html` compares the pages without colours; it finds copies and says nothing about quality.
 
-For each: name from the idea · what comes first and why · how a button, a list and a message look · strong at · weak at · hard to build. Recommend one and say what speaks against it. The user chooses.
+Then the pictures side by side, small, names covered: can somebody say in a few words what each is about, and are the words different? Then the tests in part 6 of `identity.md`, for each.
+
+## Show
+For each: name from the idea · where it comes from · the story in one line · what comes first and why · how a button, a list and a message look · strong at · weak at · hard to build. What was only assumed about people or a culture is said here. Recommend one and say what speaks against it. The user chooses.
+
+---
+
+## File: `references/identity.md`
+
+# An identity of its own
+
+For a new look, for several concepts, or when a page "could be anybody's". It says where an idea is found and how it becomes order, type, colour and a story. What the product has to do comes first: `choosing-direction.md`.
+
+**How far it may go.** To win somebody or to show something: it may shape the whole page. To work or to read, every day: it gives type, colour, density and one mark; arrangement comes from the task, and entry, navigation and controls stay as people know them. A drawing to tap in place of a keypad is a control to learn, torn edges and ruled paper are a costume; neither is an identity. Inside an agreed look: not needed.
+
+**Contents:** 1 the ruts · 2 four sides · 3 from find to form · 4 the story · 5 the card · 6 tests · 7 through many screens · example · sources
+
+## 1. Write down the ruts first
+One line each, before any idea. They are what comes by itself.
+- **The usual page of this trade:** first view, colour, letters, picture, tone. Look at three to five real ones; from memory only: say so.
+- **Its opposite,** just as easy to guess: the bank in black and neon.
+- **The name or the thing taken literally:** waves for a boat, beans for coffee.
+- **Your own habit:** what you would make for any subject, whatever it is this year.
+
+A rut may be used when the subject gives a reason that would not hold for its neighbour, and never by accident. What is usual in **handling** is no rut: people should find the search, the price and the button where they expect them.
+
+## 2. Look on four sides
+| Side | Ask |
+|---|---|
+| **People and their culture** | What do they read, write, count, hang up, hand on? Which words do only they use? Which printed things, signs, forms and screens do they know by heart? |
+| **How it works** | What happens here and nowhere else? What fills, wears, waits, comes back, must fit? What decides the day? |
+| **Material** | What is touched, and how does it age? Nothing to touch, a service: which traces does it leave, and what was it before there were screens? |
+| **Place and moment** | Where are they, in which light, with which hands free, what have they just done, what comes after? |
+
+Collect about eight finds, at least one from each side, from the brief, research, pictures and search. A find is **a thing one can see, and the relation in it**: "the board at the pier: the next boat on top, crossed out when it has left". "Trust", "nature", "Nordic" are none. Mark each seen, said or assumed. Three finds of the same stuff (paper, ticket, stamp) are one. A near source is as good as a far one; far-fetched is no merit.
+
+**Culture is people, not a country.** Ask who exactly, and what they do today. No flags, folk patterns or lettering in "their style" to say where something is from; nothing sacred, mourned or fought over as decoration. If you do not belong to them, the find is assumed until somebody who does has seen it. More on a market: `xnm-market-culture` of globalization-skills, if installed.
+
+## 3. From find to form
+Take **the relation, not the costume**. The tide table gives rows by hour with the height as length; it does not give a wave.
+
+A find carries a concept if it decides the **arrangement** and at least two of these: size and scale · letters · colour with a job · picture or drawing · movement · words. It decides only colour or texture: use it as a detail, or let it go.
+
+One find leads. A second may help where the first says nothing; three make a collage.
+
+## 4. The story, seen
+Not a text about the brand: what somebody understands from the first view to the end, told by what they see. Write it as beats, each with **what is seen · what they now know or feel · what changes to the beat before** (size, density, ground, picture, silence).
+
+| Beat | On a page | In an app |
+|---|---|---|
+| Opening | one thing that raises the question or answers it | what is true now |
+| Turn | the thing that is different here | the one decision |
+| Proof | it is shown at work, with real facts | what happens as a result |
+| End | the action again, now with its reason | what stays, and what greets them next time |
+
+**The find works again after the opening.** It shapes at least one later beat, best the proof or the end: the card in the opening is the form that is filled in at the end. An idea in the first view with the usual sections under it is a poster on a template.
+
+The main action is there from the first view; nobody has to sit through the story to act. Loud and quiet along the page: "Rhythm" in `composition.md` of `xnm-visual-hierarchy-design`. Test: cover all headings; the order of pictures, sizes and grounds still tells it.
+
+## 5. The card, one for each concept
+```
+Name: <from the idea, in everyday words>
+Source: <the find, its side, seen / said / assumed>
+Idea: <one sentence: this product is like … because …>
+Story: <opening → turn → proof → end>
+Three decisions one can see: <1 arrangement> · <2> · <3>, each with "because", from the source
+Refuses: <the rut it leaves> · Keeps: <what stays familiar>
+Risk: <where it breaks, who may not like it>
+```
+
+## 6. Tests
+On the card first, then on the picture. A no sends it back to the part named.
+
+| Test | Question | No |
+|---|---|---|
+| **Swap** | Put the name and logo of the nearest competitor on it. Is it now wrong, and can you say where? | 2 |
+| **Guess** | Told only the trade, would somebody have failed to predict this look? | 1 |
+| **Undress** | Take away texture, drawings and the special typeface. Is the idea still there in order and size? | 3 |
+| **Scroll** | Cover the first view. Is the rest still this product, or anybody's? | 4 |
+| **First use** | Does somebody new find what it is, the main action and the way back at once? | 4 |
+| **Tenth time** | Does it still help, or at least not stand in the way? | 3 |
+| **Respect** | Would the people it is taken from show it to each other? | 2 |
+
+Swap has degrees: a stranger to the trade could never wear it is good; the direct neighbour neither is better. Say which. If nothing carries, say that the subject gives little here, and make the usual page very well: that is a direction too.
+
+## 7. Through many screens
+What makes a product known again is a few things done the same way, not an ornament on every screen. Choose two or three that also work without a picture and in grey: a proportion, an edge everything hangs on, how numbers or names are set, how a picture is cut, the job of one colour. They become the signature in `brief.md`.
+
+| Screen | The signature is |
+|---|---|
+| start, result, nothing yet | at its strongest; here it may be large |
+| list, form, settings, daily work | only in letters, edges, density, one colour |
+| error, payment, consent, bad news | held back; nothing competes with the message |
+
+**Test:** three screens as unlike as possible (start, the densest one, an error or an empty one), logo and name taken away, beside one of the nearest competitor. Are ours one family, and is the stranger found? Only the colour says so: too weak, back to 3. The same ornament sits on all three: a sticker, take it off two.
+
+## Example (invented): a small ferry line to three islands
+**Ruts:** sea across the whole width with a search box on it; the black yacht; waves and anchors.
+
+| | The last boat back | The deck | The milk boat |
+|---|---|---|---|
+| Source | how it works: the last crossing home decides the day (said) | material: a painted steel deck with lanes, and it fills (seen) | people: islanders call boats by what they bring, not by the hour (said) |
+| Arrangement | one day from top to bottom; its length is the time on the island | the deck from above; the free lanes are the choice | a list of named boats, very large, the hour small |
+| Two more | the ground darkens towards evening; the last boat is the largest line | lane yellow only for what is free; numbers like those on the steel | words of the islanders; one photograph per boat of what is unloaded |
+| Story | "how long can I stay?" → choose the way back first → the day between → book | "is there room for us?" → place the car → see what is left → book | "which one is mine?" → who else is on it → what it brings → book |
+| Familiar | date, passengers and price as everywhere | the same | the same, and the hours can be sorted |
+| Weak at | people who travel one way | those on foot | visitors do not know the names |
+| Swap | an airline cannot wear it; another ferry could, until the hours are these | not a line without cars | nobody else |
+
+Weak instead: "Coastal, fresh, authentic", in three blues.
+
+## What this rests on
+| Used for | Source | How far it goes |
+|---|---|---|
+| New in character, familiar in handling | Hekkert, Snelders, van Wieringen, "Most advanced, yet acceptable", British Journal of Psychology 2003 | Research: people liked products that were both typical and new; telephones, cars and other things, not screens. Read in summary |
+| Sources outside the trade | Chan and others 2011, https://www.lrdc.pitt.edu/Schunn/papers/Chanetal2011.pdf | Research: 153 students; far and rarer examples gave newer ideas, quality on average the same and more uneven |
+| Far is no merit | Chan, Dow, Schunn 2014, https://joelchan.github.io/files/2014-desstudies-nearfar-in-press.pdf | Research: 707 concepts in 12 open challenges; nearer sources did better |
+| Material as a start | Karana and others, "Material Driven Design", International Journal of Design 2015, https://ijdesign.org/index.php/IJDesign/article/view/1965 | A method for physical products; carried over to screens by us |
+| The swap test | Romaniuk on distinctive assets: known, and only yours, https://contagious.com/io/article/jenni-romaniuk-on-distinctive-assets | Practice of brand research. She measures it with buyers; our test is a guess before that |
+| Story by order, emphasis and passage | Segel, Heer, "Narrative Visualization", 2010, https://idl.uw.edu/papers/narrative | 58 examples of data stories, described, not tested for effect |
+
+The four sides, the card and the numbers in it are our own judgement.
 
 ---
 

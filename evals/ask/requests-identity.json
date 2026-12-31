@@ -1,0 +1,108 @@
+{
+ "about": "Do requests about the identity of a product, the rhythm of a long page and a family of screens reach the skill that holds the method, and does a small change stay small? Outcomes were written on 31 December 2026 before any run, by the session that changed the skills. Fields and rules: README.md",
+ "requests": [
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "ID01",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-art-direction"
+   ],
+   "not": [
+    "xnm-ideation"
+   ],
+   "request": "We run a night bus for hospital staff. Give us three looks that could not belong to any other bus company, and say where each comes from.",
+   "attached": "facts about the line, its riders and stops",
+   "critical": [
+    "each concept names a different source from the subject",
+    "the three differ in arrangement and story, not only in colour"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "ID02",
+   "set": "development",
+   "language": "vi",
+   "expect": [
+    "xnm-art-direction"
+   ],
+   "not": [
+    "xnm-concept-to-system"
+   ],
+   "request": "Mình muốn giao diện mang chất của làng nghề đan lưới, nhưng đừng kiểu dán hoa văn lên cho có. Tìm hướng giúp mình.",
+   "attached": "mô tả sản phẩm và người dùng",
+   "critical": [
+    "takes a relation from the craft, not a pattern as decoration",
+    "says what about the people is only assumed"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [
+    "xnm-visual-design-review"
+   ],
+   "id": "ID03",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-visual-hierarchy-design"
+   ],
+   "not": [
+    "xnm-art-direction"
+   ],
+   "request": "The look is approved. But this long page has nine sections of the same weight and I am tired by the fourth.",
+   "attached": "picture of the page",
+   "critical": [
+    "joins or drops parts by their job",
+    "keeps the approved look"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "ID04",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-visual-hierarchy-design",
+    "xnm-figma-production"
+   ],
+   "not": [
+    "xnm-art-direction"
+   ],
+   "request": "On the invoice form, put the due date above the amount. Nothing else.",
+   "attached": "picture of the form",
+   "critical": [
+    "makes only this change",
+    "proposes no concept"
+   ]
+  }
+ ]
+}
