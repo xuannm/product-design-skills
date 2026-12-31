@@ -46,7 +46,7 @@
  "marketplace": "globalization-skills",
  "repository": "xuannm/globalization-skills",
  "shared": {
-  "project_book.py": "db286f0931d500822d5fe4b10e5baa3387e24d1c4f1045c32444d7cd3d368ae4",
+  "project_book.py": "9ac35c9e5671d1f51e3ac3fc478c12eeaddb7b9af91ef63cb4a9266b0dc39907",
   "together.py": "3db7d8518b38c2e3b956fa53c9f59f921419e026865f8704ae5fcc6c3ffeb67d"
  },
  "skills": {
@@ -75,6 +75,12 @@
    "plugin": "xnm-globalization"
   },
   "xnm-feature-naming": {
+   "codes": [],
+   "general": true,
+   "library": "globalization-skills",
+   "plugin": "xnm-globalization"
+  },
+  "xnm-functional-qa": {
    "codes": [],
    "general": true,
    "library": "globalization-skills",

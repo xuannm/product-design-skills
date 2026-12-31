@@ -1,0 +1,11 @@
+{
+ "name": "Weekbox",
+ "radius": 16,
+ "colours": {
+  "accent": "#1857c9",
+  "ink": "#131c2b",
+  "paper": "#ffffff",
+  "band": "#0f2f6b",
+  "on_band": "#ffffff"
+ }
+}

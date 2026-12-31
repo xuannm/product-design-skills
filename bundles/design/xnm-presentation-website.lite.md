@@ -213,7 +213,7 @@ Write one sentence before building: **who opens this, to do what, and what do th
 | HTM-06 | One main action in a view, the rest quieter. Order comes from space and alignment, then from lines, last from boxes |
 | HTM-07 | Quiet ground, one accent, thin lines. No emoji as icons, no gradients or shadows without a job, no card around everything. No large areas of a strong brand colour: bars, menu and opening stay light, the accent stands in buttons, the chosen item and charts |
 | HTM-08 | Real words. No placeholder, no text that explains the page's own making |
-| HTM-09 | **Top bar and footer stay in place** and carry one light tone that is clearly not the content (about 14 % of the accent on white, with a line; text on it is a deep shade of the same accent, never grey, which looks dull on a tint); **the content between them is plain** white, or plain dark, and never fades out of the tone of the bar. Text on the bars keeps 4.5 to 1. Top left a logo as on any website: the team's own, or a mark from the initials of the author; beside it the name of the page, larger and bolder than the menu, without a line between, on the same left edge as the content below. A menu in the bar stands in its middle. Footer: author, version, created, changed. What is simulated or assumed is said |
+| HTM-09 | **Top bar and footer stay in place** and carry one light tone that is clearly not the content (about 14 % of the accent on white, with a line; text on it is a deep shade of the same accent, never grey, which looks dull on a tint); **the content between them is plain** white, or plain dark, and never fades out of the tone of the bar. Text on the bars keeps 4.5 to 1. Top left a logo as on any website: the team's own, or a plain mark from the initials of the company or the author, never a drawn stand-in for a logo; beside it the name of the page, larger and bolder than the menu, without a line between, on the same left edge as the content below. A menu in the bar stands in its middle. Footer, one short line: company and department, author, version with the day it was released, and how it may be passed on (Confidential unless said otherwise). Ask once for a name that is missing; never invent it. What is simulated or assumed is said |
 | HTM-14 | **Languages and light or dark** at the top right, quiet: a globe with the full name of the language and a list to choose from, and beside it one round button, moon or sun; on small windows both are icons. No row of boxes. The choice is kept. Both themes are looked at: text, charts, logo, chosen buttons. A prototype keeps the theme of its design; only the frame around it changes |
 | HTM-15 | **Tables can be read and used:** the head stays, every second row has a light tone, thin lines between the columns, a press on the head sorts, from nine rows on there is a search. **No scrolling sideways:** text wraps, columns without any value are left out on the page, and on a phone each row becomes a card with the names of its columns. A row changes its colour under the pointer only if it can be pressed |
 | HTM-10 | Several languages: the language of the reader first, then English, and every text in both. **The typeface has the letters of every language used:** the typeface of the device by default, with one named for Japanese, Korean, Chinese, Thai, Arabic, Hebrew and Hindi; an own typeface only after its letters were checked. More line height for scripts with marks above and below, no letter spacing, and right-to-left languages turn the whole page |
@@ -288,7 +288,7 @@ A reader who stops after any section has understood as much as the time allowed.
 | `about` | The kind. `review`: the check asks for a screen before and after |
 | `title`, `purpose`, `status` | Name of the paper; who reads it and what they decide afterwards; draft, invented, confidential |
 | `languages`, `labels` | Codes, the reader's language first: `["vi", "en"]`; words of the frame for each: `{"vi": {"author": "..."}}`. `check` lists what is missing |
-| `author`, `version`, `created`, `changed` | Stand in the footer. Ask for the author once; never invent a name |
+| `company`, `department`, `author`, `version`, `released`, `classification` | Stand in the footer, in one short line: company and department, author, version with the day it was released, and how it may be passed on (`Confidential` unless said otherwise). Ask once for what is missing; never invent a name |
 | `findings` | The one list of everything found: `id`, `level` (`critical`, `major`, `minor`, `best`), `title`, `area`, `theme`, `where`, `problem`, `evidence`, `effect`, `fix`, `confidence`, `code`, and `file` with `marks` |
 | `sections` | `id` (address), `title` (a sentence that says the point), `menu` (short), `lead`, `group` (heading in the menu), `appendix`, `blocks` |
 
@@ -307,12 +307,12 @@ A text is a string, or one for each language. Other kinds of `blocks`:
 
 Rows: `bars` `{"label", "value"}`, with `mark` for the one that matters; `stack` and `heat` `{"label", "values"}` with `series`; `line` `{"label", "value"}` or `values`; `change` `{"label", "before", "after"}`; `outcomes` `{"label", "results": ["done", "helped", "failed"]}`; `priority` `{"label", "effect", "effort"}` with low, middle, high. `marks` are places on a picture as shares: `{"x": 0.1, "y": 0.2, "w": 0.3, "h": 0.1}`.
 
-`brand.json` beside it: `name`, `logo` and `logo_on_band` (for dark ground), `colours` (`accent`, `ink`, `paper`), `font`, `font_head` (titles), `copyright`. No logo: a **mark from the initials of the author**. It stands for the paper; no company logo is ever invented or taken from the web.
+`brand.json` beside it: `name`, `logo` and `logo_on_band` (for dark ground), `colours` (`accent`, `ink`, `paper`), `font`, `font_head` (titles), `copyright`. No logo: a **mark from the initials of the company** beside its name, or of the author. It stands for the paper; no company logo is ever invented or taken from the web.
 
 ## What the check says
 | Code | |
 |---|---|
-| RPT-01, 02, 03 | Purpose; author, version, created, logo, colours that can be read; one address for each section |
+| RPT-01, 02, 03 | Purpose; company, department, author, version with its day, logo, colours that can be read; one address for each section |
 | RPT-04, 05, 06 | Something to see in the overview and most sections; tables in the appendix; pictures are there and have words |
 | RPT-07, 08, 09 | Short titles, every text in every language; figures and quotes with a source; no "(findings 6, 10)" to look up |
 | RPT-10 | Nothing says TODO any more |
@@ -975,19 +975,35 @@ go('box');
 
 ## File: `scripts/example-report/box-after.svg`
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 640" font-family="Inter,system-ui,sans-serif"><rect width="390" height="640" fill="#fff"/><text x="24" y="60" font-size="24" fill="#17231b" font-weight="650" text-anchor="start">Your box</text><rect x="24" y="90" width="342" height="150" rx="10" fill="#eaf4ed" stroke="#eaf4ed"/><text x="44" y="124" font-size="14" fill="#4b5f52" font-weight="400" text-anchor="start">Next box</text><text x="44" y="156" font-size="22" fill="#17231b" font-weight="650" text-anchor="start">Thursday, 12 March</text><text x="44" y="184" font-size="15" fill="#4b5f52" font-weight="400" text-anchor="start">Change it until Tuesday, 8 pm</text><rect x="44" y="196" width="140" height="32" rx="6" fill="#fff" stroke="#1d6b3a"/><text x="114" y="217" font-size="14" fill="#1d6b3a" font-weight="600" text-anchor="middle">Skip this week</text><rect x="24" y="262" width="342" height="62" rx="10" fill="#fff" stroke="#d5ddd7"/><text x="40" y="299" font-size="16" fill="#17231b" font-weight="400" text-anchor="start">Contents</text><rect x="24" y="336" width="342" height="62" rx="10" fill="#fff" stroke="#d5ddd7"/><text x="40" y="373" font-size="16" fill="#17231b" font-weight="400" text-anchor="start">Payment</text><rect x="24" y="410" width="342" height="62" rx="10" fill="#fff" stroke="#d5ddd7"/><text x="40" y="447" font-size="16" fill="#17231b" font-weight="400" text-anchor="start">Address</text><rect x="24" y="484" width="342" height="62" rx="10" fill="#fff" stroke="#d5ddd7"/><text x="40" y="521" font-size="16" fill="#17231b" font-weight="400" text-anchor="start">Settings</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 640" font-family="Inter,system-ui,sans-serif"><rect width="390" height="640" fill="#fff"/><text x="24" y="60" font-size="24" fill="#131c2b" font-weight="650" text-anchor="start">Your box</text><rect x="24" y="90" width="342" height="150" rx="10" fill="#eaf1fd" stroke="#eaf1fd"/><text x="44" y="124" font-size="14" fill="#4a586e" font-weight="400" text-anchor="start">Next box</text><text x="44" y="156" font-size="22" fill="#131c2b" font-weight="650" text-anchor="start">Thursday, 12 March</text><text x="44" y="184" font-size="15" fill="#4a586e" font-weight="400" text-anchor="start">Change it until Tuesday, 8 pm</text><rect x="44" y="196" width="140" height="32" rx="6" fill="#fff" stroke="#1857c9"/><text x="114" y="217" font-size="14" fill="#1857c9" font-weight="600" text-anchor="middle">Skip this week</text><rect x="24" y="262" width="342" height="62" rx="10" fill="#fff" stroke="#d5dce8"/><text x="40" y="299" font-size="16" fill="#131c2b" font-weight="400" text-anchor="start">Contents</text><rect x="24" y="336" width="342" height="62" rx="10" fill="#fff" stroke="#d5dce8"/><text x="40" y="373" font-size="16" fill="#131c2b" font-weight="400" text-anchor="start">Payment</text><rect x="24" y="410" width="342" height="62" rx="10" fill="#fff" stroke="#d5dce8"/><text x="40" y="447" font-size="16" fill="#131c2b" font-weight="400" text-anchor="start">Address</text><rect x="24" y="484" width="342" height="62" rx="10" fill="#fff" stroke="#d5dce8"/><text x="40" y="521" font-size="16" fill="#131c2b" font-weight="400" text-anchor="start">Settings</text></svg>
 
 ---
 
 ## File: `scripts/example-report/box-before.svg`
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 640" font-family="Inter,system-ui,sans-serif"><rect width="390" height="640" fill="#fff"/><text x="24" y="60" font-size="24" fill="#17231b" font-weight="650" text-anchor="start">Your box</text><rect x="24" y="90" width="342" height="62" rx="10" fill="#fff" stroke="#d5ddd7"/><text x="40" y="127" font-size="16" fill="#17231b" font-weight="400" text-anchor="start">Contents</text><rect x="24" y="164" width="342" height="62" rx="10" fill="#fff" stroke="#d5ddd7"/><text x="40" y="201" font-size="16" fill="#17231b" font-weight="400" text-anchor="start">Payment</text><rect x="24" y="238" width="342" height="62" rx="10" fill="#fff" stroke="#d5ddd7"/><text x="40" y="275" font-size="16" fill="#17231b" font-weight="400" text-anchor="start">Address</text><rect x="24" y="312" width="342" height="62" rx="10" fill="#fff" stroke="#d5ddd7"/><text x="40" y="349" font-size="16" fill="#17231b" font-weight="400" text-anchor="start">Recipes</text><rect x="24" y="386" width="342" height="62" rx="10" fill="#fff" stroke="#d5ddd7"/><text x="40" y="423" font-size="16" fill="#17231b" font-weight="400" text-anchor="start">Invite friends</text><rect x="24" y="460" width="342" height="62" rx="10" fill="#fff" stroke="#d5ddd7"/><text x="40" y="497" font-size="16" fill="#17231b" font-weight="400" text-anchor="start">Settings</text><text x="24" y="570" font-size="13" fill="#8b978f" font-weight="400" text-anchor="start">Pause, change or stop: see Settings</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 640" font-family="Inter,system-ui,sans-serif"><rect width="390" height="640" fill="#fff"/><text x="24" y="60" font-size="24" fill="#131c2b" font-weight="650" text-anchor="start">Your box</text><rect x="24" y="90" width="342" height="62" rx="10" fill="#fff" stroke="#d5dce8"/><text x="40" y="127" font-size="16" fill="#131c2b" font-weight="400" text-anchor="start">Contents</text><rect x="24" y="164" width="342" height="62" rx="10" fill="#fff" stroke="#d5dce8"/><text x="40" y="201" font-size="16" fill="#131c2b" font-weight="400" text-anchor="start">Payment</text><rect x="24" y="238" width="342" height="62" rx="10" fill="#fff" stroke="#d5dce8"/><text x="40" y="275" font-size="16" fill="#131c2b" font-weight="400" text-anchor="start">Address</text><rect x="24" y="312" width="342" height="62" rx="10" fill="#fff" stroke="#d5dce8"/><text x="40" y="349" font-size="16" fill="#131c2b" font-weight="400" text-anchor="start">Recipes</text><rect x="24" y="386" width="342" height="62" rx="10" fill="#fff" stroke="#d5dce8"/><text x="40" y="423" font-size="16" fill="#131c2b" font-weight="400" text-anchor="start">Invite friends</text><rect x="24" y="460" width="342" height="62" rx="10" fill="#fff" stroke="#d5dce8"/><text x="40" y="497" font-size="16" fill="#131c2b" font-weight="400" text-anchor="start">Settings</text><text x="24" y="570" font-size="13" fill="#8a94a5" font-weight="400" text-anchor="start">Pause, change or stop: see Settings</text></svg>
+
+---
+
+## File: `scripts/example-report/brand.json`
+
+{
+ "name": "Weekbox",
+ "radius": 16,
+ "colours": {
+  "accent": "#1857c9",
+  "ink": "#131c2b",
+  "paper": "#ffffff",
+  "band": "#0f2f6b",
+  "on_band": "#ffffff"
+ }
+}
 
 ---
 
 ## File: `scripts/example-report/done.svg`
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 640" font-family="Inter,system-ui,sans-serif"><rect width="390" height="640" fill="#fff"/><text x="24" y="60" font-size="24" fill="#17231b" font-weight="650" text-anchor="start">12 March is skipped</text><text x="24" y="104" font-size="16" fill="#17231b" font-weight="400" text-anchor="start">Your next box: Thursday, 19 March.</text><text x="24" y="130" font-size="15" fill="#4b5f52" font-weight="400" text-anchor="start">You can take it back until Tuesday, 8 pm.</text><rect x="24" y="160" width="342" height="52" rx="10" fill="#fff" stroke="#1d6b3a"/><text x="195" y="192" font-size="16" fill="#1d6b3a" font-weight="600" text-anchor="middle">Take it back</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 640" font-family="Inter,system-ui,sans-serif"><rect width="390" height="640" fill="#fff"/><text x="24" y="60" font-size="24" fill="#131c2b" font-weight="650" text-anchor="start">12 March is skipped</text><text x="24" y="104" font-size="16" fill="#131c2b" font-weight="400" text-anchor="start">Your next box: Thursday, 19 March.</text><text x="24" y="130" font-size="15" fill="#4a586e" font-weight="400" text-anchor="start">You can take it back until Tuesday, 8 pm.</text><rect x="24" y="160" width="342" height="52" rx="10" fill="#fff" stroke="#1857c9"/><text x="195" y="192" font-size="16" fill="#1857c9" font-weight="600" text-anchor="middle">Take it back</text></svg>
 
 ---
 
@@ -1013,14 +1029,16 @@ go('box');
  },
  "author": "Mai Keller",
  "version": "1.0",
- "created": "2026-03-02",
- "changed": "2026-03-04",
+ "released": "2026-03-04",
+ "company": "Weekbox",
+ "department": {
+  "en": "Product Design",
+  "fr": "Design produit"
+ },
  "labels": {
   "fr": {
    "author": "Auteur",
    "version": "Version",
-   "created": "Créé le",
-   "changed": "Modifié le",
    "before": "Avant",
    "after": "Après",
    "menu": "Sommaire",
@@ -1069,7 +1087,8 @@ go('box');
    "light": "Clair",
    "dark": "Sombre",
    "theme": "Apparence",
-   "rows": "lignes"
+   "rows": "lignes",
+   "confidential": "Confidentiel"
   }
  },
  "sections": [
@@ -1101,8 +1120,8 @@ go('box');
      },
      "points": [
       {
-       "en": "Stays: the calm list, the green of the brand, one box a week.",
-       "fr": "Reste : la liste calme, le vert de la marque, un panier par semaine."
+       "en": "Stays: the calm list, the blue of the brand, one box a week.",
+       "fr": "Reste : la liste calme, le bleu de la marque, un panier par semaine."
       },
       {
        "en": "New: the next box comes first, with its one frequent action.",
@@ -1809,13 +1828,13 @@ go('box');
 
 ## File: `scripts/example-report/skip-after.svg`
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 640" font-family="Inter,system-ui,sans-serif"><rect width="390" height="640" fill="#fff"/><text x="24" y="60" font-size="24" fill="#17231b" font-weight="650" text-anchor="start">Skip a week?</text><text x="24" y="104" font-size="16" fill="#17231b" font-weight="400" text-anchor="start">No box on Thursday, 12 March.</text><text x="24" y="130" font-size="16" fill="#17231b" font-weight="400" text-anchor="start">You pay nothing for that week.</text><text x="24" y="156" font-size="16" fill="#17231b" font-weight="400" text-anchor="start">The next one comes on 19 March.</text><rect x="24" y="190" width="342" height="52" rx="10" fill="#1d6b3a" stroke="#1d6b3a"/><text x="195" y="222" font-size="16" fill="#fff" font-weight="600" text-anchor="middle">Skip this week</text><text x="195" y="276" font-size="16" fill="#1d6b3a" font-weight="600" text-anchor="middle">Keep the box</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 640" font-family="Inter,system-ui,sans-serif"><rect width="390" height="640" fill="#fff"/><text x="24" y="60" font-size="24" fill="#131c2b" font-weight="650" text-anchor="start">Skip a week?</text><text x="24" y="104" font-size="16" fill="#131c2b" font-weight="400" text-anchor="start">No box on Thursday, 12 March.</text><text x="24" y="130" font-size="16" fill="#131c2b" font-weight="400" text-anchor="start">You pay nothing for that week.</text><text x="24" y="156" font-size="16" fill="#131c2b" font-weight="400" text-anchor="start">The next one comes on 19 March.</text><rect x="24" y="190" width="342" height="52" rx="10" fill="#1857c9" stroke="#1857c9"/><text x="195" y="222" font-size="16" fill="#fff" font-weight="600" text-anchor="middle">Skip this week</text><text x="195" y="276" font-size="16" fill="#1857c9" font-weight="600" text-anchor="middle">Keep the box</text></svg>
 
 ---
 
 ## File: `scripts/example-report/skip-before.svg`
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 640" font-family="Inter,system-ui,sans-serif"><rect width="390" height="640" fill="#fff"/><text x="24" y="60" font-size="24" fill="#17231b" font-weight="650" text-anchor="start">Pause</text><text x="24" y="104" font-size="15" fill="#4b5f52" font-weight="400" text-anchor="start">Subscription status will be changed.</text><rect x="24" y="130" width="342" height="52" rx="10" fill="#fff" stroke="#d5ddd7"/><text x="40" y="162" font-size="16" fill="#17231b" font-weight="400" text-anchor="start">Start date</text><rect x="24" y="196" width="342" height="52" rx="10" fill="#fff" stroke="#d5ddd7"/><text x="40" y="228" font-size="16" fill="#17231b" font-weight="400" text-anchor="start">End date</text><rect x="24" y="272" width="342" height="52" rx="10" fill="#1d6b3a" stroke="#1d6b3a"/><text x="195" y="304" font-size="16" fill="#fff" font-weight="600" text-anchor="middle">Confirm</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 640" font-family="Inter,system-ui,sans-serif"><rect width="390" height="640" fill="#fff"/><text x="24" y="60" font-size="24" fill="#131c2b" font-weight="650" text-anchor="start">Pause</text><text x="24" y="104" font-size="15" fill="#4a586e" font-weight="400" text-anchor="start">Subscription status will be changed.</text><rect x="24" y="130" width="342" height="52" rx="10" fill="#fff" stroke="#d5dce8"/><text x="40" y="162" font-size="16" fill="#131c2b" font-weight="400" text-anchor="start">Start date</text><rect x="24" y="196" width="342" height="52" rx="10" fill="#fff" stroke="#d5dce8"/><text x="40" y="228" font-size="16" fill="#131c2b" font-weight="400" text-anchor="start">End date</text><rect x="24" y="272" width="342" height="52" rx="10" fill="#1857c9" stroke="#1857c9"/><text x="195" y="304" font-size="16" fill="#fff" font-weight="600" text-anchor="middle">Confirm</text></svg>
 
 ---
 

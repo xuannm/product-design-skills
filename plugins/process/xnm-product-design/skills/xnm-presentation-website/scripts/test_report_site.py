@@ -18,7 +18,7 @@ def sample():
     say = lambda a, b: {"en": a, "de": b}
     f = lambda i, level, area: {"id": i, "level": level, "title": say("Fault " + i, "Fehler " + i), "area": area, "theme": "Words", "where": "Button", "evidence": "seen", "fix": "say it"}
     two = lambda **k: dict({"source": "invented"}, **k)
-    return {"about": "review", "languages": ["en", "de"], "title": say("Orders", "Bestellungen"), "purpose": say("The team decides", "Das Team entscheidet"), "author": "Mai Keller", "version": "1", "created": "2026-01-01",
+    return {"about": "review", "languages": ["en", "de"], "title": say("Orders", "Bestellungen"), "purpose": say("The team decides", "Das Team entscheidet"), "author": "Mai Keller", "version": "1", "released": "2026-01-01", "company": "Orderly", "department": "Design",
             "labels": {"de": {k: v + " (de)" for k, v in r.UI.items()}},
             "findings": [f("A", "critical", say("Cart", "Korb")), f("B", "major", say("Cart", "Korb")), f("C", "minor", say("Mail", "Mail")), f("D", "minor", say("Cart", "Korb"))],
             "sections": [
@@ -122,11 +122,11 @@ class Site(unittest.TestCase):
             self.assertIn("RPT-10", said)
             self.assertNotIn("RPT-11", said, kind)
 
-    def test_without_a_logo_the_initials_of_the_author(self):
+    def test_without_a_logo_the_initials_of_the_company(self):
         self.assertEqual(r.initials("Mai Keller (invented)"), "MK")
         self.assertEqual(r.initials("Ünal"), "Ü")
         (self.dir / "brand.json").unlink()
-        self.assertIn('aria-label="MK"', self.html())
+        self.assertIn('aria-label="O"', self.html())
 
     def test_text_is_never_code(self):
         bad = "</script><img src=x onerror=alert(1)>"

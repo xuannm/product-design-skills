@@ -18,14 +18,16 @@
  },
  "author": "Mai Keller",
  "version": "1.0",
- "created": "2026-03-02",
- "changed": "2026-03-04",
+ "released": "2026-03-04",
+ "company": "Weekbox",
+ "department": {
+  "en": "Product Design",
+  "fr": "Design produit"
+ },
  "labels": {
   "fr": {
    "author": "Auteur",
    "version": "Version",
-   "created": "Créé le",
-   "changed": "Modifié le",
    "before": "Avant",
    "after": "Après",
    "menu": "Sommaire",
@@ -74,7 +76,8 @@
    "light": "Clair",
    "dark": "Sombre",
    "theme": "Apparence",
-   "rows": "lignes"
+   "rows": "lignes",
+   "confidential": "Confidentiel"
   }
  },
  "sections": [
@@ -106,8 +109,8 @@
      },
      "points": [
       {
-       "en": "Stays: the calm list, the green of the brand, one box a week.",
-       "fr": "Reste : la liste calme, le vert de la marque, un panier par semaine."
+       "en": "Stays: the calm list, the blue of the brand, one box a week.",
+       "fr": "Reste : la liste calme, le bleu de la marque, un panier par semaine."
       },
       {
        "en": "New: the next box comes first, with its one frequent action.",

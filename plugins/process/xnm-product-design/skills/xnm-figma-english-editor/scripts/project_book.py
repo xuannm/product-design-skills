@@ -726,7 +726,7 @@ EXAMPLE = {
     "policy": [{"Policy": "DO_NOT_TRANSLATE", "Source": "Tool library", "Reason": "Name of the service", "Reviewer": "Invented Person", "Status": "APPROVED", "Locked": "yes"}, {"Policy": "TRANSCREATE", "String_ID": "home.slogan", "Situation": "slogan", "Allowed": "other picture, same promise", "Status": "DRAFT"}],
     "relations": [{"Relation": "action-result", "Feature": "Borrow", "Step": "1", "From_ID": "loan.start", "To_ID": "loan.done"}],
 }
-STYLES = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><fonts count="4"><font><sz val="11"/><name val="Calibri"/></font><font><b/><sz val="11"/><color rgb="FFFFFFFF"/><name val="Calibri"/></font><font><b/><sz val="16"/><name val="Calibri"/></font><font><i/><sz val="11"/><color rgb="FF6B6B6B"/><name val="Calibri"/></font></fonts><fills count="4"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill><fill><patternFill patternType="solid"><fgColor rgb="FF1F4E4A"/></patternFill></fill><fill><patternFill patternType="solid"><fgColor rgb="FF6F8F8B"/></patternFill></fill></fills><borders count="1"><border/></borders><cellStyleXfs count="1"><xf/></cellStyleXfs><cellXfs count="6"><xf/><xf fontId="1" fillId="2" applyFont="1" applyFill="1" applyAlignment="1"><alignment vertical="center" wrapText="1"/></xf><xf fontId="1" fillId="3" applyFont="1" applyFill="1" applyAlignment="1"><alignment vertical="center" wrapText="1"/></xf><xf numFmtId="49" applyNumberFormat="1" applyAlignment="1"><alignment vertical="top" wrapText="1"/></xf><xf fontId="2" applyFont="1"/><xf fontId="3" applyFont="1" applyAlignment="1"><alignment vertical="top" wrapText="1"/></xf></cellXfs></styleSheet>'
+STYLES = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><fonts count="6"><font><sz val="11"/><name val="Calibri"/></font><font><b/><sz val="11"/><color rgb="FFFFFFFF"/><name val="Calibri"/></font><font><b/><sz val="16"/><name val="Calibri"/></font><font><i/><sz val="11"/><color rgb="FF6B6B6B"/><name val="Calibri"/></font><font><b/><sz val="20"/><color rgb="FF1F2A30"/><name val="Calibri"/></font><font><b/><sz val="13"/><color rgb="FF1F2A30"/><name val="Calibri"/></font></fonts><fills count="4"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill><fill><patternFill patternType="solid"><fgColor rgb="FF1F4E4A"/></patternFill></fill><fill><patternFill patternType="solid"><fgColor rgb="FF6F8F8B"/></patternFill></fill></fills><borders count="2"><border/><border><left style="thin"><color rgb="FF6F8F8B"/></left><right style="thin"><color rgb="FF6F8F8B"/></right><top/><bottom/><diagonal/></border></borders><cellStyleXfs count="1"><xf/></cellStyleXfs><cellXfs count="9"><xf/><xf fontId="1" fillId="2" borderId="1" applyFont="1" applyFill="1" applyBorder="1" applyAlignment="1"><alignment vertical="center" wrapText="1"/></xf><xf fontId="1" fillId="3" borderId="1" applyFont="1" applyFill="1" applyBorder="1" applyAlignment="1"><alignment vertical="center" wrapText="1"/></xf><xf numFmtId="49" applyNumberFormat="1" applyAlignment="1"><alignment vertical="top" wrapText="1"/></xf><xf fontId="2" applyFont="1"/><xf fontId="3" applyFont="1" applyAlignment="1"><alignment vertical="top" wrapText="1"/></xf><xf fontId="4" applyFont="1" applyAlignment="1"><alignment horizontal="left"/></xf><xf fontId="5" applyFont="1" applyAlignment="1"><alignment vertical="center"/></xf><xf numFmtId="0" applyAlignment="1"><alignment horizontal="center" vertical="top"/></xf></cellXfs><dxfs count="6"><dxf><fill><patternFill patternType="solid"><bgColor rgb="FFF3F6F7"/></patternFill></fill><border><left style="thin"><color rgb="FFD3DADE"/></left><right style="thin"><color rgb="FFD3DADE"/></right><top/><bottom style="thin"><color rgb="FFE6EAED"/></bottom></border></dxf><dxf><font><b/><color rgb="FF9C1C28"/></font><fill><patternFill patternType="solid"><bgColor rgb="FFFBE3E3"/></patternFill></fill><border><left style="thin"><color rgb="FFD3DADE"/></left><right style="thin"><color rgb="FFD3DADE"/></right><top/><bottom style="thin"><color rgb="FFE6EAED"/></bottom></border></dxf><dxf><font><b/><color rgb="FF8A4300"/></font><fill><patternFill patternType="solid"><bgColor rgb="FFFDEBD8"/></patternFill></fill><border><left style="thin"><color rgb="FFD3DADE"/></left><right style="thin"><color rgb="FFD3DADE"/></right><top/><bottom style="thin"><color rgb="FFE6EAED"/></bottom></border></dxf><dxf><font><color rgb="FF1F4F8A"/></font><fill><patternFill patternType="solid"><bgColor rgb="FFE4EEF9"/></patternFill></fill><border><left style="thin"><color rgb="FFD3DADE"/></left><right style="thin"><color rgb="FFD3DADE"/></right><top/><bottom style="thin"><color rgb="FFE6EAED"/></bottom></border></dxf><dxf><font><color rgb="FF5B6670"/></font><border><left style="thin"><color rgb="FFD3DADE"/></left><right style="thin"><color rgb="FFD3DADE"/></right><top/><bottom style="thin"><color rgb="FFE6EAED"/></bottom></border></dxf><dxf><border><left style="thin"><color rgb="FFD3DADE"/></left><right style="thin"><color rgb="FFD3DADE"/></right><top/><bottom style="thin"><color rgb="FFE6EAED"/></bottom></border></dxf></dxfs></styleSheet>'
 
 
 def esc(text):
@@ -736,6 +736,33 @@ def esc(text):
 
 def cell(ref, text, style=3):
     return '<c r="%s" s="%d" t="inlineStr"><is><t xml:space="preserve">%s</t></is></c>' % (ref, style, esc(text)) if text != "" else ""
+
+
+def size(text):
+    """How wide a line of text is, in the unit of a column: signs of East Asia take two places."""
+    return sum(2 if unicodedata.east_asian_width(c) in "WF" else 1 for c in text)
+
+
+def fit(rows, head=0, given=None, least=9, most=62):
+    """(widths, heights): a column is as wide as nearly all of its lines need, long texts wrap, and a row is as high as its longest cell. given: widths that stand, None for the others."""
+    count, widths = max([len(r) for r in rows] + [1]), []
+    given = list(given or []) + [None] * count
+    table = rows[max(0, head - 1):] if head else rows
+    for c in range(count):
+        if given[c]:
+            widths.append(given[c])
+            continue
+        lines = sorted(size(line) for r in table[1:] or table if c < len(r) for line in str(r[c]).split("\n") if line)
+        near = lines[min(len(lines) - 1, int(len(lines) * .97))] if lines else 0
+        name = str(table[0][c]) if head and table and c < len(table[0]) else ""
+        word = max([size(w) for w in name.split()] + [0]) + 5                                     # the longest word of the name, and the arrow of the filter
+        widths.append(round(min(most, max(least, word, near + 2)), 1))
+    high = {}
+    for i, r in enumerate(rows, 1):
+        n = max([sum(max(1, -(-size(line) // max(1, int(widths[c] - 1)))) for line in str(v).split("\n")) for c, v in enumerate(r) if v not in (None, "")] + [1])
+        if n > 1:
+            high[i] = min(409, 15 * n + 3)
+    return widths, high
 
 
 def write_book(path, sheets):
@@ -752,9 +779,9 @@ def write_book(path, sheets):
     out.writestr("xl/styles.xml", STYLES)
     for i, s in enumerate(sheets, 1):
         head, body = s.get("head", 0), []
-        width = s.get("widths") or [min(60, max(14, max([len(str(r[c])) for r in s["rows"] if c < len(r)] + [0]) + 3)) for c in range(max([len(r) for r in s["rows"]] + [1]))]
+        width, high = fit(s["rows"], head, s.get("widths"))
         for r, row in enumerate(s["rows"], 1):
-            body.append('<row r="%d"%s>%s</row>' % (r, ' ht="30" customHeight="1"' if r == head else "", "".join(cell(col_letters(c) + str(r), v, (1 if not s.get("need") or v in s["need"] else 2) if r == head else (s.get("styles") or {}).get(r, 3)) for c, v in enumerate(row, 1))))
+            body.append('<row r="%d"%s>%s</row>' % (r, ' ht="%d" customHeight="1"' % max(30, high.get(r, 0)) if r == head else ' ht="%d" customHeight="1"' % high[r] if r in high and (s.get("styles") or {}).get(r) != 4 else "", "".join(cell(col_letters(c) + str(r), v, (1 if not s.get("need") or v in s["need"] else 2) if r == head else (s.get("styles") or {}).get(r, 3)) for c, v in enumerate(row, 1))))
         last = max(len(s["rows"]), head)
         pane = '<pane ySplit="%d" topLeftCell="A%d" activePane="bottomLeft" state="frozen"/>' % (head, head + 1) if head else ""
         checks = "".join('<dataValidation type="list" allowBlank="1" showErrorMessage="1" sqref="%s%d:%s2000"><formula1>"%s"</formula1></dataValidation>' % (col_letters(c), head + 1, col_letters(c), esc(s["lists"][v])) for c, v in enumerate(s["rows"][head - 1] if head else [], 1) if v in (s.get("lists") or {}))

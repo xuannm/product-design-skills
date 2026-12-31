@@ -12,7 +12,7 @@
 | **Check** | What can be tested without a person: gaps in the plan, ways without a screen, dead controls, missing words |
 | **About** | Build, what is simulated, each screen with the frame it comes from |
 
-The top bar holds the logo (the team's, or a mark from the initials of the author) and the language switch and light or dark at the right (it changes the workspace, never the prototype); the footer stays in place and names author, version, created and changed. Ask for the author once.
+The top bar holds the logo (the team's, or a mark from the initials of the author) and the language switch and light or dark at the right (it changes the workspace, never the prototype); the footer stays in place and names company, department, author, version with the day it was released, and how it may be passed on (Confidential unless said otherwise). A name nobody gave is asked for once and shows as "?", never invented. Ask for the author once.
 
 **Room decides what is seen.** Wide window: all three columns stay open, nothing covers the prototype. Middle: prototype and one column; in an upright window a wide display stands above and both columns below it. Small, or the participant's device: one at a time, and three quick taps in the top left corner (or Shift + I) bring the controls back. "Second window" puts the controls on another screen of the same computer.
 
