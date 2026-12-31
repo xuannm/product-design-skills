@@ -286,7 +286,7 @@ One plugin holds the general skills and all packs. A pack adds what its field ne
 | How to ask, with many examples | [Asking in plain words](docs/asking.md) |
 | A job of several steps, from a brief to the handover | [Workflows](docs/workflows/README.md), [for designers](docs/workflows/designer-guide.md), [for design leads](docs/workflows/lead-guide.md) |
 | A first review, shown in full | [Example](docs/examples/first-review/README.md) |
-| Prototypes, and checking a page in a browser | [Prototypes](docs/prototypes.md), [browser check](docs/browser-check.md) |
+| Prototypes, and checking a page in a browser, also against your own colours, sizes and distances | [Prototypes](docs/prototypes.md), [browser check](docs/browser-check.md) |
 | Work in Figma, design systems | [Figma](docs/figma.md), [design systems](docs/design-system.md) |
 | A look of its own | [Visual quality](docs/visual-quality.md) |
 | States and everyday behaviour | [States](docs/states.md), [daily software](docs/practice.md) |

@@ -17,9 +17,9 @@ A design system is not a collection of buttons. It is a memory of decisions. Som
 
 **The heart of it.** A system answers a pain. Without pain it is a hobby, and nobody uses it. So one begins with what is there: screens cut up and laid side by side, as Brad Frost does with his inventory.
 
-**Foundation.** [Parnas 1972](sources.md#parnas72): parts are cut so that each hides one decision that may change. *Evidence: model.* **In the skill:** inventory first, then the few decisions that all share.
+**Foundation.** [Parnas 1972](sources.md#parnas72): parts are cut so that each hides one decision that may change. *Evidence: model.* **In the skill:** inventory first; and two layers only where the two sides change for different reasons.
 
-**Why in this order.** Counting comes first. "37 buttons" convinces those who pay, "consistency" does not. Then the smallest scope that takes away the worst pain. Then principles over which one could disagree. The first parts are proved in a real product before the second ones are built.
+**Why in this order.** Counting comes first. "37 buttons" convinces those who pay, "consistency" does not. Then the smallest scope that takes away the worst pain. Then principles over which one could disagree. The first parts are proved in a real product before the second ones are built. Arrows between layers point one way: a button knows the role of its colour, the role never knows a button.
 
 - **Easy mistake:** two years of building before anybody uses it.
 - **Not for:** running a system that exists.
@@ -51,7 +51,7 @@ A design system is not a collection of buttons. It is a memory of decisions. Som
 
 **Foundation.** [Parnas 1972](sources.md#parnas72) again: a name hides the value behind it, so that the value can change alone. *Evidence: model.* **In the skill:** names by purpose, in layers, and few of them.
 
-**Why in this order.** Raw values below, roles above them, and a third layer only where a part has to differ. The name says what for, not what it looks like: "red" is a lie as soon as it turns orange. How values get from design to code belongs to it, or the two drift apart.
+**Why in this order.** Raw values below, roles above them, and a third layer only where a part has to differ. The name says what for, not what it looks like: "red" is a lie as soon as it turns orange. Two roles with the same grey stay two if one of them could ever change alone. How values get from design to code belongs to it, or the two drift apart.
 
 - **Easy mistake:** three layers for one small product.
 - **Not for:** which colours are good.
@@ -66,7 +66,7 @@ A design system is not a collection of buttons. It is a memory of decisions. Som
 
 **Foundation.** [Meyer 1992](sources.md#meyer92): a part and its users have a contract, what goes in, what comes out, what always holds. *Evidence: model.* **In the skill:** all states and limits, not only the picture.
 
-**Why in this order.** First the right to exist: three places that need it. Then its limits, when to take another part. Then names that are the same in design and code. Then the states that can really occur, not all there are. The last question is how it is used without seeing it.
+**Why in this order.** First the right to exist. Three places that need it are a sign and no law: a date field or a consent is worth sharing at the first use, since it is hard to get right. Before something new is made, one asks whether a part can be used, joined with others or extended. Then its limits, when to take another part. Then names that are the same in design and code. Then the states that can really occur, not all there are. The last question is how it is used without seeing it.
 
 - **Easy mistake:** one more switch for each wish, until nobody knows which combinations make sense.
 - **Not for:** solving a whole task: that is a pattern.
@@ -81,7 +81,7 @@ A design system is not a collection of buttons. It is a memory of decisions. Som
 
 **Foundation.** [Alexander and others 1977](sources.md#alexander77): a solution is kept together with its problem and the place where it holds. *Evidence: model.* **In the skill:** no pattern without the case in which it is wrong.
 
-**Why in this order.** Only what occurs at least three times is written. The existing solutions are laid side by side, and often one of them is good. Then: problem, when, when not, solution, reason. "When not" is the line most often read.
+**Why in this order.** What comes back is a candidate, not yet a standard; the most frequent solution may be the oldest mistake. The existing solutions are laid side by side, and often one of them is good. Then: problem, when, when not, solution, reason. "When not" is the line most often read. Each rule also says how firmly it binds: must, should or may.
 
 - **Easy mistake:** a pattern nobody has used yet.
 - **Not for:** a single part.
@@ -113,7 +113,7 @@ A design system is not a collection of buttons. It is a memory of decisions. Som
 
 **Foundation.** [Parnas 1976](sources.md#parnas76): first what the whole family shares, then what differs. *Evidence: model.* **In the skill:** few places may differ, and each is there on purpose.
 
-**Why in this order.** First the reasons for change are separated: brand, light and dark, density, platform. Then a contract: a brand has to fill in these names, within these limits. Contrast and the meaning of red are not for sale. A new brand is tested on the hardest screens and not on the start page.
+**Why in this order.** First the reasons for change are separated: brand, light and dark, density, platform. On another platform the meaning stays the same, and the handling is the platform's. Then a contract: a brand has to fill in these names, within these limits. Contrast and the meaning of red are not for sale. A new brand is tested on the hardest screens and not on the start page.
 
 - **Easy mistake:** one exception for the largest client, then another.
 - **Not for:** inventing a brand.
@@ -122,15 +122,15 @@ A design system is not a collection of buttons. It is a memory of decisions. Som
 ### Keeping it alive · `xnm-design-system-governance`
 **Who decides, and how does something new get in?**
 
-![A need comes in. Can a part do it? Use it. With a small addition others want too? Contribute. New and needed in three places? Propose. Otherwise build it locally and look again.](figures/design-system/design-system-governance.svg)
+![A need comes in. Can a part do it? Use it. With a small addition others want too? Contribute. New, and shared or hard to get right? Propose. Otherwise build it locally and look again.](figures/design-system/design-system-governance.svg)
 
 **The heart of it.** A system dies in two ways. It says no to everything, and the teams leave. Or yes to everything, and it is a heap. In between stands a way that is short and known.
 
-**Foundation.** Experience of teams; no study was looked up. A way that is longer than doing it oneself is not taken. *Evidence: craft.* **In the skill:** a short way for a wish, and reasons for each no.
+**Foundation.** [Conway 1968](sources.md#conway68): what an organisation designs takes the shape of the ways in which its people talk. [Lehman 1980](sources.md#lehman80) watched large programs: what is used has to change, and grows harder to change unless somebody works against it. *Evidence: model.* **In the skill:** who decides is settled for each kind of change, and tidying up is work with an owner.
 
-**Why in this order.** It is settled who decides, then what happens to a need, with a time for every answer. "Only here" is an honest answer too, if it is written down. What goes away is announced, with a replacement and a date. Improvements are looked for in the use, not in the parts: what is detached shows what is missing.
+**Why in this order.** It is settled who decides, then what happens to a need, with a time for every answer. When two good aims collide, some things are not weighed at all: safety, law, access for everybody. Above these floors there is no fixed order, and one asks who pays and whether there is a way back. "Only here" is an honest answer too, if it is written down. What goes away is announced, with a replacement and a date. Improvements are looked for in the use, not in the parts: what is detached shows what is missing.
 
-- **Easy mistake:** counting parts as success. Count what is used.
+- **Easy mistake:** counting use as success. The wrong part used a hundred times counts as well.
 - **Not for:** checking one file.
 - **Example:** Four teams detached the same table. It had no place for a sum. That was the most useful message of the year.
 

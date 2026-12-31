@@ -312,7 +312,7 @@ Three habits follow and all skills here share them. Each finding has a place, a 
 
 **Foundation.** [Saltzer and others 1984](sources.md#saltzer84) put to use: whether it works only the whole shows, not its parts. *Evidence: craft.* **In the skill:** open, click, measure, at several widths.
 
-**Why in this order.** What was asked decides what runs: a way through, pictures, or measuring. Then one looks at the pictures as well, for a page can pass every number and be ugly. What did not run is called "not run". It is never counted as passed.
+**Why in this order.** What was asked decides what runs: a way through, pictures, or measuring. Most measured things about type, colour and room only say "look here". They are faults only where a standard or the project's own list says so. Then one looks at the pictures as well, for a page can pass every number and be ugly. What did not run is called "not run". It is never counted as passed.
 
 - **Easy mistake:** "no faults" because the check never started.
 - **Not for:** judging beauty.

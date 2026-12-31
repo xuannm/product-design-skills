@@ -114,13 +114,13 @@ line 360 116 360 136 q
 box 20 140 440 50 "shared: structure, behaviour, meaning of red,|contrast, names" s
 t 20 214 "What varies has a name, a type and a limit" sq
 
-== design-system-governance 240 | A need comes in. Can a part do it? Use it. With a small addition others want too? Contribute. New and needed in three places? Propose. Otherwise build it locally and look again.
+== design-system-governance 240 | A need comes in. Can a part do it? Use it. With a small addition others want too? Contribute. New, and shared or hard to get right? Propose. Otherwise build it locally and look again.
 t 20 30 "What happens to a new need?" b
 box 20 56 210 32 "A part can do it" s
 box 270 56 190 32 "Use it" as
 box 20 94 210 32 "Nearly, others need it too" s
 box 270 94 190 32 "Extend it" as
-box 20 132 210 32 "New, in three places" s
+box 20 132 210 32 "New, shared or risky" s
 box 270 132 190 32 "Propose it" as
 box 20 170 210 32 "Only here" s
 box 270 170 190 32 "Build it here, write it down" os
