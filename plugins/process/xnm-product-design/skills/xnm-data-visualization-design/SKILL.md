@@ -28,7 +28,7 @@ Use without asking what the project says about its technology and design system 
 After saving, deleting or sending, a person sees where it stands as far as that is confirmed: on its way, done, refused, not known. Accepted or sent is never shown as done; what is confirmed is said plainly, with no waiting state nobody needs. The earlier place is as it was, and there is a way on. What others must not learn is protected by the design itself (who sees or hears it, what stays on the device, who gets it), not by a note. Unasked, think through what this task can really meet: nothing there, loading, failed, too much, not allowed, broken off, no answer after a change. The three to seven that matter go into the result as a variant, a state or a short note, not as a screen each; a first idea gets two or three in a line. Name what a service would have to offer for it; invent nothing it does not. The whole list: `xnm-abnormal-case-finder`; how a state looks and reads: `xnm-states-and-feedback-design`.
 
 ## Which kind
-A table that people search, filter, select in or edit, an admin list, a grid: read `references/data-tables.md` and work with that. A page of several figures that people come back to, new or to be judged: read `references/dashboards.md` first; the steps below then serve its single charts. One chart needs neither. If step 2 does not settle the form, figures could mislead, or a chart is to be judged: open `references/choosing-and-judging.md`. No chart where nobody asked for one.
+A table that people search, filter, select in or edit, an admin list, a grid: read `references/data-tables.md` and work with that. A page of several figures that people come back to, new or to be judged: read `references/dashboards.md` first; the steps below then serve its single charts. One chart needs neither. No chart where nobody asked for one.
 
 ## Inputs
 - The audience, what they decide with this data, and how often they look.
@@ -50,7 +50,7 @@ A table that people search, filter, select in or edit, an admin list, a grid: re
    | Exact values, many attributes | Table |
    | Where? | Map, only when location is the point |
    Exact values: position and length before angle, area and colour. A pattern among many: colour may win. Avoid 3D, dual axes and gauges.
-3. **Set axes and scales honestly.** Bars start at zero. Lines may start elsewhere, but that enlarges a change too: fit the range to the change that matters and label it. Time runs at even intervals. Same measure, same scale across small charts that are compared.
+3. **Set axes and scales honestly.** Bars start at zero. Lines may start elsewhere, but that enlarges a change too: fit the range to the change that matters and label it; a break sign does not repair it. Time runs at even intervals. Same measure, same scale across small charts that are compared.
 4. **Reduce to the data.** Remove borders, heavy gridlines, backgrounds. Label series directly, not in a legend, where possible. Round to what the decision needs; units once.
 5. **Use colour to mean something.**
    | Data | Palette |
