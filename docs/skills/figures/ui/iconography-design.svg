@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="275" viewBox="0 0 480 236" role="img" aria-label="A magnifying glass and a house are read at once. A gear with an arrow could mean four things and needs its word.">
+<style>svg{--ink:#15202b;--soft:#51606d;--line:#b9c4cd;--hair:#dbe2e7;--paper:#ffffff;--panel:#f3f6f8;--accent:#1d4fd7;--fill:#1d4fd7;--on:#ffffff;--bad:#b3420f}@media (prefers-color-scheme:dark){svg{--ink:#e9eef3;--soft:#a5b2bd;--line:#4b5965;--hair:#2d3842;--paper:#161d25;--panel:#1a222b;--accent:#93b4ff;--fill:#2f5fe3;--on:#ffffff;--bad:#ff9d6b}}
+text{font:400 15px Inter,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;fill:var(--ink)}.b{font-weight:600}.s{font-size:13px}.h{font-size:21px;font-weight:600}.q{fill:var(--soft)}.a{fill:var(--accent)}.w{fill:var(--bad)}.F{fill:var(--on)}.m{text-anchor:middle}.e{text-anchor:end}.i{fill:none;stroke:var(--soft);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}</style>
+<defs><marker id="n" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 .8 9 5 0 9.2z" fill="var(--soft)"/></marker><marker id="ac" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 .8 9 5 0 9.2z" fill="var(--accent)"/></marker><marker id="wa" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 .8 9 5 0 9.2z" fill="var(--bad)"/></marker></defs>
+<rect x=".5" y=".5" width="479" height="235" rx="12" fill="var(--paper)" stroke="var(--hair)"/>
+<circle cx="60" cy="88" r="14" fill="var(--paper)" stroke="var(--accent)" stroke-width="1.8"/>
+<path class="i" d="M70 98L82 110" style="stroke:var(--accent);stroke-width:3"/>
+<path class="i" d="M150 92 L172 74 L194 92 M156 90 V110 H188 V90" style="stroke:var(--accent)"/>
+<circle cx="330" cy="92" r="16" fill="var(--paper)" stroke="var(--bad)" stroke-width="1.8"/>
+<path class="i" d="M330 70L330 76" style="stroke:var(--bad)"/>
+<path class="i" d="M330 108L330 114" style="stroke:var(--bad)"/>
+<path class="i" d="M308 92L314 92" style="stroke:var(--bad)"/>
+<path class="i" d="M346 92L370 92" style="stroke:var(--bad)" marker-end="url(#wa)"/>
+<path class="i" d="M240 60L240 160" style="stroke:var(--line)"/>
+<text x="20" y="30" class="b">Faster than a word? Only a few</text>
+<text x="70" y="138" class="a m s">search</text>
+<text x="172" y="138" class="a m s">home</text>
+<text x="336" y="138" class="m s w">send settings?</text>
+<text x="336" y="156" class="m s w">export? sync?</text>
+<text x="20" y="196" class="s">The rest gets its word beside it.</text>
+<text x="20" y="216" class="q s">One width of line, one grid, one hand</text>
+</svg>
