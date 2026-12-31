@@ -866,7 +866,7 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 
 - `xnm-figma-english-editor`: Fix or rewrite text directly inside a Figma frame, in English or the language it is written in, with a fit check. Not: `xnm-writing-review`, `xnm-ux-writing`, `xnm-translation`
 - `xnm-ux-writing`: Write product copy in any language, in the voice of the brand: app screens, device displays, web flows, notifications, voice dialogue. Not: `xnm-writing-review`, `xnm-figma-english-editor`
-- `xnm-writing-review`: Review or polish existing UX copy, in any language, for usability, brand voice, tone, safety meaning and readiness for translation. Not: `xnm-ux-writing`, `xnm-figma-english-editor`, `xnm-translation-qa`
+- `xnm-writing-review`: Review or polish existing UX copy, single texts or the words of a whole flow in order, in any language, for usability, brand voice …. Not: `xnm-ux-writing`, `xnm-figma-english-editor`, `xnm-translation-qa`
 
 ---
 

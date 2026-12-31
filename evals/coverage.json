@@ -677,7 +677,7 @@
   "profile": "D",
   "case_folders": 0,
   "bench_cases": 28,
-  "routing_requests": 36,
+  "routing_requests": 37,
   "runs_stored": 56,
   "configurations": [
    "explicit",
@@ -1026,7 +1026,7 @@
   "profile": "F",
   "case_folders": 0,
   "bench_cases": 1,
-  "routing_requests": 11,
+  "routing_requests": 13,
   "runs_stored": 2,
   "configurations": [
    "explicit",

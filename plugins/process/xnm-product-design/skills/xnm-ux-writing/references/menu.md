@@ -5,6 +5,7 @@ Say it in your own words. When the sources are already in the Project, add only 
 - Languages: Write it in Vietnamese and English, both natural.
 - Designer: Fix the English directly in frame [URL]. Keep the layout.
 - Review: Review the wording and whether it can be translated; do not edit the file yet.
+- Flow: Here are the texts from the first screen to the last email, in order. Does each one fit the one before?
 - Same words: Is the same thing called the same everywhere on these screens?
 - Hand over: Prepare these texts for translation into [languages].
 - Returned: Here is the result of the translation. Is everything there?

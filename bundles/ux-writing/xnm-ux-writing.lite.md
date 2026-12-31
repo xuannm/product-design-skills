@@ -60,7 +60,7 @@ Read a file when the step in hand needs it. If a file is missing, state the limi
 - `references/channels.md`: rules by channel (device display, mobile, web, voice) and the checks against real conditions.
 - `references/globalization.md`: what makes a text translatable: variables, plurals, numbers, dates, writing direction.
 - `references/en-checklist.md`: checklist items 1–7 for an English sentence.
-- `references/copy-guide.md`: principles, templates by message type and review codes CP-01 to CP-10 for interface copy.
+- `references/copy-guide.md`: principles, templates by message type and review codes CP-01 to CP-11 for interface copy.
 - `references/localization-handoff.md`: what a text needs before it is translated, how to hand it over, and what to look at when it comes back.
 - `references/contracts/`: the form of the files that are handed over and come back, as JSON Schema.
 - `scripts/localization_request.py` makes the request file for a translation and compares what comes back.
@@ -535,6 +535,7 @@ Rules, templates and review codes for interface text: button labels, titles, war
 | CP-08 | Concatenated strings / unnamed placeholders / untranslatable text | M |
 | CP-09 | Tone off-brand, or a joke in a warning | m |
 | CP-10 | Inconsistent capitalisation, punctuation, units | m |
+| CP-11 | Texts that follow each other do not fit: the next one answers another action than the button named, two places state different things about the same case, or a cost, a wait or a point of no return is told only after the commitment | C (money, data, safety, rights, no way back) / M |
 
 ## Glossary
 Keep a glossary as you write or review (term → standard wording → note) and return it with the result. It goes along when texts are handed over for translation.
@@ -646,6 +647,7 @@ Say it in your own words. When the sources are already in the Project, add only 
 - Languages: Write it in Vietnamese and English, both natural.
 - Designer: Fix the English directly in frame [URL]. Keep the layout.
 - Review: Review the wording and whether it can be translated; do not edit the file yet.
+- Flow: Here are the texts from the first screen to the last email, in order. Does each one fit the one before?
 - Same words: Is the same thing called the same everywhere on these screens?
 - Hand over: Prepare these texts for translation into [languages].
 - Returned: Here is the result of the translation. Is everything there?

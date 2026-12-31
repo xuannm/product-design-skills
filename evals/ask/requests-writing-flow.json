@@ -1,0 +1,81 @@
+{
+ "about": "Do requests about the words of a whole flow reach the writing review, and stay apart from the design of the steps and of the states? Outcomes were written on 31 December 2026 before any run, by the session that changed the skill. Fields and rules: README.md",
+ "requests": [
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "WF01",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-writing-review"
+   ],
+   "not": [
+    "xnm-interaction-flow-design"
+   ],
+   "request": "These are all the messages somebody gets while cancelling their gym membership, first to last. Do they add up?",
+   "attached": "table with 9 numbered texts",
+   "critical": [
+    "reads the texts in the given order and quotes both texts of each break",
+    "does not redesign the steps"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "WF02",
+   "set": "development",
+   "language": "vi",
+   "expect": [
+    "xnm-writing-review"
+   ],
+   "not": [
+    "xnm-states-and-feedback-design"
+   ],
+   "request": "Bấm nút xong thấy màn hình sau nói một kiểu, email lại nói kiểu khác. Soát giúp mình câu chữ từ lúc đặt chỗ đến lúc nhận vé với.",
+   "attached": "6 màn hình đánh số và 2 email",
+   "critical": [
+    "compares what screen and email say about the same booking",
+    "asks which is true where the behaviour is not given"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [
+    "xnm-states-and-feedback-design"
+   ],
+   "id": "WF03",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-interaction-flow-design"
+   ],
+   "not": [
+    "xnm-writing-review"
+   ],
+   "request": "What should happen when somebody closes the window halfway through booking a repair, and where do they land when they return?",
+   "attached": "none",
+   "critical": [
+    "designs the behaviour, not only the wording"
+   ]
+  }
+ ]
+}
