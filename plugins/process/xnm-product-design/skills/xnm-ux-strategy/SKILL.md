@@ -1,6 +1,6 @@
 ---
 name: xnm-ux-strategy
-description: "Set or review the direction of a product and its experience: why it exists, which customers first, what sets it apart, whether the value proposition holds, what the business model asks of the design, principles, and what not to do. Use for a product or UX strategy, positioning, market size, or when design work is a list of unrelated requests. Not for scheduling work (xnm-ux-roadmap), ranking items (xnm-prioritization), rivals' screens (xnm-design-benchmark-research) or finding out something nobody knows yet (xnm-discovery-plan)."
+description: "Set or review the direction of a product and its experience: why it exists, which customers first, competitive advantage, value proposition, business model, pricing and unit economics, product-market fit, principles, and what not to do. Use for a product or UX strategy, positioning, market size and whether it is worth it, a choice between business directions, or when design work is a list of unrelated requests. Not for scheduling work (xnm-ux-roadmap), ranking items (xnm-prioritization), rivals' screens (xnm-design-benchmark-research) or finding out something nobody knows yet (xnm-discovery-plan)."
 user-invocable: false
 ---
 
@@ -27,14 +27,18 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 ## How much
 | Asked | Answer |
 |---|---|
-| One question: which customers, what sets us apart, is this proposition good, does this idea fit the business | That answer on one page, from the material, with what is not known. Read the reference for it |
+| One question: which customers, what sets us apart, is this proposition good, does this idea fit the business, what to charge, do we have fit | That answer on one page, from the material, with what is not known. Read the reference for it |
 | "What should we design and measure for this goal?" | One line from goal to measure: `metric-record.md` in the references of `xnm-ux-metrics-heart` |
 | A strategy, or the review of one | The process below |
 
 | Read | For |
 |---|---|
 | `references/market-and-position.md` | customer groups, size of a market, value proposition, position, what to take away, keep or add, opportunities |
-| `references/business-model.md` | who pays, decides and uses; plans, trials, platforms, organisations; whether an idea fits the business |
+| `references/advantage.md` | who earns in this field; whether a difference is an advantage rivals cannot or will not copy; what is given up; "disruptive" |
+| `references/strategic-choice.md` | two or more directions; what would have to be true; evidence or assumption; what to test first, when to stop; attacking a strategy |
+| `references/business-model.md` | who pays, decides and uses; plans, trials, platforms, organisations; choosing a model; whether an idea fits the business |
+| `references/price-and-unit.md` | what one customer brings and costs, payback, price, what it is counted by, packages |
+| `references/product-market-fit.md` | whether it fits, for whom, and what follows |
 
 A strategy for the experience joins four things: how the business wants to win, a value others do not give, research that has tested it, and an experience that keeps the promise (after Levy, *UX Strategy*, O'Reilly 2015). Where one is missing, say which.
 
@@ -45,11 +49,11 @@ A strategy for the experience joins four things: how the business wants to win, 
 - Constraints: technology, budget, regulation, team.
 
 ## Process
-1. **Diagnosis.** In one page: who the users are, what they are trying to do, where the experience fails them today, what competitors do, and what the business needs. Who pays, who decides and who uses are kept apart, and so are what people use today instead and what they would give up. Every statement cites its evidence or is marked as an assumption. What rivals do, an opinion inside the company or one voice is no finding about customers.
+1. **Diagnosis.** In one page: who the users are, what they are trying to do, where the experience fails them today, what competitors do, and what the business needs. Who pays, who decides and who uses are kept apart, and so are what people use today instead and what they would give up. Every statement cites its evidence or is marked as an assumption. What rivals do, an opinion inside the company or one voice is no finding about customers. It ends with **the one difficulty** the strategy answers, and why it is not solved yet.
 2. **Vision.** A short description of the experience the product should offer, from the user's side, concrete enough to say no to things. Test it: could a competitor claim the same sentence? Does it rule anything out?
 3. **Goals and measures.** Three to five goals that connect user outcomes to business outcomes, each with a measure and a target (`xnm-ux-metrics-heart`).
 4. **Principles.** Three to seven guiding principles that settle real trade-offs ("clarity over density"), each with an example of a decision it decides and what it costs. Test: could a sensible team choose the opposite? If not, it is no principle.
-5. **Focus areas.** The few bets that will move the goals, each with the assumption that would sink it and how to find out; what is kept and protected; what is reduced or taken away; an explicit list of what will not be done. "Add nothing" and "leave it as it is" are valid results.
+5. **Focus areas.** The few bets that will move the goals, each with the assumption that would sink it and how to find out; what is kept and protected; what is reduced or taken away; an explicit list of what will not be done. They help each other; two that work against each other are a fault. "Add nothing" and "leave it as it is" are valid results.
 6. **Plan.** Hand the focus areas to `xnm-ux-roadmap`.
 7. **Review points.** When the strategy is revisited and what evidence would change it.
 
@@ -76,13 +80,18 @@ A strategy for the experience joins four things: how the business wants to win, 
 | STR-09 | No figure about market, revenue, cost or conversion without source; a calculated one shows its formula and its assumptions |
 | STR-10 | A gap among rivals is called a need only with findings about people |
 | STR-11 | Where goals pull apart, one goes first and the price is said |
+| STR-12 | An advantage names the group it is worth something to and why rivals cannot or will not copy it; otherwise it is called a head start or a property |
+| STR-13 | A costly choice was made between real possibilities; what would have to be true is listed as shown, signs, assumed or contradicted, and the one that brings it down is looked at first, with "holds if" and "stop if" set before |
+| STR-14 | The strategy answers a named difficulty; a target is not passed off as the way |
+| STR-15 | What a customer brings is counted after what one more costs, by group, and with those who leave; no lifetime beyond what was observed without saying so |
+| STR-16 | Fit is claimed for a named group and rests on acts, not on sign-ups or praise |
 
 ## Output
 **Asked for in Figma, as slides or PDF:** 10 to 15 pages, each with one statement and its picture: the ask, why customers leave, where we stand, what we give up, principles as trade-offs, goal to work, journey, do and leave, from today to the target. Rules, an example and the script: `document-pages.md` in the references of `xnm-figma-production`. As text, short:
 ```
 # UX strategy – <product> – <period>
-## Diagnosis (with evidence): who, need, what they use today, business
-## Value proposition and position · what is protected
+## Diagnosis (with evidence): who, need, what they use today, business · the one difficulty
+## Value proposition and position · advantage, and what is given up for it · what is protected
 ## Vision
 ## Goals, measures and targets
 ## Principles, each with an example decision

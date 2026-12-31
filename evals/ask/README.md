@@ -180,6 +180,7 @@ The script prints them after the older measures, for the requests that have the 
 6 requests in [requests-service.json](requests-service.json) (`SV`) about changing a whole service, notes for developers, shared alarms and card sorts with two groups; two belong to a neighbour. The choice by description alone is recorded in [the results](../results/2026-12-31-lighter/README.md); no full run yet.
 
 4 requests in [requests-demanding-work.json](requests-demanding-work.json) (`HF`) about demanding work: a desk with much to watch, how practised people judge, load measured with people, and an ordinary task that needs none of it. Not run yet.
+8 requests in [requests-strategy.json](requests-strategy.json) (`BV`) about competitive advantage, a choice between directions, price, what a customer brings and product-market fit; three belong to a neighbour. Not run yet.
 
 4 requests in [requests-options.json](requests-options.json) (`CO`) about choosing between designs: two that need the comparison, one list to put in order, and one choice that is already made. Not run yet.
 

@@ -1,6 +1,6 @@
 # Is it worth it, and can it be done?
 
-Read for a business case, a feasibility study, or "should we do this at all". It prepares a decision; the sponsor takes it, and finance owns the figures. Direction and position of a product: `xnm-ux-strategy`. Ranking many items: `xnm-prioritization`. How many people a problem touches, from product data: `xnm-behavior-analytics-review`.
+Read for a business case, a feasibility study, or "should we do this at all". It prepares a decision; the sponsor takes it, and finance owns the figures. Direction, position, price and what one customer brings: `xnm-ux-strategy`. Ranking many items: `xnm-prioritization`. How many people a problem touches, from product data: `xnm-behavior-analytics-review`.
 
 ## Method
 1. **The decision:** what is to be decided, by whom, until when, and what money or time it releases. Often it is only the next step, and then only that has to be justified.

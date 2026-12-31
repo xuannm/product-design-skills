@@ -72,6 +72,7 @@ A `‖` marks where the run stops until people have done the fieldwork.
 | From a business goal to something designed and measured | `xnm-ux-strategy` (one line from goal to measure) → `xnm-discovery-plan` (what would sink it) ‖ `xnm-ideation` → `xnm-interaction-flow-design` → `xnm-ux-metrics-heart` |
 | Decide whether and how a process or policy changes | `xnm-business-process-model` (today, tomorrow, gaps) → `xnm-business-rules-decision-model` (if policy decides) → `xnm-requirements-analysis` (business case; what it touches; whether the models agree) ‖ the owner decides, finance confirms the figures |
 | Find a place in the market | `xnm-design-benchmark-research` → `xnm-ux-strategy` → `xnm-discovery-plan` (study or concept test) ‖ |
+| Choose between directions, or find out whether a strategy holds | `xnm-ux-strategy` (what would have to be true, first test) → `xnm-discovery-plan` (the test) ‖ with the result: `xnm-ux-strategy` → `xnm-design-decision-record` |
 | Decide what to do next quarter | `xnm-ux-strategy` (if no direction) → `xnm-ux-roadmap` → `xnm-prioritization` |
 | Organise content or navigation | `xnm-content-strategy` → `xnm-card-sorting` (study plan) ‖ with the results: `xnm-information-architecture` → `xnm-tree-testing` (study plan) ‖ `xnm-navigation-review` on the screens |
 | Design a task from idea to screens | `xnm-interaction-flow-design` → `xnm-form-design` (if it has forms) → `xnm-states-and-feedback-design` → `xnm-visual-hierarchy-design` → `xnm-responsive-adaptive-design` → `xnm-review-orchestrator` |
