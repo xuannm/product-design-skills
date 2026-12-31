@@ -16,14 +16,10 @@ Your AI assistant works like an experienced product designer: it reviews screens
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="docs/pictures/call-it-narrow-dark.svg">
   <source media="(max-width: 640px)" srcset="docs/pictures/call-it-narrow.svg">
   <source media="(prefers-color-scheme: dark)" srcset="docs/pictures/call-it-dark.svg">
-  <img src="docs/pictures/call-it.svg" alt="The same request in three apps. Claude: /xnm-product-design:xnm, then “Review this screen and tell me what to fix first.” ChatGPT: @xnm, then the same sentence. Codex: $xnm, then the same sentence.">
+  <img src="docs/pictures/call-it.svg" alt="The same request in three apps. Claude: /xnm, then “Review this screen and tell me what to fix first.” ChatGPT: @xnm, then the same sentence. Codex: $xnm, then the same sentence.">
 </picture>
 
-One name, **`xnm`**, then your request in your own words and any language. To copy, for Claude:
-
-```
-/xnm-product-design:xnm Review this screen and tell me what to fix first.
-```
+One name, **`xnm`**, then your request in your own words and any language. In Claude, type **`/xnm`** and choose `xnm` from the list; its full name there is `/xnm-product-design:xnm`. In ChatGPT it is **`@xnm`**, in Codex **`$xnm`**.
 
 Attach the screen as a picture or a Figma link. Not installed yet? [Getting started](#getting-started). More to try: [Start here](#start-here).
 
@@ -208,7 +204,7 @@ You need to remember one name: **`xnm`**. Call it, say what you need, and attach
 
 | App | Type this, then your request |
 | --- | --- |
-| Claude app, Claude Code | `/xnm-product-design:xnm` |
+| Claude app, Claude Code | `/xnm`, then choose `xnm` (full name: `/xnm-product-design:xnm`) |
 | ChatGPT | `@`, then choose `xnm` |
 | Codex | `$xnm` |
 

@@ -13,7 +13,7 @@ For designers, researchers, product owners, analysts and writers, in any industr
 
 | In | Type this, then your request |
 | --- | --- |
-| Claude | `/xnm-product-design:xnm` |
+| Claude | `/xnm`, then choose `xnm` (full name: `/xnm-product-design:xnm`) |
 | ChatGPT | `@`, then choose `xnm` |
 | Codex | `$xnm` |
 
