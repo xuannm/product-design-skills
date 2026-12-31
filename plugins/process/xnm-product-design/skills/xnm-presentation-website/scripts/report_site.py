@@ -21,7 +21,11 @@ UI = {"author": "Author", "version": "Version", "confidential": "Confidential", 
       "who": "Who", "by": "By when", "advice": "Our advice", "larger": "Show larger", "close": "Close", "language": "Language", "critical": "Critical", "major": "Major", "minor": "Minor", "best": "Best practice", "problem": "Problem",
       "evidence": "Evidence", "effect": "Effect", "fix": "Proposed change", "where": "Where", "confidence": "How sure", "code": "Rule", "level": "Level", "all": "All", "search": "Search", "table": "As a table", "detail": "See the detail",
       "findings": "Findings", "none": "Nothing fits this choice.", "download": "Download the list (CSV)", "counted": "counted from the list of findings", "other": "Not named", "done": "Alone", "helped": "With help", "failed": "Not done", "of": "of",
-      "effort": "Effort", "gain": "Effect on people", "low": "low", "middle": "middle", "high": "high", "first": "Do first", "expand": "Open all", "light": "Light", "dark": "Dark", "theme": "Appearance", "rows": "rows"}
+      "effort": "Effort", "gain": "Effect on people", "low": "low", "middle": "middle", "high": "high", "first": "Do first", "expand": "Open all", "light": "Light", "dark": "Dark", "theme": "Appearance", "rows": "rows", "reading": "How to read it", "later": "Later", "plan": "Plan it",
+      "read_bars": "Each bar is one group. The longer the bar, the higher the number beside it.", "read_stack": "Each bar is one group; its length is the total. The colours split the total; what they mean stands beside the dots.",
+      "read_share": "The whole bar is everything that was counted. Each part shows how much of it belongs to one group.", "read_line": "From left to right: time. The higher the line, the higher the value.",
+      "read_heat": "One field for each pair of row and column. The darker the field, the higher the number.", "read_change": "Grey dot: before. Coloured dot: now. The line between them is the change.",
+      "read_priority": "Each card is one change. The higher it stands, the more it helps people; the further right, the more work it is. Top left comes first."}
 LEVELS = {"critical": "#b72b35", "major": "#ec8a35", "minor": "#4f8ad0", "best": "#b4bdc7"}
 NIGHT = {"critical": "#e0646b", "major": "#ee9a52", "minor": "#6ea4e4", "best": "#7d8894", "done": "#3fae7f", "helped": "#ee9a52", "failed": "#e0646b"}
 RESULTS = {"done": "#1f7a54", "helped": "#ec8a35", "failed": "#b72b35"}
@@ -29,6 +33,7 @@ SERIES = ("#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17")
 SERIES_NIGHT = ("#338ced", "#e76624", "#00a888", "#d28e05", "#e24d8b", "#0aac23")
 CHARTS = ("bars", "stack", "share", "line", "heat", "change")
 KINDS = ("text", "picture", "compare", "flow", "cards", "quote", "table", "decisions", "note", "stats", "charts", "issues", "findings", "facts", "outcomes", "priority") + CHARTS
+DEVICES = ("phone", "tablet", "laptop", "browser", "display")                    # what a screen runs on; display: built in, such as in a vehicle or a kiosk
 SEEN = ("picture", "compare", "flow", "stats", "charts", "outcomes", "priority") + CHARTS
 FIGURES = ("charts", "outcomes") + CHARTS
 TYPES = {".svg": "image/svg+xml", ".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".webp": "image/webp", ".gif": "image/gif", ".woff2": "font/woff2"}
@@ -401,7 +406,7 @@ def chart(r, c, w):
         body = legend(r, series, tint, w) + '<div class="scroll"><svg class="line" viewBox="0 0 %d %d" role="img" aria-label="%s">%s%s%s%s</svg></div>' % (W, H, e(r.text(c.get("title", ""))[0]), grid, names, lines, hits)
         table = as_table(r, [c.get("name", "")] + series, [[x["label"]] + ["–" if v is None else val(v) for v in x["values"]] for x in items], w)
     said = r.join(c["source"]) if c.get("source") else r.join(r.ui("counted")) if c.get("from") == "findings" else None
-    return '<figure class="chart%s">%s%s%s%s%s</figure>' % (" full" if c.get("wide") else "", r.t(c["title"], "h3", where=w) if c.get("title") else "", r.t(c["note"], "p", "sub", w) if c.get("note") else "", body, table, '<p class="src">%s: %s</p>' % (r.u("source"), r.t(said)) if said else "")
+    return '<figure class="chart%s">%s%s%s%s%s%s</figure>' % (" full" if c.get("wide") else "", r.t(c["title"], "h3", where=w) if c.get("title") else "", r.t(c["note"], "p", "sub", w) if c.get("note") else "", explained(r, c, w), body, table, '<p class="src">%s: %s</p>' % (r.u("source"), r.t(said)) if said else "")
 
 
 def nice(v):
@@ -419,15 +424,21 @@ def tag(r, level):
     return '<span class="tag %s"><i></i>%s</span>' % (level, r.u(level))
 
 
+def explained(r, c, w):
+    """What a reader who has never seen such a chart needs: how to read it, and what the things in it are."""
+    own = c.get("read")
+    return '<p class="read"><b>%s</b> %s%s</p>' % (r.u("reading"), r.u("read_" + c["kind"]), " " + r.t(own, where=w) if own else "")
+
+
 def stats(r, b, w):
     if b.get("from") == "findings":
         n = collections.Counter(f["level"] for f in r.found)
         items = [{"value": len(r.found), "label": r.ui("findings")}] + [{"value": n[k], "label": r.ui(k), "level": k} for k in LEVELS if n[k] or k in ("critical", "major")] + many(b.get("items"))
     else:
         items = many(b["items"])
-    one = lambda x: '<div>%s%s%s</div>' % (r.t(x["value"] if isinstance(x["value"], (str, dict)) else r.num(x["value"], str(x.get("unit", ""))), "b"), '<p class="label">%s%s</p>' % ('<i class="dot %s"></i>' % x["level"] if x.get("level") in LEVELS else "", r.t(x["label"], where=w)), r.t(x["note"], "p", "sub", w) if x.get("note") else "")
+    one = lambda i, x: '<div class="%s%s">%s%s%s</div>' % (x["level"] if x.get("level") in LEVELS else "sum" if not i else "", " none" if x["value"] == 0 else "", r.t(x["value"] if isinstance(x["value"], (str, dict)) else r.num(x["value"], str(x.get("unit", ""))), "b"), '<p class="label">%s%s</p>' % ('<i class="dot %s"></i>' % x["level"] if x.get("level") in LEVELS else "", r.t(x["label"], where=w)), r.t(x["note"], "p", "sub", w) if x.get("note") else "")
     src = '<p class="src">%s: %s</p>' % (r.u("source"), r.t(b["source"], where=w)) if b.get("source") else ""
-    return '<div class="stats">%s</div>%s' % ("".join(one(x) for x in items), src)
+    return '<div class="stats">%s</div>%s' % ("".join(one(i, x) for i, x in enumerate(items)), src)
 
 
 def issues(r, b, w):
@@ -474,8 +485,11 @@ def priority(r, b, w):
     names, cells = ("low", "middle", "high"), collections.defaultdict(list)
     for x in many(b["items"]):
         cells[(x["effect"], x["effort"])].append(x)
-    grid = "".join('<div class="axis">%s</div>%s' % (r.u(a), "".join('<div class="cell%s">%s%s</div>' % (" best" if (a, q) == ("high", "low") else "", r.u("first", "p", "hint") if (a, q) == ("high", "low") else "", "".join(r.t(x["label"], "span", "chip", w) for x in cells[(a, q)])) for q in names)) for a in reversed(names))
-    return '<figure class="chart full">%s<div class="prio"><p class="up">%s</p><div class="nine">%s<div></div>%s</div><p class="right">%s</p></div></figure>' % (r.t(b["title"], "h3", where=w) if b.get("title") else "", r.u("gain"), grid, "".join('<div class="axis x">%s</div>' % r.u(q) for q in names), r.u("effort"))
+    rank = lambda a, q: names.index(a) + 2 - names.index(q)                                      # 0 to 4: much help for little work is 4
+    zone = {("high", "low"): "first", ("high", "high"): "plan", ("low", "high"): "later"}
+    field = lambda a, q: '<div class="cell z%d%s">%s%s</div>' % (rank(a, q), " best" if rank(a, q) == 4 else "", r.u(zone[(a, q)], "p", "hint") if (a, q) in zone else "", "".join(r.t(x["label"], "span", "chip", w) for x in cells[(a, q)]))
+    grid = "".join('<div class="axis">%s</div>%s' % (r.u(a), "".join(field(a, q) for q in names)) for a in reversed(names))
+    return '<figure class="chart full">%s%s<div class="prio"><p class="up">%s \u2192</p><div class="nine">%s<div></div>%s</div><p class="right">%s \u2192</p></div></figure>' % (r.t(b["title"], "h3", where=w) if b.get("title") else "", explained(r, b, w), r.u("gain"), grid, "".join('<div class="axis x">%s</div>' % r.u(q) for q in names), r.u("effort"))
 
 
 def page(r, src):
@@ -488,7 +502,10 @@ def page(r, src):
     def shot(x, w, cls=""):
         words = r.text(x.get("alt") or x.get("caption") or x.get("title"))[0]
         marks = "".join('<i style="left:%.2f%%;top:%.2f%%;width:%.2f%%;height:%.2f%%"></i>' % tuple(100 * float(m[k]) for k in "xywh") for m in many(x.get("marks")))
-        inside = '<button class="shot" title="%s"><span><img src="%s" alt="%s">%s</span></button>' % (UI["larger"], e(src(r.dir / x["file"])), e(words), marks) if x.get("file") else '<div class="shot none">%s</div>' % e(words)
+        on = x.get("device", d.get("device", "")) if x.get("file") else ""
+        if on and on not in DEVICES:
+            raise Wrong('device "%s": it is one of %s' % (on, ", ".join(DEVICES)))
+        inside = '<button class="shot%s" title="%s"><span><img src="%s" alt="%s">%s</span></button>' % (" on " + on if on else "", UI["larger"], e(src(r.dir / x["file"])), e(words), marks) if x.get("file") else '<div class="shot none">%s</div>' % e(words)
         return '<figure class="%s">%s%s</figure>' % (cls, inside, w)
 
     def data_table(head, rows, w, cls=""):
@@ -519,7 +536,8 @@ def page(r, src):
         if k == "picture":
             return '<div class="one">%s<div>%s%s</div></div>' % (shot(b, ""), t(b.get("caption", ""), "p", "cap", w), points()) if b.get("points") else shot(b, t(b.get("caption", ""), "figcaption", where=w), "full")
         if k == "compare":
-            return '<div class="two">%s</div>%s' % ("".join(shot(b[x], '<figcaption>%s %s</figcaption>' % (u(x, "b", x), t(b[x].get("caption", ""), where=w)), x) for x in ("before", "after")), points())
+            half = lambda x: '<div class="half %s"><p class="flag"><i></i>%s</p>%s%s</div>' % (x, u(x), t(b[x].get("caption", ""), "p", "cap", w), shot(b[x], ""))
+            return '<div class="versus">%s<span class="turn" aria-hidden="true"></span>%s</div>%s' % (half("before"), half("after"), points())
         if k == "flow":
             return '<ol class="flow">%s</ol>' % "".join("<li>%s</li>" % shot(x, "<figcaption>%s %s</figcaption>" % (t(x.get("title", ""), "b", where=w), t(x.get("text", ""), where=w))) for x in many(b["items"]))
         if k == "cards":
@@ -559,9 +577,9 @@ def page(r, src):
     data = json.dumps({"langs": r.langs, "words": r.words, "title": r.text(d["title"])}, ensure_ascii=False).replace("<", "\\u003c")
     # the list of words is complete only now: nothing that calls t() may stand below
     return ('<!doctype html><html lang="%s" dir="%s"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>%s</title><style>%s\n%s</style></head><body>'
-            '<header id="bar"><a class="home" href="#%s">%s</a>%s<button id="menu" aria-expanded="false">%s</button>%s%s</header><nav id="side" aria-label="%s">%s</nav><main>%s%s</main>'
+            '<header id="bar"><button id="menu" aria-expanded="false" aria-controls="side">%s</button><a class="home" href="#%s">%s</a>%s%s%s</header><nav id="side" aria-label="%s">%s</nav><main>%s%s</main>'
             '<footer id="foot">%s<span class="last">%s</span></footer><dialog id="big"><button>%s</button><div></div></dialog><div id="tip" hidden></div><script type="application/json" id="data">%s</script><script>%s</script></body></html>') % (
-        r.langs[0], "rtl" if re.match(r"(ar|he|fa|ur|yi|ps|ckb|dv)(-|$)", r.langs[0], re.I) else "ltr", e(r.text(d["title"])[0]), look + night, CSS, r.parts[0]["id"], logo, name, more, langs, pair, UI["menu"], "".join(menu), "".join(body), near, facts, notice, close, data, JS)
+        r.langs[0], "rtl" if re.match(r"(ar|he|fa|ur|yi|ps|ckb|dv)(-|$)", r.langs[0], re.I) else "ltr", e(r.text(d["title"])[0]), look + night, CSS, more, r.parts[0]["id"], logo, name, langs, pair, UI["menu"], "".join(menu), "".join(body), near, facts, notice, close, data, JS)
 
 
 def content(f):
@@ -699,7 +717,7 @@ section>*+*{margin-top:32px}.text p+p{margin-top:12px}.text,.note{max-width:44em
 .near{display:flex;justify-content:space-between;gap:12px;padding:8px 56px 48px;max-width:1240px}.near button{min-height:44px;padding:0 20px;border-radius:4px;border:1px solid var(--line);background:none;font-size:14px}.near button:last-child{background:var(--fill);border-color:var(--fill);color:#fff;font-weight:600;margin-inline-start:auto}.near button[hidden]{display:none}
 #foot{grid-column:1/-1;display:flex;align-items:center;gap:28px;padding:0 28px;border-top:1px solid var(--edge-line);background:var(--edge);font-size:13px;color:var(--soft);white-space:nowrap;overflow-x:auto;scrollbar-width:none}#foot span{flex:none}#foot b{font-weight:500;color:var(--ink)}.last{margin-inline-start:auto}
 #big{border:0;padding:0;width:100vw;height:100vh;max-width:none;max-height:none;background:rgba(12,16,22,.92)}#big>div{width:100%;height:100%;display:grid;place-items:center;padding:56px 24px 24px}#big img{max-width:100%;max-height:calc(100vh - 80px);display:block}#big button{position:absolute;right:20px;top:12px;min-height:40px;padding:0 16px;border-radius:4px;border:1px solid #fff;background:none;color:#fff;z-index:1}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:24px 0;border:1px solid var(--line);border-radius:8px;padding:22px 0}.stats>div{padding:0 24px;border-inline-start:1px solid var(--line)}.stats>div:first-child{border-inline-start:0}.stats b{display:block;font-family:var(--head);font-size:30px;line-height:1.1;font-weight:700;}.stats .label{margin-top:6px;font-size:14px;line-height:1.4}.sub{font-size:14px;line-height:1.5;color:var(--soft)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(126px,1fr));gap:24px 0;border:1px solid var(--line);border-radius:8px;padding:22px 0}.stats>div{padding:0 24px;border-inline-start:1px solid var(--line)}.stats>div:first-child{border-inline-start:0}.stats b{display:block;font-family:var(--head);font-size:30px;line-height:1.1;font-weight:700;}.stats .label{margin-top:6px;font-size:14px;line-height:1.4}.sub{font-size:14px;line-height:1.5;color:var(--soft)}
 .dot,.legend i,.tag i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-inline-end:8px;flex:none}.critical.dot,.critical>i{background:var(--critical)}.major.dot,.major>i{background:var(--major)}.minor.dot,.minor>i{background:var(--minor)}.best.dot,.best>i{background:var(--best)}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.chart{border:1px solid var(--line);border-radius:8px;padding:22px 24px 18px}.chart.full{grid-column:1/-1}.chart>.sub{margin-top:4px}.chart>h3+*,.chart>.sub+*{margin-top:18px}.chart>h3+.sub{margin-top:4px}
 .legend{list-style:none;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--soft)}.legend li{display:flex;align-items:center}.legend+*{margin-top:16px}.legend.wide{margin-top:16px;display:grid;gap:8px;font-size:14px}.legend.wide b{margin-inline-start:auto;color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
@@ -725,13 +743,28 @@ input[type=search]{font:inherit;color:var(--ink);min-height:36px;border:1px soli
 [dir=rtl] .track{direction:ltr;transform:scaleX(-1)}[dir=rtl] .line{direction:ltr}
 #bar,#foot,#foot b,.tongue,.theme button,#menu{color:var(--on)}#foot b{font-weight:600}#menu{border-color:var(--edge-line)}
 .home{gap:10px}.firm{font-size:16px;font-weight:700;color:var(--on);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#foot svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2;vertical-align:-2px;margin-inline-end:6px}
+.tongue,.theme button{border-radius:6px}.tongue select{border-radius:6px;outline-offset:-2px}.tongue:has(:focus-visible){background:var(--paper)}
+.stats{border:0;padding:0;gap:12px;grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}.stats>div,.stats>div:first-child{border:0;border-radius:10px;padding:18px 20px 16px;--c:var(--accent);background:color-mix(in srgb,var(--c) 13%,var(--paper))}.stats b{font-size:38px;line-height:1;color:color-mix(in srgb,var(--c) 72%,var(--ink))}.stats .label{margin-top:10px;font-weight:600}.stats .dot{border-radius:50%}
+.stats .critical{--c:var(--critical)}.stats .major{--c:var(--major)}.stats .minor{--c:var(--minor)}.stats .best{--c:var(--best)}.stats>div.sum.sum{background:var(--fill);color:#fff}.stats>.sum b{color:#fff}.stats>.sum .sub{color:#fff}.stats>div.none.none{background:var(--wash)}.stats>.none b{color:var(--soft)}
+.read{font-size:13px;line-height:1.55;color:var(--soft);max-width:60em;margin-top:6px!important}.read b{color:var(--ink);font-weight:600;margin-inline-end:4px}.chart>.read+*{margin-top:18px}
+.cell{--k:6%;background:color-mix(in srgb,var(--accent) var(--k),var(--paper));min-height:92px;border-radius:8px}.z0{--k:5%}.z1{--k:10%}.z2{--k:18%}.z3{--k:32%}.cell.best{background:var(--fill);box-shadow:none}.hint{color:var(--soft)}.best .hint{color:#fff}.z3 .hint,.z2 .hint{color:var(--ink)}.chip{border-color:transparent;font-weight:500;box-shadow:0 1px 3px rgba(12,22,40,.16)}.up,.right{font-weight:600;color:var(--ink)}
+.shot{width:fit-content;max-width:100%;margin-inline:auto;background:var(--paper)}.shot.none{width:100%}.shot>span{margin:0}.one{grid-template-columns:auto minmax(0,1fr)}.one>figure{max-width:min(560px,58vw)}
+.versus{display:grid;grid-template-columns:minmax(0,1fr) 44px minmax(0,1fr);align-items:stretch}.half{--c:var(--critical);border-radius:12px;padding:20px 24px 28px;background:color-mix(in srgb,var(--c) 7%,var(--paper));display:flex;flex-direction:column}.half.after{--c:var(--done)}.half figure{margin-top:20px}.half .shot{border:0;box-shadow:0 0 0 1px color-mix(in srgb,var(--c) 30%,var(--paper)),0 14px 34px -16px rgba(12,22,40,.38)}.half .shot i{border-color:var(--c);box-shadow:0 0 0 4px color-mix(in srgb,var(--c) 22%,transparent)}
+.flag{display:flex;align-items:center;gap:10px;font:700 18px/1.3 var(--head);color:color-mix(in srgb,var(--c) 82%,var(--ink))}.flag i{width:26px;height:26px;border-radius:50%;background:var(--c);position:relative;flex:none}.flag i::before,.flag i::after{content:"";position:absolute;left:12px;top:7px;width:2px;height:12px;background:#fff;transform:rotate(45deg)}.flag i::after{transform:rotate(-45deg)}.after .flag i::before{left:10px;top:6px;width:5px;height:10px;background:none;border:solid #fff;border-width:0 2px 2px 0}.after .flag i::after{display:none}.half .cap{margin-top:8px;font-size:15px}
+.turn{align-self:center;justify-self:center;z-index:1;width:44px;height:44px;margin-inline:-2px;border-radius:50%;background:var(--paper);box-shadow:0 0 0 1px var(--line),0 6px 18px -8px rgba(12,22,40,.4);position:relative}.turn::before{content:"";position:absolute;left:14px;top:16px;width:10px;height:10px;border:solid var(--ink);border-width:2px 2px 0 0;transform:rotate(45deg)}[dir=rtl] .turn{transform:scaleX(-1)}
+.shot.on,.half .shot.on{border:0;overflow:visible;padding:10px;background:#141a24;border-radius:16px;box-shadow:0 0 0 1px #2c3543,0 18px 40px -20px rgba(12,22,40,.55)}.shot.on>span{border-radius:8px;overflow:hidden;background:#fff}.shot.on::before{content:"";position:absolute;left:50%;transform:translateX(-50%)}
+.shot.phone,.half .shot.phone{padding:20px 9px 14px;border-radius:30px}.shot.phone>span{border-radius:20px}.shot.phone::before{top:8px;width:46px;height:5px;border-radius:3px;background:#39434f}.shot.tablet,.half .shot.tablet{padding:18px 16px;border-radius:24px}.shot.tablet::before{top:7px;width:6px;height:6px;border-radius:50%;background:#465160}
+.shot.laptop,.half .shot.laptop{padding:14px 10px 12px;border-radius:14px 14px 4px 4px;margin-bottom:14px}.shot.laptop::before{top:5px;width:5px;height:5px;border-radius:50%;background:#465160}.shot.laptop::after{content:"";position:absolute;left:-5%;right:-5%;bottom:-12px;height:12px;border-radius:2px 2px 10px 10px;background:linear-gradient(#c5ccd5,#9aa4b0)}.shot.laptop>span{border-radius:4px}
+.shot.browser,.half .shot.browser{padding:30px 0 0;background:#e6eaf0;border-radius:10px;overflow:hidden}.shot.browser>span{border-radius:0}.shot.browser::before{left:16px;top:11px;transform:none;width:8px;height:8px;border-radius:50%;background:#aab4c0;box-shadow:14px 0 0 #aab4c0,28px 0 0 #aab4c0}
+@media(min-width:1001px){.near{display:none}section.now{padding-bottom:64px}}
+@media(max-width:760px){.stats{gap:10px}.stats>div,.stats>div:first-child,.stats>div:nth-child(odd){padding:16px 18px 14px}.stats b{font-size:32px}.stats>.sum{grid-column:1/-1}.versus{grid-template-columns:minmax(0,1fr)}.turn{margin-block:-8px;transform:rotate(90deg)!important}.one{grid-template-columns:minmax(0,1fr)}.one>figure{max-width:none}.half{padding:16px 14px 20px}}
 @media(max-width:1180px){.grid{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:640px){.line text{font-size:17px}.line .end{font-size:18px}#bar .logo{max-width:112px}.issues li,.finding summary{grid-template-columns:minmax(0,1fr) auto}.issues li>div,.issues .meta,.finding .what,.finding .at{grid-column:1/-1}.finding summary::after{grid-row:1;grid-column:2}.finding .body{padding-inline-start:0}.finding dl div{grid-template-columns:minmax(0,1fr);gap:0}.chart{padding:18px 16px 14px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats>div{padding:0 16px}.stats>div:nth-child(odd){border-inline-start:0}.outcomes li{grid-template-columns:minmax(0,1fr) auto}.outcomes .marks{grid-column:1/-1;grid-row:2}.outcomes .sub{grid-column:1/-1}.axis{font-size:12px;padding-inline-end:2px}.cell{padding:6px}.chip{font-size:12px;padding:3px 6px}#bar{padding:0 14px;gap:10px}.name{display:none}#menu{margin-inline-start:auto}section{padding:28px 18px 24px}.open{margin:0 -18px 28px!important;padding:32px 18px}.two,.one,.decide>div{grid-template-columns:minmax(0,1fr)}.near{padding:8px 18px 32px}#foot{padding:0 14px;gap:18px}h2{font-size:21px}}
+@media(max-width:640px){.line text{font-size:17px}.line .end{font-size:18px}#bar .logo{max-width:112px}.issues li,.finding summary{grid-template-columns:minmax(0,1fr) auto}.issues li>div,.issues .meta,.finding .what,.finding .at{grid-column:1/-1}.finding summary::after{grid-row:1;grid-column:2}.finding .body{padding-inline-start:0}.finding dl div{grid-template-columns:minmax(0,1fr);gap:0}.chart{padding:18px 16px 14px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.outcomes li{grid-template-columns:minmax(0,1fr) auto}.outcomes .marks{grid-column:1/-1;grid-row:2}.outcomes .sub{grid-column:1/-1}.axis{font-size:12px;padding-inline-end:2px}.cell{padding:6px}.chip{font-size:12px;padding:3px 6px}#bar{padding:0 14px;gap:10px}.name{visibility:hidden;width:0;flex:1}section{padding:28px 18px 24px}.open{margin:0 -18px 28px!important;padding:32px 18px}.two,.one,.decide>div{grid-template-columns:minmax(0,1fr)}.near{padding:8px 18px 32px}#foot{padding:0 14px;gap:18px}h2{font-size:21px}}
 [data-csv],[data-open],[data-near],#menu{display:inline-flex;align-items:center;justify-content:center;gap:8px}#menu{display:none}[data-csv]::before,[data-open]::before,[data-near="-1"]::before,[data-near="1"]::after,#menu::before{content:"";flex:none;width:16px;height:16px;background:currentColor;-webkit-mask:var(--i) center/contain no-repeat;mask:var(--i) center/contain no-repeat}:root{--i-csv:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%221.8%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M12 3v12M7 10l5 5 5-5M4 20h16%22/%3E%3C/svg%3E")}[data-csv]{--i:var(--i-csv)}[data-open]{--i:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%221.8%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M7 10l5 5 5-5%22/%3E%3C/svg%3E")}[data-near="-1"]{--i:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%221.8%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M19 12H5M11 6l-6 6 6 6%22/%3E%3C/svg%3E")}[data-near="1"]{--i:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%221.8%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M5 12h14M13 6l6 6-6 6%22/%3E%3C/svg%3E")}#menu{--i:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%221.8%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M4 7h16M4 12h16M4 17h16%22/%3E%3C/svg%3E")}[dir=rtl] [data-near]::before,[dir=rtl] [data-near]::after{transform:scaleX(-1)}th,td{overflow-wrap:break-word;hyphens:auto}@media(max-width:760px){table.many,table.many tbody,table.many tr{display:block;border:0;min-width:0}table.many thead{display:none}table.many tr{border:1px solid var(--line);border-radius:8px;padding:8px 14px;margin-bottom:10px}table.many td{display:grid;grid-template-columns:minmax(90px,34%) minmax(0,1fr);gap:12px;padding:6px 0;border:0;white-space:normal;min-width:0;background:none}table.many td::before{content:attr(data-h);color:var(--soft);font-size:13px}table.many td:empty{display:none}}
-@media(max-width:1000px){#menu{display:inline-flex}}
+@media(max-width:1000px){#menu{display:inline-flex;width:44px;height:44px;min-height:0;padding:0;margin-inline:-10px 0;border:0}#menu::before{width:20px;height:20px}#menu span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}#bar{gap:8px;padding-inline:16px}}
 @media(max-width:1000px){.home{width:auto;margin-inline-end:0}.tongue{width:44px;height:44px}.tongue select{position:absolute;inset:0;width:100%;height:100%;padding:0;color:transparent}.tongue svg{position:static;margin:auto}.tongue::after{display:none}.theme button{width:44px;height:44px}.name{font-size:16px}#bar{gap:14px}#side a{padding-block:12px}.issues a{display:inline-block;padding:8px 0}.chips button,.plain,.filter select,.filter input{min-height:44px}}
-@media(max-width:350px){.firm{display:none}#bar .logo{max-width:84px}#bar #menu{padding:0 8px}}
-@media(max-width:640px){#bar{gap:4px}#bar #menu{margin-inline-end:4px}.stats b{font-size:26px}}
+@media(max-width:350px){.firm{display:none}#bar .logo{max-width:84px}}
+@media(max-width:640px){#bar{gap:4px}.stats b{font-size:26px}}
 @media(max-height:500px){body{grid-template-rows:46px minmax(0,1fr) 26px}#side{top:46px!important;bottom:26px!important}.logo{height:24px}section{padding-top:24px}.open{padding-top:24px!important}}
 @media(min-width:1800px){main{padding-inline:max(0px,calc((100% - 1500px)/2))}section,.near{max-width:1500px}.open{border-bottom-color:var(--line)}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}@media print{.filter,.astable{display:none!important}.chart,.issues li,.finding{break-inside:avoid}@page{size:A4 landscape;margin:12mm}body{display:block;height:auto;overflow:visible}#side,.near,#menu,.tongue,.theme,#big{display:none!important}main{overflow:visible}section{display:block;break-before:page;padding:0}section.first{break-before:auto}.open{margin:0!important}figure,.decide>div,tr{break-inside:avoid}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}

@@ -39,6 +39,7 @@ A reader who stops after any section has understood as much as the time allowed.
 | Effect against effort | `priority` |
 
 - Figures about findings are **counted by the script** (`"from": "findings"`, `by` = `area`, `theme` or `level`); type none of them, also not in a sentence before you have looked at the built page.
+- **Every chart explains itself.** Under its title stands how to read it (the script writes this) and, in `read`, what is counted here and what the groups or cards mean, in one or two sentences for somebody who has never seen the study. An estimate is called one.
 - One axis from zero. No second axis, no pie with many slices, no three dimensions. A colour keeps its meaning through the report. Every chart has a source, and a table behind it.
 - Nothing to count (four talks, one idea): no invented figures; `"no_figures": "why"`, and the problems follow the overview.
 
@@ -49,6 +50,7 @@ A reader who stops after any section has understood as much as the time allowed.
 | `title`, `purpose`, `status` | Name of the paper; who reads it and what they decide afterwards; draft, invented, confidential |
 | `languages`, `labels` | Codes, the reader's language first: `["vi", "en"]`; words of the frame for each: `{"vi": {"author": "..."}}`. `check` lists what is missing |
 | `company`, `department`, `author`, `version`, `released`, `classification` | Stand in the footer, in one short line: company and department, author, version with the day it was released, and how it may be passed on (`Confidential` unless said otherwise). Ask once for what is missing; never invent a name |
+| `device` | What the screens run on: `phone`, `tablet`, `laptop`, `browser`, `display` (built in, a vehicle or a kiosk). Draws the device around every picture; a single picture can say another one, or `""`. Leave it out when the picture already shows a device or is no screen |
 | `findings` | The one list of everything found: `id`, `level` (`critical`, `major`, `minor`, `best`), `title`, `area`, `theme`, `where`, `problem`, `evidence`, `effect`, `fix`, `confidence`, `code`, and `file` with `marks` |
 | `sections` | `id` (address), `title` (a sentence that says the point), `menu` (short), `lead`, `group` (heading in the menu), `appendix`, `blocks` |
 

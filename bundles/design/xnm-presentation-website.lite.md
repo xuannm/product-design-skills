@@ -208,7 +208,7 @@ Write one sentence before building: **who opens this, to do what, and what do th
 | HTM-01 | The first screen says what the page is for, and shows its main thing or its one main action |
 | HTM-02 | **Type in clear steps,** told apart by size, weight and tone together, not by one of them: title of the page 24 to 32 bold, title of a part 22 bold, small title 16 semibold, text 15, tables and controls 14, notes 13. Quieter text is still easy to read: at least 78 % of the ink, a menu 90 %, 7 to 1 on the ground; the first number 28 to 30. No size between these. A second typeface may carry the titles (`font_head` in the brand file) if it goes with the first; two are the most |
 | HTM-03 | The room is used. In a wide window what belongs together stands side by side and stays open. Something is hidden behind a button only when there is no room; no panel covers what one is working on |
-| HTM-04 | **Works on every device.** Looked at from 320 to 2560 wide, touch and pointer, and with a phone on its side (844 by 390): 320, 390, 768, 1024, 1440, 1920, 2560. Nothing runs out sideways, nothing lies on something else, no title is cut; targets for a finger are 44 high; bars get lower when the window is low; on very wide windows the content stays in the middle and lines stay short |
+| HTM-04 | **Works on every device.** Looked at from 320 to 2560 wide, touch and pointer, and with a phone on its side (844 by 390): 320, 390, 768, 1024, 1440, 1920, 2560. Nothing runs out sideways, nothing lies on something else, no title is cut; targets for a finger are 44 high; when the menu at the left folds away, its button stands at the top left before the logo, on the side from which the menu comes; bars get lower when the window is low; on very wide windows the content stays in the middle and lines stay short |
 | HTM-05 | Every control says what it does and shows its present state. A switch shows all its values. Something with an effect elsewhere says what will be seen there |
 | HTM-06 | One main action in a view, the rest quieter. Order comes from space and alignment, then from lines, last from boxes |
 | HTM-07 | Quiet ground, one accent, thin lines. No emoji as icons, no gradients or shadows without a job, no card around everything. No large areas of a strong brand colour: bars, menu and opening stay light, the accent stands in buttons, the chosen item and charts |
@@ -218,6 +218,10 @@ Write one sentence before building: **who opens this, to do what, and what do th
 | HTM-15 | **Tables can be read and used:** the head stays, every second row has a light tone, thin lines between the columns, a press on the head sorts, from nine rows on there is a search. **No scrolling sideways:** text wraps, columns without any value are left out on the page, and on a phone each row becomes a card with the names of its columns. A row changes its colour under the pointer only if it can be pressed |
 | HTM-10 | Several languages: the language of the reader first, then English, and every text in both. **The typeface has the letters of every language used:** the typeface of the device by default, with one named for Japanese, Korean, Chinese, Thai, Arabic, Hebrew and Hindi; an own typeface only after its letters were checked. More line height for scripts with marks above and below, no letter spacing, and right-to-left languages turn the whole page |
 | HTM-16 | A button that does something with data or leads on has an icon before its words: download, copy, delete, start, again, next. The icon never stands alone unless everybody knows it, and then it has a name for screen readers |
+| HTM-17 | **Key figures catch the eye:** the main number stands on a solid ground, the others each on a light tone of their own meaning, number 32 to 38; a zero is quiet. Not a row of small grey numbers in a thin box |
+| HTM-18 | **Every chart explains itself:** what it shows (title as a sentence), how to read it, what the groups or cards mean. Colour carries the order: what matters most is the strongest |
+| HTM-19 | **A screen stands in its device** (phone, tablet, laptop, browser, built-in display), so that people see at once what it is for; the frame fits the picture with no empty box around it. Before and after stand as a pair: two grounds, sign and word, what changed marked, an arrow between |
+| HTM-20 | One way through the page. Where the menu is always seen there is no "Back" and "Next"; they appear where the menu is folded away. Corners of controls are 6 to 8, no pills around a list to choose from |
 | HTM-11 | Pointer, touch and keyboard work; focus can be seen; text has a contrast of 4.5 to 1 |
 | HTM-12 | One theme through a flow, chosen from the scene it tells. The other theme is shown as pairs in a part of its own |
 | HTM-13 | It looks like the website of a careful company: white ground, a wide first picture, one solid button, corners of 4 to 6, much room around few things. The manner may be learned from good sites; no name, logo, colour code, text or picture of another company goes in |
@@ -279,6 +283,7 @@ A reader who stops after any section has understood as much as the time allowed.
 | Effect against effort | `priority` |
 
 - Figures about findings are **counted by the script** (`"from": "findings"`, `by` = `area`, `theme` or `level`); type none of them, also not in a sentence before you have looked at the built page.
+- **Every chart explains itself.** Under its title stands how to read it (the script writes this) and, in `read`, what is counted here and what the groups or cards mean, in one or two sentences for somebody who has never seen the study. An estimate is called one.
 - One axis from zero. No second axis, no pie with many slices, no three dimensions. A colour keeps its meaning through the report. Every chart has a source, and a table behind it.
 - Nothing to count (four talks, one idea): no invented figures; `"no_figures": "why"`, and the problems follow the overview.
 
@@ -289,6 +294,7 @@ A reader who stops after any section has understood as much as the time allowed.
 | `title`, `purpose`, `status` | Name of the paper; who reads it and what they decide afterwards; draft, invented, confidential |
 | `languages`, `labels` | Codes, the reader's language first: `["vi", "en"]`; words of the frame for each: `{"vi": {"author": "..."}}`. `check` lists what is missing |
 | `company`, `department`, `author`, `version`, `released`, `classification` | Stand in the footer, in one short line: company and department, author, version with the day it was released, and how it may be passed on (`Confidential` unless said otherwise). Ask once for what is missing; never invent a name |
+| `device` | What the screens run on: `phone`, `tablet`, `laptop`, `browser`, `display` (built in, a vehicle or a kiosk). Draws the device around every picture; a single picture can say another one, or `""`. Leave it out when the picture already shows a device or is no screen |
 | `findings` | The one list of everything found: `id`, `level` (`critical`, `major`, `minor`, `best`), `title`, `area`, `theme`, `where`, `problem`, `evidence`, `effect`, `fix`, `confidence`, `code`, and `file` with `marks` |
 | `sections` | `id` (address), `title` (a sentence that says the point), `menu` (short), `lead`, `group` (heading in the menu), `appendix`, `blocks` |
 
@@ -1027,6 +1033,7 @@ go('box');
   "en": "For the product team: what keeps people from skipping a week, and the change to agree on.",
   "fr": "Pour l’équipe produit : ce qui empêche de sauter une semaine, et le changement à décider."
  },
+ "device": "phone",
  "author": "Mai Keller",
  "version": "1.0",
  "released": "2026-03-04",
@@ -1088,7 +1095,17 @@ go('box');
    "dark": "Sombre",
    "theme": "Apparence",
    "rows": "lignes",
-   "confidential": "Confidentiel"
+   "confidential": "Confidentiel",
+   "reading": "Comment lire",
+   "later": "Plus tard",
+   "plan": "À planifier",
+   "read_bars": "Chaque barre est un groupe. Plus la barre est longue, plus le nombre à côté est grand.",
+   "read_stack": "Chaque barre est un groupe ; sa longueur est le total. Les couleurs divisent ce total ; leur sens est à côté des points.",
+   "read_share": "La barre entière est tout ce qui a été compté. Chaque partie montre ce qui revient à un groupe.",
+   "read_line": "De gauche à droite : le temps. Plus la ligne est haute, plus la valeur est grande.",
+   "read_heat": "Une case pour chaque couple ligne et colonne. Plus la case est foncée, plus le nombre est grand.",
+   "read_change": "Point gris : avant. Point coloré : maintenant. La ligne entre eux est le changement.",
+   "read_priority": "Chaque carte est un changement. Plus elle est haute, plus elle aide ; plus elle est à droite, plus il y a de travail. En haut à gauche d’abord."
   }
  },
  "sections": [
@@ -1161,6 +1178,10 @@ go('box');
        "name": {
         "en": "Place",
         "fr": "Lieu"
+       },
+       "read": {
+        "en": "A group is a page of the product; one finding is counted at the page where people met it.",
+        "fr": "Un groupe est une page du produit ; un constat est compté à la page où on l’a rencontré."
        }
       },
       {
@@ -1169,7 +1190,11 @@ go('box');
         "en": "Four of eight are major",
         "fr": "Quatre sur huit sont majeurs"
        },
-       "from": "findings"
+       "from": "findings",
+       "read": {
+        "en": "Counted are all eight findings. Major: the text or the way misleads people.",
+        "fr": "Les huit constats sont comptés. Majeur : le texte ou le chemin induit en erreur."
+       }
       },
       {
        "kind": "bars",
@@ -1186,6 +1211,10 @@ go('box');
        "measure": {
         "en": "Findings",
         "fr": "Constats"
+       },
+       "read": {
+        "en": "Being sure: people do not know whether it worked. Finding the way: they look in the wrong place. Wording: a word is taken for something else.",
+        "fr": "Être sûr : on ne sait pas si cela a marché. Trouver : on cherche au mauvais endroit. Mots : un mot est compris autrement."
        }
       }
      ]
@@ -1294,7 +1323,11 @@ go('box');
        "effect": "low",
        "effort": "low"
       }
-     ]
+     ],
+     "read": {
+      "en": "The four cards are the changes proposed in this report; effort is our estimate and not yet confirmed by the developers.",
+      "fr": "Les quatre cartes sont les changements proposés ici ; l’effort est notre estimation, pas encore confirmée par les développeurs."
+     }
     }
    ]
   },
