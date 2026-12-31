@@ -24,7 +24,7 @@ Symmetry is for one calm statement. Otherwise a heavy side needs a counterweight
 | Seen | Mostly because | Do first |
 |---|---|---|
 | Flat, nothing leads | three or more things share the largest size | lower all but one; do not raise the one |
-| Restless | many edges; grounds or colours without a job | bring blocks to two or three edges, take grounds away |
+| Restless | many edges; grounds or colours without a job | bring blocks to two or three edges, take grounds away; what to take first and where to stop: part 5 of `surfaces.md` |
 | Scattered | distances inside groups like those between | halve inside, or double between |
 | Empty half | the weight lies on one side, or a picture box holds nothing | give the main thing that room, or make the window narrower; no filler |
 | Long and grey | every section has the same head, size and rhythm | "Rhythm" below: join what does one job, drop one, let the one that matters change scale or ground |

@@ -37,11 +37,11 @@ Written for any industry. One is named or shown (`--fintech`, `Industry: health`
    | Decoration | Avoid in task areas |
    An icon without a visible label is acceptable only for universal icons, or in toolbars of expert tools with tooltips.
 2. **Audit the existing set:** duplicates for one meaning, one icon used for two meanings, mixed styles.
-3. **Set the drawing rules:**
+3. **Set the drawing rules.** Uneven although all follow the rules, one missing in a set, a set to choose, a voice of its own: `references/drawing-and-balance.md`.
    | Rule | Typical value |
    |---|---|
    | Grid | 24 × 24 with 2 px padding; key shapes (square, circle, wide, tall) of equal visual weight |
-   | Stroke | One width, 1.5 or 2 px at 24; round or square ends, one choice |
+   | Stroke | One width for each size, 1.5 or 2 px at 24, near the thickness of the text beside it; round or square ends, one choice |
    | Corners | One radius for outer corners |
    | Style | Outline or filled: one as the default; the other only as the selected state |
    | Detail | Nothing thinner than the stroke; gaps of at least 2 px |
@@ -60,7 +60,7 @@ Written for any industry. One is named or shown (`--fintech`, `Industry: health`
 |---|---|
 | ICO-01 | One icon has one meaning in the product, and one meaning has one icon |
 | ICO-02 | Icons without a visible label are limited to universally known ones, and still have an accessible name |
-| ICO-03 | All icons follow one grid, stroke width, corner radius and style |
+| ICO-03 | All icons follow one grid, stroke width per size, corner radius and style, and look equally heavy in a row at real size |
 | ICO-04 | Filled and outline versions of an icon mean selected and unselected, never two different things |
 | ICO-05 | Icons carrying meaning have at least 3:1 contrast and are not the only signal of a status |
 | ICO-06 | Small sizes are redrawn, not scaled down with lost detail |

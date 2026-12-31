@@ -10,7 +10,7 @@ Each line of the result: decision · value · reason from the concept · rules o
 | Type | Families with all needed letters, 5 to 7 roles, line heights, how numbers are set | The longest text and the largest number |
 | Space and grid | One base step, inside a part less than between parts, width of reading, columns for the window classes | Squint: groups are seen without lines |
 | Shape | One rule for corners and lines, and where it is broken on purpose | Two parts side by side look like relatives |
-| Depth | What may lie above what, and how it is shown: ground, line or shadow, not all three | Dark theme: still seen |
+| Depth | What may lie above what, and how it is shown: ground, line or shadow, not all three; `surfaces.md` in the references of `xnm-visual-hierarchy-design` | Dark theme: still seen |
 | Material and texture | Only when the idea needs one, and where | Text on it stays readable |
 | Icons and pictures | Weight, corners, size; what a picture may show; what stands there when there is none. How they and motion are chosen: `imagery-and-motion.md` in the references of `xnm-art-direction` | Next to the text: same weight |
 | Motion | What moves and what it explains; durations; what happens with reduced motion | Without it nothing is lost |

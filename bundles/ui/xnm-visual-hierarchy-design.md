@@ -32,7 +32,7 @@ Use without asking what the project has said about its technology and design sys
 - The layout, type and colour systems in force, if they exist.
 
 ## Process
-One element or one complaint: name the cause, change that, say what stays; `references/composition.md` has the table "It feels wrong". For a whole screen or page, or one that looks like every other, read all of it first: what comes first, arrangement by task, rhythm through the page or a run of screens, the one accent, the small window. An agreed art direction is kept; without one and with a new product, `xnm-art-direction` comes before.
+One element or one complaint: name the cause, change that, say what stays; `references/composition.md` has the table "It feels wrong". For a whole screen or page, or one that looks like every other, read all of it first: what comes first, arrangement by task, rhythm through the page or a run of screens, the one accent, the small window. Heavy, dirty or noisy, cards and shadows everywhere, or the material still open: `references/surfaces.md`. An agreed art direction is kept; without one and with a new product, `xnm-art-direction` comes before.
 
 1. **Write the screen's job** in one sentence, and the one thing a user should see first.
 2. **Rank the content** in three levels, no more: primary (one thing, or one group), secondary (what supports it), tertiary (everything that must be present but need not be noticed). Rank the actions too: one primary action, a few secondary, the rest in menus.
@@ -129,7 +129,7 @@ Symmetry is for one calm statement. Otherwise a heavy side needs a counterweight
 | Seen | Mostly because | Do first |
 |---|---|---|
 | Flat, nothing leads | three or more things share the largest size | lower all but one; do not raise the one |
-| Restless | many edges; grounds or colours without a job | bring blocks to two or three edges, take grounds away |
+| Restless | many edges; grounds or colours without a job | bring blocks to two or three edges, take grounds away; what to take first and where to stop: part 5 of `surfaces.md` |
 | Scattered | distances inside groups like those between | halve inside, or double between |
 | Empty half | the weight lies on one side, or a picture box holds nothing | give the main thing that room, or make the window narrower; no filler |
 | Long and grey | every section has the same head, size and rhythm | "Rhythm" below: join what does one job, drop one, let the one that matters change scale or ground |
@@ -179,7 +179,7 @@ The last look, enlarged, after the arrangement is right. Take the three places t
 
 | Place | Right when |
 |---|---|
-| Small picture and label | one middle for the eye: a triangle or tail may sit half a pixel off; the stroke is as heavy as the letters beside it |
+| Small picture and label | one middle for the eye: an uneven shape sits off the middle of its box; more than one icon uneven: `drawing-and-balance.md` in the references of `xnm-iconography-design`; the stroke is as heavy as the letters beside it |
 | Padding of a button | sides about twice the height above and below; with a picture on one side a little less there |
 | Corner inside a corner | inner = outer less the distance; from about 16 pixels apart they are free |
 | Mixed line | text of different size stands on one baseline, not on one middle; units smaller, with a fixed space |
@@ -188,14 +188,14 @@ The last look, enlarged, after the arrangement is right. Take the three places t
 | Fields in a row | same height, labels on one line, buttons end with the fields |
 | Picture | the thing itself is not cut; faces and horizons at like height in a row; one treatment for all. Which picture, and what moves: `imagery-and-motion.md` in the references of `xnm-art-direction` |
 | No picture | a drawn stand-in or nothing. An empty box is unfinished |
-| Line, ground, shadow | one of them parts two things, not two. Shadow only for what lies above |
+| Line, ground, shadow | one of them parts two things, not two. Shadow only for what lies above. Choosing and drawing them: `surfaces.md` |
 | Shades of one ground | told apart from far away, or the same |
 | Seams between parts | a line, colour or shape that crosses goes through or ends on purpose |
 | Pictures of one family | one stroke, one corner, one fill, one angle |
 
 **Meant or by accident?** Three like cases make a rule, one is a slip. Something odd that carries the idea stays.
 
-**Effects** (see-through grounds, gradients, texture, glow) stay when they show depth, state or material that belongs to the subject. Take one away and look: if nothing is missed, it goes.
+**Effects** (see-through grounds, gradients, texture, glow): take one away and look. Nothing missed: it goes. When they are right: part 4 of `surfaces.md`.
 
 ## What the browser draws
 Only for something that runs in a browser. The aim is that these parts belong to the page, not that each is restyled: the system's own look is right until it clashes with the ground or the brand. A colour comes from the roles the project has. What is changed is ours to check, in light and in dark.
@@ -217,6 +217,83 @@ Sources: MDN on `color-scheme`, `scrollbar-color`, `::selection`; WCAG 2.2, 1.4.
 
 ## What can be measured
 `xnm-browser-check` measures a part of the first table on a running page: near edges, breaking labels, headings adrift, middles, corners, single words, columns of numbers, a first view where nothing leads. These are places to look at. A page without any can still be dull.
+
+---
+
+## File: `references/surfaces.md`
+
+# Surfaces: ground, line, shadow, texture, and what to take away
+
+For a product whose material is still open, or a screen that looks flat, dirty, heavy or noisy although its order is right. A system that has levels: use them, read parts 3 and 5 only.
+
+## 1. Count what truly lies above
+Write the levels before any shadow. Most screens need three, few need five.
+
+| Level | What belongs there | Test |
+|---|---|---|
+| Sunk | a place to put something: field, track, well | something goes in; it lies in the ground, never in something raised |
+| Ground | the page | |
+| On it | a thing that is opened, moved or chosen as one | it can be picked up; a section cannot |
+| Above it | menu, sheet, bar while content runs beneath | it covers, and goes away or stays while the rest moves |
+| Before all | dialog | the rest waits |
+
+A block that passes none of these tests has no level: space and a heading do.
+
+## 2. Choose one means for the product
+One means carries the levels on the page; another may be kept for what floats. Choose by content, not by fashion.
+
+| Means | Suits | Fails when |
+|---|---|---|
+| Step of ground | large calm areas, dark themes, many blocks | steps are too near, or the content brings its own colours |
+| Line | dense tables and tools, exact work, print-like products | everything is framed: it becomes a grid of boxes |
+| Shadow | few things that really float; things one drags | it lies on every card; on dark ground it is hardly seen |
+| See-through layer | content must be felt beneath: map, photograph, video | the ground is plain: then it is only grey |
+| Full colour | one area that is the subject itself | a second one appears, or hardly anything stands on it: a large empty panel is a hole, not calm |
+
+**Character goes in here,** not on top. Take the trait and ask how that thing is made: cut, folded, printed, cast, woven. It answers edge (sharp, soft, none), line (thin and dark, broad and pale, none), light (hard, diffuse, none) and corner. "Exact, machined": hairlines, small corners, no shadow. "Soft, wrapped": steps of a warm ground, large corners, no line. One such sentence decides more than ten effects, and holds on every screen.
+
+## 3. Draw it
+- **One light.** Every shadow falls the same way. Height is told by the distance of the shadow first; softer and paler goes with it. More blur or more black alone lifts nothing.
+- **Two parts for a shadow that has to convince:** a small tight one where it touches, a wide faint one beneath, drawn in slightly. Its colour is the ground, darkened; black on a warm or coloured ground looks like dirt.
+- **A line or a wide shadow,** not both. Exception: a floating thing over content of any colour may need a fine see-through line to keep its edge.
+- **Lines between two colours** are see-through dark or light, not a fixed grey: a pale grey line round a dark block shines like a halo.
+- **Dark theme:** what is higher is lighter. Steps that read well in light vanish: about 1.1 : 1 between two dark grounds is barely seen, about 1.25 : 1 is clear. The shadow stays only beneath what floats; a faint light edge does more.
+- **Pressed** goes one level down, **dragged** one up, by the same means as at rest.
+- **A thing is closed, a free place is open.** What can be moved or chosen has a whole edge or a ground of its own; corner marks and dashes alone dissolve on a coloured ground and say "put something here".
+- **Neighbours agree:** a card, a field and a button that stand together share light, line and family of corners.
+
+## 4. Texture, gradient, glow
+Allowed when one can say what it is: paper because one writes on it, grain because the photographs have it, a gradient because it shows light, heat or depth. Then: on large quiet grounds, not beneath text and numbers; so faint that one feels it and misses it when it is gone; once in the product, not a second kind. In dark, at high contrast and in small windows the plain ground has to be enough. No such sentence: plain.
+
+## 5. Take away
+Less is a result, not a style. Go in this order and look after each step; the first ones cost nothing.
+
+1. **Said twice:** a line where there is space, a box round what has a heading, a label that repeats the value, an icon that repeats the word, colour on what is already first.
+2. **Same on every row:** a badge, a button, a unit that all have. Say it once above, or show it on the row in use, with a way for touch and keyboard.
+3. **Near enough to be one:** two greys, two corners, sizes 14 and 15, three kinds of line. Join them.
+4. **Edges:** bring starts of blocks to two or three lines.
+5. **Room:** only now. Halve distances inside groups before widening those between.
+
+**Stop** when the next thing taken away
+- removes a sign that something can be pressed, chosen or is in a state;
+- hides a value that is compared, a time, a condition, a price or a risk, also in the small window;
+- takes the one thing by which the product is known. That one is protected from the start: name it before you begin;
+- only moves the noise behind a menu that is then opened every time.
+
+Quiet and nobody's: something was taken that carried character. Put back one thing, full strength, not three at half. **Tidy and unfinished,** a pale page with white blocks and loose text below: nothing says what belongs to now and what can wait. Give the region the screen is about a ground of its own, one clear step or a full colour, and let the rest lie on the page.
+
+## 6. Look
+From far away: can one point at what lies above, and at nothing else? In grey: do the levels hold? In dark: again. Beside the most colourful real content: does the edge hold? Cover each line and shadow with a finger: what is not missed goes.
+
+## Where this comes from
+| Used for | Source | How far it goes |
+|---|---|---|
+| Further away looks higher | "Scaling depth from shadow offset", 2021, https://pmc.ncbi.nlm.nih.gov/articles/PMC8631054 | Research, 25 people, textured squares: the distance of the shadow made the height, blur and direction added little. So a stronger blur alone does not lift |
+| Raised is for what moves, not for grouping; a well only on the ground; lighter when higher in dark | Atlassian, Elevation, https://atlassian.design/foundations/elevation | Practice of one large system |
+| Where to stop | Moran, Nielsen Norman Group 2017, https://www.nngroup.com/articles/flat-ui-less-attention-cause-uncertainty/ | Research, 71 people: 22 % more time where signs of what can be clicked were weak; single pages, search tasks |
+| Less is not always liked better | Reinecke and others, CHI 2013, https://kgajos.seas.harvard.edu/papers/reinecke13aesthetics.pdf | Research, 548 people, 450 websites for half a second: very complex ones were liked least, simple ones no more than middling ones. First impression, not use |
+
+The order in part 5 and the figures for dark grounds (judged on one rendered sample) are our own judgement.
 
 ---
 

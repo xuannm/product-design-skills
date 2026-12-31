@@ -39,11 +39,11 @@ Written for any industry. One is named or shown (`--fintech`, `Industry: health`
    | Decoration | Avoid in task areas |
    An icon without a visible label is acceptable only for universal icons, or in toolbars of expert tools with tooltips.
 2. **Audit the existing set:** duplicates for one meaning, one icon used for two meanings, mixed styles.
-3. **Set the drawing rules:**
+3. **Set the drawing rules.** Uneven although all follow the rules, one missing in a set, a set to choose, a voice of its own: `references/drawing-and-balance.md`.
    | Rule | Typical value |
    |---|---|
    | Grid | 24 × 24 with 2 px padding; key shapes (square, circle, wide, tall) of equal visual weight |
-   | Stroke | One width, 1.5 or 2 px at 24; round or square ends, one choice |
+   | Stroke | One width for each size, 1.5 or 2 px at 24, near the thickness of the text beside it; round or square ends, one choice |
    | Corners | One radius for outer corners |
    | Style | Outline or filled: one as the default; the other only as the selected state |
    | Detail | Nothing thinner than the stroke; gaps of at least 2 px |
@@ -62,7 +62,7 @@ Written for any industry. One is named or shown (`--fintech`, `Industry: health`
 |---|---|
 | ICO-01 | One icon has one meaning in the product, and one meaning has one icon |
 | ICO-02 | Icons without a visible label are limited to universally known ones, and still have an accessible name |
-| ICO-03 | All icons follow one grid, stroke width, corner radius and style |
+| ICO-03 | All icons follow one grid, stroke width per size, corner radius and style, and look equally heavy in a row at real size |
 | ICO-04 | Filled and outline versions of an icon mean selected and unselected, never two different things |
 | ICO-05 | Icons carrying meaning have at least 3:1 contrast and are not the only signal of a status |
 | ICO-06 | Small sizes are redrawn, not scaled down with lost detail |
@@ -91,6 +91,53 @@ Written for any industry. One is named or shown (`--fintech`, `Industry: health`
 ## New icons proposed, with the convention each follows
 ## Comprehension test plan or results
 ```
+
+---
+
+## File: `references/drawing-and-balance.md`
+
+# Drawing and balance
+
+For icons that follow every rule and still look uneven, for new ones beside an existing set, and for choosing a set. The eye compares weight, not the size of the box.
+
+## 1. Same weight for the eye
+| Case | Do | Start from |
+|---|---|---|
+| Square, circle, wide, tall in one box | the square is drawn smaller; the circle and the long shapes reach further out | on 24: square 18, circle 20, wide 20 × 16, tall 16 × 20 |
+| Pointed shapes: triangle, star, arrow head | tips go beyond the edge the others keep | until its body, not its tips, looks as large |
+| Sparse beside dense: a plus beside a calendar | the sparse one a little larger, the dense one loses a detail; never a second stroke | |
+| Filled beside outline | a filled one looks larger: a little smaller, or fewer inner parts; a hole in it is wider than the stroke | |
+| Uneven shape in a round or square button | move it until its body sits in the middle. A play triangle goes towards its tip, by at most a sixth of its width | half of that, then look |
+| A mark hanging on: badge, plus, slash | the main shape keeps its place and is cut free round the mark by about one stroke | |
+
+The move belongs in the drawing (empty room on one side), not in each place that uses it.
+
+## 2. Stroke
+- **It belongs to the text beside it.** At the size in use the stroke is about as thick as the upright of the letters. Heavier text, heavier icon; where the set has weights, take that of the text. Emphasis on one of the two is a decision, not a leftover.
+- **Scaling a drawing scales its stroke.** 1.75 on 24 becomes 1.2 at 16 and looks pale beside bold text; at 48 it becomes 3.5 and looks like a toy. So "one stroke" means one for each size: relatively thicker when small, finer when large.
+- **Light on dark looks heavier:** a slightly finer grade there, if the set has one.
+- **Small:** first take out inner detail, then widen gaps, then thicken. Two strokes that nearly touch become one.
+
+## 3. Character
+A set has its own voice through **one** decision held everywhere, taken from the shape and type of the product: ends round or cut, corners as in its buttons, a gap at the same place, one angle for every slant. Two such ideas make riddles. Common actions (search, close, share, back) keep their usual picture; the voice is in how they are drawn. A form of the brand put in as an icon is read by what it means elsewhere: four corner marks are "full screen", also when they are the signature of the product. In an app the platform's own picture for these goes first.
+
+Large pictures for empty screens or features are illustrations: `imagery-and-motion.md` in the references of `xnm-art-direction`. An icon blown up does not replace one.
+
+## 4. A foreign set, a missing icon
+1. **One set.** Try it on the ten hardest concepts of the product before choosing, not on "home" and "search". Has it the sizes, weights, filled forms and the licence that are needed?
+2. **One is missing:** first a word instead; then build it from parts of the set (its page, its arrow, its circle); only then draw it new.
+3. **One from elsewhere** is redrawn on the grid, not only recoloured. Marks of other companies are not redrawn; they keep their rules.
+
+## 5. Look
+All icons in one row at the real size, on the real ground, between real words. Blur it: a dark spot is too heavy, a hole too light. Turn the row upside down so that meaning does not distract. Then the groups that really stand together: tab bar, toolbar, list, selected beside not selected. Correct the two or three that stand out, then stop. Not seen at real size is "not checked".
+
+## Where the numbers come from
+| Number | Label | Source |
+|---|---|---|
+| Key shapes 18, 20, 20 × 16, 16 × 20 on 24 | Platform | Material Design, system icons, https://m1.material.io/style/icons.html (an older edition; a start, not a duty) |
+| Size adjusted to visual weight, icon weight as text weight, padding for optical centring | Platform | Apple, Icons, https://developer.apple.com/design/human-interface-guidelines/icons |
+| Stroke changes with size; finer grade for light on dark | Platform | Google, Material Symbols guide, https://developers.google.com/fonts/docs/material_symbols |
+| A sixth of the width | Judgement | Geometry: from the middle of a triangle's box to its centre of mass. Tried on one rendered button |
 
 ---
 

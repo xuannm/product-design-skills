@@ -363,6 +363,8 @@ What makes a product known again is a few things done the same way, not an ornam
 | list, form, settings, daily work | only in letters, edges, density, one colour |
 | error, payment, consent, bad news | held back; nothing competes with the message |
 
+**What goes through, what may change.** The same on every screen: the edge content starts from, the set of text sizes, the means of depth, the form of corners and icons, and how carefully it is done. By the job of the screen: how many sizes are used, how tight it stands, how much colour. The same thing (a price, a name, a status) looks the same at the same strength everywhere. Family mostly breaks where nobody looked: put settings, the longest form and the empty list beside the start page and finish the weakest, not the best.
+
 **Test:** three screens as unlike as possible (start, the densest one, an error or an empty one), logo and name taken away, beside one of the nearest competitor. Are ours one family, and is the stranger found? Only the colour says so: too weak, back to 3. The same ornament sits on all three: a sticker, take it off two.
 
 ## Example (invented): a small ferry line to three islands

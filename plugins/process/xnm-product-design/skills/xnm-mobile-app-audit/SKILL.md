@@ -125,7 +125,7 @@ C = Critical, M = Major, m = Minor. Groups and codes not listed here are defined
 | PLAT-04 | Dark mode on every screen | — | m |
 | PLAT-05 | Authentication without memory tests/puzzles; biometrics, passkeys, password paste supported | WCAG 3.3.8 | M |
 | PLAT-06 | Dragging is never the only way (for example slide-to-confirm needs a button alternative) | WCAG 2.5.7 | M |
-| PLAT-07 | Follows each platform's own patterns (navigation, back, sheets) when built for both | HIG, Material 3 | m |
+| PLAT-07 | Follows each platform's own patterns (navigation, back, sheets) when built for both; what belongs to the platform and what to the product: `platform-look.md` in the references of `xnm-native-prototype` | HIG, Material 3 | m |
 | PLAT-08 | Surfaces outside the app (widget, lock screen, watch), where offered, show current data with its time and open the matching screen | — | m |
 
 PLAT-01, PLAT-02, PLAT-03, PLAT-05 and PLAT-06 are a short accessibility screen. For a full review use `xnm-accessibility-review`. When both run on the same screens, skip those five here and report the problems once, under that skill's `AX` codes.

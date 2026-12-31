@@ -333,6 +333,8 @@ First the evidence: pictures of the finished thing, of this version, whole, at t
 
 Each line: `pass`, `fail`, or `not checked` with the reason. A fail is corrected at its cause (the component, the variable, the arrangement), then this line and whatever the correction touched are looked at again. The better version stays, not the later one. Rounds used up: stop and name what is left. The same fault twice: the decision in part 2 is wrong, not its execution.
 
+**Open only when it is the matter:** noise, cards, shadows or depth: `surfaces.md` of `xnm-visual-hierarchy-design` · uneven icons: `drawing-and-balance.md` of `xnm-iconography-design` · empty, waiting, failed: `how-states-look.md` of `xnm-states-and-feedback-design` · an app for iPhone or Android, before line 1 of part 2: `platform-look.md` of `xnm-native-prototype`.
+
 **In the hand-over, one line:** "Looked at 390 and 1440. Corrected: the total was smaller than the date. Not checked: movement." An open fail stands in the first sentence. No picture possible: "nobody has seen this yet". It is a look by the maker, not a second opinion, and passing says nothing about beauty.
 
 ---

@@ -29,6 +29,7 @@ Use without asking what the project has said about its technology and design sys
 |---|---|
 | Skeleton or spinner, pages or endless scrolling, lazy loading, refreshing, live values | `references/loading.md` |
 | Which "nothing" is it, null or zero, no permission, session over, files, long jobs, offline, ways back | `references/data-and-recovery.md` |
+| States that look like another product or a kit, how loud each may be, what a disabled one keeps | `references/how-states-look.md` |
 | What does 404, 409, 501 or an error of the business mean here | `responses.md` in the references of `xnm-technical-input-to-design` |
 
 Draw what differs. A state that changes one part is a variant or a note beside the screen, not another screen.
@@ -74,7 +75,7 @@ Draw what differs. A state that changes one part is a variant or a note beside t
    A toast never carries the only copy of an error or of anything the user must read.
 5. **Prefer undo to confirmation.** For reversible actions, do it and offer Undo for several seconds. Confirm only what cannot be reversed.
 6. **Write the state copy** with the structure: what happened, why if it helps, what to do next.
-7. **Lay the states side by side** for each region and check that the layout does not jump between them.
+7. **Lay the states side by side** for each region and check that the layout does not jump between them. They are drawn, not only described: `references/how-states-look.md`.
 
 ## Rules
 | Code | Rule |
