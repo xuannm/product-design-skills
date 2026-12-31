@@ -12,6 +12,7 @@ For designers, researchers, product owners, analysts and writers, in any industr
 3. Read the result. Then say "repair it", "look closer at this" or "what comes next?"
 
 Try one of these:
+
 - "Review this screen and tell me what to fix first." Attach a picture or a Figma link.
 - "Here are my notes from six interviews. What did we learn, and how sure are we?"
 - "Which cases did I forget in this sign-in flow?"
