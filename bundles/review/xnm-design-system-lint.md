@@ -34,7 +34,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 3. Run the checks, group by rule and by component, report.
 4. If the user wants fixes applied (for example re-binding hard-coded colours to the nearest variable): list the planned changes, wait for consent, fix in small batches, report back.
 
-A running page measured against the palette, type scale and distances of the project: `xnm-browser-check`, as far as its `references/checks.md` lists checks against a project's own scales; what it finds is sorted by the same page. Not run is "not checked".
+A running page measured against the palette, type scale and distances of the project: `xnm-browser-check`, as far as `checks.md` in its references lists checks against a project's own scales; what it finds is sorted by the same page. Not run is "not checked".
 
 **No finding:** colours of a logo, a picture, a map or of content that is itself a colour; an exception that was agreed, with its reason and end (list it apart). **Certain or likely** stands at each finding: a value next to a token is likely a slip, not certainly. Pages that could not be read are "not checked". DS-16 to DS-18 by script, and what a repair touches: `system_map.py` with `analysis.md` in the references of `xnm-design-system-governance`. The system itself, across files, and whether a departure is a fault of the system, of its use, or allowed: `audit-and-health.md` in the references of `xnm-design-system-governance`.
 
