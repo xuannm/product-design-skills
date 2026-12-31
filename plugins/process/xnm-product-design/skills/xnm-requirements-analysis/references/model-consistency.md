@@ -12,7 +12,7 @@ Read when two or more models of one subject exist (process, use cases, rules, do
 ## What has to agree
 | Between | Must hold | Sign of trouble |
 |---|---|---|
-| Process · use cases | Each step a system supports is part of a use case; its actor is the lane | A use case no step needs; the agent approves in one, the team lead in the other |
+| Process · use cases | Each step a system supports is part of a use case. If a person or an outside system does the step, that is its actor; what our system does by itself belongs to the use case that sets it off | A use case no step needs; the agent approves in one, the team lead in the other |
 | Process · rules | Each decision names its rule or table; its outgoing lines are exactly the answers of the table | Table: approve, examine, refuse. Diagram: Yes, No |
 | Process · data | What a step needs was made by an earlier step or comes in from outside; what is made is used | A check needs the income nobody asked for |
 | Process · states | Each change of status is made by a step or event; the object ends in a state that fits the end of the process | Process ended, order still "Open" |
@@ -22,7 +22,7 @@ Read when two or more models of one subject exist (process, use cases, rules, do
 | States · data | Status values are the states, no more; what a state requires is mandatory there, not always | "Paid" without a date of payment; "On hold" only in the list of codes |
 | How many · process | "None or many" in the data has its loop and its empty case in the process | Several refunds for one order, the process ends after the first |
 | Sequence · process | Same order across parties; each message has its event; failures lead to a path that exists | The provider rejects, the process knows only success |
-| Requirements · models | Each requirement is found in a model, each exception of a model in a requirement or an open question | An exception everybody knows and nobody has written down |
+| Requirements · models | Each requirement a model should carry (step, rule, data, status) is found there, each exception of a model in a requirement or an open question | An exception everybody knows and nobody has written down |
 | Goal · data | What the business requirement or the case measures can be measured with data the process records | "Median waiting time" without a recorded start |
 
 ## Checks

@@ -29,7 +29,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 - (Optional) the standard ScreenID list / sitemap.
 
 ## Check the links by calculation
-Where code can run, put the IDs into one JSON file (requirements; screens with the requirements each serves; tests with what each covers; design changes from `xnm-design-change-log`) and run `python scripts/trace_check.py trace.json`. A requirement met by a sound, a voice prompt, a state, an email, a log, a system rule or an interface needs no screen (TRACE-01): give it `"targets": [{"kind": "email", "id": "label email"}]`; without `targets` it needs a screen. The script reports requirements with no target or no test (an empty or missing list of tests means every one), screens that serve no requirement, changes with no test, tests that check nothing, references to IDs that do not exist and duplicate IDs, and gives the share of requirements that have both their target and a test. IDs are compared exactly. A check that could not run is printed under "Not checked" with the reason: copy those lines into the report, never count them as passed. The script proves that a link exists, not that the screen satisfies the requirement or that the test tests it: read the matrix for that. Whether a rule holds in the build: `intent-and-build.md` in the references of `xnm-design-build-parity`.
+Where code can run, put the IDs into one JSON file (requirements; screens with the requirements each serves; tests with what each covers; design changes from `xnm-design-change-log`) and run `python scripts/trace_check.py trace.json`. A requirement met by a sound, a voice prompt, a state, an email, a log, a system rule or an interface needs no screen (TRACE-01): give it `"targets": [{"kind": "email", "id": "label email"}]`; without `targets` it needs a screen. A non-functional requirement has the kind `quality`, and its `id` says what it applies to. `BRQ` and `StR` are no requirements of this list, for no screen meets them: put them under `goals`, and let each requirement name in `serves` which it serves, or in `duty` the law, contract or standard it meets. The script then also reports goals nothing serves and requirements that serve none. The script reports requirements with no target or no test (an empty or missing list of tests means every one), screens that serve no requirement, changes with no test, tests that check nothing, references to IDs that do not exist and duplicate IDs, and gives the share of requirements that have both their target and a test. IDs are compared exactly. A check that could not run is printed under "Not checked" with the reason: copy those lines into the report, never count them as passed. The script proves that a link exists, not that the screen satisfies the requirement or that the test tests it: read the matrix for that. Whether a rule holds in the build: `intent-and-build.md` in the references of `xnm-design-build-parity`.
 
 For a feature told as flow boards, the trace comes from the file of the flows, and so does what one changed rule touches: `flow-specs.md` in the references of `xnm-figma-production`.
 
@@ -45,10 +45,11 @@ For a feature told as flow boards, the trace comes from the file of the flows, a
 | Coverage | "Mostly covered." | "41 of 48 requirements have a screen; 7 listed; 3 screens trace to no requirement." |
 
 ## Process
-1. **Extract requirements from Word** with python-docx: read both paragraphs and tables; recognise requirement IDs by a pattern limited to known prefixes (default `\b(?:REQ|FR|NFR|SysReq|StR|BRQ)(?:[-_][A-Z0-9]{1,10})*[-_]\d{1,4}\b`, which reads the whole of `REQ-001`, `FR-12`, `REQ-PAY-012`, `FR-PAY-HOM010-003`, `SysReq-PAY-004` and `StR-PAY-001`). Do not use an open pattern such as "letters, hyphen, digits" to collect requirements: it also takes `UTF-8`, `SHA-256`, `step-2`, `Jan-15`, references to standards, and the ScreenIDs themselves (`PAY-030`), so screens are counted as requirements. If the default finds nothing, or far fewer IDs than the document has numbered statements, list the candidate prefixes with their counts and three examples each, leave out every prefix that also names a frame in Figma, and ask the user which prefixes are requirements. Use the pattern as a whole match, never one of its groups, and check on the first ten IDs found that none has lost its prefix. For each REQ take: description, target (screen, sound or voice, state, email, log, system rule, interface), ScreenIDs mentioned, level (shall/should/may or Mandatory/Optional), conditions (online/offline, user role, device or product state), states and errors described.
+1. **Extract requirements from Word** with python-docx: read both paragraphs and tables; recognise requirement IDs by a pattern limited to known prefixes (default `\b(?:REQ|FR|NFR|SysReq|StR|BRQ)(?:[-_][A-Z0-9]{1,10})*[-_]\d{1,4}\b`, which reads the whole of `REQ-001`, `FR-12`, `REQ-PAY-012`, `FR-PAY-HOM010-003`, `SysReq-PAY-004` and `StR-PAY-001`). Do not use an open pattern such as "letters, hyphen, digits" to collect requirements: it also takes `UTF-8`, `SHA-256`, `step-2`, `Jan-15`, references to standards, and the ScreenIDs themselves (`PAY-030`), so screens are counted as requirements. If the default finds nothing, or far fewer IDs than the document has numbered statements, list the candidate prefixes with their counts and three examples each, leave out every prefix that also names a frame in Figma, and ask the user which prefixes are requirements. Use the pattern as a whole match, never one of its groups, and check on the first ten IDs found that none has lost its prefix. For each REQ take: description, target (screen, sound or voice, state, email, log, system rule, interface; for an NFR what it applies to), ScreenIDs mentioned, level (shall/should/may or Mandatory/Optional), conditions (online/offline, user role, device or product state), states and errors described.
    - If the document has no REQ-IDs: create temporary IDs `TMP-<section>-<number>` from the section headings, and say they are temporary.
 2. **Figma inventory**: `get_metadata` lists pages → frames. Take the ScreenID from the frame name (default regex `^[A-Z]{2,5}-\d{2,4}`). `get_screenshot` for screens whose content must be compared.
 3. **Join**:
+   - BRQ and StR ↔ the requirements that serve them, never a screen.
    - REQ ↔ ScreenID: by the ScreenID named in the spec; where the spec names none, propose a join by content match (function name, button label) and mark it `Inferred`.
    - UX frame ↔ UI frame: by ScreenID; failing that, by closest name.
 4. **Check** (below).
@@ -119,16 +120,21 @@ The JSON file lists what exists and what points to what:
 }
 A requirement that names no "targets" needs a screen. One that is met by something else says by what, and needs no screen:
   {"id": "REQ-007", "title": "Tell the user aloud", "targets": [{"kind": "voice", "id": "PROMPT-12"}]}
-Kinds: screen, sound, voice, state, email, log, rule, interface. Every target listed is needed: a sound and a screen are two targets.
+Kinds: screen, sound, voice, state, email, log, rule, interface, quality. Every target listed is needed: a sound and a screen are two targets.
 For kind "screen" the link is the one in "screens"; for the others "id" names the sound, the turn of the dialogue, the state,
-the email, the log record, the system rule or the interface.
+the email, the log record, the system rule, the interface, or for a quality (speed, availability) what it applies to.
+Business and stakeholder requirements are met by other requirements, not by a screen. They stand in a list of their own:
+  "goals": [{"id": "BRQ-01"}, {"id": "StR-001", "serves": ["BRQ-01"]}]
+and a requirement says "serves": ["StR-001"], or "duty": "tax law, keeping invoices" when a law or contract asks for it.
 Screens can come from a baseline inventory (the frame IDs and names), changes from a design change log.
 
 What it reports:
   no requirements                  the file lists none, so nothing was traced
   requirement without a screen     it needs a screen and no screen names it
   requirement without its target   it is met by one of the other kinds, and none is named
-  unknown target kind              the kind is none of the eight
+  unknown target kind              the kind is none of the nine
+  goal without a requirement       nothing serves the goal (only when "goals" is there)
+  requirement without a goal       it serves no goal and names no duty (only when "goals" is there)
   requirement without a test       no test names the requirement; an empty or missing list of tests means every one
   screen without a requirement     the screen names no requirement: unrequested design, or a missing requirement
   change without a test            no test names the change
@@ -143,7 +149,7 @@ Only the Python standard library is used.
 import json
 import sys
 
-KINDS = ("screen", "sound", "voice", "state", "email", "log", "rule", "interface")
+KINDS = ("screen", "sound", "voice", "state", "email", "log", "rule", "interface", "quality")
 
 
 def main():
@@ -153,6 +159,7 @@ def main():
         data = json.load(fh)
     reqs, screens = data.get("requirements") or [], data.get("screens") or []
     tests, changes = data.get("tests") or [], data.get("changes") or []
+    goals = data.get("goals") or []
     found, unchecked = [], []
     if data.get("screens") is None:
         unchecked.append("requirements against screens: the file has no list of screens")
@@ -160,8 +167,10 @@ def main():
         unchecked.append("what the tests cover: the file has no list of tests; every requirement and change is reported as untested")
     if data.get("changes") is None:
         unchecked.append("design changes against tests: the file has no list of changes")
+    if data.get("goals") is None and any(r.get("serves") for r in reqs):
+        unchecked.append("requirements against goals: requirements name what they serve, but the file has no list of goals")
     add = lambda kind, where, text: found.append((kind, where, text))
-    for label, items in (("requirements", reqs), ("screens", screens), ("tests", tests), ("changes", changes)):
+    for label, items in (("requirements", reqs), ("screens", screens), ("tests", tests), ("changes", changes), ("goals", goals)):
         seen = set()
         for x in items:
             if x["id"] in seen:
@@ -179,6 +188,23 @@ def main():
     with_screen = {r for s in screens for r in s.get("requirements", []) or [] if r in req_ids}
     if not reqs:
         add("no requirements", "requirements", "The file lists no requirement: nothing was traced.")
+    if data.get("goals") is not None:
+        goal_ids, served = {g["id"] for g in goals}, set()
+        for x in goals + reqs:
+            serves = x.get("serves") or []
+            if isinstance(serves, str):
+                serves = [serves]
+            for ref in serves:
+                if ref not in goal_ids or ref == x["id"]:
+                    add("unknown reference", x["id"], "Serves '%s', which is not another entry in the list of goals." % ref)
+                else:
+                    served.add(ref)
+        for g in goals:
+            if g["id"] not in served:
+                add("goal without a requirement", g["id"], "%s: nothing serves it." % (g.get("title") or "No title"))
+        for r in reqs:
+            if not r.get("serves") and not str(r.get("duty") or "").strip():
+                add("requirement without a goal", r["id"], "%s: it serves no goal and names no duty: its reason is missing, or it is not needed." % (r.get("title") or "No title"))
     has_target = set()
     for r in reqs:
         targets = r.get("targets") or [{"kind": "screen"}]

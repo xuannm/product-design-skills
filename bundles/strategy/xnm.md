@@ -361,6 +361,8 @@ Read this when two or more skills still fit after you have read their descriptio
 | "Whom do we win first", "how do we go to market" | `xnm-ux-strategy` | `xnm-content-strategy`, what to publish; `xnm-conversion-review`, visitors who do not sign up |
 | "What could make this fail", "a pre-mortem" | `xnm-discovery-plan` | `xnm-abnormal-case-finder`, what goes wrong inside a flow; `xnm-ux-strategy`, when directions are weighed |
 | "Customers keep asking for this", "sort these feature requests" | `xnm-requirements-analysis` | `xnm-prioritization`, when the needs are clear and only the order is wanted; `xnm-qualitative-analysis`, for interviews |
+| "What should I ask our stakeholders", "two departments want opposite things", "which diagrams do we need at all", "is this old system still worth it" | `xnm-requirements-analysis` | `xnm-user-interviews`, when customers or users are asked; `xnm-workshop-plan`, for the agenda of a meeting; `xnm-design-workflows` (WF-14), for one release |
+| "Can we trust this data", "why do two reports differ", "plan moving the records" | `xnm-domain-model` | `xnm-behavior-analytics-review`, when usage figures are to be read |
 | "Does the build really stick to our rules", "can a normal user still get in there" | `xnm-design-build-parity` | `xnm-spec-traceability`, which links documents and screens; `xnm-business-rules-decision-model`, when the rule itself is open |
 | "User stories out of this", "put it in our backlog" | `xnm-use-case-writer` | `xnm-requirements-analysis`, when needs are not clear yet |
 | "Is this concept any good", "how do we test the idea", "whom do we ask", "is the sample representative" | `xnm-discovery-plan` | `xnm-usability-test-plan`, whether people get through it; `xnm-ux-statistics`, for the calculation |
@@ -789,7 +791,7 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 - `xnm-survey-design`: Design or review a survey for product research. Not: `xnm-user-interviews`, `xnm-usability-test-plan`
 - `xnm-tree-testing`: Plan and analyse a tree test, where users look for items in a text-only category structure. Not: `xnm-card-sorting`, `xnm-information-architecture`, `xnm-usability-test-plan`
 - `xnm-usability-test-plan`: Plan and analyse a usability test with real participants, qualitative, quantitative or both, or a first-click test. Not: `xnm-user-interviews`, `xnm-ab-test-plan`, `xnm-tree-testing`, `xnm-cognitive-walkthrough-goms`, `xnm-heuristic-evaluation`, `xnm-prototype-test-readiness`
-- `xnm-user-interviews`: Plan and guide one-to-one user interviews, and visits where people are watched and asked while they work. Not: `xnm-qualitative-analysis`, `xnm-usability-test-plan`, `xnm-survey-design`
+- `xnm-user-interviews`: Plan and guide one-to-one user interviews, and visits where people are watched and asked while they work. Not: `xnm-qualitative-analysis`, `xnm-usability-test-plan`, `xnm-survey-design`, `xnm-requirements-analysis`
 - `xnm-ux-metrics-heart`: Decide what to measure: success of a feature or product, scorecard, north star metric, metric tree, OKRs. Not: `xnm-ux-statistics`, `xnm-behavior-analytics-review`, `xnm-ab-test-plan`
 - `xnm-ux-statistics`: Do the calculations for UX data: confidence intervals, comparisons, sample sizes, reliability of a scale. Not: `xnm-ux-metrics-heart`, `xnm-ab-test-plan`, `xnm-behavior-analytics-review`, `xnm-qualitative-analysis`
 

@@ -1,6 +1,6 @@
 ---
 name: xnm-user-interviews
-description: "Plan and guide one-to-one user interviews, and visits where people are watched and asked while they work (contextual inquiry). Use to understand experiences, needs and reasons or how work is really done; to check a guide for bias or leading questions, see what a session still lacks, or practise with an invented participant. Not for themes in the notes (xnm-qualitative-analysis), whether a design works (xnm-usability-test-plan), counting people (xnm-survey-design), or interviewing stakeholders about the business."
+description: "Plan and guide one-to-one user interviews, and visits where people are watched and asked while they work (contextual inquiry). Use to understand experiences, needs and reasons or how work is really done; to check a guide for bias or leading questions, see what a session still lacks, or practise with an invented participant. Not for themes in the notes (xnm-qualitative-analysis), whether a design works (xnm-usability-test-plan), counting people (xnm-survey-design), or interviewing stakeholders about the business (xnm-requirements-analysis)."
 user-invocable: false
 ---
 
