@@ -2,7 +2,16 @@
 
 Versions have three numbers: the last for corrections, the middle when something is added that you can call or fill in, the first when something is removed, renamed or answers differently on purpose.
 
-## Not released
+## 1.8.0 (2026-12-31)
+
+A review, a process and a service go deeper, the look is judged and chosen with reasons, and the library costs less to load.
+
+- **New to do with it:** choose between several designs, design an AI agent from the start, draw a process as BPMN and have every way through it checked, redesign a service and not only map it, read what product figures say.
+- **Rules by market:** the legal and privacy packs now say what holds where, with source and date; Vietnam is in both.
+- **Seen anew:** pictures in the README, the method in pictures, and a full page inside the plugin.
+- **Same skills, same names.** Files of earlier versions still work; where a check became stricter, its line below says so.
+
+Everything in detail:
 
 - **Pictures of its own instead of generated diagrams** in the README, and a new page, [the method in pictures](docs/method.md): how a request is read, how skills hand on their results, look first and then ask, what a finding consists of, and who judges a design, each with the reason.
 - **The example drawn anew:** the sign-up screen now belongs to a product, shows the error in words and does not end with the button ([case](docs/examples/case-sign-up/README.md)).
