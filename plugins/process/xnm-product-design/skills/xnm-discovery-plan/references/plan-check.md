@@ -20,7 +20,7 @@ A warm-up question may be closed. An open question about the last time is not le
 | Guess about the future | "Would you pay for…" | what they paid, did or gave up last time. A price study may ask it to compare groups or packages, never as a forecast (`price-and-unit.md` of `xnm-ux-strategy`) |
 | Priming | the concept, the brand or the problem is named before the open questions | open questions first, the concept last |
 | Order | the same version always first; the general rating after a list of complaints | change the order; general before particular |
-| Wish to please | "Do you check your data regularly?"; the maker of the design asks; the boss listens | normalise ("some people do, others never get to it"), ask for the last case, neutral person |
+| Wish to please | "Do you check your data regularly?"; the maker of the design asks; the boss listens | normalise ("some people do, others never get to it"), ask for the last case, neutral person (a test for faults in a draft: `research-programme.md`) |
 | Memory | "How often last year?" | the last time; a short recent period; a diary or the logs |
 | Choice of people | only customers, only a newsletter, friends of the team, volunteers with strong views | say who is missing; a second way to reach them |
 | Only those who stayed | asking present users why people leave | people who left, or stopped half-way |

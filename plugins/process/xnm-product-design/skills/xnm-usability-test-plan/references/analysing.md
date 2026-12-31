@@ -23,7 +23,7 @@ If the designer moderated, or the versions got unequal help, or people were unus
 
 ## Quantitative
 1. Compute each measure per task with `xnm-ux-statistics` and its script: success rate and its confidence interval, time as a geometric mean or median with its interval, ratings as a mean with its interval.
-2. Compare with the criteria written in the plan. A task passes only when the interval, not just the point estimate, clears the threshold; otherwise the result is "not shown".
+2. Compare with the criteria written in the plan. A task passes only when the interval, not just the point estimate, clears the threshold; otherwise the result is "not shown". Two designs compared: the rule agreed in the plan decides (`comparing-designs.md`, part 5); say beside it when the interval still allows less than the difference that decides.
 3. Charts: success and time per task with the interval and the threshold line.
 4. Explain numbers with observations where they exist, without counting the qualitative participants in.
 

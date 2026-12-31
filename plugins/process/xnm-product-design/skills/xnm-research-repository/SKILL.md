@@ -1,6 +1,6 @@
 ---
 name: xnm-research-repository
-description: "Keep what a project has learned in its own Excel, CSV or JSON files and use it again: evidence, insights, decisions, predictions and the requirements that rest on them. Use for what do we already know, add these findings to our file, what is outdated or contradicted, which decisions or parts of a design have evidence and which are assumptions, or what a new result changes. Not for raw notes (xnm-qualitative-analysis), one question from several sources (xnm-research-synthesis), judging a conclusion (xnm-research-review) or writing requirements (xnm-requirements-analysis)."
+description: "Keep what a project has learned in its own Excel, CSV or JSON files and use it again: evidence, insights, decisions, predictions and the requirements that rest on them. Use for what do we already know, add these findings to our file, what is outdated or contradicted, can we still use this old study, which decisions or parts of a design have evidence and which are assumptions, or what a new result changes. Not for raw notes (xnm-qualitative-analysis), one question from several sources (xnm-research-synthesis), judging a conclusion (xnm-research-review) or writing requirements (xnm-requirements-analysis)."
 user-invocable: false
 ---
 

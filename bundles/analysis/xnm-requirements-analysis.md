@@ -74,7 +74,7 @@ A design decision ("a blue button", "use a dropdown") and a project task ("train
    - duplicates and near-duplicates;
    - gaps: walk the process (`xnm-business-process-model`), the life cycle of each main object (`xnm-state-machine-model`) and create / read / change / remove / list for each entity (`xnm-domain-model`), and note what no requirement covers;
    - orphans: a solution requirement that serves no business or stakeholder requirement and meets no duty is either missing its reason or is not needed.
-7. **Verify and validate.** Verify: each requirement meets the quality rules of step 5. Validate: each one, if delivered, moves a business requirement or meets a duty, and its stakeholder confirms it. An assistant can verify; only the stakeholders validate. Mark every requirement `Draft`, `Verified` or `Validated by <name, date>`; never mark one validated on a person's behalf. Validated says the need is right, not that it will be built: that is `Agreed in v<n> by <who decides>`. Changed text goes back to `Draft`; what no longer holds is `Withdrawn <date, reason>`.
+7. **Verify and validate.** Verify: each requirement meets the quality rules of step 5. Validate: each one, if delivered, moves a business requirement or meets a duty, and its stakeholder confirms it. An assistant can verify; only the stakeholders validate. Mark every requirement `Draft`, `Verified` or `Validated by <name, date>`; never mark one validated on a person's behalf. Validated says the need is right, not that it will be built: that is `Agreed in v<n> by <who decides>`. Changed text goes back to `Draft`; what no longer holds is `Deprecated <date, reason>`.
 8. **Prioritise** with the method the team already uses, or Must / Should / Could / Won't this time. A set in which everything is Must is not prioritised: ask what would be cut first.
 
 ## Checks
@@ -471,7 +471,7 @@ It is chosen by how much is still unknown and what a change costs, not by taste.
 
 ## 6. Keeping the set alive
 - **A version that counts:** from an agreed point on, what holds has a number, a date and who agreed to what. Before it, change freely; after it, a change goes through `change-impact.md`.
-- An ID is never used again. What no longer holds is **withdrawn with date and reason**, not deleted; changed text goes back to `Draft`; what rested on it is looked at. What replaced it is linked.
+- An ID is never used again. What no longer holds is **marked `Deprecated` with date and reason**, not deleted; changed text goes back to `Draft`; what rested on it is looked at. What replaced it is linked.
 - **New detail or new scope?** Same goal, clearer: detail. Another goal, group or case: scope, and the owner says what goes out for it, or who pays with time or money.
 - Assumptions, open questions and decisions stand in one list with owner and **date by which they must be settled**: before the first work that rests on them. An assumption past its date is a risk.
 - Now and then go through it backwards: what has nobody asked about, built or tested since? Still needed?

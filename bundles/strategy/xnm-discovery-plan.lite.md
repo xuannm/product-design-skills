@@ -683,7 +683,7 @@ A warm-up question may be closed. An open question about the last time is not le
 | Guess about the future | "Would you pay for…" | what they paid, did or gave up last time. A price study may ask it to compare groups or packages, never as a forecast (`price-and-unit.md` of `xnm-ux-strategy`) |
 | Priming | the concept, the brand or the problem is named before the open questions | open questions first, the concept last |
 | Order | the same version always first; the general rating after a list of complaints | change the order; general before particular |
-| Wish to please | "Do you check your data regularly?"; the maker of the design asks; the boss listens | normalise ("some people do, others never get to it"), ask for the last case, neutral person |
+| Wish to please | "Do you check your data regularly?"; the maker of the design asks; the boss listens | normalise ("some people do, others never get to it"), ask for the last case, neutral person (a test for faults in a draft: `research-programme.md`) |
 | Memory | "How often last year?" | the last time; a short recent period; a diary or the logs |
 | Choice of people | only customers, only a newsletter, friends of the team, volunteers with strong views | say who is missing; a second way to reach them |
 | Only those who stayed | asking present users why people leave | people who left, or stopped half-way |
@@ -799,7 +799,7 @@ It depends on what a mistake would do and whether anybody would notice it, not o
 | Choice of method, measured comparison, experiment, scales, joining several studies, new markets | researcher or analyst | a second reader for costly decisions |
 | Children, illness, debts, violence, people who depend on us, risk of harm | experienced researcher, with whoever is responsible for protection and data | rules agreed before anybody is invited |
 
-- The maker of a design may test it, says so, and does not read the notes alone.
+- The maker of a design may hold a usability test that looks for faults in a draft, says so, and does not read the notes alone. A concept test or a comparison is held by somebody else.
 - Errors of a beginner that nobody sees in the report: leading questions, the wrong people, the first idea confirmed. So look at the plan and at two recordings, not at the slides.
 - A researcher who only approves plans becomes a bottleneck. Lower rows are checked by sample.
 

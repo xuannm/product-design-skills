@@ -29,7 +29,7 @@ No Python: read the tables and say that nothing was checked by script.
 - **Evidence against the design can be a finding.** Its level comes from what happens to the user, as with every finding; how sure the evidence is goes under Confidence. A weak entry gives a question, not a fault.
 - **No evidence does not lower a finding.** A button that cannot be reached is wrong without a study. Research does not outvote a standard for access or safety either.
 - **A choice against research can be right.** If a decision on record says why, quote it and do not open it again without something new.
-- Costly or hard to undo, and an assumption: say what would sink it and the smallest check (`opportunity-tree.md` in the references of `xnm-discovery-plan`), or let it be released with a prediction (`prediction-and-result.md` in the references of `xnm-design-decision-record`). Small and easily undone: go on.
+- Costly or hard to undo, and an assumption: say what would sink it and the smallest check (`opportunity-tree.md` in the references of `xnm-discovery-plan`), and hold the release until the least evidence for such a choice is there (`enough-evidence.md`, same place). A prediction (`prediction-and-result.md` in the references of `xnm-design-decision-record`) goes with it and does not replace it. Small and easily undone: go on.
 
 ## 5. Where it stands
 | Work | Place |

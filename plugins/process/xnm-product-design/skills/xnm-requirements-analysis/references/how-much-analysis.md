@@ -63,7 +63,7 @@ It is chosen by how much is still unknown and what a change costs, not by taste.
 
 ## 6. Keeping the set alive
 - **A version that counts:** from an agreed point on, what holds has a number, a date and who agreed to what. Before it, change freely; after it, a change goes through `change-impact.md`.
-- An ID is never used again. What no longer holds is **withdrawn with date and reason**, not deleted; changed text goes back to `Draft`; what rested on it is looked at. What replaced it is linked.
+- An ID is never used again. What no longer holds is **marked `Deprecated` with date and reason**, not deleted; changed text goes back to `Draft`; what rested on it is looked at. What replaced it is linked.
 - **New detail or new scope?** Same goal, clearer: detail. Another goal, group or case: scope, and the owner says what goes out for it, or who pays with time or money.
 - Assumptions, open questions and decisions stand in one list with owner and **date by which they must be settled**: before the first work that rests on them. An assumption past its date is a risk.
 - Now and then go through it backwards: what has nobody asked about, built or tested since? Still needed?

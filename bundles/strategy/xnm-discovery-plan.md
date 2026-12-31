@@ -681,7 +681,7 @@ A warm-up question may be closed. An open question about the last time is not le
 | Guess about the future | "Would you pay for…" | what they paid, did or gave up last time. A price study may ask it to compare groups or packages, never as a forecast (`price-and-unit.md` of `xnm-ux-strategy`) |
 | Priming | the concept, the brand or the problem is named before the open questions | open questions first, the concept last |
 | Order | the same version always first; the general rating after a list of complaints | change the order; general before particular |
-| Wish to please | "Do you check your data regularly?"; the maker of the design asks; the boss listens | normalise ("some people do, others never get to it"), ask for the last case, neutral person |
+| Wish to please | "Do you check your data regularly?"; the maker of the design asks; the boss listens | normalise ("some people do, others never get to it"), ask for the last case, neutral person (a test for faults in a draft: `research-programme.md`) |
 | Memory | "How often last year?" | the last time; a short recent period; a diary or the logs |
 | Choice of people | only customers, only a newsletter, friends of the team, volunteers with strong views | say who is missing; a second way to reach them |
 | Only those who stayed | asking present users why people leave | people who left, or stopped half-way |
@@ -797,7 +797,7 @@ It depends on what a mistake would do and whether anybody would notice it, not o
 | Choice of method, measured comparison, experiment, scales, joining several studies, new markets | researcher or analyst | a second reader for costly decisions |
 | Children, illness, debts, violence, people who depend on us, risk of harm | experienced researcher, with whoever is responsible for protection and data | rules agreed before anybody is invited |
 
-- The maker of a design may test it, says so, and does not read the notes alone.
+- The maker of a design may hold a usability test that looks for faults in a draft, says so, and does not read the notes alone. A concept test or a comparison is held by somebody else.
 - Errors of a beginner that nobody sees in the report: leading questions, the wrong people, the first idea confirmed. So look at the plan and at two recordings, not at the slides.
 - A researcher who only approves plans becomes a bottleneck. Lower rows are checked by sample.
 
@@ -892,7 +892,7 @@ EXAMPLE = {
     "decision": "Whether the next release helps with planning or with changes during the week", "decided_by": "Product lead, 30 March",
     "topic_for_people": "how you plan work with your team", "minutes": 45, "place": "Video call", "incentive": "",
     "organisation": "Example Ltd", "researcher": "", "contact": "", "complaints": "", "recorded": "sound and screen", "observed_by": "up to two colleagues of the researcher",
-    "seen_by": "the research team", "kept_until": "", "kept_where": "", "tools": "", "ai_tool": "", "travels_abroad": "",
+    "seen_by": "the research team", "kept_until": "", "quotes_after": "", "kept_where": "", "tools": "", "ai_tool": "", "travels_abroad": "",
     "questions": [{"id": "Q1", "text": "How do team leads decide what is done each week?", "if_yes": "", "if_no": ""}, {"id": "Q2", "text": "Where does the plan break, and what do they do then?"}],
     "groups": [{"id": "A", "name": "Leads of 3 to 15 people", "people": 6, "must": "Planned work for others in the last month", "must_not": "Works in software design"}],
     "screener": [{"id": "S1", "text": "When did you last plan work for other people?", "options": ["This week", "This month", "Longer ago", "Never"], "keep": "This week, This month"}],
@@ -939,7 +939,7 @@ L = {
     "c_ai": "Help by an AI service", "c_ai_t": "If you agree, notes or a written record of the talk, without your name, are worked on with: {ai_tool}. A person checks the result. If you do not agree, we work without it.",
     "c_ai_no": "No AI service is planned for this study. If that changes, participants are asked first.",
     "c_long": "How long we keep it", "c_long_t": "Until {kept_until}, here: {kept_where}. Then it is deleted. Sent to other countries: {travels_abroad}.",
-    "c_rights": "Your rights", "c_rights_t": "You can ask what we have about you, have it corrected or deleted, and take back your agreement at any time: {contact}. Once your words are part of a summary without names, we may no longer be able to find them. Complaints: {complaints}.",
+    "c_rights": "Your rights", "c_rights_t": "You can ask what we have about you, have it corrected or deleted, and take back your agreement at any time: {contact}. Once your words are part of a summary without names, we may no longer be able to find them. Words of yours already quoted in a report or kept with our findings: {quotes_after}. Complaints: {complaints}.",
     "c_yes": "What I agree to", "c_yes_note": "Each line is a choice of its own. Nothing is ticked in advance.",
     "c_boxes": ["I have read or heard the information and could ask questions.", "I take part of my own free will.", "Recording of {recorded}.", "My words may be quoted without my name.", "The session may be watched by: {observed_by}."],
     "c_box_ai": "Notes or a written record without my name may be worked on with: {ai_tool}.", "yes": "Yes", "no": "No", "c_sign": "Name, date, signature (or a yes that is recorded, if somebody does not sign)", "c_code": "Code, filled in by us",
@@ -958,7 +958,7 @@ L = {
     "needs": "Needs for taking part", "paid": "Thanked", "remark": "Remark", "ev": "Evidence ID", "src": "Source ID", "qid": "Question", "kind": "Kind", "kinds": ["said", "seen", "reading"], "words": "Words or observation", "led": "Led answer",
     "id": "ID", "text": "Text", "ask": "Question", "new": "What was new", "against": "What contradicts what we thought", "missing": "What is still missing", "change": "What to change for the next one", "name": "Name", "address": "E-mail or telephone", "found": "How found", "delete_on": "Delete on",
 }
-FIELDS = ("topic", "minutes", "place", "incentive", "researcher", "organisation", "contact", "complaints", "recorded", "observed_by", "seen_by", "kept_until", "kept_where", "tools", "ai_tool", "travels_abroad")
+FIELDS = ("topic", "minutes", "place", "incentive", "researcher", "organisation", "contact", "complaints", "recorded", "observed_by", "seen_by", "kept_until", "quotes_after", "kept_where", "tools", "ai_tool", "travels_abroad")
 MARK = re.compile(r"(\[[^\]]+\])")
 
 

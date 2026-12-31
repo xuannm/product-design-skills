@@ -25,7 +25,7 @@ Variables do not hold everything. What the plan lists under `left_out` or `style
 | State | variant or interaction | attribute or pseudo-class |
 | Words | text property | prop or slot |
 
-A pair that has no other half is listed. Which side leads is decided once.
+A pair that has no other half is listed. Which side leads is decided for each kind of fact: `design-and-code.md` in the references of `xnm-design-system-governance`.
 
 ## Said and not said
 "Exported", "written" for files made here. "Synchronised" only after both sides were read and compared. "Approved" only with the name of who approved.

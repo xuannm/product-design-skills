@@ -14,7 +14,7 @@ One line only: the component decides. Two or more in a title: as tight as possib
 ## Letter spacing
 - **Ask the font first.** With an `opsz` axis or a display cut the drawing has changed already: begin at zero. Tighter with size is a habit, no law: Apple's table for SF Pro gives -20 thousandths of an em at 16 pt, +14 at 28 and +1 at 76.
 - **A text face used very large** mostly wants less: try -1 % and -2 %, stop before r and n read as m, or marks touch.
-- **Capitals and very small text** mostly want more: try +2 % to +6 %. Running text in its own size: none.
+- **Capitals and very small text** mostly want more: try +2 % to +6 % for capitals, up to +5 % for small text. Running text in its own size: none.
 - **What it breaks:** joined scripts (Arabic and others) get none; optional ligatures go off; the room after the last letter moves centred words to the left by half of it: give the same at the start. Text set by the user's own spacing must still fit.
 
 ## Kerning
@@ -46,7 +46,7 @@ Picture beside a label, padding, mixed sizes in a row: `finish.md` in the refere
 | Two sizes, no order | same job, or one small step | `type-in-use.md`, hierarchy |
 | Everything right, nobody's | the first idea was taken unseen | `choosing-type.md`, if the look is open |
 
-**In a review** a finding needs the place, what is seen at real size and what it costs: reading, order, trust or recognition. A hair that shows only when enlarged is no finding, and an unusual setting that carries the idea stays. Values from a picture are "about". In a running page `xnm-browser-check` finds cut marks, missing fonts, tight lines, single words and loose columns of numbers; it does not see spacing, pairs or edges.
+**In a review** a finding needs the place, what is seen at real size and what it costs: reading, order, trust or recognition. A hair that shows only when enlarged is no finding, and an unusual setting that carries the idea stays. Values from a picture are "about". In a running page `xnm-browser-check` finds cut marks, missing fonts, tight lines, single words and loose columns of numbers; it holds letter spacing against rough limits (BRC-51, BRC-52) and does not see pairs, edges or whether the spacing suits the face.
 
 **Look last:** at real size, on the kind of screen people have, then enlarged at three places: the largest text, a button, the tightest text with marks. No picture possible: the values are proposals, "not seen".
 

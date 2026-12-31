@@ -1,6 +1,6 @@
 # xnm-research-repository
 
-> Keep what a project has learned in its own Excel, CSV or JSON files and use it again: evidence, insights, decisions, predictions and the requirements that rest on them. Use for what do we already know, add these findings to our file, what is outdated or contradicted, which decisions or parts of a design have evidence and which are assumptions, or what a new result changes. Not for raw notes (xnm-qualitative-analysis), one question from several sources (xnm-research-synthesis), judging a conclusion (xnm-research-review) or writing requirements (xnm-requirements-analysis).
+> Keep what a project has learned in its own Excel, CSV or JSON files and use it again: evidence, insights, decisions, predictions and the requirements that rest on them. Use for what do we already know, add these findings to our file, what is outdated or contradicted, can we still use this old study, which decisions or parts of a design have evidence and which are assumptions, or what a new result changes. Not for raw notes (xnm-qualitative-analysis), one question from several sources (xnm-research-synthesis), judging a conclusion (xnm-research-review) or writing requirements (xnm-requirements-analysis).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -119,7 +119,7 @@ No Python: read the tables and say that nothing was checked by script.
 - **Evidence against the design can be a finding.** Its level comes from what happens to the user, as with every finding; how sure the evidence is goes under Confidence. A weak entry gives a question, not a fault.
 - **No evidence does not lower a finding.** A button that cannot be reached is wrong without a study. Research does not outvote a standard for access or safety either.
 - **A choice against research can be right.** If a decision on record says why, quote it and do not open it again without something new.
-- Costly or hard to undo, and an assumption: say what would sink it and the smallest check (`opportunity-tree.md` in the references of `xnm-discovery-plan`), or let it be released with a prediction (`prediction-and-result.md` in the references of `xnm-design-decision-record`). Small and easily undone: go on.
+- Costly or hard to undo, and an assumption: say what would sink it and the smallest check (`opportunity-tree.md` in the references of `xnm-discovery-plan`), and hold the release until the least evidence for such a choice is there (`enough-evidence.md`, same place). A prediction (`prediction-and-result.md` in the references of `xnm-design-decision-record`) goes with it and does not replace it. Small and easily undone: go on.
 
 ## 5. Where it stands
 | Work | Place |

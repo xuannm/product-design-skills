@@ -24,7 +24,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 ## Inputs
 - The goals the roadmap serves (`xnm-ux-strategy`, product goals).
 - Inputs to sort: research findings, audit findings, support themes, requests from other teams, technical debt in the experience.
-- The scope: the whole product, the UX field, or one specialty such as research or content.
+- The scope: the whole product, the UX field, or one specialty such as content. Which research comes first: `research-programme.md` in the references of `xnm-discovery-plan`.
 - Who must agree to it.
 
 ## Process

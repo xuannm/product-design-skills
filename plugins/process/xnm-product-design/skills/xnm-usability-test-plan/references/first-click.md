@@ -43,7 +43,7 @@ It does not fit when the way in lies behind something a picture does not show: a
 
 - A heat map shows where, not how many. Give the numbers with it, and never colour alone.
 - No general pass mark. Set the limit before the test by what a wrong start costs, or compare with the present version.
-- Two versions: compare with `ux_stats.py compare-rates`. "Not shown" is not "the same".
+- Two versions: different people `ux_stats.py compare-rates`, the same people `paired-rates`. "Not shown" is not "the same".
 - Look at the task before blaming the page: did a word in it lead there?
 
 **Report** for each task: the task word for word, the picture with the right areas, n, share with interval, the two most frequent wrong places with what people expected there, one change, and what the test cannot say.

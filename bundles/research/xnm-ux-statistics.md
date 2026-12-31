@@ -46,7 +46,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
    |---|---|---|
    | Different people per version | N-1 two-proportion test; Fisher exact when fewer than one person is expected in a cell | Two-sample t-test (on log time for durations) |
    | Same people on both versions | McNemar test | Paired t-test |
-   | More than two versions | Test the planned pairs only, or correct for multiple comparisons (Holm: `references/judging-results.md`) | The same |
+   | More than two versions | Test the planned pairs only. One main pair named beforehand needs no correction; several of equal rank do (Holm: `references/judging-results.md`) | The same |
 5. **Calculate with the script,** so that the same data gives the same figures each time:
    | Wanted | `python scripts/ux_stats.py …` |
    |---|---|

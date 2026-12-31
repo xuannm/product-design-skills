@@ -394,7 +394,7 @@ Read for "what does this change touch", "how do we move from old to new", "may I
 | a new token, part, property with a default as before | addition |
 | corrected value, same purpose | small; look at contrast and layout |
 | name, property, value of a property taken away or renamed | **breaks** |
-| other default, other behaviour, other height | **breaks**, also when the name stays and the picture is alike |
+| other default, other behaviour, other height | **breaks**, also when the name stays and the picture is alike. A repair of what contradicted the written contract: `living-system.md`, part 1 |
 
 A change of behaviour that looks the same is the most dangerous: no tool shows it and people stumble over it.
 

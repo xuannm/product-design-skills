@@ -89,7 +89,7 @@ Load (NASA-TLX), overview, noticing, or getting back after an interruption is to
 One full session with someone outside the team, never skipped. It tests the test, not the design: fix tasks, prototype and timing, and leave its data out of the results.
 
 ## Step 5: Analyse and report
-Results are there: read `references/analysing.md` for the steps, the rating of severity and the report. In short: check the data and name what is missing before any result; qualitative, a list of problems with severity and "4 of 6", no percentages; mixed, each phase by its own rules; quantitative, each measure with its interval from `xnm-ux-statistics`, and a task passes only when the interval clears the threshold. Tie the results to earlier audit findings, state who was not tested, and never say that a design "meets" a standard whose procedure was not followed.
+Results are there: read `references/analysing.md` for the steps, the rating of severity and the report. In short: check the data and name what is missing before any result; qualitative, a list of problems with severity and "4 of 6", no percentages; mixed, each phase by its own rules; quantitative, each measure with its interval from `xnm-ux-statistics`, and a task passes only when the interval clears the threshold (two designs: by the rule agreed in the plan). Tie the results to earlier audit findings, state who was not tested, and never say that a design "meets" a standard whose procedure was not followed.
 
 **Sources:** a handful of people in rounds: Jakob Nielsen, "Why You Only Need to Test with 5 Users" (2000); about 40 for figures: Raluca Budiu and Kate Moran, "How Many Participants for Quantitative Usability Studies" (2021), both Nielsen Norman Group.
 
@@ -122,7 +122,7 @@ If the designer moderated, or the versions got unequal help, or people were unus
 
 ## Quantitative
 1. Compute each measure per task with `xnm-ux-statistics` and its script: success rate and its confidence interval, time as a geometric mean or median with its interval, ratings as a mean with its interval.
-2. Compare with the criteria written in the plan. A task passes only when the interval, not just the point estimate, clears the threshold; otherwise the result is "not shown".
+2. Compare with the criteria written in the plan. A task passes only when the interval, not just the point estimate, clears the threshold; otherwise the result is "not shown". Two designs compared: the rule agreed in the plan decides (`comparing-designs.md`, part 5); say beside it when the interval still allows less than the difference that decides.
 3. Charts: success and time per task with the interval and the threshold line.
 4. Explain numbers with observations where they exist, without counting the qualitative participants in.
 
@@ -273,7 +273,7 @@ It does not fit when the way in lies behind something a picture does not show: a
 
 - A heat map shows where, not how many. Give the numbers with it, and never colour alone.
 - No general pass mark. Set the limit before the test by what a wrong start costs, or compare with the present version.
-- Two versions: compare with `ux_stats.py compare-rates`. "Not shown" is not "the same".
+- Two versions: different people `ux_stats.py compare-rates`, the same people `paired-rates`. "Not shown" is not "the same".
 - Look at the task before blaming the page: did a word in it lead there?
 
 **Report** for each task: the task word for word, the picture with the right areas, n, share with interval, the two most frequent wrong places with what people expected there, one change, and what the test cannot say.

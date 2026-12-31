@@ -147,7 +147,7 @@ Opened in: <browser, sizes, themes, language> · Scenarios: <n passed of n>
 | BRC-40 | Nothing leads in the first view | observation | standard | note |  |
 | BRC-41 | Text does not stand out while a pointer rests on it | measured | standard | major | WCAG 2.2, 1.4.3, in the state under a pointer |
 | BRC-42 | A heading level is left out | measured | standard | minor | related to WCAG 2.2, 1.3.1; technique G141. No criterion by itself |
-| BRC-43 | Text to be read is very small | measured | standard | major | none; the limit of 11 CSS pixels is set here and can be changed by the project |
+| BRC-43 | Text to be read is very small | measured | standard | major | none; the limit of 12 CSS pixels is set here (TYPO-03) and can be changed by the project |
 | BRC-44 | Letters filled with a gradient | observation | standard | note |  |
 | BRC-45 | A box with a coloured stripe at one side | observation | standard | note |  |
 | BRC-46 | Boxes in boxes in boxes | observation | standard | note |  |
@@ -188,7 +188,7 @@ The numbers stand in `scripts/checks.json` under `limits`, not in the code. A pr
 | Name | Check | Limit | Unit | From |
 |---|---|---|---|---|
 | `target` | BRC-22 | 24 | CSS pixels | WCAG 2.2, 2.5.8 |
-| `text` | BRC-43 | 11 | CSS pixels | set here; no standard gives one |
+| `text` | BRC-43 | 12 | CSS pixels | TYPO-03 in `xnm-typography-system`; no standard gives one |
 | `line` | BRC-48 | 80 | letters in the widest line | WCAG 2.2, 1.4.8 (AAA); studies on screens found no one best length (Dyson 2004) |
 | `line_wide` | BRC-48 | 40 | letters, Chinese, Japanese, Korean | WCAG 2.2, 1.4.8 (AAA) |
 | `step` | BRC-49 | 1.1 | larger size divided by smaller | Judgement of this library; 14 and 16 are 1.14, 15 and 16 are 1.07 |
@@ -215,7 +215,7 @@ The same number is not right for every page:
 | Page | Usually changed |
 |---|---|
 | Dense tool, table, dashboard | `step` 1.05, or an exception with a reason: 12, 13 and 14 may each have a job; many hues in a chart are meant |
-| Article, help | `text` 14 to 16; `line` 75 |
+| Article, help | `text` 13, the size of its captions, which are measured too; `line` 75 |
 | Opening of a campaign | `title_low` 0.9 for short Latin titles without marks, after a look at each language |
 
 ## Results
@@ -238,13 +238,13 @@ One finding stands for one cause: the same check on the same component with the 
   "thresholds": {"target": 44, "target_source": "touch guideline of the project", "text": 12, "text_source": "type scale of the project"},
   "design": {"source": "tokens, version 3", "colors": ["#222222", "#ffffff"], "sizes": [14, 16, 20, 32], "fonts": ["Inter"], "spacing": [4, 8, 12, 16, 24, 40], "corners": [4, 8]},
   "levels": {"BRC-08": "minor"},
-  "exceptions": [{"check": "BRC-11", "where": "Terms", "reason": "brand colour until March", "by": "Ana, design lead"}],
+  "exceptions": [{"check": "BRC-26", "where": "Terms", "reason": "old button until March", "by": "Ana, design lead"}],
   "fixed_display": false
 }
 ```
 - `states` use the steps of `scenarios.md`. A state that cannot be reached is `blocked`.
 - `design` holds the lists of the project for BRC-59 to BRC-61. Give only those it has; without a list its check reads `not applicable`, never `pass`. Take the values from its tokens or variables, not from the page that is checked. Round pills and circles are no corner of the list.
-- `exceptions` need a reason and a person. They stay in the report.
+- `exceptions` need a reason and a person. They stay in the report. Contrast, keyboard and names below the agreed level are no exception: they stay faults (`rights-and-exceptions.md` in the references of `xnm-design-system-governance`, part 5).
 - `fixed_display` leaves out the tests for a small phone.
 - `data-check-ignore` on an element takes it out of the measurements. Say so when you use it.
 
@@ -264,7 +264,7 @@ One finding stands for one cause: the same check on the same component with the 
 | Sizes close together (BRC-49) | two families, whose equal sizes look unequal | why the step is small |
 | Heading and rank (BRC-50) | a heading told apart by weight, colour or capitals | parts of a page that stand for themselves without `section` or `article` |
 | Letters, lines, titles (BRC-48, 51 to 55) | headings and tables for length; short labels for capitals; stacked Vietnamese capitals get a higher limit | how the face itself runs: by eye |
-| Link and hint (BRC-57, 58) | an underline, weight, sign or ground of its own; a hint hidden under a floating label | links on pictures |
+| Link and hint (BRC-57, 58) | an underline, weight, sign or ground of its own; a hint hidden under a floating label | links on pictures; whether a link without an underline also changes under pointer and focus (G183 asks for it): look |
 | Project lists (BRC-59 to 61) | whole pixels rounded; side margins, which the browser fills in by itself; drawings | a right value used for the wrong job; percentages and fluid sizes that fall between two steps |
 | Colours (BRC-62 to 64) | messages, figures, drawings; half transparent colours among twins | what a hue means; colours in pictures |
 | Room (BRC-68 to 70) | tables, frames that scroll, marks in a line | room that is meant to be tight |
@@ -366,7 +366,7 @@ The sum changes with the files. Evidence with another sum belongs to another ver
  "about": "The checks of page_check.py. kind: measured = the same page gives the same answer and a fault is a fault; observation = something to look at, never a fault by itself; engine = found by axe-core. level: the severity when nothing else is known; a project can change it. set: the smallest profile that holds the check. limits: the numbers the checks compare with, kept here and not in the code; a project sets its own under thresholds.",
  "limits": {
   "target": {"value": 24, "unit": "CSS pixels", "source": "WCAG 2.2, 2.5.8"},
-  "text": {"value": 11, "unit": "CSS pixels", "source": "set here; no standard gives one"},
+  "text": {"value": 12, "unit": "CSS pixels", "source": "TYPO-03 in xnm-typography-system; no standard gives one"},
   "line": {"value": 80, "unit": "letters in the widest line", "source": "WCAG 2.2, 1.4.8 (AAA); studies on screens found no one best length (Dyson 2004)"},
   "line_wide": {"value": 40, "unit": "letters, Chinese, Japanese, Korean", "source": "WCAG 2.2, 1.4.8 (AAA)"},
   "step": {"value": 1.1, "unit": "larger size divided by smaller", "source": "Judgement of this library; 14 and 16 are 1.14, 15 and 16 are 1.07"},
@@ -432,7 +432,7 @@ The sum changes with the files. Evidence with another sum belongs to another ver
   "BRC-40": {"name": "Nothing leads in the first view", "area": "layout", "kind": "observation", "level": "note", "set": "standard", "fix": "Decide what comes first and lower the rest before raising it.", "again": "Look from far away: what is seen first?"},
   "BRC-41": {"name": "Text does not stand out while a pointer rests on it", "area": "contrast", "kind": "measured", "level": "major", "set": "standard", "standard": "WCAG 2.2, 1.4.3, in the state under a pointer", "fix": "Change text and ground together in :hover, and measure the pair.", "again": "Rest the pointer on it and measure the same text."},
   "BRC-42": {"name": "A heading level is left out", "area": "accessibility", "kind": "measured", "level": "minor", "set": "standard", "standard": "related to WCAG 2.2, 1.3.1; technique G141. No criterion by itself", "fix": "Give the heading the next level and set its size in the style.", "again": "Read the list of headings in their order."},
-  "BRC-43": {"name": "Text to be read is very small", "area": "text", "kind": "measured", "level": "major", "set": "standard", "standard": "none; the limit of 11 CSS pixels is set here and can be changed by the project", "fix": "Raise the size, and take text out if the room is not there.", "again": "Read it at the same size of window, without coming closer.", "limits": ["text"]},
+  "BRC-43": {"name": "Text to be read is very small", "area": "text", "kind": "measured", "level": "major", "set": "standard", "standard": "none; the limit of 12 CSS pixels is set here (TYPO-03) and can be changed by the project", "fix": "Raise the size, and take text out if the room is not there.", "again": "Read it at the same size of window, without coming closer.", "limits": ["text"]},
   "BRC-44": {"name": "Letters filled with a gradient", "area": "look alike", "kind": "observation", "level": "note", "set": "standard", "fix": "One colour; let size and words carry the title. GEN-05 in xnm-visual-design-review.", "again": "Which sentence of the brief explains it?"},
   "BRC-45": {"name": "A box with a coloured stripe at one side", "area": "look alike", "kind": "observation", "level": "note", "set": "standard", "fix": "Leave the stripe out, or put a sign and a word where the state matters.", "again": "Cover the stripe: what is no longer known?"},
   "BRC-46": {"name": "Boxes in boxes in boxes", "area": "look alike", "kind": "observation", "level": "note", "set": "standard", "fix": "Keep one container; separate inside it by headings, room and lines. GEN-02 in xnm-visual-design-review.", "again": "Take a frame away: is anything unclear?"},
@@ -442,7 +442,7 @@ The sum changes with the files. Evidence with another sum belongs to another ver
   "BRC-50": {"name": "The look of a heading does not fit its rank", "area": "type and scale", "kind": "observation", "level": "note", "set": "standard", "standard": "related to WCAG 2.2, 1.3.1", "fix": "Set the size by rank within one part of the page, or correct the level.", "again": "Read only the headings: is the order seen?"},
   "BRC-51": {"name": "A longer text stands in capitals", "area": "text", "kind": "observation", "level": "note", "set": "standard", "fix": "Sentence case; capitals for a short label only.", "again": "Read it aloud at your usual speed.", "limits": ["capitals"]},
   "BRC-52": {"name": "The room between letters does not fit the size", "area": "text", "kind": "observation", "level": "note", "set": "standard", "fix": "Running text: none. Titles: a little tighter, by eye. Joined scripts such as Arabic: never.", "again": "Look at r n and at c l: do they stay two letters?", "limits": ["loose", "tight", "tight_title"]},
-  "BRC-53": {"name": "A narrow text is set to both edges", "area": "text", "kind": "observation", "level": "note", "set": "standard", "standard": "related to WCAG 2.2, 1.4.8 (AAA)", "fix": "Align at the start, or turn on hyphens and give it more width.", "again": "Squint: do white rivers run through it?", "limits": ["justified"]},
+  "BRC-53": {"name": "A narrow text is set to both edges", "area": "text", "kind": "observation", "level": "note", "set": "standard", "standard": "related to WCAG 2.2, 1.4.8 (AAA)", "fix": "Align at the start. Only in a long article: turn on hyphens and give it more width.", "again": "Squint: do white rivers run through it?", "limits": ["justified"]},
   "BRC-54": {"name": "The lines of a title stand too close or too far apart", "area": "text", "kind": "observation", "level": "note", "set": "standard", "fix": "About 1.1 to 1.25 for Latin titles; more where marks are stacked, as in Vietnamese capitals.", "again": "Do the lines read as one title without touching?", "limits": ["title_low", "title_marks", "title_high"]},
   "BRC-55": {"name": "A longer text is centred", "area": "text", "kind": "observation", "level": "note", "set": "standard", "fix": "Align it at the start; centre up to three lines.", "again": "Does the eye find the start of each line?", "limits": ["centred"]},
   "BRC-56": {"name": "The text in a field is small on a phone", "area": "text", "kind": "observation", "level": "note", "set": "standard", "fix": "16 pixels in fields on phones: some browsers enlarge the page when a smaller one gets the focus.", "again": "Tap the field on a phone.", "limits": ["field_text"]},

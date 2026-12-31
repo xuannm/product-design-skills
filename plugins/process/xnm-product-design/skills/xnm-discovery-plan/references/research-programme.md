@@ -51,7 +51,7 @@ It depends on what a mistake would do and whether anybody would notice it, not o
 | Choice of method, measured comparison, experiment, scales, joining several studies, new markets | researcher or analyst | a second reader for costly decisions |
 | Children, illness, debts, violence, people who depend on us, risk of harm | experienced researcher, with whoever is responsible for protection and data | rules agreed before anybody is invited |
 
-- The maker of a design may test it, says so, and does not read the notes alone.
+- The maker of a design may hold a usability test that looks for faults in a draft, says so, and does not read the notes alone. A concept test or a comparison is held by somebody else.
 - Errors of a beginner that nobody sees in the report: leading questions, the wrong people, the first idea confirmed. So look at the plan and at two recordings, not at the slides.
 - A researcher who only approves plans becomes a bottleneck. Lower rows are checked by sample.
 

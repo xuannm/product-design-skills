@@ -87,7 +87,7 @@ Load (NASA-TLX), overview, noticing, or getting back after an interruption is to
 One full session with someone outside the team, never skipped. It tests the test, not the design: fix tasks, prototype and timing, and leave its data out of the results.
 
 ## Step 5: Analyse and report
-Results are there: read `references/analysing.md` for the steps, the rating of severity and the report. In short: check the data and name what is missing before any result; qualitative, a list of problems with severity and "4 of 6", no percentages; mixed, each phase by its own rules; quantitative, each measure with its interval from `xnm-ux-statistics`, and a task passes only when the interval clears the threshold. Tie the results to earlier audit findings, state who was not tested, and never say that a design "meets" a standard whose procedure was not followed.
+Results are there: read `references/analysing.md` for the steps, the rating of severity and the report. In short: check the data and name what is missing before any result; qualitative, a list of problems with severity and "4 of 6", no percentages; mixed, each phase by its own rules; quantitative, each measure with its interval from `xnm-ux-statistics`, and a task passes only when the interval clears the threshold (two designs: by the rule agreed in the plan). Tie the results to earlier audit findings, state who was not tested, and never say that a design "meets" a standard whose procedure was not followed.
 
 **Sources:** a handful of people in rounds: Jakob Nielsen, "Why You Only Need to Test with 5 Users" (2000); about 40 for figures: Raluca Budiu and Kate Moran, "How Many Participants for Quantitative Usability Studies" (2021), both Nielsen Norman Group.
 

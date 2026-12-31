@@ -49,7 +49,7 @@
 | BRC-40 | Nothing leads in the first view | observation | standard | note |  |
 | BRC-41 | Text does not stand out while a pointer rests on it | measured | standard | major | WCAG 2.2, 1.4.3, in the state under a pointer |
 | BRC-42 | A heading level is left out | measured | standard | minor | related to WCAG 2.2, 1.3.1; technique G141. No criterion by itself |
-| BRC-43 | Text to be read is very small | measured | standard | major | none; the limit of 11 CSS pixels is set here and can be changed by the project |
+| BRC-43 | Text to be read is very small | measured | standard | major | none; the limit of 12 CSS pixels is set here (TYPO-03) and can be changed by the project |
 | BRC-44 | Letters filled with a gradient | observation | standard | note |  |
 | BRC-45 | A box with a coloured stripe at one side | observation | standard | note |  |
 | BRC-46 | Boxes in boxes in boxes | observation | standard | note |  |
@@ -90,7 +90,7 @@ The numbers stand in `scripts/checks.json` under `limits`, not in the code. A pr
 | Name | Check | Limit | Unit | From |
 |---|---|---|---|---|
 | `target` | BRC-22 | 24 | CSS pixels | WCAG 2.2, 2.5.8 |
-| `text` | BRC-43 | 11 | CSS pixels | set here; no standard gives one |
+| `text` | BRC-43 | 12 | CSS pixels | TYPO-03 in `xnm-typography-system`; no standard gives one |
 | `line` | BRC-48 | 80 | letters in the widest line | WCAG 2.2, 1.4.8 (AAA); studies on screens found no one best length (Dyson 2004) |
 | `line_wide` | BRC-48 | 40 | letters, Chinese, Japanese, Korean | WCAG 2.2, 1.4.8 (AAA) |
 | `step` | BRC-49 | 1.1 | larger size divided by smaller | Judgement of this library; 14 and 16 are 1.14, 15 and 16 are 1.07 |
@@ -117,7 +117,7 @@ The same number is not right for every page:
 | Page | Usually changed |
 |---|---|
 | Dense tool, table, dashboard | `step` 1.05, or an exception with a reason: 12, 13 and 14 may each have a job; many hues in a chart are meant |
-| Article, help | `text` 14 to 16; `line` 75 |
+| Article, help | `text` 13, the size of its captions, which are measured too; `line` 75 |
 | Opening of a campaign | `title_low` 0.9 for short Latin titles without marks, after a look at each language |
 
 ## Results
@@ -140,13 +140,13 @@ One finding stands for one cause: the same check on the same component with the 
   "thresholds": {"target": 44, "target_source": "touch guideline of the project", "text": 12, "text_source": "type scale of the project"},
   "design": {"source": "tokens, version 3", "colors": ["#222222", "#ffffff"], "sizes": [14, 16, 20, 32], "fonts": ["Inter"], "spacing": [4, 8, 12, 16, 24, 40], "corners": [4, 8]},
   "levels": {"BRC-08": "minor"},
-  "exceptions": [{"check": "BRC-11", "where": "Terms", "reason": "brand colour until March", "by": "Ana, design lead"}],
+  "exceptions": [{"check": "BRC-26", "where": "Terms", "reason": "old button until March", "by": "Ana, design lead"}],
   "fixed_display": false
 }
 ```
 - `states` use the steps of `scenarios.md`. A state that cannot be reached is `blocked`.
 - `design` holds the lists of the project for BRC-59 to BRC-61. Give only those it has; without a list its check reads `not applicable`, never `pass`. Take the values from its tokens or variables, not from the page that is checked. Round pills and circles are no corner of the list.
-- `exceptions` need a reason and a person. They stay in the report.
+- `exceptions` need a reason and a person. They stay in the report. Contrast, keyboard and names below the agreed level are no exception: they stay faults (`rights-and-exceptions.md` in the references of `xnm-design-system-governance`, part 5).
 - `fixed_display` leaves out the tests for a small phone.
 - `data-check-ignore` on an element takes it out of the measurements. Say so when you use it.
 
@@ -166,7 +166,7 @@ One finding stands for one cause: the same check on the same component with the 
 | Sizes close together (BRC-49) | two families, whose equal sizes look unequal | why the step is small |
 | Heading and rank (BRC-50) | a heading told apart by weight, colour or capitals | parts of a page that stand for themselves without `section` or `article` |
 | Letters, lines, titles (BRC-48, 51 to 55) | headings and tables for length; short labels for capitals; stacked Vietnamese capitals get a higher limit | how the face itself runs: by eye |
-| Link and hint (BRC-57, 58) | an underline, weight, sign or ground of its own; a hint hidden under a floating label | links on pictures |
+| Link and hint (BRC-57, 58) | an underline, weight, sign or ground of its own; a hint hidden under a floating label | links on pictures; whether a link without an underline also changes under pointer and focus (G183 asks for it): look |
 | Project lists (BRC-59 to 61) | whole pixels rounded; side margins, which the browser fills in by itself; drawings | a right value used for the wrong job; percentages and fluid sizes that fall between two steps |
 | Colours (BRC-62 to 64) | messages, figures, drawings; half transparent colours among twins | what a hue means; colours in pictures |
 | Room (BRC-68 to 70) | tables, frames that scroll, marks in a line | room that is meant to be tight |
