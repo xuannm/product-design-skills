@@ -36,7 +36,7 @@ After saving, deleting or sending, a person sees where it stands as far as that 
 
 ## Process
 1. **Rank the content** of each screen; small windows show it in that order.
-2. **Find the breakpoints from the content.** Widen and narrow the design until it breaks (lines too long or short, items wrapping badly, tables overflowing) and place a breakpoint there. Then align these with the product's window classes.
+2. **Find the breakpoints from the content.** Widen and narrow the design until it breaks (lines too long or short, items wrapping badly, tables overflowing) and place a breakpoint there. Then align these with the product's window classes. A composition often breaks before the content does: what leads, what stands beside what, weight and rhythm, and how the widths between look, by `adapting.md` in the references of `xnm-visual-hierarchy-design`.
 3. **Choose how each region adapts:**
    | Technique | What happens | Typical use |
    |---|---|---|
