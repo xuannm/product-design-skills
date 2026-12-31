@@ -1,6 +1,6 @@
 # xnm-browser-check
 
-> Open a prototype or web page in a real browser: pictures at several sizes, a click through its flows, and measured cut text, overlaps, contrast, names, keyboard, motion, longer languages and dark mode. Use to see whether an HTML prototype or page works, or whether earlier faults are gone. Not for taste (xnm-visual-design-review), a full accessibility review (xnm-accessibility-review), Figma geometry (xnm-ui-pixel-qa), a rehearsal for a user test (xnm-prototype-test-readiness), building it (xnm-figma-to-prototype) or a build against its design (xnm-design-build-parity).
+> Open a prototype or web page in a real browser: pictures at several sizes, a click through its flows, and measured cut text, overlaps, contrast, names, keyboard, motion, type, colours, spacing, longer languages and dark mode. Use to see whether an HTML prototype or page works, or whether earlier faults are gone. Not for taste (xnm-visual-design-review), a full accessibility review (xnm-accessibility-review), Figma geometry (xnm-ui-pixel-qa), a rehearsal for a user test (xnm-prototype-test-readiness), building it (xnm-figma-to-prototype) or a build against its design (xnm-design-build-parity).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -35,7 +35,9 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 | "Show it at mobile and desktop", "render at 1440x900" | `scripts/page_run.py` with `--view`, no scenario | findings nobody asked for |
 | "Any visual faults", "is text cut", "check it before handover" | `scripts/page_check.py`; one question with `--only` | a scenario, unless a state has to be reached first |
 | "Is the contrast fine", "does the keyboard work", "dark mode" | `scripts/page_check.py --only` with those checks, `--theme dark` | the other areas |
-| "Does it look like a template" | `scripts/page_check.py --only BRC-40,BRC-44,BRC-45,BRC-46,BRC-47` to find the places, then `xnm-visual-design-review` to judge them | calling a pattern a fault |
+| "Does it look like a template" | `scripts/page_check.py --only BRC-40,BRC-44,BRC-45,BRC-46,BRC-47,BRC-65,BRC-66,BRC-67` to find the places, then `xnm-visual-design-review` to judge them | calling a pattern a fault |
+| "Are the sizes, line lengths, colours and distances right" | `scripts/page_check.py --only` with BRC-48 to 56, 62 to 64, 68 to 71; for a dense tool or a campaign first the limits in `references/checks.md` | calling a limit that is a judgement a fault |
+| "Does it keep to our tokens" | the lists of the project under `design` in the configuration, then BRC-59 to 61 | lists guessed from the page itself |
 | "Are the faults from last time gone" | `scripts/page_check.py --retest <report.json>` in the same sizes | new improvements |
 | "Before and after side by side" | `scripts/beside.py` with the pictures of two runs | a verdict: a changed picture is not a better one |
 | "Fix what is broken" | check, change, check again, as under "Correcting" | a redesign |
@@ -96,7 +98,7 @@ Opened in: <browser, sizes, themes, language> · Scenarios: <n passed of n>
 
 # The checks
 
-**Contents:** Catalogue · Results · Configuration of a project · Where a measurement can be wrong · Adding to this
+**Contents:** Catalogue · Limits · Results · Configuration of a project · Where a measurement can be wrong · Adding to this
 
 ## Catalogue
 `scripts/checks.json` is the source of this table; it also holds how to fix and how to test again.
@@ -150,10 +152,71 @@ Opened in: <browser, sizes, themes, language> · Scenarios: <n passed of n>
 | BRC-45 | A box with a coloured stripe at one side | observation | standard | note |  |
 | BRC-46 | Boxes in boxes in boxes | observation | standard | note |  |
 | BRC-47 | Equal blocks, each a small picture above a heading | observation | standard | note |  |
+| BRC-48 | Lines of a text are very long | observation | standard | note |  |
+| BRC-49 | Two sizes of letters are too near to tell apart | observation | standard | note |  |
+| BRC-50 | The look of a heading does not fit its rank | observation | standard | note | related to WCAG 2.2, 1.3.1 |
+| BRC-51 | A longer text stands in capitals | observation | standard | note |  |
+| BRC-52 | The room between letters does not fit the size | observation | standard | note |  |
+| BRC-53 | A narrow text is set to both edges | observation | standard | note | related to WCAG 2.2, 1.4.8 (AAA) |
+| BRC-54 | The lines of a title stand too close or too far apart | observation | standard | note |  |
+| BRC-55 | A longer text is centred | observation | standard | note |  |
+| BRC-56 | The text in a field is small on a phone | observation | standard | note |  |
+| BRC-57 | Only colour tells a link from its sentence | measured | standard | minor | WCAG 2.2, 1.4.1; technique G183 names 3:1 between the two texts |
+| BRC-58 | The hint in a field is too pale | measured | standard | major | WCAG 2.2, 1.4.3 |
+| BRC-59 | A colour that the project does not have | measured | standard | minor | the project's own list, design.colors |
+| BRC-60 | A size or typeface that the project does not have | measured | standard | minor | the project's own list, design.sizes and design.fonts |
+| BRC-61 | A distance or corner that the project does not have | measured | standard | minor | the project's own list, design.spacing and design.corners |
+| BRC-62 | Two colours with one job cannot be told apart | observation | standard | note |  |
+| BRC-63 | Many strong hues | observation | standard | note |  |
+| BRC-64 | Grey letters on a coloured ground | observation | standard | note |  |
+| BRC-65 | A gradient from violet to blue or pink as a ground | observation | standard | note |  |
+| BRC-66 | A coloured glow around a box | observation | standard | note |  |
+| BRC-67 | A small label in capitals above heading after heading | observation | standard | note |  |
+| BRC-68 | Text nearly touches the side of its box | observation | standard | note |  |
+| BRC-69 | Text runs to the edge of the window | observation | standard | note |  |
+| BRC-70 | Headings have as much room below as above | observation | standard | note |  |
+| BRC-71 | Several filled buttons of one look side by side | observation | standard | note |  |
+| BRC-72 | Things jump while a pointer rests on something | measured | standard | minor |  |
 
 - **measured**: the same page gives the same answer. **observation**: something to look at, never a fault by itself. **engine**: found by axe-core 4, given with `--axe`; without it the check reads `unverified`.
 - **comprehensive** at the depth Deep, **standard** for a normal check, **quick** for a first idea. Comprehensive adds more sizes, reduced motion, text at 200 %, longer texts and Vietnamese letters, both simulated.
 - The level is a starting point. The project can change it, and a fault on a control named under `primary` weighs one step more. A standard is named where one applies; meeting it and mattering to the user are two questions.
+
+## Limits
+The numbers stand in `scripts/checks.json` under `limits`, not in the code. A project sets its own by the same name under `thresholds`, with `<name>_source`. A limit from a standard is a line; one that is a judgement only says where to look.
+
+| Name | Check | Limit | Unit | From |
+|---|---|---|---|---|
+| `target` | BRC-22 | 24 | CSS pixels | WCAG 2.2, 2.5.8 |
+| `text` | BRC-43 | 11 | CSS pixels | set here; no standard gives one |
+| `line` | BRC-48 | 80 | letters in the widest line | WCAG 2.2, 1.4.8 (AAA); studies on screens found no one best length (Dyson 2004) |
+| `line_wide` | BRC-48 | 40 | letters, Chinese, Japanese, Korean | WCAG 2.2, 1.4.8 (AAA) |
+| `step` | BRC-49 | 1.1 | larger size divided by smaller | Judgement of this library; 14 and 16 are 1.14, 15 and 16 are 1.07 |
+| `capitals` | BRC-51 | 40 | letters | Judgement of this library; reading capitals is slower (Tinker 1963) |
+| `loose` | BRC-52 | 0.05 | of the size | Judgement of this library; text spacing set by the reader (WCAG 1.4.12) is another matter |
+| `tight` | BRC-52 | 0.02 | of the size, below none | Judgement of this library |
+| `tight_title` | BRC-52 | 0.05 | of the size, below none | Judgement of this library; optical-setting.md in xnm-typography-system |
+| `justified` | BRC-53 | 60 | letters in the widest line | Judgement of this library, after Bringhurst: narrow justified text tears open |
+| `title_low` | BRC-54 | 1.0 | line height by size | Judgement of this library |
+| `title_marks` | BRC-54 | 1.15 | line height by size | Judgement of this library, from marks measured in six faces: other-scripts.md in xnm-typography-system |
+| `title_high` | BRC-54 | 1.4 | line height by size | Judgement of this library |
+| `centred` | BRC-55 | 3 | lines | Judgement of this library |
+| `field_text` | BRC-56 | 16 | CSS pixels | behaviour of Safari on iPhone |
+| `link` | BRC-57 | 3 | contrast between the two texts | WCAG technique G183 |
+| `hint` | BRC-58 | 4.5 | contrast | WCAG 2.2, 1.4.3 |
+| `twins` | BRC-62 | 0.012 | distance in OKLab | Judgement of this library; about half of what is just seen side by side |
+| `hues` | BRC-63 | 4 | families of hue | Judgement of this library |
+| `cramped` | BRC-68 | 0.5 | of the size of the letters | Judgement of this library |
+| `edge_small` | BRC-69 | 12 | CSS pixels, windows up to 480 | Judgement of this library |
+| `edge_large` | BRC-69 | 16 | CSS pixels | Judgement of this library |
+| `jump` | BRC-72 | 1 | CSS pixels | what can be seen |
+
+The same number is not right for every page:
+| Page | Usually changed |
+|---|---|
+| Dense tool, table, dashboard | `step` 1.05, or an exception with a reason: 12, 13 and 14 may each have a job; many hues in a chart are meant |
+| Article, help | `text` 14 to 16; `line` 75 |
+| Opening of a campaign | `title_low` 0.9 for short Latin titles without marks, after a look at each language |
 
 ## Results
 `pass`, `fail`, `warning` (look at it), `inconclusive` (cannot be measured here), `not applicable`, `skipped`, `blocked` (the state did not come up), `unverified` (something needed is missing). Only `pass` is a pass.
@@ -173,12 +236,14 @@ One finding stands for one cause: the same check on the same component with the 
   "dialogs": [{"open": {"role": "button", "name": "Delete"}}],
   "stretch": ["long", "vietnamese", "large-text", "rtl"],
   "thresholds": {"target": 44, "target_source": "touch guideline of the project", "text": 12, "text_source": "type scale of the project"},
+  "design": {"source": "tokens, version 3", "colors": ["#222222", "#ffffff"], "sizes": [14, 16, 20, 32], "fonts": ["Inter"], "spacing": [4, 8, 12, 16, 24, 40], "corners": [4, 8]},
   "levels": {"BRC-08": "minor"},
   "exceptions": [{"check": "BRC-11", "where": "Terms", "reason": "brand colour until March", "by": "Ana, design lead"}],
   "fixed_display": false
 }
 ```
 - `states` use the steps of `scenarios.md`. A state that cannot be reached is `blocked`.
+- `design` holds the lists of the project for BRC-59 to BRC-61. Give only those it has; without a list its check reads `not applicable`, never `pass`. Take the values from its tokens or variables, not from the page that is checked. Round pills and circles are no corner of the list.
 - `exceptions` need a reason and a person. They stay in the report.
 - `fixed_display` leaves out the tests for a small phone.
 - `data-check-ignore` on an element takes it out of the measurements. Say so when you use it.
@@ -196,7 +261,16 @@ One finding stands for one cause: the same check on the same component with the 
 | Under a pointer | disabled controls, touch screens, text that is too pale without a pointer (BRC-11 says that once) | what a pointer opens elsewhere on the page; more than 60 kinds of things |
 | Heading levels | going back up by several levels, hidden headings, the level the page begins with | whether a heading says what follows |
 | Small text | short marks are only something to look at; raised numbers, drawings | distance, eyesight and the real size on a device |
-| Look alike (BRC-44 to 47) | quotations, messages and chosen rows with a stripe; two boxes deep; a dialog or the frame of the page; blocks to choose from, or with photographs | whether the brief gives a reason. Never a fault: judge each with `xnm-visual-design-review` |
+| Sizes close together (BRC-49) | two families, whose equal sizes look unequal | why the step is small |
+| Heading and rank (BRC-50) | a heading told apart by weight, colour or capitals | parts of a page that stand for themselves without `section` or `article` |
+| Letters, lines, titles (BRC-48, 51 to 55) | headings and tables for length; short labels for capitals; stacked Vietnamese capitals get a higher limit | how the face itself runs: by eye |
+| Link and hint (BRC-57, 58) | an underline, weight, sign or ground of its own; a hint hidden under a floating label | links on pictures |
+| Project lists (BRC-59 to 61) | whole pixels rounded; side margins, which the browser fills in by itself; drawings | a right value used for the wrong job; percentages and fluid sizes that fall between two steps |
+| Colours (BRC-62 to 64) | messages, figures, drawings; half transparent colours among twins | what a hue means; colours in pictures |
+| Room (BRC-68 to 70) | tables, frames that scroll, marks in a line | room that is meant to be tight |
+| Filled buttons (BRC-71) | lists, bars, groups, tabs, switches | equal choices that are meant: then all is well |
+| Things that jump (BRC-72) | what lies above the page, a rise by transform | what a click moves |
+| Look alike (BRC-44 to 47, 65 to 67) | quotations, messages and chosen rows with a stripe; two boxes deep; a dialog or the frame of the page; blocks to choose from, or with photographs | whether the brief gives a reason. Never a fault: judge each with `xnm-visual-design-review` |
 | Equals that differ | fewer than four of a kind, more than one that differs | why |
 
 A simulated language shows where text has no room. It says nothing about a translation.
@@ -289,7 +363,32 @@ The sum changes with the files. Evidence with another sum belongs to another ver
 ## File: `scripts/checks.json`
 
 {
- "about": "The checks of page_check.py. kind: measured = the same page gives the same answer and a fault is a fault; observation = something to look at, never a fault by itself; engine = found by axe-core. level: the severity when nothing else is known; a project can change it. set: the smallest profile that holds the check.",
+ "about": "The checks of page_check.py. kind: measured = the same page gives the same answer and a fault is a fault; observation = something to look at, never a fault by itself; engine = found by axe-core. level: the severity when nothing else is known; a project can change it. set: the smallest profile that holds the check. limits: the numbers the checks compare with, kept here and not in the code; a project sets its own under thresholds.",
+ "limits": {
+  "target": {"value": 24, "unit": "CSS pixels", "source": "WCAG 2.2, 2.5.8"},
+  "text": {"value": 11, "unit": "CSS pixels", "source": "set here; no standard gives one"},
+  "line": {"value": 80, "unit": "letters in the widest line", "source": "WCAG 2.2, 1.4.8 (AAA); studies on screens found no one best length (Dyson 2004)"},
+  "line_wide": {"value": 40, "unit": "letters, Chinese, Japanese, Korean", "source": "WCAG 2.2, 1.4.8 (AAA)"},
+  "step": {"value": 1.1, "unit": "larger size divided by smaller", "source": "Judgement of this library; 14 and 16 are 1.14, 15 and 16 are 1.07"},
+  "capitals": {"value": 40, "unit": "letters", "source": "Judgement of this library; reading capitals is slower (Tinker 1963)"},
+  "loose": {"value": 0.05, "unit": "of the size", "source": "Judgement of this library; text spacing set by the reader (WCAG 1.4.12) is another matter"},
+  "tight": {"value": 0.02, "unit": "of the size, below none", "source": "Judgement of this library"},
+  "tight_title": {"value": 0.05, "unit": "of the size, below none", "source": "Judgement of this library; optical-setting.md in xnm-typography-system"},
+  "justified": {"value": 60, "unit": "letters in the widest line", "source": "Judgement of this library, after Bringhurst: narrow justified text tears open"},
+  "title_low": {"value": 1.0, "unit": "line height by size", "source": "Judgement of this library"},
+  "title_marks": {"value": 1.15, "unit": "line height by size", "source": "Judgement of this library, from marks measured in six faces: other-scripts.md in xnm-typography-system"},
+  "title_high": {"value": 1.4, "unit": "line height by size", "source": "Judgement of this library"},
+  "centred": {"value": 3, "unit": "lines", "source": "Judgement of this library"},
+  "field_text": {"value": 16, "unit": "CSS pixels", "source": "behaviour of Safari on iPhone"},
+  "link": {"value": 3, "unit": "contrast between the two texts", "source": "WCAG technique G183"},
+  "hint": {"value": 4.5, "unit": "contrast", "source": "WCAG 2.2, 1.4.3"},
+  "twins": {"value": 0.012, "unit": "distance in OKLab", "source": "Judgement of this library; about half of what is just seen side by side"},
+  "hues": {"value": 4, "unit": "families of hue", "source": "Judgement of this library"},
+  "cramped": {"value": 0.5, "unit": "of the size of the letters", "source": "Judgement of this library"},
+  "edge_small": {"value": 12, "unit": "CSS pixels, windows up to 480", "source": "Judgement of this library"},
+  "edge_large": {"value": 16, "unit": "CSS pixels", "source": "Judgement of this library"},
+  "jump": {"value": 1, "unit": "CSS pixels", "source": "what can be seen"}
+ },
  "checks": {
   "BRC-01": {"name": "The page scrolls sideways", "area": "layout", "kind": "measured", "level": "major", "set": "quick", "standard": "WCAG 2.2, 1.4.10 at a width of 320 CSS pixels", "fix": "Find the widest element named here and let it wrap, shrink or scroll inside its own frame.", "again": "Open the page at the same size and scroll sideways."},
   "BRC-02": {"name": "A control lies outside the reachable area", "area": "layout", "kind": "measured", "level": "critical", "set": "quick", "fix": "Let the area around it scroll, or keep room for it.", "again": "Try to reach and use the control at the same size."},
@@ -312,7 +411,7 @@ The sum changes with the files. Evidence with another sum belongs to another ver
   "BRC-19": {"name": "A field has no label", "area": "accessibility", "kind": "measured", "level": "major", "set": "quick", "standard": "WCAG 2.2, 3.3.2 and 4.1.2", "fix": "Connect a <label> to the field. A placeholder is no label.", "again": "Press the label: the field has to get the focus."},
   "BRC-20": {"name": "A finding of axe-core", "area": "accessibility", "kind": "engine", "level": "major", "set": "standard", "standard": "named by the engine", "fix": "Follow the note of the rule.", "again": "Run the same rule again."},
   "BRC-21": {"name": "The language of the page is not given", "area": "accessibility", "kind": "measured", "level": "minor", "set": "quick", "standard": "WCAG 2.2, 3.1.1", "fix": "Add lang to the <html> element.", "again": "Read the attribute."},
-  "BRC-22": {"name": "A target is small and close to another", "area": "targets", "kind": "measured", "level": "minor", "set": "standard", "standard": "WCAG 2.2, 2.5.8: 24 by 24 CSS pixels or enough room around it", "fix": "Make the pressable area larger, or leave more room between the two.", "again": "Measure the area and the distance."},
+  "BRC-22": {"name": "A target is small and close to another", "area": "targets", "kind": "measured", "level": "minor", "set": "standard", "standard": "WCAG 2.2, 2.5.8: 24 by 24 CSS pixels or enough room around it", "fix": "Make the pressable area larger, or leave more room between the two.", "again": "Measure the area and the distance.", "limits": ["target"]},
   "BRC-23": {"name": "A style variable has no value", "area": "theme", "kind": "measured", "level": "minor", "set": "standard", "fix": "Define the variable for this theme or give var() a second value.", "again": "Open the page in the same theme."},
   "BRC-24": {"name": "Motion goes on although less motion was asked for", "area": "motion", "kind": "measured", "level": "minor", "set": "comprehensive", "standard": "related to WCAG 2.2, 2.2.2 and 2.3.3", "fix": "Stop endless movement under prefers-reduced-motion.", "again": "Turn on reduced motion and open the page."},
   "BRC-25": {"name": "Content disappears when less motion is asked for", "area": "motion", "kind": "measured", "level": "major", "set": "comprehensive", "fix": "Do not let content depend on an animation to become visible.", "again": "Turn on reduced motion and look for the content."},
@@ -333,11 +432,36 @@ The sum changes with the files. Evidence with another sum belongs to another ver
   "BRC-40": {"name": "Nothing leads in the first view", "area": "layout", "kind": "observation", "level": "note", "set": "standard", "fix": "Decide what comes first and lower the rest before raising it.", "again": "Look from far away: what is seen first?"},
   "BRC-41": {"name": "Text does not stand out while a pointer rests on it", "area": "contrast", "kind": "measured", "level": "major", "set": "standard", "standard": "WCAG 2.2, 1.4.3, in the state under a pointer", "fix": "Change text and ground together in :hover, and measure the pair.", "again": "Rest the pointer on it and measure the same text."},
   "BRC-42": {"name": "A heading level is left out", "area": "accessibility", "kind": "measured", "level": "minor", "set": "standard", "standard": "related to WCAG 2.2, 1.3.1; technique G141. No criterion by itself", "fix": "Give the heading the next level and set its size in the style.", "again": "Read the list of headings in their order."},
-  "BRC-43": {"name": "Text to be read is very small", "area": "text", "kind": "measured", "level": "major", "set": "standard", "standard": "none; the limit of 11 CSS pixels is set here and can be changed by the project", "fix": "Raise the size, and take text out if the room is not there.", "again": "Read it at the same size of window, without coming closer."},
+  "BRC-43": {"name": "Text to be read is very small", "area": "text", "kind": "measured", "level": "major", "set": "standard", "standard": "none; the limit of 11 CSS pixels is set here and can be changed by the project", "fix": "Raise the size, and take text out if the room is not there.", "again": "Read it at the same size of window, without coming closer.", "limits": ["text"]},
   "BRC-44": {"name": "Letters filled with a gradient", "area": "look alike", "kind": "observation", "level": "note", "set": "standard", "fix": "One colour; let size and words carry the title. GEN-05 in xnm-visual-design-review.", "again": "Which sentence of the brief explains it?"},
   "BRC-45": {"name": "A box with a coloured stripe at one side", "area": "look alike", "kind": "observation", "level": "note", "set": "standard", "fix": "Leave the stripe out, or put a sign and a word where the state matters.", "again": "Cover the stripe: what is no longer known?"},
   "BRC-46": {"name": "Boxes in boxes in boxes", "area": "look alike", "kind": "observation", "level": "note", "set": "standard", "fix": "Keep one container; separate inside it by headings, room and lines. GEN-02 in xnm-visual-design-review.", "again": "Take a frame away: is anything unclear?"},
-  "BRC-47": {"name": "Equal blocks, each a small picture above a heading", "area": "look alike", "kind": "observation", "level": "note", "set": "standard", "fix": "Give the weightiest one more room, or make a list. GEN-03 and GEN-13 in xnm-visual-design-review.", "again": "Exchange the pictures: does anybody notice?"}
+  "BRC-47": {"name": "Equal blocks, each a small picture above a heading", "area": "look alike", "kind": "observation", "level": "note", "set": "standard", "fix": "Give the weightiest one more room, or make a list. GEN-03 and GEN-13 in xnm-visual-design-review.", "again": "Exchange the pictures: does anybody notice?"},
+  "BRC-48": {"name": "Lines of a text are very long", "area": "text", "kind": "observation", "level": "note", "set": "standard", "fix": "Give the text a width of its own: 45 to 75 letters. TYPO-04 in xnm-typography-system.", "again": "Read from the end of one line to the start of the next.", "limits": ["line", "line_wide"]},
+  "BRC-49": {"name": "Two sizes of letters are too near to tell apart", "area": "type and scale", "kind": "observation", "level": "note", "set": "standard", "fix": "Merge the two, or make the step clear; let weight or colour carry small differences.", "again": "Put both side by side: which is the larger?", "limits": ["step"]},
+  "BRC-50": {"name": "The look of a heading does not fit its rank", "area": "type and scale", "kind": "observation", "level": "note", "set": "standard", "standard": "related to WCAG 2.2, 1.3.1", "fix": "Set the size by rank within one part of the page, or correct the level.", "again": "Read only the headings: is the order seen?"},
+  "BRC-51": {"name": "A longer text stands in capitals", "area": "text", "kind": "observation", "level": "note", "set": "standard", "fix": "Sentence case; capitals for a short label only.", "again": "Read it aloud at your usual speed.", "limits": ["capitals"]},
+  "BRC-52": {"name": "The room between letters does not fit the size", "area": "text", "kind": "observation", "level": "note", "set": "standard", "fix": "Running text: none. Titles: a little tighter, by eye. Joined scripts such as Arabic: never.", "again": "Look at r n and at c l: do they stay two letters?", "limits": ["loose", "tight", "tight_title"]},
+  "BRC-53": {"name": "A narrow text is set to both edges", "area": "text", "kind": "observation", "level": "note", "set": "standard", "standard": "related to WCAG 2.2, 1.4.8 (AAA)", "fix": "Align at the start, or turn on hyphens and give it more width.", "again": "Squint: do white rivers run through it?", "limits": ["justified"]},
+  "BRC-54": {"name": "The lines of a title stand too close or too far apart", "area": "text", "kind": "observation", "level": "note", "set": "standard", "fix": "About 1.1 to 1.25 for Latin titles; more where marks are stacked, as in Vietnamese capitals.", "again": "Do the lines read as one title without touching?", "limits": ["title_low", "title_marks", "title_high"]},
+  "BRC-55": {"name": "A longer text is centred", "area": "text", "kind": "observation", "level": "note", "set": "standard", "fix": "Align it at the start; centre up to three lines.", "again": "Does the eye find the start of each line?", "limits": ["centred"]},
+  "BRC-56": {"name": "The text in a field is small on a phone", "area": "text", "kind": "observation", "level": "note", "set": "standard", "fix": "16 pixels in fields on phones: some browsers enlarge the page when a smaller one gets the focus.", "again": "Tap the field on a phone.", "limits": ["field_text"]},
+  "BRC-57": {"name": "Only colour tells a link from its sentence", "area": "contrast", "kind": "measured", "level": "minor", "set": "standard", "standard": "WCAG 2.2, 1.4.1; technique G183 names 3:1 between the two texts", "fix": "Underline links in running text.", "again": "Set the page in grey: where are the links?", "limits": ["link"]},
+  "BRC-58": {"name": "The hint in a field is too pale", "area": "contrast", "kind": "measured", "level": "major", "set": "standard", "standard": "WCAG 2.2, 1.4.3", "fix": "Darken the hint; put what is needed into the label or beneath the field.", "again": "Measure the hint in the empty field.", "limits": ["hint"]},
+  "BRC-59": {"name": "A colour that the project does not have", "area": "system", "kind": "measured", "level": "minor", "set": "standard", "standard": "the project's own list, design.colors", "fix": "Take the colour of the list that has this job, or add this one with a job.", "again": "Read the colour again."},
+  "BRC-60": {"name": "A size or typeface that the project does not have", "area": "system", "kind": "measured", "level": "minor", "set": "standard", "standard": "the project's own list, design.sizes and design.fonts", "fix": "Take the step of the scale, or add this one with a job.", "again": "Read size and typeface again."},
+  "BRC-61": {"name": "A distance or corner that the project does not have", "area": "system", "kind": "measured", "level": "minor", "set": "standard", "standard": "the project's own list, design.spacing and design.corners", "fix": "Take the nearest step that keeps groups apart. LAY-01 in xnm-layout-grid-design.", "again": "Read the value again."},
+  "BRC-62": {"name": "Two colours with one job cannot be told apart", "area": "colour", "kind": "observation", "level": "note", "set": "standard", "fix": "Keep one of them.", "again": "Put both side by side.", "limits": ["twins"]},
+  "BRC-63": {"name": "Many strong hues", "area": "colour", "kind": "observation", "level": "note", "set": "standard", "fix": "Say what each hue means; calm those that mean nothing.", "again": "Which colour calls first, and should it?", "limits": ["hues"]},
+  "BRC-64": {"name": "Grey letters on a coloured ground", "area": "colour", "kind": "observation", "level": "note", "set": "standard", "fix": "Take the quiet text from the hue of the ground, then measure contrast. Part 4 of colour-by-eye.md in xnm-color-system.", "again": "Does the text look dusty?"},
+  "BRC-65": {"name": "A gradient from violet to blue or pink as a ground", "area": "look alike", "kind": "observation", "level": "note", "set": "standard", "fix": "One ground whose colour comes from the subject. GEN-05 in xnm-visual-design-review.", "again": "Which sentence of the brief explains it?"},
+  "BRC-66": {"name": "A coloured glow around a box", "area": "look alike", "kind": "observation", "level": "note", "set": "standard", "fix": "A neutral shadow if it lies above something, else none. GEN-07 in xnm-visual-design-review.", "again": "Take it away: what is no longer known?"},
+  "BRC-67": {"name": "A small label in capitals above heading after heading", "area": "look alike", "kind": "observation", "level": "note", "set": "standard", "fix": "Keep it where it tells something the heading does not.", "again": "Cover the labels: what is missing?"},
+  "BRC-68": {"name": "Text nearly touches the side of its box", "area": "layout", "kind": "observation", "level": "note", "set": "standard", "fix": "More room at the sides than between the lines.", "again": "Look at the edge, not at the words.", "limits": ["cramped"]},
+  "BRC-69": {"name": "Text runs to the edge of the window", "area": "layout", "kind": "observation", "level": "note", "set": "standard", "fix": "A margin of 16 pixels on phones, more on larger windows.", "again": "Hold the phone: does the thumb cover letters?", "limits": ["edge_small", "edge_large"]},
+  "BRC-70": {"name": "Headings have as much room below as above", "area": "layout", "kind": "observation", "level": "note", "set": "standard", "fix": "Clearly more room above a heading than below it. GEN-17 in xnm-visual-design-review.", "again": "Squint: how many parts has the page?"},
+  "BRC-71": {"name": "Several filled buttons of one look side by side", "area": "layout", "kind": "observation", "level": "note", "set": "standard", "fix": "One leads; the others get a line or plain text. If all are equal, none is filled.", "again": "Which one is pressed first?"},
+  "BRC-72": {"name": "Things jump while a pointer rests on something", "area": "layout", "kind": "measured", "level": "minor", "set": "standard", "fix": "Keep the room for the state from the start: a transparent border, the width of the bold text.", "again": "Move the pointer across and watch the neighbours.", "limits": ["jump"]}
  },
  "by_hand": [
   "Does the order in which the focus moves make sense for the task?",
@@ -756,6 +880,117 @@ The sum changes with the files. Evidence with another sum belongs to another ver
       const kids = [...p.children].filter(e => seen(e) && !e.matches('button,label,[role=button],[role=radio],[role=option]')); let run = []; const take = () => { if (run.length >= 3) out.push(fact(p, { n: run.length, first: run.slice(0, 3).map(x => where(x.e)) })); run = []; };
       for (const e of kids) { const b = build(e), l = run[run.length - 1]; if (!b) { take(); continue; } if (l && (kin(l.e) !== kin(e) || Math.abs(l.w - b.w) > 4 || Math.abs(l.pic - b.pic) > 4)) take(); run.push({ e, ...b }); } take(); }
     return out; };
+
+  // ---- type, colour and room: what a craftsman would measure. Limits come in as arguments; they stand in checks.json.
+  const lab = c => { const f = v => { v /= 255; return v <= 0.04045 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; }, [r, g, b] = c.map(f);
+    const l = Math.cbrt(0.4122214708 * r + 0.5363325363 * g + 0.0514459 * b), m = Math.cbrt(0.2119034982 * r + 0.6806995451 * g + 0.1073969566 * b), s = Math.cbrt(0.0883024619 * r + 0.2817188376 * g + 0.6299787005 * b);
+    return [0.2104542553 * l + 0.793617785 * m - 0.0040720468 * s, 1.9779984951 * l - 2.428592205 * m + 0.4505937099 * s, 0.0259040371 * l + 0.7827717662 * m - 0.8086757660 * s]; };      // OKLab, B. Ottosson 2020
+  const lch = c => { const [L, a, b] = lab(c.slice(0, 3)); return { L, C: Math.hypot(a, b), h: (Math.atan2(b, a) * 180 / Math.PI + 360) % 360 }; };
+  const apart = (a, b) => Math.hypot(...lab(a).map((v, i) => v - lab(b)[i]));
+  const wideScript = t => (t.match(/[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]/g) || []).length > t.length * 0.3;
+  const capitals = t => t === t.toUpperCase() && t !== t.toLowerCase();
+  const spaced = s => (parseFloat(s.letterSpacing) || 0) / parseFloat(s.fontSize);
+  const leading = s => (parseFloat(s.lineHeight) || parseFloat(s.fontSize) * 1.2) / parseFloat(s.fontSize);
+  const inkOf = e => behind(e).colour ? over(rgba(style(e).color), behind(e).colour) : rgba(style(e).color);
+  /* Blocks that hold text themselves and no other block: a paragraph with its links and bold words is one. */
+  const blocks = () => blocks.kept || (blocks.kept = all('body *').filter(e => own_text(e) && seen(e) && inPlay(e) && !/^inline|contents/.test(style(e).display) && !e.closest('svg,pre,code,kbd,samp,textarea,select,[aria-hidden=true]') && ![...e.children].some(c => !/^inline|none|contents/.test(style(c).display) && text(c))));
+  const isTitle = e => e.matches('h1,h2,h3,h4,h5,h6,[role=heading]');
+  /* How many letters stand in the widest line. */
+  const measureOf = e => { const l = lines(e), t = text(e), sum = l.reduce((n, r) => n + r.w, 0); return { n: l.length, letters: sum ? Math.round(Math.max(...l.map(r => r.w)) / (sum / t.length)) : 0, t }; };
+
+  /* What there is to look at, so that a check without a subject is not called passed. */
+  M.subjects = () => ({ text: blocks().length > 0, heads: all('h1,h2,h3,h4,h5,h6').some(seen), fields: all('input[placeholder],textarea[placeholder]').some(shown), links: all('p a[href],li a[href],dd a[href],td a[href]').some(seen), buttons: all('button,a[href],[role=button],input[type=submit]').some(shown), boxes: all('body *').some(e => seen(e)) });
+
+  M.longLines = ([latin, wide]) => blocks().filter(e => !isTitle(e) && !e.matches('td,th')).map(e => { const m = measureOf(e), most = wideScript(m.t) ? wide : latin; return m.n > 1 && m.letters > most ? fact(e, { letters: m.letters, n: m.n, most }) : null; }).filter(Boolean);
+
+  /* Two sizes of one family so near that the step cannot be seen. */
+  M.steps = least => { const by = new Map(); for (const e of blocks()) { const s = style(e), f = s.fontFamily.split(',')[0], n = Math.round(parseFloat(s.fontSize) * 10) / 10; if (!by.has(f)) by.set(f, new Map()); const m = by.get(f); if (!m.has(n)) m.set(n, []); m.get(n).push(e); }
+    const out = []; for (const m of by.values()) { const v = [...m.keys()].sort((a, b) => a - b); for (let i = 1; i < v.length; i++) if (v[i] / v[i - 1] < least) out.push(fact(m.get(v[i])[0], { small: v[i - 1], large: v[i], a: m.get(v[i - 1]).length, b: m.get(v[i]).length })); } return out; };
+
+  /* Headings that are smaller than one of a lower rank, or look like the text they stand over. */
+  M.ranks = () => { const h = all('h1,h2,h3,h4,h5,h6').filter(e => seen(e) && inPlay(e) && text(e)).map(e => ({ e, n: +e.tagName[1], size: parseFloat(style(e).fontSize) })), out = [];
+    const group = e => e.closest('article,aside,nav,footer,section,dialog') || document.body;
+    for (const x of h) { const low = h.find(y => y.n > x.n && y.size > x.size + 0.5 && (group(x.e) === group(y.e) || group(x.e).contains(y.e))); if (low) out.push(fact(x.e, { kind: 'order', n: x.n, size: x.size, other: low.n, bigger: low.size }));
+      else { const p = x.e.nextElementSibling; if (p && p.matches('p,ul,ol') && seen(p)) { const a = style(x.e), t = p.matches('p') ? p : p.querySelector('li') || p, b = style(t); if (parseFloat(a.fontSize) <= parseFloat(b.fontSize) && +a.fontWeight <= +b.fontWeight && a.color === b.color && a.fontFamily === b.fontFamily && a.textTransform === b.textTransform && a.fontStyle === b.fontStyle) out.push(fact(x.e, { kind: 'plain', n: x.n, size: x.size })); } } }
+    return out; };
+
+  M.shouting = most => blocks().filter(e => { const t = text(e); return t.length > most && t.split(' ').length > 5 && capitals(t); }).map(e => fact(e, { n: text(e).length, text: text(e).slice(0, 60) }));
+
+  M.spacing = ([loose, tight, title]) => blocks().map(e => { const s = style(e), t = text(e), v = spaced(s), size = parseFloat(s.fontSize), f = why => fact(e, { em: Math.round(v * 1000) / 1000, why, text: t.slice(0, 60) }); if (!v) return null;
+    if (/[\u0600-\u06ff\u0750-\u077f]/.test(t)) return f('joined'); if (capitals(t) && v > 0) return null; if (size >= 24) return v < -title - 0.0005 ? f('title') : null;
+    return t.length < 40 ? null : v > loose + 0.0005 ? f('loose') : v < -tight - 0.0005 ? f('tight') : null; }).filter(Boolean);
+
+  M.justified = few => blocks().filter(e => style(e).textAlign === 'justify' && style(e).hyphens !== 'auto' && !wideScript(text(e))).map(e => { const m = measureOf(e); return m.n > 2 && m.letters < few ? fact(e, { letters: m.letters }) : null; }).filter(Boolean);
+
+  /* Titles of several lines. Stacked marks (Ẩ, Ễ) need more room than plain letters. */
+  M.titles = ([low, marks, high]) => blocks().filter(e => parseFloat(style(e).fontSize) >= 28 && lines(e).length > 1).map(e => { const v = leading(style(e)), least = /[ẤẦẨẪẬẮẰẲẴẶẾỀỂỄỆỐỒỔỖỘ]/.test(text(e)) ? marks : low; return v < least - 0.005 || v > high + 0.005 ? fact(e, { rel: Math.round(v * 100) / 100, least, high }) : null; }).filter(Boolean);
+
+  M.centred = most => blocks().filter(e => /center/.test(style(e).textAlign) && !isTitle(e) && !e.matches('td,th,button,a')).map(e => { const n = lines(e).length; return n > most ? fact(e, { n }) : null; }).filter(Boolean);
+
+  M.fieldText = least => all('input:not([type=hidden]):not([type=checkbox]):not([type=radio]):not([type=range]):not([type=color]):not([type=file]):not([type=submit]):not([type=button]):not([type=reset]):not([type=image]),select,textarea').filter(e => shown(e) && !readerOnly(e) && !disabled(e) && parseFloat(style(e).fontSize) < least - 0.05).map(e => fact(e, { size: Math.round(parseFloat(style(e).fontSize) * 10) / 10 }));
+
+  /* A link inside a sentence that only its colour tells apart. */
+  M.quietLinks = least => all('p a[href],li a[href],dd a[href],td a[href]').filter(e => seen(e) && inPlay(e) && text(e)).map(e => { const p = e.closest('p,li,dd,td'), rest = [...p.childNodes].filter(n => n.nodeType === 3).map(n => n.data).join('').trim(); if (rest.length < 20 || style(e).display !== 'inline') return null;
+    const s = style(e), q = style(e.parentElement), bare = x => x.textDecorationLine === 'none' || clear(x.textDecorationColor);
+    if (![e, ...e.querySelectorAll('*')].every(x => bare(style(x))) || parseFloat(s.borderBottomWidth) > 0 || s.backgroundImage !== 'none' || !clear(s.backgroundColor) || s.fontWeight !== q.fontWeight || s.fontStyle !== q.fontStyle || e.querySelector('svg,img') || ['::before', '::after'].some(k => !/^(none|normal)$/.test(getComputedStyle(e, k).content))) return null;
+    const back = behind(e); if (back.why) return null; const a = over(rgba(s.color), back.colour), b = over(rgba(q.color), back.colour), r = Math.floor(ratio(a, b) * 100) / 100; return r < least ? fact(e, { ratio: r, ink: hex(a), beside: hex(b) }) : null; }).filter(Boolean);
+
+  M.hints = least => all('input[placeholder],textarea[placeholder]').filter(e => shown(e) && !readerOnly(e) && !disabled(e) && inPlay(e) && !e.value && e.placeholder.trim()).map(e => { const s = getComputedStyle(e, '::placeholder'), back = behind(e), f = fact(e, { hint: e.placeholder.slice(0, 60) }); if (back.why) return Object.assign(f, { why: back.why });
+    const c = rgba(s.color); if (c[3] * +s.opacity < 0.05) return null;      // kept invisible while a floating label stands there
+    const ink = over([c[0], c[1], c[2], c[3] * +s.opacity], back.colour); f.ratio = Math.floor(ratio(ink, back.colour) * 100) / 100; f.ink = hex(ink); f.back = hex(back.colour); return f.ratio < least ? f : null; }).filter(Boolean);
+
+  // ---- colours in use, by the job they do
+  const used = () => { if (used.kept) return used.kept; const out = []; const put = (e, job, c) => { const v = rgba(c); if (v[3] > 0.02) out.push({ e, job, v, hex: hex(v) }); };
+    for (const e of textParts()) put(e, 'text', style(e).color);
+    for (const e of all('body,body *')) { if (e.closest('svg') || e !== document.body && !seen(e)) continue; const s = style(e); put(e, 'ground', s.backgroundColor); for (const k of sides) if (line(s, k) > 0) { put(e, 'line', s['border' + k + 'Color']); break; } }
+    return used.kept = out; };
+  const same = (a, b) => a.every((v, i) => i > 2 || Math.abs(v - b[i]) <= 2);
+
+  M.offPalette = list => { const known = list.map(rgba), m = new Map(); for (const u of used()) if (!known.some(k => same(k, u.v))) { const key = u.job + u.hex; if (!m.has(key)) { const near = known.map((k, i) => [apart(k, u.v), list[i]]).sort((a, b) => a[0] - b[0])[0]; m.set(key, { first: u, near: near[1], n: 0 }); } if (m.has(u.job + u.hex)) m.get(u.job + u.hex).n++; }
+    return [...m.values()].map(x => fact(x.first.e, { ink: x.first.hex, job: x.first.job, near: x.near, n: x.n })); };
+  M.offType = ({ sizes, fonts }) => { const m = new Map(), put = (e, what, v) => m.has(what + v) || m.set(what + v, fact(e, { what, value: v })); const names = (fonts || []).map(f => f.toLowerCase());
+    for (const e of textParts()) { const s = style(e), n = parseFloat(s.fontSize), f = s.fontFamily.split(',')[0].replace(/["']/g, '').trim(); if (sizes && !sizes.some(x => Math.abs(x - n) < 0.3)) put(e, 'size', Math.round(n * 10) / 10 + ' pixels'); if (fonts && !names.includes(f.toLowerCase())) put(e, 'font', f); } return [...m.values()]; };
+  M.offScale = ({ spacing, corners }) => { const m = new Map(), put = (e, what, v) => { const k = what + v; if (!m.has(k)) m.set(k, fact(e, { what, value: v, n: 0 })); m.get(k).n++; };
+    for (const e of all('body *')) { if (e.closest('svg') || !seen(e)) continue; const s = style(e), b = box(e);
+      if (spacing) for (const [k, what] of [['paddingTop', 'inner space'], ['paddingRight', 'inner space'], ['paddingBottom', 'inner space'], ['paddingLeft', 'inner space'], ['marginTop', 'outer space'], ['marginBottom', 'outer space'], ['rowGap', 'gap'], ['columnGap', 'gap']]) { const v = Math.round(parseFloat(s[k]) * 10) / 10; if (v > 1 && !(/inline/.test(s.display) && /margin(T|B)|padding(T|B)/.test(k)) && !spacing.some(x => Math.abs(x - v) < 0.6)) put(e, what, v); }
+      const r = parseFloat(s.borderTopLeftRadius); if (corners && r && !/%/.test(s.borderTopLeftRadius) && r < Math.min(b.w, b.h) / 2 - 0.5 && !corners.some(x => Math.abs(x - r) < 0.6)) put(e, 'corner', Math.round(r * 10) / 10); }
+    return [...m.values()]; };
+
+  /* Two colours with the same job that nobody can tell apart. */
+  M.twins = most => { const out = []; for (const job of ['text', 'ground', 'line']) { const m = new Map(); for (const u of used()) if (u.job === job && u.v[3] > 0.99) { if (!m.has(u.hex)) m.set(u.hex, { u, n: 0 }); m.get(u.hex).n++; } const v = [...m.values()].sort((a, b) => b.n - a.n);
+      for (let i = 0; i < v.length; i++) for (let j = i + 1; j < v.length; j++) { const d = apart(v[i].u.v, v[j].u.v); if (d < most) out.push(fact(v[j].u.e, { job, a: v[i].u.hex, na: v[i].n, b: v[j].u.hex, nb: v[j].n })); } } return out; };
+  /* Families of strong hues. Messages and pictures are not counted. */
+  M.hues = () => { const v = used().filter(u => u.v[3] > 0.5 && !u.e.closest('[role=alert],[role=status],[role=img],figure,[data-status]')).map(u => ({ u, c: lch(u.v) })).filter(x => x.c.C > 0.09).sort((a, b) => a.c.h - b.c.h); if (!v.length) return { n: 0 }; const f = [[v[0]]];
+    for (const x of v.slice(1)) { const g = f[f.length - 1]; x.c.h - g[g.length - 1].c.h > 20 ? f.push([x]) : g.push(x); } if (f.length > 1 && v[0].c.h + 360 - v[v.length - 1].c.h <= 20) f[0].push(...f.pop());
+    return { n: f.length, first: f.map(g => g[0].u.hex), item: fact(f[f.length - 1][0].u.e) }; };
+  M.greyOnColour = () => textParts().filter(inPlay).map(e => { const back = behind(e); if (back.why || disabled(e)) return null; const i = lch(inkOf(e)), g = lch(back.colour); return i.C < 0.022 && i.L > 0.4 && i.L < 0.86 && g.C > 0.06 ? fact(e, { ink: hex(inkOf(e)), back: hex(back.colour) }) : null; }).filter(Boolean);
+
+  // ---- more patterns that make products look alike
+  const stops = s => (s.match(/(rgba?|color|oklch|oklab|lab|lch|hsla?)\([^()]*\)/g) || []).map(rgba).filter(c => c[3] > 0.3);
+  M.violet = () => all('body,body *').filter(e => (e === document.body || seen(e)) && !e.closest('svg') && /gradient/.test(style(e).backgroundImage) && !/text/.test(style(e).webkitBackgroundClip || '') && box(e).w * box(e).h >= 1500).map(e => { const c = stops(style(e).backgroundImage), h = c.map(lch).filter(x => x.C > 0.1); if (h.length < 2 || !h.every(x => x.h > 250 && x.h < 345) || Math.max(...h.map(x => x.h)) < 280 || Math.max(...h.map(x => x.h)) - Math.min(...h.map(x => x.h)) < 12) return null; return fact(e, { from: hex(c[0]), to: hex(c[c.length - 1]) }); }).filter(Boolean);
+  M.glow = () => all('body *').filter(e => seen(e) && style(e).boxShadow !== 'none').map(e => { for (const x of style(e).boxShadow.split(/,(?![^(]*\))/)) { const ink = (/\w+\([^)]*\)/.exec(x) || [''])[0], [dx, dy, blur] = (x.replace(/\w+\([^)]*\)/g, '').match(/-?[\d.]+px/g) || []).map(parseFloat); if (/inset/.test(x) || !ink || !(blur >= 12) || Math.max(Math.abs(dx), Math.abs(dy)) > blur / 4) continue; const c = rgba(ink); if (c[3] >= 0.2 && lch(c).C > 0.08) return fact(e, { ink: hex(c), blur }); } return null; }).filter(Boolean);
+  /* A small label in capitals or wide letters above one heading after the other. */
+  M.kickers = () => { const hit = all('h1,h2,h3').filter(seen).map(h => { const p = h.previousElementSibling; if (!p || !seen(p) || p.matches('nav,ol,ul,time,a,button') || p.querySelector('a,button,time')) return null; const s = style(p.children.length === 1 && !own_text(p) ? p.children[0] : p), t = text(p), a = box(p), b = box(h); return t && t.length <= 32 && lines(p).length === 1 && a.y + a.h <= b.y + 2 && b.y - a.y - a.h < 32 && parseFloat(s.fontSize) <= Math.min(15, parseFloat(style(h).fontSize) * 0.75) && (capitals(t) || spaced(s) >= 0.04) ? p : null; }).filter(Boolean);
+    return hit.length > 2 ? [fact(hit[0], { n: hit.length, first: hit.slice(0, 3).map(text) })] : []; };
+
+  // ---- room
+  /* Text that nearly touches the side of the box it stands in. */
+  M.cramped = least => { const out = []; for (const e of blocks()) { if (e.closest('table,[role=grid],[role=table]')) continue; const l = lines(e); if (!l.length) continue; const size = parseFloat(style(e).fontSize); let at = null, side = [0, 0];
+      for (const p of [e, ...parents(e)]) { if (p === document.body) break; const s = style(p); if (scrolls(p, 'X')) break; const own = k => line(s, k) > 0; let ground = false; if (!clear(s.backgroundColor)) { const o = behind(p, false), i = behind(p); ground = !o.why && !i.why && hex(o.colour) !== hex(i.colour); }
+        if (ground || own('Left') && own('Right')) { at = p; side = ['Left', 'Right'].map(k => line(s, k)); break; } }
+      if (!at || box(at).w < 48 || /inline$/.test(style(at).display)) continue; const b = box(at), x = Math.min(...l.map(r => r.x)) - b.x - side[0], y = b.x + b.w - side[1] - Math.max(...l.map(r => r.x + r.w)), rtl = style(e).direction === 'rtl', room = lines(e).length > 1 || /center/.test(style(e).textAlign) ? Math.min(x, y) : rtl ? y : x;
+      if (room >= -1 && room < size * least - 0.5) out.push(fact(e, { room: Math.round(Math.max(room, 0) * 10) / 10, size, by: where(at) })); } return out; };
+  M.windowEdge = ([small, large]) => { const w = document.documentElement.clientWidth, least = w <= 480 ? small : large; return blocks().filter(e => text(e).length >= 20 && ![...parents(e)].some(p => scrolls(p, 'X') || p.matches('table'))).map(e => { const l = lines(e); if (l.length < 2 && !isTitle(e)) return null; const x = Math.min(Math.min(...l.map(r => r.x)), /center/.test(style(e).textAlign) || l.length > 1 ? w - Math.max(...l.map(r => r.x + r.w)) : 1e9); return x >= -1 && x < least - 0.5 ? fact(e, { room: Math.max(0, Math.round(x)), least }) : null; }).filter(Boolean); };
+  /* Headings with as much room below as above, all over the page: nothing shows where a part begins. */
+  M.evenRoom = () => { const got = all('h2,h3,h4').filter(seen).map(h => { const p = h.previousElementSibling, n = h.nextElementSibling; if (!p || !n || !seen(p) || !seen(n)) return null; const a = box(p), b = box(h), c = box(n), above = b.y - a.y - a.h, below = c.y - b.y - b.h; return above >= 0 && below >= 0 && b.y >= a.y + a.h - 1 && c.y >= b.y + b.h - 1 && !p.matches('h1,h2,h3,h4') && text(p).length > 24 ? { h, above, below } : null; }).filter(Boolean);
+    const even = got.filter(x => Math.abs(x.above - x.below) <= Math.max(2, x.below * 0.15)); return got.length > 2 && even.length >= got.length * 0.8 ? [fact(even[0].h, { n: even.length, of: got.length, room: Math.round(even[0].above) })] : []; };
+  /* Two or more filled buttons of one look side by side: which one is meant? */
+  M.rivals = () => { const loud = e => { const o = behind(e, false), i = behind(e); return !clear(style(e).backgroundColor) && !o.why && !i.why && ratio(o.colour, i.colour) >= 3; }, out = []; const by = new Map();
+    for (const e of all('button,a[href],[role=button],input[type=submit]')) if (shown(e) && !readerOnly(e) && !disabled(e) && inPlay(e) && !e.closest('[role=tablist],[role=toolbar],[role=group],[role=radiogroup],[role=menu],[role=listbox],nav,li,td') && !e.matches('[aria-pressed],[aria-selected],[role=tab],[aria-expanded]') && (text(e).length > 1 || e.tagName === 'INPUT') && loud(e)) { const p = e.parentElement; if (!by.has(p)) by.set(p, []); by.get(p).push(e); }
+    for (const [p, list] of by) { const first = list.filter(e => style(e).backgroundColor === style(list[0]).backgroundColor); if (first.length > 1 && first.length < 5 && new Set(first.map(name)).size > 1) out.push(fact(p, { n: first.length, names: first.map(e => name(e).slice(0, 30)) })); } return out; };
+  /* Where the neighbours of what is pointed at stand, on the page. */
+  M.around = n => { const e = window.__hover[n], out = {}; let x = e; for (let i = 0; x && x !== document.body && i < 3; i++, x = x.parentElement) for (const s of x.parentElement ? x.parentElement.children : []) if (s !== x && shown(s) && !/absolute|fixed/.test(style(s).position) && ![s, ...parents(s)].some(p => p.getAnimations().length)) { const b = box(s); out[where(s)] = [b.x + scrollX, b.y + scrollY]; } return out; };
+  M.hovered = n => fact(window.__hover[n]);
 
   // ---- longer texts, for the stress test. The page is reloaded afterwards.
   const WIDE = { a: 'ä', e: 'ë', i: 'ï', o: 'ö', u: 'ü', A: 'Ä', E: 'Ë', I: 'Ï', O: 'Ö', U: 'Ü' };

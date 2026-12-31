@@ -1,6 +1,6 @@
 # The checks
 
-**Contents:** Catalogue · Results · Configuration of a project · Where a measurement can be wrong · Adding to this
+**Contents:** Catalogue · Limits · Results · Configuration of a project · Where a measurement can be wrong · Adding to this
 
 ## Catalogue
 `scripts/checks.json` is the source of this table; it also holds how to fix and how to test again.
@@ -54,10 +54,71 @@
 | BRC-45 | A box with a coloured stripe at one side | observation | standard | note |  |
 | BRC-46 | Boxes in boxes in boxes | observation | standard | note |  |
 | BRC-47 | Equal blocks, each a small picture above a heading | observation | standard | note |  |
+| BRC-48 | Lines of a text are very long | observation | standard | note |  |
+| BRC-49 | Two sizes of letters are too near to tell apart | observation | standard | note |  |
+| BRC-50 | The look of a heading does not fit its rank | observation | standard | note | related to WCAG 2.2, 1.3.1 |
+| BRC-51 | A longer text stands in capitals | observation | standard | note |  |
+| BRC-52 | The room between letters does not fit the size | observation | standard | note |  |
+| BRC-53 | A narrow text is set to both edges | observation | standard | note | related to WCAG 2.2, 1.4.8 (AAA) |
+| BRC-54 | The lines of a title stand too close or too far apart | observation | standard | note |  |
+| BRC-55 | A longer text is centred | observation | standard | note |  |
+| BRC-56 | The text in a field is small on a phone | observation | standard | note |  |
+| BRC-57 | Only colour tells a link from its sentence | measured | standard | minor | WCAG 2.2, 1.4.1; technique G183 names 3:1 between the two texts |
+| BRC-58 | The hint in a field is too pale | measured | standard | major | WCAG 2.2, 1.4.3 |
+| BRC-59 | A colour that the project does not have | measured | standard | minor | the project's own list, design.colors |
+| BRC-60 | A size or typeface that the project does not have | measured | standard | minor | the project's own list, design.sizes and design.fonts |
+| BRC-61 | A distance or corner that the project does not have | measured | standard | minor | the project's own list, design.spacing and design.corners |
+| BRC-62 | Two colours with one job cannot be told apart | observation | standard | note |  |
+| BRC-63 | Many strong hues | observation | standard | note |  |
+| BRC-64 | Grey letters on a coloured ground | observation | standard | note |  |
+| BRC-65 | A gradient from violet to blue or pink as a ground | observation | standard | note |  |
+| BRC-66 | A coloured glow around a box | observation | standard | note |  |
+| BRC-67 | A small label in capitals above heading after heading | observation | standard | note |  |
+| BRC-68 | Text nearly touches the side of its box | observation | standard | note |  |
+| BRC-69 | Text runs to the edge of the window | observation | standard | note |  |
+| BRC-70 | Headings have as much room below as above | observation | standard | note |  |
+| BRC-71 | Several filled buttons of one look side by side | observation | standard | note |  |
+| BRC-72 | Things jump while a pointer rests on something | measured | standard | minor |  |
 
 - **measured**: the same page gives the same answer. **observation**: something to look at, never a fault by itself. **engine**: found by axe-core 4, given with `--axe`; without it the check reads `unverified`.
 - **comprehensive** at the depth Deep, **standard** for a normal check, **quick** for a first idea. Comprehensive adds more sizes, reduced motion, text at 200 %, longer texts and Vietnamese letters, both simulated.
 - The level is a starting point. The project can change it, and a fault on a control named under `primary` weighs one step more. A standard is named where one applies; meeting it and mattering to the user are two questions.
+
+## Limits
+The numbers stand in `scripts/checks.json` under `limits`, not in the code. A project sets its own by the same name under `thresholds`, with `<name>_source`. A limit from a standard is a line; one that is a judgement only says where to look.
+
+| Name | Check | Limit | Unit | From |
+|---|---|---|---|---|
+| `target` | BRC-22 | 24 | CSS pixels | WCAG 2.2, 2.5.8 |
+| `text` | BRC-43 | 11 | CSS pixels | set here; no standard gives one |
+| `line` | BRC-48 | 80 | letters in the widest line | WCAG 2.2, 1.4.8 (AAA); studies on screens found no one best length (Dyson 2004) |
+| `line_wide` | BRC-48 | 40 | letters, Chinese, Japanese, Korean | WCAG 2.2, 1.4.8 (AAA) |
+| `step` | BRC-49 | 1.1 | larger size divided by smaller | Judgement of this library; 14 and 16 are 1.14, 15 and 16 are 1.07 |
+| `capitals` | BRC-51 | 40 | letters | Judgement of this library; reading capitals is slower (Tinker 1963) |
+| `loose` | BRC-52 | 0.05 | of the size | Judgement of this library; text spacing set by the reader (WCAG 1.4.12) is another matter |
+| `tight` | BRC-52 | 0.02 | of the size, below none | Judgement of this library |
+| `tight_title` | BRC-52 | 0.05 | of the size, below none | Judgement of this library; optical-setting.md in xnm-typography-system |
+| `justified` | BRC-53 | 60 | letters in the widest line | Judgement of this library, after Bringhurst: narrow justified text tears open |
+| `title_low` | BRC-54 | 1.0 | line height by size | Judgement of this library |
+| `title_marks` | BRC-54 | 1.15 | line height by size | Judgement of this library, from marks measured in six faces: other-scripts.md in xnm-typography-system |
+| `title_high` | BRC-54 | 1.4 | line height by size | Judgement of this library |
+| `centred` | BRC-55 | 3 | lines | Judgement of this library |
+| `field_text` | BRC-56 | 16 | CSS pixels | behaviour of Safari on iPhone |
+| `link` | BRC-57 | 3 | contrast between the two texts | WCAG technique G183 |
+| `hint` | BRC-58 | 4.5 | contrast | WCAG 2.2, 1.4.3 |
+| `twins` | BRC-62 | 0.012 | distance in OKLab | Judgement of this library; about half of what is just seen side by side |
+| `hues` | BRC-63 | 4 | families of hue | Judgement of this library |
+| `cramped` | BRC-68 | 0.5 | of the size of the letters | Judgement of this library |
+| `edge_small` | BRC-69 | 12 | CSS pixels, windows up to 480 | Judgement of this library |
+| `edge_large` | BRC-69 | 16 | CSS pixels | Judgement of this library |
+| `jump` | BRC-72 | 1 | CSS pixels | what can be seen |
+
+The same number is not right for every page:
+| Page | Usually changed |
+|---|---|
+| Dense tool, table, dashboard | `step` 1.05, or an exception with a reason: 12, 13 and 14 may each have a job; many hues in a chart are meant |
+| Article, help | `text` 14 to 16; `line` 75 |
+| Opening of a campaign | `title_low` 0.9 for short Latin titles without marks, after a look at each language |
 
 ## Results
 `pass`, `fail`, `warning` (look at it), `inconclusive` (cannot be measured here), `not applicable`, `skipped`, `blocked` (the state did not come up), `unverified` (something needed is missing). Only `pass` is a pass.
@@ -77,12 +138,14 @@ One finding stands for one cause: the same check on the same component with the 
   "dialogs": [{"open": {"role": "button", "name": "Delete"}}],
   "stretch": ["long", "vietnamese", "large-text", "rtl"],
   "thresholds": {"target": 44, "target_source": "touch guideline of the project", "text": 12, "text_source": "type scale of the project"},
+  "design": {"source": "tokens, version 3", "colors": ["#222222", "#ffffff"], "sizes": [14, 16, 20, 32], "fonts": ["Inter"], "spacing": [4, 8, 12, 16, 24, 40], "corners": [4, 8]},
   "levels": {"BRC-08": "minor"},
   "exceptions": [{"check": "BRC-11", "where": "Terms", "reason": "brand colour until March", "by": "Ana, design lead"}],
   "fixed_display": false
 }
 ```
 - `states` use the steps of `scenarios.md`. A state that cannot be reached is `blocked`.
+- `design` holds the lists of the project for BRC-59 to BRC-61. Give only those it has; without a list its check reads `not applicable`, never `pass`. Take the values from its tokens or variables, not from the page that is checked. Round pills and circles are no corner of the list.
 - `exceptions` need a reason and a person. They stay in the report.
 - `fixed_display` leaves out the tests for a small phone.
 - `data-check-ignore` on an element takes it out of the measurements. Say so when you use it.
@@ -100,7 +163,16 @@ One finding stands for one cause: the same check on the same component with the 
 | Under a pointer | disabled controls, touch screens, text that is too pale without a pointer (BRC-11 says that once) | what a pointer opens elsewhere on the page; more than 60 kinds of things |
 | Heading levels | going back up by several levels, hidden headings, the level the page begins with | whether a heading says what follows |
 | Small text | short marks are only something to look at; raised numbers, drawings | distance, eyesight and the real size on a device |
-| Look alike (BRC-44 to 47) | quotations, messages and chosen rows with a stripe; two boxes deep; a dialog or the frame of the page; blocks to choose from, or with photographs | whether the brief gives a reason. Never a fault: judge each with `xnm-visual-design-review` |
+| Sizes close together (BRC-49) | two families, whose equal sizes look unequal | why the step is small |
+| Heading and rank (BRC-50) | a heading told apart by weight, colour or capitals | parts of a page that stand for themselves without `section` or `article` |
+| Letters, lines, titles (BRC-48, 51 to 55) | headings and tables for length; short labels for capitals; stacked Vietnamese capitals get a higher limit | how the face itself runs: by eye |
+| Link and hint (BRC-57, 58) | an underline, weight, sign or ground of its own; a hint hidden under a floating label | links on pictures |
+| Project lists (BRC-59 to 61) | whole pixels rounded; side margins, which the browser fills in by itself; drawings | a right value used for the wrong job; percentages and fluid sizes that fall between two steps |
+| Colours (BRC-62 to 64) | messages, figures, drawings; half transparent colours among twins | what a hue means; colours in pictures |
+| Room (BRC-68 to 70) | tables, frames that scroll, marks in a line | room that is meant to be tight |
+| Filled buttons (BRC-71) | lists, bars, groups, tabs, switches | equal choices that are meant: then all is well |
+| Things that jump (BRC-72) | what lies above the page, a rise by transform | what a click moves |
+| Look alike (BRC-44 to 47, 65 to 67) | quotations, messages and chosen rows with a stripe; two boxes deep; a dialog or the frame of the page; blocks to choose from, or with photographs | whether the brief gives a reason. Never a fault: judge each with `xnm-visual-design-review` |
 | Equals that differ | fewer than four of a kind, more than one that differs | why |
 
 A simulated language shows where text has no room. It says nothing about a translation.

@@ -25,6 +25,7 @@ import hashlib
 import json
 import os
 import pathlib
+import re
 import shutil
 import sys
 import tempfile
@@ -40,7 +41,8 @@ Wrong = pr.Wrong
 FORMAT = "page-check/1"
 SETS = ("quick", "standard", "comprehensive")
 LEVELS = ("critical", "major", "minor", "note")
-KEYS = {"set", "checks", "views", "themes", "locale", "states", "ready", "primary", "exceptions", "thresholds", "levels", "fixed_display", "stretch", "dialogs", "about"}
+KEYS = {"set", "checks", "views", "themes", "locale", "states", "ready", "primary", "exceptions", "thresholds", "levels", "fixed_display", "stretch", "dialogs", "design", "about"}
+DESIGN = ("colors", "sizes", "fonts", "spacing", "corners")
 STRETCH = {"long": "longer texts, simulated", "vietnamese": "Vietnamese letters, simulated", "large-text": "text at 200 %", "rtl": "written from right to left, simulated"}
 # rules of the engine that ask what a check here asks already
 SAME = {"color-contrast": "BRC-11", "button-name": "BRC-18", "link-name": "BRC-18", "label": "BRC-19", "select-name": "BRC-19", "html-has-lang": "BRC-21", "target-size": "BRC-22"}
@@ -71,8 +73,18 @@ def read_config(path, known):
         raise Wrong("checks: not known: %s" % ", ".join(sorted(set(c["checks"]) - set(known))))
     if set(c.get("stretch", [])) - set(STRETCH):
         raise Wrong("stretch: there are %s" % ", ".join(STRETCH))
-    if set(c.get("thresholds", {})) - {"target", "target_source", "text", "text_source"}:
-        raise Wrong("thresholds: only target and text, each with its source (target_source, text_source)")
+    limits, given = catalogue()["limits"], c.get("thresholds", {})
+    if set(given) - set(limits) - {k + "_source" for k in limits}:
+        raise Wrong("thresholds: there are %s, each with its source (such as target_source)" % ", ".join(limits))
+    if any(k in limits and (isinstance(v, bool) or not isinstance(v, (int, float)) or v < 0) for k, v in given.items()):
+        raise Wrong("thresholds: each is a number")
+    d = c.get("design", {})
+    if not isinstance(d, dict) or set(d) - set(DESIGN) - {"source"} or any(not isinstance(d[k], list) or not d[k] for k in DESIGN if k in d):
+        raise Wrong("design: lists named %s, and source" % ", ".join(DESIGN))
+    if any(not re.fullmatch(r"#([0-9a-fA-F]{3}|[0-9a-fA-F]{6})", str(x)) for x in d.get("colors", [])):
+        raise Wrong("design: colors are written as #rrggbb")
+    if any(isinstance(x, bool) or not isinstance(x, (int, float)) for k in ("sizes", "spacing", "corners") for x in d.get(k, [])) or any(not isinstance(x, str) for x in d.get("fonts", [])):
+        raise Wrong("design: sizes, spacing and corners are numbers in CSS pixels, fonts are names")
     names = set()
     for s in c.get("states", []):
         if not s.get("name") or s["name"] in names or not isinstance(s.get("steps", []), list):
@@ -92,6 +104,19 @@ def find_axe(given):
     if given:
         raise Wrong("there is no file %s" % given)
     return ""
+
+
+def limit(config, name):
+    """The number a check compares with: that of the project, else that of the catalogue."""
+    return config.get("thresholds", {}).get(name, LIMITS[name]["value"])
+
+
+def source_of(config, name):
+    said = config.get("thresholds", {}).get(name + "_source")
+    return " (%s)" % said if said else ""
+
+
+LIMITS = catalogue()["limits"]
 
 
 class Book:
@@ -139,7 +164,7 @@ def item(f, seen, expected, key=None, **more):
 
 # ---------------------------------------------------------------- what the measurements mean
 
-def static_checks(book, tab, ctx, config, width, stretched=False):
+def static_checks(book, tab, ctx, config, width, stretched=False, touch=False):
     ask = lambda what, arg=None: tab.page.evaluate("([w, a]) => window.__pageCheck(w, a)", [what, arg])
     J = book.judge
     rt = ask("runtime")
@@ -210,8 +235,7 @@ def static_checks(book, tab, ctx, config, width, stretched=False):
         h = ask("levels")
         J("BRC-42", ctx, [item(f, "level %d comes after level %d (\"%s\")" % (f["level"], f["last"], f["before"]), "level %d; the size is set in the style" % (f["last"] + 1)) for f in h["items"]], h["asked"])
     if book.on("BRC-43") and not stretched:
-        limits, bad = config.get("thresholds", {}), []
-        least, source = limits.get("text", 11), " (%s)" % limits["text_source"] if limits.get("text_source") else ""
+        bad, least, source = [], limit(config, "text"), source_of(config, "text")
         for f in ask("small", least):
             if f["runs"]:
                 bad.append(item(f, "\"%s\" is set in %g pixels" % (f["text"], f["size"]), "text to read in at least %g CSS pixels%s; 14 to 16 is usual" % (least, source), "%g" % f["size"], measured={"size": f["size"], "need": least}))
@@ -226,6 +250,8 @@ def static_checks(book, tab, ctx, config, width, stretched=False):
         J("BRC-46", ctx, [item(f, "boxes three deep, for example %s" % f["inner"], "one box; inside it headings, room and lines") for f in ask("boxes")])
     if book.on("BRC-47"):
         J("BRC-47", ctx, [item(f, "%d equal blocks, each with a small picture above a heading and a text" % f["n"], "size and place by weight, or a plain list; if they are equal and the pictures help, all is well") for f in ask("triplets")])
+    if not stretched:
+        craft_checks(book, ask, ctx, config, width, touch)
     if book.on("BRC-02", "BRC-05", "BRC-06", "BRC-18", "BRC-19", "BRC-22", "BRC-26"):
         cs = ask("controls")
         live = [c for c in cs if (c["drawn"] or c["stand"]) and not c["disabled"]]
@@ -237,10 +263,72 @@ def static_checks(book, tab, ctx, config, width, stretched=False):
         fields = [c for c in cs if (c["drawn"] or c["stand"]) and c["tag"] in FIELD and c["type"] not in NO_FIELD]
         J("BRC-18", ctx, [item(c, "no text, no aria-label, no title", "a name that says what it does", c["where"]) for c in real if not c["name"]], bool(real))
         J("BRC-19", ctx, [item(c, "no label" + (", only the placeholder \"%s\"" % c["placeholder"] if c["placeholder"] else ""), "a label connected to the field", c["where"]) for c in fields if not c["name"]], bool(fields))
-        least = config.get("thresholds", {}).get("target", 24)
+        least = limit(config, "target")
         J("BRC-22", ctx, small_targets(live, least, config.get("thresholds", {}).get("target_source")), bool(live))
         J("BRC-26", ctx, odd_ones(live), len(live) > 3)
     return rt
+
+
+def craft_checks(book, ask, ctx, config, width, touch):
+    """Type, colour and room. The numbers come from the catalogue or the project, never from here."""
+    J, n, said = book.judge, lambda *names: [limit(config, x) for x in names], lambda x: source_of(config, x)
+    if not book.on(*("BRC-%d" % i for i in range(48, 72))):
+        return
+    has = ask("subjects")
+    if book.on("BRC-48"):
+        J("BRC-48", ctx, [item(f, "about %d letters in the widest of %d lines" % (f["letters"], f["n"]), "at most %g%s; 45 to 75 is usual, and a table or code may be wider" % (f["most"], said("line"))) for f in ask("longLines", n("line", "line_wide"))], has["text"])
+    if book.on("BRC-49"):
+        J("BRC-49", ctx, [item(f, "%g pixels (%d texts) beside %g (%d), %.2f times" % (f["large"], f["b"], f["small"], f["a"], f["large"] / f["small"]), "one size, or a step of at least %g times%s; a dense screen may want finer ones" % (limit(config, "step"), said("step")), "%g %g" % (f["small"], f["large"])) for f in ask("steps", limit(config, "step"))], has["text"])
+    if book.on("BRC-50"):
+        J("BRC-50", ctx, [item(f, "level %d in %g pixels, level %d in %g" % (f["n"], f["size"], f["other"], f["bigger"]) if f["kind"] == "order" else "level %d looks like the text below it, %g pixels" % (f["n"], f["size"]), "a higher rank looks at least as strong, and a heading differs from its text") for f in ask("ranks")], has["heads"])
+    if book.on("BRC-51"):
+        J("BRC-51", ctx, [item(f, "%d letters in capitals: \"%s\"" % (f["n"], f["text"]), "sentence case for more than %g letters%s" % (limit(config, "capitals"), said("capitals"))) for f in ask("shouting", limit(config, "capitals"))], has["text"])
+    if book.on("BRC-52"):
+        why = {"joined": "none: the letters of this script are joined", "loose": "at most %g in running text" % limit(config, "loose"), "tight": "no less than -%g in running text" % limit(config, "tight"), "title": "no less than -%g in a title" % limit(config, "tight_title")}
+        J("BRC-52", ctx, [item(f, "%g of the size between the letters of \"%s\"" % (f["em"], f["text"]), why[f["why"]], "%s %g" % (f["why"], f["em"])) for f in ask("spacing", n("loose", "tight", "tight_title"))], has["text"])
+    if book.on("BRC-53"):
+        J("BRC-53", ctx, [item(f, "set to both edges, without hyphens, about %d letters in a line" % f["letters"], "aligned at the start; to both edges from about %g letters on" % limit(config, "justified")) for f in ask("justified", limit(config, "justified"))], has["text"])
+    if book.on("BRC-54"):
+        J("BRC-54", ctx, [item(f, "line height %g of the size" % f["rel"], "between %g and %g for this text" % (f["least"], f["high"]), "%g" % f["rel"]) for f in ask("titles", n("title_low", "title_marks", "title_high"))], has["heads"])
+    if book.on("BRC-55"):
+        J("BRC-55", ctx, [item(f, "%d centred lines" % f["n"], "at most %g%s, or aligned at the start" % (limit(config, "centred"), said("centred"))) for f in ask("centred", limit(config, "centred"))], has["text"])
+    if book.on("BRC-56"):
+        J("BRC-56", ctx, [item(f, "text of %g pixels in a field" % f["size"], "at least %g on a phone%s" % (limit(config, "field_text"), said("field_text"))) for f in ask("fieldText", limit(config, "field_text"))] if touch else [], touch)
+    if book.on("BRC-57"):
+        J("BRC-57", ctx, [item(f, "%s beside %s, %.2f:1, and no underline or other sign" % (f["ink"], f["beside"], f["ratio"]), "an underline, or at least %g:1 between the two and a sign under pointer and focus" % limit(config, "link"), f["ink"] + f["beside"]) for f in ask("quietLinks", limit(config, "link"))], has["links"])
+    if book.on("BRC-58"):
+        J("BRC-58", ctx, [item(f, "the hint \"%s\" cannot be measured: %s" % (f["hint"], f["why"]), "at least %g:1" % limit(config, "hint"), f["why"], status="inconclusive") if "why" in f else item(f, "the hint \"%s\", %s on %s: %.2f:1" % (f["hint"], f["ink"], f["back"], f["ratio"]), "at least %g:1" % limit(config, "hint"), f["ink"] + f["back"]) for f in ask("hints", limit(config, "hint"))], has["fields"])
+    own = config.get("design", {})
+    ref = " (%s)" % own["source"] if own.get("source") else ""
+    if book.on("BRC-59"):
+        J("BRC-59", ctx, [item(f, "%s as %s, %d places" % (f["ink"], f["job"], f["n"]), "a colour of the project%s; the nearest is %s" % (ref, f["near"]), f["job"] + f["ink"]) for f in ask("offPalette", own["colors"])] if "colors" in own else [], "colors" in own)
+    if book.on("BRC-60"):
+        have = {k: own[k] for k in ("sizes", "fonts") if k in own}
+        J("BRC-60", ctx, [item(f, "%s %s" % (f["what"], f["value"]), "one of the project%s: %s" % (ref, ", ".join(map(str, own["sizes" if f["what"] == "size" else "fonts"]))), f["what"] + f["value"]) for f in ask("offType", have)] if have else [], bool(have))
+    if book.on("BRC-61"):
+        have = {k: own[k] for k in ("spacing", "corners") if k in own}
+        J("BRC-61", ctx, [item(f, "%s of %g pixels, %d places" % (f["what"], f["value"], f["n"]), "a step of the project%s: %s" % (ref, ", ".join("%g" % x for x in own["corners" if f["what"] == "corner" else "spacing"])), "%s %g" % (f["what"], f["value"])) for f in ask("offScale", have)] if have else [], bool(have))
+    if book.on("BRC-62"):
+        J("BRC-62", ctx, [item(f, "%s (%d places) and %s (%d), both as %s" % (f["a"], f["na"], f["b"], f["nb"], f["job"]), "one colour, or a difference that is seen", f["job"] + f["a"] + f["b"]) for f in ask("twins", limit(config, "twins"))], has["text"])
+    if book.on("BRC-63"):
+        f = ask("hues")
+        J("BRC-63", ctx, [item(f["item"], "%d families of strong hues: %s" % (f["n"], ", ".join(f["first"])), "at most %g%s, unless each stands for something, as in a chart or a map" % (limit(config, "hues"), said("hues")), "hues")] if f["n"] > limit(config, "hues") else [], f["n"] > 0)
+    if book.on("BRC-64"):
+        J("BRC-64", ctx, [item(f, "grey %s on %s" % (f["ink"], f["back"]), "quiet text in the hue of its ground", f["ink"] + f["back"]) for f in ask("greyOnColour")], has["text"])
+    if book.on("BRC-65"):
+        J("BRC-65", ctx, [item(f, "a gradient from %s to %s" % (f["from"], f["to"]), "a ground with a reason in the subject or the brand", f["from"] + f["to"]) for f in ask("violet")], has["boxes"])
+    if book.on("BRC-66"):
+        J("BRC-66", ctx, [item(f, "a shadow of %g pixels in %s on all sides" % (f["blur"], f["ink"]), "no glow, unless something here gives light", f["ink"]) for f in ask("glow")], has["boxes"])
+    if book.on("BRC-67"):
+        J("BRC-67", ctx, [item(f, "%d headings, each with a small label above it: %s" % (f["n"], ", ".join("\"%s\"" % x for x in f["first"])), "a label only where it says something the heading does not") for f in ask("kickers")], has["heads"])
+    if book.on("BRC-68"):
+        J("BRC-68", ctx, [item(f, "%g pixels between letters of %g and the side of %s" % (f["room"], f["size"], f["by"]), "at least %g of the size%s" % (limit(config, "cramped"), said("cramped"))) for f in ask("cramped", limit(config, "cramped"))], has["text"])
+    if book.on("BRC-69"):
+        J("BRC-69", ctx, [item(f, "%d pixels to the edge of the window" % f["room"], "at least %g" % f["least"]) for f in ask("windowEdge", n("edge_small", "edge_large"))], has["text"])
+    if book.on("BRC-70"):
+        J("BRC-70", ctx, [item(f, "%d of %d headings have the same room above and below, for example %d pixels" % (f["n"], f["of"], f["room"]), "clearly more above than below") for f in ask("evenRoom")], has["heads"])
+    if book.on("BRC-71"):
+        J("BRC-71", ctx, [item(f, "%d filled buttons of one look: %s" % (f["n"], ", ".join("\"%s\"" % x for x in f["names"])), "one that leads, if one is meant to") for f in ask("rivals")], has["buttons"])
 
 
 def overlaps(live):
@@ -360,16 +448,17 @@ def keyboard_checks(book, tab, ctx):
     book.judge("BRC-14", ctx, [item(c, "Tab never reaches it%s" % (" (tabindex is %d)" % c["tab"] if c["tab"] < 0 else ""), "it can be reached and used without a mouse", c["where"]) for c in missed], bool(names))
 
 
-def pointer_checks(book, ctx, view, make, most=60):
+def pointer_checks(book, ctx, view, config, make, most=60):
     """Contrast of texts while a pointer rests on them, in a fresh page. What is too pale without a pointer is BRC-11."""
-    if not book.on("BRC-41"):
+    if not book.on("BRC-41", "BRC-72"):
         return
     if view["touch"]:
         book.set("BRC-41", ctx, "not applicable")                         # nothing hovers there
+        book.set("BRC-72", ctx, "not applicable")
         return
     tab = make()
     try:
-        ask, bad, looked = lambda what, arg=None: tab.page.evaluate("([w, a]) => window.__pageCheck(w, a)", [what, arg]), [], 0
+        ask, bad, jumps, looked = lambda what, arg=None: tab.page.evaluate("([w, a]) => window.__pageCheck(w, a)", [what, arg]), [], [], 0
         n = ask("hoverable")
         if n > most:
             book.notes.append("%s: %d kinds of things to point at; the first %d were looked at for contrast under a pointer." % (ctx, n, most))
@@ -379,11 +468,17 @@ def pointer_checks(book, ctx, view, make, most=60):
             at = ask("hoverAt", i)
             if not at:
                 continue                                                  # it is gone or covered: BRC-06
+            stood = ask("around", i) if book.on("BRC-72") else {}
             tab.page.mouse.move(at["x"], at["y"])
             now = ask("hoverSeen", i)
             if not now["on"]:
                 continue
             looked += 1
+            if stood:
+                moved = [(w, max(abs(b[0] - stood[w][0]), abs(b[1] - stood[w][1]))) for w, b in ask("around", i).items() if w in stood]
+                moved = [m for m in moved if m[1] >= limit(config, "jump")]
+                if moved:
+                    jumps.append(item(ask("hovered", i), "%s moves by %g pixels when a pointer rests here%s" % (moved[0][0], round(moved[0][1], 1), "; %d more move" % (len(moved) - 1) if len(moved) > 1 else ""), "the neighbours stay where they are"))
             for f in now["parts"]:
                 was = rest.get(f["where"], {})
                 if f["exempt"] or was.get("ratio", 99) < was.get("need", 0):
@@ -395,6 +490,7 @@ def pointer_checks(book, ctx, view, make, most=60):
                     bad.append(item(f, "under a pointer %s on %s: %.2f:1 (\"%s\"%s)" % (f["ink"], f["back"], f["ratio"], f["text"], "; before %.2f:1" % was["ratio"] if "ratio" in was else ""), "at least %s:1 there too" % f["need"], f["ink"] + f["back"], measured={k: f[k] for k in ("ink", "back", "ratio", "need", "size", "weight")}))
         same = {(f["where"], f["key"]): f for f in bad}
         book.judge("BRC-41", ctx, list(same.values()), looked > 0)
+        book.judge("BRC-72", ctx, jumps, looked > 0)
     finally:
         tab.close()
 
@@ -509,9 +605,11 @@ def run(browser, source, views, themes, states, book, config, axe, folder, local
                     book.judge("BRC-27", ctx, [item(top, x, "no error", x) for x in p["page_errors"] + p["console_errors"]] + [item(top, "missing: %s (%s)" % (x["address"], x["reason"]), "the file", x["address"]) for x in p["failed_files"]]
                                + [item(top, "refused: %s (%s)" % (x["address"], x["reason"]), "a page that works by itself, or the origin allowed on purpose", x["address"], status="inconclusive") for x in p["refused"]])
                     if blank:
+                        for c in book.wanted - {"BRC-27", "BRC-28"}:
+                            book.set(c, ctx, "blocked")                   # nothing there to look at is no pass
                         continue
                     name = ctx.replace(", ", "-").replace(" ", "-")
-                    static_checks(book, tab, ctx, config, v["width"])
+                    static_checks(book, tab, ctx, config, v["width"], touch=v["touch"])
                     if any(f["context"] == ctx for f in book.found):
                         tab.shot(folder / (name + ".png"), True)
                         pictures[ctx] = name + ".png"
@@ -523,7 +621,7 @@ def run(browser, source, views, themes, states, book, config, axe, folder, local
                     engine_checks(book, tab, ctx, axe)
                 finally:
                     tab.close()
-                pointer_checks(book, ctx, v, lambda: make(v, theme, state))
+                pointer_checks(book, ctx, v, config, lambda: make(v, theme, state))
                 if not state["name"]:
                     dialog_checks(book, browser, source, None, ctx, config, lambda: make(v, theme, state))
                 if state["name"] or theme != themes[0]:
@@ -567,12 +665,16 @@ def run(browser, source, views, themes, states, book, config, axe, folder, local
     return contexts, pictures
 
 
+# a habit of the whole page: one finding for each value, whatever carries it
+ONE_CAUSE = ("BRC-48", "BRC-51", "BRC-52", "BRC-53", "BRC-54", "BRC-55", "BRC-56", "BRC-57", "BRC-58", "BRC-64", "BRC-66", "BRC-68", "BRC-69")
+
+
 def consolidate(book, primary=()):
     """One finding for one cause: the same check on the same component with the same values. The places stay listed."""
     groups = collections.OrderedDict()
     for f in book.found:
         generic = "." not in f.get("kin", "") or book.checks[f["check"]]["area"] in ("layout",) and f["check"] != "BRC-05"
-        who = f.get("kin") if not generic or f["check"] in ("BRC-11", "BRC-20", "BRC-23", "BRC-09", "BRC-41") else f.get("shape") if f["check"] in ("BRC-03", "BRC-13") and f.get("shape") else f.get("where")
+        who = f.get("kin") if not generic or f["check"] in ("BRC-11", "BRC-20", "BRC-23", "BRC-09", "BRC-41", *ONE_CAUSE) else f.get("shape") if f["check"] in ("BRC-03", "BRC-13") and f.get("shape") else f.get("where")
         key = (f["check"], f["status"], f.get("key") or "", who)
         groups.setdefault(key, []).append(f)
     out = []
@@ -723,6 +825,11 @@ def main(argv=None):
             wanted = set(x.strip().upper() for x in a.only.split(",")) if a.only else set(config["checks"])
             if wanted - set(checks):
                 raise Wrong("no such check: %s" % ", ".join(sorted(wanted - set(checks))))
+        needs = {"BRC-59": ("colors",), "BRC-60": ("sizes", "fonts"), "BRC-61": ("spacing", "corners")}
+        if a.only or config.get("checks"):
+            for c in sorted(wanted & set(needs)):
+                if not set(needs[c]) & set(config.get("design", {})):
+                    raise Wrong("%s compares with the project: give design.%s in --config" % (c, " or design.".join(needs[c])))
         old = None
         if a.retest:
             try:
