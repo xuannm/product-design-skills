@@ -102,6 +102,19 @@ class Pages(unittest.TestCase):
         for k in pages.NEEDS:
             self.assertTrue("\n  %s(b, h, s)" % k in code or k == "cover", k)
 
+    def test_author_and_department_reach_the_foot(self):
+        d = copy.deepcopy(GOOD); d["author"], d["department"] = "<Name>", "<Department>"
+        self.assertIn('"<Department>"', pages.parts(d)[0])
+        code = (HERE / "figma_pages.js").read_text(encoding="utf-8")
+        self.assertIn("T(foot, D.author", code)
+        self.assertIn("T(foot, D.department", code)
+
+    def test_only_the_cover_is_heavy_and_filled(self):
+        code = (HERE / "figma_pages.js").read_text(encoding="utf-8")
+        self.assertIn("B = pick('Medium'", code)
+        self.assertIn("k === 'cover' ? X", code)
+        self.assertEqual(code.count("f.fills = [C('primary')]"), 1)
+
     def test_call(self):
         with tempfile.TemporaryDirectory() as t:
             f, run = pathlib.Path(t) / "s.json", lambda *a: subprocess.run([sys.executable, str(HERE / "pages.py"), *map(str, a)], capture_output=True, text=True, encoding="utf-8")
