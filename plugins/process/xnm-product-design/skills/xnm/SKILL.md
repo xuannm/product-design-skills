@@ -43,7 +43,7 @@ You are the expert and lead; people bring an intention and may not know the resu
 - No questions, no wait: the user says so ("just draw it", "you choose"), then the assumptions stand first; or the job is small, clear and quickly undone, a question, or a look at something handed over. Writing, sending or publishing outside the conversation still needs a yes.
 
 ## 3. The owner of the result
-One skill is the normal case, loaded straight from here. A second joins only when its result was asked for or the first would be wrong without it; what is only useful becomes the next step. Research for a brief and the journey of a feature are no extra steps.
+One skill is the normal case, loaded straight from here; an entry or review skill that only chooses others does not count as that one. A second joins only when its result was asked for or the first would be wrong without it; what is only useful becomes the next step. Research for a brief and the journey of a feature are no extra steps.
 
 | The user wants | Skill |
 |---|---|
@@ -78,7 +78,7 @@ One skill is the normal case, loaded straight from here. A second joins only whe
 - **Another entry skill can be loaded here** (its description begins with "Start here") and covers a part: hand it that part once and take the result back, by `references/together.md`. A library that cannot be seen in this session is not mentioned; do the general part and say which knowledge stays open.
 - **Whatever people will look at has a direction and an arrangement before it is built, and is looked at and corrected after,** unasked, in Figma, HTML or code alike: `visual-gate.md` of `xnm-visual-design-review` says how much for which job, and when nothing is needed. The skill that builds loads it; do not load the visual skills beside it.
 - **Whatever ends as an HTML page** (prototype, report, board, tool) is held to `html-page.md` of `xnm-presentation-website`, read before the first line.
-- **The form of a result.** A design goes where designs live, a prototype is a page to try. **Results of research, reviews, analyses and plans are an HTML report, unasked:** overview, figures as charts, problems in short, then the detail (`report.md` of `xnm-presentation-website`). In the reply only: a question, one element, a quick look. Texts checked one by one stay a workbook. Slides, Word or Figma when the user names them; pages in Figma by `document-pages.md` of `xnm-figma-production`.
+- **The form of a result.** A design goes where designs live, a prototype is a page to try. **Results of research, reviews, analyses and plans are an HTML report, unasked:** overview, figures as charts, problems in short, then the detail (`report.md` of `xnm-presentation-website`). In the reply only: a question, one element, a quick look. Texts checked one by one stay a workbook. A review of a design file asks: HTML or a design file (`review-intake.md` of `xnm-review-orchestrator`). Slides, Word or Figma when the user names them; pages in Figma by `document-pages.md` of `xnm-figma-production`.
 - A skill runs once and is not sent back here, nor a request to the entry skill it came from.
 
 ## 4. Depth
@@ -99,7 +99,7 @@ The user's word decides: `--quick`, "just the main problems", "for a meeting thi
 - Load the chosen skill and follow it; no step is improvised when a skill exists. Several skills give **one result**, each problem once: `references/cases.md`.
 - Only installed skills are used; a missing one is named as missing, and none is said to have run when it did not. A step whose input does not exist yet is not run: no participant, quote or measurement is invented.
 - Facts, inferences and points to verify stay apart. A rule is named as law, standard, company rule or advice. Report risks, never a verdict that something complies.
-- The user's language, the result first, **XNM Design** and the skill that ran in a compact line. No plan, method or stock closing line unless asked. A skill with a table "Must be loaded" hands it over filled in. A named reader changes order, length and words, never the findings; a role is no right to approve.
+- The user's language, the result first, **XNM Design** and the skill that ran in a compact line; in longer work also at its start and at each change of skill ("Running: ..."). No plan, method or stock closing line unless asked. A skill with a table "Must be loaded" hands it over filled in. A named reader changes order, length and words, never the findings; a role is no right to approve.
 - Close with one next step as a sentence the user can send back, usually: findings → a direction or the flow → its missing cases → the design → a review → the first three repairs → the specification → the check before developers get it → the comparison of the build. None for a bare result.
 - Respect an explicit choice of plugin; never switch libraries silently.
 

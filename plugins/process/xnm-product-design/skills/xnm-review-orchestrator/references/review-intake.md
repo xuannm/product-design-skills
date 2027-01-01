@@ -1,0 +1,54 @@
+# What is asked before a review
+
+Read this before a review of more than one screen, when the aim, the material, the part, the depth or the place of the result is open.
+
+**Contents:** 1. The rounds · 2. How to ask · 3. While the work runs · 4. The order · 5. A report in a design file
+
+## 1. The rounds
+One subject a round, in this order. What is known is left out.
+
+| Round | Asked | Form |
+|---|---|---|
+| **1. Aim** | Faults in the design itself (values, words, states) · what is missing or different against another source (UX against UI, specification) · how it looks · ideas for improvement | Several may be picked |
+| **2. Material** | All sources the aim needs, together in one form; "later" is an answer. Two sources that differ: which one leads? | A text field for each |
+| **3. Part** | The page in the link, or all pages? Which are out (drafts, rejected)? | One answer |
+| **4. Depth** | `depth.md` of `xnm` | One answer |
+| **5. Place** | An HTML report or a design file? Material in a design file: advise the design file | One answer, a field for the link |
+
+"Review" alone does not answer round 1. Safety, accessibility and law are aims only when the person names them; a risk met on the way is named and does not take over the review.
+
+## 2. How to ask
+- A form with choices to click and fields to fill, one to three questions, the advised choice first, in the person's words. No such tool: numbers and letters.
+- Wait. Nothing is read, drawn or planned on a guess. A round without an answer is asked again in its place, never dropped.
+- Never ask how you do your work (whether you may look at screens, which skill), what was said already (a link given for the result settles round 5), or what the material answers.
+- Then say back in three to five lines aim, sources, part, depth, place, and what comes later. Begin.
+
+**Invented example,** a library app:
+1. "What do you want to know?" ☐ faults in the UI ☐ what it lacks against the UX ☐ how it looks ☐ ideas
+2. "Where is it?" UX [link] · UI [link] · Texts [link, or later]
+3. "Your link opens Search. Only that, or all 24 pages?" ○ all, without 3 drafts ○ only Search
+4. "How closely?" ○ quick ○ standard ○ deep
+5. "Where shall the result go?" ○ a Figma file [link] ○ an HTML report
+
+## 3. While the work runs
+- **Say which skills run,** in one line, at the start and at each change.
+- **Read in the source file.** Texts, sizes, colours, states and components come as data, returned as totals. Fetch a picture into the conversation only when a finding hangs on looks. The person wants none: fetch none, mark the point "needs a look" with its link, judge no looks.
+- **Conventions are no faults:** look for a note of the team (placeholder text, wording kept in another file) first.
+- **Missing is proved twice:** under its name, then under other words, in components and neighbouring pages. Else "to verify".
+
+## 4. The order
+1. Look through the whole agreed part and only collect. Show nothing yet.
+2. Prove, join and weigh the findings, then the ideas.
+3. Present: only screens that show a finding.
+4. Figures and dashboards, counted from the finished list.
+5. The plan, if asked for, made from the findings.
+
+## 5. A report in a design file
+- Real screens, brought straight from the source file, not through the conversation. The place is marked, the wanted state stands beside it, a short caption says what and why. No page of text alone.
+- Frames stand out from the canvas: a dark canvas with light frames, or the reverse.
+- Frames about twice as wide and high as the screen shown, so that text stays small beside it.
+- Make one frame, look at it, correct it, then the others.
+
+---
+
+© 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

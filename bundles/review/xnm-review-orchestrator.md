@@ -30,7 +30,7 @@ If the project keeps research (conversation, instructions, files), look up the f
 **A result that is more than a short answer is handed over as an HTML report, unasked,** kind `review`: the form of the same result, with nothing added for it; the reply holds its conclusion in three to five lines. **The order is fixed: overview (the answer, key figures, a picture), figures as charts, problems in short, and only then the detail**, what next, and the full list in an appendix. Never a row of findings first. A template below says what belongs in, not in which order. Before the first line read `report.md` in the references of `xnm-presentation-website`; build with its `report_site.py` (`start`, `check` without a fault, `build`), and look at it once. In the reply only: a question, one element, a quick look, or the user wants it so. A form the user names (Word, slides, Figma) is kept, in the same order. Texts checked string by string, trackers and forms stay a workbook, designs stay in the design file.
 
 ## Step 1 – Diagnosis
-Work these out from the material and the request; state in one line what you assumed. Ask, once and briefly, only for what is missing and would change which skills run.
+Work these out from the material and the request; state in one line what you assumed. More than one screen and the aim, the material, the part, the depth or the place of the result is open: ask in short rounds by `references/review-intake.md`, the aim first, and wait. One screen: ask once and briefly, only for what would change which skills run.
 1. **Channel and industry:** mobile app, web, or a channel an industry pack adds. The industry decides the pack each skill applies.
 2. **Stage:** exploration (flow not fixed) · fixing the flow · finishing the UI · before dev handover · after release.
 3. **Inputs:** Figma links with node-ids (UX, UI), translation Excel, specs, use cases, test or analytics data, brand or client guideline.
@@ -53,10 +53,11 @@ Screens of ordinary risk with one risky part (a payment step): that part deep, t
 - **Channel audit:** app `xnm-mobile-app-audit`; web and tools people work in `xnm-web-audit`; any other the audit the pack names.
 - Drop a skill whose input is missing, and every aspect the user ruled out.
 
-**Start without a confirmation:** a review only reads and reports. Say in one or two lines what will be covered and begin. Ask first only when the material has to be split or something would be written outside the conversation.
+**Start once the intake is answered,** without a further confirmation: a review only reads and reports. Say in one or two lines what will be covered and begin. Ask first only when the material has to be split or something would be written outside the conversation.
 
 ## Step 3 – Run
-- Do the Figma inventory **once** (get_metadata, get_screenshot, get_variable_defs) and save it as a JSON file in the working folder for the skills to share.
+- **The gate: no finding before its skill is loaded.** This skill and `xnm` do not count, nor does your own look. Keep the table *Aspect · Skill · Loaded · Ran on · Findings* from the start, tell the user in one line which skills run, again at each change, and hand the table over with the result. An aspect without a skill stands there as not checked.
+- Do the Figma inventory **once** (get_metadata, get_variable_defs; get_screenshot only where a finding hangs on how something looks, and not when the user wants no pictures in the conversation) and save it as a JSON file in the working folder for the skills to share.
 - Run each skill in order; independent ones in parallel where the environment allows it. Pass the industry to each.
 - Bring every finding into the standard format of `xnm-review-publisher` (`id, rule_code, severity, screen_id, node_id, file_key, title, evidence, suggestion, confidence, verification, status`).
 - Write nothing to Figma until the user approves.
@@ -379,6 +380,61 @@ Any industry:
 `xnm-translation-check` belongs to the plugin `xnm-globalization`, which can be added. When it is not installed, look for cut and untranslated text on the screens given, and list "translations not checked" under what was not looked at.
 
 An industry pack adds the industry's own channel audit and topic skills; when a pack is loaded, read its file for this skill and add those to the chain.
+
+---
+
+## File: `references/review-intake.md`
+
+# What is asked before a review
+
+Read this before a review of more than one screen, when the aim, the material, the part, the depth or the place of the result is open.
+
+**Contents:** 1. The rounds · 2. How to ask · 3. While the work runs · 4. The order · 5. A report in a design file
+
+## 1. The rounds
+One subject a round, in this order. What is known is left out.
+
+| Round | Asked | Form |
+|---|---|---|
+| **1. Aim** | Faults in the design itself (values, words, states) · what is missing or different against another source (UX against UI, specification) · how it looks · ideas for improvement | Several may be picked |
+| **2. Material** | All sources the aim needs, together in one form; "later" is an answer. Two sources that differ: which one leads? | A text field for each |
+| **3. Part** | The page in the link, or all pages? Which are out (drafts, rejected)? | One answer |
+| **4. Depth** | `depth.md` of `xnm` | One answer |
+| **5. Place** | An HTML report or a design file? Material in a design file: advise the design file | One answer, a field for the link |
+
+"Review" alone does not answer round 1. Safety, accessibility and law are aims only when the person names them; a risk met on the way is named and does not take over the review.
+
+## 2. How to ask
+- A form with choices to click and fields to fill, one to three questions, the advised choice first, in the person's words. No such tool: numbers and letters.
+- Wait. Nothing is read, drawn or planned on a guess. A round without an answer is asked again in its place, never dropped.
+- Never ask how you do your work (whether you may look at screens, which skill), what was said already (a link given for the result settles round 5), or what the material answers.
+- Then say back in three to five lines aim, sources, part, depth, place, and what comes later. Begin.
+
+**Invented example,** a library app:
+1. "What do you want to know?" ☐ faults in the UI ☐ what it lacks against the UX ☐ how it looks ☐ ideas
+2. "Where is it?" UX [link] · UI [link] · Texts [link, or later]
+3. "Your link opens Search. Only that, or all 24 pages?" ○ all, without 3 drafts ○ only Search
+4. "How closely?" ○ quick ○ standard ○ deep
+5. "Where shall the result go?" ○ a Figma file [link] ○ an HTML report
+
+## 3. While the work runs
+- **Say which skills run,** in one line, at the start and at each change.
+- **Read in the source file.** Texts, sizes, colours, states and components come as data, returned as totals. Fetch a picture into the conversation only when a finding hangs on looks. The person wants none: fetch none, mark the point "needs a look" with its link, judge no looks.
+- **Conventions are no faults:** look for a note of the team (placeholder text, wording kept in another file) first.
+- **Missing is proved twice:** under its name, then under other words, in components and neighbouring pages. Else "to verify".
+
+## 4. The order
+1. Look through the whole agreed part and only collect. Show nothing yet.
+2. Prove, join and weigh the findings, then the ideas.
+3. Present: only screens that show a finding.
+4. Figures and dashboards, counted from the finished list.
+5. The plan, if asked for, made from the findings.
+
+## 5. A report in a design file
+- Real screens, brought straight from the source file, not through the conversation. The place is marked, the wanted state stands beside it, a short caption says what and why. No page of text alone.
+- Frames stand out from the canvas: a dark canvas with light frames, or the reverse.
+- Frames about twice as wide and high as the screen shown, so that text stays small beside it.
+- Make one frame, look at it, correct it, then the others.
 
 ---
 

@@ -21,7 +21,7 @@ Three habits follow and all skills here share them. Each finding has a place, a 
 
 **Foundation.** [Hertzum and Jacobsen 2001](sources.md#hertzum01): different experts find different problems in the same design. *Evidence: strong.* **In the skill:** several views, then one list by cause and not by finder.
 
-**Why in this order.** First purpose and stage, since a sketch is not judged by its edges. Then the fewest views that fit. Their findings are laid together, doubles joined, and each led back to where it began. The last part is the most important one: what to do first, and what may stay.
+**Why in this order.** First what the person wants to know, since "review this" can mean faults, gaps against another file, looks or ideas; it is asked in short rounds. Then purpose and stage, since a sketch is not judged by its edges. Then the fewest views that fit, each by its own skill. Their findings are laid together, doubles joined, and each led back to where it began. The last part is the most important one: what to do first, and what may stay.
 
 - **Easy mistake:** a list of sixty points. It is read by nobody and hides the two that count.
 - **Not for:** one narrow question. It gets one skill.
