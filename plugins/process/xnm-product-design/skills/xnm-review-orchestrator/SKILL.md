@@ -1,12 +1,12 @@
 ---
 name: xnm-review-orchestrator
-description: "Review a design, or choose between several designs of one thing: picks the review skills that fit, runs them, merges the findings into one report with causes and improvements; judges the solution itself. Use when asked to review a design and no single review skill is named, which option to take and what it gives up, why a design does not work, whether it serves the business goal, which steps are needless, or what a simpler way would be. Not for work outside review (xnm), research conclusions (xnm-research-review) or for sending approved findings to the team (xnm-review-publisher)."
+description: "Review a design, or choose between several designs of one thing: tests what the review skills found, merges it into one report with causes and improvements; judges the solution itself. Use when asked to review a design and no single review skill is named, which option to take and what it gives up, why a design does not work, whether it serves the business goal, which steps are needless, or what a simpler way would be. Not for asking what a review is for and choosing its skills, or work outside review (xnm), research conclusions (xnm-research-review) or for sending approved findings to the team (xnm-review-publisher)."
 user-invocable: false
 ---
 
 # Review Orchestrator
 
-For requests in general terms: "review this design", "check before handover", or a Figma link with no word about what is needed. This skill checks nothing itself: it chooses and runs the specialist skills, merges the results, leads them back to their causes and says what to improve. A step whose skill is not installed is skipped and reported as skipped. Work outside review goes to `xnm`; a request that came from there is not sent back.
+For requests in general terms: "review this design", "check before handover", or a Figma link with no word about what is needed. This skill checks nothing itself: it takes the results of the specialist skills `xnm` has chosen, tests and merges them, leads them back to their causes and says what to improve. A step whose skill is not installed is skipped and reported as skipped. Work outside review goes to `xnm`; a request that came from there is not sent back.
 
 ## Industry
 Works for any industry. One is named or shown (`--fintech`, `Industry: health`, the product itself): also apply each pack that is there, `xnm-<industry>-pack` or an attached file: its `references/xnm-review-orchestrator.md`, else its `references/domain-brief.md`. The stricter rule wins, a problem is reported once. No pack: go on, and say in plain words what a specialist should check; the reader never hears of packs. Ask once, and only if the industry is unclear and changes the result. The pack's file for this skill lists the industry's channels and its own audit and topic skills; pass the industry to every skill you run.
@@ -28,14 +28,10 @@ If the project keeps research (conversation, instructions, files), look up the f
 ## The result as a page
 **More than a short answer is handed over as an HTML report, unasked,** kind `review`, with nothing added for it, and its conclusion in three to five lines in the reply. Another place the user picked or named (a design file, Word, slides) holds instead, in the same order. **The order: overview (the answer, key figures, a picture), figures as charts, problems in short, only then the detail**, what next, the full list in an appendix. Never a row of findings first; a template below says what belongs in, not in which order. Before the first line read `report.md` in the references of `xnm-presentation-website`; build with its `report_site.py` (`start`, `check` without a fault, `build`), look at it once. In the reply only: a question, one element, a quick look. Texts checked string by string, trackers and forms stay a workbook, designs stay in the design file.
 
-## Step 1 – Diagnosis
-Work these out from the material and the request; state in one line what you assumed. More than one screen and the aim, the material, the part, the depth or the place of the result is open: ask in short rounds by `references/review-intake.md`, the aim first, and wait. One screen: ask once and briefly, only for what would change which skills run.
-1. **Channel and industry:** mobile app, web, or a channel an industry pack adds. The industry decides the pack each skill applies.
-2. **Stage:** exploration (flow not fixed) · fixing the flow · finishing the UI · before dev handover · after release.
-3. **Inputs:** Figma links with node-ids (UX, UI), translation Excel, specs, use cases, test or analytics data, brand or client guideline.
-4. **Goal:** release blockers · full review · which of several designs to take (`references/compare-options.md`, no chain of skills needed) · is this the right solution, what can go, what else could one do (`references/solution-critique.md`, no chain of skills needed) · prepare a critique · one specific area.
-5. **Markets and languages** (right to left, the law that applies).
-6. **Depth:** asked once, as above. The column "It holds for" says which one to advise.
+## Step 1 – What was agreed
+`xnm` asks and chooses: aim, material, part, depth, place of the result, and the skills that look. What it hands over holds; nothing is asked again. Called without it and something of that is open: first `review-intake.md`, then `review-chains.md` in the references of `xnm`. One screen: ask once and briefly, only for what would change which skills run.
+- Which of several designs to take: `references/compare-options.md`. Is this the right solution, what can go, what else could one do: `references/solution-critique.md`. Neither needs a chain of skills.
+- What the depth means for a review:
 
 | Depth | It holds for | The review |
 |---|---|---|
@@ -45,16 +41,7 @@ Work these out from the material and the request; state in one line what you ass
 
 Screens of ordinary risk with one risky part (a payment step): that part deep, the rest standard. Say the depth in half a sentence when nobody picked it.
 
-## Step 2 – Choose the skills
-- **One aspect named:** straight to its skill, no chain.
-- **Quick:** at most three skills, by the risk the request names: first the skill for the stated concern (`xnm-accessibility-review` for an accessibility worry, `xnm-translation-check` before a language release, the industry plugin's own skill where it covers the concern), then the channel audit, then `xnm-abnormal-case-finder` if a flow or use case is there. No concern stated: `xnm-design-system-lint` (ScreenID and StringID only), the channel audit, `xnm-abnormal-case-finder`. A tool people work in all day: `xnm-web-audit` with its `work-applications.md` first. `xnm-translation-check` not installed: look for cut and untranslated text yourself and say "translations not checked". Say what was left out and why.
-- **Standard or deep:** `references/review-chains.md`: chains by stage, topics by what is seen on the screens.
-- **Channel audit:** app `xnm-mobile-app-audit`; web and tools people work in `xnm-web-audit`; any other the audit the pack names.
-- Drop a skill whose input is missing, and every aspect the user ruled out.
-
-**Start once the intake is answered,** without a further confirmation: a review only reads and reports. Say in one or two lines what will be covered and begin. Ask first only when the material has to be split or something would be written outside the conversation.
-
-## Step 3 – Run
+## Step 2 – Run
 - **The gate: no finding before its skill is loaded.** This skill and `xnm` do not count, nor does your own look. Keep the table *Aspect · Skill · Loaded · Ran on · Findings* from the start, tell the user in one line which skills run, again at each change, and hand the table over with the result. An aspect without a skill stands there as not checked.
 - Do the Figma inventory **once** (get_metadata, get_variable_defs; get_screenshot only where a finding hangs on how something looks, and not when the user wants no pictures in the conversation) and save it as a JSON file in the working folder for the skills to share.
 - Run each skill in order; independent ones in parallel where the environment allows it. Pass the industry to each.
@@ -75,7 +62,7 @@ Skills write levels in three ways. They are one scale:
 
 Convert every finding to the published level before merging or publishing. When two skills or a pack rate the same problem differently, keep the higher published level and cite every code. If they judged different conditions (another state, market or group of users), keep each level with its condition instead. "To verify" is a verification state of a finding, not a level.
 
-## Step 4 – Merge and report
+## Step 3 – Merge and report
 1. Convert every level, then de-duplicate across skills: same node and same nature is one finding with the highest published level and all related codes.
 2. **Look for what lies behind them** (standard and deep) where several findings may have one cause, or one came back after a repair: `references/root-causes.md`. Two or three possible causes from different layers, what speaks for and against, how sure, the cheapest check, then the change at the cause. The findings keep their rows. No common cause: say nothing about it. Quick: one sentence, if a cause is plain to see.
 3. Order: safety → legal and compliance → task blockers → quality → cosmetics.

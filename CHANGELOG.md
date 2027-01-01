@@ -2,6 +2,14 @@
 
 Versions have three numbers: the last for corrections, the middle when something is added that you can call or fill in, the first when something is removed, renamed or answers differently on purpose.
 
+## 1.10.2 (2027-01-01)
+
+A review begins with questions to click. Same skills, same names.
+
+- **The first reply to "review this" is a form:** what you want to know and where the material is. No method, schedule or plan is written before, also when no file is there yet and a plan was asked for. In 1.10.1 these questions stood too deep to be reached.
+- **`xnm` leads a review:** it asks and chooses the skills that look. `xnm-review-orchestrator` tests and joins what they found, finds causes and concludes. Before, both asked and chose.
+- **Not measured:** checked for form only; no comparison with an AI model was made for this version.
+
 ## 1.10.1 (2027-01-01)
 
 Reviews ask first what the person wants to know, and every skill says its rules for answers in fewer words. Same skills, same names.

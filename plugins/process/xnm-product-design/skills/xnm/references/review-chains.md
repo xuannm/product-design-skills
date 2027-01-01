@@ -1,6 +1,13 @@
 # Which skills a review calls
 
-Read this for a standard or deep review: the stage and the channel give the base, what is on the screens adds the rest. A quick look does not need it.
+Read this once the forms of `review-intake.md` are answered: it says which skills look. Load them straight from here, each before the first finding on its aspect; `xnm-review-orchestrator` comes last and joins what they found.
+
+## How many
+- **One aspect named:** straight to its skill, no chain.
+- **Quick:** at most three skills, by the risk the request names: first the skill for the stated concern (`xnm-accessibility-review` for an accessibility worry, `xnm-translation-check` before a language release, the industry plugin's own skill where it covers the concern), then the channel audit, then `xnm-abnormal-case-finder` if a flow or use case is there. No concern stated: `xnm-design-system-lint` (ScreenID and StringID only), the channel audit, `xnm-abnormal-case-finder`. A tool people work in all day: `xnm-web-audit` with its `work-applications.md` first. `xnm-translation-check` not installed: look for cut and untranslated text yourself and say "translations not checked". Say what was left out and why.
+- **Standard or deep:** the chain of the stage, and the topics by what is seen on the screens (below).
+- **Channel audit:** app `xnm-mobile-app-audit`; web and tools people work in `xnm-web-audit`; any other the audit the pack names.
+- Drop a skill whose input is missing, and every aspect the user ruled out.
 
 ## By stage
 | Stage | Default chain |

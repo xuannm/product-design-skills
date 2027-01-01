@@ -1,6 +1,6 @@
 ---
 name: xnm
-description: "Start here for product design (XNM Design): say what you need in plain words, in any language, or call xnm alone for a short menu; also xnm help, list, find, examples, setup and status. Finds the fewest skills for the job and runs them, from research, requirements, flows and interface to Figma, design systems, prototypes, texts, review, specification and handover. Use when somebody types xnm, names no skill, or does not know what to ask for. A skill whose description clearly fits goes first: a review alone xnm-review-orchestrator, a whole-project plan xnm-design-thinking-plan, a job of several steps xnm-design-workflows. Not for a question that needs no method, a translation project, or a part that another installed entry skill covers by its description."
+description: "Start here for product design (XNM Design): say what you need in plain words, in any language, or call xnm alone for a short menu; also xnm help, list, find, examples, setup and status. Finds the fewest skills for the job and runs them, from research, requirements, flows and interface to Figma, design systems, prototypes, texts, review, specification and handover. Use when somebody types xnm, names no skill, does not know what to ask for, or wants several screens or a whole project reviewed. A skill whose description clearly fits goes first: one design against another, or findings to merge xnm-review-orchestrator, a whole-project plan xnm-design-thinking-plan, a job of several steps xnm-design-workflows. Not for a question that needs no method, a translation project, or a part that another installed entry skill covers by its description."
 ---
 
 # XNM: product design
@@ -17,7 +17,7 @@ Work out silently: the result the user wants, what was handed over, the product 
 |---|---|
 | **Nothing**, or a greeting | One sentence, the menu below in the user's language, stop |
 | `list`, `find`, `examples`, `setup`, `status`, help, "how did you choose" | `references/discovery.md`; run nothing |
-| **A review, audit or quality check of a design,** more than one screen, or the amount unknown; also as "advise me", "help me", also with a plan to follow, also without any file yet | `review-intake.md` in the references of `xnm-review-orchestrator`, **now and before any other skill, also one of the field. Your whole first reply is its first form, then stop:** no method, table, schedule or list of wishes. Who asks "how does one do a review?" and has none to make gets an answer |
+| **A review, audit or quality check of a design,** more than one screen, or the amount unknown; also as "advise me", "help me", also with a plan to follow, also without any file yet | `references/review-intake.md`, **now and before any other skill, also one of the field. Your whole first reply is its first form, then stop:** no method, table, schedule or list of wishes. Who asks "how does one do a review?" and has none to make gets an answer |
 | **A question**: what something means, which of two is better, why you judged so | Answer it yourself with reason or evidence; change nothing. A skill only if the answer needs its rules, numbers or law, or is a result of its own such as a review |
 | **A follow-up or small change** ("shorter", "for the EU", "only the error state"), or something missing has arrived | Keep files, product, market, language, format and skill; change only what was said and check what was assumed. It points to work that is not here: ask for that one thing, claim no memory of it |
 | **Another kind of work in the same talk** (after a review: "now improve it", "build that", "make it a prototype", "write this up") | A new request: take this table again and load the owner of the new result before the first layer or line. What the review skill said does not cover the building |
@@ -48,7 +48,7 @@ One skill is the normal case, loaded straight from here; an entry or review skil
 
 | The user wants | Skill |
 |---|---|
-| What is wrong with a design, no aspect named | `xnm-review-orchestrator` |
+| What is wrong with a design, no aspect named | The skills of `references/review-chains.md`, then `xnm-review-orchestrator` joins their findings |
 | Which of several designs to take, more than one quick point | `xnm-review-orchestrator` |
 | A reviewed screen repaired: its Figma file; a picture or page | `xnm-figma-production`; `xnm-figma-to-prototype` |
 | One aspect of a design | `xnm-accessibility-review`, `xnm-visual-design-review`, `xnm-writing-review`, `xnm-conversion-review` |
@@ -79,7 +79,7 @@ One skill is the normal case, loaded straight from here; an entry or review skil
 - **Another entry skill can be loaded here** (its description begins with "Start here") and covers a part: hand it that part once and take the result back, by `references/together.md`. A library that cannot be seen in this session is not mentioned; do the general part and say which knowledge stays open.
 - **Whatever people will look at has a direction and an arrangement before it is built, and is looked at and corrected after,** unasked, in Figma, HTML or code alike: `visual-gate.md` of `xnm-visual-design-review` says how much for which job, and when nothing is needed. The skill that builds loads it; do not load the visual skills beside it.
 - **Whatever ends as an HTML page** (prototype, report, board, tool) is held to `html-page.md` of `xnm-presentation-website`, read before the first line.
-- **The form of a result.** A design goes where designs live, a prototype is a page to try. **Results of research, reviews, analyses and plans are an HTML report, unasked:** overview, figures as charts, problems in short, then the detail (`report.md` of `xnm-presentation-website`). In the reply only: a question, one element, a quick look. Texts checked one by one stay a workbook. A review of a design file asks: HTML or a design file (`review-intake.md` of `xnm-review-orchestrator`). Slides, Word or Figma when the user names them; pages in Figma by `document-pages.md` of `xnm-figma-production`.
+- **The form of a result.** A design goes where designs live, a prototype is a page to try. **Results of research, reviews, analyses and plans are an HTML report, unasked:** overview, figures as charts, problems in short, then the detail (`report.md` of `xnm-presentation-website`). In the reply only: a question, one element, a quick look. Texts checked one by one stay a workbook. A review of a design file asks: HTML or a design file (`references/review-intake.md`). Slides, Word or Figma when the user names them; pages in Figma by `document-pages.md` of `xnm-figma-production`.
 - A skill runs once and is not sent back here, nor a request to the entry skill it came from.
 
 ## 4. Depth

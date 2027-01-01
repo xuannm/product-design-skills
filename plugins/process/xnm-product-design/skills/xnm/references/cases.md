@@ -26,7 +26,7 @@ Look into the files, the project and this conversation first. What the user rule
 
 | Missing | Do |
 |---|---|
-| The material of a review of several screens | No advice and no plan in its place: the forms of `review-intake.md` of `xnm-review-orchestrator` ask for it |
+| The material of a review of several screens | No advice and no plan in its place: the forms of `references/review-intake.md` ask for it |
 | A file, or a link that does not open | The part that is possible without it; name the one thing and what it is needed for. No part possible: stop there |
 | An earlier result (a flow for a specification, findings for a ranking) | Enough material here: make its smallest version first, marked as a draft. Not enough: start with that step and say why |
 | Answers of people, measurements | The plan or guide that gets them |

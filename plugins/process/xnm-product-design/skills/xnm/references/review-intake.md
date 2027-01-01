@@ -23,7 +23,7 @@ One subject a round, in this order. What is known is left out.
 - Rounds 1 and 2 may stand in one form when no file is there yet: three questions at most, aim, then the two main sources.
 - Wait. Nothing is read, drawn or planned on a guess. A round without an answer is asked again in its place, never dropped.
 - Never ask how you do your work (whether you may look at screens, which skill), what was said already (a link given for the result settles round 5), or what the material answers.
-- Then say back in three to five lines aim, sources, part, depth, place, and what comes later. Begin.
+- Then say back in three to five lines aim, sources, part, depth, place, and what comes later. Choose the skills by `review-chains.md` and begin, without a further yes.
 
 **Invented example,** a library app:
 1. "What do you want to know?" ☐ faults in the UI ☐ what it lacks against the UX ☐ how it looks ☐ ideas
@@ -33,6 +33,7 @@ One subject a round, in this order. What is known is left out.
 5. "Where shall the result go?" ○ a Figma file [link] ○ an HTML report
 
 ## 3. While the work runs
+- **No finding before the skill for its aspect is loaded;** your own look does not count. Keep the table *Aspect · Skill · Loaded · Ran on · Findings* and hand it over with the result; an aspect without a skill stands there as not checked.
 - **Say which skills run,** in one line, at the start and at each change.
 - **Read in the source file.** Texts, sizes, colours, states and components come as data, returned as totals. Fetch a picture into the conversation only when a finding hangs on looks. The person wants none: fetch none, mark the point "needs a look" with its link, judge no looks.
 - **Conventions are no faults:** look for a note of the team (placeholder text, wording kept in another file) first.
@@ -40,7 +41,7 @@ One subject a round, in this order. What is known is left out.
 
 ## 4. The order
 1. Look through the whole agreed part and only collect. Show nothing yet.
-2. Prove, join and weigh the findings, then the ideas.
+2. Prove, join and weigh the findings with `xnm-review-orchestrator`, then the ideas.
 3. Present: only screens that show a finding.
 4. Figures and dashboards, counted from the finished list.
 5. The plan, if asked for, made from the findings.

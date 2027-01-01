@@ -1,6 +1,6 @@
 # xnm
 
-> Start here for product design (XNM Design): say what you need in plain words, in any language, or call xnm alone for a short menu; also xnm help, list, find, examples, setup and status. Finds the fewest skills for the job and runs them, from research, requirements, flows and interface to Figma, design systems, prototypes, texts, review, specification and handover. Use when somebody types xnm, names no skill, or does not know what to ask for. A skill whose description clearly fits goes first: a review alone xnm-review-orchestrator, a whole-project plan xnm-design-thinking-plan, a job of several steps xnm-design-workflows. Not for a question that needs no method, a translation project, or a part that another installed entry skill covers by its description.
+> Start here for product design (XNM Design): say what you need in plain words, in any language, or call xnm alone for a short menu; also xnm help, list, find, examples, setup and status. Finds the fewest skills for the job and runs them, from research, requirements, flows and interface to Figma, design systems, prototypes, texts, review, specification and handover. Use when somebody types xnm, names no skill, does not know what to ask for, or wants several screens or a whole project reviewed. A skill whose description clearly fits goes first: one design against another, or findings to merge xnm-review-orchestrator, a whole-project plan xnm-design-thinking-plan, a job of several steps xnm-design-workflows. Not for a question that needs no method, a translation project, or a part that another installed entry skill covers by its description.
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -20,7 +20,7 @@ Work out silently: the result the user wants, what was handed over, the product 
 |---|---|
 | **Nothing**, or a greeting | One sentence, the menu below in the user's language, stop |
 | `list`, `find`, `examples`, `setup`, `status`, help, "how did you choose" | `references/discovery.md`; run nothing |
-| **A review, audit or quality check of a design,** more than one screen, or the amount unknown; also as "advise me", "help me", also with a plan to follow, also without any file yet | `review-intake.md` in the references of `xnm-review-orchestrator`, **now and before any other skill, also one of the field. Your whole first reply is its first form, then stop:** no method, table, schedule or list of wishes. Who asks "how does one do a review?" and has none to make gets an answer |
+| **A review, audit or quality check of a design,** more than one screen, or the amount unknown; also as "advise me", "help me", also with a plan to follow, also without any file yet | `references/review-intake.md`, **now and before any other skill, also one of the field. Your whole first reply is its first form, then stop:** no method, table, schedule or list of wishes. Who asks "how does one do a review?" and has none to make gets an answer |
 | **A question**: what something means, which of two is better, why you judged so | Answer it yourself with reason or evidence; change nothing. A skill only if the answer needs its rules, numbers or law, or is a result of its own such as a review |
 | **A follow-up or small change** ("shorter", "for the EU", "only the error state"), or something missing has arrived | Keep files, product, market, language, format and skill; change only what was said and check what was assumed. It points to work that is not here: ask for that one thing, claim no memory of it |
 | **Another kind of work in the same talk** (after a review: "now improve it", "build that", "make it a prototype", "write this up") | A new request: take this table again and load the owner of the new result before the first layer or line. What the review skill said does not cover the building |
@@ -51,7 +51,7 @@ One skill is the normal case, loaded straight from here; an entry or review skil
 
 | The user wants | Skill |
 |---|---|
-| What is wrong with a design, no aspect named | `xnm-review-orchestrator` |
+| What is wrong with a design, no aspect named | The skills of `references/review-chains.md`, then `xnm-review-orchestrator` joins their findings |
 | Which of several designs to take, more than one quick point | `xnm-review-orchestrator` |
 | A reviewed screen repaired: its Figma file; a picture or page | `xnm-figma-production`; `xnm-figma-to-prototype` |
 | One aspect of a design | `xnm-accessibility-review`, `xnm-visual-design-review`, `xnm-writing-review`, `xnm-conversion-review` |
@@ -82,7 +82,7 @@ One skill is the normal case, loaded straight from here; an entry or review skil
 - **Another entry skill can be loaded here** (its description begins with "Start here") and covers a part: hand it that part once and take the result back, by `references/together.md`. A library that cannot be seen in this session is not mentioned; do the general part and say which knowledge stays open.
 - **Whatever people will look at has a direction and an arrangement before it is built, and is looked at and corrected after,** unasked, in Figma, HTML or code alike: `visual-gate.md` of `xnm-visual-design-review` says how much for which job, and when nothing is needed. The skill that builds loads it; do not load the visual skills beside it.
 - **Whatever ends as an HTML page** (prototype, report, board, tool) is held to `html-page.md` of `xnm-presentation-website`, read before the first line.
-- **The form of a result.** A design goes where designs live, a prototype is a page to try. **Results of research, reviews, analyses and plans are an HTML report, unasked:** overview, figures as charts, problems in short, then the detail (`report.md` of `xnm-presentation-website`). In the reply only: a question, one element, a quick look. Texts checked one by one stay a workbook. A review of a design file asks: HTML or a design file (`review-intake.md` of `xnm-review-orchestrator`). Slides, Word or Figma when the user names them; pages in Figma by `document-pages.md` of `xnm-figma-production`.
+- **The form of a result.** A design goes where designs live, a prototype is a page to try. **Results of research, reviews, analyses and plans are an HTML report, unasked:** overview, figures as charts, problems in short, then the detail (`report.md` of `xnm-presentation-website`). In the reply only: a question, one element, a quick look. Texts checked one by one stay a workbook. A review of a design file asks: HTML or a design file (`references/review-intake.md`). Slides, Word or Figma when the user names them; pages in Figma by `document-pages.md` of `xnm-figma-production`.
 - A skill runs once and is not sent back here, nor a request to the entry skill it came from.
 
 ## 4. Depth
@@ -158,7 +158,7 @@ Look into the files, the project and this conversation first. What the user rule
 
 | Missing | Do |
 |---|---|
-| The material of a review of several screens | No advice and no plan in its place: the forms of `review-intake.md` of `xnm-review-orchestrator` ask for it |
+| The material of a review of several screens | No advice and no plan in its place: the forms of `references/review-intake.md` ask for it |
 | A file, or a link that does not open | The part that is possible without it; name the one thing and what it is needed for. No part possible: stop there |
 | An earlier result (a flow for a specification, findings for a ranking) | Enough material here: make its smallest version first, marked as a draft. Not enough: start with that step and say why |
 | Answers of people, measurements | The plan or guide that gets them |
@@ -661,6 +661,120 @@ If step 3 is missing, the plan stops there and says so. Steps 5 and 6 are not re
 
 ---
 
+## File: `references/review-chains.md`
+
+# Which skills a review calls
+
+Read this once the forms of `review-intake.md` are answered: it says which skills look. Load them straight from here, each before the first finding on its aspect; `xnm-review-orchestrator` comes last and joins what they found.
+
+## How many
+- **One aspect named:** straight to its skill, no chain.
+- **Quick:** at most three skills, by the risk the request names: first the skill for the stated concern (`xnm-accessibility-review` for an accessibility worry, `xnm-translation-check` before a language release, the industry plugin's own skill where it covers the concern), then the channel audit, then `xnm-abnormal-case-finder` if a flow or use case is there. No concern stated: `xnm-design-system-lint` (ScreenID and StringID only), the channel audit, `xnm-abnormal-case-finder`. A tool people work in all day: `xnm-web-audit` with its `work-applications.md` first. `xnm-translation-check` not installed: look for cut and untranslated text yourself and say "translations not checked". Say what was left out and why.
+- **Standard or deep:** the chain of the stage, and the topics by what is seen on the screens (below).
+- **Channel audit:** app `xnm-mobile-app-audit`; web and tools people work in `xnm-web-audit`; any other the audit the pack names.
+- Drop a skill whose input is missing, and every aspect the user ruled out.
+
+## By stage
+| Stage | Default chain |
+|---|---|
+| Exploration | xnm-persona-jtbd → xnm-design-benchmark-research (Table depth) → xnm-design-critique-session |
+| Fixing the flow | xnm-use-case-writer → xnm-abnormal-case-finder → xnm-cognitive-walkthrough-goms → xnm-heuristic-evaluation → xnm-spec-traceability |
+| Finishing the UI | xnm-design-system-lint → xnm-ui-pixel-qa → with several languages xnm-translation-check (→ xnm-rtl-ltr-bidi-review) → xnm-accessibility-review → the channel audit |
+| Before handover | the whole UI-finishing group + relevant topics + xnm-spec-traceability → xnm-review-publisher |
+| After release | xnm-ux-metrics-heart → xnm-usability-test-plan for flags still open |
+
+The chain is the full set of a deep review. In a standard one take the main audit of the channel and those steps and topics whose subject is really in the material, usually two to four skills.
+
+## By channel (main audit)
+App → `xnm-mobile-app-audit`; web → `xnm-web-audit`; any other channel → the audit the industry pack names. Pass the industry to every skill you run so it applies the pack.
+
+## Topics triggered by what the inventory finds
+Any industry:
+| Seen in the design | Add skill |
+|---|---|
+| RTL languages | xnm-rtl-ltr-bidi-review |
+| Multi-step flows | xnm-cognitive-walkthrough-goms |
+| A lot of text / messages / errors | xnm-writing-review |
+| A build already exists | xnm-design-build-parity |
+| Accessibility is a stated goal, the product must meet an accessibility law, or the stage is finishing the UI or before handover | xnm-accessibility-review (the audits then skip their own accessibility checks: `A11Y` and WFM-02 in `xnm-web-audit`; PLAT-01, -02, -03, -05, -06 and FRM-01 in `xnm-mobile-app-audit`) |
+| The screens are hard to scan, crowded or flat, or could belong to any product | xnm-visual-design-review |
+| Sign-up, pricing, checkout, upsell, retention or cancellation | xnm-persuasive-design-review |
+| The goal is more completed sign-ups or purchases on a landing page, pricing page or checkout | xnm-conversion-review |
+| The product has a chatbot, assistant, generative feature or agent | xnm-ai-experience-review |
+| A tool people work in: records, roles, lists, approvals, administration | xnm-web-audit with its `work-applications.md`, first in the chain also in Quick mode; its two matrices go on to the other skills |
+| One list or form in an ordinary product | `questions.md` in the references of xnm-abnormal-case-finder, only the lines whose thing is on the screen |
+| Search is a main route to content | xnm-search-ux-review |
+| Menus and wayfinding | xnm-navigation-review |
+| Emails are part of the journey | xnm-email-review |
+| An intranet or employee portal | xnm-intranet-review |
+| Social channels are part of the service | xnm-social-content-review |
+| Users under 18 | xnm-young-users-review |
+| Users cannot find things; a new or restructured navigation | xnm-information-architecture · xnm-tree-testing |
+
+`xnm-translation-check` belongs to the plugin `xnm-globalization`, which can be added. When it is not installed, look for cut and untranslated text on the screens given, and list "translations not checked" under what was not looked at.
+
+An industry pack adds the industry's own channel audit and topic skills; when a pack is loaded, read its file for this skill and add those to the chain.
+
+---
+
+## File: `references/review-intake.md`
+
+# What is asked before a review
+
+Read this before a review of more than one screen, when the aim, the material, the part, the depth or the place of the result is open. **The first form is the first thing the person sees:** no method, plan, schedule or advice before it, also when no file is there yet and a plan was asked for. The plan comes out of the findings.
+
+**Contents:** 1. The rounds · 2. How to ask · 3. While the work runs · 4. The order · 5. A report in a design file
+
+## 1. The rounds
+One subject a round, in this order. What is known is left out.
+
+| Round | Asked | Form |
+|---|---|---|
+| **1. Aim** | Faults in the design itself (values, words, states) · what is missing or different against another source (UX against UI, specification) · how it looks · ideas for improvement | Several may be picked |
+| **2. Material** | All sources the aim needs, together in one form; "later" is an answer. Two sources that differ: which one leads? | A text field for each |
+| **3. Part** | The page in the link, or all pages? Which are out (drafts, rejected)? | One answer |
+| **4. Depth** | `depth.md` of `xnm` | One answer |
+| **5. Place** | An HTML report or a design file? Material in a design file: advise the design file | One answer, a field for the link |
+
+"Review" alone does not answer round 1. Safety, accessibility and law are aims only when the person names them; a risk met on the way is named and does not take over the review.
+
+## 2. How to ask
+- **Call the tool, do not write the questions as text:** `AskUserQuestion`, or the one the app has for it; if it has to be loaded first, load it. One to three questions, the advised choice first, in the person's words. Nothing beside the form but one line saying what it is for. Only when no such tool exists or the call fails: numbers and letters.
+- **A field for a link:** a question of the kind `text` where the tool has it. Where it has only choices: "I paste the link in the field" · "Later" · "There is none"; the free answer of the form takes the link.
+- Rounds 1 and 2 may stand in one form when no file is there yet: three questions at most, aim, then the two main sources.
+- Wait. Nothing is read, drawn or planned on a guess. A round without an answer is asked again in its place, never dropped.
+- Never ask how you do your work (whether you may look at screens, which skill), what was said already (a link given for the result settles round 5), or what the material answers.
+- Then say back in three to five lines aim, sources, part, depth, place, and what comes later. Choose the skills by `review-chains.md` and begin, without a further yes.
+
+**Invented example,** a library app:
+1. "What do you want to know?" ☐ faults in the UI ☐ what it lacks against the UX ☐ how it looks ☐ ideas
+2. "Where is it?" UX [link] · UI [link] · Texts [link, or later]
+3. "Your link opens Search. Only that, or all 24 pages?" ○ all, without 3 drafts ○ only Search
+4. "How closely?" ○ quick ○ standard ○ deep
+5. "Where shall the result go?" ○ a Figma file [link] ○ an HTML report
+
+## 3. While the work runs
+- **No finding before the skill for its aspect is loaded;** your own look does not count. Keep the table *Aspect · Skill · Loaded · Ran on · Findings* and hand it over with the result; an aspect without a skill stands there as not checked.
+- **Say which skills run,** in one line, at the start and at each change.
+- **Read in the source file.** Texts, sizes, colours, states and components come as data, returned as totals. Fetch a picture into the conversation only when a finding hangs on looks. The person wants none: fetch none, mark the point "needs a look" with its link, judge no looks.
+- **Conventions are no faults:** look for a note of the team (placeholder text, wording kept in another file) first.
+- **Missing is proved twice:** under its name, then under other words, in components and neighbouring pages. Else "to verify". In Figma a script leaves out what lies inside components unless it sets `figma.skipInvisibleInstanceChildren = false`; try the search first on a text you know is there.
+
+## 4. The order
+1. Look through the whole agreed part and only collect. Show nothing yet.
+2. Prove, join and weigh the findings with `xnm-review-orchestrator`, then the ideas.
+3. Present: only screens that show a finding.
+4. Figures and dashboards, counted from the finished list.
+5. The plan, if asked for, made from the findings.
+
+## 5. A report in a design file
+- Real screens, brought straight from the source file, not through the conversation. The place is marked, the wanted state stands beside it, a short caption says what and why. No page of text alone.
+- Frames stand out from the canvas: a dark canvas with light frames, or the reverse.
+- Frames about twice as wide and high as the screen shown, so that text stays small beside it.
+- Make one frame, look at it, correct it, then the others.
+
+---
+
 ## File: `references/skill-index.md`
 
 # Skill index
@@ -823,7 +937,7 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 - `xnm-mobile-app-audit`: Checklist audit of an iOS or Android app design. Not: `xnm-web-audit`, `xnm-heuristic-evaluation`, `xnm-accessibility-review`
 - `xnm-navigation-review`: Review the navigation of an app or site. Not: `xnm-information-architecture`, `xnm-tree-testing`, `xnm-search-ux-review`
 - `xnm-persuasive-design-review`: Review how a design uses psychology to influence decisions, and flag deceptive patterns with a fair alternative. Not: `xnm-conversion-review`
-- `xnm-review-orchestrator`: Review a design, or choose between several designs of one thing: picks the review skills that fit, runs them, merges the findings into one …. Not: `xnm`, `xnm-research-review`, `xnm-review-publisher`
+- `xnm-review-orchestrator`: Review a design, or choose between several designs of one thing: tests what the review skills found, merges it into one report with causes …. Not: `xnm`, `xnm-research-review`, `xnm-review-publisher`
 - `xnm-review-publisher`: Send approved review findings to where the team works: Figma annotations, an Excel tracker, tickets, a summary. Not: `xnm-findings-presentation`, `xnm-design-release-notes`
 - `xnm-rtl-ltr-bidi-review`: Check right-to-left and bidirectional behaviour in designs. Not: `xnm-visual-qa`, `xnm-translation-check`
 - `xnm-search-ux-review`: Design or review the search of an app or site: field, suggestions, Enter and Escape, scope, filters, names without accents, codes, results, nothing found …. Not: `xnm-information-architecture`, `xnm-data-visualization-design`, `xnm-navigation-review`
