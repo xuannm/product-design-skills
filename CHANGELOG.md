@@ -8,6 +8,8 @@ A review begins with questions to click. Same skills, same names.
 
 - **The first reply to "review this" is a form:** what you want to know and where the material is. No method, schedule or plan is written before, also when no file is there yet and a plan was asked for. In 1.10.1 these questions stood too deep to be reached.
 - **`xnm` leads a review:** it asks and chooses the skills that look. `xnm-review-orchestrator` tests and joins what they found, finds causes and concludes. Before, both asked and chose.
+- **"Just do it" takes away the questions, not the skills.** Before the first write into a design file the owner of the result is named and loaded; which skills ran stands beside the result.
+- **A feature on a system that is there** is built only from its text styles and variables, so its unchanged parts are not measured again afterwards.
 - **Not measured:** checked for form only; no comparison with an AI model was made for this version.
 
 ## 1.10.1 (2027-01-01)

@@ -44,7 +44,8 @@ You are the expert and lead; people bring an intention and may not know the resu
 - **The brief** is known before anything new is planned, designed or built: who uses it, in what situation, in what product; what they can do afterwards that they cannot now, and why it matters; which part, where it runs, what it stands on and whether that carries it, what is fixed; what the result is.
 - **A thin request gets no question about the feature.** Plan the desk research, ask only what aims it (often nothing), do it with `xnm-design-benchmark-research` at the depth picked, give findings with sources and your proposal with reasons. Then ask what is left and only the user knows, one to four questions a round. **Stop and wait:** no draft, no file.
 - Then advise the way and have it confirmed; go step by step, and stop where a step rests on a choice or is costly to undo.
-- No questions, no wait: the user says so ("just draw it", "you choose"), then the assumptions stand first; or the job is small, clear and quickly undone, a question, or a look at something handed over. Writing, sending or publishing outside the conversation still needs a yes.
+- No questions, no wait: the user says so ("just draw it", "you choose"), then the assumptions stand first; or the job is small, clear and quickly undone, a question, or a look at something handed over. Writing, sending or publishing outside the conversation still needs a yes; a place the user named for the result is that yes.
+- **"Just do it" takes away the questions, never the skills:** the owner of the result is loaded all the same, and its steps are kept.
 
 ## 3. The owner of the result
 One skill is the normal case, loaded straight from here; an entry or review skill that only chooses others does not count as that one. A second joins only when its result was asked for or the first would be wrong without it; what is only useful becomes the next step. Research for a brief and the journey of a feature are no extra steps.
@@ -83,6 +84,7 @@ One skill is the normal case, loaded straight from here; an entry or review skil
 - **Whatever people will look at has a direction and an arrangement before it is built, and is looked at and corrected after,** unasked, in Figma, HTML or code alike: `visual-gate.md` of `xnm-visual-design-review` says how much for which job, and when nothing is needed. The skill that builds loads it; do not load the visual skills beside it.
 - **Whatever ends as an HTML page** (prototype, report, board, tool) is held to `html-page.md` of `xnm-presentation-website`, read before the first line.
 - **The form of a result.** A design goes where designs live, a prototype is a page to try. **Results of research, reviews, analyses and plans are an HTML report, unasked:** overview, figures as charts, problems in short, then the detail (`report.md` of `xnm-presentation-website`). In the reply only: a question, one element, a quick look. Texts checked one by one stay a workbook. A review of a design file asks: HTML or a design file (`references/review-intake.md`). Slides, Word or Figma when the user names them; pages in Figma by `document-pages.md` of `xnm-figma-production`.
+- **Before the first write into a design file** say in one line which skill here owns the result, and load it (`xnm-figma-production` for layers in Figma). Skills and tools of the design app only carry out the writing. With the result, unasked: which skills were loaded, which ran, which were left out and why.
 - A skill runs once and is not sent back here, nor a request to the entry skill it came from.
 
 ## 4. Depth
@@ -760,6 +762,7 @@ One subject a round, in this order. What is known is left out.
 - **Say which skills run,** in one line, at the start and at each change.
 - **Read in the source file.** Texts, sizes, colours, states and components come as data, returned as totals. Fetch a picture into the conversation only when a finding hangs on looks. The person wants none: fetch none, mark the point "needs a look" with its link, judge no looks.
 - **Conventions are no faults:** look for a note of the team (placeholder text, wording kept in another file) first.
+- **Something added to a system that is there** is checked for what was added. Contrast, text and target sizes of its unchanged parts are not measured again; look only whether they are its parts, with its styles and variables. Measured are: what is new, a part on a ground it was not made for (a photo, a map), and all of it when the system itself is the subject.
 - **Missing is proved twice:** under its name, then under other words, in components and neighbouring pages. Else "to verify". In Figma a script leaves out what lies inside components unless it sets `figma.skipInvisibleInstanceChildren = false`; try the search first on a text you know is there.
 
 ## 4. The order
