@@ -6,6 +6,7 @@ Remember one name: **`xnm`**. Write it, then say what you need, in any language.
 | --- | --- | --- | --- |
 | A rough idea or a goal | The topic led to its end, step by step | "We want guests to rebook without calling us. Take me through it." | `/xnm-product-design:xnm` |
 | A topic to understand | Research in full, with a recommendation | "How do others let people split a bill, and what do users complain about?" | `/xnm-product-design:xnm-research` |
+| One thing that others do too | Their pictures and documents collected, or compared | "Collect how ticket apps show a delayed train, pictures and help pages." | `/xnm-product-design:xnm-benchmark` |
 | An agreed concept | The design system and all screens | "Here is the concept. Build the system and the screens from it." | `/xnm-product-design:xnm-build-from-concept` |
 | Several designs, or a task | Three ways compared, and a test plan | "Make three versions of the booking page and tell me how to test them." | `/xnm-product-design:xnm-compare-designs` |
 | Comments or feedback on a topic | The next version, and what changed | "Here are the notes of the meeting. Make version 2." | `/xnm-product-design:xnm-continue-topic` |
@@ -27,6 +28,7 @@ In Vietnamese:
 
 - **Vietnamese:** "Mình muốn khách tự đổi lịch mà không phải gọi điện, dẫn mình từng bước."
 - **Vietnamese:** "Các app khác cho chia hóa đơn thế nào, người dùng chê gì?"
+- **Vietnamese:** "Gom hình và tài liệu về cách các app vé tàu báo trễ chuyến."
 - **Vietnamese:** "Concept chốt rồi, dựng design system và các màn hình giúp mình."
 - **Vietnamese:** "Làm ba phương án trang đặt lịch và cách thử."
 - **Vietnamese:** "Đây là góp ý sau buổi họp, làm bản V2 giúp mình."

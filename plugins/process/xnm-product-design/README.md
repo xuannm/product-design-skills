@@ -32,6 +32,7 @@ Often it starts without being called. Called alone, it shows a short menu.
 | --- | --- | --- |
 | Lead a topic | From a rough idea to released documents, step by step | `xnm` |
 | Understand a topic | Rivals, praise and complaints, rules, your own notes, and a recommendation | `xnm-research` |
+| Look things up at others | Pictures and documents on one subject collected by maker and state, or compared side by side | `xnm-benchmark` |
 | Build from a concept | The design system and all screens, proved on the hard ones first | `xnm-build-from-concept` |
 | Choose between designs | Three ways compared, and a test plan | `xnm-compare-designs` |
 | Go on after feedback | Every remark answered, the next version, a list of changes | `xnm-continue-topic` |

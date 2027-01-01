@@ -56,6 +56,7 @@ Extract:
 |---|---|---|---|---|
 | **Table** | How others do something, no deliverable named; an answer soon; no Figma; the research for a thin brief | 4 to 8 targets, one task | 1 to 5 in short form (for a thin brief in full, with `references/public-feedback.md` and the laws and platform rules that apply), 9, 10, the table format of step 12 | The platform module only |
 | **Board** | They want to see it, hand over screenshots or a video, ask for notes on pictures, strengths and weaknesses, chances | 2 to 6 products, one task or screen; an HTML page, Figma or FigJam. Pictures given and only notes wanted: that is all, no search, no matrix | 1 to 5, 9 to 11 as far as asked | `references/visual-board.md`, `references/screenshots.md`, `references/competitive-analysis.md`, the platform module |
+| **Collection** | Everything there is on one subject, to look things up in: "collect all pictures and documents on …", "do we have a benchmark of …?" | As many makers and states as agreed; pictures, documents and a register, no judgement | 1 to 4, in the order of its page | `references/collection.md`, `references/screenshots.md`, the platform module |
 | **Quick** | A report or deck, wanted short | 4 targets, one platform, mandatory legal items only, 12 to 15 slides | All, same structure as Full | `references/full-study.md`, then every file its steps name |
 | **Full** | A deck, a report or a study | 6 to 10 targets, all applicable dimensions, full legal review, 25 to 40 slides | All | The same |
 
@@ -241,6 +242,53 @@ Benchmark this for me:
 ```
 Benchmark recurring payments for our mobile app.
 ```
+
+---
+
+## File: `references/collection.md`
+
+# A collection of pictures and documents
+
+Read this when somebody wants everything there is on how others do one thing: "do we have a benchmark of …?", "collect all screens of …". The result is a library to look things up in, not a judgement. Ways and limits of collecting: `screenshots.md`; networks and owner groups: `public-feedback.md`.
+
+**Contents:** Before · The grid · Going round · Each entry · What is handed over · Adding to it later
+
+## Before
+One form, with what is not yet known: the subject and where it ends (what counts, what is only next to it) · which kinds of product and which makers, markets, years · for what, and by when · where it goes. A default for each, the first row advised.
+
+**First what is there.** Where the team keeps its benchmarks, if the session reaches it: an older collection is carried on, with the age of each entry looked at. Not reached: say so, and ask for it once.
+
+## The grid
+Before the search: the makers down, and across **the states the subject can be in** (empty, in use, at its limit, on a fault, set up, shown small elsewhere). People collect the main picture eight times and the other states never. The grid is the plan of the search, and later the list of what was found.
+
+Names first: what each maker calls it, in the languages of its markets. One search with our own word finds our own word.
+
+## Going round
+1. **Documents:** manuals, help pages, press kits, guidelines, patents, standards; the pages that hold the subject, with their numbers.
+2. **Pictures:** from those documents and from official pages, then tests by the press, then public libraries.
+3. **Films and networks that forbid programs:** a capture list for the user, with link, what to look for and time; what comes back goes into the grid.
+4. **Second round,** only for the empty cells, with other names and markets. Two searches without a find: "not found", with where one looked.
+
+Stop when a round brings nothing new, or at the limit that was agreed. **"All" is never promised:** say how many makers, which sources, which day.
+
+## Each entry
+ID · maker, product, version or year, market · state in the grid · picture, as it is, uncut, or the reason why only a link · what one sees, in one line, without praise · official, press, user · link, page or time, day it was opened. Unknown stays "unknown". A drawing, a concept and a real product are told apart. The same picture from three sites is one entry, with the best source.
+
+Pictures and documents of others stay inside the project, with their source; documents are linked and not copied whole. What goes outside is asked first of the people who look after rights.
+
+## What is handed over
+1. **Answer first, three lines:** is there something, how much, what stands out.
+2. **The grid,** with a count in each cell and the gaps to be seen.
+3. **The pictures,** by state, so that the same moment stands side by side; a second way through them by maker.
+4. **The documents,** a list: title, maker, pages that matter, link.
+5. **Not found, and the capture list.**
+
+At the place the user named: a page in the design file, a board or an HTML page; the register as a table, so that it can be sorted and carried on. Ten pictures or more are first shown as the grid with a few of them, then completed.
+
+Patterns that catch the eye may stand in two or three lines, called a first impression. Strengths, weaknesses and what to learn are the next step: a board (`visual-board.md`) from the same entries, nothing collected twice.
+
+## Adding to it later
+Same IDs, same grid, a date for each round. An entry that is replaced stays, marked with the newer one: how a maker changed its mind is often the most useful thing in it.
 
 ---
 

@@ -68,7 +68,7 @@ One skill is the normal case, loaded straight from here; an entry or review skil
 | A look of its own | Ask for a concept or for examples to follow, and build on them. `xnm-art-direction` only serves another job; do not offer it, list it in a menu or name it as a next step |
 | Something to click, a page | `xnm-figma-to-prototype` |
 | Layers in Figma; a design system out of a look | `xnm-figma-production`; `xnm-concept-to-system` |
-| How others solve it | `xnm-design-benchmark-research` |
+| How others solve it; all pictures and documents on one subject collected | `xnm-design-benchmark-research` |
 | What to find out, and how | `xnm-discovery-plan` |
 | Notes and transcripts read; several sources together | `xnm-qualitative-analysis`; `xnm-research-synthesis` |
 | A test with people | `xnm-usability-test-plan` |

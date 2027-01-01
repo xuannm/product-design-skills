@@ -10,6 +10,7 @@ The menu follows the work of a design team, and a topic is led to its released d
 - **New: from an agreed concept to a design system and all screens** (`concept-to-product.md`), proved on the hardest screens first.
 - **New pages:** answering a change request and carrying it out, what has to be ready before a baseline, answering a design that a colleague handed in, the official UX and UI documents, a plan for the team, pushing back on feedback.
 - **New commands:** `xnm-build-from-concept`, `xnm-compare-designs`, `xnm-continue-topic`, `xnm-prepare-presentation`, `xnm-review`, `xnm-feedback`, `xnm-read-technical-documents`, `xnm-fix-issues`, `xnm-change-request`, `xnm-prepare-baseline`, `xnm-plan-team-work`, `xnm-manage-design-system`. `xnm-uat` now also reads videos and photos.
+- **New command `xnm-benchmark`:** collects all pictures and documents on one subject, by maker and state, with a list of what was not found (`collection.md` of `xnm-design-benchmark-research`), or compares them. `xnm-research` stays for the full research.
 - **Renamed commands:** `xnm-compare-competitors` is `xnm-research`, a full research; `xnm-write-spec` is `xnm-write-design-documents`.
 - **Removed commands, use `xnm` and say what you need:** `xnm-new-feature`, `xnm-draw-flow`, `xnm-find-edge-cases`, `xnm-review-screen`, `xnm-before-handover`, `xnm-prepare-study`, `xnm-learn-from-interviews`. Their skills are all there.
 - **No look is invented and offered any more:** without a concept `xnm` asks for one or for examples to follow.
