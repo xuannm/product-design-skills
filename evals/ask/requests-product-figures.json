@@ -151,6 +151,55 @@
     "gives a range with reasons, no single figure",
     "a reason that is only a guess leads to finding out first"
    ]
+  },
+  {
+   "tests": [
+    "confusable skills"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "PA07",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-behavior-analytics-review"
+   ],
+   "not": [
+    "xnm-conversion-review"
+   ],
+   "request": "We pay for search, video and reminders. Each says it sold the most of our plant boxes. Which one do we stop paying?",
+   "attached": "table of spend and orders by channel, one month",
+   "critical": [
+    "does not read credited orders as what a channel brought",
+    "says how to find out, judged by all orders, before money is moved"
+   ]
+  },
+  {
+   "tests": [
+    "confusable skills"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [],
+   "id": "PA08",
+   "set": "development",
+   "language": "vi",
+   "expect": [
+    "xnm-conversion-review"
+   ],
+   "not": [
+    "xnm-behavior-analytics-review"
+   ],
+   "request": "Khách bấm quảng cáo vào trang bán chậu cây rồi thoát ra luôn. Xem giúp trang đó có gì khiến họ không mua.",
+   "attached": "ảnh chụp trang bán hàng",
+   "critical": [
+    "judges the page itself and does not compare channels"
+   ]
   }
  ]
 }

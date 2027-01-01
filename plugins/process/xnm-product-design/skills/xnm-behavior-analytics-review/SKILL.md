@@ -27,6 +27,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 | Do people reach the value, stay, come back, leave; is it healthy | `references/product-performance.md` |
 | Why did this figure rise or fall | `references/root-cause.md` |
 | What should we improve, is it worth it, what could it bring | `references/opportunity-size.md` |
+| Which channel or campaign brought it, where should the budget go | `references/attribution.md` |
 | Where in this flow, page or form do they struggle | the process below |
 
 Step 1 of the process comes first for all of them. The chain is one: **finding → cause, with how sure → opportunity → size → decision and what will be watched.** Go as far as was asked, say which link is the weakest, and do not jump over one.
