@@ -1,6 +1,6 @@
 # Changelog
 
-Versions have three numbers: the last for corrections, the middle when something is added that you can call or fill in, the first when something is removed, renamed or answers differently on purpose.
+Versions have three numbers: the last for corrections, the middle when something is added, or renamed or removed with a replacement that is named here, the first when something goes without a replacement or your files can no longer be read.
 
 ## 1.11.0 (2027-01-01)
 
@@ -9,7 +9,6 @@ Versions have three numbers: the last for corrections, the middle when something
 - **`xnm-review-orchestrator` is now `xnm-review-summary`.** It no longer chooses the skills of a review, which `xnm` does; it tests and joins what they found, finds the causes and compares designs.
 - **The command `xnm-start-design` is gone.** Use `xnm`: it says the present stage and the way, at most four steps, and has it confirmed once.
 - **Work that belongs whole to one field** goes at once to the entry skill of that field, where one is installed, and that one leads.
-- **A new name and a command less, and still not 2.0.0:** the renamed skill does not stand in the menu, and `xnm` does what the command did.
 - **Not measured:** checked for form only; no comparison with an AI model was made for this version.
 
 ## 1.10.2 (2027-01-01)

@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Set the version of the library.  Run: python tools/set_version.py 1.0.2 "What changed, in one sentence."
 
-Three numbers, X.Y.Z:  Z for corrections and changed text;  Y for new skills, commands or plugins;  X when a skill is renamed or removed.
+Three numbers, X.Y.Z:  Z for corrections and changed text;  Y for new skills, commands or plugins, and when one is
+renamed or removed and CHANGELOG.md says what to use instead;  X when something goes without a replacement, or files of users can no longer be read.
 It writes VERSION, the version in both manifests of every plugin (for Claude and for ChatGPT) and a dated entry in CHANGELOG.md. Claude Code
 gives installed users a new copy only when this number changes, so bring it to main together with a release and never without one.
 Release vX.Y.Z is published from main by .github/workflows/packages.yml; how it is started stands in docs/ci.md.
