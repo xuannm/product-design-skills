@@ -1,11 +1,11 @@
 ---
 description: "Answer a change request, see what it touches, and carry it out."
-argument-hint: "[request or ticket, design link, requirement]"
+argument-hint: "[request · design link · products it holds for]"
 ---
 
 Material: $ARGUMENTS
 
-"help" alone: "Help with a form" in `references/discovery.md` of `xnm`.
+Needs: request · design link · products it holds for. A part missing, or "help": "Help with a form" in `references/discovery.md` of `xnm`.
 
 Use the skill `xnm-design-workflows`, page `references/change-request.md`. Work that belongs whole to one field: the entry skill of that field first.
 

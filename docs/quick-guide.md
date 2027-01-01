@@ -48,7 +48,7 @@ In Vietnamese:
 ## Good to know
 - **Research and a proposal first, then a few questions.** For something new it looks up how others solve it and proposes a brief. Then you get the few questions that are left, with choices to click where the app offers that, and nothing is drawn before you answer. Then you get the steps it advises, and confirm them; it stops again where a choice is yours. Say who it is for, what it should change and where it runs, and there is less to ask. "Just draw it" skips the questions.
 - **The other skills are not gone.** In Claude Code only the lines above stand in the menu. Claude uses the rest by itself. Want a certain one, or to try one out? Name it: "/xnm use xnm-tree-testing for this menu." Forgot the name? `/xnm list` shows all. `help` after any command says what it does and opens a form where you put your links, for example `/xnm-review help`.
-- **ChatGPT and Codex** have no such setting and list every skill. Choose `xnm`.
+- **ChatGPT and Codex** have no commands. Choose `xnm` and send it alone: you get the jobs by number. Send a number, or the name of a job with your link. What is missing is asked with suggestions, and `1A 2C` is a full answer.
 - **After each result** you get one suggestion for the next step. Send it back as it is, or ignore it.
 
 More: [asking in plain words](asking.md) · [workflows](workflows/README.md) · [all skills](../SKILLS.md)

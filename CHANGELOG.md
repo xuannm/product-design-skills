@@ -14,6 +14,8 @@ The menu follows the work of a design team, and a topic is led to its released d
 - **Renamed commands:** `xnm-compare-competitors` is `xnm-research`, a full research; `xnm-write-spec` is `xnm-write-design-documents`.
 - **Removed commands, use `xnm` and say what you need:** `xnm-new-feature`, `xnm-draw-flow`, `xnm-find-edge-cases`, `xnm-review-screen`, `xnm-before-handover`, `xnm-prepare-study`, `xnm-learn-from-interviews`. Their skills are all there.
 - **No look is invented and offered any more:** without a concept `xnm` asks for one or for examples to follow.
+- **A command asks for what is missing:** each names what it needs; what was not typed comes as one form, one field each, also when nothing was typed. Each field has suggestions to click and "You choose"; apps without boxes get the same as 1A, 2C.
+- **In ChatGPT and Codex the same jobs by number:** the entry alone shows the list, a number or a name begins one (`jobs.md`, generated from the commands).
 - **`help` after any command** says what it gives, with an example, and opens a form for the links and facts it needs.
 - **Not measured:** checked for form only; no comparison with an AI model was made.
 

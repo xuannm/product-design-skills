@@ -19,6 +19,7 @@ Work out silently: the result the user wants, what was handed over, the product 
 | `list`, `find`, `examples`, `setup`, `status`, help, "how did you choose" | `references/discovery.md`; run nothing. `help`: also its form for links and facts, then begin with the answer |
 | **The whole request belongs to one field,** and an entry skill for that field can be loaded here (its description begins with "Start here" and covers it) | Load it now with the request as it stands and stop reading here. **It leads to the end:** it asks, chooses the skills, the depth and the way; nothing of this page is asked or run beside it. It loads skills of this library by name when it needs them |
 | **A review, audit or quality check of a design,** more than one screen, or the amount unknown; also as "advise me", "help me", also with a plan to follow, also without any file yet | `references/review-intake.md`, **now and before any other skill. Your whole first reply is its first form, then stop:** no method, table, schedule or list of wishes. Who asks "how does one do a review?" and has none to make gets an answer |
+| **`jobs`, a number after the list, or a job by its name** ("benchmark …"), mostly in an app without commands such as ChatGPT or Codex | `references/jobs.md`: it holds every command by number, with what it needs |
 | **A question**: what something means, which of two is better, why you judged so | Answer it yourself with reason or evidence; change nothing. A skill only if the answer needs its rules, numbers or law, or is a result of its own such as a review |
 | **A follow-up or small change** ("shorter", "for the EU", "only the error state"), or something missing has arrived | Keep files, product, market, language, format and skill; change only what was said and check what was assumed. It points to work that is not here: ask for that one thing, claim no memory of it |
 | **Another kind of work in the same talk** (after a review: "now improve it", "build that", "make it a prototype", "write this up") | A new request: take this table again and load the owner of the new result before the first layer or line. What the review skill said does not cover the building |
@@ -117,6 +118,8 @@ The user's word decides: `--quick`, "just the main problems", "for a meeting thi
 
 ## The menu
 Only when nothing was asked, each line with one or two skill IDs and an example that fits what is known. End with: "Describe the work, or send the file."
+
+**In an app without commands** (ChatGPT, Codex) show the jobs of `references/jobs.md` by number instead: one number is then enough to begin.
 
 1. Research, competitors, requirements: `xnm-design-benchmark-research`, `xnm-discovery-plan`
 2. UX, user flows, interaction: `xnm-interaction-flow-design`, `xnm-information-architecture`

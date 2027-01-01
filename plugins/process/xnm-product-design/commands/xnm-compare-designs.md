@@ -1,11 +1,11 @@
 ---
 description: "Compare designs, or make three ways and plan how to test them."
-argument-hint: "[designs, or a task to solve]"
+argument-hint: "[designs or task · what matters most]"
 ---
 
 Material: $ARGUMENTS
 
-"help" alone: "Help with a form" in `references/discovery.md` of `xnm`.
+Needs: designs or task · what matters most. A part missing, or "help": "Help with a form" in `references/discovery.md` of `xnm`.
 
 Use the skill `xnm-review-summary`, page `references/compare-options.md`. Work that belongs whole to one field: the entry skill of that field first.
 

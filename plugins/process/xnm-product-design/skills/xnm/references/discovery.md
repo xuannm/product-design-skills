@@ -24,13 +24,19 @@ Handle explicit discovery requests before normal task routing. Accept plain text
 | 6. Texts, specification, handover | "Get this ready for the developers" | `xnm-ux-writing`, `xnm-spec-writer`, `xnm-design-workflows` |
 
 ## Help with a form
-For `help` after this entry or after one of its commands:
-1. Two or three lines in the user's language: what it gives, when to take it, one example to send. For the entry: the short menu.
-2. **In the same reply a form,** with `AskUserQuestion`, so that the user can begin at once. One field for each thing the command needs, at most four, the one it cannot do without first: a text field for a link (the design file, a document, a page) or for the task in a sentence; choices to click for what has a few answers, such as which kind of review, which markets, how deep. Each field says what goes in and that it may stay empty. Links go into the field; files are attached in the chat: say so once.
-3. Only ask what this command needs; what the conversation already holds is not asked again.
-4. The answer comes back: begin the command with it, without a second form for the same things. Closed or left empty: stop there, run nothing.
+For `help` after this entry or one of its commands, and whenever a command is called with a part of its "Needs" missing:
+1. Only for `help`: two or three lines in the user's language: what it gives, when to take it, one example to send. For the entry: the short menu.
+2. **A form with one field for each part under "Needs" that is missing,** with `AskUserQuestion`, in the first reply, all in one round, named as they stand there. What the request, its files or the conversation already hold is not asked again: two of three given, one field. A text field for a link (the design file, a document, a page) or a sentence; choices to click for what has a few answers. Each field says what goes in; the one the command cannot do without is marked, the others may stay empty. Links go into the field; files are attached in the chat: say so once.
+3. **Nothing typed after the command:** the same form at once, without the lines of point 1. Nothing missing: no form, begin. A command with a form of its own, such as a review, puts these fields into that form instead of showing two. "You choose" or "no questions": begin, and say what was assumed.
+4. The answer comes back: begin the command with it, without a second form for the same things. Closed, or the marked field left empty: say in a line what is missing, and stop.
 
-Only boxes to click, no text field: offer "I paste the link" and "I attach files" as choices, so that the link goes into the free answer. No form at all: a short list to copy and fill in.
+**For those who do not like to type,** every field can be answered with a click:
+- Two or three suggestions of your own in each field, the likeliest first and marked, with half a line why. Take them from this conversation, the files and links in it, the project, the card of a topic, the present month; otherwise from what is usual for such a product. A suggestion is a guess and looks like one: no invented link, name, date or number.
+- For a link or a file: one that was already seen here, "I attach it in the chat", or "begin without it", with what the result then cannot say.
+- The last choice is "You choose": take the first suggestion, say it in the answer, go on. Free typing stays possible in each field.
+- All clicked and nothing typed must be enough to begin, except where only the user has the material.
+
+**Where the app shows no boxes** (ChatGPT, Codex and others), the same in text: each part numbered, its suggestions as A, B, C, the likeliest first, and "answer like 1A 2C, or write". Where commands do not exist, a job named in plain words is treated as its command would be: what it needs is asked in this way.
 
 ---
 

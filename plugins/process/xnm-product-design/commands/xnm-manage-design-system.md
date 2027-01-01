@@ -1,11 +1,11 @@
 ---
 description: "Look after the design system: wrong use, doubles, gaps, what a change touches."
-argument-hint: "[library, design links, change]"
+argument-hint: "[library link · what is wrong or to change]"
 ---
 
 Material: $ARGUMENTS
 
-"help" alone: "Help with a form" in `references/discovery.md` of `xnm`.
+Needs: library link · what is wrong or to change. A part missing, or "help": "Help with a form" in `references/discovery.md` of `xnm`.
 
 Use the skill `xnm-design-system-governance`; one file against its system: `xnm-design-system-lint`. Work that belongs whole to one field: the entry skill of that field first.
 

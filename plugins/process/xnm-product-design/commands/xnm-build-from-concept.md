@@ -1,11 +1,11 @@
 ---
 description: "Build the design system and all screens from an agreed concept."
-argument-hint: "[concept, design file, flows]"
+argument-hint: "[concept · flows or screens wanted · present library]"
 ---
 
 Material: $ARGUMENTS
 
-"help" alone: "Help with a form" in `references/discovery.md` of `xnm`.
+Needs: concept · flows or screens wanted · present library. A part missing, or "help": "Help with a form" in `references/discovery.md` of `xnm`.
 
 Use the skill `xnm-design-workflows`, page `references/concept-to-product.md`. Work that belongs whole to one field: the entry skill of that field first.
 
