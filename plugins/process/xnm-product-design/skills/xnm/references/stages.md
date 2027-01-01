@@ -33,7 +33,7 @@ Read this when the question is where in the work somebody stands and what to sta
 | | What should we prototype, and how rough? | `xnm-prototype-plan` | `xnm-usability-test-plan` |
 | | Build or change a design in Figma as editable layers, or prepare it when nothing can be written | `xnm-figma-production` | `xnm-concept-to-system`, `xnm-ui-pixel-qa` |
 | | Make an idea, a requirement or a design something people can click | `xnm-figma-to-prototype` | `xnm-prototype-device-packaging` |
-| | Does the prototype or page run, and what is broken? | `xnm-browser-check` | `xnm-review-orchestrator` |
+| | Does the prototype or page run, and what is broken? | `xnm-browser-check` | `xnm-review-summary` |
 | | Get the prototype onto phones and tablets | `xnm-prototype-device-packaging` | `xnm-prototype-test-readiness` |
 | | The prototype has to be a real Android or iPhone app, with simulated data | `xnm-native-prototype` | `xnm-prototype-test-readiness` |
 | | Is the prototype ready for participants? | `xnm-prototype-test-readiness` | `xnm-usability-test-plan` |
@@ -64,7 +64,7 @@ Read this when the question is where in the work somebody stands and what to sta
 | | Can they find things in this structure? | `xnm-tree-testing` | |
 | | Is variant B better, on live traffic? | `xnm-ab-test-plan` | `xnm-ux-statistics` |
 | | Where will a first-time user fail on this task, with no users to test? | `xnm-cognitive-walkthrough-goms` | |
-| Review | Check a design before handover or release | `xnm-review-orchestrator`, which chooses among the review skills | `xnm-review-publisher` |
+| Review | Check a design before handover or release | the skills of `references/review-chains.md`, then `xnm-review-summary` | `xnm-review-publisher` |
 | | One aspect only | the review skill named for it: `xnm-accessibility-review`, `xnm-visual-design-review`, `xnm-persuasive-design-review`, `xnm-ai-experience-review`, `xnm-search-ux-review`, `xnm-navigation-review`, `xnm-email-review`, `xnm-intranet-review`, `xnm-social-content-review`, `xnm-young-users-review` | |
 | | The build against the design | `xnm-design-build-parity` | |
 | Share | Results must lead to a decision | `xnm-findings-presentation` | |

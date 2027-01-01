@@ -1,6 +1,6 @@
 # When good aims contradict each other
 
-Read when two sound arguments stand against each other: consistent or usable here, flexible or maintainable, beautiful or fast, brand or contrast, one part for all or two. Rights and who decides: `rights-and-exceptions.md`. A choice between finished designs of a screen: `xnm-review-orchestrator`.
+Read when two sound arguments stand against each other: consistent or usable here, flexible or maintainable, beautiful or fast, brand or contrast, one part for all or two. Rights and who decides: `rights-and-exceptions.md`. A choice between finished designs of a screen: `xnm-review-summary`.
 
 ## 1. First: is there a conflict?
 Many end here. Ask:

@@ -1,6 +1,6 @@
 # xnm-prioritization
 
-> Rank a given list of items (problems, findings, ideas, features) with an explicit method and criteria. Use when a team must choose what to do first. Not for choosing between designs of the same thing (xnm-review-orchestrator), placing work on a timeline with themes and owners (xnm-ux-roadmap) or deciding the direction (xnm-ux-strategy).
+> Rank a given list of items (problems, findings, ideas, features) with an explicit method and criteria. Use when a team must choose what to do first. Not for choosing between designs of the same thing (xnm-review-summary), placing work on a timeline with themes and owners (xnm-ux-roadmap) or deciding the direction (xnm-ux-strategy).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 

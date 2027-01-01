@@ -19,7 +19,7 @@ The general skills of this library are written for any industry. This pack holds
 Legal points are risks for legal and compliance to confirm. Look up every law, date and threshold in the current source for the target market before it goes into a report.
 
 ## Files
-Named after the skill they add to: `references/xnm-cognitive-walkthrough-goms.md`, `references/xnm-design-benchmark-research.md`, `references/xnm-persona-jtbd.md`, `references/xnm-usability-test-plan.md`, `references/xnm-ux-metrics-heart.md`, `references/xnm-design-build-parity.md`, `references/xnm-design-critique-session.md`, `references/xnm-design-system-lint.md`, `references/xnm-heuristic-evaluation.md`, `references/xnm-mobile-app-audit.md`, `references/xnm-review-orchestrator.md`, `references/xnm-review-publisher.md`, `references/xnm-rtl-ltr-bidi-review.md`, `references/xnm-translation-check.md` (plugin `xnm-globalization`), `references/xnm-ui-pixel-qa.md`, `references/xnm-web-audit.md`, `references/xnm-abnormal-case-finder.md`, `references/xnm-spec-traceability.md`, `references/xnm-spec-writer.md`, `references/xnm-use-case-writer.md`, `references/xnm-accessibility-review.md`, `references/xnm-persuasive-design-review.md`.
+Named after the skill they add to: `references/xnm-cognitive-walkthrough-goms.md`, `references/xnm-design-benchmark-research.md`, `references/xnm-persona-jtbd.md`, `references/xnm-usability-test-plan.md`, `references/xnm-ux-metrics-heart.md`, `references/xnm-design-build-parity.md`, `references/xnm-design-critique-session.md`, `references/xnm-design-system-lint.md`, `references/xnm-heuristic-evaluation.md`, `references/xnm-mobile-app-audit.md`, `references/xnm-review-summary.md`, `references/xnm-review-publisher.md`, `references/xnm-rtl-ltr-bidi-review.md`, `references/xnm-translation-check.md` (plugin `xnm-globalization`), `references/xnm-ui-pixel-qa.md`, `references/xnm-web-audit.md`, `references/xnm-abnormal-case-finder.md`, `references/xnm-spec-traceability.md`, `references/xnm-spec-writer.md`, `references/xnm-use-case-writer.md`, `references/xnm-accessibility-review.md`, `references/xnm-persuasive-design-review.md`.
 
 | Other skills | Pack file |
 | --- | --- |
@@ -390,9 +390,21 @@ Levels are a starting point: raise to C where the claim is false, the exit is bl
 
 ---
 
-## File: `references/xnm-review-orchestrator.md`
+## File: `references/xnm-review-publisher.md`
 
-# Review Orchestrator: health pack
+# Review Publisher: health pack
+
+Additions for health products (patient apps and portals, telehealth, records, medication and condition management, wellness, clinician tools). Apply them on top of the skill; where the two differ, the stricter one applies. Codes not in the skill's own table are defined here. Laws and standards are starting points for searching and risks for legal to confirm, never findings of violation.
+
+- Jira labels: `clinical-safety`, `privacy`, `accessibility`. A finding with clinical risk also goes to the hazard log through its owner.
+- Stakeholder summary: patient safety first, then health-data privacy, then accessibility and legal, then the rest.
+- Captures contain synthetic data only; check before publishing.
+
+---
+
+## File: `references/xnm-review-summary.md`
+
+# Review Summary: health pack
 
 Additions for health products (patient apps and portals, telehealth, records, medication and condition management, wellness, clinician tools). Apply them on top of the skill; where the two differ, the stricter one applies. Codes not in the skill's own table are defined here. Laws and standards are starting points for searching and risks for legal to confirm, never findings of violation.
 
@@ -415,18 +427,6 @@ Patient app · patient portal on the web · clinician-facing tools · kiosks and
 
 ## Merge order
 Patient safety, then privacy of health data, then accessibility and legal, then task blockers.
-
----
-
-## File: `references/xnm-review-publisher.md`
-
-# Review Publisher: health pack
-
-Additions for health products (patient apps and portals, telehealth, records, medication and condition management, wellness, clinician tools). Apply them on top of the skill; where the two differ, the stricter one applies. Codes not in the skill's own table are defined here. Laws and standards are starting points for searching and risks for legal to confirm, never findings of violation.
-
-- Jira labels: `clinical-safety`, `privacy`, `accessibility`. A finding with clinical risk also goes to the hazard log through its owner.
-- Stakeholder summary: patient safety first, then health-data privacy, then accessibility and legal, then the rest.
-- Captures contain synthetic data only; check before publishing.
 
 ---
 

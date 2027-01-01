@@ -29,7 +29,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 ## Process
 1. **Decide whether it deserves a record.** Record a decision when it is hard to reverse, was disputed, departs from a pattern or a guideline, trades one user group or goal against another, or rests on evidence that may change. Routine choices that follow the design system need none.
 2. **State the question** as one sentence that could have been answered differently: "Do we ask for the account before or after showing the price?"
-3. **List the options** actually considered, at least two, each with what it would mean for the user and what it would cost. Include "do nothing" where it was a real option. An option that was out because it broke a must stands with that must and its source, also if it was best for the rest. Not compared yet: `compare-options.md` in the references of `xnm-review-orchestrator`.
+3. **List the options** actually considered, at least two, each with what it would mean for the user and what it would cost. Include "do nothing" where it was a real option. An option that was out because it broke a must stands with that must and its source, also if it was best for the rest. Not compared yet: `compare-options.md` in the references of `xnm-review-summary`.
 4. **Attach the evidence** to each option, with its source and its strength:
    | Strength | Meaning |
    |---|---|

@@ -5,7 +5,7 @@ argument-hint: "[design link or files, and the specification if there is one]"
 
 Material: $ARGUMENTS
 
-Use the skill `xnm-review-orchestrator`, stage: before handover.
+Use the skill `xnm`, a review, stage: before handover.
 
 1. If no design is attached or linked, ask for it in one question and stop.
 2. Cover missing states, consistency with the design system, accessibility, text and translation, and agreement with the specification where one is given.

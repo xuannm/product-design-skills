@@ -233,7 +233,7 @@ Find the line that looks like your situation. Say it in your own words, or use t
 
 | You have | You get | Say, for example | Command |
 | --- | --- | --- | --- |
-| A goal or a brief | A plan and the first step | "We want guests to rebook without calling us. Where do we begin?" | `xnm-start-design` |
+| A goal or a brief | A plan and the first step | "We want guests to rebook without calling us. Where do we begin?" | `xnm` |
 | One feature by name | Something people can try, built stage by stage with you | "Gift cards in our shop: take me from here to something I can tap." | `xnm-new-feature` |
 | A question about your users | The files for a study | "I want to talk to eight shop owners. Prepare it." | `xnm-prepare-study` |
 | Notes or transcripts | What they show, with quotes | "What do these notes tell us?" | `xnm-learn-from-interviews` |

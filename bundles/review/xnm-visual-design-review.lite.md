@@ -66,7 +66,7 @@ A judgement on how something looks needs a picture that was opened. With code or
 4. For each finding: the principle, what is seen, why it hurts the purpose, the smallest change that helps, and what must stay as it is.
 5. Name what works, with the principle that makes it work, so it is kept.
 6. Ask of each finding whether it may be meant. If the reason is in the subject, the people or the brand, it goes. When little is left, the answer is short: it works, and why.
-7. When the look is only where it shows (the screen serves two aims, the order is wrong, the component lacks a variant), say so instead of repairing the surface: `root-causes.md` in the references of `xnm-review-orchestrator`.
+7. When the look is only where it shows (the screen serves two aims, the order is wrong, the component lacks a variant), say so instead of repairing the surface: `root-causes.md` in the references of `xnm-review-summary`.
 
 ## Checks
 | Code | Check | Level |

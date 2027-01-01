@@ -12,10 +12,10 @@ Three habits follow and all skills here share them. Each finding has a place, a 
 
 ## The whole view
 
-### One review from many · `xnm-review-orchestrator`
+### One review from many · `xnm-review-summary`
 **What is really wrong here, and what comes first?**
 
-![Nine findings from several reviews lead back to three causes. One repair at the cause removes four of them.](figures/review/review-orchestrator.svg)
+![Nine findings from several reviews lead back to three causes. One repair at the cause removes four of them.](figures/review/review-summary.svg)
 
 **The heart of it.** Symptoms are many, causes few. Nobody finds the button, nobody reads the price, everyone asks the service: that can be one missing order. Whoever repairs symptoms works three times as long.
 

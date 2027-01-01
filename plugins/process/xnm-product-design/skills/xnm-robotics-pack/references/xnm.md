@@ -30,7 +30,7 @@ Not this pack: a chatbot or software "robot" without a body (`xnm-ai-experience-
 
 ## 3. Everyday tasks
 - "What should people see when the robot is stuck?": `xnm-states-and-feedback-design`
-- "Check our control screen": `xnm-review-orchestrator`
+- "Check our control screen": `xnm-review-summary`
 - "What can go wrong when someone takes over?": `xnm-abnormal-case-finder`
 
 ---

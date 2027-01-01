@@ -1,6 +1,6 @@
 ---
 name: xnm-prioritization
-description: "Rank a given list of items (problems, findings, ideas, features) with an explicit method and criteria. Use when a team must choose what to do first. Not for choosing between designs of the same thing (xnm-review-orchestrator), placing work on a timeline with themes and owners (xnm-ux-roadmap) or deciding the direction (xnm-ux-strategy)."
+description: "Rank a given list of items (problems, findings, ideas, features) with an explicit method and criteria. Use when a team must choose what to do first. Not for choosing between designs of the same thing (xnm-review-summary), placing work on a timeline with themes and owners (xnm-ux-roadmap) or deciding the direction (xnm-ux-strategy)."
 user-invocable: false
 ---
 

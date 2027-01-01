@@ -58,7 +58,7 @@ If the project keeps research (conversation, instructions, files), look up the f
 | 5–15 | Walk through the flow (no comments); participants take notes |
 | 15–20 | **In silence:** each writes their points by the formula, one per note, without seeing the others' |
 | 20–40 | One point each in turn, the most important first, the most senior person last; same points are put together, single ones stay. From the big goals → details |
-| 40–50 | What lies behind several points (`root-causes.md` in the references of `xnm-review-orchestrator`)? Classify: evidence / judgement / preference; identify what needs more research |
+| 40–50 | What lies behind several points (`root-causes.md` in the references of `xnm-review-summary`)? Classify: evidence / judgement / preference; identify what needs more research |
 | 50–60 | Decisions, actions, owners, next session |
 
 ## Without a meeting
@@ -76,7 +76,7 @@ The assistant can write the page, join the points and draft the record. It adds 
 - Give at most 5–7 points, ordered by effect on the goals; each follows observation → goal → question/suggestion, labelled evidence / judgement.
 - Name at least 2 things the design does well and why (to keep them through revisions).
 - Propose alternatives as "what if…" questions, never as impositions.
-- Say what the design trades, and give the strongest case for it before arguing against it: `deep-review.md`, part 5, in the references of `xnm-review-orchestrator`. Whether it serves the goal, what can go and what else one could do: `solution-critique.md` there.
+- Say what the design trades, and give the strongest case for it before arguing against it: `deep-review.md`, part 5, in the references of `xnm-review-summary`. Whether it serves the goal, what can go and what else one could do: `solution-critique.md` there.
 - Try to refute each point at the picture before you give it. Leave out what an earlier critique rejected with a reason, unless something is new.
 - Pass measurable defects to the matching audit skill instead of discussing them in the critique.
 

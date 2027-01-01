@@ -48,7 +48,7 @@ LEVELS = (
     "Convert every finding to the published level before merging or publishing. When two skills or a pack rate the same problem "
     "differently, keep the higher published level and cite every code. If they judged different conditions (another state, market or group "
     "of users), keep each level with its condition instead. \"To verify\" is a verification state of a finding, not a level.")
-LEVEL_SKILLS = {"xnm-review-orchestrator", "xnm-review-publisher", "xnm-heuristic-evaluation"}
+LEVEL_SKILLS = {"xnm-review-summary", "xnm-review-publisher", "xnm-heuristic-evaluation"}
 
 # Where a problem goes in a report. The rule stands in docs/conventions.md; this is its text for the skills.
 FINDINGS = (
@@ -76,7 +76,7 @@ LIMIT_SKILLS = {"xnm-interaction-flow-design", "xnm-states-and-feedback-design",
                 "xnm-input-and-gesture-design", "xnm-notification-design", "xnm-form-design", "xnm-onboarding-design", "xnm-art-direction",
                 "xnm-responsive-adaptive-design", "xnm-visual-hierarchy-design", "xnm-data-visualization-design", "xnm-ideation",
                 "xnm-prototype-plan", "xnm-figma-production", "xnm-figma-to-prototype", "xnm-presentation-website", "xnm-component-spec", "xnm-concept-to-system",
-                "xnm-design-tokens", "xnm-spec-writer", "xnm-requirements-analysis", "xnm-review-orchestrator", "xnm-design-build-parity"}
+                "xnm-design-tokens", "xnm-spec-writer", "xnm-requirements-analysis", "xnm-review-summary", "xnm-design-build-parity"}
 
 # What has to be known before something new is designed. The entry skill has the long form; this holds when a skill is called by itself.
 BRIEF = (
@@ -114,7 +114,7 @@ EVIDENCE = (
     "convention, or an assumption, which is no fault, has no level and holds nothing up. Evidence for a need does not show that this solution "
     "meets it. Once in a job. No research: go on without a word about it. How: `evidence-for-design.md` in the references of "
     "`xnm-research-repository`.")
-EVIDENCE_SKILLS = {"xnm-review-orchestrator", "xnm-heuristic-evaluation", "xnm-conversion-review", "xnm-design-critique-session", "xnm-spec-writer",
+EVIDENCE_SKILLS = {"xnm-review-summary", "xnm-heuristic-evaluation", "xnm-conversion-review", "xnm-design-critique-session", "xnm-spec-writer",
                    "xnm-requirements-analysis", "xnm-interaction-flow-design", "xnm-information-architecture", "xnm-ideation", "xnm-prioritization"}
 
 # The form of a result that people read by themselves. The script and its rules stand with one skill; the order of the sections is the point.
@@ -127,7 +127,7 @@ PAGE = (
     "reply only: a question, one element, a quick look. Texts checked string by string, trackers and forms stay a workbook, designs stay in the "
     "design file.")
 PAGE_KINDS = {
-    "review": "review-orchestrator heuristic-evaluation visual-design-review conversion-review persuasive-design-review ai-experience-review email-review intranet-review navigation-review "
+    "review": "review-summary heuristic-evaluation visual-design-review conversion-review persuasive-design-review ai-experience-review email-review intranet-review navigation-review "
               "search-ux-review social-content-review young-users-review design-critique-session cognitive-walkthrough-goms review-publisher",
     "audit": "accessibility-review web-audit mobile-app-audit rtl-ltr-bidi-review design-system-lint ui-pixel-qa design-build-parity prototype-test-readiness browser-check abnormal-case-finder spec-traceability",
     "study": "usability-test-plan qualitative-analysis research-synthesis card-sorting tree-testing diary-study survey-design user-interviews findings-presentation",
@@ -138,7 +138,7 @@ PAGE_SKILLS = {"xnm-" + s: kind for kind, names in PAGE_KINDS.items() for s in n
 
 INDUSTRY_EXTRA = {
     "xnm-design-benchmark-research": " A pack can also add a platform.",
-    "xnm-review-orchestrator": " The pack's file for this skill lists the industry's channels and its own audit and topic skills; pass the "
+    "xnm-review-summary": " The pack's file for this skill lists the industry's channels and its own audit and topic skills; pass the "
                            "industry to every skill you run.",
 }
 

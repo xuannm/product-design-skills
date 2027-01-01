@@ -4,7 +4,7 @@ Remember one name: **`xnm`**. Write it, then say what you need, in any language.
 
 | You have | You want | Say, for example | Or type |
 | --- | --- | --- | --- |
-| A goal or a brief | A plan and the first step | "We want guests to rebook without calling us. Where do we begin?" | `/xnm-product-design:xnm-start-design` |
+| A goal or a brief | A plan and the first step | "We want guests to rebook without calling us. Where do we begin?" | `/xnm-product-design:xnm` |
 | One feature by name | Something people can try, stage by stage | "Gift cards in our shop: take me from here to something I can tap." | `/xnm-product-design:xnm-new-feature` |
 | A question about your users | The files for a study | "I want to talk to eight shop owners. Prepare it." | `/xnm-product-design:xnm-prepare-study` |
 | Notes or transcripts | What they show, with quotes | "What do these notes tell us?" | `/xnm-product-design:xnm-learn-from-interviews` |

@@ -1,6 +1,7 @@
 {
  "about": "Skills that got another name. Requests, cases and stored results keep the name of their time; the checks read it as the new one.",
  "skills": {
-  "xnm-design-process-navigator": "xnm"
+  "xnm-design-process-navigator": "xnm",
+  "xnm-review-orchestrator": "xnm-review-summary"
  }
 }

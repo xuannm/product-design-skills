@@ -1,4 +1,4 @@
-# Review Orchestrator: e-commerce pack
+# Review Summary: e-commerce pack
 
 Additions for e-commerce products (online shops, marketplaces, grocery and quick commerce, subscriptions). Apply them on top of the skill; where the two differ, the stricter one applies. Codes not in the skill's own table are defined here. Laws and standards are starting points for searching and risks for legal to confirm, never findings of violation.
 

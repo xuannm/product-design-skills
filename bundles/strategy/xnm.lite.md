@@ -1,6 +1,6 @@
 # xnm
 
-> Start here for product design (XNM Design): say what you need in plain words, in any language, or call xnm alone for a short menu; also xnm help, list, find, examples, setup and status. Finds the fewest skills for the job and runs them, from research, requirements, flows and interface to Figma, design systems, prototypes, texts, review, specification and handover. Use when somebody types xnm, names no skill, does not know what to ask for, or wants several screens or a whole project reviewed. A skill whose description clearly fits goes first: one design against another, or findings to merge xnm-review-orchestrator, a whole-project plan xnm-design-thinking-plan, a job of several steps xnm-design-workflows. Not for a question that needs no method, a translation project, or a part that another installed entry skill covers by its description.
+> Start here for product design (XNM Design): say what you need in plain words, in any language, or call xnm alone for a short menu; also xnm help, list, find, examples, setup and status. Finds the fewest skills for the job and runs them, from research, requirements, flows and interface to Figma, design systems, prototypes, texts, review, specification and handover. Use when somebody types xnm, names no skill, does not know what to ask for, or wants several screens or a whole project reviewed. A skill whose description clearly fits goes first: one design against another, or findings to merge xnm-review-summary, a whole-project plan xnm-design-thinking-plan, a job of several steps xnm-design-workflows. Not for a question that needs no method, a translation project, or a part that another installed entry skill covers by its description.
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -29,7 +29,7 @@ Work out silently: the result the user wants, what was handed over, the product 
 | **Something new, thin brief**: a feature name alone, "design X", "a screen for Y" | Part 2 |
 | **Results that build on each other** (a PRD to a prototype, a package for developers), a feature to be led to a prototype, work to resume or hand over | `xnm-design-workflows` at once. Two single results the user names: the next row |
 | **Several results**, goals that pull apart, two readings, something missing | `references/cases.md` |
-| A larger goal without a workflow, or fieldwork in between | `references/chains.md` |
+| "Where do we begin?", a larger goal without a workflow, or fieldwork in between | `references/chains.md`: say the present stage and the way, at most four steps with the skill of each; have it confirmed once, then run the first |
 | **Nothing here fits** | Say so in one sentence; help in the ordinary way, not as a method of this library |
 
 - Judge by the result, not by a word: "the prototype failed, why?" asks for no prototype, "something feels wrong here" asks for a review. A method that cannot give what it is wanted for (personas without a single talk, to choose between two layouts): say so in one sentence and offer what can; if the user insists, do it.
@@ -52,8 +52,8 @@ One skill is the normal case, loaded straight from here; an entry or review skil
 
 | The user wants | Skill |
 |---|---|
-| What is wrong with a design, no aspect named | The skills of `references/review-chains.md`, then `xnm-review-orchestrator` joins their findings |
-| Which of several designs to take, more than one quick point | `xnm-review-orchestrator` |
+| What is wrong with a design, no aspect named | The skills of `references/review-chains.md`, then `xnm-review-summary` joins their findings |
+| Which of several designs to take, more than one quick point | `xnm-review-summary` |
 | A reviewed screen repaired: its Figma file; a picture or page | `xnm-figma-production`; `xnm-figma-to-prototype` |
 | One aspect of a design | `xnm-accessibility-review`, `xnm-visual-design-review`, `xnm-writing-review`, `xnm-conversion-review` |
 | A website or admin panel checked item by item | `xnm-web-audit` |
@@ -116,7 +116,7 @@ Only when nothing was asked, each line with one or two skill IDs and an example 
 2. UX, user flows, interaction: `xnm-interaction-flow-design`, `xnm-information-architecture`
 3. Interface, Figma, design system: `xnm-art-direction`, `xnm-figma-production`
 4. Prototype and testing: `xnm-figma-to-prototype`, `xnm-usability-test-plan`
-5. Design review: `xnm-review-orchestrator`
+5. Design review: `xnm` asks what you want to know, `xnm-review-summary` joins the findings
 6. Texts, specification, handover: `xnm-ux-writing`, `xnm-spec-writer`
 
 *Lite version: the scripts and test data are left out to keep this file small. Without them, record every script check as NOT_CHECKED; the full version is the file of the same name without `.lite`.*
@@ -201,7 +201,7 @@ Read this when a goal needs the result of one skill before the next, or fieldwor
 | A description of how work is done today, a procedure, a policy | The business itself must be understood | `xnm-business-process-model`, `xnm-business-rules-decision-model`, `xnm-domain-model` |
 | A list of findings, ideas or requests | A choice is needed | `xnm-prioritization`, `xnm-ux-roadmap` |
 | A content list or a sitemap | Structure is the question | `xnm-content-strategy`, `xnm-card-sorting`, `xnm-information-architecture`, `xnm-tree-testing` |
-| A Figma link or screenshots | A design exists | review: `xnm-review-orchestrator`; test: `xnm-usability-test-plan`; hand over: `xnm-spec-writer` |
+| A Figma link or screenshots | A design exists | review: `references/review-intake.md`; test: `xnm-usability-test-plan`; hand over: `xnm-spec-writer` |
 | A spec or requirements document | Handover or coverage is the question | `xnm-spec-traceability`, `xnm-abnormal-case-finder`, `xnm-use-case-writer` |
 | A translation spreadsheet or strings | Localisation | `xnm-glob`, `xnm-translation-check`; not installed: `localization.md` |
 | A technical workbook of the project, a stack, API or platform documents | Work inside what is possible | `xnm-technical-input-to-design`; every design skill reads it |
@@ -227,9 +227,9 @@ For these, load `xnm-design-workflows` and run the workflow. Its file holds the 
 | Get from research already done to a direction for the design | WF-02 |
 | Get from requirements to a prototype | WF-03 |
 | Design from engineering documents | WF-04 |
-| Check a design, prove the findings and decide what to fix first | WF-05; the review alone: `xnm-review-orchestrator` |
-| Find out why a design does not work, and improve it at the cause | WF-05; the causes alone, or whether the direction is right: `xnm-review-orchestrator`, deep |
-| Judge whether a solution serves the goal, what can go, what else one could do | WF-05, or `xnm-review-orchestrator` alone with its critique of the solution; to work out the chosen way: `xnm-ideation` or `xnm-interaction-flow-design` |
+| Check a design, prove the findings and decide what to fix first | WF-05; the review alone: `references/review-intake.md` |
+| Find out why a design does not work, and improve it at the cause | WF-05; the causes alone, or whether the direction is right: `xnm-review-summary`, deep |
+| Judge whether a solution serves the goal, what can go, what else one could do | WF-05, or `xnm-review-summary` alone with its critique of the solution; to work out the chosen way: `xnm-ideation` or `xnm-interaction-flow-design` |
 | Prepare the test of a prototype, or improve it from feedback | WF-06; a test on phones and tablets: the chain below |
 | Write the specification of a finished design | WF-07 |
 | Hand a design to developers | WF-08, after WF-07 when nothing is specified yet |
@@ -249,7 +249,7 @@ A `‖` marks where the run stops until people have done the fieldwork.
 | Find out why something happens, with data and talks | `xnm-discovery-plan` → `xnm-behavior-analytics-review` (if data) → `xnm-user-interviews` (guide) ‖ with the notes: `xnm-research-synthesis` → `xnm-research-review` (if much hangs on it) |
 | Design something new that this platform can carry | `xnm-technical-input-to-design` (what holds, what is open) → `xnm-ideation` or `xnm-interaction-flow-design` → `xnm-figma-to-prototype` |
 | Learn from competitors and go our own way | `xnm-design-benchmark-research` (board, opportunities) → `xnm-art-direction` or `xnm-ideation` (concepts, if asked for) → `xnm-figma-to-prototype` |
-| Make an existing flow better | `xnm-behavior-analytics-review` (if data) + `xnm-review-orchestrator` → `xnm-prioritization` → `xnm-ideation` or direct fixes → `xnm-usability-test-plan` (plan) ‖ |
+| Make an existing flow better | `xnm-behavior-analytics-review` (if data) + `xnm-review-summary` → `xnm-prioritization` → `xnm-ideation` or direct fixes → `xnm-usability-test-plan` (plan) ‖ |
 | Analyse what must be built, before design | This run: `xnm-requirements-analysis` → `xnm-business-process-model` → `xnm-use-case-model` → `xnm-domain-model`, plus at most two of the next group, chosen by the gaps found ‖ validation by the stakeholders. Later phase, each only where needed: `xnm-state-machine-model` (an object with statuses), `xnm-business-rules-decision-model` (policy decides), `xnm-sequence-model` (systems exchange messages), `xnm-nonfunctional-requirements` (before sign-off) |
 | From a business goal to something designed and measured | `xnm-ux-strategy` (one line from goal to measure) → `xnm-discovery-plan` (what would sink it) ‖ `xnm-ideation` → `xnm-interaction-flow-design` → `xnm-ux-metrics-heart` |
 | Decide whether and how a process or policy changes | `xnm-business-process-model` (today, tomorrow, gaps) → `xnm-business-rules-decision-model` (if policy decides) → `xnm-requirements-analysis` (business case; what it touches; whether the models agree) ‖ the owner decides, finance confirms the figures |
@@ -257,7 +257,7 @@ A `‖` marks where the run stops until people have done the fieldwork.
 | Choose between directions, or find out whether a strategy holds | `xnm-ux-strategy` (what would have to be true, first test) → `xnm-discovery-plan` (the test) ‖ with the result: `xnm-ux-strategy` → `xnm-design-decision-record` |
 | Decide what to do next quarter | `xnm-ux-strategy` (if no direction) → `xnm-ux-roadmap` → `xnm-prioritization` |
 | Organise content or navigation | `xnm-content-strategy` → `xnm-card-sorting` (study plan) ‖ with the results: `xnm-information-architecture` → `xnm-tree-testing` (study plan) ‖ `xnm-navigation-review` on the screens |
-| Design a task from idea to screens | `xnm-interaction-flow-design` → `xnm-form-design` (if it has forms) → `xnm-states-and-feedback-design` → `xnm-visual-hierarchy-design` → `xnm-responsive-adaptive-design` → `xnm-review-orchestrator` |
+| Design a task from idea to screens | `xnm-interaction-flow-design` → `xnm-form-design` (if it has forms) → `xnm-states-and-feedback-design` → `xnm-visual-hierarchy-design` → `xnm-responsive-adaptive-design` → `xnm-review-summary` |
 | Choose which way a product goes before drawing | `xnm-art-direction` (direction from the facts) → `xnm-interaction-flow-design` or `xnm-figma-to-prototype`; the choice kept: `xnm-design-decision-record` |
 | Set up the visual foundations | `xnm-art-direction` (if the look is open) → `xnm-layout-grid-design` → `xnm-typography-system` → `xnm-color-system` → `xnm-design-tokens` |
 | Turn a look into a system one product builds with | `xnm-art-direction` (only if the look is open) → `xnm-concept-to-system` → `xnm-browser-check` |
@@ -292,7 +292,7 @@ Say in a few lines what comes out of this run, what people have to do after it a
 2. Pass results forward: findings to `xnm-prioritization`, themes to `xnm-persona-jtbd`, a structure to `xnm-tree-testing`. Keep IDs, levels and the findings table as defined in the library's conventions, so that the next skill can read them.
 3. Stop at every `‖`: hand over the plan or guide and say what to bring back (notes, recordings, an export, a results file).
 4. If a result shows that the plan is wrong (the research contradicts the brief, the review finds a blocker), say so and propose the changed plan.
-5. A whole review goes to `xnm-review-orchestrator`, a translation project to `xnm-glob`, where it is installed, and a goal with a workflow to `xnm-design-workflows`. They run their own steps; do not add these again.
+5. A whole review goes by `references/review-intake.md`, a translation project to `xnm-glob`, where it is installed, and a goal with a workflow to `xnm-design-workflows`. They run their own steps; do not add these again.
 
 ## At the end of a chain
 Say in a few lines: what is done and where it is, the decisions the user made, what is open or not run and why, and what the work waits for, with who collects it.
@@ -317,7 +317,7 @@ Read this when two or more skills still fit after you have read their descriptio
 
 | With | "Check this" means | "What is missing?" means |
 |---|---|---|
-| A screenshot, a frame, a prototype | `xnm-review-orchestrator` | `xnm-abnormal-case-finder` |
+| A screenshot, a frame, a prototype | a review: `references/review-chains.md` | `xnm-abnormal-case-finder` |
 | A PRD, a brief, a requirement list | `xnm-requirements-analysis` | the same |
 | A specification of a design | `xnm-spec-traceability`, with the design; alone, `xnm-abnormal-case-finder` | `xnm-abnormal-case-finder` |
 | An API, state logic, limits from engineering | `xnm-technical-input-to-design` | the same, as questions for engineering |
@@ -332,17 +332,17 @@ Read this when two or more skills still fit after you have read their descriptio
 | An earlier report of findings | the open points against the new version, with the skill that made it | its list of what was not checked |
 | A change request | `xnm-design-workflows` (WF-10) | the same |
 
-"Can this be built here?", about the technology (an effect, a component, a service, a platform), is `xnm-technical-input-to-design`. "Is it ready to hand over?", "do the developers have all they need?" ask for a verdict on readiness: `xnm-design-workflows` (WF-08) when a package is wanted, else `xnm-review-orchestrator` before handover.
+"Can this be built here?", about the technology (an effect, a component, a service, a platform), is `xnm-technical-input-to-design`. "Is it ready to hand over?", "do the developers have all they need?" ask for a verdict on readiness: `xnm-design-workflows` (WF-08) when a package is wanted, else `xnm-review-summary` before handover.
 
 ## Telling pairs apart
 | If the request sounds like | Use | Not |
 |---|---|---|
 | "Why do people say one thing and do another", "what do all our studies say" | `xnm-research-synthesis` | `xnm-qualitative-analysis`, for one set of notes; `xnm-behavior-analytics-review`, for numbers alone |
-| "Is this insight solid", "argue against it", "can we decide now" | `xnm-research-review` | `xnm-ux-statistics`, for a figure alone; `xnm-review-orchestrator`, for a design |
+| "Is this insight solid", "argue against it", "can we decide now" | `xnm-research-review` | `xnm-ux-statistics`, for a figure alone; `xnm-review-summary`, for a design |
 | "Which research do we need", "how do I find this out" | `xnm-discovery-plan` | `xnm-user-interviews`, once interviews are settled |
 | "What should we research next", "opportunity tree", "which idea do we test first" | `xnm-discovery-plan` | `xnm-prioritization`, when the list only has to be put in order; `xnm-ideation`, when ideas are missing |
 | "How much evidence is enough", "can we stop researching", "which team's research first", "may designers do their own research" | `xnm-discovery-plan` | `xnm-research-review`, whether evidence that is there carries this conclusion |
-| "Which parts of this design are proven, which are guesses" | `xnm-research-repository` | `xnm-research-review`, whether one conclusion holds; `xnm-review-orchestrator`, what is wrong with the design |
+| "Which parts of this design are proven, which are guesses" | `xnm-research-repository` | `xnm-research-review`, whether one conclusion holds; `xnm-review-summary`, what is wrong with the design |
 | "We released it, were we right", "write down what we expect" | `xnm-design-decision-record` | `xnm-ux-metrics-heart`, what to measure; `xnm-ab-test-plan`, when users can be split by chance |
 | "What do we know already", "add this to our file", "is this outdated" | `xnm-research-repository` | `xnm-research-synthesis`, which answers from the sources and keeps nothing |
 | "The flow is agreed, now make all the screens" | `xnm-design-workflows` (WF-13) | `xnm-figma-production`, for one screen or for a file that has to be put in order |
@@ -354,9 +354,9 @@ Read this when two or more skills still fit after you have read their descriptio
 | "Design the menu structure" | `xnm-information-architecture` | `xnm-navigation-review`, which reviews menus on screens |
 | "Rank this list" | `xnm-prioritization` | `xnm-ux-roadmap`, which adds themes, horizons and owners |
 | "How do competitors do this feature", "where are they better than us", "mark it on the screenshots", "how can we be different" | `xnm-design-benchmark-research` | `xnm-competitor-benchmark`, which compares wording only |
-| "Review this design" (no aspect named) | `xnm-review-orchestrator` | a single review skill; `xnm-design-workflows`, which also checks the findings and settles what to fix first |
+| "Review this design" (no aspect named) | `references/review-intake.md`, then the skills of `references/review-chains.md` | a single review skill; `xnm-design-workflows`, which also checks the findings and settles what to fix first |
 | "Take this from here to something we can try, or build from"; "go on with this job" and a session card | `xnm-design-workflows` | a chain put together by hand; `xnm-design-thinking-plan`, which plans a whole project and does not make the results |
-| "Open it and see whether it works", "show it at phone size", "are the faults gone", with an HTML file or an address | `xnm-browser-check` | `xnm-review-orchestrator`, which judges the design; `xnm-prototype-test-readiness`, which prepares sessions |
+| "Open it and see whether it works", "show it at phone size", "are the faults gone", with an HTML file or an address | `xnm-browser-check` | `xnm-review-summary`, which judges the design; `xnm-prototype-test-readiness`, which prepares sessions |
 | "Make it clickable", one screen or one flow | `xnm-figma-to-prototype`, also without Figma | `xnm-design-workflows`, when nobody asked for states, review and open questions as well |
 | "Show our UX strategy with the prototype", "a demo page for management", "every use case with its ID, analysed, and working" | `xnm-presentation-website` | `xnm-findings-presentation`, which makes slides or a report of results; `xnm-figma-to-prototype`, which makes only the prototype |
 | "Check our admin panel", "is our back office any good", "can the wrong person approve this" | `xnm-web-audit` | `xnm-interaction-flow-design`, when one behaviour is to be designed; `xnm-business-rules-decision-model`, when the rule itself is open |
@@ -388,8 +388,8 @@ Read this when two or more skills still fit after you have read their descriptio
 | "Talk to users" with a design to test | `xnm-usability-test-plan` | `xnm-user-interviews`, for needs and reasons |
 | "Is this easy to use" (principles, no users) | `xnm-heuristic-evaluation` | `xnm-usability-test-plan`, which needs people; `xnm-accessibility-review`, which needs its own criteria |
 | "One task, step by step, as a first-time user" | `xnm-cognitive-walkthrough-goms` | `xnm-heuristic-evaluation`, which looks at the whole |
-| "Settle between these drafts for us", "is the longer variant worth its price", with designs that exist | `xnm-review-orchestrator` | `xnm-visual-design-review`, when only the look differs; `xnm-prioritization`, for different things in one list; `xnm-ab-test-plan`, when visitors are to decide; `xnm-design-decision-record`, when the choice is made |
-| "Which direction suits this product", "table or cards", "dense or airy", "guided or free", before anything is drawn | `xnm-art-direction` | `xnm-review-orchestrator`, which judges a design that exists; `xnm-ux-strategy`, which chooses whom to serve and what to offer; `xnm-ideation`, when solutions are still missing |
+| "Settle between these drafts for us", "is the longer variant worth its price", with designs that exist | `xnm-review-summary` | `xnm-visual-design-review`, when only the look differs; `xnm-prioritization`, for different things in one list; `xnm-ab-test-plan`, when visitors are to decide; `xnm-design-decision-record`, when the choice is made |
+| "Which direction suits this product", "table or cards", "dense or airy", "guided or free", before anything is drawn | `xnm-art-direction` | `xnm-review-summary`, which judges a design that exists; `xnm-ux-strategy`, which chooses whom to serve and what to offer; `xnm-ideation`, when solutions are still missing |
 | "It looks generic", "find us a look", "three directions" | `xnm-art-direction`; judging only whether it is generic `xnm-visual-design-review` | `xnm-ideation`, which finds ideas for functions; `xnm-design-system-foundations`, which orders what exists |
 | "Make a page, screen or prototype", also "beautiful", "not generic" | `xnm-figma-to-prototype`: build, open, look, improve | `xnm-art-direction`, when a direction is to be chosen; a chain of skills, which costs time and did not make the look better in our tests |
 | "Have somebody else criticise it and correct it", "before and after" | `xnm-design-workflows` (WF-11) | `xnm-visual-design-review`, which gives an opinion and changes nothing |
@@ -406,7 +406,7 @@ Read this when two or more skills still fit after you have read their descriptio
 | "Does the build match the design" | `xnm-design-build-parity` | `xnm-design-change-log`, which compares two designs |
 | "Put this into Figma", "change this in our file", "can others work with this file" | `xnm-figma-production` | `xnm-figma-to-prototype`, which makes a page to click; `xnm-design-system-lint`, which checks against a system |
 | "What changed" in a Figma design | `xnm-design-change-log` | `xnm-change-detection`, which finds text to translate again, where `xnm-globalization` is installed |
-| "Which cases are missing", "which screens do I still need", "check the Figma file for missing states", "an Excel file for the states" | `xnm-abnormal-case-finder` | `xnm-states-and-feedback-design`, which designs the states once they are known; `xnm-review-orchestrator`, when the whole design is to be judged |
+| "Which cases are missing", "which screens do I still need", "check the Figma file for missing states", "an Excel file for the states" | `xnm-abnormal-case-finder` | `xnm-states-and-feedback-design`, which designs the states once they are known; `xnm-review-summary`, when the whole design is to be judged |
 | "Design the 404 page", "loading, empty and error", "what does one see when it fails" | `xnm-states-and-feedback-design` | `xnm-ux-writing`, for the words alone; `xnm-technical-input-to-design`, when a list of codes has to be read |
 | "A big table", "pages or lazy loading for this list", "select many rows", "export" | `xnm-data-visualization-design` | `xnm-responsive-adaptive-design`, for layouts in general; a chart, when a list is meant |
 | "A dashboard", "too many KPIs on one page", "which figure comes first" | `xnm-data-visualization-design` | `xnm-ux-metrics-heart`, which chooses what to measure; `xnm-behavior-analytics-review`, which reads the numbers |
@@ -418,7 +418,7 @@ Read this when two or more skills still fit after you have read their descriptio
 | "Where should one land after saving", "popup or new page", "how do people not lose their work", "how should this scheduled job look" | `xnm-interaction-flow-design` | `xnm-states-and-feedback-design`, how a state looks; `xnm-data-visualization-design`, when the question is the table itself: select all, columns, renewing |
 | "Radio buttons or a list", "which control" | `xnm-form-design` | `xnm-component-spec`, which specifies one component |
 | "How should suggestions behave", "search without accents" | `xnm-search-ux-review` | `xnm-information-architecture`, for the structure |
-| "Which practical details are missing here" | `xnm-abnormal-case-finder` | `xnm-review-orchestrator`, for the whole design |
+| "Which practical details are missing here" | `xnm-abnormal-case-finder` | `xnm-review-summary`, for the whole design |
 | "How should the steps go" | `xnm-interaction-flow-design`; the fields of one step `xnm-form-design` | `xnm-information-architecture`, the structure of the whole product |
 | "Colours", "spacing", "type" as a system | `xnm-color-system`, `xnm-layout-grid-design`, `xnm-typography-system` | `xnm-design-tokens`, which names and layers values that exist |
 
@@ -512,7 +512,7 @@ Handle explicit discovery requests before normal task routing. Accept plain text
 | 2. UX, user flows, interaction | "Work out the steps for signing up" | `xnm-interaction-flow-design`, `xnm-information-architecture` |
 | 3. Interface, Figma, design system | "Make this page ours" | `xnm-art-direction`, `xnm-figma-production`, `xnm-concept-to-system` |
 | 4. Prototype and testing | "Make this clickable by Friday" | `xnm-figma-to-prototype`, `xnm-usability-test-plan` |
-| 5. Design review | "What do I fix first here?" | `xnm-review-orchestrator` |
+| 5. Design review | "What do I fix first here?" | `xnm-review-summary` |
 | 6. Texts, specification, handover | "Get this ready for the developers" | `xnm-ux-writing`, `xnm-spec-writer`, `xnm-design-workflows` |
 
 ---
@@ -669,7 +669,7 @@ If step 3 is missing, the plan stops there and says so. Steps 5 and 6 are not re
 
 # Which skills a review calls
 
-Read this once the forms of `review-intake.md` are answered: it says which skills look. Load them straight from here, each before the first finding on its aspect; `xnm-review-orchestrator` comes last and joins what they found.
+Read this once the forms of `review-intake.md` are answered: it says which skills look. Load them straight from here, each before the first finding on its aspect; `xnm-review-summary` comes last and joins what they found.
 
 ## How many
 - **One aspect named:** straight to its skill, no chain.
@@ -767,7 +767,7 @@ One subject a round, in this order. What is known is left out.
 
 ## 4. The order
 1. Look through the whole agreed part and only collect. Show nothing yet.
-2. Prove, join and weigh the findings with `xnm-review-orchestrator`, then the ideas.
+2. Prove, join and weigh the findings with `xnm-review-summary`, then the ideas.
 3. Present: only screens that show a finding.
 4. Figures and dashboards, counted from the finished list.
 5. The plan, if asked for, made from the findings.
@@ -797,7 +797,7 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 | Design system | `xnm-component-spec`, `xnm-concept-to-system`, `xnm-design-library-structure`, `xnm-design-system-foundations`, `xnm-design-system-governance`, `xnm-design-tokens`, `xnm-pattern-library`, `xnm-theming-multibrand` | `references/skills-design-system.md` |
 | UX writing | `xnm-figma-english-editor`, `xnm-ux-writing`, `xnm-writing-review` | `references/skills-ux-writing.md` |
 | Specification | `xnm-abnormal-case-finder`, `xnm-design-baseline`, `xnm-design-change-log`, `xnm-design-decision-record`, `xnm-design-release-notes`, `xnm-spec-traceability`, `xnm-spec-writer`, `xnm-use-case-writer` | `references/skills-specification.md` |
-| Review | `xnm-accessibility-review`, `xnm-ai-experience-review`, `xnm-browser-check`, `xnm-conversion-review`, `xnm-design-build-parity`, `xnm-design-critique-session`, `xnm-design-system-lint`, `xnm-email-review`, `xnm-heuristic-evaluation`, `xnm-intranet-review`, `xnm-mobile-app-audit`, `xnm-navigation-review`, `xnm-persuasive-design-review`, `xnm-review-orchestrator`, `xnm-review-publisher`, `xnm-rtl-ltr-bidi-review`, `xnm-search-ux-review`, `xnm-social-content-review`, `xnm-ui-pixel-qa`, `xnm-visual-design-review`, `xnm-web-audit`, `xnm-young-users-review` | `references/skills-review.md` |
+| Review | `xnm-accessibility-review`, `xnm-ai-experience-review`, `xnm-browser-check`, `xnm-conversion-review`, `xnm-design-build-parity`, `xnm-design-critique-session`, `xnm-design-system-lint`, `xnm-email-review`, `xnm-heuristic-evaluation`, `xnm-intranet-review`, `xnm-mobile-app-audit`, `xnm-navigation-review`, `xnm-persuasive-design-review`, `xnm-review-summary`, `xnm-review-publisher`, `xnm-rtl-ltr-bidi-review`, `xnm-search-ux-review`, `xnm-social-content-review`, `xnm-ui-pixel-qa`, `xnm-visual-design-review`, `xnm-web-audit`, `xnm-young-users-review` | `references/skills-review.md` |
 | Industry and topic packs | `xnm-saas-pack`, `xnm-fintech-pack`, `xnm-ecommerce-pack`, `xnm-health-pack`, `xnm-travel-pack`, `xnm-mobility-pack`, `xnm-property-pack`, `xnm-smart-home-pack`, `xnm-robotics-pack`, `xnm-privacy-pack`, `xnm-legal-pack` | `references/skills-industry-and-topic-packs.md` |
 
 ---
@@ -905,14 +905,14 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 - `xnm-behavior-analytics-review`: Read the data of a live product and turn it into findings, causes to check and improvements worth making. Not: `xnm-ux-metrics-heart`, `xnm-ux-statistics`, `xnm-ab-test-plan`
 - `xnm-card-sorting`: Plan and analyse a card sort, where users group items into categories. Not: `xnm-tree-testing`, `xnm-information-architecture`
 - `xnm-cognitive-walkthrough-goms`: Expert inspection of one task, step by step, with no users. Not: `xnm-heuristic-evaluation`, `xnm-usability-test-plan`
-- `xnm-design-benchmark-research`: Benchmark how other products solve a feature, screen or flow: real screenshots side by side with notes, strengths, weaknesses, where ours is behind or …. Not: `xnm-review-orchestrator`, `xnm-competitor-benchmark`, `xnm-user-interviews`, `xnm-usability-test-plan`
+- `xnm-design-benchmark-research`: Benchmark how other products solve a feature, screen or flow: real screenshots side by side with notes, strengths, weaknesses, where ours is behind or …. Not: `xnm`, `xnm-competitor-benchmark`, `xnm-user-interviews`, `xnm-usability-test-plan`
 - `xnm-diary-study`: Plan and analyse a diary study. Not: `xnm-user-interviews`, `xnm-usability-test-plan`
 - `xnm-findings-presentation`: Present research or review results, as slides or a report that leads to a decision. Not: `xnm-qualitative-analysis`, `xnm-ux-statistics`, `xnm-presentation-website`, `xnm-review-publisher`
 - `xnm-journey-map-service-blueprint`: Build a customer journey map and a service blueprint on top of it, and redesign the service behind them. Not: `xnm-persona-jtbd`, `xnm-business-process-model`
 - `xnm-persona-jtbd`: Build personas and Jobs-to-be-Done from user data, including switch interviews and the opportunity score, and review a design from one user's point of view. Not: `xnm-journey-map-service-blueprint`, `xnm-user-interviews`
 - `xnm-qualitative-analysis`: Turn raw qualitative data into themes and findings with their evidence. Not: `xnm-user-interviews`, `xnm-diary-study`, `xnm-ux-statistics`, `xnm-research-synthesis`, `xnm-research-review`, `xnm-findings-presentation`
 - `xnm-research-repository`: Keep what a project has learned in its own Excel, CSV or JSON files and use it again: evidence, insights, decisions, predictions and the …. Not: `xnm-qualitative-analysis`, `xnm-research-synthesis`, `xnm-research-review`, `xnm-requirements-analysis`
-- `xnm-research-review`: Check whether research conclusions hold and are enough to decide on: insights, findings, a report or your own reading, against the evidence. Not: `xnm-qualitative-analysis`, `xnm-research-synthesis`, `xnm-discovery-plan`, `xnm-ux-statistics`, `xnm-review-orchestrator`
+- `xnm-research-review`: Check whether research conclusions hold and are enough to decide on: insights, findings, a report or your own reading, against the evidence. Not: `xnm-qualitative-analysis`, `xnm-research-synthesis`, `xnm-discovery-plan`, `xnm-ux-statistics`, `xnm-review-summary`
 - `xnm-research-synthesis`: Bring together what several studies or kinds of data say about one question: interviews with surveys, tests with analytics, old studies with new ones. Not: `xnm-qualitative-analysis`, `xnm-behavior-analytics-review`, `xnm-ux-statistics`, `xnm-research-review`, `xnm-research-repository`, `xnm-findings-presentation`
 - `xnm-survey-design`: Design or review a survey for product research. Not: `xnm-user-interviews`, `xnm-usability-test-plan`
 - `xnm-tree-testing`: Plan and analyse a tree test, where users look for items in a text-only category structure. Not: `xnm-card-sorting`, `xnm-information-architecture`, `xnm-usability-test-plan`
@@ -942,7 +942,7 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 - `xnm-mobile-app-audit`: Checklist audit of an iOS or Android app design. Not: `xnm-web-audit`, `xnm-heuristic-evaluation`, `xnm-accessibility-review`
 - `xnm-navigation-review`: Review the navigation of an app or site. Not: `xnm-information-architecture`, `xnm-tree-testing`, `xnm-search-ux-review`
 - `xnm-persuasive-design-review`: Review how a design uses psychology to influence decisions, and flag deceptive patterns with a fair alternative. Not: `xnm-conversion-review`
-- `xnm-review-orchestrator`: Review a design, or choose between several designs of one thing: tests what the review skills found, merges it into one report with causes …. Not: `xnm`, `xnm-research-review`, `xnm-review-publisher`
+- `xnm-review-summary`: Bring the results of several review skills together: tests the serious findings again, joins doubles, sets one scale of levels, finds the causes behind …. Not: `xnm`, `xnm-research-review`, `xnm-review-publisher`
 - `xnm-review-publisher`: Send approved review findings to where the team works: Figma annotations, an Excel tracker, tickets, a summary. Not: `xnm-findings-presentation`, `xnm-design-release-notes`
 - `xnm-rtl-ltr-bidi-review`: Check right-to-left and bidirectional behaviour in designs. Not: `xnm-visual-qa`, `xnm-translation-check`
 - `xnm-search-ux-review`: Design or review the search of an app or site: field, suggestions, Enter and Escape, scope, filters, names without accents, codes, results, nothing found …. Not: `xnm-information-architecture`, `xnm-data-visualization-design`, `xnm-navigation-review`
@@ -980,7 +980,7 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 - `xnm`: Start here for product design: say what you need in plain words, in any language, or call xnm alone for a short menu; also …
 - `xnm-design-workflows`: Run a design job of several steps, from its first input to results people can review, or lead somebody step by step from a …. Not: `xnm`, `xnm-design-thinking-plan`
 - `xnm-discovery-plan`: Plan the research before a decision: what has to be learned, and how; problem, assumptions, research questions, method, whom to ask and what such …. Not: `xnm-user-interviews`, `xnm-survey-design`, `xnm-usability-test-plan`, `xnm-research-review`, `xnm-ux-strategy`, `xnm-design-thinking-plan`, `xnm`
-- `xnm-prioritization`: Rank a given list of items with an explicit method and criteria. Not: `xnm-review-orchestrator`, `xnm-ux-roadmap`, `xnm-ux-strategy`
+- `xnm-prioritization`: Rank a given list of items with an explicit method and criteria. Not: `xnm-review-summary`, `xnm-ux-roadmap`, `xnm-ux-strategy`
 - `xnm-ux-roadmap`: Build or review a UX roadmap. Not: `xnm-prioritization`, `xnm-ux-strategy`
 - `xnm-ux-strategy`: Set or review the direction of a product and its experience: why it exists, which customers first, competitive advantage, value proposition, business model, pricing …. Not: `xnm-ux-roadmap`, `xnm-prioritization`, `xnm-design-benchmark-research`, `xnm-discovery-plan`
 
@@ -1052,7 +1052,7 @@ Read this when the question is where in the work somebody stands and what to sta
 | | What should we prototype, and how rough? | `xnm-prototype-plan` | `xnm-usability-test-plan` |
 | | Build or change a design in Figma as editable layers, or prepare it when nothing can be written | `xnm-figma-production` | `xnm-concept-to-system`, `xnm-ui-pixel-qa` |
 | | Make an idea, a requirement or a design something people can click | `xnm-figma-to-prototype` | `xnm-prototype-device-packaging` |
-| | Does the prototype or page run, and what is broken? | `xnm-browser-check` | `xnm-review-orchestrator` |
+| | Does the prototype or page run, and what is broken? | `xnm-browser-check` | `xnm-review-summary` |
 | | Get the prototype onto phones and tablets | `xnm-prototype-device-packaging` | `xnm-prototype-test-readiness` |
 | | The prototype has to be a real Android or iPhone app, with simulated data | `xnm-native-prototype` | `xnm-prototype-test-readiness` |
 | | Is the prototype ready for participants? | `xnm-prototype-test-readiness` | `xnm-usability-test-plan` |
@@ -1083,7 +1083,7 @@ Read this when the question is where in the work somebody stands and what to sta
 | | Can they find things in this structure? | `xnm-tree-testing` | |
 | | Is variant B better, on live traffic? | `xnm-ab-test-plan` | `xnm-ux-statistics` |
 | | Where will a first-time user fail on this task, with no users to test? | `xnm-cognitive-walkthrough-goms` | |
-| Review | Check a design before handover or release | `xnm-review-orchestrator`, which chooses among the review skills | `xnm-review-publisher` |
+| Review | Check a design before handover or release | the skills of `references/review-chains.md`, then `xnm-review-summary` | `xnm-review-publisher` |
 | | One aspect only | the review skill named for it: `xnm-accessibility-review`, `xnm-visual-design-review`, `xnm-persuasive-design-review`, `xnm-ai-experience-review`, `xnm-search-ux-review`, `xnm-navigation-review`, `xnm-email-review`, `xnm-intranet-review`, `xnm-social-content-review`, `xnm-young-users-review` | |
 | | The build against the design | `xnm-design-build-parity` | |
 | Share | Results must lead to a decision | `xnm-findings-presentation` | |

@@ -2,7 +2,7 @@
 import os, json, re, glob, csv
 from PIL import Image
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SK = dict(HE="xnm-heuristic-evaluation", AR="xnm-accessibility-review", DT="xnm-design-tokens", QA="xnm-qualitative-analysis", RO="xnm-review-orchestrator")
+SK = dict(HE="xnm-heuristic-evaluation", AR="xnm-accessibility-review", DT="xnm-design-tokens", QA="xnm-qualitative-analysis", RO="xnm-review-summary")
 IDS = [f"{a}-{n}" for a in SK for n in (1, 2, 3)]
 bad = []; A = lambda c, m: c or bad.append(m)
 A(sorted(d for d in os.listdir(R) if d != "src") == sorted(IDS), "folders: " + str(os.listdir(R)))

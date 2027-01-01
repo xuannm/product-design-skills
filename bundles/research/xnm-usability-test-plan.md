@@ -159,7 +159,7 @@ If the designer moderated, or the versions got unequal help, or people were unus
 
 # Comparing two or more designs fairly
 
-Read with `xnm-usability-test-plan` when a test is to say which design does better, before tasks and people are fixed. Live, with chance assigning real users: `xnm-ab-test-plan`. Ideas on paper: `concept-test.md` in the references of `xnm-discovery-plan`. Which design to take when nobody can be tested: `xnm-review-orchestrator`.
+Read with `xnm-usability-test-plan` when a test is to say which design does better, before tasks and people are fixed. Live, with chance assigning real users: `xnm-ab-test-plan`. Ideas on paper: `concept-test.md` in the references of `xnm-discovery-plan`. Which design to take when nobody can be tested: `xnm-review-summary`.
 
 The aim: when the result differs, the **design** is the only thing left that can explain it.
 

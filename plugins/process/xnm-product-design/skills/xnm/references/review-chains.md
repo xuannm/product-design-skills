@@ -1,6 +1,6 @@
 # Which skills a review calls
 
-Read this once the forms of `review-intake.md` are answered: it says which skills look. Load them straight from here, each before the first finding on its aspect; `xnm-review-orchestrator` comes last and joins what they found.
+Read this once the forms of `review-intake.md` are answered: it says which skills look. Load them straight from here, each before the first finding on its aspect; `xnm-review-summary` comes last and joins what they found.
 
 ## How many
 - **One aspect named:** straight to its skill, no chain.

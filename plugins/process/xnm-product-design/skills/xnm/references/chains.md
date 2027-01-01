@@ -19,7 +19,7 @@ Read this when a goal needs the result of one skill before the next, or fieldwor
 | A description of how work is done today, a procedure, a policy | The business itself must be understood | `xnm-business-process-model`, `xnm-business-rules-decision-model`, `xnm-domain-model` |
 | A list of findings, ideas or requests | A choice is needed | `xnm-prioritization`, `xnm-ux-roadmap` |
 | A content list or a sitemap | Structure is the question | `xnm-content-strategy`, `xnm-card-sorting`, `xnm-information-architecture`, `xnm-tree-testing` |
-| A Figma link or screenshots | A design exists | review: `xnm-review-orchestrator`; test: `xnm-usability-test-plan`; hand over: `xnm-spec-writer` |
+| A Figma link or screenshots | A design exists | review: `references/review-intake.md`; test: `xnm-usability-test-plan`; hand over: `xnm-spec-writer` |
 | A spec or requirements document | Handover or coverage is the question | `xnm-spec-traceability`, `xnm-abnormal-case-finder`, `xnm-use-case-writer` |
 | A translation spreadsheet or strings | Localisation | `xnm-glob`, `xnm-translation-check`; not installed: `localization.md` |
 | A technical workbook of the project, a stack, API or platform documents | Work inside what is possible | `xnm-technical-input-to-design`; every design skill reads it |
@@ -45,9 +45,9 @@ For these, load `xnm-design-workflows` and run the workflow. Its file holds the 
 | Get from research already done to a direction for the design | WF-02 |
 | Get from requirements to a prototype | WF-03 |
 | Design from engineering documents | WF-04 |
-| Check a design, prove the findings and decide what to fix first | WF-05; the review alone: `xnm-review-orchestrator` |
-| Find out why a design does not work, and improve it at the cause | WF-05; the causes alone, or whether the direction is right: `xnm-review-orchestrator`, deep |
-| Judge whether a solution serves the goal, what can go, what else one could do | WF-05, or `xnm-review-orchestrator` alone with its critique of the solution; to work out the chosen way: `xnm-ideation` or `xnm-interaction-flow-design` |
+| Check a design, prove the findings and decide what to fix first | WF-05; the review alone: `references/review-intake.md` |
+| Find out why a design does not work, and improve it at the cause | WF-05; the causes alone, or whether the direction is right: `xnm-review-summary`, deep |
+| Judge whether a solution serves the goal, what can go, what else one could do | WF-05, or `xnm-review-summary` alone with its critique of the solution; to work out the chosen way: `xnm-ideation` or `xnm-interaction-flow-design` |
 | Prepare the test of a prototype, or improve it from feedback | WF-06; a test on phones and tablets: the chain below |
 | Write the specification of a finished design | WF-07 |
 | Hand a design to developers | WF-08, after WF-07 when nothing is specified yet |
@@ -67,7 +67,7 @@ A `‖` marks where the run stops until people have done the fieldwork.
 | Find out why something happens, with data and talks | `xnm-discovery-plan` → `xnm-behavior-analytics-review` (if data) → `xnm-user-interviews` (guide) ‖ with the notes: `xnm-research-synthesis` → `xnm-research-review` (if much hangs on it) |
 | Design something new that this platform can carry | `xnm-technical-input-to-design` (what holds, what is open) → `xnm-ideation` or `xnm-interaction-flow-design` → `xnm-figma-to-prototype` |
 | Learn from competitors and go our own way | `xnm-design-benchmark-research` (board, opportunities) → `xnm-art-direction` or `xnm-ideation` (concepts, if asked for) → `xnm-figma-to-prototype` |
-| Make an existing flow better | `xnm-behavior-analytics-review` (if data) + `xnm-review-orchestrator` → `xnm-prioritization` → `xnm-ideation` or direct fixes → `xnm-usability-test-plan` (plan) ‖ |
+| Make an existing flow better | `xnm-behavior-analytics-review` (if data) + `xnm-review-summary` → `xnm-prioritization` → `xnm-ideation` or direct fixes → `xnm-usability-test-plan` (plan) ‖ |
 | Analyse what must be built, before design | This run: `xnm-requirements-analysis` → `xnm-business-process-model` → `xnm-use-case-model` → `xnm-domain-model`, plus at most two of the next group, chosen by the gaps found ‖ validation by the stakeholders. Later phase, each only where needed: `xnm-state-machine-model` (an object with statuses), `xnm-business-rules-decision-model` (policy decides), `xnm-sequence-model` (systems exchange messages), `xnm-nonfunctional-requirements` (before sign-off) |
 | From a business goal to something designed and measured | `xnm-ux-strategy` (one line from goal to measure) → `xnm-discovery-plan` (what would sink it) ‖ `xnm-ideation` → `xnm-interaction-flow-design` → `xnm-ux-metrics-heart` |
 | Decide whether and how a process or policy changes | `xnm-business-process-model` (today, tomorrow, gaps) → `xnm-business-rules-decision-model` (if policy decides) → `xnm-requirements-analysis` (business case; what it touches; whether the models agree) ‖ the owner decides, finance confirms the figures |
@@ -75,7 +75,7 @@ A `‖` marks where the run stops until people have done the fieldwork.
 | Choose between directions, or find out whether a strategy holds | `xnm-ux-strategy` (what would have to be true, first test) → `xnm-discovery-plan` (the test) ‖ with the result: `xnm-ux-strategy` → `xnm-design-decision-record` |
 | Decide what to do next quarter | `xnm-ux-strategy` (if no direction) → `xnm-ux-roadmap` → `xnm-prioritization` |
 | Organise content or navigation | `xnm-content-strategy` → `xnm-card-sorting` (study plan) ‖ with the results: `xnm-information-architecture` → `xnm-tree-testing` (study plan) ‖ `xnm-navigation-review` on the screens |
-| Design a task from idea to screens | `xnm-interaction-flow-design` → `xnm-form-design` (if it has forms) → `xnm-states-and-feedback-design` → `xnm-visual-hierarchy-design` → `xnm-responsive-adaptive-design` → `xnm-review-orchestrator` |
+| Design a task from idea to screens | `xnm-interaction-flow-design` → `xnm-form-design` (if it has forms) → `xnm-states-and-feedback-design` → `xnm-visual-hierarchy-design` → `xnm-responsive-adaptive-design` → `xnm-review-summary` |
 | Choose which way a product goes before drawing | `xnm-art-direction` (direction from the facts) → `xnm-interaction-flow-design` or `xnm-figma-to-prototype`; the choice kept: `xnm-design-decision-record` |
 | Set up the visual foundations | `xnm-art-direction` (if the look is open) → `xnm-layout-grid-design` → `xnm-typography-system` → `xnm-color-system` → `xnm-design-tokens` |
 | Turn a look into a system one product builds with | `xnm-art-direction` (only if the look is open) → `xnm-concept-to-system` → `xnm-browser-check` |
@@ -110,7 +110,7 @@ Say in a few lines what comes out of this run, what people have to do after it a
 2. Pass results forward: findings to `xnm-prioritization`, themes to `xnm-persona-jtbd`, a structure to `xnm-tree-testing`. Keep IDs, levels and the findings table as defined in the library's conventions, so that the next skill can read them.
 3. Stop at every `‖`: hand over the plan or guide and say what to bring back (notes, recordings, an export, a results file).
 4. If a result shows that the plan is wrong (the research contradicts the brief, the review finds a blocker), say so and propose the changed plan.
-5. A whole review goes to `xnm-review-orchestrator`, a translation project to `xnm-glob`, where it is installed, and a goal with a workflow to `xnm-design-workflows`. They run their own steps; do not add these again.
+5. A whole review goes by `references/review-intake.md`, a translation project to `xnm-glob`, where it is installed, and a goal with a workflow to `xnm-design-workflows`. They run their own steps; do not add these again.
 
 ## At the end of a chain
 Say in a few lines: what is done and where it is, the decisions the user made, what is open or not run and why, and what the work waits for, with who collects it.

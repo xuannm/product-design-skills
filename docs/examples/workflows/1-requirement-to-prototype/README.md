@@ -34,7 +34,7 @@ Not in it: payment, waiting list and reminders, as the PRD leaves them out. The 
 | S3 | `xnm-prototype-plan` | R1, R2 | R3 [flow.md](flow.md#prototype-question-and-scope-r3) | passed: one question is named |
 | S4 | none: simple HTML from R2, there is no Figma design | R2, R3 | R4 prototype, version 1 | passed: the main task can be done, simulated parts are marked |
 | S5 | `xnm-states-and-feedback-design`, `xnm-abnormal-case-finder` | R1, R2, R4 | R5 [states.md](states.md) | passed: each critical requirement has its failure state |
-| S6 | `xnm-review-orchestrator` | R1, R4, R5 | R6 [review.md](review.md) | passed: each requirement is shown, left out on purpose or open |
+| S6 | `xnm-review-summary` | R1, R4, R5 | R6 [review.md](review.md) | passed: each requirement is shown, left out on purpose or open |
 | S7 | `xnm-states-and-feedback-design`, then the HTML | R4, R6 | R7 [prototype.html](prototype.html), version 2, with its reasons in [review.md](review.md#reasons-for-the-design-r7) | passed: no critical finding is open |
 
 Branch taken: the requirements contradict each other on the main task. Both readings are shown, and the one that fits the rest of the PRD is built as an assumption.

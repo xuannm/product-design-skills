@@ -19,7 +19,7 @@ The general skills of this library are written for any industry. This pack holds
 Legal points are risks for legal and compliance to confirm. Look up every law, date and threshold in the current source for the target market before it goes into a report.
 
 ## Files
-Named after the skill they add to: `references/xnm-cognitive-walkthrough-goms.md`, `references/xnm-design-benchmark-research.md`, `references/xnm-persona-jtbd.md`, `references/xnm-usability-test-plan.md`, `references/xnm-ux-metrics-heart.md`, `references/xnm-design-build-parity.md`, `references/xnm-design-critique-session.md`, `references/xnm-design-system-lint.md`, `references/xnm-heuristic-evaluation.md`, `references/xnm-mobile-app-audit.md`, `references/xnm-review-orchestrator.md`, `references/xnm-review-publisher.md`, `references/xnm-rtl-ltr-bidi-review.md`, `references/xnm-translation-check.md` (plugin `xnm-globalization`), `references/xnm-ui-pixel-qa.md`, `references/xnm-web-audit.md`, `references/xnm-abnormal-case-finder.md`, `references/xnm-spec-traceability.md`, `references/xnm-spec-writer.md`, `references/xnm-use-case-writer.md`, `references/xnm-accessibility-review.md`, `references/xnm-ai-experience-review.md`, `references/xnm-persuasive-design-review.md`.
+Named after the skill they add to: `references/xnm-cognitive-walkthrough-goms.md`, `references/xnm-design-benchmark-research.md`, `references/xnm-persona-jtbd.md`, `references/xnm-usability-test-plan.md`, `references/xnm-ux-metrics-heart.md`, `references/xnm-design-build-parity.md`, `references/xnm-design-critique-session.md`, `references/xnm-design-system-lint.md`, `references/xnm-heuristic-evaluation.md`, `references/xnm-mobile-app-audit.md`, `references/xnm-review-summary.md`, `references/xnm-review-publisher.md`, `references/xnm-rtl-ltr-bidi-review.md`, `references/xnm-translation-check.md` (plugin `xnm-globalization`), `references/xnm-ui-pixel-qa.md`, `references/xnm-web-audit.md`, `references/xnm-abnormal-case-finder.md`, `references/xnm-spec-traceability.md`, `references/xnm-spec-writer.md`, `references/xnm-use-case-writer.md`, `references/xnm-accessibility-review.md`, `references/xnm-ai-experience-review.md`, `references/xnm-persuasive-design-review.md`.
 
 | Other skills | Pack file |
 | --- | --- |
@@ -457,9 +457,22 @@ Levels are a starting point: raise to C where the claim is false, the exit is bl
 
 ---
 
-## File: `references/xnm-review-orchestrator.md`
+## File: `references/xnm-review-publisher.md`
 
-# Review Orchestrator: legal pack
+# Review Publisher: legal pack
+
+Additions for consumer-facing digital products (terms and assent, pricing and subscriptions, consumer protection and dark patterns, accessibility law, AI transparency, advertising labels, user content, intellectual property). Apply them on top of the skill; where the two differ, the stricter one applies. Codes not in the skill's own table are defined here. Laws and standards are starting points for searching and risks for legal to confirm, never findings of violation.
+
+- Jira labels: `legal-review`, plus `consumer-law`, `accessibility-law`, `ai-transparency`, `ip` or `terms` as fits.
+- Every finding from this pack is worded as a risk and a question for counsel, never as "non-compliant".
+- Stakeholder summary: lead with what needs a legal decision and by when; give the market for each item.
+- Keep the record of counsel's answers with the findings so the next review does not ask again.
+
+---
+
+## File: `references/xnm-review-summary.md`
+
+# Review Summary: legal pack
 
 Additions for consumer-facing digital products (terms and assent, pricing and subscriptions, consumer protection and dark patterns, accessibility law, AI transparency, advertising labels, user content, intellectual property). Apply them on top of the skill; where the two differ, the stricter one applies. Codes not in the skill's own table are defined here. Laws and standards are starting points for searching and risks for legal to confirm, never findings of violation.
 
@@ -483,19 +496,6 @@ Whenever the design binds the user to terms, charges money, runs a subscription,
 
 ## Merge order
 Unassented obligations and charges, then mandatory information, then asymmetry of exit, then labels.
-
----
-
-## File: `references/xnm-review-publisher.md`
-
-# Review Publisher: legal pack
-
-Additions for consumer-facing digital products (terms and assent, pricing and subscriptions, consumer protection and dark patterns, accessibility law, AI transparency, advertising labels, user content, intellectual property). Apply them on top of the skill; where the two differ, the stricter one applies. Codes not in the skill's own table are defined here. Laws and standards are starting points for searching and risks for legal to confirm, never findings of violation.
-
-- Jira labels: `legal-review`, plus `consumer-law`, `accessibility-law`, `ai-transparency`, `ip` or `terms` as fits.
-- Every finding from this pack is worded as a risk and a question for counsel, never as "non-compliant".
-- Stakeholder summary: lead with what needs a legal decision and by when; give the market for each item.
-- Keep the record of counsel's answers with the findings so the next review does not ask again.
 
 ---
 

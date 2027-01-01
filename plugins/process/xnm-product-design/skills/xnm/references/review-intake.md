@@ -42,7 +42,7 @@ One subject a round, in this order. What is known is left out.
 
 ## 4. The order
 1. Look through the whole agreed part and only collect. Show nothing yet.
-2. Prove, join and weigh the findings with `xnm-review-orchestrator`, then the ideas.
+2. Prove, join and weigh the findings with `xnm-review-summary`, then the ideas.
 3. Present: only screens that show a finding.
 4. Figures and dashboards, counted from the finished list.
 5. The plan, if asked for, made from the findings.

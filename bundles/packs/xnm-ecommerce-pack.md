@@ -19,7 +19,7 @@ The general skills of this library are written for any industry. This pack holds
 Legal points are risks for legal and compliance to confirm. Look up every law, date and threshold in the current source for the target market before it goes into a report.
 
 ## Files
-Named after the skill they add to: `references/xnm-cognitive-walkthrough-goms.md`, `references/xnm-design-benchmark-research.md`, `references/xnm-persona-jtbd.md`, `references/xnm-usability-test-plan.md`, `references/xnm-ux-metrics-heart.md`, `references/xnm-design-build-parity.md`, `references/xnm-design-critique-session.md`, `references/xnm-design-system-lint.md`, `references/xnm-heuristic-evaluation.md`, `references/xnm-mobile-app-audit.md`, `references/xnm-review-orchestrator.md`, `references/xnm-review-publisher.md`, `references/xnm-rtl-ltr-bidi-review.md`, `references/xnm-translation-check.md` (plugin `xnm-globalization`), `references/xnm-ui-pixel-qa.md`, `references/xnm-web-audit.md`, `references/xnm-abnormal-case-finder.md`, `references/xnm-spec-traceability.md`, `references/xnm-spec-writer.md`, `references/xnm-use-case-writer.md`, `references/xnm-accessibility-review.md`, `references/xnm-persuasive-design-review.md`.
+Named after the skill they add to: `references/xnm-cognitive-walkthrough-goms.md`, `references/xnm-design-benchmark-research.md`, `references/xnm-persona-jtbd.md`, `references/xnm-usability-test-plan.md`, `references/xnm-ux-metrics-heart.md`, `references/xnm-design-build-parity.md`, `references/xnm-design-critique-session.md`, `references/xnm-design-system-lint.md`, `references/xnm-heuristic-evaluation.md`, `references/xnm-mobile-app-audit.md`, `references/xnm-review-summary.md`, `references/xnm-review-publisher.md`, `references/xnm-rtl-ltr-bidi-review.md`, `references/xnm-translation-check.md` (plugin `xnm-globalization`), `references/xnm-ui-pixel-qa.md`, `references/xnm-web-audit.md`, `references/xnm-abnormal-case-finder.md`, `references/xnm-spec-traceability.md`, `references/xnm-spec-writer.md`, `references/xnm-use-case-writer.md`, `references/xnm-accessibility-review.md`, `references/xnm-persuasive-design-review.md`.
 
 | Other skills | Pack file |
 | --- | --- |
@@ -379,9 +379,21 @@ Levels are a starting point: raise to C where the claim is false, the exit is bl
 
 ---
 
-## File: `references/xnm-review-orchestrator.md`
+## File: `references/xnm-review-publisher.md`
 
-# Review Orchestrator: e-commerce pack
+# Review Publisher: e-commerce pack
+
+Additions for e-commerce products (online shops, marketplaces, grocery and quick commerce, subscriptions). Apply them on top of the skill; where the two differ, the stricter one applies. Codes not in the skill's own table are defined here. Laws and standards are starting points for searching and risks for legal to confirm, never findings of violation.
+
+- Jira labels: `checkout`, `pdp`, `search`, `returns`, and `consumer-law` for findings on price display, cancellation or withdrawal.
+- Stakeholder summary: order risks as unexpected cost and legal exposure first, then checkout blockers, then conversion.
+- Where funnel data exists, attach the affected step and its drop-off to each finding.
+
+---
+
+## File: `references/xnm-review-summary.md`
+
+# Review Summary: e-commerce pack
 
 Additions for e-commerce products (online shops, marketplaces, grocery and quick commerce, subscriptions). Apply them on top of the skill; where the two differ, the stricter one applies. Codes not in the skill's own table are defined here. Laws and standards are starting points for searching and risks for legal to confirm, never findings of violation.
 
@@ -403,18 +415,6 @@ Mobile app · mobile web · desktop web · email and messages for order updates.
 
 ## Merge order
 Unexpected cost and consumer-law risk first, then checkout blockers, then discovery.
-
----
-
-## File: `references/xnm-review-publisher.md`
-
-# Review Publisher: e-commerce pack
-
-Additions for e-commerce products (online shops, marketplaces, grocery and quick commerce, subscriptions). Apply them on top of the skill; where the two differ, the stricter one applies. Codes not in the skill's own table are defined here. Laws and standards are starting points for searching and risks for legal to confirm, never findings of violation.
-
-- Jira labels: `checkout`, `pdp`, `search`, `returns`, and `consumer-law` for findings on price display, cancellation or withdrawal.
-- Stakeholder summary: order risks as unexpected cost and legal exposure first, then checkout blockers, then conversion.
-- Where funnel data exists, attach the affected step and its drop-off to each finding.
 
 ---
 

@@ -20,7 +20,7 @@ Handle explicit discovery requests before normal task routing. Accept plain text
 | 2. UX, user flows, interaction | "Work out the steps for signing up" | `xnm-interaction-flow-design`, `xnm-information-architecture` |
 | 3. Interface, Figma, design system | "Make this page ours" | `xnm-art-direction`, `xnm-figma-production`, `xnm-concept-to-system` |
 | 4. Prototype and testing | "Make this clickable by Friday" | `xnm-figma-to-prototype`, `xnm-usability-test-plan` |
-| 5. Design review | "What do I fix first here?" | `xnm-review-orchestrator` |
+| 5. Design review | "What do I fix first here?" | `xnm-review-summary` |
 | 6. Texts, specification, handover | "Get this ready for the developers" | `xnm-ux-writing`, `xnm-spec-writer`, `xnm-design-workflows` |
 
 ---

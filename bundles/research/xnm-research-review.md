@@ -1,6 +1,6 @@
 # xnm-research-review
 
-> Check whether research conclusions hold and are enough to decide on: insights, findings, a report or your own reading, against the evidence. Use for is this insight reliable, how valid is this result, challenge my conclusions, what am I assuming, is this biased, or can we decide on this data. Not for raw notes (xnm-qualitative-analysis), joining several sources (xnm-research-synthesis), a plan or guide before the study (xnm-discovery-plan), a calculation alone (xnm-ux-statistics) or a design (xnm-review-orchestrator).
+> Check whether research conclusions hold and are enough to decide on: insights, findings, a report or your own reading, against the evidence. Use for is this insight reliable, how valid is this result, challenge my conclusions, what am I assuming, is this biased, or can we decide on this data. Not for raw notes (xnm-qualitative-analysis), joining several sources (xnm-research-synthesis), a plan or guide before the study (xnm-discovery-plan), a calculation alone (xnm-ux-statistics) or a design (xnm-review-summary).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 

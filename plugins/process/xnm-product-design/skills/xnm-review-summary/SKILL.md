@@ -1,15 +1,15 @@
 ---
-name: xnm-review-orchestrator
-description: "Review a design, or choose between several designs of one thing: tests what the review skills found, merges it into one report with causes and improvements; judges the solution itself. Use when asked to review a design and no single review skill is named, which option to take and what it gives up, why a design does not work, whether it serves the business goal, which steps are needless, or what a simpler way would be. Not for asking what a review is for and choosing its skills, or work outside review (xnm), research conclusions (xnm-research-review) or for sending approved findings to the team (xnm-review-publisher)."
+name: xnm-review-summary
+description: "Bring the results of several review skills together: tests the serious findings again, joins doubles, sets one scale of levels, finds the causes behind them, says what to repair first; also compares several designs of one thing and judges whether the solution itself is right. Use after the review skills have run, for which option to take and what it gives up, why a design does not work, whether it serves the business goal, which steps are needless, or what a simpler way would be. Not for asking what a review is for and choosing its skills (xnm), research conclusions (xnm-research-review) or sending approved findings to the team (xnm-review-publisher)."
 user-invocable: false
 ---
 
-# Review Orchestrator
+# Review Summary
 
-For requests in general terms: "review this design", "check before handover", or a Figma link with no word about what is needed. This skill checks nothing itself: it takes the results of the specialist skills `xnm` has chosen, tests and merges them, leads them back to their causes and says what to improve. A step whose skill is not installed is skipped and reported as skipped. Work outside review goes to `xnm`; a request that came from there is not sent back.
+The last step of a review in which several skills looked; also for choosing between designs of one thing and for the question whether a solution is right. This skill checks nothing itself: it takes the results of the specialist skills `xnm` has chosen, tests and merges them, leads them back to their causes and says what to improve. A step whose skill is not installed is skipped and reported as skipped. Work outside review goes to `xnm`; a request that came from there is not sent back.
 
 ## Industry
-Works for any industry. One is named or shown (`--fintech`, `Industry: health`, the product itself): also apply each pack that is there, `xnm-<industry>-pack` or an attached file: its `references/xnm-review-orchestrator.md`, else its `references/domain-brief.md`. The stricter rule wins, a problem is reported once. No pack: go on, and say in plain words what a specialist should check; the reader never hears of packs. Ask once, and only if the industry is unclear and changes the result. The pack's file for this skill lists the industry's channels and its own audit and topic skills; pass the industry to every skill you run.
+Works for any industry. One is named or shown (`--fintech`, `Industry: health`, the product itself): also apply each pack that is there, `xnm-<industry>-pack` or an attached file: its `references/xnm-review-summary.md`, else its `references/domain-brief.md`. The stricter rule wins, a problem is reported once. No pack: go on, and say in plain words what a specialist should check; the reader never hears of packs. Ask once, and only if the industry is unclear and changes the result. The pack's file for this skill lists the industry's channels and its own audit and topic skills; pass the industry to every skill you run.
 
 ## The answer
 - **Conclusion first**, then evidence, what to decide and who decides, next step, in the user's language. A decider gets verdict, risk, choice; a designer what, where, why; a builder values, states, criteria. Findings and levels stay the same.

@@ -15,7 +15,7 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 - `xnm-mobile-app-audit`: Checklist audit of an iOS or Android app design. Not: `xnm-web-audit`, `xnm-heuristic-evaluation`, `xnm-accessibility-review`
 - `xnm-navigation-review`: Review the navigation of an app or site. Not: `xnm-information-architecture`, `xnm-tree-testing`, `xnm-search-ux-review`
 - `xnm-persuasive-design-review`: Review how a design uses psychology to influence decisions, and flag deceptive patterns with a fair alternative. Not: `xnm-conversion-review`
-- `xnm-review-orchestrator`: Review a design, or choose between several designs of one thing: tests what the review skills found, merges it into one report with causes …. Not: `xnm`, `xnm-research-review`, `xnm-review-publisher`
+- `xnm-review-summary`: Bring the results of several review skills together: tests the serious findings again, joins doubles, sets one scale of levels, finds the causes behind …. Not: `xnm`, `xnm-research-review`, `xnm-review-publisher`
 - `xnm-review-publisher`: Send approved review findings to where the team works: Figma annotations, an Excel tracker, tickets, a summary. Not: `xnm-findings-presentation`, `xnm-design-release-notes`
 - `xnm-rtl-ltr-bidi-review`: Check right-to-left and bidirectional behaviour in designs. Not: `xnm-visual-qa`, `xnm-translation-check`
 - `xnm-search-ux-review`: Design or review the search of an app or site: field, suggestions, Enter and Escape, scope, filters, names without accents, codes, results, nothing found …. Not: `xnm-information-architecture`, `xnm-data-visualization-design`, `xnm-navigation-review`

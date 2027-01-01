@@ -538,7 +538,7 @@
    "language": "en",
    "expect": [
     "xnm-browser-check",
-    "xnm-review-orchestrator"
+    "xnm-review-summary"
    ],
    "mode": "review",
    "here": "browser",
@@ -568,7 +568,7 @@
    "language": "vi",
    "expect": [
     "xnm-browser-check",
-    "xnm-review-orchestrator"
+    "xnm-review-summary"
    ],
    "mode": "review",
    "here": "browser",
@@ -1221,7 +1221,7 @@
    "language": "en",
    "expect": [
     "xnm-visual-design-review",
-    "xnm-review-orchestrator",
+    "xnm-review-summary",
     "xnm-accessibility-review"
    ],
    "mode": "review",
@@ -1252,7 +1252,7 @@
    "set": "held-out",
    "language": "vi",
    "expect": [
-    "xnm-review-orchestrator",
+    "xnm-review-summary",
     "xnm-visual-design-review"
    ],
    "mode": "review",

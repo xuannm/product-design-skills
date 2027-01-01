@@ -420,7 +420,7 @@ What is missing does not stop the review: read roles and records from the screen
 | A frequent task is slow | `xnm-cognitive-walkthrough-goms`, `effort.md` of `xnm-interaction-flow-design` |
 | Keyboard, screen reader, dense grids | `xnm-accessibility-review` |
 | Cases nobody drew | `xnm-abnormal-case-finder` |
-| Is this step or this solution needed at all? | `solution-critique.md` in the references of `xnm-review-orchestrator`. What a control protects: `controls-and-data.md` |
+| Is this step or this solution needed at all? | `solution-critique.md` in the references of `xnm-review-summary`. What a control protects: `controls-and-data.md` |
 
 A skill that is not installed: do its part with the checks here and say so.
 

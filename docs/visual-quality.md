@@ -66,7 +66,7 @@ A review that asks for more than the look goes on from the faults to what causes
 | Letters and colours | `xnm-typography-system`, `xnm-color-system` |
 | Does it open, is anything cut, unreadable, out of line | `xnm-browser-check` |
 | Is it good, is it ours | `xnm-visual-design-review` |
-| What causes several faults, is the direction right | `xnm-review-orchestrator` |
+| What causes several faults, is the direction right | `xnm-review-summary` |
 | All of it in rounds | `xnm-design-workflows`, WF-11 |
 
 ## What a machine can say, and what not

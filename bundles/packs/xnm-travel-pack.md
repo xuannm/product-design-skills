@@ -20,7 +20,7 @@ Basket, card payment, discount codes and subscriptions are not repeated here. Wh
 Legal points are risks for legal and compliance to confirm. Look up every law, date and threshold in the current source for the target market before it goes into a report.
 
 ## Files
-Named after the skill they add to: `references/xnm.md`, `references/xnm-cognitive-walkthrough-goms.md`, `references/xnm-design-benchmark-research.md`, `references/xnm-persona-jtbd.md`, `references/xnm-usability-test-plan.md`, `references/xnm-ux-metrics-heart.md`, `references/xnm-design-build-parity.md`, `references/xnm-design-critique-session.md`, `references/xnm-design-system-lint.md`, `references/xnm-heuristic-evaluation.md`, `references/xnm-mobile-app-audit.md`, `references/xnm-review-orchestrator.md`, `references/xnm-review-publisher.md`, `references/xnm-rtl-ltr-bidi-review.md`, `references/xnm-translation-check.md` (plugin `xnm-globalization`), `references/xnm-ui-pixel-qa.md`, `references/xnm-web-audit.md`, `references/xnm-abnormal-case-finder.md`, `references/xnm-spec-traceability.md`, `references/xnm-spec-writer.md`, `references/xnm-use-case-writer.md`, `references/xnm-accessibility-review.md`, `references/xnm-persuasive-design-review.md`.
+Named after the skill they add to: `references/xnm.md`, `references/xnm-cognitive-walkthrough-goms.md`, `references/xnm-design-benchmark-research.md`, `references/xnm-persona-jtbd.md`, `references/xnm-usability-test-plan.md`, `references/xnm-ux-metrics-heart.md`, `references/xnm-design-build-parity.md`, `references/xnm-design-critique-session.md`, `references/xnm-design-system-lint.md`, `references/xnm-heuristic-evaluation.md`, `references/xnm-mobile-app-audit.md`, `references/xnm-review-summary.md`, `references/xnm-review-publisher.md`, `references/xnm-rtl-ltr-bidi-review.md`, `references/xnm-translation-check.md` (plugin `xnm-globalization`), `references/xnm-ui-pixel-qa.md`, `references/xnm-web-audit.md`, `references/xnm-abnormal-case-finder.md`, `references/xnm-spec-traceability.md`, `references/xnm-spec-writer.md`, `references/xnm-use-case-writer.md`, `references/xnm-accessibility-review.md`, `references/xnm-persuasive-design-review.md`.
 
 | Other skills | Pack file |
 | --- | --- |
@@ -404,9 +404,23 @@ Levels are a starting point: raise to C where the claim is false, the exit is bl
 
 ---
 
-## File: `references/xnm-review-orchestrator.md`
+## File: `references/xnm-review-publisher.md`
 
-# Review Orchestrator: travel pack
+# Review Publisher: travel pack
+
+Additions for travel and hospitality products (hotels and holiday rentals, tours and attractions, event and venue tickets, packages, transport tickets bought for a trip). Apply them on top of the skill; where the two differ, the stricter one applies. Codes not in the skill's own table are defined here. Laws and standards are starting points for searching and risks for legal to confirm, never findings of violation.
+
+- Jira labels: `search`, `rates`, `booking`, `change-cancel`, `arrival`, `tickets`, and `consumer-law` for findings on price display, cancellation, package terms or guest data.
+- Name in each finding the party, dates and rate with which it was seen; without them nobody can repeat it.
+- Stakeholder summary: stranded travellers and lost refunds first, then price and conditions, then booking, then comparison.
+- Say who has to act: product, property, supplier or legal. Many faults of a trip cannot be mended in the interface alone.
+- Remove names, booking references and codes from pictures before they are published.
+
+---
+
+## File: `references/xnm-review-summary.md`
+
+# Review Summary: travel pack
 
 Additions for travel and hospitality products (hotels and holiday rentals, tours and attractions, event and venue tickets, packages, transport tickets bought for a trip). Apply them on top of the skill; where the two differ, the stricter one applies. Codes not in the skill's own table are defined here. Laws and standards are starting points for searching and risks for legal to confirm, never findings of violation.
 
@@ -432,20 +446,6 @@ Mobile app · mobile web · desktop web · mail and messages (confirmation, chan
 
 ## Merge order
 What can leave a traveller without bed, entry or money first; then unexpected cost and unclear conditions; then blocks in booking; then finding and comparing.
-
----
-
-## File: `references/xnm-review-publisher.md`
-
-# Review Publisher: travel pack
-
-Additions for travel and hospitality products (hotels and holiday rentals, tours and attractions, event and venue tickets, packages, transport tickets bought for a trip). Apply them on top of the skill; where the two differ, the stricter one applies. Codes not in the skill's own table are defined here. Laws and standards are starting points for searching and risks for legal to confirm, never findings of violation.
-
-- Jira labels: `search`, `rates`, `booking`, `change-cancel`, `arrival`, `tickets`, and `consumer-law` for findings on price display, cancellation, package terms or guest data.
-- Name in each finding the party, dates and rate with which it was seen; without them nobody can repeat it.
-- Stakeholder summary: stranded travellers and lost refunds first, then price and conditions, then booking, then comparison.
-- Say who has to act: product, property, supplier or legal. Many faults of a trip cannot be mended in the interface alone.
-- Remove names, booking references and codes from pictures before they are published.
 
 ---
 

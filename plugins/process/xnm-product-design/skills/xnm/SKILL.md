@@ -1,6 +1,6 @@
 ---
 name: xnm
-description: "Start here for product design (XNM Design): say what you need in plain words, in any language, or call xnm alone for a short menu; also xnm help, list, find, examples, setup and status. Finds the fewest skills for the job and runs them, from research, requirements, flows and interface to Figma, design systems, prototypes, texts, review, specification and handover. Use when somebody types xnm, names no skill, does not know what to ask for, or wants several screens or a whole project reviewed. A skill whose description clearly fits goes first: one design against another, or findings to merge xnm-review-orchestrator, a whole-project plan xnm-design-thinking-plan, a job of several steps xnm-design-workflows. Not for a question that needs no method, a translation project, or a part that another installed entry skill covers by its description."
+description: "Start here for product design (XNM Design): say what you need in plain words, in any language, or call xnm alone for a short menu; also xnm help, list, find, examples, setup and status. Finds the fewest skills for the job and runs them, from research, requirements, flows and interface to Figma, design systems, prototypes, texts, review, specification and handover. Use when somebody types xnm, names no skill, does not know what to ask for, or wants several screens or a whole project reviewed. A skill whose description clearly fits goes first: one design against another, or findings to merge xnm-review-summary, a whole-project plan xnm-design-thinking-plan, a job of several steps xnm-design-workflows. Not for a question that needs no method, a translation project, or a part that another installed entry skill covers by its description."
 ---
 
 # XNM: product design
@@ -26,7 +26,7 @@ Work out silently: the result the user wants, what was handed over, the product 
 | **Something new, thin brief**: a feature name alone, "design X", "a screen for Y" | Part 2 |
 | **Results that build on each other** (a PRD to a prototype, a package for developers), a feature to be led to a prototype, work to resume or hand over | `xnm-design-workflows` at once. Two single results the user names: the next row |
 | **Several results**, goals that pull apart, two readings, something missing | `references/cases.md` |
-| A larger goal without a workflow, or fieldwork in between | `references/chains.md` |
+| "Where do we begin?", a larger goal without a workflow, or fieldwork in between | `references/chains.md`: say the present stage and the way, at most four steps with the skill of each; have it confirmed once, then run the first |
 | **Nothing here fits** | Say so in one sentence; help in the ordinary way, not as a method of this library |
 
 - Judge by the result, not by a word: "the prototype failed, why?" asks for no prototype, "something feels wrong here" asks for a review. A method that cannot give what it is wanted for (personas without a single talk, to choose between two layouts): say so in one sentence and offer what can; if the user insists, do it.
@@ -49,8 +49,8 @@ One skill is the normal case, loaded straight from here; an entry or review skil
 
 | The user wants | Skill |
 |---|---|
-| What is wrong with a design, no aspect named | The skills of `references/review-chains.md`, then `xnm-review-orchestrator` joins their findings |
-| Which of several designs to take, more than one quick point | `xnm-review-orchestrator` |
+| What is wrong with a design, no aspect named | The skills of `references/review-chains.md`, then `xnm-review-summary` joins their findings |
+| Which of several designs to take, more than one quick point | `xnm-review-summary` |
 | A reviewed screen repaired: its Figma file; a picture or page | `xnm-figma-production`; `xnm-figma-to-prototype` |
 | One aspect of a design | `xnm-accessibility-review`, `xnm-visual-design-review`, `xnm-writing-review`, `xnm-conversion-review` |
 | A website or admin panel checked item by item | `xnm-web-audit` |
@@ -113,7 +113,7 @@ Only when nothing was asked, each line with one or two skill IDs and an example 
 2. UX, user flows, interaction: `xnm-interaction-flow-design`, `xnm-information-architecture`
 3. Interface, Figma, design system: `xnm-art-direction`, `xnm-figma-production`
 4. Prototype and testing: `xnm-figma-to-prototype`, `xnm-usability-test-plan`
-5. Design review: `xnm-review-orchestrator`
+5. Design review: `xnm` asks what you want to know, `xnm-review-summary` joins the findings
 6. Texts, specification, handover: `xnm-ux-writing`, `xnm-spec-writer`
 
 ---

@@ -12,7 +12,7 @@ line 20 154 460 154 q
 t 20 184 "Every finding says which of the three it is." 
 t 20 226 "Otherwise a guess is read like a measurement" sq
 
-== review-orchestrator 244 | Nine findings from several reviews lead back to three causes. One repair at the cause removes four of them.
+== review-summary 244 | Nine findings from several reviews lead back to three causes. One repair at the cause removes four of them.
 t 20 30 "Nine findings, three causes" b
 dot 40 66 6 w
 dot 40 88 6 w

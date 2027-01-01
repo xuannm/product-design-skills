@@ -1,4 +1,4 @@
-# Review Orchestrator: robotics pack
+# Review Summary: robotics pack
 
 Additions for robots. Read `robot-core.md` and the one file for the type of robot first: their checks hold here and are not repeated. Where the skill and the pack differ, the stricter one applies.
 

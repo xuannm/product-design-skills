@@ -30,7 +30,7 @@ Often it starts without being called. Called alone, it shows a short menu.
 
 | You want | You get | Name it directly |
 | --- | --- | --- |
-| Begin a project | The present stage, the next steps and what is missing | `xnm-start-design` |
+| Begin a project | The present stage, the next steps and what is missing | `xnm` |
 | Know what people need | Findings from interviews, each with its evidence | `xnm-learn-from-interviews` |
 | Prepare a study | Plan, guide, messages, consent draft and note sheet as Word and Excel files | `xnm-prepare-study` |
 | See how others solve it | Products side by side, and what to learn from them | `xnm-compare-competitors` |

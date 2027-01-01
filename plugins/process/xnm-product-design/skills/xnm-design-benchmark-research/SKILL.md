@@ -1,6 +1,6 @@
 ---
 name: xnm-design-benchmark-research
-description: "Benchmark how other products solve a feature, screen or flow: real screenshots side by side with notes, strengths, weaknesses, where ours is behind or ahead, and chances to differ; as a table, a visual board or a slide deck. Use for a benchmark, competitor analysis, notes on screenshots or walkthrough videos, what people praise or complain about in competitors' products (store reviews, YouTube, forums), or concepts based on competitors. Not for reviewing one design alone (xnm-review-orchestrator), only the wording brands use (xnm-competitor-benchmark) or research with your own users (xnm-user-interviews, xnm-usability-test-plan)."
+description: "Benchmark how other products solve a feature, screen or flow: real screenshots side by side with notes, strengths, weaknesses, where ours is behind or ahead, and chances to differ; as a table, a visual board or a slide deck. Use for a benchmark, competitor analysis, notes on screenshots or walkthrough videos, what people praise or complain about in competitors' products (store reviews, YouTube, forums), or concepts based on competitors. Not for reviewing one design alone (xnm), only the wording brands use (xnm-competitor-benchmark) or research with your own users (xnm-user-interviews, xnm-usability-test-plan)."
 user-invocable: false
 ---
 

@@ -34,7 +34,7 @@ The general skills of this library are written for any industry. This pack holds
 A review with this pack is no safety assessment. It never says that a robot, a stop or a distance is safe: it says what was seen in the design and what the safety engineer has to confirm. Look up every law, edition and number in the current source before it goes into a report.
 
 ## Files
-Named after the skill they add to: `references/xnm.md`, `references/xnm-review-orchestrator.md`, `references/xnm-heuristic-evaluation.md`, `references/xnm-mobile-app-audit.md`, `references/xnm-web-audit.md`, `references/xnm-accessibility-review.md`, `references/xnm-ai-experience-review.md`, `references/xnm-cognitive-walkthrough-goms.md`, `references/xnm-abnormal-case-finder.md`, `references/xnm-states-and-feedback-design.md`, `references/xnm-state-machine-model.md`, `references/xnm-notification-design.md`, `references/xnm-prototype-plan.md`, `references/xnm-usability-test-plan.md`, `references/xnm-design-benchmark-research.md`, `references/xnm-persona-jtbd.md`, `references/xnm-ux-metrics-heart.md`, `references/xnm-spec-writer.md`, `references/xnm-use-case-writer.md`.
+Named after the skill they add to: `references/xnm.md`, `references/xnm-review-summary.md`, `references/xnm-heuristic-evaluation.md`, `references/xnm-mobile-app-audit.md`, `references/xnm-web-audit.md`, `references/xnm-accessibility-review.md`, `references/xnm-ai-experience-review.md`, `references/xnm-cognitive-walkthrough-goms.md`, `references/xnm-abnormal-case-finder.md`, `references/xnm-states-and-feedback-design.md`, `references/xnm-state-machine-model.md`, `references/xnm-notification-design.md`, `references/xnm-prototype-plan.md`, `references/xnm-usability-test-plan.md`, `references/xnm-design-benchmark-research.md`, `references/xnm-persona-jtbd.md`, `references/xnm-ux-metrics-heart.md`, `references/xnm-spec-writer.md`, `references/xnm-use-case-writer.md`.
 
 | Other skills | Pack file |
 | --- | --- |
@@ -730,9 +730,9 @@ A click-through prototype must be able to answer late, refuse and fall silent. O
 
 ---
 
-## File: `references/xnm-review-orchestrator.md`
+## File: `references/xnm-review-summary.md`
 
-# Review Orchestrator: robotics pack
+# Review Summary: robotics pack
 
 Additions for robots. Read `robot-core.md` and the one file for the type of robot first: their checks hold here and are not repeated. Where the skill and the pack differ, the stricter one applies.
 
@@ -1028,7 +1028,7 @@ Not this pack: a chatbot or software "robot" without a body (`xnm-ai-experience-
 
 ## 3. Everyday tasks
 - "What should people see when the robot is stuck?": `xnm-states-and-feedback-design`
-- "Check our control screen": `xnm-review-orchestrator`
+- "Check our control screen": `xnm-review-summary`
 - "What can go wrong when someone takes over?": `xnm-abnormal-case-finder`
 
 ---

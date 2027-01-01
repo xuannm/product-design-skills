@@ -95,7 +95,7 @@
    "xnm-visual-design-review"
   ],
   [
-   "xnm-review-orchestrator",
+   "xnm-review-summary",
    "xnm"
   ],
   [
@@ -376,7 +376,7 @@
   ],
   [
    "xnm-research-review",
-   "xnm-review-orchestrator"
+   "xnm-review-summary"
   ]
  ],
  "companion_may_name": {

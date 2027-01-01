@@ -65,7 +65,7 @@ In words: without a request you see a greeting and a menu of six lines. A clear 
 The choice is made by the assistant from the descriptions of the skills, so it can be wrong. Say what you wanted instead, or add `--explain` to see the reasons.
 
 - `xnm` chooses the skill for a request in plain words, and plans and runs a chain of skills for a larger goal.
-- `xnm-review-orchestrator` does the same for a design review, and `xnm-glob` for a translation project, in a [library that can be added](localization.md).
+- A design review is led by `xnm` as well: it asks what is wanted and chooses the skills that look; `xnm-review-summary` joins what they found. `xnm-glob` chooses for a translation project, in a [library that can be added](localization.md).
 - `xnm-design-workflows` carries a job of several steps to its result, or takes it up again. `xnm` hands over to it.
 - Skills that are easy to confuse name each other in their descriptions ("not for X, use Y"), so an assistant can tell them apart.
 
@@ -80,7 +80,7 @@ Everything an assistant reads for a job takes room from the job itself. So the l
 | `scripts/` | run, not read | checks and files |
 
 - **The shortest way first.** A question gets an answer without a skill. A request that one skill clearly fits goes to that skill and past the entry. `xnm` opens its own references only for the rarer cases: something new, several goals, two readings, something missing.
-- **One level of routing.** A specialist does not route again. An orchestrator loads the skill of a step when the step begins.
+- **One level of routing.** A specialist does not route again. The skill that leads loads the skill of a step when the step begins.
 - **Depth is chosen by the user,** by a word or from three choices to click. Complexity, scope and risk say which one is advised, and a part with a risk is looked at closely at every depth. Room is never a reason for less depth.
 - **A rule stands once.** Rules that every skill needs because it can run alone are generated into it from `tools/sync_skills.py`, so each word there counts about a hundred times.
 - **What is never moved or cut to save room:** an expert rule, a threshold with its source, an exception, a rule of safety, privacy, money or law. A rule that decides whether a reference is needed stands in the skill, not in the reference.
@@ -97,7 +97,7 @@ flowchart TB
   explore --> plan["Plan the test<br/>xnm-usability-test-plan"]
   plan --> sessions(["People run the test sessions"])
   sessions --> screens["Design the screens<br/>xnm-interaction-flow-design<br/>xnm-states-and-feedback-design"]
-  screens --> review["Review<br/>xnm-review-orchestrator"]
+  screens --> review["Review<br/>xnm-review-summary"]
   review --> specify["Specify<br/>xnm-spec-writer"]
   specify --> gaps["Find missing cases<br/>xnm-abnormal-case-finder"]
   gaps --> trace["Check coverage<br/>xnm-spec-traceability"]

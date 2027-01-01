@@ -1,6 +1,6 @@
 # Conventions shared by every plugin
 
-One set of names, IDs, levels and table layouts, so that the output of one skill can be read by the next and merged by `xnm-review-orchestrator`. `tools/check_repo.py` enforces the parts marked (checked).
+One set of names, IDs, levels and table layouts, so that the output of one skill can be read by the next and merged by `xnm-review-summary`. `tools/check_repo.py` enforces the parts marked (checked).
 
 ## Identifiers
 
@@ -36,7 +36,7 @@ Every name starts with `xnm-`, packs and commands included, so that a person fin
 
 ## Levels
 
-Three notations, one scale. The conversion table is generated into `xnm-review-orchestrator`, `xnm-review-publisher` and `xnm-heuristic-evaluation` (checked):
+Three notations, one scale. The conversion table is generated into `xnm-review-summary`, `xnm-review-publisher` and `xnm-heuristic-evaluation` (checked):
 
 | Published level | Checklist skills and packs | Heuristic scale | UX writing review |
 |---|---|---|---|

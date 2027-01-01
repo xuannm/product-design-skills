@@ -19,7 +19,7 @@ The general skills of this library are written for any industry. This pack holds
 Legal points are risks for legal and compliance to confirm. Look up every law, date and threshold in the current source for the target market before it goes into a report.
 
 ## Files
-Named after the skill they add to: `references/xnm-cognitive-walkthrough-goms.md`, `references/xnm-design-benchmark-research.md`, `references/xnm-persona-jtbd.md`, `references/xnm-usability-test-plan.md`, `references/xnm-ux-metrics-heart.md`, `references/xnm-design-build-parity.md`, `references/xnm-design-critique-session.md`, `references/xnm-design-system-lint.md`, `references/xnm-heuristic-evaluation.md`, `references/xnm-mobile-app-audit.md`, `references/xnm-review-orchestrator.md`, `references/xnm-review-publisher.md`, `references/xnm-rtl-ltr-bidi-review.md`, `references/xnm-translation-check.md` (plugin `xnm-globalization`), `references/xnm-ui-pixel-qa.md`, `references/xnm-web-audit.md`, `references/xnm-abnormal-case-finder.md`, `references/xnm-spec-traceability.md`, `references/xnm-spec-writer.md`, `references/xnm-use-case-writer.md`, `references/xnm-accessibility-review.md`, `references/xnm-persuasive-design-review.md`.
+Named after the skill they add to: `references/xnm-cognitive-walkthrough-goms.md`, `references/xnm-design-benchmark-research.md`, `references/xnm-persona-jtbd.md`, `references/xnm-usability-test-plan.md`, `references/xnm-ux-metrics-heart.md`, `references/xnm-design-build-parity.md`, `references/xnm-design-critique-session.md`, `references/xnm-design-system-lint.md`, `references/xnm-heuristic-evaluation.md`, `references/xnm-mobile-app-audit.md`, `references/xnm-review-summary.md`, `references/xnm-review-publisher.md`, `references/xnm-rtl-ltr-bidi-review.md`, `references/xnm-translation-check.md` (plugin `xnm-globalization`), `references/xnm-ui-pixel-qa.md`, `references/xnm-web-audit.md`, `references/xnm-abnormal-case-finder.md`, `references/xnm-spec-traceability.md`, `references/xnm-spec-writer.md`, `references/xnm-use-case-writer.md`, `references/xnm-accessibility-review.md`, `references/xnm-persuasive-design-review.md`.
 
 | Other skills | Pack file |
 | --- | --- |
@@ -357,9 +357,21 @@ Levels are a starting point: raise to C where the claim is false, the exit is bl
 
 ---
 
-## File: `references/xnm-review-orchestrator.md`
+## File: `references/xnm-review-publisher.md`
 
-# Review Orchestrator: SaaS / B2B pack
+# Review Publisher: SaaS / B2B pack
+
+Additions for business software (SaaS web applications, admin consoles, dashboards, workflow and collaboration tools, developer-facing products). Apply them on top of the skill; where the two differ, the stricter one applies. Codes not in the skill's own table are defined here. Laws and standards are starting points for searching and risks for legal to confirm, never findings of violation.
+
+- Jira labels: `permissions`, `admin`, `billing`, `data-table`, `onboarding`, and `enterprise-blocker` for a finding that would fail a customer's security or accessibility review.
+- Stakeholder summary: order risks as data loss or exposure and organisation lock-out first, then enterprise blockers, then core-task problems.
+- Note which plans and roles each finding affects.
+
+---
+
+## File: `references/xnm-review-summary.md`
+
+# Review Summary: SaaS / B2B pack
 
 Additions for business software (SaaS web applications, admin consoles, dashboards, workflow and collaboration tools, developer-facing products). Apply them on top of the skill; where the two differ, the stricter one applies. Codes not in the skill's own table are defined here. Laws and standards are starting points for searching and risks for legal to confirm, never findings of violation.
 
@@ -383,18 +395,6 @@ Web application · mobile companion · email and chat notifications · admin con
 
 ## Merge order
 Data safety and access control, then enterprise blockers, then task blockers, then efficiency.
-
----
-
-## File: `references/xnm-review-publisher.md`
-
-# Review Publisher: SaaS / B2B pack
-
-Additions for business software (SaaS web applications, admin consoles, dashboards, workflow and collaboration tools, developer-facing products). Apply them on top of the skill; where the two differ, the stricter one applies. Codes not in the skill's own table are defined here. Laws and standards are starting points for searching and risks for legal to confirm, never findings of violation.
-
-- Jira labels: `permissions`, `admin`, `billing`, `data-table`, `onboarding`, and `enterprise-blocker` for a finding that would fail a customer's security or accessibility review.
-- Stakeholder summary: order risks as data loss or exposure and organisation lock-out first, then enterprise blockers, then core-task problems.
-- Note which plans and roles each finding affects.
 
 ---
 

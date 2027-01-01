@@ -1490,12 +1490,12 @@
   "tried_again": [],
   "last_evaluation": "never"
  },
- "xnm-review-orchestrator": {
+ "xnm-review-summary": {
   "plugin": "review",
   "profile": "J",
   "case_folders": 0,
   "bench_cases": 3,
-  "routing_requests": 50,
+  "routing_requests": 0,
   "runs_stored": 6,
   "configurations": [
    "explicit",

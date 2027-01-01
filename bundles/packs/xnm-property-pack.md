@@ -18,7 +18,7 @@ The general skills of this library are written for any industry. This pack holds
 Law stands in one place, the domain brief; the other files point to it. Legal points are risks for legal and compliance to confirm. Look up every law, date and threshold in the current source for the target market before it goes into a report.
 
 ## Files
-Named after the skill they add to: `references/xnm-mobile-app-audit.md`, `references/xnm-web-audit.md`, `references/xnm-search-ux-review.md`, `references/xnm-form-design.md`, `references/xnm-heuristic-evaluation.md`, `references/xnm-abnormal-case-finder.md`, `references/xnm-persona-jtbd.md`, `references/xnm-use-case-writer.md`, `references/xnm-spec-writer.md`, `references/xnm-spec-traceability.md`, `references/xnm-usability-test-plan.md`, `references/xnm-ux-metrics-heart.md`, `references/xnm-design-benchmark-research.md`, `references/xnm-cognitive-walkthrough-goms.md`, `references/xnm-design-critique-session.md`, `references/xnm-design-system-lint.md`, `references/xnm-ui-pixel-qa.md`, `references/xnm-design-build-parity.md`, `references/xnm-review-orchestrator.md`, `references/xnm-review-publisher.md`, `references/xnm-accessibility-review.md`, `references/xnm-persuasive-design-review.md`, `references/xnm-rtl-ltr-bidi-review.md`, `references/xnm-translation-check.md` (plugin `xnm-globalization`).
+Named after the skill they add to: `references/xnm-mobile-app-audit.md`, `references/xnm-web-audit.md`, `references/xnm-search-ux-review.md`, `references/xnm-form-design.md`, `references/xnm-heuristic-evaluation.md`, `references/xnm-abnormal-case-finder.md`, `references/xnm-persona-jtbd.md`, `references/xnm-use-case-writer.md`, `references/xnm-spec-writer.md`, `references/xnm-spec-traceability.md`, `references/xnm-usability-test-plan.md`, `references/xnm-ux-metrics-heart.md`, `references/xnm-design-benchmark-research.md`, `references/xnm-cognitive-walkthrough-goms.md`, `references/xnm-design-critique-session.md`, `references/xnm-design-system-lint.md`, `references/xnm-ui-pixel-qa.md`, `references/xnm-design-build-parity.md`, `references/xnm-review-summary.md`, `references/xnm-review-publisher.md`, `references/xnm-accessibility-review.md`, `references/xnm-persuasive-design-review.md`, `references/xnm-rtl-ltr-bidi-review.md`, `references/xnm-translation-check.md` (plugin `xnm-globalization`).
 
 | Other skills | Pack file |
 | --- | --- |
@@ -353,9 +353,21 @@ Levels are a starting point: raise to C where the claim is false, the exit is bl
 
 ---
 
-## File: `references/xnm-review-orchestrator.md`
+## File: `references/xnm-review-publisher.md`
 
-# Review Orchestrator: property pack
+# Review Publisher: property pack
+
+Additions for property products (listing portals, buying and renting, agents' and landlords' tools, resident and building apps). Apply them on top of the skill; where the two differ, the stricter one applies. A bare code is the skill's own check in this field's wording; a code with the tag `PROP-` is the pack's own check and adds to the skill. Laws and standards are starting points for searching and risks for legal to confirm, never findings of violation.
+
+- Labels: `safety-access`, `equal-treatment`, `cost-transparency`, `listing-quality`, `privacy`. A finding on access or hazards also goes to the person who runs the building; one on listing content goes to those who publish it, not only to design.
+- Captures: no real address, name, face, number plate or contract. A floor plan together with an address is personal.
+- Points on law go to legal as open questions, with the market named.
+
+---
+
+## File: `references/xnm-review-summary.md`
+
+# Review Summary: property pack
 
 Additions for property products (listing portals, buying and renting, agents' and landlords' tools, resident and building apps). Apply them on top of the skill; where the two differ, the stricter one applies. A bare code is the skill's own check in this field's wording; a code with the tag `PROP-` is the pack's own check and adds to the skill. Laws and standards are starting points for searching and risks for legal to confirm, never findings of violation.
 
@@ -379,18 +391,6 @@ Listing portal, app for seekers, agent and landlord tools, resident app, screen 
 
 ## Merge order
 Danger and access, then unequal treatment, then money and truth of the listing, then privacy, then task blockers.
-
----
-
-## File: `references/xnm-review-publisher.md`
-
-# Review Publisher: property pack
-
-Additions for property products (listing portals, buying and renting, agents' and landlords' tools, resident and building apps). Apply them on top of the skill; where the two differ, the stricter one applies. A bare code is the skill's own check in this field's wording; a code with the tag `PROP-` is the pack's own check and adds to the skill. Laws and standards are starting points for searching and risks for legal to confirm, never findings of violation.
-
-- Labels: `safety-access`, `equal-treatment`, `cost-transparency`, `listing-quality`, `privacy`. A finding on access or hazards also goes to the person who runs the building; one on listing content goes to those who publish it, not only to design.
-- Captures: no real address, name, face, number plate or contract. A floor plan together with an address is personal.
-- Points on law go to legal as open questions, with the market named.
 
 ---
 

@@ -9,7 +9,7 @@
 | Needs | IN-1 requirements or a feature request |
 | Also uses | IN-2 technical limits; IN-3 design system or existing screens; IN-4 research and direction: R3 and R5 of WF-02, R6 of WF-12 |
 | Before the start | It is known who the user is and what they want to get done. If not, assume it, mark it, go on |
-| Skills | `xnm-requirements-analysis`, `xnm-interaction-flow-design`, `xnm-prototype-plan`, `xnm-figma-to-prototype`, `xnm-states-and-feedback-design`, `xnm-abnormal-case-finder`, `xnm-browser-check`, `xnm-review-orchestrator` |
+| Skills | `xnm-requirements-analysis`, `xnm-interaction-flow-design`, `xnm-prototype-plan`, `xnm-figma-to-prototype`, `xnm-states-and-feedback-design`, `xnm-abnormal-case-finder`, `xnm-browser-check`, `xnm-review-summary` |
 | Leads to | WF-06 to test it, with R7; WF-13 for the final screens, with R2, R5 and R7; WF-07 only if the screens are final already |
 
 ## Steps
@@ -20,7 +20,7 @@
 | S3 | Decides what the prototype must answer and how rough it may be | `xnm-prototype-plan` | R1, R2 | R3 prototype question and scope | one question is named that the prototype will answer | yes, two sentences |
 | S4 | Builds the first prototype of the main path | `xnm-figma-to-prototype` | R2, R3, IN-3 | R4 prototype | the main task can be done in it, simulated parts are marked, and it was opened and went through the gate of its skill, or it says that nobody has seen it | yes |
 | S5 | Adds the states that decide whether the idea holds: failure, empty, slow, no permission | `xnm-states-and-feedback-design`, `xnm-abnormal-case-finder` | R1, R2, R4 | R5 screen and state inventory | every critical requirement has its failure state | only the critical ones |
-| S6 | Runs the main task and its failures, checks the prototype against the requirements and reviews it | `xnm-browser-check` where a browser can be driven, `xnm-review-orchestrator` | R1, R4, R5 | R6 review with gaps | every requirement is shown, left out on purpose, or open, and what shuts out people who use a keyboard, enlarged text or no colour is named | a short list |
+| S6 | Runs the main task and its failures, checks the prototype against the requirements and reviews it | `xnm-browser-check` where a browser can be driven, `xnm-review-summary` | R1, R4, R5 | R6 review with gaps | every requirement is shown, left out on purpose, or open, and what shuts out people who use a keyboard, enlarged text or no colour is named | a short list |
 | S7 | Improves the prototype and notes the reasons | the skill of the step that has to change | R4, R6 | R7 prototype, next version, with the reasons for the design | the critical findings are solved or named as open | no |
 
 ## Branches

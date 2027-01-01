@@ -9,14 +9,14 @@
 | Needs | IN-1 the design: frames, screenshots or a prototype, such as R7 of WF-13 or R7 of WF-11 |
 | Also uses | IN-2 context: product, users, goal, stage; IN-3 requirements or specification; IN-4 design system; IN-5 an earlier review and decisions on record |
 | Before the start | The screens can be opened or seen. If only some can, review those and name the rest |
-| Skills | `xnm-review-orchestrator`, `xnm-browser-check`, `xnm-prioritization`, `xnm-review-publisher` |
+| Skills | `xnm`, `xnm-review-summary`, `xnm-browser-check`, `xnm-prioritization`, `xnm-review-publisher` |
 | Leads to | WF-06 for doubts only users can settle; WF-13 when states, texts or windows are missing, with R3; WF-07 or WF-08 when the blocking findings are closed |
 
 ## Steps
 | Step | Does | Skill | Takes | Makes | Goes on when | Quick |
 |---|---|---|---|---|---|---|
-| S1 | Settles what is reviewed, for which goal and stage, and what this material cannot show | `xnm-review-orchestrator`, its diagnosis | IN-1, IN-2 | R1 frame of the review | every screen has a name or number, and the limits of the material are listed | yes, two lines |
-| S2 | Runs the reviews that fit and merges them | `xnm-review-orchestrator` | IN-1, IN-2, IN-3, IN-4, IN-5, R1 | R2 findings in one table | all levels are on one scale, no problem is listed twice, and skipped reviews are named | yes, its quick mode |
+| S1 | Settles what is reviewed, for which goal and stage, and what this material cannot show | `xnm`, `review-intake.md` in its references | IN-1, IN-2 | R1 frame of the review | every screen has a name or number, and the limits of the material are listed | yes, two lines |
+| S2 | Runs the reviews that fit and merges them | the skills of `review-chains.md` of `xnm`, then `xnm-review-summary` | IN-1, IN-2, IN-3, IN-4, IN-5, R1 | R2 findings in one table | all levels are on one scale, no problem is listed twice, and skipped reviews are named | yes, its quick mode |
 | S3 | Opens each critical and major finding again at the place it names | no skill: compare the finding with the screen; `xnm-browser-check` measures it when the page can be opened | IN-1, R2 | R3 checked findings | each has a place, evidence another person can see, and its effect on the user; what did not stand is dropped; the others are marked "to verify" | critical ones |
 | S4 | Decides what to fix first. Only if there is more than can be fixed now | `xnm-prioritization` | IN-2, R3 | R4 list of actions in order | every action names its finding, a concrete change and who can make it, and no critical finding is lost in the order | the first three |
 | S5 | Puts the accepted findings where the team works. Only if asked for | `xnm-review-publisher` | R3, R4 | R5 comments, tracker or tickets | the user has approved the findings and the place before anything was written | no |
@@ -32,7 +32,7 @@
 | Reviews disagree about the same point | Keep the higher level and give both reasons. If only users can settle it, it goes to WF-06 |
 | People work in it with records, roles, tables or approvals | S1 also names roles, records and how often each task is done, or that nobody knows; S2 begins with the part of `xnm-web-audit` for applications people work in |
 | Many findings, or one that came back after a repair | S2 also names what lies behind them, with rival causes and how sure, and S4 puts changes at the cause first |
-| The question is whether this is the right solution at all | S2 as a critique of the solution (`solution-critique.md` in the references of `xnm-review-orchestrator`): does it serve the goal, which steps can go, what would be simpler, alternatives with what they cost. S3 and S4 only if faults were found too |
+| The question is whether this is the right solution at all | S2 as a critique of the solution (`solution-critique.md` in the references of `xnm-review-summary`): does it serve the goal, which steps can go, what would be simpler, alternatives with what they cost. S3 and S4 only if faults were found too |
 | The fixes come back | Repeat S2 and S3 for the changed screens and those they lead to |
 
 ## When something is missing

@@ -18,7 +18,7 @@ The general skills of this library are written for any industry. This pack holds
 Law stands in one place, the domain brief; the other files point to it. Legal points are risks for legal and compliance to confirm. Look up every law, date and threshold in the current source for the target market before it goes into a report.
 
 ## Files
-Named after the skill they add to: `references/xnm-mobile-app-audit.md`, `references/xnm-web-audit.md`, `references/xnm-states-and-feedback-design.md`, `references/xnm-onboarding-design.md`, `references/xnm-notification-design.md`, `references/xnm-heuristic-evaluation.md`, `references/xnm-abnormal-case-finder.md`, `references/xnm-persona-jtbd.md`, `references/xnm-use-case-writer.md`, `references/xnm-spec-writer.md`, `references/xnm-spec-traceability.md`, `references/xnm-usability-test-plan.md`, `references/xnm-ux-metrics-heart.md`, `references/xnm-design-benchmark-research.md`, `references/xnm-cognitive-walkthrough-goms.md`, `references/xnm-design-critique-session.md`, `references/xnm-design-system-lint.md`, `references/xnm-ui-pixel-qa.md`, `references/xnm-design-build-parity.md`, `references/xnm-review-orchestrator.md`, `references/xnm-review-publisher.md`, `references/xnm-accessibility-review.md`, `references/xnm-persuasive-design-review.md`, `references/xnm-rtl-ltr-bidi-review.md`, `references/xnm-translation-check.md` (plugin `xnm-globalization`).
+Named after the skill they add to: `references/xnm-mobile-app-audit.md`, `references/xnm-web-audit.md`, `references/xnm-states-and-feedback-design.md`, `references/xnm-onboarding-design.md`, `references/xnm-notification-design.md`, `references/xnm-heuristic-evaluation.md`, `references/xnm-abnormal-case-finder.md`, `references/xnm-persona-jtbd.md`, `references/xnm-use-case-writer.md`, `references/xnm-spec-writer.md`, `references/xnm-spec-traceability.md`, `references/xnm-usability-test-plan.md`, `references/xnm-ux-metrics-heart.md`, `references/xnm-design-benchmark-research.md`, `references/xnm-cognitive-walkthrough-goms.md`, `references/xnm-design-critique-session.md`, `references/xnm-design-system-lint.md`, `references/xnm-ui-pixel-qa.md`, `references/xnm-design-build-parity.md`, `references/xnm-review-summary.md`, `references/xnm-review-publisher.md`, `references/xnm-accessibility-review.md`, `references/xnm-persuasive-design-review.md`, `references/xnm-rtl-ltr-bidi-review.md`, `references/xnm-translation-check.md` (plugin `xnm-globalization`).
 
 | Other skills | Pack file |
 | --- | --- |
@@ -403,9 +403,21 @@ Levels are a starting point: raise to C where the claim is false, the exit is bl
 
 ---
 
-## File: `references/xnm-review-orchestrator.md`
+## File: `references/xnm-review-publisher.md`
 
-# Review Orchestrator: smart home pack
+# Review Publisher: smart home pack
+
+Additions for smart home products (apps, panels and voice for light, heating, locks, cameras, alarms, energy and automations in a home). Apply them on top of the skill; where the two differ, the stricter one applies. A bare code is the skill's own check in this field's wording; a code with the tag `SMH-` is the pack's own check and adds to the skill. Laws and standards are starting points for searching and risks for legal to confirm, never findings of violation.
+
+- Labels: `product-safety`, `access-control`, `state-accuracy`, `privacy`, `works-offline`. Findings on danger also go to product safety, those on access to the security team, by their own ways and not only as a design ticket.
+- Do not publish a weakness that lets somebody into a home in an open tracker or in a picture; give it to the security contact first.
+- Captures: no real pairing codes, network names, camera pictures or times of absence.
+
+---
+
+## File: `references/xnm-review-summary.md`
+
+# Review Summary: smart home pack
 
 Additions for smart home products (apps, panels and voice for light, heating, locks, cameras, alarms, energy and automations in a home). Apply them on top of the skill; where the two differ, the stricter one applies. A bare code is the skill's own check in this field's wording; a code with the tag `SMH-` is the pack's own check and adds to the skill. Laws and standards are starting points for searching and risks for legal to confirm, never findings of violation.
 
@@ -431,18 +443,6 @@ The device with its lights, sounds and buttons, wall switch, app, widget and wat
 
 ## Merge order
 Danger to people, then access and being watched, then false state, then no control by hand, then task blockers.
-
----
-
-## File: `references/xnm-review-publisher.md`
-
-# Review Publisher: smart home pack
-
-Additions for smart home products (apps, panels and voice for light, heating, locks, cameras, alarms, energy and automations in a home). Apply them on top of the skill; where the two differ, the stricter one applies. A bare code is the skill's own check in this field's wording; a code with the tag `SMH-` is the pack's own check and adds to the skill. Laws and standards are starting points for searching and risks for legal to confirm, never findings of violation.
-
-- Labels: `product-safety`, `access-control`, `state-accuracy`, `privacy`, `works-offline`. Findings on danger also go to product safety, those on access to the security team, by their own ways and not only as a design ticket.
-- Do not publish a weakness that lets somebody into a home in an open tracker or in a picture; give it to the security contact first.
-- Captures: no real pairing codes, network names, camera pictures or times of absence.
 
 ---
 

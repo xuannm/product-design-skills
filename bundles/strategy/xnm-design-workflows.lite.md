@@ -128,7 +128,7 @@ Answer in one screen, before any stage:
 |---|---|---|---|---|
 | 1 Direction | The direction is decided and written down, or the feature is a small change to something known | `xnm-discovery-plan` (what is known and what would sink it), `xnm-design-benchmark-research`, `xnm-ux-strategy`; the slides below | Problem, benchmark, direction, principles, what is not done; a deck | Every statement about users, market or rivals has a source or is called an assumption |
 | 2 Journey and requirements | A journey, and requirements with scope, exist | `xnm-journey-map-service-blueprint`, without research as a hypothesis; WF-01; WF-12 when research exists | Journey with the moments that matter, brief, requirements with IDs, what success is | Each requirement says who needs it and why; the scope says what is out |
-| 3 Flow and technology | An agreed flow with its states exists | WF-04 with documents of engineering; without them `xnm-interaction-flow-design`, `xnm-states-and-feedback-design` and the feasibility check of `xnm-technical-input-to-design`; before the choice `solution-critique.md` of `xnm-review-orchestrator`: does each way serve the goal, which steps can go | Two or three ways to solve it, the chosen flow, state list, question register | No way rests on something known to be impossible; each unknown has an assumption and a way out |
+| 3 Flow and technology | An agreed flow with its states exists | WF-04 with documents of engineering; without them `xnm-interaction-flow-design`, `xnm-states-and-feedback-design` and the feasibility check of `xnm-technical-input-to-design`; before the choice `solution-critique.md` of `xnm-review-summary`: does each way serve the goal, which steps can go | Two or three ways to solve it, the chosen flow, state list, question register | No way rests on something known to be impossible; each unknown has an assumption and a way out |
 | 4 First prototype | A clickable one answers the question already | WF-03 | A plain HTML prototype of the main task with one or two failures | It was opened, and the main task can be completed |
 | 5 Look and final screens | The question is only whether the order works | WF-11 when the look is open; WF-13 | Screens with all states, texts and sizes, in the team's design | Barriers removed; every state of stage 3 has a screen |
 | 6 In the hand | A link is enough | The choice below | The prototype on the device, or the exact steps that are left to the user | NTP-06: what was built, started and installed is said apart |
@@ -274,7 +274,7 @@ Ask before starting only if no part can start. Otherwise begin, and ask with the
 | `interaction-flow` | skill | conditional: the way through several screens, or the states of one, is part of the result | `xnm-interaction-flow-design`, `xnm-states-and-feedback-design` | Main path and states as a numbered table; branches only where the material names them | every state was covered | WF-03 S2, S5; WF-04 S3, S4; WF-07 S3; WF-13 S1 |
 | `prototype-making` | skill | conditional: something that can be tried is asked for | `xnm-prototype-plan`, `xnm-figma-to-prototype` | A simple page in code, or numbered screens with their links | it matches the design file, or was planned for a test | WF-03 S3, S4; WF-04 S7; WF-06 S6; WF-11 S3; WF-13 S4, S7 |
 | `unusual-cases` | skill | conditional: the result goes to development or into a specification | `xnm-abnormal-case-finder` | Walk through empty, wrong, late, twice and interrupted by hand | the list of cases is complete | WF-03 S5; WF-04 S5; WF-07 S4; WF-08 S3; WF-10 S4 |
-| `design-review` | skill | conditional: findings about a design are asked for, or a gate asks for a review | `xnm-review-orchestrator`, `xnm-heuristic-evaluation`, `xnm-accessibility-review` | What can be seen, with the place on the screen and why it matters | an audit against a list of criteria, or a level of accessibility | WF-03 S6; WF-05 S1, S2; WF-06 S2; WF-08 S3; WF-09 S4; WF-13 S5, S6 |
+| `design-review` | skill | conditional: findings about a design are asked for, or a gate asks for a review | `xnm-review-summary`, `xnm-heuristic-evaluation`, `xnm-accessibility-review` | What can be seen, with the place on the screen and why it matters | an audit against a list of criteria, or a level of accessibility | WF-03 S6; WF-05 S2; WF-06 S2; WF-08 S3; WF-09 S4; WF-13 S5, S6 |
 | `browser-measurement` | skill | conditional: something that opens in a browser has to be run or measured | `xnm-browser-check` | Open it in the preview and walk the main task by hand, or read the code | a scenario passed, a size, contrast or keyboard path was measured | WF-03 S6; WF-05 S3; WF-06 S3, S7; WF-08 S3; WF-09 S3, S4; WF-11 S4, S6; WF-13 S5 |
 | `visual-direction` | skill | conditional: the look is open, or the thing has to be recognised | `xnm-art-direction`, `xnm-visual-hierarchy-design`, `xnm-typography-system`, `xnm-color-system` | One idea from the subject, five decisions with values, what comes first, in which form, in both windows | a direction that was worked out, or an agreed brand | WF-11 S1, S2, S6; WF-13 S3 |
 | `visual-critique` | skill | conditional: the look is to be judged or improved | `xnm-visual-design-review` | What is seen first, second, third in the picture, and the three weakest places | points, an independent review, or an improvement nobody saw | WF-11 S5, S6, S7 |
@@ -602,7 +602,7 @@ No pattern holds: say that the material does not carry a direction, and list wha
 | Needs | IN-1 requirements or a feature request |
 | Also uses | IN-2 technical limits; IN-3 design system or existing screens; IN-4 research and direction: R3 and R5 of WF-02, R6 of WF-12 |
 | Before the start | It is known who the user is and what they want to get done. If not, assume it, mark it, go on |
-| Skills | `xnm-requirements-analysis`, `xnm-interaction-flow-design`, `xnm-prototype-plan`, `xnm-figma-to-prototype`, `xnm-states-and-feedback-design`, `xnm-abnormal-case-finder`, `xnm-browser-check`, `xnm-review-orchestrator` |
+| Skills | `xnm-requirements-analysis`, `xnm-interaction-flow-design`, `xnm-prototype-plan`, `xnm-figma-to-prototype`, `xnm-states-and-feedback-design`, `xnm-abnormal-case-finder`, `xnm-browser-check`, `xnm-review-summary` |
 | Leads to | WF-06 to test it, with R7; WF-13 for the final screens, with R2, R5 and R7; WF-07 only if the screens are final already |
 
 ## Steps
@@ -613,7 +613,7 @@ No pattern holds: say that the material does not carry a direction, and list wha
 | S3 | Decides what the prototype must answer and how rough it may be | `xnm-prototype-plan` | R1, R2 | R3 prototype question and scope | one question is named that the prototype will answer | yes, two sentences |
 | S4 | Builds the first prototype of the main path | `xnm-figma-to-prototype` | R2, R3, IN-3 | R4 prototype | the main task can be done in it, simulated parts are marked, and it was opened and went through the gate of its skill, or it says that nobody has seen it | yes |
 | S5 | Adds the states that decide whether the idea holds: failure, empty, slow, no permission | `xnm-states-and-feedback-design`, `xnm-abnormal-case-finder` | R1, R2, R4 | R5 screen and state inventory | every critical requirement has its failure state | only the critical ones |
-| S6 | Runs the main task and its failures, checks the prototype against the requirements and reviews it | `xnm-browser-check` where a browser can be driven, `xnm-review-orchestrator` | R1, R4, R5 | R6 review with gaps | every requirement is shown, left out on purpose, or open, and what shuts out people who use a keyboard, enlarged text or no colour is named | a short list |
+| S6 | Runs the main task and its failures, checks the prototype against the requirements and reviews it | `xnm-browser-check` where a browser can be driven, `xnm-review-summary` | R1, R4, R5 | R6 review with gaps | every requirement is shown, left out on purpose, or open, and what shuts out people who use a keyboard, enlarged text or no colour is named | a short list |
 | S7 | Improves the prototype and notes the reasons | the skill of the step that has to change | R4, R6 | R7 prototype, next version, with the reasons for the design | the critical findings are solved or named as open | no |
 
 ## Branches
@@ -735,14 +735,14 @@ An answer overturns the flow: go back to S3 for that part and keep the rest. No 
 | Needs | IN-1 the design: frames, screenshots or a prototype, such as R7 of WF-13 or R7 of WF-11 |
 | Also uses | IN-2 context: product, users, goal, stage; IN-3 requirements or specification; IN-4 design system; IN-5 an earlier review and decisions on record |
 | Before the start | The screens can be opened or seen. If only some can, review those and name the rest |
-| Skills | `xnm-review-orchestrator`, `xnm-browser-check`, `xnm-prioritization`, `xnm-review-publisher` |
+| Skills | `xnm`, `xnm-review-summary`, `xnm-browser-check`, `xnm-prioritization`, `xnm-review-publisher` |
 | Leads to | WF-06 for doubts only users can settle; WF-13 when states, texts or windows are missing, with R3; WF-07 or WF-08 when the blocking findings are closed |
 
 ## Steps
 | Step | Does | Skill | Takes | Makes | Goes on when | Quick |
 |---|---|---|---|---|---|---|
-| S1 | Settles what is reviewed, for which goal and stage, and what this material cannot show | `xnm-review-orchestrator`, its diagnosis | IN-1, IN-2 | R1 frame of the review | every screen has a name or number, and the limits of the material are listed | yes, two lines |
-| S2 | Runs the reviews that fit and merges them | `xnm-review-orchestrator` | IN-1, IN-2, IN-3, IN-4, IN-5, R1 | R2 findings in one table | all levels are on one scale, no problem is listed twice, and skipped reviews are named | yes, its quick mode |
+| S1 | Settles what is reviewed, for which goal and stage, and what this material cannot show | `xnm`, `review-intake.md` in its references | IN-1, IN-2 | R1 frame of the review | every screen has a name or number, and the limits of the material are listed | yes, two lines |
+| S2 | Runs the reviews that fit and merges them | the skills of `review-chains.md` of `xnm`, then `xnm-review-summary` | IN-1, IN-2, IN-3, IN-4, IN-5, R1 | R2 findings in one table | all levels are on one scale, no problem is listed twice, and skipped reviews are named | yes, its quick mode |
 | S3 | Opens each critical and major finding again at the place it names | no skill: compare the finding with the screen; `xnm-browser-check` measures it when the page can be opened | IN-1, R2 | R3 checked findings | each has a place, evidence another person can see, and its effect on the user; what did not stand is dropped; the others are marked "to verify" | critical ones |
 | S4 | Decides what to fix first. Only if there is more than can be fixed now | `xnm-prioritization` | IN-2, R3 | R4 list of actions in order | every action names its finding, a concrete change and who can make it, and no critical finding is lost in the order | the first three |
 | S5 | Puts the accepted findings where the team works. Only if asked for | `xnm-review-publisher` | R3, R4 | R5 comments, tracker or tickets | the user has approved the findings and the place before anything was written | no |
@@ -758,7 +758,7 @@ An answer overturns the flow: go back to S3 for that part and keep the rest. No 
 | Reviews disagree about the same point | Keep the higher level and give both reasons. If only users can settle it, it goes to WF-06 |
 | People work in it with records, roles, tables or approvals | S1 also names roles, records and how often each task is done, or that nobody knows; S2 begins with the part of `xnm-web-audit` for applications people work in |
 | Many findings, or one that came back after a repair | S2 also names what lies behind them, with rival causes and how sure, and S4 puts changes at the cause first |
-| The question is whether this is the right solution at all | S2 as a critique of the solution (`solution-critique.md` in the references of `xnm-review-orchestrator`): does it serve the goal, which steps can go, what would be simpler, alternatives with what they cost. S3 and S4 only if faults were found too |
+| The question is whether this is the right solution at all | S2 as a critique of the solution (`solution-critique.md` in the references of `xnm-review-summary`): does it serve the goal, which steps can go, what would be simpler, alternatives with what they cost. S3 and S4 only if faults were found too |
 | The fixes come back | Repeat S2 and S3 for the changed screens and those they lead to |
 
 ## When something is missing
