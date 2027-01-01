@@ -74,15 +74,7 @@ Colours still to be chosen: `references/colour-with-character.md`. One complaint
 | CLR-10 | Primary colour is reserved for the main action and key highlights |
 
 ## Where the numbers come from
-Every number in this skill carries one of the four labels of `docs/conventions.md` of the library: **Standard** (a standard or law, with its clause), **Research** (a study, with author, year and link), **Platform** (a platform's guideline, with link), **Judgement** (design experience, said plainly). A Judgement value is a starting point to adjust; a Standard value is not.
-
-| Number | Label | Source |
-|---|---|---|
-| Text contrast at least 4.5:1; 3:1 for large text (24 px, or 18.7 px bold) | Standard | WCAG 2.2, 1.4.3 Contrast (Minimum), level AA, https://www.w3.org/TR/WCAG22/ |
-| 3:1 for icons, input borders, focus rings and chart parts needed for reading | Standard | WCAG 2.2, 1.4.11 Non-text Contrast, level AA |
-| No meaning by colour alone | Standard | WCAG 2.2, 1.4.1 Use of Color, level A |
-| 10 to 12 steps per tonal scale; about eight categorical data colours | Judgement | Common practice in design systems; adjust to the product |
-| Dark surfaces in dark grey, not pure black; lighter surface for higher elevation | Platform | Material Design 3, https://m3.material.io (not re-read for this table; confirm the current value) |
+**Numbers:** the contrast minimums and "no meaning by colour alone" are Standard (WCAG 2.2) and fixed; steps per scale and the number of data colours are Judgement, a start to adjust. Every label and source: `references/numbers.md`, when a number is questioned, adjusted or cited. A finding that rests on a Judgement value says so.
 
 ## Weak and strong
 | | Weak | Strong |
