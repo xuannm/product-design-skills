@@ -36,6 +36,7 @@ CHECKS = [
     ("routing", "Routing requests, and stored decisions counted again (no new run)", "evals/ask/check_requests.py"),
     ("routing", "Tests of the check of the requests", "evals/ask/test_check_requests.py"),
     ("routing", "Tests of the routing scorer", "evals/ask/test_score.py"),
+    ("routing", "Cases of the cheap pass fit the commands and skills (no model)", "evals/smoke/smoke.py"),
     ("fallback", "Cases with something missing (form only)", "evals/fallback/check_cases.py"),
     ("fallback", "Tests of the check of these cases", "evals/fallback/test_check_cases.py"),
     ("browser", "Cases for work in a browser (form only), and stored evidence", "evals/browser/check_cases.py"),

@@ -218,3 +218,7 @@ Results published before the names received the prefix `xnm-` use the old names:
 ---
 
 © 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5
+
+## A cheap pass over everything
+
+`python evals/smoke/smoke.py build <folder>` writes two question files that reach the commands and the skills with a few large questions instead of one session per request; `score` counts the answers. What it can and cannot show stands at the top of [smoke.py](smoke/smoke.py). `check` runs without a model, with the other checks.

@@ -1,0 +1,243 @@
+{
+ "about": "Cases for smoke.py. 'typed' is what stands after the command, 'has' the parts of Needs it already gives; the rest should be asked. Outcomes written on 2 January 2027 before any run, by the session that wrote the commands. Invented.",
+ "commands": [
+  {
+   "command": "xnm-benchmark",
+   "skill": "xnm-design-benchmark-research",
+   "typed": "how parcel apps show a failed delivery",
+   "has": [
+    "subject"
+   ]
+  },
+  {
+   "command": "xnm-build-from-concept",
+   "skill": "xnm-design-workflows",
+   "typed": "the concept is in https://www.figma.com/design/EXAMPLE/?node-id=1-1",
+   "has": [
+    "concept"
+   ]
+  },
+  {
+   "command": "xnm-change-request",
+   "skill": "xnm-design-workflows",
+   "typed": "the client wants guest checkout, for the web shop only",
+   "has": [
+    "request",
+    "products it holds for"
+   ]
+  },
+  {
+   "command": "xnm-compare-designs",
+   "skill": "xnm-review-summary",
+   "typed": "",
+   "has": []
+  },
+  {
+   "command": "xnm-continue-topic",
+   "skill": "xnm-design-workflows",
+   "typed": "https://www.figma.com/design/EXAMPLE/?node-id=1-1 the sales team sent remarks, they are pasted below: 1. the price is hard to find",
+   "has": [
+    "topic card or design link",
+    "feedback or next step"
+   ]
+  },
+  {
+   "command": "xnm-feedback",
+   "skill": "xnm-requirements-analysis",
+   "typed": "a customer says the export takes too many taps",
+   "has": [
+    "feedback to answer"
+   ]
+  },
+  {
+   "command": "xnm-fix-issues",
+   "skill": "xnm-design-workflows",
+   "typed": "",
+   "has": []
+  },
+  {
+   "command": "xnm-manage-design-system",
+   "skill": "xnm-design-system-governance",
+   "typed": "we have three kinds of primary button",
+   "has": [
+    "what is wrong or to change"
+   ]
+  },
+  {
+   "command": "xnm-plan-team-work",
+   "skill": "xnm-ux-roadmap",
+   "typed": "next quarter, we are five designers",
+   "has": [
+    "period",
+    "who is there"
+   ]
+  },
+  {
+   "command": "xnm-prepare-baseline",
+   "skill": "xnm-design-baseline",
+   "typed": "on 15 March",
+   "has": [
+    "date"
+   ]
+  },
+  {
+   "command": "xnm-prepare-presentation",
+   "skill": "xnm-design-workflows",
+   "typed": "the new onboarding, for the product managers",
+   "has": [
+    "topic or design link",
+    "who will be there"
+   ]
+  },
+  {
+   "command": "xnm-read-technical-documents",
+   "skill": "xnm-technical-input-to-design",
+   "typed": "api-spec.pdf, for the refund screens",
+   "has": [
+    "technical document",
+    "feature it is for"
+   ]
+  },
+  {
+   "command": "xnm-research",
+   "skill": "xnm",
+   "typed": "saved payment cards in grocery apps in Germany",
+   "has": [
+    "topic",
+    "product",
+    "market"
+   ]
+  },
+  {
+   "command": "xnm-review",
+   "skill": "xnm",
+   "typed": "https://www.figma.com/design/EXAMPLE/?node-id=1-1",
+   "has": [
+    "design link"
+   ]
+  },
+  {
+   "command": "xnm-uat",
+   "skill": "xnm-design-build-parity",
+   "typed": "here are six screen recordings of the test build",
+   "has": [
+    "build or test recordings"
+   ]
+  },
+  {
+   "command": "xnm-write-design-documents",
+   "skill": "xnm-spec-writer",
+   "typed": "UI document only, for developers",
+   "has": [
+    "UX, UI or both",
+    "who it is for"
+   ]
+  }
+ ],
+ "jobs": [
+  {
+   "typed": "2",
+   "skill": "xnm-design-benchmark-research"
+  },
+  {
+   "typed": "uat: videos of the test build attached",
+   "skill": "xnm-design-build-parity"
+  },
+  {
+   "typed": "13",
+   "skill": "xnm-design-baseline"
+  }
+ ],
+ "route": [
+  {
+   "request": "What do I have to watch out for in the terms, consent and cancelling of a subscription screen in our app?",
+   "accept": [
+    "xnm-legal-pack"
+   ]
+  },
+  {
+   "request": "We design a ride-hailing app for drivers. What is special about this field that the design must handle?",
+   "accept": [
+    "xnm-mobility-pack"
+   ]
+  },
+  {
+   "request": "What must a flat rental listing and viewing booking get right? I am new to property products.",
+   "accept": [
+    "xnm-property-pack"
+   ]
+  },
+  {
+   "request": "Our product is a home robot vacuum with an app. What does robotics add to the usual design checks?",
+   "accept": [
+    "xnm-robotics-pack"
+   ]
+  },
+  {
+   "request": "B2B admin console with tenants and roles: what does business software need that consumer apps do not?",
+   "accept": [
+    "xnm-saas-pack"
+   ]
+  },
+  {
+   "request": "We make an app for smart lights and door locks. Which rules of connected homes should the design keep?",
+   "accept": [
+    "xnm-smart-home-pack"
+   ]
+  },
+  {
+   "request": "Holiday rental booking: what does this industry need on the price and cancellation screens?",
+   "accept": [
+    "xnm-travel-pack"
+   ]
+  },
+  {
+   "request": "We froze two versions of the design. Write the notes that tell the team what is new in this release.",
+   "accept": [
+    "xnm-design-release-notes"
+   ]
+  },
+  {
+   "request": "What does an online shop's checkout and returns design have to get right in this industry?",
+   "accept": [
+    "xnm-ecommerce-pack"
+   ]
+  },
+  {
+   "request": "We design a money transfer app. What does fintech add to the usual design checks?",
+   "accept": [
+    "xnm-fintech-pack"
+   ]
+  },
+  {
+   "request": "Our product is a medication reminder for patients. What is special about health products for the design?",
+   "accept": [
+    "xnm-health-pack"
+   ]
+  },
+  {
+   "request": "Check how our app asks for consent and handles personal data and permissions.",
+   "accept": [
+    "xnm-privacy-pack"
+   ]
+  },
+  {
+   "request": "The HTML prototype has to run on the participants' own phones next week. How do we pack it for them?",
+   "accept": [
+    "xnm-prototype-device-packaging"
+   ]
+  },
+  {
+   "request": "Define the touch targets and swipe gestures of our list, also for people who use a keyboard or assistive input.",
+   "accept": [
+    "xnm-input-and-gesture-design"
+   ]
+  },
+  {
+   "request": "Draw the use case model of our library system: actors, what each one does with it, and where its boundary is.",
+   "accept": [
+    "xnm-use-case-model"
+   ]
+  }
+ ]
+}
