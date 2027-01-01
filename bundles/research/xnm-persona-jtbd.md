@@ -26,17 +26,17 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 
 ## Principles (Cooper – About Face)
 - Personas are built from **data** (interviews, surveys, product analytics, support tickets, store reviews). No data → call it a **provisional persona**: every attribute is an assumption, each with how it will be checked, and it carries no quote.
-- Each persona has **goals** of 3 kinds: experience goals (feel in control, not be bothered), end goals (finish the task in time), life goals (be a caring parent).
+- **Goals** of 3 kinds: experience, end and life goals.
 - Choose a **primary persona** per interface; design for the primary, do no harm to secondary personas.
 - Groups that only differ by age, sex or income get no persona each: divide by what people try to do and how. A small group stays when the harm to it is heavy.
 - Who pays or decides without using it is a role of its own: `business-model.md` in the references of `xnm-ux-strategy`.
-- Negative persona: the person you do not design for (for example an engineer who wants to see every parameter).
+- Negative persona: the person you do not design for.
 
 ## Starting personas
 The core ships none: personas come from the product's own users. An industry pack may offer provisional starting personas; treat them as assumptions to verify with market data.
 
 ## Jobs-to-be-Done
-Job story formula: **When** [situation], **I want to** [motivation], **so that** [expected outcome]. Example: "When I am booking an appointment on my phone between two meetings, I want to see the earliest free slots first, so that I am done before the next meeting starts."
+Job story: **When** [situation], **I want to** [motivation], **so that** [expected outcome].
 Separate the main job, related jobs, emotional jobs, social jobs. Record a measurable "expected outcome" (less time, fewer errors, more certainty) to link to `xnm-ux-metrics-heart`.
 
 | Asked | Read |
