@@ -34,7 +34,7 @@ One subject a round, in this order. What is known is left out.
 - **Say which skills run,** in one line, at the start and at each change.
 - **Read in the source file.** Texts, sizes, colours, states and components come as data, returned as totals. Fetch a picture into the conversation only when a finding hangs on looks. The person wants none: fetch none, mark the point "needs a look" with its link, judge no looks.
 - **Conventions are no faults:** look for a note of the team (placeholder text, wording kept in another file) first.
-- **Missing is proved twice:** under its name, then under other words, in components and neighbouring pages. Else "to verify".
+- **Missing is proved twice:** under its name, then under other words, in components and neighbouring pages. Else "to verify". In Figma a script leaves out what lies inside components unless it sets `figma.skipInvisibleInstanceChildren = false`; try the search first on a text you know is there.
 
 ## 4. The order
 1. Look through the whole agreed part and only collect. Show nothing yet.
