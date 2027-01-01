@@ -29,24 +29,15 @@ If the project keeps research (conversation, instructions, files), look up the f
 
 ## Heuristic sets
 ### A. Nielsen's 10 (every channel)
-| # | Heuristic | Check question |
-|---|---|---|
-| N1 | Visibility of system status | Does a slow or remote action show it is being processed? Is a mode active or only ready? |
-| N2 | Match with the real world | Are technical terms explained? Do diagrams and icons match the real object? |
-| N3 | User control and freedom | Can it be cancelled midway? Undo for light actions? A clear way out of any mode? |
-| N4 | Consistency and standards | Same action in the same place on every screen? Platform conventions followed? Same across channels? |
-| N5 | Error prevention | Confirmation of risky or irreversible actions? Invalid input blocked with a reason? Protection against mis-touch? |
-| N6 | Recognition rather than recall | Options shown instead of codes to remember? Recent items and suggestions offered? |
-| N7 | Flexibility and efficiency | Shortcuts for experienced users without making it hard for new ones? |
-| N8 | Minimalism | Is everything on screen needed for the task at hand? |
-| N9 | Recognise, diagnose, recover from errors | Does an error give the cause and the next step? |
-| N10 | Help | Short, in-context guidance that can be reviewed later? |
+Codes for the findings; industry packs use the same: N1 visibility of system status · N2 match with the real world · N3 user control and freedom · N4 consistency and standards · N5 error prevention · N6 recognition rather than recall · N7 flexibility and efficiency · N8 minimalism · N9 recognise, diagnose, recover from errors · N10 help.
+
+Easily missed: is a mode active or only ready (N1)? The same across channels (N4)? Protected against mis-touch (N5)?
 
 ### B. Shneiderman's 8 golden rules (added when reviewing interaction)
-Consistency; usable by everybody (new and experienced, all ages, abilities and devices: explanations for some, shortcuts for others); feedback for every action; dialogs with a clear end; simple error prevention and handling; easy reversal; the user in control; reduced short-term memory load.
+No codes: name the rule.
 
 ### C. Norman (when reviewing physical controls and voice assistants)
-Affordance (a button looks pressable), signifier (a sign of what to do), mapping (control ↔ effect, layout ↔ real position), feedback, constraint, conceptual model (the user understands what the system is doing), naming errors: slip (a hand error) vs mistake (a wrong understanding).
+Affordance, signifier, mapping, feedback, constraint, conceptual model. Name an error as a slip (a hand error) or a mistake (a wrong understanding): they need different repairs.
 
 For software people work in, look at each screen with `questions.md` in the references of `xnm-abnormal-case-finder` before scoring: heuristics find what looks wrong, these questions what goes wrong in use.
 
