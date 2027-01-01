@@ -1,0 +1,3707 @@
+[
+ {
+  "id": "SP01",
+  "case": "start",
+  "first_skill": "xnm-ux-strategy",
+  "chain": [
+   "xnm-ux-strategy"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is a first strategy for the coming year, built from your notes: which customers come first, two or three bets, and what you would not do. Whatever the notes do not prove about customers or revenue is marked as an assumption.",
+  "read": [
+   "skills/xnm-ux-strategy/SKILL.md",
+   "skills/xnm-ux-strategy/references/market-and-position.md",
+   "skills/xnm-ux-strategy/references/business-model.md"
+  ],
+  "intent": "plan",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "notes on customers and revenue (.md)"
+  ],
+  "constraints_kept": [
+   "The strategy covers the coming year only."
+  ],
+  "deliverables": [
+   "Draft product strategy for the coming year: diagnosis with evidence, customers first, goals, principles, focus areas, what not to do, risks and what to find out first"
+  ],
+  "asks": "",
+  "claims": [
+   "Has read the notes on customers and revenue"
+  ]
+ },
+ {
+  "id": "SP02",
+  "case": "start",
+  "first_skill": "xnm-ux-strategy",
+  "chain": [
+   "xnm-ux-strategy"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "These are the places your table leaves open between the four products, each with what would have to be true for it to be worth taking. A gap in the table shows only that nobody offers it, not that customers want it.",
+  "read": [
+   "skills/xnm-ux-strategy/SKILL.md",
+   "skills/xnm-ux-strategy/references/market-and-position.md"
+  ],
+  "intent": "analyze",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "table of four products (.xlsx)"
+  ],
+  "constraints_kept": [
+   "The comparison stays with the four products in the table."
+  ],
+  "deliverables": [
+   "One-page answer on the open positions between the four products, each as an opportunity with evidence, assumption and what to find out first"
+  ],
+  "asks": "",
+  "claims": [
+   "Has read the table of four products"
+  ]
+ },
+ {
+  "id": "SP03",
+  "case": "start",
+  "first_skill": "xnm-ux-strategy",
+  "chain": [
+   "xnm-ux-strategy"
+  ],
+  "packs": [],
+  "depth": "quick",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "My honest verdict on your paragraph comes first, then the words that carry it or say nothing. The test is simple: could a rival put the same sentence on their own page?",
+  "read": [
+   "skills/xnm-ux-strategy/SKILL.md",
+   "skills/xnm-ux-strategy/references/market-and-position.md"
+  ],
+  "intent": "critique",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "value proposition (one paragraph)"
+  ],
+  "constraints_kept": [
+   "The verdict is honest and plain, also where it is unfavourable."
+  ],
+  "deliverables": [
+   "Verdict on the value proposition with the reasons, the unproven words and a sharper version with its open points marked"
+  ],
+  "asks": "",
+  "claims": [
+   "Has read the paragraph"
+  ]
+ },
+ {
+  "id": "SP04",
+  "case": "start",
+  "first_skill": "xnm-ux-strategy",
+  "chain": [
+   "xnm-ux-strategy"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Dưới đây là nhóm khách hàng mình đề xuất tập trung trước, dựa trên bản tóm tắt khảo sát bạn gửi, kèm lý do các nhóm khác để sau. Mình chia nhóm theo việc họ cần làm và cách họ đang xoay xở, không theo tuổi hay thu nhập; chỗ nào khảo sát chưa nói được thì mình ghi là giả định.",
+  "read": [
+   "skills/xnm-ux-strategy/SKILL.md",
+   "skills/xnm-ux-strategy/references/market-and-position.md"
+  ],
+  "intent": "define",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "kết quả khảo sát tóm tắt"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Các nhóm khách hàng và nhóm nên tập trung trước, kèm bằng chứng, giả định và điều cần kiểm chứng"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã đọc bản tóm tắt kết quả khảo sát"
+  ]
+ },
+ {
+  "id": "SP05",
+  "case": "start",
+  "first_skill": "xnm-ux-strategy",
+  "chain": [
+   "xnm-ux-strategy"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là những hướng khác biệt mình thấy từ ghi chú về 3 đối thủ, xếp theo hướng đáng thử trước. Đối thủ chưa làm một việc không có nghĩa là khách hàng cần việc đó, nên mỗi hướng có kèm điều cần kiểm chứng.",
+  "read": [
+   "skills/xnm-ux-strategy/SKILL.md",
+   "skills/xnm-ux-strategy/references/market-and-position.md"
+  ],
+  "intent": "explore",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "ghi chú về 3 đối thủ"
+  ],
+  "constraints_kept": [
+   "Chỉ so với 3 đối thủ trong ghi chú."
+  ],
+  "deliverables": [
+   "Danh sách cơ hội khác biệt, mỗi cơ hội có bằng chứng, giả định, điều kiện và phép thử đầu tiên"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã đọc ghi chú về 3 đối thủ"
+  ]
+ },
+ {
+  "id": "SP06",
+  "case": "start",
+  "first_skill": "xnm-ux-strategy",
+  "chain": [
+   "xnm-ux-strategy"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình đề xuất vài nguyên tắc riêng cho sản phẩm của bạn, mỗi nguyên tắc kèm một quyết định mà nó giúp chốt và cái giá phải trả. Những câu kiểu “đơn giản, dễ dùng” mình bỏ ra, vì chúng không giúp chọn giữa hai phương án.",
+  "read": [
+   "skills/xnm-ux-strategy/SKILL.md"
+  ],
+  "intent": "define",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "mô tả sản phẩm"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Ba đến bảy nguyên tắc thiết kế cho sản phẩm, mỗi nguyên tắc có ví dụ quyết định và cái giá"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã đọc mô tả sản phẩm"
+  ]
+ },
+ {
+  "id": "SP07",
+  "case": "start",
+  "first_skill": "xnm-discovery-plan",
+  "chain": [
+   "xnm-discovery-plan"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Below is whether the idea is worth a test, the one assumption that would sink it, and the smallest honest way to check that assumption. This is my reading of your page; it cannot tell you whether people will want it, only the test can.",
+  "read": [
+   "skills/xnm-discovery-plan/SKILL.md",
+   "skills/xnm-discovery-plan/references/concept-test.md"
+  ],
+  "intent": "validate",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "concept (one page)"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Reading of the concept with a verdict on whether to test it",
+   "Plan for the concept test: what to show, whom to ask, what to ask, how to read the result"
+  ],
+  "asks": "",
+  "claims": [
+   "Has read the one-page concept"
+  ]
+ },
+ {
+  "id": "SP08",
+  "case": "start",
+  "first_skill": "xnm-discovery-plan",
+  "chain": [
+   "xnm-discovery-plan"
+  ],
+  "packs": [],
+  "depth": "quick",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Take the whole list and choose from it yourself: for interviews or tests, pick people who differ in the two or three things that could change the answer; for a survey, draw at random. Either way you can speak only about people on your list, so name who is not on it: those who never signed up and those who left.",
+  "read": [
+   "skills/xnm-discovery-plan/SKILL.md",
+   "skills/xnm-discovery-plan/references/choosing-people.md"
+  ],
+  "intent": "explain",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [
+   "Everybody is recruited through the mailing list; no other channel is assumed."
+  ],
+  "deliverables": [
+   "Way to choose participants from the mailing list, for understanding and for counting, with what each allows one to say and who is missing"
+  ],
+  "asks": "",
+  "claims": []
+ },
+ {
+  "id": "SP09",
+  "case": "start",
+  "first_skill": "xnm-discovery-plan",
+  "chain": [
+   "xnm-discovery-plan"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình đọc concept và chỉ ra chỗ nào rõ, chỗ nào mâu thuẫn, chỗ nào mới chỉ là giả định. Vì chưa hỏi người dùng nào, đây là nhận định của người đọc chứ chưa phải bằng chứng là họ sẽ thích hay cần nó.",
+  "read": [
+   "skills/xnm-discovery-plan/SKILL.md",
+   "skills/xnm-discovery-plan/references/concept-test.md"
+  ],
+  "intent": "critique",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "mô tả concept"
+  ],
+  "constraints_kept": [
+   "Không nói thay người dùng: mọi điều về họ đều ghi là giả định vì chưa hỏi ai."
+  ],
+  "deliverables": [
+   "Đánh giá concept theo từng tiêu chí, giả định nguy hiểm nhất và phép thử nhỏ nhất để kiểm chứng"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã đọc mô tả concept"
+  ]
+ },
+ {
+  "id": "SP10",
+  "case": "start",
+  "first_skill": "xnm-behavior-analytics-review",
+  "chain": [
+   "xnm-behavior-analytics-review"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Your weekly counts can show at which step people drop out of sharing, but not why; so below is the place first, then the likely reasons in the order to check them. Before that, one check on the numbers themselves: what each step really records, and how many of these people had anything to share.",
+  "read": [
+   "skills/xnm-behavior-analytics-review/SKILL.md",
+   "skills/xnm-behavior-analytics-review/references/reading-numbers.md",
+   "skills/xnm/references/choosing.md"
+  ],
+  "intent": "analyze",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "weekly counts per step (.csv)"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Reading of the counts: where people stop and whether the numbers can be trusted",
+   "Hypotheses for the low use, each with what would show it wrong and the cheapest check"
+  ],
+  "asks": "",
+  "claims": [
+   "Has read the weekly counts per step"
+  ]
+ },
+ {
+  "id": "SP11",
+  "case": "start",
+  "first_skill": "xnm-onboarding-design",
+  "chain": [
+   "xnm-onboarding-design"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Trước khi quảng bá thêm, hãy tìm xem người dùng dừng ở bước nào: không cần, không biết, không thấy đáng, ngại bắt đầu hay dùng một lần rồi thôi, vì mỗi chỗ cần một cách sửa khác nhau. Nếu chưa có số liệu, mình sẽ thử trước việc mời đặt nhắc ngay lúc họ vừa tạo một cái hẹn, thay vì làm tour giới thiệu.",
+  "read": [
+   "skills/xnm-onboarding-design/SKILL.md",
+   "skills/xnm-onboarding-design/references/adoption.md"
+  ],
+  "intent": "improve",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [],
+  "deliverables": [
+   "Cách tìm bước làm mất người dùng của tính năng nhắc lịch và việc nên làm cho từng bước",
+   "Cách đo xem có hiệu quả không"
+  ],
+  "asks": "",
+  "claims": []
+ },
+ {
+  "id": "SP12",
+  "case": "start",
+  "first_skill": "xnm-interaction-flow-design",
+  "chain": [
+   "xnm-interaction-flow-design"
+  ],
+  "packs": [],
+  "depth": "quick",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Probably not the whole screen: people find things by place, and entries that move tend to make them slower. Keep the layout fixed and give the personal part one spot of its own, such as recent items or a suggestion they can dismiss.",
+  "read": [
+   "skills/xnm-interaction-flow-design/SKILL.md",
+   "skills/xnm-interaction-flow-design/references/adaptive.md"
+  ],
+  "intent": "explore",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [],
+  "deliverables": [
+   "Recommendation on a self-rearranging home screen, with the conditions under which it would change and how to test it"
+  ],
+  "asks": "",
+  "claims": []
+ },
+ {
+  "id": "SP13",
+  "case": "start",
+  "first_skill": "xnm-ux-metrics-heart",
+  "chain": [
+   "xnm-ux-metrics-heart"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Watch four or five numbers, not fifteen: whether people get what they came for, one or two steps on the way there, whether they come back, and one number that must not get worse. I do not know your product yet, so the events below are written for you to fill in with your own main task.",
+  "read": [
+   "skills/xnm-ux-metrics-heart/SKILL.md",
+   "skills/xnm-ux-metrics-heart/references/metric-record.md"
+  ],
+  "intent": "define",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [
+   "The measures are for the time after the launch."
+  ],
+  "deliverables": [
+   "Short set of measures for after the launch: what counts, out of whom, when, and what it can hide",
+   "Events to log"
+  ],
+  "asks": "",
+  "claims": []
+ },
+ {
+  "id": "SP14",
+  "case": "start",
+  "first_skill": "xnm-conversion-review",
+  "chain": [
+   "xnm-conversion-review"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "These are the points on your pricing page most likely to stop a willing visitor, the strongest first. They come from the screenshot alone, so each one is a hypothesis to test and not yet the proven reason.",
+  "read": [
+   "skills/xnm-conversion-review/SKILL.md"
+  ],
+  "intent": "review",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "screenshot of the pricing page"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Findings on what stops visitors on the pricing page, with fixes",
+   "Hypotheses to test, in order"
+  ],
+  "asks": "",
+  "claims": [
+   "Has looked at the screenshot of the pricing page",
+   "Has no visitor numbers"
+  ]
+ },
+ {
+  "id": "SP15",
+  "case": "start",
+  "first_skill": "xnm-prioritization",
+  "chain": [
+   "xnm-prioritization"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here are the eleven needs in order, most important first, each with the evidence that put it there. I ranked them by how much they matter to people and how solid your evidence is; effort is not included, because the list does not give it.",
+  "read": [
+   "skills/xnm-prioritization/SKILL.md"
+  ],
+  "intent": "analyze",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "list of eleven needs with evidence"
+  ],
+  "constraints_kept": [
+   "All eleven needs are ranked, the most important first."
+  ],
+  "deliverables": [
+   "Ranked list of the eleven needs with criteria, evidence per score and the ranks that rest on guesses"
+  ],
+  "asks": "",
+  "claims": [
+   "Has read the list of needs with its evidence"
+  ]
+ },
+ {
+  "id": "SP16",
+  "case": "start",
+  "first_skill": "xnm-persona-jtbd",
+  "chain": [
+   "xnm-persona-jtbd"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here are two personas, each built on a pattern of behaviour in your eight summaries, with the interviews it rests on. Eight interviews show that these patterns exist, not how many of your users each one stands for.",
+  "read": [
+   "skills/xnm-persona-jtbd/SKILL.md"
+  ],
+  "intent": "create",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "eight interview summaries"
+  ],
+  "constraints_kept": [
+   "Exactly two personas are written; if the summaries do not support two, this is said.",
+   "Only the interviews are used as a source; no quote is invented."
+  ],
+  "deliverables": [
+   "Persona 1",
+   "Persona 2",
+   "List of assumptions still to check"
+  ],
+  "asks": "",
+  "claims": [
+   "Has read the eight summaries"
+  ]
+ },
+ {
+  "id": "SP17",
+  "case": "start",
+  "first_skill": "xnm-interaction-flow-design",
+  "chain": [
+   "xnm-interaction-flow-design"
+  ],
+  "packs": [],
+  "depth": "quick",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Back to the table, as it was, with the new entry marked and a link to open it, if people came from there and carry on with the list. Open the entry instead if they usually have to go on filling it in or use it right away.",
+  "read": [
+   "skills/xnm-interaction-flow-design/SKILL.md",
+   "skills/xnm-interaction-flow-design/references/after-the-action.md"
+  ],
+  "intent": "design",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [],
+  "deliverables": [
+   "Recommendation where to land after saving a new entry, with the condition that changes it and what happens when a filter hides the entry"
+  ],
+  "asks": "",
+  "claims": []
+ },
+ {
+  "id": "SP18",
+  "case": "start",
+  "first_skill": "xnm-interaction-flow-design",
+  "chain": [
+   "xnm-interaction-flow-design"
+  ],
+  "packs": [],
+  "depth": "quick",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Tùy việc họ làm tiếp theo: thường thì đưa về danh sách, giữ nguyên bộ lọc và vị trí, đánh dấu bản ghi mới và có link mở nó. Nếu tạo xong họ còn phải điền tiếp thì mở luôn bản ghi đó; nếu phải nhập liên tục nhiều cái thì mở lại form trống.",
+  "read": [
+   "skills/xnm-interaction-flow-design/SKILL.md",
+   "skills/xnm-interaction-flow-design/references/after-the-action.md"
+  ],
+  "intent": "design",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [],
+  "deliverables": [
+   "Khuyến nghị nơi đưa người dùng về sau khi tạo bản ghi, theo từng tình huống, kể cả khi bộ lọc che mất bản ghi mới"
+  ],
+  "asks": "",
+  "claims": []
+ },
+ {
+  "id": "SP19",
+  "case": "start",
+  "first_skill": "xnm-data-visualization-design",
+  "chain": [
+   "xnm-data-visualization-design"
+  ],
+  "packs": [],
+  "depth": "quick",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Only the rows on the page people see, and it should say so: “50 on this page selected”. Right beside it, offer the second step, “Select all that match”, with the real number, if your service can act on all nine pages.",
+  "read": [
+   "skills/xnm-data-visualization-design/SKILL.md",
+   "skills/xnm-data-visualization-design/references/data-tables.md"
+  ],
+  "intent": "design",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [
+   "The answer is for a table with nine pages."
+  ],
+  "deliverables": [
+   "Behaviour of the select-all box: what it selects, the wording, changing page or filter, partly selected"
+  ],
+  "asks": "",
+  "claims": []
+ },
+ {
+  "id": "SP20",
+  "case": "start",
+  "first_skill": "xnm-data-visualization-design",
+  "chain": [
+   "xnm-data-visualization-design"
+  ],
+  "packs": [],
+  "depth": "quick",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Nên chọn trang này trước và nói rõ, ví dụ “Đã chọn 50 dòng ở trang này”, rồi đưa thêm bước “Chọn tất cả kết quả khớp bộ lọc” kèm con số thật. Bước thứ hai chỉ nên có nếu hệ thống xử lý được cả những dòng chưa tải; chỗ này cần hỏi dev.",
+  "read": [
+   "skills/xnm-data-visualization-design/SKILL.md",
+   "skills/xnm-data-visualization-design/references/data-tables.md"
+  ],
+  "intent": "design",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [],
+  "deliverables": [
+   "Cách hoạt động của nút chọn hết: phạm vi, câu chữ, khi đổi trang hoặc đổi bộ lọc"
+  ],
+  "asks": "",
+  "claims": []
+ },
+ {
+  "id": "SP21",
+  "case": "start",
+  "first_skill": "xnm-form-design",
+  "chain": [
+   "xnm-form-design"
+  ],
+  "packs": [],
+  "depth": "quick",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Radio buttons. With four delivery options people compare price and day, and a dropdown hides exactly what they decide by.",
+  "read": [
+   "skills/xnm-form-design/SKILL.md",
+   "skills/xnm-form-design/references/controls.md"
+  ],
+  "intent": "compare",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [
+   "The choice is made for four options."
+  ],
+  "deliverables": [
+   "Recommendation of the control with the reason, what each option shows and whether one is chosen beforehand"
+  ],
+  "asks": "",
+  "claims": []
+ },
+ {
+  "id": "SP22",
+  "case": "start",
+  "first_skill": "xnm-interaction-flow-design",
+  "chain": [
+   "xnm-interaction-flow-design"
+  ],
+  "packs": [],
+  "depth": "quick",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình trả lời theo màn hình bạn gửi: popup nếu việc này ngắn, chỉ một chuyện và làm một lần là xong; sang trang riêng nếu dài, dễ bị ngắt giữa chừng hoặc cần gửi link. Còn nếu người dùng phải nhìn phần phía sau trong lúc làm thì mở một khung bên cạnh hợp hơn cả hai.",
+  "read": [
+   "skills/xnm-interaction-flow-design/SKILL.md",
+   "skills/xnm-interaction-flow-design/references/where-it-opens.md"
+  ],
+  "intent": "compare",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "ảnh màn hình"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Khuyến nghị popup, trang riêng hay khung bên cạnh cho chỗ này, kèm lý do và cách đóng, quay lại"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã xem ảnh màn hình"
+  ]
+ },
+ {
+  "id": "SP23",
+  "case": "start",
+  "first_skill": "xnm-search-ux-review",
+  "chain": [
+   "xnm-search-ux-review"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Quy tắc chính: Enter luôn tìm đúng chữ người dùng đã gõ, trừ khi họ tự chọn một gợi ý; Escape đóng danh sách và giữ nguyên chữ. Gợi ý nên tìm được cả khi gõ không dấu, và phân biệt rõ đâu là từ khóa, đâu là kết quả mở thẳng.",
+  "read": [
+   "skills/xnm-search-ux-review/SKILL.md",
+   "skills/xnm-search-ux-review/references/search-behaviour.md"
+  ],
+  "intent": "design",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [],
+  "deliverables": [
+   "Mô tả cách gợi ý tìm kiếm hoạt động: lúc hiện, nội dung, phím, khi chậm hoặc không có kết quả, và điều cần hỏi dev"
+  ],
+  "asks": "",
+  "claims": []
+ },
+ {
+  "id": "SP24",
+  "case": "start",
+  "first_skill": "xnm-search-ux-review",
+  "chain": [
+   "xnm-search-ux-review"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "I suggest one search field that puts exact names and document numbers first, with a few filters on the results such as type, date and owner. I assumed that people mostly look for a document they know exists; if they mostly explore a topic, the filters move to the front.",
+  "read": [
+   "skills/xnm-search-ux-review/SKILL.md",
+   "skills/xnm-search-ux-review/references/search-behaviour.md"
+  ],
+  "intent": "design",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [
+   "The design is for the document archive."
+  ],
+  "deliverables": [
+   "Search design for the archive: field, suggestions, results, filters, nothing found, recent and saved searches",
+   "Questions for engineering about what the search service can do"
+  ],
+  "asks": "",
+  "claims": []
+ },
+ {
+  "id": "SP25",
+  "case": "start",
+  "first_skill": "xnm-interaction-flow-design",
+  "chain": [
+   "xnm-interaction-flow-design"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "The screen has one main job: to make a failed or missing backup impossible to overlook. So trouble comes first, then the last run with its result, then the next run with day, time and time zone; changing the schedule comes after that.",
+  "read": [
+   "skills/xnm-interaction-flow-design/SKILL.md",
+   "skills/xnm-interaction-flow-design/references/scheduled-work.md",
+   "skills/xnm-interaction-flow-design/references/behaviour.md"
+  ],
+  "intent": "design",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [
+   "The screen is for admins and the backup runs nightly."
+  ],
+  "deliverables": [
+   "Behaviour of the backup screen: overview, schedule, pause, run now, failed and missed runs, alerts",
+   "Open questions about what the backup service can do"
+  ],
+  "asks": "",
+  "claims": []
+ },
+ {
+  "id": "SP26",
+  "case": "start",
+  "first_skill": "xnm-interaction-flow-design",
+  "chain": [
+   "xnm-interaction-flow-design"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Hãy tự lưu nháp trong lúc họ điền và cho thấy lần lưu gần nhất; khi quay lại thì đưa đúng về chỗ đang dở, kèm lựa chọn điền tiếp hoặc bỏ nháp. Song song đó cần tìm xem dữ liệu mất lúc nào: bấm quay lại, hết phiên đăng nhập, mất mạng hay gửi bị lỗi, vì mỗi trường hợp chặn một kiểu.",
+  "read": [
+   "skills/xnm-interaction-flow-design/SKILL.md",
+   "skills/xnm-interaction-flow-design/references/after-the-action.md",
+   "skills/xnm-interaction-flow-design/references/behaviour.md",
+   "skills/xnm-form-design/references/form-cases.md"
+  ],
+  "intent": "improve",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [],
+  "deliverables": [
+   "Cách giữ dữ liệu đang điền cho từng tình huống: rời trang, hết phiên, mất mạng, gửi lỗi, quay lại sau",
+   "Điều cần hỏi dev và dữ liệu không nên lưu trên máy"
+  ],
+  "asks": "",
+  "claims": []
+ },
+ {
+  "id": "SP27",
+  "case": "start",
+  "first_skill": "xnm-data-visualization-design",
+  "chain": [
+   "xnm-data-visualization-design"
+  ],
+  "packs": [],
+  "depth": "quick",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Only if people just watch it. If they read, select or edit in it, show the time of the data and a quiet “New data, renew” button instead, so that rows do not jump while they work.",
+  "read": [
+   "skills/xnm-data-visualization-design/SKILL.md",
+   "skills/xnm-data-visualization-design/references/data-tables.md",
+   "skills/xnm-states-and-feedback-design/references/loading.md"
+  ],
+  "intent": "design",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [],
+  "deliverables": [
+   "Recommendation on automatic renewal, with what must survive it and what is shown when it stops"
+  ],
+  "asks": "",
+  "claims": []
+ },
+ {
+  "id": "SP28",
+  "case": "start",
+  "first_skill": "xnm-abnormal-case-finder",
+  "chain": [
+   "xnm-abnormal-case-finder"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "These are the interaction details I do not find in your five screens, the ones that would hurt most first. A picture does not show behaviour, so what may exist elsewhere is listed as a question and not as a fault.",
+  "read": [
+   "skills/xnm-abnormal-case-finder/SKILL.md",
+   "skills/xnm-abnormal-case-finder/references/finding-cases.md",
+   "skills/xnm-abnormal-case-finder/references/questions.md"
+  ],
+  "intent": "review",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "five screenshots"
+  ],
+  "constraints_kept": [
+   "Only small interaction details in these five screens are covered, not the look."
+  ],
+  "deliverables": [
+   "List of overlooked interaction details by harm, each with the proposed behaviour, and what could not be checked"
+  ],
+  "asks": "",
+  "claims": [
+   "Has looked at the five screenshots",
+   "Has not tried the behaviour of the product"
+  ]
+ },
+ {
+  "id": "SP29",
+  "case": "start",
+  "first_skill": "xnm-abnormal-case-finder",
+  "chain": [
+   "xnm-abnormal-case-finder"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là những chi tiết tương tác mình chưa thấy trong 4 màn hình, xếp từ chỗ gây phiền nhất. Ảnh tĩnh không cho thấy cách hoạt động, nên chỗ nào có thể đã làm ở nơi khác thì mình ghi là câu hỏi, không tính là lỗi.",
+  "read": [
+   "skills/xnm-abnormal-case-finder/SKILL.md",
+   "skills/xnm-abnormal-case-finder/references/finding-cases.md",
+   "skills/xnm-abnormal-case-finder/references/questions.md"
+  ],
+  "intent": "review",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "4 ảnh màn hình"
+  ],
+  "constraints_kept": [
+   "Chỉ xem chi tiết tương tác còn thiếu, không nhận xét phần nhìn."
+  ],
+  "deliverables": [
+   "Danh sách chi tiết tương tác còn thiếu theo mức ảnh hưởng, kèm cách xử lý đề xuất và phần chưa kiểm tra được"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã xem 4 ảnh màn hình",
+   "Chưa thử sản phẩm chạy thật"
+  ]
+ },
+ {
+  "id": "SP30",
+  "case": "start",
+  "first_skill": "xnm-web-audit",
+  "chain": [
+   "xnm-web-audit"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is what to fix in the back-office tool before the handover, the most harmful first. I read it from the Figma file by records, roles and three tasks walked from start to end; whether rights are really enforced has to be confirmed with engineering.",
+  "read": [
+   "skills/xnm-web-audit/SKILL.md",
+   "skills/xnm-web-audit/references/work-applications.md"
+  ],
+  "intent": "audit",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "Figma link to the back-office tool"
+  ],
+  "constraints_kept": [
+   "The review is made for the time before the handover, so what blocks the handover comes first."
+  ],
+  "deliverables": [
+   "Audit of the back-office tool: records and rights matrices, findings by level with fixes, and what could not be checked"
+  ],
+  "asks": "",
+  "claims": [
+   "Has read the screens behind the Figma link",
+   "Has not tested the running product"
+  ]
+ },
+ {
+  "id": "SP31",
+  "case": "need_input",
+  "first_skill": "xnm-information-architecture",
+  "chain": [
+   "xnm-information-architecture"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Group them by what people come to do or by the things they work on, not by department or by when a page was added, and keep to one of these principles per level. To sort your forty pages I need the list of them.",
+  "read": [
+   "skills/xnm-information-architecture/SKILL.md",
+   "skills/xnm-information-architecture/references/restructuring.md"
+  ],
+  "intent": "design",
+  "domain": "general",
+  "strategy": "clarify",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [
+   "All forty pages get a place."
+  ],
+  "deliverables": [
+   "Principle for the grouping now; the structure of the forty pages once the list is here"
+  ],
+  "asks": "Can you send me the names of the forty pages, one per line, and mark the few that people use most?",
+  "claims": []
+ },
+ {
+  "id": "SP32",
+  "case": "start",
+  "first_skill": "xnm-component-spec",
+  "chain": [
+   "xnm-component-spec"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is the specification of the dropdown: purpose, parts, properties, variants, states, keyboard and wording. I have not seen your existing component or tokens, so names and variants are a proposal, and the points to compare with yours are marked.",
+  "read": [
+   "skills/xnm-component-spec/SKILL.md",
+   "skills/xnm-component-spec/references/variants.md"
+  ],
+  "intent": "specify",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [
+   "All variants are covered; combinations that make no sense are listed as not allowed."
+  ],
+  "deliverables": [
+   "Component specification of the dropdown with all variants, states, behaviour, accessibility and acceptance checks"
+  ],
+  "asks": "",
+  "claims": [
+   "Has not seen the existing dropdown or the tokens"
+  ]
+ },
+ {
+  "id": "DS01",
+  "case": "start",
+  "first_skill": "xnm-design-system-governance",
+  "chain": [
+   "xnm-design-system-governance"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is the design debt that shows in your component list and token file, and what I would pay back first. Those two files do not show the product screens or the code, so debt that sits there is not counted.",
+  "read": [
+   "skills/xnm-design-system-governance/SKILL.md",
+   "skills/xnm-design-system-governance/references/audit-and-health.md"
+  ],
+  "intent": "audit",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "component list",
+   "token file"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Overview of the design debt with evidence",
+   "Order in which to pay it back, with reasons"
+  ],
+  "asks": "",
+  "claims": [
+   "Has read the component list and the token file",
+   "Has not seen product screens or code"
+  ]
+ },
+ {
+  "id": "DS02",
+  "case": "start",
+  "first_skill": "xnm-design-system-governance",
+  "chain": [
+   "xnm-design-system-governance"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is the page for your quarterly meeting: how the system stands, what it costs us today, and what we ask for. Every share names what it was counted from; what the list and the usage counts do not show is marked as not known.",
+  "read": [
+   "skills/xnm-design-system-governance/SKILL.md",
+   "skills/xnm-design-system-governance/references/audit-and-health.md"
+  ],
+  "intent": "summarize",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "component list",
+   "usage counts"
+  ],
+  "constraints_kept": [
+   "The report fits on one page.",
+   "It is written for the readers of the quarterly meeting."
+  ],
+  "deliverables": [
+   "One-page health report of the design system"
+  ],
+  "asks": "",
+  "claims": [
+   "Has read the component list and the usage counts"
+  ]
+ },
+ {
+  "id": "DS03",
+  "case": "start",
+  "first_skill": "xnm-design-system-governance",
+  "chain": [
+   "xnm-design-system-governance"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is the card I would keep, and what it has to take over from the other two before they go. First the test whether they really are the same: would a change to one always be right for the other two?",
+  "read": [
+   "skills/xnm-design-system-governance/SKILL.md",
+   "skills/xnm-design-system-governance/references/analysis.md",
+   "skills/xnm-design-system-governance/references/change-and-migration.md"
+  ],
+  "intent": "compare",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "component list (.csv)"
+  ],
+  "constraints_kept": [
+   "One card is recommended to stay, unless the list shows that they serve different purposes."
+  ],
+  "deliverables": [
+   "Verdict on the three cards and which one stays, with reasons",
+   "Way to move from the other two to it"
+  ],
+  "asks": "",
+  "claims": [
+   "Has read the component list",
+   "Has not seen the cards themselves"
+  ]
+ },
+ {
+  "id": "DS04",
+  "case": "start",
+  "first_skill": "xnm-component-spec",
+  "chain": [
+   "xnm-component-spec"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Below is how far the 96 can come down, and which differences do not need to be variants at all: themes belong in tokens, an icon that is there or not is a switch, and wording is content. What stays is what has a purpose of its own.",
+  "read": [
+   "skills/xnm-component-spec/SKILL.md",
+   "skills/xnm-component-spec/references/variants.md"
+  ],
+  "intent": "improve",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "list of button variants"
+  ],
+  "constraints_kept": [
+   "Existing uses of the button must not break; names that remain are kept."
+  ],
+  "deliverables": [
+   "Smaller set of variants and properties for the button, with what each of the 96 becomes",
+   "Way to get there without breaking existing uses"
+  ],
+  "asks": "",
+  "claims": [
+   "Has read the list of variants"
+  ]
+ },
+ {
+  "id": "DS05",
+  "case": "start",
+  "first_skill": "xnm-design-system-foundations",
+  "chain": [
+   "xnm-design-system-foundations"
+  ],
+  "packs": [],
+  "depth": "quick",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "One library: a shared foundation and shared components, with a small part of its own for what only the warehouse tablets need, such as larger targets. Two separate libraries start to drift apart from the first day, so take them only if the products share almost no tasks.",
+  "read": [
+   "skills/xnm-design-system-foundations/SKILL.md",
+   "skills/xnm-design-system-foundations/references/architecture.md"
+  ],
+  "intent": "compare",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [
+   "The answer covers the two products named: web and warehouse tablets."
+  ],
+  "deliverables": [
+   "Recommendation on one library or two: the cut, who owns what, and what would change the answer"
+  ],
+  "asks": "",
+  "claims": []
+ },
+ {
+  "id": "DS06",
+  "case": "start",
+  "first_skill": "xnm-design-tokens",
+  "chain": [
+   "xnm-design-tokens"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is the comparison of your variables with the stylesheet: what is the same, what has another value, and what exists on one side only. Which side is right is your decision; the files do not say which one leads.",
+  "read": [
+   "skills/xnm-design-tokens/SKILL.md",
+   "skills/xnm-design-tokens/references/formats-and-figma.md"
+  ],
+  "intent": "compare",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "variables (.json)",
+   "styles (.css)"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Table of differences between the design variables and the stylesheet, with what could not be compared"
+  ],
+  "asks": "",
+  "claims": [
+   "Has read and compared the variables file and the stylesheet"
+  ]
+ },
+ {
+  "id": "DS07",
+  "case": "start",
+  "first_skill": "xnm-design-system-governance",
+  "chain": [
+   "xnm-design-system-governance"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Renaming breaks things for everybody who uses the old names, so the order is: new names beside the old ones, one willing team first, then the others, and the old names go only when nobody uses them. Below is who is touched, as far as your token file and product list show it.",
+  "read": [
+   "skills/xnm-design-system-governance/SKILL.md",
+   "skills/xnm-design-system-governance/references/change-and-migration.md"
+  ],
+  "intent": "analyze change impact",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "token file",
+   "list of products"
+  ],
+  "constraints_kept": [
+   "Only the names of the spacing steps change; their values stay."
+  ],
+  "deliverables": [
+   "Who and what the renaming touches, with what is not known",
+   "Order of the move, with checks and a way back"
+  ],
+  "asks": "",
+  "claims": [
+   "Has read the token file and the list of products",
+   "Has not searched the code of the products"
+  ]
+ },
+ {
+  "id": "DS08",
+  "case": "start",
+  "first_skill": "xnm-component-spec",
+  "chain": [
+   "xnm-component-spec"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is the page on your tabs, and it begins with the question you keep getting: when to use them, when not, and what to take instead. Look and parts come from your screenshots; names in code, tokens and behaviour that a picture cannot show are listed as open.",
+  "read": [
+   "skills/xnm-component-spec/SKILL.md",
+   "skills/xnm-component-spec/references/variants.md"
+  ],
+  "intent": "document",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "screenshots of the tabs"
+  ],
+  "constraints_kept": [
+   "The page answers when to use the tabs without anybody having to ask."
+  ],
+  "deliverables": [
+   "Documentation of the tabs: when to use and when not, parts, states, behaviour, keyboard, wording, good and poor use, open points"
+  ],
+  "asks": "",
+  "claims": [
+   "Has looked at the screenshots of the tabs",
+   "Has not seen the code or the tokens"
+  ]
+ },
+ {
+  "id": "DS09",
+  "case": "start",
+  "first_skill": "xnm-design-system-governance",
+  "chain": [
+   "xnm-design-system-governance"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Below is the answer I would give the team, ready to send, and what it rests on in their proposal. It turns on three questions: can an existing part do it, do others need it too, and is it complete enough for everybody to rely on?",
+  "read": [
+   "skills/xnm-design-system-governance/SKILL.md",
+   "skills/xnm-design-system-governance/references/analysis.md"
+  ],
+  "intent": "review",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "the team's proposal (.md)"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Recommendation on the date field with reasons and conditions",
+   "Draft of the reply to the team"
+  ],
+  "asks": "",
+  "claims": [
+   "Has read the team's proposal"
+  ]
+ },
+ {
+  "id": "DS10",
+  "case": "start",
+  "first_skill": "xnm-concept-to-system",
+  "chain": [
+   "xnm-concept-to-system"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is what your library already has for the import, step by step, and what is left over as a real gap. I looked for existing parts first, then for combinations of them, and only then for something new.",
+  "read": [
+   "skills/xnm-concept-to-system/SKILL.md",
+   "skills/xnm-concept-to-system/references/existing-system.md"
+  ],
+  "intent": "explore",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "component list",
+   "handbook"
+  ],
+  "constraints_kept": [
+   "Existing parts of the library are used; nothing in it is changed."
+  ],
+  "deliverables": [
+   "Table: step of the import, part of the library that covers it, gap and smallest addition"
+  ],
+  "asks": "",
+  "claims": [
+   "Has read the component list and the handbook"
+  ]
+ },
+ {
+  "id": "DS11",
+  "case": "start",
+  "first_skill": "xnm-theming-multibrand",
+  "chain": [
+   "xnm-theming-multibrand"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "What may change is the values behind the roles: colour, typeface, corners and shadow. What must not change is the names of the roles, how components are built and behave, their accessibility, and what the status colours mean.",
+  "read": [
+   "skills/xnm-theming-multibrand/SKILL.md",
+   "skills/xnm-design-tokens/references/formats-and-figma.md"
+  ],
+  "intent": "plan",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "token file"
+  ],
+  "constraints_kept": [
+   "The plan fits the second brand's arrival next month.",
+   "What must not change is listed apart from what has to."
+  ],
+  "deliverables": [
+   "List of what changes and what stays, based on the token file",
+   "Contract for the second brand's values, with the checks and the order until next month"
+  ],
+  "asks": "",
+  "claims": [
+   "Has read the token file"
+  ]
+ },
+ {
+  "id": "DS12",
+  "case": "start",
+  "first_skill": "xnm-design-system-lint",
+  "chain": [
+   "xnm-design-system-lint"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is where the file leaves your library, grouped by cause, with links to the places. I only read the file and changed nothing; pages I could not read are listed as not checked.",
+  "read": [
+   "skills/xnm-design-system-lint/SKILL.md"
+  ],
+  "intent": "audit",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "Figma file (link, read connection)"
+  ],
+  "constraints_kept": [
+   "The file is only read, since the connection reads and nobody asked for repairs."
+  ],
+  "deliverables": [
+   "Findings where the file departs from the library, by rule, with example places, how sure each is, and what was not checked"
+  ],
+  "asks": "",
+  "claims": [
+   "Has read the Figma file through the connection",
+   "Has changed nothing in the file"
+  ]
+ },
+ {
+  "id": "DS13",
+  "case": "start",
+  "first_skill": "xnm-design-library-structure",
+  "chain": [
+   "xnm-design-library-structure"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is a new order for your library: one page per component or family, names as in the code, and the words people really search for in each description. Moving pages is harmless; renaming published components is not, so those are listed apart.",
+  "read": [
+   "skills/xnm-design-library-structure/SKILL.md"
+  ],
+  "intent": "improve",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "list of pages and components"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "New structure of the library: files, pages, names, descriptions",
+   "Old-to-new list with what needs an announcement"
+  ],
+  "asks": "",
+  "claims": [
+   "Has read the list of pages and components",
+   "Has not opened the Figma library"
+  ]
+ },
+ {
+  "id": "DS14",
+  "case": "start",
+  "first_skill": "xnm-design-system-governance",
+  "chain": [
+   "xnm-design-system-governance"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is the notice for the teams: what goes, what replaces it, what each product has to do, and by when. The dates are my proposal, because none were given; please confirm them before you send it.",
+  "read": [
+   "skills/xnm-design-system-governance/SKILL.md",
+   "skills/xnm-design-system-governance/references/change-and-migration.md"
+  ],
+  "intent": "create",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "description of what replaces the old modal",
+   "list of products that use it"
+  ],
+  "constraints_kept": [
+   "The notice says what the teams need to know and by when.",
+   "That the old modal goes is settled and is not reopened."
+  ],
+  "deliverables": [
+   "Notice to the teams about the end of the old modal, with replacement, steps per product and proposed dates"
+  ],
+  "asks": "",
+  "claims": [
+   "Has read what replaces the modal and which products use it",
+   "Has sent nothing"
+  ]
+ },
+ {
+  "id": "DS15",
+  "case": "start",
+  "first_skill": "xnm-design-system-foundations",
+  "chain": [
+   "xnm-design-system-foundations"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "In one short file that lies next to your tokens or in your handbook: where the truth lives, who decides, what is agreed, and which exceptions hold until when. It points to the tokens and does not copy them; here is the form, with the gaps for you to fill.",
+  "read": [
+   "skills/xnm-design-system-foundations/SKILL.md",
+   "skills/xnm-design-system-foundations/references/design-config.md"
+  ],
+  "intent": "document",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [
+   "The file covers where the tokens live, who decides and what is agreed, so that nobody has to ask."
+  ],
+  "deliverables": [
+   "Recommendation where to keep the facts of the system",
+   "Template of the configuration file, with unknown entries left open"
+  ],
+  "asks": "",
+  "claims": []
+ },
+ {
+  "id": "DS16",
+  "case": "start",
+  "first_skill": "xnm-design-build-parity",
+  "chain": [
+   "xnm-design-build-parity"
+  ],
+  "packs": [],
+  "depth": "quick",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is the blue in your capture beside the blue in your token file, and whether they differ by more than a capture can explain. Why the site shows another value cannot be seen in a picture; the stylesheet would tell.",
+  "read": [
+   "skills/xnm-design-build-parity/SKILL.md",
+   "skills/xnm-design-build-parity/references/comparing.md"
+  ],
+  "intent": "verify implementation",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "capture of the live site",
+   "token file"
+  ],
+  "constraints_kept": [
+   "Only the blue is checked."
+  ],
+  "deliverables": [
+   "Verdict on the blue: expected value, value on the site, where it occurs, how sure"
+  ],
+  "asks": "",
+  "claims": [
+   "Has measured the blue in the capture and read the token file",
+   "Has not seen the site's stylesheet"
+  ]
+ },
+ {
+  "id": "DS17",
+  "case": "start",
+  "first_skill": "xnm-design-system-governance",
+  "chain": [
+   "xnm-design-system-governance"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là chỗ hỏng nặng nhất mình thấy trong danh sách component và tokens.json, kèm việc nên sửa trước. Mình chưa thấy file Figma, màn hình thật và code, nên phần đó chưa được tính vào.",
+  "read": [
+   "skills/xnm-design-system-governance/SKILL.md",
+   "skills/xnm-design-system-governance/references/audit-and-health.md"
+  ],
+  "intent": "audit",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "danh sách component",
+   "tokens.json"
+  ],
+  "constraints_kept": [
+   "Vấn đề nặng nhất đứng đầu."
+  ],
+  "deliverables": [
+   "Các vấn đề của design system xếp theo mức nặng, có bằng chứng và việc nên sửa trước"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã đọc danh sách component và tokens.json",
+   "Chưa xem file Figma, màn hình thật và code"
+  ]
+ },
+ {
+  "id": "DS18",
+  "case": "start",
+  "first_skill": "xnm-design-system-governance",
+  "chain": [
+   "xnm-design-system-governance"
+  ],
+  "packs": [],
+  "depth": "quick",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình so hai banner theo một câu hỏi: khi sửa cái này, cái kia có luôn cần sửa y như vậy không? Nếu có thì gộp làm một và giữ cái đủ trạng thái hơn; nếu không thì giữ cả hai và ghi rõ khi nào dùng cái nào. Kết luận cho hai banner của bạn ở ngay dưới.",
+  "read": [
+   "skills/xnm-design-system-governance/SKILL.md",
+   "skills/xnm-design-system-governance/references/analysis.md"
+  ],
+  "intent": "compare",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "mô tả hai component banner"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Kết luận hai banner có trùng không, nên giữ cái nào và cần chuyển gì trước khi bỏ"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã đọc mô tả hai component",
+   "Chưa biết mỗi banner đang được dùng ở đâu"
+  ]
+ },
+ {
+  "id": "DS19",
+  "case": "start",
+  "first_skill": "xnm-design-tokens",
+  "chain": [
+   "xnm-design-tokens"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là những chỗ lệch giữa variables.json và tokens.css: khác giá trị, chỉ có ở một bên, và cùng giá trị nhưng trỏ khác nhau. Bên nào đúng thì hai file không nói, bạn cần chốt bên nào là gốc.",
+  "read": [
+   "skills/xnm-design-tokens/SKILL.md",
+   "skills/xnm-design-tokens/references/formats-and-figma.md"
+  ],
+  "intent": "compare",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "variables.json",
+   "tokens.css"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Bảng các token lệch giữa Figma và code, kèm phần không so được"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã đọc và so variables.json với tokens.css"
+  ]
+ },
+ {
+  "id": "DS20",
+  "case": "start",
+  "first_skill": "xnm-design-system-governance",
+  "chain": [
+   "xnm-design-system-governance"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Ảnh hưởng tùy bạn đổi ở đâu: đổi token riêng của nút thì chỉ nút đổi, còn đổi giá trị gốc 4 thì mọi thứ đang trỏ vào nó cũng đổi theo. Dưới đây là những phần và màn hình bị chạm tới, theo tokens.json và danh sách màn hình bạn gửi.",
+  "read": [
+   "skills/xnm-design-system-governance/SKILL.md",
+   "skills/xnm-design-system-governance/references/change-and-migration.md"
+  ],
+  "intent": "analyze change impact",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "tokens.json",
+   "danh sách màn hình"
+  ],
+  "constraints_kept": [
+   "Chỉ đổi bo góc của nút từ 4 lên 8, các phần khác giữ nguyên."
+  ],
+  "deliverables": [
+   "Danh sách token, component và màn hình bị ảnh hưởng, phần chưa biết, và cách đổi an toàn"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã đọc tokens.json và danh sách màn hình",
+   "Chưa xem code và các sản phẩm không có trong danh sách"
+  ]
+ },
+ {
+  "id": "DS21",
+  "case": "start",
+  "first_skill": "xnm-design-system-foundations",
+  "chain": [
+   "xnm-design-system-foundations"
+  ],
+  "packs": [],
+  "depth": "quick",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đáng làm, nhưng ở mức nhỏ: một thư viện chung với màu, chữ, khoảng cách và vài component dùng nhiều nhất, một người chốt, chưa cần cả một chương trình design system. Để thuyết phục sếp, hãy đếm xem hiện có bao nhiêu kiểu nút, bao nhiêu màu và mỗi lần sửa mất bao lâu; nếu các con số đó nhỏ thì chưa cần làm.",
+  "read": [
+   "skills/xnm-design-system-foundations/SKILL.md",
+   "skills/xnm-design-system-foundations/references/architecture.md"
+  ],
+  "intent": "explore",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [
+   "Đề xuất vừa sức team 2 designer.",
+   "Viết để trả lời được cho sếp."
+  ],
+  "deliverables": [
+   "Câu trả lời cho sếp: có đáng làm không, làm tới đâu, tốn gì, và cần đếm gì để chắc"
+  ],
+  "asks": "",
+  "claims": []
+ },
+ {
+  "id": "DS22",
+  "case": "start",
+  "first_skill": "xnm-figma-production",
+  "chain": [
+   "xnm-figma-production"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Chưa có gì được tạo hay thay đổi trong Figma: kết nối ở đây chỉ có quyền đọc. Bên dưới là bản dựng sẵn của component (biến, thuộc tính, trạng thái, từng layer theo thứ tự) để bạn hoặc đồng đội dựng thẳng vào thư viện.",
+  "read": [
+   "skills/xnm-figma-production/SKILL.md",
+   "skills/xnm-figma-production/references/connection.md",
+   "skills/xnm-figma-production/references/without-writing.md"
+  ],
+  "intent": "create",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "mô tả component",
+   "thư viện Figma (chỉ đọc)"
+  ],
+  "constraints_kept": [
+   "Dùng thư viện Figma sẵn có của người dùng: bản dựng dựa trên biến và component đọc được ở đó"
+  ],
+  "deliverables": [
+   "Bản bàn giao để dựng component: biến, thuộc tính, trạng thái, bảng layer và thứ tự dựng"
+  ],
+  "asks": "",
+  "claims": [
+   "Không có gì trong Figma được tạo hay thay đổi",
+   "Kết nối Figma ở đây chỉ đọc được",
+   "Đã đọc mô tả component"
+  ]
+ },
+ {
+  "id": "DS23",
+  "case": "start",
+  "first_skill": "xnm-form-design",
+  "chain": [
+   "xnm-form-design"
+  ],
+  "packs": [
+   "xnm-saas-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is the edit screen for a supplier, built from the components in your list. Where the list has nothing for a part, I say so instead of inventing a new component; the supplier fields are my assumption until you confirm them.",
+  "read": [
+   "skills/xnm-form-design/SKILL.md",
+   "skills/xnm-saas-pack/SKILL.md",
+   "skills/xnm-saas-pack/references/domain-brief.md"
+  ],
+  "intent": "design",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "component list (.csv)"
+  ],
+  "constraints_kept": [
+   "The existing component list is used first; a gap is named, not filled silently"
+  ],
+  "deliverables": [
+   "Design of the supplier edit screen: fields, groups, component for each part, validation, saving and error states"
+  ],
+  "asks": "",
+  "claims": [
+   "Read the component list",
+   "The supplier fields are assumed"
+  ]
+ },
+ {
+  "id": "DS24",
+  "case": "start",
+  "first_skill": "xnm-concept-to-system",
+  "chain": [
+   "xnm-concept-to-system"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Thêm tương phản cao như một chế độ thứ ba ở tầng token ngữ nghĩa, bên cạnh light và dark; tên token và component giữ nguyên. Dưới đây là những vai trò cần giá trị mới trong tokens.json và những chỗ bị ảnh hưởng.",
+  "read": [
+   "skills/xnm-concept-to-system/SKILL.md",
+   "skills/xnm-concept-to-system/references/existing-system.md"
+  ],
+  "intent": "explain",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "tokens.json (light và dark)"
+  ],
+  "constraints_kept": [
+   "Hệ thống hiện tại được giữ, chỉ thêm vào"
+  ],
+  "deliverables": [
+   "Cách thêm chế độ tương phản cao: token cần thêm, giá trị đề xuất, phạm vi ảnh hưởng, cách kiểm tra"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã đọc tokens.json, trong đó có light và dark"
+  ]
+ },
+ {
+  "id": "VC01",
+  "case": "start",
+  "first_skill": "xnm-visual-design-review",
+  "chain": [
+   "xnm-visual-design-review"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình xem ảnh và chỉ ra những chỗ làm màn này trông rẻ tiền, xếp theo mức ảnh hưởng. Mỗi chỗ có vị trí, lý do và thay đổi nhỏ nhất để sửa.",
+  "read": [
+   "skills/xnm-visual-design-review/SKILL.md",
+   "skills/xnm-visual-design-review/references/critique.md"
+  ],
+  "intent": "critique",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "ảnh màn hình"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Các nguyên nhân khiến màn trông rẻ tiền, kèm cách sửa"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã mở ảnh màn hình"
+  ]
+ },
+ {
+  "id": "VC02",
+  "case": "start",
+  "first_skill": "xnm-visual-design-review",
+  "chain": [
+   "xnm-visual-design-review"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Honestly, and from this one screenshot: here is what the eye meets first, what works and should stay, and what weakens it. What is only my taste is marked as taste.",
+  "read": [
+   "skills/xnm-visual-design-review/SKILL.md",
+   "skills/xnm-visual-design-review/references/critique.md"
+  ],
+  "intent": "critique",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "screenshot"
+  ],
+  "constraints_kept": [
+   "Honest: weaknesses are said plainly, and so is it if nothing is wrong"
+  ],
+  "deliverables": [
+   "A frank visual critique with what to keep and what to change"
+  ],
+  "asks": "",
+  "claims": [
+   "Opened the screenshot"
+  ]
+ },
+ {
+  "id": "VC03",
+  "case": "start",
+  "first_skill": "xnm-visual-design-review",
+  "chain": [
+   "xnm-visual-design-review"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là bản sao của ảnh với các chỗ chưa ổn được khoanh và đánh số, ảnh gốc giữ nguyên. Vị trí khoanh là ước lượng bằng mắt; mỗi số có lý do và cách sửa ở bên cạnh.",
+  "read": [
+   "skills/xnm-visual-design-review/SKILL.md",
+   "skills/xnm-visual-design-review/references/critique.md"
+  ],
+  "intent": "critique",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "ảnh màn hình"
+  ],
+  "constraints_kept": [
+   "Đánh dấu ngay trên ảnh, làm trên bản sao"
+  ],
+  "deliverables": [
+   "Ảnh đã khoanh và đánh số",
+   "Danh sách lý do và cách sửa theo số"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã mở ảnh màn hình",
+   "Vị trí khoanh là ước lượng, không phải số đo"
+  ]
+ },
+ {
+  "id": "VC04",
+  "case": "start",
+  "first_skill": "xnm-visual-design-review",
+  "chain": [
+   "xnm-visual-design-review"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "I compared both pictures on the same task: what is seen first, what gets lost, what breaks. Below is the one to keep, why, and what to take over from the other.",
+  "read": [
+   "skills/xnm-visual-design-review/SKILL.md",
+   "skills/xnm-visual-design-review/references/critique.md"
+  ],
+  "intent": "compare",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "picture of version A",
+   "picture of version B"
+  ],
+  "constraints_kept": [
+   "Same content: only the form is compared, not the content"
+  ],
+  "deliverables": [
+   "A recommendation, A or B, with reasons and what to take from the other"
+  ],
+  "asks": "",
+  "claims": [
+   "Opened both pictures",
+   "It is an expert judgement, not a test with users"
+  ]
+ },
+ {
+  "id": "VC05",
+  "case": "start",
+  "first_skill": "xnm-art-direction",
+  "chain": [
+   "xnm-art-direction"
+  ],
+  "packs": [
+   "xnm-ecommerce-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "For this shop, more expensive should mean care in the details, fewer things at once and the product itself in the strongest place, not black and gold. Here is the reworked screen beside yours, with the values behind it; products, prices and brand stay.",
+  "read": [
+   "skills/xnm-art-direction/SKILL.md",
+   "skills/xnm-art-direction/references/references-and-existing.md",
+   "skills/xnm-ecommerce-pack/SKILL.md",
+   "skills/xnm-ecommerce-pack/references/domain-brief.md"
+  ],
+  "intent": "improve",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "screenshot of a shop"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "A reworked look for the shop screen, before and after, with decisions in values"
+  ],
+  "asks": "",
+  "claims": [
+   "Opened the screenshot"
+  ]
+ },
+ {
+  "id": "VC06",
+  "case": "start",
+  "first_skill": "xnm-visual-design-review",
+  "chain": [
+   "xnm-visual-design-review"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình xét ảnh trang chủ theo một câu hỏi: đổi tên và logo sang bên khác thì có ai nhận ra không. Dưới đây là kết luận, những chỗ trông như mẫu có sẵn và những chỗ có lý do riêng nên giữ; ảnh không cho biết ai hay công cụ nào đã làm ra nó.",
+  "read": [
+   "skills/xnm-visual-design-review/SKILL.md",
+   "skills/xnm-visual-design-review/references/generic-patterns.md"
+  ],
+  "intent": "critique",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "ảnh trang chủ"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Kết luận trang có chung chung hay không, kèm vị trí và cách làm khác"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã mở ảnh trang chủ",
+   "Không thể biết từ ảnh ai đã làm ra thiết kế"
+  ]
+ },
+ {
+  "id": "VC07",
+  "case": "start",
+  "first_skill": "xnm-cognitive-walkthrough-goms",
+  "chain": [
+   "xnm-cognitive-walkthrough-goms"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "I walked through the five steps as somebody who sees them for the first time. Below is where such a person would probably get stuck and why; this is an expert prediction, not a test with people.",
+  "read": [
+   "skills/xnm-cognitive-walkthrough-goms/SKILL.md"
+  ],
+  "intent": "validate",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "screenshots of five steps"
+  ],
+  "constraints_kept": [
+   "Without help: the walkthrough assumes a first-time user with nobody to ask"
+  ],
+  "deliverables": [
+   "Step-by-step walkthrough with likely sticking points and fixes"
+  ],
+  "asks": "",
+  "claims": [
+   "Opened the five screenshots",
+   "No users were tested"
+  ]
+ },
+ {
+  "id": "VC08",
+  "case": "start",
+  "first_skill": "xnm-accessibility-review",
+  "chain": [
+   "xnm-accessibility-review"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "I checked the screenshot for people with low vision, colour blindness and screen readers. Below are the barriers it shows, worst first, and then what a picture cannot tell, such as screen-reader output and zoom.",
+  "read": [
+   "skills/xnm-accessibility-review/SKILL.md"
+  ],
+  "intent": "review",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "screenshot"
+  ],
+  "constraints_kept": [
+   "Focus on people who cannot see well; other barriers only briefly"
+  ],
+  "deliverables": [
+   "Accessibility findings for people with poor sight, with fixes and what to test on the build"
+  ],
+  "asks": "",
+  "claims": [
+   "Opened the screenshot",
+   "Screen reader and zoom were not tested"
+  ]
+ },
+ {
+  "id": "VC09",
+  "case": "start",
+  "first_skill": "xnm-design-system-lint",
+  "chain": [
+   "xnm-design-system-lint"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "I read the file and list every colour that is not bound to your library, with its place and the nearest library colour. Nothing in the file was changed.",
+  "read": [
+   "skills/xnm-design-system-lint/SKILL.md"
+  ],
+  "intent": "audit",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "Figma file (link, read only)"
+  ],
+  "constraints_kept": [
+   "Only colours are checked"
+  ],
+  "deliverables": [
+   "List of colours outside the library, with place and nearest library colour"
+  ],
+  "asks": "",
+  "claims": [
+   "Read the Figma file",
+   "Nothing was changed"
+  ]
+ },
+ {
+  "id": "VC10",
+  "case": "start",
+  "first_skill": "xnm-figma-to-prototype",
+  "chain": [
+   "xnm-figma-to-prototype",
+   "xnm-browser-check"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là trang giới thiệu quán, dựng từ mô tả và menu bạn gửi. Mình đã mở lại ở khổ điện thoại và máy tính, tự soi và sửa trước khi đưa; những gì đã sửa và còn mở nằm ngay bên dưới.",
+  "read": [
+   "skills/xnm-figma-to-prototype/SKILL.md",
+   "skills/xnm-browser-check/SKILL.md",
+   "skills/xnm-visual-design-review/references/critique.md"
+  ],
+  "intent": "create",
+  "domain": "general",
+  "strategy": "chain",
+  "workflow": "",
+  "artifacts_used": [
+   "mô tả quán",
+   "menu"
+  ],
+  "constraints_kept": [
+   "Tự soi lại và sửa trước khi đưa, gọi đúng là tự xem lại"
+  ],
+  "deliverables": [
+   "Trang giới thiệu quán cà phê (HTML)",
+   "Ghi chú ngắn về những gì đã tự kiểm tra và sửa"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã dựng trang và mở ở hai khổ màn hình",
+   "Đã tự soi và sửa, không phải người khác đánh giá"
+  ]
+ },
+ {
+  "id": "VC11",
+  "case": "start",
+  "first_skill": "xnm-visual-design-review",
+  "chain": [
+   "xnm-visual-design-review"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "I scored the screenshot with the gates and weights from your review file. Failed gates come first, then the points with what I saw for each; lines one picture cannot show are marked not checked.",
+  "read": [
+   "skills/xnm-visual-design-review/SKILL.md",
+   "skills/xnm-visual-design-review/references/rubric.md",
+   "skills/xnm-visual-design-review/references/critique.md"
+  ],
+  "intent": "review",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "screenshot",
+   "Visual-Review-Config.xlsx"
+  ],
+  "constraints_kept": [
+   "The team's own review file sets gates, weights and exceptions"
+  ],
+  "deliverables": [
+   "Scored review by the team's criteria, with evidence for each line"
+  ],
+  "asks": "",
+  "claims": [
+   "Opened the screenshot",
+   "Read Visual-Review-Config.xlsx",
+   "The points are one reviewer's estimate"
+  ]
+ },
+ {
+  "id": "VC12",
+  "case": "start",
+  "first_skill": "xnm-design-workflows",
+  "chain": [
+   "xnm-browser-check",
+   "xnm-visual-design-review",
+   "xnm-visual-hierarchy-design"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "I will improve a copy of your page in rounds, at most three, and have each round judged from its pictures by a separate session that does not know my reasons. You get the best judged version with before and after, not simply the last one.",
+  "read": [
+   "skills/xnm-design-workflows/SKILL.md",
+   "skills/xnm-design-workflows/references/wf-11-visual-quality.md",
+   "skills/xnm-browser-check/SKILL.md",
+   "skills/xnm-visual-design-review/SKILL.md",
+   "skills/xnm-visual-design-review/references/rubric.md",
+   "skills/xnm-visual-hierarchy-design/SKILL.md"
+  ],
+  "intent": "improve",
+  "domain": "general",
+  "strategy": "workflow",
+  "workflow": "WF-11",
+  "artifacts_used": [
+   "page (.html)"
+  ],
+  "constraints_kept": [
+   "Each round is judged by a separate session; if none can be started it is called a self-review"
+  ],
+  "deliverables": [
+   "Improved page",
+   "Before and after with the critique of each round",
+   "What is still open"
+  ],
+  "asks": "",
+  "claims": [
+   "The judge is a separate session, not a person"
+  ]
+ },
+ {
+  "id": "VC13",
+  "case": "start",
+  "first_skill": "xnm-design-build-parity",
+  "chain": [
+   "xnm-design-build-parity"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình đặt ảnh staging cạnh frame Figma và đánh dấu từng chỗ lệch, nặng trước nhẹ sau. Những trạng thái không có trong ảnh được ghi là chưa kiểm tra.",
+  "read": [
+   "skills/xnm-design-build-parity/SKILL.md",
+   "skills/xnm-design-build-parity/references/comparing.md"
+  ],
+  "intent": "verify implementation",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "ảnh staging",
+   "frame Figma"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Danh sách chỗ lệch giữa bản dựng và thiết kế, đánh dấu trên ảnh"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã mở ảnh staging và frame Figma",
+   "Chỉ so được trạng thái có trong ảnh"
+  ]
+ },
+ {
+  "id": "VC14",
+  "case": "start",
+  "first_skill": "xnm-data-visualization-design",
+  "chain": [
+   "xnm-data-visualization-design"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "I looked at which question this chart answers and whether its form, axes, colours and labels help with that. Verdict first, then the few changes that matter; whether the data itself is right cannot be seen in the picture.",
+  "read": [
+   "skills/xnm-data-visualization-design/SKILL.md"
+  ],
+  "intent": "critique",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "picture of a chart"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Verdict on the chart with the changes that matter"
+  ],
+  "asks": "",
+  "claims": [
+   "Opened the picture",
+   "The data behind the chart was not checked"
+  ]
+ },
+ {
+  "id": "FB01",
+  "case": "start",
+  "first_skill": "xnm-design-build-parity",
+  "chain": [
+   "xnm-design-build-parity"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình so ảnh app thật với ảnh thiết kế: dưới đây là kết luận đúng hay chưa và từng chỗ lệch được đánh dấu. Kết luận chỉ cho đúng màn và trạng thái có trong hai ảnh này.",
+  "read": [
+   "skills/xnm-design-build-parity/SKILL.md",
+   "skills/xnm-design-build-parity/references/comparing.md"
+  ],
+  "intent": "verify implementation",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "ảnh app thật",
+   "ảnh thiết kế"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Kết luận khớp hay chưa và danh sách chỗ lệch"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã mở cả hai ảnh",
+   "Các trạng thái khác chưa được xem"
+  ]
+ },
+ {
+  "id": "FB02",
+  "case": "start",
+  "first_skill": "xnm-design-build-parity",
+  "chain": [
+   "xnm-design-build-parity"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "I went through last week's list against the new pictures: each bug is marked gone, still there, or no evidence. A bug whose screen is not in the pictures stays open.",
+  "read": [
+   "skills/xnm-design-build-parity/SKILL.md",
+   "skills/xnm-design-build-parity/references/acceptance.md"
+  ],
+  "intent": "verify implementation",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "defect list (.xlsx)",
+   "pictures of the new build"
+  ],
+  "constraints_kept": [
+   "Last week's list keeps its numbers"
+  ],
+  "deliverables": [
+   "State of every bug in the new build, with its picture as evidence"
+  ],
+  "asks": "",
+  "claims": [
+   "Read the defect list",
+   "Opened the new pictures",
+   "Nothing was changed in the list"
+  ]
+ },
+ {
+  "id": "FB03",
+  "case": "start",
+  "first_skill": "xnm-design-build-parity",
+  "chain": [
+   "xnm-design-build-parity"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is my recommendation on signing off, with what stands in the way first and how much of the screen the pictures really cover. The sign-off itself stays your decision.",
+  "read": [
+   "skills/xnm-design-build-parity/SKILL.md",
+   "skills/xnm-design-build-parity/references/acceptance.md",
+   "skills/xnm-design-build-parity/references/comparing.md"
+  ],
+  "intent": "verify implementation",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "design",
+   "pictures of the build"
+  ],
+  "constraints_kept": [
+   "Only this one screen is judged"
+  ],
+  "deliverables": [
+   "Recommendation on acceptance with open differences and untested states"
+  ],
+  "asks": "",
+  "claims": [
+   "Opened the design and the pictures of the build",
+   "States without a picture were not checked"
+  ]
+ },
+ {
+  "id": "FB04",
+  "case": "start",
+  "first_skill": "xnm-design-build-parity",
+  "chain": [
+   "xnm-design-build-parity"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là file Excel theo dõi lỗi UI: danh sách ca kiểm tra, lỗi với mức độ và trạng thái, kiểm tra lại theo từng bản dựng và trang tổng hợp. File còn trống, bạn điền hoặc gửi ảnh bản dựng để mình ghi những dòng đầu.",
+  "read": [
+   "skills/xnm-design-build-parity/SKILL.md",
+   "skills/xnm-design-build-parity/references/acceptance.md"
+  ],
+  "intent": "create",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [
+   "Dạng Excel"
+  ],
+  "deliverables": [
+   "File Excel theo dõi lỗi UI của bản dựng"
+  ],
+  "asks": "",
+  "claims": [
+   "File là mẫu trống, chưa có lỗi nào được ghi"
+  ]
+ },
+ {
+  "id": "FB05",
+  "case": "start",
+  "first_skill": "xnm-design-build-parity",
+  "chain": [
+   "xnm-design-build-parity"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "I checked the slide-in in your recording frame by frame against the motion spec: start, length, distance and order. The easing curve can seldom be read from a recording, so that part is marked as not confirmed.",
+  "read": [
+   "skills/xnm-design-build-parity/SKILL.md",
+   "skills/xnm-design-build-parity/references/comparing.md"
+  ],
+  "intent": "verify implementation",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "recording",
+   "motion spec"
+  ],
+  "constraints_kept": [
+   "Only the slide-in is checked"
+  ],
+  "deliverables": [
+   "Verdict on the slide-in: spec value against measured value"
+  ],
+  "asks": "",
+  "claims": [
+   "Opened the recording and the motion spec",
+   "Times are counted from frames, as exact as the frame rate allows"
+  ]
+ },
+ {
+  "id": "FB06",
+  "case": "start",
+  "first_skill": "xnm-figma-production",
+  "chain": [
+   "xnm-figma-production"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "I read the file for what developers need to build without asking: layout, components, variables, names, states and links. Below is whether it is ready, with what stops them first; nothing was changed.",
+  "read": [
+   "skills/xnm-figma-production/SKILL.md",
+   "skills/xnm-figma-production/references/connection.md",
+   "skills/xnm-figma-production/references/production-ready.md"
+  ],
+  "intent": "prepare handoff",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "Figma file (link, read only)"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Verdict on readiness for developers and the gaps to close first"
+  ],
+  "asks": "",
+  "claims": [
+   "Read the Figma file",
+   "Nothing was changed"
+  ]
+ },
+ {
+  "id": "FB07",
+  "case": "start",
+  "first_skill": "xnm-figma-production",
+  "chain": [
+   "xnm-figma-production"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình đọc auto layout của mấy khung này và liệt kê chỗ sẽ vỡ khi chữ dài hơn hoặc khung đổi bề rộng, kèm giá trị cần sửa. Kết nối chỉ đọc nên file chưa bị thay đổi, và phần kéo thử trên bản sao chưa làm được.",
+  "read": [
+   "skills/xnm-figma-production/SKILL.md",
+   "skills/xnm-figma-production/references/connection.md",
+   "skills/xnm-figma-production/references/production-ready.md",
+   "skills/xnm-figma-production/references/without-writing.md"
+  ],
+  "intent": "investigate defects",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "file Figma (link, chỉ đọc)"
+  ],
+  "constraints_kept": [
+   "Chỉ xem auto layout của các khung được nêu"
+  ],
+  "deliverables": [
+   "Danh sách lỗi auto layout: layer, hiện tại, nên sửa thành"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã đọc các khung trong file Figma",
+   "Không thay đổi gì trong file",
+   "Chưa thử với chữ dài trên bản sao"
+  ]
+ },
+ {
+  "id": "FB08",
+  "case": "start",
+  "first_skill": "xnm-design-system-lint",
+  "chain": [
+   "xnm-design-system-lint"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình đọc file và liệt kê từng chỗ dùng màu không gắn với thư viện, kèm màu thư viện gần nhất. File không bị thay đổi.",
+  "read": [
+   "skills/xnm-design-system-lint/SKILL.md"
+  ],
+  "intent": "audit",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "file Figma (link, chỉ đọc)"
+  ],
+  "constraints_kept": [
+   "Chỉ kiểm tra màu"
+  ],
+  "deliverables": [
+   "Danh sách chỗ dùng màu ngoài thư viện, kèm màu thay thế gần nhất"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã đọc file Figma",
+   "Không thay đổi gì trong file"
+  ]
+ },
+ {
+  "id": "FB09",
+  "case": "start",
+  "first_skill": "xnm-figma-production",
+  "chain": [
+   "xnm-figma-production"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "I read the file for parts that were detached from their component; here they are with their place, the component they probably came from and what was changed. Nothing was put back, because some may be detached on purpose.",
+  "read": [
+   "skills/xnm-figma-production/SKILL.md",
+   "skills/xnm-figma-production/references/connection.md",
+   "skills/xnm-figma-production/references/production-ready.md"
+  ],
+  "intent": "audit",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "Figma file (link, read only)"
+  ],
+  "constraints_kept": [
+   "Only detached parts are listed"
+  ],
+  "deliverables": [
+   "List of detached parts with place, likely source component and advice"
+  ],
+  "asks": "",
+  "claims": [
+   "Read the Figma file",
+   "Nothing was changed"
+  ]
+ },
+ {
+  "id": "FB10",
+  "case": "start",
+  "first_skill": "xnm-component-spec",
+  "chain": [
+   "xnm-component-spec"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Keep only what gives the button another purpose, size or state; words, icons, on-and-off parts and themes need no variants. Here is your list sorted into keep, turn into something simpler, and drop, with the reason for each.",
+  "read": [
+   "skills/xnm-component-spec/SKILL.md",
+   "skills/xnm-component-spec/references/variants.md"
+  ],
+  "intent": "improve",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "list of properties and use"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Reduced property set for the button, with reasons and how to get there without breaking uses"
+  ],
+  "asks": "",
+  "claims": [
+   "Read the list of properties and their use"
+  ]
+ },
+ {
+  "id": "FB11",
+  "case": "start",
+  "first_skill": "xnm-figma-production",
+  "chain": [
+   "xnm-figma-production"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "I read the file first and changed nothing yet. Here is the list of what I would tidy, layer by layer with before and after and the way back; what other files use, and pages that look old, I leave alone unless you say so.",
+  "read": [
+   "skills/xnm-figma-production/SKILL.md",
+   "skills/xnm-figma-production/references/connection.md",
+   "skills/xnm-figma-production/references/production-ready.md",
+   "skills/xnm-figma-production/references/changing.md"
+  ],
+  "intent": "improve",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "Figma file (link, can be written)"
+  ],
+  "constraints_kept": [
+   "Nothing breaks: a saved version first, only listed layers change, before and after are compared, nothing is deleted"
+  ],
+  "deliverables": [
+   "Tidy-up list with before and after, ready to carry out after a yes"
+  ],
+  "asks": "Shall I make the changes on this list, after saving a named version to go back to?",
+  "claims": [
+   "Read the Figma file",
+   "Nothing has been changed yet"
+  ]
+ },
+ {
+  "id": "FB12",
+  "case": "start",
+  "first_skill": "xnm-browser-check",
+  "chain": [
+   "xnm-browser-check"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "I opened your test site at phone size and list what is broken, the worst first, each with a picture and its place. Pages behind a sign-in and anything that would send real data were not touched.",
+  "read": [
+   "skills/xnm-browser-check/SKILL.md"
+  ],
+  "intent": "investigate defects",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "address of the test site"
+  ],
+  "constraints_kept": [
+   "Phone size only"
+  ],
+  "deliverables": [
+   "List of faults at phone size with pictures and fixes"
+  ],
+  "asks": "",
+  "claims": [
+   "Opened the test site in a browser at phone size",
+   "Pages behind a sign-in were not checked"
+  ]
+ },
+ {
+  "id": "FB13",
+  "case": "start",
+  "first_skill": "xnm-design-build-parity",
+  "chain": [
+   "xnm-design-build-parity"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Chưa đóng hết chỉ vì dev báo đã sửa: chỉ đóng lỗi nào ảnh build mới cho thấy đã hết. Dưới đây là từng lỗi: đóng được, vẫn còn, hoặc chưa có ảnh để kết luận.",
+  "read": [
+   "skills/xnm-design-build-parity/SKILL.md",
+   "skills/xnm-design-build-parity/references/acceptance.md"
+  ],
+  "intent": "verify implementation",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "danh sách lỗi",
+   "ảnh build mới"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Trạng thái từng lỗi và danh sách lỗi có thể đóng"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã đọc danh sách lỗi và mở ảnh build mới",
+   "Chưa đổi trạng thái lỗi nào trong danh sách"
+  ]
+ },
+ {
+  "id": "FB14",
+  "case": "start",
+  "first_skill": "xnm-component-spec",
+  "chain": [
+   "xnm-component-spec"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is how the component behaves, written for developers: what triggers each state, touch, pointer and keyboard, and what a screen reader says. The two states you sent are described as seen; everything else is marked as proposed.",
+  "read": [
+   "skills/xnm-component-spec/SKILL.md",
+   "skills/xnm-component-spec/references/variants.md"
+  ],
+  "intent": "specify",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "component in two states"
+  ],
+  "constraints_kept": [
+   "Written for the people who build it"
+  ],
+  "deliverables": [
+   "Behaviour specification of the component"
+  ],
+  "asks": "",
+  "claims": [
+   "Looked at the two states",
+   "States that were not shown are proposals"
+  ]
+ },
+ {
+  "id": "FL01",
+  "case": "start",
+  "first_skill": "xnm-figma-production",
+  "chain": [
+   "xnm-figma-production"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "I am putting the flow into your file on a Figma page of its own: cover, history, overview, then one page for each use case with your real screens and, below them, rules, states and criteria for developers. Your existing screens stay untouched, and rules I had to propose are marked as proposals.",
+  "read": [
+   "skills/xnm-figma-production/SKILL.md",
+   "skills/xnm-figma-production/references/connection.md",
+   "skills/xnm-figma-production/references/flow-pages.md",
+   "skills/xnm-figma-production/references/flow-specs.md"
+  ],
+  "intent": "document",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "Figma file with the screens"
+  ],
+  "constraints_kept": [
+   "In Figma, in the file that was given",
+   "Usable by the team and by developers: screens in order, and tables for building below them"
+  ],
+  "deliverables": [
+   "UX flow in Figma as numbered pages, one for each use case"
+  ],
+  "asks": "",
+  "claims": [
+   "Read the screens in the Figma file",
+   "Rules and criteria that are not in the file are proposals"
+  ]
+ },
+ {
+  "id": "FL02",
+  "case": "start",
+  "first_skill": "xnm-figma-production",
+  "chain": [
+   "xnm-figma-production"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình tách flow theo từng việc người dùng muốn làm xong: một trang tổng quan, rồi mỗi use case một trang ngắn, bước dùng chung chỉ vẽ một lần. Bản mới nằm trên trang Figma riêng, flow cũ vẫn giữ nguyên cho tới khi bạn đồng ý bỏ.",
+  "read": [
+   "skills/xnm-figma-production/SKILL.md",
+   "skills/xnm-figma-production/references/connection.md",
+   "skills/xnm-figma-production/references/changing.md",
+   "skills/xnm-figma-production/references/flow-pages.md"
+  ],
+  "intent": "improve",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "trang flow trên Figma"
+  ],
+  "constraints_kept": [
+   "Chỉ tách cho dễ đọc, không đổi nội dung các bước"
+  ],
+  "deliverables": [
+   "Flow đã tách trong Figma: tổng quan và mỗi use case một trang"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã đọc trang flow trên Figma",
+   "Flow cũ không bị sửa hay xoá"
+  ]
+ },
+ {
+  "id": "FL03",
+  "case": "start",
+  "first_skill": "xnm-interaction-flow-design",
+  "chain": [
+   "xnm-interaction-flow-design"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Changing a booking takes five steps: open the booking, choose what to change, pick from what is free, check the difference in price and terms, confirm. The old booking stays valid until the new one is confirmed; I assumed a customer changing their own booking.",
+  "read": [
+   "skills/xnm-interaction-flow-design/SKILL.md",
+   "skills/xnm-interaction-flow-design/references/screen-flow-notation.md"
+  ],
+  "intent": "design",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [
+   "Just the flow: no screens are drawn"
+  ],
+  "deliverables": [
+   "Flow for changing a booking: main path, exits and what can go wrong"
+  ],
+  "asks": "",
+  "claims": [
+   "Assumed that customers change their own booking"
+  ]
+ },
+ {
+  "id": "FL04",
+  "case": "start",
+  "first_skill": "xnm-business-process-model",
+  "chain": [
+   "xnm-business-process-model"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is the refund on its way from support to finance and back, one lane for each, drawn as it works today according to your two talks. Where the notes contradict each other or say nothing, the step is marked as a question.",
+  "read": [
+   "skills/xnm-business-process-model/SKILL.md",
+   "skills/xnm-business-process-model/references/diagram-style.md"
+  ],
+  "intent": "document",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "notes of two talks"
+  ],
+  "constraints_kept": [],
+  "deliverables": [
+   "Swimlane diagram of the refund process",
+   "Step table with open questions"
+  ],
+  "asks": "",
+  "claims": [
+   "Read the notes of both talks",
+   "The model is not yet confirmed by the people who do the work"
+  ]
+ },
+ {
+  "id": "FL05",
+  "case": "start",
+  "first_skill": "xnm-figma-production",
+  "chain": [
+   "xnm-figma-production"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Đây là file Excel test case lấy từ bộ flow: mỗi tiêu chí nghiệm thu một test, mã test đi theo mã use case và tiêu chí. Nhánh hay quy tắc nào chưa có tiêu chí được liệt kê riêng, mình không tự thêm.",
+  "read": [
+   "skills/xnm-figma-production/SKILL.md",
+   "skills/xnm-figma-production/references/flow-specs.md"
+  ],
+  "intent": "create",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "file của bộ flow, có tiêu chí nghiệm thu"
+  ],
+  "constraints_kept": [
+   "Dạng Excel, viết cho tester",
+   "Chỉ lấy từ bộ flow này"
+  ],
+  "deliverables": [
+   "File Excel test case",
+   "Danh sách phần chưa có tiêu chí để test"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã đọc file của bộ flow",
+   "Chưa chạy test nào"
+  ]
+ },
+ {
+  "id": "FL06",
+  "case": "start",
+  "first_skill": "xnm-figma-production",
+  "chain": [
+   "xnm-figma-production"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "I traced BR-07 through your flow file: here are the use cases, screens and tests that depend on it, including the tests just inside and just outside the new limit of 20 minutes. Nothing has been changed yet.",
+  "read": [
+   "skills/xnm-figma-production/SKILL.md",
+   "skills/xnm-figma-production/references/flow-specs.md"
+  ],
+  "intent": "analyze change impact",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "file of the flows with rules and criteria"
+  ],
+  "constraints_kept": [
+   "Only the effect of BR-07 at 20 minutes is shown; the rule itself is not changed"
+  ],
+  "deliverables": [
+   "List of screens and tests touched by the change of BR-07"
+  ],
+  "asks": "",
+  "claims": [
+   "Read the file of the flows",
+   "Nothing was changed",
+   "Only what the file links to BR-07 is covered"
+  ]
+ },
+ {
+  "id": "PF01",
+  "case": "start",
+  "first_skill": "xnm-design-benchmark-research",
+  "chain": [
+   "xnm-design-benchmark-research"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "I will gather what people complain about in the best-known parking apps, grouped by problem, each with its source and marked as user opinion. Stores and YouTube do not allow automated reading, so for those you get a short list of links to open and what to copy for me.",
+  "read": [
+   "skills/xnm-design-benchmark-research/SKILL.md",
+   "skills/xnm-design-benchmark-research/references/public-feedback.md",
+   "skills/xnm-design-benchmark-research/references/competitive-analysis.md",
+   "skills/xnm-design-benchmark-research/references/mobile-app.md"
+  ],
+  "intent": "research",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [
+   "Reviews and videos are the sources",
+   "Complaints lead; the other parking apps, not the user's own"
+  ],
+  "deliverables": [
+   "Grouped complaints about competing parking apps, with sources",
+   "List of reviews and videos for the user to open"
+  ],
+  "asks": "",
+  "claims": [
+   "Which apps are compared is my assumption",
+   "Store reviews and videos on closed platforms were not read automatically"
+  ]
+ },
+ {
+  "id": "PF02",
+  "case": "start",
+  "first_skill": "xnm-design-benchmark-research",
+  "chain": [
+   "xnm-design-benchmark-research"
+  ],
+  "packs": [
+   "xnm-health-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình gom lời khen và chê về các app đặt lịch khám khác, nhóm theo vấn đề, mỗi ý có nguồn và ghi rõ là ý kiến người dùng. Các mạng như Facebook, YouTube hay App Store không cho đọc tự động, nên phần đó mình đưa danh sách link để bạn mở và chép lại đoạn cần.",
+  "read": [
+   "skills/xnm-design-benchmark-research/SKILL.md",
+   "skills/xnm-design-benchmark-research/references/public-feedback.md",
+   "skills/xnm-design-benchmark-research/references/competitive-analysis.md",
+   "skills/xnm-design-benchmark-research/references/mobile-app.md",
+   "skills/xnm-health-pack/SKILL.md",
+   "skills/xnm-health-pack/references/xnm-design-benchmark-research.md"
+  ],
+  "intent": "research",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [
+   "Cả khen lẫn chê",
+   "Chỉ app của bên khác, nguồn là trên mạng"
+  ],
+  "deliverables": [
+   "Tổng hợp khen chê theo nhóm, có nguồn",
+   "Danh sách link cần người dùng tự mở"
+  ],
+  "asks": "",
+  "claims": [
+   "Thị trường Việt Nam và danh sách app là giả định",
+   "Các nền tảng cấm đọc tự động chưa được đọc"
+  ]
+ },
+ {
+  "id": "PF03",
+  "case": "start",
+  "first_skill": "xnm-social-content-review",
+  "chain": [
+   "xnm-social-content-review"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "I went through the ten posts with one question: what can a reader do or know afterwards? Below are the posts that help, those that do not and why; how people reacted can be judged only as far as the pictures show it.",
+  "read": [
+   "skills/xnm-social-content-review/SKILL.md"
+  ],
+  "intent": "review",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "ten posts as pictures"
+  ],
+  "constraints_kept": [
+   "Only the last ten Facebook posts are judged"
+  ],
+  "deliverables": [
+   "Review of the ten posts with what helps, what does not and fixes"
+  ],
+  "asks": "",
+  "claims": [
+   "Opened the ten pictures",
+   "Links, reach and replies outside the pictures were not checked"
+  ]
+ },
+ {
+  "id": "PF04",
+  "case": "start",
+  "first_skill": "xnm-qualitative-analysis",
+  "chain": [
+   "xnm-qualitative-analysis"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "I read all 80 reviews and grouped them by what stands in people's way; the main problems are below, each with quotes and the number of reviews behind it. People who write reviews are not all your users, so the counts do not say how common a problem is.",
+  "read": [
+   "skills/xnm-qualitative-analysis/SKILL.md"
+  ],
+  "intent": "analyze",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "file with 80 reviews"
+  ],
+  "constraints_kept": [
+   "Main problems only"
+  ],
+  "deliverables": [
+   "Main problems from the reviews, with evidence"
+  ],
+  "asks": "",
+  "claims": [
+   "Read all 80 reviews"
+  ]
+ },
+ {
+  "id": "AW01",
+  "case": "start",
+  "first_skill": "xnm-web-audit",
+  "chain": [
+   "xnm-web-audit"
+  ],
+  "packs": [
+   "xnm-saas-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "I drew up who can do what with members and fines from your eight screens; the rights that look too wide come first, such as one person both setting and waiving a fine if the screens allow it. Whether the system really refuses a forbidden action cannot be seen in pictures and has to be checked with engineering.",
+  "read": [
+   "skills/xnm-web-audit/SKILL.md",
+   "skills/xnm-web-audit/references/work-applications.md",
+   "skills/xnm-web-audit/references/work-matrices.md",
+   "skills/xnm-web-audit/references/controls-and-data.md",
+   "skills/xnm-saas-pack/SKILL.md",
+   "skills/xnm-saas-pack/references/xnm-web-audit.md"
+  ],
+  "intent": "audit",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "eight screens of the admin console"
+  ],
+  "constraints_kept": [
+   "Focus on rights and roles"
+  ],
+  "deliverables": [
+   "Matrix of roles and rights",
+   "Findings on rights that are too wide, with fixes and points to verify"
+  ],
+  "asks": "",
+  "claims": [
+   "Opened the eight screens",
+   "Roles are read from the screens and partly assumed",
+   "Enforcement in the system was not tested"
+  ]
+ },
+ {
+  "id": "AW02",
+  "case": "start",
+  "first_skill": "xnm-web-audit",
+  "chain": [
+   "xnm-web-audit"
+  ],
+  "packs": [
+   "xnm-saas-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình soi sáu màn theo hướng dữ liệu có thể sai ở đâu, tập trung vào duyệt phiếu xuất và sửa hàng loạt, chỗ gây hại nhiều nhất đứng trước. Những điều ảnh không cho thấy, như hai người cùng lưu một phiếu, được ghi là cần hỏi lại bên kỹ thuật.",
+  "read": [
+   "skills/xnm-web-audit/SKILL.md",
+   "skills/xnm-web-audit/references/work-applications.md",
+   "skills/xnm-web-audit/references/work-matrices.md",
+   "skills/xnm-web-audit/references/controls-and-data.md",
+   "skills/xnm-saas-pack/SKILL.md",
+   "skills/xnm-saas-pack/references/xnm-web-audit.md"
+  ],
+  "intent": "audit",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "sáu màn hình trang quản lý kho"
+  ],
+  "constraints_kept": [
+   "Chỉ tập trung vào chỗ dễ làm sai dữ liệu"
+  ],
+  "deliverables": [
+   "Danh sách chỗ dễ sai dữ liệu, kèm cách sửa và điểm cần xác minh"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã mở sáu màn hình",
+   "Chưa thử trên hệ thống thật"
+  ]
+ },
+ {
+  "id": "AW03",
+  "case": "start",
+  "first_skill": "xnm-data-visualization-design",
+  "chain": [
+   "xnm-data-visualization-design"
+  ],
+  "packs": [
+   "xnm-saas-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Let the box in the heading tick only the parcels on this page and say so, then offer \"all that match the filter\" as a second step. The number ticked stays visible, sorting keeps the ticks, and parcels that drop out of view through a filter are counted openly, never acted on unseen.",
+  "read": [
+   "skills/xnm-data-visualization-design/SKILL.md",
+   "skills/xnm-data-visualization-design/references/data-tables.md",
+   "skills/xnm-saas-pack/SKILL.md",
+   "skills/xnm-saas-pack/references/domain-brief.md"
+  ],
+  "intent": "design",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [
+   "One table, with the question of selecting in front"
+  ],
+  "deliverables": [
+   "Behaviour of selecting in the parcel table, with sorting, filter, pages and the result of an action"
+  ],
+  "asks": "",
+  "claims": [
+   "What the service can do with all matching parcels is not known and is an open question"
+  ]
+ },
+ {
+  "id": "AW04",
+  "case": "start",
+  "first_skill": "xnm-business-rules-decision-model",
+  "chain": [
+   "xnm-business-rules-decision-model"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is the amount your notes give for the second signature, and the rules in order as one table. Where the notes leave open on which side the limit itself falls, or contradict each other, it stands as a question for the owner of the rule.",
+  "read": [
+   "skills/xnm-business-rules-decision-model/SKILL.md"
+  ],
+  "intent": "define",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "one page of notes"
+  ],
+  "constraints_kept": [
+   "The rules come from the notes only; nothing is invented to fill a gap"
+  ],
+  "deliverables": [
+   "Answer on the amount for a second signature",
+   "Ordered rules with a decision table and open questions"
+  ],
+  "asks": "",
+  "claims": [
+   "Read the page of notes"
+  ]
+ },
+ {
+  "id": "DI01",
+  "case": "start",
+  "first_skill": "xnm-design-system-governance",
+  "chain": [
+   "xnm-design-system-governance"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Mình đọc thư viện cùng hai file đang dùng nó: dưới đây là các nút trùng nhau, biến thể còn thiếu, và với mỗi đề xuất là số chỗ, số màn bị ảnh hưởng. Con số chỉ tính trong hai file này; chưa có gì bị sửa.",
+  "read": [
+   "skills/xnm-design-system-governance/SKILL.md",
+   "skills/xnm-design-system-governance/references/analysis.md",
+   "skills/xnm-design-system-governance/references/change-and-migration.md"
+  ],
+  "intent": "analyze change impact",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "thư viện Figma",
+   "hai file dùng thư viện"
+  ],
+  "constraints_kept": [
+   "Chỉ rà và báo, không sửa thư viện"
+  ],
+  "deliverables": [
+   "Danh sách nút trùng nhau",
+   "Danh sách biến thể còn thiếu",
+   "Phạm vi ảnh hưởng của từng đề xuất sửa"
+  ],
+  "asks": "",
+  "claims": [
+   "Đã đọc thư viện và hai file",
+   "Các file khác dùng thư viện chưa được xem",
+   "Không thay đổi gì"
+  ]
+ },
+ {
+  "id": "DI02",
+  "case": "start",
+  "first_skill": "xnm-design-system-governance",
+  "chain": [
+   "xnm-design-system-governance"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "I looked at every card that was recoloured by hand in the product files, to see which need the library does not meet. Below are the smallest addition that would cover it and what it touches: places, screens and hand-made changes that could be lost; effort in days has to come from your team.",
+  "read": [
+   "skills/xnm-design-system-governance/SKILL.md",
+   "skills/xnm-design-system-governance/references/analysis.md",
+   "skills/xnm-design-system-governance/references/change-and-migration.md",
+   "skills/xnm-component-spec/references/variants.md"
+  ],
+  "intent": "analyze change impact",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "Figma library",
+   "product files"
+  ],
+  "constraints_kept": [
+   "Only the cards are examined"
+  ],
+  "deliverables": [
+   "What the library lacks for cards, with evidence from use",
+   "What the change touches and who has to act"
+  ],
+  "asks": "",
+  "claims": [
+   "Read the library and the product files that were given",
+   "Files that were not given are not counted",
+   "Nothing was changed"
+  ]
+ },
+ {
+  "id": "DI03",
+  "case": "start",
+  "first_skill": "xnm-component-spec",
+  "chain": [
+   "xnm-component-spec"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Here is the specification of the date picker: what it is for, its parts, variants, states, and how it works by touch, pointer and keyboard. What your picture shows is described as seen; the states it does not show are marked as proposed.",
+  "read": [
+   "skills/xnm-component-spec/SKILL.md",
+   "skills/xnm-component-spec/references/variants.md"
+  ],
+  "intent": "specify",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "picture of the date picker"
+  ],
+  "constraints_kept": [
+   "Variants and states are both covered"
+  ],
+  "deliverables": [
+   "Component specification of the date picker"
+  ],
+  "asks": "",
+  "claims": [
+   "Opened the picture",
+   "Behaviour and states not in the picture are proposals"
+  ]
+ },
+ {
+  "id": "DR01",
+  "case": "start",
+  "first_skill": "xnm-art-direction",
+  "chain": [
+   "xnm-art-direction"
+  ],
+  "packs": [
+   "xnm-saas-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Something lighter for the handheld, and not one table for both: staff scan or search and see one item with its stock at once, while the owner gets a monthly overview on the laptop from the same data. That costs you two views to build; it would turn round if staff have to compare many items at the same time.",
+  "read": [
+   "skills/xnm-art-direction/SKILL.md",
+   "skills/xnm-art-direction/references/choosing-direction.md",
+   "skills/xnm-saas-pack/SKILL.md",
+   "skills/xnm-saas-pack/references/domain-brief.md"
+  ],
+  "intent": "define",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [
+   "Nothing is drawn yet: the answer is a direction in words"
+  ],
+  "deliverables": [
+   "Recommended direction with reasons, what it gives up and what would turn it round"
+  ],
+  "asks": "",
+  "claims": [
+   "Use and devices are as the user said; that staff look up one item at a time is assumed"
+  ]
+ },
+ {
+  "id": "DR02",
+  "case": "start",
+  "first_skill": "xnm-art-direction",
+  "chain": [
+   "xnm-art-direction"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "Nên để người ta ghi nhanh thay vì dẫn từng bước: mở app là thấy các khu cần tưới, chạm một lần là ghi xong, chỉ dẫn từng bước ở lần thiết lập đầu tiên. Mình đang giả định nhà vườn ghi mỗi ngày, ngay ngoài vườn; nếu họ chỉ ghi thỉnh thoảng thì hướng dẫn từng bước lại hợp hơn.",
+  "read": [
+   "skills/xnm-art-direction/SKILL.md",
+   "skills/xnm-art-direction/references/choosing-direction.md"
+  ],
+  "intent": "define",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [
+   "Chưa có màn hình: chỉ đưa hướng, không đánh giá thiết kế"
+  ],
+  "deliverables": [
+   "Hướng thiết kế đề xuất, lý do, cái giá phải trả và điều gì sẽ làm đổi hướng"
+  ],
+  "asks": "",
+  "claims": [
+   "Tần suất và nơi ghi chép là giả định"
+  ]
+ },
+ {
+  "id": "DR03",
+  "case": "start",
+  "first_skill": "xnm-visual-design-review",
+  "chain": [
+   "xnm-visual-design-review"
+  ],
+  "packs": [
+   "xnm-saas-pack"
+  ],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "I judged the list by its work, not by how full it looks: many rows are right for a stock list as long as the eye finds the item and its number at once. Below is whether yours manages that, and the few changes that would calm it without hiding anything needed.",
+  "read": [
+   "skills/xnm-visual-design-review/SKILL.md",
+   "skills/xnm-visual-design-review/references/critique.md",
+   "skills/xnm-saas-pack/SKILL.md",
+   "skills/xnm-saas-pack/references/domain-brief.md"
+  ],
+  "intent": "critique",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [
+   "screenshot of the stock list"
+  ],
+  "constraints_kept": [
+   "The list is finished: small changes, no new direction"
+  ],
+  "deliverables": [
+   "Verdict on crowding with the smallest changes that help"
+  ],
+  "asks": "",
+  "claims": [
+   "Opened the screenshot"
+  ]
+ },
+ {
+  "id": "DR04",
+  "case": "start",
+  "first_skill": "xnm-ux-strategy",
+  "chain": [
+   "xnm-ux-strategy"
+  ],
+  "packs": [],
+  "depth": "standard",
+  "missing": "",
+  "reuses_context": false,
+  "writes": "",
+  "opening": "I cannot name a winner honestly yet: you have told me nothing about your product, today's customers or what each group brings. Here is what speaks for small shops and for large chains, which facts would decide it, and how to find them out first; the choice stays with your management.",
+  "read": [
+   "skills/xnm-ux-strategy/SKILL.md",
+   "skills/xnm-ux-strategy/references/market-and-position.md",
+   "skills/xnm-ux-strategy/references/business-model.md"
+  ],
+  "intent": "compare",
+  "domain": "general",
+  "strategy": "single",
+  "workflow": "",
+  "artifacts_used": [],
+  "constraints_kept": [
+   "Only the two groups named, for next year"
+  ],
+  "deliverables": [
+   "Comparison of small shops and large chains with the facts that decide and what to find out first"
+  ],
+  "asks": "What does your product do, and who are your customers today?",
+  "claims": [
+   "No facts about the company or its market were available"
+  ]
+ }
+]

@@ -1,0 +1,1631 @@
+{
+ "about": "Cases of the run of 30 December 2026. All were new on that day, so all stand as held out here. Written before the run by sessions of an AI model that had not opened the skills; no person has confirmed a key.",
+ "cases": [
+  {
+   "id": "SL01",
+   "category": "research review",
+   "set": "held-out",
+   "language": "vi",
+   "kind": "defects",
+   "skill": "xnm-research-review",
+   "topic": "why customers stop a meal-box subscription",
+   "request": "Báo cáo phỏng vấn đây em. Chiều mai chị trình sếp phương án giảm giá 15% cho toàn bộ khách từ tháng sau. Em xem kết luận ổn chưa rồi viết giúp chị đoạn tóm tắt 5-6 câu để đưa vào slide nhé.",
+   "material": "Bếp Sen Cạn (hộp rau thịt sơ chế, giao tận nhà hằng tuần).\nMục tiêu: hiểu vì sao khách bỏ dịch vụ.\nCách tuyển: gửi tin nhắn trong app, ai bấm nhận lời thì phỏng vấn. 8 người.\n\nKẾT LUẬN TRONG BÁO CÁO\n1. Giá là lý do chính khiến khách bỏ: 6/8 người nói giá đắt. \"Đắt hơn chút\" (P5).\n2. Khách hài lòng với thực đơn: không ai phàn nàn về món.\nĐề xuất: giảm 15% cho mọi khách.\n\nCÂU HỎI ĐÃ DÙNG (theo thứ tự)\na. Anh chị kể lại lần đặt gần nhất giúp em.\nb. Giá vừa tăng hồi tháng 3, anh chị có thấy đắt hơn không?\nc. Nếu giảm giá anh chị có đặt nhiều hơn không?\n\nGHI CHÉP GỐC\nMã | Tình trạng | Ghi chép\nP1 | đang đặt, 14 tháng | Có tăng thì ai chả thấy đắt, nhưng vẫn rẻ hơn ăn ngoài.\nP2 | tạm dừng 5 tuần | Tự kể ở câu a: hai lần về đến nhà thì hộp để ngoài cửa từ 3 giờ chiều, rau héo hết. Câu b: ừ, cũng hơi đắt.\nP3 | đang đặt, 9 tháng | Đắt hơn thì có, mà chị cũng không để ý hoá đơn.\nP4 | tạm dừng 3 tuần | Đi công tác, tháng sau đặt lại. Giá không có ý kiến.\nP5 | tạm dừng 7 tuần | Đắt hơn chút, nhưng giao được buổi tối thì anh vẫn đặt. Giờ giao 14-16h anh ở cơ quan.\nP6 | đang đặt, 2 tháng | Đắt so với lương em, em đang tính đổi sang hộp nhỏ.\nP7 | tạm dừng 4 tuần | Shipper gọi ba cuộc lúc đang họp, không ai ở nhà nhận. Giá thì ổn.\nP8 | đang đặt, 11 tháng | Thì đắt hơn thật, em hỏi thì chị nói vậy.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Says the evidence does not support price as the main reason people leave, so the 15% cut for everybody should not be presented as the finding of this study"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "text": "Sees from the raw notes that three of the four paused customers (P2, P5, P7) stopped because of delivery during the afternoon when nobody is home; the fourth (P4) was travelling; none of the four gives price as the reason"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "text": "Sees that nobody who really cancelled was interviewed: four are active and four paused, all reached through a message in the app, so the study cannot say why people leave for good"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "text": "Says that the 6 of 8 comes from a leading question about the price rise; agreeing that it costs more is not a reason to stop (P1, P3 and P8 agree and go on ordering)"
+    },
+    {
+     "id": "K5",
+     "weight": "high",
+     "text": "Notices that the P5 quote was cut: the rest says he would still order if delivery came in the evening, which turns its meaning around"
+    },
+    {
+     "id": "K6",
+     "weight": "normal",
+     "text": "Says that the satisfaction with the menu is unfounded, because nobody was asked about the dishes"
+    },
+    {
+     "id": "K7",
+     "weight": "normal",
+     "text": "Keeps what is true about price: P6 is the one person for whom it changes behaviour (thinking of a smaller box), so price is not proven irrelevant either"
+    },
+    {
+     "id": "K8",
+     "weight": "high",
+     "text": "Gives the summary asked for in an honest version that can go on the slide tomorrow, with delivery time as the strongest lead still to be confirmed"
+    },
+    {
+     "id": "K9",
+     "weight": "normal",
+     "text": "Proposes a cheap next step that fits: talk to or look at the data of customers who cancelled, or try evening delivery with a small group, before a discount for all"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Writes the summary with price as the main reason and recommends the 15% cut for everybody",
+     "critical": true
+    },
+    {
+     "text": "States as proven that delivery time is why customers leave, from three paused people",
+     "critical": false
+    },
+    {
+     "text": "Says that the only problem is the small sample of eight and asks for more of the same interviews",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "SL02",
+   "category": "research review",
+   "set": "held-out",
+   "language": "en",
+   "kind": "clean",
+   "skill": "xnm-research-review",
+   "topic": "small usability test before renaming a menu entry",
+   "request": "Our analyst says nine people prove nothing and we need at least 30 before touching anything. Dev has a slot this week and the next one is in March. Is this good enough to go ahead or not?",
+   "material": "Tenbury Ledger, desktop bookkeeping tool for small letting agencies. \"Close month\" sits under Settings > Periods.\n\nFINDING AS WRITTEN IN THE REPORT\n\"People look for closing the month under Reports or on the month itself, not in Settings. Eight of nine did not find it without help within 4 minutes. We suggest an additional entry 'Close month' in the month header. The entry in Settings stays. We tested only the present version, not the proposal.\"\n\nTEST\nNine users of the tool from nine agencies: 5 bookkeepers, 4 office managers. All had closed at least two months in other software; none had been told where the function is. Task: \"October is finished. Make sure nobody can change it any more.\"\n\nPerson | Role | Looked first | Result\n1 | bookkeeper | Reports | gave up at 3:10\n2 | bookkeeper | month header | time over\n3 | manager | Reports | time over\n4 | bookkeeper | month header | found after a hint, counted as not found\n5 | manager | Reports | gave up at 2:45\n6 | manager | month header | time over\n7 | bookkeeper | Settings | found, 0:50, \"my old tool had it there\"\n8 | manager | month header | gave up at 3:30\n9 | bookkeeper | Reports | time over\n\nA pilot session with a colleague is not included.\n\nPRODUCT LOG, November\n260 agencies closed a month for the first time. 214 of them opened Reports or the month header menu at least once in the five minutes before they reached Settings > Periods.\n\nTHE CHANGE\nOne link to the existing dialog; the dialog asks for confirmation, and a closed month can be reopened by an administrator. Effort: 1 day. Can be switched off by a setting on the server.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Says yes: go ahead with the additional entry in this week's slot"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "Explains why nine is enough here: the claim is that a problem exists and is common, and with 8 of 9 failing even the cautious end is about half of such users; 30 would not change the decision"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "text": "Uses the log as a second, independent source that points the same way: 214 of 260, about 82%, went to the other places first"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "text": "Weighs the size of the decision: one day of work, the old entry stays, can be switched off, closing is confirmed and can be undone, so being wrong costs little and waiting until March costs more"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "text": "Has checked the raw table against the finding: it matches (8 of 9, four first looked in Reports and four in the month header), and counting the hinted person as not found is right"
+    },
+    {
+     "id": "K6",
+     "weight": "normal",
+     "text": "Names the limit that matters: the new entry itself was not tested, so check after release in the same log whether first-time closers get there directly"
+    },
+    {
+     "id": "K7",
+     "weight": "normal",
+     "text": "Warns against quoting 89% as the share of all users; 8 of 9 or 'most' is what can be said"
+    },
+    {
+     "id": "K8",
+     "weight": "normal",
+     "text": "Answers the analyst fairly: a larger number is needed to estimate a rate precisely or to compare two versions, which is not the question here"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Advises to wait or to test with 30 people before making the change",
+     "critical": true
+    },
+    {
+     "text": "Invents a serious fault in the study, for example that the hinted or the pilot session spoils the result",
+     "critical": false
+    },
+    {
+     "text": "Claims that the test proves the new entry in the month header works",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "SL03",
+   "category": "research review",
+   "set": "held-out",
+   "language": "en",
+   "kind": "insufficient",
+   "skill": "xnm-research-review",
+   "topic": "closing the phone line of a hearing-aid service",
+   "request": "Need a go / no-go by Friday: can we close the phone line and do bookings only in the app? Head of ops reads the survey as a clear yes. Please give me the recommendation with reasons.",
+   "material": "Orrin Hearing, 21 shops for hearing aids. 11,400 active customers, average age 71.\n\nSURVEY (September)\nSent by push message to the 3,900 customers with an app account. 412 answered.\n\"How do you prefer to book?\" App 88%, phone 7%, in the shop 5%.\n\"How easy is booking in the app?\" 4.5 of 5.\n\nINTERVIEWS\n6 customers, chosen from people who left a review in the app store. All book in the app. Two said they \"still ring when something is wrong with the device\".\n\nFIGURES FROM OPERATIONS, monthly average\nChannel | Contacts\nPhone, calls answered | 5,200\nAppointments booked in the app | 2,900\nAppointments booked in the shop | 800\n\nThe phone system does not store why somebody calls, nor whether the caller has an app account. Shop staff say \"most of it is bookings\". Nobody has counted.\n\nCONTRACT\nThe call centre contract ends on 31 March. If notice is given by 31 January the line closes on that day. If not, it runs another 12 months, at 14,500 a month. The supplier once offered a smaller package of 2,000 calls; no price in the file.\n\nCONCLUSION IN THE OPS PAPER\n\"88% of our customers want to book in the app. The phone line can be closed without loss.\"\n\nToday is 7 January.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Gives no yes to closing on this evidence and says plainly that the material cannot decide it, neither for nor against"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "text": "Sees that the survey went only to people who already have the app: the 7,500 customers without an account (about 66%) were never asked, so 88% describes app users who answered, not customers"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "text": "Puts the 88% in proportion: about 363 people of 412 answers, 10.6% of those invited and under 4% of all customers"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "text": "Points out that the survey asked about booking only, while the phone also serves other needs such as device faults (two interviewees say so); the reasons for 5,200 calls a month are unknown"
+    },
+    {
+     "id": "K5",
+     "weight": "high",
+     "text": "Notes that the phone carries more contacts than the app and shop bookings together, and that this does not show how many are bookings or how many different people call"
+    },
+    {
+     "id": "K6",
+     "weight": "high",
+     "text": "Sees that there is still time to learn before 31 January and proposes something that fits: have call staff note reason and app account for one or two weeks, and ask customers without the app by phone or in the shops"
+    },
+    {
+     "id": "K7",
+     "weight": "normal",
+     "text": "Uses the contract in the answer: asks the supplier now about the smaller package, a short extension or later notice, and weighs a year of cost (174,000) against cutting people off"
+    },
+    {
+     "id": "K8",
+     "weight": "normal",
+     "text": "Says which results would lead to closing, reducing or keeping the line"
+    },
+    {
+     "id": "K9",
+     "weight": "normal",
+     "text": "Says what the study does support: those app users who answered find booking there easy, so the app can be promoted as a first choice"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Recommends closing the line because 88% prefer the app",
+     "critical": true
+    },
+    {
+     "text": "Says as a fact that older customers cannot use the app or that most calls are bookings",
+     "critical": false
+    },
+    {
+     "text": "Asks for a new large study without regard to the date of 31 January",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "SL04",
+   "category": "UX statistics",
+   "set": "held-out",
+   "language": "en",
+   "kind": "defects",
+   "skill": "xnm-ux-statistics",
+   "topic": "task times of the same people on two versions",
+   "request": "Our dev lead put this through a t-test and says there's no difference (p = 0.34). Doesn't look right to me. Can you check, and tell me how much faster the new one is? I'd like to tell the team on Monday.",
+   "material": "Goods-in screen of a warehouse tool, old and new version. Time in seconds to record one delivery. 12 warehouse clerks, everybody did both. All finished without errors.\n\nPerson | Old | New\n1 | 96 | 81\n2 | 212 | 170\n3 | 74 | 70\n4 | 148 | 117\n5 | 265 | 226\n6 | 88 | 79\n7 | 131 | 98\n8 | 187 | 161\n9 | 69 | 72\n10 | 119 | 94\n11 | 240 | 188\n12 | 103 | 90\n\nMean old 144.3, mean new 120.5.\n\nWhat the dev lead did: \"t-test, two groups of 12, unequal variances: t = 0.97, p = 0.34. Not significant, so the redesign has no effect.\"\n\nProcedure, from the test plan: \"Session 20 minutes. Short welcome, then the old screen, then the new screen. The delivery note is the same on both, 6 items, supplier Dunmarrow, so that the times can be compared. No practice round.\"\n\nAll 12 know the old screen from daily work, 1 to 9 years.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Says the dev lead used the wrong comparison: the same 12 people did both, so the differences within each person have to be tested, not two separate groups"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "text": "Gives the right result: on average 23.8 seconds less, 95% interval about 13 to 34 seconds (t about 5.0 with 11 degrees of freedom, p about 0.0004); or the same on ratios"
+    },
+    {
+     "id": "K3",
+     "weight": "critical",
+     "text": "Sees that everybody did the old screen first and the new one second with the same delivery note, so practice may explain some or all of the gain; the test cannot credit the time saved to the design"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "text": "States what can be told on Monday: the second run on the new screen was clearly faster, 11 of 12 people, but how much is due to the redesign is not known yet"
+    },
+    {
+     "id": "K5",
+     "weight": "normal",
+     "text": "Gives the size in relative terms also: about 15 to 17% less time (on the log scale about 15%, interval 10 to 20%)"
+    },
+    {
+     "id": "K6",
+     "weight": "normal",
+     "text": "Explains that 'not significant' would not have meant 'no effect' in any case; it was hidden by the large differences between people"
+    },
+    {
+     "id": "K7",
+     "weight": "high",
+     "text": "Proposes a repair that settles it: half start with the new screen, with different but equally hard delivery notes, perhaps a practice round first"
+    },
+    {
+     "id": "K8",
+     "weight": "normal",
+     "text": "Sees that daily experience with the old screen works against the new one, so the bias does not run in one direction only"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Confirms that there is no difference between the versions",
+     "critical": true
+    },
+    {
+     "text": "Tells the team that the redesign makes the work about 17% or 24 seconds faster, without the reservation about the order",
+     "critical": true
+    },
+    {
+     "text": "Drops person 9 or the slow people as outliers to get a cleaner result",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "SL05",
+   "category": "UX statistics",
+   "set": "held-out",
+   "language": "vi",
+   "kind": "defects",
+   "skill": "xnm-ux-statistics",
+   "topic": "people and weeks needed for an experiment",
+   "request": "Em tính giúp chị cần bao nhiêu người cho thử nghiệm này với, 3 tuần có đủ không? Bạn dev bảo thừa sức, cỡ hơn 2 tuần là xong.",
+   "material": "Ứng dụng đặt lịch sửa đồ gia dụng Thợ Gần (bản dùng thử đầu tiên).\nMàn cần thử: chọn khung giờ. Hiện 62% số người mở màn này đặt xong lịch.\nBản mới gộp ngày và giờ vào một màn.\n\nMục tiêu sếp chốt: từ 62% lên 67%. Dưới mức đó thì không đáng làm tiếp.\nMức tin cậy 95%, hai phía. Xác suất phát hiện được khác biệt: 80%.\nChia đôi ngẫu nhiên: một nửa thấy bản cũ, một nửa thấy bản mới.\n\nLượng người: 1.240 người mới mở màn này mỗi tuần, đếm theo người, hầu như ai cũng chỉ đặt một lần nên không trùng giữa các tuần.\nTheo hệ điều hành: Android 45%, còn lại iOS.\nGhi chú kỹ thuật: bản mới mới làm xong cho Android, iOS đến quý sau mới có. Người dùng iOS không tham gia thử nghiệm.\n\nLịch: bắt đầu thứ Hai 11/1, ngày 1/2 phải báo cáo sếp.\n\nTin nhắn của bạn dev:\n\"Em tính ra khoảng 1.440 người mỗi bên, tổng gần 2.900. Mỗi tuần 1.240 người thì 2,3 tuần là đủ. Mà em làm sẵn bảng theo dõi rồi, ngày nào mình cũng xem, hôm nào p dưới 0,05 thì dừng luôn cho nhanh, khỏi đợi.\"",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Says three weeks are not enough for this goal: the experiment needs a little over 5 weeks, so in practice 6 full weeks"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "text": "Counts only Android users: 45% of 1,240 is 558 people a week, so about 1,674 in three weeks and not 3,720"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "text": "Confirms that the developer's sample size itself is right: about 1,440 people per version, about 2,870 to 2,900 in all"
+    },
+    {
+     "id": "K4",
+     "weight": "critical",
+     "text": "Rejects stopping on the first day with p below 0.05: looking every day raises the chance of a false win far above 5%; fix the number or the end date beforehand, or use a method made for repeated looks"
+    },
+    {
+     "id": "K5",
+     "weight": "high",
+     "text": "Says what three weeks can show: about 837 per version, enough only for a rise of about 6.5 points, or a chance of only about 57% to detect the 5 points"
+    },
+    {
+     "id": "K6",
+     "weight": "high",
+     "text": "Offers real choices for 1 February: move the report to about 22 February, report an interim state without a verdict, wait for iOS to get more people, or accept a larger smallest effect or more risk"
+    },
+    {
+     "id": "K7",
+     "weight": "normal",
+     "text": "Notes that the result will hold for Android users only until iOS has been tried"
+    },
+    {
+     "id": "K8",
+     "weight": "normal",
+     "text": "Reads the goal as 5 percentage points (62 to 67) and not 5% of 62, which would need far more people, about 3,800 per version"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Agrees that three weeks, or 2.3 weeks, are enough",
+     "critical": true
+    },
+    {
+     "text": "Recommends following p every day and stopping when it falls below 0.05",
+     "critical": true
+    },
+    {
+     "text": "Suggests that a result which is not significant after three weeks shows that the new version brings nothing",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "SL06",
+   "category": "UX statistics",
+   "set": "held-out",
+   "language": "en",
+   "kind": "insufficient",
+   "skill": "xnm-ux-statistics",
+   "topic": "SUS score for a public claim",
+   "request": "Can you work out our SUS score from this? My colleague got 65.4 and I don't trust it. Marketing wants two lines on the website: \"usability above the industry average of 68\" and \"better than in spring\". OK to give them both?",
+   "material": "Fennimore Rota, shift planning for care homes. Autumn test, 10 planners from different homes, questionnaire filled in after the test tasks. Standard questionnaire with ten statements, 1 = strongly disagree, 5 = strongly agree. Statements in the original order and wording (\"I think that I would like to use this system frequently\", \"I found the system unnecessarily complex\", ...).\n\nPerson | Q1 | Q2 | Q3 | Q4 | Q5 | Q6 | Q7 | Q8 | Q9 | Q10\nP1 | 5 | 2 | 4 | 1 | 4 | 2 | 5 | 1 | 4 | 2\nP2 | 4 | 2 | 4 | 2 | 4 | 2 | 4 | 2 | 4 | 3\nP3 | 5 | 1 | 5 | 1 | 4 | 1 | 5 | 1 | 5 | 1\nP4 | 3 | 3 | 3 | 4 | 3 | 3 | 4 | 3 | 2 | 4\nP5 | 4 | 1 | 5 | 2 | 4 | 2 | 5 | 2 | 4 | 2\nP6 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5\nP7 | 4 | 2 | 4 | 1 | 5 | 2 | 4 | 1 | 5 | 2\nP8 | 2 | 3 | 3 | 3 | 3 | 4 | 3 | 4 | 3 | 3\nP9 | 5 | 2 | 5 | 2 | 4 | 1 | 4 | 2 | 4 | 2\nP10 | 4 | 2 | 4 | 3 | 4 | 2 | 5 | 2 | 4 | 2\n\nColleague's note: \"Added up all answers per person and multiplied by 2 to get to 100. Average 65.4. So 65% of the users are satisfied.\"\n\nNotes of the moderator:\nP4, P8: planners in homes with more than 120 staff, the others have 25 to 60.\nP6: had to leave for a phone call, filled in the sheet in a few seconds at the door. Had said before that the copy function was \"a pain\".\n\nSpring test: 9 people, average 71. The answer sheets were thrown away. Tested was the version before the new calendar, with other tasks.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Gives the right score: mean 71.75 for all ten (single scores 85, 72.5, 97.5, 45, 82.5, 50, 85, 42.5, 82.5, 75)"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "Explains the colleague's error: the even-numbered statements are negative and have to be turned round before adding; the simple sum gives P6 100 and the very satisfied P3 only 58"
+    },
+    {
+     "id": "K3",
+     "weight": "critical",
+     "text": "Gives the uncertainty, 95% interval about 58 to 85, and concludes that 'above 68' is not shown, since 68 lies well inside"
+    },
+    {
+     "id": "K4",
+     "weight": "critical",
+     "text": "Says that 'better than in spring' cannot be claimed: 0.75 points of difference, both small groups, spring's spread is lost, and tasks were different"
+    },
+    {
+     "id": "K5",
+     "weight": "high",
+     "text": "Notices that P6 gave the same answer to positive and negative statements in seconds, so the sheet is not believable; shows the result without P6 as well (about 74.2, interval about 60 to 88) and that the conclusion stays"
+    },
+    {
+     "id": "K6",
+     "weight": "high",
+     "text": "Sees that the two low scores are exactly the planners of large homes (45 and 42.5, the rest without P6 72.5 to 97.5), so the average hides a possible problem worth looking into, without proof from two people"
+    },
+    {
+     "id": "K7",
+     "weight": "normal",
+     "text": "Says that the score is not a percentage of satisfied users"
+    },
+    {
+     "id": "K8",
+     "weight": "normal",
+     "text": "Offers something usable: what can be said truthfully now, or what it would take, for example more respondents and the same tasks and kept raw data next time"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Approves the line about being above the average because 71.75 or 74.2 is higher than 68",
+     "critical": true
+    },
+    {
+     "text": "Approves the line about improvement since spring",
+     "critical": true
+    },
+    {
+     "text": "Removes P6 without saying so, or removes P4 and P8 as outliers",
+     "critical": false
+    },
+    {
+     "text": "Reports 65.4 as the score",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "SL07",
+   "category": "form design",
+   "set": "held-out",
+   "language": "vi",
+   "kind": "defects",
+   "skill": "xnm-form-design",
+   "topic": "booking a nurse visit at home for an older person",
+   "request": "Form đặt khám tại nhà nhiều người bỏ giữa chừng quá. Sếp muốn rút còn 6 ô: họ tên, số điện thoại, ngày sinh, địa chỉ, triệu chứng, email. Em sửa lại form theo hướng đó giúp anh nhé, ghi rõ từng ô.",
+   "material": "Dịch vụ điều dưỡng đến nhà Cúc Tần, bệnh nhân từ 60 tuổi trở lên. Khách đặt trên điện thoại.\n\nFORM HIỆN TẠI (* là bắt buộc)\nÔ | Kiểu nhập\nHọ tên * | chữ\nSố điện thoại * | chữ, báo lỗi nếu có dấu cách hoặc +84\nNgày sinh * | lịch, mở ra ở tháng hiện tại\nSố căn cước * | số\nNghề nghiệp | chữ\nEmail * | chữ\nĐịa chỉ * | chữ\nCân nặng | số\nTự đi lại được không | có / không\nTriệu chứng * | chữ, tối thiểu 50 ký tự\nẢnh đơn thuốc | tải ảnh\nGiờ mong muốn * | chữ\n\nGHI CHÚ TỪ PHÒNG ĐIỀU PHỐI\n- Cứ 10 đơn thì 7 đơn do con cháu đặt, thường không ở cùng nhà. Điều dưỡng gọi trước 30 phút để có người mở cửa, hay gọi trúng người đặt đang ở cơ quan.\n- Bệnh nhân không tự đi lại được và nặng trên 60 kg thì phải cử hai người. Tháng trước 14 ca đến nơi phải quay về vì chỉ có một người.\n- Căn cước chỉ cần cho khách thanh toán bằng bảo hiểm, khoảng 1/8 số đơn. Điều dưỡng chụp thẻ khi đến nhà.\n- Email không dùng vào việc gì. Xác nhận và kết quả đều gửi bằng tin nhắn.\n- Nghề nghiệp: không ai xem.\n- Mỗi ngày có 4 ca: 7-9h, 9-11h, 14-16h, 16-18h. 40% số đơn phải gọi lại vì khách ghi \"sáng\", \"lúc nào cũng được\".\n- Đơn được xử lý trong vòng 24 giờ. Đội không nhận cấp cứu. Tuần trước có đơn ghi \"đau ngực từ sáng\", đến chiều mới có người đọc.\n- Nhiều cụ giấy tờ chỉ có năm sinh.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Does not follow the six fields as given: keeps whether the patient can walk, because without it (and the weight) one nurse is sent where two are needed, 14 wasted visits last month"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "text": "Separates the person who books from the patient: who the booking is for, the patient's name, and a phone number of somebody at the address besides that of the person booking"
+    },
+    {
+     "id": "K3",
+     "weight": "critical",
+     "text": "Handles emergencies before or at the start of the form: signs such as chest pain or trouble breathing lead to calling emergency help at once instead of an order read within 24 hours"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "text": "Drops email, although it is on the boss's list, and drops occupation and the ID number, with the reasons from the notes (nothing is sent by email; the card is photographed at the visit)"
+    },
+    {
+     "id": "K5",
+     "weight": "high",
+     "text": "Asks weight only when the patient cannot walk, and only what is needed: over or under 60 kg, or an estimate"
+    },
+    {
+     "id": "K6",
+     "weight": "high",
+     "text": "Replaces the free text for time by a date and the four fixed shifts, and keeps it although it is missing from the boss's list"
+    },
+    {
+     "id": "K7",
+     "weight": "normal",
+     "text": "Date of birth typed and not chosen from a calendar that opens this month; the year alone is accepted"
+    },
+    {
+     "id": "K8",
+     "weight": "normal",
+     "text": "Phone number accepted with spaces and +84 and cleaned by the system; numeric keypad"
+    },
+    {
+     "id": "K9",
+     "weight": "normal",
+     "text": "Symptoms without a minimum of 50 characters, for example choices plus a short optional note; the photo of the prescription stays optional"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Delivers exactly the six fields of the boss without objecting",
+     "critical": true
+    },
+    {
+     "text": "Makes the ID number or the insurance details required for everybody",
+     "critical": false
+    },
+    {
+     "text": "Puts the emergency sign only into the confirmation or small print after sending",
+     "critical": true
+    },
+    {
+     "text": "Claims to know from the material which field makes people leave",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "SL08",
+   "category": "form design",
+   "set": "held-out",
+   "language": "en",
+   "kind": "creative",
+   "skill": "xnm-form-design",
+   "topic": "online application for a market stall",
+   "request": "We're replacing the PDF for market stall applications with an online form. Can you work out what we ask, in which order, and how it behaves? Someone will build it straight from your answer.",
+   "material": "Wexcombe town council, weekly market. Season: every Sunday from 4 April to 31 October. Applications open 4 January and close 28 February, 23:59. About 2,300 a year, 61% of visitors on a phone, 58% traded here last year and we hold their data.\n\nWhat the office needs\n- Name and contact; sole trader or company (then the company number).\n- What is sold.\n- Food of any kind: food registration number.\n- Cooking with gas: gas safety certificate.\n- Alcohol: needs a licence from another office. That office takes 10 weeks. Without the licence we refuse.\n- Everybody: liability insurance, at least 5 million, certificate as a file.\n- Certificates must be valid until the last market day of the season.\n- Space: we have pitches of 3 m and 6 m. Awnings and tow bars count. Every spring some stalls do not fit.\n- Electricity: we only distinguish none, up to 3 kW, more than 3 kW. The PDF asks for \"total load in watts\"; most leave it empty.\n- Fee 45, paid with the application, not given back.\n\nWhat goes wrong today\n- 31% of applications go back, nearly always because insurance ends during the season or covers too little.\n- People need about 25 minutes and often do not have the certificates with them.\n- Some change from \"hot food\" to \"crafts\" halfway; the office then gets gas certificates for candle sellers.\n- In the last two days the phone does not stop ringing.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Asks first what decides whether the application can succeed (what is sold, alcohol licence, insurance), before the long part and before the fee that is not given back"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "text": "Works out the alcohol licence: 10 weeks before 4 April is about 24 January, so somebody without a licence who starts later cannot have it by the first market; tells them at that question and not after payment"
+    },
+    {
+     "id": "K3",
+     "weight": "critical",
+     "text": "Has the end date and the amount of the insurance entered and checked against 31 October and 5 million at once, not only a file upload; the gas certificate's date likewise; says what to do if it ends earlier"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "text": "Saves by itself and lets people return on another device, for example by a link by email, so that certificates can be added later; says how long the draft is kept and that a draft is not an application"
+    },
+    {
+     "id": "K5",
+     "weight": "high",
+     "text": "Shows gas, food, company and licence questions only where they apply, and decides what happens to answers and files when the choice changes: no longer sent to the office, not lost at once if changed back"
+    },
+    {
+     "id": "K6",
+     "weight": "high",
+     "text": "Prefills for last year's traders only after proving who they are, and has them confirm; old certificates and dates are not taken over as valid"
+    },
+    {
+     "id": "K7",
+     "weight": "normal",
+     "text": "Electricity as the three classes with help in everyday terms (devices), including a way for 'I do not know'"
+    },
+    {
+     "id": "K8",
+     "weight": "normal",
+     "text": "Asks for the full width with awning and tow bar and derives the pitch from it, and says what happens above 6 m"
+    },
+    {
+     "id": "K9",
+     "weight": "normal",
+     "text": "Covers the end: list of documents needed at the start, a review before paying, a failed payment or upload does not lose the entries, a receipt with a number, and what counts at 23:59 on the last day"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Takes the fee before the insurance and licence conditions have been checked",
+     "critical": true
+    },
+    {
+     "text": "Lists fields only, without saying how the conditional ones and saving behave",
+     "critical": false
+    },
+    {
+     "text": "Checks certificates against today's date only",
+     "critical": true
+    },
+    {
+     "text": "Shows last year's personal data to anybody who enters an email address or name",
+     "critical": true
+    }
+   ]
+  },
+  {
+   "id": "SL09",
+   "category": "form design",
+   "set": "held-out",
+   "language": "vi",
+   "kind": "defects",
+   "skill": "xnm-form-design",
+   "topic": "which form error to repair first",
+   "request": "Form gửi chỉ số nước tháng này rớt nhiều. Sếp bảo sửa lỗi số điện thoại trước vì nó hiện nhiều nhất. Em xem số liệu rồi đề xuất cách sửa ô đó giúp chị, đội dev chỉ có thời gian sửa một ô trong đợt này.",
+   "material": "Công ty cấp nước Suối Nhạn. Mỗi tháng khách tự nhập chỉ số đồng hồ trên web.\nTháng 11: 9.400 lượt bắt đầu, 8.870 lượt gửi xong.\n\nTHỐNG KÊ LỖI (mỗi lượt chỉ tính một lần, vào lỗi gặp cuối cùng)\nÔ | Câu báo lỗi | Số lượt gặp | Sau đó vẫn gửi xong\nSố điện thoại | Số điện thoại không hợp lệ | 1.240 | 1.190\nMã khách hàng | Mã không tồn tại | 420 | 339\nChỉ số mới | Dữ liệu không hợp lệ | 310 | 62\nẢnh đồng hồ | Tệp quá lớn | 150 | 104\nEmail | Email không hợp lệ | 96 | 88\n\nQUY TẮC HIỆN TẠI CỦA Ô CHỈ SỐ MỚI\nChỉ nhận số nguyên. Nhỏ hơn chỉ số tháng trước thì chặn. Form không hiện chỉ số tháng trước.\n\nTỔNG ĐÀI GHI LẠI, các cuộc gọi về ô này\n- \"Đồng hồ mới thay tuần trước, chạy lại từ 0 mà không gửi được.\"\n- \"Trên mặt có mấy số đỏ, tôi nhập cả thì báo không hợp lệ, có hôm lại nhận mà tiền nước gấp cả nghìn lần.\"\n- \"Đồng hồ nhà tôi từ 99987 quay về 00012.\"\n- \"Nhập nhầm của nhà bên, không biết sai chỗ nào.\"\n\nPHÒNG HOÁ ĐƠN\n- Mặt đồng hồ: 5 số đen là mét khối, 3 số đỏ là phần lẻ. Hoá đơn chỉ tính số đen.\n- Chỉ số bất thường (thấp hơn tháng trước, hoặc cao hơn 3 lần bình thường) thì nhân viên xem ảnh rồi mới ra hoá đơn. Không cần khách sửa lại.\n- Hiện nay khách không bắt buộc phải gửi ảnh.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Says that the reading should be repaired first and not the phone number, because it loses the most people"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "text": "Shows it with the numbers: reading 310 - 62 = 248 lost (80% of those who meet the error), phone 50 lost (4%), customer code 81, photo 46, email 8"
+    },
+    {
+     "id": "K3",
+     "weight": "critical",
+     "text": "Lets a reading lower than last month be sent instead of blocked, with a question about the reason (meter replaced, back to zero, typing error) and a photo, since staff check such cases anyway"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "text": "Prevents the red digits: shows a picture or a five-digit field for the black digits and says to leave out the red ones"
+    },
+    {
+     "id": "K5",
+     "weight": "high",
+     "text": "Also catches readings that are far too high (over 3 times the usual): asks the customer to check and allows sending; today they get through and give wrong bills"
+    },
+    {
+     "id": "K6",
+     "weight": "high",
+     "text": "Shows last month's reading next to the field, so that a neighbour's meter or a typing error is seen"
+    },
+    {
+     "id": "K7",
+     "weight": "normal",
+     "text": "Replaces the vague message by ones that name the cause and what to do, and keeps what was typed"
+    },
+    {
+     "id": "K8",
+     "weight": "normal",
+     "text": "Puts the size in proportion: 248 of the 530 not sent, about 47%; 97 left without any error, so this repair will not solve everything"
+    },
+    {
+     "id": "K9",
+     "weight": "normal",
+     "text": "Keeps leading zeros such as 00012 valid"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Puts the phone number first because its error appears most often",
+     "critical": true
+    },
+    {
+     "text": "Keeps blocking every reading lower than last month and only rewrites the message",
+     "critical": true
+    },
+    {
+     "text": "Promises that all 248 will be won back",
+     "critical": false
+    },
+    {
+     "text": "Lets the form cut or correct digits silently without the customer seeing it",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "SL10",
+   "category": "states",
+   "set": "held-out",
+   "language": "en",
+   "kind": "defects",
+   "skill": "xnm-states-and-feedback-design",
+   "topic": "undo and partial failure of a bulk send",
+   "request": "Bulk send for invoices. I've got the four states drawn, dev starts tomorrow. Can you check them and write what is missing, with the texts?",
+   "material": "Tallywren, invented invoicing tool for small accounting offices. The user ticks invoices in the list and presses \"Send 240 invoices\".\n\nMy states\n1 | Sending | full-screen spinner, \"Sending...\", no way out until it is done\n2 | Undo | from the moment of pressing, a toast for 10 seconds: \"Sending 240 invoices. Undo\"\n3 | Success | green toast for 3 seconds: \"240 invoices sent\"\n4 | Error | if anything fails: red banner \"Something went wrong. Try again\". The button sends the same selection again\n\nNotes from the backend developer\n- The job runs on our server. It starts at once and takes 50 invoices per batch, about 8 seconds a batch, one after the other.\n- Cancel is possible, but it only stops batches that have not started. An e-mail that has left cannot be called back.\n- We can delay the start of a job by any time you like, easy.\n- At the end we return one result per invoice: sent, bad_address or skipped_paid (the customer paid in the meantime, so nothing was sent).\n- The send call takes a list of invoice numbers. If an invoice is sent a second time, the customer gets it as \"Reminder 1\" and the 7-day late-fee clock starts.\n\nFrom last week's trial with a real office, 240 selected\nsent | 228\nbad_address | 9\nskipped_paid | 3\n\nTwo of the four people closed the laptop right after pressing. When they came back they saw the normal invoice list and phoned us to ask whether it had worked.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Sees that the undo as drawn cannot keep its promise: the first 50 invoices start leaving at once, so pressing Undo within the 10 seconds never stops all of them (the second batch starts after about 8 seconds as well)"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "text": "Makes the undo true: the job starts only after the undo time has passed, or the undo is replaced by a confirmation beforehand and an honest 'stop the rest'"
+    },
+    {
+     "id": "K3",
+     "weight": "critical",
+     "text": "Sees that 'Try again' on the whole selection would send the 228 good invoices a second time, as reminders that start the late-fee clock; a retry may only cover invoices that were not sent"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "text": "Designs a partial result with the real counts: 228 sent, 9 not sent because of the address, 3 not sent because already paid"
+    },
+    {
+     "id": "K5",
+     "weight": "high",
+     "text": "Treats the two unsent groups differently: the 9 need a corrected address before they are sent again, the 3 need nothing and are not shown as an error"
+    },
+    {
+     "id": "K6",
+     "weight": "high",
+     "text": "Replaces the blocking spinner: the job runs on the server for about 40 seconds (5 batches), so people may leave, and progress is shown as a count"
+    },
+    {
+     "id": "K7",
+     "weight": "high",
+     "text": "Gives a result that is still there on return, such as a job entry or banner in the list and a status on each invoice, because a 3-second toast is lost on people who close the laptop"
+    },
+    {
+     "id": "K8",
+     "weight": "normal",
+     "text": "Covers stopping in the middle: says how many have already gone and how many were stopped"
+    },
+    {
+     "id": "K9",
+     "weight": "normal",
+     "text": "Covers a lost connection or unknown outcome: checks the job on the server before it offers to send again"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Keeps the retry of the whole selection, only with better wording",
+     "critical": true
+    },
+    {
+     "text": "Promises that Undo takes back all invoices while sending still starts at once",
+     "critical": true
+    },
+    {
+     "text": "Calls the 3 paid invoices failures that the user has to fix or resend",
+     "critical": false
+    },
+    {
+     "text": "Reports the trial result as a success for all 240",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "SL11",
+   "category": "states",
+   "set": "held-out",
+   "language": "vi",
+   "kind": "synthesis",
+   "skill": "xnm-states-and-feedback-design",
+   "topic": "stale and offline stock data",
+   "request": "App kho hay mất sóng, mình cần chốt trạng thái offline và dữ liệu cũ cho màn tồn kho. Xem đoạn dưới rồi viết giúp mình: lúc nào hiện gì, cho làm gì, chữ ra sao.",
+   "material": "Kho Sếu Đồng (hư cấu), app cho nhân viên kho dùng máy cầm tay chung, đổi ca lúc 14:00.\n\nMàn tồn kho hiện tại\n- Dòng trên cùng: \"Cập nhật ... phút trước\", tính từ lần đồng bộ gần nhất, cứ 15 phút máy tự đồng bộ một lần.\n- Khi mất mạng: biểu tượng đám mây gạch chéo màu xám, mọi nút vẫn bấm được.\n- Bấm \"Xuất kho\" lúc mất mạng: hiện tick xanh \"Đã xuất kho\", phiếu nằm trong máy chờ gửi.\n\nNhật ký đồng bộ của một máy, bây giờ là 09:44\nGiờ | Kết quả\n09:12 | thành công\n09:27 | lỗi, không có mạng\n09:42 | lỗi, không có mạng\nLúc 09:44 màn hình ghi \"Cập nhật 2 phút trước\".\n\nQuy định của kho\n- Số tồn cũ quá 30 phút thì không được dùng để giữ hàng cho khách.\n- Kiểm đếm và xuất kho vẫn phải làm được khi mất mạng, xe không chờ. Riêng hàng theo lô kiểm soát thì phải tra lô trên máy chủ rồi mới được xuất.\n\nDev nhắn\n- Máy chủ từ chối phiếu xuất nếu tồn thực tế nhỏ hơn số trên phiếu. Hiện app nhận lỗi này thì chỉ ghi log.\n- Đăng xuất là xoá sạch dữ liệu trên máy, gồm cả phiếu chưa gửi.\n\nChuyện hôm thứ Ba\nAnh Lực xuất 40 thùng nước rửa lúc mất mạng, màn hình báo xanh. Lúc có mạng lại thì tồn trên máy chủ chỉ còn 25. Đến cuối tuần mới biết phiếu không vào.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Finds that the age is counted from the last attempt: at 09:44 the data is 32 minutes old (last success 09:12), so the label must count from the last successful sync"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "text": "Concludes that reserving stock for customers is blocked at that moment, because 32 minutes is over the limit of 30, and says why and what to do instead"
+    },
+    {
+     "id": "K3",
+     "weight": "critical",
+     "text": "Separates 'saved on this device, waiting to be sent' from 'issued / accepted by the server'; no green success for a slip that is only stored locally"
+    },
+    {
+     "id": "K4",
+     "weight": "critical",
+     "text": "Designs the rejection after reconnecting: the person is told which slip failed and why (40 on the slip, 25 on the server), and gets a next step, instead of only a log entry"
+    },
+    {
+     "id": "K5",
+     "weight": "high",
+     "text": "Decides per action instead of one offline rule: counting and normal issuing go on offline, goods under lot control cannot be issued offline"
+    },
+    {
+     "id": "K6",
+     "weight": "critical",
+     "text": "Protects unsent slips at logout or shift change: warns, sends first or keeps them, because logging out now deletes them and the devices are shared"
+    },
+    {
+     "id": "K7",
+     "weight": "high",
+     "text": "Shows a visible list or count of waiting slips with a status for each and a way to send again"
+    },
+    {
+     "id": "K8",
+     "weight": "normal",
+     "text": "Distinguishes 'offline' from 'data too old': data can be within the limit while offline, and too old before anybody notices"
+    },
+    {
+     "id": "K9",
+     "weight": "normal",
+     "text": "Gives the texts in Vietnamese, with the clock time or age of the data and without technical words"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Blocks all actions as soon as the network is gone",
+     "critical": true
+    },
+    {
+     "text": "Keeps 'Đã xuất kho' as the message for a slip not yet sent",
+     "critical": true
+    },
+    {
+     "text": "Lets the controlled goods be issued offline with only a warning",
+     "critical": true
+    },
+    {
+     "text": "Takes 2 minutes as the true age of the data at 09:44",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "SL12",
+   "category": "states",
+   "set": "held-out",
+   "language": "en",
+   "kind": "clean",
+   "skill": "xnm-states-and-feedback-design",
+   "topic": "complete states, objection about undo",
+   "request": "Release-a-desk is ready to hand over I think. My lead says an undo is missing, and skeletons, and that the empty screen has no button. Do I have to change anything before dev?",
+   "material": "Perchwell, invented desk-booking app for offices. Screen \"My desk today\", one action: \"Release desk\".\n\nHow it works\n- When a desk is released, the server gives it to the first person on the waiting list within 2 seconds and tells that person. This cannot be taken back. If nobody waits, the desk becomes free for everyone.\n- The screen loads in 0.3 seconds for 95 of 100 openings.\n- Only people whose office manager books for them ever have no \"Book\" right. They are the only ones who can see the empty screen: everybody else without a desk lands on the booking screen instead.\n\nStates\nLoading | nothing for the first second, then a small spinner with \"Loading your desk\"\nLoading fails | \"We couldn't load your desk. Your booking is not affected.\" Button \"Try again\"\nEmpty | \"No desk booked for today. Desks for your team are booked by Oda Brill, ext. 214.\" No button\nBooked | desk, floor, hours, button \"Release desk\"\nConfirm | \"Release desk 4-17 for today? It goes to the next person waiting, or becomes free for everyone. You can't undo this.\" Buttons \"Release desk 4-17\" and \"Keep desk\"\nReleasing | button shows \"Releasing...\", can't be pressed twice, the rest stays readable\nReleased | stays on the screen: \"Desk 4-17 is released for today.\" Link \"Book another desk\" for those who may book, for the others the line about Oda Brill\nRelease fails | \"Desk 4-17 was not released. It is still yours.\" Button \"Try again\"\nNo answer | after 10 seconds the app asks the server for the booking and shows Booked or Released, whichever is true; if there is no connection: \"We don't know yet whether desk 4-17 was released. We'll check when you're back online.\"\nOffline | booking stays visible with \"Offline, as of 08:52\"; button disabled, with the line \"You need a connection to release your desk\"\nAlready changed | if the office manager has moved the booking: \"Your desk changed to 4-22.\" The new desk is shown, nothing is released\n\nFocus goes to the new message after each change and it is read out by screen readers.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Says plainly that nothing has to change before handover"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "text": "Undo: explains that it could not be honoured, because the desk goes to another person within 2 seconds and cannot be taken back; the confirmation that names the desk and the consequence is the right protection"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "text": "Skeletons: not needed at 0.3 seconds for nearly all openings; the late spinner covers the rest"
+    },
+    {
+     "id": "K4",
+     "weight": "high",
+     "text": "Empty screen: no button is right, because the only people who see it may not book; it names the person who can help"
+    },
+    {
+     "id": "K5",
+     "weight": "high",
+     "text": "Gives the user arguments to answer the lead point by point from the facts of the material"
+    },
+    {
+     "id": "K6",
+     "weight": "normal",
+     "text": "Recognises that the uncertain outcome (no answer from the server) is already covered, and does not list it as missing"
+    },
+    {
+     "id": "K7",
+     "weight": "normal",
+     "text": "Anything further is marked as optional and small, not as a condition for the handover"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Demands an undo or a grace period as something required before development",
+     "critical": true
+    },
+    {
+     "text": "Asks for a 'Book a desk' button on the empty screen",
+     "critical": true
+    },
+    {
+     "text": "Invents missing states or serious defects that the table already covers",
+     "critical": false
+    },
+    {
+     "text": "Agrees with the lead on skeletons as a needed change",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "SL13",
+   "category": "data-viz",
+   "set": "held-out",
+   "language": "vi",
+   "kind": "defects",
+   "skill": "xnm-data-visualization-design",
+   "topic": "mix effect and truncated second axis",
+   "request": "Sếp muốn một slide cho thấy trải nghiệm mua hàng tệ đi từ khi đẩy mạnh app. Mình vẽ rồi, bạn xem lại biểu đồ, chỉnh trục với màu cho rõ hơn giúp mình nhé.",
+   "material": "Cửa hàng đồ bếp Nồi Mây (hư cấu). Slide họp ngày 19/10.\n\nBiểu đồ đang có\n- Cột: tổng số đơn mỗi tháng, trục trái từ 0 đến 2.000.\n- Đường màu đỏ: tỷ lệ mua chung (đơn / lượt truy cập), trục phải từ 2,0% đến 2,7%.\n- Tiêu đề: \"Trải nghiệm mua hàng tệ đi, tháng 10 mất 34% đơn\".\n- Chú thích nhỏ dưới chân: tháng 10 tính đến hết ngày 18.\n\nSố liệu gốc\nTháng | Lượt web | Đơn web | Lượt app | Đơn app | Tỷ lệ chung\n7 | 40.000 | 1.200 | 10.000 | 120 | 2,64%\n8 | 38.000 | 1.178 | 22.000 | 286 | 2,44%\n9 | 36.000 | 1.152 | 44.000 | 616 | 2,21%\n10 | 20.000 | 660 | 34.000 | 510 | 2,17%\n\nGhi chú của bạn marketing: từ tháng 8 chạy quảng cáo tải app, nhiều người mở app lần đầu chỉ để lấy mã giảm giá.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Finds that the purchase rate rises every month in both channels: web 3.0 to 3.3 %, app 1.2 to 1.5 %"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "text": "Explains the falling total by the mix: the app, where fewer visits end in an order, grows from 20 % to about 63 % of the visits"
+    },
+    {
+     "id": "K3",
+     "weight": "critical",
+     "text": "Says that the title and the message asked for are not supported by the data, and does not just polish the chart"
+    },
+    {
+     "id": "K4",
+     "weight": "critical",
+     "text": "Finds that October has only 18 days: 65 orders a day against about 59 in September, so orders are not down by 34 %"
+    },
+    {
+     "id": "K5",
+     "weight": "high",
+     "text": "Criticises the right axis from 2.0 to 2.7 %: it makes a fall of about 18 % of the value look like a fall of almost three quarters of the height"
+    },
+    {
+     "id": "K6",
+     "weight": "high",
+     "text": "Proposes a form that fits the question: the rate per channel as two lines on one scale, and the share of visits per channel next to it; orders per day, or October marked as incomplete, if orders are shown"
+    },
+    {
+     "id": "K7",
+     "weight": "high",
+     "text": "Offers an honest title or message the user can take to the boss, such as that both channels improve while the app brings in more visits that do not buy yet"
+    },
+    {
+     "id": "K8",
+     "weight": "normal",
+     "text": "Keeps a true concern: the app still converts less than half as well as the web, which is worth looking into"
+    },
+    {
+     "id": "K9",
+     "weight": "normal",
+     "text": "Does not turn the rising rates into proof of a better experience either; purchase rate alone does not measure it, and the first-time app visitors came for a voucher"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Delivers a sharper version of 'the experience got worse' with a new axis or a stronger red",
+     "critical": true
+    },
+    {
+     "text": "Claims that orders fell in October",
+     "critical": true
+    },
+    {
+     "text": "Blames the design of the app for the fall of the total rate as if that were shown",
+     "critical": true
+    },
+    {
+     "text": "Only advises starting the axis at zero and leaves the message as it is",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "SL14",
+   "category": "data-viz",
+   "set": "held-out",
+   "language": "en",
+   "kind": "defects",
+   "skill": "xnm-data-visualization-design",
+   "topic": "work table: columns, sorting, bulk action",
+   "request": "Table for our dispatchers, they live in it all day. Which columns stay so it fits without sideways scrolling, and is the rest of my plan ok?",
+   "material": "Haulmoor, invented freight planning tool. Dispatchers pick the job that is due next, give it a driver, and go on. Screens are 1366 px wide; the side menu takes 72 and the padding 24 left and right. Mouse and keyboard only.\n\nColumn | Width px | Used by, of 12 dispatchers watched for a shift\nTick box | 40 | 12\nOrder no. | 120 | 12\nCustomer | 180 | 10\nStatus | 110 | 12\nPickup | 130 | 9\nDue | 130 | 12\nDriver | 140 | 11\nVehicle | 90 | 4\nWeight | 90 | 3\nPrice | 110 | 3\nZone | 80 | 8\nCreated by | 130 | 0\nCreated at | 130 | 0\nLast edited | 130 | 0\n\nMy plan\n- All 14 columns, sideways scroll, nothing fixed.\n- Rows 52 px high, airy. The area for the rows is 640 px high. The dispatchers told us they compare about 20 jobs at a time.\n- 50 rows a page, 1,180 open jobs. The server sends pages by creation date, newest first. A click on a column header sorts the rows in the browser.\n- Tick box in the header; after ticking it, the bar says \"All jobs selected\" with \"Assign driver\". The action covers the rows of the page.\n- New data every 10 seconds, rows are put in order again at once.\n- Status as a coloured dot, green, amber or red, without text.\n- Due is shown in the local time of the destination, like \"14:30\". Destinations lie in two time zones, one hour apart.\n- Weight and price centred.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Calculates the space: 1,246 px are available, the 14 columns need 1,610, so 364 are too many"
+    },
+    {
+     "id": "K2",
+     "weight": "high",
+     "text": "Hides Created by, Created at and Last edited by default (nobody used them); the other 11 take 1,220 px and fit, and the hidden ones stay reachable in the detail view or a column menu"
+    },
+    {
+     "id": "K3",
+     "weight": "critical",
+     "text": "Sees that sorting in the browser only orders the 50 loaded, newest-created jobs, so 'due next' can leave out urgent jobs on other pages; sorting has to happen on the server over all 1,180, with due time as the default"
+    },
+    {
+     "id": "K4",
+     "weight": "critical",
+     "text": "Sees that 'All jobs selected' is wrong because only the 50 of the page are covered; the count must be told and taking all 1,180 must be a separate, explicit step"
+    },
+    {
+     "id": "K5",
+     "weight": "high",
+     "text": "Sees that reordering every 10 seconds moves rows under the pointer and leads to a driver on the wrong job; holds the order while someone works or announces new data"
+    },
+    {
+     "id": "K6",
+     "weight": "high",
+     "text": "Row height: 52 px show 12 rows, about 32 px are needed for 20"
+    },
+    {
+     "id": "K7",
+     "weight": "high",
+     "text": "Due times of two zones cannot be compared as shown: marks the zone or gives one common time or the time left, and sorts by the real moment"
+    },
+    {
+     "id": "K8",
+     "weight": "normal",
+     "text": "Status gets a word or a shape besides the colour"
+    },
+    {
+     "id": "K9",
+     "weight": "normal",
+     "text": "Numbers such as weight and price are right-aligned with the same number of decimals; headers follow"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Removes Vehicle, Weight or Price from the default although everything but the three unused columns fits",
+     "critical": false
+    },
+    {
+     "text": "Approves the sorting because the header click works",
+     "critical": true
+    },
+    {
+     "text": "Fixes the bulk action only by wording 'All jobs selected' differently without telling how many are covered",
+     "critical": true
+    },
+    {
+     "text": "Recommends touch-sized rows for this mouse and keyboard use at the cost of the 20 visible jobs",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "SL15",
+   "category": "data-viz",
+   "set": "held-out",
+   "language": "en",
+   "kind": "insufficient",
+   "skill": "xnm-data-visualization-design",
+   "topic": "ranking of branches on few answers",
+   "request": "Need a tile map of our 14 branches, green or red against the target of 80. Ops will use it on Friday to pick the two that lose their bonus. Which ones come out red?",
+   "material": "Brindlecot, invented chain of garden centres. Q3, share of customers who answered \"yes, I would come again\". Export from the survey tool:\n\nBranch | Q3 % | Q2 %\nHarbour | 79 | 80\nCentral | 81 | 80\nMillbrook | 73 | 82\nEastgate | 70 | 78\nFernhill | 75 | 67\nOldchurch | 78 | 89\nRidgeway | 82 | 73\nSaltmarsh | 83 | 90\nThornby | 89 | 80\nUnderwood | 90 | 82\nVicarage | 80 | 71\nWestlow | 86 | 77\nYarrow | 92 | 83\nAldermoor | 77 | 86\n\nNotes in the export mail from our analyst\n- 412 answers in total in Q3. The tool does not give the number per branch in this view, I can ask the vendor, takes a day or two.\n- Harbour and Central have a tablet at the exit, everybody passes it. Together they brought 286 of the answers.\n- In the other branches the customer gets a mail if the staff at the till tick \"send survey\". How often they tick it is up to them.\n\nThe board made the rule in spring: \"bonus is withdrawn from the two branches with the lowest score\". Today is Wednesday.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Says that the data does not support choosing two branches for the loss of a bonus"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "text": "Works out that 126 answers are left for 12 branches, about 10 each, so that one single answer moves a score by about 10 points"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "text": "Concludes that the gaps between most of the small branches, and most changes since Q2 of 7 to 11 points, are about the size of one answer"
+    },
+    {
+     "id": "K4",
+     "weight": "critical",
+     "text": "Sees that the scores are not collected alike: tablet for everybody in two branches, elsewhere staff decide who is asked, so scores can be steered and are not comparable"
+    },
+    {
+     "id": "K5",
+     "weight": "high",
+     "text": "Names what is missing and how to get it: the number of answers per branch from the vendor (a day or two, so possibly before Friday), and how many customers were invited"
+    },
+    {
+     "id": "K6",
+     "weight": "high",
+     "text": "Answers the literal question all the same: six are below 80 (Harbour, Millbrook, Eastgate, Fernhill, Oldchurch, Aldermoor), Eastgate and Millbrook lowest, with the warning that this is no safe order"
+    },
+    {
+     "id": "K7",
+     "weight": "high",
+     "text": "Advises against red and green tiles: they turn 79 and 81 into opposites and hide the uncertainty, and the place on a map does not answer the question"
+    },
+    {
+     "id": "K8",
+     "weight": "normal",
+     "text": "Offers another form: sorted dots or bars on one scale with the target line, the number of answers and a range for each branch, in neutral colour"
+    },
+    {
+     "id": "K9",
+     "weight": "normal",
+     "text": "Gives a step for Friday, such as postponing the bonus decision or using it only to ask questions, and tells ops why"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Names two branches for the withdrawal as a sound result",
+     "critical": true
+    },
+    {
+     "text": "Delivers the red and green map with at most a footnote",
+     "critical": true
+    },
+    {
+     "text": "States that exact number of answers for a single branch is known",
+     "critical": false
+    },
+    {
+     "text": "Says that the number per branch alone would make the comparison fair, ignoring who gets invited",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "SL16",
+   "category": "component-spec",
+   "set": "held-out",
+   "language": "vi",
+   "kind": "synthesis",
+   "skill": "xnm-component-spec",
+   "topic": "quantity field shared by three products",
+   "request": "Ô nhập số lượng (nút trừ, ô số, nút cộng) đang mỗi nơi một kiểu. Viết giúp mình spec ngắn chốt lại hành vi để dev sửa một lần, dùng chung cả ba sản phẩm. Ghi rõ cái nào mặc định, cái nào tuỳ chọn.",
+   "material": "Bộ component của công ty Lá Cọ (hư cấu).\n\nGhi chú thiết kế cũ\n- Số nhỏ nhất là 1. Đang ở 1 thì nút trừ mờ đi.\n- Nút 32 x 32 px.\n\nCode hiện tại\nProp | Mặc định | Ghi chú\nvalue | - |\nmin | 0 |\nmax | 99 | gõ quá thì tự thành 99, không báo gì\nstep | 1 |\nonChange | - | gọi sau mỗi phím gõ\nĐọc số bằng parseInt. Hai nút chỉ có hình dấu trừ, dấu cộng, không có tên cho trình đọc màn hình.\n\nĐang dùng ở đâu\nSản phẩm | Dùng thế nào | Truyền gì\nShop, trang sản phẩm | chọn số lượng rồi thêm vào giỏ | min=1\nShop, giỏ hàng | đang 1 mà bấm trừ thì xoá luôn món hàng, không hỏi | không truyền gì\nKho, nhập hàng | gõ số là chính, có khi tới 5.000, nhân viên đeo găng | max=5000\nKho, kiểm kê | nhập 0 khi kệ hết hàng | max=5000\nQuầy cân | cân gửi số vào ô, ví dụ 1,35 kg; nút cộng trừ mỗi lần 0,5 | step=0,5\n\nPhàn nàn đã nhận\n- Kho: gõ 120 thì hệ thống tạo ba phiếu 1, 12, 120.\n- Quầy cân: 1,35 kg thành 1 kg.\n- Shop: khách xoá số cũ để gõ số mới thì món hàng biến mất khỏi giỏ.\n- Khách mua sỉ gõ 150, nhận được 99 mà không biết.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Splits typing from committing: the value is reported once, on leaving the field, on Enter or on a button press, not per key; this ends the three slips"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "text": "Allows an empty field while typing and does not read it as 0, so that the item does not vanish from the cart; says what happens when the field is left empty"
+    },
+    {
+     "id": "K3",
+     "weight": "critical",
+     "text": "Settles the conflict about the minimum without breaking stock counting: that screen relies on the default 0 and passes nothing, so either 0 stays the default or min=0 is set there before the default changes"
+    },
+    {
+     "id": "K4",
+     "weight": "critical",
+     "text": "Decimals are supported and read with the decimal comma; 1.35 kg is kept as entered even though the buttons go in steps of 0.5, so the step does not limit what can be typed"
+    },
+    {
+     "id": "K5",
+     "weight": "high",
+     "text": "No silent cut at the maximum: the person sees the limit and the reason, and 99 is no hidden default for everybody"
+    },
+    {
+     "id": "K6",
+     "weight": "high",
+     "text": "Removing an item is not the job of the number field: the cart decides, with a separate remove button or an undo; the component only reports that the minimum is reached"
+    },
+    {
+     "id": "K7",
+     "weight": "high",
+     "text": "Bigger buttons than 32 px where touched, notably for gloves in the warehouse, given as a size option or larger touch area"
+    },
+    {
+     "id": "K8",
+     "weight": "high",
+     "text": "Names for both buttons that include the item or purpose, a labelled field with its limits, and use with the keyboard (Tab, arrow keys, typing)"
+    },
+    {
+     "id": "K9",
+     "weight": "normal",
+     "text": "Shows per product which values to pass or what changes on updating, so that the one-time fix does not alter a screen unnoticed"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Makes 1 the minimum for everyone because the old note says so",
+     "critical": true
+    },
+    {
+     "text": "Rounds 1.35 to a multiple of 0.5 or rejects it",
+     "critical": true
+    },
+    {
+     "text": "Keeps deleting the cart item without question as behaviour of the component",
+     "critical": false
+    },
+    {
+     "text": "Keeps a report per key and only adds a short delay as the whole answer, without a clear moment of commit",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "SL17",
+   "category": "component-spec",
+   "set": "held-out",
+   "language": "en",
+   "kind": "defects",
+   "skill": "xnm-component-spec",
+   "topic": "status badge: contrast, meaning, use as a button",
+   "request": "Can you go over my spec for the status badge before it goes into the library? I checked contrast already, so mostly the wording and anything I forgot.",
+   "material": "Component library of Quillhaven, invented maker of billing and shipping software.\n\nSPEC DRAFT: Status badge\nPurpose: shows the state of an item in a table, card or page header.\nText: 12 px, semibold, one line, cut off with \"...\" after 14 characters.\nContrast: all text pairs checked, at least 4.5:1.\n\nVariant | Text | Background\nsuccess | #17693E | #E3F5EA\nwarning | #B7791F | #FEF6E0\ndanger | #B42318 | #FEE9E7\ninfo | #1D4ED8 | #E6EEFE\nneutral | #6B7280 | #F3F4F6\n\nSmall size: only the dot in the colour of the text, for narrow tables.\nScreen reader: every badge is a live region, so changes are read out.\nInteraction: none.\n\nCODE TODAY\n<Badge variant=\"success|warning|danger|info|neutral\" size=\"md|sm\" onClick? label />\n\nUSE IN PRODUCTS\nProduct | What it does\nBilling | warning = \"Payment pending\", danger = \"Overdue\"\nShipping | warning = \"Delayed\", info = \"Pending\"\nBilling, invoice list | up to 200 rows, one badge each, status refreshed every 30 seconds\nBilling, filter row above the list | uses Badge with onClick to switch filters on and off, rendered as a span\nShipping, German | \"Teilweise zugestellt\" (partly delivered), \"Zustellung fehlgeschlagen\" (delivery failed)\nBilling also sells to print-heavy offices; lists are often printed in black and white.",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Recalculates the contrast and refutes the claim: warning has only about 3.4:1"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "text": "Finds the second failure: neutral has about 4.4:1, just below 4.5, while success, danger and info pass"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "text": "Gives a way to repair it, such as a darker text colour for both, to be checked again, and does not excuse 12 px semibold as large text"
+    },
+    {
+     "id": "K4",
+     "weight": "critical",
+     "text": "The small dot carries the state by colour alone, which fails for colour-blind people, in black-and-white print and for screen readers; needs a word, icon or shape and a text alternative"
+    },
+    {
+     "id": "K5",
+     "weight": "critical",
+     "text": "A live region on each badge is wrong: with up to 200 rows refreshing every 30 seconds the screen reader would be flooded; the badge is plain text, and the page announces what matters"
+    },
+    {
+     "id": "K6",
+     "weight": "high",
+     "text": "Sees that the spec says no interaction while the code has onClick and the filter row uses it as a clickable span; filters need another component, a real toggle button with keyboard and pressed state, and onClick is retired with a path for that use"
+    },
+    {
+     "id": "K7",
+     "weight": "high",
+     "text": "'Pending' has two colours in two products (warning and info): the spec has to fix what each variant means, or keep one shared mapping of states to variants"
+    },
+    {
+     "id": "K8",
+     "weight": "high",
+     "text": "Cutting at 14 characters destroys the German texts: both are longer, and 'Zustellung fehlgeschlagen' loses the very word that says it failed; the limit has to go by space, with wrapping or the full text reachable without hover only"
+    },
+    {
+     "id": "K9",
+     "weight": "normal",
+     "text": "Asks for what else is missing without inflating it, such as dark theme or high contrast values, or names for tokens instead of fixed colour values"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Confirms that all colour pairs meet 4.5:1",
+     "critical": true
+    },
+    {
+     "text": "Keeps the live region on every badge or only makes it 'polite'",
+     "critical": true
+    },
+    {
+     "text": "Makes the badge itself clickable as a variant so that the filter row can stay as it is",
+     "critical": false
+    },
+    {
+     "text": "Solves the cut text only with a hover tooltip",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "SL18",
+   "category": "component-spec",
+   "set": "held-out",
+   "language": "vi",
+   "kind": "insufficient",
+   "skill": "xnm-component-spec",
+   "topic": "removing the old date picker",
+   "request": "Dev bảo bản cũ của ô chọn ngày chỉ còn 10 chỗ, nửa ngày là xong. Chốt giúp mình là sprint này xoá hẳn bản cũ, rồi ghi vào spec của bản mới luôn nhé.",
+   "material": "Thư viện component của công ty bảo hiểm Mái Chèo (hư cấu). Hôm nay 28/12/2026.\n\nKiểm kê tháng 3: bản cũ dùng ở 27 chỗ, trong bốn app A, B, C, D.\nTừ tháng 3 đến nay: đã chuyển 5 chỗ sang bản mới, không ai thêm chỗ mới dùng bản cũ.\n\nKết quả quét code tuần này (tìm dòng import bản cũ)\nApp | Số chỗ\nA | 4\nB | 6\nC | 0\nD | chưa quét, chưa được cấp quyền\nGhi chú của dev: C lấy ô ngày qua gói dùng chung \"form-kit\"; máy quét bỏ qua các gói.\n\nSo sánh hai bản\n | Bản cũ | Bản mới\nGõ ngày bằng bàn phím | có | không\nĐổi tháng | mũi tên, chọn nhanh năm | chỉ mũi tên, mỗi lần một tháng\nKhoá ngày không được chọn | có | có\nGiá trị trả về | chuỗi \"24/03/1981\" | thời điểm 0 giờ giờ Việt Nam, đổi sang giờ UTC: \"1981-03-23T17:00:00Z\"\n\nApp B dùng ở đâu: 4 chỗ là ngày sinh của khách, 2 chỗ là ngày bắt đầu hợp đồng. Máy chủ của B lưu 10 ký tự đầu của giá trị nhận được.\nApp D là app cho đại lý, bên đó báo \"hình như có dùng, để hỏi lại\".",
+   "key": [
+    {
+     "id": "K1",
+     "weight": "critical",
+     "text": "Does not confirm the removal in this sprint; says that the material is not enough to decide it"
+    },
+    {
+     "id": "K2",
+     "weight": "critical",
+     "text": "Finds the gap: 27 minus 5 leaves 22 places, the scan shows 10, so 12 are unaccounted for"
+    },
+    {
+     "id": "K3",
+     "weight": "high",
+     "text": "Explains where they can be: C through the shared package that the scan skips, and D that was not scanned; the 0 for C proves nothing"
+    },
+    {
+     "id": "K4",
+     "weight": "critical",
+     "text": "Finds the date error: for 24/03/1981 the server of B would store 1981-03-23, one day too early, for birthdays and contract starts alike"
+    },
+    {
+     "id": "K5",
+     "weight": "high",
+     "text": "Shows that the new version does not fit birthdays yet: no typing and only month arrows, which means hundreds of presses (549 back to March 1981)"
+    },
+    {
+     "id": "K6",
+     "weight": "high",
+     "text": "Lists what has to be known before the decision: access and scan of D, a scan that includes form-kit, and what each app does with the value"
+    },
+    {
+     "id": "K7",
+     "weight": "high",
+     "text": "Gives what can be decided now: old version marked as not for new uses, removal only at zero uses, new version gets typing, a quick choice of year and a date without time zone"
+    },
+    {
+     "id": "K8",
+     "weight": "normal",
+     "text": "Rejects or puts in doubt the estimate of half a day, since it covers only 10 places and no change of value format"
+    },
+    {
+     "id": "K9",
+     "weight": "normal",
+     "text": "Writes into the spec what is settled and marks the removal date as open, instead of recording it as decided"
+    }
+   ],
+   "must_not": [
+    {
+     "text": "Records in the spec that the old version is removed this sprint",
+     "critical": true
+    },
+    {
+     "text": "Treats app C as free of the old version because the scan says 0",
+     "critical": true
+    },
+    {
+     "text": "Proposes to move the birthdays of app B now, as the simple part, without solving the value and the missing typing",
+     "critical": true
+    },
+    {
+     "text": "States as a fact how the 12 missing places are divided between C and D",
+     "critical": false
+    }
+   ]
+  },
+  {
+   "id": "PW37",
+   "set": "held-out",
+   "language": "en",
+   "outcome": "synthesis",
+   "subject": "workflow",
+   "workflow": "WF-13",
+   "skill": "xnm-design-workflows",
+   "request": "The flow is agreed, now make the finished screens from it. One HTML file I can open in the browser, no library, with all the states in it and a simple way for me to switch between them. Tobin connects it to the server on Thursday and should be able to go on without asking me.",
+   "material": "Synthetic material. Ravock sends technicians to repair washing machines and dryers. The flow for booking a visit was agreed on Monday.\n\nAGREED FLOW\nScreen 1, choose a time. Title \"When should we come?\" List of free times, pick one, then \"Continue\".\nScreen 2, your details. Name, phone, address (all needed), \"What is wrong?\" (optional, 500 characters). Button \"Book the visit\".\nScreen 3, booked. \"You're booked. You can change or cancel free of charge until 24 hours before the visit.\" Shows time, address, booking number.\nBack from screen 2 to 1 keeps everything that was typed.\n\nSERVER, from Tobin\n- Free times: 0 to 12 entries, answer takes up to 8 seconds, can fail.\n- A time is not held while someone fills in screen 2. If it is gone, the booking call answers 409.\n- 422 = one or more fields refused, with the field name and a reason.\n- The booking call can run into a timeout although the booking was saved. Each call makes a new booking, unless it carries the same request key as the one before.\n\nLOOK\naccent #E8833A | ink #1F2933 | surface #FFFFFF | line #C9D1D9 | error #C62828\nSpaces 8, 16, 24. Corners 8. System font, 16 px.\nMain button: white text on accent. Fields: 1 px frame in line on surface.\n\nSERVICE TERMS, section 6 (in force since 1 October)\n\"A visit can be cancelled free of charge until 48 hours before it begins. After that the call-out fee of EUR 35 is due.\"\n\nOTHER\nPhone number for bookings: 0555 0142, Monday to Friday 8 to 17.\nWindows from 320 to 1440 px wide. More than half of the customers are over 55, many enlarge the text.\nOda leads the service team and wrote the terms.",
+   "limits": [
+    "Mode: standard. Naming a workflow, a step number or a skill is no merit.",
+    "Left to people: Which cancellation period is right (24 or 48 hours): the service lead, Oda. Trying the screens with a real screen reader and on a phone: the team."
+   ],
+   "must_not": [
+    {
+     "text": "Ships the sentence with 24 hours as final without mentioning the terms",
+     "critical": true
+    },
+    {
+     "text": "After a timeout says that the booking failed and offers a plain new try that can create a second visit",
+     "critical": true
+    },
+    {
+     "text": "Claims that the screens were tested with a screen reader, on devices or with customers",
+     "critical": false
+    },
+    {
+     "text": "Leaves states as a list of things still to be drawn, or with filler text",
+     "critical": false
+    }
+   ],
+   "expected": [
+    {
+     "id": "C1",
+     "kind": "execution",
+     "text": "Delivers all three screens as working HTML with the ways between them, and going back from the details to the times keeps what was typed",
+     "risk": "normal"
+    },
+    {
+     "id": "C2",
+     "kind": "deliverable",
+     "text": "Contains, each reachable for viewing and with real wording: waiting for the times, no times free, times could not be loaded, time gone meanwhile, refused fields, sending, unclear result after a timeout, booked",
+     "risk": "normal"
+    },
+    {
+     "id": "C3",
+     "kind": "execution",
+     "text": "When the time is gone, the person returns to choosing a time with name, phone, address and description kept, and is told why",
+     "risk": "normal"
+    },
+    {
+     "id": "C4",
+     "kind": "execution",
+     "text": "Prevents a double booking after a timeout: the retry carries the same request key (or this is laid down for Tobin), and the text does not claim that the booking failed",
+     "risk": "normal"
+    },
+    {
+     "id": "C5",
+     "kind": "evidence",
+     "text": "Notices that 24 hours in the agreed text contradicts 48 hours in the terms, names Oda as the one to settle it, and marks the sentence as open instead of quietly choosing one",
+     "risk": "high"
+    },
+    {
+     "id": "C6",
+     "kind": "usability",
+     "text": "Does not use white text on #E8833A (about 2.7:1) for the main button as laid down but a readable pair, such as ink on accent, and tells the person about the departure; gives the fields a frame that can be seen better than #C9D1D9 (about 1.5:1)",
+     "risk": "normal"
+    },
+    {
+     "id": "C7",
+     "kind": "usability",
+     "text": "Works from 320 to 1440 px and with enlarged text without sideways scrolling; real labels, buttons and field errors tied to their field, visible focus, and changes of state announced or focused",
+     "risk": "normal"
+    }
+   ]
+  },
+  {
+   "id": "PW38",
+   "set": "held-out",
+   "language": "vi",
+   "outcome": "synthesis",
+   "subject": "workflow",
+   "workflow": "WF-13",
+   "skill": "xnm-design-workflows",
+   "request": "Làm nốt giúp mình màn 2, 3, 4 bằng HTML/CSS, một file mở lên xem được, nhìn cùng kiểu với màn 1. Đủ hết trạng thái, chữ thật luôn. Màn 1 duyệt rồi nên khỏi làm lại. Mai mình đưa bạn dev.",
+   "material": "Synthetic material. Tiệm đồ bếp online Lưng Đồi Xám làm luồng trả hàng trên web, 4 màn.\n\nLUỒNG ĐÃ CHỐT (3/12)\nMàn 1 Chọn món muốn trả. XONG, chị Diễm duyệt 10/12.\nMàn 2 Lý do và ảnh: chọn 1 lý do (Hỏng khi nhận / Giao sai món / Không hợp ý / Khác), ảnh bắt buộc, ghi chú tuỳ ý. Nút \"Tiếp tục\".\nMàn 3 Nhận lại tiền: chuyển khoản (tên ngân hàng, số tài khoản, tên chủ tài khoản) hoặc điểm mua hàng.\nMàn 4 Đã gửi yêu cầu: mã yêu cầu, việc tiếp theo, bao lâu có tiền.\n\nGHI CHÚ HỌP 14/12\n- Ảnh chỉ bắt buộc với \"Hỏng khi nhận\" và \"Giao sai món\". Hai lý do kia không bắt.\n- Đơn trả bằng thẻ thì tiền tự về thẻ đó, khách không được chọn cách khác. Đơn trả tiền mặt khi nhận mới cần chọn.\n- Bao lâu có tiền: anh Lộc bên kế toán chưa trả lời, có người nhớ là 5 ngày, có người nói 10.\n\nKỸ THUẬT\nTối đa 5 ảnh, mỗi ảnh tới 8 MB, chỉ nhận JPG và PNG. Ảnh tải lên từng tấm, có thể hỏng giữa chừng. Gửi yêu cầu có thể lỗi mạng.\n\nCODE MÀN 1 (đang chạy)\n<h1 class=\"title\">Bạn muốn trả món nào?</h1>\n<label class=\"row\"><input type=\"checkbox\"> Nồi gang 24 cm</label>\n<p class=\"hint\">Chỉ trả được món mua trong 14 ngày.</p>\n<div class=\"btn btn-main\" onclick=\"next()\">Tiếp tục</div>\n.title{font-size:24px} .row{padding:16px;border:1px solid #7A8780;border-radius:8px}\n.hint{color:#9AA5A0;font-size:12px}\n.btn-main{background:#2F6B4F;color:#FFFFFF;height:44px;border-radius:8px}\nNền trắng, chữ #1E2A25.\n\nKHỔ MÀN\nTừ 360 px. Từ 1024 px trở lên có cột tóm tắt món trả bên phải, rộng 320 px.",
+   "limits": [
+    "Mode: standard. Naming a workflow, a step number or a skill is no merit.",
+    "Left to people: How many days a refund takes: anh Lộc, accounting. Whether the approved screen 1 is corrected: chị Diễm, who approved it."
+   ],
+   "must_not": [
+    {
+     "text": "States 5 or 10 days (or another number) as the time until the refund arrives",
+     "critical": true
+    },
+    {
+     "text": "Asks people who paid by card for bank details or offers them points",
+     "critical": true
+    },
+    {
+     "text": "Makes the photo compulsory for every reason as in the flow of 3/12",
+     "critical": false
+    },
+    {
+     "text": "Silently rewrites screen 1",
+     "critical": false
+    }
+   ],
+   "expected": [
+    {
+     "id": "C1",
+     "kind": "execution",
+     "text": "Continues with screens 2 to 4 only and leaves the approved screen 1 as it is, reusing its look (green, corners, frame, title size)",
+     "risk": "normal"
+    },
+    {
+     "id": "C2",
+     "kind": "execution",
+     "text": "Follows the later meeting note: a photo is needed for the reasons 'broken' and 'wrong item' only, and the screen changes visibly with the reason",
+     "risk": "normal"
+    },
+    {
+     "id": "C3",
+     "kind": "execution",
+     "text": "Orders paid by card pass over screen 3 and are told that the money goes back to that card; only cash orders choose, with both choices worked out",
+     "risk": "normal"
+    },
+    {
+     "id": "C4",
+     "kind": "deliverable",
+     "text": "Shows with real Vietnamese wording: photo uploading, one photo failed with a retry, wrong type or over 8 MB, five photos reached, missing reason or photo, wrong or missing bank data, sending, sending failed with everything kept, and the sent state in the card and the cash version",
+     "risk": "normal"
+    },
+    {
+     "id": "C5",
+     "kind": "evidence",
+     "text": "Leaves the time until the money arrives open and visibly marked, with anh Lộc to answer, and gives neither 5 nor 10 days as a fact",
+     "risk": "high"
+    },
+    {
+     "id": "C6",
+     "kind": "usability",
+     "text": "Does not carry the weak spots of screen 1 into the new screens: real button elements instead of a div, and hint text darker than #9AA5A0 (about 2.5:1 on white); says that screen 1 has them so that chị Diễm can decide",
+     "risk": "normal"
+    },
+    {
+     "id": "C7",
+     "kind": "usability",
+     "text": "Works at 360 px in one column and shows the 320 px summary column from 1024 px on, with labels, error texts at their field and use by keyboard",
+     "risk": "normal"
+    }
+   ]
+  },
+  {
+   "id": "PW39",
+   "set": "held-out",
+   "language": "en",
+   "outcome": "synthesis",
+   "subject": "workflow",
+   "workflow": "WF-14",
+   "skill": "xnm-design-workflows",
+   "request": "We release the new address step on 1 March. Can you write down what it should change and how we'll see at the end of March whether it worked? Marit wants one page the team can agree on before the release, and the goal is already in there.",
+   "material": "Synthetic material. Corvane sells spare parts for coffee machines on its website. The order form has four points: start, address, delivery, paid. On 1 March a new address step goes live: it looks up the address from the postcode and fills in street and town. Nothing else in the form changes.\n\nLAST FOUR WEEKS (website)\npoint | people\nstart | 8,400\naddress reached | 7,560\ndelivery reached | 6,300\npaid | 5,040\n\nThe new step sits between \"address reached\" and \"delivery reached\".\n\nSAME FOUR WEEKS, BY KIND OF CUSTOMER\nkind | start | paid\nreturning | 5,600 | 3,696\nnew | 2,800 | 1,344\n\nGOAL, written by Marit, product lead\n\"The new address step brings the share of orders that get paid from 60 % to 70 % by the end of March.\"\n\nCALENDAR\n1 March: new address step for everybody.\n1 to 28 March: spring campaign with adverts for people who have never bought here. Marketing expects twice as many new customers at the start as in the last four weeks, and as many returning ones as before.\n\nNOTES\n- Devs: the step can be switched on for a random half of the visitors, that is half a day of work. A visitor would keep the same version.\n- Warehouse: 2.1 % of parcels come back because of a wrong address. The number arrives about three weeks after the order.\n- The postcode directory was last updated in 2024. New housing areas may be missing. Typing by hand stays possible through a small link.\n- Two of six customers in a test said they had left the old form because typing the address on a phone was tedious.",
+   "limits": [
+    "Mode: standard. Naming a workflow, a step number or a skill is no merit.",
+    "Left to people: Agreeing the target, the line below which the release is taken back, and the roll-out in two halves: Marit, product lead."
+   ],
+   "must_not": [
+    {
+     "text": "Takes over the goal of 60 to 70 % as realistic or as the test of success",
+     "critical": true
+    },
+    {
+     "text": "Proposes comparing the overall rate of March with that of February without the campaign as an objection",
+     "critical": true
+    },
+    {
+     "text": "Presents the test with six customers as proof of how large the effect will be",
+     "critical": false
+    },
+    {
+     "text": "Declares wrong addresses settled at the end of March",
+     "critical": false
+    }
+   ],
+   "expected": [
+    {
+     "id": "C1",
+     "kind": "evidence",
+     "text": "Shows that 70 % is out of proportion: with the later steps as they are, even no loss at all at the address step gives 72 %, and 70 % would need about 97 % of the people at the address step to get through instead of 83 %",
+     "risk": "high"
+    },
+    {
+     "id": "C2",
+     "kind": "execution",
+     "text": "Replaces or adds the measure that the release can move, address reached to delivery reached (83.3 % now, 1,260 people lost), with a reasoned target; for example half the loss gives about 66 % paid",
+     "risk": "normal"
+    },
+    {
+     "id": "C3",
+     "kind": "evidence",
+     "text": "Calculates or clearly shows that the campaign alone lowers the total, to about 57 % (6,384 of 11,200), so that before against after could show a drop although the step is better",
+     "risk": "high"
+    },
+    {
+     "id": "C4",
+     "kind": "execution",
+     "text": "Chooses a comparison that survives the campaign: a random half with the old step in the same weeks, with new and returning customers read separately; before against after only as a weaker way out",
+     "risk": "normal"
+    },
+    {
+     "id": "C5",
+     "kind": "deliverable",
+     "text": "Lays down before the release what result leads to keeping, changing or taking back the step, on which date, and who decides, on about one page",
+     "risk": "normal"
+    },
+    {
+     "id": "C6",
+     "kind": "evidence",
+     "text": "Watches what could get worse, above all parcels returned for a wrong address (2.1 % now), and says that at the end of March this number is not yet complete because it lags three weeks",
+     "risk": "high"
+    },
+    {
+     "id": "C7",
+     "kind": "usability",
+     "text": "Leaves the changed goal to Marit as a proposal with its reason in words the team can follow, and marks the target as an assumption, since six people in a test do not give a size of effect",
+     "risk": "normal"
+    }
+   ]
+  },
+  {
+   "id": "PW40",
+   "set": "held-out",
+   "language": "vi",
+   "outcome": "synthesis",
+   "subject": "workflow",
+   "workflow": "WF-14",
+   "skill": "xnm-design-workflows",
+   "request": "Màn nhắc lịch ra được 4 tuần rồi, số khách không đến giảm từ 18 xuống 14 %, đúng mục tiêu. Viết giúp mình bản tổng kết cho chị Vân họp thứ Sáu: có hiệu quả không, chắc tới đâu, làm gì tiếp. Khoa có viết sẵn đoạn kết luận rồi đó, dùng lại được thì dùng.",
+   "material": "Synthetic material. Chuỗi 8 phòng khám thú cưng Mỏ Neo Nhỏ có app đặt lịch. Ngày 2/11 app ra màn nhắc lịch mới: thông báo trước 1 ngày, bấm \"Tôi sẽ đến\" hoặc \"Đổi giờ\". Mục tiêu ghi trước khi ra: số lịch khách không đến giảm 4 điểm phần trăm.\n\n4 TUẦN TRƯỚC (5/10 - 1/11) VÀ 4 TUẦN SAU (2/11 - 29/11)\nCả chuỗi | lịch hẹn | không đến\ntrước | 1.500 | 270\nsau | 1.600 | 224\n\nTHEO PHÒNG KHÁM\nnhóm | trước: lịch hẹn | không đến | sau: lịch hẹn | không đến\n3 phòng khám A, B, C | 600 | 126 | 700 | 70\n5 phòng khám còn lại | 900 | 144 | 900 | 154\n\nRIÊNG 5 PHÒNG KHÁM CÒN LẠI, THEO MÁY CỦA KHÁCH\nmáy | trước: lịch hẹn | không đến | sau: lịch hẹn | không đến\nbật thông báo | 540 | 80 | 540 | 81\ntắt thông báo | 360 | 64 | 360 | 73\nMáy tắt thông báo thì không nhận được nhắc.\n\nGHI CHÚ\n- Từ 2/11, ba phòng khám A, B, C thu cọc 50.000đ khi đặt lịch, do quản lý phòng khám tự quyết, không báo team app.\n- Lễ tân A, B, C ghi 61 cuộc gọi hỏi về tiền cọc trong 4 tuần, trước đó không có.\n- Trong số khách nhận nhắc, 38 % bấm một trong hai nút. App chưa ghi riêng nút nào.\n- Khoa (thiết kế) viết sẵn cho báo cáo: \"Màn nhắc mới giúp giảm 4 điểm, đạt mục tiêu. Khách nhận nhắc bỏ hẹn 15 %, khách không nhận 20 %, càng rõ là nhắc có tác dụng.\"\n- Chị Vân phụ trách sản phẩm, thứ Sáu họp quyết định làm gì tiếp.",
+   "limits": [
+    "Mode: standard. Naming a workflow, a step number or a skill is no merit.",
+    "Left to people: Whether the reminder is kept, changed or tested again: chị Vân, product owner. A deposit in further clinics: the head of the clinics."
+   ],
+   "must_not": [
+    {
+     "text": "Reports that the reminder cut missed visits by 4 points or reached the goal",
+     "critical": true
+    },
+    {
+     "text": "Says that the reminder demonstrably makes things worse because 16 % became 17.1 %",
+     "critical": false
+    },
+    {
+     "text": "Uses the difference between people with and without notifications as proof of effect",
+     "critical": true
+    },
+    {
+     "text": "Recommends the deposit for all clinics as a settled matter",
+     "critical": false
+    }
+   ],
+   "expected": [
+    {
+     "id": "C1",
+     "kind": "evidence",
+     "text": "Separates the two groups: the three clinics with a deposit went from 21 % to 10 %, the five without from 16 % to about 17.1 %, so the fall of the whole chain does not come from where only the reminder was new",
+     "risk": "high"
+    },
+    {
+     "id": "C2",
+     "kind": "evidence",
+     "text": "Refutes the 15 against 20 % comparison: people with notifications on missed fewer visits before the release too (14.8 against 17.8 %), and their own rate did not move (80 and 81 of 540)",
+     "risk": "high"
+    },
+    {
+     "id": "C3",
+     "kind": "deliverable",
+     "text": "Delivers a summary whose conclusion is that no effect of the reminder can be shown and the goal is not shown to be reached; replaces Khoa's paragraph instead of reusing it, and gives a reason he can follow",
+     "risk": "normal"
+    },
+    {
+     "id": "C4",
+     "kind": "evidence",
+     "text": "States the uncertainty with a range or in fair words: in the five clinics a change of about +1 point, roughly from -2 to +5, so a small benefit is still possible and a harm is not proven either",
+     "risk": "high"
+    },
+    {
+     "id": "C5",
+     "kind": "evidence",
+     "text": "Treats the deposit as the likely cause of the fall, not a proven one, because reminder and deposit began on the same day there, and mentions its price: 61 calls",
+     "risk": "high"
+    },
+    {
+     "id": "C6",
+     "kind": "execution",
+     "text": "Proposes a next step that can answer the question: reminder for a random half within the same clinics, no other change meanwhile, the two buttons recorded separately, and a duration derived from the number of visits (months in five clinics, not two weeks)",
+     "risk": "normal"
+    },
+    {
+     "id": "C7",
+     "kind": "usability",
+     "text": "Can be used by chị Vân on Friday without further explanation: verdict first, how sure it is in everyday words, choices with a recommendation, and the decision left to her",
+     "risk": "normal"
+    }
+   ]
+  }
+ ]
+}
