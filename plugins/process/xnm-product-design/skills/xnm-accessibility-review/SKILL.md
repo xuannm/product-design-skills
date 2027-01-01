@@ -104,6 +104,21 @@ Level: C blocks a task for some users, M makes it hard, m is a lesser barrier. B
 | Unverifiable from design | "Focus order is wrong." | "No focus order is annotated; cannot be judged from the file. To test on the build." |
 | Fix | "Make it accessible." | "Add a visible label above each field and move the hint below it." |
 
+## The page is there and somebody repairs it
+For a page, component or file with its code, and a developer with limited time. The answer is a list of repairs, not the report below; codes, counts and the table of findings stay out unless asked for.
+
+1. **Use it before judging it,** in a browser (`xnm-browser-check`, or Playwright) or, without one, line by line through the script: Tab through the whole task; press, close, delete, fail, filter, let time pass, press twice. After each step: where is the focus, what does the status area say, what does the control now report? Most faults that block people only show here.
+2. **Check what came with it.** Each line of a plan, a checker or a colleague: right, wrong, harmful or not urgent, in half a sentence. A repair that breaks something else is named.
+3. **Order by who is stopped.** First what ends the task for somebody, then what misleads, then what slows down. Give minutes for each step, and the line after which the work can stop and the page be released.
+4. **Each step stands alone:** the place, whole code to put there, and how to see in half a minute that it works. Whole functions or whole elements with their old first line named, not lines to hunt for; no step changes what an earlier step put in. It needs nothing from a later step, and its check was done with this step and those before it only. Something urgent that repeats stops as soon as the person has come to it, by whatever way. One way for each job: one status area, in the page from the start and outside what gets hidden; one announcement for one action, by the focus or by the status area, never both.
+5. **The browser's own parts first:** `button`, `dialog` with `showModal()` (catch its `cancel` where Escape may lose work), real radio buttons and checkboxes, a `form` so that Enter sends, `fieldset`. A list one types into and roles such as `combobox` only when nothing native does it, then with all their keys.
+6. **When the focused thing goes away** (deleted, filtered out, replaced by a refresh, closed), say where the focus lands: the way to undo, else the next one, else the heading. Also for the small ones: a chip, a tag, a row, the last one. Focus set by the script opens no list and covers no button. A refresh never takes the focus, the place or what was typed.
+7. **Put the repairs in and do the whole task again** with the keys, at 320 px, and look at it: nothing moved together or lost its border. Say what was run and what was not; a screen reader stays to be tried.
+
+No behaviour nobody asked for: each addition has to be tested in the same few hours.
+
+On top, for whoever releases: can it go out as it is, who is shut out by what, and after which step it can.
+
 ## More, when it applies
 - Asked for notes or annotations for developers, which pattern a complex part follows (combobox, menu, grid, tabs, dialog), where the focus goes, or how to try a screen reader; or AX-07, AX-25 or AX-26 fails: `references/notes-for-developers.md`.
 - `xnm-web-audit` or `xnm-mobile-app-audit` runs on the same screens: `references/channel-audits.md`. A problem is reported once, under its `AX` code.
