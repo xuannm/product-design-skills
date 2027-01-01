@@ -6,7 +6,7 @@ For the results of a review, an audit or a comparison of two design files that g
 
 ## The way
 1. Finish the review first: findings proved, joined, weighed. The deck invents nothing and repeats no list.
-2. `python scripts/review_deck.py example deck.json`, then replace every word of the example by the content, in the language of the reader, `words` too. Leave out pages that have nothing to say; repeat `screen`, `table` and `part` as often as needed.
+2. `python scripts/review_deck.py example deck.json`, then replace every word of the example by the content, in the language of the document (English, unless the project is set up in another language or the user names one), `words` too. Leave out pages that have nothing to say; repeat `screen`, `table` and `part` as often as needed.
 3. Screens: `node` is the ID of a frame in the same file, which is copied at the right size; `hash` is the picture of a screen from another file, uploaded before with the tool that uploads pictures. `marks` and `pins` are places from 0 to 1.
 4. `check` until nothing is found that is not meant. `build`, then run each part in order with the tool that runs code in a Figma file, on a new page. Nothing that is there is changed.
 5. **Look at every page** as a picture: covered words, marks beside their place, empty halves. Then hand over the link and two sentences.
@@ -32,6 +32,7 @@ Which form for a finding: a rule is missing → `screen` with `gap` · one step 
 - **The title is the finding,** one sentence a colleague would say: "One tap gives a reserved book away", not "Return flow issue".
 - **Full sentences, short ones:** who does what, what happens, whom it troubles. No notes, no word-by-word translation, the same word for the same thing on every page. Read each line aloud once.
 - **Nobody asks "where is that?"** Each finding names its place as people see it in the file ("Flow v1.2 › Loans › Extend") and this name is a link that opens it: `links` beside the label, `from` under each statement, the column "Open in Figma" in the list. An ID of a frame is no place; nobody can look it up.
+- **A page put into another language is looked at again:** longer words make a label run into the link beside it and a line run out of its box. Look for texts that touch each other or the edge.
 - **Quote, do not describe:** the words of the source in quotation marks, in its language, with what they mean for the reader. "The change log says the opposite" tells nobody anything; "Extend removed" does.
 - **Say what the document does not say as such:** "The flow does not say what the app checks first." Missing is not wrong.
 - Under a picture stands what one sees there; beside it what is wrong and what would be right; below it who has to add what.

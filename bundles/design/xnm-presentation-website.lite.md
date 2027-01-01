@@ -20,6 +20,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 
 ## The answer
 - **Conclusion first**, then evidence, what to decide and who decides, next step, in the user's language. A decider gets verdict, risk, choice; a designer what, where, why; a builder values, states, criteria. Findings and levels stay the same.
+- **Documents and files in English,** also when the talk is in another language, unless the project is set up in another one (its instructions, template or present documents) or the user names one; an existing file keeps its language. The reply stays in the user's language; quotes, product texts and what participants read keep theirs.
 - **Depth:** once picked, named or handed over it holds; never ask again. None yet, and it is a screen, a document or more: one question to click (`depth.md` of `xnm`), then wait. Quick: what matters most. Standard: all main points, serious ones checked again. Deep: every case, state, source; advised where an error harms people, rights, privacy, money or data, for many linked parts, before a release or handover. One element, "you choose", nobody there: take your own advice. Risks get a close look at every depth.
 - **Pictures** of a design only where looks decide. None wanted: none, and no judgement of looks.
 - **Short:** each thing once, nothing nobody asked for, no empty parts of a template.
@@ -418,7 +419,7 @@ html{--mark-1:var(--accent0);--mark-2:color-mix(in srgb,var(--accent0) 48%,#7fe0
 
 # A report as a website
 
-For whatever people read by themselves and decide on: a review, an audit, results of a study, a comparison, an analysis, a plan, the state of a project. It looks like a website: logo at the top left, title, **language switch at the top right** (the language of the reader, then English) and light or dark beside it, as icons, **menu on the left**, one section at a time, top bar and footer that stay in place and carry a light tone of their own. The footer names author, version, created and changed. One file, nothing from the network.
+For whatever people read by themselves and decide on: a review, an audit, results of a study, a comparison, an analysis, a plan, the state of a project. It looks like a website: logo at the top left, title, **language switch at the top right** (the language of the document, English unless the project is set up in another; then a second one the readers use) and light or dark beside it, as icons, **menu on the left**, one section at a time, top bar and footer that stay in place and carry a light tone of their own. The footer names author, version, created and changed. One file, nothing from the network.
 
 ```
 python scripts/report_site.py kinds                                         the kinds and their order
@@ -466,7 +467,7 @@ A reader who stops after any section has understood as much as the time allowed.
 |---|---|
 | `about` | The kind. `review`: the check asks for a screen before and after |
 | `title`, `purpose`, `status` | Name of the paper; who reads it and what they decide afterwards; draft, invented, confidential |
-| `languages`, `labels` | Codes, the reader's language first: `["vi", "en"]`; words of the frame for each: `{"vi": {"author": "..."}}`. `check` lists what is missing |
+| `languages`, `labels` | Codes, the language of the document first: `["en", "vi"]`; words of the frame for each: `{"vi": {"author": "..."}}`. `check` lists what is missing |
 | `company`, `department`, `author`, `version`, `released`, `classification` | Stand in the footer, in one short line: company and department, author, version with the day it was released, and how it may be passed on (`Confidential` unless said otherwise). Ask once for what is missing; never invent a name |
 | `device` | What the screens run on: `phone`, `tablet`, `laptop`, `monitor`, `browser`, `display` (built in, a vehicle or a kiosk). Draws the device around every picture, a bar with the time above a phone's picture in the colour of the picture (none where the picture is a whole screen already), and covers nothing of it; a single picture can say another one, or `""`. Leave it out when the picture already shows a device or is no screen |
 | `findings` | The one list of everything found: `id`, `level` (`critical`, `major`, `minor`, `best`), `title`, `area`, `theme`, `where`, `problem`, `evidence`, `effect`, `fix`, `confidence`, `code`, and `file` with `marks` |

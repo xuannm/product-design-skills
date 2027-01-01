@@ -27,6 +27,7 @@ INDUSTRY = (
 ANSWER = (
     "- **Conclusion first**, then evidence, what to decide and who decides, next step, in the user's language. A decider gets verdict, risk, "
     "choice; a designer what, where, why; a builder values, states, criteria. Findings and levels stay the same.\n"
+    "- **Documents and files in English,** also when the talk is in another language, unless the project is set up in another one (its instructions, template or present documents) or the user names one; an existing file keeps its language. The reply stays in the user's language; quotes, product texts and what participants read keep theirs.\n"
     "- **Depth:** once picked, named or handed over it holds; never ask again. None yet, and it is a screen, a document or more: one question to "
     "click (`depth.md` of `xnm`), then wait. Quick: what matters most. Standard: all main points, serious ones checked again. Deep: every case, "
     "state, source; advised where an error harms people, rights, privacy, money or data, for many linked parts, before a release or handover. One element, "
@@ -120,7 +121,8 @@ EVIDENCE_SKILLS = {"xnm-review-summary", "xnm-heuristic-evaluation", "xnm-conver
 # The form of a result that people read by themselves. The script and its rules stand with one skill; the order of the sections is the point.
 PAGE = (
     "**More than a short answer is handed over as an HTML report, unasked,** kind `{kind}`, with nothing added for it, and its conclusion in three "
-    "to five lines in the reply. Another place the user picked or named (a design file, Word, slides) holds instead, in the same order. **The order: "
+    "to five lines in the reply. Another place the user picked or named (a design file, Word, slides) holds instead, in the same order; slides and "
+    "design files in the one look of `document-pages.md` of `xnm-figma-production`. **The order: "
     "overview (the answer, key figures, a picture), figures as charts, problems in short, only then the detail**, what next, the full list in an "
     "appendix. Never a row of findings first; a template below says what belongs in, not in which order. Before the first line read `report.md` in the "
     "references of `xnm-presentation-website`; build with its `report_site.py` (`start`, `check` without a fault, `build`), look at it once. In the "

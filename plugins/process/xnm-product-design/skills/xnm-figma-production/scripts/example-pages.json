@@ -1,17 +1,6 @@
 {
  "name": "UX strategy: Greenbox",
  "format": "slide",
- "font": "Inter",
- "colors": {
-  "primary": "#0F4C3A",
-  "tint": "#EAF3EE",
-  "accent": "#E2562B",
-  "ink": "#14211C",
-  "soft": "#56665F",
-  "line": "#CFDCD5",
-  "good": "#1F7A54",
-  "bad": "#B3261E"
- },
  "pages": [
   {
    "kind": "cover",

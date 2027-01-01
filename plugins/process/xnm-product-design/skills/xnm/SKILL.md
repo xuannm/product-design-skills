@@ -109,6 +109,7 @@ The user's word decides: `--quick`, "just the main problems", "for a meeting thi
 - Load the chosen skill and follow it; no step is improvised when a skill exists. Several skills give **one result**, each problem once: `references/cases.md`.
 - Only installed skills are used; a missing one is named as missing, and none is said to have run when it did not. A step whose input does not exist yet is not run: no participant, quote or measurement is invented.
 - Facts, inferences and points to verify stay apart. A rule is named as law, standard, company rule or advice. Report risks, never a verdict that something complies.
+- Documents and files in English, unless the project is set up in another language or the user names one; the reply stays in the user's.
 - The user's language, the result first, **XNM Design** and the skill that ran in a compact line; in longer work also at its start and at each change of skill ("Running: ..."). No plan, method or stock closing line unless asked. A skill with a table "Must be loaded" hands it over filled in. A named reader changes order, length and words, never the findings; a role is no right to approve.
 - Close with one next step as a sentence the user can send back, usually: findings → the flow → its missing cases → the design → a review → the first three repairs → the specification → the check before developers get it → the comparison of the build. None for a bare result.
 - **Problems before plans:** a schedule, a date or a share of work is written only when asked for and with the dates the team gave.

@@ -20,6 +20,10 @@ The menu follows the work of a design team, and a topic is led to its released d
 ### Pages and decks, from what the author remarked on results
 
 - **The results of a review go into Figma with one script and one look:** `review_deck.py` builds cover, conclusion, overview, findings in six forms, questions, ideas, limits and the full list; `review-deck.md` says how each page is written. A team sets its own colours, faces, logo and mark.
+- **A record of use on a real job** in `evals/results/2027-01-02-in-use`: 20 remarks of a person, what became of them, and what this does not show. Nothing of the job itself.
+- **Documents in English:** files and documents are written in English, also when the talk is in another language, unless the project is set up in another language or the user names one. The reply stays in the user's language.
+- **After a translation** of a page: look for texts that touch or leave their box.
+- **One look for every deck,** whatever skill it comes from and whatever it is made with: `pages.py`, `slide-style.md` of the benchmark and the results of every other skill. In charts the one thing that counts has the main colour, the rest is grey.
 - **Cover:** the only page filled with the main colour; title large and medium, cards for author and approver with name, role and department, a dashed place for the logo.
 - **A page that opens a part:** light ground, a very large number, a title that cannot be missed, what the part holds with page numbers.
 - **Pages:** at least 1080 high, higher when the content needs it, all of one width, 72 free at each side.

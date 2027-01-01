@@ -57,6 +57,9 @@ A new case must be able to separate the set-ups. Before it is committed it is ru
 
 Each input file describes a design with known problems placed in it, and one or two things that are fine, so that a result is marked down for a false alarm as well as for a miss. A statement whose file name starts with `convention-` asks for something only the library defines (a pack named, a code, a level word); leave those out when comparing with and without the library.
 
+## Looked at by a person on a real job
+[One job in January 2027](results/2027-01-02-in-use/README.md): a design review handed over as a deck, 20 remarks by the author of this library pinned to its pages, and the rules they led to. It is about how results are told, not whether findings are right, and the author is not an independent judge. No class changes through it.
+
 ## Other evals in this folder
 - `triggering.json`: 46 requests, each with the skill an assistant should pick and the neighbouring skill it should not. They cover the skills that are easy to confuse. A case passes when `expect` is chosen and `not` is not.
 - `scripts/run_script_evals.py`: runs the scripts that ship inside skills on fixed inputs and checks the results. A machine grades these; run `python evals/scripts/run_script_evals.py`. Scripts covered:
@@ -83,8 +86,8 @@ One kind says nothing about another. A result names its kind.
 | Choice of the skill | an assistant takes the fitting skill and does not write unasked | [ask](ask/README.md) | run by hand, [results](#results) |
 | Text results | what an assistant writes is right and usable | [bench](bench/README.md), [workflows](workflows/README.md) | run by hand, [results](#results) |
 | Pictures | what is built looks and behaves right | [visual](visual/README.md), [browser](browser/README.md) | run by hand, [results](#results) |
-| Real tools | something was written into a real Figma file or another tool | [figma](figma/README.md) | NOT RUN |
-| People | designers or users judge it | [human review](human-review/PROTOCOL.md) | NOT RUN |
+| Real tools | something was written into a real Figma file or another tool | [figma](figma/README.md) | Cases NOT RUN. In use: decks were written into Figma files with the scripts, [one job](results/2027-01-02-in-use/README.md) |
+| People | designers or users judge it | [human review](human-review/PROTOCOL.md) | Protocol NOT RUN, no independent person yet. In use: 20 remarks by the author on [one job](results/2027-01-02-in-use/README.md) |
 
 States: PASSED, FAILED, SKIPPED (part of a check could not be done here), NOT RUN (it could be done, nobody has), NOT APPLICABLE (this library holds nothing of the kind). A check of the form of cases that passes is never a result of the cases.
 
