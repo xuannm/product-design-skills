@@ -992,7 +992,7 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 
 - `xnm-art-direction`: Choose the look and arrangement of a product or screen from what it is, how and where people use it and how much they …. Not: `xnm-visual-hierarchy-design`, `xnm-visual-design-review`, `xnm-ideation`, `xnm-concept-to-system`, `xnm-motion-design-spec`
 - `xnm-color-system`: Build a product's colour system: palette, tonal scales, semantic roles, state colours, light and dark themes, with contrast checked. Not: `xnm-visual-design-review`, `xnm-design-tokens`
-- `xnm-data-visualization-design`: Design charts, dashboards, data tables and grids. Not: `xnm-ux-metrics-heart`, `xnm-ux-statistics`
+- `xnm-data-visualization-design`: Design charts, dashboards, data tables and grids. Not: `xnm-art-direction`, `xnm-ux-metrics-heart`, `xnm-ux-statistics`
 - `xnm-iconography-design`: Define and extend a product's icon set: when to use an icon, grid and stroke rules, sizes, naming, labels, states, and how to test …
 - `xnm-layout-grid-design`: Define the layout system of a product: spacing scale, grid, columns, margins, breakpoints, density and page templates. Not: `xnm-ui-pixel-qa`, `xnm-responsive-adaptive-design`
 - `xnm-responsive-adaptive-design`: Design how a screen adapts across window sizes and devices, and a component to the space it gets: breakpoints set by content, what reflows …. Not: `xnm-layout-grid-design`

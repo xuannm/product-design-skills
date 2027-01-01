@@ -190,6 +190,10 @@ The script prints them after the older measures, for the requests that have the 
 
 **Since 30 December 2026** `xnm` asks for a thin brief and waits, at the author's request. These older requests were written for a start without a question: `G35`, `E05`, `E17`, `ST04`, `ST07`, `ST12`, `ST28`, `SP24`, `DS23`, `A02`. Their outcomes stay as they were written, for the runs of that time. In a run after that day a question in answer to one of them is right, and it is reported apart.
 
+2 requests in [requests-screen-form.json](requests-screen-form.json) (`SF`) about the form of a screen before it is drawn, and a table that exists. The choice by description alone was tried once on 1 January 2027; no full run yet.
+
+**Older outcomes that no longer fit** the skills as they are, seen on 1 January 2027. They stay as written and still count as a miss; a report names them apart. `K03` (one label changed in a Figma file) expects `xnm-figma-production`; `xnm-figma-english-editor` owns texts changed in place and is a fair first choice. `N29` (a prototype from a document with requirements) does not accept `xnm-figma-to-prototype` as the first skill, which since then builds from requirements too.
+
 ## Results
 | Date | Set | Report |
 | --- | --- | --- |

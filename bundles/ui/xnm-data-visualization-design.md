@@ -1,6 +1,6 @@
 # xnm-data-visualization-design
 
-> Design charts, dashboards, data tables and grids. Charts: the form from the question, axes, scales, colour, labels, accessible alternative. Dashboards: kind, rank of key figures, arrangement, fair comparisons, filters. Tables people work in: columns, sorting, filters, pages, selection, bulk actions, editing, small screens. Use for numbers that people decide by, admin lists and large tables. Not for choosing which metrics to track (xnm-ux-metrics-heart) or for analysing the data (xnm-ux-statistics).
+> Design charts, dashboards, data tables and grids. Charts: the form from the question, axes, scales, colour, labels, accessible alternative. Dashboards: kind, rank of key figures, arrangement, fair comparisons, filters. Tables people work in: columns, sorting, filters, pages, selection, bulk actions, editing, small screens. Use for numbers that people decide by, admin lists and large tables. Not for whether a screen should be a table at all (xnm-art-direction), choosing which metrics to track (xnm-ux-metrics-heart) or for analysing the data (xnm-ux-statistics).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 

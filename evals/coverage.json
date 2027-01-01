@@ -864,7 +864,7 @@
   "profile": "E",
   "case_folders": 0,
   "bench_cases": 0,
-  "routing_requests": 19,
+  "routing_requests": 20,
   "runs_stored": 0,
   "configurations": [],
   "class": "Not evaluated",
@@ -893,7 +893,7 @@
   "profile": "E",
   "case_folders": 0,
   "bench_cases": 5,
-  "routing_requests": 24,
+  "routing_requests": 25,
   "runs_stored": 10,
   "configurations": [
    "explicit",

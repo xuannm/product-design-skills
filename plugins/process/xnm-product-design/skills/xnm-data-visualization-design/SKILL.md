@@ -1,6 +1,6 @@
 ---
 name: xnm-data-visualization-design
-description: "Design charts, dashboards, data tables and grids. Charts: the form from the question, axes, scales, colour, labels, accessible alternative. Dashboards: kind, rank of key figures, arrangement, fair comparisons, filters. Tables people work in: columns, sorting, filters, pages, selection, bulk actions, editing, small screens. Use for numbers that people decide by, admin lists and large tables. Not for choosing which metrics to track (xnm-ux-metrics-heart) or for analysing the data (xnm-ux-statistics)."
+description: "Design charts, dashboards, data tables and grids. Charts: the form from the question, axes, scales, colour, labels, accessible alternative. Dashboards: kind, rank of key figures, arrangement, fair comparisons, filters. Tables people work in: columns, sorting, filters, pages, selection, bulk actions, editing, small screens. Use for numbers that people decide by, admin lists and large tables. Not for whether a screen should be a table at all (xnm-art-direction), choosing which metrics to track (xnm-ux-metrics-heart) or for analysing the data (xnm-ux-statistics)."
 user-invocable: false
 ---
 
