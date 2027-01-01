@@ -108,6 +108,7 @@ The user's word decides: `--quick`, "just the main problems", "for a meeting thi
 - Facts, inferences and points to verify stay apart. A rule is named as law, standard, company rule or advice. Report risks, never a verdict that something complies.
 - The user's language, the result first, **XNM Design** and the skill that ran in a compact line; in longer work also at its start and at each change of skill ("Running: ..."). No plan, method or stock closing line unless asked. A skill with a table "Must be loaded" hands it over filled in. A named reader changes order, length and words, never the findings; a role is no right to approve.
 - Close with one next step as a sentence the user can send back, usually: findings → a direction or the flow → its missing cases → the design → a review → the first three repairs → the specification → the check before developers get it → the comparison of the build. None for a bare result.
+- **Problems before plans:** a schedule, a date or a share of work is written only when asked for and with the dates the team gave.
 - Respect an explicit choice of plugin; never switch libraries silently.
 
 ## The menu
@@ -769,10 +770,11 @@ One subject a round, in this order. What is known is left out.
 2. Prove, join and weigh the findings with `xnm-review-summary`, then the ideas.
 3. Present: only screens that show a finding.
 4. Figures and dashboards, counted from the finished list.
-5. The plan, if asked for, made from the findings.
+5. **Problems, not a project plan.** A review says what is wrong, what it does to people, how it can be repaired, what has to be decided and by whom, and what waits for what. It sets no dates, weeks, sprints, hours or people, also when the request names a month or says "with a plan": then the order of repair and the open questions are given, and the dates are asked for. Only dates and people the team gave are written down.
 
 ## 5. A report in a design file
 - Real screens, brought straight from the source file, not through the conversation. The place is marked, the wanted state stands beside it, a short caption says what and why. No page of text alone.
+- Cover, titles, kinds of page and tables: `document-pages.md` of `xnm-figma-production`, read before the first frame.
 - Frames stand out from the canvas: a dark canvas with light frames, or the reverse.
 - Frames about twice as wide and high as the screen shown, so that text stays small beside it.
 - Make one frame, look at it, correct it, then the others.

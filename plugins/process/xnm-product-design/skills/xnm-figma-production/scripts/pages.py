@@ -14,7 +14,8 @@ HERE, SIZE = pathlib.Path(__file__).resolve().parent, 46000                     
 NEEDS = {"cover": (), "statement": ("text",), "bars": ("items",), "line": ("x", "series"), "map": ("x", "y", "points"), "canvas": ("factors", "series"), "targets": ("items",), "tradeoffs": ("items",), "cards": ("items",),
          "choice": ("yes", "no"), "roadmap": ("lanes",), "tree": ("root", "branches"), "quote": ("text", "who"), "picture": ("caption", "points"), "compare": ("before", "after"), "table": ("head", "rows"), "journey": ("phases",), "blueprint": ("steps",)}
 MOST = {"bars": ("items", 8, 12), "targets": ("items", 4, 6), "tradeoffs": ("items", 4, 6), "cards": ("items", 4, 4), "roadmap": ("lanes", 4, 3), "tree": ("branches", 5, 3), "table": ("rows", 6, 10), "journey": ("phases", 5, 3), "blueprint": ("steps", 5, 3)}   # list, most on a slide, most on an A4 page
-ROOMY = {"table": 14, "bars": 12, "cards": 5}                                      # a report has small letters: more entries on a page
+ROOMY = {"table": 60, "bars": 12, "cards": 5}                                      # a report page grows with its content: a table stays whole
+ROLES = ("finding", "question", "idea", "limit")                                  # the kinds of page that are told apart at a glance
 FIELDS = {"bars": ("items", ("label", "value")), "targets": ("items", ("label", "from", "to")), "tradeoffs": ("items", ("left", "right", "at")), "cards": ("items", ("title",)), "roadmap": ("lanes", ("name", "items")), "tree": ("branches", ("label",)),
           "journey": ("phases", ("name", "feels")), "blueprint": ("steps", ("name",)), "map": ("points", ("name", "x", "y")), "line": ("series", ("name", "values")), "canvas": ("series", ("name", "values"))}
 CELL = {"journey": 14, "blueprint": 11, "table": 12, "tree": 9, "roadmap": 14, "cards": 24}                             # most words in one cell
@@ -43,7 +44,7 @@ def valid(d):
     if not isinstance(d, dict) or not d.get("name") or not isinstance(d.get("pages"), list) or not d["pages"]:
         raise Wrong('the file needs "name" and a list "pages"')
     if d.setdefault("format", "report") not in ("report", "slide", "a4"):
-        raise Wrong('format is "report" (1920 x 1080, small letters), "slide" (1920 x 1080, projected) or "a4" (1240 x 1754)')
+        raise Wrong('format is "report" (1920 wide, at least 1080 high), "slide" (1920 x 1080, projected) or "a4" (1240 x 1754)')
     for i, p in enumerate(d["pages"], 1):
         more = p.get("also", []) if isinstance(p, dict) else []
         if more and (d["format"] != "a4" or not isinstance(more, list) or len(more) > 2 or p.get("kind") == "cover"):
@@ -57,6 +58,8 @@ def valid(d):
         for k in ("title",) + NEEDS[kind]:
             if not p.get(k):
                 raise Wrong('page %d (%s): "%s" is missing' % (i, kind, k))
+        if p.get("role") not in (None,) + ROLES:
+            raise Wrong('page %d: role is one of %s' % (i, ", ".join(ROLES)))
         if kind in FIELDS:
             name, need = FIELDS[kind]
             for x in p[name]:
@@ -107,7 +110,7 @@ def texts(x, key=""):
     """(name of the field, text) of everything that is read on a page"""
     if isinstance(x, dict):
         for k, v in x.items():
-            if k not in ("kind", "also", "source", "icon", "touch", "fail", "wait", "basis", "unit", "node"):
+            if k not in ("kind", "also", "source", "icon", "touch", "fail", "wait", "basis", "unit", "node", "role"):
                 yield from texts(v, k)
     elif isinstance(x, list):
         for v in x:
@@ -126,7 +129,7 @@ def check(d):
         if count(p["title"]) > 16:
             say(i, "PAG-02", "title with %d words; 16 at most, one statement" % count(p["title"]))
         limit, total = {"journey": 170, "blueprint": 170, "table": 130, "tree": 110, "roadmap": 110}.get(kind, 85) * {"a4": 1.3, "report": 2.2}.get(d["format"], 1), sum(count(t) for k, t in all_text if t != p["title"])
-        if total > limit:
+        if total > limit and not (kind == "table" and d["format"] == "report"):
             say(i, "PAG-03", "%d words beside the title; about %d fit and are read" % (total, limit))
         cell = CELL.get(kind, 0) * (2 if d["format"] == "report" else 1)
         if cell:
@@ -153,6 +156,13 @@ def check(d):
         if kind == "journey" and any(x.get("basis") not in ("researched", "assumed") for x in p["phases"]):
             say(i, "PAG-05", "a phase does not say whether it is researched or assumed")
     inner = [p for _, p, _ in flat if p["kind"] != "cover"]
+    for i in range(2, len(pages)):
+        if pages[i]["kind"] == pages[i - 1]["kind"] == pages[i - 2]["kind"]:
+            say(i + 1, "PAG-12", "the third page in a row of the kind %s; show this one in another way" % pages[i]["kind"])
+    if d.get("about") == "review":
+        for i, p, _ in flat:
+            if p["kind"] != "cover" and not (p.get("role") or p.get("label")):
+                say(i, "PAG-11", "neither role nor label: nobody sees at once whether it is a finding, a question, an idea or a limit")
     tables, pictured = sum(p["kind"] == "table" for p in inner), sum(p["kind"] in PICTURED for p in inner)
     if tables > 1 and tables * 5 > len(inner):
         say(0, "PAG-04", "%d of %d pages are tables; one in five at most" % (tables, len(inner)))
@@ -206,7 +216,7 @@ def main():
         found = check(d)
         for x in found:
             print("%s  %s  %s" % (x["code"], "page %d" % x["page"] if x["page"] else "document", x["finding"]))
-        print("%d pages, %s: %s" % (len(d["pages"]), {"slide": "1920 x 1080, projected", "report": "1920 x 1080, report", "a4": "1240 x 1754"}[d["format"]], "%d findings" % len(found) if found else "no finding"))
+        print("%d pages, %s: %s" % (len(d["pages"]), {"slide": "1920 x 1080, projected", "report": "1920 wide, report", "a4": "1240 x 1754"}[d["format"]], "%d findings" % len(found) if found else "no finding"))
         if a.job == "build":
             folder = a.out or a.file.with_suffix("")
             folder.mkdir(parents=True, exist_ok=True)

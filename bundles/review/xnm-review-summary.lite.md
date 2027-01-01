@@ -311,7 +311,7 @@ Channel · Industry · Stage · Market · Skills run: <list> · Skills skipped a
 Summary: Critical <n> · Major <n> · Minor <n> · To verify <n>
 ## The solution: serves the goal? what can go? keep · change one part · think again, and why (deep, or when asked)
 ## What lies behind it (cause, layer, findings, for and against, how sure, cheapest check)
-## Improvements in order (safety and legal first; at most 5; change at the cause, what it resolves, impact, effort as an estimate, quick repair)
+## Improvements in order (safety and legal first; at most 5; change at the cause, what it resolves, impact, what waits for it, quick repair; no dates, no hours)
 ## Findings by screen (standard table)
 ## What works well
 ## Against the previous run (if any)

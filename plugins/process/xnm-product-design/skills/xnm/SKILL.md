@@ -105,6 +105,7 @@ The user's word decides: `--quick`, "just the main problems", "for a meeting thi
 - Facts, inferences and points to verify stay apart. A rule is named as law, standard, company rule or advice. Report risks, never a verdict that something complies.
 - The user's language, the result first, **XNM Design** and the skill that ran in a compact line; in longer work also at its start and at each change of skill ("Running: ..."). No plan, method or stock closing line unless asked. A skill with a table "Must be loaded" hands it over filled in. A named reader changes order, length and words, never the findings; a role is no right to approve.
 - Close with one next step as a sentence the user can send back, usually: findings → a direction or the flow → its missing cases → the design → a review → the first three repairs → the specification → the check before developers get it → the comparison of the build. None for a bare result.
+- **Problems before plans:** a schedule, a date or a share of work is written only when asked for and with the dates the team gave.
 - Respect an explicit choice of plugin; never switch libraries silently.
 
 ## The menu

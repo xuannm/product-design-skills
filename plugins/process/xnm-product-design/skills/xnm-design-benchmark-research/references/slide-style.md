@@ -17,7 +17,7 @@ Never write the user's template link, colour values or brand name into any file 
 ## Logo
 
 - Use only a logo that exists in the template. Do not redraw it, rebuild it from shapes or text, or take an image from the web.
-- No logo in the template, or no template: place no logo.
+- No logo in the template, or no template: a dashed box "LOGO" on the cover marks the place; the team fills it in or takes it away.
 
 ## Layout
 
@@ -37,7 +37,7 @@ Show the screen, the flow or the chart, and say in one line what it shows. Table
 - Recommendations: one card each, with the screen it is taken from or a sketch; the table (recommendation | grounds | priority Must/Should/Could) in the appendix.
 - Risks and open questions: table (item | impact | who answers).
 
-Table style: header row in the primary colour with contrasting text; body rows alternating white and a light tint; thin horizontal rules, no vertical rules; at most 6 rows × 6 columns per slide, split beyond that.
+Table style: header row in the primary colour with contrasting text; body rows alternating white and a light tint; thin light lines between rows and between columns; at most 6 rows × 6 columns per slide, split beyond that.
 
 Semantic colours are used only in the score matrix and labels: good (green), medium (amber), poor (red). Always pair them with a number or word; never convey meaning by colour alone.
 

@@ -8,7 +8,8 @@ const frames = IDS.length ? await Promise.all(IDS.map(i => figma.getNodeByIdAsyn
 for (const f of frames) {
   if (!f || !('findAllWithCriteria' in f)) { out.push({name: String(f && f.name), finding: 'not found or no frame'}); continue; }
   const tall = f.height > f.width, unit = (tall ? 1240 : 1920) / f.width, long = f.height / f.width, say = [];     // letters are compared as if the page were 1920 or 1240 wide
-  if (long > 1.6) say.push('PAG-01 ' + Math.round(f.width) + ' x ' + Math.round(f.height) + ': ' + (long / 1.414).toFixed(1) + ' A4 pages in one frame; divide it');
+  const whole = READ === 'report' && f.width >= 1900 && f.findOne(n => /^(table|bảng)/i.test(n.name) && n.height > f.height * .6);     // one table may make a report page high
+  if (long > 1.6 && !whole) say.push('PAG-01 ' + Math.round(f.width) + ' x ' + Math.round(f.height) + ': ' + (long / 1.414).toFixed(1) + ' A4 pages in one frame; one subject a page');
   else if (f.width / f.height > 2.4) say.push('PAG-01 ' + (f.width / f.height / 1.778).toFixed(1) + ' slides side by side in one frame; divide it');
   let words = 0, small = 0, least = null, cut = 0, codes = 0, low = 0; const box = f.absoluteBoundingBox;
   const inScreen = n => { for (let q = n.parent; q && q !== f; q = q.parent) if (q.name.startsWith('Screen: ')) return true; return false; };

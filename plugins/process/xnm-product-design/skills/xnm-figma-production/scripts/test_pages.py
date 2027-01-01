@@ -48,8 +48,8 @@ class Pages(unittest.TestCase):
                 pages.valid(bad)
 
     def test_review_shows_before_and_after(self):
-        pair = {"kind": "compare", "title": "The skip is found", "before": {"caption": "last line"}, "after": {"caption": "beside the date"}, "points": ["one press"]}
-        table = {"kind": "table", "title": "All", "head": ["a"], "rows": [["x"]]}
+        pair = {"kind": "compare", "title": "The skip is found", "before": {"caption": "last line"}, "after": {"caption": "beside the date"}, "points": ["one press"], "role": "finding"}
+        table = {"kind": "table", "title": "All", "head": ["a"], "rows": [["x"]], "label": "Appendix"}
         self.assertEqual(codes(doc(pair, table, about="review", format="report")), set())
         self.assertIn("PAG-04", codes(doc(table, pair, about="review", format="report")))
         self.assertIn("PAG-08", codes(doc({"kind": "statement", "title": "t", "text": "x"}, about="review", format="report")))
@@ -63,6 +63,21 @@ class Pages(unittest.TestCase):
         self.assertIn("PAG-03", codes(doc(words)))
         self.assertNotIn("PAG-03", codes(doc(words, format="report")))
         self.assertEqual(pages.valid({"name": "T", "pages": [words]})["format"], "report")
+
+    def test_report_page_grows_and_slides_are_divided(self):
+        table = {"kind": "table", "title": "All", "head": ["a", "b"], "rows": [["w " * 8, "x"] for _ in range(30)]}
+        self.assertEqual(len(pages.divide(pages.valid(doc(table, format="report")))["pages"]), 1)
+        self.assertEqual(len(pages.divide(pages.valid(doc(table)))["pages"]), 5)
+        self.assertNotIn("PAG-03", codes(doc(table, format="report")))
+
+    def test_kind_of_page_and_change_of_layout(self):
+        text = {"kind": "statement", "title": "t", "text": "x"}
+        self.assertIn("PAG-11", codes(doc(text, about="review", format="report")))
+        self.assertNotIn("PAG-11", codes(doc(dict(text, role="limit"), about="review", format="report")))
+        self.assertIn("PAG-12", codes(doc(text, text, text)))
+        self.assertNotIn("PAG-12", codes(doc(text, text)))
+        with self.assertRaises(pages.Wrong):
+            pages.valid(doc(dict(text, role="other")))
 
     def test_wrong_files(self):
         for bad in ({}, doc(), doc({"kind": "pie", "title": "t"}), doc({"kind": "bars", "title": "t"}), doc({"kind": "line", "title": "t", "x": ["a", "b"], "series": [{"name": "n", "values": [1]}]}),

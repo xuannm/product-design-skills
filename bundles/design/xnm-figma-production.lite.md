@@ -87,7 +87,7 @@ This skill makes sound layers, not a good screen: that comes from `visual-gate.m
 | FGP-07 | In an existing file only named layers are changed; before and after are compared by reading |
 | FGP-08 | The way back exists before the first change and is told |
 | FGP-09 | Checks that were not run, and tests that were only thought through, are listed as such |
-| FGP-10 | A document stands on pages (1920 × 1080 or A4), never in one long frame; nothing is made smaller than its format says. Flows: one page for each use case, 1920 wide, as high as it needs |
+| FGP-10 | A document stands on pages (1920 × 1080 or A4; a page of a report may be higher, never lower), never in one long frame; nothing is made smaller than its format says. Flows: one page for each use case, 1920 wide, as high as it needs |
 | FGP-11 | A screen that is new or arranged anew is directed and arranged before it is built and goes through the gate after: `visual-gate.md` of `xnm-visual-design-review`; the answer says what ran, or that nothing did |
 | FGP-12 | One theme through a flow, chosen from the scene; the other theme stands as pairs in a part of its own. Before the hand-over the theme (variable mode) of every frame is read and the odd one named |
 | FGP-13 | Every prototype link is read back: which layer carries it, how large it is, where it leads. A link found by its text alone can sit on another layer with the same word |
@@ -228,12 +228,14 @@ A page that is open in a browser is not a connection. Do not write into it by cl
 
 For everything that is read or shown and not built: a strategy, findings, a roadmap, a journey map, a service blueprint, a spec, release notes. Screens of a product are not meant.
 
-A long frame that is scrolled for minutes, with letters of 12, is the usual result when a document is written into Figma without a rule. Nobody can print it, show it or point at "page 4".
+Two usual results are not wanted: one long frame that is scrolled for minutes with letters of 12, and a stack of pages that all look alike, title, table, text. Nobody can point into the first, nobody remembers the second.
+
+**Contents:** Which format · Rules · Cover, title, logo · Four kinds of page, four looks · Which picture · A design review on pages · With the script · A document that is already there · As PDF
 
 ## Which format
 | Format | For | Main text |
 |---|---|---|
-| **report**, 1920 × 1080 | read by each person on a screen, in Figma or as PDF: a design review, findings, a strategy, a spec. **Nothing said: this one** | 16 |
+| **report**, 1920 wide, at least 1080 high, higher when its content needs it | read by each person on a screen, in Figma or as PDF: a design review, findings, a strategy, a spec. **Nothing said: this one** | 16 |
 | **slide**, 1920 × 1080 | shown to a room or in a call, somebody speaks to it | 32 |
 | **A4**, 1240 × 1754 | printed, filed | 32, which is about 15 pt on paper |
 
@@ -242,20 +244,40 @@ The small letters of a report leave room for large pictures, not for more text. 
 ## Rules
 | Code | Rule |
 |---|---|
-| PAG-01 | One format through the whole document. Too much for a page: a further page, never a longer frame |
-| PAG-02 | Letters by format. **Report:** title 32, heads 20, main text and tables 16, source and page number 14. **Slide and A4:** title 52, main text 32, dense cells of a table or a map 24, source and page number 20. If it does not fit, words go or the page is divided. Letters are never made smaller |
+| PAG-01 | One width through the whole document. **A report page is 1080 high and grows when its content needs more; it never shrinks below 1080.** One table stays whole on one page. Pages of one row that end at different heights below 1080 look like a mistake. Slides and A4 have a fixed height; what does not fit goes onto a further page. One subject a page in every format: a high page is no place for a second subject |
+| PAG-02 | Letters by format. **Report:** title 44 under a small label of 20, heads 20, main text and tables 16, source and page number 14. **Slide and A4:** title 52, main text 32, dense cells of a table or a map 24, source and page number 20. If it does not fit, words go or the page is divided. Letters are never made smaller |
 | PAG-03 | One statement a page, and the title says it as a sentence ("Customers leave because of cooking, not because of price"). About 85 words on a slide, 110 on A4, 190 in a report; a map or a blueprint may carry more |
 | PAG-04 | A picture before words: chart, map, journey, tree, screen. A table only where single values are looked up; one page in five at most, and in a review only behind the pictures |
 | PAG-05 | Every number, comparison and quote has its source at the foot. What is assumed says so on the page |
 | PAG-06 | The order leads to a decision: what is asked, why, the choice, what follows. What is not needed for it goes into an appendix |
 | PAG-07 | "It exports as PDF" is said after one export was opened, or it is said that this was not tried |
 | PAG-08 | **A finding stands beside its picture.** Each larger finding of a review has a page with the screen before and after, side by side, the place marked on it, what it does to people and what was changed. A new screen without an old one: the screen, large, and one sentence why |
-| PAG-09 | **The page is used.** Content reaches down to two thirds at least. Emptier: the picture grows, or two pages become one; no text is added to fill it |
+| PAG-09 | **The page is used.** On every page content reaches down to two thirds at least. Emptier: the picture grows, or two pages become one; no text is added to fill it |
 | PAG-10 | **Nobody has to look anything up.** No codes and no numbers of findings in captions, titles or running text ("(findings 6, 10, 15)"). Say the thing itself in words and show it. Numbers and codes stand in the full list at the end |
+| PAG-11 | **What kind of page it is shows before a word is read.** Finding, question, idea and limit each have a label above the title and a look of their own (below). A page whose purpose somebody has to ask about is built anew or goes |
+| PAG-12 | **No two pages in a row with the same layout.** The layout comes from what is said: a gap is a flow with a hole in it, a contradiction two boxes with ≠ between them, a wrong word the word struck out beside the right one, a count a very large number. Picture left and three paragraphs right, page after page, is no design |
+| PAG-13 | **Tables have lines between the columns** as well as between the rows, thin and light, and a head in the main colour. Without them the eye slips into the next column |
+| PAG-14 | **No dates that nobody gave.** No weeks, sprints, hours or people on a page unless they come from the team; what waits for what may stand there, because it is a fact |
 
 **On a wall** letters are read from far away: New York City's guide to slide decks asks for 24 points when a deck is projected, which is 48 px on a page of 1920. Main text of 32 suits a screen, a call and a PDF. For a hall take the large kinds (statement, bars, line, quote, cards), and show a journey map or blueprint one part at a time.
 
-**The look is the team's.** Colours and font come from its design system or its own slide template. Is there a template with pages: fill that one and keep to these rules. The logo goes once into the component `Page foot`, and onto the cover.
+**The look is the team's.** Colours and font come from its design system or its own slide template. Is there a template with pages, or a deck it likes: take over its cover, title, foot, colours and type, never its content, names or logo.
+
+## Cover, title, logo
+- **Cover:** the whole page in the main colour, a very large title (at least twice the title of a page), one line on what it is about, version and date, two cards for author and approver, and one sign for the subject, such as the one number that matters in a circle. Names nobody gave stay `<Name>`.
+- **Title of a page:** a thin bar of the main colour at the top edge, a label in capitals with wide spacing in the main colour, below it the title in bold, 44 or larger. Always in the same place.
+- **Logo:** no file from the team, no logo. A dashed box "LOGO" marks its place on the cover and at the top right. It is one component, so that it is filled in once. Never draw one or take one from the web.
+- **Parts:** from about 12 pages on each part begins with a page in the main colour with its number, very large.
+
+## Four kinds of page, four looks
+| Kind | Seen at once by | Holds |
+|---|---|---|
+| **Finding** | white ground, one large picture or diagram, the place marked | what is wrong, what it does to people, the wanted state beside it |
+| **Question** | tinted ground, numbered cards | the question, who can answer it, what waits for it |
+| **Idea** | a dark ground or a bar in another colour, a small sketch in each card | what gets better; "not tried with people" where that holds |
+| **Limit** | grey ground, dashed frame, a title such as "This report does not say anything about ..." | what was not judged and why. A limit that belongs to one finding stands at that finding instead |
+
+A full-size screen with numbered places early in the document, each number with four words beside it, shows more than a page of totals.
 
 ## Which picture
 | To show | Kind |
@@ -294,6 +316,8 @@ The screens are real: copies of the frames in the file, or exports. The pages ca
 |---|---|
 | Nine pages, eight of them tables | Three pairs of screens, then one table at the end |
 | Under a screen: "Filter improved. (findings 3, 8, 12)" | Under a screen: "The filter stays while the list moves; before, people scrolled back up to change it" |
+| A plan with weeks that nobody asked for | The questions that are open, with what waits for each |
+| Page after page of title, table, text | A cover, a screen with five marked places, a flow with a hole, a list at the end |
 | A table above, the lower half empty | Two screens of 850 wide, two lines under each |
 
 ## With the script
@@ -307,9 +331,9 @@ Run the parts in order in the same file; each is one call. They make a page of t
 
 What comes back as `over` does not fit: shorten or divide and build again. `empty` names pages that are used by less than two thirds. Then **look at every page**: whether a line cuts a word and whether the statement is right is seen, not computed.
 
-`compare` has `before` and `after`, each with `caption` and, best, `node`: the ID of a frame in the same file, which is copied into the page at the right size (the original is not touched). `marks` are places on it from 0 to 1: `{"x": 0.1, "y": 0.2, "w": 0.3, "h": 0.1}`. `points` (three at most) say what it does to people and what changed. `picture` takes `node` and `marks` too. Without `node` a marked empty place is drawn; what comes back as `no_picture` still needs one. `"about": "review"` in the file checks the pages against the order above.
+`compare` has `before` and `after`, each with `caption` and, best, `node`: the ID of a frame in the same file, which is copied into the page at the right size (the original is not touched). `marks` are places on it from 0 to 1: `{"x": 0.1, "y": 0.2, "w": 0.3, "h": 0.1}`. `points` (three at most) say what it does to people and what changed. `picture` takes `node` and `marks` too. Without `node` a marked empty place is drawn; what comes back as `no_picture` still needs one. On any page `label` is the line above the title and `role` its kind: `finding`, `question`, `idea` or `limit`. `"about": "review"` in the file checks the pages against the order above.
 
-**The file:** `name`, `format` (`report`, `slide` or `a4`; without it `report`), `font`, `colors` (`primary`, `tint`, `accent`, `ink`, `soft`, `line`, `good`, `bad`), `words` (the fixed words in the language of the document) and `pages`. Each page has `kind`, `title`, `source` and the fields that the example shows. Lists that are too long are divided evenly. On A4 one or two smaller parts may stand below the first: `"also": [{"kind": "bars", ...}]`.
+**The file:** `name`, `format` (`report`, `slide` or `a4`; without it `report`), `font`, `colors` (`primary`, `tint`, `accent`, `ink`, `soft`, `line`, `good`, `bad`), `words` (the fixed words in the language of the document) and `pages`. Each page has `kind`, `title`, `source` and the fields that the example shows. Lists that are too long are divided evenly; a table in a report stays whole. On A4 one or two smaller parts may stand below the first: `"also": [{"kind": "bars", ...}]`.
 
 **Without a connection that writes:** give the pages as text, title and picture of each, or a deck in the form that was asked for. Do not say that something is in Figma.
 
@@ -1115,7 +1139,8 @@ const frames = IDS.length ? await Promise.all(IDS.map(i => figma.getNodeByIdAsyn
 for (const f of frames) {
   if (!f || !('findAllWithCriteria' in f)) { out.push({name: String(f && f.name), finding: 'not found or no frame'}); continue; }
   const tall = f.height > f.width, unit = (tall ? 1240 : 1920) / f.width, long = f.height / f.width, say = [];     // letters are compared as if the page were 1920 or 1240 wide
-  if (long > 1.6) say.push('PAG-01 ' + Math.round(f.width) + ' x ' + Math.round(f.height) + ': ' + (long / 1.414).toFixed(1) + ' A4 pages in one frame; divide it');
+  const whole = READ === 'report' && f.width >= 1900 && f.findOne(n => /^(table|bảng)/i.test(n.name) && n.height > f.height * .6);     // one table may make a report page high
+  if (long > 1.6 && !whole) say.push('PAG-01 ' + Math.round(f.width) + ' x ' + Math.round(f.height) + ': ' + (long / 1.414).toFixed(1) + ' A4 pages in one frame; one subject a page');
   else if (f.width / f.height > 2.4) say.push('PAG-01 ' + (f.width / f.height / 1.778).toFixed(1) + ' slides side by side in one frame; divide it');
   let words = 0, small = 0, least = null, cut = 0, codes = 0, low = 0; const box = f.absoluteBoundingBox;
   const inScreen = n => { for (let q = n.parent; q && q !== f; q = q.parent) if (q.name.startsWith('Screen: ')) return true; return false; };
@@ -1280,7 +1305,7 @@ return {page: page.id, made, over, missing};
 
 ## File: `scripts/figma_pages.js`
 
-// Builds a document in a Figma design file as pages: 1920 x 1080 (report with small letters, or slides) or 1240 x 1754 (A4). Real layers, colour variables, text styles, one component for the foot.
+// Builds a document in a Figma design file as pages: 1920 wide and at least 1080 high (report), 1920 x 1080 (slides) or 1240 x 1754 (A4). Real layers, colour variables, text styles, one component for the foot.
 // Made ready by pages.py, which puts the content in place of DECK and FROM. Needs a tool that runs code in the file and may write. Writes only into a page of its own.
 const D = /*DECK*/null, FROM = /*FROM*/0;
 const [W, H] = D.format === 'a4' ? [1240, 1754] : [1920, 1080], M = 72, CW = W - 2 * M;
@@ -1290,7 +1315,7 @@ const pick = (...s) => s.find(x => have.includes(x)); const R = pick('Regular', 
 if (!R || !B) throw new Error('The font ' + FAM + ' is not here in regular and bold. Name another in "font".');
 await figma.loadFontAsync({family: FAM, style: R}); await figma.loadFontAsync({family: FAM, style: B});
 const ROLE = {cover: [96, 1], big: [76, 1], title: [52, 1], number: [88, 1], head: [36, 1], body: [32, 0], strong: [32, 1], cell: [24, 0], cellhead: [24, 1], note: [20, 0]};
-if (D.format === 'report') Object.assign(ROLE, {cover: [72, 1], big: [36, 1], title: [32, 1], number: [48, 1], head: [20, 1], body: [16, 0], strong: [16, 1], cell: [16, 0], cellhead: [16, 1], note: [14, 0]});
+if (D.format === 'report') Object.assign(ROLE, {cover: [110, 1], big: [36, 1], title: [44, 1], number: [48, 1], head: [20, 1], body: [16, 0], strong: [16, 1], cell: [16, 0], cellhead: [16, 1], note: [14, 0]});
 const HB = Math.round(ROLE.body[0] * .6);      // half a line of main text
 // page, variables, styles
 let page = figma.root.children.find(p => p.name === D.name);
@@ -1352,7 +1377,7 @@ const KIND = {
   targets(b, h, s) { const n = s.items.length, step = Math.max(180, Math.min(h / n, 270)), p = Plot(b, CW, step * n, 'From today to the target'); s.items.forEach((x, i) => { const y = i * step, m = x.max || 100, w = CW - 40, X = v => 20 + w * v / m, u = x.unit || ''; T(p, x.label, 'strong', {x: 0, y, w: CW}); const ly = y + step * .62; Box(p, 20, ly - 6, w, 12, 'tint', {r: 6, n: 'Scale'}); Box(p, Math.min(X(x.from), X(x.to)), ly - 6, Math.abs(X(x.to) - X(x.from)), 12, 'accent', {r: 6, n: 'Way'}); Dot(p, X(x.from), ly, 34, 'paper', {s: 'primary', sw: 6, n: 'Today'}); Dot(p, X(x.to), ly, 40, 'accent', {n: 'Target'});
     T(p, (D.words?.today || 'today') + ' ' + fmt(x.from) + u, 'cellhead', {x: Math.max(0, Math.min(CW - 260, X(x.from) - 130)), y: ly + 26, w: 260, a: 'CENTER', c: 'primary'}); T(p, fmt(x.to) + u, 'head', {x: Math.max(0, Math.min(CW - 200, X(x.to) - 100)), y: ly - 66, w: 200, a: 'CENTER', c: 'accent'}); }); },
   tradeoffs(b, h, s) { const n = s.items.length, step = Math.max(160, Math.min(h / n, 270)), p = Plot(b, CW, step * n, 'Principles as choices'), w = CW; s.items.forEach((x, i) => { const y = i * step, X = 24 + (w - 48) * x.at; T(p, x.left, 'head', {x: 0, y, w: w / 2 - 20, c: x.at < .5 ? 'primary' : 'soft'}); T(p, x.right, 'head', {x: w / 2 + 20, y, w: w / 2 - 20, a: 'RIGHT', c: x.at > .5 ? 'primary' : 'soft'}); Box(p, 0, y + 60, w, 12, 'tint', {r: 6, n: 'Scale'}); Line(p, w / 2, y + 52, w / 2, y + 80, 'line', {w: 4}); Dot(p, X, y + 66, 44, 'accent', {n: 'Our choice'}); if (x.why) T(p, x.why, 'body', {x: 0, y: y + 98, w, c: 'soft', a: x.at > .5 ? 'RIGHT' : 'LEFT'}); }); },
-  cards(b, h, s) { const r = A(b, tall ? 'V' : 'H', {n: 'Cards', g: 32, grow: 1}); if (!tall) r.counterAxisAlignItems = 'MIN'; const made = s.items.map(x => { const c = A(r, 'V', {n: x.title, g: 18, p: 36, f: 'tint', r: 20, grow: 1}); if (x.number !== undefined) T(c, x.number, 'number', {c: 'accent'}); else Icon(c, x.icon || 'idea', 96, 'accent'); T(c, x.title, 'head', {c: 'primary'}); if (x.text) T(c, x.text, 'body'); return c; }); if (!tall) made.forEach(c => { c.layoutSizingVertical = 'FILL'; }); },
+  cards(b, h, s) { const r = A(b, tall ? 'V' : 'H', {n: 'Cards', g: 32, grow: 1}); if (!tall) r.counterAxisAlignItems = 'MIN'; const made = s.items.map(x => { const c = A(r, 'V', {n: x.title, g: 18, p: 36, f: s.role === 'question' || s.role === 'limit' ? 'paper' : 'tint', r: 20, grow: 1}); if (x.number !== undefined) T(c, x.number, 'number', {c: 'accent'}); else Icon(c, x.icon || 'idea', 96, 'accent'); T(c, x.title, 'head', {c: 'primary'}); if (x.text) T(c, x.text, 'body'); return c; }); if (!tall) made.forEach(c => { c.layoutSizingVertical = 'FILL'; }); },
   choice(b, h, s) { const r = A(b, 'H', {n: 'What we do and leave', g: 40, grow: 1}); for (const [k, i, c, f] of [['yes', 'yes', 'good', s.yes], ['no', 'stop', 'bad', s.no]]) { const q = A(r, 'V', {n: k, g: 26, p: 40, f: 'tint', r: 20, grow: 1}); T(q, s[k + 'Title'] || D.words?.[k] || (k === 'yes' ? 'We do' : 'We do not'), 'head', {c}); for (const t of f) { const l = A(q, 'H', {n: t, g: 22, grow: 1}); Icon(l, i, 40, c); T(l, t, 'body'); } } },
   roadmap(b, h, s) { const n = s.lanes.length, r = A(b, tall ? 'V' : 'H', {n: 'Steps', g: 20, grow: 1}); s.lanes.forEach((x, i) => { const c = A(r, 'V', {n: x.name, g: 20, grow: 1}); const top = A(c, 'H', {n: 'When', g: 16, p: 24, f: i ? (i === n - 1 ? 'soft' : 'primary') : 'accent', r: 12, grow: 1, mid: 1}); T(top, x.name, 'head', {c: 'paper'}); if (i < n - 1) Svg(top, '<path d="M4 12h15M13 6l6 6-6 6"/>', 36, 36, 'paper', {n: 'Arrow'}); for (const t of x.items) { const k = A(c, 'V', {n: t, p: 26, s: 'line', r: 12, grow: 1, f: 'paper'}); T(k, t, 'body'); } }); },
   tree(b, h, s) { const n = s.branches.length, gap = 28, w = cells(n, gap), p = Plot(b, CW, 100, 'Tree'), rw = Math.min(CW * .62, 980); const root = A(p, 'V', {n: 'Goal', p: 28, f: 'primary', r: 16, x: (CW - rw) / 2, y: 0, w: rw}); T(root, s.root, 'head', {c: 'paper', a: 'CENTER'}); let low = 0; const y0 = root.height, y1 = y0 + 64, mid = y0 + 32; Line(p, CW / 2, y0, CW / 2, mid, 'soft', {w: 4}); if (n > 1) Line(p, w / 2, mid, CW - w / 2, mid, 'soft', {w: 4});
@@ -1362,7 +1387,7 @@ const KIND = {
   compare(b, h, s) { const g = 40, w = tall ? CW : cells(2, g), line = ROLE.body[0] * 1.3, text = (s.points || []).length ? line * 2 * s.points.length + 24 : 0, ph = Math.max(160, tall ? (h - text) / 2 - line * 4 : h - text - line * 4), r = A(b, tall ? 'V' : 'H', {n: 'Before and after', g, grow: 1}); if (!tall) r.counterAxisAlignItems = 'MIN';
     for (const [k, c] of [['before', 'bad'], ['after', 'good']]) { const q = A(r, 'V', {n: k, g: 12, grow: 1}); T(q, D.words?.[k] || (k === 'before' ? 'Before' : 'After'), 'head', {c}); Shot(q, w, ph, s[k]); T(q, s[k].caption, 'body'); }
     if (text) { const q = A(b, 'V', {n: 'What it means', g: 10, grow: 1}); s.points.forEach(t => T(q, t, 'body')); } },
-  table(b, h, s) { const t = A(b, 'V', {n: 'Table', g: 0, grow: 1}); [s.head, ...s.rows].forEach((row, i) => { const r = A(t, 'H', {n: i ? 'Row ' + i : 'Head', g: 24, px: 20, py: 18, f: i ? (i % 2 ? 'paper' : 'tint') : 'primary', grow: 1}); row.forEach((x, k) => T(r, x, i && k ? 'cell' : 'cellhead', {c: i ? 'ink' : 'paper'})); }); },
+  table(b, h, s) { const t = A(b, 'V', {n: 'Table', g: 0, grow: 1}); [s.head, ...s.rows].forEach((row, i) => { const r = A(t, 'H', {n: i ? 'Row ' + i : 'Head', g: 24, px: 20, py: 18, f: i ? (i % 2 ? 'paper' : 'tint') : 'primary', grow: 1}); r.itemSpacing = 0; r.paddingLeft = r.paddingRight = r.paddingTop = r.paddingBottom = 0; row.forEach((x, k) => { const c = A(r, 'V', {n: 'Cell', g: 0, px: 20, py: 16, grow: 1, tall: 1}); c.strokes = [C('line')]; c.strokeTopWeight = c.strokeLeftWeight = 0; c.strokeBottomWeight = 1; c.strokeRightWeight = k < row.length - 1 ? 1 : 0; T(c, x, i && k ? 'cell' : 'cellhead', {c: i ? 'ink' : 'paper'}); }); }); },
   journey(b, h, s) { const L = 168, g = 14, n = s.phases.length, w = (CW - L - g * n) / n, p = Plot(b, CW, h, 'Journey map'), X = i => L + g + i * (w + g), wd = Object.assign({does: 'Does', feels: 'Feels', touch: 'Touches', pain: 'Goes wrong', chance: 'Chance', assumed: 'assumed'}, D.words); let y = 0;
     const lab = (t, yy) => T(p, t, 'cellhead', {x: 0, y: yy, w: L - 10, c: 'soft'}); let top = 0; const heads = s.phases.map((x, i) => { const c = A(p, 'V', {n: 'Phase ' + x.name, p: 16, f: 'primary', r: 12, x: X(i), y: 0, w}); T(c, x.name, 'strong', {c: 'paper'}); top = Math.max(top, c.height); return c; }); heads.forEach(c => { c.layoutSizingVertical = 'FIXED'; c.resize(w, top); }); y = top + 14;
     const row = (k, name, role, o = {}) => { if (!s.phases.some(x => x[k])) return; lab(name, y + (o.f ? 14 : 0)); let m = 0; const made = []; s.phases.forEach((x, i) => { if (!x[k]) return; const c = A(p, 'V', {n: name + ': ' + x.name, p: o.f ? 14 : 0, f: o.f, r: 10, x: X(i), y, w, g: 4}); T(c, x[k], role, {c: o.c}); if (o.basis && x.basis === 'assumed') T(c, '(' + wd.assumed + ')', 'note', {c: 'soft'}); made.push(c); m = Math.max(m, c.height); }); if (o.f) made.forEach(c => { c.layoutSizingVertical = 'FIXED'; c.resize(w, m); }); y += m + 16; };
@@ -1374,12 +1399,17 @@ const KIND = {
     rows.forEach(([k, f, c], r) => { T(p, wd[k], 'cellhead', {x: 0, y: y + 14, w: L - 10, c: 'soft'}); let m = least; const made = []; s.steps.forEach((x, i) => { if (!x[k]) return; const q = A(p, 'V', {n: wd[k] + ': ' + x.name, p: 16, g: 8, f, r: 10, s: r ? 0 : 'accent', sw: 4, x: X(i), y, w}); T(q, x[k], 'cell', {c}); const mark = x.fail === k ? wd.fail : x.wait === k ? wd.wait : ''; if (mark) { const z = A(q, 'H', {n: mark, g: 8, px: 10, py: 4, f: x.fail === k ? 'bad' : 'ink', r: 20, mid: 1}); Icon(z, x.fail === k ? 'stop' : 'clock', 22, 'paper'); T(z, mark, 'note', {c: 'paper', hug: 1}); } made.push([q, i]); m = Math.max(m, q.height); });
       made.forEach(([q, i]) => { q.layoutSizingVertical = 'FIXED'; q.resize(w, m); if (r && s.steps[i][rows[r - 1][0]]) { const l = Line(p, X(i) + w / 2, y - 48, X(i) + w / 2, y, 'soft', {w: 4, n: 'Passes on'}); p.insertChild(0, l); } }); y += m; if (r < 3) { Line(p, 0, y + 24, CW, y + 24, r === 1 ? 'ink' : 'soft', {w: r === 1 ? 4 : 2, d: 1, n: wd['l' + (r + 1)]}); const z = A(p, 'H', {n: wd['l' + (r + 1)], px: 8, py: 0, f: 'paper', x: 0, y: y + 11}); T(z, wd['l' + (r + 1)], 'note', {c: 'soft', hug: 1}); y += 48; } }); p.resize(CW, y); }
 };
+const LOOK = {finding: 'primary', question: 'accent', idea: 'good', limit: 'soft'};
+let logo = page.findOne(n => n.type === 'COMPONENT' && n.name === 'Logo place'); if (!logo) { logo = figma.createComponent(); logo.name = 'Logo place'; logo.description = 'Put the logo in here once; every page shows it. Delete it when there is none.'; logo.resize(200, 52); logo.fills = []; page.appendChild(logo); logo.x = -320; logo.y = 120; Box(logo, 1, 1, 198, 50, null, {r: 8, s: 'soft', d: 1, n: 'Frame'}); const t = T(logo, 'LOGO', 'note', {x: 0, y: 14, w: 200, a: 'CENTER', c: 'soft'}); t.name = 'Logo'; }
+const putLogo = (f, x, y) => { const g = logo.createInstance(); f.appendChild(g); g.layoutPositioning = 'ABSOLUTE'; g.x = x; g.y = y; return g; };
 const made = [], report = [], cols4 = D.format === 'a4' ? 5 : 4;
 for (let i = FROM; i < D.pages.length; i++) { if (D.upto !== undefined && i >= D.upto) break; const s = D.pages[i], f = figma.createAutoLayout('VERTICAL'); f.name = String(i + 1).padStart(2, '0') + ' ' + s.title; page.appendChild(f); f.resize(W, H); f.layoutSizingHorizontal = f.layoutSizingVertical = 'FIXED'; f.x = (i % cols4) * (W + 120); f.y = Math.floor(i / cols4) * (H + 160); f.paddingLeft = f.paddingRight = M; f.paddingTop = 64; f.paddingBottom = 40; f.itemSpacing = 36; f.clipsContent = true; f.exportSettings = [{format: 'PDF'}]; made.push(f.id);
-  if (s.kind === 'cover') { f.fills = [C('primary')]; f.primaryAxisAlignItems = 'SPACE_BETWEEN'; f.paddingTop = f.paddingBottom = 110; for (const [d, o] of [[980, .06], [660, .08], [340, .12]]) { const e = figma.createEllipse(); e.resize(d, d); e.fills = [C('paper')]; e.opacity = o; e.name = 'Ring'; f.appendChild(e); e.layoutPositioning = 'ABSOLUTE'; e.x = W - 300 - d / 2; e.y = H * (tall ? .24 : .5) - d / 2; } T(f, s.by || '', 'body', {c: 'paper'}); const c = A(f, 'V', {n: 'Title', g: 32, grow: 1}); Box(c, undefined, undefined, 120, 12, 'accent', {r: 6, n: 'Mark'}); even(T(c, s.title, 'cover', {c: 'paper', w: CW * (tall ? 1 : .72)})); if (s.sub) even(T(c, s.sub, 'head', {c: 'paper', w: CW * (tall ? 1 : .66)})); T(f, s.date || '', 'body', {c: 'paper'}); report.push({page: i + 1, over: 0}); continue; }
-  f.fills = [C('paper')]; T(f, s.title, 'title', {c: 'ink', n: 'Title'}); const b = A(f, 'V', {n: 'Body', g: 40, grow: 1, tall: 1}); const ft = foot.createInstance(); f.appendChild(ft); ft.layoutSizingHorizontal = 'FILL'; ft.setProperties({[prop.find(x => x.startsWith('source'))]: s.source || ' ', [prop.find(x => x.startsWith('page'))]: String(i + 1)}); const more = s.also || [], room = b.height - (s.note ? 60 : 0); KIND[s.kind](b, more.length ? room / (more.length + 1) : room, s); more.forEach((x, n) => { T(b, x.title, 'head', {c: 'ink'}); const left = room - b.children.reduce((q, c) => q + c.height + b.itemSpacing, 0); KIND[x.kind](b, Math.max(120, left / (more.length - n)), x); }); if (s.note) T(b, s.note, 'body', {c: 'soft', n: 'Note'});
+  if (s.kind === 'cover') { f.fills = [C('primary')]; f.primaryAxisAlignItems = 'SPACE_BETWEEN'; f.paddingTop = f.paddingBottom = 110; for (const [d, o] of [[980, .06], [660, .08], [340, .12]]) { const e = figma.createEllipse(); e.resize(d, d); e.fills = [C('paper')]; e.opacity = o; e.name = 'Ring'; f.appendChild(e); e.layoutPositioning = 'ABSOLUTE'; e.x = W - 300 - d / 2; e.y = H * (tall ? .24 : .5) - d / 2; } T(f, s.by || '', 'body', {c: 'paper'}); const c = A(f, 'V', {n: 'Title', g: 32, grow: 1}); Box(c, undefined, undefined, 120, 12, 'accent', {r: 6, n: 'Mark'}); for (const q of putLogo(f, M, 56).findAll(n => 'strokes' in n)) { if (q.type === 'TEXT') q.fills = [C('paper')]; else q.strokes = [C('paper')]; } even(T(c, s.title, 'cover', {c: 'paper', w: CW * (tall ? 1 : .72)})); if (s.sub) even(T(c, s.sub, 'head', {c: 'paper', w: CW * (tall ? 1 : .66)})); T(f, s.date || '', 'body', {c: 'paper'}); report.push({page: i + 1, over: 0}); continue; }
+  f.fills = [C(s.role === 'question' || s.role === 'limit' ? 'tint' : 'paper')]; { const look = LOOK[s.role] || 'primary', top = A(f, 'V', {n: 'Title and label', g: 6, grow: 1}), bar = Box(f, undefined, undefined, W, 8, look, {n: 'Top bar'}); bar.layoutPositioning = 'ABSOLUTE'; bar.x = bar.y = 0; if (s.label) { const l = T(top, String(s.label).toUpperCase(), 'strong', {c: look, n: 'Label'}); l.letterSpacing = {unit: 'PERCENT', value: 10}; } T(top, s.title, 'title', {c: 'ink', n: 'Title', w: CW - (tall ? 0 : 240)}); if (!tall) putLogo(f, W - M - 200, 40); if (s.role === 'limit') { const d = Box(f, undefined, undefined, W - 56, H - 56, null, {r: 20, s: 'soft', sw: 3, d: 1, n: 'Frame of a limit'}); d.layoutPositioning = 'ABSOLUTE'; d.x = d.y = 28; d.constraints = {horizontal: 'STRETCH', vertical: 'STRETCH'}; } } const b = A(f, 'V', {n: 'Body', g: 40, grow: 1, tall: 1}); const ft = foot.createInstance(); f.appendChild(ft); ft.layoutSizingHorizontal = 'FILL'; ft.setProperties({[prop.find(x => x.startsWith('source'))]: s.source || ' ', [prop.find(x => x.startsWith('page'))]: String(i + 1)}); const more = s.also || [], room = b.height - (s.note ? 60 : 0); KIND[s.kind](b, more.length ? room / (more.length + 1) : room, s); more.forEach((x, n) => { T(b, x.title, 'head', {c: 'ink'}); const left = room - b.children.reduce((q, c) => q + c.height + b.itemSpacing, 0); KIND[x.kind](b, Math.max(120, left / (more.length - n)), x); }); if (s.note) T(b, s.note, 'body', {c: 'soft', n: 'Note'});
   if (!tall && !['line', 'map', 'canvas'].includes(s.kind)) b.primaryAxisAlignItems = 'CENTER'; 
-  const used = b.children.reduce((q, c) => q + c.height, 0) + b.itemSpacing * (b.children.length - 1); report.push({page: i + 1, over: Math.max(0, Math.round(used - b.height)), full: Math.round(used / b.height * 100)}); }
+  const used = b.children.reduce((q, c) => q + c.height, 0) + b.itemSpacing * (b.children.length - 1); report.push({page: i + 1, over: Math.max(0, Math.round(used - b.height)), full: Math.round(used / b.height * 100)});
+  if (D.format === 'report' && used > b.height + 2) { report[report.length - 1].over = 0; b.primaryAxisAlignItems = 'MIN'; b.layoutSizingVertical = 'HUG'; f.layoutSizingVertical = 'HUG'; } }     // a page of a report grows, it never gets lower than 1080
+{ const all = page.children.filter(n => n.type === 'FRAME' && /^\d\d+ /.test(n.name)).sort((a, b) => parseInt(a.name) - parseInt(b.name)); let y = 0; for (let i = 0; i < all.length; i += cols4) { const row = all.slice(i, i + cols4); row.forEach((n, k) => { n.x = k * (W + 120); n.y = y; }); y += Math.max(...row.map(n => n.height)) + 160; } }     // pages of a report differ in height
 for (const [t, id] of late) if (!t.removed) await t.setTextStyleIdAsync(id);
 return {page: page.id, frames: made, over: report.filter(x => x.over > 2), empty: report.filter(x => x.full < 67), no_picture: blank, note: 'over = pixels that do not fit: shorten or divide that page, never make the letters smaller. empty = less than two thirds used: a larger picture, or two pages in one. no_picture = still needs its screen'};
 

@@ -85,7 +85,7 @@ This skill makes sound layers, not a good screen: that comes from `visual-gate.m
 | FGP-07 | In an existing file only named layers are changed; before and after are compared by reading |
 | FGP-08 | The way back exists before the first change and is told |
 | FGP-09 | Checks that were not run, and tests that were only thought through, are listed as such |
-| FGP-10 | A document stands on pages (1920 × 1080 or A4), never in one long frame; nothing is made smaller than its format says. Flows: one page for each use case, 1920 wide, as high as it needs |
+| FGP-10 | A document stands on pages (1920 × 1080 or A4; a page of a report may be higher, never lower), never in one long frame; nothing is made smaller than its format says. Flows: one page for each use case, 1920 wide, as high as it needs |
 | FGP-11 | A screen that is new or arranged anew is directed and arranged before it is built and goes through the gate after: `visual-gate.md` of `xnm-visual-design-review`; the answer says what ran, or that nothing did |
 | FGP-12 | One theme through a flow, chosen from the scene; the other theme stands as pairs in a part of its own. Before the hand-over the theme (variable mode) of every frame is read and the odd one named |
 | FGP-13 | Every prototype link is read back: which layer carries it, how large it is, where it leads. A link found by its text alone can sit on another layer with the same word |

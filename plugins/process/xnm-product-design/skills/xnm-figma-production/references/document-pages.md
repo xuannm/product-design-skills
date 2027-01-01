@@ -2,12 +2,14 @@
 
 For everything that is read or shown and not built: a strategy, findings, a roadmap, a journey map, a service blueprint, a spec, release notes. Screens of a product are not meant.
 
-A long frame that is scrolled for minutes, with letters of 12, is the usual result when a document is written into Figma without a rule. Nobody can print it, show it or point at "page 4".
+Two usual results are not wanted: one long frame that is scrolled for minutes with letters of 12, and a stack of pages that all look alike, title, table, text. Nobody can point into the first, nobody remembers the second.
+
+**Contents:** Which format · Rules · Cover, title, logo · Four kinds of page, four looks · Which picture · A design review on pages · With the script · A document that is already there · As PDF
 
 ## Which format
 | Format | For | Main text |
 |---|---|---|
-| **report**, 1920 × 1080 | read by each person on a screen, in Figma or as PDF: a design review, findings, a strategy, a spec. **Nothing said: this one** | 16 |
+| **report**, 1920 wide, at least 1080 high, higher when its content needs it | read by each person on a screen, in Figma or as PDF: a design review, findings, a strategy, a spec. **Nothing said: this one** | 16 |
 | **slide**, 1920 × 1080 | shown to a room or in a call, somebody speaks to it | 32 |
 | **A4**, 1240 × 1754 | printed, filed | 32, which is about 15 pt on paper |
 
@@ -16,20 +18,40 @@ The small letters of a report leave room for large pictures, not for more text. 
 ## Rules
 | Code | Rule |
 |---|---|
-| PAG-01 | One format through the whole document. Too much for a page: a further page, never a longer frame |
-| PAG-02 | Letters by format. **Report:** title 32, heads 20, main text and tables 16, source and page number 14. **Slide and A4:** title 52, main text 32, dense cells of a table or a map 24, source and page number 20. If it does not fit, words go or the page is divided. Letters are never made smaller |
+| PAG-01 | One width through the whole document. **A report page is 1080 high and grows when its content needs more; it never shrinks below 1080.** One table stays whole on one page. Pages of one row that end at different heights below 1080 look like a mistake. Slides and A4 have a fixed height; what does not fit goes onto a further page. One subject a page in every format: a high page is no place for a second subject |
+| PAG-02 | Letters by format. **Report:** title 44 under a small label of 20, heads 20, main text and tables 16, source and page number 14. **Slide and A4:** title 52, main text 32, dense cells of a table or a map 24, source and page number 20. If it does not fit, words go or the page is divided. Letters are never made smaller |
 | PAG-03 | One statement a page, and the title says it as a sentence ("Customers leave because of cooking, not because of price"). About 85 words on a slide, 110 on A4, 190 in a report; a map or a blueprint may carry more |
 | PAG-04 | A picture before words: chart, map, journey, tree, screen. A table only where single values are looked up; one page in five at most, and in a review only behind the pictures |
 | PAG-05 | Every number, comparison and quote has its source at the foot. What is assumed says so on the page |
 | PAG-06 | The order leads to a decision: what is asked, why, the choice, what follows. What is not needed for it goes into an appendix |
 | PAG-07 | "It exports as PDF" is said after one export was opened, or it is said that this was not tried |
 | PAG-08 | **A finding stands beside its picture.** Each larger finding of a review has a page with the screen before and after, side by side, the place marked on it, what it does to people and what was changed. A new screen without an old one: the screen, large, and one sentence why |
-| PAG-09 | **The page is used.** Content reaches down to two thirds at least. Emptier: the picture grows, or two pages become one; no text is added to fill it |
+| PAG-09 | **The page is used.** On every page content reaches down to two thirds at least. Emptier: the picture grows, or two pages become one; no text is added to fill it |
 | PAG-10 | **Nobody has to look anything up.** No codes and no numbers of findings in captions, titles or running text ("(findings 6, 10, 15)"). Say the thing itself in words and show it. Numbers and codes stand in the full list at the end |
+| PAG-11 | **What kind of page it is shows before a word is read.** Finding, question, idea and limit each have a label above the title and a look of their own (below). A page whose purpose somebody has to ask about is built anew or goes |
+| PAG-12 | **No two pages in a row with the same layout.** The layout comes from what is said: a gap is a flow with a hole in it, a contradiction two boxes with ≠ between them, a wrong word the word struck out beside the right one, a count a very large number. Picture left and three paragraphs right, page after page, is no design |
+| PAG-13 | **Tables have lines between the columns** as well as between the rows, thin and light, and a head in the main colour. Without them the eye slips into the next column |
+| PAG-14 | **No dates that nobody gave.** No weeks, sprints, hours or people on a page unless they come from the team; what waits for what may stand there, because it is a fact |
 
 **On a wall** letters are read from far away: New York City's guide to slide decks asks for 24 points when a deck is projected, which is 48 px on a page of 1920. Main text of 32 suits a screen, a call and a PDF. For a hall take the large kinds (statement, bars, line, quote, cards), and show a journey map or blueprint one part at a time.
 
-**The look is the team's.** Colours and font come from its design system or its own slide template. Is there a template with pages: fill that one and keep to these rules. The logo goes once into the component `Page foot`, and onto the cover.
+**The look is the team's.** Colours and font come from its design system or its own slide template. Is there a template with pages, or a deck it likes: take over its cover, title, foot, colours and type, never its content, names or logo.
+
+## Cover, title, logo
+- **Cover:** the whole page in the main colour, a very large title (at least twice the title of a page), one line on what it is about, version and date, two cards for author and approver, and one sign for the subject, such as the one number that matters in a circle. Names nobody gave stay `<Name>`.
+- **Title of a page:** a thin bar of the main colour at the top edge, a label in capitals with wide spacing in the main colour, below it the title in bold, 44 or larger. Always in the same place.
+- **Logo:** no file from the team, no logo. A dashed box "LOGO" marks its place on the cover and at the top right. It is one component, so that it is filled in once. Never draw one or take one from the web.
+- **Parts:** from about 12 pages on each part begins with a page in the main colour with its number, very large.
+
+## Four kinds of page, four looks
+| Kind | Seen at once by | Holds |
+|---|---|---|
+| **Finding** | white ground, one large picture or diagram, the place marked | what is wrong, what it does to people, the wanted state beside it |
+| **Question** | tinted ground, numbered cards | the question, who can answer it, what waits for it |
+| **Idea** | a dark ground or a bar in another colour, a small sketch in each card | what gets better; "not tried with people" where that holds |
+| **Limit** | grey ground, dashed frame, a title such as "This report does not say anything about ..." | what was not judged and why. A limit that belongs to one finding stands at that finding instead |
+
+A full-size screen with numbered places early in the document, each number with four words beside it, shows more than a page of totals.
 
 ## Which picture
 | To show | Kind |
@@ -68,6 +90,8 @@ The screens are real: copies of the frames in the file, or exports. The pages ca
 |---|---|
 | Nine pages, eight of them tables | Three pairs of screens, then one table at the end |
 | Under a screen: "Filter improved. (findings 3, 8, 12)" | Under a screen: "The filter stays while the list moves; before, people scrolled back up to change it" |
+| A plan with weeks that nobody asked for | The questions that are open, with what waits for each |
+| Page after page of title, table, text | A cover, a screen with five marked places, a flow with a hole, a list at the end |
 | A table above, the lower half empty | Two screens of 850 wide, two lines under each |
 
 ## With the script
@@ -81,9 +105,9 @@ Run the parts in order in the same file; each is one call. They make a page of t
 
 What comes back as `over` does not fit: shorten or divide and build again. `empty` names pages that are used by less than two thirds. Then **look at every page**: whether a line cuts a word and whether the statement is right is seen, not computed.
 
-`compare` has `before` and `after`, each with `caption` and, best, `node`: the ID of a frame in the same file, which is copied into the page at the right size (the original is not touched). `marks` are places on it from 0 to 1: `{"x": 0.1, "y": 0.2, "w": 0.3, "h": 0.1}`. `points` (three at most) say what it does to people and what changed. `picture` takes `node` and `marks` too. Without `node` a marked empty place is drawn; what comes back as `no_picture` still needs one. `"about": "review"` in the file checks the pages against the order above.
+`compare` has `before` and `after`, each with `caption` and, best, `node`: the ID of a frame in the same file, which is copied into the page at the right size (the original is not touched). `marks` are places on it from 0 to 1: `{"x": 0.1, "y": 0.2, "w": 0.3, "h": 0.1}`. `points` (three at most) say what it does to people and what changed. `picture` takes `node` and `marks` too. Without `node` a marked empty place is drawn; what comes back as `no_picture` still needs one. On any page `label` is the line above the title and `role` its kind: `finding`, `question`, `idea` or `limit`. `"about": "review"` in the file checks the pages against the order above.
 
-**The file:** `name`, `format` (`report`, `slide` or `a4`; without it `report`), `font`, `colors` (`primary`, `tint`, `accent`, `ink`, `soft`, `line`, `good`, `bad`), `words` (the fixed words in the language of the document) and `pages`. Each page has `kind`, `title`, `source` and the fields that the example shows. Lists that are too long are divided evenly. On A4 one or two smaller parts may stand below the first: `"also": [{"kind": "bars", ...}]`.
+**The file:** `name`, `format` (`report`, `slide` or `a4`; without it `report`), `font`, `colors` (`primary`, `tint`, `accent`, `ink`, `soft`, `line`, `good`, `bad`), `words` (the fixed words in the language of the document) and `pages`. Each page has `kind`, `title`, `source` and the fields that the example shows. Lists that are too long are divided evenly; a table in a report stays whole. On A4 one or two smaller parts may stand below the first: `"also": [{"kind": "bars", ...}]`.
 
 **Without a connection that writes:** give the pages as text, title and picture of each, or a deck in the form that was asked for. Do not say that something is in Figma.
 
