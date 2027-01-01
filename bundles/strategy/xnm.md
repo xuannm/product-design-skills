@@ -373,6 +373,7 @@ Read this when two or more skills still fit after you have read their descriptio
 | "Which design principles fit our product" | `xnm-ux-strategy` | `xnm-heuristic-evaluation`, which judges a design by general principles |
 | "Draw the use cases" | `xnm-use-case-model` | `xnm-use-case-writer`, which writes the steps of each one |
 | "Map the process" | `xnm-business-process-model` | `xnm-journey-map-service-blueprint`, which follows one customer's experience |
+| "Shall we close our shops and move everybody to the app", "partners and volunteers run this with us, how shall it work" | `xnm-journey-map-service-blueprint` | `xnm-requirements-analysis`, when only the investment is judged; `xnm-ux-strategy`, for price and what one customer brings |
 | "Compare today's process with the new one", "where is the gap", "draw it in BPMN" | `xnm-business-process-model` | `xnm-requirements-analysis`, when the whole change is judged: worth it, feasible, whom it touches |
 | "Business case", "is it feasible", "who is affected if we change this policy", "do our process, rules and data agree" | `xnm-requirements-analysis` | `xnm-ux-strategy`, for the direction of a product; `xnm-technical-input-to-design`, whether the technology carries it; `xnm-design-workflows` (WF-10), when documents and screens are to be followed up |
 | "What do we need to build" with no design yet | `xnm-requirements-analysis` | `xnm-spec-writer`, which specifies a finished design |

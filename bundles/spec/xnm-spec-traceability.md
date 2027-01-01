@@ -98,8 +98,6 @@ Summary: C · M · m · Best practice
 ```
 
 ## Principles
-- **Each fault stands once,** in the list of the person who repairs it, in the order in which the work can be done: what others wait for first. The summary gives counts and what blocks, and repeats no rows; no appendix with the same rows. Row numbers do not look like the IDs of the tests or requirements.
-- What the files already decide is not asked again: nobody waits for a confirmation the requirements list has given. After a repair, tests that passed on the old build are run again on the new one: name them.
 - Never guess a REQ ↔ screen join and then treat it as certain; every inferred join must be marked and listed for the user to confirm.
 - If no ScreenID/REQ-ID convention exists, propose a specific one in the report.
 

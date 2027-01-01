@@ -45,10 +45,8 @@ If the project keeps research (conversation, instructions, files), look up the f
 ## Process
 1. `get_metadata` → list of screens and flow order; `get_screenshot` for each screen; `get_design_context` when element detail is needed (load the Figma design-to-code guidance first).
 2. Write each screen to the template of the mode.
-3. Where the design does not show something (timeouts, limits, backend logic): write the value or behaviour you propose and mark it there: `[PROPOSED: 15 min, as in the admin tool; security confirms]` (light) or `[PROPOSED: … – who – by when]` (V-model), so that building and testing can start. Never write one as if it were given. `[TO CONFIRM: specific question]` or `[TBD – who – by when]` without a proposal only where a wrong value harms (money, rights, safety, law) or nothing supports one; say there what can be built meanwhile.
-4. End of document: what is proposed and what is open, grouped by who must answer (PO, dev, client, legal).
-
-**Written from needs, with no design yet:** order it by what people do, not by screen. Before handing over, two passes: each need received has a requirement, or stands under "not in this version" with the reason; and each thing people handle can be entered, changed, called off, found faulty or lost, and ended, by every channel the needs name (app, phone, counter), by somebody who is allowed to. The criterion stands beside its requirement.
+3. Where the design does not show something (timeouts, limits, backend logic): write `[TO CONFIRM: specific question]` (light) or `[TBD – who – by when]` (V-model); never invent a value.
+4. End of document: open questions, grouped by who must answer (PO, dev, client, legal).
 
 A feature that the team reads as flows in Figma can carry its rules, data and criteria beside the screens: `flow-specs.md` in the references of `xnm-figma-production`. Use one of the two as the source, not both.
 
@@ -56,7 +54,7 @@ A feature that the team reads as flows in Figma can carry its rules, data and cr
 - **After each action** the spec says where one lands, how the result is seen, and what of the place before is kept (`after-the-action.md` in the references of `xnm-interaction-flow-design`).
 - **Pictures** to hand over: format by kind, widths, cut, words, what if it fails: `references/images.md`.
 - One behaviour per requirement, using "shall" (mandatory) / "should" (recommended); no vague words ("fast", "friendly"), no "etc.", no "if needed", without a measure.
-- **Accessibility is behaviour and stands in the spec,** not only in a review after the build: for each control its name, role, states and how it is used without a pointer; for each screen its title, the order of focus, where focus goes after an action, and what is announced when something changes by itself; what happens with enlarged text; which time limits can be extended. Take it from the notes of the designer or from `xnm-accessibility-review`. What nobody decided is proposed or `[TO CONFIRM]`, never left out.
+- **Accessibility is behaviour and stands in the spec,** not only in a review after the build: for each control its name, role, states and how it is used without a pointer; for each screen its title, the order of focus, where focus goes after an action, and what is announced when something changes by itself; what happens with enlarged text; which time limits can be extended. Take it from the notes of the designer or from `xnm-accessibility-review`. What nobody decided is `[TO CONFIRM]`, never left out.
 - Reference StringIDs instead of copying display text; if a text is not in the Excel yet, list it in the appendix "New strings to translate".
 - Do not describe colour or size (that belongs to the design system or the technical design) unless it is a safety requirement, such as a warning colour.
 - Keep old IDs when updating; a dropped requirement is marked `Deprecated`, and its ID is never reused. A rule is named by its `BR-` ID; its number is not copied into five places.
@@ -65,10 +63,10 @@ A feature that the team reads as flows in Figma can carry its rules, data and cr
 ## Weak and strong requirements
 | | Weak | Strong |
 |---|---|---|
-| Not testable | "The list shall load quickly." | "REQ-LST-004 [Mandatory] When the list is opened, the system shall show the first 20 items within 2 s on the reference device. `[PROPOSED: 2 s on a mid-range phone; PO confirms]`" |
+| Not testable | "The list shall load quickly." | "REQ-LST-004 [Mandatory] When the list is opened, the system shall show the first 20 items within 2 s on the reference device. `[TO CONFIRM: the reference device and the 2 s target]`" |
 | Several behaviours | "The system shall validate the form, save it and notify the user." | Three requirements, each with its own ID |
 | Design written as a requirement | "The Save button shall be blue and 48 px high." | "REQ-FRM-010 The system shall offer a Save action on every step. (Appearance: design system, Button/Primary.)" |
-| An invented value | "The session shall expire after 15 minutes." (not in the design) | "The session shall expire after 15 minutes of inactivity. `[PROPOSED: as in the admin tool; security confirms]`" |
+| An invented value | "The session shall expire after 15 minutes." (not in the design) | "The session shall expire after `[TO CONFIRM: duration, owner: security]` of inactivity." |
 | Only the happy path | "The user shall be able to upload a photo." | Plus: too large, wrong format, no permission, no connection, upload interrupted, each as its own requirement |
 | Accessibility | "The screen shall be accessible." | "REQ-FRM-014 When saving fails, the system shall move focus to the first field with an error and announce its message." |
 | Vague condition | "If necessary, a warning shall be shown." | "When the remaining storage is below 5%, the system shall show warning STR-STO-003." |
@@ -101,7 +99,7 @@ Acceptance criteria
 AC-<F>-<nnn>-<n> Given … when … then … (the number of its REQ, then a count)
 ```
 
-Light mode output: scope, flow diagram (optionally FigJam), a spec per screen, **requirements without a screen** (a rule, a message or email, a record, an interface, a quality, a legal duty: ID, text, what it applies to, criterion or check), the requirements received that are not in this version, with the reason, the new-strings appendix, the list of what is proposed or open. Each fact stands once: no summary table that repeats the requirements. State clearly which parts are inferred from the design and need PO confirmation.
+Light mode output: scope, flow diagram (optionally FigJam), a spec per screen, **requirements without a screen** (a rule, a message or email, a record, an interface, a quality, a legal duty: ID, text, what it applies to, criterion or check), the requirements received that are not in this version, with the reason, the new-strings appendix, the open-questions list. State clearly which parts are inferred from the design and need PO confirmation.
 
 ## V-model mode: FRS structure
 1. **Feature overview**: purpose, channel, SysReqs covered, version scope.
@@ -198,7 +196,7 @@ Entered from: PLN-010 Home, notification "Plan changed" · Exits to: TSK-030 Tas
 Elements
 | # | Element | Type | Content / StringID | Action | Display condition |
 | 1 | Week selector | control | STR-PLN-001 | Previous / next week | Always |
-| 2 | Day column | list | date | – | One per working day `[PROPOSED: no weekends; PO confirms]` |
+| 2 | Day column | list | date | – | One per working day `[TO CONFIRM: are weekends shown?]` |
 | 3 | Task card | card | title, owner, status | Tap: open TSK-030. Long press: move | One per task |
 | 4 | Load marker | badge | STR-PLN-014 | – | Where workload limits are enabled and the person is over the limit |
 

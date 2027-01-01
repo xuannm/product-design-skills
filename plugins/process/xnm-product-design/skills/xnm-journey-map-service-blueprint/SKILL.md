@@ -49,7 +49,7 @@ Three lines separate the lanes: the line of interaction (customer and organisati
 
 Then mark: steps where a failure reaches the customer, waits, hand-offs between teams, duplicated work, and steps with no owner.
 
-**The service itself is to change** (too many calls, repeat visits, a tool already chosen as the answer): read `references/redesign-the-service.md`.
+**The service itself is to change** (too many calls, repeat visits, a tool already chosen as the answer, a channel to close, several partners serving together): read `references/redesign-the-service.md`.
 
 ## Rules
 | Code | Rule |
