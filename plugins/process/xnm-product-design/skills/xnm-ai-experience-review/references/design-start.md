@@ -46,7 +46,7 @@ Ask engineering, never assume: which sources, how fresh; which tools with whose 
 Screens do not describe a feature whose answers vary. Write requests in people's own words, three to five for a first idea, 10 to 20 before it is built: ordinary ones, vague, out of scope, two wishes at once, with a wrong assumption inside, with something missing, one that must be refused. For each: **what a good answer does, what it must never do, and what the screen shows.** Then settle:
 
 - **Ask or assume?** Ask when the readings lead to different results and a wrong one is costly; else assume, say so in one line, and make it changeable.
-- **How sure?** Say what it rests on and what to check ("Two of five invoices could not be read"). A percentage only if it was measured and changes what the person does.
+- **How sure?** Say what it rests on and what to check ("Two of five invoices could not be read"). The words count: "I'm not sure, but …" made people follow wrong answers less, "It's not clear, but …" not reliably (5); try yours. A percentage only if it was measured and changes what the person does.
 - **Refusal:** what it cannot do, and the nearest thing it can.
 
 The same list goes to those who test the model, so that design and test mean the same by "good".
@@ -54,14 +54,18 @@ The same list goes to those who test the model, so that design and test mean the
 ## 6. Over time
 First use: one real result from the person's own material, not a tour. Every day: earlier results, short ways, corrections that stay. After a mistake: correct it in place, and see whether that counts once or from now on. When the model or its reach changes: say what is different for the person, and keep what they rely on; the list of step 5 is run again before.
 
+**Memory** is designed, not switched on. Settle: what is worth keeping (said by the person, or only concluded: marked as a guess) · for which place, project or people it holds · how long · what is never kept. New and old contradict each other: the newer word of the person counts, and a heavy act asks. What a page, a mail or another person says becomes no memory about the person without their yes. Seen where it is used ("because you said …"), with change and forget beside it. Forgetting says what it reaches: also conclusions, copies, running tasks? In interviews people wanted a say at each of these points: making, keeping, using, updating (4).
+
 ## 7. Hand over
-Job and plain way · parts taken over, helped, left alone · mistakes and who notices · form and why · needs from engineering, open questions · behaviour by examples · states: nothing yet, working, partial, unsure, refused, failed, limit reached, without AI · measures: job done, corrected, given up, wrong and noticed late; and at which figure it is changed or withdrawn. For agents, the tables of `agents.md`; with people who check, those of `oversight.md`.
+Job and plain way · parts taken over, helped, left alone · mistakes and who notices · form and why · needs from engineering, open questions · behaviour by examples · what is remembered · states: nothing yet, working, partial, unsure, refused, failed, limit reached, without AI · measures: job done, corrected, given up, wrong and noticed late; and at which figure it is changed or withdrawn. For agents, the tables of `agents.md`; with people who check, those of `oversight.md`.
 
 ## Sources
 Read in December 2026. What has no number is professional judgement: say so if asked.
 1. When to take over, when to help; unequal cost of the two kinds of mistake: Google, People + AI Guidebook, User Needs. https://pair.withgoogle.com/chapter/user-needs/
 2. Performance falls further when automation fails, the more it does, most of all when it goes from making sense to choosing the act: Onnasch and others 2014, 18 experiments, not with language models. https://doi.org/10.1177/0018720813501549
 3. What it can do and how well, correcting, doing less when unsure, telling about changes (1, 2, 9, 10, 14, 18): Amershi and others 2019, Guidelines for Human-AI Interaction. https://www.microsoft.com/en-us/research/publication/guidelines-for-human-ai-interaction/
+4. Interviews with 18 users on the memory of assistants, 2025, preprint. https://arxiv.org/abs/2508.07664
+5. Kim and others 2024, 404 people, medical questions, an invented search engine. https://arxiv.org/abs/2405.00623
 
 ---
 

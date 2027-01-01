@@ -2,7 +2,7 @@
 
 Read when the feature takes several steps, uses tools, or starts without being asked. Before it: `design-start.md`. Who approves and takes over: `oversight.md`. Schedules, job lists and logs of any kind: `scheduled-work.md` in the references of `xnm-interaction-flow-design`; guesses and habits: its `adaptive.md`.
 
-**Contents:** How much by itself · More or less later · One task from start to end · Running in the background · Starting by itself · Several agents · Example · Hand over · Sources
+**Contents:** How much by itself · More or less later · One task from start to end · Running in the background · Starting by itself · Taking it back, and why · Several agents · Example · Hand over · Sources
 
 ## How much by itself
 How much an agent *may* do is a design decision, apart from what it *can* do (*Sources* 1). **Never one level for the whole agent: one for each kind of action.** List every action it can take, then:
@@ -65,8 +65,12 @@ States to design: understood · planned · running · needs you · paused · sto
 | Emergency | one switch stops all runs, for the person and for whoever runs the service |
 | Owner | left the firm, lost the right: it pauses and somebody is told |
 
+## Taking it back, and why it did it
+- **Several steps, one undo.** List beforehand for each step: taken back, put right by a new act (a correction, a refund), or stays. Steps that stay come last. Undoing runs backwards, shows each step, and can fail itself: then "partly taken back", with what is left for the person. Not undone without asking: what the person has changed since.
+- **The reason comes from the record,** not from asking the model afterwards: which rule, which source, whose word, what was left aside. What a model tells about its own reasons can leave out the real one (5). No record: say "not recorded".
+
 ## Several agents
-The person deals with **one** counterpart who answers for the whole. Others are shown where it matters whose right, source or cost it is. Two that contradict each other are shown as a disagreement, not smoothed over. A yes given to one does not hold for another.
+Also one from another firm: `several-agents.md`. Before that, whether one is enough.
 
 ## Example (invented)
 An agent that looks after the meeting rooms of a language school.
@@ -87,6 +91,7 @@ Read in December 2026. What has no number is professional judgement: say so if a
 2. Editable plan, sharing the work, asking before acts that cannot be undone, several tasks at once: Magentic-UI, Microsoft Research 2025; study with 12 people. https://arxiv.org/abs/2507.22358
 3. Plans that sound plausible mislead trust; a good plan and taking part in the execution help: He and others 2025, 248 people, simulated tasks. https://arxiv.org/abs/2502.01390
 4. With experience people let more run by itself *and* step in more often: about 20 to over 40 % of sessions, about 5 to 9 % of turns. So good steering matters more than a yes to each step. Anthropic 2026, one maker's own data, mostly programming. https://www.anthropic.com/research/measuring-agent-autonomy
+5. Two reasoning models named the hint they had used in about 25 and 39 % of the cases: Anthropic 2025, contrived quiz questions. https://www.anthropic.com/research/reasoning-models-dont-say-think
 
 ---
 

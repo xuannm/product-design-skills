@@ -16,6 +16,7 @@ Something new needs a brief, taken first from the request, the material and the 
 |---|---|---|
 | an idea, a goal, "add AI to this" | `references/design-start.md` | the job, the form, behaviour by examples |
 | something that acts, takes many steps, runs in the background or starts by itself | also `references/agents.md` | mode for each action, one task from start to end, states |
+| more than one agent, or one that deals with somebody else's | also `references/several-agents.md` | who answers, what is handed on, what settles a contradiction |
 | people who approve, watch or take over | also `references/oversight.md` | where they stand, what they see, the handover |
 | a design, prototype, transcript or live product to judge | the process and checks below; for a proposed fix, the page above that fits | findings |
 
@@ -91,6 +92,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 | AIX-28 | Work in the background is found again in one place, says when it needs the person, and has a settled safe end when nobody answers; silence is never a yes | C |
 | AIX-29 | What starts by itself has a trigger in plain words, limits for number, money and time, and one switch that stops it all | C |
 | AIX-30 | When a person takes over, they get what was wanted, done, promised and is open; the other side need not repeat it; it is clear who acts | M |
+| AIX-31 | Where several agents take part, one answers for the whole, none gains rights or approval through another, a contradiction that matters is shown with what each side rests on, and stop reaches them all | C |
 
 ### Memory, privacy and trust
 | Code | Check | Level |

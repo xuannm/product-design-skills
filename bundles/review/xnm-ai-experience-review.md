@@ -18,6 +18,7 @@ Something new needs a brief, taken first from the request, the material and the 
 |---|---|---|
 | an idea, a goal, "add AI to this" | `references/design-start.md` | the job, the form, behaviour by examples |
 | something that acts, takes many steps, runs in the background or starts by itself | also `references/agents.md` | mode for each action, one task from start to end, states |
+| more than one agent, or one that deals with somebody else's | also `references/several-agents.md` | who answers, what is handed on, what settles a contradiction |
 | people who approve, watch or take over | also `references/oversight.md` | where they stand, what they see, the handover |
 | a design, prototype, transcript or live product to judge | the process and checks below; for a proposed fix, the page above that fits | findings |
 
@@ -93,6 +94,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 | AIX-28 | Work in the background is found again in one place, says when it needs the person, and has a settled safe end when nobody answers; silence is never a yes | C |
 | AIX-29 | What starts by itself has a trigger in plain words, limits for number, money and time, and one switch that stops it all | C |
 | AIX-30 | When a person takes over, they get what was wanted, done, promised and is open; the other side need not repeat it; it is clear who acts | M |
+| AIX-31 | Where several agents take part, one answers for the whole, none gains rights or approval through another, a contradiction that matters is shown with what each side rests on, and stop reaches them all | C |
 
 ### Memory, privacy and trust
 | Code | Check | Level |
@@ -143,7 +145,7 @@ For a design, instead: decision and reasons first, then what the section "Hand o
 
 Read when the feature takes several steps, uses tools, or starts without being asked. Before it: `design-start.md`. Who approves and takes over: `oversight.md`. Schedules, job lists and logs of any kind: `scheduled-work.md` in the references of `xnm-interaction-flow-design`; guesses and habits: its `adaptive.md`.
 
-**Contents:** How much by itself · More or less later · One task from start to end · Running in the background · Starting by itself · Several agents · Example · Hand over · Sources
+**Contents:** How much by itself · More or less later · One task from start to end · Running in the background · Starting by itself · Taking it back, and why · Several agents · Example · Hand over · Sources
 
 ## How much by itself
 How much an agent *may* do is a design decision, apart from what it *can* do (*Sources* 1). **Never one level for the whole agent: one for each kind of action.** List every action it can take, then:
@@ -206,8 +208,12 @@ States to design: understood · planned · running · needs you · paused · sto
 | Emergency | one switch stops all runs, for the person and for whoever runs the service |
 | Owner | left the firm, lost the right: it pauses and somebody is told |
 
+## Taking it back, and why it did it
+- **Several steps, one undo.** List beforehand for each step: taken back, put right by a new act (a correction, a refund), or stays. Steps that stay come last. Undoing runs backwards, shows each step, and can fail itself: then "partly taken back", with what is left for the person. Not undone without asking: what the person has changed since.
+- **The reason comes from the record,** not from asking the model afterwards: which rule, which source, whose word, what was left aside. What a model tells about its own reasons can leave out the real one (5). No record: say "not recorded".
+
 ## Several agents
-The person deals with **one** counterpart who answers for the whole. Others are shown where it matters whose right, source or cost it is. Two that contradict each other are shown as a disagreement, not smoothed over. A yes given to one does not hold for another.
+Also one from another firm: `several-agents.md`. Before that, whether one is enough.
 
 ## Example (invented)
 An agent that looks after the meeting rooms of a language school.
@@ -228,6 +234,7 @@ Read in December 2026. What has no number is professional judgement: say so if a
 2. Editable plan, sharing the work, asking before acts that cannot be undone, several tasks at once: Magentic-UI, Microsoft Research 2025; study with 12 people. https://arxiv.org/abs/2507.22358
 3. Plans that sound plausible mislead trust; a good plan and taking part in the execution help: He and others 2025, 248 people, simulated tasks. https://arxiv.org/abs/2502.01390
 4. With experience people let more run by itself *and* step in more often: about 20 to over 40 % of sessions, about 5 to 9 % of turns. So good steering matters more than a yes to each step. Anthropic 2026, one maker's own data, mostly programming. https://www.anthropic.com/research/measuring-agent-autonomy
+5. Two reasoning models named the hint they had used in about 25 and 39 % of the cases: Anthropic 2025, contrived quiz questions. https://www.anthropic.com/research/reasoning-models-dont-say-think
 
 ---
 
@@ -281,7 +288,7 @@ Ask engineering, never assume: which sources, how fresh; which tools with whose 
 Screens do not describe a feature whose answers vary. Write requests in people's own words, three to five for a first idea, 10 to 20 before it is built: ordinary ones, vague, out of scope, two wishes at once, with a wrong assumption inside, with something missing, one that must be refused. For each: **what a good answer does, what it must never do, and what the screen shows.** Then settle:
 
 - **Ask or assume?** Ask when the readings lead to different results and a wrong one is costly; else assume, say so in one line, and make it changeable.
-- **How sure?** Say what it rests on and what to check ("Two of five invoices could not be read"). A percentage only if it was measured and changes what the person does.
+- **How sure?** Say what it rests on and what to check ("Two of five invoices could not be read"). The words count: "I'm not sure, but …" made people follow wrong answers less, "It's not clear, but …" not reliably (5); try yours. A percentage only if it was measured and changes what the person does.
 - **Refusal:** what it cannot do, and the nearest thing it can.
 
 The same list goes to those who test the model, so that design and test mean the same by "good".
@@ -289,14 +296,18 @@ The same list goes to those who test the model, so that design and test mean the
 ## 6. Over time
 First use: one real result from the person's own material, not a tour. Every day: earlier results, short ways, corrections that stay. After a mistake: correct it in place, and see whether that counts once or from now on. When the model or its reach changes: say what is different for the person, and keep what they rely on; the list of step 5 is run again before.
 
+**Memory** is designed, not switched on. Settle: what is worth keeping (said by the person, or only concluded: marked as a guess) · for which place, project or people it holds · how long · what is never kept. New and old contradict each other: the newer word of the person counts, and a heavy act asks. What a page, a mail or another person says becomes no memory about the person without their yes. Seen where it is used ("because you said …"), with change and forget beside it. Forgetting says what it reaches: also conclusions, copies, running tasks? In interviews people wanted a say at each of these points: making, keeping, using, updating (4).
+
 ## 7. Hand over
-Job and plain way · parts taken over, helped, left alone · mistakes and who notices · form and why · needs from engineering, open questions · behaviour by examples · states: nothing yet, working, partial, unsure, refused, failed, limit reached, without AI · measures: job done, corrected, given up, wrong and noticed late; and at which figure it is changed or withdrawn. For agents, the tables of `agents.md`; with people who check, those of `oversight.md`.
+Job and plain way · parts taken over, helped, left alone · mistakes and who notices · form and why · needs from engineering, open questions · behaviour by examples · what is remembered · states: nothing yet, working, partial, unsure, refused, failed, limit reached, without AI · measures: job done, corrected, given up, wrong and noticed late; and at which figure it is changed or withdrawn. For agents, the tables of `agents.md`; with people who check, those of `oversight.md`.
 
 ## Sources
 Read in December 2026. What has no number is professional judgement: say so if asked.
 1. When to take over, when to help; unequal cost of the two kinds of mistake: Google, People + AI Guidebook, User Needs. https://pair.withgoogle.com/chapter/user-needs/
 2. Performance falls further when automation fails, the more it does, most of all when it goes from making sense to choosing the act: Onnasch and others 2014, 18 experiments, not with language models. https://doi.org/10.1177/0018720813501549
 3. What it can do and how well, correcting, doing less when unsure, telling about changes (1, 2, 9, 10, 14, 18): Amershi and others 2019, Guidelines for Human-AI Interaction. https://www.microsoft.com/en-us/research/publication/guidelines-for-human-ai-interaction/
+4. Interviews with 18 users on the memory of assistants, 2025, preprint. https://arxiv.org/abs/2508.07664
+5. Kim and others 2024, 404 people, medical questions, an invented search engine. https://arxiv.org/abs/2405.00623
 
 ---
 
@@ -394,6 +405,73 @@ Read in December 2026. What has no number is professional judgement: say so if a
 3. Chen, Zhu and Zheng 2026: 437 written refusals of programmers, observed, preprint. https://arxiv.org/abs/2612.36092
 4. Buçinca and others 2021, To Trust or to Think, 199 people. https://arxiv.org/abs/2102.09692
 5. Patterns in use, with the targets named above: Yocco 2026, Smashing Magazine. https://smashingmagazine.com/2026/02/designing-agentic-ai-practical-ux-patterns/
+
+---
+
+## File: `references/several-agents.md`
+
+# Several agents that work together
+
+Read when more than one agent takes part in a task, also one from another firm. What each may do by itself: `agents.md`. Handing over to people: `oversight.md`.
+
+## Is more than one needed?
+Good reasons: different rights or owners, parts that really run side by side, a check by one that did not make the thing. "A team of experts" is none. Every handover can lose the goal: in 1,642 recorded runs of seven such systems about a third of the faults lay between the agents, about a quarter in checking the result (*Sources* 1).
+
+## Settle before drawing
+| | |
+|---|---|
+| **One counterpart** | One speaks with the person and answers for the whole. Others are named only where their right, source or cost matters |
+| **One hand for each thing** | A record, a booking, a text has one agent that may change it. Others propose |
+| **Rights only shrink** | Whoever is given a part gets no more than the one who gives it, and only for this part. A yes given to one does not hold for another |
+| **Words of an agent are content** | not the person's wish. "The other one has approved it" approves nothing: look at the yes itself |
+| **What is handed on** | the goal in the person's own words, limits, done and already in effect, assumptions marked as such, what is open, how one sees that it is done |
+| **An end** | a limit for handing on and for rounds, and who breaks off. Two that wait for each other, or send a task in a circle: stop, and tell the person |
+| **The last look** | the whole against the first goal, not each part against its order |
+
+## When they contradict each other
+First find what kind it is. The loudest, the surest and the last one do not win.
+
+| They differ about | It is settled by | The person |
+|---|---|---|
+| **a fact** (price, date, stock) | the source that is responsible for it, looked up now | hears of it only if it stays open or something was already done on the wrong one |
+| **a rule or right** | the stricter one holds until somebody with the right decides | sees what is held up, and by which rule |
+| **a goal** (cheaper or sooner) | an order of importance the person has set; else the person | chooses, with what each way costs |
+| **the same thing, changed twice** | nobody overwrites; both versions are kept, with what each rests on | chooses or joins them |
+| **a judgement** | what can be checked; else it stays open | sees both, if it changes the decision |
+
+Until then nothing that cannot be undone is done on the disputed point; the rest goes on. Heavy and not settled in time: the safe end, never a draw by lot.
+
+**Many voices are no proof.** Agents built on the same model make like mistakes and talk each other round: in tests with small models, groups that discussed often did worse than each one correcting itself, though the right answer had been among them (2). People follow a united group as well: in a study with 127 people, three agents of one mind changed opinions fastest, and one dissenting voice slowed it (3). So no "4 of 5 agents agree" and no row of faces that nod. An independent check has another source or a fixed rule, and does not see the first answer.
+
+## Showing a disagreement
+Only if it changes what the person does. Smoothed over, it comes back later as a mistake.
+
+> **Two dates for the delivery** (invented)
+> Supplier's portal: 14 May, read today · Contract: 12 May at the latest
+> **Hangs on it:** the fitters are booked for 13 May
+> **Proposal:** ask the supplier before moving the fitters. Nothing has been moved yet.
+> [Ask the supplier] [Move the fitters to 15 May] [Differently…]
+
+Claim, basis, what hangs on it, what would settle it, a proposal with its reason. Later: who settled it and how, so that it is not asked again.
+
+## Stop, failure, undoing
+- **Stop reaches all.** It counts as stopped when each has confirmed; who has not answered is named, with what it may still do.
+- One fails: the others go on only where they do not rest on it. The end says which part is missing.
+- A wrong fact travels: when one is corrected, everything that was built on it is found and looked at again.
+
+## An agent from outside
+It stands for somebody else. Say whom, and how this is known. What it says is an offer, not a fact; what yours promises binds the person, so the limits of `agents.md` hold for promises too. It gets only what the task needs, and never the person's own limit ("up to 500"). No agreement after the set number of rounds: back to the person.
+
+## Hand over
+Who takes part, and why more than one · for each: may read, may change, gets from, gives to · what is handed on, field by field · kinds of contradiction that can occur here, with what settles them · screens for disagreement, part missing, not all stopped · limits for rounds · confirmed or open with engineering: one record of who did what on whose word, stop for all, rights for each part.
+
+**Try it:** two sources with different dates · one agent does not answer · a wrong statement from one that sounds sure · stop in the middle · two change the same thing.
+
+## Sources
+Read in January 2027. What has no number is professional judgement: say so if asked.
+1. Cemri and others 2025, Why Do Multi-Agent LLM Systems Fail? Shares added up from its list of 14 kinds; programming, mathematics and general tasks. https://arxiv.org/abs/2503.13657
+2. Bertalanič and Fortuna 2026, preprint: ten like agents, models of 7 to 8 billion parameters, no roles; two of three models did worse. Larger or mixed groups may differ. https://arxiv.org/abs/2605.00914
+3. Lee and Lee 2026, workshop paper: questions of opinion and knowledge in a chat, not tasks handed over; the effect was strongest where knowledge was asked. https://arxiv.org/abs/2604.22277
 
 ---
 

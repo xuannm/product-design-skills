@@ -165,7 +165,7 @@ The script prints them after the older measures, for the requests that have the 
 
 4 requests in [requests-failure.json](requests-failure.json) (`FS`) about a failure that spreads and costly errors of practised people: two that need these pages, two that belong to states and to a test with people. Not run yet.
 
-3 requests in [requests-ai-agents.json](requests-ai-agents.json) (`AG`) about AI agents and the people around them: two that need the AI skill, one about scheduled work without AI. Not run yet.
+5 requests in [requests-ai-agents.json](requests-ai-agents.json) (`AG`) about AI agents and the people around them: three that need the AI skill, two about work without AI. Not run yet.
 
 12 requests in [requests-analysis.json](requests-analysis.json) (`BA`) about business analysis: today against tomorrow, BPMN with a party outside, whether a clean walk makes it valid, three suppliers of whom two are enough, a file for another tool, decisions that hang together, an ERD, a business case, what a new policy touches, models that may contradict each other, and two that belong to the technology or to a ranking. Not run yet.
 

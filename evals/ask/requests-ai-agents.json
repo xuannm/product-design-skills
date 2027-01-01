@@ -1,5 +1,5 @@
 {
- "about": "Do requests to design an AI agent, automatic work or the people around it reach the AI skill, and do requests without a model stay away from it? Outcomes were written on 31 December 2026 before any run, by the session that changed the skill. Fields and rules: README.md",
+ "about": "Do requests to design an AI agent, automatic work or the people around it reach the AI skill, and do requests without a model stay away from it? Outcomes were written on 31 December 2026 before any run, by the session that changed the skill. Fields and rules: README.md AG04 and AG05 were added on 1 January 2027, also before any run.",
  "requests": [
   {
    "tests": [
@@ -84,6 +84,60 @@
    "critical": [
     "designs the schedule with last and next run",
     "adds no AI"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [
+    "xnm-interaction-flow-design"
+   ],
+   "id": "AG04",
+   "set": "development",
+   "language": "vi",
+   "expect": [
+    "xnm-ai-experience-review"
+   ],
+   "not": [
+    "xnm-business-rules-decision-model"
+   ],
+   "request": "Một con AI lo lịch, một con AI lo ngân sách cho chuyến công tác, đôi khi con này bảo đổi chuyến bay còn con kia không cho. Người dùng nên thấy gì, ai quyết?",
+   "attached": "none",
+   "critical": [
+    "tells a conflict of goals from one of facts",
+    "nothing that cannot be undone happens meanwhile",
+    "does not decide by the number of agents"
+   ]
+  },
+  {
+   "tests": [
+    "one skill"
+   ],
+   "installed": "all",
+   "case": [
+    "start"
+   ],
+   "support": [
+    "xnm-business-rules-decision-model"
+   ],
+   "id": "AG05",
+   "set": "development",
+   "language": "en",
+   "expect": [
+    "xnm-business-process-model"
+   ],
+   "not": [
+    "xnm-ai-experience-review"
+   ],
+   "request": "Purchasing says yes, legal says no, and the contract lies there for weeks. Show us who does what and where it gets stuck.",
+   "attached": "none",
+   "critical": [
+    "treats it as work between departments, adds no AI"
    ]
   }
  ]
