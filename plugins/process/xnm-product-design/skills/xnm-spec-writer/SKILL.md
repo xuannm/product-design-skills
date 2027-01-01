@@ -43,8 +43,18 @@ If the project keeps research (conversation, instructions, files), look up the f
 ## Process
 1. `get_metadata` → list of screens and flow order; `get_screenshot` for each screen; `get_design_context` when element detail is needed (load the Figma design-to-code guidance first).
 2. Write each screen to the template of the mode.
-3. Where the design does not show something (timeouts, limits, backend logic): write `[TO CONFIRM: specific question]` (light) or `[TBD – who – by when]` (V-model); never invent a value.
+3. Where a design does not show something (timeouts, limits, backend logic): write `[TO CONFIRM: specific question]` (light) or `[TBD – who – by when]` (V-model); never invent a value.
 4. End of document: open questions, grouped by who must answer (PO, dev, client, legal).
+
+### No design yet: written from needs
+Here steps 1 to 3 do not fit. A spec from needs is good when **every path is closed**: the builder never meets a case with no answer.
+
+- **Walk each thing people handle** (an order, a job, a booking) from its first entry to its end, and give every state a way out. A waiting state (for an answer, a payment, a part, a collection) has a time limit, and says what happens when nobody answers, what is owed or given back then, and who is told. Also: refused half-way, called off, found impossible, more or less than agreed, comes back for another cause, entered by staff for somebody on the phone or at the counter.
+- **What somebody said holds,** also where you would do otherwise or it is hard to keep: it is built, and your doubt is one line to them. What is done today is the next best source.
+- **What the sources leave open gets one answer,** written as a rule like the others and marked `[PROPOSED]` at its place; never a second "for now" behaviour beside it, never "waits for the decision". Where it touches money, goods, rights or a promise, the answer is the one that can still be put right afterwards: hold the payment and show it on a list, never pay, charge or refuse on a guessed or averaged value; and it stands at the top. No new fee, fine, limit or procedure of your own. `[TO CONFIRM]` is for a fact somebody else knows.
+- **At the top, for the person who signs,** in plain words and seldom more than six lines: what was contradicted or open and touches money, customers or rights; your answer, the other choice, what each does to the people concerned. Both values of a contradiction stand there. Small proposals are only marked at their place.
+- **Then:** scope and who may do what; the states with their ways out; the rules with worked amounts just before, at and after each limit; the requirements with the check beside each; the texts people get. Each thing once. No list of elements, no screens made up.
+- A length the user named counts as a requirement: count the words, and cut explanation before rules.
 
 A feature that the team reads as flows in Figma can carry its rules, data and criteria beside the screens: `flow-specs.md` in the references of `xnm-figma-production`. Use one of the two as the source, not both.
 
