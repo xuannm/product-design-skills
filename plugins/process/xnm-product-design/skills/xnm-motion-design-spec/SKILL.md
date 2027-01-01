@@ -17,7 +17,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 ## The answer
 - **Conclusion first**, then evidence, what to decide and who decides, next step; in the user's language and form. A decider gets verdict, risk, choice; a designer what, where, why; a builder values, states, criteria. Findings and levels are the same for every reader.
 - **The user picks the depth,** in any words. None named and the job is a screen, a flow, a document or more: first one question to click (`AskUserQuestion`, else A, B, C), then wait. Quick: the few points that matter. Standard: all main ones, serious ones checked again. Deep: every case, state, source. Say what each leaves out and advise one: deep where an error harms people, rights, privacy, money or data, for many linked screens, roles or markets, before a release or handover; else standard. How: `depth.md` of `xnm`. Take your own advice without asking for one element (quick), at "you choose", or with nobody there; a depth handed over holds. Risks get a close look at every depth.
-- **Short:** say each thing once, and nothing nobody asked for. The template is for a report asked for or shared, without empty parts or the work done.
+- **Short:** say each thing once, and add no content nobody asked for. The template is for a report (asked for, shared, or due as a page), without empty parts or the work done.
 - **Always in:** evidence, risks to safety, privacy or money, contradictions, what could not be judged. Nothing wrong: say so; an optional check holds up no yes.
 - Close with one next step to send back, no skill name; none for a bare result.
 
@@ -47,19 +47,21 @@ Use without asking what the project says about its technology and design system 
    | `base` | 200 to 300 ms | Menus, dialogs, cards expanding |
    | `slow` | 300 to 500 ms | Full-screen transitions, large panels |
    Leaving is faster than entering (about three quarters). Larger screens and longer distances take the upper end. Nothing a user must wait for exceeds 500 ms.
-3. **Choose easing** by what the element does:
+3. **Spring or curve,** for each movement, by this question: can a finger hold it, or can its target change on the way? Yes: a spring, which goes on with the speed it has. No, or the web without a motion library: a curve with a duration. The product's own system first; the platform's second; the values here last.
+   **Spring:** stiffness and damping ratio, never a duration; beside them the time it takes, as reckoned. Movement and size may have a little bounce, colour and opacity none. Values of Material 3, how they read on iOS and as CSS, letting go of a drag: `references/springs.md`.
+   **Curve** by what the element does:
    | Movement | Easing | Typical curve |
    |---|---|---|
-   | Enters the screen | Decelerate (ease-out) | `cubic-bezier(0, 0, 0.2, 1)` |
-   | Leaves the screen | Accelerate (ease-in) | `cubic-bezier(0.4, 0, 1, 1)` |
-   | Moves within the screen | Standard (ease-in-out) | `cubic-bezier(0.4, 0, 0.2, 1)` |
+   | Enters the screen | Decelerate (ease-out) | `cubic-bezier(0, 0, 0, 1)` |
+   | Leaves the screen | Accelerate (ease-in) | `cubic-bezier(0.3, 0, 1, 1)` |
+   | Moves within the screen | Standard (ease-in-out) | `cubic-bezier(0.2, 0, 0, 1)` |
    | Opacity or colour only | Linear | `linear` |
-   Use springs where the platform offers them and the element follows a finger. Bounce and overshoot only where the brand character asks for it, never on error or on anything urgent.
+   These are the standard set of Material 3. `(0, 0, 0.2, 1)`, `(0.4, 0, 1, 1)` and `(0.4, 0, 0.2, 1)` are its older set, now named legacy: keep them in a product that has them, choose them for nothing new. Overshoot only where the brand character asks for it, never on error or on anything urgent.
 4. **Choreograph.** One focal movement at a time. Related elements move together; a list may stagger by 20 to 40 ms per item, capped so that the whole takes no longer than `slow`. Outgoing content leaves before incoming content arrives, or they cross-fade.
    Say for each movement what happens when it is broken off, turned round or started again: from where it is, never from the beginning; the control answers meanwhile (`changing-state.md` of `xnm-microinteraction-design`). Values are recommendations until they ran on a device.
 5. **Design the reduced-motion version** for people who ask their system for less motion: replace movement, scaling and parallax with a short fade or an instant change; keep feedback and state changes visible. Anything that moves for more than 5 seconds on its own can be paused.
 6. **Protect performance.** Animate position, scale, rotation and opacity; avoid animating layout. A motion that cannot hold the display's frame rate on the weakest target device is simplified.
-7. **Write the spec table** and name tokens, so that the same values are used everywhere.
+7. **Write the spec table** and name tokens, so that the same values are used everywhere. A whole one, from the trigger to the way back: `references/example.md`.
 
 ## Rules
 | Code | Rule |
@@ -73,6 +75,7 @@ Use without asking what the project says about its technology and design system 
 | MTN-07 | Motion that starts on its own, lasts over 5 seconds and runs beside other content can be paused, stopped or hidden (WCAG 2.2, 2.2.2 Pause, Stop, Hide, level A) |
 | MTN-08 | Entering and leaving follow one spatial model, so that things return where they came from |
 | MTN-09 | Meaning carried by motion is also carried without it (text, state, position) |
+| MTN-10 | What a finger can hold says: what it follows one to one, from which distance or speed letting go decides, which speed the spring takes over, and how the same is done without the gesture |
 
 ## Where the numbers come from
 Every number in this skill carries one of the four labels of `docs/conventions.md` of the library: **Standard** (a standard or law, with its clause), **Research** (a study, with author, year and link), **Platform** (a platform's guideline, with link), **Judgement** (design experience, said plainly). A Judgement value is a starting point to adjust; a Standard value is not.
@@ -81,7 +84,8 @@ Every number in this skill carries one of the four labels of `docs/conventions.m
 |---|---|---|
 | Feedback to a press within 100 ms | Research | Miller, R. B. (1968), Response time in man-computer conversational transactions, https://doi.org/10.1145/1476589.1476628; Card, S. K., Robertson, G. G., Mackinlay, J. D. (1991), The information visualizer, an information workspace, https://doi.org/10.1145/108844.108874 (the 0.1 s limit) |
 | Duration scale: 0 to 100, 100 to 200, 200 to 300, 300 to 500 ms; leaving about three quarters of entering; nothing awaited over 500 ms | Judgement | Design experience, in line with the duration ranges of platform motion guidance (Material Design 3, https://m3.material.io (not re-read for this table; confirm the current value)) |
-| Easing curves `cubic-bezier(0, 0, 0.2, 1)`, `(0.4, 0, 1, 1)`, `(0.4, 0, 0.2, 1)` | Platform | Standard easing set of Material Design; Material Design 3, https://m3.material.io (not re-read for this table; confirm the current value) |
+| Easing curves `cubic-bezier(0, 0, 0, 1)`, `(0.3, 0, 1, 1)`, `(0.2, 0, 0, 1)`, and which are legacy | Platform | Material 3, tokens `md.sys.motion.easing` in the source of Material Web, https://github.com/material-components/material-web/blob/main/tokens/versions/v0_192/_md-sys-motion.scss (read January 2027) |
+| Springs | Platform | with their sources in `references/springs.md` |
 | Stagger 20 to 40 ms per item | Judgement | Design experience |
 | No more than three flashes in one second | Standard | WCAG 2.2, 2.3.2 Three Flashes, level AAA (stricter than 2.3.1, level A), https://www.w3.org/TR/WCAG22/ |
 | Motion that starts on its own and lasts over 5 seconds can be paused, stopped or hidden | Standard | WCAG 2.2, 2.2.2 Pause, Stop, Hide, level A |
@@ -93,6 +97,7 @@ Every number in this skill carries one of the four labels of `docs/conventions.m
 | Purpose | Everything fades and slides "to feel modern" | The sheet rises from the button that opened it and returns to it |
 | Duration | 800 ms dialog on every open | 250 ms in, 200 ms out |
 | Easing | Linear slide | Decelerate in, accelerate out |
+| Spring | "Spring, 300 ms, a bit bouncy" | Stiffness 700, damping ratio 0.9, starts with the speed of the finger; at rest after about 0.2 s |
 | Choreography | Twelve list items each bounce in turn for 2 s | Items fade up with a 30 ms stagger, done in 300 ms |
 | Reduced motion | Parallax still runs | Movement replaced by a 150 ms fade; state changes remain visible |
 | Spec | "Make it smooth" | Table with element, property, from, to, duration token, easing token, delay, reduced-motion value |
@@ -101,8 +106,9 @@ Every number in this skill carries one of the four labels of `docs/conventions.m
 ```
 # Motion spec – <product or flow> – <date>
 ## Motion character (three words) and where motion is not used
-## Tokens: durations · easings · stagger
-## Spec table: element · trigger · purpose · property · from → to · duration · easing · delay · reduced-motion version
+## Tokens: springs (stiffness, damping ratio) · durations · easings · stagger
+## Spec table: element · trigger · purpose · property · from → to · spring, or duration and easing · delay · broken off · reduced-motion version
+## Gestures: follows · decides at · speed taken over · the way without the gesture
 ## Choreography notes per transition
 ## Performance notes and the weakest target device
 ## Open questions

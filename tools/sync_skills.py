@@ -32,8 +32,8 @@ ANSWER = (
     "every case, state, source. Say what each leaves out and advise one: deep where an error harms people, rights, privacy, money or data, for "
     "many linked screens, roles or markets, before a release or handover; else standard. How: `depth.md` of `xnm`. Take your own advice without "
     "asking for one element (quick), at \"you choose\", or with nobody there; a depth handed over holds. Risks get a close look at every depth.\n"
-    "- **Short:** say each thing once, and nothing nobody asked for. The template is for a report asked for or shared, without empty parts or the "
-    "work done.\n"
+    "- **Short:** say each thing once, and add no content nobody asked for. The template is for a report (asked for, shared, or due as a page), without "
+    "empty parts or the work done.\n"
     "- **Always in:** evidence, risks to safety, privacy or money, contradictions, what could not be judged. Nothing wrong: say so; an optional "
     "check holds up no yes.\n"
     "- Close with one next step to send back, no skill name; none for a bare result.")
@@ -120,7 +120,7 @@ EVIDENCE_SKILLS = {"xnm-review-orchestrator", "xnm-heuristic-evaluation", "xnm-c
 
 # The form of a result that people read by themselves. The script and its rules stand with one skill; the order of the sections is the point.
 PAGE = (
-    "**A result that is more than a short answer is handed over as an HTML report, unasked,** kind `{kind}`; the reply holds its conclusion in three to "
+    "**A result that is more than a short answer is handed over as an HTML report, unasked,** kind `{kind}`: the form of the same result, with nothing added for it; the reply holds its conclusion in three to "
     "five lines. **The order is fixed: overview (the answer, key figures, a picture), figures as charts, problems in short, and only then the detail**, what "
     "next, and the full list in an appendix. Never a row of findings first. A template below says what belongs in, not in which order. Before the first "
     "line read `report.md` in the references of `xnm-presentation-website`; build with its `report_site.py` (`start`, `check` without a fault, `build`), and look at it once. "

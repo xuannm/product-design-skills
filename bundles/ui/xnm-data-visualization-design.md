@@ -19,7 +19,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 ## The answer
 - **Conclusion first**, then evidence, what to decide and who decides, next step; in the user's language and form. A decider gets verdict, risk, choice; a designer what, where, why; a builder values, states, criteria. Findings and levels are the same for every reader.
 - **The user picks the depth,** in any words. None named and the job is a screen, a flow, a document or more: first one question to click (`AskUserQuestion`, else A, B, C), then wait. Quick: the few points that matter. Standard: all main ones, serious ones checked again. Deep: every case, state, source. Say what each leaves out and advise one: deep where an error harms people, rights, privacy, money or data, for many linked screens, roles or markets, before a release or handover; else standard. How: `depth.md` of `xnm`. Take your own advice without asking for one element (quick), at "you choose", or with nobody there; a depth handed over holds. Risks get a close look at every depth.
-- **Short:** say each thing once, and nothing nobody asked for. The template is for a report asked for or shared, without empty parts or the work done.
+- **Short:** say each thing once, and add no content nobody asked for. The template is for a report (asked for, shared, or due as a page), without empty parts or the work done.
 - **Always in:** evidence, risks to safety, privacy or money, contradictions, what could not be judged. Nothing wrong: say so; an optional check holds up no yes.
 - Close with one next step to send back, no skill name; none for a bare result.
 
@@ -83,7 +83,7 @@ A table that people search, filter, select in or edit, an admin list, a grid: re
 | DVZ-09 | Missing, partial and estimated data are shown as such, never drawn as zero |
 | DVZ-10 | Values shown on hover are reachable by keyboard and touch |
 | DVZ-12 | Order, filter, search, totals and "select all" cover all records, or say that they cover only the loaded ones |
-| DVZ-13 | Total, jump to a page, action on many and export are shown only if the service offers them; else they are questions |
+| DVZ-13 | Total, jump to a page, action on many and export are shown only if the service offers them; else they are questions. The drawing promises too: no search, sorting or count in it that the service cannot do yet; draw what works today and mark the wanted part as such |
 | DVZ-11 | In tables, numbers are right-aligned with tabular figures and consistent decimals |
 
 ## Weak and strong

@@ -17,7 +17,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 ## The answer
 - **Conclusion first**, then evidence, what to decide and who decides, next step; in the user's language and form. A decider gets verdict, risk, choice; a designer what, where, why; a builder values, states, criteria. Findings and levels are the same for every reader.
 - **The user picks the depth,** in any words. None named and the job is a screen, a flow, a document or more: first one question to click (`AskUserQuestion`, else A, B, C), then wait. Quick: the few points that matter. Standard: all main ones, serious ones checked again. Deep: every case, state, source. Say what each leaves out and advise one: deep where an error harms people, rights, privacy, money or data, for many linked screens, roles or markets, before a release or handover; else standard. How: `depth.md` of `xnm`. Take your own advice without asking for one element (quick), at "you choose", or with nobody there; a depth handed over holds. Risks get a close look at every depth.
-- **Short:** say each thing once, and nothing nobody asked for. The template is for a report asked for or shared, without empty parts or the work done.
+- **Short:** say each thing once, and add no content nobody asked for. The template is for a report (asked for, shared, or due as a page), without empty parts or the work done.
 - **Always in:** evidence, risks to safety, privacy or money, contradictions, what could not be judged. Nothing wrong: say so; an optional check holds up no yes.
 - Close with one next step to send back, no skill name; none for a bare result.
 
@@ -37,6 +37,7 @@ After saving, deleting or sending, a person sees where it stands as far as that 
 1. **Question every field.** For each: who uses the answer, what happens if it is missing, can it be inferred, defaulted or asked later? Remove what has no user of the answer. Mark the rest required, or optional with the reason.
 2. **Group and order.** Group fields by topic in the order a person would say them. Easy and expected first; sensitive or effortful later, with the reason for asking next to the field.
    **One exception goes before this order:** what decides whether the person can finish or be accepted at all, even if it is not easy to answer. Look for it in the conditions, the deadlines and the reasons for refusals: who may apply, an approval that takes time, a document that must cover an amount or a period. Ask it at the start, before the long part, an upload or a payment, and compare the answer with the rule at once. Not met: say so there, with what the person can do and by when; block only what is really excluded. Ask only what decides; the proof and other sensitive data keep their later place. What merely has to be fetched is announced at the start, not asked. No such condition: no extra question.
+   **What cannot be known yet is not asked yet:** a reading, a number or a date that exists only later gets a reminder on the day, with one field. What is fetched from elsewhere may be skipped and added.
 3. **Choose the layout.** One column, unless practised people copy from something with two. Labels above fields. Related short fields (day, month, year) may share a row. Field width hints at answer length. Many parts, or beside a record: `dense-screens.md` of `xnm-visual-hierarchy-design`.
 4. **Choose the control for each field:**
    | Answer | Control |
@@ -76,6 +77,8 @@ After saving, deleting or sending, a person sees where it stands as far as that 
 
     Drafts, autofill, checks by the server, pressed twice, broken off, two people, errors from the server: `references/form-cases.md`.
 11. **Design the end:** what was received, what happens next, how to change it.
+12. **Draw the screens, in the order people meet them:** the main way, and every branch that has fields of its own, each as a plain frame (a code block is enough) with the real heading, labels, help and button and a believable answer filled in; then the check before sending, and the end. Messages that come later (a reminder, a change of status) with their words. The table of fields follows for the builder and holds only the fields that stay; what goes is one short list with reasons. Somebody who reads only the drawings can build it.
+    Then say what could go live first and help at once, if the whole takes long or hangs on an answer.
 
 ## Rules
 | Code | Rule |
@@ -111,13 +114,13 @@ After saving, deleting or sending, a person sees where it stands as far as that 
 ## Output
 ```
 # Form design – <form> – <date>
-## Purpose and what happens with the answers
+## What changes and why, in a few lines
+## Screens, drawn: main way · branches with fields of their own · check before sending · end · later messages
 ## Field table: field · required? · who uses it · control · input type / autocomplete · default · help text · validation · error messages
 ## Removed or deferred fields, with the reason
-## Groups and order, and what is asked first because it decides
-## Validation timing and summary behaviour
-## Primary action, progress and end state
-## Open questions
+## What is asked first because it decides, and what comes later
+## Validation timing, errors, no answer after sending
+## What can go live first · Open questions
 ```
 
 ---

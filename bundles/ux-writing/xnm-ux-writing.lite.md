@@ -518,7 +518,7 @@ Rules, templates and review codes for interface text: button labels, titles, war
 | Error | What failed + why + how to fix | "Upload failed. The file is larger than 20 MB. Choose a smaller file" |
 | Unavailable feature | Feature + when available + alternative | "Available after you verify your email. Resend the email" |
 | Empty state | Nothing yet + how to get some | "No saved places. Tap ☆ on a place to save it" |
-| Button | A specific verb, ≤ 2 words | "Send payment" instead of "OK" |
+| Button | A specific verb, with its object where the verb alone leaves open what happens; as short as that allows, mostly 1 to 3 words | "Send payment" instead of "OK" |
 | Risk confirmation | Ask about the exact action, with explicit buttons | "Delete this account?" → [Delete] [Cancel] |
 | Release note | What is new for you, how long it takes, conditions | No internal defect codes |
 
