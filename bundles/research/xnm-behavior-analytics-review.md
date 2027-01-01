@@ -1,6 +1,6 @@
 # xnm-behavior-analytics-review
 
-> Read the data of a live product and turn it into findings, causes to check and improvements worth making: activation, retention, cohorts, engagement, churn, funnels, heatmaps. Use to find where people struggle or leave, why a figure moved, or what an improvement could bring. Not for defining success metrics (xnm-ux-metrics-heart), significance calculations (xnm-ux-statistics) or running an experiment (xnm-ab-test-plan).
+> Read the data of a live product (activation, retention, cohorts, engagement, churn, funnels, heatmaps) and turn it into findings, causes to check and improvements worth making. Use to find where people struggle or leave, why a figure moved, or what an improvement could bring. Not for defining success metrics (xnm-ux-metrics-heart), significance calculations (xnm-ux-statistics) or running an experiment (xnm-ab-test-plan).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 

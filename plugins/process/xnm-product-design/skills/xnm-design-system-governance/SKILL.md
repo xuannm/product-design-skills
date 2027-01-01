@@ -1,6 +1,6 @@
 ---
 name: xnm-design-system-governance
-description: "Run a design system that has users and find what to improve in it: doubles, missing variants, tokens in the wrong role, chances to reuse, and what each proposed change touches; also decision rights, contributions, exceptions, conflicts between consistency and other aims, versions, migration, drift between design and code, adoption, design debt. Use when a system has grown wild, teams avoid it or disagree, or a part is to be merged, replaced or removed. Not for starting or cutting a system (xnm-design-system-foundations), one Figma file against its system (xnm-design-system-lint) or notes for a release (xnm-design-release-notes)."
+description: "Improve and run a design system already in use: doubles, missing variants, tokens in the wrong role, chances to reuse, and what each proposed change touches; also decision rights, contributions, exceptions, conflicts between consistency and other aims, versions, migration, drift between design and code, adoption, design debt. Use when a system has grown wild, teams avoid it or disagree, or a part is to be merged, replaced or removed. Not for starting or cutting a system (xnm-design-system-foundations), one Figma file against its system (xnm-design-system-lint) or notes for a release (xnm-design-release-notes)."
 user-invocable: false
 ---
 

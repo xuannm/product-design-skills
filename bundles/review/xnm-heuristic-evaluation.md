@@ -1,6 +1,6 @@
 # xnm-heuristic-evaluation
 
-> Expert review of a design against general usability principles. Use for a quick, principle-based review of any interface. Not for the fixed checklists of a channel (xnm-mobile-app-audit or xnm-web-audit), one task walked step by step (xnm-cognitive-walkthrough-goms), or how the screen looks (xnm-visual-design-review).
+> Review a design by general usability principles, as an expert. Use for a quick, principle-based review of any interface. Not for the fixed checklists of a channel (xnm-mobile-app-audit or xnm-web-audit), one task walked step by step (xnm-cognitive-walkthrough-goms), or how the screen looks (xnm-visual-design-review).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 

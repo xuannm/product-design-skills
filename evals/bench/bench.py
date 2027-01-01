@@ -576,6 +576,28 @@ def report_csv(r):
     return csv_text(rows + [[s, i, c, v["state"], v["share"], v["usable"], v["critical"], v["words"]]
                             for s, b in r["sets"].items() for i, by in b["cases"].items() for c, v in by.items()])
 
+def retests(evals):
+    """Later comparisons that rank whole answers: what each `retest.json` under results names, counted from the marks beside it. They give no class."""
+    out = {}
+    for f in sorted((evals / "results").glob("*/retest.json")):
+        info = read(f)
+        marks = {}
+        for name in info["marks"]:
+            for task, readers in read(f.parent / name).items():
+                marks.setdefault(task, []).extend(v["rank"] for v in readers.values() if isinstance(v, dict) and "rank" in v)
+        for skill, t in info["skills"].items():
+            ranks = [k for task in t["tasks"] for k in marks.get(task, []) if t["version"] in k and info["against"] in k]
+            lost = [task for task in t["tasks"] if not any(t["version"] in k and info["against"] in k for k in marks.get(task, []))]
+            if lost:
+                raise Problem("%s: %s has no ranking of %s against %s in %s" % (f, skill, t["version"], info["against"], ", ".join(lost)))
+            out.setdefault(skill, []).append({"date": info["date"], "version": t["version"], "against": info["against"], "tasks": len(t["tasks"]),
+                                              "preferred": sum(k.index(t["version"]) < k.index(info["against"]) for k in ranks), "of": len(ranks)})
+    return out
+
+def retest_text(found):
+    return "; ".join("%s: %s preferred to %s in %d of %d readings, %d task%s" % (
+        t["date"], t["version"], t["against"], t["preferred"], t["of"], t["tasks"], "" if t["tasks"] == 1 else "s") for t in found) or "no"
+
 def coverage(root, evals, profiles, case_paths):
     """Every skill of the library with what is stored about it. Older runs are listed, but only benchmark runs give a class."""
     plugins, rows, runs = library(root), {}, [Run(p) for p in find_runs([evals / "results"])]
@@ -587,7 +609,7 @@ def coverage(root, evals, profiles, case_paths):
         routing += [x.get("expect") for x in read(f)["requests"]]
     routing += [x["expect"] for x in read(evals / "triggering.json")["cases"]] if (evals / "triggering.json").exists() else []
     stored = [p for p in (evals / "results").rglob("run-*") if p.is_dir()]
-    policy = read(HERE / "policy.json")
+    policy, again = read(HERE / "policy.json"), retests(evals)
     for skill, plugin in plugins.items():
         names = {skill, skill.partition("-")[2]}
         folders = [p for p in (evals / skill).iterdir() if p.is_dir()] if (evals / skill).is_dir() else []
@@ -595,17 +617,17 @@ def coverage(root, evals, profiles, case_paths):
         own = [p for p in own if names & {re.sub(r"^\d{4}-\d\d-\d\d-", "", part) for part in p}]
         mine = [r for r in records if r["skill"] == skill]
         c = classify(mine, policy)
-        dates = [p[0][:10] for p in own] + ([c["last"]] if c["last"] else [])
+        dates = [p[0][:10] for p in own] + ([c["last"]] if c["last"] else []) + [t["date"] for t in again.get(skill, [])]
         rows[skill] = {"plugin": plugin, "profile": profile_of({"skill": skill, "category": None}, profiles, plugins), "case_folders": len(folders),
                        "bench_cases": sum(b["skill"] == skill for b in bench), "routing_requests": sum(skill in (e if isinstance(e, list) else [e]) for e in routing),
                        "runs_stored": len(own) + 2 * len(mine), "configurations": sorted({p[-2] for p in own} | {r[k] for r in mine for k in ("new", "old")}),
-                       "class": c["class"], "rests_on": c["basis"], "last_evaluation": max(dates, default="never")}
+                       "class": c["class"], "rests_on": c["basis"], "tried_again": again.get(skill, []), "last_evaluation": max(dates, default="never")}
     return rows
 
 def coverage_rows(rows):
-    head = ["Skill", "Plugin", "Profile", "Case folders", "Benchmark cases", "Routing requests", "Runs stored", "Configurations compared", "Class", "Rests on", "Last evaluation"]
+    head = ["Skill", "Plugin", "Profile", "Case folders", "Benchmark cases", "Routing requests", "Runs stored", "Configurations compared", "Class", "Rests on", "Tried again", "Last evaluation"]
     return [head] + [[s, v["plugin"], v["profile"] or "none", v["case_folders"], v["bench_cases"], v["routing_requests"], v["runs_stored"],
-                      ", ".join(v["configurations"]) or "none", v["class"], v["rests_on"], v["last_evaluation"]] for s, v in rows.items()]
+                      ", ".join(v["configurations"]) or "none", v["class"], v["rests_on"], retest_text(v.get("tried_again", [])), v["last_evaluation"]] for s, v in rows.items()]
 
 STYLE = """:root{color-scheme:light dark;--line:#8886;--soft:#8881}body{font:16px/1.5 system-ui,sans-serif;margin:2rem auto;max-width:76rem;padding:0 1rem;
 background:Canvas;color:CanvasText}table{border-collapse:collapse;font-size:.875rem}th,td{border:1px solid var(--line);padding:.35rem .6rem;text-align:left;
@@ -792,7 +814,7 @@ def cmd_report(a, profiles):
 def cmd_coverage(a, profiles):
     rows = coverage(a.library, EVALS if a.evals is None else pathlib.Path(a.evals), profiles, a.cases)
     done = sum(v["class"] != "Not evaluated" for v in rows.values())
-    text = "# What is known about each skill\n\nGenerated by evals/bench/bench.py on %s from the stored results; do not edit.\n\n%d skills, %d with a class from benchmark runs. `Not evaluated` is a normal value: it says that no comparison allows a statement, not that the skill is bad. Older runs under evals/results are counted, but they were marked by other rules and give no class.\n\n%s" % (
+    text = "# What is known about each skill\n\nGenerated by evals/bench/bench.py on %s from the stored results; do not edit.\n\n%d skills, %d with a class from benchmark runs. `Not evaluated` is a normal value: it says that no comparison allows a statement, not that the skill is bad. Older runs under evals/results are counted, but they were marked by other rules and give no class. `Tried again` shows later comparisons on new tasks, where readers ranked whole answers: they do not change the class, and where they are newer than it, read them first.\n\n%s" % (
         a.date, len(rows), done, table(coverage_rows(rows)))
     if not a.out:
         print(text)

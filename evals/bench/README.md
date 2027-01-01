@@ -106,6 +106,7 @@ New held-out cases are written by someone who has not seen the skills. Commit th
 - One run for each case does not show how much replies vary. Store repeats as separate results folders.
 - The interval covers the choice of cases. It does not cover variation between runs, markers or models. Two measures are tested in each comparison and nothing is corrected for that.
 - `coverage` finds older runs by the name of the skill in their path. Runs of tests that belong to no single skill are not listed.
+- Comparisons that rank whole answers are not in the format of this tool. A `retest.json` beside their marks (date, `against`, files with marks, and for each skill its version and tasks) brings them into the column "Tried again" of `coverage`. They give no class.
 
 ---
 

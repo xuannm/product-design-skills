@@ -693,7 +693,7 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 - `xnm-business-rules-decision-model`: Find, write and test business rules, and model decisions as decision tables or in DMN. Not: `xnm-requirements-analysis`, `xnm-abnormal-case-finder`
 - `xnm-domain-model`: Build the domain model of a product: its business entities and how they relate, as a UML class diagram with a glossary, and an …. Not: `xnm-information-architecture`, `xnm-state-machine-model`
 - `xnm-nonfunctional-requirements`: Turn quality words into measurable non-functional requirements with a scenario, a target and a way to verify. Not: `xnm-requirements-analysis`, `xnm-accessibility-review`
-- `xnm-requirements-analysis`: Turn raw input into analysed requirements: classified, testable, traced, checked for conflicts and gaps. Not: `xnm-spec-writer`, `xnm-nonfunctional-requirements`, `xnm-technical-input-to-design`
+- `xnm-requirements-analysis`: Turn raw input into analysed requirements, from a brief, meeting notes, interviews, tickets or a list of wishes: classified, testable, traced, checked for conflicts …. Not: `xnm-spec-writer`, `xnm-nonfunctional-requirements`, `xnm-technical-input-to-design`
 - `xnm-sequence-model`: Model one scenario as a UML sequence diagram with an interface list and failure handling. Not: `xnm-business-process-model`, `xnm-state-machine-model`
 - `xnm-state-machine-model`: Model the life cycle of one business object as a UML state machine with a state-by-event table. Not: `xnm-domain-model`, `xnm-business-process-model`, `xnm-spec-writer`
 - `xnm-use-case-model`: Build the use-case model of a system. Not: `xnm-use-case-writer`, `xnm-business-process-model`
@@ -707,10 +707,10 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 Generated from the descriptions of the skills by `tools/sync_skills.py`. It lists what the library holds, not what is installed. "Not" names the neighbours that a request may belong to instead.
 
 - `xnm-component-spec`: Specify one reusable UI component so that design and code match: purpose, anatomy, variants, properties, states, behaviour, content rules, accessibility and tokens. Not: `xnm-concept-to-system`, `xnm-spec-writer`, `xnm-pattern-library`
-- `xnm-concept-to-system`: Turn an agreed look into a working design system: decisions with reasons, tokens with themes, the few components needed, proof on real screens; or …. Not: `xnm-art-direction`, `xnm-design-system-foundations`, `xnm-design-tokens`, `xnm-component-spec`, `xnm-figma-production`
+- `xnm-concept-to-system`: Turn an agreed look into a working design system, from a brief, concept, screenshot, moodboard or finished screen: decisions with reasons, tokens with themes …. Not: `xnm-art-direction`, `xnm-design-system-foundations`, `xnm-design-tokens`, `xnm-component-spec`, `xnm-figma-production`
 - `xnm-design-library-structure`: Structure a design-tool component library so that designers find, use and trust it: files and pages, component naming, variants and properties, layout behaviour, variables …. Not: `xnm-figma-production`, `xnm-design-system-lint`
 - `xnm-design-system-foundations`: Start, reset or cut a design system for a team: inventory of the interface, scope, architecture, foundations that fit each other, principles, first release …. Not: `xnm-concept-to-system`, `xnm-design-system-governance`, `xnm-design-system-lint`
-- `xnm-design-system-governance`: Run a design system that has users and find what to improve in it: doubles, missing variants, tokens in the wrong role, chances to …. Not: `xnm-design-system-foundations`, `xnm-design-system-lint`, `xnm-design-release-notes`
+- `xnm-design-system-governance`: Improve and run a design system already in use: doubles, missing variants, tokens in the wrong role, chances to reuse, and what each proposed …. Not: `xnm-design-system-foundations`, `xnm-design-system-lint`, `xnm-design-release-notes`
 - `xnm-design-tokens`: Design a token architecture: tiers, naming, types, values, themes and modes, and how tokens flow from design to code. Not: `xnm-concept-to-system`, `xnm-design-system-lint`, `xnm-color-system`
 - `xnm-pattern-library`: Document a recurring design solution as a pattern: the problem, when it applies, the solution built from components, variations, and what not to do. Not: `xnm-component-spec`, `xnm-content-strategy`
 - `xnm-theming-multibrand`: Design how one design system serves several brands, products, platforms or modes: what is shared, what a theme may change, the theme contract, and …. Not: `xnm-design-tokens`, `xnm-concept-to-system`
@@ -724,7 +724,7 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 Generated from the descriptions of the skills by `tools/sync_skills.py`. It lists what the library holds, not what is installed. "Not" names the neighbours that a request may belong to instead.
 
 - `xnm-content-strategy`: Plan the content of a product or site as a system. Not: `xnm-ux-writing`, `xnm-terminology-manager`, `xnm-information-architecture`
-- `xnm-design-thinking-plan`: Plan a whole project or sprint as a design-thinking cycle. Not: `xnm-discovery-plan`, `xnm`, `xnm-design-workflows`
+- `xnm-design-thinking-plan`: Plan a design-thinking cycle for a whole project or sprint. Not: `xnm-discovery-plan`, `xnm`, `xnm-design-workflows`
 - `xnm-figma-production`: Build, change or check a design in Figma as real layers: automatic layout, named layers, editable text, components with properties, variables, styles, prototype links …. Not: `xnm-art-direction`, `xnm-design-library-structure`, `xnm-design-system-lint`, `xnm-figma-to-prototype`, `xnm-figma-english-editor`
 - `xnm-figma-to-prototype`: Build a working HTML prototype people can click through, from a brief, requirements, a screenshot, a technical description or a Figma design, or change …. Not: `xnm-prototype-plan`, `xnm-figma-production`, `xnm-prototype-device-packaging`, `xnm-browser-check`, `xnm-presentation-website`
 - `xnm-ideation`: Generate, structure and narrow design ideas for a defined problem, alone with the assistant or as a session plan. Not: `xnm-discovery-plan`, `xnm-prioritization`, `xnm-art-direction`, `xnm-workshop-plan`
@@ -766,12 +766,12 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 Generated from the descriptions of the skills by `tools/sync_skills.py`. It lists what the library holds, not what is installed. "Not" names the neighbours that a request may belong to instead.
 
 - `xnm-form-design`: Design a form: which fields to ask, their order, grouping, labels, input types, defaults, validation and error messages. Not: `xnm-web-audit`, `xnm-ux-writing`
-- `xnm-input-and-gesture-design`: Design how people operate an interface with touch, mouse, keyboard and assistive input: target sizes, gestures and their visible alternatives, hover, focus order, shortcuts. Not: `xnm-accessibility-review`
+- `xnm-input-and-gesture-design`: Design touch, mouse, keyboard and assistive input: target sizes, gestures and their visible alternatives, hover, focus order, shortcuts. Not: `xnm-accessibility-review`
 - `xnm-interaction-flow-design`: Design the flow of one user task across screens: entry points, steps, decisions, exits and unhappy paths, drawn as a screen flow, and how …. Not: `xnm-information-architecture`, `xnm-business-process-model`
 - `xnm-microinteraction-design`: Design one small interaction in detail: its trigger, rules, feedback, and what changes on repeat use. Not: `xnm-interaction-flow-design`, `xnm-motion-design-spec`
 - `xnm-motion-design-spec`: Specify motion in an interface: what moves, why, duration, easing, order, and the reduced-motion version, as tokens and a table developers can build from. Not: `xnm-microinteraction-design`
 - `xnm-notification-design`: Design a product's notifications and permission requests: what deserves a notification, which channel, when, how often, the wording, and the settings. Not: `xnm-email-review`
-- `xnm-onboarding-design`: Design how people get to value and stay: the first run, the shortest path to first value, what to ask and when, guidance in …. Not: `xnm-form-design`, `xnm-conversion-review`, `xnm-notification-design`
+- `xnm-onboarding-design`: Design onboarding, how people get to value and stay: the first run, the shortest path to first value, what to ask and when, guidance …. Not: `xnm-form-design`, `xnm-conversion-review`, `xnm-notification-design`
 - `xnm-states-and-feedback-design`: Design every state of a screen or component and the feedback for each action: empty, loading, partial, error pages such as 404 and 500 …. Not: `xnm-abnormal-case-finder`, `xnm-motion-design-spec`
 
 ---
@@ -783,12 +783,12 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 Generated from the descriptions of the skills by `tools/sync_skills.py`. It lists what the library holds, not what is installed. "Not" names the neighbours that a request may belong to instead.
 
 - `xnm-ab-test-plan`: Plan an A/B or multivariate experiment on a live product and read its result. Not: `xnm-usability-test-plan`, `xnm-ux-statistics`, `xnm-ux-metrics-heart`
-- `xnm-behavior-analytics-review`: Read the data of a live product and turn it into findings, causes to check and improvements worth making: activation, retention, cohorts, engagement, churn …. Not: `xnm-ux-metrics-heart`, `xnm-ux-statistics`, `xnm-ab-test-plan`
+- `xnm-behavior-analytics-review`: Read the data of a live product and turn it into findings, causes to check and improvements worth making. Not: `xnm-ux-metrics-heart`, `xnm-ux-statistics`, `xnm-ab-test-plan`
 - `xnm-card-sorting`: Plan and analyse a card sort, where users group items into categories. Not: `xnm-tree-testing`, `xnm-information-architecture`
 - `xnm-cognitive-walkthrough-goms`: Expert inspection of one task, step by step, with no users. Not: `xnm-heuristic-evaluation`, `xnm-usability-test-plan`
 - `xnm-design-benchmark-research`: Benchmark how other products solve a feature, screen or flow: real screenshots side by side with notes, strengths, weaknesses, where ours is behind or …. Not: `xnm-review-orchestrator`, `xnm-competitor-benchmark`, `xnm-user-interviews`, `xnm-usability-test-plan`
 - `xnm-diary-study`: Plan and analyse a diary study. Not: `xnm-user-interviews`, `xnm-usability-test-plan`
-- `xnm-findings-presentation`: Turn research or review results into a presentation or report that leads to a decision. Not: `xnm-qualitative-analysis`, `xnm-ux-statistics`, `xnm-presentation-website`, `xnm-review-publisher`
+- `xnm-findings-presentation`: Present research or review results, as slides or a report that leads to a decision. Not: `xnm-qualitative-analysis`, `xnm-ux-statistics`, `xnm-presentation-website`, `xnm-review-publisher`
 - `xnm-journey-map-service-blueprint`: Build a customer journey map and a service blueprint on top of it, and redesign the service behind them. Not: `xnm-persona-jtbd`, `xnm-business-process-model`
 - `xnm-persona-jtbd`: Build personas and Jobs-to-be-Done from user data, including switch interviews and the opportunity score, and review a design from one user's point of view. Not: `xnm-journey-map-service-blueprint`, `xnm-user-interviews`
 - `xnm-qualitative-analysis`: Turn raw qualitative data into themes and findings with their evidence. Not: `xnm-user-interviews`, `xnm-diary-study`, `xnm-ux-statistics`, `xnm-research-synthesis`, `xnm-research-review`, `xnm-findings-presentation`
@@ -818,7 +818,7 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 - `xnm-design-critique-session`: Facilitate a design critique, as a meeting or in writing without one. Not: `xnm-heuristic-evaluation`, `xnm-visual-design-review`, `xnm-workshop-plan`
 - `xnm-design-system-lint`: Check a Figma file against its design system. Not: `xnm-figma-production`, `xnm-ui-pixel-qa`, `xnm-visual-design-review`, `xnm-design-build-parity`, `xnm-design-tokens`
 - `xnm-email-review`: Review product and marketing emails as part of the experience. Not: `xnm-writing-review`
-- `xnm-heuristic-evaluation`: Expert review of a design against general usability principles. Not: `xnm-mobile-app-audit`, `xnm-web-audit`, `xnm-cognitive-walkthrough-goms`, `xnm-visual-design-review`
+- `xnm-heuristic-evaluation`: Review a design by general usability principles, as an expert. Not: `xnm-mobile-app-audit`, `xnm-web-audit`, `xnm-cognitive-walkthrough-goms`, `xnm-visual-design-review`
 - `xnm-intranet-review`: Review an intranet or employee portal. Not: `xnm-web-audit`
 - `xnm-mobile-app-audit`: Checklist audit of an iOS or Android app design. Not: `xnm-web-audit`, `xnm-heuristic-evaluation`, `xnm-accessibility-review`
 - `xnm-navigation-review`: Review the navigation of an app or site. Not: `xnm-information-architecture`, `xnm-tree-testing`, `xnm-search-ux-review`
@@ -859,8 +859,8 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 Generated from the descriptions of the skills by `tools/sync_skills.py`. It lists what the library holds, not what is installed. "Not" names the neighbours that a request may belong to instead.
 
 - `xnm`: Start here for product design: say what you need in plain words, in any language, or call xnm alone for a short menu; also …
-- `xnm-design-workflows`: Carry a design job from its first input to results people can review, or lead somebody step by step from a feature idea to …. Not: `xnm`, `xnm-design-thinking-plan`
-- `xnm-discovery-plan`: Work out what has to be learned before deciding, and how: problem, assumptions, research questions, method, whom to ask and what such a sample …. Not: `xnm-user-interviews`, `xnm-survey-design`, `xnm-usability-test-plan`, `xnm-research-review`, `xnm-ux-strategy`, `xnm-design-thinking-plan`, `xnm`
+- `xnm-design-workflows`: Run a design job of several steps, from its first input to results people can review, or lead somebody step by step from a …. Not: `xnm`, `xnm-design-thinking-plan`
+- `xnm-discovery-plan`: Plan the research before a decision: what has to be learned, and how; problem, assumptions, research questions, method, whom to ask and what such …. Not: `xnm-user-interviews`, `xnm-survey-design`, `xnm-usability-test-plan`, `xnm-research-review`, `xnm-ux-strategy`, `xnm-design-thinking-plan`, `xnm`
 - `xnm-prioritization`: Rank a given list of items with an explicit method and criteria. Not: `xnm-review-orchestrator`, `xnm-ux-roadmap`, `xnm-ux-strategy`
 - `xnm-ux-roadmap`: Build or review a UX roadmap. Not: `xnm-prioritization`, `xnm-ux-strategy`
 - `xnm-ux-strategy`: Set or review the direction of a product and its experience: why it exists, which customers first, competitive advantage, value proposition, business model, pricing …. Not: `xnm-ux-roadmap`, `xnm-prioritization`, `xnm-design-benchmark-research`, `xnm-discovery-plan`
@@ -873,7 +873,7 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 
 Generated from the descriptions of the skills by `tools/sync_skills.py`. It lists what the library holds, not what is installed. "Not" names the neighbours that a request may belong to instead.
 
-- `xnm-art-direction`: Choose which way a product or screen goes, in arrangement and look, from what it is, how and where people use it and how …. Not: `xnm-visual-hierarchy-design`, `xnm-visual-design-review`, `xnm-ideation`, `xnm-concept-to-system`, `xnm-motion-design-spec`
+- `xnm-art-direction`: Choose the look and arrangement of a product or screen from what it is, how and where people use it and how much they …. Not: `xnm-visual-hierarchy-design`, `xnm-visual-design-review`, `xnm-ideation`, `xnm-concept-to-system`, `xnm-motion-design-spec`
 - `xnm-color-system`: Build a product's colour system: palette, tonal scales, semantic roles, state colours, light and dark themes, with contrast checked. Not: `xnm-visual-design-review`, `xnm-design-tokens`
 - `xnm-data-visualization-design`: Design charts, dashboards, data tables and grids. Not: `xnm-ux-metrics-heart`, `xnm-ux-statistics`
 - `xnm-iconography-design`: Define and extend a product's icon set: when to use an icon, grid and stroke rules, sizes, naming, labels, states, and how to test …

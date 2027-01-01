@@ -1,6 +1,6 @@
 ---
 name: xnm-findings-presentation
-description: "Turn research or review results into a presentation or report that leads to a decision. Use after analysis, when results must persuade a team or stakeholders. Not for the analysis itself (xnm-qualitative-analysis or xnm-ux-statistics), a strategy shown as a website with prototypes (xnm-presentation-website), and not for pushing findings into Figma, Excel or Jira (xnm-review-publisher)."
+description: "Present research or review results, as slides or a report that leads to a decision. Use after analysis, when results must persuade a team or stakeholders. Not for the analysis itself (xnm-qualitative-analysis or xnm-ux-statistics), a strategy shown as a website with prototypes (xnm-presentation-website), and not for pushing findings into Figma, Excel or Jira (xnm-review-publisher)."
 user-invocable: false
 ---
 

@@ -1,6 +1,6 @@
 # xnm-design-thinking-plan
 
-> Plan a whole project or sprint as a design-thinking cycle. Use to structure a new project or to find which phase a stalled project skipped. Not for the problem-framing phase alone (xnm-discovery-plan), and not for a quick answer to which skill fits a task (xnm) or for carrying out one design job step by step (xnm-design-workflows).
+> Plan a design-thinking cycle for a whole project or sprint. Use to structure a new project or to find which phase a stalled project skipped. Not for the problem-framing phase alone (xnm-discovery-plan), and not for a quick answer to which skill fits a task (xnm) or for carrying out one design job step by step (xnm-design-workflows).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 

@@ -3,7 +3,7 @@
 Generated from the descriptions of the skills by `tools/sync_skills.py`. It lists what the library holds, not what is installed. "Not" names the neighbours that a request may belong to instead.
 
 - `xnm-content-strategy`: Plan the content of a product or site as a system. Not: `xnm-ux-writing`, `xnm-terminology-manager`, `xnm-information-architecture`
-- `xnm-design-thinking-plan`: Plan a whole project or sprint as a design-thinking cycle. Not: `xnm-discovery-plan`, `xnm`, `xnm-design-workflows`
+- `xnm-design-thinking-plan`: Plan a design-thinking cycle for a whole project or sprint. Not: `xnm-discovery-plan`, `xnm`, `xnm-design-workflows`
 - `xnm-figma-production`: Build, change or check a design in Figma as real layers: automatic layout, named layers, editable text, components with properties, variables, styles, prototype links …. Not: `xnm-art-direction`, `xnm-design-library-structure`, `xnm-design-system-lint`, `xnm-figma-to-prototype`, `xnm-figma-english-editor`
 - `xnm-figma-to-prototype`: Build a working HTML prototype people can click through, from a brief, requirements, a screenshot, a technical description or a Figma design, or change …. Not: `xnm-prototype-plan`, `xnm-figma-production`, `xnm-prototype-device-packaging`, `xnm-browser-check`, `xnm-presentation-website`
 - `xnm-ideation`: Generate, structure and narrow design ideas for a defined problem, alone with the assistant or as a session plan. Not: `xnm-discovery-plan`, `xnm-prioritization`, `xnm-art-direction`, `xnm-workshop-plan`

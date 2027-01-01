@@ -253,6 +253,20 @@ put(form, b.csv_text([["id", "reply", "level", "reasons", "minutes"]] + [[x["id"
 case("human: a filled form is read back", cmd("human", f, "--person", "P1", "--read")[0] == 0)
 put(f / "run.json", dict(b.read(f / "run.json"), people=["P1"]))
 case("human: levels are counted per configuration", scored(f)[1]["totals"]["explicit"]["human"]["Minor edits"] == 12)
+
+# ---- later comparisons
+e = TMP / "later" / "results" / "2027-01-01-x"
+put(e / "marks.json", {"T1": {"reader-1": {"rank": ["new", "none"]}, "reader-2": {"rank": ["none", "new"]}}, "T2": {"reader-1": {"rank": ["new", "old", "none"]}}})
+later = {"date": "2027-01-01", "against": "none", "marks": ["marks.json"], "skills": {"xnm-a-b": {"version": "new", "tasks": ["T1", "T2"]}}}
+put(e / "retest.json", later)
+found = b.retests(TMP / "later")["xnm-a-b"]
+case("tried again: preferences are counted from the marks", (found[0]["preferred"], found[0]["of"], found[0]["tasks"]) == (2, 3, 2) and "2 of 3 readings, 2 tasks" in b.retest_text(found))
+put(e / "retest.json", dict(later, skills={"xnm-a-b": {"version": "new", "tasks": ["T3"]}}))
+try:
+    b.retests(TMP / "later")
+    case("tried again: a task without marks is refused", False)
+except b.Problem:
+    case("tried again: a task without marks is refused", True)
 shutil.rmtree(TMP)
 print("%d tests: %s" % (len(results), "ALL PASSED" if all(results) else "%d FAILURES" % results.count(False)))
 sys.exit(0 if all(results) else 1)

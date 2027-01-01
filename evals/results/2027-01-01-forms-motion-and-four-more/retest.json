@@ -1,0 +1,63 @@
+{
+ "about": "Names what evals/bench/bench.py counts from the marks for the column \"Tried again\" of evals/coverage.md. For each skill the version that was kept.",
+ "date": "2027-01-01",
+ "against": "no-skill",
+ "marks": [
+  "marks-round-1.json",
+  "marks-round-2.json",
+  "marks-round-3.json"
+ ],
+ "skills": {
+  "xnm-component-spec": {
+   "version": "release-1.9.0",
+   "tasks": [
+    "CS1",
+    "CS2"
+   ]
+  },
+  "xnm-data-visualization-design": {
+   "version": "release-1.9.0",
+   "tasks": [
+    "DV1",
+    "DV2",
+    "DV3"
+   ]
+  },
+  "xnm-states-and-feedback-design": {
+   "version": "release-1.9.0",
+   "tasks": [
+    "SF1",
+    "SF2"
+   ]
+  },
+  "xnm-research-review": {
+   "version": "release-1.9.0",
+   "tasks": [
+    "RR1",
+    "RR2"
+   ]
+  },
+  "xnm-ux-statistics": {
+   "version": "release-1.9.0",
+   "tasks": [
+    "ST1",
+    "ST2"
+   ]
+  },
+  "xnm-form-design": {
+   "version": "changed",
+   "tasks": [
+    "FD3",
+    "FD4"
+   ]
+  },
+  "xnm-motion-design-spec": {
+   "version": "changed",
+   "tasks": [
+    "MO1",
+    "MO2",
+    "MO3"
+   ]
+  }
+ }
+}

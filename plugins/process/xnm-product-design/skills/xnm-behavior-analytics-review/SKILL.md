@@ -1,6 +1,6 @@
 ---
 name: xnm-behavior-analytics-review
-description: "Read the data of a live product and turn it into findings, causes to check and improvements worth making: activation, retention, cohorts, engagement, churn, funnels, heatmaps. Use to find where people struggle or leave, why a figure moved, or what an improvement could bring. Not for defining success metrics (xnm-ux-metrics-heart), significance calculations (xnm-ux-statistics) or running an experiment (xnm-ab-test-plan)."
+description: "Read the data of a live product (activation, retention, cohorts, engagement, churn, funnels, heatmaps) and turn it into findings, causes to check and improvements worth making. Use to find where people struggle or leave, why a figure moved, or what an improvement could bring. Not for defining success metrics (xnm-ux-metrics-heart), significance calculations (xnm-ux-statistics) or running an experiment (xnm-ab-test-plan)."
 user-invocable: false
 ---
 

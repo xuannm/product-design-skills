@@ -12,6 +12,7 @@
   ],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "2026-12-27"
  },
  "xnm-behavior-analytics-review": {
@@ -27,6 +28,7 @@
   ],
   "class": "Not evaluated",
   "rests_on": "1 case (0 held-out, 1 other): better 0, level 1, worse 0; explicit against native; fewer than 3 cases",
+  "tried_again": [],
   "last_evaluation": "2026-12-27"
  },
  "xnm-card-sorting": {
@@ -39,6 +41,7 @@
   "configurations": [],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "never"
  },
  "xnm-cognitive-walkthrough-goms": {
@@ -51,6 +54,7 @@
   "configurations": [],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "never"
  },
  "xnm-design-benchmark-research": {
@@ -66,6 +70,7 @@
   ],
   "class": "Not evaluated",
   "rests_on": "1 case (0 held-out, 1 other): better 0, level 1, worse 0; explicit against native; fewer than 3 cases",
+  "tried_again": [],
   "last_evaluation": "2026-12-27"
  },
  "xnm-diary-study": {
@@ -78,6 +83,7 @@
   "configurations": [],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "never"
  },
  "xnm-findings-presentation": {
@@ -90,6 +96,7 @@
   "configurations": [],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "never"
  },
  "xnm-journey-map-service-blueprint": {
@@ -105,6 +112,7 @@
   ],
   "class": "Not evaluated",
   "rests_on": "1 case (1 held-out, 0 other): better 1, level 0, worse 0; explicit against native; fewer than 3 cases",
+  "tried_again": [],
   "last_evaluation": "2026-12-27"
  },
  "xnm-persona-jtbd": {
@@ -120,6 +128,7 @@
   ],
   "class": "Not evaluated",
   "rests_on": "1 case (1 held-out, 0 other): better 1, level 0, worse 0; updated against native; fewer than 3 cases",
+  "tried_again": [],
   "last_evaluation": "2026-12-28"
  },
  "xnm-qualitative-analysis": {
@@ -136,6 +145,7 @@
   ],
   "class": "Helps in some conditions",
   "rests_on": "24 cases (10 held-out, 14 other): better 6, level 16, worse 2; explicit/updated against native",
+  "tried_again": [],
   "last_evaluation": "2026-12-28"
  },
  "xnm-research-repository": {
@@ -151,6 +161,7 @@
   ],
   "class": "Not evaluated",
   "rests_on": "2 cases (1 held-out, 1 other): better 1, level 1, worse 0; updated against native; fewer than 3 cases",
+  "tried_again": [],
   "last_evaluation": "2026-12-28"
  },
  "xnm-research-review": {
@@ -166,7 +177,17 @@
   ],
   "class": "Worse",
   "rests_on": "25 cases (13 held-out, 12 other): better 6, level 11, worse 8; updated against native",
-  "last_evaluation": "2026-12-28"
+  "tried_again": [
+   {
+    "date": "2027-01-01",
+    "version": "release-1.9.0",
+    "against": "no-skill",
+    "tasks": 2,
+    "preferred": 3,
+    "of": 4
+   }
+  ],
+  "last_evaluation": "2027-01-01"
  },
  "xnm-research-synthesis": {
   "plugin": "research",
@@ -181,6 +202,7 @@
   ],
   "class": "Helps in some conditions",
   "rests_on": "10 cases (5 held-out, 5 other): better 2, level 7, worse 1; updated against native",
+  "tried_again": [],
   "last_evaluation": "2026-12-28"
  },
  "xnm-survey-design": {
@@ -197,6 +219,7 @@
   ],
   "class": "Helps in some conditions",
   "rests_on": "4 cases (4 held-out, 0 other): better 1, level 3, worse 0; explicit/updated against native",
+  "tried_again": [],
   "last_evaluation": "2026-12-28"
  },
  "xnm-tree-testing": {
@@ -212,6 +235,7 @@
   ],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "2026-12-27"
  },
  "xnm-usability-test-plan": {
@@ -227,6 +251,7 @@
   ],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "2026-12-27"
  },
  "xnm-user-interviews": {
@@ -243,6 +268,7 @@
   ],
   "class": "No clear difference",
   "rests_on": "4 cases (2 held-out, 2 other): better 0, level 4, worse 0; explicit/updated against native",
+  "tried_again": [],
   "last_evaluation": "2026-12-28"
  },
  "xnm-ux-metrics-heart": {
@@ -258,6 +284,7 @@
   ],
   "class": "Helps in some conditions",
   "rests_on": "3 cases (2 held-out, 1 other): better 1, level 2, worse 0; updated against native",
+  "tried_again": [],
   "last_evaluation": "2026-12-28"
  },
  "xnm-ux-statistics": {
@@ -275,7 +302,17 @@
   ],
   "class": "Worse",
   "rests_on": "3 cases (1 held-out, 2 other): better 1, level 0, worse 2; updated against native",
-  "last_evaluation": "2026-12-28"
+  "tried_again": [
+   {
+    "date": "2027-01-01",
+    "version": "release-1.9.0",
+    "against": "no-skill",
+    "tasks": 2,
+    "preferred": 3,
+    "of": 4
+   }
+  ],
+  "last_evaluation": "2027-01-01"
  },
  "xnm": {
   "plugin": "strategy",
@@ -287,6 +324,7 @@
   "configurations": [],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "never"
  },
  "xnm-design-workflows": {
@@ -302,6 +340,7 @@
   ],
   "class": "Helps in some conditions",
   "rests_on": "32 cases (16 held-out, 16 other): better 17, level 10, worse 5; workflows against native",
+  "tried_again": [],
   "last_evaluation": "2026-12-27"
  },
  "xnm-discovery-plan": {
@@ -318,6 +357,7 @@
   ],
   "class": "Helps in some conditions",
   "rests_on": "22 cases (9 held-out, 13 other): better 9, level 11, worse 2; explicit/updated against native",
+  "tried_again": [],
   "last_evaluation": "2026-12-28"
  },
  "xnm-prioritization": {
@@ -333,6 +373,7 @@
   ],
   "class": "Not evaluated",
   "rests_on": "1 case (0 held-out, 1 other): better 0, level 1, worse 0; explicit against native; fewer than 3 cases",
+  "tried_again": [],
   "last_evaluation": "2026-12-27"
  },
  "xnm-ux-roadmap": {
@@ -345,6 +386,7 @@
   "configurations": [],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "never"
  },
  "xnm-ux-strategy": {
@@ -361,6 +403,7 @@
   ],
   "class": "Helps in some conditions",
   "rests_on": "12 cases (6 held-out, 6 other): better 5, level 7, worse 0; explicit/updated against native",
+  "tried_again": [],
   "last_evaluation": "2026-12-28"
  },
  "xnm-business-process-model": {
@@ -373,6 +416,7 @@
   "configurations": [],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "never"
  },
  "xnm-business-rules-decision-model": {
@@ -388,6 +432,7 @@
   ],
   "class": "Not evaluated",
   "rests_on": "1 case (0 held-out, 1 other): better 0, level 1, worse 0; explicit against native; fewer than 3 cases",
+  "tried_again": [],
   "last_evaluation": "2026-12-27"
  },
  "xnm-domain-model": {
@@ -403,6 +448,7 @@
   ],
   "class": "Not evaluated",
   "rests_on": "1 case (0 held-out, 1 other): better 0, level 1, worse 0; explicit against native; fewer than 3 cases",
+  "tried_again": [],
   "last_evaluation": "2026-12-27"
  },
  "xnm-nonfunctional-requirements": {
@@ -418,6 +464,7 @@
   ],
   "class": "Not evaluated",
   "rests_on": "1 case (1 held-out, 0 other): better 1, level 0, worse 0; explicit against native; fewer than 3 cases",
+  "tried_again": [],
   "last_evaluation": "2026-12-27"
  },
  "xnm-requirements-analysis": {
@@ -430,6 +477,7 @@
   "configurations": [],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "never"
  },
  "xnm-sequence-model": {
@@ -442,6 +490,7 @@
   "configurations": [],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "never"
  },
  "xnm-state-machine-model": {
@@ -457,6 +506,7 @@
   ],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "2026-12-27"
  },
  "xnm-use-case-model": {
@@ -469,6 +519,7 @@
   "configurations": [],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "never"
  },
  "xnm-content-strategy": {
@@ -481,6 +532,7 @@
   "configurations": [],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "never"
  },
  "xnm-design-thinking-plan": {
@@ -493,6 +545,7 @@
   "configurations": [],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "never"
  },
  "xnm-figma-production": {
@@ -508,6 +561,7 @@
   ],
   "class": "Not evaluated",
   "rests_on": "2 cases (1 held-out, 1 other): better 0, level 2, worse 0; updated against native; fewer than 3 cases",
+  "tried_again": [],
   "last_evaluation": "2026-12-28"
  },
  "xnm-figma-to-prototype": {
@@ -520,6 +574,7 @@
   "configurations": [],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "never"
  },
  "xnm-ideation": {
@@ -535,6 +590,7 @@
   ],
   "class": "Helps in some conditions",
   "rests_on": "3 cases (2 held-out, 1 other): better 2, level 0, worse 1; explicit against native",
+  "tried_again": [],
   "last_evaluation": "2026-12-27"
  },
  "xnm-information-architecture": {
@@ -550,6 +606,7 @@
   ],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "2026-12-27"
  },
  "xnm-native-prototype": {
@@ -562,6 +619,7 @@
   "configurations": [],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "never"
  },
  "xnm-presentation-website": {
@@ -574,6 +632,7 @@
   "configurations": [],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "never"
  },
  "xnm-prototype-device-packaging": {
@@ -586,6 +645,7 @@
   "configurations": [],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "never"
  },
  "xnm-prototype-plan": {
@@ -598,6 +658,7 @@
   "configurations": [],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "never"
  },
  "xnm-prototype-test-readiness": {
@@ -610,6 +671,7 @@
   "configurations": [],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "never"
  },
  "xnm-technical-input-to-design": {
@@ -625,6 +687,7 @@
   ],
   "class": "Not evaluated",
   "rests_on": "2 cases (2 held-out, 0 other): better 0, level 2, worse 0; updated against native; fewer than 3 cases",
+  "tried_again": [],
   "last_evaluation": "2026-12-28"
  },
  "xnm-workshop-plan": {
@@ -640,6 +703,7 @@
   ],
   "class": "Not evaluated",
   "rests_on": "1 case (0 held-out, 1 other): better 0, level 1, worse 0; explicit against native; fewer than 3 cases",
+  "tried_again": [],
   "last_evaluation": "2026-12-27"
  },
  "xnm-form-design": {
@@ -655,7 +719,17 @@
   ],
   "class": "Worse",
   "rests_on": "8 cases (4 held-out, 4 other): better 1, level 5, worse 2; updated against native",
-  "last_evaluation": "2026-12-28"
+  "tried_again": [
+   {
+    "date": "2027-01-01",
+    "version": "changed",
+    "against": "no-skill",
+    "tasks": 2,
+    "preferred": 4,
+    "of": 4
+   }
+  ],
+  "last_evaluation": "2027-01-01"
  },
  "xnm-input-and-gesture-design": {
   "plugin": "interaction",
@@ -670,6 +744,7 @@
   ],
   "class": "Not evaluated",
   "rests_on": "1 case (0 held-out, 1 other): better 0, level 0, worse 1; explicit against native; fewer than 3 cases",
+  "tried_again": [],
   "last_evaluation": "2026-12-27"
  },
  "xnm-interaction-flow-design": {
@@ -686,6 +761,7 @@
   ],
   "class": "Helps in some conditions",
   "rests_on": "28 cases (12 held-out, 16 other): better 7, level 21, worse 0; explicit/updated against native",
+  "tried_again": [],
   "last_evaluation": "2026-12-28"
  },
  "xnm-microinteraction-design": {
@@ -698,6 +774,7 @@
   "configurations": [],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "never"
  },
  "xnm-motion-design-spec": {
@@ -710,7 +787,17 @@
   "configurations": [],
   "class": "Not evaluated",
   "rests_on": "no case compared",
-  "last_evaluation": "never"
+  "tried_again": [
+   {
+    "date": "2027-01-01",
+    "version": "changed",
+    "against": "no-skill",
+    "tasks": 3,
+    "preferred": 3,
+    "of": 6
+   }
+  ],
+  "last_evaluation": "2027-01-01"
  },
  "xnm-notification-design": {
   "plugin": "interaction",
@@ -725,6 +812,7 @@
   ],
   "class": "Not evaluated",
   "rests_on": "1 case (1 held-out, 0 other): better 0, level 0, worse 1; explicit against native; fewer than 3 cases",
+  "tried_again": [],
   "last_evaluation": "2026-12-27"
  },
  "xnm-onboarding-design": {
@@ -741,6 +829,7 @@
   ],
   "class": "Helps in some conditions",
   "rests_on": "4 cases (2 held-out, 2 other): better 1, level 3, worse 0; explicit/updated against native",
+  "tried_again": [],
   "last_evaluation": "2026-12-28"
  },
  "xnm-states-and-feedback-design": {
@@ -758,7 +847,17 @@
   ],
   "class": "Worse",
   "rests_on": "7 cases (3 held-out, 4 other): better 0, level 6, worse 1; updated against native",
-  "last_evaluation": "2026-12-28"
+  "tried_again": [
+   {
+    "date": "2027-01-01",
+    "version": "release-1.9.0",
+    "against": "no-skill",
+    "tasks": 2,
+    "preferred": 4,
+    "of": 4
+   }
+  ],
+  "last_evaluation": "2027-01-01"
  },
  "xnm-art-direction": {
   "plugin": "ui",
@@ -770,6 +869,7 @@
   "configurations": [],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "never"
  },
  "xnm-color-system": {
@@ -785,6 +885,7 @@
   ],
   "class": "Not evaluated",
   "rests_on": "1 case (0 held-out, 1 other): better 0, level 1, worse 0; explicit against native; fewer than 3 cases",
+  "tried_again": [],
   "last_evaluation": "2026-12-27"
  },
  "xnm-data-visualization-design": {
@@ -801,7 +902,17 @@
   ],
   "class": "Worse",
   "rests_on": "5 cases (2 held-out, 3 other): better 0, level 4, worse 1; explicit/updated against native",
-  "last_evaluation": "2026-12-28"
+  "tried_again": [
+   {
+    "date": "2027-01-01",
+    "version": "release-1.9.0",
+    "against": "no-skill",
+    "tasks": 3,
+    "preferred": 5,
+    "of": 6
+   }
+  ],
+  "last_evaluation": "2027-01-01"
  },
  "xnm-iconography-design": {
   "plugin": "ui",
@@ -813,6 +924,7 @@
   "configurations": [],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "never"
  },
  "xnm-layout-grid-design": {
@@ -825,6 +937,7 @@
   "configurations": [],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "never"
  },
  "xnm-responsive-adaptive-design": {
@@ -841,6 +954,7 @@
   ],
   "class": "No clear difference",
   "rests_on": "3 cases (2 held-out, 1 other): better 0, level 3, worse 0; explicit/updated against native",
+  "tried_again": [],
   "last_evaluation": "2026-12-28"
  },
  "xnm-typography-system": {
@@ -856,6 +970,7 @@
   ],
   "class": "Not evaluated",
   "rests_on": "1 case (1 held-out, 0 other): better 1, level 0, worse 0; explicit against native; fewer than 3 cases",
+  "tried_again": [],
   "last_evaluation": "2026-12-27"
  },
  "xnm-visual-hierarchy-design": {
@@ -868,6 +983,7 @@
   "configurations": [],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "never"
  },
  "xnm-component-spec": {
@@ -884,7 +1000,17 @@
   ],
   "class": "Worse",
   "rests_on": "7 cases (3 held-out, 4 other): better 0, level 6, worse 1; explicit/updated against native",
-  "last_evaluation": "2026-12-28"
+  "tried_again": [
+   {
+    "date": "2027-01-01",
+    "version": "release-1.9.0",
+    "against": "no-skill",
+    "tasks": 2,
+    "preferred": 4,
+    "of": 4
+   }
+  ],
+  "last_evaluation": "2027-01-01"
  },
  "xnm-concept-to-system": {
   "plugin": "design-system",
@@ -899,6 +1025,7 @@
   ],
   "class": "Helps in some conditions",
   "rests_on": "5 cases (2 held-out, 3 other): better 3, level 0, worse 2; updated against native",
+  "tried_again": [],
   "last_evaluation": "2026-12-28"
  },
  "xnm-design-library-structure": {
@@ -914,6 +1041,7 @@
   ],
   "class": "Not evaluated",
   "rests_on": "1 case (0 held-out, 1 other): better 0, level 1, worse 0; updated against native; fewer than 3 cases",
+  "tried_again": [],
   "last_evaluation": "2026-12-28"
  },
  "xnm-design-system-foundations": {
@@ -929,6 +1057,7 @@
   ],
   "class": "Helps in some conditions",
   "rests_on": "4 cases (2 held-out, 2 other): better 4, level 0, worse 0; updated against native",
+  "tried_again": [],
   "last_evaluation": "2026-12-28"
  },
  "xnm-design-system-governance": {
@@ -945,6 +1074,7 @@
   ],
   "class": "Helps in some conditions",
   "rests_on": "8 cases (3 held-out, 5 other): better 2, level 5, worse 1; explicit/updated against native",
+  "tried_again": [],
   "last_evaluation": "2026-12-28"
  },
  "xnm-design-tokens": {
@@ -963,6 +1093,7 @@
   ],
   "class": "Helps in some conditions",
   "rests_on": "12 cases (5 held-out, 7 other): better 3, level 9, worse 0; explicit/updated against native",
+  "tried_again": [],
   "last_evaluation": "2026-12-28"
  },
  "xnm-pattern-library": {
@@ -979,6 +1110,7 @@
   ],
   "class": "Not evaluated",
   "rests_on": "2 cases (2 held-out, 0 other): better 1, level 1, worse 0; explicit/updated against native; fewer than 3 cases",
+  "tried_again": [],
   "last_evaluation": "2026-12-28"
  },
  "xnm-theming-multibrand": {
@@ -995,6 +1127,7 @@
   ],
   "class": "Helps in some conditions",
   "rests_on": "4 cases (3 held-out, 1 other): better 1, level 3, worse 0; explicit/updated against native",
+  "tried_again": [],
   "last_evaluation": "2026-12-28"
  },
  "xnm-figma-english-editor": {
@@ -1007,6 +1140,7 @@
   "configurations": [],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "never"
  },
  "xnm-ux-writing": {
@@ -1019,6 +1153,7 @@
   "configurations": [],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "never"
  },
  "xnm-writing-review": {
@@ -1034,6 +1169,7 @@
   ],
   "class": "Not evaluated",
   "rests_on": "1 case (1 held-out, 0 other): better 0, level 1, worse 0; explicit against native; fewer than 3 cases",
+  "tried_again": [],
   "last_evaluation": "2026-12-27"
  },
  "xnm-abnormal-case-finder": {
@@ -1051,6 +1187,7 @@
   ],
   "class": "Helps in some conditions",
   "rests_on": "3 cases (2 held-out, 1 other): better 2, level 1, worse 0; updated against native",
+  "tried_again": [],
   "last_evaluation": "2026-12-28"
  },
  "xnm-design-baseline": {
@@ -1063,6 +1200,7 @@
   "configurations": [],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "never"
  },
  "xnm-design-change-log": {
@@ -1075,6 +1213,7 @@
   "configurations": [],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "never"
  },
  "xnm-design-decision-record": {
@@ -1090,6 +1229,7 @@
   ],
   "class": "Not evaluated",
   "rests_on": "1 case (1 held-out, 0 other): better 0, level 0, worse 1; explicit against native; fewer than 3 cases",
+  "tried_again": [],
   "last_evaluation": "2026-12-27"
  },
  "xnm-design-release-notes": {
@@ -1102,6 +1242,7 @@
   "configurations": [],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "never"
  },
  "xnm-spec-traceability": {
@@ -1120,6 +1261,7 @@
   ],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "2026-12-27"
  },
  "xnm-spec-writer": {
@@ -1135,6 +1277,7 @@
   ],
   "class": "Not evaluated",
   "rests_on": "1 case (1 held-out, 0 other): better 1, level 0, worse 0; updated against native; fewer than 3 cases",
+  "tried_again": [],
   "last_evaluation": "2026-12-28"
  },
  "xnm-use-case-writer": {
@@ -1147,6 +1290,7 @@
   "configurations": [],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "never"
  },
  "xnm-accessibility-review": {
@@ -1164,6 +1308,7 @@
   ],
   "class": "Helps in some conditions",
   "rests_on": "3 cases (0 held-out, 3 other): better 2, level 1, worse 0; explicit against native",
+  "tried_again": [],
   "last_evaluation": "2026-12-27"
  },
  "xnm-ai-experience-review": {
@@ -1179,6 +1324,7 @@
   ],
   "class": "Not evaluated",
   "rests_on": "1 case (1 held-out, 0 other): better 0, level 1, worse 0; updated against native; fewer than 3 cases",
+  "tried_again": [],
   "last_evaluation": "2026-12-28"
  },
  "xnm-browser-check": {
@@ -1191,6 +1337,7 @@
   "configurations": [],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "never"
  },
  "xnm-conversion-review": {
@@ -1206,6 +1353,7 @@
   ],
   "class": "Not evaluated",
   "rests_on": "2 cases (1 held-out, 1 other): better 1, level 0, worse 1; updated against native; fewer than 3 cases",
+  "tried_again": [],
   "last_evaluation": "2026-12-28"
  },
  "xnm-design-build-parity": {
@@ -1221,6 +1369,7 @@
   ],
   "class": "Not evaluated",
   "rests_on": "1 case (0 held-out, 1 other): better 0, level 0, worse 1; explicit against native; fewer than 3 cases",
+  "tried_again": [],
   "last_evaluation": "2026-12-27"
  },
  "xnm-design-critique-session": {
@@ -1233,6 +1382,7 @@
   "configurations": [],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "never"
  },
  "xnm-design-system-lint": {
@@ -1249,6 +1399,7 @@
   ],
   "class": "No clear difference",
   "rests_on": "3 cases (1 held-out, 2 other): better 0, level 3, worse 0; explicit/updated against native",
+  "tried_again": [],
   "last_evaluation": "2026-12-28"
  },
  "xnm-email-review": {
@@ -1261,6 +1412,7 @@
   "configurations": [],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "never"
  },
  "xnm-heuristic-evaluation": {
@@ -1276,6 +1428,7 @@
   ],
   "class": "No clear difference",
   "rests_on": "3 cases (0 held-out, 3 other): better 0, level 3, worse 0; explicit against native",
+  "tried_again": [],
   "last_evaluation": "2026-12-27"
  },
  "xnm-intranet-review": {
@@ -1288,6 +1441,7 @@
   "configurations": [],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "never"
  },
  "xnm-mobile-app-audit": {
@@ -1303,6 +1457,7 @@
   ],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "2026-12-27"
  },
  "xnm-navigation-review": {
@@ -1319,6 +1474,7 @@
   ],
   "class": "No clear difference",
   "rests_on": "3 cases (2 held-out, 1 other): better 0, level 3, worse 0; explicit/updated against native",
+  "tried_again": [],
   "last_evaluation": "2026-12-28"
  },
  "xnm-persuasive-design-review": {
@@ -1331,6 +1487,7 @@
   "configurations": [],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "never"
  },
  "xnm-review-orchestrator": {
@@ -1346,6 +1503,7 @@
   ],
   "class": "No clear difference",
   "rests_on": "3 cases (0 held-out, 3 other): better 0, level 3, worse 0; explicit against native",
+  "tried_again": [],
   "last_evaluation": "2026-12-27"
  },
  "xnm-review-publisher": {
@@ -1358,6 +1516,7 @@
   "configurations": [],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "never"
  },
  "xnm-rtl-ltr-bidi-review": {
@@ -1373,6 +1532,7 @@
   ],
   "class": "Not evaluated",
   "rests_on": "1 case (0 held-out, 1 other): better 0, level 1, worse 0; explicit against native; fewer than 3 cases",
+  "tried_again": [],
   "last_evaluation": "2026-12-27"
  },
  "xnm-search-ux-review": {
@@ -1389,6 +1549,7 @@
   ],
   "class": "Helps in some conditions",
   "rests_on": "8 cases (4 held-out, 4 other): better 3, level 4, worse 1; explicit/updated against native",
+  "tried_again": [],
   "last_evaluation": "2026-12-28"
  },
  "xnm-social-content-review": {
@@ -1401,6 +1562,7 @@
   "configurations": [],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "never"
  },
  "xnm-ui-pixel-qa": {
@@ -1413,6 +1575,7 @@
   "configurations": [],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "never"
  },
  "xnm-visual-design-review": {
@@ -1425,6 +1588,7 @@
   "configurations": [],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "never"
  },
  "xnm-web-audit": {
@@ -1440,6 +1604,7 @@
   ],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "2026-12-27"
  },
  "xnm-young-users-review": {
@@ -1452,6 +1617,7 @@
   "configurations": [],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "never"
  },
  "xnm-saas-pack": {
@@ -1464,6 +1630,7 @@
   "configurations": [],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "never"
  },
  "xnm-fintech-pack": {
@@ -1479,6 +1646,7 @@
   ],
   "class": "Not evaluated",
   "rests_on": "1 case (0 held-out, 1 other): better 0, level 0, worse 1; explicit against native; fewer than 3 cases",
+  "tried_again": [],
   "last_evaluation": "2026-12-27"
  },
  "xnm-ecommerce-pack": {
@@ -1494,6 +1662,7 @@
   ],
   "class": "Not evaluated",
   "rests_on": "1 case (0 held-out, 1 other): better 0, level 1, worse 0; explicit against native; fewer than 3 cases",
+  "tried_again": [],
   "last_evaluation": "2026-12-27"
  },
  "xnm-health-pack": {
@@ -1509,6 +1678,7 @@
   ],
   "class": "Not evaluated",
   "rests_on": "1 case (1 held-out, 0 other): better 0, level 1, worse 0; explicit against native; fewer than 3 cases",
+  "tried_again": [],
   "last_evaluation": "2026-12-27"
  },
  "xnm-travel-pack": {
@@ -1521,6 +1691,7 @@
   "configurations": [],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "never"
  },
  "xnm-mobility-pack": {
@@ -1533,6 +1704,7 @@
   "configurations": [],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "never"
  },
  "xnm-property-pack": {
@@ -1545,6 +1717,7 @@
   "configurations": [],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "never"
  },
  "xnm-smart-home-pack": {
@@ -1557,6 +1730,7 @@
   "configurations": [],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "never"
  },
  "xnm-robotics-pack": {
@@ -1569,6 +1743,7 @@
   "configurations": [],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "never"
  },
  "xnm-privacy-pack": {
@@ -1584,6 +1759,7 @@
   ],
   "class": "Not evaluated",
   "rests_on": "1 case (1 held-out, 0 other): better 0, level 1, worse 0; explicit against native; fewer than 3 cases",
+  "tried_again": [],
   "last_evaluation": "2026-12-27"
  },
  "xnm-legal-pack": {
@@ -1596,6 +1772,7 @@
   "configurations": [],
   "class": "Not evaluated",
   "rests_on": "no case compared",
+  "tried_again": [],
   "last_evaluation": "never"
  }
 }

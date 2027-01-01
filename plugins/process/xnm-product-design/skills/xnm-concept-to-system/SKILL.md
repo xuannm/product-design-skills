@@ -1,6 +1,6 @@
 ---
 name: xnm-concept-to-system
-description: "Turn an agreed look (a brief, concept, screenshot, moodboard or finished screen) into a working design system: decisions with reasons, tokens with themes, the few components needed, proof on real screens; or find what an existing system covers and extend it as little as possible. Use for make a design system from this, does our system cover this, we need dark mode. Not for finding the look (xnm-art-direction), a system programme (xnm-design-system-foundations), token naming alone (xnm-design-tokens), one component in depth (xnm-component-spec) or carrying a page into Figma (xnm-figma-production)."
+description: "Turn an agreed look into a working design system, from a brief, concept, screenshot, moodboard or finished screen: decisions with reasons, tokens with themes, the few components needed, proof on real screens; or find what an existing system covers and extend it as little as possible. Use for make a design system from this, does our system cover this, we need dark mode. Not for finding the look (xnm-art-direction), a system programme (xnm-design-system-foundations), token naming alone (xnm-design-tokens), one component in depth (xnm-component-spec) or carrying a page into Figma (xnm-figma-production)."
 user-invocable: false
 ---
 

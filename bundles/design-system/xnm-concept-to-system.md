@@ -1,6 +1,6 @@
 # xnm-concept-to-system
 
-> Turn an agreed look (a brief, concept, screenshot, moodboard or finished screen) into a working design system: decisions with reasons, tokens with themes, the few components needed, proof on real screens; or find what an existing system covers and extend it as little as possible. Use for make a design system from this, does our system cover this, we need dark mode. Not for finding the look (xnm-art-direction), a system programme (xnm-design-system-foundations), token naming alone (xnm-design-tokens), one component in depth (xnm-component-spec) or carrying a page into Figma (xnm-figma-production).
+> Turn an agreed look into a working design system, from a brief, concept, screenshot, moodboard or finished screen: decisions with reasons, tokens with themes, the few components needed, proof on real screens; or find what an existing system covers and extend it as little as possible. Use for make a design system from this, does our system cover this, we need dark mode. Not for finding the look (xnm-art-direction), a system programme (xnm-design-system-foundations), token naming alone (xnm-design-tokens), one component in depth (xnm-component-spec) or carrying a page into Figma (xnm-figma-production).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 

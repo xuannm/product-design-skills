@@ -1,6 +1,6 @@
 # xnm-input-and-gesture-design
 
-> Design how people operate an interface with touch, mouse, keyboard and assistive input: target sizes, gestures and their visible alternatives, hover, focus order, shortcuts. Use when designing for more than one input method or adding gestures. Not for a full accessibility check (xnm-accessibility-review).
+> Design touch, mouse, keyboard and assistive input: target sizes, gestures and their visible alternatives, hover, focus order, shortcuts. Use when designing for more than one input method or adding gestures. Not for a full accessibility check (xnm-accessibility-review).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 

@@ -10,7 +10,7 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 - `xnm-design-critique-session`: Facilitate a design critique, as a meeting or in writing without one. Not: `xnm-heuristic-evaluation`, `xnm-visual-design-review`, `xnm-workshop-plan`
 - `xnm-design-system-lint`: Check a Figma file against its design system. Not: `xnm-figma-production`, `xnm-ui-pixel-qa`, `xnm-visual-design-review`, `xnm-design-build-parity`, `xnm-design-tokens`
 - `xnm-email-review`: Review product and marketing emails as part of the experience. Not: `xnm-writing-review`
-- `xnm-heuristic-evaluation`: Expert review of a design against general usability principles. Not: `xnm-mobile-app-audit`, `xnm-web-audit`, `xnm-cognitive-walkthrough-goms`, `xnm-visual-design-review`
+- `xnm-heuristic-evaluation`: Review a design by general usability principles, as an expert. Not: `xnm-mobile-app-audit`, `xnm-web-audit`, `xnm-cognitive-walkthrough-goms`, `xnm-visual-design-review`
 - `xnm-intranet-review`: Review an intranet or employee portal. Not: `xnm-web-audit`
 - `xnm-mobile-app-audit`: Checklist audit of an iOS or Android app design. Not: `xnm-web-audit`, `xnm-heuristic-evaluation`, `xnm-accessibility-review`
 - `xnm-navigation-review`: Review the navigation of an app or site. Not: `xnm-information-architecture`, `xnm-tree-testing`, `xnm-search-ux-review`

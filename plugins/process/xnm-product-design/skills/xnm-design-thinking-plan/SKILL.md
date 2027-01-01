@@ -1,6 +1,6 @@
 ---
 name: xnm-design-thinking-plan
-description: "Plan a whole project or sprint as a design-thinking cycle. Use to structure a new project or to find which phase a stalled project skipped. Not for the problem-framing phase alone (xnm-discovery-plan), and not for a quick answer to which skill fits a task (xnm) or for carrying out one design job step by step (xnm-design-workflows)."
+description: "Plan a design-thinking cycle for a whole project or sprint. Use to structure a new project or to find which phase a stalled project skipped. Not for the problem-framing phase alone (xnm-discovery-plan), and not for a quick answer to which skill fits a task (xnm) or for carrying out one design job step by step (xnm-design-workflows)."
 user-invocable: false
 ---
 

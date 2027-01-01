@@ -32,7 +32,7 @@ Answers and marks: round [1](answers-round-1.json) and [its marks](marks-round-1
 - One answer for each task and version, two tasks or fewer for a skill, one model, no person as judge. A preference of 4 of 4 comes from two tasks, not four.
 - The criteria were written by the session that later changed the skills, so they may favour what the library cares about.
 - Nothing was built: no form was filled in and no movement ran.
-- The table [coverage](../../coverage.md) counts the December runs, which were marked by other rules, and still says "Worse" for the six.
+- The class in the table [coverage](../../coverage.md) still comes from the December runs, which were marked by other rules, and says "Worse" for the six. Its column "Tried again" counts the preferences of this page from the marks ([retest.json](retest.json)).
 
 ---
 

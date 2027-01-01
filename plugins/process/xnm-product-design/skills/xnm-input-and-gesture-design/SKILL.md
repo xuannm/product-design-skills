@@ -1,6 +1,6 @@
 ---
 name: xnm-input-and-gesture-design
-description: "Design how people operate an interface with touch, mouse, keyboard and assistive input: target sizes, gestures and their visible alternatives, hover, focus order, shortcuts. Use when designing for more than one input method or adding gestures. Not for a full accessibility check (xnm-accessibility-review)."
+description: "Design touch, mouse, keyboard and assistive input: target sizes, gestures and their visible alternatives, hover, focus order, shortcuts. Use when designing for more than one input method or adding gestures. Not for a full accessibility check (xnm-accessibility-review)."
 user-invocable: false
 ---
 

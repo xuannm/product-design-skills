@@ -1,6 +1,6 @@
 ---
 name: xnm-design-workflows
-description: "Carry a design job from its first input to results people can review, or lead somebody step by step from a feature idea to a prototype. Covers brief, research direction, requirements from research, prototype from requirements or engineering documents, design review, iteration, specification, developer handoff, build QA, change impact, visual quality in rounds, final screens with all states, learning after a release. Use when one request needs several skills in order, or to resume, hand over or continue such work. Not for one question or one result (xnm, or the skill that owns it) or planning a whole project (xnm-design-thinking-plan)."
+description: "Run a design job of several steps, from its first input to results people can review, or lead somebody step by step from a feature idea to a prototype. Covers brief, research direction, requirements from research, prototype from requirements or engineering documents, design review, iteration, specification, developer handoff, build QA, change impact, visual quality in rounds, final screens with all states, learning after a release. Use when one request needs several skills in order, or to resume, hand over or continue such work. Not for one question or one result (xnm, or the skill that owns it) or planning a whole project (xnm-design-thinking-plan)."
 user-invocable: false
 ---
 

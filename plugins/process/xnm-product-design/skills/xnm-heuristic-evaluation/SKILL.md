@@ -1,6 +1,6 @@
 ---
 name: xnm-heuristic-evaluation
-description: "Expert review of a design against general usability principles. Use for a quick, principle-based review of any interface. Not for the fixed checklists of a channel (xnm-mobile-app-audit or xnm-web-audit), one task walked step by step (xnm-cognitive-walkthrough-goms), or how the screen looks (xnm-visual-design-review)."
+description: "Review a design by general usability principles, as an expert. Use for a quick, principle-based review of any interface. Not for the fixed checklists of a channel (xnm-mobile-app-audit or xnm-web-audit), one task walked step by step (xnm-cognitive-walkthrough-goms), or how the screen looks (xnm-visual-design-review)."
 user-invocable: false
 ---
 

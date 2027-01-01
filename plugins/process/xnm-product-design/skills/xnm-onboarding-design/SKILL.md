@@ -1,6 +1,6 @@
 ---
 name: xnm-onboarding-design
-description: "Design how people get to value and stay: the first run, the shortest path to first value, what to ask and when, guidance in context, trial and guest, coming back after a long time; and find out why a feature is not used. Use when new users leave early, few use something, people ask for a tour, or a product or feature launches. Not for the sign-up form alone (xnm-form-design), a page whose visitors do not buy (xnm-conversion-review) or messages that bring people back (xnm-notification-design)."
+description: "Design onboarding, how people get to value and stay: the first run, the shortest path to first value, what to ask and when, guidance in context, trial and guest, coming back after a long time; and find out why a feature is not used. Use when new users leave early, few use something, people ask for a tour, or a product or feature launches. Not for the sign-up form alone (xnm-form-design), a page whose visitors do not buy (xnm-conversion-review) or messages that bring people back (xnm-notification-design)."
 user-invocable: false
 ---
 

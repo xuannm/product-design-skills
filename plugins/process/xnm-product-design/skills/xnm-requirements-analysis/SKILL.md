@@ -1,6 +1,6 @@
 ---
 name: xnm-requirements-analysis
-description: "Turn raw input (a brief, meeting notes, interviews, tickets, a list of wishes) into analysed requirements: classified, testable, traced, checked for conflicts and gaps. Also drawing out what stakeholders have not said and settling their conflicts, how much analysis and which models, customer requests by need, business case, the impact of a change, whether models agree, and whether a running system was worth it. Use before design or specification. Not for the screen-by-screen spec of a finished design (xnm-spec-writer), quality attributes alone (xnm-nonfunctional-requirements) or design from engineering documents (xnm-technical-input-to-design)."
+description: "Turn raw input into analysed requirements, from a brief, meeting notes, interviews, tickets or a list of wishes: classified, testable, traced, checked for conflicts and gaps. Also drawing out what stakeholders have not said and settling their conflicts, how much analysis and which models, customer requests by need, business case, the impact of a change, whether models agree, and whether a running system was worth it. Use before design or specification. Not for the screen-by-screen spec of a finished design (xnm-spec-writer), quality attributes alone (xnm-nonfunctional-requirements) or design from engineering documents (xnm-technical-input-to-design)."
 user-invocable: false
 ---
 
