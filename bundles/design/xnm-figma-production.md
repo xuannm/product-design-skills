@@ -268,7 +268,7 @@ The small letters of a report leave room for large pictures, not for more text. 
 - **Cover:** the whole page in the main colour, a very large title (at least twice the title of a page), one line on what it is about, version and date, two cards for author and approver, and one sign for the subject, such as the one number that matters in a circle. Names nobody gave stay `<Name>`.
 - **Title of a page:** a thin bar of the main colour at the top edge, a label in capitals with wide spacing in the main colour, below it the title in bold, 44 or larger. Always in the same place.
 - **Logo:** no file from the team, no logo. A dashed box "LOGO" marks its place on the cover and at the top right. It is one component, so that it is filled in once. Never draw one or take one from the web.
-- **Parts:** from about 12 pages on each part begins with a page in the main colour with its number, very large.
+- **Parts:** from about 12 pages on each part begins with a page of its own, and it does not look like the cover: **only the cover is filled with the main colour.** Light ground; on the left the number in the main colour, very large, the title and one sentence; on the right what the part holds, each with its page.
 
 ## Four kinds of page, four looks
 | Kind | Seen at once by | Holds |

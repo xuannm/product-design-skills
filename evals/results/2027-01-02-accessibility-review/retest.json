@@ -1,0 +1,21 @@
+{
+ "about": "Names what evals/bench/bench.py counts from the marks for the column \"Tried again\" of evals/coverage.md. A tie is a reading in which the release was not preferred.",
+ "date": "2027-01-02",
+ "against": "no-skill",
+ "marks": [
+  "marks.json"
+ ],
+ "skills": {
+  "xnm-accessibility-review": {
+   "version": "release-1.11.0",
+   "tasks": [
+    "AC1",
+    "AC2",
+    "AC3",
+    "AC4",
+    "AC5",
+    "AC6"
+   ]
+  }
+ }
+}
