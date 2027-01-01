@@ -32,9 +32,10 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 5. **Write each transition** as `event [guard] / action`:
    - guard: a condition that must be true for this transition to fire; two transitions for the same event from the same state must have guards that cannot both be true;
    - action: what happens because of the transition (a message sent, an amount released).
-6. **Fill the state-by-event table**: rows are states, columns are events, each cell is the next state, "ignored", "not possible" or "not decided". This table is the point of the exercise: the empty cells are the questions nobody has asked. Do not fill a cell from your own assumption; write "not decided" and list it.
-7. **Check with the process and the use cases**: each transition is caused by a step or a use case, and each use case that changes the object appears as an event.
-8. **Draw**, look at the result, and correct it.
+6. **Fill the state-by-event table**: rows are states, columns are events, each cell is the next state, "ignored", "not possible" or "not decided". This table is the point of the exercise: the empty cells are the questions nobody has asked. Never pass an assumption off as decided: write `proposed: <next state>` where the sources or common practice point to an answer, "not decided" where they do not, and list both. Somebody builds from this: for each open point say what may be built now and what the answer would change.
+7. **Look at every state in which the object waits.** For whom: the customer, the counter, a supplier? Waiting for two different people is two states, or the list shows the wrong one as late. Each has a way out when nobody answers (after how long, who does what) and when the work turns out to be impossible, also early on. Parts ordered or money taken changes what cancelling costs: look at it before and after.
+8. **Check with the process and the use cases**: each transition is caused by a step or a use case, and each use case that changes the object appears as an event.
+9. **Draw**, look at the result, and correct it.
 
 ## Drawing the diagram
 Read `references/diagram-style.md` first.
@@ -109,8 +110,8 @@ The script checks structure only. It cannot know whether a guard is right, wheth
 | STM-03 | Exactly one initial state; every state can be reached from it | C |
 | STM-04 | Every state has a way out or is marked as final; final states are named | C |
 | STM-05 | Every transition has an event; two transitions for one event from one state have guards that exclude each other and together cover every case | C |
-| STM-06 | The state-by-event table is complete: every cell is a next state, "ignored", "not possible" or "not decided" | M |
-| STM-07 | No cell was filled from assumption; undecided cells are listed as questions with who decides | C |
+| STM-06 | The state-by-event table is complete: every cell is a next state, "ignored", "not possible", "proposed" or "not decided" | M |
+| STM-07 | No assumption stands there as decided: proposed and undecided cells are marked and listed with who decides | C |
 | STM-08 | Time-based events are included (expiry, reminders, timeouts) | M |
 | STM-09 | The diagram has been looked at after drawing, and follows `references/diagram-style.md` | M |
 
@@ -121,7 +122,7 @@ The script checks structure only. It cannot know whether a guard is right, wheth
 | Transition | An arrow with no label | "payment fails" from Approved to Failed, action: notify the agent |
 | Guards | Two arrows "agent decides" from Requested | "agent approves [within 30 days]" and "agent refuses [outside policy]"; what if the agent approves outside 30 days is listed as not decided |
 | Dead end | "Failed" with no arrow out | "Failed → Approved: agent retries [fewer than 3 attempts]" and "Failed → To settle by hand: agent gives up". Not "Refused": the refund was approved, and the money is still owed |
-| Table | No table | Cell (Paid, customer cancels) = "not decided: can a paid refund be reversed? Owner: finance lead" |
+| Table | No table | Cell (Paid, customer cancels) = "proposed: not possible, a new payment instead. Finance lead confirms" |
 
 ## Output
 ```
@@ -135,14 +136,15 @@ Point of view: … · Sources: …
 | State | Meaning | Who can see it and under what label | Final? |
 
 ## Transitions
-| From | Event | Guard | Action | To | Source |
+| From | Event | Who | Guard | Action | To | Source or proposed |
 
-## State-by-event table
-| State \ Event | <event 1> | <event 2> | … |
+## Not allowed
+<what nobody may do, by state or for the whole life, with the reason>
 
 ## Not decided
-| # | State · event | Question | Who decides |
+| # | State · event | Question | Proposed | Who decides |
 ```
+The full state-by-event table is the tool that finds the gaps. Hand it over only when asked for or as a file beside the document: its findings stand in Transitions, Not allowed and Not decided, and a grid of codes makes people look everything up twice.
 The states and transitions feed the state section of `xnm-spec-writer`, the status wording in `xnm-ux-writing`, and the cases of `xnm-abnormal-case-finder`.
 
 ---

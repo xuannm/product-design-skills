@@ -60,7 +60,7 @@ A design decision ("a blue button", "use a dropdown") and a project task ("train
 ## Process
 1. **Stakeholders.** List every group that uses, pays for, operates, supports, regulates or is affected by the result. For each: what they need, their influence, what they may decide, and who speaks for them. A group with no named person is a risk.
 2. **Scope and context.** Draw the boundary: what is inside the solution, which people and systems sit outside and exchange something with it, and what is explicitly out of scope. On one page: the context picture in `references/how-much-analysis.md` (what is exchanged), or a use-case diagram from `xnm-use-case-model` (who wants what).
-3. **Extract.** Read every source and pull out each statement of need. Keep the source and, where there is one, the exact words. Do not add requirements nobody stated; a need you think is missing goes to the gap list in step 6 as a question.
+3. **Extract.** Read every source and pull out each statement of need. Keep the source and, where there is one, the exact words. Do not add requirements nobody stated; a need you think is missing goes to the gap list in step 6, as a question with the answer you propose.
 4. **Classify** each statement into the kinds above, or into: assumption, constraint, business rule (hand to `xnm-business-rules-decision-model`), design decision, open question.
 5. **Rewrite** each requirement so that it is:
    - **atomic**: one need; split where "and", "or", "as well as" join two needs, never inside one condition ("returned and below the limit") or one choice ("by card or invoice");
@@ -86,7 +86,7 @@ A design decision ("a blue button", "use a dropdown") and a project task ("train
 | REQA-04 | Every business requirement has a measure and a target | M |
 | REQA-05 | Conflicts are listed with the person who decides, not resolved silently | C |
 | REQA-06 | Assumptions and constraints are listed apart from requirements | m |
-| REQA-07 | No requirement was added that no source supports; proposed additions are in the gap list as questions | C |
+| REQA-07 | No requirement was added that no source supports; proposed additions are in the gap list, marked as proposals | C |
 | REQA-08 | Out of scope is written down | M |
 | REQA-09 | Nothing is marked validated or agreed without a named person and a date | C |
 
@@ -96,7 +96,7 @@ A design decision ("a blue button", "use a dropdown") and a project task ("train
 | Vague | "Refunds should be fast." | "REQ-RFD-004 The system shall send the refund to the payment provider within 60 s of approval. Source: ops lead, workshop 12 Jan. Serves BRQ-RFD-01." |
 | Compound | "The agent can approve, refuse and comment on a refund and the customer is told." | Four requirements: approve, refuse with a reason, add a comment, notify the customer of the outcome. |
 | Solution as requirement | "Add a dropdown of refusal reasons." | "The agent shall record one reason for a refusal from a list the team maintains." The dropdown is noted as a design idea. |
-| Invented | A requirement for partial refunds that no source mentions. | Gap list: "No source says whether part of an order can be refunded. Who decides?" |
+| Invented | A requirement for partial refunds that no source mentions. | Gap list: "No source says whether part of an order can be refunded. Proposed: yes, by item. Head of operations decides." |
 | Conflict | Two requirements silently merged into one. | "REQ-RFD-007 (refund without return) conflicts with REQ-RFD-011 (goods must be received first). Decision needed from the head of operations." |
 
 ## Output
@@ -117,7 +117,7 @@ In: … · Out: … · Outside parties and systems: …
 | ID | Kind | Statement | Source | Owner | Settle by |
 
 ## Conflicts, gaps and open questions
-| # | Type | What | Who decides | Until |
+| # | Type | What | Proposed | Who decides | Until |
 
 ## Design ideas and project tasks noted (not requirements)
 ```
@@ -198,12 +198,13 @@ A benefit becomes a business requirement (`BRQ-`) with the same measure.
 Read when a requirement, rule, role, process or system changes and somebody asks what follows, for whom, and whether to do it. Only the technology or the design changes: `feasibility.md` of `xnm-technical-input-to-design` and WF-10 of `xnm-design-workflows`.
 
 ## Method
-1. **Say the change in one line:** before → after, from when, why, asked by whom, source. "New refund policy" is no change; "refund up to 60 days instead of 30, from 1 March" is. Give it an ID, `CHG-<nnn>`, in one count with the changes of the design.
+1. **Say the change in one line:** before → after, from when, why, asked by whom, source. "New refund policy" is no change; "refund up to 60 days instead of 30, from 1 March" is. A project that keeps a change log gives it an ID, `CHG-<nnn>`, in one count with the changes of the design.
 2. **Follow the traces** from the thing that changes:
    - what **names** it: requirements, rules, steps, screens, texts, tests, manuals, contracts;
    - what **uses its result**: later steps, other decisions, reports, partners, bills, pay;
    - what **says the same elsewhere**: the same rule in another channel, country, form, spreadsheet or in people's heads;
-   - what **assumed the old state**: limits, staffing, stock, deadlines, promises to customers.
+   - what **assumed the old state**: limits, staffing, stock, deadlines, promises to customers;
+   - what it **needs others to be able to do**: a payment provider, a partner, an old system. A change can fail on one thing that was never asked.
    Go on from each hit until nothing changes any more. Search all files for the ID that changes: that finds what names it. `trace_check.py` of `xnm-spec-traceability` shows only missing links, and an old test that names a changed requirement still counts there: list the change under `changes`, and let a test name it only once it was adapted. What has no ID is found by asking those who do the work.
 3. **Look at each area once:** customers · roles, authority, workload · process and handovers · rules and controls · data, old records and reports · events and interfaces · screens and texts · law and contracts · support and training · measures and targets · other changes at the same time. Mark each: **touched** (shown) · **perhaps** (reason) · **looked at, not touched** · **not known** (who knows). An area left out in silence reads as "nothing".
 4. **For each group of people:** what do they stop, start, do differently, keep? How many, how often? **What do they lose:** time, a say, income, routine, standing? What else changes for them in the same weeks? Averages over groups hide the one that carries the change. A group that must act so that the benefit comes, and gains nothing, is the largest risk.
@@ -228,7 +229,9 @@ Read when a requirement, rule, role, process or system changes and somebody asks
 | People | "Users need training." | "Shift leads lose the right to refuse and get the complaints. Nobody has spoken with them." |
 
 ## Output
-Verdict first: accept, smaller, later or refuse, with the one thing that must be settled before. Then
+**For a meeting that decides:** the verdict, then the decisions, few enough for the time there is. For each: the choices with what each costs in money and for whom, the one you advise (always one, also when the data is thin: say so), who decides, and what happens if nobody does. Then the work by person, with the last day on which one can still turn back. No requirement list: that is for those who build, afterwards.
+
+**For those who carry it out:** verdict first (accept, smaller, later or refuse, with the one thing that must be settled before), then
 `| # | Area | What is touched (ID) | Before → after | Who | Mark | Effect | To do, owner | Until |`
 and running cases, groups, taking it back, not known.
 
@@ -474,7 +477,7 @@ It is chosen by how much is still unknown and what a change costs, not by taste.
 - An ID is never used again. What no longer holds is **marked `Deprecated` with date and reason**, not deleted; changed text goes back to `Draft`; what rested on it is looked at. What replaced it is linked.
 - **New detail or new scope?** Same goal, clearer: detail. Another goal, group or case: scope, and the owner says what goes out for it, or who pays with time or money.
 - Assumptions, open questions and decisions stand in one list with owner and **date by which they must be settled**: before the first work that rests on them. An assumption past its date is a risk.
-- **Words for what is open,** the same in all documents: *not decided* (somebody may settle it and has not) · *not known* (a fact; who could know it) · *not confirmed* (written, but those concerned have not said yes) · *assumed* (work already rests on it) · *TBD* (a figure to be set, and what it takes). They ask for different people; one word for all hides whom.
+- **Words for what is open,** the same in all documents: *not decided* (somebody may settle it and has not) · *not known* (a fact; who could know it) · *not confirmed* (written, but those concerned have not said yes) · *assumed* (work already rests on it) · *proposed* (a value or answer to work with until somebody confirms it) · *TBD* (a figure to be set, and what it takes). They ask for different people; one word for all hides whom.
 - Now and then go through it backwards: what has nobody asked about, built or tested since? Still needed?
 - Links from goal to requirement to design to test: `xnm-spec-traceability` (its script takes `goals` and `serves`). Do links for what is risky, asked for as evidence or often changed; a complete table nobody keeps is worse than none, because it is believed.
 

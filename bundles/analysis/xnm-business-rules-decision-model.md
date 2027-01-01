@@ -43,7 +43,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
    - write one row per combination that matters; use "–" for "any" to merge rows with the same outcome;
    - state the hit policy: exactly one row applies (unique), or the first matching row applies (ordered).
 5. **Test the table.**
-   - Complete: count the combinations (the product of the number of values of each condition) and check each is covered by a row. A missing combination is a question for the owner, never a row you fill in.
+   - Complete: count the combinations (the product of the number of values of each condition) and check each is covered by a row. A missing combination is a question for the owner, with the outcome you propose; in the table it is marked `proposed`, never given as a rule.
    - Consistent: no two rows match the same case with different outcomes, unless the table is ordered.
    - Boundaries: each limit says which side the limit itself falls on ("30 days or fewer").
    - Where code can run, let `scripts/decision_table.py` find gaps and overlaps (form of the file: `references/dmn.md`); by hand only for a small table.
@@ -73,7 +73,7 @@ Completeness: 2 × 2 × 2 = 8 combinations; rows 1 and 2 cover one each, row 3 c
 | BRL-05 | No two rows of a unique table match the same case | C |
 | BRL-06 | Every limit says on which side the limit value falls, and in what unit | M |
 | BRL-07 | Conflicts between sources are listed with who decides, not resolved by the analyst | C |
-| BRL-08 | No rule or row was invented to fill a gap | C |
+| BRL-08 | No rule or row was invented to fill a gap; a proposed one is marked | C |
 | BRL-09 | Each rule is linked to where it is applied | m |
 
 ## Weak and strong
@@ -83,7 +83,7 @@ Completeness: 2 × 2 × 2 = 8 combinations; rows 1 and 2 cover one each, row 3 c
 | Enforcement mixed in | "The Refund button is disabled after 30 days." | "BR-RFD-01 A refund may be requested up to 30 days after delivery." The button is a design decision that applies it. |
 | Decision | A paragraph of "if … unless … except when …" | The four-row table above, with 8 of 8 combinations covered |
 | Boundary | "within 30 days" | "30 days or fewer after the delivery date, in the customer's time zone: not decided, question 2" |
-| Gap | A row added for "amount above the limit and item not returned" from common sense | "Row missing for … Who decides? Until then the outcome is not defined." |
+| Gap | A row added for "amount above the limit and item not returned" from common sense | "Row 5, `proposed`: agent decides. No source covers it; head of operations confirms." |
 
 ## Output
 ```
@@ -91,16 +91,17 @@ Completeness: 2 × 2 × 2 = 8 combinations; rows 1 and 2 cover one each, row 3 c
 Sources read: …
 
 ## Rule catalogue
-| ID | Kind | Rule | Source | Owner | When broken | Status (proposed / in force / ended) | Valid from – to, by which date | Applied in (process step, UC, REQ) |
+| ID | Kind | Rule | Source, or proposed | Owner | When broken | Applied in (process step, UC, REQ) |
+A rule that changes: also valid from – to, by which date of the case.
 
 ## Decision tables
 ### <Decision name> – hit policy: <unique | ordered>
 | # | <condition 1> | <condition 2> | … | Outcome |
-Owner: … · Status: … · Valid from – to, by which date of the case (event, application, decision): …
+Owner: … · only if it changes: valid from – to, by which date of the case (event, application, decision)
 Completeness: <n of n combinations> · Boundaries checked: …
 
 ## Conflicts, gaps and open questions
-| # | Type | What | Who decides | Until |
+| # | Type | What | Proposed | Who decides | Until |
 ```
 Rules feed the validations and messages of `xnm-spec-writer`, the wording of errors in `xnm-ux-writing`, and the test cases of the team.
 

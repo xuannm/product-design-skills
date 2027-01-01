@@ -63,7 +63,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 
    `paired-rates` gives no interval. Reckon it and show it: a = (only 1 + 1)/(n + 2), b = (only 2 + 1)/(n + 2); interval = (a − b) ± 1.96 × √((a + b − (a − b)²)/(n + 2)), with 1.645 for 90% (Bonett and Price). For `9 2 20`: about +3 to +61 points. With few people it can lie above zero while the test does not show a difference: the test decides, say "not shown". Never put the same people into `compare-rates`.
 
-   Look at the values first: missing ones, attempts broken off, one person twice. What alpha and ICC do not show, and when groups may be compared: `measurement.md` in the references of `xnm-survey-design`. The script refuses empty cells and does not choose the test for you. For the median, more than two versions and anything else, write the calculation and show it.
+   Look at the values first: how many were invited, answered and counted (the three add up with those left out), missing ones, attempts broken off, one person twice. What alpha and ICC do not show, and when groups may be compared: `measurement.md` in the references of `xnm-survey-design`. The script refuses empty cells and does not choose the test for you. For the median, more than two versions and anything else, write the calculation and show it.
 6. **Judge it.** "Is it as good as before?", a difference between groups, missing answers, several rows for each person, many comparisons, adjusting for other causes, "nobody had the problem": `references/judging-results.md`. **Does the formula carry here?** Few people or events, shares near 0 or 100%, long tails such as money, weights, whole groups, a number planned by a short formula: `references/limits-of-formulas.md`.
 7. **Report** the estimate, the interval, the test, the p-value and the size of the difference, then what it means for the decision.
 
@@ -256,7 +256,7 @@ If two sound methods give different verdicts, the data does not carry the verdic
 
 **Unequal split:** both comparison sizes suppose groups of the same size. If a share q gets the new version, multiply the **total** by 1 ÷ (4 × q × (1 − q)): 10 against 90 needs 2.8 times as many people, 30 against 70 1.2 times.
 
-All give people **whose data can be used**, not those invited. All suppose a single look at the end. None says that the difference planned with is realistic: a wished-for effect gives a small number and a study that finds nothing.
+All give people **whose data can be used**, not those invited: divide by the share that is usable (757 needed, 12% lost: 757 ÷ 0.88 = 861 to recruit), and price that number. Someone who gives up is a result, not a loss. Plan and verdict use the same risk: a number for one-sided 5% does not fit a rule with a 95% interval. All suppose a single look at the end. None says that the difference planned with is realistic: a wished-for effect gives a small number and a study that finds nothing.
 
 ## 5. "Not worse": how close is the short cut?
 `size-compare-rates <base> <base + border> --confidence 90` plans for a real difference as large as the border. That is a neighbouring question. Compared with the right one, if in truth nothing changes (R):

@@ -20,7 +20,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 
 ## Inputs
 - The functional scope (requirements, use cases or a process model), the users and where they use the product, known volumes, existing service levels, contracts, and the standards the organisation follows.
-- Ask engineering and operations for current figures. Never propose a target as if it were known.
+- Ask engineering and operations for current figures. Never give a proposed target as if it were known.
 
 ## Method
 1. **Walk the categories** below against the scope. For each, decide: applies, does not apply (with the reason), or not known (a question). The list is a prompt, not a quota: do not write a requirement for a category nobody cares about.
@@ -48,19 +48,20 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
    - **Measure and target**: the number and unit, with the share of cases it holds for ("95% of searches");
    - **Verification**: how it will be shown (load test, monitoring, audit, usability test);
    - **Source and owner**.
-3. **Take targets from a source**: a current measurement, a contract, a standard, a business figure, or a decision by the owner. If nobody has a figure, write the requirement with the target `TBD`, say what would be needed to set it (a baseline measurement, a benchmark, a decision), and list it. A guessed number that looks official is worse than a visible gap.
+3. **Take targets from a source**: a current measurement, a contract, a standard, a business figure, or a decision by the owner. **Nobody has a figure: propose one to work with**, marked `Proposed` at the number itself, with what it rests on (the present figure, arithmetic from volumes, a standard, common practice) and who confirms it until when. People answer a number with yes, no or another number; an empty field gets no answer, and nobody can price or test it. `TBD` stays only where a wrong figure harms before anyone confirms it (safety, law, money, a promise to customers) or nothing at all supports one: then say what it takes, and what can go on meanwhile.
 4. **Attach each requirement** to what it applies to: the whole solution, a use case, a step or a screen. "Fast" for a search and for a monthly export are different requirements.
 5. **Look for trade-offs** between requirements (stronger sign-in against quicker access; richer pages against load time; longer retention against privacy) and put each in front of the people who decide.
-6. **Give IDs** `NFR-<FEAT>-<nnn>` (one given in the analysis is kept), what each serves or which duty it meets, a priority (Must / Should / Could / Won't this time) and a status (Draft / Verified / Validated by / Agreed in v<n> by <name, date> / Deprecated). A time limit inside one behaviour belongs to the functional requirement. State which are constraints (must be met for release) and which are goals.
+6. **Give IDs** `NFR-<FEAT>-<nnn>` (one given in the analysis is kept) and a priority (Must / Should / Could / Won't this time). A time limit inside one behaviour belongs to the functional requirement. State which are constraints (must be met for release) and which are goals.
+7. **Read it as the one who gets it.** A supplier can price every line, a tester can run every test, and no remark meant for the own team stands in a list that goes outside. A limit cannot be met by a trick: "served or shown a waiting page" passes when everybody waits.
 
 ## Checks
 | Code | Check | Level |
 |---|---|---|
 | NFR-01 | Every requirement has context, stimulus, response, measure, target, verification, source and owner | M |
 | NFR-02 | No quality word stands without a measure ("fast", "secure", "user-friendly", "scalable", "robust") | M |
-| NFR-03 | Every target comes from a named source or is `TBD` with the way to set it; none is guessed | C |
+| NFR-03 | Every target comes from a named source, or is marked `Proposed` with its basis and who confirms it; `TBD` only for the reasons in step 3 | C |
 | NFR-04 | Each measure says for which share of cases it holds and under what load or conditions | M |
-| NFR-05 | Every category is marked applies, does not apply or not known | m |
+| NFR-05 | Every category was looked at; those not known are named | m |
 | NFR-06 | Each requirement names what it applies to | M |
 | NFR-07 | Each requirement says how it will be verified, by a method that exists for this team | M |
 | NFR-08 | Trade-offs are listed with who decides | M |
@@ -71,7 +72,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 |---|---|---|
 | Performance | "Search must be fast." | "NFR-SRCH-001 With 200 concurrent users and 2 million products, 95% of searches show the first results within 1.5 s on a mid-range phone on 4G. Verified by load test. Source: current p95 of 2.8 s (ops dashboard, Dec); target set by the product owner." |
 | Availability | "The system must always be available." | "NFR-ORD-004 Ordering is available 99.9% of each month, 06:00–24:00 local time, outside maintenance announced 3 days before, at most 4 hours a month; an outage of the payment provider does not count and is reported apart. Verified by uptime monitoring. Source: support contract §4." |
-| No figure | "Pages load in 2 seconds." (nobody measured anything) | "Target TBD. Needed: a baseline from analytics for the five main pages, then a decision by the product owner." |
+| No figure | "Pages load in 2 seconds." (nobody measured anything) | "95% of opened pages show their content within 2.5 s on a mid-range phone on 4G. `Proposed`: the usual limit for a good loading time; nobody has measured ours. Product owner confirms on 12 Jan, after a week of measuring the five main pages." |
 | Usability | "Easy to use." | "NFR-RFD-002 8 of 10 first-time customers ask for a refund without help in under 3 minutes. Verified by `xnm-usability-test-plan` (quantitative mode)." |
 | Scope | "Supports all browsers." | "The two latest versions of the four browsers that make up 97% of visits (analytics, last 90 days), listed by name." |
 
@@ -80,18 +81,17 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 # Non-functional requirements – <feature or product> – v<n> – <date>
 Sources: … · Packs applied: <list or none>
 
-## Categories
-| Category | Applies / Does not apply / Not known | Reason or question |
-
 ## Requirements
-| ID | Category | Applies to | Context | Stimulus | Response | Measure and target | Verification | Source | Serves (BRQ, StR) or duty | Owner | Priority | Status |
+| ID | Applies to | Requirement: conditions, what happens, limit | Test | Basis: source, or Proposed and who confirms | Priority |
+Only where a project keeps requirements over several documents: also Serves (BRQ, StR, duty), Owner, Status (Draft / Verified / Validated by / Agreed in v<n> by <name, date> / Deprecated).
 
-## Targets still to set
-| ID | What is needed to set it | Who |
+## To settle
+| ID | Proposed value, or what a TBD needs | With whom | Until |
 
-## Trade-offs and open questions
-| # | Between | Options | Who decides |
+## Trade-offs
+| # | Between | Options, with the one advised | Who decides |
 ```
+Categories that do not apply or are not known: one line below, not a table.
 Accessibility and privacy items are taken further by `xnm-accessibility-review` and the privacy pack; measures of user behaviour by `xnm-ux-metrics-heart`.
 
 ---

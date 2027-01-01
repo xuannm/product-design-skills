@@ -58,7 +58,7 @@ A design decision ("a blue button", "use a dropdown") and a project task ("train
 ## Process
 1. **Stakeholders.** List every group that uses, pays for, operates, supports, regulates or is affected by the result. For each: what they need, their influence, what they may decide, and who speaks for them. A group with no named person is a risk.
 2. **Scope and context.** Draw the boundary: what is inside the solution, which people and systems sit outside and exchange something with it, and what is explicitly out of scope. On one page: the context picture in `references/how-much-analysis.md` (what is exchanged), or a use-case diagram from `xnm-use-case-model` (who wants what).
-3. **Extract.** Read every source and pull out each statement of need. Keep the source and, where there is one, the exact words. Do not add requirements nobody stated; a need you think is missing goes to the gap list in step 6 as a question.
+3. **Extract.** Read every source and pull out each statement of need. Keep the source and, where there is one, the exact words. Do not add requirements nobody stated; a need you think is missing goes to the gap list in step 6, as a question with the answer you propose.
 4. **Classify** each statement into the kinds above, or into: assumption, constraint, business rule (hand to `xnm-business-rules-decision-model`), design decision, open question.
 5. **Rewrite** each requirement so that it is:
    - **atomic**: one need; split where "and", "or", "as well as" join two needs, never inside one condition ("returned and below the limit") or one choice ("by card or invoice");
@@ -84,7 +84,7 @@ A design decision ("a blue button", "use a dropdown") and a project task ("train
 | REQA-04 | Every business requirement has a measure and a target | M |
 | REQA-05 | Conflicts are listed with the person who decides, not resolved silently | C |
 | REQA-06 | Assumptions and constraints are listed apart from requirements | m |
-| REQA-07 | No requirement was added that no source supports; proposed additions are in the gap list as questions | C |
+| REQA-07 | No requirement was added that no source supports; proposed additions are in the gap list, marked as proposals | C |
 | REQA-08 | Out of scope is written down | M |
 | REQA-09 | Nothing is marked validated or agreed without a named person and a date | C |
 
@@ -94,7 +94,7 @@ A design decision ("a blue button", "use a dropdown") and a project task ("train
 | Vague | "Refunds should be fast." | "REQ-RFD-004 The system shall send the refund to the payment provider within 60 s of approval. Source: ops lead, workshop 12 Jan. Serves BRQ-RFD-01." |
 | Compound | "The agent can approve, refuse and comment on a refund and the customer is told." | Four requirements: approve, refuse with a reason, add a comment, notify the customer of the outcome. |
 | Solution as requirement | "Add a dropdown of refusal reasons." | "The agent shall record one reason for a refusal from a list the team maintains." The dropdown is noted as a design idea. |
-| Invented | A requirement for partial refunds that no source mentions. | Gap list: "No source says whether part of an order can be refunded. Who decides?" |
+| Invented | A requirement for partial refunds that no source mentions. | Gap list: "No source says whether part of an order can be refunded. Proposed: yes, by item. Head of operations decides." |
 | Conflict | Two requirements silently merged into one. | "REQ-RFD-007 (refund without return) conflicts with REQ-RFD-011 (goods must be received first). Decision needed from the head of operations." |
 
 ## Output
@@ -115,7 +115,7 @@ In: … · Out: … · Outside parties and systems: …
 | ID | Kind | Statement | Source | Owner | Settle by |
 
 ## Conflicts, gaps and open questions
-| # | Type | What | Who decides | Until |
+| # | Type | What | Proposed | Who decides | Until |
 
 ## Design ideas and project tasks noted (not requirements)
 ```

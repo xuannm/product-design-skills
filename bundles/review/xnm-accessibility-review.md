@@ -236,6 +236,8 @@ For a designer, on a build or an HTML prototype; pictures that can be clicked th
 | iPhone | swipe right | double tap | turn two fingers to "Headings", then swipe down | tap with two fingers |
 | TalkBack | swipe right | double tap | swipe up then down to "Headings", then swipe down | tap with two fingers |
 
+**Turning it off comes first,** before anybody is stuck: NVDA Insert+Q · Mac Cmd+F5 · iPhone three presses on the side button, set beforehand under Accessibility Shortcut · TalkBack both volume keys held for three seconds, the shortcut switched on beforehand.
+
 1. **Write first what should be heard,** for each complex part: name, role, value, state, and the words after the action. Without it everything sounds plausible.
 2. **List the headings.** Do they alone tell what the page is and where the task is?
 3. **Read from the top** without pressing anything: order, pictures, nothing twice, nothing silent.

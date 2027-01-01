@@ -59,7 +59,7 @@ Priority: Must / Should / Could / Won't this time · Frequency of use: high / me
 - One action by one actor per step; no detailed UI description (colour, position) in a flow, only a pointer to the ScreenID.
 - Every UC has the "States allowed" line, and a flow for a state change in the middle of the task where one can happen.
 - The UC name is the user's goal, not a screen name.
-- Never invent system behaviour the source does not state: write `[TO CONFIRM: …]`.
+- Never pass off system behaviour the source does not state as given: propose it, marked `[PROPOSED: …; who confirms]`, or write `[TO CONFIRM: …]` where nothing supports a proposal.
 
 ## Weak and strong
 | | Weak | Strong |

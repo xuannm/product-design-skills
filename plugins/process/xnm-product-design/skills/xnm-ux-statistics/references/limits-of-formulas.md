@@ -39,7 +39,7 @@ If two sound methods give different verdicts, the data does not carry the verdic
 
 **Unequal split:** both comparison sizes suppose groups of the same size. If a share q gets the new version, multiply the **total** by 1 ÷ (4 × q × (1 − q)): 10 against 90 needs 2.8 times as many people, 30 against 70 1.2 times.
 
-All give people **whose data can be used**, not those invited. All suppose a single look at the end. None says that the difference planned with is realistic: a wished-for effect gives a small number and a study that finds nothing.
+All give people **whose data can be used**, not those invited: divide by the share that is usable (757 needed, 12% lost: 757 ÷ 0.88 = 861 to recruit), and price that number. Someone who gives up is a result, not a loss. Plan and verdict use the same risk: a number for one-sided 5% does not fit a rule with a 95% interval. All suppose a single look at the end. None says that the difference planned with is realistic: a wished-for effect gives a small number and a study that finds nothing.
 
 ## 5. "Not worse": how close is the short cut?
 `size-compare-rates <base> <base + border> --confidence 90` plans for a real difference as large as the border. That is a neighbouring question. Compared with the right one, if in truth nothing changes (R):
