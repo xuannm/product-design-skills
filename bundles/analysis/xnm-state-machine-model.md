@@ -49,6 +49,7 @@ Read `references/diagram-style.md` first.
     {"id": "approved", "name": "Approved"},
     {"id": "paid", "name": "Paid", "final": true},
     {"id": "failed", "name": "Failed", "exception": true},
+    {"id": "byhand", "name": "To settle by hand", "exception": true},
     {"id": "refused", "name": "Refused", "final": true, "exception": true}
   ],
   "initial": "requested",
@@ -56,9 +57,11 @@ Read `references/diagram-style.md` first.
     {"from": "requested", "to": "approved", "label": "agent approves [within 30 days]"},
     {"from": "approved", "to": "paid", "label": "payment confirmed"},
     {"from": "requested", "to": "refused", "label": "agent refuses [outside policy]"},
-    {"from": "approved", "to": "failed", "label": "payment rejected"},
+    {"from": "approved", "to": "failed", "label": "payment fails"},
     {"from": "failed", "to": "approved", "label": "agent retries [fewer than 3 attempts]"},
-    {"from": "failed", "to": "refused", "label": "agent gives up"}
+    {"from": "failed", "to": "byhand", "label": "agent gives up"},
+    {"from": "byhand", "to": "paid", "label": "paid another way"},
+    {"from": "requested", "to": "requested", "label": "5 days open / remind", "timeout": true}
   ]
 }
 ```
@@ -68,13 +71,16 @@ Read `references/diagram-style.md` first.
 ```mermaid
 stateDiagram-v2
   direction TB
+  state "To settle by hand" as ByHand
   [*] --> Requested : customer asks for a refund
+  Requested --> Requested : 5 days open / remind
   Requested --> Approved : agent approves [within 30 days]
   Requested --> Refused : agent refuses [outside policy]
   Approved --> Paid : payment confirmed
-  Approved --> Failed : payment rejected
+  Approved --> Failed : payment fails
   Failed --> Approved : agent retries [fewer than 3 attempts]
-  Failed --> Refused : agent gives up
+  Failed --> ByHand : agent gives up
+  ByHand --> Paid : paid another way
   Paid --> [*]
   Refused --> [*]
 ```
@@ -82,11 +88,12 @@ stateDiagram-v2
 - At most about 10 states. Where a group of states shares the same exits (for example every open state can be cancelled), say so in a note and in the table instead of drawing one arrow per state.
 
 ## Check the machine
-The same JSON file can be checked before anyone reviews the picture: `python scripts/flow_check.py machine.json`. It reports, as errors, a state that cannot be reached, a state with no way out that is not final, a state from which no end can be reached, a failure state with no way back, two transitions for one event that can both apply, and a transition without an event; and, as points to review, guards that must be checked to exclude each other and listed events that a state neither answers nor ignores. After the findings it prints one state-by-event table (states as rows, events as columns, each cell the next state, `ignored` or `?`) and gives the number of `?` cells: those are the cases nobody has decided (STM-06). Last, it lists every transition it took for a timeout because of its wording, so that a wrong reading can be seen and corrected with `"timeout": true`. A check that could not run is printed under "Not checked" with the reason: copy those lines into the report, never count them as passed. Optional fields make it stricter:
+The same JSON file can be checked before anyone reviews the picture: `python scripts/flow_check.py machine.json`. It reports, as errors, a state that cannot be reached, a state with no way out that is not final, a state from which no end can be reached, a failure state with no way back, two transitions for one event that can both apply, and a transition without an event; and, as points to review, guards that must be checked to exclude each other and listed events that a state neither answers nor ignores. After the findings it prints one state-by-event table (states as rows, events as columns, each cell the next state, `ignored`, `not possible` or `?`) and gives the number of `?` cells: those are the cases nobody has decided (STM-06). Final states are not in this table and are named below it: ask each event of them too (a paid refund is cancelled). Last, it lists every transition it took for a timeout because of its wording, so that a wrong reading can be seen and corrected with `"timeout": true`. A check that could not run is printed under "Not checked" with the reason: copy those lines into the report, never count them as passed. Optional fields make it stricter:
 
 | Field | Where | Effect |
 |---|---|---|
 | `"events": ["connection lost"]` | top level | Every state must answer each of these events, or list it in its `"ignores"` |
+| `"ignores": [...]`, `"not_possible": [...]` | a state | Events that change nothing here, and events that cannot happen here: two different answers, both decided |
 | `"waits": true` | a state | The state waits for a person, so it needs a transition to another state for a timeout or no response |
 | `"timeout": true` | a transition | Marks the transition as the timeout. This is the reliable way. Without it the label is read: words such as "times out" or "does not respond", or "after 10 s" with a unit of time, in the event or the guard; "after 2 taps" is not a timeout |
 | `"feedback": "banner + chime"` | a transition | What tells the user that the state changed |
@@ -111,9 +118,9 @@ The script checks structure only. It cannot know whether a guard is right, wheth
 | | Weak | Strong |
 |---|---|---|
 | State | "Check refund", "Refund screen" | "Requested", "Approved", "Paid" |
-| Transition | An arrow with no label | "payment rejected" from Approved to Failed, action: notify the agent |
+| Transition | An arrow with no label | "payment fails" from Approved to Failed, action: notify the agent |
 | Guards | Two arrows "agent decides" from Requested | "agent approves [within 30 days]" and "agent refuses [outside policy]"; what if the agent approves outside 30 days is listed as not decided |
-| Dead end | "Failed" with no arrow out | "Failed → Approved: agent retries [fewer than 3 attempts]" and "Failed → Refused: agent gives up" |
+| Dead end | "Failed" with no arrow out | "Failed → Approved: agent retries [fewer than 3 attempts]" and "Failed → To settle by hand: agent gives up". Not "Refused": the refund was approved, and the money is still owed |
 | Table | No table | Cell (Paid, customer cancels) = "not decided: can a paid refund be reversed? Owner: finance lead" |
 
 ## Output
@@ -279,6 +286,7 @@ is the event, the text inside is the guard. Optional fields make the check stric
                                                           transition for it, or by naming it in  "ignores": [...]
   on a state:   "waits": true          the state waits for a person: it needs a transition for a timeout or no response
                 "ignores": ["..."]     events that are deliberately ignored in this state
+                "not_possible": ["..."]  events that cannot happen in this state
   on a transition:  "feedback": "chime + banner"         what tells the user that the state changed
                     "timeout": true                      the transition fires when time runs out or nobody responds; this is
                                                          the reliable way to mark it. Without it the label is read: words such
@@ -291,9 +299,9 @@ What it reports:
            can be reached; a failure state with no way back; two transitions for one event that can both apply;
            a transition without an event; a waiting state with no timeout; a silent change where feedback is required
   review   guards on one event that must be checked to exclude each other and to cover every case; a required event that
-           a state neither answers nor ignores
+           a state neither answers nor ignores nor calls not possible
 After the findings it prints ONE state-by-event table: states as rows, events as columns, each cell the next state,
-"ignored" or "?". The summary gives the number of "?" cells. A transition from a state to itself does not end a wait.
+"ignored", "not possible" or "?". Final states are named below it. The summary gives the number of "?" cells. A transition from a state to itself does not end a wait.
 Last, it lists every transition that it took for a timeout because of its wording, so that a wrong reading can be seen.
 A check that could not run is listed under "Not checked", with the reason.
 The script checks structure. Whether a guard is right, or a missing transition matters, is for people to decide.
@@ -393,9 +401,12 @@ def check(spec):
             continue
         handled = set(by_state.get(i, {}))
         ignored = {e.lower() for e in s.get("ignores", [])}
+        never = {e.lower() for e in s.get("not_possible", [])}
         for e in required:
-            if e not in handled and e not in ignored:
+            if e not in handled and e not in ignored and e not in never:
                 add("review", "event not handled", name(i), "Required event '%s' has no transition here and is not listed as ignored." % e)
+        for e in sorted(never & (handled | ignored)):
+            add("review", "said twice", name(i), "Event '%s' is called not possible here, and is also answered or ignored." % e)
         if s.get("waits") and not any(is_timeout(t) for t in trans if t["from"] == i and t["to"] != i):
             add("error", "waits for ever", name(i), "The state waits for a person and has no transition for a timeout or no response.")
     if spec.get("require_feedback"):
@@ -410,10 +421,11 @@ def check(spec):
         if s.get("final"):
             continue
         ignored = {e.lower() for e in s.get("ignores", [])}
+        never = {e.lower() for e in s.get("not_possible", [])}
         cells = []
         for e in columns:
             targets = sorted({name(to) for _, to in by_state.get(i, {}).get(e, [])})
-            cells.append(" / ".join(targets) if targets else "ignored" if e in ignored else "?")
+            cells.append(" / ".join(targets) if targets else "ignored" if e in ignored else "not possible" if e in never else "?")
         unknown += cells.count("?")
         rows.append((name(i), cells))
     worded = ["%s → %s: %s" % (name(t["from"]), name(t["to"]), t.get("label", "")) for t in trans
@@ -448,10 +460,13 @@ def main():
             print("| %d | %s | %s | %s | %s |" % (n, f["level"], f["kind"], f["where"], f["text"]))
     if columns and rows:
         print("\n## State-by-event table\n")
-        print("Each `?` is a case nobody has decided: fill it as a next state, ignored or not possible. Final states are left out.\n")
+        print("Each `?` is a case nobody has decided: fill it as a next state, ignored (\"ignores\") or not possible (\"not_possible\"). Final states are left out.\n")
         print("| State | %s |\n|---|%s" % (" | ".join(columns), "---|" * len(columns)))
         for state, cells in rows:
             print("| %s | %s |" % (state, " | ".join(cells)))
+        ends = [s.get("name", s["id"]) for s in spec["states"] if s.get("final")]
+        if ends:
+            print("\nFinal states, not in the table: %s. Ask of each event what happens when it comes then." % ", ".join(ends))
     if worded:
         print("\n## Read as a timeout from the wording\n")
         print("These transitions were taken for timeouts because of their words. Check each; mark the real ones with \"timeout\": true.\n")

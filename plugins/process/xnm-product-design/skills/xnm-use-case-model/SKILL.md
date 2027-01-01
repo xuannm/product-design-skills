@@ -98,7 +98,7 @@ The diagram is portrait by default: use cases are stacked in one column and acto
 | Actor | Kind (primary / supporting) | Person, system, device or time | What they are responsible for |
 
 ## Use cases
-| ID | Use case | Primary actor | Goal in one sentence | Supporting actors | Priority | Related process step or requirement |
+| ID | Use case | Primary actor | Goal in one sentence | Supporting actors | Priority (Must / Should / Could / Won't this time) | Related process step or requirement |
 
 ## Out of scope
 ## Open questions

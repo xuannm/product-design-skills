@@ -50,7 +50,7 @@ Keep them apart; most confusion comes from mixing them.
 | Business requirement | Why is the organisation doing this, and how will it know it worked? | Sponsor | "Cut the time to refund an order from 9 days to 2." |
 | Stakeholder requirement | What does a group of people need in order to do their work? | Each stakeholder group | "A support agent needs to see why a refund failed." |
 | Solution requirement, functional | What must the solution do? | Analyst, with design and engineering | "The system shall show the provider's rejection reason on the refund record." |
-| Solution requirement, non-functional | How well must it do it? | Analyst, with engineering | "The refund status shall update within 5 s of the provider's answer." |
+| Solution requirement, non-functional | How well must it do it? | Analyst, with engineering | "Of 100 pages opened in the refund area, 95 shall show their content within 2 s." |
 | Transition requirement | What is needed only to move from the old state to the new one? | Analyst, with operations | "Open refunds created before go-live shall be migrated with their history." |
 
 A design decision ("a blue button", "use a dropdown") and a project task ("train the agents") are neither: record them in their own lists.
@@ -66,14 +66,14 @@ A design decision ("a blue button", "use a dropdown") and a project task ("train
    - **testable**: someone could write a test that passes or fails;
    - **free of solution** unless the solution is a real constraint;
    - **traced**: its source, and the business requirement it serves or the duty (law, contract, standard) it meets.
-   Give IDs in the library's format: `BRQ-<FEAT>-<nn>` for business requirements, `StR-<FEAT>-<nnn>` for stakeholder requirements, `REQ-<FEAT>-<nnn>` for functional and transition requirements, `NFR-<FEAT>-<nnn>` for non-functional ones; one requirement has one ID. `BR-` is kept for business rules and is never used for a requirement.
+   Give IDs in the library's format: `BRQ-<FEAT>-<nn>` for business requirements, `StR-<FEAT>-<nnn>` for stakeholder requirements, `REQ-<FEAT>-<nnn>` for functional and transition requirements, `NFR-<FEAT>-<nnn>` for non-functional ones; one requirement has one ID, kept by every later document. A time limit inside one behaviour stays with that `REQ-`; one that holds for several is an `NFR-`. Assumptions get `AS-<nn>`, constraints `CON-<nn>`. `BR-` is kept for business rules and is never used for a requirement.
 6. **Analyse the set**, not only each line:
    - conflicts: two requirements that cannot both hold; say who has to decide;
    - duplicates and near-duplicates;
    - gaps: walk the process (`xnm-business-process-model`), the life cycle of each main object (`xnm-state-machine-model`) and create / read / change / remove / list for each entity (`xnm-domain-model`), and note what no requirement covers;
    - orphans: a solution requirement that serves no business or stakeholder requirement and meets no duty is either missing its reason or is not needed.
 7. **Verify and validate.** Verify: each requirement meets the quality rules of step 5. Validate: each one, if delivered, moves a business requirement or meets a duty, and its stakeholder confirms it. An assistant can verify; only the stakeholders validate. Mark every requirement `Draft`, `Verified` or `Validated by <name, date>`; never mark one validated on a person's behalf. Validated says the need is right, not that it will be built: that is `Agreed in v<n> by <who decides>`. Changed text goes back to `Draft`; what no longer holds is `Deprecated <date, reason>`.
-8. **Prioritise** with the method the team already uses, or Must / Should / Could / Won't this time. A set in which everything is Must is not prioritised: ask what would be cut first.
+8. **Prioritise** with the method the team already uses, or Must / Should / Could / Won't this time. What law or contract asks for is Must and is not ranked. Among the rest, a set in which everything is Must is not prioritised: ask what would be cut first.
 
 ## Checks
 | Code | Check | Level |
@@ -112,10 +112,10 @@ In: … · Out: … · Outside parties and systems: …
 | ID | Kind | Requirement | Source | Serves | Priority | Status |
 
 ## Business rules, assumptions and constraints
-| ID | Kind | Statement | Source |
+| ID | Kind | Statement | Source | Owner | Settle by |
 
 ## Conflicts, gaps and open questions
-| # | Type | What | Who decides |
+| # | Type | What | Who decides | Until |
 
 ## Design ideas and project tasks noted (not requirements)
 ```

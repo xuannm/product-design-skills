@@ -43,7 +43,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 7. **State what would reopen it:** the conditions under which the decision should be looked at again (a metric below a value, a new regulation, a technical limit removed, a date, somebody ranking what matters differently, if that would have turned the choice).
 8. **Say what you expect,** if the decision rests on an insight others will use again, was disputed, or is costly to undo: who will do what differently, the value now, which result would show it wrong, when to look. Afterwards compare, find the link that broke, and propose what it changes in the insight: `references/prediction-and-result.md`. A routine decision gets no prediction.
 9. **Link it:** to the screens (frame names and node IDs), to the requirements (`REQ-`), to review findings, to the changes that implement it (`CHG-` in `xnm-design-change-log`), and to earlier decisions it replaces.
-10. **Give it an ID** that is never reused (`DEC-001`) and a status: `proposed`, `decided`, `superseded by DEC-…`, `reversed`. A record is never edited to say something else: a new record supersedes it.
+10. **Give it an ID** that is never reused (`DEC-001`) and a status: `not decided`, `proposed`, `decided`, `superseded by DEC-…`, `reversed`. A record is never edited to say something else: a new record supersedes it.
 11. **Keep the records where the team looks:** one list, newest first, with ID, question, decision in one line, date and status. In Figma, after the user approves writing to the file, a page `Decisions` with one card per record and a small `DEC-012` tag next to the frames it concerns, in a separate locked layer.
 
 ## Rules

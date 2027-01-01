@@ -1088,6 +1088,7 @@ The build changes during the check: note the version of each finding and check t
 | There is no version from before | Rebuild it from the design and the documents, mark it so, and take a baseline now |
 | There are no links between requirements and screens | Build them for the affected part only, from names and content, marked as inferred |
 | Only words changed, not behaviour | Leave out S4. The changed texts, their fit, and a list of the translations that have to be checked again are enough. New wording comes from `xnm-ux-writing`; the file for the translation from `xnm-writing-review`. Say that the translations themselves were not looked at |
+| A rule, right, price, duty or role changes | In S3 also `change-impact.md` of `xnm-requirements-analysis`: cases already running, old records, who loses what, from which date it counts |
 | The change contradicts another requirement | Stop at that point, show both, and name who decides. The rest goes on |
 | Part of it is already built | List it apart, with what the developers have to undo or migrate |
 
@@ -1205,7 +1206,7 @@ Points rise and the thing gets duller: the corrections polish what the direction
 | Also uses | IN-2 requirements, decisions and tests that exist; IN-3 the research files of the project; IN-4 the goals of the business; IN-5 the present design |
 | Before the start | It is known for which product version and which users the findings hold. If not, say it is unknown and go on |
 | Skills | `xnm-qualitative-analysis`, `xnm-research-synthesis`, `xnm-research-review`, `xnm-research-repository`, `xnm-prioritization`, `xnm-ideation`, `xnm-requirements-analysis`, `xnm-usability-test-plan` |
-| Leads to | WF-03 to try a solution, with R6; WF-14 before the release, with R7; WF-07 when the design is settled, WF-10 when an approved requirement has to change |
+| Leads to | WF-03 to try a solution, with R6; WF-14 before the release, with R7; WF-07 when the design is settled, WF-10 when an agreed requirement has to change |
 
 ## Steps
 | Step | Does | Skill | Takes | Makes | Goes on when | Quick |
@@ -1221,7 +1222,7 @@ Points rise and the thing gets duller: the corrections polish what the direction
 ## Branches
 | If | Then |
 |---|---|
-| A finding contradicts an approved requirement | Put both sides before the owner. Change nothing; the way to a change is WF-10 |
+| A finding contradicts an agreed requirement | Put both sides before the owner. Change nothing; the way to a change is WF-10 |
 | A requirement has no research | Ask for its reason first. Law, contract or strategy may be enough |
 | A finding holds only for some users | The requirement names them, and says what the others get |
 | Evidence is weak and the harm would be great | Propose the check before the requirement |
@@ -1241,10 +1242,10 @@ No requirements that exist: say that doubles could not be looked for. No version
 | Findings that were set aside, with the reason | team | R2 |
 
 ## People
-The product owner approves, changes or rejects. Until then everything is "proposed". Engineering gives effort, the business gives value. The researcher confirms that a finding is not stretched.
+The product owner approves, changes or rejects. Until then everything is proposed (`Draft`); afterwards `Agreed in v<n>` with name and date. Engineering gives effort, the business gives value. The researcher confirms that a finding is not stretched.
 
 ## Done when
-Each proposed requirement leads back to evidence and forward to a criterion and a check, nothing exists twice, contradictions with approved requirements are on the table, and the reader knows what to decide.
+Each proposed requirement leads back to evidence and forward to a criterion and a check, nothing exists twice, contradictions with agreed requirements are on the table, and the reader knows what to decide.
 
 ## If it goes wrong
 Nothing can be derived: say which findings are missing and end with the questions. More than about ten requirements come out: go back to S4 and keep those that serve the first opportunities. New research arrives: repeat S1 to S3 for the findings it touches.
