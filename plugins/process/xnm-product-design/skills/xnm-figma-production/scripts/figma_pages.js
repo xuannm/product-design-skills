@@ -2,13 +2,16 @@
 // Made ready by pages.py, which puts the content in place of DECK and FROM. Needs a tool that runs code in the file and may write. Writes only into a page of its own.
 const D = /*DECK*/null, FROM = /*FROM*/0;
 const [W, H] = D.format === 'a4' ? [1240, 1754] : [1920, 1080], M = 72, CW = W - 2 * M;
-const HEX = Object.assign({ink: '#16202B', paper: '#FFFFFF', soft: '#55636F', line: '#D5DCE2', primary: '#0B3C5D', tint: '#EAF1F6', accent: '#E4572E', good: '#1F7A54', bad: '#B3261E'}, D.colors || {});
+const HEX = Object.assign({ink: '#16202B', paper: '#FFFFFF', soft: '#55636F', line: '#D5DCE2', primary: '#0B3C5D', tint: '#F1F2F5', accent: '#E4572E', good: '#1F7A54', bad: '#B3261E'}, D.colors || {});
 const FAM = D.font || 'Inter', all = await figma.listAvailableFontsAsync(), have = all.filter(f => f.fontName.family === FAM).map(f => f.fontName.style);
-const pick = (...s) => s.find(x => have.includes(x)); const R = pick('Regular', 'Book', 'Roman'), B = pick('Medium', 'Semi Bold', 'SemiBold', 'Bold'), X = pick('Extra Bold', 'ExtraBold', 'Bold', 'Semi Bold', 'SemiBold', 'Medium');      // heavy letters only on the cover
+const pick = (...s) => s.find(x => have.includes(x)); const R = pick('Regular', 'Book', 'Roman'), B = pick('Medium', 'Semi Bold', 'SemiBold', 'Bold');
 if (!R || !B) throw new Error('The font ' + FAM + ' is not here in regular and medium or bold. Name another in "font".');
-await figma.loadFontAsync({family: FAM, style: R}); for (const style of new Set([B, X])) await figma.loadFontAsync({family: FAM, style});
+await figma.loadFontAsync({family: FAM, style: R}); await figma.loadFontAsync({family: FAM, style: B});
+const TF = D.title_font || FAM, th = all.filter(f => f.fontName.family === TF).map(f => f.fontName.style), TX = ['Semi Bold', 'SemiBold', 'Bold', 'Medium', 'Regular'].find(x => th.includes(x)), TM = ['Medium', 'Regular'].find(x => th.includes(x)) || TX;
+if (!TX) throw new Error('The font ' + TF + ' is not here. Name another in "title_font".');
+for (const style of new Set([TX, TM])) await figma.loadFontAsync({family: TF, style});
 const ROLE = {cover: [96, 1], big: [76, 1], title: [52, 1], number: [88, 1], head: [36, 1], body: [32, 0], strong: [32, 1], cell: [24, 0], cellhead: [24, 1], note: [20, 0]};
-if (D.format === 'report') Object.assign(ROLE, {cover: [110, 1], big: [36, 1], title: [40, 1], number: [48, 1], head: [20, 1], body: [16, 0], strong: [16, 1], cell: [16, 0], cellhead: [16, 1], note: [14, 0]});
+if (D.format === 'report') Object.assign(ROLE, {cover: [110, 1], big: [36, 1], title: [50, 1], number: [48, 1], head: [20, 1], body: [16, 0], strong: [16, 1], cell: [16, 0], cellhead: [16, 1], note: [14, 0]});
 const HB = Math.round(ROLE.body[0] * .6);      // half a line of main text
 // page, variables, styles
 let page = figma.root.children.find(p => p.name === D.name);
@@ -20,7 +23,7 @@ if (!col) { col = figma.variables.createVariableCollection('Document: ' + D.name
 else for (const id of col.variableIds) { const v = await figma.variables.getVariableByIdAsync(id); V[v.name] = v; }
 const C = k => figma.variables.setBoundVariableForPaint({type: 'SOLID', color: figma.util.rgb(HEX[k])}, 'color', V[k]);
 const styles = await figma.getLocalTextStylesAsync(), ST = {}, late = [];
-for (const k in ROLE) { const n = 'Document ' + D.name + '/' + k; let s = styles.find(x => x.name === n); if (!s) { s = figma.createTextStyle(); s.name = n; s.fontName = {family: FAM, style: k === 'cover' ? X : ROLE[k][1] ? B : R}; s.fontSize = ROLE[k][0]; s.lineHeight = {unit: 'PERCENT', value: ROLE[k][0] > 40 ? 112 : 130}; } ST[k] = s; }
+for (const k in ROLE) { const n = 'Document ' + D.name + '/' + k; let s = styles.find(x => x.name === n); if (!s) { s = figma.createTextStyle(); s.name = n; s.fontName = k === 'title' || k === 'number' ? {family: TF, style: TX} : k === 'cover' ? {family: TF, style: TM} : {family: FAM, style: ROLE[k][1] ? B : R}; s.fontSize = ROLE[k][0]; s.lineHeight = {unit: 'PERCENT', value: ROLE[k][0] > 40 ? 112 : 130}; } ST[k] = s; }
 // small helpers
 const place = (n, p, x, y) => { p.appendChild(n); if (x !== undefined) { n.x = x; n.y = y; } return n; };
 function T(p, s, role, o = {}) { const t = figma.createText(); t.fontName = ST[role].fontName; t.fontSize = ST[role].fontSize; t.lineHeight = ST[role].lineHeight; t.characters = String(s); t.fills = [C(o.c || 'ink')]; t.name = o.n || String(s).slice(0, 40);
@@ -53,6 +56,7 @@ function Shot(p, w, h, q) { const n = q.node && SRC[q.node], f = figma.createFra
 let foot = page.findOne(n => n.type === 'COMPONENT' && n.name === 'Page foot');
 if (!foot) { foot = figma.createComponent(); foot.name = 'Page foot'; foot.layoutMode = 'HORIZONTAL'; foot.resize(CW, 30); foot.primaryAxisSizingMode = 'FIXED'; foot.counterAxisSizingMode = 'AUTO'; foot.itemSpacing = 40; foot.fills = []; page.appendChild(foot); foot.x = -CW - 200; foot.y = 0;
   if (D.author) T(foot, D.author, 'note', {c: 'primary', n: 'author', hug: 1}).fontName = {family: FAM, style: B}; if (D.department) T(foot, D.department, 'note', {c: 'ink', n: 'department', hug: 1}).fontName = {family: FAM, style: B};
+  T(foot, D.classification || '<Company> Confidential', 'note', {c: 'soft', n: 'classification', hug: 1});
   const s = T(foot, 'Source', 'note', {c: 'soft', n: 'source'}); const n = T(foot, '1', 'note', {c: 'soft', n: 'page', hug: 1}); s.componentPropertyReferences = {characters: foot.addComponentProperty('source', 'TEXT', 'Source')}; n.componentPropertyReferences = {characters: foot.addComponentProperty('page', 'TEXT', '1')}; }
 const prop = Object.keys(foot.componentPropertyDefinitions);
 // one function for each kind of page: b = body (automatic layout), h = its height, s = content
@@ -81,7 +85,7 @@ const KIND = {
   compare(b, h, s) { const g = 40, w = tall ? CW : cells(2, g), line = ROLE.body[0] * 1.3, text = (s.points || []).length ? line * 2 * s.points.length + 24 : 0, ph = Math.max(160, tall ? (h - text) / 2 - line * 4 : h - text - line * 4), r = A(b, tall ? 'V' : 'H', {n: 'Before and after', g, grow: 1}); if (!tall) r.counterAxisAlignItems = 'MIN';
     for (const [k, c] of [['before', 'bad'], ['after', 'good']]) { const q = A(r, 'V', {n: k, g: 12, grow: 1}); T(q, D.words?.[k] || (k === 'before' ? 'Before' : 'After'), 'head', {c}); Shot(q, w, ph, s[k]); T(q, s[k].caption, 'body'); }
     if (text) { const q = A(b, 'V', {n: 'What it means', g: 10, grow: 1}); s.points.forEach(t => T(q, t, 'body')); } },
-  table(b, h, s) { const t = A(b, 'V', {n: 'Table', g: 0, grow: 1}); [s.head, ...s.rows].forEach((row, i) => { const r = A(t, 'H', {n: i ? 'Row ' + i : 'Head', g: 24, px: 20, py: 18, f: i ? 'paper' : 'tint', grow: 1}); r.itemSpacing = 0; r.paddingLeft = r.paddingRight = r.paddingTop = r.paddingBottom = 0; row.forEach((x, k) => { const c = A(r, 'V', {n: 'Cell', g: 0, px: 20, py: 16, grow: 1, tall: 1}); c.strokes = [C('line')]; c.strokeTopWeight = c.strokeLeftWeight = 0; c.strokeBottomWeight = 1; c.strokeRightWeight = k < row.length - 1 ? 1 : 0; T(c, x, i && k ? 'cell' : 'cellhead', {c: i ? 'ink' : 'primary'}); }); }); },
+  table(b, h, s) { const t = A(b, 'V', {n: 'Table', g: 0, grow: 1}); t.strokes = [C('line')]; t.strokeWeight = 1; [s.head, ...s.rows].forEach((row, i) => { const r = A(t, 'H', {n: i ? 'Row ' + i : 'Head', g: 24, px: 20, py: 18, f: i ? (i % 2 ? 'paper' : 'tint') : 'ink', grow: 1}); r.itemSpacing = 0; r.paddingLeft = r.paddingRight = r.paddingTop = r.paddingBottom = 0; row.forEach((x, k) => { const c = A(r, 'V', {n: 'Cell', g: 0, px: 20, py: 16, grow: 1, tall: 1}); c.strokes = [C('line')]; c.strokeTopWeight = c.strokeLeftWeight = 0; c.strokeBottomWeight = 1; c.strokeRightWeight = k < row.length - 1 ? 1 : 0; T(c, x, i && k ? 'cell' : 'cellhead', {c: i ? 'ink' : 'paper'}); }); }); },
   journey(b, h, s) { const L = 168, g = 14, n = s.phases.length, w = (CW - L - g * n) / n, p = Plot(b, CW, h, 'Journey map'), X = i => L + g + i * (w + g), wd = Object.assign({does: 'Does', feels: 'Feels', touch: 'Touches', pain: 'Goes wrong', chance: 'Chance', assumed: 'assumed'}, D.words); let y = 0;
     const lab = (t, yy) => T(p, t, 'cellhead', {x: 0, y: yy, w: L - 10, c: 'soft'}); let top = 0; const heads = s.phases.map((x, i) => { const c = A(p, 'V', {n: 'Phase ' + x.name, p: 16, f: 'primary', r: 12, x: X(i), y: 0, w}); T(c, x.name, 'strong', {c: 'paper'}); top = Math.max(top, c.height); return c; }); heads.forEach(c => { c.layoutSizingVertical = 'FIXED'; c.resize(w, top); }); y = top + 14;
     const row = (k, name, role, o = {}) => { if (!s.phases.some(x => x[k])) return; lab(name, y + (o.f ? 14 : 0)); let m = 0; const made = []; s.phases.forEach((x, i) => { if (!x[k]) return; const c = A(p, 'V', {n: name + ': ' + x.name, p: o.f ? 14 : 0, f: o.f, r: 10, x: X(i), y, w, g: 4}); T(c, x[k], role, {c: o.c}); if (o.basis && x.basis === 'assumed') T(c, '(' + wd.assumed + ')', 'note', {c: 'soft'}); made.push(c); m = Math.max(m, c.height); }); if (o.f) made.forEach(c => { c.layoutSizingVertical = 'FIXED'; c.resize(w, m); }); y += m + 16; };

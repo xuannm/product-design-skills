@@ -1,0 +1,67 @@
+# A review as a deck in Figma
+
+For the results of a review, an audit or a comparison of two design files that go into a Figma design file. One look and one way of telling, built by a script, so that two reviews made on two days look and read like one series.
+
+**Contents:** The way · Order of the pages · How it is written · The look · A team's own template · Form of the file
+
+## The way
+1. Finish the review first: findings proved, joined, weighed. The deck invents nothing and repeats no list.
+2. `python scripts/review_deck.py example deck.json`, then replace every word of the example by the content, in the language of the reader, `words` too. Leave out pages that have nothing to say; repeat `screen`, `table` and `part` as often as needed.
+3. Screens: `node` is the ID of a frame in the same file, which is copied at the right size; `hash` is the picture of a screen from another file, uploaded before with the tool that uploads pictures. `marks` and `pins` are places from 0 to 1.
+4. `check` until nothing is found that is not meant. `build`, then run each part in order with the tool that runs code in a Figma file, on a new page. Nothing that is there is changed.
+5. **Look at every page** as a picture: covered words, marks beside their place, empty halves. Then hand over the link and two sentences.
+
+Without a connection that writes, or without Python: build the same pages by hand from this page and the example.
+
+## Order of the pages
+| Page | `kind` | Says |
+|---|---|---|
+| Cover | `cover` | what was reviewed, the one number that matters, author and approver with role and department |
+| Conclusion | `conclusion` | the answer in the title, count by level, three things in order of weight with their pages |
+| At a glance | `overview` | one whole screen, four to six numbered places, four words each |
+| A part begins | `part` | number, title, one sentence, what is in it with page numbers; from about 12 pages on |
+| A finding | `screen`, `screens`, `table`, `contrast` | one finding a page, the serious ones first |
+| Questions | `questions` | what only the team can decide, by subject, with the department and what waits for it |
+| Ideas | `ideas` | the two strongest large, the others small, each with today and proposal as a sketch |
+| Limits | `limits` | what was not judged, and why |
+| Appendix | `list` | every finding with level, a link that opens its place, and repair |
+
+Which form for a finding: a rule is missing → `screen` with `gap` · one step too few or too many → `steps`, today and proposal · several places on one screen → `list`, numbers on the picture · behaviour differs by state → `screens` with a table · something is missing for some groups → `table` with a large number · the source says two opposite things → `contrast`. Never the same form twice in a row.
+
+## How it is written
+- **The title is the finding,** one sentence a colleague would say: "One tap gives a reserved book away", not "Return flow issue".
+- **Full sentences, short ones:** who does what, what happens, whom it troubles. No notes, no word-by-word translation, the same word for the same thing on every page. Read each line aloud once.
+- **Nobody asks "where is that?"** Each finding names its place as people see it in the file ("Flow v1.2 › Loans › Extend") and this name is a link that opens it: `links` beside the label, `from` under each statement, the column "Open in Figma" in the list. An ID of a frame is no place; nobody can look it up.
+- **Quote, do not describe:** the words of the source in quotation marks, in its language, with what they mean for the reader. "The change log says the opposite" tells nobody anything; "Extend removed" does.
+- **Say what the document does not say as such:** "The flow does not say what the app checks first." Missing is not wrong.
+- Under a picture stands what one sees there; beside it what is wrong and what would be right; below it who has to add what.
+- A question is a question, with a question mark, and can be answered by one department.
+- An idea names what people gain. "Not tried" stands in the label until somebody tried it.
+- No codes and no numbers of findings except in the appendix. No dates, effort or people that nobody gave.
+
+## The look
+| Thing | Rule |
+|---|---|
+| Page | 1920 wide, at least 1080 high, higher when needed, never lower; 72 free at each side |
+| Faces | titles and large numbers in a serif (Source Serif 4), all else in a plain face (Be Vietnam Pro); both carry Vietnamese accents. Page title 50 semibold, cover 134 medium, text 20 regular, heads medium |
+| Main colour | the cover, the bar on top, labels, large numbers, arrows, the proposal. **Nowhere else:** grounds, lines and tables are neutral grey |
+| Marks | frames and numbers on a screen in one colour the screen does not use (pink), the same beside the text |
+| Red, green, amber | only for what they mean |
+| Table | dark head with white letters, lines between columns and around the whole, light stripes. **A row coloured for its meaning: no stripes** |
+| Screens | whole, all about equally wide, the place marked; a part cut out stands beside its screen and not much larger than in it |
+| Foot | name and department, "`<Company>` Confidential", page number. Title and version only on the cover |
+| Logo | the team's own picture, or a dashed place. Never drawn |
+
+A light colour of the year serves as `second`, its deep version as `main`: white letters cannot be read on the light one.
+
+## A team's own template
+Does the team have one, or a deck it likes: read its main colour, faces, logo and the mark in its foot, and set `colors`, `fonts`, `logo` and `classification`; the layout stays. Logo: upload both pictures (coloured, white) into the target file and give their hashes: `"logo": {"color": "...", "white": "..."}`. These values belong to the team's file and are written nowhere else.
+
+## Form of the file
+`name` (of the Figma page), `author` (`name`, `department`), `classification`, `colors` (`main`, `second`, `ground`, `ground2`, `line`, `head`, `ink`, `soft`, `mark`, `bad`, `good`, `mid`), `fonts` (`title`, `text`), `logo`, `words` (the fixed words: `part`, `inpart`, `page`, `author`, `approver`, `topic`, `question`, `department`, `waits`, `why`, `open`, `today`, `next`, `logo`, `screen`) and `pages`; every kind with its fields is in the example. The colours become variables in the Figma file: one change recolours the deck.
+
+Parts of `side`: `gap`, `steps` (`tone` `bad` or `next`), `list`, `note`, `table`, `part`. Sketches of an idea: `change` (words or a `node` each), `flow`, `bars`. `links` is a list of `{"text", "url"}`; in a design file the address of a frame is `https://www.figma.com/design/<key>/?node-id=<id with a hyphen>`. In `contrast`, `a` and `b` are `{"text", "from": {"text", "url"}}`. A cell is text, `{"links"}` or `{"text", "tone", "strong", "strike"}`; `bad` in a table names the rows that are coloured, from 0.
+
+---
+
+© 2026 xuannm. Product Design Skills. License CC BY-ND 4.0. Origin ID: udt-d82cbdd0c0c5

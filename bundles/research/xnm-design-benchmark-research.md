@@ -781,7 +781,7 @@ Each report is a record in the team's research library. The cover always carries
 
 - No logo, no brand colour.
 - Colours: one neutral blue accent `#2563EB`; title text `#0F172A`; body text `#1E293B`; secondary text `#64748B`; background `#FFFFFF`; tint `#F1F5F9`; rules `#E2E8F0`. Good `#16A34A`, medium `#D97706`, poor `#DC2626`.
-- Font: Inter throughout. Slide title 40–48 Medium; subtitle 24–28 Medium; nothing heavier than Medium except on the cover; body 28–32 Regular; table text 24; captions and sources 20 (on a slide 1920 wide; what does not fit is divided, not made smaller).
+- Font: Inter throughout. Slide title 40–48 SemiBold; subtitle 24–28 Medium; nothing heavier except one very large number; body 28–32 Regular; table text 24; captions and sources 20 (on a slide 1920 wide; what does not fit is divided, not made smaller).
 - Cover: accent background, white text; no other slide is filled like it. Section slides: light background, large number in the accent colour, and what the section holds. Content slides: white background.
 
 ---

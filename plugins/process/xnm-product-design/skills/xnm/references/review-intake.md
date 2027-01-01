@@ -31,7 +31,7 @@ One subject a round, in this order. What is known is left out.
 2. "Where is it?" UX [link] · UI [link] · Texts [link, or later]
 3. "Your link opens Search. Only that, or all 24 pages?" ○ all, without 3 drafts ○ only Search
 4. "How closely?" ○ quick ○ standard ○ deep
-5. "Where shall the result go?" ○ a Figma file [link] ○ an HTML report
+5. "Where shall the result go?" ○ a Figma file [link], after our template [link] if there is one ○ an HTML report
 
 ## 3. While the work runs
 - **No finding before the skill for its aspect is loaded;** your own look does not count. Keep the table *Aspect · Skill · Loaded · Ran on · Findings* and hand it over with the result; an aspect without a skill stands there as not checked.
@@ -50,7 +50,7 @@ One subject a round, in this order. What is known is left out.
 
 ## 5. A report in a design file
 - Real screens, brought straight from the source file, not through the conversation. The place is marked, the wanted state stands beside it, a short caption says what and why. No page of text alone.
-- Cover, titles, kinds of page and tables: `document-pages.md` of `xnm-figma-production`, read before the first frame.
+- **Into a Figma file:** `review-deck.md` of `xnm-figma-production`, read before the first frame, and built with its `review_deck.py`: order, look and way of writing are settled there. A template or deck of the team gives colours, faces, logo and the mark in the foot.
 - Frames stand out from the canvas: a dark canvas with light frames, or the reverse.
 - Frames about twice as wide and high as the screen shown, so that text stays small beside it.
 - Make one frame, look at it, correct it, then the others.

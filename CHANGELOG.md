@@ -17,6 +17,23 @@ The menu follows the work of a design team, and a topic is led to its released d
 - **`help` after any command** says what it gives, with an example, and opens a form for the links and facts it needs.
 - **Not measured:** checked for form only; no comparison with an AI model was made.
 
+### Pages and decks, from what the author remarked on results
+
+- **The results of a review go into Figma with one script and one look:** `review_deck.py` builds cover, conclusion, overview, findings in six forms, questions, ideas, limits and the full list; `review-deck.md` says how each page is written. A team sets its own colours, faces, logo and mark.
+- **Cover:** the only page filled with the main colour; title large and medium, cards for author and approver with name, role and department, a dashed place for the logo.
+- **A page that opens a part:** light ground, a very large number, a title that cannot be missed, what the part holds with page numbers.
+- **Pages:** at least 1080 high, higher when the content needs it, all of one width, 72 free at each side.
+- **Kinds of page** (finding, question, idea, limit) are told apart at a glance; ideas are numbered, the strongest large with today and proposal; no layout twice in a row.
+- **Colour:** the main colour used sparingly and held in one variable, neutral grey for grounds, lines and tables, no dark page inside; marks on a screen in one colour that the screen does not use.
+- **Letters:** page titles semibold, the rest medium or regular; a serif face for the titles where the document should look scholarly, a plain one for the text.
+- **Pictures in one scale:** a part is shown in its whole screen with the place marked, not blown up beside small screens.
+- **Tables:** lines between the columns and around the whole table, a dark head, light grey stripes, and no stripes where a row is coloured for its meaning.
+- **Foot:** name and department standing out, "`<Company>` Confidential", page number; title and version only on the cover.
+- **Words:** full sentences people would say, no translated notes; the source is quoted, not described.
+- **Every finding opens its place:** the name of page and frame as a link, no IDs; the check reports a finding without one.
+- **Problems, not a project plan:** no dates, hours or people that nobody gave.
+- **The script for pages in Figma** follows these rules; `author`, `department`, `classification` and `title_font` are new, optional fields.
+
 ## 1.11.0 (2027-01-01)
 
 `xnm` is the one way in: it asks, chooses the skills and leads to the end.
