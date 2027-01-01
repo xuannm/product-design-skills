@@ -48,10 +48,10 @@ Operators and reference values (replace with your own measurements if any; label
 Rules for placing M: before each menu choice and before entering a value; not inside a practised sequence. Write the operator string for each step (for example `H G M P T R G`), add up the total, count the Gs and the total G time.
 
 ## Part 3 – Laws applied
-- **Hick**: choice time grows with log2(n+1) of the number of options for equally likely options one knows → flag moments of quick choice among many equal actions. In a list one reads, propose order, headings or search first.
-- **Fitts**: pointing time depends on distance/size → compute the index of difficulty `ID = log2(D/W + 1)` for the primary actions; a far, small target is a red flag.
-- **Miller / memory load**: do not require carrying information across screens (a confirmation code, a reference number).
-- **Jakob**: users bring expectations from the other products they use → an unfamiliar pattern needs a reason.
+- **Hick**: flag moments of quick choice among many equal actions. In a list one reads, propose order, headings or search first.
+- **Fitts**: compute `ID = log2(D/W + 1)` for the primary actions; a far, small target is a red flag.
+- **Memory load** (Miller): nothing has to be carried across screens, such as a confirmation code or a reference number.
+- **Jakob**: an unfamiliar pattern needs a reason.
 
 Where these stop being true (Hick is no reason to nest menus or to show fewer things), and more of them: `principles.md` in the references of `xnm-heuristic-evaluation`.
 
