@@ -37,7 +37,7 @@ A raw transcript is personal data. **What an assistant reads is sent to the serv
 - What the voice shows and matters is put in brackets by somebody who was there: `[laughs]`, `[long pause]`, `[shows her notebook]`.
 - Another language: the original stays; a translation stands beside it, marked with who made it.
 - Codes instead of names are not anonymous: as long as the key exists, people can be found. Say "with codes", not "anonymous". Delete key and recordings on the date the participants were told.
-- Somebody withdraws: raw, clean, key entry, review list and notes go.
+- Somebody withdraws: raw, clean, key entry, review list and notes go. From a focus group not the whole file, but what the consent form settled: `focus-groups.md` part 7, in the references of `xnm-user-interviews`.
 
 ## Hand over
 Which files are ready, how many open points are left in each and of which kind, what was not checked against the recording, whose words may not go to an AI service. No names in this message.

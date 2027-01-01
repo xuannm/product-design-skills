@@ -22,7 +22,7 @@ A missing difference is no proof of equality. It has to be shown:
 2. **Look at the whole interval,** not the middle. Not worse: its bad end is still inside the border. Equal: both ends are.
 3. Usual level: the 90% interval, which is a test at 5% on each side (`--confidence 90`); 95% is stricter. Fix it beforehand.
 4. Bad end outside: **not shown**, whatever p says. This needs more people than expected, the more the tighter the border.
-5. **How many:** `size-compare-rates <base> <base + border> --confidence 90` comes close, a little on the high side, if in truth nothing changes. Base 3%, border 0.5 points: about 15,600 for each version. If you expect it to get slightly worse, far more.
+5. **How many:** `size-compare-rates <base> <base + border> --confidence 90` comes close if in truth nothing changes: base 3%, border 0.5 points gives about 15,600 for each version, 14,400 would do. It gives too few when getting worse moves the share away from 50%. The direct formula, and what a small expected worsening costs: `limits-of-formulas.md` part 5.
 
 Example (invented): errors 3.0% before, 3.3% now, 90% interval of the change −0.2 to +0.8 points. Not significant. With a border of +0.5 it is **not** shown that nothing got worse.
 
@@ -66,7 +66,7 @@ Six tasks by ten people are not 60 people. Visits of one person, colleagues of o
 Look at the values as a picture first.
 | See | Do |
 |---|---|
-| a long tail to the right (time, money) | logarithm or median for times; for money the **mean** often decides, since it makes the sum: bootstrap interval |
+| a long tail to the right (time, money) | logarithm or median for times; for money the **mean** often decides, since it makes the sum: bootstrap interval, which is too narrow as well with few people and a long tail (`limits-of-formulas.md` part 6) |
 | single extreme values | a fault shown in the data: out, with the rule and the number. Otherwise in; calculate with and without, show both if the verdict turns |
 | most answers at one end of the scale | the scale no longer tells people apart; show the distribution, "no difference" says little |
 | few steps, one question of 1 to 5 | show shares for each step. A mean may stand beside it; t-tests usually bear it with more than a few dozen people; with few, a rank test |

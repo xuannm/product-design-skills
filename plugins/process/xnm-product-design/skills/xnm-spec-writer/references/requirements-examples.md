@@ -10,10 +10,10 @@ Read with `xnm-spec-writer`. The product is an invented app that helps small tea
 | Event | When <trigger>, the system shall … | When the user moves a task to another day, the system shall save the change and show the new day within 1 s. |
 | State | While <state>, the system shall … | While the device is offline, the system shall show the last synced plan and mark it "Not synced". |
 | Optional feature | Where <feature is present>, the system shall … | Where the team has enabled workload limits, the system shall mark a person whose tasks exceed the limit. |
-| Unwanted behaviour | If <condition>, then the system shall … | If saving a change fails, then the system shall keep the change on screen, mark it "Not saved" and offer Retry. |
+| Unwanted behaviour | If <condition>, then the system shall … | If saving a change fails, then the system shall return the task to its original day and offer Retry. |
 | Combined | While <state>, when <trigger>, the system shall … | While a sync is in progress, when the user edits a task, the system shall queue the edit and apply it after the sync. |
 
-One pattern, one behaviour, one ID. If a sentence needs "and", it is usually two requirements.
+One pattern, one behaviour, one ID. If a sentence needs "and", it is usually two requirements. One result and how it is shown may stand together ("save the date and show the card in that day"); two results that can fail apart may not ("cancel the appointment" and "start the refund").
 
 ## A worked screen (light mode)
 

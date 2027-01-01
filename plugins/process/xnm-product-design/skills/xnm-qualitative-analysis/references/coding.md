@@ -46,6 +46,8 @@ An assistant that codes twice in one conversation is one coder. Two of its runs 
 
 **Shares from codes an assistant gave** (hundreds of tickets, open answers): before they are used, a person codes a random sample without seeing the assistant's codes, about 100 items, more for rare codes. Report for each code how many were missed and how many wrongly given; a code that fails is repaired and tried on new items, or its share is left out.
 
+**Transcripts of focus groups:** the group is the case, and a sentence is read with what it answers to: `focus-groups.md` part 8, in the references of `xnm-user-interviews`.
+
 **Standpoint of the analyst** (where the reading matters): in two sentences, what the team hopes to hear, what the analyst built or believes, and where that may have coloured the grouping. An assistant names what the request already took for granted.
 
 Signs that a reading follows hope or a leading question: `biases.md` in the references of `xnm-research-review`.

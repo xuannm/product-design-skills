@@ -50,18 +50,24 @@ sequenceDiagram
   participant P as Payment provider
   C->>A: Ask for a refund
   A->>O: Check the order
-  O-->>A: Eligible
-  A->>P: Create the refund
-  alt Refund accepted
-    P-->>A: Accepted
-    A-->>C: Refund on its way
-  else Refund rejected
-    P-->>A: Rejected (reason)
-    A-->>C: Explain, offer support
-  else No answer within the time limit
-    A-->>C: Refund pending, we will confirm
+  alt Not eligible
+    O-->>A: Not eligible (reason)
+    A-->>C: Explain why, offer support
+  else Eligible
+    O-->>A: Eligible
+    A->>P: Create the refund
+    alt Refund accepted
+      P-->>A: Accepted
+      A-->>C: Refund on its way
+    else Refund rejected
+      P-->>A: Rejected (reason)
+      A-->>C: Explain, offer support
+    else No answer within the time limit
+      A-->>C: Refund pending, we will confirm
+    end
   end
 ```
+- Left out here to stay short: no answer from the order service. It stands in the failure table.
 - Solid arrow for a request, dashed arrow for an answer; `actor` for people, `participant` for systems.
 - Number the messages (`autonumber`) so that the text and the interface list can refer to them.
 - At most about 4 participants in one diagram, so that it stays narrow enough for a tall page or a phone screen (6 when the user asks for a wide one), and about 15 messages. A longer scenario is cut at a natural hand-over into two diagrams.

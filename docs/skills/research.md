@@ -31,6 +31,7 @@ All examples are invented.
 **Why in this order.** First the decision, then the research questions, then the questions for people, since a question that serves no decision only fills the hour. The last ordinary case is asked for as well, because extremes come to mind first. Going on stops when new talks no longer change the picture, not at a fixed number.
 
 - **Easy mistake:** a question that carries its answer, "How annoying was it?" A polite person agrees.
+- **In a group:** a focus group shows how people talk about a thing among each other, where they part and on what ground. The group is the case, not the person, so one group is never enough. The skill says when it fits, and how to lead and read it.
 - **Not for:** how many people think so, or whether a design works.
 - **Example:** "Why do small shops stop using our stock list?" gives a guide with one recent case, one that went well, one that went badly, and the last ordinary one.
 
@@ -199,7 +200,7 @@ All examples are invented.
 
 **Foundation.** [Agresti and Coull 1998](sources.md#agresti98) compared ways of drawing the range round a share and showed that a simple correction does well also with few people. [Lakens 2017](sources.md#lakens17) explains how to show that two things are alike enough; finding no difference does not show it. *Evidence: strong.* **In the skill:** a number is given with its range, and small samples get the method made for them.
 
-**Why in this order.** The kind of data decides the calculation: yes or no, times, ratings each have their own. A difference is asked for its size before it is asked whether it is chance, since a certain but tiny difference changes nothing. A script does the sums, so the same data gives the same figures. Then comes what the figure means: whether the difference matters, and whether "no difference found" shows anything.
+**Why in this order.** The kind of data decides the calculation: yes or no, times, ratings each have their own. A difference is asked for its size before it is asked whether it is chance, since a certain but tiny difference changes nothing. A script does the sums, so the same data gives the same figures. Then comes what the figure means: whether the difference matters, and whether "no difference found" shows anything. Formulas are approximations: a page says where each one stops, and what to take then.
 
 - **Easy mistake:** "significant" heard as "important".
 - **Not for:** choosing what to measure.

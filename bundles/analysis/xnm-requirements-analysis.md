@@ -52,7 +52,7 @@ Keep them apart; most confusion comes from mixing them.
 | Business requirement | Why is the organisation doing this, and how will it know it worked? | Sponsor | "Cut the time to refund an order from 9 days to 2." |
 | Stakeholder requirement | What does a group of people need in order to do their work? | Each stakeholder group | "A support agent needs to see why a refund failed." |
 | Solution requirement, functional | What must the solution do? | Analyst, with design and engineering | "The system shall show the provider's rejection reason on the refund record." |
-| Solution requirement, non-functional | How well must it do it? | Analyst, with engineering | "The refund status shall update within 5 s of the provider's answer." |
+| Solution requirement, non-functional | How well must it do it? | Analyst, with engineering | "Of 100 pages opened in the refund area, 95 shall show their content within 2 s." |
 | Transition requirement | What is needed only to move from the old state to the new one? | Analyst, with operations | "Open refunds created before go-live shall be migrated with their history." |
 
 A design decision ("a blue button", "use a dropdown") and a project task ("train the agents") are neither: record them in their own lists.
@@ -68,14 +68,14 @@ A design decision ("a blue button", "use a dropdown") and a project task ("train
    - **testable**: someone could write a test that passes or fails;
    - **free of solution** unless the solution is a real constraint;
    - **traced**: its source, and the business requirement it serves or the duty (law, contract, standard) it meets.
-   Give IDs in the library's format: `BRQ-<FEAT>-<nn>` for business requirements, `StR-<FEAT>-<nnn>` for stakeholder requirements, `REQ-<FEAT>-<nnn>` for functional and transition requirements, `NFR-<FEAT>-<nnn>` for non-functional ones; one requirement has one ID. `BR-` is kept for business rules and is never used for a requirement.
+   Give IDs in the library's format: `BRQ-<FEAT>-<nn>` for business requirements, `StR-<FEAT>-<nnn>` for stakeholder requirements, `REQ-<FEAT>-<nnn>` for functional and transition requirements, `NFR-<FEAT>-<nnn>` for non-functional ones; one requirement has one ID, kept by every later document. A time limit inside one behaviour stays with that `REQ-`; one that holds for several is an `NFR-`. Assumptions get `AS-<nn>`, constraints `CON-<nn>`. `BR-` is kept for business rules and is never used for a requirement.
 6. **Analyse the set**, not only each line:
    - conflicts: two requirements that cannot both hold; say who has to decide;
    - duplicates and near-duplicates;
    - gaps: walk the process (`xnm-business-process-model`), the life cycle of each main object (`xnm-state-machine-model`) and create / read / change / remove / list for each entity (`xnm-domain-model`), and note what no requirement covers;
    - orphans: a solution requirement that serves no business or stakeholder requirement and meets no duty is either missing its reason or is not needed.
 7. **Verify and validate.** Verify: each requirement meets the quality rules of step 5. Validate: each one, if delivered, moves a business requirement or meets a duty, and its stakeholder confirms it. An assistant can verify; only the stakeholders validate. Mark every requirement `Draft`, `Verified` or `Validated by <name, date>`; never mark one validated on a person's behalf. Validated says the need is right, not that it will be built: that is `Agreed in v<n> by <who decides>`. Changed text goes back to `Draft`; what no longer holds is `Deprecated <date, reason>`.
-8. **Prioritise** with the method the team already uses, or Must / Should / Could / Won't this time. A set in which everything is Must is not prioritised: ask what would be cut first.
+8. **Prioritise** with the method the team already uses, or Must / Should / Could / Won't this time. What law or contract asks for is Must and is not ranked. Among the rest, a set in which everything is Must is not prioritised: ask what would be cut first.
 
 ## Checks
 | Code | Check | Level |
@@ -114,10 +114,10 @@ In: … · Out: … · Outside parties and systems: …
 | ID | Kind | Requirement | Source | Serves | Priority | Status |
 
 ## Business rules, assumptions and constraints
-| ID | Kind | Statement | Source |
+| ID | Kind | Statement | Source | Owner | Settle by |
 
 ## Conflicts, gaps and open questions
-| # | Type | What | Who decides |
+| # | Type | What | Who decides | Until |
 
 ## Design ideas and project tasks noted (not requirements)
 ```
@@ -198,13 +198,13 @@ A benefit becomes a business requirement (`BRQ-`) with the same measure.
 Read when a requirement, rule, role, process or system changes and somebody asks what follows, for whom, and whether to do it. Only the technology or the design changes: `feasibility.md` of `xnm-technical-input-to-design` and WF-10 of `xnm-design-workflows`.
 
 ## Method
-1. **Say the change in one line:** before → after, from when, why, asked by whom, source. "New refund policy" is no change; "refund up to 60 days instead of 30, from 1 March" is.
+1. **Say the change in one line:** before → after, from when, why, asked by whom, source. "New refund policy" is no change; "refund up to 60 days instead of 30, from 1 March" is. Give it an ID, `CHG-<nnn>`, in one count with the changes of the design.
 2. **Follow the traces** from the thing that changes:
    - what **names** it: requirements, rules, steps, screens, texts, tests, manuals, contracts;
    - what **uses its result**: later steps, other decisions, reports, partners, bills, pay;
    - what **says the same elsewhere**: the same rule in another channel, country, form, spreadsheet or in people's heads;
    - what **assumed the old state**: limits, staffing, stock, deadlines, promises to customers.
-   Go on from each hit until nothing changes any more. IDs help (`trace_check.py` of `xnm-spec-traceability`); what has no ID is found by asking those who do the work.
+   Go on from each hit until nothing changes any more. Search all files for the ID that changes: that finds what names it. `trace_check.py` of `xnm-spec-traceability` shows only missing links, and an old test that names a changed requirement still counts there: list the change under `changes`, and let a test name it only once it was adapted. What has no ID is found by asking those who do the work.
 3. **Look at each area once:** customers · roles, authority, workload · process and handovers · rules and controls · data, old records and reports · events and interfaces · screens and texts · law and contracts · support and training · measures and targets · other changes at the same time. Mark each: **touched** (shown) · **perhaps** (reason) · **looked at, not touched** · **not known** (who knows). An area left out in silence reads as "nothing".
 4. **For each group of people:** what do they stop, start, do differently, keep? How many, how often? **What do they lose:** time, a say, income, routine, standing? What else changes for them in the same weeks? Averages over groups hide the one that carries the change. A group that must act so that the benefit comes, and gains nothing, is the largest risk.
 5. **Cases already running.** For each open state (`xnm-state-machine-model`): old way to the end, new way from now, or by choice? Which date counts: application, event or decision? Who tells those concerned? Old records: move, keep, or mark?
@@ -474,6 +474,7 @@ It is chosen by how much is still unknown and what a change costs, not by taste.
 - An ID is never used again. What no longer holds is **marked `Deprecated` with date and reason**, not deleted; changed text goes back to `Draft`; what rested on it is looked at. What replaced it is linked.
 - **New detail or new scope?** Same goal, clearer: detail. Another goal, group or case: scope, and the owner says what goes out for it, or who pays with time or money.
 - Assumptions, open questions and decisions stand in one list with owner and **date by which they must be settled**: before the first work that rests on them. An assumption past its date is a risk.
+- **Words for what is open,** the same in all documents: *not decided* (somebody may settle it and has not) · *not known* (a fact; who could know it) · *not confirmed* (written, but those concerned have not said yes) · *assumed* (work already rests on it) · *TBD* (a figure to be set, and what it takes). They ask for different people; one word for all hides whom.
 - Now and then go through it backwards: what has nobody asked about, built or tested since? Still needed?
 - Links from goal to requirement to design to test: `xnm-spec-traceability` (its script takes `goals` and `serves`). Do links for what is risky, asked for as evidence or often changed; a complete table nobody keeps is worse than none, because it is believed.
 

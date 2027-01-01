@@ -149,6 +149,8 @@ An assistant that codes twice in one conversation is one coder. Two of its runs 
 
 **Shares from codes an assistant gave** (hundreds of tickets, open answers): before they are used, a person codes a random sample without seeing the assistant's codes, about 100 items, more for rare codes. Report for each code how many were missed and how many wrongly given; a code that fails is repaired and tried on new items, or its share is left out.
 
+**Transcripts of focus groups:** the group is the case, and a sentence is read with what it answers to: `focus-groups.md` part 8, in the references of `xnm-user-interviews`.
+
 **Standpoint of the analyst** (where the reading matters): in two sentences, what the team hopes to hear, what the analyst built or believes, and where that may have coloured the grouping. An assistant names what the request already took for granted.
 
 Signs that a reading follows hope or a leading question: `biases.md` in the references of `xnm-research-review`.
@@ -287,7 +289,7 @@ A raw transcript is personal data. **What an assistant reads is sent to the serv
 - What the voice shows and matters is put in brackets by somebody who was there: `[laughs]`, `[long pause]`, `[shows her notebook]`.
 - Another language: the original stays; a translation stands beside it, marked with who made it.
 - Codes instead of names are not anonymous: as long as the key exists, people can be found. Say "with codes", not "anonymous". Delete key and recordings on the date the participants were told.
-- Somebody withdraws: raw, clean, key entry, review list and notes go.
+- Somebody withdraws: raw, clean, key entry, review list and notes go. From a focus group not the whole file, but what the consent form settled: `focus-groups.md` part 7, in the references of `xnm-user-interviews`.
 
 ## Hand over
 Which files are ready, how many open points are left in each and of which kind, what was not checked against the recording, whose words may not go to an AI service. No names in this message.

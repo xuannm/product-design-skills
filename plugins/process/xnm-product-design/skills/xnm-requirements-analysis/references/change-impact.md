@@ -3,13 +3,13 @@
 Read when a requirement, rule, role, process or system changes and somebody asks what follows, for whom, and whether to do it. Only the technology or the design changes: `feasibility.md` of `xnm-technical-input-to-design` and WF-10 of `xnm-design-workflows`.
 
 ## Method
-1. **Say the change in one line:** before → after, from when, why, asked by whom, source. "New refund policy" is no change; "refund up to 60 days instead of 30, from 1 March" is.
+1. **Say the change in one line:** before → after, from when, why, asked by whom, source. "New refund policy" is no change; "refund up to 60 days instead of 30, from 1 March" is. Give it an ID, `CHG-<nnn>`, in one count with the changes of the design.
 2. **Follow the traces** from the thing that changes:
    - what **names** it: requirements, rules, steps, screens, texts, tests, manuals, contracts;
    - what **uses its result**: later steps, other decisions, reports, partners, bills, pay;
    - what **says the same elsewhere**: the same rule in another channel, country, form, spreadsheet or in people's heads;
    - what **assumed the old state**: limits, staffing, stock, deadlines, promises to customers.
-   Go on from each hit until nothing changes any more. IDs help (`trace_check.py` of `xnm-spec-traceability`); what has no ID is found by asking those who do the work.
+   Go on from each hit until nothing changes any more. Search all files for the ID that changes: that finds what names it. `trace_check.py` of `xnm-spec-traceability` shows only missing links, and an old test that names a changed requirement still counts there: list the change under `changes`, and let a test name it only once it was adapted. What has no ID is found by asking those who do the work.
 3. **Look at each area once:** customers · roles, authority, workload · process and handovers · rules and controls · data, old records and reports · events and interfaces · screens and texts · law and contracts · support and training · measures and targets · other changes at the same time. Mark each: **touched** (shown) · **perhaps** (reason) · **looked at, not touched** · **not known** (who knows). An area left out in silence reads as "nothing".
 4. **For each group of people:** what do they stop, start, do differently, keep? How many, how often? **What do they lose:** time, a say, income, routine, standing? What else changes for them in the same weeks? Averages over groups hide the one that carries the change. A group that must act so that the benefit comes, and gains nothing, is the largest risk.
 5. **Cases already running.** For each open state (`xnm-state-machine-model`): old way to the end, new way from now, or by choice? Which date counts: application, event or decision? Who tells those concerned? Old records: move, keep, or mark?
