@@ -36,11 +36,11 @@ If the project keeps research (conversation, instructions, files), look up the f
 ## Choose the method
 | Method | How it works | Fits when |
 |---|---|---|
-| Impact–effort matrix | Place each item by its impact and the effort it needs; take high impact, low effort first | A quick, visual first cut with a group |
-| Feasibility, desirability, viability scorecard | Score each item on whether it can be built, whether users want it, and whether it serves the business. One that fails a side outright is out, or gets a test first; sum only the rest | Ideas early on, with several disciplines in the room |
+| Impact–effort matrix | High impact, low effort first | A quick, visual first cut with a group |
+| Feasibility, desirability, viability scorecard | One that fails a side outright is out, or gets a test first; sum only the rest | Ideas early on, with several disciplines in the room |
 | RICE | Reach × Impact × Confidence ÷ Effort | There is data for reach and a need to compare many items consistently |
-| MoSCoW | Sort into must have, should have, could have, will not have this time | Scoping a release with stakeholders |
-| Kano | Classify features by how their presence or absence affects satisfaction, from user survey data | Deciding which features satisfy, which are expected, and which do not matter; needs user data |
+| MoSCoW | Must, should, could, not this time | Scoping a release with stakeholders |
+| Kano | From user survey data, never from the team's guess | Deciding which features satisfy, which are expected, and which do not matter |
 | MaxDiff | Many people choose the most and least important item in small sets; the score is relative to the list | Eight items or more and about 200 people to ask; gives the user side only, never effort or duties. `maxdiff.md` in the references of `xnm-survey-design` |
 | Cost of delay, WSJF | What each week without it costs, set against how long it takes | Dates, seasons, one team for many things. `references/waiting-and-cutting.md`, also for cutting a first release |
 
