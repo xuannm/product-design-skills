@@ -28,18 +28,7 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 - The data behind any claim shown (stock, timers, counts, reviews, "most popular").
 
 ## Step 1: Find the techniques
-| Technique | In an interface |
-|---|---|
-| Social proof | Ratings, reviews, "people also bought", usage counts |
-| Scarcity | Limited stock, limited time, limited access |
-| Authority | Expert endorsements, certifications, badges |
-| Reciprocity | Something given before something is asked |
-| Commitment and consistency | Small first steps, progress indicators, streaks |
-| Liking | Friendly tone, attractive presentation, similarity to the user |
-| Defaults | Pre-selected options, opt-out instead of opt-in |
-| Anchoring | A struck-through price, a decoy plan, the order of options |
-| Framing and loss aversion | "Don't lose your discount" against "Get a discount" |
-| Friction | Steps added to or removed from one path |
+Look for: social proof · scarcity · authority · reciprocity · commitment and consistency (small first steps, streaks) · liking · defaults (pre-selected, opt-out) · anchoring (struck-through price, decoy plan, order of options) · framing and loss aversion · friction added to or removed from one path.
 
 What research says about these effects, and under which conditions: `how-people-decide.md` in the references of `xnm-interaction-flow-design`. That an effect is known is no argument for using it.
 
