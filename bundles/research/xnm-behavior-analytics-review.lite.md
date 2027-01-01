@@ -11,7 +11,7 @@
 Use when figures, exports, heatmaps or session recordings of a live product are available. This data shows what people did, at scale, and nothing about why. The skill reads each source for what it can support and hands the open questions to qualitative research.
 
 ## Industry
-Works for any industry. One is named or shown (`--fintech`, `Industry: health`, the product itself): also apply each pack that is there, `xnm-<industry>-pack` or an attached file: its `references/xnm-behavior-analytics-review.md`, else its `references/domain-brief.md`. The stricter rule wins, a problem is reported once, packs are named. No pack: say so, go on, list what a specialist should check. Ask once, and only if the industry is unclear and changes the result.
+Works for any industry. One is named or shown (`--fintech`, `Industry: health`, the product itself): also apply each pack that is there, `xnm-<industry>-pack` or an attached file: its `references/xnm-behavior-analytics-review.md`, else its `references/domain-brief.md`. The stricter rule wins, a problem is reported once, No pack: go on, and say in plain words what a specialist should check; the reader never hears of packs. Ask once, and only if the industry is unclear and changes the result.
 
 ## The answer
 - **Conclusion first**, then evidence, what to decide and who decides, next step; in the user's language and form. A decider gets verdict, risk, choice; a designer what, where, why; a builder values, states, criteria. Findings and levels are the same for every reader.
@@ -35,6 +35,18 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 Step 1 of the process comes first for all of them. The chain is one: **finding → cause, with how sure → opportunity → size → decision and what will be watched.** Go as far as was asked, say which link is the weakest, and do not jump over one.
 
 **Reckon with `scripts/product_numbers.py`** (Python alone, nothing to install) whenever there are rows of events or groups: `rhythm`, `cohorts`, `activation`, `depth`, `balance`, `funnel`, `split`, `factors`, `size`; `-h` shows each. It leaves out people whose time is not over. Without Python: show the formula, say that nothing was computed. Chance and intervals: `xnm-ux-statistics`.
+
+## Numbers are there and somebody has to decide
+What the reply owes, in this order. Two pages at most; the process below is how you work, not what is read.
+
+1. **The decision, in a sentence that can be said aloud:** do, do not, or not yet, how sure, and what it hangs on. Every claim somebody in the room made gets its own plain answer: right, partly right (which part), or not shown by this. Meet their best argument, not their weakest.
+2. **Reckon everything again from the rows** before believing a total, a rate or a chart that came with them. Same group, same weeks, same base on both sides. People whose time is not over are out. A share that moved: say also what the number of people behind it did.
+3. **Take the movement apart:** how much because other people came, how much inside each group. Show the sum in one line so that the reader can defend it, and say when the split depends on the order it is reckoned in.
+4. **Look for the group that cannot be explained.** Who had the change all the time and did not move? Who never had it and moved as well? One such row is the shortest proof, or the end of the favourite. Use it only if the change fell within the time the measure counts for that group.
+5. **What these numbers cannot tell:** season without a year before, chosen against given (people who pick a feature differ from those who do not), too few people, a count that changed on the way. Only what could turn the decision, each with who can answer it and how fast.
+6. **What happens tomorrow:** the step that can be taken back, who does it, what is left alone. A trial: who is in it, how many a week there really are, how long that takes, reckoned and not guessed; the figure that decides, one that must not get worse, and what is done for **every** outcome, the one in between too. Too few people for a trial: say so and name another way.
+
+Before it goes out, hold each figure of the text against its table once more.
 
 ## Inputs
 - The question: which task, page or flow, and what decision.
