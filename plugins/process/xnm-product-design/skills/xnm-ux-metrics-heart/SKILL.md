@@ -23,13 +23,13 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 **More than a short answer is handed over as an HTML report, unasked,** kind `analysis`, with nothing added for it, and its conclusion in three to five lines in the reply. Another place the user picked or named (a design file, Word, slides) holds instead, in the same order. **The order: overview (the answer, key figures, a picture), figures as charts, problems in short, only then the detail**, what next, the full list in an appendix. Never a row of findings first; a template below says what belongs in, not in which order. Before the first line read `report.md` in the references of `xnm-presentation-website`; build with its `report_site.py` (`start`, `check` without a fault, `build`), look at it once. In the reply only: a question, one element, a quick look. Texts checked string by string, trackers and forms stay a workbook, designs stay in the design file.
 
 ## The HEART framework (Rodden, Hutchinson, Fu – Google)
-| Dimension | Meaning | Suggested signals |
-|---|---|---|
-| Happiness | Attitude, satisfaction | SUS/UMUX-Lite after a test; in-app CSAT after a task; store ratings; post-release survey |
-| Engagement | Level of use | Sessions per week; depth of use; features switched on |
-| Adoption | New users of a feature | % of new users reaching the first act of value within 7 days (not: finishing the tour); % of those it is meant for using a new feature after its release |
-| Retention | Coming back, in the rhythm of the need | % still active in month 3; % still using a feature after 1 month (switching it off = a poor signal) |
-| Task success | Effectiveness | Completion rate, time, errors, abandonments |
+| Dimension | Suggested signals |
+|---|---|
+| Happiness | SUS/UMUX-Lite after a test; in-app CSAT after a task; store ratings; post-release survey |
+| Engagement | Sessions per week; depth of use; features switched on |
+| Adoption | % of new users reaching the first act of value within 7 days (not: finishing the tour); % of those it is meant for using a new feature after its release |
+| Retention (in the rhythm of the need) | % still active in month 3; % still using a feature after 1 month (switching it off = a poor signal) |
+| Task success | Completion rate, time, errors, abandonments |
 All 5 dimensions are not required; choose the ones that serve the decision.
 
 ## Goals → Signals → Metrics
