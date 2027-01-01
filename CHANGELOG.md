@@ -2,6 +2,19 @@
 
 Versions have three numbers: the last for corrections, the middle when something is added that you can call or fill in, the first when something is removed, renamed or answers differently on purpose.
 
+## 1.10.1 (2027-01-01)
+
+Reviews ask first what the person wants to know, and every skill says its rules for answers in fewer words. Same skills, same names.
+
+- **What is asked before a review:** in short rounds with choices and fields: aim, material, one page or all, depth, and where the result goes. Nothing is read or planned on a guess meanwhile. A review of one screen stays as short as it was.
+- **No finding before its skill is loaded:** the skill that coordinates a review keeps a table of which skill looked at what, and says in one line which one runs.
+- **Findings first:** then the screens that show them, then figures, then a plan.
+- **Depth is asked once** for a whole job, and no longer again by each skill that joins.
+- **Pictures** of a design are fetched only where looks decide, and not at all when the person wants none.
+- **The place of a report:** HTML stays the usual form; a design file or another place the person picked holds.
+- **Shorter descriptions** of twelve skills that say first what the skill does.
+- **Not measured:** the new wording was checked for form only. No comparison with an AI model was made for this version.
+
 ## 1.10.0 (2027-01-01)
 
 Forms are drawn, motion has today's values, and four skills say what a reply owes when somebody has to decide, build or repair. Same skills, same names.
