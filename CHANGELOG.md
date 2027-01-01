@@ -2,7 +2,9 @@
 
 Versions have three numbers: the last for corrections, the middle when something is added that you can call or fill in, the first when something is removed, renamed or answers differently on purpose.
 
-## Not released
+## 1.9.0 (2027-01-01)
+
+Business analysis proposes instead of leaving blanks, screens are chosen and not only made, and research, services, accessibility and AI agents go deeper, in the skills that are there. Same skills, same names.
 
 - **Closing a channel, and services run by several parties:** the page on redesigning a service in `xnm-journey-map-service-blueprint` now asks for what really ends and when (lease, contract, posts) instead of contacts times a difference in cost, and for a line for each party: gives, gets, stops because, new exchange. New staff count from the day they work alone. Used only where it applies ([result](evals/results/2027-01-01-service/README.md)).
 - **Several agents at work together:** `xnm-ai-experience-review` has a page for it, opened only then: whether more than one is needed, who answers, what is handed on, what settles a contradiction by its kind, how a disagreement is shown, stopping all of them, an agent from outside. New check AIX-31. The pages for the start and for agents now also say how memory is designed, how a task of several steps is taken back, and that a reason is read from the record and not made up afterwards.
