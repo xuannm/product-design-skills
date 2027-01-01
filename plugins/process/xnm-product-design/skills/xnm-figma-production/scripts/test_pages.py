@@ -108,11 +108,12 @@ class Pages(unittest.TestCase):
         code = (HERE / "figma_pages.js").read_text(encoding="utf-8")
         self.assertIn("T(foot, D.author", code)
         self.assertIn("T(foot, D.department", code)
+        self.assertIn("D.classification || '<Company> Confidential'", code)
 
-    def test_only_the_cover_is_heavy_and_filled(self):
+    def test_weights_and_only_the_cover_is_filled(self):
         code = (HERE / "figma_pages.js").read_text(encoding="utf-8")
         self.assertIn("B = pick('Medium'", code)
-        self.assertIn("k === 'cover' ? X", code)
+        self.assertIn("k === 'cover' ? {family: TF, style: TM}", code)
         self.assertEqual(code.count("f.fills = [C('primary')]"), 1)
 
     def test_call(self):

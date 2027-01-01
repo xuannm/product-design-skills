@@ -39,7 +39,7 @@ Look at the tools that are really there and sort them by `references/connection.
 | Reads only | Check, measure, and hand over the changes: `references/without-writing.md` |
 | None | Hand over; ask for an export or pictures if the present state matters |
 
-**A document, not a screen** (strategy, findings, roadmap, journey map, blueprint, spec, notes): results of research and reviews go out as an HTML report (`report.md` in the references of `xnm-presentation-website`) unless Figma, slides or PDF were asked for. In Figma it stands on pages of one size, slide or A4, with main text of about 16 for a report and 32 for a projected deck, and a picture before a table; a review shows each larger finding before and after. Rules, 18 kinds of pages and the script: `references/document-pages.md`. Open it before the first page is drawn, also when another skill sent you here.
+**A document, not a screen** (strategy, findings, roadmap, journey map, blueprint, spec, notes): results of research and reviews go out as an HTML report (`report.md` in the references of `xnm-presentation-website`) unless Figma, slides or PDF were asked for. In Figma it stands on pages of one size, slide or A4, with main text of about 16 for a report and 32 for a projected deck, and a picture before a table; a review shows each larger finding before and after. Rules, 18 kinds of pages and the script: `references/document-pages.md`. Open it before the first page is drawn, also when another skill sent you here. **Results of a review or an audit in Figma:** `references/review-deck.md` and `scripts/review_deck.py`, always, so that every review looks and reads alike.
 
 **The flows of a feature** (wireflow, screen flow, flow for developers): a document of numbered pages of one width, with cover, a history that writes itself and an overview, then one page for each use case: real screens, arrows from the control that is used, branches, states. Never one long flow, and one PDF at the end. Rules and script: `references/flow-pages.md`. For developers and testers it carries business rules, data, rights and acceptance criteria under one chain of IDs, gives test cases in Excel, is checked before the hand-over and marks what changed between two versions: `references/flow-specs.md`.
 
@@ -53,6 +53,7 @@ This table goes into the hand-over, filled in. Load each **before** the action b
 
 | Load | When | Ran? | What came out |
 |---|---|---|---|
+| `references/review-deck.md` | before the results of a review go into Figma | | the example deck, each kind of page |
 | `references/document-pages.md` | before the first page of a document | | format, pages with a picture |
 | `visual-gate.md` of `xnm-visual-design-review` | before the first screen (parts 1 and 2) and after building (part 3) | | the three lines; the gate in one line; what was corrected |
 | `references/new-in-system.md` | before a new function in a system that is there | | the ideas compared, what is new and why |
