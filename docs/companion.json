@@ -14,7 +14,7 @@
   "localization-release.schema.json": "3b517ce143221ea74f8691be55f1cca09a2e0f511a91e630746b7cf01d8c60c0",
   "localization-request.schema.json": "e272405caa252ba80756c743d9f4876a6bd08c97ef42462ed622fa623fe6f608",
   "localization-result.schema.json": "e6ad9c7fa13a3a9931a7f53cd87371f372df51c4238b0d7fd078d59b2d93d92a",
-  "terminology.schema.json": "eb3de47945bf84c73503b01dbb6ddc0cf3c500418d22272f9c1a595e77a70aa0",
+  "terminology.schema.json": "9d4e3a1495e16d030f81528747cd4cde8c7a51c730c2a863f456609955ba54bc",
   "translation-memory.schema.json": "57e35a8803495d7ee62be1b688b790279e14ffe08ae06334070016cc9f24ff55",
   "translation-qa-report.schema.json": "446485a3b1eb9008dc04dd5f7e5dc7e12b3357b751f02af228b21d52c22ac2ba"
  },
