@@ -240,11 +240,13 @@ Find the line that looks like your situation. Say it in your own words, or use t
 | Comments or feedback on a topic | The next version, and what changed | "Here are the notes of the meeting. Make version 2." | `xnm-continue-topic` |
 | Work that others have to agree to | Slides to align and decide | "I meet the engineers on Monday. Prepare the slides." | `xnm-prepare-presentation` |
 | A member's design, or the whole product | A verdict with remarks, or ideas to improve | "A colleague handed this in. What do I answer?" | `xnm-review` |
-| Menus nobody finds their way in | A better structure | "Nobody finds the invoices. Look at our menu." | `xnm-review-information-architecture` |
+| Menus nobody finds their way in | A better structure | "Nobody finds the invoices. Look at our menu." | `xnm-review` |
 | Feedback from customers | Solutions, or answers with reasons | "Forty customers wrote. What do we solve, what do we turn down?" | `xnm-feedback` |
 | A technical document | What the design has to do, and questions for the engineers | "Read this interface document. What does it mean for the screens?" | `xnm-read-technical-documents` |
 | A finished design | The official UX and UI documents | "These screens are agreed. Write the documents." | `xnm-write-design-documents` |
-| An issue in a released document | The correction, with the places marked | "This state is wrong in the released file. Correct it and show what changed." | `xnm-fix-released-documents` |
+| Issues in a design or a released document | The corrections, with the places marked | "Here are 18 issues from the test. Correct them and show what changed." | `xnm-fix-issues` |
+| A change request | An answer to send, what it touches, then the change | "Sales asks for a second delivery address. What do we answer?" | `xnm-change-request` |
+| A baseline that is due | Ready or not, what goes in, and the list of changes | "We freeze the design on Friday. What is missing?" | `xnm-prepare-baseline` |
 | A build, videos or notes of a test | Scenarios for the UAT, or its report | "Here are the videos of Thursday's test. Write the report." | `xnm-uat` |
 | Findings, issues and topics | A plan for the team, or its state | "Make the plan for March from these findings." | `xnm-plan-team-work` |
 | A design system in use | Doubles, gaps, and what a change touches | "We have four kinds of switch. Clean this up." | `xnm-manage-design-system` |

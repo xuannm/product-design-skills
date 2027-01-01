@@ -41,7 +41,7 @@ Read only the file of the workflow you run.
 
 **Led from an idea to a prototype** in the browser or on a phone, with decisions on the way: read `references/journey.md` instead; it joins the workflows below with a benchmark, slides and technical notes.
 
-**A topic to its end,** with comments, aligning, next versions, official documents, languages and later corrections, or a topic somebody comes back to: `references/topic-life.md`. **An agreed concept to a design system and all screens:** `references/concept-to-product.md`.
+**A topic to its end,** with comments, aligning, next versions, official documents, languages and later corrections, or a topic somebody comes back to: `references/topic-life.md`. **A change request to be answered and carried out:** `references/change-request.md`. **An agreed concept to a design system and all screens:** `references/concept-to-product.md`.
 
 The usual way of a feature: WF-01 → WF-02 or WF-12 → WF-03 or WF-04 → WF-06 → WF-13 → WF-05 → WF-07 → WF-08 → WF-09 → WF-14, and back to the start. Begin where the material stands and leave out what the feature does not need. From one to the next: `references/session.md`, "From one workflow to the next". Workflows of another entry skill that can be loaded here come first for the parts its description covers; one of the two leads, the other gives its result back.
 

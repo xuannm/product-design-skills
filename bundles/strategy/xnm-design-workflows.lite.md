@@ -43,7 +43,7 @@ Read only the file of the workflow you run.
 
 **Led from an idea to a prototype** in the browser or on a phone, with decisions on the way: read `references/journey.md` instead; it joins the workflows below with a benchmark, slides and technical notes.
 
-**A topic to its end,** with comments, aligning, next versions, official documents, languages and later corrections, or a topic somebody comes back to: `references/topic-life.md`. **An agreed concept to a design system and all screens:** `references/concept-to-product.md`.
+**A topic to its end,** with comments, aligning, next versions, official documents, languages and later corrections, or a topic somebody comes back to: `references/topic-life.md`. **A change request to be answered and carried out:** `references/change-request.md`. **An agreed concept to a design system and all screens:** `references/concept-to-product.md`.
 
 The usual way of a feature: WF-01 → WF-02 or WF-12 → WF-03 or WF-04 → WF-06 → WF-13 → WF-05 → WF-07 → WF-08 → WF-09 → WF-14, and back to the start. Begin where the material stands and leave out what the feature does not need. From one to the next: `references/session.md`, "From one workflow to the next". Workflows of another entry skill that can be loaded here come first for the parts its description covers; one of the two leads, the other gives its result back.
 
@@ -102,6 +102,46 @@ Assume no memory between chats: to resume without a card, build one from the fil
 | WFL-10 | Nothing is written outside the conversation without approval |
 
 *Lite version: the scripts and test data are left out to keep this file small. Without them, record every script check as NOT_CHECKED; the full version is the file of the same name without `.lite`.*
+
+---
+
+## File: `references/change-request.md`
+
+# A change request, from its arrival to the released change
+
+Read this when somebody outside the design team asks for a change to something that is agreed or released, with or without a ticket, and wants an answer. What the change touches is found by WF-10; this page says what comes before and after it.
+
+**Contents:** Understand it · The answer · Carrying it out · Several products or versions · Several requests at once
+
+## Understand it
+One line each, from the request; what is not there is asked of the person who sent it: what is wanted · what is wrong today, for whom · why now (law, fault, customer, cost) · where it holds: products, versions, markets · by when, and what hangs on the date · the requirement behind it, with its version.
+
+A request often names a solution. Write the need beside it. A request without a requirement is not refused for that: the answer may be yes, the work begins when somebody has written what has to happen.
+
+## The answer
+Given soon, before the design: half a page that can be sent.
+
+| Answer | When | Holds |
+|---|---|---|
+| **Yes** | the need is clear, the cost is known | what changes, what it touches, by when, who does what |
+| **Yes, another way** | the need is right, the solution harms something | the other way, and what it does for the same need |
+| **Not now** | it is right, and something else comes first | what it waits for |
+| **No** | the harm is greater than the use, or the product does it already | the reason with its evidence, and what helps the person now |
+| **Cannot be said yet** | something is missing that changes the answer | the questions, the person for each, the date of the answer |
+
+Before a yes look at the impact: S1 to S5 of WF-10, quick for a small change. Name what people would lose who are used to the present way. Law and safety are decided by the people responsible, not by this answer. **The user reads it and sends it.**
+
+## Carrying it out
+1. Baseline of today, if there is none (`xnm-design-baseline`).
+2. New behaviour: flow and states first, then the screens (WF-13). A change inside one screen goes straight to the screen.
+3. Screens, documents and texts together, places marked, before beside after: "After the release" in `topic-life.md`.
+4. Back to the sender: done, in which version, what to test. The ID of the request stands in the change log, so that both find each other.
+
+## Several products or versions
+A table, one row for each product: has the function or not · same answer, another one, or not touched · difference in the design · version in which it comes. "Holds for all" is a statement to be checked row by row. Not known whether a product has it: a question, never an empty cell.
+
+## Several requests at once
+Put together what touches the same screen or rule; two that contradict each other go to the one who decides, side by side. Then order them: law, harm and faults first, then fixed dates, then use against effort. One answer for each request all the same: every sender looks for their own.
 
 ---
 
@@ -504,7 +544,7 @@ Mark the changed input, follow "Rests on" downwards, and list the results to che
 
 # The life of a topic
 
-Read this when a topic is to be led to its released documents and looked after from there, when somebody comes back to it with comments or feedback, or when released documents have to be corrected. The user calls one entry and answers; the skills are loaded from here. The method stays in them.
+Read this when a topic is to be led to its released documents and looked after from there, when somebody comes back to it with comments or feedback, or when issues in designs or released documents have to be corrected. The user calls one entry and answers; the skills are loaded from here. The method stays in them.
 
 **Contents:** The way · One topic, one card · The loop with comments · To align · Feedback and the next version · After the release · Coming back
 
@@ -549,12 +589,14 @@ What the people concerned need in order to decide, not everything that was made:
 The version number goes up when something is shown outside the team: V1, V2. Rounds between are V1.1, V1.2.
 
 ## After the release
-A released document is not changed in silence.
+A released document is not changed in silence. Issues in a design that is not released yet go the same way, without the new number and the marks of step 3, unless they are wanted.
 1. **Look at the issue:** is it there, is it the design, the document or the software, what else has the same fault? Not the design: back with the reason. What is affected: WF-10.
 2. **Mend** the screens and the documents together; IDs stay.
 3. **Show the place:** the change log by `xnm-design-change-log`, marks on the frames and before beside after by `xnm-design-release-notes`, small corrections too. A reader sees without searching what changed, why, and what they have to do.
 4. **A new number, a new date, a line in the history.** Who has the old version is told. Released is said by the person who may.
 5. **Languages:** a changed text is open again in every language.
+
+**A list of issues,** from a review, a test or a tracker: first one table with an ID, place, what is seen, whose it is (design, document, software, requirement), what lies behind it, and state. Doubles become one with all their sources. Correct by cause and not row by row: one wrong part may be ten rows. Worst first; agree on the order before the first change. Each row ends as corrected, not an issue (why), not ours (whose), or open (what it waits for), and the numbers add up to the number that came in.
 
 Several small issues go into one correction; one that misleads people or stops the building goes out alone, today.
 

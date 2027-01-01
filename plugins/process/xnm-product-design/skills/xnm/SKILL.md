@@ -74,6 +74,8 @@ One skill is the normal case, loaded straight from here; an entry or review skil
 | A list put in order | `xnm-prioritization` |
 | New words; words repaired | `xnm-ux-writing`; `xnm-writing-review` |
 | A finished design specified; the official UX and UI documents | `xnm-spec-writer` |
+| A change request answered, then carried out | `xnm-design-workflows`, page `change-request.md` |
+| A baseline prepared: ready or not, what goes in | `xnm-design-baseline` |
 | A plan for the team, tasks, the weekly state | `xnm-ux-roadmap`, page `team-plan.md` |
 | Feedback of customers answered | `xnm-requirements-analysis`, page `customer-requests.md` |
 | The build compared with the design; a UAT prepared or reported | `xnm-design-build-parity` |

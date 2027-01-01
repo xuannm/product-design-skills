@@ -1,6 +1,6 @@
 # The life of a topic
 
-Read this when a topic is to be led to its released documents and looked after from there, when somebody comes back to it with comments or feedback, or when released documents have to be corrected. The user calls one entry and answers; the skills are loaded from here. The method stays in them.
+Read this when a topic is to be led to its released documents and looked after from there, when somebody comes back to it with comments or feedback, or when issues in designs or released documents have to be corrected. The user calls one entry and answers; the skills are loaded from here. The method stays in them.
 
 **Contents:** The way · One topic, one card · The loop with comments · To align · Feedback and the next version · After the release · Coming back
 
@@ -45,12 +45,14 @@ What the people concerned need in order to decide, not everything that was made:
 The version number goes up when something is shown outside the team: V1, V2. Rounds between are V1.1, V1.2.
 
 ## After the release
-A released document is not changed in silence.
+A released document is not changed in silence. Issues in a design that is not released yet go the same way, without the new number and the marks of step 3, unless they are wanted.
 1. **Look at the issue:** is it there, is it the design, the document or the software, what else has the same fault? Not the design: back with the reason. What is affected: WF-10.
 2. **Mend** the screens and the documents together; IDs stay.
 3. **Show the place:** the change log by `xnm-design-change-log`, marks on the frames and before beside after by `xnm-design-release-notes`, small corrections too. A reader sees without searching what changed, why, and what they have to do.
 4. **A new number, a new date, a line in the history.** Who has the old version is told. Released is said by the person who may.
 5. **Languages:** a changed text is open again in every language.
+
+**A list of issues,** from a review, a test or a tracker: first one table with an ID, place, what is seen, whose it is (design, document, software, requirement), what lies behind it, and state. Doubles become one with all their sources. Correct by cause and not row by row: one wrong part may be ten rows. Worst first; agree on the order before the first change. Each row ends as corrected, not an issue (why), not ours (whose), or open (what it waits for), and the numbers add up to the number that came in.
 
 Several small issues go into one correction; one that misleads people or stops the building goes out alone, today.
 

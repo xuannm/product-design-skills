@@ -10,7 +10,8 @@ Material: $ARGUMENTS
 Use the skill `xnm`: a review, begun with the forms of its `references/review-intake.md`. Work that belongs whole to one field: the entry skill of that field first.
 
 - **Handed in by a member:** `references/member-review.md` of `xnm-review-summary`. A proposal to take it, mend it or talk first; must and could apart; what is good; remarks ready to send. Nothing goes into the file before the user's yes.
-- **The whole product:** faults that come back, ideas to improve, in order of worth; then offer the plan for the team.
+- **The whole product:** faults that come back, ideas to improve, in order of worth.
+- **The structure,** menus and names: `xnm-information-architecture`, the better one beside the present one.
 
 Each remark has its place, what is seen and its effect on somebody.
 

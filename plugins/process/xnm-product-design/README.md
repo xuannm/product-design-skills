@@ -37,11 +37,13 @@ Often it starts without being called. Called alone, it shows a short menu.
 | Go on after feedback | Every remark answered, the next version, a list of changes | `xnm-continue-topic` |
 | Align with others | Slides with the decision, the strategy, the demo and the risks | `xnm-prepare-presentation` |
 | Review a design | A colleague's work answered, or the whole product with ideas to improve | `xnm-review` |
-| Put things where people look | A better structure beside the present one | `xnm-review-information-architecture` |
+| Put things where people look | A better structure beside the present one | `xnm-review` |
 | Answer feedback | Solutions, or a no with reasons | `xnm-feedback` |
 | Read a technical document | What the design has to do, and questions for the engineers | `xnm-read-technical-documents` |
 | Release documents | The official UX and UI documents | `xnm-write-design-documents` |
-| Correct a released document | The correction, marked, with before and after | `xnm-fix-released-documents` |
+| Correct issues | One or a long list, mended by cause and marked, with before and after | `xnm-fix-issues` |
+| Answer a change request | An answer to send, what it touches, then the change | `xnm-change-request` |
+| Reach a baseline | What is ready, what is missing, what goes in, and the notes | `xnm-prepare-baseline` |
 | Accept what was built | Scenarios for the acceptance test, or a report from videos, photos and notes | `xnm-uat` |
 | Plan the team | A month or a quarter with pieces of work, names and days | `xnm-plan-team-work` |
 | Look after the design system | Doubles, gaps, wrong use, and what a change touches | `xnm-manage-design-system` |

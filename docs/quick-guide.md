@@ -11,11 +11,13 @@ Remember one name: **`xnm`**. Write it, then say what you need, in any language.
 | Comments or feedback on a topic | The next version, and what changed | "Here are the notes of the meeting. Make version 2." | `/xnm-product-design:xnm-continue-topic` |
 | Work that others have to agree to | Slides to align and decide | "I meet the engineers on Monday. Prepare the slides." | `/xnm-product-design:xnm-prepare-presentation` |
 | A member's design, or the whole product | A verdict with remarks, or ideas to improve | "A colleague handed this in. What do I answer?" | `/xnm-product-design:xnm-review` |
-| Menus nobody finds their way in | A better structure | "Nobody finds the invoices. Look at our menu." | `/xnm-product-design:xnm-review-information-architecture` |
+| Menus nobody finds their way in | A better structure | "Nobody finds the invoices. Look at our menu." | `/xnm-product-design:xnm-review` |
 | Feedback from customers | Solutions, or answers with reasons | "Forty customers wrote. What do we solve, what do we turn down?" | `/xnm-product-design:xnm-feedback` |
 | A technical document | What the design has to do, and questions for the engineers | "Read this interface document. What does it mean for the screens?" | `/xnm-product-design:xnm-read-technical-documents` |
 | A finished design | The official UX and UI documents | "These screens are agreed. Write the documents." | `/xnm-product-design:xnm-write-design-documents` |
-| An issue in a released document | The correction, with the places marked | "This state is wrong in the released file. Correct it and show what changed." | `/xnm-product-design:xnm-fix-released-documents` |
+| Issues in a design or a released document | The corrections, with the places marked | "Here are 18 issues from the test. Correct them and show what changed." | `/xnm-product-design:xnm-fix-issues` |
+| A change request | An answer to send, what it touches, then the change | "Sales asks for a second delivery address. What do we answer?" | `/xnm-product-design:xnm-change-request` |
+| A baseline that is due | Ready or not, what goes in, and the list of changes | "We freeze the design on Friday. What is missing?" | `/xnm-product-design:xnm-prepare-baseline` |
 | A build, videos or notes of a test | Scenarios for the UAT, or its report | "Here are the videos of Thursday's test. Write the report." | `/xnm-product-design:xnm-uat` |
 | Findings, issues and topics | A plan for the team, or its state | "Make the plan for March from these findings." | `/xnm-product-design:xnm-plan-team-work` |
 | A design system in use | Doubles, gaps, and what a change touches | "We have four kinds of switch. Clean this up." | `/xnm-product-design:xnm-manage-design-system` |
@@ -34,7 +36,9 @@ In Vietnamese:
 - **Vietnamese:** "Khách góp ý bốn mươi mục, cái nào nên làm, cái nào nên từ chối?"
 - **Vietnamese:** "Đọc tài liệu kỹ thuật này xem UIUX phải làm gì."
 - **Vietnamese:** "Màn hình chốt rồi, làm tài liệu UX và UI chính thức."
-- **Vietnamese:** "Tài liệu đã phát hành có lỗi, sửa và đánh dấu chỗ thay đổi."
+- **Vietnamese:** "Đây là 18 lỗi từ buổi test, sửa và đánh dấu chỗ thay đổi."
+- **Vietnamese:** "Bên bán hàng xin thêm địa chỉ giao thứ hai, mình nên trả lời sao?"
+- **Vietnamese:** "Thứ Sáu chốt bản thiết kế, còn thiếu gì?"
 - **Vietnamese:** "Đây là video buổi test, viết báo cáo giúp mình."
 - **Vietnamese:** "Lập kế hoạch tháng Ba từ các vấn đề này."
 - **Vietnamese:** "Thư viện đang có bốn loại công tắc, dọn giúp mình."
