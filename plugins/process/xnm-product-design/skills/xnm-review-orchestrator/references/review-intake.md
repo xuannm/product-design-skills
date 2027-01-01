@@ -1,6 +1,6 @@
 # What is asked before a review
 
-Read this before a review of more than one screen, when the aim, the material, the part, the depth or the place of the result is open.
+Read this before a review of more than one screen, when the aim, the material, the part, the depth or the place of the result is open. **The first form is the first thing the person sees:** no method, plan, schedule or advice before it, also when no file is there yet and a plan was asked for. The plan comes out of the findings.
 
 **Contents:** 1. The rounds · 2. How to ask · 3. While the work runs · 4. The order · 5. A report in a design file
 
@@ -18,7 +18,9 @@ One subject a round, in this order. What is known is left out.
 "Review" alone does not answer round 1. Safety, accessibility and law are aims only when the person names them; a risk met on the way is named and does not take over the review.
 
 ## 2. How to ask
-- A form with choices to click and fields to fill, one to three questions, the advised choice first, in the person's words. No such tool: numbers and letters.
+- **Call the tool, do not write the questions as text:** `AskUserQuestion`, or the one the app has for it; if it has to be loaded first, load it. One to three questions, the advised choice first, in the person's words. Nothing beside the form but one line saying what it is for. Only when no such tool exists or the call fails: numbers and letters.
+- **A field for a link:** a question of the kind `text` where the tool has it. Where it has only choices: "I paste the link in the field" · "Later" · "There is none"; the free answer of the form takes the link.
+- Rounds 1 and 2 may stand in one form when no file is there yet: three questions at most, aim, then the two main sources.
 - Wait. Nothing is read, drawn or planned on a guess. A round without an answer is asked again in its place, never dropped.
 - Never ask how you do your work (whether you may look at screens, which skill), what was said already (a link given for the result settles round 5), or what the material answers.
 - Then say back in three to five lines aim, sources, part, depth, place, and what comes later. Begin.
