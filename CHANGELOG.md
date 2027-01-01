@@ -2,16 +2,19 @@
 
 Versions have three numbers: the last for corrections, the middle when something is added that you can call or fill in, the first when something is removed, renamed or answers differently on purpose.
 
-## Not released
+## 1.10.0 (2027-01-01)
+
+Forms are drawn, motion has today's values, and four skills say what a reply owes when somebody has to decide, build or repair. Same skills, same names.
 
 - **Forms are drawn:** `xnm-form-design` now shows every screen people pass, filled in, before the table of fields, asks later what cannot be known yet, and says what could go live first. On new tasks it was preferred to the version before and to no skill ([result](evals/results/2027-01-01-forms-motion-and-four-more/README.md)).
 - **Motion with today's values:** `xnm-motion-design-spec` has springs with stiffness and damping ratio for Android, iOS and the web, the current curves of Material 3 (the ones it gave before are now called legacy there), what a finger can hold, causes when something "lags or jumps", and one movement written out whole. New check MTN-10.
 - **Places that disagreed:** a button that is at work keeps its look and takes no second press, also in `xnm-mobile-app-audit`; a button has a verb with its object where the verb alone leaves a doubt, no longer "at most two words"; the page on which a longer result is handed over adds nothing to it.
-- **A study somebody pays for:** `xnm-ux-statistics` puts a plan on one page for the person who decides: the sum from answers needed to invitations and money in one line, the chance of each outcome, a rule tried before it is advised. On two new tasks it was preferred to no skill in 6 of 8 readings and to the version before in 5 of 8; AI wrote, ran and judged them.
-- **A specification without a design:** `xnm-spec-writer` has a way of its own for sorted needs with no screens yet: every waiting state gets an end, what is open gets one marked answer, decisions about money stand on top. On two new tasks it was preferred to the version before in 7 of 8 readings and level with no skill (4 of 8); AI wrote, ran and judged them.
-- **A page that is there and has to be repaired:** `xnm-accessibility-review` now uses the page before it judges, checks what came with it, and gives repairs in an order in which the work can stop, each with whole code and a check of half a minute. On two new tasks it was preferred to the version before in 5 of 8 readings (2 against) and to no skill in 4 of 8 (2 against); AI wrote, ran and judged them, no screen reader was run.
-- **Numbers and a decision on the table:** `xnm-behavior-analytics-review` now says what such a reply owes: the decision first, every figure reckoned again, the movement taken apart, the group that cannot be explained, what is done for every outcome. On two new tasks it was preferred to no skill in 7 of 8 readings (1 against) and to the version before in 7 of 8 (1 equal); AI wrote, ran and judged them. In all skills the line about industry packs no longer makes the reply speak of packs.
-- **Tried again:** five other skills that had been marked below "no skill" in December were preferred to it on new tasks as released, and stay as they are.
+- **A study somebody pays for:** `xnm-ux-statistics` puts a plan on one page for the person who decides: the sum from answers needed to invitations and money in one line, the chance of each outcome, a rule tried before it is advised. On new tasks it was mostly preferred to no skill.
+- **A specification without a design:** `xnm-spec-writer` has a way of its own for sorted needs with no screens yet: every waiting state gets an end, what is open gets one marked answer, decisions about money stand on top. Level with no skill on the first new tasks, and preferred to it in most readings once more tasks were added.
+- **A page that is there and has to be repaired:** `xnm-accessibility-review` now uses the page before it judges, checks what came with it, and gives repairs in an order in which the work can stop, each with whole code and a check of half a minute. **Better than the version before, and still behind no skill:** over all its new tasks the answer without a skill was preferred more often. No screen reader was run.
+- **Numbers and a decision on the table:** `xnm-behavior-analytics-review` now says what such a reply owes: the decision first, every figure reckoned again, the movement taken apart, the group that cannot be explained, what is done for every outcome. On new tasks it was mostly preferred to no skill and to the version before. In all skills the line about industry packs no longer makes the reply speak of packs.
+- **Tried again:** five other skills that had been marked below "no skill" in December were preferred to it on new tasks as they were in 1.9.0. Four stay as they are; statistics got the plan above.
+- **How far the comparisons of this version carry:** they were made with Claude only, on two to four invented tasks for a skill; AI wrote the tasks, ran them and judged them without knowing which answer was which. They say nothing about other assistants, and not that a skill beats working without one everywhere.
 
 ## 1.9.0 (2027-01-01)
 
