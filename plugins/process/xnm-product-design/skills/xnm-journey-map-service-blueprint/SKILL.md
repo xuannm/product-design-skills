@@ -39,14 +39,9 @@ Works for any industry. One is named or shown (`--fintech`, `Industry: health`, 
 
 ## Part 2: Service blueprint
 Draw it under the same phases, in four lanes:
-| Lane | Content |
-|---|---|
-| Customer actions | What the person does, taken from the journey map |
-| Frontstage actions | What the person sees and interacts with: staff, screens, messages |
-| Backstage actions | What staff and systems do out of sight to make the frontstage happen |
-| Support processes | Internal steps, systems and third parties everything depends on |
+Customer actions (from the journey map) · frontstage · backstage · support processes, parted by the lines of interaction, visibility and internal interaction.
 
-Three lines separate the lanes: the line of interaction (customer and organisation meet), the line of visibility (what the customer can see), and the line of internal interaction (contact staff and those who support them). Add evidence (the physical or digital things at each step), time taken, rules and policies, and metrics where known.
+Add evidence (the physical or digital things at each step), time taken, rules and policies, and metrics where known.
 
 Then mark: steps where a failure reaches the customer, waits, hand-offs between teams, duplicated work, and steps with no owner.
 

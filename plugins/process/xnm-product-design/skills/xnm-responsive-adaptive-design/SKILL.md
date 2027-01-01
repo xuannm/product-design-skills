@@ -39,14 +39,8 @@ After saving, deleting or sending, a person sees where it stands as far as that 
 1. **Rank the content** of each screen; small windows show it in that order.
 2. **Find the breakpoints from the content.** Widen and narrow the design until it breaks (lines too long or short, items wrapping badly, tables overflowing) and place a breakpoint there. Then align these with the product's window classes. A composition often breaks before the content does: what leads, what stands beside what, weight and rhythm, and how the widths between look, by `adapting.md` in the references of `xnm-visual-hierarchy-design`.
 3. **Choose how each region adapts:**
-   | Technique | What happens | Typical use |
-   |---|---|---|
-   | Reflow | Columns become rows | Card grids, forms |
-   | Resize | Fluid width within limits | Text columns, media |
-   | Reposition | A region moves | Sidebar under the content |
-   | Reveal or hide behind a control | Secondary content collapses | Filters into a sheet |
-   | Change pattern | A different component for the same job | Table to list; tabs to a select; side navigation to a bottom bar |
-   | Divide | One screen becomes two steps | List and detail side by side, or one after the other |
+   Reflow · resize within limits · reposition · reveal behind a control (filters into a sheet) · change the pattern (table to list, tabs to a select, side navigation to a bottom bar) · divide one screen into two steps (list, then detail).
+
    Content and functions are never removed at small sizes; they may be moved one step away.
 4. **Adapt navigation by window class:** bottom bar or drawer for compact, rail for medium, permanent side navigation for expanded. Keep the destinations and their order.
    Ask first what people do there on the small screen; a table in which they compare does not become cards (`data-tables.md` in the references of `xnm-data-visualization-design`).
