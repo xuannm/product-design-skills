@@ -31,6 +31,7 @@ If the project keeps research (conversation, instructions, files), look up the f
 ## Step 1 – What was agreed
 `xnm` asks and chooses: aim, material, part, depth, place of the result, and the skills that look. What it hands over holds; nothing is asked again. Called without it and something of that is open: first `review-intake.md`, then `review-chains.md` in the references of `xnm`. One screen: ask once and briefly, only for what would change which skills run.
 - Which of several designs to take: `references/compare-options.md`. Is this the right solution, what can go, what else could one do: `references/solution-critique.md`. Neither needs a chain of skills.
+- Somebody of the team handed in a design and the lead has to answer: `references/member-review.md`.
 - What the depth means for a review:
 
 | Depth | It holds for | The review |

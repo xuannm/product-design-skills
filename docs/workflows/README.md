@@ -29,7 +29,9 @@ More: [guide for designers](designer-guide.md) with three tasks for the first we
 Want to go on tomorrow? Say "Give me the session card" and keep it with your files.
 
 ## All the way, step by step
-You have only the name of a feature? Say "I want to design a feature that lets neighbours lend each other tools. Take me through it", or type `/xnm-product-design:xnm-new-feature`.
+You have only the name of a feature? Say "I want to design a feature that lets neighbours lend each other tools. Take me through it", or type `/xnm-product-design:xnm` in front.
+
+After the prototype it goes on, when you want: aligning with others, the next versions from their feedback, the official UX and UI documents, translation, and corrections after the release. Later, in a new chat, `/xnm-product-design:xnm-continue-topic` with the topic card picks it up. You have a concept already? `/xnm-product-design:xnm-build-from-concept` makes the design system and the screens from it.
 
 | Stage | You get | You decide |
 | --- | --- | --- |

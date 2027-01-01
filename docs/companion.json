@@ -1,11 +1,6 @@
 {
  "commands": [
-  "xnm-before-launch",
-  "xnm-check-translations",
-  "xnm-compare-markets",
-  "xnm-loc",
-  "xnm-prepare-screens",
-  "xnm-set-up-terms",
+  "xnm-open-new-market",
   "xnm-translate"
  ],
  "contracts": {
@@ -28,12 +23,7 @@
  "libraries": [
   {
    "commands": [
-    "xnm-before-launch",
-    "xnm-check-translations",
-    "xnm-compare-markets",
-    "xnm-loc",
-    "xnm-prepare-screens",
-    "xnm-set-up-terms",
+    "xnm-open-new-market",
     "xnm-translate"
    ],
    "marketplace": "globalization-skills",

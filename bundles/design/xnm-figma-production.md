@@ -166,6 +166,9 @@ Icons as vector shapes, one component each. Photographs as image fills, with a n
    What is `outside` and more than moved is put right or told.
 6. **Look at the picture** of each frame that changed, and of one that uses the same component.
 
+## From comments in the file
+Read the open comments of the page with their place; each gets a line: done, done another way, advised against, question. Resolving or answering in the file needs the user's yes. The whole loop: `topic-life.md` of `xnm-design-workflows`.
+
 ## Summary for the owner
 | Layer | Before | After | Moved with it |
 |---|---|---|---|

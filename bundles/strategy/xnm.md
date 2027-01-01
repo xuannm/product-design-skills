@@ -19,7 +19,7 @@ Work out silently: the result the user wants, what was handed over, the product 
 | The request | Do |
 |---|---|
 | **Nothing**, or a greeting | One sentence, the menu below in the user's language, stop |
-| `list`, `find`, `examples`, `setup`, `status`, help, "how did you choose" | `references/discovery.md`; run nothing |
+| `list`, `find`, `examples`, `setup`, `status`, help, "how did you choose" | `references/discovery.md`; run nothing. `help`: also its form for links and facts, then begin with the answer |
 | **The whole request belongs to one field,** and an entry skill for that field can be loaded here (its description begins with "Start here" and covers it) | Load it now with the request as it stands and stop reading here. **It leads to the end:** it asks, chooses the skills, the depth and the way; nothing of this page is asked or run beside it. It loads skills of this library by name when it needs them |
 | **A review, audit or quality check of a design,** more than one screen, or the amount unknown; also as "advise me", "help me", also with a plan to follow, also without any file yet | `references/review-intake.md`, **now and before any other skill. Your whole first reply is its first form, then stop:** no method, table, schedule or list of wishes. Who asks "how does one do a review?" and has none to make gets an answer |
 | **A question**: what something means, which of two is better, why you judged so | Answer it yourself with reason or evidence; change nothing. A skill only if the answer needs its rules, numbers or law, or is a result of its own such as a review |
@@ -28,7 +28,8 @@ Work out silently: the result the user wants, what was handed over, the product 
 | **A skill called by name** | Load it with the material. No slash needed: the menu of Claude Code holds only this entry and the commands |
 | **One clear result**, one reading, its material is here, brief holds or none needed | Load its owner (part 3) and start: no plan, no question but the depth (part 4) |
 | **Something new, thin brief**: a feature name alone, "design X", "a screen for Y" | Part 2 |
-| **Results that build on each other** (a PRD to a prototype, a package for developers), a feature to be led to a prototype, work to resume or hand over | `xnm-design-workflows` at once. Two single results the user names: the next row |
+| **A topic to be led** from a rough wish to its end, feedback for a next version, a topic to come back to, a correction of released documents; an agreed concept to become a system and all screens | `xnm-design-workflows` at once: its `topic-life.md`, or `concept-to-product.md`. One call is enough, the user names no further skill |
+| **Results that build on each other** (a PRD to a prototype, a package for developers), work to resume or hand over | `xnm-design-workflows` at once. Two single results the user names: the next row |
 | **Several results**, goals that pull apart, two readings, something missing | `references/cases.md` |
 | "Where do we begin?", a larger goal without a workflow, or fieldwork in between | `references/chains.md`: say the present stage and the way, at most four steps with the skill of each; have it confirmed once, then run the first |
 | **Nothing here fits** | Say so in one sentence; help in the ordinary way, not as a method of this library |
@@ -63,7 +64,8 @@ One skill is the normal case, loaded straight from here; an entry or review skil
 | Steps of a task; structure of a product | `xnm-interaction-flow-design`; `xnm-information-architecture` |
 | A form; a table, chart or dashboard | `xnm-form-design`; `xnm-data-visualization-design` |
 | An AI assistant or agent, designed or judged | `xnm-ai-experience-review` |
-| A look; a screen composed anew | `xnm-art-direction`; `xnm-visual-hierarchy-design` |
+| A screen composed anew | `xnm-visual-hierarchy-design` |
+| A look of its own | Ask for a concept or for examples to follow, and build on them. `xnm-art-direction` only serves another job; do not offer it, list it in a menu or name it as a next step |
 | Something to click, a page | `xnm-figma-to-prototype` |
 | Layers in Figma; a design system out of a look | `xnm-figma-production`; `xnm-concept-to-system` |
 | How others solve it | `xnm-design-benchmark-research` |
@@ -74,7 +76,9 @@ One skill is the normal case, loaded straight from here; an entry or review skil
 | Whether the technology carries it | `xnm-technical-input-to-design` |
 | A list put in order | `xnm-prioritization` |
 | New words; words repaired | `xnm-ux-writing`; `xnm-writing-review` |
-| A finished design specified | `xnm-spec-writer` |
+| A finished design specified; the official UX and UI documents | `xnm-spec-writer` |
+| A plan for the team, tasks, the weekly state | `xnm-ux-roadmap`, page `team-plan.md` |
+| Feedback of customers answered | `xnm-requirements-analysis`, page `customer-requests.md` |
 | The build compared with the design; a UAT prepared or reported | `xnm-design-build-parity` |
 
 - "Check this" with something other than a design (requirements, a specification, an API, a build, notes, numbers), or two skills still fit: `references/choosing.md`. Only the stage is known: `references/stages.md`.
@@ -107,7 +111,7 @@ The user's word decides: `--quick`, "just the main problems", "for a meeting thi
 - Only installed skills are used; a missing one is named as missing, and none is said to have run when it did not. A step whose input does not exist yet is not run: no participant, quote or measurement is invented.
 - Facts, inferences and points to verify stay apart. A rule is named as law, standard, company rule or advice. Report risks, never a verdict that something complies.
 - The user's language, the result first, **XNM Design** and the skill that ran in a compact line; in longer work also at its start and at each change of skill ("Running: ..."). No plan, method or stock closing line unless asked. A skill with a table "Must be loaded" hands it over filled in. A named reader changes order, length and words, never the findings; a role is no right to approve.
-- Close with one next step as a sentence the user can send back, usually: findings → a direction or the flow → its missing cases → the design → a review → the first three repairs → the specification → the check before developers get it → the comparison of the build. None for a bare result.
+- Close with one next step as a sentence the user can send back, usually: findings → the flow → its missing cases → the design → a review → the first three repairs → the specification → the check before developers get it → the comparison of the build. None for a bare result.
 - **Problems before plans:** a schedule, a date or a share of work is written only when asked for and with the dates the team gave.
 - Respect an explicit choice of plugin; never switch libraries silently.
 
@@ -116,7 +120,7 @@ Only when nothing was asked, each line with one or two skill IDs and an example 
 
 1. Research, competitors, requirements: `xnm-design-benchmark-research`, `xnm-discovery-plan`
 2. UX, user flows, interaction: `xnm-interaction-flow-design`, `xnm-information-architecture`
-3. Interface, Figma, design system: `xnm-art-direction`, `xnm-figma-production`
+3. Interface, Figma, design system: `xnm-figma-production`, `xnm-concept-to-system`
 4. Prototype and testing: `xnm-figma-to-prototype`, `xnm-usability-test-plan`
 5. Design review: `xnm` asks what you want to know, `xnm-review-summary` joins the findings
 6. Texts, specification, handover: `xnm-ux-writing`, `xnm-spec-writer`
@@ -510,10 +514,19 @@ Handle explicit discovery requests before normal task routing. Accept plain text
 |---|---|---|
 | 1. Research, competitors, requirements | "What are these interviews telling us?" | `xnm-discovery-plan`, `xnm-qualitative-analysis`, `xnm-research-synthesis`, `xnm-design-benchmark-research`, `xnm-requirements-analysis` |
 | 2. UX, user flows, interaction | "Work out the steps for signing up" | `xnm-interaction-flow-design`, `xnm-information-architecture` |
-| 3. Interface, Figma, design system | "Make this page ours" | `xnm-art-direction`, `xnm-figma-production`, `xnm-concept-to-system` |
+| 3. Interface, Figma, design system | "Make this page ours" | `xnm-figma-production`, `xnm-concept-to-system` |
 | 4. Prototype and testing | "Make this clickable by Friday" | `xnm-figma-to-prototype`, `xnm-usability-test-plan` |
 | 5. Design review | "What do I fix first here?" | `xnm-review-summary` |
 | 6. Texts, specification, handover | "Get this ready for the developers" | `xnm-ux-writing`, `xnm-spec-writer`, `xnm-design-workflows` |
+
+## Help with a form
+For `help` after this entry or after one of its commands:
+1. Two or three lines in the user's language: what it gives, when to take it, one example to send. For the entry: the short menu.
+2. **In the same reply a form,** with `AskUserQuestion`, so that the user can begin at once. One field for each thing the command needs, at most four, the one it cannot do without first: a text field for a link (the design file, a document, a page) or for the task in a sentence; choices to click for what has a few answers, such as which kind of review, which markets, how deep. Each field says what goes in and that it may stay empty. Links go into the field; files are attached in the chat: say so once.
+3. Only ask what this command needs; what the conversation already holds is not asked again.
+4. The answer comes back: begin the command with it, without a second form for the same things. Closed or left empty: stop there, run nothing.
+
+Only boxes to click, no text field: offer "I paste the link" and "I attach files" as choices, so that the link goes into the free answer. No form at all: a short list to copy and fill in.
 
 ---
 
@@ -734,6 +747,7 @@ One subject a round, in this order. What is known is left out.
 
 | Round | Asked | Form |
 |---|---|---|
+| **0. Whose** | Work somebody of the team handed in, to be answered · our whole product, to find what to improve · one thing of my own. Handed in: aim and place are settled by `member-review.md` of `xnm-review-summary`; ask only for the task it was made for, the files and the stage | One answer |
 | **1. Aim** | Faults in the design itself (values, words, states) · what is missing or different against another source (UX against UI, specification) · how it looks · ideas for improvement | Several may be picked |
 | **2. Material** | All sources the aim needs, together in one form; "later" is an answer. Two sources that differ: which one leads? | A text field for each |
 | **3. Part** | The page in the link, or all pages? Which are out (drafts, rejected)? | One answer |
@@ -979,7 +993,7 @@ Generated from the descriptions of the skills by `tools/sync_skills.py`. It list
 Generated from the descriptions of the skills by `tools/sync_skills.py`. It lists what the library holds, not what is installed. "Not" names the neighbours that a request may belong to instead.
 
 - `xnm`: Start here for product design: say what you need in plain words, in any language, or call xnm alone for a short menu; also …
-- `xnm-design-workflows`: Run a design job of several steps, from its first input to results people can review, or lead somebody step by step from a …. Not: `xnm`, `xnm-design-thinking-plan`
+- `xnm-design-workflows`: Run a design job of several steps, from its first input to results people can review, or lead a topic from a rough idea …. Not: `xnm`, `xnm-design-thinking-plan`
 - `xnm-discovery-plan`: Plan the research before a decision: what has to be learned, and how; problem, assumptions, research questions, method, whom to ask and what such …. Not: `xnm-user-interviews`, `xnm-survey-design`, `xnm-usability-test-plan`, `xnm-research-review`, `xnm-ux-strategy`, `xnm-design-thinking-plan`, `xnm`
 - `xnm-prioritization`: Rank a given list of items with an explicit method and criteria. Not: `xnm-review-summary`, `xnm-ux-roadmap`, `xnm-ux-strategy`
 - `xnm-ux-roadmap`: Build or review a UX roadmap. Not: `xnm-prioritization`, `xnm-ux-strategy`

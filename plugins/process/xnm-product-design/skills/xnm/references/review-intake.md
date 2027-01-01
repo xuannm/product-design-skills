@@ -9,6 +9,7 @@ One subject a round, in this order. What is known is left out.
 
 | Round | Asked | Form |
 |---|---|---|
+| **0. Whose** | Work somebody of the team handed in, to be answered · our whole product, to find what to improve · one thing of my own. Handed in: aim and place are settled by `member-review.md` of `xnm-review-summary`; ask only for the task it was made for, the files and the stage | One answer |
 | **1. Aim** | Faults in the design itself (values, words, states) · what is missing or different against another source (UX against UI, specification) · how it looks · ideas for improvement | Several may be picked |
 | **2. Material** | All sources the aim needs, together in one form; "later" is an answer. Two sources that differ: which one leads? | A text field for each |
 | **3. Part** | The page in the link, or all pages? Which are out (drafts, rejected)? | One answer |

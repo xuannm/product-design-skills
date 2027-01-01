@@ -18,10 +18,19 @@ Handle explicit discovery requests before normal task routing. Accept plain text
 |---|---|---|
 | 1. Research, competitors, requirements | "What are these interviews telling us?" | `xnm-discovery-plan`, `xnm-qualitative-analysis`, `xnm-research-synthesis`, `xnm-design-benchmark-research`, `xnm-requirements-analysis` |
 | 2. UX, user flows, interaction | "Work out the steps for signing up" | `xnm-interaction-flow-design`, `xnm-information-architecture` |
-| 3. Interface, Figma, design system | "Make this page ours" | `xnm-art-direction`, `xnm-figma-production`, `xnm-concept-to-system` |
+| 3. Interface, Figma, design system | "Make this page ours" | `xnm-figma-production`, `xnm-concept-to-system` |
 | 4. Prototype and testing | "Make this clickable by Friday" | `xnm-figma-to-prototype`, `xnm-usability-test-plan` |
 | 5. Design review | "What do I fix first here?" | `xnm-review-summary` |
 | 6. Texts, specification, handover | "Get this ready for the developers" | `xnm-ux-writing`, `xnm-spec-writer`, `xnm-design-workflows` |
+
+## Help with a form
+For `help` after this entry or after one of its commands:
+1. Two or three lines in the user's language: what it gives, when to take it, one example to send. For the entry: the short menu.
+2. **In the same reply a form,** with `AskUserQuestion`, so that the user can begin at once. One field for each thing the command needs, at most four, the one it cannot do without first: a text field for a link (the design file, a document, a page) or for the task in a sentence; choices to click for what has a few answers, such as which kind of review, which markets, how deep. Each field says what goes in and that it may stay empty. Links go into the field; files are attached in the chat: say so once.
+3. Only ask what this command needs; what the conversation already holds is not asked again.
+4. The answer comes back: begin the command with it, without a second form for the same things. Closed or left empty: stop there, run nothing.
+
+Only boxes to click, no text field: offer "I paste the link" and "I attach files" as choices, so that the link goes into the free answer. No form at all: a short list to copy and fill in.
 
 ---
 

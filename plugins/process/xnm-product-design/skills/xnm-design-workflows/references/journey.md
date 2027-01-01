@@ -28,7 +28,7 @@ Answer in one screen, before any stage:
 | 7 Try and learn | Nobody is to try it now | WF-06, `xnm-prototype-test-readiness` | Test plan; with notes from sessions: findings and the next version | No finding without a session |
 | 8 On to building | It was only to be tried | WF-07, WF-08 | Specification and package for the developers | No blocking question is open |
 
-Stage 5 may come before 4 when the look is what has to be proven. After 7 the way goes back to the stage whose decision was wrong, not to the beginning.
+Stage 5 may come before 4 when the look is what has to be proven. After 7 the way goes back to the stage whose decision was wrong, not to the beginning. Feedback of the people concerned, next versions, official documents, languages and corrections after the release: `topic-life.md`.
 
 ## The end of a stage
 Every stage ends with the same four parts, on one screen, in this order:

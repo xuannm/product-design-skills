@@ -30,16 +30,21 @@ Often it starts without being called. Called alone, it shows a short menu.
 
 | You want | You get | Name it directly |
 | --- | --- | --- |
-| Begin a project | The present stage, the next steps and what is missing | `xnm` |
-| Know what people need | Findings from interviews, each with its evidence | `xnm-learn-from-interviews` |
-| Prepare a study | Plan, guide, messages, consent draft and note sheet as Word and Excel files | `xnm-prepare-study` |
-| See how others solve it | Products side by side, and what to learn from them | `xnm-compare-competitors` |
-| Think a task through | The steps, decisions and exits as a drawn flow | `xnm-draw-flow` |
-| Try a new feature | A prototype people can use in a browser or on a phone | `xnm-new-feature` |
-| Repair a screen | The faults in the order of repair, with measured values | `xnm-review-screen` |
-| Forget nothing | Missing states, errors and unusual cases | `xnm-find-edge-cases` |
-| Hand over to developers | A checked design and its specification | `xnm-before-handover`, `xnm-write-spec` |
-| Accept what was built | Scenarios for the acceptance test, or a report from its notes | `xnm-uat` |
+| Lead a topic | From a rough idea to released documents, step by step | `xnm` |
+| Understand a topic | Rivals, praise and complaints, rules, your own notes, and a recommendation | `xnm-research` |
+| Build from a concept | The design system and all screens, proved on the hard ones first | `xnm-build-from-concept` |
+| Choose between designs | Three ways compared, and a test plan | `xnm-compare-designs` |
+| Go on after feedback | Every remark answered, the next version, a list of changes | `xnm-continue-topic` |
+| Align with others | Slides with the decision, the strategy, the demo and the risks | `xnm-prepare-presentation` |
+| Review a design | A colleague's work answered, or the whole product with ideas to improve | `xnm-review` |
+| Put things where people look | A better structure beside the present one | `xnm-review-information-architecture` |
+| Answer feedback | Solutions, or a no with reasons | `xnm-feedback` |
+| Read a technical document | What the design has to do, and questions for the engineers | `xnm-read-technical-documents` |
+| Release documents | The official UX and UI documents | `xnm-write-design-documents` |
+| Correct a released document | The correction, marked, with before and after | `xnm-fix-released-documents` |
+| Accept what was built | Scenarios for the acceptance test, or a report from videos, photos and notes | `xnm-uat` |
+| Plan the team | A month or a quarter with pieces of work, names and days | `xnm-plan-team-work` |
+| Look after the design system | Doubles, gaps, wrong use, and what a change touches | `xnm-manage-design-system` |
 
 **Also worth asking for:**
 
@@ -49,7 +54,7 @@ Often it starts without being called. Called alone, it shows a short menu.
 - **Every window size:** what stays, moves or changes from a phone to a wide screen, and with large text.
 - **Product strategy:** what sets the product apart, what to give up for it, what one customer brings and costs, what to charge for.
 
-The ten in the table are ready-made starts. Behind them stand skills for strategy, business analysis, interaction, layout, colour, type, icons, motion, charts, design systems, product texts, accessibility and work in Figma: [all skills](https://github.com/xuannm/product-design-skills/blob/main/SKILLS.md).
+The lines in the table are ready-made starts. Behind them stand skills for strategy, business analysis, interaction, layout, colour, type, icons, motion, charts, design systems, product texts, accessibility and work in Figma: [all skills](https://github.com/xuannm/product-design-skills/blob/main/SKILLS.md).
 
 **Knowledge of a field** joins only when your request belongs there: fintech, e-commerce, health, SaaS, travel, mobility, property, smart home, robotics, data privacy and law.
 

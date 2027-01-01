@@ -2,6 +2,20 @@
 
 Versions have three numbers: the last for corrections, the middle when something is added, or renamed or removed with a replacement that is named here, the first when something goes without a replacement or your files can no longer be read.
 
+## Unreleased
+
+The menu follows the work of a design team, and a topic is led to its released documents and beyond.
+
+- **New: the life of a topic** (`topic-life.md` of `xnm-design-workflows`): comments answered one by one, aligning with others, next versions from their feedback, official documents, corrections with the places marked. The card of a topic keeps versions and feedback, so that a new chat can go on.
+- **New: from an agreed concept to a design system and all screens** (`concept-to-product.md`), proved on the hardest screens first.
+- **New pages:** answering a design that a colleague handed in, the official UX and UI documents, a plan for the team, pushing back on feedback.
+- **New commands:** `xnm-build-from-concept`, `xnm-compare-designs`, `xnm-continue-topic`, `xnm-prepare-presentation`, `xnm-review`, `xnm-review-information-architecture`, `xnm-feedback`, `xnm-read-technical-documents`, `xnm-fix-released-documents`, `xnm-plan-team-work`, `xnm-manage-design-system`. `xnm-uat` now also reads videos and photos.
+- **Renamed commands:** `xnm-compare-competitors` is `xnm-research`, a full research; `xnm-write-spec` is `xnm-write-design-documents`.
+- **Removed commands, use `xnm` and say what you need:** `xnm-new-feature`, `xnm-draw-flow`, `xnm-find-edge-cases`, `xnm-review-screen`, `xnm-before-handover`, `xnm-prepare-study`, `xnm-learn-from-interviews`. Their skills are all there.
+- **No look is invented and offered any more:** without a concept `xnm` asks for one or for examples to follow.
+- **`help` after any command** says what it gives, with an example, and opens a form for the links and facts it needs.
+- **Not measured:** checked for form only; no comparison with an AI model was made.
+
 ## 1.11.0 (2027-01-01)
 
 `xnm` is the one way in: it asks, chooses the skills and leads to the end.

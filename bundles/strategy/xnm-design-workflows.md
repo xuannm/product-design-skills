@@ -1,6 +1,6 @@
 # xnm-design-workflows
 
-> Run a design job of several steps, from its first input to results people can review, or lead somebody step by step from a feature idea to a prototype. Covers brief, research direction, requirements from research, prototype from requirements or engineering documents, design review, iteration, specification, developer handoff, build QA, change impact, visual quality in rounds, final screens with all states, learning after a release. Use when one request needs several skills in order, or to resume, hand over or continue such work. Not for one question or one result (xnm, or the skill that owns it) or planning a whole project (xnm-design-thinking-plan).
+> Run a design job of several steps, from its first input to results people can review, or lead a topic from a rough idea over prototype, feedback and versions to released documents and their corrections, or an agreed concept to a design system and all screens. Covers brief, research direction, requirements from research, prototype from requirements or engineering documents, design review, iteration, specification, developer handoff, build QA, change impact, visual quality in rounds, final screens with all states, learning after a release. Use when one request needs several skills in order, or to resume, hand over or continue such work. Not for one question or one result (xnm, or the skill that owns it) or planning a whole project (xnm-design-thinking-plan).
 
 *How to use this file with any AI assistant: upload or paste it, then say what you want done. The assistant should treat everything below as its working instructions for the task. Where the text refers to a file such as `references/x.md` or `scripts/y.py`, that file is included further down in this document.*
 
@@ -42,6 +42,8 @@ Read only the file of the workflow you run.
 | WF-14 | Release and learn: `references/wf-14-release-and-learn.md` | a release that is near, or live | what to measure, a prediction, what came of it, what to do next |
 
 **Led from an idea to a prototype** in the browser or on a phone, with decisions on the way: read `references/journey.md` instead; it joins the workflows below with a benchmark, slides and technical notes.
+
+**A topic to its end,** with comments, aligning, next versions, official documents, languages and later corrections, or a topic somebody comes back to: `references/topic-life.md`. **An agreed concept to a design system and all screens:** `references/concept-to-product.md`.
 
 The usual way of a feature: WF-01 → WF-02 or WF-12 → WF-03 or WF-04 → WF-06 → WF-13 → WF-05 → WF-07 → WF-08 → WF-09 → WF-14, and back to the start. Begin where the material stands and leave out what the feature does not need. From one to the next: `references/session.md`, "From one workflow to the next". Workflows of another entry skill that can be loaded here come first for the parts its description covers; one of the two leads, the other gives its result back.
 
@@ -101,6 +103,36 @@ Assume no memory between chats: to resume without a card, build one from the fil
 
 ---
 
+## File: `references/concept-to-product.md`
+
+# From an agreed concept to a system and all its screens
+
+Read this when a concept is agreed on and the whole interface with its design system is to be made from it. No concept yet: ask for one, or for examples to follow; do not invent a look and call it agreed. A system that is there and only looked after: `xnm-design-system-governance`.
+
+**Contents:** The steps · Why in this order · Rules
+
+| Step | Does | Runs | The user |
+|---|---|---|---|
+| 1 Read | What is the concept's own and has to stay, what it does not show (states, sizes, themes, hard cases) | `xnm-concept-to-system`, steps 1 and 2 | says what must not be lost |
+| 2 Choose the base | Use the system that is there, extend it, or make one; what each costs | `xnm-concept-to-system`, its modes | **decides** |
+| 3 Ground | Colour, type, space, shape, motion, with the themes that are wanted | `xnm-design-tokens`, `xnm-color-system`, `xnm-typography-system`, `xnm-layout-grid-design` | comments, agrees |
+| 4 First parts | Only the components the screens of step 5 need | `xnm-component-spec`, `xnm-figma-production` | looks at them in use, not in a list |
+| 5 Proof | Two or three of the hardest screens, real content, made only of steps 3 and 4 | `xnm-figma-production`; the loop with comments of `topic-life.md` | **comments until it is right** |
+| 6 All screens | Flow by flow, every state; missing parts are added to the system, not to the screen | WF-13 for each flow | agrees, flow by flow |
+| 7 Check | Parts and values are the system's, states are complete, one family | `xnm-design-system-lint`, `xnm-abnormal-case-finder`, WF-05 | decides what is mended |
+| 8 Documents | | `official-documents.md` of `xnm-spec-writer` | releases |
+
+**Why in this order.** A concept shows the best day. Step 5 meets the long name, the empty list, the error and the second theme while three screens have to be changed and not a hundred.
+
+## Rules
+- A list of all flows and screens stands before step 6, with its number: the user sees how large it is and may cut it.
+- A screen that needs an exception shows that a part or a value is missing, or that the screen is wrong. Decide which; change it in one place.
+- What the concept promises and the technology may not carry is asked in step 1, not found in step 8.
+- The concept changed on the way: say what and why, beside the picture that was agreed on.
+- Large: one flow is brought to step 7 first, then the others follow.
+
+---
+
 ## File: `references/journey.md`
 
 # From an idea to a prototype in the hand
@@ -133,7 +165,7 @@ Answer in one screen, before any stage:
 | 7 Try and learn | Nobody is to try it now | WF-06, `xnm-prototype-test-readiness` | Test plan; with notes from sessions: findings and the next version | No finding without a session |
 | 8 On to building | It was only to be tried | WF-07, WF-08 | Specification and package for the developers | No blocking question is open |
 
-Stage 5 may come before 4 when the look is what has to be proven. After 7 the way goes back to the stage whose decision was wrong, not to the beginning.
+Stage 5 may come before 4 when the look is what has to be proven. After 7 the way goes back to the stage whose decision was wrong, not to the beginning. Feedback of the people concerned, next versions, official documents, languages and corrections after the release: `topic-life.md`.
 
 ## The end of a stage
 Every stage ends with the same four parts, on one screen, in this order:
@@ -427,6 +459,16 @@ Next: <one action, who does it>
 | R1 | 1 | design lead | Kim | changes requested | 15 March | comment in the file |
 ```
 
+**For a topic that lives through several versions** (`topic-life.md`) two more tables, and "Part 4 of 7, next version" in the first line:
+```
+## Versions
+| Version | Date | Shown to | Where | What changed, and who asked |
+| V2 | 21 March | engineering, product owner | page "V2" in the design file | swap needs a yes of the other (F-3) |
+
+## Feedback
+| ID | Said, in their words | By, where | Kind | Answer and reason | In version |
+| F-3 | "They must agree first" | Dana, meeting 18 March | limit | taken in | V2 |
+```
 - **States of a step:** `pending`, `in work`, `done`, `partial: <what is missing>`, `left out: <reason>`, `blocked: <what it waits for>`.
 - **Missing** lists what a step needs and does not have. States: `missing`, `inaccessible`, `incompatible`, `unknown`, and `available` once it has arrived. **Touches** names the steps and results that wait for it; such a step is `partial` or `blocked`, never `done`. When it arrives, take up exactly these. Leave the table out when nothing is missing.
 - **Rests on** names inputs and results. It is what tells you, after a change, which results are out of date.
@@ -453,6 +495,69 @@ Give the card, the results it names, and three sentences: what is decided, what 
 
 ## After a change
 Mark the changed input, follow "Rests on" downwards, and list the results to check again. Make only those again. For a larger change use WF-10.
+
+---
+
+## File: `references/topic-life.md`
+
+# The life of a topic
+
+Read this when a topic is to be led to its released documents and looked after from there, when somebody comes back to it with comments or feedback, or when released documents have to be corrected. The user calls one entry and answers; the skills are loaded from here. The method stays in them.
+
+**Contents:** The way · One topic, one card · The loop with comments · To align · Feedback and the next version · After the release · Coming back
+
+## The way
+| Part | What happens | Runs | The user |
+|---|---|---|---|
+| 1 Ground | A rough wish and its surroundings become a brief, research and a strategy | `journey.md`, stages 1 to 3 | answers the forms, comments on the strategy, decides |
+| 2 Demo | The main path as screens in the design file, then as a prototype | `journey.md`, stages 4 and 5 for the main path; `xnm-figma-production`; the loop below | comments until it is right |
+| 3 Align | The people concerned see it and decide | "To align" | presents, brings back what was said |
+| 4 Next version | Feedback is sorted, answered and worked in; again from part 2 or 3 | "Feedback and the next version" | decides what is taken in |
+| 5 Documents | All screens and states, then the official documents | WF-13, WF-05, `official-documents.md` of `xnm-spec-writer` | releases them |
+| 6 Languages | The texts go out and come back, the screens are tried with them | `localization.md` of `xnm` | has them confirmed by people who speak the language |
+| 7 Corrections | A fault is mended in the released documents, and everybody sees where | "After the release" | releases the correction |
+
+Parts that exist are taken over, and a part nobody needs is left out and named. Work that belongs whole to one field: its own entry skill leads, with its own stages, and this page gives the parts it does not have.
+
+**Strategy before screens.** The strategy is a page that can be commented on: the problem and for whom, how others solve it, two or three ways with what each gives up, the one advised, what is left out, what has to be true technically. It changes when the demo shows that it was wrong; say so then, do not bend the screens around it.
+
+## One topic, one card
+The card of `session.md`, with its tables for versions and feedback. Begin it when the brief holds, and bring it up to date at the end of each part without being asked: this work always goes on another day. It lives where the user keeps the topic: a file, or a page in the design file when they named one. Say in one line where it is.
+
+## The loop with comments
+1. Show the version and say what it is meant to answer. One question at most.
+2. Comments come in the talk, in the design file, or on a picture. In the file: read the open ones and name how many there are; a comment nobody can place is asked about.
+3. Give each comment a line: **done** · **done another way**, with the reason · **advised against**, with what it would cost; the user decides · **question**. Never leave one out in silence.
+4. Change only what the comment reaches (`changing.md` of `xnm-figma-production`). The same fault elsewhere in this topic: mend it too and say so.
+5. Show it again with the lines. Resolve a comment in the file, or answer there, only when the user wants it.
+6. The third round on the same place: the disagreement is about the strategy or the need, not about the screen. Say that, and go back one part.
+
+An earlier version is kept before a larger change, under its number.
+
+## To align
+What the people concerned need in order to decide, not everything that was made: the decision asked for · the problem and how we know · the strategy and what it gives up · the demo, main path first · what it asks of engineering, with the questions · risks and what is not known · what happens after a yes. Six to eight pages and the prototype: `journey.md`, "the deck", and `xnm-findings-presentation`. Engineers, management and customers look for different things: one page of each kind, not three decks. Prepare the five questions most likely to come, with honest answers.
+
+## Feedback and the next version
+1. **Write down what was said,** by whom, in their words, in the table of the card. Notes of a meeting and chat count; what nobody wrote down is asked for.
+2. **Sort it:** a fact that was not known · a limit (technology, law, time) · a wish · a taste · a question. Two people who want opposite things stand side by side with the one who decides.
+3. **Answer each:** taken in, in part, not, or to be found out, with the reason in a sentence that can be sent. A limit that kills the way goes back to the strategy.
+4. **The user decides,** then the next version is made, only where the decisions reach.
+5. **Hand over with a list of what changed** and why, and who asked for it: the next meeting begins there.
+
+The version number goes up when something is shown outside the team: V1, V2. Rounds between are V1.1, V1.2.
+
+## After the release
+A released document is not changed in silence.
+1. **Look at the issue:** is it there, is it the design, the document or the software, what else has the same fault? Not the design: back with the reason. What is affected: WF-10.
+2. **Mend** the screens and the documents together; IDs stay.
+3. **Show the place:** the change log by `xnm-design-change-log`, marks on the frames and before beside after by `xnm-design-release-notes`, small corrections too. A reader sees without searching what changed, why, and what they have to do.
+4. **A new number, a new date, a line in the history.** Who has the old version is told. Released is said by the person who may.
+5. **Languages:** a changed text is open again in every language.
+
+Several small issues go into one correction; one that misleads people or stops the building goes out alone, today.
+
+## Coming back
+With the card: "Resume" in `session.md`. Without it: read what there is (the file and its comments, documents, notes), make the card from it, and say in three lines what stands, what was guessed and what comes next. Ask only for what none of it says. Then go on; no part begins anew because the talk is new.
 
 ---
 

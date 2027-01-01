@@ -1,6 +1,6 @@
 ---
 name: xnm-design-workflows
-description: "Run a design job of several steps, from its first input to results people can review, or lead somebody step by step from a feature idea to a prototype. Covers brief, research direction, requirements from research, prototype from requirements or engineering documents, design review, iteration, specification, developer handoff, build QA, change impact, visual quality in rounds, final screens with all states, learning after a release. Use when one request needs several skills in order, or to resume, hand over or continue such work. Not for one question or one result (xnm, or the skill that owns it) or planning a whole project (xnm-design-thinking-plan)."
+description: "Run a design job of several steps, from its first input to results people can review, or lead a topic from a rough idea over prototype, feedback and versions to released documents and their corrections, or an agreed concept to a design system and all screens. Covers brief, research direction, requirements from research, prototype from requirements or engineering documents, design review, iteration, specification, developer handoff, build QA, change impact, visual quality in rounds, final screens with all states, learning after a release. Use when one request needs several skills in order, or to resume, hand over or continue such work. Not for one question or one result (xnm, or the skill that owns it) or planning a whole project (xnm-design-thinking-plan)."
 user-invocable: false
 ---
 
@@ -40,6 +40,8 @@ Read only the file of the workflow you run.
 | WF-14 | Release and learn: `references/wf-14-release-and-learn.md` | a release that is near, or live | what to measure, a prediction, what came of it, what to do next |
 
 **Led from an idea to a prototype** in the browser or on a phone, with decisions on the way: read `references/journey.md` instead; it joins the workflows below with a benchmark, slides and technical notes.
+
+**A topic to its end,** with comments, aligning, next versions, official documents, languages and later corrections, or a topic somebody comes back to: `references/topic-life.md`. **An agreed concept to a design system and all screens:** `references/concept-to-product.md`.
 
 The usual way of a feature: WF-01 → WF-02 or WF-12 → WF-03 or WF-04 → WF-06 → WF-13 → WF-05 → WF-07 → WF-08 → WF-09 → WF-14, and back to the start. Begin where the material stands and leave out what the feature does not need. From one to the next: `references/session.md`, "From one workflow to the next". Workflows of another entry skill that can be loaded here come first for the parts its description covers; one of the two leads, the other gives its result back.
 

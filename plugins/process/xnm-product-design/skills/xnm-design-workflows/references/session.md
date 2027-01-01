@@ -42,6 +42,16 @@ Next: <one action, who does it>
 | R1 | 1 | design lead | Kim | changes requested | 15 March | comment in the file |
 ```
 
+**For a topic that lives through several versions** (`topic-life.md`) two more tables, and "Part 4 of 7, next version" in the first line:
+```
+## Versions
+| Version | Date | Shown to | Where | What changed, and who asked |
+| V2 | 21 March | engineering, product owner | page "V2" in the design file | swap needs a yes of the other (F-3) |
+
+## Feedback
+| ID | Said, in their words | By, where | Kind | Answer and reason | In version |
+| F-3 | "They must agree first" | Dana, meeting 18 March | limit | taken in | V2 |
+```
 - **States of a step:** `pending`, `in work`, `done`, `partial: <what is missing>`, `left out: <reason>`, `blocked: <what it waits for>`.
 - **Missing** lists what a step needs and does not have. States: `missing`, `inaccessible`, `incompatible`, `unknown`, and `available` once it has arrived. **Touches** names the steps and results that wait for it; such a step is `partial` or `blocked`, never `done`. When it arrives, take up exactly these. Leave the table out when nothing is missing.
 - **Rests on** names inputs and results. It is what tells you, after a change, which results are out of date.

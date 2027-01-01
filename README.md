@@ -233,17 +233,22 @@ Find the line that looks like your situation. Say it in your own words, or use t
 
 | You have | You get | Say, for example | Command |
 | --- | --- | --- | --- |
-| A goal or a brief | A plan and the first step | "We want guests to rebook without calling us. Where do we begin?" | `xnm` |
-| One feature by name | Something people can try, built stage by stage with you | "Gift cards in our shop: take me from here to something I can tap." | `xnm-new-feature` |
-| A question about your users | The files for a study | "I want to talk to eight shop owners. Prepare it." | `xnm-prepare-study` |
-| Notes or transcripts | What they show, with quotes | "What do these notes tell us?" | `xnm-learn-from-interviews` |
-| A product or feature | How others solve it | "How do three others let people split a bill?" | `xnm-compare-competitors` |
-| A task or requirements | The flow, step by step | "Draw the flow for returning a parcel." | `xnm-draw-flow` |
-| A screen | What to fix first, and why | "What bothers people on this page?" | `xnm-review-screen` |
-| A flow | The cases and errors it forgets | "What happens here when something goes wrong?" | `xnm-find-edge-cases` |
-| A finished design | A specification | "Write down how these screens behave." | `xnm-write-spec` |
-| A design and its specification | Ready for developers or not | "Can this go to the developers?" | `xnm-before-handover` |
-| A build, or notes of people trying it | Scenarios for the UAT, or its report | "We try the new version on Thursday. Prepare me." | `xnm-uat` |
+| A rough idea or a goal | The topic led to its end, step by step | "We want guests to rebook without calling us. Take me through it." | `xnm` |
+| A topic to understand | Research in full, with a recommendation | "How do others let people split a bill, and what do users complain about?" | `xnm-research` |
+| An agreed concept | The design system and all screens | "Here is the concept. Build the system and the screens from it." | `xnm-build-from-concept` |
+| Several designs, or a task | Three ways compared, and a test plan | "Make three versions of the booking page and tell me how to test them." | `xnm-compare-designs` |
+| Comments or feedback on a topic | The next version, and what changed | "Here are the notes of the meeting. Make version 2." | `xnm-continue-topic` |
+| Work that others have to agree to | Slides to align and decide | "I meet the engineers on Monday. Prepare the slides." | `xnm-prepare-presentation` |
+| A member's design, or the whole product | A verdict with remarks, or ideas to improve | "A colleague handed this in. What do I answer?" | `xnm-review` |
+| Menus nobody finds their way in | A better structure | "Nobody finds the invoices. Look at our menu." | `xnm-review-information-architecture` |
+| Feedback from customers | Solutions, or answers with reasons | "Forty customers wrote. What do we solve, what do we turn down?" | `xnm-feedback` |
+| A technical document | What the design has to do, and questions for the engineers | "Read this interface document. What does it mean for the screens?" | `xnm-read-technical-documents` |
+| A finished design | The official UX and UI documents | "These screens are agreed. Write the documents." | `xnm-write-design-documents` |
+| An issue in a released document | The correction, with the places marked | "This state is wrong in the released file. Correct it and show what changed." | `xnm-fix-released-documents` |
+| A build, videos or notes of a test | Scenarios for the UAT, or its report | "Here are the videos of Thursday's test. Write the report." | `xnm-uat` |
+| Findings, issues and topics | A plan for the team, or its state | "Make the plan for March from these findings." | `xnm-plan-team-work` |
+| A design system in use | Doubles, gaps, and what a change touches | "We have four kinds of switch. Clean this up." | `xnm-manage-design-system` |
+| Anything else | The right start | "Here is what I have. What now?" | `xnm` |
 
 In Claude the full command is `/xnm-product-design:` and the name in the last column. In other apps say the sentence.
 
